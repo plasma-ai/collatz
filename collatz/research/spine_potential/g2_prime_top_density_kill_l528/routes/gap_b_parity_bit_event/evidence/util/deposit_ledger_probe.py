@@ -460,8 +460,6 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
     p.add_argument("--output", type=Path,
                    default=Path(__file__).with_name("deposit_ledger_output.json"))
-    p.add_argument("--run-stamp", default="unstamped",
-                   help="provenance label copied into the JSON record")
     p.add_argument("--mutation", choices=MUTATIONS)
     return p.parse_args()
 
@@ -469,10 +467,9 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     result = run(args.mutation)
-    result["run_stamp"] = args.run_stamp
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
-    print(f"[{args.run_stamp}] T16 DEPOSIT LEDGER PROBE PASS: "
+    print("T16 DEPOSIT LEDGER PROBE PASS: "
           f"ledger={result['ledger_and_A1']['checks']} "
           f"gap_events={result['margin_coordinate_map']['gap_events']} "
           f"teeth={len(MUTATIONS)}")

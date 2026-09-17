@@ -171,7 +171,7 @@ control. Exact integer and Fraction arithmetic throughout.
 **Current standing.** Proved: every displayed inequality and
 identity above is re-derived in _proof.md and machine-checked by
 `evidence/main.py` (exit 0). Verification
-history, recorded honestly: in its source campaign the row survived
+history, recorded honestly: in its source program the row survived
 multiple refutation-charged adversarial passes, then an additional
 independent pass at full re-derivation depth with fresh
 implementations on disjoint routes; the load-bearing warrant is the
@@ -196,7 +196,10 @@ page's content; the old id is retired, not refiled.
 - [x] Proved (tier 1): THEOREM U with the factor window and equality
   characterization, the five dagger promotions, the certified
   thresholds 80/662, and the EIM splices E1/E2/E3 (the first
-  cycles-side consumption of L328); evidence green.
+  cycles-side consumption of L328); evidence green. No record of that
+  verification (revision, scope, verdict) is retained in this repository;
+  the tier rests on this card's assertion until a record is filed under
+  `evidence/verify/` or the tier is revised.
 - [x] The break-rewrite obstruction is dissolved, with the
   hop-boundary convention stated explicitly; the predecessor pass
   record and the certified 41/24 twin repair are folded on

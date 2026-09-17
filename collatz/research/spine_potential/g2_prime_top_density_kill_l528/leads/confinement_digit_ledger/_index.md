@@ -408,32 +408,32 @@ named predicate.
 
 `evidence/independent_check.py` (a shared-nothing reimplementation: brute-force
 least-residue search knowing nothing of the deposit formula, compared against
-I.1 and C.1–C.3 on all sixteen four-block codes; output at
-`evidence/independent_check.out.txt`): `INDEPENDENT CHECK PASS`.
+I.1 and C.1–C.3 on all sixteen four-block codes; terminal line
+`INDEPENDENT CHECK PASS`).
 
 `evidence/l647_discharge_check.py` (THEOREM D's battery: A1 verified as the
 rep identity itself via independent modular inverse on all 1024 ten-block
 codes and five beyond-corner families incl. unbounded depths; B1 on 1,168
 scanned positive orbits and 256 constructed realizers; the `d ≥ 2` scope
-boundary exhibited at unit depth; output at
-`evidence/l647_discharge_check.out.txt`): `L647 DISCHARGE CHECK PASS`.
+boundary exhibited at unit depth; terminal line
+`L647 DISCHARGE CHECK PASS`).
 
 `evidence/sharpened_horn_a.py` (Lemma E0's exact factorization on 775 real
 orbits, the bank bound, the powers-code `E` vs `E'` table, and the
 critical-window code certifying `Z ⊊ Z'` — `E' ≥ m → +∞` with `E ≤ −340` and
-falling, aperiodicity certified; output at `evidence/sharpened_horn_a.out.txt`):
-`SHARPENED HORN-A CHECK PASS`.
+falling, aperiodicity certified; terminal line
+`SHARPENED HORN-A CHECK PASS`).
 
 `evidence/effective_floor.py` (COROLLARY E.1 at 6,758 zero windows across
 6,248 confined orbits; tightness at `n = 507`, window `(0,3)`, slack exactly
-the rational `37/5` stand-in for `e²`; output at
-`evidence/effective_floor.out.txt`): `EFFECTIVE FLOOR CHECK PASS`.
+the rational `37/5` stand-in for `e²`; terminal line
+`EFFECTIVE FLOOR CHECK PASS`).
 
 `evidence/resolve_d_e0_check.py` (a second shared-nothing implementation of
 THEOREM D and Lemma E0 from the statements alone — own cylinder recursion,
 modular inverses, orbit runner; 225 words, 5,370 blocks, 49,467 checks; 2/2
-mutation controls; output at `evidence/resolve_d_e0_check.out.txt`):
-`RESOLVE D/E0 CHECK PASS`.
+mutation controls; terminal line
+`RESOLVE D/E0 CHECK PASS`).
 
 This page's independent verification obligations are recorded on
 [carry_nonstabilization_principle](../carry_nonstabilization_principle/_index.md)

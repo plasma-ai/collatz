@@ -1,6 +1,6 @@
-# 4.8 CONVERGE new work (Claude Opus 5 seat): the mirror transport of Z-FLOOR.
+# The mirror transport of Z-FLOOR: the author's check of this lead's own claim.
 #
-# CLAIM UNDER TEST (mine, new at this seat).  The 4.7 Z-FLOOR brick transports
+# CLAIM UNDER TEST (new on this lead).  The Z-FLOOR brick transports
 # to the 3n-1 twin in FORM and FAILS there for an exact group-theoretic sign
 # reason:
 #

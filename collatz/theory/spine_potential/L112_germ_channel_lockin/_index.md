@@ -147,7 +147,7 @@ evidence green in quick and full modes; the lock-in identities, dichotomy,
 boundary witnesses, episode ledger, prefix cap, and the mid-orbit window
 counterexample that pins the prefix-only scope are all checked in exact
 integer arithmetic. Holding at tier 1: an independent fresh-context
-refutation campaign -- the height spectrum recomputed over all 90 ordered
+refutation review -- the height spectrum recomputed over all 90 ordered
 pairs of distinct germ points (H_max = 5 attained only between -5 and
 -37); 760 engineered exact-depth entries covering every phase of all
 three cycles at depths 1 through 12, each checked for the exact consumed
@@ -172,7 +172,10 @@ falsifiability leg -- failed to refute the claim.
 tie-exit accounting exactly: at tie exits the charge equals the
 consumed halvings (the episode closes in-lock, so consumed = d - r
 there); the theorem's charge bound is unaffected. No
-Lean declaration exists in this tree.
+Lean declaration exists in this tree. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests
+on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's charge ledger: the lock-in
@@ -184,7 +187,7 @@ LP hook]].
 - [x] Proved: lock-in with the exact consumed ledger, the
   height-cap/tie dichotomy, boundary sharpness at every target depth,
   and the episode budget with the prefix-only cap.
-- [x] Tier 1: an independent fresh-context campaign (760 engineered
+- [x] Tier 1: an independent fresh-context review (760 engineered
   entries, 3708 in-lock points, an independently written V1 realizer,
   the mid-orbit counterexample reproduced) failed to refute the claim.
 - [x] All three doors are walled:

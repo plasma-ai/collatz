@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""20.3 / src01 -- endpoint-bank window ceiling: boundary falsifier sweep.
+"""Endpoint-bank window ceiling: boundary falsifier sweep.
 
-Survey seat 01 of the G1 scout, iteration 20.3.  TIER-0 LEAD MATERIAL ONLY.
+Author-recorded survey evidence for the bounded-type hop-ceiling route.
+TIER-0 LEAD MATERIAL ONLY.
 
-The posed instrument (graded worth-a-node 19.1; referee-green 19.5): over any
+The posed instrument: over any
 W consecutive anchor hops of a distinct-value positive T-orbit,
 
     Lambda_W := A_W ln2 - D_0 ln3 + ln(m_W/m_0) = Sum_{n<W} ln f_n

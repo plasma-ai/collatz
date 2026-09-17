@@ -29,11 +29,16 @@ verdict is on those authenticated bytes, not on later author repairs.
 The complete frozen package was refutation-failed; the integer-restricted successor remained explicitly open. This core reading does not upgrade the whole package and does not
 attach to later author repairs.
 
-The preserved exact leg is `wave7_verify_wstar.py`, copied into this in-tree keeper from
-the verifier report commit `61bdc604`. Representative reruns from the
+The preserved exact leg is `verify_wstar.py`, copied into this in-tree keeper
+from the verifier report commit `61bdc604`. Representative reruns from the
 repository root:
 
 ```sh
-PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/wave7_verify_wstar.py --passes 6 --cylinder-depth 9
-! PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/wave7_verify_wstar.py --passes 6 --cylinder-depth 9 --mutate-short-guard
+PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/verify_wstar.py --passes 6 --cylinder-depth 9
+! PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/verify_wstar.py --passes 6 --cylinder-depth 9 --mutate-short-guard
 ```
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`wave7_verify_wstar.py` as `verify_wstar.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.

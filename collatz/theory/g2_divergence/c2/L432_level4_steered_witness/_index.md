@@ -180,7 +180,7 @@ the negation conjugation (section 5). All load-bearing computations
 are re-verified end to end by `evidence/main.py`.
 
 Holding at tier 1: an
-independent fresh-context refutation campaign -- the minted-id leg
+independent fresh-context refutation review -- the minted-id leg
 checked first (the on-page minting declaration names the bare-slug
 estate honestly, both declared presentational repairs verified
 genuine, the old barrier clause verifiably absent and routed to
@@ -200,7 +200,7 @@ integer-power decimal-bound certificate shown exactly tight -- the
 one-bit-weaker version fails; 0 of 54 admissible single-coordinate
 schedule swaps still certify lam with the pinned v, excluding any
 vacuous-check scenario; depth-14 unfolding beyond the evidence's
-12) -- failed to refute the claim. The campaign's one
+12) -- failed to refute the claim. The review's one
 label-precision finding is applied at source (the prefix check's label
 now states its non-tautological content), and its from-scratch
 verifier is preserved verbatim as

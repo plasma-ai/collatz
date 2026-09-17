@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 `main.py` is the map's weakest-joint probe: it does not re-prove any
 cited row -- it checks, in exact integer arithmetic, that the seams
-between the held links compose as the map claims. Standard library/_index.md
+between the held links compose as the map claims. Standard library
 only, deterministic, seconds; exit 0 = every seam check passes;
 writes `output/results.json`. A failure is a defect in the map,
 never in the cited rows.

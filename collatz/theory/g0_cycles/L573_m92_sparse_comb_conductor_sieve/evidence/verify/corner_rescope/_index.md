@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pool-4 lot-2 harness preserved for L573.
+[[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the batch subject-2 harness preserved for L573.
 
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/author_reproduction.py|author_reproduction.py]]: ...
 

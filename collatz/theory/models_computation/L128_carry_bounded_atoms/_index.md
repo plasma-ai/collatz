@@ -169,7 +169,7 @@ observations (a decision signal, never a criterion); the decision itself is
 L114's theorem. A fresh-context refutation program against the bundle is
 recorded walled at the
 [[research/models_computation/carry_bounded_atoms_l128/doors/refute_the_atoms/_index|refute_the_atoms]]
-door. Holding at tier 1: an independent fresh-context verification campaign
+door. Holding at tier 1: an independent fresh-context verification pass
 (exact arithmetic, checker frozen before any author surface was read) attacked
 the A1' converse itself with a clamped survival-interval calculus that
 enumerates binding endpoints directly — at sixteen (rig, C) cells, beyond the
@@ -187,14 +187,17 @@ structurally different construction, and machine-verified all six cycles of
 Lemma E at every rotation. The coverage-DP deepening over a fixed-C automaton is
 walled by L114 (no such automaton exists at any fixed C); per-level exact DP and
 budgets growing with depth remain the live route (L114's open door). No Lean
-declaration exists for this claim in this tree.
+declaration exists for this claim in this tree. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 
 - [x] Bundle proved (A1 one-directional, A2, B, two-sided C, D, E)
   with the honesty ledger explicit — the refuted one-sided Lemma C
   recorded, the A/B sandwich honestly skipped at its two infeasible
-  cells; holding at tier 1 (independent fresh-context campaign,
+  cells; holding at tier 1 (independent fresh-context review,
   checker frozen before any author surface was read, sixteen
   (rig, C) cells including composite m).
 - [x] Evidence green in quick and full modes: certified Nerode
@@ -212,7 +215,7 @@ declaration exists for this claim in this tree.
 1. Settle
    [[research/models_computation/carry_bounded_atoms_l128/doors/a1_prime_converse/_index|a1_prime_converse]]:
    prove every effective endpoint genuinely separates or exhibit a splitting
-   atom — the campaign's clamped survival-interval calculus (zero counterexample
+   atom — the review's clamped survival-interval calculus (zero counterexample
    candidates at sixteen cells) is the natural starting machinery.
 2. Pursue coverage laws only on the live route: per-level exact DP
    and budgets growing with depth (the fixed-C automaton route is

@@ -32,7 +32,7 @@ identities. Exit 0; every check count-pinned and mutation-audited.
 ***
 
 **Status: open route (tier 0 throughout; a map — it asserts navigation,
-never standing). The identity audit (the pooled identity audit cited by
+never standing). The identity audit (the batch identity audit cited by
 L647) is filed on this page: gap 4 is verdicted (the jaw and pinch
 lemmas carry candidate proofs, the coherence lemma is refuted as stated
 with its surviving repairs beside it), the storage identity and its

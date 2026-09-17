@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L428_shared_break_ledger/_index|..]]
 
-[[theory/g1_tower/L428_shared_break_ledger/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+[[theory/g1_tower/L428_shared_break_ledger/evidence/verify/_index|verify/]]: The keeper harness of the independent verification pass whose
 adversarial pass adjudicated the pre-repair repaired-statement
 surface refuted-as-stated -- the record-margin countermodels are
 abstract run/gap schedules, not T-orbits, so the actual-orbit

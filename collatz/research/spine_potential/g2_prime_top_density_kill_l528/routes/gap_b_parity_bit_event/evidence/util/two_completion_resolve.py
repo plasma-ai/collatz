@@ -198,7 +198,7 @@ def main():
     ap.add_argument("--output", required=True)
     args = ap.parse_args()
 
-    results = {"stamp": "126.2", "seat": "RESOLVE", "periodic": [],
+    results = {"periodic": [],
                "eventually_periodic": []}
 
     # CONVERGE's nine words + two of mine

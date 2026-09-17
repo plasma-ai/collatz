@@ -1,4 +1,4 @@
-"""CONVERGE new work: the exact backward attenuation law for the designed
+"""Author check: the exact backward attenuation law for the designed
 chain (1^D 0)^m, and the resulting finite no-hijack criterion.
 
 Claim under test (derived here from the filed run-sequence calculus):
@@ -16,7 +16,7 @@ Claim under test (derived here from the filed run-sequence calculus):
            3*log2(x_h) / (0.24511*D + 5).
 
 Everything is checked against exact integer orbits computed from the tracked
-definitions (same reading as mine/fresh_witness.py).
+definitions (same reading as util/fresh_witness.py).
 """
 
 import math

@@ -8,9 +8,9 @@ Independently re-derives, from the statements in NEW_WORK.md alone:
   T2  N6 parity criterion: 3 | N(U) iff trailing zero count of the block
       is even; and 3 | gcd only under that parity.
   T3  N3 run-length identity: sum of s_nu = K over maximal one-runs.
-  T4  v_3(L_r) on actual trajectories: is L_r 3-free (CONVERGE N8's
+  T4  v_3(L_r) on actual trajectories: is L_r 3-free (N8's original
       sentence), or is the truth v_3(L_r) = max_nu (b_nu - f_nu)^+ > 0
-      whenever 3 | u_0 (this seat's correction)?
+      whenever 3 | u_0 (this check's correction)?
   T5  lcm-waste measurement, own design: waste/r vs log2 r - 2.5 on
       (a) random odd 30-bit conductors, (b) actual crossing conductors
       with 3-part removed, r in {10, 100, 1000, 10000}.

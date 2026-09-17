@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T05:49:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/evidence/verify/r5_twin
@@ -19,8 +19,6 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/evidence/verify/r5_twin/check.py|check.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/evidence/verify/r5_twin/negative_control.txt|negative_control.txt]]: ...
-
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/evidence/verify/r5_twin/output.txt|output.txt]]: ...
 
 ***
 

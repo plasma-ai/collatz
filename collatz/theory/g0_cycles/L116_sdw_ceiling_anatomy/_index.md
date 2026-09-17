@@ -213,7 +213,7 @@ bootstrap certificates, and the floor-window crossover enclosure.
 Runtime is seconds.
 
 **Standing.** Proved (parts A-C as stated). Holding at tier 1: an
-independent fresh-context refutation campaign -- constant-identity and
+independent fresh-context refutation review -- constant-identity and
 rounding-budget re-quantification, a from-scratch cousin audit
 (-1/-5/-17), integrality-input stress that surfaced and repaired the
 part-B floor-hypothesis statement, m = 1 validity of the five steps, and
@@ -228,7 +228,10 @@ doors carry what remains: killing the towers (which
 [[theory/g0_cycles/L118_joint_local_blindness/_index|L118]] proves cannot
 be done by the joint local layer -- any kill must consume the
 closure congruence), growing the floor past linear, or an m-aware
-margin bound no current linear-forms technology provides.
+margin bound no current linear-forms technology provides. No record of
+that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Literature.** The printed chain this anatomy dissects is
 shelf-held:
@@ -251,7 +254,7 @@ must consume]].
 - [x] Parts A-C proved: the anatomy reading of the printed chain,
   the flat-case ceiling above any published verification floor
   (floor-free at c* < 12.72), the residual gap quantified exactly.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (the part-B floor-hypothesis statement repaired in the
   process, as disclosed above).
 - [x] Evidence green: every constant of record enclosed two-sidedly

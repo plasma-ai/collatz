@@ -49,20 +49,16 @@ provenance line for the held PDF:
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the reviewer's documents; every comparison, excerpt range, source-facing
-exclusion and finding, and the original FAIL, are theirs. Per-file digests,
-byte counts and Git blob identifiers, the deployed operating-file inventory,
-the configuration, subscription-table and lifecycle sentences and the
-reviewer's deployment identifier were taken out under convention 9; the
-reviewer is named by role and model. The reviewer also read holding-policy
-lines 971–1014 of `collatz/library/_index.md` and the repository's operating
-and policy pages at that commit. The source map's operating-policy table names
-those pages by path alongside the mathematical inputs; the deployed
-operating-environment files are not mathematical inputs and their inventory is
-not kept. The report describes the return the reviewer delivered (its input
-snapshots, page images and helper scripts); that return is not kept, and the
-subject pages above and the
-[held PDF](../../../zudilin_2007_three_halves_power_bound.pdf) on the source
-digest are what remain of it.
+exclusion and finding, and the original FAIL, are theirs. Both were reduced
+under convention 9 to their subject, independence facts and findings; the
+reviewer is named by role and model. The reviewer also read holding-policy lines
+971–1014 of `collatz/library/_index.md` and the repository's operating and
+policy pages at that commit. The source map's policy table names those pages by
+path alongside the mathematical inputs. The report describes the return the
+reviewer delivered (its input snapshots, page images and helper scripts); that
+return is not kept, and the subject pages above and the [held
+PDF](../../../zudilin_2007_three_halves_power_bound.pdf) on the source digest
+are what remain of it.
 
 The original review read only primary PDF pages 1–4, both full source pages,
 L229 lines 58–60 and L529 lines 327–331 within their stated source-facing

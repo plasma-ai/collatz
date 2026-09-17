@@ -35,9 +35,9 @@ collapse, the candidate verdict is **refutation-failed** under the disjoint
 primitive-root/BSGS and bulk-SPF second cycle. This subset verdict does not
 upgrade the all-parts package and does not attach to later repaired bytes.
 
-The preserved exact legs are `cycle2_lot_b_cyclic_q.py`,
-`cycle2_lot_b_docket_presence.py`, and
-`cycle2_lot_b_prune_mutation.py`. The latter two target a `git archive` of the
+The preserved exact legs are `stepcl_cyclic_q.py`,
+`stepcl_component_presence.py`, and
+`stepcl_prune_mutation.py`. The latter two target a `git archive` of the
 frozen pin; the carrier census also compares the lead page and its
 `evidence/main.py` byte-for-byte with `git show 481aa091:<path>`. They adopt
 the verifier's harness originals `lot_b_cyclic_q`,
@@ -45,7 +45,7 @@ the verifier's harness originals `lot_b_cyclic_q`,
 Representative reruns from the repository root:
 
 ```sh
-python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_cyclic_q.py
-python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_docket_presence.py --artifact-root <extracted-481aa091>
-python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_prune_mutation.py --artifact-root <extracted-481aa091> --scratch-dir <scratch>
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_cyclic_q.py
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_component_presence.py --artifact-root <extracted-481aa091>
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_prune_mutation.py --artifact-root <extracted-481aa091> --scratch-dir <scratch>
 ```

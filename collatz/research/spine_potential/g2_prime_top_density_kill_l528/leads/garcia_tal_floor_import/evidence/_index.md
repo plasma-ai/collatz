@@ -34,9 +34,9 @@ reverse-lift sweep.
 
 The four legs were authored inside an independent, isolated verification pass,
 structurally disjoint from the frozen dossier's own audit script; they are
-retained here as this page's runnable record. Each leg's directory preserves a
-convenience `output.txt` (committed outputs carry zero evidentiary weight —
-re-run to verify) and a `negative_control.txt` showing an executed failing
+retained here as this page's runnable record. Each leg prints its verdict
+line when run (re-run to verify; no captured stdout is committed) and its
+directory preserves a `negative_control.txt` showing an executed failing
 input with exit status 1.
 
 1. `verify/b1_bound_summation/check.py --start-j 29 --partial-end 400` —

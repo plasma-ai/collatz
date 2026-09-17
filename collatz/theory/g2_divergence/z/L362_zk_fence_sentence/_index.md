@@ -204,7 +204,7 @@ core). M3-a's growth clause is BYPASSED by this composition, not solved -- the
 door records exactly what was bypassed and where its open legs live.
 
 The claim holds at tier 1: an independent fresh-context refutation
-campaign -- the statement matched clause-for-clause to the registry
+review -- the statement matched clause-for-clause to the registry
 row (the filed cap z_n < 3z verified as a strict, provable sharpening
 of the row's z_n <= 3z_0), both supplier pins verified faithful
 against the rows of record (J5(c) at drift 0 IS angle beta exactly;
@@ -221,7 +221,7 @@ extremal realizer); and original attacks the filed evidence never
 runs -- a 2-adic lifting engine hunting a cap violation at seven
 evidence intercepts to length 800 plus 40 fresh intercepts, the sign
 datum swept over all 2^14 length-14 words, the D1 pattern at exact
-irrational intercepts -- failed to refute the claim. The campaign's
+irrational intercepts -- failed to refute the claim. The review's
 harness is preserved verbatim as
 [[theory/g2_divergence/z/L362_zk_fence_sentence/evidence/verify/_index|verify]]
 evidence. One inheritance is on record rather than on this page's

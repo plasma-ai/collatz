@@ -8,9 +8,11 @@ desc: |
   class is word-realizable, so any closure needs orbit/value input;
   the live committed pressure is corridor-cell narrowing on the
   routed coast component. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/f1_pinch_closure

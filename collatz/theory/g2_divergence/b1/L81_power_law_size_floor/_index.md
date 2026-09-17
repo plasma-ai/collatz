@@ -133,7 +133,7 @@ the unconditional power-law floor a nonempty B must carry]].
 [_proof.md](_proof.md). The statement is faithful to what the argument
 proves: every quantifier is as written, and the dependency chain
 (L9, L40) is filed in this corpus. The claim holds at tier 1: an
-independent fresh-context refutation campaign matched the filed
+independent fresh-context refutation review matched the filed
 statement to the registry row of record (the two derived clauses "m
 is necessarily > V" and "m' > 3V" are editorial additions — immediate
 consequences of S_V's definition, proved in Step 2, content-equivalent
@@ -147,10 +147,10 @@ original attacks — a sterile-root negative control (Pred(y) is
 exactly the bare ray for 3 | y, and the floor shape genuinely fails
 there at t = 2^40), a 201-root bridge battery, fertility swept to
 10^7, and random-point equivalence probes on the 40th-power integer
-encoding — all of which failed to refute the claim. The campaign's
+encoding — all of which failed to refute the claim. The review's
 one substantive finding (the primary evidence has no negative
 control and its X = 2^18 sweep cannot discriminate a power floor
-from a sterile ray count) is closed by the campaign's harness,
+from a sterile ray count) is closed by the review's harness,
 preserved verbatim as
 [[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|verify]]
 evidence.

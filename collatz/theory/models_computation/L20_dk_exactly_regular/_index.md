@@ -134,7 +134,7 @@ at threshold boundaries, and at deep high-part members of every class at k = 16,
 18 — together closing the large-n comparator regime where exhaustion alone stops
 at 2^18), exact minimal counts at all nine even k, the M_c in {0, 1} census, and
 mutation probes (a bumped class threshold and a flipped comparator acceptance
-are both caught). Holding at tier 1: an independent fresh-context campaign
+are both caught). Holding at tier 1: an independent fresh-context review
 rebuilt the complete DFA with a third comparator semantics and its own Moore
 minimization (even-k minimal counts match exactly, uniqueness making the
 agreement strong), computed the odd-k minimal table k = 1..17 — never computed
@@ -155,7 +155,7 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved by the self-contained argument on [_proof.md](_proof.md)
   (prefix algebra, exact threshold form, per-class collapse, and the
   trie-plus-shared-comparator DFA with exact minimal counts).
-- [x] Tier 1: an independent fresh-context campaign rebuilt the DFA
+- [x] Tier 1: an independent fresh-context review rebuilt the DFA
   with a third comparator semantics and its own minimization, and
   closed the one thin regime (deep high-part members at k = 16, 18),
   now a permanent full-mode evidence leg.
@@ -171,7 +171,7 @@ door. No Lean declaration exists for this claim in this tree.
 
 **Next:**
 1. File the odd-k minimal-count table as a claim — the verification
-   campaign already computed k = 1..17 and its non-Beatty levels
+   pass already computed k = 1..17 and its non-Beatty levels
    repeat the k-1 size, corroborating L21's dip-level law from the
    automaton side (state_complexity_growth door, extension (i)).
 2. Pursue the structural account of the minimal count through L21's

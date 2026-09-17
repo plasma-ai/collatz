@@ -195,7 +195,7 @@ restated whole is the open act; no independent tier is asserted.
   admissible), and the unconditional s_2 ceiling moved 190 -> 186
   (`evidence/first_deviation_cap/`, exact integers, self-anchored on
   the filed 114/190 rows).
-- [x] The pooled fresh-context verification (report of record at
+- [x] The batch fresh-context verification (report of record at
   `evidence/verify/report.md`): refuted-as-stated on the pinned
   necessity sentence (gap_bound.py:24, 150 stated as necessary; exact
   certified threshold 139, J = 2 attains) and the denominator-shifted
@@ -203,7 +203,7 @@ restated whole is the open act; no independent tier is asserted.
   green at 28 PASS rows with the planted 4c regression. The
   mathematical core survived all attacks. Keeper harness:
   evidence/verify/ (the reviewer's frozen-pin instrument).
-- [x] The later pooled corner re-verification returned:
+- [x] The later batch corner re-verification returned:
   REFUTED-AS-STATED (its L575 section,
   `evidence/verify/corner_rescope_report.md`) —
   "The repaired canonical frontmatter proposition survived every

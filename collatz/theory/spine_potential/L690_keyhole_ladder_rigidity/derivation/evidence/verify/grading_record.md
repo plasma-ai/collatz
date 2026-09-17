@@ -4,8 +4,8 @@ title: Grading record
 desc: |
   The commissioning chain's grading record for the fresh-context
   adversarial pass over this lead's components C1-C8: the accepted
-  verdicts of record, the C4 and C7 card repairs executed at the
-  owning pen, and the classification of the dual L601 dependency
+  verdicts of record, the C4 and C7 card repairs executed by the
+  author, and the classification of the dual L601 dependency
   reading the report files at C8(e).
 tags: []
 sources: []
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 verification contract (tier 0). This grading record does not itself promote
 a claim; promotion requires the repository's independent verification gates.
 
-Source report: `report.md` beside this record (the steward's report of
+Source report: `report.md` beside this record (the reviewer's report of
 record, adopted whole with its keeper legs re-run green in place).
 
 ## Accepted verdicts of record
@@ -39,8 +39,8 @@ record, adopted whole with its keeper legs re-run green in place).
   member-quantified renderings), with the explicit non-claim that no
   reach-one truth difference inside any fiber is asserted.
 - C7: **refuted-as-stated** (evidence coverage), accepted and
-  **repaired at the owning pen** — the mathematical sharp optimum
-  survived the steward's attack, but the frozen sharp driver's
+  **repaired by the author** — the mathematical sharp optimum
+  survived the reviewer's attack, but the frozen sharp driver's
   whole-spine coverage claim was false (its finite object omitted the
   pinned rungs (27,17), (46,29), (65,41), (84,53), (149,94)) and the
   advertised `evidence/main.py` rerun never invoked the sharp driver.
@@ -48,7 +48,7 @@ record, adopted whole with its keeper legs re-run green in place).
   and prints containment and omission lists (prefix (5,3), (8,5),
   (19,12) contained; the five deeper rungs omitted), the card's (v)
   paragraph states the finite-certificate scope exactly together with
-  the steward's explicit-object sentence (the pinned spine followed by
+  the reviewer's explicit-object sentence (the pinned spine followed by
   all (A,1), A >= 150), and How-to-verify invokes all four drivers.
 
 ## Classification of the C8(e) dual dependency reading
@@ -57,7 +57,7 @@ The report files C8 refutation-failed under the verified definitional
 reading, alongside a conservative dual reading under which merely
 calling the witness pair "TIF*-class" consumes L601's equivalence
 theorem rather than its well-defined definitions. The classification
-of record — filed on the renderings docket's grading record beside
+of record — filed on the renderings assignment's grading record beside
 this ladder
 (`collatz/theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/grading_record.md`)
 — is the **definitional-vocabulary reading**: C8 quotes L601's

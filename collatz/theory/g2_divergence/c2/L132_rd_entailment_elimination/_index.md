@@ -136,7 +136,7 @@ argument and is kept as part of the statement. Machine evidence green
 end to end.
 
 Holding at tier 1: an
-independent fresh-context refutation campaign -- the filed statement
+independent fresh-context refutation review -- the filed statement
 matched to the row (the entailment with the exact forced formula,
 the pre-O scoping in-statement, the framing as eliminated by
 promotion rather than refutation, the ceiling self-improvement with the
@@ -156,7 +156,10 @@ enumeration from roots both signs -- a leg the filed estate runs
 only on abstract fragments -- and the ~2^d improvement confirmed
 strictly real) -- failed to refute the claim. No second-route
 keeper was flagged: the claim is elementary and the evidence
-adequate.
+adequate. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

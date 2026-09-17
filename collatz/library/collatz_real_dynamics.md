@@ -15,7 +15,7 @@ updated: 2026-09-04T06:53:36Z
 
 ***
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/chamberland_1996_continuous_extension_real_line/_index|chamberland_1996_continuous_extension_real_line]]
 - [[library/misiurewicz_rodrigues_2005_real_3x1/_index|misiurewicz_rodrigues_2005_real_3x1]]

@@ -192,4 +192,7 @@ closes hover via L335.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The div family runs the direct DIV-close program: emptying the divergent set
+through the reciprocal-sum floor and the accounting of what a divergent orbit
+must spend. The floor holds through the Garcia-Tal import (L683); the live door
+is the internal floor program's residual, the spray count.

@@ -208,7 +208,10 @@ tower-shaped divergence scenario the ledger and forge confront]].
 - [x] Proved (tier 1): clauses (a)/(d)/(e) unconditional exact
   arithmetic; (b) consumes exactly L29(1) and L63(ii), both tier 1
   in-tree; the battery replays every clause with frozen counts
-  reproduced.
+  reproduced. No record of that verification (revision, scope,
+  verdict) is retained in this repository; the tier rests on this
+  card's assertion until a record is filed under `evidence/verify/` or
+  the tier is revised.
 - [x] The divergence hypothesis of (b) is pinned necessary by the
   committed witness x_s = 2^20 - 1; the repair stays load-bearing in
   the evidence.

@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_f/README
-title: Lot (f) harness — symbolic boundary and exact ledger
+title: Subject (f) harness — symbolic boundary and exact ledger
 desc: |
-  The verifier's lot-(f) harness note, adopted: the complete symbolic
+  The verifier's subject-(f) harness note, adopted: the complete symbolic
   quotient-table replacement for the author's forward sweeps, the T1
   ledger check on every all-odd word in bound with its charge-two
   control, and the two fixed-origin states that disprove the exact
@@ -13,7 +13,7 @@ created: 2026-08-05T05:52:10Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Lot (f) harness — symbolic boundary and exact ledger
+# Subject (f) harness — symbolic boundary and exact ledger
 
 `symbolic_boundary_and_ledger.py` uses exact Python integers. It replaces the
 author's large forward `(D,b)` sweeps with a complete symbolic quotient table
@@ -45,10 +45,11 @@ The leg is adopted with one declared repair, paths only: its docstring's rerun
 line, like the invocation on this page, now names the committed copy instead of
 the verifier's working directory. No assertion, datum, or verdict path changed.
 The route already carries a driver re-implementing this counterexample at
-`evidence/util/pool8_counterexample_check.py`; this is the original attack it
-came from, kept runnable. The lot verdict — refuted-as-stated, with T1's exact
-ledger and T3's parity decision boundary surviving and the
+`evidence/util/verifier_counterexample_check.py`; this is the original attack it
+came from, kept runnable. The subject verdict — refuted-as-stated, with T1's
+exact ledger and T3's parity decision boundary surviving and the
 exact-successor-capital increment disproved — is carried on the route page and
 in
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|the
-adopted six-lot report]]. Neither the harness nor its adoption asserts a tier.
+adopted six-claim batch report]]. Neither the harness nor its adoption asserts a
+tier.

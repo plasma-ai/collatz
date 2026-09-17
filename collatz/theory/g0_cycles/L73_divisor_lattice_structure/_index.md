@@ -94,13 +94,16 @@ ord_p(2) * ord_p(3) <= 2 * 10^5.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green. Holding at tier 1: an
-independent fresh-context refutation campaign — re-derivation of all
+independent fresh-context refutation review — re-derivation of all
 six clauses, a disjoint verification grid (n = 41..90, k = 26..60,
 779 primes) with the lattice index certified three independent ways
 and clause-(iv) membership via a constructed basis — failed to refute
 the claim. The mod-p^2 lifting
 refinement (Wieferich-type dichotomy per prime) is recorded as a dormant
-door, not developed.
+door, not developed. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the divisor-lattice wall's opening: the exact rank-2 lattice
@@ -113,7 +116,7 @@ builds on]].
   quadratic reciprocity; machine evidence green on the full grid
   n <= 40, k <= 25 with complete factorizations.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (disjoint grid, 779 primes, the lattice index certified
+  review (disjoint grid, 779 primes, the lattice index certified
   three independent ways) failed to refute.
 - [ ]
   [[research/g0_cycles/divisor_lattice_structure_l73/doors/mod_p2_lifting/_index|mod_p2_lifting]]

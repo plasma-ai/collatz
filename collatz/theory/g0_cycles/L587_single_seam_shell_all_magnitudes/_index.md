@@ -47,7 +47,7 @@ statement: |
 status: open
 depends_on: [L328, L372]
 created: 2026-07-29T19:48:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes
@@ -65,9 +65,9 @@ counterexample, and the twin/loophole fixtures). Exact integer
 arithmetic, standard library only; exit 0 = both probes green.
 
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L587 dossier
-(pool 8, lot 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
+(batch subject 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
 two dossier surfaces, with the divisibility exclusion and both
-licensed pool6 repairs surviving by name; the repair shapes are
+repairs the earlier batch licensed surviving by name; the repair shapes are
 recorded and NOT executed here. No tier is asserted.
 
 ***
@@ -214,8 +214,8 @@ all 922 wrap rows). All three surfaces are repaired in place. The wrap `nu = -1`
 size estimate — the one proof obligation those repairs left open — is
 now written into section 5's wrap block at candidate ((W0)/(W1)/(WM):
 both wrap terms below `B_0/9` under the stated `mu_max(j)` budget, W2
-parity witness, no new hypothesis); the wrap block's estimate is reproduced under pooled
-verification — the second pooled cycle closed the wrap estimate, and
+parity witness, no new hypothesis); the wrap block's estimate is reproduced under batch
+verification — the second batch cycle closed the wrap estimate, and
 the repaired-dossier verification's disjoint integer-only leg
 reproduced all 922 wrap rows
 (the 464 odd-wrap rows against the exact W0/W1 bound); see
@@ -243,9 +243,9 @@ the twin/loophole fixtures).
   by the section-5 wrap block ((W0)/(W1)/(WM): both wrap terms below
   `B_0/9` under the stated `mu_max(j)` budget, W2 parity witness, no new
   hypothesis); the verifier's 922-row exact scan is now corroboration,
-  not the warrant. Entered the second pooled verification with the
+  not the warrant. Entered the second batch verification with the
   dossier.
-- [x] Second pooled adversarial cycle run: verdict refuted-as-stated on
+- [x] Second batch adversarial cycle run: verdict refuted-as-stated on
   three dossier surfaces — the open/discharged wrap-status contradiction
   between this card and the frozen keeper index, the stated green rerun
   deleting the committed census output index, and a fixed-precision

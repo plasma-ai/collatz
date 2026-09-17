@@ -34,7 +34,7 @@ by its own recorded tasks being absorbed, never by this lead existing.
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning
 door's first task asks to verify the reported "Lagarias 1990
 Cor. 2.1b + p. 37 dichotomy" citation against the paper, which it
-records as not yet in the corpus library/_index.md]]. Read against the openly
+records as not yet in the corpus library]]. Read against the openly
 served scan (J. C. Lagarias, "The set of rational cycles for the 3x+1
 problem", Acta Arith. 56 (1990), no. 1, 33-53; scan served openly at
 matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf; doi

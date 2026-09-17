@@ -102,7 +102,7 @@ check("the constants are exactly G^beta, 1+G^beta and 2+G^beta",
       and consts["{0, beta} at levels 0,0"] == "7/3"
       and consts["{0, beta} at levels 1,0"] == "10/3")
 
-report = {"stamp": "121.2", "seat": "CONVERGE N6 verification",
+report = {
           "cells": rows, "words_tested": tested, "constants": consts,
           "checks": checks, "failures": failures,
           "status": "pass" if failures == 0 else "fail"}

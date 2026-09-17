@@ -16,22 +16,19 @@ updated: 2026-09-11T01:51:40Z
 
 ***
 
-The [original review](assets/REPORT.md.txt) and
-[original image map](assets/SOURCE_MAP.md.txt) are the reviewer's documents,
-findings theirs; their PDF, manifest and frozen-subject digests, the commission
-number in the reviewer line and in the example scratch path, and the harness
-names in the exposure paragraph were taken out under convention 9; the reviewer
-is named by role and model, and their verdict, subject revision and paths are
-unchanged. The two documents were renamed from `REPORT.md.original.txt` and
-`SOURCE_MAP.md.original.txt` to the sibling records' `.md.txt` form. This home
-was renamed from a directory name carrying that commission number to
-`source_fidelity`; the manifest's `durable_home` and the retained review's
-durable-home line follow the rename. The exact reviewed inputs are preserved as
-plain files under `assets/input/`. This filed copy
-changes only wiki metadata, heading levels and retained-input paths, and
-writes its subject section in its own sentences: it states that the base
-revision is in this repository's history, lists the subject files rather than
-tabulating them, and describes the retained copies and the
+The [original review](assets/REPORT.md.txt) and [original image
+map](assets/SOURCE_MAP.md.txt) are the reviewer's documents, findings theirs;
+both were reduced under convention 9 to their subject, independence facts and
+findings; the reviewer is named by role and model, and their verdict, subject
+revision and paths are unchanged. The two documents were renamed from
+`REPORT.md.original.txt` and `SOURCE_MAP.md.original.txt` to the sibling
+records' `.md.txt` form. This home was renamed to `source_fidelity`; the
+manifest's `durable_home` and the retained review's durable-home line follow the
+rename. The exact reviewed inputs are preserved as plain files under
+`assets/input/`. This filed copy changes only wiki metadata, heading levels and
+retained-input paths, and writes its subject section in its own sentences: it
+states that the base revision is in this repository's history, lists the subject
+files rather than tabulating them, and describes the retained copies and the
 operating-instruction entries. Archived Markdown input filenames have `.txt`
 appended without changing their bytes. The verdict covers the frozen subjects;
 source-page links and reading-status metadata added at filing are recorded

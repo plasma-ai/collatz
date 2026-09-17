@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Own-code re-derivation of the 137.1 zero-read depth law.
 
-Independent of the attack drivers: nothing is imported from tmp/attack.  The
-rule re-derived is the one STATED in tmp/attack/ZERO_READ_DEPTH_THEOREM.md
-(Definitions) and in the corpus read law
+Independent of the attack drivers: nothing is imported from them.  The
+rule re-derived is the one STATED on the lead page (Definitions) and in the
+corpus read law
 (collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/endpoint_height_reach,
 clauses 7 and 10):
 

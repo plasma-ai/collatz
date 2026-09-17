@@ -21,7 +21,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 This deterministic leaf identifies the chronological Section 7 head prefix
 with the source-facing Corollary 6.3 residue.  The cleared residue carries an
-explicit factor `2^l`, which is cancelled only through the existing unit.
+explicit factor `2^l`, which is canceled only through the existing unit.
 -/
 
 open scoped BigOperators

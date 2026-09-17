@@ -123,7 +123,7 @@ conductor moduli per stratum, with the cross-stratum failure fenced]].
 
 **Standing.** Proved for all (A, k) by the self-contained argument in
 [_proof.md](_proof.md); machine-checked exhaustively at the stated depths.
-Holding at tier 1: an independent fresh-context refutation campaign -- fidelity
+Holding at tier 1: an independent fresh-context refutation review -- fidelity
 to the source's anti-collision section verified including the declared F-4 scope
 repair with the A = 2 witness recomputed by hand; the proof re-derived (the
 halo-law-at-x_d(W) evaluation trick with the sign-free cancellation, the
@@ -136,7 +136,7 @@ A <= 18, six levels past the filed depth, confirming injectivity mod 2^(A-1) and
 collision mod 2^(A-2) in every nondegenerate stratum, plus exhaustive pairwise
 equality at A = 13 middle strata (~5.9M pairs, v2 equal to the first-differ
 index everywhere, per-stratum max exactly A - 2) -- failed to refute the claim.
-The campaign's band-wide finding (no on-page minting declaration) is folded
+The review's band-wide finding (no on-page minting declaration) is folded
 above as the fidelity-and-provenance paragraph, and its harness is preserved
 verbatim as
 [[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/verify/_index|verify]]

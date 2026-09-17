@@ -165,7 +165,7 @@ def check_mod_nine(n_values: Sequence[int]) -> str:
         residues = {value % 9 for value in values}
         CHECKS.require(residues == {4, 5}, ("mod-9 coset image", n, residues))
         for k, value in enumerate(values):
-            CHECKS.require(value % 9 in {4, 5}, ("mod-9 localisation", n, k, value))
+            CHECKS.require(value % 9 in {4, 5}, ("mod-9 localization", n, k, value))
             positions += 1
     return f"n={n_values[0]}..{n_values[-1]}; {positions} full-period positions"
 
@@ -301,7 +301,7 @@ def main() -> None:
     record(
         checker, "(a) order and cube subgroup", lambda: check_group_structure(n_values)
     )
-    record(checker, "(b) exact mod-9 localisation", lambda: check_mod_nine(n_values))
+    record(checker, "(b) exact mod-9 localization", lambda: check_mod_nine(n_values))
     record(
         checker,
         "(c) unique full-period minimum",

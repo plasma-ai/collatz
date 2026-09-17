@@ -165,7 +165,7 @@ witness from the genuine system]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green
 in quick and full modes. The claim holds at tier 1: an independent
-fresh-context refutation campaign matched the filed statement to the row
+fresh-context refutation review matched the filed statement to the row
 clause-for-clause (c_* digit-exact against L52 across both files; the
 (0,1] pin on c verified load-bearing for the gap-range absorption -- an
 honest sharpening of the silent row); re-derived the proof in full
@@ -177,9 +177,9 @@ and fast; and mounted original attacks (end-to-end transported floors on
 both tracks at m in {3, 5, 8} in exact 64th-power arithmetic, the
 c <= 1 necessity demo, independent Corollary-3 brackets, and Part 1
 verified inside the witness C-presentation by BFS) that failed to refute
-the claim. The campaign's two findings are closed at source: the
+the claim. The review's two findings are closed at source: the
 near-tautological transport instance check is superseded by the
-end-to-end sweeps of the campaign harness, preserved verbatim as
+end-to-end sweeps of the review harness, preserved verbatim as
 [[theory/g2_divergence/kl/L102_kl_profile_transport/evidence/verify/_index|verify]]
 evidence, and the primary evidence now pins its c_* transcription
 digit-exact against L52's filed statement (a 1-ulp corruption convicts).

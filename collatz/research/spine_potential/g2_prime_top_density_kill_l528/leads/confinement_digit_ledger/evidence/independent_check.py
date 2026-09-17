@@ -1,4 +1,4 @@
-# 138.2 CONVERGE independent verifier.
+# Independent verifier.
 """Independent re-derivation of the confinement-digit-ledger claims.
 
 Written from THEOREM.md's STATED RULES only; it shares no code with the
@@ -9,7 +9,6 @@ different route (brute-force cylinder search vs. closed formula; direct
 
 from fractions import Fraction
 
-STAMP = "138.2"
 
 
 # --- ground truth: brute force, no formula ----------------------------------
@@ -91,7 +90,6 @@ CODES = {
 
 
 def main():
-    print(STAMP)
     n_ok = 0
 
     # (1) BRUTE FORCE vs the deposit ledger (I.1), all 16 four-block codes.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Exact/supporting checks for ATTACK 123.2 Units A--C.
+"""Exact/supporting checks for the derivation's Units A--C.
 
-The quantified arguments live in ../derivation.md.  This driver supplies
+The quantified arguments live in ../../derivation.md.  This driver supplies
 exact-rational identity checks, a finite boundary-return census, and three
 subprocess-isolated drop-the-plus-one mutations.  Its output directory is an
 argument and defaults beside this file.

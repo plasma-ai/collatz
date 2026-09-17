@@ -3,7 +3,7 @@ name: theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint
 title: L568 disjoint verifier harness
 desc: |
   Rerun recipe for the verdict-carrying reproduction leg of the
-  re-scoped-statement steward pass at pin 363fde28: structural
+  re-scoped-statement reviewer pass at pin 363fde28: structural
   disjointness statement and the exact self-contained invocation
   against a fresh git-archive extraction of the pin.
 tags: []

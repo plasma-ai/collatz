@@ -211,7 +211,7 @@ crossing rows, witness occupancy),
 verification pass by a separate verifier: the exponent certificates,
 an independent closed-form bound `685045781/2 ≈ 3.4252e8`, two fresh
 crossing-table points at true-integer depth, and the crossover correction
-below). Standard library/_index.md only.
+below). Standard library only.
 
 ## KS-LEDGER: the census discharges L565's conclusion unconditionally
 

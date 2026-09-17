@@ -161,7 +161,7 @@ the census pins]].
 **Standing.** Proved for all parameters under the stated hypotheses by the
 self-contained argument in [_proof.md](_proof.md) (atom lists census-certified
 to A <= 26); machine-checked at the stated depths. Holding at tier 1: an
-independent fresh-context refutation campaign -- fidelity to the source's Z1-EF
+independent fresh-context refutation review -- fidelity to the source's Z1-EF
 section verified display for display, including the carried F-1 hypothesis
 repair with its (11, 7) refutation witness recomputed (survivor count
 11 = 1 + 10, the 136 element exiting the 128-window), the twin-balance
@@ -177,7 +177,7 @@ ALL residues at three cap choices including the boundary, blind-range counts at
 small windows including the L = A edge, the deep range checked against an
 independent orbit-closure cycle finder consuming no census list, and an A > L
 corner survey outside the claimed hypothesis on which the set equality held at
-every surveyed corner -- failed to refute the claim. The campaign's band-wide
+every surveyed corner -- failed to refute the claim. The review's band-wide
 finding (no on-page minting declaration) is folded above as the
 fidelity-and-provenance paragraph, and its harness is preserved verbatim as
 [[theory/g2_divergence/zeta/L440_truncated_explicit_formula/evidence/verify/_index|verify]]

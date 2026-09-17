@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/verify/_index|verify/]]: Second-route checks for L243 from the wall steward's adversarial
+[[theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/verify/_index|verify/]]: Second-route checks for L243 from the independent reviewer's adversarial
 adjudication (the owed legs B/C delivered with the verdict):
 leg A re-runs the filed evidence in both modes; leg B adjudicates
 the three menu concerns (beater-letter monotonicity proof,

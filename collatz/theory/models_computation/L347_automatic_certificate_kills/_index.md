@@ -220,7 +220,10 @@ K4, LEMMA C, and the concrete-family half of THEOREM P are warranted by
 this page's machine evidence and its adversarial verification, not by
 the kernel; the claim therefore stands at tier 1 — the kernel fragment
 is a partial warrant, disclosed here so the ledger's `lean` column is
-never read as whole-statement kernel coverage.
+never read as whole-statement kernel coverage. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 

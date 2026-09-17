@@ -56,12 +56,13 @@ law were not examined.
 ## Independence
 
 - The review used an isolated context with incoming communications
-  disabled. The commission prohibited subscription and radio use, while the
-  operating guide requested a subscription-table check at the first reviewer
-  boundary. The reviewer performed that status-only check and received an
-  empty table. This departed from the commission's communication instruction;
-  it exposed no message content. No inbox content, radio message contents, or
-  process listing was read.
+  disabled. The commission prohibited any use of the messaging channel,
+  while the operating guide requested one status-only check of the
+  incoming-message table at the first reviewer boundary. The reviewer
+  performed that check and it returned nothing. This departed from the
+  commission's communication instruction; it exposed no message content.
+  The reviewer received no messages and read no message content or
+  process listing.
 - Allowed and actually read: the frozen extraction listed above; the
   operating pages `README.md`, `wiki/anatomy.md`, `wiki/verification.md`,
   `campaign/guides/verification.md`, `campaign/AGENTS.md` (each

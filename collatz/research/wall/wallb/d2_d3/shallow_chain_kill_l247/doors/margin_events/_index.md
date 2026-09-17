@@ -9,9 +9,11 @@ desc: |
   every negative-margin event fires within d steps of its 2-adic
   gate. Bar: prove blocking impossible on every z-ladder rung or
   exhibit it; the open l = 1 classes are m <= -5 and m > 0.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T02:37:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/margin_events

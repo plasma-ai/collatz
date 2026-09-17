@@ -88,7 +88,7 @@ def v2(x):
 
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "r2_wedge_report.json"
-    report = {"iteration": "1.20", "driver": "r2_wedge_driver"}
+    report = {"driver": "r2_wedge_driver"}
 
     # ---- integer certificates the theorem's constants use ----
     check("cert:3^8<2^13 (log2 3 < 13/8, so 5/8 is super-critical)",

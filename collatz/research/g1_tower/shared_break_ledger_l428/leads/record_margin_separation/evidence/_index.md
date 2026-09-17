@@ -40,7 +40,8 @@ computation with the gap law weakened from `g_i = 2i` to `g_i = i`, where the
 clearance must *not* vanish: without it, a probe that reported success on any
 schedule whatsoever would look identical to this one.
 
-Standard library/_index.md only, integers only, no floating point, deterministic, under a
+Standard library only, integers only, no floating point, deterministic, under a
 second. Exit 0 iff every structural law holds, the obstruction holds, and the
-control behaves differently. The probe exhibits no `T`-orbit and claims none — it
-confirms a separation over schedules, which is exactly the scope the lead states.
+control behaves differently. The probe exhibits no `T`-orbit and claims none —
+it confirms a separation over schedules, which is exactly the scope the lead
+states.

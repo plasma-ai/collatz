@@ -43,7 +43,7 @@ deterministic, exit 0 iff all checks pass.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/r4_wall_test.py|r4_wall_test.py]]: ...
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/_index|verify/]]: Non-author verification record for the door's M21-X mixed-rung dossier -- the corner_rescope harness (six verifier-owned legs plus planted controls under run_all.py) and the pooled re-verification report carrying the door's verdict.
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/_index|verify/]]: Non-author verification record for the door's M21-X mixed-rung dossier -- the corner_rescope harness (six verifier-owned legs plus planted controls under run_all.py) and the batch re-verification report carrying the door's verdict.
 
 ***
 

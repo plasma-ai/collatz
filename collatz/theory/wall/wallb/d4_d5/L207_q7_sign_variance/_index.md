@@ -147,7 +147,7 @@ the forced-orbit flip is the sibling row's object]].
 author at tier 0. The claim survived two prior independent
 adversarial verifications rebuilt away from here: a fresh-context
 refutation attempt (the source record's frozen verification
-report; a parallel grading record files the same lot under another
+report; a parallel grading record files the same subject under another
 letter) whose
 strongest attack was witness surgery on the committed replays
 hunting an arithmetic slip, all exact, plus an independent backward

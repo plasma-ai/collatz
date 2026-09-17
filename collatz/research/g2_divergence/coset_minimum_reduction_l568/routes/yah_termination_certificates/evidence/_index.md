@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:35:17Z
-updated: 2026-09-17T02:51:59Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence
@@ -30,8 +30,6 @@ word-length set is a Beatty set of irrational density), so no
 finite-carry binary-only rewrite system exists — mixed-base
 auxiliary rules and an unbounded quota-counter interface are
 load-bearing obligations.
-
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/result.json|result.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/_index|stage_b/]]: Stage-(b) legs: the pre-registered formulations, the 72-rule
 digit schema (RULE_SCHEMA.md), the literal and typed rewrite

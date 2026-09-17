@@ -7,8 +7,8 @@ desc: |
   invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
   and positive-CRT-slice leg, and a complete-period predicate census
   (a shared-primitive reproduction, not a disjoint route), each leg
-  pin-bound and exact; also the lot-1 report page and the preserved
-  four-lot original (assets/).
+  pin-bound and exact; also the subject-1 report page and the preserved
+  four-claim original (assets/).
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
@@ -19,13 +19,13 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|..]]
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the pooled fresh-context verification's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the batch fresh-context verification's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/predicate_census.py|predicate_census.py]]: ...
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|report]]: The retained lot-1 record of the pooled fresh-context verification that
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|report]]: The retained subject-1 record of the batch fresh-context verification that
 carries L571's tier: restatement, checklist, weakest steps, strongest
 attack, dependency check and verdict (refutation-failed) reproduced
 verbatim from the report at commit 50226448, with its source,
@@ -34,7 +34,7 @@ exactly as the report records it.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/reverse_word_affine.py|reverse_word_affine.py]]: ...
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|second_pool_report]]: Historical lot 5 of the later six-lot verification on L571’s
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|second_batch_report]]: Historical subject 5 of the later six-claim verification on L571’s
 grading/adoption record, reproduced verbatim: refuted-as-stated on that
 record only, with no finding on L571’s mathematics and no tier move.
 
@@ -64,16 +64,15 @@ mathematical check are unchanged; all three legs rerun green (exit 0)
 after the edit.
 
 **Preserved original report.** `assets/original_report_50226448.md` is the
-whole four-lot report of the independent verifier, recovered from commit
+whole four-claim report of the independent verifier, recovered from commit
 `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was the
-verification vehicle's tracked `REPORT.md`, read with
-`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`.
+verifier's tracked `REPORT.md`.
 Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the
 runtime records from the tree; the report never had a home in the corpus
 proper (theory, research, library), which is why it is filed here. The
 original is 1291 lines. The readable copy differs from it in mechanical
-ways only. The verification vehicle's name is written `<verify-node>`, the
-placeholder the corpus's other adopted pooled reports use for the verify
+ways only. The verification vehicle's name is written `<verifier>`, the
+placeholder the corpus's other adopted batch reports use for the verify
 vehicle, in the header's vehicle and branch lines and as the prefix of
 every `harness/…` and `tmp/…` path in the Independence and Harness index
 sections (19 lines, 30 occurrences), so that the copy names no vehicle and
@@ -81,34 +80,37 @@ no runtime path. The author branch's name is written `<author-branch>` in
 the two Independence facts that record the merge log and the merge-base
 against it (original lines 63 and 68). In the four dependency-check ledger
 reads (original lines 474, 729, 983 and 1241) the author branch's name is
-resolved to the commit the branch stood at when the lots were filed,
+resolved to the commit the branch stood at when the subjects were filed,
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the Independence section
 records as the parent's most recent advance, so that each command replays
 from the repository history and prints the same rows. The Independence
 section's two communications paragraphs (original lines 111–118) are
-reduced to their facts — the subscription table empty at every check, no
+reduced to their facts — no incoming-message subscriptions at every check, no
 message received, nothing opened — without the original's messaging
 command names, counts and step names, and its isolation facts 1 and 2 and
 the template note (original lines 56–60, 66–67 and 104–107) are written
-without step names or vehicle-local wording. Every lot section, the
-Harness index with its rerun commands and printed results, and the subject
-revision, paths, scope, dates and verdict are the report as written. Lot 1
-(L571) is extracted on
+without step names or vehicle-local wording. The original's batch
+vocabulary is written in the corpus's terms — a lot is a subject, in
+the section headings and the running text. Every subject section, the
+Harness index with its rerun commands and printed results, and the
+subject revision, paths, scope, dates and verdict are otherwise the
+report as written. Subject 1 (L571) is extracted on
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
-retained lot-1 report page beside this index]] (one wrapped line rejoined and
-one branch name resolved to its commit, both recorded on that page); the other
-lots are extracted verbatim on their subjects' own verification pages —
-[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|lot
+retained subject-1 report page beside this index]] (one wrapped line rejoined
+and one branch name resolved to its commit, both recorded on that page); the
+other subjects are extracted on their subjects' own verification pages, each
+recording its own substitutions —
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|subject
 2, the L584 statement that L583 remints]],
-[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|lot
+[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|subject
 3, L581]], and
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|lot
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|subject
 4, the rung_transfer_break lead]].
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|The separately retained lot-5 report of the later six-lot verification assesses the frozen grading/adoption record]].
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_batch_report|The separately retained subject-5 report of the later six-claim verification assesses the frozen grading/adoption record]].
 Its **refuted-as-stated** verdict is record-only, makes no finding on L571’s
-mathematics and moves no tier. The earlier four-lot report and its keeper legs
-remain distinct. The full six-lot original is read from the repository
+mathematics and moves no tier. The earlier four-claim report and its keeper legs
+remain distinct. The full six-claim original is read from the repository
 history at commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`; its readable
 copy is held at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the first subject’s verification home]].

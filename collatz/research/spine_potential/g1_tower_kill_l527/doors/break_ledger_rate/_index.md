@@ -1122,7 +1122,7 @@ tape is content-free exactly where the tail lives. **Branch (i)-via-the-tape
 is WALLED** (walling brick: the tape-exhaustion statement on the dictionary
 lead, composed with post-tape universality's THEOREM 2). Branch (ii) yields
 the SUST instrument
-([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]):
+([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]]):
 SUFFICIENT, NOT equivalent — the strength sandwich prices it strictly
 between L529 and L527, and the finitization step is its entire open
 content. The named missing object therefore stands unchanged: a
@@ -1288,7 +1288,7 @@ behind COROLLARY TG) and the valuation-of-a-difference law:
   knife edge a center agreeing with the anchor beyond its own resolution
   reads strictly deeper than `2 + d` (constructed witnesses ride the
   evidence battery on the
-  [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability
+  [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability
   lead]]), which is exactly the adaptive escape priced below and nowhere
   else.
 
@@ -1848,9 +1848,9 @@ pd-sparsity inequality.
 > because every `1` of the terminal `1↔2` cycle is a pd anchor of depth 1
 > with clearance exactly `1`. (The general form — eventually periodic
 > orbits have bounded `Q`-streams — is recorded on
-> [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]'s
+> [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]]'s
 > proof of (c) and
-> [[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]].)
+> [[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|rdx_finitization_splitting]].)
 
 The B2 near-critical staircase (`d_{i+1} = ⌈d_i·log₂3⌉`) **saturates the
 record-drop bound** — `S_n ≈ −c·p_n` at exactly the universal rate

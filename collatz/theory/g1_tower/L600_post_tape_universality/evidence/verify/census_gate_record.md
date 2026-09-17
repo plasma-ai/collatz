@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record
-title: Pooled adversarial pass, L600 surface — verdict of record
+title: Batch adversarial pass, L600 surface — verdict of record
 desc: |
-  The verdict of record of a pooled isolated fresh-context adversarial
+  The verdict of record of a batch isolated fresh-context adversarial
   pass on L600's evidence surface, graded accepted: the evidence gate
   was refuted-as-stated — the 1,781,129-hop census count was ungated
   (a doubled accumulator still exited 0 with ALL CHECKS PASS). No
@@ -16,9 +16,9 @@ created: 2026-08-04T23:27:19Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled adversarial pass, L600 surface — verdict of record
+# Batch adversarial pass, L600 surface — verdict of record
 
-A pooled isolated fresh-context verify steward audited L600's frozen
+A batch isolated fresh-context reviewer audited L600's frozen
 evidence surface at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated on the evidence gate alone**; the grade was
@@ -35,7 +35,7 @@ The live evidence carries the adjudicated repair: an exact-count
 assertion on the hop census in `extended_post_tape2.py`, so the same
 mutation now fails the run.
 
-The pooled instruments are adopted beside this record:
+The batch instruments are adopted beside this record:
 `audit_surfaces.py` (the aggregator-gating audit that demonstrated the
 defect) and `mutation_matrix.py` (one external computed-result
 mutation for every remaining named leaf). Both take `--frozen-root`, a

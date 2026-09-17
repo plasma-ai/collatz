@@ -34,7 +34,7 @@ fresh-context verifier of the regularity band from the L69 statement
 text alone, completed
 before any author surface -- _proof.md, evidence code, or outputs --
 was opened, and are committed here verbatim, together with the
-verifier's shared preserved library/_index.md `dk_lib.py` which
+verifier's shared preserved library `dk_lib.py` which
 `l69_core.py` imports for the shortcut map. `l69_core.py` carried
 two defects fixed pre-exposure from self-derived identities (the
 affine identity T^l(s + 2^l m) = T^l(s) + 3^a m and modular LTE);

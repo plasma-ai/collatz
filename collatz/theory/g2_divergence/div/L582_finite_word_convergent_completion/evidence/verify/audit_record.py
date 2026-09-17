@@ -2,7 +2,7 @@
 """Independent exact-arithmetic audit of the frozen L582 verification record.
 
 This script audits the *adoption record*, not the truth of L582.  It combines
-three primitives that are independent of the pooled verifier's generator:
+three primitives that are independent of the batch verifier's generator:
 
 * committed-object reference resolution through ``git cat-file``;
 * reverse branch inversion from the certified power-of-two endpoint; and
@@ -27,16 +27,17 @@ PIN = "97dee8c3ceefca73a2079e4a4250a6d240d02449"
 CLAIM = Path(
     "math/g2_divergence/div/L582_finite_word_convergent_completion"
 )
-# Provenance: at PIN the lot-5 pooled products were tracked in the pooled
-# verification tree, not beside the claim.  --root is a git archive of PIN
-# and holds exactly one such tree; main() locates it by the pattern below
-# and reads the pooled report, harness README, keeper harness and
+# Provenance: at PIN the subject-5 batch products were tracked in the
+# verifier's runtime tree, not beside the claim.  --root is a git archive of
+# PIN and holds exactly one such tree; main() locates it by the pattern
+# below (the runtime tree's harness directory for L582 at that revision)
+# and reads the batch report, harness README, keeper harness and
 # completion table at their paths inside it.  The keeper harness and
 # completion table also live beside this script as durable copies,
 # compared byte for byte with the pinned files; the harness README beside
 # this script is the in-repo rerun recipe rather than a copy, and the
-# pooled report's durable copy sits at L565's verification home.
-POOL_HARNESS_PATTERN = ".fractal/*/harness/l582"
+# batch report's durable copy sits at L565's verification home.
+HARNESS_TREE_PATTERN = ".fractal/*/harness/l582"
 DURABLE = Path(__file__).resolve().parent
 EXPECTED_FINDINGS = {
     "missing_corpus_local_adoption_bundle",
@@ -258,11 +259,11 @@ def main() -> int:
             print("[FAIL] --repo-root is not a Git worktree")
             return 1
 
-    pool_trees = sorted(root.glob(POOL_HARNESS_PATTERN))
+    pool_trees = sorted(root.glob(HARNESS_TREE_PATTERN))
     if len(pool_trees) != 1:
         print(
-            "[FAIL] expected exactly one pooled verification tree matching "
-            f"{POOL_HARNESS_PATTERN} in --root, found {len(pool_trees)}"
+            "[FAIL] expected exactly one batch verification tree matching "
+            f"{HARNESS_TREE_PATTERN} in --root, found {len(pool_trees)}"
         )
         return 1
     pool = pool_trees[0].relative_to(root)
@@ -326,7 +327,7 @@ def main() -> int:
             return 1
     print(
         "[PASS] durable keeper harness and completion table are "
-        f"byte-identical to the pooled files at {args.commit}"
+        f"byte-identical to the batch files at {args.commit}"
     )
 
     if not (
@@ -408,11 +409,11 @@ def main() -> int:
         print("[FAIL] author-route markers do not match the record")
         return 1
     if not all(marker in pool_harness for marker in pooled_markers):
-        print("[FAIL] pooled-route markers do not match the record")
+        print("[FAIL] batch-route markers do not match the record")
         return 1
     print(
         "[PASS] claimed structural disjointness matches source: author "
-        "word-first/brute-dlog/descent versus pooled residue-first/BSGS/"
+        "word-first/brute-dlog/descent versus batch residue-first/BSGS/"
         "closed-tail"
     )
 

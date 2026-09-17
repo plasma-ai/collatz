@@ -58,7 +58,7 @@ docstrings of `leg_b_forward_affine.py` and `leg_c_lemma_attacks.py`
 are the verifier's documents, edited in place under convention 9 to
 name the author branch and the verification vehicle by role and to
 reduce the report's independence section to its facts (the
-subscription table empty, no message received, the four isolation
+no incoming-message subscriptions, no message received, the four isolation
 facts) without the original's messaging command names, counts and step
 names, with their subject revision, paths, read scopes, checks,
 findings and verdict unchanged. The same role wording is applied to

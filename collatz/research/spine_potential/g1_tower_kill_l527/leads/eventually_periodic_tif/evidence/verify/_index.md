@@ -15,7 +15,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/README|README]]: Candidate refutation-failed verdict, surviving-fragment inventory, exact rerun,
 and exhibited failing inputs for the frozen package.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/lot_b_disjoint.py|lot_b_disjoint.py]]: ...
+[[research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/pertif_disjoint.py|pertif_disjoint.py]]: ...
 
 ***
 

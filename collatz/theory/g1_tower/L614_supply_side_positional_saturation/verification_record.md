@@ -1,14 +1,14 @@
 ---
 name: theory/g1_tower/L614_supply_side_positional_saturation/verification_record
 desc: |
-  A steward-filed, UNGRADED verdict on this card: refuted-as-stated —
+  A reviewer-filed, not graded verdict on this card: refuted-as-stated —
   COROLLARY 1 and 2 make an invalid 2-adic finite-prefix-to-integer
   transfer, the final author gate reads stale cached summaries (three
   false-leaf mutations stay PASS), and the L600/L601
   consumptions fail the dependency contract. Clauses (a)-(e) survived
-  whole. No tier move; steward-filed standing only. FLAG for the area
-  owner: the refuted corollaries are card content; any statement
-  repair is the owner's, never this record's.
+  whole. No tier move; reviewer-filed standing only. The refuted
+  corollaries are card content; any statement repair belongs to the
+  author, never to this record.
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
@@ -17,18 +17,17 @@ updated: 2026-08-04T23:27:19Z
 
 # theory/g1_tower/L614_supply_side_positional_saturation/verification_record
 
-**Standing: steward-filed, UNGRADED.** An isolated fresh-context
-verify steward filed this verdict at commit
+**Standing: reviewer verdict filed; not graded; no tier asserted.** An
+isolated fresh-context reviewer filed this verdict at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
-on it, so it stands at steward-filed standing only — never as an
+on it, so it stands at reviewer-filed standing only — never as an
 accepted grade. No tier move: the row stands as the ledger states it
 (`proved | 0`).
 
-> **FLAG FOR THE AREA OWNER.** The refuted corollaries are displayed
-> card content, and they appear in the L614 row of the generated
-> `collatz/lemmas.md` (fix the card, regenerate via `tools ledger` —
-> never hand-edit the row). No statement text is edited from this
-> record; any repair is the owner's.
+The refuted corollaries are displayed card content, and the L614 row of
+the generated `collatz/lemmas.md` is generated from the card (`collatz
+ledger`; the row is never hand-edited). No statement text is edited from
+this record; any repair belongs to the author.
 
 **Verdict as filed: refuted-as-stated**, on these surfaces:
 
@@ -58,7 +57,7 @@ residue 9359 mod 16384 for the `[4,5,6]` class; the least lift above
 `10^6` has banks 1008783, 1276741, 2423813). The exact-arithmetic
 scope sentence itself survived inspection.
 
-The steward's instruments are adopted unchanged under
+The reviewer's instruments are adopted unchanged under
 `evidence/verify/`: `check.py`, the independent finite-seam
 reproduction (descending exhaustive cylinder enumeration, structurally
 disjoint from the author's composed source-class primitive; green on

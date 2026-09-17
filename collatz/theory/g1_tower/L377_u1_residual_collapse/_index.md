@@ -138,10 +138,10 @@ machine-checked at the bounds the evidence states. The 271-row and
 107-row censuses and the 2^88 zero census are re-derived on this
 tree (the zero census upgraded from a sweep result to a certified
 inequality); the 485-row census at 2^71 was triple-implemented and
-cross-matched row-for-row in the source campaign from independent
+cross-matched row-for-row in the source program from independent
 lattice bases and is carried here with exact spot verification of
 its extremal rows — history plus spot warrant, not a fresh
-exhaustive re-derivation. In its source campaign the claim survived
+exhaustive re-derivation. In its source program the claim survived
 repeated independent refutation-charged verification — the decisive
 censuses reproduced by multiple further independent implementations,
 a pre-registered hostile pass on SQ (44/44), and a full re-derivation
@@ -165,8 +165,11 @@ square-root-of-height cost law]].
 - [x] Proved (tier 1): the three lemmas and both theorems
   re-derived; the 2^32 and 2^40 censuses recomputed exhaustively,
   the 2^88 zero census upgraded to a certified inequality (kill
-  extends to O <= 1.54e12).
-- [x] The 485-row census at 2^71 is carried on source-campaign
+  extends to O <= 1.54e12). No record of that verification (revision,
+  scope, verdict) is retained in this repository; the tier rests on this
+  card's assertion until a record is filed under `evidence/verify/` or the
+  tier is revised.
+- [x] The 485-row census at 2^71 is carried on source-program
   triple implementation plus exact spot verification of its extremal
   rows — history plus spot warrant, not a fresh exhaustive
   re-derivation.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Word-ADAPTIVE partitions.
 
-Closes the scope item that both the 2.14 ATTACK's wall and part 1's trichotomy
+Closes the scope item that both the quadratic wall and part 1's trichotomy
 left open.  Verifies, exactly and with verdict-flipping controls:
 
   A'. locally-defined adaptive rules stay separable -- if the rule's shape

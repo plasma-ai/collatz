@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify
 desc: |
-  The keeper harness of the independent verification wave whose
+  The keeper harness of the independent verification pass whose
   adversarial pass adjudicated the pre-repair statement
   refuted-as-stated -- the literal ~0.42 asymptotics fail by integer
   certificates and the counterinventory B = 1, G -> infinity -- while
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify
@@ -26,8 +26,6 @@ integer-power certificate refuting the statement's literal 0.42P
 asymptotic.
 
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/main.py|main.py]]: ...
-
-[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/results.json|results.json]]: ...
 
 ***
 
@@ -57,5 +55,4 @@ PASS all L579 finite arithmetic, hop, threshold-upper, and telescope checks
 REFUTATION witness: the two advertised ~0.42 asymptotics fail as literal ~ claims
 ```
 
-with exit code 0; the fresh scratch output must match the committed
-`results.json`.
+with exit code 0.

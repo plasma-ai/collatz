@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e/README
-title: Lot (e) harness — reverse/high-bit-lift transfer
+title: Subject (e) harness — reverse/high-bit-lift transfer
 desc: |
-  The verifier's lot-(e) harness note, adopted: the structurally
+  The verifier's subject-(e) harness note, adopted: the structurally
   disjoint reverse transfer attack behind the route's 6,152-row
   survival statement, its disjointness argument, and the two concrete
   failing inputs (the left-shifted window and the x-1 sign flip).
@@ -12,7 +12,7 @@ created: 2026-08-05T05:52:10Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Lot (e) harness — reverse/high-bit-lift transfer
+# Subject (e) harness — reverse/high-bit-lift transfer
 
 `independent_reverse_transfer.py` uses only exact Python integers. Its seed
 residue is discovered by high-bit-first two-lift trials against the actual
@@ -42,8 +42,9 @@ could not find either witness exits nonzero.
 The leg is adopted with one declared repair, paths only: its docstring's rerun
 line, like the invocation on this page, now names the committed copy instead of
 the verifier's working directory. No assertion, datum, or verdict path changed.
-The lot verdict — refuted-as-stated on proof custody, with the transfer
+The subject verdict — refuted-as-stated on proof custody, with the transfer
 identity, clock weld and parity criterion surviving — is carried on the route
 page's adjudication paragraph and in
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|the
-adopted six-lot report]]. Neither the harness nor its adoption asserts a tier.
+adopted six-claim batch report]]. Neither the harness nor its adoption asserts a
+tier.

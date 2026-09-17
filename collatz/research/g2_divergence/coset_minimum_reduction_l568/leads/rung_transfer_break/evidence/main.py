@@ -4,7 +4,7 @@ Standard library only, exact integers, deterministic.  Exit 0 iff every
 asserted identity and every asserted refutation holds.
 
 Objects (pinned from L568's statement form; conventions cross-read against the
-lot-5 convention ledger's primary_reading: chain head = odd y with 2y < D,
+subject-5 convention ledger's primary_reading: chain head = odd y with 2y < D,
 anchor = sigma * 3^0 * D_prev^{-1} mod D, offsets t in [0, 200000), <2>-side
 only, nine-rung spine from (3,2)):
 

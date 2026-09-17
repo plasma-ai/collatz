@@ -77,7 +77,7 @@ residue-statement shapes can possibly empty the corner trap,
 before any candidate is spent on the one cell that matters.
 
 **Upgrade.** Two steps. Hold the embedding statement against the
-printed paper -- a library/_index.md shelf acquisition; the citation above
+printed paper -- a library shelf acquisition; the citation above
 is carried in prose only until the PDF sits under the shelf --
 then wire a d-family control leg into every M92+ residue
 candidate before it is spent: this claim's corner censuses supply

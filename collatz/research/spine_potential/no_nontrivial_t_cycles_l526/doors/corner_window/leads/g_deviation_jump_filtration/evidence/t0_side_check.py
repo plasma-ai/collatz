@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 121.1 RESOLVE — N8 addendum: decide the side of t0*(1-nu) vs 1 at depth.
+# N8 addendum: decide the side of t0*(1-nu) vs 1 at depth.
 # Same series machinery as n8_window_mass.py, deeper (ln2: 140 terms,
 # ln(3/2): 100 terms), and a 3-term exp enclosure. Pure stdlib, exact.
 # Re-run: python3 t0_side_check.py   (exit 0, prints the decided side)

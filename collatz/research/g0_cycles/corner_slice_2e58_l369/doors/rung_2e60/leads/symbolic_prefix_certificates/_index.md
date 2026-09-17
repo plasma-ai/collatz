@@ -532,10 +532,9 @@ L620. The result is a qualified assessment, not a proof of its premises
 or an independent audit of the repaired whole statement.
 
 The [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/EDITORIAL_NOTE|filing provenance preserves the mathematical payload and discloses the communication-instruction departure]].
-The reviewer performed one subscription-status check contrary to the
-assignment's communication prohibition; the returned table was empty and
-exposed no message content. The departure remains part of the assessment's
-limits.
+The reviewer touched the message channel once, contrary to the assignment's
+communication prohibition; nothing had been received and no message content
+was seen. The departure remains part of the assessment's limits.
 L620 remains tier 0 and provisional. Neither this assessment nor any
 conditional ALPHA annotation changes its statement, dependencies or standing,
 and neither contributes to the unconditional residual-zero result above.

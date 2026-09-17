@@ -92,7 +92,7 @@ atlas spot certificates.
 
 **Significance.** This claim prices the deep-top face of the plus
 lane — the regime where anchors carry depth v >= 2 — and closes the
-naked-demand-rate gap that the source campaign's verifier had left
+naked-demand-rate gap that the source program's verifier had left
 open at anchor-pair depth drops Dd >= 4. The mechanism is a
 completion pair: LEMMA ND-A (repay crossing) shows a depth-dropping
 anchor pair cannot avoid crossing its repay point, planting one deep
@@ -166,7 +166,7 @@ form is C_p >= 3d - 4) — and
 machine-checked here at every harvested Dd >= 1 anchor pair. The
 demand-form input the source chain also consumed is eliminated: a
 short Dd <= 0 completion (_proof.md sec 6, a repair recorded there)
-closes those cases from the ledger alone. In its source campaign
+closes those cases from the ledger alone. In its source program
 this row survived multiple refutation-charged adversarial passes
 (one display erratum found and repaired) and an additional
 independent pass at full re-run depth; the
@@ -205,6 +205,10 @@ mathematics is the wall's, not this page's.
 - [x] Proved (tier 1): THEOREM ND with no Dd condition at margin
   46/15 bits; the one consumed climb input discharged
   consumed-as-stated by L332; evidence green with negative controls.
+  No record of that verification (revision, scope, verdict) is
+  retained in this repository; the tier rests on this card's assertion
+  until a record is filed under `evidence/verify/` or the tier is
+  revised.
 - [x] Twin all-tight rigidity closed outright: the 5-cycle unique on
   the twin lane, the plus inventory empty, by one integer line.
 - [x] The twin per-pair scope Dd <= 2 is sharp, not an artifact: the

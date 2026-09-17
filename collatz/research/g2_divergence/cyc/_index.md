@@ -62,4 +62,8 @@ per-block bound follows from the sum).
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The cyc family treats the cycle face of the bad-set split: the repaired
+best-approximation pin, the corner reduction theorem and the one-bit window form
+reducing a corner cycle's Diophantine content to a single bit. It complements
+g0_cycles, which owns the cycle equation itself; the live door is carrying the
+band-by-band exclusion above the corner.

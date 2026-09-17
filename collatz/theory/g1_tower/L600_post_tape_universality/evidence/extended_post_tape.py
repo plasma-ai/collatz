@@ -1,6 +1,6 @@
-"""NEW WORK (CONVERGE attack leg): extended post-tape universality.
+"""Extended post-tape universality (the derivation's own leg).
 
-The attack's POST_TAPE_UNIVERSALITY.md covers PARITY data only and explicitly
+The earlier POST_TAPE_UNIVERSALITY.md covers PARITY data only and explicitly
 leaves open "a general theorem for all bank-conditioned exit classes,
 especially transient bank-rise exits".  This script tests the extension:
 

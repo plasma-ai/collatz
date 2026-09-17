@@ -130,7 +130,7 @@ prospective until that pass runs.
 import, not coverage of record.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim in the night-armada exclusion front: the one uniform floor-free
+claim in the exclusion front: the one uniform floor-free
 statement pushing cycle exclusion a level above the periodic stratum,
 onto the two-block Christoffel concatenations]].
 

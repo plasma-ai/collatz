@@ -57,4 +57,9 @@ v_p(2^A - 3^K) <= C(p) log max(A, K).
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The adelic family states the wall place by place: the ledger of R = 2^N 3^{-K} -
+1 spends the places 2 and 3 exactly once per word, the dichotomy theorem and
+halo law tie 2-adic valuation to word agreement, and deep agreement forces
+genuine cycles. The consequence is that irrationality-measure improvements and
+linear forms in logarithms cannot supply, for the wedge, what the spent places
+already fix.

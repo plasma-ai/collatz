@@ -7,9 +7,11 @@ desc: |
   the door's residual open corridor. Closing it needs a chain-supply
   theorem that outruns the correction on its own start sizes or a
   value-reading atom.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T03:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/wall/wallb/d2_d3/growth_amortization_l248/doors/correction_corridor

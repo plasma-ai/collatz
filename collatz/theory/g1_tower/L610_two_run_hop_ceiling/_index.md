@@ -392,7 +392,7 @@ certification scope.
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The pooled dependency-ordered verification pass of record (freeze pin
+The batch dependency-ordered verification pass of record (freeze pin
 837cce4d) adjudicated the pinned card refuted-as-stated, graded and
 accepted in the commissioning chain, not by the author, on two
 independent defects, quoted:
@@ -415,7 +415,7 @@ the theorem itself still holds), and every L591-consuming display is
 restated as an explicit conditional on repaired L591(A.4)/(C.2)/(C.3),
 read live at that row. The row stays proved, tier 0, as repaired; no
 post-repair re-verification of this row is recorded on this card, and
-the pooled pass over L610–L613 with L591's repaired clauses remains an
+the batch pass over L610–L613 with L591's repaired clauses remains an
 open obligation. Statement-fidelity pass run: every quantifier,
 hypothesis, and constant in the repaired statement traced to its proof
 or evidence line; no orphan claims.
@@ -436,12 +436,12 @@ certificate. No novelty assertion is made.
 - [x] Two-run displays, uniform carry cap, envelope, displayed ceiling,
   linear form on `M <= 10^100`, orbit consequence, C→T transfer lemma,
   `kappa = 1` floor, and runnable evidence.
-- [x] Statement repair per the pooled verification verdict (by the owner):
+- [x] Statement repair per the batch verification verdict (by the owner):
   the fixpoint-certificate note narrowed to what the committed scripts
   certify; every L591-consuming display an explicit conditional on
   repaired L591(A.4)/(C.2)/(C.3); the pass's keeper harness adopted
   under evidence/verify/.
-- [ ] The pooled post-repair re-verification of the repaired row (tier
+- [ ] The batch post-repair re-verification of the repaired row (tier
   gate; the pre-repair card's pass returned refuted-as-stated on the
   certification note and the L591 dependency edge — the mathematics
   survived it conditional on L591's repaired clauses).
@@ -451,7 +451,7 @@ certificate. No novelty assertion is made.
 
 **Next:**
 
-1. The re-verification pass on the repaired row (pooled with the
+1. The re-verification pass on the repaired row (batched with the
    batch's repaired rows: L611, L612, L613, and L591's repaired
    clauses).
 2. The recurrence question, which is the door's injection (b) and is not

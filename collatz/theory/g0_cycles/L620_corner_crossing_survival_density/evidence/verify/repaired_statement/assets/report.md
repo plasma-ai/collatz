@@ -1,10 +1,11 @@
-# L620 repaired statement — independent whole-statement audit (V3)
+# L620 repaired statement — independent whole-statement audit
 
 ## Subject
 
-- **Reviewer.** Surveyor V3: Claude Fable 5.1 (`claude-fable-5-1`, effort
-  xhigh), a fresh isolated review session (blind, sealed, no incoming
-  synchronization). Not an author of, or collaborator on, L620, L2, or L369.
+- **Reviewer.** An independent reviewer, Claude Fable 5.1
+  (`claude-fable-5-1`, effort xhigh), in a fresh isolated review context
+  (blind, sealed, no incoming synchronization). Not an author of, or
+  collaborator on, L620, L2, or L369.
   No grader role is taken here; grading belongs to a separate grader.
 - **Frozen subject.** Revision `345444af43d907a6f5046a83cb12d469b1a6ff90`,
   repository-relative paths
@@ -42,10 +43,10 @@
   `345444af43d907a6f5046a83cb12d469b1a6ff90`.
 - Not read: the `verification_record` page linked from the card, the
   `conditional_certificate/` report, any research door page, L718, L719,
-  L371, any inbox, parent plan or sibling product. No repository-wide search
+  L371, any incoming message, parent plan or sibling product. No repository-wide search
   was run; all `grep`/`cat` calls were confined to the extraction, the
   reviewer's own scratch, and the single ledger read above.
-- The reviewer's message subscription table was empty at startup. The frozen
+- The reviewer had no incoming-message subscriptions at startup. The frozen
   subject was unchanged throughout (re-verified against the pinned revision at
   the start of WORK). No excluded communication or search exposure occurred.
 - Author programs were executed from the frozen extraction with
@@ -129,7 +130,7 @@ other page surfaces where different):
    induction on orbit termination appears (Lemma E's induction is on the
    number of remaining crossings).
 3. *probabilistic or averaging heuristics presented as proofs* — **clear**.
-   (C)/(D) are exact statements about a Haar measure and are labelled as
+   (C)/(D) are exact statements about a Haar measure and are labeled as
    such; the decay-rate and bits-per-crossing readings are explicitly
    excluded from the claim.
 4. *circular use of a statement equivalent to Collatz* — **not applicable /
@@ -186,7 +187,8 @@ Named patterns:
   "~2 min" (sigma3_exact.py) and "~30 s" (bracket_check.py) did not
   reproduce: 6.6 s and 4.0 s here (overestimates; harmless).
 - *Verifier quotations are claims* — **not examined** (Limits): the frozen
-  report and keeper legs of "verify pool 10, lot 4" are outside the read set.
+  report and keeper legs of the earlier batch verification (its subject 4)
+  are outside the read set.
   The *mathematics* of the quoted witness type (`r = 2`, `E = K-3`,
   `alpha_1 in (1,2)`, `P_1 - N q^2 < 0`) is independently confirmed in
   Finding F3, so the quotation is at least mathematically consistent.
@@ -212,7 +214,7 @@ Named patterns:
   checked by any author program. The reviewer checked it (byte-equal
   rationals) and recomputed `S_3` independently (keeper L3).
 
-Two neighbouring disciplines (checked under their home pages):
+Two neighboring disciplines (checked under their home pages):
 *overlapping orbits before statistical inference* — **not applicable**: no
 sampled orbit statistics enter the statement; (C)/(D) are exact Haar
 computations and the Monte-Carlo readings are excluded from the claim.
@@ -381,7 +383,7 @@ unsupported by the admitted bytes. The commission did not authorize a new
 sigma_4 computation; none was attempted.
 
 **F3 — The described historic witness type is mathematically sound
-(independently re-derived).** Without reading the pool-10 report, the
+(independently re-derived).** Without reading the batch report, the
 reviewer derived that at `r = 2`, `E_1 = K-3`, the least `d` with
 `alpha_1 > 1` gives `alpha_1 in (1, 2)` and `P_1 - N q^2 < 0` (section (d)),
 matching the card's description "`r = 2`, `E = K-3`, `alpha_1 in (1,2)` with
@@ -471,7 +473,7 @@ antecedent, so the `thresh_ok` leg is not decorative.
 ## Limits
 
 - Not examined (outside the commissioned read set): the card's
-  characterizations of the pool-10 lot-4 verdict as *quotations* of that
+  characterizations of the batch subject-4 verdict as *quotations* of that
   report; the sentences about L718 (`452598119648 of 537027836109` fire) and
   L719; the `verification_record` page; all research-door measurements
   (`4.39` bits, `c in [0.21, 0.47]`, `rho = 0.863744`) which the card

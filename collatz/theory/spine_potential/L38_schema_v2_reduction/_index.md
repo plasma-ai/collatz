@@ -110,7 +110,7 @@ symbol alphabet and its determinacy); the context claims
 [[theory/spine_potential/L28_excursion_obstruction_105/_index|L28]] (schema
 v1 and its emptiness theorems) delimit the scope of the
 special-case conjunct. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- re-derivation of Steps 1-4 and
+fresh-context refutation review -- re-derivation of Steps 1-4 and
 all three doors with hand-verified embedding witnesses; a
 finite-model axiom search realizing structural kills spread across
 (O1), (O2), and (O3) on bad systems against hundreds of passes on a
@@ -121,15 +121,18 @@ witness (an obligation holding with equality at its threshold point,
 failing strictly below it, and rejected under a strict-margin
 misreading); an exact descent-ledger replay of the telescope on real
 orbits; and external mutations of the evidence harness, all caught --
-failed to refute the claim. Two campaign observations are recorded as
+failed to refute the claim. Two review observations are recorded as
 evidence scope, not defects: the filed acceptance witness's chained
 classes are structurally chain-length-1 (an iterate from 3 mod 8
 lands in 1 or 5 mod 8, never back in class), so Step 2's chaining is
-exercised by the campaign's ledger replays rather than by the filed
+exercised by the review's ledger replays rather than by the filed
 witness; and the filed evidence realizes tightness at thresholds
 while below-threshold obligation failure was realized by the
-campaign. No Lean declaration for this claim exists in this tree, and
-no tier is asserted on kernel grounds.
+review. No Lean declaration for this claim exists in this tree, and
+no tier is asserted on kernel grounds. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's load-bearing
@@ -140,7 +143,7 @@ kill of the stratum lands its weight]].
 
 - [x] The reduction proved in [_proof.md](_proof.md): a valid schema-v2
   certificate forces every positive odd integer to reach 1; holding at
-  tier 1 by an independent fresh-context adversarial campaign.
+  tier 1 by an independent fresh-context adversarial review.
 - [x] Scope honesty settled: schema v1 is NOT embedded (two exact witnesses on
   the walled
   [[research/spine_potential/schema_v2_reduction_l38/doors/v1_embedding/_index|v1_embedding]]
@@ -154,7 +157,7 @@ kill of the stratum lands its weight]].
   -- discharge (O1) for some concrete rule-and-partition pair.
 - [ ] Evidence scope (recorded, not defects): the filed acceptance
   witness's classes are chain-length-1, and below-threshold obligation
-  failure is realized by the campaign rather than the filed legs.
+  failure is realized by the review rather than the filed legs.
 
 **Next:**
 

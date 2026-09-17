@@ -1,4 +1,4 @@
-"""121.1 CONVERGE — new work: the G-deviation normal form and the jump filtration.
+"""New work: the G-deviation normal form and the jump filtration.
 
 Statements checked here (all tier-0, candidate proofs; the proofs live in
 NEWWORK.md beside this file, the checks are the falsification harness):
@@ -480,7 +480,7 @@ for a, k in CELLS:
         # closure criterion for a single run
         if (rho(w) % n == 0) != ((pow(G, aa, n) - pow(G, b, n) - 1) % n == 0):
             bad_case += 1
-    # the e=+1 family U=[a,K) with a>0 must be realised by no word at all
+    # the e=+1 family U=[a,K) with a>0 must be realized by no word at all
     if any(aa > 0 and b == k for aa, b in realised):
         bad_case += 1
 check("N6e single-run closure criterion G^a - G^b = 1 (mod N), and the "

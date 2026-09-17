@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/README
-title: L574 pool-4 independent harness
-desc: Rerun instructions and leg inventory for the pool-4 lot-3 harness preserved for L574.
+title: L574 independent verification harness
+desc: Rerun instructions and leg inventory for the batch subject-3 harness preserved for L574.
 tags: []
 sources: []
 created: 2026-07-30T15:47:11Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# L574 pool-4 independent harness
+# L574 independent verification harness
 
 Run every command from the repository root.  Every claim byte is extracted
 from commit `42d65f4366d45736499f7c469a453643ab532b87` with `git archive`;
@@ -68,7 +68,7 @@ env PYTHONDONTWRITEBYTECODE=1 python3 \
 
 The real command exhibits the exact skipped negative-Delta word `(1,)` behind
 the false “both signs” utility note and independently counts 44 actually
-printed PASS rows against the pool report's advertised 34.  The control
+printed PASS rows against the batch report's advertised 34.  The control
 repairs both phrases in memory and must print `CONTROL FLIPPED`.
 
 ## Depth-two sequence-inventory attack
@@ -111,6 +111,9 @@ The commands replay the dependency assessment against the recorded ledger at
 `88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`; no private
 branch is required. The original audit read the then-current author ledger.
 The real attack exhibits both part-(e) failures: L575 is tier 0 in that ledger
-and lot 1 did not pass this batch. The control substitutes an unstaled tier-1,
-`refutation-failed` L575; it must clear the same predicates and print
-`CONTROL FLIPPED`.
+and subject 1 did not pass this batch. The control substitutes an unstaled
+tier-1, `refutation-failed` L575; it must clear the same predicates and print
+`CONTROL FLIPPED`. The checker's expected report headings follow the retained
+report's batch vocabulary (`## Subject 1 — L575`, `## Subject 2 — L573`),
+edited in step with the report under convention 9; in the report as the
+verifier filed it they read `Lot N`.

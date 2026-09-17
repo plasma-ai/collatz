@@ -106,7 +106,7 @@ seconds in quick mode.
 
 **Standing.** Proved by the self-contained arguments in
 [_proof.md](_proof.md), with green machine evidence. Holding at
-tier 1: an independent fresh-context refutation campaign — a
+tier 1: an independent fresh-context refutation review — a
 fresh-implementation realization sweep exhaustive to word length 13 on
 both signs (32764 orbits), a full integer-cycle census verifying (iv) in
 both directions, the product-identity interlock of (v), equality-boundary
@@ -118,6 +118,9 @@ package, not novelty. The pinch-only frontier question — which columns k
 the dead test can and cannot kill, and how per-rung deadness propagates —
 graduated to its own claim,
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46]], records are rungs.
+No record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's package page: the parity-vector
@@ -133,7 +136,7 @@ question graduated to
 - [x] All seven parts proved self-containedly in
   [_proof.md](_proof.md); machine evidence green on every part.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign failed to refute.
+  review failed to refute.
 - [x] The part (vii) bridge minimality-transfer step is re-derived from
   scratch, and its historical provenance defect stands disclosed: any
   future formalization owes that step its own scrutiny, not an inherited

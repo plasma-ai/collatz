@@ -71,4 +71,8 @@ behind spine-growth increments.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The wallb family is the mixed-scale signed-functional program: order-reading
+functionals over future 2-adic depth reads, built to escape the kills that bind
+fixed-finite-atom certificates. Its strata record the candidates admitted
+through the kill-first bar and their verdicts; the live engine is d1, on R_A1 =
+log2 x + (5/24) D3(x), while d2_d3 and d4_d5 are closed.

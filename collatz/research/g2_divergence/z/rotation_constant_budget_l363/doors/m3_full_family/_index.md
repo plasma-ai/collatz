@@ -8,9 +8,11 @@ desc: |
   (offset zero-window run form; the longest-run probe was never
   measured). Quadratic supply certified infeasible on the ladder;
   bypassed for the fence sentence, live for the effective face.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T00:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family

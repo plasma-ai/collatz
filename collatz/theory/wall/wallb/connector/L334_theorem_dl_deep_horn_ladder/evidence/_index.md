@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/verify/_index|verify/]]: Second-route checks for L334 from the wall steward's adversarial
+[[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/verify/_index|verify/]]: Second-route checks for L334 from the independent reviewer's adversarial
 adjudication: leg A re-runs the filed evidence (count pinned);
 leg B (original design) re-verifies DL-0/1/3/4/5 in exact integer
 forms at all 10,709 realized deep anchors from an independent

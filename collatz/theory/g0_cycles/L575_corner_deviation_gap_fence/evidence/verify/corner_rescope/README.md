@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/README
-title: L575 pool-4 verification harness
-desc: Rerun instructions and leg inventory for the pool-4 lot-1 harness preserved for L575.
+title: L575 independent verification harness
+desc: Rerun instructions and leg inventory for the batch subject-1 harness preserved for L575.
 tags: []
 sources: []
 created: 2026-07-30T14:04:31Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# L575 pool-4 verification harness
+# L575 independent verification harness
 
 This harness judges frozen commit
 `42d65f4366d45736499f7c469a453643ab532b87`. Run from the repository
@@ -77,7 +77,7 @@ The fifth route is structurally disjoint from both author legs: the first
 author leg uses `Fraction` plus upward one-step power searches; the second uses
 integer upward one-step searches. This verifier uses no author output and no
 author function, searches exponents by bisection, and enumerates parameter
-ranges in descending order. It also does not reuse the earlier pool’s
+ranges in descending order. It also does not reuse the earlier batch’s
 bit-length cap primitive.
 
 `reproducibility_attack.py` is the secondary verdict-bearing attack exhibit.

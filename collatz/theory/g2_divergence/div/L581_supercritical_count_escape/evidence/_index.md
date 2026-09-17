@@ -23,7 +23,7 @@ updated: 2026-09-09T05:27:28Z
 
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/_index|verify/]]: Verification lane for L581: report.md retains lot 3 of the pooled
+[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/_index|verify/]]: Verification lane for L581: report.md retains subject 3 of the batch
 fresh-context verification at pin bfee10d3 (refuted-as-stated on the
 row whole, the main escape theorem surviving), and the
 statement-correspondence records the fragment's open non-author

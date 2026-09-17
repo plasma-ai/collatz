@@ -15,7 +15,7 @@ checks their finite algebra in Z/2^PREC Z, using only integer arithmetic:
   witnesses (quadratic runs, quadratic gaps, floor((3/2)^i) runs).
 
 The output path is explicit and defaults beside this script, as required by the
-ATTACK evidence contract.  Exit 0 means only that these stated finite checks
+evidence contract.  Exit 0 means only that these stated finite checks
 passed; it is not a proof of the infinite classification.
 """
 

@@ -30,7 +30,7 @@ CAP_NUM, CAP_DEN = 1552, 1000
 
 # L261 Theorem Z certified cells: (rung, L, b0) -> the mechanical prefix of
 # length L is unrealizable as a window word of an integral T-orbit whose window
-# values are <= 2^b0.  Read from the L261 ledger row, this session.
+# values are <= 2^b0.  Read from the L261 ledger row.
 Z_CELLS = [((84, 53), 600, 60),
            ((1054, 665), 2400, 60), ((1054, 665), 4200, 60),
            ((1054, 665), 12000, 60), ((1054, 665), 18000, 60),

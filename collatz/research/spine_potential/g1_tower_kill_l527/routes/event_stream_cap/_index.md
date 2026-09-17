@@ -372,9 +372,9 @@ From this directory after the evidence files are installed:
 ```sh
 python3 evidence/main.py --output-dir /tmp/event-stream-cap-check
 python3 evidence/util/probe_residue_lock.py --output-dir /tmp/event-stream-cap-check
-python3 evidence/wave7_repair_guard.py /tmp/event-stream-cap-wave7.json
-! python3 evidence/wave7_repair_guard.py /tmp/event-stream-cap-strict.json --require-strict-bound
-! python3 evidence/wave7_repair_guard.py /tmp/event-stream-cap-lock.json --accept-lock-as-positive
+python3 evidence/repair_guard.py /tmp/event-stream-cap-wave7.json
+! python3 evidence/repair_guard.py /tmp/event-stream-cap-strict.json --require-strict-bound
+! python3 evidence/repair_guard.py /tmp/event-stream-cap-lock.json --accept-lock-as-positive
 python3 evidence/supply_zero_equality_family.py /tmp/event-stream-cap-family.json
 ! python3 evidence/supply_zero_equality_family.py /tmp/event-stream-cap-family-mut.json --claim-single-point
 python3 evidence/lock_sign_family.py /tmp/event-stream-cap-basin.json

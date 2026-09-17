@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor
 title: Bridge-package verifier harness
 desc: |
   How to run the structurally disjoint reproduction
-  (verify_lot2.py) — reverse radix decoding, homogeneous bit and
+  (verify_tape_anchor_bridge.py) — reverse radix decoding, homogeneous bit and
   pair matrices with direct fixed points, exact rational shortcut
   iteration — and the catalog of inputs that make each leg fail,
   from the bridge-constant mutation to the two-hop ternary
@@ -20,7 +20,7 @@ Run from the repository root (stdlib only, exact `int`/`Fraction`
 arithmetic; about five seconds):
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_lot2.py
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py
 ```
 
 Exit 0 with the printed `LOT2_DISJOINT_REPRO PASS` line is the record; a
@@ -74,6 +74,11 @@ The two mutation controls deliberately exit nonzero (3) when detection
 succeeds:
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_lot2.py --mutation bridge-plus
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_lot2.py --mutation denominator-plus
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py --mutation bridge-plus
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py --mutation denominator-plus
 ```
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`verify_lot2.py` as `verify_tape_anchor_bridge.py`. This is path maintenance
+only, recorded in Git; no check, datum or verdict was edited.

@@ -4,6 +4,8 @@ desc: |
   Doors on the shallow-chain kill: the F-a margin-event gap in the
   all-(n0, r) chain-existence clause (open) and the F-b finite-U
   extension remark (dormant, unclaimed).
+tags: []
+sources: []
 created: 2026-07-24T02:38:12Z
 updated: 2026-09-05T00:54:50Z
 ---

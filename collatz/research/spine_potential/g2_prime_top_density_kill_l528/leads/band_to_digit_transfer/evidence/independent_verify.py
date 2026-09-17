@@ -3,7 +3,7 @@
 
 Written from the dossier STATEMENTS alone (DIGIT_EXTRACTION_LEMMA.md,
 ZERO_RUN_COSET_BRIDGE.md, QUANTITATIVE_CRITERION.md,
-DIAGONAL_ESCAPE_CLASS.md).  It imports nothing from tmp/attack and shares no
+DIAGONAL_ESCAPE_CLASS.md).  It imports nothing from the attack drivers and shares no
 code with the attack drivers.
 
 Sections:

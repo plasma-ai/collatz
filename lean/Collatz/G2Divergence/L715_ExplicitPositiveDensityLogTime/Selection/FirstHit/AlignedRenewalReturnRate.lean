@@ -28,7 +28,7 @@ The second part proves a quantitative return-kernel estimate for aligned
 Geom(2) prefix totals.  Together they bound the complete expected number of
 aligned visits by one fixed constant times the probability of at least one
 visit.  A final weighted wrapper shows that arbitrary nonnegative outer
-weights may be retained fibrewise; no denominator is copied or renormalized.
+weights may be retained fiberwise; no denominator is copied or renormalized.
 
 This is a reference-law theorem.  It does not compare the reference event
 with an endpoint-adaptive actual A5 event.  That joint signed-defect estimate,

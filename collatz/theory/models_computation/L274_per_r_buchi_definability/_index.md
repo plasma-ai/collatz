@@ -169,7 +169,7 @@ lemmas, and all machine instances (r <= 4, both signs) are this
 claim; the uniform-in-r sentence is excluded by construction, and
 PREPEND(r) at general r is a named conjecture routed to the area
 that owns the r >= 7 residual. Holding at tier 1: an independent
-fresh-context verification campaign, frozen before author contact,
+fresh-context verification pass, frozen before author contact,
 verified Lemma REG against backward-walk simulation on 23,872
 word/sign pairs at r <= 5 and E <= 22 — beyond the committed grid
 — with zero mismatches, re-derived R-a, R-b, TWIN-DISJ, the
@@ -187,14 +187,17 @@ cycles as exactly the witnesses, re-derived every _proof.md section-9
 figure, and caught all four planted mutations. Its census also
 established that the walk clause's oddness check is dead code —
 the fact now recorded in the statement parenthetical. No Lean
-declaration is planned for this claim.
+declaration is planned for this claim. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): Lemma REG with the
   load-bearing register equality and both convention pins, plus the
   companion lemmas R-a, R-b, TWIN-DISJ, and CYC-A.
-- [x] Tier 1: an independent frozen fresh-context campaign verified
+- [x] Tier 1: an independent frozen fresh-context review verified
   Lemma REG on 23,872 pairs beyond the committed grid, rebuilt the
   deciders in a different architecture reproducing the minimized
   counts exactly, confirmed all eight prepend equalities uncapped,

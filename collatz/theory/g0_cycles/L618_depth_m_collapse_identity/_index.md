@@ -53,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L372, L375]
 created: 2026-07-30T02:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity
@@ -81,7 +81,7 @@ four-bit margin, the (14,11) wall). Independent 135-pair exact
 re-derivation GREEN, zero exceptions.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L618 size-law
-addendum (pool 8, lot 5, frozen pin 5204a79c) — refuted-as-stated
+addendum (batch subject 5, frozen pin 5204a79c) — refuted-as-stated
 for two independent reasons (the undefined F-cap inventory; the
 proof's consumption of the inadmissibly graded L618(ii) row), with
 the two-sided size law, all 135 exact rows, and every licensed
@@ -96,7 +96,7 @@ identity package. No tier is asserted.
 gcd(rho_j, D_j) = 1]] to the proof dossier; apart from that and the
 L372(iii) import, everything is proved inside the dossier.
 
-**Roadmap.** The pooled fresh-context verification (report of record
+**Roadmap.** The batch fresh-context verification (report of record
 at `evidence/verify/report.md`) returned
 refuted-as-stated on part (e) alone — L337 (tier 0) was a declared
 load-bearing premise (N1/N2/N6) and depends_on omitted L372 while the
@@ -108,7 +108,7 @@ cross-conductor divisor law are now proved inside the dossier (proof
 sections 1 and 4; N1 was already local), depends_on = [L372, L375],
 L337 demoted to prior-occurrence lineage throughout. Keeper harness:
 evidence/verify/ (the reviewer's frozen-pin instrument — it grades
-the frozen pin and correctly keeps firing there). The later pooled
+the frozen pin and correctly keeps firing there). The later batch
 corner re-verification returned: REFUTED-AS-STATED (its L618 section,
 `evidence/verify/corner_rescope_report.md`) —
 "The self-containment repair is exact ... All four mathematical
@@ -122,7 +122,7 @@ the distinct cross-check — a successor tier-0 statement, not an
 upgrade; the fifth-route survival is the re-verification's finding,
 citable as the report's, never a tier. Open acts: the size-law
 addendum is FILED against the repaired statement
-(size_law_addendum.md beside the proof, candidate tier 0); its pooled
+(size_law_addendum.md beside the proof, candidate tier 0); its batch
 non-author audit returned refuted-as-stated (frozen pin 5204a79c — see
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:
 the undefined F-cap inventory and the inadmissible L618(ii) consumption

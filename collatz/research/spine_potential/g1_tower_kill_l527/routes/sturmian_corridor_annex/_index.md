@@ -73,7 +73,7 @@ Mahler method (Mahler's treatment of the Hecke-Mahler series;
 Loxton-van der Poorten; Adamczewski-Faverjon; p-adic variants exist).
 The unipotent obstruction that blocks the quasi-polynomial tower does
 not apply here. Library check precedes any web fetch
-(library/_index.md/ first).
+(library first).
 
 ## Posed sub-problems (the route's work, in order)
 
@@ -104,7 +104,7 @@ not apply here. Library check precedes any web fetch
   Mahler treatment appears to live in positive characteristic, and no
   2-adic-point analog of the Nishioka-type value statement has been
   confirmed in print; a citation that does not survive this check
-  moves B2 from library/_index.md work to new mathematics.
+  moves B2 from library work to new mathematics.
 
 ## B3: the candidate witness (tier 0; verification owed)
 

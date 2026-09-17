@@ -1,13 +1,13 @@
 """Evidence entry point for L690 (keyhole ladder rigidity).
 
-The claim's machine checks are the rigidity lead's exhaustive certificates;
+The claim's machine checks are the exhaustive certificates of this claim's
+derivation, under
+collatz/theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/;
 this dispatcher runs them in place, with real exit codes:
 
-  keyhole_ladder_rigidity/evidence/main.py            the rigidity
-      certificate (single-rung fiber law, ladder interval, exhaustive
-      residue rings at its stated moduli);
-  keyhole_ladder_rigidity/evidence/mutation_audit.py  the planted-mutation
-      audit, which must fail closed.
+  main.py            the rigidity certificate (single-rung fiber law,
+      ladder interval, exhaustive residue rings at its stated moduli);
+  mutation_audit.py  the planted-mutation audit, which must fail closed.
 
 Exits 0 iff both exit 0.  Stdlib only; exact integers.
 """
@@ -41,7 +41,7 @@ def main() -> int:
         if name == "mutation_audit.py":
             argv += ["--output",
                      os.path.join(tmpdir, "mutation_results.json")]
-        print(f"== running keyhole_ladder_rigidity/evidence/{name} ==",
+        print(f"== running derivation/evidence/{name} ==",
               flush=True)
         rc = subprocess.run(argv, cwd=lead, env=env).returncode
         print(f"== {name} exit {rc} ==", flush=True)

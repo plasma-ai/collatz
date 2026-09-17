@@ -1263,7 +1263,6 @@
     "strict_regime": "g=1, m'<=m, and d' in {floor(d log2 3), ceil(d log2 3)}"
   },
   "representative_failures": [],
-  "stamp": "3.5",
   "status": "PASS",
   "v3_shorthand_counterexamples": [
     {

@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T12:21:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/evidence
@@ -20,11 +20,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/evidence/main.py|main.py]]: ...
 
-[[research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/evidence/requirements.lock|requirements.lock]]: ...
-
 ***
 
-Quick rerun from the repository root:
+Standard library only; no third-party dependency. Quick rerun from the
+repository root:
 
 ```sh
 python collatz/research/g2_divergence/exact_factorization_l393/leads/wave_minima_sunit_count/evidence/main.py \

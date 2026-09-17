@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The universal crossing-collision law and friends.
 
-Checks N1-N4 of tmp/converge/NEW_WORK.md.  Exact integer arithmetic, stdlib only.
+Checks N1-N4 of the universal_crossing_collision page.  Exact integer arithmetic, stdlib only.
 Controls at the end: each mutates the actual predicate and must flip a check.
 
   N1  gcd(u_nu, u_mu) | oddpart(N(U)),  N(U) = S(U) + 2^n - 3^f, for EVERY pair

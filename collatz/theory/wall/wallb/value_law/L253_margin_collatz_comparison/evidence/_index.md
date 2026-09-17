@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/verify/_index|verify/]]: Second-route checks for L253 from the wall steward's adversarial
+[[theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/verify/_index|verify/]]: Second-route checks for L253 from the independent reviewer's adversarial
 adjudication: leg A reproduces the load-bearing numerics on WIDER
 fences (loop-iff census to q <= 201 both signs, append law WALKED
 letter-for-letter on 104 chains, corner family t = 1..16, ladder

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact evidence for the (x+5)-coordinate depth-2 run law (125.1 CONVERGE).
+"""Exact evidence for the (x+5)-coordinate depth-2 run law.
 
 Claims tested, exhaustively over a census of corner-confined chains:
 

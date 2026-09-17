@@ -215,7 +215,7 @@ constraint builds on]].
 The two statement repairs above are repairs of WORDING relative to an
 earlier form of the claim; the mathematics proved here is the corrected
 form, and nothing in this corpus consumes the refuted readings. Holding
-at tier 1: an independent fresh-context refutation campaign -- the
+at tier 1: an independent fresh-context refutation review -- the
 statement audited clause-by-clause against the row of record with the
 two declared repairs given the hardest scrutiny, the proof re-derived
 hostilely part by part, the evidence mutation-tested for teeth, and
@@ -224,10 +224,13 @@ inequality instantiated on real orbit segments across three floors with
 exact-arithmetic near-violation checks; adversarially tight Cap-2
 packings; realization stress past the evidence's word-length cap; the
 properness mechanism verified independently) -- failed to refute the
-claim. The campaign's one precision finding, a prose-only reliance of
+claim. The review's one precision finding, a prose-only reliance of
 the properness step on another claim's expanding-word analysis, is
 repaired: the proof now carries the two-line residue-class witness
-inline and consumes nothing beyond its declared dependencies.
+inline and consumes nothing beyond its declared dependencies. No record of
+that verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

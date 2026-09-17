@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Firing controls for the Lot 5 table legs."""
+"""Firing controls for the Subject 5 table legs."""
 
 from __future__ import annotations
 

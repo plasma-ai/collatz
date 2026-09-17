@@ -147,7 +147,7 @@ record: the row carries the chi-completeness content (part (a));
 part (b) folds in the old truncation-exactness companion content
 of the same lane, and this sentence declares that fold.
 
-Holding at tier 1: an independent fresh-context refutation campaign -- part (a)
+Holding at tier 1: an independent fresh-context refutation review -- part (a)
 matched clause-by-clause to the row of record and part (b) audited as a faithful
 fold of the old truncation-exactness content including the quarantined
 conditional margin, every load-bearing step re-derived hostilely (the
@@ -158,7 +158,7 @@ by hand), both evidence modes green at documented runtimes with criterion-only
 enumeration re-verified by exact orbit simulation, a real negative control, and
 red mutation probes, and an original fresh-c attack -- the filed claim
 quantifies over ALL odd c but the evidence exercises only three moduli, so the
-campaign attacked eleven fresh moduli (composite and 3-divisible c included) at
+review attacked eleven fresh moduli (composite and 3-divisible c included) at
 depths scaled to the widening window, covering 59 hit-rotations on
 gcd(|c|, |d|) > 1 cells, with forward realization, necklace closure, a
 criterion-free converse sweep, and a sweep-miss leg -- failed to refute the

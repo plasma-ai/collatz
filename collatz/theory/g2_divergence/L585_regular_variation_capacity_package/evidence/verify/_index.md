@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify
 
 [[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/_index|..]]
+
+[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/disjoint_verifier.py|disjoint_verifier.py]]: ...
 
 [[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/grading_contract_check.py|grading_contract_check.py]]: ...
 
@@ -20,33 +22,37 @@ fresh-context pass covering clauses 2a--2d: per-claim contract
 verdicts, the mechanical checker's rerun command against the
 committed report, and the verdict inventory.
 
-[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py|lot2_independent.py]]: ...
-
 [[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete independent verification report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete independent verification report on the two subjects frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 
 ***
 
-`lot2_independent.py` is the frozen verifier-authored leg.  Run the
+`disjoint_verifier.py` is the frozen verifier-authored leg (its checks
+unchanged; the batch vocabulary of its docstring edited under convention 9).
+Run the
 mechanically specialized shared driver `main.py`.  Third-party pins are in
 `assets/requirements.txt`.
 
 `grading_record.md` is the commissioning chain's report-contract grading
 record for the pass that covered clauses 2a--2d.
 `grading_contract_check.py` is its mechanical checker; its rerun command is
-inside the record.
+inside the record. The checker's expected section headings and leg file
+names follow the retained report's batch vocabulary and leg names, edited
+in step with the report under convention 9; in the report as the verifier
+filed it, the headings read `Lot N` and the two legs carry their pre-rename
+file names.
 
-The shared [report.md](report.md)'s Lot 1 subject is preserved verbatim in
+The shared [report.md](report.md)'s Subject 1 artifact is preserved verbatim in
 [L586's frozen obstruction_draft.md](../../../../wall/foundations/L586_recorded_transport_pair_form/evidence/verify/assets/frozen_subject/obstruction_draft.md);
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/_index|L586's verification index records its source provenance and unrecovered scratch-check limitation]].
 This archive concerns the D1–D3 component verdicts. L585's tier-1 warrant
-rests on Lot 2 clauses 2a–2d, as recorded in
+rests on Subject 2 clauses 2a–2d, as recorded in
 [verification_record.md](../../verification_record.md).
 
 The report is the verifier's document, edited in place under
 convention 9: its header block names the verifier and the author branch
-by role, names the lot-1 artifact by its retained copy under L586's
+by role, names the subject-1 artifact by its retained copy under L586's
 verification home, and its adopted-leg paths and rerun commands are
 written at the legs' present paths; the pinned commit, read sets,
 findings and verdicts are unchanged.

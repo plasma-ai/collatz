@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Run the preserved independent lot-2 verification leg.
+"""Run the preserved independent subject-2 verification leg.
 
 The verifier-authored checker is frozen from the independent fresh-context
-verifier that audited the lots pinned at ``000f274e``.  This
+verifier that audited the subjects pinned at ``000f274e``.  This
 claim-specific driver is new plumbing only; it does not alter the checks.
 """
 
@@ -32,14 +32,14 @@ def main(argv: list[str] | None = None) -> int:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     command = [
         sys.executable,
-        str(HERE / "lot2_independent.py"),
+        str(HERE / "disjoint_verifier.py"),
         "--dps",
         str(args.dps),
         "--resolvent-terms",
         str(args.resolvent_terms),
     ]
     completed = subprocess.run(command, capture_output=True, text=True)
-    log = args.output_dir / "lot2_independent.log"
+    log = args.output_dir / "disjoint_verifier.log"
     log.write_text(completed.stdout + completed.stderr)
     sentinel = "LOT 2 STRUCTURALLY DISJOINT ASSERTIONS PASSED"
     passed = completed.returncode == 0 and sentinel in completed.stdout
@@ -56,7 +56,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         + "\n"
     )
-    print(f"preserved lot-2 verifier: {'PASS' if passed else 'FAIL'}")
+    print(f"preserved subject-2 verifier: {'PASS' if passed else 'FAIL'}")
     print(f"log: {log}")
     print(f"results: {result}")
     return 0 if passed else 1

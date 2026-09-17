@@ -44,7 +44,7 @@ pullback flips its actual conclusion (that the run anchor is pd) rather than a
 clause that holds trivially, because a control that cannot fail is worse than no
 control at all.
 
-Standard library/_index.md only, integers only, no floating point, deterministic, under a
+Standard library only, integers only, no floating point, deterministic, under a
 second. Exit 0 iff the naive bridge is falsified, the pullback and clearance
 checks pass, the quoted census reproduces, and both controls fail as designed.
 

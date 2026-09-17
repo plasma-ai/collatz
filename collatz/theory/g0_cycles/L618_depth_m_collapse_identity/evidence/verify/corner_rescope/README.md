@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/README
-title: L618 pool-4 independent harness
-desc: Rerun instructions and leg inventory for the pool-4 lot-4 harness preserved for L618.
+title: L618 independent verification harness
+desc: Rerun instructions and leg inventory for the batch subject-4 harness preserved for L618.
 tags: []
 sources: []
 created: 2026-07-30T17:08:50Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# L618 pool-4 independent harness
+# L618 independent verification harness
 
 Run every command from the repository root. Claim bytes are read only from
 frozen commit `42d65f4366d45736499f7c469a453643ab532b87`. The dependency leg's
@@ -47,7 +47,7 @@ env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   --controls
 ```
 
-This route imports no author or pool-3 verifier code. It derives the
+This route imports no author or earlier batch's verifier code. It derives the
 continued-fraction prefix from an exact rational enclosure of
 \(\log 3/\log 2\), evaluates \(\rho\) right-to-left, constructs transfer
 coefficients by \(2\times2\) matrices, generates path matchings by combinations

@@ -1,8 +1,8 @@
 ---
 name: theory/g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_record
-title: Terminating-tape quantifier audit — steward-filed record (ungraded)
+title: Terminating-tape quantifier audit — reviewer-filed record (not graded)
 desc: |
-  A steward-filed, UNGRADED verdict on the commissioned sub_kappa
+  A reviewer-filed, not graded verdict on the commissioned sub_kappa
   subject and its plausible referent, L601's terminating-tape
   quantifier surfaces: refuted-as-stated — the name resolves to no
   pinned object, "pd times recur" accepts a singleton inventory, and
@@ -16,12 +16,12 @@ created: 2026-08-04T23:27:19Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Terminating-tape quantifier audit — steward-filed record (ungraded)
+# Terminating-tape quantifier audit — reviewer-filed record (not graded)
 
-**Standing: steward-filed, UNGRADED.** An isolated fresh-context
-verify steward filed this verdict at commit
+**Standing: reviewer verdict filed; not graded; no tier asserted.** An
+isolated fresh-context reviewer filed this verdict at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
-on it, so it stands at steward-filed standing only — never as an
+on it, so it stands at reviewer-filed standing only — never as an
 accepted grade. No tier move; the L601 row stands as the ledger states
 it.
 
@@ -55,7 +55,7 @@ L527/L529 are not premises of this card; under a literal reading of
 L601's `depends_on` list, the dependency leg would fail because both
 are open.
 
-The steward's instruments are adopted beside this record:
+The reviewer's instruments are adopted beside this record:
 `subkappa_check_quantifiers.py` (independent exact leg — residue-first
 enumeration, structurally disjoint from the author's affine bit-lift;
 green on the live tree) and `subkappa_audit_author_gating.py` (the

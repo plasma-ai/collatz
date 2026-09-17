@@ -179,7 +179,7 @@ families as cycle certificates), and
 each cited inline at its point of use; consequence-grade consumption
 stays out of the dependency block by the row's own convention. The
 claim holds at tier 1: an independent fresh-context refutation
-campaign matched the filed statement clause-for-clause; re-derived
+review matched the filed statement clause-for-clause; re-derived
 the proof by hand (Lemma R ray-root uniqueness, Lemma B absorption
 and grid step, the stopped-forest tilted-weight induction with one
 grid unit genuinely spent, small-x window closure, the ceiling
@@ -190,7 +190,7 @@ inside the claimed bracket both gauges, an exact adversarial DP
 minimizing the frontier count over ALL per-node lift policies
 (meeting the theorem's demand at all 18 root classes through
 h_x = 20000), and boundary probes reproducing the detached-audit
-record -- that failed to refute the claim. The campaign's harness is
+record -- that failed to refute the claim. The review's harness is
 preserved verbatim as
 [[theory/g2_divergence/bx/L130_windowed_level3_engine/evidence/verify/_index|verify]]
 evidence.

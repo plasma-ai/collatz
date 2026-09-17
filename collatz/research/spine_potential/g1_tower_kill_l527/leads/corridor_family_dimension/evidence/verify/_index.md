@@ -11,18 +11,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify
 
 [[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/_index|..]]
 
-[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify/verify_lot3.py|verify_lot3.py]]: ...
+[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify/verify_density_law.py|verify_density_law.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify/verify_lot4.py|verify_lot4.py]]: ...
+[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify/verify_desert_word.py|verify_desert_word.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify/verify_lot5.py|verify_lot5.py]]: ...
+[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify/verify_dimension_floor.py|verify_dimension_floor.py]]: ...
 
 ***
 
@@ -36,7 +36,7 @@ a new leg). Each is stdlib-only, imports no author evidence module, and
 decides every structural verdict in exact integers or
 `fractions.Fraction`. Run each directly; exit 0 = green.
 
-- `verify_lot3.py` — LEMMA A's control family, THEOREM B's free-bit
+- `verify_dimension_floor.py` — LEMMA A's control family, THEOREM B's free-bit
   arithmetic, and COROLLARY C's residue isometry rebuilt: greedy cell
   counts by monotone binary search, pd by a full suffix scan inspecting
   every future position, the prefix-count claim by exhaustive
@@ -44,14 +44,14 @@ decides every structural verdict in exact integers or
   and levelwise round trips on own-seed words (seed `33527106`). Named
   red input `--phi1=110` (a non-isolated-ones cell, breaking LEMMA A's
   hypothesis) must exit nonzero at `cell-zone-run`.
-- `verify_lot4.py` — the `DIV*` density law's sharpness decided by
+- `verify_density_law.py` — the `DIV*` density law's sharpness decided by
   exact integer power comparisons at every position (no float density,
   no burn-in), the covering bound re-proved as a two-step exact
   `Fraction` chain on an own grid, THEOREM D's admissibility reduced to
   the exact integer comparison `3^(3c+2l) < 2^(5l)` and cross-checked
   at 50 digits, the least-admissible-depth column re-derived. Named red
   input `--criterion-shift=1`.
-- `verify_lot5.py` — the desert word `w_D` rebuilt from the pinned
+- `verify_desert_word.py` — the desert word `w_D` rebuilt from the pinned
   prose rule alone, runs-encoded through block 12 with exact
   big-integer/`Fraction` arithmetic, corroborated by a literal
   64,570,081-letter prefix through the block-5 anchor whose pd scan is

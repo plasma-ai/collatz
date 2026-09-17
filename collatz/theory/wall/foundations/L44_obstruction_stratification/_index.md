@@ -204,7 +204,7 @@ and the t <= 2 interior box, the v = 1 frequency bracket at log2(4/3), the
 alphabet-box boundaries at W = 1, 2, the crash witness (100)^inf, cylinder
 tightness mod 2^{E+1}, and the congruence-lifted shadow integer following
 s(alpha) inside the exact linear envelopes. Holding at tier 1: an independent
-fresh-context refutation campaign re-derived (i)-(vi) by hand — the per-term
+fresh-context refutation review re-derived (i)-(vi) by hand — the per-term
 affine coefficients, the odd-denominator/Z_2 uniqueness, the suffix multipliers
 M/2, 3M/4, 9M/8 with suffix-code block distinctness, the cylinder modulus
 2^{E+1}, the Sturmian telescope with both induction steps, the alphabet boxes,
@@ -225,7 +225,10 @@ period — rational cycles are permanently non-integer. The layering with
 [[theory/wall/foundations/L45_depth2_reentry_forcing/_index|L45]] is acyclic from both
 ends: this proof consumes L45 only at the (v)(D) tightness target (the constant
 re-derived on-page), the negation-conjugacy definition, and the (v,t)
-dictionary, while L45's proof consumes this claim nowhere.
+dictionary, while L45's proof consumes this claim nowhere. No record of that
+verification (revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 ## Roadmap
 
@@ -233,7 +236,7 @@ dictionary, while L45's proof consumes this claim nowhere.
   infiniteness with the atlas caveat, the discrepancy identity
   M(w) = 6^{D(w)} with the marginal Sturmian stratum, and the
   two-regime theorem with exact envelopes and alphabet boxes.
-- [x] Holding at tier 1 — a fresh-context campaign re-derived
+- [x] Holding at tier 1 — a fresh-context review re-derived
   (i)-(vi) by hand, re-ran the evidence green with both planted
   mutants caught, and pressed three attack legs (including the
   integer-cycle inventory through period 18) without refutation.

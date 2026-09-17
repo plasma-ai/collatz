@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses/evidence
@@ -17,8 +17,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses/evidence/FORMULATION|FORMULATION]]: The P3 formulation frozen before execution; P/Q notation repair recorded.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses/evidence/output.json|output.json]]: ...
-
 [[research/g1_tower/shared_break_ledger_l428/leads/one_injection_two_dresses/evidence/probe.py|probe.py]]: ...
 
 ***
@@ -26,5 +24,5 @@ updated: 2026-09-05T00:54:50Z
 The pack freezes its formulation before execution: FORMULATION states
 P3 as tested, probe.py checks the odd-bank and even-bank identities
 and the W-tameness/bank-floor equivalence with Fractions only, and
-output.json records the counts. Both mutation controls must fire on
-their one-step witnesses for a run to count.
+prints the counts as JSON. Both mutation controls must fire on their
+one-step witnesses for a run to count; no run output is committed.

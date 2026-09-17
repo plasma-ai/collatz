@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/harness/README
 title: L568 independent attack harness
-desc: Rerun and negative-control recipe for the pool2 lot-4 identity-attack leg verify_l568.py kept in this directory.
+desc: Rerun and negative-control recipe for the earlier batch's subject-4 identity-attack leg verify_l568.py kept in this directory.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z

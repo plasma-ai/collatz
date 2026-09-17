@@ -113,10 +113,14 @@ calibrates hypothesis design downstream: any nondegeneracy input to a
 counting argument must be anchored to the cycle equation (or its sign
 structure) rather than to cycle-shaped data, since the latter admits
 the explicit degenerate families cataloged here.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 an independent census and subsum recount reproducing all 8 + 27 box
 solutions with exact tie sets, sign swap, and min-subsum floor, plus
-twin, valuation, and k = 1 boundary legs -- failed to refute the claim.
+twin, valuation, and k = 1 boundary legs -- failed to refute the
+claim. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 **Literature.** [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/theorem_1_1|The s-unit
 shelf's Evertse-Schlickewei-Schmidt card holds the uniform counting
@@ -133,7 +137,7 @@ any S-unit counting route over cycle equations must consume]].
 - [x] Both parts proved, k-uniform and twin-symmetric, by two
   independent proofs (sign; sign-blind valuations); evidence green
   in exact integer arithmetic.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived.
 
 Closed -- nothing open; the quantitative floor is tight at k = 1,

@@ -30,7 +30,7 @@ throughout, the index never computed a priori.
 
 One lead stands on this claim, open: the twin-calibrated audit of the
 published Fredholm-index bound on cycle count -- the one quantitative
-operator-theoretic claim adjacent to G0 held in the corpus library/_index.md and
+operator-theoretic claim adjacent to G0 held in the corpus library and
 consumed nowhere. It sits beside the operator-Fredholm promotion door,
 which prices the operator program but carries no audit of this bound;
 either audit outcome is corpus fuel, an attack point or a recorded

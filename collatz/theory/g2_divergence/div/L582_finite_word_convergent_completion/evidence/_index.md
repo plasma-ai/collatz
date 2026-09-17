@@ -21,7 +21,7 @@ updated: 2026-09-17T09:33:17Z
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/_index|verify/]]: The corpus-local adoption bundle for L582's verification record:
-the pooled fresh-context verification's independent keeper leg (verify_l582.py,
+the batch fresh-context verification's independent keeper leg (verify_l582.py,
 residue-first cylinders + BSGS discrete logs + closed-form D3
 tail; verdict refutation-failed over all 2,036 nonzero words
 through length 10) with its exact witness table
@@ -37,7 +37,7 @@ Run from the repo root:
 python3 collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/main.py
 ```
 
-Standard library/_index.md only; exact integer arithmetic throughout; exit 0 with
+Standard library only; exact integer arithmetic throughout; exit 0 with
 two `[PASS]` lines and `all L582 checks passed` = green.
 
 **Legs.**
@@ -56,7 +56,7 @@ two `[PASS]` lines and `all L582 checks passed` = green.
   maximal proper-divisor powers (3^{O-1} and 2·3^{O-2}) miss 1,
   mod 3^O.
 - **Independent verify leg (non-author, preserved runnable):**
-  `verify/verify_l582.py`, the adopted keeper leg of the pooled
+  `verify/verify_l582.py`, the adopted keeper leg of the batch
   verification, with its exact witness
   table `verify/completion_table.jsonl` and a self-contained in-repo
   rerun recipe on

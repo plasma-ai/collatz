@@ -322,8 +322,6 @@ def section_e() -> dict:
 
 def main() -> int:
     result = {
-        "stamp": "167.1",
-        "seat": "RESOLVE",
         "A_renewal": section_a(),
         "B_steering": section_b(),
         "C_twin": section_c(),

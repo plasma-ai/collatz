@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/spine_potential
@@ -75,7 +75,7 @@ potential family itself survives. Proved; map: Syr.
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315_reaching_one_iff_kills/]]: L315 (reaching-one iff): the charter conjecture is equivalent to
 the conjunction of the three kills -- G0 (no nontrivial T-cycles,
 L526), G1 (tower kill, L527), and G2' (top-density kill, L528).
-The campaign's three-front decomposition as one claim; the
+The program's three-front decomposition as one claim; the
 equivalence is kernel-proved (`Collatz.L315.claim`, tier 2) while
 all four component targets stay open. Proved; map: C/T.
 

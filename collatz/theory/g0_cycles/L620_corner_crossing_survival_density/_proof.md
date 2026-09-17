@@ -67,7 +67,7 @@ rational with denominator dividing `3^{E_ν}` — and
 `β_ν − q^r < 2^{D_ν} − 1`.)
 
 *(A former corollary claiming the corner-cell certificate at bounded
-depth is exactly `α_ν > 1` was removed by the pooled verification's
+depth is exactly `α_ν > 1` was removed by the batch verification's
 exact counterexample: `E_ν = j_ν − r` is unbounded at bounded depth —
 the witness takes `E ≈ 2.06·10^{20}`, and `2.71·E` dwarfs `K − r`, not
 the reverse. The conditional implication above is the surviving form.)*

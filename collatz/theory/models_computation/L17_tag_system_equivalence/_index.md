@@ -125,7 +125,7 @@ n = 1 case; those are this claim's own pinning, credited as such in Remark 1 of
 the proof.
 This is not a proof dependency: the exact word inventories, first arrivals
 and composition are supplied by the self-contained argument here. Machine evidence green in
-both modes. Holding at tier 1: an independent fresh-context refutation campaign
+both modes. Holding at tier 1: an independent fresh-context refutation review
 ran its own raw 2-tag simulator (list-plus-head-pointer semantics, distinct from
 the author engine) word-by-word to n <= 2000 with per-step invariants,
 re-checked the composition clause to n <= 1000 plus the classical flyers, and
@@ -135,7 +135,9 @@ matched at all three declared joints and the statement carries the old row
 without deviation. The refutation program run to ground against the claim is
 recorded at the
 [[research/models_computation/tag_system_equivalence_l17/doors/refute_the_simulation/_index|refute_the_simulation]]
-door.
+door. No record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Kernel surface.** The Lean triple `Collatz.L17.statement` /
 `Collatz.L17.claim` (module
@@ -168,7 +170,7 @@ n = 7 (11 shortcut iterates vs 16 charter iterates to 1).
 - [x] Proved by the self-contained argument in
   [_proof.md](_proof.md) (De Mol's simulation re-derived in full for
   the exact inventory, conventions, and counts); holding at tier 1
-  (independent fresh-context campaign with its own raw simulator,
+  (independent fresh-context review with its own raw simulator,
   matched at all three declared joints, interleaving checked to
   n = 200,000).
 - [x] Machine evidence green in both modes, with mutation

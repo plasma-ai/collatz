@@ -138,7 +138,7 @@ def run_author_evidence(repo_root: Path) -> tuple[int, str]:
         "git archive failed: "
         + archived.stderr.decode("utf-8", errors="replace").strip(),
     )
-    with tempfile.TemporaryDirectory(prefix="l575_pool4_author_") as temp:
+    with tempfile.TemporaryDirectory(prefix="l575_independent_author_") as temp:
         extraction = Path(temp)
         safe_extract_claim(archived.stdout, extraction)
         evidence = extraction / CLAIM_PATH / "evidence"
@@ -370,7 +370,7 @@ def main() -> int:
     repo_root = args.repo_root.resolve()
     require((repo_root / ".git").exists(), f"not a worktree root: {repo_root}")
 
-    print(f"L575 POOL4 HARNESS pin={PIN}")
+    print(f"L575 INDEPENDENT HARNESS pin={PIN}")
     print("ARITHMETIC independent legs: exact Python integers; no float verdicts")
     print(f"REPOSITORY {repo_root}")
 
@@ -402,7 +402,7 @@ def main() -> int:
     run("leg5_reverse_bisection_core", core_caps_leg)
 
     if not all(real_results):
-        print("L575 POOL4 HARNESS: REAL-LEG FAILURE")
+        print("L575 INDEPENDENT HARNESS: REAL-LEG FAILURE")
         return 1
 
     if args.controls:
@@ -445,11 +445,11 @@ def main() -> int:
             ),
         ]
         if not all(controls):
-            print("L575 POOL4 HARNESS: DECORATIVE/ERRORED CONTROL")
+            print("L575 INDEPENDENT HARNESS: DECORATIVE/ERRORED CONTROL")
             return 1
-        print("L575 POOL4 HARNESS: ALL FIVE PLANTED CONTROLS FLIPPED")
+        print("L575 INDEPENDENT HARNESS: ALL FIVE PLANTED CONTROLS FLIPPED")
 
-    print("L575 POOL4 HARNESS: ALL FIVE REAL LEGS PASS")
+    print("L575 INDEPENDENT HARNESS: ALL FIVE REAL LEGS PASS")
     return 0
 
 

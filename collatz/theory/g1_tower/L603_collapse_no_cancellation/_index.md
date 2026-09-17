@@ -183,7 +183,7 @@ consequence above).
 
 Proved, tier 0 — author-recorded; candidate proof (elementary, three
 steps). The card's earlier three-step v₃ proof was REFUTED by the
-pooled verification pass: its step-2 valuation identity is false
+batch verification pass: its step-2 valuation identity is false
 (`v₃(1 − 2^{e_s}) = 1` at `e_s = 2`), and steps 2–3 died with it. The
 proof on the card is the reviewer's 2-adic replacement, verified by
 three author-side passes (a walk plus an independent full-depth

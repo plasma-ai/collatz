@@ -236,12 +236,15 @@ prime factor of D(g) is not improved by (ii) (mass, not max). The
 mirrored window has its own q0 by the same method; it is not
 computed here because no consumer exists. No Lean declaration for
 this claim exists in this tree.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 an independent cyclotomic battery (polynomial-coefficient route against
 the Mobius quotient, 326 classified instances, the theta-form probed at
 the exact max-admissible rational and both theta <= 0 corners), a
 300-bit floor-structure re-derivation, and an ln2-free beta0 enclosure
--- failed to refute the claim.
+-- failed to refute the claim. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

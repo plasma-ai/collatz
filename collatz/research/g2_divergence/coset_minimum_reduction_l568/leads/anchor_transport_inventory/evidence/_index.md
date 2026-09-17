@@ -29,7 +29,7 @@ bare_spine_composition's verify surface.
 
 ***
 
-Exact standard-library/_index.md integer arithmetic throughout; no floating-point
+Exact standard library integer arithmetic throughout; no floating-point
 value decides any verdict, and every check is exit-determining.
 
 - `util/collision_census.py` -- (i) the three-field coordinate on 19360

@@ -181,7 +181,9 @@ clause by clause. Nothing here closes the cycle face: the unbalanced
 middle between the two dead ends is nonempty as a word class, and
 closing it is downstream work that RC-0 prices but does not
 perform. The claim holds at tier 1 by independent adversarial
-verification.
+verification. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 The corner cell (K, N) = (205632218873398596256,
 325919355854421968365) and its window constants are certified on

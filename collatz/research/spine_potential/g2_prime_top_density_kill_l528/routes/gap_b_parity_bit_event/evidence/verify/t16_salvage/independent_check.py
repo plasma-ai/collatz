@@ -144,7 +144,7 @@ def count_path(counts: list[int]) -> list[int]:
     return depths
 
 
-def run(run_stamp: str) -> dict[str, object]:
+def run() -> dict[str, object]:
     words = forecast_checks = 0
     min_top_gap: Fraction | None = None
     mutation_witnesses = {"shift_deposit": False, "drop_initial_one": False,
@@ -218,7 +218,6 @@ def run(run_stamp: str) -> dict[str, object]:
 
     return {
         "status": "PASS",
-        "run_stamp": run_stamp,
         "scope": "finite exact shared-nothing checks; no infinite conclusion",
         "prefix_words": words,
         "forecast_checks": forecast_checks,
@@ -243,12 +242,11 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path,
                         default=Path(__file__).with_name("independent_output.json"))
-    parser.add_argument("--run-stamp", default="unstamped")
     args = parser.parse_args()
-    report = run(args.run_stamp)
+    report = run()
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
-    print(f"[{args.run_stamp}] T16 INDEPENDENT CHECK PASS: "
+    print("T16 INDEPENDENT CHECK PASS: "
           f"words={report['prefix_words']} forecast={report['forecast_checks']} "
           f"teeth={sum(report['mutation_witnesses'].values())}")
     return 0

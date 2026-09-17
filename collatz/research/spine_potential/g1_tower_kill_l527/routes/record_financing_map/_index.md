@@ -156,7 +156,7 @@ is a gap.
    break-ledger-rate ground. Fence additions (the same gap read from the
    financing side; the reconciliation of record): the SUST instrument is
    sufficient-not-equivalent (the sandwich on
-   [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]);
+   [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]]);
    the tape lane is walled past bitlength
    ([[research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/_index|tape_bit_dictionary]] +
    [[theory/g1_tower/L600_post_tape_universality/_index|L600]]); every

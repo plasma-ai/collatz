@@ -136,7 +136,7 @@ classification door]]. The one-scheme kill numbering used here (K1-K6 plus the
 K7 addendum and the K8-K10/NS harvest) is the primary filing's; the FIFO
 conventions are settled by naming the denominator with every filed number.
 
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 — a self-designed ray-parity leg (anti-merge iff k odd, merge iff k
 even, N odd), a 44-check exact-integer battery re-deriving K6's
 decisive inequality with both sides exact (margin 0.25), K5 at
@@ -150,7 +150,10 @@ one frontier integer, and the tower floors at two precisions; the
 surviving (the Thm-21' pinch valid for every m >= 2, the sub-92
 windows nesting in the m = 93 census window, m = 1 classical);
 evidence --quick exit 0 and --full exit 0 (spine-3 full census,
-3,928,423 killed, zero survivors) — failed to refute the claim.
+3,928,423 killed, zero survivors) — failed to refute the claim. No record of
+that verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

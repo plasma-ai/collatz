@@ -361,5 +361,5 @@ random states and the test word's orbit states; the theorem legs
 (`-1 = 8^{3^{v-2}} mod 3^v`, coset symmetry and half-interval exclusion for
 `v = 2..9`, the tail-numerator coset trace, the `v = 0` digit failure); the
 §4 refutation datum (a depth-1 κ-jump `≥ +3`; every depth-2 move spends
-exactly 1); and the §5 probe. Exit 0 = green. Standard library/_index.md, integers
+exactly 1); and the §5 probe. Exit 0 = green. Standard library, integers
 only.

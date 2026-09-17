@@ -4,10 +4,10 @@
 The attack's C1 classifies reads at the LOWEST endpoint h = v2(R) only.  This
 script states and tests the general-endpoint classification, of which C1 is the
 u = 0 case, plus the structural consequences.  Definitions are those of
-tmp/attack/THEOREM.md section 1 (which are in turn the corpus definitions on
-endpoint_height_reach); nothing is imported from the attack's drivers.
+the endpoint_height_reach lead page; nothing is imported from the attack's
+drivers.
 
-Statements under test (see ../NEW_RESULTS.md for the proofs):
+Statements under test (see ../_index.md for the proofs):
 
   LEMMA K.  With k = floor(D R / 2^A), the whole carry orbit is one coset
   orbit of k:  k in [0, D)  and  B_s = [2^(A-s) k]_D  for every s >= 0.

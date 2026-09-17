@@ -24,7 +24,8 @@ priority claim is made for the Garcia–Tal formalization (the "first
 formalization" note in the leaf's record is UNVERIFIED — single-source — and
 must not ride any filing or message).
 
-Ground truth read for this transcription:
+Ground truth read for this transcription, at commit `830b9788` (the
+repository's earlier layout, whose `math/` is today's `collatz/theory/`):
 
 - `math/lemmas.md`, the `| L683 |` row (a generated view — cite the row, not a line number);
 - `math/spine_potential/L683_garcia_tal_floor/_index.md` (the source card);
@@ -160,12 +161,13 @@ claim, with no shared-row changes. These are author assessments retained for the
 independent audit, not substitutes for re-running the committed checks.
 
 Full-depth proof-body walk coverage (union covers every landing line):
-CONVERGE — `O3dFundamental`, `CensusAssembly`, CensusCore's Chernoff
-constant; RESOLVE — `Dyadic`, the edited `QualitativeTarget`, `Statement`,
-`Proof`, `Fidelity` (pin-by-pin). Axiom closure: the universal audit covers
-every constant; additionally all 120 top-level source declarations were
-`#print axioms`-swept — closures all within
-`[propext, Classical.choice, Quot.sound]` (13 strictly smaller, 2 empty).
+the first authoring step — `O3dFundamental`, `CensusAssembly`, CensusCore's
+Chernoff constant; the adjudication step — `Dyadic`, the edited
+`QualitativeTarget`, `Statement`, `Proof`, `Fidelity` (pin-by-pin). Axiom
+closure: the universal audit covers every constant; additionally all 120
+top-level source declarations were `#print axioms`-swept — closures all
+within `[propext, Classical.choice, Quot.sound]` (13 strictly smaller, 2
+empty).
 
 Re-run, from committed bytes alone (the original clean-clone driver was
 scratch and is not part of this record; the equivalent committed-tree gate

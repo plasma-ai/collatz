@@ -251,8 +251,8 @@ single dependence test changes the statement.
 ## Source-use and carrier hypothesis matrix
 
 The available comparison text from the [de Weger source card](../de_weger_1989_algorithms_diophantine_equations/_index.md)
-is the 374-byte slice [3459,3833), original lines 69–75, at repository
-revision `ef9869617fe97a09087916dd75606907577a29d6`.
+is original lines 69–75, at repository revision
+`ef9869617fe97a09087916dd75606907577a29d6`.
 It mentions §2.4, pp. 29–32, and lower bounds quoted without proof with
 explicit constants, then
 starts the description of Lemma 2.4 (Waldschmidt 1980), ending at “for real and”.

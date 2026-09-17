@@ -32,7 +32,7 @@ python collatz/research/g1_tower/tape_infinitude_form_l601/leads/convention_iner
 ```
 
 The first exits 0 with `RESULT=PASS`; all three mutations exit nonzero with
-`RESULT=FAIL`, at `P3`, `P3` and `P5` respectively. Standard library/_index.md only,
+`RESULT=FAIL`, at `P3`, `P3` and `P5` respectively. Standard library only,
 exact integer arithmetic, no floating point.
 
 Because pd is a forward-infinite condition, the driver decides pd only for

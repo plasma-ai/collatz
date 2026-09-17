@@ -1,13 +1,13 @@
 ---
 name: theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify
 desc: |
-  The rigidity steward's verification instruments, adopted whole:
+  The independent reviewer's verification instruments, adopted whole:
   main.py runs the eight independent legs twice each -- ordinary
   run green, negative control nonzero; no author code, exact
-  arithmetic only. report.md is the docket report of record
+  arithmetic only. report.md is the report of record
   (C1/C2/C3/C5/C6/C8 refutation-failed; C4/C7 refuted-as-stated,
-  repaired by the owning lane); grading_record.md carries the
-  accepted verdicts. The pin grades the steward's freeze, not the
+  repaired by the author); grading_record.md carries the
+  accepted verdicts. The pin grades the reviewer's freeze, not the
   working tree.
 tags: []
 sources: []
@@ -30,8 +30,8 @@ make each leg fail.
 
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/grading_record|grading_record]]: The commissioning chain's grading record for the fresh-context
 adversarial pass over this lead's components C1-C8: the accepted
-verdicts of record, the C4 and C7 card repairs executed at the
-owning pen, and the classification of the dual L601 dependency
+verdicts of record, the C4 and C7 card repairs executed by the
+author, and the classification of the dual L601 dependency
 reading the report files at C8(e).
 
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/leg_carry_defect.py|leg_carry_defect.py]]: ...
@@ -52,10 +52,10 @@ reading the report files at C8(e).
 
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/main.py|main.py]]: ...
 
-[[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/report|report]]: The rigidity steward's report of record, adopted whole: docket
+[[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/report|report]]: The independent reviewer's report of record, adopted whole: assignment
 components C1-C8 over this lead at the frozen pin -- C1, C2, C3, C5,
 C6, C8 refutation-failed; C4 and C7 refuted-as-stated (both
-adjudicated and repaired by the owning lane, with the repairs
+adjudicated and repaired by the author, with the repairs
 visible on the lead card). Component verdicts only; no tier
 assertion.
 
@@ -67,8 +67,8 @@ codes; each is stdlib-only, exact-integer/Fraction, and implements its leg
 from the frozen card statements alone. Seven legs verify the mathematical
 content against the live definitions, so they run green on the working
 tree; `leg_evidence_coverage.py` attacks the frozen pin by `git archive`,
-so its two refutation exhibits stay reproducible after the owning lane's
-repairs. The report and grading record are the record of the steward's
-frozen-pin docket (the pin is named in both), whose two refuted-as-stated
-components were adjudicated and repaired by the owning lane on this
+so its two refutation exhibits stay reproducible after the author's
+repairs. The report and grading record are the record of the reviewer's
+frozen-pin assignment (the pin is named in both), whose two refuted-as-stated
+components were adjudicated and repaired by the author on this
 ladder.

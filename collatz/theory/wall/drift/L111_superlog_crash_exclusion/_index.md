@@ -118,7 +118,7 @@ falsifiable on manufactured data in both the k_p = 0 and k_p >= 1
 branches. The limits in (ii)-(iii) are calculus with no
 computational content to certify; the evidence page says exactly
 what is and is not machine-checked.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 re-derived (i)-(iv) — the k_p <= p bridge used in the safe
 direction, no dropped log 6, the threshold constant re-deriving
 exactly, and the fence correctly disclaiming equality and above —
@@ -133,11 +133,14 @@ on exact minimal realizers of distinct-value words to depth 2048 —
 where the cycle word (001)^m realizes its minimum at n_0 = 4 with
 the floor violated there, witnessing that the distinct-values
 hypothesis (iv) is load-bearing, while the floor holds on every
-minimal realizer of a distinct-value word.
+minimal realizer of a distinct-value word. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests
+on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-derived (i)-(iv), re-ran the evidence green under a mutation
   audit, and pressed two attack legs without refutation.
 - [x] Machine evidence green in quick and full modes; the evidence page

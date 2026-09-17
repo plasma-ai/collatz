@@ -97,7 +97,7 @@ measured slack into a theorem.
 ## (T3) The capital decision boundary
 
 **Ladder rung: candidate proof awaiting adversarial audit on the decided
-clauses; exact-successor-capital consequence disproved.**  The pooled
+clauses; exact-successor-capital consequence disproved.**  The batch
 fresh-context verification's symbolic quotient-table attack (786,408 states)
 preserved the decision boundary and funded-rail laws; the counterexample
 below strikes the stronger successor-capital reading.
@@ -146,14 +146,14 @@ use only the plus funded-rail law and survive unchanged.  (C-mod3) is an
 infinite family of dead cylinders at unbounded modulus; it is consistent with
 the banked brick that mod-`2^k` relaxed automata bound exactly 1 at every `k`.
 
-**The pooled verification's counterexample to exact successor capital.**
+**The batch verification's counterexample to exact successor capital.**
 The fixed-origin words `(1,2,1,1)` at `N=2` and `(1,2,2,2,1,1)` at `N=4`
 have respectively `(D,b,b')=(3,25,19)` and `(7,2185,1639)`.  They share the
 displayed key `(d,M mod 2,phi,psi,d')=(1,0,1,3,1)`, and the funded twin rail
 agrees exactly in both (`psi'=1=psi-2`), but their successor capitals are
 respectively 2 and 3.  Thus the laws read the funded rail exactly while the
 other rail can depend on deeper digits of `b' +/- 1`.  (Exact recomputation:
-`evidence/util/pool8_counterexample_check.py`, 594 twin and 76 plus funded
+`evidence/util/verifier_counterexample_check.py`, 594 twin and 76 plus funded
 rides in its exhaustive small-word range.)
 
 ## (T3b) Where the parity risk lives -- the capital-2 reading
@@ -401,7 +401,7 @@ the endpoint law with the all-low bound; four mutations firing
 (`window_offset_left`, `twin_minus_one`, `parity_not_complemented`,
 `t_window_bit`); exit 0.
 
-**Pooled-verification adjudication.**  The mathematical identity `b_N = G_N`,
+**Batch-verification adjudication.**  The mathematical identity `b_N = G_N`,
 the clock weld, and the parity criterion survived a structurally disjoint
 6,152-row reverse enumeration, including the discriminating attack on the
 bit at `L_N+d_N` versus either adjacent bit and both sign mutations.  That
@@ -2701,7 +2701,7 @@ restricting them to gap sites is literal GAP B.
 5. **Runnable exact evidence — discharged for the filed product.**  The
    primary driver has five mutation teeth; a shared-nothing exhaustive-cylinder
    path checks the ledger, `Sigma`, `Phi`, raw carry, and forecast identities;
-   the pooled verification's counterexample is independently recomputed.
+   the batch verification's counterexample is independently recomputed.
    These are finite checks only.
 
 ### Exact roadblocks
@@ -2713,7 +2713,7 @@ restricting them to gap sites is literal GAP B.
 * **Carry-annihilation wall.**  A new deposit meets every earlier inverse-unit
   column and the unbounded carry.  Even deposits spaced by two or three columns
   can be annihilated; C.4 is a criterion, not a nonvanishing theorem.
-* **Capital wall.**  The pooled verification refutes “exact successor
+* **Capital wall.**  The batch verification refutes “exact successor
   capital”: the funded rail is exact, while the other rail depends on deeper
   digits.  The capital-2 cell remains the local unresolved cell, and no
   local-capital law closes the class-level event.
@@ -2739,7 +2739,7 @@ restricting them to gap sites is literal GAP B.
 * (T16) statement and proofs: this route page, section `(T16)`.
 * Primary exact drivers: `evidence/util/deposit_ledger_probe.py`,
   `evidence/util/t16_run_mutations.py`, and
-  `evidence/util/pool8_counterexample_check.py`.
+  `evidence/util/verifier_counterexample_check.py`.
 * Shared-nothing checks and audit record:
   `evidence/verify/t16_salvage/`.
 * Earlier route coordinates and barriers: `(T6)`, `(T8)`, `(T14)`, `(T15)` on

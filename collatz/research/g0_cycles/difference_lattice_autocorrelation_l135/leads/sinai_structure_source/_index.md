@@ -51,7 +51,7 @@ arXiv:math/0201102); A. V. Kontorovich and J. C. Lagarias,
 "Stochastic models for the 3x+1 and 5x+1 problems",
 arXiv:0910.1944, Theorems 5.1-5.2; A. Kontorovich and Ya. G. Sinai,
 "Structure theorem for (d,g,h)-maps", Bull. Braz. Math. Soc. (N.S.)
-33 (2002), no. 2, 213-224. The library/_index.md holds the restatement:
+33 (2002), no. 2, 213-224. The library holds the restatement:
 [[library/kontorovich_lagarias_2009_stochastic_models/kontorovich_lagarias_2009_stochastic_models.pdf|the
 held Kontorovich-Lagarias scan prints both theorems in sec. 5.1
 (pp. 28-29), attributing them to Sinai and Kontorovich-Sinai]], on
@@ -95,5 +95,5 @@ reconciliation (at the word (1)^(k-1) the theorem's modulus is
 {z == -1 mod 2^k} on Pi). The held Kontorovich--Lagarias scan
 suffices for the printed statement; on success, file the citation
 on L135 and demote Part B. The Sinai primary text is absent from
-library/_index.md and wants an acquisition row on the stochastic-models
+library and wants an acquisition row on the stochastic-models
 shelf if the 2003 paper is to be the cited source.

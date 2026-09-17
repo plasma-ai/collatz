@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L568_coset_minimum_reduction
 desc: |
   L568 (elementary coset dictionary + conditional reduction --
-  refuted as stated by pooled fresh-context verification, re-scoped
+  refuted as stated by batch fresh-context verification, re-scoped
   in place): for every odd D >= 3 and unit b, the
   zero-run/twin/sieve dictionary holds unconditionally; IF an
   exhaustive bidirectional inventory theorem carries lift,
@@ -129,7 +129,7 @@ reads; the edge asserts navigation, no standing moves.
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
-pooled fresh-context verification charged to refute it, whose report of
+batch fresh-context verification charged to refute it, whose report of
 record is committed at this claim's
 `evidence/verify/report.md`, with its
 runnable harness beside it at
@@ -175,12 +175,12 @@ this top-level aggregate.
 
 **Verification notes (author-side; tier language unchanged).** The elementary
 layer carries three independent re-derivations beyond the author leg. First,
-the pooled verification's structurally disjoint exact-arithmetic harness
+the batch verification's structurally disjoint exact-arithmetic harness
 (`evidence/verify/harness/`) -- 13,230 unit
 pairs over odd 3 <= D <= 255, 909,774 small-case digits, and both signs at
 four selected S-unit conductors -- found no defect in the dictionary clauses
 (1)--(3). Second, a separately written author-side re-derivation re-walked the
-whole derivation independently with its own harness, reproduced the pooled
+whole derivation independently with its own harness, reproduced the batch
 verification's sweep totals exactly from an independent implementation, and
 added two riders: the exactness identity S*D = b*(2^P - 1) tying one period's
 digit polynomial S to the expanded rational -b/D, and the no-all-odd-coset
@@ -205,7 +205,7 @@ counterexample 39/3 = 13, whose quotient occurs only at offset 202742 --
 outside the ruled window -- so the sieve lemma is a full-period statement,
 never a windowed one.
 
-**Defect record (from the pooled verification report).** The exact defects of
+**Defect record (from the batch verification report).** The exact defects of
 the superseded
 statement, each with the audit's finding:
 
@@ -242,12 +242,12 @@ context, not consumption.
 
 ## Roadmap
 
-- [x] Refuted as stated by pooled fresh-context verification and
+- [x] Refuted as stated by batch fresh-context verification and
   re-scoped in place onto the warranted clause set: the elementary
   dictionary (unconditional, with proof above) plus the conditional
   reduction. The defect record above carries the exact findings.
 - [x] The elementary layer's derivation independently re-walked twice
-  (the pooled verification's structurally disjoint harness; a second
+  (the batch verification's structurally disjoint harness; a second
   author-side re-derivation with identical sweep totals and the
   S*D = b*(2^P - 1) exactness rider) -- author-side notes, tier unchanged.
 - [x]
@@ -313,7 +313,7 @@ context, not consumption.
    fence redrawn; it is the first construction step toward the inventory
    theorem the conditional reduction assumes.
 3. The co-tending leads, ranked into the inventory obligation (adoption
-   recorded; CONSUMPTION fenced behind the pooled verify-before-consume
+   recorded; CONSUMPTION fenced behind the batch verify-before-consume
    pass now staged):
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
    (the carriage layer's three-field bijection and budget-reach pincer --
@@ -350,7 +350,7 @@ context, not consumption.
    E-4/imprimitive_telescope and the T8'(iv) quarter-cut.
    CONSUMPTION FENCE: these contributions require independent verification
    of the anchor_transport_inventory they consume. Its independent audit
-   (a later pooled fresh-context verification) found anchor_transport_inventory
+   (a later batch fresh-context verification) found anchor_transport_inventory
    refuted-as-stated -- item 1's licensed-record iff fails at the exact
    witness u = 3^5 = 243 between rungs (8,5) -> (19,12) (every unit and
    budget filter passes while licensed membership holds only at the

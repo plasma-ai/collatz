@@ -213,10 +213,10 @@ consumer.
 
 **Verification record (clauses (a)+(b), the owner's grade).** The
 REPAIRED statement of clauses (a)+(b) has survived TWO independent
-fresh-context adversarial cycles: the pooled fresh-context
-verification whose lot 1 was this statement (report of record filed
+fresh-context adversarial cycles: the batch fresh-context
+verification whose subject 1 was this statement (report of record filed
 at commit 2ea1eea7; its readable copy is
-`evidence/verify/assets/pooled_report_2ea1eea7.md`, with provenance
+`evidence/verify/assets/batch_report_2ea1eea7.md`, with provenance
 and substitutions recorded on
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|the
 verification home]]), and a separate regrade verification (disjoint
@@ -263,7 +263,7 @@ door.
   factorization, emptiness, one-way scope, and dip cost all survived;
   repaired in place (shape 1, narrow kill(DIV) kept).
 - [x] The REPAIRED (a)+(b) statement survived two further independent
-  fresh-context cycles (the pooled verification reporting at `2ea1eea7`;
+  fresh-context cycles (the batch verification reporting at `2ea1eea7`;
   the separate regrade reporting at `6b3e19e1`, refutation-failed,
   disjoint harness) — the tier-1 warrant for (a)+(b) stands on the tree; see
   the verification record. The row's tier is held at 0 by (c)+(d)

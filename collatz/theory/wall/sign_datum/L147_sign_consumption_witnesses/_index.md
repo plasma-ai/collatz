@@ -238,7 +238,7 @@ included, family witness for all odd q <= 201, odd-root
 distinct-violation searches, cycle scans with the side law and rho
 identity on every cycle found, swap-flip certification, exact pad
 checks). Tier 1. Holding at tier 1: an independent fresh-context
-refutation campaign pressed two attack legs without refutation. A
+refutation review pressed two attack legs without refutation. A
 menu-driven leg rebuilt the cycle inventories from orbit scans
 rather than pinned lists (M_{3,+1} minima {1}; M_{3,-1} minima
 {1, 5, 17}; M_{5,+1} minima {1, 13, 17} -- an inventory this page
@@ -261,10 +261,10 @@ in {3, 5, 7, 9, 17}), the minimum gap pinned at 1, attained exactly at (r,
 v_r) = (1, 1); root-extraction invariance of the pair (2^E v_0, rho) on every
 extraction class (105 classes per q); sign-disjointness of the (values, word)
 populations (about 600 chains per q); and the pad lemma re-derived by symbolic
-coefficient arithmetic. The campaign's clause-by-clause fidelity audit of
+coefficient arithmetic. The review's clause-by-clause fidelity audit of
 (a)-(e) found delivery at filed strength, with one strengthening adopted into
 the statement: the proof delivers E >= r on every integral cycle, not merely
-E >= 1, and the statement now files it. Campaign legs preserved runnable as
+E >= 1, and the statement now files it. Review legs preserved runnable as
 [evidence/verify/main.py](evidence/verify/main.py) (rotation sweep, by-tops
 window sweep, root-extraction invariance). Doors:
 [[research/wall/sign_datum/sign_consumption_witnesses_l147/doors/odd_root_refinement/_index|odd_root_refinement]]
@@ -278,7 +278,7 @@ both open.
   the minus-side failure chain at every odd q (b), the cycle side
   law with E >= r (c), the consumption corollaries (d), and the
   padded footprint bounds (e).
-- [x] Holding at tier 1: an adversarial campaign rebuilt the cycle
+- [x] Holding at tier 1: an adversarial review rebuilt the cycle
   inventories from orbit scans, swept the window by tops, re-derived
   the pad lemma symbolically, and rejected the mutation battery,
   with its legs preserved runnable as a second route.

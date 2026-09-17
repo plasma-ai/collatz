@@ -59,7 +59,7 @@ their named homes on the mirror package's published-rebase route —
 while clause (2) came back unpublished there too. Of the three
 completeness-neighbor checks once owed, two are now done from
 primary text (both papers' full texts read at theorem level; the
-corpus library/_index.md holds the A–L PDFs): **A–L MC64-I** contains
+corpus library holds the A–L PDFs): **A–L MC64-I** contains
 tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
 Conjectures A/B/C) and no threshold-pruning or least-element
 monotonicity statement; **arXiv:1204.3904** (Monks–Monks–Monks–Monks)

@@ -203,7 +203,7 @@ The open flanks -- MI-1 in the pinned grammar, the
 affine-refinement case, the cover half -- are doors, not claims.
 
 Holding at tier 1: an
-independent fresh-context refutation campaign -- fidelity checked
+independent fresh-context refutation review -- fidelity checked
 against the old proof page's full statement (the row's is
 truncated): the (I) Hypothesis MI conjunction preserved verbatim
 with the audit-mandated forced/proposal split and the
@@ -227,7 +227,10 @@ independent orbit machinery, an independent -1 cycle census finding
 exactly the three known cycles, and an in-box +1 witness sweep
 finding zero non-root closed chains) -- failed to refute the claim.
 No second-route keeper was flagged: the evidence already carries an
-independent census and the tail counterexamples.
+independent census and the tail counterexamples. No record of that
+verification (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

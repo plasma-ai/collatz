@@ -46,8 +46,8 @@ and [DOI 10.4064/aa133-4-3](https://doi.org/10.4064/aa133-4-3).
 The acquisition record quotes the publisher's [download link](https://www.impan.pl/shop/en/publication/transaction/download/product/82485)
 as labeled "Free download under CC-BY license". That observed article-page label
 does not specify a license version; complete license terms and public
-redistribution clearance are not inferred from it. This is a private research
-holding under the library's source policy. The source bytes are unchanged.
+redistribution clearance are not inferred from it. This is a research holding
+under the library's source policy. The source bytes are unchanged.
 
 ## Digest and reading status
 

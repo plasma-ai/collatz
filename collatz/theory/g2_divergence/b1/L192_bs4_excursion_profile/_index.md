@@ -155,12 +155,12 @@ meet]].
 **Standing.** Proved by extraction in [_proof.md](_proof.md): the bar
 is L189(2) verbatim with the quantifier read as an instrument;
 nothing new is proved. The claim holds at tier 1: an independent
-fresh-context refutation campaign matched the filed page to the
+fresh-context refutation review matched the filed page to the
 alias row (the demand inequality, the cadence content, the
 necessary-only scope lifted into the statement, and the demand table
 cell-for-cell against the page of record); verified the two-line
 extraction against L189 -- itself verified in depth by the same
-campaign -- with no circularity; confirmed both evidence modes green
+review -- with no circularity; confirmed both evidence modes green
 with mutation probes convicting red and fast; and mounted an
 original attack recomputing ALL 27 table cells by a different
 method, including the 18 D-demand display cells the primary evidence

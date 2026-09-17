@@ -9,9 +9,11 @@ desc: |
   the source specialization, the Chim sharpening and the
   consumer-coverage census are owed. If landed it gives a published
   partial Phi-trigger on f1-collapsed cells.
+tags: []
+sources: []
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor

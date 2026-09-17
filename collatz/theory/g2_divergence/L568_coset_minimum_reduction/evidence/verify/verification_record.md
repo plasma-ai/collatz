@@ -2,12 +2,12 @@
 name: theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/verification_record
 desc: |
   Non-author adversarial disposition for the RE-SCOPED L568 statement
-  -- a later pass than the pool2 verdict adopted beside it: refuted
+  -- a later pass than the earlier batch verdict adopted beside it: refuted
   as stated on the pinned finite-data/reproducibility surface (three
   table filters omitted from statement:, the asserted live
   recomputation red at its aggregate, a float logarithm behind an
   exact-arithmetic description), the elementary dictionary and all 18
-  exact cells surviving. Repair owed at the owner's pen; no tier
+  exact cells surviving. Repair owed at the author's; no tier
   asserted.
 tags: []
 sources: []
@@ -17,13 +17,13 @@ updated: 2026-09-05T00:54:50Z
 
 # theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/verification_record
 
-An isolated fresh-context non-author pass (a verify steward dedicated to
+An isolated fresh-context non-author pass (a reviewer dedicated to
 this row) audited the **re-scoped** L568 statement at
 pin `363fde285d4b853069cfe1c820ea5d7b50278498` and returned
-REFUTED-AS-STATED. This is a distinct, later disposition than the pooled
+REFUTED-AS-STATED. This is a distinct, later disposition than the batch
 pass adopted beside this record at
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/report|report]]
-(the pool2 verify steward, pin `dc7eab8c`, refuting the original
+(the batch reviewer, pin `dc7eab8c`, refuting the original
 statement): different vehicle, different pin, different grounds.
 
 The stated core survived by name — the elementary zero-run/twin/sieve
@@ -58,8 +58,8 @@ whole-statement finite-data/reproducibility surface:
    exact-integer arithmetic while computing a float `math.log2` at its
    `z_max` bracket.
 
-The repair shape is recorded as the steward filed it and is owed at the
-claim owner's pen, not executed here: preserve the old verify leg and add a
+The repair shape is recorded as the reviewer filed it and is owed by the
+claim's author, not executed here: preserve the old verify leg and add a
 maintained convention leg whose semantic pin recognizes the current card
 clause and whose README freezes its commit; restore the
 chain-head/per-prime/dedup filters to `statement:` explicitly; replace the

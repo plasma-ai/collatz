@@ -147,7 +147,7 @@ it is accordingly not rebuilt here. Doors:
 single positive-use lane (tuple-mode termination certification
 beyond GCD) open; basin certification walled by the transported
 L167 kill. Holding at tier 1: an independent fresh-context
-refutation campaign — the seven-class guard derivation re-derived
+refutation review — the seven-class guard derivation re-derived
 line by line with every margin recomputed by hand and
 145^8 < 2^11 * 71^8 verified, an exact independent sweep on
 (64, 2e6] (double the evidence cap) with zero violations, the
@@ -155,7 +155,10 @@ alpha-only two-window clash re-derived with members above 2^100,
 all five Stein slacks hand-expanded, an independent basin audit
 (peak 2188 exact) and A_J transport re-verified at four (J, K)
 cells, and the catch-and-skip hazard confirmed structurally absent,
-with all three evidence modes exit 0 — failed to refute the claim.
+with all three evidence modes exit 0 — failed to refute the claim. No
+record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 **Statement provenance and reconciliation.** The registry row and
 the source proof page agree on the five benchmark verdicts and the
@@ -177,7 +180,7 @@ bound, the margin certified by one power comparison), which the
 brute-force sweep cross-checks. The source's Tier-1 label belongs
 to the old verification economy and is not carried; this page's
 tier stands on re-derived proof, re-run evidence, and the
-fresh-context refutation campaign recorded in Standing.
+fresh-context refutation review recorded in Standing.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence's instrument record: the exact-arithmetic
@@ -189,7 +192,7 @@ benchmark verdicts]].
 - [x] All five benchmark verdicts and the S7 PASS addendum
   re-derived by exact arithmetic (no floats on any verdict path);
   evidence green.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (guard derivation re-derived line by line, independent
   sweep to 2e6, basin audit, A_J transport).
 - [x]

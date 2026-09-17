@@ -45,7 +45,7 @@ def frozen_claim(repo_root: Path) -> Iterator[Path]:
         # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     )
-    with tempfile.TemporaryDirectory(prefix="l573-pool4-frozen-") as tmp:
+    with tempfile.TemporaryDirectory(prefix="l573-frozen-") as tmp:
         root = Path(tmp)
         _safe_extract(result.stdout, root)
         claim = root / CLAIM_PATH

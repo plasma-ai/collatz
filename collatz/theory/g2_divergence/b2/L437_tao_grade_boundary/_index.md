@@ -210,7 +210,7 @@ at o(log N)]].
 question -- whether the O(1)-slack tight class admits any divergent
 member at all -- lives as the open door in doors/, stated exactly with
 both faces and with what each kill lemma fails to cover. The claim
-holds at tier 1: an independent fresh-context refutation campaign --
+holds at tier 1: an independent fresh-context refutation review --
 the row-less mint checked against its declared provenance clause by
 clause (all alpha and beta clauses, the Tight(h, K) definition, every
 constant including the absorption constants and the
@@ -236,7 +236,7 @@ consumption, not motivation -- L32 added (the statement's setting; the
 sibling pages all list it), L33 and L436 removed (respectively never
 consumed, and consumed only as the design-note analogy the prose above
 still names in place). The filed evidence carries no in-file negative
-controls; the campaign's four external mutants proved its teeth, and
+controls; the review's four external mutants proved its teeth, and
 its harness is preserved as the second-route check under
 [[theory/g2_divergence/b2/L437_tao_grade_boundary/evidence/_index|evidence]].
 

@@ -277,7 +277,6 @@ def leg_corner_surplus(audit: Audit, max_blocks: int) -> dict[str, object]:
 def run(args: argparse.Namespace, audit: Audit) -> dict[str, object]:
     patterns = [[(1, 1)], [(2, 1)], [(1, 2)], [(1, 1), (2, 1)], [(2, 1), (1, 1)], [(1, 1), (1, 2)]]
     return {
-        "stamp": "126.1",
         "claim": "repetition price on the plus-lane block word",
         "fixed_points": leg_fixed_points(audit, args.max_tape),
         "pin_and_price": leg_pin(audit, args.limit, args.blocks, patterns),
@@ -307,13 +306,13 @@ def main() -> int:
         print(f"REPETITION PASS: checks={audit.checks}; mutations={len(audit.witnesses)}")
         return 0
     except MutationFired as exc:
-        payload = {"stamp": "126.1", "result": "MUTATION_FIRED", "mutation": args.mutation, "failure": str(exc)}
+        payload = {"result": "MUTATION_FIRED", "mutation": args.mutation, "failure": str(exc)}
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
         print(str(exc))
         return 1
     except Exception as exc:
-        payload = {"stamp": "126.1", "result": "FAIL", "mutation": args.mutation, "failure": repr(exc)}
+        payload = {"result": "FAIL", "mutation": args.mutation, "failure": repr(exc)}
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
         print(f"REPETITION FAIL: {exc}")

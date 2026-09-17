@@ -214,7 +214,7 @@ theorem taoSection7PMFExpectation_summable_and_le_threeRegion
 
 
 /-- Division-free constant-first closeout.  In particular, the conclusion
-remains valid when `c = 0`; no factor is cancelled. -/
+remains valid when `c = 0`; no factor is canceled. -/
 theorem taoSection7PMFExpectation_zeroSafe_closeout
     {Ω : Type*} (μ : PMF Ω) {payload weight : Ω → ℝ} {c : ℝ}
     (hc : 0 ≤ c)

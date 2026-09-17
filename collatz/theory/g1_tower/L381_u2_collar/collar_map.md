@@ -89,7 +89,7 @@ sec 5) — in the regime 2 E m_B <= X_f the carry has a prescribed
 integer satisfies both, so deep arrivals have zero carry freedom.
 
 The residual is pinched from both completions. The source
-campaign's hand-off sentence — that any lemma forcing recurring
+program's hand-off sentence — that any lemma forcing recurring
 presentation of one of four named configurations closes the face
 at Dirichlet cost — carries a recorded scope caveat from its own
 verification pass (a wording overstatement, no theorem or gated
@@ -150,7 +150,7 @@ priced a u != 1 pair.
   the stated battery (convergent-orbit prefixes and engineered
   members — no divergent orbit exists to sample), never a
   non-existence claim.
-- Verification history of the source campaign: refutation-charged
+- Verification history of the source program: refutation-charged
   fresh-context passes, all CONFIRMED (one
   scope caveat, sec 3 above), followed by an additional independent
   fresh-context pass at full re-run depth, also CONFIRMED — with
@@ -167,7 +167,7 @@ priced a u != 1 pair.
   family behind the height-direction wall) is carried only through
   the independently corroborated form (THEOREM B, proved in full
   on [[theory/g1_tower/L381_u2_collar/_proof|_proof]]).
-- Engineering debts recorded by the source campaign and inherited
+- Engineering debts recorded by the source program and inherited
   as open engineering (not as gaps in any proof here): fiber
   enumeration beyond CF level 12 (levels 1..12 are exhausted by
   the evidence scan; beyond, LEMMA SEP rests on its proof plus

@@ -191,7 +191,7 @@ the suppression and hover counts, and the loud realizability fence]].
 form of the pin, which implies the record's same-word form, and the
 kept-as-stated per-class count) named in the statement notes. The
 claim holds at tier 1: an independent fresh-context refutation
-campaign -- the statement matched clause-for-clause (a)-(f) to the
+review -- the statement matched clause-for-clause (a)-(f) to the
 row of record including the L320 consumption guard and every
 constant (the W table, q = sqrt(2)/3, the delta certificates, the
 7/25 exponent, 2^79 < 3^50); every clause re-derived hostilely (the
@@ -215,7 +215,7 @@ violations; the seam dichotomy exact at j <= 400 where the filed
 evidence is exhaustive to j = 12; a constructive Lemma T inverse at
 N = 25 on 300 parity vectors; and the fence (f) mechanism run
 constructively for 300 letters at j = 12 and j = 20 with nonempty
-realizer intervals) -- failed to refute the claim. The campaign's
+realizer intervals) -- failed to refute the claim. The review's
 harness is preserved verbatim as
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|verify]]
 evidence.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T19:18:38Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence
@@ -21,14 +21,14 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/main.py|main.py]]: ...
 
+[[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/repair_guard.py|repair_guard.py]]: ...
+
 [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/requirements.txt|requirements.txt]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/supply_zero_equality_family.py|supply_zero_equality_family.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/_index|verify/]]: Preserved exact verifier of the later independent cycle (report commit
 61bdc604) and frozen-surface candidate verdict for BUNDLE.
-
-[[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: ...
 
 ***
 

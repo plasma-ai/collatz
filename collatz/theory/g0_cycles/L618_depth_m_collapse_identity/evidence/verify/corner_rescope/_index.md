@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pool-4 lot-4 harness preserved for L618.
+[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the batch subject-4 harness preserved for L618.
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py|author_reproduce.py]]: ...
 

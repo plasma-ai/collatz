@@ -107,7 +107,7 @@ absorb their intercept quantifier through the same window, written with
 h_m for q_m, and L583's evidence script `intercept_uniform.py` encodes
 the bound as N + h_{m+2} + h_{m+1} − 1 for a plateau factor of length
 N = h_{m+1} + h_m − 2, that is, for h_{m+1} ≤ N < h_{m+2}; L583's
-verification report and the L571 pool-3 report asset read the card's
+verification report and the L571 batch report asset read the card's
 premise as "the complete classical Morse–Hedlund recurrence theorem"
 with R_β(n) = n − 1 + q_k + q_{k−1}, the same formula with the index
 shifted. The held survey

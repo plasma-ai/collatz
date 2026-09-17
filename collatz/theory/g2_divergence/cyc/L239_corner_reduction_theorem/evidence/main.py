@@ -436,7 +436,7 @@ def main():
                   quotients[:len(DELTA_HEAD)] == DELTA_HEAD)
     checker.check("cell anchors: q_43 = q', p_43 = p'",
                   qs[43] == QP and ps[43] == PP)
-    checker.check("neighbours: q_42 and q_44 match the pinned values",
+    checker.check("neighbors: q_42 and q_44 match the pinned values",
                   qs[42] == Q42 and qs[44] == Q44)
     checker.check("a_44 = 37 and a_45 = 4 (semiconvergent adjudication)",
                   quotients[44] == 37 and quotients[45] == 4)

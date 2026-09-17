@@ -148,7 +148,7 @@ bracket, and the negation-conjugacy transfer. The sharpness rider is
 [[theory/wall/foundations/L44_obstruction_stratification/_index|L44]]'s theorem, not
 this claim's: consumers of the sharpness constant cite L44 directly, while
 clauses (i)-(v) stand on L30 and L31 alone. Holding at tier 1: an independent
-fresh-context refutation campaign re-derived clauses (i)-(v) against the proof
+fresh-context refutation review re-derived clauses (i)-(v) against the proof
 (consuming only L30 and L31), re-ran the evidence green with slack-shift and
 certificate-corrupt mutants both caught — the harness pins the exact -2
 calibration, not just its direction — and pressed three attack legs without
@@ -163,7 +163,10 @@ L31's density edge and converges to log2(4/3) on the nose (1/1000 bracket, never
 below), with the edge mutated to 38/100 dropping the achievable share to exactly
 7/19 — the constant tracks the edge with zero conversion slack — and the v = 3
 variant forced strictly above the bound. The layering with L44 is acyclic from
-both ends: this proof consumes L44 nowhere.
+both ends: this proof consumes L44 nowhere. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 
@@ -171,7 +174,7 @@ both ends: this proof consumes L44 nowhere.
   calibrated -2 slack, depth-2 forcing at liminf share log2(4/3),
   the inhabited witness (10100)^inf with its positive shadows, and
   sign-blindness.
-- [x] Holding at tier 1 — a fresh-context campaign re-derived
+- [x] Holding at tier 1 — a fresh-context review re-derived
   (i)-(v), caught both planted mutants, and pressed three attack
   legs without refutation, the greedy schedule adversary converging
   to log2(4/3) on the nose.

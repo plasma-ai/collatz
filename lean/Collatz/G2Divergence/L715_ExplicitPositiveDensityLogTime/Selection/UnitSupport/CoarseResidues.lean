@@ -74,7 +74,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 Every positive-level Section-7 offset is a unit modulo three: after projection
 to level one it is an inverse power of two.  Consequently the complete
-Syracuse law, every valid fixed-total fibre, and both translated coarse
+Syracuse law, every valid fixed-total fiber, and both translated coarse
 profiles vanish off the unit residues.
 
 This closes a small but load-bearing interface mismatch.  The analytic coarse

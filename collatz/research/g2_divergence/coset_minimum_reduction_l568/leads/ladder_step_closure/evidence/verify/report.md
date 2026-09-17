@@ -14,16 +14,16 @@ updated: 2026-09-05T00:54:50Z
 
 - **Verify vehicle:** the independent fresh-context verifier, isolated for a
   second cycle and not an author or consumer of the package.
-- **Frozen subject:** the author branch at freeze, commit
+- **Frozen subject:** the frozen source at commit
   `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
-- **Lot A claim page:**
+- **Subject A claim page:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index.md`.
-- **Lot A code tree:**
+- **Subject A code tree:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/`
   (`_index.md`, `main.py`, and the zero-warrant `run.log`). The frozen tree has
   no `evidence/verify/` directory.
 
-- **Lot A context page:**
+- **Subject A context page:**
   `math/spine_potential/L315_reaching_one_iff_kills/_index.md`.
 - **Pinned dependency cards read:** L5
   (`math/g0_cycles/L5_real_relaxation_barrier/_index.md`), L16
@@ -41,20 +41,21 @@ updated: 2026-09-05T00:54:50Z
   `math/g2_divergence/b2/L34_ghost_ray_divergence/_proof.md` was read to audit
   the new ray's class-A membership argument.
 - **Method and dependency surfaces:** the checklist and contract were read from
-  `wiki/nodes/verify.md`; the dependency ledger was read only as the author
-  branch's committed bytes of `math/lemmas.md`.
-- **Lot B claim page:**
+  the verification contract at the frozen commit (`wiki/nodes/verify.md` there,
+  since superseded by `wiki/verification.md`); the dependency ledger was read
+  only as the frozen source's committed bytes of `math/lemmas.md`.
+- **Subject B claim page:**
   `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
-- **Lot B code tree:**
+- **Subject B code tree:**
   `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/`
   (`_index.md`, `main.py`, `phase_orders.py`, `prune_census.json`, and
   `prune_census.py`).
 
-- **Lot B context pages:**
+- **Subject B context pages:**
   `math/g2_divergence/L568_coset_minimum_reduction/_index.md`,
   `math/wall/sign_datum/L146_additive_sign_datum/_index.md`, and
   `math/spine_potential/L315_reaching_one_iff_kills/_index.md`.
-- **Lot B pinned dependency/context cards read:** L261
+- **Subject B pinned dependency/context cards read:** L261
   (`math/wall/wallb/d1/L261_cf_ladder/_index.md`), L337
   (`math/g0_cycles/L337_necklace_gcd_package/_index.md`), L545
   (`math/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index.md`),
@@ -62,7 +63,7 @@ updated: 2026-09-05T00:54:50Z
   route
   `math/g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index.md`.
   The sibling route was read only to determine whether it, rather than the
-  frozen STEPCL tree, carried the docketed strengthened transport lemma.
+  frozen STEPCL tree, carried the commissioned strengthened transport lemma.
 - **First-cycle record read, not evidence:** the first-cycle verifier's
   report at commit `2d729e2a` was read solely to exclude its STEPCL
   algorithms from the independent route.
@@ -74,48 +75,34 @@ updated: 2026-09-05T00:54:50Z
 
 ## Independence
 
-- **Committed-clean/no-merge boundary.** The initial check printed a
-  committed-clean worktree, absent `MERGE_HEAD`, and no merge commit between
-  the author branch and `HEAD`. The Lot B boundary recheck again printed
-  `MERGE_HEAD absent` and no merge commit. Only the verifier's own
-  assessment material changed; no corpus path was edited.
-- **Merge-base and the pre-adjudicated outward merge.** The original isolation
-  base was the frozen pin
-  `481aa091a36a0ab7c77f9bca3de595b024b3ff88`. The Lot B command output gives
-  `HEAD = c58c8283f47598ad4ba2ec89de5094e87e646b2c`, parent
-  `c064fd443687931d1646484f950c58c7d221922e`, and merge-base
-  `4c69f8d4f45e328317ef40b72778a0330c900804`. The cause is exactly the standing
-  pre-adjudicated outward-integration case recorded at the first pass: the
-  parent contains merge `5f2b16df` of the verifier's branch through commit
-  `4c69f8d4` and no parent byte entered the worktree. After Lot A's own
-  commit, neither tip is an ancestor of the other and the commits past the
-  author branch are exactly the verifier's Lot A commit `c58c8283`; the
-  literal base remains `4c69f8d4`.
-- **Pin resolution.** `git cat-file -t
-  481aa091a36a0ab7c77f9bca3de595b024b3ff88` printed `commit`.
-- **Archive read.** `git archive` at that pin produced the L315 context card
-  and exactly four Lot A files in the first pass. A fresh, separate Lot B
-  extraction produced exactly six STEPCL files plus the specified context
-  cards; `git ls-tree -r --name-only` independently printed the same six-file
-  lead inventory. Every target byte was read from those extracted archives,
-  never from a working tree.
-- **Communication isolation.** The verifier had no subscriptions and
-  received no messages; no message body was opened.
-- **No delegation or cross-docket read.** This leaf spawned nothing. It read
-  Lot B only after Lot A's filed pass and did not read PERTIF or ALET.
+- **Independent work surface.** The verifier began from the frozen pin
+  `481aa091a36a0ab7c77f9bca3de595b024b3ff88` and accepted no upstream change to
+  the audited source; only its own assessment material changed, and no corpus
+  path was edited. The pin resolves to a commit.
+- **Archive read.** `git archive` at that pin produced the L315 context card and
+  exactly four Subject A files in the first pass. A fresh, separate Subject B
+  extraction produced exactly six STEPCL files plus the specified context cards;
+  `git ls-tree -r --name-only` independently printed the same six-file lead
+  inventory. Every target byte was read from those extracted archives, never
+  from a working tree.
+- **Communication isolation.** The verifier received no communication
+  during the assessment.
+- **No delegation or cross-subject read.** The verifier delegated nothing. It
+  read Subject B only after Subject A's filed pass and did not read PERTIF or
+  ALET.
 - **Second-cycle separation.** The author's route is the frozen driver's ledger
   parser, direct forward ghost/cycle iteration, two-atom truth table, forward
   offset-product enumeration, and k-step forward-feedback construction. The
-  first-cycle record on Lot A lines 60--67 names its attacked families: typed
-  portfolio and universal direction law; the five-vs-L5/L118 classification;
-  balanced branching and the (Nd)-drop example; finite-modulus survival and
-  fixed-`C_1` collapse; and the read-exemption classification. The pin contains
-  no separate first-cycle harness. Those routes were treated as off-limits.
-  This pass's reproduction uses a new scaling conjugacy across all moduli,
-  described below, and its decisive artifact attack is a carrier census of
-  the complete tree extracted from commit 481aa091. Neither is a rerun or
+  first-cycle record on Subject A lines 60--67 names its attacked families:
+  typed portfolio and universal direction law; the five-vs-L5/L118
+  classification; balanced branching and the (Nd)-drop example; finite-modulus
+  survival and fixed-`C_1` collapse; and the read-exemption classification. The
+  pin contains no separate first-cycle harness. Those routes were treated as
+  off-limits. This pass's reproduction uses a new scaling conjugacy across all
+  moduli, described below, and its decisive artifact attack is a carrier census
+  of the complete tree extracted from commit 481aa091. Neither is a rerun or
   paraphrase of either prior route.
-- **Lot B second-cycle separation.** The first-cycle record's STEPCL harness
+- **Subject B second-cycle separation.** The first-cycle record's STEPCL harness
   used determinant-normal fan generation, breadth-first subgroup closure and
   cardinality ratios, exhaustive lane residues/CRT reconstruction, and
   Miller--Rabin plus order-cofactor tests. The author uses a fixed
@@ -125,20 +112,20 @@ updated: 2026-09-05T00:54:50Z
   a bulk smallest-prime-factor sieve, together with a complete-tree carrier
   census and mutation audit. The referenced first-cycle report was
   record only and supplied no evidence for any verdict.
-- **Ordering.** Lot A precedes Lot B only because the docket says so. The lots
-  share no files and cite neither one another; there is no batch dependency.
+- **Ordering.** The subjects share no files and cite neither one another;
+  there is no batch dependency.
 
-## Lot A claim BARRIER — (a)–(e)
+## Subject A claim BARRIER — (a)–(e)
 
-**(a) Restatement in my own words.** As docketed, BARRIER says that the frozen
-lead carries one typed semantic mechanism covering nine distinct no-go entries
-without identifying their targets; proves the universal companion direction
-law and its one-companion asymmetry; classifies exactly two entries as free
-full-interface upgrades, two as inhabited component-relative barriers, and five
-as unavailable fixed method shapes; locates the Type-M ceiling at full 2-adic
-affine integrality with (Nd); constructs, for every finite modulus, an abstract
-class-A divergent ray satisfying parity coherence and affine exactness, with
-collapse only at the fixed-`C_1` uniform limit; states the read-exemption
+**(a) Restatement in my own words.** As commissioned, BARRIER says that the
+frozen lead carries one typed semantic mechanism covering nine distinct no-go
+entries without identifying their targets; proves the universal companion
+direction law and its one-companion asymmetry; classifies exactly two entries as
+free full-interface upgrades, two as inhabited component-relative barriers, and
+five as unavailable fixed method shapes; locates the Type-M ceiling at full
+2-adic affine integrality with (Nd); constructs, for every finite modulus, an
+abstract class-A divergent ray satisfying parity coherence and affine exactness,
+with collapse only at the fixed-`C_1` uniform limit; states the read-exemption
 boundary only as a classification; carries a `Pi-0-2` preamble; and carries the
 five-part evidence package as filed.
 
@@ -147,8 +134,9 @@ the complete four-file tree extracted from commit 481aa091 found neither a
 `Pi-0-2` / `Π^0_2` carrier nor an arithmetical-hierarchy preamble. The only two
 Greek `π` hits are the parity symbol in the Ax4/Ax5 construction. Page line 77
 instead disclaims any formal-complexity hardness theorem; a disclaimer is not
-the docketed preamble. Because the docket defines one package claim with all
-parts included, this missing carrier refutes the package as stated even though
+the commissioned preamble. Because the commissioned statement defines one
+package claim with all parts included, this missing carrier refutes the package
+as stated even though
 the mathematical parts below survived.
 
 **(b) Audit-checklist verdicts, item by item.**
@@ -283,14 +271,14 @@ identification target for the `conditional_routes_market` row and its recorded
 condition; no BARRIER theorem depends on its asserted obstruction. Under that
 reading, (e) passes. **Dual reading:** if §5(7)'s wrong-direction/wrong-object
 obstruction is treated as a substantive premise rather than condition-setting
-identification, (e) fails outright because L568 remains tier 0. This lot does
-not cite STEPCL, so no batch-internal dependency exists.
+identification, (e) fails outright because L568 remains tier 0. This subject
+does not cite STEPCL, so no batch-internal dependency exists.
 
-## Lot A — disjoint reproduction leg
+## Subject A — disjoint reproduction leg
 
 The preserved harness legs are adopted at
 `collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/`
-under `cycle2_`-prefixed names.
+under the names recorded in that verify index's File-names note.
 
 The author's ray route selects `ε_i` by directly advancing `F^k` from the next
 size; its other legs use direct forward orbit/cycle enumeration and offset
@@ -307,7 +295,7 @@ Rerun from the repository root, with stdlib-only Python 3.13.12, exact
 integers and no floats:
 
 ```sh
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_scaling.py \
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_scaling.py \
   --steps 4096 --max-k 32
 ```
 
@@ -320,7 +308,7 @@ The decisive artifact leg is rerun after extracting the pin to a scratch
 root:
 
 ```sh
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_docket_presence.py \
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_component_presence.py \
   --artifact-root <extracted-481aa091>
 ```
 
@@ -332,7 +320,7 @@ evidence-coverage mutation is separately reproducible with
 documented in the adopted `README.md` beside these legs; it is an adversarial mutation audit,
 not the disjoint mathematical leg.
 
-## Lot A — verdicts
+## Subject A — verdicts
 
 - Typed nine-entry portfolio, targets kept distinct: **refutation-failed**.
 - Universal direction law and one-companion asymmetry: **refutation-failed**.
@@ -343,39 +331,40 @@ not the disjoint mathematical leg.
 - Every-finite-modulus ray and fixed-`C_1` discontinuity:
   **refutation-failed**.
 - Read-exemption boundary at classification grade: **refutation-failed**.
-- Docketed `Pi-0-2` preamble: **refuted-as-stated** — absent from the frozen
+- Commissioned `Pi-0-2` preamble: **refuted-as-stated** — absent from the frozen
   package.
 - **Candidate package verdict: refuted-as-stated.** One missing filed part is
   fatal to the one-claim all-parts package; the independent evidence-coverage
   defect reinforces but is not needed for this verdict.
 
-## Lot B claim STEPCL — (a)–(e)
+## Subject B claim STEPCL — (a)–(e)
 
-**(a) Restatement in my own words.** As docketed, STEPCL says that one frozen
-lead tree carries: the exact recurrence of consecutive conductors as a
+**(a) Restatement in my own words.** As commissioned, STEPCL says that one
+frozen lead tree carries: the exact recurrence of consecutive conductors as a
 bilinear step identity; a beta-general transport theorem with canonical carry,
 exact normalized drift, and asymmetric sign bounds; determinant-mode formulas
 for every positive unimodular fan, with the projection lemma and the exact
-turn-quotient criterion; seven named deep conductors with quotient order
-greater than two and one explicit turn outside both signed `<2>` cosets;
-automatic closure after adjoining the beta generator 3; and closed-form
-orientation, beta, and phase transport at every admissible fan rung. The whole
-filing also carries its finite C1/C2/C3 scopes, seven phase/order certificates,
-the bounded PRUNE census, the premise-fenced stride collapse, and the 19-check
-`main.py` leg as filed.
+turn-quotient criterion; seven named deep conductors with quotient order greater
+than two and one explicit turn outside both signed `<2>` cosets; automatic
+closure after adjoining the beta generator 3; and closed-form orientation, beta,
+and phase transport at every admissible fan rung. The whole filing also carries
+its finite C1/C2/C3 scopes, seven phase/order certificates, the bounded PRUNE
+census, the premise-fenced stride collapse, and the 19-check `main.py` leg as
+filed.
 
 **Frozen-package findings.** Three attacks succeeded.
 
-1. The docketed strengthened transport theorem is not carried by the complete
-   six-file STEPCL tree. The claim page neither states nor proves its canonical
-   range, exact drift, or asymmetric bounds. The only substantive Markdown
-   mention is on `evidence/_index.md`, which expressly says that the sibling
-   `transport_window_induction` route carries the lemma; `main.py` performs a
-   finite check. The cited sibling page does contain the candidate theorem and
-   proof, but it is outside the frozen STEPCL tree and is tier-0 route material.
-   The first-cycle report itself treated that transport package as a sibling,
-   not as a STEPCL premise. Thus the current one-claim, all-parts docket has a
-   missing carrier; reading the cross-link as a premise instead fails part (e).
+1. The commissioned strengthened transport theorem is not carried by the
+   complete six-file STEPCL tree. The claim page neither states nor proves its
+   canonical range, exact drift, or asymmetric bounds. The only substantive
+   Markdown mention is on `evidence/_index.md`, which expressly says that the
+   sibling `transport_window_induction` route carries the lemma; `main.py`
+   performs a finite check. The cited sibling page does contain the candidate
+   theorem and proof, but it is outside the frozen STEPCL tree and is tier-0
+   route material. The first-cycle report itself treated that transport package
+   as a sibling, not as a STEPCL premise. Thus the current one-claim, all-parts
+   commissioned statement has a missing carrier; reading the cross-link as a
+   premise instead fails part (e).
 2. The page says its closed-form shift was verified exactly on 10 turns and 6
    straight steps of a continued spine. In the complete target tree,
    `main.py` is the only source containing that check; its fixed nine-rung
@@ -550,18 +539,18 @@ named general home. That reading would pass (e) for the mathematical core.
 
 The required dual readings fail. If L337, L545, L568, L600, or L601 supplies a
 substantive premise rather than coordinates/conditions, its tier is 0; consuming
-the superseded L419 statement is worse, since it is refuted. For the docketed
-strengthened transport lemma specifically, there are only two readings:
-internal-to-STEPCL leaves no statement/proof carrier, while supplied by the
-explicit sibling link consumes tier-0 route material with no live ledger claim.
-The latter fails (e) outright. Lot A and Lot B cite neither one another and
-share no files, so there is no batch-internal dependency or cycle.
+the superseded L419 statement is worse, since it is refuted. For the
+commissioned strengthened transport lemma specifically, there are only two
+readings: internal-to-STEPCL leaves no statement/proof carrier, while supplied
+by the explicit sibling link consumes tier-0 route material with no live ledger
+claim. The latter fails (e) outright. Subject A and Subject B cite neither one
+another and share no files, so there is no batch-internal dependency or cycle.
 
-## Lot B — disjoint reproduction leg
+## Subject B — disjoint reproduction leg
 
 The preserved harness legs are adopted at
 `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/`
-under `cycle2_`-prefixed names.
+under the names recorded in that verify index's File-names note.
 
 The author obtains q by cycling powers until 3 enters `<2>`, walks a fixed
 Stern--Brocot spine, merges PRUNE congruences iteratively, and uses complete
@@ -578,12 +567,12 @@ trial-division bug.
 Rerun with stdlib-only Python 3.13.12 and exact integers, no floats:
 
 ```sh
-python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_cyclic_q.py
+python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_cyclic_q.py
 
-python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_docket_presence.py \
+python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_component_presence.py \
   --artifact-root <extracted-481aa091>
 
-python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_prune_mutation.py \
+python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/stepcl_prune_mutation.py \
   --artifact-root <extracted-481aa091> \
   --scratch-dir <scratch>
 ```
@@ -596,7 +585,7 @@ opposite-side inputs are `--control inject_transport` and
 fail. The mutation leg's `--control add_gate` inserts the missing count gate and
 makes the seven-row mutant nonzero.
 
-## Lot B — verdicts
+## Subject B — verdicts
 
 - Exact conductor step identity and recorded gcd riders:
   **refutation-failed**.
@@ -615,7 +604,7 @@ makes the seven-row mutant nonzero.
   scope. Its universal BETA label, the page's uncarried 10+6 verification, and
   the exit-insensitive full PRUNE census: **refuted-as-stated** as evidence and
   reproducibility claims.
-- **Candidate package verdict: refuted-as-stated.** The missing docketed
+- **Candidate package verdict: refuted-as-stated.** The missing commissioned
   theorem carrier is independently fatal to the one-claim all-parts package;
   the reproduction-scope and evidence-gating defects supply two further fatal
   filed-part errors. The universal mathematical conductor/fan/BETA core itself
@@ -659,14 +648,15 @@ makes the seven-row mutant nonzero.
 
 ## Verdict summary
 
-- **Lot A / BARRIER:** candidate verdict **refuted-as-stated**, because the
-  exact one-claim docket includes a `Pi-0-2` preamble absent from every frozen
-  Lot A file. The mathematical mechanism, direction law, censuses, Type-M
-  ceiling, ray, collapse, and classification otherwise survived; the evidence
-  driver also leaves the exact census clauses unwatched.
-- **Lot B / STEPCL:** candidate verdict **refuted-as-stated**. The current
-  one-claim docket includes a strengthened transport theorem whose only carrier
-  is an external tier-0 sibling route; the frozen STEPCL tree additionally
-  lacks its claimed 10-turn/6-straight verification and its PRUNE generator
-  accepts a seven-row deletion with status zero. The conductor/fan/PROJ/C1/C2/
-  BETA/phase/stride mathematics otherwise survived the attacks recorded here.
+- **Subject A / BARRIER:** candidate verdict **refuted-as-stated**, because the
+  commissioned one-claim statement includes a `Pi-0-2` preamble absent from
+  every frozen Subject A file. The mathematical mechanism, direction law,
+  censuses, Type-M ceiling, ray, collapse, and classification otherwise
+  survived; the evidence driver also leaves the exact census clauses unwatched.
+- **Subject B / STEPCL:** candidate verdict **refuted-as-stated**. The current
+  commissioned one-claim statement includes a strengthened transport theorem
+  whose only carrier is an external tier-0 sibling route; the frozen STEPCL tree
+  additionally lacks its claimed 10-turn/6-straight verification and its PRUNE
+  generator accepts a seven-row deletion with status zero. The
+  conductor/fan/PROJ/C1/C2/ BETA/phase/stride mathematics otherwise survived the
+  attacks recorded here.

@@ -149,11 +149,13 @@ reading X0* as the exact largest stalling X0 additionally assumes ladder-outcome
 monotonicity in X0, which is unproved. Whether the printed Theorem 21 statement
 is itself true remains open and unpursued; see the
 [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]
-door. Holding at tier 1: an independent fresh-context refutation campaign --
+door. Holding at tier 1: an independent fresh-context refutation review --
 independent width recomputation with CF descent, branch instrumentation, the
 BOTH-mode 7-round calibration re-derived from scratch with exact integer match,
 and the m2 = 2 reversal certified by mode-specific term comparison -- failed to
-refute the claim.
+refute the claim. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 **Literature.** [[library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card holds this claim's object text]]: part A is a
@@ -175,7 +177,7 @@ certificate re-rests on]].
   reproduce exactly in both width modes with strictly tighter
   widths; consumer coverage machine-checked per consumer (Theorem
   23, Corollary 24 rows 1-3).
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived.
 - [ ]
   [[research/g0_cycles/hercher_thm21_repair_l183/doors/printed_statement_truth/_index|printed_statement_truth]]

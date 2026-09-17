@@ -99,7 +99,7 @@ gate (the mirrored pinning admits the realized 3n-1 cycles at
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation campaign -- an exact floor-sum strip walk with
+fresh-context refutation review -- an exact floor-sum strip walk with
 per-member re-checks from a scratch-built 1e-250 delta enclosure (exactly
 nine members, A-values and margins reproduced), independent Cramer bounds,
 box completeness, and the twin census -- failed to refute the claim.
@@ -111,7 +111,10 @@ Lambda_K enclosures to every printed digit, the box bounds 8.833 and
 non-claim corpus pins named in the statement. The width kill on rows
 2-9 is [[theory/g0_cycles/L228_w92_width_kill/_index|L228]]'s business, not
 this page's: L227 asserts the
-population and nothing about survival.
+population and nothing about survival. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests
+on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 **Literature.** The two non-claim pins are shelf-grounded:
 [[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card
@@ -133,7 +136,7 @@ Closed -- nothing open; the population is proved Lemma-7-free at its
 stated conditionality (C2/C7/C8), and survival is L228's business.
 
 - [x] Proved; holding at tier 1 by an independent fresh-context
-  refutation campaign (exact floor-sum strip walk from a scratch-built
+  refutation review (exact floor-sum strip walk from a scratch-built
   enclosure, independent Cramer bounds, box completeness, twin census).
 - [x] Evidence green at both precisions; every constant of record
   reproduces from the certified chain.

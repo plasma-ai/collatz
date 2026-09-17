@@ -96,7 +96,7 @@ the potential family alive]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation campaign -- a direct-iteration sweep of 2 x 10^5 lifts
+refutation review -- a direct-iteration sweep of 2 x 10^5 lifts
 confirming the block-4 first return, the (2, 1, 1, 1) valuations, the
 exact affine form, the growth bound, and the (1, 4, 3, 2, 1) t-profile
 with zero deviants; gauge bribes at five rational alphas crossed with
@@ -113,14 +113,16 @@ claiming no uniqueness. The statement's positivity qualifier is
 load-bearing: negative class members violate the growth bound (n = -23
 lands at -55 < -46), as the proof's domain remark records. No Lean
 declaration for this claim exists in this tree, and no tier is asserted
-on kernel grounds.
+on kernel grounds. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved in [_proof.md](_proof.md): on the class 105 mod 128 the
   first-return window strictly increases every potential
   n^alpha * g(t(n)) -- no threshold, no exceptional lifts; holding at
-  tier 1 by an independent fresh-context adversarial campaign.
+  tier 1 by an independent fresh-context adversarial review.
 - [x] The straddle caveat is carried in-statement: the potential family
   itself survives, since windows straddling the excursion pass for
   every gauge.

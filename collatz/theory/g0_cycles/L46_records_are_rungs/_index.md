@@ -151,12 +151,15 @@ form of the classical Eliahou-style cycle-length bounds,
 independently derived and certificate-backed. The record values and
 the additivity identity are exact; no statement here depends on
 floating-point computation.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 proof line-by-line through Lemmas 1-4 and T5/T6/T7, a fully independent
 record sweep to k = 200,000 reproducing all 37 records, a second 300-bit
 T7 certificate confirming the 43 dead rungs with R* live at both floors,
 and edge-case legs at the seed rung, single-rung levels, and the j = 1
-equality -- failed to refute the claim.
+equality -- failed to refute the claim. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests
+on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 **Literature.**
 [[library/barina_2020_convergence_verification/historical_verification_scope|The historical extraction records the strict range and descent semantics]]
@@ -181,7 +184,7 @@ the vocabulary the counting stratum runs on]].
   unconditionally by exact block additivity; T7's conditional
   cycle-length floor certified at both published floors (43 rungs
   dead, R* genuinely live); tier 1 by an independent fresh-context
-  refutation campaign.
+  refutation review.
 - [x] The silent block (R*, q_23) settled on
   [[theory/g0_cycles/L46_records_are_rungs/silent_block|silent_block]]:
   additivity continues exactly over R*, only R* is live there at

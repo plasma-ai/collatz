@@ -16,8 +16,17 @@ from typing import Optional
 __all__ = [
     'repository_files',
     'readable_files',
+    'reaches_precommit',
     'prospective_tree',
 ]
+
+#: the mathematics wiki, excluded whole by the pre-commit configuration
+_PRECOMMIT_EXCLUDED_ROOT = 'collatz/'
+
+#: the Lean project, excluded by the pre-commit configuration apart from the
+#: shell scripts under this prefix
+_PRECOMMIT_LEAN_ROOT = 'lean/'
+_PRECOMMIT_LEAN_SCRIPTS = 'lean/scripts/'
 
 
 def repository_files(root: pathlib.Path) -> list[pathlib.Path]:
@@ -88,6 +97,25 @@ def readable_files(root: pathlib.Path) -> list[pathlib.Path]:
             if not path.is_symlink() and path.is_file():
                 result.append(path)
     return sorted(result)
+
+
+def reaches_precommit(name: str) -> bool:
+    """Return whether a root-relative path can reach the pre-commit hooks.
+
+    Mirrors the top-level exclude of ``.pre-commit-config.yaml`` so a
+    mutating leg hands every covered working file to ``pre-commit run
+    --files`` and nothing the configuration drops whole: the mathematics
+    wiki is excluded entirely, and under ``lean/`` only the shell scripts
+    in ``lean/scripts/`` are checked (shfmt and shellcheck). The
+    configuration applies its own per-hook filters to what is handed over.
+    """
+    # the mathematics wiki never reaches a hook
+    if name.startswith(_PRECOMMIT_EXCLUDED_ROOT):
+        return False
+    # under lean/ only the scripts/ shell scripts do
+    if name.startswith(_PRECOMMIT_LEAN_ROOT):
+        return name.startswith(_PRECOMMIT_LEAN_SCRIPTS) and name.endswith('.sh')
+    return True
 
 
 def prospective_tree(

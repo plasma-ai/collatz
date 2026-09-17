@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent (R') integral-relaxation sweep with named mutation controls.
 
-Fresh implementation of the N27.2 sweep, written at a different seat from
+Fresh implementation of the N27.2 sweep, written independently of
 `integral_relaxation.py` and from the filed N26/N26.0/N26.2 definitions plus
 N27.0's closed form only (no code shared). It settles the (R') relaxation
 exhaustively per pass-gap and pins the N27.2 numbers as computed predicates.

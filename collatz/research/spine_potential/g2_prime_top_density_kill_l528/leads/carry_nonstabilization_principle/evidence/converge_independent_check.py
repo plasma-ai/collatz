@@ -1,6 +1,6 @@
 """Shared-nothing verification battery.
 
-Written at the CONVERGE seat.  Imports nothing from the attack drivers and
+Written independently.  Imports nothing from the attack drivers and
 re-derives every object from its *stated definition*:
 
   * the code's seed from the RAW shortcut dynamics (parity-vector inversion on
@@ -11,8 +11,8 @@ re-derives every object from its *stated definition*:
     infinite product, compared;
   * the attack's closed forms -269/115 -+ (2/27) P(128/243);
   * the Pade remainder E(z) = (1-z)P(z) - (1-2z) coefficientwise;
-  * the transport identity (T), plus this seat's SHIFT-transport extension;
-  * this seat's counter-finding: the square-excess floor that puts the
+  * the transport identity (T), plus this check's SHIFT-transport extension;
+  * this check's counter-finding: the square-excess floor that puts the
     Thue-Morse code INSIDE the L260 defect-floor mechanism's reach.
 
 Exact arithmetic only (int / Fraction).  No float enters any assertion; lambda
@@ -301,7 +301,7 @@ def main(out: Path) -> None:
     say(f"   finite-prefix transport (T): {trans_ok} exact termwise checks over "
         f"48 code pairs, {neg_delta} of them with Delta < 0")
 
-    # ---- this seat's extension: SHIFT transport
+    # ---- this check's extension: SHIFT transport
     shift_ok = 0
     for base_name, base in (("t", code_t), ("1-t", code_bar)):
         db = [2 + e for e in base]
@@ -313,7 +313,7 @@ def main(out: Path) -> None:
                 check(q_term(ds, j) == rr * q_term(db, j + sh),
                       f"shift transport termwise, base={base_name} m={sh} j={j}")
                 shift_ok += 1
-    say(f"   SHIFT transport (this seat's extension): {shift_ok} exact termwise "
+    say(f"   SHIFT transport (this check's extension): {shift_ok} exact termwise "
         f"checks; q'_j = 3^{{D_m}}2^{{-(D_m+m)}} q_{{j+m}}, so")
     say("     nu(shift^m eps) = r nu(eps) + (r - 1) - r A_m  with r = "
         "3^{D_m}/2^{D_m+m} — a nonzero rational affine image")
@@ -346,7 +346,7 @@ def main(out: Path) -> None:
         "leaves nu = -1 (no P coefficient)")
     say()
 
-    # ================== E. THIS SEAT'S COUNTER-FINDING: the square-excess floor
+    # ================== E. THIS CHECK'S COUNTER-FINDING: the square-excess floor
     say("E. COUNTER-FINDING — Thue-Morse squares and the L260 defect floor")
     say("   E1. the squares: t_{b+i} = t_{2b+i} = 1 - t_i for 0 <= i < b, b = 2^m")
     for mm in range(1, 12):

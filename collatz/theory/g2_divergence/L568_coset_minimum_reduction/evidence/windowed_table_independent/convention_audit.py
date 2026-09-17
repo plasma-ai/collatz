@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract and check the frozen convention ledger for the Lot 5 product."""
+"""Extract and check the frozen convention ledger for the Subject 5 product."""
 
 from __future__ import annotations
 

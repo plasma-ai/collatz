@@ -161,7 +161,7 @@ is the derived structure L1-L5 and the conservativity of the extension.
 The dependency graph records L32 alone: the rigidity-mirror analogy to
 L35 in the design notes above is motivational, and no proof step
 consumes L35 content. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- the filed statement matched
+fresh-context refutation review -- the filed statement matched
 clause-for-clause to the declared provenance (Ax4 and Ax5 verbatim, all
 derived lemmas with identical constants, the audit-repaired
 content-range honesty carried, the lemma numbering gap faithful),
@@ -178,7 +178,10 @@ deep-tail stress at k = 250 under extreme one-placements far beyond
 the evidence's random words; a two-route recomputation of F_m^beta
 with beta-scaling; and an L3 sharpness probe with maximal counting
 error landing comfortably inside the claimed bracket) -- failed to
-refute the claim.
+refute the claim. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

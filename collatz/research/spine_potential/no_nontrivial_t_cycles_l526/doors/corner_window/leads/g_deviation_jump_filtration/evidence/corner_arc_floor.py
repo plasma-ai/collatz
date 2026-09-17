@@ -23,7 +23,6 @@ import math
 from pathlib import Path
 import sys
 
-STAMP = "121.2"
 A = 325919355854421968365
 K = 205632218873398596256
 ALPHA = A - K
@@ -418,8 +417,7 @@ check("brute force: every valley arc's mass meets the computed floor mu",
       bad_floor == 0, f"violations={bad_floor}")
 
 report = {
-    "stamp": STAMP,
-    "outcome_scope": "CONVERGE extension, candidate proof awaiting adversarial audit",
+    "outcome_scope": "author extension, candidate proof awaiting adversarial audit",
     "corner": {"A": A, "K": K, "alpha": ALPHA, "beta": BETA, "delta": DELTA_AB},
     "arc_floor": {
         "N_sites": NSITES,

@@ -101,7 +101,7 @@ hold exactly on the trivial cycle and all three twin cycles).
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation campaign -- an extremal two-end attack (the
+fresh-context refutation review -- an extremal two-end attack (the
 attainable range of the reciprocal sum is (3L, 3(e^L - 1)], with 2.379x
 headroom at the claimed end), a no-element-at-the-floor certificate
 re-deriving L229's lower end, a rigorous 0.51 tail factor, and an own-walker
@@ -112,7 +112,10 @@ print's rounding, where X* is the closing floor price recorded on
 L230, the w92 closing price claim — the spread clause reads only
 L229's stated window, so its dependency set is exactly L229's. On the
 3n-1 twin the mirrored machinery realizes rather than excludes: the
-identity finds the realized cycles' harmonic means exactly.
+identity finds the realized cycles' harmonic means exactly. No record
+of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Literature.** [[library/barina_2020_convergence_verification/_index|The cycles shelf's
 Barina card grounds the C2 floor pin the pin clause consumes]] --
@@ -131,7 +134,7 @@ the (M92+) target rather than extended here.
 
 - [x] Proved (pin clause: corner cell + C2 floor pin only; spread
   clause: exactly L229's window conditionality); holding at tier 1 by
-  an independent fresh-context refutation campaign (extremal two-end
+  an independent fresh-context refutation review (extremal two-end
   attack, no-element-at-the-floor certificate, rigorous tail factor,
   own-walker twin gate).
 - [x] Evidence green at both precisions, including the twin gate on

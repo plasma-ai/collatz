@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """N3 -- the band/strip count bound, exact.
 
-This seat's own work.  Tier 0, author-recorded.
+The author's own work.  Tier 0, author-recorded.
 
 THE BLOCK-CARRY IDENTITY.  For a parity word W in cell (K,A) with block
 decomposition (s_nu, d_nu), nu = 1..r, write f_nu, n_nu for the cumulative

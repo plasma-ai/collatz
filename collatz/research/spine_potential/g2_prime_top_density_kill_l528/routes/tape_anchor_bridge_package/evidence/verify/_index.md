@@ -20,13 +20,13 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint reproduction
-(verify_lot2.py) — reverse radix decoding, homogeneous bit and
+(verify_tape_anchor_bridge.py) — reverse radix decoding, homogeneous bit and
 pair matrices with direct fixed points, exact rational shortcut
 iteration — and the catalog of inputs that make each leg fail,
 from the bridge-constant mutation to the two-hop ternary
 non-nesting witness.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_lot2.py|verify_lot2.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py|verify_tape_anchor_bridge.py]]: ...
 
 ***
 
@@ -73,11 +73,11 @@ no tier move. Repair of the card's unqualified nesting sentence and
 unfenced L568 consequences is owed to the card's author; this record does
 not edit the card.
 
-**The keeper leg** is preserved verbatim (`verify_lot2.py`, notes and
-failing inputs in `HARNESS_NOTES.md`). Run from the repository root:
+**The keeper leg** is preserved verbatim (`verify_tape_anchor_bridge.py`, notes
+and failing inputs in `HARNESS_NOTES.md`). Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_lot2.py
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/verify_tape_anchor_bridge.py
 ```
 
 Exit 0 with the `LOT2_DISJOINT_REPRO PASS` line is the record (about five

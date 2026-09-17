@@ -357,7 +357,7 @@ published p-adic windows covering L3 are the Väänänen–Wallisser
 pair (1989 imported on the ramp lead; 1991 measure strength) — the
 fence's force is entirely off-ray.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The SUST finitization step named exactly: (S) ⟺ (S_tail) ∧ RDX
+[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|rdx_finitization_splitting/]]: The SUST finitization step named exactly: (S) ⟺ (S_tail) ∧ RDX
 (candidate proof), and word-level RDX is FALSE by the burst–cooldown
 witness w*, an explicit DIV* word meeting every positional corpus
 law — so a finitization proof must consume ν(w)-integrality on the
@@ -464,7 +464,7 @@ branch) with its binding LOCK self-audit; plus the ceil-3d/2
 barrier and the wall: a cell-word tool that cannot close L527 by
 itself.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
+[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap/]]: The demand-sustainability instrument: SUST_pd/SUST_T exact
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
 zero-threshold obstruction SUST(B,0) = ∞, and the strength
 sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts

@@ -195,7 +195,7 @@ deeper floor scan m = 92..100 and the transition-pair pin.
 
 **Standing.** Proved, in the honest-negative sense: the machinery's exhaustion
 at this floor is certified, and what remains is priced. Holding at tier 1: an
-independent fresh-context refutation campaign -- the kernel recomputed from
+independent fresh-context refutation review -- the kernel recomputed from
 first principles (independent atanh-series enclosures and a certified continued
 fraction of delta), the least-denominator fraction certified two-sidedly by
 Stern-Brocot descent, and a fully independent exact ladder reproducing all seven
@@ -211,7 +211,10 @@ surviving integrality route at the witnessed convergents
 Floor growth alone is priced out in [_proof.md](_proof.md) part E: punching the
 ladder through at general m demands verified floors of bit-length ~0.66 m --
 verified ranges of size delta^m, the ceiling itself -- so the floor route is
-brute force restated, not an amplifier.
+brute force restated, not an amplifier. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Literature.** The three printed inputs are all shelf-held:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher 2023 card
@@ -239,7 +242,7 @@ C8 input]].
   with the strategy-independent certificate; by-product per-m K
   rows and the sharp clearing threshold (2^73 - 1, 2^74 - 1]
   certified.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (independent exact ladder, Stern-Brocot descent,
   independent enclosures).
 - [x]

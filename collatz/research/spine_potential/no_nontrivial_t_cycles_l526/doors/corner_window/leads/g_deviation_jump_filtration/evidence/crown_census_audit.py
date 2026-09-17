@@ -154,7 +154,7 @@ check("G^(2beta-alpha) = 32/27 and crown sum G^beta + G^(2b-a) = 68/27 in (Z/N)^
 check("CONTROL fires: the wrong constant 67/27 does NOT match the crown sum",
       (pow(g, BEc, N) + pow(g, m4c, N)) % N != (67 * inv27) % N, "")
 
-report = {"stamp": "121.2", "seat": "REVIEW independent census audit",
+report = {
           "ceiling": str(CEIL), "fourth_crown_floor": str(tot4),
           "checks": checks, "failures": failures,
           "status": "pass" if failures == 0 else "fail"}

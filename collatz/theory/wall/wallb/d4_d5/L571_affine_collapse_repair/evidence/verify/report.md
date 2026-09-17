@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report
 desc: |
-  The retained lot-1 record of the pooled fresh-context verification that
+  The retained subject-1 record of the batch fresh-context verification that
   carries L571's tier: restatement, checklist, weakest steps, strongest
   attack, dependency check and verdict (refutation-failed) reproduced
   verbatim from the report at commit 50226448, with its source,
@@ -15,10 +15,10 @@ updated: 2026-09-09T05:26:58Z
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report
 
-Retained lot 1 of the four-lot pooled fresh-context verification report of
+Retained subject 1 of the four-claim batch fresh-context verification report of
 the independent verifier, recorded at commit 50226448 — the report
 the card's Tier 1 paragraph cites, charged to refute L571 frozen at the pin
-below. The lot's own sections — restatement, checklist, weakest steps,
+below. The subject's own sections — restatement, checklist, weakest steps,
 strongest attack, dependency check, verdict — are reproduced below verbatim
 apart from two disclosed substitutions, recorded under Source.
 
@@ -33,16 +33,16 @@ command that reads it from the repository history. The readable copy
 `evidence/verify/assets/original_report_50226448.md` differs from it by the
 disclosed substitutions its index records and sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
-verification home, the first lot's claim, whose index records the provenance
+verification home, the first subject's claim, whose index records the provenance
 and those substitutions]]. The substitutions touch the header's vehicle and
 branch lines, the shared Independence and Harness index sections, and the
-dependency-check ledger reads. The lot sections below reproduce lines
+dependency-check ledger reads. The subject sections below reproduce lines
 311–500 of the original byte for byte except at two points. The line break
 inside the hyphenated word at the end of original line 337
 (`upper-natural-` / `density-zero`) is removed, rejoining lines 337 and 338,
 because the wiki linter rejects a hyphenated word split across lines. In the
 dependency check's `git show` command (original line 474) the author branch
-name is replaced by the commit the branch stood at when the lot was filed,
+name is replaced by the commit the branch stood at when the subject was filed,
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the report's Independence
 section records as the parent's most recent advance, so that the command
 replays from the repository history; it prints the same row. The readable
@@ -50,13 +50,13 @@ copy carries the same resolution at that line, so the sections below differ
 from it only at the rejoined line break. No other character differs.
 
 **Shared sections.** The report's subject block (pinned commit, verification
-order, per-lot frozen read sets), its `## Independence` section (lines
+order, per-subject frozen read sets), its `## Independence` section (lines
 54–119: committed base with no merge, invariant merge-base at the pin,
 `git archive` extraction with every target blob matched, no subscriptions,
 empty inbox) and its `## Harness index` (lines 120–310: every preserved leg
-with its rerun command and printed result) are shared by all four lots and
-apply to this lot. They are retained in the preserved original and are not
-repeated here. Harness items 1–3 are this lot's three legs; they are adopted
+with its rerun command and printed result) are shared by all four subjects and
+apply to this subject. They are retained in the preserved original and are not
+repeated here. Harness items 1–3 are this subject's three legs; they are adopted
 beside this page as `predicate_census.py`, `reverse_word_affine.py` and
 `farkas_survival.py`, with their run commands and route relation to the
 author evidence in the README.
@@ -65,7 +65,7 @@ author evidence in the README.
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
 The Independence section records that the 15 files of L571 and L167
 extracted from the pin all matched their Git blobs.
-Frozen pages and code read for this lot, quoted verbatim from the subject
+Frozen pages and code read for this subject, quoted verbatim from the subject
 block:
 
 - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md`
@@ -79,26 +79,26 @@ block:
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
 leads; `harness/…` and `tmp/execute/…` name files of the verification vehicle's
-own runtime directory at commit 50226448, written `<verify-node>/` in the
+own runtime directory at commit 50226448, written `<verifier>/` in the
 readable copy; the dependency check's ledger read is the author branch's
 `math/lemmas.md` as it stood at filing time, commit 409cdd53 (see Source). No
 path has been repointed, so the audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
 reviewer only by the verification vehicle's branch name (written
-`<verify-node>` in the readable copy); its prose is first person and names
+`<verifier>` in the readable copy); its prose is first person and names
 no person or model beyond that name. It names no grader and contains no
 grading section. The card's sentence that the commissioning reviewer graded
 this record and adjudicated the move is the card's own record, not the
 report's. Nothing is added here.
 
-**Verdict of this lot.** **refutation-failed** — the whole pinned
+**Verdict of this subject.** **refutation-failed** — the whole pinned
 statement, limited to its witnessed inventory and explicit fences, as the
 verdict section below states.
 
-## Lot 1 (L571) sections, verbatim (lines 311–500 of the original; one line wrap rejoined, one branch name resolved)
+## Subject 1 (L571) sections, verbatim (lines 311–500 of the original; one line wrap rejoined, one branch name resolved)
 
-## Lot 1 (L571) — restatement
+## Subject 1 (L571) — restatement
 
 Under the shortcut map \(T_{q,c}\), an odd-to-odd Syracuse segment with
 valuations \(a_i\) has the exact affine expansion
@@ -135,7 +135,7 @@ L167, no MARF decrease can hold outside such an exceptional set. It does not
 exclude window-tuned readers outside that inventory, claim a \(q=5,9\)
 decrease kill, or infer an infinite-horizon density statement.
 
-## Lot 1 (L571) — checklist
+## Subject 1 (L571) — checklist
 
 | Audit mode | Verdict |
 |---|---|
@@ -185,7 +185,7 @@ Concrete failing inputs for the twelve frozen author checks:
 | CRT shares | Feed even \(M=2\): a power-of-two step no longer permutes all labels. |
 | AP-tail count | Put the finite upper endpoint below the threshold; positivity fails. |
 
-## Lot 1 (L571) — weakest steps
+## Subject 1 (L571) — weakest steps
 
 **1. The corrected compound member price.** The parameter condition
 \(v_2(3z+1)=t+1\) is one class modulo \(2^{t+2}\). Multiplication by 2
@@ -224,7 +224,7 @@ EVEN3X1 direction cancels the shifted \(3x+1\) coefficient. The exact symbolic
 leg checked both cancellations; removing the fifth row makes the cancellation
 fail.
 
-## Lot 1 (L571) — strongest attack
+## Subject 1 (L571) — strongest attack
 
 The strongest attack targeted the only place where the displayed proof is
 terse rather than local algebra: it says that non-eating of the initial label
@@ -255,7 +255,7 @@ including negative starts omitted by the author fixtures. No target
 counterexample was found within those exhaustive bounds, and the algebraic
 derivations cover the remaining quantified cases.
 
-## Lot 1 (L571) — dependency check
+## Subject 1 (L571) — dependency check
 
 At filing time the sanctioned live read was:
 
@@ -271,7 +271,7 @@ id=L167 area=g0_cycles status=proved tier=1 lean=
 
 The live row carries no stale marker. L167 is the only premise the proof
 consumes, and its fixed-window standard/compound Farkas closure is exactly the
-part used. There is no batch-internal dependency for this lot.
+part used. There is no batch-internal dependency for this subject.
 
 L204 is a refuted comparison target whose compound price L571 re-proves;
 L249/L560 are predecessor identifications; L48/L70/L491 are optional
@@ -279,7 +279,7 @@ corroboration explicitly disclaimed as inputs. They are not clause-(e)
 dependencies. The declared `depends_on: [L167]` therefore agrees with the
 actual proof consumption, and dependency check (e) passes.
 
-## Lot 1 (L571) — verdict
+## Subject 1 (L571) — verdict
 
 **refutation-failed**
 

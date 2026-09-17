@@ -129,7 +129,7 @@ restriction is checkability-only, not load-bearing -- the proof uses
 only lambda >= 1, and the lemma holds outside the stated ranges
 (verified at c = 3, theta = 1/2, S = Z+); every in-corpus consumer
 (theta = 9/40, 27/64; c <= 1) sits inside it. The claim holds at
-tier 1: an independent fresh-context refutation campaign matched the
+tier 1: an independent fresh-context refutation review matched the
 filed inequality, constant, threshold, and mandatory fencing to the
 row of record; re-derived all three proof steps by hand (pullback
 exactness, the floor bookkeeping including the -1, the re-anchoring
@@ -140,8 +140,11 @@ adversarially tight instances (extremal sets at the floor, maximal
 one-sided distortions, N swept at integer resolution from the exact
 threshold) plus ledger certificates re-verified exhaustively to 10^6
 -- that failed to refute the claim. No second-route harness is
-filed: the campaign's instances are property-random and the primary
-evidence already covers the chain shape.
+filed: the review's instances are property-random and the primary
+evidence already covers the chain shape. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or
+the tier is revised.
 
 ## Roadmap
 

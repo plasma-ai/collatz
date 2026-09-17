@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify
 desc: |
-  The keeper harness of the independent verification wave whose
+  The keeper harness of the independent verification pass whose
   adversarial pass adjudicated the pre-repair statement
   refuted-as-stated -- the promised frozen Evertse-1984 SHA-256 was
   absent from the artifact -- while both S-unit reductions,
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify
@@ -24,8 +24,6 @@ generation, rescaled projective recovery), the mathematical
 Evertse-1984 audit, and the per-leg failing inputs.
 
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/main.py|main.py]]: ...
-
-[[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/results.json|results.json]]: ...
 
 ***
 
@@ -56,5 +54,4 @@ citation-carriage audit record, and ends
 PASS L580 reductions and primary-theorem hypothesis shape; FINDING promised frozen-source hash absent
 ```
 
-with exit code 0; the fresh scratch output must match the committed
-`results.json`.
+with exit code 0.

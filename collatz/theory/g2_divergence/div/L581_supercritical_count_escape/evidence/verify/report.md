@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report
 desc: |
-  The retained lot-3 record of the pooled fresh-context verification of
+  The retained subject-3 record of the batch fresh-context verification of
   L581 at pin bfee10d3: restatement, checklist, weakest steps, strongest
   attack, dependency check and verdict (refuted-as-stated on the row
   whole, the main escape theorem surviving) reproduced verbatim from the
@@ -15,14 +15,15 @@ updated: 2026-09-09T05:26:58Z
 
 # theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report
 
-Retained lot 3 of the four-lot pooled fresh-context verification report
+Retained subject 3 of the four-claim batch fresh-context verification report
 of the independent verifier, filed at commit 50226448 — the
 report the card's roadmap cites, charged to refute L581 frozen at the pin
-below. The lot's own sections — restatement, checklist, weakest steps,
-strongest attack, dependency check, verdict — are reproduced below
-verbatim, except that the dependency check's ledger read command names
-the parent revision in place of the branch that held it. The in-place
-repairs the card records answer this lot's defects; the repaired
+below. The subject's own sections — restatement, checklist, weakest steps,
+strongest attack, dependency check, verdict — are reproduced below with
+two substitutions: the dependency check's ledger read command names the
+parent revision in place of the branch that held it, and the original's
+batch position word is written `subject`. The in-place
+repairs the card records answer this subject's defects; the repaired
 statement's own independent re-verification has not run.
 
 **Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
@@ -34,31 +35,33 @@ the corpus proper (theory, research, library), which is why it is filed here.
 The original is 1291 lines. Its readable copy,
 `evidence/verify/assets/original_report_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
-verification home, the first lot's claim, whose index records the source
-path and revision and lists the copy's substitutions]]. The lot sections
-below are lines 781–1035 of the original, with one substitution: the
+verification home, the first subject's claim, whose index records the source
+path and revision and lists the copy's substitutions]]. The subject sections
+below are lines 781–1035 of the original, with two substitutions: the
 dependency check's ledger read command, which the original wrote against
 the parent branch, is written here against that branch's tip at filing
-time, `409cdd53`; the readable copy writes the same commit in full.
+time, `409cdd53` (the readable copy writes the same commit in full); and
+the original's batch vocabulary is written in the corpus's terms — a lot
+is a subject, in the section headings and the running text.
 
 **Shared sections.** The report's subject block (pinned commit, verification
-order, per-lot frozen read sets), its `## Independence` section (lines
+order, per-subject frozen read sets), its `## Independence` section (lines
 54–119: committed base with no merge, invariant merge-base at the pin,
 `git archive` extraction with every target blob matched, no subscriptions,
 empty inbox) and its `## Harness index` (lines 120–310: every preserved leg
-with its rerun command and printed result) are shared by all four lots and
-apply to this lot. They are retained in the preserved original and are not
-repeated here. Harness items 8–11 are this lot's baseline and three
+with its rerun command and printed result) are shared by all four subjects and
+apply to this subject. They are retained in the preserved original and are not
+repeated here. Harness items 8–11 are this subject's baseline and three
 independent legs; they were not adopted into this tree and exist only beside
 the report at commit 50226448.
 
 **Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
-The Independence section records that all 16 target files of this lot
+The Independence section records that all 16 target files of this subject
 (the card, proof, main evidence and capped-stream leg among them)
 matched their objects at the pin. The dependency check reads
-lot 2 (L584) as a batch-internal premise of the row's corollary.
-Frozen pages and code read for this lot, quoted verbatim from the subject
+subject 2 (L584) as a batch-internal premise of the row's corollary.
+Frozen pages and code read for this subject, quoted verbatim from the subject
 block:
 
 - `math/g2_divergence/div/L581_supercritical_count_escape/_index.md`
@@ -82,17 +85,17 @@ kept verbatim. The audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
 reviewer only by the verification vehicle's branch name (written
-`<verify-node>` in the readable copy); its prose is first person and names
+`<verifier>` in the readable copy); its prose is first person and names
 no person or model beyond that name. It names no grader and contains no grading section. Nothing is added
 here.
 
-**Verdict of this lot.** **refuted-as-stated** on the row whole, with
+**Verdict of this subject.** **refuted-as-stated** on the row whole, with
 the main cofinally-tame escape theorem surviving, as the verdict section
 below states. No tier moves on this record.
 
-## Lot 3 (L581) sections, verbatim (lines 781–1035 of the original)
+## Subject 3 (L581) sections (lines 781–1035 of the original)
 
-## Lot 3 (L581) — restatement
+## Subject 3 (L581) — restatement
 
 For the positive shortcut map
 
@@ -141,7 +144,7 @@ realizes it: the effective prefix exclusion is assigned to L584 Theorem C
 and the tail-level sentence to L362. No H2 cap, width optimality, \(3x-1\)
 twin assertion, or advance of L528 is claimed.
 
-## Lot 3 (L581) — checklist
+## Subject 3 (L581) — checklist
 
 | Audit-checklist item | Finding |
 |---|---|
@@ -168,7 +171,7 @@ the executable's shifted finite schedule is not the corollary's unshifted
 infinite sequence. The route/door material was not used to repair either
 target clause.
 
-## Lot 3 (L581) — weakest steps
+## Subject 3 (L581) — weakest steps
 
 The main escape mechanism survives after one local inequality repair.
 
@@ -239,7 +242,7 @@ This proves a nearby precise sentence, but it does not choose that inventory
 for the frozen statement or make the shifted finite author computation an
 exact reproduction of it.
 
-## Lot 3 (L581) — strongest attack
+## Subject 3 (L581) — strongest attack
 
 The strongest direct attack is the record-inventory/phase split, reproduced
 by `harness/lot3_l581/leg_c_mechanical.py`.
@@ -288,7 +291,7 @@ The complete three-case proof, the factor-two crossing, L325's clock
 factorization, and L326's growing-ratio interface survived the disjoint
 exact-arithmetic reproductions.
 
-## Lot 3 (L581) — dependency check
+## Subject 3 (L581) — dependency check
 
 Immediately before filing, the parent tip was
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. The sanctioned read
@@ -318,13 +321,13 @@ No row carried a stale marker.
   tier 1.
 - L584 was tier 0 at the freeze and is batch-internal. The verify contract
   says such a citation satisfies (e) only if the cited claim itself passes
-  this report. Lot 2 did not pass as a row whole. On the mandatory
+  this report. Subject 2 did not pass as a row whole. On the mandatory
   row-as-unit reading, L581's effective corollary therefore fails (e)
   outright.
 
 The dual clause-local reading is materially different and is also filed.
-Lot 2's attacks did not refute Theorem C's fixed-phase cell inequality or
-its \(B_{\rm safe}\ge h'-2\) growth; Lot-3 leg C recomputed
+Subject 2's attacks did not refute Theorem C's fixed-phase cell inequality or
+its \(B_{\rm safe}\ge h'-2\) growth; Subject-3 leg C recomputed
 \(B_{\rm safe}=8,68,491,24738\) at four rungs. Under that narrower reading,
 a fixed realizer of \(W\) would, after one step, realize the excluded block
 \(W(1),\ldots,W(N)\), so the effective prefix argument survives. L362
@@ -332,12 +335,12 @@ independently supplies the weaker tail conclusion. This clause-local survival
 cannot cure the contract's batch rule, and the main escape theorem itself
 does not consume L584 at all.
 
-## Lot 3 (L581) — verdict
+## Subject 3 (L581) — verdict
 
 **refuted-as-stated**
 
 The row whole fails the mandatory batch dependency check because its effective
-corollary consumes L584 and Lot 2 did not pass as a row. Independently, its
+corollary consumes L584 and Subject 2 did not pass as a row. Independently, its
 record-high sentence omits a load-bearing inventory while the evidence changes
 the phase, and its evidence falsely describes a finite float-based growth test
 as an exact unboundedness verification. The proof also contains the real but

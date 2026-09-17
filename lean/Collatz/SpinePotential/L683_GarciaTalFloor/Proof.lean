@@ -1,6 +1,6 @@
 /-
-Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean -- candidate
-kernel proof of L683.
+Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean -- the kernel
+proof of claim L683 (the Garcia--Tal FLOOR).
 
 Two plain-namespace assembly routes are retained -- two packagings of one
 census core (both rest on `o3d_dyadic_card_le`), not independent proofs.  The
@@ -26,7 +26,7 @@ not an independent proof. -/
 theorem claim_from_dyadic : statement :=
   Collatz.cvg_garciaTalFloor
 
-/-- **L683, candidate kernel proof.** -/
+/-- **L683, kernel proof.** -/
 theorem claim : L683.statement := claim_from_census
 
 #print axioms statement_iff_garciaTalFloor

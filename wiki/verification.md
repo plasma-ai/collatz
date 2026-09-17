@@ -87,7 +87,7 @@ that grader and the reviewer by role. If more than one grader is needed to
 resolve a conflict, preserve their distinct judgments and identify, by role, the
 judgment that authorized the resulting standing. A fresh-context session reviews
 and a separate fresh-context session grades, each given only its assignment;
-both are named on the claim card by role and model.
+both are named on the claim card by role, and by model when disclosed.
 
 For a review seeking tier 1, the assignment contains:
 
@@ -430,10 +430,18 @@ the page that holds it:
 - L369 symbolic certificates: `metadata_sha256` and `witnesses_sha256` bind a
   certificate to the finite input it certifies.
 - L238: the census identity of a 7 MB object the repository does not hold.
-- L3 `lean_fidelity`: the reviewer's sealed keeper leg — a keeper leg is the
-  reviewer's independent runnable check, retained under `evidence/verify/` — and
-  subject packet (under `assets/examiner/`), the grader's `GRADING.json` and the
-  grading inputs, kept byte-identical as the reviewed and grading subject.
+- L3 `lean_fidelity`: four groups of files kept byte-identical as the reviewed
+  and grading subject — the reviewer's sealed keeper leg with its subject packet
+  (a keeper leg is the reviewer's independent runnable check, retained under
+  `evidence/verify/`; here the ten files under `assets/examiner/keeper/`, six of
+  them the subject under `assets/examiner/keeper/subject/`), the reviewer's
+  sealed original report `assets/examiner/REPORT_ORIGINAL.md` and structured
+  report `assets/examiner/REPORT.json`, the grader's
+  `assets/grader/GRADING.json`, and the nine grading inputs under
+  `assets/grading_inputs/`. The two sealed reports and `GRADING.json` keep the
+  seat, session and harness names the reviewer and grader wrote: the grade
+  applies to the exact bytes of the two reports, and `GRADING.json` is kept as
+  the grader wrote it.
 - Library cards whose only identity of the edition read is a digest: the unheld
   inspected editions on the `mazur_2026_positive_density_log_time` and
   `vaananen_wallisser_1989_tschakaloff_independence` cards, and the unheld

@@ -126,7 +126,7 @@ equal to the DP prediction), every margin positive with per-level minima
 matching (2 at j = 1, 4 at j = 2, 24,159,191,040 at j = 29), the unique tight
 point at n = 1, a whole-number scan sigma = chi to 2^20 (full), and mutation
 probes (a threshold shifted by one member and a dropped dip level are both
-caught). Holding at tier 1: an independent fresh-context campaign re-enumerated
+caught). Holding at tier 1: an independent fresh-context review re-enumerated
 the first-dip classes to level 30 with its own exact affine state — exactly
 1,166,059 classes over exactly the 19 Beatty levels, level 30 itself dipless as
 the Beatty law demands — confirmed the unique tight point n = 1 and its
@@ -136,7 +136,10 @@ stays 2^20), and pressed both NOT-full-conjecture parentheticals mathematically,
 finding both correct as stated. The refutation program against the audit is
 recorded walled at the
 [[research/models_computation/sigma_chi_agreement_l22/doors/refute_class_audit/_index|refute_class_audit]]
-door. No Lean declaration exists for this claim in this tree.
+door. No Lean declaration exists for this claim in this tree. No record of that
+verification (revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 ## Roadmap
 
@@ -144,7 +147,7 @@ door. No Lean declaration exists for this claim in this tree.
   with strict-monotonicity propagation, enumeration completeness via
   the Terras bijection, and the finite exact audit of all 1,166,059
   classes with n = 1 the unique tight point.
-- [x] Tier 1: an independent fresh-context campaign re-enumerated the
+- [x] Tier 1: an independent fresh-context review re-enumerated the
   classes with its own exact affine state, confirmed the unique tight
   point, doubled the whole-number scan to 2^22, and pressed both
   NOT-full-conjecture parentheticals, finding them correct.

@@ -36,7 +36,7 @@ the author engine now refuses `python3 -O` (its `assert` gates are
 load-bearing under the ordinary invocation). The report of record and the
 disjoint keeper harness behind this verdict are adopted at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/_index|evidence/verify/]]:
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot1_universal_ladder/verify_lot1.py|verify_lot1.py]]
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/universal_ladder/verify_universal_ladder.py|verify_universal_ladder.py]]
 with its three planted controls, so the verdict's executable leg re-runs
 from this tree.
 

@@ -28,7 +28,7 @@ verification dossiers consumed by linked theory claims.
 
 ***
 
-**Significance.** The G0 front of the campaign: the charter conjecture
+**Significance.** The G0 front of the program: the charter conjecture
 fails if a positive orbit enters a cycle other than the trivial one, and
 this claim says no such cycle exists. Through
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] it is one of

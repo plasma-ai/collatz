@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e
 desc: |
-  Lot (e)'s adopted leg: independent_reverse_transfer.py, the exact
+  Subject (e)'s adopted leg: independent_reverse_transfer.py, the exact
   reverse/high-bit-lift attack on the (T6) parity-bit transfer — 1,016
   depth words, 6,152 rows, both gap-bit values occurring — with the
   discriminating position-22-versus-21 endpoint witness and the x-1
@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e/README|README]]: The verifier's lot-(e) harness note, adopted: the structurally
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e/README|README]]: The verifier's subject-(e) harness note, adopted: the structurally
 disjoint reverse transfer attack behind the route's 6,152-row
 survival statement, its disjointness argument, and the two concrete
 failing inputs (the left-shifted window and the x-1 sign flip).
@@ -26,6 +26,6 @@ failing inputs (the left-shifted window and the x-1 sign flip).
 ***
 
 The executable backing for the route's "structurally disjoint 6,152-row
-reverse enumeration". Every transfer equality survived the attack; the lot
+reverse enumeration". Every transfer equality survived the attack; the subject
 falls on proof custody, not on the identity. Its two printed red witnesses are
 the named failing inputs.

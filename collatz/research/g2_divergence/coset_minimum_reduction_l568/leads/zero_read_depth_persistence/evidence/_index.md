@@ -38,7 +38,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Exact standard-library/_index.md integer arithmetic throughout; no floating-point
+Exact standard library integer arithmetic throughout; no floating-point
 value and no logarithm call decides any verdict; every printed claim is
 exit-determining.  The primary battery and the three own_* probes are
 independent implementations of the same stated rule — every advertised

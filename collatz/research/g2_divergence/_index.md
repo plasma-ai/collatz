@@ -225,7 +225,11 @@ bit into an exclusion.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The divergence collection gathers the research approaches to G2, the claim that
+no positive orbit diverges, and the floors that a divergent orbit would have to
+defeat. Its live door is the DIV/CARRY split of the G2' kill worked in the div,
+z and zeta families; the statistical (b2) and backward-tree (bx, c1) families
+record what counting alone cannot certify.
 
 The attack material for the area's open kill target,
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] (the

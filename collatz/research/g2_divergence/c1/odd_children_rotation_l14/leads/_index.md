@@ -40,7 +40,7 @@ scale-neutral line that is the corpus's 1/L3 criticality -- with the
 three unbridged star-conjectures as the published form of the door's
 self-propagation question and a test object for L36's bounded-summary
 kill-or-confirm. What would advance it is acquisition of both sources
-into the library/_index.md and the identification check of his generator
+into the library and the identification check of his generator
 recursion against the corpus's first derived rung (L133's sigma_1
 filtration, L163's substitution identity). Literature is tier-0
 context throughout; nothing in the folder asserts standing.

@@ -23,8 +23,8 @@ python3 collatz/theory/g1_tower/L428_shared_break_ledger/evidence/verify/main.py
   --output /tmp/L428_verify_results.json
 ```
 
-The committed `results.json` in this directory is the record of the
-independent verification wave; compare the fresh scratch output against it.
+The run writes its summary to the `--output` path given on the command
+line; no run output is committed, and a cached summary warrants nothing.
 
 All bounds are explicit. Every claim-bearing comparison uses Python integers;
 there is no floating-point arithmetic.

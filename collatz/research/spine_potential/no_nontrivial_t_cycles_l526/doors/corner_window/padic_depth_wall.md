@@ -26,7 +26,7 @@ updated: 2026-08-01T06:00:00Z
 tier is asserted anywhere on this page.
 
 **Independent fresh-context verification of the merged page bytes, verdict of
-record (the pooled fresh-context verification's report of record, retained at
+record (the batch fresh-context verification's report of record, retained at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report]],
 in its depth-wall section): REFUTED-AS-STATED at Theorem 5(iii) ONLY.** The
 least depth at which (ii) pins a corner cycle minimum is **46, not 47**:
@@ -37,7 +37,7 @@ and the old clause compared `3^m` against `X*` absolutely; the odd
 depth-45 witness pair is on the verifier's report, retained at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report of record]]
 beside that pass's preserved leg
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot2_padic_depth_wall/verify_lot2.py|verify_lot2.py]],
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/padic_depth_wall/verify_padic_depth_wall.py|verify_padic_depth_wall.py]],
 which prints the pair and re-derives the corrected least depth. Everything else on
 the page survived the stipulated attacks, with the SAFE Theorem-4
 constants pinned as `9.8155e19` / `28.70` (the previously displayed

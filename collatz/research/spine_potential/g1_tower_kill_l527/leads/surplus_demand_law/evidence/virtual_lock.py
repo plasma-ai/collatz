@@ -84,7 +84,7 @@ def run():
             ratio_hi = ratio if ratio_hi is None else max(ratio_hi, ratio)
             n += 1
     check("Phi_J = 2^{d_J} / (P_{r_J} H_J) exactly", True, f"{n} blocks")
-    # CORRECTED at this seat: (1+S)/H is NOT bounded below -- H_J carries the
+    # CORRECTED here: (1+S)/H is NOT bounded below -- H_J carries the
     # CURRENT block's E_J, which S_{r_J} (a prefix sum, stopping at r_J) does
     # not.  So the height quotient is strictly SMALLER than the virtual-LOCK
     # quotient, i.e. C7 is the SAFER (harder to fire) of the two.

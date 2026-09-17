@@ -2,7 +2,7 @@
 """The ladder-free HR reduction, the exact dyadic
 threshold for {1,2}-runs, and the two-regime joint ceiling.
 
-2.10 REVIEW correction (adjudicated, witnesses in the RESOLVE record):
+Review correction (adjudicated; witnesses recorded on the door page):
 N2a originally classified the exhaustive band by the continuant entry K
 vs 2^T -- a proxy the blocked word 2^7 1^6 at (13,7) refutes (K = 6656
 <= 2^13 yet its Perron root exceeds 2^13: trace 8358, f(2^13) < 0, it
@@ -449,7 +449,7 @@ for r in [x for x in ACTIVE if x in (6, 8, 13, 16, 20, 25, 29, 40, 60, 80, 100)]
     tmax = 0
     while F[tmax + 2] * Q[h] + F[tmax + 1] * Q[h - 1] > 2 ** (tmax + 3):
         tmax += 1
-    # 2.10 REVIEW correction: tmax is already the LAST PASSING t, so the
+    # Review correction: tmax is already the LAST PASSING t, so the
     # exact all-1 ceiling is T_1(r) = tmax (T_1(8) = 37: t = 38 gives
     # 1012694259971 <= 2^40), not tmax + 1.
     reach_rows.append((r, n.bit_length(), ell, int(m_suff), tmax))
@@ -492,7 +492,7 @@ tworeach = []
 for r in (6, 8, 13):
     m = exact_reach_all_twos(r)
     tworeach.append((r, m, r + m))
-# 2.10 REVIEW correction: exact_reach_all_twos(r) puts the 2-bar after
+# Review correction: exact_reach_all_twos(r) puts the 2-bar after
 # DIGITS[:r+2], so each row's tail OBJECT is beta_{r+2}, not beta_10 --
 # the r = 6 row reads (reach 9, first dead 16) on beta_8. On beta_10
 # (prefix 10, the wall's object) the r = 6 numbers are reach 8, first

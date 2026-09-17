@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:29:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure/evidence
@@ -20,11 +20,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure/evidence/main.py|main.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure/evidence/requirements.lock|requirements.lock]]: ...
-
 ***
 
-Run `python3 main.py` (no arguments; about three seconds). It prints one
+Standard library only; no third-party dependency. Run `python3 main.py`
+(no arguments; about three seconds). It prints one
 line per check and exits 0 only if the final line reads `RESULT GREEN`.
 
 Every test orbit is convergent, so the leg exercises the unconditional

@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L565_ks_mass_closing_composite
 desc: |
   L565 (conditional KS-mass cashing lemma -- refuted as stated by
-  pooled fresh-context verification, re-scoped in place): under five
+  batch fresh-context verification, re-scoped in place): under five
   named financing hypotheses (exhaustive window-class allocation,
   per-class charge/count caps, an all-levels up-exit tail,
   convention routing, dominance over sum_j j R_j 2^{-j}) the
@@ -102,7 +102,7 @@ L651 at that row's live tier and the floor itself held by L683]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original unconditional statement was **refuted as stated** by
-independent pooled fresh-context verification charged to refute it, whose
+independent batch fresh-context verification charged to refute it, whose
 report of record is committed at this claim's
 `evidence/verify/report.md`, with its
 runnable countermodel harness beside it at
@@ -156,14 +156,14 @@ valuation sum 46, with 18 chained segments >7.6. Exact Theta_eps is unpinned,
 so these are only the two registered proxy classes. In particular the data
 neither prove nor refute either asymptotic count hypothesis. Scope of the
 forcing, two-sided (the extended census on the financing route,
-evidence/extended_levels): the registered non-dipping filter excludes
-nothing at any enumerable level (the operational corridor class coincides
-with the unfiltered class there, proven by exhaustive enumeration through
-j = 30, where the display fails at every level 16-30 with 25-40%
-violation share), while the asymptotic corridor restriction itself is
-untestable by any feasible census — the census decides the display
-question on the operational class and cannot engage the corridor
-hypothesis beyond it.
+evidence/st_free_charge_financing/extended_levels): the registered
+non-dipping filter excludes nothing at any enumerable level (the operational
+corridor class coincides with the unfiltered class there, proven by
+exhaustive enumeration through j = 30, where the display fails at every level
+16-30 with 25-40% violation share), while the asymptotic corridor restriction
+itself is untestable by any feasible census — the census decides the display
+question on the operational class and cannot engage the corridor hypothesis
+beyond it.
 
 This high-chain residue is distinct from the narrow **threshold sliver**
 `Theta_eps(j)<gap<g*(j)` recorded on the route: that threshold sliver has a
@@ -178,7 +178,7 @@ nonmovable theorem signs `2^{E+1}>3^g` (positive affine carry from `3x+1`),
 L330(c)'s `#up=#down+1`, and carry positivity. The split provides no
 sign-blind kill; it is only a conditional financing schema.
 
-**Defect record (from the pooled verification report).** The exact defects of
+**Defect record (from the batch verification report).** The exact defects of
 the superseded
 statement, each with the audit's witness or missing-warrant citation:
 
@@ -219,7 +219,7 @@ L565 remains a valid conditional theorem schema: none of its five hypotheses
 or implications is retracted.  Its stated conclusion
 `sum_j j R_j 2^{-j}<infinity` is the target of L651 (tier read live), which
 supplies it on every divergent positive orbit using the per-window census and
-run injection with none of L565's clauses.  **Grading of record (pooled
+run injection with none of L565's clauses.  **Grading of record (batch
 fresh-context verification):** the retirement of the five-clause financing
 program rode L651's pinned sharp-route proof chain and is refuted-as-stated
 at that chain; L651's proof is restated in place at the conservative census
@@ -232,7 +232,7 @@ a separately named non-ledger payoff.
 
 ## Roadmap
 
-- [x] Refuted as stated by pooled fresh-context verification and
+- [x] Refuted as stated by batch fresh-context verification and
   re-scoped in place onto the warranted conditional clause set; the defect
   record above carries the exact witnesses.
 - [x] Adopted at tier-0 standing,

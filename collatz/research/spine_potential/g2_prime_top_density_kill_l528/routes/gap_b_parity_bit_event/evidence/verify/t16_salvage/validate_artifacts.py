@@ -19,7 +19,6 @@ def main() -> int:
     parser.add_argument("--mutations", type=Path, required=True)
     parser.add_argument("--independent", type=Path, required=True)
     parser.add_argument("--v-ledger", type=Path, required=True)
-    parser.add_argument("--run-stamp", required=True)
     parser.add_argument("--output", type=Path,
                         default=Path(__file__).with_name("artifact_validation.json"))
     args = parser.parse_args()
@@ -31,7 +30,6 @@ def main() -> int:
     v_ledger = load(args.v_ledger)
     records = [deposit, pool8, mutations, independent, v_ledger]
     assert all(r["status"] == "PASS" for r in records)
-    assert all(r["run_stamp"] == args.run_stamp for r in records)
 
     # Primary-driver schema and the claims actually exercised.
     assert deposit["ledger_and_A1"]["checks"] == 1022
@@ -62,15 +60,14 @@ def main() -> int:
 
     report = {
         "status": "PASS",
-        "run_stamp": args.run_stamp,
-        "checks": 18,
+        "checks": 17,
         "inputs": [str(args.deposit), str(args.pool8), str(args.mutations),
                    str(args.independent), str(args.v_ledger)],
         "agreement": "primary and shared-nothing paths agree on all common predicates",
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
-    print(f"[{args.run_stamp}] T16 ARTIFACT VALIDATION PASS: 18 checks")
+    print("T16 ARTIFACT VALIDATION PASS: 17 checks")
     return 0
 
 

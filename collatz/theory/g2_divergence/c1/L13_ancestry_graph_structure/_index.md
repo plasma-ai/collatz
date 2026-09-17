@@ -104,7 +104,7 @@ template the exact-cover program hunts positive-density analogs of]].
 [_proof.md](_proof.md), consuming
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] for every
 preimage computation. Holding at tier 1: an independent fresh-context
-refutation campaign -- the statement audited against the row of record
+refutation review -- the statement audited against the row of record
 including the cycles-plus-trees repair carried inline, the proof
 re-derived hostilely (attachment analysis at the cycle, the ray
 residue argument, the exact count identity including the silent
@@ -114,7 +114,10 @@ of the filed methods (entry-through-8 exhaustive to 10^6; ray equality
 re-derived by forward orbit scan, a method independent of the backward
 BFS, with branching negative controls confirming the method's
 sensitivity; count boundaries at exact powers; an independent recount
-of the cousin 17-cycle) -- failed to refute the claim.
+of the cousin 17-cycle) -- failed to refute the claim. No record of that
+verification (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

@@ -96,7 +96,7 @@ exceeds it by about 2.4e-9); the evidence harness certifies the
 bounds as stated here by exact rational arithmetic.
 
 The claim holds at tier 1: an independent fresh-context refutation
-campaign matched all four legs to the successor row of record with
+review matched all four legs to the successor row of record with
 the relabeling honesty carried exactly; scrutinized the declared
 statement repair hardest and certified it SHARP with its own 2^-120
 dyadic enclosure machinery (M(51/128) - 0.99924335 = +2.35e-9 -- the
@@ -109,7 +109,7 @@ cosmetic); and mounted original attacks (independent enclosures of
 all four mass endpoints, a q = 2048 midpoint probe localizing theta*
 to the bracket's upper half, and a 500-placement random extension of
 the termwise domination) that failed to refute the claim. The
-campaign's harness is preserved verbatim as
+review's harness is preserved verbatim as
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/evidence/verify/_index|verify]]
 evidence.
 

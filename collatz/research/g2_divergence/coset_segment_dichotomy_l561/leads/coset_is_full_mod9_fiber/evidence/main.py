@@ -107,7 +107,7 @@ def period_walk(n: int) -> tuple[int, ...]:
 
 
 def fibre(n: int) -> set[int]:
-    """Return ``S_n``, the full ``{4,5}`` fibre modulo 9 below ``3^n``."""
+    """Return ``S_n``, the full ``{4,5}`` fiber modulo 9 below ``3^n``."""
 
     modulus = 3**n
     return set(range(4, modulus, 9)) | set(range(5, modulus, 9))

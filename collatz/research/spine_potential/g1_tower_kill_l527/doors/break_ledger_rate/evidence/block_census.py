@@ -41,7 +41,6 @@ from sympy import factorint
 
 
 TAIL_PAD = 32
-STAMP = "3.5"
 
 
 def v2(n: int) -> int:
@@ -491,7 +490,6 @@ def census(
         row.update(prime_summary[p])
         prime_rows.append(row)
     result = {
-        "stamp": STAMP,
         "status": "PASS" if not failures else "FAIL",
         "domain": seed_meta,
         "counts": dict(counts),
@@ -648,7 +646,6 @@ def main() -> int:
             "exit_gap",
         ],
     )
-    print(f"stamp={STAMP}")
     print(f"RESULT {result['status']}")
     print(f"output={args.output}")
     print(f"anchor_hops={result['counts']['anchor_hops']}")

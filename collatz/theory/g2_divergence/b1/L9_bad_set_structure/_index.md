@@ -132,16 +132,19 @@ the orbit-minimum bridge every divergence claim in the area stands on]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes,
-and holding at tier 1: an independent fresh-context refutation campaign
+and holding at tier 1: an independent fresh-context refutation review
 -- statement audited clause-by-clause against the row of record, the
 proof re-derived hostilely part by part, the evidence mutation-tested
 for teeth, the honesty prose audited against the recorded attack
 history, and an original off-floor prefix attack (the map bridge
 exercised on fixed-step orbit prefixes not cut at 1, across random,
 small, and floor-boundary seeds) -- failed to refute the claim. The
-campaign's two evidence-precision findings (a tautological cut-at-1
+review's two evidence-precision findings (a tautological cut-at-1
 minima comparison; an over-broad cousin-cycle check description) are
-repaired in the evidence as it stands.
+repaired in the evidence as it stands. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 

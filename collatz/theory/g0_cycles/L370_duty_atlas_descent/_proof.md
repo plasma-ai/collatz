@@ -202,7 +202,7 @@ The machine half of the claim is a census record, stated exactly:
 - **Published range (pinned record).** The fused duty atlas over
   m = 92..105 — 26,244 box cells, of which 515 are live windows
   (266 at coprime cells, 140 unconditional, 109 mod-[H]) — was
-  reproduced, in the recorded campaign, under certified interval
+  reproduced, in the recorded review, under certified interval
   arithmetic (outward-rounded
   interval or scaled-integer directed rounding) with zero
   verdict/window/m2* mismatches, by five separately written engines

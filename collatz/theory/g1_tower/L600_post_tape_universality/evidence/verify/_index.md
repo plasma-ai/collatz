@@ -28,7 +28,7 @@ unbounded-clearance refutation — and both negative controls.
 
 [[theory/g1_tower/L600_post_tape_universality/evidence/verify/audit_surfaces.py|audit_surfaces.py]]: ...
 
-[[theory/g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|census_gate_record]]: The verdict of record of a pooled isolated fresh-context adversarial
+[[theory/g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|census_gate_record]]: The verdict of record of a batch isolated fresh-context adversarial
 pass on L600's evidence surface, graded accepted: the evidence gate
 was refuted-as-stated — the 1,781,129-hop census count was ungated
 (a doubled accumulator still exited 0 with ALL CHECKS PASS). No

@@ -99,7 +99,7 @@ literature), with no exact statement match located.
 - [x] Statement, self-contained proof, and deterministic evidence drafted from
   the door's filed LEMMA P1 package.
 - [ ] Independent fresh-context adversarial verification in the staged Mahler
-  pool.
+  batch.
 
 **Next:**
 

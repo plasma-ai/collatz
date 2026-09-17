@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pool-4 lot-5 harness preserved for L619.
+[[theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the batch subject-5 harness preserved for L619.
 
 [[theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/leg1_mechanism.py|leg1_mechanism.py]]: ...
 

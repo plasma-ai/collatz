@@ -148,13 +148,16 @@ divisor-lattice ray program and its coprime-direction boundary]].
 
 **Standing.** Proved by the argument in [_proof.md](_proof.md) on the
 classical external input [Z]; machine evidence green. Holding at
-tier 1: an independent fresh-context refutation campaign — exhaustive
+tier 1: an independent fresh-context refutation review — exhaustive
 existence over 319 (direction, level) cells, the continued fraction
 of log_2 3 rebuilt from a certified enclosure, the exceptional pairs
 re-excluded, and the citation backbone diffed against the source
 ledger — failed to refute the claim. The g = 1 gap is
 stated as THE gap, not papered over: the lemma covers exactly the
-imprimitive part of the window.
+imprimitive part of the window. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

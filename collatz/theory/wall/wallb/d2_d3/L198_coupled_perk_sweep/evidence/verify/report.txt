@@ -144,7 +144,7 @@ vacuous (fibers are bounded), the "on its range" reading over-kills.
   evidence page's 0.07 s scale. (The `main.py` docstring says "< 5 s";
   the card says "< 1 s"; measured ≈ 0.07 s — trivial internal
   inconsistency, no defect.) The Standing's narrative about a prior
-  "pooled verification" report of record is NOT reproducible from this
+  "batch verification" report of record is NOT reproducible from this
   tree (no such report exists at the pin) — finding F-2.
 - Verdict words in full: this report uses **refutation-failed** (see
   Verdict); the card itself asserts `proved`, tier 0, and never
@@ -309,7 +309,7 @@ commissioning parent grades whichever holds at grade time.
   card's own text; the provenance clause should be repaired (drop
   "verbatim", or land the ruling text in the corpus).
 - **F-2 (verification narrative not reproducible).** The card's
-  Standing cites a prior "pooled verification ... shared with
+  Standing cites a prior "batch verification ... shared with
   L195/L196/L197/L199" as the report of record; no such report exists
   in this tree. The card honestly keeps tier 0 ("authored here"), so
   no tier rides on the narrative — but the narrative is not evidence
@@ -342,7 +342,7 @@ described above.
 
 ## Independence section
 
-- **Subscription check:** the subscription table was empty at the first
+- **Incoming-message check:** no incoming-message subscriptions were present at the first
   check, nothing auto-wired, nothing consumed; no channel subscribed
   before this verdict.
 - **Inbox arrivals:** no message was received at any check over the

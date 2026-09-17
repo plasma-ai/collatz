@@ -238,7 +238,13 @@ singleton counts remain upper examples, not singleton optima.
 
 The [h55 binding record](evidence/assets/clipped_2e55.binding.json) states the
 format/input_binding transformation; reversing it recovers the unbound family.
-All mathematical fields are unchanged. The
+All mathematical fields are unchanged. Its `input_binding` digests are the
+SHA-256 values of the h55 input pair the family was cut from, `case_2e55.json`
+and `case_2e55.tsv.gz` under L369's
+`evidence/bounded_scanner/h55_inputs/assets/`; they are the L369
+symbolic-certificate binding named under 'Gold pins' in the verification
+contract, the byte pins that bind a certificate to the finite input it
+certifies. The
 [parent's combined result](../combined_result.md) records the separate input
 pair, storage, first-depth, isolation and mandatory traversal costs. The h50
 and h54 optimum JSON files still exceed their stored input pairs of 26416 and

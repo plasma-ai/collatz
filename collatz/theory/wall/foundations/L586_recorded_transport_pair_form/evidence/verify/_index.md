@@ -13,7 +13,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/_index|..]]
 
-[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete independent verification report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete independent verification report on the two subjects frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/grading_contract_check.py|grading_contract_check.py]]: ...
 
@@ -22,38 +22,42 @@ fresh-context pass covering the five cyclic component claims:
 per-claim contract verdicts, the mechanical checker's rerun command
 against the committed report, and the verdict inventory.
 
-[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/harness/_index|harness/]]: The independent verification wave's self-contained harness:
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/harness/_index|harness/]]: The independent reviewer's self-contained harness:
 run_all.py drives every bounded exact-arithmetic leg after a
 source-isolation check, common.py carries the local helpers, and
-the four lot legs re-check Lot A (collision kernels and finite
-sections; operator capacity) and Lot B (integer structure; the
+the four subject legs re-check Subject A (collision kernels and finite
+sections; operator capacity) and Subject B (integer structure; the
 word-first route) by routes structurally disjoint from the author
 constructions they audit.
 
-[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py|lot1_integer_orbits.py]]: ...
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/integer_orbits_independent.py|integer_orbits_independent.py]]: ...
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/main.py|main.py]]: ...
 
-[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|report]]: Fresh-context two-lot refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|report]]: Fresh-context two-claim refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
 
 ***
 
-`lot1_integer_orbits.py` is the frozen verifier-authored leg — preserved
-bytes, not this claim's authorship.  `main.py` provides claim-local
+`integer_orbits_independent.py` is the frozen verifier-authored leg — its
+checks preserved, not this claim's authorship; the batch vocabulary of its
+docstring was edited under convention 9.  `main.py` provides claim-local
 execution plumbing and does not modify its checks.
 `grading_record.md` is the commissioning manager's report-contract grade of
 the source verification report (a grade of report shape, not a tier move),
 with its mechanical checker adopted beside it as
 `grading_contract_check.py`. Its default is the adjacent committed
-`component_report.md`; an explicit `--report` selects another report.
+`component_report.md`; an explicit `--report` selects another report. The
+checker's expected section headings and leg file names follow the retained
+report's batch vocabulary and leg names, edited in step with the report
+under convention 9; in the report as the verifier filed it, the headings
+read `Lot N` and the two legs carry their pre-rename file names.
 
-The frozen Lot 1 subject named by [component_report.md](component_report.md)
-is retained verbatim as
+The frozen Subject 1 artifact named by
+[component_report.md](component_report.md) is retained verbatim as
 [obstruction_draft.md](assets/frozen_subject/obstruction_draft.md), extracted
 from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`: the author's draft
-`obstruction_draft.md`, which lived in the author's runtime directory at that
-commit and is read with
-`git show 000f274e3b86af8167b2a0700c6a80094d9da96b:.fractal/main.collatz.research.bt_d1_d3_cell/memory/obstruction_draft.md`.
+`obstruction_draft.md`, recovered from that commit, where it was the
+author's tracked draft in the author's runtime directory.
 It preserves the original filename and scratch-path references; the author's
 absent scratch checks are not recovered by this archive. The five surviving
 component verdicts alone warrant no tier;
@@ -63,7 +67,7 @@ tier-1 countersign.
 
 [component_report.md](component_report.md) and [report.md](report.md) are
 the verifiers' documents, edited in place under convention 9: they name the
-author branch and the verifiers by role, name the Lot 1 artifact by its
+author branch and the verifiers by role, name the Subject 1 artifact by its
 retained copy beside them, write the caller-chosen output directory as
 `<scratch>`, and write the two adopted legs' paths and rerun commands at
 the legs' present paths; their subject revisions, paths, read scopes,

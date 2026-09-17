@@ -141,7 +141,7 @@ partition expresses the inverse map's additive -1]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), machine-re-executed per depth by the evidence.
 The claim holds at tier 1: an independent fresh-context refutation
-campaign -- with the declared K(b) presentational repair scrutinized
+review -- with the declared K(b) presentational repair scrutinized
 hardest and found genuine (a fixed K = 120 serves only bounded b;
 the window-width argument forces K ~ 1.585b and nothing mathematical
 changes) -- matched the filed statement to the row clause-for-clause;
@@ -153,11 +153,11 @@ mutation battery convicting red in under 0.15 s; and mounted
 original attacks (the no-dedup threshold multiplicity census, deep-b
 reconstruction at b = 100/200 in the opposite realization
 convention, and the exhaustive same-stratum completeness probe over
-5,972 nodes) that failed to refute the claim. Two campaign findings
+5,972 nodes) that failed to refute the claim. Two review findings
 are folded at source: the Selector paragraph's exclusion display in
 [_proof.md](_proof.md) is repaired (its inflated chain read 10u < 8u;
 the un-inflated route closes), and the tautological-after-dedup
-distinctness checks are closed by the campaign's census, preserved
+distinctness checks are closed by the review's census, preserved
 verbatim as
 [[theory/g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/_index|verify]]
 evidence.

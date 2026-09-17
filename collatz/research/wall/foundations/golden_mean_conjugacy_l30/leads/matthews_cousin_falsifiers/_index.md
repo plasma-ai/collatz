@@ -84,7 +84,7 @@ that freedom needs, transplanted from F_q[x]. Navigation only: the
 setting differs, the door stays dormant under its own law, and
 nothing here answers its question.
 
-**Library state.** The corpus library/_index.md holds only Matthews-Watts
+**Library state.** The corpus library holds only Matthews-Watts
 ergodicity, cataloged as an obstruction
 ([[library/collatz|the Collatz catalog]]), and the annotated
 bibliography that pins the entries above; the divergent-example
@@ -94,7 +94,7 @@ papers themselves are absent and want acquisition rows.
 grade -- the pinned citations locate them but do not meet this bar:
 acquire the PDFs, read the divergent-trajectory constructions. Then
 file with a falsifier table -- each in-corpus a.e.-grade instrument
-against whether it distinguishes the cousins -- and add the library/_index.md
+against whether it distinguishes the cousins -- and add the library
 acquisition rows. Kill condition: if the cousins' non-generic
 distribution depends on features the charter map provably lacks,
 record that instead.

@@ -200,7 +200,7 @@ margin and contemporaneous tape-bit density is refuted with witnesses.
 
 These are genuine positive-integer orbit prefixes hundreds of steps
 long, not abstract words. This is why the SUST design
-([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|the
+([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|the
 companion lead]]) uses a whole fixed-bitlength class plus an
 infinite-tail onset, never a local statistic.
 

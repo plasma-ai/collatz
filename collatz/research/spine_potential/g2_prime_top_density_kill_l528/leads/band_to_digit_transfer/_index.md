@@ -405,7 +405,7 @@ Caveats that travel with it:
    noncanonical lifted state can change the digit; the integer lift is
    load-bearing. Brick: a theorem, 3,700/5,550 explicit witnesses.
 3. **The full-coset floor at these conductors** — dead:
-   L582(ii) (tier 1) makes the minimum identically 1.
+   L582(ii) (tier 2) makes the minimum identically 1.
 4. **Fixed pure-power perturbation** (`C_N = P_N − k Q_N`, fixed `k`)
    — collapses: the carry law forces `k(3^{d_N} − 2^{1+d_{N+1}}) = 1`,
    whose only positive solution is `k = 1, d ≡ 2` — the constant word,

@@ -9,9 +9,11 @@ desc: |
   each with its own door there. The earlier irrationality-measure
   overclaim and its correction are carried on the availability
   door, not restated here. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/f3_residual

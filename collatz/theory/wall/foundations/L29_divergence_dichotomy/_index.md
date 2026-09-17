@@ -116,7 +116,7 @@ most-recent-odd valuation bookkeeping along thousands of orbits, and
 the funnel-point identities for -1/3 are all checked in exact integer
 arithmetic. The unbounded horn has no computational shadow (no
 divergent orbit is known); for (ii)-(iv) the warrant is the proof.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 re-derived all four clauses from scratch (including the reverse
 inclusion of (iii) and the index-escape step of (iv)), re-ran the
 evidence green with both evidence mutants caught, and pressed four
@@ -129,11 +129,14 @@ negative seeds and the rational cycles through -1/3 and 1/5; the
 long-transient dichotomy and distinctness sweep to 2^200 + 3 with
 Mersenne climbs to k = 60; and the exhaustive branch-continuity
 audit to k = 14, where the even branch loses exactly one level of
-modulus, sharpness witnessed.
+modulus, sharpness witnessed. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-derived all four clauses from scratch, caught both evidence
   mutants, and pressed four attack legs without refutation.
 - [x] Machine evidence green in quick and full modes; the unbounded

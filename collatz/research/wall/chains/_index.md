@@ -72,4 +72,8 @@ blind at port depth zero.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The chains family asks what a value-reading floor on INTO-1 odd chains can say.
+Every floor in the VR hierarchy factors through per-class rho-floors, and the
+VR1 kill, Direction-B confinement and the wall-datum point theorem make that
+precise; the live door is the uniform-in-r mechanism behind the r <= 6 closures,
+at the r = 7 frontier.

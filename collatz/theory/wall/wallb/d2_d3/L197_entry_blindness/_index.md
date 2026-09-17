@@ -138,7 +138,7 @@ beyond 2^180" was false for the chain2 grids, whose committed
 members are smaller — the statement now carries the measured
 per-leg sizes; the kill's arithmetic is exact at every member
 regardless of size). The verification of record is the same
-pooled fresh-context verification report as L195/L196, which
+batch fresh-context verification report as L195/L196, which
 re-derived the five legs by hand and re-verified the chain2 family
 member-by-member. Tier 0 as filed: authored here; verification
 ceremonies belong to the area manager.
@@ -154,13 +154,13 @@ ceremonies belong to the area manager.
 - [x] Adaptive/lookahead repairs routed to L167's alias wall
   ([[research/wall/wallb/d2_d3/entry_blindness_l197/doors/adaptive_lookahead/_index|adaptive_lookahead]],
   walled): any registration must confront that statement first.
-- [x] Survived the pooled independent fresh-context adversarial
+- [x] Survived the batch independent fresh-context adversarial
   verification (five legs re-derived by hand, chain2
   member-by-member); tier 0 as filed — authored here.
 - [ ] [[research/wall/wallb/d2_d3/entry_blindness_l197/doors/a1_window/_index|a1_window]]
   — mechanize the a = 1 cell: the K = 1 compound pattern closes it in
   prose, but no committed certificate exists.
-- [ ] Area-manager verification ceremony against the pooled report of
+- [ ] Area-manager verification ceremony against the batch report of
   record; tier stands 0 as filed until then.
 
 **Next:**

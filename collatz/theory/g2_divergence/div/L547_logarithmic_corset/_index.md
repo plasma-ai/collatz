@@ -169,7 +169,7 @@ therefore holds at tier 1.
 - [x] Envelope, threshold, sharpness of the majorant, log-weighted floor,
   enemy form, and closing cap are present with fresh exact evidence.
 - [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the campaign recorded above.
+  whole row survived the review recorded above.
 - [x] The consumed premises L343(a) and L343(b) stand at tier 1, so the
   whole row is promoted; tier 1 is the standing this tree warrants.
 

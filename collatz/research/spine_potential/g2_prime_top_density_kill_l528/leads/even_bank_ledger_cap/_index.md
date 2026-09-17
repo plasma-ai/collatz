@@ -56,7 +56,7 @@ into a permanent kill of the injection (see **The surviving corner**);
 nothing else moves it.
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
-and composes on L577/L579 (tier 0) and L379/L325 (tier 1, cited never
+and composes on L577/L579 (tier 1) and L379/L325 (tier 1, cited never
 re-proved). Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.

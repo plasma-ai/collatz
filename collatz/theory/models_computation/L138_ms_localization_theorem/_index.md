@@ -171,7 +171,7 @@ evidence green in quick and full modes: segment structure (target, step count,
 one-strict-row-last), nextpure totality, the construction's full case analysis
 (7.5 million steps in full mode), the D' E(5) cycle with per-segment strict-row
 structure, and the mutation probes. Holding at tier 1: an independent
-fresh-context refutation campaign re-derived the canonical tables from raw 2-tag
+fresh-context refutation review re-derived the canonical tables from raw 2-tag
 queue semantics alone and diffed every canonical successor on a 40x40 box for
 both systems, reproduced the construction at full scale (53.5 million steps with
 the exact per-segment parity step law and single-re-entry checks), re-derived
@@ -189,13 +189,16 @@ per-residue-affine impossibility
 ([[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]) is
 superseded: L139's Corollary S gives the unconditional kill, and
 [[theory/models_computation/L140_nonaffine_boundary_empty/_index|L140]] decides the
-shapes through it. No Lean declaration exists for this claim in this tree.
+shapes through it. No Lean declaration exists for this claim in this tree. No
+record of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved, self-contained over L17's segment inventory and L18's
   canonical table; holding at tier 1 (independent fresh-context
-  campaign: tables re-derived from raw 2-tag semantics, the
+  review: tables re-derived from raw 2-tag semantics, the
   construction reproduced at 53.5 million steps, the exotic-order
   scope probe sound, zero findings).
 - [x] Evidence green in quick and full modes, including the D' E(5)

@@ -159,7 +159,7 @@ Four independent fresh-context adversarial passes re-derived every
 clause by hand and re-certified on disjoint implementations, zero
 mathematical defects; that history is recorded here as provenance
 only and warrants nothing -- the row's tier is carried by the
-independent campaign recorded below.
+independent review recorded below.
 
 **Fences.** Nothing here touches M1 (the general-pair zero-window and demand
 package remains a named hypothesis of the composed closure -- see the
@@ -216,7 +216,7 @@ door records why the once-hoped effective-side overlap ("~2^295 floor below the
 computed b0 = 1000 ceiling") is arithmetic without composition.
 
 The claim holds at tier 1: an independent fresh-context refutation
-campaign -- the statement matched to the registry row with both
+review -- the statement matched to the registry row with both
 declared repairs scrutinized hardest and found genuine (the
 canonical-core scoping restores the source estate's own Part-III
 fencing; the equidistribution correction verified by hand and
@@ -236,7 +236,7 @@ h-cap, the sharpness census, P1 at every rotation through (1054,665)
 asserted a defect and the page's mathematics corrected the harness
 (a determinant parity slip; the contrary r* expectation at (84,53),
 where r* = 65 = the previous convergent numerator, exactly as
-stated). The campaign's harness is preserved verbatim as
+stated). The review's harness is preserved verbatim as
 [[theory/g2_divergence/z/L363_rotation_constant_budget/evidence/verify/_index|verify]]
 evidence.
 
@@ -256,7 +256,7 @@ evidence.
 1. [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
    -- the verification pass the door owes is recorded:
    [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 stands
-   at tier 1, its refutation campaign re-deriving Lemma S, Lemma D, and
+   at tier 1, its refutation review re-deriving Lemma S, Lemma D, and
    Theorem L with the exact per-scale sweep]]; the remaining cost of the
    canonical-core composed closure is cashing that grade into a statement of
    record.

@@ -297,7 +297,7 @@ positive proportionality? This is the "does the certified exponent reach
 1" question for label-forced trees -- the same quantity the classical
 backward-counting exponent program for the arithmetic member (certified
 exponents strictly below 1 at deep finite levels; see the
-Krasikov-Lagarias bounds in the library/_index.md -- cited, never used) bounds
+Krasikov-Lagarias bounds in the library -- cited, never used) bounds
 from below without deciding. No claim in either direction is made here;
 the marker is: a NEGATIVE answer to R(infinity) would upper-bound every
 alpha-forced forest below density -- strictly beyond what the cited

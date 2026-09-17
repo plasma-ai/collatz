@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# 121.1 RESOLVE seat — N8: the window mass collapse.
+# N8: the window mass collapse.
 #
 # Exact statement package (tier-0, candidate proof awaiting adversarial audit):
 #
@@ -49,7 +49,7 @@ def check(name, cond, detail=""):
     if cond: NPASS[0] += 1
     else: FAILURES.append(name)
 
-report = {"iteration": "121.1", "seat": "RESOLVE", "claim": "N8 window mass collapse"}
+report = {"claim": "N8 window mass collapse"}
 
 # ---------------------------------------------------------------- corner data
 A_C = 325919355854421968365

@@ -180,7 +180,7 @@ one-sign-only; 55 realized classes at c = +1, 58 at c = -1; the r \<= 3, E \<=
 14 minima table pinned as 55 literal rows re-derived by the enumeration; two
 sharpness probes -- the (V.1) simplified form fails at every k in (E, E+6\] on
 witness chains, and bar-attainers anchor at k \<= r but NOT at k = r + 1).
-Holding at tier 1: an independent fresh-context refutation campaign re-derived
+Holding at tier 1: an independent fresh-context refutation review re-derived
 the margin identity, the peel staircase (including the r = 1 edge), the backward
 walk, the V.1 fence, and the anchor cap from scratch, re-ran the evidence green
 with both planted mutants caught (a peel off-by-one and a dropped tower level),
@@ -191,7 +191,7 @@ zero (r, E, rho) collisions; a forward brute realization from every odd v_0 \<=
 walk; fence probes confirming V.1 fails at ALL E < k \<= E + 6 and 14
 bar-attainers each anchored at k \<= r and not at k = r + 1 (the cap is sharp);
 and an original affine-fraction cross-route re-deriving rho with no sum whose
-closed-form realization matches the tower everywhere. The campaign also proved a
+closed-form realization matches the tower everywhere. The review also proved a
 redundancy lemma worth recording: Theorem T's r-level tower is implied by its
 level 0 alone (via rho = 3^{r-1} + 2^{e_0} rho', confirmed by exhaustion at r
 \<= 6, E \<= 18) -- the statement is true as written, but a minimal kernel
@@ -205,7 +205,7 @@ the r \<= 6 closures -- lives on the r7 frontier door of
 
 - [x] Proved ([_proof.md](_proof.md)); machine evidence green in both modes,
   mutation-catching, with the class census and sharpness probes recorded.
-- [x] Tier 1: an independent fresh-context refutation campaign re-derived the
+- [x] Tier 1: an independent fresh-context refutation review re-derived the
   identity, peel, walk, fence, and anchor cap from scratch, pressed four attack
   legs, and failed to refute.
 - [x] Kernel triple `Collatz.L212.claim` (whole statement: D, T, V, Corollary
@@ -215,7 +215,7 @@ the r \<= 6 closures -- lives on the r7 frontier door of
   verdict) is retained in this repository; the tier rests on this card's
   assertion until a record is filed under `evidence/verify/` or the tier is
   revised.
-- [x] The campaign's redundancy lemma stands recorded: Theorem T's r-level tower
+- [x] The review's redundancy lemma stands recorded: Theorem T's r-level tower
   is implied by its level 0 alone.
 - [ ] The uniform-in-r mechanism past the r \<= 6 closures -- held on
   [[research/wall/chains/c2b_theorem_r6_l224/doors/r7_frontier/_index|L224's r7 frontier

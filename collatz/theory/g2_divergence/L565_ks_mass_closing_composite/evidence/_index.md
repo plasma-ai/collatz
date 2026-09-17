@@ -28,7 +28,7 @@ HIGH chain-weighted sums, tables and verdict
 replay of the j = 10 display-failure witness
 (replay_witness.py, first_failure_replay.txt).
 
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|verify/]]: Independent verification lane for L565: the pooled fresh-context verification report, whose recorded verdict refutes L565 as stated, kept beside harness/ -- the rerunnable, structurally disjoint countermodel leg that reproduces the under-support finding.
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|verify/]]: Independent verification lane for L565: the batch fresh-context verification report, whose recorded verdict refutes L565 as stated, kept beside harness/ -- the rerunnable, structurally disjoint countermodel leg that reproduces the under-support finding.
 
 ***
 

@@ -2,7 +2,7 @@
 """Independent verification + the exact reach cell of the
 quasi-affine collapsed class.
 
-Two jobs, both from first principles (nothing imported from tmp/attack/):
+Two jobs, both from first principles (nothing imported from the other drivers):
 
 A. INDEPENDENT RE-DERIVATION of the attack's membership legs.  The L577 score
    B_i = 3 d_i - 2 R_i, the pd predicate (a positional record against ALL later
@@ -11,7 +11,7 @@ A. INDEPENDENT RE-DERIVATION of the attack's membership legs.  The L577 score
    are recomputed by brute force from the raw word, and checked against the
    closed forms this file proves.
 
-B. NEW (CONVERGE-authored): closed-form membership for EVERY eventually
+B. NEW (this derivation's own): closed-form membership for EVERY eventually
    quasi-affine schedule, not just the two exhibited families.
 
    Notation for period K, d_{Kn+s} = a_s n + b_s, g_{Kn+s} = c_s n + e_s:

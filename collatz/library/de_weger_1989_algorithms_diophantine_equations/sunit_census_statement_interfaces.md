@@ -416,8 +416,7 @@ proof and computational prerequisites have not been verified.
 The [pillai_source_pass citation](../../research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index.md)
 names these results as bounds and finished censuses. The comparison here is
 limited to its six-line passage, lines 57–62 at revision
-`ef9869617fe97a09087916dd75606907577a29d6`: bytes `[2761,3176)`,
-415 bytes.
+`ef9869617fe97a09087916dd75606907577a29d6`.
 The whole consumer and its mathematical argument are not assessed. Each
 quoted fragment below is evaluated only as a source-use clause.
 

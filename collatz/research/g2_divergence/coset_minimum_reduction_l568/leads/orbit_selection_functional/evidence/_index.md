@@ -31,7 +31,7 @@ updated: 2026-09-17T00:52:45Z
 
 ***
 
-Exact standard-library/_index.md integer arithmetic throughout; no floating-point
+Exact standard library integer arithmetic throughout; no floating-point
 constant or logarithm call participates in any verdict; the only corner
 sign decision is the integer comparison `3^12 = 531441 > 524288 = 2^19`;
 every check is exit-determining.

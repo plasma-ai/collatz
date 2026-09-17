@@ -806,7 +806,7 @@ def frame_free_subhorizon(report: Report, quick: bool) -> None:
     width = X_STAR - EXPECTED_WINDOW_MIN
     report.check(
         "word descent at j >= 123 forces c_j >= 195 (2^194 < 3^123), so the "
-        "realising class modulus 2^{c_j+1} >= 2^196 exceeds the window width "
+        "realizing class modulus 2^{c_j+1} >= 2^196 exceeds the window width "
         "by a factor of at least 2^123",
         2**194 < 3**123 and width < 2**73 and 2**196 >= width * 2**123,
     )

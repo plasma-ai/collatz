@@ -30,7 +30,7 @@
     },
     "node": {
       "old_description": "The grader's node name.",
-      "new": "the grader session (Claude Fable 5.1)"
+      "new": "the grader (Claude Fable 5.1)"
     },
     "scope_note": {
       "old_description": "The grader's verbatim original scope note, summarized in original_scope_note_summary.",
@@ -277,6 +277,30 @@
       "old_description": "The first bullet of the grading's limits section, which described the unsupplied examiner records as the commission, a session history and primary isolation records.",
       "new": "- The examiner's commission, the history of its separation from the author and\n  primary isolation records were not supplied; independence is graded as\n  disclosed and corroborated by the read log and hash matches.\n",
       "classification": "role-citation edition: the examiner's separation from the author is described by role without the word session (binding convention 9); the limit's substance and the corroboration sentence are unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old": "| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`) and its collaborators;",
+      "new": "| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators;",
+      "classification": "revision-citation edition: the registration commit is placed outside this repository's history, as the examiner report and the other filed records already state; the disclosure, finding and witness cells are otherwise unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old": "> Portable filing edition. The grading and verdict below are the grader's;\n> the grade applies to the examiner's sealed original report. An integrator\n> edited the grader bullet, two eligibility-table cells and two limit\n> sentences and added this notice; RETENTION.json lists every edition change.\n",
+      "new": "> Portable filing edition. The grading and verdict below are the grader's;\n> the grade applies to the examiner's sealed original report. An integrator\n> edited the grader bullet, three eligibility-table cells and two limit\n> sentences and added this notice; RETENTION.json lists every edition change.\n",
+      "classification": "plain-terms edition: the notice counts three eligibility-table cells among the edited passages; nothing else in the notice changed"
+    },
+    {
+      "file": "GRADING.md",
+      "old": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; subscription\n  table empty at preparation. Distinct from the registration author, from the\n  examiner (the independent Codex examiner), and from the operator. I did not\n  author or collaborate on the subject or the report and did not build on\n  either.\n",
+      "new": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; no\n  incoming-message subscriptions at preparation. Distinct from the registration\n  author, from the examiner (the independent Codex examiner), and from the\n  operator. I did not author or collaborate on the subject or the report and\n  did not build on either.\n",
+      "classification": "plain-terms edition: the grader's isolation fact is stated as no incoming-message subscriptions at preparation in place of the harness table term (binding convention 9); the independence facts, the distinctness statements and the grader's non-authorship sentence are unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old": "| Blind and sealed configuration, disabled sync and agents, zero ceilings, empty subscription table | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, radio table); the commission grades independence as disclosed |",
+      "new": "| Blind and sealed configuration, disabled sync and agents, zero ceilings, no incoming-message subscriptions | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, incoming-message table); the commission grades independence as disclosed |",
+      "classification": "plain-terms edition: the isolation disclosure cell and its witness describe the incoming-message table in plain words in place of the harness table terms (binding convention 9); the REPORT.json member name is quoted as written, and the finding is unchanged"
     }
   ],
   "graded_scientific_inputs": {
@@ -362,6 +386,12 @@
     "GRADING.md": "Five further changes listed in grade_changes: the edition notice counts the grader bullet and the two limit sentences, the grader bullet describes the grader by role, model and independence facts and the examiner by role without a harness node name or step name, the reviewer disclosure cell describes the examiner and the registration author by role, and the two limit sentences describe the examiner's separation from the author without the word session. The verdict and every finding, witness and reason are otherwise unchanged.",
     "ACTUAL_READS.json": "The node member names the grader by role and model; inventory_changes.node records the change. Every read row is unchanged.",
     "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models without a session or harness name; limits[2] describes the uncopied configuration bodies without the word session.",
+    "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+  },
+  "plain_terms_edition": {
+    "convention": "Filed records state the reviewer's and grader's isolation facts in plain words, without harness table terms (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
+    "GRADING.md": "Three further changes listed in grade_changes: the edition notice counts three eligibility-table cells, and the grader bullet and the isolation-disclosure cell describe the incoming-message table in plain words. The verdict and every finding, witness and reason are otherwise unchanged.",
+    "ACTUAL_READS.json": "The node member names the grader by role and model without the word session; inventory_changes.node records the value. Every read row is unchanged.",
     "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   }
 }

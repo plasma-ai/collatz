@@ -187,7 +187,7 @@ check("CONTROL fires: dropping the exit-label-0 rule admits spurious crowns",
       len(mutated) > len(survivors),
       f"mutated census has {len(mutated)} rows vs {len(survivors)} real")
 
-report = {"stamp": "121.2-corrected", "seat": "REVIEW-corrected census (rung 12)",
+report = {
           "ceiling": str(CEIL), "WAF": str(WAF), "baseline_Mw": str(base),
           "E4_floor": str(E4),
           "survivors": [{"kind": k, "sites": [str(s) for s in ss],

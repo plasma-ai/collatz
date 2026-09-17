@@ -52,7 +52,7 @@ verdict are unchanged. The graded report is preserved beside the legs as
 `report.txt`; it and the `run_all.sh` header are the verifier's documents,
 edited in place under convention 9 to name the author branch and the
 verification vehicle by role and to reduce the report's independence
-section to its facts (the subscription table empty, no message received,
+section to its facts (no incoming-message subscriptions, no message received,
 the four isolation facts) without the original's messaging command names,
 counts and step names, with their subject revision, paths, read scopes,
 findings and verdict unchanged.

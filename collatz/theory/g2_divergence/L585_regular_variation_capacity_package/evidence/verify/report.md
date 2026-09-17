@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report
-title: Fresh-context audit of the D1-D3 and Theorem R lots
-desc: Contract-complete independent verification report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+title: Fresh-context audit of the D1-D3 and Theorem R subjects
+desc: Contract-complete independent verification report on the two subjects frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 tags: []
 sources:
   - https://doi.org/10.1017/CBO9780511721434
@@ -10,17 +10,17 @@ created: 2026-07-29T19:03:28Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Fresh-context audit of the D1-D3 and Theorem R lots
+# Fresh-context audit of the D1-D3 and Theorem R subjects
 
 **Outcome label: Partial result.** The mathematical cores of claims 1a--1e and
 2a--2d survived independent derivation and adversarial tests. Claim 1f has a
 direct logical counterexample and is refuted-as-stated. Two evidence-surface
-findings are filed alongside the surviving claims: the frozen lot-1
+findings are filed alongside the surviving claims: the frozen subject-1
 reproducibility assertion cannot be rerun from the pinned bytes (its promised
 checks live at author scratch paths with zero committed files), and claim 2c's
 frozen N9 evidence paragraph is an unasserted print block. Both findings are
 promotion-blocking material for the commissioning chain but do not falsify
-the docket's exact claim statements, so the claim-level verdicts below are one
+the batch's exact claim statements, so the claim-level verdicts below are one
 `refuted-as-stated` verdict (1f) and nine `refutation-failed` verdicts. These
 are candidate audit verdicts only; this report makes no tier move.
 
@@ -31,22 +31,22 @@ are candidate audit verdicts only; this report makes no tier move.
 - Pinned commit:
   `000f274e3b86af8167b2a0700c6a80094d9da96b` (tree
   `7e40a55312bfb5cea5272d6f9f6b229111bbb993`).
-- Lot 1 claim/proof artifact, read as a whole at the pin: the author's draft
+- Subject 1 claim/proof artifact, read as a whole at the pin: the author's draft
   `obstruction_draft.md`, read at the pin from its then runtime location and
   retained verbatim as
   `collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/assets/frozen_subject/obstruction_draft.md`,
   whose verification index records its source path at commit `000f274e`.
-- Lot 1 definitional context, read at the pin:
+- Subject 1 definitional context, read at the pin:
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index.md`,
   and
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction/_index.md`.
-- Lot 2 claim/proof pages, read at the pin:
+- Subject 2 claim/proof pages, read at the pin:
   `math/g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/_index.md`
   and the D4 paragraphs of
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction/_index.md`.
 
-- Lot 2 code tree, read in full at the pin:
+- Subject 2 code tree, read in full at the pin:
   `math/g2_divergence/L416_ks_mass_closing_composite/leads/ks_mass_duplication_tail/evidence/`,
   including `_index.md`, `main.py`, `rv_check.py`, `sharpness_check.py`,
   `feasibility_check.py`, and `output/`.
@@ -88,10 +88,10 @@ tier 1), L416 (`refuted`, tier 0), L526 (`open`), and L565 (`proved`, tier 0).
 This merely records ledger standing; it promotes nothing.
 
 Verification ordering within the batch was: 1a, 1b, 1d, and 1e independently;
-1c after 1b; 1f last after 1a--1e. For lot 2, 2a, 2b, and 2d were checked
+1c after 1b; 1f last after 1a--1e. For subject 2, 2a, 2b, and 2d were checked
 independently and 2c was checked after 2a. There is no citation cycle.
 
-## Lot 1 claim 1a — (a)–(e)
+## Subject 1 claim 1a — (a)–(e)
 
 **(a) Restatement.** For an affine germ on an action edge \(n\to m\), translate
 the source to \(0\), apply only its rational slope, and translate \(0\) to the
@@ -179,7 +179,7 @@ is absent from the pinned committed bytes and cannot be rerun, so it carries
 zero evidentiary weight — a promotion-blocking defect for the commissioning
 chain to cure, not a falsification of the statement.
 
-## Lot 1 claim 1b — (a)–(e)
+## Subject 1 claim 1b — (a)–(e)
 
 **(a) Restatement.** A shortcut word with \(E\) steps and \(k\) odd letters
 acts as
@@ -259,7 +259,7 @@ attack. Filed finding: the frozen reproducibility assertion attached to this
 leg cannot be rerun from the pinned bytes — promotion-blocking, not a
 falsification of the statement.
 
-## Lot 1 claim 1c — (a)–(e)
+## Subject 1 claim 1c — (a)–(e)
 
 **(a) Restatement.** Once \(c\) and a cyclic parity word are fixed, the affine
 cycle equation has at most one starting value. A realized primitive word
@@ -335,7 +335,7 @@ pinned statement — survived every attack. Filed finding: the named exact check
 (`lemma3_injectivity.py`) is absent from the pinned committed bytes and cannot
 be rerun — promotion-blocking, not a falsification of the statement.
 
-## Lot 1 claim 1d — (a)–(e)
+## Subject 1 claim 1d — (a)–(e)
 
 **(a) Restatement.** The transported \(b\)- and \(c\)-edges are undirected
 versions of actual shortcut-map arrows: \(2p\mapsto p\), and, on the proper
@@ -411,7 +411,7 @@ statement — survived every attack. Filed finding: its frozen reproducibility
 assertion cannot be rerun from the pinned bytes — promotion-blocking, not a
 falsification of the statement.
 
-## Lot 1 claim 1e — (a)–(e)
+## Subject 1 claim 1e — (a)–(e)
 
 **(a) Restatement.** Conjugation by \(N(n)=-n\) swaps \(T_+\) with \(T_-\).
 It fixes the halving class-transposition, turns the \(+1\) mixed-modulus
@@ -477,7 +477,7 @@ Evidence-tests-its-own-clauses fails on the absent promised leg.
 marker: \(1\mapsto-1\). Therefore it is not an automorphism of the full marked
 interface and cannot, by itself, prove that \(a\) is undefinable from that
 interface. The frozen prose carefully calls it an isomorphism only after
-unmarking and the exact docket can be read merely as an inventory statement,
+unmarking and the exact assignment can be read merely as an inventory statement,
 so this attack does not falsify the mathematical identities in 1e. It does
 show why no stronger “nondefinability” consequence may be silently imported.
 The reproducibility-note attack does succeed.
@@ -493,7 +493,7 @@ reproducible from its frozen bytes — promotion-blocking, not a falsification
 of the statement. The stronger nondefinability reading is fenced in (b) and
 (d) and must not be imported at grade time.
 
-## Lot 1 claim 1f — (a)–(e)
+## Subject 1 claim 1f — (a)–(e)
 
 **(a) Restatement.** The assembly says that, after forgetting integer names,
 the cyclic recorded interface consists only of the realized cyclic-word
@@ -574,14 +574,14 @@ not consumed; L315 is only program context.
 
 **Claim verdict: refuted-as-stated.**
 
-## Lot 1 — disjoint reproduction leg
+## Subject 1 — disjoint reproduction leg
 
 The preserved leg is adopted at
-`collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py`.
+`collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/integer_orbits_independent.py`.
 Its bounded standalone rerun is:
 
 ```sh
-python3 collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py \
+python3 collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/integer_orbits_independent.py \
   --bound 1000000 --max-steps 20000 --germ-samples 2000 --path-length 100
 ```
 
@@ -603,7 +603,7 @@ The frozen author route cannot itself be rerun: the four named `tmp/` homes in
 `obstruction_draft.md` contain zero committed paths at the pin. This is the
 structural reason the independent leg does not count as a mere rerun.
 
-## Lot 1 — verdicts
+## Subject 1 — verdicts
 
 | Claim | Candidate verdict | Mathematical/evidentiary reason |
 |---|---|---|
@@ -614,7 +614,7 @@ structural reason the independent leg does not count as a mere rerun.
 | 1e | **refutation-failed** | Conjugacies survive on the literal reading; filed finding: frozen exact-check assertion unreproducible from the pin (promotion-blocking). |
 | 1f | **refuted-as-stated** | The admitted global sign bit is a factoring invariant not determined by the common component partition. |
 
-## Lot 2 claim 2a — (a)–(e)
+## Subject 2 claim 2a — (a)–(e)
 
 **(a) Restatement.** A summable positive weight of regular-variation index
 \(-\rho\) cannot have a fixed deficit below duplication. If \(\rho<1\),
@@ -703,7 +703,7 @@ is unnecessary for 2a.
 
 **Claim verdict: refutation-failed.**
 
-## Lot 2 claim 2b — (a)–(e)
+## Subject 2 claim 2b — (a)–(e)
 
 **(a) Restatement.** At index one, a positive, slowly changing logarithmic
 derivative \(\delta=-xL'/L\) makes the exact gated ratio eventually exceed
@@ -806,7 +806,7 @@ No outside corpus claim is consumed.
 
 **Claim verdict: refutation-failed.**
 
-## Lot 2 claim 2c — (a)–(e)
+## Subject 2 claim 2c — (a)–(e)
 
 **(a) Restatement.** For the mass-pushforward \(P\) of the shortcut map and
 any positive summable seed \(\mu\), the Neumann-type series
@@ -904,7 +904,7 @@ rules (the N9 paragraph is an unasserted print block, mutation-insensitive) —
 promotion-blocking until an assertion leg exists, not a falsification of the
 statement.
 
-## Lot 2 claim 2d — (a)–(e)
+## Subject 2 claim 2d — (a)–(e)
 
 **(a) Restatement.** Let \(\gamma=2^\theta\). On an ancestor-closed subset
 \(\mathcal P\) of a binary rooted tree, a nonnegative node gauge can satisfy
@@ -1013,22 +1013,22 @@ are proved within this claim and do not cite another claim in the batch.
 
 **Claim verdict: refutation-failed.**
 
-## Lot 2 — disjoint reproduction leg
+## Subject 2 — disjoint reproduction leg
 
 The preserved leg is adopted at
-`collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py`;
+`collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/disjoint_verifier.py`;
 dependencies are pinned in the adjacent `assets/requirements.txt`. Its
 bounded standalone rerun, with those requirements installed, is:
 
 ```sh
-python3 collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py \
+python3 collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/disjoint_verifier.py \
   --smt-timeout-ms 30000 --dps 100 --resolvent-terms 40
 ```
 
 The frozen-evidence attacks are separately preserved, bounded, in the
 verifier's harness leg `frozen_surface_audit.py`, which ran in the
-verifier's own tree and is not among the adopted per-lot legs. That script itself extracts both source files by `git archive` at the pin,
-checks the absent lot-1 tree, performs the lot-2 false-norm mutation in
+verifier's own tree and is not among the adopted per-subject legs. That script itself extracts both source files by `git archive` at the pin,
+checks the absent subject-1 tree, performs the subject-2 false-norm mutation in
 the verifier's scratch, and requires the false line and green author sentinel to
 appear together.
 
@@ -1057,14 +1057,14 @@ The run produced:
 - generic content constraints `sat` at three \(\lambda\)'s for the caterpillar
   and `unsat` for the strictness family.
 
-The top-level rerun for both lots was the verifier's harness driver
+The top-level rerun for both subjects was the verifier's harness driver
 `main.py`, executed in the verifier's own tree under `ulimit -t 600`; the two
-adopted per-lot legs above rerun individually with the pinned arguments. It
+adopted per-subject legs above rerun individually with the pinned arguments. It
 printed `ALL INDEPENDENT LOTS PASSED`. Integer, rational, SMT, and
 high-precision disciplines and every failing input are recorded in the
 verifier's harness `README.md` beside that driver.
 
-## Lot 2 — verdicts
+## Subject 2 — verdicts
 
 | Claim | Candidate verdict | Mathematical/evidentiary reason |
 |---|---|---|

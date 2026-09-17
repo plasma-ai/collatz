@@ -51,8 +51,8 @@ evidence at the enumerated levels; the crossover display
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verdict.json|verdict.json]]: ...
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/_index|verify/]]: This route's independent verification lane, adopted from the sealed
-six-lot cycle at pin a2bc488a: the six-lot report of record, the
-docket record for the route's three lots, and their adopted legs —
+six-claim cycle at pin a2bc488a: the six-claim report of record, the
+batch record for the route's three subjects, and their adopted legs —
 the exact sliver refutation and reverse-graph census (b), the
 horizon/sufficiency/saturation legs that produced the 63093
 correction (c), and the independence attack and disjoint reverse

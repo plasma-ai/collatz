@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape
 title: Pinch-route verifier harness
 desc: |
   How to run the structurally disjoint verification harness
-  (verify_lot1.py) — target-first code-automaton paths, an
+  (verify_band_escape.py) — target-first code-automaton paths, an
   adversarial de Bruijn prefix with exact-integer band recovery,
   and independent series enclosures of h0 and c* — and the
   catalog of inputs that make each leg fail, from the de Bruijn
@@ -20,7 +20,7 @@ Run from the repository root (stdlib only, exact `int`/`Fraction`
 arithmetic; the full run takes about 90 seconds):
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py \
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py \
   --debruijn-order 12 --parser-max-factor 24 --recovery-steps 12000
 ```
 
@@ -71,20 +71,25 @@ the band-start inventory in the displayed counting bound.
 
 ```sh
 # Exact de Bruijn-count mutation: exits nonzero.
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py \
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py \
   --debruijn-order 12 --expected-debruijn-count 4095
 
 # Three-letter parser mutation: exits nonzero on an exact boundary-four path.
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py \
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py \
   --claimed-boundary-max 3
 
 # Certified-interval mutation: exits nonzero when the h0 upper endpoint is
 # collapsed onto the registered lower endpoint.
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py \
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py \
   --h0-upper-numerator 3208518
 
 # Recovery mutation: exits nonzero because this exact adversarial prefix has
 # no certified tail within 1000 appended anchors.
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py \
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py \
   --recovery-steps 1000
 ```
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`verify_lot1.py` as `verify_band_escape.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.

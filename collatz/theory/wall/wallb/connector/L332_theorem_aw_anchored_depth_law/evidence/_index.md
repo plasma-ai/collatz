@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify/_index|verify/]]: Second-route checks for L332 from the wall steward's adversarial
+[[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify/_index|verify/]]: Second-route checks for L332 from the independent reviewer's adversarial
 adjudication: leg A re-runs the filed evidence and re-derives
 AW-1 exhaustively below 2^17 and the AW-2 exception census to
 2e5 (exactly {3, 7, 11}; twin census empty); leg B (original

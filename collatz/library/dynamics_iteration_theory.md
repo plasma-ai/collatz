@@ -14,7 +14,7 @@ updated: 2026-09-04T06:53:36Z
 
 ***
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/erdos_jabotinsky_1960_analytic_iteration/_index|erdos_jabotinsky_1960_analytic_iteration]]
 - [[library/jarczyk_2014_iterative_roots/_index|jarczyk_2014_iterative_roots]]

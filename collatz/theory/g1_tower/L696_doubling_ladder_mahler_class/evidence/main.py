@@ -5,7 +5,7 @@ All arithmetic is Python stdlib integer/rational arithmetic.  The first
 positional argument is the JSON report destination; if omitted, the report is
 written to ``output/report.json`` beside this driver.  Exit 0 means every
 registered check passed.  The finite checks support, but do not replace, the
-quantified proof in ../derivation.md.
+quantified proof in ../_proof.md.
 """
 
 from __future__ import annotations

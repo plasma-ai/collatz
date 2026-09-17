@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""L243 attack leg A: filed-evidence reproduction (the pool's blind
+"""L243 attack leg A: filed-evidence reproduction (the earlier batch's blind
 reproduction was merged without a verdict; this pins it in the
-steward estate). Runs the committed evidence in both modes and
+reviewer's runtime storage). Runs the committed evidence in both modes and
 requires exit 0.
 
 Deterministic, stdlib only. Runtime = the filed script's ~0.3 s.

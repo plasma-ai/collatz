@@ -28,4 +28,8 @@ L148's gamma_3 identity. Not yet computed.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The format family audits the windowed level-3 counting format: the exact
+recomputation of the bracket pins with the C1 = 0 additive-channel control and
+the infeasibility theorem closing the upward transfer gap by transfer-operator
+certificates. It fixes exactly what the windowed format certifies and what it
+cannot.

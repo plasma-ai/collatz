@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """N1 -- the actual-corner (TC) countermodel, exact.
 
-This seat's own work.  Tier 0, author-recorded.
+The author's own work.  Tier 0, author-recorded.
 
 Builds one explicit word at the ACTUAL corner cell (K,A) = (q',p') of the
 L229 ledger row and certifies, with exact integer / Fraction arithmetic only:

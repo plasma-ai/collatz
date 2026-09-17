@@ -175,7 +175,7 @@ first-reaching flux theorem.  Since the scheduled interval maximum is already
 at least `2^floor`, one finite horizon kills the continuing denominator.
 
 The covariance is kept as its literal selected-minus-reference finite sum.
-No covariance estimate, terminal packet, source-fibre count, positive-density
+No covariance estimate, terminal packet, source-fiber count, positive-density
 bound, or Collatz conclusion is asserted.
 -/
 

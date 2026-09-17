@@ -144,7 +144,7 @@ argument, not by the finite sweep; see [_proof.md](_proof.md).
 circle-partition argument plus an injective path-shifting lemma and
 a chaining step, with all arithmetic reduced to integer power
 comparisons. Machine evidence green in quick and full modes.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 rebuilt the circle-partition machinery from the statement text with
 its own breakpoint comparator and wrap-aware arc membership (partition
 and interiority confirmed for m in {3, 5} across four window lengths
@@ -164,7 +164,7 @@ refuted. No Lean declaration exists for this claim in this tree.
   N5(k) >= (99/50)^(k-256), by the breakpoint partition, shift
   monotonicity, and one integer threshold inequality per rig; with L498
   the m = 3 survival growth is pinned to [19/10, r3].
-- [x] Tier 1: an independent campaign rebuilt the circle-partition
+- [x] Tier 1: an independent review rebuilt the circle-partition
   machinery from the statement text, recomputed both certificate
   constants from scratch, and confirmed the floors against its own DP
   counts -- nothing refuted.

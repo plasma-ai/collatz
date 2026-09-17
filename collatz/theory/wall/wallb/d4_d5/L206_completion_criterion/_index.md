@@ -165,7 +165,7 @@ sibling rows price cell by cell, open exactly as far as unknown
 author at tier 0. The claim survived two prior independent
 adversarial verifications rebuilt away from here: a fresh-context
 refutation attempt (the source record's frozen verification
-report; a parallel grading record files the same lots under
+report; a parallel grading record files the same subjects under
 letters one ahead throughout) whose strongest attack ran an
 independent criterion evaluator against an independent full-period
 scan and an independent backward-tree inventory with three-way

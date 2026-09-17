@@ -141,7 +141,7 @@ def n2_intrinsic_compatibility() -> None:
           f"seeds incl. 2^11+1 and 2^16+1 (the delta_A=0 / delta_A'=1 case); bad={bad[:2]}")
 
     # (2) completeness: any rho passing (a)+(b) on a prefix of heights is
-    #     realised by an actual seed at the top height.
+    #     realized by an actual seed at the top height.
     passing = realised = 0
     bad = []
     for rho4 in range(11):

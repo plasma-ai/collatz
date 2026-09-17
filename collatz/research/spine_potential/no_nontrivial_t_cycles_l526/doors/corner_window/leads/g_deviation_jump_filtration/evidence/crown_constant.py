@@ -155,7 +155,7 @@ check("control: unpinned crown sites take several distinct residues",
       len(free_vals) > 1,
       f"residues={sorted(free_vals)} (so the constant exists only because N3 pins the positions)")
 
-report = {"stamp": "121.2", "seat": "CONVERGE extension N4",
+report = {
           "analogue": {"A": a, "K": k, "Delta": D, "G": G},
           "corner_constants": constants,
           "checks": checks, "failures": failures,

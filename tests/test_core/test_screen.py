@@ -11,7 +11,7 @@ import sys
 import pytest
 
 import tools.core.screen
-from tools.core.ledger import stale_views, write_ledger
+from tools.core.ledger import stale_views, write_views
 from tools.core.screen import Admission, run_screen
 
 from .._helpers import write_claim, write_page
@@ -24,6 +24,7 @@ __all__ = [
     'test_malformed_candidate_metadata_blocks_with_a_complete_record',
     'test_baseline_failures_report_bounded_diagnostics',
     'test_c6_emits_one_verdict_and_preserves_owed_legs',
+    'test_precommit_screens_only_the_paths_its_configuration_covers',
     'test_c6_enumeration_failure_blocks_without_running_hooks',
     'test_tier_increase_flags_and_refuted_deletion_blocks',
     'test_custody_blocks_a_non_custodian_card_touch',
@@ -67,7 +68,7 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
     """
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     write_page(tmp_path / 'wiki' / 'anatomy.md', '# anatomy')
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     git(tmp_path, 'init', '-q', '-b', 'main')
     git(tmp_path, 'add', '-A')
     git(tmp_path, 'commit', '-qm', 'seed')
@@ -81,7 +82,7 @@ def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Pat
                 if '--check' in args:
                     stale = stale_views(cwd / 'collatz')
                 else:
-                    write_ledger(cwd / 'collatz')
+                    write_views(cwd / 'collatz')
             except ValueError as e:
                 stale = [str(e)]
         return subprocess.CompletedProcess(
@@ -107,7 +108,7 @@ def test_clean_candidate_passes_every_check(repo: pathlib.Path) -> None:
     """Test that an in-docket candidate with a fresh mint in block passes."""
     git(repo, 'checkout', '-q', 'lane')
     write_claim(repo / 'collatz', 'wall', 2, 'second')
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     lane_commit(repo, 'mint L2')
     result = run_screen(
         repo,
@@ -174,7 +175,7 @@ def test_fresh_mint_outside_block_and_missing_block_fail_safe(
     """Test the block-bounds law: out-of-block mints and no-block both block."""
     git(repo, 'checkout', '-q', 'lane')
     write_claim(repo / 'collatz', 'wall', 9, 'ninth')
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     lane_commit(repo, 'mint L9')
     # outside the allocated block
     result = run_screen(
@@ -356,10 +357,43 @@ def test_c6_emits_one_verdict_and_preserves_owed_legs(
         assert 'stdout context' in c6[0]
         assert 'stderr failure' in c6[0]
     if lean:
-        assert 'Lean build + audit + refusal-test stamp required' in c6[0]
+        assert 'Lean build + audit + self-test stamp required' in c6[0]
     if returncode == 127:
         assert 'pre-commit unavailable' in c6[0]
     assert git(repo, 'worktree', 'list', '--porcelain').stdout.count('worktree ') == 1
+
+
+def test_precommit_screens_only_the_paths_its_configuration_covers(
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Test collatz/ and lean/ stay out of pre-commit except lean/scripts/*.sh."""
+    git(repo, 'checkout', '-q', 'lane')
+    write_page(repo / 'collatz' / 'research' / 'wall' / 'note.md', '# note')
+    write_page(repo / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')
+    write_page(repo / 'lean' / 'scripts' / 'README.md', '# scripts')
+    write_page(repo / 'lean' / 'scripts' / 'gate.sh', '#!/usr/bin/env bash')
+    write_page(repo / 'wiki' / 'probe.md', '# probe')
+    lane_commit(repo, 'candidate across the excluded trees')
+    original = tools.core.screen._run_tool
+    covered = []
+
+    def runner(name: str, *args: str, cwd: pathlib.Path) -> subprocess.CompletedProcess:
+        if name == 'pre-commit':
+            assert args[:2] == ('run', '--files')
+            covered.extend(args[2:])
+        return original(name, *args, cwd=cwd)
+
+    monkeypatch.setattr(tools.core.screen, '_run_tool', runner)
+    result = run_screen(
+        repo,
+        owner='contributor',
+        docket='collatz/research,lean,wiki',
+        target='main',
+        candidate='lane',
+    )
+    assert result.exit_code == 0, result.lines
+    assert set(covered) == {'lean/scripts/gate.sh', 'wiki/probe.md'}
+    assert any('lean/ touched' in line for line in result.lines)
 
 
 def test_c6_enumeration_failure_blocks_without_running_hooks(
@@ -416,7 +450,7 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
     """Test C4 flagging a tier move and C7 blocking refuted-card removal."""
     # land a refuted claim on main first
     write_claim(repo / 'collatz', 'wall', 3, 'third', status='refuted')
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     git(repo, 'add', '-A')
     git(repo, 'commit', '-qm', 'refuted L3')
     git(repo, 'checkout', '-q', 'lane')
@@ -432,7 +466,7 @@ def test_tier_increase_flags_and_refuted_deletion_blocks(
     subprocess.run(
         ['rm', '-r', str(repo / 'collatz' / 'theory' / 'wall' / 'L3_third')], check=True
     )
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     lane_commit(repo, 'tier move and deletion')
     result = run_screen(
         repo,
@@ -459,7 +493,7 @@ def test_custody_blocks_a_non_custodian_card_touch(repo: pathlib.Path) -> None:
     index.write_text(
         index.read_text(encoding='utf-8') + '\nEdited prose.\n', encoding='utf-8'
     )
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     lane_commit(repo, 'custody touch')
     result = run_screen(
         repo,

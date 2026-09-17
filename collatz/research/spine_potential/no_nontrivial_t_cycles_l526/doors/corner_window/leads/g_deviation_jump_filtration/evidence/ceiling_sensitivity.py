@@ -94,7 +94,7 @@ print(f"EMPTINESS THRESHOLD      = {whole:.15f}  (factor {float(HI)/whole:.6f} a
 check("the whole corner-window emptiness is one explicit constant comparison",
       whole < float(HI), f"needed improvement factor = {float(HI)/whole:.6f}")
 
-report = {"stamp": "121.2", "seat": "CONVERGE ceiling sensitivity",
+report = {
           "phi": str(PHI), "rows": rows, "today_ceiling": float(HI),
           "emptiness_threshold": whole, "factor_needed": float(HI) / whole,
           "checks": checks, "failures": failures,

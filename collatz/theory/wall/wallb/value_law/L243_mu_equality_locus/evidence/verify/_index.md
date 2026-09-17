@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/verify
 desc: |
-  Second-route checks for L243 from the wall steward's adversarial
+  Second-route checks for L243 from the independent reviewer's adversarial
   adjudication (the owed legs B/C delivered with the verdict):
   leg A re-runs the filed evidence in both modes; leg B adjudicates
   the three menu concerns (beater-letter monotonicity proof,
@@ -28,7 +28,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** The three legs were written by the wall
-verification steward during the adjudication that delivered L243's
+reviewer during the adjudication that delivered L243's
 owed legs B/C and returned NOT REFUTED, with the three concerns
 dispositioned: the garbled beater-letter parenthetical (fact
 PROVED via u(e) monotonicity; the _proof.md parenthetical is

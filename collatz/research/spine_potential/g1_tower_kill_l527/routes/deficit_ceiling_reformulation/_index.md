@@ -121,7 +121,7 @@ the `G_V` battery (cross-validated membership implementations, exact
 `|G_V(N)|` tables, capped-Perron rates with saturation reporting, and
 the 4096/4096 rescue fixture as the false-form control). The seam
 named on
-[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]
+[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]]
 is discharged by (b) at the price of the windowed quantifier — which
 Q-io absorbs for free.
 

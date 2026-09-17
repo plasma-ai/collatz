@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Settle the two owed door figures on the full pd-time stream.
 
-Draft 05 (tmp/converge/promote/05_door_census_recount.md) repairs the rank-1
+The door census recount (the door page's census section) repairs the rank-1
 door's census scope but leaves two figures owed:
 
   1. `:2076` / `fixed_point_return_composition:152` -- the score telescope

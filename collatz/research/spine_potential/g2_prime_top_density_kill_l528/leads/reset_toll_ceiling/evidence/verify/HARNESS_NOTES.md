@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES
-title: Independent harness (the pooled report's Lot 1)
+title: Independent harness (the batch report's Subject 1)
 desc: |
   How to run the structurally disjoint verification harness
-  (verify_lot1.py) — backward-generated honest hops, the autonomous
+  (verify_reset_toll.py) — backward-generated honest hops, the autonomous
   anchor recurrence, exhaustive max-plus recursion, suffix-score
   dynamic programming — and the catalog of inputs that make each
   leg fail, from the exclusive reset/carry counterexample to the
@@ -14,12 +14,12 @@ created: 2026-07-30T13:34:09Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Independent harness (the pooled report's Lot 1)
+# Independent harness (the batch report's Subject 1)
 
 Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/verify_lot1.py
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/verify_reset_toll.py
 ```
 
 The program uses only exact Python integers and `fractions.Fraction`.
@@ -54,3 +54,8 @@ dynamic programming.
   `(N,C,j)` honest-completion input whose asserted identity fails.
 - Extending block tiling across the opening even segment fails on seed \(4\):
   time \(0\) is a depth-zero pd time before the first anchor.
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`verify_lot1.py` as `verify_reset_toll.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.

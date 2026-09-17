@@ -1,4 +1,4 @@
-"""The WELD DICHOTOMY: this seat's own result.
+"""The WELD DICHOTOMY: this lead's own result.
 
 Machine-checkable parts of the theorem stated in CONVERGENCE.md Claim 8.
 Independent of the attack's drivers; shares only the raw definitions.

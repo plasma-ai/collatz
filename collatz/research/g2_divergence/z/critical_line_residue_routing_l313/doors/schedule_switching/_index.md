@@ -9,9 +9,11 @@ desc: |
   corridor endgame. Open legs: the dwell bound (corridor-side) and
   the 30-rotation scan at the (19, 30) floor, where the full period
   turns supercritical. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/schedule_switching

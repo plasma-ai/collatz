@@ -5,6 +5,8 @@ desc: |
   correction corridor (open) — the growing-window door's residual
   band of x-dependent correction budgets that keep their cone
   forced yet evade every committed chain.
+tags: []
+sources: []
 created: 2026-07-24T03:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---

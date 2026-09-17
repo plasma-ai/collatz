@@ -46,7 +46,7 @@ def direct_residue(seed: int, A: int, K: int) -> int:
 
 
 def direct_pair_partition(A: int) -> dict[tuple[int, int], list[int]]:
-    """Group all residues modulo 2^A without using a fibre formula."""
+    """Group all residues modulo 2^A without using a fiber formula."""
     groups: dict[tuple[int, int], list[int]] = {}
     for seed in range(2**A):
         reading = (direct_residue(seed, 4, 3), direct_residue(seed, A, 1))

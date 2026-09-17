@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report
-title: Pooled G0 fresh-context verification report
-desc: Pooled fresh-context verification report of record covering L573, L574, L575, and L618 -- pre-adjudication refuted-as-stated verdicts recording exactly which legs survived attack and which frozen assertions failed; adjudication belongs to the owning front; no tier motion is asserted.
+title: Batch G0 fresh-context verification report
+desc: Batch fresh-context verification report of record covering L573, L574, L575, and L618 -- pre-adjudication refuted-as-stated verdicts recording exactly which legs survived attack and which frozen assertions failed; adjudication belongs to the owning front; no tier motion is asserted.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled G0 fresh-context verification report
+# Batch G0 fresh-context verification report
 
 **Pre-adjudication L575 verdict: refuted-as-stated.** The repaired mathematical
 fence in the canonical statement survived the attacks below, but the pinned
@@ -51,7 +51,7 @@ mathematical identities. No tier motion is asserted here.
 
 ## Verifier and frozen artifact
 
-- Independent verifier: the independent verification node.
+- Independent verifier: the independent reviewer.
 - Author branch at freeze: the G0 author branch, frozen at the commit below.
 - Pinned commit: `cc80536bce517002b68f5ef7319a0ccdbaa940da`.
 - Frozen paths read, all from `git archive` at that pin:
@@ -90,7 +90,8 @@ mathematical identities. No tier motion is asserted here.
   - `math/lemmas.md`
   - `wiki/anatomy.md`
   - `wiki/approach_vetting.md`
-  - `wiki/nodes/verify.md`
+  - `wiki/nodes/verify.md` (the review contract at that pin; its surviving
+    law is `wiki/verification.md`)
 - Preserved verifier code: `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/main.py` and
   `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/statement_strength_attack.py`; `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/main.py` and
   `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/statement_surface_attack.py`; `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/main.py` and
@@ -98,8 +99,8 @@ mathematical identities. No tier motion is asserted here.
 
 ## Independence
 
-The fresh-context verifier was the independent verification node for this
-pooled pass, distinct from the G0 author branch. The verifier started without
+The fresh-context verifier was the independent reviewer for this
+batch pass, distinct from the G0 author branch. The verifier started without
 tracked residue or merged author changes and read each claim only through
 `git archive` at `cc80536bce517002b68f5ef7319a0ccdbaa940da`. The frozen
 path inventory above defines the audited subject. No author working tree,

@@ -148,7 +148,7 @@ conditional in standing on the consumed sharpened floor
 ([[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]])
 exactly as stated -- every dependency here is a filed corpus claim.
 The claim holds at tier 1: an independent fresh-context refutation
-campaign matched the filed statement to the registry row (c_*
+review matched the filed statement to the registry row (c_*
 verified digit-exact across this statement, this _proof.md, and L52's
 statement; the same two editorial derived clauses as L81); confirmed
 the thin composition sound (L81's Steps 1-3 genuinely floor-agnostic,
@@ -160,7 +160,7 @@ original attacks (deep-bite box-closure counts at the sparse bridge
 root m' = 2986 to t = 2^22 -- the first non-vacuous exercise of this
 floor's growth anywhere in the estate -- plus sterile-ray violations
 at t = 2^40 and 2^80 and a 201-root battery echo) that failed to
-refute the claim. Two campaign findings are closed by the campaign's
+refute the claim. Two review findings are closed by the review's
 harness, preserved verbatim as
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/evidence/verify/_index|verify]]
 evidence: the primary evidence's local c_* transcription had no

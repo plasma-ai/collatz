@@ -146,7 +146,7 @@ floored by the engine]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes. Holding
-at tier 1: an independent fresh-context refutation campaign -- the filed
+at tier 1: an independent fresh-context refutation review -- the filed
 statement matched clause-for-clause to the registry row of record (including
 the restored-in-full form: BX(+1, K) at every level including infinity, the
 index-mod-3^k labels, the E/O formulas, roots 20 and 4 with the floor

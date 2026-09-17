@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/README|README]]: Candidate verdict on the frozen WSTAR package, surviving mathematical core,
 two-surface boundary, and preserved exact reruns.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/wave7_verify_wstar.py|wave7_verify_wstar.py]]: ...
+[[research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/evidence/verify/verify_wstar.py|verify_wstar.py]]: ...
 
 ***
 

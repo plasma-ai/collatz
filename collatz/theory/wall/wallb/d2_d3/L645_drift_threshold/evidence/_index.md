@@ -4,7 +4,7 @@ desc: |
   Machine evidence for L645, three legs: main.py (the pre-event legs:
   T1-T3 on agreed rows, 243 events, gap-0 evaluation, crossing sups);
   event_law_driver.py (the repaired law: (GT) + drop ledger +
-  repaired T4, the forward-from-event-state sweep, the pooled
+  repaired T4, the forward-from-event-state sweep, the batch
   verification's counterexample and head-free collision, a drop-term
   mutation that must exit 1); event_pair_main.py (T7-T9, T5's exact
   scope, T8'(ii) on all 963 mismatch rows, the quarter-cut leg,

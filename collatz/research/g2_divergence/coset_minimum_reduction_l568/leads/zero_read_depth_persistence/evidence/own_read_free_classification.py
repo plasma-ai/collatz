@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Own new mathematics beside the verified 137.1 attack.
+"""Own new mathematics beside the verified attack.
 
 Three results, each exit-bound:
 
@@ -21,9 +21,9 @@ Three results, each exit-bound:
       SHEET filter, not read extinction: over all 2048 threads the reading
       count barely moves as rungs are added.  Quantified per added rung.
 
-Rule re-derived from tmp/attack/ZERO_READ_DEPTH_THEOREM.md Definitions and the
-corpus read law (endpoint_height_reach clauses 7, 10).  No attack code is
-imported.  Sheet machinery is reused from own_depth_law.py (this seat's code).
+Rule re-derived from the zero-read depth law's Definitions on the lead page and
+the corpus read law (endpoint_height_reach clauses 7, 10).  No attack code is
+imported.  Sheet machinery is reused from own_depth_law.py beside this file.
 
 Exit-bound: prints OWN READ-FREE CLASSIFICATION: PASS/FAIL, nonzero on FAIL.
 """

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:50:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence
@@ -65,8 +65,6 @@ mutation controls). Stdlib only; integer/Fraction verdicts.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r4_diagonal.py|r4_diagonal.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/requirements.lock|requirements.lock]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/resolve_common.py|resolve_common.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/review_audit.py|review_audit.py]]: ...
@@ -77,10 +75,10 @@ mutation controls). Stdlib only; integer/Fraction verdicts.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/transfer_common.py|transfer_common.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verify/]]: The retained six-lot report of the pooled fresh-context verification:
-source revision and path, a readable copy with its substitutions recorded, and
-verbatim lots 1–4 for this lead, with pointers to the L571 record and L302
-reconstruction lots.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verify/]]: The retained six-claim batch report of the independent fresh-context
+verification: source revision and path, a readable copy with its substitutions
+recorded, and verbatim subjects 1–4 for this lead, with pointers to the L571
+record and L302 reconstruction subjects.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/zero_run_coset.py|zero_run_coset.py]]: ...
 
@@ -150,9 +148,9 @@ the `θ = 1/4` middle-row certificates with mutation controls. Run
 commands and green lines on its own card; its legs run standalone and
 are not part of this directory's `main.py` gate.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/requirements.lock|requirements.lock]]: no third-party dependency (stdlib only, Python 3.13).
+Standard library only (Python 3.13); no third-party dependency.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|The retained six-lot report preserves the historical assessments of sections A, B, D and E′]].
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|The retained six-claim batch report preserves the historical assessments of sections A, B, D and E′]].
 Its [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home records the retained copy and source provenance]].
 This report-text recovery changes no standing and does not rerun the reported
 harnesses.

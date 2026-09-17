@@ -116,7 +116,7 @@ inflation is \(6.24\times10^{-3}\) bits against a 5.26 % margin.)
 **(R3) \(\Sigma_j k_j = K\)** — the odd steps partition into the \(m\) runs.
 
 **(R4) The product identity, regrouped by block.** This is
-[[theory/g0_cycles/L3_cycle_product_identity/_index|L3]](i) (tier 1),
+[[theory/g0_cycles/L3_cycle_product_identity/_index|L3]](i) (tier 2),
 \(2^n/3^k = \Pi_{\text{odd } x_j}(1 + 1/(3x_j))\), with each block's
 \(k_j\) odd-element factors collapsed into one — equivalently, multiply
 (R2) around the cycle and divide by \(3^K \Pi_j z_j\):

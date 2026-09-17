@@ -35,7 +35,7 @@ the cofactor is the gcd, the divisibility `gcd(m, m') | 2^g − 1` with
 `2^g > s`, the arithmetic core `v_2(3^d + 1) ∈ {1, 2}` for all `d < 400`
 with the complete solution set of `2^k = 3^d + 1`, and two mutation
 controls (reversed carry sign; `s | 2^g + 1`) that must fail. Standard
-library/_index.md only, exact integers, deterministic, seconds. Exit 0 = green.
+library only, exact integers, deterministic, seconds. Exit 0 = green.
 
 `saturation_family.py` takes its bounds and output path on the command
 line; the recorded run was

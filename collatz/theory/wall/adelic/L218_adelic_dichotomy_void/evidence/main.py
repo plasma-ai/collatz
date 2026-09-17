@@ -190,7 +190,7 @@ def check_census(checker, K_max):
     found = {cell: sorted(pts) for cell, pts in found.items()}
     expected = expected_catalogue(K_max)
     checker.check(
-        f'census K <= {K_max}: catalogue is EXACTLY the known points',
+        f'census K <= {K_max}: catalog is EXACTLY the known points',
         found == expected,
         f'{words} words, {cells} cells, '
         f'{sum(len(v) for v in found.values())} integer points')

@@ -1,20 +1,20 @@
 # Frozen adversarial verification report
 
-- **Vehicle:** `<verify-node>`
-- **Branch:** `<verify-node>`
+- **Vehicle:** `<verifier>`
+- **Branch:** `<verifier>`
 - **Pinned commit:** `bfee10d38d829b5326df0e757213070aea9bde8d`
 - **Verification order:** L571 was verified first, L584 second, L581 third,
   and the `rung_transfer_break` lead fourth. L584 precedes L581 because
   L581's corollary consumes L584 Theorem C. The lead is not a claim row and
   carries no tier movement.
-- **Frozen pages/code read for Lot 1:**
+- **Frozen pages/code read for Subject 1:**
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_index.md`
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/_proof.md`
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index.md`
   - `math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/main.py`
   - `math/g0_cycles/L167_marf_no_decrease_certificate/_index.md`
   - `math/g0_cycles/L167_marf_no_decrease_certificate/_proof.md`
-- **Frozen pages/code read for Lot 2:**
+- **Frozen pages/code read for Subject 2:**
   - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
   - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/evidence/`
     (the index, all four Python legs, driver, and committed output)
@@ -28,7 +28,7 @@
   - `math/g2_divergence/z/L362_zk_fence_sentence/_index.md` and `_proof.md`
   - `math/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index.md`
     and `_proof.md`
-- **Frozen pages/code read for Lot 3:**
+- **Frozen pages/code read for Subject 3:**
   - `math/g2_divergence/div/L581_supercritical_count_escape/_index.md`
     and `_proof.md`
   - `math/g2_divergence/div/L581_supercritical_count_escape/evidence/`
@@ -39,7 +39,7 @@
     and `_proof.md`
   - `math/g2_divergence/z/L362_zk_fence_sentence/_index.md`
   - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
-- **Frozen pages/code read for Lot 4:**
+- **Frozen pages/code read for Subject 4:**
   - `math/g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index.md`
   - `math/g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/evidence/`
     (the index and all three Python legs)
@@ -48,7 +48,7 @@
 
 Every listed artifact was extracted with `git archive` from the pin. No target
 file was read from a working tree. L167 was read only to audit L571's import;
-the six Lot-2 rows and four Lot-3 rows were read only to audit the relevant
+the six Subject-2 rows and four Subject-3 rows were read only to audit the relevant
 interfaces and dependencies.
 
 ## Independence
@@ -56,12 +56,12 @@ interfaces and dependencies.
 1. **Committed base/no merge.** At the pre-filing snapshot,
    `git status --short --branch` printed only the verifier's own report and
    memory files and its untracked plan/harness paths, all below
-   `<verify-node>/`; there was no project diff
+   `<verifier>/`; there was no project diff
    outside the verifier seed. `git rev-parse -q --verify
    MERGE_HEAD` printed no object and the explicit wrapper printed
    `MERGE_HEAD=NONE`.
    `git log --merges <author-branch>..HEAD` printed no commit. The verifier
-   seed contains its committed prior-lot filings; all current Lot-4 changes
+   seed contains its committed prior-subject filings; all current Subject-4 changes
    remain confined to that seed. No `math/`, `wiki/`, `helm/`, `lean/`, or
    `tools/` path changed.
 2. **Invariant merge-base.** Every isolation check printed
@@ -77,18 +77,18 @@ interfaces and dependencies.
    `git archive bfee10d38d829b5326df0e757213070aea9bde8d
    math/wall/wallb/d4_d5/L571_affine_collapse_repair
    math/g0_cycles/L167_marf_no_decrease_certificate | tar -xf - -C
-   <verify-node>/tmp/execute/frozen`.
+   <verifier>/tmp/execute/frozen`.
    It printed 15 files. For each extracted file, `git hash-object` agreed with
    `git rev-parse PIN:path`; all 15 comparison lines printed `MATCH`.
-   Lot 2 was independently extracted with
+   Subject 2 was independently extracted with
    `git archive bfee10d38d829b5326df0e757213070aea9bde8d
    math/g2_divergence/z/L584_canonical_word_values_form_all_scale | tar -xf -
-   -C <verify-node>/tmp/execute/frozen`.
+   -C <verifier>/tmp/execute/frozen`.
    Its nine target-file SHA-256 values are preserved in
    `tmp/execute/l584_sha256.txt`; the card's frozen Git blob is
    `2bfa9911735c9590103019a367bfb8341481c186`. The cited interfaces were
    extracted in the same archive-only manner.
-   Lot 3 and its four frozen interfaces were likewise extracted by one bounded
+   Subject 3 and its four frozen interfaces were likewise extracted by one bounded
    archive command. `tmp/execute/l581_blob_manifest.txt` records all 16 target
    files and prints `MATCHED_TARGET_FILES=16`; the card, proof, main evidence,
    and capped-stream blobs are respectively
@@ -97,7 +97,7 @@ interfaces and dependencies.
    `1609b5e28ee412dd5791703c5b6728bc627bada1`, and
    `e3a33a4a6271a96bdb3715ae6cf7afbfe086ffdc`.
 
-Lot 4 was extracted by one further bounded `git archive` command. The five
+Subject 4 was extracted by one further bounded `git archive` command. The five
 files' Git blobs were, in page/index/main/adversarial/census order,
 `107c382a...`, `7d383ce1...`, `70096bad...`, `df4a3bb...`, and
 `c42934cc...`; `tmp/execute/lot4_blob_manifest.txt` printed five `MATCH`
@@ -105,7 +105,7 @@ lines and `MATCHED_TARGET_FILES=5`.
 
 The commissioning template also contained the older resolving ancestor
 `f372071c8d662b6387106d16d5453362d52dcf81`. The mission, `HEAD`, the
-merge-base, and the quoted card text all select `bfee10d3...`; every lot read
+merge-base, and the quoted card text all select `bfee10d3...`; every subject read
 used that mission pin. This stale template fill did not alter the freeze.
 
 **Subscription independence.** The subscription table was empty at every
@@ -125,7 +125,7 @@ identified separately and do not count as disjoint reproductions.
 1. `harness/lot1_l571/predicate_census.py`
 
    ```sh
-   python3 <verify-node>/harness/lot1_l571/predicate_census.py --root . --max-k 6 --max-period-bits 20 --max-scaling-s 6 --max-scaling-k 4
+   python3 <verifier>/harness/lot1_l571/predicate_census.py --root . --max-k 6 --max-period-bits 20 --max-scaling-s 6 --max-scaling-k 4
    ```
 
    Direct ascending census of the defining valuation predicates over complete
@@ -134,7 +134,7 @@ identified separately and do not count as disjoint reproductions.
 2. `harness/lot1_l571/reverse_word_affine.py`
 
    ```sh
-   python3 <verify-node>/harness/lot1_l571/reverse_word_affine.py --root . --max-s 14 --depth 24 --max-k 12
+   python3 <verifier>/harness/lot1_l571/reverse_word_affine.py --root . --max-s 14 --depth 24 --max-k 12
    ```
 
    Word-first backward solution of branch equations, plus large signed affine
@@ -143,7 +143,7 @@ identified separately and do not count as disjoint reproductions.
 3. `harness/lot1_l571/farkas_survival.py`
 
    ```sh
-   python3 <verify-node>/harness/lot1_l571/farkas_survival.py --root . --max-k 12 --max-odd-modulus 31
+   python3 <verifier>/harness/lot1_l571/farkas_survival.py --root . --max-k 12 --max-odd-modulus 31
    ```
 
    Formal-in-\(L=\log_2 3\) certificate cancellation and positive CRT slice
@@ -156,12 +156,12 @@ starts from every word and solves preimages backward. Thus a wrong author class
 derivation is not shared by either reproduction route. Leg 3 attacks the
 proof/import seam that the author's L571 evidence explicitly leaves to L167.
 
-Lot 2 adds one frozen baseline and three independent legs:
+Subject 2 adds one frozen baseline and three independent legs:
 
 4. `harness/lot2_l584/rerun_author.sh`
 
    ```sh
-   PYTHON=<verify-node>/tmp/venv_l584/bin/python sh <verify-node>/harness/lot2_l584/rerun_author.sh .
+   PYTHON=<verifier>/tmp/venv_l584/bin/python sh <verifier>/harness/lot2_l584/rerun_author.sh .
    ```
 
    This is a baseline only: it re-extracts the committed target into a fresh
@@ -170,7 +170,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 5. `harness/lot2_l584/leg_a_plateau.py`
 
    ```sh
-   <verify-node>/tmp/venv_l584/bin/python <verify-node>/harness/lot2_l584/leg_a_plateau.py --root . --max-h 1054
+   <verifier>/tmp/venv_l584/bin/python <verifier>/harness/lot2_l584/leg_a_plateau.py --root . --max-h 1054
    ```
 
    This generates \(e(n)\) by independent big-integer binary searches and
@@ -180,7 +180,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 6. `harness/lot2_l584/leg_b_ladder_ineq.py`
 
    ```sh
-   <verify-node>/tmp/venv_l584/bin/python <verify-node>/harness/lot2_l584/leg_b_ladder_ineq.py --root . --max-h 301994 --ln2-terms 32
+   <verifier>/tmp/venv_l584/bin/python <verifier>/harness/lot2_l584/leg_b_ladder_ineq.py --root . --max-h 301994 --ln2-terms 32
    ```
 
    A Stern--Brocot walk discovers the ladder rather than accepting a typed
@@ -191,7 +191,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 7. `harness/lot2_l584/leg_c_values.py`
 
    ```sh
-   <verify-node>/tmp/venv_l584/bin/python <verify-node>/harness/lot2_l584/leg_c_values.py --root . --max-factor-h 84 --scan-limit 30000 --carry-length 24 --max-reverse-h 1054
+   <verifier>/tmp/venv_l584/bin/python <verifier>/harness/lot2_l584/leg_c_values.py --root . --max-factor-h 84 --scan-limit 30000 --carry-length 24 --max-reverse-h 1054
    ```
 
    This enumerates the complete length-\(\Lambda\) Sturmian factor languages,
@@ -200,19 +200,19 @@ Lot 2 adds one frozen baseline and three independent legs:
    at the first three bounded rungs, checked 3274 normalized carry terms, and
    printed the three statement-arithmetic witnesses.
 
-All Lot-2 claim decisions in the independent legs use Python integers or
+All Subject-2 claim decisions in the independent legs use Python integers or
 `fractions.Fraction`; the only finite caps are explicit command-line
 arguments. Leg A's `-1` to `+1` mid-cell mutation, Leg B's \(B_{\rm safe}+1\)
 boundary, and Leg C's \(\Lambda\) to \(N\) mutation are named failing inputs.
 The complete-factor and reverse-preimage directions cannot share the author's
 sampled-intercept/forward-lift bug class.
 
-Lot 3 adds one frozen baseline and three independent legs:
+Subject 3 adds one frozen baseline and three independent legs:
 
 8. `harness/lot3_l581/rerun_author.sh`
 
    ```sh
-   PYTHON=<verify-node>/tmp/venv_l581/bin/python sh <verify-node>/harness/lot3_l581/rerun_author.sh .
+   PYTHON=<verifier>/tmp/venv_l581/bin/python sh <verifier>/harness/lot3_l581/rerun_author.sh .
    ```
 
    Baseline only: it re-extracts the frozen target and runs `main.py` and
@@ -221,7 +221,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 9. `harness/lot3_l581/leg_a_word_cylinders.py`
 
    ```sh
-   <verify-node>/tmp/venv_l581/bin/python <verify-node>/harness/lot3_l581/leg_a_word_cylinders.py --root . --length 15 --max-words 32768 --max-width 2
+   <verifier>/tmp/venv_l581/bin/python <verifier>/harness/lot3_l581/leg_a_word_cylinders.py --root . --length 15 --max-words 32768 --max-width 2
    ```
 
    A global affine congruence solve modulo \(2^{15}\), enumerated in Gray-code
@@ -232,7 +232,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 10. `harness/lot3_l581/leg_b_interfaces.py`
 
     ```sh
-    <verify-node>/tmp/venv_l581/bin/python <verify-node>/harness/lot3_l581/leg_b_interfaces.py --root . --seeds 27,703,871,6171,77031 --max-steps 5000 --max-odd-points 80 --root-denominator 1000000000
+    <verifier>/tmp/venv_l581/bin/python <verifier>/harness/lot3_l581/leg_b_interfaces.py --root . --seeds 27,703,871,6171,77031 --max-steps 5000 --max-odd-points 80 --root-denominator 1000000000
     ```
 
     This computes odd-clock multipliers both by parity counts and by
@@ -243,7 +243,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 11. `harness/lot3_l581/leg_c_mechanical.py`
 
     ```sh
-    <verify-node>/tmp/venv_l581/bin/python <verify-node>/harness/lot3_l581/leg_c_mechanical.py --root . --horizon 16384 --identity-samples 256
+    <verifier>/tmp/venv_l581/bin/python <verifier>/harness/lot3_l581/leg_c_mechanical.py --root . --horizon 16384 --identity-samples 256
     ```
 
     An incremental exact \(2\)-versus-\(3\) power race replaces the author's
@@ -253,18 +253,18 @@ Lot 3 adds one frozen baseline and three independent legs:
     \(B_{\rm safe}\) values. Including \(A(0)\) in the ordinary record
     inventory is its named failing input.
 
-Lot-3 legs A and B reproduce the main proof interfaces in enumeration
+Subject-3 legs A and B reproduce the main proof interfaces in enumeration
 directions structurally disjoint from the author. Leg C exposes the phase and
 record-inventory mismatch instead of adopting it. All caps occur explicitly
 on the command line, and each independent leg prints a named failing mutation
 or witness.
 
-Lot 4 adds one frozen baseline and two independent legs:
+Subject 4 adds one frozen baseline and two independent legs:
 
 12. `harness/lot4_rung_transfer_break/baseline/rerun_author.sh`
 
     ```sh
-    bash <verify-node>/harness/lot4_rung_transfer_break/baseline/rerun_author.sh . <verify-node>/tmp/venv_lot4/bin/python
+    bash <verifier>/harness/lot4_rung_transfer_break/baseline/rerun_author.sh . <verifier>/tmp/venv_lot4/bin/python
     ```
 
     Baseline only. It re-extracts all five frozen files, verifies their Git
@@ -275,7 +275,7 @@ Lot 4 adds one frozen baseline and two independent legs:
 13. `harness/lot4_rung_transfer_break/leg_a_algebraic_membership.py`
 
     ```sh
-    <verify-node>/tmp/venv_lot4/bin/python <verify-node>/harness/lot4_rung_transfer_break/leg_a_algebraic_membership.py
+    <verifier>/tmp/venv_lot4/bin/python <verifier>/harness/lot4_rung_transfer_break/leg_a_algebraic_membership.py
     ```
 
     This eliminates both modular sequences, certifies five exact orders,
@@ -289,7 +289,7 @@ Lot 4 adds one frozen baseline and two independent legs:
 14. `harness/lot4_rung_transfer_break/leg_b_recurrence_and_seam.py`
 
     ```sh
-    <verify-node>/tmp/venv_lot4/bin/python <verify-node>/harness/lot4_rung_transfer_break/leg_b_recurrence_and_seam.py
+    <verifier>/tmp/venv_lot4/bin/python <verifier>/harness/lot4_rung_transfer_break/leg_b_recurrence_and_seam.py
     ```
 
     This generates \(y_t,s_t,r_t,\lambda_t\) by coupled doubling recurrences,
@@ -306,7 +306,7 @@ expected-value predicate, while `adversarial.py` attaches its `FAILURES` list
 only to the four sweepable R2 checks; its membership, substitution, anchor,
 and onset values merely print.
 
-## Lot 1 (L571) — restatement
+## Subject 1 (L571) — restatement
 
 Under the shortcut map \(T_{q,c}\), an odd-to-odd Syracuse segment with
 valuations \(a_i\) has the exact affine expansion
@@ -344,7 +344,7 @@ L167, no MARF decrease can hold outside such an exceptional set. It does not
 exclude window-tuned readers outside that inventory, claim a \(q=5,9\)
 decrease kill, or infer an infinite-horizon density statement.
 
-## Lot 1 (L571) — checklist
+## Subject 1 (L571) — checklist
 
 | Audit mode | Verdict |
 |---|---|
@@ -394,7 +394,7 @@ Concrete failing inputs for the twelve frozen author checks:
 | CRT shares | Feed even \(M=2\): a power-of-two step no longer permutes all labels. |
 | AP-tail count | Put the finite upper endpoint below the threshold; positivity fails. |
 
-## Lot 1 (L571) — weakest steps
+## Subject 1 (L571) — weakest steps
 
 **1. The corrected compound member price.** The parameter condition
 \(v_2(3z+1)=t+1\) is one class modulo \(2^{t+2}\). Multiplication by 2
@@ -433,7 +433,7 @@ EVEN3X1 direction cancels the shifted \(3x+1\) coefficient. The exact symbolic
 leg checked both cancellations; removing the fifth row makes the cancellation
 fail.
 
-## Lot 1 (L571) — strongest attack
+## Subject 1 (L571) — strongest attack
 
 The strongest attack targeted the only place where the displayed proof is
 terse rather than local algebra: it says that non-eating of the initial label
@@ -464,7 +464,7 @@ including negative starts omitted by the author fixtures. No target
 counterexample was found within those exhaustive bounds, and the algebraic
 derivations cover the remaining quantified cases.
 
-## Lot 1 (L571) — dependency check
+## Subject 1 (L571) — dependency check
 
 At filing time the sanctioned live read was:
 
@@ -480,7 +480,7 @@ id=L167 area=g0_cycles status=proved tier=1 lean=
 
 The live row carries no stale marker. L167 is the only premise the proof
 consumes, and its fixed-window standard/compound Farkas closure is exactly the
-part used. There is no batch-internal dependency for this lot.
+part used. There is no batch-internal dependency for this subject.
 
 L204 is a refuted comparison target whose compound price L571 re-proves;
 L249/L560 are predecessor identifications; L48/L70/L491 are optional
@@ -488,7 +488,7 @@ corroboration explicitly disclaimed as inputs. They are not clause-(e)
 dependencies. The declared `depends_on: [L167]` therefore agrees with the
 actual proof consumption, and dependency check (e) passes.
 
-## Lot 1 (L571) — verdict
+## Subject 1 (L571) — verdict
 
 **refutation-failed**
 
@@ -497,7 +497,7 @@ Farkas conclusions survived the attacks above. This verdict is limited to the
 pinned statement's witnessed inventory and does not enlarge its explicit
 reader, multiplier, density, or finite-window fences.
 
-## Lot 2 (L584) — restatement
+## Subject 2 (L584) — restatement
 
 For the positive shortcut Collatz map
 \[
@@ -544,7 +544,7 @@ count, or prove L528. The word arithmetic is sign-blind, but the kill is not:
 the \(+1\) sign enters at L261's positive affine floor, and no \(3x-1\)
 analogue is claimed.
 
-## Lot 2 (L584) — checklist
+## Subject 2 (L584) — checklist
 
 | Audit mode | Verdict |
 |---|---|
@@ -575,7 +575,7 @@ Adjacent-discipline checks:
   The independent complete-factor leg repairs only the bounded occurrence
   coverage; it cannot turn those missing universal arguments into proof.
 
-## Lot 2 (L584) — weakest steps
+## Subject 2 (L584) — weakest steps
 
 **1. Lemma P's fixed phase is elementary; its all-phase endpoint is not
 proved on the card.** Write
@@ -663,7 +663,7 @@ letters. If \(L\ge(d+1)\Lambda\), then
 These formulas do not imply that the *least* rung serving an arbitrary
 intermediate \(b\) has \(h'\sim b\) without an overshoot bound.
 
-## Lot 2 (L584) — strongest attack
+## Subject 2 (L584) — strongest attack
 
 The first attack targeted the carry estimate, the plan's likeliest local
 failure. Complete factor languages through length 24 supplied 3274 individual
@@ -718,7 +718,7 @@ Concrete falsifiers and coverage tests:
 Thus the central per-rung exclusion survived the strongest finite and
 algebraic attacks, but the statement whole did not.
 
-## Lot 2 (L584) — dependency check
+## Subject 2 (L584) — dependency check
 
 At filing time the parent branch was
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. A fresh sanctioned read
@@ -764,7 +764,7 @@ The external recurrence formula was checked against
 for \(h'\le N<h''\) it gives \(R_\beta(N)=\Lambda\). That check repairs no
 corpus-tier failure in the separate L320 consequence.
 
-## Lot 2 (L584) — verdict
+## Subject 2 (L584) — verdict
 
 **refuted-as-stated**
 
@@ -776,7 +776,7 @@ Theorem-C inequality, recurrence-based core of Theorem U, carry bound, and
 U-prime pigeonhole nevertheless survived the independent attacks above. This
 verdict does not claim a counterexample to that narrower core.
 
-## Lot 3 (L581) — restatement
+## Subject 3 (L581) — restatement
 
 For the positive shortcut map
 
@@ -825,7 +825,7 @@ realizes it: the effective prefix exclusion is assigned to L584 Theorem C
 and the tail-level sentence to L362. No H2 cap, width optimality, \(3x-1\)
 twin assertion, or advance of L528 is claimed.
 
-## Lot 3 (L581) — checklist
+## Subject 3 (L581) — checklist
 
 | Audit-checklist item | Finding |
 |---|---|
@@ -852,7 +852,7 @@ the executable's shifted finite schedule is not the corollary's unshifted
 infinite sequence. The route/door material was not used to repair either
 target clause.
 
-## Lot 3 (L581) — weakest steps
+## Subject 3 (L581) — weakest steps
 
 The main escape mechanism survives after one local inequality repair.
 
@@ -923,7 +923,7 @@ This proves a nearby precise sentence, but it does not choose that inventory
 for the frozen statement or make the shifted finite author computation an
 exact reproduction of it.
 
-## Lot 3 (L581) — strongest attack
+## Subject 3 (L581) — strongest attack
 
 The strongest direct attack is the record-inventory/phase split, reproduced
 by `harness/lot3_l581/leg_c_mechanical.py`.
@@ -972,7 +972,7 @@ The complete three-case proof, the factor-two crossing, L325's clock
 factorization, and L326's growing-ratio interface survived the disjoint
 exact-arithmetic reproductions.
 
-## Lot 3 (L581) — dependency check
+## Subject 3 (L581) — dependency check
 
 Immediately before filing, the parent tip was
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. The sanctioned read
@@ -1002,13 +1002,13 @@ No row carried a stale marker.
   tier 1.
 - L584 was tier 0 at the freeze and is batch-internal. The verify contract
   says such a citation satisfies (e) only if the cited claim itself passes
-  this report. Lot 2 did not pass as a row whole. On the mandatory
+  this report. Subject 2 did not pass as a row whole. On the mandatory
   row-as-unit reading, L581's effective corollary therefore fails (e)
   outright.
 
 The dual clause-local reading is materially different and is also filed.
-Lot 2's attacks did not refute Theorem C's fixed-phase cell inequality or
-its \(B_{\rm safe}\ge h'-2\) growth; Lot-3 leg C recomputed
+Subject 2's attacks did not refute Theorem C's fixed-phase cell inequality or
+its \(B_{\rm safe}\ge h'-2\) growth; Subject-3 leg C recomputed
 \(B_{\rm safe}=8,68,491,24738\) at four rungs. Under that narrower reading,
 a fixed realizer of \(W\) would, after one step, realize the excluded block
 \(W(1),\ldots,W(N)\), so the effective prefix argument survives. L362
@@ -1016,12 +1016,12 @@ independently supplies the weaker tail conclusion. This clause-local survival
 cannot cure the contract's batch rule, and the main escape theorem itself
 does not consume L584 at all.
 
-## Lot 3 (L581) — verdict
+## Subject 3 (L581) — verdict
 
 **refuted-as-stated**
 
 The row whole fails the mandatory batch dependency check because its effective
-corollary consumes L584 and Lot 2 did not pass as a row. Independently, its
+corollary consumes L584 and Subject 2 did not pass as a row. Independently, its
 record-high sentence omits a load-bearing inventory while the evidence changes
 the phase, and its evidence falsely describes a finite float-based growth test
 as an exact unboundedness verification. The proof also contains the real but
@@ -1032,7 +1032,7 @@ The narrower main theorem—cofinal \(W\)-tameness plus non-periodicity forces
 This verdict is not a counterexample to that theorem or to the clause-local
 core of L584 Theorem C.
 
-## Lot 4 (rung_transfer_break) — restatement
+## Subject 4 (rung_transfer_break) — restatement
 
 This is a tier-0 **lead**, not a claim row. It studies only the \(b=0\),
 \(\langle2\rangle\)-side, anchored window \(0\le t<200000\) on the nine
@@ -1098,7 +1098,7 @@ and \(u=t\bmod\operatorname{ord}_{D_p}(2)\). A head is odd \(y\) with
     retain the verdict, and the two deepest relevant cells each have one
     anchored minimizer.
 
-## Lot 4 (rung_transfer_break) — checklist
+## Subject 4 (rung_transfer_break) — checklist
 
 1. **“Almost all” upgraded to “all”: not applicable.** Every finite census is
    explicitly exhaustive on its stated window; no measure statement occurs.
@@ -1153,7 +1153,7 @@ The adjacent merged-orbit deduplication discipline is not applicable. The
 adjacent evidence-tests-each-clause discipline fails on the onset clause and
 on the report-only author paths just named.
 
-## Lot 4 (rung_transfer_break) — weakest steps
+## Subject 4 (rung_transfer_break) — weakest steps
 
 **1. CIRC-2 and what it does not imply.** Reducing the defining equation
 modulo \(D_p\) gives
@@ -1204,7 +1204,7 @@ coset to its minus coset. It moves the anchor by \(18\) billion offsets, far
 beyond \(200000\), so it says nothing about anchored-window equality. The
 independent sweep found the two different minima claimed.
 
-## Lot 4 (rung_transfer_break) — strongest attack
+## Subject 4 (rung_transfer_break) — strongest attack
 
 The strongest attack is an exact counterexample to AR-13's sentence
 “first \(\lambda\ne0\) within 1 of \(\log_2(DD_p)\) at every pair, both
@@ -1233,7 +1233,7 @@ evidence can exit zero after mutations of most asserted data. The verifier
 legs demonstrate live failure boundaries: every forced shift changed by one
 fails modular equality, and deleting \(\sigma2^t\) fails CIRC-1.
 
-## Lot 4 (rung_transfer_break) — dependency check
+## Subject 4 (rung_transfer_break) — dependency check
 
 At filing time the sanctioned read
 `git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md` was from parent commit
@@ -1258,9 +1258,9 @@ L568's conditional inventory). That source is tier-0 lead material and L568 is
 tier 0, so either load-bearing reading fails (e). The arithmetic counterexamples
 remain valid; what fails is their promotion from defined modular objects to an
 already-warranted exhaustive transport interface. No ledger tier moves on this
-lot under either reading.
+subject under either reading.
 
-## Lot 4 (rung_transfer_break) — verdict
+## Subject 4 (rung_transfer_break) — verdict
 
 - **AR-1 LIFT:** survived.
 - **AR-2 COLL:** survived.
@@ -1282,7 +1282,7 @@ lot under either reading.
 - **Frozen evidence coverage claim:** **refuted-as-stated** because two author
   legs do not fail when most advertised result values are false.
 
-**Lot-level verdict: refuted-as-stated.** The exact break witnesses, both
+**Subject-level verdict: refuted-as-stated.** The exact break witnesses, both
 circularity identities, membership structure, guarded fragment, anchor lifts,
 and twin seam largely survive. The lead whole does not: it contains an exact
 counterexampled quantitative sentence, an overstrong consequence sentence, and

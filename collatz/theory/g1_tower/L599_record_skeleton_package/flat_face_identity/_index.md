@@ -31,7 +31,7 @@ integers, four mutation controls.
 
 Row citations here read the repaired rows; the consumed fragments —
 L577(C)'s inclusive recursion and L577(D), L579(vi)'s exact telescope —
-survived the pooled verify pass.
+survived the batch verify pass.
 
 ## The identity (tier 0, elementary; two standing rows composed)
 

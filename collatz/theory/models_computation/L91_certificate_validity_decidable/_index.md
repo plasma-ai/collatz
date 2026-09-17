@@ -132,7 +132,7 @@ part (i) is a Nerode argument whose growth input is Bernoulli in exact rational
 form, part (ii) is the cycle-reduction theorem, a complete case analysis on a
 minimal violating word with no analytic input. Machine evidence green in quick
 and full modes. Holding at tier 1: an independent fresh-context verification
-campaign re-derived the characterization theorem before reading the proof —
+pass re-derived the characterization theorem before reading the proof —
 including the load-bearing tie-impossibility (odd m makes m^a = 2^n impossible,
 so violations are strict and the cycle-removal induction cannot bottom out at
 the empty word) and the q = 1 corner where the cycle clause alone decides —
@@ -152,14 +152,17 @@ are recorded at the
 [[research/models_computation/certificate_validity_decidable_l91/doors/closure_one_liner/_index|closure_one_liner]]
 and
 [[research/models_computation/certificate_validity_decidable_l91/doors/parikh_semilinear/_index|parikh_semilinear]]
-doors. No Lean declaration exists for this claim in this tree.
+doors. No Lean declaration exists for this claim in this tree. No record of that
+verification (revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved: part (i) non-regularity of the valid words and of their
   complement, part (ii) polynomial-time decision with a re-verified
   violating witness on failure; validity b-blind by construction.
-- [x] Tier 1: an independent campaign re-derived the characterization
+- [x] Tier 1: an independent review re-derived the characterization
   before reading the proof, cross-checked a third decider against
   brute-force enumeration on 600 random NFAs with zero disagreements,
   and confirmed depends_on [] against the proof text.

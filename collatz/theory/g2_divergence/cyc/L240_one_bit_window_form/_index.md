@@ -149,7 +149,7 @@ theorem, reduction and trichotomy derived self-contained on top of
 L239, conditionality and collapse behavior stated in full.
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- fidelity verified against the row of record
+refutation review -- fidelity verified against the row of record
 with the conditionality ledger, collapse clause, errata note,
 wsum-obligation fence, the NOT-transcendence-free distinction, and
 the twin-gate discipline all matched; the proof re-derived; both
@@ -167,7 +167,7 @@ trichotomy schema test at a toy cell with real +1/-1 drift
 witnesses each killed by the next letter (the middle branch proved
 non-vacuous as a quantified statement), and the twin gate re-walked
 independently -- failed to refute the claim, with zero precision
-findings. The campaign's harness is preserved verbatim as
+findings. The review's harness is preserved verbatim as
 [[theory/g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/_index|verify]]
 evidence.
 

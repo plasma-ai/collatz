@@ -133,7 +133,7 @@ corroborates the deep frontier at the recorded parameters (closure, slope,
 in-blockness at sampled rotations).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim in the night-armada exclusion front: the unconditional,
+claim in the exclusion front: the unconditional,
 j-uniform emptiness of the one-block cycle class -- the elementary
 exclusion that widens the front beyond the W92* crown]].
 
@@ -141,7 +141,10 @@ exclusion that widens the front beyond the W92* crown]].
 
 - [x] Single-block exclusion proved unconditional, uniform in j and in
   cycle length -- the Poincare import eliminated, not repaired; tier 1 by
-  independent adversarial verification.
+  independent adversarial verification. No record of that verification
+  (revision, scope, verdict) is retained in this repository; the tier rests
+  on this card's assertion until a record is filed under `evidence/verify/`
+  or the tier is revised.
 - [x] Lock trichotomy settled as a dichotomy (Theorems Lambda, E, S);
   twin inventory exactly {1} and {5, 7}.
 - [x] Lock frontier recorded at honest grades: j = 17-20/23 exact, j = 24

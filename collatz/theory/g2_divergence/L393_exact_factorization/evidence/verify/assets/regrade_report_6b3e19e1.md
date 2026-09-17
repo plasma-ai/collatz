@@ -1,13 +1,13 @@
 # Repaired L393(a)+(b): fresh-context adversarial verification
 
-**Outcome — Partial result.** The complete bounded docket, L393(a)+(b) at the
+**Outcome — Partial result.** The complete bounded assignment, L393(a)+(b) at the
 freeze below, survived the attacks in this report. The mathematical verdict is
 **refutation-failed**. This report does not adjudicate L393(c), L393(d), L683,
 or any consumer, and it asserts no tier.
 
 ## Header block
 
-- **Verify vehicle:** `<verify-node>`
+- **Verify vehicle:** `<verifier>`
 - **Frozen branch:** `<author-branch>`
 - **Pinned commit:** `363fde285d4b853069cfe1c820ea5d7b50278498`
 - **Frozen extraction:** `git archive` of the pin, never a claim working tree.
@@ -26,13 +26,14 @@ or any consumer, and it asserts no tier.
   and `tools/pyproject.toml`. The frozen `tools/tools/` package tree was the
   imported code tree for the primary evidence run.
 - **Governing pages read live:** the verification contract
-  `wiki/nodes/verify.md` and the corpus law pages `README.md`,
+  `wiki/nodes/verify.md` (the review contract at that pin; its surviving law
+  is `wiki/verification.md`) and the corpus law pages `README.md`,
   `wiki/anatomy.md` and `wiki/approach_vetting.md`.
-- **Harness read:** `<verify-node>/harness/README.md` and
-  `<verify-node>/harness/verify_l393_repaired.py`, this verifier's own
+- **Harness read:** `<verifier>/harness/README.md` and
+  `<verifier>/harness/verify_l393_repaired.py`, this verifier's own
   disjoint harness beside this report at its commit.
 - **No contaminated reads:** no other verification vehicle's directory, no
-  feed, and no author plan, memory, report, or scratch was read. The pinned lot contains
+  feed, and no author plan, memory, report, or scratch was read. The pinned subject contains
   no `audit.md`.
 
 ## (a) Restatement
@@ -111,7 +112,8 @@ and Markdown-table pipe unescaping.
 ## (b) Checklist verdicts
 
 The eight canonical modes and eight named patterns from
-`wiki/nodes/verify.md` were each adjudicated:
+`wiki/nodes/verify.md` (the review contract at that pin; its surviving law
+is `wiki/verification.md`) were each adjudicated:
 
 1. **“Almost all” upgraded to “all” — PASS.** Clauses (a) and (b) quantify
    over every divergent orbit from the outset; neither uses an almost-everywhere
@@ -154,7 +156,7 @@ The eight canonical modes and eight named patterns from
     reproduced all advertised partial parameters and mutation behavior.
     However, `evidence/verify/_index.md` contains only ellipses and
     `evidence/_index.md:59-63` points to a prior verifier's report while giving
-    only part of the required command line. The frozen lot therefore does not
+    only part of the required command line. The frozen subject therefore does not
     itself preserve the exact original seed-state, seed maximum, anchor,
     T-step cap, log-sample cap, or bracket precision. Repair shape: put the full
     invocation, with every required argument, directly in
@@ -269,7 +271,7 @@ exactness from \(A=\varnothing\). The historical quotation at
 
 The strongest logical attack was to force the excised premise false:
 \((A,B,C,D)=(1,0,0,0)\). It still makes both sides of clause (a) true. A
-path-scoped search over all ten lot files found no current assertion that
+path-scoped search over all ten subject files found no current assertion that
 \(A=\varnothing\) is needed for exactness; it found only the explicitly
 refuted historical quotation and current statements of independence.
 
@@ -277,12 +279,12 @@ The primary frozen leg was run in both modes with these exact repo-relative
 commands:
 
 ```sh
-PYTHONPATH=<verify-node>/tmp/frozen/tools \
-  <verify-node>/tmp/venv/bin/python \
-  <verify-node>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/main.py --quick
-PYTHONPATH=<verify-node>/tmp/frozen/tools \
-  <verify-node>/tmp/venv/bin/python \
-  <verify-node>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/main.py
+PYTHONPATH=<verifier>/tmp/frozen/tools \
+  <verifier>/tmp/venv/bin/python \
+  <verifier>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/main.py --quick
+PYTHONPATH=<verifier>/tmp/frozen/tools \
+  <verifier>/tmp/venv/bin/python \
+  <verifier>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/main.py
 ```
 
 Both printed the same twelve check lines:
@@ -314,8 +316,8 @@ current page does not preserve all original argument values, the unspecified
 bounded values below are this pass's explicit reproduction parameters:
 
 ```sh
-<verify-node>/tmp/venv/bin/python \
-  <verify-node>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/verify/verify_l393_ab.py \
+<verifier>/tmp/venv/bin/python \
+  <verifier>/tmp/frozen/math/g2_divergence/L393_exact_factorization/evidence/verify/verify_l393_ab.py \
   --root . --pin a4704788ed8a73ab7c6cef0aa2532ca27a86d24e \
   --seed-count 48 --seed-max 1000001 --seed-state 20260730 \
   --anchor-seed 31 --odd-cap 96 --t-step-cap 8192 --w-max 12 \
@@ -346,7 +348,7 @@ historical provenance here. All six teeth fired from printed output:
 repaired pin produced the expected hash mismatch.
 
 The mandatory current-pin, structurally disjoint leg is
-`<verify-node>/harness/verify_l393_repaired.py`.
+`<verifier>/harness/verify_l393_repaired.py`.
 The artifact route uses a 16-mask loop, the multiplicative \(P_p\) recurrence,
 the repository Syracuse helper, and four fixed seeds; the adopted route uses
 another mask loop, raw one-step \(T\), an LCG seed stream, and Fraction atanh
@@ -363,8 +365,8 @@ cannot make all routes agree.
 Exact rerun command:
 
 ```sh
-<verify-node>/tmp/venv/bin/python \
-  <verify-node>/harness/verify_l393_repaired.py \
+<verifier>/tmp/venv/bin/python \
+  <verifier>/harness/verify_l393_repaired.py \
   --root . --pin 363fde285d4b853069cfe1c820ea5d7b50278498 \
   --seed-state 39320260730 --seed-count 80 --seed-max 1000001 \
   --odd-cap 96 --t-step-cap 4096 --w-max 12 --max-bits 4096
@@ -403,16 +405,16 @@ dip failure beginning at `seed=1,p=0,W=0`.
 At verdict filing, `git show 77fe4b8304f45bb94eb23b21da2a21d18b096cc3:math/lemmas.md` was read from parent
 head `77fe4b8304f45bb94eb23b21da2a21d18b096cc3`; no merge was performed.
 
-| Row | Live tier | `stale` | Role in this docket |
+| Row | Live tier | `stale` | Role in this assignment |
 | --- | ---: | --- | --- |
 | L325 | 1 | absent | Sole substantive premise of (a)+(b): map/odd-point definitions, distinctness, product-sum/value equivalences, and tameness bridge. |
 | L260, L261 | 2 | absent | Named map-convention context only; not a premise of the derivation. |
 | L683 | 1 | absent | Downstream FLOOR antecedent only; not used to prove L393(a) or (b). |
-| L330, L343 | 1 | absent | Consumed only by out-of-docket clause (d). |
-| L341, L346, L535 | 0 | absent | Consumed only by out-of-docket (c)/(d) material. |
+| L330, L343 | 1 | absent | Consumed only by out-of-assignment clause (d). |
+| L341, L346, L535 | 0 | absent | Consumed only by out-of-assignment (c)/(d) material. |
 | L393 | 0 | absent | Subject row; no tier change is asserted here. |
 
-Thus the clause-level dependency check for the commissioned (a)+(b) lot passes:
+Thus the clause-level dependency check for the commissioned (a)+(b) subject passes:
 its only load-bearing external row is L325 at tier at least 1, with no stale
 mark. Under the disclosed whole-card metadata reading, the page's
 `depends_on` list also contains tier-0 L341, L346, and L535; this report neither
@@ -440,8 +442,8 @@ The four isolation checks were re-run from command output and agree with the
 first isolation baseline:
 
 1. **Committed-clean/no merge.** `git status --short --branch` printed branch
-   `<verify-node>` and only
-   `?? <verify-node>/`, this vehicle's own seed
+   `<verifier>` and only
+   `?? <verifier>/`, this vehicle's own seed
    surface. `MERGE_HEAD` was absent, `git ls-files -u` printed nothing, and
    `git log --merges --oneline <author-branch>..HEAD` printed nothing.
 2. **Invariant base.** `git merge-base HEAD <author-branch>` printed
@@ -451,7 +453,7 @@ first isolation baseline:
    `git cat-file -e 363fde285d4b853069cfe1c820ea5d7b50278498` was followed by
    the explicit print
    `PIN_RESOLVES 363fde285d4b853069cfe1c820ea5d7b50278498`.
-   The lot and ledger were extracted with
+   The subject and ledger were extracted with
    `git archive 363fde285d4b853069cfe1c820ea5d7b50278498 -- math/g2_divergence/L393_exact_factorization math/lemmas.md tools`;
    the pinned claim and proof reproduced byte for byte.
 4. **Blind communications.** The two inherited parent subscriptions were
@@ -469,5 +471,5 @@ The exact factorization, the fact that its exactness is partition-only, the
 one-way fake-DIV emptiness statement, the whole-side identification under that
 statement, and the quantified dip cost all survived. The one finding is a
 non-refuting reproducibility-documentation defect: the adopted historical
-harness lacks a complete command in the frozen lot. The commissioner owns any
+harness lacks a complete command in the frozen subject. The commissioner owns any
 grade or tier action.

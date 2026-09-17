@@ -77,7 +77,7 @@ series `8 sum_j j^m (j+1) r^j` with `r < 1`; only `delta2 < 1` is used,
 so every polynomial moment is finite. ∎
 
 **Source-scope ruling of record (part of this proof's standing).** The
-pooled fresh-context verification ruled the census lead's
+batch fresh-context verification ruled the census lead's
 sharp-vs-conservative exponent question CONSERVATIVE: the sharpened
 `138/139` route is an internally correct integer certificate that no
 frozen, auditable source statement transfers to the source theorem, so

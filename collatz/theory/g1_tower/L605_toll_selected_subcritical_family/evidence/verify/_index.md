@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L605_toll_selected_subcritical_family/evidence/verify
 desc: |
-  The independent verify steward's instruments, adopted unchanged as
+  The independent reviewer's instruments, adopted unchanged as
   keeper legs beside the card's verification_record: the exact
   independent reproduction of the RESTRICTED-family mathematics
   (precision-doubling Hensel inverse, suffix-max clearances, Fraction

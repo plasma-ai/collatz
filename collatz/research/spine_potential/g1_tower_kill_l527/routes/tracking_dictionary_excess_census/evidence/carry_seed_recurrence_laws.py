@@ -10,7 +10,7 @@ N1  the zero-carry closed form of the segment defect
 
 N2  totalization of the transfer law over the FULL pd stream: for two forced
     windows with t <= t' <= t+L (nested / overlapping), the segment is 1^s,
-    so delta = 0 and the centre is unchanged.  For arbitrary chosen forced
+    so delta = 0 and the center is unchanged.  For arbitrary chosen forced
     lengths the hit law is 2^(s+L') H' = 3^s 2^L H; H'=3^s H is exactly the
     co-terminal subcase L'=L-s (in particular, both lengths exact).
 

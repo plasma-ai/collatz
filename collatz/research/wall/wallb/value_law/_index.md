@@ -55,4 +55,8 @@ L273's transport. No law or mechanism is known.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The value_law stratum gives exact laws for the census minima of the anchored
+chain tables: the margin-Collatz anchor law, the mu-equality locus of the
+trailing-one ladder, letter-residue shift invariance and the spine-growth
+skeleton governing the census failure frontier. Its live doors are the equality
+criterion and the mechanism behind spine-growth increments.

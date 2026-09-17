@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Measured planted mutations for every 137.2 attack driver.
+"""Measured planted mutations for every attack driver.
 
 Each control runs an unmutated baseline (which must exit 0), then a planted
 mutation (which must exit nonzero), reads back both JSON artifacts, and counts

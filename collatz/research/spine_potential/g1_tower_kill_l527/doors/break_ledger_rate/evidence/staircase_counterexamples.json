@@ -1,6 +1,5 @@
 {
   "arithmetic": "exact Python integers; no floating-point verdict",
-  "stamp": "3.5",
   "status": "PASS",
   "witnesses": [
     {

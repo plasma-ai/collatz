@@ -1,6 +1,6 @@
 {
   "kind": "L3_non_author_promotion_disposition",
-  "issuer": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
+  "issuer": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; it operated the examiner, grader and clean-gate work in custody only",
   "at": "2026-09-14T10:13:44.151985+00:00",
   "decision": {
     "claim_id": "L3",
@@ -15,7 +15,7 @@
       "tree": "626c2f03e251a1e01eb23d6e57b884d2eb178800",
       "lean_tree": "bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7"
     },
-    "summary": "At revision dcf6bc8f the tree warrants tier 2 for L3 under its own tier law: the named own-namespace Lean declaration Collatz.L3.claim exists, its recorded axioms are exactly propext, Classical.choice and Quot.sound, and the whole corpus build and axiom audit passed in a non-author clean-checkout gate run against exactly this commit; the retained whole-statement fidelity examination by a non-author examiner, accepted by a distinct non-author grader with whole coverage of the shared scope, all five clauses and their conjunction and with no required corrections, confirms that the declaration faithfully renders the whole statement. Every filing condition the grader attached to its tier-2 support is met by retained evidence at this revision. The decision is conditional only on root filing the citations listed under root_filing."
+    "summary": "At revision dcf6bc8f the tree warrants tier 2 for L3 under its own tier law: the named own-namespace Lean declaration Collatz.L3.claim exists, its recorded axioms are exactly propext, Classical.choice and Quot.sound, and the whole corpus build and axiom audit passed in a non-author clean-checkout gate run against exactly this commit; the retained whole-statement fidelity examination by a non-author examiner, accepted by a distinct non-author grader with whole coverage of the shared scope, all five clauses and their conjunction and with no required corrections, confirms that the declaration faithfully renders the whole statement. Every filing condition the grader attached to its tier-2 support is met by retained evidence at this revision. The decision is conditional only on the integrator filing the citations listed under root_filing."
   },
   "tier_law_applied": {
     "source": {
@@ -187,7 +187,7 @@
         "no Lean check executed on the canonical tree",
         "grading only; no second examination, no proof verification, no tier assertion, no metadata edits"
       ],
-      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, and later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences; RETENTION.json enumerates every change. GRADING.json is an exact original."
+      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original."
     },
     "target": "Collatz.L3.claim : Collatz.L3.statement",
     "examined_subject": {
@@ -213,7 +213,7 @@
     {
       "condition": "cite a clean-checkout gate at the adopted revision run by a non-author",
       "status": "MET",
-      "evidence": "Non-author clean gate ./lean/scripts/gate.sh --clean dcf6bc8f01071fde76845f9088e3c036245c3a62 exited 0; its receipt, result, packet manifest and intake records were verified; the gate facts are retained as CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md. Citation in the claim page remains for root to file."
+      "evidence": "Non-author clean gate ./lean/scripts/gate.sh --clean dcf6bc8f01071fde76845f9088e3c036245c3a62 exited 0; its receipt, result, packet manifest and intake records were verified; the gate facts are retained as CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md. Citation in the claim page remains for the integrator to file."
     },
     {
       "condition": "bind the five bare-namespace shared definitions to the adopted revision (manifest sha256Unfolded does not track them); SUBJECT_ORIGIN.json hashes confirmed at a92459ad",
@@ -276,7 +276,7 @@
     "The canonical checkout was excluded from the examination and the grading; the surface-to-canonical link rests on SUBJECT_ORIGIN.json, the manifest row, whole-file defining identities and the executed keeper binding, not on a second examination.",
     "Neither examiner nor grader ran a Lean check on the canonical tree; the build and axiom audit at dcf6bc8f come from the non-author clean gate.",
     "The retained REPORT.md is a disclosed portable edition of the graded sealed original; REPORT.json and the ten keeper files are exact.",
-    "The clean-gate runner's non-author standing rests on its own declaration and root's intake; the gate checked stamp freshness, not the full refusal suite; the gate records live in workspace custody until root retains a portable citation in the corpus.",
+    "The clean-gate runner's non-author standing rests on its own declaration and the integrator's intake; the gate checked stamp freshness, not the full refusal suite; the gate records live in workspace custody until the integrator retains a portable citation in the corpus.",
     "No new mathematical judgment, second examination, proof verification or accounting credit is made here."
   ],
   "independence_and_role_disclosure": {
@@ -284,12 +284,12 @@
       "author of the L3 statement, proof, Lean declarations or claim page",
       "the examiner or author of the examiner report",
       "the grader or author of the grade",
-      "root/integrator"
+      "the integrator"
     ],
-    "issuer_role": "lifecycle operator of the examiner and grader work and of the clean-gate intake; operator custody only, no mathematical content supplied to the examiner or the grader before its verdict.",
-    "model_family_overlap": "The decider and the grader both run Claude Fable 5.1; they were distinct, and the grader ran fresh-context, blind and sealed. Disclosed so root and readers can weigh it.",
-    "nature_of_this_decision": "Applies the grader's recorded conditional support (tier_supported_by_combined_evidence 2 with three filing conditions; tier_asserted_by_grader null) after verifying each condition against retained evidence at the exact revision. It is an eligible non-author decision for root to file, not self-promotion by any author, and not a substitute for the grade.",
-    "root": "root, the integrator, is the author, supplied no tier assertion, and files this decision mechanically."
+    "issuer_role": "operator of the examiner and grader work and of the clean-gate intake, in custody only; no mathematical content supplied to the examiner or the grader before its verdict.",
+    "model_family_overlap": "The decider and the grader both run Claude Fable 5.1; they were distinct, and the grader ran fresh-context, blind and sealed. Disclosed so the integrator and readers can weigh it.",
+    "nature_of_this_decision": "Applies the grader's recorded conditional support (tier_supported_by_combined_evidence 2 with three filing conditions; tier_asserted_by_grader null) after verifying each condition against retained evidence at the exact revision. It is an eligible non-author decision for the integrator to file, not self-promotion by any author, and not a substitute for the grade.",
+    "integrator": "the integrator is the author, supplied no tier assertion, and files this decision mechanically."
   },
   "validity_predicate": {
     "holds_while": [

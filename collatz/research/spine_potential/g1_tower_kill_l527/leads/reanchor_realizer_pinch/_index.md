@@ -9,9 +9,11 @@ desc: |
   (LEMMA R) and the successor demand collapses to 2-adic digit
   forcing. Least realizers sit at nearly full cylinder scale: the
   remaining gap. Nothing closes L527.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T13:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch

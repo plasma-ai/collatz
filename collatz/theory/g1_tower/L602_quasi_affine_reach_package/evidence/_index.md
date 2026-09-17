@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L602_quasi_affine_reach_package/evidence
 desc: |
-  Four drivers copied runnable from the source lead's evidence:
+  Four drivers copied runnable from the derivation package's evidence:
   Lemmas A-C and Theorem R checked exactly at every anchor of 407
   schedules with R.2 against the raw H1 definition; the exact VW
   threshold chart with integer certificates; the independent census
@@ -30,8 +30,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The four drivers are copied runnable, byte-identical, from the source
-lead's evidence
+The four drivers are copied runnable, byte-identical, from the derivation
+package's evidence
 (`collatz/theory/g1_tower/L602_quasi_affine_reach_package/derivation/evidence/`),
 which also carries the collapse/family battery and the R.1
 negative-direction driver that stay with the lead's VW-conditional

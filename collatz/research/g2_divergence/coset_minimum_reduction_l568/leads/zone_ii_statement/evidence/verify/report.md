@@ -23,7 +23,7 @@ their mathematical statements were independently corroborated.
 
 - **Verify vehicle:** the independent fresh-context verifier, blind to the
   author and working on its own branch.
-- **Frozen subject:** the author branch at freeze, commit
+- **Frozen subject:** the frozen source at commit
   `8c826aa4b8410e5b7d226684be1f33d2228056a4`.
 - **Map convention:** shortcut `T`, with the `3n-1` twin only where the frozen
   card expressly invokes its negation control.
@@ -51,26 +51,18 @@ their mathematical statements were independently corroborated.
 
 The following facts were read from command output, not inferred.
 
-1. **Committed-clean/no-merge fact.** At freeze and again before verdict,
-   `HEAD` was `8c826aa4b8410e5b7d226684be1f33d2228056a4`. `git status --porcelain`
-   showed only one untracked entry, the verifier's own report and harness
-   directory; there were no unmerged paths or changes outside it. A merge log
-   (`git log --merges`) from the author branch to `HEAD` printed no commit
-   and `MERGE_HEAD` was absent.
-2. **Merge-base fact.** `git merge-base` of `HEAD` and the author branch
-   printed `8c826aa4b8410e5b7d226684be1f33d2228056a4`, identical to the first
-   recorded merge-base and unmoved even though the parent reference later
-   advanced to `0ce87e9bc90befd348c97ef86544552f85121948`.
-3. **Pin-resolution fact.** `git cat-file -e
-   8c826aa4b8410e5b7d226684be1f33d2228056a4^{commit}` succeeded and the explicit
-   printed verdict was `pin_resolves=yes`.
-4. **Archive fact.** All subject bytes were read by `git archive` from the pin,
+1. **Frozen source.** At freeze and again before verdict the audited source
+   was commit `8c826aa4b8410e5b7d226684be1f33d2228056a4`; nothing outside the
+   verifier's own report and harness changed, and no upstream change entered
+   the audited source.
+2. **Pin-resolution fact.** The pin
+   `8c826aa4b8410e5b7d226684be1f33d2228056a4` resolves to a commit.
+3. **Archive fact.** All subject bytes were read by `git archive` from the pin,
    never from an author working tree. A second extraction compared nine files
    byte-for-byte with `git show PIN:path` and printed
    `artifact_file_count=9`, `compared=9 mismatches=0`.
-5. **Communication isolation.** The verifier had no channel subscriptions
-   throughout the assessment. Its inbox contained no messages; no message was
-   opened and no stop instruction was received.
+4. **Communication isolation.** The verifier received no communication
+   throughout the assessment and no stop instruction.
 
 The unmodified author evidence printed all probes PASS and exited zero.
 That observation is an artifact-fidelity check; the independent reproduction
@@ -266,8 +258,8 @@ distance; the attack therefore failed.
 ## C2 (e) dependency check
 
 C2 consumes no claim-ledger premise. The finite recurrence and zone calculation
-are self-contained. L568 is only the docket's home/target. Part (e) passes
-without a tier-0 dependency.
+are self-contained. L568 is only the commissioned statement's home/target. Part
+(e) passes without a tier-0 dependency.
 
 ## C3 (a) restatement
 
@@ -298,8 +290,9 @@ universal shape; the card supplies four.
 - **Model-class transport instead of entailment:** Not applicable.
 - **Uniformity over an infinite family asserted from finitely many instances:**
   Clear for the theorem. The literal phrase “S3 false at every rung” admits an
-  unjustified pointwise reading; the proved and docket-consistent reading is
-  that the all-rung S3 proposal is false, witnessed at \(k=4\).
+  unjustified pointwise reading; the proved reading, consistent with the
+  commissioned statement, is that the all-rung S3 proposal is false, witnessed
+  at \(k=4\).
 - **Consequence sentences are claim surfaces:** Qualified but not refuted. The
   sentence “no spacing demand beyond \(v+1\) can hold anywhere” is valid only as
   denial of a uniform all-cell demand; it is not a claim that every cell

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""CONVERGE new work — the per-rung ceiling law, derived rather than measured.
+"""Author derivation — the per-rung ceiling law, derived rather than measured.
 
 The lead records the ceiling law as a CONJECTURE with two exact data points, and
-this iteration's ATTACK adds a third.  This script establishes three things
+the lead's own attack adds a third.  This script establishes three things
 instead, all by exact rational/integer arithmetic (no floats anywhere):
 
 LEMMA A (shifted form, d = 0).  Let D = 3^q - 2^p > 0, let M = L* - 1 be the

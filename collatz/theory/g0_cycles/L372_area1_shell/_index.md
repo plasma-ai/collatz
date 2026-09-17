@@ -174,7 +174,7 @@ non-loophole phenomena are consistent with -- and explained by --
 the theorem's boundary. The EIM enters only to make "every j" a
 theorem: any finite range of j is EIM-free arithmetic on three
 consecutive convergent denominators. Holding at tier 1: an
-independent fresh-context refutation campaign — an independently
+independent fresh-context refutation review — an independently
 built CF/word/rho stack identifying the corner pair as convergent
 43, superset shell scans at j = 3..8 with zero hits, a known-cycle
 probe (five cycles satisfying x D = c rho, the 17-cycle at the
@@ -206,7 +206,10 @@ as unsupported on the door (the reconstructions give 94.5/96.7
 whole-cyclic, rising not falling).
 A companion antipode-law generalization (every conductor
 m | 2^p - 3^q) exists in the source estate as its Theorem W; it is
-not credited by this claim and is recorded here only as lineage.
+not credited by this claim and is recorded here only as lineage. No
+record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a record
+is filed under `evidence/verify/` or the tier is revised.
 
 **Literature.** The proof path consumes no shelf source (the one
 external input is L328's in-tree measure). Prospective, and labeled
@@ -217,7 +220,7 @@ claim's three door programs would consume]] -- frontier reading, not
 grounding of anything proved here.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim in the night-armada front: the shell theorem that retired the
+claim in the exclusion front: the shell theorem that retired the
 per-prime obstruction and renamed the frontier as the two-defect
 S-unit family]].
 
@@ -225,7 +228,7 @@ S-unit family]].
 
 - [x] Shell theorem proved uniformly in j, inverse-free, consulting no
   prime of D_j; the stratum's per-prime obstruction retired; tier 1 by
-  an independent fresh-context refutation campaign.
+  an independent fresh-context refutation review.
 - [x] Overshoot bank proved (Theorems U/K/S/CG/M) with the certificate
   saturation law; 17218217 | D_43, the first known prime of the
   fence-cell conductor, verified with full rank.

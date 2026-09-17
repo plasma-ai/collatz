@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE leg 1 — independent verification of the (R-a) rung identification.
+"""Independent leg 1 — verification of the (R-a) rung identification.
 
 Structurally disjoint from BOTH attack legs: neither the log-CF tail recurrence
 (attack leg A `cf_log2_3`) nor any table of partial quotients is used.  Instead:

@@ -219,7 +219,7 @@ theorem shortcut_positive_cycle_approximation_of_traversal (X : ℕ → ℤ) (n 
 | `n/k` and its error | The explicit real cast of n makes this real division; k is the actual natural odd-step count cast to the reals. |
 | Division by `k log 2` | `hkpos` and `Real.log_pos` prove the denominator positive. Field algebra identifies the resulting quotient with the displayed error. |
 | Strict lower and upper bounds | The first strict inequality of (ii) gives the positive quotient. Its middle non-strict comparison followed by its final strict comparison supplies the strict upper bound after division. |
-| Minimum denominator | The retained attained minimum is positive by `shortcutTraversalMin_pos`. The cancelled upper expression is exactly `1 / (3 * x_min * log 2)`. |
+| Minimum denominator | The retained attained minimum is positive by `shortcutTraversalMin_pos`. The canceled upper expression is exactly `1 / (3 * x_min * log 2)`. |
 
 Only the positive-cycle log API and real field/order laws are needed here.
 All finite-prefix, rotation, repeated-traversal, and count conventions remain

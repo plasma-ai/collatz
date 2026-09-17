@@ -32,7 +32,7 @@ Source report, adopted beside this record:
 5. a live dependency/tier check; and
 6. a full verdict word.
 
-Both lots name structurally disjoint reproduction routes and failing
+Both subjects name structurally disjoint reproduction routes and failing
 mutations.  The independence section records the original pin, the moved
 merge-base and its pre-adjudication disposition, clean extraction by
 `git archive`, communication isolation, and batch ordering.  Both verdict
@@ -50,11 +50,11 @@ refuted the exact claim it was charged to test.  This grading does not repair
 
 ## Promotion-blocking findings and repairs
 
-1. Lot 1's frozen scope note promised exact scripts absent from the pinned
+1. Subject 1's frozen scope note promised exact scripts absent from the pinned
    tree.  L586's self-contained committed `evidence/main.py` replaces that
    unsupported surface; its independent integer-orbit leg is adopted under
    `evidence/verify/`.
-2. Lot 2's N9 norm/identity paragraph was mutation-insensitive decoration.
+2. Subject 2's N9 norm/identity paragraph was mutation-insensitive decoration.
    L585's committed `evidence/util/resolvent_assertion.py` asserts the exact
    finite-tail identity, the infinite norm formula, and rejects both the
    false denominator and duplicated-image mutations.

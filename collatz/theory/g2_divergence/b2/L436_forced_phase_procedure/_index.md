@@ -129,7 +129,7 @@ admissibility settled by finite certificate]].
 classification question lives as the open door
 [GAP-J2a'] (see doors/), stated exactly: conjecturally no mixed
 instance complies, and the missing pieces are named. The claim
-holds at tier 1: an independent fresh-context refutation campaign --
+holds at tier 1: an independent fresh-context refutation review --
 the filed statement checked against the declared provenance clause by
 clause (the soundness lemma with its unit denominator and the nonzero
 guard for the legal q = 0 case, both certificates verbatim, sweep
@@ -146,10 +146,10 @@ constant-menu systems including the (7,7) case with fractional forced
 phases, all contradiction-free to depth 18, where a false kill would
 have refuted the soundness lemma; and an extra mixed instance (1,11)
 killed exactly as the deviation mechanism predicts) -- failed to
-refute the claim. This campaign also discharged the conditional
+refute the claim. This review also discharged the conditional
 linkage flagged in L435's verification: both certificates stand, so
 L435(d) is safe. The one precision finding (no positive control in
-the filed evidence) is supplied by the campaign's harness, preserved
+the filed evidence) is supplied by the review's harness, preserved
 as the second-route check under
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/evidence/_index|evidence]].
 

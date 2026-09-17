@@ -2,11 +2,11 @@
 name: theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/report
 title: "Verification report: keyhole renderings and coordinate intrinsics"
 desc: |
-  The renderings steward's report of record, adopted whole: docket
+  The independent reviewer's report of record, adopted whole: assignment
   components D1-D9 over this lead (D1-D6) and
   keyhole_coordinate_intrinsics (D7-D9) at the frozen pin -- D1-D5, D8,
   D9 refutation-failed; D6 and D7 refuted-as-stated (both adjudicated
-  and repaired by the owning lane, on the node's record). Component
+  and repaired by the author, on the node's record). Component
   verdicts only; no tier assertion.
 tags: []
 sources: []

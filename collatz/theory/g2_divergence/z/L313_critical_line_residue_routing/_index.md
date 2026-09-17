@@ -210,8 +210,8 @@ door carries the folded interface theorem's consequence -- escaping corridor
 walks must switch tight-cell words cofinally, making the census multiplicity
 data load-bearing for the corridor endgame.
 
-**Standing addendum (verification campaign).** The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the statement and both
+**Standing addendum (verification pass).** The claim holds at tier 1: an
+independent fresh-context refutation review -- the statement and both
 provenance-ridered appendices verified against the rows of record; every
 load-bearing step re-derived by hand (all E-certs, the killed-complement defect
 arithmetic in both directions, the literal-negation trichotomy, the aperiodicity
@@ -227,11 +227,11 @@ different method than the closed-form sum), the rung profile rebuilt as a
 Christoffel word with an independent engine, and a firing-phase analysis showing
 the b0 = 60 kill fires at exactly the min-defect phase (so the replay is sound
 under the strictest per-alignment reading) -- failed to refute the claim. The
-campaign's two findings need no page change: the W2 flip controls are
+review's two findings need no page change: the W2 flip controls are
 demonstrative but covered in practice through W1 (the verifier's own
 word-generator mutant convicts), and the empty depends_on across the z lane is
 the corpus-wide plain-text-pin convention for the wall suppliers, not a defect
-of this page. The campaign's harness is preserved verbatim as
+of this page. The review's harness is preserved verbatim as
 [[theory/g2_divergence/z/L313_critical_line_residue_routing/evidence/verify/_index|verify]]
 evidence.
 

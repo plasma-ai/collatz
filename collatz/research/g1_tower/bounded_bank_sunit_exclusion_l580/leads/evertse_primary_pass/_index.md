@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 The ESS 2002 primary pass owed here at import time is discharged on
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (the Annals
-primary is now held on the library/_index.md shelf and transcribed with page
+primary is now held on the library shelf and transcribed with page
 provenance; the carrier reconciles exactly; the GSTE coefficient-class
 and EST rank lower bounds are recorded there with their distinct
 attributions, and Rémond's sharper published constant is named). The

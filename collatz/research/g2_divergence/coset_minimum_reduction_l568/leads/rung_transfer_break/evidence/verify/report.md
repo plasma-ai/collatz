@@ -1,9 +1,9 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report
 desc: |
-  The retained lot-4 record of the pooled fresh-context verification of
+  The retained subject-4 record of the batch fresh-context verification of
   this lead at pin bfee10d3: restatement, checklist, weakest steps,
-  strongest attack, dependency check and the lot-level verdict
+  strongest attack, dependency check and the subject-level verdict
   (refuted-as-stated, with the per-result survivals) reproduced verbatim
   from the report at commit 50226448, with source, shared-section
   pointers, historical-path note and attribution exactly as the report
@@ -16,15 +16,15 @@ updated: 2026-09-09T05:26:58Z
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report
 
-Retained lot 4 of the four-lot pooled fresh-context verification report
+Retained subject 4 of the four-claim batch fresh-context verification report
 of the independent fresh-context verifier, filed at commit 50226448 — the
 report the lead page's verification and repair record cites. The subject
 is a tier-0 lead, not a claim row, and the report moves no tier. The
-lot's own sections — restatement, checklist, weakest steps, strongest
+subject's own sections — restatement, checklist, weakest steps, strongest
 attack, dependency check, verdict — are reproduced below verbatim, except
 that the dependency check's ledger read command names the parent revision
 in place of the branch that held it. The in-place repairs the lead page
-records answer this lot's three defects.
+records answer this subject's three defects.
 
 **Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
 where the report was the verifier's tracked `REPORT.md` in its own runtime
@@ -34,21 +34,21 @@ in the corpus proper (theory, research, library), which is why it is filed
 here. The original is 1291 lines. A readable copy,
 `evidence/verify/assets/original_report_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
-verification home, the first lot's claim, whose index records the provenance
-and lists the copy's substitutions]]. The lot sections below are lines
+verification home, the first subject's claim, whose index records the provenance
+and lists the copy's substitutions]]. The subject sections below are lines
 1037–1291 of the original, with one substitution: the dependency check's
 ledger read command, which the original wrote against the parent branch,
 is written here against that branch's tip at filing time, `409cdd53`; the
 readable copy writes the same commit in full.
 
 **Shared sections.** The report's subject block (pinned commit, verification
-order, per-lot frozen read sets), its `## Independence` section (lines
+order, per-subject frozen read sets), its `## Independence` section (lines
 54–119: committed base with no merge, invariant merge-base at the pin,
-`git archive` extraction with every target blob matched, no subscriptions,
-empty inbox) and its `## Harness index` (lines 120–310: every preserved leg
-with its rerun command and printed result) are shared by all four lots and
-apply to this lot. They are retained in the preserved original and are not
-repeated here. Harness items 12–14 are this lot's baseline and two
+`git archive` extraction with every target blob matched, no communication
+received) and its `## Harness index` (lines 120–310: every preserved leg
+with its rerun command and printed result) are shared by all four subjects and
+apply to this subject. They are retained in the preserved original and are not
+repeated here. Harness items 12–14 are this subject's baseline and two
 independent legs; they were not adopted into this tree and exist only beside
 the report at commit 50226448.
 
@@ -57,7 +57,7 @@ verification order L571, L584, L581, then the `rung_transfer_break` lead.
 The Independence section records that the five frozen files (page,
 evidence index, `main.py`, `adversarial.py`, `window_census.py`) all
 matched their Git blobs at the pin.
-Frozen pages and code read for this lot, quoted verbatim from the subject
+Frozen pages and code read for this subject, quoted verbatim from the subject
 block:
 
 - `math/g2_divergence/L568_coset_minimum_reduction/leads/rung_transfer_break/_index.md`
@@ -79,13 +79,13 @@ only as the independent verifier and its branch; its prose is first person and
 names no person or model. It names no grader and contains no grading section.
 Nothing is added here.
 
-**Verdict of this lot.** Lot-level **refuted-as-stated**, with twelve of
+**Verdict of this subject.** Subject-level **refuted-as-stated**, with twelve of
 the fourteen asserted results surviving and the exact defects named per
 result, as the verdict section below states. No tier is involved.
 
-## Lot 4 (rung_transfer_break) sections, verbatim (lines 1037–1291 of the original)
+## Subject 4 (rung_transfer_break) sections, verbatim (lines 1037–1291 of the original)
 
-## Lot 4 (rung_transfer_break) — restatement
+## Subject 4 (rung_transfer_break) — restatement
 
 This is a tier-0 **lead**, not a claim row. It studies only the \(b=0\),
 \(\langle2\rangle\)-side, anchored window \(0\le t<200000\) on the nine
@@ -151,7 +151,7 @@ and \(u=t\bmod\operatorname{ord}_{D_p}(2)\). A head is odd \(y\) with
     retain the verdict, and the two deepest relevant cells each have one
     anchored minimizer.
 
-## Lot 4 (rung_transfer_break) — checklist
+## Subject 4 (rung_transfer_break) — checklist
 
 1. **“Almost all” upgraded to “all”: not applicable.** Every finite census is
    explicitly exhaustive on its stated window; no measure statement occurs.
@@ -206,7 +206,7 @@ The adjacent merged-orbit deduplication discipline is not applicable. The
 adjacent evidence-tests-each-clause discipline fails on the onset clause and
 on the report-only author paths just named.
 
-## Lot 4 (rung_transfer_break) — weakest steps
+## Subject 4 (rung_transfer_break) — weakest steps
 
 **1. CIRC-2 and what it does not imply.** Reducing the defining equation
 modulo \(D_p\) gives
@@ -257,7 +257,7 @@ coset to its minus coset. It moves the anchor by \(18\) billion offsets, far
 beyond \(200000\), so it says nothing about anchored-window equality. The
 independent sweep found the two different minima claimed.
 
-## Lot 4 (rung_transfer_break) — strongest attack
+## Subject 4 (rung_transfer_break) — strongest attack
 
 The strongest attack is an exact counterexample to AR-13's sentence
 “first \(\lambda\ne0\) within 1 of \(\log_2(DD_p)\) at every pair, both
@@ -286,7 +286,7 @@ evidence can exit zero after mutations of most asserted data. The verifier
 legs demonstrate live failure boundaries: every forced shift changed by one
 fails modular equality, and deleting \(\sigma2^t\) fails CIRC-1.
 
-## Lot 4 (rung_transfer_break) — dependency check
+## Subject 4 (rung_transfer_break) — dependency check
 
 At filing time the sanctioned read
 `git show 409cdd53:math/lemmas.md` was from parent commit
@@ -311,9 +311,9 @@ L568's conditional inventory). That source is tier-0 lead material and L568 is
 tier 0, so either load-bearing reading fails (e). The arithmetic counterexamples
 remain valid; what fails is their promotion from defined modular objects to an
 already-warranted exhaustive transport interface. No ledger tier moves on this
-lot under either reading.
+subject under either reading.
 
-## Lot 4 (rung_transfer_break) — verdict
+## Subject 4 (rung_transfer_break) — verdict
 
 - **AR-1 LIFT:** survived.
 - **AR-2 COLL:** survived.
@@ -335,7 +335,7 @@ lot under either reading.
 - **Frozen evidence coverage claim:** **refuted-as-stated** because two author
   legs do not fail when most advertised result values are false.
 
-**Lot-level verdict: refuted-as-stated.** The exact break witnesses, both
+**Subject-level verdict: refuted-as-stated.** The exact break witnesses, both
 circularity identities, membership structure, guarded fragment, anchor lifts,
 and twin seam largely survive. The lead whole does not: it contains an exact
 counterexampled quantitative sentence, an overstrong consequence sentence, and

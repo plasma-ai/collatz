@@ -202,7 +202,7 @@ Two cases carry it. If a pd position has infinite depth, the word has an
 all-ones tail and every later position is pd outright. If it has finite
 depth `D`, then `three_mul_runDepth_le_of_wordIsPd` makes the integer
 potential `φ(m) = 3·d(m) − 2m` bounded above on the tail; a bounded-above
-set of integers attains its maximum, and the maximising position is pd.
+set of integers attains its maximum, and the maximizing position is pd.
 -/
 
 /-- Beyond a pd position of finite depth every depth is finite and obeys
@@ -270,14 +270,14 @@ theorem not_wordIsPd_of_eventually {w : Word} {K₀ : ℕ}
     obtain ⟨d, hd, hle⟩ := runDepth_nat_of_pd hpd hDval (le_trans hk' hm)
     exact ⟨d, hd, by omega⟩
   classical
-  -- A bounded-above set of integers attains its max: minimise the ℕ-valued
+  -- A bounded-above set of integers attains its max: minimize the ℕ-valued
   -- deficit `φ(k) − φ(m)` over the tail.
   have hex : ∃ v : ℕ, ∃ m d : ℕ, K₀ ≤ m ∧ runDepth w m = (d : WithTop ℕ) ∧
       3 * D + 2 * m = v + (3 * d + 2 * k) := by
     obtain ⟨d, hd, hle⟩ := hbound K₀ le_rfl
     exact ⟨3 * D + 2 * K₀ - (3 * d + 2 * k), K₀, d, le_rfl, hd, by omega⟩
   obtain ⟨m₀, d₀, hm₀, hd₀, he₀⟩ := Nat.find_spec hex
-  -- The minimiser is a pd position at or beyond `K₀`.
+  -- The minimizer is a pd position at or beyond `K₀`.
   refine h m₀ hm₀ ?_
   intro j
   obtain ⟨dj, hdj, hlej⟩ := hbound (m₀ + j) (le_trans hm₀ (Nat.le_add_right _ _))

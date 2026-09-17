@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE: the composite shortcut dynamics on the base-3/2 tape.
+"""The composite shortcut dynamics on the base-3/2 tape.
 
 Charge 2's frontier is poseable only if the two tape operations compose into a
 faithful dynamics.  This checks exactly that, on words alone:
@@ -13,8 +13,8 @@ faithful dynamics.  This checks exactly that, on words alone:
       offset d at every even step, and the 1^d run lengths that carry them.
 
 Exit 0 means every named predicate held and every mutation control flipped its
-predicate.  Reuses nothing from the attack's checker; the halving machine here
-is CONVERGE's strict-sequential machine (no final output function).
+predicate.  Reuses nothing from the derivation's checker; the halving machine
+here is the audit's strict-sequential machine (no final output function).
 """
 
 from __future__ import annotations
@@ -60,7 +60,7 @@ HALF = {(c, b): half_step(c, b) for c in CARRIES for b in DIGITS}
 
 
 def halve_tape(word, cap: int = 2, half=HALF) -> tuple[tuple[int, ...], int, int]:
-    """CONVERGE's strict-sequential halving: no final output function.
+    """The strict-sequential halving: no final output function.
 
     Returns (emitted word, final carry, max pending zeros).
     """

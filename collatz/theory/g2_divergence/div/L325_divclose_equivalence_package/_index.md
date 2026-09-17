@@ -182,9 +182,14 @@ first congruence layer]].
 **Standing.** Proved. The argument
 is elementary and fully re-derived here; the statement matches the
 registry row of record for L325 (clause labels kept, including the
-deliberate absence of a clause (d)).
+deliberate absence of a clause (d)). The kernel package under
+`lean/Collatz/G2Divergence/L325_DivcloseEquivalencePackage/` consumes two
+plain-namespace interface modules beside it: `OrbitDivergence.lean` (divergence
+of an actual orbit is the same as unboundedness, the filed word of clause (a))
+and `OddPointFullOrbit.lean` (the full-orbit reciprocal mass reduces to the
+odd-point mass).
 
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 statement matched clause-for-clause to the row of record (the deliberate (d)
 skip verified against the record's cited-context (d), the dyadic bracket's right
 side checked against the canonical section); every load-bearing step re-derived
@@ -201,7 +206,7 @@ constants, exact Fraction arithmetic with two-sided rational enclosures of e^q
 on eleven distinct real orbits and six adversarial synthetic lists including the
 boundary x = 1, with a negative control at constant 3.4 (below the true per-term
 supremum 1/ln(4/3)) correctly refuted -- failed to refute the claim. The
-campaign's harness is preserved verbatim as
+review's harness is preserved verbatim as
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify]]
 evidence.
 

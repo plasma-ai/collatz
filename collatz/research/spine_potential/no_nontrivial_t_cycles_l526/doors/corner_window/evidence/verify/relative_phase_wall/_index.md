@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/relative_phase_wall
 desc: |
-  The pooled fresh-context verifier's disjoint Lot 2 legs for the
+  The batch fresh-context verifier's disjoint Subject 2 legs for the
   relative-phase wall, adopted whole: audit.py re-attacks the wall
   with Smith invariants at composite moduli, definition-level closure
   tests, a fourth exact logarithm decomposition, integer

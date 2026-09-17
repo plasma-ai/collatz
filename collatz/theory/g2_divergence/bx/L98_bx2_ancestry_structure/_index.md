@@ -160,7 +160,7 @@ branch of (i) is its engine floor verbatim),
 witness and its ghost-set facts for (iv)'s satisfiability leg), and
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
 interface and Ax2, the only forward axiom consumed). The claim
-holds at tier 1: an independent fresh-context refutation campaign --
+holds at tier 1: an independent fresh-context refutation review --
 the filed statement matched to the row including the declared D27
 x-range repair and the constructive x1 form of the corollary, all
 four proof parts re-derived by hand (the zero-branch ray equality by
@@ -177,7 +177,7 @@ T_minus ray exactness by forward classification at four roots, which
 the primary evidence checks for genuine T only; and a unit-label
 periodic fence probe at T_minus u = 1 confirming the label
 hypothesis is load-bearing and the fence honest) -- failed to refute
-the claim. The campaign's harness is preserved as the second-route
+the claim. The review's harness is preserved as the second-route
 check under
 [[theory/g2_divergence/bx/L98_bx2_ancestry_structure/evidence/_index|evidence]].
 

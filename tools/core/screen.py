@@ -402,9 +402,10 @@ def run_screen(
         # ---- C6 gate battery: synced to the binding convention-6 gates -------
         # wiki lint per touched root, reflint, and display-gate always; the
         # pytest runs on tools/, tests/, or root Python configuration changes;
-        # pre-commit runs on any touch outside collatz/ and lean/ (their coverage);
-        # a lean/ touch is flagged — the Lean build, audit, and refusal-test
-        # stamp checks are too heavy to run per-merge and never silently certified.
+        # pre-commit runs on any touch its configuration covers (outside
+        # collatz/, and under lean/ only the lean/scripts/ shell scripts); a
+        # lean/ touch is flagged — the Lean build, audit, and self-test stamp
+        # checks are too heavy to run per-merge and never silently certified.
         roots = {MATH_DIR}
         for _, p in changed:
             if p.startswith('wiki/'):
@@ -454,7 +455,7 @@ def run_screen(
                 for status, p in changed
                 if status != 'D'
                 and wt / p in files
-                and not p.startswith((f'{MATH_DIR}/', 'lean/'))
+                and tools.core.files.reaches_precommit(p)
             ]
         for start in range(0, len(outside), _PRECOMMIT_BATCH_SIZE):
             r5 = _run_tool(
@@ -474,7 +475,7 @@ def run_screen(
                 c6_fail.append(f'pre-commit: {_failure_detail(r5)}')
         if any(p.startswith('lean/') for _, p in changed):
             c6_flags.append(
-                'lean/ touched: Lean build + audit + refusal-test stamp required,'
+                'lean/ touched: Lean build + audit + self-test stamp required,'
                 ' never silently certified'
             )
         result.flags.extend(c6_flags)

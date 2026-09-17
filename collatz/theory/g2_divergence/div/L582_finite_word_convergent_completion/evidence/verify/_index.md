@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify
 desc: |
   The corpus-local adoption bundle for L582's verification record:
-  the pooled fresh-context verification's independent keeper leg (verify_l582.py,
+  the batch fresh-context verification's independent keeper leg (verify_l582.py,
   residue-first cylinders + BSGS discrete logs + closed-form D3
   tail; verdict refutation-failed over all 2,036 nonzero words
   through length 10) with its exact witness table
@@ -19,7 +19,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|..]]
 
-[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/README|README]]: Rerun and sensitivity recipe for the pooled verification's keeper harness verify_l582.py and its completion table kept in this directory.
+[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/README|README]]: Rerun and sensitivity recipe for the batch verification's keeper harness verify_l582.py and its completion table kept in this directory.
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_l582.py|audit_l582.py]]: ...
 
@@ -39,8 +39,8 @@ evidence law; both are exact integer arithmetic, standard library
 only, deterministic, exit 0 = green. Every rerun below uses only
 committed bytes — `tmp/` paths are git-excluded scratch outputs.
 
-**Leg 1 — `verify_l582.py` (the pooled verification harness).**
-Author: the pooled fresh-context verification's independent verifier,
+**Leg 1 — `verify_l582.py` (the batch verification harness).**
+Author: the batch fresh-context verification's independent verifier,
 charged to refute L582 frozen at
 pin `dc7eab8c759a9aad567565a1301e03056373abae`; verdict
 **refutation-failed** on the whole statement. Structurally disjoint
@@ -74,33 +74,33 @@ endpoint exponent, finite-prefix D3 values, pd positions, and largest
 post-cutoff score.
 
 **Leg 2 — `audit_record.py` (the record audit).** Author: the
-independent verifier of a later pooled fresh-context verification,
+independent verifier of a later batch fresh-context verification,
 charged against the L582 verification RECORD frozen at pin
 `97dee8c3ceefca73a2079e4a4250a6d240d02449` — not against the row's
 mathematics. That verification's report of record, filed at commit
 `2ea1eea7`, is retained as a readable copy,
-`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/pooled_report_2ea1eea7.md`,
+`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report_2ea1eea7.md`,
 under
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|L393's
-verification home, its first lot's claim, whose index records the
+verification home, its first subject's claim, whose index records the
 provenance and the copy's substitutions]]; this record audit is its
-Lot 5. A third route: it resolves the record's cited references
+Subject 5. A third route: it resolves the record's cited references
 as Git objects at the pin, reconstructs every completion
 last-letter-first from its power-of-two endpoint, directly replays
 all 2,036 integer prefixes against the committed table, and audits
-the claim tree against the grading contract. At the pin the pooled
-harness, its README, the completion table and the pooled report were
-tracked in the pooled verification vehicle's runtime directory, not
+the claim tree against the grading contract. At the pin the batch
+harness, its README, the completion table and the batch report were
+tracked in the batch verification vehicle's runtime directory, not
 beside the claim; the audit locates that directory inside the
 `git archive` extraction of the pin by pattern, reads them there, and
 compares the durable `verify_l582.py` and `completion_table.jsonl`
-beside it byte for byte with those pinned files. The pooled report of
+beside it byte for byte with those pinned files. The batch report of
 record itself is retained as a readable copy, edited in place under
 convention 9, at
 `theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/report.md`
 under
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|L565's
-verification home, its first lot's claim]]; L582 is its Lot 5. From
+verification home, its first subject's claim]]; L582 is its Subject 5. From
 the repo root:
 
 ```sh

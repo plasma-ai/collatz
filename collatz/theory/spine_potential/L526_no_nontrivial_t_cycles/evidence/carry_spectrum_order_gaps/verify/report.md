@@ -1,10 +1,10 @@
 ---
 name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report
-title: Pooled fresh-context verification report — four-lot filing
+title: Batch fresh-context verification report — four-claim filing
 desc: |
-  The pool10 verify steward's four-lot report of record over the
-  ladder/corner docket at pin d4dcc55e — Lot 1 (universal-prefix carry
-  ladder) refutation-failed, Lots 2-4 refuted-as-stated at named
+  The batch reviewer's four-claim report of record over the
+  ladder/corner batch at pin d4dcc55e — Subject 1 (universal-prefix carry
+  ladder) refutation-failed, Subjects 2-4 refuted-as-stated at named
   clauses only — adopted whole beside its four keeper legs.
 tags: []
 sources: []
@@ -12,20 +12,20 @@ created: 2026-08-05T05:52:10Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled fresh-context verification report — four-lot filing
+# Batch fresh-context verification report — four-claim filing
 
 **Verifier:** an independent, fresh-context non-author.\
 **Frozen pin:** `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`  
-**Docket order:** universal ladder; 2-adic depth wall; theta-phase
-certificate; L620 survival-density law.  This filing adjudicates Lots 1--4.
-Lot 1 remains a tier-0 candidate pending independent acceptance of this report;
-Lots 2--4 are refuted below.  This verifier moves no tier.
+**Assignment order:** universal ladder; 2-adic depth wall; theta-phase
+certificate; L620 survival-density law.  This filing adjudicates Subjects 1--4.
+Subject 1 remains a tier-0 candidate pending independent acceptance of this report;
+Subjects 2--4 are refuted below.  This verifier moves no tier.
 
 **Recipe paths and retained legs.** `<frozen>` denotes an extraction of the
 frozen pin; `<scratch>` denotes temporary local storage for generated output.
 The four independent legs are retained beside this report at
-`lot1_universal_ladder/`, `lot2_padic_depth_wall/`,
-`lot3_theta_phase_certificate/`, and `lot4_l620_survival_density/`.
+`universal_ladder/`, `padic_depth_wall/`,
+`theta_phase_certificate/`, and `l620_survival_density/`.
 This report's citations name those retained paths.
 
 The following frozen, pin-rooted paths were read:
@@ -48,7 +48,8 @@ The following frozen, pin-rooted paths were read:
 - its proof page `_proof.md` and complete evidence tree:
   `evidence/_index.md`, `evidence/main.py`, and
   `evidence/sigma3_exact.py`;
-- `d4dcc55e:wiki/nodes/verify.md`, `wiki/approach_vetting.md`, and
+- `d4dcc55e:wiki/nodes/verify.md` (the review contract at that pin; its
+  surviving law is `wiki/verification.md`), `wiki/approach_vetting.md`, and
   `wiki/nodes/node_authoring.md` for the report and evidence contracts.
 
 The only additional corpus read was the committed dependency ledger,
@@ -63,13 +64,13 @@ from scoped `git archive` extraction of the separately specified subject pin,
 `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`. No upstream changes, author
 working-tree bytes, or outside messages entered the four assessments.
 
-Subject identity and isolation were checked for each lot. In particular, the
-Lot 3 engine in the targeted frozen extraction was
+Subject identity and isolation were checked for each subject. In particular, the
+Subject 3 engine in the targeted frozen extraction was
 `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/evidence/main.py`
 at the subject pin.
 The ledger assessment is the sole admitted additional corpus material.
 
-## Lot 1 (a) Restatement
+## Subject 1 (a) Restatement
 
 Use the shortcut map convention
 
@@ -107,7 +108,7 @@ local spectrum ruler is universal there; deciding whether a distinguished
 target hits it remains the displacement problem.  Neither the lemma nor its
 route consequence asserts target avoidance or L526.
 
-## Lot 1 (b) Checklist verdicts
+## Subject 1 (b) Checklist verdicts
 
 ### Eight canonical modes
 
@@ -181,7 +182,7 @@ combined legs: the keeper independently tests omitted small-cell edges, strict
 cap handling, the corner rung formulas, and their inventories.  It would go
 red on a false anchor, cap convention, or rung.
 
-## Lot 1 (c) Weakest steps re-derived
+## Subject 1 (c) Weakest steps re-derived
 
 1. **The all-cell bijection and identity.**  Set `d_i=q_i-i` and
    `e_j=d_{K-1-j}`.  Strict increase of `q` is equivalent to
@@ -231,7 +232,7 @@ red on a false anchor, cap convention, or rung.
    Since the eight sequences are distinct, nonincreasing, and use at most nine
    entries, they furnish eight actual rungs strictly inside the cap.
 
-## Lot 1 (d) Strongest attack
+## Subject 1 (d) Strongest attack
 
 The strongest mathematical attack targeted the quantifiers the author's
 bounded engine omits and the exact cap boundary.  The independent leg built
@@ -256,7 +257,7 @@ assertions and lets the same mutation print OK (exit 0).  The preserved verifier
 leg does not use `assert` for verdict gates.
 
 The preserved leg is
-`lot1_universal_ladder/verify_lot1.py`, with exact commands in
+`universal_ladder/verify_universal_ladder.py`, with exact commands in
 `RERUN.md`.  Normal output was:
 
 ```text
@@ -278,11 +279,11 @@ mask/Horner cell construction, recursively value-bounded partitions, and
 formal coefficient pairs replace the author's two coordinate enumerations.
 No author module is imported and no float controls a verdict.
 
-## Lot 1 (e) Dependency check
+## Subject 1 (e) Dependency check
 
 At filing time the sanctioned live-ledger read reported:
 
-| Row | Role in this lot | Live status/tier | Stale mark |
+| Row | Role in this subject | Live status/tier | Stale mark |
 |---|---|---|---|
 | L2 | Carry-sum/cycle-target interpretation on the shortcut map | proved, tier 2 | none |
 | L369 | Corner slice and admissible-target context used by the route | proved, tier 1 | none |
@@ -301,7 +302,7 @@ open theorem the route seeks, not a premise.  L618, L619, and L620 are tier-0
 instruments and are not used.  There is no batch-internal dependency and no
 tier-0 load-bearing citation.
 
-**Lot 1 verdict: refutation-failed.**  The universal-prefix lemma and its
+**Subject 1 verdict: refutation-failed.**  The universal-prefix lemma and its
 properly scoped corner/route consequence survived the stipulated attacks.
 This verdict does not prove displacement avoidance and does not move a tier.
 
@@ -309,7 +310,7 @@ This verdict does not prove displacement avoidance and does not move a tier.
 is decision-empty at the demand and all decision content migrates to the
 DISPLACEMENT layer; the commissioner and R3 crew consume this verdict.
 
-## Lot 2 (a) Restatement
+## Subject 2 (a) Restatement
 
 Use the same shortcut map
 
@@ -365,7 +366,7 @@ to say that the local directions are closed and that only a global oriented
 full-modulus comparison remains.  Those consequence sentences are included as
 claim surfaces; they are not silently identified with Theorems 1--7.
 
-## Lot 2 (b) Checklist verdicts
+## Subject 2 (b) Checklist verdicts
 
 ### Eight canonical modes
 
@@ -468,7 +469,7 @@ the calibration engine has no aggregate gate, and both mathematical engines
 check `3^47>X*` and `3^46<t0` without testing the load-bearing missing inequality
 `X*<2*3^46`.  That omission is exactly where Theorem 5(iii) falls.
 
-## Lot 2 (c) Weakest steps re-derived
+## Subject 2 (c) Weakest steps re-derived
 
 1. **Theorem 4's exponent bookkeeping.**  In the balanced 92-block frame, each
    of the 91 non-pivot blocks has `A_i>=a`, `K_i<=k+1`, and `K_i>=k`.  The exact
@@ -529,7 +530,7 @@ check `3^47>X*` and `3^46<t0` without testing the load-bearing missing inequalit
    The cube fits because `s<=a-k`.  This argument covers composite `M` as well
    as primes.
 
-## Lot 2 (d) Strongest attack
+## Subject 2 (d) Strongest attack
 
 The strongest attack was the endpoint arithmetic in Theorem 5(iii).  Its
 relation at depth `m` reveals `x mod 3^m`.  The corner interval constants on
@@ -568,7 +569,7 @@ corner cycle minimum exactly” says.  The pinned statement is therefore
 refuted, not merely under-documented.
 
 The preserved independent leg is
-`lot2_padic_depth_wall/verify_lot2.py`.  It imports no author
+`padic_depth_wall/verify_padic_depth_wall.py`.  It imports no author
 module.  Direct exponent tuples replace bitmask and top-recursion carry
 generation; closed-form parity-residue synthesis followed by literal orbit
 simulation replaces both peels; exact `Fraction`/integer comparisons replace
@@ -601,13 +602,13 @@ cross-check and their explicit gates survive `-O`.  The author calibration's
 unconditional pass line is an evidence defect, but the decisive mathematical
 refutation is independent of that defect.
 
-## Lot 2 (e) Dependency check
+## Subject 2 (e) Dependency check
 
 At verdict filing, the sanctioned command
 The assessed `math/lemmas.md` recorded the following dependency state;
 none of the listed rows carried `standing: stale`.
 
-| Row | Role in this lot | Live status/tier | Classification |
+| Row | Role in this subject | Live status/tier | Classification |
 |---|---|---|---|
 | L2 | Shortcut-map cycle/carry identity and interpretation of Theorem 3's closure clause | proved, tier 2 | consumed, although the page also re-derives the telescope |
 | L370 | Exact corner `(A,K)`, `t0`, `X*`, and balanced-window coordinates | proved, tier 1 | consumed by the corner applications and the Theorem 5(iii) endpoint claim |
@@ -637,7 +638,7 @@ dependency failure is additional to, and not needed for, the exact Theorem
 **refuted-as-stated**: depth 46, not 47, already pins every integer in the
 stated corner window from its `3^46` residue.
 
-**Lot 2 verdict: refuted-as-stated.**  One formal clause of Theorem 5 is false,
+**Subject 2 verdict: refuted-as-stated.**  One formal clause of Theorem 5 is false,
 the calibration engine does not gate its claims, and the page-wide closure
 synthesis additionally outruns both Theorem 6's proved depth range and its
 tier-0 dependencies.  No tier moves.
@@ -648,7 +649,7 @@ the distinct canonical-residue-only reading explicitly); the surviving
 Theorems 1--4, 5(i),(ii),(iv), 6, and 7 may be graded separately only after the
 page's high-depth and dependency prose is re-scoped.
 
-## Lot 3 (a) Restatement
+## Subject 3 (a) Restatement
 
 At the convergent pair `(j,r)=(7,5)`, put
 
@@ -703,7 +704,7 @@ surfaces auditable.
 The finite spacing, emptiness, rational bounds, and zero-mode inequality
 survived.  The dual identity did not: its translate phase has the wrong sign.
 
-## Lot 3 (b) Checklist verdicts
+## Subject 3 (b) Checklist verdicts
 
 ### Eight canonical modes
 
@@ -760,7 +761,7 @@ survived.  The dual identity did not: its translate phase has the wrong sign.
    character mean, or the 4,000-frequency table.  The narrower six-part
    evidence mandate does rerun successfully, but the docstring's whole-page
    coverage claim is false.
-6. **Verdict words spelled in full — clear.**  This lot's verdict is
+6. **Verdict words spelled in full — clear.**  This subject's verdict is
    **refuted-as-stated**; surviving subclaims are explicitly separated below.
 7. **Certified-bracket functions fail loudly — not applicable, with a display
    caveat.**  No capped enclosure routine is used.  The page's certified upper
@@ -784,7 +785,7 @@ claim over merged orbit samples.  The evidence-tests-its-own-clauses discipline
 is violated by the false whole-page coverage note and, more importantly, by
 the absence of any evidence check for the filed Fourier phase sign.
 
-## Lot 3 (c) Weakest steps re-derived
+## Subject 3 (c) Weakest steps re-derived
 
 1. **Central weight and the zero-mode wall.**  Let
    `Lambda=ker(phi)`.  The zero fiber is literally `Lambda`, hence
@@ -799,7 +800,7 @@ the absence of any evidence check for the filed Fourier phase sign.
    nonnegative, proving `Q(t)>=N(t)`.  This derivation needs only `s>0`,
    finite `S,C`, nonnegativity, and the stated normalization.  It is not a
    Collatz premise.  Thus the central no-free-lunch conclusion survives the
-   lot's refutation.
+   subject's refutation.
 
 2. **Spacing, literal emptiness, and threshold endpoints.**  The keeper built
    the 57 residues solely from the geometric presentation and enumerated all
@@ -855,7 +856,7 @@ the absence of any evidence check for the filed Fourier phase sign.
    The sign is forced by the three minus signs in `-k(x-c-t)`.  The frozen
    display has `e(-kt/P)`, which is the formula for `Q(-t)`, not `Q(t)`.
 
-## Lot 3 (d) Strongest attack
+## Subject 3 (d) Strongest attack
 
 The strongest attack combines that sign derivation with a translate where
 `Q(t)` and `Q(-t)` provably lie on opposite sides of one.  Direct exhaustive
@@ -904,7 +905,7 @@ independence section, read at the subject pin.
 Those results do not check the bad dual sign.
 
 The preserved disjoint leg is
-`lot3_theta_phase_certificate/verify_lot3.py`.  It imports no
+`theta_phase_certificate/verify_theta_phase_certificate.py`.  It imports no
 author module.  Geometric residue generation replaces the standard-word
 route; exhaustive triple enumeration replaces prefix/bisect queries and the
 admissible-census dynamic program; pairwise differences replace sorted
@@ -934,13 +935,13 @@ CONTROL_FLIPPED repair-dual-sign: target=filed dual phase has the wrong sign
 CONTROL_FLIPPED unsafe-decimal: target=coarse printed decimal is a safe upper bound
 ```
 
-## Lot 3 (e) Dependency check
+## Subject 3 (e) Dependency check
 
 At verdict filing, the sanctioned command
 The assessed `math/lemmas.md` recorded the following dependency state;
 none of the listed tier-1-or-higher rows carried `standing: stale`.
 
-| Row | Role in this lot | Live status/tier | Classification |
+| Row | Role in this subject | Live status/tier | Classification |
 |---|---|---|---|
 | L119 | Hercher ladder stall named in the eighth amendment's corner context | proved, tier 1 | consumed only by surrounding route placement, not by the finite theta identities |
 | L183 | repaired Theorem 21 chain named with L119 | proved, tier 1 | same contextual role |
@@ -957,7 +958,7 @@ and L167 are surrounding barrier fences, not premises.  L618, L619, and L620
 stand at tier 0 and are neither cited nor consumed.  The
 Heath-Brown--Konyagin/Bourgain--Konyagin names identify an analytic surface;
 no external theorem attributed to them is invoked.  Thus part (e) passes; the
-lot fails on its own dual identity and evidence-coverage statement, not on a
+subject fails on its own dual identity and evidence-coverage statement, not on a
 tier-0 dependency.
 
 **Surviving-substatement verdicts:** the exact 57-state spacing certificate,
@@ -966,7 +967,7 @@ thresholds, and the central identity `Q(t)>=N(t)` are
 **refutation-failed** under the stipulated attacks.  The dual expansion as
 displayed is **refuted-as-stated**.
 
-**Lot 3 verdict: refuted-as-stated.**  The filed phase factor has the wrong
+**Subject 3 verdict: refuted-as-stated.**  The filed phase factor has the wrong
 sign, with the exact translate witness above; the evidence docstring also
 overstates whole-page coverage.  No tier moves.
 
@@ -975,7 +976,7 @@ because it rests only on `K(0)=1` and nonnegativity.  The exemplar spacing and
 literal emptiness certificates also survive.  The dual identity must replace
 `e(-kt/P)` by `e(+kt/P)` and disambiguate set versus multiset source weights
 before that subsection or its phase-sensitive consequence can be accepted.
-## Lot 4 (a) Restatement
+## Subject 4 (a) Restatement
 
 Use the shortcut map and its induced odd map.  At
 
@@ -1042,7 +1043,7 @@ factor survived.  The universal threshold corollary, the resulting exact
 Haar kill-density statement, the identification of capped sums as exact
 `sigma_1`/`sigma_2` rationals, and the filed bracket-width annotation did not.
 
-## Lot 4 (b) Checklist verdicts
+## Subject 4 (b) Checklist verdicts
 
 ### Eight canonical modes
 
@@ -1101,7 +1102,7 @@ Haar kill-density statement, the identification of capped sums as exact
    reproduces those fractions as the `g<=90,h<=140` partial sums, but explicit
    surviving tail cylinders prove they are strict lower bounds.  The narrower
    claims about the executed checks and terminal lines rerun correctly.
-6. **Verdict words spelled in full — clear.**  This lot's verdict is
+6. **Verdict words spelled in full — clear.**  This subject's verdict is
    **refuted-as-stated**; surviving fragments are separated below.
 7. **Certified-bracket functions fail loudly — hit on the filed enclosure
    annotation, clear on engine direction.**  The six-fold engine correctly
@@ -1120,7 +1121,7 @@ over merged orbit samples occurs.  The evidence-tests-its-own-clauses
 discipline fails for the universal threshold and exact-rational language,
 neither of which the normal author runs test.
 
-## Lot 4 (c) Weakest steps re-derived
+## Subject 4 (c) Weakest steps re-derived
 
 1. **Telescope, displacement, and the missing threshold quantifier.**  Set
 
@@ -1249,7 +1250,7 @@ neither of which the normal author runs test.
    Summing endpoint errors over bands contributes at most a logarithmic term,
    which does not change the claimed exponent or the exact per-rung factor.
 
-## Lot 4 (d) Strongest attack
+## Subject 4 (d) Strongest attack
 
 The strongest attack is the exact depth-one cylinder above.  Its concrete
 coordinates are
@@ -1313,7 +1314,7 @@ and exited 1 under both.  Exit gating is genuine; it simply does not test the
 false quantifier or safe-width annotation.
 
 The preserved disjoint leg is
-`lot4_l620_survival_density/verify_lot4.py`.  It imports no
+`l620_survival_density/verify_l620_survival_density.py`.  It imports no
 author module.  Symbolic corner reduction replaces sampled small cells;
 direct `Fraction` admissibility replaces shift caps; and exact endpoint
 subtraction replaces printed floats.  Its ordinary and optimized normal legs
@@ -1330,13 +1331,13 @@ Controls `repair-threshold`, `include-tail`, and `safe-width` each printed
 `CONTROL_FLIPPED` and exited 1 under ordinary and optimized Python.  An
 ineffective control exits 2 distinctly.
 
-## Lot 4 (e) Dependency check
+## Subject 4 (e) Dependency check
 
 At verdict filing, the sanctioned command
 The assessed `math/lemmas.md` recorded the following state; no listed
 tier-1-or-higher row carried `standing: stale`.
 
-| Row | Role in this lot | Live status/tier | Classification |
+| Row | Role in this subject | Live status/tier | Classification |
 |---|---|---|---|
 | L2 | cycle equation, carry monomials, and necessary closure comparison | proved, tier 2 | load-bearing dependency; passes (e) |
 | L369 | corner slice, first-order congruence, crossing expansion, and band coordinates | proved, tier 1 | load-bearing dependency; passes (e) |
@@ -1350,7 +1351,7 @@ tier-1-or-higher row carried `standing: stale`.
 | L620 | this survival-density law | proved, tier 0 | subject of verification, never support |
 | L526 | no-nontrivial-cycle statement | open | identification target only |
 
-Thus part (e) passes.  The lot falls on its own threshold quantifier and
+Thus part (e) passes.  The subject falls on its own threshold quantifier and
 numeric claim surfaces, not on a tier-0 premise and not by crossing the L5,
 L118, or L167 barriers.
 
@@ -1363,7 +1364,7 @@ corner corollary, part (D)'s exact untruncated kill-density consequence, the
 printed-fraction identification, and the bracket-width annotation are
 **refuted-as-stated**.
 
-**Lot 4 verdict: refuted-as-stated.**  A positive-mass depth-one Haar cylinder
+**Subject 4 verdict: refuted-as-stated.**  A positive-mass depth-one Haar cylinder
 has `alpha_1>1` while the exact partial-sum margin is negative; the capped
 fractions omit explicit surviving cylinders; and `2.2e-15` is not a safe width
 for either the exact dyadic tail allowance or the displayed decimal interval.

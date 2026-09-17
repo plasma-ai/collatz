@@ -42,7 +42,7 @@ free group with basis {a, b},
 
 for arbitrary bounded odd lambda_1, lambda_2 : Z -> R, with an
 explicit defect bound and uncountably many linearly independent
-nonzero classes in H^2_b. The paper is not in-library/_index.md; the citation
+nonzero classes in H^2_b. The paper is not in the library; the citation
 is tier-0 context -- read for navigation, never verification -- and
 no standing moves along any edge here.
 

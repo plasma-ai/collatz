@@ -68,5 +68,5 @@ extracts the frozen author bytes with `git archive` and AST-parses both
 drivers.  It verifies that the frozen sharp driver's purported whole-spine
 L** omits five rungs in `main.py`'s pinned `SPINE`, and that the frozen
 card's advertised `evidence/main.py` rerun never invokes
-`question3_sharp.py`.  (Both defects were repaired by the owning lane after
+`question3_sharp.py`.  (Both defects were repaired by the author after
 grading; the leg attacks the pin, not the working tree, so it stays green.)

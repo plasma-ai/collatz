@@ -195,15 +195,15 @@ print("""
   upper gaps") is therefore weaker than the control the reopen condition needs:
   a window-using repair passes the eleven-hit test trivially (ten of the
   eleven hits are out of band) and must instead be made to fail at x = 17
-  alone.  That sharpened control is this seat's addition to the battery.
+  alone.  That sharpened control is this driver's addition to the battery.
 """)
 
 # ==========================================================================
 print("=" * 76)
 if FAILS:
-    print(f"CONVERGE_WINDOW_RIGIDITY_FAIL: {FAILS}")
+    print(f"WINDOW_RIGIDITY_FAIL: {FAILS}")
     raise SystemExit(1)
-print("CONVERGE_WINDOW_RIGIDITY_OK")
+print("WINDOW_RIGIDITY_OK")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--output", type=Path)
@@ -222,7 +222,7 @@ if args.output:
                     {"x": x, "S": s} for x, s, _ in hits
                 ],
                 "R2_twin_in_band": [{"x": x, "S": s} for x, s in in2],
-                "verdict": "CONVERGE_WINDOW_RIGIDITY_OK",
+                "verdict": "WINDOW_RIGIDITY_OK",
             },
             indent=2,
             sort_keys=True,

@@ -61,4 +61,7 @@ of that LP, first at k = 2 against L89's bracket.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The realization family fences what residue-class data can certify about the tree
+of 1: the full-window subtree barrier, shunt-ray realization and the level-2 and
+level-3 density barriers. Its live door is a realization mechanism that reads
+more than residue classes; none is known.

@@ -233,10 +233,10 @@ for cyc in eight_five:
         if end == v and len(w) == 5:
             words_from_dynamics.add(w)
 all_words = set(itertools.combinations(range(8), 5))
-print(f"  distinct words realised by those cycles      : {len(words_from_dynamics)}")
+print(f"  distinct words realized by those cycles      : {len(words_from_dynamics)}")
 print(f"  C(8,5) = {len(all_words)} words in the cell")
 check(
-    "every one of the 56 words is realised by an actual positive 3n+13 cycle",
+    "every one of the 56 words is realized by an actual positive 3n+13 cycle",
     words_from_dynamics == all_words,
     f"missing={sorted(all_words - words_from_dynamics)}",
 )
@@ -252,7 +252,7 @@ print(f"  gcd(c, Delta) at the saturation cell = {__import__('math').gcd(delta58
 # ==========================================================================
 print()
 print("=" * 74)
-print("C. COORDINATE COLLAPSE (1)-(3): normalised spectrum == U below the cap")
+print("C. COORDINATE COLLAPSE (1)-(3): normalized spectrum == U below the cap")
 print("=" * 74)
 
 for (a, k) in [(8, 5), (11, 7), (9, 4), (12, 8), (10, 3), (13, 9)]:
@@ -263,7 +263,7 @@ for (a, k) in [(8, 5), (11, 7), (9, 4), (12, 8), (10, 3), (13, 9)]:
     below = [v for v in norm if v < b]
     u = [v for v in universal_ladder(a - k + 2, k + 2) if v < b]
     check(
-        f"(A,K)=({a},{k}) normalised-cell prefix == U cap[0,B), B={b}",
+        f"(A,K)=({a},{k}) normalized-cell prefix == U cap[0,B), B={b}",
         below == u,
         f"|prefix|={len(below)} B_H={b_h} B_L={b_l}",
     )
@@ -450,6 +450,6 @@ check("D_H < D_L at the corner (height is the first cap)",
 print()
 print("=" * 74)
 if FAILS:
-    print(f"CONVERGE_REDERIVE_FAIL: {FAILS}")
+    print(f"REDERIVE_FAIL: {FAILS}")
     raise SystemExit(1)
-print("CONVERGE_REDERIVE_OK -- all independent re-derivations agree")
+print("REDERIVE_OK -- all independent re-derivations agree")

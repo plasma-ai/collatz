@@ -115,7 +115,7 @@ regenerates and nothing beyond it.
 Proved as repaired, tier 1 — asserted on the independent verification
 recorded below, never by the author; the statement above is
 the repaired statement, and the refuted verdict attaches to the
-pre-repair statement only. A second independent cycle (a pooled pass
+pre-repair statement only. A second independent cycle (a batch pass
 structurally disjoint from the first) refuted the pre-repair card AS
 PRINTED on two defects, graded in the commissioning chain, not by the
 author: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while the
@@ -152,17 +152,23 @@ immediate); R-2 is a valid composition conditional on L579(iv) — the
 pass's strongest counterattacks (the orbit-dependent choice `M = m_N`;
 the infinitely-often quantifier) failed — and the census totals
 reproduced on a disjoint direct-anchor route. The tier assertion's gate is
-CLEARED on both legs: L577's leg is met (the pooled dependency-ordered
+CLEARED on both legs: L577's leg is met (the batch dependency-ordered
 pass adjudicated L577 refutation-failed; the ledger row holds tier 1),
 and L579's leg is met (the repaired card survived the post-repair
 verification's isolated blind pass refutation-failed; the ledger row holds
 tier 1). This row's own independent fresh-context verification survived
 at the pin above (R-1 outright; R-2 as exactly the explicit conditional
 on L579(iv) it states), so the row is asserted tier 1 on that
-record — never by the author. The consequence
-sentence is pinned to its colon clause's narrow reading in the statement. Row
-citations read live tiers: L379 tier 1 (fenced to hop identities), L577
-and L579 tier 1, L428 open (machinery citation).
+record — never by the author. That record is this card's prose alone
+(the pin above, the findings and the verdict in this paragraph); no
+report, independent legs or grader judgment are filed under this claim's
+`evidence/verify/`, so the row's own tier rests on this card's record
+until one is filed or the tier is revised. The two dependency legs read
+L577's and L579's live ledger rows; those claims retain their independent
+verification harnesses under their own `evidence/verify/`. The
+consequence sentence is pinned to its colon clause's narrow reading in
+the statement. Row citations read live tiers: L379 tier 1 (fenced to hop
+identities), L577 and L579 tier 1, L428 open (machinery citation).
 
 ## Roadmap
 
@@ -176,7 +182,7 @@ and L579 tier 1, L428 open (machinery citation).
   above; survived — R-1 outright, R-2 conditional on L579(iv); the broad
   consequence sentence pinned to its colon clause's narrow reading).
 - [x] Tier assertion: both gate legs met (L577 refutation-failed under
-  the pooled dependency-ordered pass; L579's repaired card
+  the batch dependency-ordered pass; L579's repaired card
   refutation-failed under the post-repair verification's isolated blind
   pass) — asserted tier 1 on those records.
 

@@ -30,17 +30,22 @@ the current endpoint.
 Negative controls:
 
 ```sh
-python3 collatz/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/lot_c_disjoint.py --expect-b-u2 269
-python3 collatz/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/lot_c_disjoint.py --expect-height 99
+python3 collatz/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/mingap_disjoint.py --expect-b-u2 269
+python3 collatz/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/mingap_disjoint.py --expect-height 99
 ```
 
 Run from the repository root:
 
 ```sh
-python3 collatz/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/lot_c_disjoint.py
+python3 collatz/research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/mingap_disjoint.py
 ```
 
 Exit 0 with `RESULT PASS` is the positive control.  The negative-control
 commands above must exit nonzero at the named check.  The optional first
 positional argument is an output directory; it defaults to `output/` beside
 the verifier.
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`lot_c_disjoint.py` as `mingap_disjoint.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.

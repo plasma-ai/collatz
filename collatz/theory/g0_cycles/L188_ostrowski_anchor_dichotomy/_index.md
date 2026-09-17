@@ -143,7 +143,7 @@ merely measured but IS a cap-23 anchor floor — the instantiation that
 puts the silent-regime frontier rung inside this claim's support
 machinery (R* > q_22 places it beyond every cap-22 instance, e.g.
 [[theory/g0_cycles/L187_rung_sum_completeness/_index|L187]]'s (19, 22) band).
-Holding at tier 1: an independent fresh-context refutation campaign -- a
+Holding at tier 1: an independent fresh-context refutation review -- a
 parametric brute-force run at caps 5..13 over both parities matching
 every floor and argmin exactly (with the predicted single-case odd-cap
 violations and nothing else), and a self-validated unimodular strip
@@ -155,7 +155,10 @@ m = 3 survival floor's dormant frequency-weighting route asks for
 certified rational cell-length bounds via three-distance structure,
 whose cell lengths are integer combinations of this ladder's
 convergent errors after the elementary mirror to the reciprocal
-slope log_3 2]] -- a hook, not a dependency in either direction.
+slope log_3 2]] -- a hook, not a dependency in either direction. No record
+of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 **Estate note.** The old corpus's registry row L121 (the rung
 reflection identity delta(k0 - c) = 1 + delta(k0) - delta(c)) is
@@ -171,7 +174,7 @@ the certified caps]].
 
 - [x] Proved (above-side margins, caps within the certified 202-term
   ladder); holding at tier 1 by an independent fresh-context
-  refutation campaign.
+  refutation review.
 - [x] Evidence green: exhaustive dichotomy/floor/support scans at caps
   9, 10, 12, every floor and witness certified as an integer form
   identity, and two in-vivo census legs (the 26-hit rung-15601 window,

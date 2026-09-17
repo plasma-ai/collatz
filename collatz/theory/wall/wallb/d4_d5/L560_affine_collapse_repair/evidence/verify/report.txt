@@ -3,7 +3,9 @@
 ## Header block
 
 - **Vehicle:** the independent verifier — a fresh-context verification
-  under the verification contract `wiki/nodes/verify.md`, commissioned by
+  under the verification contract `wiki/nodes/verify.md` (the review
+  contract at that pin; its surviving law is `wiki/verification.md`),
+  commissioned by
   the author. Single claim; no batch.
 - **Branch:** the author branch at freeze; **pinned commit:**
   `1daf126307b33f8a11b2d1582d6b5690043c82c0`.
@@ -315,7 +317,7 @@ No batch-internal dependencies (single-claim report).
 
 ## Independence section
 
-- **Subscription check:** the subscription table was empty at the first
+- **Incoming-message check:** no incoming-message subscriptions were present at the first
   check, nothing was auto-wired, nothing was subscribed at any point before
   this filing, and it was empty again at verdict-filing time.
 - **Inbox arrivals:** no message was received at any check before filing;

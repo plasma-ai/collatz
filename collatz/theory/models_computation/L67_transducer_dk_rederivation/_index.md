@@ -153,7 +153,7 @@ a corrupted closure must break the checks).
 **Standing.** Proved at the stated finite horizons (see [_proof.md](_proof.md)):
 the isomorphism claim is a machine-checked statement about specific finite
 automata, re-established from scratch by this page's evidence on every run.
-Holding at tier 1: an independent fresh-context campaign built the one-step
+Holding at tier 1: an independent fresh-context review built the one-step
 transducers by a different derivation entirely (linear-form carry DFAs with
 exact integer carries against the pending-bit shifter here), reproduced the
 minimal sizes 9/9/11 and every |R_j| table row exactly on its own composition
@@ -170,14 +170,17 @@ composition ladder or a smarter composition strategy, and per-class affine
 decomposition is not an option (it reintroduces the algebra whose independence
 is the point); see the
 [[research/models_computation/transducer_dk_rederivation_l67/doors/close_the_algebra_free_gap/_index|close_the_algebra_free_gap]]
-door. No Lean declaration exists for this claim in this tree.
+door. No Lean declaration exists for this claim in this tree. No record of
+that verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved at the certified horizons (k <= 6/6/5): the algebra-free
   D_k^A is isomorphic to B_k per reached k, with the exact |R_j| tables
   and the documented 400k compose wall.
-- [x] Tier 1: an independent campaign built the one-step transducers by
+- [x] Tier 1: an independent review built the one-step transducers by
   a different derivation, closed a three-route isomorphism triangle at
   all 17 (rig, k) pairs, and reproduced the wall at exactly the stated
   levels; precision notes folded at source.

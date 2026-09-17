@@ -1,4 +1,4 @@
-# 138.2 CONVERGE new-work evidence: THEOREM E, the sharpened Horn-A class.
+# New-work evidence: THEOREM E, the sharpened Horn-A class.
 """Evidence for THEOREM E (CONVERGE).
 
 Horn A bounds the anchor by the LOOSE ledger z_{N_j} <= (3/2)^{D_j}(n+1),
@@ -26,7 +26,6 @@ Checked here, exactly (Fraction arithmetic; no floats in any assertion):
 
 from fractions import Fraction
 
-STAMP = "138.2"
 
 # lambda = log2(3/2) is irrational; every assertion uses exact rational
 # enclosures instead.  3^5 = 243 < 256 = 2^8  =>  lambda < 3/5.
@@ -94,7 +93,6 @@ def critical_window_code(nwin):
 
 
 def main():
-    print(STAMP)
 
     # (E1)+(E2): the exact factorization and the bank bound, on real orbits.
     tested = maxbank = 0

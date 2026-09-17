@@ -9,9 +9,11 @@ desc: >
   finite-cylinder class (cylinder lemma; inverse-Jacobian pricing
   twin-unfaithful), and reload-frequency pricing as the single named
   open gap.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/parity_quota_extinction

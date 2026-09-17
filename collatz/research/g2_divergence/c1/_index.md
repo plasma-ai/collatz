@@ -92,4 +92,7 @@ shrinking the ceiling.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The c1 family holds the exact combinatorics of the backward tree of 1: the
+odd-children rotation with its zero-error equidistribution, the child-count
+identity and the deviation-cell dictionary. Its live door is the cover program,
+whether an ancestry-first decomposition reaches every start.

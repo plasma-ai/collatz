@@ -37,7 +37,8 @@ and explain their relationship; do not duplicate the same proof across pages.
 Read mathematical statements, formulas, and proof details against the canonical
 PDF when one exists. Text extraction can lose bars, signs, subscripts, and
 quantifiers. The source version, page number, and result label must refer to the
-same artifact. See [[anatomy]] for versioned source storage.
+same artifact. The [library index](../collatz/library/_index.md) states the
+holding policy for source files and their editions.
 
 Distinguish a published correction, an author's later revision, and a repair
 supplied by the repository. If a source has a gap or incorrect formula, record

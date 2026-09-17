@@ -100,12 +100,14 @@ stall guard, and proves the harness falsifiable by mutation.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation campaign -- re-derivation of the proof against the L24/L25
+refutation review -- re-derivation of the proof against the L24/L25
 interfaces, block-algebra attacks on (B1)/(B2) including negative lifts and
 dense exact-divisibility grids, forged certificates each violating exactly
 one condition, exact-tie threshold and discretization boundary probes, a
 stall-guard boundary check, and mutation tests of the harness -- failed to
-refute the claim.
+refute the claim. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 **Kernel surface.** The Lean triple `Collatz.L26.statement` /
 `Collatz.L26.claim` (module `Collatz.SpinePotential.L26_SchemaV1Reduction`)
@@ -135,7 +137,7 @@ instantiation on the odd positives discharged through the Syracuse-side
 certificate-transfer component of `Collatz.L25.claim` -- exactly the
 prose's "Instantiating L24 ... L25 then gives the charter conclusion". The
 non-author whole-statement fidelity audit that a tier-2 assertion requires
-has not run; the tier above is the verification campaign's.
+has not run; the tier above is the verification pass's.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's framework theorem: the
@@ -150,7 +152,7 @@ consumers, and the kernel surface is landed; nothing is open.
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md);
   holding at tier 1 by an independent fresh-context adversarial
-  campaign.
+  review.
 - [x] Evidence green: the block algebra over three maps, the standalone
   exact-arithmetic certificate checker, threshold exactness in both
   directions, the stall guard, and mutation falsifiability.

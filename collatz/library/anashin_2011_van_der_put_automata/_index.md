@@ -74,8 +74,8 @@ circulating citation of this title
 under arXiv id 1108.4222 is wrong; 1112.5089 is the correct id.)
 
 The following preserves the historical author-reading account at revision
-`0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`; the independent R2 record below
-has a separate, broader permitted-page contextual read set.
+`0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`; the independent fresh-context
+review record below has a separate, broader permitted-page contextual read set.
 
 Read status: **claims checked**, limited to Theorem 4.2 and the definitions
 and supporting statements specified in the canonical extraction. Primary page
@@ -89,7 +89,7 @@ The extraction records a discrepancy between the ball-coset prose before
 (3.8) and the explicit definition/congruence display. Other results and external
 proof dependencies remain outside this coverage.
 
-The [[library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2/_index|retained independent R2 review]]
+The [[library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2/_index|retained independent fresh-context review]]
 records a scoped source-statement/convention PASS for that frozen revision. It
 read all selected page images and page-text counterparts, including proof
 context, without verifying proofs. Its F1–F14 comparisons and limits do not

@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification pass whose
 adversarial pass adjudicated the pre-repair statement
 refuted-as-stated -- the literal ~0.42 asymptotics fail by integer
 certificates and the counterinventory B = 1, G -> infinity -- while
@@ -40,5 +40,5 @@ the depth-pinch integer certificates on every hop; the bounded-(g, m)
 stretch scan with the computed thresholds d*(1,9) <= 17, d*(2,9) <= 28,
 d*(3,27) <= 261; and the exact bank telescope with its f-bracket. Mutation
 controls (reversed carry, LTE without the +1, the sparsity bound one power
-of 3 stronger) must fail. Standard library/_index.md only, exact integers,
+of 3 stronger) must fail. Standard library only, exact integers,
 deterministic, seconds. Exit 0 = green.

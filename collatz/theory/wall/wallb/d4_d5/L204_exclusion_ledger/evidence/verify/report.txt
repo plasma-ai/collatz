@@ -4,7 +4,8 @@
 
 - **Verify vehicle**: the independent verifier — a fresh-context
   verification under the verify charter
-  (`wiki/nodes/verify.md`), commissioned by the author.
+  (`wiki/nodes/verify.md`, the review contract at that pin; its surviving
+  law is `wiki/verification.md`), commissioned by the author.
 - **Branch**: the verifier's own branch (this report and the
   harness live on this branch only; no edit to `math/`, `wiki/`, or
   `helm/` exists here).
@@ -377,9 +378,9 @@ not stale.
 
 ## Independence section
 
-- **Subscription check**: the subscription table was empty at the first
+- **Incoming-message check:** no incoming-message subscriptions were present at the first
   check and at every check since; nothing was auto-wired, nothing
-  consumed; no subscription was created before this verdict.
+  consumed; none was created before this verdict.
 - **Inbox arrivals**: no message was received at any check through
   verdict filing; nothing was opened, replied to, or acted on; no stop
   instruction arrived.

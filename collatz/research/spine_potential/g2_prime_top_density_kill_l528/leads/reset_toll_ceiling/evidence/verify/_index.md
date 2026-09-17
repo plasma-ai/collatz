@@ -18,22 +18,22 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint verification harness
-(verify_lot1.py) — backward-generated honest hops, the autonomous
+(verify_reset_toll.py) — backward-generated honest hops, the autonomous
 anchor recurrence, exhaustive max-plus recursion, suffix-score
 dynamic programming — and the catalog of inputs that make each
 leg fail, from the exclusive reset/carry counterexample to the
 seed-4 tiling boundary.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/verify_lot1.py|verify_lot1.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/verify_reset_toll.py|verify_reset_toll.py]]: ...
 
 ***
 
 The keeper harness of the independent verification cycle this lead
-survived, preserved verbatim (`verify_lot1.py`, notes in
+survived, preserved verbatim (`verify_reset_toll.py`, notes in
 `HARNESS_NOTES.md`). Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/verify_lot1.py
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/verify_reset_toll.py
 ```
 
 Exit 0 with the printed PASS line is the record; a failed assertion

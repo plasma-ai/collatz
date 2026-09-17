@@ -110,4 +110,8 @@ annihilated coordinate.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The foundations family is the 2-adic dynamical substrate of the wall: the
+divergence dichotomy, the golden-mean conjugacy, the obstruction stratification
+and the exact Mahler and Fourier data on Z_2. Its kills fix what finite-window
+functionals can never separate; the live door is any functional that reads past
+level blindness.

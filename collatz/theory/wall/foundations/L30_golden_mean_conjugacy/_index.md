@@ -140,7 +140,7 @@ pi = psi o Q on exhaustive and large starters, the preimage-count
 shadow mod 2^k, the exact Markov-measure ledger (stationarity, total
 mass, shift invariance, odd mass 1/3, the nonatomicity bound), and
 the Haar defect counts, all in exact integer and Fraction arithmetic.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 re-ran the evidence green with both evidence mutants caught and
 pressed five attack legs without refutation — an independent
 implementation of the Terras bijection to depth 20; brute preimage
@@ -152,11 +152,14 @@ measure-ledger audit with the sharp maximal cylinder mass
 class (including 2 mod 4) by two independent methods; and an original
 determinacy-modulus attack establishing c_k = k + #odd(T) sharp at
 every residue depth k <= 14, with every admissible word of length
-<= 18 pulling back to exactly one 2-adic ball.
+<= 18 pulling back to exactly one 2-adic ball. No record of that
+verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-ran the evidence green with both evidence mutants caught and
   pressed five attack legs without refutation.
 - [x] Machine evidence green in quick and full modes, exact integer and

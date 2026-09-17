@@ -93,8 +93,8 @@ serialization/arithmetic mutations; deleting the `+1` changes the
 decoded output at all 2,360 transitions and the stale conductor phase
 changes 684 parities — deposit and phase are load-bearing, not
 metadata. (`evidence/encoding_driver.py`,
-`evidence/independent_audit.py`, compact records
-`evidence/result.json`, `evidence/audit.json`.) The registered twin
+`evidence/independent_audit.py`; each writes its compact JSON record
+under the ignored `evidence/output/`.) The registered twin
 cycles `(1)`, `(5,7,10)`, and the 11-state cycle from 17 are checked
 as standing soundness witnesses: any termination certificate must
 leave the twin encoding UNSAT. The L34 ghost fails the cleared
@@ -219,7 +219,7 @@ committed bytes; and
 the claimed regeneration commands REFUTED-AS-STATED -- only script
 names are on the page, and bare invocations fail at required
 arguments. The verifier's disjoint keeper harness is retained at
-`evidence/stage_b/verify_lots/` and re-runs clean from the filed
+`evidence/stage_b/verify/` and re-runs clean from the filed
 location (the quota-gap and door-bridge legs: zero false leaves; the
 encoding-lemma leg: the false leaves are exactly the pin-state artifact
 defects, preserved as the refutation record), but it pins the pre-repair

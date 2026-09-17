@@ -1,4 +1,4 @@
-"""CONVERGE new work: the FIRING WINDOW theorem.
+"""Author derivation: the FIRING WINDOW theorem.
 
 Filed firing condition (positional_height_complexity_fence:120,127):
     Phi(N) := M * H*_w(N) + 1,  nondecreasing, x_N + 1 <= Phi(N);

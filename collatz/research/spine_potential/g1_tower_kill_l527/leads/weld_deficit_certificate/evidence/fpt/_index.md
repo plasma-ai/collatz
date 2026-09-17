@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-One standard-library/_index.md, exit-determining driver covers this leg: FACT A's
+One standard library, exit-determining driver covers this leg: FACT A's
 earliest-argmax law on every odd seed below 60001, the corrected
 post-tape placement censuses over odd seeds to 3,000,000 with the
 placement dichotomy and its three exact length-3 counterexamples,

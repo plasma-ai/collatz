@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/verify
 desc: |
-  Second-route checks for L336's y/x BRIDGE from the wall steward's
+  Second-route checks for L336's y/x BRIDGE from the independent reviewer's
   adversarial adjudication, sharing no code with the primary: leg A
   reproduces the refutation of the unrestricted clause (own forward
   D3 scan; x = 27 witness; odd sweep [13, 1e5]: all 43,359 pd hold,
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that refuted L336's y/x
+reviewer during the adversarial adjudication that refuted L336's y/x
 BRIDGE clause as worded and confirmed the pd-restricted restatement
 as what the proof warrants; they are committed here verbatim,
 runnable, stdlib-only (no flags parsed). They share no code with the

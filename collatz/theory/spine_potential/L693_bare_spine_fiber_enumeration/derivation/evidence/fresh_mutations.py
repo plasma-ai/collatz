@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Planted mutations for the 61.6 RESOLVE fresh driver, plus the two
-coverage-gap mutations the CONVERGE record named on the inherited driver
+"""Planted mutations for the fresh driver, plus the two coverage-gap
+mutations the earlier derivation record named on the inherited driver
 (interval_fiber and the H1 surrogate itself, untouched by the attack's own
 mutation set). Every mutant must exit nonzero with a printed FAIL line."""
 

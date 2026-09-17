@@ -54,7 +54,7 @@ from fractions import Fraction
 
 HEAD_BITS = 13
 EXTRA = 12                       # epochs walked past the author horizon
-COUNTEREXAMPLE = (137, 2, 6)     # pool-7's exact row: h, l, event epoch
+COUNTEREXAMPLE = (137, 2, 6)     # the earlier batch's exact row: h, l, event epoch
 COLLISION = ((77, 2, 8), (137, 1, 6))
 T5_WITNESS = (911, 1, 27, Fraction(60219),
               Fraction(3785396261538073, 7625597484987))
@@ -174,7 +174,7 @@ def first_event(rows: list[tuple[int, int]]) -> int | None:
 
 
 def leg_witnesses() -> dict:
-    """The pool-7 counterexample and the head-free collision pair."""
+    """The earlier batch's counterexample and the head-free collision pair."""
     head, level, epoch = COUNTEREXAMPLE
     rows = trace(head, level, epoch + 1)
     assert first_event(rows) == epoch
@@ -440,7 +440,7 @@ def main() -> int:
           f"epochs, and asserted to FAIL at exactly the {c['i_fail']} spike "
           f"epochs -- the exceptional set is exactly the corrected "
           f"recurrence's")
-    print(f"pool-7 row h=137,l=2,epoch 6: true eta_7 = {w['counterexample_true']}, "
+    print(f"earlier-batch row h=137,l=2,epoch 6: true eta_7 = {w['counterexample_true']}, "
           f"old T1 gave {w['counterexample_old_T1']}")
     print(f"collision (77,2,8)/(137,1,6): one-step drifts "
           f"{w['collision_drifts'][0]} vs {w['collision_drifts'][1]}, "

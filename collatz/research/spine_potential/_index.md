@@ -181,4 +181,8 @@ Nothing remains open.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The spine_potential collection holds the potential certificates and the
+impossibility theorems that closed the symbol-reading gauges, the entry-sequence
+line and the Garcia-Tal floor, together with the attack collections for the four
+open kills L526, L527, L528 and L529, jointly equivalent to the conjecture by
+L315. Its live doors are those four kills.

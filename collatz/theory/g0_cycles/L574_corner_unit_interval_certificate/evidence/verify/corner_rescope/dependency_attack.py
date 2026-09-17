@@ -51,15 +51,15 @@ def tier_and_stale(row: str) -> tuple[int, bool]:
 
 
 def lot_one_verdict(report: str) -> str:
-    require("## Lot 1 — L575" in report, "lot-1 report section missing")
-    start = report.index("## Lot 1 — L575")
-    end = report.index("## Lot 2 — L573", start)
+    require("## Subject 1 — L575" in report, "subject-1 report section missing")
+    start = report.index("## Subject 1 — L575")
+    end = report.index("## Subject 2 — L573", start)
     section = report[start:end]
     match = re.search(
         r"\*\*Verdict:\s*(refutation-failed|refuted-as-stated)",
         section,
     )
-    require(match is not None, "full lot-1 verdict word not found")
+    require(match is not None, "full subject-1 verdict word not found")
     return match.group(1)
 
 
@@ -119,7 +119,7 @@ def main() -> int:
         require(current_clear and batch_clear, "hypothetical passing input did not clear")
         print(
             "CONTROL FLIPPED: tier-1 unstaled L575 plus a "
-            "refutation-failed lot-1 verdict clears both readings"
+            "refutation-failed subject-1 verdict clears both readings"
         )
     else:
         require(
@@ -132,7 +132,7 @@ def main() -> int:
             "tier >= 1 required"
         )
         print(
-            f"batch-internal: lot-1 verdict={batch_verdict}; "
+            f"batch-internal: subject-1 verdict={batch_verdict}; "
             "the cited row itself did not pass"
         )
 

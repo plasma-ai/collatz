@@ -22,14 +22,15 @@ assumptions, restatement, attacks, mathematical findings, re-derived
 arguments, limits and disposition are unchanged. The independent checker,
 witnesses and captured check outputs are unchanged from the delivered files.
 
-Editorial changes remove the session identifier and launch chronology,
-condense the operational-instruction description, and disclose a conflict
-between the commission's prohibition on subscription/radio use and the
-operating guide's subscription-table check. The reviewer performed that
-status-only check and received an empty table. It departed from the
-commission's communication instruction and exposed no message content. This
-corrects the original report's overbroad statement that no radio use occurred;
-it does not establish an exposure to excluded mathematical material. The
+Editorial changes remove the reviewer's runtime identifier and launch
+chronology, condense the operational-instruction description, and disclose
+a conflict between the commission's prohibition on any use of the messaging
+channel and the operating guide's one status-only check of the
+incoming-message table. The reviewer performed that check and it returned
+nothing. It departed from the commission's communication instruction and
+exposed no message content. This corrects the original report's overbroad
+statement that the messaging channel was never touched; it does not
+establish an exposure to excluded mathematical material. The
 reproduction command extracts the mathematical subject from the pinned
 revision into a fresh directory; the operating pages the reviewer read are
 named in the report's independence section and are not part of that subject.

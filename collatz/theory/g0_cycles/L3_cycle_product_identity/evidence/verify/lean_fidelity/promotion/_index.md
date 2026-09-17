@@ -33,8 +33,8 @@ Fable's [non-author decision](DECISION.json) warrants tier 2 for
 `626c2f03e251a1e01eb23d6e57b884d2eb178800`, with Lean subtree
 `bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. It applies the accepted
 whole-statement fidelity finding and completed non-author clean gate, and
-finds the grader's three filing conditions met. Root files the decision
-mechanically. The decision's validity predicate requires the pinned Lean
+finds the grader's three filing conditions met. The integrator files the
+decision mechanically. The decision's validity predicate requires the pinned Lean
 subtree, the statement and Lean field, and the retained evidence as filed at
 that commit to remain unchanged; the integrator's records may carry later
 editions only when their own transformation lists disclose every change.
@@ -59,8 +59,9 @@ predicate on the filing revision. Every revision, tier fact, verdict,
 coverage, eligibility, limit and independence fact is unchanged. No original
 location or command is reconstructed or executed by this filing.
 
-Fable discloses its lifecycle-operator role, distinct from author, examiner,
-grader and root, and the model-family overlap with the separate blind grader.
+Fable discloses its operating role (custody only), distinct from author,
+examiner, grader and integrator, and the model-family overlap with the
+separate blind grader.
 Independence remains accepted as disclosed. The interpretation of
 positive clauses, repeated visits and negative nontransfer, the grader's
 limits, and the missing older historical primary report remain unchanged in

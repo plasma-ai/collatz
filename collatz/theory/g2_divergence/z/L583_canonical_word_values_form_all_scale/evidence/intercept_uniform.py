@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The intercept-uniform values-form kill.
 
-Tests the three ingredients of the extension of ATTACK's Theorem C from
+Tests the three ingredients of the extension of the derivation's Theorem C from
 intercept 0 to EVERY intercept, in the values form:
 
   (A) OCCURRENCE.  For every gamma, the factor F_k = W[1:1+N) (N = h+h'-2,

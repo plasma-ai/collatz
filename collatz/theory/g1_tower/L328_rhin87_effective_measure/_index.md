@@ -215,6 +215,10 @@ stack every return-side kill is priced against]].
   EIM(14.3, 360, 1) is exact and machine-certified end to end --
   triple-route L3 certification, both planted negative controls, and
   the consumption threshold (294.03, 294.05) by two unrelated routes.
+  No record of that verification (revision, scope, verdict) is
+  retained in this repository; the tier rests on this card's assertion
+  until a record is filed under `evidence/verify/` or the tier is
+  revised.
 - [x] Provenance grade stated and load-bearing: the Proposition is
   consumed as published under the primary-plus-corroboration chain
   with two digit-level cross-checks; residual transcription risk

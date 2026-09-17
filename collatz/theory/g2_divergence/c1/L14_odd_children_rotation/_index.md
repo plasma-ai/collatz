@@ -159,7 +159,7 @@ downstream loses its exactness]].
 level bookkeeping) and
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]](c) (ray
 absorption for the 3-divisible children). Holding at tier 1: an
-independent fresh-context refutation campaign -- the statement audited
+independent fresh-context refutation review -- the statement audited
 against the row of record with the depth-D rigidity clause given
 separate scrutiny and the minimality caveat checked against its
 recorded scoping, the proof re-derived hostilely (the inline valuation
@@ -171,13 +171,15 @@ scale; equidistribution at h = 5, 6 on windows of 729 consecutive
 children; rigidity sufficiency at D = 9, 10 with minimality witnesses
 independently re-found at every D = 2..8; the parity factor shown
 genuinely necessary) -- failed to refute the claim, with no precision
-findings.
+findings. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until
+a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [ ] Modulus minimality of (R) in the 2*3^j scale -- not claimed in
   general; machine-witnessed for D <= 6 (and re-found by the
-  campaign through D = 8).
+  review through D = 8).
 - [ ] The phase-as-coordinate exact system -- the open
   [[research/g2_divergence/c1/odd_children_rotation_l14/doors/phase_tower_exact_system/_index|phase_tower_exact_system]]
   door.

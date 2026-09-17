@@ -11,7 +11,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/README|README]]: Rebuild and rerun recipe for the pooled verification's lot-1 refutation leg verify_l565.py kept in this directory.
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/README|README]]: Rebuild and rerun recipe for the batch verification's subject-1 refutation leg verify_l565.py kept in this directory.
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/verify_l565.py|verify_l565.py]]: ...
 

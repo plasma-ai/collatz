@@ -224,7 +224,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/wall/wallb/d2_d3/L645_drift_threshold
@@ -243,7 +243,7 @@ and the corrected head-free recurrence.
 [[theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/_index|evidence/]]: Machine evidence for L645, three legs: main.py (the pre-event legs:
 T1-T3 on agreed rows, 243 events, gap-0 evaluation, crossing sups);
 event_law_driver.py (the repaired law: (GT) + drop ledger +
-repaired T4, the forward-from-event-state sweep, the pooled
+repaired T4, the forward-from-event-state sweep, the batch
 verification's counterexample and head-free collision, a drop-term
 mutation that must exit 1); event_pair_main.py (T7-T9, T5's exact
 scope, T8'(ii) on all 963 mismatch rows, the quarter-cut leg,
@@ -259,7 +259,7 @@ adversarial verification. The lemma is the fence instrument of
 diverge" into exact word conditions.
 
 INDEPENDENT ADJUDICATION. The former all-epoch T1 and strict two-sided
-T4 were refuted-as-stated by a pooled fresh-context verification at
+T4 were refuted-as-stated by a batch fresh-context verification at
 pin 9b36b5b9: T1 omitted the unequal-drop
 normalization term on the first post-event row, and T3 supplied only
 a weak threshold on the negative-drift arm. The repaired T0–T6 above

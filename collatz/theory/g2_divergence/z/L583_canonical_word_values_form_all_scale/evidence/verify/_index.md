@@ -1,10 +1,10 @@
 ---
 name: theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify
 desc: |
-  L583's verification lane: report.md retains lot 2 of the pooled
+  L583's verification lane: report.md retains subject 2 of the batch
   cycle at pin bfee10d3 (refuted-as-stated on the pre-remint L584
-  statement, core surviving); the sealed six-lot cycle at pin
-  a2bc488a supplies the lot-(a) verdict record and its
+  statement, core surviving); the sealed six-claim cycle at pin
+  a2bc488a supplies the subject-(a) verdict record and its
   two legs — independent_exact.py, the disjoint Stern-Brocot
   recomputation that reproduces the entering points 67/490/24737, and
   mutation_gate.py, the executed mutation showing the page's exact
@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
-updated: 2026-09-09T05:27:28Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify
 
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/_index|..]]
 
-[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/README|README]]: L583's lot of the sealed six-lot verification cycle (frozen pin
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/README|README]]: L583's subject in the sealed six-claim verification cycle (frozen pin
 a2bc488a): the refuted-as-stated verdict and its two independently
 sufficient defects, the per-asserted-result disposition, and the
 rerun recipes for the two adopted legs — independent_exact.py (the
@@ -31,7 +31,7 @@ exit-determining).
 
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/mutation_gate.py|mutation_gate.py]]: ...
 
-[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|report]]: The retained lot-2 record of the pooled fresh-context verification at
+[[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|report]]: The retained subject-2 record of the batch fresh-context verification at
 pin bfee10d3, whose subject was the L584 card that L583 remints:
 restatement, checklist, weakest steps, strongest attack, dependency
 check and verdict (refuted-as-stated on three named defects, the core
@@ -41,8 +41,8 @@ exactly as the report records it.
 
 ***
 
-The claim's independent verification lane. `report.md` retains lot 2 of the
-earlier pooled cycle at pin `bfee10d3`, whose subject was the L584 statement
+The claim's independent verification lane. `report.md` retains subject 2 of the
+earlier batch cycle at pin `bfee10d3`, whose subject was the L584 statement
 this row remints: refuted-as-stated on three named defects, the core
 surviving; the card's roadmap and remint-provenance sections cite it. The
 later verdict of record — the whole

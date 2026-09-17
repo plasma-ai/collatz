@@ -36,7 +36,6 @@ import argparse
 import json
 from pathlib import Path
 
-STAMP = "126.2"
 
 
 def shortcut(x: int, c: int = 1) -> int:
@@ -316,7 +315,6 @@ def main() -> int:
         )
 
     payload = {
-        "stamp": STAMP,
         "role": "CONVERGE independent census + structure",
         "strict_gap_one_literal_fixtures": strict,
         "origin_census_120": origin,

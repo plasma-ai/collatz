@@ -5,7 +5,7 @@ desc: |
   Staged L393(a)+(b) filing-package README (tier-0 author record): the
   three tracked modules at filing, the fidelity auditor's
   reading list, and the disclosed safe-direction rendering choices.
-  The object of the open re-audit named by the fidelity-audit docket.
+  The object of the open re-audit named by the fidelity-audit assignment.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z

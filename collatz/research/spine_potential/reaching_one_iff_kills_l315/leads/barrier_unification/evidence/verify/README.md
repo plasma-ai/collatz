@@ -35,9 +35,9 @@ second cycle's structurally disjoint scaling-conjugacy reproduction. This
 subset verdict does not upgrade the all-parts package and does not attach to
 later repaired bytes.
 
-The preserved exact legs are `cycle2_lot_a_scaling.py`,
-`cycle2_lot_a_docket_presence.py`, and
-`cycle2_lot_a_coverage_mutation.py`. The latter two target a `git archive` of
+The preserved exact legs are `barrier_scaling.py`,
+`barrier_component_presence.py`, and
+`barrier_coverage_mutation.py`. The latter two target a `git archive` of
 the frozen pin; their artifact-root and scratch-root arguments preserve that
 boundary. They are byte-identical adoptions of the verifier's
 harness originals `lot_a_scaling`, `lot_a_docket_presence`, and
@@ -45,7 +45,7 @@ harness originals `lot_a_scaling`, `lot_a_docket_presence`, and
 Representative reruns from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_scaling.py --steps 4096 --max-k 32
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_docket_presence.py --artifact-root <extracted-481aa091>
-python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_coverage_mutation.py --artifact-root <extracted-481aa091> --scratch-dir <scratch> --ghost-steps 2000 --census-n 1000000
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_scaling.py --steps 4096 --max-k 32
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_component_presence.py --artifact-root <extracted-481aa091>
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/barrier_coverage_mutation.py --artifact-root <extracted-481aa091> --scratch-dir <scratch> --ghost-steps 2000 --census-n 1000000
 ```

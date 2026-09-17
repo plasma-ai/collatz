@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE's swing past N27.1: the INTEGRAL schedule-pricing relaxation.
+"""The swing past N27.1: the INTEGRAL schedule-pricing relaxation.
 
 N27.1 walls the relaxation (R) whose 2-adic clause is the size shadow
 `y_j >= 2^(h_j)-1`.  The real per-pass accept condition is the divisibility

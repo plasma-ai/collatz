@@ -129,7 +129,7 @@ settled the same way: the first cell sits at exactly
 l = 64 = ord_{256}(3) with sign +1, the fiber collapsing to the
 single all-odd class a = 64 -- and the j = 9 twin at l = 128 shows
 the same shape. Both were confirmed live by the refutation
-campaign's first-opportunity probe (see the
+review's first-opportunity probe (see the
 [[research/wall/drift/zero_state_carry_defect_l64/doors/j8_twin/_index|j8_twin]]
 door for the executed approach and its dormant j >= 9 residue).
 
@@ -145,7 +145,7 @@ formula at every (l, j) in range, the stratum witnesses with exact
 power readback, fiber saturation, the order table for j = 1..8,
 and (full mode) the j = 7 first-opportunity cell at l = 32 by the
 order argument. Holding at tier 1: an independent fresh-context
-refutation campaign re-derived clauses (i)-(iii) by hand
+refutation review re-derived clauses (i)-(iii) by hand
 (conjugacy, affine form, zero-state uniqueness, the psi involution,
 the indicator formula, and the order argument), re-ran the evidence
 green with both planted mutants caught (a tampered table cell and a
@@ -160,12 +160,15 @@ l <= 18, j <= 8 -- two columns past the table's j <= 6 -- with the
 sign uniformly +1, an empty hunt for a -1 cell, and the saturation
 and sub-order emptiness laws holding throughout; and the
 first-opportunity probe that settled the j = 8 and j = 9 twins (see
-the j8_twin door). The campaign confirmed no corpus page consumes
-this claim -- its scope discipline holds.
+the j8_twin door). The review confirmed no corpus page consumes
+this claim -- its scope discipline holds. No record of that
+verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-derived (i)-(iii) by hand, caught both planted mutants, and
   pressed four attack legs without refutation (196680 agreement checks
   on the third construction of the table).

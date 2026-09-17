@@ -188,22 +188,22 @@ pressing the lane's open gap must pay, structure and pricing rather
 than a brick]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); tier 1. Holding at tier 1: an
-independent fresh-context refutation campaign pressed three attack legs without
+independent fresh-context refutation review pressed three attack legs without
 refutation — a blind double-entry of the lock and transport datasets (all 294
 arrival events, 171 prefixes, 41 deep segments, with an all-pairs segment
 battery beyond the committed set), an original rational-germ sweep of 21020
 arrivals at denominators q > 1 (the first machine check of the ceiling (iii)(b)
 off the integer germs), and a mutation battery plus a blind recompute of the
 cousin records (record values 3, 9, 12, 16 and the richer-inventory 6-record
-sweep reproduce exactly). The campaign also realized the supersession family
+sweep reproduce exactly). The review also realized the supersession family
 behind (iv): words BP^k BM^k whose germ points satisfy
 v_2(x_k - 1) = 2k + 1 -> infinity, confirming that the deferral of the
 sequence-level clause to
 [[theory/wall/foundations/L155_bounded_inventory_collapse/_index|L155]] is forced, not
-stylistic. Campaign precision notes are folded where they bite: the
+stylistic. Review precision notes are folded where they bite: the
 transport-bound attainment in _proof.md is scoped to formal words, and the
 evidence page states which of its checks are definitional and which constants
-the dataset does not pin. The campaign's germ-sweep leg is preserved runnable as
+the dataset does not pin. The review's germ-sweep leg is preserved runnable as
 [evidence/verify/main.py](evidence/verify/main.py). No doors are filed: the
 page's live questions are owned elsewhere — the entry-tracking gap is
 [[research/wall/foundations/shadow_episode_structure_l65/doors/entry_tracking/_index|L65's
@@ -211,7 +211,7 @@ door]], and the sequence-level collapse is L155's terrain.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   pressed three attack legs without refutation; the germ-sweep leg is
   preserved runnable as
   [evidence/verify/main.py](evidence/verify/main.py).
@@ -220,7 +220,7 @@ door]], and the sequence-level collapse is L155's terrain.
   certificates, and the 5x+1 cousin contrast.
 - [x] Clause (iv) is superseded by
   [[theory/wall/foundations/L155_bounded_inventory_collapse/_index|L155]];
-  the campaign realized the supersession family, confirming the
+  the review realized the supersession family, confirming the
   deferral is forced, not stylistic.
 
 Closed -- nothing open here; no doors are filed, and the page's live questions

@@ -25,8 +25,8 @@ python3 collatz/theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/
   --output /tmp/L577_verify_results.json
 ```
 
-The committed `results.json` in this directory is the record of the
-independent verification wave; compare the fresh scratch output against it.
+The run writes its summary to the `--output` path given on the command
+line; no run output is committed, and a cached summary warrants nothing.
 
 The bounds are explicit on the command line. The program uses only Python
 integers and the standard library; no floating-point value enters a

@@ -86,7 +86,7 @@ def main() -> int:
 
         for q in moduli:
             # k -> c+2^N k traverses all seed residues modulo q.  Enumerate
-            # the literal terminal map and count its image/fibres directly.
+            # the literal terminal map and count its image/fibers directly.
             fibres: dict[int, list[int]] = {}
             for k in range(q):
                 z0 = c + two_n * k

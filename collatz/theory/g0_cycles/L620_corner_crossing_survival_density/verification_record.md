@@ -16,7 +16,7 @@ updated: 2026-08-04T00:00:00Z
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/verification_record
 
-An isolated fresh-context non-author pass — the pooled fresh-context
+An isolated fresh-context non-author pass — the batch fresh-context
 verification whose report of record audited L620 against the frozen subject
 at revision `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` — returned
 REFUTED-AS-STATED on the narrow universal bounded-depth survival clause; the
@@ -26,14 +26,14 @@ at shown precision, the outer `sigma_3` interval with the depth-3 kill lower
 bound, and the band-population and census-growth laws. The exact refutation
 grounds and the surviving fragments are carried in the card's Standing
 section. That report is adopted whole at
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the ladder/corner docket's verification lane]],
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the ladder/corner batch's verification lane]],
 beside its L620 keeper leg
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot4_l620_survival_density/verify_lot4.py|verify_lot4.py]]
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/l620_survival_density/verify_l620_survival_density.py|verify_l620_survival_density.py]]
 — the disjoint symbolic/exact-rational leg that exhibits the refuting
 depth-one cylinder, the omitted survivor mass, and the unsafe width
 annotation.
 
-The statement was repaired whole at the owner's pen: the threshold event
+The statement was repaired whole by the author: the threshold event
 retained in part (D), `sigma_1`/`sigma_2` re-presented as certified brackets
 with display-law corrections, the width annotation replaced by the exact safe
 allowance `5/2^51`, and `evidence/bracket_check.py` added as the brackets'
@@ -82,10 +82,11 @@ and records the tested cells and untested corner cell. Reproduction commands
 and the exact frozen-subject revision and paths accompany the checker.
 
 The [editorial note](evidence/verify/conditional_certificate/EDITORIAL_NOTE.md)
-records the filing changes. In particular, the reviewer performed a
-subscription-table check that returned an empty table despite the commission's
-communication prohibition; the operating guide requested that check. This
-departure is disclosed in the report, and the check exposed no message content.
+records the filing changes. In particular, the reviewer performed one
+status-only check of the incoming-message table, which returned nothing,
+despite the commission's communication prohibition; the operating guide
+requested that check. This departure is disclosed in the report, and the
+check exposed no message content.
 
 The assessment does not cover parts (A), (C), (D), the Haar law, or downstream
 uses of (B). It awards no tier. With the whole-statement examination above it

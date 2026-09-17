@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_
 desc: |
   Two records. (1) The package's first COMPLETED independent
   verification cycle, graded ASSERTED by a non-author grader: six keeper
-  legs adopted verbatim as lot1..6_reproduce.py (lots 1/2/4/6
+  legs adopted verbatim, named for what they reproduce (subjects 1/2/4/6
   refutation-failed; 3/5 refuted-as-stated, repaired on the page).
   (2) A verifier-filed, UNGRADED verdict on the M-plus component and
   N-family: refuted-as-stated, carrying the N1(5) limit correction the
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-04T23:27:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify
@@ -28,21 +28,21 @@ bridge package's first completed independent verification cycle
 
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/check_n_family.py|check_n_family.py]]: ...
 
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/corollary_b_reproduce.py|corollary_b_reproduce.py]]: ...
+
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/exact_deficit_probe.py|exact_deficit_probe.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/lot1_reproduce.py|lot1_reproduce.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/lot2_reproduce.py|lot2_reproduce.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/lot3_reproduce.py|lot3_reproduce.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/lot4_reproduce.py|lot4_reproduce.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/lot5_reproduce.py|lot5_reproduce.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/lot6_reproduce.py|lot6_reproduce.py]]: ...
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/package_head_reproduce.py|package_head_reproduce.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/resolution_probe.py|resolution_probe.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/theorem_a_reproduce.py|theorem_a_reproduce.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/theorem_n1_reproduce.py|theorem_n1_reproduce.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/theorem_n2_reproduce.py|theorem_n2_reproduce.py]]: ...
+
+[[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/theorem_r2_reproduce.py|theorem_r2_reproduce.py]]: ...
 
 ***
 
@@ -62,19 +62,15 @@ verifier filed this verdict at commit
 on it, so it stands at verifier-filed standing only — never as an
 accepted grade.
 
-> **FLAG FOR THE AREA OWNER — mathematical refutation against
-> displayed page content.** N1(5)'s claimed limit
-> `hat-delta(t_i, L_i)/L_i -> 4/3` is **FALSE**: the true limit is
-> `4·log2(3) − 5`, strictly greater than `4/3` by the exact integer
-> comparison `3^12 = 531441 > 524288 = 2^19`. Exact block-20
-> recomputation gives 22,477,159 against the printed 22,465,548
-> (discrepancy 11,611). The lead page still displays the refuted
-> limit; per the adoption of this record, no page edit is made from
-> it — the correction is the area owner's.
-
-(Present page state: the lead card displays the corrected limit
-`4·log₂3 − 5 = 1.33985…`, with the earlier `→ 4/3` reading marked
-corrected — the flagged owner action is discharged.)
+**Mathematical refutation against displayed page content, since
+repaired.** The review found N1(5)'s claimed limit
+`hat-delta(t_i, L_i)/L_i -> 4/3` **FALSE**: the true limit is
+`4·log2(3) − 5`, strictly greater than `4/3` by the exact integer
+comparison `3^12 = 531441 > 524288 = 2^19`. Exact block-20
+recomputation gives 22,477,159 against the printed 22,465,548
+(discrepancy 11,611). The lead card was corrected after the review and
+now displays `4·log₂3 − 5 = 1.33985…`, with the earlier `→ 4/3` reading
+marked corrected.
 
 **Verdict as filed: refuted-as-stated**, on these surfaces:
 

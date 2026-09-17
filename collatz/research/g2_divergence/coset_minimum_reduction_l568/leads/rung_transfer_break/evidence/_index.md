@@ -22,8 +22,8 @@ updated: 2026-09-09T05:27:28Z
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/main.py|main.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/_index|verify/]]: The retained lot-4 record of the pooled fresh-context verification of
-this lead at pin bfee10d3: lot-level verdict refuted-as-stated with the
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/_index|verify/]]: The retained subject-4 record of the batch fresh-context verification of
+this lead at pin bfee10d3: subject-level verdict refuted-as-stated with the
 per-result survivals, both dependency readings and the strongest
 attack, reproduced verbatim from the report at commit 50226448. The two
 independent verifier legs it names are not retained here.

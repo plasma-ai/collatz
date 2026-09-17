@@ -172,7 +172,7 @@ Direction B is open as posed here and is taken up by
 undercut anywhere would be residual value-free sign content of the highest
 grade. Machine evidence green in quick and full modes (the extended sweep and
 undercut hunt run in full mode; quick covers the primary caps). Holding at tier
-1: an independent fresh-context refutation campaign re-derived Lemma L for r \<=
+1: an independent fresh-context refutation review re-derived Lemma L for r \<=
 8 by direct order computation with the downward transfer s \<= r and congruence
 minimality, ran its own canonicity sweep showing delta = 3^{r-1} is the UNIQUE
 shift in [1, 3^{r-1} + 3] carrying the full rho-set S-property at r = 2, 3,
@@ -182,7 +182,7 @@ out to E' = 47 through an independent forward-replay realization predicate
 89 unblocked/333 blocked, 29 + 31 in-range pairs, the exact 9 high classes, 555
 blocked chains with 0 undercuts by both enumeration and an original lattice-peel
 candidate route -- re-ran the evidence green, and caught both planted mutants (a
-delta_3 := 3^r substitution and a Phi shift of delta + 2). The campaign also
+delta_3 := 3^r substitution and a Phi shift of delta + 2). The review also
 confirmed the census is robust to E \<= 24 and that r = 5 high classes -- (5,5),
 (5,7), (5,9), (5,10) -- exist just outside the enumerated scope, consistent with
 the stated fence. This page carries no doors: its open residue is Direction B
@@ -194,7 +194,7 @@ r7 frontier door is the live continuation.
 
 - [x] Proved ([_proof.md](_proof.md)); Direction A of C2'b is an equality
   theorem with no enumeration anywhere; machine evidence green in both modes.
-- [x] Tier 1: an independent fresh-context refutation campaign (Lemma L
+- [x] Tier 1: an independent fresh-context refutation review (Lemma L
   re-derived to r \<= 8, an independent forward-replay realization predicate,
   the exact inventory reproduced, both planted mutants caught) failed to refute.
 - [x] Full kernel triple: `Collatz.L213.claim` renders the whole statement

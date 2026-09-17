@@ -26,7 +26,7 @@ evidence/full_modulus_m2/; this tree holds the lead's verification
 legs under verify/.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record|verification_record]]: Non-author adversarial disposition for this lead's m = 2 kill
-(harness preserved at evidence/verify/pool8_lot4/, frozen pin
+(harness preserved at evidence/verify/m2_kill_adjacent_rescope/, frozen pin
 5204a79c) — refuted-as-stated on one
 prose surface (largest start vs largest valuation), with the exact
 m = 2 complement identity, oddpart reading, valuation cap, exponent

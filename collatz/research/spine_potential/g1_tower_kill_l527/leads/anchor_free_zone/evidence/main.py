@@ -424,7 +424,6 @@ def main() -> int:
 
     census_small, census_large = census_checks()
     result = {
-        "stamp": "3.14",
         "instrument": "anchor free zone / subsumption test",
         "arithmetic": "exact integers and Fractions; no floating point",
         "control": CONTROL,

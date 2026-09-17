@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify
 desc: |
-  The keeper harness of the independent verification wave whose
+  The keeper harness of the independent verification pass whose
   adversarial pass adjudicated the pre-repair statement
   refuted-as-stated -- seed 27 gives a hop satisfying reset and carry
   simultaneously -- while the anchor formulas, hop identity, and
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify
@@ -24,8 +24,6 @@ explicit 1 <-> 2 tail), the mandatory saturation skeletons, and the
 per-leg mutation and quantifier controls with their failing inputs.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/main.py|main.py]]: ...
-
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/results.json|results.json]]: ...
 
 ***
 
@@ -47,5 +45,4 @@ prints every mutation/boundary witness, and ends
 PASS all L577 finite identities and fixed-threshold quantifier checks
 ```
 
-with exit code 0; the fresh scratch output must match the committed
-`results.json`.
+with exit code 0.

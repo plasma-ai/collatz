@@ -144,7 +144,10 @@ tower ledger names]].
 - [x] Proved by construction (tier 1): both members rebuilt
   deterministically from their schedules and verified in vivo; all
   frozen pins reproduced exactly (seed bits 201/231, interior
-  fd-odd 104, post-horizon depths 8/12, descent steps 1,243/1,224).
+  fd-odd 104, post-horizon depths 8/12, descent steps 1,243/1,224). No
+  record of that verification (revision, scope, verdict) is retained
+  in this repository; the tier rests on this card's assertion until a
+  record is filed under `evidence/verify/` or the tier is revised.
 - [x] Wall classification certified: F1's rate 2/3 is LOCK-mortal
   above log2(62/41); F2's rate 1/2 is engineering-limited only.
 - [x] The post-horizon label repair is disclosed in the statement

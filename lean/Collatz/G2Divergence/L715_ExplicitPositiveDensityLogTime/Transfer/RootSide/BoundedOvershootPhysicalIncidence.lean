@@ -41,7 +41,7 @@ noncomputable section
 
 /-! ## Finite root-side word carrier -/
 
-/-- Supported root-side words in one actual-depth Section-7 residue fibre. -/
+/-- Supported root-side words in one actual-depth Section-7 residue fiber. -/
 noncomputable def
     ndGeom2ShiftedWideSymmetricRootSideBoundedOvershootWordFinset
     (b a s K : ℕ) (x : ZMod (3 ^ s)) : Finset (List ℕ+) := by

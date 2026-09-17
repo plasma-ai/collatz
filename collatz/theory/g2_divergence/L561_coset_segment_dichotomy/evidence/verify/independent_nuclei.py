@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""CONVERGE's independent exact-arithmetic attack on the L561 and L562 nuclei.
+"""Independent exact-arithmetic attack on the L561 and L562 nuclei.
 
-Structurally disjoint from `tmp/attack/seeds/nucleus_check.py` by construction:
+Structurally disjoint from the claims' own nucleus check (`evidence/main.py`)
+by construction:
 
 L561 -- the attack computes the coset with modular inverses (`pow(2, -1, m)`,
     `pow(8, -k, m)`) and finds the order by linear search.  This file calls no
@@ -103,7 +104,7 @@ def check_l561(nmax: int) -> tuple[int, int]:
         # (iv) minimum 4, attained uniquely at k == -1 (mod period)
         check(min(values) == 4, f"L561 n={n}: min != 4")
         argmin = [k for k, m in enumerate(values) if m == 4]
-        check(argmin == [period - 1], f"L561 n={n}: minimisers {argmin} != [-1]")
+        check(argmin == [period - 1], f"L561 n={n}: minimizers {argmin} != [-1]")
 
         # (v) the duality, EXHAUSTIVELY over the whole period.  t is obtained by
         # exact division and its dyadic congruence checked as 3^n t = -1

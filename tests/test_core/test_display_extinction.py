@@ -17,6 +17,8 @@ from tools.core.display_extinction import (
     scan_text,
 )
 
+from .._helpers import write_registered_displays
+
 __all__ = [
     'test_exact_arithmetic_and_policy',
     'test_every_wrap_boundary_retains_original_line',
@@ -26,7 +28,7 @@ __all__ = [
     'test_irrational_certificates_reject_perturbed_digits',
     'test_old_form_fixture_tree_fails_with_correct_directions',
     'test_every_registered_site_deletion_fails',
-    'test_regression_fixture_and_live_tree_pass',
+    'test_regression_fixture_and_registered_tree_pass',
 ]
 
 
@@ -203,11 +205,15 @@ def test_every_registered_site_deletion_fails(tmp_path: pathlib.Path) -> None:
         ), site
 
 
-def test_regression_fixture_and_live_tree_pass() -> None:
-    """Test the self-fixture, disclosed scope, and repaired tracked bytes."""
+def test_regression_fixture_and_registered_tree_pass(tmp_path: pathlib.Path) -> None:
+    """Test the self-fixture, disclosed scope, and a tree carrying the register."""
     assert regression_errors() == ()
     for display in OUT_OF_SCOPE:
         assert scan_text('<fixture>', display).hits == ()
-    repository = pathlib.Path(__file__).resolve().parents[2]
-    report = audit_display_extinction(repository)
+    # a scratch tree holding exactly the registered bytes passes whole
+    write_registered_displays(tmp_path)
+    report = audit_display_extinction(tmp_path)
     assert report.clean, (report.offending, report.issues)
+    assert len(report.hits) == sum(
+        site.count for site in REPAIRED_SITES if site.parsed_display is not None
+    )

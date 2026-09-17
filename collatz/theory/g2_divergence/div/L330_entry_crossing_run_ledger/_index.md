@@ -165,7 +165,7 @@ program's obstruction]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with the two declared statement repairs (the crossing-count dichotomy; the
 landing-congruence sharpening) named in the statement notes. The claim holds at
-tier 1: an independent fresh-context refutation campaign -- the statement
+tier 1: an independent fresh-context refutation review -- the statement
 matched clause-for-clause to the row of record with both declared repairs
 verified as honesty strengthenings, not content changes; every load-bearing step
 re-derived (the v >= 2 bar, the source/landing band algebra with its 5/6 slack,
@@ -179,7 +179,7 @@ tribunal uphold) and the framing-grade must-mint-first riders; and an original
 attack recounting the ledger at orbit level by a different method (run detection
 vs crossing loop) on 60 random seeds to 2^44 with zero witnesses, plus an
 exhaustive band-boundary probe to j <= 22 -- failed to refute the claim, with
-zero precision findings. The campaign's harness is preserved verbatim as
+zero precision findings. The review's harness is preserved verbatim as
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify]]
 evidence.
 

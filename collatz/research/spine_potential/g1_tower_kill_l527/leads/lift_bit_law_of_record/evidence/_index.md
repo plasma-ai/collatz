@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/evidence/main.py|main.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/evidence/verify/_index|verify/]]: Verdict of record of a pooled isolated fresh-context adversarial
+[[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/evidence/verify/_index|verify/]]: Verdict of record of a batch isolated fresh-context adversarial
 pass on this lead's evidence surface, graded accepted:
 refuted-as-stated on the evidence gate alone — the 34,502
 endpoint-instance count was ungated (a doubling mutation left the

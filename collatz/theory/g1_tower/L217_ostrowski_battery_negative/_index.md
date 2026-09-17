@@ -187,7 +187,10 @@ shadowing; one hardening item remains open below.
 - [x] Proved as a computational verdict, holding at tier 1: the verdict
   reproduces end to end on re-execution -- zero fires on every target
   criterion, C5 z = 0.406 far from the bar, 49/49 twin resolutions
-  inside the predicted band.
+  inside the predicted band. No record of that verification (revision,
+  scope, verdict) is retained in this repository; the tier rests on
+  this card's assertion until a record is filed under
+  `evidence/verify/` or the tier is revised.
 - [x] Side yields recorded: exactly on-lattice composite offsets
   (log2(9/8) = 2 alpha - 3) and the C6 neighbor-clustered calibration
   datum.

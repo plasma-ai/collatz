@@ -9,9 +9,11 @@ desc: >-
   polynomial support loss, and the open bridge is a weight-tilted
   completion inequality whose main term still implies (DECAY); the
   archimedean/moment leg is untouched.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument
@@ -143,7 +145,7 @@ within-weight support compression is at most the polynomial factor
 `d-1-k`. Weight-alone conditioning is NOT sufficient: ambient fixed-weight
 peaks still grow (`2.946` to `6.878` over `g = 13..22`, slope `0.1251`
 bits/`g` — `evidence/global_verdict.json`), and the exact factorization
-(`evidence/weight_divergence_factorisation.txt`) makes the remainder
+(`evidence/weight_divergence_factorization.txt`) makes the remainder
 precise: with `mu_k = K_{d,k}/K` and `nu_k = binom(d-2,k)/2^{d-2}`, the
 all-code collision multiplier equals
 `sum_k (mu_k^2/nu_k)(binom(d-2,k)/F_{d,k})`, so its logarithm is the

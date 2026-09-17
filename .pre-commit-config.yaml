@@ -1,5 +1,6 @@
 # https://pre-commit.com
 
+# The gate and the screen mirror this exclude in tools.core.files.reaches_precommit
 exclude: ^(\.fractal|\.worktrees|collatz|tmp)/|^lean/(?!scripts/(audit_selftest|gate|selftest_digest)\.sh$)
 
 repos:

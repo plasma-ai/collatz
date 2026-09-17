@@ -159,7 +159,7 @@ Proved; the proof is self-contained on _proof.md given L17 (i)
 and (ii) for the segment facts and L51 for the (C4)/(C5)
 composition, with the classical max-plus cyclicity theorem cited for
 the within-component normal form. Holding at tier 1: an independent
-fresh-context campaign re-grounded (I)/(II) with its own frozen RLE
+fresh-context review re-grounded (I)/(II) with its own frozen RLE
 simulator for every n in 2..2001, re-derived the C1 kill with its
 own encoder (838 distinct step pairs, exact LP over Q>=0 unsat with
 the Farkas certificate verified by a standalone checker), re-ran
@@ -178,14 +178,17 @@ direction of the L51 dependency is load-bearing here: L41's
 (C4)/(C5) consume L51, not conversely. L51's main claim depends
 only on L17 segment facts and step-closure (its page-level row adds
 L18 and L41 via the corollaries K1 and K2), so the composition is
-acyclic at lemma granularity.
+acyclic at lemma granularity. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): the forcing clauses (I)/(II)
   from the L17 segment inventories, the (C1)-(C3) kills by forced
   monotonicity, and the (C4)/(C5) kills by Lemma N composed with L51.
-- [x] Tier 1: an independent fresh-context campaign re-grounded
+- [x] Tier 1: an independent fresh-context review re-grounded
   (I)/(II) on its own simulator, re-derived the C1 kill with a
   verified Farkas certificate, re-ran the C2/C3 grids with zero
   survivors, audited the cyclicity citation, and corroborated (C4)

@@ -180,8 +180,8 @@ def main() -> int:
 
     # Leg C: frozen proof-surface audit.  This is deliberately a different
     # primitive from the author's numeric Checker program.
-    checks.check("L565 is labelled status proved", scalar(index, "status") == "proved")
-    checks.check("L565 is labelled tier 0", scalar(index, "tier") == "0")
+    checks.check("L565 is labeled status proved", scalar(index, "status") == "proved")
+    checks.check("L565 is labeled tier 0", scalar(index, "tier") == "0")
     checks.check(
         "L565 states universal KS-MASS and the DIV-closing consequence",
         "(KS-MASS): for every" in index

@@ -55,4 +55,7 @@ the full-family growth clause was bypassed, not solved.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The z family is the G2'-Z lane: the all-scale continued-fraction lock on
+divergent schedules and the program for splicing its per-face verdicts into a
+closure of the top-density horn. Its live doors are the full-family leg and the
+rotation-constant bound; the spliced pieces still await verification.

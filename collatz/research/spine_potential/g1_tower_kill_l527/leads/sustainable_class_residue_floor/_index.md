@@ -53,7 +53,7 @@ sufficient for the sandwich rung. It is bar-lawful against the
 rank-1 door's obstruction record (consumes the seed's bitlength
 structurally, through the cylinder residue `R_N` of L600/L601 — never as
 cardinality) and against the
-[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|w* wall]]
+[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|w* wall]]
 (an integer floor is not a universal implication from word-level laws:
 the ghost has no integer residue, and the rare-dips witnesses cannot be
 posed against it). Sign-site: the `x + 1` depth shift and the carry

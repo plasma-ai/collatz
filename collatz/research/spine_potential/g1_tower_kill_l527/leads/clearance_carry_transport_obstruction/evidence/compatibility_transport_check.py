@@ -449,7 +449,6 @@ def main() -> int:
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
     result = {
-        "stamp": "3.14",
         "arithmetic": "exact integers and fractions; no floating point",
         "python": platform.python_version(),
         "general_transport": check_general_transport(),

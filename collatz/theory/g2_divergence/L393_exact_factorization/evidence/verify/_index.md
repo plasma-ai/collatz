@@ -58,7 +58,7 @@ vehicles' runtime directories, which commit
 `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed from
 the tree; neither report ever had a home in the corpus proper (theory,
 research, library), which is why readable copies are filed here. Each
-copy keeps every lot's restatement, checklist, weakest steps, strongest
+copy keeps every subject's restatement, checklist, weakest steps, strongest
 attack, dependency check and verdict, the harness index with its rerun
 commands and printed results, and the subject revision, paths, scope,
 dates and verdict as written; the differences from the original are
@@ -66,24 +66,27 @@ mechanical and listed below. In both copies a SHA-256 that the report's
 prose gives as the identity of a repository file is omitted, keeping the
 sentence it supported (a byte match, or a read by commit and path);
 digests inside a program's own printed output are kept as that program's
-record of what it ran with.
+record of what it ran with. In both copies the original's batch
+vocabulary is written in the corpus's terms — a lot is a subject, a
+pooled report a batch report, a docket an assignment — and the path of
+the review contract the verifiers read, `wiki/nodes/verify.md`, carries
+a one-line gloss naming its surviving law, `wiki/verification.md`.
 
-`assets/pooled_report_2ea1eea7.md` is the five-lot pooled fresh-context
-verification report whose Lot 1 is the repaired (a)+(b) statement at
+`assets/batch_report_2ea1eea7.md` is the five-claim batch fresh-context
+verification report whose Subject 1 is the repaired (a)+(b) statement at
 pin `97dee8c3ceefca73a2079e4a4250a6d240d02449` (verdict
-refutation-failed) and whose Lot 5 audits L582's verification record.
+refutation-failed) and whose Subject 5 audits L582's verification record.
 It is recovered from commit `2ea1eea7f176339bb547703b3d2d7b8c6d70a538`
-(2026-07-30), where it was the vehicle's tracked `REPORT.md`, read with
-`git show 2ea1eea7:.fractal/main.collatz.g2p.verify_g2p_pool4/REPORT.md`;
-the original is 2069 lines. The copy writes the vehicle's name and
-runtime directory `<verify-node>` (the placeholder the corpus's other
-adopted pooled reports use), the author branch `<author-branch>`, the
-earlier pooled verification's runtime directory that Lot 5 audits
-`<audited-verify-node>` (in the header, the Harness index and the two
-Lot 5 sentences that named that vehicle, original lines 1832 and
+(2026-07-30), where it was the verifier's tracked `REPORT.md`; the
+original is 2069 lines. The copy writes the vehicle's name and
+runtime directory `<verifier>` (the placeholder the corpus's other
+adopted batch reports use), the author branch `<author-branch>`, the
+earlier batch verification's runtime directory that Subject 5 audits
+`<audited-verifier>` (in the header, the Harness index and the two
+Subject 5 sentences that named that vehicle, original lines 1832 and
 1947), and the first (a)+(b) cycle's runtime directory
-`<first-verify-node>`; writes "the vehicle's own state file and
-isolation record" for the two state files in the Lot 5 read list
+`<first-verifier>`; writes "the vehicle's own state file and
+isolation record" for the two state files in the Subject 5 read list
 (original line 46); resolves the four dependency-check ledger reads
 written against the author branch to the parent tip the Independence
 section records at every verdict,
@@ -96,7 +99,7 @@ extraction matched `git show` byte for byte kept while the SHA-256
 values are omitted; omits the SHA-256 of the regenerated L582 table at
 both places it is written (original lines 438 and 2016), keeping the
 byte-match sentences, and the SHA-256 of the saved ledger snapshot in
-Lot 5's dependency check (original lines 2044–2045), keeping the read
+Subject 5's dependency check (original lines 2044–2045), keeping the read
 by commit and path; and writes "the verifier's venv" for the vehicle's
 venv (original line 358).
 
@@ -105,9 +108,8 @@ fresh-context verification of the repaired (a)+(b) statement at pin
 `363fde285d4b853069cfe1c820ea5d7b50278498` (verdict
 refutation-failed; disjoint harness; blind to the first cycle),
 recovered from commit `6b3e19e1837a082cfebd1ced6a144a59dbf70ec3`
-(2026-07-30), where it was the vehicle's tracked `REPORT.md`, read with
-`git show 6b3e19e1:.fractal/main.collatz.verify_l393a_regrade/REPORT.md`;
-the original is 495 lines. The copy writes the vehicle `<verify-node>`
+(2026-07-30), where it was the verifier's tracked `REPORT.md`; the
+original is 495 lines. The copy writes the vehicle `<verifier>`
 and the author branch `<author-branch>`; resolves the dependency-check
 ledger read to the parent head the report records,
 `77fe4b8304f45bb94eb23b21da2a21d18b096cc3`; replaces the header's two

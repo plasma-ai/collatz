@@ -322,7 +322,7 @@ theorem unitReferenceDensity_natCast_eq_zero_of_not_unit
 
 /-- **ACTUAL MARKED PHYSICAL FUBINI.** The literal reference kernel paired
 against original parent weights equals the mark of the original unit-child
-state. No source/history fibre is collapsed and no denominator is changed. -/
+state. No source/history fiber is collapsed and no denominator is changed. -/
 theorem sum_unitIncidence_referenceMark_eq_original_parent_kernel
     {Label : Type*} (Labels : Finset Label) (root : Label → ℕ)
     (outerWeight : Label → ℝ) (b a K k : ℕ)

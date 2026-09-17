@@ -214,11 +214,11 @@ and general periods, the square-spike escape at twelve bases, a
 finite-mutation control, and the tower-word section supporting the door
 page's collapse-frontier prose. 206 checks, 0 failures.
 
-Run either driver with the report path as its argument:
+Run either driver with a scratch report path under the ignored
+`evidence/output/` directory as its argument:
 
-    python evidence/periodic_gap_hypotheses.py evidence/periodic_gap_hypotheses.out.txt
-    python evidence/independent_check.py evidence/independent_check.out.txt
+    python evidence/periodic_gap_hypotheses.py evidence/output/periodic_gap_hypotheses.txt
+    python evidence/independent_check.py evidence/output/independent_check.txt
 
 Both are stdlib-only (integers and `fractions.Fraction`; no floats enter any
-assertion). Committed outputs carry zero evidentiary weight; re-run to
-verify.
+assertion). No run output is committed; re-run to verify.

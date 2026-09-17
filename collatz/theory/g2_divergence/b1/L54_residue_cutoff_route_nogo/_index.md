@@ -202,7 +202,7 @@ re-aims the closing inequality at excursion control]].
 [_proof.md](_proof.md). Dependency L36 is filed in this corpus and
 load-bears for channels (b)-(c); channels (a) and (d) are
 self-contained. The claim holds at tier 1: an independent
-fresh-context refutation campaign matched the filed statement
+fresh-context refutation review matched the filed statement
 clause-for-clause to the row of record including every corrected
 figure and the AUDIT-CORRECTED history (the withdrawn depth-cap
 artifact figures and the double-counted mirror nodes recorded
@@ -217,7 +217,7 @@ counts reproduced exactly by an independent 500k-orbit
 classification, and the S1 degeneracy channel reimplemented from
 _proof.md's prose alone (the fatal channel reproduces from the text,
 N_up/x up to ~1.6e11) -- all failing to refute the claim. No
-precision findings; the campaign's harness is preserved verbatim as
+precision findings; the review's harness is preserved verbatim as
 [[theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/verify/_index|verify]]
 evidence.
 

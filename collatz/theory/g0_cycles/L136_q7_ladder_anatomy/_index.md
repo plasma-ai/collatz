@@ -202,10 +202,13 @@ strength and not re-proved here: the Q7 round formula's constants
 Lemma 12 in printed form, and the ceiling range anatomy as pinned by
 L116. The claim's tier is capped by those citations, as everywhere in
 the ladder family.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 M_1 = 18823 and C certified two-sided independently, the calibration
 outputs classified against an independent exact CF ladder, and the F'
-constants of record confirmed -- failed to refute the claim.
+constants of record confirmed -- failed to refute the claim. No record of
+that verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

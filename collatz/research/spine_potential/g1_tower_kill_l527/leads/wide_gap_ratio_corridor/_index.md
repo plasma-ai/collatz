@@ -9,9 +9,11 @@ desc: |
   these words. The family is genuinely DIV* and H1, so what dies is the
   claimed silence, not the class. Does NOT exclude irregular nongeometric
   schedules.
+tags: []
+sources: []
 status: dead
 created: 2026-07-31T11:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/wide_gap_ratio_corridor

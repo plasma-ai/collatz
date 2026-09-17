@@ -145,7 +145,7 @@ refuted as stated under this page's restored reading, and its surviving
 certificate layer and canonical successor fence carry the claim ids
 L161 and L173 in this area.
 
-Holding at tier 1: an independent fresh-context refutation campaign -- the filed
+Holding at tier 1: an independent fresh-context refutation review -- the filed
 statement matched clause-for-clause to the restored row of record (fence
 ingredients with the realization lemma, f as the termwise minimum of the three
 placements, the bracket, the two NOs via the pessimal-instance route with the
@@ -161,7 +161,7 @@ different-architecture bracket engine; theta* independently tightened to width
 2^-13 strictly inside the claimed bracket; a geometric-sum stress test by
 exhaustive word enumeration at x = 2^30; a realization and phase census deeper
 than the filed evidence, including an off-parity-shift refutation scan) --
-failed to refute the claim. The campaign's independent bracket engine and census
+failed to refute the claim. The review's independent bracket engine and census
 are preserved verbatim as
 [[theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/evidence/verify/_index|verify]]
 evidence.

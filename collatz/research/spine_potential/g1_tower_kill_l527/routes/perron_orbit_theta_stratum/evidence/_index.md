@@ -24,5 +24,5 @@ Single-driver directory for the Perron route's witness.
 matrix recurrence and checks, in exact integer arithmetic, that the
 per-one seed series equals the block telescope modulo 2^2048, that
 every generated anchor score strictly decreases, and that clearances
-stay positive and growing. Standard library/_index.md only; every verdict is an
+stay positive and growing. Standard library only; every verdict is an
 assert, so exit 0 is green.

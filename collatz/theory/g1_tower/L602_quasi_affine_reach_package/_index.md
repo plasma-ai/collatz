@@ -122,7 +122,7 @@ status: proved
 tier: 0
 depends_on: [L601, L577]
 created: 2026-07-31T15:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package
@@ -138,7 +138,7 @@ sharp DIV* floor. Two new seed-irrational families inhabit the cell,
 conditional on Vaananen-Wallisser 1989. Records chain link 4's exact
 currency.
 
-[[theory/g1_tower/L602_quasi_affine_reach_package/evidence/_index|evidence/]]: Four drivers copied runnable from the source lead's evidence:
+[[theory/g1_tower/L602_quasi_affine_reach_package/evidence/_index|evidence/]]: Four drivers copied runnable from the derivation package's evidence:
 Lemmas A-C and Theorem R checked exactly at every anchor of 407
 schedules with R.2 against the raw H1 definition; the exact VW
 threshold chart with integer certificates; the independent census
@@ -259,7 +259,7 @@ Independent fresh-context adversarial verification is owed.
   package.
 - [ ] Close the unsplit (Bang) joint of Theorem C — prove it or wall
   it; the split-only classification is safe regardless.
-- [ ] Outstanding repairs: a pooled independent adversarial verification
+- [ ] Outstanding repairs: a batch independent adversarial verification
   graded this card refuted-as-stated on five evidence/card surfaces.
   These defects prevent treating the affected surfaces as established.
   The exact defect shapes: (i) LEMMA C's

@@ -108,7 +108,7 @@ the review-level reading closes confirmatory. If NO, μ = θ ≈ 4.7143
 and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
 bit is settleable without the unobtainable text: a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or one
-interlibrary/_index.md scan (J. Number Theory 39 (1991) 225–236 / Result.
+interlibrary scan (J. Number Theory 39 (1991) 225–236 / Result.
 Math. 50 (2007) 141–153). Import-target repoint, same school,
 superseding: SV 2007 states general K AND general place with the
 measure included, so the fetch obligation points there rather than
@@ -127,7 +127,7 @@ digit, and `θ = (M−1)/(1−Mγ)` reproducing the corridor-flagship and
 constant-gap enclosures). The publisher abstract confirms archimedean
 AND p-adic cases with a measure given. Still walled: the printed
 measure EXPONENT — the surcharge bit stays on the derivation-audit
-YES; the interlibrary/_index.md scan of Result. Math. 50, 141–153 remains the
+YES; the interlibrary scan of Result. Math. 50, 141–153 remains the
 one-fetch confirmation target. Caution from the card: this paragraph
 treats the paper as walled, though the ramp lead transcribed Theorem 1
 at `D = 1` (as

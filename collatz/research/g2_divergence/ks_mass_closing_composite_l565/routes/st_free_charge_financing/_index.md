@@ -171,7 +171,12 @@ ST gives `O(j)*O(2^j/j^3)*2^-j=O(j^-2)`; LOW gives
 does not establish any of the three asymptotic hypotheses. The Lemma-ST
 source-level scope check remains cross-horn entry 6's explicit debt.
 
-**The available counting bounds are exhausted on this class (leg (i) GRAVED; tier 0; evidence/census_horizon + evidence/extended_levels).**
+**The available counting bounds are exhausted on this class (leg (i) GRAVED;
+tier 0;
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/census_horizon/_index|census_horizon]]
++
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels/_index|extended_levels]]
+under L565's evidence).**
 
 The class this route must finance is
 `C_j = { non-dipping, cheap, gap g > Theta_eps(j) }` with

@@ -344,7 +344,12 @@ coset-minimum event.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The g0_cycles collection attacks the cycle question G0, that no nontrivial
+T-cycle exists: the exact cycle equation with its divisor-lattice and
+primitive-divisor obstructions, the per-m exclusion ladders and where they
+stall, the m = 92 corner window and barrier theorems on what counting and
+phase-blind methods cannot see. Its live door is a uniform-in-m instrument
+consuming Delta = 2^A - 3^K > 0 above the corner.
 
 The attack material for the area's open kill target,
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no nontrivial

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Cross-check of the third exact point
-against the ATTACK's brick, and of the child's Lemma A gloss.
+against the derivation's brick, and of the child's Lemma A gloss.
 
 Everything exact.  For the two big rungs the all-rotation constant c_max is
 not computable in reasonable time (h rotations x q terms), so the L363 /
@@ -84,7 +84,7 @@ assert sh == EXPECTED["(50508,31867)"]["shifted"]
 assert pr == EXPECTED["(50508,31867)"]["prefix"]
 
 print()
-print("(3,2) — the ATTACK brick vs the child's Lemma A gloss:")
+print("(3,2) — the derivation brick vs the child's Lemma A gloss:")
 h, q, hp, qp = 3, 2, 8, 5
 D = 3 ** q - (1 << h)
 N = h + hp - 2

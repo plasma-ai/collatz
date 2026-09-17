@@ -30,8 +30,8 @@ python3 collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify
   --output /tmp/L579_verify_results.json
 ```
 
-The committed `results.json` in this directory is the record of the
-independent verification wave; compare the fresh scratch output against it.
+The run writes its summary to the `--output` path given on the command
+line; no run output is committed, and a cached summary warrants nothing.
 
 All bounds are explicit. Every verdict-bearing calculation uses Python
 integers or `Fraction`; no floating-point approximation decides a check.

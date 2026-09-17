@@ -105,7 +105,7 @@ evidence's direct per-k re-verification), and the separation is one exact
 rational comparison. Machine evidence green in quick and full modes; the
 evidence re-verifies the sibling's inequality directly at every computed level
 rather than assuming it, so this page's green does not depend on the sibling's
-artifacts. Holding at tier 1: an independent fresh-context refutation campaign
+artifacts. Holding at tier 1: an independent fresh-context refutation review
 checked c5 2^k <= N5(k) <= 2^k exactly at every k <= 700 with its own DP counts
 and the exact c5 rational (which, with the independent closure of L493's every-k
 quantifier, pins the clause for all k), re-verified N3(k)^65 <= R^k to k = 600
@@ -119,7 +119,9 @@ modes -- nothing refuted. The
 [[research/models_computation/survival_spectral_gap_l492/doors/reopened_spectral_program/_index|reopened_spectral_program]]
 door records the funded reopening of the spectral program that this line's
 closure left behind, with its binding riders. No Lean declaration exists for
-this claim in this tree.
+this claim in this tree. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
@@ -127,7 +129,7 @@ this claim in this tree.
   half, subset counting, the sibling L498 upper bound (re-verified
   directly per level by this page's evidence), and the separation as
   one exact rational comparison; b-blindness scoped via L48.
-- [x] Tier 1: an independent fresh-context campaign checked the
+- [x] Tier 1: an independent fresh-context review checked the
   N5 sandwich to k <= 700 and the N3 bound to k = 600 with its own
   arithmetic, re-derived the separation certificate, and audited
   every dependency as backward-only and consumed exactly as stated.

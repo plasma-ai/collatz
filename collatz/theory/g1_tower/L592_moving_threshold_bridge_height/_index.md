@@ -268,7 +268,7 @@ brackets) and refuted no displayed theorem; its two findings are repaired
 here — the proof page's threshold-onset note carries the exact
 `K_3(200 C_3) = 2` certificate with the evidence's lower surrogate named,
 and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
-instead of returning the cap. Tier stays 0: the pooled dependency-ordered pass over the consumed rows
+instead of returning the cap. Tier stays 0: the batch dependency-ordered pass over the consumed rows
 has run and L577/L578/L579/L580 hold tier 1 (read live), but this row's
 own tier gate — the roadmap's tier-assertion item: the consumed-row leg
 plus the L591 interface — is not adjudicated for this card, and the
@@ -282,7 +282,7 @@ assertion of any kind (L580's external-novelty flag remains blocking).
 - [x] Independent fresh-context adversarial pass (run at the pin above;
   no displayed theorem refuted; the threshold-onset note and the `H_0^M`
   helper's fail-loud contract repaired from its findings).
-- [ ] Tier assertion: gated on the pooled dependency-ordered verify pass
+- [ ] Tier assertion: gated on the batch dependency-ordered verify pass
   over the consumed rows (L577, L578, L579, L580) and the L591 interface.
 - [ ] The named open gaps live on their owners, not here: the onset rate
   is fenced (L577 fence (2); L528's territory), and the supply-side
@@ -290,6 +290,6 @@ assertion of any kind (L580's external-novelty flag remains blocking).
 
 **Next:**
 
-1. The pooled dependency-ordered verify pass over the consumed spine rows.
+1. The batch dependency-ordered verify pass over the consumed spine rows.
 2. Consumers compose at the door's height column only with the
    conditionality carried inline.

@@ -203,7 +203,7 @@ gcd 3 not dividing 2^4 + 1 = 17.
 ## Current standing
 
 Proved, tier 1 — the repaired pinned statement survived an independent
-fresh-context adversarial verification charged to refute it: the pooled
+fresh-context adversarial verification charged to refute it: the batch
 post-repair verification (L600, L601, L599, L428, then L578, L579, L580),
 an isolated fresh-context pass reading only bytes at pin
 `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
@@ -214,7 +214,7 @@ that independent pass, never by the author.
 
 Earlier standing, kept for the record: author-recorded; the assembly was
 independently re-derived and its evidence freshly re-run under a same-chain
-adversarial audit. The pooled independent verification pass adjudicated the
+adversarial audit. The batch independent verification pass adjudicated the
 pre-repair package
 refuted-as-stated on evidence and consequence surfaces — an inverted
 (decorative) N3 plus-carry mutation control, a committed keeper snapshot
@@ -244,12 +244,12 @@ carries the Pillai-equation check alongside the standing flags on
   telescope error on divergent orbits is an orbit constant
   (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so deficit certificates are N-free there;
   the log-in-count display remains the general-tail claim.
-- [x] The pooled pass's evidence/consequence repairs: N3 control polarity
+- [x] The batch pass's evidence/consequence repairs: N3 control polarity
   (fires, exit-determining, witness named), keeper snapshot byte-match
   restored, (v)'s exact B >= 2·⌈B/2⌉ − 1 unit carried.
 - [x] Independent fresh-context verification of the repaired package:
-  refutation-failed under the post-repair pooled verification's isolated
-  blind pass at pin `751891a6` (the pre-repair package's pooled pass had
+  refutation-failed under the post-repair batch verification's isolated
+  blind pass at pin `751891a6` (the pre-repair package's batch pass had
   returned refuted-as-stated on the surfaces above; clauses (i)–(vi)
   survived its disjoint route); tier 1 asserted on that pass.
 - [ ] The sparse-recurrence extension toward L427(b): between

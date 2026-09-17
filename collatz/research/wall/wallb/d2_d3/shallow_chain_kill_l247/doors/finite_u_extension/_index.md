@@ -6,9 +6,11 @@ desc: |
   ledger is expected to run (alpha = 0 forcing via stabilized
   reads, CRT boundary classes pinning every read). Unclaimed;
   formalize only if something downstream needs it.
+tags: []
+sources: []
 status: dormant
 created: 2026-07-24T02:37:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/wall/wallb/d2_d3/shallow_chain_kill_l247/doors/finite_u_extension

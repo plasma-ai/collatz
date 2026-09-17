@@ -34,7 +34,7 @@ verifier of the survival family from the L497 statement text alone
 and is committed here with two filing-time repairs required by the
 self-containment law -- the verifier's machine-local staging path
 replaced by `tempfile.gettempdir()` (in both committed scripts) and
-a session-memory reference dropped from `iv_survival.py`'s
+a runtime-memory reference dropped from `iv_survival.py`'s
 docstring; the verification logic is byte-untouched. Frozen as
 repaired before any author surface was opened. Its legs:
 window-equals-block with interiority and the

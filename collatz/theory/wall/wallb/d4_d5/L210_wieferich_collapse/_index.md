@@ -167,7 +167,7 @@ closure (known primes, W4's super-Wieferich exclusion) kept loud]].
 author at tier 0. The claim survived an independent adversarial
 verification under the full audit contract (the source record's
 frozen verification report; a parallel grading record files the
-same lot under another letter), which re-derived the order stalls and -1
+same subject under another letter), which re-derived the order stalls and -1
 memberships and verified the ~19-gigabit-exponent modular
 certificate at (3511^2, 2, +1) exactly. A later from-scratch
 adversarial pass re-derived W1-W4 by hand, verified the binomial

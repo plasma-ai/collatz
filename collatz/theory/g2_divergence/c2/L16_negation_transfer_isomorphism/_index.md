@@ -181,7 +181,9 @@ positive-density door]] (upgrade the barrier from co-completeness to density
 claims) and
 [[research/g2_divergence/c2/negation_transfer_isomorphism_l16/doors/mixed_moduli_growth_anchor/_index|the
 mixed-anchor door]] (restate the anchor so growth soundness extends to mixed
-moduli).
+moduli). No record of that verification (revision, scope, verdict) is retained
+in this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

@@ -1,4 +1,4 @@
-# 138.2 CONVERGE new-work evidence: Corollary E.1, the effective seed floor.
+# New-work evidence: Corollary E.1, the effective seed floor.
 """Every zero window a confined positive orbit's code contains forces an
 explicit lower bound on its seed:
 
@@ -11,7 +11,6 @@ with exact rational arithmetic (e^2 replaced by the rational upper bound
 """
 from fractions import Fraction
 
-STAMP = "138.2"
 LAM_LO, LAM_HI = Fraction(7, 12), Fraction(3, 5)
 E2_HI = Fraction(37, 5)                       # 7.4 > e^2 = 7.38905...
 assert 3**5 < 2**8 and 3**12 > 2**19
@@ -30,7 +29,6 @@ def pow2_ge(q):
 
 
 def main():
-    print(STAMP)
     tested = windows = 0
     tightest = None
     for n in range(3, 400000, 2):

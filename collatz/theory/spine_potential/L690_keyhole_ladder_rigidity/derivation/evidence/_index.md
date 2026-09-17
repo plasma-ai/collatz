@@ -25,13 +25,13 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/question3_sharp.py|question3_sharp.py]]: ...
 
-[[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/_index|verify/]]: The rigidity steward's verification instruments, adopted whole:
+[[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/_index|verify/]]: The independent reviewer's verification instruments, adopted whole:
 main.py runs the eight independent legs twice each -- ordinary
 run green, negative control nonzero; no author code, exact
-arithmetic only. report.md is the docket report of record
+arithmetic only. report.md is the report of record
 (C1/C2/C3/C5/C6/C8 refutation-failed; C4/C7 refuted-as-stated,
-repaired by the owning lane); grading_record.md carries the
-accepted verdicts. The pin grades the steward's freeze, not the
+repaired by the author); grading_record.md carries the
+accepted verdicts. The pin grades the reviewer's freeze, not the
 working tree.
 
 ***

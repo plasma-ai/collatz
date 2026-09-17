@@ -19,13 +19,13 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint verification harness
-(verify_lot1.py) — target-first code-automaton paths, an
+(verify_band_escape.py) — target-first code-automaton paths, an
 adversarial de Bruijn prefix with exact-integer band recovery,
 and independent series enclosures of h0 and c* — and the
 catalog of inputs that make each leg fail, from the de Bruijn
 count mutation to the collapsed h0 interval.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py|verify_lot1.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py|verify_band_escape.py]]: ...
 
 ***
 
@@ -74,11 +74,11 @@ no tier move; the route card's chain-(I) flag carries this report. Repair
 of the three refuted sentences on the route card is owed to the card's
 author; this record does not edit the card.
 
-**The keeper leg** is preserved verbatim (`verify_lot1.py`, notes and
+**The keeper leg** is preserved verbatim (`verify_band_escape.py`, notes and
 failing inputs in `HARNESS_NOTES.md`). Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_lot1.py \
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/verify_band_escape.py \
   --debruijn-order 12 --parser-max-factor 24 --recovery-steps 12000
 ```
 

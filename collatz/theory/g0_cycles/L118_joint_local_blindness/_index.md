@@ -173,7 +173,7 @@ m-dependent unboundedness of drift spreads, and sign-uniformity.
 Exact arithmetic only; runtime is seconds.
 
 **Standing.** Proved. Holding at tier 1: an independent
-fresh-context refutation campaign -- the cylinder bijection
+fresh-context refutation review -- the cylinder bijection
 reproduced by direct T simulation for N = 1..12, an independently
 written J(w) walker on random patterns, the m = 1 boundary, and a
 per-word spread probe over 429 realizers (which tightened the
@@ -182,7 +182,10 @@ total for the joint local layer: no profile or spread constraint can come
 from run conditions, gap coordinates, and descent exactness without
 closure, at any fixed order m or uniformly. Progress on profile
 constraints must consume the closure congruence plus the size
-window, per the layer map above.
+window, per the layer map above. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the ladder-anatomy stratum's closing negative: the joint
@@ -193,7 +196,7 @@ couple only through the closure divisibility]].
 
 - [x] Parts A-C proved; the negative is honest and total for the
   joint local layer, sharp even m-dependently.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (the per-word spread probe tightened the (iii) wording).
 - [x] Evidence green: exhaustive class-to-word bijection and
   joint-system == cylinder equivalence at small moduli,

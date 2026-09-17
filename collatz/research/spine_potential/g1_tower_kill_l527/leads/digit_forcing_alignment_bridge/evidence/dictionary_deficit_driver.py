@@ -1,10 +1,10 @@
-"""Independent CONVERGE verifier for the 1.20 attack product, plus the new work.
+"""Independent verifier for the bridge package, plus the new work.
 
-Nothing here is imported from or modeled on `tmp/attack/bridge_driver.py`.
+Nothing here is imported from or modeled on the attack's bridge driver.
 w* is rebuilt from the rule stated on the corpus page
 (`collatz/research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/_index.md`,
 THEOREM T: window `W(L, kappa)`, blocks `L_i = 2^(i+4)`, `kappa_i = 25(i+1)`),
-and w_R from the literal schedule displayed in the 1.20 plan.
+and w_R from the literal schedule displayed on the lead page.
 
 Exact integer arithmetic throughout.  One printed line per check.
 """

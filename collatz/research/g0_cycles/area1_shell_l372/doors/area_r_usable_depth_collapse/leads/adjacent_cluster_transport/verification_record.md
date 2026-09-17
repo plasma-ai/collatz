@@ -51,7 +51,7 @@ independently verify the cited mixed-rung carrier.
 
 The executable carrier for these findings is the preserved
 verification harness, kept runnable at
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/pool8_lot4/_index|the full-modulus lead's evidence/verify/pool8_lot4/]]
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/_index|the full-modulus lead's evidence/verify/m2_kill_adjacent_rescope/]]
 (this lead's two author engines rerun from the frozen pin, the page
 audit with its witness-numerator, envelope, guard, and scope-sentence
 controls).

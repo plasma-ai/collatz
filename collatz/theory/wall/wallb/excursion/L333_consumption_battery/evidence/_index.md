@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/excursion/L333_consumption_battery/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/excursion/L333_consumption_battery/evidence/verify/_index|verify/]]: Second-route checks for L333 from the wall steward's adversarial
+[[theory/wall/wallb/excursion/L333_consumption_battery/evidence/verify/_index|verify/]]: Second-route checks for L333 from the independent reviewer's adversarial
 adjudication: leg A reproduces the battery core with fresh
 machinery (P1-P4, N1, cleaning shifts); leg B (original design)
 executes the

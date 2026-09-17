@@ -115,7 +115,7 @@ prints 2^73.8676 and 7.30x.
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation campaign -- a scope attack on the iff clause, an
+fresh-context refutation review -- a scope attack on the iff clause, an
 independent nine-digit two-ended enclosure of W = 5.80263190e-23, and the
 two-sided transition certified (kill at X*, stall at X* - 1) with the
 2^73.8676 and 7.30x context prints reproduced -- failed to refute the
@@ -124,7 +124,9 @@ L229, L119, and L183; C2 and C7 are non-claim corpus pins named in the
 statement. The residue -- what remains of m = 92 if the raise is never
 procured -- is the target recorded on L229's
 [[research/g0_cycles/w92_window_l229/doors/m92_residue/_index|m92_residue]]
-door.
+door. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until
+a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

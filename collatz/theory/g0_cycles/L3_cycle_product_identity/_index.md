@@ -132,7 +132,7 @@ whole-statement fidelity examination and distinct accepted grade, and the
 This page files that decision; the statement, Lean field, dependencies,
 Lean subtree and existing evidence assets are unchanged.
 
-An earlier independent fresh-context refutation campaign failed to refute
+An earlier independent fresh-context refutation review failed to refute
 the claim: a 5n+1 stress on its three genuine cycles with independent rational
 atanh enclosures and certified convergent windows, an independent e^2 < 8
 certification, re-derivation of the unreduced direction (which loosens,
@@ -169,7 +169,7 @@ positive-cycle and k >= 1 hypotheses, repeated visits retain multiplicity,
 and negative nontransfer concerns the loss of the positive deductions;
 negative cycle ratios may still be convergents. The exact subject, the
 declarations at their canonical origin revision, the report and the grade
-accompany the record. The older campaign summary in Standing still lacks its
+accompany the record. The older review summary in Standing still lacks its
 primary historical report and exact reviewed inputs. This new fidelity finding
 is separate from that historical limitation.
 The [non-author clean gate record](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_RECORD.json)

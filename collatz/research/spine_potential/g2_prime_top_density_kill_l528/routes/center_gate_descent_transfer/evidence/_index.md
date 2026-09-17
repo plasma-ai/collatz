@@ -27,7 +27,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_audit.py|e2_dock_audit.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibres.py|e2_dock_seam_fibres.py]]: ...
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibers.py|e2_dock_seam_fibers.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_sign_null_audit.py|e2_dock_sign_null_audit.py]]: ...
 
@@ -158,7 +158,7 @@ sparsity cost of appending any same-support datum. A wider run at
 incremental TV 17891/139913 against null max 20053/139913.
 
 **Leg 8 —
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibres.py|e2_dock_seam_fibres.py]].**
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibers.py|e2_dock_seam_fibers.py]].**
 The per-seam fiber census at the registered odd-seed domain < 2^18,
 closing the S1 rescue reading: every bulk seam fiber (d = 0..5, each
 with ≥ 1% of the 139,913 events) occupies 1,781–7,104 carry classes —

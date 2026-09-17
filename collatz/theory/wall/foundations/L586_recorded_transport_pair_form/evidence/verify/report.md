@@ -1,7 +1,7 @@
 ---
 name: theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report
 title: Fresh-context capacity verification report
-desc: Fresh-context two-lot refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
+desc: Fresh-context two-claim refutation report for the frozen L586 recorded-transport pair form and the six a-adic capacity claim surfaces.
 created: 2026-07-30T00:34:59Z
 updated: 2026-09-05T00:54:50Z
 ---
@@ -18,30 +18,30 @@ grading or tier act.
 - Frozen author branch: the author branch at freeze.
 - Frozen commit:
   `a5b4ddfd544f175e325795dcfcf16897d5141646`.
-- Lot B claim card:
+- Subject B claim card:
   `math/wall/foundations/L586_recorded_transport_pair_form/_index.md`.
-- Lot B proof:
+- Subject B proof:
   `math/wall/foundations/L586_recorded_transport_pair_form/_proof.md`.
-- Lot B primary code tree:
+- Subject B primary code tree:
   `math/wall/foundations/L586_recorded_transport_pair_form/evidence/`,
   including `main.py`, `_index.md`, `util/cyclic_probe.py`, and
   `util/full_interface_probe.py`.
-- Lot B prior-pass context, not a target and not reused as a route:
+- Subject B prior-pass context, not a target and not reused as a route:
   `math/wall/foundations/L586_recorded_transport_pair_form/verification_record.md`
   and
   `math/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/`.
 
-- Lot B definitional context:
+- Subject B definitional context:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index.md`
   and
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/one_object_reduction/_index.md`.
 
-- Lot A page:
+- Subject A page:
   `math/wall/foundations/L66_no_affine_linearization/leads/aadic_duality_orbit_transport/_index.md`.
 
 Every frozen path above was read from a fresh `git archive` extraction of the
-pinned commit, never from a working-tree copy. The lot-B target is the whole
-`statement:` literal; A1--A6 are the six exact surfaces in the docket.
+pinned commit, never from a working-tree copy. The subject-B target is the whole
+`statement:` literal; A1--A6 are the six exact surfaces in the assignment.
 
 ## Independence
 
@@ -53,11 +53,11 @@ remained `c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42` throughout the audit.
 All 15 audited files came from `git archive` of the resolved commit
 `a5b4ddfd544f175e325795dcfcf16897d5141646`, never from an author working tree.
 
-The commissioning chain authored both lots. Accordingly, these are candidate
+The commissioning chain authored both subjects. Accordingly, these are candidate
 verdicts routed to both the author branch and its commissioning parent; neither
 the vehicle nor the commissioning parent may promote its own work.
 
-## Lot B claim L586 — (a)–(e)
+## Subject B claim L586 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -177,7 +177,7 @@ of the needed formulas. L11 is explicitly kinship only, not consumed. Thus
 contract part (e) passes for L586. The L586 row itself is tier 0 at filing time;
 this report makes no tier assertion.
 
-## Lot B — disjoint reproduction leg
+## Subject B — disjoint reproduction leg
 
 The author's primary route is **integer-seed first**: iterate \(T_c\) forward
 from every seed in a bounded interval, detect cycles, and compare bounded seed
@@ -232,7 +232,7 @@ explicit: word `11` rejects the wrong peeling coefficient order; pair
 rejects “strictly across at \(|c|=3\)”; and every nonzero realized phase
 rejects the reversed mark law.
 
-## Lot B — verdicts
+## Subject B — verdicts
 
 | Surface | Candidate verdict | Finding |
 |---|---|---|
@@ -243,7 +243,7 @@ rejects the reversed mark law.
 | L586 clause (v) | refutation-failed | Fixed-sign constancy follows formally and survived. |
 | **Whole L586 statement** | **refutation-failed** | The symbolic proof survived; the primary evidence has a negative-direction coverage overstatement and a decorative mutation, neither load-bearing for the proof. |
 
-## Lot A claim A1 — (a)–(e)
+## Subject A claim A1 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -313,7 +313,7 @@ A1 consumes no external claim row: sign purity is proved directly from
 \(T_c\), and the rest is elementary operator algebra. No tier-0 premise is
 load-bearing. Contract part (e) passes.
 
-## Lot A claim A2 — (a)–(e)
+## Subject A claim A2 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -377,7 +377,7 @@ A2 invokes the classical simplicity theorem for a minimal topologically free
 hypotheses were checked above. It consumes no corpus claim row and no tier-0
 premise. Contract part (e) passes. A2 is audited before A5.
 
-## Lot A claim A3 — (a)–(e)
+## Subject A claim A3 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -443,7 +443,7 @@ conclusion uses the stated definitional fact that its generators are class
 transpositions and hence involutions, within the qualifying algebra. Contract
 part (e) passes. A3 is audited before A5.
 
-## Lot A claim A4 — (a)–(e)
+## Subject A claim A4 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -470,7 +470,7 @@ imprimitivity tensor product is not balanced.
 | Finite-to-infinite uniformity | The collision family is symbolic and valid; the component-defect universal is not supplied by a finite check. |
 | Consequence sentences | **Refuted proof surface:** “globally it leaves an infinite defect” does not follow from “not profinite diagonal.” |
 | Sequence inventory drift | **Finding:** the proof silently needs a second infinite component in the same open ray, not merely a nonzero component somewhere. |
-| Reproducibility notes | The page has no committed lot-A script; the independent collision/projection legs are recorded below. |
+| Reproducibility notes | The page has no committed subject-A script; the independent collision/projection legs are recorded below. |
 | Full verdict vocabulary | `refuted-as-stated`. |
 | Certified brackets | Not applicable. |
 | Decorative harness | Independent wrong-sign collision and nonproper-pattern mutations fail. |
@@ -524,7 +524,7 @@ hypothesis is a direct proof failure. Contract part (e) otherwise passes.
 **Candidate verdict: refuted-as-stated.** This refutes the pinned proof/package,
 not Collatz and not the three surviving reception mechanisms.
 
-## Lot A claim A5 — (a)–(e)
+## Subject A claim A5 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -594,7 +594,7 @@ promotion claim. Contract part (e) passes on that dual reading.
 
 **Candidate verdict: refutation-failed (conditional on L586).**
 
-## Lot A claim A6 — (a)–(e)
+## Subject A claim A6 — (a)–(e)
 
 ### (a) Restatement in my own words
 
@@ -621,7 +621,7 @@ component.
 | Finite-to-infinite uniformity | **Finding:** growth of runs for the three known \(3n-1\) atoms cannot establish the sign-blind \(T_c\) quantifier. |
 | Consequence sentences | **Finding:** “contradicting a disjoint infinite positive component” uses an object the stated hypothesis does not provide. |
 | Sequence inventory drift | **Finding:** “another nonzero cycle component” must be “another infinite component in the same open ray.” |
-| Reproducibility notes | No committed lot-A leg exists; the independent same-ray run leg is finite corroboration only. |
+| Reproducibility notes | No committed subject-A leg exists; the independent same-ray run leg is finite corroboration only. |
 | Full verdict vocabulary | `refuted-as-stated`. |
 | Certified brackets | Not applicable. |
 | Decorative harness | A deleted-run-end mutation and the \(T_{+1}\) one-run boundary make the finite checker falsifiable. |
@@ -677,7 +677,7 @@ surface. Contract part (e) otherwise passes.
 
 **Candidate verdict: refuted-as-stated.**
 
-## Lot A — disjoint reproduction leg
+## Subject A — disjoint reproduction leg
 
 The frozen a-adic directory contains only `_index.md`; no author program exists
 to rerun. The author's described route is symmetric windows through 6144,
@@ -711,11 +711,11 @@ proper-periodic projection assertion; \((2y+c)/3\) for the collision branch;
 and a deleted run end for the finite-run identity. Exact arithmetic is integers
 and `fractions.Fraction` only, with no floats.
 
-The rerun command and durable harness path are exactly those stated in the Lot
-B reproduction section; one `run_all.py` invocation runs both lots and prints
+The rerun command and durable harness path are exactly those stated in the Subject
+B reproduction section; one `run_all.py` invocation runs both subjects and prints
 one named pass/fail sentinel per leg.
 
-## Lot A — verdicts
+## Subject A — verdicts
 
 | Claim | Candidate verdict | Decisive disposition |
 |---|---|---|
@@ -750,8 +750,8 @@ one named pass/fail sentinel per leg.
 
 ## Verdict summary
 
-**Candidate outcome:** Lot B's whole L586 statement is
-**refutation-failed**. In lot A, A1, A2, A3, and conditional A5 are
+**Candidate outcome:** Subject B's whole L586 statement is
+**refutation-failed**. In subject A, A1, A2, A3, and conditional A5 are
 **refutation-failed**; A4 and A6 are **refuted-as-stated**. The two decisive
 errors have one generalized form: an opposite-ray component was allowed by the
 claim text but a same-ray component was consumed by the proof, silently
@@ -759,7 +759,7 @@ assuming the unresolved positive-component alternative away.
 
 The strongest non-decisive defects are also filed: L586's primary
 full-interface evidence overstates its negative tail-equivalence coverage and
-uses a hard-coded component mutation; lot A's advertised computations have no
+uses a hard-coded component mutation; subject A's advertised computations have no
 committed rerun artifact; and A2's final “coefficient” sentence has the wrong
 orientation sign. None of those three defects is used to inflate the decisive
 candidate verdicts.

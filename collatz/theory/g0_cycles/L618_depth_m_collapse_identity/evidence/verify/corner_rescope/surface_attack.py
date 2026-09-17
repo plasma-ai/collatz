@@ -172,7 +172,7 @@ def whole_clause_programs(repo_root: Path, paths: list[str]) -> list[str]:
                         "Leg E depth-2 and depth-3 closed forms",
                     )
                 ),
-                "pool-3 verifier no longer carries all four clause checks",
+                "earlier batch's verifier no longer carries all four clause checks",
             )
             eligible.append(path)
         else:
@@ -272,7 +272,7 @@ def run(args: argparse.Namespace) -> int:
             "same integers); a fourth, methodologically distinct check (exact rational\n"
             "elimination of the continuant from the \\((\\rho,D)\\) pairs) rides the\n"
             "evidence.",
-            "The author executable and the frozen pool verifier independently check\n"
+            "The author executable and the frozen batch verifier independently check\n"
             "the clauses; exact rational elimination also rides the author evidence.",
         )
         require(repaired_proof != proof, "provenance repair mutation did not apply")

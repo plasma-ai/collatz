@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 A published quantitative claim adjacent to G0 sits in the corpus
-library/_index.md unaudited: [[library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95; card
+library unaudited: [[library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95; card
 unread)]] and Neklyudov
 (arXiv:2106.11859; Results Math. 79:140, 2024;
 [[library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]]) associate a
@@ -45,7 +45,7 @@ expansiveness, the norm estimates, the cokernel computation, the
 sqrt-2 bound -- identical under the sign flip, with the index never
 computed a priori: the H^2 instrument re-encodes rather than prices
 the sign. That reading is author-recorded only, and it is exactly what
-the fresh-context audit below must confirm or break; the library/_index.md
+the fresh-context audit below must confirm or break; the library
 card's consumption status ("hook prospective, consumed nowhere")
 stands until the audit lands, and the card gets annotated with the
 verdict then.

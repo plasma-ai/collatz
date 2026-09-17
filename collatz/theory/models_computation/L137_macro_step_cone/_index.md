@@ -158,7 +158,7 @@ self-contained.
 
 **Standing.** Proved (see [_proof.md](_proof.md)): the exactness claim is prose,
 the grid decision is machine-checked with committed certificates. Holding at
-tier 1: an independent fresh-context refutation campaign re-ran the full 32-cell
+tier 1: an independent fresh-context refutation review re-ran the full 32-cell
 grid with its own encoder, exact Fraction simplex, and Farkas checker (all
 frozen before author contact) — every cell UNSAT with self-verified duals,
 including direct LP duals for both j%16 cells; cross-validated the encoders (row
@@ -168,7 +168,7 @@ re-derived the hand cores exactly, extracted the state tables by raw simulation
 on a 40x40 box, pressed the exactness and normalization clauses with planted-SAT
 and corrupted-dual controls in both directions, and ran an original 18-cell
 off-grid parameter extension (moduli coprime to the seeded set, both systems) —
-all UNSAT with verified duals. That campaign's j%16 duals and engine are
+all UNSAT with verified duals. That review's j%16 duals and engine are
 preserved verbatim under `evidence/verify/` as a frozen verify leg, re-run at
 the ceremonies that touch this claim (see the
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
@@ -192,10 +192,10 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved: exactness of the cone capture, and every seeded grid
   cell empty — 30 cells by on-disk Farkas dual, the j%16 pair by
   theorem (L139 Corollary S via L138); holding at tier 1
-  (independent fresh-context campaign, own encoder and exact
+  (independent fresh-context review, own encoder and exact
   simplex, all 32 cells UNSAT plus an 18-cell off-grid extension).
 - [x] Evidence green in both modes; the verifying j%16 duals and the
-  campaign engine preserved under `evidence/verify/` as a frozen
+  review engine preserved under `evidence/verify/` as a frozen
   verify leg (re-run at the ceremonies that touch this claim).
 - [x] Grid-count incident preserved and procedurally walled at
   [[research/models_computation/macro_step_cone_l137/doors/grid_count_honesty/_index|grid_count_honesty]]

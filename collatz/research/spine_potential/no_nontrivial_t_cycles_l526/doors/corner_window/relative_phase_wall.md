@@ -23,42 +23,38 @@ updated: 2026-07-31T10:40:54Z
 
 ***
 
-**Standing: reviewed whole under the corpus's refutation charge, with
-refutation failed; this research page asserts no claim tier.** The
-whole page — the determinant/containment argument, the strengthened
-epsilon certificate Delta > 2^(A-74) + 2^(A-100) with
-w < A - 100 closing the W6 non-wrapping crack, the Fourier
-normalization, and the (7,5) exemplar figures — survived an isolated
-fresh-context reviewer's refutation attempt whole (refutation-failed; the
-report re-established the load-bearing inequalities with a fourth log
-decomposition and exact rational tails, reproduced the 32,444
-signed-state triples / 31,939 residues / zero in-window residue count
-directly modulo the quoted prime by a different algorithm, and
-confirmed the modulus-fidelity sensitivity leg). The reviewer noted the
-older W6f evidence leg is insufficient IN ISOLATION — the strengthened
-certificate, separately stated on this page, is the load-bearing leg.
-Durable attribution: the reviewed page state is frozen pin
-`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the reviewer's report is
-retained at `evidence/verify/report.md` (its sections on this page) and
-its decisive harness at `evidence/verify/relative_phase_wall/audit.py`.
-The report moves no tier, and no grader's record is retained in this
-repository, so this page carries the verdict and no standing beyond it;
-a claim tier belongs to a claim page, and none has been minted for the
-wall's results.
-Evidence-coverage note: the retained harness's corner leg requires the
-avoid-side epsilon certificate that §7's count leans on as a pass
-condition but plants one control only, inflating the hit-side window
-exponent, and none that perturbs that certificate; a disjoint
-re-derivation of the certificate, adopted from the grader's countersign,
-is retained as the keeper leg
+**Standing: reviewed whole under the corpus's refutation charge, with refutation
+failed; this research page asserts no claim tier.** The whole page — the
+determinant/containment argument, the strengthened epsilon certificate Delta >
+2^(A-74) + 2^(A-100) with w < A - 100 closing the W6 non-wrapping crack, the
+Fourier normalization, and the (7,5) exemplar figures — survived an isolated
+fresh-context reviewer's refutation attempt whole (refutation-failed; the report
+re-established the load-bearing inequalities with a fourth log decomposition and
+exact rational tails, reproduced the 32,444 signed-state triples / 31,939
+residues / zero in-window residue count directly modulo the quoted prime by a
+different algorithm, and confirmed the modulus-fidelity sensitivity leg). The
+reviewer noted the older W6f evidence leg is insufficient IN ISOLATION — the
+strengthened certificate, separately stated on this page, is the load-bearing
+leg. Durable attribution: the reviewed page state is frozen pin
+`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the reviewer's report is retained at
+`evidence/verify/report.md` (its sections on this page) and its decisive harness
+at `evidence/verify/relative_phase_wall/audit.py`. The report moves no tier, and
+no grader's record is retained in this repository, so this page carries the
+verdict and no standing beyond it; a claim tier belongs to a claim page, and
+none has been minted for the wall's results. Evidence-coverage note: the
+retained harness's corner leg requires the avoid-side epsilon certificate that
+§7's count leans on as a pass condition but plants one control only, inflating
+the hit-side window exponent, and none that perturbs that certificate; a
+disjoint re-derivation of the certificate, adopted from the grader's
+countersign, is retained as the keeper leg
 `evidence/verify/relative_phase_wall_epsilon_keeper.py` (terminal
-`RPW_EPSILON_KEEPER_OK`, exit 0; discriminating control
-`--control eps73` exits 1).
-Rungs are stated per result below. Results 1–3 are the 2.15 ATTACK's,
-re-derived independently at CONVERGE; results 4–7 are CONVERGE's own
-extensions. Every result on this page is *elementary* — the value is
-that the demand's whole instrument family is closed exactly, at the
-corner's own constants, rather than heuristically at a toy prime.
+`RPW_EPSILON_KEEPER_OK`, exit 0; discriminating control `--control eps73` exits
+1). Rungs are stated per result below. Results 1–3 are the wall's original
+results, re-derived independently in `evidence/relative_phase_wall/`; results
+4–7 are that re-derivation's own extensions. Every result on this page is
+*elementary* — the value is that the demand's whole instrument family is closed
+exactly, at the corner's own constants, rather than heuristically at a toy
+prime.
 
 ## Setting
 
@@ -280,7 +276,7 @@ no descent certificate).
 ## 11. Evidence
 
 All engines live in `evidence/relative_phase_wall/` and are
-standard-library/_index.md only; `main.py` orchestrates the full battery into a
+standard library only; `main.py` orchestrates the full battery into a
 temporary directory and prints per-engine lines. Expected terminal
 line: `status=pass`.
 

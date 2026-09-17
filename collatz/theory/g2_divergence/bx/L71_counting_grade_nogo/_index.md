@@ -144,7 +144,7 @@ with it) and
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
 interface, Ax1-Ax3, and the derived Terras/Korec-type statistics
 named in (iii)). The claim holds at tier 1: an independent
-fresh-context refutation campaign -- statement fidelity against the
+fresh-context refutation review -- statement fidelity against the
 row (constants, uniform C2 = 2, quantifier order, the per-member
 constants discipline in (iii)), the two-line uniformity
 contradiction and the Abel-summation reduction (lower log density
@@ -156,7 +156,7 @@ construction prose alone, not L49's code, at m = 3, 4 on [1, 40000]:
 exact track partition and phi inverses, literal Ax-P, planted cycle
 verified, bad set by direct orbit simulation, C2 = 2 discrepancy
 checked at block-unaligned offsets with worst deviation 1.625) --
-failed to refute the claim. The campaign also discharged the flagged
+failed to refute the claim. The review also discharged the flagged
 L71<->L49 constants-reconciliation duty: the interface HOLDS as
 filed, with the row-level 1 - 1/m (here) vs 1 - 1/(2m) (L49) floor
 difference a genuine a-fortiori weakening declared on both pages,

@@ -30,7 +30,7 @@ This file first isolates the deterministic bijection.  It is deliberately
 stated before affine-root conditioning: raising the terminal coordinate moves
 the affine residue, so a later selected-density theorem must retain that
 transport as a separate covariance/current rather than identify the two root
-fibres.  In particular, the raw identity below is not by itself a selected
+fibers.  In particular, the raw identity below is not by itself a selected
 same-denominator overshoot estimate.
 -/
 

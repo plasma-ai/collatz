@@ -104,14 +104,14 @@ harness and RNG; p1_multiplicity_check.py — the completion-side
 constant on toy cells; lcm_waste_check.py — the Mertens waste
 table. Both batteries expect the terminal line RESULT: PASS.
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|verify/]]: Adopted keeper legs from non-author verification cycles of this
-door's pages — durable copies of verification evidence that
-otherwise rides only the verifiers' scratch: the pooled fresh-context
-verification's five-lot report of record, its disjoint Lot 2 audit legs, and
-relative_phase_wall_epsilon_keeper.py, which re-derives the
-avoid-side epsilon certificate by the root countersign's disjoint
-route (eps = 2^-74 + 2^-100), with its discriminating eps73 control
-that must exit 1.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|verify/]]:
+Adopted keeper legs from non-author verification cycles of this door's pages —
+durable copies of verification evidence that otherwise rides only the verifiers'
+scratch: the batch fresh-context verification's five-claim batch report of
+record, its disjoint Subject 2 audit legs, and
+relative_phase_wall_epsilon_keeper.py, which re-derives the avoid-side epsilon
+certificate by the root countersign's disjoint route (eps = 2^-74 + 2^-100),
+with its discriminating eps73 control that must exit 1.
 
 ***
 

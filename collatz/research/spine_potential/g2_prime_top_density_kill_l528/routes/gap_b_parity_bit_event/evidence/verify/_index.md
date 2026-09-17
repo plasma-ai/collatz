@@ -14,11 +14,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|pool8/]]: The GAP-B route's two lots of the sealed six-lot cycle at pin
-a2bc488a, adopted: lot (e)'s structurally disjoint reverse/high-bit
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|pool8/]]: The GAP-B route's two subjects of the sealed six-claim batch at pin
+a2bc488a, adopted: subject (e)'s structurally disjoint reverse/high-bit
 transfer attack — the 1,016-word, 6,152-row reverse enumeration
 behind the route's survival statement, with the position-22-versus-21
-discriminating witness — and lot (f)'s symbolic boundary and exact
+discriminating witness — and subject (f)'s symbolic boundary and exact
 ledger leg, which produced the counterexample to exact successor
 capital.
 

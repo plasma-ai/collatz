@@ -160,7 +160,7 @@ systems, and the capped-withholding determinization technique is
 standard transducer theory (AFS print the odometer's sequentiality — as
 a prose construction in §3.2.3 with Figure 3, not a numbered statement).
 Subject to independent literature audit (no cited text is held in
-`library/_index.md/` — a clause now stale for AFS, whose print is on the
+`library/` — a clause now stale for AFS, whose print is on the
 card above; Frougny–Klouda remains unheld), the new package here is the
 inverse terminal
 relation, uniqueness of the accepting split, odd-input exclusion after

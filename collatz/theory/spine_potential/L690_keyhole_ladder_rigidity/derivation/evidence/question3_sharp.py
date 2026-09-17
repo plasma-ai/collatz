@@ -12,7 +12,7 @@ seed v,
     2^{A_j} = Q_j D_j + S_j,   l_j = Q_j + (1 if r_j < S_j else 0)
 
 Call a rung TIGHT when Q_j = 1, equivalently 2^{A_j - 1} < D_j < 2^{A_j},
-equivalently ceil(2^{A_j}/D_j) = 2 -- the floor ATTACK's Question-3
+equivalently ceil(2^{A_j}/D_j) = 2 -- the floor derivation's Question-3
 proposition shows can never be 1.
 
 This program checks, with exact integer arithmetic and no third-party

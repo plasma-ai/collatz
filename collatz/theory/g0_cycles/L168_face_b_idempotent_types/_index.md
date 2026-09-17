@@ -132,7 +132,7 @@ doors: the surviving
 would move the verdict) and the
 [[research/g0_cycles/face_b_idempotent_types_l168/doors/congruence_skeleton/_index|congruence_skeleton]]
 (walled — sign-blind by the exact twin mirror). Holding at tier 1: an
-independent fresh-context refutation campaign — the statement re-implemented
+independent fresh-context refutation review — the statement re-implemented
 from its text alone and exhausted over ALL 2^L windows for L = 3..12,
 kappa = 3..min(L, 10), both maps (affine law, squaring data, characterization)
 with zero mismatches; the anchor facts recomputed at kappa = 3..12; an
@@ -140,7 +140,10 @@ independent multiplicity census of orbit(2^b - 1) to b = 512 meeting the bound
 exactly at kappa in {6, 8} including the vacuous b = 32 edge, with the
 twin-climb and predecessor grids and a kappa = 7 equality consistent with the
 zero-extra claim; and an independent kappa = 8 miner finding eps_8 as the only
-mined type, with both evidence modes exit 0 — failed to refute the claim.
+mined type, with both evidence modes exit 0 — failed to refute the claim. No
+record of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 **Statement provenance and reconciliation.** The registry row and
 the proof page agree on the claim; one correction from the source's
@@ -159,7 +162,7 @@ samples (window lengths capped at 40 and 104), descriptive beyond
 the proved bounds. No inherited label binds here — tiers are warranted
 by this tree alone, and this page's tier stands on its own
 re-derivation, green
-evidence, and the fresh-context refutation campaign recorded in
+evidence, and the fresh-context refutation review recorded in
 Standing.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
@@ -172,7 +175,7 @@ orbit-uniform strengthening refuted]].
 - [x] Formalization, the idempotency characterization, the anchor
   lemma (kappa >= 4), and the refutation of the orbit-uniform
   strengthening proved; evidence green.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (all 2^L windows exhausted for L = 3..12, both maps,
   zero mismatches).
 - [x]

@@ -31,6 +31,6 @@ actual attaining later anchor, the pd-anchor cap and block minimum, the
 canonical-witness facts and the accounting identity Q = 3D − 2·tau, the
 exact window product identity, the financing certificate, and the
 tail-floor form — with mutation controls that must fail (sign-site factor
-flipped, endpoint factor deleted, and kin). Standard library/_index.md only, exact
+flipped, endpoint factor deleted, and kin). Standard library only, exact
 integers, deterministic, about a minute. Exit 0 = the seams compose; any
 failure is a defect in this map, never in the cited rows.

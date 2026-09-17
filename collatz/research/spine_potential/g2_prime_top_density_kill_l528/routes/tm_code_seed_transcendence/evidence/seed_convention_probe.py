@@ -90,7 +90,7 @@ def main() -> int:
     for filename in ("main.py", "padic_mahler_instance.py"):
         shutil.copy2(SOURCE / filename, WORK / filename)
 
-    # One orchestration session, two filed drivers.
+    # One run, two filed drivers.
     drivers = {
         filename: run_driver(filename)
         for filename in ("main.py", "padic_mahler_instance.py")

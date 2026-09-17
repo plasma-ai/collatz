@@ -16,7 +16,7 @@ commands use the verifier harnesses at their current repository locations.
 
 ## Auditor and frozen subject
 
-- **Independent auditor:** the independent verification node, distinct from
+- **Independent auditor:** the independent reviewer, distinct from
   the authoring chain.
 - **Source branch:** the G0 author branch, frozen at the commit below.
 - **Pinned commit:** `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`.
@@ -41,7 +41,8 @@ commands use the verifier harnesses at their current repository locations.
 - **Frozen dependency surfaces consulted:** `math/lemmas.md`;
   `math/g0_cycles/L372_area1_shell/_proof.md` and the relevant checks in
   `evidence/main.py`; and the L328 ledger statement. The governing report
-  contract was read from `wiki/nodes/verify.md` at the same pin.
+  contract was read from `wiki/nodes/verify.md` at the same pin (the review
+  contract of that time; its surviving law is `wiki/verification.md`).
 - **Read method:** the files above were extracted from the pinned commit with
   `git archive 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa ... | tar -xf ...`. No
   claim or proof was read from an author's working tree.

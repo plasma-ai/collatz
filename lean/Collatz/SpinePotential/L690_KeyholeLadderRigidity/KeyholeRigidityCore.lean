@@ -3,12 +3,16 @@ import Mathlib
 /-!
 # The finite core of keyhole ladder rigidity
 
-Kernel content for the `keyhole_ladder_rigidity` lead's upgrade item 2 (its own
-"natural first kernel target on this surface, and an iff-shaped one").
+Kernel core of claim L690 (keyhole ladder rigidity), whose card is
+`collatz/theory/spine_potential/L690_keyhole_ladder_rigidity`.  This is a
+fragment landing in `namespace Collatz.KeyholeRigidity`, not a claim surface:
+it proves the two single-rung results below, while Lemma 1 (the single-rung
+fiber) and Theorem 2 (ladder rigidity) of the filed statement remain
+prose-side, on the card and in its derivation package.
 
 Everything here is a single rung, stated over `ℕ` with no 2-adic machinery: the
 rung is a modulus `2 ^ A` and an odd conductor `D` with `1 < D < 2 ^ A` (on the
-lead's ladder `D = |2 ^ A - 3 ^ K|`).  Two results:
+card's ladder `D = |2 ^ A - 3 ^ K|`).  Two results:
 
 * `res_zero_eq_res_one` — the **universal adjacent collision**: the seeds `0`
   and `1` both carry residue `0` at every admissible rung, so no ladder makes

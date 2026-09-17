@@ -15,7 +15,7 @@ affine phi(y) = (3^O y + c_w)/2^L, so consecutive differences satisfy
 D_{m+1} = (3^O/2^L) D_m, hence D_m = (3^O/2^L)^{m-1} D_1.  All D_m are
 integers and 3 is odd, so 2^{L(j-1)} | D_1.
 
-Corpus standing (swept live, this session): the MECHANISM is filed and proved
+Corpus standing (read from the live ledger): the MECHANISM is filed and proved
 -- L11(3) (divergent orbits have aperiodic parity words; an eventually periodic
 word with an expanding block is realized by NO positive orbit; tier 1) and L35
 (the 2-adic valuation drop along a repeated affine block, "the template for

@@ -134,7 +134,7 @@ and it is part of this record.  The whole row therefore holds at tier 1.
 - [x] Enemy form, actual-short-mass strengthening, log-weighted consequence,
   closing cap, and capacity-honesty leg are present.
 - [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the campaign recorded above.
+  whole row survived the review recorded above.
 - [x] The consumed premises L343 and L533(a) both stand at tier 1, so the
   whole row is promoted; tier 1 is the standing this tree warrants.
 

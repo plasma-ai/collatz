@@ -8,9 +8,11 @@ desc: |
   width, the ceiling theorem killing per-letter Collatz-Wielandt
   certificates, and exact-rational CW brackets h_2..h_6 at n = 1200
   -- residual: the middle-band wedge. Author-recorded; caveats stated.
+tags: []
+sources: []
 status: dormant
 created: 2026-07-24T11:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band

@@ -137,7 +137,7 @@ door). Clearing the cell's entire habitable window would close
 m = 92 under the hypotheses of L230's window reduction; the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window]]
 door records the scale gap.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 every consumed constant rebuilt bit-for-bit by a different algorithm,
 the census recounted exactly at three rungs with independent code, the
 2^50 slice re-killed by an independent exact-Fraction engine with exact
@@ -145,14 +145,17 @@ match, and small-cell ground-truth legs -- failed to refute the claim.
 The tier stands on that live re-certification perimeter; the 2^58 kill
 record itself (1,042,488,102 candidates, zero survivors, max depth 251)
 is a pinned machine record, re-derived in discipline but not
-re-executed, and the page's boundary language keeps 2^60 unpromoted.
+re-executed, and the page's boundary language keeps 2^60 unpromoted. No
+record of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 **Estate note.** The old corpus's registry row L361 (the floor-adic
 pinch mechanism) is absorbed by this page's content; the old id is
 retired, not refiled.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim in the night-armada front at the corner cell itself: the
+claim in the exclusion front at the corner cell itself: the
 certified integer census clearing the bottom 2^58 of the one
 window the W92* crown leaves open]].
 

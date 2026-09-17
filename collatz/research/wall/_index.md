@@ -112,4 +112,8 @@ mirror calculus, and the diagonal exact-mu form.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The wall collection asks which method classes cannot separate 3n+1 from its 3n-1
+twin and what a resolving argument must consume of the +1. Its families state
+the wall place by place, in chain formats, drift floors, the windowed format and
+the 2-adic foundations; the live doors are the +1 strip floor and the
+uniform-in-r chain mechanism.

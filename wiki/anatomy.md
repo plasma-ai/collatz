@@ -131,7 +131,7 @@ canonical proof is a judgment call; alternates live as supporting pages.
 
 Research pages are free-form. Their useful content is the idea, its mathematical
 support, the obstruction or gap, and what would resolve it. They need no fixed
-headings, mandatory roadmap, promotion ladder, or campaign authorization. Review
+headings, mandatory roadmap, promotion ladder, or harness authorization. Review
 an idea for mathematical value and search existing material before adding it;
 raw brainstorming transcripts and chronological work diaries stay in scratch. If
 an idea is already ruled out, sharpen or extend the existing obstruction instead
@@ -141,9 +141,9 @@ of creating a duplicate page.
 a developed approach, or a way into a target. Existing folders with those names
 may be retained for navigation. They are not required stages, and a funded or
 unfunded assignment never changes the mathematical category of an approach.
-Existing `open`/`dead` and `open`/`walled`/`dormant` status words can remain as
-compact descriptions; no research page needs that taxonomy. Conditionality and
-convention sensitivity belong in the prose.
+Existing `open`/`dead`, `open`/`walled`/`dormant`, and `complete` status words
+can remain as compact descriptions; no research page needs that taxonomy.
+Conditionality and convention sensitivity belong in the prose.
 
 A dead end states its obstruction precisely enough to prevent rediscovery and,
 where appropriate, the condition that would justify reopening. Distinguish a
@@ -401,4 +401,8 @@ shared text above; a sentence that differs from the shared text says that it
 governs here.
 
 The mathematical areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
-`models_computation`, and `spine_potential`.
+`models_computation`, and `spine_potential`. Before commit 44fe37a5 the same
+areas lived under `math/<area>/`, theory and research together; a retained
+report or leg cites paths as they stood at the revision it names, so its `math/`
+paths resolve at that revision (`git show <rev>:<path>`), not in the current
+tree.

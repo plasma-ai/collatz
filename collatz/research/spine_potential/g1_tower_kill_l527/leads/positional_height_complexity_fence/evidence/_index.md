@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T20:28:07Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence
@@ -24,8 +24,6 @@ updated: 2026-09-17T09:33:17Z
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/fhi_main.py|fhi_main.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/main.py|main.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/requirements.lock|requirements.lock]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/slope_floor_probe.py|slope_floor_probe.py]]: ...
 
@@ -42,6 +40,7 @@ putting every i >= 58 ratio above 19/10. Named red input
 
 ***
 
+Standard library only (Python 3.11 or later); no third-party dependency.
 Run from this directory:
 
 ```sh

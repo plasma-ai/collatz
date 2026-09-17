@@ -127,4 +127,7 @@ sub-geometric. The lead notes that the G2 endpoint
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The d2_d3 strata are two closed doors of wallb. Door 2 asked whether a window
+length growing with the start defeats the fixed-template no-decrease kill, and
+door 3 whether vanishing or shaped decrease schedules reopen the class; neither
+does. The chain ledger survives as a kill mechanism.

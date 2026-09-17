@@ -141,7 +141,7 @@ first-crossing predicate, root, label, weight, and denominator.
 
 Every incidence decodes to an odd natural Syracuse source following the
 stored word to the unchanged root and satisfying the checked fixed-aspect
-physical-shell inequalities.  Source-fibre aggregation remains separate.
+physical-shell inequalities.  Source-fiber aggregation remains separate.
 -/
 
 namespace Collatz.L715

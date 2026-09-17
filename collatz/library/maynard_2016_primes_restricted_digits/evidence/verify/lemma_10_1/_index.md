@@ -49,18 +49,15 @@ card](../../../_index.md); the reviewer rendered and read only its PDF pages 1,
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The [report](assets/REPORT.md.txt) and [source
 map](assets/SOURCE_MAP.md.txt) are the reviewer's documents; their comparison
-rows, excerpt ranges, reading scope and findings are unchanged. Under convention
-9 the following were taken out: per-file digests; byte counts and Git blob ids
-of repository files, manifests and slices; the inventories of the reviewer's own
-deployment files; the reviewer's deployment identifiers, so that the reviewer is
-named by role and model only; and the passages recording the reviewer's
-operating context and delivery state, which `wiki/verification.md` excludes from
-the durable record. The sentences that described the delivered input copies,
-page images, helpers and records as retained were put in the past tense, so that
-they describe the original return. The source map's tables name the mathematical
-inputs and the holding-policy excerpt (`collatz/library/_index.md` lines
-971–1014); the reviewer also read, at that commit and in full, `README.md`,
-`AGENTS.md`, `wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md` and
+rows, excerpt ranges, reading scope and findings are unchanged. Both were
+reduced under convention 9 to their subject, independence facts and findings,
+with the reviewer named by role and model only; the sentences that described the
+delivered copies, page images, helpers and records as retained were put in the
+past tense, so that they describe the original return. The source map's tables
+name the mathematical inputs and the holding-policy excerpt
+(`collatz/library/_index.md` lines 971–1014); the reviewer also read, at that
+commit and in full, `README.md`, `AGENTS.md`, `wiki/anatomy.md`,
+`wiki/verification.md`, `campaign/AGENTS.md` and
 `campaign/guides/verification.md`. The report describes the return the reviewer
 delivered (its keeper inputs, reading record, page images and rendering helper);
 that return is not kept, and the subject pages above and the held PDF are what

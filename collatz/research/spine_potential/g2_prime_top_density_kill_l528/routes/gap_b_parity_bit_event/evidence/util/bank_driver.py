@@ -329,7 +329,6 @@ def t9_tree(audit: Audit, depth: int, sample_every: int, width_cap: int) -> dict
 
 def run(args: argparse.Namespace, audit: Audit) -> dict[str, object]:
     return {
-        "stamp": "126.1",
         "driver": "fresh recovered-product bank",
         "D1": d1_prefix_tree(audit, args.full_depth),
         "D3_budget": budget_rows(audit, args.full_depth),
@@ -362,13 +361,13 @@ def main() -> int:
         print(f"BANK PASS: checks={audit.checks}; mutations={len(audit.witnesses)}")
         return 0
     except MutationFired as exc:
-        payload = {"stamp": "126.1", "result": "MUTATION_FIRED", "mutation": args.mutation, "failure": str(exc)}
+        payload = {"result": "MUTATION_FIRED", "mutation": args.mutation, "failure": str(exc)}
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
         print(str(exc))
         return 1
     except Exception as exc:
-        payload = {"stamp": "126.1", "result": "FAIL", "mutation": args.mutation, "failure": repr(exc)}
+        payload = {"result": "FAIL", "mutation": args.mutation, "failure": repr(exc)}
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
         print(f"BANK FAIL: {exc}")

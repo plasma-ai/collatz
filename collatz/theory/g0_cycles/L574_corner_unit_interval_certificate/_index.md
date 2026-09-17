@@ -201,7 +201,7 @@ no independent tier is asserted.
   mutation, the Theorem-G check count is corrected to 24, and the
   candidate-fence clause distinguishes the exact threshold s_2>=139
   from the sufficient staircase value P_2=150.
-- [x] The pooled fresh-context verification (report of record at
+- [x] The batch fresh-context verification (report of record at
   `evidence/verify/report.md`): refuted-as-stated on two
   sentences — the predecessor _refutation.md's "below 2^30"
   parenthetical (exact floor 221648310657874607 > 2^57; the needed
@@ -213,7 +213,7 @@ no independent tier is asserted.
   same batch. Keeper harness: evidence/verify/ (the reviewer's
   frozen-pin instrument; NOTE its main.py requires --repo-root and
   --out-dir explicitly).
-- [x] The later pooled corner re-verification returned:
+- [x] The later batch corner re-verification returned:
   REFUTED-AS-STATED (its L574 section,
   `evidence/verify/corner_rescope_report.md`) —
   "The repaired rational floor, exact Theorem-G threshold 139,

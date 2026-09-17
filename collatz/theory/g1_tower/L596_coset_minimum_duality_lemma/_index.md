@@ -105,14 +105,14 @@ replays the hop `(6, 663, 1, 12, 59)` on the actual shortcut-T orbit with
 THEOREM U checked at the hop and the run law at every odd step, and runs
 the two-sign check with both next-modulus exclusions and the exact floor
 form's genuine iff on a small anchor stream. Deterministic, standard
-library/_index.md only, under a second.
+library only, under a second.
 
 ## Current standing
 
 Proved as repaired, tier 0 — the tier-1 mark came off at the second
 independent cycle and stays off; the statement above is the repaired
 statement, and the refuted verdict attaches to the pre-repair statement
-only. A second fresh-context adversarial pass (a pooled pass
+only. A second fresh-context adversarial pass (a batch pass
 structurally disjoint from the first
 cycle's vehicle) refuted the PRE-REPAIR statement on three surface defects,
 each re-verified arithmetically at grading: (1) the parenthetical "its
@@ -147,9 +147,9 @@ second cycle did not repeat, never to the three clauses above.
 First cycle: the pinned statement survived an independent
 fresh-context adversarial verification charged to refute it — an isolated
 fresh-context pass reading only bytes extracted by `git archive` from pin
-`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, with an empty subscription
-table and a sealed inbox from orientation to filing, sharing no code with
-the author leg. Its verdict is refutation-failed: the face condition
+`70354aa19b6aa4987e52373e1a79f5f6dce4df49`, isolated from the author from
+orientation to filing and sharing no code with the author leg. Its verdict
+is refutation-failed: the face condition
 matches the evidence once the unmodulated `g ≡ 1` is read as identity
 notation (constantly one, exactly the evidence's branch — the parity
 reading was attacked and rejected), all three transport prohibitions are

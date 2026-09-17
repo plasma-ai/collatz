@@ -108,7 +108,7 @@ witness and steering-rigidity consequence live on
 (a), so level-2 certificates do not bind W_h and the sub-density
 bracket here contradicts nothing there.
 
-The claim holds at tier 1: an independent fresh-context refutation campaign
+The claim holds at tier 1: an independent fresh-context refutation review
 matched the filed statement to the registry row (two faithful glosses verified
 against source, the corrected depends_on enumeration exact); re-derived the
 construction hostilely (the odd-children family and eps classes from scratch,
@@ -123,7 +123,7 @@ integers at every count-jump point to 2e6 -- a region the primary evidence never
 exercises -- and closure of the untested h = 3 / level-2 quantifiers) that
 failed to refute the claim. One display repair is folded in
 [_proof.md](_proof.md) (the lower-half base-range chain carried a spurious
-factor 2); the campaign's harness is preserved verbatim as
+factor 2); the review's harness is preserved verbatim as
 [[theory/g2_divergence/realization/L87_full_window_subtree/evidence/verify/_index|verify]]
 evidence.
 

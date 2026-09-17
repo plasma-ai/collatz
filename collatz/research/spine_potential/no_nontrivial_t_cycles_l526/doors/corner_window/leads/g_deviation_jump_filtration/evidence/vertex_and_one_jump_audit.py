@@ -134,7 +134,7 @@ check("proxy satisfies exactly the slope/threshold hypotheses used by the proof"
 
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output")
 out.mkdir(parents=True, exist_ok=True)
-report = {"stamp": "121.3", "rows": rows, "proxy": proxy_rows,
+report = {"rows": rows, "proxy": proxy_rows,
           "checks": checks, "failures": failures,
           "status": "pass" if failures == 0 else "fail"}
 (out/"adversarial-report.json").write_text(json.dumps(report, indent=2, sort_keys=True)+"\n")

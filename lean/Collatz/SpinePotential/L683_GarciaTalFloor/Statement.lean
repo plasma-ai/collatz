@@ -1,6 +1,6 @@
 /-
-Collatz/SpinePotential/L683_GarciaTalFloor/Statement.lean -- candidate
-statement surface for L683 (the Garcia--Tal FLOOR).
+Collatz/SpinePotential/L683_GarciaTalFloor/Statement.lean -- the
+statement of claim L683 (the Garcia--Tal FLOOR).
 
 Wiki claim: collatz/theory/spine_potential/L683_garcia_tal_floor.
 

@@ -136,8 +136,8 @@ L169 as the kernel identity of its record calculus: the exact window
 dependence that turns per-position residue measurements into a cocycle
 over the letter process, p-generically across three drivers]].
 
-**Standing addendum (verification campaign).** The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the statement verified against
+**Standing addendum (verification pass).** The claim holds at tier 1: an
+independent fresh-context refutation review -- the statement verified against
 the row of record; the proof re-derived by hand BEFORE reading the filed pages
 (the telescoped identity induction, the mod-p^j truncation, the unit division,
 the recursion as reduced defining relation, the washout as homogeneous solution,
@@ -152,7 +152,7 @@ an original fresh-implementation attack sharing no code with the evidence --
 up to 40 stressing the 2^{-gap} inverses far beyond natural sizes, and abstract
 letter words with no integers behind them confirming the clause-(c)
 well-definedness reading -- failed to refute the claim, with zero precision
-findings. The campaign's harness is preserved verbatim as
+findings. The review's harness is preserved verbatim as
 [[theory/g2_divergence/div/L169_index_fixed_record_identity/evidence/verify/_index|verify]]
 evidence.
 

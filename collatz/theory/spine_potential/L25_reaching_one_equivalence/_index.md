@@ -61,7 +61,7 @@ a three-way reach-1 witness with honest horizons.
 [_proof.md](_proof.md); the certificate-transfer corollary composes with
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]], whose schema it
 instantiates at (Z_{>=1}, T, 1) and (odd Z_{>=1}, Syr, 1). The claim holds
-at tier 2: an independent fresh-context refutation campaign -- re-derivation
+at tier 2: an independent fresh-context refutation review -- re-derivation
 of both inductions, identity fuzzing far beyond the evidence bounds,
 step-count bookkeeping laws, and a high-valuation corner family -- failed to
 refute it, and surfaced only precision repairs absorbed into the proof
@@ -97,5 +97,5 @@ and nothing outstanding on the card.
   audit (revision, scope, verdict) is retained in this repository; the
   tier rests on this card's assertion until a record is filed under
   `evidence/verify/` or the tier is revised.
-- [x] The campaign's precision repairs are disclosed and absorbed into
+- [x] The review's precision repairs are disclosed and absorbed into
   the proof page's case split and remark guard.

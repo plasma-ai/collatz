@@ -140,11 +140,14 @@ certificate) enters, so the sweep description "every ladder rung
 k <= 10^5" is self-contained here. The open sharpening is the
 x_min = x_0 observation above; nothing downstream in this cluster
 consumes it.
-Holding at tier 1: an independent fresh-context refutation campaign -- a
+Holding at tier 1: an independent fresh-context refutation review -- a
 fully independent pipeline (own theta enclosure, CF ladder, closed-form
 R_k realization, exact k-th-power legs to k <= 971) and a rotation probe
 confirming the base-point qualifier has teeth -- failed to refute the
-claim.
+claim. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the octave law pinning rung-word
@@ -157,7 +160,7 @@ floor test it supports]].
   35 rungs k <= 10^5, strict rational comparisons on the safe side of
   certified enclosures.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (a fully independent pipeline, a rotation probe confirming
+  review (a fully independent pipeline, a rotation probe confirming
   the base-point qualifier) failed to refute.
 - [x] The k = 29 non-claim guarded explicitly: the element multiset is
   grid-close but not provably grid-ordered.

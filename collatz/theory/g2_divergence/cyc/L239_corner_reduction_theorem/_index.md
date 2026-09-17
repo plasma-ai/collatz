@@ -117,7 +117,7 @@ derives]]. The citation swap this paragraph fences is therefore
 available: the section-2 lemmas can be swapped for citations without
 touching the theorem. The swap is not yet an upgrade -- the wall rows
 stand author-recorded (tier 0) while section 2 survived this claim's
-tier-1 refutation campaign, so the self-contained derivation currently
+tier-1 refutation review, so the self-contained derivation currently
 carries the stronger warrant.
 
 **Honesty: reduction only, and depth-blind.** Nothing here excludes
@@ -168,7 +168,7 @@ exclusion. The 1-bit conditional sharpening at the wedge-hybrid window
 is [[theory/g2_divergence/cyc/L240_one_bit_window_form/_index|L240]] (one-bit
 window form), which cites this claim as its base.
 
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 fidelity verified against the row of record; every load-bearing step re-derived
 by hand (the W1-W6 engine lemmas including the v_0 = 1 rotation arithmetic, the
 C5 climb-product ceiling, all four Part-I equivalences with the (c)-form
@@ -185,7 +185,7 @@ ORIGINAL end-to-end set-equality test of the Theorem E* iff chain at toy cells
 (which no filed leg runs), empirical Part-II threshold forcing with real
 sub-threshold drift observed and forced to zero at the ceiling, and an own twin
 walker with the exhaustive 3n-1 minima sweep -- failed to refute the claim, with
-zero precision findings. The campaign's harness is preserved verbatim as
+zero precision findings. The review's harness is preserved verbatim as
 [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/_index|verify]]
 evidence.
 
@@ -204,9 +204,9 @@ evidence.
    and near-return classification)]], so the fenced citation-only
    exchange of the _proof.md section-2 lemmas is executable, theorem
    untouched. Sequence it with the wall rows' tier ladder: both list
-   their verification campaigns as open, and this page's section-2
+   their verification passes as open, and this page's section-2
    re-derivation plus the 510-word exact battery are ready replay
-   material for those campaigns -- do not trade a tier-1-audited
+   material for those passes -- do not trade a tier-1-audited
    derivation for tier-0 citations before the rows catch up.
 2. Before any general-m family of these reductions is minted, walk
    [[research/g2_divergence/cyc/corner_reduction_theorem_l239/doors/attack_general_m_fence/_index|attack_general_m_fence]]:

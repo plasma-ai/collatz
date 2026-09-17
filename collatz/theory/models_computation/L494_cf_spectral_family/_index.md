@@ -142,7 +142,7 @@ lemmas, not by the finite sweep; see [_proof.md](_proof.md).
 lemmas -- exact CF digit extraction, compression domination, the weighted-norm
 envelope identity, and Sturm-plus-Perron-Frobenius isolation -- with all
 arithmetic reduced to integer comparisons. Machine evidence green in quick and
-full modes. Holding at tier 1: an independent fresh-context campaign re-derived
+full modes. Holding at tier 1: an independent fresh-context review re-derived
 the CF digits by its own power-comparison state machine and the
 best-approximation re-characterization by exact multiplicative distance,
 recomputed every characteristic polynomial by Berkowitz (a third route against
@@ -163,7 +163,7 @@ this tree.
 - [x] Proved: exact CF convergents, per-cell Perron data (monic integer
   chi, Sturm-isolated dominant root, certified primitivity), the exactly
   rational all-heights envelope R(p,q), and slope-only dependence.
-- [x] Tier 1: an independent campaign recomputed every characteristic
+- [x] Tier 1: an independent review recomputed every characteristic
   polynomial by a third route, extended all clauses to the next
   convergents 53/84 and 28/65, and certified chi squarefree at every
   statement cell; its precision note is folded at source.

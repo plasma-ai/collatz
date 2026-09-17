@@ -53,7 +53,7 @@ Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 ```
 
 `lean/scripts/gate.sh` is the complete Lean gate: `lake build`,
-`lake exe audit --check`, and the refusal-test stamp validation;
+`lake exe audit --check`, and the self-test stamp validation;
 `collatz gate --lean` runs the same script.
 
 The three wiki roots are `collatz/`, `wiki/`, and `campaign/guides/`. After
@@ -123,7 +123,7 @@ gate executes it.
 6. **Gates before commits.** Wiki update and lint must be clean on all three
    roots; tools tests, ledger freshness, reference checks, display checks, and
    pre-commit must pass. Lean changes require the complete Lean gate: build,
-   axiom audit, and refusal-test stamp validation (`lean/scripts/gate.sh`). Use
+   axiom audit, and self-test stamp validation (`lean/scripts/gate.sh`). Use
    `collatz gate --lean` for the full battery.
 7. **Claim IDs.** `L<n>` IDs are immutable and never reused. Coordinate new
    allocations with the maintainers before parallel work; uniqueness is checked

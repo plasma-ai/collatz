@@ -7,9 +7,11 @@ desc: >
   theta < 1/2; candidate proof after two audit repairs, with the
   certified mu-oracle swap and theta = 2/5 collision table delivered
   exact and the door-side scope priced.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T00:44:42Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill

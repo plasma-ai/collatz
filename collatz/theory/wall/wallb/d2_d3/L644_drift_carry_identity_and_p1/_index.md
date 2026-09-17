@@ -163,7 +163,7 @@ adversarial verification. This claim is the P+ arm's instrument and
 the corridor fence for L247's F-a door; the door page carries the
 consequences (the P+ arm section and the location form).
 
-FRAGMENT-SURVIVAL NOTE. A pooled fresh-context verification
+FRAGMENT-SURVIVAL NOTE. A batch fresh-context verification
 independently rederived (I),
 P1/C1, the event-side carry identities, and the stated local
 clauses on 55 genuine first events. The repaired L645 row changes
@@ -175,7 +175,7 @@ The refuted sqrt-composition remains dead. This repair is
 author-recorded and does not replace the owed fresh whole-row
 verification.
 
-CONSUMPTION-EXPOSURE NOTE. The pooled fresh-context audit of L645
+CONSUMPTION-EXPOSURE NOTE. The batch fresh-context audit of L645
 rules that its
 T8'(iv) word-only quarter-cut and its stated negative-arm identity
 consume L644(I) LOAD-BEARING at this row's tier-0, author-recorded

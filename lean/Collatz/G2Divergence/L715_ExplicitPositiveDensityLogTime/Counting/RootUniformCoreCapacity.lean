@@ -215,7 +215,7 @@ def forwardCoreHistogram
       ((U.forwardIterate cap n).state.root z : ZMod (3 ^ q)) = y),
     (U.forwardIterate cap n).state.outerWeight z
 
-/-- Group covering preserves the original owner and source/word fibres. -/
+/-- Group covering preserves the original owner and source/word fibers. -/
 theorem forwardCoreHistogram_le_sum_groups
     (U : NDGeom2ShiftedWideSymmetricRootSideUniformFloorState)
     (cap width : ℕ → ℕ) (n q : ℕ) (y : ZMod (3 ^ q)) :

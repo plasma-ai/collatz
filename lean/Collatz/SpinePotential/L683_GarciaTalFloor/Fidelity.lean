@@ -1,6 +1,6 @@
 /-
-Collatz/SpinePotential/L683_GarciaTalFloor/Fidelity.lean -- candidate
-statement-correspondence pins for L683.
+Collatz/SpinePotential/L683_GarciaTalFloor/Fidelity.lean --
+statement-correspondence pins for claim L683.
 
 The inline restatement below was transcribed from the live L683 ledger row and
 claim page, not from `Statement.lean`.  Definition pins expose every piece of

@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/pd_anchor_recurrence.py|pd_anchor_recurrence.py]]: ...
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: The keeper harness of the independent verification pass whose
 adversarial pass adjudicated the pre-repair statement
 refuted-as-stated -- seed 27 gives a hop satisfying reset and carry
 simultaneously -- while the anchor formulas, hop identity, and
@@ -48,7 +48,7 @@ that cannot fail proves nothing, so a control that does not fail turns the whole
 run red. A `domain_nonempty` guard additionally refuses to report a pass on a
 sweep that did no work.
 
-Standard library/_index.md only, integers only, no floating point, deterministic, about a
+Standard library only, integers only, no floating point, deterministic, about a
 second. Exit 0 iff every check passes and every control fails as designed. The
 probe cannot seek the falsifier that matters -- a divergent orbit -- and supports
 no asymptotic claim; it exists so that a wrong recursion is never built on.

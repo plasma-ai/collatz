@@ -130,7 +130,7 @@ status: proved
 tier: 0
 depends_on: [L577, L578, L600, L601, L379, L30, L34]
 created: 2026-07-30T11:04:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L614_supply_side_positional_saturation
@@ -152,14 +152,14 @@ arithmetic, the bank direction — recovered from the raw parity word)
 on five word/floor cases over both rays, the clause-(d) certificates
 with their exact thresholds, and six negative controls that must fire.
 
-[[theory/g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]]: A steward-filed, UNGRADED verdict on this card: refuted-as-stated —
+[[theory/g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]]: A reviewer-filed, not graded verdict on this card: refuted-as-stated —
 COROLLARY 1 and 2 make an invalid 2-adic finite-prefix-to-integer
 transfer, the final author gate reads stale cached summaries (three
 false-leaf mutations stay PASS), and the L600/L601
 consumptions fail the dependency contract. Clauses (a)-(e) survived
-whole. No tier move; steward-filed standing only. FLAG for the area
-owner: the refuted corollaries are card content; any statement
-repair is the owner's, never this record's.
+whole. No tier move; reviewer-filed standing only. The refuted
+corollaries are card content; any statement repair belongs to the
+author, never to this record.
 
 ***
 

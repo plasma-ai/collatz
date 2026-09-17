@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Disjoint verifier legs for lot 2, the relative-phase wall.
+"""Disjoint verifier legs for subject 2, the relative-phase wall.
 
 The author engines use direct congruence/covolume arguments, site-first orbit
 enumeration with a signed-state compression, and floating Fourier models beside

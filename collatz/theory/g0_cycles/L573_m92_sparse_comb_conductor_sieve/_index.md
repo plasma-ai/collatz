@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -95,7 +95,7 @@ nonintegrality theorem is untouched.
 p = 17218217, all 337650 exception-class certificates, the class
 table's expected-digest exit gate, the 25 base floors from a 400-bit
 directed-series sandwich, the r >= 145 tail guard, the exact family
-counts, the saturation and twin-cell controls, the docket coverage
+counts, the saturation and twin-cell controls, the assignment coverage
 arithmetic reconciled against L370, and the predecessor witness
 (h,t,r) = (2,2,16) checked nonexceptional, non-enclosed, and
 nonintegral mod the conductor prime.
@@ -158,7 +158,7 @@ point]], the setting the statement fixes.
 **How to verify.** Walk [_proof.md](_proof.md) (four steps: word
 shape, exact location, conductor reduction, exceptional emptying).
 Then run the machine leg: `python3 evidence/main.py` (~30 s, standard
-library/_index.md only; writes its recorded tables to `evidence/output/`). Exit
+library only; writes its recorded tables to `evidence/output/`). Exit
 0 = every certificate, count, control, and exact inequality passes,
 including the generated class table's expected digest, row count, and
 header, the saturation fixture (all 35 words at (K,A) = (5,8) fail
@@ -192,14 +192,14 @@ the open act; no independent tier is asserted.
   progressions (r >= 154), candidate relevance consumes L575's
   repaired fence, the predecessor witness is an executed regression,
   and the generated class-table digest is exit-determining.
-- [x] The pooled fresh-context verification (report of record at
+- [x] The batch fresh-context verification (report of record at
   `evidence/verify/report.md`): refuted-as-stated on the
   proof-method sentence (_proof.md:65, "exhaustive log table" vs the
   actual prime-cofactor exponent certificate); repaired in place. The
   conductor sieve's mathematics survived all attacks; part (e)'s batch
   reading clears with L575's repair in the same batch. Keeper harness:
   evidence/verify/ (the reviewer's frozen-pin instrument).
-- [x] The later pooled corner re-verification returned:
+- [x] The later batch corner re-verification returned:
   REFUTED-AS-STATED (its L573 section,
   `evidence/verify/corner_rescope_report.md`) —
   "The repaired proof-method sentence matches the frozen code, and

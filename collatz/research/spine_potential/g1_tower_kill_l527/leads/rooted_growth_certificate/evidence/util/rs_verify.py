@@ -254,7 +254,7 @@ def main():
         results.append(out); all_ok &= ok
 
     with open(args.output, "w") as f:
-        json.dump({"stamp": "72.4-resolve", "all_ok": all_ok,
+        json.dump({"all_ok": all_ok,
                    "results": results}, f, indent=1, default=str)
     print(f"RESULT: {'ALL OK' if all_ok else 'MISMATCHES PRESENT'} report={args.output}")
     sys.exit(0 if all_ok else 1)

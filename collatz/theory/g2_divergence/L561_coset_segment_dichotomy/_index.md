@@ -162,9 +162,9 @@ a frontmatter convention.
 the isolated fresh-context verifier (label `verify_l561`) against the whole
 five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The verifier was charged to
-refute; it read only bytes extracted from that pin by `git archive`, held an
-empty subscription table and an empty inbox from first orientation to filing,
-and shared no code with the author leg.  Its verdict is **refutation-failed**:
+refute; it read only bytes extracted from that pin by `git archive`, was
+isolated from the author from first orientation to filing, and shared no code
+with the author leg.  Its verdict is **refutation-failed**:
 no counterexample and no proof gap.  Its own strongest attack reversed the
 duality — reconstructing \(M\) from the dyadic side alone, by extended Euclid
 on \((3^n,2^e)\) with no reference to \(M\), at every position of every full

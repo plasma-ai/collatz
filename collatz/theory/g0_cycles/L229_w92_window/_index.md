@@ -140,7 +140,7 @@ window, and the floor raise that would empty it]].
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation campaign -- a quantitative window attack
+fresh-context refutation review -- a quantitative window attack
 certifying the lower end 3.74500056e21 in both rounding directions, X*
 re-derived exactly, the true 12.15% premise margin, the closure-chain gaps,
 and the m2 = 90 branch -- failed to refute the claim. The claim consumes L227,
@@ -149,7 +149,10 @@ the statement. What this theorem does NOT assert: that a 92-cycle
 exists (the window is a trap for a hypothetical object), or that the
 window can be emptied with current inputs -- emptying it is exactly
 L230's closing price, and the residue of the m = 92 program beyond
-this machinery is recorded on this claim's doors.
+this machinery is recorded on this claim's doors. No record of that
+verification (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

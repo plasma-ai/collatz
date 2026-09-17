@@ -249,7 +249,6 @@ def main() -> int:
 
     print("4.8")
     out = {
-        "iteration": "4.8",
         "author": "ATTACK 4.8 safe rerun; tier 0 author-recorded",
         "provenance": (
             "Copied from the adopted runner; replaced only its "

@@ -5,7 +5,7 @@ desc: |
   p = 17218217, all 337650 exception-class certificates, the class
   table's expected-digest exit gate, the 25 base floors from a 400-bit
   directed-series sandwich, the r >= 145 tail guard, the exact family
-  counts, the saturation and twin-cell controls, the docket coverage
+  counts, the saturation and twin-cell controls, the assignment coverage
   arithmetic reconciled against L370, and the predecessor witness
   (h,t,r) = (2,2,16) checked nonexceptional, non-enclosed, and
   nonintegral mod the conductor prime.

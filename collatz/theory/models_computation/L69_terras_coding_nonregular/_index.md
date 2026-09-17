@@ -132,7 +132,7 @@ lifting-the-exponent input is classical and verified exactly for the instances
 used). The prefix identity is stated and proved for every integer shift t,
 closing a quantifier gap in an earlier record of this material, which stated it
 unquantified while consuming it only at t in {0, 1}. Machine evidence green in
-quick and full modes. Holding at tier 1: an independent fresh-context campaign
+quick and full modes. Holding at tier 1: an independent fresh-context review
 built a third min-DFA table by its own construction (a trie over live residues)
 and alphabet-generic Moore refinement (all 16 rows identical, and the Theorem-2
 class-count formula recomputed independently agrees at every k), re-derived the
@@ -155,7 +155,7 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved: R is not synchronized-regular, and the depth-j Nerode
   resolution of live prefixes is exactly ord_{2^j}(3) * 2^j — both by
   self-contained exact 2-adic arguments.
-- [x] Tier 1: an independent campaign built a third min-DFA table,
+- [x] Tier 1: an independent review built a third min-DFA table,
   re-derived the saturation identity exhaustively to j = 64, and hunted
   the proof line-by-line with zero precision notes.
 - [x] The refutation program (C2 falsification, recomputation of every published

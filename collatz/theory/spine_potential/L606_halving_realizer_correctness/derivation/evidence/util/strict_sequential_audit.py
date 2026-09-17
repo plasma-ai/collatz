@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""CONVERGE's independent audit of the five-state base-3/2 halving realizer.
+"""Independent audit of the five-state base-3/2 halving realizer.
 
-Written fresh at the CONVERGE seat: it shares no code with the attack's
-`evidence_draft/main.py` and imports nothing from the route's probe utility.
-Every table is rebuilt from the *stated arithmetic law* and compared against the
-*printed* tables in `derivation_draft.md` (A2's matrix, T's terminal words).
+Written fresh as an independent implementation: it shares no code with the
+derivation's driver `evidence/main.py` and imports nothing from the route's
+probe utility. Every table is rebuilt from the *stated arithmetic law* and
+compared against the *printed* tables in the derivation page `../../_index.md`
+(A2's matrix, T's terminal words).
 
 Exit 0 means every named predicate V1--V7 passed and every mutation control
 flipped the predicate it was designed to flip.  All arithmetic is exact.
 
-V6 is new at this seat: the STRICT right-sequentiality claim (a deterministic
-transducer with NO final output function), which the attack left at
+V6 is new in this audit: the STRICT right-sequentiality claim (a deterministic
+transducer with NO final output function), which the derivation left at
 subsequentiality.
 """
 
@@ -90,7 +91,7 @@ def hlf(c: int, b: int) -> tuple[int, int]:
 DOUBLE = {(c, a): dbl(c, a) for c in CARRIES for a in DIGITS}
 HALF = {(c, b): hlf(c, b) for c in CARRIES for b in DIGITS}
 
-# The carry matrix as PRINTED in derivation_draft.md A2 (rows c, columns a).
+# The carry matrix as PRINTED in the derivation page, A2 (rows c, columns a).
 PRINTED_A2 = ((0, 0, 1), (0, 1, 2), (1, 2, 2))
 # The terminal words as PRINTED in (T).
 PRINTED_T = {0: (), 1: (2,), 2: (1, 2)}

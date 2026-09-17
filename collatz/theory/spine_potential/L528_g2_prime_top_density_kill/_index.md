@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Significance.** The G2' front of the campaign: the top-density shape of
+**Significance.** The G2' front of the program: the top-density shape of
 divergence, in which some fixed depth bound is met by pd checkpoints
 beyond every index. Together with the tower kill
 ([[theory/spine_potential/L527_g1_tower_kill/_index|L527]]) it exhausts

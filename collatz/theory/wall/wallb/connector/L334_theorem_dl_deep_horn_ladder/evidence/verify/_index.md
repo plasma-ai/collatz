@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/verify
 desc: |
-  Second-route checks for L334 from the wall steward's adversarial
+  Second-route checks for L334 from the independent reviewer's adversarial
   adjudication: leg A re-runs the filed evidence (count pinned);
   leg B (original design) re-verifies DL-0/1/3/4/5 in exact integer
   forms at all 10,709 realized deep anchors from an independent
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L334 with the DL-7 "equivalently" parenthetical PROVED
 FALSE AS WORDED (25 realized witnesses; DL-7's conclusion intact at
 every one; nothing downstream consumes DL-7) and the DL-5 L >= d

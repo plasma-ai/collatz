@@ -91,7 +91,7 @@ alike).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Holding at tier 2: an independent
-fresh-context refutation campaign — an
+fresh-context refutation review — an
 independently rebuilt Phi/Psi pair censused over starts in [-60000, 60000]
 (bijection, odd-set preservation, exact length arithmetic on all eight
 known cycles of both signs), a 5n+1 cousin stress of the map-generic
@@ -116,7 +116,7 @@ conclusion]].
   exhaustive sweeps under both maps, plus mutation checks).
 - [x] Tier 2: the kernel declaration `Collatz.L1.claim` passes the axiom
   audit and renders the whole statement faithfully (non-author statement
-  audit); an independent fresh-context refutation campaign failed to refute.
+  audit); an independent fresh-context refutation review failed to refute.
   No record of that statement audit (revision, scope, verdict) is retained
   in this repository; the tier rests on this card's assertion until a
   record is filed under `evidence/verify/` or the tier is revised.

@@ -8,9 +8,11 @@ desc: |
   family) or by exhibiting a candidate that beats the bar on all
   registered rows yet fails on a realized window, which would name the
   missing row family.
+tags: []
+sources: []
 status: dormant
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g0_cycles/degree2_quadratic_alias_verdict_l282/doors/absolute_degree2_death

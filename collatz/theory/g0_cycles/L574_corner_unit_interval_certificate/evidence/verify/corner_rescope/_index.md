@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pool-4 lot-3 harness preserved for L574.
+[[theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the batch subject-3 harness preserved for L574.
 
 [[theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/common.py|common.py]]: ...
 

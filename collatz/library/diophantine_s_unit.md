@@ -13,7 +13,7 @@ updated: 2026-09-05T00:00:00Z
 
 ***
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index|bugeaud_corvaja_zannier_2003_gcd_upper_bound]]
 - [[library/corvaja_zannier_2005_height_sunit_points/_index|corvaja_zannier_2005_height_sunit_points]]

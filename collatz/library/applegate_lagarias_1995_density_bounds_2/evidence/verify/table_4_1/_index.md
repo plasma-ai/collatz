@@ -74,20 +74,19 @@ assessed material and discloses adjacent proof, other-result and numerical
 program material. Reading exposure is not proof or other-result assessment.
 The inherited author exposure paragraphs remain attributed history.
 
-The exact consumer envelope is lines 133–145 at the reviewed pin,
-bytes `[7239,8161)`, partitioned into eleven disjoint pieces. The inserted
-qualification is bytes `[7629,7994)`, covering parts of lines 138–143;
-its partial-line boundaries exclude the preceding value on line 138. Four
-separate 19-byte local numerical quotations are literal comparison inputs
+The exact consumer envelope is lines 133–145 at the reviewed pin, partitioned
+into eleven disjoint pieces. The inserted qualification covers parts of lines
+138–143; its partial-line boundaries exclude the preceding value on line 138.
+Four separate 19-byte local numerical quotations are literal comparison inputs
 only. Source-facing comparison and status wording are distinguished from
 later-table provenance and inherited history. The other consumer pieces are
 context, not an application or numerical-verification grant.
 
-The holding-policy body is the exact post-separator slice at lines 971–1014,
-bytes `[69699,72301)` of the reviewed library index. The catalog and header
-are excluded from semantic scope. The thirteen named slices comprise the
-consumer envelope, its eleven parts and the holding-policy body. Byte offsets
-are authoritative; covering line numbers never enlarge a partial slice.
+The holding-policy body is the exact post-separator slice at lines 971–1014 of
+the reviewed library index. The catalog and header are excluded from semantic
+scope. The thirteen named slices comprise the consumer envelope, its eleven
+parts and the holding-policy body. The source map's slice boundaries are
+authoritative; covering line numbers never enlarge a partial slice.
 
 ## Preserved records
 
@@ -95,26 +94,20 @@ The examiner's [report](assets/REPORT.md.txt) and [source
 map](assets/SOURCE_MAP.md.txt) are its own documents; every comparison row,
 slice boundary, read-scope statement and finding is the examiner's. The source
 map's input inventory lists the mathematical inputs by path and reading depth;
-the repository pages the examiner read as operating context (README, wiki
-conventions and campaign guides at the subject revision) are named in prose as
-isolation facts and omitted from the inventory because they are not mathematical
-inputs. Under convention 9 the following were taken out of both documents:
-per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
-repository files, manifests and slices; the reviewer's deployment identifiers,
-so that the reviewer is named by role and model only; the inventory of the
-reviewer's own deployment files; and the passages recording the reviewer's
-operating context and delivery state, which `wiki/verification.md` excludes from
-the durable record. The sentences that described the delivered input copies,
-page images, helpers and records as retained were put in the past tense, so that
-they describe the original return. The subject revision, paths, read scopes,
-slice boundaries, comparisons, findings and PASS verdict are unchanged. The
-reviewed source pages are preserved under `assets/subject/` as described above.
+the repository guidance pages the examiner read at the subject revision are
+named in prose as isolation facts and omitted from the inventory because they
+are not mathematical inputs. Both documents were reduced under convention 9 to
+their subject, independence facts and findings, with the reviewer named by role
+and model only; the sentences that described the delivered copies, page images,
+helpers and records as retained were put in the past tense, so that they
+describe the original return. The subject revision, paths, read scopes, slice
+boundaries, comparisons, findings and PASS verdict are unchanged. The reviewed
+source pages are preserved under `assets/subject/` as described above.
 
-The examiner's six page images, numeric aid, identity manifests, helper
-sources and delivery records from the original return are not retained. The
-report's mentions of them describe the original delivery; the images are
-reproducible from the held PDF at the recorded pages and resolution, and the
-helpers were never mathematical evidence. Historical machine-local paths
-inside the original documents are inert provenance, not dependencies.
-Administrative runtime records remain external; their completeness, closure
-and accounting are not established by this record.
+The examiner's page images, manifests, helpers and records from the original
+return are not retained. The report's mentions of them describe the original
+delivery; the images are reproducible from the held PDF at the recorded pages
+and resolution, and the helpers were never mathematical evidence. Historical
+machine-local paths inside the original documents are inert provenance, not
+dependencies. Administrative runtime records remain external; their
+completeness, closure and accounting are not established by this record.

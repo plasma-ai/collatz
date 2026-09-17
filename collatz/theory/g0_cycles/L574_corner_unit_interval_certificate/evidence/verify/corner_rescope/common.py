@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared frozen-byte and assertion utilities for the pool-4 L574 audit."""
+"""Shared frozen-byte and assertion utilities for the independent L574 audit."""
 
 from __future__ import annotations
 

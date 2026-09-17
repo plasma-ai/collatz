@@ -30,7 +30,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Significance.** The G1 front of the campaign: divergence, if it happens
+**Significance.** The G1 front of the program: divergence, if it happens
 at all, must realize one of two classically exhaustive shapes along its
 pd checkpoints -- depths tending to infinity (H1, the cascade/tower
 shape) or a bounded-depth subsequence (H2, the top-density shape). This

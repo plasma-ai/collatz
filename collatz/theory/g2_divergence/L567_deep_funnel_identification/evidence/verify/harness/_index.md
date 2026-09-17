@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/harness/README|README]]: Rerun and negative-control recipe for the pool2 lot-3 attack leg verify_l567.py kept in this directory.
+[[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/harness/README|README]]: Rerun and negative-control recipe for the earlier batch's subject-3 attack leg verify_l567.py kept in this directory.
 
 [[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/harness/verify_l567.py|verify_l567.py]]: ...
 

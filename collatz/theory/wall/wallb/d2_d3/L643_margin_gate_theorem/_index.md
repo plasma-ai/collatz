@@ -114,7 +114,7 @@ two-sided tension ("heavy word AND light window") becomes a
 statement about <= 3 steps and the margin classes whose orbits are
 spine-legal to their gate.
 
-FRAGMENT-SURVIVAL NOTE. A pooled fresh-context verification's
+FRAGMENT-SURVIVAL NOTE. A batch fresh-context verification's
 forward-first leg
 independently checked G1-G4 on 55 genuine first events. G3
 consumes only [[theory/wall/wallb/d2_d3/L645_drift_threshold/_index|L645]]'s

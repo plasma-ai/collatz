@@ -9,9 +9,11 @@ desc: |
   (H_infty); C1 proves the lift forced. Positional word-class result
   only: no integer realizer; closes nothing (L527, L529, TIF*,
   Collatz). H1 real but glacial; novelty owed.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T07:12:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/equal_composition_debruijn_class

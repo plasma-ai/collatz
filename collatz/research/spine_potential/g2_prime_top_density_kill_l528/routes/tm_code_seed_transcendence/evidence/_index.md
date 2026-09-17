@@ -9,6 +9,8 @@ desc: |
   all-k corner proof and same-function criterion memos (byte-exact),
   and run_suite.py — the byte-stable re-run of the five probe legs.
   Exit 0 on every driver is the pass.
+tags: []
+sources: []
 created: 2026-08-01T04:27:20Z
 updated: 2026-09-05T00:54:50Z
 ---

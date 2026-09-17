@@ -396,15 +396,16 @@ _MACHINE_LOCAL_PATTERNS = (
     ('machine-local home path', re.compile(r'[/]Users[/]')),
     ('machine-local home path', re.compile(r'[/]home[/][a-z]')),
     ('machine-local temp path', re.compile(r'[/]private[/]tmp')),
-    # An estate path anchored to a revision (`<rev>:` right before it, the
-    # form `git show` takes) is the path at that commit, not a live estate;
-    # the lookbehind wants at least the seven hex digits of an abbreviated id.
-    # A bracketed name under the estate directory is a placeholder whatever
-    # it holds and never matches; a retained copy that brackets a real node
-    # name records the substitution on its home page.
+    # A dotted name under the estate directory is one node's private tree
+    # and a finding even when a revision anchors it (`<rev>:` right before
+    # it, the form `git show` takes): a retained copy is cited by the commit
+    # it was recovered from, never by the node path. A bracketed name under
+    # the estate directory is a placeholder whatever it holds and never
+    # matches; a retained copy that brackets a real node name records the
+    # substitution on its home page.
     (
         'cross-world node path',
-        re.compile(r'(?<![0-9a-f]{7}:)\.fractal[/][A-Za-z0-9_-]+\.[A-Za-z0-9_.-]*'),
+        re.compile(r'\.fractal[/][A-Za-z0-9_-]+\.[A-Za-z0-9_.-]*'),
     ),
     # Bare runtime roots and placeholder recipes are portable documentation;
     # a named checkout points at a particular private working tree.
@@ -430,16 +431,17 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
 
     Convention 8: committed content never references other worlds — no
     absolute home paths, no private temp root, no cross-world node
-    estate paths. An estate path anchored to a revision (``<rev>:`` right
-    before it, as ``git show`` takes it) is the path at that commit and is
-    not a finding; a bracketed name under the estate directory is a
-    placeholder whatever it holds and is not one either. The sweep is
-    unmasked (code spans and fences count, since code and recipes carry
-    paths too) and covers ALL tracked and non-ignored untracked files;
-    binary files are sniffed and skipped. Ignored scratch stays
-    outside the sweep. A declared sealed snapshot (a byte-exact original
-    whose digest a filed grade names) is exempt and noted. Outside a Git
-    checkout the machine-local sweep is skipped with a note.
+    estate paths. A node estate path stays a finding when a revision
+    anchors it (``<rev>:`` right before it, as ``git show`` takes it): a
+    retained copy is cited by the commit it was recovered from. A
+    bracketed name under the estate directory is a placeholder whatever
+    it holds and is not a finding. The sweep is unmasked (code spans and
+    fences count, since code and recipes carry paths too) and covers ALL
+    tracked and non-ignored untracked files; binary files are sniffed and
+    skipped. Ignored scratch stays outside the sweep. A declared sealed
+    snapshot (a byte-exact original whose digest a filed grade names) is
+    exempt and noted. Outside a Git checkout the machine-local sweep is
+    skipped with a note.
     """
     import subprocess
 

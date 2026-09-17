@@ -290,7 +290,7 @@ navigation, never standing.
    door's kernel-decide ladder is what must exist: the
    convergence floor re-established at kernel grade. C7 (the SdW
    printed ceiling band) is printed mathematics, consumed from the
-   library/_index.md shelf at printed strength like any literature citation;
+   library shelf at printed strength like any literature citation;
    C8 (the certified stall) rides L119, a held row the chain already
    names.
 7. **Gap g3 -- every m > 92 at once (owner:

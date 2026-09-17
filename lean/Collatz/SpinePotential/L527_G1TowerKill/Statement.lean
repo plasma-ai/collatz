@@ -14,11 +14,10 @@ which every pd time has depth exceeding V. [map: T]
 
 This is the H1 (cascade/tower) horn kill, stated on the horn's
 REPAIRED form ("depths TEND to infinity along pd times"): a kill
-formalized against the retired weak horn (depths merely UNBOUNDED
-along pd times) would silently inflate its kill class -- the retired
-form and the kernel-checked tautology that forced the repair are
-preserved in this claim's Proof.lean as the `H1DefectExhibit`
-namespace.
+formalized against the weak horn (depths merely UNBOUNDED along pd
+times) would silently inflate its kill class -- the weak horn and the
+kernel-checked tautology that rules it out as H1 live in this claim's
+Proof.lean under the `H1DefectExhibit` namespace.
 
 Rendering notes:
 

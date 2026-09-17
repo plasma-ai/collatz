@@ -288,7 +288,7 @@ def run_e4():
                 fail("E4-master", f"seed {n} D={D}")
             # anchor factorization with the even-step bank, exact.
             if (x + 1) * M * P.denominator != (n + 1) * q * P.numerator:
-                fail("E4-factorisation", f"seed {n} D={D}")
+                fail("E4-factorization", f"seed {n} D={D}")
             # the bank: P_j >= 1, nondecreasing (the +1's second entry).
             if P < 1 or P < P_prev:
                 fail("E4-bank", f"seed {n} D={D}")
@@ -364,7 +364,7 @@ def main():
     if total != TOTAL_BLOCKS or threshold != THRESHOLD_BLOCKS:
         fail("E4-count", f"blocks {total}/{TOTAL_BLOCKS}, threshold {threshold}/{THRESHOLD_BLOCKS}")
     print(
-        f"[PASS] E4 B1 converse: factorisation/bank on {total} blocks, "
+        f"[PASS] E4 B1 converse: factorization/bank on {total} blocks, "
         f"rep = anchor and Phi = (n+1)P - 2^-rho < (n+1) max P on {threshold}"
     )
     _, master_broken, violations = run_e5()

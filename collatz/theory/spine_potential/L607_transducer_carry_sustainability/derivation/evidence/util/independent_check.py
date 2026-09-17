@@ -1,4 +1,4 @@
-"""Independent CONVERGE verification of 109.2's D1-D6, built from the stated
+"""Independent verification of the derivation's D1-D6, built from the stated
 arithmetic rule only.
 
 Nothing here imports or reads the attack's driver, tables, or JSON outputs
@@ -186,7 +186,7 @@ def v3_scale_bounds(limit, bs):
 # ============================== V4  the exact offset criterion (new, elementary)
 
 def v4_offset_criterion(limit, bs):
-    """CLAIM (this seat): for even x with k = len<x>, delta = 1 iff x >= 2*n_{k-1},
+    """CLAIM (this check): for even x with k = len<x>, delta = 1 iff x >= 2*n_{k-1},
     delta = 2 otherwise.  n_{k-1} = bs[k-2] (bs is 0-indexed with bs[0] = n_1)."""
     bad = []
     checked = 0
@@ -363,7 +363,7 @@ def v8_window_states_and_edges(bs, kmax=8, seed_limit=60000):
 def main():
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 200000
     seeds = [27, 703, 26623] + list(range(3, 4001, 2)) + [10 ** 6 + 3, 2 ** 40 + 1]
-    print(f"# independent CONVERGE check, limit={limit}, seeds={len(seeds)}")
+    print(f"# independent check, limit={limit}, seeds={len(seeds)}")
     ok1, bs = v1_length_agreement(min(limit, 200000))
     results = [ok1]
     results.append(v2_growth_law(seeds, bs))

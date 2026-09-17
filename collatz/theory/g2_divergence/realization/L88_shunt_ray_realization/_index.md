@@ -181,7 +181,7 @@ open enrichment question lives behind
 R-d enrichment door]]. The value-equality half of the k >= 2 program is behind
 [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/stationary_value_equality/_index|the
 stationary-value-equality door]]. The claim holds at tier 1: an independent
-fresh-context refutation campaign matched the filed statement to the row (the
+fresh-context refutation review matched the filed statement to the row (the
 explicit two-sided bounds inherited verbatim from the old proof page's theorem,
 the scope clause its recorded audit added carried in full); re-derived the model
 hostilely (Lemma 1 degeneration, the R3 size and class laws, the cap chain, the
@@ -195,9 +195,9 @@ exhaustive class-0 gap sweep characterizing every sub-3 gap as a dyadic multiple
 of a forced collision) that failed to refute the claim. Two evidence findings
 are folded at source: the tautological D_(i,2)-identity check is replaced by a
 two-E-step construction checked against the census, and the census event count
-is now pinned per mode (the campaign showed a halved census passed every
+is now pinned per mode (the review showed a halved census passed every
 quick-mode check; the quick pin at 2^24 closes it, with the independent census
-of the campaign's harness -- preserved as
+of the review's harness -- preserved as
 [[theory/g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/_index|verify]]
 evidence -- as the standing second route).
 

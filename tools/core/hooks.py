@@ -127,15 +127,15 @@ printf '%s\n' "$refs" | exec git lfs pre-push "$@"
 )
 
 
-def install_pre_push(root: PathLike) -> bool:
+def install_pre_push(root: PathLike) -> tuple[pathlib.Path, bool]:
     """Install the pre-push backstop into ``root``'s common ``hooks``.
 
     Resolves the repository's common git directory (in a linked
     worktree ``.git`` is a file pointing at it, and hooks run from the
-    shared directory), writes the hook executable, and returns whether
-    anything changed (``False`` when the installed hook is already
-    current). A pre-push hook without the installer's marker comment
-    is never overwritten.
+    shared directory), writes the hook executable, and returns the
+    hook's resolved path with whether anything changed (``False`` when
+    the installed hook is already current). A pre-push hook without the
+    installer's marker comment is never overwritten.
 
     Raises:
         NotADirectoryError: If ``root`` is not a git repository root.
@@ -167,9 +167,9 @@ def install_pre_push(root: PathLike) -> bool:
             )
         # an identical executable hook is already current
         if content == _PRE_PUSH_HOOK and hook.stat().st_mode & stat.S_IXUSR:
-            return False
+            return hook, False
     # write the hook and mark it executable
     hook.parent.mkdir(exist_ok=True)
     hook.write_text(_PRE_PUSH_HOOK, encoding='utf-8')
     hook.chmod(hook.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
-    return True
+    return hook, True

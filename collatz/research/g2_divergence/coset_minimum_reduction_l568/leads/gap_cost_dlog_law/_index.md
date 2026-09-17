@@ -58,7 +58,7 @@ equivalently the 74-bit integer `m = 9950006745799417075771` satisfies
 once the horizon is honest. No polylogarithmic zero-run or
 event-frequency law may be cited from this substrate; such a claim needs
 a theorem-level specialization of p-adic linear-forms bounds (the
-library/_index.md's two-log and n-log rows), which this probe deliberately did not
+library's two-log and n-log rows), which this probe deliberately did not
 import.
 
 **The published two-log fit (executed; Tier-0 statement work).**  For an

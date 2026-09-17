@@ -139,7 +139,7 @@ kernel-backed do-not-weaken warning governs this row: the
 merely-unbounded form overlaps H2, and a G1 kill formalized against
 it would register false progress (the defect exhibit is preserved in
 L527's proof file). The repaired equivalence, assembled from proved
-legs, SURVIVED the pooled independent verification pass as one statement
+legs, SURVIVED the batch independent verification pass as one statement
 (L577, L578, L579, L580, this row): equivalence means clearance
 tending along pd anchors, the abstract schedules claim only
 schedule-law non-entailment, the cofactor/LOCK fences are correct,
@@ -152,7 +152,7 @@ evidence and consequence surfaces are repaired on L579's card, and
 L579's repaired card has since survived the post-repair verification's
 isolated blind pass refutation-failed and holds tier 1, so this
 row's provisional rider is discharged), and the card's two
-pooled-pass rosters disagreed about L580 (they now agree: L577,
+batch-pass rosters disagreed about L580 (they now agree: L577,
 L578, L579, L580, this row). The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
 on the surviving face (unbounded bank or gaps; concretely the g ≡ 1
@@ -190,7 +190,7 @@ may be read with H1 alone.
   its L579 gate has cleared (L579's repaired card survived the
   post-repair verification's isolated blind pass refutation-failed and holds
   tier 1), leaving the clean full-package pass itself as the open act
-  (the pooled pass's grounds here, the L579 batch dependency and a
+  (the batch pass's grounds here, the L579 batch dependency and a
   batch-roster contradiction, are repaired; the equivalence as one
   statement survived that pass).
 

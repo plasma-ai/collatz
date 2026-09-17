@@ -190,7 +190,10 @@ that the tower ledger and forge consume]].
 - [x] Proved as a computational census, holding at tier 1: every
   frozen exact count reproduces on re-execution (the ledger identity
   on all 1,435,282 stretches, the spectra, the strata, the 9/108
-  table row for row, the wall discrepancies).
+  table row for row, the wall discrepancies). No record of that
+  verification (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record
+  is filed under `evidence/verify/` or the tier is revised.
 - [x] The ledger identity's evidentiary role calibrated: an
   anchor-independent theorem of the profile recurrence; the
   falsifiable census content is the pd set, the counts, the strata,

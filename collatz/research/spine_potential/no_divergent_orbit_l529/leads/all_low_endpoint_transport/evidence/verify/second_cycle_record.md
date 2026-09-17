@@ -20,8 +20,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/_index|..]]
 
-An isolated fresh-context non-author pass (the pooled second-cycle
-verifier, its Lot A section) audited the lead package at pin
+An isolated fresh-context non-author pass (the batch second-cycle
+verifier, its Subject A section) audited the lead package at pin
 `009a3af42b189bd38eb6cf0a99a102c5c69b9313` and returned
 **refuted-as-stated** on the package. The displayed tape-residue and
 endpoint identities survive; what fails is Lemma 2's explicit

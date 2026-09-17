@@ -177,7 +177,7 @@ per-rung assertion.
 a finite family of exact integer or rational comparisons, executed
 in full by the evidence in both modes. Machine evidence green in
 quick and full modes. Holding at tier 1: an independent
-fresh-context campaign re-derived the full grid — all 44 rungs —
+fresh-context review re-derived the full grid — all 44 rungs —
 on its own frozen engine (Berkowitz characteristic polynomials,
 own Sturm isolation, primitivity exponent at every rung including
 the E = 1 cells, justifying the tightened primitivity clause),
@@ -198,7 +198,7 @@ declaration exists for this claim in this tree.
   strict envelope, strict rung monotonicity, and the per-rung m = 3 vs
   m = 5 per-step gap at all shared flagship rungs -- plus the exact
   placement rows against the certified true-word brackets.
-- [x] Tier 1: an independent campaign re-derived all 44 rungs on its own
+- [x] Tier 1: an independent review re-derived all 44 rungs on its own
   frozen engine and ran two original extensions (rungs E = 11..15, a
   53/84 spot ladder) on which every clause also holds; precision notes
   folded at source.

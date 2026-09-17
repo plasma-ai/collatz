@@ -34,7 +34,7 @@ controls.
 
 [[theory/g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_check_quantifiers.py|subkappa_check_quantifiers.py]]: ...
 
-[[theory/g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_record|subkappa_record]]: A steward-filed, UNGRADED verdict on the commissioned sub_kappa
+[[theory/g1_tower/L601_tape_infinitude_form/evidence/verify/subkappa_record|subkappa_record]]: A reviewer-filed, not graded verdict on the commissioned sub_kappa
 subject and its plausible referent, L601's terminating-tape
 quantifier surfaces: refuted-as-stated — the name resolves to no
 pinned object, "pd times recur" accepts a singleton inventory, and

@@ -28,7 +28,7 @@ base.
 
 The proof stays in exact integer powers.  Two rational block bounds for
 `clog_2 (3^m)` replace floating logarithms.  No probability, covariance,
-source-fibre estimate, label projection, or denominator change is used.
+source-fiber estimate, label projection, or denominator change is used.
 -/
 
 namespace Collatz.L715

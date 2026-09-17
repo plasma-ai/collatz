@@ -1,4 +1,4 @@
-"""CONVERGE new work: exact count of the SHIELDED pre-history language.
+"""Author check: exact count of the SHIELDED pre-history language.
 
 The weld construction needs a seed whose orbit reaches, at some clock h >= its own
 bitlength, a designed chain (1^D 0)^m.  Everything before that clock is the

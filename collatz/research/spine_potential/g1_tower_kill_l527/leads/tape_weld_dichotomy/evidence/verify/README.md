@@ -28,14 +28,14 @@ the exact `nu=5704` certificate.
 Negative controls:
 
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/lot_a_disjoint.py --expect-counter-x 408327914157482537
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/lot_a_disjoint.py --expect-family 249943
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/weld_dichotomy_disjoint.py --expect-counter-x 408327914157482537
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/weld_dichotomy_disjoint.py --expect-family 249943
 ```
 
 Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/lot_a_disjoint.py
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/weld_dichotomy_disjoint.py
 ```
 
 Exit 0 with `RESULT PASS` is the positive control.  The negative-control
@@ -50,9 +50,29 @@ candidate verdict was **refutation-failed**. Exact reverse enumeration and
 greatest-bisimulation deletion reproduced MINGAP; direct modular arithmetic
 reproduced the WELD counterexample and no retained clause failed.
 
+`$ARTIFACT_ROOT` is a directory holding the `math/` tree of frozen commit
+`078a0492eb6911dc3263b4f392ff34aa1f0e526e` (the layout the leg reads); from the
+repository root:
+
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/wave5_lot_b_disjoint.py \
-  --artifact-root "$ARTIFACT_ROOT" --output /tmp/wave5_lot_b.json
+ARTIFACT_ROOT="$(mktemp -d)"
+git archive 078a0492eb6911dc3263b4f392ff34aa1f0e526e math | tar -x -C "$ARTIFACT_ROOT"
+```
+
+```sh
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tape_weld_dichotomy/evidence/verify/weldmin_frozen_disjoint.py \
+  --artifact-root "$ARTIFACT_ROOT" --output /tmp/weldmin_frozen.json
 ```
 
 This records a candidate frozen-pin verdict and makes no tier promotion.
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`lot_a_disjoint.py` as `weld_dichotomy_disjoint.py`, `wave5_lot_b_disjoint.py`
+as `weldmin_frozen_disjoint.py`. This is path maintenance only, recorded in Git;
+no check, datum or verdict was edited.
+
+Preserved labels. `weldmin_frozen_disjoint.py` keeps the verifier's batch label
+('Lot B' for WELDMIN) in its module docstring; under the preserved-labels rule
+of `wiki/math_authoring.md`, labels inside frozen legs are kept and noted here
+rather than rewritten.

@@ -1,9 +1,9 @@
 ---
 name: theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report
-title: Sealed verification report — six-lot frozen docket
+title: Sealed verification report — six-claim frozen batch
 desc: |
-  The pool8 verify steward's sealed six-lot report of record at pin
-  a2bc488a — every lot refuted-as-stated, mostly on evidence-gate and
+  The batch reviewer's sealed six-claim report of record at pin
+  a2bc488a — every subject refuted-as-stated, mostly on evidence-gate and
   scope clauses and load-bearing tier-0 dependencies, with the named
   core identities surviving independent exact attack. It makes no
   ledger or tier change; adopted whole beside the adopted legs.
@@ -13,10 +13,10 @@ created: 2026-08-05T05:52:10Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Sealed verification report — six-lot frozen docket
+# Sealed verification report — six-claim frozen batch
 
-- **Vehicle:** the pool8 verify steward, an isolated fresh-context
-  verification node.
+- **Vehicle:** the batch reviewer, an isolated fresh-context
+  independent reviewer.
 
 - **Commissioning branch:** the author branch at freeze, commit
   `a2bc488a`.
@@ -26,44 +26,44 @@ updated: 2026-09-05T00:54:50Z
 - **Committed-byte extraction:**
   `<scratch>/tmp/frozen_a2bc488a/`.
 
-- **Lot 1 page read:**
+- **Subject 1 page read:**
   `math/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index.md`.
 
-- **Lot 1 code tree read:**
+- **Subject 1 code tree read:**
   `math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/`
   (`_index.md`, `main.py`, `plateau_all_rungs.py`,
   `ceiling_exact_points.py`, `intercept_uniform.py`,
   `defect_tolerant.py`, and `output/_index.md`).
 
-- **Lot 2 pages read:**
+- **Subject 2 pages read:**
   `math/g2_divergence/L565_ks_mass_closing_composite/_index.md` and
   `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/_index.md`.
 
-- **Lot 2 code tree read:**
+- **Subject 2 code tree read:**
   `math/g2_divergence/L565_ks_mass_closing_composite/evidence/` and
   `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/`
-  (for this lot, `main.py`, `probe.py`, `replay_witness.py`,
+  (for this subject, `main.py`, `probe.py`, `replay_witness.py`,
   `FORMULATION.md`, `verdict.json`, `table.txt`, and
   `first_failure_replay.txt`).
 
-- **Lot 3 page read:**
+- **Subject 3 page read:**
   `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/_index.md`
   (the graved-leg record, findings (A)--(D), only).
 
-- **Lot 3 code tree read:**
+- **Subject 3 code tree read:**
   `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/census_horizon/`
   (`_index.md`, `main.py`, and `exit_side_survival.py`).
 
-- **Lot 4 code/data tree read:**
+- **Subject 4 code/data tree read:**
   `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/extended_levels/`
   (the evidence index, `rs_census.py`, `rs_class_aggregates.py`, all filed
   `rs_*.json`, `class_aggregates_*.json`, `verdict_*.json`, and
   `PROBE_DIGESTS.txt`).
 
-- **Lots 5--6 page read:**
+- **Subjects 5--6 page read:**
   `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/_index.md`.
 
-- **Lots 5--6 code tree read:**
+- **Subjects 5--6 code tree read:**
   `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/`
   (`_index.md`, `main.py`, and `util/parity_window_transfer.py`,
   `seed_window_audit.py`, `mod2_phase_compression_check.py`; the remaining
@@ -76,7 +76,7 @@ recipes below maps to the retained claim-side locations listed in the
 adoption section. The three author-rerun wrappers listed as unretained in
 that section are not required independent verifier artifacts. The dependency
 assessments record the source ledger standing below; they do not require
-access to a previous session.
+access to a previous context.
 
 All mathematical language below is tier-0 verifier language. This node makes no
 ledger or tier change.
@@ -93,7 +93,7 @@ working tree. The original assertions, source paths, independent attacks, and
 verdicts below identify the historical audited subjects; they do not claim to
 re-audit later repairs.
 
-## Lot 1 (a) — restatement
+## Subject 1 (a) — restatement
 
 Write \(\alpha=\log_2 3\), \(\beta=1/\alpha\), and let \(h/q<\alpha\) be
 every supercritical continued-fraction convergent, with successive numerator
@@ -129,7 +129,7 @@ data \(h',h''\). The page makes the following quantified assertions.
    order, any failed leg makes the aggregate nonzero, and the third leg checks
    the exact entering points 67/490/24737.
 
-## Lot 1 (a) — checklist
+## Subject 1 (a) — checklist
 
 ### Canonical modes
 
@@ -192,7 +192,7 @@ data \(h',h''\). The page makes the following quantified assertions.
    occurs. The preserved mutation makes all three values one smaller and the
    leg still prints `ALL PASS` and exits zero.
 
-6. **Verdict words:** the lot verdict below is written once and in full.
+6. **Verdict words:** the subject verdict below is written once and in full.
 
 7. **Certified-bracket failure:** no cap-return defect found. The only
    inexact arithmetic is a 140-digit Decimal evaluation guarded by a
@@ -244,7 +244,7 @@ Per-leg printed results (all commands are relative to the frozen archive root):
 
 - The aggregate finally printed `all L583 legs passed` and returned 0.
 
-## Lot 1 (a) — weakest steps
+## Subject 1 (a) — weakest steps
 
 1. **Theorem C's uniform inequality.** Put
    \(\epsilon=\alpha-h/q\). Then
@@ -274,7 +274,7 @@ Per-leg printed results (all commands are relative to the frozen archive root):
    \(\Lambda\). The U hypothesis passes to that subwindow. This derivation
    survived boundary cases \(d=0\) and equality in the length hypothesis.
 
-## Lot 1 (a) — strongest attack
+## Subject 1 (a) — strongest attack
 
 The strongest exhibited attack is a mutation audit of the post-repair
 exact-point gate. It inserts `b_max -= 1` immediately after the pinned loop
@@ -291,7 +291,7 @@ independent reverse-word/Stern--Brocot leg separately recomputed the mathematica
 values as 67/490/24737, so the finding is deliberately narrow: the constants
 appear true, but the repaired whole page's asserted evidence gate is false.
 
-## Lot 1 (a) — dependency check
+## Subject 1 (a) — dependency check
 
 The live parent-branch ledger was read at verdict filing with
 `git show <commissioning-branch>:math/lemmas.md`.
@@ -312,11 +312,11 @@ The live parent-branch ledger was read at verdict filing with
   but disclosure does not satisfy the verification threshold.
 
 There is no batch-internal citation and no citation cycle. L683 is not consumed
-by this lot, so its possible tier movement creates no dual-reading branch here.
+by this subject, so its possible tier movement creates no dual-reading branch here.
 
-## Lot 1 (a) — verdict
+## Subject 1 (a) — verdict
 
-**Lot verdict: refuted-as-stated.** Two independently sufficient defects were
+**Subject verdict: refuted-as-stated.** Two independently sufficient defects were
 exhibited: the post-repair exact entering-point evidence is non-exit-determining,
 and the proof consumes load-bearing tier-0 L346 (with a second tier-0 dependency
 at the L320(c) consequence).
@@ -347,7 +347,7 @@ Per-asserted-result disposition:
 - Four-leg reproducibility surface: fell because the third leg passes a
   concrete falsification of the exact-point content.
 
-## Lot 2 (b) — restatement
+## Subject 2 (b) — restatement
 
 Fix a distinct-values positive (T)-orbit, a level (j), and a pinned
 corridor/window convention. For each non-dipping beyond-threshold returned
@@ -386,7 +386,7 @@ asserts a threshold sliver between the displayed slopes for
 count and HIGH weighted count remain uncarried hypotheses. Both the claim-page
 composition and route composition are labeled tier-0 candidate/author-recorded.
 
-## Lot 2 (b) — checklist
+## Subject 2 (b) — checklist
 
 ### Canonical modes
 
@@ -402,7 +402,7 @@ composition and route composition are labeled tier-0 candidate/author-recorded.
 3. **Probabilistic/averaging heuristic as proof: no instance found.** The
    (O(j^{-2})) calculation is conditional deterministic arithmetic. Sampled
    rate language later on the route is fenced as measured and is outside this
-   lot's proof.
+   subject's proof.
 
 4. **Circular use of a Collatz-equivalent statement: no instance found.** The
    conclusion is conditional on three explicit count/charge hypotheses and a
@@ -460,7 +460,7 @@ composition and route composition are labeled tier-0 candidate/author-recorded.
    which never walks exits forward, reproduced every returned-window total,
    proxy count, HIGH weight, and the witness.
 
-6. **Verdict spelling:** the formal lot verdict below is written once and in
+6. **Verdict spelling:** the formal subject verdict below is written once and in
    full.
 
 7. **Certified-bracket functions: not applicable.** No numerical enclosure is
@@ -491,7 +491,7 @@ HIGH weights = 578, 0, 217 under both proxies
 ALL CHECKS PASS (15 checks) [conditional claim arithmetic]
 ```
 
-## Lot 2 (b) — weakest steps
+## Subject 2 (b) — weakest steps
 
 1. **The exact boundary and exhaustiveness.** For integer (c), Euclidean
    division gives
@@ -522,7 +522,7 @@ ALL CHECKS PASS (15 checks) [conditional claim arithmetic]
    What remains weak is instantiation, not trichotomy: the source-level ST scope
    and exact (Theta_\epsilon) convention are still unpinned.
 
-## Lot 2 (b) — strongest attack
+## Subject 2 (b) — strongest attack
 
 The strongest direct falsification is the exact-slope attack on the audited
 sliver consequence. `boundary_audit.py` treats both displayed finite decimals
@@ -584,7 +584,7 @@ Per-asserted-result dispositions:
 - Correction that LOW and HIGH counts are both uncarried: survived and agrees
   with the live ledger.
 
-## Lot 2 (b) — dependency check
+## Subject 2 (b) — dependency check
 
 The live parent ledger was read at filing time with
 `git show <commissioning-branch>:math/lemmas.md`.
@@ -615,21 +615,21 @@ The live parent ledger was read at filing time with
   Under either ledger reading it is admissible and creates no failure.
 
 There is no batch-internal citation and no citation cycle. The failure is from
-external tier-0 route premises, not from lots (c) or (d), which remain
+external tier-0 route premises, not from subjects (c) or (d), which remain
 unadjudicated.
 
-## Lot 2 (b) — verdict
+## Subject 2 (b) — verdict
 
-**Lot verdict: refuted-as-stated.** The core conditional trichotomy and its
-finite census survived strong independent attacks, but the lot includes a
+**Subject verdict: refuted-as-stated.** The core conditional trichotomy and its
+finite census survived strong independent attacks, but the subject includes a
 false asserted exact slope equality and surrounding route results that consume
 load-bearing tier-0 rows. The narrow mathematical repair is to replace the
 decimal equality by an approximation (or the exact fraction above); promotion
 of the source-composition assertions additionally waits on their dependencies.
 
-## Lot 3 (c) — restatement
+## Subject 3 (c) — restatement
 
-This lot asserts four results, at different stated rungs, about the
+This subject asserts four results, at different stated rungs, about the
 non-dipping cheap windows with gap (g>\Theta_\epsilon(j)).
 
 1. The **computational-evidence census leg** defines
@@ -656,7 +656,7 @@ non-dipping cheap windows with gap (g>\Theta_\epsilon(j)).
    yield DECAY. It carries three saturation rows, a fixed 5.2% margin, and the
    assertion that this holds at every level.
 
-## Lot 3 (c) — checklist
+## Subject 3 (c) — checklist
 
 ### Canonical modes
 
@@ -674,7 +674,7 @@ non-dipping cheap windows with gap (g>\Theta_\epsilon(j)).
    strip-refined word rate “is still (>1)” is supplied with neither proof nor
    a test and is used in (D)'s universal conclusion.
 
-4. **Circular Collatz-equivalent premise: no instance found.** The lot attacks
+4. **Circular Collatz-equivalent premise: no instance found.** The subject attacks
    an instrument and does not assume global termination.
 
 5. **Exceptional sets dropped from density arguments: not applicable.** No
@@ -738,7 +738,7 @@ The neighboring dedupe-before-testing discipline is not implicated. The
 evidence-tests-its-own-clauses discipline fails at the monotonicity, exact-log,
 necessity, and universal-census clauses just identified.
 
-## Lot 3 (c) — weakest steps
+## Subject 3 (c) — weakest steps
 
 1. **Finding (B)'s infinity step.** At a fixed level there are only finitely
    many odd exits in (B_j), hence only finitely many returned-window gaps.
@@ -759,7 +759,7 @@ necessity, and universal-census clauses just identified.
    assertion is precisely the missing theorem, not a consequence of
    saturation.
 
-## Lot 3 (c) — strongest attack
+## Subject 3 (c) — strongest attack
 
 Four fresh runs were judged from their printed artifacts.
 
@@ -787,12 +787,12 @@ Four fresh runs were judged from their printed artifacts.
   not the filed 63094. A decreasing admissible-word profile demonstrates the
   logical gap in the universal product conclusion.
 
-The runnable sources are under `harness/lot_c/`; exact stdout is preserved in
+The runnable sources are under `harness/subject_c/`; exact stdout is preserved in
 `tmp/execute/results/`. The author route and verifier route share the formula
 being adjudicated, but not the (E_0) primitive, edge-search primitive, tail
 summation primitive, or all-level saturation primitive.
 
-## Lot 3 (c) — dependency check
+## Subject 3 (c) — dependency check
 
 At filing time, the sanctioned read
 `git show <commissioning-branch>:math/lemmas.md` gives **L341 tier 0** and **L535 tier
@@ -807,9 +807,9 @@ anticipated. It is not consumed anywhere in findings (A)--(D); under both
 readings it is irrelevant. The contextual L343/L329/L330 vocabulary is not
 used to prove these four findings.
 
-## Lot 3 (c) — verdict
+## Subject 3 (c) — verdict
 
-**Lot verdict: refuted-as-stated.** The core horizon edges, four exponential
+**Subject verdict: refuted-as-stated.** The core horizon edges, four exponential
 sufficiency instances, and factor-2 saturation survive independent exact
 attacks. The census leg nevertheless carries false labels/equalities and a
 false (j=100000) crossing cell; finding (B)'s elementary proof conflates an
@@ -820,7 +820,7 @@ consumes two tier-0 rows. Per asserted result: the census leg falls as a whole,
 (B) falls at its labeled rung, (C)'s sufficiency survives but its package
 falls, and (D)'s saturation fact survives but its package falls.
 
-## Lot 4 (d) — restatement
+## Subject 4 (d) — restatement
 
 At the eight even levels (j=16,18,\ldots,30), the package claims an
 exhaustive exact census by two agreeing instruments. It asserts: (i) the
@@ -833,7 +833,7 @@ through (j=30), without claiming an asymptotic contradiction; and (iv) the
 listed commands reproduce the instruments and outputs. The crossover near
 (j=44\)–46 is expressly only a display.
 
-## Lot 4 (d) — checklist
+## Subject 4 (d) — checklist
 
 ### Canonical modes
 
@@ -894,7 +894,7 @@ listed commands reproduce the instruments and outputs. The crossover near
 Dedupe-before-testing is not implicated. Evidence-tests-its-own-clauses fails
 for the promised clean rerun and instrument-independence clauses.
 
-## Lot 4 (d) — weakest steps
+## Subject 4 (d) — weakest steps
 
 1. The two purportedly independent instruments both iterate odd exits forward,
    apply the identical Syracuse step/valuation primitive, and use the identical
@@ -910,7 +910,7 @@ for the promised clean rerun and instrument-independence clauses.
    The trend narrows, but the unqualified “halving every two levels” sentence
    overstates it.
 
-## Lot 4 (d) — strongest attack
+## Subject 4 (d) — strongest attack
 
 `verbatim_rerun.sh` ran the evidence page's exact eight-level
 `rs_class_aggregates.py` command from a clean committed-byte copy. It printed
@@ -935,7 +935,7 @@ reproduced respectively 4,478/17,718/70,710 windows, minima
 direction and primitive cannot share the two author programs' forward-walk bug;
 a one-window mutation was rejected.
 
-## Lot 4 (d) — dependency check
+## Subject 4 (d) — dependency check
 
 The live parent ledger still places **L341 at tier 0**, without a stale mark.
 The package consumes its threshold/corridor convention when identifying the
@@ -944,18 +944,18 @@ L565 is the target page rather than a premise. No batch-internal result is
 consumed and there is no citation cycle. L683's move from tier 1 to tier 2 is
 irrelevant under both readings.
 
-## Lot 4 (d) — verdict
+## Subject 4 (d) — verdict
 
-**Lot verdict: refuted-as-stated.** The frozen numerical core survives the
+**Subject verdict: refuted-as-stated.** The frozen numerical core survives the
 disjoint sampled recount: the filters are vacuous at the checked levels and the
-display violations are real. The lot nevertheless contains a clean-rerun
+display violations are real. The subject nevertheless contains a clean-rerun
 command that necessarily fails, falsely characterizes two shared-core programs
 as independent, states a non-exact halving trend without qualification, extends
 finite data to feasibility consequences, and consumes tier-0 L341. Per asserted
 result: the eight-level finite count/filter/display data survive, while the
 agreement/reproducibility and generalized-consequence package falls.
 
-## Lot 5 (e) — restatement
+## Subject 5 (e) — restatement
 
 For every adaptive gap-one block word, (T6) identifies the band representative
 at block index (N) with DICT's augmented endpoint mantissa:
@@ -977,7 +977,7 @@ The claim is pointwise, not a frequency theorem. It includes the clock and
 carry welds, the no-wrap equality rather than merely a congruence, the finite
 evidence counts, mutation teeth, and agreement of the named code paths.
 
-## Lot 5 (e) — checklist
+## Subject 5 (e) — checklist
 
 ### Canonical modes
 
@@ -1034,7 +1034,7 @@ evidence counts, mutation teeth, and agreement of the named code paths.
 Dedupe-before-testing is not implicated. Evidence-tests-its-own-clauses is
 satisfied for finite counts and mutations, but cannot repair tier-0 proof edges.
 
-## Lot 5 (e) — weakest steps
+## Subject 5 (e) — weakest steps
 
 1. The no-wrap step imports the all-low endpoint bound and (3\nmid C_N);
    without it (G_N\equiv b_N\pmod {P_N}) does not imply equality.
@@ -1045,7 +1045,7 @@ satisfied for finite counts and mutations, but cannot repair tier-0 proof edges.
 3. The proof explicitly composes DICT/N1 and THEOREM D at tier 0. Those are
    premises rather than names for notation.
 
-## Lot 5 (e) — strongest attack
+## Subject 5 (e) — strongest attack
 
 The disjoint harness enumerated 1,016 depth words in reverse order and checked
 6,152 exact rows. It found each cylinder residue by high-bit-first two-lift
@@ -1060,7 +1060,7 @@ not divisible by the required power of two. No indexing or sign counterexample
 was found. The successful attack is proof custody: the frozen no-wrap and
 window-split edges consume unverified tier-0 theorem packages.
 
-## Lot 5 (e) — dependency check
+## Subject 5 (e) — dependency check
 
 The frozen text itself marks moved-corner DICT/N1 **tier 0** and calls tier-0
 THEOREM D the prior result carrying the parity half; the all-low bound from the
@@ -1074,16 +1074,16 @@ the mandated dual reading is identical: L683 is irrelevant under both states.
 L260/L261 and L146/L147 are wall/sign context only. There is no batch-internal
 dependency or citation cycle.
 
-## Lot 5 (e) — verdict
+## Subject 5 (e) — verdict
 
-**Lot verdict: refuted-as-stated.** The transfer identity survived the exact
+**Subject verdict: refuted-as-stated.** The transfer identity survived the exact
 off-by-one, sign, and disjoint-enumeration attacks, and every advertised finite
 rerun reproduced. The candidate proof nevertheless rides load-bearing tier-0
 DICT/N1 and endpoint-transport claims, so it does not close at its labeled
 strength. The asserted path count also overstates bug-class independence,
 though that is not needed for the verdict.
 
-## Lot 6 (f) — restatement
+## Subject 6 (f) — restatement
 
 (T1) asserts four exact finite-window identities: plus rides drop three rail
 bits; the binary word has
@@ -1097,7 +1097,7 @@ forcing/ride laws, C-mod3 and C-cage, and then states that these uniform clauses
 give the **exact successor capital**. That successor assertion belongs to the
 package even though several displayed laws specify only one rail valuation.
 
-## Lot 6 (f) — checklist
+## Subject 6 (f) — checklist
 
 ### Canonical modes
 
@@ -1151,7 +1151,7 @@ package even though several displayed laws specify only one rail valuation.
 Dedupe-before-testing is not implicated. Evidence-tests-its-own-clauses fails
 for exact successor capital: neither author program tests that consequence.
 
-## Lot 6 (f) — weakest steps
+## Subject 6 (f) — weakest steps
 
 1. The proof moves from “child parity is a function of the key” to “the exact
    successor capital is given.” Parity is one bit; capital reads arbitrarily
@@ -1163,7 +1163,7 @@ for exact successor capital: neither author program tests that consequence.
 3. T1 is safe only because (K,L) exclude rides and every 22 hop is partitioned
    into (R,X); the independent enumeration rechecked these boundaries.
 
-## Lot 6 (f) — strongest attack
+## Subject 6 (f) — strongest attack
 
 The symbolic harness replaced the author's large forward sweep by a complete
 quotient table modulo (2^{e+1}). It confirmed depth-1 decidability and found
@@ -1184,7 +1184,7 @@ and both use (j=0) with an odd depth-1 child and exact funded-rail value
 has (D=7,b=2185,b'=1639), successor capital 3. Thus even the listed twin-ride
 law fixes only one rail, not the advertised full successor capital.
 
-## Lot 6 (f) — dependency check
+## Subject 6 (f) — dependency check
 
 Under the primary reading, PT and the rail valuations are definitional local
 algebra re-derived on this page and in the independent harness; M1 is
@@ -1194,13 +1194,13 @@ directly on its own consequence.
 Under the conservative dual reading, the frozen “Evidence stood on” section
 treats the tier-0 parity-transfer-law package as PT's carrier. If classified as
 a consumed claim rather than verified definition, both T1 and T3 additionally
-fail part (e). The lot falls under either reading. L683's tier-1-at-pin,
+fail part (e). The subject falls under either reading. L683's tier-1-at-pin,
 tier-2-live move is irrelevant under both states; FLOOR is not used. There is
 no batch-internal citation or cycle.
 
-## Lot 6 (f) — verdict
+## Subject 6 (f) — verdict
 
-**Lot verdict: refuted-as-stated.** Per asserted result, T1's exact ledger
+**Subject verdict: refuted-as-stated.** Per asserted result, T1's exact ledger
 survived its independent telescoping, enumeration, and mutation attacks under
 the definitional-PT reading. T3's parity decision boundary also survived, but
 its claimed exact-successor-capital increment is disproved by two canonical
@@ -1226,60 +1226,60 @@ the conservative tier-0-carrier reading.
 The disjointness argument, exact-arithmetic discipline, and failing inputs are
 recorded in `harness/lot_a/README.md`.
 
-- Lot (b) structurally disjoint reverse-graph census:
-  `<scratch>/harness/lot_b/independent_split_census.py`
+- Subject (b) structurally disjoint reverse-graph census:
+  `<scratch>/harness/subject_b/independent_split_census.py`
 
   ```sh
-  <scratch>/tmp/venv_stdlib/bin/python <scratch>/harness/lot_b/independent_split_census.py
+  <scratch>/tmp/venv_stdlib/bin/python <scratch>/harness/subject_b/independent_split_census.py
   ```
 
-- Lot (b) exact boundary and consequence attack:
-  `<scratch>/harness/lot_b/boundary_audit.py`
+- Subject (b) exact boundary and consequence attack:
+  `<scratch>/harness/subject_b/boundary_audit.py`
 
   ```sh
-  <scratch>/tmp/venv_stdlib/bin/python <scratch>/harness/lot_b/boundary_audit.py
+  <scratch>/tmp/venv_stdlib/bin/python <scratch>/harness/subject_b/boundary_audit.py
   ```
 
-Both lot-(b) legs use Python integers/Fractions only. Their disjointness,
+Both subject-(b) legs use Python integers/Fractions only. Their disjointness,
 negative controls, expected outputs, and commands are recorded in
-`harness/lot_b/README.md`.
+`harness/subject_b/README.md`.
 
-- Lot (c) frozen author rerun:
-  `<scratch>/harness/lot_c/rerun_census_horizon.sh`
+- Subject (c) frozen author rerun:
+  `<scratch>/harness/subject_c/rerun_census_horizon.sh`
 
   ```sh
-  bash <scratch>/harness/lot_c/rerun_census_horizon.sh
+  bash <scratch>/harness/subject_c/rerun_census_horizon.sh
   ```
 
-- Lot (c) independent exact legs:
-  `<scratch>/harness/lot_c/independent_horizon.py`,
+- Subject (c) independent exact legs:
+  `<scratch>/harness/subject_c/independent_horizon.py`,
   `sufficiency_exact.py`, and `saturation_check.py`
 
   ```sh
-  python3 <scratch>/harness/lot_c/independent_horizon.py
-  python3 <scratch>/harness/lot_c/sufficiency_exact.py
-  python3 <scratch>/harness/lot_c/saturation_check.py
+  python3 <scratch>/harness/subject_c/independent_horizon.py
+  python3 <scratch>/harness/subject_c/sufficiency_exact.py
+  python3 <scratch>/harness/subject_c/saturation_check.py
   ```
 
 The exact-arithmetic discipline, structural disjointness, concrete failing
-inputs, and expected outputs are recorded in `harness/lot_c/README.md`.
+inputs, and expected outputs are recorded in `harness/subject_c/README.md`.
 
-- Lot (d) bounded two-instrument rerun and attacks:
-  `<scratch>/harness/lot_d/`
+- Subject (d) bounded two-instrument rerun and attacks:
+  `<scratch>/harness/subject_d/`
 
   ```sh
-  python3 <scratch>/harness/lot_d/rerun_both.py --timeout 2100
-  python3 <scratch>/harness/lot_d/independence_attack.py
-  python3 <scratch>/harness/lot_d/independent_reverse_sample.py
-  bash <scratch>/harness/lot_d/verbatim_rerun.sh
+  python3 <scratch>/harness/subject_d/rerun_both.py --timeout 2100
+  python3 <scratch>/harness/subject_d/independence_attack.py
+  python3 <scratch>/harness/subject_d/independent_reverse_sample.py
+  bash <scratch>/harness/subject_d/verbatim_rerun.sh
   ```
 
 The full rerun deletes only nondeterministic runtime seconds before comparing
 JSON. The reverse leg uses exact integers and a disjoint enumeration direction;
 the static/data leg uses exact integers/Fractions. Disjointness and failing
-inputs are detailed in `harness/lot_d/README.md`.
+inputs are detailed in `harness/subject_d/README.md`.
 
-- Lot (e) structurally disjoint reverse/high-bit-lift transfer:
+- Subject (e) structurally disjoint reverse/high-bit-lift transfer:
   `<scratch>/harness/lot_e/independent_reverse_transfer.py`
 
   ```sh
@@ -1289,7 +1289,7 @@ inputs are detailed in `harness/lot_d/README.md`.
   Exact-integer discipline, closed-sum/orbit-lift disjointness, and the
   off-by-one and sign-flip inputs are in `harness/lot_e/README.md`.
 
-- Lot (f) symbolic boundary, exact ledger, and successor-capital attack:
+- Subject (f) symbolic boundary, exact ledger, and successor-capital attack:
   `<scratch>/harness/lot_f/symbolic_boundary_and_ledger.py`
 
   ```sh
@@ -1310,28 +1310,28 @@ are on the `README` page beside each group.
 |---|---|
 | `lot_a/independent_exact.py` | `math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/independent_exact.py` |
 | `lot_a/mutation_gate.py` | `math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/mutation_gate.py` |
-| `lot_b/independent_split_census.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_b/independent_split_census.py` |
-| `lot_b/boundary_audit.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_b/boundary_audit.py` |
-| `lot_c/independent_horizon.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_c/independent_horizon.py` |
-| `lot_c/sufficiency_exact.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_c/sufficiency_exact.py` |
-| `lot_c/saturation_check.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_c/saturation_check.py` |
-| `lot_d/independence_attack.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_d/independence_attack.py` (one declared path repair) |
-| `lot_d/independent_reverse_sample.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/lot_d/independent_reverse_sample.py` |
+| `subject_b/independent_split_census.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_b/independent_split_census.py` |
+| `subject_b/boundary_audit.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_b/boundary_audit.py` |
+| `subject_c/independent_horizon.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_c/independent_horizon.py` |
+| `subject_c/sufficiency_exact.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_c/sufficiency_exact.py` |
+| `subject_c/saturation_check.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_c/saturation_check.py` |
+| `subject_d/independence_attack.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_d/independence_attack.py` (one declared path repair) |
+| `subject_d/independent_reverse_sample.py` | `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/verify/subject_d/independent_reverse_sample.py` |
 | `lot_e/independent_reverse_transfer.py` | `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e/independent_reverse_transfer.py` (one declared path repair) |
 | `lot_f/symbolic_boundary_and_ledger.py` | `math/spine_potential/L528_g2_prime_top_density_kill/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_f/symbolic_boundary_and_ledger.py` (one declared path repair) |
 
 Every declared repair is paths only; no assertion, datum, or verdict path
 changed in any leg. `independence_attack.py`'s: the frozen extraction root,
-which the steward reached through its node estate, is now a required
+which the reviewer reached through its runtime storage, is now a required
 argument, as in the sibling `mutation_gate.py`. `independent_reverse_transfer.py`'s
 and `symbolic_boundary_and_ledger.py`'s: the rerun line in each docstring now
-names the committed copy instead of the node estate.
+names the committed copy instead of the runtime storage.
 
 Three wrappers are deliberately not adopted, all of them author reruns bound
-to the steward's scratch extraction rather than independent verifier content:
-`lot_c/rerun_census_horizon.sh`, `lot_d/rerun_both.py`, and
-`lot_d/verbatim_rerun.sh`. The engines they drive are committed corpus
+to the reviewer's scratch extraction rather than independent verifier content:
+`subject_c/rerun_census_horizon.sh`, `subject_d/rerun_both.py`, and
+`subject_d/verbatim_rerun.sh`. The engines they drive are committed corpus
 evidence that re-runs directly from its own claim home, and each wrapper's
-finding is recorded in the lot text above — including `verbatim_rerun.sh`'s,
+finding is recorded in the subject text above — including `verbatim_rerun.sh`'s,
 whose missing-output-directory defect is repaired on the extended-levels
 evidence page. Their loss costs no independent leg.

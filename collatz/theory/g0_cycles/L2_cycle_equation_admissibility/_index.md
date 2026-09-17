@@ -106,7 +106,7 @@ second (`--quick` trims the exhaustive ranges).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with green machine evidence. Holding at tier 2: an independent
-fresh-context refutation campaign — an
+fresh-context refutation review — an
 integral-realizer scan of all parity words to n = 17 (exactly 59 nonzero
 integral realizers, all parity-faithful, all rotations or multiples of
 true cycles), the formal-orbit identity exhaustive to n = 12 with two
@@ -146,7 +146,7 @@ realizability caveat is part of the statement, not a gap.
   (revision, scope, verdict) is retained in this repository; the tier
   rests on this card's assertion until a record is filed under
   `evidence/verify/` or the tier is revised.
-- [x] Survived an independent fresh-context refutation campaign
+- [x] Survived an independent fresh-context refutation review
   (integral-realizer scan to n = 17, exhaustive formal-orbit and
   rho-bound checks).
 - [x] Evidence green: orbit formula, cycle equation on all four known

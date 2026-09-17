@@ -898,7 +898,7 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
    Weger, Acta Arith. 117 (2005), 51--70 (held 2010 update), exclude
    nontrivial \(m\)-cycles for \(m\le75\) using Archimedean linear forms and
    computational Diophantine approximation. The strongest published rung
-   recorded in the library/_index.md is Hercher's 2023 extension to \(m\le91\).
+   recorded in the library is Hercher's 2023 extension to \(m\le91\).
    KH1, if true, covers every word length and number of local minima at once.
    No anchored Baker/Stewart/Yu/Bugeaud estimate enters its statement,
    certificate, or evidence; those works are survey frontier only under CV1.

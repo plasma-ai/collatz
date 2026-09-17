@@ -151,7 +151,7 @@ to a step-closed superset of the encodings]].
 reproduced in full on [_proof.md](_proof.md), the census is an exhaustive finite
 scan with its method stated, and the R-avoidance argument is self-contained
 given L18's shapes. Machine evidence green in both modes. Holding at tier 1: an
-independent fresh-context refutation campaign re-simulated both cycles
+independent fresh-context refutation review re-simulated both cycles
 word-by-word on its own engine, re-classified all 265,719 words of length <= 11
 with independent first-hit semantics (exact agreement, census extended
 exhaustively through length 14), re-implemented R from L18's statement text and
@@ -166,7 +166,10 @@ door; the unsearched literature question is held open at the
 door, and the [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|computation shelf holds De
 Mol's 2009 solvability-boundaries survey for that charged search]] — a held
 input to the open door, not grounding for the claim. No kernel formalization
-exists or is named for this claim.
+exists or is named for this claim. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 
@@ -174,7 +177,7 @@ exists or is named for this claim.
   reproduced in full on [_proof.md](_proof.md); the census is
   exhaustive through length 11; R-avoidance holds by the repaired
   two-pattern criterion (repair disclosed in the fidelity note).
-- [x] Tier 1: an independent fresh-context campaign re-simulated both
+- [x] Tier 1: an independent fresh-context review re-simulated both
   cycles, re-classified all words through length 14, re-implemented R
   from L18's statement text, and audited the corollary logic; its one
   discovery (the period-120 third cycle) is a scope sharpening, not a

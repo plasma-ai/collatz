@@ -4,8 +4,10 @@ One command runs the binding pre-commit gates with a per-leg summary
 and a single exit code: the generated views current, `wiki update`
 pending-free and `wiki lint` clean on every wiki root present, the
 reference linter clean, the display gate clean, the tools test suite
-green, and pre-commit clean outside ``collatz/`` and ``lean/``. The Lean
-legs (build, axiom audit, and self-test stamp freshness) are too heavy to run by
+green, and pre-commit clean on every working file its configuration
+covers (``collatz/`` is excluded whole, and ``lean/`` apart from the
+shell scripts under ``lean/scripts/``). The Lean legs (build, axiom
+audit, and self-test stamp freshness) are too heavy to run by
 default and are never silently certified: they run under ``--lean``,
 run under ``--lean-if-changed`` unless the validated-tree receipt
 (``lean/.lake/validated.json``) already names the prospective ``lean/``
@@ -179,15 +181,17 @@ def run_gate(
         )
 
     # Cover existing tracked and untracked files so an unstaged migration
-    # receives the same checks as its eventual committed tree.
+    # receives the same checks as its eventual committed tree; only the
+    # paths the configuration excludes whole are dropped here.
     if precommit and (root / '.pre-commit-config.yaml').is_file():
         try:
             covered = [
-                path.relative_to(root).as_posix()
-                for path in tools.core.files.repository_files(root)
-                if not path.relative_to(root)
-                .as_posix()
-                .startswith((f'{MATH_DIR}/', 'lean/'))
+                name
+                for name in (
+                    path.relative_to(root).as_posix()
+                    for path in tools.core.files.repository_files(root)
+                )
+                if tools.core.files.reaches_precommit(name)
             ]
         except RuntimeError as e:
             legs.append(LegResult('pre-commit', 'FAIL', str(e)))

@@ -157,7 +157,7 @@ package's point: the analytic route's doors are proven locked, not
 merely unopened.
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- all four row theorems verified present and
+refutation review -- all four row theorems verified present and
 proved, with Lemma R's k = +-1 adelic qualifier confirmed original
 to the old proof page (the registry desc was truncated; no silent
 repair), the declared W'(iii) correction verified genuinely proved
@@ -179,11 +179,11 @@ violations, and a Prop-W all-windows stress (all 624 nonzero
 width-<=4 windows with entries in {-2..2} on six verified-aperiodic
 orbits of systems the filed evidence never touches, every window
 stream recurrently returning to v_2 = nu) -- failed to refute the
-claim. The campaign's dep-semantics flag is settled by ruling:
+claim. The review's dep-semantics flag is settled by ruling:
 depends_on keeps [L172] as shared-content attribution -- Sub-lemma
 P is L172's onset corollary restated self-contained here, so the
 edge records genuine shared content, unlike the analogy-only edges
-the L433 precedent drops. The campaign's harness is preserved
+the L433 precedent drops. The review's harness is preserved
 verbatim as
 [[theory/g2_divergence/gf/L180_pinning_package/evidence/verify/_index|verify]]
 evidence.

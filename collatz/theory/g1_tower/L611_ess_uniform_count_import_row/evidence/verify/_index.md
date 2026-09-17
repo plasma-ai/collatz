@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify
 desc: |
-  The keeper harness of the pooled independent docket pass whose
+  The keeper harness of the batch independent review whose
   adversarial audit adjudicated the pre-repair card refuted-as-stated
   -- the frozen Evertse 2004 carrier prints {1..r}, not
   {1..n}, in eq (1.3), so the card's "same nondegeneracy convention"

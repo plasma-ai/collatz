@@ -21,17 +21,13 @@ truth, source or consumer proof, class identification, application, transfer,
 dependency standing or tier.
 
 The reviewed subject is `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
-`84e32c39962fcc51f9245dad91a982a33a1efe25`.
-The [original source map](assets/SOURCE_MAP.md.txt) records the clause-level
-findings, fourteen separately labeled consumer excerpts and four-way account of
-rendering, display, contextual reading and assessment. Both are the reviewer's
-documents, findings theirs; their per-file digests, byte counts and Git blob
-identifiers, the inventories of repository operating-policy files and deployed
-operating files, the mentions of the deployed operating manifest, the
-delivery-marker, configuration, subscription-table and accounting sentences and
-the reviewer's deployment identifier were taken out under convention 9; the
-reviewer is named by role and model, and their subject revision, paths, scope
-and verdict are unchanged.
+`84e32c39962fcc51f9245dad91a982a33a1efe25`. The [original source
+map](assets/SOURCE_MAP.md.txt) records the clause-level findings, fourteen
+separately labeled consumer excerpts and four-way account of rendering, display,
+contextual reading and assessment. Both are the reviewer's documents, findings
+theirs; both were reduced under convention 9 to their subject, independence
+facts and findings; the reviewer is named by role and model, and their subject
+revision, paths, scope and verdict are unchanged.
 
 ## Frozen subject and filing boundary
 
@@ -56,16 +52,14 @@ remain historical author records.
 The reviewer also read holding-policy lines 970–1013 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The source map's input inventory lists the mathematical inputs
-only; the operating-environment files the reviewer could read (repository
-instructions, wiki conventions and campaign guides) are named in prose as
-isolation facts and omitted from the inventory because they are not
-mathematical inputs. The report and source map describe the return the
-reviewer delivered under `keepers/` (frozen inputs, manifest, identity audit,
-page record, twelve page renders and the extraction helper); none of it is
-tracked in this repository. What remains of it are the subject pages and
-consumer excerpts under `assets/subject/` and the held PDF; the renders are
-reproducible from the held PDF with the page-limited commands the report
-gives.
+only; the repository guidance pages the reviewer could read are named in prose
+as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The report and source map describe the return the reviewer
+delivered under `keepers/` (frozen inputs, manifest, identity audit, page
+record, twelve page renders and the extraction helper); none of it is tracked in
+this repository. What remains of it are the subject pages and consumer excerpts
+under `assets/subject/` and the held PDF; the renders are reproducible from the
+held PDF with the page-limited commands the report gives.
 
 ## Primary and actual exposure
 
@@ -98,25 +92,26 @@ The fourteen excerpts are preserved as plain files under `assets/subject/`,
 each in a directory named for its source path with `.excerpts` appended (so no
 directory carries a Markdown name), with its label as the filename
 (`LABEL.bytes`). Whole consumer identities are provenance, not permission to
-replace the excerpt set with full bodies. Byte bounds are zero-based and
-end-exclusive; line numbers in the original map are locators only.
+replace the excerpt set with full bodies. The line numbers are the original
+map's locators; the excerpt files carry the exact reviewed text, which starts
+or ends mid-line where the map says so.
 
-| Label | Consumer | Byte interval | Role |
+| Label | Consumer | Lines | Role |
 | --- | --- | --- | --- |
-| C01E01 | L433 index | [4321,5733) | Qualification/context only |
-| C01E02 | L433 index | [5733,6144) | Selected source-facing clauses only |
-| C02E01 | L433 proof | [2920,3498) | Qualification/context only |
-| C02E02 | L433 proof | [6242,6756) | Qualification/context only |
-| C03E01 | L434 index | [4384,7692) | Selected source-facing clauses only |
-| C04E01 | L434 proof | [2520,3191) | Selected source-facing clauses only |
-| C04E02 | L434 proof | [9887,12079) | Selected source-facing clauses only |
-| C05E01 | L437 index | [8847,9459) | Selected source-facing clauses only |
-| C06E01 | L437 proof | [4964,5602) | Selected source-facing clauses only |
-| C07E01 | L302 index | [931,1475) | Qualification/context only |
-| C07E02 | L302 index | [4276,4292) | Qualification/context only |
-| C07E03 | L302 index | [7069,8113) | Qualification/context only |
-| C08E01 | headline_decay_pin | [0,3948) | Selected source-facing clauses only |
-| C09E01 | character_sum_import | [0,3058) | Selected source-facing clauses only |
+| C01E01 | L433 index | 88–109 | Qualification/context only |
+| C01E02 | L433 index | 110–114 | Selected source-facing clauses only |
+| C02E01 | L433 proof | 68–77 | Qualification/context only |
+| C02E02 | L433 proof | 139–147 | Qualification/context only |
+| C03E01 | L434 index | 90–142 | Selected source-facing clauses only |
+| C04E01 | L434 proof | 59–69 | Selected source-facing clauses only |
+| C04E02 | L434 proof | 217–252 | Selected source-facing clauses only |
+| C05E01 | L437 index | 162–171 | Selected source-facing clauses only |
+| C06E01 | L437 proof | 112–122 | Selected source-facing clauses only |
+| C07E01 | L302 index | 22–30 | Qualification/context only |
+| C07E02 | L302 index | 82 | Qualification/context only |
+| C07E03 | L302 index | 141–155 | Qualification/context only |
+| C08E01 | headline_decay_pin | 1–74 | Selected source-facing clauses only |
+| C09E01 | character_sum_import | 1–62 | Selected source-facing clauses only |
 
 C05E01 ends within L437's final permitted line; C01E02 excludes its terminating
 newline. These and the other precise newline/blank-line seams remain unchanged.

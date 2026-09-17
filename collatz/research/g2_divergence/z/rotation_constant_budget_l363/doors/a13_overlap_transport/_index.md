@@ -8,9 +8,11 @@ desc: |
   is void: the two kills have opposite value-bound directions and
   disjoint word objects. Walled as a transport; the reopen price is
   a genuinely new bridging lemma.
+tags: []
+sources: []
 status: walled
 created: 2026-07-24T00:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors/a13_overlap_transport

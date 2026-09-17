@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/harness/README
 title: L567 independent attack harness
-desc: Rerun and negative-control recipe for the pool2 lot-3 attack leg verify_l567.py kept in this directory.
+desc: Rerun and negative-control recipe for the earlier batch's subject-3 attack leg verify_l567.py kept in this directory.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z

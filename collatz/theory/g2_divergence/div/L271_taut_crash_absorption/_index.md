@@ -191,7 +191,7 @@ the certified watermarks quoted above, and the c = -1 parameter
 V_- = 3 keeps the statement sign-honest.
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- a clause-by-clause silent-drift hunt over
+refutation review -- a clause-by-clause silent-drift hunt over
 all four parts that came up empty, the E4 rider and the
 V-certificate provenance verified faithfully carried with the
 honest no-sweep-rerun disclosure, and the LP-program disposition
@@ -210,7 +210,7 @@ recomputed independently, a fresh V = 2^20 descent certificate
 with absorption verified on 178 constructed large-n cases plus the
 never-tested prime V = 977, and the Corollary B cycle identity
 cross-checked against L172's realization table -- failed to refute
-the claim, with zero precision findings. The campaign's harness is
+the claim, with zero precision findings. The review's harness is
 preserved verbatim as
 [[theory/g2_divergence/div/L271_taut_crash_absorption/evidence/verify/_index|verify]]
 evidence.

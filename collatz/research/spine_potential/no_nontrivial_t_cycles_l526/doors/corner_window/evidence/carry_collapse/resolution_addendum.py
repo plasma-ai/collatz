@@ -4,7 +4,7 @@ dichotomy + certified corner exponent + count margin, R3 degree-2 probe.
 
 Exact arithmetic throughout (int / fractions.Fraction). Stdlib only.
 
-Word conventions (match the corpus and the 2.13 attack/converge engines):
+Word conventions (match the corpus and the attack/converge engines):
   - a word w is a string over {'1','0'}, leftmost letter applied first;
   - the letter '1' is the odd (shortcut) step y -> (3y+1)/2, '0' is y -> y/2;
   - K(w) = #ones, A(w) = len(w), the affine action is

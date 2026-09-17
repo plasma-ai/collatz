@@ -185,7 +185,7 @@ N3(19)/N3(21)/N3(22) values were confirmations of an already-recorded table, not
 new computations -- this page states them as such); both records live on the
 [[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition]]
 door. Holding at tier 1: the repaired statement was re-verdicted NOT REFUTED by
-the same independent campaign — its frozen-machinery attainer sweep matches the
+the same independent review — its frozen-machinery attainer sweep matches the
 pinned attainer sets exactly ({(1,0), (2,1)} for m = 3, k <= 22; {(1,0), (5,1),
 (7,17), (7,13)} for m = 5, k <= 12, legitimized by the statement's
 canonical-residue encoding under which T(0) = 0), the numerics-scoped layer-1

@@ -164,7 +164,7 @@ tail]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), machine-checked on enumerated chains by the
 evidence. The claim holds at tier 2: an independent fresh-context
-refutation campaign matched the filed statement to the rescoped row
+refutation review matched the filed statement to the rescoped row
 clause-for-clause with the historical trap (the refuted naive
 "on-lattice iff closed") carried honestly and all three
 counterexample tails pinned; re-derived everything by hand (the
@@ -177,7 +177,7 @@ tier/lean disclosure below complete with no unearned tier claim; and
 mounted original attacks (a fresh a = 2 tail witness in the
 dichotomy class the pinned tails skip, a 3.5x independent
 enumeration, and a method-independent cycle census at 5x the step
-budget) that failed to refute the claim. The campaign's harness is
+budget) that failed to refute the claim. The review's harness is
 preserved verbatim as
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/_index|verify]]
 evidence. The declaration named in the `lean:` field exists in the
@@ -191,8 +191,11 @@ reaching-one bridges, the dependency the kernel proof closure
 consumes]]; the search box is
 machine evidence, not part of the packaged claim -- passes the axiom
 audit (propext, Classical.choice, Quot.sound; no sorry, no
-native_decide), and renders the whole statement faithfully,
-confirmed by a non-author statement audit.
+native_decide), and renders the whole statement faithfully, confirmed
+by a non-author statement audit. No record of that statement audit
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

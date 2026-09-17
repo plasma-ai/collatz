@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/evidence/endpoint_window_sweep
@@ -24,13 +24,10 @@ and the check inventory.
 
 [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/evidence/endpoint_window_sweep/sweep.py|sweep.py]]: ...
 
-[[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/evidence/endpoint_window_sweep/sweep_results.json|sweep_results.json]]: ...
-
 ***
 
-The pack is self-verifying: sweep.py regenerates every field of
-sweep_results.json from exact integers, coord_check.py independently
+The pack is self-verifying: sweep.py computes every field of its JSON
+verdict from exact integers and prints it, coord_check.py independently
 confirms the raw-T coordinate identification on a sample of windows,
-and the MANIFEST states exactly which driver and results constitute
-the run of record. A reader re-runs the driver rather than trusting the
-committed results.
+and the MANIFEST states exactly what the driver checks. A reader re-runs
+the driver; no run output is committed.

@@ -53,8 +53,8 @@ the LNCS version of record is unread.
 
 In the corpus,
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's
-retained verification report]] (lot 2 of the pooled report on the L584
-card, whose four-lot original is preserved among
+retained verification report]] (subject 2 of the batch report on the
+L584 card, whose four-claim batch original is preserved among
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification assets]]) used the proposition as the external check of the
 recurrence formula in the card under audit: with beta = 1/log_2 3 and

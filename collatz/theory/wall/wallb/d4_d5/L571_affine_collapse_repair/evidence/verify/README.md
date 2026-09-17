@@ -2,7 +2,7 @@
 name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README
 title: L571 — adopted keeper legs of the independent verification
 desc:
-  The three keeper legs of the pooled fresh-context verification's harness carrying L571's
+  The three keeper legs of the batch fresh-context verification's harness carrying L571's
   refutation-failed pass — exact-arithmetic, pin-bound, author-independent —
   with the run commands, GREEN sentinels, and each leg's route relation to the
   author evidence stated exactly.
@@ -14,7 +14,7 @@ updated: 2026-09-05T00:54:50Z
 
 # L571 — adopted keeper legs of the independent verification
 
-The three legs of the pooled fresh-context verification's harness whose
+The three legs of the batch fresh-context verification's harness whose
 refutation-failed pass carries this row's tier (the card's tier
 paragraph holds the grading record), adopted here as the claim-local
 keeper home. All verdict paths use exact Python integers and

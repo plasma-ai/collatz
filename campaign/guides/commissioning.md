@@ -300,8 +300,8 @@ once (below) so new worktrees receive a copy-on-write cache clone; do not add
 `.venv`. Setup warns when the cache is cold, while admiral and shipwright fetch
 it. In-place gates never fetch the cache: they fail before building from a
 source-only dependency checkout. The Lean leg runs the full build, axiom audit,
-and refusal self-test stamp check. A matching validated-tree receipt permits the
-node's conditional Lean skip; parent validation always runs the full leg. The
+and self-test stamp check. A matching validated-tree receipt permits the node's
+conditional Lean skip; parent validation always runs the full leg. The
 validated-tree receipt is a gate convenience and never an acceptance record; a
 tier-2 warrant stays bound to its checked commit until a fresh non-author clean
 gate.

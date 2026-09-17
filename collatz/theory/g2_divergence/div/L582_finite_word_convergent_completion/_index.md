@@ -103,7 +103,7 @@ fence, map convention, or certificate clause, with every total
 definition fenced before it contributes to the conjunction; the full
 audit report is adopted at `evidence/verify/fidelity_report.md`.
 (iii) The adversarial history beneath it: the whole statement survived
-the independent pooled fresh-context adversarial verification charged to
+the independent batch fresh-context adversarial verification charged to
 refute the row frozen at pin
 `dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
 **refutation-failed** on a structurally disjoint harness — residue-first
@@ -113,7 +113,7 @@ nonzero words through length 10, including the clause (iv) surface the
 author leg does not exercise. The adopted keeper leg, its exact witness
 table, and the self-contained in-repo rerun recipe live under
 `evidence/verify/` — the durable record of that verification. The
-pooled verification's grading record remains incomplete as annotated:
+batch verification's grading record remains incomplete as annotated:
 the adjudication was recorded only by a role phrase naming no grader —
 the second grader is unnamed, and no durable pass/void grading record
 accompanies that move (found by a later fresh-context verification,
@@ -126,7 +126,7 @@ self-promotion.
 ## Roadmap
 
 - [x] **Verify leg:** independent fresh-context adversarial pass
-  complete — the whole statement survived the pooled verification's disjoint
+  complete — the whole statement survived the batch verification's disjoint
   harness (refutation-failed).
 - [x] **Tier-2 gate:** kernel triple (`Collatz.L582.claim`) plus the
   non-author whole-statement fidelity audit (fidelity-confirmed;
@@ -138,12 +138,14 @@ self-promotion.
   and Lagarias's surveys) read before any novelty language is added
   here or at any consumer.
 
-## Verification record (4.11)
+## Verification record
 
 The L582 verification RECORD — this card's tier paragraph, the
-evidence page's verify-leg entry, and the cited pooled report/harness
-— was adjudicated **refuted-as-stated** at the 4.11 REVIEW on the
-report of the later fresh-context verification (2ea1eea7).
+evidence page's verify-leg entry, and the cited batch report/harness
+— was adjudicated **refuted-as-stated** in the report of the later
+fresh-context verification, filed at commit 2ea1eea7 and retained as a
+readable copy at
+`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/batch_report_2ea1eea7.md`.
 Record defects only: the row's mathematics and its ledger standing
 were not re-adjudicated and are untouched. Defects found:
 
@@ -159,7 +161,7 @@ were not re-adjudicated and are untouched. Defects found:
   committed bytes (repaired: the `evidence/verify/` recipes use only
   in-repo artifacts).
 
-What survives: the pooled harness reconstructs green from committed
+What survives: the batch harness reconstructs green from committed
 bytes — 9/9 grouped checks over 2,036 words, the regenerated table
 byte-identical to the committed one, the negative control red — and
 the independent record audit replayed all 2,036 certificates

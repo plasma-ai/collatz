@@ -32,5 +32,5 @@ asserts. The minus-side congruence is checked at every `g = 1` hop with
 exactness at `2^{d'+2}` (exactly the statement's `g ≡ 1` depth demand),
 the plus-side congruence at every hop with exactness at `2^{g+1}`, and
 the exact floor form `m' = r + q·3^d` with its genuine iff
-`m' = r ⟺ m' < 3^d` at every `g = 1` hop. Standard library/_index.md only, integers
+`m' = r ⟺ m' < 3^d` at every `g = 1` hop. Standard library only, integers
 only, deterministic, under a second.

@@ -8,9 +8,11 @@ desc: |
   L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, importing no
   source standing and supplying no windowed coset-minimum lower bound. SBC
   and NK stay source-only leads; the pointwise gap is the residual.
+tags: []
+sources: []
 status: dormant
 created: 2026-07-24T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program

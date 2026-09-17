@@ -157,7 +157,7 @@ seconds (`--quick` trims the random-word count).
 
 **Standing.** Proved: every identity is re-derived in
 [_proof.md](_proof.md) and machine-verified by the evidence. Holding
-at tier 1: an independent fresh-context refutation campaign -- all
+at tier 1: an independent fresh-context refutation review -- all
 six identities re-derived by hand, degenerate all-odd words and
 sign/zero coverage probed, 300/300 arbitrary tuples failing the
 sign-uniform relations, and an extreme word at y ~ 4.3e-12 --
@@ -171,7 +171,10 @@ re-proved here. Within the catalog, (A) is a theorem of this page;
 and that printed input. The doors record the two residual algebraic
 directions (functional equation: open; norm-form reading: closed)
 and the joint-local profile question, since answered by
-[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]].
+[[theory/g0_cycles/L118_joint_local_blindness/_index|L118]]. No record
+of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Literature.** Part (B)'s one printed input is shelf-held:
 [[library/simons_de_weger_2010_mcycles_bounds/_index|the linear-forms shelf's
@@ -193,7 +196,7 @@ uniform-cancellation route]].
   the catalog is profile-blind (tower witness), so the re-aim
   stands -- profile constraints or an m-aware margin bound, never a
   re-packaged linear-forms application.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived.
 - [x]
   [[research/g0_cycles/rotation_identity_catalog_l117/doors/norm_form_reading/_index|norm_form_reading]]

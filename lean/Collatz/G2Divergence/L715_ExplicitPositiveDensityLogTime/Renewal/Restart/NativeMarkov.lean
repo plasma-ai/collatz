@@ -76,7 +76,7 @@ theorem lemma79_pmfToOuterMeasure_le_mul_le_expectation
     simp [Set.indicator, hnot]
 
 /-- Scaled native Markov inequality.  Only the common expectation base is
-cancelled; the scale may be any extended nonnegative real. -/
+canceled; the scale may be any extended nonnegative real. -/
 theorem lemma79_pmfToOuterMeasure_base_mul_scale_gt_le_inv
     {Omega : Type*} (mu : PMF Omega)
     (F : Omega -> ENNReal) (base scale : ENNReal)

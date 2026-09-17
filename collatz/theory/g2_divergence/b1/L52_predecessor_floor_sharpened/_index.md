@@ -143,7 +143,7 @@ instantiate deeper]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 machine evidence green in quick and full modes. Holding at tier 1: an
-independent fresh-context refutation campaign -- the filed statement matched
+independent fresh-context refutation review -- the filed statement matched
 digit-for-digit to the registry row (the exact rational c_*, theta = 27/64,
 K = 1, quantifiers unweakened), the depends_on [L40] edge confirmed non-circular
 (proof-level consumption of L40's lemmas, never its theorem), every lemma
@@ -160,9 +160,9 @@ showing 27/64 feasibility is genuine and BOTH frontier failures -- 273/640 and
 28/64 -- are genuine at sup weights rather than weight-slack artifacts; a
 ground-truth lift-structure check on 7,167 fresh roots; the Lemma F recursion on
 747 fresh pairs to depth 13; end-to-end real-x floors at six fresh roots to
-2^20) -- failed to refute the claim. The campaign's one precision finding is
+2^20) -- failed to refute the claim. The review's one precision finding is
 recorded honestly: the main harness certifies the frontier infeasibilities with
-lower-bound weights (one-sided for that purpose); the campaign's sup-weight
+lower-bound weights (one-sided for that purpose); the review's sup-weight
 enclosures confirm both failures are genuine regardless, and that enclosure
 harness is preserved verbatim as
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/verify/_index|verify]]

@@ -3,7 +3,7 @@
 s1_size_lemma_check.py — exact size-lemma package check (depth-collapse cell).
 
 Exact-integer verification of the (S1)/(S2)/Delta size-lemma package
-staged in tmp/resolve/promote/s1_size_lemma_draft.md. All objects are
+stated on the depth-collapse door page. All objects are
 built from the convergent ladder of log2 3 alone (L337(N1)'s continuant
 coefficients, L618's depth continuant K); no seam, sign, or 3n+c input
 enters anywhere (the c-scaling fence is structural for this lemma).

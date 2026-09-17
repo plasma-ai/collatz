@@ -29,7 +29,6 @@ WITNESSES = [
     (1, 4, 6, 12_835),
     (1, 10, 3, 12_999),
 ]
-STAMP = "3.5"
 
 
 def digest_positive_integer(n: int) -> dict[str, Any]:
@@ -116,14 +115,12 @@ def main() -> int:
         for row in rows
     )
     result = {
-        "stamp": STAMP,
         "status": "PASS" if ok else "FAIL",
         "arithmetic": "exact Python integers; no floating-point verdict",
         "witnesses": rows,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
-    print(f"stamp={STAMP}")
     print(f"RESULT {result['status']}")
     for row in rows:
         delta = row["delta"]

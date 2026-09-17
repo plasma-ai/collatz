@@ -150,7 +150,7 @@ untried) and [extending the floor](../../../../research/g2_divergence/c2/level4_
 family).
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement matched to the pageless
+refutation review -- the statement matched to the pageless
 certificate row of record (floor, grid-tight ceiling, the strict
 rise as a two-point comparison with no monotonicity claim, the
 search-best scope in-statement), with the record's alias-collision
@@ -170,14 +170,14 @@ mirror and bigint one-shots, all green) adding three tightness pins
 the evidence never checks -- the floor r exactly min T_a/c_a with
 zero slack, the raw Perron ratio exactly equal to the pinned
 lam_raw, and the cap tight to sub-integer margin -- failed to
-refute the claim. The campaign's two findings are folded as they
+refute the claim. The review's two findings are folded as they
 stand: the stale "Remark R-c" citation in [_proof.md](_proof.md) now
 points at the filed L58's consumption audit with the old name
 attributed, and the dependency question is settled by ruling (the
 frontmatter keeps the row's [L58, L89, L432]; the statement's
 direct invocations of L15's axioms, Definition R1, and the L16
 transport are reachable through those listed dependencies, and this
-sentence records the direct consumption). The campaign's harness is
+sentence records the direct consumption). The review's harness is
 preserved as
 [[theory/g2_divergence/c2/L164_level4_barrier_bracket/evidence/verify/_index|verify]]
 evidence (one declared committer edit: the pinned-asset path

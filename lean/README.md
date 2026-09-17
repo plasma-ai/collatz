@@ -25,9 +25,11 @@ file records the warrant model and the operating instructions.
    `sorryAx` (an unfinished proof), native_decide artifacts, and any
    custom `axiom` fail the gate anywhere in the corpus. The audit
    also rejects foreign primitives in our modules — `axiom`
-   declarations themselves, `unsafe` constants, `@[implemented_by]`,
-   `@[extern]` — and checks the claim surface (below), and verifies
-   the committed `Manifest.json` is fresh.
+   declarations themselves, `unsafe` constants, `opaque` constants,
+   `partial def`s, `@[implemented_by]`, `@[extern]`, and any
+   reference to the `Lean.*` compiler API (metaprogramming) — and
+   checks the claim surface (below), and verifies the committed
+   `Manifest.json` is fresh.
 3. The self-test stamp matches the audit source, toolchain and dependency pins,
    self-test harness, and refusal fixtures. A changed bound input
    requires the full refusal suite again.
@@ -76,25 +78,29 @@ The triple:
 
 An independent reviewer auditing a claim statement reads
 `Collatz/Core.lean` (and its `Core/` leaves), the claim's
-`Statement.lean`, and the manifest pretty-print — never a proof file.
+`Statement.lean`, its `Fidelity.lean` pins when present, and the
+manifest pretty-print — never a proof file.
 
 Layout: one area directory per `collatz/theory/` area (CamelCase of the stem),
 one claim folder per lean-bearing wiki claim
 (`Collatz/<Area>/L<id>_<CamelSlug>/` with `Statement.lean`,
-`Proof.lean` when proved, `Fidelity.lean` once the claim's
-statement-fidelity pins have landed — the fidelity audit's product,
-honestly absent until that audit runs (statement-only shells and
-fragment landings may never carry one) — extra leaves free). Shared
-vocabulary lives in plain `namespace Collatz` with mathlib naming
-conventions: `Collatz/Core/` corpus-wide (frozen; extending it is a
-corpus-level decision), area `Common.lean` when a third claim in the
-area needs it, and area-level interface modules in plain
+`Proof.lean` when proved, `Fidelity.lean` when the claim carries
+statement-correspondence pins — kernel-checked pins of the
+correspondence between the Lean statement and the card's prose,
+which the statement-fidelity audit reads; the audit's own product is
+the record under the card's `evidence/verify/`, and the file's
+presence warrants neither an audit nor a tier (statement-only shells
+and fragment landings may never carry one) — extra leaves free).
+Shared vocabulary lives in plain `namespace Collatz` with mathlib
+naming conventions: `Collatz/Core/` corpus-wide (frozen; extending it
+is a corpus-level decision), area `Common.lean` when a third claim in
+the area needs it, and area-level interface modules in plain
 `namespace Collatz` that connect landed fragments to the filed
 vocabulary without adding a claim surface — in `G2Divergence/`,
-`OddPointExtraction`, `OddPointFullOrbit`, `OrbitDivergence`,
-`L393ActualOrbits` and `L581OrbitInstance` serve the L393 and L581
-fragments and the L683 triple, and each module's header states what
-it bridges and what it does not prove.
+`OddPointExtraction`, `OddPointFullOrbit`, `OrbitDivergence` and
+`L581OrbitInstance` serve the L393 and L581 fragments, the L325
+package and the L683 triple, and each module's header states what it
+bridges and what it does not prove.
 
 A `Fidelity.lean` may include conditional checks whose hypotheses name
 a correspondence the pins do not prove. Such a theorem establishes only
@@ -109,8 +115,16 @@ correspondence.
 and freshness-checked by `--check` (any diff fails). Per claim it
 records the triple declarations present with roles, the axiom set,
 the source module, the direct kernel dependency ids (`depends`), and
-the statement's pretty-print with its sha256 under the pinned pp
-options recorded in the manifest itself. Pretty-print churn at
+the statement's pretty-print under the pinned pp options recorded in
+the manifest itself, with two SHA-256 digests of that rendering:
+`sha256` digests the `statement` body as printed, so for a
+named-parts statement it renders only the part names and does not
+move under an edit inside a part; `sha256Unfolded` first
+delta-unfolds every constant in the claim's own `Collatz.L<id>`
+namespace and so is the one that reflects an edit inside a named
+part. A statement is still identified by commit and path, never by
+either digest (`wiki/anatomy.md`), and neither digest tracks
+constants in the shared `Collatz` namespace. Pretty-print churn at
 toolchain bumps is accepted: visible, diffable, reviewable. The
 `declarations` array is the cross-check surface the repo-level
 reference linter (`collatz reflint`) joins against claim frontmatter
@@ -171,13 +185,14 @@ new worktrees when available, with matching toolchain and dependency pins.
 
 The audit's value is its refusals, so those refusals are themselves
 tested. `scripts/audit_selftest.sh` injects one violating probe
-module per violation class (`scripts/selftest/` — sorried proof,
-native_decide, custom axiom, unsafe constant, `@[implemented_by]`,
-`@[extern]`, malformed claim triples, stale manifest) and requires
-the audit to fail each with the expected message, then requires the
-unmodified corpus to pass. Run it after any change to `Audit/`, the self-test
-harness, a refusal fixture, and at every toolchain or mathlib bump — a
-bump that silently disarms a
+module per violation class (`scripts/selftest/`, fourteen fixtures —
+sorried proof, native_decide, custom axiom, unsafe constant, opaque
+constant, partial def, `@[implemented_by]`, `@[extern]`,
+metaprogramming, four malformed claim triples, stale manifest) and
+requires the audit to fail each with the expected message, then
+requires the unmodified corpus to pass. Run it after any change to
+`Audit/`, the self-test harness, a refusal fixture, and at every
+toolchain or mathlib bump — a bump that silently disarms a
 check is exactly what it exists to catch. It refuses a cold compiled cache or
 an existing probe path, including a symlink, before injecting source. It rebuilds
 and re-imports the corpus once per fixture (minutes, not seconds), removes the

@@ -124,7 +124,7 @@ and terminating, and every UNSAT verdict carries an independently
 re-checked Farkas dual, so the assumed base reduces to the encoding
 argument (_proof.md, "Exact encoding") plus the word-level simulators — both
 of which the evidence re-validates rather than assumes. Holding at
-tier 1: an independent fresh-context refutation campaign re-derived
+tier 1: an independent fresh-context refutation review re-derived
 the transition relation on L18's canonical states from the
 statement text alone, reproduced the system shapes exactly with its
 own encoder before author contact (20 rows/9 vars plain, 44
@@ -139,7 +139,7 @@ exactly the statement's seven rows under family renumbering, and
 the D' plain core is the hand-checkable two-corner pair — confirmed
 the D' soundness gate, and ran an original mod-3/mod-4 refinement
 extension (64 rows/27 vars and 92 rows/36 vars, both UNSAT with
-verified certificates) beyond the committed grid. The campaign also
+verified certificates) beyond the committed grid. The review also
 observed that the committed duals refute the decrease rows even
 over free coefficients — stronger than the statement requires. The
 honest dependencies are
@@ -153,7 +153,10 @@ formulation of the core carried mistranslated T1/T7 parity labels
 and was refutable as stated; the corrected core is the one above,
 and the evidence keeps the catch falsifiable by exhibiting an exact
 SAT witness for the mistranslated set (doors). No Lean declaration
-is planned for this row; kernel status: not formalized.
+is planned for this row; kernel status: not formalized. No record of that
+verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
@@ -161,7 +164,7 @@ is planned for this row; kernel status: not formalized.
   independently verified Farkas duals, the 7-constraint core
   hand-checkable on [_proof.md](_proof.md), the parity-welding
   post-mortem, and the D' soundness gate with its contrasting core.
-- [x] Tier 1: an independent fresh-context campaign reproduced the
+- [x] Tier 1: an independent fresh-context review reproduced the
   system shapes from the statement text alone, decided all four
   systems with its own simplex and certificates, re-derived the
   cores, and extended the ladder to mod-3/mod-4 UNSAT beyond the

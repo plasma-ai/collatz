@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact day-one sign certificate for iteration 3.16.
+"""Exact sign certificate for the route's window inequality (author check).
 
 The inequality is Rochev 2011, Theorem 1.1, equation (1.13), specialized
 to the two Tschakaloff values in R1(a):

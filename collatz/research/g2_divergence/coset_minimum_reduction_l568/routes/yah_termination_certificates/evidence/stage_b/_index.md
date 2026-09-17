@@ -95,7 +95,7 @@ criteria.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verdict.json|verdict.json]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify_lots/_index|verify_lots/]]: The independent keeper harnesses retained from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_lot1.py for the encoding-lemma leg, independent_lots23.py for the quota-gap certificate and door-bridge legs); no float enters a verdict.
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/verify/_index|verify/]]: The independent keeper harnesses retained from the stage-(b) verification cycle: two disjoint exact-arithmetic verifiers (independent_encoding_lemma.py for the encoding-lemma leg, independent_quota_bridge.py for the quota-gap certificate and door-bridge legs); no float enters a verdict.
 
 ***
 
@@ -104,7 +104,7 @@ the two large generated rule families regenerate from the smoke
 scripts, and the compact 223-rule family is the committed artifact.
 Each committed rule JSON carries `count` and `sha256` for its own
 `rules` array in canonical form -- the digest of the computed rule
-set, which `verify_lots/independent_lot1.py` recomputes -- and
+set, which `verify/independent_encoding_lemma.py` recomputes -- and
 `fresh_stage_a_result.json` carries `transition_jsonl_sha256`, the
 digest of the transition rows that run regenerates.
 `run_fresh_stage_a.py` writes its rows, result, audit and log under

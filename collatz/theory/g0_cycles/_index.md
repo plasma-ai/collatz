@@ -5,7 +5,7 @@ desc: |
   The cycle-equation algebra and its counting infrastructure, the
   divisor-lattice and primitive-divisor obstructions, the
   Hercher/SdW ladder machinery, the W92* endgame at m = 92, and the
-  night-armada exclusion theorems.
+  exclusion theorems.
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
@@ -782,7 +782,7 @@ statement implying it closes m = 92 below the brute-force price,
 and it must consume Delta = 2^A - 3^K > 0, because the 3n-1 twin
 realizes the mirrored statement.
 
-**The night armada.** Beyond the crown, a fleet of exclusion
+**The exclusion fleet.** Beyond the crown, a fleet of exclusion
 theorems widens the front. RC-0, the fund-once target statement, is
 stated exactly in both charts — cycle-equation and parity-word —
 with the equivalence proved and its discharge gates mapped
@@ -862,7 +862,7 @@ closing price form a single conditional chain whose named inputs —
 the verified floor, the ceiling band, the ladder certificate, and
 Theorem 21' — are carried explicitly by every claim that consumes
 them. The two corner corollaries are unconditional at the cell. The
-night-armada exclusions stand on self-contained elementary
+exclusion theorems stand on self-contained elementary
 arguments or certified integer computation. Each claim's page
 carries its own standing and the scrutiny it has survived; the
 chapter asserts none beyond that.
@@ -915,7 +915,7 @@ fence-cell conductor prime 17218217 — is carried by
 survivor-pair record (L285), whose W92* terrain is carried by
 [[theory/g0_cycles/L374_m92_free_kills/_index|L374]] and
 [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]. *Computational
-campaign records of the old ladder program, unconsumed here and
+records of the old ladder program, unconsumed here and
 re-runnable from the rebuilt tools when needed:* the rotation-layer
 record log (L72), the reflection identity (L121), the silent-regime
 additive decomposition (L124; the silent-regime shortlist

@@ -80,7 +80,7 @@ false theorem; the operational form is a standing harness rule: run
 every candidate certificate class against (D', E), and a class that
 "succeeds" there is refuted a priori. The rig is one of the
 independent sightings of the sign/integrality-blindness wall across
-the campaign; the same fact has a transducer formalism (the negation
+the program; the same fact has a transducer formalism (the negation
 conjugation family, claim
 [[theory/models_computation/L491_negation_conjugation_transducer/_index|L491]])
 and congruence- and stratum-side
@@ -162,6 +162,9 @@ this claim in this tree.
   both cycles, the bridge-identity sweep to 10^6, D-side convention sanity) run
   to ground and walled at
   [[research/models_computation/cousin_kill_rig_l42/doors/refute_the_rig/_index|refute_the_rig]].
+  No record of that verification (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record is filed
+  under `evidence/verify/` or the tier is revised.
 - [x] Machine evidence green in quick and full modes with mutation
   probes.
 - [ ] Kill rigs along general (m, b), the L491 conjugation family's tag-side

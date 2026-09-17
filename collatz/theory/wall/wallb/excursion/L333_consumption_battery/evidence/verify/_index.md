@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/excursion/L333_consumption_battery/evidence/verify
 desc: |
-  Second-route checks for L333 from the wall steward's adversarial
+  Second-route checks for L333 from the independent reviewer's adversarial
   adjudication: leg A reproduces the battery core with fresh
   machinery (P1-P4, N1, cleaning shifts); leg B (original design)
   executes the
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L333 and confirmed both handoff concerns (the P1
 swapped-read BFS short-circuit -- a dead code path whose verdict is
 ROBUST once executed -- and the unchecked break-at-22 import,

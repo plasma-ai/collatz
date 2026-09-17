@@ -94,7 +94,7 @@ branching biconditional, and the odd-preimage residue facts as
 companion declarations); no such declaration exists in this tree yet,
 so the `lean:` field stays empty until it lands, and no tier is
 asserted on its account. Holding at tier 1: an independent
-fresh-context refutation campaign -- the statement audited against the
+fresh-context refutation review -- the statement audited against the
 row of record including the sign-blindness prose re-derived by hand,
 the elementary proof re-derived completely with both corollaries, the
 evidence mutation-tested for teeth, and original attacks pressed far
@@ -102,7 +102,9 @@ beyond the filed scans (random-m census at the 10^9/10^12/10^15
 scales via the parity split; boundary handwork through the
 trivial-cycle edge; the mod-18 transition exhaustive to 10^7; the
 3-adic self-similarity seed checked to depth 4) -- failed to refute
-the claim.
+the claim. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until
+a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

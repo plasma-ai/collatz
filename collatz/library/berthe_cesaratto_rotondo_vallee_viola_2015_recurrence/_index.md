@@ -96,8 +96,8 @@ The corpus consumes Proposition 2 in two retained verification records,
 both evidence pages rather than claim rows, and no claim cites the
 paper.
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's
-retained verification report]] -- lot 2 of the pooled four-lot report
-on the L584 card that L583 remints -- states that "the external
+retained verification report]] -- subject 2 of the four-claim batch
+report on the L584 card that L583 remints -- states that "the external
 recurrence formula was checked against" this paper's Proposition 2,
 linking the author copy: for h' <= N < h'' it gives R_beta(N) = Lambda.
 In the report's restatement, beta = 1/log_2 3 is the slope of the
@@ -108,8 +108,8 @@ convergents of log_2 3 are consecutive continuants of its reciprocal
 beta, Proposition 2 at q_{k−1} = h', q_k = h'' gives
 R_beta(N) = N − 1 + h'' + h' = Lambda exactly on the report's range
 h' <= N <= h'' − 1, and its table entry N = 82, Lambda = 230 at the rung
-(19, 12) is the instance h' = 65, h'' = 84. The whole four-lot original
-is preserved, with the same sentence, among the assets of
+(19, 12) is the instance h' = 65, h'' = 84. The whole four-claim batch
+original is preserved, with the same sentence, among the assets of
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home]]. The L583 card itself imports the recurrence formula
 from

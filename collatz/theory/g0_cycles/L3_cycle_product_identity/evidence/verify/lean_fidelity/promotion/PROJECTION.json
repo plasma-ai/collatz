@@ -64,7 +64,7 @@
       {
         "json_pointer": "/issuer",
         "operation": "replace",
-        "retained_value": "Non-author promotion decider: a Claude Fable 5.1 session (Fable), distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
+        "retained_value_description": "A role description of the decider that still used the word session; the later transformations below replace it, so the text is not re-quoted here.",
         "reason": "Reduce the seat narrative to a role description; the issuer's model and distinctness from author, examiner, grader and integrator are kept."
       },
       {
@@ -143,7 +143,7 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
         "operation": "replace",
-        "retained_value": "independent Codex examiner, fresh blind sealed session commissioned separately from the session that registered L3 and from that author's collaborators",
+        "retained_value_description": "A description of the examiner that still used the word session; the later transformation below replaces it, so the text is not re-quoted here.",
         "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
       },
       {
@@ -442,6 +442,68 @@
         "operation": "replace",
         "retained_value": "Independence is graded as disclosed: the examiner commission, the history of the examiner's separation from the author and primary isolation records were not supplied to the grader; mechanical isolation facts support but do not by themselves prove what the examiner read.",
         "reason": "Describe the unsupplied examiner records by the examiner's separation from the author without the word session (convention 9); the preserved limit is unchanged in substance. The grader's limits array under prong_2_whole_statement_fidelity_audit reproduces the limits of the exact GRADING.json and is left as the grader wrote it."
+      }
+,
+      {
+        "json_pointer": "/issuer",
+        "operation": "replace",
+        "retained_value": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; it operated the examiner, grader and clean-gate work in custody only",
+        "reason": "Describe the decider's operating role in contract terms rather than as a lifecycle operator (convention 9); its model and distinctness facts are unchanged."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/issuer_role",
+        "operation": "replace",
+        "retained_value": "operator of the examiner and grader work and of the clean-gate intake, in custody only; no mathematical content supplied to the examiner or the grader before its verdict.",
+        "reason": "Describe the operating role in contract terms rather than as a lifecycle operator (convention 9); the custody and no-content facts are unchanged."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/fable_is_not/3",
+        "operation": "replace",
+        "retained_value": "the integrator",
+        "reason": "Name the party by its contract role; root is a harness station name (convention 9)."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/model_family_overlap",
+        "operation": "replace",
+        "retained_value": "The decider and the grader both run Claude Fable 5.1; they were distinct, and the grader ran fresh-context, blind and sealed. Disclosed so the integrator and readers can weigh it.",
+        "reason": "Name the integrator by its contract role rather than as root (convention 9); the overlap, distinctness and isolation facts are unchanged."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/nature_of_this_decision",
+        "operation": "replace",
+        "retained_value": "Applies the grader's recorded conditional support (tier_supported_by_combined_evidence 2 with three filing conditions; tier_asserted_by_grader null) after verifying each condition against retained evidence at the exact revision. It is an eligible non-author decision for the integrator to file, not self-promotion by any author, and not a substitute for the grade.",
+        "reason": "Name the integrator by its contract role rather than as root (convention 9); the nature of the decision is unchanged."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/root",
+        "operation": "rename",
+        "new_member": "integrator",
+        "retained_value": "the integrator is the author, supplied no tier assertion, and files this decision mechanically.",
+        "reason": "Name the member and the party by the contract role rather than by the harness station name root (convention 9); the facts are unchanged."
+      },
+      {
+        "json_pointer": "/decision/summary",
+        "operation": "replace",
+        "retained_value_description": "The summary's final sentence names the integrator in place of root; the rest of the summary is unchanged.",
+        "reason": "Name the integrator by its contract role rather than as root (convention 9)."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/2/evidence",
+        "operation": "replace",
+        "retained_value": "Non-author clean gate ./lean/scripts/gate.sh --clean dcf6bc8f01071fde76845f9088e3c036245c3a62 exited 0; its receipt, result, packet manifest and intake records were verified; the gate facts are retained as CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md. Citation in the claim page remains for the integrator to file.",
+        "reason": "Name the integrator by its contract role rather than as root (convention 9); the condition, its status and the gate facts are unchanged."
+      },
+      {
+        "json_pointer": "/disclosed_limits_preserved/3",
+        "operation": "replace",
+        "retained_value": "The clean-gate runner's non-author standing rests on its own declaration and the integrator's intake; the gate checked stamp freshness, not the full refusal suite; the gate records live in workspace custody until the integrator retains a portable citation in the corpus.",
+        "reason": "Name the integrator by its contract role rather than as root (convention 9); the preserved limit is unchanged in substance."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
+        "operation": "replace",
+        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "reason": "Keep the edition note accurate after the plain-terms edits to GRADING.md, which its RETENTION.json lists."
       }
     ]
   },

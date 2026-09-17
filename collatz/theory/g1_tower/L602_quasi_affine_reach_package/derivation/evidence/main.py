@@ -29,7 +29,7 @@ driver's own all-green line:
                            split, the exact rho-window enclosures, the
                            lex-tie closure (380 schedules), and the
                            presentation-doubling probe;
-  audit_k4_reach.py     -- the fourth-seat audit: Lemmas A-C, Theorem
+  audit_k4_reach.py     -- the fourth independent audit: Lemmas A-C, Theorem
                            R, and the no-cancellation aggregation
                            re-implemented independently on fresh K=4
                            ground (260 schedules, 145,600 anchors).

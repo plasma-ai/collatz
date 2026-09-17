@@ -161,7 +161,7 @@ bridge is consumed verbatim from L81, the counting rung from
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] at its stated
 interface, and the join is the same two-line Step 4' that L104's
 Remark 1 pre-authorizes for every new rung. The claim holds at
-tier 1: an independent fresh-context refutation campaign matched the
+tier 1: an independent fresh-context refutation review matched the
 filed statement to the registry row clause-for-clause (c_4
 digit-exact, the full crossover-honesty ladder carried exactly, the
 exponent-grade-vs-pointwise budget phrasing untraded, the L102
@@ -175,7 +175,7 @@ tightness enclosure with relative gap ~6.5e-14, exact crossover
 points t* = 2.397e127 and 2.298e27 inside the claimed brackets, and
 the vacuity boundary t ~ 4.9e18) that failed to refute the claim.
 Same never-binds note as L190 (the floor's bite lives with L149);
-the campaign's harness is preserved verbatim as
+the review's harness is preserved verbatim as
 [[theory/g2_divergence/b1/L191_b_floor_theta4/evidence/verify/_index|verify]]
 evidence. The L105 Cap-2 non-impact of record is carried in
 [_proof.md](_proof.md) Remark 3. Provenance note, recorded here per

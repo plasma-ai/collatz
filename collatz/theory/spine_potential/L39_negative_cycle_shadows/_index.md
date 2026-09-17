@@ -110,7 +110,7 @@ candidate), [[theory/spine_potential/L37_vt_transition_structure/_index|L37]]
 (symbol determinacy and reading depths), and
 [[theory/spine_potential/L38_schema_v2_reduction/_index|L38]] (the schema
 whose (O1) it defeats); the density half is conditional on L31.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 -- the forcing/no-fire/growth/gauge battery re-run at every cycle
 phase for L = 1..8 with a self-designed exact deviation law and a
 per-phase ledger probe, a cycle census over |n| <= 10^5 finding only
@@ -123,7 +123,9 @@ audit of the evidence legs -- failed to refute the claim.
 (max_j (s_j + t_j + 1)), with tightness at d_L - 1 exactly at
 max-t-closing phases. No Lean
 declaration for this claim exists in this tree, and no tier is
-asserted on kernel grounds.
+asserted on kernel grounds. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim in the certificate stratum as the first kill past
@@ -137,7 +139,7 @@ capstone's never-fire horn]].
   never fire S_gb, every gauged potential grows geometrically along
   the non-firing windows, and the congruence prong of the (O1) kill
   is unconditional; holding at tier 1 by an independent fresh-context
-  adversarial campaign.
+  adversarial review.
 - [x] Evidence green: exact cycle closure and profiles, rule silence
   at every phase, shadow forcing with exact growth, depth-ledger
   sharpness, CRT realization, the checker rejection, mutation legs.

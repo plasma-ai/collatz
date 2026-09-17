@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L614_supply_side_positional_saturation/evidence/verify
 desc: |
-  The independent verify steward's instruments, adopted unchanged as
+  The independent reviewer's instruments, adopted unchanged as
   keeper legs beside the card's verification_record: the independent
   finite-seam reproduction (descending exhaustive cylinder enumeration,
   green on the live tree including the standing saturation-family leg;
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-The verdict of record (steward-filed, UNGRADED) and the exact rerun
+The verdict of record (reviewer-filed, not graded) and the exact rerun
 commands are in
 [[theory/g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]].
 `check.py` is the independent exact leg; its five named negative

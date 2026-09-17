@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""121.2 ATTACK evidence: crown classification and telescope obstruction.
+"""Crown classification and telescope obstruction: the author's evidence.
 
 Re-run:
 
@@ -22,7 +22,6 @@ from pathlib import Path
 import sys
 
 
-STAMP = "121.2"
 LO = F(2) - F(1, 10**22)
 HI = F(767, 125)
 
@@ -206,7 +205,6 @@ BATTERY_SIGNATURES = CORNER_SIGNATURES | {
 
 
 report = {
-    "stamp": STAMP,
     "outcome_scope": "candidate proof awaiting adversarial audit",
     "cells": CELLS,
 }

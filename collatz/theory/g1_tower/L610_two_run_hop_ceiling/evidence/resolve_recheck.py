@@ -1,10 +1,10 @@
 """Third-implementation certificates (independent of the
-attack's and CONVERGE's scripts).
+earlier probe scripts and the independent audit scripts).
 
 Everything is exact: `int` and `fractions.Fraction` only; no float enters any
 decision.  My own certified natural-log brackets (atanh series with explicit
 rational tail bound, dyadic snapping), my own constant brackets, and the three
-NEW certificates that close the gaps found at RESOLVE:
+NEW certificates that close the gaps the earlier checks found:
 
   (N1) the linear-ceiling SLOPE step: U_lambda(gamma*lambda) < log 3 uniformly
        over lambda in [log 2, log 1e100] — the extension of the gamma-line

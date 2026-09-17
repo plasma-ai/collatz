@@ -191,7 +191,7 @@ under the twin) and the label transport that carries residue alphabets
 across it. The supply is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
 which carries the package at tier 1 — the whole L571 statement survived
-independent fresh-context adversarial verification (the pooled
+independent fresh-context adversarial verification (the batch
 verification's L571 section of its report at commit `50226448`, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 tier-1 verification report kept under L571's evidence/verify/]];
@@ -215,7 +215,7 @@ the gate). Until that graded pass, the cards and ledger state the
 truth, and the remaining chain is named.
 
 **Verification record.** The repointed whole row was adjudicated
-**refuted-as-stated** on the report of the later pooled fresh-context
+**refuted-as-stated** on the report of the later batch fresh-context
 verification (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained report]]) — the
 verdict binds to the frozen, self-contained M1–M5 reconstruction and
 its repointed supply, never to the cited external paper — and this
@@ -270,7 +270,7 @@ remains un-claimed.
   of this row's supply rows, sequenced behind the L195/L196/L200
   verification pass (the unverified
   roots under the d2_d3 lifts), which has not landed.
-- [x] Repoint record adjudicated refuted-as-stated by the later pooled
+- [x] Repoint record adjudicated refuted-as-stated by the later batch
   fresh-context verification ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained report]]); repairs
   applied: the record re-scoped to the surviving legs with the M3/M4
   gaps stated (the verification record above), the decorative L204

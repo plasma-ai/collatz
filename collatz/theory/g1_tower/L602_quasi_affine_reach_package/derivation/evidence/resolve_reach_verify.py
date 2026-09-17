@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
 """Independent verifier for the q-ladder reach-cell chain.
 
-Independent implementation written at the RESOLVE seat from the stated
-formulas in tmp/converge/CONVERGENCE.md section 3 (Lemmas A-C, Theorem R,
+Independent implementation written from the stated formulas of the
+derivation record (derivation/derivation.md, section 2: Lemmas A-C, Theorem R,
 the density corollary) and the live L577 card text. No code is shared with
-tmp/attack/* or tmp/converge/checks/* (reach_cell.py's body was deliberately
+the derivation's other drivers (reach_cell.py's body was deliberately
 not read before writing this).
 
 What it checks, all in exact integer / rational arithmetic:
 
   [1] The rho-window table (ell = 1,2,3,4,6,12,50): rational enclosures of
-      log_3 2 and 1/(lambda(1-Gamma(ell,0))); asserts CONVERGE's printed
+      log_3 2 and 1/(lambda(1-Gamma(ell,0))); asserts the derivation's printed
       9-decimal values lie inside the enclosures. (These numbers had NO
       committed artifact.)
   [2] The theta_ell enclosures of threshold_analysis.md (ell = 1..6).
   [3] The four small integer certificates + 81>64, with flip controls.
   [4] The census over K <= 3, slopes a_s, c_s in {0..4}, unit intercepts:
       counts of DIV*, DIV* & ~H1, DIV* & H1, and VW-pass among the latter.
-      (CONVERGE cited 3246 / 219 / 3027 / 1464 with no artifact.)
+      (The derivation cited 3246 / 219 / 3027 / 1464 with no artifact.)
   [5] Lemma B / Lemma C tie-case exercise: on every census schedule whose
       (L_s, 2M + L_s - L_t) data carry a tie, plus non-unit-intercept
       variants of tie-prone slope tuples, compare the predicted pd residue
@@ -389,12 +389,12 @@ def main() -> int:
                 tie_schedules.append((K, a, c))
         per_K[K] = cdiv
         n_div += cdiv
-    emit(f"    DIV* tuples: {n_div} (per K: {per_K})  [CONVERGE cited 3246]")
+    emit(f"    DIV* tuples: {n_div} (per K: {per_K})  [the derivation cited 3246]")
     emit(f"    DIV* & ~H1: {n_div_noth1}  [cited 219]")
     emit(f"    DIV* & H1:  {n_divh1}  [cited 3027]")
     emit(f"    ... of which VW-pass: {n_vw}  [cited 1464]")
     census_match = (n_div, n_div_noth1, n_divh1, n_vw) == (3246, 219, 3027, 1464)
-    emit(f"    census matches CONVERGE's cited numbers: {census_match}")
+    emit(f"    census matches the derivation's cited numbers: {census_match}")
 
     # [5] Lemma B / Lemma C tie exercise -------------------------------------
     emit(f"[5] tie-case exercise: {len(tie_schedules)} tie schedules in census"

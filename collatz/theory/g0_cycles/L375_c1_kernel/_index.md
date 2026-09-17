@@ -125,7 +125,7 @@ slope, Christoffel shape) are load-bearing.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), with green evidence. Holding at tier 2: an
-independent fresh-context refutation campaign — the rotation
+independent fresh-context refutation review — the rotation
 quantifier exhausted verbatim on small cells and the corner cell,
 the |2^p - 3^q| = 1 classification re-derived elementarily (mod 8
 and mod 3, with no hidden Catalan/Mihailescu input), a
@@ -145,7 +145,7 @@ recorded on the
 door.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
-claim as the night-armada front's kernel landing: the
+claim as the exclusion front's kernel landing: the
 loophole-word classification standing at tier 2 in the corpus's
 Lean tree, its prior-art boundary disclosed]].
 

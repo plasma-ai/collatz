@@ -472,6 +472,6 @@ with its accept condition, uniqueness of the accepting split after
 external restriction, odd-input exclusion, the exact offset
 `len ⟨c_m⟩`, the 9-state sequential realization with optimal delay 2,
 and the identification of the cap with `max_c len ⟨c⟩`. Subject to
-independent literature audit (no cited text is held in `library/_index.md/`;
+independent literature audit (no cited text is held in `library/`;
 the bibliographic frontier rides the route page's recorded survey), no
 stronger novelty claim is made.

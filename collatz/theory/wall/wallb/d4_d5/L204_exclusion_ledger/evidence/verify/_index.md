@@ -45,7 +45,7 @@ here verbatim by the commissioning manager; the graded report is
 preserved beside the legs as `report.txt`. The report and `README.txt`
 are the verifier's documents, edited in place under convention 9: the
 verifier and its branch are written by role, and the report's independence
-section is reduced to its facts (the subscription table empty, no message
+section is reduced to its facts (no incoming-message subscriptions, no message
 received, the isolation facts) without the original's messaging command
 names, counts and step names; the subject revision, paths, legs, findings
 and verdict are the reviewed text.

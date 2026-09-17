@@ -74,7 +74,7 @@ converse-witness check that the interface is non-vacuous on the charter map.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), and holding at tier 2: an independent fresh-context
-refutation campaign -- re-derivation of the proof, exhaustive finite-model
+refutation review -- re-derivation of the proof, exhaustive finite-model
 searches beyond the evidence ranges including designs of its own, large
 randomized model sweeps, and mutation tests of the harness -- failed to
 refute the claim. The declaration named in the `lean:` field exists in the

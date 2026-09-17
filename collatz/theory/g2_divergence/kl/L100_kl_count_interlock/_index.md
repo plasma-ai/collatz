@@ -140,7 +140,7 @@ cycles covered]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes. Holding
-at tier 1: an independent fresh-context refutation campaign -- the filed
+at tier 1: an independent fresh-context refutation review -- the filed
 statement matched to the registry row of record with the schema quantifiers
 exact (every unit-label root, all real x >= s(u), absolute constants),
 every step re-derived by hand (Lemma GT's two windows with the
@@ -158,9 +158,9 @@ the no-exceptional-roots clause; backward-tree floor sweeps of genuine T
 and T_minus at every unit root u <= 200 including all three T_minus
 attractors; exact certificate probes at ten times the evidence range) --
 failed to refute the claim, as had two refutation passes in the old
-record. The campaign's two evidence-precision findings (endpoint-only
+record. The review's two evidence-precision findings (endpoint-only
 floors; Theorem' never floor-tested against actual backward trees) are
-closed by the campaign's own harness, preserved verbatim as
+closed by the review's own harness, preserved verbatim as
 [[theory/g2_divergence/kl/L100_kl_count_interlock/evidence/verify/_index|verify]]
 evidence. Lemma GT, the witness
 construction, and every certificate were re-derived for this page, and the

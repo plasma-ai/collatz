@@ -201,7 +201,7 @@ does not exhaust (the ledger keeps positive survivor mass in the
 limit), so no forcing of late death terms exists there and no
 anti-coverage statement is claimed — a subcritical phenomenon.
 Holding at tier 1: an independent fresh-context verification
-campaign (exact arithmetic throughout) reproduced the fragment
+pass (exact arithmetic throughout) reproduced the fragment
 ladder from the statement text alone with the exact ledger identity
 at every level to k = 1500 for eight E values at both multipliers,
 rebuilt the block family by an independent factor-scan construction
@@ -219,13 +219,16 @@ genuinely undecided zone is exactly E = 7, whose exact bracket
 still straddles 19/10 at L = 1024. That probe strengthens and never
 contradicts the statement: nothing here asserts E in {7,...,11},
 and the uniformity failure at E0 = 12 stands. No
-Lean declaration is planned for this claim; kernel status: none.
+Lean declaration is planned for this claim; kernel status: none. No record
+of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12; holding at tier 1
-  (independent fresh-context campaign, exact arithmetic, ledger
+  (independent fresh-context review, exact arithmetic, ledger
   identity to k = 1500, all sixteen certificate cells re-derived).
 - [x] Evidence green in quick and full modes: truncation recounts in
   all four rigs, window certificates with threshold extremality, the
@@ -237,7 +240,7 @@ Lean declaration is planned for this claim; kernel status: none.
 - [ ] sup_E of the fragment rates versus the full-family rate, and the
   uniform-in-E anti-coverage form blocked at the crossing:
   [[research/models_computation/bounded_excess_fragments_l115/doors/sup_e_uniform_anti_coverage/_index|sup_e_uniform_anti_coverage]]
-  (campaign probe at L = 1024 leaves E = 7 the only genuinely undecided value).
+  (review probe at L = 1024 leaves E = 7 the only genuinely undecided value).
 - [ ] The excess-vs-carry correspondence (ceiling E versus carry bound C of
   W^(C)) — distinct layers, no identification claimed:
   [[research/models_computation/bounded_excess_fragments_l115/doors/excess_vs_carry_interface/_index|excess_vs_carry_interface]].

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence
@@ -24,13 +24,13 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/receiver_dichotomy_probe.py|receiver_dichotomy_probe.py]]: ...
 
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/repair_guard.py|repair_guard.py]]: ...
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/thick_phase_length.py|thick_phase_length.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/verify/_index|verify/]]: The extension from the cycle reported at 61bdc604 plus the preserved
 disjoint verifier and candidate DICHOTOMY verdict from the cycle at pin
 078a0492.
-
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/hecke_diagonal_path_rigidity/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: ...
 
 ***
 

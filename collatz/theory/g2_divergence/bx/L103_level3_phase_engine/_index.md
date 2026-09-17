@@ -141,7 +141,7 @@ are the claim; neither is detachable). The one recorded attack shape
 against the ceiling's sharpness -- exhibit a member saturating Lemma S's
 2-Lipschitz bound at odd steps -- is walled: the saturation is
 Ax2-infeasible (see the door). The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the filed statement
+independent fresh-context refutation review -- the filed statement
 matched to the row of record with every constant and certificate an exact
 restatement, the mod-27 system re-derived by hand (the 18-cycle, all
 nine O-enabled classes, the live set with its children, the lift-set
@@ -166,7 +166,7 @@ lineage's tree floor -- only, and the declaration here follows
 L95's convention for the same consumption), and the window-closure
 parenthetical in _proof.md and the evidence docstring now names the
 binding constant c0_3 < 1 (both constants are below 1; the binding
-one is c0_3). The campaign's harness is preserved as the second-route
+one is c0_3). The review's harness is preserved as the second-route
 check under
 [[theory/g2_divergence/bx/L103_level3_phase_engine/evidence/_index|evidence]].
 

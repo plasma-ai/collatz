@@ -19,7 +19,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g1_tower/L613_pair_uniform_census_rate/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L613_pair_uniform_census_rate/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
+[[theory/g1_tower/L613_pair_uniform_census_rate/evidence/verify/_index|verify/]]: The keeper harness of the batch independent review whose
 audit adjudicated the pre-repair card refuted-as-stated -- clause
 (f)'s even-M threshold was only sufficient, not exact, and the
 Eulerian word cannot by rotation prove an infinite-sequence

@@ -219,7 +219,7 @@ complete; only this dependency promotion gate remains open.
 - [x] The gap floor of clause (a) is proved; it carries no finite evidence,
   its antecedent being unwitnessed through level 23.
 - [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the campaign recorded above.
+  whole row survived the review recorded above.
 - [ ] Promotion waits on clause (c)'s consumed L341(iv) and L341(vi).
   L341(vi) is one of L341's analytic clauses, recorded at source standing
   rather than re-derived in-tree, so promoting L341's row alone would not

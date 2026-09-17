@@ -163,7 +163,7 @@ beside L152's lattice-depth leg]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md) with machine-verified witnesses. The claim holds
-at tier 1: an independent fresh-context refutation campaign matched
+at tier 1: an independent fresh-context refutation review matched
 the filed statement to the old statement of record clause-for-clause
 (including the note that the registry row's five-state census
 parenthetical is evidence inventory, not statement content --
@@ -183,8 +183,10 @@ independent census of the x = 100003 box) that failed to refute the
 claim. One provenance finding is folded at source (the
 census-constancy door now attributes its third attack recipe as
 corpus synthesis, not source-program record). No second-route
-harness is filed: the campaign's legs are census and enumeration
-echoes of the filed evidence.
+harness is filed: the review's legs are census and enumeration
+echoes of the filed evidence. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

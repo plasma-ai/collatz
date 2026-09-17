@@ -198,11 +198,11 @@ chain with zero gaps; nothing here promotes.
   under `evidence/verify/`. The plus-lane package (a)–(h) survived
   whole.
 - [ ] Fresh-context re-verification of the repaired statement.
-- [ ] The L577/L578/L579 foundations pass verification (the pooled
+- [ ] The L577/L578/L579 foundations pass verification (the batch
   pass) — parts (b), (c) and (d) ride their tier-0 standing until
   then.
 
 **Next:**
 
 1. Re-verification of the repaired statement.
-2. The import-foundation verifications as the pooled pass lands.
+2. The import-foundation verifications as the batch pass lands.

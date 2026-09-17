@@ -41,7 +41,7 @@ import argparse
 import sys
 from fractions import Fraction
 
-# Drafted rationals (tmp/attack/l620_repair_drafts.md, hunk B2/B3).
+# Drafted rationals (the repaired _proof.md, hunk B2/B3).
 SHAT_1 = Fraction(
     12743331606184609748033514804623616194531923,
     22300745198530623141535718272648361505980416)

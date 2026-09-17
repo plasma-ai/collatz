@@ -505,19 +505,19 @@ at tier 0 — adoptions of source-registry rows of record, their
 in-tree clauses proved or corroborated by exact arithmetic and their
 adopted clauses carried at the source row's recorded standing. Of the
 forty, thirty-seven survived an independent
-fresh-context verification campaign — coding frozen before any
+fresh-context verification pass — coding frozen before any
 author surface was read, statement-fidelity boundary re-derivation,
 independent constructions diffed against the committed objects, and
-adversarial legs that in several campaigns pushed past the committed
+adversarial legs that in several reviews pushed past the committed
 horizons (deeper windows, wider rigs, composite multipliers). One
-refutation was found by such a campaign and repaired at source; the
+refutation was found by such a review and repaired at source; the
 repaired claim's Standing carries that full ledger
 ([[theory/models_computation/L68_congruence_covering_partition/_index|L68]]).
 Eleven claims additionally preserve their verifier's independent
 machinery under `evidence/verify/` — maintained, never re-derived,
 per the corpus law — frozen verification records, re-run at the
 ceremonies that touch their claim. The remaining three hold on a
-residue-verifier warrant — charged to refute, each campaign returned
+residue-verifier warrant — charged to refute, each review returned
 not refuted with zero findings:
 [[theory/models_computation/L42_cousin_kill_rig/_index|L42]],
 [[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|L90]],

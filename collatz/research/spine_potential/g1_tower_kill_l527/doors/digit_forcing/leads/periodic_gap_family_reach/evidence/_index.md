@@ -12,28 +12,24 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T02:23:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/evidence
 
 [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/_index|..]]
 
-[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/evidence/independent_check.out.txt|independent_check.out.txt]]: ...
-
 [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/evidence/independent_check.py|independent_check.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/evidence/periodic_gap_hypotheses.out.txt|periodic_gap_hypotheses.out.txt]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/doors/digit_forcing/leads/periodic_gap_family_reach/evidence/periodic_gap_hypotheses.py|periodic_gap_hypotheses.py]]: ...
 
 ***
 
-Run either driver with the report path as its argument; exit 0 = green and
-the printed report ends `PASS`:
+Run either driver with a scratch report path under the ignored `output/`
+directory as its argument; exit 0 = green and the printed report ends
+`PASS`:
 
-    python periodic_gap_hypotheses.py periodic_gap_hypotheses.out.txt
-    python independent_check.py independent_check.out.txt
+    python periodic_gap_hypotheses.py output/periodic_gap_hypotheses.txt
+    python independent_check.py output/independent_check.txt
 
-Committed `.out.txt` reports carry zero evidentiary weight; re-run to
-verify.
+No run output is committed; re-run to verify.

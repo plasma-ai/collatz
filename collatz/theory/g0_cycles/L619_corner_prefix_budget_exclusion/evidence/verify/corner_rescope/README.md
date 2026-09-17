@@ -1,7 +1,7 @@
 ---
 name: theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/README
 title: L619 independent verification harness
-desc: Rerun instructions and leg inventory for the pool-4 lot-5 harness preserved for L619.
+desc: Rerun instructions and leg inventory for the batch subject-5 harness preserved for L619.
 tags: []
 sources: []
 created: 2026-07-30T17:40:31Z

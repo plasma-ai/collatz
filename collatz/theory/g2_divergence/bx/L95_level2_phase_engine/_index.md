@@ -143,7 +143,7 @@ distinctness follows from injectivity of E and O alone, so the
 non-periodicity hypothesis is consumed only through the engine lineage's
 tree structure (and is what the KL-Count conversion is priced on); the
 hypothesis is retained exactly as pinned. The claim holds at tier 1:
-an independent fresh-context refutation campaign -- the filed
+an independent fresh-context refutation review -- the filed
 statement matched to the row of record with every constant identical (rate
 certificates, c0 arithmetic, the ceiling chain, the rho* bracket and
 gap certificate, all application points) and the converted-constant
@@ -163,7 +163,7 @@ u0 = 8 to depth 40, where transport, enablement, live-set predictions
 and s~ windows all match actual arithmetic) -- failed to refute the
 claim. One cosmetic finding was folded at source: the evidence's
 transfer-check labels now print the rate constants from the variables
-the comparison actually uses. The campaign's harness is preserved as
+the comparison actually uses. The review's harness is preserved as
 the second-route check under
 [[theory/g2_divergence/bx/L95_level2_phase_engine/evidence/_index|evidence]].
 

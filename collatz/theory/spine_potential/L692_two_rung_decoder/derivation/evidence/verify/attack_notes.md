@@ -2,7 +2,7 @@
 name: theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/attack_notes
 title: "Attack notes: keyhole renderings and coordinate intrinsics"
 desc: |
-  The steward's full cross-claim audit matrix and derivations behind the
+  The reviewer's full cross-claim audit matrix and derivations behind the
   adopted verification report: per-component restatements, checklist
   verdicts, weakest steps, strongest attacks, and dependency checks.
 tags: []

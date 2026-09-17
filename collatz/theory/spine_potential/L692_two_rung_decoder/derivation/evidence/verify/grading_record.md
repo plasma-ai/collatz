@@ -3,7 +3,7 @@ name: theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/gr
 title: Grading record
 desc: |
   The commissioning chain's grading record for the fresh-context
-  adversarial pass over this lead's components C1–C9 (docket rows
+  adversarial pass over this lead's components C1–C9 (assignment rows
   D1–D9): the accepted verdicts of record, and the commissioning-chain
   classification of the dual L601 dependency readings the report files
   at C3(e) and C6(e).
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 verification contract (tier 0). This grading record does not itself promote
 a claim; promotion requires the repository's independent verification gates.
 
-Source report: `report.md` beside this record (the steward's report,
+Source report: `report.md` beside this record (the reviewer's report,
 adopted onto this evidence surface with its keeper legs re-run green in
 place).
 
@@ -48,7 +48,7 @@ place).
   (`lean/Collatz/G1Tower/L601_TapeInfinitudeForm/Statement.lean`,
   `Fidelity.lean`), so the convention C3 quotes is the source's own,
   not a private reading. This classification is insensitive to L601's
-  fidelity standing: L601's tier-2 gate is blocked at the owner's pen
+  fidelity standing: L601's tier-2 gate is blocked at the author's
   (a root re-audit records a fidelity defect on one compound seam), and
   nothing here cites L601 above its live `proved | 0` row. The D3
   verdict (refutation-failed) is unchanged by the classification.
@@ -59,7 +59,7 @@ place).
   obligation). The D6
   verdict (refuted-as-stated, dependency-tier) stands as accepted.
 
-The parallel dual reading the rigidity steward filed for its C8 (L601
+The parallel dual reading the independent reviewer filed for its C8 (L601
 as definitional vocabulary, every used property re-derived, versus the
 conservative failed-dependency reading) is classified the same way as
 C3(e): **definitional-vocabulary reading of record** — with the same

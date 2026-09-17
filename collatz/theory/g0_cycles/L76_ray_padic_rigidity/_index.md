@@ -89,13 +89,16 @@ digit-sum term.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green. Holding at tier 1: an
-independent fresh-context refutation campaign — factorization-free
+independent fresh-context refutation review — factorization-free
 valuation certification over 6016 cells (26 primes to 10007, deep
 sublevels to p^3) with the p = 2 trap excluded structurally — failed
 to refute the claim. The quantitative
 "mass flows to new primes" counting consequences are developed in L79
 (per-prime window collinearity) and L80 (ray primitive-part
-effectivity), not here.
+effectivity), not here. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall: complete p-adic rigidity along rays
@@ -112,7 +115,7 @@ L80), not here.
   recapped inline; machine evidence green on every prime of seven rays,
   both signs.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (factorization-free certification over 6016 cells, the
+  review (factorization-free certification over 6016 cells, the
   p = 2 trap excluded structurally) failed to refute.
 - [x] The withdrawn summed-lift overclaim is carried in corrected form:
   the per-level bound is the form safe to consume, and the exact summed

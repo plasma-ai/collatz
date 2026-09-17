@@ -235,7 +235,7 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 
 ## Refutation and remint (of record)
 
-The pooled fresh-context verification pass
+The batch fresh-context verification pass
 ([[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|its
 report, retained in the remint's verification lane]]) returned
 **refuted-as-stated** on the minted statement above, with three named

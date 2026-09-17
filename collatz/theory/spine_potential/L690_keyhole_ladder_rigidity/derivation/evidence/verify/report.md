@@ -2,10 +2,10 @@
 name: theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/report
 title: "Verification report: keyhole ladder rigidity"
 desc: |
-  The rigidity steward's report of record, adopted whole: docket
+  The independent reviewer's report of record, adopted whole: assignment
   components C1-C8 over this lead at the frozen pin -- C1, C2, C3, C5,
   C6, C8 refutation-failed; C4 and C7 refuted-as-stated (both
-  adjudicated and repaired by the owning lane, with the repairs
+  adjudicated and repaired by the author, with the repairs
   visible on the lead card). Component verdicts only; no tier
   assertion.
 tags: []
@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 
 # Verification report: keyhole ladder rigidity
 
-Outcome: two docket components are **refuted-as-stated** and six are
+Outcome: two assignment components are **refuted-as-stated** and six are
 **refutation-failed**.  C4's coordinate theorem survives, but its closing
 claim that translation ambiguity is fatal because “Collatz-truth is not
 invariant” has no proof or witness and does not follow from noninjectivity.
@@ -243,7 +243,7 @@ The intersection contains at most the smallest lift count, hence at most
 - **Uniformity over an infinite family asserted from finitely many instances:**
   not found in the conditional theorem.  The separate prose assertion that
   (LC) is asymptotically automatic from a “classical convergent inequality”
-  needs a denominator-growth citation; it is not used by the docket theorem
+  needs a denominator-growth citation; it is not used by the assignment theorem
   or this verdict.
 - **Consequence sentences are claim surfaces:** the exact-\(\Delta\) and size
   consequences survived; the asymptotic aside is not relied on.

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Independent leg — fourth implementation.
 
-Shares no code with the attack driver (`evidence_draft/main.py`) or the
-converge audit scripts; everything is rebuilt from the stated arithmetic:
+Shares no code with the derivation driver (`evidence/main.py`) or the
+other audit scripts; everything is rebuilt from the stated arithmetic:
 
   digit recursion   a = 2N mod 3, N' = (2N - a)/3 = floor(2N/3), len = steps to 0
   length classes    n_1 = 1, n_{k+1} = ceil(3 n_k / 2)          (N1)

@@ -3,7 +3,7 @@ name: theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/eviden
 title: Grading record
 desc: |
   The commissioning chain's grading record for the fresh-context
-  adversarial pass over the compositions docket's bare-spine half
+  adversarial pass over the compositions assignment's bare-spine half
   (components C1-C4 of the report beside this record): the accepted
   verdicts of record, the C4 card repair, and the commissioning-chain
   classification of the (e) dependency records on C1 and C3.
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 verification contract (tier 0). This grading record does not itself promote
 a claim; promotion requires the repository's independent verification gates.
 
-Source report: `report.md` beside this record (the steward's report of
+Source report: `report.md` beside this record (the reviewer's report of
 record, adopted whole; C5-C8 are graded on
 `anchor_transport_inventory`'s verify surface).
 
@@ -41,7 +41,7 @@ record, adopted whole; C5-C8 are graded on
   is conformed to the theorem's stated scope (`3 <= k <= Q_{J+1}` under
   the spread condition) with the counterexample carried in place.
   **Theorem 6 proper, R1, and the S-dominance addendum survived** and
-  stand as filed; the steward's earlier all-zero plateau attack is
+  stand as filed; the reviewer's earlier all-zero plateau attack is
   explicitly withdrawn in its (d) and is not this refutation.
 
 ## Classification of the (e) dependency records
@@ -49,7 +49,7 @@ record, adopted whole; C5-C8 are graded on
 - **C1(e): classified dependency-tier — (e) FAILS at the live
   standing, no card surgery.**  L690 (`proved | 0`, live row read at
   this grading) is a genuine load-bearing premise of C1(4), disclosed
-  on the card; the steward's independent re-derivation supports the
+  on the card; the reviewer's independent re-derivation supports the
   mathematics but cannot promote the row.  Conditionality already
   rides in-statement on the card's composition clauses.  The
   consumption gate is L690's own tier flow (its card's roadmap names

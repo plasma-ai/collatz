@@ -180,7 +180,10 @@ engine supports is rebuilt as claims of its own: the sixteen-instance
 plain-block verdict is
 [[theory/g0_cycles/L282_degree2_quadratic_alias_verdict/_index|L282]], and
 the signed-block verdict with its gates is
-[[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283]].
+[[theory/g0_cycles/L283_degree2_signed_block_verdict/_index|L283]]. No
+record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the Hercher-capstone stratum: the degree-2 window-response

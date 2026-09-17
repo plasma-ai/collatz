@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/README
-title: Sealed six-lot cycle, lot (a) — verdict record and adopted legs
+title: Sealed six-claim cycle, subject (a) — verdict record and adopted legs
 desc: |
-  L583's lot of the sealed six-lot verification cycle (frozen pin
+  L583's subject in the sealed six-claim verification cycle (frozen pin
   a2bc488a): the refuted-as-stated verdict and its two independently
   sufficient defects, the per-asserted-result disposition, and the
   rerun recipes for the two adopted legs — independent_exact.py (the
@@ -15,18 +15,18 @@ created: 2026-08-05T05:52:10Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Sealed six-lot cycle, lot (a) — verdict record and adopted legs
+# Sealed six-claim cycle, subject (a) — verdict record and adopted legs
 
-Source: an isolated fresh-context verifier's sealed six-lot report,
+Source: an isolated fresh-context verifier's sealed six-claim report,
 frozen pin `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` (the durable reference;
-an ancestor of the corpus history). L583's whole page was that docket's lot
+an ancestor of the corpus history). L583's whole page was that assignment's subject
 (a). The report is adopted whole at
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|the six-lot report of record]],
-which holds the lots' full restatements, checklists, dependency audits and
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/verify/report|the six-claim report of record]],
+which holds the subjects' full restatements, checklists, dependency audits and
 independence record. **The report makes no ledger or tier change**, and this
 adoption asserts none: L583's tier stands where the card carries it.
 
-**Lot verdict: refuted-as-stated**, on two independently sufficient defects —
+**Subject verdict: refuted-as-stated**, on two independently sufficient defects —
 the post-repair exact entering-point evidence is non-exit-determining, and the
 proof consumes load-bearing tier-0 L346 (with a second tier-0 dependency at
 the L320(c) band-narrow consequence). Per asserted result, as adjudicated:
@@ -98,7 +98,7 @@ and `ceiling b=24736` observed, then
 ## Provenance
 
 Both legs are adopted byte-identical to the verifier's filing. This page is the
-verifier's lot-(a) harness note with its verdict record folded in; the only
+verifier's subject-(a) harness note with its verdict record folded in; the only
 change to its rerun recipes is that they name the committed copies and rebuild
 the frozen extraction from the pin rather than reaching into a runtime
 directory.

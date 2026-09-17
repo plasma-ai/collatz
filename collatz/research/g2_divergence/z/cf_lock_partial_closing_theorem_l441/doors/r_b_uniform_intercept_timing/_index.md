@@ -8,9 +8,11 @@ desc: |
   three-distance shape, the engineered 12-cell intercept battery
   (best-rotation defects <= 4, zero ambiguous letters), and what a
   proof closes. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing

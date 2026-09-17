@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/README
-title: L573 pool-4 independent harness
-desc: Rerun instructions and leg inventory for the pool-4 lot-2 harness preserved for L573.
+title: L573 independent verification harness
+desc: Rerun instructions and leg inventory for the batch subject-2 harness preserved for L573.
 tags: []
 sources: []
 created: 2026-07-30T14:55:03Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# L573 pool-4 independent harness
+# L573 independent verification harness
 
 Run all commands from the repository root.  Every frozen read is extracted from
 commit `42d65f4366d45736499f7c469a453643ab532b87` with `git archive`; no
@@ -101,7 +101,9 @@ The commands replay the dependency assessment against the recorded ledger at
 `88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`; no private
 branch is required. The original audit read the then-current author ledger.
 The real attack exits zero only when it exhibits both part-(e) failures—L575
-below tier 1 in that ledger and lot 1 not passing this batch. Its control
-substitutes a tier-1,
-`refutation-failed` L575; that input must clear the same predicate and print
-`CONTROL FLIPPED`.
+below tier 1 in that ledger and subject 1 not passing this batch. Its control
+substitutes a tier-1, `refutation-failed` L575; that input must clear the
+same predicate and print `CONTROL FLIPPED`. The checker's expected report
+headings follow the retained report's batch vocabulary (`## Subject 1 —
+L575`, `## Subject 2 — L573`), edited in step with the report under
+convention 9; in the report as the verifier filed it they read `Lot N`.

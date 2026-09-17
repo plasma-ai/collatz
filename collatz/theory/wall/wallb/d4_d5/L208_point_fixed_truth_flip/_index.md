@@ -211,8 +211,8 @@ adversarial verifications rebuilt away from here, both against the
 FENCED form, which is the form this page states. A fresh-context
 refutation attempt under the full audit contract (the source
 record's frozen verification report; a parallel grading record
-files the same lot under another letter) re-derived the closed form, the exit
-count, the descent leg, and Lemma S by hand, swept every battery
+files the same subject under another letter) re-derived the closed form, the
+exit count, the descent leg, and Lemma S by hand, swept every battery
 statement against small-x boundaries, and returned a split verdict:
 the core (i)-(iii) and the battery REFUTATION-FAILED; the covariant
 control's unfenced ascent SENTENCE refuted-as-written at x = 1 --

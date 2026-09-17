@@ -138,7 +138,10 @@ non-factoring measures — is explicitly NOT covered and lives behind the
 [[research/models_computation/polynomial_trajectory_impossibility_l90/doors/escape_the_trajectory_class/_index|escape_the_trajectory_class]]
 door. The finiteness of the class system is load-bearing three times over
 (finite degree multiset, finite leading-coefficient extrema, finitely many
-classes at the endgame).
+classes at the endgame). No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

@@ -35,6 +35,6 @@ equations and E-invariance as enclosure overlaps; and the
 statement's frozen quotables (osc floor, dip-chain margins,
 both-signs values) as exact Fraction comparisons of enclosure
 endpoints. Full mode re-proves everything at raised precision (320
-bits, stop radius 2^-96). The support library/_index.md
+bits, stop radius 2^-96). The support library
 `util/interval.py` is the dyadic-Fraction interval layer with the
 certified pi / sin / cos / log enclosures.

@@ -86,7 +86,7 @@ See [AGENTS.md](AGENTS.md) for the Lean toolchain and wiki tooling setup.
 
 ```sh
 # Fetch the mathlib cache, then run the Lean gate: build, axiom audit, and
-# refusal-test stamp validation.
+# self-test stamp validation.
 (cd lean && lake exe cache get && scripts/gate.sh)
 
 # From the repository root, run a particular claim's evidence.

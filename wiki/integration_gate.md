@@ -22,7 +22,7 @@ need an ownership docket or a screen verdict before it can proceed.
 
 The required repository battery in [AGENTS.md](../AGENTS.md) still applies
 before committing contributions, including the complete Lean gate (build, axiom
-audit, and refusal-test stamp) when required. Using the screen does not replace
+audit, and self-test stamp) when required. Using the screen does not replace
 those checks, and passing a mechanical check does not establish an independent
 mathematical verification tier.
 
@@ -114,7 +114,7 @@ complete repair list.
   and the reference linter and display gate run on the merged candidate.
   Conditional pytest and pre-commit legs follow the path coverage in [[tools]].
   A `lean/` touch is flagged as requiring the complete Lean gate: build, audit,
-  and refusal-test stamp validation. Project or lockfile changes require a fresh
+  and self-test stamp validation. Project or lockfile changes require a fresh
   environment, wheel/install, and entry-point check; the screen's Python
   commands use its invoking environment. The screen does not perform these
   additional checks; complete them before integration instead of treating a flag

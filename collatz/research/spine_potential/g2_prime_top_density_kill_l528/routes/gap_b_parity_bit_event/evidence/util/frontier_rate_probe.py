@@ -123,7 +123,6 @@ def main() -> int:
     corner_rows = census(min(args.depth, 18), 3, floors, all_odd=False)
 
     payload = {
-        "stamp": "126.1",
         "probe": "the (1') rate measured on the corner census",
         "all_odd_tree": {
             "rows": all_odd_rows,

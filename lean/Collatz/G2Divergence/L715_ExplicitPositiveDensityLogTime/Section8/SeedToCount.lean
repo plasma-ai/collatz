@@ -22,7 +22,7 @@ and selection are recorded beside it. Original notices are preserved.
 /-!
 # Numerical seed, conductor and every-cutoff count on the same carrier
 
-All constants are supplied finite integers. The favourable one-step root
+All constants are supplied finite integers. The favorable one-step root
 is bounded uniformly and never occurs in the final density or cutoff.
 The original source/history, both good masks and canonical ordinary clock
 are retained by the existing public counting consumer.
@@ -33,7 +33,7 @@ noncomputable section
 
 
 /-- The resulting constants depend on the numerical root ENVELOPE, not
-on the favourable residue or root selected in the proof. -/
+on the favorable residue or root selected in the proof. -/
 theorem explicit_count_ten46_from_supplied_margin_and_reference_height
     {b : ℕ} (hb : 2 ^ 80 ≤ b) (M Nmark : ℕ) (a : ℝ) (ha : 0 < a)
     (hsupplied : ∃ (r : ℕ) (hr : Odd r) (hl : 16 ^ b ≤ r),

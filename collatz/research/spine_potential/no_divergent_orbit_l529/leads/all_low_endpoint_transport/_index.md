@@ -37,7 +37,7 @@ warrant beyond author-recorded standing. No claim id is minted.
 (tier 1) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) are
 cited at their filed tiers;
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] and
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 0, read
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 1, read
 live.
 
 ## Setting
@@ -77,7 +77,7 @@ odd, so `e_N ≤ 2A_N − 1` and `a_{N+1} = (3e_N+1)/2 ≤ 3A_N − 1 < 3A_N =
 A_{N+1}`. The second display is the first divided by `A_N` against the
 interface identity. For the canonical form, reduce `Q_N a_N = A_N R_N + C_N`
 mod `A_N`: `a_N ≡ C_N Q_N^{−1}`, and `0 ≤ a_N < A_N` makes it the least
-residue; `3 ∤ C_N` by **L582(i)** (tier 1) makes it nonzero once `O_N ≥ 1`. ∎
+residue; `3 ∤ C_N` by **L582(i)** (tier 2) makes it nonzero once `O_N ≥ 1`. ∎
 
 The bound is attained: the all-ones word has `R_N = 2^N − 1` and
 `a_N = 3^N − 1 = A_N − 1` at every `N`, so no better constant is available.

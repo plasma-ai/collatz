@@ -38,4 +38,8 @@ certified rung ladder with bounds -> 0.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The smooth_flow family records the analytic-rigidity kill on Chamberland's real
+extension: the Koenigs connection cocycle is non-constant, so the map embeds in
+no multiplier-faithful flow and admits no interpolating semiflow. What survives
+of any smooth-rigidity route is exactly the sign of 2^A - 3^m; the family has no
+live door beyond that fence.

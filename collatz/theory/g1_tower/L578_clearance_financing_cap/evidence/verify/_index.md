@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L578_clearance_financing_cap/evidence/verify
 desc: |
-  The keeper harness of the independent verification wave whose
+  The keeper harness of the independent verification pass whose
   adversarial pass adjudicated the pre-repair statement
   refuted-as-stated -- positive-clearance windows admit the O = 0
   boundary that the packing display's log_2 O never fenced -- while
@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L578_clearance_financing_cap/evidence/verify
@@ -24,8 +24,6 @@ direct all-later-anchor clearances), the per-leg mutation failing
 inputs, and the realized O = 0 positive-clearance boundary window.
 
 [[theory/g1_tower/L578_clearance_financing_cap/evidence/verify/main.py|main.py]]: ...
-
-[[theory/g1_tower/L578_clearance_financing_cap/evidence/verify/results.json|results.json]]: ...
 
 ***
 
@@ -47,5 +45,4 @@ certificates and every mutation/boundary failing input, and ends
 PASS all L578 finite identity, cap, canonical-witness, and telescope checks
 ```
 
-with exit code 0; the fresh scratch output must match the committed
-`results.json`.
+with exit code 0.

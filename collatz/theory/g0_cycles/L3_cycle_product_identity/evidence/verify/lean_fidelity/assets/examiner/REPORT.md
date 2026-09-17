@@ -25,7 +25,7 @@ things. A false mathematical assertion shared by both would not by itself
 show a fidelity mismatch. The counterexamples in this report are to specified
 alternative readings, not a disproof of the shared five-part assertion.
 
-Reviewer: the independent Codex examiner session.
+Reviewer: the independent Codex examiner.
 The assessed isolated revision is
 `baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
 `3727c5903f32f27abdf9aab4504dcba3b5d9c391`. The commission identifies its
@@ -58,25 +58,27 @@ makes reconstruction independent of a private branch or this machine's paths.
 
 ## Independence, actual reads, and integrity
 
-This is the fresh examiner session commissioned separately from the author
-session that produced registration commit `88b4d390`, a commit that is not in
-this repository's history, and separately from that author's collaborators.
+This is the fresh examiner, commissioned separately from the author that
+produced registration commit `88b4d390`, a commit that is not in this
+repository's history, and separately from that author's collaborators.
 I have no authorship or collaboration context for that work and did not build
-on it. The commission supplies the session-separation history. Inspection of
-this examiner's effective node configuration confirmed blind and sealed
-operation, disabled synchronization and agents, and zero delegation ceilings.
-The required subscription-table check returned an empty table. Those mechanical
-facts support isolation; they do not by themselves prove what a reviewer read.
-The later grader has not been identified to this examiner. I have neither
-graded this report nor asserted a tier.
+on it. The commission supplies the history of the examiner's separation from
+the author. Inspection of this examiner's effective configuration confirmed
+blind and sealed operation, disabled synchronization and agents, and zero
+delegation ceilings. The required status-only check of the incoming-message
+table returned nothing. Those mechanical facts support isolation; they do not
+by themselves prove what a reviewer read. The later grader has not been
+identified to this examiner. I have neither graded this report nor asserted a
+tier.
 
 I extracted exactly the six allowed paths using the commissioned `git archive`
 command, checked their file set, lengths, and hashes, and read that extraction.
 All subject identities matched. No author proof, construction rationale,
-other-session memory, prior report, message-channel content, external search,
-other worktree, or excluded mathematical page was read. No descendants or
-collaborators were used. No excluded exposure is known. The listed operating
-pages' examples were treated as operating text, without following their links.
+another context's memory, prior report, message-channel content, external
+search, other worktree, or excluded mathematical page was read. No descendants
+or collaborators were used. No excluded exposure is known. The listed
+operating pages' examples were treated as operating text, without following
+their links.
 
 [ACTUAL_READS.json](ACTUAL_READS.json) records **31 distinct external input
 files** beyond the six subject files, with namespace, revision and purpose:
@@ -84,11 +86,12 @@ files** beyond the six subject files, with namespace, revision and purpose:
 This count does not inflate duplicate reads or byte-identical retained copies.
 The examiner's generated checks, private continuation and mutable read ledger
 are outputs rather than new external evidence; their self-inspection is not
-counted as an additional scientific source. The original inventory recorded absolute observed paths as commissioned.
-The retained portable edition replaces their machine-specific prefix with
-explicit repository, dependency, or environment-record namespaces, preserving
-every observed path and purpose. Private operational bodies are identified
-only; they are not mathematical reconstruction inputs.
+counted as an additional scientific source. The original inventory recorded
+absolute observed paths as commissioned. The retained portable edition
+replaces their machine-specific prefix with explicit repository, dependency,
+or environment-record namespaces, preserving every observed path and purpose.
+Private operational bodies are identified only; they are not mathematical
+reconstruction inputs.
 
 Before reading the nine operating pages I compared their bytes to the
 commissioned pin. They matched; their canonical Git blob identities also
@@ -98,9 +101,9 @@ Approach-vetting, Lean README and the statement-fidelity section of Lean
 authoring supplied the relevant additional disciplines. An allowed full
 Lean-authoring read also displayed some generic sections; earlier portions of
 that output were truncated. The fidelity section was fully inspected. Other
-truncated required passages were reread in bounded chunks. Own NODE.md,
-configuration, three steps and the installed Fractal skill were operating
-inputs. The native `.codex/config.toml` was not opened.
+truncated required passages were reread in bounded chunks. The examiner's own
+charter, configuration, three step pages and the installed operating skill
+were operating inputs. The native `.codex/config.toml` was not opened.
 
 The Lean manifest/toolchain matched the pin and provenance. Its nine declared
 package revisions match the commission:
@@ -390,7 +393,7 @@ Generic Mathlib theorem text encountered on these permitted definition reads
 is disclosed; none is an author Collatz proof. I independently expanded the
 correspondence rather than taking a generic theorem name as sufficient.
 
-## Canonical checklist and neighbouring disciplines
+## Canonical checklist and neighboring disciplines
 
 This is a fidelity product, so proof-method failure modes cannot be adjudicated
 against an excluded author proof. They are nevertheless accounted for against

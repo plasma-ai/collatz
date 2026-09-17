@@ -1,14 +1,14 @@
 ---
 name: theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/report
-title: Pooled fresh-context verification report
-desc: The pooled fresh-context verification record; its lot-3 verdict refutes L567 as stated, with the factorization/rider harness kept beside it.
+title: Batch fresh-context verification report
+desc: The batch fresh-context verification record; its subject-3 verdict refutes L567 as stated, with the factorization/rider harness kept beside it.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled fresh-context verification report
+# Batch fresh-context verification report
 
 - **Verify vehicle:** an isolated fresh-context verifier
 
@@ -17,8 +17,8 @@ updated: 2026-09-05T00:54:50Z
 - **Pinned commit:** `dc7eab8c759a9aad567565a1301e03056373abae`
 
 - **Verification order:** L565, L582, L568, L567, then L566. This differs
-  from lot-number order so that the coset target L568 is adjudicated before
-  the two target-map rows that name it. Every reference to another lot is
+  from subject-number order so that the coset target L568 is adjudicated before
+  the two target-map rows that name it. Every reference to another subject is
   still classified as target naming or as a substantive batch-internal
   premise; no such reference is silently treated as passing, and there is no
   citation cycle.
@@ -28,11 +28,11 @@ updated: 2026-09-05T00:54:50Z
 
 - **Scratch placeholder:** `<scratch>/` in reproduction recipes is a
   caller-chosen temporary directory. Its `tmp/` tree holds a Python virtual
-  environment and fresh `git archive` extractions; no previous session's
+  environment and fresh `git archive` extractions; no previous context's
   files are required. Frozen paths identify the original audited tree,
   while the harness index names the retained verification programs.
 
-- **Repository-rooted frozen paths read for Lot 1:**
+- **Repository-rooted frozen paths read for Subject 1:**
   - `math/g2_divergence/L565_ks_mass_closing_composite/` — `_index.md`,
     `evidence/_index.md`, `evidence/main.py`, all four `doors/*/_index.md`,
     `leads/ks_mass_duplication_tail/_index.md`, and
@@ -53,14 +53,14 @@ updated: 2026-09-05T00:54:50Z
   - `math/g2_divergence/div/L341_spray_window_census/evidence/_index.md`
     and `evidence/main.py`.
 
-- **Repository-rooted frozen paths read for Lot 5:**
+- **Repository-rooted frozen paths read for Subject 5:**
   - `math/g2_divergence/div/L582_finite_word_convergent_completion/` —
     `_index.md`, `_proof.md`, `evidence/_index.md`, and `evidence/main.py`;
   - `math/wall/wallb/d1/L260_schedule_rigidity/` — `_index.md`, `_proof.md`,
     and both evidence code trees. L260(T1) is cited at tier 2 and is not a
     verify target.
 
-- **Repository-rooted frozen paths read for Lot 4:**
+- **Repository-rooted frozen paths read for Subject 4:**
   - `math/g2_divergence/L568_coset_minimum_reduction/` — `_index.md`,
     `evidence/_index.md`, and `evidence/main.py`; its `doors/` and `leads/`
     were read only as non-target context;
@@ -70,7 +70,7 @@ updated: 2026-09-05T00:54:50Z
     `math/g2_divergence/L419_coset_minimum_reduction/`, used only to locate
     the provenance and finite pins that the target statement names.
 
-- **Repository-rooted frozen paths read for Lot 3:**
+- **Repository-rooted frozen paths read for Subject 3:**
   - `math/g2_divergence/L567_deep_funnel_identification/_index.md`;
   - dependency cards
     `math/g2_divergence/L543_depth_mantissa_factorization/_index.md`,
@@ -82,7 +82,7 @@ updated: 2026-09-05T00:54:50Z
     its evidence card/code. This missing context root was separately
     extracted by `git archive` from the same pin before it was read.
 
-- **Repository-rooted frozen paths read for Lot 2:**
+- **Repository-rooted frozen paths read for Subject 2:**
   - `math/g2_divergence/L566_carry_four_gap_reduction/` — `_index.md`,
     `evidence/_index.md`, `evidence/main.py`, all four `doors/*/_index.md`,
     all three `leads/*/_index.md`, and
@@ -111,12 +111,12 @@ updated: 2026-09-05T00:54:50Z
   from the same pin and injected through `PYTHONPATH`; no editable install
   supplied corpus code to a frozen evidence run.
 
-- **Audit coverage:** all five frozen lots have verdicts below. L568 and
+- **Audit coverage:** all five frozen subjects have verdicts below. L568 and
   L567 were checked before L566, so L566's substantive batch-internal uses
   can be graded cited-before-citing without a cycle. The additional L581
   route audit is included separately.
 
-## Lot 1 (L565) — restatement
+## Subject 1 (L565) — restatement
 
 In the shortcut-\(T\)/Syracuse-odd-point convention, L565 asserts an
 unconditional theorem about every positive orbit with pairwise distinct
@@ -140,7 +140,7 @@ up-window tail after \(j=100000\), the extension of Lemma ST from crossing
 windows to every relevant non-dipping window, and the exact
 threshold/window-convention pin.
 
-## Lot 1 (L565) — checklist
+## Subject 1 (L565) — checklist
 
 Canonical modes:
 
@@ -226,7 +226,7 @@ discipline fails where it bites: no evidence leg would turn red solely because
 the actual up-window cap, Lemma-ST scope extension, or window-to-run
 composition were false.
 
-## Lot 1 (L565) — weakest steps
+## Subject 1 (L565) — weakest steps
 
 1. **The arithmetic after a genuine cap is sound, but only conditional.**
    With \(g^*(j)+1=O(j)\) and \(N_j\le 2^j/j^3\), the weighted level
@@ -251,7 +251,7 @@ composition were false.
    partition or visit cap. The G1 door states that this orbit-run
    decomposition has never been written.
 
-## Lot 1 (L565) — strongest attack
+## Subject 1 (L565) — strongest attack
 
 The attack succeeded; it did not fail.
 
@@ -294,7 +294,7 @@ G2/G4 premises are load-bearing. The preserved leg is
 `math/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/verify_l565.py`; its synthetic negative control exits nonzero,
 so its passing result is not unconditional decoration.
 
-## Lot 1 (L565) — dependency check
+## Subject 1 (L565) — dependency check
 
 The sanctioned live read is the parent branch's `math/lemmas.md`, not this
 frozen worktree's ledger. The verdict-time read resolved the parent branch at
@@ -322,9 +322,9 @@ reading, (e) fails outright. On the hypothetical pending-promotion reading,
 promoting those source rows would remove only this dependency-grade failure:
 G1–G4 and the lack of a whole composition would still refute the pinned
 unconditional statement. The batch contains no cycle in which L565 is rescued
-by a later lot.
+by a later subject.
 
-## Lot 1 (L565) — verdict
+## Subject 1 (L565) — verdict
 
 **refuted-as-stated**
 
@@ -336,7 +336,7 @@ contract's tier floor. A conditional target map saying “if G1–G4 and the
 source caps hold, then the displayed series arithmetic closes” would be
 different, weaker text. That is not the frozen claim.
 
-## Lot 2 (L566) — restatement
+## Subject 2 (L566) — restatement
 
 In the shortcut-\(T\) convention on positive pairwise-distinct orbits, L566
 claims a complete target-map reduction for the CARRY face. The tautological
@@ -363,7 +363,7 @@ stating that its branch bookkeeping has had no adversarial pass, L396's
 forced-structure legs remain owed, and source certificates do not transfer
 without re-verification.
 
-## Lot 2 (L566) — checklist
+## Subject 2 (L566) — checklist
 
 Canonical modes:
 
@@ -437,7 +437,7 @@ Named patterns:
    canonical tail, kernel theorem, pricing closure, or four-gap composition.
 
 6. **Verdict words spelled in full — not applicable to the frozen theorem.**
-   This lot's outcome is written in full in its verdict section.
+   This subject's outcome is written in full in its verdict section.
 
 7. **Certified-bracket functions fail loudly — not applicable.** No
    cap-limited numerical enclosure is used to support the adverse finding.
@@ -455,7 +455,7 @@ is used, so dedupe-before-testing is not implicated. The
 evidence-tests-its-own-clauses rule fails: almost all of the exact-reduction
 surface has no leg that would go red if it were false.
 
-## Lot 2 (L566) — weakest steps
+## Subject 2 (L566) — weakest steps
 
 1. **The depth split is valid but carries no forced structure.** For the
    positive-integer depth sequence \((d_i)\), exactly one of
@@ -485,7 +485,7 @@ surface has no leg that would go red if it were false.
    sentence. These facts prove that an additional transport/descent is needed;
    they do not identify L548's conductor family with L568's.
 
-## Lot 2 (L566) — strongest attack
+## Subject 2 (L566) — strongest attack
 
 The strongest attack is the frozen-line warrant comparison set out below
 and made executable by
@@ -530,7 +530,7 @@ negative control removed L396's two admissions and was detected. The valid
 arithmetic therefore sharpens the attack: the numerical displays are not the
 failure; the absent load-bearing theorems are.
 
-## Lot 2 (L566) — dependency check
+## Subject 2 (L566) — dependency check
 
 The dependency assessment uses `math/lemmas.md` at commit
 `c194372133602612a412d3101d74840c0a661b7d`.
@@ -560,7 +560,7 @@ The dependency assessment uses `math/lemmas.md` at commit
   lineage; its near-identical predecessor L417 cannot provide missing warrant.
   No corpus ledger row L401 exists, consistent with L566's quarantine rider.
 
-## Lot 2 (L566) — verdict
+## Subject 2 (L566) — verdict
 
 **refuted-as-stated.** The exact four-gap reduction consumes multiple
 load-bearing clauses that their own cards label external-warrant, undefined,
@@ -570,7 +570,7 @@ identity does not repair it. The valid depth dichotomy and scalar inequalities
 cannot entail the branch exhaustiveness or universal design law. This report
 earns and asserts no tier.
 
-## Lot 3 (L567) — restatement
+## Subject 3 (L567) — restatement
 
 In the shortcut-\(T\), plus-lane convention, L567 claims that three named
 residuals are one and the same object: the unbounded-depth CARRY residual, the
@@ -588,7 +588,7 @@ or index-3 descent between those families exists and calls the alleged weld
 only “residual NAMING,” not an identity. Thus the frozen surface simultaneously
 claims a one-object identification and records its missing identity weld.
 
-## Lot 3 (L567) — checklist
+## Subject 3 (L567) — checklist
 
 Canonical modes:
 
@@ -679,7 +679,7 @@ calculation is used, so dedupe-before-testing is not a separate issue. The
 evidence-tests-its-own-clauses rule fails directly: L567 has no `evidence/`
 tree, yet its central identity and consequence are theorem-surface clauses.
 
-## Lot 3 (L567) — weakest steps
+## Subject 3 (L567) — weakest steps
 
 1. **Depth–mantissa factorization re-derived.** Write
    \(x+1=2^dm\) and \(x'+1=2^{d'}m'\), with \(m,m'\) odd. If
@@ -711,7 +711,7 @@ tree, yet its central identity and consequence are theorem-surface clauses.
    of the valid factorization and rider arithmetic supplies that missing
    map.
 
-## Lot 3 (L567) — strongest attack
+## Subject 3 (L567) — strongest attack
 
 The strongest attack is the following internal contradiction. The IDENTIFICATION clause
 says the three residuals “are ONE object” (`_index.md:24-28`). In the same
@@ -738,7 +738,7 @@ enumerates \(\langle2\rangle\) and \(\langle8\rangle\), and confirms that the
 checks and the mutant detector passed. These successes validate the rider's
 *obstruction*; they cannot turn that obstruction into the absent weld.
 
-## Lot 3 (L567) — dependency check
+## Subject 3 (L567) — dependency check
 
 The dependency assessment uses the author branch's committed ledger,
 with the relevant standing recorded below.
@@ -764,7 +764,7 @@ batch-internal rule also fails because L568 did not pass. There is no citation
 cycle: L568's statement does not consume L567, and L568 was checked before
 L567.
 
-## Lot 3 (L567) — verdict
+## Subject 3 (L567) — verdict
 
 **refuted-as-stated.** The claim asserts a one-object identity while its own
 rider and open door say the essential L548-to-L568 weld is naming only and
@@ -773,7 +773,7 @@ come from explicitly consumed tier-0 rows, so contract (e) fails independently.
 The valid depth–mantissa and conductor-obstruction arithmetic does not repair
 the missing map. This report earns and asserts no tier.
 
-## Lot 4 (L568) — restatement
+## Subject 4 (L568) — restatement
 
 In the \(T\) plus \(3n-1\)-twin convention, L568 starts with an elementary
 arithmetic object. For odd \(D\), a unit \(b\bmod D\) determines the
@@ -792,7 +792,7 @@ and four finite “shape uniqueness” pins. It explicitly does **not** assert a
 lower bound for a windowed minimum; the advertised result is the reduction to
 that missing object, not the missing bound.
 
-## Lot 4 (L568) — checklist
+## Subject 4 (L568) — checklist
 
 Canonical modes:
 
@@ -893,7 +893,7 @@ evidence-tests-its-own-clauses rule fails: the frozen evidence page expressly
 excludes the reduction, transport law, nine-rung minima, and every windowed
 constant from what `main.py` checks.
 
-## Lot 4 (L568) — weakest steps
+## Subject 4 (L568) — weakest steps
 
 1. **Elementary run/minimum identities re-derived.** Ordinary binary long
    division of \((D-b)/D\) gives a purely periodic word. Complementing it
@@ -923,7 +923,7 @@ constant from what `main.py` checks.
    full-period-to-windowed transport corollary is “unwritten.” That is exactly
    the implication the REDUCTION clause requires.
 
-## Lot 4 (L568) — strongest attack
+## Subject 4 (L568) — strongest attack
 
 The strongest attack is the following statement-versus-warrant contradiction.
 
@@ -952,7 +952,7 @@ the principal-coset pin. The negative control was detected. Thus no
 counterexample was found to the elementary layer; this makes the absent
 composition, rather than a small arithmetic bug, the precise failure.
 
-## Lot 4 (L568) — dependency check
+## Subject 4 (L568) — dependency check
 
 The dependency assessment uses the author branch's committed ledger,
 with the relevant standing recorded below.
@@ -983,7 +983,7 @@ Dual reading:
 L567 and L566 are mentioned only in non-statement significance prose and are
 not used to prove L568, so there is no batch-internal dependency or cycle.
 
-## Lot 4 (L568) — verdict
+## Subject 4 (L568) — verdict
 
 **refuted-as-stated.** The elementary coset identities survived a
 structurally disjoint exact-arithmetic attack, but the theorem's central
@@ -992,7 +992,7 @@ corollary, multiple asserted clauses have no evidence leg, and the sole
 declared corpus dependency is tier 0. The finite shape pins do not repair any
 of those failures. This report earns and asserts no tier.
 
-## Lot 5 (L582) — restatement
+## Subject 5 (L582) — restatement
 
 For an arbitrary finite binary word \(u\) of length \(N\) containing
 \(O\ge1\) ones, L582 defines the exact affine carry \(c_u\). It asserts that
@@ -1017,7 +1017,7 @@ steps at \(2^{E-N}\), and reaches \(1\). Finally, the terminal parity tail is
 displayed inside the finite word, so any finite-prefix \(D3\) maximum and
 corresponding pd equality are unchanged.
 
-## Lot 5 (L582) — checklist
+## Subject 5 (L582) — checklist
 
 Canonical modes:
 
@@ -1103,7 +1103,7 @@ evidence leaves that statement surface unwatched under
 tail leg supplies a red-capable reproduction, but it remains in the verifier's seed
 unless the commissioner adopts it; no tier is asserted here.
 
-## Lot 5 (L582) — weakest steps
+## Subject 5 (L582) — weakest steps
 
 1. **Primitive-root step.** Put
    \(a_k=4^{3^{k-1}}\). The base \(a_1=4=1+3\) is exact. From
@@ -1143,7 +1143,7 @@ unless the commissioner adopts it; no tier is asserted here.
    prefix is nonnegative, so the full \(D3\) maximum equals the displayed
    finite-prefix maximum and the pd predicate is unchanged.
 
-## Lot 5 (L582) — strongest attack
+## Subject 5 (L582) — strongest attack
 
 The most dangerous implication was “the affine congruence solution realizes
 the word.” A composite formula derived under assumed branches does not by
@@ -1171,7 +1171,7 @@ The injected carry error is an exhibited failing input. These attacks found
 the author's missing evidence coverage but no false mathematical clause or
 unproved load-bearing step.
 
-## Lot 5 (L582) — dependency check
+## Subject 5 (L582) — dependency check
 
 At verdict filing, the parent branch's `math/lemmas.md` resolved at
 `c194372133602612a412d3101d74840c0a661b7d`.
@@ -1189,7 +1189,7 @@ above. The consumption note's route references are applications after the
 proof and carry no premise used by clauses (i)--(iv). Contract (e) therefore
 passes without a dual reading.
 
-## Lot 5 (L582) — verdict
+## Subject 5 (L582) — verdict
 
 **refutation-failed.** The universal proof survives the branch-sufficiency,
 primitive-root, integer-positivity, and infinite-tail attacks, and its sole

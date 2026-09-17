@@ -132,7 +132,7 @@ otherwise — the bridge's own partition, evaluated in block coordinates.
    condition \(\delta\le-2\) of the next step are automatic at the firing
    windows.
 2. *The bridge's window-local kill.* THEOREM N1(2) (surviving core of the
-   bridge's independently verified lots, consumed only in the repaired
+   bridge's independently verified subjects, consumed only in the repaired
    two-channel form — the exact-\(\delta\) channel, never \(\hat\delta\)):
    \(\beta(t_j+d_j)\ge-\delta(t_j,d_j)-3\to\infty\) along the subsequence.
 3. *Monotone upgrade.* \(R_n\) nondecreasing gives \(\beta(N)\to\infty\)

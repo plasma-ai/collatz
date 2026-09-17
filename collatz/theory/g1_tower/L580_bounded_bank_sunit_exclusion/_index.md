@@ -148,7 +148,7 @@ finiteness is not a finite check).
 
 Proved, tier 1 — conditional on the cited Evertse import, exactly as
 stated: the repaired pinned statement survived an independent fresh-context
-adversarial verification charged to refute it — the pooled post-repair
+adversarial verification charged to refute it — the batch post-repair
 verification (L600, L601, L599, L428, then L578, L579, L580), an isolated
 fresh-context pass reading only bytes at pin
 `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
@@ -165,7 +165,7 @@ the cited Evertse import; the assembly was independently re-derived twice
 same-chain
 (both nondegeneracy arguments, the place sets, the ratio recovery, the
 L29(i) step) and its checkable legs re-run from digest-verified copies
-with byte-identical outputs. The pooled independent verification pass (this
+with byte-identical outputs. The batch independent verification pass (this
 claim its fourth row) adjudicated the pre-repair card refuted-as-stated on
 two false card notes alone — a lead-arrival note and a batch-position
 note, both corrected — while the S-unit mathematics, the Evertse assembly
@@ -199,7 +199,7 @@ only, stated against those contacts; the sweep's report of record is
 - [x] Legs (a)/(b) proved conditional on the cited import; evidence green;
   filed on the rank-1 door's fragment ledger as F-2.
 - [x] Independent fresh-context verification of the repaired card:
-  refutation-failed under the post-repair pooled verification's isolated
+  refutation-failed under the post-repair batch verification's isolated
   blind pass at pin `751891a6` (the batch's fourth row; the pre-repair
   card's pass had returned refuted-as-stated on the two corrected notes
   only); tier 1 asserted on that pass.

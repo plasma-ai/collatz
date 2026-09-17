@@ -21,5 +21,5 @@ updated: 2026-09-05T00:54:50Z
 Single-driver directory for the route's window-local normal form.
 `window_normal_form_probe.py` runs the NF1/NF2 checks and the L577(E)
 consistency comparison over certified shortcut orbits on disjoint seed
-ranges, asserting zero exceptions. Standard library/_index.md only; every verdict
+ranges, asserting zero exceptions. Standard library only; every verdict
 is an assert, so exit 0 is green.

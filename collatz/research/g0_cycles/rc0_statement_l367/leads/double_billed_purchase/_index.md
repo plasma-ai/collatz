@@ -47,7 +47,7 @@ composition, never a duplicate.
   account of the 2^71 verification exists: David Barina,
   J. Supercomput. 81:810 (2025), DOI
   10.1007/s11227-025-07337-0, open access (tier-0 context, cited as
-  literature; no shelf copy under the library/_index.md) puts the 2^71 limit in
+  literature; no shelf copy under the library) puts the 2^71 limit in
   print, where the held 2021 paper (J. Supercomput. 77 (2021) 2681-2688)
   proves only 2^68. Three carriers of the premise already cite the print:
   [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4 pins the 2025

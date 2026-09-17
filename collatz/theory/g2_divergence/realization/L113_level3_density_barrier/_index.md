@@ -183,7 +183,7 @@ strict-rise door]]. The level-2 instance of the construction is
 and floor are [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]]; the
 transport machinery is
 [[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]. The claim
-holds at tier 1: an independent fresh-context refutation campaign -- the
+holds at tier 1: an independent fresh-context refutation review -- the
 declared statement repair scrutinized hardest -- confirmed the repair real,
 complete, and honestly declared (the draft +1 native cap's refutation re-derived
 by hand AND by independent simulation, deficits (1/3) 2^m doubling under even
@@ -195,12 +195,12 @@ decimals exact, Lemma P clause by clause); confirmed the evidence green both
 modes with four mutation probes convicting red and fast; and mounted original
 attacks (a full independent 19683x2 sweep both signs, the converged cap vector
 reproduced exactly, a Lemma-P concrete instance, and the odd-edge chain-length
-pin) that failed to refute the claim. The campaign discovered the sweep minimum
+pin) that failed to refute the claim. The review discovered the sweep minimum
 is an exact 9-WAY TIE per sign with the tie sets mirror-equivariant under
 sigma_+(a) = -sigma_-(-a) -- a stronger end-to-end L16 corroboration than
 optimum-to-optimum, now recorded in [_proof.md](_proof.md) and checked tie-aware
 in the evidence (the statement is unaffected: it claims existence and the
-minimum value). The campaign's harness is preserved verbatim as
+minimum value). The review's harness is preserved verbatim as
 [[theory/g2_divergence/realization/L113_level3_density_barrier/evidence/verify/_index|verify]]
 evidence.
 

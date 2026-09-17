@@ -179,7 +179,7 @@ stationary-value-equality door]] respectively; the level-3 extension is
 [[theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]] (same
 construction one level up, with the model projection that makes the ladder
 monotone). The claim holds at tier 1: an independent fresh-context refutation
-campaign matched every row clause including the correction-of-record on the
+review matched every row clause including the correction-of-record on the
 census semantics; re-derived the proof hostilely (the lift tables with the
 all-dead forced class, the full weight argument with its log-factor split,
 descent safety, the drop witness fully from scratch); confirmed the evidence
@@ -187,14 +187,14 @@ green both modes with five mutation probes convicting red and fast; and mounted
 original attacks (a two-sided Collatz-Wielandt bracket on the live-block
 restriction pinning the Perron root, exact trace certificates separating the 24
 non-minimal schedules, an independent cap-constant recomputation, and census
-margin-stability probes) that failed to refute the claim. The campaign
+margin-stability probes) that failed to refute the claim. The review
 discovered the certified minimum is an exact 3-WAY TIE -- {1->4, 4->b, 7->2} for
 b in {0, 3, 6} have byte-identical live blocks, dead-block routing cannot move
 the Perron root, and the statement is unaffected (it never claims uniqueness) --
 now recorded in [_proof.md](_proof.md) and checked tie-aware in the evidence
 (the old first-hit sweep passed only by enumeration order); the mirror
 corroboration is upgraded to tie-set-to-tie-set. A tautological fragment check
-was also replaced. The campaign's harness is preserved verbatim as
+was also replaced. The review's harness is preserved verbatim as
 [[theory/g2_divergence/realization/L89_level2_density_barrier/evidence/verify/_index|verify]]
 evidence.
 

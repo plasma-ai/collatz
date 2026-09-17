@@ -138,7 +138,7 @@ identity sweep on three maps, the deficit sweep, the zero-hit
 natural-rate scan with its armed 5x+1 control, the reversal data, the
 episode composition, and the per-floor certificate machinery are all
 checked in exact integer arithmetic. Holding at tier 2: an independent
-fresh-context refutation campaign -- all four clauses re-derived from
+fresh-context refutation review -- all four clauses re-derived from
 scratch, with the per-floor draws recovered by an independent
 smallest-exponent search (floor 3 admits both (7, 4) and (40, 23),
 floor 81 admits 8/5, every draw strictly above log2 3); the cleared
@@ -164,7 +164,7 @@ both the maximal-charge and tie-truncated bookings on 102,428 spans
 (81,794 episode-carrying); a self-designed hypothesis-violation
 battery in which each (iv) hypothesis dropped singly breaks exactly
 as claimed; and three external evidence mutations caught -- failed to
-refute the claim. The campaign's one evidence-precision finding is
+refute the claim. The review's one evidence-precision finding is
 folded at source: the composition rig now evaluates the tie condition
 at the exit block itself (the documented episode convention) rather
 than accumulating it over the ride -- a change with no effect on any
@@ -200,7 +200,7 @@ into the LP hook]].
   that statement audit (revision, scope, verdict) is retained in this
   repository; the tier rests on this card's assertion until a record is
   filed under `evidence/verify/` or the tier is revised.
-- [x] Machine evidence green in quick and full modes; the campaign's
+- [x] Machine evidence green in quick and full modes; the review's
   one evidence-precision finding (tie evaluation at the exit block)
   folded at source with no booking changed.
 - [x] Walled:

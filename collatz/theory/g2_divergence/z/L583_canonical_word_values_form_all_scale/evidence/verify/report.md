@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report
 desc: |
-  The retained lot-2 record of the pooled fresh-context verification at
+  The retained subject-2 record of the batch fresh-context verification at
   pin bfee10d3, whose subject was the L584 card that L583 remints:
   restatement, checklist, weakest steps, strongest attack, dependency
   check and verdict (refuted-as-stated on three named defects, the core
@@ -16,16 +16,17 @@ updated: 2026-09-09T05:26:58Z
 
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report
 
-Retained lot 2 of the four-lot pooled fresh-context verification report
+Retained subject 2 of the four-claim batch fresh-context verification report
 of the independent verifier, filed at commit 50226448. Its
 subject was the L584 card frozen at the pin below — the minted statement
 whose surviving core this row (L583) remints, as the card's
-remint-provenance section records; the card's roadmap cites this lot for
-the three named defects and the in-place repairs. The lot's own sections
+remint-provenance section records; the card's roadmap cites this subject for
+the three named defects and the in-place repairs. The subject's own sections
 — restatement, checklist, weakest steps, strongest attack, dependency
-check, verdict — are reproduced below verbatim, except that the
+check, verdict — are reproduced below with two substitutions: the
 dependency check's ledger read command names the parent revision in place
-of the branch that held it. The later independent cycle on the repaired
+of the branch that held it, and the original's batch position word is
+written `subject`. The later independent cycle on the repaired
 statement (pin `a2bc488a`) is a different report, recorded in the README
 beside this page.
 
@@ -38,21 +39,23 @@ the corpus proper (theory, research, library), which is why it is filed here.
 The original is 1291 lines. Its readable copy,
 `evidence/verify/assets/original_report_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
-verification home, the first lot's claim, whose index records the source
-path and revision and lists the copy's substitutions]]. The lot sections
-below are lines 502–779 of the original, with one substitution: the
+verification home, the first subject's claim, whose index records the source
+path and revision and lists the copy's substitutions]]. The subject sections
+below are lines 502–779 of the original, with two substitutions: the
 dependency check's ledger read command, which the original wrote against
 the parent branch, is written here against that branch's tip at filing
-time, `409cdd53`; the readable copy writes the same commit in full.
+time, `409cdd53` (the readable copy writes the same commit in full); and
+the original's batch vocabulary is written in the corpus's terms — a lot
+is a subject, in the section headings and the running text.
 
 **Shared sections.** The report's subject block (pinned commit, verification
-order, per-lot frozen read sets), its `## Independence` section (lines
+order, per-subject frozen read sets), its `## Independence` section (lines
 54–119: committed base with no merge, invariant merge-base at the pin,
 `git archive` extraction with every target blob matched, no subscriptions,
 empty inbox) and its `## Harness index` (lines 120–310: every preserved leg
-with its rerun command and printed result) are shared by all four lots and
-apply to this lot. They are retained in the preserved original and are not
-repeated here. Harness items 4–7 are this lot's baseline and three
+with its rerun command and printed result) are shared by all four subjects and
+apply to this subject. They are retained in the preserved original and are not
+repeated here. Harness items 4–7 are this subject's baseline and three
 independent legs; they were not adopted into this tree and exist only beside
 the report at commit 50226448.
 
@@ -60,7 +63,7 @@ the report at commit 50226448.
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
 The Independence section records the L584 card's object id at the pin and
 that its nine target files' digests were preserved at extraction.
-Frozen pages and code read for this lot, quoted verbatim from the subject
+Frozen pages and code read for this subject, quoted verbatim from the subject
 block:
 
 - `math/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index.md`
@@ -87,19 +90,19 @@ kept verbatim. The audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
 reviewer only by the verification vehicle's branch name (written
-`<verify-node>` in the readable copy); its prose is first person and names
+`<verifier>` in the readable copy); its prose is first person and names
 no person or model beyond that name. It names no grader and contains no grading section. Nothing is added
 here.
 
-**Verdict of this lot.** **refuted-as-stated** on three independent
+**Verdict of this subject.** **refuted-as-stated** on three independent
 defects, with the fixed-phase plateau, D+ sandwich, Theorem-C inequality,
 recurrence-based core of Theorem U, carry bound and U-prime pigeonhole
 surviving, as the verdict section below states. No tier moves on this
 record.
 
-## Lot 2 (L584) sections, verbatim (lines 502–779 of the original)
+## Subject 2 (L584) sections (lines 502–779 of the original)
 
-## Lot 2 (L584) — restatement
+## Subject 2 (L584) — restatement
 
 For the positive shortcut Collatz map
 \[
@@ -146,7 +149,7 @@ count, or prove L528. The word arithmetic is sign-blind, but the kill is not:
 the \(+1\) sign enters at L261's positive affine floor, and no \(3x-1\)
 analogue is claimed.
 
-## Lot 2 (L584) — checklist
+## Subject 2 (L584) — checklist
 
 | Audit mode | Verdict |
 |---|---|
@@ -177,7 +180,7 @@ Adjacent-discipline checks:
   The independent complete-factor leg repairs only the bounded occurrence
   coverage; it cannot turn those missing universal arguments into proof.
 
-## Lot 2 (L584) — weakest steps
+## Subject 2 (L584) — weakest steps
 
 **1. Lemma P's fixed phase is elementary; its all-phase endpoint is not
 proved on the card.** Write
@@ -265,7 +268,7 @@ letters. If \(L\ge(d+1)\Lambda\), then
 These formulas do not imply that the *least* rung serving an arbitrary
 intermediate \(b\) has \(h'\sim b\) without an overshoot bound.
 
-## Lot 2 (L584) — strongest attack
+## Subject 2 (L584) — strongest attack
 
 The first attack targeted the carry estimate, the plan's likeliest local
 failure. Complete factor languages through length 24 supplied 3274 individual
@@ -320,7 +323,7 @@ Concrete falsifiers and coverage tests:
 Thus the central per-rung exclusion survived the strongest finite and
 algebraic attacks, but the statement whole did not.
 
-## Lot 2 (L584) — dependency check
+## Subject 2 (L584) — dependency check
 
 At filing time the parent branch was
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. A fresh sanctioned read
@@ -366,7 +369,7 @@ The external recurrence formula was checked against
 for \(h'\le N<h''\) it gives \(R_\beta(N)=\Lambda\). That check repairs no
 corpus-tier failure in the separate L320 consequence.
 
-## Lot 2 (L584) — verdict
+## Subject 2 (L584) — verdict
 
 **refuted-as-stated**
 

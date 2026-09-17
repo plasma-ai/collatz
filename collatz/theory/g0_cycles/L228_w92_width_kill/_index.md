@@ -112,7 +112,7 @@ window, and the closing price as one chain]].
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation campaign -- the full kill machinery recomputed
+fresh-context refutation review -- the full kill machinery recomputed
 from the statement formulas alone (all eight channel margins, the premise
 1.9515e20 < 2.0340e20, the 5.11x survivor and 4.758x B1-only headrooms),
 premise monotonicity, exact Theorem-21' consumption, and hand-recomputed
@@ -124,7 +124,10 @@ Theorem 21' as the test; C2 and C7 are non-claim corpus pins named in
 the statement. What survives -- the corner cell at 5.11x
 headroom -- is exactly the gap that L230 prices: the floor at which
 the same test would kill candidate 1 is the closing price
-X* = 17233559145553948757361.
+X* = 17233559145553948757361. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Literature.** The non-claim pins are shelf-grounded:
 [[library/barina_2020_convergence_verification/_index|the cycles shelf's Barina card

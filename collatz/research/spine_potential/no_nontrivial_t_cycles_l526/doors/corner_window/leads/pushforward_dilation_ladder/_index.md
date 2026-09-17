@@ -393,7 +393,7 @@ L47).
 ## Runnable check
 
 `evidence/main.py` runs all four engines; expected terminal line `status=pass`.
-Standard library/_index.md only, exact integer / free-polynomial-ring / group-ring
+Standard library only, exact integer / free-polynomial-ring / group-ring
 arithmetic, no floating point in any verdict path. Controls, each shown firing
 on a perturbed input in the same run that shows it silent on the real one:
 translated target ((4,2): \(N(0)=2\), \(N(1)=0\)); structure-blind same-size

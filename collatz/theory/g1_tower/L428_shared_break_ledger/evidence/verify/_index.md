@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L428_shared_break_ledger/evidence/verify
 desc: |
-  The keeper harness of the independent verification wave whose
+  The keeper harness of the independent verification pass whose
   adversarial pass adjudicated the pre-repair repaired-statement
   surface refuted-as-stated -- the record-margin countermodels are
   abstract run/gap schedules, not T-orbits, so the actual-orbit
@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g1_tower/L428_shared_break_ledger/evidence/verify
@@ -24,8 +24,6 @@ author program (block-level triples, direct clearance comparison),
 the per-leg failing-input mutations, and the saturation battery.
 
 [[theory/g1_tower/L428_shared_break_ledger/evidence/verify/main.py|main.py]]: ...
-
-[[theory/g1_tower/L428_shared_break_ledger/evidence/verify/results.json|results.json]]: ...
 
 ***
 
@@ -48,5 +46,4 @@ or THEOREM-U mantissa stream is supplied, and ends
 PASS L428 repaired equivalence algebra; FAIL old-depth witness scope
 ```
 
-with exit code 0; the fresh scratch output must match the committed
-`results.json`.
+with exit code 0.

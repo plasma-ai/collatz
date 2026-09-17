@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L605_toll_selected_subcritical_family/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L605_toll_selected_subcritical_family/evidence/verify/_index|verify/]]: The independent verify steward's instruments, adopted unchanged as
+[[theory/g1_tower/L605_toll_selected_subcritical_family/evidence/verify/_index|verify/]]: The independent reviewer's instruments, adopted unchanged as
 keeper legs beside the card's verification_record: the exact
 independent reproduction of the RESTRICTED-family mathematics
 (precision-doubling Hensel inverse, suffix-max clearances, Fraction

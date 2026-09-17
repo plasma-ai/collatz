@@ -1,6 +1,6 @@
 """Shared machinery — written from the dossier STATEMENTS alone.
 
-No code here is copied from tmp/attack/ or tmp/converge/ drivers (none of
+No code here is copied from the attack or convergence drivers (none of
 their .py files were read before this module and its drivers were written;
 only the .md statements/proofs and record files were read).
 

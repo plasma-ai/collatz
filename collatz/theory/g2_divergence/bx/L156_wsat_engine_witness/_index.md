@@ -179,7 +179,7 @@ The statement above is the registry-pinned fenced form -- the fence
 (root non-periodic) is part of the claim, the periodic-root
 refutation is part of the record, and the unfenced form is not
 claimed anywhere on this page. The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the fenced form
+independent fresh-context refutation review -- the fenced form
 scrutinized hardest -- matched the filed statement to the
 registry-pinned form with the recorded caveat carried verbatim and
 the unfenced history declared in all four places; re-derived the
@@ -194,11 +194,11 @@ mounted original attacks (the periodic-root completeness sweep to
 2*10^5 both gauges -- the refuter set is exactly the recorded one --
 plus the general-quantifier compliance/violation sweep at five
 (C1, S0) pairs including the tight boundary, and a depth-17
-injectivity probe) that failed to refute the claim. One campaign
+injectivity probe) that failed to refute the claim. One review
 phrasing finding is folded in the statement (the gap clause now says
 "applied to sizes"); the dependency note stands as filed (L105 is
 attributed commentary, never a dependency -- cleaner than the row
-and declared in prose). The campaign's harness is preserved verbatim
+and declared in prose). The review's harness is preserved verbatim
 as
 [[theory/g2_divergence/bx/L156_wsat_engine_witness/evidence/verify/_index|verify]]
 evidence.

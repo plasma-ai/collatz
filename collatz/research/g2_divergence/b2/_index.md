@@ -96,4 +96,8 @@ impossibility argument.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The b2 family is the statistical stratum of the bad set: orbit statistics, the
+class-A axioms and the Tao consumption map locating what almost-all results
+consume. Its standing obstruction is that the statistical channel is sign-blind,
+so no purely statistical input bounds the bad set; the live work is the grade
+boundary of what such inputs can feed.

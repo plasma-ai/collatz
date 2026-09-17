@@ -206,7 +206,7 @@ both in hand the canonical-core composed closure is conditional on
 registry-grade verification of exactly this claim's lemma package -- see
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|L363's
 m1_general_pair_debt door]] for the consumption shape. The verified grade that
-door names is recorded on this page -- the tier-1 warrant below, whose campaign
+door names is recorded on this page -- the tier-1 warrant below, whose review
 re-derived Lemma S, Lemma D, and Theorem L in full -- so what the composed
 closure still lacks is its own statement of record. The
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability/_index|r_a_canonical_availability]]
@@ -216,7 +216,7 @@ irrationality-measure overclaim and its correction), and the
 door carries the timing residual with its engineered intercept battery; together
 they are the exact price of closing the face in full.
 
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 the minting declaration verified honest against the old lock estate (inline
 content with no registry row of its own, load-bearing for the splice program's
 M1 leg, justifying the mint over a fold), the statement matched to the estate
@@ -239,7 +239,7 @@ engine to the full (1054,665) window, c_max recomputed by affine composition
 over all rotations at both kill rungs, the anti-aligned control realizing 357
 defects against the aligned 1 (alignment decisively load-bearing), and a direct
 orbit hunt walking all 8192 odd starts below 2^14 without the 92-letter kill
-window appearing anywhere -- failed to refute the claim. The campaign's harness
+window appearing anywhere -- failed to refute the claim. The review's harness
 is preserved verbatim as
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/_index|verify]]
 evidence.

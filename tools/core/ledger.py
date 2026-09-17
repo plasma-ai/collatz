@@ -37,10 +37,8 @@ __all__ = [
     'render_ledger',
     'render_standing',
     'generate_views',
-    'generate_ledger',
     'stale_views',
     'write_views',
-    'write_ledger',
 ]
 
 #: frontmatter seeded onto a ledger generated from scratch (stampless;
@@ -121,8 +119,9 @@ def scan_claims(root: PathLike) -> list[Claim]:
     mint claims, even when a folder resembles a claim. Claims live at claim homes
     only: a claim-shaped directory under a ladder folder (``leads/``,
     ``routes/``, ``doors/``) or inside another claim aggregates as an
-    issue, never a row. Problems aggregate before raising, so one pass
-    reports every offending file.
+    issue, never a row, and so does a claim-shaped directory at a legal
+    home that holds no ``_index.md``. Problems aggregate before raising,
+    so one pass reports every offending file.
 
     Returns:
         Claims sorted by id.
@@ -130,9 +129,10 @@ def scan_claims(root: PathLike) -> list[Claim]:
     Raises:
         ValueError: If any claim frontmatter is malformed (missing or
             mismatched id, missing statement, invalid status, standing,
-            or tier, tier 2 without a lean declaration, duplicate ids)
-            or any claim-shaped folder sits outside a legal claim home;
-            the message carries one ``path: problem`` line per issue.
+            or tier, tier 2 without a lean declaration, duplicate ids),
+            any claim-shaped folder sits outside a legal claim home, or
+            any claim-shaped folder lacks its ``_index.md``; the message
+            carries one ``path: problem`` line per issue.
 
     """
     # normalize the root
@@ -275,21 +275,6 @@ def generate_views(root: PathLike) -> dict[str, str]:
     }
 
 
-def generate_ledger(root: PathLike) -> str:
-    """Return the full ledger file content for the math tree at ``root``.
-
-    The ledger view of :func:`generate_views`, which documents the
-    frontmatter preservation both views share.
-
-    Raises:
-        ValueError: If any claim frontmatter is malformed (see
-            :func:`scan_claims`).
-
-    """
-    views = generate_views(root)
-    return views[LEDGER_FILE]
-
-
 def stale_views(root: PathLike) -> list[str]:
     """Return the generated views at the math root that are missing or stale.
 
@@ -338,20 +323,6 @@ def write_views(root: PathLike) -> list[str]:
         result.append(name)
     # return the names rewritten, in view order
     return result
-
-
-def write_ledger(root: PathLike) -> bool:
-    """Regenerate the views at the math root; return whether either changed.
-
-    The boolean form of :func:`write_views`.
-
-    Raises:
-        ValueError: If any claim frontmatter is malformed (see
-            :func:`scan_claims`).
-
-    """
-    written = write_views(root)
-    return bool(written)
 
 
 # ------ helper functions

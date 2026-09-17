@@ -1,4 +1,4 @@
-"""CONVERGE new work: the RATE CEILING theorem for the corrected CAP law.
+"""Author derivation: the RATE CEILING theorem for the corrected CAP law.
 
 Question the verified ground opens: the corrected CAP localizes firing to
 1 <= K < K_0(gamma,h).  Can the CATEGORICAL fence be recovered by strengthening

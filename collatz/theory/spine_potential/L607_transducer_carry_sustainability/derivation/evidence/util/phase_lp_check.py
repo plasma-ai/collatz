@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""123.1 CONVERGE independent verification of the Sturmian short-factor package.
+"""Independent verification of the Sturmian short-factor package.
 
-Shares no code and no method with the attack driver:
+Shares no code and no method with the derivation driver:
 
 * the length function is computed from the digit recursion `ell(n)=1+ell(2n//3)`,
   never from the `n_k` boundary table;

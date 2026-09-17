@@ -126,7 +126,7 @@ quick and full modes: certified fooling chains at the six (m, C) cells (m in {3,
 5}; C in {1, 2, 4}), each with a complete pairwise separation matrix verified by
 independent integer walks at both b = +1 and b = -1 — all twelve (rig, C)
 combinations, including (5, -1). Holding at tier 1: an independent fresh-context
-verification campaign, its code frozen before any author surface was read,
+verification pass, its code frozen before any author surface was read,
 certified live Nerode-class floors far beyond the shipped horizon by its own
 survival-interval calculus (backward recursion I(cs) = f_c^{-1}(I(s) cap [-C,
 C])) — at least 27/720/974 classes at (3, +-1) for C = 1/2/4 and 25/214/738 at
@@ -153,7 +153,7 @@ door. No Lean declaration exists for this claim in this tree.
 
 - [x] Proved for every rig (m in {3, 5}, b = +-1) and every fixed
   C >= 1 by the self-contained argument in [_proof.md](_proof.md);
-  holding at tier 1 (independent fresh-context campaign, code frozen
+  holding at tier 1 (independent fresh-context review, code frozen
   before any author surface was read, interval-calculus machinery
   preserved as verify evidence).
 - [x] Evidence green in quick and full modes: certified fooling

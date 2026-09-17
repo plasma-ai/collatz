@@ -242,7 +242,7 @@ block genericity proviso, stood at tier 1 at verdict filing.  The
 commissioner's verdict is `refutation-failed / contract met`.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
-pass by the same second verifier.  That pooled verification supplied no
+pass by the same second verifier.  That batch verification supplied no
 other promoted pass: L301, L246, and L249 were refuted as stated during the
 same grade.
 

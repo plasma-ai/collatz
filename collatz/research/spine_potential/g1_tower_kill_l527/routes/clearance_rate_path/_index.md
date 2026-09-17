@@ -289,7 +289,7 @@ this kill as its first gap in chain order is accurate.
    witness mechanism), so the law may target the exit price alone.
    Instrument ledger (the gap's candidate instruments, updated at each
    reconciliation): (i) the SUST instrument
-   ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]])
+   ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]])
    — sufficient, sandwiched `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`, open
    content exactly the finitization step; its six kill-test outcomes on
    the lead. (ii) The tape lane for branch (i) is WALLED: the dictionary

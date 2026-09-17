@@ -8,9 +8,11 @@ desc: |
   the sibling A = 3 budget collapses the multiplicative term to
   additive form, and what a G2'-Z-type growth certification would
   close. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability

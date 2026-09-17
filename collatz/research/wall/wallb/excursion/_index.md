@@ -62,4 +62,8 @@ exactly. Both are open.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The excursion stratum factors INTO-1 chains at the anchor, so the diagonal
+question reduces to per-length excursion floors. The M1-G reduction makes this
+exact and the excursion ledger certifies it window by window; the floor law
+breaks at l = 22 by an exact contracting-ray mechanism, and the consumption
+battery tests which sign reads consume the datum.

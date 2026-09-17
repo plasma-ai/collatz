@@ -48,7 +48,7 @@ generated report carried an unconditional verdict for a finite audit;
 Verdict, verbatim: "The construction, exact pd/strong-H1 result, DIV*,
 full factor language, appearance ceiling, polynomial height,
 arbitrary-fixed-polynomial cap, and conditional integer exclusion
-survived. The pinned lot nevertheless falls because (i) its no-float
+survived. The pinned subject nevertheless falls because (i) its no-float
 claim is literally false, (ii) its density checker silently accepts
 inputs contradicting the claimed six-place display, (iii) its Usage
 filename is nonexistent, and (iv) its factor-statistics consequence is
@@ -83,10 +83,10 @@ requires remains owed and is not asserted here.
 ## Retained verifier legs
 
 The verifier's structurally disjoint legs are retained runnable under
-`evidence/verify/` and preserved unedited: `verify_lot1.py` (independent
+`evidence/verify/`, their checks unedited: `verify_wfe_package.py` (independent
 `w_FE` rebuild — greedy counts by monotone binary search, pd by fresh
 forward future scans; named red input `--m-shift=1` failing at
-`boundary-band`), `verify_lot2.py` (independent `w_FS` rebuild from the
+`boundary-band`), `verify_wfs_package.py` (independent `w_FS` rebuild from the
 prose rule — `z` by binary search, the strict tail inequality in
 integer-power form, the coefficient-23 appearance ceiling summed
 directly; named red input `--shallow`), and `density_gate_probe.py`

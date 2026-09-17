@@ -177,7 +177,7 @@ floor; their exact prices are the firing table of
 X_fire(93) = 3682196883689853745429 ~ 1.56 X_0).
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement matched to the row of record
+refutation review -- the statement matched to the row of record
 in every load-bearing element (parametric floor, C7 band, rung
 inequality, the headline (92, 2^71 - 1) with q_37 and the K_ceil(92)
 bracket, the m = 93 non-firing ratio), both declared repairs (the
@@ -200,10 +200,10 @@ m = 93 non-firing, and the fire set {91, 92} on m = 91..140, plus
 two regions the filed evidence never exercises -- the
 floor-dimension bracket (Fire(2^69, 92) false, Fire(2^70, 92) true) and a
 Theorem BA battery at depth n = 9..13 with zero violations --
-failed to refute the claim. The campaign's one precision finding
+failed to refute the claim. The review's one precision finding
 (the C7/C4 pins cited the 2005 printing where the consumed band
 figures are the v1.44 (2010) text's) is folded on this page and in
-[_proof.md](_proof.md) as they stand. The campaign's harness is
+[_proof.md](_proof.md) as they stand. The review's harness is
 preserved verbatim as
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/_index|verify]]
 evidence.

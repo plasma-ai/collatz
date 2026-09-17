@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Independent verification of the 133.1 ATTACK's claims.
+"""Independent re-derivation of the moving-cofactor saturation wall's claims.
 
-Written from the DEFINITIONS in tmp/attack/residual_tail_frontier.md, not from
-the attack's engine.  Every routine here is this seat's own implementation.
+Written from the DEFINITIONS stated on the door page, not from the author's
+engine.  Every routine here is a fresh implementation.
 Exact integer arithmetic throughout; no third-party package.
 
 Checks, in the draft's numbering:

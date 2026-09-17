@@ -80,7 +80,7 @@ proved-shaped pending audit) as its own row — the cheapest increment is
 a GT-uniformity re-read on the
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] import record —
 and dock the effective-family question at
-[[research/spine_potential/no_divergent_orbit_l529/leads/l529_eff_family/_index|l529_eff_family]].
+[[research/spine_potential/no_divergent_orbit_l529/leads/eff_family/_index|eff_family]].
 
 ## Lens
 

@@ -128,7 +128,7 @@ floor(sqrt(|H|)), and verifies every box relation vector against
 checker's teeth.
 
 **Standing.** Proved. Holding at tier 1: an independent fresh-context
-refutation campaign — clause (v) certified as a pure lattice fact
+refutation review — clause (v) certified as a pure lattice fact
 over all 74,309 sublattices of Z^2 of index <= 300, every prime
 800 < p < 2000 (disjoint from the evidence range) swept with
 exhaustive Bezout solution families, and the closed-body Minkowski
@@ -155,7 +155,10 @@ apply them to arbitrary pairs of hits. The evidence computes the
 successive minima exactly (dimension-2 reduction attains them), so
 the geometry bounds are verified as identities on every prime in
 range, not sampled. No Lean declaration for this claim exists in
-this tree.
+this tree. No record of that verification (revision, scope, verdict)
+is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier
+is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall: the coprime-hit dictionary packaging
@@ -171,7 +174,7 @@ consumer is L79, the per-prime window collinearity.
   made explicit; machine evidence green with exact successive minima
   on every prime in range.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (74,309 sublattices, the disjoint prime range 800-2000,
+  review (74,309 sublattices, the disjoint prime range 800-2000,
   the equality boundary re-derived) failed to refute.
 - [x] Registry reconciliations recorded: L73 listed as the load-bearing
   dependency, and the duplicate id (L60) retired with this page

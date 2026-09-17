@@ -157,7 +157,7 @@ unbounded-excess variant, the horizon window k0 = n - 1 via the
 exact schedule, and the full sporadic census at n in {16, 18, 20}
 (full 0.8 s; --quick 0.3 s drops n = 20). The boundary restatement
 is a recorded correction confirmed by an independent
-fresh-context adversarial verification (the pooled report of
+fresh-context adversarial verification (the batch report of
 record, shared with L195/L196/L197): lemma, corollary-as-fenced, and census all
 verified, the anchor counterexample machine-confirmed, and a skeptic
 re-check ran green on the restated form. The cross-row note of that
@@ -194,7 +194,7 @@ adopted keeper legs and the graded report live at
 - [x] Evidence green: exhaustive bijection and boundary sweeps, the
   anchor-class boundary case with its unbounded-excess variant, the
   sporadic census at n in {16, 18, 20}; full 0.8 s.
-- [x] Survived the pooled independent fresh-context adversarial
+- [x] Survived the batch independent fresh-context adversarial
   verification (the boundary restatement is a recorded correction it
   confirmed) — the warrant for the card's tier 1.
 - [ ]

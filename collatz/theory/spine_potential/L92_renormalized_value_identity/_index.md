@@ -100,7 +100,7 @@ known cycles, and proves the harness mutation-falsifiable.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation campaign -- 2,298 exact checks of the identities (i)/(i') at
+refutation review -- 2,298 exact checks of the identities (i)/(i') at
 every prefix on high-excursion orbits, both cousin maps, and negative
 seeds; 33,011 pinch checks of (ii)/(iii) across the integer bands
 W in {1, 2, 3} and the 6^{1/2} band, with a blindness control (a
@@ -125,7 +125,10 @@ witness is congruence-limited, not band-limited -- the 243/256 word itself
 stays level-1 marginal through period 34 and exits at period 35, so deeper
 shadow members exist at higher 2-adic precision; and prefix-marginality is
 rotation-sensitive -- the descending rotation of the word is the marginal
-one, while a branch-first rotation leaves the band within a few periods.
+one, while a branch-first rotation leaves the band within a few periods. No
+record of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 **Kernel surface.** The Lean triple `Collatz.L92.statement` /
 `Collatz.L92.claim` (module
@@ -161,7 +164,7 @@ direction the impossibility theorems leave live rests]].
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md);
   the machine legs are green and mutation-falsifiable.
-- [x] Tier 1: an independent fresh-context refutation campaign (exact
+- [x] Tier 1: an independent fresh-context refutation review (exact
   identity checks, band-pinch sweeps with a tripped blindness control,
   independent box-graph rebuilds, deep-shadow constructions) failed to
   refute the claim.

@@ -313,15 +313,15 @@ full current primary-source audit remains the open act.
 ## Evidence
 
 `evidence/universal_crossing_collision/main.py` — exact integers, standard
-library/_index.md only, exit 0 required. N1 on 1,309,404 real crossing pairs (400 random
+library only, exit 0 required. N1 on 1,309,404 real crossing pairs (400 random
 odd starts × 160 steps), of which 557,053 share a nontrivial odd factor (largest
 2,006,693,546,589; widest sharing gap 159 letters, so non-adjacent recycling is
 exercised, not hypothesized); N2's vanishing case, size bounds and `log_2 gcd`
 bound on the same pairs; N2's adjacent specialization; N3's run-length identity
-`Σ s_ν = K` with `s_ν = v_2(x_ν+1)` over 300 real trajectories, and the exception
-count; N4 on 3,000 random conductor vectors. Two controls, each of which must
-flip a check: `main.py defect` (wrong sign on `3^f`) and `main.py n4` (doubled
-right-hand side); both exit 1. The clean battery carries **10 checks, 0
+`Σ s_ν = K` with `s_ν = v_2(x_ν+1)` over 300 real trajectories, and the
+exception count; N4 on 3,000 random conductor vectors. Two controls, each of
+which must flip a check: `main.py defect` (wrong sign on `3^f`) and `main.py n4`
+(doubled right-hand side); both exit 1. The clean battery carries **10 checks, 0
 failures**: N6's parity criterion is verified on 963,487 crossing pairs carrying
 a one letter, and its consequence on the 357,715 pairs where 3 divides both
 conductors — every one at an even trailing-zero block. N7(i)–(ii) are the

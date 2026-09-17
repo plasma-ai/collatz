@@ -22,13 +22,10 @@ the live source pages are documentary additions, outside those snapshots.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the examiner's documents; every comparison row, excerpt range, read-scope
-statement and finding is theirs. Per-file digests, byte counts and Git blob
-identifiers, the inventories of repository operating-policy files and deployed
-operating files (with their keeper-copy rows), the delivery-marker,
-configuration, subscription-table and lifecycle sentences, and the examiner's
-deployment identifier were taken out under convention 9; the examiner is named
-by role and model. Their account of eligibility, reading, attacks and limits is
-preserved; this retention adds no independent examination.
+statement and finding is theirs. Both were reduced under convention 9 to their
+subject, independence facts and findings; the examiner is named by role and
+model. Their account of eligibility, reading, attacks and limits is preserved;
+this retention adds no independent examination.
 
 ## Reviewed subject
 
@@ -43,19 +40,17 @@ that commit, with `.txt` appended to the Markdown filenames:
   lines 455–470, as `_index.md.lines-455-470.txt`: the assessed source-facing
   prefix is lines 455–466 and lines 467–470 are unassessed context.
 
-The primary is the
-[held PDF](../../../stewart_2013_divisors_lucas_lehmer.pdf) on the
-[source digest](../../../_index.md); the examiner rendered and read only its
-PDF pages 1–4. The examiner also read holding-policy lines 971–1014 of
+The primary is the [held PDF](../../../stewart_2013_divisors_lucas_lehmer.pdf)
+on the [source digest](../../../_index.md); the examiner rendered and read only
+its PDF pages 1–4. The examiner also read holding-policy lines 971–1014 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The source map's input inventory lists the mathematical inputs
-only; the operating-environment files the examiner could read (repository
-instructions, wiki conventions and campaign guides) are named in prose as
-isolation facts and omitted from the inventory because they are not
-mathematical inputs. The report describes the return the examiner delivered
-(its keeper inputs and page images), and its artifact counts describe that
-full return; that return is not kept, and the subject pages above and the held
-PDF are what remain of it.
+only; the repository guidance pages the examiner could read are named in prose
+as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The report describes the return the examiner delivered (its
+keeper inputs and page images), and its artifact counts describe that full
+return; that return is not kept, and the subject pages above and the held PDF
+are what remain of it.
 
 ## Decision boundary
 
@@ -70,13 +65,13 @@ Display (8) was assessed only for its distinct label, location and bounded
 object; its truth, derivation and separate threshold conclusion are excluded.
 
 The sole consumer is
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|the periodic conductor order import lead's qualified Stewart citation]].
-At the reviewed pin, lines 455–466, bytes `[24402,25319)`, are the assessed
-source-facing prefix. Lines 467–470, bytes `[25319,25589)`, including the
-completion of the sentence crossing the boundary, are unassessed order and
-application context. The entire read envelope is lines 455–470,
-`[24402,25589)`. No identification of a consumer parameter or cyclotomic
-“face,” order bridge, scaling argument or application is certified.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|the
+periodic conductor order import lead's qualified Stewart citation]]. At the
+reviewed pin, lines 455–466 are the assessed source-facing prefix. Lines
+467–470, including the completion of the sentence crossing the boundary, are
+unassessed order and application context. The entire read envelope is lines
+455–470. No identification of a consumer parameter or cyclotomic “face,” order
+bridge, scaling argument or application is certified.
 
 No source proof, numerical threshold, mathematical equivalence, field or
 parameter computation, other-result truth, formal verification or claim-tier

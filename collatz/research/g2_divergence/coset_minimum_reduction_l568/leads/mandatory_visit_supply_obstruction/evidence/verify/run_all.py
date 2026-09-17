@@ -44,7 +44,8 @@ def main() -> int:
             print(f"== {name} FAIL {type(exc).__name__}: {exc} ==", flush=True)
         else:
             print(f"== {name} PASS ==", flush=True)
-    out = Path(__file__).with_name("last_results.json")
+    out = Path(__file__).with_name("output") / "last_results.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(portable(results), indent=2, sort_keys=True) + "\n")
     status = "PASS" if not failed else "FAIL"
     print(f"VERIFY SUPPLY HARNESS: {status} legs=4 failed={failed or 'none'}")

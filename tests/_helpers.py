@@ -8,10 +8,12 @@ import subprocess
 from typing import Optional
 
 from tools.constants import AREAS
+from tools.core.display_extinction import REGISTERED_IRRATIONAL, REPAIRED_SITES
 
 __all__ = [
     'write_claim',
     'write_page',
+    'write_registered_displays',
     'run_git',
 ]
 
@@ -68,6 +70,24 @@ def write_page(path: pathlib.Path, *lines: str) -> pathlib.Path:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text('\n'.join(lines) + '\n', encoding='utf-8')
     return path
+
+
+def write_registered_displays(root: pathlib.Path) -> None:
+    """Write every registered repaired and irrational display under ``root``.
+
+    Each registered site's exact bytes land at its registered path, as
+    many times as the register expects, so the display gate finds the
+    whole register present in a scratch tree that carries nothing else.
+    """
+    # gather each path's required bytes in register order
+    texts: dict[str, list[str]] = {}
+    for site in (*REPAIRED_SITES, *REGISTERED_IRRATIONAL):
+        texts.setdefault(site.path, []).extend([site.text] * site.count)
+    # write one page per registered path
+    for relative, required in texts.items():
+        path = root / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text('\n\n'.join(required) + '\n', encoding='utf-8')
 
 
 def run_git(

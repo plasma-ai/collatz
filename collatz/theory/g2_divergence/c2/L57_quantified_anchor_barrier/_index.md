@@ -155,7 +155,7 @@ of the class of 1 transports into counter-models exactly down to
 [_proof.md](_proof.md), with the k = 1 below-floor scope repair
 declared above and faithful to the dated retraction of record. The
 claim holds at tier 1: an independent fresh-context refutation
-campaign -- the statement matched clause-for-clause to the row of
+review -- the statement matched clause-for-clause to the row of
 record including (d) dilation rigidity, the scope repair verified
 point-for-point (root-size-8 witness scope, the eps = -1 rescale
 impossibility, the unproved eps = +1 band, the re-opened k = 1
@@ -178,10 +178,10 @@ real margin, a Lemma 8 ingredient battery on eight fresh bases
 including the first honest m_1 < b case, and an honest computation
 of the base-1 pullback's true class-1 minimum at k = 3, which is
 53 > 26, confirming the sharp-instance failure) -- failed to refute
-the claim. The campaign's one precision finding (the sharpness
+the claim. The review's one precision finding (the sharpness
 paragraph leaned on the ray-entailed 512 where the honest minimum
 is 53) is folded in [_proof.md](_proof.md) as it stands. The
-campaign's harness is preserved verbatim as
+review's harness is preserved verbatim as
 [[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|verify]]
 evidence.
 

@@ -203,7 +203,7 @@ not prove ESS or exhaust a divergent orbit.
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The pooled dependency-ordered verification pass of record (freeze pin
+The batch dependency-ordered verification pass of record (freeze pin
 837cce4d) adjudicated the pinned card refuted-as-stated, graded and
 accepted in the commissioning chain, not by the author, on a false
 consequence note and two dependency edges, quoted: "At the largest
@@ -227,7 +227,7 @@ The pass's keeper harness is adopted under `evidence/verify/`
 left-inverse rank certificates, subset-by-cardinality window
 enumeration; four named failing inputs). The row stays proved, tier 0,
 as repaired; no post-repair re-verification of this row is recorded on
-this card, and the pooled pass over L610–L613 with L591's repaired
+this card, and the batch pass over L610–L613 with L591's repaired
 clauses remains an open obligation.
 Statement-fidelity pass run: every quantifier, hypothesis, and constant
 in the repaired statement traced to its proof or evidence line; no
@@ -238,18 +238,18 @@ orphan claims.
 - [x] Fixed-group normalization, rank, nondegeneracy equivalence, word
   injection, whole-orbit count, window laws, and negative onset cut
   assembled with runnable evidence.
-- [x] Statement repair per the pooled verification verdict (by the owner):
+- [x] Statement repair per the batch verification verdict (by the owner):
   the density-onset note restated at the B_{K_ε} modulus; the L580(b) and
   L611 edges restated as explicit conditionals; the pass's keeper
   harness adopted under evidence/verify/.
-- [ ] The pooled post-repair re-verification of the repaired row
+- [ ] The batch post-repair re-verification of the repaired row
   (hardest seams first: complement-side nondegeneracy, fixed-group
   rank, and visit-once injection).
 - [ ] HEIGHT-CUTOFF / MOVING-BANK / PD-TRANSFER; none is supplied here.
 
 **Next:**
 
-1. The re-verification pass on the repaired row (pooled with the
+1. The re-verification pass on the repaired row (batched with the
    batch's repaired rows: L610, L611, L613, and L591's repaired
    clauses).
 2. Compose the count currency with L610 and the standing bank-length

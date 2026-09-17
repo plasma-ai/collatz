@@ -170,14 +170,16 @@ door. The 184 boundary cannot be repaired in place; see
 [[research/g0_cycles/duty_atlas_descent_l370/doors/descent_boundary_184/_index|descent_boundary_184]].
 Extending the atlas past m = 112 has named hazards; see
 [[research/g0_cycles/duty_atlas_descent_l370/doors/atlas_beyond_112/_index|atlas_beyond_112]].
-Holding at tier 1: an independent fresh-context refutation campaign -- a
+Holding at tier 1: an independent fresh-context refutation review -- a
 designed periodic-word hunt over all u^L with |u| <= 6, letters <= 5, both signs
 (36 realized solutions, every one a shadow closing at base period, zero
 counterexamples to Theorem A), both W92* censuses re-derived exactly, and the
 corner constants reconciled against L369 and L371 to exact agreement -- failed
 to refute the claim. The tier covers the stated theorem with its pinned-record
 qualification in part (4); the atlas census itself remains a recorded machine
-output.
+output. No record of that verification (revision, scope, verdict) is retained
+in this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

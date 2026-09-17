@@ -24,7 +24,10 @@ updated: 2026-09-17T00:52:45Z
 ***
 
 `probe.py` (fresh definition-level reimplementation; gmpy2-backed
-bignum arithmetic) recomputes K_{r,j} from the L618(i) recurrence for
+bignum arithmetic — `gmpy2` is not in the repository's dependency groups,
+so supply it on the command line, `uv run --no-sync --with gmpy2 python
+collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/probe.py`)
+recomputes K_{r,j} from the L618(i) recurrence for
 every pair 0 <= r < j, 2 <= j <= 16, and certifies: the exact
 factor-two rescaled bracket 1/2 <= K q_{r+1}/(2^(p_j-p_{r+1}) q_j) <= 2
 on 135/135 pairs by integer cross-multiplication; the c = 4 sandwich,

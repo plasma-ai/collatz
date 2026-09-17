@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/verify
 desc: |
-  Second-route checks for L253 from the wall steward's adversarial
+  Second-route checks for L253 from the independent reviewer's adversarial
   adjudication: leg A reproduces the load-bearing numerics on WIDER
   fences (loop-iff census to q <= 201 both signs, append law WALKED
   letter-for-letter on 104 chains, corner family t = 1..16, ladder
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L253 and sharpened the append-law wording concern to a
 provable defect -- the letter-pinned rewording and the repaired
 machine-check note are folded into the statement, and leg B's

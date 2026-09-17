@@ -162,7 +162,7 @@ has `p(N) = O_c(N^{kappa+2})` at every target — rotation normal form,
 Matveev finite type, labeled boundary-order lemma). It INFORMS this
 route and is not load-bearing here: the ceiling leg above is
 self-contained and sharper (`O(N^3)`), so the route no longer waits on
-the kin's pooled audit for any leg of its own.
+the kin's batch audit for any leg of its own.
 
 **The saturating-sawtooth composition is now unblocked**: the cadence
 description alone supports no composition (probe outcome: two payloads

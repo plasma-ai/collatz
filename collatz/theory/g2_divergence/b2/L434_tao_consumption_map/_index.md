@@ -179,7 +179,7 @@ character_sum_import/), each stated exactly, and any future attack on
 [GAP-FP] should re-pin [IMPORT-CS]'s quantifiers from the paper
 first. Nothing on this page asserts anything about the genuine bad
 set; class and model statements only. The claim holds at tier 1:
-an independent fresh-context refutation campaign -- T1-T4 confirmed
+an independent fresh-context refutation review -- T1-T4 confirmed
 faithful to the record row for row with the prior audit repairs baked
 in (the corrected T3 direction labels, the full-range Step-2
 dichotomy, the beta != 1 transfer rider on the import) and TaoCC
@@ -198,9 +198,9 @@ TV(F_2^1, U) = 29/63 by an independent period-6 residue-class route,
 confirming the truncated table and certifying the 1/3 floor with
 zero truncation error; exact Bin/Geom duality to k <= 20; and
 rotation invariance across beta) -- failed to refute the claim. The
-campaign's two precision findings are folded at source: the exact
+review's two precision findings are folded at source: the exact
 29/63 value is now pinned in the evidence beside the truncated
-table, and the campaign's Step-1 identity harness is preserved as
+table, and the review's Step-1 identity harness is preserved as
 second-route evidence.
 
 ## Roadmap

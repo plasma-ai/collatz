@@ -75,4 +75,5 @@ zero on any divergent orbit for the sixteen cells with banks
 
 ***
 
-Link rows below are generated -- run `wiki update --path math`; do not hand-author them.
+Link rows below are generated -- run `wiki update --path collatz`; do not
+hand-author them.

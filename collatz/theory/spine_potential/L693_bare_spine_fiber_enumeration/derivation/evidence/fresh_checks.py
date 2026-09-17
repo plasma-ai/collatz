@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""61.6 RESOLVE fresh exhaustions — heights, moduli, and probes no prior seat used.
+"""Fresh exhaustions — heights, moduli, and probes no earlier check used.
 
 Stdlib only, exact integers, no floating point. Sections:
 
 1. THREE-WAY exhaustive agreement at A=19 on the imported Stern--Brocot prefix:
    reading-only reconstruction == direct exhaustive grouping == seed-side
-   translate interval, for EVERY member of EVERY fiber (prior seats compared
+   translate interval, for EVERY member of EVERY fiber (earlier checks compared
    the third side on samples only).
 2. Deep sampled prefixes through (149,94) with FRESH sampling constants and
    320 samples per prefix (prior: 160 with different constants).
@@ -82,7 +82,7 @@ def parse_args() -> argparse.Namespace:
     return p.parse_args()
 
 
-# ---- coordinate primitives (this seat's own implementations) ----
+# ---- coordinate primitives (this driver's own implementations) ----
 
 def conductor(a: int, k: int) -> int:
     return abs((1 << a) - 3**k)
@@ -177,7 +177,7 @@ def load_imported_spine(root: Path) -> list[tuple[int, int]]:
     raise RuntimeError("SPINE assignment absent")
 
 
-# ---- band machinery (this seat's own implementation of the (B) test) ----
+# ---- band machinery (this driver's own implementation of the (B) test) ----
 
 def a_of_k(pow3: int) -> int:
     return pow3.bit_length() - 1
@@ -210,14 +210,14 @@ def thin_l6(rows: list[tuple[int, int]]) -> list[tuple[int, int]]:
     return out
 
 
-# The 12 rungs the 61.6 CONVERGE evidence printed for its lossy spine
+# The 12 rungs the earlier derivation evidence printed for its lossy spine
 # (cross-check target; regenerated independently above).
 EXPECTED_L6_PREFIX = [
     (41, 26), (125, 79), (190, 120), (209, 132), (274, 173), (293, 185),
     (358, 226), (377, 238), (442, 279), (526, 332), (610, 385), (675, 426),
 ]
 
-# The N6 machine-witness seeds recorded by the 61.6 CONVERGE evidence.
+# The N6 machine-witness seeds recorded by the earlier derivation evidence.
 WITNESS_KEEP_LABELED = 321295702321
 WITNESS_DROP_LABELED = 321295702319
 

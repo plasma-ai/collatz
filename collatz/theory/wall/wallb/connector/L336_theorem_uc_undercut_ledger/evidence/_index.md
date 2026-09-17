@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/verify/_index|verify/]]: Second-route checks for L336's y/x BRIDGE from the wall steward's
+[[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/evidence/verify/_index|verify/]]: Second-route checks for L336's y/x BRIDGE from the independent reviewer's
 adversarial adjudication, sharing no code with the primary: leg A
 reproduces the refutation of the unrestricted clause (own forward
 D3 scan; x = 27 witness; odd sweep [13, 1e5]: all 43,359 pd hold,

@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify
 desc: |
-  Second-route checks for L332 from the wall steward's adversarial
+  Second-route checks for L332 from the independent reviewer's adversarial
   adjudication: leg A re-runs the filed evidence and re-derives
   AW-1 exhaustively below 2^17 and the AW-2 exception census to
   2e5 (exactly {3, 7, 11}; twin census empty); leg B (original
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L332 with three concerns confirmed and dispositioned:
 the cofinality sourcing defect (fix folded: depends_on += L265, the
 premise chain named and the two-line Phi -> infinity argument

@@ -45,7 +45,7 @@ Two consequences.
 
 (a) Consonance: 1/t tails make logarithmic density the natural
 scale -- a mechanism-level account, held nowhere else in this tree,
-of why Tao's almost-all theorem (arXiv:1909.03562, in-library/_index.md)
+of why Tao's almost-all theorem (arXiv:1909.03562, in the library)
 lands in logarithmic density.
 
 (b) Refutation: the recursion is linear, so the twin's primitive

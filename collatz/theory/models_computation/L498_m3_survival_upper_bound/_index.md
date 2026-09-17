@@ -119,7 +119,7 @@ by the finite sweep; see [_proof.md](_proof.md).
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is
 five steps of explicit rational arithmetic around the two integer
 inequalities. Machine evidence green in quick and full modes.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 re-derived the whole chain from the statement text before reading the
 proof (endpoint relaxation, an exact Chernoff-tilt instance at
 x = 41/24, and the 65th-power reduction to the hinge 3^41 < 2^65 --
@@ -129,14 +129,17 @@ checked the endpoint relaxation and the bound itself by exact bigint
 through k = 600 against its own DP counts (12.5x the page's own
 range), re-verified all three 65th-power certificates by independent
 cross-multiplication, and found the scope clause honest -- nothing
-refuted. No Lean declaration exists for this claim in this tree.
+refuted. No Lean declaration exists for this claim in this tree. No record of
+that verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved: N3(k)^65 <= R^k for every k >= 1, with r3 = R^(1/65)
   isolated in (19319/10000, 1932/1000); the never-dip class density
   decays geometrically at an exact rational ratio bound.
-- [x] Tier 1: an independent campaign re-derived the whole chain
+- [x] Tier 1: an independent review re-derived the whole chain
   analytically from the statement before reading the proof, confirming
   the for-every-k quantifier uniform, and checked the bound by exact
   bigint through k = 600.

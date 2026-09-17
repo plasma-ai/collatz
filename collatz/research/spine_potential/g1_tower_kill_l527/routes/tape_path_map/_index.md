@@ -86,7 +86,7 @@ the two meet only at the war statement itself.
    branch-(ii) instrument consumes.
 
 5. **HELD — the SUST instrument
-   ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]],
+   ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]],
    tier 0 lead, candidate proof for the conditional).** `(S) ⟹ L527`
    (with L577's clause (F) supplying pd-anchor recurrence), and the
    strength sandwich `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`: the instrument is
@@ -127,7 +127,7 @@ the two meet only at the war statement itself.
    Q-recursion and financing laws), never sequence combinatorics
    alone; this is the door's clause-2 discipline applied to the
    finitization itself. REASSESSED by the burst-cooldown witness `w*`
-   ([[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]]):
+   ([[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|rdx_finitization_splitting]]):
    word-level RDX is FALSE, so t2 cannot be closed positionally at
    all — any t2 proof must consume `ν(w)`-integrality on the
    `DIV* ∧ ¬H1(episode-unbounded)` word class; the wall above is

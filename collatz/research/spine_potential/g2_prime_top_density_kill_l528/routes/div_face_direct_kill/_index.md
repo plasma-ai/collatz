@@ -52,7 +52,7 @@ that datum or it is wall-blind.
    logic; the route's evidence re-runs green (fresh runs of record on this
    front). Contingency, named: the H2-coordinate legs ((4)/(5)'s clearance
    reading) ride the anchor-clearance reduction, now minted as
-   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 0, the
+   [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1, the
    G1 front's ladder), clauses (A)-(E) -- a cross-front verify dependency
    with an independent verify cycle in flight on the G1 side; the CT leg
    ((1)-(3)) is self-contained at route level. The composed warrant of this map

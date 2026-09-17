@@ -6,6 +6,8 @@ desc: |
   cells (BL96 Cor. 1 instantiation at (3;2,m) with explicit
   constants) and checks the demand inequality at each. Exit 0 is
   the pass.
+tags: []
+sources: []
 created: 2026-08-01T04:27:20Z
 updated: 2026-09-05T00:54:50Z
 ---

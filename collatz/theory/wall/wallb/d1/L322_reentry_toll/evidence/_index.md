@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/d1/L322_reentry_toll/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|verify/]]: Second-route checks for L322 from the wall steward's adversarial
+[[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|verify/]]: Second-route checks for L322 from the independent reviewer's adversarial
 adjudication, sharing no code with the primary: leg A reproduces
 all five acts with fresh machinery (TL0 widened to odd O = 3..45,
 TL1 sign law with rotation controls, TL2 ladder with the ride

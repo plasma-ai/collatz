@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence
@@ -31,11 +31,10 @@ rational log enclosures only.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence/probe.py|probe.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence/requirements.lock|requirements.lock]]: ...
-
 ***
 
-Rerun the fit leg from the repository root:
+Standard library only; no third-party dependency. Rerun the fit leg from
+the repository root:
 
 ```sh
 python3 \

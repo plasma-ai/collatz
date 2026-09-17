@@ -141,12 +141,15 @@ the reference rung-prime pairs of
 arithmetic on top of L84's gap decomposition. The named open
 question downstream is the rung coupling above; the analytic wall is
 the corner-vs-box regime, recorded here and on L84.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 the dichotomy re-derived by hand, generator-independence proved
 separately, direct search over every generator for all p < 2000 with
 odd-M universal avoidance to 4000, the closed-form tiling matched
 against brute force, and the degree-(k-1) erratum verified exactly --
-failed to refute the claim.
+failed to refute the claim. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or
+the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the congruence frame's two-shift
@@ -160,7 +163,7 @@ takes its cleanest shape]].
   p = 73, the sporadic odd-M witness p = 2,177,087,039, the dichotomy
   against direct search below 1000).
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (generator-independence proved separately, every generator
+  review (generator-independence proved separately, every generator
   searched for all p < 2000, odd-M avoidance to 4000) failed to
   refute.
 - [x] The k = 2 avoider question fully collapsed: one congruence, then

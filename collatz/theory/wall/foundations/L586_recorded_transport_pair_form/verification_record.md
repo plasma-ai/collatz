@@ -16,7 +16,7 @@ updated: 2026-07-29T23:28:42Z
 An isolated fresh-context verifier audited the six frozen D1--D3 claims at
 commit `000f274e3b86af8167b2a0700c6a80094d9da96b`.  The claim-level
 disposition and the verifier-authored executable leg are adopted locally in
-this claim; no external worktree or session artifact is required to interpret
+this claim; no external worktree or runtime artifact is required to interpret
 or rerun them.
 
 Candidate verdicts in that report:
@@ -41,8 +41,9 @@ The report also found that the source artifact's promised exact component
 checks lived only at uncommitted scratch paths.  The filing-time repair is the
 self-contained primary `evidence/main.py`, whose default output is in its
 canonical `output/` home.  The verifier's structurally disjoint integer-orbit
-leg is preserved unchanged at `evidence/verify/lot1_integer_orbits.py`, with a
-claim-local driver at `evidence/verify/main.py`.
+leg is preserved at `evidence/verify/integer_orbits_independent.py` (its
+checks unchanged; the batch vocabulary of its docstring edited under
+convention 9), with a claim-local driver at `evidence/verify/main.py`.
 
 The five surviving component verdicts cover the cyclic component claims
 only.  They do **not** verify the pair-form assembly, and they do not touch
@@ -52,7 +53,7 @@ full-line statement, including sharpness and scope, required its own
 charged pass and the commissioning parent's countersign, both recorded
 below.
 
-## Full-statement steward-2 disposition
+## Full-statement second reviewer's disposition
 
 The charged fresh-context vehicle `verify_capacity_l586` audited the frozen
 L586 bytes at commit `a5b4ddfd544f175e325795dcfcf16897d5141646`.
@@ -95,10 +96,11 @@ drivers pass from the staged bytes.
 This disposition covers the full L586 statement. Separate D1–D3 sharpness
 questions are outside this audit and are not inputs to its tier warrant.
 
-## Root countersign and the row edit
+## Commissioning parent's countersign and the row edit
 
-The commissioning root countersigned the full-statement disposition from
-its own seat, each leg fresh there: the steward harness re-run whole with
+The commissioning chain's non-author parent countersigned the
+full-statement disposition in its own fresh context, each leg fresh
+there: the reviewer's harness re-run whole with
 the report's pinned arguments (every leg sentinel printed); independence
 re-checked from the committed isolation record (no author communications,
 invariant merge-base, frozen `git archive` reads, resolving

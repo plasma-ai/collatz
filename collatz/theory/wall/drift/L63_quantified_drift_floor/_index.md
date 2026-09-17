@@ -125,14 +125,14 @@ one stated. See the
 door.
 
 **Adversarial standing (attacked, held).** The floor has survived a deliberate
-adversarial campaign designed against each clause on inputs its author never
+adversarial review designed against each clause on inputs its author never
 sampled: the identity (i) probed at every cut of engineered orbits (a
 deep-germ-entry seed 401659; the nontrivial (100)^12 realizer n_0 = 2^25 + 1,
 whose prefix discrepancy decays linearly on its window -- the excluded profile,
 realized at finite depth, with the floor holding at every cut as it must); the
 cap (ii) probed on adversarial distinct-value configurations and at the
 small-value seam; the mirror note (v) probed across 3n-1 orbits including the
-pure-halving boundary. All attacks failed, and the campaign returned structural
+pure-halving boundary. All attacks failed, and the review returned structural
 information rather than damage. The cap (ii) is TIGHT: the orbit of 3 has odd
 values {3, 5, 1} -- the three smallest -- so P = C(3) = 128/81 is attained
 exactly; no improvement is possible without a value floor. (The orbit of 3 is
@@ -144,7 +144,7 @@ e_p}, and a consumer wanting a closed form in p alone iterates it. The log-form
 headline constant 1/2 is generous against the rational object: C(k)^6 / k stays
 below 5.62 for all k <= 5000 (attained at k = 1) against e^3 = 20.08..., about
 0.21 nats of room -- the rational cap C(k_p) is the tight object, and downstream
-margin bookkeeping (L111 terrain) may consume the difference. The same campaign
+margin bookkeeping (L111 terrain) may consume the difference. The same review
 observed that the proof of (iv) yields strictly more than the stated
 linear-decay exclusion; by the discipline that statements never grow in place,
 that strengthening is a separate claim (the
@@ -169,7 +169,7 @@ its attained boundary. The one classical input, the
 harmonic-integral bound H_m <= 1 + log m, is cited, not
 machine-checked; everything else in the certificate chain is checked
 exactly. Holding at tier 1: an independent fresh-context refutation
-campaign re-derived all five clauses from scratch (including the
+review re-derived all five clauses from scratch (including the
 telescoping identity, the sorted-values packing argument with its
 equality case, the log chain, and the mirror boundary carve-out),
 re-ran the evidence green with both planted evidence mutants caught
@@ -186,11 +186,14 @@ orbit-of-8 boundary; and an original 2-adic germ-class realizer
 solver that computes, with no floor input, the minimal realizers of
 arbitrary golden-mean words -- including linear-decay families and
 the page's own (100)^12 witness 2^25 + 1, reproduced independently
--- and confirms the floor and cap survive on every lifted realizer.
+-- and confirms the floor and cap survive on every lifted realizer. No record
+of that verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-derived all five clauses from scratch, caught both planted
   evidence mutants, and pressed four attack legs without refutation.
 - [x] Machine evidence green in quick and full modes; the cap (ii) is

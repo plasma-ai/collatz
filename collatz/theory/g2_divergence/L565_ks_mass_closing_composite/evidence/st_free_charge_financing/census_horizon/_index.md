@@ -39,7 +39,7 @@ Re-run: `python3 main.py` (stdlib only; exit 0 iff every check passes —
 `python3 exit_side_survival.py` for the rate measurement.
 
 `main.py`: the verdict-bearing aggregate for the census-horizon findings on
-L565's non-dipping beyond-threshold class. Standard library/_index.md only; exit 0 iff
+L565's non-dipping beyond-threshold class. Standard library only; exit 0 iff
 every check passes. **46 checks, 0 failures, three red controls rejected.**
 Arithmetic label, corrected: the fourteen per-level (A) self-validation
 checks (low edge vs `38.3 floor(log2 j)`, capacity/`j` vs the errata

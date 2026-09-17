@@ -4,7 +4,7 @@
 Inputs read from the tracked corpus (cited, never re-proved):
   * L619 corner window (t0, X*]  -- the row in collatz/lemmas.md;
   * rung 8's sandwich  2x(1-nu) < M <= 4x(1-nu)/nu * 2^(1/K), 1-nu = 1/T;
-  * this seat's N2:  every admissible corner vector has M >= 2*Phi.
+  * this lead's N2:  every admissible corner vector has M >= 2*Phi.
 """
 from fractions import Fraction as F
 import json
@@ -55,7 +55,7 @@ check("with an exact sandwich the mass floor would cut the window by "
       f"surviving window fraction = "
       f"{float((XSTAR - PHI*T0)/(XSTAR - T0)):.6f}")
 
-report = {"stamp": "121.2", "seat": "CONVERGE N5 re-pricing",
+report = {
           "t0": T0, "Xstar": XSTAR, "ratio": float(ratio),
           "ceiling_today": float(today), "ceiling_perfect_sandwich": float(perfect),
           "emptiness_threshold": float(empty),

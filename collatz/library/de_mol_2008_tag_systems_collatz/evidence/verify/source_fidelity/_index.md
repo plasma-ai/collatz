@@ -20,33 +20,32 @@ updated: 2026-09-14T06:29:28Z
 
 The [report](assets/REPORT.md.txt) and [clause map](assets/SOURCE_MAP.md.txt)
 record a source-attribution examination by an isolated fresh-context reviewer
-(Codex, gpt-6-astra). The result is **COMPLETE_WITH_FINDINGS**. This is an
-accepted focused comparison of literal source clauses, with no verification
-tier. Neither the source proof nor L17's argument was examined. The report and
-clause map are the reviewer's documents, findings theirs; under convention 9
-their digest sentences, the byte counts and blob id of repository files, the
-reviewer's deployment identifier and the operating-context sentences were taken
-out, and they were renamed to the sibling records' names; the findings, locators
-and verdict are unchanged. The [retention manifest](assets/RETENTION.json) lists
-each edit.
+(Codex, gpt-6-astra). The result is an accepted focused comparison of literal
+source clauses, with findings and no verification tier. Neither the source proof
+nor L17's argument was examined. The report and clause map are the reviewer's
+documents, findings theirs; both were reduced under convention 9 to their
+subject, independence facts and findings and renamed to the sibling records'
+names; the findings, locators and verdict are unchanged. The [retention
+manifest](assets/RETENTION.json) lists each edit.
 
 The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card and Theorem 2.1
-account, plus bytes `[5756,6344)` of the L17 card, a consumer slice. Only
-relative bytes `[0,447)` received attribution assessment; `[447,588)` were
-context. The whole consumer remained opaque and is not part of this retained
-read set. That commit is not in the repository's history, so the exact
-reviewed pages are preserved as plain files under
-`assets/artifacts/inputs/`: the source card
+account, plus a slice of the L17 card, preserved below as
+`consumer_excerpt.txt`. Only the slice's text through "endpoint under the
+source's length convention (PDF p. 2)." received attribution assessment; the
+remainder, from "This is not a proof dependency" on, was context. The whole
+consumer remained opaque and is not part of this retained read set. That commit
+is not in the repository's history, so the exact reviewed pages are preserved as
+plain files under `assets/artifacts/inputs/`: the source card
 [`_index.md`](assets/artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md),
 the account
 [`theorem_2_1.md`](assets/artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md)
 and the consumer slice
-[`consumer_excerpt.txt`](assets/artifacts/inputs/consumer_excerpt.txt),
-kept byte for byte (the card snapshot includes its own provenance line for
-the held PDF as it stood at that commit). The
-[input identities](assets/INPUT_IDENTITIES.json) record their Git modes, blob
-ids, paths and slice offsets.
+[`consumer_excerpt.txt`](assets/artifacts/inputs/consumer_excerpt.txt), kept
+byte for byte (the card snapshot includes its own provenance line for the held
+PDF as it stood at that commit). The [input
+identities](assets/INPUT_IDENTITIES.json) record their Git modes, blob ids,
+paths and slice offsets.
 
 The primary was the held manuscript, the
 [PDF on the source card](../../../de_mol_2008_tag_systems_collatz.pdf).

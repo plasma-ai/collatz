@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""CONVERGE's independent re-derivation of the 123.5 ATTACK claims.
+"""Independent re-derivation of the derivation's N24–N27 claims.
 
-Written from the stated rules in `tmp/attack/derivation.md` only; it shares no
+Written from the stated rules in the derivation page `../../_index.md` only;
+it shares no
 code with `running_max_check.py` or `schedule_relaxation_wall.py`.  Every
 decision is an exact integer or Fraction comparison and every boolean is
 printed.  Nothing is written outside --out-dir.

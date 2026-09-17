@@ -100,7 +100,10 @@ sixteen signed decisions are re-run and independently re-verified
 here (the source committed four trees and recorded the rest as
 executed-artifact facts), and the guard-inertness reading is made
 structural (identical pure-only counts at both signs) rather than a
-vertex diagnostic, which is pivot-path dependent.
+vertex diagnostic, which is pivot-path dependent. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 

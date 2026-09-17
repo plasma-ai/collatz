@@ -257,11 +257,11 @@ the fence and the eventually-always quantifier verbatim.
 - L683 (tier 2): full actual-orbit reciprocal-sum convergence on
   divergent orbits. Used only in (C) and in the telescope (v)'s
   `Σκ < ∞`.
-- L577 (tier 0): clauses (A), (B), (C), (E), (F). The row survived an
+- L577 (tier 1): clauses (A), (B), (C), (E), (F). The row survived an
   independent verification pass, and each used clause is additionally
   re-derived from the run law inside the proof, so the tier-0 exposure
   is nominal.
-- L578, L579 (tier 0): their cards' independent verification pass returned
+- L578, L579 (tier 1): their cards' independent verification pass returned
   refuted-as-stated on evidence/card-surface defects, with the
   underlying mathematics surviving its route. **This lead carries no
   load-bearing L578/L579 dependency, and none may be re-introduced:**

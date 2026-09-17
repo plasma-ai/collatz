@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Falsifier sweep and exact referee checks for the two-run hop proposal.
 
-This is scratch evidence for the 38.1 ATTACK.  It does not verify the
+This is exploratory evidence for the two-run hop proposal.  It does not verify the
 published theorems imported by L591.  It:
 
 * regenerates the exact seed battery used by the rank-1 door's exit census;

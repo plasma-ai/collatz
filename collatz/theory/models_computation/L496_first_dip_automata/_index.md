@@ -134,7 +134,7 @@ gives the construction and the reasons the checks certify the
 statement.
 
 **Scope and standing.** Holding at tier 1: an independent fresh-context
-verification campaign, its checker frozen before any author surface was read,
+verification pass, its checker frozen before any author surface was read,
 matched all 48 statement size rows exactly under three independent construction
 routes with its own Hopcroft and Moore minimizers, pushed the horizon past the
 statement boundary (j = 20 at m = 3, j = 14 at m = 5) with the staircase law,
@@ -164,7 +164,7 @@ precedent). No Lean formalization is planned for this claim.
 - [x] Proved at the stated horizons (18/18/12): the certified minimal
   DFA family with checks C9-C13, the two-layer sign split, and the
   exact minimal size tables.
-- [x] Tier 1: a fresh-context campaign matched all 48 size rows under
+- [x] Tier 1: a fresh-context review matched all 48 size rows under
   three construction routes, pushed past the horizon (j = 20 at m = 3,
   j = 14 at m = 5), and certified minimality algorithm-independently by
   Myhill-Nerode certificates; its second route is preserved runnable.

@@ -129,7 +129,7 @@ LBH the bounds σ_∞(n) ≤ γ_H log n + O(log log n) on the total stopping
 time and log t(n) ≤ 2 log n + O(log log n) on the maximum excursion, with
 γ_H = (log 2 − r_H log 3)^{-1}, and Corollary 4.3 (page 19) identifies
 γ_H with the random-walk constant γ_RW ≈ 41.677647 of the stochastic
-models. Section 5 (pages 19–20) analyses a uniform random model that
+models. Section 5 (pages 19–20) analyzes a uniform random model that
 suggests C > 3/2 suffices and lists three reasons the model may mislead;
 reason (ii) reads: "The values min I_0(j, q) and min I_0(j + 1, q) are
 often equal, and thus, correlated. For example, min I_0(50, 30) =

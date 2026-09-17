@@ -147,7 +147,7 @@ so bounded-depth constructions die a priori]].
 devices by the evidence.
 
 Holding at tier 1: an
-independent fresh-context refutation campaign -- the filed
+independent fresh-context refutation review -- the filed
 (a)/(b)/(c) matched exactly to the old statement of record with the
 superseded parity-rigidity framing correctly folded and the
 withdrawn candidate-axiom offer verified absent, the in-statement R1
@@ -167,7 +167,7 @@ member no filed device touches -- exhaustively enumerated with
 size-only pruning both signs; an independent sharper elementary
 ceiling from the size codomain alone; an independent DP recount of
 the weak-compositions identity) -- failed to refute the claim. The
-campaign's one precision finding is recorded on the
+review's one precision finding is recorded on the
 r1_internal_tightness door (the 2d constant is structurally slack
 for eps = +1 by a mechanism cheaper than the parity entailment),
 and its k = 2 adversarial-lift harness -- the only leg anywhere
@@ -180,7 +180,7 @@ evidence.
 - [ ] The exact R1-internal per-depth ceiling ((b) stands but is non-tight by
   about 2^d) -- the
   [[research/g2_divergence/c1/word_bound_transport_l107/doors/r1_internal_tightness/_index|r1_internal_tightness]]
-  door, which also carries the campaign's precision finding (the 2d constant
+  door, which also carries the review's precision finding (the 2d constant
   structurally slack for eps = +1).
 
 **Next:**

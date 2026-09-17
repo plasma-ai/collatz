@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L578_clearance_financing_cap/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L578_clearance_financing_cap/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+[[theory/g1_tower/L578_clearance_financing_cap/evidence/verify/_index|verify/]]: The keeper harness of the independent verification pass whose
 adversarial pass adjudicated the pre-repair statement
 refuted-as-stated -- positive-clearance windows admit the O = 0
 boundary that the packing display's log_2 O never fenced -- while
@@ -38,5 +38,5 @@ certificate, the even-step budget, and the tail-floor form on 47,523
 witness windows). The remaining sections re-check neighboring rows' finite
 content on the same machinery, so the whole account is one coherent
 computation; the printed section results state what fired and what did
-not. Standard library/_index.md only, exact integers and Fractions, deterministic,
+not. Standard library only, exact integers and Fractions, deterministic,
 about a minute. Exit 0 = green.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory
@@ -17,7 +17,7 @@ updated: 2026-09-07T06:00:46Z
 The cycle-equation algebra and its counting infrastructure, the
 divisor-lattice and primitive-divisor obstructions, the
 Hercher/SdW ladder machinery, the W92* endgame at m = 92, and the
-night-armada exclusion theorems.
+exclusion theorems.
 
 [[theory/g1_tower/_index|g1_tower/]]: The 2-adic tower and the deep-divergence question (G1): the anchored
 depth law (an effective irrationality measure for log2(3)) and its

@@ -48,7 +48,7 @@ What the obstruction got RIGHT, kept with equal care:
 
 ## 2. THE BREAK LEDGER — the residual of record
 
-One enemy, many names in the source campaign (break coincidence =
+One enemy, many names in the source program (break coincidence =
 twin-valuation budget = deficit funding / crash budget = break
 ledger = crash load). Sharpest joint form:
 
@@ -100,7 +100,7 @@ missing combinatorial trick.
 ## 3. The folded predecessor pass record
 
 The predecessor's nine-statement kit was re-passed adversarially by
-the source campaign, unanimous across >= 10 independent passes: all
+the source program, unanimous across >= 10 independent passes: all
 nine statements SOUND, with the headline constants reproduced from
 >= 6 disjoint certified bracket routes (the fence constant
 kappa = 57 at all five fences; the all-tight thresholds
@@ -145,7 +145,7 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
 - Fence-constant sharpening recorded on L376's page: the binding
   site is q_13 = 190537 (margin 1.0107), kappa = 56 fails there, 57
   exactly optimal.
-- The source campaign proved a seven-item notation dictionary
+- The source program proved a seven-item notation dictionary
   between the cascade-death and germ-quantum terrains with zero
   discrepancies on shared ground. In this corpus both terrains are
   written in the one anchor convention of the claim index, so the
@@ -161,7 +161,7 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
   completion gets the rotation coordinate and which pays the
   ledger. With it rides the exact word-level density 2^{-X} for a
   prescribed deficit word (replacing the heuristic gloss the source
-  campaign had flagged).
+  program had flagged).
 - **The Mersenne-carry word criterion.** General positive T-cycles
   correspond exactly to two-letter (d, v) hop words whose telescope
   rational m_0 = C/(2^A - 3^D) is a positive odd integer; censuses
@@ -201,7 +201,7 @@ and kappa optimality) and in this claim's evidence (the 51/418 and
 
 ## 5. Verification history (honest, timeless)
 
-The source campaign minted this row after a refutation-charged
+The source program minted this row after a refutation-charged
 adversarial layer (hand re-derivations of THEOREM U and the dagger
 set, disjoint-implementation machine passes, and an independent
 constants route with no floats), then an additional independent

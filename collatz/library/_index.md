@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-17T06:25:49Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # library
@@ -473,7 +473,7 @@ p^{1/3 - 1/390 + o(1)}. Statements checked; proofs not read.
 
 [[library/garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The primary source behind the FLOOR import: Garcia-Tal (1999), the
 published collision-free-transversal density theorem for generalized 3n+1
-maps, held as the journal PDF the GT-FLOOR adjudication read.
+maps, held as the journal PDF.
 
 [[library/gouillon_2006_two_logarithms/_index|gouillon_2006_two_logarithms/]]: Gouillon (2006): explicit two-logarithm lower bounds by Schneider's method
 with multiplicity and interpolation determinants; Corollary 2.3 is the
@@ -1000,18 +1000,18 @@ or version, relationship to the corpus, and reading status. A source without a
 bundled PDF gives its public bibliographic or full-text reference explicitly;
 access to a catalog record does not imply access to the complete text.
 
-This private research repository may hold available source PDFs, including
-private and purchased copies. Clearance for public redistribution is not a
-prerequisite for retaining these research copies. Preparing the files and Git
-history for a public release is a separate task before publication.
+The library may hold available source PDFs, including purchased copies.
+Clearance for public redistribution is not a prerequisite for holding a
+research copy. Each card records where its copy came from and what access or
+license terms were observed, and it claims no redistribution right the record
+does not establish.
 
 Bundled PDFs preserve the source bytes and the edition distinctions recorded
 by their cards. Each card records source identity and actual reading coverage;
 holding a copy does not add reading or verification credit. Acquisition
 logs stay outside the tracked corpus, and digests and extracted results remain
-readable without those private records. Source filenames and the frozen
-Garcia–Tal custody dossier retain their exact bytes; text conversions can be
-regenerated from the canonical PDF.
+readable without those private records. Source files retain their exact
+bytes; text conversions can be regenerated from the canonical PDF.
 
 An extracted result gets its own page under the source folder, named for the
 source's label (`theorem_1`, `lemma_2_3`, or a descriptive name for an

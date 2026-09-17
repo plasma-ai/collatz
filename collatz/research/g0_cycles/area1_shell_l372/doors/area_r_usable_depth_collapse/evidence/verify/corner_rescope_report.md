@@ -1,35 +1,35 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report
-title: Pooled G0 corner verification report
-desc: Pooled fresh-context corner re-verification report over six subjects; its Lot 6 section carries the M21-X mixed-rung door verdict (refuted-as-stated on the exit contract).
+title: Batch G0 corner verification report
+desc: Batch fresh-context corner re-verification report over six subjects; its Subject 6 section carries the M21-X mixed-rung door verdict (refuted-as-stated on the exit contract).
 tags: []
 sources: []
 created: 2026-07-30T14:04:31Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled G0 corner verification report
+# Batch G0 corner verification report
 
-**Pre-adjudication lot-1 verdict: refuted-as-stated.** The repaired canonical
-frontmatter proposition survived every independent attack in this pass. The
-frozen claim page nevertheless falsely says its plus-map orbit laws “hold
-verbatim” on the positive \(3x-1\) twin: the exact twin cycle
+**Pre-adjudication subject-1 verdict: refuted-as-stated.** The repaired
+canonical frontmatter proposition survived every independent attack in this
+pass. The frozen claim page nevertheless falsely says its plus-map orbit laws
+“hold verbatim” on the positive \(3x-1\) twin: the exact twin cycle
 \(5\xrightarrow{a=1}7\xrightarrow{a=2}5\) refutes both the stated residue and
 \(v_2(x+1)\) laws. Separately, the primary entry-point documentation inventories
-15 checks plus 12 checks, while the repaired second utility contains and
-freshly prints 13 checks, for exactly 28 PASS rows overall. These are report
-findings only; no tier motion is asserted.
+15 checks plus 12 checks, while the repaired second utility contains and freshly
+prints 13 checks, for exactly 28 PASS rows overall. These are report findings
+only; no tier motion is asserted.
 
-**Pre-adjudication lot-2 verdict: refuted-as-stated.** The repaired
+**Pre-adjudication subject-2 verdict: refuted-as-stated.** The repaired
 proof-method sentence matches the frozen code, and the sparse-comb fixed-cell
 nonintegrality theorem, 337,650 exception classes, 25 base floors, exact tail
 threshold, and candidate-cap arithmetic survived a new quotient-log/CRT route.
 The whole row nevertheless fails report-contract part (e): its
-candidate-relevance clause consumes L575, which is tier 0 in the live ledger
-and did not pass lot 1 as a whole. The survived L575 fence informs this finding
+candidate-relevance clause consumes L575, which is tier 0 in the live ledger and
+did not pass subject 1 as a whole. The survived L575 fence informs this finding
 but cannot support L573 under the strict batch rule. No tier motion is asserted.
 
-**Pre-adjudication lot-3 verdict: refuted-as-stated.** The repaired rational
+**Pre-adjudication subject-3 verdict: refuted-as-stated.** The repaired rational
 floor, exact Theorem-G threshold 139, depth-one core, 10,395-pair depth-two
 census, and Corollary G2 conditional on its exact tail inequality survived
 fresh independent derivations.  Three whole-row surfaces do not: the advertised
@@ -40,7 +40,7 @@ consumes the tier-0, batch-failed L575.
 The exact staircase witness has \(J=1,335,003\), \(s_1=5\),
 \(s_2=119\), and \(s_m=P_m\) thereafter.  No tier motion is asserted.
 
-**Pre-adjudication lot-4 verdict: refuted-as-stated.** The self-containment
+**Pre-adjudication subject-4 verdict: refuted-as-stated.** The self-containment
 repair is exact: all eleven L337 mentions are lineage or repair history, never
 warrant; the adjacent Wronskian and cross-conductor divisor law are proved
 locally; and part (e) now consumes only clean L372 and L375.  All four
@@ -52,7 +52,7 @@ program is explicitly an unrelated open size-law lead.  This unsupported
 reproducibility sentence at `_proof.md:24–28` is the sole verdict-bearing
 finding.  No tier motion is asserted.
 
-**Pre-adjudication lot-5 verdict: refutation-failed.** The first independent
+**Pre-adjudication subject-5 verdict: refutation-failed.** The first independent
 audit of L619 found no counterexample, missing hypothesis, scope leak, or
 dependency failure.  The prefix invariant and integer-pair recurrence, the
 adjacent-swap exact tail minimum, the strict real-to-rational cap, the
@@ -63,7 +63,7 @@ enumeration and formal closure replay found no failure.  Frozen author evidence
 reproduced with exactly 16 PASS rows and every advertised count.  This is a
 pre-adjudication report finding only; no tier motion is asserted.
 
-**Pre-adjudication lot-6 verdict: refuted-as-stated.**  The mathematical
+**Pre-adjudication subject-6 verdict: refuted-as-stated.**  The mathematical
 M21-X exclusion survived: the two-family classification, coalescence,
 wrap-congruence transport, endpoint bounds, T/H frames, all-\(j\) closure, and
 the two finite census conventions were independently reproduced.  The dossier
@@ -77,8 +77,8 @@ finding only; it moves neither a tier nor the door’s bar.
 ## Vehicle and frozen artifact
 
 - Verify vehicle: the independent fresh-context verifier, on its own branch
-  cut from the author branch.
-- Author branch at freeze, pinned commit:
+  cut from the frozen source.
+- Frozen source, pinned commit:
   `42d65f4366d45736499f7c469a453643ab532b87`.
 - Frozen paths read from committed bytes:
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
@@ -159,26 +159,30 @@ finding only; it moves neither a tier nor the door’s bar.
   - `math/g0_cycles/L375_c1_kernel/_index.md`
   - `math/g0_cycles/L375_c1_kernel/_proof.md`
   - `math/lemmas.md`
-  - `wiki/nodes/verify.md`
-- Preserved verifier code, integrated per lot at the judged claim's own
+  - `wiki/nodes/verify.md` (the verification contract at the pin, since
+    superseded by `wiki/verification.md`)
+- Preserved verifier code, integrated per subject at the judged claim's own
   verification home — the `evidence/verify/corner_rescope/` directory under
-  each home below, whose `README.md` carries the lot's rerun instructions:
-  - lot 1 under `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence`:
+  each home below, whose `README.md` carries the subject's rerun instructions:
+  - subject 1 under `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence`:
     `verify.py`, `reproducibility_attack.py`, and
     `twin_consequence_attack.py`;
-  - lot 2 under `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve`:
+  - subject 2 under
+    `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve`:
     `verify.py`, `common.py`, `proof_surface_attack.py`,
     `author_reproduction.py`, and `dependency_attack.py`;
-  - lot 3 under `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate`:
+  - subject 3 under
+    `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate`:
     `common.py`, `verify.py`, `surface_attack.py`, `staircase_attack.py`, and
     `dependency_attack.py`;
-  - lot 4 under `collatz/theory/g0_cycles/L618_depth_m_collapse_identity`:
+  - subject 4 under `collatz/theory/g0_cycles/L618_depth_m_collapse_identity`:
     `common.py`, `mathematical_attack.py`, `surface_attack.py`,
     `author_reproduce.py`, and `dependency_check.py`;
-  - lot 5 under `collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion`:
+  - subject 5 under
+    `collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion`:
     `leg1_mechanism.py`, `leg2_swap_rmin.py`, `leg3_caps_chain.py`,
     `leg4_closure_exclusion.py`, `leg5_author_run.py`, and `run_all.py`;
-  - lot 6 under
+  - subject 6 under
     `collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse`:
     `leg1_direct_necklace.py`, `leg2_coalescence.py`,
     `leg3_wrap_transport.py`, `leg4_frame_arithmetic.py`,
@@ -204,12 +208,12 @@ live-ledger reads below are the sole exceptions to frozen-source inspection;
 they test dependency standing rather than supply an author's argument.
 
 For the M21-X scope, the frozen dossier and `per_site_certificate.py` are the
-committed files at the pinned commit under the lot-6 paths listed above, and
+committed files at the pinned commit under the subject-6 paths listed above, and
 the frozen ledger is `math/lemmas.md` at that commit. All verdicts below apply
 to these frozen statements and programs; they do not certify subsequent
 repairs.
 
-## Lot 1 — L575
+## Subject 1 — L575
 
 ### (a) Restatement
 
@@ -444,12 +448,12 @@ printed that correcting 12 to 13 in memory makes the advertised total 28 and
 removes the mismatch. The refutation is therefore sensitized, exact, and
 specific to the frozen bytes.
 
-The disjoint reproduction leg is structurally separate from the authors’
-routes. Author leg 1 uses `Fraction` and upward one-step power searches; author
-leg 2 uses integer upward one-step searches. This verifier imports neither,
-enumerates parameter ranges downward, and locates power thresholds by monotone
-bisection. It also does not use the earlier pooled verification’s bit-length
-cap primitive. Its normal and control commands are the first two commands in
+The disjoint reproduction leg is structurally separate from the authors’ routes.
+Author leg 1 uses `Fraction` and upward one-step power searches; author leg 2
+uses integer upward one-step searches. This verifier imports neither, enumerates
+parameter ranges downward, and locates power thresholds by monotone bisection.
+It also does not use the earlier batch verification’s bit-length cap primitive.
+Its normal and control commands are the first two commands in
 `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/README.md`.
 
 ### (e) Dependency check
@@ -477,10 +481,10 @@ L619 is tier-0 parallel context (“as on L619”), not support: L575 itself ass
 \(t_0<n\). L573 supplies quoted sparse-comb definitions and is a downstream
 identification target; L574 is likewise a downstream consequence target.
 Both are used only at candidate standing. L369 is explanatory context. Thus no
-batch-internal tier-0 row supports this proof, and this lot’s
-`refuted-as-stated` verdict only informs lots 2 and 3.
+batch-internal tier-0 row supports this proof, and this subject’s
+`refuted-as-stated` verdict only informs subjects 2 and 3.
 
-## Lot 2 — L573
+## Subject 2 — L573
 
 ### (a) Restatement
 
@@ -549,7 +553,7 @@ reproducibility surfaces above survived.  The whole row fails part (e) at
 the exact L575 import in
 `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index.md:55–59` and
 `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_proof.md:127–137`:
-L575 is tier 0 in the live ledger and lot 1 is `refuted-as-stated`, so it
+L575 is tier 0 in the live ledger and subject 1 is `refuted-as-stated`, so it
 cannot support this batch successor.  This is a report-contract refutation
 of the whole row, not a counterexample to the fixed-cell conductor theorem.
 
@@ -601,7 +605,7 @@ of the whole row, not a counterexample to the fixed-cell conductor theorem.
   `ALL CHECKS PASS`, and regenerated the class table with its expected
   digest, 337,651-row count, and header.  Neither `_index.md` nor
   `evidence/_index.md` advertises a conflicting check count.  The earlier
-  pooled verifier’s instruments’ older pin is disclosed and was not run as
+  batch verifier’s instruments’ older pin is disclosed and was not run as
   this verifier’s tool.
 - **Verdict words spelled in full: survived.** This report uses
   `refuted-as-stated` and `refutation-failed` only in their full meanings.
@@ -764,7 +768,7 @@ python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/v
   --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a --controls
 ```
 
-The first printed `REFUTATION EXHIBITED`: L575 is tier 0 live and lot 1 is
+The first printed `REFUTATION EXHIBITED`: L575 is tier 0 live and subject 1 is
 `refuted-as-stated`, so both current-ledger and batch-internal readings fail.
 The control substitutes a tier-1, `refutation-failed` L575 and prints
 `CONTROL FLIPPED`, proving that the leg does not fail regardless of input.
@@ -795,20 +799,20 @@ Part (e) fails in both required readings:
 
 1. **Current ledger.** L575 is a load-bearing premise of the
    candidate-relevance clause and stands at tier 0.
-2. **Batch internal.** L575 was verified first, but lot 1’s filed verdict is
+2. **Batch internal.** L575 was verified first, but subject 1’s filed verdict is
    `refuted-as-stated`.  The batch rule allows a same-report citation only if
    the cited claim itself passes.
 
-The lot-1 refutations—the twin-duty sentence and stale check-count prose—do not
-mathematically falsify the exact L575 fence/caps used here; this verifier
+The subject-1 refutations—the twin-duty sentence and stale check-count prose—do
+not mathematically falsify the exact L575 fence/caps used here; this verifier
 reproduced those caps independently.  They therefore inform the surviving
-fixed-cell fragment.  They cannot support the whole L573 row, because the
-batch rule is row-level rather than fragment-level.  The unconditional
-fixed-cell nonintegrality theorem consumes no L575 and survived, but the stated
+fixed-cell fragment.  They cannot support the whole L573 row, because the batch
+rule is row-level rather than fragment-level.  The unconditional fixed-cell
+nonintegrality theorem consumes no L575 and survived, but the stated
 candidate-relevance clause does consume it.  Hence the only contract-compliant
 whole-row verdict is `refuted-as-stated`.
 
-## Lot 3 — L574
+## Subject 3 — L574
 
 ### (a) Restatement
 
@@ -1136,11 +1140,11 @@ Part (e) fails under both allowed readings:
 
 1. **Current ledger.**  The candidate-fence consequence directly consumes
    L575, which stands at tier 0.
-2. **Batch internal.**  L575 was audited first, but lot 1’s whole-row verdict
-   is `refuted-as-stated`; a same-batch row supports a successor only if that
-   cited row itself passes.
+2. **Batch internal.**  L575 was audited first, but subject 1’s whole-row
+   verdict is `refuted-as-stated`; a same-batch row supports a successor only if
+   that cited row itself passes.
 
-Lot 1’s exact 139 threshold and \(s_2\le114\) cap fragments survived and
+Subject 1’s exact 139 threshold and \(s_2\le114\) cap fragments survived and
 correctly inform the candidate-vacuity arithmetic here.  They cannot support
 the whole L574 row under the row-level batch rule.  The fixed-cell Theorem G
 and exact-tail Corollary G2 do not require L575; the candidate-fence
@@ -1148,7 +1152,7 @@ consequence does.  Therefore part (e), independently of the staircase and
 reproducibility findings, forces the whole-row verdict
 `refuted-as-stated`.
 
-## Lot 4 — L618
+## Subject 4 — L618
 
 ### (a) Restatement
 
@@ -1254,7 +1258,7 @@ unsupported reproducibility sentence refutes the dossier as stated.
   \(0\le r<j\).  No assertion about arbitrary parity words is introduced.
 - **Reproducibility notes are claims: refuted.** A complete frozen
   `git ls-tree` inventory has three Python programs under the L618 tree:
-  the author evidence, the earlier pooled verifier’s leg, and the open
+  the author evidence, the earlier batch verifier’s leg, and the open
   size-law lead’s `probe.py`.  Only the first two implement all four L618
   clauses.  The lead
   identifies its target as the size-law addendum and has no \(\rho\),
@@ -1364,7 +1368,7 @@ programs.  It derives the 17 continued-fraction digits from an exact rational
 log enclosure, evaluates \(\rho\) right-to-left, builds \(K\) by products of
 \(2\times2\) transfer matrices, enumerates matchings by combinations of
 nonadjacent edges, and computes cross-conductor gcds by modular powers plus the
-separately re-derived divisor bound.  It imports no author or earlier pooled
+separately re-derived divisor bound.  It imports no author or earlier batch
 verifier module.  The bounded real run printed:
 
 ```text
@@ -1478,14 +1482,14 @@ no stronger L372 conclusion is consumed.  Frozen L375’s own statement at
 `_index.md:20–24` and proof at `_proof.md:169–196` supply precisely C1 and
 rotation transport.  The declared list is exactly
 `depends_on: [L372, L375]`.  L337 and L576 are not premises, and L618
-consumes none of same-batch lots 1–3.
+consumes none of same-batch subjects 1–3.
 
 The real dependency harness printed
 `L618 DEPENDENCY CHECK: PART (e) CLEAN`.  Controls lowering L372 to tier 0,
 opening L375, and marking L372 stale each flipped.  Thus part (e) passes; it
 does not cure the independent reproducibility-surface refutation in part (d).
 
-## Lot 5 — L619
+## Subject 5 — L619
 
 **Verdict: refutation-failed.**  The mathematical statement, its
 consequence sentences, its advertised reproducibility, and report-contract
@@ -1825,15 +1829,15 @@ parent ledger at verdict filing.
 | L371(i) | \(\mathcal T=3^K/\Delta\), and the equivalent \(F\)-form used only as an algebraic restatement | proved, tier 1 | absent |
 | L588 | used only in `_proof.md` Part II, expressly fenced out of the minted theorem | open, no tier | absent |
 
-The frozen card declares exactly
-`depends_on: [L2, L230, L370, L371]`.  The open L588 branch is named in the
-statement’s NOT-claimed fence and in a separately labeled conditional part;
-none of its assertions is needed for clauses (i) or (ii), so its omission from
-`depends_on` is correct.  L619 consumes no claim from lots 1–4 and therefore has
-no same-batch premise to grade.  Every load-bearing external row is at tier at
-least 1 with no stale mark.  Part (e) passes.
+The frozen card declares exactly `depends_on: [L2, L230, L370, L371]`.  The open
+L588 branch is named in the statement’s NOT-claimed fence and in a separately
+labeled conditional part; none of its assertions is needed for clauses (i) or
+(ii), so its omission from `depends_on` is correct.  L619 consumes no claim from
+subjects 1–4 and therefore has no same-batch premise to grade.  Every
+load-bearing external row is at tier at least 1 with no stale mark.  Part (e)
+passes.
 
-## Lot 6 — M21-X mixed-rung dossier
+## Subject 6 — M21-X mixed-rung dossier
 
 **Verdict: refuted-as-stated.**  The candidate mathematical theorem and its
 cycle consequence survived the audit.  The dossier as a whole did not:
@@ -2253,6 +2257,6 @@ the pinned commit.
 L372’s own proof sites carry exactly the four facts used; its live ledger row
 also discloses L328 behind the all-\(j\) closure.  The open and tier-0 rows in
 the table are identification, scope, or nonconsumption surfaces, not
-load-bearing citations.  M21-X cites no earlier lot in this batch.  Thus part
-(e) passes under the strict dependency rule; it does not cure the independent
-reproducibility-surface refutation.
+load-bearing citations.  M21-X cites no earlier subject in this batch.  Thus
+part (e) passes under the strict dependency rule; it does not cure the
+independent reproducibility-surface refutation.

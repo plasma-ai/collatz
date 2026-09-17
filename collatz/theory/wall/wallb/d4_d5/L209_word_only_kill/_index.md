@@ -146,8 +146,8 @@ routed to the completion-reader frame, not left implicit]].
 author at tier 0. The claim survived an independent adversarial
 verification under the full audit contract (the source record's
 frozen verification report; a parallel grading record files the
-same lot under another letter), which replayed both INTO-1 witnesses under
-both conventions hunting an arithmetic slip and found all exact,
+same subject under another letter), which replayed both INTO-1 witnesses
+under both conventions hunting an arithmetic slip and found all exact,
 and noted the declared conditionality of the LP-closure leg as
 compliant under the corpus's scoped-statement convention
 (reproduced-in-leg: the committed dsc1 certificates were re-verified

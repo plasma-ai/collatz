@@ -17,7 +17,7 @@ updated: 2026-09-05T00:00:00Z
 
 ***
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/_index|bourgain_konyagin_shparlinski_2012_cosets_small_subgroups]]
 - [[library/garaev_2018_steklov/_index|Garaev (2018): subgroup elements in arithmetic progressions mod p; Theorem 1's asymptotic for |x_0 G ∩ I| with error term R and Theorem 2's short-interval bound p^{1/3 − 1/390 + o(1)} for x^d = λ mod p]] (claims checked in the held Russian original; English translation not inspected; proofs not read).

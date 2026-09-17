@@ -11,7 +11,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pooled verification's harness preserved for the M21-X mixed-rung door.
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the batch verification's harness preserved for the M21-X mixed-rung door.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/leg1_direct_necklace.py|leg1_direct_necklace.py]]: ...
 

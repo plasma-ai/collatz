@@ -136,4 +136,8 @@ is recorded.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The wallk family asks what level-k counting engines and backward censuses can
+read of the sign. Per-sign ancestry rates agree at every fixed level with exact
+Perron brackets, and the slack-frontier law, anchored census transport and
+backward-walk duality make the blindness exact; the live door is the
+consumption-necessity cells, where a sign read must first appear.

@@ -146,7 +146,7 @@ the cap is sharp on a real span), every (iv) certificate as an
 exact integer or rational comparison including the base-balance
 identity computed from the orbit itself, and the 5x+1 mirror
 identity. Holding at tier 1: an independent fresh-context
-refutation campaign re-derived clauses (i)-(v) from scratch with
+refutation review re-derived clauses (i)-(v) from scratch with
 every (iv) certificate digit-exact, re-ran the evidence green with
 both risk-direction mutations caught, and pressed three attack legs
 without refutation: a transport grid of roughly 23000 span-x-germ
@@ -162,11 +162,14 @@ the ride of 3, and the de-logged log shape holds float-free to
 k = 1500. One statement-vs-proof note stands: the stated log shape
 log P_S <= 1/2 + (1/6) log k_S is a benign weakening of the proof's
 sharper log(k_S - 1) form -- the statement is the committed claim
-and the slack direction is safe.
+and the slack direction is safe. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-derived clauses (i)-(v) with every (iv) certificate digit-exact,
   caught both risk-direction mutations, and pressed three attack legs
   without refutation.

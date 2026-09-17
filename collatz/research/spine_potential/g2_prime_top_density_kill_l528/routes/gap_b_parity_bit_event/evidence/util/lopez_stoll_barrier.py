@@ -283,7 +283,7 @@ def main() -> int:
     theta = F(5) if args.mutation == "threshold_below_bound" else THETA
     shape = "101" if args.mutation == "wrong_block_shape" else "110"
 
-    payload: dict = {"stamp": "126.3", "mutation": args.mutation}
+    payload: dict = {"mutation": args.mutation}
     try:
         if args.mutation == "subcritical_density":
             payload["subcritical"] = check_subcritical_diverges()

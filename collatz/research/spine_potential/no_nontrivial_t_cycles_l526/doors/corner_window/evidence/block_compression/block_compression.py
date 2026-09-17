@@ -205,7 +205,7 @@ def census(k_total: int, a_total: int, m_values: tuple[int, ...]) -> dict:
                 if band and integral_here:
                     in_band_integral += 1
                     x = s // delta
-                    # is the word realised by the integer's own orbit?
+                    # is the word realized by the integer's own orbit?
                     y, actual = x, []
                     for _ in range(a_total):
                         actual.append(y % 2)

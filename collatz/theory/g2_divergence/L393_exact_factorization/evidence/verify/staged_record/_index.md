@@ -19,7 +19,7 @@ updated: 2026-09-17T00:52:45Z
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record/README|README]]: Staged L393(a)+(b) filing-package README (tier-0 author record): the
 three tracked modules at filing, the fidelity auditor's
 reading list, and the disclosed safe-direction rendering choices.
-The object of the open re-audit named by the fidelity-audit docket.
+The object of the open re-audit named by the fidelity-audit assignment.
 
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record/l393_ab_correspondence|l393_ab_correspondence]]: Author note mapping clauses (a)+(b) of the filed L393 statement,
 sentence by sentence, to the plain Lean declarations: coordinate

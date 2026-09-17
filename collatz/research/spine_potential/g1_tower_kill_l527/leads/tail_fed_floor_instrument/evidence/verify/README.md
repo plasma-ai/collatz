@@ -20,7 +20,7 @@ target from that commit and did not read a working-tree target.  The preserved
 legs use exact integer or `fractions.Fraction` arithmetic and do not import an
 author module.
 
-## FLOOR2 verdict (verbatim, the pooled report's Lot C)
+## FLOOR2 verdict (verbatim, the batch report's Subject C)
 
 - Classical/Archimedean interface, conditional Abel–Dini bound, critical pair,
   washout and two censuses, conditional F-TIF, repaired VII/VII′ scopes, and
@@ -38,8 +38,8 @@ the sparse witness checks, and the natural-partial invariants.
 Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/lot_c_disjoint.py
-! python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/lot_c_disjoint.py --mutate-omit-negative-sheet
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/floor2_disjoint.py
+! python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/floor2_disjoint.py --mutate-omit-negative-sheet
 ```
 
 Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
@@ -55,11 +55,19 @@ was decorative: mutating its asserted delta set from `{1,2}` to `{7,8}` still
 returned success. Separately, the page proved only the conditional `B=n =>`
 unbounded-carry statement and exhibited no critical-band `B=n` object.
 
-The preserved verifier targets the frozen bytes, not the later repairs:
+The preserved verifier targets the frozen bytes, not the later repairs.
+`$ARTIFACT_ROOT` is a directory holding the `math/` tree of frozen commit
+`078a0492eb6911dc3263b4f392ff34aa1f0e526e` (the layout the leg reads); from the
+repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/wave5_lot_a_disjoint.py \
-  --artifact-root "$ARTIFACT_ROOT" --output /tmp/wave5_lot_a.json
+ARTIFACT_ROOT="$(mktemp -d)"
+git archive 078a0492eb6911dc3263b4f392ff34aa1f0e526e math | tar -x -C "$ARTIFACT_ROOT"
+```
+
+```sh
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/kappa_frozen_disjoint.py \
+  --artifact-root "$ARTIFACT_ROOT" --output /tmp/kappa_frozen.json
 ```
 
 This candidate frozen-pin verdict makes no tier promotion; repaired author
@@ -75,9 +83,21 @@ L601-conditional. The repaired bytes inherit neither candidate verdict and make
 no tier claim.
 
 The preserved structurally disjoint verifier was copied into the in-tree
-keeper as `wave7_verify_kappa.py` from verifier report commit `61bdc604`:
+keeper as `verify_kappa.py` from verifier report commit `61bdc604`:
 
 ```sh
-PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/wave7_verify_kappa.py --depth 12
-! PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/wave7_verify_kappa.py --depth 12 --expect-page-sign
+PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/verify_kappa.py --depth 12
+! PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/verify_kappa.py --depth 12 --expect-page-sign
 ```
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`lot_c_disjoint.py` as `floor2_disjoint.py`, `wave5_lot_a_disjoint.py` as
+`kappa_frozen_disjoint.py`, `wave7_verify_kappa.py` as `verify_kappa.py`,
+`../wave7_repair_guard.py` as `../repair_guard.py`. This is path maintenance
+only, recorded in Git; no check, datum or verdict was edited.
+
+Preserved labels. `kappa_frozen_disjoint.py` keeps the verifier's batch label
+('Lot A' for KAPPA) in its module docstring; under the preserved-labels rule of
+`wiki/math_authoring.md`, labels inside frozen legs are kept and noted here
+rather than rewritten.

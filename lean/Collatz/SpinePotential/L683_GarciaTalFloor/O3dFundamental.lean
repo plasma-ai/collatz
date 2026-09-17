@@ -224,7 +224,7 @@ theorem o3d_exists_large_translated_residual
     rw [← hy, heq]
     exact hyfilter.1
 
-/-- Second pigeonhole: a map taking values in `0,...,N` has a fibre with
+/-- Second pigeonhole: a map taking values in `0,...,N` has a fiber with
 more than `Q` points when the domain has more than `(N+1)Q` points. -/
 theorem o3d_range_pigeonhole
     (B : Finset ℕ) (colour : ℕ → ℕ) (N Q : ℕ)

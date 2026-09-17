@@ -9,6 +9,8 @@ desc: |
   2-adic unit gap), prescribed_accumulation.py (distinct bounded
   suffix values) and lemma24_statement_refutation.py (the
   cycle-grafted hybrid witness). Exit 0 each.
+tags: []
+sources: []
 created: 2026-08-01T07:20:00Z
 updated: 2026-09-05T00:54:50Z
 ---

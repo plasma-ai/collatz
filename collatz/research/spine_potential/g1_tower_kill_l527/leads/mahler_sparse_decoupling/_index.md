@@ -30,7 +30,7 @@ pricing read from.
 
 **Status: open (tier 0, author-recorded; a reformulation-quarry entry in
 contract form). Serves gap g1 indirectly, through the SUST instrument's
-finitization currency; the library/_index.md fence stands — import structure,
+finitization currency; the library fence stands — import structure,
 never export into Mahler's Z-number problem.**
 
 **Primary-source scope.** [[library/mahler_1968_powers_three_halves/statement_24|Mahler's numbered result (24) and conventions (1)–(2)]]
@@ -82,7 +82,7 @@ seeds; the published decoupling requires every-step confinement, and the
 mismatch (sparse vs every-step) is the entire gap. **Yield if landed:**
 an `O(x^γ)`, `γ < 1` explicit, count of seeds realizing H1-prefixes to a
 horizon — the finitization currency of
-[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]].
+[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|sustainability_finitization_gap]].
 **Ceiling, stated at entry:** an instrument, never the kill — finite
 seed cardinality is recorded as insufficient on the rank-1 door's dead list
 (counting is not a decreasing budget), post-tape universality bars any

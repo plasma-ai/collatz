@@ -7,14 +7,7 @@ from typing import Optional
 
 import pytest
 
-from tools.core.ledger import (
-    generate_ledger,
-    generate_views,
-    scan_claims,
-    stale_views,
-    write_ledger,
-    write_views,
-)
+from tools.core.ledger import generate_views, scan_claims, stale_views, write_views
 
 from .._helpers import write_claim
 
@@ -36,8 +29,7 @@ def test_empty_corpus_yields_valid_empty_views(tmp_path: pathlib.Path) -> None:
     # write the views over an empty corpus
     math_root = tmp_path / 'collatz'
     math_root.mkdir()
-    changed = write_ledger(math_root)
-    assert changed is True
+    assert write_views(math_root) == ['lemmas.md', 'standing.md']
     # the ledger carries frontmatter, the heading, and an empty table
     content = (math_root / 'lemmas.md').read_text(encoding='utf-8')
     assert content.startswith('---\nname: lemmas\n')
@@ -50,7 +42,7 @@ def test_empty_corpus_yields_valid_empty_views(tmp_path: pathlib.Path) -> None:
     rows = [line for line in standing.split('\n') if line.startswith('| L')]
     assert rows == []
     # regeneration converges: a second write is a no-op
-    assert write_ledger(math_root) is False
+    assert write_views(math_root) == []
 
 
 def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
@@ -77,7 +69,7 @@ def test_ledger_rows_render_claims_sorted_by_id(tmp_path: pathlib.Path) -> None:
     subgroup = math_root / 'theory' / 'g0_cycles' / 'algebraic'
     write_claim(subgroup, 'product', 8, 'deep_product', status='refuted', tier=0)
     # generate and split out the table rows
-    content = generate_ledger(math_root)
+    content = generate_views(math_root)['lemmas.md']
     rows = [line for line in content.split('\n') if line.startswith('| L')]
     row_count = len(rows)
     assert row_count == 3
@@ -135,7 +127,6 @@ def test_standing_rows_render_names_links_and_shared_cells(
     # both views come from one scan, keyed by filename in view order
     views = generate_views(math_root)
     assert list(views) == ['lemmas.md', 'standing.md']
-    assert views['lemmas.md'] == generate_ledger(math_root)
     # the standing view carries its frontmatter, heading, and lookup recipe
     standing = views['standing.md']
     assert standing.startswith('---\nname: standing\n')
@@ -196,7 +187,7 @@ def test_generation_preserves_existing_frontmatter(
     # write the views, then let a "sweep" stamp one file's frontmatter
     math_root = tmp_path / 'collatz'
     write_claim(math_root, 'wall', 1, 'first')
-    write_ledger(math_root)
+    write_views(math_root)
     page = math_root / view
     stamped = page.read_text(encoding='utf-8').replace(
         'sources: []\n',
@@ -204,12 +195,12 @@ def test_generation_preserves_existing_frontmatter(
     )
     page.write_text(stamped, encoding='utf-8')
     # regeneration is now a no-op that keeps the stamps
-    assert write_ledger(math_root) is False
+    assert write_views(math_root) == []
     content = page.read_text(encoding='utf-8')
     assert 'created: 2026-01-01T00:00:00Z' in content
     # a corpus change rewrites the body but still keeps the stamps
     write_claim(math_root, 'wall', 2, 'second')
-    assert write_ledger(math_root) is True
+    assert write_views(math_root) == ['lemmas.md', 'standing.md']
     content = page.read_text(encoding='utf-8')
     assert 'created: 2026-01-01T00:00:00Z' in content
     assert '| L2 |' in content
@@ -220,7 +211,7 @@ def test_stale_views_names_each_missing_or_stale_view(tmp_path: pathlib.Path) ->
     # current views report nothing stale
     math_root = tmp_path / 'collatz'
     write_claim(math_root, 'wall', 1, 'first')
-    write_ledger(math_root)
+    write_views(math_root)
     assert stale_views(math_root) == []
     # a hand edit to the standing view alone is caught alone
     ledger = math_root / 'lemmas.md'
@@ -241,7 +232,6 @@ def test_stale_views_names_each_missing_or_stale_view(tmp_path: pathlib.Path) ->
     assert write_views(math_root) == ['lemmas.md', 'standing.md']
     assert stale_views(math_root) == []
     assert write_views(math_root) == []
-    assert write_ledger(math_root) is False
 
 
 def test_scan_prunes_evidence_and_library_subtrees(tmp_path: pathlib.Path) -> None:
@@ -302,6 +292,7 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
     (empty / '_index.md').write_text(
         '---\nid: L7\nstatus: open\n---\n', encoding='utf-8'
     )
+    (math_root / 'theory' / 'wall' / 'L9_missing_index').mkdir()
     # the scan raises once, naming every problem
     with pytest.raises(ValueError) as error:
         scan_claims(math_root)
@@ -313,5 +304,6 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
     assert "id 'L5' does not match folder id 'L6'" in message
     assert 'duplicate id L1' in message
     assert 'missing statement' in message
+    assert 'wall/L9_missing_index: claim folder is missing _index.md' in message
     problem_count = len(message.split('\n'))
-    assert problem_count == 7, message
+    assert problem_count == 8, message

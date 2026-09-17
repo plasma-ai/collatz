@@ -8,9 +8,11 @@ desc: |
   by the return-gap pin 2^(E+1) > 3^g, and the OPEN contraction
   question is whether joint entry-pair class counts grow strictly
   slower than the product of the single counts.
+tags: []
+sources: []
 status: open
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning

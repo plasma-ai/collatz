@@ -28,7 +28,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/evidence/surplus_demand.py|surplus_demand.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/evidence/verify/_index|verify/]]: The verdict of record of a pooled isolated fresh-context adversarial
+[[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/evidence/verify/_index|verify/]]: The verdict of record of a batch isolated fresh-context adversarial
 pass on this lead's evidence surface, graded accepted:
 refuted-as-stated on three surfaces — the named rays' ungated
 surplus-demand labels, a false exact-decision scope sentence (float

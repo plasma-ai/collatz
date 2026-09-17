@@ -75,4 +75,8 @@ inclusion is L159's door.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The sign_datum family fixes what the sign of the +1 is worth as an additive
+datum: the single coupled value delta_F = -c/q, its consumption witnesses, the
+signed-term stress test refuting its universal reading and the
+fragment-entailment theorem. It fixes what consuming the sign means before any
+such claim carries content.

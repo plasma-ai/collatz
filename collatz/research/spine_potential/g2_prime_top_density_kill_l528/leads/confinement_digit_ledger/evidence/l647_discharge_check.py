@@ -1,4 +1,4 @@
-# 138.2 CONVERGE new-work evidence: the L647 bank discharged on the family.
+# New-work evidence: the L647 bank discharged on the family.
 """Evidence for THEOREM D (CONVERGE): on any unit-gap block word with every
 depth d_j >= 2, L647's storage identity A1 and pinch B1 hold unconditionally,
 so the anchor-coordinate identification (I.8) needs no L647 import.
@@ -20,7 +20,6 @@ scope (unit gaps, all d_j >= 2) rather than only the L528 corner family.
 
 from fractions import Fraction
 
-STAMP = "138.2"
 
 
 def blocks_of(depths):
@@ -108,7 +107,6 @@ def check_family(depths, label):
 
 
 def main():
-    print(STAMP)
 
     # 1. The L528 corner family: every 10-block code over depths {2,3}.
     worst = Fraction(0)

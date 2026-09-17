@@ -86,14 +86,17 @@ mutation legs prove the harness falsifiable.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation campaign -- re-derivation of (D1)-(D3) and the part (ii)
+refutation review -- re-derivation of (D1)-(D3) and the part (ii)
 forcing chain, exhaustive dichotomy checks with exact drop equality, a
 hypothesis-sharpness probe on the m >= 2 requirement, non-integer-alpha
 evasion attempts on part (i), an adaptive evading-certificate search with
 bribed gauges, and an interface leg feeding assembled would-be
 certificates to an independent checker of the schema this claim empties
 -- failed to refute the claim. No Lean declaration for this claim exists
-in this tree, and no tier is asserted on kernel grounds.
+in this tree, and no tier is asserted on kernel grounds. No record of that
+verification (revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's first emptiness
@@ -105,7 +108,7 @@ where the surviving gauge families begin]].
 - [x] Both parts proved in [_proof.md](_proof.md) -- pointwise increase
   for every alpha > 0, schema emptiness at alpha = 1 -- by the
   trailing-ones mechanism (D1)-(D3); holding at tier 1 by an
-  independent fresh-context adversarial campaign.
+  independent fresh-context adversarial review.
 - [x] Evidence green: exhaustive (D1)/(D2), symbolic (D3), part (i) at
   five rational alphas, part (ii) by forced negativity and the
   adaptive-refinement certificate search, mutation falsifiability.

@@ -46,7 +46,7 @@ multiplicity (32,509) vs 31,998 distinct residues — the set-vs-multiset
 convention must be stated. The independent verification report is retained at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report of record]],
 and the witness is re-derivable there from that pass's preserved leg
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot3_theta_phase_certificate/verify_lot3.py|verify_lot3.py]]
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/theta_phase_certificate/verify_theta_phase_certificate.py|verify_theta_phase_certificate.py]]
 — the only executable check of the sign refutation, since this page's own
 evidence never tests the dual sign. **Surviving under the stipulated attacks:** the
 57-state spacing certificate, the uniform `N(t) ≤ 1,653` bound, census-free

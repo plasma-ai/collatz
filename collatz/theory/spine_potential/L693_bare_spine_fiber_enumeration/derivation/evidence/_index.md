@@ -37,13 +37,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/spine_existence.py|spine_existence.py]]: ...
 
-[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/_index|verify/]]: The compositions steward's docket report of record, adopted whole
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/_index|verify/]]: The independent reviewer's report of record, adopted whole
 (components C1-C8 over this lead and anchor_transport_inventory at
-the frozen pin: C4 refuted-as-stated and repaired at the owning pen;
+the frozen pin: C4 refuted-as-stated and repaired by the author;
 C1-C3 and C5-C8 refutation-failed on the mathematics), with the
 commissioning chain's grading record for the bare-spine half — the
 accepted verdicts, the C4 repair, and the (e) dependency
-classifications on C1 and C3.  The pin grades the steward's freeze,
+classifications on C1 and C3.  The pin grades the reviewer's freeze,
 not the working tree.
 
 ***

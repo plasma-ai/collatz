@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/README
 title: L582 independent attack harness
-desc: Rerun and sensitivity recipe for the pooled verification's keeper harness verify_l582.py and its completion table kept in this directory.
+desc: Rerun and sensitivity recipe for the batch verification's keeper harness verify_l582.py and its completion table kept in this directory.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z

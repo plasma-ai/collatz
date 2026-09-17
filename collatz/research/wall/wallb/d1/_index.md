@@ -199,4 +199,7 @@ mass and coast mechanism, R3's germ(-1) depth).
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The d1 stratum is the engine built on the admitted candidate R_A1 = log2 x +
+(5/24) D3(x): the admission and corridor bars, the prepayment ledger with its
+cascade-or-descend dichotomy, schedule rigidity and the continued-fraction
+ladder of defect floors. Its live face is the checkpoint-depth tower.

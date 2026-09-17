@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L612_low_low_hop_census/evidence/verify
 desc: |
-  The keeper harness of the pooled independent docket pass whose
+  The keeper harness of the batch independent review whose
   adversarial audit adjudicated the pre-repair card refuted-as-stated
   -- the density-onset note derived its scale from B_1 while the
   display's own K_epsilon = ceil(2/epsilon) >= 2 pulls

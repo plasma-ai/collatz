@@ -26,16 +26,21 @@ used.
 Negative control:
 
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/lot_b_disjoint.py --expect-period 5
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/pertif_disjoint.py --expect-period 5
 ```
 
 Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/lot_b_disjoint.py
+python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/eventually_periodic_tif/evidence/verify/pertif_disjoint.py
 ```
 
 Exit 0 with `RESULT PASS` is the positive control.  The negative-control
 commands above must exit nonzero at the named check.  The optional first
 positional argument is an output directory; it defaults to `output/` beside
 the verifier.
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`lot_b_disjoint.py` as `pertif_disjoint.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.

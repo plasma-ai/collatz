@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""REVIEW 3.15 adversarial audit: K=4 fresh-ground check of the reach-cell
+"""Adversarial audit: K=4 fresh-ground check of the reach-cell
 core (Lemmas A/B/C, Theorem R.1/R.2, no-cancellation) -- an independent
 implementation from the STATED formulas in CONVERGENCE.md section 3/8,
 compared against complete brute force from raw cumulative sums.
 
 Ground no prior battery covered: period K=4 (sweeps stopped at K<=3;
-RESOLVE's tie exercise was census-derived K<=3 schedules).
+the earlier tie exercise was census-derived K<=3 schedules).
 """
 import argparse
 import itertools

@@ -128,4 +128,8 @@ consumed at L190 and L191.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The b1 family is the structural stratum of the bad set: its skeleton and the
+predecessor-pressure ladder giving root-uniform power-law lower bounds on
+backward-tree growth, with the residue-cutoff route recorded as a no-go. The
+live doors are sharper exponents and the question of what growth floors alone
+cannot certify.

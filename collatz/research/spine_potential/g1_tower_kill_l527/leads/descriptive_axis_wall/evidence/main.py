@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent checks (this seat's own implementation).
+"""Independent checks (a fresh implementation).
 
 Nothing here imports or reuses the attack's code.  Four blocks:
 

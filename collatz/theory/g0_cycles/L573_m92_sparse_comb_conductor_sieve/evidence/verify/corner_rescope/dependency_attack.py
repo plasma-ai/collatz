@@ -39,14 +39,14 @@ def ledger_rows(markdown: str) -> dict[str, tuple[str, int]]:
 
 
 def lot1_verdict(report: str) -> str:
-    start = report.index("## Lot 1 — L575")
-    stop = report.index("## Lot 2 — L573")
+    start = report.index("## Subject 1 — L575")
+    stop = report.index("## Subject 2 — L573")
     section = report[start:stop]
     if "**Verdict: refuted-as-stated**" in section:
         return "refuted-as-stated"
     if "**Verdict: refutation-failed**" in section:
         return "refutation-failed"
-    raise RuntimeError("lot-1 verdict not found in report")
+    raise RuntimeError("subject-1 verdict not found in report")
 
 
 def part_e_fails(l575_tier: int, batch_verdict: str) -> bool:
@@ -117,7 +117,7 @@ def main() -> int:
         return 1
     print(
         "REFUTATION EXHIBITED: part (e) fails in both readings "
-        "(L575 is tier 0 live and lot 1 is refuted-as-stated)"
+        "(L575 is tier 0 live and subject 1 is refuted-as-stated)"
     )
     print(
         "scope=the L575 fence/caps survived and inform this result, but the "

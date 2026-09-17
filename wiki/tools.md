@@ -56,9 +56,10 @@ Generation preserves each existing file's frontmatter byte-for-byte (the wiki
 sweep owns its stamps) and rewrites only the body, so the gate is
 regenerate-and-diff-empty. Malformed claim frontmatter (missing id or statement,
 id/folder mismatch, invalid status, standing, or tier, tier on an open claim,
-tier 2 without `lean:`, duplicate ids) or a claim-shaped folder outside a legal
+tier 2 without `lean:`, duplicate ids), a claim-shaped folder outside a legal
 claim home (under a `leads/`, `routes/`, or `doors/` folder or inside another
-claim) fails the run, naming every offending file.
+claim), or a claim-shaped folder at a legal home without an `_index.md` fails
+the run, naming every offending folder.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
@@ -75,8 +76,8 @@ completed checks with failing findings exit 1.
 ## Gate battery contract
 
 The Lean leg, labeled `lean build+audit` in the summary, delegates build, axiom
-audit, and refusal-test stamp validation to `lean/scripts/gate.sh`. It is heavy
-and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
+audit, and self-test stamp validation to `lean/scripts/gate.sh`. It is heavy and
+opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
 certified.
 
 Root pytest discovery is limited to `tests/` and `tools/`, including package
@@ -196,10 +197,10 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
 3. Generated files regenerate to an empty diff: the ledger and the standing
    view, each reported as missing or stale by name. The ledger scan's own
    findings surface here too: malformed claim frontmatter and, inside
-   `collatz/theory/`, claim-shaped folders nested under a `leads/`, `routes/`,
-   or `doors/` folder or inside another claim. Research has no required
-   lead/route/door taxonomy; its optional organizing labels do not create claims
-   or verification tiers.
+   `collatz/theory/`, claim-shaped folders lacking an `_index.md` or nested
+   under a `leads/`, `routes/`, or `doors/` folder or inside another claim.
+   Research has no required lead/route/door taxonomy; its optional organizing
+   labels do not create claims or verification tiers.
 4. Every `depends_on` id in claim frontmatter names an existing claim: an edge
    naming no claim books exposure against nothing and is unreachable by any
    blast-radius sweep.
@@ -231,8 +232,11 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    points into one child node's private tree and is a finding labeled
    `cross-world node path`; a named checkout under `.worktrees/` (where Fractal
    keeps the per-node Git worktrees) is labeled `cross-world worktree path`. A
-   path anchored to a revision in `git show` form, `<rev>:` immediately before
-   it, names the path at that commit and passes; a bracketed name under
+   `git show <rev>:<path>` citation is for corpus paths: a dotted node path
+   under `.fractal/` stays a `cross-world node path` finding even with a
+   revision anchored to it, so a retained copy is cited by the commit it was
+   recovered from ("recovered from commit `<rev>`, where it was the verifier's
+   tracked `REPORT.md`"), never by the node path. A bracketed name under
    `.fractal/` is a placeholder whatever it holds and passes, and a retained
    copy that brackets a real node name records the substitution on its home
    page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
@@ -268,7 +272,10 @@ summary line (`[PASS]`/`[FAIL]`/`[SKIPPED]`, failures on stdout, the rest on
 stderr) and a single exit code: both generated views current,
 `wiki update --check` + `wiki lint` clean per wiki root present, the reference
 linter clean, the display gate clean, the root Python test suite green, and
-pre-commit clean. Mutating hook coverage uses Git's file list and fails on Git
+pre-commit clean on every working file the configuration covers: `collatz/` is
+excluded whole and `lean/` apart from the shell scripts under `lean/scripts/`
+(`audit_selftest.sh`, `gate.sh`, `selftest_digest.sh`, checked by shfmt and
+shellcheck). Mutating hook coverage uses Git's file list and fails on Git
 errors, excluding symlinks and paths below symlinked directories. It does not
 use the explicit non-Git fallback available to read-only reference/display
 inspection.
@@ -279,7 +286,7 @@ The screen is optional coordination support when contributions have assigned
 ownership or custody constraints. It does not replace the required repository
 battery or establish the correctness of the mathematics.
 
-`collatz screen --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']... [--exclude-prefix <prefix>]...`
+`collatz screen [--path <repo root>] --owner <name> --docket <prefixes> --target <ref> --candidate <ref> [--id-block lo:hi] [--custody prefix=custodian]... [--anchor <rev>] [--admit CHECK:path --warrant '<text>']... [--exclude-prefix <prefix>]...`
 is the integration gate's runnable carrier — the mechanical contract is
 [[integration_gate]]'s: resolved hashes printed, the merge rehearsed uncommitted
 in a self-managed scratch worktree, one verdict line per check (C1 scope, C2
@@ -289,10 +296,11 @@ final verdict. Explicit private bookkeeping exclusions must be named with
 BLOCK and the baseline holds (2 on a failed baseline). C6 runs the binding gates
 on the rehearsed tree: wiki lint per touched root, the reference linter, the
 display gate, plus the conditional legs — pytest when `tools/`, `tests/`, root
-`pyproject.toml`, or root `uv.lock` is touched, pre-commit on paths outside
-`collatz/` and `lean/`; a `lean/` touch is FLAGGED (build, audit, and
-refusal-test stamp validation owed, never silently certified). A recorded waiver
-— `--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
+`pyproject.toml`, or root `uv.lock` is touched, pre-commit on the touched paths
+the configuration covers (outside `collatz/`, and under `lean/` only the
+`lean/scripts/` shell scripts); a `lean/` touch is FLAGGED (build, audit, and
+self-test stamp validation owed, never silently certified). A recorded waiver —
+`--admit CHECK:path` paired in order with `--warrant '<text>'` — prints a
 `[WAIVED]` verdict line carrying the warrant, so the screen's output is the
 complete decision record: re-running with the recorded waivers reproduces the
 decision, not just the blocks. Unused admissions are disclosed as notes.

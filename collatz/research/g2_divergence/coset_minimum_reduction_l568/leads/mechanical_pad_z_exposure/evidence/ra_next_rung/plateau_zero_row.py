@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE new work — the defect staircase's ZERO ROW, proved for every rung.
+"""Author derivation — the defect staircase's ZERO ROW, proved for every rung.
 
 THEOREM.  Let (p, q) be a supercritical convergent of L3 = log2 3 (3^q > 2^p),
 let W be the canonical mechanical word W(n) = e(n+1) - e(n) with

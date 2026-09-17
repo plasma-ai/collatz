@@ -117,13 +117,16 @@ witnesses 73 and 65 and the negative-cycle fixtures.
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green. Holding at tier 1: an
-independent fresh-context refutation campaign — a 25,740-pair
+independent fresh-context refutation review — a 25,740-pair
 congruence sweep, the full 8-cell forcing table on a disjoint
 factorized grid, achievability exactness, and hypothesis tightness
 (n >= 3 necessary) — failed to refute the claim. The statement is existential
 where it must be: the no-forcing claim in (iv) says "consistent with all
 prime factors = 1 (mod 8), witness 73" — it does NOT claim k-even cousins
-never carry small classes.
+never carry small classes. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall: the forced residue classes of the
@@ -139,6 +142,6 @@ transport dead end is recorded.
   argument; machine evidence green on the grid with complete
   factorizations and the witnesses 73 and 65.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (25,740-pair sweep, the full 8-cell table on a disjoint
+  review (25,740-pair sweep, the full 8-cell table on a disjoint
   grid, achievability exactness, hypothesis tightness) failed to
   refute.

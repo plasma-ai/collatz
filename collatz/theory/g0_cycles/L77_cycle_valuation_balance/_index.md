@@ -91,7 +91,7 @@ doubled (non-minimal traversals with multiplicity), and confirms
 mutated balances fail.
 
 **Standing.** Proved. Holding at tier 1: an independent fresh-context
-refutation campaign — an exhaustive independent T-cycle search on
+refutation review — an exhaustive independent T-cycle search on
 Z \ {0} with min |element| <= 10^6 recovering exactly the four known
 cycles, the identities verified at every phase and multiplicity, and
 the 3n-1 twin cycles transported through the negation bijection —
@@ -108,7 +108,10 @@ sign-free and is verified exactly on the negative cousin cycles
 the sign of y is dead on sight. No positivity, minimality, density,
 or finite-check upgrade enters anywhere: (i)-(iii) are exact
 identities over all T-cycles on Z \ {0}, hypothetical positive ones
-included. No Lean declaration for this claim exists in this tree.
+included. No Lean declaration for this claim exists in this tree. No record of
+that verification (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the divisor-lattice wall's cycle side: exact per-prime
@@ -121,7 +124,7 @@ inherits]].
   on Z \ {0}, verified on the negative cousin cycles through -1, -5,
   -17 over complete prime supports.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (exhaustive cycle search with min |element| <= 10^6, the
+  review (exhaustive cycle search with min |element| <= 10^6, the
   3n-1 twin cycles transported) failed to refute.
 - [ ]
   [[research/g0_cycles/cycle_valuation_balance_l77/doors/imbalance_input/_index|imbalance_input]]

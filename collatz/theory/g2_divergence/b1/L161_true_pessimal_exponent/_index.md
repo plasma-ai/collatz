@@ -112,7 +112,7 @@ surviving certificates.
 
 The refuted-as-stated filing
 holds at tier 1 in exactly that standing: an independent
-fresh-context refutation campaign, honesty scrutinized hardest --
+fresh-context refutation review, honesty scrutinized hardest --
 the filed statement restates the original claim (i)-(iv) faithfully
 against the row of record with every atlas endpoint identity
 re-verified by hand and REFUTED AS STATED embedded in-statement,
@@ -133,7 +133,7 @@ deeper than the evidence -- both groupings and both endpoints;
 theta*_min independently pinned to width 2^-13 inside the claimed
 sub-inventory bracket; the strict ordering of the two pinned
 crossings reconfirmed from independent pins) -- failed to overturn
-either the refutation or the surviving layer. The campaign's
+either the refutation or the surviving layer. The review's
 harness (sibling to L150's, shared engine) is preserved verbatim as
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence/verify/_index|verify]]
 evidence.

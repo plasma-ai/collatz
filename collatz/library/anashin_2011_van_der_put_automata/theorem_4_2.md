@@ -22,7 +22,8 @@ journal version.
 
 The following reading-status and proof-coverage account is the historical
 author account at revision `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`. The
-independent R2 review and its broader contextual exposure are recorded separately.
+independent fresh-context review and its broader contextual exposure are
+recorded separately.
 
 **Read status: claims checked**, limited to Theorem 4.2 and the definitions
 and supporting statements explicitly identified below. The source proof has
@@ -203,7 +204,7 @@ The source's Proposition 2.1, alternative criterion Theorem 4.5, source
 proofs and bibliography have not received statement/proof coverage here.
 The journal version and the 2006 Anashin companion are outside this reading.
 
-The [[library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2/_index|attached independent R2 record]]
+The [[library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2/_index|attached independent fresh-context review record]]
 reports source-statement/convention fidelity PASS for the frozen revision. It
 read the complete selected pages 1, 2, 3, 4, 6, 7 and 8 as images and text,
 including visible proof context. That exposure neither changes the author

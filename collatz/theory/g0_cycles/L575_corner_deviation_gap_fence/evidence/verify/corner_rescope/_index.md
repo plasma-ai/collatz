@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/_index|..]]
 
-[[theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pool-4 lot-1 harness preserved for L575.
+[[theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the batch subject-1 harness preserved for L575.
 
 [[theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/reproducibility_attack.py|reproducibility_attack.py]]: ...
 

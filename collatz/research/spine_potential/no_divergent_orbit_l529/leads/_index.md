@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads
@@ -108,6 +108,14 @@ equivalent to non-realization — no further coordinate change is
 progress. The remaining anchored-floor demand equals the original
 corner kill, not yet an instrument. Tier 0.
 
+[[research/spine_potential/no_divergent_orbit_l529/leads/eff_family/_index|eff_family/]]: Reformulation lead (stronger direction): the effective family
+L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01
+decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
+L529 yields a provably-total excursion bound. Axiom-level proofs of
+any L529-eff(f) are impossible by the ghost family; any bound's
+proof must consume carry data. The converse bridge is
+conjecture-shaped; a shelf lead, not itself an attack target.
+
 [[research/spine_potential/no_divergent_orbit_l529/leads/expanding_word_master_reformulation/_index|expanding_word_master_reformulation/]]: Reformulation lead, two layers. M2, the expanding-word master:
 every non-eventually-periodic anchor word with rho_N -> infinity
 has V(W) not in Z_{>0} — equivalent to the union of the two
@@ -125,14 +133,6 @@ it a carrier provably cannot kill L529 alone, above it is where
 genuine wild-place input enters. First task: axiomatize the
 zero-run dictionary as an abstract depth-sequence law and attempt
 the ghost construction -- either outcome is informative.
-
-[[research/spine_potential/no_divergent_orbit_l529/leads/l529_eff_family/_index|l529_eff_family/]]: Reformulation lead (stronger direction): the effective family
-L529-eff(f) — for all n, max_k T^k(n) <= f(n) — has a Pi01
-decidable matrix (pigeonhole within f(n)+1 steps), and PA-provable
-L529 yields a provably-total excursion bound. Axiom-level proofs of
-any L529-eff(f) are impossible by the ghost family; any bound's
-proof must consume carry data. The converse bridge is
-conjecture-shaped; a shelf lead, not itself an attack target.
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/maxplus_bellman_form/_index|maxplus_bellman_form/]]: Open reformulation lead, equivalent direction: no divergent orbit
 iff V = max(id, V o T) has a pointwise-finite solution (minimal

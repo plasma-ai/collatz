@@ -54,7 +54,7 @@ compute, by citation.
 **What this cites rather than duplicates.** The 3-adic forward
 primitive is L66(3)'s slaved fiber -- the same coboundary equation
 solved at the other completion (in the literature it is the Syracuse
-random variable of Tao's almost-all theorem, held in-library/_index.md). This
+random variable of Tao's almost-all theorem, held in the library). This
 lead is its archimedean sibling: the third completion's primitive,
 with the window as its exact domain of existence.
 

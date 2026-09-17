@@ -111,7 +111,7 @@ mutation probes for each.
 
 **Standing.** Proved; the proof is a re-derivation, and no prior
 corpus's verification outcome is carried as evidence. Holding at
-tier 1: an independent fresh-context refutation campaign
+tier 1: an independent fresh-context refutation review
 re-derived the absorption lemma with its own proof (no silent
 bound: finitely many finite thresholds fold every configuration)
 and machine-folded 20 random threshold forms exactly, re-derived
@@ -154,14 +154,17 @@ certificate at any length (the phases 7 and 10 dip and are matched
 by short certificates; the failure at the minimum suffices);
 consistently, MS(D') is empty outright by
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]'s
-COROLLARY (D' mirror), so no D' shape decision arises.
+COROLLARY (D' mirror), so no D' shape decision arises. No record of that
+verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] The split resolution proved: (c-finite) empty, the collapse
   criterion, and the necessity statement; the (c-infinite) fence is
   an exact obstruction record, deliberately not a theorem. Holding
-  at tier 1 (independent fresh-context campaign: absorption lemma
+  at tier 1 (independent fresh-context review: absorption lemma
   re-proved, 2046-word identity check, the (GM) honesty claim
   pressed step by step, a DC1 coverage-clause wording refuted and
   repaired with the theorem content intact).

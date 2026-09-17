@@ -1,6 +1,6 @@
 """The ladder-rigidity theorem for the keyhole reading.
 
-Claim under test (stated and proved in tmp/converge/promote/.../_index.md):
+Claim under test (stated and proved in the derivation page ../_index.md):
 
   Fix rungs (A_j,K_j) with D_j = |2^{A_j} - 3^{K_j}| odd, 1 < D_j < 2^{A_j},
   A_1 < A_2 < ... .  For a 2-adic seed nu put R_j = nu mod 2^{A_j},

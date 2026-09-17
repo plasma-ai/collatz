@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the preserved independent lot-1 integer-orbit verification leg."""
+"""Run the preserved independent subject-1 integer-orbit verification leg."""
 
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ def main(argv: list[str] | None = None) -> int:
     args.output_dir.mkdir(parents=True, exist_ok=True)
     command = [
         sys.executable,
-        str(HERE / "lot1_integer_orbits.py"),
+        str(HERE / "integer_orbits_independent.py"),
         "--bound",
         str(args.bound),
         "--max-steps",
@@ -40,7 +40,7 @@ def main(argv: list[str] | None = None) -> int:
         str(args.path_length),
     ]
     completed = subprocess.run(command, capture_output=True, text=True)
-    log = args.output_dir / "lot1_integer_orbits.log"
+    log = args.output_dir / "integer_orbits_independent.log"
     log.write_text(completed.stdout + completed.stderr)
     sentinel = "LOT 1 INDEPENDENT INTEGER-SIDE ASSERTIONS PASSED"
     passed = completed.returncode == 0 and sentinel in completed.stdout
@@ -57,7 +57,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         + "\n"
     )
-    print(f"preserved lot-1 verifier: {'PASS' if passed else 'FAIL'}")
+    print(f"preserved subject-1 verifier: {'PASS' if passed else 'FAIL'}")
     print(f"log: {log}")
     print(f"results: {result}")
     return 0 if passed else 1

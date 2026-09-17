@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Second-cycle structurally disjoint reproduction for Lot A (ALET).
+"""Second-cycle structurally disjoint reproduction for Subject A (ALET).
 
 Positive checks use exact Python integers only and fail on the first exact
 witness:

@@ -182,7 +182,7 @@ explicitly separate: the collar prices pairs given their
 (u, O, E, floor); (t1) would supply the hypothesis that priced pairs
 occur. They compose; neither subsumes the other.
 
-Verification history, recorded honestly: the source campaign ran
+Verification history, recorded honestly: the source program ran
 refutation-charged passes over the collar assembly, the
 dual-completion pinch (one scope caveat on a single hand-off
 sentence, recorded on
@@ -206,7 +206,10 @@ reduction target the funnel leaves standing]].
 - [x] Proved (tier 1): PW-2 with the certified constant
   c* = 1/112.789, the K5/R off-fiber kills, LEMMA LOCK's determinism
   regime, and the BD floors through 10^105; evidence green (20
-  checks).
+  checks). No record of that verification (revision, scope, verdict)
+  is retained in this repository; the tier rests on this card's
+  assertion until a record is filed under `evidence/verify/` or the
+  tier is revised.
 - [x] The three-log comparator is replaced below the fence: the
   benchmark threshold collapses to 47.2 bits, uniform in height off
   the fiber.

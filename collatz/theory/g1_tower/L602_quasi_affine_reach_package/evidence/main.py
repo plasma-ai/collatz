@@ -2,7 +2,7 @@
 """Aggregating entry point for the quasi-affine reach package (L602).
 
 Runs the four drivers beside this file — copied runnable from the
-source lead's evidence
+derivation package's evidence
 (collatz/theory/g1_tower/L602_quasi_affine_reach_package/derivation/)
 — and fails unless every process exits 0 AND its output file's closing
 status line is the driver's own all-green line (each driver computes

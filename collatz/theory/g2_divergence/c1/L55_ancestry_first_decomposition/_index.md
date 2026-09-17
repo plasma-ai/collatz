@@ -137,7 +137,7 @@ proof's actual citations and deliberately diverge from the old
 registry row's dependency note, which named L14's window machinery:
 the counting identity here is elementary ray arithmetic and consumes
 no L14 content. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- the filed clauses (a)-(e) diffed
+fresh-context refutation review -- the filed clauses (a)-(e) diffed
 against both the row of record and the author's full statement
 (faithful, the residual-rays clause carried, the mirror clause
 verbatim with the 2 (mod 6) landing), all five clauses plus the mirror
@@ -153,7 +153,7 @@ samples five x-values, ray-boundary probes x = 2^k m -+ 1 for all odd
 5 * 10^5 with 335,807 nonmembers confirming genuine mixedness, unit
 closure exhaustive to 10^6, and the (b) criterion re-derived by
 forward inversion with odd-preimage uniqueness) -- failed to refute
-the claim with zero discrepancies. The campaign's robustness note is
+the claim with zero discrepancies. The review's robustness note is
 folded at source: the evidence's two remaining unbounded walk loops
 now carry the same raise-on-exhaustion step bound as the membership
 table.
@@ -161,5 +161,5 @@ table.
 ## Roadmap
 
 Closed -- nothing open; a zero-loss reduction frame of identities and
-equivalences, proved at tier 1 with the campaign's one robustness note
+equivalences, proved at tier 1 with the review's one robustness note
 folded at source.

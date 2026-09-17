@@ -571,7 +571,7 @@ def s6():
             return
         if not check("D_h > 0 iff h <= 2", (D > 0) == (h <= 2), f"h={h}"):
             return
-    # gate equivalence + law on a FRESH range neither prior seat used
+    # gate equivalence + law on a FRESH range neither prior check used
     lo, hi = 900_000, 1_300_000
     rows = runs = 0
     for xi in range(lo + (8 - lo % 9) % 9, hi, 9):  # xi = 8 mod 9... generate

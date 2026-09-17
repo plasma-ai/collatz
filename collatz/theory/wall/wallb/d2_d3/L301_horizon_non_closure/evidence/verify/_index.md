@@ -26,8 +26,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance and grade fence.** Written from the frozen statement by the first
-verification steward and copied byte-for-byte into this corpus location by the
-commissioning manager. The steward's report was graded **void**
+reviewer and copied byte-for-byte into this corpus location by the
+commissioning manager. The reviewer's report was graded **void**
 because it omitted the named vehicle/full claim paths and its Independence
 section omitted required merge-base/clean-state facts. This executable is useful
 computational evidence, but its adoption alone must not assert tier 1, a

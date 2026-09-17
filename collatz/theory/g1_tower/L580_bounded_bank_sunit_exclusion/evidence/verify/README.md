@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 # L580 independent attack harness
 
 The citation-carriage leg audits the frozen pre-repair artifact the
-independent verification wave adjudicated. Recreate that frozen root
+independent verification pass adjudicated. Recreate that frozen root
 first, from the repository root:
 
 ```sh
@@ -38,8 +38,8 @@ python3 collatz/theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verif
   --output /tmp/L580_verify_results.json
 ```
 
-The committed `results.json` in this directory is the record of the
-independent verification wave; compare the fresh scratch output against it.
+The run writes its summary to the `--output` path given on the command
+line; no run output is committed, and a cached summary warrants nothing.
 
 All search bounds are explicit. Every mathematical comparison uses Python
 integers or `Fraction`; no floating-point arithmetic decides a check.

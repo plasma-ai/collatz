@@ -164,4 +164,8 @@ word-only part.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The d4_d5 strata are two closed doors of wallb. Door 4 asked whether a
+measure-relaxed decrease statement can be the sign-reading wall object and found
+every registered shape sigma-blind or bar-failed; door 5 ran the pair-protocol
+terrain program to the flip-atom face obituary. Only the order and positivity
+structure of the values survives as sign data.

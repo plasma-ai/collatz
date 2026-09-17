@@ -145,7 +145,11 @@ off-fiber K5 route on the late H1 stream.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The g1_tower collection attacks the tower horn G1, that no divergent orbit has
+checkpoint depths tending to infinity along pd times: orbits read on the anchor
+stream, the anchor-clearance reduction, the effective irrationality measure for
+log2(3) and the recycling and bounded-bank exclusions. Its live doors are the
+divergent-side demand rate law and the composition of the recycling funnel.
 
 The attack material for the area's open kill target,
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] (the tower kill), lives

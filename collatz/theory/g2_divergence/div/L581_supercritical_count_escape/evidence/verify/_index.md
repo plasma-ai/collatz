@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify
 desc: |
-  Verification lane for L581: report.md retains lot 3 of the pooled
+  Verification lane for L581: report.md retains subject 3 of the batch
   fresh-context verification at pin bfee10d3 (refuted-as-stated on the
   row whole, the main escape theorem surviving), and the
   statement-correspondence records the fragment's open non-author
@@ -36,7 +36,7 @@ kernel-certified headroom below the filed analytic constant), and
 the exact obstruction record from 40/27 to 4/3. Companion to the
 kernel_correspondence record; not a tier assertion.
 
-[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|report]]: The retained lot-3 record of the pooled fresh-context verification of
+[[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|report]]: The retained subject-3 record of the batch fresh-context verification of
 L581 at pin bfee10d3: restatement, checklist, weakest steps, strongest
 attack, dependency check and verdict (refuted-as-stated on the row
 whole, the main escape theorem surviving) reproduced verbatim from the
@@ -45,7 +45,7 @@ historical-path note and attribution exactly as the report records it.
 
 ***
 
-`report.md` retains the lot-3 record of the pooled fresh-context
+`report.md` retains the subject-3 record of the batch fresh-context
 verification the card's roadmap cites: verdict refuted-as-stated on the
 row frozen at pin `bfee10d3`, the main escape theorem surviving; the
 repaired statement's re-verification has not run and the row stays

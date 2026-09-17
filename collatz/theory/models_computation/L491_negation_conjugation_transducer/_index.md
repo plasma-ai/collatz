@@ -141,7 +141,7 @@ a carry-less negation would each be caught.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); the proofs are self-contained
 one-page arguments. Holding at tier 1: an independent fresh-context verification
-campaign, its implementation frozen before any author surface was read, swept
+pass, its implementation frozen before any author surface was read, swept
 the conjugation and word-transport identities far beyond the committed grid (m
 to 999, b to +-999999 against the statement's all-odd-b quantifier, 200-bit
 random inputs, length-40 word transport), verified the one-step affine identity
@@ -155,15 +155,18 @@ on (3, 1) at length 2) showing the sufficient-only scoping is honest on the live
 rig itself; both mutation controls caught; the dependency audit confirmed
 depends_on [] with the one-step form proved in-page. The
 [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]]
-door catalogs where an attacker should start; the campaign executed its
-opening moves. No Lean declaration exists for this claim in this tree.
+door catalogs where an attacker should start; the review executed its
+opening moves. No Lean declaration exists for this claim in this tree. No
+record of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved on [_proof.md](_proof.md): the conjugation, the class
   descent, the relation involution, transducer correctness, and the
   sufficient-only fusion principle.
-- [x] Tier 1: an independent frozen fresh-context campaign swept far
+- [x] Tier 1: an independent frozen fresh-context review swept far
   beyond the committed grid (m to 999, b to +-999999, 200-bit
   inputs), established the fusion principle on 4,270 instances, and
   found a real-rig converse witness confirming the sufficient-only
@@ -175,7 +178,7 @@ opening moves. No Lean declaration exists for this claim in this tree.
   (superseded there by L70's exact law):
   [[research/models_computation/negation_conjugation_transducer_l491/doors/fusion_beyond_boundary_rigs/_index|fusion_beyond_boundary_rigs]].
 - [ ] The remaining entries of the attack catalog (its opening moves were
-  executed by the verification campaign):
+  executed by the verification pass):
   [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]].
 - [ ] No Lean declaration exists for this claim in this tree.
 

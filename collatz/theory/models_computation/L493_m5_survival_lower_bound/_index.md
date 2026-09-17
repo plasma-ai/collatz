@@ -103,7 +103,7 @@ ranges. The constant c5 is nowhere near sharp (the true limiting fraction at
 m = 5, if it exists, is not pinned by this page); sharpening lives behind the
 [[research/models_computation/m5_survival_lower_bound_l493/doors/c5_sharpness/_index|c5_sharpness]]
 door and is not needed by any consumer in this tree. Holding at tier 1: an
-independent fresh-context refutation campaign re-implemented the survival
+independent fresh-context refutation review re-implemented the survival
 machinery from the statement text alone (frozen before any author surface was
 opened), re-derived the drop identity f(j+1) = f(j) - [s_{j+1} = 1]
 g_j(0)/2^{j+1} exactly to k <= 3000 with its own g-recursion, computed f(600)
@@ -125,7 +125,7 @@ nothing refuted. No Lean declaration exists for this claim in this tree.
 - [x] Proved: f is non-increasing and f(k) >= c5 > 0 for every k >= 1,
   with c5 an explicit positive rational (display ~0.17319); b-blind per
   L48.
-- [x] Tier 1: an independent fresh-context campaign re-derived the
+- [x] Tier 1: an independent fresh-context review re-derived the
   survival machinery from the frozen statement and closed the every-k
   quantifier with its own reciprocal-weight potential.
 - [x] Evidence green in quick and full modes; the independent second

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact finite consistency riders for the Lot 5 window table.
+"""Exact finite consistency riders for the Subject 5 window table.
 
 This is deliberately not a table-generation leg.  It tests whether L568's
 full-period divisor sieve can be transported to a finite window and records

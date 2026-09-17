@@ -5,7 +5,7 @@ hypothesis class is inert off the realizer slice.
 
 Seven sections. Sections 1-3 sharpen the tape bridge itself; sections 4-6
 install it, and then the whole charter conjecture, in tape coordinates;
-section 7 sharpens the fence to an exact characterisation of the realizer
+section 7 sharpens the fence to an exact characterization of the realizer
 class and removes the last natural-number quantifier from the cycle shell.
 
 Scope, loud, before anything else: every equivalence here is an EQUIVALENCE.
@@ -63,7 +63,7 @@ coordinate, NOT the keyhole coordinate -- nothing here identifies the two.
    word has a terminating 2-adic seed.
 
 7. SHARPENINGS. `hasFiniteBinarySupport_iff_exists_wordOf` upgrades the
-   fence to an exact characterisation -- the words where TIF*'s conclusion
+   fence to an exact characterization -- the words where TIF*'s conclusion
    can fail are EXACTLY the canonical words `wordOf n` -- and
    `collatzConjectureC_iff_seed_forms` restates the conjecture with no
    natural-number quantifier in either shell.
@@ -447,7 +447,7 @@ lemma eq_wordOf_of_realizes {w : Word} {n : ℕ} (h : Realizes n w) :
       have hv : wordOf n k = true := h1.1 hw
       simp [hv]
 
-/-- **The localization fence, sharpened to an exact characterisation**: the
+/-- **The localization fence, sharpened to an exact characterization**: the
 words on which TIF*'s conclusion can fail are exactly the canonical words. -/
 theorem hasFiniteBinarySupport_iff_exists_wordOf (w : Word) :
     HasFiniteBinarySupport (nu w) ↔ ∃ n : ℕ, w = wordOf n := by

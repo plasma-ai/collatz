@@ -136,7 +136,7 @@ equivalence, the tiling-bound repair witness, and mutation legs.
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine legs are green in both modes. Holding at tier 1: an
-independent fresh-context refutation campaign -- Lemma A rebuilt on
+independent fresh-context refutation review -- Lemma A rebuilt on
 258 residue classes (every odd class mod 2 through 2^8 plus deep
 specials, periods up to 113) with in-class shadow members realizing
 whole periods at exact affine growth; the cylinder converse and its
@@ -183,7 +183,9 @@ case-i density prong it inherits from L39 (conditional there,
 conditional here). The route-2 open question -- a genuinely new
 pointwise exit bound discharging (O1) -- lives on L39's page and is
 not resolved by L62; the doors record what was attacked and what
-remains open.
+remains open. No record of that verification (revision, scope, verdict)
+is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's capstone: the
@@ -195,7 +197,7 @@ more-than-symbols design space as the live directions]].
 
 - [x] Proved; the proof is [_proof.md](_proof.md) and the machine legs
   are green in both modes.
-- [x] Tier 1: an independent fresh-context refutation campaign (Lemma A
+- [x] Tier 1: an independent fresh-context refutation review (Lemma A
   rebuilt on 258 classes, a 65-configuration dichotomy battery, tiling
   and CRT planting attacks) failed to refute the claim.
 - [x] L39's route 1 (class-adaptive escape) is closed for finite residue

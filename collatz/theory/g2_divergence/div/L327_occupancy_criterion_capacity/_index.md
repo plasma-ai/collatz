@@ -131,7 +131,7 @@ constants-only -- the closer must couple scales]].
 the two on-page elaborations beyond the compressed row (the explicit criterion
 bound in (a), the sharper away-from-first-block capacity split V_j <= 2^j/3 + 2
 in (b)) are derived there. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- statement matched to the row of record on
+fresh-context refutation review -- statement matched to the row of record on
 all three clauses with both elaborations re-proved, the resolved
 "always"-capacity reading and the non-filed route census checked against the
 record; every proof step re-derived hostilely (the bracket, the
@@ -144,10 +144,10 @@ door; and three original attacks (capacity constants by closed form for all
 j <= 2000 at every alignment, the localization density floor by closed form to
 q <= 500, and an in-vivo sweep of 19,999 full orbits -- every block obeying the
 capacity bound, every non-first block the filed +2 strengthening, no non-first
-odd point divisible by 3) -- failed to refute the claim. The campaign's one
+odd point divisible by 3) -- failed to refute the claim. The review's one
 finding is recorded here for the record: the criterion-(a) machine leg is a
 self-declared tautological instance (honest but weightless -- clause (a)
-quantifies over infinite orbits, which no machine check reaches). The campaign's
+quantifies over infinite orbits, which no machine check reaches). The review's
 harness is preserved verbatim as
 [[theory/g2_divergence/div/L327_occupancy_criterion_capacity/evidence/verify/_index|verify]]
 evidence.

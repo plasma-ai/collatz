@@ -8,9 +8,11 @@ desc: |
   is NOT delivered by ZK+-. Its budget half (M2) is proved at
   sibling claim L363; the canonical core remains conditional on M1
   alone; the full family additionally needs M3. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/zk_fence_sentence_l362/doors/effective_face

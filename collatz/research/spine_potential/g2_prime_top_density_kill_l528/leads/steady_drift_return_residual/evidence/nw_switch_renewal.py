@@ -171,7 +171,7 @@ def main() -> int:
     out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("converge_renewal_law.json")
     laws = exact_renewal_laws()
     cen = census()
-    report = {"stamp": "167.1", "arithmetic": "exact int", "checks": CHECKS,
+    report = {"arithmetic": "exact int", "checks": CHECKS,
               "failures": FAILURES, "exact_renewal_laws": laws, "census": cen}
     out.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"checks={CHECKS} failures={len(FAILURES)}")

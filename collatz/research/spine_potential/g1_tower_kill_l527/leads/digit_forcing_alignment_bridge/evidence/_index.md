@@ -9,8 +9,10 @@ desc: |
   checks), all exit-determining, zero failures. deficit_trend.py walks
   the deficit to block 20 but is display-only (no failure gate; its
   repair is the standing OPEN ITEM).
+tags: []
+sources: []
 created: 2026-07-31T17:21:44Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence
@@ -31,7 +33,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/_index|verify/]]: Two records. (1) The package's first COMPLETED independent
 verification cycle, graded ASSERTED by a non-author grader: six keeper
-legs adopted verbatim as lot1..6_reproduce.py (lots 1/2/4/6
+legs adopted verbatim, named for what they reproduce (subjects 1/2/4/6
 refutation-failed; 3/5 refuted-as-stated, repaired on the page).
 (2) A verifier-filed, UNGRADED verdict on the M-plus component and
 N-family: refuted-as-stated, carrying the N1(5) limit correction the

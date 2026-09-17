@@ -155,7 +155,7 @@ integer widths used by the corpus.
 
 ## Dependency and frozen-input check
 
-The verdict-time live ledger snapshot used for Lot 2 records L325 and L326
+The verdict-time live ledger snapshot used for Subject 2 records L325 and L326
 as proved and without stale markers.  The verifier harness reads their frozen
 cards, the L581 card, and the route card from a `git archive` extraction of
 commit `dc7eab8c759a9aad567565a1301e03056373abae`, compares each with its

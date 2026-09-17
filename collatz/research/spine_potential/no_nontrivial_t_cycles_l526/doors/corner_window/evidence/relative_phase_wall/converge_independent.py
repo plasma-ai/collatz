@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE's own independent re-derivation of the 2.15 attack's load-bearing
+"""An independent re-derivation of the attack's load-bearing
 numbers.  Nothing here is imported from, or shares a series decomposition
 with, the attack engines.
 

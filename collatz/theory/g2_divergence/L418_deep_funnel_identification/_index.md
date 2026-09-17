@@ -94,7 +94,7 @@ index-3 descent claim is filed.
 ***
 
 **Significance.** The funnel is why the board has a CENTER gate
-instead of three separate campaigns: the deep-horn residual that
+instead of three separate attacks: the deep-horn residual that
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417]]'s DEEP
 branch isolates, the 3-adic kernel's pointwise gap, and the
 windowed coset-minimum target of

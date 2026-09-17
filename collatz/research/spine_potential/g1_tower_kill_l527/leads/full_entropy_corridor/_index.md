@@ -9,9 +9,11 @@ desc: |
   ceiling with the same cap, making the fence's SUBEXPONENTIAL
   hypothesis un-wideable. A re-parameterized W_dB mechanism; novelty
   owed. Positional only: closes nothing.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor
@@ -386,7 +388,7 @@ consequences are analytic.
   a discarded mutant word, the other asserts `2 ≠ 1`. Do not cite that field;
   the mutation battery of record is `deep_checks.py`'s.
 - `evidence/deep_checks.py` — an independent rebuild of `w_FE` from the prose
-  rule (its builder shares no code with `main.py`'s library/_index.md), pushed through
+  rule (its builder shares no code with `main.py`'s library), pushed through
   complete plateau 12 plus one witness block (1,642,606 letters, 8,191
   blocks; the complete plateau-12 prefix is 1,642,377): band (3) at every
   boundary; pd set by raw suffix maxima equal to the closed form (9) at every
@@ -421,7 +423,7 @@ consequences are analytic.
   forced `1^q` gadgets → `factor_full` at `K = 4`. Clean baseline. Run:
   `python3 evidence/full_shift_check.py <outdir> 12 10`. Prints `CHECKS=22
   FAILURES=0`.
-- `evidence/full_entropy_tools.py` — the shared exact-word library/_index.md `main.py`
+- `evidence/full_entropy_tools.py` — the shared exact-word library `main.py`
   imports.
 
 ## Targeted prior art (novelty owed)

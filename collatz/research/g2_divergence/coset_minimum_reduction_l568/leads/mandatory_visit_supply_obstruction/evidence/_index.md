@@ -40,7 +40,7 @@ arithmetic throughout; exit 0 = all four legs pass.
 
 ***
 
-Exact standard-library/_index.md integer arithmetic throughout; every printed
+Exact standard library integer arithmetic throughout; every printed
 claim is exit-determining; no floating-point value decides any verdict.
 
 - `mandatory_visit_census.py` — the exhaustive census: all 2048 threads

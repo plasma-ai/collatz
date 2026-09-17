@@ -46,7 +46,11 @@ questions are distinct from positive-density existence.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The kl family is the interlock between the S_W witness families and the KL
+counting machinery of density exponents, tying counting statements to witness
+families. L716 records an author-recorded answer to literal Q(KL) under L715's
+counting premise; the live doors are full all-live level-1 realization and the
+separate Perron and exponent problems.
 [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
 records the literal second-basin witness at author-recorded standing under
 L715's counting premise.

@@ -263,7 +263,7 @@ raise the falsifier barrier without escaping any level-k theorem]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 the windowed-exponent table attaches as verified data per the row's history
 ruling, with per-row caps honesty above. The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the statement tracked
+independent fresh-context refutation review -- the statement tracked
 clause-for-clause to the verbatim row of record, all nine table rows' constants,
 window tops, depth caps, completeness qualifiers and sign-provenance notes
 matched row-for-row, the statement refresh and the honest L16 dependency
@@ -282,12 +282,12 @@ exact r both signs, r^2500 >= Bhi^917, truncation exactly 3668/10000, N-related
 weight vectors), finding zero Lemma C violations on the fresh bases tree_+1(7)
 and tree_+1(11) to 2e5, and extending the k = 1 emptiness frontier to an
 exhaustive D = 5 sweep (1,048,575 subsets x both signs, 64x the filed frontier,
-best ratio exactly 1) -- failed to refute the claim. The campaign's one
+best ratio exactly 1) -- failed to refute the claim. The review's one
 prominent finding (the k = 5..9 table rows had no in-tree verification path --
 the old witness certificates were not carried over, so the headline 6887/10000
 rested on out-of-tree warrant) is folded in [evidence/](evidence/) as it stands:
 the full witness estate is filed under `assets/` and re-verified from scratch by
-leg 9. The campaign's harness is preserved verbatim as
+leg 9. The review's harness is preserved verbatim as
 [[theory/g2_divergence/c2/L58_window_schedule_certificates/evidence/verify/_index|verify]]
 evidence (with a documented committer quick gate).
 

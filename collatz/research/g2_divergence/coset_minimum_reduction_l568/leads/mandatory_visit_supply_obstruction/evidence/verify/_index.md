@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:16:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify
@@ -29,8 +29,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/d4_nonlocal.py|d4_nonlocal.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/last_results.json|last_results.json]]: ...
-
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/run_all.py|run_all.py]]: ...
 
 ***
@@ -42,9 +40,9 @@ arithmetic, or an integer comparison; factorizations are certified by prime
 tests and multiply-back; no float decides a sign, sheet, read, count, orbit, or
 verdict.
 
-Legs (run by `run_all.py`, which prints PASS/FAIL per leg, regenerates a
-`last_results.json` snapshot beside itself, and exits zero only when all
-four pass):
+Legs (run by `run_all.py`, which prints PASS/FAIL per leg, writes a
+`last_results.json` snapshot under the ignored `output/` directory beside
+itself, and exits zero only when all four pass):
 
 - `d1_endpoint.py` — the lowest-endpoint pinch \((2^{v+1}-1)D<2^A\), its
   sharpness at \((84,53)\), and the \((233,147)\) re-witness.

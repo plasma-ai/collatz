@@ -138,7 +138,7 @@ correction: an earlier form quantified over any
 scoped form is what an independent fresh-context adversarial
 verification confirmed — all four responses re-derived by hand, the
 equality refutations re-derived, the symbolic-in-c closure re-derived
-exactly (the pooled verification report of record, shared with
+exactly (the batch verification report of record, shared with
 L195/L197/L199). Tier 0 as
 filed: authored here; verification ceremonies belong to the area
 manager.
@@ -152,14 +152,14 @@ manager.
 - [x] Evidence green: all four responses re-derived on grids to
   2^196-2^207, the closure at five rationals spanning (0, 1), the
   j >= 2 re-basing probe; quick = full, < 5 s.
-- [x] Survived the pooled independent fresh-context adversarial
+- [x] Survived the batch independent fresh-context adversarial
   verification (responses and closure re-derived by hand); tier 0 as
   filed — authored here.
 - [ ]
   [[research/wall/wallb/d2_d3/four_family_farkas_l196/doors/unrestricted_u_rebasing/_index|unrestricted_u_rebasing]]
   — extend the kill to arbitrary finite templates U by re-basing the jump
   families (machine-probed, unproved).
-- [ ] Area-manager verification ceremony against the pooled report of
+- [ ] Area-manager verification ceremony against the batch report of
   record; tier stands 0 as filed until then.
 
 **Next:**

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent verifier (Claude Fable 5).
+"""Independent verifier.
 
 Written from theorem STATEMENTS alone:
   - OFFSET_WINDOW.md Lemmas S/T + Theorem W (converge, new work, no prior
@@ -12,7 +12,7 @@ Written from theorem STATEMENTS alone:
     section E;
   - Thue-Morse subsumption counts (C5-gamma) -- section F.
 
-Shares no code with tmp/attack or tmp/converge drivers.  Exact int/Fraction
+Shares no code with the attack or convergence drivers.  Exact int/Fraction
 arithmetic, stdlib only.  Every search bounded up front.  Usage:
 
     python3 resolve_check.py <output.json>
@@ -369,7 +369,7 @@ def section_F(rep):
 def main():
     out = sys.argv[1]
     rng = random.Random(1353)
-    rep = {"iteration": "135.3", "seat": "RESOLVE",
+    rep = {
            "arithmetic": "exact int/Fraction, stdlib only"}
     J = 120
     rng2 = random.Random(9902)

@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L567_deep_funnel_identification
 desc: |
   L567 (conditional funnel transfer -- refuted as stated by
-  pooled fresh-context verification, re-scoped in place): the
+  batch fresh-context verification, re-scoped in place): the
   depth-mantissa identity v_2(x - x') = min(d, d') (d != d') or
   d + v_2(m - m') (d = d') holds unconditionally; L548's f = 1
   kernel identity stops at conductor 3^{2k_1}, not an L568
@@ -37,14 +37,14 @@ depends_on:
   - L548
   - L568
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g2_divergence/L567_deep_funnel_identification
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L567_deep_funnel_identification/evidence/_index|evidence/]]: Evidence lane for L567, which carries no author evidence leg of its own; the directory holds verify/ -- the independent pooled fresh-context verification record and its rerunnable attack harness, whose recorded verdict refutes L567 as stated.
+[[theory/g2_divergence/L567_deep_funnel_identification/evidence/_index|evidence/]]: Evidence lane for L567, which carries no author evidence leg of its own; the directory holds verify/ -- the independent batch fresh-context verification record and its rerunnable attack harness, whose recorded verdict refutes L567 as stated.
 
 ***
 
@@ -70,7 +70,7 @@ witnessed as one object from three directions]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
-pooled fresh-context verification charged to refute it, whose report of
+batch fresh-context verification charged to refute it, whose report of
 record is committed at this claim's
 `evidence/verify/report.md`, with its
 runnable harness beside it at
@@ -94,7 +94,7 @@ quantifier; and the conditional transfer, which is transitivity. The
 obstruction proves the funnel weld is MISSING; nothing on this page supplies
 it.
 
-**Defect record (from the pooled verification report).** The exact defects of
+**Defect record (from the batch verification report).** The exact defects of
 the superseded
 statement, each with the audit's finding:
 
@@ -131,7 +131,7 @@ kill(DIV).
 
 ## Roadmap
 
-- [x] Refuted as stated by pooled fresh-context verification and
+- [x] Refuted as stated by batch fresh-context verification and
   re-scoped in place onto the warranted clause set; the defect record above
   carries the exact findings.
 - [x] The surviving arithmetic stands with proof on this page: the

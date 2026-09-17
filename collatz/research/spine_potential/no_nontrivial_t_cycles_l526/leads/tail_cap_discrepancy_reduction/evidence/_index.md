@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:05:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence
@@ -37,11 +37,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/excursion_bridge_control.json|excursion_bridge_control.json]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/resolve_check.json|resolve_check.json]]: ...
-
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/resolve_check.py|resolve_check.py]]: ...
-
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/resolve_check_control.json|resolve_check_control.json]]: ...
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/strip_upper_edge.py|strip_upper_edge.py]]: ...
 
@@ -74,8 +70,8 @@ re-run before trusting):
 | planted control | `python3 band_strip_count.py --control shift --output /tmp/bs_control.json` | `RESULT: FAIL (21/23 checks)` | 1 |
 | `corner_tc_countermodel.py` | `python3 corner_tc_countermodel.py --output corner_tc_countermodel.json` | `RESULT: PASS (35/35 checks)` | 0 |
 | planted control | `python3 corner_tc_countermodel.py --control order --output /tmp/ctc_control.json` | `RESULT: FAIL (32/34 checks)` | 1 |
-| `resolve_check.py` | `python3 resolve_check.py --output resolve_check.json` | `RESULT: PASS (51/51 checks)` | 0 |
-| planted control | `python3 resolve_check.py --control sign --output resolve_check_control.json` | `RESULT: FAIL (50/51 checks)` | 1 |
+| `resolve_check.py` | `python3 resolve_check.py --output output/resolve_check.json` | `RESULT: PASS (51/51 checks)` | 0 |
+| planted control | `python3 resolve_check.py --control sign --output output/resolve_check_control.json` | `RESULT: FAIL (50/51 checks)` | 1 |
 
 Control bite, by design: the block `--control cap` (767/500 → 766/500)
 fails exactly the four band rows; the excursion `--control sign`

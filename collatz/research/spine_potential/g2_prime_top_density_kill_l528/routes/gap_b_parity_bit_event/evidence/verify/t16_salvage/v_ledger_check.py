@@ -94,7 +94,7 @@ def anchors(depths: list[int]) -> dict[int, int]:
     return out
 
 
-def run(run_stamp: str) -> dict[str, object]:
+def run() -> dict[str, object]:
     ledger_words = 0
     mutation_witness = {"deposit_every_block": False, "deposit_at_gap": False,
                         "depth1_price_plus_one": False,
@@ -136,7 +136,6 @@ def run(run_stamp: str) -> dict[str, object]:
     assert all(mutation_witness.values()), mutation_witness
     return {
         "status": "PASS",
-        "run_stamp": run_stamp,
         "scope": "finite exact obstruction diagnostic; no nonstabilization theorem",
         "reduced_ledger_words": ledger_words,
         "maximal_run_checks": run_checks,
@@ -152,12 +151,11 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path,
                         default=Path(__file__).with_name("v_ledger_output.json"))
-    parser.add_argument("--run-stamp", default="unstamped")
     args = parser.parse_args()
-    report = run(args.run_stamp)
+    report = run()
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
-    print(f"[{args.run_stamp}] V-LEDGER CHECK PASS: "
+    print("V-LEDGER CHECK PASS: "
           f"words={report['reduced_ledger_words']} runs={report['maximal_run_checks']} "
           f"teeth={sum(report['mutations'].values())}")
     return 0

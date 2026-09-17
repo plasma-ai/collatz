@@ -86,7 +86,7 @@ has a capacity form.** Everything in this section is author-recorded
 fifth conditional statement, and `refuted-as-stated` on the
 component-defect and run-count statements; the latter two are repaired on
 this face. This is a candidate-verdict record, not a tier move. Beyond the
-retained `lot_a_components.py` run counts (below), no finite corroboration
+retained `collision_components.py` run counts (below), no finite corroboration
 is claimed: the former window-6144, sixty-word, and period-8 sentences had
 no committed rerun artifact and are withdrawn rather than cited.
 
@@ -270,7 +270,7 @@ unexcluded positive-connectedness formulation of Collatz. On the 3n - 1
 side the three recorded positive atoms do satisfy the corrected same-ray
 hypothesis.
 
-Finite corroboration only: `evidence/lot_a_components.py` finds run counts
+Finite corroboration only: `evidence/collision_components.py` finds run counts
 160/1430/13166, 143/1350/13027, and 151/1456/14004 for the three positive
 3n - 1 components through 10^3, 10^4, and 10^5, while the checked positive
 T_{+1} prefix has one run through 10^5. These finite values prove no

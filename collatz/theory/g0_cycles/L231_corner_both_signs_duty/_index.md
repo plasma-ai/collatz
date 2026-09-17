@@ -93,7 +93,7 @@ prints, the consistency window 1/eps_43 = 7.7875e21 in
 
 **Standing.** Proved; the proof is [_proof.md](_proof.md) and the
 machine leg is green at both precisions. Holding at tier 1: an independent
-fresh-context refutation campaign -- a first-kind semiconvergent sweep
+fresh-context refutation review -- a first-kind semiconvergent sweep
 (all 219 semiconvergents below q_43: min ||l delta|| = eps_42 exactly at l
 = q_42), a constructive m = 2 two-upper-split search (cheapest upper block
 38.25x over the eps_43 budget), unconditionality and overflow checks, and
@@ -103,7 +103,10 @@ design: the claim consumes no other claim -- the pinned CF facts are
 restated and certified locally, deliberately narrower than the window
 machinery's dependency set. C2 the corpus pin (the verified floor) is
 NOT consumed here; the label "composite C2" is the historical name of
-this corollary, distinct from that pin.
+this corollary, distinct from that pin. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests
+on this card's assertion until a record is filed under `evidence/verify/`
+or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the first of the two corner corollaries sharpening the W92*
@@ -117,7 +120,7 @@ consumed by the (M92+) target rather than extended here.
 
 - [x] Proved from pinned CF facts only (no floor, ceiling, ladder, or
   width input; `depends_on` empty by design); holding at tier 1 by an
-  independent fresh-context refutation campaign (semiconvergent sweep,
+  independent fresh-context refutation review (semiconvergent sweep,
   constructive m = 2 split search, twin duty realized).
 - [x] Evidence green at both precisions: exactly the pinned CF facts
   the proof consumes, certified.

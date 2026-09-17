@@ -135,7 +135,7 @@ ghost]].
 [_proof.md](_proof.md). The two open
 doors (Q1, Q5) are the claim's live frontier, both sign-sensitive by
 design. The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the filed (i)/(ii)/(iii) audited as a faithful
+refutation review -- the filed (i)/(ii)/(iii) audited as a faithful
 expansion of the row of record (the satisfiability phrasing MORE
 careful than the row's compression; the historic dependency repair
 carried in depends_on), all four proof steps re-derived as a hostile
@@ -154,7 +154,10 @@ orbits n <= 3000 entering cycles) -- failed to refute the claim; a
 follow-up pass confirmed the evidence's teeth by mutation (a
 composition-accumulator mutant with the wrong 2-power in R exits
 nonzero against direct iteration). No precision findings of
-substance.
+substance. No record of that verification (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

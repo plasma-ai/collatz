@@ -1,7 +1,7 @@
-"""3.5 RESOLVE finishing attack: the length-3 type-A dip, mechanism.
+"""The length-3 type-A dip, mechanism.
 
-Positional enumeration of the block coset tree. By LEMMA A (verified this
-step) the regime/exit structure of a block is a function of the depth/gap
+Positional enumeration of the block coset tree. By LEMMA A (verified by
+block_census.py) the regime/exit structure of a block is a function of the depth/gap
 word, hence of (d0, m0 mod 2^B) for B large enough; we enumerate entry
 states symbolically, tracking the mantissa residue and its known-bit
 budget, and using the exact integer sign 2^(d'+g) vs 3^d for the bank

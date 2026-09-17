@@ -109,10 +109,13 @@ evidence. The claim classifies above-side margins delta(b) < eps* on
 b < q_22 only; nothing is asserted for larger b, for the below side, or
 for bars above eps* -- at general caps the pure-odd hit-set shape fails,
 see L188's even-site floors.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 an independent DP ladder reproducing the 159-pair hit set, a basis-strip
 enumeration with no Ostrowski machinery reproducing it again, and the
-exact sharpness witness re-verified -- failed to refute the claim.
+exact sharpness witness re-verified -- failed to refute the claim. No record
+of that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 **Estate note.** Two old-corpus registry rows are absorbed by this
 page's content: L124 (the silent-regime additive decomposition) and
@@ -130,7 +133,7 @@ search transcript]].
 - [x] Proved, with the exact-attainment sharpness form; the evidence
   re-enumerates every sub-eps* hit in [1, q_22) independently of
   the proof's telescope argument.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (two independent enumerations reproduce the 159-pair hit
   set).
 - [x]

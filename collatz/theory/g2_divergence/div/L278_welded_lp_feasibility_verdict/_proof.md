@@ -59,7 +59,9 @@ could have been read. It passed 9/9.
 
 For each of the 28 registered c=+1 LPs there is a committed
 exact-rational point (`evidence/assets/lp5_certs.json` for
-V = 2^32, `lp5_certs_v40.json` for V = 2^40). `lp5_verify.py`
+V = 2^32, `lp5_certs_v40.json` for V = 2^40; the two files hold the
+same 14 points, so one point set is checked feasible against both
+row families). `lp5_verify.py`
 re-checks every point against every row of its serialized LP with
 its own evaluation path (JSON -> Fraction -> row-by-row), never
 calling the solver or the LP class, and spot re-derives the R2/R6

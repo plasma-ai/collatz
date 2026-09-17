@@ -452,7 +452,6 @@ def main() -> int:
     failed = sum(1 for c in CHECKS if not c["ok"])
     args.output_dir.mkdir(parents=True, exist_ok=True)
     report = {
-        "iteration": "2.15",
         "engine": "resolve_independent.py",
         "control": ctrl,
         "checks": CHECKS,

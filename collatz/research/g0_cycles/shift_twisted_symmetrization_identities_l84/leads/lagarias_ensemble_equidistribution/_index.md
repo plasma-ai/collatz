@@ -77,10 +77,10 @@ group-ring dynamic program computes the full residue distribution of
 rho mod p, exact and cheap, in O(nkp) integer additions]] -- the
 corpus side already holds the slice-grade census the paper's
 ensemble bounds envelope. On the literature side the paper, cited
-above in full, is not on the shelf: no library/_index.md holding, and
+above in full, is not on the shelf: no library holding, and
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|L172's
 prior-art door, waiting on the same paper's Cor. 2.1b, records it
-absent from the corpus library/_index.md]].
+absent from the corpus library]].
 
 **What would upgrade it.** Library-add the paper and check whether
 Theorem 4.1's word-splitting recursion (p. 47ff) localizes to the

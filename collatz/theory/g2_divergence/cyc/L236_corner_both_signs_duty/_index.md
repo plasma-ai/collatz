@@ -131,7 +131,7 @@ content: this is the one place where the Diophantine corner analysis
 consumes nothing but continued-fraction arithmetic.
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement matched to the row of record
+refutation review -- the statement matched to the row of record
 (corner pair, both-signs-no-zeros duty, the eps43 hypothesis with
 its 23.35x margin, the m >= 2 fence sharpness via the twin mirror
 cells, and the a-fortiori-safe l_b >= 0 composition domain the
@@ -155,11 +155,11 @@ cells by exact integer powers, and supplying the negative controls
 the evidence lacked -- explicit all-upper m = 2 witnesses at a
 generic cell and at the doubled corner, showing the duty genuinely
 fails off-corner, so the exact sum = q_43 is load-bearing -- failed
-to refute the claim. The campaign's one precision finding (the toy
+to refute the claim. The review's one precision finding (the toy
 battery asserted count > 100 where a dropped stratum -- e.g. the
 sharpest m = 2 stratum -- would stay green) is folded in
 [evidence/](evidence/) as it stands: the count is pinned at exactly
-191. The campaign's harness is preserved verbatim as
+191. The review's harness is preserved verbatim as
 [[theory/g2_divergence/cyc/L236_corner_both_signs_duty/evidence/verify/_index|verify]]
 evidence.
 

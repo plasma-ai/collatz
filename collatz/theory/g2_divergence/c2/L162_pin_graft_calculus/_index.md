@@ -158,7 +158,7 @@ the honest graft hypothesis). Both lessons are kept on this page.
 Machine evidence green end to end.
 
 Holding at tier 1: an
-independent fresh-context refutation campaign -- the filed statement
+independent fresh-context refutation review -- the filed statement
 matched to the registry row across all four parts (the forest graft
 with the exact cap-composition law, the grammar stratification with
 the G2 element-disjointness hypothesis, the sub-automatic
@@ -179,7 +179,10 @@ named pair is no fluke, a 300-instance exact property test of the
 graft algebra, and the cap-composition arithmetic at 907/1814/894)
 -- failed to refute the claim. No second-route keeper was flagged:
 the evidence's fresh-Perron leg already provides the independent
-second route this claim needs.
+second route this claim needs. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

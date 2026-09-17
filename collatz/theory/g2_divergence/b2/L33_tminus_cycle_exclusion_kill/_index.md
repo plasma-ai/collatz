@@ -125,7 +125,7 @@ the machine-checked range -- is preserved as a walled door: the
 induction is uniform in k and j, and the degenerate control shows the
 (Nd) hypothesis is exactly where the theorem would break if it could.
 The claim holds at tier 1: an independent fresh-context refutation
-campaign -- the statement audited clause-by-clause against the row of
+review -- the statement audited clause-by-clause against the row of
 record (the tight all-depths Ax3 confirmed as inherited, not silently
 strengthened; the depends_on [L32] edge matched exactly), every proof
 step re-derived hostilely (level-map well-definedness, both injectivity
@@ -139,10 +139,13 @@ traced and shown a provable semantic no-op), and four original attacks
 detection, Lemma M at untested mixed j = 3 and j = 4 systems by an
 independent full-period counting method, a degenerate j = 3 teeth
 control, and L32's finite-N counting display instantiated on T_minus
-at 10^6) -- failed to refute the claim. The campaign's one precision
+at 10^6) -- failed to refute the claim. The review's one precision
 finding (machine coverage of mixed systems stopped at j = 2) is
 repaired in the evidence as it stands: the leg-1 sweep now includes a
-genuinely mixed j = 3 system.
+genuinely mixed j = 3 system. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 

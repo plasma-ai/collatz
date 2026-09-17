@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aggregate the two independent Lot 5 legs and all firing controls."""
+"""Aggregate the two independent Subject 5 legs and all firing controls."""
 
 from __future__ import annotations
 

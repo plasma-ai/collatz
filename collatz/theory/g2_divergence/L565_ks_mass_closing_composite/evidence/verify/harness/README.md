@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/README
 title: L565 independent attack harness
-desc: Rebuild and rerun recipe for the pooled verification's lot-1 refutation leg verify_l565.py kept in this directory.
+desc: Rebuild and rerun recipe for the batch verification's subject-1 refutation leg verify_l565.py kept in this directory.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z

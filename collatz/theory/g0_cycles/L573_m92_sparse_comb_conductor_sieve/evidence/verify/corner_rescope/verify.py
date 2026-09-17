@@ -653,7 +653,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    print(f"L573 pool-4 independent battery; frozen pin={PIN}")
+    print(f"L573 independent verification battery; frozen pin={PIN}")
     print("bounded inventories: 40670 quotient-log entries; 337650 (h,t) pairs")
     print("disjoint route: quotient discrete logs + CRT; no BSGS/full log orbit")
     audit = Audit()

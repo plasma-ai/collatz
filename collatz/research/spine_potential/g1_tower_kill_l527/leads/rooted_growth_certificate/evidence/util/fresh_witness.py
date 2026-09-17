@@ -12,7 +12,7 @@ Definitions used, verbatim from that page:
     pd-anchor list on which every clearance is strictly greater than V
     post-tape: anchor clock at least the seed's bitlength
 
-No code, constant, or table is taken from tmp/attack/.
+No code, constant, or table is taken from the attack drivers.
 """
 
 import json

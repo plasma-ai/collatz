@@ -2,7 +2,7 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record
 desc: |
   Non-author adversarial disposition for this lead's m = 2 kill
-  (harness preserved at evidence/verify/pool8_lot4/, frozen pin
+  (harness preserved at evidence/verify/m2_kill_adjacent_rescope/, frozen pin
   5204a79c) — refuted-as-stated on one
   prose surface (largest start vs largest valuation), with the exact
   m = 2 complement identity, oddpart reading, valuation cap, exponent
@@ -18,7 +18,7 @@ updated: 2026-08-05T00:00:00Z
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record
 
 An isolated fresh-context non-author pass (the independent verifier,
-harness preserved under `evidence/verify/pool8_lot4/`, frozen pin
+harness preserved under `evidence/verify/m2_kill_adjacent_rescope/`, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) audited this lead's m = 2
 section and returned **refuted-as-stated** on one prose surface, with
 the mathematical core surviving whole: the two-block contradiction, the
@@ -38,7 +38,7 @@ VALUATION 72, attained uniquely at odd cofactor 3.
 keeping the `a <= 72` cap and the unique odd cofactor 3 statement.
 
 The pass's preserved harness is retained runnable at
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/pool8_lot4/_index|evidence/verify/pool8_lot4/]]
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/_index|evidence/verify/m2_kill_adjacent_rescope/]]
 (all three author engines rerun from the frozen pin, both page audits,
 six planted controls); the same pass's findings on the
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/_index|adjacent_cluster_transport]]

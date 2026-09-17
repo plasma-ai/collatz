@@ -15,7 +15,7 @@ updated: 2026-07-29T23:28:42Z
 An isolated fresh-context verifier audited the four frozen clauses 2a--2d at
 commit `000f274e3b86af8167b2a0700c6a80094d9da96b`.  The claim-level
 disposition and the verifier-authored executable leg are adopted locally in
-this claim; no external worktree or session artifact is required to interpret
+this claim; no external worktree or runtime artifact is required to interpret
 or rerun them.
 
 Candidate verdicts in that report:
@@ -35,21 +35,22 @@ primary evidence here repairs that defect in
 `evidence/util/resolvent_assertion.py`; its exact finite-tail identity and two
 planted mutations are aggregated by `evidence/main.py`.
 
-The structurally disjoint verifier checker is preserved unchanged as
-`evidence/verify/lot2_independent.py`; `evidence/verify/main.py` is the
-mechanically specialized shared harness driver and does not change the frozen
-checks.
+The structurally disjoint verifier checker is preserved as
+`evidence/verify/disjoint_verifier.py` (its checks unchanged; the batch
+vocabulary of its docstring edited under convention 9);
+`evidence/verify/main.py` is the mechanically specialized shared harness
+driver and does not change the frozen checks.
 
 The author and commissioning manager lie in the same chain, so any
 assertion above tier 0 belongs to the commissioning parent's countersign.
 
-## Root countersign (the tier-1 warrant)
+## Commissioning parent's countersign (the tier-1 warrant)
 
-The root (the commissioning chain's non-author parent) countersigned the
-package with verdict ASSERTED. The countersign's own grounds,
-re-run at the root's seat and judged from printed output: the primary
+The commissioning chain's non-author parent countersigned the package
+with verdict ASSERTED. The countersign's own grounds, re-run by that
+parent in its own context and judged from printed output: the primary
 evidence including the N9 repair (both planted mutations rejected); the
-preserved lot-2 verifier at real exit 0 (after curing a local environment
+preserved subject-2 verifier at real exit 0 (after curing a local environment
 fault — an env fault, not a reproduction failure); the mechanical grading
 contract check (115 structural checks, inventory matching the grading
 record); the independence and seed-exclusion checks re-derived from the

@@ -20,32 +20,27 @@ updated: 2026-09-14T06:29:28Z
 
 The [report](assets/REPORT.md.txt) and [clause map](assets/SOURCE_MAP.md.txt)
 record the fresh-context examination by an isolated reviewer (Codex,
-`gpt-6-astra` at `max` effort). They are the reviewer's documents, findings
-theirs; the report's three SHA-256 lines (primary PDF, whole consumer object
-and consumer slice), the clause map's PDF digest, the byte counts and Git blob
-identifier of the held PDF and whole consumer object, the reviewer's node name
-and the report's node-configuration, subscription-table and delivery-marker
-sentences were taken out under convention 9, and the report's package
-description no longer names the unretained page renders or the artifact hashes
-and byte lengths its records do not carry; the reviewer is named by role and
-model, and the subject revision, paths, slice bounds, coverage and verdict are
-unchanged. The two documents carry the sibling records' `.md.txt` names. The
-result is **COMPLETE_WITH_FINDINGS**: an accepted focused source-attribution
-comparison, with no proof verification or claim-tier warrant.
+gpt-6-astra). They are the reviewer's documents, findings theirs; both were
+reduced under convention 9 to their subject, independence facts and findings,
+with the reviewer named by role and model, and the subject revision, paths,
+slice bounds, coverage and verdict are unchanged. The two documents carry the
+sibling records' `.md.txt` names. The result is an accepted focused
+source-attribution comparison, with findings and no proof verification or
+claim-tier warrant.
 
 The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card, Theorem 4.9 and
-Corollary 4.10 accounts, and only bytes `[12013,12792)` of the
-`rj_affine_rigidity_program` card. All 779 bytes of that consumer slice were
-assessed for source-facing attribution.
-The whole consumer was handled opaquely; no surrounding argument was read.
-That commit is not in this repository's history. The exact pages the reviewer
-read are preserved as plain files under `assets/artifacts/subject/` at their
-repository-relative paths, byte for byte as reviewed, including the source
-card's own SHA-256 provenance line for the held PDF: the source card
-`_index.md`, `theorem_4_9.md`, `corollary_4_10.md`, and the consumer slice as
-`consumer_excerpt.txt`. The [input identities](assets/INPUT_IDENTITIES.json)
-map each reviewed path and the consumer slice bounds to those snapshots.
+Corollary 4.10 accounts, and only a slice of the `rj_affine_rigidity_program`
+card, preserved below as `consumer_excerpt.txt`. The whole consumer slice was
+assessed for source-facing attribution. The whole consumer was handled opaquely;
+no surrounding argument was read. That commit is not in this repository's
+history. The exact pages the reviewer read are preserved as plain files under
+`assets/artifacts/subject/` at their repository-relative paths, byte for byte as
+reviewed, including the source card's own SHA-256 provenance line for the held
+PDF: the source card `_index.md`, `theorem_4_9.md`, `corollary_4_10.md`, and the
+consumer slice as `consumer_excerpt.txt`. The [input
+identities](assets/INPUT_IDENTITIES.json) map each reviewed path and the
+consumer slice bounds to those snapshots.
 
 The primary was the held
 [PDF](../../../rudolph_1990_x2_x3_invariant_measures.pdf) on the

@@ -21,8 +21,7 @@ bounded-type hop-ceiling route page]].
 | file | what it is |
 |---|---|
 | `sweep.py` | the single-file falsifier harness (exact integer/`Fraction` arithmetic in every verdict; floats only in fields marked `display`) |
-| `sweep_results.json` | the run of record (stdout of `python3 sweep.py`; exit 0 = all checks pass AND all mutations fire; VERDICT green, 18,651 windows, zero failures, runtime 6.1 s) |
-| `run.err` | stderr of the run of record (empty on success) |
+| (stdout of `python3 sweep.py`) | the run's JSON verdict, printed rather than committed (exit 0 = all checks pass AND all mutations fire; a green run reports VERDICT green, 18,651 windows, zero failures, about six seconds) |
 | `coord_check.py` | the fold verdict's coordinate identity: L592's `(O, nu)` equals the pose's `(D_0, A_W)` exactly on 500 random windows, each hop walked as `d` odd steps + `g` even steps on the raw T-orbit (exit 0 = green) |
 | `MANIFEST.md` | this file |
 

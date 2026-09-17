@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T03:28:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/evidence
@@ -23,8 +23,6 @@ updated: 2026-09-05T00:54:50Z
 primary TeX source: the theorem covers the all-but-one-odd
 finite-sequence stratum with a non-effective cutoff and does not
 state the all-cell strip inequality.
-
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/evidence/output.txt|output.txt]]: ...
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/abc_strip_collapse_rider/evidence/probe.py|probe.py]]: ...
 
@@ -43,5 +41,5 @@ and the twin fixture reproduces the minus-orientation cell (2, 3) with
 inhabited on the minus sign, certifying the shrinkage-only reading. The
 floor compositions at declared illustrative constants show the excluded
 K-range collapsing as the constant shrinks, which is the ineffectivity fence
-in numbers. Rerunning probe.py regenerates output.txt; committed outputs
-carry no evidentiary weight on their own.
+in numbers. Rerunning probe.py prints the report; no run output is
+committed.

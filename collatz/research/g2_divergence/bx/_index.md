@@ -62,4 +62,7 @@ eps = +1.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The bx family studies growth of the backward tree of 1 through the BX package,
+the backward-tree floor and the level-3 phase engine. The counting-grade no-go
+fences what backward growth alone can certify; the live door is the realization
+datum that must be added to it.

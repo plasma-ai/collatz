@@ -123,7 +123,11 @@ the finite-bank/anchor package consumes
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the tiers
 recorded in the live ledger. A1 and B1 are local mechanisms rederived by the
-verifier rather than unverified external premises.
+verifier rather than unverified external premises. That verification is
+recorded only in this card's prose (pin 9b36b5b9, its scope above and its
+ruling quoted below); no report, independent legs or grader judgment are
+filed under `evidence/verify/`, so the tier rests on this card's record
+until one is filed or the tier is revised.
 
 Verification record: an isolated fresh-context verification, target pin
 9b36b5b9. Exact ruling:
@@ -157,7 +161,7 @@ exact plus integrality at every hop.
 ## Roadmap
 
 - [x] Minted from the moved_corner_residue_pincer route page's audited
-  equivalence paragraph; the cited audit is the pooled
+  equivalence paragraph; the cited audit is the batch
   identity audit (commit 1e7a8618), carried on the route page. Tier 0;
   machine gate green.
 - [x] Composition recorded on

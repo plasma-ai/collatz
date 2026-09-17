@@ -2,9 +2,9 @@
 name: theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record
 desc: |
   Non-author adversarial disposition for the repaired L587 dossier
-  (pool 8, lot 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
+  (batch subject 2, frozen pin 5204a79c) — refuted-as-stated narrowly on
   two dossier surfaces, with the divisibility exclusion and both
-  licensed pool6 repairs surviving by name; the repair shapes are
+  repairs the earlier batch licensed surviving by name; the repair shapes are
   recorded and NOT executed here. No tier is asserted.
 tags: []
 sources: []
@@ -14,12 +14,12 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record
 
-An isolated fresh-context non-author pass (verify pool 8, lot 2; the
-independent verification node, frozen pin
+An isolated fresh-context non-author pass (batch verification, subject 2;
+the independent reviewer, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) regraded the repaired L587
 dossier and returned **refuted-as-stated** — narrowly, on the dossier's
 own record surfaces, not on its divisibility theorem. Survived by name:
-the single-seam divisibility exclusion itself, the pool6-licensed
+the single-seam divisibility exclusion itself, the earlier-batch-licensed
 output-index and Decimal-docstring repairs (landed, diff within
 license), the index-preserving author aggregate (all 14 committed
 output files byte-preserved on rerun), and the full claimed population
@@ -45,17 +45,17 @@ explicitly historical and pin-scoped, add a page-coupled current-repair
 leg, and either delete/qualify the j = 22 sentence or preserve its
 actual exact engine; retain the two successful repairs.
 
-The lot's preserved harness is adopted runnable at
-[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/pool8_lot2/_index|evidence/verify/pool8_lot2/]]
+The subject's preserved harness is adopted runnable at
+[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/repaired_dossier_harness/_index|evidence/verify/repaired_dossier_harness/]]
 (author rerun, page-coupled audits, frozen-history scope check,
 disjoint reproduction, six planted controls). This pass is distinct
-from — and later than — the pool-2 report adopted at
+from — and later than — the batch report adopted at
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/report|evidence/verify/report]].
 
 ## Standing (no tier asserted)
 
 No tier cell moves on this record: the verdict is on the dossier's
-record surfaces; the repairs are the owner's pen. Until they land, the
+record surfaces; the repairs are the author's. Until they land, the
 keeper-currentness sentence and the j = 22 sentence stand refuted as
 stated above. This record is edited in place under convention 9,
 keeping its frozen pin, verdict and deciding witnesses and naming the

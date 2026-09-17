@@ -41,7 +41,7 @@ Run from this directory:
 python3 main.py
 ```
 
-Standard library/_index.md only; exact integer arithmetic in every leg; exit 0
+Standard library only; exact integer arithmetic in every leg; exit 0
 with `all mechanical_pad_z_exposure legs passed` = green. The final leg
 recomputes the mechanical word to length 53000 and the full phase-defect
 curves at the plateau edges — minutes-scale, the heavy leg.

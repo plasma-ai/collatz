@@ -165,7 +165,7 @@ form is refuted (walled door, counterexample preserved). The no-go of
 part (c) is scoped honestly: it kills proofs from Terras/Korec-grade
 statistics, not proofs consuming Tao-grade or backward-tree inputs --
 that boundary lives on the dormant door. The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the filed statement
+independent fresh-context refutation review -- the filed statement
 audited clause-for-clause against the row of record (the repair
 declaration confirmed complete; d_0 = 4 an explicitization, not
 drift), every load-bearing constant re-derived by hand ((5/4)^9 and
@@ -180,7 +180,7 @@ independently confirming non-uniformity on a fresh word; the
 (1, 1, 0) instance pushed to N = 10^8, two decades beyond the
 evidence sweep; a load-bearing-condition probe confirming the
 non-expanding word (1, 0) stays bounded, so 3^a > 2^p is necessary)
--- failed to refute the claim. The campaign's two precision findings
+-- failed to refute the claim. The review's two precision findings
 are folded at source: part (d)'s general non-uniformity argument,
 which the filed proof had compressed to the upper-bound blow-up plus
 one breach, is now carried in full (the Theta_u(log N) lower bound
@@ -193,7 +193,10 @@ evidence). A follow-up mutation pass confirmed the harness's teeth
 folded: a construction-corrupting mutant (ceil -> floor in the ray
 step) could hang the count loop rather than fail red, so the
 enumeration loops now fail fast on a non-increasing block start --
-the signature of that corruption class.
+the signature of that corruption class. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 ## Roadmap
 

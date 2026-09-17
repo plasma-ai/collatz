@@ -15,11 +15,11 @@ updated: 2026-09-17T09:33:17Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/_index|verify/]]: Independent verification legs for the full-modulus lead, preserved
-runnable: pool8_lot4/ is the pooled verifier's harness for this lead
-(its Lot 4; frozen pin 5204a79c) behind the refuted-as-stated verdicts
-recorded on this lead's and the adjacent_cluster_transport lead's
-verification records.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/_index|verify/]]:
+Independent verification legs for the full-modulus lead, preserved runnable:
+m2_kill_adjacent_rescope/ is the batch verifier's harness for this lead (its
+Subject 4; frozen pin 5204a79c) behind the refuted-as-stated verdicts recorded
+on this lead's and the adjacent_cluster_transport lead's verification records.
 
 ***
 

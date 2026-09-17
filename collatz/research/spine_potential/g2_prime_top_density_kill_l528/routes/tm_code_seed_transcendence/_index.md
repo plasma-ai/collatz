@@ -9,9 +9,11 @@ desc: |
   collapse). Convention joint PINNED (nu = n* at 2^700); corner
   F(256/243) FIRES k <= 10; a same-function criterion 2^(2r) > 3^s
   is candidate-proved. Non-promotable subclass ground.
+tags: []
+sources: []
 status: open
 created: 2026-08-01T04:27:20Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tm_code_seed_transcendence

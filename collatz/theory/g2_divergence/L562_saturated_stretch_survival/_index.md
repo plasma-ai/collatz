@@ -136,9 +136,9 @@ grids are finite corroboration and have not been substituted for proof.
 the isolated fresh-context verifier (label `verify_l562`) against the whole
 five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The verifier was charged to
-refute; it read only bytes extracted from that pin by `git archive`, held an
-empty subscription table and an empty inbox throughout, and shared no primitive
-with the author leg.  Its verdict is **refutation-failed**.
+refute; it read only bytes extracted from that pin by `git archive`, was
+isolated from the author throughout, and shared no primitive with the author
+leg.  Its verdict is **refutation-failed**.
 
 Clause (d) was adjudicated in its proved parse,
 \[

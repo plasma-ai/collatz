@@ -177,7 +177,6 @@ def power_two_spacer_profile(audit: Audit, max_m: int) -> dict[str, object]:
 
 def run(args: argparse.Namespace, audit: Audit) -> dict[str, object]:
     return {
-        "stamp": "126.1",
         "named_subclass": "burst-over-surplus target tails",
         "Y_coordinate": y_coordinate_instances(audit, args.value_limit),
         "repunit_bursts": repunit_bursts(audit, args.max_h),
@@ -206,13 +205,13 @@ def main() -> int:
         print(f"BURST PASS: checks={audit.checks}; mutations={len(audit.witnesses)}")
         return 0
     except MutationFired as exc:
-        payload = {"stamp": "126.1", "result": "MUTATION_FIRED", "mutation": args.mutation, "failure": str(exc)}
+        payload = {"result": "MUTATION_FIRED", "mutation": args.mutation, "failure": str(exc)}
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
         print(str(exc))
         return 1
     except Exception as exc:
-        payload = {"stamp": "126.1", "result": "FAIL", "mutation": args.mutation, "failure": repr(exc)}
+        payload = {"result": "FAIL", "mutation": args.mutation, "failure": repr(exc)}
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n")
         print(f"BURST FAIL: {exc}")

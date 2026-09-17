@@ -98,7 +98,7 @@ L140-facing legs).
 
 **Standing.** Proved; the proof is a re-derivation, and no prior
 corpus's verification outcome is carried as evidence. Holding at
-tier 1: an independent fresh-context refutation campaign re-judged
+tier 1: an independent fresh-context refutation review re-judged
 the key-period sharpening as written and proved it fresh (hand
 proof plus exhaustive machine check, with collisions verified at
 every proper divisor 2^e for K <= 8 — stronger than the page's
@@ -127,13 +127,16 @@ No Lean declaration is
 planned for this claim. The D' mirror is
 vacuous: MS(D') is empty outright by
 [[theory/models_computation/L138_ms_localization_theorem/_index|L138]]'s
-COROLLARY (D' mirror), so no shape decision arises there.
+COROLLARY (D' mirror), so no shape decision arises there. No record of that
+verification (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Both seeded shape kills proved unconditionally, theorem-level
   (no LP run is part of the decision); holding at tier 1
-  (independent fresh-context campaign: key-period sharpening proved
+  (independent fresh-context review: key-period sharpening proved
   fresh, the f(0) > f(0) chain hand-pressed on a 29-modulus
   walkthrough, adversarial (Q, K, M) sweep clean).
 - [x] Evidence green in quick and full modes; the dependency

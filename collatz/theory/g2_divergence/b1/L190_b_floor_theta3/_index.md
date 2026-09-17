@@ -151,7 +151,7 @@ theta_3 bad-set floor]].
 bridge is consumed verbatim from L81, the counting rung from L148 at
 its stated interface, and the join is the same two-line Step 4' that
 L104's Remark 1 pre-authorizes for every new rung. The claim holds
-at tier 1: an independent fresh-context refutation campaign matched
+at tier 1: an independent fresh-context refutation review matched
 the filed statement to the registry row clause-for-clause (c_3
 digit-exact, the L102 Corollary-2 wall rider verified VERBATIM
 against the filed L102 text with the exponent-complete-calibration
@@ -166,7 +166,7 @@ brackets, the vacuity boundary, and a 50-root sparse battery) that
 failed to refute the claim. The floor battery's never-binds note:
 the primary battery verifies arrival mechanics and even-root
 coverage below the floor's bite threshold (demand < 1 until
-x/m' ~ 5.6e7 -- the bite lives with L148); the campaign's harness,
+x/m' ~ 5.6e7 -- the bite lives with L148); the review's harness,
 preserved verbatim as
 [[theory/g2_divergence/b1/L190_b_floor_theta3/evidence/verify/_index|verify]]
 evidence, certifies that threshold two-sided. The L105 Cap-2

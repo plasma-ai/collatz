@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent checks: WINDOW-FLOOR reach, re-derived.
 
-Written cold at the CONVERGE seat. Every check here is an INDEPENDENT
+Written cold from the stated rules. Every check here is an INDEPENDENT
 re-derivation from a stated rule, not a call into an ATTACK artifact:
 
   A. the reach table's crossing rule, re-derived with real big integers
@@ -28,7 +28,7 @@ from fractions import Fraction
 from math import comb, factorial
 
 BETA = Fraction(199, 200)          # dossier's recorded delta2
-BETA_IMPROVED = Fraction(139, 140)  # this seat's certified replacement
+BETA_IMPROVED = Fraction(139, 140)  # this check's certified replacement
 DELTA1 = Fraction(1, 20)
 out: dict[str, object] = {}
 

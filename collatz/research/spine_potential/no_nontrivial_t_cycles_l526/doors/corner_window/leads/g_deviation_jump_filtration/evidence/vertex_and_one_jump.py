@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""121.3 ATTACK evidence: vertex/fourth-crown/all-one-jump candidate proof.
+"""Vertex/fourth-crown/all-one-jump candidate proof: the author's evidence.
 
 This is a falsification engine, not a proof assistant.  It checks every
 finite arithmetic site in DERIVATION.md, independently encloses the corner
@@ -543,7 +543,6 @@ for row in analogue_rows:
                            {"representatives": reps})
 
 report = {
-    "stamp": "121.3",
     "outcome_cap": "Candidate proof",
     "corner": {
         "A": A, "K": K, "alpha": ALPHA, "beta": BETA, "c4": C4,

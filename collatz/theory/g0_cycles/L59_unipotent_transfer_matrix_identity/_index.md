@@ -101,12 +101,15 @@ commutative ring, and the group-ring transport is formal. The
 identity's value is wholly computational-structural; open questions
 live downstream, in what the residue distributions are used to
 exclude (L84, L85).
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 the strengthened induction checked line-by-line including the (0, k)
 base case, the pinned reindex probed symbolically, a formal
 polynomial-ring identity with a fresh variable per slot, and a fourth
 implementation of the matrix product over control primes with binomial
-checksums -- failed to refute the claim.
+checksums -- failed to refute the claim. No record of that
+verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the staircase's unipotent
@@ -122,7 +125,7 @@ L85).
 - [x] Proved over any commutative ring; the group-ring transport is
   formal and the O(nkp) census dynamic program is exact.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign failed to refute.
+  review failed to refute.
 - [x] Evidence green: DP versus full enumeration on the 45 rung-prime
   pairs of the reference range, a third implementation on small rungs,
   and the unpinned identity over Z with collision-free weights.

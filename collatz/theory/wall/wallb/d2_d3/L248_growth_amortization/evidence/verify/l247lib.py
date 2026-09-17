@@ -1,6 +1,6 @@
 """Shared exact-arithmetic core for the L247 attack legs.
 
-Fresh implementation written by the verify steward from the pinned claim
+Fresh implementation written by the reviewer from the pinned claim
 statement and proof (pin 516e138917a80a8d9eecd321dd40236f87efafa1).  The
 deterministic SEARCH POLICY constants (z0 = 2^60 + 6, ladder step
 ((2^60)//64//12)*12, greedy lowest-l bump with l <= 6, 64 ladder tries,

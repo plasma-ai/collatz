@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d1/L322_reentry_toll/evidence/verify
 desc: |
-  Second-route checks for L322 from the wall steward's adversarial
+  Second-route checks for L322 from the independent reviewer's adversarial
   adjudication, sharing no code with the primary: leg A reproduces
   all five acts with fresh machinery (TL0 widened to odd O = 3..45,
   TL1 sign law with rotation controls, TL2 ladder with the ride
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L322 with both handoff concerns confirmed as fidelity
 defects (depends_on omission of L260/L261, both consumed forms
 warranted as filed; the build_heads_p6 door desc caveat) -- the

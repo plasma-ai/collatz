@@ -412,7 +412,7 @@ def section_ep(binary_tau: int = 12, wide_tau: int = 7, wide_letter: int = 4) ->
             seen[key] = word
             repaired += 1
     return (
-        f"EP: gamma is a unit, the follower's endpoint realises it, and the "
+        f"EP: gamma is a unit, the follower's endpoint realizes it, and the "
         f"backward walk reconstructs every binary word (exhaustive, "
         f"tau<={binary_tau}); gamma_(1) = gamma_(3) = 2 collide, and "
         f"(gamma, excess pattern) is injective on all {repaired} words with "

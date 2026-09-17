@@ -8,7 +8,7 @@ three surfaces:
   with the same proposed head-free input tuple;
 * every first margin event and four following rows in the original
   unit-head-through-13-bits corpus;
-* a forward-from-event-state sweep at least as wide as the pool-7 verifier.
+* a forward-from-event-state sweep at least as wide as the earlier batch's verifier.
 
 Only Python integers and ``fractions.Fraction`` enter verdicts.  The output
 path is an argument so a verifier can rerun without overwriting this run.
@@ -209,7 +209,7 @@ def event_criterion(x: int, y: int) -> None:
 
 
 def threshold_and_gap_zero_checks() -> dict:
-    # The pool-7 abstract equality witness: it is not asserted realizable, but
+    # The earlier batch's abstract equality witness: it is not asserted realizable, but
     # it proves T1+T3 alone cannot yield a strict negative-arm threshold.
     eta_equal = (2 * Fraction(0) + 1 - p2(2)) / 3
     if eta_equal != -1:
@@ -264,7 +264,7 @@ def first_event_epoch(rows: list[tuple[int, int]]) -> int | None:
 
 
 def concrete_and_collision(mutate_omit_drop: bool) -> dict:
-    # The pool-7 counterexample.
+    # The earlier batch's counterexample.
     rows = trace(137, 2, 7)
     if first_event_epoch(rows) != 6:
         raise CheckFailure("h=137,l=2 first-event epoch changed")

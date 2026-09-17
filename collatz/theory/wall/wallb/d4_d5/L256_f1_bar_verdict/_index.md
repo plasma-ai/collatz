@@ -104,7 +104,7 @@ status: proved
 tier: 0
 depends_on: [L250, L252, L255]
 created: 2026-07-24T03:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/wall/wallb/d4_d5/L256_f1_bar_verdict
@@ -120,7 +120,7 @@ the pole choice at fixed integers.
 
 [[theory/wall/wallb/d4_d5/L256_f1_bar_verdict/evidence/_index|evidence/]]: Machine evidence for L256: the fenced cycle harvest with the
 exact q = 3 populations and verdict histogram; F1-B/F1-COH on
-1210 pooled blocks and 12240 sub-segment windows; the 17-cycle
+1210 batch blocks and 12240 sub-segment windows; the 17-cycle
 centerpiece and mu-image batteries; the six class kills with the
 360/1024/1976 BSD census and 41/41 skeleton portability; the
 corrected-floor citation check; the 144-window mechanical gate.

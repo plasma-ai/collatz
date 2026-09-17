@@ -26,7 +26,7 @@ predecessor even though it cannot continue the inverse unit-child tree.
 
 The resulting cap-one sources lie in `[X,32X)`. Their source-times-weight
 bound retains the incoming owner and weight. This supplies neither terminal
-mass positivity nor the frozen-owner source-fibre count adapter.
+mass positivity nor the frozen-owner source-fiber count adapter.
 -/
 
 namespace Collatz.L715.ND.PositiveDensity
@@ -223,7 +223,7 @@ abbrev FullTerminalIncidence
 
 /-- **LITERAL FULL TERMINAL PHYSICAL CONSUMER.** Each native cap-one
 terminal source is successful with the same fixed clock and lies in
-`[X,32X)`. This is not a terminal mass estimate or a source-fibre quotient. -/
+`[X,32X)`. This is not a terminal mass estimate or a source-fiber quotient. -/
 theorem fullTerminal_source_mem_target_and_window
     (U : NDGeom2ShiftedWideSymmetricRootSideUniformFloorState)
     (X : ℝ) (hX : 0 < X)

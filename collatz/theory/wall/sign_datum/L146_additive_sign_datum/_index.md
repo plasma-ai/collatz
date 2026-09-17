@@ -333,7 +333,7 @@ consumption in exactly this claim's truth-flip sense]].
 elementary integer arithmetic; no in-tree claim is load-bearing (the q = 3
 shortcut specialization of P3 is the orbit-affine form long used by the cycle
 program, L2, cited for orientation only). Tier 1. Holding at tier 1: an
-independent fresh-context refutation campaign pressed two attack legs without
+independent fresh-context refutation review pressed two attack legs without
 refutation — a symbolic re-derivation treating the chain root as an
 indeterminate, under which the P3 display and the P2 cleared law vanish
 identically in Q(t) for every exponent word in the boxes r <= 4 with sigma <= 8
@@ -345,12 +345,12 @@ a bounded-window control flips), that rho is STRUCTURALLY c-free (the display
 defect is exactly linear in a symbolic c with zero constant term, all 2^10
 words), and that on matched cylinder pairs past the filed fence the rho trace is
 bit-identical while three independent channels recover c exactly at scale. The
-campaign's clause-by-clause kernel fidelity audit found the statement matches
+review's clause-by-clause kernel fidelity audit found the statement matches
 the proof's delivery: the (III) placements are labeled definition/conjecture
 only, Lemma D carries the one-sentence soundness form, and the interpreted-c
-fence declares the stronger sign-blind-barred reading FALSE as filed. Campaign
+fence declares the stronger sign-blind-barred reading FALSE as filed. Review
 precision folded where it bites: the evidence page states the exact stratum its
-enumerator generates, and the campaign's full-scope P2 box — both root parities
+enumerator generates, and the review's full-scope P2 box — both root parities
 and sigma_0 = 0, the page's own coverage gap — is preserved runnable as
 [evidence/verify/main.py](evidence/verify/main.py) together with the
 matched-pair and three-channel legs. The (III) clause's sign-blind-provability
@@ -366,10 +366,10 @@ risk, both open.
 - [x] Proved and holding at tier 1: the three presentations proved
   one exact object (Proposition 1), the consumption criterion,
   Lemma D with the interpreted-c fence, and the atom-classified
-  attribution; a fresh-context campaign pressed two attack legs
+  attribution; a fresh-context review pressed two attack legs
   without refutation and audited kernel fidelity clause by clause.
 - [x] Machine evidence green in quick and full modes, with the
-  campaign's full-scope P2 box and matched-pair/three-channel legs
+  review's full-scope P2 box and matched-pair/three-channel legs
   preserved runnable as a second route.
 - [ ]
   [[research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation/_index|port_depth_separation]]

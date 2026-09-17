@@ -9,6 +9,8 @@ desc: |
   (154,477 checks) and nw_echo_battery_settlement.py (534,488
   checks, a third renewal-law implementation). Stdlib
   integers/fractions only; every leg exits 0 from this directory.
+tags: []
+sources: []
 created: 2026-08-01T06:45:00Z
 updated: 2026-09-05T00:54:50Z
 ---

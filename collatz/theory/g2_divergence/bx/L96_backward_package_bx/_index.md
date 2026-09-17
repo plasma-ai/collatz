@@ -169,7 +169,7 @@ source treatment. The dependency edges
 enrich the old row's bare dependency note: all three are load-bearing
 in the statement as filed, and the edges record that honestly. The
 claim holds at tier 1: an independent fresh-context refutation
-campaign -- the filed statement matched clause by clause to the
+review -- the filed statement matched clause by clause to the
 post-restoration row of record, the proof re-derived hostilely
 (Lemmas A/B/G/S, Theorem D's three injections including the window
 arithmetic and the enabled-class bijection count, the M+ threshold

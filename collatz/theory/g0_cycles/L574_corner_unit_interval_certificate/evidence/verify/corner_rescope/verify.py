@@ -718,9 +718,9 @@ def main() -> int:
         )
 
     audit.finish()
-    print("L574 POOL-4 BATTERY: ALL REAL LEGS PASS")
+    print("L574 INDEPENDENT BATTERY: ALL REAL LEGS PASS")
     if args.controls:
-        print("L574 POOL-4 BATTERY: ALL PLANTED CONTROLS FLIPPED")
+        print("L574 INDEPENDENT BATTERY: ALL PLANTED CONTROLS FLIPPED")
     return 0
 
 

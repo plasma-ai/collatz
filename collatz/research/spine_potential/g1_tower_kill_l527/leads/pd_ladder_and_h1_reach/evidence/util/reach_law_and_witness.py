@@ -13,7 +13,7 @@ A. THE PD LADDER (reach law).  For a parity word with depth profile v_k and
    comparison.
 
 B. THE W-STAR WITNESS.  An explicit word in DIV* + H1 whose height is
-   provably polynomial -- the sub-class the 1.13 attack's P2 left open.
+   provably polynomial -- the sub-class the attack's P2 left open.
 
        super-block i:  1^{D_i} 0 (1 0 0)^{m_i}
        D_i = ceil(log2(i+2)) + 20

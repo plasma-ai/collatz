@@ -16,7 +16,6 @@ from pathlib import Path
 from typing import Callable, Iterable, Sequence
 
 
-STAMP = "138.2"
 
 
 class CheckFailure(AssertionError):
@@ -514,11 +513,11 @@ def main() -> int:
         lines = run()
     except Exception as exc:
         args.output.write_text(
-            f"{STAMP}\nCONFINEMENT DIGIT DRIVER FAIL\n{type(exc).__name__}: {exc}\n",
+            f"CONFINEMENT DIGIT DRIVER FAIL\n{type(exc).__name__}: {exc}\n",
             encoding="utf-8",
         )
         raise
-    args.output.write_text(STAMP + "\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    args.output.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return 0
 
 

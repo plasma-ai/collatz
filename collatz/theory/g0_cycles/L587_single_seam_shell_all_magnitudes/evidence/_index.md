@@ -36,7 +36,7 @@ legs, each with a planted flipping control.
 
 `main.py` is an aggregating entry point (multi-probe shape): it runs
 `cover/main.py` and `mag2_census/main.py` and fails if either fails. Both
-probes are self-contained standard-library/_index.md drivers in exact integer
+probes are self-contained standard library drivers in exact integer
 arithmetic.
 
 - **`cover/`** exhausts every absolute cyclic seam (wrap included) and both

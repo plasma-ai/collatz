@@ -108,7 +108,7 @@ floor. Runtime a few seconds.
 
 **Standing.** The conditional implication is proved (the derivation is
 elementary given the pins). Holding at tier 1: an independent
-fresh-context refutation campaign —
+fresh-context refutation review —
 exact re-derivation of the bridge arithmetic (margin exactly 4/3), a
 continued-fraction mechanism probe reproducing the K-threshold 1.375e11 as
 the convergent denominator 137528045312 together with the stall integers,
@@ -130,7 +130,9 @@ merely cited. The charter-map form of the floor is not a second
 computation but a transfer:
 [[theory/g0_cycles/L1_cycle_bijection/_index|L1's odd-element-preserving
 bijection]] carries the odd-element bound between the shortcut and
-charter conventions verbatim.
+charter conventions verbatim. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 **Literature.** [[library/hercher_2023_no_mcycles_91/_index|The cycles shelf's
 Hercher 2023 card grounds both named Hercher inputs -- Corollary 29,

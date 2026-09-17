@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/mag2_direct.py|mag2_direct.py]]: ...
 
-[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/pool8_lot2/_index|pool8_lot2/]]: Independent repaired-dossier verification harness for L587: author-aggregate rerun with byte-preservation of
+[[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/verify/repaired_dossier_harness/_index|repaired_dossier_harness/]]: Independent repaired-dossier verification harness for L587: author-aggregate rerun with byte-preservation of
 all 14 committed outputs, page-coupled audits of the two
 still-contradictory dossier surfaces, a frozen-history scope check,
 and a disjoint 466,572-configuration integer-only reproduction.
@@ -34,7 +34,7 @@ exclusion survived. Six planted controls must flip.
 
 ***
 
-Three-leg harness by the independent verification node.
+Three-leg harness by the independent reviewer.
 The report records its frozen subject, mathematical assessment, and
 verdict-flipping controls. It is the verifier's document, edited in
 place under convention 9, keeping its subject revision, paths, scope,

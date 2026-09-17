@@ -16,7 +16,7 @@ updated: 2026-09-04T06:53:36Z
 
 ***
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|hare_morris_sidorov_theys_2011_finiteness_counterexample]]
 - [[library/jenkinson_2019_ergodic_optimization/_index|jenkinson_2019_ergodic_optimization]]

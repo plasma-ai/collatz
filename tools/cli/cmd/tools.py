@@ -76,9 +76,11 @@ def ledger(app: typer.Typer) -> typer.Typer:
         with the exact statement) and `standing.md` (the compact
         standing table) -- preserving each existing file's frontmatter
         and naming each view written. An empty corpus yields valid
-        empty views. With --check, reports each stale view without
-        writing; scripts should branch on the exit code (0 current, 1
-        stale).
+        empty views. Malformed claim frontmatter, a claim-shaped folder
+        outside a legal claim home, or one without an `_index.md` fails
+        the run, naming every offending folder. With --check, reports
+        each stale view without writing; scripts should branch on the
+        exit code (0 current, 1 stale).
         """
         # resolve the math root
         root = _resolve_math_root(path)
@@ -164,8 +166,9 @@ def display_gate(app: typer.Typer) -> typer.Typer:
         Recursively scans every `.md` and `.py` file under `collatz/`,
         reports each parsed rational display with its original source
         line and exact direction, and verifies the registered repaired
-        and irrational sites. Exit 0 means every display is honest and
-        every required site remains present and visible to the parser.
+        and irrational sites. Exit 0 means the rational checks pass and
+        the registered sites remain present; exponent expressions and
+        unregistered irrational displays are outside this coverage.
         """
         # resolve the repository root
         if path:
@@ -205,7 +208,7 @@ def gate(app: typer.Typer) -> typer.Typer:
     path = typer.Option(None, '--path', help=path_help)
     # lean flag
     lean_help = (
-        'Run the heavy Lean legs (build + audit + refusal-test stamp) and refresh their'
+        'Run the heavy Lean legs (build + audit + self-test stamp) and refresh their'
         ' validated-tree receipt (mutex with --lean-if-changed).'
     )
     lean = typer.Option(False, '--lean', help=lean_help)
@@ -422,7 +425,8 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
         while runtime state cannot. Clean contribution branches may
         be pushed. The guard checks each tip's tree, not its history.
         In a linked worktree the hook lands in the
-        clone's shared common git directory, guarding every checkout.
+        clone's shared common git directory, guarding every checkout;
+        the path printed is the hook's resolved location.
         Re-running is idempotent: the installer overwrites only its
         own hook and refuses to clobber a pre-push hook it did not
         write.
@@ -434,12 +438,12 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
             root = pathlib.Path.cwd()
         if not root.is_dir():
             raise NotADirectoryError(f'No repository at: {root}')
-        # install the pre-push backstop
-        changed = tools.core.hooks.install_pre_push(root)
+        # install the pre-push backstop, naming the hook where it landed
+        hook, changed = tools.core.hooks.install_pre_push(root)
         if changed:
-            typer.echo('Wrote .git/hooks/pre-push.')
+            typer.echo(f'Wrote {hook}.')
         else:
-            typer.echo('.git/hooks/pre-push is up to date.')
+            typer.echo(f'{hook} is up to date.')
 
     return app
 

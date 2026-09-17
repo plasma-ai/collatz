@@ -64,7 +64,7 @@ covers the discharge, telescope, and family legs: the `L325`(e) ledger
 identity and tame-value bound on honest prefixes, the `W`-tame/`R_p`
 dictionary, `L379`'s per-hop bracket with the exact product bound
 `P_N <= 1/(1 - sum u)`, and the greedy band on a ladder of targets straddling
-`c = 1`. Standard library/_index.md only; every family carries a firing mutation, and
+`c = 1`. Standard library only; every family carries a firing mutation, and
 the certificate-redundancy identity `alpha + beta = log_2(3/2)` is checked
 exactly. The error-upgrade mutation is verdict-bearing: at the documented
 defaults it must fire exactly `240 - 8 = 232` times.

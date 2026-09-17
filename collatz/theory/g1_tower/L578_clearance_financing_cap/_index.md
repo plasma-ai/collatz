@@ -148,7 +148,7 @@ to N = 200.
 ## Current standing
 
 Proved, tier 1 — the repaired pinned statement survived an independent
-fresh-context adversarial verification charged to refute it: the pooled
+fresh-context adversarial verification charged to refute it: the batch
 post-repair verification (L600, L601, L599, L428, then L578, L579, L580),
 an isolated fresh-context pass reading only bytes at pin
 `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
@@ -159,7 +159,7 @@ to that pin at booking. The tier is asserted on that independent pass,
 never by the author.
 
 Earlier standing, kept for the record: author-recorded; walked and
-re-derived on two independent same-chain implementations. The pooled
+re-derived on two independent same-chain implementations. The batch
 independent verification pass
 adjudicated the pre-repair package refuted-as-stated on its
 evidence-coverage surface alone: the harness's eq21 pinch leg was
@@ -206,10 +206,10 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   lead.
 - [x] The evidence-coverage repair: the eq21 pinch leg checks the actual
   clause-(c) consequence and is exit-determining (the decorative bypass and
-  reversed c_6 factor the pooled pass refuted are gone).
+  reversed c_6 factor the batch pass refuted are gone).
 - [x] Independent fresh-context verification of the repaired package:
-  refutation-failed under the post-repair pooled verification's isolated
-  blind pass at pin `751891a6` (the pre-repair package's pooled pass had
+  refutation-failed under the post-repair batch verification's isolated
+  blind pass at pin `751891a6` (the pre-repair package's batch pass had
   returned refuted-as-stated on the evidence-coverage surface only;
   clauses (a)–(f) survived it); tier 1 asserted on that pass.
 - [ ] Spend the budget against the surviving face: the density-adequate

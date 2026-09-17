@@ -1,13 +1,14 @@
 """Evidence entry point for L691 (the exact keyhole ladder optimum).
 
-The claim's machine checks are the rigidity lead's Question-3 certificates;
+The claim's machine checks are the L690 derivation's Question-3
+certificates, under
+collatz/theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/;
 this dispatcher runs them in place, with real exit codes:
 
-  keyhole_ladder_rigidity/evidence/question3_sharp.py          the L*
-      optimum and the anchor-free closed form, exhaustive at the stated
-      moduli, spine containment printed row by row;
-  keyhole_ladder_rigidity/evidence/question3_impossibility.py  the
-      impossibility census behind clause (i).
+  question3_sharp.py          the L* optimum and the anchor-free closed
+      form, exhaustive at the stated moduli, spine containment printed
+      row by row;
+  question3_impossibility.py  the impossibility census behind clause (i).
 
 Exits 0 iff both exit 0.  Stdlib only; exact integers.
 """
@@ -33,7 +34,7 @@ def main() -> int:
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE="1")
     failed = []
     for name in ("question3_sharp.py", "question3_impossibility.py"):
-        print(f"== running keyhole_ladder_rigidity/evidence/{name} ==",
+        print(f"== running L690 derivation/evidence/{name} ==",
               flush=True)
         rc = subprocess.run([sys.executable, os.path.join(lead, name)],
                             cwd=lead, env=env).returncode

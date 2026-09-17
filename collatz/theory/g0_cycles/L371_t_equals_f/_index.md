@@ -169,14 +169,17 @@ the default full run (the K <= 10^5 sweep and K <= 60 all-A reduction audit).
 [_proof.md](_proof.md) and re-verified green here. The strip closure is
 triply redundant by design -- a size argument, a word-geometry seal, and
 portable per-cell integer certificates. Holding at tier 1: an
-independent fresh-context refutation campaign -- the T/F identities
+independent fresh-context refutation review -- the T/F identities
 re-derived exactly with the strict gap, the two-word spectrum exhausted
 on small cells, the clause-(iii) exceptions shown inhabited and complete
 in both signs, E*(m, K) brute-forced, the L328 split checked honest
 (K* = 99, the K <= 1e5 sweep certified), all nine corner/spine/q_45
 residues with ord = 40609 and the b1 ladder reproduced exactly, and all
 three 17218217 modexp residues recomputed to a match, with both evidence
-modes exit 0 -- failed to refute the claim.
+modes exit 0 -- failed to refute the claim. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or
+the tier is revised.
 
 **Estate note.** The old corpus's registry row L360 (the N5 modexp
 bridge at block granularity) is absorbed by this page's content, as is

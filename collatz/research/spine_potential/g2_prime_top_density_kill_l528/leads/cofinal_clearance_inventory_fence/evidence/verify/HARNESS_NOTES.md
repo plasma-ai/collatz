@@ -1,9 +1,9 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/HARNESS_NOTES
-title: Independent leg (the pooled report's Lot 3)
+title: Independent leg (the batch report's Subject 3)
 desc: |
   How to run the structurally disjoint verification leg
-  (verify_lot3.py) and what it does differently from the frozen
+  (verify_inventory_fence.py) and what it does differently from the frozen
   driver — exhaustive two-macro enumeration, global anchor ranking by
   the positional score S = 3d - 2p, terminal-dominance certification
   before any finite maximum, parameterized mutation witnesses, exact
@@ -15,12 +15,12 @@ created: 2026-07-30T13:34:09Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Independent leg (the pooled report's Lot 3)
+# Independent leg (the batch report's Subject 3)
 
 Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/verify_lot3.py
+python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/verify_inventory_fence.py
 ```
 
 This is an exact-integer, structurally disjoint reproduction.  The frozen
@@ -41,3 +41,13 @@ first 20 blocks `K_n=n+1` convict a `1/10` selected-density floor,
 `P(K,G)=(64,1)` convicts a skipped-clearance cap of 100, and the constructed
 target sequence `+1,-2,+3,-4,...` convicts one-sided slope monotonicity.
 
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`verify_lot3.py` as `verify_inventory_fence.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.
+
+Preserved labels. `verify_inventory_fence.py` keeps the verifier's batch label
+('Lot 3') in its module docstring and its final PASS line; under the
+preserved-labels rule of `wiki/math_authoring.md`, labels inside frozen legs are
+kept and noted here rather than rewritten.

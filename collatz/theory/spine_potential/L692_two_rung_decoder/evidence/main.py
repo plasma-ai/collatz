@@ -1,16 +1,17 @@
 """Evidence entry point for L692 (the sharp two-rung decoder).
 
-The claim's machine checks are the shell-rendering lead's decoder
-certificates; this dispatcher runs them in place, with real exit codes:
+The claim's machine checks are the decoder certificates of this claim's
+derivation, under
+collatz/theory/spine_potential/L692_two_rung_decoder/derivation/evidence/;
+this dispatcher runs them in place, with real exit codes:
 
-  keyhole_shell_rendering/evidence/renderings_main.py           the decoder
-      partition rows across the pinned spine list, exhaustive at the
-      stated heights, plus the rendering rows that consume them;
-  keyhole_shell_rendering/evidence/renderings_independent.py    the
-      separately implemented replay;
-  keyhole_shell_rendering/evidence/renderings_mutations.py      and
-  keyhole_shell_rendering/evidence/renderings_independent_mutations.py
-      the two planted-mutation audits, which must fail closed.
+  renderings_main.py                   the decoder partition rows across
+      the pinned spine list, exhaustive at the stated heights, plus the
+      rendering rows that consume them;
+  renderings_independent.py            the separately implemented replay;
+  renderings_mutations.py              and
+  renderings_independent_mutations.py  the two planted-mutation audits,
+      which must fail closed.
 
 Exits 0 iff all four exit 0.  Stdlib only; exact integers.
 """
@@ -38,7 +39,7 @@ def main() -> int:
     for name in ("renderings_main.py", "renderings_independent.py",
                  "renderings_mutations.py",
                  "renderings_independent_mutations.py"):
-        print(f"== running keyhole_shell_rendering/evidence/{name} ==",
+        print(f"== running derivation/evidence/{name} ==",
               flush=True)
         rc = subprocess.run([sys.executable, os.path.join(lead, name)],
                             cwd=lead, env=env).returncode

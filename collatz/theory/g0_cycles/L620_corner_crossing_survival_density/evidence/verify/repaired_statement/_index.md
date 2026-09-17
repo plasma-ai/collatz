@@ -75,7 +75,7 @@ changes: its subject block cites the reviewed revision and repository paths
 in place of a per-file byte list; references to the examiner's delivery
 package, its inventory and its captured outputs are dropped, since the filing
 retains the subject by revision and re-executes every program; and the
-runtime branch and session names are replaced by the revision they resolved
+runtime branch and context names are replaced by the revision they resolved
 to. The examiner's delivery note recorded that the keeper reached its
 delivered form after two reviewer-side corrections that never concerned the
 subject, and that the full keeper ran in about 32 s. The examiner's

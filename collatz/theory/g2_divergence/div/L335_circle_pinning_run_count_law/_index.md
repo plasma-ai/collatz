@@ -248,7 +248,7 @@ widens the hover-kill criterion to any beta < 1]].
 is re-derived here in full; the statement matches the registry row
 of record for L335 with its riders kept.
 
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 the statement compared clause-for-clause against the row AND the canonical
 source section (all display constants exact: the gap, the seven exception
 points, the tail closed forms, all four delta' values, the 13/12 certificate,
@@ -268,7 +268,7 @@ law brute-forced on blocks outside the filed scan (j = 13, 14), a fresh
 true witnesses (the attack's lone probe failure was the verifier's own
 unconditional misreading of the in-block dichotomy fence, corrected on its side
 and recorded as confirmation that the fence is load-bearing) -- failed to refute
-the claim, with zero precision findings. The campaign's harness is preserved
+the claim, with zero precision findings. The review's harness is preserved
 verbatim as
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify]]
 evidence.

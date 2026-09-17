@@ -372,4 +372,9 @@ one L494 names.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The models_computation collection approaches the iteration through machine
+models: tag systems and transducer rederivations, exact regularity of the
+level-k dip sets, definability limits for certificate languages and
+sign-blindness falsifiers on the 3n-1 cousin rig. Its live doors are the
+carry-atom converse, the bounded-excess window frontier and exact non-regularity
+tools.

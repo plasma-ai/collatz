@@ -6,9 +6,11 @@ desc: |
   enumeration is the proof. Extending complete closure to general
   (K, m) needs strong connectivity of the K-window transition
   digraph on Z/2^m in general — unclaimed here.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T03:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/wall/wallb/d2_d3/s3_confrontation_l203/doors/general_km_connectivity

@@ -148,7 +148,7 @@ the chain-constant machinery of the anchored-ray family]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md). The claim holds at tier 1: an independent
-fresh-context refutation campaign --
+fresh-context refutation review --
 the filed statement diffed against the registry row of record (every
 row element carried, including the audit-sourced silent-zero case at
 m = 5, j = 2 and the named open item), every load-bearing step
@@ -169,7 +169,7 @@ claim. One precision finding was folded here: statement (d)'s
 full-claimed-range direct re-verification is discharged jointly by the primary
 [[theory/g2_divergence/c1/L106_deviation_cell_derivation/evidence/_index|evidence]]
 (direct leg at l <= 14, honestly documented there) and the
-second-route harness preserved from the campaign (the full-range
+second-route harness preserved from the review (the full-range
 direct leg at l = 15..20 plus the fresh-m sweep).
 
 ## Roadmap

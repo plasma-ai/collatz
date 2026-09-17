@@ -15,7 +15,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 
 
-/-! Exact UNIT-supported averaging chooses a NEW bounded favourable seed.
+/-! Exact UNIT-supported averaging chooses a NEW bounded favorable seed.
 The physical weights and the original full-history mark are not conditioned. -/
 
 namespace Collatz.L715.ND.PositiveDensity

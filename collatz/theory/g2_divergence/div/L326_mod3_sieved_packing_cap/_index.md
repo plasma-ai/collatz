@@ -148,7 +148,7 @@ windows ninth-power expensive]].
 [_proof.md](_proof.md), with the doubling-price scope repair and the
 in-vivo corollary's relocation to evidence declared in the statement
 notes above. The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement matched to the row of record
+refutation review -- the statement matched to the row of record
 including the repaired ">= 41" window scope, the free-packing/
 orbit-realizable separation, and the relocated sixth corollary;
 every load-bearing step re-derived hostilely (the m_i/m'_i closed
@@ -167,11 +167,11 @@ brackets closing the ~1.1e-4 relative slack where a violation could
 have hidden, and a real-orbit window hunt -- all 14,681 maximal
 all->=41 windows over odd seeds below 60000 obey the ninth-power
 window cap, none violating the at-most-one-3-multiple hypothesis in
-vivo) -- failed to refute the claim. The campaign's
+vivo) -- failed to refute the claim. The review's
 evidence-tightness finding is folded in [evidence/](evidence/) as it stands:
 the cap legs now verify against the certified lower brackets
 (e_lo and 5389/5000 <= e^{3/40}), so the filed inequalities hold
-with genuine margin rather than up to bracket slack. The campaign's
+with genuine margin rather than up to bracket slack. The review's
 harness is preserved verbatim as
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|verify]]
 evidence.

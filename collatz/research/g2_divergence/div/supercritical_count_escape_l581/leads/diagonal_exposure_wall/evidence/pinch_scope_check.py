@@ -105,7 +105,6 @@ def main() -> int:
     assert all(row["Delta_plus"] == 0 for row in rows)
 
     payload = {
-        "iteration": "4.8",
         "arithmetic": "exact Python integers",
         "claim_refuted": (
             "unqualified Statement C sentence Z^+[a,a+d_a) >= 1 for every "

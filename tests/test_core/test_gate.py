@@ -12,7 +12,7 @@ import pytest
 
 import tools.core.gate
 from tools.core.gate import run_gate
-from tools.core.ledger import write_ledger
+from tools.core.ledger import write_views
 
 from .._helpers import run_git, write_claim, write_page
 
@@ -173,7 +173,7 @@ def lean_repo(tmp_path: pathlib.Path) -> pathlib.Path:
     # a current math tree beside a small lean project with its manifest
     root = tmp_path / 'repo'
     write_claim(root / 'collatz', 'wall', 1, 'first')
-    write_ledger(root / 'collatz')
+    write_views(root / 'collatz')
     write_page(root / '.gitignore', '.lake/', '*.log')
     _lean_project(root)
     # commit everything trackable
@@ -189,7 +189,7 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     """Test that a healthy tree passes, skipped legs reported visibly."""
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     write_page(tmp_path / 'wiki' / 'anatomy.md', '# anatomy')
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].state == 'PASS'
@@ -289,14 +289,14 @@ def test_gate_fails_on_a_stale_ledger_leg(
 ) -> None:
     """Test that a stale generated view fails its leg, named."""
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     write_claim(tmp_path / 'collatz', 'wall', 2, 'second')  # both views now stale
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].failed
     assert 'stale: lemmas.md, standing.md' in by_name['ledger --check'].detail
     # a hand-edited standing view alone fails the leg by its name alone
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     standing = tmp_path / 'collatz' / 'standing.md'
     standing.write_text(
         standing.read_text(encoding='utf-8') + 'hand edit\n', encoding='utf-8'
@@ -391,7 +391,7 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     flags run the legs and neither writes a receipt.
     """
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     _lean_project(tmp_path)
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
@@ -441,7 +441,7 @@ def test_untrackable_lean_tree_runs_the_legs_and_states_why(
     # a committed checkout whose entire lean/ project is ignored
     root = tmp_path / 'repo'
     write_claim(root / 'collatz', 'wall', 1, 'first')
-    write_ledger(root / 'collatz')
+    write_views(root / 'collatz')
     write_page(root / '.gitignore', 'lean/')
     _lean_project(root)
     run_git(root, 'init', '-q', '-b', 'main')
@@ -487,6 +487,13 @@ def test_precommit_covers_all_existing_working_files(
     (tmp_path / 'deleted.py').unlink()
     write_page(tmp_path / 'ignored.py', 'pass')
     expected = {'.pre-commit-config.yaml', '.gitignore', 'existing.py'}
+    # the configuration excludes collatz/ whole and lean/ apart from its
+    # scripts/ shell scripts, so only those reach the hooks
+    write_page(tmp_path / 'collatz' / 'theory' / 'note.md', '# note')
+    write_page(tmp_path / 'lean' / 'Collatz' / 'Basic.lean', '-- lean')
+    write_page(tmp_path / 'lean' / 'scripts' / 'README.md', '# scripts')
+    write_page(tmp_path / 'lean' / 'scripts' / 'gate.sh', '#!/usr/bin/env bash')
+    expected.add('lean/scripts/gate.sh')
     for index in range(205):
         name = f'scripts/helper_{index:03d}.py'
         write_page(tmp_path / name, 'pass')
@@ -830,7 +837,7 @@ def test_cold_lake_cache_fails_before_any_build(
 ) -> None:
     """Test that due Lean legs fail on a cold lean/.lake cache instead of building."""
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     write_page(tmp_path / 'lean' / 'lakefile.toml', 'name = "collatz"')
     legs = run_gate(
         tmp_path, lean=flag == 'lean', lean_if_changed=flag == 'lean_if_changed'
@@ -846,7 +853,7 @@ def test_source_only_mathlib_checkout_is_a_cold_cache(
 ) -> None:
     """Test that a mathlib checkout without compiled objects still reads as cold."""
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     write_page(tmp_path / 'lean' / 'lakefile.toml', 'name = "collatz"')
     # lake fetched the dependency sources but built nothing
     write_page(

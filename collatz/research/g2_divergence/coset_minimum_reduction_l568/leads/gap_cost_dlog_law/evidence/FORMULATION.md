@@ -17,7 +17,7 @@ Original formulation, fixed before probing (verbatim):
 > (mod 8), and gap g pins d in one class mod 2^{g−2}; (iii) tame-anchor
 > deep-gap census as small-representative events at 2-power conductors
 > (L568's mirror), with a polylog zero-run hypothesis-FIT check against the
-> library/_index.md's BL96/PS rows — fit only, no analytic constant claimed.
+> library's BL96/PS rows — fit only, no analytic constant claimed.
 
 Sharpening actually tested:
 

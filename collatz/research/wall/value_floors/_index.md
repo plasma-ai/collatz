@@ -73,4 +73,8 @@ integral upper wall on L312's door.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The value_floors family gives exact lower bounds on the chain quantity rho read
+from entry data and from window or band data, each with a blind bar, an exact
+premium formula and constructive attainment. The entry-germ law is
+sign-covariant and the band floor one-sided; the live door is any reader above
+the mean-lag floor that the cone side leaves.

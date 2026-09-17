@@ -278,12 +278,13 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
         axiomSet := axiomSet.insert ax
     -- kernel dependencies: the claim namespaces the triple's closure reaches
     let depends := collectClaimDeps env oursSet id (decls.map (·.1))
-    -- Statement pretty-print under the pinned options.  The historical
-    -- fingerprint is intentionally retained byte-for-byte.  The additive
-    -- fingerprint delta-expands every definition in this claim's own
-    -- `Collatz.L<id>` namespace, recursively, before applying the same
-    -- pretty-printer and SHA-256.  Thus edits hidden behind named statement
-    -- parts move the new digest without churning the compatibility field.
+    -- Statement pretty-print under the pinned options, digested twice.
+    -- `sha256` digests the body as printed: a named-parts statement
+    -- renders as its part names, so an edit inside a part leaves it
+    -- unchanged.  `sha256Unfolded` first delta-expands every definition
+    -- in this claim's own `Collatz.L<id>` namespace, recursively, then
+    -- applies the same pretty-printer and SHA-256, so an edit inside a
+    -- named part moves it.
     let some stmtValue := stmtInfo.value?
       | failures := failures.push s!"{stmtName}: has no definition body"
         continue

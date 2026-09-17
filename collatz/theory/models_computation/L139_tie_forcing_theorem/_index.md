@@ -155,7 +155,7 @@ only Corollary MS load-bearing on any of them. The sign of the additive constant
 enters the mechanism exactly once (the -1 self-loop, Step 3 of the proof); for
 the 3n-1 rig's shortcut the self-loop sits at +1 and the identical argument runs
 with +1 in place of -1 — the evidence's sign probe pins this. Holding at tier 1:
-an independent fresh-context refutation campaign re-derived the full proof by
+an independent fresh-context refutation review re-derived the full proof by
 hand (the growth comparisons, the -1 self-loop degree kill's leading-coefficient
 argument, the flood, the CRT walk induction), ran its own walkthrough on 29
 moduli extending the committed 20-modulus grid (W up to 1024, odd parts up to
@@ -179,13 +179,15 @@ door; the naive strengthening "weak monotonicity forces all rates to zero" is
 walled at the
 [[research/models_computation/tie_forcing_theorem_l139/doors/collapse_all_rates/_index|collapse_all_rates]]
 door by the weakness example. No Lean declaration exists for this claim in this
-tree.
+tree. No record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved, self-contained elementary number theory (only
   Corollary MS consumes L138 and the tag-system context); holding at
-  tier 1 (independent fresh-context campaign: full hand
+  tier 1 (independent fresh-context review: full hand
   re-derivation, 29 off-grid moduli, downstream Corollary S audits,
   zero findings).
 - [x] Evidence green in quick and full modes, including the v_2-step

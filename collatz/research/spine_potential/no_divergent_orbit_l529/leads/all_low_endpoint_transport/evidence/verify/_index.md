@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify
@@ -15,9 +15,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/README|README]]: Frozen-pin candidate verdicts, surviving fragments, exact reruns, and
 mutation inputs for the preserved disjoint verification legs.
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/anchor_mantissa_counterexample.py|anchor_mantissa_counterexample.py]]: ...
+[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/alet_disjoint.py|alet_disjoint.py]]: ...
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/lot_d_disjoint.py|lot_d_disjoint.py]]: ...
+[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/anchor_mantissa_counterexample.py|anchor_mantissa_counterexample.py]]: ...
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/repro_disjoint.py|repro_disjoint.py]]: ...
 

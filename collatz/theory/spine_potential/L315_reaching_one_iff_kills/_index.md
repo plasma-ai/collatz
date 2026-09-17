@@ -4,7 +4,7 @@ desc: |
   L315 (reaching-one iff): the charter conjecture is equivalent to
   the conjunction of the three kills -- G0 (no nontrivial T-cycles,
   L526), G1 (tower kill, L527), and G2' (top-density kill, L528).
-  The campaign's three-front decomposition as one claim; the
+  The program's three-front decomposition as one claim; the
   equivalence is kernel-proved (`Collatz.L315.claim`, tier 2) while
   all four component targets stay open. Proved; map: C/T.
 tags: []
@@ -31,7 +31,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Significance.** This is the campaign's mission decomposition stated as a
+**Significance.** This is the program's mission decomposition stated as a
 single claim: the charter conjecture (Core's `CollatzConjectureC`) is
 equivalent to killing the three ways it could fail -- a nontrivial cycle
 ([[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]]), a divergent
@@ -75,7 +75,7 @@ relates -- the charter conjecture and the three kills -- all remain
 open; the tier is the equivalence's, never theirs.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
-frames this claim as the campaign's three-front decomposition: the
+frames this claim as the program's three-front decomposition: the
 kernel-proved equivalence binding the charter conjecture to the
 chapter's three kill shells, which stay open by design]].
 

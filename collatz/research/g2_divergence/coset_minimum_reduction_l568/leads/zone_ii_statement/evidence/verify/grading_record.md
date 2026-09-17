@@ -40,8 +40,8 @@ final printed inventory `ZONE-II VERIFIER HARNESS: PASS (15 corroborations,
 
 Parts (a)–(e) present per component C1–C7 (headings `C<n> (a) restatement`
 through `C<n> (e) dependency check`, verified against the committed report),
-with the header block, independence section (zero inbox arrivals,
-subscription table empty, merge-base unmoved at the pin), and the closing
+with the header block, independence section (no communication received,
+frozen source unmoved at the pin), and the closing
 verdict inventory (112 checklist verdicts). **Contract: PASS, all parts, no
 void.**
 
@@ -86,12 +86,11 @@ exit 1.
 - **Report reviewer:** the author-branch reviewer, the verifier's
   commissioner — contract graded PASS, per-component verdicts consumed
   at filed standing, the C4/C5 repair applied and re-verified as above.
-- **Independent countersign:** root reviewer — grading upheld. The root's independent
-  pass re-checked seed exclusion (blind refutation charge, no leaked
-  verdicts; sealed inbox, merge-base unmoved at the pin), re-graded the
-  report against the contract from its bytes, and re-tested the C4/C5
-  exhibit on a scratch copy of the live tree (clean run exits 0; the
-  verifier's exact `WITNESS[5]` mutation exits 1 with the certificate
-  failure surfaced — the repair holds as recorded above). Verdicts stand
-  as consumed at filed standing; this grading record does not authorize a
-  tier promotion.
+- **Independent countersign:** root reviewer — grading upheld. The root's
+  independent pass re-checked seed exclusion (blind refutation charge, no leaked
+  verdicts; no communication received, frozen source unmoved at the pin),
+  re-graded the report against the contract from its bytes, and re-tested the
+  C4/C5 exhibit on a scratch copy of the live tree (clean run exits 0; the
+  verifier's exact `WITNESS[5]` mutation exits 1 with the certificate failure
+  surfaced — the repair holds as recorded above). Verdicts stand as consumed at
+  filed standing; this grading record does not authorize a tier promotion.

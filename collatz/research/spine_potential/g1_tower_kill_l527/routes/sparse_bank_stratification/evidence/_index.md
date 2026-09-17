@@ -8,21 +8,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T04:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/evidence
 
 [[research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/_index|..]]
 
-[[research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/evidence/output.txt|output.txt]]: ...
-
 [[research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/evidence/probe.py|probe.py]]: ...
 
 ***
 
 `probe.py` (exact integer arithmetic throughout; `python3 probe.py`
-exits 0, output in `output.txt`):
+exits 0 and prints the report):
 
 - **PROBE 1 — the dictionary.** For seeds `n ∈ {7, 27, 703, 26623}` at
   120 letters: the cylinder identity `2^k·x_k = 3^{O_k}·n + C_k` holds

@@ -73,7 +73,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Status: open; tier 0 (author-recorded).** The unified statement of the
-campaign's three fronts, minted as the claim of record from the program
+program's three fronts, minted as the claim of record from the program
 statement
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole_iff_program]]
 (the L315 route that poses the keyhole iff and holds its decomposition,
@@ -250,7 +250,7 @@ argument states.
 ## The move this statement enables
 
 The program page argues, and this card carries, what one keyhole
-statement lets the campaign do that the three separate kills do not. The
+statement lets the program do that the three separate kills do not. The
 concrete move: past the pose, the three kills are prosecuted as (G0-K),
 (G1-K), (G2P-K) in one coordinate -- the single integrality predicate
 `EZ_Lambda`, at which the G0 corner-window bit, the G1 weld
@@ -359,7 +359,7 @@ not posed.
    the L693/L694 pairings
    ([[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]],
    [[theory/spine_potential/L694_bare_spine_composition/_index|L694]]) are gated
-   on the pooled verification of the keyhole package; the terminal
+   on the batch verification of the keyhole package; the terminal
    declaration owes its own non-author whole-statement fidelity. Only the
    recorded audit acts close this.
 4. **Ladder existence at candidate standing.** Clause (a) is a tier-0

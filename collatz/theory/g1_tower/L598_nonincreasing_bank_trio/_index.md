@@ -184,7 +184,7 @@ iterate clause `E⁴(99) = 6,627,434,399` is now gated, not just printed
 candidate-proof as the statement labels it. Tier stays 0 throughout on
 this row's own gates (NBT-Q's candidate-proof rung; no fresh pass on the
 repaired card since the pin-70354aa1 cycle's coverage repairs landed);
-the consumed L577 row is read live at tier 1 (the pooled
+the consumed L577 row is read live at tier 1 (the batch
 dependency-ordered verify pass ran and booked it). Nothing here
 promotes.
 
@@ -198,10 +198,10 @@ promotes.
   evidence-coverage defects repaired — fail-loud step cap, gated exact
   iterates).
 - [ ] NBT-Q's rung lift (the candidate-proof label is part of the
-  statement; lifting it is a statement change riding the pooled
+  statement; lifting it is a statement change riding the batch
   dependency-ordered verify pass with the consumed spine rows).
 
 **Next:**
 
-1. The pooled dependency-ordered verify pass over the consumed spine rows.
+1. The batch dependency-ordered verify pass over the consumed spine rows.
 2. NBT-Q's rung lift on the statement, once that pass lands.

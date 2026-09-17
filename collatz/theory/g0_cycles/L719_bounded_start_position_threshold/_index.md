@@ -108,10 +108,9 @@ finite-cylinder and coverage analysis]].
 **Provenance.** This claim retains the bounded-start supplement and its
 conditional consequences from
 [[research/g0_cycles/corner_slice_2e58_l369/doors/_index|the corner program's
-position-threshold calculation]], as recorded at source revision
-`8d714493ec1b39b6ef10576bd7e7ed0a4fa5709e`, in the section
-"A bounded-start supplement". The proof and all exact constants needed here
-are retained locally; no private replay record is a premise.
+position-threshold calculation]], in its section "A bounded-start
+supplement". The proof and all exact constants needed here are retained
+locally; no private replay record is a premise.
 
 **How to verify.** Read [_proof.md](_proof.md), including the use of positivity,
 the proper-prefix implication, and the equality case. The numerical depth and

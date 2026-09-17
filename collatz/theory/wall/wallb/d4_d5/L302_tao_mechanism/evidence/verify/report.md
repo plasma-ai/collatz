@@ -1,7 +1,7 @@
 ---
 name: theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report
 desc: |
-  Historical lot 6 of the six-lot verification on L302’s frozen
+  Historical subject 6 of the six-claim verification on L302’s frozen
   self-contained reconstruction and repointed supply, reproduced verbatim
   with its refuted-as-stated verdict, source boundaries, and unchanged
   stale-marker limitation.
@@ -13,29 +13,31 @@ updated: 2026-09-09T06:16:54Z
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report
 
-Retained lot 6 of the six-lot frozen-docket verification report. The
-original lot sections are reproduced below verbatim, including the original
-restatements, checklist, weakest steps, strongest attack, dependency check and
-verdict. Their scope remains the historical frozen subject.
+Retained subject 6 of the six-claim frozen-batch verification report. The
+original subject sections are reproduced below with the one substitution
+listed under Source, including the original restatements, checklist, weakest
+steps, strongest attack, dependency check and verdict. Their scope remains the
+historical frozen subject.
 
 **Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
 blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md`, the tracked
-runtime record of the independent verification node at that commit, removed
+runtime record of the independent reviewer at that commit, removed
 with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
 (2026-09-04). The original contains 1,258 lines and is read from the
 repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
 Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
-verification node and the root branch by role where the original named them,
+independent reviewer and the root branch by role where the original named them,
 drops the runtime-root prefix from the six harness commands, and omits the
 three SHA-256 values recorded in the Independence section; that verification
 home lists each difference from the original blob. Original lines 1096–1258
-are appended below without any substitution or reflow.
+are appended below without reflow and with one substitution: the six section
+headings name the subject as `Subject 6` where the original wrote `Lot 6`.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these
-historical lots and remain in the full retained report. The independence
+historical subjects and remain in the full retained report. The independence
 record describes the frozen extraction and the original verifier’s isolation;
 it is not an independence claim for this archival transcription. Historical
 harness commands are recorded source references, not new current-tree rerun
@@ -45,10 +47,11 @@ by this report-text filing.
 **Historical paths.** The original `math/` paths refer to the subject pin,
 not the present corpus layout. The report’s `harness/` and `tmp/execute/`
 references identify the original verifier estate. Current subject homes are
-provided for navigation; no original lot path or assessed subject is repointed.
+provided for navigation; no original subject path or assessed subject is
+repointed.
 
 **Attribution, as the report records it.** The header identifies the reviewer
-only as the independent verification node, by branch name, and the subject as
+only as the independent reviewer, by branch name, and the subject as
 the author branch at freeze, the subject pin below. Those are the historical
 identities retained here. This archival transcription supplies no new
 reviewer or grader, no new mathematical audit, and no tier assertion.
@@ -62,11 +65,11 @@ is [[theory/wall/wallb/d4_d5/L302_tao_mechanism/_index|L302’s mechanism card]]
 
 **Historical verdict.** **refuted-as-stated**, binding only to the frozen
 self-contained M1–M5 reconstruction and its repointed supply. It says nothing
-about the cited external paper. The lot’s surviving fragments and remaining
+about the cited external paper. The subject's surviving fragments and remaining
 gaps are retained below; this report-text filing does not lift L302’s stale
 marker or alter its warrant.
 
-## Lot 6 (L302) — restatement
+## Subject 6 (L302) — restatement
 
 Under Syracuse aggregation
 \[
@@ -91,7 +94,7 @@ finite-depth affine-collapse supply from the refuted predecessors onto L571(i),
 whose fence allows explicit finite windows but no infinite-horizon density
 claim.  The source fence forbids attributing this audit to the external paper.
 
-## Lot 6 (L302) — checklist
+## Subject 6 (L302) — checklist
 
 | Audit mode | Verdict |
 |---|---|
@@ -121,7 +124,7 @@ Adjacent disciplines:
   partial-sum formula.  Falsifying M4's sign-blindness or changing the actual
   drift equality leaves all five green.
 
-## Lot 6 (L302) — weakest steps
+## Subject 6 (L302) — weakest steps
 
 **1. M2's exact census.**  For fixed \(i\ge1\),
 \[
@@ -155,7 +158,7 @@ disclaims infinite-horizon density.  M4 supplies no quantified interface
 theorem closing that gap.  The proof therefore classifies a syntactic list of
 inputs rather than proving the required entailment.
 
-## Lot 6 (L302) — strongest attack
+## Subject 6 (L302) — strongest attack
 
 The strongest attack constructed an exact model of M4's declared interface
 that preserves every named marginal but distinguishes the signs.  Take two
@@ -190,7 +193,7 @@ The independent preserved harness
 The exact fragments survive, but the M3 equality, M4 entailment, and claimed
 whole-row self-containedness do not.
 
-## Lot 6 (L302) — dependency check
+## Subject 6 (L302) — dependency check
 
 At verdict filing, the live ledger reports:
 
@@ -221,7 +224,7 @@ L302's own stale tier-0 row is the subject, not a premise; its standing is
 exactly why this whole-row pass was commissioned.  L167 is upstream of the
 already-tier-1 L571 record and itself remains proved tier 1.
 
-## Lot 6 (L302) — verdict
+## Subject 6 (L302) — verdict
 
 **refuted-as-stated.**
 

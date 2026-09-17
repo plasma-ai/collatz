@@ -138,7 +138,7 @@ the column-opening trichotomy of
 dictionary into forward sign predictions — the m = 5 first-cell
 flip is derived, not observed.
 
-Holding at tier 1: an independent fresh-context refutation campaign — the filed
+Holding at tier 1: an independent fresh-context refutation review — the filed
 statement matched to the registry row in every load-bearing clause (the mixed
 congruence, the three formalisms, the boundary law, the window-congruence cells,
 the support thresholds, the 12 pinned cells, the count prefix, and the repaired
@@ -153,7 +153,7 @@ fourth-route attack — direct orbit iteration over all 2^l classes both signs, 
 formalism-free route none of the three filed formalisms take — reproducing the
 full l <= 22, j <= 8 table by brute force and pushing m = 5 beyond the evidence
 range to l = 12 (flip, silence, and the general-m support law all hold) — failed
-to refute the claim. The campaign's one hardening finding is applied at source
+to refute the claim. The review's one hardening finding is applied at source
 (the level sweep now asserts shift integrality, matching solve_state), and its
 orbit-iteration harness is preserved verbatim as
 [[theory/g2_divergence/realization/L131_joint_involution_statement/evidence/verify/_index|verify]]

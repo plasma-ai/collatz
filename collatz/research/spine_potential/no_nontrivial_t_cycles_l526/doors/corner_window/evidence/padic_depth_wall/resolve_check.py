@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""RESOLVE independent verification (fourth distinct implementation) -- 2.16.
+"""Independent verification of the 2-adic depth wall (fourth distinct implementation).
 
-Verifies every claim the 2.16 RESOLVE seat stands on, plus the seat's own new
+Verifies every claim the depth-wall page stands on, plus its own new
 covering theorem (R12).  Independence axes against the three prior engines
 (phase_reader.py; independent_check.py; converge_verify.py):
 

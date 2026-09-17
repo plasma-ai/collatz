@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Exact certification for the 61.6 CONVERGE new ground.
+"""Exact certification for the bare-spine derivation.
 
-Universal arguments live in ``../NEW_THEOREMS.md``.  This stdlib-only driver,
-written from the definitions and sharing no code with the ATTACK drivers,
-certifies:
+Universal arguments live in ``../_index.md``.  This stdlib-only driver,
+written from the definitions and sharing no code with the earlier probe
+drivers, certifies:
 
 * N1: the band-selected rung family L* is a cofinal admissible spine with
   Q_i == 6 at every rung, A strictly increasing with gaps >= 3, and (LC)
@@ -21,7 +21,7 @@ certifies:
 Exhaustive brute force is impossible on L* (its first rung already has
 A = 41), so the reading-vs-seed agreement here is SAMPLED and labeled as
 such; the exhaustive 2^19 agreement lives on the Stern--Brocot spine in the
-ATTACK evidence, and the universal statement is proved in NEW_THEOREMS.md.
+earlier probe evidence, and the universal statement is proved in ../_index.md.
 """
 
 from __future__ import annotations
@@ -406,7 +406,7 @@ def main() -> int:
             "samples_per_prefix": ns.samples,
             "reconstruction_scope": "SAMPLED on L* (A_1 = 41 forbids exhaustion); "
             "the exhaustive 2^19 agreement is on the Stern--Brocot spine in the "
-            "attack evidence; the universal statement is proved in NEW_THEOREMS.md",
+            "earlier probe evidence; the universal statement is proved in ../_index.md",
         },
         "hex_admissible_K": hex_k[:40],
         "spine": [list(r) for r in spine],

@@ -127,11 +127,14 @@ commutative ring through the group-ring reading. Open work lives
 downstream: short-window bounds for P_L(c) (the localized analytic
 gap above), and the two-shift refinement in
 [[theory/g0_cycles/L85_two_shift_normal_form/_index|L85]].
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 part (ii) re-derived by hand at k = 2, 3, the mirror form formalized
 blind from the statement alone, and the avoider criterion matched
 against brute force for every p < 200 and n in [2, 16] including the p =
-13 sharpness pair -- failed to refute the claim.
+13 sharpness pair -- failed to refute the claim. No record of that
+verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the rung-and-counting stratum: the staircase's ordered slot
@@ -144,7 +147,7 @@ excluding nothing itself]].
   inclusion-exclusion, valid over any commutative ring; machine
   evidence green with both avoider branches witnessed.
 - [x] Holding at tier 1: an independent fresh-context refutation
-  campaign (hand re-derivation at k = 2, 3, the mirror form formalized
+  review (hand re-derivation at k = 2, 3, the mirror form formalized
   blind, brute force for every p < 200) failed to refute.
 - [ ] The localized analytic gap: nontrivial bounds for P_L(c) with
   L << sqrt(p) — tight rungs have L <= n - 1 < 2k while p can be

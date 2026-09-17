@@ -31,7 +31,7 @@ content is tier-0 context, and nothing here asserts standing.
 cycle_root_effective_branch door]] faces part (c)'s B_div
 conditionality with three recorded routes, two of them hypothetical
 as written. Both hypotheticals exist in print, in one paper the
-library/_index.md already holds: David Applegate and Jeffrey C. Lagarias,
+library already holds: David Applegate and Jeffrey C. Lagarias,
 "Density bounds for the 3x+1 problem. I. Tree-search method",
 Mathematics of Computation 64(209) (1995) 411-426
 ([[library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf|the

@@ -29,11 +29,17 @@ verdict is on those authenticated bytes, not on later author repairs.
 The five-row table, corrected absorption, IDENT/local/tail, and gap-one corridor core was refutation-failed. This core reading does not upgrade the whole package and does not
 attach to later author repairs.
 
-The preserved exact leg is `wave7_verify_bundle.py`, copied into this in-tree keeper from
-the verifier report commit `61bdc604`. Representative reruns from the
+The preserved exact leg is `verify_bundle.py`, copied into this in-tree keeper
+from the verifier report commit `61bdc604`. Representative reruns from the
 repository root:
 
 ```sh
-PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/wave7_verify_bundle.py --depth 24
-! PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/wave7_verify_bundle.py --depth 24 --accept-lock-as-positive
+PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/verify_bundle.py --depth 24
+! PYTHONDONTWRITEBYTECODE=1 python3 collatz/research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/verify_bundle.py --depth 24 --accept-lock-as-positive
 ```
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`wave7_verify_bundle.py` as `verify_bundle.py`, `../wave7_repair_guard.py` as
+`../repair_guard.py`. This is path maintenance only, recorded in Git; no check,
+datum or verdict was edited.

@@ -95,7 +95,7 @@ theorem
 abbrev NDGeom2RootSideUnitDigit :=
   {u : ZMod (3 ^ 1) // IsUnit u}
 
-/-- One word in a fixed resolved unit-child fibre. -/
+/-- One word in a fixed resolved unit-child fiber. -/
 abbrev NDGeom2ShiftedWideSymmetricRootSideUnitChildWord
     (root b a K : ℕ)
     (s : NDGeom2ShiftedWideSymmetricBoundedOvershootDepth b)

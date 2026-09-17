@@ -253,7 +253,6 @@ def main() -> int:
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     result = {
-        "stamp": "3.14",
         "implementation": "direct T iteration; no primary-checker import",
         "arithmetic": "exact integers and fractions; no floating point",
         "python": platform.python_version(),

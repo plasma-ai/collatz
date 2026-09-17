@@ -192,7 +192,7 @@ form; the convergent 1/3 tail; the C/T recoding ledger with the
 interpolation gap; the 0-run/valuation identity; cycle facts and the
 reversed 3n-1 comparisons; and the full battery of integer power
 certificates behind every constant, including the rigidity room.
-Holding at tier 1: an independent fresh-context refutation campaign
+Holding at tier 1: an independent fresh-context refutation review
 re-derived (i)-(vi) against the proof (the constant collapses exact —
 3 · 2 · (4/3) = 8 and 3 · 2 · (10/9) = 20/3 — and the upper-edge
 argument of (iv) sound, with the statement matching the proof's
@@ -210,7 +210,10 @@ original drought-orbit mutation leg building backward orbits that
 reach a 2^m window late with every prefix statement intact —
 vindicating the (v)(a) caveat that no per-window floor exists —
 while zero-slack mutations of the constants (8 to 7, k + 3 to
-k + 2, k + 1 to k) all break on explicit witnesses.
+k + 2, k + 1 to k) all break on explicit witnesses. No record of that
+verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
@@ -220,7 +223,7 @@ k + 2, k + 1 to k) all break on explicit witnesses.
   cousin displays, every constant behind an exact integer
   certificate.
 - [x] Holding at tier 1 — an independent fresh-context refutation
-  campaign re-derived (i)-(vi), re-ran the evidence green with both
+  review re-derived (i)-(vi), re-ran the evidence green with both
   planted mutants caught, and pressed three attack legs without
   refutation.
 - [x] Machine evidence green in quick and full modes.

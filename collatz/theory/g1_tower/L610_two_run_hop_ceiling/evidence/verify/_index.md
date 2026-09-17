@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L610_two_run_hop_ceiling/evidence/verify
 desc: |
-  The keeper harness of the pooled independent docket pass whose
+  The keeper harness of the batch independent review whose
   adversarial audit adjudicated the pre-repair card refuted-as-stated
   -- the author drivers certified lower-bound side conditions with an
   upper enclosure of c_M -- while the two-run ceiling, corrected

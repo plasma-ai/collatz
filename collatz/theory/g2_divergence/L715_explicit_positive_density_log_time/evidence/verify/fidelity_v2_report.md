@@ -361,7 +361,7 @@ below; none is presented as proving the theorem.
    *Failure witnesses.* By construction the identity check leaves an unsolved goal for any single
    token change (e.g. `17` to `16` in the accumulated exponent, `3u/5` to `3u/4`, dropping the
    `max 1`, `21F` to `20F`); the prepared mutation harness could not be executed to completion in
-   this session (see "Keeper checks"), so no executed mutation result is claimed.
+   this review (see "Keeper checks"), so no executed mutation result is claimed.
 2. **Vacuity attack on the count predicate.** If `fastConvergent 10.46` were true for every
    `n ≥ 1`, or false for every `n`, or if the clock were natural-number division (`10`), the
    statement would be a different proposition. Witnesses: `fastConvergent_one` (1 qualifies at

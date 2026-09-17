@@ -169,7 +169,7 @@ the missing depth-uniform anchor control stated as the gap]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 The claim holds at tier 1: an independent fresh-context refutation
-campaign -- the filed
+review -- the filed
 clauses (a)-(f) matched to the row of record with exact constant
 agreement everywhere (the word-bound base, #F_1 = floor(L/6), the
 forcing constant, the frame-grade marking carried in-statement), the

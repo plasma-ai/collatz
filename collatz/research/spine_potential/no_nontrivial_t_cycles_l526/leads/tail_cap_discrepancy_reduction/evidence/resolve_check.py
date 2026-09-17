@@ -19,7 +19,7 @@ Sections (each row exact int/Fraction; floats appear in display only):
       1801/500 tail, at most 16 strip crossings, pigeonhole threshold
       m >= 22 <=> r_total >= r_2 + 24, and a direct strip-count check on
       every enumerated band word.
-  I3  Claim 3's bridge + this seat's element-pin (R-1), on actual orbit
+  I3  Claim 3's bridge + this check's element-pin (R-1), on actual orbit
       segments: prefix law, split identity, tail law
       S(V) = 2^a x_end - 3^k x_n, strictness (sign-site), the 1250/267
       conversion, and the (TC) <=> element-window equivalence with window
@@ -40,7 +40,7 @@ Planted control: --control sign flips the tail law in I3 to
 S(V) = 2^a x_end + 3^k x_n; the tail-law and split-consistency rows must
 fail and the script must exit 1.
 
-Run:  PYTHONHASHSEED=0 python resolve_check.py --output resolve_check.json
+Run:  PYTHONHASHSEED=0 python resolve_check.py --output output/resolve_check.json
 """
 
 from __future__ import annotations
@@ -163,7 +163,7 @@ def crossings(word: str) -> list[tuple[int, int]]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--output", default=str(Path(__file__).with_name("resolve_check.json")))
+    ap.add_argument("--output", default=str(Path(__file__).with_name("output") / "resolve_check.json"))
     ap.add_argument("--control", choices=["sign"], default=None)
     args = ap.parse_args()
 
@@ -493,12 +493,11 @@ def main() -> int:
     n_all = len(CHECKS)
     ok = n_pass == n_all
     out = {
-        "ref": "154.2",
-        "seat": "RESOLVE",
         "control": args.control,
         "checks": CHECKS,
         "verdict": "PASS" if ok else "FAIL",
     }
+    Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     Path(args.output).write_text(json.dumps(out, indent=1) + "\n")
     print(f"RESULT: {'PASS' if ok else 'FAIL'} ({n_pass}/{n_all} checks)")
     return 0 if ok else 1

@@ -63,4 +63,8 @@ structural.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The connector stratum carries the two-germ signed order pair s5 through the
+admission bar and its pre-payment ledger, and the anchored theorem chain on
+orbits read at their Phi-minimal pd points: the anchored depth law, the
+deep-horn ladder law and the undercut ledger. Its live question is whether the
+chain's undercut events can be priced against the sign.

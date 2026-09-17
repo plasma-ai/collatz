@@ -9,9 +9,11 @@ desc: |
   DIV* density law with dimension ceiling H(log3 2) < 1; THEOREM D's
   wider alphabets. Positional only — an obstruction, not a step;
   nothing here closes L527.
+tags: []
+sources: []
 status: open
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension
@@ -27,8 +29,8 @@ h1_density.py (THEOREM E on both filed witnesses); deep_checks.py
 (hostile w_FE checks, real mutation battery); full_entropy_tools.py
 (shared exact toolkit).
 
-[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/verification_record|verification_record]]: Non-author adversarial disposition of the corridor packages (lots
-3-5) — all three lots refuted-as-stated on artifact surfaces:
+[[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/verification_record|verification_record]]: Non-author adversarial disposition of the corridor packages (subjects
+3-5) — all three subjects refuted-as-stated on artifact surfaces:
 nonexistent usage executables and proof-location pointers. LEMMA A,
 THEOREM B, COROLLARY C, the density law, THEOREM D's formulas and
 table, THEOREM E and both optimality constants all survived by

@@ -47,7 +47,7 @@ certified values.
 n_t + 1/100 < b_t < n_t + 99/100 for t = 2..26, by a 1200-bit
 certified sandwich for T = 1/(e^u - 1), u = A ln2 - K ln3, built from
 directed integer series and validated by exponentiating back (never a
-library/_index.md log, never a remembered decimal). The tightest margin over the
+library log, never a remembered decimal). The tightest margin over the
 25 bases is at t = 20 (fractional part 0.970489 < 99/100).
 
 **3. The perturbations are smaller than the margins.** By (G2),

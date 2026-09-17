@@ -189,8 +189,6 @@ check("independent formula mutation flips the equality verdict",
 
 
 report = {
-    "stamp": "121.2",
-    "seat": "ATTACK independent adversarial check",
     "checks": checks,
     "failures": failures,
     "status": "pass" if failures == 0 else "fail",

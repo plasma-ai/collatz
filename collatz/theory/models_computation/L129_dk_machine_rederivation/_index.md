@@ -148,7 +148,7 @@ matching each multiplier's non-Beatty levels in range, with no uniform claim;
 every effective high-part ray bound is 1; cousin minimal sizes track (3, +1)
 closely but not identically (40 vs 38 at k = 10, 77 vs 75 at k = 12; (5, +1)
 reaches 109 at k = 12). Holding at tier 1: an independent fresh-context
-verification campaign built a THIRD minimal-DFA construction
+verification pass built a THIRD minimal-DFA construction
 (residual-descriptor consing: per-class trichotomy folded to a two-integer tail
 descriptor, a Moore-minimized descriptor tail system, bottom-up consing of
 prefix layers, a final cross-system Moore pass) and matched all 42 recorded
@@ -174,14 +174,14 @@ door. No Lean declaration exists for this claim in this tree.
 
 - [x] Proved per fixed k, with the trichotomy (iii) exact for all
   odd m >= 3 and b = +-1; holding at tier 1 (independent
-  fresh-context campaign built a third minimal-DFA construction
+  fresh-context review built a third minimal-DFA construction
   matching all 42 recorded (rig, k) sizes, preserved as
   verify evidence).
 - [x] Evidence green in both modes: both constructions
   language-equivalent per k, all nine even-k DP-table sizes matched,
   the b = -1 finite-piece inventory with semantic witness, mutation
   probes.
-- [x] L20 consumption scoped to (3, +1) only and campaign-audited as
+- [x] L20 consumption scoped to (3, +1) only and review-audited as
   backward-only.
 - [x] Refutation program walled at
   [[research/models_computation/dk_machine_rederivation_l129/doors/refute_the_rederivation/_index|refute_the_rederivation]]

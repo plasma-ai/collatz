@@ -133,7 +133,7 @@ word-side repetition and that the identification of the period word with
 the aligned mid-cell profile and the phase and defect translation are
 proved in the corpus, not imported.
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's retained verification report]]
-(lot 2 of the pooled four-lot report, whose whole readable copy is
+(subject 2 of the four-claim batch report, whose whole readable copy is
 preserved among L571's verification assets) records the limit exactly:
 the paper supplies the characteristic numerator q_k + q_{k+1} − 2 and no
 argument about the all-phase Hamming minima, which stay scoped to the

@@ -46,7 +46,7 @@ What would upgrade it: any one of the three live injections in **The
 ceiling** below; the instrument itself is closed.
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
-and composes on tier-0 ground (L577, L578). Nothing on this page claims a
+and composes on tier-1 ground (L577, L578). Nothing on this page claims a
 verification tier. The reduction in **The ceiling** is what the page exists
 for; the toll clauses are recorded because the reduction is a statement *about*
 them.

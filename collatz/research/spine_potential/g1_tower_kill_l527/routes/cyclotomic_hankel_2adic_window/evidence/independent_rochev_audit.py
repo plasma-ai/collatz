@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fully independent audit of the Rochev specialization.
 
-Written from the primary source (page images 179/180 read this session), NOT
+Written from the primary source (page images 179/180), NOT
 from the attack's drivers.  Nothing here imports or calls attack code.
 
 Checks, in order:

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/evidence/verify
 desc: |
-  The verdict of record of a pooled isolated fresh-context adversarial
+  The verdict of record of a batch isolated fresh-context adversarial
   pass on this lead's evidence surface, graded accepted:
   refuted-as-stated on three surfaces — the named rays' ungated
   surplus-demand labels, a false exact-decision scope sentence (float
@@ -34,7 +34,7 @@ adopted runnable beside this record. No tier is asserted.
 
 ## Verdict of record (graded accepted)
 
-A pooled isolated fresh-context verifier audited this lead's
+A batch isolated fresh-context verifier audited this lead's
 frozen repaired evidence at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated** on three surfaces; the grade was accepted, and
@@ -57,7 +57,7 @@ the corresponding repairs are live in this evidence directory:
 The page's corrected reported-ratio bracket `[0.0198, 1.479]` and its
 fences **survived** the pass.
 
-The pooled instruments that demonstrated the gating defects are
+The batch instruments that demonstrated the gating defects are
 adopted on the L600 surface of the same pass
 ([[theory/g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|census_gate_record]]:
 `audit_surfaces.py`, `mutation_matrix.py`, both taking

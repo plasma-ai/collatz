@@ -263,8 +263,11 @@ the packaged 17-conjunct claim delivered under
 lean/Collatz/Wall/L261_CfLadderFloors/ (statement in `Statement.lean` with named
 part defs, fidelity pins in `Fidelity.lean`), passing the axiom audit (propext,
 Classical.choice, Quot.sound; no sorry, no native_decide) and rendering the
-whole statement faithfully, confirmed by a non-author statement audit; this
-page's own evidence is the fresh integer harness below. Disclosed delivery
+whole statement faithfully, confirmed by a non-author statement audit. No record
+of that statement audit (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised. This page's own evidence is the
+fresh integer harness below. Disclosed delivery
 scope, fidelity-preserving: the Lean Theorem-Z leg is the FULL 14-CELL kill
 table, conjoined as named defs in `theoremZ` with per-cell proof provenance
 (kernel-certified vs derived by the cell statement's two monotonicities)
@@ -290,7 +293,10 @@ below.
   (full 14-cell Theorem-Z kill table included) passes the axiom audit and
   renders the whole statement faithfully by non-author statement audit;
   independent verification (23 checks) returned refutation failed with
-  profile-uniformity proved rather than sampled.
+  profile-uniformity proved rather than sampled. No record of that statement
+  audit (revision, scope, verdict) is retained in this repository; the tier
+  rests on this card's assertion until a record is filed under
+  `evidence/verify/` or the tier is revised.
 - [x] The incompressibility/Kraft ledger route is walled pre-spawn by three
   pre-registered legs
   ([[research/wall/wallb/d1/cf_ladder_l261/doors/incompressibility_ledger/_index|incompressibility_ledger]]).

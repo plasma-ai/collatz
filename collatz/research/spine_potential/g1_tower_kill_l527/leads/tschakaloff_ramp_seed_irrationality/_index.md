@@ -71,7 +71,7 @@ linear forms from Zudilin's finite algebra, exact 2-adic valuation
 against Archimedean height at window `beta = 3/5`, integer certificate
 `3^89 < 2^144`) kills rationality of the one value; tail transport
 extends to eventual shifts; and the family provably inhabits
-DIV\*-and-H1 (positional criteria of L577, tier 0 read live). A
+DIV\*-and-H1 (positional criteria of L577, tier 1 read live). A
 refutation-first author-chain audit found no fatal gap
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/audit|the audit]]);
 it is not a fresh-context non-author review.

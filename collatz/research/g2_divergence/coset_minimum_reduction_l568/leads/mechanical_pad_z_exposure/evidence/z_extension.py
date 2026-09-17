@@ -8,8 +8,8 @@ supply bound is known to be too coarse: it mispredicts the committed
 b0 = 1000 kills at L in {12000, 18000, 26000}).
 
 Conventions are the committed ones (collatz/theory/wall/wallb/d1/L261_cf_ladder/
-_proof.md "Theorem Z: per-cell kills" + evidence/main.py, both read this
-session; REIMPLEMENTED here, not imported, so this is a second
+_proof.md "Theorem Z: per-cell kills" + evidence/main.py, both read
+directly; REIMPLEMENTED here, not imported, so this is a second
 implementation):
 
   - lower Christoffel word of slope k/p: w[i] = ((i+1)k)//p - (ik)//p;

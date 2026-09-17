@@ -8,7 +8,7 @@ import pathlib
 import pytest
 
 import tools.core.reflint
-from tools.core.ledger import write_ledger
+from tools.core.ledger import write_views
 from tools.core.reflint import lint_references
 
 from .._helpers import write_claim, write_page
@@ -31,6 +31,7 @@ __all__ = [
     'test_machine_local_sweep_exempts_estates_but_sweeps_guides',
     'test_declared_sealed_snapshots_are_exempt_with_a_note',
     'test_machine_local_sweep_checks_station_skills_and_steps',
+    'test_revision_anchored_node_paths_are_still_findings',
     'test_generic_runtime_roots_are_portable_documentation',
     'test_depends_on_ids_must_name_existing_claims',
 ]
@@ -55,7 +56,7 @@ def repo(tmp_path: pathlib.Path) -> pathlib.Path:
         '[statement](_index.md) and the [ledger](../../../lemmas.md).',
     )
     # generate the current ledger
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     return tmp_path
 
 
@@ -262,7 +263,7 @@ def test_generated_views_must_regenerate_to_an_empty_diff(
         in report.issues
     )
     # regeneration clears both
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     report = lint_references(repo)
     assert report.clean is True, report.issues
     # a hand edit to the standing view alone is its own finding
@@ -280,7 +281,7 @@ def test_generated_views_must_regenerate_to_an_empty_diff(
     assert report.issues == (
         'collatz/standing.md:1: missing generated standing view (run `collatz ledger`)',
     )
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     # a malformed claim surfaces as findings instead of a crash
     write_claim(repo / 'collatz', 'wall', 3, 'broken', status='wrong')
     report = lint_references(repo)
@@ -314,7 +315,7 @@ def test_lean_manifest_and_tier_two_claims_name_each_other(
         'status: open', 'status: proved\ntier: 2\nlean: Collatz.L1.claim'
     )
     claim_index.write_text(content, encoding='utf-8')
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     (repo / 'lean').mkdir()
     # a lean corpus without its manifest is a finding
     report = lint_references(repo)
@@ -405,7 +406,7 @@ def test_manifest_kernel_dependencies_must_be_disclosed(
         lean='Collatz.L2.claim',
         depends_on=page_deps or None,
     )
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     # the manifest records both surfaces and L2's kernel dependencies
     (tmp_path / 'lean').mkdir()
     (tmp_path / 'lean' / 'Manifest.json').write_text(
@@ -516,7 +517,7 @@ def test_manifest_surface_joins_coherently_with_claim_status(
     """Test that surfaced claims must exist, pin, and match their status."""
     # build one claim, its current ledger, and the declared manifest surface
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first', status=status, lean=lean)
-    write_ledger(tmp_path / 'collatz')
+    write_views(tmp_path / 'collatz')
     (tmp_path / 'lean').mkdir()
     names = [f'Collatz.L1.{leaf}' for leaf in declared]
     (tmp_path / 'lean' / 'Manifest.json').write_text(
@@ -652,23 +653,26 @@ def test_declared_sealed_snapshots_are_exempt_with_a_note(
     assert any('exempts sealed snapshot' in n for n in report.notes)
 
 
-def test_revision_anchored_estate_paths_are_paths_at_that_commit(
+def test_revision_anchored_node_paths_are_still_findings(
     repo: pathlib.Path,
 ) -> None:
-    """A `<rev>:` anchor makes an estate path a citation, not a live reference."""
+    """A `<rev>:` anchor cites a corpus path; it never launders a node path."""
     node = '.frac' + 'tal/main.example.verify/REPORT.md'
     write_page(
         repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'report.md',
         '# report',
         '',
+        "Recovered from commit 50226448, where it was the verifier's tracked",
+        'REPORT.md; compare `git show 50226448:collatz/theory/wall/L1_first/report.md`.',
         f'Recovered with `git show 50226448:{node}`;',
         f'it lived at `{node}` at that commit.',
     )
     _init_git(repo)
     report = lint_references(repo)
     findings = [i for i in report.issues if 'cross-world' in i]
-    assert not any('report.md:3' in f for f in findings), findings
-    assert any('report.md:4' in f for f in findings)
+    assert not any('report.md:3' in f or 'report.md:4' in f for f in findings), findings
+    assert any('report.md:5' in f for f in findings)
+    assert any('report.md:6' in f for f in findings)
 
 
 def test_machine_local_sweep_checks_station_skills_and_steps(
@@ -710,7 +714,7 @@ def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) ->
 def test_depends_on_ids_must_name_existing_claims(repo: pathlib.Path) -> None:
     """Test that a depends_on edge naming no existing claim is a finding."""
     write_claim(repo / 'collatz', 'wall', 2, 'second', depends_on=['L1', 'L999'])
-    write_ledger(repo / 'collatz')
+    write_views(repo / 'collatz')
     report = lint_references(repo)
     assert any(
         'depends_on names no existing claim (L999)' in issue for issue in report.issues

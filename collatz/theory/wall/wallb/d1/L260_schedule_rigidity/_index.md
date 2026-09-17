@@ -224,8 +224,11 @@ lean/Collatz/Wall/L260_ScheduleRigidity/ (statement in
 `Fidelity.lean`), re-runnable in-corpus, passing the axiom audit
 (propext, Classical.choice, Quot.sound; no sorry, no native_decide)
 and rendering the whole statement faithfully, confirmed by a
-non-author statement audit; this page's own evidence is the fresh
-integer harness below. Four disclosed delivery
+non-author statement audit. No record of that statement audit
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised. This page's own evidence is
+the fresh integer harness below. Four disclosed delivery
 nuances, all fidelity-preserving: (i) the packaged floor is the
 unreduced primary form 2^l <= (q^k - 2^p) x + c_w; the lowest-terms
 d x + a form is the swept companion `defect_floor_reduced` with
@@ -250,7 +253,7 @@ independent tandem census
 attack (realizer sets reproduced exactly) both returned refutation
 failed, with the honesty clause verified AS STATED — the H2-vs-T3
 gap is stated, not papered. An independent
-fresh-context refutation campaign pressed three attack legs without
+fresh-context refutation review pressed three attack legs without
 refutation. A blind statement-only reproduction (adopted runnable
 as [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/_index|verify/]])
 rebuilt every pinned numeric on its own machinery — the 8190-word
@@ -277,7 +280,7 @@ negation conjugacy is self-contained in _proof.md; the
 Z_2-vs-residue-tower gap is exactly delivery nuance (iii); the
 unreduced and reduced floors coincide at the (1, 1, 0) tight case.
 Doors judged: the aperiodic-bulk door stands as filed — the
-campaign confirmed it is exactly the honesty clause's residue, and
+review confirmed it is exactly the honesty clause's residue, and
 nothing new opens. What remains of G2' — adaptive profiles
 and the aperiodic bulk of the entropy class — is the open door
 below.
@@ -287,10 +290,13 @@ below.
 - [x] Proved and kernel-checked at tier 2: the packaged 23-conjunct
   Lean claim passes the axiom audit and renders the whole statement
   faithfully by non-author statement audit, with all four delivery
-  nuances disclosed as fidelity-preserving.
+  nuances disclosed as fidelity-preserving. No record of that
+  statement audit (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record
+  is filed under `evidence/verify/` or the tier is revised.
 - [x] The scrutiny record is deep: independent full-census
   verification, tandem census attack, fresh-context refutation
-  campaign, a blind statement-only reproduction adopted as
+  review, a blind statement-only reproduction adopted as
   verify/, a six-family mutation battery, and an own-design
   window attack — all without refutation.
 - [x] The wrong-object dependency cite on T2's negation-conjugacy

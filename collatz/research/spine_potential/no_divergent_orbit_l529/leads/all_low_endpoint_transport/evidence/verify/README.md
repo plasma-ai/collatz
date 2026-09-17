@@ -20,7 +20,7 @@ target from that commit and did not read a working-tree target.  The preserved
 legs use exact integer or `fractions.Fraction` arithmetic and do not import an
 author module.
 
-## Lot D / ALET verdict (verbatim)
+## Subject D / ALET verdict (verbatim)
 
 - Theorem 1 and its low-branch consequence, dictionary and endpoint ceiling,
   boundary law, scope-fenced Corollary 5, Theorem D, and digit formula:
@@ -35,10 +35,15 @@ converse witnesses. Conditional L601 and transfer-page scopes remain explicit.
 Run from the repository root:
 
 ```sh
-python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/lot_d_disjoint.py --max-word-length 17
-! python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/lot_d_disjoint.py --max-word-length 8 --mutate-drop-letter
+python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/alet_disjoint.py --max-word-length 17
+! python3 collatz/research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/alet_disjoint.py --max-word-length 8 --mutate-drop-letter
 ```
 
 Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
+
+File names. The verifier's legs retained under `evidence/verify/` keep the
+checks they had when frozen and are filed under names that say what they check:
+`lot_d_disjoint.py` as `alet_disjoint.py`. This is path maintenance only,
+recorded in Git; no check, datum or verdict was edited.

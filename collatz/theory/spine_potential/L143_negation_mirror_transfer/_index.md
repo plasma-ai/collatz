@@ -153,7 +153,7 @@ cell-exhaustive, both signs of representative), the 3n-1 cycles and
 their mirror images, the b-blind transport tables with both verdicts
 realized, the falsifier orbit, the mu data-level sanity checks, and
 three mutation-falsifiability probes. Holding at tier 1: an
-independent fresh-context refutation campaign -- the conjugacy
+independent fresh-context refutation review -- the conjugacy
 identity re-swept across five step data with cross-sign cell
 determinism to k <= 12; the parity-word correspondence checked
 pointwise and on mirror cell pairs; a falsifier census over all
@@ -174,7 +174,10 @@ the b-blind letter carries its fixed-finite-depth reading scope, the
 evidence's conjugacy leg determines each affine branch from two
 points rather than restating coefficients, and its b-reading control
 reads the step-data sign as a genuine dialect sentence. No Lean
-declaration exists for this claim in this tree.
+declaration exists for this claim in this tree. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier rests on
+this card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's outer fence: the mirror
@@ -186,7 +189,7 @@ ingredient dialect must see]].
 - [x] The theorem and both corollaries proved on
   [[theory/spine_potential/L143_negation_mirror_transfer/_proof|_proof]];
   holding at tier 1 by an independent fresh-context adversarial
-  campaign. No Lean declaration exists for this claim in this tree.
+  review. No Lean declaration exists for this claim in this tree.
 - [x] Machine evidence green in quick and full modes: conjugacy on
   three maps, the parity-word correspondence, the falsifier census,
   the b-blind transport tables with both verdicts realized, mutation

@@ -33,22 +33,20 @@ both carry-aware quotients. main.py exits 0 only on all-green.
 consumed object is read at its recorded rung: the VIRTUAL LOCK CRITERION on
 [[research/spine_potential/g1_tower_kill_l527/leads/surplus_demand_law/_index|surplus_demand_law]]
 is a candidate proof, tier 0 (that lead's evidence surface carries the verdict
-of record of a partially-refuting adversarial pass, its adjudicated repairs
-live in its scripts — still tier 0, author-side); THEOREM N1, COROLLARY N1′
-and THEOREM R2 on
+of record of a partially-refuting adversarial pass, its adjudicated repairs live
+in its scripts — still tier 0, author-side); THEOREM N1, COROLLARY N1′ and
+THEOREM R2 on
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]
-are candidate proofs, tier 0 (the package carries a filed six-lot verification
-report of record under its evidence — still tier 0); LEMMA R and THEOREM T
-(`w*`, the T5 margins) on
+are candidate proofs, tier 0 (the package carries a filed six-claim batch
+verification report of record under its evidence — still tier 0); LEMMA R and
+THEOREM T (`w*`, the T5 margins) on
 [[research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/_index|reanchor_realizer_pinch]]
-are candidate proofs, tier 0. The composed identity itself is a two-line
-algebra fact forced by
-[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s own ledger
-(`C_N = 3^{O_N}S_N`), machine-verified exactly here. A dedup of two tier-0
-candidates is a tier-0 candidate; no clause is promoted by its author, and
-nothing on this page closes L527. Runnable check:
-[evidence/main.py](evidence/main.py) — exact integer/rational arithmetic
-only.
+are candidate proofs, tier 0. The composed identity itself is a two-line algebra
+fact forced by [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]]'s own
+ledger (`C_N = 3^{O_N}S_N`), machine-verified exactly here. A dedup of two
+tier-0 candidates is a tier-0 candidate; no clause is promoted by its author,
+and nothing on this page closes L527. Runnable check:
+[evidence/main.py](evidence/main.py) — exact integer/rational arithmetic only.
 
 ## The identity (one theorem in two coordinate systems)
 

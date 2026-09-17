@@ -34,7 +34,7 @@ probe, not a bound; nothing here is a claim of record.**
 
 The eventually-always-hitting literature performs exactly the
 infinitely-often → eventually-always upgrade the finitization step of the
-[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|SUST instrument]]
+[[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitization_gap/_index|SUST instrument]]
 needs — and every printed EAH theorem concludes for almost-every point of
 an invariant measure, with the every-point upgrade FALSE in print
 (exponential-rate EAH sets are measure-null yet dimension-positive:
@@ -78,7 +78,7 @@ Define the saturation gauge `θ_r := Q_r/(3·log₂(x_{e_r}+1) + 3) ∈ [0,1]`
 (lawful by the `Q ≤ 5d` cap through the local 2-adic bound; θ reads the
 orbit value, so it is not word-positional alone — its integrality posture
 must still be answered at any mint against the
-[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|w* wall]]).
+[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitization_splitting/_index|w* wall]]).
 
 > **(Compactified sag.)** (i) Between consecutive carry-chain resets the
 > gauge sags: `θ < 1 − ε` at least once per reset cycle. (ii) Sustaining

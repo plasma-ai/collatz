@@ -71,7 +71,8 @@ the shortcut-map line, the committed WHOLE-STATEMENT PIN inhabited by
 a rerun command naming only committed bytes. With `--self-test` it deletes
 the full-orbit conjunct in memory and requires its own rejection. The four
 locator defects the report exhibits belong to the original author record,
-preserved in the archive under `evidence/assets/original_author_record/`;
+recoverable from the frozen commit `7840f2ce`, where the four files were
+the author's tracked staging records;
 the corrected record cites the generated ledger by row rather than by line
 number, so the checker verifies that row citation and rejects any line
 locator into the ledger.

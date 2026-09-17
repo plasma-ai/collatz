@@ -153,7 +153,7 @@ four mutation legs. Exact integer/Fraction arithmetic throughout.
 **Standing.** Proved (see [_proof.md](_proof.md)); every load-bearing fact — the
 prefix identity, the two-ones engine, Lemma E, the grid construction — is proved
 on the claim's own pages, and the machine evidence is green in quick and full
-modes. Holding at tier 1: an independent fresh-context verification campaign
+modes. Holding at tier 1: an independent fresh-context verification pass
 rebuilt the Terras bijection, the prefix identity, and the two-ones quantities
 by its own bit-lifting construction (exhaustive j <= 10 on three rigs) and then
 killed every shape (M, d) across seven rigs, M in {1, 2, 3, 4, 6, 12} and d in
@@ -170,20 +170,22 @@ estate, which also reran green. A two-sided positive control confirmed the
 statement's scope clause: fixed-q cell-respecting columns are exactly affine in
 val on all four gap-parity strata (slopes 1/3 and 5/3, exact rationals) while a
 stratum-crossing column is provably not affine — so the kill is not vacuously
-strong. The campaign confirmed depends_on [] against the proof text: the engine
+strong. The review confirmed depends_on [] against the proof text: the engine
 is fully self-carried. An adversarial re-verification program (independent
 certificate re-verification, engine re-derivation with uniformity probes on rigs
 beyond the three, and an honest existence search for representing families) is
 recorded at the
 [[research/models_computation/all_degrees_annotation_kill_l109/doors/refute_the_kill/_index|refute_the_kill]]
 door, walled by the exactness of the certificates. No Lean declaration exists
-for this claim in this tree.
+for this claim in this tree. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved self-contained (every load-bearing fact on the claim's
-  own pages, depends_on empty and campaign-confirmed); holding at
-  tier 1 (independent fresh-context campaign, 210/210 shapes killed
+  own pages, depends_on empty and review-confirmed); holding at
+  tier 1 (independent fresh-context review, 210/210 shapes killed
   by its own certificate family, positive control confirming the
   kill is not vacuously strong).
 - [x] Evidence green in quick and full modes: 103 exact Fredholm

@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 of the b2/tao band during L435's adversarial verification round and
 is committed here verbatim. It is fully independent of the primary
 [[theory/g2_divergence/b2/L435_tao_axiom_compliance/evidence/_index|evidence]]
-harness, and generalizes the pool's all-N sweep machinery to
+harness, and generalizes the earlier batch's all-N sweep machinery to
 Tao-grade joint boxes.
 
 **What it closes.** The primary evidence samples (k, m) at fixed N;

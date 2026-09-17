@@ -198,12 +198,15 @@ downstream (the effectivity bridge L80 and the capstone window
 clusters), and the giant-prime contrapositive is part of the claim
 itself, not an unbuilt input. No Lean declaration for this claim
 exists in this tree.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 the ln 2 > 693/1000 certificate re-derived at a different artanh point,
 the K0 boundary checked exactly at both floors, a fully independent
 window enumeration with the determinant bound strict on every pair, and
 per-prime runs observing the stronger |H_p| | det divisibility on every
-independent hit pair -- failed to refute the claim.
+independent hit pair -- failed to refute the claim. No record of that
+verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

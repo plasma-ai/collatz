@@ -29,4 +29,8 @@ drift off-critical at rate o L3 - m != 0.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The strips family studies the two-sided near-critical face, parity words pinned
+within a fixed width of the critical line. On the 3n-1 twin, positivity of the
+orbit ledger forces every orbit out of every centered strip within a linear
+horizon; on 3n+1 the same ledger aids the value. Its live door is the missing +1
+floor: how long an integer's word can ride a strip.

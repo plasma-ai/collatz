@@ -162,7 +162,7 @@ statement shells; no tier rides any of them.
    link is retained for its own conditional content, not as the face's route.
    The convergence arithmetic is conditional on the named caps; the
    unconditional composite this row once asserted was refuted as stated by
-   the pooled fresh-context verification recorded at L565's
+   the batch fresh-context verification recorded at L565's
    `evidence/verify/` (report with its rerunnable countermodel harness), and
    the row now carries the re-scoped conditional cashing lemma at tier 0;
    the far-band exact certificate stops at \(j=100000\), and the Lemma-ST

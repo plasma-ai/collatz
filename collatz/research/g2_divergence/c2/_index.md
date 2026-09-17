@@ -100,4 +100,8 @@ Krasikov-Lagarias's 0.84.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The c2 family is the congruence-counting barrier line: the level-k
+congruence-counting class with certified growth exponents, the level-4 barrier
+bracket and the negation-transfer isomorphism whose falsifier fixes what
+fixed-level congruence data can never certify about the tree of 1. Its live door
+is the missing-ingredient characterization, which names what must be added.

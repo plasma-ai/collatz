@@ -11,7 +11,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/harness/README|README]]: Rerun and negative-control recipe for the pool2 lot-4 identity-attack leg verify_l568.py kept in this directory.
+[[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/harness/README|README]]: Rerun and negative-control recipe for the earlier batch's subject-4 identity-attack leg verify_l568.py kept in this directory.
 
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/harness/verify_l568.py|verify_l568.py]]: ...
 

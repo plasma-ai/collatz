@@ -63,7 +63,7 @@ def main() -> int:
     }
     result = {
         "source": (
-            "fresh-context verifier lot_b/check.py, preserved byte-for-byte "
+            "the fresh-context verifier's check, preserved byte-for-byte "
             "as util/verify_leg.py"
         ),
         "bounds": {"max_seed": 10000, "max_W": 4, "step_cap": 1000},

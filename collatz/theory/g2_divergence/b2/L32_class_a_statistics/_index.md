@@ -133,7 +133,7 @@ recorded attack -- allocating Ax3's full C2 N^(1/2) slack to every heavy
 word to inflate the heavy-itinerary mass -- fails structurally and is
 preserved as a walled door with the proof's depth-restriction analysis
 as the brick. The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement audited clause-by-clause against
+refutation review -- the statement audited clause-by-clause against
 the row of record (axioms, exact rates, the derived-from-axioms-alone
 pin, and the fenced membership remark all faithful), every load-bearing
 proof step re-derived hostilely (the rational arithmetic, the
@@ -147,10 +147,12 @@ cases, a pointwise covering sweep on genuine T to 2 x 10^5 across
 depths up to 12, the part (i) counting display instantiated on genuine
 T at N = 10^6, and a corrupted-constant control producing 13625
 counterexamples to confirm the sweeps would catch a real failure) --
-failed to refute the claim. The campaign upgraded one inheritance: the
+failed to refute the claim. The review upgraded one inheritance: the
 old record discharged the exponential-moment bound by citing Hoeffding
 1963, while this page carries the self-contained discharge on-page,
-verified sound.
+verified sound. No record of that verification (revision, scope, verdict)
+is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

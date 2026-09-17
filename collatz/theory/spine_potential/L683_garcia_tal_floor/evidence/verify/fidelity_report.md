@@ -27,13 +27,15 @@ updated: 2026-09-05T00:54:50Z
   four internal modules, and
   `lean/Collatz/G2Divergence/OddPointExtraction.lean` with its internal
   `L393_ExactFactorization` import chain.
-- **Author record audited, not trusted:** the four original files retained in
-  `evidence/assets/original_author_record/original_author_record.tar.gz`.
-  The adjacent manifest names their frozen source commit and tree.
-  The exact original record is the subject of the locator attacks
-  below. This claim's `evidence/verify/staged_record/` contains corrected,
-  corpus-local copies; those copies are not substituted for the original
-  audited record. Record line numbers below refer to the original bodies,
+- **Author record audited, not trusted:** the four original files of the
+  author's staging record, recovered from the frozen commit
+  `7840f2ce30cbd07cdf88029c005e29590e612c18`, where they were the author's
+  tracked staging records (the frozen tree is
+  `aa906ccbb90f8f4e7ce4f8337b1c0c38a5166f1a`). The exact original record is
+  the subject of the locator attacks below. This claim's
+  `evidence/verify/staged_record/` retains the readable edition: the same
+  records with the one path-law repair and the role wording its index
+  discloses. Record line numbers below refer to the original bodies,
   without the subsequently added wiki frontmatter.
 - **Recipe paths:** `<frozen>/` is an extraction of the frozen commit;
   `<scratch>/` is temporary local storage. The independent
@@ -423,9 +425,8 @@ extracted by path-specific `git archive` at that pin; the Lean working tree
 matched the pinned source. No upstream changes entered the audit context,
 and no author messages or private reasoning were read.
 
-Extract the audited claim sources from the frozen commit and the original
-author records from their retained input archive. Create the chosen
-`<frozen>` and `<scratch>/original_author_record` directories first:
+Extract the audited claim sources from the frozen commit. Create the chosen
+`<frozen>` directory first:
 
 ```sh
 git archive 7840f2ce30cbd07cdf88029c005e29590e612c18 \
@@ -434,11 +435,14 @@ git archive 7840f2ce30cbd07cdf88029c005e29590e612c18 \
   math/spine_potential/L683_garcia_tal_floor \
   lean/Manifest.json \
 | tar -x -C <frozen>
-
-python3 -m tarfile -e \
-  collatz/theory/spine_potential/L683_garcia_tal_floor/evidence/assets/original_author_record/original_author_record.tar.gz \
-  <scratch>/original_author_record
 ```
+
+The audited author record is read from this claim's
+`evidence/verify/staged_record/` (the retained edition of the four
+staging records; its index discloses the one path-law repair and the role
+wording), or recovered whole from commit
+`7840f2ce30cbd07cdf88029c005e29590e612c18`, where the four files were the
+author's tracked staging records.
 
 The audited claim-source inventory contains the eight modules
 `CensusAssembly.lean`, `CensusCore.lean`, `Dyadic.lean`, `Fidelity.lean`,
@@ -446,9 +450,9 @@ The audited claim-source inventory contains the eight modules
 `Statement.lean`; the claim page `_index.md`, `evidence/_index.md`, and
 `evidence/main.py`;
 and the two singleton files `math/lemmas.md` and `lean/Manifest.json`.
-The retained archive supplies the four original author-record files without
-altering their contents. Its `manifest.json` names their frozen source commit;
-they are historical mathematical inputs, not current operating guidance.
+The four original author-record files are identified by that frozen commit
+and recovered from it unaltered; they are historical mathematical inputs, not
+current operating guidance.
 The connector sources named in check 5 must also come from this same pin.
 
 The audit instructions contained a conflicting stale pin, `009a3af4`,

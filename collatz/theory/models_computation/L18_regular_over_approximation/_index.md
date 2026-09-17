@@ -121,7 +121,7 @@ over]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
 Machine evidence green in both modes. Holding at tier 1: an independent
-fresh-context campaign triangulated membership with its own scanning parser and
+fresh-context review triangulated membership with its own scanning parser and
 regex on all 3^L words of length <= 10, re-ran closure and (gamma) on every
 R-word of length <= 40, and re-derived the (delta) step-count formulas from
 scratch, checking them against raw simulation on all R-words of length <= 24
@@ -130,7 +130,9 @@ exhaustive halted-set clause and the exact step-count form of (delta)) — both
 machine-verified true and ruled benign. The attack program run to ground against
 the claim is recorded at the
 [[research/models_computation/regular_over_approximation_l18/doors/refute_the_invariant/_index|refute_the_invariant]]
-door.
+door. No record of that verification (revision, scope, verdict) is retained
+in this repository; the tier rests on this card's assertion until a record
+is filed under `evidence/verify/` or the tier is revised.
 
 **Kernel surface.** The Lean triple `Collatz.L18.statement` /
 `Collatz.L18.claim` (module
@@ -165,7 +167,7 @@ the seg-sum 30 along the T-orbit of 6).
 - [x] Proved: all four clauses (alpha)-(delta) by the self-contained
   argument on [_proof.md](_proof.md) (five-case closure analysis,
   reachability induction, exact phase analysis of (delta)).
-- [x] Tier 1: an independent fresh-context campaign re-triangulated
+- [x] Tier 1: an independent fresh-context review re-triangulated
   membership, re-ran closure and the (gamma) table, and re-derived
   the (delta) step-count formulas; two undeclared strengthenings
   machine-verified true and ruled benign.

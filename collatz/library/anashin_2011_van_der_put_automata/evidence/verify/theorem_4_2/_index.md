@@ -1,6 +1,6 @@
 ---
 name: library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2
-desc: R2 source-statement/convention fidelity PASS for Theorem 4.2; printed discrepancy, proof closure and forecast application remain unresolved.
+desc: Independent fresh-context source-statement/convention fidelity PASS for Theorem 4.2; printed discrepancy, proof closure and forecast application remain unresolved.
 tags: []
 sources: []
 created: 2026-09-11T06:25:22Z
@@ -13,10 +13,11 @@ updated: 2026-09-11T06:29:32Z
 
 ***
 
-**Recorded R2 verdict: PASS within the selected source-statement/convention
-commission.** The [original R2 report](assets/REPORT.md.txt) records
-comparisons F1–F14 and a failed attempt to refute the selected fidelity claim.
-The [original R2 source map](assets/SOURCE_MAP.md.txt) gives the exact inputs,
+**Recorded verdict of the independent fresh-context reviewer (Codex,
+gpt-6-astra): PASS within the selected source-statement/convention
+commission.** The [original report](assets/REPORT.md.txt) records comparisons
+F1–F14 and a failed attempt to refute the selected fidelity claim. The
+[original source map](assets/SOURCE_MAP.md.txt) gives the exact inputs,
 locations and complete read/assessment distinction. This is no source-proof,
 mathematical-truth, forecast-restriction, consumer-application or tier verdict.
 
@@ -37,7 +38,7 @@ that revision. The held PDF is the one on the source card.
 Both were read in full, including metadata and qualification-only catalog hooks;
 no linked target was followed. The new filing preserves all their mathematical
 text and original author-coverage account. Narrow status additions identify
-that account as historical and distinguish the independent R2 review's broader
+that account as historical and distinguish the independent review's broader
 permitted-page contextual exposure. Neither the new status text nor this wrapper
 receives a new fidelity verdict. A later changed statement does not inherit
 this PASS solely by retaining its filename.
@@ -49,15 +50,15 @@ Its bytes at the reviewed revision are identical to that file at main revision
 recovers the reviewed consumer. Only the following separate inclusive ranges
 were read:
 
-| Range at reviewed pin | Bytes | Role |
-| --- | ---: | --- |
-| 43–65 | 1496 | Forecast notation/application context only. |
-| 150–172 | 1613 | Source-facing clauses within 150–154 and 158–171; exclusions below. |
+| Range at reviewed pin | Role |
+| --- | --- |
+| 43–65 | Forecast notation/application context only. |
+| 150–172 | Source-facing clauses within 150–154 and 158–171; exclusions below. |
 
 The first range ends mid-sentence and the second begins mid-sentence; no omitted
 neighbor was read to complete either seam. The prefix-split display at line 152
 and NC1 assertion/conclusion at 155–156 were permitted context with no verdict.
-Every consumer byte, formula, frontmatter field and standing is preserved from
+Every consumer line, formula, frontmatter field and standing is preserved from
 the reviewed subject. Whole-file identity is not whole-body read scope.
 
 ## Scoped comparison findings and unresolved application
@@ -104,7 +105,7 @@ Other-source/L289/L290/L491/L114/L128 hooks are prospective qualifications only.
 The adjacent function-based criterion summary does not furnish a canonical
 state set, minimal state count or linked consumer result.
 
-## Held primary and complete R2 exposure
+## Held primary and the reviewer's complete exposure
 
 The held source is Vladimir Anashin, *Automata finiteness criterion in terms of
 van der Put series of automata functions*, arXiv `1112.5089v1` [cs.FL],
@@ -115,13 +116,13 @@ is on page 8, index 7. Selected printed page numbers agree with file pages.
 The reported eleven-page count came from filtered metadata, not additional
 page-content reading. Journal publication/pagination, circulating-citation
 history and the author's historical reading actions are not independently
-established by R2.
+established by the reviewer.
 
-R2 reports rendering, displaying and reading **all of pages 1, 2, 3, 4, 6, 7
-and 8 as full images and as full separately extracted text files**. The seven
-own PNGs used 150 DPI with no crops or author-provided images; the seven text
-counterparts were actually read, not merely held as unread aids. The original
-map records these complete contextual exposures:
+The reviewer reports rendering, displaying and reading **all of pages 1, 2, 3,
+4, 6, 7 and 8 as full images and as full separately extracted text files**. The
+seven own PNGs used 150 DPI with no crops or author-provided images; the seven
+text counterparts were actually read, not merely held as unread aids. The
+original map records these complete contextual exposures:
 
 - Page 1: identity plus abstract, introduction, dedication, footnotes,
   classification, grant text and reference labels.
@@ -152,50 +153,44 @@ automaton reconstruction, evidence or Lean computation supports the verdict.
 
 ## Independence and historical limitations
 
-R2 reports a separate context without authorship, collaboration, private author
-material, earlier review, sibling verdict or author images. It records its own
-exact input checks; the complete exposure inventory supplies the account of
-what was read.
+The reviewer reports a separate context without authorship, collaboration,
+private author material, earlier review, sibling verdict or author images. It
+records its own exact input checks; the complete exposure inventory supplies the
+account of what was read.
 
-R2 reports no delegation or excluded-content exposure. Those are retained
-reviewer disclosures, not a new audit by this filing. The filing reads the
-current R2 reports and selected documentary text only; primary PDF/images/page
-text, original helpers and the earlier review's report/map remain opaque.
-Mechanical filing checks create no fresh
+The reviewer reports no delegation or excluded-content exposure. Those are
+retained reviewer disclosures, not a new audit by this filing. The filing reads
+the reviewer's current report and source map and selected documentary text only;
+primary PDF/images/page text, original helpers and the earlier review's
+report/map remain opaque. Mechanical filing checks create no fresh
 source-fidelity or proof verdict.
 
 ## Preserved records
 
-The [original R2 report](assets/REPORT.md.txt) and [source
+The [original report](assets/REPORT.md.txt) and [source
 map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison
 row, read-scope statement and finding is theirs. The source map's input
 inventory lists the mathematical inputs by path and reading depth; the
-repository pages the examiner read as operating context (README, wiki
-conventions and campaign guides at the subject revision) are named in prose as
-isolation facts and omitted from the inventory because they are not mathematical
-inputs. Under convention 9 the following were taken out of both documents:
-per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
-repository files, manifests and slices; the reviewer's deployment identifiers,
-so that the reviewer is named by role and model only; the inventory of the
-reviewer's own deployment files; and the passages recording the reviewer's
-operating context and delivery state, which `wiki/verification.md` excludes from
-the durable record. The sentences that described the delivered input copies,
-page images, helpers and records as retained were put in the past tense, so that
-they describe the original return. The subject revision, paths, read scopes,
+repository guidance pages the examiner read at the subject revision are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs. Both documents were reduced under convention 9 to their
+subject, independence facts and findings, with the reviewer named by role and
+model only; the sentences that described the delivered copies, page images,
+helpers and records as retained were put in the past tense, so that they
+describe the original return. The subject revision, paths, read scopes,
 comparisons, findings and PASS verdict are unchanged. The reviewed subject pages
 are preserved under `assets/subject/` as described above.
 
-The examiner's page images and page texts, the identity manifests, the
-reconstruction helper and instructions and the delivery marker from the R2
+The examiner's page images, manifests, helpers and records from the original
 return are not retained. The report's mentions of them describe the original
 delivery; the page images are reproducible from the held PDF at the recorded
 pages and resolution, and the helper was never mathematical evidence.
 
-An earlier, incomplete examination of the same subject returned a report and
-map that were never semantically read for filing and supplied no input,
-argument or favorable warrant to R2. Its return is not retained. That earlier
-incomplete standing remains separate under its prior disposition; the intake's
-generic failed label is not a new mathematical FAIL assigned here.
+An earlier, incomplete examination of the same subject returned a report and map
+that were never semantically read for filing and supplied no input, argument or
+favorable warrant to this reviewer. Its return is not retained. That earlier
+incomplete standing remains separate under its prior disposition; its generic
+failed label is not a new mathematical FAIL assigned here.
 
 Historical machine-local paths inside the original documents are provenance
 only. Mechanical reconstruction or custody alone confers no mathematical

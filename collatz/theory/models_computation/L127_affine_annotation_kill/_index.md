@@ -163,7 +163,7 @@ under three binding caveats — the only content
 behind this page's depends_on) are standing assessments recorded in
 _proof.md secs. 5-6; the lemma itself never uses L108. Machine
 evidence green in quick and full modes. Holding at tier 1: an
-independent fresh-context verification campaign, frozen before any
+independent fresh-context verification pass, frozen before any
 author surface was read, rebuilt the base layer from scratch (its
 own Terras bijection with CRT lifting, prefix identity and rho
 recursion, two-ones closed form and stratum identity to j <= 13,
@@ -181,13 +181,16 @@ its first heavy pools landed all-degenerate strata and correctly
 found no certificate until both g parities were probed, the
 distinct-slopes clause doing real work. The dependency audit
 confirmed sections 1-4 clean of L108. No Lean declaration is
-planned for this claim.
+planned for this claim. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 
 - [x] Proved for every rig (m odd >= 3, b = +-1), self-contained in
   sections 1-4; holding at tier 1 (independent fresh-context
-  campaign rebuilt the base layer from scratch, found certificates
+  review rebuilt the base layer from scratch, found certificates
   at three moduli beyond the committed grid across eight rigs, and
   surfaced the b = -1 degenerate-stratum boundary now in the
   statement).

@@ -195,7 +195,10 @@ and the exact slack — m-residue steering — is named in scope]].
 - [x] Proved (tier 1): the kill-side ledger stands as filed -- the
   scoping map, the cone/telescope budget, the release anatomy, and
   the two-clocks ceilings -- with all machine legs green on
-  re-derivation and frozen counts reproduced exactly.
+  re-derivation and frozen counts reproduced exactly. No record of
+  that verification (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record
+  is filed under `evidence/verify/` or the tier is revised.
 - [x] Consumed content scoped honestly: the L3 - 1 refinement and
   the moving-window fence price cited from L521, the channel kills
   and cascade prior art under L305's atlas fold; only the

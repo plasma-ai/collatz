@@ -201,7 +201,7 @@ the two mixed instances. The Ax5 tight proofs consume Lemma M Step 3
 requires (Nd) for j >= 2 (automatic for j = 1) -- the
 hypothesis is carried, not hidden. The one open item is [GAP-J2b],
 recorded as a door. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- the filed verdict table
+fresh-context refutation review -- the filed verdict table
 confirmed faithful to the record row for row with the supersession
 history correctly reflected and the fiat-vs-theorem tags explicit,
 every constant re-derived by hand (the CRT count with its declared

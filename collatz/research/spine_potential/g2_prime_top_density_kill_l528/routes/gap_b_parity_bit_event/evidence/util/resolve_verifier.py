@@ -378,7 +378,7 @@ def main():
     ap.add_argument("--blocks", type=int, default=120)
     args = ap.parse_args()
 
-    results = {"stamp": "126.2", "seat": "RESOLVE", "code_path": "third"}
+    results = {"code_path": "third"}
     terms = []
     for seed in (92033, 51769, 48545):
         terms.append(check_literal(seed, 1, f"seed_{seed}", results))

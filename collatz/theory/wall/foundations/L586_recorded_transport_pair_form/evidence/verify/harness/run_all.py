@@ -71,7 +71,7 @@ def main() -> int:
 
     legs = [
         (
-            "lot_b_word_first.py",
+            "subject_b_word_first.py",
             [
                 "--word-max-e",
                 str(args.word_max_e),
@@ -83,7 +83,7 @@ def main() -> int:
             "LOT_B_WORD_FIRST_PASS",
         ),
         (
-            "lot_b_integer_structure.py",
+            "subject_b_integer_structure.py",
             [
                 "--pair-bound",
                 str(args.pair_bound),
@@ -95,7 +95,7 @@ def main() -> int:
             "LOT_B_INTEGER_STRUCTURE_PASS",
         ),
         (
-            "lot_a_operator_capacity.py",
+            "subject_a_operator_capacity.py",
             [
                 "--cut-left",
                 str(args.cut_left),
@@ -113,7 +113,7 @@ def main() -> int:
             "LOT_A_OPERATOR_CAPACITY_PASS",
         ),
         (
-            "lot_a_components.py",
+            "subject_a_components.py",
             [
                 "--collision-max-k",
                 str(args.collision_max_k),

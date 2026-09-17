@@ -3,7 +3,9 @@
 ## Header block — vehicle and freeze
 
 - **Vehicle**: the independent verifier (a fresh-context verification
-  under `wiki/nodes/verify.md`), commissioned by the author branch's
+  under `wiki/nodes/verify.md`, the review contract at that pin; its
+  surviving law is `wiki/verification.md`), commissioned by the author
+  branch's
   commissioning manager.
 - **Branch**: the author branch at freeze; **pinned commit**:
   `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`.
@@ -22,7 +24,9 @@
   `math/wall/wallb/d2_d3/L301_horizon_non_closure/_index.md` (statement +
   standing record), and the pinned `tools` package (for leg A).
 - **Read live at verdict-filing time**: `math/lemmas.md` (the ledger rows
-  L247, L246, L301, L196, L200, L245), `wiki/nodes/verify.md` (the charter,
+  L247, L246, L301, L196, L200, L245), `wiki/nodes/verify.md` (the review
+  contract at that pin, whose surviving law is `wiki/verification.md`; the
+  charter,
   whole).
 - **Statement fidelity**: the card's `statement:` block at the pin is
   byte-identical to the seed's copy (machine-compared, 55/55 lines).
@@ -220,7 +224,7 @@ itself refuted as stated on dependency grounds, with parts (i)/(ii)
 recorded as having survived independent attack as fragments). This is the
 weakest step because its entire warrant is imported: see (e). NOT
 ATTEMPTED: an independent re-derivation of the L301 family-response
-closed forms (out of docket scope; re-deriving a neighbor row is burn).
+closed forms (out of assignment scope; re-deriving a neighbor row is burn).
 
 ## (d) The strongest attack attempted, and why it failed
 
@@ -274,7 +278,7 @@ commissioning base = the pin):
 **Reading 1 — current ledger state**: (e) FAILS outright. Two
 statement-text citations point at rows currently refuted as stated
 (L301, L246), and the headline clause additionally rides two tier-0 rows
-(L196, L200). Under the grading instrument this docket already applied to
+(L196, L200). Under the grading instrument this assignment already applied to
 L246 and L301 (unproved load-bearing premises ground a proof-standing
 refutation of the frozen row, before the stale rule), the same outcome
 would follow for L247's frozen text — that classification belongs to the
@@ -301,19 +305,19 @@ could inline it and drop the L246 import entirely; the L301 import
 ## Not attempted (recorded honestly, never silently narrowed)
 
 - Independent re-derivation of L301's family-response closed forms (the
-  content behind the alpha = 0 forcing) — out of docket; filed as the
+  content behind the alpha = 0 forcing) — out of assignment; filed as the
   import it is in (c3)/(e).
 - Independent confirmation that the committed exhibits fail under the
   charter map C (the card records this from a prior pass; all my legs use
   T as the statement fixes).
 - Any attempt to CLOSE fence F-a (prove margin events cannot block all
   l in {0, 1, 2} on every z-ladder rung, or exhibit a blocking ladder) —
-  that is the door's open problem, not this verification's docket; my c2
+  that is the door's open problem, not this verification's assignment; my c2
   strengthening narrows it but does not close it.
 
 ## Independence section
 
-- **Subscription check**: the subscription table was empty at the first
+- **Incoming-message check:** no incoming-message subscriptions were present at the first
   check, nothing auto-wired, nothing consumed; re-checked empty at
   verdict filing. No channel subscribed at any point before this verdict.
 - **Inbox arrivals**: no message was received over the verifier's whole

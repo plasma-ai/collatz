@@ -5,7 +5,7 @@ Stdlib only; arbitrary-precision integers, modular inverses modulo powers of
 two, and exact Fractions.  No floating point in any certificate.  The first
 positional argument is the JSON report destination.  Exit 0 means every
 registered check passed.  These finite checks support, but do not replace, the
-quantified candidate proofs in ../derivation.md.
+quantified candidate proofs in ../_proof.md.
 
 Registered legs:
   P1  the degree-1 Pade pair B = 1 - 2^g x, A = x^2: order 5, leading

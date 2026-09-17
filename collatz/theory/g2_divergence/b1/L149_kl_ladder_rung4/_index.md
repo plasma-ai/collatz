@@ -215,7 +215,7 @@ L149 as the ladder's deepest built rung: the mod-81 system certifying
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full
 modes. Holding at tier 1: an independent fresh-context refutation
-campaign -- the filed statement matched digit-exact to the registry
+review -- the filed statement matched digit-exact to the registry
 row of record
 with the depends_on repair (L52 joins L40, since the proof consumes
 L52's Lemma F verbatim) confirmed honest; every load-bearing step
@@ -233,10 +233,10 @@ convicting red and fast (a 1-ulp c_4 bump breaks the Step F arm);
 and an original independent recomputation -- every pinned constant
 parsed from the proof text, all 54 term tables re-derived from
 scratch, all margins recomputed exactly, and sup-weight frontier
-certification -- failed to refute the claim. The campaign's two
+certification -- failed to refute the claim. The review's two
 precision findings are closed at source: the pinned-weight
 tightness remark in [_proof.md](_proof.md) now attributes its check to
-the campaign's harness, which verifies the pinned weights directly
+the review's harness, which verifies the pinned weights directly
 and certifies both frontier failures genuine at certified
 upper-bound weights (the primary harness's frontier controls are
 lower-bound one-sided, the same finding class recorded on L52); that

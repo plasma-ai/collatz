@@ -25,7 +25,7 @@ v >= 2, m odd. The atlas prices every cell against a deep-top
 mantissa return, by at least seven mechanisms with disjoint
 warrants. Per-mechanism warrant is stated inline: PROVED-HERE legs
 are re-derived on this claim (_proof.md or the evidence); RECORDED
-legs carry the source campaign's derivation with their integer
+legs carry the source program's derivation with their integer
 certificates re-run and their measure inputs cited to
 [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] and
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]].

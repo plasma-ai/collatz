@@ -21,7 +21,7 @@ and selection are recorded beside it. Original notices are preserved.
 # Numerical outside-Eprime carrier estimates
 
 Supplied numerical witnesses in the existing countable Sigma-window and
-fresh-fibre incidence proofs. Original geometry and multiplicities remain.
+fresh-fiber incidence proofs. Original geometry and multiplicities remain.
 -/
 
 namespace Collatz.L715.ND.PositiveDensity

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g2_divergence
@@ -136,7 +136,7 @@ branch isolated, non-boundary re-entry only at a=2, and no
 three consecutive saturated points above 1.
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565_ks_mass_closing_composite/]]: L565 (conditional KS-mass cashing lemma -- refuted as stated by
-pooled fresh-context verification, re-scoped in place): under five
+batch fresh-context verification, re-scoped in place): under five
 named financing hypotheses (exhaustive window-class allocation,
 per-class charge/count caps, an all-levels up-exit tail,
 convention routing, dominance over sum_j j R_j 2^{-j}) the
@@ -145,7 +145,7 @@ L330(a) cash finite run mass and the reciprocal-sum floor. No
 unconditional DIV closure. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566_carry_four_gap_reduction/]]: L566 (conditional CARRY branch template -- refuted as stated by
-pooled fresh-context verification, re-scoped in place): for a
+batch fresh-context verification, re-scoped in place): for a
 CARRY-face orbit with carrier depth d_i = v_2(x_i + 1), IF a
 proved SAT package kills every bounded-depth alternative and a
 proved DEEP inventory/weld plus a consumer-strength windowed
@@ -154,7 +154,7 @@ empty. Sufficiency only; no four-gap exhaustiveness, no branch
 theorems, no universal design laws. Map: T.
 
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567_deep_funnel_identification/]]: L567 (conditional funnel transfer -- refuted as stated by
-pooled fresh-context verification, re-scoped in place): the
+batch fresh-context verification, re-scoped in place): the
 depth-mantissa identity v_2(x - x') = min(d, d') (d != d') or
 d + v_2(m - m') (d = d') holds unconditionally; L548's f = 1
 kernel identity stops at conductor 3^{2k_1}, not an L568
@@ -163,7 +163,7 @@ lands, THEN L568 windowed-minimum lower bounds transfer to the
 inventoried stratum. No one-object identity. Map: T.
 
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568_coset_minimum_reduction/]]: L568 (elementary coset dictionary + conditional reduction --
-refuted as stated by pooled fresh-context verification, re-scoped
+refuted as stated by batch fresh-context verification, re-scoped
 in place): for every odd D >= 3 and unit b, the
 zero-run/twin/sieve dictionary holds unconditionally; IF an
 exhaustive bidirectional inventory theorem carries lift,
@@ -598,7 +598,7 @@ slow-renewal mechanism the natural-boundary lane records above, still
 gates the upper-endpoint window contraction — the observatory's
 concentration program, the level-4 lock, and the zeta splice, each filed
 with honest open status and its doors, including the doors inherited
-from the corpus's recorded idea campaigns on the DIV and CARRY faces. On
+from the corpus's recorded research pushes on the DIV and CARRY faces. On
 the G2'-Z lane the proved core is already in place: the fence sentence
 ([[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]]) closes the
 width-log2(3) stratum of the zero-entropy adversary class at tail level,

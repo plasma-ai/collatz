@@ -112,7 +112,7 @@ caveat read for scope. Wirsching's two sources are tier-0 literature
 context -- cited in full above, held nowhere on the shelves, consumed
 by no proof.
 
-**What would upgrade it.** Acquire both sources into the library/_index.md under
+**What would upgrade it.** Acquire both sources into the library under
 the weaving rule (this edge demands sources the shelves lack); then
 check his generator recursion -- the displayed one-generation
 substitution, eq. (2.1) of the DCDS paper -- against the corpus's

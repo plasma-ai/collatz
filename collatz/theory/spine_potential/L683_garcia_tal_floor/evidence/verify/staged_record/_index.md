@@ -35,6 +35,7 @@ of `ReviewProbe706.lean`, every role on the author's side: the byte set
 was fixed at the author's own adjudication step, the three blind
 transcriptions are the kernel author's, the attack-inherited probes and
 the author's review-step probe, and the negative controls ran across
-four contexts; also "message" for the delivery channel in
+four contexts; also "message" for the delivery channel and the two
+authoring steps named by role in the walk-coverage sentence in
 `statement_correspondence.md`. No audited statement, correspondence
 claim or Lean term is changed.

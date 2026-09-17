@@ -247,7 +247,7 @@ x >= 13 fence exactly placed (at pd x = 11 the upper bound fails as
 integers, 12^24 >= 8 * 11^24; at x = 13 the clause holds), and the
 evidence carries a clause-shaped bridge leg testing the same
 dichotomy. The repaired statement has no adversarial verdict of its
-own: the claim stays tier 0, and a future verification pool owns
+own: the claim stays tier 0, and a future verification batch owns
 the tier.
 
 **Area frame.** [[theory/wall/_index|The wall chapter's closing act of the
@@ -290,7 +290,7 @@ integer arithmetic; ~0.2 s --quick, ~0.5 s full; exit 0 = green.
   wording, the verifier's attack legs adopted runnable under
   evidence/verify/; the repaired statement carries no
   adversarial verdict of its own — tier 0, a future verification
-  pool owns the tier.
+  batch owns the tier.
 - [x] Machine evidence green (identities to ~2^180, the
   clause-shaped bridge dichotomy on [13, 2e5], every clause at
   realized battery instances, the cascade hunt with the
@@ -306,7 +306,7 @@ integer arithmetic; ~0.2 s --quick, ~0.5 s full; exit 0 = green.
    every constant pinned on the proved rows.
 2. Fresh-context verification of the repaired statement — the
    promotion path the bridge-repair paragraph leaves to a future
-   pool.
+   batch.
 
 ## Research
 

@@ -165,7 +165,7 @@ obstructions. The literal existence consequence belongs to L716.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
 quick and full modes. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- with the declared Lemma-F repair
+fresh-context refutation review -- with the declared Lemma-F repair
 scrutinized hardest -- confirmed the repair complete and faithful (the
 corrigendum content carried in full, the non-periodicity hypothesis
 genuinely load-bearing, the necessity counterexamples machine-checked
@@ -179,7 +179,7 @@ original attacks (the fixed-member lift-extension probe that grounded
 the statement's scope sentence, Ray-Pattern on S_W both tracks,
 planted-cycle necessity, K = 7, 8 enumeration) that failed to refute
 the claim.
-The campaign's three precision findings are folded at source (the
+The review's three precision findings are folded at source (the
 Lemma-F scope sentence in the statement and _proof.md, the stale L99 part
 numbering here and in L99's significance prose, and an F/G track swap in
 one _proof.md sentence); its harness is preserved verbatim as

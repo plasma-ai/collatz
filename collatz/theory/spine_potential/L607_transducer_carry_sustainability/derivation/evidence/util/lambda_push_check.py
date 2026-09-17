@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The lambda-push thresholds, certified fresh.
 
-Closes the named intake debt (ATTACK and CONVERGE both declared it NOT RUN):
+Closes a check the derivation had recorded as NOT RUN:
 re-certify, in exact rational arithmetic, the N24 occupancy-bootstrap
 induction at the pushed sparsity factors
 
@@ -9,14 +9,14 @@ induction at the pushed sparsity factors
 
 finding the least induction base K2 at which one full 50-period closes
 (the same four-piece closure as the filed leg
-`leads/transducer_carry_sustainability/evidence/util/occupancy_bootstrap_check.py`,
-whose structure this script re-implements with lambda as a parameter), plus
-the exact least integer exponents for the resulting occupation exponents
+`util/occupancy_bootstrap_check.py` beside this script, whose structure this
+script re-implements with lambda as a parameter), plus the exact least
+integer exponents for the resulting occupation exponents
 eta = log(1/lambda)/log(3/2).
 
-The dead-predecessor radio claimed (497/500, 4087, eta > 1/68) and
-(993/1000, 5209, eta > 1/58). Verified outcome at this seat: the least K2
-for 497/500 is 4088 (the radio's 4087 is REFUTED, off by one — pinned by the
+An earlier working note claimed (497/500, 4087, eta > 1/68) and
+(993/1000, 5209, eta > 1/58). Verified outcome here: the least K2 for
+497/500 is 4088 (the earlier 4087 is REFUTED, off by one — pinned by the
 `radio_4087` mutation); 5209 and both eta exponents are CONFIRMED.
 
 Positive control: the same fresh code at the filed lambda = 199/200 must
@@ -157,8 +157,8 @@ MUTATIONS = [
     # exponent 67 for lambda' = 497/500: (500/497)^67 < 3/2, so claiming
     # eta' > 1/67 must fail the sharpness predicate.
     ("eta_mid_67", "LP4_ETA_MID_SHARP"),
-    # the dead-predecessor radio claimed K2' = 4087; the computed least K2
-    # is 4088, so asserting the radio's number must fail the pin predicate.
+    # the earlier working note claimed K2' = 4087; the computed least K2
+    # is 4088, so asserting that number must fail the pin predicate.
     ("radio_4087", "LP2_MID_LEAST_K2_4088"),
 ]
 

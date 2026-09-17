@@ -118,7 +118,7 @@ random words. Runtime is seconds.
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); every part is machine-checked by the
 evidence. Holding at tier 1: an independent fresh-context
-refutation campaign -- an evaluator and move implementation
+refutation review -- an evaluator and move implementation
 designed from the statement alone, parts (1), (2), (4)
 exhaustively confirmed on seven rungs, and part (3)'s reachability
 re-proved by BFS reaching every C(n-1, k-1) word in both
@@ -128,7 +128,10 @@ machinery of the area (certified ladder tables, window sweeps, and
 the rung-lattice anatomy around
 [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]]'s floor
 arithmetic) as the layer that makes their searches searches over
-real cycles.
+real cycles. No record of that verification (revision, scope, verdict)
+is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier
+is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the ladder-anatomy stratum: the exact parametrization of a
@@ -140,7 +143,7 @@ under every window sweep]].
 - [x] All four parts proved by the self-contained argument in
   [_proof.md](_proof.md); evidence green (exhaustive small-rung and
   seeded deep-rung checks, exact arithmetic).
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (reachability re-proved by BFS in both directions).
 - [x]
   [[research/g0_cycles/achievable_set_parametrization_l120/doors/mitm_many_move_hunt/_index|mitm_many_move_hunt]]

@@ -119,7 +119,7 @@ class is killed on the l = 1 arm, floor-guarded avoidance is dead at
 every scale (the family), and the open l = 1 classes are m <= -5 and
 m > 0.
 
-FRAGMENT-SURVIVAL NOTE. A pooled fresh-context verification refuted
+FRAGMENT-SURVIVAL NOTE. A batch fresh-context verification refuted
 old L645's all-epoch
 recurrence, but independently reconstructed L646's spine, window
 and family clauses. S3 consumes only repaired L645's positive-drift

@@ -9,9 +9,11 @@ desc: |
   verified-grade condition; uncashed -- the canonical-core composed
   closure still owes its statement of record before it sheds its
   last hypothesis.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T00:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt

@@ -66,7 +66,7 @@ def run(repo_root: Path, controls: bool) -> int:
         )
         require(printed_passes == 44, f"unexpected printed PASS count {printed_passes}")
         stale_count = "printed all 34 pass rows"
-        require(stale_count in pool_report, "pool report's attacked count is absent")
+        require(stale_count in pool_report, "batch report's attacked count is absent")
 
         if controls:
             repaired = theorem.replace(

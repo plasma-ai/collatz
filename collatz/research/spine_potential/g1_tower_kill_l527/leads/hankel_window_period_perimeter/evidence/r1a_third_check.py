@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""r1a_third_check.py -- work item W3, leg R.
+"""r1a_third_check.py -- leg R.
 
-This seat's OWN third implementation of both sides of THEOREM R1(a)
-(frozen ramp lead, display read this session):
+A third, independent implementation of both sides of THEOREM R1(a)
+(read from the frozen ramp lead's display):
 
     nu(v) = -1 - rho * [ f_q(rho) - 2^(-g0) * f_q(rho * 2^(-h)) ]   in Z_2,
 
@@ -10,7 +10,7 @@ with q = 3^c / 2^(c+h), rho = 2^(d0+g0) / 3^(d0),
 f_q(x) = sum_{n>=0} q^(-n(n+1)/2) x^n.
 
 Side A -- the KERNEL carry recursion, transcribed from
-lean/.../L601_TapeInfinitudeForm/Statement.lean read this session:
+lean/.../L601_TapeInfinitudeForm/Statement.lean:
     carry:  C_0 = 0,  C_{N+1} = 3^{bit_N} * C_N + bit_N * 2^N
     ones:   O_N = sum_{k<N} bit_k
     nuPrefix_eq_neg_carry + norm_nuTerm_le:

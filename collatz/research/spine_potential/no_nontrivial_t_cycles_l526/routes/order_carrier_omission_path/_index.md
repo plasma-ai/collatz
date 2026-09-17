@@ -302,7 +302,7 @@ lead) kills any invariant that already separates at the mod-P level
 alone -- a rank-one invariant cannot be an omission proof. A shelf-grade source check (Lagarias's
 annotated bibliography, algebraic number theory entries) rides the
 mint: each ingredient is elementary, but the organized carrier and its
-corner instantiation appear unpublished after the recorded library/_index.md
+corner instantiation appear unpublished after the recorded library
 grep.
 
 ## The exponential-sum instrument lane (small-subgroup energy)

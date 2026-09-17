@@ -181,7 +181,7 @@ checked exactly.
    tier ladder requires; the exhaustive legs give a verifier exact
    replay targets, and
    [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
-   tier-1 refutation campaign has already re-derived the d = +1
+   tier-1 refutation review has already re-derived the d = +1
    engine lemmas by hand and battery-tested them over all 510 words
    of length <= 8 in exact arithmetic]] — ready-made material, never
    a substitute for the fresh-context pass this page needs.

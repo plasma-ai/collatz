@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-# strip_check.py -- odyv1 LOTS 5+6 (L320 odyssey_width, L321
-# odyssey_twinstrip) refutation driver. One file for both lots (shared
-# strip machinery); every check tagged [LOT5] / [LOT6].
+# strip_check.py -- refutation driver for two subjects (L320 odyssey_width,
+# L321 odyssey_twinstrip). One file for both subjects (shared strip
+# machinery); every check tagged [LOT5] (L320) / [LOT6] (L321).
 #
-# Independent reimplementation, NO code shared with the authoring pod
+# Independent reimplementation, NO code shared with the author's evidence
 # (g2p_fourier/): own O-interval sweep for the exact strip test, own DP,
 # own forced-run and survival scanners, own Sturmian generator and
 # factor-complexity check, negative controls exercising the real
 # checkers. Only the INPUT SPECS (scan windows, caps, cells) follow the
-# pod's published runs so counts are comparable. Exact integer
+# author's published evidence so counts are comparable. Exact integer
 # arithmetic in every verdict path; floats display-only and marked.
 #
 # Claims under attack (registry L320 / L321, brief a8 / a7, restated):

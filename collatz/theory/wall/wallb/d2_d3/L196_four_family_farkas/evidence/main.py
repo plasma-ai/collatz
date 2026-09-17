@@ -319,8 +319,8 @@ def main():
              Fraction(3, 4), Fraction(9, 10)]
     checker.check(
         'Farkas closure exact at c in {1/2, 2/3, 1/3, 3/4, 9/10}: '
-        '(1-c)ANCHOR + JUMP_X1 = alpha(L3-1) with B1 cancelled; '
-        '(1-c)DESC + JUMP_X = -alpha with B0 cancelled; weights '
+        '(1-c)ANCHOR + JUMP_X1 = alpha(L3-1) with B1 canceled; '
+        '(1-c)DESC + JUMP_X = -alpha with B0 canceled; weights '
         'positive (row coefficients affine in c, so two rationals '
         'already force the symbolic identity)',
         all(closure_holds(c) for c in rates))

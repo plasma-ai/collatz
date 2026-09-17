@@ -151,7 +151,7 @@ elementary number theory — no claim of this corpus is load-bearing for it, and
 the descent-certificate definitions enter as an interface only (the validity
 inequality and the parity-prefix word class named in the statement). Machine
 evidence green in quick and full modes. Holding at tier 1: an independent
-fresh-context verification campaign, coding from the statement text alone,
+fresh-context verification pass, coding from the statement text alone,
 recomputed the admissible set A(M) two ways (cell representatives against a wide
 brute enumeration) on 128 moduli including eight beyond the evidence grid's
 M <= 48 — anchors A(8) = {5, 7} and A(3) = {1, 2} confirmed, 91/128 moduli
@@ -167,13 +167,15 @@ arithmetic, two-directional admissible-set enumeration, below-floor witness
 hunts, lattice and coverage batteries — is recorded at the
 [[research/models_computation/denominator_realization_l108/doors/refute_the_realization/_index|refute_the_realization]]
 door, walled by the finite exactness of every check. No Lean declaration exists
-for this claim in this tree.
+for this claim in this tree. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's assertion
+until a record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved by standalone elementary number theory
   ([_proof.md](_proof.md)); holding at tier 1 (independent
-  fresh-context verification campaign coding from the statement text
+  fresh-context verification pass coding from the statement text
   alone, no counterexample at any leg).
 - [x] Evidence green in quick and full modes, including both
   floor-necessity witnesses and three mutation-falsifiability legs.

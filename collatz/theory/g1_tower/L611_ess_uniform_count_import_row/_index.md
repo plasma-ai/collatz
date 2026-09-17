@@ -205,7 +205,7 @@ is consumed outside its authoring chain.
 ## Current standing
 
 Proved as repaired, tier 0 — the card above is the repaired card; the
-refuted verdict attaches to the pre-repair card only.  The pooled
+refuted verdict attaches to the pre-repair card only.  The batch
 dependency-ordered verification pass of record (freeze pin 837cce4d)
 adjudicated the pinned card refuted-as-stated, graded and accepted in
 the commissioning chain, not by the author, on exactly one defect,
@@ -223,7 +223,7 @@ count-only scope; those survived the stated attacks."  The pass's keeper
 harness is adopted under `evidence/verify/` (structurally disjoint:
 prime-factor synthesis and a balanced product tree, fraction-free rank
 elimination, closed-form anchor generation; three named failing inputs).
-The named gate is now PASSED: the pooled post-repair re-verification
+The named gate is now PASSED: the batch post-repair re-verification
 (an isolated blind pass at its recorded pin)
 adjudicated this repaired row REFUTATION-FAILED whole — the carrier-seam
 disclosure matches the authenticated sources, the ESS and
@@ -242,15 +242,15 @@ in this corpus.
 
 - [x] Primary ESS transcription, carrier reconciliation, held sources,
   specialization constants, and runnable seam checks assembled.
-- [x] Statement repair per the pooled verification verdict (by the owner):
+- [x] Statement repair per the batch verification verdict (by the owner):
   the carrier's eq (1.3) index-set seam disclosed in place of the false
   "no discrepancy remains" note; the pass's keeper harness adopted
   under evidence/verify/.
-- [ ] The pooled post-repair re-verification of the repaired row (the
+- [ ] The batch post-repair re-verification of the repaired row (the
   pre-repair card's pass returned refuted-as-stated on the
   source-fidelity note alone).
 - [ ] Place the Evertse–Győry and Evertse 2004 frozen bytes on the
-  library/_index.md shelf if the parent elects to carry them.
+  library shelf if the parent elects to carry them.
 
 **Next:**
 

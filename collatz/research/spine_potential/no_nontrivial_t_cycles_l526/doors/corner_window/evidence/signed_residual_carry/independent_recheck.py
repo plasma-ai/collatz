@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Independent re-derivation of the 2.11 attack's first lemma.
+"""Independent re-derivation of the signed-residual carry's first lemma.
 
 Written from `first_lemma.md`'s STATEMENTS only -- no code, helper, or table is
-reused from `tmp/attack/`.  Every table is rebuilt from the stated defining rule
+reused from the attack drivers.  Every table is rebuilt from the stated defining rule
 (4), never from the attack's recursion, and the recursion (5) is then tested
 against it.  All deciding arithmetic is exact (int / Fraction); the only Decimal
 work is the corner-constant cross-check, run at a precision the attack did not

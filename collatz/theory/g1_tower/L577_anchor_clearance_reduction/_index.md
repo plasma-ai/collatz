@@ -145,7 +145,7 @@ is what carries the claim for divergent orbits.
 ## Current standing
 
 Proved, tier 1 — the pinned statement survived an independent fresh-context
-adversarial verification charged to refute it: the pooled dependency-ordered
+adversarial verification charged to refute it: the batch dependency-ordered
 verification (L577, L578, L579, L580, the repaired L428), an isolated
 fresh-context pass reading only bytes at pin
 `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed L577 refutation-failed —
@@ -183,7 +183,7 @@ primary-source literature pass.
   [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
   lead.
 - [x] Independent fresh-context verification: refutation-failed under the
-  pooled dependency-ordered pass at pin `3b0c8dd0` (the batch's one
+  batch dependency-ordered pass at pin `3b0c8dd0` (the batch's one
   whole-row pass); tier 1 asserted on that pass.
 - [ ] Literature flag discharged by the primary-source literature pass.
 

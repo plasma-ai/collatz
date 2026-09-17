@@ -104,7 +104,7 @@ is asserted; L620 remains tier 0.
 ***
 
 **Tier 0, author-recorded — no tier is asserted. The page has had one
-non-author adversarial pass (the pooled fresh-context verification at
+non-author adversarial pass (the batch fresh-context verification at
 frozen subject `d4dcc55e`: refuted-as-stated on three grounds, surviving
 fragments by name — see Standing); the statement above is the
 author-executed repair, which two later examiner reports have read
@@ -226,7 +226,7 @@ planted controls (`--control skip-survivor`, `--control unsafe-width`)
 must exit 1. Expected terminal line `RESULT: PASS (20/20 checks)`.
 
 **Standing.** Tier 0, author-recorded. The
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|pooled fresh-context verification]]
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|batch fresh-context verification]]
 (its report of record with the L620 keeper leg; frozen subject at revision
 `d4dcc55e`) returned REFUTED-AS-STATED on three exact grounds — the
 universal bounded-depth corner threshold corollary fails on a
@@ -276,7 +276,7 @@ reported bounds, not values, and the statement above does not assert them.
   (displayed width `3e-15`) by the direct six-fold sum
   (`evidence/sigma3_exact.py`), Lemma E's depth-3 bound cross-checked against
   it, depth-3 Haar-law comparisons recorded.
-- [x] Non-author audit executed (the pooled fresh-context verification at
+- [x] Non-author audit executed (the batch fresh-context verification at
   frozen subject `d4dcc55e`: REFUTED-AS-STATED on the three grounds named
   in Standing; surviving fragments by name) and the statement repaired at
   the owner's pen — threshold event retained in (D), `sigma_1`/`sigma_2`

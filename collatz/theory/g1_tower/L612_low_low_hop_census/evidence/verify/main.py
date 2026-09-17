@@ -12,7 +12,7 @@ detected false density-scale note on the pinned card.  It does not prove the
 published ESS theorem or exhibit a divergent Collatz orbit.
 """
 
-# Keeper copy of the pooled docket harness leg (verify_l612.py, freeze pin
+# Keeper copy of the batch harness leg (verify_l612.py, freeze pin
 # 837cce4d), adopted onto this card as evidence/verify/main.py. The leg is
 # self-contained (no repository paths, standard library only), runs from this
 # directory with python3, and needed no adaptation beyond this note; the

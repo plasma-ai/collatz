@@ -40,20 +40,15 @@ map](assets/SOURCE_MAP.md.txt) for the examiner's question, assumptions,
 eligibility/isolation account, literal comparisons, attempted refutations,
 actual access and limits; every comparison, excerpt range, read-scope statement
 and finding is the examiner's. The source map's input inventory lists the
-mathematical inputs by path and reading depth; the repository pages the examiner
-read as operating context (README, wiki conventions and campaign guides at the
-subject revision) are named in prose as isolation facts and omitted from the
-inventory because they are not mathematical inputs. Under convention 9 the
-following were taken out of both documents: per-file SHA-256 columns and hash
-sentences; byte counts and Git blob ids of repository files, manifests and
-slices; the reviewer's deployment identifiers, so that the reviewer is named by
-role and model only; the inventory of the reviewer's own deployment files; and
-the passages recording the reviewer's operating context and delivery state,
-which `wiki/verification.md` excludes from the durable record. The sentences
-that described the delivered input copies, page images, helpers and records as
-retained were put in the past tense, so that they describe the original return.
-The subject revision, paths, read scopes, comparisons, findings and PASS verdict
-are unchanged.
+mathematical inputs by path and reading depth; the repository guidance pages the
+examiner read at the subject revision are named in prose as isolation facts and
+omitted from the inventory because they are not mathematical inputs. Both
+documents were reduced under convention 9 to their subject, independence facts
+and findings, with the reviewer named by role and model only; the sentences that
+described the delivered copies, page images, helpers and records as retained
+were put in the past tense, so that they describe the original return. The
+subject revision, paths, read scopes, comparisons, findings and PASS verdict are
+unchanged.
 
 ## Assessment and reading boundary
 
@@ -92,17 +87,15 @@ or consumer assertions. This filing does not repeat those source comparisons.
 
 ## Original return
 
-The examiner's two page images, the identity manifests, the reproduction
-instructions and reconstruction helper, the ten operating snapshots and the
-delivery marker from the original return are not retained. The report's
-mentions of them describe the original delivery; the images are reproducible
-from the held PDF at the recorded pages and resolution, and the helper was
-never mathematical evidence and was not executed or assessed by the filing.
-Its reported extraction and altered-manifest checks remain examiner reports;
-running it would not reproduce the source-fidelity judgment. Original absolute
-path strings inside the historical documents are documentary metadata;
-reconstruction is anchored by the preserved subject pages and the consumer's
-main-history copy named above.
+The examiner's page images, manifests, helpers and records from the original
+return are not retained. The report's mentions of them describe the original
+delivery; the images are reproducible from the held PDF at the recorded pages
+and resolution, and the helper was never mathematical evidence and was not
+executed or assessed by the filing. Its reported extraction and altered-manifest
+checks remain examiner reports; running it would not reproduce the
+source-fidelity judgment. Original absolute path strings inside the historical
+documents are documentary metadata; reconstruction is anchored by the preserved
+subject pages and the consumer's main-history copy named above.
 
 Later custody, reading and runtime records remain separate external records;
 they are not original keepers or source-fidelity evidence and create no new

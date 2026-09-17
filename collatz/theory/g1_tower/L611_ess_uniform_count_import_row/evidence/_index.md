@@ -16,7 +16,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: The keeper harness of the batch independent review whose
 adversarial audit adjudicated the pre-repair card refuted-as-stated
 -- the frozen Evertse 2004 carrier prints {1..r}, not
 {1..n}, in eq (1.3), so the card's "same nondegeneracy convention"

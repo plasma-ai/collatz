@@ -19,5 +19,5 @@ updated: 2026-09-05T00:54:50Z
 
 One asset: the pinned third-party dependency versions the preserved
 verifier leg installs into its scratch environment, so a rerun
-reproduces the recorded verdict against the same library/_index.md versions
+reproduces the recorded verdict against the same library versions
 rather than whatever is current.

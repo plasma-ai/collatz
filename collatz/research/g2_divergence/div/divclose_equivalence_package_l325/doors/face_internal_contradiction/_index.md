@@ -8,9 +8,11 @@ desc: |
   Blocked on an instrument: it needs a proved sweeper pin ("cofinal
   W-tame returns force near-exhaustive harmonic sweeping below the
   running peak"), which no verified claim supplies.
+tags: []
+sources: []
 status: dormant
 created: 2026-07-23T23:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/div/divclose_equivalence_package_l325/doors/face_internal_contradiction

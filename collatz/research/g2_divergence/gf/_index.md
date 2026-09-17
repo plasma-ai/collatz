@@ -38,4 +38,9 @@ transports verbatim under negation).
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The gf family follows the orbit generating function: a divergent orbit forces an
+irrational series, since rational series force eventual periodicity. Its live
+door is the pinning package that would upgrade irrationality to a
+transcendence-grade exclusion; the obstruction, recorded in the framework
+fences, is that no analytic input yet separates divergent from convergent orbit
+series.

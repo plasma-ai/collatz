@@ -39,7 +39,6 @@ from fractions import Fraction
 from math import log2
 from pathlib import Path
 
-STAMP = "126.2"
 # p* = (2 - log2 3)/(log2 3 - 1) as an exact predicate: p > p* <=> 3^{(1+p)b} > 2^{(2+p)b}
 P_STAR_DECIMAL = "0.7095112913514547"  # for reporting only; all tests are exact
 
@@ -273,7 +272,6 @@ def main() -> int:
     args = ap.parse_args()
 
     payload = {
-        "stamp": STAMP,
         "role": "CONVERGE: creature/twin geometry of the p* threshold",
         "F1_creature_geometry": creature_geometry(),
         "F2_criticality_surface": {

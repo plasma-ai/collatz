@@ -3,7 +3,9 @@
 ## Header block
 
 - **Vehicle**: the independent verifier — a fresh-context verification
-  under `wiki/nodes/verify.md`, commissioned by the author branch's
+  under `wiki/nodes/verify.md` (the review contract at that pin; its
+  surviving law is `wiki/verification.md`), commissioned by the author
+  branch's
   commissioning manager.
 - **Branch**: the author branch at freeze (the verifier runs on its own
   branch off it).
@@ -17,7 +19,9 @@
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/doors/_index.md`
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/doors/sporadic_deep_enders/_index.md`
 - **Also read**: live `math/lemmas.md` (the sentinel reconciliation at the
-  start and the (e) reads at filing time); `wiki/nodes/verify.md` (whole);
+  start and the (e) reads at filing time); `wiki/nodes/verify.md` (whole; the
+  review contract at that pin, whose surviving law is
+  `wiki/verification.md`);
   `tools/tools/core/maps.py` and `tools/tools/core/harness.py` (this
   branch's committed shared package — map-convention confirmation and the
   Checker output protocol); `math/g0_cycles/_index.md` at the pin (the
@@ -77,7 +81,8 @@ assertion (see (e)).
 
 ## (b) Item-by-item verdict against the audit checklist
 
-Canonical modes (`wiki/nodes/verify.md` §Audit checklist):
+Canonical modes (`wiki/nodes/verify.md` §Audit checklist; the review contract
+at that pin, whose surviving law is `wiki/verification.md`):
 
 - **"almost all" → "all"**: no instance. The budget iff is proven for all
   classes (legs A/B exhaustive at sampled parameters, analytic derivation
@@ -298,7 +303,7 @@ under the concurrent wallb verification), L167 `proved`/tier 1, L196
 
 ## Independence section
 
-- **Subscription check**: the subscription table was empty at every check
+- **Incoming-message check:** no incoming-message subscriptions were present at every check
   this run (nothing auto-wired, nothing to unsubscribe, nothing
   subscribed before this verdict).
 - **Inbox arrivals**: no message was received at any check from the start
@@ -347,7 +352,7 @@ under the concurrent wallb verification), L167 `proved`/tier 1, L196
   the row. Nothing to check.
 - Corpus-lint conformance of the card (naming, link rows, ledger
   generation): gated by the repo's own lint layers, outside this
-  verification's mathematical docket; not re-run here beyond
+  verification's mathematical assignment; not re-run here beyond
   `scripts/test.sh`'s battery at COMMIT.
 - The open door (sporadic deep-enders at unbounded scale): explicitly out
   of scope — the row claims it OPEN, and this verification confirms only

@@ -96,7 +96,7 @@ arithmetic throughout.
 **Current standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), re-derived from first principles for this corpus and
 machine-validated at the bounds `evidence/main.py` states. The statement was
-proved in its source campaign by five genuinely distinct mechanisms (walk normal
+proved in its source program by five genuinely distinct mechanisms (walk normal
 form; word-grammar ledger-size collision; the mod-4 corridor argument carried
 here; ledger pinch; K-indexed case kill with corridor contraction) and survived
 repeated independent refutation-charged verification; those alternates are
@@ -106,14 +106,16 @@ deep starts below 2^34 and all odd mantissas below 2^31 at depth 2; this tree's
 evidence re-runs the exhaust to 2^24 and carries the larger figures as history,
 not warrant. The threshold-w >= 3 consecutive closure is open
 (F_W-FIXED-POINT-FREE), certified empty for m < 2^31 at w in {3, 4} and m < 2^20
-at w = 5 in the source campaign, re-checked here at the bounds the evidence
+at w = 5 in the source program, re-checked here at the bounds the evidence
 states — see
 [[research/g1_tower/consecutive_germ_empty_l378/doors/v3_all_m_closure/_index|the open
 door]]. The long-range zero law is walled by the polynomial-quantum ceiling —
 see [[research/g1_tower/consecutive_germ_empty_l378/doors/long_range_zero_law/_index|the
 walled door]]. No Lean declaration for this claim exists in this tree. Holding
 at tier 1: an independent fresh-context adversarial pass charged to refute the
-row failed to do so.
+row failed to do so. No record of that verification (revision, scope, verdict)
+is retained in this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim on the return side's germ face: the one zero law of the

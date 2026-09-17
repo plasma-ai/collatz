@@ -19,7 +19,7 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
+[[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification pass whose
 adversarial pass adjudicated the pre-repair statement
 refuted-as-stated -- the promised frozen Evertse-1984 SHA-256 was
 absent from the artifact -- while both S-unit reductions,

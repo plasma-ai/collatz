@@ -100,26 +100,19 @@ map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison,
 excerpt range, read-scope statement and finding is theirs. They were renamed
 from `REPORT.txt` and `SOURCE_MAP.txt` to the sibling records' names. The source
 map's input inventory lists the mathematical inputs by path and reading depth;
-the repository pages the examiner read as operating context (README, wiki
-conventions and campaign guides at the subject revision) are named in prose as
-isolation facts and omitted from the inventory because they are not mathematical
-inputs. Under convention 9 the following were taken out of both documents:
-per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
-repository files, manifests and slices; the reviewer's deployment identifiers,
-so that the reviewer is named by role and model only; the inventory of the
-reviewer's own deployment files; and the passages recording the reviewer's
-operating context and delivery state, which `wiki/verification.md` excludes from
-the durable record. The sentences that described the delivered input copies,
-page images, helpers and records as retained were put in the past tense, so that
-they describe the original return. The subject revision, paths, read scopes,
+the repository guidance pages the examiner read at the subject revision are
+named in prose as isolation facts and omitted from the inventory because they
+are not mathematical inputs. Both documents were reduced under convention 9 to
+their subject, independence facts and findings, with the reviewer named by role
+and model only; the sentences that described the delivered copies, page images,
+helpers and records as retained were put in the past tense, so that they
+describe the original return. The subject revision, paths, read scopes,
 comparisons, findings and PASS verdict are unchanged. The reviewed source pages
 are preserved under `assets/subject/` as described above.
 
-The examiner's three page images, the input manifest, rendering record and
-reconstruction helper, and the delivery marker from the original return are
-not retained, and neither are the operating-control copies assembled at
-filing. The report's mentions of them describe the original delivery; the
-images are reproducible from the held PDF at the recorded pages and
-resolution, and the helper was never mathematical evidence and was not
-executed during filing. Historical absolute paths in the original documents
-are provenance, not dependencies needed to inspect the retained records.
+The examiner's page images, manifests, helpers and records from the original
+return are not retained. The report's mentions of them describe the original
+delivery; the images are reproducible from the held PDF at the recorded pages
+and resolution, and the helper was never mathematical evidence and was not
+executed during filing. Historical absolute paths in the original documents are
+provenance, not dependencies needed to inspect the retained records.

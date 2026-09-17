@@ -1,10 +1,10 @@
 """Shared exact-arithmetic core for the L248 attack legs.
 
-Fresh implementation written by the verify steward from the pinned claim
+Fresh implementation written by the reviewer from the pinned claim
 statement and proof (pin 516e138917a80a8d9eecd321dd40236f87efafa1).
 Nothing here is copied from the author's evidence; the schedule
 primitive, the direct-iteration hop, the read vectors, and the L3 sign
-type are this steward's own routes.  Exact-arithmetic discipline: Python
+type are this reviewer's own routes.  Exact-arithmetic discipline: Python
 big integers and fractions.Fraction only — no float touches any verdict
 path.
 

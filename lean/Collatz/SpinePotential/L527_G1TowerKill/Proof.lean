@@ -10,13 +10,13 @@ Two things live here:
    through the term-shift recurrence and the attained-max facts of
    Statement.lean. This is what makes the H1/H2 horns non-vacuous
    quantifications.
-2. The `H1DefectExhibit` namespace: the RETIRED weak H1 horn
-   (checkpoint depths merely UNBOUNDED along pd times), the retired
-   dichotomy Prop pinned on it, and the kernel-checked tautology that
-   forced the horn's repair -- the retired dichotomy is provable from
-   the OL0 layer and classical logic alone, never even reading the
+2. The `H1DefectExhibit` namespace: the weak H1 horn (checkpoint
+   depths merely UNBOUNDED along pd times), the dichotomy Prop pinned
+   on it, and the kernel-checked tautology that rules the weak horn
+   out as the statement's H1 -- that dichotomy is provable from the
+   OL0 layer and classical logic alone, never even reading the
    divergence hypothesis, so a G1 kill formalized against the weak
-   horn would have registered false progress. Kept as kernel evidence
+   horn would register false progress. This is the kernel evidence
    for why the live H1 is `PdDepthsTendToInfinity`; consumed by
    nothing.
 -/
@@ -91,14 +91,13 @@ theorem h1_iff_not_h2 (n : ℕ) :
     push Not at h2
     exact h2 V
 
-/-! ### The F-AFA-1 defect exhibit (RETIRED forms + the
-kernel-checked tautology that forced the H1 repair) -/
+/-! ### The weak-horn defect exhibit (the weak forms and the
+kernel-checked tautology that rules them out as H1) -/
 
 namespace H1DefectExhibit
 
-/-- RETIRED (preserved verbatim under this namespace): the shell's
-original H1 -- checkpoint depths UNBOUNDED along pd times. Strictly
-weaker than prose-H1 (depths TENDING to infinity, now
+/-- The weak H1 horn: checkpoint depths UNBOUNDED along pd times.
+Strictly weaker than the statement's H1 (depths TENDING to infinity,
 `Collatz.L527.PdDepthsTendToInfinity`): the depth stream
 2, 3, 2, 4, 2, 5, ... satisfies this AND `BoundedDepthSubsequence`
 simultaneously, so the horns OVERLAP instead of partitioning. Kept
@@ -108,18 +107,17 @@ def UnboundedCheckpointDepths (n : ℕ) : Prop :=
   ∀ B : ℕ, ∃ k, IsPd (collatzT^[k] n) ∧
     B ≤ padicValNat 2 (collatzT^[k] n + 1)
 
-/-- RETIRED (preserved verbatim): the dichotomy Prop pinned on the
-weak horn. -/
+/-- The dichotomy Prop pinned on the weak horn. -/
 def TheoremAFDichotomyStatement : Prop :=
   ∀ n : ℕ, 1 ≤ n → L529.DivergentOrbit n →
     UnboundedCheckpointDepths n ∨ L528.BoundedDepthSubsequence n
 
-/-- **The tautology (the repair's evidence):** the retired dichotomy
-Prop is provable from OL0(b) + classical logic alone; the proof never
-even uses the divergence hypothesis. Formalizing a G1 kill against
-the weak horn would therefore have registered false progress -- which
-is why the live H1 is `PdDepthsTendToInfinity` and the live branch
-structure is the L315 iff. -/
+/-- **The tautology:** the weak-horn dichotomy Prop is provable from
+OL0(b) + classical logic alone; the proof never even uses the
+divergence hypothesis. Formalizing a G1 kill against the weak horn
+would therefore register false progress -- which is why the live H1
+is `PdDepthsTendToInfinity` and the live branch structure is the
+L315 iff. -/
 theorem dichotomyStatement_tautology : TheoremAFDichotomyStatement := by
   intro n _ _
   by_cases h : L528.BoundedDepthSubsequence n

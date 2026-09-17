@@ -208,7 +208,7 @@ def main() -> int:
     runs = within_run_laws()
     switch = switch_law()
     table = escape_table()
-    report = {"stamp": "167.1", "arithmetic": "exact int/Fraction",
+    report = {"arithmetic": "exact int/Fraction",
               "checks": CHECKS, "failures": FAILURES,
               "within_run_laws": runs, "switch_law": switch,
               "escape_ledger": table}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact bounded census probe for iteration 2.6.
+"""Exact bounded census probe, the census route's five-band r2 instrument.
 
 This is a scratch descendant of the tracked shared-prefix mini-port and uses
 the affine state

@@ -134,7 +134,7 @@ source counted 26 certificates at first commit and 32 after the
 K = 1/U_PRIMARY compound closure landed; this page states the final
 count. No inherited label binds here -- tiers are warranted by this tree
 alone, and this page's tier stands on its own re-derivation, green
-evidence, and the fresh-context refutation campaign recorded in
+evidence, and the fresh-context refutation review recorded in
 Standing.
 
 **How to verify.** Read [_proof.md](_proof.md): the four families and
@@ -158,11 +158,13 @@ atoms of the format consume order, which are congruence-only) is
 recorded in _proof.md's penultimate section as standing prose. The
 survivor axes -- what a viable descent format must have that this
 class lacks -- are the two doors.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 an exact-arithmetic candidate battery that defeated the bare 4-family
 witness set at the twin K = 1 with a 3x-1 observable and confirmed the
 mirrored EVEN3X1 kill on all 204 candidates -- failed to refute the
-claim.
+claim. No record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the MARF fence: the complete expressiveness kill of the
@@ -174,7 +176,7 @@ descent]].
 - [x] The kill proved at every template, uniformly in n0, with the
   K = 1 compound closure and the twin mirror; 32/32 exact Farkas
   certificates machine-checked.
-- [x] Tier 1: an independent fresh-context refutation campaign
+- [x] Tier 1: an independent fresh-context refutation review
   survived (204-candidate battery at the twin K = 1).
 - [x]
   [[research/g0_cycles/marf_no_decrease_certificate_l167/doors/state_gated_jsr/_index|state_gated_jsr]]

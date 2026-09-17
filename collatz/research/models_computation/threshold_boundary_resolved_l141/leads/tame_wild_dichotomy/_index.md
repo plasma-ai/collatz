@@ -44,7 +44,7 @@ surrounding RCWA structure theory supplies tameness criteria and a
 structure theory of tame rcwa mappings and groups. Tier-0 context
 throughout: the dichotomy and the wildness theorems are read from
 literature outside this tree, nothing below rests on them as
-verification, and the paper is not yet on the library/_index.md shelf.
+verification, and the paper is not yet on the library shelf.
 
 **Where it meets the corpus.** The corpus's fixed-modulus kills have
 pushed every surviving certificate into the growing-modulus regime
@@ -88,7 +88,7 @@ asserts correspondence and possibility, never standing; the tier
 language above is read off the live pages.
 
 **Upgrade condition.** Import the tame/wild definitions in-tree as
-corpus material, acquire the paper to the library/_index.md shelf, and verify
+corpus material, acquire the paper to the library shelf, and verify
 the exact statements of Kohl 2007's wildness theorems against the
 held source; then test whether tameness criteria decide any of
 L140's undecided boundary shapes -- uncapped v_2 keys, unbounded

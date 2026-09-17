@@ -1,9 +1,11 @@
-/* Independent re-implementation of the deep all-odd sweep
- * (open remainder item 2 of tmp/converge/CONVERGENCE.md).
+/* Independent re-implementation of the deep all-odd sweep (the reduction and
+ * the exhaustion are stated in `_index.md` beside this file; the
+ * return_time_census_path route page consumes them).
  *
  * Claim being re-verified: every window integer n in [t_0+1, X*] with
  * v_2(n+1) = v, for v = 44..74, has a T-orbit iterate below n (hence is
- * not the minimum of any T-cycle).  CONVERGE's implementation was Python,
+ * not the minimum of any T-cycle).  The first implementation, `main.py`
+ * beside this file, is Python,
  * v descending, u ascending, all-odd jump identity + raw T-iteration.
  * This one shares none of that: C, v ascending, u descending, the
  * odd-Syracuse accelerated map only (x -> (3x+1)/2^{v_2(3x+1)}), no jump

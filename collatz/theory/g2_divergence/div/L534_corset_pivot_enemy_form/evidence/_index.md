@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-`main.py` is deterministic and uses Python standard-library/_index.md exact integer and
+`main.py` is deterministic and uses Python standard library exact integer and
 `Fraction` arithmetic through the shared `tools` evidence harness.  Both the
 standard quick flag and the default run execute the same inexpensive checks:
 

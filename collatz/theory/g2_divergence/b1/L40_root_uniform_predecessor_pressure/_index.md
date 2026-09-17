@@ -144,7 +144,7 @@ size floors stand on]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 Holding at tier 1: an
-independent fresh-context refutation campaign -- the filed statement
+independent fresh-context refutation review -- the filed statement
 matched to the registry row exactly (theta = 9/40, c = 1/4, K = 1
 absolute, no exceptional roots), Lemmas A-E and the 3-step theorem
 re-derived by hand (the inverse-step mod-6 classification, the k0
@@ -169,7 +169,10 @@ exact-rational Perron certificates -- is exactly the ladder whose
 first rung is
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]] (the
 27/64 lift, consuming this page's Lemmas A, B, D as substrate), with
-L148 and L149 above it in this area.
+L148 and L149 above it in this area. No record of that verification
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

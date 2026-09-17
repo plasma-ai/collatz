@@ -168,17 +168,20 @@ joins]].
 
 **Standing.** Proved: the proofs re-derived on this page's terms
 and the evidence green. Holding at tier 1: an independent
-fresh-context refutation campaign -- a small-cycle census to
+fresh-context refutation review -- a small-cycle census to
 n = 16 via exact realizers confirming {1-2, -5, -17} with parts
 A/B verified on each, the bookkeeping exhausted over all cyclic
 words to n = 14, the isometry closed independently on mixed-sign
 pairs, and an independent two-sided c_3 enclosure -- failed to
 refute the claim; the part-C floor hypothesis is explicit in the
 statement, and the dependency and convention lines above reflect
-the campaign's findings. Part C's external input, Simons--de
+the review's findings. Part C's external input, Simons--de
 Weger Lemma 12, is consumed at printed strength from the literature
 and is not re-proved here; the claim's tier is capped by that
-citation, as it is for the minima-spread ceiling family.
+citation, as it is for the minima-spread ceiling family. No record of that
+verification (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

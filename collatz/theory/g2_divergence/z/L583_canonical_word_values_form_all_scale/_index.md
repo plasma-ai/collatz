@@ -268,7 +268,7 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 ## Roadmap
 
 - [x] Independent fresh-context adversarial verification ran (the
-  pooled fresh-context verification reporting at commit 50226448, its report
+  batch fresh-context verification reporting at commit 50226448, its report
   retained as
   [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|the
   retained verification report under evidence/verify/]]):
@@ -309,7 +309,7 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 This row is the REMINT of
 [[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
 surviving core, separated after the
-pooled verification pass returned refuted-as-stated on L584's minted
+batch verification pass returned refuted-as-stated on L584's minted
 statement with three named defects (the window-price display, the
 all-phase endpoint clause, the L320(c) citation) and the core
 surviving (the plateau, D+, Theorem C, U, the carry and pigeonhole

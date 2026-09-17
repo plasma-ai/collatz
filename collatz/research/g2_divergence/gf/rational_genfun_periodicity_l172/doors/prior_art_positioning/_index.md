@@ -47,7 +47,7 @@ still call the section-7 problem open.
 
 1. The Lagarias 1990 citation has not been re-verified against the
    paper inside this tree (the paper is not yet in the corpus
-   library/_index.md). Fetch it, read Cor. 2.1b and the p. 37 dichotomy, and
+   library). Fetch it, read Cor. 2.1b and the p. 37 dichotomy, and
    either absorb the citation into _proof.md's attribution section as
    verified prior art or correct the positioning.
 2. The novelty scan for the Bell-Lagarias sec.-7 resolution is a

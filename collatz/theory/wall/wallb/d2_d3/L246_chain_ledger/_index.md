@@ -160,7 +160,7 @@ of algebra, beta-free on the shallow boundary]].
 **Standing.** **REFUTED AS STATED.** The statement's law says `alpha = 0`
 is forced by L301, and corollary (i)'s full-strength unbounded conclusion
 consumes L247.  Both were tier 0 at verdict filing; L301 was also refuted
-earlier in the same pooled verification.  Rule 1 applies before the stale
+earlier in the same batch verification.  Rule 1 applies before the stale
 rule because the dependency failure is itself an auditable substantive
 proof gap.
 

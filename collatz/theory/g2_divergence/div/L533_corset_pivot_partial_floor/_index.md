@@ -166,7 +166,7 @@ record.  The whole row therefore holds at tier 1.
 - [x] Standalone statement, proof, sign-site, three channel fences, and fresh
   finite evidence are present.
 - [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the campaign recorded above.
+  whole row survived the review recorded above.
 - [x] The consumed premises L343(a) and L343(c) stand at tier 1, so the
   whole row is promoted; tier 1 is the standing this tree warrants.
 

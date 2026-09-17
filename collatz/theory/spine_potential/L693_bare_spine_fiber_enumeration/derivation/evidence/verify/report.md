@@ -1,8 +1,8 @@
 ---
 name: theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/report
-title: "Verification report: the compositions docket"
+title: "Verification report: the compositions assignment"
 desc: |
-  The compositions steward's report of record, adopted whole: docket
+  The independent reviewer's report of record, adopted whole: assignment
   components C1-C8 over this lead (C1-C4) and
   anchor_transport_inventory (C5-C8) at the frozen pin -- C4
   refuted-as-stated (the unqualified singleton-boundary consequence;
@@ -16,9 +16,9 @@ created: 2026-08-01T01:52:47Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Verification report: the compositions docket
+# Verification report: the compositions assignment
 
-The pinned docket is **refuted in part**.  The decisive mathematical error is
+The pinned assignment is **refuted in part**.  The decisive mathematical error is
 the unqualified C4 stopping consequence: on a tight cofinal ladder the
 nonsingleton prefix `r_1=1`, with `E_1={5,6}`, forces every next fiber to be a
 singleton and therefore determines the final fiber size.  This contradicts
@@ -324,7 +324,7 @@ million have the stated indices.
 | Model-class transport instead of entailment | **Not applicable.** |
 | Uniformity over an infinite family asserted from finitely many instances | **Refuted for the stopping consequence; pass for the H-window.** The all-prefix boundary claim suppresses the `3<=k<=Q'` inventory.  The exact `k=2,Q'=1` witness is outside it. |
 | Consequence sentences are claim surfaces | **Refuted-as-stated.** “the only finite stopping certificate is the trivial one `|E_J|=1`” is false: `r_1=1` has `|E_1|=2` but forces final size 1 for every continuation.  The preceding Theorem 6 display remains true in its stated range. |
-| Sequence quantifiers carry inventory bounds in the claim text | **Refuted for the consequence.** The theorem fences `3<=k<=Q'`; its “only” sentence drops that fence and the docket explicitly records singletons as the exact decidable boundary. |
+| Sequence quantifiers carry inventory bounds in the claim text | **Refuted for the consequence.** The theorem fences `3<=k<=Q'`; its “only” sentence drops that fence and the assignment explicitly records singletons as the exact decidable boundary. |
 | Reproducibility notes are claims | **Pass.** The replacement harness reproduces Theorem 6 at sizes 3--6, exhausts the boundary witness modulo 16 and a lossy cross-check modulo 64, and the disjoint rational screen reproduces the first four S-dominance violations. |
 | Verdict words spelled in full | **Pass in this report.** |
 | Certified-bracket functions fail loudly | **Pass after independent closure.** The verifier enclosure asserts exact rational width; no capped uncertified bracket is returned. |
@@ -396,7 +396,7 @@ singletons.  Hence the nonsingleton finite prefix `r_1=1` determines the
 final fiber size (it is 1 for every infinite continuation).  It is a finite
 stopping certificate even though `|E_1|=2`.  This directly contradicts both
 the pinned sentence “the only finite stopping certificate is the trivial one
-`|E_J|=1`” and the docket's “singletons the exact decidable boundary.”  The
+`|E_J|=1`” and the assignment's “singletons the exact decidable boundary.”  The
 counterexample is supplied by the boundary lemma rather than contradicting
 it; Theorem 6 proper remains valid in its stated `3<=k<=Q'` range.
 
@@ -633,7 +633,7 @@ hatches.
 | convergence of a relaxed or averaged system standing in for the actual orbit | **Not applicable.** |
 | Model-class transport instead of entailment | **Not applicable.** |
 | Uniformity over an infinite family asserted from finitely many instances | **Pass for the symbolic lemma.** Dependence on `k`, `P_k`, `rho_k`, and `|Lambda|` is explicit. |
-| Consequence sentences are claim surfaces | **Fail under (e).** The pincer and fourth-hatch pricing consume unverified external lead assertions; they are part of this docket component. |
+| Consequence sentences are claim surfaces | **Fail under (e).** The pincer and fourth-hatch pricing consume unverified external lead assertions; they are part of this assignment component. |
 | Sequence quantifiers carry inventory bounds in the claim text | **Pass.** The licensed label inventory and the one-sided `m>=0` collar are explicit. |
 | Reproducibility notes are claims | **Pass.** All six reach counts, zone fences, lift bits, med/max, and scaling constants reproduced. |
 | Verdict words spelled in full | **Pass in this report.** |
@@ -672,12 +672,12 @@ false for large negative `u`.  With the card's earlier explicit convention
 pincer, however, does not survive the dependency audit below.
 
 The reach evidence tests its own clauses and mutations fail closed.  The
-cross-link pincer does not have independent evidence in this docket.  No orbit
+cross-link pincer does not have independent evidence in this assignment.  No orbit
 ensemble statistic is used.
 
 ## C8 (e) dependency check
 
-The standalone reach lemma is self-contained.  The **docket component as
+The standalone reach lemma is self-contained.  The **assignment component as
 filed**, however, expressly includes the pincer, four hatches, and cross-links.
 Its “unbudgeted is false” half consumes `anchor_lift_budget`, whose page in
 turn consumes live L337 at `proved | 0` and says its adversarial pass is owed.
@@ -722,7 +722,7 @@ predicate is used.
   depth collision, and explicit vacuity fences survived.
 - **C8 — refutation-failed on the mathematics; the (e) dependency check
   fails at the live standing.** The reach lemma/counts survived; the
-  docket's pincer and hatch cross-link consequences consume tier-0/open
+  assignment's pincer and hatch cross-link consequences consume tier-0/open
   premises (named at (e)), recorded for the commissioning chain to
   classify.  [Verdict wording corrected on audit: the pinned statement did
   not fall.]

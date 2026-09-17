@@ -9,9 +9,11 @@ desc: |
   rides the mass/frequency roads. Delineation binding: the closing
   content is the wall's corridor lane; this lane's contribution is
   the schedule-side interface. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/critical_line_residue_routing_l313/doors/f2_corridor_closure

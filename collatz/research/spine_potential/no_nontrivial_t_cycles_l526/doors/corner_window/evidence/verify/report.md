@@ -1,19 +1,19 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report
-title: Pooled fresh-context verification report — five-lot filing
-desc: The pooled fresh-context verification's five-lot report of record over the corner-window commission at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Lot 2, the relative-phase wall), adopted whole.
+title: Batch fresh-context verification report — five-subject filing
+desc: The batch fresh-context verification's five-claim batch report of record over the corner-window commission at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Subject 2, the relative-phase wall), adopted whole.
 tags: []
 sources: []
 created: 2026-07-31T18:18:16Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled fresh-context verification report — five-lot filing
+# Batch fresh-context verification report — five-subject filing
 
-All five commissioned lots have been audited in dependency order. This report
-records four `refuted-as-stated` verdicts and one `refutation-failed` verdict.
-It moves no tier; grading and any adoption belong to the commissioner and
-countersigner.
+All five commissioned subjects have been audited in dependency order. This
+report records four `refuted-as-stated` verdicts and one `refutation-failed`
+verdict. It moves no tier; grading and any adoption belong to the commissioner
+and countersigner.
 
 ## Header — vehicle, freeze, and rooted paths
 
@@ -23,42 +23,42 @@ countersigner.
 - Frozen commit: `fcd08fb40b8834aa267eda51b37269f495dc6fba` on the author
   branch at freeze.
 
-- Frozen verifier charter read:
-  `wiki/nodes/verify.md`.
+- Review contract read: the verification contract at the frozen commit
+  (`wiki/nodes/verify.md` there, since superseded by `wiki/verification.md`).
 
-- Verifier home: `<verify-node>` below denotes the verifier's own working
-  directory outside the corpus, not retained; Lot 2's decisive audit
-  harness is adopted beside this report at `relative_phase_wall/audit.py`.
+- Verifier harness: the verifier's own working directory outside the corpus is
+  not retained; Subject 2's decisive audit harness is adopted beside this
+  report at `relative_phase_wall/audit.py`.
 
-- Lot-1 claim page read:
+- Subject-1 claim page read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms.md`.
 
-- Lot-1 code tree read, file by file:
+- Subject-1 code tree read, file by file:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/degree_two_carry_forms/`
   (`_index.md`, `main.py`, `adaptive.py`, `granularity.py`,
   `crosscheck.py`, `corner_sign_certificate.py`, `quadratic_wall.py`, and
   `independent_division_check.py`).
 
-- Lot-2 claim page read:
+- Subject-2 claim page read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md`.
 
-- Lot-2 code tree read, file by file:
+- Subject-2 code tree read, file by file:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/evidence/relative_phase_wall/`
   (`_index.md`, `main.py`, `run_all.py`, `phase_wall.py`,
   `independent_wall_check.py`, `converge_independent.py`,
   `phase_wall_extension.py`, `resolve_independent.py`, and
   `rerun_exemplar_75.py`).
 
-- Lot-2 comparison and executable dependency inputs read:
+- Subject-2 comparison and executable dependency inputs read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/linear_form_kernel/_index.md`
   and
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe/`.
 
-- Lot-3 claim page and complete code tree read:
+- Subject-3 claim page and complete code tree read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/certificate_admission_price/`
   (`_index.md`, `evidence/_index.md`, and `evidence/main.py`).
 
-- Lot-3 state-interval derivation and comparison inputs read:
+- Subject-3 state-interval derivation and comparison inputs read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/conductor_discrepancy_orbit/evidence/orbit_probe/derivation.md`,
   the orbit-probe evidence index,
@@ -66,7 +66,7 @@ countersigner.
   and
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/mixed_exponent_prime_frontier/_index.md`.
 
-- Lot-4 claim page and complete commissioned evidence tree read:
+- Subject-4 claim page and complete commissioned evidence tree read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/small_order_strata_sieve/`
   (`_index.md`, `evidence/_index.md`,
   `evidence/succinct_identity/_index.md`,
@@ -74,17 +74,17 @@ countersigner.
   `evidence/succinct_identity/known_prime_anchor.py`, and the provenance-only
   `evidence/succinct_identity/succinct_gcd_identity_output_20000.json`).
 
-- Lot-4 consumer-direction check read:
+- Subject-4 consumer-direction check read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/relative_phase_wall.md`.
 
-- Lot-5 claim page and complete commissioned evidence tree read:
+- Subject-5 claim page and complete commissioned evidence tree read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/wrap_undershoot_stratification/`
   (`_index.md`, `evidence/_index.md`,
   `evidence/m3_corner_pin/_index.md`,
   `evidence/m3_corner_pin/check_m3_corner_rung.py`, and
   `evidence/m3_corner_pin/walk_record_witness_test.py`).
 
-- Lot-5 statement-fidelity and corrected-fence inputs read:
+- Subject-5 statement-fidelity and corrected-fence inputs read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/routes/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/carry_collapse.md`,
@@ -93,7 +93,7 @@ countersigner.
 
 - Frozen claim ledger read: `math/lemmas.md`.
 
-Every listed artifact was extracted from the pin with `git archive`; no lot
+Every listed artifact was extracted from the pin with `git archive`; no subject
 byte was read from a working tree.
 
 ## Independence
@@ -102,19 +102,20 @@ The independent verifier began with no tracked corpus changes and accepted no
 upstream merge. Across all five assessments the isolation merge base remained
 `1e851280c914a128a068a7a82fccfd129f5d9e4b`. The audited source was the
 resolving commit `fcd08fb40b8834aa267eda51b37269f495dc6fba`, with the exact
-per-lot inventory listed above.
+per-subject inventory listed above.
 
-Every claim, proof, witness and author program was read from a fresh archive
-of that pin, not from an author working tree. The retained harness repeats
-extraction before running author or verifier legs. The additional corrected fence and profile inputs for Lot 5 were extracted from the same pin.
+Every claim, proof, witness and author program was read from a fresh archive of
+that pin, not from an author working tree. The retained harness repeats
+extraction before running author or verifier legs. The additional corrected
+fence and profile inputs for Subject 5 were extracted from the same pin.
 
-The verifier had no subscriptions, received no messages and opened no message
+The verifier received no communication during the review and opened no message
 body. Its writes were confined to the independent reports and instruments;
 no source-corpus edits supplied an argument or changed the audited subject.
 These isolation facts were checked at each assessment boundary and after
 filing. The findings below concern the frozen statements, not later repairs.
 
-## Lot 1 — (a) Claim restated in the verifier's own words
+## Subject 1 — (a) Claim restated in the verifier's own words
 
 Fix a cycle cell and an odd modulus (N=|2^A-3^K|>1). On a partition fiber,
 the concatenation law expresses the whole carry as a unit-coefficient linear
@@ -152,7 +153,7 @@ The asserted decision is a conjunction. A false unqualified theorem on its
 stated composite-modulus domain refutes the page as stated even if the other
 classification pieces survive.
 
-## Lot 1 — (b) Audit checklist verdicts
+## Subject 1 — (b) Audit checklist verdicts
 
 ### Canonical and named failure modes
 
@@ -208,7 +209,7 @@ the verifier leg supplies the missing red input.
 | §9 dead ends | The universal, separable, local, and fully conditioned walls follow at their stated granularity. The searched-witness warning needs only the surviving empty-(Z) observation, not D's false general dimension formula. |
 | §10 evidence | All 121 advertised default checks and the three credited mutations reproduced. The composite-D omission and inaccurate blanket `Fraction` description are filed above. |
 
-## Lot 1 — (c) Weakest steps re-derived
+## Subject 1 — (c) Weakest steps re-derived
 
 ### 1. Composite-ring zero-function lemma
 
@@ -255,7 +256,7 @@ same unit-pivot equation yields
 product conclusion of Lemma A nor any field assumption; no premise is
 smuggled into the two-line proof.
 
-## Lot 1 — (d) Strongest refutation attempted
+## Subject 1 — (d) Strongest refutation attempted
 
 The strongest attack succeeded against Theorem D's unqualified scalar
 dimension identity.
@@ -310,7 +311,7 @@ conditions, every homogeneous quadratic is vacuously allowed. The witness
 therefore refutes the stated general dimension theorem, not the useful
 empty-set warning, nor the universal wall, Theorem E, or Theorem F.
 
-## Lot 1 — (e) Dependency check
+## Subject 1 — (e) Dependency check
 
 The frozen-base ledger read was
 `git show 1e851280c914a128a068a7a82fccfd129f5d9e4b:math/lemmas.md`.
@@ -325,13 +326,13 @@ The frozen-base ledger read was
   fences, not premises of the algebraic decision. The corner sign/window used
   here is independently certified inside the frozen evidence tree.
 
-- **Batch-internal dependencies:** none for lot 1.
+- **Batch-internal dependencies:** none for subject 1.
 
-Accordingly part (e) passes. The lot is refuted for its own Theorem D, not for
-a dependency failure. The final pooled filing will repeat the sanctioned live
+Accordingly part (e) passes. The subject is refuted for its own Theorem D, not
+for a dependency failure. The final batch filing will repeat the sanctioned live
 parent-ledger read and file a dual reading if any standing has moved.
 
-## Lot 1 — harness, route disjointness, and rerun
+## Subject 1 — harness, route disjointness, and rerun
 
 Author route for Theorem D: form an evaluation matrix and run finite-field
 Gaussian elimination, skipping every composite (N). Verifier route: use an
@@ -342,12 +343,9 @@ The boundary leg uses exact rational rank at ((6,4)) and ((6,5)), whereas
 the author legs use different finite-field cells or exhaustive coefficient
 functions.
 
-Durable harness:
-`<verify-node>/harness/lot1_degree_two_carry_forms/`. From the repository root run:
-
-```sh
-PYTHON=python3 bash <verify-node>/harness/lot1_degree_two_carry_forms/rerun.sh
-```
+The verifier's harness for this subject was not retained; only subject 2's
+decisive `audit.py` is adopted, at `relative_phase_wall/audit.py` beside this
+report.
 
 The executed run, under Python 3.13.12 with stdlib only, printed:
 
@@ -374,7 +372,7 @@ Named failing inputs:
 
 All three controls printed `status=control-detected`.
 
-## Lot 1 — verdict
+## Subject 1 — verdict
 
 **Verdict: refuted-as-stated.** Theorem D asserts a scalar
 dimension-minus-rank identity throughout a setting that permits composite
@@ -389,7 +387,7 @@ collapse, fiber separability, Hamming-slice classification under its printed
 hypotheses, predicate-completeness, residue factorization, or the empty-(Z)
 vacuity warning; those survived the attacks recorded above.
 
-## Lot 2 — (a) Claim restated in the verifier's own words
+## Subject 2 — (a) Claim restated in the verifier's own words
 
 At the fixed corner
 
@@ -443,7 +441,7 @@ let \(C(a,k)\) be the exact integer carry set and let
 The page's candidate rungs (§§1–3) and elementary rungs (§§4–8) form one
 conjunction for this whole-page verdict.
 
-## Lot 2 — (b) Audit checklist verdicts
+## Subject 2 — (b) Audit checklist verdicts
 
 ### Canonical and named failure modes
 
@@ -505,7 +503,7 @@ epsilon comparison.
 | §§9–10 scope/fences | No actual corner word, L526, fixed-conductor, descent, or twin conclusion is claimed. The qualifications match the proof's real scope. |
 | §11 evidence | The frozen orchestrator, all 95 checks, the exemplar replay, and all eight advertised verdict-flipping controls reproduced. |
 
-## Lot 2 — (c) Weakest steps re-derived
+## Subject 2 — (c) Weakest steps re-derived
 
 ### 1. Kernel index and full dual equality
 
@@ -638,7 +636,7 @@ phase and therefore preserves every magnitude. The verifier checked the same
 normalization through exact difference-multiset autocorrelation on all 156
 nonempty proper subsets at moduli 5 and 7, with no complex arithmetic.
 
-## Lot 2 — (d) Strongest refutation attempted
+## Subject 2 — (d) Strongest refutation attempted
 
 The strongest apparent break was the a-fortiori sentence in W6. The frozen
 `phase_wall_extension.py` check W6f only verifies a hit bound below
@@ -682,10 +680,10 @@ The other strongest attacks also failed:
 No exact counterexample, false quantified consequence, or unsupported
 load-bearing step remains. The strongest refutation therefore failed.
 
-## Lot 2 — (e) Dependency check
+## Subject 2 — (e) Dependency check
 
-The dependency reading for this lot is the frozen ledger at the pin, as
-required by the iteration plan; the final pooled filing will repeat the
+The dependency reading for this subject is the frozen ledger at the pin, as
+required by the iteration plan; the final batch filing will repeat the
 sanctioned live-parent reading.
 
 - **Consumed premise:** L2, `proved`, tier 2, kernel
@@ -707,17 +705,17 @@ sanctioned live-parent reading.
   the frozen author engine and independently recomputed by the verifier. The
   page's proof therefore does not ride on that lead's standing.
 
-- **Batch-internal lot 1:** §7 names “Corollary C's no-wrap hypothesis,” but
-  consumes it only as identification of the restriction being tested. Lot 2
+- **Batch-internal subject 1:** §7 names “Corollary C's no-wrap hypothesis,” but
+  consumes it only as identification of the restriction being tested. Subject 2
   proves both of its own no-wrap inequalities and both phase counts from
-  scratch; it does not use Lot 1's refuted Theorem D or any unverified
-  consequence of the lot-1 page. Thus Lot 2 is not a dependent of the failed
-  lot-1 conjunction.
+  scratch; it does not use Subject 1's refuted Theorem D or any unverified
+  consequence of the subject-1 page. Thus Subject 2 is not a dependent of the
+  failed subject-1 conjunction.
 
 Part (e) therefore passes. There is no tier-0 load-bearing citation and no
 batch citation cycle.
 
-## Lot 2 — harness, route disjointness, and rerun
+## Subject 2 — harness, route disjointness, and rerun
 
 Author routes: direct congruence/covolume checks and sampled Hermite bases;
 site-first orbit enumeration followed by signed-state compression; floating
@@ -731,13 +729,9 @@ the author's signed-state-triple-to-pin table. These routes do not share the
 determinant-only, phase-sign, Fourier-normalization, log-window, or
 site-enumeration bug classes under attack.
 
-Durable harness: `<verify-node>/harness/lot2_relative_phase_wall/`; its
+The verifier's harness for this subject was not retained as a whole; its
 decisive `audit.py` is adopted beside this report at
-`relative_phase_wall/audit.py`. From the repository root run:
-
-```sh
-PYTHON=python3 bash <verify-node>/harness/lot2_relative_phase_wall/rerun.sh
-```
+`relative_phase_wall/audit.py`, whose index gives the rerun command.
 
 The executed CPython 3.13.12 / standard-library-only run printed:
 
@@ -775,7 +769,7 @@ Named verifier failing inputs:
 Every mutation printed its target leg `pass=false` and
 `status=control-detected` while the other four legs remained green.
 
-## Lot 2 — verdict
+## Subject 2 — verdict
 
 **Verdict: refutation-failed.** The determinant statement is accompanied by
 the missing containment and equal-covolume argument; the W6 crack is closed by
@@ -789,7 +783,7 @@ This verdict moves no tier. It does not determine the actual phase, exclude a
 corner word, or prove L526; it says only that the whole pinned phase-wall page
 survived this refutation-first audit.
 
-## Lot 3 — (a) Claim restated in the verifier's own words
+## Subject 3 — (a) Claim restated in the verifier's own words
 
 Let \(S\ne\varnothing\) be a support in the cyclic group
 \(\mathbb Z/\ell\mathbb Z\), write its positive cyclic gaps as
@@ -829,7 +823,7 @@ four **planted** controls which flip its verdict-bearing checks. That sentence
 is part of the whole-page claim surface, independently of the mathematical
 statements above.
 
-## Lot 3 — (b) Audit checklist verdicts
+## Subject 3 — (b) Audit checklist verdicts
 
 ### Canonical and named failure modes
 
@@ -880,14 +874,14 @@ failure is a claim-surface refutation under the frozen verifier charter.
 |---|---|
 | Standing/ranking | Tier-0 and obstruction-only language is honest; no ledger change or Collatz exclusion is claimed. |
 | “Where it points” | The counting identity, exact admission iff, and phase-blind interpretation survived. |
-| measured table | Every printed row was reproduced by the frozen author engine. The docket's load-bearing \((7,5)\), \((9,5)\), and \((9,6)\) rows were also independently reproduced. |
+| measured table | Every printed row was reproduced by the frozen author engine. The commissioned statement's load-bearing \((7,5)\), \((9,5)\), and \((9,6)\) rows were also independently reproduced. |
 | two consequences | The same-conductor opposite verdicts and the no-phase \((9,6)\) failure survived. The \((9,5)\) full-conductor miss was checked on the entire raw multiset inventory. |
 | fixed-conductor horizon | Survived: once \(W\) reaches the largest conductor prime, every prime factor satisfies \(\ell\le W\), so the one-prime mechanism is impossible. No claim that such a large prime is uniformly absent or present is made here. |
 | fences/sign and upgrade list | The L5/L118/L167 fences and phase-consuming escape route are stated as limitations, not conclusions. |
 | state-interval lineage | The \(r\ge1\) proof survived; the excluded \(r=0\) endpoint is genuinely false. The gap identity is not derived from this law: the law supplies the finite support/window lineage, while the identity is self-contained cyclic combinatorics. |
 | evidence section | **Refuted.** The clean computation and three real mutation controls reproduce, but the claimed fourth planted control is not a mutation. |
 
-## Lot 3 — (c) Weakest steps re-derived
+## Subject 3 — (c) Weakest steps re-derived
 
 ### 1. The translated-window counting identity
 
@@ -968,7 +962,7 @@ subblock, the interior site \(s=q_r\) has discrepancy zero. This is exactly
 the step that fails at \(r=0\), where the actual interior count is one rather
 than \(q_0+a_2=2\).
 
-## Lot 3 — (d) Strongest refutation attempted
+## Subject 3 — (d) Strongest refutation attempted
 
 The strongest attacks on the **mathematical** core failed.
 
@@ -1004,7 +998,7 @@ no failing input and does not flip a verdict-bearing quantity. This is an exact
 witness against the pinned page's two assertions that four controls are planted
 and that all four flip verdicts.
 
-## Lot 3 — (e) Dependency check
+## Subject 3 — (e) Dependency check
 
 The sanctioned live-parent ledger read at verdict filing reports:
 
@@ -1024,14 +1018,14 @@ The sanctioned live-parent ledger read at verdict filing reports:
   records literature context. No admission identity, cell count, factorization,
   or verdict is inferred from their standing.
 
-- **Open target:** L526 is never assumed. No earlier lot in this batch is used
-  as a premise, so Lot 1's refuted conjunction creates no batch-internal
-  dependency and there is no citation cycle.
+- **Open target:** L526 is never assumed. No earlier subject in this batch is
+  used as a premise, so Subject 1's refuted conjunction creates no
+  batch-internal dependency and there is no citation cycle.
 
 Part (e) therefore passes. The page falls on its own reproducibility claim, not
 on a tier-0 dependency.
 
-## Lot 3 — harness, route disjointness, and rerun
+## Subject 3 — harness, route disjointness, and rerun
 
 Author census route: site scanning at \((7,5)\), followed at the large cells by
 state-multiset enumeration and a six-order earliest-first greedy test for site
@@ -1045,12 +1039,9 @@ distinct directive family \(\{1,2,5\}^5\) and the proof above. The small gap
 scan is corroboration of the hand derivation, not claimed as a disjoint route
 from the author's similar brute-force sanity check.
 
-Durable harness: `<verify-node>/harness/lot3_certificate_admission_price/`. From the
-repository root run:
-
-```sh
-PYTHON=python3 bash <verify-node>/harness/lot3_certificate_admission_price/rerun.sh
-```
+The verifier's harness for this subject was not retained; only subject 2's
+decisive `audit.py` is adopted, at `relative_phase_wall/audit.py` beside this
+report.
 
 The executed CPython 3.13.12 / standard-library-only cold run printed, among
 its full receipts:
@@ -1094,7 +1085,7 @@ Named verifier failing inputs:
 Each mutation printed only its named target `pass=false`, every other leg
 `pass=true`, and `status=control-detected`.
 
-## Lot 3 — verdict
+## Subject 3 — verdict
 
 **Verdict: refuted-as-stated.** The counting identity, admission iff,
 state-interval law, same-conductor witness pair, exact \((7,5)\) phase count,
@@ -1108,7 +1099,7 @@ This verdict moves no tier and does not refute the surviving mathematical
 fragments. The commissioner decides whether to repair the evidence sentence
 and regrade those fragments.
 
-## Lot 4 — (a) Claim restated in the verifier's own words
+## Subject 4 — (a) Claim restated in the verifier's own words
 
 At the corner cell put
 
@@ -1148,7 +1139,7 @@ the frozen evidence contract, the central corner verdict must therefore be in
 the checker's exit gate; a printed counterexample followed by success is a
 reproducibility-claim failure even if the clean output happens to be correct.
 
-## Lot 4 — (b) Audit checklist verdicts
+## Subject 4 — (b) Audit checklist verdicts
 
 ### Canonical and named failure modes
 
@@ -1201,7 +1192,7 @@ sixth is the exact frozen failure.
 | bilinear \(\pm\) identity / determinant strip | Explicitly labeled candidate and a transcription probe not yet installed in this evidence tree. It is not used to justify the proved prefix. Algebraically, the quotient in the plus form is integral because \(\Delta\) is odd and the two factors \(g^d-1,g^d+1\) are coprime modulo every odd prime. No stronger reach is claimed. |
 | evidence indices | **Refuted at exit gating.** Clean receipts reproduce, but the central all-trivial field is not a condition of success. |
 
-## Lot 4 — (c) Weakest steps re-derived
+## Subject 4 — (c) Weakest steps re-derived
 
 ### 1. The identity at an arbitrary divisor, not merely a prime
 
@@ -1293,7 +1284,7 @@ At the anchor, independent Miller--Rabin and order reduction gave
 The factorization \(p-1=2^3\cdot53\cdot40609\) was multiplied back exactly,
 and \(g^{(p-1)/q}\ne1\) for each prime \(q\mid p-1\), certifying full order.
 
-## Lot 4 — (d) Strongest refutation attempted
+## Subject 4 — (d) Strongest refutation attempted
 
 The strongest attacks on the mathematical statements failed.
 
@@ -1337,7 +1328,7 @@ Thus a false central corner verdict does not flip the checker verdict. This is
 an exact reproducibility/exit-gating witness; it does **not** contradict the
 clean corner arithmetic, which the disjoint verifier independently confirmed.
 
-## Lot 4 — (e) Dependency check
+## Subject 4 — (e) Dependency check
 
 The sanctioned live-parent ledger read at verdict filing reports:
 
@@ -1348,7 +1339,7 @@ The sanctioned live-parent ledger read at verdict filing reports:
 
 - **Independent corroboration, not consumed:** L371 and L372 are each
   `proved`, tier 1, with no stale mark. They record the same determinant prime
-  17,218,217, but the Lot-4 anchor independently reproved primality,
+  17,218,217, but the Subject-4 anchor independently reproved primality,
   divisibility, generator value, and order, so neither ledger assertion is a
   substitute for the evidence leg.
 
@@ -1356,16 +1347,16 @@ The sanctioned live-parent ledger read at verdict filing reports:
   stale mark. The page claims no Archimedean exclusion, local-profile
   consequence, or descent certificate.
 
-- **Open and tier-0 rows:** L526 is open; L573, L618, and L619 are tier 0.
-  None is assumed. The `relative_phase_wall` page consumes this route as
-  kernel-structure prior art, so the dependency direction is Lot 4 to Lot 2,
-  never Lot 2 to Lot 4.
+- **Open and tier-0 rows:** L526 is open; L573, L618, and L619 are tier 0. None
+  is assumed. The `relative_phase_wall` page consumes this route as
+  kernel-structure prior art, so the dependency direction is Subject 4 to
+  Subject 2, never Subject 2 to Subject 4.
 
 The ledger read contained zero `standing: stale` marks on the rows above.
 Part (e) therefore passes. The page falls on its own checker interface, not on
-a tier-0 premise or on any earlier lot in this batch.
+a tier-0 premise or on any earlier subject in this batch.
 
-## Lot 4 — harness, route disjointness, and rerun
+## Subject 4 — harness, route disjointness, and rerun
 
 Author route: build the common-base gcd
 \(H_d=\gcd(2^d-1,3^d-1)\), then reduce the corner determinant modulo that
@@ -1376,12 +1367,9 @@ the two scans do not share the common-gcd construction's bug class. The anchor
 also replaces trial-division primality by deterministic Miller--Rabin, and the
 prime-power leg is a separate synthetic exact-divisor proof audit.
 
-Durable harness: `<verify-node>/harness/lot4_small_order_strata_sieve/`. From the repository
-root run:
-
-```sh
-PYTHON=python3 bash <verify-node>/harness/lot4_small_order_strata_sieve/rerun.sh
-```
+The verifier's harness for this subject was not retained; only subject 2's
+decisive `audit.py` is adopted, at `relative_phase_wall/audit.py` beside this
+report.
 
 The executed CPython 3.13.12 / standard-library-only cold run printed, among
 its full receipts:
@@ -1431,7 +1419,7 @@ Named verifier failing inputs:
 Every control printed its unique expected failed leg, all other legs
 `pass=true`, and `status=control-detected`.
 
-## Lot 4 — verdict
+## Subject 4 — verdict
 
 **Verdict: refuted-as-stated.** The arbitrary-prime-power identity,
 composition law, exact 1-through-20,000 corner elimination, all-prime joint
@@ -1445,7 +1433,7 @@ This verdict moves no tier and does not refute the surviving mathematical
 fragments. The commissioner decides whether repairing the one-line exit gate
 is sufficient for a regrade.
 
-## Lot 5 — (a) Claim restated in the verifier's own words
+## Subject 5 — (a) Claim restated in the verifier's own words
 
 At a positive cell, write a shortcut-parity profile as positive odd and even
 runs
@@ -1458,7 +1446,7 @@ runs
 and put \(\Delta=2^A-3^K\). Rotating to block \(p\), the page groups the
 positive closure lift into \(\Sigma_p\). If
 \(0<\Sigma_p<\Delta\) at any rotation, divisibility by \(\Delta\) is
-impossible. The commissioned Lot-5 claims are:
+impossible. The commissioned Subject-5 claims are:
 
 1. `check_m3_corner_rung.py` gives an elementary complete case split for the
    “\(m=3\) corner rung”: all three rotations of a survivor satisfy one of
@@ -1484,7 +1472,7 @@ as the number \(M\) of positive shortcut-parity profiles. Statement fidelity
 to that convention is part of the commissioned claim, not an optional change
 of notation.
 
-## Lot 5 — (b) Audit checklist verdicts
+## Subject 5 — (b) Audit checklist verdicts
 
 ### Canonical and named failure modes
 
@@ -1542,7 +1530,7 @@ surviving numerical outputs.
 | walk-record stratifier | The 368/368 mathematical classification survives exact independent recomputation. Its from-directory and exact-arithmetic reproduction claims fail. |
 | evidence indices | **Refuted.** The first script reruns, but “run both from this directory” is false and the tree does not carry the page's claimed 92-rotation certification. |
 
-## Lot 5 — (c) Weakest steps re-derived
+## Subject 5 — (c) Weakest steps re-derived
 
 ### 1. L370 rung versus positive shortcut-profile count
 
@@ -1637,7 +1625,7 @@ carries that corrected fence in the right scope, but the commissioned tree
 does not carry the claimed 92 profile or either advertised verifier, so the
 certification sentence cannot be rerun from the frozen artifact.
 
-## Lot 5 — (d) Strongest refutation attempted
+## Subject 5 — (d) Strongest refutation attempted
 
 The strongest statement-fidelity attack succeeded, with an exact material
 witness. At the toy cell \((K,A)=(13,21)\), take
@@ -1689,7 +1677,7 @@ independent, coarser vertex computation still empties all 27 cases. The
 strongest exit-gate attack also failed under ordinary Python: forcing all cases
 feasible reaches the central assertion and exits nonzero.
 
-## Lot 5 — (e) Dependency check
+## Subject 5 — (e) Dependency check
 
 The sanctioned live-parent ledger read at verdict filing reports:
 
@@ -1713,17 +1701,15 @@ The sanctioned live-parent ledger read at verdict filing reports:
 The route's tier-0 `unconditional_corner_m_floor` lead is navigation/context,
 not a premise of the elementary three-profile calculation; L119 itself already
 subsumes the low rung at tier 1. Part (e) therefore passes for every surviving
-fragment. Lot 5 falls on its own domain identification and evidence contracts,
-not on an external tier-0 dependency and not on an earlier claim in this batch.
+fragment. Subject 5 falls on its own domain identification and evidence
+contracts, not on an external tier-0 dependency and not on an earlier claim in
+this batch.
 
-## Lot 5 — harness, route disjointness, and rerun
+## Subject 5 — harness, route disjointness, and rerun
 
-The preserved harness is
-`<verify-node>/harness/lot5_m3_corner_pin/`. Run from the repository root:
-
-```text
-PYTHON=python3 bash <verify-node>/harness/lot5_m3_corner_pin/rerun.sh
-```
+The verifier's harness for this subject was not retained; only subject 2's
+decisive `audit.py` is adopted, at `relative_phase_wall/audit.py` beside this
+report.
 
 Author corner route: direct log enclosure plus Fourier--Motzkin elimination of
 27 six-variable cases. Verifier corner route: a different log identity,
@@ -1777,7 +1763,7 @@ Named verifier failing inputs:
 Every control printed its unique expected failed leg, all other legs
 `pass=true`, and `status=control-detected`.
 
-## Lot 5 — verdict
+## Subject 5 — verdict
 
 **Verdict: refuted-as-stated.** The page's elementary computation survives for
 exactly three positive shortcut-profile blocks, its ordinary-Python exit gate
@@ -1795,18 +1781,19 @@ which repaired fragments merit a new pass.
 
 ## Verification ordering and batch-internal citations
 
-The binding order was lots 1, 2, 3, 4, 5. Lot 1 consumes no batch-internal
-claim. Lot 2 was verified after Lot 1 and re-derived the only lot-1 fragment it
-names, so it does not depend on Lot 1's refuted conjunction. Lot 3 consumes no
-earlier lot: it re-derives its state law and census data from the frozen
-definitions. Lot 4 consumes no earlier lot; the relative-phase wall's use of
-the sieve is the reverse dependency direction. Lot 5 consumes no earlier batch
-claim: it uses the tier-1 L370 definition and independently reconstructs the
-profile arithmetic. There is no citation cycle.
+The binding order was subjects 1, 2, 3, 4, 5. Subject 1 consumes no
+batch-internal claim. Subject 2 was verified after Subject 1 and re-derived the
+only subject-1 fragment it names, so it does not depend on Subject 1's refuted
+conjunction. Subject 3 consumes no earlier subject: it re-derives its state law
+and census data from the frozen definitions. Subject 4 consumes no earlier
+subject; the relative-phase wall's use of the sieve is the reverse dependency
+direction. Subject 5 consumes no earlier batch claim: it uses the tier-1 L370
+definition and independently reconstructs the profile arithmetic. There is no
+citation cycle.
 
-## Pooled verdict summary
+## Batch verdict summary
 
-| lot | artifact | verdict |
+| subject | artifact | verdict |
 |---:|---|---|
 | 1 | degree-two carry-form decision page | **refuted-as-stated** |
 | 2 | relative_phase_wall | **refutation-failed** |
@@ -1816,7 +1803,7 @@ profile arithmetic. There is no citation cycle.
 
 ## Completion state
 
-All five commissioned lots are filed, every lot has a cold disjoint harness
-leg with demonstrated negative controls, and no verification lot remains open.
-The report asserts no promotion. The commissioning parent grades the filings
-and the root countersigns any tier action.
+All five commissioned subjects are filed, every subject has a cold disjoint
+harness leg with demonstrated negative controls, and no verification subject
+remains open. The report asserts no promotion. The commissioning parent grades
+the filings and the root countersigns any tier action.

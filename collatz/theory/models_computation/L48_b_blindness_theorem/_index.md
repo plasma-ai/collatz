@@ -145,7 +145,7 @@ threshold vacuity. Machine evidence green in quick and full modes.
 The consequence clause of (iii) is a meta-statement about what
 survival-derived proofs can establish, not an orbit statement; it is
 stated as such. Holding at tier 1: an independent fresh-context
-refutation campaign machine-checked the clause (ii) involution on a
+refutation review machine-checked the clause (ii) involution on a
 grid well beyond the page's own legs (m in {3, 5, 7, 9, 11} times
 b in {1, 3, 5, 7}, k in {1, 2, 3, 6, 10, 12} -- the |b| > 1
 involution had never been machine-run), confirmed the m = 3 mod-4
@@ -155,7 +155,10 @@ prefix to k = 999 with an independent implementation plus the exact
 periodic argument, audited the conjugation identity on both branches,
 and confirmed the k = 999 evidence leg is a genuine runtime
 re-derivation (no stored artifacts) -- and found nothing. No Lean
-declaration exists for this claim in this tree.
+declaration exists for this claim in this tree. No record of that
+verification (revision, scope, verdict) is retained in this repository;
+the tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
@@ -163,7 +166,7 @@ declaration exists for this claim in this tree.
   by inspection, the class-level negation involution with the m = 3
   disjointness, and the honest-consequence fence with the
   threshold-layer vacuity argument.
-- [x] Tier 1: an independent fresh-context campaign machine-checked
+- [x] Tier 1: an independent fresh-context review machine-checked
   the involution on a grid well beyond the page's own legs (including
   the never-run |b| > 1 cases), re-derived the T_{3,-1} cycle to
   k = 999 independently, and found nothing.

@@ -123,7 +123,10 @@ the registered family basis]].
 
 - [x] Proved at the grid (tier 1): all sixteen instances DEATH with
   exact Motzkin certificates over Q(L3), re-decided green here with
-  dead-leaf counts pinned to the recorded verdict table.
+  dead-leaf counts pinned to the recorded verdict table. No record of
+  that verification (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record is
+  filed under `evidence/verify/` or the tier is revised.
 - [x] The scope fence is stated as part of the theorem: death relative
   to the pre-registered family basis, not an absolute degree-2
   impossibility.

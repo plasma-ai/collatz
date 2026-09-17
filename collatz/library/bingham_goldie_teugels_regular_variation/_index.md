@@ -74,7 +74,7 @@ Chapter 1 develops Karamata's theory of slow and regular variation.
 § 1.1 (pages 1–5) gives the Steinhaus theory of additive functions with
 its measurable and Baire versions. § 1.2 (pages 6–11) defines slow
 variation: ℓ is *slowly varying* (in Karamata's sense) if it is a
-positive measurable function on some neighbourhood [X, ∞) of infinity
+positive measurable function on some neighborhood [X, ∞) of infinity
 with ℓ(λx)/ℓ(x) → 1 (x → ∞) for every λ > 0 (1.2.1) (page 6), and
 proves
 [[library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|Theorem 1.2.1]],

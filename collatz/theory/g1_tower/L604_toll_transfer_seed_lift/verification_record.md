@@ -16,7 +16,7 @@ updated: 2026-08-04T23:27:19Z
 
 # theory/g1_tower/L604_toll_transfer_seed_lift/verification_record
 
-An isolated fresh-context verify steward audited this card whole at
+An isolated fresh-context reviewer audited this card whole at
 commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the verdict was
 graded accepted after the grader's own harness spot-check (baseline
 exit 0; negative control fires exit 1). No tier move: the row entered
@@ -43,7 +43,7 @@ frozen route section of
 [[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]
 (checked as the mint-fidelity source, not as a mathematical premise).
 
-The steward's instruments are adopted unchanged under
+The reviewer's instruments are adopted unchanged under
 `evidence/verify/` (`check_l604card.py`, the independent exact leg,
 green on the live tree; `audit_author_gating.py`, the pinned-defect
 reproducer — it exits 0 exactly while the ungated-result defect

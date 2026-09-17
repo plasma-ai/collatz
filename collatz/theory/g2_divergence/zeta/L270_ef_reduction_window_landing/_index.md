@@ -178,7 +178,7 @@ window-landing content -- including its j >= A display repair and
 the corrected collapse data -- and this sentence declares that
 fold.
 
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 part (a) matched exactly to the row of record and part (b) audited as a faithful
 fold including both declared repairs (the j >= A display repair with its (11, 7)
 refutation, and the collapse-data repair pinning the (-1, 6) straggler at
@@ -192,11 +192,11 @@ to the record's two named open bounds; and an original attack the filed evidence
 never runs -- a deep-corner sweep in the A > L regime with activated
 near-critical cells (14 (d, L, A) triples with genuine far words, 13 slots with
 real far landings), on which the full statement holds non-vacuously -- failed to
-refute the claim. The campaign's boundary finding is recorded honestly: at every
+refute the claim. The review's boundary finding is recorded honestly: at every
 (A, L) the filed sweeps reach, the far-classification branch is dead code (a
 near/far boundary mutant stays green), so the far branch is exercised only by
 the deep-corner regime above -- and that regime is preserved runnable: the
-campaign's harness is filed verbatim as
+review's harness is filed verbatim as
 [[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/_index|verify]]
 evidence, closing the coverage gap.
 

@@ -93,7 +93,7 @@ def leg_window() -> list[str]:
           f"{float(r_hi):.12f}), rescaling exponent {m} (must be 0): {m == 0}")
     if m != 0:
         bad.append("clause_d")
-    print(f"(b) K-12 banded: normalised interval inside the 6-band: "
+    print(f"(b) K-12 banded: normalized interval inside the 6-band: "
           f"{inside(n_lo, n_hi)}")
     if not inside(n_lo, n_hi):
         bad.append("clause_b")

@@ -239,7 +239,7 @@ valid only for kappa >= 6 at these window ranges.
 
 **Squaring stability.** Level-kappa idempotency is a good,
 imperfect proxy for semigroup idempotency: in the source
-measurement campaign, 90.1% of idempotent occurrences were stable
+measurement sweep, 90.1% of idempotent occurrences were stable
 to depth 2 and 99.5% of those to depth 3; the anchor type is fully
 depth-3 stable (re-verified: check 5). The descent-entry control
 family (4^j - 1)/3 — an odd start whose single triple step lands

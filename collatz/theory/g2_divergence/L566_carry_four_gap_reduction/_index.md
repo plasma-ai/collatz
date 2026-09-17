@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L566_carry_four_gap_reduction
 desc: |
   L566 (conditional CARRY branch template -- refuted as stated by
-  pooled fresh-context verification, re-scoped in place): for a
+  batch fresh-context verification, re-scoped in place): for a
   CARRY-face orbit with carrier depth d_i = v_2(x_i + 1), IF a
   proved SAT package kills every bounded-depth alternative and a
   proved DEEP inventory/weld plus a consumer-strength windowed
@@ -78,7 +78,7 @@ universal design law]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
-pooled fresh-context verification charged to refute it, whose report of
+batch fresh-context verification charged to refute it, whose report of
 record is committed at this claim's
 `evidence/verify/report.md`, with its
 runnable harness beside it at
@@ -104,7 +104,7 @@ proves a bridge is NEEDED; it does not supply one. No branch theorem, four-gap
 exhaustiveness, "all other methods closed", or necessity/design-law sentence
 survives.
 
-**Defect record (from the pooled verification report).** The exact defects of
+**Defect record (from the batch verification report).** The exact defects of
 the superseded
 statement, each with the audit's finding:
 
@@ -132,7 +132,7 @@ on by the re-scoped statement.
 
 ## Roadmap
 
-- [x] Refuted as stated by pooled fresh-context verification and
+- [x] Refuted as stated by batch fresh-context verification and
   re-scoped in place onto the warranted conditional clause set; the defect
   record above carries the exact findings.
 - [x] The surviving arithmetic stands with proof on this page (depth

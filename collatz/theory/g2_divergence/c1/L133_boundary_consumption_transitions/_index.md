@@ -171,7 +171,7 @@ scale only), which is the convention the census counts certify. Under
 the historical sterile-child convention ((drop, marker) with a sterile
 count and no class coordinate) the same T6 control census gives
 247/288 -- the on-page figure of the old record, reproduced exactly by
-an old-convention recount during the verification campaign -- and the
+an old-convention recount during the verification pass -- and the
 pinned signature strictly refines sterile-child data, so the old
 collisions are a subset and 247 <= 257 is forced: the delta is a pure
 signature effect, not a data change. The
@@ -188,7 +188,7 @@ backward generation is exactly determined by a finite affine state,
 and the obstruction is the strictly growing filtration]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 the filed statement matched to the registry row verbatim in every figure and
 clause grade (the child-data-signature pin confirmed a genuine clarification,
 not a repair), every load-bearing step re-derived by hand (membership, the
@@ -205,7 +205,7 @@ refute the claim. Two findings were folded at source: the (a3) display in
 _proof.md now shows the correct halved shape-form (the affine claim was never at
 risk; the evidence checks the 6N form, which is a correct equivalence), and the
 census harness's straggler-group constant was renamed to say what it is. The
-campaign's forward census is preserved as the second-route harness under
+review's forward census is preserved as the second-route harness under
 [[theory/g2_divergence/c1/L133_boundary_consumption_transitions/evidence/_index|evidence]].
 
 ## Roadmap

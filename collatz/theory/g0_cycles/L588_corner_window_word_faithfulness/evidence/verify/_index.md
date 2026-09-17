@@ -31,7 +31,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Four-leg harness by the independent verification node.
+Four-leg harness by the independent reviewer.
 The report records its frozen subject, mathematical assessment, and
 verdict-flipping controls. It is the verifier's document, edited in
 place under convention 9, keeping its subject revision, paths, scope,

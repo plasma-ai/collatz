@@ -88,7 +88,7 @@ the census cutoff only the measure envelopes speak — the
 The 271-row and 107-row tables are re-derived by exhaustive scan in
 `evidence/main.py`, and the 2^88 zero row is re-proved as a
 certified inequality. The 485-row table at 2^71 was
-triple-implemented in the source campaign from independent lattice
+triple-implemented in the source program from independent lattice
 bases (plus fourth and fifth reproductions in its verification
 passes, row-for-row); the evidence re-verifies its extremal rows
 exactly (the minimal survivor and the worked example above), and

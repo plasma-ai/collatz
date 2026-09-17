@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/L566_carry_four_gap_reduction/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L566_carry_four_gap_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L566: the pooled fresh-context verification report, whose recorded verdict refutes L566 as stated, kept beside harness/ -- the rerunnable warrant-audit and exact-arithmetic leg that reproduces the adverse finding.
+[[theory/g2_divergence/L566_carry_four_gap_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L566: the batch fresh-context verification report, whose recorded verdict refutes L566 as stated, kept beside harness/ -- the rerunnable warrant-audit and exact-arithmetic leg that reproduces the adverse finding.
 
 ***
 

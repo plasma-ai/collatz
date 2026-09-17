@@ -145,7 +145,7 @@ zeta, the trace formula, and the exp-log identity) folds in the old
 determinant-lane companion content, and this sentence declares that
 fold.
 
-Holding at tier 1: an independent fresh-context refutation campaign -- parts
+Holding at tier 1: an independent fresh-context refutation review -- parts
 (a)-(c) matched clause-by-clause to the row of record and part (d) audited as a
 faithful fold (the Mobius-display statement repair declared on-page and verified
 genuine both ways by hand at the pinned first-failure cell), every step
@@ -159,7 +159,7 @@ attacks (fresh-c atomicity bookkeeping at five moduli the evidence never
 touches, including a fresh multiplicity-2 shape; and a FOURTH determinant route,
 algebraically independent of all three filed ones -- exact-fraction Gaussian
 elimination at a rational grid exceeding the degree bounds, a polynomial
-identity by interpolation) -- failed to refute the claim. The campaign's two low
+identity by interpolation) -- failed to refute the claim. The review's two low
 findings are folded at source on the operator_fredholm_promotion door (the
 Berg-Meinardus closure line; the dormant-not-walled justification aligned with
 the corpus law), and its harness is preserved verbatim as

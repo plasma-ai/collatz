@@ -24,7 +24,7 @@ acts on the (p+1)-regular tree T_p with Busemann displacement -v_p(a) log p.
      x*(w) = rho/(2^E - 3^k) in the boundary R -- exactly the periodic core of
      L261 Theorem B.  The sign of x* is an ORDER datum on the archimedean
      boundary, invisible to both trees.  Under the twin transport the core
-     flips sign, so the seat separates the twins on every word.
+     flips sign, so the sign datum separates the twins on every word.
 
   H4 (separation on the known cycles).  Compute the four known signed cycles'
      boundary fixed points and check the sign law and the twin flip.

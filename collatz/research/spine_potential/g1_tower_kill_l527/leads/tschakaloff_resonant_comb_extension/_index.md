@@ -53,7 +53,7 @@ Rozier's one-term-per-anchor-exit series -- citation ground, no novelty.
 **Leg A (comb extension -- candidate).** Fix period p >= 1, deep position
 e* in {0..p-1}, a, b >= 1, filler depths delta_e >= 1 (delta_{e*} = b),
 periodic gaps g_e >= 1. The word with d_{pj+e} = delta_e + 2aj[e = e*]
-lies in DIV*-and-H1 (positional criteria of L577, tier 0 read live), and
+lies in DIV*-and-H1 (positional criteria of L577, tier 1 read live), and
 one application of the q-difference relation T(z_pre) = 1 + z_pre
 T(z_post) collapses (N) to
 

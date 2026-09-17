@@ -120,7 +120,7 @@ throughout; negative controls with teeth.
 at the bounds the evidence states. Clause (a) is elementary
 end-to-end; clause (b) consumes the depth law as recorded on L328,
 and any caveat riding that claim's source measure rides here too. In
-its source campaign the theorem survived repeated independent
+its source program the theorem survived repeated independent
 refutation-charged verification, with every load-bearing number
 reproduced exactly and q_217 reproduced across independent
 implementations, and carried four machine-backed correction items
@@ -168,7 +168,10 @@ page's content; the old id is retired, not refiled.
 
 - [x] Proved (tier 1): clause (a) elementary end-to-end below the
   fence (kappa = 57 integer-optimal; 56 fails at q_13), clause (b)
-  through the L328 depth law; evidence green at the stated bounds.
+  through the L328 depth law; evidence green at the stated bounds. No
+  record of that verification (revision, scope, verdict) is retained
+  in this repository; the tier rests on this card's assertion until a
+  record is filed under `evidence/verify/` or the tier is revised.
 - [x] Coverage honesty filed: the floor, not the fence, is binding —
   coverage grows as sqrt(2^F); the correction history stands as fact
   on [coverage.md](coverage.md).

@@ -211,8 +211,6 @@ check("the corridor CEILING, not the floor, is what the family must respect",
       base_mass > F(2) - F(1, 10 ** 22))
 
 report = {
-    "stamp": "121.2",
-    "seat": "CONVERGE independent Leg B re-derivation",
     "n_max": NMAX,
     "family_rows": fam_rows,
     "baseline_mass": float(base_mass),

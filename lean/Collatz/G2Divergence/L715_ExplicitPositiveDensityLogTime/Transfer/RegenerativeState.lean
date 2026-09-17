@@ -34,7 +34,7 @@ with a linearly increasing base floor.  The selected-minus-reference
 covariance remains a separate signed term in every recurrence.
 
 This is a rate-bearing history invariant, not yet a public-count theorem:
-no cross-generation source-fibre capacity or lower bound for the signed
+no cross-generation source-fiber capacity or lower bound for the signed
 covariance is asserted here.  In particular, the decoded source may lie an
 unbounded multiplicative distance above its parent root.  A later density
 consumer must therefore use an absolute first-paid/interpolation mechanism;

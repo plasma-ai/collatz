@@ -4,9 +4,9 @@
 Runs the page's full battery -- the attack pair (primary aggregator with
 its four verdict-flipping controls, independent check), the exact (7,5)
 enumerator replay against the tracked orbit engine, and the two later
-independent implementations (CONVERGE's and RESOLVE's, the latter with
-four controls of its own) -- writing every output into a temporary
-directory so the tracked tree stays clean.
+independent implementations (`converge_independent.py` and
+`resolve_independent.py`, the latter with four controls of its own) -- writing
+every output into a temporary directory so the tracked tree stays clean.
 
 Standard library only.  Expected terminal line: status=pass.
 """
@@ -58,21 +58,22 @@ def main() -> int:
            ("checks=11 failures=0", "status=pass"))
 
     rc, text = run([HERE / "converge_independent.py"])
-    expect("CONVERGE independent implementation", rc, text, 0,
+    expect("independent implementation (converge_independent.py)", rc, text, 0,
            ("checks_failed=0", "status=pass"))
 
     rc, text = run([HERE / "phase_wall_extension.py"])
-    expect("CONVERGE extension battery (secs. 4-8)", rc, text, 0,
+    expect("extension battery (phase_wall_extension.py, secs. 4-8)", rc, text, 0,
            ("checks_failed=0", "status=pass"))
 
     rc, text = run([HERE / "resolve_independent.py", out / "resolve"])
-    expect("RESOLVE independent implementation", rc, text, 0,
+    expect("independent implementation (resolve_independent.py)", rc, text, 0,
            ("checks_failed=0", "status=pass"))
 
     for ctrl in ("truncated_log", "weak_power", "saturate_model", "bad_window"):
         rc, text = run([HERE / "resolve_independent.py", out / f"ctrl_{ctrl}",
                         f"--control={ctrl}"])
-        expect(f"RESOLVE control rejected: {ctrl}", rc, text, 1, ("[FAIL]",))
+        expect(f"resolve_independent.py control rejected: {ctrl}", rc, text, 1,
+               ("[FAIL]",))
 
     rc, text = run([HERE / "rerun_exemplar_75.py", out / "exemplar_75"], cwd=root)
     expect("(7,5) exemplar replay against the tracked enumerator", rc, text, 0,

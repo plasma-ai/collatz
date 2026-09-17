@@ -15,7 +15,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/README|README]]: Candidate refuted-as-stated verdict, surviving-fragment inventory, exact rerun,
 and exhibited failing inputs for the frozen package.
 
-[[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/lot_c_disjoint.py|lot_c_disjoint.py]]: ...
+[[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/evidence/verify/mingap_disjoint.py|mingap_disjoint.py]]: ...
 
 ***
 

@@ -108,7 +108,7 @@ entry adds their composition, never a duplicate of any one of them.
   M. Mignotte, "Embedding the 3x+1 Conjecture in a 3x+d Context",
   Experimental Mathematics 7:2 (1998), 145-151 (tier-0 context,
   cited as literature; the citation is carried in prose -- no shelf
-  copy under the library/_index.md) prove every admissible cyclic word is
+  copy under the library) prove every admissible cyclic word is
   realized as an integer 3x+d cycle at d its own determinant and
   multiples, and
   [[theory/g0_cycles/L6_cycle_algebra_package/_index|L6 supplies the

@@ -31,14 +31,14 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/spine_potential/L692_two_rung_decoder/derivation/evidence/spread_ladders_exist.py|spread_ladders_exist.py]]: ...
 
-[[theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/_index|verify/]]: The renderings steward's verification instruments, adopted whole:
+[[theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/_index|verify/]]: The independent reviewer's verification instruments, adopted whole:
 main.py runs the four structurally disjoint verifiers (algebraic
 decoder/intrinsics, spread NatKR, positional predicates,
 finite-reading impossibility) — no author code, exact arithmetic
-only. report.md is the docket report of record (D1-D9: D1-D5, D8,
+only. report.md is the report of record (D1-D9: D1-D5, D8,
 D9 refutation-failed; D6/D7 refuted-as-stated, repaired by the
-owning lane); attack_notes.md carries the audit matrix. The pin
-grades the steward's freeze, not the working tree.
+author); attack_notes.md carries the audit matrix. The pin
+grades the reviewer's freeze, not the working tree.
 
 ***
 

@@ -164,7 +164,7 @@ positive orbit is Regime I, the crash stratum empty]].
 **Standing.** Proved by the self-contained composition in
 [_proof.md](_proof.md): the ingredient claims are consumed at their stated
 interfaces, the joins are re-derived in full, and the machine leg is green. The
-claim holds at tier 1: an independent fresh-context refutation campaign matched
+claim holds at tier 1: an independent fresh-context refutation review matched
 the filed statement to the registry row on every constant and clause (part (2b)
 verified as verbatim page-of-record content, not silent strengthening);
 re-derived every load-bearing step (both L92 identities by induction, the exact
@@ -178,7 +178,7 @@ claim. One evidence-tightness note stands: the corridor EXPONENT's teeth live in
 evidence leg 6's packing-range certification, not in the orbit-ride leg (any
 orbit reaching 1 has p far below the corridor scale, so a
 strictly-stronger-exponent mutant of leg 2 stays green by structural data slack;
-leg 6's constant is mutation-convicted). The campaign's harness is preserved
+leg 6's constant is mutation-convicted). The review's harness is preserved
 verbatim as
 [[theory/g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/_index|verify]]
 evidence.

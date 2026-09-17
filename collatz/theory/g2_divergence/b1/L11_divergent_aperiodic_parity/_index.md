@@ -125,7 +125,7 @@ d = 1, phi(5) = 5 exactly).
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
-Holding at tier 1: an independent fresh-context refutation campaign --
+Holding at tier 1: an independent fresh-context refutation review --
 the statement audited against the row of record including the exact
 dependency-consumption spec (L9 distinct-values only, L10 admissibility
 only, the affine composition and rho recursion derived inline, so the
@@ -136,10 +136,13 @@ scale (composition verified on random starts up to 2^70; the proof's
 valuation bound tested against every expanding block prefix on real
 orbits, where the champion n = 2^17 - 1 exactly saturates it; cousin
 multiplier and contracting-boundary probes) -- failed to refute the
-claim. The campaign's one observation, that the evidence's later legs
+claim. The review's one observation, that the evidence's later legs
 consume the same recursion its first leg anchors against direct
 C-stepping, is recorded here as the anchoring structure of the
-harness; the anchor was mutation-verified to have teeth.
+harness; the anchor was mutation-verified to have teeth. No record of
+that verification (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 

@@ -368,7 +368,7 @@ def main() -> int:
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
-    report: dict[str, object] = {"stamp": "121.1"}
+    report: dict[str, object] = {}
     print("=== 121.1 exact carry-spectrum gap instrument and F4 wall ===")
 
     # ------------------------------------------------------------------ F1

@@ -200,8 +200,8 @@ L338 as the critical-scale calculus of its floor lane: the return-gap
 pin that kills same-word repetition a linear gap early, and the
 realization lemma proving dwell cannot be capped below ~0.63 j]].
 
-**Standing addendum (verification campaign).** The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the statement matched to the
+**Standing addendum (verification pass).** The claim holds at tier 1: an
+independent fresh-context refutation review -- the statement matched to the
 row of record including both named repairs (the M closed-form alignment; the
 unrecoverable "4/9" figure replaced by the exact envelope display), with the
 known-false source fence wording confirmed absent from the filed pages by sweep;
@@ -216,11 +216,11 @@ slip region including adversarial 2^a d - 1 forms and random 60-bit odds, Lemma
 R re-run at mechanism level (the proof's own arc construction at j = 10..22,
 sharper than the filed census), the Lemma T congruence on every non-trivial
 same-word group, and the j = 46 first-exceedance witness independently confirmed
--- failed to refute the claim. The campaign's two findings are folded as they
+-- failed to refute the claim. The review's two findings are folded as they
 stand: the Theorem F Case-2 display chain in [_proof.md](_proof.md) now carries
 the exponent a M s throughout (the filed equality had dropped the M s factor;
 the induction closes identically), and the absorbed waypoint's origin is named
-in the Standing prose above. The campaign's harness is preserved verbatim as
+in the Standing prose above. The review's harness is preserved verbatim as
 [[theory/g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/verify/_index|verify]]
 evidence.
 

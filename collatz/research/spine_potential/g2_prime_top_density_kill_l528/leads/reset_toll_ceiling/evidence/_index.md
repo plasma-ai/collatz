@@ -36,7 +36,7 @@ Fractions throughout, no shortcut-T orbit enumeration.
 python3 main.py
 ```
 
-Standard library/_index.md only; no third-party dependency, no network, no input file.
+Standard library only; no third-party dependency, no network, no input file.
 Exit 0 means every leg is green; any failure prints its witness and exits 1.
 No transcript is retained beside this page: the run is the evidence, and
 `python3 main.py` prints the full transcript (redirect it to a scratch

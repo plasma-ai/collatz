@@ -120,7 +120,7 @@ the C1 identity (1 - z^p) F_n = polynomial on eventually periodic
 orbits across all six covered systems, the onset sharpening (orbit
 preperiod = parity-word periodicity onset, period for period), the
 structural e >= 1 / no-consecutive-odd facts, and mutation controls.
-The Bell-Lagarias PDF section 7 should be read directly (library/_index.md
+The Bell-Lagarias PDF section 7 should be read directly (library
 copy linked above).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
@@ -153,7 +153,7 @@ The sign-detection probe-design space is closed and recorded on the walled
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/sign_detection_channels/_index|sign_detection_channels]]
 door.
 
-The claim holds at tier 1: an independent fresh-context refutation campaign --
+The claim holds at tier 1: an independent fresh-context refutation review --
 fidelity to the frozen row confirmed ("no repairs needed" verified; the
 sign-transport amendment correctly subsumed by the uniform 2-adic escape; no
 prior tier-2 standing inherited — no frozen artifact in this tree carries an
@@ -167,13 +167,13 @@ the realization table and the SML second spine recomputed by hand; both evidence
 modes green with mutation probes convicting loudly; both doors verified faithful
 to the old Rubel/MT2 pinning and the un-re-verified Lagarias-1990 citation's
 honest tracking; and an original exotic-system sweep -- the claim is uniform in
-(a, k, sigma) but all filed evidence lives on 6 systems, so the campaign swept
+(a, k, sigma) but all filed evidence lives on 6 systems, so the review swept
 100 systems (a in {3,5,7,9,11}, odd k in [-9, 9], both norms, seeds |n| <= 200;
 14,708 closed orbits), verifying on each the Step-5 by-products a false proof
-would break, with zero failures -- failed to refute the claim. The campaign's
+would break, with zero failures -- failed to refute the claim. The review's
 one low finding (C3's display names k = +-1 where the resolved Bell-Lagarias
 family is odd k == +-1 (mod 6)) is folded above as the display-scope note. The
-campaign's harness is preserved verbatim as
+review's harness is preserved verbatim as
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|verify]]
 evidence.
 
@@ -201,7 +201,7 @@ Step 3 consumes — and Steps 4-6 run in cleared integer form, the
 Step-5 valuation escape transcribed to plain-Z divisibility. The
 non-author whole-statement fidelity audit that a tier-2 assertion
 requires has not run; the tier above is the verification
-campaign's.
+pass's.
 
 ## Roadmap
 

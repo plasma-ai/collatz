@@ -149,9 +149,9 @@ at `d121b37`, so a tracked node seed publishes while runtime state cannot:
 `fractal track` lifts the user seed's self-ignore so that
 `git add -- .fractal/<root branch>` stages exactly that record set; child
 estates ride their own branches, and the squash toward the base never adds them.
-In a linked worktree the hook lands in the clone's shared common Git directory.
-Re-running is idempotent; the installer rewrites only its own hook and refuses
-to overwrite an unrelated hook.
+In a linked worktree the hook lands in the clone's shared common Git directory;
+the command prints the resolved path it wrote. Re-running is idempotent; the
+installer rewrites only its own hook and refuses to overwrite an unrelated hook.
 
 This is a **tip-tree check**, not a history or prose audit. It does not
 recognize run records copied into ordinary documentation, and cannot establish
@@ -162,12 +162,16 @@ integration procedures belong to the optional
 
 `collatz gate` checks the current working files without requiring staging. Its
 pre-commit leg includes non-ignored new files as well as tracked files,
-excluding symlinks and paths below symlinked directories. Failed Git enumeration
-fails this mutating leg, even without `--strict`; it never substitutes a
-filesystem walk. Read-only reference/display inspection retains an explicit
-non-Git fallback and does not establish complete Git publication coverage.
+excluding symlinks and paths below symlinked directories, and hands over every
+path the pre-commit configuration covers: `collatz/` is excluded whole and
+`lean/` apart from the shell scripts under `lean/scripts/` (`audit_selftest.sh`,
+`gate.sh`, `selftest_digest.sh`, checked by shfmt and shellcheck). Failed Git
+enumeration fails this mutating leg, even without `--strict`; it never
+substitutes a filesystem walk. Read-only reference/display inspection retains an
+explicit non-Git fallback and does not establish complete Git publication
+coverage.
 
-Lean's build, universal audit, and refusal-test stamp validation run through
+Lean's build, universal audit, and self-test stamp validation run through
 `lean/scripts/gate.sh` with `collatz gate --lean`; otherwise they are visibly
 marked skipped. `collatz gate --lean-if-changed` runs them only when the
 prospective `lean/` tree differs from the validated-tree receipt

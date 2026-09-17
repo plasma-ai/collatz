@@ -206,8 +206,8 @@ L3(j) = L**(j) checked exactly, the supersession comparison at
 grid points, and the b134 witness re-verified exactly. The Lean
 artifact is provenance, not evidence, and is not consumed here.
 
-**Standing addendum (verification campaign).** The claim holds at
-tier 1: an independent fresh-context refutation campaign -- the
+**Standing addendum (verification pass).** The claim holds at
+tier 1: an independent fresh-context refutation review -- the
 statement verified against the row of record; every step re-derived
 (the c-1 threshold algebra with the parity exclusion, the v >= 3
 exit, the Lemma T induction, the balance pinch, the integer
@@ -225,7 +225,7 @@ random non-dyadic windows to P < 60000, the adversarial
 P = 3^10, degenerate windows covering all cut classes, and
 near-threshold windows bracketing the linear-cap activation --
 zero witnesses everywhere the dyadic evidence never went -- failed
-to refute the claim, with zero precision findings. The campaign's
+to refute the claim, with zero precision findings. The review's
 harness is preserved verbatim as
 [[theory/g2_divergence/div/L348_run_count_law_kernel/evidence/verify/_index|verify]]
 evidence.

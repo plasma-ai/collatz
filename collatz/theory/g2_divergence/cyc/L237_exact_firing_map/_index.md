@@ -153,7 +153,7 @@ procurement) adds no mathematical content beyond the table and the
 step-function structure.
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement matched to the row of record
+refutation review -- the statement matched to the row of record
 (the closed form, strict monotonicity, the certified 50-row table,
 the fire sets at X_0 and the cascade X*, the ratio and bracket
 figures, and the ladder integer settled as the convergent q_39),
@@ -174,10 +174,10 @@ own-both-sides battery on all 50 rows, an untested-region extension
 to m = 141..160 confirming the structure is no tabulation artifact,
 the plateau increment law verified exactly, and X_fire(92)
 bracketed in (2^69, 2^70) -- failed to refute the claim. The
-campaign's one precision finding (a _proof.md display slip: the
+review's one precision finding (a _proof.md display slip: the
 monotonicity bound cited s_1 = 2 where s_1 = 3 and it is s_0 that
 equals 2; the chain holds a fortiori) is folded in
-[_proof.md](_proof.md) as it stands. The campaign's harness is
+[_proof.md](_proof.md) as it stands. The review's harness is
 preserved verbatim as
 [[theory/g2_divergence/cyc/L237_exact_firing_map/evidence/verify/_index|verify]]
 evidence.

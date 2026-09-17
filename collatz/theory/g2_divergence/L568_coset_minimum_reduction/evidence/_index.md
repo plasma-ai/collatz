@@ -20,7 +20,7 @@ updated: 2026-09-17T00:52:45Z
 
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L568: the pooled fresh-context verification report, whose recorded verdict refutes L568 as stated, kept beside harness/ -- the rerunnable identity-attack leg that rechecks the claim's word/coset identities by structurally disjoint arithmetic.
+[[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|verify/]]: Independent verification lane for L568: the batch fresh-context verification report, whose recorded verdict refutes L568 as stated, kept beside harness/ -- the rerunnable identity-attack leg that rechecks the claim's word/coset identities by structurally disjoint arithmetic.
 
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/windowed_table_convention/_index|windowed_table_convention/]]: The maintained convention leg beside the frozen historical
 windowed-table harness: main.py semantically pins the card's
@@ -49,7 +49,7 @@ substitute for the windowed-table pass.
 
 The elementary identity layer this leg certifies additionally carries two
 independent re-derivations, recorded as author-side verification notes on the
-claim page (tier unchanged): the pooled verification's structurally disjoint
+claim page (tier unchanged): the batch verification's structurally disjoint
 exact-arithmetic harness (committed with its report under the claim's
 `evidence/verify/`), and a second author-side
 re-derivation whose independent harness reproduced the same sweep totals

@@ -8,9 +8,11 @@ desc: |
   effective irrationality measure can supply) is bypassed for the
   sentence, not solved. Its open legs stay live for the effective
   face and are carried on the sibling budget claim's M3 door. Open.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T01:50:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/g2_divergence/z/zk_fence_sentence_l362/doors/m3_bypass_receipt

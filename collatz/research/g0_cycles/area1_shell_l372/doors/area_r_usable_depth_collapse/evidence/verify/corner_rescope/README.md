@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README
 title: M21-X independent verification harness
-desc: Rerun instructions and leg inventory for the pooled verification's harness preserved for the M21-X mixed-rung door.
+desc: Rerun instructions and leg inventory for the batch verification's harness preserved for the M21-X mixed-rung door.
 tags: []
 sources: []
 created: 2026-07-30T18:41:10Z

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/evidence/verify
 desc: |
-  Verdict of record of a pooled isolated fresh-context adversarial
+  Verdict of record of a batch isolated fresh-context adversarial
   pass on this lead's evidence surface, graded accepted:
   refuted-as-stated on the evidence gate alone — the 34,502
   endpoint-instance count was ungated (a doubling mutation left the
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ## Verdict of record (graded accepted)
 
-A pooled isolated fresh-context verifier audited this lead's
+A batch isolated fresh-context verifier audited this lead's
 frozen evidence surface at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated on the evidence gate alone**; the grade was
@@ -41,7 +41,7 @@ The repair — an exact-count assertion on the alpha-bound census with a
 named doubling firing control demonstrated red — is the OPEN ITEM on
 [[research/spine_potential/g1_tower_kill_l527/leads/lift_bit_law_of_record/_index|the lead page]];
 it has not yet landed, so the defect still reproduces against the live
-evidence. The pooled instruments that demonstrated it are adopted on
+evidence. The batch instruments that demonstrated it are adopted on
 the L600 surface of the same pass
 ([[theory/g1_tower/L600_post_tape_universality/evidence/verify/census_gate_record|census_gate_record]]:
 `audit_surfaces.py`, `mutation_matrix.py`, both taking

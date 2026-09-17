@@ -8,8 +8,8 @@
   "examined_subject_revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "examined_subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
   "examined_subject_note": "The examined revision is an isolated worktree commit that is not in this repository's history. Its exact subject files are preserved as plain files under examiner/keeper/subject/; the statement field and declaration bodies they carry were extracted from source_origin_revision, which is in the history.",
-  "reviewer": "the independent Codex examiner (fresh blind sealed session)",
-  "grader": "the distinct grader (Claude Fable 5.1, fresh blind sealed session)",
+  "reviewer": "the independent Codex examiner (fresh blind sealed context)",
+  "grader": "the distinct grader (Claude Fable 5.1, fresh blind sealed context)",
   "standing": "Accepted whole-statement fidelity finding; claim retained at tier 1",
   "defining_source_files": [
     "lean/Collatz/G0Cycles/L2_CycleEquationAdmissibility/Statement.lean",

@@ -258,7 +258,7 @@ small-cycle inventory both signs, the margin identity, the conservativity and
 separator facts of the congruence leg, the integrality-floor crossover
 enclosures and flat-crossing vacuity, the floor-tracking verification on the
 pinned window data, and the calibration brackets). Holding at tier 1: an
-adversarial campaign failed to refute after a genuine attempt. One leg
+adversarial review failed to refute after a genuine attempt. One leg
 enumerated every T_eps cycle independently with LOUD cap semantics (an
 unresolved start aborts the sweep rather than being silently skipped), both eps
 and both signs to |x0| <= 400000 -- twice the evidence bound -- pinning the
@@ -272,7 +272,7 @@ every W4 constant from the committed CSV bytes alone: exactly 42 MITM optima
 with the pinned group counts, both denominators recomputed as 2^n - 3^k (bit
 lengths 1530 and 24712), the exact-hit stratum empty, and the ratio-to-floor
 band endpoints inside the pinned brackets (0.0019, 0.0021) and (1.15, 1.17). A
-third leg -- the campaign's own design -- ran the page's reusable kill-test
+third leg -- the review's own design -- ran the page's reusable kill-test
 against the page itself on the inventory to 200000: the absorption identity
 PROD(1 + eps/(3 y_i)) = 2^n/3^k exact on every cycle both eps, the face sandwich
 exact on positive cycles, closure-locality machine-witnessed (two partial
@@ -282,7 +282,7 @@ fifth-channel functional battery finding zero constructible witnesses on the
 committed inventory. Statement precision noted where it is benign: the W3.4
 self-vacuity fence "once K >= 3" is conservative -- the sufficient inequality
 3(3^k - 2^k) <= k 3^k holds for all k in [1, 5000], so the conclusion holds at
-every K = k >= 1 (weaker-not-wrong; the proof's fence stands as filed). Campaign
+every K = k >= 1 (weaker-not-wrong; the proof's fence stands as filed). Review
 scope disclosed: the crossover/calibration integer-power certificates and the
 congruence-leg separator facts were exercised through this page's own 32 checks
 re-run green in both modes, not independently reimplemented; the three legs
@@ -297,7 +297,7 @@ above plus full statement-and-proof re-derivation ground the verdict. Door:
   channel by channel), the three sub-closure unreadability
   survivals, the selector residual, and the certified calibration
   with both baselines reconciled.
-- [x] Holding at tier 1: the campaign's three legs (independent
+- [x] Holding at tier 1: the review's three legs (independent
   cycle enumeration to twice the evidence bound, W4 constants
   rebuilt from the committed bytes, the page's own kill-test run
   against itself) all green, one preserved runnable as a second

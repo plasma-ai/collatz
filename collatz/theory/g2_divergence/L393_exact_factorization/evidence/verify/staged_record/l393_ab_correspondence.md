@@ -18,8 +18,10 @@ updated: 2026-09-05T00:54:50Z
 ## Scope and standing
 
 This is a **candidate correspondence awaiting adversarial audit**.  It maps
-only clauses **(a)+(b)** of the live L393 statement at
-`math/g2_divergence/L393_exact_factorization/_index.md:16-40` to plain
+only clauses **(a)+(b)** of the live L393 statement at commit `654c6ee1`,
+`math/g2_divergence/L393_exact_factorization/_index.md:16-40` (the
+repository's earlier layout, whose `math/` is today's `collatz/theory/`),
+to plain
 declarations under
 `lean/Collatz/G2Divergence/L393_ExactFactorization/`.
 
@@ -74,7 +76,7 @@ kernel-absent L325 claim surface.
 
 ## Clause (a): exact factorization
 
-The filed clause is at
+The filed clause is at commit `654c6ee1`,
 `math/g2_divergence/L393_exact_factorization/_index.md:25-32`.
 
 | Filed sentence | Lean declaration | Exact reading |
@@ -93,7 +95,7 @@ silently used in either direction.  This matches the repaired statement line
 
 ## Clause (b): fake-DIV emptiness
 
-The filed clause is at
+The filed clause is at commit `654c6ee1`,
 `math/g2_divergence/L393_exact_factorization/_index.md:32-40`.
 
 | Filed sentence | Lean declaration | Exact reading |

@@ -45,4 +45,8 @@ identity into an asymptotic with an effective error term.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The zeta family treats cycle and realization questions as exact 2-adic
+bookkeeping through the realization zeta function. Its live door is turning the
+atom side's positivity bit, the one sign-consuming term of the truncated
+explicit formula, into an exclusion; the main obstruction is that every other
+term is sign-blind.

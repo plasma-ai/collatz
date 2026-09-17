@@ -168,7 +168,7 @@ narrowing, declared: the SL(eps) packaging pins eps to rationals
 where the row leaves it unrestricted -- the mechanism
 (r/(3W) <= eps/3) is rationality-free, so the restriction is
 checkability-only. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- with the declared Cap-2 repair
+fresh-context refutation review -- with the declared Cap-2 repair
 given the hardest scrutiny -- matched the filed statement to the row
 across all four parts with the repair declared in-statement exactly
 as required and the standing honesty complete against the old
@@ -182,7 +182,7 @@ chains, zero integer-W violations, 285 real-W control violations
 persisting), the record reproduced by an independent enumerator, the
 boundary W* derived from the equality case, and all 85 violating
 chains individually verified to have integer-free failure windows --
-that failed to refute the claim. The campaign's harness is preserved
+that failed to refute the claim. The review's harness is preserved
 verbatim as
 [[theory/g2_divergence/b1/L105_odd_step_size_law/evidence/verify/_index|verify]]
 evidence.

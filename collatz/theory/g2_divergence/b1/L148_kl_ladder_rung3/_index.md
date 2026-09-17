@@ -168,7 +168,7 @@ L148 as the ladder's third rung: the mod-27 class system certifying
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full
 modes. The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the filed statement matched to the row of
+refutation review -- the filed statement matched to the row of
 record exactly (c_3 digit for digit,
 theta_3 = 149/256, K = 1, quantifiers unweakened, the [L52, L40]
 dependency reading confirmed with the at-most-one-cycle-child
@@ -184,10 +184,10 @@ derived from actual ray integers, two-sided rational weight
 enclosures at width 2^-48, certificate margins bounded on BOTH sides
 with no hidden near-refutation inside the enclosure width, and Step F
 tightness bracketed at ~5e-15 relative slack) -- failed to refute the
-claim. One precision finding was closed by the same campaign: the
+claim. One precision finding was closed by the same review: the
 primary evidence's frontier must-fail checks use sound (lower-bound)
 weights only, so a failure there does not by itself certify
-infeasibility of the higher exponent -- the campaign's rigorous
+infeasibility of the higher exponent -- the review's rigorous
 SUP-weight enclosures certify that 150/256 fails all 18 classes and
 933/1600 fails 8 of 18, making both filed frontier claims two-sided;
 that harness is preserved as the second-route check under

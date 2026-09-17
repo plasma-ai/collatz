@@ -159,7 +159,7 @@ prefix identity in general form, which
 one-step affine identity supplies by induction -- the bridge
 identity is proved inline. L491 also owns the conjugation mechanism
 this page instantiates at the extension-state level. Holding at
-tier 1: an independent fresh-context verification campaign, frozen
+tier 1: an independent fresh-context verification pass, frozen
 before author contact, verified all four laws and both cell tables
 under two constructions -- a per-class exhaustive transport check
 (m in {3, 5, 7, 9, 11} to l = 13, m in {3, 5} at l = 16) and an
@@ -179,7 +179,9 @@ count), and the repaired form stated here survived a subsequent full independent
 attack program; the
 [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]]
 door catalogs that surface. No Lean declaration exists for this claim in this
-tree.
+tree. No record of that verification (revision, scope, verdict) is retained
+in this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
@@ -187,7 +189,7 @@ tree.
   transport via phi off the unique exceptional class, the exact count
   identity, and the one-point boundary deviation law; both cell tables
   pinned.
-- [x] Tier 1: an independent campaign verified all four laws under two
+- [x] Tier 1: an independent review verified all four laws under two
   constructions (to l <= 26 at m = 3, and at m in {5, 7, 9}), including
   the historically-refuted fixed-class clause standalone.
 - [x] The exceptional-class refutation history is repaired at source and its

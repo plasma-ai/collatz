@@ -50,8 +50,8 @@ for a prover:
    statement prose only.
    Standing custody's current reading is graph-edge: the mark propagates
    along `depends_on` edges, not statement-prose pointers, so L198 carries
-   no mark; a fragment-level refinement of that reading is a chartroom
-   question, not this lead's.
+   no mark; a fragment-level refinement of that reading is a standing-custody
+   question for the maintainers, not this lead's.
 2. If the answer is no, is the citation still worth redirecting to a live row
    that carries the same cone, so that a reader of L198 alone is not sent to a
    refuted card?

@@ -47,4 +47,8 @@ supports no proof chain.
 
 ***
 
-This subject collection links research approaches to their theory claims.
+The drift family gives exact prefix-discrepancy floors on positive orbits and
+records what they forbid, with the zero-state carry defect as the calibration
+datum the floor does not supply. The +1 is consumed in exactly one place, the
+mirror direction of the floor; the live door is any floor that reads more of the
+sign than that.

@@ -148,5 +148,5 @@ irrational 2-adic seed is located.
 **Next:**
 
 1. Audit the exact denominator exponents and real/2-adic place separation in
-   the staged pooled pass.
+   the staged batch pass.
 2. Consume the result externally only at the tier returned by that pass.

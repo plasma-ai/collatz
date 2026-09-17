@@ -233,7 +233,7 @@ with explicit growth witnesses, per-instance A0 spot checks, and Lemma 4 on both
 strata with the failure-set characterization and sigma-parity forcing); the
 committed least-instance checks verify instance-ness, with minimality below the
 filed instances re-derived by the second route's bounded scans. Holding at tier
-1: an adversarial campaign failed to refute after a genuine attempt. One leg
+1: an adversarial review failed to refute after a genuine attempt. One leg
 re-proved both LTE legs shortcut-free (3^N as a full bigint on the verdict path,
 N <= 3000, with the product-split identity on every even N and the growth leg
 along N = 2^k to k = 14, the mod-8 dichotomy recovered as a corollary of the
@@ -269,7 +269,7 @@ both open.
   (A1, d* = 0), the per-instance A0 floor, and the fenced two-cut
   generation lemma with the exact off-fence failure set and the
   sigma-parity forcing law.
-- [x] Holding at tier 1: the campaign re-proved both LTE legs
+- [x] Holding at tier 1: the review re-proved both LTE legs
   shortcut-free, certified the sharp line from below by a finite
   countermodel, and folded statement precision where it bites, with
   one leg preserved runnable as a second route.

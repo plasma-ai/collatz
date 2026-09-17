@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verdict-time parent-ledger dependency check for frozen L618.
 
-The ledger read uses the exact parent revision recorded for Lot 4 in the
+The ledger read uses the exact parent revision recorded for Subject 4 in the
 verification report. All statement/proof-site comparisons remain against the
 frozen claim pin.
 """

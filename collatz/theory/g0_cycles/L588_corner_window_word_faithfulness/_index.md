@@ -80,7 +80,7 @@ statement: |
 status: open
 depends_on: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness
@@ -100,7 +100,7 @@ frame bounds, the frame-free sub-horizon envelope through j = 122, and
 the orbit anchors. Exit 0 = every printed assertion passed.
 
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]]: Non-author adversarial disposition for the repaired L588 dossier
-(pool 8, lot 3, frozen pin 5204a79c) — refuted-as-stated narrowly on
+(batch subject 3, frozen pin 5204a79c) — refuted-as-stated narrowly on
 three licensed scope surfaces (stale keeper README, absent
 current-statement first-descent leg, overstated j = 123 sentence),
 with the word-faithfulness mathematics and the four-control repair
@@ -317,7 +317,7 @@ Open; candidate proof, author-recorded, no tier. Independent verification
 first-descent sentence, witness \(x=1\) — now repaired in place with the
 explicit \(x>X_w\) frame its own proof derives; the framed theorem and its
 certificates survived every other attack. The repaired statement's
-pooled re-verification has run (most recently a third cycle, judged
+batch re-verification has run (most recently a third cycle, judged
 against the second cycle's repair license; see
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]])
 — refuted-as-stated narrowly on three licensed scope surfaces (stale
@@ -371,7 +371,7 @@ lemma. It is off by default.
   \(X_w\), so every in-tree consumer is unaffected), and the one-way
   \(x\le X_w\) fact is recorded from clause (i) alone. Keeper harness:
   `evidence/verify/`.
-- [x] Second pooled adversarial cycle run: verdict refuted-as-stated on
+- [x] Second batch adversarial cycle run: verdict refuted-as-stated on
   two dossier surfaces — the frozen keeper index counting three flipping
   controls against the runner/README/fresh-execution count of four, and
   the adopted `frame_scope.py` prose still calling the pinned claim

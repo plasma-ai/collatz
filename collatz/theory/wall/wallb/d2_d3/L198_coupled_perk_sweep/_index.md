@@ -142,7 +142,7 @@ exactly along the whole traversed sequence, the c = 2 overshoot with
 its empty instantiation table, and the fiber endpoints (quick =
 full, < 1 s). The row was verified by an independent fresh-context
 adversarial report with no defect found — the report of record is
-the pooled verification shared with L195/L196/L197/L199 (an
+the batch verification shared with L195/L196/L197/L199 (an
 earlier record mis-cited a different report, one that never
 examined this row; the mis-citation is corrected here); that
 verification re-proved the LTE identities from
@@ -173,7 +173,7 @@ ceremonies belong to the area manager.
 - [x] Evidence green: LTE closed forms to j = 200, exact traversals at
   every K in [4, 24], two interior points of the survival cone checked
   along the whole coupled sequence; quick = full, < 1 s.
-- [x] Survived the pooled independent fresh-context adversarial
+- [x] Survived the batch independent fresh-context adversarial
   verification (LTE re-proved from scratch, cone satisfiability
   re-checked, the F-D2-1 ruling located verbatim); tier 0 as filed —
   authored here.
@@ -183,7 +183,7 @@ ceremonies belong to the area manager.
   textual only, none felling; keeper harness and graded report
   adopted under `evidence/verify/`; tier stays 0 through the L196
   tier-0 consumption edge under the audit's (e).
-- [ ] Area-manager verification ceremony against the pooled report of
+- [ ] Area-manager verification ceremony against the batch report of
   record; tier stands 0 as filed until then.
 
 **Next:**

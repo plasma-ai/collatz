@@ -292,7 +292,7 @@ follows from this result.
   edges `b_20`, `b_21`, whose exactness is the only input to the phase
   interval; only `x <= b_20 <= F(1 + q^{20})` and the two edges enter.
 - **Provisional (tier 0).** L620 part (B), the displacement identity and
-  conditional certificate: a named surviving fragment of the pooled
+  conditional certificate: a named surviving fragment of the batch
   fresh-context verification of L620, inside a repaired whole statement that
   two later examiner reports have read without an accepted grade (the focused
   L620(B) assessment reports refutation-failed for (B) under L2 and L369; the

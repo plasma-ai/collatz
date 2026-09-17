@@ -93,7 +93,7 @@ and a false spine must and do produce detections).
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), and holding at tier 1: an independent fresh-context
-refutation campaign -- re-derivation of all five parts including the (ii)
+refutation review -- re-derivation of all five parts including the (ii)
 converse case split and the exact two-direction pinning of (iv), an
 exhaustive scan of (i)-(v) over all odd n to 2^18 with tiling exactness
 checked to period 2^12 against an exact uncovered-count formula, the
@@ -104,7 +104,10 @@ landing-class modulus minimality probe (half-modulus lifts flip symbols;
 the image is pinned mod 2^(t'+1) and no deeper), and external mutation
 tests of the harness -- failed to refute the claim. Depends on no other
 claim. No Lean declaration for this claim exists in this tree, and no
-tier is asserted on kernel grounds.
+tier is asserted on kernel grounds. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's shared frame: the
@@ -117,7 +120,7 @@ Closed -- nothing open; five exact congruence facts with both doors
 walled, consumed downstream as the area's shared (v, t)-alphabet.
 
 - [x] All five parts proved in [_proof.md](_proof.md); holding at
-  tier 1 by an independent fresh-context adversarial campaign
+  tier 1 by an independent fresh-context adversarial review
   (exhaustive scan to 2^18, tiling exactness to period 2^12, the
   cousin-map boundary scan, the modulus minimality probe).
 - [x] Evidence green: every part exhaustive in range, on both signs, on

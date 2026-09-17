@@ -140,7 +140,7 @@ on]], and
 [[theory/models_computation/L41_trajectory_forcing_kill/_index|L41
 supplies the termination-measure setting and the Lemma N normal
 form that (K2) composes with]]. An
-independent fresh-context verification campaign, its exact-rational
+independent fresh-context verification pass, its exact-rational
 simplex and Farkas machinery frozen before author contact and its
 UNSAT verdicts certified by a standalone checker, decided the
 trajectory-level LP UNSAT with verified Farkas duals on 54
@@ -156,7 +156,10 @@ AP-image facts, and flood closure by machine, and adjudicated the
 L51/L41 dependency pair acyclic at lemma granularity on the proof
 texts -- the core theorem consumes only L17 segment facts and
 step-closure; L41's Lemma N is self-contained. No Lean declaration
-is planned on this row.
+is planned on this row. No record of that verification (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or
+the tier is revised.
 
 Scope boundaries, stated exactly. Values in Q_{>=0} is a
 normalization, not a loss, for measures whose values embed in an
@@ -206,7 +209,7 @@ all-degrees lift]].
   eventually per-residue-affine encoding trajectory, for any modulus,
   rates, or constants; corollaries K1 (every finite-modulus affine
   refinement) and K2 (arctic and tropical classes, via L41's Lemma N).
-- [x] Tier 1: an independent campaign decided 54 trajectory-level and
+- [x] Tier 1: an independent review decided 54 trajectory-level and
   cone instances UNSAT with verified Farkas duals, re-derived the
   proof's arithmetic by machine, and adjudicated the L51/L41 dependency
   pair acyclic at lemma granularity.

@@ -181,7 +181,7 @@ N1(4)'s own maximal zero-flanked domain: for the strict past `0^{t−8}1^7 0`
 followed by the maximal window `11` and exit `0`, `O_t = 7`,
 `C_t = 2059·2^{t−8}`, so `δ(t,2) = 1` while `δ̂(t,2) = 9 − t` — opposite
 signs, gap `t − 8 → ∞` (the verification cycle's exhibit, re-verified at
-adjudication; `evidence/verify/lot3_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
+adjudication; `evidence/verify/theorem_n1_reproduce.py`, `OPPOSITE_SIGN_BAD=0`).
 Consequently no class-wide "every archimedean argument reduces to the sign of
 one scalar" ruling holds, and ANY transfer between the two channels requires
 an explicit hypothesis bounding `δ − δ̂`. What SURVIVES at full strength: by

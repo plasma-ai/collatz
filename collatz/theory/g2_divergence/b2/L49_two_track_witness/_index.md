@@ -120,7 +120,7 @@ family S_W(m) is the same idea with the tracks re-weighted to densities
 >= 1 - 1/(2m); the weaker reading ">= 1 - 1/m for every m >= 3" that
 older summaries sometimes quote is implied. The m >= 3 fence itself is
 conservative, kept to match the row of record: the S_W(m) construction
-goes through verbatim for every m >= 1 (the verification campaign
+goes through verbatim for every m >= 1 (the verification pass
 instantiated S_W(1) and S_W(2) and ran the full battery -- structure,
 Ax-P, Ax2, partition, C2 = 2, density floor -- clean), and the
 meta-corollary needs only large m. Part (a) asserts LOWER
@@ -207,7 +207,7 @@ from Terras/Korec-grade statistics (+ Ax-P), not proofs consuming
 Tao-grade or backward-tree inputs (carried by the extension suites),
 and per the map convention it constrains nothing about the genuine
 (kind-2) bad set. The claim holds at tier 1: an independent
-fresh-context refutation campaign -- statement fidelity to the row of
+fresh-context refutation review -- statement fidelity to the row of
 record confirmed including the post-correction items (the meta-corollary
 retyped via B_S with the degenerate-empty-fiber reading handled, part
 (e) at the tightened constant 1 - 1/(2m), whose declared strengthening
@@ -225,7 +225,7 @@ for S_W, S_W', and S_W(m) with m in {3, 4, 13} -- suprema 4095/2048,
 ceiling, so the bound is sharp and holds; an analytic residue-formula
 recount with zero orbit simulation matching direct simulation at all
 k <= 10; small-N boundaries; the integer Ax2 form to 10^6) -- failed to
-refute the claim. The campaign's two precision findings are folded at
+refute the claim. The review's two precision findings are folded at
 source: the conservative m >= 3 fence is declared above, and the
 evidence's rational lower bound for e is now certified by the truncated
 factorial series rather than hand-pinned.

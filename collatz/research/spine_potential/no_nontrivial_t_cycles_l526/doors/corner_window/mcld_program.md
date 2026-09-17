@@ -518,7 +518,7 @@ correction preserving W, D, X and I verbatim.
 ## Evidence
 
 `evidence/mcld_program/main.py` — exact integers and `Fraction`s, standard
-library/_index.md only, exit 0 required. Forty checks over nine sections: the
+library only, exit 0 required. Forty checks over nine sections: the
 transfer identity against direct enumeration on five cells including a
 non-3-free modulus; the occupied-fiber wall on four cells and the three
 order-independent witness rows with `ord_L(2)` exhausted rather than argued;

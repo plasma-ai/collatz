@@ -160,8 +160,8 @@ force records maximally non-Haar above the wedge line, making the
 5x+1 column a theorem-grade negative control for rigidity
 mechanisms]].
 
-**Standing addendum (verification campaign).** The claim holds at tier 1: an
-independent fresh-context refutation campaign -- the statement verified against
+**Standing addendum (verification pass).** The claim holds at tier 1: an
+independent fresh-context refutation review -- the statement verified against
 the row of record; all three parts re-derived by hand (the reduction identity,
 the support count with its injective coset map and the TV/Haar bridge, and the
 constant chase with the parity-strict edge), with depends_on [L169] only and no
@@ -174,7 +174,7 @@ independent code on random windows of all three drivers at the parity-strict
 minimal depth and beyond, pointwise identity and support membership checked
 arithmetically at B up to ~4e17, degenerate B = 1 windows, a fresh 3n-1 wedge
 window, and the 5x+1 transport with its L169 excluded-atom tie-in -- failed to
-refute the claim, with zero precision findings. The campaign's harness is
+refute the claim, with zero precision findings. The review's harness is
 preserved verbatim as
 [[theory/g2_divergence/div/L170_size_forced_concentration/evidence/verify/_index|verify]]
 evidence.

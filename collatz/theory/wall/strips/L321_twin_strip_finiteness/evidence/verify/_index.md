@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L321, resolved the scan-cap concern BENIGN with proof
 (the scanner returns min(true, cap), so a truncated ride would
 surface as the cap and break the pinned-maxima equalities), and

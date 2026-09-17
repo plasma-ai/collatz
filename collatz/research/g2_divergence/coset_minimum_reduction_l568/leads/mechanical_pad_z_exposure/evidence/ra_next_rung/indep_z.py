@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE legs 2-5 — independent Theorem-Z machinery, fidelity gate, old
+"""Independent legs 2-5 — Theorem-Z machinery, fidelity gate, old
 ceilings, new-rung defect staircase, exact bisections, frontier conversion.
 
 Every primitive is implemented by a route structurally disjoint from BOTH attack

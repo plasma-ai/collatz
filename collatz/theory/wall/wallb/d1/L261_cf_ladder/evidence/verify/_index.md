@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** Both legs were written by the wall verification
-steward during the adversarial adjudication that returned NOT
+reviewer during the adversarial adjudication that returned NOT
 REFUTED on L261 with all three concerns confirmed as display/
 fidelity defects (stale docstring runtime pins; mixed bit-length
 vs nearest-power display conventions for D(1054,665); the dormant

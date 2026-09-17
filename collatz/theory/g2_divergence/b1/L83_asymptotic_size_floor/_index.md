@@ -245,7 +245,7 @@ discovered in the proof. Dependency L9 is filed in this corpus; the
 Krasikov-Lagarias 2003 source is in the corpus library.
 
 The claim holds at tier 1: an independent fresh-context
-refutation campaign -- the statement matched verbatim to the row of
+refutation review -- the statement matched verbatim to the row of
 record on all three parts (per-part map naming, the in-statement
 numeric-LP provenance flag, the single-root/ineffective honesty on
 (b), the B_div conditionality and cycle exclusion on (c), and the
@@ -261,7 +261,7 @@ modes green with three mutation probes convicting red and the
 not-machine-checkable legs honestly scoped; both doors mapped
 one-to-one onto the statement's two honesty qualifications; and an
 original literature-interface audit against the primary source in
-the corpus library/_index.md -- the sharpest threat for a literature-import
+the corpus library -- the sharpest threat for a literature-import
 claim -- verifying Theorem 6.1 verbatim (no parity condition,
 threshold unspecified), Theorem 2.2's exact conclusion with
 Delta_1 = 1/(4 max c), the inf-over-non-cycle-targets definition,
@@ -269,7 +269,10 @@ the LP normalization constraint, the Table 2 k = 11 digits, and the
 Applegate numeric-computation attribution supporting the provenance
 flag -- failed to refute the claim. No harness keeper was flagged:
 the audit is process, and the filed evidence already covers the
-arithmetic side exhaustively.
+arithmetic side exhaustively. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

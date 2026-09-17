@@ -50,7 +50,7 @@ reciprocity instrument that lead names as its need, aimed at the
 cycle kill.
 
 **What it rests on.** The literature is tier-0 context, imported at
-citation only — none of it in-library/_index.md:
+citation only — none of it in the library:
 
 - S. Fukuhara, "Modular forms, generalized Dedekind symbols and
   period polynomials", Math. Ann. 310 (1998), 83-101 — the

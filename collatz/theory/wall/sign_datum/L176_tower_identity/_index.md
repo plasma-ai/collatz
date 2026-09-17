@@ -222,7 +222,7 @@ dormant); the converse inclusion is L159's open door. Machine evidence green in
 quick and full modes (exact arithmetic: the identity at every node of both-sign
 trees, the rho identification, the pullback equivalence on a cut grid, all named
 witnesses realized and checked, the N = 11 least-witness sweep, and the
-degeneracy remark). Holding at tier 1: an adversarial campaign failed to refute
+degeneracy remark). Holding at tier 1: an adversarial review failed to refute
 after a genuine attempt. One leg reimplemented the whole rig blind from the
 statement -- tree, closed-sum channel, channel recursion, tower identity,
 pullback equivalence, and the face discrepancy A = 2^{i0+E} N - 2^{i0} 3^r v_r
@@ -242,7 +242,7 @@ identity-extracted channel is root-independent across 128 (c, word) classes, the
 additive term exactly linear in 2^{i0} to i0 = 40). Fence sensitivity confirmed
 the filing: one notch past the stated b \<= 4 fence a witness pair appears
 already at N = 1, so the least-witness sentence's fence is load-bearing exactly
-as written. Text audits closed the campaign: the open converse stays routed to
+as written. Text audits closed the review: the open converse stays routed to
 L159's door and is consumed nowhere; faces (iii)/(iv) stay conjectured and
 unconsumed; the mirror leg's double fence holds (the c = -1 material never
 borrows the c = +1 transition machinery). The main suite's mutation coverage is
@@ -281,14 +281,14 @@ proof page's). The open converse, faces (iii)/(iv), the mirror caveat, and the
 READING paragraph are carried by the statement's own markings as unasserted and
 have no kernel rendering. The non-author whole-statement fidelity audit that a
 tier-2 assertion requires has not run; the tier above is the verification
-campaign's.
+pass's.
 
 ## Roadmap
 
 - [x] Proved and holding at tier 1: the tower identity, the pullback clause, and
   the channel-determines-cuts refutation with its full witness ledger (exhibit N
   = 121, robust N = 13, least both-nonvacuous N = 11, the c = -1 mirror with its
-  scope caveat); campaign legs preserved runnable as a second route.
+  scope caveat); review legs preserved runnable as a second route.
 - [x] Machine evidence green in quick and full modes, the identity checked at
   every node of both-sign trees with the rho identification.
 - [x] Kernel surface: `Collatz.L176.statement` / `Collatz.L176.claim` render the

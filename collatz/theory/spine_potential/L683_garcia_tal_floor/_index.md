@@ -79,7 +79,7 @@ fresh-context six-rung verification (verdict refutation-failed,
 sixteen-item checklist closed) on a custody-frozen dossier, followed by
 a non-author commissioning grading that re-ran the structurally
 disjoint reproduction leg and the dyadic-summation leg fresh with
-byte-matching verdict lines and confirmed the sealed-inbox independence
+byte-matching verdict lines and confirmed the reviewer's independence
 record. The warrant is the independent reviewers' verification, never
 self-promotion.
 

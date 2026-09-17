@@ -26,18 +26,14 @@ selected source-facing consumer notes at subject
 it is not a new examination, a proof certificate or a claim/tier promotion.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
-are the reviewer's documents, findings theirs. Under convention 9 the following
-were taken out: per-file digests; byte counts and Git blob ids of repository
-files, manifests and slices; the inventories of the reviewer's own deployment
-files; the reviewer's deployment identifiers, so that the reviewer is named by
-role and model only; and the passages recording the reviewer's operating context
-and delivery state, which `wiki/verification.md` excludes from the durable
-record. The sentences that described the delivered input copies, page images,
-helpers and records as retained were put in the past tense, so that they
-describe the original return. The subject revision, paths, read scopes,
-comparisons, findings and verdict are unchanged. The source page's later
-documentary status changes do not replace the exact examined source snapshots
-preserved under `assets/subject/`.
+are the reviewer's documents, findings theirs. Both were reduced under
+convention 9 to their subject, independence facts and findings, with the
+reviewer named by role and model only; the sentences that described the
+delivered copies, page images, helpers and records as retained were put in the
+past tense, so that they describe the original return. The subject revision,
+paths, read scopes, comparisons, findings and verdict are unchanged. The source
+page's later documentary status changes do not replace the exact examined source
+snapshots preserved under `assets/subject/`.
 
 ## Reviewed subject
 

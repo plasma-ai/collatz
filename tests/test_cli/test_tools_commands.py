@@ -4,8 +4,6 @@ from __future__ import annotations
 
 import os
 import pathlib
-import subprocess
-import sys
 
 import pytest
 import typer
@@ -15,7 +13,7 @@ import tools
 import tools.core.screen
 from tools.cli.cmd.tools import screen
 
-from .._helpers import run_git, write_claim, write_page
+from .._helpers import run_git, write_claim, write_page, write_registered_displays
 from .conftest import run_collatz
 
 __all__ = [
@@ -25,7 +23,7 @@ __all__ = [
     'test_gate_rejects_lean_with_lean_if_changed',
     'test_gate_reports_missing_pytest_configuration_without_a_traceback',
     'test_reflint_command_reports_findings_with_exit_codes',
-    'test_display_gate_command_reports_every_hit_and_passes_live_tree',
+    'test_display_gate_command_reports_hits_and_findings_with_exit_codes',
     'test_screen_exclusions_are_optional_and_repeatable',
     'test_screen_rejects_malformed_options_before_repository_access',
     'test_screen_propagates_verdicts_and_exit_codes',
@@ -148,35 +146,39 @@ def test_reflint_command_reports_findings_with_exit_codes(
     assert "wiki/broken.md:3: broken reference 'missing.md'" in result.stdout
 
 
-def test_display_gate_command_reports_every_hit_and_passes_live_tree() -> None:
-    """Test the gate command against the repaired tracked-byte tree."""
-    repository = pathlib.Path(__file__).resolve().parents[2]
-    # drive the console script's own entry point out of the package under
-    # test, not the ambient install: a worktree resolves ``tools`` to the
-    # checkout it was installed from, which need not carry this command yet
-    package_path = pathlib.Path(tools.__file__).resolve().parents[1]
-    environment = dict(os.environ)
-    environment['PYTHONPATH'] = f'{package_path}'
-    result = subprocess.run(
-        [
-            sys.executable,
-            '-c',
-            'from tools.cli.main import cli; cli()',
-            'display-gate',
-            '--path',
-            f'{repository}',
-        ],
-        cwd=repository,
-        capture_output=True,
-        text=True,
-        env=environment,
+def test_display_gate_command_reports_hits_and_findings_with_exit_codes(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test that the gate separates honest hits (stderr) from findings (stdout)."""
+    # a scratch tree carrying the register and one exact display passes
+    write_registered_displays(tmp_path)
+    page = write_page(
+        tmp_path / 'collatz' / 'theory' / 'wall' / 'L1_first' / '_index.md',
+        '# L1_first',
+        '',
+        'The share is 27/64 = 0.421875 of the window.',
     )
+    result = run_collatz(tmp_path, 'display-gate')
     assert result.returncode == 0, (result.stdout, result.stderr)
     # the stream convention: issues on stdout, notes (hits, summary) on stderr
-    assert 'EXACT      collatz/theory/g2_divergence/b1/' in result.stderr
-    assert '`27/64 = 0.421875`' in result.stderr
+    assert (
+        'EXACT      collatz/theory/wall/L1_first/_index.md:3  `27/64 = 0.421875`'
+        '  exact=27/64\n'
+    ) in result.stderr
     assert 'offending: 0; other issues: 0' in result.stderr
-    assert result.stdout.endswith('Display extinction passed.\n')
+    assert result.stdout == 'Display extinction passed.\n'
+    # a rounded-up equality is a finding on stdout with exit 1
+    page.write_text(
+        page.read_text(encoding='utf-8') + 'Rounded, 55/128 = 0.4297.\n',
+        encoding='utf-8',
+    )
+    result = run_collatz(tmp_path, 'display-gate', '--path', f'{tmp_path}')
+    assert result.returncode == 1, (result.stdout, result.stderr)
+    assert result.stdout.startswith(
+        'ROUND-UP   collatz/theory/wall/L1_first/_index.md:4  `55/128 = 0.4297`'
+    )
+    assert 'offending: 1; other issues: 0' in result.stderr
+    assert 'Display extinction passed.' not in result.stdout
 
 
 @pytest.mark.parametrize(
@@ -360,11 +362,12 @@ def test_install_hooks_plants_the_pre_push_backstop(
     if layout == 'worktree':
         root = tmp_path / 'leaf'
         run_git(clone, 'worktree', 'add', f'{root}', '-b', 'leaf')
-    # the install writes the hook executable into the common hooks dir
+    # the install writes the hook executable into the common hooks dir and
+    # names that resolved location, wherever the checkout sits
     result = run_collatz(root, 'install-hooks')
     assert result.returncode == 0, result.stderr
-    assert result.stdout == 'Wrote .git/hooks/pre-push.\n'
     hook = clone / '.git' / 'hooks' / 'pre-push'
+    assert result.stdout == f'Wrote {hook.resolve()}.\n'
     assert os.access(hook, os.X_OK)
     # a clean main or contribution branch can be published
     result = run_git(root, 'push', 'origin', 'HEAD')
@@ -400,7 +403,7 @@ def test_install_hooks_plants_the_pre_push_backstop(
     # re-running converges: the hook is already current
     result = run_collatz(root, 'install-hooks')
     assert result.returncode == 0, result.stderr
-    assert result.stdout == '.git/hooks/pre-push is up to date.\n'
+    assert result.stdout == f'{hook.resolve()} is up to date.\n'
 
 
 def test_install_hooks_publishes_fractal_setup_and_rejects_its_runtime(

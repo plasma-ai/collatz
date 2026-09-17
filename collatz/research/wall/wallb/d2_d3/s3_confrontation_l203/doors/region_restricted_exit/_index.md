@@ -7,9 +7,11 @@ desc: |
   zero-set semantics (G5) — all region-restricted validity, the
   region door's charge. Routed with no claim; the required interface
   is Lemma V's value map.
+tags: []
+sources: []
 status: open
 created: 2026-07-24T03:58:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T13:24:44Z
 ---
 
 # research/wall/wallb/d2_d3/s3_confrontation_l203/doors/region_restricted_exit

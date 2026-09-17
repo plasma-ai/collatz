@@ -164,7 +164,7 @@ theorem referenceWordTransport_eq_sum
   split_ifs <;> rfl
 
 /-- **EXACT WORD L1 ISOMETRY.** The `3^d` physical atom cancels the
-ambient fibre share. Only the literal Geom(2) prefix probability remains. -/
+ambient fiber share. Only the literal Geom(2) prefix probability remains. -/
 theorem referenceWordTransport_fullL1_eq
     (d t : ℕ) (word : List ℕ+) (g : ZMod (3 ^ t) → ℝ) :
     ndTernaryUniformMean (t + d) (fun y => |ndReferenceWordTransport d t word g y|) =

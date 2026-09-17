@@ -27,8 +27,8 @@ solution of the branch equations with signed affine tests and
 invariant odd-label slices, a formal-in-log2(3) Farkas cancellation
 and positive-CRT-slice leg, and a complete-period predicate census
 (a shared-primitive reproduction, not a disjoint route), each leg
-pin-bound and exact; also the lot-1 report page and the preserved
-four-lot original (assets/).
+pin-bound and exact; also the subject-1 report page and the preserved
+four-claim original (assets/).
 
 ***
 

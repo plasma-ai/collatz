@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L618_depth_m_collapse_identity/verification_record
 desc: |
   Non-author adversarial disposition for the repaired L618 size-law
-  addendum (pool 8, lot 5, frozen pin 5204a79c) — refuted-as-stated
+  addendum (batch subject 5, frozen pin 5204a79c) — refuted-as-stated
   for two independent reasons (the undefined F-cap inventory; the
   proof's consumption of the inadmissibly graded L618(ii) row), with
   the two-sided size law, all 135 exact rows, and every licensed
@@ -17,10 +17,10 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/verification_record
 
-An isolated fresh-context non-author pass (verify pool 8, lot 5; the
-independent verification node, frozen pin
-`5204a79cc259b282121763f233f2bc7486dde708`, judged against the pooled
-DE-docket repair license) audited the repaired
+An isolated fresh-context non-author pass (batch verification, subject 5;
+the independent reviewer, frozen pin
+`5204a79cc259b282121763f233f2bc7486dde708`, judged against the D/E
+batch's repair license) audited the repaired
 [[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]
 dossier and returned **refuted-as-stated** on the dossier whole.
 Survived by name: the two-sided size law, the rescaled law, the
@@ -33,7 +33,7 @@ exit gate, and the wall fixtures.
 
 The deciding defects, two independent and two supporting:
 
-- **The F-cap quantifies an undefined inventory.** The pool5 license
+- **The F-cap quantifies an undefined inventory.** The earlier batch's license
   had already named it; the page still says "every configuration" and
   writes `F = m2 + alpha m3` while defining neither the configuration
   inventory nor `m2`, `m3`.
@@ -53,25 +53,25 @@ wait for an admissible L618 grade; canonicalize the receipt by
 excluding timing or state an exact tested normalization; and replace
 `O(3)` by a proved hard error or an honest `O(1)`.
 
-The lot's preserved harness (author probe rerun under CPU/alarm
+The subject's preserved harness (author probe rerun under CPU/alarm
 bounds, manifest and receipt audits, page and dependency audits judged
-against the pooled DE-docket license, disjoint 135-pair
+against the D/E batch's license, disjoint 135-pair
 reconstruction, six planted controls) re-runs green from its
-preservation on the steward's branch, terminal line
-`LOT5_RESULT PASS (verdict witness reproduced: refuted-as-stated)`,
+preservation on the reviewer's branch outside this repository, terminal
+line `LOT5_RESULT PASS (verdict witness reproduced: refuted-as-stated)`,
 exit 0. Its bytes are NOT adopted here: the runner's page audit
-anchors on the DE-docket license report as frozen inside the pin at
-its node-estate path, and committing that extraction path (or the
-license bytes, which carry node-estate paths throughout) fails the
-corpus's cross-world reference gate — the harness stays byte-identical
-on the steward branch, and this record carries the verdict and every
+anchors on the D/E batch's license report as frozen inside the pin at
+its runtime path, and committing that extraction path (or the
+license bytes, which carry runtime paths throughout) fails the
+corpus's reference gate — the harness stays byte-identical on the
+reviewer's branch, and this record carries the verdict and every
 deciding witness in full.
 
 ## Standing (no tier asserted)
 
 No tier cell moves on this record, and the verdict rides the addendum
 dossier only — the L618 identity package (clauses (i)-(iv)) was not the
-lot's object. The repairs are the owner's pen; until they land, the
+subject's object. The repairs are the author's; until they land, the
 F-cap paragraph, the L618(ii)-consuming step, the byte-reproducibility
 sentence, and the `O(3)` display stand refuted as stated above.
 This record is edited in place under convention 9, keeping its frozen

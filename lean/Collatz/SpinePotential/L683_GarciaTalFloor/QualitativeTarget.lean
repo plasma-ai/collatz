@@ -1,16 +1,15 @@
 /-
 The L683 reduction with a qualitative target.
 
-PREFIX PROVENANCE: everything up to the QUALITATIVE WEAKENING banner below is
-the staged draft L683Reduction.lean, the only file of that name tracked at
-revision e92f36cd, adapted at this integration seam: the title and import line
-changed, the three vocabulary bodies moved to the odd-point connector, the
-orbit-injectivity theorem was dropped in favor of its plain-namespace form, and
-the tail was replaced.
-
-The addition proves that GT6Dyadic's explicit threshold 29 can be replaced by an
-EXISTENTIAL threshold without weakening the reduction -- a strictly weaker
-form of the GT(6) hypothesis to supply.
+Three layers live here. Up to the first QUALITATIVE WEAKENING banner below,
+the module is the reduction skeleton described next: `GT6Dyadic →
+GarciaTalFloor` in plain `namespace Collatz`, with no other hypothesis. The
+first weakening replaces GT6Dyadic's explicit threshold 29 by an EXISTENTIAL
+threshold (`GT6DyadicEventual`); the second drops the explicit constants as
+well (`GT6Census`: a geometrically decaying census fraction). Each weaker
+form still yields `GarciaTalFloor` by the same summation
+(`garciaTalFloor_of_gt6_eventual`, `garciaTalFloor_of_gt6Census`), so the
+GT(6) hypothesis to supply is strictly weaker than the explicit one.
 -/
 /-
 The L683 reduction skeleton.
@@ -37,9 +36,9 @@ namespace Collatz
 
 /-! ## Vocabulary
 
-`TOrbitDiverges`, `OddTOrbitTime`, and `tOrbitReciprocal` are imported from
-the plain-namespace odd-point connector.  Their bodies there are byte-for-byte
-the three bodies removed at this integration seam. -/
+`TOrbitDiverges`, `OddTOrbitTime`, and `tOrbitReciprocal` are defined in
+`Collatz/G2Divergence/OddPointExtraction.lean` (plain namespace) and used
+here unchanged. -/
 
 /-- Synchronized collision: the same iterate of both inputs is equal. -/
 def SynchronouslyCollides (f : ℕ → ℕ) (a b : ℕ) : Prop :=

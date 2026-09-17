@@ -1,7 +1,7 @@
 ---
 name: theory/g1_tower/L604_toll_transfer_seed_lift/evidence/verify
 desc: |
-  The independent verify steward's instruments, adopted unchanged as
+  The independent reviewer's instruments, adopted unchanged as
   keeper legs beside the card's verification_record: the exact
   independent reproduction of the seed-lift law, lift dichotomy,
   adjacent-gap lemma, and generalized odd-K_0(v) form (green on the

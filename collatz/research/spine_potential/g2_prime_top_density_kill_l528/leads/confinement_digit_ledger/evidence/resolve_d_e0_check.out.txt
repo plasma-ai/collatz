@@ -1,5 +1,0 @@
-138.2
-resolve D/E0 independent check: 225 words (5370 blocks), 49467 checks
-D1 telescope+range, D2 residue floor, D3 A1 rep identity + anchor-by-orbit + Phi strict, D4 B1, E0 exact factorisation + bank: all held
-mutations caught: 2/2 (tightened floor on zero code; shifted carry)
-RESOLVE D/E0 CHECK PASS

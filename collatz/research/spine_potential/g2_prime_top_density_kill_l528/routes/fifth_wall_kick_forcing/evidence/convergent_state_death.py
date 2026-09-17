@@ -490,7 +490,6 @@ def main() -> int:
     twin = twin_minus_lane()
 
     report = {
-        "stamp": "167.1",
         "arithmetic": "exact Python int/Fraction",
         "checks": CHECKS,
         "failures": FAILURES,

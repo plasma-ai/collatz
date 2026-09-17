@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint_harness
 desc: |
   The verdict-carrying reproduction leg of the re-scoped-statement
-  steward pass at pin 363fde28: main.py reconstructs the elementary
+  reviewer pass at pin 363fde28: main.py reconstructs the elementary
   dictionary by modular-inverse rational long division and the 18
   window cells by independent per-offset modular exponentiation --
   structurally disjoint from every frozen author leg -- plus the
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/_index|..]]
 
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint_harness/README|README]]: Rerun recipe for the verdict-carrying reproduction leg of the
-re-scoped-statement steward pass at pin 363fde28: structural
+re-scoped-statement reviewer pass at pin 363fde28: structural
 disjointness statement and the exact self-contained invocation
 against a fresh git-archive extraction of the pin.
 
@@ -27,7 +27,7 @@ against a fresh git-archive extraction of the pin.
 
 ***
 
-The keeper leg of the re-scoped-statement steward pass, kept beside
+The keeper leg of the re-scoped-statement reviewer pass, kept beside
 its verification record: it obtains the digits of -b/D from the
 modular inverse of D modulo 2^{2P} and evaluates every window offset
 by independent modular exponentiation, sharing no recurrence or state

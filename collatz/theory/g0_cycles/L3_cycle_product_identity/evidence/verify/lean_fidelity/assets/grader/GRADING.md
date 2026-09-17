@@ -2,7 +2,7 @@
 
 > Portable filing edition. The grading and verdict below are the grader's;
 > the grade applies to the examiner's sealed original report. An integrator
-> edited the grader bullet, two eligibility-table cells and two limit
+> edited the grader bullet, three eligibility-table cells and two limit
 > sentences and added this notice; RETENTION.json lists every edition change.
 
 **Verdict form: acceptance.** Every claim of the frozen report that bears on its
@@ -16,11 +16,11 @@ promotes nothing.
 
 ## Grader, inputs, and independence of this grading
 
-- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; subscription
-  table empty at preparation. Distinct from the registration author, from the
-  examiner (the independent Codex examiner), and from the operator. I did not
-  author or collaborate on the subject or the report and did not build on
-  either.
+- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; no
+  incoming-message subscriptions at preparation. Distinct from the registration
+  author, from the examiner (the independent Codex examiner), and from the
+  operator. I did not author or collaborate on the subject or the report and
+  did not build on either.
 - Pin: HEAD `baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
   `3727c5903f32f27abdf9aab4504dcba3b5d9c391`, equal to the charter pin line.
   Canonical origin `a92459adfe86c2201a19b0412a57610affb600c9` (tree
@@ -39,8 +39,8 @@ promotes nothing.
 
 | Disclosure | Finding | Witness |
 | --- | --- | --- |
-| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
-| Blind and sealed configuration, disabled sync and agents, zero ceilings, empty subscription table | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, radio table); the commission grades independence as disclosed |
+| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
+| Blind and sealed configuration, disabled sync and agents, zero ceilings, no incoming-message subscriptions | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, incoming-message table); the commission grades independence as disclosed |
 | Read set: 31 distinct external files, 19 operating/environment/provenance and 12 generic Mathlib sources; no excluded exposure | pass | Examiner `ACTUAL_READS.json` has exactly 31 entries, all under the examiner worktree; 12 under `lean/.lake/packages/mathlib/`, none in another package; the 12 operating/environment files present in my worktree equal the files at the pin; the `SUBJECT_PROVENANCE.json` copy equals the committed file |
 | Operating pages compared to the pin before reading; full `wiki/lean_authoring.md` displayed with truncation, fidelity section fully read | pass; disclosed over-read of an allowed operating page, not contamination | Examiner `ACTUAL_READS.json` `matches_pin: true` on nine pages; the page is in the commission's allowed list |
 | Nine package pins match the commission | pass | `git -C lean/.lake/packages/<pkg> rev-parse HEAD` for all nine equals the commission |

@@ -145,7 +145,7 @@ scrutiny (the first version failed when c_0 > 0; the repaired proof forces
 c_0 = 0 first) and the anchor axiom (vii) added after the same scrutiny exposed
 the all-zero-model vacuity -- both lessons are preserved on this page and in
 L16's standing. The certificate table is machine-verified end to end, and the
-claim holds at tier 1: an independent fresh-context refutation campaign -- the
+claim holds at tier 1: an independent fresh-context refutation review -- the
 statement audited clause-by-clause against the row of record (wording pins
 included), every load-bearing proof step re-derived hostilely (the lift
 trichotomy, retrace injectivity, the error term, all three soundness steps with
@@ -155,12 +155,15 @@ fully independent re-derivation of all three certificates by enumeration with a
 tight-truncation check showing gamma + 10^-4 is NOT certified, the
 witness-composition reduction on real tree data, the anchor instantiated at tree
 level for five bases, and an extended level-1 certificate hunt beyond the filed
-caps) -- failed to refute the claim. The campaign's one precision finding (the
+caps) -- failed to refute the claim. The review's one precision finding (the
 reduction leg never ran at the witness composition itself) is repaired in the
 evidence as it stands. The open direction of the ladder itself lives behind
 [[research/g2_divergence/c2/congruence_counting_class_l15/doors/raise_the_certified_ladder/_index|the
 raise-the-certified-ladder door]]: push k and the search caps, chase the sup
-question sup_k gamma*_k = 1.
+question sup_k gamma*_k = 1. No record of that verification (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 

@@ -157,7 +157,7 @@ at their explicit p*, the band exclusion at M* = 2 and every M in
 [2, 60], the two-marks-ahead not-fired sweep with its asymptotic
 margin, the decade comparison including the K* = 2 firing, the
 g-brackets, and the division-of-labor legs. Holding at tier 1: an
-independent fresh-context refutation campaign re-derived the
+independent fresh-context refutation review re-derived the
 telescoping identity and the 6x floor identity by hand (with the
 observation that c = 4947/1000 is exactly 3 x 1649/1000 — the 6x
 identity is the demand constant's own arithmetic against the upper
@@ -186,11 +186,14 @@ explicit and finite exactly as claimed, but not small; a consumer
 wanting early kills must price its A well below the floor. The
 on-data dwell-count check uses the upper enclosure, weaker than
 the display's exact-e form; the exact form follows from the cap,
-which is checked on data in the stronger lower-enclosure shape.
+which is checked on data in the stronger lower-enclosure shape. No
+record of that verification (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation campaign
+- [x] Proved, tier 1: an independent fresh-context refutation review
   re-derived the telescoping and 6x floor identities by hand, audited
   the enclosure direction at every consumption site, caught both
   risk-direction mutations, and pressed three attack legs without

@@ -38,15 +38,15 @@ driver reads rather than derives; the checks recompute its
 
 ***
 
-Run `python3 main.py`; exit 0 = green. The full run is the check; `--quick` is
-a smoke test that skips the two minute-scale sweeps (sections 11 and 13's
-profile grid and census) and section 12's three-state half. Standard library/_index.md
-only. Every load-bearing predicate uses exact integers or `Fraction`;
-floating conversion, where present, is report formatting only and never feeds
-a check. Runs are deterministic (two runs produce identical output). Section 14 reads the committed input
-`data/u2_machine.json`; all other tables are derived. Helper legs live in
-`util/` and are driven by `main.py`, which writes their JSON reports to
-`output/`.
+Run `python3 main.py`; exit 0 = green. The full run is the check; `--quick` is a
+smoke test that skips the two minute-scale sweeps (sections 11 and 13's profile
+grid and census) and section 12's three-state half. Standard library only. Every
+load-bearing predicate uses exact integers or `Fraction`; floating conversion,
+where present, is report formatting only and never feeds a check. Runs are
+deterministic (two runs produce identical output). Section 14 reads the
+committed input `data/u2_machine.json`; all other tables are derived. Helper
+legs live in `util/` and are driven by `main.py`, which writes their JSON
+reports to `output/`.
 
 The branch tables are **built from the displayed branch formulas**, not read from
 any stored artifact, so the run re-derives the compiler rather than replaying it.

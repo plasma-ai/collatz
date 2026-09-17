@@ -54,24 +54,23 @@ directory:
 
 ```sh
 python "$route/evidence/util/deposit_ledger_probe.py" \
-  --run-stamp audit --output "$out/deposit.json"
+  --output "$out/deposit.json"
 python "$route/evidence/util/t16_run_mutations.py" \
-  --run-stamp audit --output-dir "$out/mutations"
-python "$route/evidence/util/pool8_counterexample_check.py" \
-  --run-stamp audit --output "$out/pool8.json"
+  --output-dir "$out/mutations"
+python "$route/evidence/util/verifier_counterexample_check.py" \
+  --output "$out/pool8.json"
 python "$route/evidence/verify/t16_salvage/independent_check.py" \
-  --run-stamp audit --output "$out/independent.json"
+  --output "$out/independent.json"
 python "$route/evidence/verify/t16_salvage/v_ledger_check.py" \
-  --run-stamp audit --output "$out/v_ledger.json"
+  --output "$out/v_ledger.json"
 python "$route/evidence/verify/t16_salvage/validate_artifacts.py" \
-  --run-stamp audit \
   --deposit "$out/deposit.json" --pool8 "$out/pool8.json" \
   --mutations "$out/mutations/summary.json" \
   --independent "$out/independent.json" \
   --v-ledger "$out/v_ledger.json" --output "$out/validation.json"
 ```
 
-Standard-library/_index.md Python only.  The primary mutation battery requires 5/5
+Standard library Python only.  The primary mutation battery requires 5/5
 teeth to fire; the two independent paths carry five further genuinely
 discriminating witnesses (three additional recorded witnesses are vacuous as
 written and carry no discriminating weight).

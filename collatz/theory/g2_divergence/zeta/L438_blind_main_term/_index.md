@@ -115,7 +115,7 @@ two lemmas the anticollision and explicit-formula siblings consume]].
 **Standing.** Proved for all (d, y, A, j) by the self-contained
 argument in [_proof.md](_proof.md); machine-checked exhaustively at
 the stated depths. Holding at tier 1: an independent fresh-context
-refutation campaign --
+refutation review --
 display-fidelity to the source estate checked quantifier for
 quantifier; the proof re-derived in full (the Lemma 0 composite-law
 induction with both branch cases, Lemma I's exact valuation drop,
@@ -129,7 +129,7 @@ an exhaustive sweep of ALL residues y mod 2^A for A <= 11, both
 signs, every j <= A, by raw valuation counting (no halo law) found
 count = 2^(A-j) everywhere, with the j = A + 1 boundary varying in
 y exactly as the sharp fence predicts -- failed to refute the
-claim. The campaign's band-wide finding (no on-page minting
+claim. The review's band-wide finding (no on-page minting
 declaration) is folded above as the fidelity-and-provenance
 paragraph, and its harness is preserved verbatim as
 [[theory/g2_divergence/zeta/L438_blind_main_term/evidence/verify/_index|verify]]

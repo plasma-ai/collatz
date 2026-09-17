@@ -152,7 +152,7 @@ obstruction that forces the phase to be carried as a coordinate]].
 rotation, single cycle) and, through it,
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]]. The claim
 holds at tier 1: an independent
-fresh-context refutation campaign -- the filed clauses (I)-(V) diffed
+fresh-context refutation review -- the filed clauses (I)-(V) diffed
 against the registry row of record (faithful expansion, both prior
 wording repairs retained, the (IV)(a) every-K quantifier warranted by
 the uniform size mechanism), every load-bearing step re-derived by

@@ -147,7 +147,7 @@ carries the surviving qualitative corollary only, with the inversion
 recorded as owed work below. Tier stays 0 on this row's own gate — the
 `u ≠ 1` face rides the L591 import at rung Conditional and no booking
 is asserted here; the consumed L577/L578/L579 rows are read live at
-tier 1 (the pooled dependency-ordered verify pass ran and booked them).
+tier 1 (the batch dependency-ordered verify pass ran and booked them).
 The statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
@@ -178,5 +178,5 @@ priority, in any wording.
 
 **Next:**
 
-1. The pooled dependency-ordered verify pass over the consumed spine rows.
+1. The batch dependency-ordered verify pass over the consumed spine rows.
 2. The primary-source literature pass on the divergent-side application.

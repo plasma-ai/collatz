@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-- `util/probe_sunit_hops.py` — standard-library/_index.md exact integers; walks
+- `util/probe_sunit_hops.py` — standard library exact integers; walks
   every odd seed below 20,000 to 1, enumerates all consecutive-anchor
   hops, checks THEOREM U with a carry-sign mutation control, scans
   realized double-S-unit hops for vanishing proper subsums, and

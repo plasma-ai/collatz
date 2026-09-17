@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mechanical contract check for the two-lot verification report.
+"""Mechanical contract check for the two-claim verification report.
 
 This checks report structure and verdict vocabulary, not mathematical truth.
 All checks are explicit and active under ``python -O``.  The output directory
@@ -30,7 +30,7 @@ def require(condition: bool, label: str, passed: list[str]) -> None:
 
 
 def claim_section(text: str, lot: int, claim: str) -> str:
-    marker = f"## Lot {lot} claim {claim} — (a)–(e)"
+    marker = f"## Subject {lot} claim {claim} — (a)–(e)"
     start = text.find(marker)
     if start < 0:
         raise Failure(f"missing section {marker}")
@@ -126,19 +126,19 @@ def main(argv: list[str] | None = None) -> int:
             )
 
         require(
-            "## Lot 1 — disjoint reproduction leg" in text
-            and "lot1_integer_orbits.py" in text,
-            "lot 1 disjoint route named",
+            "## Subject 1 — disjoint reproduction leg" in text
+            and "integer_orbits_independent.py" in text,
+            "subject 1 disjoint route named",
             passed,
         )
         require(
-            "## Lot 2 — disjoint reproduction leg" in text
-            and "lot2_independent.py" in text,
-            "lot 2 disjoint route named",
+            "## Subject 2 — disjoint reproduction leg" in text
+            and "disjoint_verifier.py" in text,
+            "subject 2 disjoint route named",
             passed,
         )
         require(
-            "## Lot 1 — verdicts" in text and "## Lot 2 — verdicts" in text,
+            "## Subject 1 — verdicts" in text and "## Subject 2 — verdicts" in text,
             "both verdict tables present",
             passed,
         )
