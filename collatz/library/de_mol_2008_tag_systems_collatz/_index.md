@@ -76,8 +76,11 @@ PDF pages 1, 2, 5, 6, 7 and 8 were inspected in full for identity, layout and
 notation context. The general Collatz-like-function definition and the opening
 of section 2.2 visible on those pages are context only. The general Theorems
 2.2/2.3, their constructions and universality claims are not extracted or
-claims checked here. The remaining PDF pages have not been read for this
-account. Source proofs have not been verified.
+claims checked here. The remaining PDF pages (3-4 and 9-17) were read for the
+Theorem 2.1 page's whole-manuscript comparison with L17's attribution only to
+confirm that they name $T_C$ twice in passing (pp. 11 and 13) and add nothing
+about its map, halting convention or step counts; they are context only. Source
+proofs have not been verified.
 
 The map names require a qualification: PDF p. 5 defines C with odd output
 3n+1, whereas p. 6 defines C-prime by C-prime(2m) = m and

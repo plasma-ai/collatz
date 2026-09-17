@@ -175,7 +175,11 @@ context. Extraction is limited to the p. 2 tag convention, pp. 5-6 map
 definitions and section 2.1 through its final paragraph on p. 8. Other material
 on those pages, including the beginning of section 2.2, is context only.
 Theorems 2.2/2.3 and general universality constructions are not extracted or
-claims checked; PDF pp. 3-4 and 9-17 remain unread for this account.
+claims checked. PDF pp. 3-4 and 9-17 were read for the whole-manuscript
+comparison below only to locate every further mention of $T_C$ (p. 11 and
+p. 13, both in passing) and to confirm that nothing there bears on the map,
+halting convention or step counts of $T_C$; they are context only, and nothing
+on them is claims checked.
 Source proofs have not been verified. The separate
 [[library/de_mol_2008_tag_systems_collatz/evidence/verify/source_fidelity/_index|focused source-fidelity examination]]
 found the required literal comparisons complete, with no contradicted literal
@@ -183,3 +187,40 @@ clause found in its frozen packet. It left the map dictionary, operational
 endpoint and other reasoning-dependent interpretations unresolved as mathematics.
 Its report applies to the retained examined version, not to later editorial
 clarifications on this page, and carries no verification tier.
+
+## What the paper prints and what L17 adds
+
+This section sets L17's attribution against the whole held manuscript, all 17
+PDF pages, to separate what the paper prints from what is this repository's
+re-derivation. Section 2.1 prints the three productions, the unary encoding
+$\alpha^n$, and the two erasure-block displays ending at $\alpha^{n/2}$ and
+$\alpha^{3m+2}$ (p. 7), and the counts of $n$ (even) and $n+1$ (odd) tag
+iterations per simulated iteration of $C(n)$, asserted for any $n$ with an
+informal scanning explanation (p. 8); Theorem 2.1 and its prose name $C$, the
+charter map of p. 5, and announce a proof. The paper does not print: any
+statement that $T_C$ computes $C'$ (the shortcut form appears only in the p. 6
+display, with no link to $T_C$, and the word "shortcut" occurs nowhere); any
+application of the p. 2 halting rule to $T_C$, whose terminal condition it
+states as reaching the word $\alpha$ (p. 8); any treatment of $n=1$, where under
+the p. 2 rule the word $\alpha$ is either already halted or steps to $y$ and
+halts, so the printed $n+1$ count does not apply; any per-step inventory,
+first-arrival or side condition (the circled arrow is an erasure block, p. 7);
+any orbit-sum total; or any equivalence of reaching 1 under $C$ and under $C'$
+beyond the p. 6 label "equivalent form of the $3n+1$-function", which names no
+sense of equivalence and gives no argument. Outside section 2.1, $T_C$ is named
+only in passing (p. 11, the lead-in to Theorem 2.3; p. 13, "TS(3, 2) contains
+$T_C$"), and the only other count of tag iterations per simulated iteration of
+an encoded function is the bound for $T_G$, "maximally takes
+$2(\lfloor n/d\rfloor+1)$ iterations" (p. 10; that page's exact counts are for
+$T_G$'s intermediate phases), whose wording by contrast marks the p. 8 counts
+as exact.
+
+**Attribution in L17.** L17's attribution matches this inventory. Remark 1 of
+the [[theory/models_computation/L17_tag_system_equivalence/_proof|L17 proof]]
+credits the paper with the construction, the displays and the printed counts,
+and does not credit it with the correctness of the simulation as L17 uses it:
+the paper's correctness claim is for $C$, its displays compute $C'$, and its
+argument reaches neither halting nor $n=1$. The shortcut identification, the
+halting convention and step order, the word inventories, the first arrivals and
+the composition are this repository's own. Source proofs remain unverified;
+L17's statement, tier and Lean pin do not rest on the source.

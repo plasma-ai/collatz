@@ -128,12 +128,28 @@ QED.
 
 ## Remarks
 
-**Remark 1 (attribution).** The simulation and its correctness are
-due to De Mol (2008). The re-derivation here is load-bearing for the
-area: the halting convention and step order are pinned, the
-shortcut-vs-charter distinction is explicit, the per-phase word
-inventory is the input to the reachability invariant of L18, and
-the exact step counts make D a step-counted implementation of T.
+**Remark 1 (attribution).** The simulation is De Mol's (2008,
+section 2.1 of the held manuscript, PDF pp. 7-8): the three-symbol
+system T_C (alpha -> cy, c -> alpha, y -> alpha alpha alpha; renamed
+a, b, c here), the unary encoding alpha^n, the two parity displays
+ending at alpha^(n/2) and alpha^(3m+2), and the printed counts of n
+tag steps per even input and n+1 per odd input (p. 8). What the
+paper asserts correct is a reduction of the map it names C, its
+charter map (p. 5): Theorem 2.1 is stated for C, the prose says one
+iteration produces alpha^(C(n)), and the support is a one-paragraph
+scanning explanation (p. 8). Its odd display lands on alpha^(3m+2),
+the value of the map it prints as C-prime (p. 6) and never connects
+to T_C; it states the terminal condition as reaching the word alpha
+(p. 8); and it never applies its general halting rule (p. 2: append
+the head's word, then delete v symbols; halt below length v) to T_C
+or treats n = 1. Source proofs are not verified here. The
+re-derivation is therefore load-bearing for the area: the halting
+convention and step order are pinned and applied to D, the
+shortcut-vs-charter distinction the paper leaves implicit is made
+explicit, the per-phase word inventory (not in the paper) is the
+input to the reachability invariant of L18, and the printed counts
+are proved as first arrivals with side conditions and composed over
+the orbit, which is what makes D a step-counted implementation of T.
 
 **Remark 2 (where the content sits).** The three joints a reader
 should press are the pivot step of (ii) (the head is read before the

@@ -116,6 +116,13 @@ the printed name C from its own interpretation of the displayed outputs as
 C-prime (= corpus T), and derives its n = 1 halt-endpoint qualification from
 the source's length convention (PDF p. 2). Those identifications and endpoint
 qualifications are interpretations, not additional printed theorem clauses.
+That page's comparison of this attribution against all 17 pages of the held
+file confirms this reading: the paper prints the construction, the displays and
+the n / n+1 counts (pp. 7-8), but not the identification of the displayed
+outputs with C-prime, not a halting convention applied to its T_C (whose
+terminal condition it states as reaching the word alpha, p. 8), and not the
+n = 1 case; those are this claim's own pinning, credited as such in Remark 1 of
+the proof.
 This is not a proof dependency: the exact word inventories, first arrivals
 and composition are supplied by the self-contained argument here. Machine evidence green in
 both modes. Holding at tier 1: an independent fresh-context refutation campaign
