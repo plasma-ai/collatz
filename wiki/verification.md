@@ -82,7 +82,10 @@ exclusions below, grades the report, and makes any tier assertion; where a
 separate decision record applies the grader's accepted judgment, that record
 asserts the tier: its decider is a non-author distinct from author, reviewer and
 grader, it cites the grade and the tier law's clean-checkout gate, and the
-integrator files it without supplying a tier assertion. The claim card records
+integrator files it without supplying a tier assertion. For tier 1, a PASS grade
+on a refutation-charge whole-claim review whose verdict is refutation-failed is
+that acceptance: the card records the tier citing the grade and asserts none of
+its own; tier 2 keeps the grader-or-decider assertion. The claim card records
 that grader and the reviewer by role. If more than one grader is needed to
 resolve a conflict, preserve their distinct judgments and identify, by role, the
 judgment that authorized the resulting standing. A fresh-context session reviews
