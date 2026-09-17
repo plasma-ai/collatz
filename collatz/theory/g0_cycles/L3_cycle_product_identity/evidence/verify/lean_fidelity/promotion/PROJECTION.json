@@ -181,7 +181,7 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/report_md_graded_sealed_original_sha256",
         "operation": "remove",
-        "reason": "Digest of the sealed original report, which the repository does not hold; the edition note and examiner/RETENTION.json describe the retained edition's relation to it."
+        "reason": "Digest of the sealed original report, which is preserved as examiner/REPORT_ORIGINAL.md and checked by the driver against the grade; the edition note and examiner/RETENTION.json describe the retained edition's relation to it."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/edition_note",

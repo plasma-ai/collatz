@@ -193,13 +193,15 @@ compressed endpoint/map attribution. The literal transcription attacks found
 no contradiction. No computation of an orbit, tag trajectory, arithmetic
 example, formula equality or proof dependency was performed.
 
-The exact accounts, primary and raw excerpt are retained under
-`artifacts/inputs/`. Own page images, text aids and metadata are under
-`artifacts/primary/`; `artifacts/PRIMARY_COMMANDS.json` records the actual
-render/extract commands. These artifacts, the clause locators and
-input identities make the comparison reproducible without any author aid or
-private worktree. On a copy of the delivered inputs, an installed Poppler
-26.07.0 can regenerate a selected page using, for example:
+The exact accounts and raw excerpt are retained under `artifacts/inputs/`;
+the primary is the held PDF on the source card,
+`collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf`.
+Own page images, text aids and metadata are under `artifacts/primary/`;
+`artifacts/PRIMARY_COMMANDS.json` records the actual render/extract commands.
+These artifacts, the clause locators and input identities make the comparison
+reproducible without any author aid or private worktree. On a copy of the
+delivered inputs, an installed Poppler 26.07.0 can regenerate a selected page
+using, for example:
 
 ```sh
 pdfinfo artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf

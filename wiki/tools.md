@@ -159,9 +159,11 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    `<rev>:` immediately before it, names the path at that commit and passes; a
    bracketed name under the estate directory is a placeholder whatever it holds
    and passes, and a retained copy that brackets a real node name records the
-   substitution on its home page). Private runtime data must not appear in the
-   publication tree. Outside a Git checkout the tracked-file sweep is skipped
-   with a note.
+   substitution on its home page). A declared sealed snapshot, a byte-exact
+   original whose digest a filed grade names, is exempt and noted; its record
+   page states the exemption and the reason. Private runtime data must not
+   appear in the publication tree. Outside a Git checkout the tracked-file sweep
+   is skipped with a note.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose

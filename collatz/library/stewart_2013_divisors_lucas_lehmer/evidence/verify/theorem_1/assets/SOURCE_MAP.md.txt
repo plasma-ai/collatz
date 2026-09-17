@@ -41,11 +41,11 @@ Ranges are one-based and inclusive. Byte intervals are zero-based and half-open 
 
 ## Git operating-policy identities and actual reads
 
-These seven files are operating rules, not mathematical subjects. General examples and links in these permitted pages were read as operating context; no link was followed.
+The seven operating-policy files (`README.md`, `wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md`, `campaign/guides/verification.md`, `AGENTS.md`, and `collatz/library/_index.md` lines 971–1014 only) are operating rules, not mathematical subjects. General examples and links in these permitted pages were read as operating context; no link was followed.
 
 ## Deployed operating identities and actual reads
 
-All ten files were semantically read in full; initially truncated permitted displays were completed by subsequent displays. No `.codex` configuration, credential, credential target, or excluded node content was inspected.
+All ten deployed operating documents (node charter, configuration, template record, three step files and four skill files) were semantically read in full; initially truncated permitted displays were completed by subsequent displays. No `.codex` configuration, credential, credential target, or excluded node content was inspected.
 
 Other actual operating exposure consists of the commission/harness instructions and the two identity manifests, each in full; command help for `fractal radio subs`, `fractal node time remaining`, `fractal node cost remaining`, `fractal node finish`, and `fractal node stop`; and the reviewer's own empty subscription table and own remaining-resource outputs. No native message/activity or other node listing was read. The reviewer's newly created REPORT.md, SOURCE_MAP.md, frontier, and own mechanical receipts are continuation records, not additional independent source inputs.
 

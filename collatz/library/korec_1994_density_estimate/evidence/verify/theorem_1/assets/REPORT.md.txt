@@ -59,7 +59,7 @@ mkdir new_renders
 pdftoppm -f 1 -l 6 -r 144 -png inputs/frozen/collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf new_renders/pdf
 ```
 
-Image hashes identify the actual images used; another renderer version may produce different raster bytes. The retained PDF, page selection and render parameters reconstruct the visual subject independently of private author images.
+The page selection and render parameters identify the actual images used; another renderer version may produce different raster bytes. The retained PDF, page selection and render parameters reconstruct the visual subject independently of private author images.
 
 ## Independent statement comparison
 

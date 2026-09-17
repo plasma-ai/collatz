@@ -5,7 +5,7 @@
 Frozen commit: `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`; tree:
 `16f89ddcacb22787554f276053efb47858bc794f`. All Git-input rows use that same commit.
 `INPUT_MANIFEST.json`: 13459 bytes.
-Every whole-file mode/blob/size/hash and every actual extracted-byte size/hash below matched.
+Every whole-file mode/blob/size and every actual extracted-byte size below matched.
 
 ## Frozen subjects and primary
 
@@ -19,8 +19,7 @@ Every whole-file mode/blob/size/hash and every actual extracted-byte size/hash b
 
 ## Exact excerpts
 
-For each range the actual extracted bytes and SHA-256 equal the following values.
-Whole hashes above/below are separate identities, not hashes of the excerpt.
+For each range the actual extracted byte counts are the following values.
 
 | Repository path | Inclusive lines | Extracted bytes | Read and assessment boundary |
 | --- | --- | ---: | --- |
@@ -82,6 +81,16 @@ metadata; it was neither checked by counting nor inferred from printed ranges.
 | Digest 61–79; result 98–112 otherwise | Source/application separation retained. No family truth, application bridge, dead-boundary, state-of-the-art, or namesake-2004 provenance verdict. No links followed. |
 
 ## Frozen operating policies
+
+| Repository path | Whole bytes | Mode / Git blob SHA-1 | Actual read coverage |
+| --- | ---: | --- | --- |
+| `README.md` | 5631 | `100644` / `b51acda76e911f8f6883c642c25b87035d8b17ff` | Full frozen text read. |
+| `wiki/anatomy.md` | 21493 | `100644` / `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | Full frozen text read. |
+| `wiki/verification.md` | 24138 | `100644` / `a9968cd02e2bb63496a7098d83ec50e034640e2b` | Full frozen text read. |
+| `campaign/AGENTS.md` | 4498 | `100644` / `2f385d9aa115192888a21de35592806cdae04fb3` | Full frozen text read. |
+| `campaign/guides/verification.md` | 15686 | `100644` / `c45aa5da368cc4cee09d0c621d4e137019845c43` | Full frozen text read. |
+| `AGENTS.md` | 6118 | `100644` / `74e7998b69b0af0652c56eb6b51d13e91bc25289` | Harness instructions read; frozen file mechanically checked only, not separately displayed. |
+| `collatz/library/_index.md` | 72281 | `100644` / `b9d8023d7e055469d8de56b1837bd27a25977e58` | Only lines 971–1014 read; whole file hashed opaquely. |
 
 No general operating link was followed. Optional approach-vetting or Lean pages
 were not opened; the specific commission supplied the focused source-review rules.

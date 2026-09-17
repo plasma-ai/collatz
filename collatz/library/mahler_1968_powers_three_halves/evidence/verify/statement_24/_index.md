@@ -23,10 +23,13 @@ and immediate conventions, supported source identity and locators, and the
 selected consumer's source-facing notice. It awards no source-proof,
 algebraic-gloss, application, inherited-claim or verification-tier verdict.
 
-The [complete original report](assets/REPORT.md.txt) and
-[complete original source map](assets/SOURCE_MAP.md.txt) are the report and
-source map as the reviewer wrote them, findings theirs. The report's
-qualifications and excluded comparisons remain part of its result.
+The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
+are the reviewer's documents; every verdict, comparison row, excerpt range and
+finding is theirs. Per-file digests (the manifest, PDF, page-image and excerpt
+digests and the SHA-256 columns of the map's tables), the inventories of
+repository operating-policy files and deployed operating files, and the
+reviewer's deployment identifier were taken out under convention 9. The
+report's qualifications and excluded comparisons remain part of its result.
 
 ## Exact subject and scope
 
@@ -63,14 +66,15 @@ import-only/no-export fence remains in force.
 
 The reviewer also read holding-policy lines 970–1013 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
-that revision. The source map's input inventory lists the mathematical inputs
-only; the operating-environment files the reviewer could read (repository
-instructions, wiki conventions, campaign guides and the deployed node files)
-are named in prose as isolation facts and omitted from the inventory because
-they are not mathematical inputs. The
-report describes the return the reviewer delivered (its readiness marker,
-keeper inputs, page images and helper utilities); that return is not kept,
-and the subject pages above and the held PDF are what remain of it.
+that revision. The source map's tables name the mathematical inputs and the
+holding-policy excerpt (`collatz/library/_index.md` lines 970–1013); the
+reviewer also read, at that revision and in full, `README.md`, `AGENTS.md`,
+`wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md` and
+`campaign/guides/verification.md`, and the deployed node's instruction files,
+whose inventory is not kept. The report describes the return the reviewer
+delivered (its readiness marker, keeper inputs, page images and helper
+utilities); that return is not kept, and the subject pages above and the held
+PDF are what remain of it.
 
 ## Reading is separate from assessment
 

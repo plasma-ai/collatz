@@ -19,7 +19,7 @@ The following labels identify exact frozen paths, not linked targets newly inspe
 - **P:** the same folder's `halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`, 216615 bytes. Only one-based PDF pages 1–3 were rendered and read.
 - **C:** `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`, only inclusive lines **1–21** and **69–79**, in separately labeled byte-exact files.
 
-`SOURCE_MAP.md` records whole-file identities, actual excerpt hashes, image identities, source positions, all operating reads, and reconstruction instructions. `keeper_inputs/` retains exactly the permitted full inputs and labeled excerpts. Whole-file identity processing of C grants no reading of its omitted lines.
+`SOURCE_MAP.md` records whole-file identities, exact excerpt ranges, image dimensions and sizes, source positions, operating reads, and reconstruction instructions. `keeper_inputs/` retains exactly the permitted full inputs and labeled excerpts. Whole-file identity processing of C grants no reading of its omitted lines.
 
 ## Eligibility, isolation, and assumptions
 

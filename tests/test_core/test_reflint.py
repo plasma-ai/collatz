@@ -7,6 +7,7 @@ import pathlib
 
 import pytest
 
+import tools.core.reflint
 from tools.core.ledger import write_ledger
 from tools.core.reflint import lint_references
 
@@ -28,6 +29,7 @@ __all__ = [
     'test_machine_local_references_are_findings_in_tracked_files',
     'test_unstaged_moves_and_new_pages_are_checked',
     'test_machine_local_sweep_exempts_estates_but_sweeps_guides',
+    'test_declared_sealed_snapshots_are_exempt_with_a_note',
     'test_machine_local_sweep_checks_station_skills_and_steps',
     'test_generic_runtime_roots_are_portable_documentation',
     'test_depends_on_ids_must_name_existing_claims',
@@ -632,6 +634,25 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
     assert any('operation.md:3' in i and 'cross-world' in i for i in report.issues)
     assert not any('NODE.md' in i for i in report.issues)
     assert any('machine-local sweep exempts' in n for n in report.notes)
+
+
+def test_declared_sealed_snapshots_are_exempt_with_a_note(
+    repo: pathlib.Path,
+) -> None:
+    """A declared sealed original passes the sweep; its neighbor does not."""
+    node = '.frac' + 'tal/main.example.examiner/REPORT.md'
+    sealed = repo / pathlib.Path(tools.core.reflint._SEALED_SNAPSHOT_EXEMPT[0])
+    sealed.parent.mkdir(parents=True)
+    sealed.write_text(f'python {node} --check\n', encoding='utf-8')
+    (sealed.parent / 'REPORT.md').write_text(
+        f'python {node} --check\n', encoding='utf-8'
+    )
+    _init_git(repo)
+    report = lint_references(repo)
+    findings = [i for i in report.issues if 'cross-world' in i]
+    assert not any('REPORT_ORIGINAL.md' in f for f in findings), findings
+    assert any('examiner/REPORT.md:1' in f for f in findings)
+    assert any('exempts sealed snapshot' in n for n in report.notes)
 
 
 def test_revision_anchored_estate_paths_are_paths_at_that_commit(

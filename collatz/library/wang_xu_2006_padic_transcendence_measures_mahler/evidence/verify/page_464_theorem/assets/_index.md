@@ -1,6 +1,8 @@
 ---
 name: library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/assets
-desc: The original review report and source map as the reviewer wrote them.
+desc: |
+  The reviewer's report and source map, with per-file digests and the
+  reviewer's deployment identifier taken out under convention 9.
 tags: []
 sources: []
 created: 2026-09-11T05:57:51Z

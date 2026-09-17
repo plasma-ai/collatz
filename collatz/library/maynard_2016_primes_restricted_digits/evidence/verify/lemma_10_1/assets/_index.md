@@ -13,9 +13,10 @@ updated: 2026-09-11T09:28:51Z
 
 The [review wrapper](../_index.md) defines the reported standing and exclusions.
 
-The [original report](REPORT.md.txt) and [source map](SOURCE_MAP.md.txt) are
-the reviewer's documents; every comparison row, excerpt range, read-scope
-statement and finding is theirs.
+The [report](REPORT.md.txt) and [source map](SOURCE_MAP.md.txt) are the
+reviewer's documents; their comparison rows, excerpt ranges, reading scope and
+findings are unchanged, with per-file digests, operating-file inventories and
+the reviewer's deployment identifier taken out under convention 9.
 
 `subject/` preserves, as plain files at their repository-relative paths with
 `.txt` appended to the Markdown filenames, the exact pages the reviewer read at

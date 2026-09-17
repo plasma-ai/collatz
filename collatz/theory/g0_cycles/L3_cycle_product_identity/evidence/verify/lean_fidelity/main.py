@@ -7,6 +7,7 @@ It runs no repository build or claim axiom audit. See _index.md for coverage.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -121,6 +122,20 @@ def check_current_subject(root: Path, home: Path, bindings: dict) -> None:
     # Matching a generated row is an identity check, not a fresh kernel audit.
 
 
+def check_graded_original(assets: Path) -> None:
+    """Compare the two preserved sealed reports with the digests the grade names."""
+    grade = json.loads((assets / "grader/GRADING.json").read_bytes())
+    for name, retained in (
+        ("REPORT.md", "examiner/REPORT_ORIGINAL.md"),
+        ("REPORT.json", "examiner/REPORT.json"),
+    ):
+        digest = hashlib.sha256((assets / retained).read_bytes()).hexdigest()
+        require(
+            digest == grade["report_graded"][f"{name}_sha256"],
+            f"The grade identifies a different sealed {name}",
+        )
+
+
 def stage_keeper(assets: Path, destination: Path) -> Path:
     """Restore original keeper filenames in an owned temporary tree."""
     filing = json.loads((assets / "FILING.json").read_bytes())
@@ -172,10 +187,12 @@ def main() -> int:
         bindings = json.loads((home / "assets/BINDINGS.json").read_bytes())
         root = repository_root(args.repo_root)
         check_current_subject(root, home, bindings)
+        check_graded_original(home / "assets")
         print(
             "PASS: current prose, eleven declarations, defining files and "
             "environment files match the examined origin revision; the "
-            "recorded L3 row matches",
+            "recorded L3 row matches; the preserved sealed reports carry the "
+            "digests the grade names",
             flush=True,
         )
         with TemporaryDirectory(prefix="collatz-l3-fidelity-") as temporary:

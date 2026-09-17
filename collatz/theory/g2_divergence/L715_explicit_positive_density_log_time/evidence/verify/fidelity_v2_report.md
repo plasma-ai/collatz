@@ -42,11 +42,14 @@ The publication edits are limited to:
   repository path in place of the file digests the submitted report carried; the retained assets
   under `../assets/fidelity_v2/` are the preserved reviewed bytes. In the same edition the
   inventory `subject.json` and the assets `native/manifest-L715.json`, `paper-identity.json` and
-  `source/excerpt-index.json` were edited to remove digest members; every other preserved asset
-  is byte-identical to the reviewed file, and the mathematical fields of the four edited files
-  (byte ranges, statement digests, identity fields) are unchanged. `native/manifest-L715.json` is
-  the L715 row of `lean/Manifest.json` as `lake exe audit --emit` wrote it at the native source
-  revision `f5da34aad648e87bf63875d61a35beeaa56bf428`; its `statement.sha256` and
+  `source/excerpt-index.json` were edited to remove digest members, and the reproduction helpers
+  `independent/source-manifest.json`, `independent/README.md` and `independent/reproduce.py` were
+  edited to drop their per-file digests and the digest check that read them; every other
+  preserved asset, including every `.lean` source under `independent/`, is byte-identical to the
+  filed file, and the mathematical fields of the four edited subject files (byte ranges,
+  statement digests, identity fields) are unchanged. `native/manifest-L715.json` is the L715 row
+  of `lean/Manifest.json` as `lake exe audit --emit` wrote it at the native source revision
+  `f5da34aad648e87bf63875d61a35beeaa56bf428`; its `statement.sha256` and
   `statement.sha256Unfolded` fingerprints are that tool's own output for the audited statement
   and are kept as part of the reviewed subject.
 

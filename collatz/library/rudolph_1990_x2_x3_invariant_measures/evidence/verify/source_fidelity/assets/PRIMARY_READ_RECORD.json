@@ -8,8 +8,6 @@
     "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
     "git_mode_and_blob": "100644 blob bcdb0c3a68917923e850c63d5f5dff152b706f09\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
     "snapshot": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
-    "snapshot_regular_file": true,
-    "snapshot_filesystem_mode": "0444",
     "check": "MATCH",
     "content_displayed": false,
     "git_extraction_argv": [

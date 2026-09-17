@@ -20,8 +20,11 @@ updated: 2026-09-14T06:29:28Z
 
 The [report](assets/REPORT.md) and [clause map](assets/SOURCE_MAP.md)
 record the fresh-context examination by an isolated reviewer seat running
-`gpt-6-astra` at `max` effort. They are the report and clause map as the
-reviewer wrote them, findings theirs. The result is
+`gpt-6-astra` at `max` effort. They are the reviewer's documents, findings
+theirs; the report's three SHA-256 lines (primary PDF, whole consumer object
+and consumer slice) and the clause map's PDF digest were taken out under
+convention 9, and the subject revision, paths, slice bounds, coverage and
+verdict are unchanged. The result is
 **COMPLETE_WITH_FINDINGS**: an accepted focused source-attribution comparison,
 with no proof verification or claim-tier warrant.
 
@@ -98,7 +101,8 @@ drift. Its scientific reads were the three accounts, exact slice and admitted
 primary pages. These attestations support the identified context's independence;
 they do not certify provider history or the author's earlier reading record.
 
-The report, clause map, source snapshots, raw slice and primary views are the
+The report and clause map are the reviewer's text apart from the digest lines
+named above; the source snapshots, raw slice and primary views are the
 reviewer's, findings theirs. The read and identity JSON files are **portable
 metadata editions**: they identify the subject by its revision, its
 repository-relative paths and the snapshots under `assets/artifacts/subject/`,

@@ -12,7 +12,7 @@ Every repository file below is pinned to `dc4da98f50618f1db8372ddbd4421f532af498
 
 ## Whole repository files
 
-Whole hashes do not authorize excluded content reading. Every size/hash/mode/blob below was checked at the pin. Required current worktree operating files also matched.
+Whole-file identities do not authorize excluded content reading. Every size/mode/blob below was checked at the pin. Required current worktree operating files also matched.
 
 | Repository path | Bytes | Git blob SHA-1 | Actual content read |
 | --- | ---: | --- | --- |

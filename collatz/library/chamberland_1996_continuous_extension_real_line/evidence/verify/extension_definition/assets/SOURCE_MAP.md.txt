@@ -27,7 +27,7 @@ The holding-policy parent file has 72280 bytes, Git blob `8ef00cef83c391d87635f8
 
 ## Frozen operating inputs
 
-The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md were read in full from the frozen extraction; the root AGENTS.md was harness-provided, its frozen file only hashed/extracted; of collatz/library/_index.md only lines 971–1014 were read. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs. All operating Git paths have mode `100644`. The root AGENTS instructions were supplied by the harness; the table does not assert a separately performed literal comparison between the harness rendering and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md were read in full from the frozen extraction; of collatz/library/_index.md only lines 971–1014 were read. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs. All operating Git paths have mode `100644`. The root AGENTS instructions were supplied by the harness and its frozen file was only extracted, not separately displayed; this map does not assert a separately performed literal comparison between the harness rendering and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
 
 ## Deployed operating inputs
 

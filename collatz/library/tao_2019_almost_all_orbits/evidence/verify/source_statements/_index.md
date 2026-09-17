@@ -24,8 +24,11 @@ The reviewed subject is `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
 `84e32c39962fcc51f9245dad91a982a33a1efe25`.
 The [original source map](assets/SOURCE_MAP.md.txt) records the clause-level
 findings, fourteen separately labeled consumer excerpts and four-way account of
-rendering, display, contextual reading and assessment. Both are the report and
-source map as the reviewer wrote them, findings theirs.
+rendering, display, contextual reading and assessment. Both are the reviewer's
+documents, findings theirs; their per-file digests, the inventories of
+repository operating-policy files and deployed operating files, and the
+delivery-marker sentences were taken out under convention 9, and their subject
+revision, paths, scope and verdict are unchanged.
 
 ## Frozen subject and filing boundary
 

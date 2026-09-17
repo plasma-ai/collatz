@@ -17,9 +17,11 @@ updated: 2026-09-11T01:51:40Z
 ***
 
 The [original review](assets/REPORT.md.original.txt) and
-[original image map](assets/SOURCE_MAP.md.original.txt) are the review and
-image map as the reviewer wrote them, findings theirs; the exact reviewed
-inputs are preserved as plain files under `assets/input/`. This filed copy
+[original image map](assets/SOURCE_MAP.md.original.txt) are the reviewer's
+documents, findings theirs; their PDF, manifest and frozen-subject digests
+were taken out under convention 9, and their verdict, subject revision and
+paths are unchanged. The exact reviewed inputs are preserved as plain files
+under `assets/input/`. This filed copy
 changes only wiki metadata, heading levels and retained-input paths, and
 writes its subject section in its own sentences: it states that the base
 revision is in this repository's history, lists the subject files rather than

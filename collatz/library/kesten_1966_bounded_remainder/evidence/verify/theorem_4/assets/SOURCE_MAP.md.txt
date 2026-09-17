@@ -34,7 +34,7 @@ The five required full policy documents (README.md, wiki/anatomy.md, wiki/verifi
 
 ## Deployed operating inputs
 
-The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review’s node directory. Each was verified as a regular file with the accepted identity before any content display, then copied to private scratch and read there in full. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs. No credential or `.codex/` path was inspected. The source template identity is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`; the actual deployed manifest, rather than an assumed template reproduction, supplies these hashes.
+The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review’s node directory. Each was verified as a regular file with the accepted identity before any content display, then copied to private scratch and read there in full. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs. No credential or `.codex/` path was inspected. The source template identity is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`; the actual deployed manifest, rather than an assumed template reproduction, supplied the identities that were checked.
 
 Additional permitted text read: the supplied commission/harness context; the full two JSON manifests; command help for `fractal node time remaining`, `cost remaining`, `finish`, and `stop`; own subscription and resource-command results. The identity record, report, source map, reconstruction helper, and frontier are this reviewer’s own outputs. No optional approach-vetting/Lean operating page was opened.
 
@@ -100,7 +100,7 @@ source_lines = whole_git_bytes.splitlines(keepends=True)
 excerpt = b"".join(source_lines[first_line - 1:last_line])
 ```
 
-The optional rendering recreates only the four images above. Renderer/version changes can change PNG bytes; exact PDF bytes, page numbers, resolution, crop, and independent visual comparison define the source comparison. The delivered image hashes identify the images actually displayed. Deployed operating files are preserved directly and checked against their separate manifest; the helper does not reconstruct a node, inspect credentials, start a worker, or use Fractal.
+The optional rendering recreates only the four images above. Renderer/version changes can change PNG bytes; exact PDF bytes, page numbers, resolution, crop, and independent visual comparison define the source comparison. The four images above are the images actually displayed; their identity is the page, resolution and crop recorded here. Deployed operating files are preserved directly and checked against their separate manifest; the helper does not reconstruct a node, inspect credentials, start a worker, or use Fractal.
 
 The final report contains the attacks and their results. No mathematical computation, evidence entry point, Lean module, ledger, linked claim, outside source, author image, or prior report was used. No source or corpus file was repaired. The initial tar-header-mode assertion error and bounded reread after an operating-output truncation are disclosed in REPORT.md; neither affected the frozen bytes or expanded access.
 

@@ -328,9 +328,11 @@ never an input.
 Thetareihen*, Manuscripta Math. 65 (1989), 199–212. Imported, not
 re-proved; conditional on the published proof, statement fidelity checked
 at page-image level (article pp. 200–201, read from the page images, not
-the OCR); **no novelty, priority, or verification-tier claim attaches**:
-the transcendence input is published, and the family conclusion already
-existed on this page as the candidate.
+the OCR; scan identity on
+[[library/vaananen_wallisser_1989_tschakaloff_independence/_index|Väänänen–Wallisser (1989)]]);
+**no novelty, priority, or verification-tier claim attaches**: the
+transcendence input is published, and the family conclusion already existed
+on this page as the candidate.
 Companion contact: Väänänen–Wallisser 1991, J. Number Theory 39 (second
 measure-strength print, D-point p-adic, identical `Γ(2,0)`; carded
 unread at

@@ -79,8 +79,14 @@ retains the subject by revision and re-executes every program; and the
 runtime branch and session names are replaced by the revision they resolved
 to. The examiner's delivery note recorded that the keeper reached its
 delivered form after two reviewer-side corrections that never concerned the
-subject, and that the full keeper ran in about 32 s. The mathematics,
-findings, verdicts and independence facts are unchanged.
+subject, and that the full keeper ran in about 32 s. The examiner's
+instrumented copy of the author's `main.py`, a scratch probe with three
+counters that supports finding F7 and carries no independent evidentiary
+weight, is kept as
+[assets/main_instrumented_author_copy.py](assets/main_instrumented_author_copy.py);
+run beside the extracted subject it prints
+`seen 37 alpha>1 35 threshold applied 33`. The mathematics, findings, verdicts
+and independence facts are unchanged.
 
 ## Scope when composing the report
 

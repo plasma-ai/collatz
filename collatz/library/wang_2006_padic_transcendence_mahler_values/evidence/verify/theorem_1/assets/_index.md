@@ -1,6 +1,8 @@
 ---
 name: library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/assets
-desc: The original review report and source map as the reviewer wrote them.
+desc: |
+  The reviewer's report and source map, with per-file digests taken out
+  under convention 9.
 tags: []
 sources: []
 created: 2026-09-11T05:57:51Z

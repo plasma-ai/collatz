@@ -47,16 +47,21 @@ The primary is the
 [source card](../../../_index.md); the reviewer rendered and read only its
 PDF pages 1, 5, 6 and 33. The reviewer also read holding-policy lines
 971–1014 of `collatz/library/_index.md` and the repository's operating and
-policy pages at that commit. The [original report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) are the report and source map as the
-reviewer wrote them, findings theirs. The source map's input inventory lists
-the mathematical inputs only; the operating-environment files the reviewer
-could read (repository instructions, wiki conventions, campaign guides and the
-deployed node files) are named in prose as isolation facts and omitted from
-the inventory because they are not mathematical inputs. The report describes
-the return the reviewer delivered (its readiness marker, keeper inputs, reading
-record, page images and rendering helper); that return is not kept, and the
-subject pages above and the held PDF are what remain of it.
+policy pages at that commit. The [report](assets/REPORT.md.txt) and
+[source map](assets/SOURCE_MAP.md.txt) are the reviewer's documents; their
+comparison rows, excerpt ranges, reading scope and findings are unchanged, and
+their per-file digests, the inventories of repository operating-policy files
+and deployed operating files, the delivery-marker sentences and the reviewer's
+deployment identifier were taken out under convention 9. The source map's
+tables name the mathematical inputs and the holding-policy excerpt
+(`collatz/library/_index.md` lines 971–1014); the reviewer also read, at that
+commit and in full, `README.md`, `AGENTS.md`, `wiki/anatomy.md`,
+`wiki/verification.md`, `campaign/AGENTS.md` and
+`campaign/guides/verification.md`, and the deployed node's instruction files,
+whose inventory is not kept. The report describes the return the reviewer
+delivered (its readiness marker, keeper inputs, reading record, page images
+and rendering helper); that return is not kept, and the subject pages above
+and the held PDF are what remain of it.
 
 ## Reading coverage
 

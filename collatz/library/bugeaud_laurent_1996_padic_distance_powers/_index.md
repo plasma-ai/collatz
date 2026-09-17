@@ -27,6 +27,11 @@ proof is not verified by the corpus's finite evidence.
 
 [[library/bugeaud_laurent_1996_padic_distance_powers/bugeaud_laurent_1996_padic_distance_powers.pdf|bugeaud_laurent_1996_padic_distance_powers.pdf]] is the canonical source.
 
+Held as
+[bugeaud_laurent_1996_padic_distance_powers.pdf](bugeaud_laurent_1996_padic_distance_powers.pdf):
+255,948 bytes, SHA-256
+`6eb97121480918ce93b957d26e6f2817779478aecc7debe17c5551f9de1a7318`.
+
 ## Digest and reading status
 
 Yann Bugeaud and Michel Laurent, *Minoration effective de la distance

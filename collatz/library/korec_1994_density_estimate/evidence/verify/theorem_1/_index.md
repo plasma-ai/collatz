@@ -40,8 +40,8 @@ The snapshots are kept byte for byte, with `.txt` appended to each filename,
 including the source card's own provenance line for the held PDF as it stood at
 that revision. The held PDF is the one on the source card. Both consumer files
 at the reviewed revision,
-`theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
-`library/reading_routes.md`, are byte-identical to their copies at main
+`collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
+`collatz/library/reading_routes.md`, are byte-identical to their copies at main
 revision `eaad392d9d31`, so `git show eaad392d9d31:<path>` recovers them.
 
 The reviewed source pages are the complete digest (72 original lines) and

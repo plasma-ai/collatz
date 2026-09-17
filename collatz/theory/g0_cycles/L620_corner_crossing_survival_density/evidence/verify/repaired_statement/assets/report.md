@@ -463,9 +463,10 @@ docstring. Legs and results:
 | L11 | telescope on 2000 random profiles, jumps < 40 | PASS | — |
 | L12 | exact residue census of `(g, delta_1, h_1)` mod `2^16` | PASS (455 triples) | wrong joint law (flips) |
 
-Author-leg instrumentation (scratch, not a keeper): of main.py's 37
-instances, 35 have `alpha_2 > 1` and 33 satisfy the threshold antecedent, so
-the `thresh_ok` leg is not decorative.
+Author-leg instrumentation (scratch, not a keeper:
+[main_instrumented_author_copy.py](main_instrumented_author_copy.py)): of
+main.py's 37 instances, 35 have `alpha_2 > 1` and 33 satisfy the threshold
+antecedent, so the `thresh_ok` leg is not decorative.
 
 ## Limits
 

@@ -59,6 +59,10 @@
     "keeper/subject/VERIFICATION_POLICY.md.txt": {
       "standing": "exact original bytes under a disclosed archive filename",
       "original_input_name": "keeper/subject/VERIFICATION_POLICY.md"
+    },
+    "REPORT_ORIGINAL.md": {
+      "standing": "exact original bytes under a disclosed archive filename; the sealed report the grade identifies",
+      "original_input_name": "REPORT.md"
     }
   },
   "transformations": [
@@ -202,6 +206,7 @@
   "grade": {
     "path": "../grader/GRADING.json",
     "report_graded": "Exact sealed original REPORT.md and REPORT.json, not a portable filing edition",
+    "original_report_snapshot": "REPORT_ORIGINAL.md",
     "verdict": "acceptance"
   },
   "limits": [
@@ -242,8 +247,9 @@
     "individual_reruns": "Commands in the frozen keeper README and portable report require an original-name reconstructed tree; use the staging driver or FILING.json."
   },
   "revision_citation_edition": {
-    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest. The examiner keeper and its subject packet, REPORT.json and the grader's GRADING.json stay byte-identical as preserved snapshots.",
-    "REPORT.md": "Six further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, and two integrator notices no longer speak of original identities.",
+    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest. The examiner keeper and its subject packet, REPORT.json, the sealed original report REPORT_ORIGINAL.md and the grader's GRADING.json stay byte-identical as preserved snapshots.",
+    "REPORT.md": "Seven further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, two integrator notices no longer speak of original identities, and the independence sentence names the author session by role and places registration commit 88b4d390 outside this repository's history.",
+    "REPORT_ORIGINAL.md": "The sealed original REPORT.md that the grade identifies, preserved byte-identical as a snapshot. Its bytes were never committed under their own name, so this file is the repository's only copy; the driver checks it against the REPORT.md_sha256 member of ../grader/GRADING.json.",
     "ACTUAL_READS.json": "The sha256 member and the matches_pin and matches_canonical_provenance_blob flags were removed from every row; availability text now speaks of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
     "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions and the two original command passages were removed; originals are listed by path.",
     "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."

@@ -20,6 +20,14 @@ memory; they are not persisted. Their labeled slices are listed below.
 | `collatz/library/alessandri_berthe_1998_three_distance_theorems/theorem_10.md` | 11032 | `49fc3286d2821080e67f2aaa882c901656f43bf1` | Whole source card, including inherited/historical/context prose; only commissioned source-facing clauses assessed |
 | `collatz/library/alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf` | 245863 | `128a3c169da50a7f5881213956d0dad5cec70b3e` | Whole bytes hashed; only eight pages rendered/displayed/read as detailed below |
 | `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 11298 | `79024afec09b4a531d538eea80a8112a9f2877b8` | Only five named slices read; whole-file content otherwise opaque |
+| `collatz/library/_index.md` | 72302 | `0d4c19e8a1889d322b92ea36fc51cb01d19be2f5` | Only holding body lines 971–1014 read, in full; navigation excluded |
+
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md,
+campaign/AGENTS.md and campaign/guides/verification.md were read in full as
+frozen operating text with no links followed; the root AGENTS.md was
+harness-supplied and its frozen file bytes verified opaquely. Their inventory
+is omitted from this map: they are operating-environment files, not
+mathematical inputs.
 
 ## Authorized consumer bytes
 

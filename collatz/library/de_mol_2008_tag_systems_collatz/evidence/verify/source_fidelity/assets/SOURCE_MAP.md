@@ -9,7 +9,8 @@ Exact path keys used below:
 - **S** = `collatz/library/de_mol_2008_tag_systems_collatz/_index.md`.
 - **T** = `collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md`.
 - **C** = `collatz/theory/models_computation/L17_tag_system_equivalence/_index.md`,
-  only whole-object bytes `[5756,6344)`, excerpt.
+  only whole-object bytes `[5756,6344)`, retained as
+  `artifacts/inputs/consumer_excerpt.txt`.
 
 S/T locators are inclusive source line numbers, obtained from the full frozen
 files. C locators are **half-open relative byte intervals** in the raw excerpt;

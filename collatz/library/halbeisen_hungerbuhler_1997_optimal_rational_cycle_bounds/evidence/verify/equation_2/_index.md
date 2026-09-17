@@ -37,7 +37,7 @@ including the provenance line for the held PDF as it stood on the source card
 and the extraction at that revision. The held PDF is the one on the source
 card. The subject further comprises only historical consumer lines 1–21 and
 69–79 in
-`research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`;
+`collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`;
 that file at the reviewed revision is byte-identical to its copy at main
 revision `d0da78f6b72e`, so `git show d0da78f6b72e:<path>` recovers it.
 Whole-file identity processing does not enlarge those consumer ranges.

@@ -23,7 +23,10 @@ fresh-context source-attribution examination by an isolated Codex surveyor
 session using `gpt-6-astra` at `max` effort. The result is
 **COMPLETE_WITH_FINDINGS**. This is an accepted focused comparison of literal
 source clauses, with no verification tier. Neither the source proof nor L17's
-argument was examined.
+argument was examined. The report and clause map are the reviewer's documents,
+findings theirs; their digest sentences were taken out under convention 9, and
+the findings, locators and verdict are unchanged. The
+[retention manifest](assets/RETENTION.json) lists each edit.
 
 The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card and Theorem 2.1

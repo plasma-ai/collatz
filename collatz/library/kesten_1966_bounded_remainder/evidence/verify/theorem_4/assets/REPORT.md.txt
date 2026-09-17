@@ -198,9 +198,10 @@ created images under `images/`. The root manifests identify every source byte.
 `reconstruct_inputs.py` rebuilds the permitted Git extraction from the exact
 commit and can reproduce the selected-page renders. It performs only mechanical
 identity/extraction/rendering work and supplies no mathematical proof check.
-The source map records the tool version, settings, and actual image hashes.
+The source map records the tool version, settings, and the page, resolution
+and crop of each image.
 The delivered helper was run into fresh own scratch with rendering enabled:
-all 12 allowed full/excerpt input files and all four image hashes reproduced
+all 12 allowed full/excerpt input files and all four images reproduced
 exactly. The ten delivered deployed files matched their accepted manifest.
 The recreated images were not additionally displayed.
 

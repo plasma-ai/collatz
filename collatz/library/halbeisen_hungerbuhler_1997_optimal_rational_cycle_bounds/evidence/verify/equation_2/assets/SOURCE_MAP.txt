@@ -121,7 +121,7 @@ mkdir /path/to/new-images
 pdftoppm -f 1 -l 3 -r 180 -png /path/to/delivery/keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf /path/to/new-images/page
 ```
 
-The original invocation produced only page-01.png, page-02.png and page-03.png, with empty stdout/stderr. Different renderer versions may produce different image bytes; the exact source PDF hash, page-selection options, retained image hashes and visible page labels fix what was examined. Do not render or inspect other pages to reproduce this scoped review.
+The original invocation produced only page-01.png, page-02.png and page-03.png, with empty stdout/stderr. Different renderer versions may produce different image bytes; the held source PDF (revision and path above), page-selection options, image dimensions and visible page labels fix what was examined. Do not render or inspect other pages to reproduce this scoped review.
 
 ## Delivery state
 

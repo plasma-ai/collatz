@@ -53,10 +53,10 @@ permission to read whole consumer bodies.
 
 | Consumer | Permitted lines | Assessed source-facing portions |
 | --- | --- | --- |
-| `theory/g0_cycles/L46_records_are_rungs/_index.md` | 31–37 | Context only: inclusive hypothesis and conditional setting. |
+| `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md` | 31–37 | Context only: inclusive hypothesis and conditional setting. |
 | Same L46 page | 103–118 | Historical attribution and strict range; descent/convergence and unresolved endpoint/convention qualification within 108–118. |
 | Same L46 page | 161–171 | Historical Barina-facing 161–166 and separation from later-source warrant. |
-| `theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md` | 139–145 | Historical attribution and separation from the later bound, source-facing 139–144. |
+| `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md` | 139–145 | Historical attribution and separation from the later bound, source-facing 139–144. |
 
 The remaining permitted context includes formulas, conditional-bound claims,
 T5/T6/T7 correctness/standing assertions, Eliahou/Halbeisen and inherited

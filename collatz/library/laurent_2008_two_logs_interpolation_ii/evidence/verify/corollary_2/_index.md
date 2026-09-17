@@ -25,11 +25,13 @@ selected source-facing consumer notes at subject
 **8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498**. This preserves that disposition;
 it is not a new examination, a proof certificate or a claim/tier promotion.
 
-The [original report](assets/REPORT.md.txt) and
-[original source map](assets/SOURCE_MAP.md.txt) are the report and source map
-as the reviewer wrote them, findings theirs. The source page's later
-documentary status changes do not replace the exact examined source snapshots
-preserved under `assets/subject/`.
+The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
+are the reviewer's documents, findings theirs; their per-file digests, the
+inventories of repository operating-policy files and deployed operating files,
+the delivery-marker sentence and the reviewer's deployment identifier were
+taken out under convention 9. The source page's later documentary status
+changes do not replace the exact examined source snapshots preserved under
+`assets/subject/`.
 
 ## Reviewed subject
 

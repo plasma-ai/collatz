@@ -2,10 +2,11 @@
 The L683 reduction with a qualitative target.
 
 PREFIX PROVENANCE: everything up to the QUALITATIVE WEAKENING banner below is
-the staged draft L683Reduction.lean, quoted byte-for-byte. The whole original
-file, including the tail this probe replaces, is the only file named
-L683Reduction.lean tracked at revision e92f36cd, a runtime record since removed
-from the tree.
+the staged draft L683Reduction.lean, the only file of that name tracked at
+revision e92f36cd, adapted at this integration seam: the title and import line
+changed, the three vocabulary bodies moved to the odd-point connector, the
+orbit-injectivity theorem was dropped in favor of its plain-namespace form, and
+the tail was replaced.
 
 The addition proves that GT6Dyadic's explicit threshold 29 can be replaced by an
 EXISTENTIAL threshold without weakening the reduction -- a strictly weaker

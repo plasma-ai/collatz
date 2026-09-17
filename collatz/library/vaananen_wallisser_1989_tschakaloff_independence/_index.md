@@ -56,7 +56,10 @@ article as `https://www.digizeitschriften.de/id/365956996_0065|log16`
 210), but its viewer and image routes do not serve the page images to a
 non-browser client, so pages 201–212 were not inspected; a browser
 session or institutional access may reach them.
-The scan the ramp lead read is not committed and was not available here.
+The ramp lead and its verification read a scan of pages 200–201 that is
+not committed and was not available here. Inspected edition (not bundled):
+SHA-256 `420703b1071ffaa20a260e9dc566bc0f08856a8230104e2cd4b4a10c2dd6c116`,
+the only identity of that scan.
 Only the two-page preview is bundled; the card remains unread.
 
 ## Digest and reading status

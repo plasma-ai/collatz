@@ -20,9 +20,12 @@ source-facing prefix of one consumer. The decision concerns the exact
 snapshots at commit `32f81992f067a88df97639cb5ac5908582b82986`, tree `0a8e03455262cd4616210ef136f560e0921e9c54`. The appended retention notices on
 the live source pages are documentary additions, outside those snapshots.
 
-The [original report](assets/REPORT.md.txt) and
-[original source map](assets/SOURCE_MAP.md.txt) are the report and source map
-as the examiner wrote them, findings theirs. Their account of eligibility,
+The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
+are the examiner's documents; every comparison row, excerpt range, read-scope
+statement and finding is theirs. Per-file digests, the inventories of
+repository operating-policy files and deployed operating files (with their
+keeper-copy rows), the delivery-marker sentences and the examiner's deployment
+identifier were taken out under convention 9. Their account of eligibility,
 reading, attacks and limits is preserved; this retention adds no independent
 examination.
 
@@ -50,8 +53,9 @@ instructions, wiki conventions, campaign guides and the deployed node files)
 are named in prose as isolation facts and omitted from the inventory because
 they are not mathematical inputs. The
 report describes the return the examiner delivered (its readiness marker,
-keeper inputs and page images); that return is not kept, and the subject pages
-above and the held PDF are what remain of it.
+keeper inputs and page images), and its artifact counts describe that full
+return; that return is not kept, and the subject pages above and the held PDF
+are what remain of it.
 
 ## Decision boundary
 

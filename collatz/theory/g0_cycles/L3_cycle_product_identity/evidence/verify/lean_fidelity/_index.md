@@ -119,6 +119,7 @@ that older record by implication.
 | --- | --- |
 | Examiner REPORT.json and all ten keeper files | Byte-identical to the filing at dcf6bc8f; two policy inputs are filed as .md.txt and restored under their original names for execution |
 | Examiner REPORT.md | Disclosed portable edition; RETENTION.json lists every edition change |
+| Examiner REPORT_ORIGINAL.md | Byte-identical sealed original of the examiner report; the grade in GRADING.json applies to these exact bytes |
 | Examiner ACTUAL_READS.json | Portable edition with archived-copy references; all 31 observed rows, purposes, namespaces and revisions preserved |
 | Grader GRADING.json | Byte-identical to the filing at dcf6bc8f |
 | Grader GRADING.md | Disclosed portable edition; RETENTION.json lists every edition change |
@@ -128,28 +129,35 @@ that older record by implication.
 | Clean gate and promotion | Disclosed portable gate and decision records outside the assets directory |
 
 Retained records cite the revision they reviewed and repository-relative
-paths; they do not pin repository files by digest. Three groups of files stay
+paths; they do not pin repository files by digest. Four groups of files stay
 byte-identical as preserved snapshots because they are the reviewed and
 grading subject, not custody of it: the examiner's sealed keeper program with
 its subject packet (the ten files under `assets/examiner/keeper/`, whose
 `check.py` guards its own six subject inputs and whose `SUBJECT_ORIGIN.json`
 identifies the declaration bodies the grader confirmed at the canonical
-origin), the grader's structured grade (`GRADING.json`, kept as the grader
-wrote it), and the nine `grading_inputs/` files the grader read. Changing any
-of them would change what the examiner ran, what the grader graded, or what
-the grader found. The integrator's wrappers around them,
+origin), the examiner's sealed original report
+([REPORT_ORIGINAL.md](assets/examiner/REPORT_ORIGINAL.md), the exact bytes the
+grade in `GRADING.json` names, never committed under their own name and so
+held only by this snapshot, which keeps the session and phase names the
+examiner wrote and which the reference linter's machine-local sweep exempts
+by declaration for that reason), the grader's structured grade
+(`GRADING.json`, kept as the
+grader wrote it), and the nine `grading_inputs/` files the grader read.
+Changing any of them would change what the examiner ran, what the grader
+graded, or what the grader found. The integrator's wrappers around them,
 [BINDINGS.json](assets/BINDINGS.json), [FILING.json](assets/FILING.json),
 both RETENTION.json files, both ACTUAL_READS.json files, the examiner
 REPORT.md and grader GRADING.md notices and the promotion records, cite
 revisions and paths instead.
 
 [Examiner RETENTION.json](assets/examiner/RETENTION.json) lists the thirteen
-original examiner files, every report edition change with its old and new
-text, and the read-inventory changes. [Grader
+original examiner files, every report edition change (the replaced subject
+digest table and the replaced independence sentence are described rather than
+quoted), and the read-inventory changes. [Grader
 RETENTION.json](assets/grader/RETENTION.json) lists the original grade files,
 every grade and inventory edition change and the 22 installed scientific input
-paths. The grade applies to the sealed originals, including the original
-REPORT.md, rather than to a later filing edition; the retained REPORT.md and
+paths. The grade applies to the sealed originals, `REPORT_ORIGINAL.md` and
+REPORT.json, rather than to a later filing edition; the retained REPORT.md and
 GRADING.md are disclosed editions whose changes the two RETENTION.json files
 list. Historical references to later grading in unchanged examiner prose or
 REPORT.json describe that report at completion; the integrator notice records
@@ -210,6 +218,9 @@ comparison guards namespace and import changes as well as declaration body
 changes. These files are byte-identical at the canonical origin, the recorded
 integration basis `fcd0043caac56042c2b44944163ba2b878e224c9` and the promotion
 revision. A changed binding fails and requires an explicit filing decision.
+The driver then checks that the preserved sealed reports,
+`REPORT_ORIGINAL.md` and REPORT.json, carry the two digests GRADING.json
+names; no other repository file is hashed.
 
 After these binding checks, the driver creates an owned temporary directory
 and restores all ten keeper files under their original names from the filing

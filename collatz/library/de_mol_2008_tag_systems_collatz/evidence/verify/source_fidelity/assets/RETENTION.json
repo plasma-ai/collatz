@@ -11,7 +11,7 @@
     7,
     8
   ],
-  "report_and_map": "Verbatim. Later live source-card edits are not subjects of these examinations.",
+  "report_and_map": "The reviewer's text with its SHA-256 sentences omitted under convention 9, the L03 observation cell reworded without its hash clause and the retention sentence naming the held PDF as the primary; findings, locators and verdicts unchanged. Later live source-card edits are not subjects of these examinations.",
   "metadata_policy": "Metadata editions disclose mechanical path/tool-location changes and omit runtime-only commissioning identities. Original scientific observations, read coverage, independence attestations, input identities, source snapshots and consumer slice bytes are preserved. Reconstructing the scientific comparison needs no private branch, original manifest, launch record or session artifact.",
   "maintenance_changes": [
     {
@@ -662,9 +662,19 @@
     },
     {
       "file": "REPORT.md",
-      "pointer": "retention paragraph and example commands",
-      "operation": "omit the hash clause; the example commands, and the path-rebasing entries above that name the input-tree PDF, refer to the delivered copy of the primary, which is not retained; the examined primary is the held PDF on the source card",
+      "pointer": "frozen-subject paragraph, retention paragraph and example commands",
+      "operation": "omit the primary, consumer-object and excerpt SHA-256 sentences, the hash clause and the retention sentence's statement that the primary is retained under artifacts/inputs/; byte counts, blob id, page list and slice intervals remain; the example commands, and the path-rebasing entries above that name the input-tree PDF, refer to the delivered copy of the primary, which is not retained; the examined primary is the held PDF on the source card",
       "new_value": "../../../../de_mol_2008_tag_systems_collatz.pdf"
+    },
+    {
+      "file": "SOURCE_MAP.md",
+      "pointer": "header and C path key",
+      "operation": "omit the primary and excerpt SHA-256 lines; the C path key names the retained excerpt file; subject commit, tree, page list and byte interval remain"
+    },
+    {
+      "file": "SOURCE_MAP.md",
+      "pointer": "row L03",
+      "operation": "replace the independent-hash clause with the statement that the retained PDF is the commissioned primary; verdict unchanged"
     }
   ],
   "omitted": [
@@ -674,11 +684,11 @@
   "files": [
     {
       "path": "REPORT.md",
-      "standing": "verbatim independent focused review"
+      "standing": "independent focused review; reviewer's text with digest sentences omitted"
     },
     {
       "path": "SOURCE_MAP.md",
-      "standing": "verbatim independent focused review"
+      "standing": "independent focused review; reviewer's text with digest sentences omitted"
     },
     {
       "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md",

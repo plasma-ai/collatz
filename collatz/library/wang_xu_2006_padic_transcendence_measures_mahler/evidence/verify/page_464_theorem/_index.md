@@ -26,11 +26,13 @@ comparison recorded in the report.
 The [original report](assets/REPORT.md.txt) identifies the misplaced
 outer exponent and omitted parameter restrictions and exponent definitions.
 The [original source map](assets/SOURCE_MAP.md.txt) records every selected
-input and reading surface. Both are the report and source map as the reviewer
-wrote them, findings theirs. Its phrase “refuted-as-stated” concerns fidelity
-of the recorded transcription, not the source theorem, a consumer claim or an
-inherited tier. Reported matches for the other selected hypotheses remain
-clause-level transcription findings only.
+input and reading surface. Both are the reviewer's documents, findings theirs;
+their per-file digests, the deployed operating-file inventory, the
+delivery-marker sentences and the reviewer's deployment identifier were taken
+out under convention 9. The report's phrase “refuted-as-stated” concerns
+fidelity of the recorded transcription, not the source theorem, a consumer
+claim or an inherited tier. Reported matches for the other selected hypotheses
+remain clause-level transcription findings only.
 
 The source card separately records the reported formula, domain, height,
 quantifier and locator corrections. They are author-recorded repairs with no
