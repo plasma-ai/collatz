@@ -1,7 +1,8 @@
 /-
-89.1 ATTACK stretch: qualitative GT6 census via a direct synchronized-image
-census.  This consumes only O3dFundamental (Core + Mathlib) and the staged
-probability-free binomial tail core, both as plain-namespace local modules.
+The qualitative GT(6) census, `GT6Census`, via a direct synchronized-image
+census.  This consumes only `O3dFundamental` (Core + Mathlib) and the
+probability-free binomial tail core `CensusCore`, both as plain-namespace local
+modules.
 -/
 import Collatz.SpinePotential.L683_GarciaTalFloor.O3dFundamental
 import Collatz.SpinePotential.L683_GarciaTalFloor.CensusCore
@@ -280,7 +281,7 @@ theorem o3d_collisionThreshold_scaled_le (N : ℕ) :
       ring
 
 /-- **The fixed qualitative target.**  The witness threshold is actually
-`J=0`; all constants are existential, as required by the pinned seed. -/
+`J=0`; all constants are existential, as `GT6Census` requires. -/
 theorem o3d_gt6Census : GT6Census := by
   refine ⟨o3dCensusConstant, o3dCensusRatio, 0,
     o3d_censusConstant_nonneg, o3d_censusRatio_nonneg,
@@ -307,7 +308,8 @@ theorem o3d_gt6Census : GT6Census := by
         ring
   exact hcast.trans (o3d_collisionThreshold_scaled_le j)
 
-/-- Full scratch composition through the pinned qualitative reduction. -/
+/-- Full composition through the qualitative reduction
+`garciaTalFloor_of_gt6Census`. -/
 theorem o3d_garciaTalFloor : GarciaTalFloor :=
   garciaTalFloor_of_gt6Census o3d_gt6Census
 

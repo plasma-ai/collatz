@@ -1,10 +1,9 @@
 /-
 Unboundedness and divergence of an actual orbit are the same thing.
 
-Scratch candidate for iteration 70.5 (CONVERGE seat).  Plain `Collatz`
-namespace: interface vocabulary, no claim surface.  The filed divergence
-chapters say "divergent positive T-orbit" and identify divergence with
-unboundedness in prose (the live L325(a) row: "a positive T-orbit is
+Plain `Collatz` namespace: interface vocabulary, no claim surface.  The filed
+divergence chapters say "divergent positive T-orbit" and identify divergence
+with unboundedness in prose (the live L325(a) row: "a positive T-orbit is
 unbounded iff x_k -> infinity").  The kernel modules render divergence as
 `Filter.Tendsto ... atTop`, which is a priori the stronger hypothesis.  This
 module proves the two renderings agree, for iterates of any `f : ℕ → ℕ`, so

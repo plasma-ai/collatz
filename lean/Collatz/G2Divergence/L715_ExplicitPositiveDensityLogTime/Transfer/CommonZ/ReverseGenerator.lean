@@ -17,14 +17,14 @@ and selection are recorded beside it. Original notices are preserved.
 
 
 /-!
-# Labelled reverse Common-Z generator
+# Labeled reverse Common-Z generator
 
 This file records the positive one-edge algebra needed by the fine-conductor
-`OCG` route.  The edge carrier is labelled: two histories which happen to
+`OCG` route.  The edge carrier is labeled: two histories which happen to
 visit the same natural number remain two different summands.  This is
 important for the literal A5 occupation law.
 
-The statements here do not match the labelled carrier to the A5 source
+The statements here do not match the labeled carrier to the A5 source
 mixture and do not prove the event-relative fine-conductor estimate.  They
 only isolate the exact favorable sign and its relative defect.
 -/
@@ -37,7 +37,7 @@ open scoped BigOperators
 
 noncomputable section
 
-/-- A labelled genuine reverse Syracuse edge.  Its affine equation says that
+/-- A labeled genuine reverse Syracuse edge.  Its affine equation says that
 `source` maps to `target` after stripping exactly `exponent` powers of two.
 No quotient by the natural-number value of either endpoint is taken. -/
 structure NDCommonZReverseEdge where
@@ -93,7 +93,7 @@ theorem ndCommonZEdge_source_eq_transport_add_defect
   ring
 
 
-/-- Every positive odd natural number supplies a canonical labelled reverse
+/-- Every positive odd natural number supplies a canonical labeled reverse
 edge to its actual Syracuse image. -/
 def ndCommonZActualReverseEdge (v : ℕ) (hv : 0 < v) :
     NDCommonZReverseEdge where

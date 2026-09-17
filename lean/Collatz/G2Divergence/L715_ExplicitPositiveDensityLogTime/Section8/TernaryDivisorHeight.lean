@@ -15,7 +15,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 
 
-/-! Preserve the actual ternary divisor in every labelled edge and
+/-! Preserve the actual ternary divisor in every labeled edge and
 physical interval. These bounds cover ALL histories, not just GOOD. -/
 
 namespace Collatz.L715.ND.PositiveDensity

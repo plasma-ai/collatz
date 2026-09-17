@@ -118,10 +118,13 @@ expressions are recorded in `native_proof_expression_adjustments`.
 Seventeen source comment blocks in ten files were rewritten or removed to
 describe what the selected excerpt actually retains: nine module overviews,
 three declaration docstrings and one section heading were rewritten; four
-orphan comment blocks or headings were removed. Other comments in the selected
-source excerpt remain unchanged. Original copyright and license notices remain
-verbatim. The file-specific adaptation headers are newly authored metadata,
-separate from these seventeen source edits.
+orphan comment blocks or headings were removed. A further 28 comment blocks
+in 18 files were changed only to replace the British spellings `labelled`,
+`colour` and `cancelling` with their American spellings; their text is
+otherwise unchanged. Other comments in the selected source excerpt remain
+unchanged. Original copyright and license notices remain verbatim. The
+file-specific adaptation headers are newly authored metadata, separate from
+these source edits.
 
 | Native support file | Source-comment adjustment |
 | --- | --- |
@@ -142,6 +145,34 @@ separate from these seventeen source edits.
 | [Mixing/Corollary63.lean](../Mixing/Corollary63.lean) | The module already contains many conditional smallness estimates; replace the historical global remain-open statement with its retained scope. |
 | [Mixing/Corollary63.lean](../Mixing/Corollary63.lean) | Describe the theorem inputs without presenting them as uncompleted project work. |
 | [Section8/PublicSourceInterface.lean](../Section8/PublicSourceInterface.lean) | Fix the missing space in the public mathematical overview. |
+| [Counting/RootDyadicCensus.lean](../Counting/RootDyadicCensus.lean) | Normalize `two-colour` to the American spelling `two-color`; no other change. |
+| [Counting/RootUniformGroupedCapacity.lean](../Counting/RootUniformGroupedCapacity.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Counting/Terminal/CapOneCompression.lean](../Counting/Terminal/CapOneCompression.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Counting/Terminal/CapOneCompression.lean](../Counting/Terminal/CapOneCompression.lean) | Normalize `LABELLED` to the American spelling `LABELED`; no other change. |
+| [Renewal/FreshEndpoint/Closeout.lean](../Renewal/FreshEndpoint/Closeout.lean) | Normalize `cancelling` to the American spelling `canceling`; no other change. |
+| [Section8/PolynomialGeometricTail.lean](../Section8/PolynomialGeometricTail.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Section8/TernaryDivisorHeight.lean](../Section8/TernaryDivisorHeight.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Time/WholeHistoryOrdinaryClock.lean](../Time/WholeHistoryOrdinaryClock.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Time/WholeHistoryOrdinaryClock.lean](../Time/WholeHistoryOrdinaryClock.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/BoundedOvershootPhysicalIncidence.lean](../Transfer/BoundedOvershootPhysicalIncidence.lean) | Normalize `Labelled` to the American spelling `Labeled`; no other change. |
+| [Transfer/CommonZ/BalancedChainFirstEntryEnergyNoRate.lean](../Transfer/CommonZ/BalancedChainFirstEntryEnergyNoRate.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/CommonZ/ReverseGenerator.lean](../Transfer/CommonZ/ReverseGenerator.lean) | Normalize `labelled` and `Labelled` to the American spellings `labeled` and `Labeled`; no other change. |
+| [Transfer/CommonZ/ReverseGenerator.lean](../Transfer/CommonZ/ReverseGenerator.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/CommonZ/ReverseGenerator.lean](../Transfer/CommonZ/ReverseGenerator.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/ReferenceMarkedPhysicalIncidence.lean](../Transfer/ReferenceMarkedPhysicalIncidence.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RegenerativeState.lean](../Transfer/RegenerativeState.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RegenerativeState.lean](../Transfer/RegenerativeState.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean](../Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean](../Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean) | Normalize `Labelled` to the American spelling `Labeled`; no other change. |
+| [Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean](../Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/GeometricSynchronizedIntervals.lean](../Transfer/RootSide/GeometricSynchronizedIntervals.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/KilledLiftHighExitPhysical.lean](../Transfer/RootSide/KilledLiftHighExitPhysical.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/UniformFloorPhysical.lean](../Transfer/RootSide/UniformFloorPhysical.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/UniformFloorPhysical.lean](../Transfer/RootSide/UniformFloorPhysical.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/UniformFloorTerminalSourceTariff.lean](../Transfer/RootSide/UniformFloorTerminalSourceTariff.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
+| [Transfer/RootSide/UniformFloorTerminalSourceTariff.lean](../Transfer/RootSide/UniformFloorTerminalSourceTariff.lean) | Normalize `Cancelling` to the American spelling `Canceling`; no other change. |
+| [Transfer/RootSide/UniformFloorTerminalSourceTariff.lean](../Transfer/RootSide/UniformFloorTerminalSourceTariff.lean) | Normalize `Cancelling` to the American spelling `Canceling`; no other change. |
+| [Transfer/RootSide/UniformFloorUnitChildState.lean](../Transfer/RootSide/UniformFloorUnitChildState.lean) | Normalize `labelled` to the American spelling `labeled`; no other change. |
 
 The original rights records are listed under
 `retained_original_rights_records` in the JSON record. [RIGHTS.md](RIGHTS.md),

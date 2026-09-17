@@ -2,8 +2,9 @@
 Plain kernel content for L393(a)+(b), definitions and the ratio dichotomy.
 
 This is intentionally not a `Collatz.L393` claim surface: clauses (c) and (d)
-of the filed statement are outside the Phase-1 target.  The declarations below
-render the two axes of clauses (a)+(b) over odd-point real coordinates.
+of the filed statement are not rendered here, so a `Collatz.L393` triple would
+not match the filed row.  The declarations below render the two axes of
+clauses (a)+(b) over odd-point real coordinates.
 -/
 import Mathlib
 

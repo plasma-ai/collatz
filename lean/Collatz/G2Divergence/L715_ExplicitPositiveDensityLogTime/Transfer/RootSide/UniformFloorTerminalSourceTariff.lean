@@ -28,7 +28,7 @@ division-free bounds
 3^b * source <= 2^(K+1) * 4^b * parent.
 ```
 
-This file transports those inequalities through the complete labelled
+This file transports those inequalities through the complete labeled
 unit-prefix plus killed terminal edge.  The resulting floor and overshoot
 tariffs are kept explicit so that the public-count consumer can be tested at
 its actual scale.  No source-history label, terminal predicate, Common-Z
@@ -43,7 +43,7 @@ noncomputable section
 
 /-! ## The exact one-edge prescribed-floor shell -/
 
-/-- Cancelling the common symmetric shift from the lower physical-shell
+/-- Canceling the common symmetric shift from the lower physical-shell
 inequality leaves the exact central source scale. -/
 theorem
     ndGeom2PredictableRootSideUniformFloorIncidence_fourPow_mul_root_le_four_mul_threePow_mul_source
@@ -72,7 +72,7 @@ theorem
       hshell.1
   exact Nat.le_of_mul_le_mul_left hscaled (by positivity : 0 < 2 ^ r)
 
-/-- Cancelling the same common shift from the upper physical-shell
+/-- Canceling the same common shift from the upper physical-shell
 inequality retains the literal overshoot cap and no further scale loss. -/
 theorem
     ndGeom2PredictableRootSideUniformFloorIncidence_threePow_mul_source_le_twoPow_capSucc_mul_fourPow_mul_root

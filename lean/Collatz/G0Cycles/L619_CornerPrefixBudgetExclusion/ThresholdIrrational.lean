@@ -4,17 +4,17 @@ The row-461 non-integrality mechanism for the corner threshold.
 Row 461 routes its strict `T > t0` through "t0 <= T is the certified floor and T
 is not an integer (Delta == 2 mod 3 since A is odd, so gcd(Delta, 3) = 1;
 Delta == 7 mod 8 since K is even and A >= 3, so Delta > 1; hence Delta does not
-divide 3^K)".  Stage 1's certificate reaches strictness directly, so this module
-records the FILED mechanism rather than repairing a missing dependency: the two
-residue theorems already in `CornerFloorCertificate` are carried the rest of the
-way to `Delta ∤ 3^K` and to the non-integrality of `3^K/Delta`.
+divide 3^K)".  The certificate in `CornerFloorCertificate` reaches strictness
+directly, so this module records the FILED mechanism rather than repairing a
+missing dependency: the two residue theorems already in `CornerFloorCertificate`
+are carried the rest of the way to `Delta ∤ 3^K` and to the non-integrality of
+`3^K/Delta`.
 
-Representation warning, established by experiment at this seat: introducing a
-`def` for the natural `2^cornerA - 3^cornerK` makes the kernel evaluate the
-generated equation lemma and dies with `deep recursion detected`.  This is the
-same trap the stage-1 attack recorded for the natural-subtraction route, and it
-is why the filed natural delta appears here only as an inline term while the
-rational twin `cornerDelta` carries the arithmetic.
+Representation warning: introducing a `def` for the natural
+`2^cornerA - 3^cornerK` makes the kernel evaluate the generated equation lemma
+and dies with `deep recursion detected`, which is why the filed natural delta
+appears here only as an inline term while the rational twin `cornerDelta`
+carries the arithmetic.
 
 Plain declarations only: no claim surface, no pin, no tier assertion.
 -/
@@ -76,9 +76,9 @@ theorem cornerNatDelta_not_dvd_three_pow :
   omega
 
 /-- **The corner threshold is not an integer.**  With the certified floor
-`t0 ≤ T` this is the row's stated route to strict `t0 < T`; the stage-1
-certificate `cornerT0_lt_threshold` reaches the same strictness directly, so the
-two routes agree. -/
+`t0 ≤ T` this is the row's stated route to strict `t0 < T`; the certificate
+`cornerT0_lt_threshold` in `CornerFloorCertificate` reaches the same strictness
+directly, so the two routes agree. -/
 theorem cornerThreshold_ne_natCast (m : ℕ) : cornerThreshold ≠ (m : ℚ) := by
   intro hm
   have hne : cornerDelta ≠ 0 := ne_of_gt cornerDelta_pos

@@ -1,13 +1,13 @@
 /-
 The landed L581-PI core, instantiated on actual positive shortcut-`T` orbits.
 
-Scratch candidate for iteration 70.5 (CONVERGE seat).  Plain `Collatz`
-namespace, zero claim surface.  The filed L581 row's setting is a "positive
-shortcut orbit T(x) = (3x+1)/2 (x odd), x/2 (x even)"; the landed PI core
-consumes an abstract integer sequence with `hpos : ∀ n, 1 ≤ x n` and
-`hT : ∀ n, x (n+1) = TInt 3 1 (x n)`, plus non-eventual-periodicity.  This
-module discharges those three premises from an actual divergent positive
-orbit of `collatzT`, leaving only the cell-local cofinal-tameness input.
+Plain `Collatz` namespace, zero claim surface.  The filed L581 row's setting
+is a "positive shortcut orbit T(x) = (3x+1)/2 (x odd), x/2 (x even)"; the
+landed PI core consumes an abstract integer sequence with
+`hpos : ∀ n, 1 ≤ x n` and `hT : ∀ n, x (n+1) = TInt 3 1 (x n)`, plus
+non-eventual-periodicity.  This module discharges those three premises from
+an actual divergent positive orbit of `collatzT`, leaving only the cell-local
+cofinal-tameness input.
 -/
 import Collatz.G2Divergence.OrbitDivergence
 import Collatz.G2Divergence.L581_SupercriticalCountEscape.GlobalCapDischarge

@@ -1,5 +1,5 @@
 /-
-Optional stage-1 stretch: instantiate the abstract tail minimum on an actual
+The corner cap: instantiate the abstract tail minimum on an actual
 shortcut-orbit suffix and assemble the safe rational `k <= 122` cap.
 -/
 import Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.CornerFloorCertificate
@@ -221,7 +221,7 @@ theorem corner_envelope_lt_cap {x k : ℕ}
     field_simp [ht0]
   linarith
 
-/-- The optional stage-1 cap, in the filed orbit-sum vocabulary.  The row's
+/-- The `k ≤ 122` corner cap, in the filed orbit-sum vocabulary.  The row's
 lower bound `2 <= k`, oddness of `x`, and minimality are not used. -/
 theorem prefixBudget_lt_corner_cap {x k : ℕ}
     (hx : x ≤ cornerXstar)

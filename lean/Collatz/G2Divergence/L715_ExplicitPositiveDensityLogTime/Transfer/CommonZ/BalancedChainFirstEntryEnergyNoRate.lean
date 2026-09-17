@@ -201,7 +201,7 @@ theorem ndBalancedTotal_le_two_mul (j : ℕ) :
 /-! ## The genuine common-emission counterpacket -/
 
 
-/-! ## Exact labelled aggregation and literal suffix denominator -/
+/-! ## Exact labeled aggregation and literal suffix denominator -/
 
 
 end

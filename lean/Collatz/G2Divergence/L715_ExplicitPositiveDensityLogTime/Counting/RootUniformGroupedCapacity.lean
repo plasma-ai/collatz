@@ -394,7 +394,7 @@ def forwardRootGroupHistogram
     (fun z => ((U.forwardIterate cap n).state.root z : ZMod (3 ^ q)) = y),
       (U.forwardIterate cap n).state.outerWeight z
 
-/-- **ROOT-UNIFORM GROUP CAPACITY.** The actual fully labelled histogram
+/-- **ROOT-UNIFORM GROUP CAPACITY.** The actual fully labeled histogram
 at fixed owner/depth/valuation pays no factor of the owner's numerical root. -/
 theorem threePow_mul_forwardRootGroupHistogram_le_rootUniform
     (U : NDGeom2ShiftedWideSymmetricRootSideUniformFloorState)

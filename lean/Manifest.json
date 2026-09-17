@@ -11,7 +11,6 @@
   "Collatz.Core.Maps",
   "Collatz.Core.Orbits",
   "Collatz.Core.ParityVec",
-  "Collatz.G2Divergence.L393ActualOrbits",
   "Collatz.G2Divergence.L581OrbitInstance",
   "Collatz.G2Divergence.OddPointExtraction",
   "Collatz.G2Divergence.OddPointFullOrbit",

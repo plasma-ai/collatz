@@ -18,7 +18,7 @@ and selection are recorded beside it. Original notices are preserved.
 /-!
 # Physical incidences for root-side shifted-wide stopping
 
-This file places the root-side rate on a finite labelled carrier.  One atom
+This file places the root-side rate on a finite labeled carrier.  One atom
 retains its outer label, actual least-crossing depth, root-side stopping word,
 chronological reversed word, exact compensated Common-Z weight, and decoded
 odd Syracuse source.  Finite Fubini is performed before any source image, so
@@ -89,7 +89,7 @@ theorem
       rootSide hlen hweight).symm⟩
 
 
-/-! ## Labelled one-copy incidence -/
+/-! ## Labeled one-copy incidence -/
 
 abbrev NDGeom2ShiftedWideSymmetricRootSideBoundedOvershootWord
     (root b a K : ℕ)
@@ -260,7 +260,7 @@ noncomputable def ndGeom2PredictableRootSideBoundedOvershootIncidenceMass
       Label root base shift K,
     ndGeom2PredictableRootSideBoundedOvershootIncidenceWeight outerWeight z
 
-/-! ## Exact labelled finite Fubini -/
+/-! ## Exact labeled finite Fubini -/
 
 set_option maxHeartbeats 3000000 in
 

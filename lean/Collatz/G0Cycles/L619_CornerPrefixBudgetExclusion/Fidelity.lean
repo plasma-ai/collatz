@@ -99,7 +99,7 @@ example (x k : ℕ) :
 /-! ## Whole-statement transcription -/
 
 /-- WHOLE-STATEMENT PIN, transcribed from row 461 in primitive connector
-vocabulary.  It keeps the row's full hypotheses even where the stage-1 core
+vocabulary.  It keeps the row's full hypotheses even where the core modules
 proved a strengthening with fewer hypotheses. -/
 example :
     ((∀ x k : ℕ,
@@ -265,7 +265,7 @@ SCOPE NOTES (not extra mathematical conjuncts):
 * The separate word-descent branch `2^k > 3^f` and the open L588 extension
   are absent.
 * The finite demo's tighter printed brackets are not the kernel certificate;
-  the claim uses the symbolic strict sandwich proved in the stage-1 core.
+  the claim uses the symbolic strict sandwich proved in the core modules.
 -/
 
 /-- PACKAGED-SURFACE PIN. -/

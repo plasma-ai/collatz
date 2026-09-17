@@ -1,5 +1,5 @@
 /-
-Stage-1 kernel vocabulary for the filed L325 divergence-closure package.
+Kernel vocabulary for the filed L325 divergence-closure package.
 
 All declarations deliberately live in the plain `Collatz` namespace.  This
 module introduces no claim surface.

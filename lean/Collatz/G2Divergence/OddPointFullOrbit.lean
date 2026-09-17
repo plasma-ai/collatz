@@ -2,13 +2,12 @@
 Full-orbit reciprocal mass of an actual shortcut-`T` orbit, reduced to its
 odd-point mass.
 
-Scratch candidate for iteration 70.5 (CONVERGE seat).  Plain `Collatz`
-namespace throughout: this is interface vocabulary for the L683 assembly, not
-a claim surface.  It proves no summability estimate — it proves that the two
-conjuncts of the filed L683 sentence ("convergent reciprocal sum over its odd
-points ... and in fact the full actual-orbit reciprocal sum converges") are
-equivalent for every positive start, so the second is a corollary of the
-first however the odd-point estimate lands.
+Plain `Collatz` namespace throughout: interface vocabulary consumed by the
+L325 package, not a claim surface.  It proves no summability estimate — it
+proves that the two conjuncts of the filed L683 sentence ("convergent
+reciprocal sum over its odd points ... and in fact the full actual-orbit
+reciprocal sum converges") are equivalent for every positive start, so the
+second is a corollary of the first.
 -/
 import Collatz.G2Divergence.OddPointExtraction
 

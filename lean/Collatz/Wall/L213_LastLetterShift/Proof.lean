@@ -9,7 +9,7 @@ plus the order fact `3^(r+1) | 4^k - 1 -> 3^r | k`, proved by
 induction on r through the 3-exact factorization of `4^(3^r) - 1`
 (Common's `exists_exact` supplies the exact 3-valuation) and the
 binomial truncation `(1 + a)^m = 1 + m a + a^2 C`. Canonicity reduces
-preservation to `3^r | 2^Delta + 1` by cancelling the unit `2^E`
+preservation to `3^r | 2^Delta + 1` by canceling the unit `2^E`
 (instantiating the classwise quantifier at (E, rho, c) = (0, 1, +1))
 and lands in Lemma L(i)'s progression. Theorem S runs the Shift.lean
 engine (`towerOK_lastMod_iff` + `delta_pow_neg`) chain-level; value

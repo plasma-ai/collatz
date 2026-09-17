@@ -1,7 +1,7 @@
 /-
-Row-461-verbatim readings of the L619 stage-1 core.
+Row-461-verbatim readings of the L619 core modules.
 
-The stage-1 modules prove each piece of row 461 with the SMALLEST hypothesis set
+The core modules prove each piece of row 461 with the SMALLEST hypothesis set
 that carries it, which is a strengthening but makes the row's own sentence hard
 to read off.  This module states the row's sentences with the row's own
 hypothesis sets, so a statement-fidelity auditor can compare a single
@@ -57,7 +57,7 @@ theorem row461_clause_i {x k : ℕ}
     prefixState_integer_cap hhigh hk122 hcl hcount⟩
 
 /-- **The row's "equivalently".**  Row 461 states the cap as
-`B_k < (D+1)/t0, equivalently b·t0 < (D+1)·3^f`.  The stage-1 core proves each
+`B_k < (D+1)/t0, equivalently b·t0 < (D+1)·3^f`.  The core modules prove each
 side; the row asserts they are the same statement, so the equivalence is proved
 here.  Unconditional: it is pure algebra on the state/sum binding. -/
 theorem prefixBudget_lt_cap_iff_integer_cap (x k : ℕ) :
@@ -104,7 +104,7 @@ theorem row461_clause_ii {Γ : Finset ℕ} (hΓ : IsCycle collatzT Γ)
   exact ⟨by omega, h⟩
 
 -- Equality `b·t0 = (D+1)·3^f` is deliberately not excluded: `hstrict` above is
--- the strict inequality, and no declaration in this file or in the stage-1 core
+-- the strict inequality, and no declaration in this file or in the core modules
 -- derives a contradiction from the equality case.
 
 end Collatz.CornerPrefixBudget

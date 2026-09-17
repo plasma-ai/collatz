@@ -139,7 +139,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 The signed high/low theorem leaves one literal high killed-child term.  This
 file does not estimate that term probabilistically.  Instead it identifies
-its exact labelled physical incidences and charges them to their distinct
+its exact labeled physical incidences and charges them to their distinct
 odd Syracuse source image.
 
 The only all-depth rigidity used below is dynamical: if a retained root later

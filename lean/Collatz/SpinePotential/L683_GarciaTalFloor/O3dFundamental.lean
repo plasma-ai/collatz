@@ -1,9 +1,13 @@
 /-
-O3.d scratch formalization: Garcia--Tal Fundamental Lemma 3 specialized to
-the shortcut Collatz map.  Plain namespace, Core + Mathlib only.
+Garcia--Tal Fundamental Lemma 3 specialized to the shortcut Collatz map: the
+collision census behind L683.  Plain namespace, Core + Mathlib only.
 
-The paper-line correspondence and its two repairs are recorded in
-o3d_obligation_map.md beside this file.
+The section headers below carry the correspondence to the paper's lemmas.
+Three places depart from the paper and say so where they occur: the interval
+anchor `z = (x-1)/β` may be zero (the `z₁ = 0` repair), translated residuals
+keep their witnesses in the original window `W` (both repairs are named in the
+docstring of `o3d_fundamentalLemma3`), and a direct image census replaces the
+paper's drop split.
 -/
 import Collatz.Core
 import Mathlib.Combinatorics.Pigeonhole
@@ -138,7 +142,7 @@ theorem o3d_interval_residual_dichotomy
 
 /-! ## The two pigeonholes -/
 
-/-- First pigeonhole: one of two colours contains more than `L` points. -/
+/-- First pigeonhole: one of two colors contains more than `L` points. -/
 theorem o3d_two_colour_pigeonhole
     (W : Finset ℕ) (side : ℕ → Bool) (L : ℕ)
     (hlarge : 2 * L < W.card) :
@@ -250,8 +254,8 @@ theorem o3d_exists_large_oddSteps_fiber
 
 /-! ## Fundamental Lemma 3 -/
 
-/-- The exact Proposition-2 interface consumed by the geometric lemma.
-O3.a--c will discharge it from the exceptional-set census. -/
+/-- The exact Proposition-2 interface consumed by the geometric lemma.  The
+direct image census below discharges it (`o3d_collisionCore_two_pow`). -/
 def O3dCollisionCore (k N Q : ℕ) : Prop :=
   ∀ B : Finset ℕ,
     (∀ s ∈ B, 1 ≤ s ∧ s ≤ k) →
@@ -307,8 +311,9 @@ theorem o3d_fundamentalLemma3
     o3d_collatzT_collision_transport hsimage hcount
   exact ⟨r₁, hr₁W, r₂, hr₂W, hrne, hrimage⟩
 
-/-- Raw synchronized-collision form, definitionally consumable by the seed's
-`SynchronouslyCollides` vocabulary (`∃ r, f^[r] a = f^[r] b`). -/
+/-- Raw synchronized-collision form, definitionally consumable by the
+`SynchronouslyCollides` vocabulary of `QualitativeTarget.lean`
+(`∃ r, f^[r] a = f^[r] b`). -/
 theorem o3d_fundamentalLemma3_synchronized
     (W : Finset ℕ) (x k N Q : ℕ)
     (hx : 0 < x)
@@ -322,7 +327,7 @@ theorem o3d_fundamentalLemma3_synchronized
     o3d_fundamentalLemma3 W x k N Q hx hbeta hW hlarge collisionCore
   exact ⟨r₁, hr₁, r₂, hr₂, hrne, N, hsync⟩
 
-/-! ## Stretch: parity word to residue injection (O3.a remainder) -/
+/-! ## Parity word to residue injection -/
 
 /-- The deterministic affine carry attached to the first `N` parity bits. -/
 def o3dCarry (n : ℕ) : ℕ → ℕ
@@ -331,7 +336,7 @@ def o3dCarry (n : ℕ) : ℕ → ℕ
       if parityVec n N = 0 then o3dCarry n N
       else 3 * o3dCarry n N + 2 ^ N
 
-/-- Deterministic version of the staged affine/carry identity. -/
+/-- Deterministic version of the affine/carry identity. -/
 theorem o3d_two_pow_mul_iterate_eq (n N : ℕ) :
     2 ^ N * collatzT^[N] n =
       3 ^ oddSteps n N * n + o3dCarry n N := by
@@ -472,7 +477,7 @@ theorem o3d_oddPositions_injOn_Icc (N : ℕ) :
       omega
     · rfl
 
-/-- Full O3.a parity-word/residue bijection, with the residue-zero class
+/-- The full parity-word/residue bijection, with the residue-zero class
 represented by the right endpoint `2^N`. -/
 theorem o3d_oddPositions_bijOn_Icc (N : ℕ) :
     Set.BijOn (fun n => o3dOddPositions n N)
@@ -515,7 +520,7 @@ theorem o3d_card_highParityWords (N : ℕ) :
 def o3dHighParityStarts (N : ℕ) : Finset ℕ :=
   (Finset.Icc 1 (2 ^ N)).filter fun n => 11 * N ≤ 20 * oddSteps n N
 
-/-- O3.a counting consequence: high-parity starts inject into high-weight
+/-- Counting consequence: high-parity starts inject into high-weight
 binary words, hence are bounded by the binomial tail. -/
 theorem o3d_card_highParityStarts_le (N : ℕ) :
     (o3dHighParityStarts N).card ≤
@@ -546,7 +551,7 @@ theorem o3d_card_highParityStarts_le (N : ℕ) :
     _ = ∑ q ∈ Finset.range (N + 1) with 11 * N ≤ 20 * q, N.choose q :=
       o3d_card_highParityWords N
 
-/-! ## Stretch: a direct image census, bypassing the paper's drop split
+/-! ## A direct image census, bypassing the paper's drop split
 
 For the collision pigeonhole one does not need to estimate the paper's
 exceptional set `g(k)` itself.  On `[1,2^N]`, every low-odd-count start has
@@ -732,8 +737,8 @@ theorem o3d_collisionCore_two_pow (N : ℕ) :
 
 /-- Finitary dyadic census obtained by feeding the direct collision core into
 the repaired Fundamental Lemma.  Its collision-freeness predicate is written
-in the raw form byte-identical in meaning to the seed's
-`SynchronouslyCollides` definition. -/
+in the raw form, definitionally equal to `QualitativeTarget.lean`'s
+`SynchronouslyCollides`. -/
 theorem o3d_dyadic_card_le
     (S : Set ℕ)
     (hfree : S.Pairwise (fun x y =>

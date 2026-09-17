@@ -117,7 +117,7 @@ theorem rootSidePhysicalBlock_log_source_growth
 namespace NDGeom2ShiftedWideSymmetricRootSideUniformFloorState
 
 /-- Sum of packet floors, including the appended terminal packet. This is
-indexed by the same seed-side recursion as the full labelled physical path. -/
+indexed by the same seed-side recursion as the full labeled physical path. -/
 def fullClockFloorSum (U : NDGeom2ShiftedWideSymmetricRootSideUniformFloorState)
     (cap : ℕ → ℕ) : ℕ → ℕ
   | 0 => U.floor
@@ -259,7 +259,7 @@ theorem fullTerminalPath_log_source_ge_floorSum
     show (0 : ℝ) ≤ B by positivity]
 
 
-/-- All odd preterminal states in every full labelled terminal history obey
+/-- All odd preterminal states in every full labeled terminal history obey
 the same lower bound. Arbitrary caps, native shifts and all source digits remain. -/
 theorem fullTerminalPath_history_floor_4096
     (U : NDGeom2ShiftedWideSymmetricRootSideUniformFloorState)

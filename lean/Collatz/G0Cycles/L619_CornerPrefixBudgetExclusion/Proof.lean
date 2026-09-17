@@ -2,9 +2,9 @@
 Collatz/G0Cycles/L619_CornerPrefixBudgetExclusion/Proof.lean
 -- kernel proof of L619 (corner-prefix budget exclusion).
 
-The proof only assembles the plain stage-1 declarations.  In particular it
-does not enter any other `Collatz.L<m>` namespace, and the class-exclusion
-part consumes closure rather than cycle minimality.
+The proof only assembles the plain-namespace `CornerPrefixBudget` declarations.
+In particular it does not enter any other `Collatz.L<m>` namespace, and the
+class-exclusion part consumes closure rather than cycle minimality.
 -/
 import Collatz.G0Cycles.L619_CornerPrefixBudgetExclusion.Statement
 

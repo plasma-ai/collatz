@@ -2,7 +2,7 @@
 Collatz/G2Divergence/L325_DivcloseEquivalencePackage/Proof.lean
 -- kernel proof of L325 (DIV-CLOSE equivalence package).
 
-This file only assembles the plain stage-1 package.  It reaches no other
+This file only assembles the plain-namespace package.  It reaches no other
 `Collatz.L<m>` namespace.
 -/
 import Collatz.G2Divergence.L325_DivcloseEquivalencePackage.Statement

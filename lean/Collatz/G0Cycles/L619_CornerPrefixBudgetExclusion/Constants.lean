@@ -1,9 +1,9 @@
 /-
 Plain-namespace constants for the L619 corner-prefix budget core.
 
-This is intentionally not a `Collatz.L619` claim surface: iteration 70.7 lands
-only reusable kernel content.  The rigid statement/proof/fidelity triple is a
-separate stage.
+This is intentionally not a `Collatz.L619` claim surface: the module holds only
+reusable kernel content, the constants that the `CornerPrefixBudget` core
+modules and the L619 statement/proof/fidelity triple consume.
 -/
 import Collatz.Core
 import Mathlib.Tactic

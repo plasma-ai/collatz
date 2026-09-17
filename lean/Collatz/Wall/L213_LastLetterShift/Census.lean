@@ -9,10 +9,10 @@ computes rho) plus the enumerator's soundness half (`comps_sound`;
 its completeness is Reflection's `comps_complete`). `highChk` is the
 Bool twin of "the (r, E, -1) class is realized and HIGH", bridged
 both ways (`high_of_highChk`, `not_high_of_highChk`), and the single
-kernel sweep `highChk_eval` walks all 6195 in-cap words per scan
-(precheck: the exact-arithmetic mirror in tools-side scratch verified
-the sweep, the plus-cap, and the bar values before this file was
-written).
+kernel sweep `highChk_eval` walks all 6195 in-cap words per scan. The
+card's evidence runner (`evidence/main.py`, full mode) finds the same
+nine high classes and checks the +1 positivity cap in exact integer
+arithmetic.
 -/
 import Collatz.Wall.L213_LastLetterShift.Statement
 import Collatz.Wall.L224_C2bTheoremR6.Reflection

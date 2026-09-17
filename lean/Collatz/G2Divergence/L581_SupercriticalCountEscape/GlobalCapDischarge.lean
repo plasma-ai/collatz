@@ -1,5 +1,5 @@
 /-
-Scratch candidate for the L326 global-cap discharge.
+The L326 global-cap discharge for the L581-PI core.
 
 This module is deliberately plain namespace content: it renders only L326's
 GLOBAL CAP sentence and composes the already-landed L581-PI bridge.  It creates

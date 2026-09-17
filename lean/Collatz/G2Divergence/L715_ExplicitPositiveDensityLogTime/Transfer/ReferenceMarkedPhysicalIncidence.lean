@@ -124,7 +124,7 @@ theorem referencePrefixTransportAt_apply_physical_source
     referenceWordTransport_apply_physical_source _ rfl hAff,
     Tao.taoZModThreeProjection_natCast]
 
-/-- The all-digit formula specializes to the fully labelled unit-child
+/-- The all-digit formula specializes to the fully labeled unit-child
 carrier with its original atom, source and history untouched. -/
 theorem referencePrefixTransportAt_apply_unitIncidence
     {Label : Type*} {Labels : Finset Label} {root : Label → ℕ} {b a K : ℕ}

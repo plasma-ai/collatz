@@ -163,7 +163,7 @@ affine socket then puts the emitted source in the division-free band
 These bands cannot contain the same source at three strictly increasing
 bases: the first and third bases differ by at least two, while a two-base
 jump already separates the bands.  This is the deterministic arithmetic
-behind a two-colour physical census.  It preserves the original q=1 label,
+behind a two-color physical census.  It preserves the original q=1 label,
 root, word and depth; it neither quotients historical labels nor changes the
 event denominator.
 

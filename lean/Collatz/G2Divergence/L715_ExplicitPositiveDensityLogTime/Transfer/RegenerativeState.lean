@@ -21,7 +21,7 @@ and selection are recorded beside it. Original notices are preserved.
 # An all-depth shifted symmetric regenerative state
 
 This file iterates one *central shifted symmetric* bounded-overshoot packet
-on a finite labelled carrier.  The next label is the complete physical
+on a finite labeled carrier.  The next label is the complete physical
 incidence, so the parent label, shift, least chronological hit, and valuation
 word remain present at every generation.  The next outer weight is literally
 the parent weight times the selected Common-Z atom.
@@ -75,7 +75,7 @@ theorem NDGeom2ShiftedWideSymmetricRegenerativeState.rootLower
   exact (rootDyadicBase_bounds (Odd.pos (S.root_odd i))).1
 
 
-/-- Literal outer denominator of the current fully labelled generation. -/
+/-- Literal outer denominator of the current fully labeled generation. -/
 noncomputable def NDGeom2ShiftedWideSymmetricRegenerativeState.denominator
     (S : NDGeom2ShiftedWideSymmetricRegenerativeState) : ℝ := by
   letI := S.labelFintype

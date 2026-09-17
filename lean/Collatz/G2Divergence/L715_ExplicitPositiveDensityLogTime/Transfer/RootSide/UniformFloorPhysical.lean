@@ -16,7 +16,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 
 /-!
-# A common floor for labelled root-side physical packets
+# A common floor for labeled root-side physical packets
 
 The existing root-side regenerative state runs a separate shifted packet at
 the root-derived base of every label.  For an all-depth argument it is more
@@ -31,7 +31,7 @@ then shows that this same edge preserves every target clock with coefficient
 at least `250`.
 
 Thus a common floor may grow geometrically independently of the spread of
-actual labelled roots.  This is a deterministic physical adapter only.  It
+actual labeled roots.  This is a deterministic physical adapter only.  It
 does not assert retained unit-child mass, a coarse anti-spike estimate,
 terminal covariance control, or a positive-density conclusion.
 -/
@@ -356,7 +356,7 @@ private theorem uniformFloorPhysicalEdgeSource_mem_same_target
 
 /-- **COMMON-FLOOR CLOCK PRESERVATION.**
 
-Every literal decoded source remains in the same target set as its labelled
+Every literal decoded source remains in the same target set as its labeled
 parent, even though the packet runs at the common floor `b` rather than at the
 parent's larger actual base. -/
 theorem

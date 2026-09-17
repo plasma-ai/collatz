@@ -464,7 +464,7 @@ theorem
 
 /-! ## The all-depth common-floor state -/
 
-/-- A root-derived labelled state together with one floor shared by every
+/-- A root-derived labeled state together with one floor shared by every
 label. -/
 structure NDGeom2ShiftedWideSymmetricRootSideUniformFloorState where
   state : NDGeom2ShiftedWideSymmetricRegenerativeState

@@ -162,7 +162,7 @@ def ndGeom2ShiftedWideSymmetricBoundedOvershootWordCutoff
   2 * b + ndBalancedTotal (s - b) + a + K + 1
 
 
-/-! ## Labelled finite incidence -/
+/-! ## Labeled finite incidence -/
 
 
 abbrev NDGeom2ShiftedWideSymmetricBoundedOvershootDepth (b : ℕ) :=

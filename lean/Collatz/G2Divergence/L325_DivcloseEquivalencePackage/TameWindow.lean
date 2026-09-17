@@ -1,6 +1,6 @@
 /-
-Filed L325 clause (e): the self-contained DIV-CLOSE form, as a stage-1 kernel
-core.
+Filed L325 clause (e): the self-contained DIV-CLOSE form, as plain-namespace
+kernel content.
 
 Filed text:
   "(e) DIV-CLOSE, self-contained form: on the T-clock write, for s_0 < k,

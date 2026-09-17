@@ -1202,13 +1202,14 @@
     ]
   },
   "retained_source_comment_edits": {
-    "file_count": 10,
-    "edit_count": 17,
+    "file_count": 27,
+    "edit_count": 45,
     "categories": {
       "module_overviews_rewritten": 9,
       "declaration_docstrings_rewritten": 3,
       "section_headings_rewritten": 1,
-      "orphan_comments_or_headings_removed": 4
+      "orphan_comments_or_headings_removed": 4,
+      "spelling_normalized": 28
     },
     "text_convention": "Exact retained source comment blocks replaced or removed; an empty after value means removal. Added common adaptation headers are separate metadata, not upstream comments.",
     "edits": [
@@ -1347,6 +1348,230 @@
         "before": "/-!\n# Explicit positive-density Collatz convergence\n\nFor the ordinary Collatz map, a fixed positive rational fraction of all positive\nintegers below every sufficiently large cutoff reaches one within10.46 times\nthe natural logarithm of the starting value. Both the fraction and cutoff are\nspecified by finite arithmetic expressions. Their sizes are not practical.\nThis is not the assertion that every positive integer reaches one.\n-/",
         "after": "/-!\n# Explicit positive-density Collatz convergence\n\nFor the ordinary Collatz map, a fixed positive rational fraction of all positive\nintegers below every sufficiently large cutoff reaches one within 10.46 times\nthe natural logarithm of the starting value. Both the fraction and cutoff are\nspecified by finite arithmetic expressions. Their sizes are not practical.\nThis is not the assertion that every positive integer reaches one.\n-/",
         "reason": "Fix the missing space in the public mathematical overview."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.A5HistoricalAdjacentCylinderQOneRootDyadicPhysicalCensus",
+        "source_path": "Erdos1135/ND/PositiveDensity/A5HistoricalAdjacentCylinderQOneRootDyadicPhysicalCensus.lean",
+        "native_path": "Counting/RootDyadicCensus.lean",
+        "before": "/-!\n# Root-derived dyadic bases and a two-band physical source census\n\nThe dense q=1 reference scheduler normally receives an ambient stage base.\nThat leaves its endpoint-room premise and the multiplicity of a physical\nemitted source as separate obligations.  Here the base is instead a\ndeterministic function of the unchanged retained root:\n\n```text\nb(u) = (Nat.log 2 u) / 4.\n```\n\nThe resulting root lies in `[16^b,16^(b+1))`.  At every selected depth and\nfor `b >= 9`, this makes the physical room premise automatic.  The existing\naffine socket then puts the emitted source in the division-free band\n\n```text\n64^b <= 2*3^b*N,      3^b*N < 32*64^b.\n```\n\nThese bands cannot contain the same source at three strictly increasing\nbases: the first and third bases differ by at least two, while a two-base\njump already separates the bands.  This is the deterministic arithmetic\nbehind a two-colour physical census.  It preserves the original q=1 label,\nroot, word and depth; it neither quotients historical labels nor changes the\nevent denominator.\n\nThis file is only the geometric/count-side provider.  In particular it does\nnot cancel endpoint weights.  A later analytic lower bound must retain the\nliteral sum\n`sum_b E_b * (D_b^unit * L_m (D_b^unit / A_b) - A_b * delta_b)`.\n-/",
+        "after": "/-!\n# Root-derived dyadic bases and a two-band physical source census\n\nThe dense q=1 reference scheduler normally receives an ambient stage base.\nThat leaves its endpoint-room premise and the multiplicity of a physical\nemitted source as separate obligations.  Here the base is instead a\ndeterministic function of the unchanged retained root:\n\n```text\nb(u) = (Nat.log 2 u) / 4.\n```\n\nThe resulting root lies in `[16^b,16^(b+1))`.  At every selected depth and\nfor `b >= 9`, this makes the physical room premise automatic.  The existing\naffine socket then puts the emitted source in the division-free band\n\n```text\n64^b <= 2*3^b*N,      3^b*N < 32*64^b.\n```\n\nThese bands cannot contain the same source at three strictly increasing\nbases: the first and third bases differ by at least two, while a two-base\njump already separates the bands.  This is the deterministic arithmetic\nbehind a two-color physical census.  It preserves the original q=1 label,\nroot, word and depth; it neither quotients historical labels nor changes the\nevent denominator.\n\nThis file is only the geometric/count-side provider.  In particular it does\nnot cancel endpoint weights.  A later analytic lower bound must retain the\nliteral sum\n`sum_b E_b * (D_b^unit * L_m (D_b^unit / A_b) - A_b * delta_b)`.\n-/",
+        "reason": "Normalize `two-colour` to the American spelling `two-color`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootUniformGroupedCapacity",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootUniformGroupedCapacity.lean",
+        "native_path": "Counting/RootUniformGroupedCapacity.lean",
+        "before": "/-- **ROOT-UNIFORM GROUP CAPACITY.** The actual fully labelled histogram\nat fixed owner/depth/valuation pays no factor of the owner's numerical root. -/",
+        "after": "/-- **ROOT-UNIFORM GROUP CAPACITY.** The actual fully labeled histogram\nat fixed owner/depth/valuation pays no factor of the owner's numerical root. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalCapOneCompression",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalCapOneCompression.lean",
+        "native_path": "Counting/Terminal/CapOneCompression.lean",
+        "before": "/-!\n# Source-faithful terminal cap-one compression\n\nThe last ROOT-SIDE valuation is the first chronological valuation. Removing\nan even part of its crossing overshoot keeps the original endpoint, prefix,\ndepth and shift. The compressed physical source need not be a ternary unit.\nAll statements below retain the actual finite labelled carrier.\n-/",
+        "after": "/-!\n# Source-faithful terminal cap-one compression\n\nThe last ROOT-SIDE valuation is the first chronological valuation. Removing\nan even part of its crossing overshoot keeps the original endpoint, prefix,\ndepth and shift. The compressed physical source need not be a ternary unit.\nAll statements below retain the actual finite labeled carrier.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricTerminalCapOneCompression",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricTerminalCapOneCompression.lean",
+        "native_path": "Counting/Terminal/CapOneCompression.lean",
+        "before": "/-- **LITERAL LABELLED FINITE FAN BOUND.** Every original cap-K incidence\nis charged once to its original-parent cap-one incidence and reconstruction\nindex, with the exact `4^-j` weight. It is safe for even K because only an\ninjection into the finite fan is used. No unit restriction is imposed on the\ncap-one representatives. -/",
+        "after": "/-- **LITERAL LABELED FINITE FAN BOUND.** Every original cap-K incidence\nis charged once to its original-parent cap-one incidence and reconstruction\nindex, with the exact `4^-j` weight. It is safe for even K because only an\ninjection into the finite fan is used. No unit restriction is imposed on the\ncap-one representatives. -/",
+        "reason": "Normalize `LABELLED` to the American spelling `LABELED`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.Tao.Renewal.QEndpointFreshCloseout",
+        "source_path": "Erdos1135/Tao/Renewal/QEndpointFreshCloseout.lean",
+        "native_path": "Renewal/FreshEndpoint/Closeout.lean",
+        "before": "/-!\n# Endpoint/Fresh Zero-Safe Closeout\n\nThis leaf places Tao's outer `(7.54)` source weight on the canonical\nendpoint/fresh carrier. It proves the supported payload bound and combines it\nwith the countable expectation tower without cancelling the possibly-zero\nprevious `Q_m` factor.\n-/",
+        "after": "/-!\n# Endpoint/Fresh Zero-Safe Closeout\n\nThis leaf places Tao's outer `(7.54)` source weight on the canonical\nendpoint/fresh carrier. It proves the supported payload bound and combines it\nwith the countable expectation tower without canceling the possibly-zero\nprevious `Q_m` factor.\n-/",
+        "reason": "Normalize `cancelling` to the American spelling `canceling`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitPolynomialGeometricTail",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitPolynomialGeometricTail.lean",
+        "native_path": "Section8/PolynomialGeometricTail.lean",
+        "before": "/-!\n# Explicit polynomial-geometric tails\n\nA negative-binomial moment bound replaces qualitative convergence by a\nsupplied rational generation threshold. The intended consumers are the\ndegree-three core tail and degree-five terminal error, on their original\nlabelled carriers. No mixing constant is selected here.\n-/",
+        "after": "/-!\n# Explicit polynomial-geometric tails\n\nA negative-binomial moment bound replaces qualitative convergence by a\nsupplied rational generation threshold. The intended consumers are the\ndegree-three core tail and degree-five terminal error, on their original\nlabeled carriers. No mixing constant is selected here.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.ExplicitTernaryDivisorHeight",
+        "source_path": "Erdos1135/ND/PositiveDensity/ExplicitTernaryDivisorHeight.lean",
+        "native_path": "Section8/TernaryDivisorHeight.lean",
+        "before": "/-! Preserve the actual ternary divisor in every labelled edge and\nphysical interval. These bounds cover ALL histories, not just GOOD. -/",
+        "after": "/-! Preserve the actual ternary divisor in every labeled edge and\nphysical interval. These bounds cover ALL histories, not just GOOD. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock.lean",
+        "native_path": "Time/WholeHistoryOrdinaryClock.lean",
+        "before": "/-- Sum of packet floors, including the appended terminal packet. This is\nindexed by the same seed-side recursion as the full labelled physical path. -/",
+        "after": "/-- Sum of packet floors, including the appended terminal packet. This is\nindexed by the same seed-side recursion as the full labeled physical path. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricWholeHistoryOrdinaryClock.lean",
+        "native_path": "Time/WholeHistoryOrdinaryClock.lean",
+        "before": "/-- All odd preterminal states in every full labelled terminal history obey\nthe same lower bound. Arbitrary caps, native shifts and all source digits remain. -/",
+        "after": "/-- All odd preterminal states in every full labeled terminal history obey\nthe same lower bound. Arbitrary caps, native shifts and all source digits remain. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricBoundedOvershootPhysicalIncidence",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricBoundedOvershootPhysicalIncidence.lean",
+        "native_path": "Transfer/BoundedOvershootPhysicalIncidence.lean",
+        "before": "/-! ## Labelled finite incidence -/",
+        "after": "/-! ## Labeled finite incidence -/",
+        "reason": "Normalize `Labelled` to the American spelling `Labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.CommonZBalancedChainFirstEntryEnergyNoRate",
+        "source_path": "Erdos1135/ND/PositiveDensity/CommonZBalancedChainFirstEntryEnergyNoRate.lean",
+        "native_path": "Transfer/CommonZ/BalancedChainFirstEntryEnergyNoRate.lean",
+        "before": "/-! ## Exact labelled aggregation and literal suffix denominator -/",
+        "after": "/-! ## Exact labeled aggregation and literal suffix denominator -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.CommonZReverseGenerator",
+        "source_path": "Erdos1135/ND/PositiveDensity/CommonZReverseGenerator.lean",
+        "native_path": "Transfer/CommonZ/ReverseGenerator.lean",
+        "before": "/-!\n# Labelled reverse Common-Z generator\n\nThis file records the positive one-edge algebra needed by the fine-conductor\n`OCG` route.  The edge carrier is labelled: two histories which happen to\nvisit the same natural number remain two different summands.  This is\nimportant for the literal A5 occupation law.\n\nThe statements here do not match the labelled carrier to the A5 source\nmixture and do not prove the event-relative fine-conductor estimate.  They\nonly isolate the exact favorable sign and its relative defect.\n-/",
+        "after": "/-!\n# Labeled reverse Common-Z generator\n\nThis file records the positive one-edge algebra needed by the fine-conductor\n`OCG` route.  The edge carrier is labeled: two histories which happen to\nvisit the same natural number remain two different summands.  This is\nimportant for the literal A5 occupation law.\n\nThe statements here do not match the labeled carrier to the A5 source\nmixture and do not prove the event-relative fine-conductor estimate.  They\nonly isolate the exact favorable sign and its relative defect.\n-/",
+        "reason": "Normalize `labelled` and `Labelled` to the American spellings `labeled` and `Labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.CommonZReverseGenerator",
+        "source_path": "Erdos1135/ND/PositiveDensity/CommonZReverseGenerator.lean",
+        "native_path": "Transfer/CommonZ/ReverseGenerator.lean",
+        "before": "/-- A labelled genuine reverse Syracuse edge.  Its affine equation says that\n`source` maps to `target` after stripping exactly `exponent` powers of two.\nNo quotient by the natural-number value of either endpoint is taken. -/",
+        "after": "/-- A labeled genuine reverse Syracuse edge.  Its affine equation says that\n`source` maps to `target` after stripping exactly `exponent` powers of two.\nNo quotient by the natural-number value of either endpoint is taken. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.CommonZReverseGenerator",
+        "source_path": "Erdos1135/ND/PositiveDensity/CommonZReverseGenerator.lean",
+        "native_path": "Transfer/CommonZ/ReverseGenerator.lean",
+        "before": "/-- Every positive odd natural number supplies a canonical labelled reverse\nedge to its actual Syracuse image. -/",
+        "after": "/-- Every positive odd natural number supplies a canonical labeled reverse\nedge to its actual Syracuse image. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricReferenceMarkedPhysicalIncidence",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricReferenceMarkedPhysicalIncidence.lean",
+        "native_path": "Transfer/ReferenceMarkedPhysicalIncidence.lean",
+        "before": "/-- The all-digit formula specializes to the fully labelled unit-child\ncarrier with its original atom, source and history untouched. -/",
+        "after": "/-- The all-digit formula specializes to the fully labeled unit-child\ncarrier with its original atom, source and history untouched. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRegenerativeState",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRegenerativeState.lean",
+        "native_path": "Transfer/RegenerativeState.lean",
+        "before": "/-!\n# An all-depth shifted symmetric regenerative state\n\nThis file iterates one *central shifted symmetric* bounded-overshoot packet\non a finite labelled carrier.  The next label is the complete physical\nincidence, so the parent label, shift, least chronological hit, and valuation\nword remain present at every generation.  The next outer weight is literally\nthe parent weight times the selected Common-Z atom.\n\nThe point of using the central member of the shifted family is that its\nreference success probability is exponentially near one, while the decoded\nphysical source has root-derived dyadic base at least two larger than its\nparent.  Hence the checked one-step estimate can be applied at every depth\nwith a linearly increasing base floor.  The selected-minus-reference\ncovariance remains a separate signed term in every recurrence.\n\nThis is a rate-bearing history invariant, not yet a public-count theorem:\nno cross-generation source-fibre capacity or lower bound for the signed\ncovariance is asserted here.  In particular, the decoded source may lie an\nunbounded multiplicative distance above its parent root.  A later density\nconsumer must therefore use an absolute first-paid/interpolation mechanism;\nthis recurrence alone does not provide bounded gaps between public cutoffs.\n-/",
+        "after": "/-!\n# An all-depth shifted symmetric regenerative state\n\nThis file iterates one *central shifted symmetric* bounded-overshoot packet\non a finite labeled carrier.  The next label is the complete physical\nincidence, so the parent label, shift, least chronological hit, and valuation\nword remain present at every generation.  The next outer weight is literally\nthe parent weight times the selected Common-Z atom.\n\nThe point of using the central member of the shifted family is that its\nreference success probability is exponentially near one, while the decoded\nphysical source has root-derived dyadic base at least two larger than its\nparent.  Hence the checked one-step estimate can be applied at every depth\nwith a linearly increasing base floor.  The selected-minus-reference\ncovariance remains a separate signed term in every recurrence.\n\nThis is a rate-bearing history invariant, not yet a public-count theorem:\nno cross-generation source-fibre capacity or lower bound for the signed\ncovariance is asserted here.  In particular, the decoded source may lie an\nunbounded multiplicative distance above its parent root.  A later density\nconsumer must therefore use an absolute first-paid/interpolation mechanism;\nthis recurrence alone does not provide bounded gaps between public cutoffs.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRegenerativeState",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRegenerativeState.lean",
+        "native_path": "Transfer/RegenerativeState.lean",
+        "before": "/-- Literal outer denominator of the current fully labelled generation. -/",
+        "after": "/-- Literal outer denominator of the current fully labeled generation. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence.lean",
+        "native_path": "Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean",
+        "before": "/-!\n# Physical incidences for root-side shifted-wide stopping\n\nThis file places the root-side rate on a finite labelled carrier.  One atom\nretains its outer label, actual least-crossing depth, root-side stopping word,\nchronological reversed word, exact compensated Common-Z weight, and decoded\nodd Syracuse source.  Finite Fubini is performed before any source image, so\nequal sources on different histories remain distinct.\n\nThe final theorem proves the first structural advantage of the orientation.\nFor a fixed parent label, if two incidence words are prefixes of one common\nroot-side word, their least-crossing depths and complete incidences coincide.\nThis is a one-edge stopping theorem, not yet an all-history injectivity or\ncollision theorem.\n-/",
+        "after": "/-!\n# Physical incidences for root-side shifted-wide stopping\n\nThis file places the root-side rate on a finite labeled carrier.  One atom\nretains its outer label, actual least-crossing depth, root-side stopping word,\nchronological reversed word, exact compensated Common-Z weight, and decoded\nodd Syracuse source.  Finite Fubini is performed before any source image, so\nequal sources on different histories remain distinct.\n\nThe final theorem proves the first structural advantage of the orientation.\nFor a fixed parent label, if two incidence words are prefixes of one common\nroot-side word, their least-crossing depths and complete incidences coincide.\nThis is a one-edge stopping theorem, not yet an all-history injectivity or\ncollision theorem.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence.lean",
+        "native_path": "Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean",
+        "before": "/-! ## Labelled one-copy incidence -/",
+        "after": "/-! ## Labeled one-copy incidence -/",
+        "reason": "Normalize `Labelled` to the American spelling `Labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideBoundedOvershootPhysicalIncidence.lean",
+        "native_path": "Transfer/RootSide/BoundedOvershootPhysicalIncidence.lean",
+        "before": "/-! ## Exact labelled finite Fubini -/",
+        "after": "/-! ## Exact labeled finite Fubini -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideGeometricSynchronizedIntervals",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideGeometricSynchronizedIntervals.lean",
+        "native_path": "Transfer/RootSide/GeometricSynchronizedIntervals.lean",
+        "before": "/-- Pairwise log-height spread on the full labelled state. -/",
+        "after": "/-- Pairwise log-height spread on the full labeled state. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideKilledLiftHighExitPhysical",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideKilledLiftHighExitPhysical.lean",
+        "native_path": "Transfer/RootSide/KilledLiftHighExitPhysical.lean",
+        "before": "/-!\n# Physical source charge for the one-sided root-side high exit\n\nThe signed high/low theorem leaves one literal high killed-child term.  This\nfile does not estimate that term probabilistically.  Instead it identifies\nits exact labelled physical incidences and charges them to their distinct\nodd Syracuse source image.\n\nThe only all-depth rigidity used below is dynamical: if a retained root later\nreaches `1`, one source cannot hit that root at two different times.  Thus an\nexact `(outer label, source)` cell contains at most one killed-child incidence,\neven though terminal-cut uniqueness is false.  The resulting bound is\n\n```text\nhigh killed-child mass\n  <= parent source potential * distinct-source harmonic mass.\n```\n\nThe coarse anti-spike hypothesis remains separate in the importing high-exit\ntheorem.  Converting this harmonic mass to a fixed-aspect public count still\nrequires the existing physical shell/clock instantiation; no covariance or\ndensity conclusion is asserted here.  In particular, all carrier declarations\nbelow consume the checked high-exit producer rather than reconstructing its\nanalytic submass.\n-/",
+        "after": "/-!\n# Physical source charge for the one-sided root-side high exit\n\nThe signed high/low theorem leaves one literal high killed-child term.  This\nfile does not estimate that term probabilistically.  Instead it identifies\nits exact labeled physical incidences and charges them to their distinct\nodd Syracuse source image.\n\nThe only all-depth rigidity used below is dynamical: if a retained root later\nreaches `1`, one source cannot hit that root at two different times.  Thus an\nexact `(outer label, source)` cell contains at most one killed-child incidence,\neven though terminal-cut uniqueness is false.  The resulting bound is\n\n```text\nhigh killed-child mass\n  <= parent source potential * distinct-source harmonic mass.\n```\n\nThe coarse anti-spike hypothesis remains separate in the importing high-exit\ntheorem.  Converting this harmonic mass to a fixed-aspect public count still\nrequires the existing physical shell/clock instantiation; no covariance or\ndensity conclusion is asserted here.  In particular, all carrier declarations\nbelow consume the checked high-exit producer rather than reconstructing its\nanalytic submass.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorPhysical",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorPhysical.lean",
+        "native_path": "Transfer/RootSide/UniformFloorPhysical.lean",
+        "before": "/-!\n# A common floor for labelled root-side physical packets\n\nThe existing root-side regenerative state runs a separate shifted packet at\nthe root-derived base of every label.  For an all-depth argument it is more\nuseful to run one common packet at a lower floor `b`, while retaining the\nlarger actual root-derived base `q i` on each label.\n\nThis file proves that the common-floor packet still raises every decoded\nsource from actual base `q i` to at least `q i + b / 100`.  The proof uses the\nliteral physical shell, so the full outer label, stopping depth, valuation\nword, Common-Z atom, and source are unchanged.  A two-base logarithmic tariff\nthen shows that this same edge preserves every target clock with coefficient\nat least `250`.\n\nThus a common floor may grow geometrically independently of the spread of\nactual labelled roots.  This is a deterministic physical adapter only.  It\ndoes not assert retained unit-child mass, a coarse anti-spike estimate,\nterminal covariance control, or a positive-density conclusion.\n-/",
+        "after": "/-!\n# A common floor for labeled root-side physical packets\n\nThe existing root-side regenerative state runs a separate shifted packet at\nthe root-derived base of every label.  For an all-depth argument it is more\nuseful to run one common packet at a lower floor `b`, while retaining the\nlarger actual root-derived base `q i` on each label.\n\nThis file proves that the common-floor packet still raises every decoded\nsource from actual base `q i` to at least `q i + b / 100`.  The proof uses the\nliteral physical shell, so the full outer label, stopping depth, valuation\nword, Common-Z atom, and source are unchanged.  A two-base logarithmic tariff\nthen shows that this same edge preserves every target clock with coefficient\nat least `250`.\n\nThus a common floor may grow geometrically independently of the spread of\nactual labeled roots.  This is a deterministic physical adapter only.  It\ndoes not assert retained unit-child mass, a coarse anti-spike estimate,\nterminal covariance control, or a positive-density conclusion.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorPhysical",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorPhysical.lean",
+        "native_path": "Transfer/RootSide/UniformFloorPhysical.lean",
+        "before": "/-- **COMMON-FLOOR CLOCK PRESERVATION.**\n\nEvery literal decoded source remains in the same target set as its labelled\nparent, even though the packet runs at the common floor `b` rather than at the\nparent's larger actual base. -/",
+        "after": "/-- **COMMON-FLOOR CLOCK PRESERVATION.**\n\nEvery literal decoded source remains in the same target set as its labeled\nparent, even though the packet runs at the common floor `b` rather than at the\nparent's larger actual base. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff.lean",
+        "native_path": "Transfer/RootSide/UniformFloorTerminalSourceTariff.lean",
+        "before": "/-!\n# Whole-history source tariffs for prescribed-floor terminal exits\n\nThe exact physical shell localizes one prescribed-floor edge around the\nscale `(4 / 3)^b` times its literal parent root.  Because the shift is the\ncommon symmetric radius, that shift cancels on both sides and leaves the\ndivision-free bounds\n\n```text\n4^b * parent <= 4 * 3^b * source,\n3^b * source <= 2^(K+1) * 4^b * parent.\n```\n\nThis file transports those inequalities through the complete labelled\nunit-prefix plus killed terminal edge.  The resulting floor and overshoot\ntariffs are kept explicit so that the public-count consumer can be tested at\nits actual scale.  No source-history label, terminal predicate, Common-Z\nweight, or denominator is changed.\n-/",
+        "after": "/-!\n# Whole-history source tariffs for prescribed-floor terminal exits\n\nThe exact physical shell localizes one prescribed-floor edge around the\nscale `(4 / 3)^b` times its literal parent root.  Because the shift is the\ncommon symmetric radius, that shift cancels on both sides and leaves the\ndivision-free bounds\n\n```text\n4^b * parent <= 4 * 3^b * source,\n3^b * source <= 2^(K+1) * 4^b * parent.\n```\n\nThis file transports those inequalities through the complete labeled\nunit-prefix plus killed terminal edge.  The resulting floor and overshoot\ntariffs are kept explicit so that the public-count consumer can be tested at\nits actual scale.  No source-history label, terminal predicate, Common-Z\nweight, or denominator is changed.\n-/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff.lean",
+        "native_path": "Transfer/RootSide/UniformFloorTerminalSourceTariff.lean",
+        "before": "/-- Cancelling the common symmetric shift from the lower physical-shell\ninequality leaves the exact central source scale. -/",
+        "after": "/-- Canceling the common symmetric shift from the lower physical-shell\ninequality leaves the exact central source scale. -/",
+        "reason": "Normalize `Cancelling` to the American spelling `Canceling`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorTerminalSourceTariff.lean",
+        "native_path": "Transfer/RootSide/UniformFloorTerminalSourceTariff.lean",
+        "before": "/-- Cancelling the same common shift from the upper physical-shell\ninequality retains the literal overshoot cap and no further scale loss. -/",
+        "after": "/-- Canceling the same common shift from the upper physical-shell\ninequality retains the literal overshoot cap and no further scale loss. -/",
+        "reason": "Normalize `Cancelling` to the American spelling `Canceling`; no other change."
+      },
+      {
+        "source_module": "Erdos1135.ND.PositiveDensity.Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState",
+        "source_path": "Erdos1135/ND/PositiveDensity/Geom2ShiftedWideSymmetricRootSideUniformFloorUnitChildState.lean",
+        "native_path": "Transfer/RootSide/UniformFloorUnitChildState.lean",
+        "before": "/-- A root-derived labelled state together with one floor shared by every\nlabel. -/",
+        "after": "/-- A root-derived labeled state together with one floor shared by every\nlabel. -/",
+        "reason": "Normalize `labelled` to the American spelling `labeled`; no other change."
       }
     ]
   },

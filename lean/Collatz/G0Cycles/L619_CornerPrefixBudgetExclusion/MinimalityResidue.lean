@@ -6,7 +6,7 @@ a nontrivial T-cycle minimum x > 1 is odd with x == 3 (mod 4): odd x == 1
 (mod 4), x > 1 has T^2(x) = (3x+1)/4 < x; so the class enumeration over
 x == 3 (mod 4) prefixes loses no corner-cell cycle minimum."
 
-Stage 1's core deliberately left this clause unrendered.  It is proved here as
+No other core module renders this clause.  It is proved here as
 plain declarations: no `Collatz.L619` claim surface, no `Statement/Proof/
 Fidelity`, no pin, no tier assertion.  Nothing here concerns another cell,
 `k > 122`, or the sieve's word-descent branch.

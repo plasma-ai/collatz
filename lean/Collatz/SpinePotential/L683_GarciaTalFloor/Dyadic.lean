@@ -1,12 +1,13 @@
 /-
-Forward attack (this seat's own new work, beyond ATTACK's product).
+GT(6) in its explicitly constanted dyadic form, from the collision census.
 
-ATTACK proved the weakest of the three seed targets, `GT6Census`.  This module
-proves the STRONGEST one, `GT6Dyadic` -- the explicitly-constanted form with
-the fixed threshold 29 -- from the same collision census, and derives the
-other two from it through the seed's own pinned implications.
+`CensusAssembly.lean` proves the weakest of the three GT(6) targets defined in
+`QualitativeTarget.lean`, `GT6Census`.  This module proves the STRONGEST one,
+`GT6Dyadic` -- the explicitly-constanted form with the fixed threshold 29 --
+from the same collision census, and derives the other two from it through the
+implications `QualitativeTarget.lean` proves between the targets.
 
-Only two new estimates are needed beyond ATTACK's module:
+Only two estimates are needed beyond `CensusAssembly.lean`:
 
 * `exp(-1/200) <= 399/400`, so the binomial tail fits the majorant's
   `3*(399/400)^j` term;
@@ -132,7 +133,7 @@ theorem cvg_one_le_gtMajorant {j : ℕ} (hlo : 29 ≤ j) (hhi : j ≤ 485) :
 
 /-! ## GT(6) in the explicitly-constanted dyadic form -/
 
-/-- **The strongest of the three seed targets.**  Same census, both ranges
+/-- **The strongest of the three GT(6) targets.**  Same census, both ranges
 covered: the trivial block bound below 486, the collision census above it. -/
 theorem cvg_gt6Dyadic : GT6Dyadic := by
   intro S hfree j hj F hFS hF
@@ -167,7 +168,7 @@ theorem cvg_gt6Dyadic : GT6Dyadic := by
     have h2 : (0 : ℝ) < (2 : ℝ) ^ j := by positivity
     nlinarith
 
-/-! ## The other two targets, through the seed's own pinned implications -/
+/-! ## The other two targets, through the implications between the targets -/
 
 theorem cvg_gt6DyadicEventual : GT6DyadicEventual :=
   gt6DyadicEventual_of_gt6Dyadic cvg_gt6Dyadic

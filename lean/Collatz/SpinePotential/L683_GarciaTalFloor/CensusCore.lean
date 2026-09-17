@@ -1,13 +1,14 @@
 /-
-75.1 CONVERGE scratch — the O3.c census core, probability-free.
+The probability-free binomial tail bound behind the L683 census.
 
-The dossier prices O3.c at $62 and routes it through Mathlib's measure-theoretic
-Hoeffding stack (`measure_sum_range_ge_le_of_iIndepFun`, sub-Gaussian MGFs).
-The custody-frozen audit's own proof needs no probability space: the statement
-it uses is a pure `Nat.choose` inequality. This file proves that inequality with
-`Finset` sums, the binomial theorem, and `Real.cosh_le_exp_half_sq` only.
+The census needs one estimate: the binomial upper tail at displacement `N/20`.
+A Hoeffding route through Mathlib's measure-theoretic stack
+(`measure_sum_range_ge_le_of_iIndepFun`, sub-Gaussian MGFs) would prove it, but
+no probability space is needed: the statement is a pure `Nat.choose`
+inequality. This file proves that inequality with `Finset` sums, the binomial
+theorem, and `Real.cosh_le_exp_half_sq` only.
 
-Plain `namespace Collatz`, scratch only, Mathlib-only imports, no claim surface.
+Plain `namespace Collatz`, Mathlib-only imports, no claim surface.
 -/
 import Mathlib.Data.Nat.Choose.Sum
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Series
@@ -45,11 +46,11 @@ theorem exp_add_exp_neg_le (u : ℝ) : exp u + exp (-u) ≤ 2 * exp (u ^ 2 / 2) 
 
 `∑_{q : 20q ≥ 11N} C(N,q) ≤ 2^N e^{-N/200}`.
 
-This is exactly the inequality the custody-frozen audit uses to bound the
-exceptional set (`2 ∑_{q ≥ 11N/20} C(N,q) ≤ 2^{N+1} e^{-N/200}`), and it is
-proved here with no probability space, no measure, and no independence
-hypothesis — only the binomial theorem and `cosh u ≤ e^{u²/2}`. The exponent
-`-N/200` is exactly sharp for this route: `t = 1/5` gives
+This is exactly the inequality the census uses to bound its exceptional set of
+high-parity starts (`o3d_highParityStarts_cast_le` in `CensusAssembly.lean`),
+and it is proved here with no probability space, no measure, and no
+independence hypothesis — only the binomial theorem and `cosh u ≤ e^{u²/2}`.
+The exponent `-N/200` is exactly sharp for this route: `t = 1/5` gives
 `t²/8 - t/20 = 1/200 - 1/100 = -1/200`. -/
 theorem binomial_upper_tail_le (N : ℕ) :
     ∑ q ∈ range (N + 1) with 11 * N ≤ 20 * q, (N.choose q : ℝ)

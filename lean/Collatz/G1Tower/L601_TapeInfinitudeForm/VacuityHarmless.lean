@@ -311,9 +311,8 @@ position sits in a block whose anchor is itself pd.
 
 This is what lets §4's supply bound be read ALONG THE ANCHOR STREAM, which
 is the coordinate the G1 front's demand law must be stated in. It is a word
--coordinate companion to L577, not a kernel lift of it: L577's own lift is
-the kernel lane's Phase-2 target and nothing here duplicates its block
-tiling, its initial-segment fence, or its hop autonomy.
+-coordinate companion to L577, not a kernel lift of it: nothing here renders
+L577's block tiling, its initial-segment fence, or its hop autonomy.
 -/
 
 /-- **The run law.** At a one-letter the depth is one more than the next

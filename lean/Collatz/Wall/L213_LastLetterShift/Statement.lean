@@ -41,7 +41,7 @@ Rendering notes:
   preserves the completion congruence classwise iff it lies on Lemma
   L(i)'s progression -- from which minimality among positive shifts
   is the second conjunct. (The proof page's reduction: preservation
-  forces 2^Delta == -1 (mod 3^r) by cancelling the unit 2^E.)
+  forces 2^Delta == -1 (mod 3^r) by canceling the unit 2^E.)
 * Theorem S is rendered chain-level. Injectivity is word-level
   injectivity of Phi plus value-track uniqueness over a fixed word
   (chains are their words; the L212 towerUnique part supplies the

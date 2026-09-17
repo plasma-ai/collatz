@@ -22,7 +22,7 @@ and selection are recorded beside it. Original notices are preserved.
 A negative-binomial moment bound replaces qualitative convergence by a
 supplied rational generation threshold. The intended consumers are the
 degree-three core tail and degree-five terminal error, on their original
-labelled carriers. No mixing constant is selected here.
+labeled carriers. No mixing constant is selected here.
 -/
 
 namespace Collatz.L715.ND.PositiveDensity

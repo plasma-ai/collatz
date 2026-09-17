@@ -49,7 +49,7 @@ theorem divclose_injective_of_not_eventually_periodic (n : ℕ) (_hn : 1 ≤ n)
 /-! ## Clause (b): the exact mod-3 law and its window consequences -/
 
 /-- Exact post-jump residue law.  Casting the Syracuse recurrence to
-`ZMod 3` leaves the affine sign-site `+1`; cancelling the nonzero power of
+`ZMod 3` leaves the affine sign-site `+1`; canceling the nonzero power of
 two gives `x_{j+1} = (-1)^{v_j}`. -/
 theorem oddPoint_mod_three_exact (n j : ℕ) :
     ((oddPointNat n (j + 1) : ℕ) : ZMod 3) =

@@ -21,7 +21,7 @@ and selection are recorded beside it. Original notices are preserved.
 The last ROOT-SIDE valuation is the first chronological valuation. Removing
 an even part of its crossing overshoot keeps the original endpoint, prefix,
 depth and shift. The compressed physical source need not be a ternary unit.
-All statements below retain the actual finite labelled carrier.
+All statements below retain the actual finite labeled carrier.
 -/
 
 namespace Collatz.L715.ND.PositiveDensity
@@ -344,7 +344,7 @@ theorem physicalTerminalCompression_weighted_mark
   rw [h.1, h.2.2.2.1, h.2.2.2.2]
   ring
 
-/-- **LITERAL LABELLED FINITE FAN BOUND.** Every original cap-K incidence
+/-- **LITERAL LABELED FINITE FAN BOUND.** Every original cap-K incidence
 is charged once to its original-parent cap-one incidence and reconstruction
 index, with the exact `4^-j` weight. It is safe for even K because only an
 injection into the finite fan is used. No unit restriction is imposed on the

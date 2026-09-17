@@ -10,22 +10,22 @@ the tail was replaced.
 
 The addition proves that GT6Dyadic's explicit threshold 29 can be replaced by an
 EXISTENTIAL threshold without weakening the reduction -- a strictly weaker
-obligation for the O3 construction leaf.
+form of the GT(6) hypothesis to supply.
 -/
 /-
 The L683 reduction skeleton.
 
-Goal: machine-check that O3 (the Garcia--Tal window bound GT(6)) is the ONLY
-gap, by proving `GT6Dyadic → GarciaTalFloor` with no other hypothesis.
+Goal: machine-check that the Garcia--Tal window bound GT(6) is the ONLY gap of
+the reduction, by proving `GT6Dyadic → GarciaTalFloor` with no other hypothesis.
 
 Plain `namespace Collatz`, imports Core + Mathlib only.
 No claim-surface name appears anywhere: these are vocabulary-landing
 declarations, never a claim surface.
 
-WARNING for any future reader: `GT6Dyadic` is a HYPOTHESIS, not a theorem. It
-is dossier obligation O3 — the Garcia--Tal window estimate — and it is NOT
-proved here or anywhere in this tree. `garciaTalFloor_of_gt6` is a conditional
-reduction and asserts nothing about the Collatz conjecture.
+WARNING for any future reader: in this module `GT6Dyadic` is a HYPOTHESIS, not
+a theorem. It is the Garcia--Tal window estimate, proved from the collision
+census in `Dyadic.lean` (`cvg_gt6Dyadic`), not here. `garciaTalFloor_of_gt6` is
+a conditional reduction and asserts nothing about the Collatz conjecture.
 -/
 import Collatz.G2Divergence.OddPointExtraction
 import Mathlib.Analysis.SpecificLimits.Normed
@@ -35,7 +35,7 @@ import Mathlib.Data.Nat.Log
 
 namespace Collatz
 
-/-! ## Vocabulary (the dossier's §1.1 rendering)
+/-! ## Vocabulary
 
 `TOrbitDiverges`, `OddTOrbitTime`, and `tOrbitReciprocal` are imported from
 the plain-namespace odd-point connector.  Their bodies there are byte-for-byte
@@ -51,7 +51,7 @@ def GarciaTalFloor : Prop :=
     Summable (fun k : OddTOrbitTime n => tOrbitReciprocal n k.1) ∧
     Summable (tOrbitReciprocal n)
 
-/-! ## Positivity and injectivity (dossier O6 / O2) -/
+/-! ## Positivity and injectivity -/
 
 theorem collatzT_pos {n : ℕ} (hn : 1 ≤ n) : 1 ≤ collatzT n := by
   rw [collatzT]
@@ -78,11 +78,11 @@ theorem orbitRange_pairwise_collisionFree (f : ℕ → ℕ) (n : ℕ)
     simpa only [Function.iterate_add_apply] using hr
   exact hxy (by rw [Nat.add_left_cancel (hinj htimes)])
 
-/-! ## The dyadic majorant (dossier O4, the corpus B1 leg's exact rational form) -/
+/-! ## The dyadic majorant (the B1 evidence leg's exact rational form) -/
 
 /-- `2(j+1)((39/40)^j + 3(399/400)^j)` — the block majorant certified by the
-canonical B1 evidence leg, with `39/40 ≥ 2^(-1/20)` and `399/400 ≥ 2^(-1/200)`
-the two rational over-approximations it prints. -/
+import record's `b1_bound_summation` evidence leg, with `39/40 ≥ 2^(-1/20)` and
+`399/400 ≥ 2^(-1/200)` the two rational over-approximations it uses. -/
 noncomputable def gtMajorant (j : ℕ) : ℝ :=
   2 * (j + 1) * ((39 / 40 : ℝ) ^ j + 3 * (399 / 400 : ℝ) ^ j)
 
@@ -135,8 +135,8 @@ noncomputable def floorBound : ℝ := ∑' j : ℕ, dyadicMajorant j
 /-- The Garcia--Tal window estimate GT(6), specialized to dyadic windows
 `[2^j, 2^(j+1))` and stated over synchronized-collision-free sets — which is
 all its proof (Fundamental Lemma 3's contrapositive) consumes. This is the sole
-hypothesis of `garciaTalFloor_of_gt6` below: it is dossier obligation O3, and
-nothing else in the composition remains unproved. -/
+hypothesis of `garciaTalFloor_of_gt6` below; `Dyadic.lean` proves it
+(`cvg_gt6Dyadic`) from the collision census of `O3dFundamental.lean`. -/
 def GT6Dyadic : Prop :=
   ∀ S : Set ℕ, S.Pairwise (fun x y => ¬ SynchronouslyCollides collatzT x y) →
     ∀ j : ℕ, 29 ≤ j → ∀ F : Finset ℕ, ↑F ⊆ S →
@@ -274,7 +274,7 @@ theorem garciaTalFloor_of_gt6 (hGT : GT6Dyadic) : GarciaTalFloor := by
     `gt6_bite_analysis.log`).  Combined with `card_le_two_pow` above -- which is
     already proved here and needs no hypothesis -- the `GT6Dyadic` bound
     `card ≤ 2^j * gtMajorant j` is therefore *trivially true* for every
-    `29 ≤ j ≤ 4032`.  So `GT6Dyadic`'s explicit threshold `29` asks the O3
+    `29 ≤ j ≤ 4032`.  So `GT6Dyadic`'s explicit threshold `29` asks the GT(6)
     construction for roughly four thousand `j` where nothing is being asked.
 
     A published asymptotic window estimate naturally reads "for all sufficiently
@@ -399,8 +399,8 @@ theorem finiteSum_le_floorBoundFrom {J : ℕ}
           (fun j _ => dyadicMajorantFrom_nonneg J j)
 
 /-- **The reduction, from the eventual form of GT(6).**  The filed L683 statement
-follows from an existentially thresholded window estimate -- the O3 construction
-never has to name its threshold. -/
+follows from an existentially thresholded window estimate -- the GT(6)
+construction never has to name its threshold. -/
 theorem garciaTalFloor_of_gt6_eventual (hGT : GT6DyadicEventual) :
     GarciaTalFloor := by
   obtain ⟨J, hJ⟩ := hGT

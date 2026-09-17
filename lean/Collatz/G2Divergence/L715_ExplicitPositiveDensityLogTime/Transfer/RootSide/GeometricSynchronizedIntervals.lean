@@ -42,7 +42,7 @@ set_option maxHeartbeats 400000
 
 namespace NDGeom2ShiftedWideSymmetricRootSideUniformFloorState
 
-/-- Pairwise log-height spread on the full labelled state. -/
+/-- Pairwise log-height spread on the full labeled state. -/
 def rootSpan (U : NDGeom2ShiftedWideSymmetricRootSideUniformFloorState)
     (e : ℕ) : Prop :=
   ∀ i j : U.state.Label, U.state.root i ≤ 2 ^ e * U.state.root j

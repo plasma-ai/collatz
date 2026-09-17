@@ -23,7 +23,7 @@ and selection are recorded beside it. Original notices are preserved.
 
 This leaf places Tao's outer `(7.54)` source weight on the canonical
 endpoint/fresh carrier. It proves the supported payload bound and combines it
-with the countable expectation tower without cancelling the possibly-zero
+with the countable expectation tower without canceling the possibly-zero
 previous `Q_m` factor.
 -/
 

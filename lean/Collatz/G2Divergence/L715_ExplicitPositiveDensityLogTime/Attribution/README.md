@@ -18,7 +18,8 @@ text is preserved under the documented namespace relocation. Proof scripts
 were adjusted in 66 source files for the pinned toolchain, followed by five
 small proof-expression replacements in four of those files. Seventeen retained
 source comments or docstrings were rewritten or removed to describe the
-excerpt accurately. The [change record](CHANGES.md) lists the affected files;
+excerpt accurately, and 28 more were changed only to American spelling. The
+[change record](CHANGES.md) lists the affected files;
 [adaptations.json](adaptations.json) gives the exact before/after text, and
 [retained-declarations.json](retained-declarations.json) lists the selected
 source declarations. These text-preservation checks do not constitute an
