@@ -86,7 +86,6 @@ statement: |
   q = 3, full extraction, both signs]
 status: proved
 tier: 0
-lean: Collatz.veryHigh_bound
 depends_on: [L245]
 created: 2026-07-23T20:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -181,7 +180,10 @@ missing uniform-in-r mechanism named on the open r7 door]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author, tier
 0\. Machine evidence green in quick and full modes. This claim is kernel-bearing
-(`lean: veryHigh_bound`), and the kernel scope split is exact: the kernel
+through the plain-namespace theorem `Collatz.veryHigh_bound` in
+`lean/Collatz/Wall/L224_C2bTheoremR6/Frames.lean`; the `lean:` cell stays empty
+because that fragment is not the claim's own statement/claim/refutation triple
+(the corpus law's `lean:` rule), and the kernel scope split is exact: the kernel
 package covers (i) the headline C2'b for all r \<= 6, E uncapped, (ii) the
 V-table upper bounds mu_-(r, E) \<= V(r, m) at r = 3..6 on all residues, (iii)
 the r = 6 census face (the general-r very-high bound `veryHigh_bound`

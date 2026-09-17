@@ -311,41 +311,37 @@ inside them honest.
   `ppExpr` of the `statement` body without delta-unfolding, so for the
   named-parts shape (`statement := partA ∧ partB ∧ ...`) the digest renders only
   the part names and is invariant under ANY edit inside a part — a part-body
-  edit ships a byte-identical legacy field (executed evidence: a one-conjunct
-  `partB` repair left it unchanged). The additive `statement.sha256Unfolded`
-  field closes this class: it delta-unfolds every constant in the claim's own
-  `Collatz.L<id>` namespace before digesting (blind-spot closure
-  regression-proved on two independent part-body mutations). Never cite the
-  legacy field as statement-fidelity evidence for a named-parts claim; the
-  Fidelity pins and hand-transcription probes remain the actual defense.
+  edit ships a byte-identical legacy field. The additive
+  `statement.sha256Unfolded` field closes this class: it delta-unfolds every
+  constant in the claim's own `Collatz.L<id>` namespace before digesting (the
+  `deltaExpand` step of `lean/Audit/Main.lean`). Never cite the legacy field as
+  statement-fidelity evidence for a named-parts claim; the Fidelity pins and
+  hand-transcription probes remain the actual defense.
 - **Residual fingerprint blind spot (bare shared namespace).** Constants in the
   bare `Collatz` namespace (`collatzT`, shared coordinates, connector decls) are
   tracked by NO digest: `sha256Unfolded` unfolds the claim's own namespace only,
-  so mutating a shared definition leaves every manifest field byte-identical
-  (executed evidence: a `Collatz.CollatzConjectureC` body mutation shipped a
-  byte-identical manifest). Claims consuming bare-namespace constants in their
-  statements are exposed. A fresh build plus `audit --check` verifies the
-  present tree; the blind spot concerns change detection, not a substitute for
-  that verification. Recommended repair shape: an additive per-claim
-  `sharedDeps` digest (each bare-`Collatz` constant referenced by the statement
-  closure, digested by the same pinned `ppExpr` pipeline). This is an
-  outstanding tooling improvement, not an instruction to change the audit during
-  unrelated mathematical work.
-- **Bare-namespace promotion backlog.** Nine generic unprefixed L683-era names
-  plus L325's `TOrbitDiverges_iterate` and `oddSteps_succ` sit in the shared
-  bare `Collatz` namespace; promote them into `Collatz/Core` only in a dedicated
-  core-refactor iteration, never as a side edit. This backlog feeds the exposure
-  described by the shared-definition fingerprint blind spot.
+  so mutating a shared definition leaves every manifest field byte-identical.
+  Claims consuming bare-namespace constants in their statements are exposed. A
+  fresh build plus `audit --check` verifies the present tree; the blind spot
+  concerns change detection, not a substitute for that verification. The gap is
+  the absence of a per-claim `sharedDeps` digest (each bare-`Collatz` constant
+  the statement closure reaches, digested by the same pinned `ppExpr` pipeline);
+  closing it is an additive audit change made on its own, never during unrelated
+  mathematical work.
+- **Bare-namespace promotion is a dedicated refactor.** Claim folders declare
+  shared vocabulary in the bare `Collatz` namespace — for example L325's
+  `TOrbitDiverges_iterate` and `oddSteps_succ` in its `TameWindow.lean` leaf —
+  and such names are promoted into `Collatz/Core` only in a dedicated core
+  refactor, never as a side edit: Core is frozen (`Collatz/Core.lean`), and
+  bare-namespace definitions that a claim statement reaches sit in the surface
+  the shared-definition fingerprint blind spot leaves untracked.
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
-  timelessness law made executable for statement-correspondence and verification
-  packs. Four machine-checkable classes: `mutable_generated_digest` (a digest
-  attached to a regenerating view — cite sources by commit; cite generated views
-  by name, never through a digest); `stale_negative` (an absence assertion
-  without an authoring-time frame); `generated_line_anchor` (a generated view
-  cited by line number); `unretitled_procedure`/`mutable_expected_count` (an
-  executed procedure or an absolute expected total still written as a live
-  instruction). The linter implementing them exits 0 on no findings / 1 on
-  findings / 2 on execution error and writes JSON/TSV/MD reports; findings are
-  review candidates — prose semantics still need a human. Until a maintained
-  checker is available in `tools/`, use the classes as a manual review
-  checklist; no external session artifact is required to perform that review.
+  timelessness law applied to statement-correspondence and verification packs,
+  as a manual review checklist of four classes: `mutable_generated_digest` (a
+  digest attached to a regenerating view — cite sources by commit; cite
+  generated views by name, never through a digest); `stale_negative` (an absence
+  assertion without an authoring-time frame); `generated_line_anchor` (a
+  generated view cited by line number); and
+  `unretitled_procedure`/`mutable_expected_count` (an executed procedure or an
+  absolute expected total still written as a live instruction). A hit is a
+  review candidate, not a verdict — prose semantics still need a human.

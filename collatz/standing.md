@@ -226,7 +226,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L220 | [anti collision place two](theory/wall/adelic/L220_anti_collision_place_two/_index.md) | wall | proved | 0 |  |
 | L221 | [deep agreement rigidity](theory/wall/adelic/L221_deep_agreement_rigidity/_index.md) | wall | proved | 0 |  |
 | L223 | [ola1 face identification](theory/wall/wallk/L223_ola1_face_identification/_index.md) | wall | proved | 0 |  |
-| L224 | [c2b theorem r6](theory/wall/chains/L224_c2b_theorem_r6/_index.md) | wall | proved | 0 | `Collatz.veryHigh_bound` |
+| L224 | [c2b theorem r6](theory/wall/chains/L224_c2b_theorem_r6/_index.md) | wall | proved | 0 |  |
 | L225 | [bs4 corridor bar](theory/wall/wallb/d1/L225_bs4_corridor_bar/_index.md) | wall | proved | 0 |  |
 | L226 | [blocked corner read](theory/wall/wallb/d1/L226_blocked_corner_read/_index.md) | wall | proved | 0 |  |
 | L227 | [w92 cor5 population](theory/g0_cycles/L227_w92_cor5_population/_index.md) | g0_cycles | proved | 1 |  |

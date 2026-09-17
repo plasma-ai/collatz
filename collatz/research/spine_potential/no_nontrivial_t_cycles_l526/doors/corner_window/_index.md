@@ -10,7 +10,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T08:53:05Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window
@@ -83,9 +83,9 @@ occupies < 2^(A-74) < Delta residues, so hit and avoiding phases
 coexist with any phase-blind summary fixed. Walls the
 CVP/covering-radius/transference class and the absolute-value
 circle method; survives the all-block-profiles union and the
-non-wrapping restriction. Tier 1: survived independent
-fresh-context adversarial verification whole; standing on the
-parent countersign.
+non-wrapping restriction. Reviewed whole under the refutation
+charge, refutation failed; the grader's record is not retained;
+no claim tier.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/signed_residual_carry|signed_residual_carry]]: The signed prefix residual of the mod-Delta instrument: the exact
 lift, its two-branch dynamics, the exact tail carry language with

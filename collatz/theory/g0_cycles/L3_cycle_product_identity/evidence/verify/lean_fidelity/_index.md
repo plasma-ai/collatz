@@ -23,10 +23,10 @@ editions.
 
 ***
 
-The independent Codex examiner, a fresh blind sealed session, returned
+The independent Codex examiner, fresh-context, blind and sealed, returned
 **refutation-failed** for the complete semantic correspondence between L3's
-frozen prose and `Collatz.L3.statement`. The distinct grader, a fresh blind
-sealed Claude Fable 5.1 session, accepted that finding for the
+frozen prose and `Collatz.L3.statement`. The distinct grader, Claude Fable 5.1
+in a fresh, blind and sealed context, accepted that finding for the
 shared scope, all five clauses, their consequence sentences and their
 conjunction. The [examiner report](assets/examiner/REPORT.md), its
 [exact structured report](assets/examiner/REPORT.json), the
@@ -57,11 +57,12 @@ retains Fable's decision and
 its [explicit portable projection](promotion/PROJECTION.json). Its scientific,
 tier, filing-condition, role-disclosure and disclosed-limit sections are
 unchanged; the projection lists every edition change, including the
-revision-citation edition described below. Fable's operator role, distinct
-sessions and shared model family with the grader remain disclosed. The
-statement and Lean field, the pinned Lean subtree, and the retained evidence
-as filed at that revision must remain unchanged under the decision's validity
-predicate, which admits later disclosed editions of the integrator's records.
+revision-citation edition described below. Fable's operator role, its
+distinctness from the grader and their shared model family remain disclosed.
+The statement and Lean field, the pinned Lean subtree, and the retained
+evidence as filed at that revision must remain unchanged under the decision's
+validity predicate, which admits later disclosed editions of the integrator's
+records.
 
 These records are outside assets/. The entrypoint does not bind or execute
 the promotion records. Historical tier-1 and pending-filing descriptions in
@@ -83,9 +84,9 @@ reads are listed by path in
 origin is in the history.
 The target is `Collatz.L3.claim : Collatz.L3.statement`.
 [PROSE_STATEMENT.yaml](assets/examiner/keeper/subject/PROSE_STATEMENT.yaml)
-retains the exact 868-byte statement field;
+retains the exact statement field;
 [FORMAL_SURFACE.lean](assets/examiner/keeper/subject/FORMAL_SURFACE.lean)
-retains the exact 3072-byte semantic surface.
+retains the exact semantic surface.
 [SUBJECT_ORIGIN.json](assets/examiner/keeper/subject/SUBJECT_ORIGIN.json)
 identifies the eleven declaration bodies, their source paths and first lines
 at the canonical origin.
@@ -138,9 +139,9 @@ identifies the declaration bodies the grader confirmed at the canonical
 origin), the examiner's sealed original report
 ([REPORT_ORIGINAL.md](assets/examiner/REPORT_ORIGINAL.md), the exact bytes the
 grade in `GRADING.json` names, never committed under their own name and so
-held only by this snapshot, which keeps the session and phase names the
-examiner wrote and which the reference linter's machine-local sweep exempts
-by declaration for that reason), the grader's structured grade
+held only by this snapshot, which keeps the identifiers the examiner wrote
+and which the reference linter's machine-local sweep exempts by declaration
+for that reason), the grader's structured grade
 (`GRADING.json`, kept as the
 grader wrote it), and the nine `grading_inputs/` files the grader read.
 Changing any of them would change what the examiner ran, what the grader
@@ -164,12 +165,12 @@ REPORT.json describe that report at completion; the integrator notice records
 the subsequent acceptance.
 
 The examiner REPORT.md reviewer line, both RETENTION.json files, the grader
-ACTUAL_READS.json, BINDINGS.json and the promotion DECISION.json name the
-examiner and grader by role and model, edited in place under convention 9;
-the two RETENTION.json files and PROJECTION.json disclose the changes to the
-records they cover, and the verdicts, subject revisions, paths and dates are
-unchanged. The preserved snapshots, including REPORT.json and GRADING.json,
-keep the session names the examiner and grader wrote.
+GRADING.md and ACTUAL_READS.json, BINDINGS.json and the promotion
+DECISION.json name the examiner and grader by role and model, edited in place
+under convention 9; the two RETENTION.json files and PROJECTION.json disclose
+the changes to the records they cover, and the verdicts, subject revisions,
+paths and dates are unchanged. The preserved snapshots, including REPORT.json
+and GRADING.json, keep the identifiers the examiner and grader wrote.
 
 The [examiner inventory](assets/examiner/ACTUAL_READS.json) and
 [grader inventory](assets/grader/ACTUAL_READS.json) distinguish repository,

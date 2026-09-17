@@ -42,8 +42,8 @@ cluster specifics see lean_wall_windows.
 
 [[lean_wall_windows|lean_wall_windows]]: The windowed level-3 format vocabulary
 in the Wall Lean corpus: what the L175 claim folder carries as shared `namespace
-Collatz` leaves, the dedup/de-privatization decisions, and the build gotchas
-future masons of this cluster (an eventual L160 owner and its siblings) need.
+Collatz` leaves, which parts of L160 those leaves do and do not formalize, and
+the build gotchas of this cluster.
 
 [[math_authoring|math_authoring]]: Mechanics of authoring claim pages under
 collatz/ with the wiki CLI: name normalization, link forms, generated stubs,

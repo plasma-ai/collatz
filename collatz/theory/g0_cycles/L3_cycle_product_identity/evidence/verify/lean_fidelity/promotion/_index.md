@@ -60,8 +60,8 @@ coverage, eligibility, limit and independence fact is unchanged. No original
 location or command is reconstructed or executed by this filing.
 
 Fable discloses its lifecycle-operator role, distinct from author, examiner,
-grader and root, and the model-family overlap with the grader's separate blind
-session. Independence remains accepted as disclosed. The interpretation of
+grader and root, and the model-family overlap with the separate blind grader.
+Independence remains accepted as disclosed. The interpretation of
 positive clauses, repeated visits and negative nontransfer, the grader's
 limits, and the missing older historical primary report remain unchanged in
 the decision. Statements there about tier 1 or pending citations describe the

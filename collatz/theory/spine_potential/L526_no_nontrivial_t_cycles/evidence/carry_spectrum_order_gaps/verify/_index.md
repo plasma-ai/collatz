@@ -1,8 +1,8 @@
 ---
 name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify
 desc: |
-  The pooled fresh-context four-lot verification of the ladder/corner
-  docket, adopted whole: the steward's report of record at pin
+  The fresh-context four-lot batch verification of the ladder/corner
+  docket, adopted whole: the reviewer's report of record at pin
   d4dcc55e, the docket record, and the four independent keeper legs
   with their planted controls — Lot 1's refutation-failed leg for the
   universal-prefix ladder, and the legs reproducing the three narrow
@@ -11,17 +11,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T08:53:05Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/_index|..]]
 
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/README|README]]: Docket record for the pooled fresh-context four-lot cycle over the
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/README|README]]: Docket record for the fresh-context four-lot batch review of the
 ladder/corner docket (frozen pin d4dcc55e): the four verdicts, the
-claim page each is booked on, the adopted keeper legs and their
-planted controls, and the provenance of the adoption.
+page each is carried on, the adopted keeper legs and their planted
+controls, and the provenance of the adoption.
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot1_universal_ladder/_index|lot1_universal_ladder/]]: Lot 1's adopted keeper leg and its rerun page: the disjoint
 bit-mask/Horner reproduction of the universal-prefix ladder over 105
@@ -56,8 +56,9 @@ clauses only — adopted whole beside its four keeper legs.
 ***
 
 This route's independent verification lane. The verdicts here move no tier:
-each is carried on the claim page the docket record names, and grading belongs
-to those pages. A normal run of Lot 1's leg is a refutation attempt whose
-failure is the result; the other three legs exit 0 on reproducing their
-refutations. Committed output carries zero evidentiary weight — re-run the
-legs, and their planted controls, before trusting a line.
+each is carried on the page the docket record names, no page asserts a tier
+on the strength of these verdicts, and the grader's record for this cycle is
+not retained in this repository. A normal run of Lot 1's leg is a refutation
+attempt whose failure is the result; the other three legs exit 0 on
+reproducing their refutations. Committed output carries zero evidentiary
+weight — re-run the legs, and their planted controls, before trusting a line.

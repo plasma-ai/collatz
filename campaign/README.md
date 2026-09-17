@@ -1,9 +1,12 @@
 # Campaign
 
 Campaign holds the stations and guides for sustained Collatz research using
-Fractal. The mathematical corpus works without it; begin with the repository
-[README](../README.md) and [AGENTS](../AGENTS.md) for the shared contribution
-rules.
+Fractal. [Fractal](https://github.com/plasma-ai/fractal) is an
+agent-orchestration harness: it launches a station as a node, an autonomous
+agent loop in its own worktree that can spawn bounded children, and it is
+installed separately from the repository's uv environment. The mathematical
+corpus works without it; begin with the repository [README](../README.md) and
+[AGENTS](../AGENTS.md) for the shared contribution rules.
 
 [Stations](stations/README.md) are reusable role templates. A launched instance
 is a **node** with its own private commission and resources. The seven stations

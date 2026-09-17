@@ -152,8 +152,9 @@ L1, L2, and L375 form a tier-2 base. The corner program isolates the `m = 92`
 frontier and records the limits of a complete census. Its phase-blind, local
 `p`-adic, and normalized-kernel families meet explicit walls. The
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative-phase wall]]
-carries a tier-1 warrant; the independent report and decisive harness are in
-the corner approach's
+was reviewed whole under the refutation charge with refutation failed and
+asserts no claim tier; the independent report and decisive harness are in the
+corner approach's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|verification evidence]].
 
 The end-to-end approaches are
@@ -196,7 +197,9 @@ fiber multiplicity cannot supply that exclusion. The needed comparison is
 oriented, global, and at the full modulus. Fourier magnitudes, local decodes,
 and nonnegative normalized kernels do not provide it.
 
-The universal carry-ladder lemma has a tier-1 whole-statement survivor record at
+The universal carry-ladder lemma was reviewed whole under the refutation charge
+with refutation failed and asserts no claim tier; the report and keeper leg are
+linked from
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma|its lemma page]].
 Three narrower scope or identity failures must travel with the surrounding
 survivors: least pinning depth is 46, not 47, in the `p`-adic depth wall;

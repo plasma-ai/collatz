@@ -1,6 +1,6 @@
 {
   "kind": "L3_non_author_promotion_disposition",
-  "issuer": "Non-author promotion decider: a Claude Fable 5.1 session (Fable), distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
+  "issuer": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
   "at": "2026-09-14T10:13:44.151985+00:00",
   "decision": {
     "claim_id": "L3",
@@ -117,8 +117,8 @@
   },
   "prong_2_whole_statement_fidelity_audit": {
     "examiner": {
-      "name": "the independent Codex examiner session",
-      "description": "independent Codex examiner, fresh blind sealed session commissioned separately from the session that registered L3 and from that author's collaborators",
+      "name": "the independent Codex examiner",
+      "description": "independent Codex examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
       "report_json_exact_graded": {
         "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/REPORT.json"
       },
@@ -135,7 +135,7 @@
       "edition_note": "The retained REPORT.md is a disclosed edition of the graded sealed original: an integrator relocated command/read-set paths, added an edition notice and later replaced its subject identity table by the list of retained subject files; RETENTION.json enumerates every change. REPORT.json and all ten keeper files are exact originals."
     },
     "grader": {
-      "name": "the distinct grader session (Claude Fable 5.1, fresh blind sealed)",
+      "name": "the distinct grader (Claude Fable 5.1, fresh-context, blind and sealed)",
       "grading_json": {
         "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/grader/GRADING.json"
       },
@@ -187,7 +187,7 @@
         "no Lean check executed on the canonical tree",
         "grading only; no second examination, no proof verification, no tier assertion, no metadata edits"
       ],
-      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice and edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest; RETENTION.json enumerates every change. GRADING.json is an exact original."
+      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, and later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences; RETENTION.json enumerates every change. GRADING.json is an exact original."
     },
     "target": "Collatz.L3.claim : Collatz.L3.statement",
     "examined_subject": {
@@ -223,7 +223,7 @@
     {
       "condition": "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/",
       "status": "MET",
-      "evidence": "The reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session, are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
+      "evidence": "The reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
     }
   ],
   "subject_continuity_verified_by_fable": {
@@ -270,7 +270,7 @@
     "scope": "Retained-asset identity, current prose/declaration/defining-file/manifest-row binding, unchanged Python keeper and both standalone Lean checks; not a repository build or claim axiom audit (those are the clean gate)."
   },
   "disclosed_limits_preserved": [
-    "Independence is graded as disclosed: the examiner commission, session history and primary isolation records were not supplied to the grader; mechanical isolation facts support but do not by themselves prove what the examiner read.",
+    "Independence is graded as disclosed: the examiner commission, the history of the examiner's separation from the author and primary isolation records were not supplied to the grader; mechanical isolation facts support but do not by themselves prove what the examiner read.",
     "Negative-reading interpretation: clause (v) is read as the loss of the positive deductions (ii)-(iv) on negative cycles, not as an assertion that negative-cycle ratios are never convergents; (iii)-(iv) inherit the positive-cycle and k >= 1 hypotheses; repeated visits retain multiplicity.",
     "The older historical refutation-campaign summary supporting the tier-1 standing still lacks its primary report and exact reviewed inputs; this fidelity finding and this decision do not supply it and are separate from that limitation.",
     "The canonical checkout was excluded from the examination and the grading; the surface-to-canonical link rests on SUBJECT_ORIGIN.json, the manifest row, whole-file defining identities and the executed keeper binding, not on a second examination.",
@@ -286,8 +286,8 @@
       "the grader or author of the grade",
       "root/integrator"
     ],
-    "issuer_role": "lifecycle operator of the examiner and grader sessions and of the clean-gate intake; operator custody only, no mathematical content supplied to either session before its verdict.",
-    "model_family_overlap": "This seat and the grader node both run Claude Fable 5.1; they were distinct sessions, and the grader ran as a fresh blind sealed node. Disclosed so root and readers can weigh it.",
+    "issuer_role": "lifecycle operator of the examiner and grader work and of the clean-gate intake; operator custody only, no mathematical content supplied to the examiner or the grader before its verdict.",
+    "model_family_overlap": "The decider and the grader both run Claude Fable 5.1; they were distinct, and the grader ran fresh-context, blind and sealed. Disclosed so root and readers can weigh it.",
     "nature_of_this_decision": "Applies the grader's recorded conditional support (tier_supported_by_combined_evidence 2 with three filing conditions; tier_asserted_by_grader null) after verifying each condition against retained evidence at the exact revision. It is an eligible non-author decision for root to file, not self-promotion by any author, and not a substitute for the grade.",
     "root": "root, the integrator, is the author, supplied no tier assertion, and files this decision mechanically."
   },
@@ -307,11 +307,11 @@
     "required_citations": [
       "the non-author clean gate at dcf6bc8f (its receipt retained as promotion/CLEAN_GATE_SUMMARY.md and promotion/CLEAN_GATE_RECORD.json)",
       "this decision record (retained as promotion/DECISION.json with its edition ledger PROJECTION.json)",
-      "the reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session (already named on the claim page)"
+      "the reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1), already named on the claim page"
     ],
     "caution_retained_asset_set": "Retain the gate summary and this decision outside assets/ (evidence/verify/lean_fidelity/promotion/). The evidence entrypoint binds the defining and environment files by revision, stages the keeper from FILING.json and does not read this directory.",
     "gates": "collatz ledger; wiki update/lint on all three roots; collatz gate --lean; the filing commit must leave lean/ unchanged.",
-    "not_by_fable": "No canonical commit, push or edit from this seat."
+    "not_by_fable": "No canonical commit, push or edit by the decider."
   },
   "not_asserted": [
     "acceptance or truth of any Collatz result beyond L3 as stated",

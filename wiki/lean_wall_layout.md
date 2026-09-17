@@ -29,11 +29,12 @@ area-shared vocabulary module:
   L224 reflection layer).
 - Vocabulary landing without a claim surface (a proved card that discloses a
   kernel scope narrower than its statement; the disclosed fragments land as
-  plain `namespace Collatz` decls and the card pin names them):
-  `L224_C2bTheoremR6` (pin `Collatz.veryHigh_bound`). The module headers carry
-  provenance plus an explicit NOT-covered disclosure. This shape is disclosed
-  and reversible: a deliberate expansion to the full claim surface reworks this
-  one folder only.
+  plain `namespace Collatz` decls, the card's `lean:` cell stays empty under the
+  corpus law's own-namespace rule, and the card's standing prose names them):
+  `L224_C2bTheoremR6` (`Collatz.veryHigh_bound` in `Frames.lean`). The module
+  headers carry provenance plus an explicit NOT-covered disclosure. This shape
+  is disclosed and reversible: a deliberate expansion to the full claim surface
+  reworks this one folder only.
 - `Wall/Common.lean`: the shared chain-word layer (wE / rho / Realized abbrevs,
   margin identities, completion-congruence bank). It qualifies as area-common
   because the three chains folders all consume it. Nothing else has been

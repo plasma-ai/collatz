@@ -211,9 +211,10 @@ separate independent review obligation for a completed full source-proof
 reconstruction.
 
 Native Lean claims use the declarations and manifest in
-[Lean authoring](../../wiki/lean_authoring.md). At tier-2 promotion, the
-non-author clean-checkout gate in [the Lean README](../../lean/README.md) checks
-the adopted committed tree. It complements the independently graded
+[Lean authoring](../../wiki/lean_authoring.md). At tier-2 promotion, the tier
+law in [anatomy](../../wiki/anatomy.md#tiers) requires the non-author
+clean-checkout gate, whose command [the Lean README](../../lean/README.md)
+gives, over the adopted committed tree. It complements the independently graded
 whole-statement fidelity report; a successful build supplies neither that report
 nor whole-statement coverage. Retain exact subjects, independent reports,
 inputs, and keeper code under the corpus

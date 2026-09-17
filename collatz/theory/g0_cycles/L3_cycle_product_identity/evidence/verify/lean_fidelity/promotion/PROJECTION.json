@@ -224,8 +224,8 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
         "operation": "add",
-        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice and edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest; RETENTION.json enumerates every change. GRADING.json is an exact original.",
-        "reason": "Describe the retained edition without a digest; RETENTION.json carries the edition list."
+        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, and later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "reason": "Keep the edition note accurate after the role-citation edits to GRADING.md, which its RETENTION.json lists."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examined_subject/note",
@@ -376,6 +376,72 @@
         "operation": "replace",
         "retained_value": "the reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session (already named on the claim page)",
         "reason": "Name the reviewer and grader by role and model rather than by session name (convention 9); the citation requirement is unchanged."
+      },
+      {
+        "json_pointer": "/issuer",
+        "operation": "replace",
+        "retained_value": "Non-author promotion decider (Fable): Claude Fable 5.1, distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
+        "reason": "Name the decider by role and model alone; the earlier role description still called it a session (convention 9). The alias Fable, its model and its distinctness from author, examiner, grader and integrator are kept."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/name",
+        "operation": "replace",
+        "retained_value": "the independent Codex examiner",
+        "reason": "Name the examiner by role alone; the earlier value still called it a session (convention 9). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
+        "operation": "replace",
+        "retained_value": "independent Codex examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
+        "reason": "Describe the examiner and the registration author by role and independence facts without the word session (convention 9). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/name",
+        "operation": "replace",
+        "retained_value": "the distinct grader (Claude Fable 5.1, fresh-context, blind and sealed)",
+        "reason": "Name the grader by role, model and independence facts alone; the earlier value still called it a session (convention 9). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
+        "operation": "replace",
+        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, and later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author without the word session in two limit sentences; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "reason": "Keep the edition note accurate after the role-citation edits to GRADING.md, which its RETENTION.json lists."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/2/evidence",
+        "operation": "replace",
+        "retained_value": "The reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f.",
+        "reason": "Name the grader by role and model without the word session (convention 9); the condition, its status and the filing revision are unchanged."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/issuer_role",
+        "operation": "replace",
+        "retained_value": "lifecycle operator of the examiner and grader work and of the clean-gate intake; operator custody only, no mathematical content supplied to the examiner or the grader before its verdict.",
+        "reason": "Describe the operator role by the roles it operated rather than by sessions (convention 9); the custody and no-content facts are unchanged."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/model_family_overlap",
+        "operation": "replace",
+        "retained_value": "The decider and the grader both run Claude Fable 5.1; they were distinct, and the grader ran fresh-context, blind and sealed. Disclosed so root and readers can weigh it.",
+        "reason": "State the model-family overlap by role without seat, node or session names (convention 9); the overlap, distinctness and isolation facts are unchanged."
+      },
+      {
+        "json_pointer": "/root_filing/required_citations/2",
+        "operation": "replace",
+        "retained_value": "the reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1), already named on the claim page",
+        "reason": "Name the grader by role and model without the word session (convention 9); the citation requirement is unchanged."
+      },
+      {
+        "json_pointer": "/root_filing/not_by_fable",
+        "operation": "replace",
+        "retained_value": "No canonical commit, push or edit by the decider.",
+        "reason": "Describe the decider by role rather than by seat (convention 9); the fact is unchanged."
+      },
+      {
+        "json_pointer": "/disclosed_limits_preserved/0",
+        "operation": "replace",
+        "retained_value": "Independence is graded as disclosed: the examiner commission, the history of the examiner's separation from the author and primary isolation records were not supplied to the grader; mechanical isolation facts support but do not by themselves prove what the examiner read.",
+        "reason": "Describe the unsupplied examiner records by the examiner's separation from the author without the word session (convention 9); the preserved limit is unchanged in substance. The grader's limits array under prong_2_whole_statement_fidelity_audit reproduces the limits of the exact GRADING.json and is left as the grader wrote it."
       }
     ]
   },

@@ -48,13 +48,13 @@ on local node branches and out of ordinary public corpus ancestry.
 
 Route useful knowledge to its durable home when it is understood:
 
-| Material                                                              | Home                                                  |
-| --------------------------------------------------------------------- | ----------------------------------------------------- |
-| Precise claim, proof, refutation, or independent verification warrant | The owning claim in `collatz/theory/`.                |
-| Proof route, useful experiment, gap, or failed approach               | Its topic in `collatz/research/`.                     |
-| Literature exposition or an individually addressable source result    | `collatz/library/`.                                   |
-| Harness-independent conventions and reusable tools                    | `wiki/`, `tools/`, or `scripts/`, according to scope. |
-| Reusable Fractal behavior or operating guidance                       | `campaign/stations/` or its owning guide.             |
+| Material                                                              | Home                                      |
+| --------------------------------------------------------------------- | ----------------------------------------- |
+| Precise claim, proof, refutation, or independent verification warrant | The owning claim in `collatz/theory/`.    |
+| Proof route, useful experiment, gap, or failed approach               | Its topic in `collatz/research/`.         |
+| Literature exposition or an individually addressable source result    | `collatz/library/`.                       |
+| Harness-independent conventions and reusable tools                    | `wiki/` or `tools/`, according to scope.  |
+| Reusable Fractal behavior or operating guidance                       | `campaign/stations/` or its owning guide. |
 
 A provisional claim, open route, or precise failed attempt can be valuable. Its
 mathematical qualifications survive integration. Retain necessary witnesses,

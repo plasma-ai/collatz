@@ -8,9 +8,9 @@ desc: |
   coexist with any phase-blind summary fixed. Walls the
   CVP/covering-radius/transference class and the absolute-value
   circle method; survives the all-block-profiles union and the
-  non-wrapping restriction. Tier 1: survived independent
-  fresh-context adversarial verification whole; standing on the
-  parent countersign.
+  non-wrapping restriction. Reviewed whole under the refutation
+  charge, refutation failed; the grader's record is not retained;
+  no claim tier.
 tags: []
 sources: []
 created: 2026-07-31T10:40:54Z
@@ -23,34 +23,34 @@ updated: 2026-07-31T10:40:54Z
 
 ***
 
-**Tier: 1 (survived independent fresh-context adversarial
-verification; the standing rests on the parent countersign).** The
+**Standing: reviewed whole under the corpus's refutation charge, with
+refutation failed; this research page asserts no claim tier.** The
 whole page — the determinant/containment argument, the strengthened
 epsilon certificate Delta > 2^(A-74) + 2^(A-100) with
 w < A - 100 closing the W6 non-wrapping crack, the Fourier
 normalization, and the (7,5) exemplar figures — survived an isolated
-fresh-context verifier's refutation attempt whole (refutation-failed; the
+fresh-context reviewer's refutation attempt whole (refutation-failed; the
 report re-established the load-bearing inequalities with a fourth log
 decomposition and exact rational tails, reproduced the 32,444
 signed-state triples / 31,939 residues / zero in-window residue count
 directly modulo the quoted prime by a different algorithm, and
-confirmed the modulus-fidelity sensitivity leg). The verifier noted the
+confirmed the modulus-fidelity sensitivity leg). The reviewer noted the
 older W6f evidence leg is insufficient IN ISOLATION — the strengthened
 certificate, separately stated on this page, is the load-bearing leg.
-The two verification acts, named: (1) the isolated fresh-context
-verification node (Lot 2 of its report — the refutation-failed-whole
-verdict above); (2) the countersigning parent node, whose non-author
-countersign (its audits ledger, "Countersign — g0's relative_phase_wall
-tier-1 booking (pool9 Lot 2)") is the act the tier-1 assertion rests on
-— the assertion is never the author's. Durable attribution: the verified
-page state is frozen pin `fcd08fb40b8834aa267eda51b37269f495dc6fba`; the
-verification node's report is retained at `evidence/verify/report.md`
-(Lot 2) and its decisive harness at
-`evidence/verify/relative_phase_wall/audit.py`.
-Evidence-coverage note, per the countersign: the verifier's harness has only
-one negative control, acting on the hit side, and never exercises the
-avoid-side epsilon leg the tier-1 standing leans on; the countersign's disjoint
-epsilon re-derivation is retained as the keeper leg
+Durable attribution: the reviewed page state is frozen pin
+`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the reviewer's report is
+retained at `evidence/verify/report.md` (its sections on this page) and
+its decisive harness at `evidence/verify/relative_phase_wall/audit.py`.
+The report moves no tier, and no grader's record is retained in this
+repository, so this page carries the verdict and no standing beyond it;
+a claim tier belongs to a claim page, and none has been minted for the
+wall's results.
+Evidence-coverage note: the retained harness's corner leg requires the
+avoid-side epsilon certificate that §7's count leans on as a pass
+condition but plants one control only, inflating the hit-side window
+exponent, and none that perturbs that certificate; a disjoint
+re-derivation of the certificate, adopted from the grader's countersign,
+is retained as the keeper leg
 `evidence/verify/relative_phase_wall_epsilon_keeper.py` (terminal
 `RPW_EPSILON_KEEPER_OK`, exit 0; discriminating control
 `--control eps73` exits 1).

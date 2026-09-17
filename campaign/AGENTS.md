@@ -49,21 +49,23 @@ grading an independent audit.
    required documents, and real checks before launch. Template and child
    repository revisions can differ; template diff alone does not check the
    repository guidance the worker will read.
-6. **Keep runtime private.** Latch local operation before spawning. Commit
-   inspected setup, seed, and config in authorized Fractal work under the org
-   exception and [runtime](guides/runtime.md); do not blanket-ignore
-   `.fractal/`. Keep mutable runtime files excluded and private node history
-   local. Public contributions contain durable work, not commissions, budgets,
-   messages, queues, logs, or recovery notes. Preserve exact mathematical inputs
-   and verification warrants in their corpus homes.
+6. **Keep runtime private.** Latch local operation before spawning. In
+   authorized Fractal work, commit the inspected setup, seed, configuration, and
+   generated wiki scaffold without separate approval, as
+   [runtime](guides/runtime.md) describes; that permission covers nothing else.
+   Do not blanket-ignore `.fractal/`. Keep mutable runtime files excluded and
+   private node history local. Public contributions contain durable work, not
+   commissions, budgets, messages, queues, logs, or recovery notes. Preserve
+   exact mathematical inputs and verification warrants in their corpus homes.
 7. **Finish the integration.** Screen the actual candidate and target, using
    `--exclude-prefix .fractal/` only with a procedure that restores that runtime
    path. Inspect the resulting content and history, validate the assembled
    destination with a station's `validate.sh` (the full battery; node commit
-   hooks run the Lean legs only when `lean/` changed), and observe actual
-   completion. The validated-tree receipt is a gate convenience and never an
-   acceptance record; a tier-2 warrant stays bound to its checked commit until a
-   fresh non-author clean gate. The parent/operator checks late returns and
-   remaining obligations after the loop exits; a runtime status or force-save
-   does not prove checked delivery. Preserve useful partial work at its honest
-   standing; a fresh contributor must not inherit run cleanup.
+   hooks skip the Lean legs only when a valid receipt covers the prospective
+   `lean/` tree), and observe actual completion. The validated-tree receipt is a
+   gate convenience and never an acceptance record; a tier-2 warrant stays bound
+   to its checked commit until a fresh non-author clean gate. The
+   parent/operator checks late returns and remaining obligations after the loop
+   exits; a runtime status or force-save does not prove checked delivery.
+   Preserve useful partial work at its honest standing; a fresh contributor must
+   not inherit run cleanup.

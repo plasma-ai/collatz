@@ -48,10 +48,13 @@ Lean uses [elan](https://github.com/leanprover/elan) and the toolchain pinned in
 (
   cd lean &&
   lake exe cache get &&
-  lake build &&
-  lake exe audit --check
+  scripts/gate.sh
 )
 ```
+
+`lean/scripts/gate.sh` is the complete Lean gate: `lake build`,
+`lake exe audit --check`, and the refusal-test stamp validation;
+`collatz gate --lean` runs the same script.
 
 The three wiki roots are `collatz/`, `wiki/`, and `campaign/guides/`. After
 changing claims, regenerate the ledger before updating the mathematics wiki:
@@ -92,8 +95,7 @@ gate executes it.
 - Read `wiki/math_authoring.md` (page mechanics and formatting) and
   `wiki/weaving.md` (how labeled links between claims, research, and sources are
   written) before writing corpus pages.
-- `scripts/` holds durable standalone helpers; `tools/` holds the shared
-  package.
+- `tools/` holds the shared package and its maintained commands.
 
 ## Binding conventions
 
@@ -103,8 +105,9 @@ gate executes it.
    distinguishable. Precise open and refuted claims belong in theory too.
 2. **Tier honesty.** Tiers are warranted by this tree: 2 = Lean kernel proof
    plus independent whole-statement fidelity audit; 1 = independent,
-   fresh-context adversarial verification; 0 = author-recorded. Never promote
-   your own work or claim a tier the retained evidence cannot support.
+   fresh-context adversarial verification; 0 = author-recorded. The complete
+   warrant for each tier is stated in `wiki/anatomy.md`. Never promote your own
+   work or claim a tier the retained evidence cannot support.
 3. **Timelessness.** Retained pages explain the mathematics and reusable
    procedures. Run logs, active assignments, budgets, queues, and session notes
    belong in ignored `tmp/`, local runtime storage, or outside the repository. A
@@ -119,7 +122,8 @@ gate executes it.
    their source and regenerate.
 6. **Gates before commits.** Wiki update and lint must be clean on all three
    roots; tools tests, ledger freshness, reference checks, display checks, and
-   pre-commit must pass. Lean changes require build and axiom audit. Use
+   pre-commit must pass. Lean changes require the complete Lean gate: build,
+   axiom audit, and refusal-test stamp validation (`lean/scripts/gate.sh`). Use
    `collatz gate --lean` for the full battery.
 7. **Claim IDs.** `L<n>` IDs are immutable and never reused. Coordinate new
    allocations with the maintainers before parallel work; uniqueness is checked

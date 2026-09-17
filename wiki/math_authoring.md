@@ -149,21 +149,21 @@ before exploring an idea. Shared provisional work and editable arguments follow
   environment has been tested. A staged harness that resolves `--python` as a
   cwd-relative Path passes only for absolute venv paths and silently fails bare
   invocation -- resolve interpreter arguments with a `shutil.which` resolver.
-- **Frozen checkers keep their frozen-era names.** A verifier checker preserved
-  verbatim under `evidence/verify/` follows the anatomy's verify-leg law:
-  maintained, never re-derived — mechanical maintenance (paths, filenames,
+- **Frozen checkers keep the names they had when frozen.** A verifier checker
+  preserved verbatim under `evidence/verify/` follows the anatomy's verify-leg
+  law: maintained, never re-derived — mechanical maintenance (paths, filenames,
   imports) is legal; the checks themselves are never edited. Preserve the exact
   audited subject and the maintenance history under [[verification]]. Keep that
   diff history trivial to audit: when one frozen module imports a sibling by
   filename (`from l434 import ...`), renaming the sibling forces a matching edit
-  inside the frozen file. Keep frozen files under their frozen-era names — even
-  across a claim-id renumber — and put a preserved-labels note on the
+  inside the frozen file. Keep frozen files under the names they had when frozen
+  — even when the claim folder moves — and put a preserved-labels note on the
   verification page instead of rewriting labels.
 - **Stray `__pycache__`.** Running evidence leaves `evidence/__pycache__/`
   behind; the math wiki's `.wiki/settings.json` exclude patterns cover
   `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so `wiki update`
   ignores it. Deleting the dirs
-  (`find math -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
+  (`find collatz -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
   hygiene, not a required pre-update step.
 - **Clear battery/driver residue BEFORE `wiki update`/`wiki lint`.** Update on
   residue ADOPTS untracked junk into tracked link rows. Legal `output/` homes
@@ -182,13 +182,11 @@ before exploring an idea. Shared provisional work and editable arguments follow
   wiki indexes. If a generated witness or finite data set becomes necessary to
   reproduce a result, retain it deliberately as a documented input under the
   claim's assets; a saved PASS banner is not evidence.
-- **A battery record predating a merge is stale for a finish gate whenever the
-  merge changed the BYTES of any in-set leg** -- even with perfect leg-set
-  equality, because coverage predicates are provenance-blind. The catch is a
-  certificate-provenance check: the log must exhibit output only the live bytes
-  print. (Witnessed on a leg whose census exponent changed form across a parent
-  merge -- both forms' inequalities were true, so the tooth catches provenance,
-  not a false statement.)
+- **A battery log predating a merge is not a gate result** even when the same
+  legs ran: it records what the pre-merge bytes printed, not what the merged
+  tree prints. Rerun the battery on the merged tree and read the fresh outputs;
+  a pre-merge log is a cached artifact, and [[anatomy|the rerun rule]] calls a
+  gate that reads one defective.
 - **Profile expensive evidence when it may expose avoidable work.** Rebuilding
   the same DFA for each sample can dominate an otherwise cheap computation;
   moving an invariant outside the loop preserves coverage. Use a bounded

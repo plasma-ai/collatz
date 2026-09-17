@@ -22,9 +22,11 @@ declarations live in plain `namespace Collatz` and are assembled as
 The [retained independent fidelity examination and accepted distinct grade](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
 cover the complete frozen five-clause proposition and its prose. This
 author-written correspondence account and the author checks confer no
-independent verification tier. L3 remains at tier 1 pending the separate
-non-author destination gate and eligible promotion; the older examination
-summary's missing primary report remains a distinct historical limitation.
+independent verification tier. L3 stands at tier 2 under the filed
+[non-author promotion decision](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/DECISION.json)
+at commit `dcf6bc8f`, which applies that examination and grade together with
+the completed non-author clean-checkout gate; the older examination summary's
+missing primary report remains a distinct historical limitation.
 
 ## Registration and semantic definitions
 
@@ -334,9 +336,9 @@ and the 3n-1 twin. That summary still does not identify the exact reviewed
 inputs or link its primary assessment.
 
 The separate [current fidelity record](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md)
-retains the independent examination by the Codex examiner session and the
-accepted distinct grade by the separate Claude Fable 5.1 grader session,
-both filed at commit `dcf6bc8f`.
+retains the independent examination by the Codex examiner and the accepted
+distinct grade by the separate Claude Fable 5.1 grader, both fresh-context and
+sealed, and both filed at commit `dcf6bc8f`.
 The grade covers the shared scope, clauses (i)-(v), their consequence sentences
 and their conjunction at the frozen subject. It retains the positive
 hypotheses of (iii)-(iv), the traversal's multiplicities, and the reading of
@@ -346,10 +348,11 @@ proposition bodies, including the five shared definitions that the generated
 L3 statement hash does not unfold. The retained driver checks these identities
 and runs the unchanged finite Python keeper and standalone Lean surface and
 keeper. These checks do not substitute for the adopted revision's non-author
-clean-checkout gate. The claim stays at tier 1 until the separate eligible
-promotion decision. The correspondence account above remains author-written;
-the new independent finding does not supply the primary report that the
-earlier verification lacks.
+clean-checkout gate, which the
+[promotion filing](../../../../collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index.md)
+records together with the decision that warrants tier 2. The correspondence
+account above remains author-written; the independent fidelity finding does
+not supply the primary report that the earlier verification lacks.
 
 [AuthorChecks.lean](AuthorChecks.lean) contains exact kernel computations on
 the positive cycle, its rotation, the negative cycles through -1, -5, and -17,

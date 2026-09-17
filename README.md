@@ -6,7 +6,9 @@ A research repository working toward a proof or disproof of the Collatz
 Conjecture: precise claims, proofs, refutations, research directions, and the
 evidence needed to check them. Humans and agents can contribute using their
 preferred tools. [Campaign](campaign/README.md) provides optional stations and
-guides for agent campaigns using Fractal.
+guides for agent campaigns using
+[Fractal](https://github.com/plasma-ai/fractal), an agent-orchestration harness
+installed separately.
 
 **The conjecture remains open.** The corpus includes a Lean-proved reduction of
 the conjecture to three named mathematical targets. Its other claims carry
@@ -57,7 +59,6 @@ Some central results and targets:
 | `lean/`             | The Lean project and universal axiom audit.                             |
 | `tools/`            | Shared mathematical code, generators, and repository checks.            |
 | `tests/`            | Python tooling tests and repository-wide checks.                        |
-| `scripts/`          | Durable standalone helpers for repository work.                         |
 | `campaign/`         | Optional templates and the reference wiki in `campaign/guides/`.        |
 
 The mathematics is one wiki with three subject directories. An open or refuted
@@ -84,8 +85,9 @@ uv sync --group test --group lint --group type
 See [AGENTS.md](AGENTS.md) for the Lean toolchain and wiki tooling setup.
 
 ```sh
-# Build Lean and check axiom hygiene and manifest freshness.
-(cd lean && lake build && lake exe audit --check)
+# Fetch the mathlib cache, then run the Lean gate: build, axiom audit, and
+# refusal-test stamp validation.
+(cd lean && lake exe cache get && scripts/gate.sh)
 
 # From the repository root, run a particular claim's evidence.
 uv run --no-sync python collatz/theory/<area>/<claim>/evidence/main.py --quick
@@ -107,6 +109,7 @@ Verification tiers describe the scrutiny the retained record supports:
 - **1:** independent, fresh-context adversarial verification.
 - **0:** author-recorded work.
 
-The [verification standard](wiki/verification.md) explains the requirements.
+The [corpus law](wiki/anatomy.md) states the complete warrant for each tier; the
+[verification standard](wiki/verification.md) explains the review requirements.
 Useful witnesses, exact inputs, and independent mathematical assessments remain
 part of the corpus so readers can inspect and rerun the work.

@@ -3,9 +3,8 @@ name: lean_wall_windows
 desc: >
   The windowed level-3 format vocabulary in the Wall Lean corpus: what
   the L175 claim folder carries as shared `namespace Collatz` leaves,
-  the dedup/de-privatization decisions, and the build gotchas future
-  masons of this cluster (an eventual L160 owner and its siblings)
-  need.
+  which parts of L160 those leaves do and do not formalize, and the
+  build gotchas of this cluster.
 created: 2026-07-24T07:18:48Z
 updated: 2026-07-24T07:18:48Z
 ---
@@ -16,7 +15,8 @@ The L175 claim folder (`lean/Collatz/Wall/L175_WindowedFormatInfeasibility/`) is
 the FIRST consumer of the L160 window vocabulary, so per the first-consumer rule
 that vocabulary lives as shared leaves INSIDE the folder, in plain
 `namespace Collatz` (mathlib naming, no L-prefixes). Promotion to
-`Wall/Common.lean` is the area manager's call at the third consumer.
+`Wall/Common.lean` follows the third-claim rule in `lean/README.md`: at the
+third committed consumer, not before.
 
 ## Shared leaves (plain `namespace Collatz`)
 
@@ -29,35 +29,37 @@ that vocabulary lives as shared leaves INSIDE the folder, in plain
   validity), the cast bridges, the feasibility bridges
   `t3rFeasible_of_feasCert27/M37`, `t3rFeasible_mono_27`, the ceiling bridge
   `not_t3rFeasible_of_ceilCert27`, the logb digit quartet
-  `logb_ge/gt/lt/le_of_pow`, and `feasSet`/`gammaW`/`gammaZ`. Helpers that were
-  `private` in the frozen L160 module and re-proved verbatim by the frozen L175
-  module are de-privatized here once: `rayClass_mem_range`,
-  `liftMin_le_of_trio`, `winWt_nonneg`, the logb quartet.
+  `logb_ge/gt/lt/le_of_pow`, and `feasSet`/`gammaW`/`gammaZ`. Four helpers
+  consumed by `Corners.lean`, `TailEngine.lean`, `GammaFacts.lean` and
+  `Proof.lean` are deliberately non-private: `rayClass_mem_range`,
+  `liftMin_le_of_trio`, `winWt_nonneg`, the logb quartet. The cast and
+  weight-arithmetic lemmas and `child9_trio_mem` stay `private`.
 - `Certificates.lean` — the W1/W3 integer certificate vectors and kernel-checked
   pins: `uW1pos/neg`, `vW1pos/neg`, `uW3pos/neg`, `vW3pos/neg`, `w1_feasible_*`,
   `w1_ceiling_*`, `w3_feasible_*`, and the pin memberships `w1_pin_mem_*`,
-  `w3_pin_mem_*`. Note `vW3pos`/`vW3neg` double as L175's corner-1 certificate
-  vectors (the frozen corpus kept byte-identical copies named `wC1`/`wC1m`;
-  verified identical and deduplicated — corner certificate 1 is stated directly
-  on the W3 vectors).
+  `w3_pin_mem_*`. `vW3pos`/`vW3neg` double as L175's corner-1 certificate
+  vectors: `CornerCertsPos/Neg.lean` state corner certificate 1 directly on the
+  W3 vectors, and the folder keeps no separate copy.
 - `GammaFacts.lean` — the carried conditional gamma/price facts:
-  `gammaZ_lower_pos/neg` (CONDITIONAL on `BddAbove (feasSet (-37) _)` — the F2
-  hypothesis; claim L175's proof discharges it, and that conditional/discharge
-  handshake is the load-bearing seam of the pair: do not "simplify" it away),
-  `priceB_pin`, `priceB_upper_digits`, `priceB_conditional_pos/neg`. Holds the
-  four ^640000 digit certificates.
+  `gammaZ_lower_pos/neg` (CONDITIONAL on `BddAbove (feasSet (-37) _)`, the
+  explicit boundedness hypothesis; claim L175's proof discharges it, and that
+  conditional/discharge handshake is the load-bearing seam of the pair: do not
+  "simplify" it away), `priceB_pin`, `priceB_upper_digits`,
+  `priceB_conditional_pos/neg`. Holds the four ^640000 digit certificates.
 
 Claim-specific scaffolding (`namespace Collatz.L175`) lives in
 `TailEngine.lean`, `Corners.lean`, `CornerCertsPos/Neg.lean`, `Proof.lean`.
 
-Deliberately NOT carried from the frozen L160 module (unconsumed by L175): the
-W0 table theorems (`live_set_*`, `child_classes_*`, negation intertwining,
-doubling-orbit, trio partition), the W1 headline placements, the W3
-point-infeasibility pair and
-`CeilCertM37`/`not_t3rFeasible_point_of_ceilCertM37` (subsumed by the successor
-theorem), `gammaW_bracket/headline/le_ceiling`, `feasSet27_bddAbove_*`,
-`grid_soundness`, and the packaged row theorem. An eventual L160 owner adds
-those beside (or re-imports) these leaves.
+Not formalized in this folder, because L175 does not consume them: L160's
+from-scratch table statements (the live sets and child classes as enumerated
+tables, the mod-27 negation intertwining, the doubling 18-cycle, the disjoint
+lift trios), the `gammaW` bracket `(0.4393, 0.4495)` and its placement above the
+windowed floor `7/16`, the W3 point infeasibility at `q = 100663/10^5` (the
+interval theorem `not_t3rFeasible_Icc_of_cornerCertM37` in `Corners.lean`,
+instantiated at corner 1, covers the point), the grid-soundness inequality
+`3^64 > 2^101`, the delta reconciliation table, and the window-violation witness
+family. The L160 card carries no `lean:` pin; a formalization of L160 adds those
+beside these leaves.
 
 ## Build notes (this cluster)
 
@@ -75,6 +77,3 @@ those beside (or re-imports) these leaves.
   (exponentiation threshold warning, then `maxRecDepth`). Either give the
   certificate leaf the same imports as its consumers, or keep the
   `decide +kernel` inline at the use site.
-- Cosmetic: `Corners.lean` carries one byte-faithful no-op `push_cast`
-  (unusedTactic warning at the p = 0 branch of `cornSum_cast`), inherited from
-  the frozen module; harmless, kept for carry fidelity.

@@ -1,7 +1,7 @@
 {
   "kind": "accepted_grading_retention_with_portable_read_inventory",
-  "reviewer": "the independent Codex examiner (fresh blind sealed session)",
-  "grader": "the distinct grader (Claude Fable 5.1, fresh blind sealed session)",
+  "reviewer": "the independent Codex examiner (fresh-context, blind and sealed)",
+  "grader": "the distinct grader (Claude Fable 5.1, fresh-context, blind and sealed)",
   "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
   "subject_pin_note": "The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
@@ -247,6 +247,36 @@
       "old_description": "The witness clause stating that the 12 operating/environment files have identical SHA-256 at the pin and that the truncated digest of the SUBJECT_PROVENANCE.json copy equals the committed file's digest; the digest is not reproduced.",
       "new": "the 12 operating/environment files present in my worktree equal the files at the pin; the `SUBJECT_PROVENANCE.json` copy equals the committed file |",
       "classification": "revision-citation edition: the grader's file comparisons are stated as equal files at the pin without a digest; the finding is unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The edition notice stating that an integrator edited two eligibility-table cells and added the notice.",
+      "new": "> Portable filing edition. The grading and verdict below are the grader's;\n> the grade applies to the examiner's sealed original report. An integrator\n> edited the grader bullet, two eligibility-table cells and two limit\n> sentences and added this notice; RETENTION.json lists every edition change.\n\n",
+      "classification": "role-citation edition: the notice counts the grader bullet and the two limit sentences among the edited passages; nothing else in the notice changed"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The grader bullet naming the grader and the examiner by their harness node names and the preparation step by its step name.",
+      "new": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; subscription\n  table empty at preparation. Distinct from the registration author, from the\n  examiner (the independent Codex examiner), and from the operator. I did not\n  author or collaborate on the subject or the report and did not build on\n  either.",
+      "classification": "role-citation edition: the grader is described by role, model and independence facts and the examiner by role (binding convention 9); the independence facts, the distinctness statements and the grader's non-authorship sentence are unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The reviewer disclosure cell of the revision-citation edition, which still described the examiner and the registration author as sessions.",
+      "new": "| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`) and its collaborators;",
+      "classification": "role-citation edition: the examiner and the registration author are described by role (binding convention 9); the disclosure, finding and witness cells are otherwise unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The limit sentence of the eligibility finding, which described the unsupplied examiner records as the commission text, a session-separation history and primary channel records.",
+      "new": "eligible as a grader distinct from both. Limit: the examiner's commission text,\nthe history of its separation from the author, and primary channel records are\nnot among my inputs; the independence facts are graded as disclosed and\ncorroborated by the read log.\n",
+      "classification": "role-citation edition: the examiner's separation from the author is described by role without the word session (binding convention 9); the limit's substance, the eligibility finding and the corroboration sentence are unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The first bullet of the grading's limits section, which described the unsupplied examiner records as the commission, a session history and primary isolation records.",
+      "new": "- The examiner's commission, the history of its separation from the author and\n  primary isolation records were not supplied; independence is graded as\n  disclosed and corroborated by the read log and hash matches.\n",
+      "classification": "role-citation edition: the examiner's separation from the author is described by role without the word session (binding convention 9); the limit's substance and the corroboration sentence are unchanged"
     }
   ],
   "graded_scientific_inputs": {
@@ -283,7 +313,7 @@
   "limits": [
     "The exact original report was graded. Portable report/read-inventory editions are later integrator products with disclosed mechanical changes.",
     "All original paths, purposes and ordering in the grader inventory are preserved.",
-    "No private operating, session configuration, receipt, queue or budget bodies are copied.",
+    "No private operating, isolation configuration, receipt, queue or budget bodies are copied.",
     "KERNEL_AUDIT_HISTORY.json is the exact supplied historical scientific projection, not an underlying runtime receipt/log or a new execution.",
     "Historical receipt metadata cannot substitute for a non-author clean-checkout gate at the adopted revision.",
     "Independence was accepted as disclosed; primary historical isolation records were not supplied to the grader.",
@@ -291,8 +321,8 @@
   ],
   "historical_role_workspaces": {
     "grader": {
-      "role_identity": "the grader session",
-      "workspace_namespace": "the grader session's runtime root"
+      "role_identity": "the grader",
+      "workspace_namespace": "the grader's runtime root"
     }
   },
   "packaging_edition": {
@@ -329,8 +359,9 @@
   },
   "role_citation_edition": {
     "convention": "Filed records name reviewers by role and model, not by session, node or harness name (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
+    "GRADING.md": "Five further changes listed in grade_changes: the edition notice counts the grader bullet and the two limit sentences, the grader bullet describes the grader by role, model and independence facts and the examiner by role without a harness node name or step name, the reviewer disclosure cell describes the examiner and the registration author by role, and the two limit sentences describe the examiner's separation from the author without the word session. The verdict and every finding, witness and reason are otherwise unchanged.",
     "ACTUAL_READS.json": "The node member names the grader by role and model; inventory_changes.node records the change. Every read row is unchanged.",
-    "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models without a session or harness name.",
+    "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models without a session or harness name; limits[2] describes the uncopied configuration bodies without the word session.",
     "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   }
 }

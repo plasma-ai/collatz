@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T16:20:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-17T08:53:05Z
 ---
 
 # theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps
@@ -55,17 +55,16 @@ audit a tier change requires.
 
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_audit_results.json|universal_ladder_audit_results.json]]: ...
 
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma|universal_ladder_lemma]]: Candidate elementary proof (tier 1: survived its independent
-fresh-context adversarial audit whole — verify pool 10 lot 1, root
-countersign, booked at the completion merge) that the normalized
-carry spectrum below the first cap B = min(B_H, B_L) is the
-universal ladder U ∩ [0, B) independent of (A, K), with the corner
-corollary: eight explicit universal rungs sit between every live
-corner target and the cap, so the one-sided window shape at every
-live target is completion-blind.
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma|universal_ladder_lemma]]: Candidate elementary proof, reviewed whole under the refutation
+charge with refutation failed and asserting no claim tier, that the
+normalized carry spectrum below the first cap B = min(B_H, B_L) is
+the universal ladder U ∩ [0, B) independent of (A, K), with the
+corner corollary: eight explicit universal rungs sit between every
+live corner target and the cap, so the one-sided window shape at
+every live target is completion-blind.
 
-[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/_index|verify/]]: The pooled fresh-context four-lot verification of the ladder/corner
-docket, adopted whole: the steward's report of record at pin
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/_index|verify/]]: The fresh-context four-lot batch verification of the ladder/corner
+docket, adopted whole: the reviewer's report of record at pin
 d4dcc55e, the docket record, and the four independent keeper legs
 with their planted controls — Lot 1's refutation-failed leg for the
 universal-prefix ladder, and the legs reproducing the three narrow

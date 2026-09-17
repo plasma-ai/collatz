@@ -2,14 +2,13 @@
 name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma
 title: 'Candidate proof: exact universal ladder below cap pressure'
 desc: |
-  Candidate elementary proof (tier 1: survived its independent
-  fresh-context adversarial audit whole — verify pool 10 lot 1, root
-  countersign, booked at the completion merge) that the normalized
-  carry spectrum below the first cap B = min(B_H, B_L) is the
-  universal ladder U ∩ [0, B) independent of (A, K), with the corner
-  corollary: eight explicit universal rungs sit between every live
-  corner target and the cap, so the one-sided window shape at every
-  live target is completion-blind.
+  Candidate elementary proof, reviewed whole under the refutation
+  charge with refutation failed and asserting no claim tier, that the
+  normalized carry spectrum below the first cap B = min(B_H, B_L) is
+  the universal ladder U ∩ [0, B) independent of (A, K), with the
+  corner corollary: eight explicit universal rungs sit between every
+  live corner target and the cap, so the one-sided window shape at
+  every live target is completion-blind.
 tags: []
 sources: []
 created: 2026-07-31T19:46:03Z
@@ -18,28 +17,28 @@ updated: 2026-08-01T06:05:00Z
 
 # Candidate proof: exact universal ladder below cap pressure
 
-Tier-1 lead evidence: a candidate elementary proof that survived its
-independent fresh-context adversarial audit whole. Not a ledger claim of
-record (no L-id); consumption from outside the authoring subtree follows
-the tier law.
+Lead evidence: a candidate elementary proof, reviewed whole under the
+corpus's refutation charge with refutation failed. Not a ledger claim of
+record (no L-id), so it carries no claim tier; consumption from outside the
+authoring subtree follows the tier law, which grants a tier to a claim page
+only.
 
-**Pooled verification, verdict of record (merged bytes, pool 10 lot 1, the
-docket's anchor; root countersign C49EF5CD):
-REFUTATION-FAILED — survived whole** (disjoint keeper harness, 105 cells,
-exact corner margins, all eight rungs; consumed premises L2 (tier 2) and
-L369/L370/L371 (tier 1), no load-bearing tier-0 citation; the corner line
-`T > t_0` is a harmless non-load-bearing strengthening of the sufficient
-`T ≥ t_0`). Consequence of record: the shape layer is decision-empty at the
-demand and decision content migrates to the DISPLACEMENT layer. Tier
-motion 0→1 booked at the completion merge (this edit). The steward's
-noted repair is executed: the author engine now refuses `python3 -O`
-(its `assert` gates are load-bearing under the ordinary invocation).
-The report of record and the disjoint keeper harness behind this grade are
-adopted at
+**Independent review, verdict of record: REFUTATION-FAILED — survived
+whole** (disjoint keeper harness, 105 cells, exact corner margins, all eight
+rungs; consumed premises L2 (tier 2) and L369/L370/L371 (tier 1), no
+load-bearing tier-0 citation; the corner line `T > t_0` is a harmless
+non-load-bearing strengthening of the sufficient `T ≥ t_0`). Consequence of
+record: the shape layer is decision-empty at the demand and decision content
+migrates to the DISPLACEMENT layer. The reviewer's report moves no tier, and
+no grader's record is retained in this repository; this page carries the
+verdict and no standing beyond it. The reviewer's noted repair is executed:
+the author engine now refuses `python3 -O` (its `assert` gates are
+load-bearing under the ordinary invocation). The report of record and the
+disjoint keeper harness behind this verdict are adopted at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/_index|evidence/verify/]]:
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot1_universal_ladder/verify_lot1.py|verify_lot1.py]]
-with its three planted controls, so the grade's executable leg re-runs from
-this tree.
+with its three planted controls, so the verdict's executable leg re-runs
+from this tree.
 
 ## Statement
 

@@ -1,32 +1,33 @@
 ---
 name: theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/README
-title: Pooled four-lot verification — docket record and adopted keeper legs
+title: Four-lot batch verification — docket record and adopted keeper legs
 desc: |
-  Docket record for the pooled fresh-context four-lot cycle over the
+  Docket record for the fresh-context four-lot batch review of the
   ladder/corner docket (frozen pin d4dcc55e): the four verdicts, the
-  claim page each is booked on, the adopted keeper legs and their
-  planted controls, and the provenance of the adoption.
+  page each is carried on, the adopted keeper legs and their planted
+  controls, and the provenance of the adoption.
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pooled four-lot verification — docket record and adopted keeper legs
+# Four-lot batch verification — docket record and adopted keeper legs
 
-Source: a pooled fresh-context verify steward's four-lot report over the
+Source: an independent fresh-context reviewer's four-lot report over the
 ladder/corner docket, frozen pin `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7`
 (the durable reference; an ancestor of the corpus history). The report is
 adopted whole beside this page as
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|report]],
 and each lot's keeper leg is adopted in its own subdirectory with the
-steward's `RERUN.md` page of exact commands and planted-control
+reviewer's `RERUN.md` page of exact commands and planted-control
 specifications.
 
 The verification order is binding and **the verdicts move no tier**: the
-verify vehicle asserts none, and this adoption asserts none. Each verdict is
-carried, unchanged, on the claim page named below; that page — not this one —
-is where any grading is booked.
+reviewer asserts none, and this adoption asserts none. Each verdict is
+carried, unchanged, on the page named below; no page asserts a tier on the
+strength of these verdicts, and the grader's record for this cycle is not
+retained in this repository.
 
 | Lot | Subject | Verdict | Keeper leg | Verdict of record on |
 |---|---|---|---|---|
@@ -75,7 +76,7 @@ is where any grading is booked.
 
 ## Rerun
 
-Each `RERUN.md` beside a leg carries the steward's exact commands and control
+Each `RERUN.md` beside a leg carries the reviewer's exact commands and control
 specifications. From the repository root, the four normal legs are:
 
 ```sh
@@ -94,11 +95,10 @@ reproducing their refutations.
 
 ## Provenance
 
-The four keeper legs are adopted byte-identical to the steward's filing. The
+The four keeper legs are adopted byte-identical to the reviewer's filing. The
 `RERUN.md` pages are adopted with one declared repair: the invocation paths
-name these committed copies instead of the steward's node estate. The report
-is adopted whole, with the node estate written `<verify-node>`, the
-commissioning branch written `<commissioning-branch>`, and its citations of
-the four legs repointed to the adopted copies — the transformation the
-corpus's earlier pooled-report adoptions used. Committed run output carries
-zero evidentiary weight; re-run before trusting any line above.
+name these committed copies instead of the reviewer's own storage outside the
+corpus. The report is adopted whole, with its extraction of the frozen pin
+written `<frozen>`, its temporary storage written `<scratch>`, and its
+citations of the four legs repointed to the adopted copies. Committed run
+output carries zero evidentiary weight; re-run before trusting any line above.

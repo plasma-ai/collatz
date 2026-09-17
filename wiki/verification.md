@@ -70,17 +70,23 @@ subject, or someone whose purportedly independent review context already built
 on it. A review is a distinct, isolated assignment, not a named step in the
 author's own loop. Where a report is graded, the grader is distinct from both
 the author and the reviewer: reviewing a claim does not authorize grading one's
-own report. Identify the reviewer and any grader.
+own report. Identify the reviewer and any grader by role and by the independence
+facts that qualify them — fresh context, isolation, and the model when disclosed
+— never by person, seat, session or harness name.
 
 An author may request review and assemble its inputs, but cannot be the sole
 judge of either independence or the report. A tier-bearing review requires a
-non-author grader who checks the assignment against the exclusions below, grades
-the report, and makes any tier assertion. Name that grader and the reviewer on
-the claim card. If more than one grader is needed to resolve a conflict,
-preserve their distinct judgments and identify who authorized the resulting
-standing. By default a fresh-context session reviews and a separately spawned
-fresh-context session grades, each given only its assignment; both are named on
-the claim card by role and model.
+grader, distinct from author and reviewer, who checks the assignment against the
+exclusions below, grades the report, and makes any tier assertion; where a
+separate decision record applies the grader's accepted judgment, that record
+asserts the tier: its decider is a non-author distinct from author, reviewer and
+grader, it cites the grade and the tier law's clean-checkout gate, and the
+integrator files it without supplying a tier assertion. The claim card records
+that grader and the reviewer by role. If more than one grader is needed to
+resolve a conflict, preserve their distinct judgments and identify, by role, the
+judgment that authorized the resulting standing. A fresh-context session reviews
+and a separate fresh-context session grades, each given only its assignment;
+both are named on the claim card by role and model.
 
 For a review seeking tier 1, the assignment contains:
 
@@ -156,12 +162,17 @@ the page that holds it:
 - L369 symbolic certificates: `metadata_sha256` and `witnesses_sha256` bind a
   certificate to the finite input it certifies.
 - L238: the census identity of a 7 MB object the repository does not hold.
-- L3 `lean_fidelity`: the examiner's sealed keeper and subject packet, the
-  grader's `GRADING.json` and the grading inputs, kept byte-identical as the
-  reviewed and grading subject.
-- Library cards for an inspected edition the repository does not hold, and the
-  three unheld upstream containers: the digest is the only identity of what was
-  read.
+- L3 `lean_fidelity`: the reviewer's sealed keeper leg — a keeper leg is the
+  reviewer's independent runnable check, retained under `evidence/verify/` — and
+  subject packet (under `assets/examiner/`), the grader's `GRADING.json` and the
+  grading inputs, kept byte-identical as the reviewed and grading subject.
+- Library cards whose only identity of the edition read is a digest: the unheld
+  inspected editions on the `mazur_2026_positive_density_log_time` and
+  `vaananen_wallisser_1989_tschakaloff_independence` cards, and the unheld
+  upstream containers the held files were cut or converted from on the
+  `lothaire_2002_algebraic_combinatorics_words`,
+  `morse_hedlund_1938_symbolic_dynamics` and
+  `morse_hedlund_1940_sturmian_trajectories` cards.
 - `lean/Audit/Sha256.lean`: the algorithm's self-test vectors.
 
 A report remains about the subject it actually assessed. A later correction can
@@ -173,15 +184,15 @@ control. Preserve exact historical inputs before a history reset removes their
 source revisions. A commit hash whose object is unavailable is insufficient.
 
 The durable record contains the mathematical reasoning, verdict, dependency
-check and explicit assumptions, reviewer and any grader attribution, relevant
-independence facts, and runnable independent checks. It excludes launch
-commands, current allocations, spending arithmetic, inbox transcripts, message
-identifiers, process snapshots, and chronological run logs. An old commissioning
-record may be reduced to its necessary subject and independence facts without
-pretending it reviewed a new subject or removing the justification for an
-accepted tier. Preserve witnesses, finite data, and useful coverage required for
-recomputation as mathematical assets, even if a search originally generated
-them.
+check and explicit assumptions, the reviewer's and any grader's role
+attribution, relevant independence facts, and runnable independent checks. It
+excludes launch commands, current allocations, spending arithmetic, inbox
+transcripts, message identifiers, process snapshots, and chronological run logs.
+An old commissioning record may be reduced to its necessary subject and
+independence facts without pretending it reviewed a new subject or removing the
+justification for an accepted tier. Preserve witnesses, finite data, and useful
+coverage required for recomputation as mathematical assets, even if a search
+originally generated them.
 
 ## Report contract — void if any part is missing
 
@@ -189,16 +200,17 @@ This complete contract applies to a report used to warrant tier 1. Focused
 reviews retain their stated scope and carry no tier. Tier 2 requires a kernel
 proof and independent whole-statement fidelity audit under the tier law.
 
-A report opens with a **subject** block containing the reviewer identity, the
-frozen subject as the commit reviewed and its repository-relative paths, the
-exact claim scope and convention, and the independent reasoning and, when
-computational, code location and rerun instructions. Its **independence**
-section records how the reviewer was separated from authorship, which material
-was allowed and actually read, whether the frozen subject stayed unchanged (the
-commit still resolves and its paths are what was read), and whether any excluded
-communication or search exposure occurred. It records relevant facts and their
-basis, not a runtime transcript. A reader must be able to resolve what was
-assessed and why the review qualifies as independent.
+A report opens with a **subject** block containing the reviewer's role and
+independence facts, the frozen subject as the commit reviewed and its
+repository-relative paths, the exact claim scope and convention, and the
+independent reasoning and, when computational, code location and rerun
+instructions. Its **independence** section records how the reviewer was
+separated from authorship, which material was allowed and actually read, whether
+the frozen subject stayed unchanged (the commit still resolves and its paths are
+what was read), and whether any excluded communication or search exposure
+occurred. It records relevant facts and their basis, not a runtime transcript. A
+reader must be able to resolve what was assessed and why the review qualifies as
+independent.
 
 Use identifiable sections for every contract part below; in a batch, file
 (a)–(e) for each claim. Equivalent descriptive headings are acceptable when the
@@ -361,9 +373,7 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   extremum in exactly the claim's own coordinates (exact-rational ratios for a
   ratio claim), never by re-verifying neighboring absolute quantities — slack
   margins, counts, exit codes — however many independent implementations agree
-  on those: redundant re-verification of the same coordinates adds no eyes, and
-  three structurally independent implementations have unanimously missed an
-  inverted inf/sup ratio claim exactly this way.
+  on those: redundant re-verification of the same coordinates adds no eyes.
 - **Consequence sentences are claim surfaces**: every "hence X" / "so no Y" on a
   claim page is auditable and refutable on its own, independent of the display
   it follows — attack them separately. A stronger reading of your own corollary

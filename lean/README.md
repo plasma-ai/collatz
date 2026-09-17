@@ -50,12 +50,20 @@ the kernel guarantee itself comes from `lake build`. The math library
 
 Every claim with a Lean claim surface carries a rigid triple in
 `namespace Collatz.L<id>` (id-keyed and area-free — the id is the
-identity; the folder is a view). One disclosed exception: vocabulary
+identity; the folder is a view). One disclosed exception: fragment
 landings — proved cards whose kernel scope is narrower than their
-statements land their disclosed fragments as plain
-`namespace Collatz` decls with no triple and no manifest claim
-surface (L224 in the Wall area, the L393 and L581 fragment landings
-in G2Divergence; see `wiki/lean_wall_layout.md`). The triple:
+statements land their disclosed fragments outside any claim
+namespace, with no triple, no manifest claim surface, and an empty
+`lean:` cell on the card, whose standing prose names the fragment
+(the `lean:` rule in `wiki/anatomy.md`). The tree holds four: L224
+in the Wall area (plain `namespace Collatz`; see
+`wiki/lean_wall_layout.md`), the L393 and L581 landings in
+G2Divergence (plain `namespace Collatz`; the L393 card describes the
+shape, and each module but `SharpHeadroom.lean` opens with a header
+stating its covered scope), and L690's
+`KeyholeRigidityCore.lean` in SpinePotential
+(`namespace Collatz.KeyholeRigidity`; described on the L690 card).
+The triple:
 
 - `def Collatz.L<id>.statement : Prop` — always present; the one
   semantic anchor. Multi-part statements are conjunctions of *named*
@@ -66,9 +74,9 @@ in G2Divergence; see `wiki/lean_wall_layout.md`). The triple:
 - `theorem Collatz.L<id>.refutation : ¬ L<id>.statement` — present
   iff refuted.
 
-A non-author auditing a claim statement reads `Collatz/Core.lean` (and
-its `Core/` leaves), the claim's `Statement.lean`, and the manifest
-pretty-print — never a proof file.
+An independent reviewer auditing a claim statement reads
+`Collatz/Core.lean` (and its `Core/` leaves), the claim's
+`Statement.lean`, and the manifest pretty-print — never a proof file.
 
 Layout: one area directory per `collatz/theory/` area (CamelCase of the stem),
 one claim folder per lean-bearing wiki claim
@@ -80,7 +88,13 @@ fragment landings may never carry one) — extra leaves free). Shared
 vocabulary lives in plain `namespace Collatz` with mathlib naming
 conventions: `Collatz/Core/` corpus-wide (frozen; extending it is a
 corpus-level decision), area `Common.lean` when a third claim in the
-area needs it.
+area needs it, and area-level interface modules in plain
+`namespace Collatz` that connect landed fragments to the filed
+vocabulary without adding a claim surface — in `G2Divergence/`,
+`OddPointExtraction`, `OddPointFullOrbit`, `OrbitDivergence`,
+`L393ActualOrbits` and `L581OrbitInstance` serve the L393 and L581
+fragments and the L683 triple, and each module's header states what
+it bridges and what it does not prove.
 
 A `Fidelity.lean` may include conditional checks whose hypotheses name
 a correspondence the pins do not prove. Such a theorem establishes only
@@ -121,10 +135,11 @@ validation requires an already compiled Mathlib cache; a missing root object at
 the cache. A present sentinel does not prove that the whole cache is current or
 complete; Lake's trace checks detect stale or partial build state. Run
 `lake exe cache get` after pin changes before requesting the gate. If the stamp
-is missing or stale, run `scripts/audit_selftest.sh` and inspect its result. At every
-tier-2 promotion a non-author runs the clean-checkout form, which archives a
-revision to a temp dir, fetches its binary cache, and runs those checks end-to-end
-against the archived tree's own audit and stamp:
+is missing or stale, run `scripts/audit_selftest.sh` and inspect its result. The
+tier law in `wiki/anatomy.md` requires the clean-checkout form, run by a
+non-author, at every tier-2 promotion; it archives a revision to a temp dir,
+fetches its binary cache, and runs those checks end-to-end against the archived
+tree's own audit and stamp:
 
 ```sh
 scripts/gate.sh --clean [rev]   # default rev: HEAD
@@ -143,9 +158,8 @@ With the mathlib cache in place, fresh corpus builds take minutes. The main
 kernel-computation leaves provide useful scale anchors: the `L261`
 cell-certificate leaf takes a few minutes, the `L224` table leaf tens of
 seconds, and the `L260` census leaf seconds. The `L715` positive-density proof
-adds a large analytic development. In one `lake build` consumer check, its
-388 modules compiled in about seven minutes with cached mathlib and the
-repository's pinned toolchain; no mathlib targets were rebuilt.
+adds a large analytic development of roughly 390 modules; with the mathlib cache
+in place it compiles in minutes and rebuilds no mathlib targets.
 
 These timings give scale, not a universal bound: hardware, parallelism and
 cache state affect the total. Incremental builds reuse unaffected modules,

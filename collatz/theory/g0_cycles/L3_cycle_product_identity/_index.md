@@ -163,7 +163,7 @@ The traversal, count and minimum definition bodies are preserved in an L3-local
 leaf. The
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index|retained whole-statement fidelity examination and accepted distinct grade]]
 record the independent Codex examiner and the distinct Claude Fable 5.1
-grader, two fresh sealed sessions. The accepted finding covers the
+grader, both fresh-context and sealed. The accepted finding covers the
 shared scope, all five clauses and their conjunction: (iii)-(iv) inherit the
 positive-cycle and k >= 1 hypotheses, repeated visits retain multiplicity,
 and negative nontransfer concerns the loss of the positive deductions;
