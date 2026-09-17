@@ -3,8 +3,8 @@ name: weaving
 desc: |
   The weaving contract: how a labeled edge is written into the corpus,
   what its label owes, where an edge may and may not live, the
-  roadmap currency test, the library hook form, and optional
-  navigation diagnostics. Complements anatomy.md
+  dependency-row duty, the roadmap currency test, the library hook
+  form, and optional navigation diagnostics. Complements anatomy.md
   (the law of labeled edges) and math_authoring.md (the CLI
   mechanics); this page is the weaving how-to.
 tags: []
@@ -122,15 +122,16 @@ the missing implication instead of presenting it as an established edge.
   research through labeled prose edges. Do not hand-add an approach to the
   claim's generated child rows: the research belongs in a different subtree.
 
-- **Wikilink form is the explicit `/_index`, and `wiki lint` will not save
-  you.** A link whose target names a claim, door, or shelf **directory** without
-  `/_index` does not resolve as a wikilink — `wiki lint` does not flag it;
-  `collatz reflint`'s wikilink sweep does, as a dangling wikilink (the test is
-  whether each target plus `.md` exists on disk). Repairing this form is a weave
-  task in its own right: it converts an edge that does not arrive into one that
-  does, and a dependency row linked this way still reads as unwoven to any
-  census. A label may wrap across lines — the corpus does this widely — but the
-  target may not.
+- **Wikilink form is the explicit `/_index`, and `wiki lint` will not save you
+  from a stale target.** A link whose target names a claim, door, or shelf
+  **directory** without `/_index` does not resolve as a wikilink, and
+  `wiki lint` fails it; a target whose page does not exist is only noted by
+  `wiki lint`, and the reference linter's wikilink sweep, where the repository
+  has one, fails it as a dangling wikilink (the test is whether each target plus
+  `.md` exists on disk). Repairing this form is a weave task in its own right:
+  it converts an edge that does not arrive into one that does, and a dependency
+  row linked this way still reads as unwoven to any census. A label may wrap
+  across lines — the corpus does this widely — but the target may not.
 
 - **Wikilinks resolve within one wiki root only.** A reference from `wiki/` to
   `collatz/` is a plain path, and the reference linter checks any inline
@@ -209,15 +210,16 @@ does not hold.
   mathematical content in any of these is a separate mathematical edit, with its
   own justification and applicable verification checks.
 - `_proof.md`/`_refutation.md` mathematical content, `evidence/`,
-  `collatz/lemmas.md`, and the generated link rows above `***` are out of
-  bounds.
+  `collatz/lemmas.md`, `collatz/standing.md`, and the generated link rows above
+  `***` are out of bounds.
 - One lint gotcha to save a cycle: a fenced block or a **code span that wraps
   across lines inside a list item** makes the *next* bullet lint as a "Wrapped
   list marker". Keep code spans on one line inside a list, or leave a blank line
   before the following item.
-- After a batch: `collatz ledger` with an empty `collatz/lemmas.md` diff,
-  `wiki update --path collatz` and `wiki lint --path collatz` until silent, and
-  `collatz reflint` clean. `wiki update` rewrites `updated:` on every file it
+- After a batch: `collatz ledger` with empty `collatz/lemmas.md` and
+  `collatz/standing.md` diffs, `wiki update --path collatz` and
+  `wiki lint --path collatz` until silent, and the reference linter clean where
+  the repository has one. `wiki update` rewrites `updated:` on every file it
   touches — that is the tool's own write, not a fence break.
 
 ## Optional navigation diagnostics

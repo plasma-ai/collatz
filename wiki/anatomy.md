@@ -2,8 +2,9 @@
 name: anatomy
 desc: |
   The corpus law: repository layout, precise claims, free-form research,
-  evidence, verification tiers, source records, and naming. Binding for
-  every contribution to collatz/, regardless of the tools used.
+  evidence, verification tiers, generated views, source records, and
+  naming, followed by the Collatz-specific area names. Binding for every
+  contribution to collatz/, regardless of the tools used.
 tags: []
 sources: []
 created: 2026-07-23T11:32:25Z
@@ -12,7 +13,7 @@ updated: 2026-09-05T00:00:00Z
 
 # anatomy
 
-`collatz/` is one mathematical wiki with three children:
+`collatz/` is one mathematical wiki whose children include:
 
 - `library/` holds source digests and individual literature results.
 - `research/` holds approaches, attempts, useful partial results, and dead ends.
@@ -73,8 +74,8 @@ collatz/theory/<area>/L<id>_<slug>/
 ```
 
 `_index.md` frontmatter carries `id` (an immutable L-number), `statement` (exact
-prose, with the map convention named), `status` (`open`, `proved`, or
-`refuted`), `tier` (0, 1, or 2; absent while open), `lean` (the claim's own Lean
+prose, with its conventions named), `status` (`open`, `proved`, or `refuted`),
+`tier` (0, 1, or 2; absent while open), `lean` (the claim's own Lean
 declaration, when its triple is landed; see Generated views), and `depends_on`
 (claim IDs). Coordinate new IDs with a maintainer before allocating them;
 concurrent work may use disjoint allocated blocks. An allocated ID never changes
@@ -224,8 +225,8 @@ Every file in `evidence/` has a defined home:
   description or success summary. A committed input is identified by its path at
   a commit; a checker does not pin it by byte hash unless the pin is on the
   closed gold list under 'Gold pins' in the
-  [[verification#exact-subjects-and-durable-evidence|verification contract]].
-  The other exceptions are the ones binding convention 9 lists: a held source's
+  [[verification#collatz-specific|verification contract]]. The other exceptions
+  are the ones the git-identity binding convention lists: a held source's
   provenance line, tooling fingerprints, a computed object's digest recorded as
   a result, and a program's own run record. A downloaded paper or upstream
   archive held by the library carries one SHA-256 line on its source card as
@@ -312,12 +313,12 @@ statement eligible for review; none is an automatic trigger. Shared provisional
 work keeps its explicit dependencies and inherited qualifications without
 creating an audit requirement. Dedicated formalization follows independent
 mathematical verification; Lean may be used earlier when it helps discovery. A
-proof or disproof of Collatz must receive whole-conclusion independent scrutiny
-before it is presented as an accepted solution. Intermediate complete arguments
-may be retained as author-recorded proofs without automatically commissioning
-review. The [[verification|independent verification contract]] distinguishes
-focused reviews for research decisions from whole-statement audits that warrant
-a tier.
+proof or disproof of the target problem must receive whole-conclusion
+independent scrutiny before it is presented as an accepted solution.
+Intermediate complete arguments may be retained as author-recorded proofs
+without automatically commissioning review. The
+[[verification|independent verification contract]] distinguishes focused reviews
+for research decisions from whole-statement audits that warrant a tier.
 
 ## Generated views
 
@@ -372,18 +373,17 @@ checked** means their hypotheses and statements were read clause by clause;
 **proof partially verified** means the proofs of some of the consumed
 statements, or named parts of them, were checked, with links to those checks and
 a statement of what remains unchecked; **proof verified** means the proofs of
-the consumed statements were checked, with links to those checks. A missing
-status is an open prior-art debt. A consumer of a merely claims-checked result
-discloses that limitation where it uses it. A result page can refine the source
-digest's coverage; it must not imply more coverage of its source than the record
-establishes.
+the consumed statements were checked, with links to those checks. Each source
+digest records the read status of the statements the corpus consumes; a consumed
+statement with no recorded read status is an open prior-art debt. A consumer of
+a merely claims-checked result discloses that limitation where it uses it. A
+result page can refine the source digest's coverage; it must not imply more
+coverage of its source than the record establishes.
 
 ## Naming
 
 Use underscores, never dashes. Claim IDs are `L<n>`, immutable and never reused;
-claim-shaped names belong only to claim directories in theory. The mathematical
-areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
-`models_computation`, and `spine_potential`.
+claim-shaped names belong only to claim directories in theory.
 
 Wikilinks resolve within one wiki root. `library/`, `research/`, and `theory/`
 share the `collatz/` root; cross-root references use relative Markdown links,
@@ -393,3 +393,12 @@ no linked proof-chain edge, supplies reading or interpretive context; any
 substantive consumption must still be disclosed in `depends_on` and explained in
 the proof. Committed content never depends on a machine-local path, a private
 session artifact, or a file absent from the repository.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+The mathematical areas include `g0_cycles`, `g1_tower`, `g2_divergence`, `wall`,
+`models_computation`, and `spine_potential`.

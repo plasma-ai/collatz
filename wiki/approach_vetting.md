@@ -17,8 +17,8 @@ Research should try to resolve consequential mathematical problems. Construct
 objects, attempt proofs, seek useful estimates, and revise the argument when the
 mathematics demands it. The corpus supplies prior knowledge, including valuable
 counterexamples; its named routes and reductions are neither privileged nor
-exhaustive. A new approach need not pass through the existing pillar shells or
-use the corpus's preferred coordinates.
+exhaustive. A new approach need not pass through the existing local claims or
+use one preferred set of mathematical objects.
 
 The checks below help choose and improve an attack. Use a check when its outcome
 could change the next mathematical move. They are not an admission procedure,
@@ -76,7 +76,7 @@ investment. Self-review and repeated use do not raise a tier; the full contract
 is [[verification|independent verification]].
 
 Look for useful compositions of existing results as well as new constructions.
-Check the interfaces: map convention, domain, quantifiers, hypotheses, and
+Check the interfaces: object convention, domain, quantifiers, hypotheses, and
 current standing. Joining two results can be decisive, but a stronger tier or
 another repackaging does not itself advance their shared unresolved target.
 
@@ -96,14 +96,13 @@ mathematical question at hand. Neither an internal check nor a literature search
 certifies novelty by itself, and an incomplete search should be described as
 such. New work need not fit a category already present in the library.
 
-A sufficient condition K for Collatz earns interest through the implication K ->
-Collatz and a plausible way to attack K. Orbit-free formulations are one option,
-not a requirement. Give the implication's actual proof or open bridge; do not
-require a kernel certificate before investigating it. If Collatz -> K also
-holds, K is equivalent to the target: explain which new operation or theorem its
-formulation enables. A proposed strict weakening K' needs both K -> K' and K' ->
-Collatz, with strictness justified separately; it cannot strictly weaken an
-equivalent K while remaining sufficient in the same mathematical setting. One
+A sufficient condition K for a target Q earns interest through the implication K
+-> Q and a plausible way to attack K. Give the implication's actual proof or
+open bridge; do not require a kernel certificate before investigating it. If Q
+-> K also holds, K is equivalent to the target: explain which new operation or
+theorem its formulation enables. A proposed strict weakening K' needs both K ->
+K' and K' -> Q, with strictness justified separately; it cannot strictly weaken
+an equivalent K while remaining sufficient in the same mathematical setting. One
 may instead replace the route or attack a different sufficient condition.
 
 ## Apply an obstruction at its actual scope
@@ -113,16 +112,99 @@ hypotheses and falsifies its conclusion. Identify both. An analogy, a family
 name, or a shared observable is insufficient. A failed implication can leave
 useful ingredients, a narrower theorem, or a different argument using the same
 objects. Preserve the witness and the precise failure; do not turn it into a ban
-on a whole research direction.
+on a whole research direction. The general almost-all/all gap is equally
+specific: a density-one conclusion leaves the exceptional starts unresolved
+until another argument handles them.
 
 Read the carrying statement and its standing before using an obstruction. A
 conditional bound remains conditional, and an author's candidate proof does not
 acquire independent standing by appearing in this guide. Revisiting a rejected
 route should explain the changed hypothesis, added information, construction, or
 correction that matters. Revisiting the corpus's own obstruction is welcome when
-there is a mathematical reason to doubt or sharpen it.
+there is a mathematical reason to doubt or sharpen it. A new identity may be
+developed and used provisionally with its status visible; it need not already
+have a carrying claim ID.
 
-## Transfer identities and affine comparisons
+A theorem holding outside a null or dimension-zero exceptional set does not
+alone exclude a specified countable family: that family may lie entirely in the
+exceptions. Useful additions could classify the exceptions, prove disjointness
+from the target family, or establish stronger uniform control. Match hypotheses
+just as carefully: algebraicity or positive entropy cannot be silently assumed
+when applying a theorem. A legitimate consequence of a hypothesized
+counterexample may be used in a contradiction proof; deriving it only from the
+desired conclusion would be circular.
+
+Cost bounds constrain a mechanism under a specified resource and certificate
+model. They can favor another construction or a better reduction without
+constituting mathematical impossibility. Compare the actual remaining work with
+the strongest relevant alternative, rather than expanding a census merely
+because more cases can be computed.
+
+## Use computations to decide something
+
+State what an experiment can distinguish and what it cannot prove. Before a
+large run, check its setup on small cases and consider whether a simpler test
+answers the research question. Use exact arithmetic or certified bounds where
+the conclusion requires them; justify numerical precision when it affects the
+inference. Exploratory numerics may suggest a route without certifying it.
+
+An inexpensive exact-arithmetic case can expose a false foothold before a large
+construction depends on it. Choose cases that distinguish the proposed
+mechanisms, include relevant boundary conditions, and vary the invariant that
+controls the outcome. A finite passing sample leaves universal and eventual
+claims open. A counterexample should retain enough input and code to reproduce
+the failure. Constructing the witness is different from naming the condition a
+witness would satisfy.
+
+Overlapping constructions or repeated observations may share the same underlying
+information. Account for their dependence before interpreting sample counts as
+statistical evidence; explain the effective sample. When testing a prediction,
+state it before observing the result. Exploratory computations may discover an
+unexpected pattern; label that discovery honestly instead of presenting it as a
+prior prediction.
+
+Checks must test the content they claim to test and fail through a nonzero exit.
+Read the actual formula, input domain, and checked predicate; a constant
+comparison detached from them does not validate the claimed guard. A targeted
+negative control or mutation in scratch can expose a detached guard, a shifted
+witness, or a corrupted generated table. Use these where they test a plausible
+failure; there is no requirement to mutate every check after every repair.
+Preserve the data and mathematical coverage needed to reproduce the conclusion
+under [[anatomy|the evidence contract]].
+
+## Record the useful mathematics faithfully
+
+Retain the idea, what it could establish, its mathematical support, and the gap
+or obstruction that matters. Research notes have no prescribed headings or
+filing ladder. Precise claims belong in theory under [[anatomy]], but every
+exploratory observation need not become a claim card. Useful partial results,
+exact witnesses, and justified corrections belong in the corpus; temporary
+assignments, progress reports, and execution logs do not.
+
+Preserve qualifiers when citing a statement. Distinguish sufficient from
+necessary thresholds, finite coverage from universal claims, and a source
+theorem from a proposed application. Read the exact derivation and the consumed
+hypotheses before strengthening a conclusion. Do not characterize an independent
+verdict more strongly than the retained record allows, or present unfinished
+repairs as acceptance. Ordinary corrections and provisional continuation can
+proceed while the limitations remain explicit; any claimed tier still needs its
+full warrant.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+The target Q of the shared text is Collatz. Orbit-free formulations are one
+option, not a requirement. Orbit ensembles can reuse the same event after
+trajectories merge: deduplicate those events or account for their dependence
+before using sample counts for statistical significance. A literal comparison
+such as `145 > 114` cannot establish that a derived guard requires r >= 146. A
+sufficient threshold is not a necessary one: L574's uniform sufficient staircase
+P_2 = 150 does not replace its exact necessary threshold s_2 >= 139.
+
+### Transfer identities and affine comparisons
 
 The interaction between archimedean size and 2-adic or 3-adic information is a
 useful organizing lens for several existing routes. It is not a classification
@@ -132,8 +214,7 @@ L371's cell threshold T and floor F, with T - F = 2^K/Delta and its classified
 inhabited exceptions; L369's floor-adic congruence on the corner slice; and
 L568's zero-run and coset dictionary. Read L568's conditional inventory and
 transfer obligations before treating full-period identities as bounds on actual
-anchored orbit windows. A new identity may be developed and used provisionally
-with its status visible; it need not already have a carrying claim ID.
+anchored orbit windows.
 
 Affine comparisons help locate information a proposed argument discards:
 
@@ -181,7 +262,7 @@ particular, symmetry alone is not a universal classifier: c\*sign(x) is
 invariant under simultaneous negation and still reads oriented data. There is no
 mandatory sign taxonomy to complete before computing.
 
-## Countermodels for statistical and storage arguments
+### Countermodels for statistical and storage arguments
 
 L34 adjoins an abstract growing ghost ray to the genuine shortcut system. It
 satisfies the specific counting, branch-geometry, and itinerary-equidistribution
@@ -189,8 +270,6 @@ axioms Ax1-Ax3 of L32, with their stated slack, while having a divergent orbit.
 It therefore defeats a no-divergence proof from those axioms alone. It does not
 defeat every statistical or sign-independent argument: additional arithmetic may
 exclude the ghost, and applicability must be checked against the actual inputs.
-The general almost-all/all gap is equally specific: a density-one conclusion
-leaves the exceptional starts unresolved until another argument handles them.
 
 The bounded-storage coasting witness has density 17/27, runs at most 2, and
 rational center 2,273,747,284/5,077,565. Scaling by the denominator realizes the
@@ -202,16 +281,7 @@ not a divergent integer orbit of 3n + 1. To use it against a proposed divergence
 argument, identify the step that wrongly extends the conclusion to the witness
 or discards a necessary restriction.
 
-A theorem holding outside a null or dimension-zero exceptional set does not
-alone exclude a specified countable family: that family may lie entirely in the
-exceptions. Useful additions could classify the exceptions, prove disjointness
-from the target family, or establish stronger uniform control. Match hypotheses
-just as carefully: algebraicity or positive entropy cannot be silently assumed
-when applying a theorem. A legitimate consequence of a hypothesized Collatz
-counterexample may be used in a contradiction proof; deriving it only from the
-desired conclusion would be circular.
-
-## Information and certificate cost
+### Information and certificate cost
 
 For an interval-cover certificate excluding a lattice of spacing g, if each leaf
 meets at most two g-cells then at least N_occ/2 leaves are needed, where N_occ
@@ -233,58 +303,3 @@ information from carry bookkeeping alone. Perform the substitution and identify
 what remains: a bound on endpoints may be useful, but the identity alone has not
 supplied it. Degree one is not a ban on every proof involving a linear
 expression; higher degree alone supplies no evidence of success either.
-
-Cost bounds constrain a mechanism under a specified resource and certificate
-model. They can favor another construction or a better reduction without
-constituting mathematical impossibility. Compare the actual remaining work with
-the strongest relevant alternative, rather than expanding a census merely
-because more cases can be computed.
-
-## Use computations to decide something
-
-State what an experiment can distinguish and what it cannot prove. Before a
-large run, check its setup on small cases and consider whether a simpler test
-answers the research question. Use exact arithmetic or certified bounds where
-the conclusion requires them; justify numerical precision when it affects the
-inference. Exploratory numerics may suggest a route without certifying it.
-
-An inexpensive exact-arithmetic case can expose a false foothold before a large
-construction depends on it. Choose cases that distinguish the proposed
-mechanisms, include relevant boundary conditions, and vary the invariant that
-controls the outcome. A finite passing sample leaves universal and eventual
-claims open. A counterexample should retain enough input and code to reproduce
-the failure. Constructing the witness is different from naming the condition a
-witness would satisfy.
-
-Orbit ensembles can reuse the same event after trajectories merge. Deduplicate
-those events or account for their dependence before using sample counts for
-statistical significance; explain the effective sample. When testing a
-prediction, state it before observing the result. Exploratory computations may
-discover an unexpected pattern; label that discovery honestly instead of
-presenting it as a prior prediction.
-
-Checks must test the content they claim to test and fail through a nonzero exit.
-A literal comparison such as `145 > 114` cannot establish that a derived guard
-requires r >= 146. Read the actual formula and its inputs. A targeted negative
-control or mutation in scratch can expose a detached guard, a shifted witness,
-or a corrupted generated table. Use these where they test a plausible failure;
-there is no requirement to mutate every check after every repair. Preserve the
-data and mathematical coverage needed to reproduce the conclusion under
-[[anatomy|the evidence contract]].
-
-## Record the useful mathematics faithfully
-
-Retain the idea, what it could establish, its mathematical support, and the gap
-or obstruction that matters. Research notes have no prescribed headings or
-filing ladder. Precise claims belong in theory under [[anatomy]], but every
-exploratory observation need not become a claim card. Useful partial results,
-exact witnesses, and justified corrections belong in the corpus; temporary
-assignments, progress reports, and execution logs do not.
-
-Preserve qualifiers when citing a statement. Distinguish a sufficient threshold
-from a necessary one: for example, L574's uniform sufficient staircase P_2 = 150
-does not replace its exact necessary threshold s_2 >= 139. Check the relevant
-derivation when making such a claim. Do not characterize an independent verdict
-more strongly than the retained record allows, or present unfinished repairs as
-acceptance. Ordinary corrections and provisional continuation can proceed while
-the limitations remain explicit; any claimed tier still needs its full warrant.

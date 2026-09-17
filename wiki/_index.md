@@ -6,19 +6,25 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-17T08:42:31Z
+updated: 2026-09-17T10:09:03Z
 ---
 
 # collatz
 
 [[anatomy|anatomy]]: The corpus law: repository layout, precise claims,
-free-form research, evidence, verification tiers, source records, and naming.
-Binding for every contribution to collatz/, regardless of the tools used.
+free-form research, evidence, verification tiers, generated views, source
+records, and naming, followed by the Collatz-specific area names. Binding for
+every contribution to collatz/, regardless of the tools used.
 
 [[approach_vetting|approach_vetting]]: Develop consequential proof routes with
 editable arguments, shared provisional work, and targeted checks. Scope
 countermodels and cost bounds to their actual hypotheses; use the corpus and
 literature without treating existing decompositions as the research boundary.
+
+[[evidence|evidence]]: Distinguish source claims, complete proofs, sketches,
+independent review, formal verification, and unpublished research when recording
+mathematics, with the Collatz-specific read record, obligation register, and
+gold inputs in their own section.
 
 [[integration_gate|integration_gate]]: The optional mechanical screen for
 coordinated contributions: the seven checks, what BLOCK, FLAG and BASELINE mean,
@@ -26,13 +32,13 @@ rehearsed-target-delta attribution across cross-merges, the verdicts the screen
 cannot reach, and the merge facts a reader needs before treating a BLOCK as a
 defect.
 
-[[lean_authoring|lean_authoring]]: Mechanics of authoring claim folders under
-lean/ on this toolchain: build-loop discipline, the WIP staging pattern that
-keeps proved cards from surfacing partial triples, mathlib name drift on the
-pinned version, proof-tactic patterns that recur in kernel masonry (omega's
-cliffs, cast and atom discipline), the kernel-scale decide doctrine for big-data
-proofs, and the statement-fidelity and data shapes that survive audit.
-Complements anatomy.md (tiers/audit law); this page is the tooling how-to.
+[[lean_authoring|lean_authoring]]: Mechanics of authoring Lean under lean/ on
+the pinned toolchain: build loop, exploratory sources and accepted claim
+surfaces, mathlib name drift, tactic patterns for kernel masonry, kernel-scale
+decide, and statement fidelity and data discipline. Complements anatomy.md
+(tiers/audit law); this page is the tooling how-to, with the Collatz-specific
+module names, in-tree shapes, and bare-namespace refactor rule in their own
+section.
 
 [[lean_wall_layout|lean_wall_layout]]: Layout of the Wall area in the Lean
 corpus: which claim folders exist, what Wall/Common.lean holds, where staged
@@ -45,26 +51,34 @@ in the Wall Lean corpus: what the L175 claim folder carries as shared `namespace
 Collatz` leaves, which parts of L160 those leaves do and do not formalize, and
 the build gotchas of this cluster.
 
-[[math_authoring|math_authoring]]: Mechanics of authoring claim pages under
-collatz/ with the wiki CLI: name normalization, link forms, generated stubs,
-formatting conventions, and the update/lint cycle. Complements anatomy.md (the
-law); this page is the tooling how-to.
+[[math_authoring|math_authoring]]: Mechanics of authoring pages under collatz/
+and wiki/ with the wiki CLI: name normalization, link forms, generated stubs and
+views, evidence hygiene, formatting conventions, and the update/lint cycle.
+Complements anatomy.md (the law); this page is the tooling how-to, with the
+Collatz-specific rules in their own section.
 
-[[tools|tools]]: The shared Python layer: what tools/ provides (maps, orbit
-calculus, exact arithmetic, the evidence harness), the ledger generator,
-reference linter, display gate, gate battery, merge screen, and hook installer
-contracts, and how evidence code builds on them.
+[[research|research]]: Develop editable arguments, preserve useful partial work
+and obstructions, and connect research to precise targets, source results, and
+evidence, with the Collatz-specific target identifiers, status words, and
+generated views in their own section.
+
+[[tools|tools]]: The shared Python layer: the evidence harness, the ledger
+generator and gate battery contracts, and how evidence code builds on them, with
+the Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
+reference linter, display gate, merge screen, and hook installer contracts in
+their own section.
 
 [[verification|verification]]: Selective independent review of pivotal
 uncertainty, focused assessments, and whole-statement verification: exact
 subjects, independence, warranted tiers, durable evidence, and the canonical
-audit checklist.
+audit checklist, with the Collatz-specific gold pins and checklist item.
 
 [[weaving|weaving]]: The weaving contract: how a labeled edge is written into
-the corpus, what its label owes, where an edge may and may not live, the roadmap
-currency test, the library hook form, and optional navigation diagnostics.
-Complements anatomy.md (the law of labeled edges) and math_authoring.md (the CLI
-mechanics); this page is the weaving how-to.
+the corpus, what its label owes, where an edge may and may not live, the
+dependency-row duty, the roadmap currency test, the library hook form, and
+optional navigation diagnostics. Complements anatomy.md (the law of labeled
+edges) and math_authoring.md (the CLI mechanics); this page is the weaving
+how-to.
 
 ***
 

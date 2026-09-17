@@ -3,7 +3,8 @@ name: verification
 desc: |
   Selective independent review of pivotal uncertainty, focused assessments,
   and whole-statement verification: exact subjects, independence, warranted
-  tiers, durable evidence, and the canonical audit checklist.
+  tiers, durable evidence, and the canonical audit checklist, with the
+  Collatz-specific gold pins and checklist item.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
@@ -43,9 +44,9 @@ in its dependencies or their composition. A successful focused review does not
 validate its assumed premises or the whole route. Dedicated formalization
 follows independent mathematical verification of the argument to be encoded;
 earlier Lean work is welcome when it helps discovery. A final proof or disproof
-of Collatz needs a complete proof and independent scrutiny of the whole
-conclusion before presentation as an accepted solution. Intermediate complete
-proofs may remain author-recorded without automatic review.
+of the target problem needs a complete proof and independent scrutiny of the
+whole conclusion before presentation as an accepted solution. Intermediate
+complete proofs may remain author-recorded without automatic review.
 
 Freeze the concrete claim, argument, construction, or computation to be reviewed
 after the author's own checks. The surrounding research may continue, but the
@@ -93,11 +94,11 @@ For a review seeking tier 1, the assignment contains:
 1. A refutation charge: find a real error, a counterexample, an unproved
    load-bearing step, or a failure from the audit checklist. Agreement is not
    the goal. A surviving claim needs a report that exhibits serious attacks.
-2. Each exact claim statement, its map convention, and the full list of ledger
-   rows consumed by the frozen statement and proof. Derive this list from the
-   frozen bytes, including consequence and schedule sentences; an author's
-   summary is insufficient. An omitted consumed row is an assignment defect that
-   the reviewer must disclose and the grader must resolve.
+2. Each exact claim statement, its convention, and the full list of ledger rows
+   consumed by the frozen statement and proof. Derive this list from the frozen
+   bytes, including consequence and schedule sentences; an author's summary is
+   insufficient. An omitted consumed row is an assignment defect that the
+   reviewer must disclose and the grader must resolve.
 3. The exact subject: immutable source revision and repository-relative paths
    for the claim, proof, code, and required inputs. Read a frozen extraction,
    not an author's changing working tree. A preserved snapshot may replace a
@@ -134,7 +135,7 @@ reviewer; merely closing the channel afterward does not restore independence.
 
 ## Exact subjects and durable evidence
 
-The report identifies who reviewed what: the exact statement or section, map
+The report identifies who reviewed what: the exact statement or section,
 convention, proof and code paths, required inputs, and frozen source revision or
 preserved snapshot. Every reference needed to reconstruct the assessed subject
 must resolve from an ordinary clone. Private branches and temporary files are
@@ -155,25 +156,6 @@ subject revision, paths, scope, dates and verdict, and removing names of people,
 seats, sessions and tool harnesses; the owning page's standing line says whether
 the current text is the reviewed text; when the reviewed bytes were never
 committed, a snapshot under `evidence/assets` is named by path.
-
-**Gold pins.** The byte hashes this repository keeps, each with its reason on
-the page that holds it:
-
-- L369 symbolic certificates: `metadata_sha256` and `witnesses_sha256` bind a
-  certificate to the finite input it certifies.
-- L238: the census identity of a 7 MB object the repository does not hold.
-- L3 `lean_fidelity`: the reviewer's sealed keeper leg — a keeper leg is the
-  reviewer's independent runnable check, retained under `evidence/verify/` — and
-  subject packet (under `assets/examiner/`), the grader's `GRADING.json` and the
-  grading inputs, kept byte-identical as the reviewed and grading subject.
-- Library cards whose only identity of the edition read is a digest: the unheld
-  inspected editions on the `mazur_2026_positive_density_log_time` and
-  `vaananen_wallisser_1989_tschakaloff_independence` cards, and the unheld
-  upstream containers the held files were cut or converted from on the
-  `lothaire_2002_algebraic_combinatorics_words`,
-  `morse_hedlund_1938_symbolic_dynamics` and
-  `morse_hedlund_1940_sturmian_trajectories` cards.
-- `lean/Audit/Sha256.lean`: the algorithm's self-test vectors.
 
 A report remains about the subject it actually assessed. A later correction can
 be supported by a new assessment; editing an old report to imply that it
@@ -217,7 +199,7 @@ Use identifiable sections for every contract part below; in a batch, file
 parts are unambiguous.
 
 - **(a) Restatement.** Restate the claim in the reviewer's own words, preserving
-  all quantifiers, scope conditions, and the map convention.
+  all quantifiers, scope conditions, and the convention.
 - **(b) Checklist verdicts.** Give an item-by-item verdict against every
   bulleted canonical failure mode and named pattern below. Mark an inapplicable
   mode explicitly; silence is not a verdict. The two disciplines referenced
@@ -349,11 +331,11 @@ filed in the report:
 - "almost all" quietly upgraded to "all";
 - induction that presupposes termination;
 - probabilistic or averaging heuristics presented as proofs;
-- circular use of a statement equivalent to Collatz;
+- circular use of a statement equivalent to the claim;
 - exceptional sets dropped from density arguments;
-- 2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers;
-- finite verification (~2^71) cited as more than base-case coverage;
-- convergence of a relaxed or averaged system standing in for the actual orbit.
+- finite verification cited as more than base-case coverage;
+- convergence of a relaxed or averaged system standing in for the actual
+  objects.
 
 Named patterns checked explicitly, each an instance of a canonical mode above:
 
@@ -401,8 +383,8 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   line verbatim from committed bytes and refute mismatches exactly like
   mathematical statements.
 - **Verifier quotations are claims**: a card sentence characterizing a
-  verifier's ruling is checked against the frozen report and keeper legs at the
-  pinned commit; an absent or reversed ruling is refuted exactly like a
+  verifier's ruling is checked against the frozen report and independent legs at
+  the pinned commit; an absent or reversed ruling is refuted exactly like a
   mathematical statement; see [[approach_vetting]] for source fidelity.
 - **Verdict words spelled in full**: refutation-failed (the claim survived
   attack) and refuted-as-stated (the pinned statement fell) compress to the same
@@ -424,7 +406,7 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   that every gate the verdict rides re-executes its generators; re-run them
   yourself where the reading leaves doubt.
 
-Two neighboring disciplines live elsewhere: account for overlapping orbits
+Two neighboring disciplines live elsewhere: account for correlated samples
 before statistical inference under [[approach_vetting]], and match each proof or
 computational check to its actual coverage under
 [[anatomy#evidence|the evidence contract]].
@@ -435,3 +417,36 @@ result and reassesses directly affected consumers. Inspect analogous uses when
 there is a concrete reason to suspect the same error and the search is worth its
 cost. A reviewer stays inside the commissioned read set; wider independent
 review follows the commissioning criterion above.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+**Gold pins.** The byte hashes this repository keeps, each with its reason on
+the page that holds it:
+
+- L369 symbolic certificates: `metadata_sha256` and `witnesses_sha256` bind a
+  certificate to the finite input it certifies.
+- L238: the census identity of a 7 MB object the repository does not hold.
+- L3 `lean_fidelity`: the reviewer's sealed keeper leg — a keeper leg is the
+  reviewer's independent runnable check, retained under `evidence/verify/` — and
+  subject packet (under `assets/examiner/`), the grader's `GRADING.json` and the
+  grading inputs, kept byte-identical as the reviewed and grading subject.
+- Library cards whose only identity of the edition read is a digest: the unheld
+  inspected editions on the `mazur_2026_positive_density_log_time` and
+  `vaananen_wallisser_1989_tschakaloff_independence` cards, and the unheld
+  upstream containers the held files were cut or converted from on the
+  `lothaire_2002_algebraic_combinatorics_words`,
+  `morse_hedlund_1938_symbolic_dynamics` and
+  `morse_hedlund_1940_sturmian_trajectories` cards.
+- `lean/Audit/Sha256.lean`: the algorithm's self-test vectors.
+
+**Audit checklist.** The canonical failure modes include one more here, demotion
+on sight like the rest and taking its own verdict under report part (b):
+
+- 2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers.
+
+The finite verification the checklist names is the verified range of starts
+(~2^71); the actual objects are the integer orbits.

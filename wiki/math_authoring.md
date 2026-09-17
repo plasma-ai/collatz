@@ -1,10 +1,11 @@
 ---
 name: math_authoring
 desc: |
-  Mechanics of authoring claim pages under collatz/ with the wiki CLI:
-  name normalization, link forms, generated stubs, formatting
-  conventions, and the update/lint cycle. Complements anatomy.md
-  (the law); this page is the tooling how-to.
+  Mechanics of authoring pages under collatz/ and wiki/ with the wiki CLI:
+  name normalization, link forms, generated stubs and views, evidence
+  hygiene, formatting conventions, and the update/lint cycle. Complements
+  anatomy.md (the law); this page is the tooling how-to, with the
+  Collatz-specific rules in their own section.
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
@@ -21,18 +22,19 @@ before exploring an idea. Shared provisional work and editable arguments follow
 
 - **Names.** The math wiki's page `name:` is root-relative WITHOUT a `collatz/`
   prefix, and an `_index.md` takes its directory path as its name:
-  `theory/spine_potential/L24_windowed_descent_schema` is the claim index,
-  `theory/spine_potential/L24_windowed_descent_schema/_proof` its proof page.
+  `theory/<area>/L<id>_<slug>` is the claim index,
+  `theory/<area>/L<id>_<slug>/_proof` its proof page.
   `wiki update --path collatz` rewrites nonconforming names -- write them
   correctly to keep diffs quiet.
 - **Wikilinks.** A link to an index page uses the explicit `/_index` form:
-  `[[theory/spine_potential/_index|area chapter]]`,
-  `[[theory/spine_potential/L24_windowed_descent_schema/_index|L24]]`. A target
-  that names the directory without `/_index` does not resolve, and `wiki lint`
-  does not flag it -- `collatz reflint` does: its wikilink sweep resolves every
-  `[[target]]` under the wiki roots and reports the dangling ones. Same-folder
-  non-index pages can use plain relative markdown links
-  (`[_proof.md](_proof.md)`).
+  `[[theory/<area>/_index|area chapter]]`,
+  `[[theory/<area>/L<id>_<slug>/_index|L<id>]]`. A target that names the
+  directory without `/_index` does not resolve, and `wiki lint` fails it; a
+  target whose page does not exist is only noted by `wiki lint`, and the
+  reference linter, where the repository has one, fails it too: its wikilink
+  sweep resolves every `[[target]]` under the wiki roots and reports the
+  dangling ones. Same-folder non-index pages can use plain relative markdown
+  links (`[_proof.md](_proof.md)`).
 - **Claim frontmatter.** Wiki fields (name, desc, tags, sources, created,
   updated) PLUS the anatomy fields (id, statement, status, tier, lean,
   depends_on, and the optional standing) coexist in one block; `wiki update`
@@ -206,14 +208,6 @@ before exploring an idea. Shared provisional work and editable arguments follow
   culprit). Wrap so every line inside a list item keeps some prose: split a long
   inline tuple list into per-element spans joined by prose commas rather than
   one span broken across lines.
-- **Decimal displays: fix the direction AND the marker.** `collatz display-gate`
-  classifies every parsed rational display by exact arithmetic; ROUND-UP always
-  offends, and ROUND-DOWN offends too unless the display carries an ellipsis or
-  truncation marker (`0.403...`). So "fixing" a rounded-up display by rounding
-  it down without adding the marker keeps the gate red, and counting ROUND-UP
-  lines undercounts offenses. Check a proposed fix against the parser directly
-  (`tools.core.display_extinction.scan_text('x.md', text)` -- read
-  `hit.offending`) before recording or reporting it.
 - **Count checks need mathematical meaning.** If the declared grid forces an
   exact count, pin it per mode so a mismatch detects missing or duplicate work.
   An inequality such as `pairs > 100_000` is appropriate only when that bound is
@@ -257,3 +251,26 @@ before exploring an idea. Shared provisional work and editable arguments follow
   frontmatter changed, then `wiki update --path collatz`, fix what
   `wiki lint --path collatz` flags, repeat until lint is silent. Run the same
   cycle on the wiki root you touched.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+- **Worked names.** The claim index of L24 is
+  `theory/spine_potential/L24_windowed_descent_schema`, its proof page is
+  `theory/spine_potential/L24_windowed_descent_schema/_proof`, and the explicit
+  `/_index` link forms are `[[theory/spine_potential/_index|area chapter]]` and
+  `[[theory/spine_potential/L24_windowed_descent_schema/_index|L24]]` for the
+  chapter and the claim.
+- **The reference linter is `collatz reflint`.** Its wikilink sweep is the check
+  the shared text names.
+- **Decimal displays: fix the direction AND the marker.** `collatz display-gate`
+  classifies every parsed rational display by exact arithmetic; ROUND-UP always
+  offends, and ROUND-DOWN offends too unless the display carries an ellipsis or
+  truncation marker (`0.403...`). So "fixing" a rounded-up display by rounding
+  it down without adding the marker keeps the gate red, and counting ROUND-UP
+  lines undercounts offenses. Check a proposed fix against the parser directly
+  (`tools.core.display_extinction.scan_text('x.md', text)` -- read
+  `hit.offending`) before recording or reporting it.

@@ -1,14 +1,13 @@
 ---
 name: lean_authoring
 desc: |
-  Mechanics of authoring claim folders under lean/ on this toolchain:
-  build-loop discipline, the WIP staging pattern that keeps proved
-  cards from surfacing partial triples, mathlib name drift on the
-  pinned version, proof-tactic patterns that recur in kernel masonry
-  (omega's cliffs, cast and atom discipline), the kernel-scale decide
-  doctrine for big-data proofs, and the statement-fidelity and data
-  shapes that survive audit. Complements anatomy.md (tiers/audit
-  law); this page is the tooling how-to.
+  Mechanics of authoring Lean under lean/ on the pinned toolchain: build
+  loop, exploratory sources and accepted claim surfaces, mathlib name
+  drift, tactic patterns for kernel masonry, kernel-scale decide, and
+  statement fidelity and data discipline. Complements anatomy.md
+  (tiers/audit law); this page is the tooling how-to, with the
+  Collatz-specific module names, in-tree shapes, and bare-namespace
+  refactor rule in their own section.
 created: 2026-07-24T06:42:50Z
 updated: 2026-09-05T00:00:00Z
 ---
@@ -34,8 +33,8 @@ does not establish its premises or close the final target.
 - Bootstrap shortcut: APFS-clone a sibling worktree's `.lake` after
   byte-checking that its `lake-manifest.json` and `lean-toolchain` match —
   faster than a fresh `lake exe cache get`.
-- Iterate with targeted builds: `lake build Collatz.<Area>.<Claim>.<Leaf>`. A
-  leaf builds in ~1-10 s once mathlib is cached.
+- Iterate with targeted builds: `lake build <module>`. A leaf builds in ~1-10 s
+  once mathlib is cached.
 - Regenerate `lean/Manifest.json` with `lake exe audit --emit` after landing;
   `--check` must be green at every commit. `--emit` needs a FULL `lake build`
   first (it imports every glob module's `.olean`) — a targeted build of your own
@@ -48,10 +47,11 @@ does not establish its premises or close the final target.
 ## Exploratory sources and accepted claim surfaces
 
 Anything under `lean/Collatz/` is globbed into the library, so a half-built
-claim folder is a live audit/reflint subject: a namespace without `statement`
-fails the audit, and a statement-only surface for a `status: proved` card fails
-reflint the moment the manifest surfaces it. Complete the claimed proof surface
-before landing it as part of the accepted kernel corpus.
+claim folder is a live subject of the audit and the reference linter: a
+namespace without `statement` fails the audit, and a statement-only surface for
+a `status: proved` card fails the reference linter the moment the manifest
+surfaces it. Complete the claimed proof surface before landing it as part of the
+accepted kernel corpus.
 
 Transient drafts can stay in ignored scratch. A useful, reusable exploratory
 `.lean` sketch may instead be retained with its research topic, for example in
@@ -230,9 +230,7 @@ forbidden corpus-wide regardless of scale.
   decide through the twin. CRITICAL: bind the recursive result ONCE via
   `match wordCP q v, b with ...` — projecting `(wordCP q v).1` and `.2`
   separately duplicates the recursive call; match-binding lets the kernel's whnf
-  cache share it and gives true linearity. In-tree shape:
-  `Collatz/Wall/L261_CfLadderFloors/Cells.lean`
-  (`wordCP`/`wordCP_spec`/`chkRot1054`).
+  cache share it and gives true linearity.
 
 - **Split big decides across declarations**: even with a linear evaluator, one
   `decide +kernel` sweeping the whole inventory blows memory — the whnf cache
@@ -318,9 +316,9 @@ inside them honest.
   statement-fidelity evidence for a named-parts claim; the Fidelity pins and
   hand-transcription probes remain the actual defense.
 - **Residual fingerprint blind spot (bare shared namespace).** Constants in the
-  bare `Collatz` namespace (`collatzT`, shared coordinates, connector decls) are
-  tracked by NO digest: `sha256Unfolded` unfolds the claim's own namespace only,
-  so mutating a shared definition leaves every manifest field byte-identical.
+  bare `Collatz` namespace (shared coordinates, connector decls) are tracked by
+  NO digest: `sha256Unfolded` unfolds the claim's own namespace only, so
+  mutating a shared definition leaves every manifest field byte-identical.
   Claims consuming bare-namespace constants in their statements are exposed. A
   fresh build plus `audit --check` verifies the present tree; the blind spot
   concerns change detection, not a substitute for that verification. The gap is
@@ -328,13 +326,6 @@ inside them honest.
   the statement closure reaches, digested by the same pinned `ppExpr` pipeline);
   closing it is an additive audit change made on its own, never during unrelated
   mathematical work.
-- **Bare-namespace promotion is a dedicated refactor.** Claim folders declare
-  shared vocabulary in the bare `Collatz` namespace — for example L325's
-  `TOrbitDiverges_iterate` and `oddSteps_succ` in its `TameWindow.lean` leaf —
-  and such names are promoted into `Collatz/Core` only in a dedicated core
-  refactor, never as a side edit: Core is frozen (`Collatz/Core.lean`), and
-  bare-namespace definitions that a claim statement reaches sit in the surface
-  the shared-definition fingerprint blind spot leaves untracked.
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law applied to statement-correspondence and verification packs,
   as a manual review checklist of four classes: `mutable_generated_digest` (a
@@ -345,3 +336,26 @@ inside them honest.
   `unretitled_procedure`/`mutable_expected_count` (an executed procedure or an
   absolute expected total still written as a live instruction). A hit is a
   review candidate, not a verdict — prose semantics still need a human.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+- **Module names.** Claim modules are `Collatz.<Area>.<Claim>.<Leaf>`, so a
+  targeted build reads `lake build Collatz.<Area>.<Claim>.<Leaf>`. The reference
+  linter is `collatz reflint`.
+- **Accumulator twin, in-tree shape.**
+  `Collatz/Wall/L261_CfLadderFloors/Cells.lean` holds `wordCP`, `wordCP_spec`,
+  and `chkRot1054`.
+- **Bare-namespace constants.** The shared map `collatzT` is a constant of the
+  bare `Collatz` namespace, of the kind the fingerprint blind spot leaves
+  untracked.
+- **Bare-namespace promotion is a dedicated refactor.** Claim folders declare
+  shared vocabulary in the bare `Collatz` namespace — for example L325's
+  `TOrbitDiverges_iterate` and `oddSteps_succ` in its `TameWindow.lean` leaf —
+  and such names are promoted into `Collatz/Core` only in a dedicated core
+  refactor, never as a side edit: Core is frozen (`Collatz/Core.lean`), and
+  bare-namespace definitions that a claim statement reaches sit in the surface
+  the shared-definition fingerprint blind spot leaves untracked.

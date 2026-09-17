@@ -1,10 +1,11 @@
 ---
 name: tools
 desc: |
-  The shared Python layer: what tools/ provides (maps, orbit calculus,
-  exact arithmetic, the evidence harness), the ledger generator, reference
-  linter, display gate, gate battery, merge screen, and hook installer
-  contracts, and how evidence code builds on them.
+  The shared Python layer: the evidence harness, the ledger generator and
+  gate battery contracts, and how evidence code builds on them, with the
+  Collatz-specific library (maps, orbit calculus, exact arithmetic) and the
+  reference linter, display gate, merge screen, and hook installer contracts
+  in their own section.
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
@@ -26,6 +27,109 @@ records the contracts contributors build against.
 
 ## Library surface
 
+- `tools.core.harness` -- `Checker` (named checks, `[ok]`/`[FAIL]` transcript,
+  `ALL CHECKS PASS` only for a nonempty passing run, `finish() -> exit code`)
+  and `evidence_parser(description)` (argparse with the standard `--quick`).
+
+An empty run reports `NO CHECKS RUN` and returns 1 from `finish()`, including
+under `python -O`. `passed` is false until a check succeeds and remains false
+after any failure. A driver must propagate `finish()` to its process exit;
+calling `summary()` alone neither prints nor enforces a process verdict.
+
+## Ledger contract
+
+`collatz ledger [--path <corpus root>] [--check]` regenerates the two generated
+views at the math root from claim `_index.md` frontmatter in one scan.
+`collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
+statement | area | status | tier | lean | link, sorted by id.
+`collatz/standing.md`, the compact standing table, carries the same rows with
+columns id | claim | area | status | tier | lean, where the claim cell links the
+claim's readable name — the folder slug with its id dropped and its underscores
+spaced — to its `_index.md`. Both views render the shared cells identically: a
+`standing: stale` mark renders inside the status cell (`proved (stale)`), the
+tier cell stays empty while open, and the lean cell is the backticked
+declaration or empty. The ledger carries the exact statements; look one row up
+with `grep '^| L<id> |' collatz/lemmas.md`. A claim is any `L<id>_<slug>` folder
+holding an `_index.md` under `collatz/theory/` (research, library, and evidence
+subtrees are not claim homes); an empty corpus yields valid empty views.
+Generation preserves each existing file's frontmatter byte-for-byte (the wiki
+sweep owns its stamps) and rewrites only the body, so the gate is
+regenerate-and-diff-empty. Malformed claim frontmatter (missing id or statement,
+id/folder mismatch, invalid status, standing, or tier, tier on an open claim,
+tier 2 without `lean:`, duplicate ids) or a claim-shaped folder outside a legal
+claim home (under a `leads/`, `routes/`, or `doors/` folder or inside another
+claim) fails the run, naming every offending file.
+
+Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
+rewrites each stale view and names it (`Wrote standing.md.`),
+`collatz ledger --check` names each stale view without writing (exit 1 when
+either is stale). Run the writer before `wiki update --path collatz` so a claim
+edit and its rows land together. The gate's ledger leg, the reference linter,
+and `wiki update --check` report stale generated views without rewriting them.
+
+**The stream convention, shared by every command:** findings/issues print to
+stdout; advisory notes and informational detail print to stderr. Scripted
+consumers branch on the exit code and parse stdout only. Command errors exit 2;
+completed checks with failing findings exit 1.
+
+## Gate battery contract
+
+The Lean leg, labeled `lean build+audit` in the summary, delegates build, axiom
+audit, and refusal-test stamp validation to `lean/scripts/gate.sh`. It is heavy
+and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
+certified.
+
+Root pytest discovery is limited to `tests/` and `tools/`, including package
+doctests; it does not collect mathematical evidence or campaign scripts. The
+station deployment validator, `campaign/scripts/validate_stations.py`, runs
+separately under the campaign instructions. Neither pytest nor the repository
+gate executes it.
+
+- `--lean` always runs the complete Lean gate and, when it passes, refreshes the
+  validated-tree receipt.
+- `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
+  prospective `lean/` tree — the tree id a commit made now would record for
+  `lean/`, computed in a scratch copy of the index so staged, unstaged,
+  untracked, deleted, renamed, and force-staged ignored files all count while
+  `lean/.lake` runtime content never does (it is kept out of the copy outright,
+  whether or not the ignore rules cover it, and is never hashed); the real index
+  is never touched. The fingerprint is taken at the Lean leg's position, after
+  pre-commit, so formatter rewrites are already applied. When the receipt names
+  that tree the leg reports
+  `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
+  a missing, obsolete, malformed, or mismatching receipt runs the full gate.
+  Outside a Git checkout, or when Git cannot produce the prospective tree (a
+  `lean/` holding no trackable content), the legs run, the leg's detail states
+  the reason, and no receipt is written.
+- The receipt `lean/.lake/validated.json` (`{"version": 2, "tree": "<sha>"}`,
+  relative paths only, so it travels between worktrees with identical `lean/`
+  content) is written only after build, audit, and stamp validation pass and the
+  fingerprint recomputed afterwards equals the one taken before. Inputs that
+  changed during validation fail the leg with
+  `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
+  since the validated bytes are not the bytes the commit would record; like any
+  failure, that writes nothing. A commit made without running the gate still
+  invalidates: the receipt names content, not a commit. A receipt whose
+  `version` is not 2 reads as absent.
+- Cold cache: when the legs are due and the compiled mathlib root object is
+  missing (`lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean`, or
+  the older `lib/Mathlib.olean` layout; a source-only dependency checkout is not
+  a cache), the leg fails immediately with
+  `lean/.lake is cold: run 'lake exe cache get' in lean/ or provide a matching compiled cache before rerunning`
+  and never attempts a from-scratch build. A missing `lake` binary fails a
+  requested leg outright: the request cannot be met, so it is never a skip.
+- `--strict` turns a SKIPPED leg whose required tool is unavailable (wiki,
+  pre-commit) into FAIL; deliberate skips (no Lean flag, an absent wiki root, no
+  `tools/` package, no `lean/` project, a receipt match) stay SKIPPED.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+### Library surface
+
 - `tools.core.maps` -- `collatz_c`, `collatz_t`, `syracuse` (exact canonical
   definitions), `c_step`/`t_step`/`syr_step` with generalized `(m, b)`
   parameters covering the `3n-1` twin and `5n+1` cousin. `syr_step` returns
@@ -45,9 +149,6 @@ records the contracts contributors build against.
 - `tools.core.exactlog` -- `sign_log2_form(a, b)` (exact sign of `a + b*log2(3)`
   by integer power comparison) and `log2_enclosure(n, p)` (certified `Fraction`
   bounds at width `2^-p`).
-- `tools.core.harness` -- `Checker` (named checks, `[ok]`/`[FAIL]` transcript,
-  `ALL CHECKS PASS` only for a nonempty passing run, `finish() -> exit code`)
-  and `evidence_parser(description)` (argparse with the standard `--quick`).
 
 The canonical `evidence/main.py` shape:
 
@@ -63,11 +164,6 @@ checker.check('sigma(27) = 59', stopping_time(27, max_steps=bound) == 59)
 sys.exit(checker.finish())
 ```
 
-An empty run reports `NO CHECKS RUN` and returns 1 from `finish()`, including
-under `python -O`. `passed` is false until a check succeeds and remains false
-after any failure. A driver must propagate `finish()` to its process exit;
-calling `summary()` alone neither prints nor enforces a process verdict.
-
 **Recipe: a certified continued-fraction ladder of log2 3.** Several g0 evidence
 legs need the convergents p_j/q_j (the corner cells are convergent
 denominators). The dependency-free certified route: `log2_enclosure(3, bits)`
@@ -79,44 +175,12 @@ needs ~45); validate the small upper convergents additionally by exact
 `3^q < 2^p` integer comparison. Worked instances: the evidence legs of g0 claims
 L531 and L337.
 
-## Ledger contract
+### Ledger examples
 
-`collatz ledger [--path <corpus root>] [--check]` regenerates the two generated
-views at the math root from claim `_index.md` frontmatter in one scan.
-`collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
-statement | area | status | tier | lean | link, sorted by id.
-`collatz/standing.md`, the compact standing table, carries the same rows with
-columns id | claim | area | status | tier | lean, where the claim cell links the
-claim's readable name — the folder slug with its underscores spaced,
-`L24_windowed_descent_schema` -> "windowed descent schema" — to its `_index.md`.
-Both views render the shared cells identically: a `standing: stale` mark renders
-inside the status cell (`proved (stale)`), the tier cell stays empty while open,
-and the lean cell is the backticked declaration or empty. The ledger carries the
-exact statements; look one row up with `grep '^| L527 |' collatz/lemmas.md`. A
-claim is any `L<id>_<slug>` folder holding an `_index.md` under
-`collatz/theory/` (research, library, and evidence subtrees are not claim
-homes); an empty corpus yields valid empty views. Generation preserves each
-existing file's frontmatter byte-for-byte (the wiki sweep owns its stamps) and
-rewrites only the body, so the gate is regenerate-and-diff-empty. Malformed
-claim frontmatter (missing id or statement, id/folder mismatch, invalid status,
-standing, or tier, tier on an open claim, tier 2 without `lean:`, duplicate ids)
-or a claim-shaped folder outside a legal claim home (under a `leads/`,
-`routes/`, or `doors/` folder or inside another claim) fails the run, naming
-every offending file.
+In `collatz/standing.md`, `L24_windowed_descent_schema` reads "windowed descent
+schema". Look one ledger row up with `grep '^| L527 |' collatz/lemmas.md`.
 
-Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
-rewrites each stale view and names it (`Wrote standing.md.`),
-`collatz ledger --check` names each stale view without writing (exit 1 when
-either is stale). Run the writer before `wiki update --path collatz` so a claim
-edit and its rows land together. The gate's ledger leg, the reference linter,
-and `wiki update --check` report stale generated views without rewriting them.
-
-**The stream convention, shared by every command:** findings/issues print to
-stdout; advisory notes and informational detail print to stderr. Scripted
-consumers branch on the exit code and parse stdout only. Command errors exit 2;
-completed checks with failing findings exit 1.
-
-## Reference linter contract
+### Reference linter contract
 
 `collatz reflint [--path <repo root>]` checks six surfaces and exits nonzero on
 findings (`path:line: message` on stdout, advisory notes on stderr):
@@ -186,7 +250,7 @@ else is a finding. Claim rows ride the object form's `claims` array (`id`: an
 reads only what the manifest records, so a manifest emitted without claim rows
 silently skips it.
 
-## Display gate contract
+### Display gate contract
 
 `collatz display-gate [--path <repo root>]` scans corpus `.md` and `.py` files
 under `collatz/` and reports recognized rational equality displays with their
@@ -196,7 +260,7 @@ checks. Exit 0 means those checks pass and the required sites remain present.
 Exponent expressions and unregistered irrational displays are outside that
 coverage and need separate justification.
 
-## Gate battery contract
+### Gate battery command
 
 `collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
 runs the whole binding convention-6 battery as one command with a per-leg
@@ -209,55 +273,7 @@ errors, excluding symlinks and paths below symlinked directories. It does not
 use the explicit non-Git fallback available to read-only reference/display
 inspection.
 
-The Lean leg, labeled `lean build+audit` in the summary, delegates build, axiom
-audit, and refusal-test stamp validation to `lean/scripts/gate.sh`. It is heavy
-and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
-certified.
-
-Root pytest discovery is limited to `tests/` and `tools/`, including package
-doctests; it does not collect mathematical evidence or campaign scripts. The
-station deployment validator, `campaign/scripts/validate_stations.py`, runs
-separately under the campaign instructions. Neither pytest nor the repository
-gate executes it.
-
-- `--lean` always runs the complete Lean gate and, when it passes, refreshes the
-  validated-tree receipt.
-- `--lean-if-changed` (mutually exclusive with `--lean`) fingerprints the
-  prospective `lean/` tree — the tree id a commit made now would record for
-  `lean/`, computed in a scratch copy of the index so staged, unstaged,
-  untracked, deleted, renamed, and force-staged ignored files all count while
-  `lean/.lake` runtime content never does (it is kept out of the copy outright,
-  whether or not the ignore rules cover it, and is never hashed); the real index
-  is never touched. The fingerprint is taken at the Lean leg's position, after
-  pre-commit, so formatter rewrites are already applied. When the receipt names
-  that tree the leg reports
-  `[SKIPPED] unchanged inputs previously validated (receipt lean/.lake/validated.json)`;
-  a missing, obsolete, malformed, or mismatching receipt runs the full gate.
-  Outside a Git checkout, or when Git cannot produce the prospective tree (a
-  `lean/` holding no trackable content), the legs run, the leg's detail states
-  the reason, and no receipt is written.
-- The receipt `lean/.lake/validated.json` (`{"version": 2, "tree": "<sha>"}`,
-  relative paths only, so it travels between worktrees with identical `lean/`
-  content) is written only after build, audit, and stamp validation pass and the
-  fingerprint recomputed afterwards equals the one taken before. Inputs that
-  changed during validation fail the leg with
-  `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
-  since the validated bytes are not the bytes the commit would record; like any
-  failure, that writes nothing. A commit made without running the gate still
-  invalidates: the receipt names content, not a commit. A receipt whose
-  `version` is not 2 reads as absent.
-- Cold cache: when the legs are due and the compiled mathlib root object is
-  missing (`lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean`, or
-  the older `lib/Mathlib.olean` layout; a source-only dependency checkout is not
-  a cache), the leg fails immediately with
-  `lean/.lake is cold: run 'lake exe cache get' in lean/ or provide a matching compiled cache before rerunning`
-  and never attempts a from-scratch build. A missing `lake` binary fails a
-  requested leg outright: the request cannot be met, so it is never a skip.
-- `--strict` turns a SKIPPED leg whose required tool is unavailable (wiki,
-  pre-commit) into FAIL; deliberate skips (no Lean flag, an absent wiki root, no
-  `tools/` package, no `lean/` project, a receipt match) stay SKIPPED.
-
-## Merge screen contract
+### Merge screen contract
 
 The screen is optional coordination support when contributions have assigned
 ownership or custody constraints. It does not replace the required repository
@@ -299,7 +315,7 @@ C3 does not search a durable history of deleted or retired IDs. Maintainers must
 establish that the allocated block is unused before authorizing new claims; this
 obligation is not discharged by a PASS verdict.
 
-## Hooks contract
+### Hooks contract
 
 `collatz install-hooks [--path <repo root>]` installs the repository's optional
 pre-push safeguard. A linked worktree shares the clone's common Git hooks, so
