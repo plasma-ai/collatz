@@ -44,7 +44,7 @@ statement shells; no tier rides any of them.
 
 1. **HELD -- [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]],
    the kernel two-horn assembly (kernel-held auxiliary of L315's proof module,
-   on the standard axiom trio; L315's tier-0 row certifies its own three-kill
+   on the standard axiom trio; L315's tier-2 row certifies its own three-kill
    statement, which is a different proposition; no tier transfer to any
    component target).**  L315's Lean proof module proves the auxiliary theorem
    `Collatz.L315.noDivergentOrbit_iff_kills :
@@ -53,14 +53,14 @@ statement shells; no tier rides any of them.
    third divergence shape: land the repaired tending-depth horn L527 and the
    bounded-depth-subsequence horn L528, and L529 follows in the kernel.  The
    warrant for this link must be read precisely, because the row and the
-   declaration are not the same statement: the ledger's row for L315 rides
+   declaration are not the same statement: the ledger's tier 2 rides
    `Collatz.L315.claim`, whose content is the four-part iff (every positive
-   C-orbit reaches 1 iff G0, G1 and G2' all hold), and no retained
-   whole-statement fidelity audit covers *that* (the row is tier 0).  What holds
-   this link is the auxiliary declaration itself, which elaborates with exactly
-   the displayed statement on `[propext, Classical.choice, Quot.sound]` and
-   nothing else -- kernel-held, and not audited as a statement in its own right.
-   All three shells remain open, and no tier rides any of them.
+   C-orbit reaches 1 iff G0, G1 and G2' all hold), and tier 2's whole-statement
+   fidelity audit is an audit of *that*.  What holds this link is the auxiliary
+   declaration itself, which elaborates with exactly the displayed statement on
+   `[propext, Classical.choice, Quot.sound]` and nothing else -- kernel-held, and
+   not tier-2-audited as a statement in its own right.  All three shells remain
+   open, and no tier rides any of them.
 
 2. **HELD -- [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] and
    [[theory/g1_tower/L521_lock_pinch_package/_index|L521]], the pd manufacture and
@@ -359,9 +359,8 @@ tier is 0, set by L305/L521 at tier 0, with all qualifications from
 entry 2: it warrants only the exact horn assembly and the listed local H1
 prices.  Entry 1 does not raise that minimum, and its warrant is stated in its
 own entry rather than assumed from L315's row: the link rests on a kernel-held
-auxiliary declaration, while L315's row (tier 0, kernel proof without a
-retained audit) covers only its own three-kill statement.  The prefix warrants
-**nothing** about L527, L528, or L529.  The later
+auxiliary declaration, while the tier-2 row certifies L315's own three-kill
+statement.  The prefix warrants **nothing** about L527, L528, or L529.  The later
 held islands have minima tier 1 (entry 4) and tier 0 (entries 5 and 7); gaps
 prevent any of them from extending the prefix.
 

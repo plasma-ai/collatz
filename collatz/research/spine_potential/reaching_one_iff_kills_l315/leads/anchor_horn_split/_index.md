@@ -236,7 +236,7 @@ realizes \(H\), contradicting \(S_H\).  Hence
 \(\Phi_j\to\infty\). \(\square\)
 
 Combining with \(K_C\Longleftrightarrow L526\) (the anchor card's
-Lemma H) and L315 (proved, tier 0), the anchor coordinate carries a
+Lemma H) and L315 (proved, tier 2), the anchor coordinate carries a
 **shell-by-shell** rendering:
 
 | shell | orbit-free anchor-coordinate statement | standing |
@@ -258,8 +258,8 @@ with \(K_C\wedge K_A^{H1}\wedge K_A^{H2}\Longleftrightarrow
 * The anchor card Theorem's dependencies carry over unchanged:
   **L325 (tier 1)** and **L647's MASTER (tier 0)** are load-bearing
   through Lemmas F and B1, so Theorem 5 stands at candidate standing
-  dependent on those rows, never above it.  L683 (tier 2) is the tier-2
-  row; L260 and L315 are tier 0.
+  dependent on those rows, never above it.  L315 and L683 (tier 2) are the
+  tier-2 rows; L260 is tier 0.
 * CV1 respected: no anchored effective-engine input anywhere.
 * No L601 / L684–L689 dependency: Props 1–3 are finite \(v_2\)
   arithmetic on the block profile, and Theorem 5 reuses only the anchor

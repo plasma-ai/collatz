@@ -238,7 +238,7 @@ and \(2\), again by L260(T1). Therefore \(n\in\{1,2\}\), exactly L526.
 
 ### Pillar conclusion
 
-[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0, `Collatz.L315.claim`) states that the charter conjecture is
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2, `Collatz.L315.claim`) states that the charter conjecture is
 equivalent to the conjunction of the [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]], [[theory/spine_potential/L527_g1_tower_kill/_index|L527]] and [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] kills. CERT-D and
 CERT-E therefore give the author-recorded candidate proof
 
@@ -248,8 +248,8 @@ CERT-E therefore give the author-recorded candidate proof
 \tag{5}
 \]
 
-The load-bearing proved rows are L683 (tier 2), L325 (tier 1), L260 and
-L315 (tier 0), and L647's MASTER identity (tier 0 through L10/L115). The forced
+The load-bearing proved rows are L315 and L683 (tier 2), L325 (tier 1), L260
+(tier 0), and L647's MASTER identity (tier 0 through L10/L115). The forced
 package and B1 composition are reproved in Section 3 at this page's own tier-0
 candidate standing rather than imported from L647's tier-0 bank. L379 and
 L577 are context but are not load-bearing. L419 is refuted as stated and is
@@ -501,7 +501,7 @@ finitely many pd times satisfies \(P\) vacuously.) \(\square\)
 \(\mathrm{CollatzConjectureC}\).
 
 *Candidate proof.* \(\Rightarrow\) is Sections 3–4. For \(\Leftarrow\), L315
-(tier 0) gives L526, L527 and L528 from the conjecture; L526 gives \(K_C\) by
+(tier 2) gives L526, L527 and L528 from the conjecture; L526 gives \(K_C\) by
 Lemma H; L527 and L528 give no divergent positive orbit by Lemma I, and Lemma G
 contrapositively turns that into \(K_A\). \(\square\)
 

@@ -327,7 +327,7 @@ Substituting into the iff declarations L684–L687 gives the first four lines
 of (7), into L688 the fifth, and into L689 gives (8). \(\square\)
 
 Every factor is an iff-component. Nothing is promoted: (7)–(8) prove no
-factor, and L315's standing is not inherited by this reindexing. The
+factor, and L315's tier-2 standing is not inherited by this reindexing. The
 \(-6/-5\) witness shows the member quantifier in (BS) is load-bearing: a
 representative-only rendering would be false.
 
@@ -611,8 +611,8 @@ the split witness, the composition (Theorem 5), band selection and \(L(6)\)
 (realizability), and the stopping-oracle boundary (Theorem 6 with its edge
 lemma). Consumed at tier 0: `keyhole_ladder_rigidity` Lemma 1/Theorem 2 and
 Question 3(i); `keyhole_shell_rendering`'s eventually-periodic sharpenings;
-L601 and L684–L689 statement fidelity (live ledger rows). L315 (kernel-proved,
-author-recorded at tier 0) is context; L260/L261 are not consumed.
+L601 and L684–L689 statement fidelity (live ledger rows). L315 (tier 2) is
+context; L260/L261 are not consumed.
 
 ## How to verify
 

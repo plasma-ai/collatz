@@ -97,7 +97,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
 
 ## Map (the band's death, end to end)
 
-1. HELD -- L315 (tier 0, read live): L529 read on words through the
+1. HELD -- L315 (tier 2, read live): L529 read on words through the
    three-kill decomposition.
 2. HELD -- L683 (tier 2, read live): FLOOR on every divergent positive
    T-orbit.

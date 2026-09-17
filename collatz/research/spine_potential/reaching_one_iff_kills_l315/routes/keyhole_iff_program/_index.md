@@ -198,7 +198,7 @@ post-pose fight.
 
 | # | piece | direction | status |
 |---|---|---|---|
-| P0 | Shell assembly: `CollatzConjectureC <=> L526 and L527 and L528`, with the horn partition (`Collatz.L315.claim`, tier 0; `Collatz.L527.h1_iff_not_h2`) | both | kernel-held |
+| P0 | Shell assembly: `CollatzConjectureC <=> L526 and L527 and L528`, with the horn partition (`Collatz.L315.claim`, tier 2; `Collatz.L527.h1_iff_not_h2`) | both | kernel-held |
 | P1 | Tape/seed bridges: `l526_iff_l526TapeForm`, `l526_iff_l526SeedForm`, `l527_iff_tifStarMinimal`, `l528_iff_l528TapeForm`, `l529_iff_divStarTapeForm`, `divStarTapeForm_iff_horns`, `collatzConjectureC_iff_tape_forms_split`, `collatzConjectureC_iff_seed_forms` (cards L684–L689 `proved`, tier 0; the seed form is uncarded — its fidelity rides the L601 re-audit; the class's whole-statement fidelity audits are the owed tier gate, not new mathematics) | both | kernel-held |
 | P2 | Spread-ladder existence — clause (a): density of moderate rungs plus greedy selection (candidate with runnable evidence, `keyhole_shell_rendering`); kernel shape: an irrational-rotation density import plus a finite interleave lemma, neither in the tree | instantiation only | needs-theorem |
 | P3 | `NatKR`, per-rung half: `n in N and Q_j >= n => r_j(n) = 0` (`D_j n <= D_j Q_j < 2^{A_j}`, one integer inequality per rung; with (T): `nu(w) in N => EZ_Lambda(w)`); extends `Collatz.KeyholeRigidity`'s `res`/`xhat` vocabulary over `N` | keyhole => Collatz | kernel-liftable-now |

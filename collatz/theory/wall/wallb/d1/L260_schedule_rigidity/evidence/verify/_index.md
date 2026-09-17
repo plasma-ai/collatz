@@ -21,6 +21,14 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/main.py|main.py]]: ...
 
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity_bfff36c3/_index|statement_fidelity_bfff36c3/]]: Independent whole-statement fidelity audit of `Collatz.L260.claim` at
+subject revision bfff36c3: the reviewer's report (verdict
+refuted-as-stated for the whole-statement rendering; every rendered
+conjunct holds at equal or greater strength) and the separate
+grader's grade (PASS on the review, tier 2 declined, no tier
+asserted), both by fresh-context sessions identified by role and
+model; the partial-kernel-warrant standing it prescribes.
+
 ***
 
 `main.py` is the independent verification's blind reproduction leg,
@@ -34,3 +42,8 @@ exactly. Run it exactly like a main evidence leg: `--quick`
 verification record: the per-commit battery runs the claim's
 primary `main.py` only, and this leg re-runs at the ceremonies
 that touch this claim.
+
+`statement_fidelity_bfff36c3/` is the record of the independent
+whole-statement fidelity audit of `Collatz.L260.claim`: verdict
+refuted-as-stated for the whole-statement rendering, grade PASS with no
+tier asserted, and the partial-kernel-warrant standing the card carries.

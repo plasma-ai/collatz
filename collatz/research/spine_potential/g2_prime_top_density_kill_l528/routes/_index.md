@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-09-17T21:21:26Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -28,7 +28,7 @@ the envelope, so the route stands or falls on the clock-coupling/
 summability residual alone.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map/]]: Open end-to-end map: L528 in the band coordinate. Held prefix at
-tier 0; the anchor-height dictionary partitions residual orbits
+tier 1; the anchor-height dictionary partitions residual orbits
 into five cells of anchor words. Cell A dies on FLOOR; cell B on
 the entropy pinch (one audit gap), the (1, 139/138) census slice
 closed on B and band-locked D; C sits behind the
@@ -85,7 +85,7 @@ firing-condition card.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
-(L315 tier 0; the freeze held at tier 0 with its clearance
+(L315 tier 2; the freeze held at tier 0 with its clearance
 contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
 L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
 one gap: entry 4, the CARRY face, owned by this front, is the
@@ -273,7 +273,7 @@ crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
 endpoint gcd. Two open arms close the two channels.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map/]]: Open end-to-end map: L528 in the 2-adic digit coordinate — the
-binary support of the fixed seed nu(w). Held prefix at tier 0;
+binary support of the fixed seed nu(w). Held prefix at tier 1;
 the tape face makes the kill a digit statement, the stratum
 trichotomy prices the archimedean channel out of two strata, and
 the confinement ledger is the instrument shelf on the canonical

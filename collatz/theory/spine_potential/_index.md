@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-09-17T21:21:26Z
 ---
 
 # theory/spine_potential
@@ -76,9 +76,10 @@ potential family itself survives. Proved; map: Syr.
 the conjunction of the three kills -- G0 (no nontrivial T-cycles,
 L526), G1 (tower kill, L527), and G2' (top-density kill, L528).
 The program's three-front decomposition as one claim; the
-equivalence is kernel-proved (`Collatz.L315.claim`; author-recorded
-at tier 0, no fidelity audit retained) while all four component
-targets stay open. Proved; map: C/T.
+equivalence is kernel-proved (`Collatz.L315.claim`, tier 2: the
+whole-statement fidelity audit and its grade are filed under
+evidence/verify/) while all four component targets stay open.
+Proved; map: C/T.
 
 [[theory/spine_potential/L37_vt_transition_structure/_index|L37_vt_transition_structure/]]: L37 ((v,t)-transition structure): trailing-ones t is read off
 exactly t+1 low bits; the spine t >= 2 is deterministic (v = 1, t
@@ -312,9 +313,9 @@ self-contained arguments with green machine evidence and are author-recorded
 corpus and pass the axiom audit, and no independent whole-statement fidelity
 audit of either is retained. The three-front decomposition
 ([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]) is
-kernel-proved (`Collatz.L315.claim`) and author-recorded at tier 0 on the same
-terms, relating the charter conjecture to the three kill shells, which remain
-open by design. The certificate stratum is closed through its capstone:
+kernel-proved (`Collatz.L315.claim`) and holds at tier 2, its whole-statement
+fidelity audit and grade retained under its `evidence/verify/`, relating the
+charter conjecture to the three kill shells, which remain open by design. The certificate stratum is closed through its capstone:
 the framework theorem ([[theory/spine_potential/L26_schema_v1_reduction/_index|L26]]),
 its emptiness theorem
 ([[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]]), the excursion

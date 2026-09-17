@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the 2-adic digit coordinate — the
-  binary support of the fixed seed nu(w). Held prefix at tier 0;
+  binary support of the fixed seed nu(w). Held prefix at tier 1;
   the tape face makes the kill a digit statement, the stratum
   trichotomy prices the archimedean channel out of two strata, and
   the confinement ledger is the instrument shelf on the canonical
@@ -71,7 +71,7 @@ no importable engine below the kill's strength).
 ## The chain
 
 1. **HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], the
-   spine iff (tier 0, whole-statement kernel warrant).** The charter
+   spine iff (tier 2, whole-statement kernel warrant).** The charter
    conjecture is equivalent to the conjunction of the three kills; L528 is
    the top-density horn, stated in
    [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]'s pd vocabulary, and
@@ -91,8 +91,8 @@ no importable engine below the kill's strength).
    carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
    filing rule — the forced package stays OUT of the statement; links
    consuming it yield L528 modulo tier-0 composition and say so (links 4–6
-   do). **The composed warrant of the held prefix ends here at tier 0**
-   (minimum over L315 t0, L683 t2, L325(e) t1).
+   do). **The composed warrant of the held prefix ends here at tier 1**
+   (minimum over L315 t2, L683 t2, L325(e) t1).
 
 3. **HELD — [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]], the
    tape face (tier 0; the equivalence itself is kernel-held,
@@ -339,8 +339,8 @@ no importable engine below the kill's strength).
     repaired core, the stratum re-opens as a fifth gap with the same
     seed-support coordinate available (link 3 is audit-independent).
 
-**Composed warrant.** Held prefix: links 1–2 at tier 0 (minimum over L315
-tier 0, L683 tier 2, L325(e) tier 1). Links 3–6 are tier-0 links (link 3's
+**Composed warrant.** Held prefix: links 1–2 at tier 1 (minimum over L315
+tier 2, L683 tier 2, L325(e) tier 1). Links 3–6 are tier-0 links (link 3's
 equivalence kernel-held; links 4–6 compositions at their card-recorded
 states); link 5's stratum-(iii) clause additionally qualified by g4. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is the

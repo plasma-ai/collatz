@@ -86,7 +86,7 @@ suffice.
 
 The only end-to-end path this survey sights that is not gravestoned:
 
-1. **HELD — L315 (tier 0).** The charter conjecture ⟺ the three
+1. **HELD — L315 (tier 2).** The charter conjecture ⟺ the three
    kills; L528 is the top-density horn. Buys the frame: closing
    everything below lands one conjunct.
 2. **HELD — L683 (tier 2) + L325(e) (tier 1), normalized as

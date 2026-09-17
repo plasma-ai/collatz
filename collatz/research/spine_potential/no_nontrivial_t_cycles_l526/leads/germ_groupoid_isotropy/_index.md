@@ -44,8 +44,7 @@ sum telescope, whose backward-chain calculus is the domain-retaining
 germ calculus the grave asks back and whose clause (d) is the
 kernel-grade equivalence this lead spends]].
 
-**What it rests on.** L153 -- proved, author-recorded at tier 0 on its live
-card,
+**What it rests on.** L153 -- proved, held at tier 2 on its live card,
 kernel-packaged as `Collatz.L153.claim` -- states its backward chains of
 the 3n + eps system in exactly the calculus the grave leg demands:
 branches (u, m) with the exponent determined by the domain,

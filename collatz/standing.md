@@ -157,7 +157,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L150 | [faces only pessimal exponent](theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_index.md) | g2_divergence | proved | 1 |  |
 | L151 | [missing ingredient characterization](theory/g2_divergence/c2/L151_missing_ingredient_characterization/_index.md) | g2_divergence | proved | 0 |  |
 | L152 | [straggler nonemptiness](theory/g2_divergence/c1/L152_straggler_nonemptiness/_index.md) | g2_divergence | proved | 1 |  |
-| L153 | [offset sum telescope](theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md) | g2_divergence | proved | 0 | `Collatz.L153.claim` |
+| L153 | [offset sum telescope](theory/g2_divergence/c1/L153_offset_sum_telescope/_index.md) | g2_divergence | proved | 2 | `Collatz.L153.claim` |
 | L154 | [signed term stress test](theory/wall/sign_datum/L154_signed_term_stress_test/_index.md) | wall | proved | 1 |  |
 | L155 | [bounded inventory collapse](theory/wall/foundations/L155_bounded_inventory_collapse/_index.md) | wall | proved | 0 |  |
 | L156 | [wsat engine witness](theory/g2_divergence/bx/L156_wsat_engine_witness/_index.md) | g2_divergence | proved | 1 |  |
@@ -309,7 +309,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L312 | [mean lag floor](theory/wall/value_floors/L312_mean_lag_floor/_index.md) | wall | proved | 0 |  |
 | L313 | [critical line residue routing](theory/g2_divergence/z/L313_critical_line_residue_routing/_index.md) | g2_divergence | proved | 1 |  |
 | L314 | [diagonal break](theory/wall/wallb/excursion/L314_diagonal_break/_index.md) | wall | proved | 0 |  |
-| L315 | [reaching one iff kills](theory/spine_potential/L315_reaching_one_iff_kills/_index.md) | spine_potential | proved | 0 | `Collatz.L315.claim` |
+| L315 | [reaching one iff kills](theory/spine_potential/L315_reaching_one_iff_kills/_index.md) | spine_potential | proved | 2 | `Collatz.L315.claim` |
 | L316 | [entry germ margin law](theory/wall/value_floors/L316_entry_germ_margin_law/_index.md) | wall | proved | 0 |  |
 | L317 | [band window floor](theory/wall/value_floors/L317_band_window_floor/_index.md) | wall | proved | 0 |  |
 | L320 | [pinch width classification](theory/wall/strips/L320_pinch_width_classification/_index.md) | wall | proved | 0 |  |

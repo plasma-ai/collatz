@@ -216,16 +216,39 @@ sign, so a killer that reads the periodic cores is reading the sign of c
 — the exact datum the chapter says sign-blind certificate families
 transport across instead of consuming]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); kernel-checked and
-recorded by its author (tier 0). The declaration named in the `lean:`
-field exists in the Lean corpus: the packaged 23-conjunct claim
-delivered under lean/Collatz/Wall/L260_ScheduleRigidity/ (statement in
-`Statement.lean` with named part defs, fidelity pins in
-`Fidelity.lean`), re-runnable in-corpus, passing the axiom audit
-(propext, Classical.choice, Quot.sound; no sorry, no native_decide); no
-independent whole-statement fidelity audit of it is retained, so the
-kernel proof does not lift the card above author-recorded. This page's
-own evidence is the fresh integer harness below. Four disclosed delivery
+**Standing.** Proved (see [_proof.md](_proof.md)); kernel-checked in part
+and recorded by its author (tier 0) -- a partial kernel warrant. The
+declaration named in the `lean:` field exists in the Lean corpus: the
+packaged 23-conjunct claim delivered under
+lean/Collatz/Wall/L260_ScheduleRigidity/ (statement in `Statement.lean`
+with named part defs, fidelity pins in `Fidelity.lean`), re-runnable
+in-corpus, passing the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide). Its independent whole-statement fidelity
+audit is retained under
+[[theory/wall/wallb/d1/L260_schedule_rigidity/evidence/verify/statement_fidelity_bfff36c3/_index|evidence/verify/statement_fidelity_bfff36c3/]]:
+at subject revision bfff36c3 the reviewer (fresh-context session, Claude
+Fable 5.1; `report.md`) returned **refuted-as-stated** for the assertion
+that `Collatz.L260.claim` renders the whole statement -- "every clause the
+Lean does render is rendered at equal or greater strength with the card's
+conventions intact", with no false conjunct, added hypothesis, or map,
+index, fence or namespace discrepancy, but the per-window corollary and
+window exhibit, the three rational-sign sentences and the
+negation-conjugacy identity are not conjuncts of the named declaration;
+the grader (separately spawned fresh-context session, Claude Fable 5.1;
+`grade.md`) graded the review **PASS**, declined tier 2 at that revision
+and asserted no tier. So the 23 conjuncts the Lean statement renders (T1
+realizer, bijection legs, residue tower, rigidity; T2 kill and fenced
+censuses; T2-sigma kill on both signs and involution; T3 unreduced floor,
+tight family, phase floor, odd step, growth ledger; T4 fenced censuses; the
+S5 cell datum) are kernel-proved at equal or greater strength with
+conventions intact, while the per-window corollary clauses, the window
+exhibit, the rational-sign sentences and the negation-conjugacy identity
+of the card statement are not conjuncts of the Lean statement: the whole
+statement is author-recorded. A future tier 2 needs those clauses packaged
+as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
+own revision. The statement text is unchanged since the reviewed revision;
+the lowering commit 5155ab64 changed only standing prose. This page's own
+evidence is the fresh integer harness below. Four disclosed delivery
 nuances, all fidelity-preserving: (i) the packaged floor is the
 unreduced primary form 2^l <= (q^k - 2^p) x + c_w; the lowest-terms
 d x + a form is the swept companion `defect_floor_reduced` with explicit
@@ -284,13 +307,16 @@ below.
 - [x] Proved and kernel-checked: the packaged 23-conjunct Lean claim
   passes the axiom audit, with all four delivery nuances disclosed as
   fidelity-preserving.
-- [ ] Tier 2 needs, beside the kernel proof `Collatz.L260.claim`, a
-  retained record under `evidence/verify/` of an independent
-  whole-statement fidelity audit (subject revision, paths, verdict)
-  graded by a separate grader. Tier 1 needs a report of an independent
-  fresh-context refutation review with the same identity and a grade;
-  the retained reviewer harness under `evidence/verify/` is a leg, not a
-  report.
+- [ ] Tier 2: the independent whole-statement fidelity audit of
+  `Collatz.L260.claim` at subject revision bfff36c3 is retained under
+  `evidence/verify/statement_fidelity_bfff36c3/` (verdict
+  refuted-as-stated for the whole-statement rendering; grade PASS, no
+  tier asserted). Tier 2 needs the per-window corollary, the window
+  exhibit, the rational-sign sentences and the negation-conjugacy
+  identity packaged as conjuncts, or the statement re-scoped, then a
+  fresh fidelity audit at its own revision. Tier 1 needs a report of an
+  independent fresh-context refutation review and a grade; the retained
+  reviewer harness under `evidence/verify/` is a leg, not a report.
 - [x] The described scrutiny is deep: full-census verification, tandem
   census attack, fresh-context refutation review, a blind statement-only
   reproduction retained as the reviewer harness under

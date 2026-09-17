@@ -79,9 +79,8 @@ corpus it names]].
   functional is neither value-comparable nor linear-corridor-triggered).
 - [ ] Primary end-to-end sketch:
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
-  — the chain L315 (held; kernel-proved, author-recorded at tier 0) → the
-  face split at the cofinal-tameness clock (held at route level, tier 0,
-  through
+  — the chain L315 (held, tier 2) → the face split at the cofinal-tameness
+  clock (held at route level, tier 0, through
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]; its
   clearance reading rides L577) → the direct DIV-face kill {Div∧CT∧H2}=∅,
   reduced to the H2 cap SC_HIRC by

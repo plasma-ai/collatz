@@ -285,7 +285,7 @@ the route the same way, per the anchor barrier.
 
 ## Map (held links labeled with live tiers; gaps named with owners)
 
-1. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0) — the
+1. [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2) — the
    decomposition frame: the kill reduces to the face split.
 2. [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
    (tier 0) + [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]

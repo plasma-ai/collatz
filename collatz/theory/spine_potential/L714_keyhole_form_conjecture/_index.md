@@ -86,8 +86,8 @@ own ladders on their shells; this folder carries no `leads/` or `routes/`.
 
 The three kills of the
 [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315 decomposition,
-kernel-proved and author-recorded at tier 0: the charter conjecture is
-equivalent to the conjunction of the three kills]] -- the cycle kill
+kernel-proved at tier 2: the charter conjecture is equivalent to the
+conjunction of the three kills]] -- the cycle kill
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]], the tower
 kill [[theory/spine_potential/L527_g1_tower_kill/_index|L527]], and the
 top-density kill
@@ -161,8 +161,8 @@ componentwise iffs sibling declarations, all passing the universal axiom
 audit plus non-author whole-statement fidelity (tier 2 by the tier law;
 nothing less cashes "kernel-verified Collatz `<=>` keyhole") -- is not
 delivered. What is held, read at each row's recorded rung: the shell
-assembly (`Collatz.L315.claim`, author-recorded at tier 0, with the horn
-partition `Collatz.L527.h1_iff_not_h2`) and the tape/seed bridges in L601's
+assembly (`Collatz.L315.claim`, tier 2, with the horn partition
+`Collatz.L527.h1_iff_not_h2`) and the tape/seed bridges in L601's
 namespace -- `l526_iff_l526TapeForm`, `l526_iff_l526SeedForm`,
 `l527_iff_tifStarMinimal`, `l528_iff_l528TapeForm`,
 `l529_iff_divStarTapeForm`, `divStarTapeForm_iff_horns`,
@@ -412,8 +412,8 @@ are the post-pose fight, outside the bridge.
   partition, the componentwise iffs, and the scope fences -- as one
   claim, asserting no conjunct; direction and bridge obligation filed.
 - [x] Held prefix, read live: the shell assembly (`Collatz.L315.claim`,
-  author-recorded at tier 0) and the tape/seed bridges (kernel-held in
-  L601's namespace; cards L684-L689 proved at tier 0).
+  tier 2) and the tape/seed bridges (kernel-held in L601's namespace;
+  cards L684-L689 proved at tier 0).
 - [ ] The `NatKR` kernel pair (the per-rung lock and the
   (S)-consolidation converse) in the held `res`/`xhat` vocabulary, with
   its thin `Z_2` wrapper -- the `NatKR` rendering, its mint gated as

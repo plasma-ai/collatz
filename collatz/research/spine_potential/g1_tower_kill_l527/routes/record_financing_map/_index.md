@@ -34,7 +34,7 @@ the held entries hold at their cited rows' tiers, and every unproved entry
 is a gap.
 
 1. **HELD — the kernel two-horn assembly** (
-   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], tier 0; the
+   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], tier 2; the
    row certifies its own statement, no tier transfer): land L527 and L528
    and G0, and every positive C-orbit reaches 1. This entry is carried
    verbatim from L529's cross-horn map; the map below prosecutes the L527

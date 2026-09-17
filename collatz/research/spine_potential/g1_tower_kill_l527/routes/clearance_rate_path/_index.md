@@ -38,13 +38,12 @@ this kill as its first gap in chain order is accurate.
 ## The chain
 
 1. **HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]], the
-   spine iff (tier 0).** The charter conjecture is equivalent, in the
+   spine iff (tier 2).** The charter conjecture is equivalent, in the
    kernel, to the three kills, and the kernel-held partition
    (`Collatz.L527.h1_iff_not_h2`) makes this front's horn exactly not-H2 —
    the link that makes this map's target the conjecture's tower front and
-   not a map-local artifact. L315's row (tier 0, kernel proof,
-   no retained audit) covers only its own statement; no tier rides the open
-   shells.
+   not a map-local artifact. The tier-2 row certifies L315's own statement;
+   no tier rides the open shells.
 
 2. **HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]], the
    anchor-clearance reduction (tier 1, read live).** H1 holds iff the clearance

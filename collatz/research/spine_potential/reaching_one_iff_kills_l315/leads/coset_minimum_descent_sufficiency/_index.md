@@ -318,7 +318,7 @@ proves the stronger L529 statement, no divergent positive \(T\)-orbit.
 
 ### Pillar conclusion
 
-L315 (proved, tier 0) states that the full Collatz conjecture is equivalent to
+L315 (proved, tier 2) states that the full Collatz conjecture is equivalent to
 the conjunction of the L526, L527, and L528 kills.  CERT-CYCLE, CERT-G1, and
 CERT-G2 establish that conjunction.  Therefore
 
@@ -327,7 +327,7 @@ CERT-G2 establish that conjunction.  Therefore
  \tag{10}
 \]
 
-The only load-bearing imported theorem is L315 at tier 0.  L260 (proved,
+The only load-bearing imported theorem is L315 at tier 2.  L260 (proved,
 tier 0) fixes the shared shortcut-map and carry conventions and is a comparison
 read, but Lemmas P and X re-prove the finite composition used here.  L568 and
 L690--L692 (proved, tier 0) are prior coordinate/dictionary reads, not warrant.
@@ -579,8 +579,8 @@ Combining Lemmas S and C,
  \tag{14}
 \]
 
-The converse's load-bearing imported theorems are L25 and L315, both at
-tier 0.
+The converse's load-bearing imported theorems are L25 (tier 0) and L315
+(tier 2).
 
 This closes the strict weakening loop at the level of logical strength.  If a
 successor \(K'\) satisfied both \(K_{\rm cmd}\Rightarrow K'\) and
@@ -726,7 +726,7 @@ tier law — one refutation pass, not independent fresh-context verification
    conductor-coset form of the descent target are the delta, the
    equivalence mechanism is not.  A reading of (14) as a new route to
    Collatz-equivalence overstates it.
-2. **The converse's imports are L25 and L315, both tier 0** (named in §10).
+2. **The converse's imports are L25 (tier 0) and L315 (tier 2)** (named in §10).
 3. **\(K_B\) is dead universally, at a single seed:** by Lemma M coset
    minima are odd, and at \(z=3\) no odd integer lies strictly between
    \(1\) and \(3\).  The walling brick is Lemma M — an in-tree candidate

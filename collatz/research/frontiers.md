@@ -119,7 +119,7 @@ so it cannot be identified with the boundary-seeded rate $r<2$.
 
 ## The reduction and its kernel interfaces
 
-[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 0:
+[[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] is tier 2:
 `CollatzConjectureC` is equivalent to the conjunction of
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]] (no nontrivial
 shortcut-map cycles) and

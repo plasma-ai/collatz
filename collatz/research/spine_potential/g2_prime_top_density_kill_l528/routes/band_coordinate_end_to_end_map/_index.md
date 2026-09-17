@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the band coordinate. Held prefix at
-  tier 0; the anchor-height dictionary partitions residual orbits
+  tier 1; the anchor-height dictionary partitions residual orbits
   into five cells of anchor words. Cell A dies on FLOOR; cell B on
   the entropy pinch (one audit gap), the (1, 139/138) census slice
   closed on B and band-locked D; C sits behind the
@@ -47,7 +47,7 @@ residual there and this map's gap g2 is one instrument menu for it.
 ## The chain
 
 1. **HELD —
-   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0).** The charter
+   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2).** The charter
    conjecture is equivalent to the conjunction of the three kills; L528 is
    the top-density horn. The link supplies the frame: a proof of everything
    below lands one of the three conjuncts.
@@ -62,7 +62,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
    filing rule on that page — the forced package stays OUT of the residual's
    statement; a link consuming it yields L528 modulo tier-0 composition and
-   says so. The composed warrant of the held prefix ends here at tier 0.
+   says so. The composed warrant of the held prefix ends here at tier 1.
 
 3. **HELD at card-recorded state — the anchor chart and the post-FLOOR
    height dictionary (tier-0 compositions; carriers:
@@ -441,8 +441,8 @@ residual there and this map's gap g2 is one instrument menu for it.
     and no filed cap or floor reaches it; instruments aimed at
     cell E must say which side of that face they address.
 
-**Composed warrant.** Held prefix: links 1–2, tier 0 (minimum over L315
-tier 0, L683 tier 2, and L325(e) tier 1). Links 3–6 are tier-0
+**Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
+tier 2, L683 tier 2, and L325(e) tier 1). Links 3–6 are tier-0
 compositions at their card-recorded states; link 6 additionally
 conditional on gap g1. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is

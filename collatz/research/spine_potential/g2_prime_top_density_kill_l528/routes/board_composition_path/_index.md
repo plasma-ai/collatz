@@ -81,7 +81,7 @@ entry 1.
 
 ## The chain
 
-1. **HELD — L315 (tier 0, `Collatz.L315.claim`) with the open shells
+1. **HELD — L315 (tier 2, `Collatz.L315.claim`) with the open shells
    L526/L527/L528/L529.** The spine frame: the pd machinery (D3 attained, pd
    times recurrent beyond every index) is kernel-proved on L527's statement
    module, the horn partition is `Collatz.L527.h1_iff_not_h2`, and anything

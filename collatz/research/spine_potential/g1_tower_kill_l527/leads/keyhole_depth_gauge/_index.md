@@ -74,7 +74,7 @@ exclusion).
 
 ## Map: the tower kill through the gauge
 
-1. HELD -- L315 (tier 0): the spine iff frames the tower horn.
+1. HELD -- L315 (tier 2): the spine iff frames the tower horn.
 2. HELD -- the tape-form shells (tier 0, read live).
 3. HELD-at-candidate -- the shell-rendering row (tier 0): integer
    coordinates have vanishing spread tail.

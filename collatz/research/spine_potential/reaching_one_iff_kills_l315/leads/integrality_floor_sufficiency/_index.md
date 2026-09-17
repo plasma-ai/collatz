@@ -5,7 +5,7 @@ desc: |
   cyclic spread floor for affine carries modulo 2^p-3^k with
   geometric persistence of the tape seed's binary digits on DIV*. It
   weakens to the base nonvanishing/infinite-support pair K; a
-  cylinder argument and L260/L315 at tier 0 give the candidate
+  cylinder argument and L260/L315 (tiers 0, 2) give the candidate
   certificate K^s => K => Collatz. Repetition invariance attains a
   15/37 upper bound on any universal spread-floor constant; the
   universal floor and both strengthened prongs remain open.
@@ -434,7 +434,7 @@ Together, \(K^{\mathrm s}\Rightarrow K\).
 
 ### Pillar conclusion
 
-L315 (tier 0, kernel declaration Collatz.L315.claim) states
+L315 (tier 2, kernel declaration Collatz.L315.claim) states
 
 \[
 \mathrm{CollatzConjectureC}
@@ -451,7 +451,7 @@ CERT-A, CERT-B, and CERT-C therefore give the conditional chain
 \]
 
 This is an author-recorded candidate proof. Its load-bearing corpus rows are
-only L260 and L315, both at tier 0. L568 and L690--L692 are coordinate
+only L260 (tier 0) and L315 (tier 2). L568 and L690--L692 are coordinate
 context at tier 0; L601 supplies notation only. L419, refuted as stated, is
 not used. No Stewart/Yu/Bugeaud-type anchored effective bound is imported.
 
@@ -1018,7 +1018,7 @@ explicitly:
 \]
 
 *Candidate proof.*  The forward direction is this card's filed
-\(K\Rightarrow\) Collatz chain (via L315, proved, tier 0).  For the
+\(K\Rightarrow\) Collatz chain (via L315, proved, tier 2).  For the
 reverse, suppose no positive orbit diverges and \(K_1\) failed: the failing
 word \(w\) has DIV* (9) and \(\nu(w)\) a nonnegative integer with finite
 binary support.  \(\nu(w)=0\) is impossible — Lemma 1's converse would

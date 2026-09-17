@@ -111,14 +111,31 @@ only; exit 0 = green.
 ***
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author
-(tier 0). A fresh-context verification of this claim at subject revision
-9b36b5b9 attacked A1's wrap condition, the nested-cylinder stabilization
-limit, strict Phi monotonicity, both directions, the plus-lane scope, all
-five evidence legs, and every dependency, and returned refutation-failed.
-Its report survives only in git history: the verifier's tracked `report.md`
-at commit 6a6cf3af6 (the sections headed L647), removed from the tree at
-c38df5acb; no grade was filed and nothing is retained under
-`evidence/verify/`, so it confers no tier. MASTER and the prefix cylinders
+(tier 0), with a graded independent review on file whose tier-1 acceptance
+is not in force while three of its premises read tier 0. The record is
+retained under
+[[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review_bfff36c3/_index|evidence/verify/refutation_review_bfff36c3/]]:
+at subject revision bfff36c3 the reviewer (fresh-context session, Claude
+Fable 5.1; `report.md`) attacked the whole statement and proof -- A1's
+storage identity, proved unconditionally by a negative-seed route; the
+nested-cylinder stabilization; strict Phi monotonicity; both directions;
+the plus-lane scope; the six premises; the five-leg gate, with two
+runnable legs under `legs/` and eleven planted controls -- and returned
+**refutation-failed** ("The frozen statement of L647 and its proof survive
+the commissioned attacks"); the grader (separately spawned fresh-context
+session, Claude Fable 5.1; `grade.md`) graded the report **PASS** and
+asserted tier 1 for L647 at that revision, holding "only while every row
+stands at tier at least 1 with no stale mark" for the six premises L10,
+L115, L325, L379, L577 and L683. At filing the live ledger reads L10, L115
+and L379 at tier 0 (lowered by 5155ab64 for want of retained records of
+their own; at bfff36c3 all six read tier at least 1), and the report
+consumes L10(a')/L115(i) for the prefix cylinders and L379's per-hop factor
+for the forced package, so the acceptance is not in force and the card
+stays author-recorded; the filing page records the six rows read. The
+statement text is unchanged since the reviewed revision (the lowering
+commit 5155ab64 changed only standing prose); `_proof.md` differs from the
+reviewed text only in its dependency paragraph's tier gloss on
+L10(a')/L115(i), which 5155ab64 changed. MASTER and the prefix cylinders
 consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
 (the statement's gloss "tier 1 read live" on L10(a')/L115(i) records the
@@ -128,10 +145,19 @@ at the standing on their own cards); the finite-bank/anchor package consumes
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the
-standings recorded in the live ledger. A1 and B1 are local mechanisms
-re-derived in that report rather than unverified external premises.
+standings recorded in the live ledger; the statement's gloss "L683 FLOOR,
+tier 1" is stale (L683 holds tier 2) and is not edited. A1 and B1 are local
+mechanisms re-derived in the filed report rather than unverified external
+premises.
 
-The verdict section of that report reads: “refutation-failed — A1's wrap
+An earlier fresh-context verification of this claim at subject revision
+9b36b5b9 attacked A1's wrap condition, the nested-cylinder stabilization
+limit, strict Phi monotonicity, both directions, the plus-lane scope, all
+five evidence legs, and every dependency, and returned refutation-failed;
+its report survives only in git history (the verifier's tracked `report.md`
+at commit 6a6cf3af6, the sections headed L647, removed from the tree at
+c38df5acb), no grade was filed, and it is history, not the warrant for any
+standing. Its verdict section read: “refutation-failed — A1's wrap
 condition, the nesting/stabilization limit, strict Phi monotonicity, both
 implications, the plus-lane scope, the five-leg gate, and every load-bearing
 dependency survived the attacks.”
@@ -172,13 +198,19 @@ exact plus integrality at every hop.
   the exact caution that the route's augmented minimum n_min^+(j)
   differs from this claim's plain n_min(j) by exactly t_j 2^{N_j}.
   The composition did not itself discharge the verify debt, and the
-  fresh-context verification described in Standing has no retained
-  record.
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
-  an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The report at
-  commit 6a6cf3af6 (verdict refutation-failed at subject revision 9b36b5b9)
-  is history-only and ungraded. The open mathematical gap remains
+  earlier fresh-context verification at pin 9b36b5b9 described in
+  Standing has no retained record; the review at bfff36c3 does.
+- [x] Independent review filed: the fresh-context refutation-charge review
+  at subject revision bfff36c3 (verdict refutation-failed) and its PASS
+  grade asserting tier 1 are retained under
+  `evidence/verify/refutation_review_bfff36c3/` with the reviewer's two
+  legs. The report at commit 6a6cf3af6 (verdict refutation-failed at
+  subject revision 9b36b5b9) is history-only and ungraded.
+- [ ] Tier 1 in force: the grade's acceptance holds only while L10, L115,
+  L325, L379, L577 and L683 all stand at tier at least 1 with no stale
+  mark; L10, L115 and L379 read tier 0 in the live ledger at filing, so the
+  card stays author-recorded until those rows return to tier at least 1 (or
+  a separate decision record rules). The open mathematical gap remains
   repulsion/unboundedness of Phi on every corner word, not verification of
   this equivalence.
 

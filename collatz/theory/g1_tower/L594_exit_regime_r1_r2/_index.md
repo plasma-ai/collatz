@@ -112,71 +112,83 @@ beyond it.
 
 ## Current standing
 
-Proved as repaired, author-recorded at tier 0. Two whole-claim
-verification reports exist for this claim, both only in git history,
-neither filed under this claim's `evidence/verify/` and neither reading
-the repaired statement above, with no grade of either retained in this
-repository: the first-cycle verifier's tracked `memory/report.md` at
-commit a101d8fd7 (the sections headed L594), verdict refutation-failed on
-the pre-repair statement (a same-chain pass); and the second-cycle
-verifier's tracked `REPORT.md` at commit ace906ea9 (the L594 section),
-verdict refuted-as-stated on the pre-repair card. Both were removed from
-the tree at commit c38df5acb. No record covers the repaired statement, so
-no tier is warranted; the statement above is the repaired statement, and
-the refuted verdict attaches to the pre-repair statement only. The
-statement's gloss "L379, tier 1" records the ledger as it stood when the
-statement was filed; L379 is consumed at the standing on its own card. The
-second cycle (structurally disjoint from the first) refuted the pre-repair
-card AS PRINTED on two defects, graded in the commissioning chain, not by
-the author: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while
-the pre-repair card labeled the result `proved` — the composition is valid
-but the result is CONDITIONAL until L579(iv) survives an independent pass
-(and L579 is itself refuted-as-stated in the owner's adjudication, so the
-condition is live); (2) the exact wild-subcorpus census is not
-reproducible from the frozen artifact (its generator is absent — an
-unauditable whole-statement clause; the count was not numerically
-contradicted). R-1 SURVIVES both cycles outright (the cofactor law
-`s(b·2^{d′+g} − a·3^d) = 2^g − 1`, coprimality at `g = 1` immediate).
-Repair falls to the owner: restate R-2 as an explicit conditional (or
-prove the bounded-tail exclusion in place), and commit the census
-generator with pinned counts or delete the census sentence. The repair
-executes exactly that shape, on the conservative branch of both
-disjunctions: R-2 is restated in the statement as an explicit conditional
-on L579(iv) (read live at its row) and asserts nothing outright; the
-unreproducible wild-subcorpus census sentence is deleted, the statement
-keeping exactly the counts the committed evidence regenerates (the
-full-corpus identity census and the firing mutation control), labeled as
-such. The gate recorded with that repair — L579's repaired card surviving
-a verification pass — has since cleared: L579 survived the post-repair
-verification's isolated blind pass refutation-failed and holds tier 1
-(read live); that gate concerns the premise, not this claim's own record.
-The paragraph below records the FIRST cycle's result, kept for the record.
+Proved as repaired, author-recorded at tier 0, with a graded independent
+review on file whose tier-1 acceptance is not in force while one premise
+reads tier 0. Two fresh-context reviews of the repaired statement at
+subject revision bfff36c3 are retained under this claim's
+`evidence/verify/`. The first,
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/_index|refutation_review_bfff36c3_cycle1/]],
+is a focused record carrying no tier: the reviewer (fresh-context session,
+Claude Fable 5.1) returned refutation-failed, and the grader (separately
+spawned fresh-context session, Claude Fable 5.1) recorded WITHHELD on an
+isolation boundary -- the reviewer's disclosed over-read of this card's
+body -- not on the mathematics, which it found sound. The second,
+[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle2/_index|refutation_review_bfff36c3_cycle2/]],
+is the record of standing: on a tightened read set that excluded this
+card's body, the first-cycle report and every grade, the reviewer
+(fresh-context session, Claude Fable 5.1; `report.md`) re-derived THEOREM U
+and R-1, R-2's bracket and tail argument, recounted the census along the
+3n+1 map (`recount_c_map.py`) with the arithmetic checks in
+`math_checks.py`, ran four planted controls, and returned
+**refutation-failed** -- "Both parts survive: R-1 is a one-line
+consequence of THEOREM U ... and holds on every gap-1 hop; R-2's bracket
+is proved for every near-critical hop and its conclusion follows from
+L579(iv) ... applied at exactly its statement with G = 1, M = m_N"; the
+grader (separately spawned fresh-context session, Claude Fable 5.1;
+`grade.md`) graded the report **PASS** and asserted tier 1 for L594 at
+bfff36c3, "both parts, R-1 outright and R-2 as the explicit conditional on
+L579(iv) the statement carries", on the condition that L379, L577 and L579
+read proved at tier 1 with no stale mark at filing. At filing L577 and L579
+so read, but L379 -- THEOREM U, load-bearing for both parts -- reads tier 0
+(lowered by 5155ab64 for want of a retained record of its own; at bfff36c3
+it read tier 1), so the acceptance is not in force and the row stays
+author-recorded until L379 returns to tier at least 1 or a separate
+decision record rules; the filing page records the rows read. The reviewed
+text is the current text of the statement: the statement field is
+unchanged since bfff36c3 (the lowering commit 5155ab64 changed only
+standing prose and one tier gloss); `_proof.md` differs from the reviewed
+text only in the L379 tier gloss of its Setting line, which 5155ab64
+changed. The reviewer's Findings 2-4 (wording repairs) are not applied; any
+such edit is a new revision. Flagged, not changed: `depends_on` lists L428
+although the proof re-derives the cofactor law it cites from THEOREM U, so
+the edge is attribution only, not a consumed premise (the grader's flag and
+the first cycle's finding 3). The statement's gloss "L379, tier 1" records
+the ledger as it stood when the statement was filed; L379 is consumed at
+the standing on its own card. Row citations read live tiers: L379
+author-recorded at tier 0 (fenced to hop identities), L577 and L579 tier
+1, L428 open (attribution).
 
-First cycle: authored and verified same-chain (a non-author pass
-within the authoring chain). The pinned statement survived an
-independent fresh-context adversarial verification charged to refute it,
-reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`:
-R-1 is proved outright under that pass (the substitution
+History, kept for the record and not the warrant for the current text.
+The pre-repair card was reviewed twice, both reports only in git history
+and neither reading the repaired statement above: the first-cycle
+verifier's tracked `memory/report.md` at commit a101d8fd7 (the sections
+headed L594), verdict refutation-failed on the pre-repair statement, a
+same-chain pass at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49` (then
+`math/g1_tower/L594_exit_regime_r1_r2/`), where R-2 was labeled a proved
+statement and the wild-subcorpus census sentence was present -- it found
+R-1 proved outright (the substitution
 `s(b·2^{d′+g} − a·3^d) = 2^g − 1` re-derived, coprimality at `g = 1`
-immediate); R-2 is a valid composition conditional on L579(iv) — the
-pass's strongest counterattacks (the orbit-dependent choice `M = m_N`;
-the infinitely-often quantifier) failed — and the census totals
-reproduced on a disjoint direct-anchor route. The two premise legs a
-tier assertion would need are met (the batch dependency-ordered pass
-adjudicated L577 refutation-failed, and L579's repaired card survived
-the post-repair verification's isolated blind pass refutation-failed;
-both ledger rows hold tier 1), but that first-cycle pass was
-same-chain, read the pre-repair statement, and left no report, legs or
-grader judgment under this claim's `evidence/verify/`; its findings
-survive only in this card's prose and in the history-only report named
-above. The row therefore stays author-recorded until a fresh-context
-review of the repaired statement is filed and graded under
-`evidence/verify/`. The two dependency legs read L577's and L579's
-live ledger rows; those claims retain their independent verification
-harnesses under their own `evidence/verify/`. The consequence sentence
-is pinned to its colon clause's narrow reading in the statement. Row
-citations read live tiers: L379 author-recorded at tier 0 (fenced to
-hop identities), L577 and L579 tier 1, L428 open (machinery citation).
+immediate), R-2 a valid composition conditional on L579(iv) whose
+strongest counterattacks (the orbit-dependent choice `M = m_N`; the
+infinitely-often quantifier) failed, and the census totals reproduced on a
+disjoint direct-anchor route; and the second-cycle verifier's tracked
+`REPORT.md` at commit ace906ea9 (the L594 section), verdict
+refuted-as-stated on the pre-repair card AS PRINTED on two defects, graded
+in the commissioning chain, not by the author: (1) R-2's proof consumed
+L579(iv) load-bearing at tier 0 while the card labeled the result `proved`
+-- the composition valid but CONDITIONAL until L579(iv) survived an
+independent pass; (2) the exact wild-subcorpus census was not reproducible
+from the frozen artifact (its generator absent; the count not numerically
+contradicted). Both were removed from the tree at commit c38df5acb. The
+repair executed the conservative branch of both disjunctions: R-2 is
+restated in the statement as an explicit conditional on L579(iv) (read
+live at its row) and asserts nothing outright; the unreproducible
+wild-subcorpus census sentence is deleted, the statement keeping exactly
+the counts the committed evidence regenerates (the full-corpus identity
+census and the firing mutation control), labeled as such. L579's repaired
+card has since survived the post-repair verification's isolated blind pass
+refutation-failed and holds tier 1 (read live). The consequence sentence
+is pinned to its colon clause's narrow reading in the statement.
 
 ## Roadmap
 
@@ -191,13 +203,20 @@ hop identities), L577 and L579 tier 1, L428 open (machinery citation).
   the broad consequence sentence pinned to its colon clause's narrow
   reading); its report survives only in git history at commit a101d8fd7,
   with no grade retained, and is not a record for the repaired statement.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths of the repaired statement, an independent fresh-context
-  reviewer's report with its restatement, attacks and verdict, and a grade by a
-  grader distinct from author and reviewer. The premise legs (L577
-  refutation-failed under the batch dependency-ordered pass; L579's repaired
-  card refutation-failed under the post-repair verification's isolated blind
-  pass) are met; the claim's own record is what is missing.
+- [x] Independent review of the repaired statement filed under
+  `evidence/verify/`: the first cycle at subject revision bfff36c3 as a
+  focused record (verdict refutation-failed; grade WITHHELD on an isolation
+  boundary, no tier), and the second cycle at the same revision as the
+  record of standing (verdict refutation-failed; grade PASS asserting tier
+  1, R-1 outright and R-2 as the explicit conditional on L579(iv)), with
+  the reviewer's legs as runnable files.
+- [ ] Tier 1 in force: the grade's acceptance requires L379, L577 and L579
+  proved at tier 1 with no stale mark; L379 reads tier 0 in the live ledger
+  at filing, so the row stays author-recorded until it returns to tier at
+  least 1 (or a separate decision record rules).
+- [ ] Reconcile `depends_on`: L428 is attribution only (the proof
+  re-derives the cofactor law from THEOREM U); drop it to bare-id prose or
+  document a substantive consumption.
 
 **Next:**
 

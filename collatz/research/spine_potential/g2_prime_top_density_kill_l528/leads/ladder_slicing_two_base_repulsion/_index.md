@@ -58,7 +58,7 @@ as the (u, v) data.
 The path, one link per entry:
 
 1. **Held —
-   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 0, read
+   [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (tier 2, read
    live in the claim ledger).** The spine equivalence positions the horn:
    every positive C-orbit reaches 1 iff G0, G1, G2′ all hold. This path
    prosecutes the G2′ shell only and composes at the spine; nothing here
