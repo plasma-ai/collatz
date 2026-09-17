@@ -113,11 +113,11 @@ clause — the genuinely reusable piece: any classification of
 bottom-slice words into two-block translate directions feeds the
 survivor law as-is.
 
-**What this claim replaces, and does not.** A predecessor deficit
-ledger asserted the compression "each ledger prime kills a
-(1 - 1/ord) fraction of every family at every rung"; that statement
-is false (the all-survive branch above), was refuted as worded, and
-its id is retired — see the honest disclosure in the
+**What this claim replaces, and does not.** A deficit ledger stated
+before this claim asserted the compression "each ledger prime kills
+a (1 - 1/ord) fraction of every family at every rung"; that
+statement is false (the all-survive branch above) and was refuted
+as worded — see the disclosure in the
 [[theory/g0_cycles/_index|chapter digest]]. This claim carries the surviving
 arithmetic with the census law stated correctly, in trichotomy form,
 and the price relabeled from an asserted bound to a calibrated-model

@@ -5,10 +5,10 @@ desc: |
   three named rungs of the 2^n - 3^k lattice (k = 971, 15601,
   190537) the window optima track the information floor D/3^|T| and
   the hunt found no box-shaped rows and no feasible nodes (calibrated
-  negative; 37/37 window-exact reruns in the earlier record). The
-  rung-lattice floor D(k) is this row's object, read sign-blind by
-  the wall's batteries. Adopted row of record; rung arithmetic
-  re-verified in-tree. Map: cycle-equation side.
+  negative; all 37 windows reproduced window-exactly on the recorded
+  rerun). The rung-lattice floor D(k) is this row's object, read
+  sign-blind by the wall's batteries. Hunt clauses author-recorded;
+  rung arithmetic verified in-tree. Map: cycle-equation side.
 tags: []
 sources: []
 id: L125
@@ -16,21 +16,21 @@ statement: |
   Setting: the cycle-equation rung lattice -- for odd-step count k,
   the RUNG-LATTICE FLOOR is D(k) = min_{n >= 1} |2^n - 3^k|,
   attained at n*(k) = round(k log2 3); delta(k) margins and the
-  hunt-space parametrization are those of L120. CAMPAIGN OF RECORD
-  (many-move delta-lattice hunt, v1 form; an honest negative): at
-  all three named rungs -- k = 971 (n* = 1539, D(k) a 1530-bit
-  integer), k = 15601 (n* = 24727, D(k) a 24712-bit integer), and
-  k = 190537 (n* = 301994, D(k) a ~3.02e5-bit integer) -- over the
-  campaign's sliding windows, the window optima TRACK THE
-  INFORMATION FLOOR D/3^|T| (no anomalous concentration), and the
-  hunt found NO box-shaped rows and NO feasible nodes (including
-  the T48 deep-t checkpoint window k971_T48_s0: box_shaped_rows =
-  0, nodes_feasible = 0); the full campaign is window-exact
-  reproducible (37/37 at source) with the meet-in-the-middle
-  coverage guarantee verified by independent production-width
-  brute force. The LLL-embedding diagnosis of record: the hunt
-  formalism embeds as a bounded-window lattice reduction, and its
-  negative is calibrated (optima at the floor), not vacuous.
+  hunt-space parametrization are those of L120. THE RECORDED HUNT
+  (many-move delta-lattice hunt; an honest negative): at all three
+  named rungs -- k = 971 (n* = 1539, D(k) a 1530-bit integer),
+  k = 15601 (n* = 24727, D(k) a 24712-bit integer), and k = 190537
+  (n* = 301994, D(k) a ~3.02e5-bit integer) -- over the hunt's
+  sliding windows, the window optima TRACK THE INFORMATION FLOOR
+  D/3^|T| (no anomalous concentration), and the hunt found NO
+  box-shaped rows and NO feasible nodes (including the T48 deep-t
+  checkpoint window k971_T48_s0: box_shaped_rows = 0,
+  nodes_feasible = 0); the full hunt is window-exact reproducible
+  (all 37 windows reproduced on the recorded rerun) with the
+  meet-in-the-middle coverage guarantee verified by independent
+  production-width brute force. The LLL-embedding diagnosis: the
+  hunt formalism embeds as a bounded-window lattice reduction, and
+  its negative is calibrated (optima at the floor), not vacuous.
   [map: cycle-equation side; rung lattice 2^n - 3^k; windows and
   hunt space per L120's parametrization]
 status: proved
@@ -75,17 +75,11 @@ parametrization's.
 cycle-equation side's calibrated negative: what a bounded-window
 lattice hunt over the rung lattice does and does not find]].
 
-**Statement notes (fidelity).** The row of record is the
-delta-lattice hunt row of the earlier record (its registry id
-L125, alias a2l_hunt_v0), verified there by a fresh-context
-adversarial verification report (its Tier 1; the one confirmed finding
-was a record defect, repaired there by syncing the statement to
-the repaired row -- the form adopted here) -- standing this tree
-records but cannot warrant. Retained in this repository: the rung
-arithmetic and its program `evidence/main.py`. Not retained: the
-hunt's artifacts (window data, MITM coverage runs, the T48
-checkpoint); only their headline verdicts are adopted, as the
-recorded hunt's verdicts of record.
+**Statement notes (fidelity).** Retained in this repository: the
+rung arithmetic and its program `evidence/main.py`. Not retained:
+the hunt's artifacts (window data, MITM coverage runs, the T48
+checkpoint); only their headline verdicts are recorded, as the
+hunt's author-recorded verdicts.
 
 **How to verify.** The rung arithmetic is exact:
 `evidence/main.py` computes D(k) for k = 1..16 by direct
@@ -95,22 +89,25 @@ exact big integers that n*(k) is as stated and that
 |2^{n*} - 3^k| has exactly the stated bit-length (1530 bits at
 k = 971; 24712 at k = 15601; 301971 bits at k = 190537, the
 "~3.02e5" of the statement); runtime seconds. The hunt clauses are
-adopted at recorded standing; re-running them means porting the
-lll1 hunt harness -- the promotion path, not claimed here.
+author-recorded; re-running them means porting the hunt harness,
+which is not held here -- the promotion path, not claimed here.
 
 **Standing.** Rung arithmetic proved in-tree (exact); hunt
-clauses adopted from the row of record at its recorded
-standing. Recorded by the filing author (tier 0). Consumers: L333
-(N2 stratum), L154 (formalism 4), the wall chapter's four-formalism
-census.
+clauses author-recorded, their artifacts not held here. Recorded by
+the filing author (tier 0). The statement text was reworded to
+remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged (the text before rewording is at
+revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
+Consumers: L333 (N2 stratum), L154 (formalism 4), the wall
+chapter's four-formalism census.
 
 ## Roadmap
 
-The proved rung arithmetic and the adopted hunt standing are
-recorded in the prose above. One obligation remains:
+The proved rung arithmetic and the author-recorded hunt standing
+are recorded in the prose above. One obligation remains:
 
-- [ ] Promotion path: port the lll1 hunt harness and re-run the
-  hunt clauses in-tree, converting adopted standing into
+- [ ] Promotion path: port the hunt harness and re-run the hunt
+  clauses in-tree, converting author-recorded standing into
   standing this tree can warrant.
 
 **Next:**

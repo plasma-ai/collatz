@@ -6,11 +6,12 @@ desc: |
   statement-surface attack. report.md records the joint four-claim
   assessment against its frozen revision. These instruments assess that
   revision; corner_rescope/ holds the separate independent assessment
-  of the repaired subject.
+  of the repaired subject, and size_law_addendum_audit/ the independent
+  audit harness of the size-law addendum.
 tags: []
 sources: []
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify
@@ -27,6 +28,14 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/report|report]]: Batch fresh-context verification report of record covering L573, L574, L575, and L618 -- pre-adjudication refuted-as-stated verdicts recording exactly which legs survived attack and which frozen assertions failed; adjudication belongs to the owning front; no tier motion is asserted.
 
+[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/_index|size_law_addendum_audit/]]: Independent harness retained for the audit of the repaired L618
+size-law addendum at frozen revision 5204a79c: author probe rerun
+under CPU and alarm bounds, manifest and receipt audits, page and
+dependency audits against the preceding review's repair
+requirements, disjoint 135-pair reconstruction, six planted
+controls; reruns green from a fresh clone (exit 0). The verdict
+rides the addendum, never the L618 identity package.
+
 ***
 
 Independent verification record for L618. main.py is the adversarial
@@ -35,6 +44,9 @@ statement-surface attack included); report is the batch four-claim
 report of record. corner_rescope/ preserves the later independent
 harness, with corner_rescope_report carrying its verdict —
 refuted-as-stated on the provenance sentence alone.
+size_law_addendum_audit/ preserves the independent harness of the
+size-law addendum audit, whose verdict the claim's verification record
+carries.
 Both reports are their verifiers' documents, edited in place under
 convention 9, keeping their subject revisions, paths, scope, dates and
 verdicts, naming each verifier by role, writing the batch vocabulary

@@ -247,8 +247,8 @@ statement shells; no tier rides any of them.
    re-scoped in place) is a conditional two-branch sufficiency template that
    closes no instrument class, and its four doors are named obligations
    inside its hypotheses, not an exhaustive residual.  L396's forced-structure
-   legs still carry their own fresh-pass debt, registry id L401's margin
-   remains quarantined, and no source grade transfers into L540--L545.  The
+   legs still carry their own fresh-pass debt, L544(e)'s margin remains
+   quarantined, and L540--L545 stand at author-recorded tier 0 only.  The
    exact arithmetic sign visible on this board is the positive crossover
    deficit \(\log_2 3-3/2>0\), certified by \(9>8\); that arithmetic alone
    kills no branch.

@@ -18,8 +18,9 @@ statement: |
   no run 1^{B+1}; equivalently F_B(0)=1, F_B(n)=2^n for
   1<=n<=B, and
   F_B(n)=sum_{r=1}^{B+1}F_B(n-r) for n>=B+1.  Thus F_B is the
-  (B+1)-bonacci word count.  Registry row L398, quoted here at its
-  recorded standing, proves: (a) for every positive T-orbit with
+  (B+1)-bonacci word count.  The bounded-depth occupancy theorem,
+  quoted here at author-recorded standing, gives: (a) for every
+  positive T-orbit with
   pairwise distinct odd points and t(x_i)<=B for every i, the orbit
   occupies B_j in at most F_B(j+1) odd points, for every j>=0;
   (b) consequently its reciprocal odd-point mass satisfies
@@ -28,8 +29,8 @@ statement: |
   divergent orbit, since t(x)=1 implies x==1 (mod 4) and the next
   odd point is strictly below x for x>1; and (d) on L566's SAT
   branch the remaining occupancy alternative is
-  (B+1)-bonacci-thin occupation versus the source registry's
-  deep-run spray stratum DRS, whose price(DRS) gap remains open.
+  (B+1)-bonacci-thin occupation versus the recorded deep-run spray
+  stratum DRS, whose price(DRS) gap remains open.
   [map: T; odd points in Syracuse form; depth t=v_2(x+1); blocks
   B_j and distinct-values convention as above]
 status: proved
@@ -51,15 +52,15 @@ small bounded-depth orbit prefixes, and the depth-one descent.
 
 ***
 
-**Significance.** This files registry row L398, the unconditional
-bounded-depth occupancy input quoted in the SAT branch of
+**Significance.** This files the unconditional bounded-depth occupancy theorem
+quoted in the SAT branch of
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  It converts a
 uniform \(v_2(x+1)\) ceiling into subcapacity occupation at every dyadic scale
 and an exact global reciprocal-mass bound.  It kills the smallest ceiling
 outright and isolates the complementary DRS pricing problem; it does not solve
 that problem.
 
-**The \(F_B\) convention is pinned.** The quarry calls the sequence
+**The \(F_B\) convention is pinned.** The quoted theorem calls the sequence
 “\((B+1)\)-bonacci” but does not list its initial values.  The word-count
 convention in the statement is compatible with both the occupancy language
 and the exact mass display, and pins the otherwise missing shift.  Its
@@ -74,13 +75,13 @@ At \(z=1/2\), \(G_B(1/2)=2^{B+2}-2\), and therefore
  =2\bigl(G_B(1/2)-1\bigr)=2^{B+3}-6.
 \]
 For \(B=1\), this is the shifted Fibonacci sequence
-\(F_1(j+1)=F^{\rm std}_{j+3}\) and the sum is \(10\), matching the source
+\(F_1(j+1)=F^{\rm std}_{j+3}\) and the sum is \(10\), matching the quoted
 display.  This convention repair changes no substantive clause and is exposed
 rather than silently guessed.
 
 **Clause-level reconciliation.** L566 quotes the
-\((B+1)\)-bonacci-thin/DRS split and the bounded-depth cap as registry row L398;
-no filed claim otherwise carries them.  The blocks come from
+\((B+1)\)-bonacci-thin/DRS split and the bounded-depth cap; no filed claim
+otherwise carries them.  The blocks come from
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], while
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies
 the distinct-values orbit vocabulary.  Neither claim discharges the bounded
@@ -103,9 +104,9 @@ word of letter sum \(E\) are congruent mod \(2^E\) — with the per-word
 arithmetic-progression cover \(\lfloor 2P/3^m\rfloor+1\), and the letter
 dichotomy at the cut, window-uniform on every \([P,2P)\).  Summing those
 per-word covers over the no-run-\(1^{B+1}\) word language — whose count is
-exactly the \(F_B\) quoted here — would reproduce the occupancy cap in-tree
-on every window rather than only dyadic blocks, converting this registry
-quote into an owned theorem.  Nothing upgrades until that reconstruction is
+exactly the \(F_B\) quoted here — would reproduce the occupancy cap here on
+every window rather than only dyadic blocks, converting this quoted theorem
+into an owned one.  Nothing upgrades until that reconstruction is
 written and survives audit.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter places this
@@ -113,14 +114,16 @@ occupancy theorem on L566's SAT branch, opposite the still-open DRS pricing
 gap]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The orbit-level
-occupancy theorem and its SAT split are relocated from registry row L398 as
-quoted on the in-tree
+occupancy theorem and its SAT split are quoted from the
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
-door and in L566.  Those pages quote the source registry at recorded standing,
-so the claim's warrant lives OUTSIDE the tree.  The \(F_B\) convention,
-generating-function arithmetic, and depth-one corollary are independently
-pinned here, but no whole-statement adversarial pass has occurred.  L325 and
-L329 stand at tier 1.
+door and from L566, which record them at author-recorded standing; no proof of
+the universal occupancy theorem is filed in this repository.  The \(F_B\)
+convention, generating-function arithmetic, and depth-one corollary are
+independently pinned here, but no whole-statement adversarial pass has
+occurred.  L325 and L329 stand at tier 1.  The statement text was reworded to
+remove predecessor identifiers and stale standing glosses; its mathematical
+content is unchanged; there is no verification record to update because the
+claim has had no independent verification.
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It brute-counts the avoidance words and
@@ -134,7 +137,8 @@ descent on \(x=4k+1\) for \(1\le k<2^{16}\).  The scans corroborate but do not
 prove the all-orbit occupancy theorem.
 
 **What this claim does NOT assert.** The finite orbit scans are not substituted
-for registry row L398's universal proof.  The mass bound applies under one
+for a proof of the universal occupancy theorem, which this repository does not
+hold.  The mass bound applies under one
 fixed uniform depth ceiling \(B\); it gives no diagonal statement with
 \(B\) growing along the orbit.  “Thin” is the explicit \(F_B\) cap, not a
 density-zero assertion uniform in \(B\).  DRS is the complementary named
@@ -144,8 +148,8 @@ stratum, and its mass is not priced here.
 
 - [x] The \(F_B\) convention, exact mass identity, depth-one kill, SAT split,
   and sign-site are stated with fresh finite checks.
-- [ ] The universal occupancy proof and the DRS dichotomy remain
-  external-warrant and need an independent in-tree adversarial pass.
+- [ ] The universal occupancy proof and the DRS dichotomy remain unproved in
+  this repository and need an independent adversarial pass.
 - [ ] price(DRS) remains an open gap on L566; this claim does not close it.
 
 **Next:**

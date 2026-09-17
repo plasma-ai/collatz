@@ -93,10 +93,13 @@ rigidity setting, consumed as definitions. The census core (i)-(iv) is what the
 live door
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 consumes as its return-gap pin and per-word rigidity, and Corollary T3a is the
-mid-band closure that the earlier record's later verification work (its
-L382/L383/L390 rows, recorded in that door's frontier paragraph) built on. The
-claim is filed so those consumers cite a claim of this corpus rather than an
-unfiled registry id.
+mid-band closure that the corridor middle-band wedge kill, the far-band window
+cap and the chain-suffix visit cap
+([[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]],
+[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]; recorded in
+that door's frontier paragraph) built on. The claim is filed so those
+consumers cite a claim of this corpus.
 
 **Proof shape (census core).** (i) A down-window's product form is
 x_return = (3^g x_exit + carry)/2^E with the carry positive: it is
@@ -129,10 +132,9 @@ re-checks all four clauses exhaustively at small j; the analytic
 clauses (v)-(viii) are adopted at their source standing (below).
 
 **Statement notes (fidelity).** The source row of record is the
-window-census row of the earlier record's spray family (its registry
-id L341, alias night2_P06_window_census). Its census definitions
-are reproduced here exactly as its own exhaustive census program
-computed them (down-exit from B_j, first return, orbit-free cap
+window-census row of the earlier record's spray family. Its census
+definitions are reproduced here exactly as its own exhaustive census
+program computed them (down-exit from B_j, first return, orbit-free cap
 via distinct exits). Its errata riders (capacity crossing
 ~0.6642 j, corridor counting-closure downgrade) are folded into
 the statement rather than appended, per this corpus's

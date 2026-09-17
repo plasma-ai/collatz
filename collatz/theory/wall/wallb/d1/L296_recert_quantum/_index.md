@@ -209,11 +209,6 @@ exact near-miss margins, and the exactness of the three-unit constant
 are doors: the M >= 3 ramps (unpriced, per-M gauge expected) and the
 corridor floor cell (17, 27), which survives this claim's arithmetic.
 
-**Provenance note.** The old corpus's registry row L318 (the RC0
-hop-quantum identity at consecutive pd times) is absorbed by this
-page's content; by recorded decision the old id was not refiled as a
-row of its own.
-
 ## Roadmap
 
 - [x] Proved: RC0 (every pd time issues a cone; hop quantum Q >= 0

@@ -48,8 +48,9 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
   orbit-uniform per depth as quoted; a DEEP orbit presents hits at
   every large depth, so on the face-value arithmetic a contradiction
   at ONE sufficiently deep rung with orbit-uniform constants would
-  kill every deep orbit -- but L544 is only a tier-0 source-provenance
-  filing, L401 remains BLOCKED, and L548 is narrowed by its conductor
+  kill every deep orbit -- but L544 is only a tier-0 filing, its
+  margin stays quarantined by L544(e) pending a repair no card here
+  supplies, and L548 is narrowed by its conductor
   fences; the RIDER therefore still forbids spending the margin.
 - The coset quantifier needs NO weakening: by the transport law the
   wall-relevant class per rung and sign is the single transported
@@ -61,11 +62,12 @@ sufficient, strongest, no bridge owed. (Q2) all-but-finitely-many rungs
 with slack summable over the exceptional set:
 weaker-but-plausibly-sufficient; bridge = one lemma that a deep orbit
 cannot spend its forced depth-a hits only at exceptional rungs --
-stateable now, but certifiable only after the L401 repair and the
-conductor weld land (RIDER). (Q3) single-deep-rung with orbit-uniform
-constants: the radical weakening; weaker-but-informative; bridge =
-L567's still-open identity-weld door, with L548 consumed only at its
-narrowed scope. Each direction and bridge is stated; none is assumed.
+stateable now, but certifiable only after the margin repair L544(e)
+awaits and the conductor weld land (RIDER). (Q3) single-deep-rung with
+orbit-uniform constants: the radical weakening; weaker-but-informative;
+bridge = L567's still-open identity-weld door, with L548 consumed only
+at its narrowed scope. Each direction and bridge is stated; none is
+assumed.
 
 ## The determination (lead, tier-0)
 
@@ -79,10 +81,11 @@ lower-bound inequality on the appropriate offset window of `C_{k,s}`
 with constants `T` -- a predicate NAME only; this route must not
 invent the bound. Its shape is fixed by L568 (SHAPE UNIQUENESS):
 offset-windowed, chain-deduped, per-prime family, index-carrying.
-The domain of the readings is the two-prime coset family: L568 (BOTH
-PRIMES, source row L408) reads the 2-side and 3-side residual
-geometries as digit ledgers of one rational and directs consumers to
-work over the coset FAMILY.
+The domain of the readings is the two-prime coset family: the BOTH
+PRIMES reading -- the 2-side and 3-side residual geometries as digit
+ledgers of one rational, directing consumers to work over the coset
+FAMILY -- is author-recorded only; L568's defect record lists it as
+absent from its evidence.
 L568 (BOTH SIGNS) splits twin from plus data exactly when `-1` is not
 in `<2>` mod D, and the readings below keep the signs separate on
 either side of that condition, so no minimum pooled over signs or
@@ -138,8 +141,8 @@ clause demands Q1".**
   the coset inequality among four gaps; a later gap-closing claim
   states its own quantifier.
 - **L566 (RIDER), L567 (RIDER), and L544(e) select no Q-form and
-  block certification of every Q-form as a kill feed.** Registry
-  L401's repair is owed; L548's F1 leg is restricted to f=1 at
+  block certification of every Q-form as a kill feed.** The margin
+  repair L544(e) awaits is owed; L548's F1 leg is restricted to f=1 at
   conductor 3^{2k_1} and supplies no lower bound and no S-unit weld.
 
 So the first-increment consumers are satisfied by the weakest
@@ -177,7 +180,7 @@ base debts, and no reading escapes one by weakening the quantifier:
    -- L567 (RIDER)'s still-open door.
 3. For any reading whose contradiction runs through L544(a)'s
    comparison -- which is the only quantitative engine the DEEP
-   clause names -- repair the L401 bookkeeping and obtain permission
+   clause names -- repair the margin bookkeeping and obtain permission
    to use the margin. L544(e) expressly forbids spending it now. A
    reading that reaches the contradiction by some other engine owes
    that engine instead, and owes it as a named claim.
@@ -438,7 +441,7 @@ invariance holds because \(c_{Q^{r}}\) and \(D_{Q^{r}}\) acquire the *same*
 factor \(M_r\), so the \(+1\)-carry's contribution to
 \(h_P=\gcd(c_P,D_P)\) is what makes the reduced datum a root invariant, and
 L568 (BOTH SIGNS) then reads that root's conductor. Nothing here constructs
-\({\cal R}\), bounds a windowed minimum, or spends the L544/L401/L548 margin.
+\({\cal R}\), bounds a windowed minimum, or spends the L544/L548 margin.
 
 **Sign-split stability.**  It fails in one direction.  If
 \(-1\in\langle2\rangle\pmod {|D_P|}\), reduction proves
@@ -483,7 +486,7 @@ page's recorded finite certificate, not a new label-closure theorem.
 inside \(h_P=\gcd(c_P,D_P)\), so it controls the reduction and the label whose
 lift must be selected; L568 (BOTH SIGNS) then reads the resulting conductor
 through its \(-1\)-membership test.  Nothing here constructs \({\cal R}\),
-proves a windowed minimum, spends the L544/L401/L548 margin, or weakens the
+proves a windowed minimum, spends the L544/L548 margin, or weakens the
 single transported-coset quantifier.
 
 With that interface named, the two surcharge bridges are now
@@ -514,7 +517,7 @@ well-formed **conditionals**:
 
 Neither display constructs `R`, proves either incidence statement,
 or turns `P` into a contradiction. In particular (W-TRANSPORT), the
-L401/L544(e) margin permission, and the local funnel-consumption
+L544(e) margin permission, and the local funnel-consumption
 implication remain named debts.
 
 **The bridge dependencies form a partial order.** Both surcharge
@@ -540,7 +543,7 @@ incidence bridges as conditionals, the consumer verdicts, the Q2
 split, the implications between the bare bound schemas, and the
 exact integer/`Fraction` comparisons under `evidence/`. NOT
 certifiable now: construction or inhabitation of `R`, common-rung or
-cofinite incidence, the L401/L544 margin, the
+cofinite incidence, the L544(e) margin, the
 3^{2k_1}-to-S-unit conductor weld, and any lower bound whatsoever.
 
 **Sign, twin, ghost, and the standing wall.** The +1 enters at the
@@ -569,7 +572,7 @@ determination neither invokes nor bypasses them, and states no kill.
 **What the determination does NOT do.** It proves no windowed
 minimum bound, constructs no depth-to-rung relation, proves no
 incidence statement or aggregation lemma, and supplies no conductor
-weld; it spends no margin through L544, L401, or L548. The route
+weld; it spends no margin through L544 or L548. The route
 stays open because the missing lemma and the weld construction are
 still missing -- what changed is that their interfaces and required
 strength classes are now written down.

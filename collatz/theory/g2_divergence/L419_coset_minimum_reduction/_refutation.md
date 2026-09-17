@@ -1,8 +1,10 @@
 ---
 name: theory/g2_divergence/L419_coset_minimum_reduction/_refutation
 desc: |
-  Refutation of L419 as written: the proposition's registry
-  predicate is false in the live tree; L568 is the qualified successor.
+  Refutation of L419 as written: the proposition's bookkeeping predicate
+  (that every input it quotes at recorded standing is not filed as a
+  claim here) is false in the live tree; L568 is the qualified
+  successor.
 tags: []
 sources: []
 created: 2026-07-27T12:52:50Z
@@ -13,25 +15,21 @@ updated: 2026-07-27T12:52:50Z
 
 ## False predicate
 
-The card's standing prose glosses the statement as:
+The proposition asserts without qualification, as a bookkeeping predicate,
+that every input it quotes at recorded standing is not filed as a claim in
+this corpus; this includes the kernel exact aggregate and pricing law.
 
-> The statement says without qualification that every quoted registry row is “not refiled in this corpus”; this includes source id L404.
+That is a predicate about this repository's claim ledger, so one live
+counter-claim is enough to refute it. The current tree supplies:
 
-The statement's own operative sentence is “Rows quoted "registry row" are the
-source registry's, at recorded standing, not refiled in this corpus.”
+- The kernel exact aggregate and pricing law is filed as [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]], at tier 0.
 
-That is a predicate about this repository's registry, so one live counter-row
-is enough to refute it. The current tree supplies:
-
-- Source registry id L404 now has live claim [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]], at tier 0.
-
-Every listed row carries its source-registry id as provenance and stands at
-tier 0. Therefore the quoted registry predicate is false.
+That claim stands at tier 0. Therefore the predicate is false.
 
 ## Scope of the refutation
 
 This refutes L419 **only as written**. It does not refute the mathematical
-core assembled around the source rows, and it transfers no source-registry
-grade. The corrected proposition is
-[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], which qualifies the live
-and source-only rows separately and consumes every live input at its own tier.
+core assembled around those inputs, and it transfers no grade from their
+recorded standing. The corrected proposition is
+[[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], which qualifies the filed
+and unfiled inputs separately and consumes every filed input at its own tier.

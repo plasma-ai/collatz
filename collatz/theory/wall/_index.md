@@ -154,11 +154,9 @@ integrality, realizability, or positional-rho structure.
 Position-using arguments are not barred — that door is stated open.
 
 **Coefficient and dip combinatorics.** The coefficient calculus is
-sign-independent by construction (L23 — a registry row with no
-separate page in this tree; its exact carrier is the b-blindness
-theorem
-[[theory/models_computation/L48_b_blindness_theorem/_index|L48]], whose
-page records the disposition); the
+sign-independent by construction (a constraint with no separate
+page in this tree; its exact carrier is the b-blindness theorem
+[[theory/models_computation/L48_b_blindness_theorem/_index|L48]]); the
 never-dip contrast between
 the cousins separates the multiplier, not the sign — "first dip implies
 descent" is a theorem for 3n-1, which nonetheless cycles. Global
@@ -392,26 +390,25 @@ face did so by consuming a named +1 input; every route that has not
 consumed one has either died on a fixture or collapsed into the known
 port. The area's claims make both halves exact, class by class.
 
-**The prior registry's unfiled rows.** Two calibration rows of the
-old relay pod targeted this area and are not refiled, by explicit
-decision: the hop-quantum identity with its 2/5 cadence floor (row
-L318) and the CP1 exit-face collapse (L319). Both are
-author-recorded relay calibrations whose evidence was not carried
-into this tree; the rebuilt corridor and drift corpus derives its
-own coast and cadence accounting
+**Results carried without a claim folder of their own.** Two
+author-recorded relay calibrations have no claim folder here: the
+hop-quantum identity with its 2/5 cadence floor and the CP1
+exit-face collapse. Their evidence was not carried into this tree;
+their surviving content is absorbed by
+[[theory/wall/wallb/d1/L296_recert_quantum/_index|L296]] and
+[[theory/wall/wallb/d1/L294_coast_pin/_index|L294]], and the rebuilt
+corridor and drift corpus derives its own coast and cadence
+accounting
 ([[theory/wall/drift/L259_packing_consumption_cadence/_index|L259]],
-[[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]), and neither row
-has a consumer here. Any revived coast-pricing route re-derives the
-identities against the rebuilt conventions with its own warrant.
-A third row, the old board's two-legged doctrine row over the
-Blind_F ownership and unified-killer results (row L422), is likewise
-not refiled: both of its legs now have their own dispositions here
--- the ownership row is filed as
+[[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]). Any revived
+coast-pricing route re-derives the identities against the rebuilt
+conventions with its own warrant. The Blind_F ownership and
+unified-killer results have their own dispositions here -- the
+ownership is filed as
 [[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] and the
 Christoffel exclusion as
 [[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
-(with the U4-C flank recorded in L411's fidelity notes) -- and the
-doctrine row carried no operative content beyond pointing at them.
+(with the U4-C flank recorded in L411's fidelity notes).
 
 **Unminted instruments.** Three tribunal-cleared statement banks
 targeting this area's lanes were never minted; their statements

@@ -22,8 +22,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 **The gap.** On the SAT branch, bounded depth forces Cesaro
-saturation in the Kummer gauge (source registry row L397's
-two-gauge theorem, recorded standing) -- an averaged statement.
+saturation in the Kummer gauge (the two-gauge theorem filed as
+[[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]](b) at
+tier 0) -- an averaged statement.
 What the branch kill needs is positive density: the upgrade from
 Cesaro to a positive-density saturation statement is gap G1, the
 first of the reduction's four named residuals.

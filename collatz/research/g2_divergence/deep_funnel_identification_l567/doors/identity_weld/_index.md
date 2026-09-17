@@ -21,7 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The certified scope.** Registry id L403's repaired wording stands as
+**The certified scope.** The pointwise strata floors, refuted as worded,
+stand in repaired form as
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]. On the
 \(f=1\) stratum, F1 identifies the kernel-pointwise object with the
 corresponding coset-segment minimum at the power-of-three conductor

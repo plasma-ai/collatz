@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/evidence
@@ -31,7 +31,8 @@ adversarial harness, frozen-pin author rerun, planted controls, and
 statement-surface attack. report.md records the joint four-claim
 assessment against its frozen revision. These instruments assess that
 revision; corner_rescope/ holds the separate independent assessment
-of the repaired subject.
+of the repaired subject, and size_law_addendum_audit/ the independent
+audit harness of the size-law addendum.
 
 ***
 

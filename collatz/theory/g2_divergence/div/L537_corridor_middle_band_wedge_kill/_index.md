@@ -1,11 +1,11 @@
 ---
 name: theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill
 desc: |
-  L537 (the source-registry corridor middle-band wedge kill):
-  lifetime corridor down-window counts are at most 2^j/j^4 from
-  j=2311 onward, with analytic exponent 0.94996j+O(log j), leaving
-  only the far band. Registry row L382, relocated at recorded
-  standing. Map: T / Syracuse odd points.
+  L537 (the corridor middle-band wedge kill): lifetime corridor
+  down-window counts are at most 2^j/j^4 from j=2311 onward, with
+  analytic exponent 0.94996j+O(log j), leaving only the far band.
+  Author-recorded, quoted from its door page and L565. Map:
+  T / Syracuse odd points.
 tags: []
 sources: []
 id: L537
@@ -14,20 +14,19 @@ statement: |
   integers, write its odd points in Syracuse form, and use L341's
   blocks, down-windows, lifetime counts, and corridor conventions.
   On every positive T-orbit with pairwise distinct values, the
-  source-registry row L382 CORRIDOR MIDDLE-BAND WEDGE KILL, at its
-  recorded standing, bounds the lifetime number of corridor
-  down-windows at level j by
+  CORRIDOR MIDDLE-BAND WEDGE KILL, at author-recorded standing,
+  bounds the lifetime number of corridor down-windows at level j by
   2^{0.94996j+O(log j)} <= 2^j/j^4
   for every j >= 2311, with exact-integer closure at all large j.
   Consequently the corridor middle-band wedge is closed at a
   summable count shape and the spray residual reduces to the far
   band alone. This is the wedge-kill financing leg consumed by
   L565. FENCES: the corridor wedge, the hidden constant in
-  O(log j), and “exact-integer closure” are the source row's objects
-  carried at recorded standing; this filing does not reconstruct
-  the omitted enumeration or turn the bare 0.94996 exponent into a
-  proof of the stated threshold. No statement is made about
-  non-corridor windows or the remaining far band.
+  O(log j), and “exact-integer closure” are the wedge kill's objects
+  carried at author-recorded standing; this card does not
+  reconstruct the omitted enumeration or turn the bare 0.94996
+  exponent into a proof of the stated threshold. No statement is
+  made about non-corridor windows or the remaining far band.
   [map: T; odd points in Syracuse form; blocks and down-windows per
   L341]
 status: proved
@@ -63,20 +62,23 @@ remaining window-count purchase.
 \]
 This is where exponential saving beats the \(j^4\) charge. It does not
 itself explain how the \(+1\) Syracuse map produces the exponent; that
-mechanism remains in the external source warrant. Any argument using
+mechanism is not proved in this repository. Any argument using
 only the displayed crossover is sign-blind and is not a proof of the
 wedge kill.
 
 **Standing and provenance.** Recorded by its author; tier 0. The
-statement relocates source-registry row L382 (recorded standing, not
-previously refiled in this corpus) via the in-tree door and L565 pages
-that quote it; the claim's warrant lives OUTSIDE the tree -- no independent
-adversarial pass has touched it here. The filing relocates the
-statement, never the warrant.
+statement is quoted from the door page and the L565 page that record
+the wedge kill at author-recorded standing; no proof of the wedge kill
+is filed in this repository, and no independent adversarial pass has
+touched it here. The card records the statement, not a proof.
+The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is unchanged;
+there is no verification record to update because the claim has had no
+independent verification.
 
 **How to verify.** Compare the statement with the “Recorded frontier”
 paragraph of
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|the source door]]
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|the spray_chain_pinning door]]
 and with L565's first financing leg. `evidence/main.py` proves by exact
 rational arithmetic and a dyadic-block induction that the *bare*
 exponent satisfies
@@ -88,8 +90,8 @@ specifies those objects.
 
 ## Roadmap
 
-- [x] The quoted wedge-kill row and its consumer relation are relocated
-  with the external-warrant fence explicit.
+- [x] The quoted wedge kill and its consumer relation are filed with the
+  no-proof-here fence explicit.
 - [ ] Independently recover the hidden \(O(\log j)\) constant and rerun
   the exact-integer closure through the stated threshold.
 - [ ] Audit that the lifetime census covers every corridor middle-band

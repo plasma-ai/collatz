@@ -45,8 +45,9 @@ both financed entirely by this ledger's certified capacities:
   capacity, (c) crossing calculus, and (d) landing parity, jointly
   closing run-mass convergence with the dyadic-occupancy closure.
 
-**Why it is walled.** Both mechanisms were executed and decided negative in the
-source program (its decision rows L388 and L382, plain text). The entry-charge
+**Why it is walled.** Both mechanisms were executed and decided negative by
+two kill theorems that are author-recorded plain text, not filed in this
+corpus. The entry-charge
 kill is structural: the realized pinning exponent at entries is log2(9/4),
 CONSTANT in j, where convergence needs growth like (2 + eps) log2 j; the
 measured extra pinning beyond the residue baseline is 0.000 +- 0.015 bits —

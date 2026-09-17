@@ -160,7 +160,7 @@ entry 1.
 9. **GAP g3 — the Lemma ST candidate mint (owner: L565's `lemma_st_scope`
    door, re-scoped).** The import act is DEAD as posed: no reachable ST
    statement exists in repo, git history, or the published record, and the
-   L358/L383 fork settles as "no source statement on either row"
+   L536/L538 provenance fork settles as "no source statement on either side"
    ([[research/g2_divergence/ks_mass_closing_composite_l565/leads/lemma_st_import_verdict/_index|lemma_st_import_verdict]]).
    The displayed constants decode exactly into Terras's admissible-word
    census (h_inf = the L341(iii) per-gap-step entropy), so g*(j) is
@@ -194,7 +194,7 @@ entry 1.
     exhaustive depth split (SAT: orbit depths ≤ D; DEEP: unbounded); the
     forced-structure legs ride recorded standing only.
 12. **HELD — L566 (tier 0), the four-gap reduction** composing L540–L545,
-    L402, L548 (tier 1, narrowed) — riders carried verbatim: the L401
+    L402, L548 (tier 1, narrowed) — riders carried verbatim: L544(e)'s
     margin quarantine, and L548's narrowed scope (the funnel weld citable
     only as residual naming; see the `exchange_weld` route on
     [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] for the
@@ -242,9 +242,9 @@ entry 1.
     corpus can spend L528's own hypothesis.
 18. **GAP g9 — the identity weld (owner: L567's `identity_weld` door;
     candidate discharge: the exchange-weld route filed on L567).**
-19. **GAP g10 — the consumption quantifier and the L401 bookkeeping
-    (owner: L566's `routes/rung_quantifier_lemma`; the repair an
-    out-of-tree obligation).** Fix what g8 quantifies over; until then no
+19. **GAP g10 — the consumption quantifier and the margin bookkeeping
+    L544(e) withholds (owner: L566's `routes/rung_quantifier_lemma`; the
+    repair has no card here).** Fix what g8 quantifies over; until then no
     margin is spent. g8–g10 close DEEP; with g5–g7 and FLOOR, the held seam
     link (entry 4) composes them into this target — L528, not L529 (see the
     framing).

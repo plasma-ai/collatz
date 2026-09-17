@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:10:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness/evidence
@@ -23,7 +23,8 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/_index|verify/]]: Independent harness and verification report (refuted-as-stated on the unqualified first-descent
 sentence, exact witness x = 1; the framed theorem and its numerical
 certificates survived); four disjoint legs plus a driver, each with
-a planted flipping control.
+a planted flipping control. repaired_dossier_regrade/ holds the later
+independent regrade harness of the repaired dossier.
 
 ***
 

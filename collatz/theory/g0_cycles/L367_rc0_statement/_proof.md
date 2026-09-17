@@ -215,8 +215,9 @@ source claim at recorded standing with riders named.
   minimal missing inequality, or failure of the corner-reduction
   word-realization statement.]
 - **(C4) Census shell.** If 92 <= m <= 105 the pair (K, N) lies in
-  the recorded 20,665-cell census. [L237/L238 with the L286 split;
-  the "conditional on named graded inputs" rider travels verbatim.]
+  the recorded 20,665-cell census. [L237/L238 with the recorded
+  census split; the "conditional on named graded inputs" rider
+  travels verbatim.]
 - **(C5) Length floors.** K >= 72,057,431,991, hence
   N >= 114,208,327,604 and charter length
   N + K >= 186,265,759,595. [L46 T7, conditional on (C1) — the
@@ -333,9 +334,9 @@ root-ray theorem of (R1) rides
 [[theory/g0_cycles/L351_spine_hover_root_kills/_index|L351]] (tier 0;
 root-box uniqueness conditional as worded there).
 *Carried at recorded standing:* the census split of
-(C4) (L286) and the silent-regime
-shortlist completeness behind the R* certificate of sec 4 (L126 —
-the R* window census and margin identity themselves are now
+(C4) and the silent-regime
+shortlist completeness behind the R* certificate of sec 4 (the R*
+window census and margin identity themselves are now
 re-priceable on
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s
 evidence; what remains carried at recorded standing is completeness
@@ -437,11 +438,11 @@ continued-fraction ladder of theta (denominators
 q_19 = 397573379, q_20 = 6189245291, q_21 = 6586818670,
 q_22 = 65470613321, q_23 = 137528045312 = R* + q_22; partial
 quotient a_22 = 9). It is the sole certified-live silent-regime
-odd count at floor 2^71 (the L126 record, consumed at recorded
-standing: the shortlist below the pipeline bar is complete and R*
-is its unique live row; the completeness clause is what remains
-carried at recorded standing). The R* arithmetic itself is
-re-priceable in-tree:
+odd count at floor 2^71 (the verified-floor completeness record,
+consumed at recorded standing: the shortlist below the pipeline bar
+is complete and R* is its unique live row; the completeness clause
+is what remains carried at recorded standing). The R* arithmetic
+itself is re-priceable in-tree:
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]'s
 evidence certifies n_min(R*) = 114,208,327,604 with
 delta(R*) = beta_22 + beta_23 — exactly the cap-23 anchor floor

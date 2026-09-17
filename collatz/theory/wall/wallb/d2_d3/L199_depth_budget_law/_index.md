@@ -43,19 +43,20 @@ statement: |
   families have ZERO depth budget: no residue-class family realizes
   endpoint nu2-depth growing with the scale, and L167's JUMP_X1 /
   JUMP_X recession directions (+e_{x+1}, +e_x) are
-  class-unrealizable at c = 1 — the L7 realization hypothesis
-  provably fails for the class-family method at the horizon
-  schedule. For c < 1 the budget is ~n(1-c) > 0 (why L196's jump
-  families exist). FENCE: the law kills CLASS-guaranteed realization
-  only; sporadic deep-ending windows exist (exhaustive census at n
-  in {16, 18, 20}: the n = 18 endpoint-depth histogram leads 65359,
-  33018, 16395, consistent with the 2^(n-1-d) heuristic — heuristic,
-  not exact — with one member reaching depth 15 = k0 - 2); existence
-  at unbounded scale is OPEN, and a proof of it would re-arm the
-  jump directions sporadically against c = 1. NOT claimed: nothing
-  about sporadic realization at unbounded scale (open both ways),
-  nothing at c > 1 (L200's vacuity), and the census is exhaustive at
-  three scales only [map: T, q = 3]
+  class-unrealizable at c = 1 — the realization hypothesis of
+  L167's recession reduction (P7 of its proof) provably fails for
+  the class-family method at the horizon schedule. For c < 1 the
+  budget is ~n(1-c) > 0 (why L196's jump families exist). FENCE:
+  the law kills CLASS-guaranteed realization only; sporadic
+  deep-ending windows exist (exhaustive census at n in {16, 18, 20}:
+  the n = 18 endpoint-depth histogram leads 65359, 33018, 16395,
+  consistent with the 2^(n-1-d) heuristic — heuristic, not exact —
+  with one member reaching depth 15 = k0 - 2); existence at
+  unbounded scale is OPEN, and a proof of it would re-arm the jump
+  directions sporadically against c = 1. NOT claimed: nothing about
+  sporadic realization at unbounded scale (open both ways), nothing
+  at c > 1 (L200's vacuity), and the census is exhaustive at three
+  scales only [map: T, q = 3]
 status: proved
 tier: 1
 depends_on: [L195]
@@ -161,7 +162,10 @@ fresh-context adversarial verification (the batch report of
 record, shared with L195/L196/L197): lemma, corollary-as-fenced, and census all
 verified, the anchor counterexample machine-confirmed, and a skeptic
 re-check ran green on the restated form. The cross-row note of that
-verification calls this row otherwise self-contained.
+verification calls this row otherwise self-contained. The statement
+text was reworded to remove predecessor identifiers and stale
+standing glosses; its mathematical content is unchanged (see the
+verification record).
 
 **Tier 1.** The commissioning grader graded the contract-complete
 report of an isolated fresh-context reviewer (working on its own

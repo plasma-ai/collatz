@@ -41,8 +41,8 @@ explicit witnesses). Class-blind level-k derivations cap strictly below
 completeness (the falsifier theorem of the barrier cluster, L16).
 Coefficient-only mechanisms are sign-blind and refuted by the 3n-1
 cycles (the b-blindness theorem
-[[theory/models_computation/L48_b_blindness_theorem/_index|L48]]; the prior
-registry's L23 row has no page in this tree). Counting statistics at
+[[theory/models_computation/L48_b_blindness_theorem/_index|L48]], the
+exact carrier of that constraint). Counting statistics at
 the classical input grade provably force no density bound at all (the
 class-A barrier line, b2 family).
 Jointly: the gap is characterized from two sides -- this backward-tree

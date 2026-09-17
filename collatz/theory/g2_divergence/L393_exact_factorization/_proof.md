@@ -135,7 +135,7 @@ kill(FD) cell (its inhabitants are never tame, so a sweeper-style
 success would close kill(DIV) floor-free and leave the converse
 open until G2' itself closes). This clause is a composition over
 the band decomposition of the corridor weld and window-count rows
-(the source-registry L357 weld, filed at tier 0 as
+(the chain-pin weld, filed at tier 0 as
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], and the filed
 window census [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]);
 the decomposition is NOT re-derived here, and if the weld falls, (d)

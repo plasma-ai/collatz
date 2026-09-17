@@ -59,6 +59,6 @@ moves sideways exactly when the +1 feeds, by exactly the ledger
 increment.
 
 **Fences.** Non-abelian by construction (no characters, no Fourier
-object -- the L404 pricing is not approached); walls cited, none
+object -- the L545 pricing is not approached); walls cited, none
 re-derived; nothing rides the L417 RIDER. No probe has been run; the
 two checks under Upgrade are the first.

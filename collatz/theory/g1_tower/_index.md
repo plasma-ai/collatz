@@ -536,17 +536,17 @@ against the atlas, the break-ledger recurrence demand on divergent
 orbits, and the above-fence boundary that every kill of the area
 honestly declares.
 
-**The prior registry's unfiled rows.** Three rows of the source
-registry's final synthesis band targeted this area and are not
-refiled, each by explicit decision: the fenced u = 1 mantissa-return
-collapse (row L364), the cascade-death and duty-separatrix package
-(L365), and the germ-return drift quantum (L366). All three are
-author-recorded records of a program whose verification evidence was
-not carried into this tree; nothing in the rebuilt tower corpus
-consumes them, and each is re-openable from its stated identities.
-The rejection is of the rows as filings, not of their mathematics:
-any future consumer mints the needed statement fresh, with its own
-in-tree warrant.
+**Results carried without a claim folder of their own.** Three
+author-recorded results have no claim folder here: the fenced u = 1
+mantissa-return collapse, the cascade-death and duty-separatrix
+package, and the germ-return drift quantum. Their verification
+evidence was not carried into this tree, and nothing in the rebuilt
+tower corpus consumes them as inputs; their surviving content is
+absorbed by [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]],
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] and
+[[theory/g1_tower/L378_consecutive_germ_empty/_index|L378]]. Any future
+consumer mints the needed statement fresh, with its own in-tree
+warrant.
 
 **Unminted instruments.** One tribunal-cleared statement bank
 targeting this area was never minted and is recorded here so the

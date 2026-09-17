@@ -319,12 +319,13 @@ explicit \(x>X_w\) frame its own proof derives; the framed theorem and its
 certificates survived every other attack. The repaired statement's
 batch re-verification has run (most recently a third cycle, judged
 against the second cycle's repair license; see
-[[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]])
-— refuted-as-stated narrowly on three licensed scope surfaces (stale
-keeper README, absent current-statement first-descent leg, overstated
-j = 123 sentence), with the word-faithfulness mathematics and its
-certificates surviving by name; the open debt is executing the three
-recorded repair shapes at the owner's pen (roadmap).
+[[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]],
+whose harness is retained at `evidence/verify/repaired_dossier_regrade/`
+and reruns green) — refuted-as-stated narrowly on three licensed scope
+surfaces (stale keeper README, absent current-statement first-descent
+leg, overstated j = 123 sentence), with the word-faithfulness mathematics
+and its certificates surviving by name; the open debt is executing the
+three recorded repair shapes at the owner's pen (roadmap).
 Proof: `_proof.md`. Exact evidence: `evidence/main.py`; its default run
 certifies the log enclosures, the continued fraction through the corner
 convergent, the complete 44-stretch ladder with its partition property, the

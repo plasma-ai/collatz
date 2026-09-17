@@ -122,10 +122,6 @@ claim on the return side's germ face: the one zero law of the
 collapse — consecutive germ returns empty outright — and the freshness
 leg the depth side's self-tuning stream consumes]].
 
-**Provenance note.** The old corpus's registry row L366 (the germ-return
-drift quantum pair identity) is absorbed by this page's content; the
-old id is retired, not refiled.
-
 **Scope note for consumers (the anchor stream is not covered).** The zero
 law speaks of consecutive DEEP points (`v >= 2`) and does not extend to
 consecutive ANCHORS: an anchor of depth 1 is not deep, and equal-mantissa

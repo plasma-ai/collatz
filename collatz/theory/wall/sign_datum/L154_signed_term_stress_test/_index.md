@@ -88,7 +88,7 @@ statement: |
   closure-coupled one-bit SELECTOR -- eps, readable exactly once
   (at closure/positivity), deciding which side of the 2^n = 3^k
   line an argument must price, with the pricing done by the
-  verified floor (L126's mechanism) -- necessary bookkeeping,
+  verified floor's mechanism -- necessary bookkeeping,
   genuinely inexpressible below closure, but not an engine:
   consuming it moves no margin, kills no tower, certifies no
   counting exponent beyond format. WHAT IS MISSING IS AN INPUT
@@ -174,8 +174,10 @@ cycles are T_eps-cycles with n steps, k odd members, margin
 Lambda = n ln 2 - k ln 3; D = 2^n - 3^k. The four instance
 formalisms and the pricing/floor rows are other areas' claims,
 cited throughout as bare ids (L118, L85, L116, L125; L105, L103,
-L126, L2, L3, L4, L119, L130, L175): this page consumed them as
-search targets and proves its own analyses over them.
+L2, L3, L4, L119, L130, L175), and the verified floor (the
+computationally verified range of starts) is a consumed record
+with no claim card here: this page consumed them as search
+targets and proves its own analyses over them.
 
 **The candidate and the invariant.** The candidate arose from the
 exact odd-step face data (L105): the charter-grade backward step
@@ -208,8 +210,8 @@ confirms it (42 windows, empty exact-hit stratum, ratio band
 **The selector, not an engine.** The surviving family-typed form:
 eps is a SELECTOR bit -- it decides which side of the 2^n = 3^k
 line an argument must price, and the pricing itself is the
-verified floor's mechanism (L126: at an exact hit x_0 = rho/D, the
-hit is live only above the verified floor). Necessary bookkeeping
+verified floor's mechanism (at an exact hit x_0 = rho/D, the hit is
+live only above the verified floor). Necessary bookkeeping
 for any endgame, genuinely new input to sub-closure formalisms
 (they cannot express it) -- but consuming it moves no margin. Where
 the term does buy format constants is the counting side: the
@@ -286,7 +288,10 @@ every K = k >= 1 (weaker-not-wrong; the proof's fence stands as filed). Review
 scope disclosed: the crossover/calibration integer-power certificates and the
 congruence-leg separator facts were exercised through this page's own 32 checks
 re-run green in both modes, not independently reimplemented; the three legs
-above plus full statement-and-proof re-derivation ground the verdict. Door:
+above plus full statement-and-proof re-derivation ground the verdict. The
+statement text was reworded to remove predecessor identifiers and stale
+standing glosses; its mathematical content is unchanged (see the
+verification record). Door:
 [[research/wall/sign_datum/signed_term_stress_test_l154/doors/open_input_families/_index|open_input_families]]
 (open).
 

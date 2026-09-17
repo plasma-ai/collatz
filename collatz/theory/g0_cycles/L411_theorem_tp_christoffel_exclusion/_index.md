@@ -81,11 +81,10 @@ word-combinatorially FAR from the balanced/Christoffel family,
 not a perturbation of it.
 
 **Statement notes (fidelity).** The source row of record is the
-unified-killer row of the earlier record's cross-face armada (its
-registry id L411, alias night3_theorem_tp), which carries an
-independent fresh-context adversarial verification THERE (its
-Tier 1; the split-rigidity engine was rediscovered four times) --
-standing this tree records but cannot warrant. The
+unified-killer row of the earlier record's cross-face armada, which
+carries an independent fresh-context adversarial verification THERE
+(its Tier 1; the split-rigidity engine was rediscovered four times)
+-- standing this tree records but cannot warrant. The
 complementary-coverage clause (UK-1/UK-2, support law, 54 classes, Pillai
 certificates) is recorded as the earlier record's coverage
 inventory; its certificates stay with the earlier record and are not
@@ -96,16 +95,15 @@ Lemma 9 / Knight neighborhood has not been searched against this
 statement; (b) UK-2's Rhin import is unverified against the French
 original (22x slack, declared by the source), so UK-2 is a
 declared-unverified literature import, not coverage of record.
-The companion beyond-pair flank of the same lane
-(source id L412, author-grade, REPAIRED SCOPE) is deliberately NOT
-adopted as a clause: U4-C proves every single
-ADJACENT-TRANSPOSITION defect of s^N integer-cycle-free -- not the entire
-area-1 shell -- plus the gap-2 alphabet program ({1,4} closed
-completely; per-alphabet exclusion a terminating procedure) and
-the executed P13 overflow repair with its exact 1,086-scale
-all-empty census; consult that row before extending TP beyond
-the pair family. Its board-status shadow rows (source ids L421,
-L422 in part) carry no operative content beyond this adjudication.
+The companion beyond-pair flank of the same lane (author-recorded,
+with repaired scope) is deliberately NOT adopted as a clause: U4-C
+proves every single ADJACENT-TRANSPOSITION defect of s^N
+integer-cycle-free -- not the entire area-1 shell -- plus the gap-2
+alphabet program ({1,4} closed completely; per-alphabet exclusion a
+terminating procedure) and the executed P13 overflow repair with its
+exact 1,086-scale all-empty census; that flank has no claim here, so
+extending TP beyond the pair family is open work outside this
+claim's scope.
 
 **How to verify.** `evidence/main.py` regenerates the small-slope
 grid deterministically: all lower Christoffel words with slopes
@@ -139,7 +137,7 @@ onto the two-block Christoffel concatenations]].
 - [x] Adopted row of record with the TP gcd bound re-verified
   in-tree on the exhaustive small-slope Farey grid, both signs,
   exact integers, zero violations.
-- [x] Fidelity fences drawn: the L412 flank deliberately not
+- [x] Fidelity fences drawn: the beyond-pair flank deliberately not
   adopted; UK-1/UK-2 and the coverage inventory recorded, not
   warranted.
 - [ ] The owed literature pass (Halbeisen-Hungerbuhler 1997 Lemma 9
@@ -157,5 +155,6 @@ onto the two-block Christoffel concatenations]].
    the cheapest of the open items.
 2. A fresh-context adversarial pass in-tree, including the full
    theorem's proof (the grid is a spot check, not a proof).
-3. Consult the source's L412 row before any extension of TP beyond
-   the pair family, per the statement notes.
+3. Any extension of TP beyond the pair family starts from the
+   beyond-pair flank described in the statement notes, which has no
+   claim here.

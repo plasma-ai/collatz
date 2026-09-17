@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g2_divergence/div
@@ -163,28 +163,28 @@ slope, hence log-weighted entry-count divergence; a
 two-polynomial-factor entry cap closes the residue. Map: T /
 Syracuse odd points.
 
-[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535_chain_pin_weld/]]: L535 (the source-registry chain-pin weld): the D1--D5 package,
-return-gap pin, and sharing constant assemble a channel-exhaustive
-accounting reducing kill(S) to the corridor middle band and far
-band. Registry row L357, relocated at recorded standing. Map:
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535_chain_pin_weld/]]: L535 (the chain-pin weld): the D1--D5 package, return-gap pin,
+and sharing constant assemble a channel-exhaustive accounting
+reducing kill(S) to the corridor middle band and far band.
+Author-recorded, quoted from its door page. Map: T / Syracuse odd
+points.
+
+[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536_corridor_entrance_band_package/]]: L536 (the corridor entrance-band package): tilt survival, the
+per-letter ceiling, n=1200 cocycle brackets, uniform confinement,
+entrance-band closure, and Lemma ST's dwell charge.
+Author-recorded, quoted from its door page and L565. Map:
 T / Syracuse odd points.
 
-[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536_corridor_entrance_band_package/]]: L536 (the source-registry corridor entrance-band package):
-tilt survival, the per-letter ceiling, n=1200 cocycle brackets,
-uniform confinement, entrance-band closure, and Lemma ST's dwell
-charge. Registry row L358, relocated at recorded standing. Map:
+[[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537_corridor_middle_band_wedge_kill/]]: L537 (the corridor middle-band wedge kill): lifetime corridor
+down-window counts are at most 2^j/j^4 from j=2311 onward, with
+analytic exponent 0.94996j+O(log j), leaving only the far band.
+Author-recorded, quoted from its door page and L565. Map:
 T / Syracuse odd points.
 
-[[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537_corridor_middle_band_wedge_kill/]]: L537 (the source-registry corridor middle-band wedge kill):
-lifetime corridor down-window counts are at most 2^j/j^4 from
-j=2311 onward, with analytic exponent 0.94996j+O(log j), leaving
-only the far band. Registry row L382, relocated at recorded
-standing. Map: T / Syracuse odd points.
-
-[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538_far_band_window_cap/]]: L538 (the source-registry far-band window cap): exact finite-range
-and corroborating j^4 caps beyond the source radius r(j)+1, with
-analytic exponent about 0.9502j. Registry row L383, relocated at
-recorded standing. Map: T / Syracuse odd points.
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538_far_band_window_cap/]]: L538 (the far-band window cap): exact finite-range and
+corroborating j^4 caps beyond the recorded radius r(j)+1, with
+analytic exponent about 0.9502j. Author-recorded, quoted from its
+door page and L565. Map: T / Syracuse odd points.
 
 [[theory/g2_divergence/div/L546_gap_forced_cheapness_floor/_index|L546_gap_forced_cheapness_floor/]]: L546 (gap-forced cheapness floor): the excess of a returned
 Syracuse down-window is exactly the endpoint ratio times the

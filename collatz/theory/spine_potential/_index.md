@@ -345,15 +345,13 @@ obligation search, the per-floor deficit sharpening, the
 component-level blindness and break-localization programs behind the
 mirror transfer).
 
-**The prior registry's unfiled row.** One source-registry row targeted
-this area and is not refiled, by explicit decision: the amortization
-interface layer (row L267), whose entire content was a pointer to a
-proved Lean artifact rather than a stated proposition — ruled out of
-refiling on format grounds. The mechanism it pointed at — D3's
-attained max with certified stopping, the pd (present-dominated)
-predicate, and the potential Phi(x) = x^24 2^{5 D3(x)} — is consumed
-as defined objects by the wall corridor pages that read it; those
-objects are kernel-defined in L527's statement shell, and their
-kernel warrant flows through the corpus audit manifest, never
-through the row id. No claim of this area or any other asserts tier
-on the row's account.
+**The amortization interface layer.** The amortization interface
+layer has no claim folder here: its entire content is a pointer to a
+proved Lean artifact rather than a stated proposition, so it is not
+filed as a claim. The mechanism it points at — D3's attained max
+with certified stopping, the pd (present-dominated) predicate, and
+the potential Phi(x) = x^24 2^{5 D3(x)} — is consumed as defined
+objects by the wall corridor pages that read it; those objects are
+kernel-defined in L527's statement shell, and their kernel warrant
+flows through the corpus audit manifest. No claim of this area or
+any other asserts tier on the interface layer's account.

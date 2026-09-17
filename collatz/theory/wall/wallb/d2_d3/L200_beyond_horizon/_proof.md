@@ -67,10 +67,11 @@ the argument.)
 At dyadic scale s, a residue class modulo 2^B has population
 guaranteed in the scale interval when B <= s. The c = 2 schedule has
 k0 > s >= B, so such a class cannot pin its scheduled parity word,
-let alone the endpoint reads needed to force a response. Therefore an
-L7-style family whose one class per scale must both have guaranteed
-population and force a kill-direction response cannot be built
-against this schedule. Equivalently, the bar's response computation
+let alone the endpoint reads needed to force a response. Therefore a
+recession-reduction family (P7 of L167's proof) whose one class per
+scale must both have guaranteed population and force a
+kill-direction response cannot be built against this schedule.
+Equivalently, the bar's response computation
 through guaranteed-population residue classes is vacuous at c = 2.
 
 The qualifier is essential. L199 retains classes with B > s as

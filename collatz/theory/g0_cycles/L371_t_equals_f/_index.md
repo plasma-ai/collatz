@@ -117,8 +117,8 @@ live on [[theory/g0_cycles/L372_area1_shell/_index|L372]]. One number, three
 claims in this tree, one canonical statement of each role; the third,
 ledger-instrument role in deficit pricing lives on
 [[theory/g0_cycles/L531_deficit_ledger_trichotomy/_index|L531]], the fresh
-mint of the surviving arithmetic after the L373 deficit row was
-refuted as worded.
+mint of the surviving arithmetic after the earlier deficit ledger's
+uniform-kill compression was refuted as worded.
 
 **Scope and honesty.** The core (i)-(vi) is elementary, self-contained
 integer mathematics: it consumes no conditional claim, no window stack, no
@@ -180,11 +180,6 @@ modes exit 0 -- failed to refute the claim. No record of that verification
 (revision, scope, verdict) is retained in this repository; the tier rests on
 this card's assertion until a record is filed under `evidence/verify/` or
 the tier is revised.
-
-**Provenance note.** The old corpus's registry row L360 (the N5 modexp
-bridge at block granularity) is absorbed by this page's content, as is
-the old corpus's thread_am_sub_remint roadmap item; the old ids are
-retired, not refiled.
 
 ## Roadmap
 

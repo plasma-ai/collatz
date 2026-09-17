@@ -3,7 +3,7 @@ name: theory/g2_divergence/L541_saturation_ledger_and_dfa
 desc: |
   L541 (the bounded-depth saturation ledger and DFA obstruction):
   an exact Kummer carry ledger and discounted conservation law,
-  the source registry's two-gauge Cesaro split, golden-mean
+  the recorded two-gauge Cesaro split, golden-mean
   no-00 positional language, the finite theorem that no odd u
   survives four successive triplings in that language, and the
   in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
@@ -17,8 +17,8 @@ statement: |
   x_{i+1}=(3x_i+1)/2^{v_2(3x_i+1)}.  Write s_2(x) for binary digit
   sum, t_i=v_2(x_i+1), and c_i for the number of binary carries
   (with multiplicity by column) in the two-summand addition
-  2x_i+(x_i+1)=3x_i+1.  Registry row L397, quoted at its recorded
-  standing, gives: (a) the exact per-step ledger
+  2x_i+(x_i+1)=3x_i+1.  The bounded-depth saturation ledger, quoted
+  at author-recorded standing, gives: (a) the exact per-step ledger
   s_2(x_{i+1})=2s_2(x_i)+1-t_i-c_i and its discounted conservation
   law
   s_2(x_0)=sum_{i>=0}2^{-(i+1)}(t_i+c_i-1);
@@ -26,9 +26,9 @@ statement: |
   digit-sum coboundary and alone separates nothing, whereas an
   orbit with t_i<=B has the Kummer-gauge Cesaro upper bound
   limsup_{n->infinity} n^{-1} sum_{i<n}(s_2(x_i)-c_i)
-  <= B-0.415 (the source prints this as avg(s-c) <= B-0.415 and
-  does not say which reading of avg it intends; the limsup of the
-  Cesaro means is the reading relocated here, and the source
+  <= B-0.415 (the quoted display prints this as avg(s-c) <= B-0.415
+  and does not say which reading of avg it intends; the limsup of
+  the Cesaro means is the reading recorded here, and the quoted
   display does not determine it); (c) full positional
   saturation is exactly the
   language whose binary word above the trailing depth block has no
@@ -36,14 +36,14 @@ statement: |
   occupancy exponent log2(phi)=0.694...<1, where
   phi=(1+sqrt(5))/2; and (d) the finite DFA obstruction: no
   positive odd u has all five standard binary expansions
-  u,3u,9u,27u,81u free of 00.  SEAM RIDER: the source row also
-  prints "Om-Y=D+1-t" and defines none of Om, Y, D on any in-tree
-  page, so the display is UNDERDETERMINED -- multiple formal readings
-  can be manufactured once composite statistics are admitted, and
-  this claim therefore does NOT assert any of them to be the source's
-  intended one.  What this claim does assert, on its own in-tree warrant and
-  not as relocated registry content, is the distinguished reading
-  (e) SEAM: for odd x whose binary word is 00-free -- exactly the
+  u,3u,9u,27u,81u free of 00.  SEAM RIDER: the quoted ledger also
+  prints "Om-Y=D+1-t" and defines none of Om, Y, D on any page of
+  this corpus, so the display is UNDERDETERMINED -- multiple formal
+  readings can be manufactured once composite statistics are
+  admitted, and this claim therefore does NOT assert any of them to
+  be the display's intended one.  What this claim does assert, on
+  its own warrant and not as quoted content, is the distinguished
+  reading (e) SEAM: for odd x whose binary word is 00-free -- exactly the
   positional saturation of clause (c) -- writing L(x) for bit
   length and Z(x) = L(x) - s_2(x) for the zero count,
   s_2(3x+1) = s_2(x) - Z(x), equivalently c = L(x) - t(x) + 1,
@@ -79,13 +79,13 @@ bits on the saturated stratum.
 
 ***
 
-**Significance.** This files the structured half of registry row L397, the SAT
-input quoted by [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
+**Significance.** This files the structured half of the saturation ledger, the
+SAT input quoted by [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
 It separates a ledger gauge that telescopes from a positional gauge with a
 genuine subcapacity language.  The golden-mean language supplies an exponent
 gap, while the product DFA shows that exact positional saturation
 self-destructs after four triplings.  The open step is not any of these finite
-facts but the source row's Cesàro-to-density upgrade: clause (e) supplies the
+facts but the ledger's Cesàro-to-density upgrade: clause (e) supplies the
 seam coupling exactly, and leaves the collapse hypothesis it would have to be
 paired with untouched.
 
@@ -104,23 +104,24 @@ identity
 The remainder tends to zero because an odd Syracuse step is less than
 \(2x+1\), so the bit length and hence \(s_2(x_n)\) grow at most linearly in
 \(n\).  Thus the infinite conservation display is independently pinned even
-though the wider saturation theorem retains its external warrant.
+though the wider saturation theorem remains unproved in this repository.
 
-**Seam notation, honest disposition.** The quarry states
+**Seam notation, honest disposition.** The quoted ledger states
 `Om - Y = D + 1 - t` but defines none of `Om`, `Y`, or `D`, so no reading can be
-attributed to the source.  The display is not unsatisfiable, however: it is
+attributed to it.  The display is not unsatisfiable, however: it is
 underdetermined.  The bounded convention audit in the evidence leg refutes all
 84 combinations on its stated list of primitive length/digit/carry/depth
-statistics.  That negative cannot determine the source's meaning: undefined
+statistics.  That negative cannot determine the display's meaning: undefined
 symbols permit arbitrarily many manufactured composite readings.  Clause (e)
 records one distinguished reading in which `D` is the zero count whose collapse
 is that program's G2 gap, `Y` is the digit sum, and `Om - Y` is minus the Kummer
 gauge \(s-c\) that clause (b) bounds.  Clause (e) is proved here (see
 `_proof.md`) and carries its own executable corroboration, so it is this tree's
-own result -- NOT a recovery of the source's definitions, which remain unknown.
-Nothing about clause (e) licenses reading the source display as clause (e).
+own result -- NOT a recovery of the display's definitions, which remain
+unknown.  Nothing about clause (e) licenses reading the quoted display as
+clause (e).
 
-**What clause (e) buys, and what it does not.** It is the coupling the source's
+**What clause (e) buys, and what it does not.** It is the coupling the ledger's
 seam gap needs, and nothing more.  With bounded depth \(t_i\le B\), a bound
 \(Z(x_i)\le K\) at saturated times gives the exact pointwise interval
 \[
@@ -139,7 +140,7 @@ one above the word, so \(s_2(3x+1)=1+\#\{1\le i\le L-1: x_i=x_{i-1}\}\); on a
 00-free word every agreement is a \(11\) pair, and summing over maximal
 one-blocks gives \(s_2(x)-Z(x)-1\) of them, whence
 \(s_2(3x+1)=s_2(x)-Z(x)\).  This is independent corroboration of clause (e)
-alone.  It does not recover the source row's undefined `Om, Y, D`, does not
+alone.  It does not recover the quoted display's undefined `Om, Y, D`, does not
 verify clauses (a)--(d), does not change this row's whole-row tier, and does
 not close the Cesàro-to-density gap the row leaves open.
 
@@ -148,21 +149,24 @@ not close the Cesàro-to-density gap the row leaves open.
 \(s_2(x+1)=s_2(x)+1-t_i\) accounts for the whole toll term when
 \(2x\) is added to \(x+1\).  The two-gauge bound is explicitly conditioned on
 the distribution of this depth.  Erasing \(t_i\) would erase the sign-site and
-leave only the count-level coboundary that the source row fences.
+leave only the count-level coboundary that clause (b) fences.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter places the
 claim on L566's bounded-depth SAT branch, upstream of its Cesaro-to-density and
 seam gaps]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The four-layer
-statement is relocated from registry row L397 as quoted on the in-tree
+statement is quoted from the
 [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
-door and in L566.  Those pages quote the source registry at recorded standing,
-so for the Cesàro theorem and the saturation-language identification the
-claim's warrant lives OUTSIDE the tree.  The ledger algebra and DFA obstruction
-have fresh executable certificates here, and clause (e) is proved in this tree
-rather than relocated -- it is the only clause whose warrant is in-tree -- but no
-independent whole-statement adversarial pass has occurred.
+door and from L566, which record the ledger at author-recorded standing, so for
+the Cesàro theorem and the saturation-language identification no proof is
+filed in this repository.  The ledger algebra and DFA obstruction have fresh
+executable certificates here, and clause (e) is proved in this tree rather than
+quoted -- it is the only clause with a proof here -- but no independent
+whole-statement adversarial pass has occurred.  The statement text was
+reworded to remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged; there is no verification record to update
+because the claim has had no independent verification.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the
 orbit/map vocabulary at tier 1.
 
@@ -182,8 +186,8 @@ the proof's carry automaton reproduces \(3x+1\) bit for bit, and checks that the
 saturation hypothesis is sharp at \(x=9=1001\).
 
 **What this claim does NOT assert.** The finite seam solve settles nothing about
-the source display's intended meaning: clause (e) is asserted on its own proof,
-never as the source's definition, and undefined symbols admit further
+the quoted display's intended meaning: clause (e) is asserted on its own proof,
+never as the display's definition, and undefined symbols admit further
 manufactured readings of the printed shape.  Clause (e) is a pointwise identity on the saturated
 stratum and says nothing off it, nor about how often an orbit is saturated.  The
 evidence does not prove the Cesàro bound or identify positive-density saturated
@@ -199,10 +203,11 @@ kill approximate saturation or the SAT branch.
 - [x] The seam display's underdetermination is recorded, and the distinguished
   reading is proved in-tree as clause (e) with its own exhaustive check.
 - [ ] The Kummer-gauge Cesàro theorem and the positional-identification bridge
-  remain external-warrant and need independent whole-statement verification.
-- [ ] The source's own `Om`, `Y`, `D` remain unknown; no consumer may read the
-  source display as clause (e), nor spend clause (e) as a discharge of the seam
-  gap.
+  remain unproved in this repository and need independent whole-statement
+  verification.
+- [ ] The quoted display's own `Om`, `Y`, `D` remain unknown; no consumer may
+  read that display as clause (e), nor spend clause (e) as a discharge of the
+  seam gap.
 
 **Next:**
 

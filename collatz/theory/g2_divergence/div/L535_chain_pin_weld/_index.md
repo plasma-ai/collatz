@@ -1,11 +1,11 @@
 ---
 name: theory/g2_divergence/div/L535_chain_pin_weld
 desc: |
-  L535 (the source-registry chain-pin weld): the D1--D5 package,
-  return-gap pin, and sharing constant assemble a channel-exhaustive
-  accounting reducing kill(S) to the corridor middle band and far
-  band. Registry row L357, relocated at recorded standing. Map:
-  T / Syracuse odd points.
+  L535 (the chain-pin weld): the D1--D5 package, return-gap pin,
+  and sharing constant assemble a channel-exhaustive accounting
+  reducing kill(S) to the corridor middle band and far band.
+  Author-recorded, quoted from its door page. Map: T / Syracuse odd
+  points.
 tags: []
 sources: []
 id: L535
@@ -15,12 +15,12 @@ statement: |
   x -> (3x+1)/2^v, v = v_2(3x+1). For j >= 2 put
   B_j = [2^j,2^{j+1}). Use the down-window, gap g, valuation sum
   E, word, cheap/excess, corridor, and exit-type conventions of
-  L341. At source-registry row L357's recorded standing, the
-  CHAIN-PIN WELD is the following package. (D1--D5): the one-line
-  last-return lemma; the unique-realizer lemma, using the return-gap
-  membership pin 2^{E+1} > 3^g of L341(i); the weld lemma, under
-  which excess >= 2 forces an interior dip below the source row's
-  ~log2(g) threshold and the 3n-1 twin's expensive channel is empty
+  L341. At author-recorded standing, the CHAIN-PIN WELD is the
+  following package. (D1--D5): the one-line last-return lemma; the
+  unique-realizer lemma, using the return-gap membership pin
+  2^{E+1} > 3^g of L341(i); the weld lemma, under which excess >= 2
+  forces an interior dip below the weld's recorded ~log2(g)
+  threshold and the 3n-1 twin's expensive channel is empty
   by sign; the occupancy cap; and the dip count for both exit types.
   With the sharing constant S_j = g* + G_eps + 1, these lemmas
   give a channel-exhaustive per-level accounting on the dependency
@@ -30,9 +30,9 @@ statement: |
   weld falls then L393(d) falls; its two-band output is also the
   decomposition financed by L565. FENCES: “D1--D5”, the interior-dip
   threshold, the occupancy and dip-count formulas, g*, and G_eps
-  denote the source row's objects exactly as quoted by the in-tree
-  door; that door does not expand their internal formulas, and this
-  relocation invents none. The +1 sign-site is explicit in
+  denote the weld's objects exactly as quoted by the door page that
+  records it; that door does not expand their internal formulas, and
+  this card invents none. The +1 sign-site is explicit in
   2^{E+1} > 3^g and in the twin sign clause. No independent
   verification or new quantitative strengthening is asserted.
   [map: T; odd points in Syracuse form; blocks and down-windows per
@@ -72,25 +72,28 @@ and the dwell cap
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]].
 
 **Sign-site.** The pin is \(2^{E+1}>3^g\), not
-\(2^E>3^g\): the displayed \(+1\) is part of the source weld's
-membership condition. The other sign-sensitive clause is the source
-row's assertion that an excess-\(\ge 2\) window forces an interior dip
+\(2^E>3^g\): the displayed \(+1\) is part of the weld's
+membership condition. The other sign-sensitive clause is the weld's
+recorded assertion that an excess-\(\ge 2\) window forces an interior dip
 while the \(3n-1\) twin's expensive channel is empty by sign. The
 finite scan in `evidence/main.py` includes witnesses for which deleting
 the exponent's \(+1\) makes the pin false, but it does not verify the
 general dip or twin-sign lemma.
 
 **Standing and provenance.** Recorded by its author; tier 0. The
-statement relocates source-registry row L357 (recorded standing, not
-previously refiled in this corpus) via the in-tree door page that
-quotes it; the claim's warrant lives OUTSIDE the tree -- no independent
-adversarial pass has touched it here. The filing relocates the
-statement, never the warrant. In particular, the source door gives
-only the quoted one-line descriptions of D1--D5 rather than their
+statement is quoted from the door page that records the weld at
+author-recorded standing; no proof of the weld is filed in this
+repository, and no independent adversarial pass has touched it here.
+The card records the statement, not a proof. In particular, the door
+gives only the quoted one-line descriptions of D1--D5 rather than their
 expanded formulas; those descriptions are carried without invention.
+The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is unchanged;
+there is no verification record to update because the claim has had no
+independent verification.
 
 **How to verify.** Read the statement clause by clause against
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the source door]],
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the door page that records the weld]],
 and read the consumer rider against L393(d). `evidence/main.py`
 exhaustively enumerates every odd exit in \(B_j\), \(3\le j\le17\),
 follows every returned down-window by exact Syracuse arithmetic, checks
@@ -98,19 +101,19 @@ follows every returned down-window by exact Syracuse arithmetic, checks
 L341's per-word occupancy bound. That is a finite shadow only. The
 general last-return, weld/dip, twin-sign, occupancy/dip-count, sharing,
 and channel-exhaustiveness clauses cannot be reconstructed from the
-quoted in-tree prose and receive no fake evidence stub.
+quoted prose and receive no fake evidence stub.
 
 ## Roadmap
 
-- [x] The source row's quoted weld and its consumer rider are relocated
-  with the external-warrant fence explicit.
+- [x] The quoted weld and its consumer rider are filed with the
+  no-proof-here fence explicit.
 - [ ] Recover the expanded D1--D5 formulas and independently audit every
   channel, especially the excess-\(\ge2\) dip and the \(3n-1\) sign
   exclusion; tier 0 stands until that fresh-context pass succeeds.
 
 **Next:**
 
-1. Expand D1--D5 from the source record into independently checkable
-   formulas without changing their quantifiers.
+1. Expand D1--D5 into independently checkable formulas without
+   changing their quantifiers.
 2. Audit the sharing boundary \(S_j=g^*(j)+G_\varepsilon(j)+1\) and the
    two-band exhaustiveness in one fresh derivation.

@@ -2,34 +2,36 @@
 name: theory/g2_divergence/L416_ks_mass_closing_composite
 desc: |
   L416 — REFUTED AS WRITTEN: its blanket assertion that the
-  financing source rows are not refiled is false because L536--L539
-  now stand at tier 0. The mathematical core is not refuted;
-  qualified successor: L565.
+  financing inputs have no claim card of their own here is false
+  because L536--L539 stand at tier 0. The mathematical core is not
+  refuted; qualified successor: L565.
 tags: []
 sources: []
 id: L416
 statement: |
   Setting as in L325/L343: T(x) = (3x+1)/2 for odd x, x/2 for even
   x; distinct-values positive T-orbits (all divergent orbits). In
-  the corridor-window vocabulary of the source registry's rows
-  (id L341 filed as [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]];
-  ids L358/L383 recorded standing, not refiled in this corpus): N^bT_j is the orbit's lifetime count of non-dipping
+  the corridor-window vocabulary of the spray window census
+  ([[theory/g2_divergence/div/L341_spray_window_census/_index|L341]],
+  filed) and of the corridor entrance-band package and far-band cap
+  (author-recorded inputs with no claim card of their own in this
+  corpus): N^bT_j is the orbit's lifetime count of non-dipping
   beyond-Theta_eps level-j windows, and g*(j) + 1 ~ 0.664 j + 1 is
   Lemma ST's per-window dwell charge. (KS-MASS): for every
   distinct-values positive T-orbit,
   sum_j (g*(j) + 1) N^bT_j 2^{-j} < infinity. FINANCING, leg by
-  leg at the source rows' recorded standing (none refiled here):
-  the wedge kill (registry row L382 -- lifetime corridor
-  down-window counts <= 2^j/j^4 for all j >= 2311, exact-integer
-  closure at all large j), the far-band cap (registry row L383 --
-  exact-integer cap <= 2^j/j^3 on j in [994, 100000], any exit
-  type at gap > r(j) + 1; corroborating <= 2^j/j^4 for j >= 1279;
-  analytic ~2^{0.9502 j} per level beyond; plus Lemma ST), and the
-  chain-suffix visit cap (registry row L390, on the exact import
-  cone {L330, L341 T3a}) converting window counts to run counts.
-  CLOSING CHAIN, no new mathematics given (KS-mass): L390's
-  corollary (every other window class carries summable weighted
-  mass) gives total run mass finite by L343(c)'s single-residual
+  leg at author-recorded standing (no leg has a claim card of its
+  own here): the wedge kill (lifetime corridor down-window counts
+  <= 2^j/j^4 for all j >= 2311, exact-integer closure at all large
+  j), the far-band cap (exact-integer cap <= 2^j/j^3 on j in
+  [994, 100000], any exit type at gap > r(j) + 1; corroborating
+  <= 2^j/j^4 for j >= 1279; analytic ~2^{0.9502 j} per level
+  beyond; plus Lemma ST), and the chain-suffix visit cap (on the
+  exact import cone {L330, L341 T3a}) converting window counts to
+  run counts. CLOSING CHAIN, no new mathematics given (KS-mass):
+  the visit cap's corollary (every other window class carries
+  summable weighted mass) gives total run mass finite by L343(c)'s
+  single-residual
   reduction, hence the reciprocal-sum floor by L330(a)'s run-mass
   identity -- the (S)-leg closes, and with it the DIV face on
   distinct-values (= all divergent) orbits; kill(CARRY) and the
@@ -50,15 +52,16 @@ depends_on:
   - L330
   - L343
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g2_divergence/L416_ks_mass_closing_composite
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L416_ks_mass_closing_composite/_refutation|_refutation]]: Refutation of L416 as written: the proposition's registry
-predicate is false in the live tree; L565 is the qualified successor.
+[[theory/g2_divergence/L416_ks_mass_closing_composite/_refutation|_refutation]]: Refutation of L416 as written: the proposition's bookkeeping predicate
+(that its financing inputs are not filed as claims here) is false in
+the live tree; L565 is the qualified successor.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/evidence/_index|evidence/]]: Machine evidence for L416: the composition's convergence
 arithmetic verified exactly with the financing caps as named
@@ -69,11 +72,23 @@ certificates, and the below-threshold constant. Exit 0 = green.
 
 ***
 
-**Current standing.** **REFUTED AS WRITTEN.** The statement says that source ids L358/L383 are “not refiled in this corpus” and that none of the L382/L383/L390 financing rows is refiled.
-The live counter-rows are source id L358 -> [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]], source id L382 -> [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]], source id L383 -> [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], source id L390 -> [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]. The bookkeeping predicate, not the
-mathematical core, is what fails. The corrected whole proposition is
+**Current standing.** **REFUTED AS WRITTEN.** The statement says that the
+financing inputs it quotes -- the corridor entrance-band package, the wedge
+kill, the far-band cap, and the chain-suffix visit cap -- have no claim card of
+their own in this corpus. The live counter-rows are
+[[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]] (the
+entrance-band package),
+[[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]] (the
+wedge kill), [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]]
+(the far-band cap), and
+[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]] (the chain-suffix
+visit cap). The bookkeeping predicate, not the mathematical core, is what
+fails. The corrected whole proposition is
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], author-recorded at tier 0;
-no source-registry grade transfers.
+no standing transfers from the quoted inputs. The statement text was reworded
+to remove predecessor identifiers and stale standing glosses; its mathematical
+content is unchanged; there is no verification record to update because the
+claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
@@ -124,7 +139,7 @@ itself is held by
 the qualified successor of this refuted row is L565.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter keeps
-L416 on the ledger as one of the four refuted predecessors L416--L419, each
+L416 on the ledger as one of the four refuted-as-written rows L416--L419, each
 with its refutation and qualified successor -- here L565]].
 
 **Original recorded standing (retained as artifact).** Recorded by its author; tier 0.
@@ -136,19 +151,21 @@ single-residual reduction is
 cashing is
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a)'s. The
 composite has never been written as ONE verified argument -- its financing legs
-are registry rows of the earlier record (id L341 filed as
-[[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]; ids L382, L383,
-L390, L358 -- plain text, recorded standing, not refiled in this corpus), so in
-this tree the claim's warrant lives OUTSIDE the tree: until those rows land here
-(re-earning their grades per the corpus's tier law) and the write-up door
-closes, kill(S) stands at recorded strength only. The convergence arithmetic
-itself is elementary and checkable given the caps -- `evidence/main.py` verifies
+are the spray window census
+([[theory/g2_divergence/div/L341_spray_window_census/_index|L341]], filed) and
+the wedge kill, far-band cap, chain-suffix visit cap, and entrance-band
+package, quoted as plain text at author-recorded standing with no claim card
+of their own, so no proof of those legs is filed in this corpus: until they
+land here as claims earning their grades under the tier law and the write-up
+door closes, kill(S) stands at recorded strength only. The convergence
+arithmetic itself is elementary and checkable given the caps --
+`evidence/main.py` verifies
 it exactly (threshold comparison, both charge routes' summability, the analytic
 tail's geometric domination) with the caps taken as named hypotheses. The four
 honest gaps are this claim's doors:
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/composed_write_up/_index|composed_write_up]]
-(G1 -- also the same orbit-run-decomposition object the earlier record's kernel
-spine needs),
+(G1 -- also the same orbit-run-decomposition object the kernel program's spine
+needs),
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/up_window_tail/_index|up_window_tail]]
 (G2 -- the sharpest single purchase left on the face),
 [[research/g2_divergence/ks_mass_closing_composite_l416/doors/lemma_st_scope/_index|lemma_st_scope]]
@@ -159,20 +176,21 @@ spine needs),
 **What this claim does NOT assert (G5).** FLOOR additionally needs
 kill(FD) -- delivered only through
 [[theory/g2_divergence/L393_exact_factorization/_index|L393]](d), whose
-reduction rides the corridor weld at recorded standing; that link
+reduction rides the corridor weld at author-recorded standing; that link
 is outside this composition and stays flagged there. Nothing here
 touches kill(CARRY) or the G2' sufficiency rider (G2' <=> kill(DIV)
 AND kill(CARRY) remains working advice, not a theorem). No claim is
-made that the financing legs' certificates transfer to this corpus
+made that the financing legs' certificates carry any standing here
 without re-verification.
 
 ## Original roadmap (retained as artifact)
 
-- [ ] The financing rows (registry ids L382, L383, L390, L358)
-  are not refiled in this corpus
+- [ ] The financing inputs (the wedge kill, far-band cap,
+  chain-suffix visit cap, and entrance-band package) have no claim
+  card of their own in this corpus
   ([[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]
-  is filed) -- the warrant lives outside the tree, and kill(S)
-  stands at recorded strength only.
+  is filed) -- no proof of them is filed here, and kill(S) stands
+  at recorded strength only.
 - [ ]
   [[research/g2_divergence/ks_mass_closing_composite_l416/doors/composed_write_up/_index|composed_write_up]]
   (G1),
@@ -190,9 +208,9 @@ without re-verification.
    j = 100000, or prove the analytic ~2^{0.9502 j} law as a
    theorem.
 2. composed_write_up (G1) -- write the window-to-run-to-mass
-   bookkeeping as ONE verified argument, refiling the financing
-   rows it consumes; it is also the orbit-run-decomposition object
-   the earlier record's kernel spine needs.
+   bookkeeping as ONE verified argument, filing the financing
+   inputs it consumes as claims; it is also the
+   orbit-run-decomposition object the kernel program's spine needs.
 3. lemma_st_scope (G3) -- confirm ST's beyond-Theta scope at
    write-up, or route around it via the ST-free charge on the
    j^4-shaped caps.
@@ -202,7 +220,7 @@ without re-verification.
 
 ## Roadmap
 
-Closed -- the false registry predicate is refuted above. The corrected
+Closed -- the false bookkeeping predicate is refuted above. The corrected
 proposition and live work are carried by
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]].
 

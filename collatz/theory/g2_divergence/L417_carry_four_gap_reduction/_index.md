@@ -2,9 +2,9 @@
 name: theory/g2_divergence/L417_carry_four_gap_reduction
 desc: |
   L417 — REFUTED AS WRITTEN: its blanket assertion that the
-  composed source rows are not refiled is false because L540--L545
-  now stand at tier 0. The mathematical core is not refuted;
-  qualified successor: L566.
+  composed inputs have no claim card of their own here is false
+  because L540--L545 stand at tier 0. The mathematical core is not
+  refuted; qualified successor: L566.
 tags: []
 sources: []
 id: L417
@@ -12,21 +12,22 @@ statement: |
   Setting as in L325: distinct-values positive T-orbits; the CARRY
   face is the never-cofinally-tame branch of the G2' working
   decomposition (value escape riding supercritical carries).
-  Inputs below marked "registry row" are quoted at the source
-  registry's recorded standing (plain text, not refiled in this
-  corpus). (DICHOTOMY, on the carrier L396): a hypothetical
-  divergent T-orbit realizing the CARRY face has orbit depths
-  either bounded by some D (SAT branch) or unbounded (DEEP branch)
-  -- exhaustive by logic, with the carrier's forced structure
+  Inputs below marked "recorded" are author-recorded premises
+  quoted at that standing (plain text, with no claim card of their
+  own in this corpus). (DICHOTOMY, on the carrier L396): a
+  hypothetical divergent T-orbit realizing the CARRY face has orbit
+  depths either bounded by some D (SAT branch) or unbounded (DEEP
+  branch) -- exhaustive by logic, with the carrier's forced structure
   ((F1) ramp density, (F2) the deep-entry floor) riding L396 at
-  its recorded standing. (SAT): bounded depth forces Kummer-gauge
-  Cesaro saturation (registry row L397), the occupancy split --
+  its filed standing. (SAT): bounded depth forces Kummer-gauge
+  Cesaro saturation (recorded), the occupancy split --
   (B+1)-bonacci-thin occupation vs the deep-run spray stratum DRS
-  (registry row L398) -- and the death of positionally saturated
-  stretches at four triplings (row L397's DFA theorem); and no
-  ledger-only, mean-drift, count-level, pd-anchored, or window
-  instrument closes the branch (row L397's no-gos plus row L395's
-  CARRY window trilemma: the zero-entropy collapse is refuted
+  (recorded) -- and the death of positionally saturated stretches
+  at four triplings (the recorded saturation ledger's DFA theorem);
+  and no ledger-only, mean-drift, count-level, pd-anchored, or
+  window instrument closes the branch (the saturation ledger's
+  recorded no-gos plus the recorded CARRY window trilemma: the
+  zero-entropy collapse is refuted
   constructively at h_inf = 1.5056439 bits/step; the pin-ceiling
   lemma prices every union of odd classes mod 2^l at crossover
   deficit exactly log2 3 - 3/2 = 0.0849625... bits/step; and the +1's
@@ -34,26 +35,28 @@ statement: |
   suffix composition of L343 does NOT transfer to this face).
   Residual exactly: G1 (Cesaro-to-positive-density), the G2/SEAM
   gap, and price(DRS). (DEEP): the residual is the deep-funnel
-  object (L418), reached from three independent directions (row
-  L399's depth-mantissa expulsion into equal-depth
-  mantissa-agreement schedules; row L402's coset-typed canonical
-  coherence; row L400's single inequality, depth-a hit density
+  object (L418), reached from three independent directions (the
+  recorded depth-mantissa expulsion into equal-depth
+  mantissa-agreement schedules; L402's coset-typed canonical
+  coherence; the recorded single inequality, depth-a hit density
   1/(a+1) against 3/(5a^3)), with the aperiodic design space below
   complexity slope 1.7095 killed, every Baker/EIM ride-termination
   route fenced (lambda >= 1), and every Fourier/moment/completion
-  route priced closed (row L404, exact at every 3-adic scale) --
-  residual exactly ONE coset-coherence inequality: the windowed
-  coset-minimum bound (L419's missing object). (REDUCTION):
-  kill(CARRY) therefore reduces to exactly four named gaps -- G1,
-  G2/SEAM, price(DRS), and the coset-coherence inequality -- every
-  other known instrument class closed at the source rows' recorded
-  tier. A target map, NOT a kill. (DESIGN LAW): a SAT-side kill
-  must consume the v_2(x+1) toll distributionally; a DEEP-side
-  kill must read the x2-x3 coset datum. (RIDER): registry id L401
-  remains BLOCKED in the source registry, so the DEEP residual is
-  quoted as the v3 object plus repair-named bookkeeping and no
-  consumer may spend the certified margin.  Registry id L403's
-  repaired wording stands in this corpus as
+  route priced closed (the recorded kernel pricing, exact at every
+  3-adic scale) -- residual exactly ONE coset-coherence inequality:
+  the windowed coset-minimum bound (L419's missing object).
+  (REDUCTION): kill(CARRY) therefore reduces to exactly four named
+  gaps -- G1, G2/SEAM, price(DRS), and the coset-coherence
+  inequality -- every other known instrument class closed at the
+  recorded inputs' author-recorded standing. A target map, NOT a
+  kill. (DESIGN LAW): a SAT-side kill must consume the v_2(x+1)
+  toll distributionally; a DEEP-side kill must read the x2-x3 coset
+  datum. (RIDER): the NR+/NR- closure attempt behind the certified
+  margin is refuted as worded and no repaired wording of it is
+  recorded in this corpus, so the DEEP residual is quoted as the v3
+  object plus repair-named bookkeeping and no consumer may spend
+  the certified margin.  The pointwise strata floors' repaired
+  wording stands in this corpus as
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
   but only at the narrowed scope of L548's F1 leg: on f=1 it
   identifies the kernel-pointwise object with a coset-segment
@@ -63,8 +66,8 @@ statement: |
   For \(k_1\ge1\), \(3^{2k_1}\) is never of the form
   \(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
   \(\langle2\rangle\).  Thus the funnel weld to L419 remains
-  citable only as residual NAMING under L548, and L401's margin
-  quarantine remains in force.  Discharge requires a
+  citable only as residual NAMING under L548, and the
+  certified-margin quarantine remains in force.  Discharge requires a
   conductor-transport step from \(3^{2k_1}\) or an index-3 descent
   from \(\langle8\rangle\) to \(\langle2\rangle\), landed as its
   own claim — neither exists in this corpus.
@@ -79,15 +82,16 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g2_divergence/L417_carry_four_gap_reduction
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L417_carry_four_gap_reduction/_refutation|_refutation]]: Refutation of L417 as written: the proposition's registry
-predicate is false in the live tree; L566 is the qualified successor.
+[[theory/g2_divergence/L417_carry_four_gap_reduction/_refutation|_refutation]]: Refutation of L417 as written: the proposition's bookkeeping predicate
+(that its composed inputs are not filed as claims here) is false in
+the live tree; L566 is the qualified successor.
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/evidence/_index|evidence/]]: The reduction's own arithmetic displays verified exactly: the
 pin-ceiling crossover deficit's sign (9 > 8) and its displayed
@@ -97,11 +101,28 @@ hypotheses, not re-derived. Exit 0 = green (~2 s).
 
 ***
 
-**Current standing.** **REFUTED AS WRITTEN.** The statement says that the registry-row inputs are “not refiled in this corpus,” including source ids L395/L397/L398/L399/L400/L404.
-The live counter-rows are source id L395 -> [[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]], source id L397 -> [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]], source id L398 -> [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]], source id L399 -> [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]], source id L400 -> [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], source id L404 -> [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]. The bookkeeping predicate, not the
-mathematical core, is what fails. The corrected whole proposition is
+**Current standing.** **REFUTED AS WRITTEN.** The statement says that the
+inputs it marks "recorded" have no claim card of their own in this corpus,
+including the CARRY window trilemma, the saturation ledger, the occupancy
+split, the depth-mantissa factorization, the single inequality, and the kernel
+pricing. The live counter-rows are
+[[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]] (the window
+trilemma), [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]]
+(the saturation ledger and DFA),
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] (the
+occupancy split),
+[[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]] (the
+depth-mantissa factorization),
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]] (the
+single inequality), and
+[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] (the
+kernel aggregate and pricing). The bookkeeping predicate, not the mathematical
+core, is what fails. The corrected whole proposition is
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]], author-recorded at tier 0;
-no source-registry grade transfers.
+no standing transfers from the quoted inputs. The statement text was reworded
+to remove predecessor identifiers and stale standing glosses; its mathematical
+content is unchanged; there is no verification record to update because the
+claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
@@ -116,8 +137,8 @@ reduction's four named gaps as doors: the Cesaro-to-positive-density upgrade
 [[theory/g2_divergence/L417_carry_four_gap_reduction/evidence/_index|evidence/]]: The
 reduction's own arithmetic displays verified exactly: the pin-ceiling crossover
 deficit's sign (9 > 8) and its displayed 7-place truncation of log2 3 - 3/2, by
-integer power certificates; the quoted registry constants are named hypotheses,
-not re-derived. Exit 0 = green (~2 s).
+integer power certificates; the quoted constants are named hypotheses, not
+re-derived. Exit 0 = green (~2 s).
 
 [[research/g2_divergence/carry_four_gap_reduction_l417/leads/_index|leads/]]: The claim's lead folder: durable graded observations on the
 carry-face reduction -- the undecidability compass pricing where
@@ -138,8 +159,8 @@ one directory per idea.
 **Significance.** This is the CARRY face's first named reduction:
 it converts "kill(CARRY)" from an unstructured target into a map
 with exactly four named gaps, every other known instrument class
-fenced by theorem or priced closure at the source registry's
-recorded tier. The dichotomy rides the carrier
+fenced by theorem or priced closure at the quoted inputs'
+author-recorded standing. The dichotomy rides the carrier
 [[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]]; the
 DEEP branch's residual is the funnel object
 [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]],
@@ -156,27 +177,27 @@ exactly four named gaps, every other instrument class fenced or
 priced]].
 
 **Original recorded standing (retained as artifact).** Recorded by its
-author; tier 0. The reduction composes source-registry rows (id
-L402 filed as [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]];
-ids L395/L397/L398/L399/L400/L404 at their recorded tier, on the
-tier-0 carrier whose in-tree form is
-[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]]) --
-none of those rows are refiled in this corpus, so the claim's
-warrant lives OUTSIDE the tree, and the composition
+author; tier 0. The reduction composes the arrival lock
+([[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]], filed)
+with the window trilemma, saturation ledger, occupancy split,
+depth-mantissa factorization, single inequality, and kernel pricing
+at author-recorded standing, on the tier-0 carrier
+[[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]] --
+none of those recorded inputs has a claim card of its own in this
+corpus, so no proof of them is filed here, and the composition
 itself (the branch bookkeeping) has had no independent adversarial
-pass. Two of the composed rows were refuted as worded in the
-earlier record. Registry id L401 remains BLOCKED there, so its
-certified margin remains quarantined and the DEEP residual stays
-v3 plus repair-named bookkeeping. Registry id L403's repaired
-wording stands as
+pass. Two of the composed inputs were refuted as worded. The
+NR+/NR- closure attempt has no repaired wording recorded here, so
+its certified margin remains quarantined and the DEEP residual
+stays v3 plus repair-named bookkeeping. The pointwise strata floors'
+repaired wording stands as
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
 but L548's own-conductor F1 leg supplies no lower bound and the
 funnel weld to L419 remains citable only as residual NAMING: for
 \(k_1\ge1\), \(3^{2k_1}\) is never of the form
 \(|2^A-3^K|\), and \(\langle8\rangle\) has index 3 in
 \(\langle2\rangle\). The four residuals are open mathematics; the DRS
-stratum and the G2/SEAM gap had no owner row even in the source
-registry.
+stratum and the G2/SEAM gap have never had an owner claim.
 
 **The four gaps are this claim's doors.**
 [[research/g2_divergence/carry_four_gap_reduction_l417/doors/cesaro_positive_density/_index|cesaro_positive_density]]
@@ -191,20 +212,20 @@ registry.
 
 **How to verify.** The claim's warrant is compositional: the
 dichotomy rides L396, and every SAT/DEEP clause is a quotation
-from a named registry row at its recorded standing — a machine leg
-cannot add content to a quotation. What the page CAN check it
+of a named recorded input at author-recorded standing — a machine
+leg cannot add content to a quotation. What the page CAN check it
 does: `evidence/main.py` certifies the statement's own arithmetic
 displays in exact integer arithmetic (the crossover-deficit
 truncation log2 3 - 3/2 = 0.0849625..., and its sign 9 > 8), with
-the quoted registry constants (h_inf = 1.5056439, the complexity
-slope 1.7095) disclosed as named hypotheses it does not re-derive.
+the quoted constants (h_inf = 1.5056439, the complexity slope
+1.7095) disclosed as named hypotheses it does not re-derive.
 The reader's checklist for the composition itself: (1) every
-clause marked "registry row" names its id and asserts recorded
-standing, never fresh proof; (2) the residual list — G1, G2/SEAM,
-price(DRS), the coset-coherence inequality — matches the four
-doors one-for-one; (3) the RIDER separates registry id L401's
-BLOCKED repair and certified-margin quarantine from registry id
-L403's narrowed re-mint
+clause marked "recorded" names its input and asserts
+author-recorded standing, never fresh proof; (2) the residual list
+— G1, G2/SEAM, price(DRS), the coset-coherence inequality —
+matches the four doors one-for-one; (3) the RIDER separates the
+NR+/NR- closure attempt's owed repair and certified-margin
+quarantine from the pointwise strata floors' narrowed re-mint
 ([[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]):
 the latter proves only L548's own-conductor F1 leg, so the
 funnel weld to L419 remains residual NAMING unless a
@@ -220,8 +241,8 @@ setting, consumed as definitions.
 **What this claim does NOT assert.** No branch is killed: the
 reduction is a target map. Nothing here touches kill(DIV) or the
 G2' sufficiency rider (G2' <=> kill(DIV) AND kill(CARRY) remains
-working advice, not a theorem). No claim is made that the source
-rows' certificates transfer to this corpus without
+working advice, not a theorem). No claim is made that the recorded
+inputs' certificates carry any standing here without
 re-verification; L548's own-conductor identity is not spent as a
 funnel weld to L419 and remains residual NAMING here
 ([[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]);
@@ -230,15 +251,17 @@ remain owed a fresh pass (the carrier's own door).
 
 ## Original roadmap (retained as artifact)
 
-- [ ] The composed rows (registry ids L395, L397, L398, L399,
-  L400, L404) are not refiled in this corpus
+- [ ] The composed recorded inputs (the window trilemma, saturation
+  ledger, occupancy split, depth-mantissa factorization, single
+  inequality, and kernel pricing) have no claim card of their own in
+  this corpus
   ([[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]] is filed), and
   the composition's branch bookkeeping has had no independent
   adversarial pass.
-- [ ] The RIDER stands: registry id L401 remains BLOCKED in the source
-  registry, so the DEEP residual stays v3 plus repair-named
-  bookkeeping and no consumer may spend the certified margin.
-  Registry id L403's repaired wording is filed as
+- [ ] The RIDER stands: the NR+/NR- closure attempt has no repaired
+  wording recorded here, so the DEEP residual stays v3 plus
+  repair-named bookkeeping and no consumer may spend the certified
+  margin. The pointwise strata floors' repaired wording is filed as
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]],
   but its N3 obstruction leaves the funnel weld to L419 citable only
   as residual NAMING until a conductor-transport or index-3 descent
@@ -264,12 +287,12 @@ remain owed a fresh pass (the carrier's own door).
    positive density under the design law (consume the v_2(x+1)
    toll distributionally).
 4. seam_gap -- the least-structured gap; it first needs an owner
-   statement, having had no owner row even in the source registry.
+   statement, having never had an owner claim.
 
 
 ## Roadmap
 
-Closed -- the false registry predicate is refuted above. The corrected
+Closed -- the false bookkeeping predicate is refuted above. The corrected
 proposition and live work are carried by
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
 

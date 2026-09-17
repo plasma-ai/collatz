@@ -28,7 +28,8 @@ the DEEP residual, fix WHAT must be bounded. Clause readings
   theorem forcing any windowed minimum to grow is the named target.
 - L417's (DEEP) clause states the residual as ONE coset-coherence
   inequality with no per-conductor universal quantifier in the clause
-  text; the quantification lives in unfiled source rows.
+  text; the tier-0 filings L543--L545 preserve the quoted clauses but
+  do not supply that missing consumer quantifier.
 - [[theory/g2_divergence/L418_deep_funnel_identification/_index|L418]]'s
   per-depth deficit (hit density 1/(a+1) against available mass
   3/(5a^3), margin already an order of magnitude at small depth) is
@@ -75,8 +76,9 @@ coset.
 - Q2 (all but finitely many rungs, with controlled exceptional slack) needs a
   hit-allocation lemma: a DEEP orbit cannot place all forced depth-\(a\) hits on
   exceptional rungs.  The lemma is stateable now, but its hypotheses depend on
-  the unfiled depth-mantissa and single-inequality source rows (registry L399
-  and L400), so it is not certifiable here.
+  the depth-mantissa factorization and the single-inequality form, filed only
+  at tier 0 as L543 and L544, with L544's margin fenced by its rider (e), so
+  it is not certifiable here.
 - Q3 needs the quantifier order
   \[
   \exists a\ge a_0\ \forall\hbox{ DEEP orbits }\mathcal O:
@@ -84,8 +86,8 @@ coset.
   \]
   where \(m_{W_a}\) denotes the relevant offset-windowed minimum, with
   constants independent of \(\mathcal O\).  Turning that statement into the
-  quoted density contradiction needs the blocked-margin repair (registry L401)
-  and the funnel identity weld.  L548 supplies only the \(f=1\)
+  quoted density contradiction needs the margin repair that L544(e)'s rider
+  awaits and the funnel identity weld.  L548 supplies only the \(f=1\)
   own-conductor identity at \(3^{2k_1}\), not transport to L419's
   \(D=|2^A-3^K|\) family; the missing bridge is a conductor-transport claim or
   an index-3 descent from \(\langle8\rangle\) to
@@ -108,15 +110,15 @@ part of this statement work spends those assertions.
 **Posed sub-problem.** Write the
 funnel-consumption lemma as statement work: the exact quantifier
 (Q1/Q2/Q3) each consumer clause needs, the dependency map onto the
-unfiled rows it rides, and the RIDER boundary -- what is stateable
+tier-0 filings it rides, and the RIDER boundary -- what is stateable
 now versus certifiable only after the re-mints. This is
 statement-design on the seam the scope-fence door already flags
 (full-period versus windowed), not new mathematics, and it changes
 the required theorem's strength class before any bound attempt is
 made. The determination above delivers this statement work at consumer
 granularity; what remains of the sub-problem is the certification half the
-RIDER blocks -- the unfiled source rows (registry L399, L400), the
-quarantined margin (registry L401), and the conductor-transport/index-descent
+RIDER blocks -- the tier-0 filings L543 and L544, the margin L544(e)
+quarantines, and the conductor-transport/index-descent
 weld -- none of it dischargeable by further statement work here.
 
 **Sign-site.** The transported conductor/coset is the \(+1\)'s

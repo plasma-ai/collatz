@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:54:06Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors
@@ -25,13 +25,13 @@ wall thins -- order-pure data is already sign-variant there. The
 per-q dichotomy is stated and exact; the general-q theorem with its
 own exhibits and consumers is unbuilt.
 
-[[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel_k_program/]]: Dormant door recording the earlier 3-adic kernel (K) results at their
-recorded standing: mirror slack calculus (L339), exact aggregate (L404),
-pointwise strata floors (L403, refuted-as-worded), census certificates
-(L405). The calculus and census cores refile as L563/L564; L404 as L545;
-L403 repaired narrowly as L548 -- L548 tier 1, rest tier 0, importing no
-source standing and supplying no windowed coset-minimum lower bound. SBC
-and NK stay source-only leads; the pointwise gap is the residual.
+[[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel_k_program/]]: Dormant door recording the 3-adic kernel (K) results at their recorded
+standing: the mirror slack calculus (filed as L563), the exact aggregate
+(L545), the pointwise strata floors (refuted as worded; repaired narrowly
+as L548), and the census certificates (L564) -- L548 tier 1, the rest
+tier 0, importing no outside standing and supplying no windowed
+coset-minimum lower bound. SBC and NK's departure-chain semantics stay
+uncarded leads; the pointwise gap is the residual.
 
 ***
 

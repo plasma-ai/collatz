@@ -94,8 +94,8 @@ of any claim downstream. Composed through that hinge:
 
 - LINK 4 (L543, L199, L118, L10). The same L199 re-read re-bases
   [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543's clauses
-  (d)/(e) — Syracuse-word realizer classes, tier 0 with warrant outside the
-  tree at source registry row L399]] through the word dictionary
+  (d)/(e) — Syracuse-word realizer classes, tier 0 with their warrant
+  outside this tree]] through the word dictionary
   (E, l) = (k, d) that L543's own cross-area alias and first roadmap move
   name — with
   [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a'), the same

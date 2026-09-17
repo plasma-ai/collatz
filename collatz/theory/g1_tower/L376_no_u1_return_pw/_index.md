@@ -160,10 +160,6 @@ claim as the gate leg of the return-side collapse: the fenced PW
 price every u = 1 mantissa return pays, joined downstream by the
 residual collapse and the sqrt-height cost law]].
 
-**Provenance note.** The old corpus's registry row L364 (theorem
-no-u1-return-pw, the fenced-Roth splice form) is absorbed by this
-page's content; the old id is retired, not refiled.
-
 ## Roadmap
 
 - [x] Proved (tier 1): clause (a) elementary end-to-end below the

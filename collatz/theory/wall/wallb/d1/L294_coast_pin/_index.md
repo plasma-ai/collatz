@@ -204,11 +204,6 @@ classification datum under its convergent-data fence. The open face is
 the door: bounded-storage coasting, the (III) residual that CP4 leaves
 standing and the chain's later rounds narrow.
 
-**Provenance note.** The old corpus's registry row L319 (the coast
-exit-face collapse at the first pd time) is absorbed by this page's
-content; by recorded decision the old id was not refiled as a row of
-its own.
-
 ## Roadmap
 
 - [x] Proved as stated: the two-sided cone CP0, the coast pin CP1
@@ -222,8 +217,7 @@ its own.
   the statement.
 - [x] Deep coasting is self-defeating (deep chains mirror deep
   arrivals into the score horn), so the coast horn narrows to the
-  flat face; the old-corpus row L319 is absorbed here by recorded
-  decision.
+  flat face.
 - [ ] Bounded-storage coasting —
   [[research/wall/wallb/d1/coast_pin_l294/doors/bounded_storage_coasting/_index|bounded_storage_coasting]]:
   CP4's residual (III), open; (III) does not bound the chain ENTRY depth, so any

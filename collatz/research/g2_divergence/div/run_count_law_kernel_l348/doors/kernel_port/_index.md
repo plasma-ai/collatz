@@ -47,9 +47,9 @@ evidence suite alone. The same door exists on
 (its Theorem F artifact, same workspace provenance class); a single
 port would clear both.
 
-The port's payoff is larger than this claim alone: the source
-registry records a downstream workspace-kernel stack (id L392,
-recorded standing, same provenance class) built OVER this artifact's
+The port's payoff is larger than this claim alone: a downstream
+kernel stack (recorded standing, same provenance class, no card
+here) was built OVER this artifact's
 staged bytes -- the dwell-cap theorem
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]
 formalized by consuming run_count_card with no counting mathematics

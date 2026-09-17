@@ -61,18 +61,22 @@ contraction question FIRST -- it is cheap, and an exactly
 multiplicative pair count kills the door back into the counting
 ceiling.
 
-**Recorded frontier (qualified live map).** Three source rows now
-stand as separate tier-0 filings and are consumed only at their own tier:
-L382 -> [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
-L383 -> [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], and
-L390 -> [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]. Their
-source-registry standings do not transfer. Source ids L384 and L389 remain
-source-only at recorded standing. The live L537 wedge kill caps lifetime
-corridor down-window counts at
+**Recorded frontier (qualified live map).** Three results stand as
+separate tier-0 filings and are consumed only at their own tier: the
+corridor middle-band wedge kill
+[[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
+the far-band window cap
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], and the
+chain-suffix visit cap
+[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]. No outside
+standing transfers to them. Two companion observations named below have
+no card here and stand author-recorded only. The live L537 wedge kill
+caps lifetime corridor down-window counts at
 2^{0.94996 j + O(log j)} <= 2^j/j^4, reducing the spray residual to the
 far band alone; the live L538 far-band cap has shape ~2^{0.9502 j}
-(source-only companion L384 records that the supply deficit is exponential,
-not polynomial -- the cap is near-sharp); live L539 is the chain-suffix
+(an author-recorded companion observation, uncarded here, has the supply
+deficit exponential rather than polynomial -- the cap is near-sharp); live
+L539 is the chain-suffix
 visit-cap that RAN this door's probe with the smallest import cone in the program (the
 run-mass identity of L330 plus a single corollary of the sibling
 claim
@@ -80,8 +84,9 @@ claim
 now filed), closing the short-gap
 spray channel at 2^{0.9501 j + o(j)} while proving the O(j)-strength
 cross-run counting transplant impossible (any contraction won here
-is necessarily weaker than the in-run law); and a same-word cap
-(source-only L389) killing the pattern-locked zero-switching-entropy stratum
+is necessarily weaker than the in-run law); and an author-recorded
+same-word cap (uncarded here) killing the pattern-locked
+zero-switching-entropy stratum
 pointwise and j-free, leaving the switching entropy of the
 window-word stream as that route's named residual. Composed, these
 make the spray kill candidate-complete at recorded standing --

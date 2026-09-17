@@ -187,10 +187,6 @@ claim as the depth side's identity theorem: what depth production is
 cycles face rides, and the first cycles-side consumption of the
 depth law]].
 
-**Provenance note.** The old corpus's registry row L365 (fenced
-cascade-death with the corrected fence constant) is absorbed by this
-page's content; the old id is retired, not refiled.
-
 ## Roadmap
 
 - [x] Proved (tier 1): THEOREM U with the factor window and equality

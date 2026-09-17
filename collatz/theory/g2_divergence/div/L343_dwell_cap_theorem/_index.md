@@ -153,20 +153,20 @@ infinite branch of (a) is precisely a nontrivial in-block cycle,
 which for the charter map on positives is the cycle face's
 territory. Known scope pins, recorded honestly: the cap is
 in-block; its O(j)-strength CROSS-RUN transplant (a chain analog
-across same-block runs) is obstructed in the earlier record's later
-motion (registry row L390's Theorem B, plain text -- not filed in
-this corpus), so consumers attacking the spray residual should not
-assume a suffix-composition shortcut across runs. The twin-verbatim
-transposition ("same proof, sign flipped, for 3n-1") is NOT part of
-this claim and was refuted as a proof claim: the twin's block
-circle map is 2-to-1 on an overlap window of width exactly 1/4 at
-every j, so the transposed injectivity lemma fails. The twin cap
-itself nevertheless holds at FULL strength -- the same
-2 L*(j) - 1, every j >= 2, with the inhabited periodic branch
-({5, 7} in B_2) -- proved by replacing the failed injectivity with
-a chain-avoidance lemma (the backward chain of the twin cut stays
-outside the fold window through law depth, at a Diophantine
-price):
+across same-block runs) is obstructed by the cross-run clause of
+[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]]
+(at that claim's recorded standing), so consumers attacking the
+spray residual should not assume a suffix-composition shortcut
+across runs. The twin-verbatim transposition ("same proof, sign
+flipped, for 3n-1") is NOT part of this claim and was refuted as a
+proof claim: the twin's block circle map is 2-to-1 on an overlap
+window of width exactly 1/4 at every j, so the transposed
+injectivity lemma fails. The twin cap itself nevertheless holds at
+FULL strength -- the same 2 L*(j) - 1, every j >= 2, with the
+inhabited periodic branch ({5, 7} in B_2) -- proved by replacing
+the failed injectivity with a chain-avoidance lemma (the backward
+chain of the twin cut stays outside the fold window through law
+depth, at a Diophantine price):
 [[theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413]] carries the
 restored twin instrument and its exact sign geometry. The cap's
 constant is not

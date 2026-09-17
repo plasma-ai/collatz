@@ -361,5 +361,5 @@ the strip-slice kill instrument at the corner cell on
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (one number, three roles); its
 ledger-instrument role for deficit accounting lives on
 [[theory/g0_cycles/L531_deficit_ledger_trichotomy/_index|L531]], the fresh mint of
-the surviving deficit arithmetic after the L373 deficit row was
-refuted as worded.
+the surviving deficit arithmetic after the earlier deficit ledger's
+uniform-kill compression was refuted as worded.

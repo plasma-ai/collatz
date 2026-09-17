@@ -168,10 +168,10 @@ per-step ledger (W2) are
 lemmas OL1/OL7 are the same lane's committed alternation dichotomy;
 the base objects at the proof layer — D3's attained max, the pd
 predicate, and the potential Phi(x) = x^24 2^{5 D3(x)} — are consumed
-as defined objects: their source row was a pointer to a proof
-artifact, ruled out of refiling on format grounds, and a kernel
-warrant for these objects, when one lands, flows through the corpus
-audit manifest, never through that row id. From
+as defined objects from the amortization interface shell, which has
+no claim of its own: its content is a pointer to a proof artifact,
+not a stated proposition; a kernel warrant for these objects, when
+one lands, flows through the corpus audit manifest. From
 [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] this claim consumes
 RL1, RL-defer, the N1-N3 certificates with K_up and the wall, and
 RL3a as the cap face. Phi-comparisons are exact integer comparisons
@@ -212,17 +212,17 @@ this row is the strongest consumption trigger on record for that
 rule. The frozen compressed
 statement line carried only the L265 edge plus the domain; the
 dependency set above is rebuilt from the verification record's
-itemized upstream reads (L304, L241, L29(1), L267 — cited bare;
-L267 is the unfiled shell pointer-row, see conventions above — with
-L304's mitigation provenance recorded on L265). The
-sibling construction-lane artifact this row consumes as data displays
-"13 checks" in its own banner; a recorded recount fixed the
-executed count at 16 strict-PASS legs, exit 0 — the corrected count
-is primary, no verdict was scoped by the display. The machine leg is
-restated by content and re-homed into this folder, self-contained per
-the area's evidence law. The open face is a door: the dip ledger
-itself (frequency via anchor-density control), the named residual
-this round defines and does not claim.
+itemized upstream reads (L304, L241, L29(1), cited bare, and the
+amortization interface shell — which has no claim of its own, see the
+conventions above — with L304's mitigation provenance recorded on
+L265). The sibling construction-lane artifact this row consumes as
+data displays "13 checks" in its own banner; a recorded recount fixed
+the executed count at 16 strict-PASS legs, exit 0 — the corrected
+count is primary, no verdict was scoped by the display. The machine
+leg is restated by content and re-homed into this folder,
+self-contained per the area's evidence law. The open face is a door:
+the dip ledger itself (frequency via anchor-density control), the
+named residual this round defines and does not claim.
 
 ## Roadmap
 

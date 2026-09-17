@@ -123,7 +123,9 @@ upgrade; the fifth-route survival is the re-verification's finding,
 citable as the report's, never a tier. Open acts: the size-law
 addendum is FILED against the repaired statement
 (size_law_addendum.md beside the proof, candidate tier 0); its batch
-non-author audit returned refuted-as-stated (frozen pin 5204a79c — see
+non-author audit returned refuted-as-stated (frozen pin 5204a79c; its
+harness is retained at `evidence/verify/size_law_addendum_audit/` and
+reruns green — see
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:
 the undefined F-cap inventory and the inadmissible L618(ii) consumption
 decide, with the two-sided size law and all 135 exact rows surviving by

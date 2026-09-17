@@ -34,10 +34,10 @@ statement: |
   (charges (1,1); per-d' 149 -> 8, 991 -> 32, q -> 27102),
   T(1) = 152482, T(-3) = 30101, T(3) = 30618, T(-9) = 27900,
   T(9) = 26952, T(-13/3) = 35461 (charges (13,3)).
-  The old estate row's other half — the word-sum floor with its
-  equality case — is not carried here: it is subsumed cell-generically
-  by L371 (ii)/(v), recorded at RC-0's (U3) clause. [map: exact
-  (3x+d)-type chains at the corner cell]
+  The word-sum floor with its equality case is not part of this
+  claim: it is subsumed cell-generically by L371 (ii)/(v), recorded
+  at RC-0's (U3) clause. [map: exact (3x+d)-type chains at the
+  corner cell]
 status: proved
 tier: 0
 depends_on: []
@@ -82,10 +82,10 @@ The d' = 149 entry of the (1,1) census — one cyclic orbit counted at
 its 8 balanced cuts — is the census reading of an honest 3x+149
 cycle living inside the corner cell's doubled determinant.
 
-**What the id carries — and what it does not.** The old row
-under this id packaged the census identity with the m = 92 word-sum
-floor. The floor half is not restated here: with its equality case
-it is the two-word spectrum of
+**What the claim carries — and what it does not.** The m = 92
+word-sum floor that sits beside the census identity at this cell is
+not part of this claim. With its equality case it is the two-word
+spectrum of
 [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (ii), refined per block
 count by L371 (v), and that subsumption is recorded at the (U3)
 clause of [[theory/g0_cycles/L367_rc0_statement/_index|RC-0]]. This claim
@@ -109,7 +109,10 @@ cut, and sign structure. ~5 s quick, ~30 s full.
 
 **Standing.** Recorded by its author (tier 0): proof self-contained
 in [_proof.md](_proof.md), evidence green in both modes, awaiting an
-independent adversarial pass.
+independent adversarial pass. The statement text was reworded to
+remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged (the text before rewording is at
+revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the census half of a split RC-0 row: spectral pair
@@ -123,8 +126,8 @@ closed two-charge chains at the doubled cell]].
 - [x] Evidence green in both modes: all seven T values of record,
   the bijection at three charges, exhaustive scan-vs-image equality
   at the toy cells, the load-bearing balanced cut.
-- [x] The old row's word-sum floor is subsumed by L371
-  (ii)/(v) and recorded at RC-0's (U3) clause — not carried here.
+- [x] The m = 92 word-sum floor is subsumed by L371 (ii)/(v) and
+  recorded at RC-0's (U3) clause — not carried here.
 - [ ] Independent fresh-context adversarial verification (tier
   0 -> 1).
 

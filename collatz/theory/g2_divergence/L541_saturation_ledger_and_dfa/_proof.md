@@ -14,9 +14,9 @@ updated: 2026-07-26T00:00:00Z
 
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|..]]
 
-Only clause (e) is proved here. Clauses (a)--(d) are relocated from registry row
-L397 at recorded standing and carry the external warrant the claim's standing
-paragraph discloses; this page adds nothing to them.
+Only clause (e) is proved here. Clauses (a)--(d) are relocated at recorded
+standing and carry the external warrant the claim's standing paragraph
+discloses; this page adds nothing to them.
 
 Notation as in the statement: for odd \(x\), \(L(x)\) is the binary length,
 \(s_2(x)\) the binary digit sum, \(Z(x)=L(x)-s_2(x)\) the number of binary

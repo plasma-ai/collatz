@@ -40,9 +40,9 @@ this pin. The frozen independent reconstruction remains separate, with its
 historical inputs and rerun procedure recorded in its
 [README](windowed_table_independent/README.md).
 
-Source registry id L404 now exists separately as the tier-0 filing L545,
-which this script does not re-prove or enlarge. The remaining composed
-clauses -- the residual-geometry reduction, the transport law, the
+The kernel exact aggregate and pricing law is filed separately as the tier-0
+claim L545, which this script does not re-prove or enlarge. The remaining
+composed clauses -- the residual-geometry reduction, the transport law, the
 nine-rung minima, and every windowed constant -- stay at recorded standing; their owed
 verifications are the claim's doors, and this leg is NOT a
 substitute for the windowed-table pass.

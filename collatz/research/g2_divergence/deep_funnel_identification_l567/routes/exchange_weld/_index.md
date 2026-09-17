@@ -79,7 +79,7 @@ pass owed).
 non-degenerate stratum: L566's DEEP residual, the kernel-pointwise gap, and
 L568's family become one object with an exact multiplier — a single
 windowed coset lower bound at the center gate transfers to the kernel
-program through the identity. The L401 margin
+program through the identity. L544(e)'s margin
 quarantine is untouched and stands.
 
 **Posed sub-problem.** Mint the suffix-tail exchange claim (five clauses,

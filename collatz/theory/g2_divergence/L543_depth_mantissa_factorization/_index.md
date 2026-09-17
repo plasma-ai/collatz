@@ -42,22 +42,22 @@ statement: |
   satisfy S^r(x)=c (mod 2^l) are precisely the positive members of
   one residue class modulo 2^{E+l}.  In particular the exact-word
   realizers form one class modulo 2^{E+1}, and hence occupy one
-  class modulo 2^E.  This is the self-contained recovery of source
-  registry row L399's phrase "scale-l realizers occupy one class
-  mod 2^{E+l}"; it does not assert the false strengthening that the
-  exact-word realizers fill an entire class modulo 2^E.
+  class modulo 2^E.  This is the self-contained recovery of the
+  recorded phrase "scale-l realizers occupy one class mod 2^{E+l}";
+  it does not assert the false strengthening that the exact-word
+  realizers fill an entire class modulo 2^E.
   (e) REALIZER SUPPLY PER BLOCK.  Fix a word (v_1,...,v_r) of
   positive Syracuse letters with budget E=sum_i v_i, a scale
   l>=1, and an odd residue c modulo 2^l.  Then the number of odd
   starts x in B_j that realize this exact word and satisfy
   S^r(x)=c (mod 2^l) is at most max(1, 2^{j-E-l}); in particular
   B_j holds at most ONE such start as soon as E+l>=j.  This is the
-  quantitative realizer-supply reading of source registry row
-  L399's phrase "supply is dead at l >= j": since E>=1 for every
-  nonempty word, l>=j already forces E+l>j, so the pinned demand
-  has at most one realizer per block.
-  The source row's additional germ-schedule bookkeeping is quoted
-  only at its recorded standing and is not enlarged here.
+  quantitative realizer-supply reading of the recorded phrase
+  "supply is dead at l >= j": since E>=1 for every nonempty word,
+  l>=j already forces E+l>j, so the pinned demand has at most one
+  realizer per block.
+  The recorded germ-schedule bookkeeping beyond these clauses is
+  quoted only at author-recorded standing and is not enlarged here.
   [map: shortcut T on the plus lane and its Syracuse odd-point
   return S; depth and mantissa are the x+1 conventions of L336]
 status: proved
@@ -132,7 +132,7 @@ vacuous.
 **Off-by-one fence.** Exact-word realization is not generally an entire class
 modulo \(2^E\).  For the one-letter word \((1)\), \(x=1\) and \(x=3\) agree
 modulo \(2\), but their first Syracuse letters are respectively \(2\) and
-\(1\).  The source quotation says “occupy,” which is the true containment;
+\(1\).  The quoted phrase says “occupy,” which is the true containment;
 the exact equality uses \(2^{E+1}\).  The evidence leg keeps this example as
 a negative control rather than silently adopting the stronger wording.
 
@@ -154,8 +154,9 @@ realization clause on C-words is
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 1):
 each admissible finite C-prefix is realized by exactly one residue class
 mod 2^t]].  The navigation point: re-basing (d)/(e) on the in-tree tier-1
-bijection would remove this card's outside-tree warrant from the supply
-chain feeding L566's DEEP branch and L567's witness (i), and would import
+bijection would replace this card's quoted, author-recorded link in the supply
+chain feeding L566's DEEP branch and L567's witness (i) with a tier-1 filed
+one, and would import
 L199's class-forced-versus-sporadic vocabulary, exactly the fence a DEEP
 consumer needs when it prices sporadic realizers.  Aliasing asserts
 navigation, never standing; nothing here lifts this claim above tier 0.
@@ -167,17 +168,20 @@ letter \(3x+1\).  No sign-blind valuation of \(x\) is substituted for either
 datum.
 
 **Standing and provenance.** Recorded by its author; tier 0.  The proposition
-was extracted from source registry row L399 as quoted by L566 and L567; that
-source row's independent standing is not carried into this corpus, so the
-claim's warrant lives OUTSIDE the tree.  The filing relocates the statement,
-never that warrant.  Clauses (a)--(e) are also re-derived above and their
-finite shadows are recomputed by `evidence/main.py`; this does not promote the
-claim or verify the source row's wider schedule bookkeeping.  The depth and
+is quoted from L566 and L567, which record the depth-mantissa factorization at
+author-recorded standing; no independent standing attaches to it in this
+corpus.  The card records the statement at that standing.  Clauses (a)--(e)
+are also re-derived above and their finite shadows are recomputed by
+`evidence/main.py`; this does not promote the claim or verify the wider
+recorded schedule bookkeeping.  The depth and
 mantissa convention is consumed from
 [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]], which
 stands at tier 0.  The parity-word reading in clause (a) is consumed from
 L135, which stands at tier 1; citing it does not lift this claim above
-tier 0.
+tier 0.  The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is unchanged;
+there is no verification record to update because the claim has had no
+independent verification.
 
 **How to verify.** Check the displayed elementary derivations, then run
 `evidence/main.py`.  Quick mode exhausts all distinct odd pairs below
@@ -188,16 +192,15 @@ and check the clause (e) supply ceiling on every word through \(E\le8\),
 every arrival scale \(l\le3\), and every block through \(B_{13}\), printing
 how many rows attain the bound.
 The script uses exact integers, includes the modulus-\(2^E\) negative control,
-and exits nonzero on a failed check.  The phrases about the source registry's
-wider germ bookkeeping remain quotations; a finite leg cannot add warrant to
-them.
+and exits nonzero on a failed check.  The phrases about the wider recorded
+germ bookkeeping remain quotations; a finite leg cannot add warrant to them.
 
 **What this claim does not assert.** It gives a congruence classification and
 a per-demand count ceiling, not a scarcity estimate across different words or
 depths.  It supplies no
 windowed coset-minimum bound and does not advance
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s missing clause.
-No schedule count from the external registry is adopted.
+No recorded schedule count is adopted.
 
 ## Roadmap
 
@@ -214,9 +217,9 @@ No schedule count from the external registry is adopted.
    [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection]]
    at \((k,d)=(E,l)\), or
    [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A)]].  This is
-   the one move that removes an outside-tree warrant from the CARRY/DEEP
-   supply chain feeding L566 and L567.
-2. Audit clause (d) against the source registry's convention for “scale,”
-   preserving the \(2^{E+1}\) exact-word fence.
+   the one move that replaces a quoted, author-recorded link in the CARRY/DEEP
+   supply chain feeding L566 and L567 with a tier-1 filed one.
+2. Audit clause (d) against the quoted convention for “scale,” preserving the
+   \(2^{E+1}\) exact-word fence.
 3. Re-run both evidence modes before any consumer spends the congruence-class
    formulation.

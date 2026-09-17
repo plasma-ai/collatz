@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/models_computation
@@ -318,14 +318,13 @@ in (19319/10000, 1932/1000); never-dip class density decays
 geometrically. b-blind; upper bound only; matched pair with
 L497.
 
-[[theory/models_computation/L50_cousin_rig_state_datum/_index|L50_cousin_rig_state_datum/]]: L50 (the cousin-rig state datum, corrected form): exact
-unreduced reachable-state counts are identical for (3,+1) vs
-(3,-1) at every level l = 1..24; the mod-2^j refinements agree
-except twelve listed transient off-by-1 cells; saturation caps
+[[theory/models_computation/L50_cousin_rig_state_datum/_index|L50_cousin_rig_state_datum/]]: L50 (the cousin-rig state datum): exact unreduced
+reachable-state counts are identical for (3,+1) vs (3,-1) at
+every level l = 1..24; the mod-2^j refinements agree except
+twelve listed transient off-by-1 cells; saturation caps
 ord_{2^j}(m) 2^j agree across all three rigs except at j = 2,
-where (5,+1) separates. Machine datum adopted from the
-dual-verified row of record; cap arithmetic re-verified in-tree.
-Map: cousin rigs T_{m,b}.
+where (5,+1) separates. State counts author-recorded machine
+data; cap arithmetic verified in-tree. Map: cousin rigs T_{m,b}.
 
 [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51_per_residue_affine_impossibility/]]: L51 (per-residue affine impossibility): no termination measure
 for D on any step-closed set containing the encodings, with
@@ -549,23 +548,22 @@ Diophantine control on the driving Sturmian slope — is held by another area an
 enters here only as the named missing input of the walled uniform anti-coverage
 mechanism.
 
-**The prior registry's unfiled rows.** Three source-registry rows
-targeted this area and are not refiled, by explicit decision. The
-PREPEND functor probe (row L276: language equality at 8/8 tested
-instances, general r routed as a named conjecture) and the leg-5
-mountain verdict (L277: KILL AS POSED for a one-sentence uniform
-floor formalization — dying by the section bound modulo its named
-Myhill–Nerode gap, and by the non-2-recognizability of {3^r}) are
-probe and verdict records of the old definability-wall program; the
-rebuilt definability corpus states its own theorems and verdicts,
-and neither row has a consumer here. The verdict's negative content
-— kill as posed, with exactly those two named gaps — is what this
-record preserves. The hailstone certificate-complexity theorem
-(L356: verification work V^{0.95±o(1)} for the survivor-tree
-certificate, lower bounds independence-hard) is verification
-economics orthogonal to the three faces, with no consumer in this
-tree; whoever needs certificate-cost accounting mints it fresh with
-its own warrant.
+**Results carried without a claim folder of their own.** Three
+author-recorded results have no claim folder here. The PREPEND
+functor probe (language equality at 8/8 tested instances, general r
+routed as a named conjecture) and the leg-5 mountain verdict (KILL
+AS POSED for a one-sentence uniform floor formalization — dying by
+the section bound modulo its named Myhill–Nerode gap, and by the
+non-2-recognizability of {3^r}) are probe and verdict records of the
+definability-wall program; the rebuilt definability corpus states
+its own theorems and verdicts, and neither record has a consumer
+here. The verdict's negative content — kill as posed, with exactly
+those two named gaps — is what this record preserves. The hailstone
+certificate-complexity theorem (verification work V^{0.95±o(1)} for
+the survivor-tree certificate, lower bounds independence-hard) is
+verification economics orthogonal to the three faces, with no
+consumer in this tree; whoever needs certificate-cost accounting
+mints it fresh with its own warrant.
 
 **Never-built instruments.** One graded program targeting this
 area was never built and is recorded here with its kill-first

@@ -142,12 +142,8 @@ L73's, membership (n, -k) in L_p at a hit is L73's clause (iv), the
 identity |H| = lcm(ord_p 2, ord_p 3) = [Z^2 : L_p] is L73's clause
 (iii), and the power-order formula is L73's clause (v) -- so L73 is
 listed as a dependency; the omission was a row defect, not a
-mathematical one. Second, the source registry carried an earlier
-duplicate fold of this same lemma under a distinct id (L60) at a
-lower tier; the registry's own canonicality ruling marked the L78
-row canonical and the duplicate retired, ids never reused, and the
-statements were verbatim-identical -- so this page is the unique
-rewrite and no separate claim exists for the retired id. The scope
+mathematical one. Second, this page is the unique statement of this
+lemma in this repository; no duplicate claim exists. The scope
 note is exact: coprimality enters only through the Bezout equation
 n*t + k*s = 1 behind (i) and (ii), while (iv) and (v) are
 unconditional lattice facts, which is what lets downstream counting
@@ -176,6 +172,6 @@ consumer is L79, the per-prime window collinearity.
 - [x] Holding at tier 1: an independent fresh-context refutation
   review (74,309 sublattices, the disjoint prime range 800-2000,
   the equality boundary re-derived) failed to refute.
-- [x] Registry reconciliations recorded: L73 listed as the load-bearing
-  dependency, and the duplicate id (L60) retired with this page
-  canonical.
+- [x] Dependency reconciliation recorded: L73 listed as the
+  load-bearing dependency; this page is the unique statement of the
+  lemma.

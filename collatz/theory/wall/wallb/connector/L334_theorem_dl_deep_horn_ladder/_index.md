@@ -269,10 +269,9 @@ the undercut-ledger row
 counts hop-kinds, and the two counts
 are reconciled there.
 
-**Provenance note.** The old corpus's registry row L345 (the deep-horn
-demand ledger) is absorbed across this page and
-[[theory/g1_tower/L380_theorem_nd/_index|L380]]; the old id is retired, not
-refiled.
+**Scope note.** The deep-horn demand ledger is split across this page
+(the ladder share) and [[theory/g1_tower/L380_theorem_nd/_index|L380]]
+(the deep-top pricing share).
 
 ## Roadmap
 

@@ -189,15 +189,13 @@ claim as the deep-top line: the pricing band that closes the ND front,
 carries the (v, m) price atlas's dead sectors, and pins twin all-tight
 rigidity]].
 
-**Provenance note.** Two old-corpus registry rows are named here. The
-deep-top pricing share of L345 (the deep-horn demand ledger, whose
-ladder share lands with
-[[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]])
-is absorbed by this page's content; L345's id is retired, not refiled.
-Theorem AM-3 (the 3-adic arrival-mantissa lock) is refiled whole in
+**Scope note.** The deep-horn demand ledger's deep-top pricing share
+is this page's content; its ladder share lands with
+[[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index|L334]].
+Theorem AM-3 (the 3-adic arrival-mantissa lock) is filed whole in
 the wall band as
-[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402, the adopted
-row of record for the AM-3 lock]] — the row of record for that
+[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402, the row
+of record for the AM-3 lock]] — the row of record for that
 mathematics is the wall's, not this page's.
 
 ## Roadmap

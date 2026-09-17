@@ -83,5 +83,17 @@ inline. This is the harness behind the row's tier-1 grade; the grading
 record is quoted on the claim card and the graded report is
 `report.txt`.
 
+**Statement rewording after the audit.** The claim's `statement:` field
+was reworded once after this verification, to remove the bare predecessor
+claim identifier that finding F2 of `report.txt` names: the clause now
+reads "the realization hypothesis of L167's recession reduction (P7 of
+its proof)", the repointing that finding asked for. The audited text is
+the statement at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
+(preserved as `../assets/frozen_subject/_index.md.txt`, identical to the
+statement at revision `e5da114b8a51fbf58695844b79608aa523b9191e`, the
+last before the rewording); the reworded statement is mathematically
+identical to it -- no hypothesis, conclusion, quantifier, convention or
+constant changed -- so the audit's object is unchanged.
+
 **Running it.** `bash run_all.sh` (exit 0 = all legs pass; exact integer
 arithmetic in every leg; per-leg rerun instructions in each header).

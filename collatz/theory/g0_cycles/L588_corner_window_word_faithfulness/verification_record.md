@@ -50,20 +50,21 @@ historical boundary regression, add a page-coupled current
 qualifier/first-descent leg, narrow the j = 123 sentence to the proved
 cap family, and retain the control-count and mathematical engines.
 
-The subject's preserved harness (author rerun, keeper census, page-coupled
-audits judged against the earlier batch's license, base-to-frozen repair-scope
-check, disjoint word-first reproduction, six planted controls) re-runs
-green from its preservation on the reviewer's branch outside this
-repository, terminal line
-`LOT3_RESULT PASS (verdict witnesses reproduced: refuted-as-stated)`,
-exit 0. Its bytes are NOT adopted here: the runner's checks anchor on
-the earlier batch's license report as frozen inside the pin at its
-runtime path, and committing that extraction path (or the license
-bytes, which carry runtime paths throughout) fails the corpus's
-reference gate — the harness stays byte-identical on the reviewer's
-branch, and this record carries the verdict and every deciding witness
-in full. This pass is distinct from — and later than — the earlier
-batch report adopted at
+The reviewer's harness (author rerun, keeper census, page-coupled
+audits judged against the earlier batch's license, base-to-frozen
+repair-scope check, disjoint word-first reproduction, six planted
+controls) is retained at
+[[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/repaired_dossier_regrade/_index|evidence/verify/repaired_dossier_regrade/]],
+recovered from commit `69a4ef381c8c1d79ea82f221a644ba4ffbde77bc` with
+the path and vocabulary repairs its page lists; its checks and frozen
+subject are unchanged, and the four sentences of the earlier batch's
+license that its page-coupled audits test are retained verbatim beside
+it. Rerun from this repository on 2026-09-17 it exits 0 with terminal
+line
+`REGRADE_RESULT PASS (verdict witnesses reproduced: refuted-as-stated)`,
+every planted control observed. This record carries the verdict and
+every deciding witness in full. This pass is distinct from — and later
+than — the earlier batch report adopted at
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/evidence/verify/report|evidence/verify/report]].
 
 ## Standing (no tier asserted)

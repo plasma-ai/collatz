@@ -36,8 +36,8 @@ consumers' clause text does not visibly demand every-conductor
 repulsion and the determination re-prices the required theorem by
 an enormous factor. It carries its posed sub-problem (the
 funnel-consumption lemma: exact quantifier per consumer clause,
-dependency map onto live tier-0 L543--L545 plus blocked L401 and narrow
-L548, the RIDER boundary) and
+dependency map onto live tier-0 L543--L545, the margin L544(e) withholds,
+and narrow L548, the RIDER boundary) and
 carries the RIDER fence explicitly rather than spending it.
 Adoption and ranking belong to the program that owns the claim; the
 ladder holds the researched candidate, tier-0 by construction.

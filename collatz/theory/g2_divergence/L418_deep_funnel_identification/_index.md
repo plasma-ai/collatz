@@ -1,36 +1,38 @@
 ---
 name: theory/g2_divergence/L418_deep_funnel_identification
 desc: |
-  L418 — REFUTED AS WRITTEN: its “not refiled except L402”
-  registry predicate is false because L543--L545 now stand at tier 0.
-  The mathematical core is not refuted; qualified successor: L567.
+  L418 — REFUTED AS WRITTEN: its predicate that no quoted input
+  except L402 has a claim card of its own here is false because
+  L543--L545 stand at tier 0. The mathematical core is not refuted;
+  qualified successor: L567.
 tags: []
 sources: []
 id: L418
 statement: |
-  Rows quoted "registry row" are the source registry's, at
-  recorded standing, not refiled in this corpus -- except L402,
-  filed as [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]].
+  Inputs marked "recorded" are author-recorded premises quoted at
+  that standing, none with a claim card of its own in this corpus
+  -- except the arrival lock, filed as
+  [[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]].
   (IDENTIFICATION): the CARRY-DEEP residual (the v3 object -- the
   unbounded-depth branch residual of the CARRY face's depth
-  split), the 3-adic kernel's pointwise gap (the source program's
-  (K)-pointwise object), and the coset-minimum target (L419) are
-  ONE object, multiply witnessed from three independent
-  directions: (i) depth-mantissa factorization (registry row
-  L399): v_2(x - x') factors as min(d, d') plus mantissa
+  split), the 3-adic kernel's pointwise gap (the kernel (K)
+  program's pointwise object), and the coset-minimum target (L419)
+  are ONE object, multiply witnessed from three independent
+  directions: (i) depth-mantissa factorization (recorded):
+  v_2(x - x') factors as min(d, d') plus mantissa
   agreement; unbounded-scale germ revisits are expelled into
   equal-depth mantissa-agreement schedules; scale-l realizers
   occupy one class mod 2^{E+l}; supply is dead at l >= j. (ii)
-  arrival-mantissa canonicalization (registry row L402): arrival
+  arrival-mantissa canonicalization (L402): arrival
   mantissas are word-determined mod 3^{o(s)} and, past an
   explicit threshold, EQUAL the canonical representative -- the
   infinite tail of any hypothetical deep-horn orbit is 100%
   canonical, and the wall is typed as x2-x3 coset
-  equidistribution. (iii) the single-inequality form (registry
-  row L400): depth-a hit density 1/(a+1) against available mass
-  3/(5a^3), with the aperiodic complexity floor (slope 1.7095)
-  and the lambda >= 1 fence killing the design space around it.
-  (PRICING, registry row L404): every Fourier/moment/completion
+  equidistribution. (iii) the single-inequality form (recorded):
+  depth-a hit density 1/(a+1) against available mass 3/(5a^3),
+  with the aperiodic complexity floor (slope 1.7095) and the
+  lambda >= 1 fence killing the design space around it.
+  (PRICING, recorded): every Fourier/moment/completion
   detour is quantitatively closed (exact two-sided
   pseudorandomness at every 3-adic scale; the counting law
   N_tau(Y) <= 2 Y^{log_3 2}), and the fundable residual is named:
@@ -38,8 +40,8 @@ statement: |
   (CONSEQUENCE): one windowed coset-minimum increment advances
   the deep-horn program, the kernel-pointwise program, and this
   funnel simultaneously -- L419's missing bound is the gate; do
-  not fund the same lane twice. (RIDER): registry id L403's
-  certified repaired wording is filed as
+  not fund the same lane twice. (RIDER): the pointwise strata
+  floors' certified repaired wording is filed as
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].
   Its F1 leg identifies the kernel-pointwise object on f=1 with
   the corresponding coset-segment minimum at the power-of-three
@@ -61,23 +63,35 @@ depends_on:
   - L419
   - L548
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g2_divergence/L418_deep_funnel_identification
 
 [[theory/g2_divergence/_index|..]]
 
-[[theory/g2_divergence/L418_deep_funnel_identification/_refutation|_refutation]]: Refutation of L418 as written: the proposition's registry
-predicate is false in the live tree; L567 is the qualified successor.
+[[theory/g2_divergence/L418_deep_funnel_identification/_refutation|_refutation]]: Refutation of L418 as written: the proposition's bookkeeping predicate
+(that its composed inputs other than L402 are not filed as claims
+here) is false in the live tree; L567 is the qualified successor.
 
 ***
 
-**Current standing.** **REFUTED AS WRITTEN.** The statement says that source-registry rows are “not refiled in this corpus — except L402,” including source ids L399/L400/L404.
-The live counter-rows are source id L399 -> [[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]], source id L400 -> [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], source id L404 -> [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]. The bookkeeping predicate, not the
-mathematical core, is what fails. The corrected whole proposition is
+**Current standing.** **REFUTED AS WRITTEN.** The statement says that the
+inputs it marks "recorded" have no claim card of their own in this corpus
+except L402, including the depth-mantissa factorization, the single
+inequality, and the kernel pricing. The live counter-rows are
+[[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]] (the
+depth-mantissa factorization),
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]] (the
+single inequality), and
+[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]] (the
+kernel aggregate and pricing). The bookkeeping predicate, not the mathematical
+core, is what fails. The corrected whole proposition is
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]], author-recorded at tier 0;
-no source-registry grade transfers.
+no standing transfers from the quoted inputs. The statement text was reworded
+to remove predecessor identifiers and stale standing glosses; its mathematical
+content is unchanged; there is no verification record to update because the
+claim has had no independent verification.
 
 **Artifact record.** The original statement and argument below are retained as
 the artifact of record. Their old standing and roadmap language is historical,
@@ -112,12 +126,13 @@ residual, the 3-adic kernel gap, and the coset-minimum target
 witnessed as one object from three directions]].
 
 **Original recorded standing (retained as artifact).** Recorded by its author; tier 0.
-The identification composes source-registry rows (id L402 filed as
-[[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]; ids L399/L400/L404
-at their recorded tier; registry id L403's certified repair is filed as
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at its
-narrowed tier-0 scope), so the main funnel composition's warrant still lives
-OUTSIDE the tree; the funnel statement itself has
+The identification composes the arrival lock
+([[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]], filed) with
+the depth-mantissa factorization, the single inequality, and the kernel pricing
+at author-recorded standing (the pointwise strata floors' certified repair is
+filed as [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
+at its narrowed scope), so no proof of the main funnel composition's
+recorded inputs is filed here; the funnel statement itself has
 had no independent adversarial pass, and the identified object IS the open
 problem: nothing lower-bounds any windowed coset minimum (that is
 [[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419]]'s missing clause, not
@@ -131,10 +146,10 @@ is filed.
 named inputs, and every quantitative display on this page (the
 1/(a+1) vs 3/(5a^3) densities, the complexity slope 1.7095, the
 counting law N_tau(Y) <= 2 Y^{log_3 2}, the lambda >= 1 fence) is
-a quotation from a named registry row at recorded standing — a
-machine leg cannot add content to a quotation, so this page
+a quotation of a named recorded input at author-recorded standing
+— a machine leg cannot add content to a quotation, so this page
 carries none. The reader's checklist: (1) each of the three
-witnesses names its registry row and a distinct mechanism (2-adic
+witnesses names its input and a distinct mechanism (2-adic
 expulsion, 3-adic canonicalization, density pricing) — the
 independence earning "funnel" is mechanism-level, checkable by
 reading; (2) the identification asserts naming, never a bound —
@@ -160,14 +175,15 @@ here touches the SAT branch or kill(DIV).
 
 ## Original roadmap (retained as artifact)
 
-- [ ] The composed rows (registry ids L399, L400, L404) are not
-  refiled in this corpus
+- [ ] The composed recorded inputs (the depth-mantissa
+  factorization, the single inequality, and the kernel pricing) have
+  no claim card of their own in this corpus
   ([[theory/wall/wallb/connector/L402_am3_arrival_lock/_index|L402]]
   is filed), and the funnel statement itself has had no
   independent adversarial pass.
 - [ ]
   [[research/g2_divergence/deep_funnel_identification_l418/doors/identity_weld/_index|identity_weld]]
-  -- registry id L403's repaired wording is
+  -- the pointwise strata floors' repaired wording is
   [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]], but
   the funnel weld to L419 remains citable only as residual NAMING until a
   conductor-transport or index-3 descent claim is filed.
@@ -187,7 +203,7 @@ here touches the SAT branch or kill(DIV).
 
 ## Roadmap
 
-Closed -- the false registry predicate is refuted above. The corrected
+Closed -- the false bookkeeping predicate is refuted above. The corrected
 proposition and live work are carried by
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]].
 

@@ -30,10 +30,11 @@ statement: |
   diverge at word position 31 (0-indexed) — the theory needs only
   divergence at SOME position >= B = 30; the pinned count 30 is the
   guaranteed budget, not the measured shared prefix. CONSEQUENCE:
-  no L7-style class family with guaranteed population at its scale
+  no class family of the kind consumed by L167's recession reduction
+  (P7 of its proof) — one with guaranteed population at its scale
   (at scale s, a class mod 2^B with B <= s, so every dyadic scale
   interval contains members) and with kill-direction responses
-  forced by the class can be built against the c = 2 schedule,
+  forced by the class — can be built against the c = 2 schedule,
   because k0 > B prevents the class from pinning its scheduled word.
   Equivalently, the bar's response computation through guaranteed-
   population residue classes is VACUOUS at c = 2. Sporadic classes
@@ -123,7 +124,9 @@ support the budget law and exhibit; the scoped consequence follows
 from the guaranteed-population bound B <= s, not from a finite
 nonexistence search. Tier 0 as filed: authored here; independent
 verification of this narrowed whole statement belongs to the area
-manager.
+manager. The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is
+unchanged (see the verification record below).
 
 ## Roadmap
 
@@ -161,7 +164,13 @@ the statement as it now stands (the repair pass on the wall pages,
 prior to the grade): sporadic singleton classes and symbolic responses along
 sporadic families are excluded from neither vacuity consequence,
 in-statement. Status stays proved, tier stays 0; the row is ready for
-regrade against the current statement.
+regrade against the current statement. After that pass the statement
+was reworded once more, to remove a bare predecessor claim identifier
+(the consequence clause now names the class-family kind by L167's
+recession reduction, P7 of its proof); the text before that rewording
+is at revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this
+path, and the reworded statement is mathematically identical to it --
+no hypothesis, conclusion, quantifier, convention or constant changed.
 
 ## Research
 

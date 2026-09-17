@@ -4,8 +4,8 @@ desc: |
   Open lead: Lemma ST has no statement anywhere in the corpus —
   L536(vi) is a one-sentence charge quote whose own fences decline
   g*'s definition, the source door never names ST, and the two G3
-  door generations attribute the lemma to two different source
-  rows (L358 vs L383). The G3 scope question is therefore a
+  door generations attribute the lemma to two different filed
+  packages (L536 vs L538). The G3 scope question is therefore a
   missing-statement gap: resolving it is an import/filing act
   (bring the source statement in with its window-class quantifier
   and settle the provenance fork), not a reading act.
@@ -34,9 +34,9 @@ L565, and L536's FENCES expressly decline the content ("delta, gamma\*,
 W_F, g\*, and the O(1) term ... are not reconstructed by this filing");
 (ii) L536's own how-to-verify concedes that the source door never names
 Lemma ST; (iii) the two G3 door generations FORK the provenance — L416's
-door attributes ST to source-registry row L383 (the far-band row, now
-[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]]), this claim's
-door to row L358 (the entrance-band package, now L536); (iv) "crossing
+door attributes ST to the far-band cap
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], this claim's
+door to the entrance-band package L536; (iv) "crossing
 window" — the class ST is said to be stated for — is itself undefined
 in-tree (the word "crossing" occurs only as L330(c)'s crossings of 2^j
 and L341's capacity-crossing erratum, neither a window class).
@@ -49,10 +49,10 @@ constants forensics on the
 route shows the charged class strictly contains ST's plausible stated
 class under either available reconstruction of "crossing"), but its
 resolution is an IMPORT: file ST's source statement with its window-class
-quantifier explicit, settling the L358/L383 fork by source lookup, and
-only then grade the extension. Until that import lands, the composite's
-citable text can consume ST only as a named hypothesis on the crossing
-class.
+quantifier explicit, settling the L536/L538 fork by reading both cards,
+and only then grade the extension. Until that import lands, the
+composite's citable text can consume ST only as a named hypothesis on the
+crossing class.
 
 **What rests on it.** The primary charge route (hypothesis (2)(i));
 the honest reading of the G3 door; and the scope table of the composite's
@@ -62,15 +62,15 @@ tier-1 standing;
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]] is
 down-window and corridor-only by its own fence (so "the wedge kill
 everywhere" overstates on two axes); L538's clause (ii) states no
-exit-type or gap quantifier (a one-line source lookup, load-bearing for
-any up-exit use below the exact-certificate end); and
+exit-type or gap quantifier (a one-line quantifier to import,
+load-bearing for any up-exit use below the exact-certificate end); and
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]](c)'s "every
 other window class" quantifies over a partition that exists only in the
 source registry.
 
 **What would sharpen it.** The source-statement import with the
-provenance fork settled (one lookup in the source registry's two
-candidate rows); failing that, the composite's citable form pinned so
+provenance fork settled (one reading of the two candidate
+packages); failing that, the composite's citable form pinned so
 that no leg consumes an unstated lemma — the three-way split the
 financing route poses. Door re-typing and any new door minted from this
 observation belong to the program that owns the claim's doors.

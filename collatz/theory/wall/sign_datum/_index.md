@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/wall/sign_datum
@@ -68,9 +68,9 @@ the model construction left open by L159's Prop 3 is closed at
 Port_inf strength (deviant-exponential models, v2(3^N + 1)
 cofinal in the model's own order), and the named gap's "visibly
 does not smuggle" becomes checkable syntactic criteria discharged
-per family in a 26-row table over F7/F2/F1/F4. Adopted row of
-record; the forcing valuation law re-verified in-tree. Map: per
-L159's setting.
+per family in a 26-row table over F7/F2/F1/F4. Clauses (i)-(ii)
+author-recorded; the forcing valuation law verified in-tree. Map:
+per L159's setting.
 
 ***
 

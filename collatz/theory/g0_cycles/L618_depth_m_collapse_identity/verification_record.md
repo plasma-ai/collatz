@@ -53,19 +53,21 @@ wait for an admissible L618 grade; canonicalize the receipt by
 excluding timing or state an exact tested normalization; and replace
 `O(3)` by a proved hard error or an honest `O(1)`.
 
-The subject's preserved harness (author probe rerun under CPU/alarm
-bounds, manifest and receipt audits, page and dependency audits judged
-against the D/E batch's license, disjoint 135-pair
-reconstruction, six planted controls) re-runs green from its
-preservation on the reviewer's branch outside this repository, terminal
-line `LOT5_RESULT PASS (verdict witness reproduced: refuted-as-stated)`,
-exit 0. Its bytes are NOT adopted here: the runner's page audit
-anchors on the D/E batch's license report as frozen inside the pin at
-its runtime path, and committing that extraction path (or the
-license bytes, which carry runtime paths throughout) fails the
-corpus's reference gate — the harness stays byte-identical on the
-reviewer's branch, and this record carries the verdict and every
-deciding witness in full.
+The reviewer's harness (author probe rerun under CPU/alarm bounds,
+manifest and receipt audits, page and dependency audits judged against
+the D/E batch's license, disjoint 135-pair reconstruction, six planted
+controls) is retained at
+[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/size_law_addendum_audit/_index|evidence/verify/size_law_addendum_audit/]],
+recovered from commit `69a4ef381c8c1d79ea82f221a644ba4ffbde77bc` with
+the path and vocabulary repairs its page lists; its checks and frozen
+subject are unchanged, the finding of the D/E batch's license that its
+page audit tests is retained verbatim beside it, and its verdict-time
+ledger is read from the commit that filed the verdict,
+`39937d817239b675d1ca8ba9167f4c4d9bf1d80b`. Rerun from this repository
+on 2026-09-17 it exits 0 with terminal line
+`AUDIT_RESULT PASS (verdict witness reproduced: refuted-as-stated)`,
+every planted control observed. This record carries the verdict and
+every deciding witness in full.
 
 ## Standing (no tier asserted)
 

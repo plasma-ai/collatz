@@ -192,8 +192,8 @@ The channel reproduces the window it consumed; zero new content.
 the term by leg W1: profile blindness is sign-uniform, so
 term-only input constrains no profile beyond the consumed window.
 Count floors: the term is margin-side data and supplies no lower
-bound on K; the verified floor is a separate input family (L126,
-L119 context), not this candidate.
+bound on K; the verified floor is a separate input family (consumed
+at recorded standing, with L119 context), not this candidate.
 
 **Verdict at this instance: REFUTED-for-family, by absorption.**
 The family's own consumption inventory already lists every channel
@@ -235,7 +235,7 @@ every row), and the ratio-to-floor closeness * 3^{|T|} lies in
 significance). The confirming quadrant occurred. SURVIVES;
 consumption localizes for the third time to the exact-hit stratum,
 where the closure sign law fixes the side (D > 0 and rho_n > 0
-force eps = +1) and the verified floor prices the hit (L126).
+force eps = +1) and the verified floor prices the hit.
 
 ## 5. The verdict assembled
 

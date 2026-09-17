@@ -19,8 +19,9 @@ statement: |
   in fact the full actual-orbit reciprocal sum converges. This is
   the statement the corpus's divergence chapters name FLOOR. No
   further consequence is part of this claim: the downstream sentence
-  "hence kill(DIV) and kill(FD)" is dependency-held at L393(a)
-  (tier 0, no independent verification) and is asserted nowhere;
+  "hence kill(DIV) and kill(FD)" is dependency-held at L393(a) (the
+  L393 row is tier 0; clauses (a)+(b) carry a tier-1 fragment
+  warrant) and is asserted nowhere;
   nothing here proves divergent orbits exist or decides
   L526/L527/L528/L529. The 3n-1 twin has no counterpart claim: the
   twin control in evidence is a finite computational control on the
@@ -73,7 +74,10 @@ omission, weakening, strengthening, undisclosed convention, or hidden
 definitional vacuity; the full audit report is adopted at
 `evidence/verify/fidelity_report.md`. The four author-record defects
 that report names are stale-locator/historical-rerun genre on the
-kernel lane's staging records, not on the frozen theorem type.
+kernel lane's staging records, not on the frozen theorem type. The
+statement text was reworded to remove predecessor identifiers and
+stale standing glosses; its mathematical content is unchanged (see the
+verification record).
 (iii) The adversarial history beneath it: an independent, sealed,
 fresh-context six-rung verification (verdict refutation-failed,
 sixteen-item checklist closed) on a custody-frozen dossier, followed by
@@ -95,11 +99,12 @@ revision in
 [[theory/g2_divergence/L393_exact_factorization/_index|L393's verification record]];
 the L393 row stays tier 0 because clauses (c)+(d) have no independent
 verification, and no whole-row promotion follows. The parenthetical in the
-statement records the standing as filed; it predates the two cycles cited
-above and is stale at clause level, while its row-level reading (tier 0, no
-whole-row independent verification) still holds. The `statement:` field is
-the audited object of this claim's tier-2 fidelity record and is left as
-filed. The consequence sentence itself remains outside this claim and is no
+statement records exactly this standing; it was updated from the row-level
+reading (tier 0, no whole-row independent verification) to the clause-level
+one with the mathematical content unchanged, and the `statement:` field
+remains the audited object of this claim's tier-2 fidelity record (see the
+verification record). The consequence sentence itself remains outside this
+claim and is no
 claim card's statement: the DIV-face composition it names has no claim card
 of its own and is recorded on the research side
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]).

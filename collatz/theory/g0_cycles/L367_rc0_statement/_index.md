@@ -192,12 +192,6 @@ statement through the L229/L230 interface); the fence-cell prime
 17218217's canonical framing lives on
 [[theory/g0_cycles/L372_area1_shell/_index|L372]].
 
-**Provenance note.** Two old-corpus registry rows are absorbed by this
-page's content: L359 (the T = F fused duty atlas) and the certified
-window legs of L123 (whose additive-decomposition leg lands with
-[[theory/g0_cycles/L187_rung_sum_completeness/_index|L187]]). The old ids are
-retired, not refiled.
-
 ## Roadmap
 
 Open work is exactly the two priced doors left by the standing

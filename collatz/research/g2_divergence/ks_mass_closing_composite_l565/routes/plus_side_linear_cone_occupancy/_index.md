@@ -87,4 +87,4 @@ growth that the occupancy argument kills -- the pinch is accounted for where
 the stream feeds.
 
 **Fences.** Consumes the strip hypothesis only; no Fourier object (the
-L404 pricing is not touched); no Baker input; the L566 RIDER is not spent.
+L545 pricing is not touched); no Baker input; the L566 RIDER is not spent.

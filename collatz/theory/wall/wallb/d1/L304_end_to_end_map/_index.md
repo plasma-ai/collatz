@@ -155,10 +155,10 @@ evidence for anything. q = 3 everywhere. The kernel-coverage record: this row's
 consumed planks — the anchor construction, D3 as a max, the 24 R_A1 = log2 Phi
 identity, the anchored funding display, the pd recurrence declarations, and the
 27^k \<= 32^k stopping certificates — are substantially machine-formalized
-inside the amortization shell whose row (L267) was a pointer to a proof
-artifact, ruled out of refiling on format grounds — kernel coverage of these
-planks, when it lands, is warranted through the corpus audit manifest, never
-through that row id — but THIS ROW as a row was never kernel-checked, so it
+inside the amortization shell, which has no claim of its own (its content is
+a pointer to a proof artifact, not a stated proposition) — kernel coverage of
+these planks, when it lands, is warranted through the corpus audit manifest —
+but THIS ROW as a row was never kernel-checked, so it
 carries no kernel-checked marker: kernel-checked is a property of the row, not
 of its neighborhood. One dated context note belongs to that coverage map: the
 originally wired H1 shell statement was found provable as a classical tautology
@@ -197,11 +197,11 @@ statement's deep-top clause; the verifier's record includes a self-caught and
 re-aimed first design of its AF(i) leg, disclosed in its own audit. The
 interface source [[theory/spine_potential/L24_windowed_descent_schema/_index|L24, the
 windowed-descent interface this row wires the candidate into]] is the one
-in-tree dependency worth a link; L25, L29(1), L63(ii), L267 (the unfiled shell
-pointer-row — see the kernel-coverage note above), L315 and the sibling engine
-rows L260/L261 are bare ids; BL4 (wallb_d1_8) and FL3 (wallb_d1_10) are
-page-level objects of the old lane with no claim ids — held at exhibit grade,
-cited by alias only.
+in-tree dependency worth a link; L25, L29(1), L63(ii), L315 and the sibling
+engine rows L260/L261 are bare ids, and the amortization shell (see the
+kernel-coverage note above) has no claim of its own; BL4 (wallb_d1_8) and FL3
+(wallb_d1_10) are page-level objects of the old lane with no claim ids — held
+at exhibit grade, cited by alias only.
 
 ## Roadmap
 

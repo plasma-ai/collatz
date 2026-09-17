@@ -44,3 +44,15 @@ evidence leg: `--quick` (bound 20000, ~0.03 s) or full (bound
 400000, ~0.45 s); exit 0 = green. It is a frozen verification
 record: the per-commit battery runs the claim's primary `main.py`
 only, and this leg re-runs at the ceremonies that touch the claim.
+
+**Statement rewording after the review.** The claim's `statement:`
+field was reworded once after the review this leg survives from, to
+remove a bare predecessor claim identifier that named the verified
+floor's record (the clause now reads "the verified floor's
+mechanism"). This record names no audited revision; the statement
+text is unchanged from the card's first revision in this repository
+through revision `e5da114b8a51fbf58695844b79608aa523b9191e`, the
+last before the rewording, so that text is the audited one, and the
+reworded statement is mathematically identical to it -- no
+hypothesis, conclusion, quantifier, convention or constant changed --
+so the review's object is unchanged.

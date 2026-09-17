@@ -150,10 +150,6 @@ record of that verification (revision, scope, verdict) is retained in this
 repository; the tier rests on this card's assertion until a record is filed
 under `evidence/verify/` or the tier is revised.
 
-**Provenance note.** The old corpus's registry row L361 (the floor-adic
-pinch mechanism) is absorbed by this page's content; the old id is
-retired, not refiled.
-
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the exclusion front at the corner cell itself: the
 certified integer census clearing the bottom 2^58 of the one

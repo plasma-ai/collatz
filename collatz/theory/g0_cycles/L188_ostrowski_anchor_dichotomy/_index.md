@@ -160,10 +160,6 @@ of that verification (revision, scope, verdict) is retained in this
 repository; the tier rests on this card's assertion until a record is filed
 under `evidence/verify/` or the tier is revised.
 
-**Provenance note.** The old corpus's registry row L121 (the rung
-reflection identity delta(k0 - c) = 1 + delta(k0) - delta(c)) is
-absorbed by this page's content; the old id is retired, not refiled.
-
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the Hercher-capstone stratum's scale law: what forcing
 near-collisions of 2^n and 3^k costs at every depth of the

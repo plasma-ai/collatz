@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g0_cycles
@@ -64,10 +64,10 @@ rung's achievable rho-set is fully parametrized. Proved; map: T
 three named rungs of the 2^n - 3^k lattice (k = 971, 15601,
 190537) the window optima track the information floor D/3^|T| and
 the hunt found no box-shaped rows and no feasible nodes (calibrated
-negative; 37/37 window-exact reruns in the earlier record). The
-rung-lattice floor D(k) is this row's object, read sign-blind by
-the wall's batteries. Adopted row of record; rung arithmetic
-re-verified in-tree. Map: cycle-equation side.
+negative; all 37 windows reproduced window-exactly on the recorded
+rerun). The rung-lattice floor D(k) is this row's object, read
+sign-blind by the wall's batteries. Hunt clauses author-recorded;
+rung arithmetic verified in-tree. Map: cycle-equation side.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;
@@ -814,9 +814,8 @@ and the true census law is a trichotomy (Lemma T): every two-block
 translate family's mod-p survivor set is empty, everything, or
 exactly one class mod ord_p(2/3), with the everything-survives
 branch realized at the ledger primes and corner cells themselves
-([[theory/g0_cycles/L531_deficit_ledger_trichotomy/_index|L531]]). The
-predecessor ledger's claim id, L373, is not rebuilt in this tree
-and stays retired: the row was refuted as worded under dual
+([[theory/g0_cycles/L531_deficit_ledger_trichotomy/_index|L531]]). An
+earlier deficit-ledger wording was refuted as worded under dual
 verification (its sweeping per-prime census law is false — the
 survivor trichotomy's everything-survives branch is realized — and
 its cost bound bounded from the wrong side); the surviving
@@ -886,65 +885,45 @@ the cycle bijection and cycle equation
 packages ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) — stand at
 tier 2 in the corpus's Lean tree.
 
-**The prior registry's unfiled rows.** Twenty-one source-registry
-rows targeting this area carry no claim folder here; each is
-dispositioned by explicit decision, grouped by what it was.
-*Absorbed in substance — the surviving datum already lives on a
-rebuilt page:* the a2-curve exclusion (row L7: every odd-step count
-k <= 10^5 hosts no nontrivial positive cycle, conditional on the
-external floor H(V)), whose terrain lies strictly inside the RC-0
-exclusion program of
-[[theory/g0_cycles/L367_rc0_statement/_index|L367]] and whose near-miss
+**Results carried without a claim folder of their own.** Several
+author-recorded results that once framed this area have no claim
+folder here; their surviving content lives on rebuilt pages. The
+a2-curve exclusion (every odd-step count k <= 10^5 hosts no
+nontrivial positive cycle, conditional on the external floor H(V))
+lies strictly inside the RC-0 exclusion program of
+[[theory/g0_cycles/L367_rc0_statement/_index|L367]], and its near-miss
 approximation-ladder reading is carried by
-[[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]] (the wall
-pages that cite a bare "L7" mean the recession-reduction lemma P7
-of [[theory/g0_cycles/L167_marf_no_decrease_certificate/_index|L167]]'s
-proof, a name collision repaired on those pages, not this row);
-the ladder
-frontier preview (row L8) and the deep ladder table (L122), whose
-headline data — the frontier pair and the R* = 72,057,431,991
-continued-fraction reproduction — are the R* certificate of
-[[theory/g0_cycles/L367_rc0_statement/_index|L367]]; the T = F fused duty
-atlas (L359), carried by [[theory/g0_cycles/L371_t_equals_f/_index|L371]]
+[[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]]. The
+ladder frontier pair and the R* = 72,057,431,991 continued-fraction
+reproduction are the R* certificate of
+[[theory/g0_cycles/L367_rc0_statement/_index|L367]]. The T = F fused duty
+atlas is carried by [[theory/g0_cycles/L371_t_equals_f/_index|L371]]
 and [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]; the
-floor-adic pinch's bottom-slice exclusion (L361), carried by
-[[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]]; the N5 modexp
-bridge's conductor-prime ledger (L360), whose surviving fact — the
-fence-cell conductor prime 17218217 — is carried by
-[[theory/g0_cycles/L372_area1_shell/_index|L372]]; and the operator-archive
-survivor-pair record (L285), whose W92* terrain is carried by
+floor-adic pinch's bottom-slice exclusion by
+[[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]]; the fence-cell
+conductor prime 17218217, the surviving fact of the modexp bridge's
+conductor-prime ledger, by
+[[theory/g0_cycles/L372_area1_shell/_index|L372]]; and the W92*
+survivor-pair terrain by
 [[theory/g0_cycles/L374_m92_free_kills/_index|L374]] and
-[[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]. *Computational
-records of the old ladder program, unconsumed here and
-re-runnable from the rebuilt tools when needed:* the rotation-layer
-record log (L72), the reflection identity (L121), the silent-regime
-additive decomposition (L124; the silent-regime shortlist completeness
-itself is carried at recorded standing on L367's register under L126,
-not under this id), and the archive obstruction trio (L287).
-*Instruments of the killed symbolic-m induction mountain:*
-the FT-0 price staircase (L279, bookkeeping over proved rows by its
-own description) and the FT-1 transport staircase (L280) — L280 was
-adjudicated in the boundary-row sweep and is rejected as
-framing-grade: the staircase transports floors to rungs, but cells
-without floor growth exist at every m, the honest fork its own memo
-recorded. *Synthesis and status rows of the final program board:*
-the five-identity transfer calculus and its (inf,3) winding
-completion (L406, L407 — no rebuilt consumer, six-suite warrants not
-carried, re-openable from their published identity sets); the
-flag-free corner-exclusion composition (L420 — composed over inputs
-not filed here; the rebuilt corner exclusions stand on their own
-certificates); the roadmap-bet status row (L421 — its operative
-content is the Theorem TP adjudication, ruled with the candidate
-rows); the one-object-one-buy procurement memo (L424 — it prices an
-unmade purchase; the window facts are carried by L369, L370, L371
-and L374); the no-scaling-kill status snapshot (L425 — the surviving
-reading is this chapter's own); and the re-mint process ledger
-(L429 — its content rides the repaired rows' own dispositions). One
-row is rejected as a refile but flagged upward as an uncommissioned
-warrant: the AM-SUB threshold-law rescue (L423) asked for a one-page
-re-mint on the rebuilt tier-1 base of
-[[theory/g0_cycles/L371_t_equals_f/_index|L371]], and no such mint exists
-in this tree.
+[[theory/g0_cycles/L370_duty_atlas_descent/_index|L370]]. The
+rotation-layer record log, the rung reflection identity, the
+silent-regime additive decomposition, and the obstruction trio are
+computational records of the ladder program, unconsumed here and
+re-runnable from the rebuilt tools when needed; the silent-regime
+shortlist completeness itself is carried at recorded standing on
+L367's register. The FT-0 price staircase and the FT-1 transport
+staircase were instruments of the killed symbolic-m induction; the
+transport staircase is rejected as framing-grade, because it
+transports floors to rungs while cells without floor growth exist
+at every m. The five-identity transfer calculus and its (inf,3)
+winding completion have no consumer here, and the flag-free
+corner-exclusion composition was composed over inputs not filed
+here — the rebuilt corner exclusions stand on their own
+certificates. One uncommissioned warrant is flagged upward: an
+AM-SUB threshold-law re-mint on the rebuilt tier-1 base of
+[[theory/g0_cycles/L371_t_equals_f/_index|L371]] was asked for, and no
+such mint exists in this tree.
 
 **Unexecuted reopenings.** Two specced reopening programs targeting this area
 were never run and are recorded as explicit dispositions. **The fork-B

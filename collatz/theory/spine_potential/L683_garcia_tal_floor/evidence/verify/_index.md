@@ -59,6 +59,19 @@ The report retains the admitted subject, independence assessment, exact
 statement correspondence, mathematical findings, and verdict as the durable
 corpus-local record.
 
+**Statement rewording after the audit.** The claim's `statement:` field was
+reworded once after this audit: the standing parenthetical on L393(a) now
+reads "(the L393 row is tier 0; clauses (a)+(b) carry a tier-1 fragment
+warrant)" in place of "(tier 0, no independent verification)", the
+clause-level standing L393's card records. The audited text is the
+statement at the frozen commit `7840f2ce30cbd07cdf88029c005e29590e612c18`
+(identical to the statement at revision
+`e5da114b8a51fbf58695844b79608aa523b9191e`, the last before the rewording);
+the reworded statement is mathematically identical to it -- no hypothesis,
+conclusion, quantifier, convention or constant changed -- so the audit's
+object is unchanged, and the Lean statement `Collatz.L683.claim` is
+untouched.
+
 `docket_check.py`, the audit's static checker, reads a `git archive`
 extraction of the frozen commit and the corrected author record in
 `staged_record/`; the report's recipe gives the invocation. It requires the

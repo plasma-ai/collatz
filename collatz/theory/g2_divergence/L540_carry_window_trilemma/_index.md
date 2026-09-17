@@ -1,20 +1,21 @@
 ---
 name: theory/g2_divergence/L540_carry_window_trilemma
 desc: |
-  L540 (the CARRY window trilemma): registry row L395
-  constructively refutes zero-entropy collapse at 1.5056439
-  bits/step, prices every union of odd dyadic classes at deficit
-  log2(3)-3/2 = 0.0849625... bits/step, and records that the +1 pole
-  leaves the trivial cycle in every bounded-depth window. Map: T.
+  L540 (the CARRY window trilemma): zero-entropy collapse is
+  constructively refuted at 1.5056439 bits/step, every union of odd
+  dyadic classes is priced at deficit
+  log2(3)-3/2 = 0.0849625... bits/step, and the +1 pole leaves the
+  trivial cycle in every bounded-depth window. Author-recorded.
+  Map: T.
 tags: []
 sources: []
 id: L540
 statement: |
   Let T(x) = (3x+1)/2 for odd x and x/2 for even x on the positive
   integers.  For odd x put t(x) = v_2(x+1), and for B >= 1 call
-  W_B = {x odd : t(x) <= B} the depth-B window.  Registry row L395,
-  quoted here at its recorded standing, gives the CARRY window
-  trilemma: (a) zero-entropy collapse is constructively refuted at
+  W_B = {x odd : t(x) <= B} the depth-B window.  The CARRY window
+  trilemma, quoted here at author-recorded standing, is: (a)
+  zero-entropy collapse is constructively refuted at
   h_inf = 1.5056439 bits per step; (b) the pin-ceiling lemma prices
   every union of odd residue classes modulo 2^ell at crossover
   deficit exactly
@@ -45,20 +46,20 @@ named registry inputs.
 
 ***
 
-**Significance.** This files the registry window no-go cited in the SAT branch
-of [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  The three
+**Significance.** This files the window no-go cited in the SAT branch of
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].  The three
 clauses rule out three tempting window-only closures simultaneously: entropy
 does not collapse, dyadic-class pinning retains a positive crossover deficit,
 and excluding deep residue neighborhoods would also encounter the trivial
 cycle.  The result is a trilemma/no-go, not a CARRY kill.
 
-**Clause-level reconciliation.** L566 quotes all three clauses from registry
-row L395 and carries the L343 non-transfer fence in the same sentence.  This
-claim recovers that named registry input.  The nearby constants in L341 are not
+**Clause-level reconciliation.** L566 quotes all three clauses of the
+trilemma and carries the L343 non-transfer fence in the same sentence.  This
+claim files that named input.  The nearby constants in L341 are not
 duplicates: L341(v)'s \(1.50658\) is its Chernoff drift entropy, while
-\(1.5056439\) here is L395's CARRY-language entropy.  The exact deficit display
-is repeated deliberately because it is a clause of both the registry input and
-its L566 consumer.
+\(1.5056439\) here is the trilemma's CARRY-language entropy.  The exact deficit
+display is repeated deliberately because it is a clause of both the quoted
+input and its L566 consumer.
 
 **Sign-site.** Clause (c) is the sign-site: \(t(x)=v_2(x+1)\) is unbounded on
 the exact ramp \(x=2^k-1\to-1\) in \(\mathbb Z_2\).  Its smallest value occurs
@@ -71,13 +72,16 @@ trilemma on L566's bounded-depth SAT branch, where it fences window-only
 instruments]].
 
 **Standing and provenance.** Recorded by its author; tier 0.  The statement is
-relocated from registry row L395 as quoted in L566; that in-tree page itself
-quotes the source registry at recorded standing.  The constructive entropy
-witness and the pin-ceiling lemma are not present here, so in this tree the
-claim's warrant lives OUTSIDE the tree.
+quoted from L566, which records the trilemma at author-recorded standing.  The
+constructive entropy witness and the pin-ceiling lemma are not present here, so
+no proof of clauses (a) and (b) is filed in this repository.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the face/map
 vocabulary; L343, at tier 1, is cited only as the object of the non-transfer
-fence.  No warrant is inferred from the fact that L566 already quotes the row.
+fence.  No warrant is inferred from the fact that L566 already quotes the
+trilemma.  The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is unchanged;
+there is no verification record to update because the claim has had no
+independent verification.
 
 **How to verify.** Compare the three clauses and fence against L566's SAT
 parenthesis.  Run `python3 evidence/main.py --quick` for exact certificates
@@ -88,7 +92,7 @@ parenthesis.  Run `python3 evidence/main.py --quick` for exact certificates
 \]
 which prove \(0.0849625\le\log_2 3-3/2<0.0849626\).  The same leg checks
 \(t(2^k-1)=k\), \(T(1)=2\), \(T(2)=1\), and \(t(1)=1\).  It treats
-\(h_\infty=1.5056439\) as a named registry constant and does not reconstruct
+\(h_\infty=1.5056439\) as a named quoted constant and does not reconstruct
 the entropy witness.
 
 **What this claim does NOT assert.** It does not prove the zero-entropy
@@ -102,12 +106,12 @@ to the CARRY face, not the validity of L343 on the DIV face.
 
 - [x] The trilemma, depth-window convention, L343 fence, and \(+1\) sign-site
   are carried with fresh exact checks of every elementary display.
-- [ ] The entropy construction and pin-ceiling proof remain external-warrant;
-  an independent in-tree adversarial pass is open.
+- [ ] The entropy construction and pin-ceiling proof remain unproved in this
+  repository; an independent adversarial pass is open.
 
 **Next:**
 
-1. Reconstruct the L395 entropy witness and pin-ceiling quantifiers from the
-   source proof before using either as a theorem of this tree.
+1. Reconstruct the entropy witness and pin-ceiling quantifiers before using
+   either as a theorem of this tree.
 2. Audit any proposed SAT-window separator against all three clauses at once;
    evading only one arm does not evade the trilemma.

@@ -6,9 +6,9 @@ desc: |
   Port_inf strength (deviant-exponential models, v2(3^N + 1)
   cofinal in the model's own order), and the named gap's "visibly
   does not smuggle" becomes checkable syntactic criteria discharged
-  per family in a 26-row table over F7/F2/F1/F4. Adopted row of
-  record; the forcing valuation law re-verified in-tree. Map: per
-  L159's setting.
+  per family in a 26-row table over F7/F2/F1/F4. Clauses (i)-(ii)
+  author-recorded; the forcing valuation law verified in-tree. Map:
+  per L159's setting.
 tags: []
 sources: []
 id: L415
@@ -25,9 +25,9 @@ statement: |
   valuations v2(3^N + 1) are COFINAL IN THE MODEL'S OWN ORDER as N
   ranges over the model's exponents -- for every element B of the
   model, some N has v2(3^N + 1) > B. (Three independent
-  constructions in the source estate; cofinality in the model's
-  own order is the quantifier the compactness sketch demands, and
-  it kills Port_inf, not merely every finite d.) Such a model is
+  constructions are recorded; cofinality in the model's own order
+  is the quantifier the compactness sketch demands, and it kills
+  Port_inf, not merely every finite d.) Such a model is
   non-elementary over the standard one in exactly this way, since
   the standard model obeys the exact law of clause (iii).
   (ii) SMUGGLING DISCHARGE: the criterion "the committed sign-blind
@@ -37,7 +37,7 @@ statement: |
   (X)-boundary fence -- and is discharged family-by-family against
   each family's pinned fragment in a per-family discharge/
   obligation table covering all four rowed families (F7, F2, F1,
-  F4; 26 rows with sentence-level citations in the source estate).
+  F4; a recorded 26-row table with sentence-level citations).
   (iii) STANDARD LAW (the forcing fact, exact): in the standard
   model, v2(3^N + 1) = 2 for N odd and 1 for N even -- bounded by
   2 -- so cofinal valuations as in (i) certify non-elementarity.
@@ -71,20 +71,13 @@ exponent induction. Clause (i) supplies the construction -- at Port_inf
 strength, stronger than the door's "no finite d" conjecture -- and clause (ii)
 turns "visibly does not smuggle" into syntactic criteria a reader can check
 against the committed family data. The door's A0-row upgrade is the claim
-owner's call, not this filing's: this page records the earlier record's closure
-at its honest grade.
+owner's call, not this filing's: this page records the closure at its honest
+grade (tier 0).
 
-**Statement notes (fidelity).** The source row of record is the
-Blind_F ownership row of the earlier record's cross-face armada
-(its registry id L415, alias night3_blind_f_owner), which carries
-an independent fresh-context adversarial verification THERE
-(its Tier 1) -- standing this tree records but cannot warrant. The
-source's consumer-audit clause (no page of its wiki or lean tree
-leaned on the unproved claim; quadruple-replicated) is a fact
-about the earlier record, recorded here as provenance, not
-restated as a clause about this tree. The discharge table itself
-stays with the earlier record; this filing carries its verdict
-and its criteria, not a re-execution.
+**Statement notes (fidelity).** Clauses (i) and (ii) are
+author-recorded: the three model constructions and the 26-row
+discharge table are not held in this repository; this filing
+carries their verdict and criteria, not a re-execution.
 
 **How to verify.** Clause (iii) is elementary: 3^2 = 9 == 1
 (mod 8), so 3^N == 3 (mod 8) for N odd (giving 3^N + 1 == 4
@@ -93,23 +86,27 @@ and its criteria, not a re-execution.
 law by direct exact-integer valuation over N = 1..4000 (`--full`:
 N = 1..40000) and checks the two mod-8 congruences symbolically
 over the same range; exit 0 = green, runtime seconds. Clauses (i)
-and (ii) are adopted at recorded standing; verifying them here means
-re-running the earlier record's constructions and table against the
-committed family data -- the promotion path, deliberately not
-claimed by this filing.
+and (ii) are author-recorded; verifying them here means constructing
+the models and executing the discharge table against the committed
+family data -- the promotion path, deliberately not claimed by this
+filing.
 
-**Area frame.** [[theory/wall/_index|The wall chapter's disposition of
-the prior registry's two-legged doctrine row names this claim as
-the filed Blind_F ownership leg: the adjudication of who owns the
-sign datum below induction, carried at the filing's honest grade —
-in-tree proof for the valuation law, adopted source standing for
-the model closure — with the walled ideation-kills door enforcing
-the same ownership discipline in the negative]].
+**Area frame.** [[theory/wall/_index|The wall chapter names this claim
+as the filed Blind_F ownership leg of the two-legged sign-datum
+doctrine: the adjudication of who owns the sign datum below
+induction, carried at the filing's honest grade — in-tree proof for
+the valuation law, author-recorded standing for the model closure —
+with the walled ideation-kills door enforcing the same ownership
+discipline in the negative]].
 
 **Standing.** Clause (iii) proved (elementary, machine-checked
-in-tree); clauses (i)-(ii) adopted from the source row of record
-at its recorded standing. Recorded by the filing author (tier 0);
-never promoted by its own filer. Consumers: the
+in-tree); clauses (i)-(ii) author-recorded, their constructions and
+table not held here. Recorded by the filing author (tier 0); never
+promoted by its own filer. The statement text was reworded to
+remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged (the text before rewording is at
+revision `e5da114b8a51fbf58695844b79608aa523b9191e` of this path).
+Consumers: the
 prop3_below_induction door's named-gap paragraph cites this claim;
 the A0 verdict-table row of L159 remains conditional until the
 claim owner reads this filing and rules.
@@ -118,15 +115,15 @@ claim owner reads this filing and rules.
 
 - [x] Clause (iii) proved in-tree (the elementary mod-8 valuation
   law), machine evidence green in quick and full modes.
-- [x] Clauses (i)-(ii) adopted from the source row of record at its
-  recorded standing; tier 0, never promoted by its own filer.
+- [x] Clauses (i)-(ii) author-recorded; tier 0, never promoted by
+  its own filer.
 - [x] The
   [[research/wall/sign_datum/blind_f_ownership_l415/doors/recorded_ideation_kills_sign/_index|recorded_ideation_kills_sign]]
   door walled: six graded ideation kills, each with its kill mechanism, grade,
   and opt-in.
-- [ ] The promotion path: re-run the source lane's constructions and
-  the 26-row discharge table against the committed family data --
-  deliberately not claimed by this filing.
+- [ ] The promotion path: construct the models and run the 26-row
+  discharge table against the committed family data -- deliberately
+  not claimed by this filing.
 - [ ] The claim owner's ruling on L159's conditional A0
   verdict-table row, which cites this filing.
 

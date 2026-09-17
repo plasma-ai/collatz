@@ -89,9 +89,11 @@ d bits of endpoint congruence: k0 + d = (n - 1) + d <= n - 1 forces
 d = 0. Class-guaranteed families have zero depth budget at the
 horizon. In particular the jump recession directions +e_{x+1} and
 +e_x — which acquire their growing D-read exactly from endpoint
-depth growing with scale — are class-unrealizable at c = 1: the L7
-realization hypothesis provably fails for the class-family method at
-the horizon schedule. (Stronger, and consumed by the door's
+depth growing with scale — are class-unrealizable at c = 1: the
+recession-reduction realization hypothesis (P7 of L167's proof: a
+family of increment vectors realized by windows with arbitrarily
+large starts) provably fails for the class-family method at the
+horizon schedule. (Stronger, and consumed by the door's
 verdicts: at c = 1 the window length is tied to the scale itself, so
 no fixed increment vector is realized by any class at arbitrarily
 large starts at all.)

@@ -23,8 +23,9 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 **The gap.** The primary charge route prices each beyond-threshold
-non-dipping window at g*(j) + 1 ~ 0.664 j + 1 via Lemma ST (a
-source-registry artifact riding row L383, recorded standing). ST is
+non-dipping window at g*(j) + 1 ~ 0.664 j + 1 via Lemma ST (quoted at
+recorded standing alongside the far-band cap
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]]). ST is
 stated for CROSSING windows; the composite applies it to every
 beyond-threshold non-dipping window, and that scope extension has
 not been confirmed. This is a scope check, not new mathematics:

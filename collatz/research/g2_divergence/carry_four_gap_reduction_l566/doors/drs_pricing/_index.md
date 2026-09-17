@@ -21,9 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.**
 
-**The gap.** The SAT branch's occupancy theorem (source registry
-row L398, now filed as
-[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at tier 0) kills bounded-depth divergence
+**The gap.** The SAT branch's occupancy theorem (filed as
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]] at
+tier 0) kills bounded-depth divergence
 outright by (B+1)-bonacci thinning with exact finite run mass,
 and extends to window-shallow orbits -- but it names its own
 unreached stratum: DRS, the deep-run spray, the one unconditional

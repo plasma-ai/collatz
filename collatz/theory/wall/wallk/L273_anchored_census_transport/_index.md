@@ -227,9 +227,8 @@ in exact integer arithmetic. The grade is the author's (tier 0).
    ([[research/wall/wallk/anchored_census_transport_l273/doors/general_q_transport/_index|general_q_transport]]).
 2. Attack the pointwise strata floors in the repaired wording against
    [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]]'s
-   certificate terrain (the fresh reconstruction of source registry L405),
-   keeping this claim's discipline -- survive transport or declare the
-   coupled read
+   certificate terrain, keeping this claim's discipline -- survive
+   transport or declare the coupled read
    ([[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel_k_program]]).
 3. Record the classification and density of the odd q on each side
    of the fence (ord(2) mod q^r even with the half-power hitting

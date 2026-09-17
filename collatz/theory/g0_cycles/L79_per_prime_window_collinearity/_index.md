@@ -174,13 +174,9 @@ divisor-lattice dictionary behind every hit statement), L75 (window
 membership depends only on n/k, so W_B is a union of full rays),
 and L78 (the terminology rule, the relation shapes, and the
 sup-norm minimum behind (iv)(b)) -- all five are listed; the short
-row line was a row defect, not a mathematical one. Second, the
-source registry carried an earlier duplicate fold of this same
-lemma under a distinct id (L61) at a lower tier; the registry's own
-canonicality ruling marked the L79 row canonical and the duplicate
-retired, ids never reused, statements verbatim-identical -- this
-page is the unique rewrite and no separate claim exists for the
-retired id. Third, clause (ii) is complementary to L3's convergent
+row line was a row defect, not a mathematical one. Second, this page is
+the unique statement of this lemma in this repository; no duplicate
+claim exists. Third, clause (ii) is complementary to L3's convergent
 clause (each window ratio is a continued-fraction convergent of
 log_2 3): (ii) is a statement about the JOINT set of window pairs,
 proved independently by the determinant argument, and the two are

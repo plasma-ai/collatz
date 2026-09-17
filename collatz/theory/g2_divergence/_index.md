@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-17T18:00:24Z
 ---
 
 # theory/g2_divergence
@@ -37,40 +37,43 @@ carrier row; the conditional template L566 shares its depth split
 by classical logic and consumes none of its results. Map: T.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
-financing source rows are not refiled is false because L536--L539
-now stand at tier 0. The mathematical core is not refuted;
-qualified successor: L565.
+financing inputs have no claim card of their own here is false
+because L536--L539 stand at tier 0. The mathematical core is not
+refuted; qualified successor: L565.
 
 [[theory/g2_divergence/L417_carry_four_gap_reduction/_index|L417_carry_four_gap_reduction/]]: L417 — REFUTED AS WRITTEN: its blanket assertion that the
-composed source rows are not refiled is false because L540--L545
-now stand at tier 0. The mathematical core is not refuted;
-qualified successor: L566.
+composed inputs have no claim card of their own here is false
+because L540--L545 stand at tier 0. The mathematical core is not
+refuted; qualified successor: L566.
 
-[[theory/g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]: L418 — REFUTED AS WRITTEN: its “not refiled except L402”
-registry predicate is false because L543--L545 now stand at tier 0.
-The mathematical core is not refuted; qualified successor: L567.
+[[theory/g2_divergence/L418_deep_funnel_identification/_index|L418_deep_funnel_identification/]]: L418 — REFUTED AS WRITTEN: its predicate that no quoted input
+except L402 has a claim card of its own here is false because
+L543--L545 stand at tier 0. The mathematical core is not refuted;
+qualified successor: L567.
 
-[[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]: L419 — REFUTED AS WRITTEN: its blanket “not refiled” predicate
-is false for source id L404, now L545 at tier 0. Source ids
-L385/L406/L408/L409/L410 remain source-only. The mathematical
+[[theory/g2_divergence/L419_coset_minimum_reduction/_index|L419_coset_minimum_reduction/]]: L419 — REFUTED AS WRITTEN: its blanket predicate that no quoted
+input has a claim card of its own here is false for the kernel
+aggregate, filed as L545 at tier 0; its other quoted inputs
+remain author-recorded premises without cards. The mathematical
 core is not refuted; qualified successor: L568.
 
 [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539_chain_suffix_visit_cap/]]: L539 (the chain-suffix visit cap): on its exact L330/L341(vi)
-import cone, the source registry's chain probe caps the
-short-gap spray channel by 2^{0.9501j+o(j)}, proves that an
-O(j)-strength cross-run counting transplant is impossible, and
-records summable weighted mass on every remaining window class.
-Map: T / Syracuse odd points.
+import cone, the recorded chain probe caps the short-gap spray
+channel by 2^{0.9501j+o(j)}, records that an O(j)-strength
+cross-run counting transplant is impossible, and records
+summable weighted mass on every remaining window class.
+Author-recorded. Map: T / Syracuse odd points.
 
-[[theory/g2_divergence/L540_carry_window_trilemma/_index|L540_carry_window_trilemma/]]: L540 (the CARRY window trilemma): registry row L395
-constructively refutes zero-entropy collapse at 1.5056439
-bits/step, prices every union of odd dyadic classes at deficit
-log2(3)-3/2 = 0.0849625... bits/step, and records that the +1 pole
-leaves the trivial cycle in every bounded-depth window. Map: T.
+[[theory/g2_divergence/L540_carry_window_trilemma/_index|L540_carry_window_trilemma/]]: L540 (the CARRY window trilemma): zero-entropy collapse is
+constructively refuted at 1.5056439 bits/step, every union of odd
+dyadic classes is priced at deficit
+log2(3)-3/2 = 0.0849625... bits/step, and the +1 pole leaves the
+trivial cycle in every bounded-depth window. Author-recorded.
+Map: T.
 
 [[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541_saturation_ledger_and_dfa/]]: L541 (the bounded-depth saturation ledger and DFA obstruction):
 an exact Kummer carry ledger and discounted conservation law,
-the source registry's two-gauge Cesaro split, golden-mean
+the recorded two-gauge Cesaro split, golden-mean
 no-00 positional language, the finite theorem that no odd u
 survives four successive triplings in that language, and the
 in-tree seam identity s_2(3x+1) = s_2(x) - Z(x) on the saturated
@@ -92,18 +95,18 @@ supply obeys the exact ceiling max(1, 2^(j-E-l)), so in-block
 supply dies at scale l >= j. Map: shortcut T on the plus lane
 and its Syracuse odd-point return.
 
-[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544_deep_funnel_single_inequality/]]: L544 (deep-funnel single inequality): registry row L400 records
-the depth-a demand 1/(a+1) against available mass 3/(5a^3), its
-five-constraint round-4 restatement, the AM-9 complexity floor,
-and the lambda >= 1 Baker fence, with the repair rider intact.
-Map: shortcut T on the plus lane.
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544_deep_funnel_single_inequality/]]: L544 (deep-funnel single inequality): the depth-a demand 1/(a+1)
+against available mass 3/(5a^3), its five-constraint round-4
+restatement, the AM-9 complexity floor, and the lambda >= 1 Baker
+fence, author-recorded with the repair rider intact. Map: shortcut
+T on the plus lane.
 
-[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545_kernel_exact_aggregate_and_pricing/]]: L545 (kernel exact aggregate and pricing): source registry row
-L404 records THEOREM K-MOM at every 3-adic scale, the counting law
-N_tau(Y) <= 2Y^(log_3 2), and a five-direction quantitative
-closure of aggregate detours; the residual is pointwise
-coset-segment minima, not another aggregate estimate. Map: charter
-family M_{3,c}, c=+1/-1, in Syracuse block form.
+[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545_kernel_exact_aggregate_and_pricing/]]: L545 (kernel exact aggregate and pricing): THEOREM K-MOM at every
+3-adic scale, the counting law N_tau(Y) <= 2Y^(log_3 2), and a
+five-direction quantitative closure of aggregate detours,
+author-recorded; the residual is pointwise coset-segment minima,
+not another aggregate estimate. Map: charter family M_{3,c},
+c=+1/-1, in Syracuse block form.
 
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548_pointwise_strata_floor_repair/]]: L548 (repaired pointwise-strata floor package): signed periodic
 tails and block tails obey exact min-representative floors with
@@ -675,56 +678,68 @@ divergence proof would need reads the open doors; a reader asking
 what has been ruled out reads the walls and the no-go claims; both
 ledgers are exact.
 
-**The prior registry's rows, terminally dispositioned.** Eleven rows selected
-for relocation now have tier-0 claim folders in this area:
-L357 at [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], L358 at
+**Relocated and unfiled results.** Eleven results relocated at recorded
+standing have tier-0 claim folders in this area: the chain-pin weld
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], the corridor
+entrance-band package
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
-L382 at
+the corridor middle-band wedge kill
 [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
-L383 at [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]],
-L390 at [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]], L395 at
-[[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]], L397 at
-[[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]], L398 at
-[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]], L399 at
-[[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]], L400 at
-[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and L404 at
-[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]].  The
-pointwise-strata row L403 was not transcribed: its licensed mathematics was
+the far-band window cap
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], the
+chain-suffix visit cap
+[[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]], the CARRY
+window trilemma
+[[theory/g2_divergence/L540_carry_window_trilemma/_index|L540]], the saturation
+ledger and DFA
+[[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]], the
+bounded-depth occupancy split
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]], the
+depth-mantissa factorization
+[[theory/g2_divergence/L543_depth_mantissa_factorization/_index|L543]], the
+deep-funnel single inequality
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]], and
+the kernel exact aggregate and pricing law
+[[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]].
+The pointwise-strata floor was not transcribed: its licensed mathematics was
 re-derived and filed, with repaired wording, as
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].  Registry
-row L401 remains blocked because its source wording is refuted and no repaired
-wording is recorded; its surviving tax-gap datum remains on the existing door.
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]].  The
+NR+/NR- closure attempt remains blocked because its recorded wording is
+refuted and no repaired wording is recorded; its surviving tax-gap datum
+remains on the existing door.
 
-The proposed located-digit-wall relocation, registry row L385, stays
-unfiled on two explicit extraction grounds.  Its symbols
+The proposed located-digit wall stays unfiled on two explicit extraction
+grounds.  Its symbols
 \(Z^\ast_{\mathrm{filt}}\), `filt`, and the 299-block scan predicate have no
 in-tree definitions or executable census, while \(R_j\) already has several
-incompatible in-tree meanings, including the DIV entry count.  The row reopens
-only when definitions and a reproducible scan identify a self-contained
-proposition without overloading that symbol.
+incompatible in-tree meanings, including the DIV entry count.  The proposal
+reopens only when definitions and a reproducible scan identify a
+self-contained proposition without overloading that symbol.
 
-The other thirty-two no-mint decisions are exhaustive.  Existing claim
-folders make duplicate mints unnecessary for L328, L341, L343, L393, L396,
-and L402.  L353 and L354 are superseded, the latter by the corrected chain
-recorded on L335's saturation door; L342 is terrain assigned to L335's
-realizability door.  L181, L222, L340, L344, L352, L355, and L430 are
-post-mortem or process records — L181's surviving instruments are rebuilt
-at [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]] and
-[[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]], and L430's
+The remaining no-mint decisions are exhaustive.  Existing claim folders make
+duplicate mints unnecessary for L328, L341, L343, L393, L396, and L402.
+An earlier draft-stage discharge of the rotation constant budget is superseded
+by [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]], and
+an earlier discharge of the saturation chain by the corrected chain recorded
+on L335's saturation door; the realizability miss-rate terrain is assigned to
+L335's realizability door.  The
+surviving generating-function instruments are rebuilt at
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]] and
+[[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]], and the
 rebuilt kernel path is the kernel-port door of
-[[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348]], which names
-the workspace stack L392 that never landed.  L408, L409, L410, and L414
-belong to their composite or family; L406 is a source judgment rather than
-theorem-warrant.  The twin control instrument is NOT among them: it is
-filed at full strength as
+[[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348]].  The twin
+control instrument is filed at full strength as
 [[theory/g2_divergence/div/L413_twin_dwell_cap/_index|L413]], the chain-avoidance
-restoration of the dwell cap on the 3n-1 side.  L384, L388, and L389 are
-conclusion-only records from which no exact proposition can be extracted
-without invention.  L386, L387, L391, L392, and L394 are pricing,
-execution, or workspace records rather than claims.  L339 and L405 belong
-to the wall-k family, and L345 was explicitly retired into L380.  These
-decisions preserve their routing information without minting duplicate,
-underdetermined, or non-propositional rows.
+restoration of the dwell cap on the 3n-1 side.  Conclusion-only, pricing,
+execution, and process records from which no exact proposition can be
+extracted without invention are not minted.  The mirror-calculus and
+backward-walk certificate results belong to the wall-k family
+([[theory/wall/wallk/L563_mirror_calculus_package/_index|L563]],
+[[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564]]),
+and the deep-horn demand ledger's deep-top share is carried by
+[[theory/g1_tower/L380_theorem_nd/_index|L380]].  These decisions preserve
+routing information without minting duplicate, underdetermined, or
+non-propositional rows.
 
 The two id-less import legs that preceded this census stand independently
 as [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]] and

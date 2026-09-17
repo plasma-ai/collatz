@@ -166,8 +166,7 @@ named, and the roadmap carries it.
 slack-indexed tail. L564 carries the exit leg's census certificates on the
 binary alphabet and shares (c)'s conventions verbatim.
 
-**Registry provenance.** The source-registry label `L339` is provenance only and
-is not a claim id. L563 is a fresh filing by reconstruction; nothing here
+**Provenance.** L563 is a fresh filing by reconstruction; nothing here
 imports a grade.
 
 ## Roadmap

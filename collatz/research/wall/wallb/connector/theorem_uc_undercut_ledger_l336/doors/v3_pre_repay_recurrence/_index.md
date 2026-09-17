@@ -71,20 +71,21 @@ sibling claim
 past an explicit threshold every arrival mantissa is the CANONICAL
 representative of its word-determined 3-adic class -- the residual
 is x2-x3 coset equidistribution, not irrationality measure and not
-word statistics). The rest stands at recorded standing, not refiled:
-(1) the SELF-FUNDING-WORD PIN (its deep-horn demand-ledger row,
-registry id L345, verified there): the twin 17-cycle's parity word
+word statistics). The rest stands at recorded standing: (1) the
+SELF-FUNDING-WORD PIN (author-recorded; its demand ledger has no card
+here): the twin 17-cycle's parity word
 W = 11110111000 is self-funding with only 96/41 bits (~2.4%)
 margin and is plus-realizable at every finite length, while the
 unique 2-adic realizer of W^inf is -17 < 0 -- NO sign-blind
 ledger or word-statistics sharpening can close this gap (the
 instrument-class ceiling this door's "quantitative, not
-structural" demand encodes); the same row's exit horizon (X-5:
-Lambda -> infinity along any infinite anchor chain on
+structural" demand encodes); the same demand ledger's exit horizon
+(X-5: Lambda -> infinity along any infinite anchor chain on
 distinct-value orbits) and Baker-dark-anchor lemma (deep anchor
 chains eventually invisible to every Baker-genre floor) type which
-surfaces remain visible. (2) The ROUND-4 CONSTRAINT SET (registry
-id L400, verified there): the residual restated against proved
+surfaces remain visible. (2) The ROUND-4 CONSTRAINT SET (filed as
+[[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](b)--(d)
+at tier 0): the residual restated against proved
 constraints (R1)-(R5) with exact margins; the AM-9 COMPLEXITY
 FLOOR p_w(N) > 1.7095 (N - log2 y*) kills every aperiodic word of
 complexity slope < 1.7095 -- the entire "perturb the 17-cycle
@@ -94,10 +95,14 @@ four-decimal floor of 1/(L3 - 1) -- 1.7095 < 1/(L3 - 1) < 1.7096
 -- the same supercritical-supply constant as L402's
 canonicalization threshold; used here inside a lower bound, where
 the floor is the safe rounding). (3) The NR+/NR- closure attempt
-(registry id L401) is REFUTED AS WORDED in the earlier record
-itself and is not refiled here; its surviving observation -- the
-deciding constant is the tax gap 123 = 3 x 41, the +1's arrival
-premium -- is carried by the funding law's constants above.
+is REFUTED AS WORDED and has no card here; L544(e)'s rider
+withholds L544(a)--(d)'s certified margin until both repair
+re-mints it names (this closure and the pointwise strata floors,
+narrowed as
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]])
+land. Its surviving observation -- the deciding constant is the
+tax gap 123 = 3 x 41, the +1's arrival premium -- is carried by
+the funding law's constants above.
 
 **Reopen condition.** A mechanism candidate for a positive lower
 bound on pre-repay arrival mass (or a refutation family recurring

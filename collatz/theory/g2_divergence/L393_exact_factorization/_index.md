@@ -62,9 +62,9 @@ statement: |
   consuming routes are vacuous on the kill(FD) cell. Dependency
   cone, explicit: L330 + L343 + L341 (filed;
   [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]) and
-  [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], which
-  relocates the registry L357 weld at tier 0 --
-  if the weld falls, the reduction (d) falls; (a)-(c) stand
+  the chain-pin weld
+  [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]], filed at
+  tier 0 -- if the weld falls, the reduction (d) falls; (a)-(c) stand
   regardless.
 status: proved
 tier: 0
@@ -177,7 +177,9 @@ closes at that layer by ledger positivity; other layers of the twin
 comparison are not claimed). No integer divergent orbit is asserted
 anywhere: every witness object behind (c) is a profile or a
 residue-class family, and the fence itself is what blocks promoting
-them to integers.
+them to integers. The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is
+unchanged (see the verification record).
 
 **Post-L683 reading.** [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
 (tier 2) gives the reciprocal-sum floor on every divergent positive
@@ -248,10 +250,10 @@ door.
 
 ## Roadmap
 
-- [x] Registry row L357's corridor weld is relocated at tier 0 as
+- [x] The corridor weld clause (d) rides is filed at tier 0 as
   [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]]; clause (d)'s
-  conditional cone is wholly named in-tree. If L535 falls, (d) falls;
-  (a)--(c) stand regardless.
+  conditional cone is wholly named on filed claims. If L535 falls, (d)
+  falls; (a)--(c) stand regardless.
 - [ ]
   [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|two_band_residual]]
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4

@@ -1,10 +1,10 @@
 ---
 name: theory/g2_divergence/div/L536_corridor_entrance_band_package
 desc: |
-  L536 (the source-registry corridor entrance-band package):
-  tilt survival, the per-letter ceiling, n=1200 cocycle brackets,
-  uniform confinement, entrance-band closure, and Lemma ST's dwell
-  charge. Registry row L358, relocated at recorded standing. Map:
+  L536 (the corridor entrance-band package): tilt survival, the
+  per-letter ceiling, n=1200 cocycle brackets, uniform confinement,
+  entrance-band closure, and Lemma ST's dwell charge.
+  Author-recorded, quoted from its door page and L565. Map:
   T / Syracuse odd points.
 tags: []
 sources: []
@@ -13,8 +13,8 @@ statement: |
   Let T(x) = (3x+1)/2 for odd x and x/2 for even x on the positive
   integers, write its odd points in Syracuse form, and use the block,
   window, corridor-width W, gap gamma, and threshold conventions of
-  L341 and the source-registry corridor rows. Put L3 = log2(3) and
-  x* = L3/(L3-1). At source-registry row L358's recorded standing:
+  L341 and the recorded corridor package. Put L3 = log2(3) and
+  x* = L3/(L3-1). At author-recorded standing:
   (i) TILT-SURVIVAL: tilting to the iid geometric law at x* gives
   confined-word count
   <= 2^{(h_inf-c1/W^2)m+O(1)}, where h_inf = 1.5056439 and
@@ -33,12 +33,12 @@ statement: |
   h_2 in [0.827043,0.827955],
   h_3 in [1.120200,1.121809],
   h_4 in [1.256709,1.258755], and
-  h_6 in [1.376003,1.378666]. The source deficit criterion
+  h_6 in [1.376003,1.378666]. The package's deficit criterion
   delta W^2 >= 0.8 passes at all four widths, and h_2 >= 0.827 > 0
   is the branching lemma of L341's erratum at cocycle-model level.
   (iv) THEOREM U: for every positive integer L, the uniform
   confinement deficit satisfies d(L) >= 0.626/(2L+1)^2; the
-  source's exact-negative-binomial calculation gives
+  recorded exact-negative-binomial calculation gives
   ~1.8/(2L+1)^2 for L <= 156.
   (v) COROLLARY EB: the entrance band
   (Theta_eps(j),gamma*(j)] closes at the
@@ -50,15 +50,16 @@ statement: |
   w <= W_F(j)}.
   (vi) LEMMA ST supplies the per-window dwell charge
   g*(j)+1 ~ 0.664j+1 used by L565's primary charge route.
-  FENCES: delta, gamma*, W_F, g*, and the O(1) term are the source
-  rows' named quantities carried at recorded standing; their omitted
-  definitions and the n=1200 factor enumeration are not reconstructed
-  by this filing. The bracket certification asserts rather than
-  proves its “complexity = n+1” factor-enumeration claim. Approximate
-  signs and displayed decimal precision are retained as such, and no
-  uniformity beyond the quoted clauses is asserted.
+  FENCES: delta, gamma*, W_F, g*, and the O(1) term are the
+  package's named quantities carried at author-recorded standing;
+  their omitted definitions and the n=1200 factor enumeration are
+  not reconstructed by this card. The bracket certification asserts
+  rather than proves its “complexity = n+1” factor-enumeration
+  claim. Approximate signs and displayed decimal precision are
+  retained as such, and no uniformity beyond the quoted clauses is
+  asserted.
   [map: T; odd points in Syracuse form; blocks and corridor windows
-  per L341 and the quoted source-registry convention]
+  per L341 and the quoted corridor convention]
 status: proved
 tier: 0
 depends_on:
@@ -90,7 +91,7 @@ with the two-band partition of
 program to the middle and far caps without asserting that either cap
 has been independently verified.
 
-**Sign-site.** The source package's priced point is
+**Sign-site.** The package's priced point is
 \(x_* = L_3/(L_3-1)\). Its entropy
 \(h_\infty=1.5056439\), the \(c_1/W^2\) survival deficit, and the
 repelling-fixed-point exponent \(-2\log_2(x_*-1)\) are carried
@@ -101,20 +102,22 @@ sign-sensitive theorem.
 **Dependency roles.**
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341 supplies the
 capacity-crossing erratum 0.6642j = j/h_inf that clause (i)'s Paley--Zygmund
-block-escape argument theorem-backs, at source-registry row L358's recorded
-standing]].
+block-escape argument theorem-backs, at author-recorded standing]].
 
 **Standing and provenance.** Recorded by its author; tier 0. The
-statement relocates source-registry row L358 (recorded standing, not
-previously refiled in this corpus) via the in-tree door and L565 pages
-that quote it; the claim's warrant lives OUTSIDE the tree -- no independent
-adversarial pass has touched it here. The filing relocates the
-statement, never the warrant. Carried caveat: the bracket
-certification asserts its factor-enumeration complexity
-“complexity = n+1” rather than proving it.
+statement is quoted from the door page and the L565 page that record
+the package at author-recorded standing; no proof of the package is
+filed in this repository, and no independent adversarial pass has
+touched it here. The card records the statement, not a proof. Carried
+caveat: the bracket certification asserts its factor-enumeration
+complexity “complexity = n+1” rather than proving it.
+The statement text was reworded to remove predecessor
+identifiers and stale standing glosses; its mathematical content is unchanged;
+there is no verification record to update because the claim has had no
+independent verification.
 
 **How to verify.** Compare every clause with
-[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the source door]]
+[[research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band/_index|the door page that records the package]]
 and compare Lemma ST's charge with L565's statement.
 `evidence/main.py` uses integer powers and `Fraction` arithmetic to
 certify a rational interval for \(L_3\), the induced interval for
@@ -125,15 +128,15 @@ the conservative displayed deficits
 shape comparison \(0.626\le1.8\). It does not rerun the
 Paley--Zygmund proof, the n=1200 factor enumeration, the exact-NB
 calculation, or Corollary EB's threshold bookkeeping. Clause (vi)'s
-attribution of Lemma ST to registry row L358 rests on L565's grouping
-of the corridor-window vocabulary rows rather than on the door page,
+placement of Lemma ST inside this package rests on L565's grouping of
+the corridor-window vocabulary inputs rather than on the door page,
 which does not name Lemma ST; the charge itself is quoted from L565's
 statement.
 
 ## Roadmap
 
-- [x] The six quoted package clauses and their caveats are relocated
-  with the external-warrant fence explicit.
+- [x] The six quoted package clauses and their caveats are filed with
+  the no-proof-here fence explicit.
 - [ ] Recompute the n=1200 exact-rational certificates from an
   independently specified cocycle and prove the factor-enumeration
   complexity before any promotion.

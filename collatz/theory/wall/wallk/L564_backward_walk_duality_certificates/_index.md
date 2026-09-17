@@ -112,11 +112,11 @@ representatives are `1 + 3^tau` and `2 + 2*3^tau` — both above the threshold.
 So the exhaustive finite enumeration at depths up to 56 extends to every depth,
 and clause (4) is unconditional in `tau`.
 
-**Registry provenance.** The source-registry label `L405` is provenance only
-and is not a claim id. L564 is a fresh filing by reconstruction: the source
-records the `tau >= 55` threshold and the exception count but names neither
-stem and exhibits no table. Clause (4) confirms the source's wording, names the
-two stems, shows the threshold optimal, and strengthens `10^9` to `5*10^9`.
+**Provenance.** L564 is a fresh filing by reconstruction; nothing here imports
+a grade. The reconstructed record gave the `tau >= 55` threshold and the
+exception count but named neither stem and exhibited no table. Clause (4)
+confirms that threshold, names the two stems, shows the threshold optimal, and
+strengthens `10^9` to `5*10^9`.
 
 ## Roadmap
 

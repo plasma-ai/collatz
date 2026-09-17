@@ -31,7 +31,7 @@ is complete and negative
 no reachable ST statement exists in the repo, its git history, or
 the published record (Terras 1976 read whole at source; six
 distinctive-string searches empty, logged) — the fork below settles
-as "no source statement exists on either row." But the verdict's
+as "no source statement exists on either side." But the verdict's
 positive half re-scopes the door rather than walling it: every
 displayed constant decodes exactly into Terras's admissible-word
 count — h_inf = log₂(3)·H(1/log₂3) = 1.5056439... is the
@@ -57,23 +57,23 @@ lead):
 is a one-sentence charge quote whose own fences decline the
 content, the source door never names ST, "crossing window" -- the
 class ST is said to be stated for -- is undefined in-tree, and the
-provenance is forked across source-registry rows -- L358 (the
-entrance-band package, now L536) against L383 (the far-band row,
-now [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]]),
+provenance is forked between two filed packages -- the entrance-band
+package L536 against the far-band cap
+[[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]] --
 both tier 0. So the door is not "confirm the scope at write-up":
 there is no "as written" to check. It is a missing-statement gap,
 and its resolution is an IMPORT act -- file ST's source statement
-with its window-class quantifier explicit, settle the L358/L383
-fork by source lookup, and only then assess the extension from the
-stated class to every beyond-threshold non-dipping window. Until
-that import lands, the composite's citable text consumes ST only
-as a named hypothesis on the crossing class.
+with its window-class quantifier explicit, settle the L536/L538
+fork by reading both cards, and only then assess the extension
+from the stated class to every beyond-threshold non-dipping
+window. Until that import lands, the composite's citable text
+consumes ST only as a named hypothesis on the crossing class.
 
-**Second import item, same registry read.** L538 clause (ii)
-states no exit-type or gap quantifier -- a one-line source lookup,
-load-bearing for any up-exit use below the exact-certificate end
-(the lead's finding). The lookup that files ST's statement settles
-it in the same pass.
+**Second import item, same pass.** L538 clause (ii)
+states no exit-type or gap quantifier -- a one-line quantifier to
+import, load-bearing for any up-exit use below the
+exact-certificate end (the lead's finding). The import that files
+ST's statement settles it in the same pass.
 
 **The fallback's financing is open.** The ST-free route charges
 2 L*(j) - 1 per run

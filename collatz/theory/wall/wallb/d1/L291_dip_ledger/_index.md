@@ -170,10 +170,10 @@ pd-recurrence (OL0) and the per-step ledger (W2) are
 [[theory/wall/wallb/d1/L241_prepayment_ledger/_index|L241]]'s; the base
 objects at the proof layer — D3's attained max, the pd predicate,
 and the potential Phi(x) = x^24 2^{5 D3(x)} — are consumed as
-defined objects: their source row was a pointer to a proof artifact,
-ruled out of refiling on format grounds, and a kernel warrant for
-these objects, when one lands, flows through the corpus audit
-manifest, never through that row id. From
+defined objects from the amortization interface shell, which has no
+claim of its own: its content is a pointer to a proof artifact, not a
+stated proposition; a kernel warrant for these objects, when one
+lands, flows through the corpus audit manifest. From
 [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] this claim consumes
 RL1, RL-defer, and the N1-N3 certificates with K_up and the wall;
 from [[theory/wall/wallb/d1/L266_every_horizon_demand/_index|L266]] it
@@ -223,13 +223,14 @@ identity already carries the drop once, and any 24-weighted guess
 double-counts it. The dependency set above is rebuilt from the
 verification record's itemized upstream reads (the frozen compressed
 line carried an unresolved placeholder; the in-cluster edges are
-L265 and L266, with L304, L241, L29(1), L267 cited bare — L267 is
-the unfiled shell pointer-row, see conventions above — and the
-construction-lane rows consumed as data). The machine leg is restated
-by content and re-homed into this folder, self-contained per the
-area's evidence law. The open face is a door: the dip dichotomy —
-bounded versus unbounded dip profiles, both sides open, the named
-head that [[theory/wall/wallb/d1/L292_three_roads/_index|L292]]'s trichotomy
+L265 and L266, with L304, L241, L29(1) cited bare — the amortization
+interface shell, which has no claim of its own, see the conventions
+above — and the construction-lane rows consumed as data). The machine
+leg is restated by content and re-homed into this folder,
+self-contained per the area's evidence law. The open face is a door:
+the dip dichotomy — bounded versus unbounded dip profiles, both sides
+open, the named head that
+[[theory/wall/wallb/d1/L292_three_roads/_index|L292]]'s trichotomy
 works pointwise.
 
 ## Roadmap

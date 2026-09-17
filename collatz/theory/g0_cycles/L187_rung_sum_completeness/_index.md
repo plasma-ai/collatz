@@ -117,12 +117,6 @@ of that verification (revision, scope, verdict) is retained in this
 repository; the tier rests on this card's assertion until a record is filed
 under `evidence/verify/` or the tier is revised.
 
-**Provenance note.** Two old-corpus registry rows are absorbed by this
-page's content: L124 (the silent-regime additive decomposition) and
-the window-sweep leg of L123 (dense certified window sweeps; the rest
-of L123 lands with [[theory/g0_cycles/L367_rc0_statement/_index|L367]]). The
-old ids are retired, not refiled.
-
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim in the Hercher-capstone stratum: the completeness theorem that
 makes the silent-regime shortlist a classification rather than a

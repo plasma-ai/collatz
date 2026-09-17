@@ -245,11 +245,15 @@ a separately named non-ledger payoff.
   [[theory/g2_divergence/div/L581_supercritical_count_escape/_index|L581]])
   attacks a smaller cell with one more hypothesis in hand. Both prices
   stand on the shelf; neither retires the other.
-- [x] The financing legs stand as live tier-0 filings with source
-  provenance retained: L358 -> [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]],
-  L382 -> [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]],
-  L383 -> [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]], and
-  L390 -> [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]].
+- [x] The financing legs stand as live tier-0 filings:
+  [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]]
+  (the corridor entrance-band package),
+  [[theory/g2_divergence/div/L537_corridor_middle_band_wedge_kill/_index|L537]]
+  (the corridor middle-band wedge kill),
+  [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]] (the
+  far-band window cap), and
+  [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]] (the
+  chain-suffix visit cap).
   The re-scoped statement consumes none of them: hypotheses (1)--(5) name
   what a financed instantiation must prove, and the defect record prices
   why the current filings do not prove it.

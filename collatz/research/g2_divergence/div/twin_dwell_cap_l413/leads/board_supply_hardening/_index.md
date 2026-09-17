@@ -47,7 +47,7 @@ dwell cap, whose clause (d) sign-blindness makes the twin's price
 travel with every fixed-width consumption]] and silently asserts
 this claim's cap with it. Each supplier carries a recorded warrant
 rider -- a named open item, a single-source leg, a promotion
-obligation, a registry-quoted cap, a named analytic gap -- and each
+obligation, a cap quoted at recorded standing, a named analytic gap -- and each
 link below hardens exactly one.
 
 *Link 1 -- the twin inventory (in-corpus, statement work).*
@@ -107,8 +107,8 @@ L565's primary charge route.
 
 *Link 4 -- the occupancy cap (in-corpus, filed nowhere else).*
 [[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542's
-occupancy cap F_B(j+1) is quoted from registry row L398 at
-recorded standing, not proved in this tree]]; summing
+occupancy cap F_B(j+1) is quoted at recorded standing, not proved in
+this tree]]; summing
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348(b) Lemma
 T's per-word arithmetic-progression covers -- at most
 floor(2P/3^m) + 1 realizers per in-window word, window-uniform]]
@@ -151,7 +151,7 @@ L328's statement and provenance prose; L188's certified CF ladder;
 L536's statement fences and clause (vi); L494's and L495's
 certificates at their recorded tiers; L348's clauses (b) and (c)
 at its recorded tier; L542's statement (a)/(b) and its
-registry-quoted standing; L541's ledger and gauge; L565's
+author-recorded standing; L541's ledger and gauge; L565's
 financing legs and primary charge route; L566's reduction and
 residual list; and the three filed leads linked above. The
 Gouillon, Laurent-Mignotte-Nesterenko, Holte, and Diaconis-Fulman

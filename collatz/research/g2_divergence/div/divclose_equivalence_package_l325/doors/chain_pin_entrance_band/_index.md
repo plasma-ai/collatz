@@ -1,9 +1,9 @@
 ---
 name: research/g2_divergence/div/divclose_equivalence_package_l325/doors/chain_pin_entrance_band
 desc: |
-  Dormant door recording the earlier record's EXECUTED pass at
-  the contraction question and the corridor entrance band (its rows
-  L357/L358, recorded standing): the chain-pin weld lemmas D1-D5,
+  Dormant door recording the one EXECUTED pass at the contraction
+  question and the corridor entrance band (filed at recorded standing
+  as L535 and L536): the chain-pin weld lemmas D1-D5,
   the tilt-survival theorem closing the entrance band uniformly in
   width, the ceiling theorem killing per-letter Collatz-Wielandt
   certificates, and exact-rational CW brackets h_2..h_6 at n = 1200
@@ -24,11 +24,11 @@ updated: 2026-09-17T13:24:44Z
 **Target.** The same residual as the sibling door
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]:
 the block-run entry-count cap, through the corridor channel. This door records
-that the earlier record already RAN one full pass at the sibling's contraction
-question and at the corridor entrance band, so that nobody re-derives it blind
-or relies on it beyond its standing. Everything below is the earlier record's
-rows of record (its registry ids L357 and L358), author-recorded (its Tier 0):
-recorded here, warranted nowhere in this tree.
+that one full pass at the sibling's contraction question and at the corridor
+entrance band has already been RUN, so that nobody re-derives it blind or
+relies on it beyond its standing. Everything below is author-recorded (tier 0),
+filed as the chain-pin weld L535 and the entrance-band package L536: recorded
+here, independently warranted nowhere in this tree.
 
 **What the pass established (recorded standing).** (1) CHAIN-PIN
 WELD: one-line lemmas D1-D5 (last return; unique realizer via the
@@ -72,13 +72,13 @@ end, ~7.8e6 past the true crossing), the deep tail closes by
 occupancy, and the sole corridor residual is the MIDDLE-BAND WEDGE
 {(gamma, w): gamma*(j,w) < gamma < 1 + j^{3+eps}/2, w <= W_F(j)}.
 
-**Filing route.** Source-registry rows L357 and L358 are relocated,
-respectively, as tier-0 claims
+**Filing route.** The chain-pin weld and the entrance-band package are
+filed, respectively, as tier-0 claims
 [[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] and
 [[theory/g2_divergence/div/L536_corridor_entrance_band_package/_index|L536]].
-This is relocation, not graduation: their warrant remains outside the
-tree, and this door remains dormant pending the fresh-context push
-described below.
+Filing is not graduation: neither claim carries an in-tree warrant
+beyond its author record, and this door remains dormant pending the
+fresh-context push described below.
 
 **Standing and caveats (why dormant, not open-and-consumed).** All of
 it is author-recorded at the source: no fresh-context adversarial

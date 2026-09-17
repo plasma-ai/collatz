@@ -31,6 +31,16 @@ artifacts only through git show at its explicit pin. Beside it,
 staged_record/ keeps the staged statement-correspondence package —
 the object of the fragment's open non-author re-audit.
 
+**Statement rewording.** The card's `statement:` field was reworded after
+both audits, on top of revision e5da114b8, to remove a predecessor identifier
+from its dependency-cone rider (the sentence naming L535); clauses (a)+(b),
+the object audited at pins 97dee8c3ceefca73a2079e4a4250a6d240d02449 and
+363fde285d4b853069cfe1c820ea5d7b50278498, are untouched, and the reworded
+statement is mathematically identical to the audited text, so the audits'
+object is unchanged. The kernel modules under
+`lean/Collatz/G2Divergence/L393_ExactFactorization/` and the staged record are
+untouched.
+
 The complete rerun invocation, from the repository root (every bound
 parameter is required by the harness and recorded here so the run is
 self-contained; exit 0 = green):

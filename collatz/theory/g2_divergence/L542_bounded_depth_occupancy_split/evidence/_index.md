@@ -20,5 +20,4 @@ updated: 2026-09-05T00:54:50Z
 
 Run `python3 main.py --quick` from this folder; the default run and `--quick`
 execute the same checks.  Expected runtime is a few seconds.  The finite orbit
-scans are corroboration, not a proof of registry row L398's universal
-occupancy theorem.
+scans are corroboration, not a proof of L542's universal occupancy theorem.

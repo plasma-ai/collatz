@@ -34,9 +34,15 @@ s_2(T(x)) = 2 s_2(x) + 1 - t - c(x) with t = v_2(x+1) the depth
 toll and c(x) the carry count — the +1's entire ledger presence is
 the toll term.
 
-**What stands (source-registry rows, plain text — not filed in
-this corpus).** A four-layer chain was proved and cross-model
-verified in the earlier record (rows L397 and L398 there):
+**What stands (filed at tier 0 as
+[[theory/g2_divergence/L541_saturation_ledger_and_dfa/_index|L541]] and
+[[theory/g2_divergence/L542_bounded_depth_occupancy_split/_index|L542]];
+author-recorded, no outside verification transfers).** A four-layer
+chain, recorded as the saturation ledger L541 and the occupancy split
+L542, with two exceptions that stay this door's own at recorded
+standing: the seam identity, which L541 files only as an
+underdetermined display beside its own proved 00-free reading (e),
+and the conditional (f)-shaped inputs of layer (iv):
 (i) the ledger identity, exhaustively machine-verified, with the
 exact discounted conservation law
 s_2(x_0) = sum_i 2^{-(i+1)}(t_i + c_i - 1); (ii) a two-gauge
@@ -77,7 +83,8 @@ D_k = O(1) at saturated times — a genuine two-completion pinch
 (digit defect is Archimedean smallness, depth is 2-adic smallness,
 coupled exactly by the seam identity) that no filed claim covers.
 
-**Kill fences (proved no-gos, recorded with the source rows).**
+**Kill fences (author-recorded no-gos, outside L541's and L542's
+statements).**
 The ledger's entire derivable content on (s, t) sequences is two
 doubling inequalities — no closer works without importing
 word-realizability under T; and bounded depth erases the ledger's

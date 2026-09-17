@@ -77,8 +77,7 @@ arithmetic; quick ~0.1 s, full ~0.4 s.
 
 **Significance.** The design constraint that survival counting cannot
 see the sign of the additive constant, made exact for the one
-transfer structure the corpus actually uses; the constraint
-circulated in the prior registry as its own row (L23) and has no
+transfer structure the corpus actually uses; the constraint has no
 separate page in this tree -- this theorem is its exact carrier.
 Clause (i) is what licenses every "holds verbatim for 3n-1" tag
 downstream: the growth bounds and the spectral gap

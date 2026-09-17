@@ -39,10 +39,9 @@ crude version:
   unknowable terrain.
 - **Effective x2x3 density (Bourgain-Lindenstrauss-Michel-Venkatesh
   class)** points the null direction (orbits get close), and at the
-  joint level the corpus's counting lane (source registry row
-  L404, filed as
-  [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
-  at tier 0) is already the sharp per-scale statement; the Fourier
+  joint level the corpus's counting lane
+  ([[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]],
+  tier 0) is already the sharp per-scale statement; the Fourier
   fence closes any completion detour around it.
 
 **Reopen conditions (exact).** (i) A dispersion estimate
