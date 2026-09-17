@@ -25,6 +25,6 @@ Here log is the natural logarithm. The source domain is odd integers, including 
 
 ## Proof and use
 
-**Read status: claims checked; proof not verified.** Section 1's conventions and the theorem were read in [the journal source](source.pdf), page 181. The published proof occupies the following sections and passes through a divisibility formulation and bounds; this page does not reproduce or independently verify it.
+**Read status: claims checked; proof not verified.** Section 1's conventions and the theorem were read in [the journal source](brox_2000_cycles_few_descents.pdf), page 181. The published proof occupies the following sections and passes through a divisibility formulation and bounds; this page does not reproduce or independently verify it.
 
 The result isolates a restricted low-descent regime where infinitely many cycles cannot occur. It gives neither an explicit list of exceptions nor nonexistence of nontrivial positive cycles. The separate Corollary 1.2 states finiteness for each fixed upper bound on delta; it should not be mistaken for a uniform finite bound over all descent counts.

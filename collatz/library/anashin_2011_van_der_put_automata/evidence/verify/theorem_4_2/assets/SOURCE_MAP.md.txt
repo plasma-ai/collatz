@@ -4,29 +4,27 @@ Frozen subject: `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`. Git paths are reposi
 
 ## Reconstruction and exact identities
 
-The retained INPUT_MANIFEST.json is the exact commissioned Git-input manifest: 13034 bytes. OPERATING_INPUTS.json is separately supplied: 2460 bytes. Both complete JSON documents were read.
+All eleven exact Git paths (the four subject and consumer files below and the seven operating files named in prose) were processed by selected-path `git archive` at the full pin and checked against the manifest before semantic reading. For files with allowed_excerpts, whole payloads were handled mechanically in memory only, using `bytes.splitlines(keepends=True)` followed by the exact inclusive slice and byte join. Only verified named excerpts were saved, with disjoint ranges separated and labeled. No excluded partial-file content was displayed or read.
 
-All eleven exact Git paths (the four subject and consumer files below and the seven operating files named in prose) were processed by selected-path `git archive` at the full pin; path-limited `git ls-tree` supplied mode/type/blob identities. Complete payload sizes and SHA-256 values matched before semantic reading. For files with allowed_excerpts, whole payloads were handled mechanically in memory only, using `bytes.splitlines(keepends=True)` followed by the exact inclusive slice and byte join. Only verified named excerpts were saved, with disjoint ranges separated and labeled. No excluded partial-file content was displayed or read.
-
-Exact extracted files are retained under `keeper_inputs/`, with extraction-relative paths in INPUT_IDENTITIES.json. `frozen/` contains full-content inputs; `frozen_excerpts/SOURCE_PATH/FIRST-LAST.txt` contains only authorized ranges. REPRODUCE.md and reconstruct_inputs.py provide an ordinary-clone mechanical reconstruction, with no mathematical test or verdict generation.
+Exact extracted files were delivered under `keeper_inputs/` with the original return. `frozen/` contained full-content inputs; `frozen_excerpts/SOURCE_PATH/FIRST-LAST.txt` contained only authorized ranges. REPRODUCE.md and reconstruct_inputs.py provided an ordinary-clone mechanical reconstruction, with no mathematical test or verdict generation.
 
 ## Subject and primary whole-file identities
 
-| Source path | Mode | Git blob SHA-1 | Whole bytes | Actual semantic read |
-| --- | --- | --- | ---: | --- |
-| `collatz/library/anashin_2011_van_der_put_automata/_index.md` | `100644` | `6068364b3590049f72e630cee861dc26ce08393e` | 5039 | Full, lines 1–91 |
-| `collatz/library/anashin_2011_van_der_put_automata/theorem_4_2.md` | `100644` | `c7f2fbb373e27c55dbf4b169c097565f3e4bc7f1` | 10403 | Full, lines 1–228 |
-| `collatz/library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf` | `100644` | `0896e5eb9550edc42e6127ff699f5975f4efc9af` | 192921 | Only pages 1,2,3,4,6,7,8; full selected images and text |
-| `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md` | `100644` | `3839ba4ac579b7143b192addb11b9b48fb7f5488` | 29206 | Only inclusive 43–65 and 150–172, separately labeled |
+| Source path | Actual semantic read |
+| --- | --- |
+| `collatz/library/anashin_2011_van_der_put_automata/_index.md` | Full, lines 1–91 |
+| `collatz/library/anashin_2011_van_der_put_automata/theorem_4_2.md` | Full, lines 1–228 |
+| `collatz/library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf` | Only pages 1,2,3,4,6,7,8; full selected images and text |
+| `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md` | Only inclusive 43–65 and 150–172, separately labeled |
 
 Both full source pages were displayed with original line numbers, including metadata/navigation/coverage prose and the qualification-only catalog clauses. No link was followed. D49–69 and D90–91: only retained other-source and L289/L290/L491/L114/L128 catalog-hook clauses receive qualification-only treatment. Adjacent source-criterion language, including D61–62, and the unresolved tracking-dictionary boundary remain source-facing subject (REPORT F12/F14).
 
 ## Exact excerpt identities and assessed boundaries
 
-| Source path | Inclusive original lines | Extracted bytes | Actual read |
-| --- | --- | ---: | --- |
-| `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md` | 43–65 | 1496 | Full named excerpt, displayed with original numbering/range label |
-| `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md` | 150–172 | 1613 | Full named excerpt, displayed with original numbering/range label |
+| Source path | Inclusive original lines | Actual read |
+| --- | --- | --- |
+| `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md` | 43–65 | Full named excerpt, displayed with original numbering/range label |
+| `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md` | 150–172 | Full named excerpt, displayed with original numbering/range label |
 
 - C43–65: forecast-bit definition/notation and application context only. Its standing, consequences and dependencies were not judged. The ending sentence is incomplete and was not continued.
 - C150–172: the source-facing clauses in 150–154 and 158–171 were compared. C152 prefix-split display is context only; C155–156 NC1 assertion and its conclusion were read but remain outside the verdict. C150 begins in mid-sentence and no preceding text was read.
@@ -35,17 +33,11 @@ Both full source pages were displayed with original line numbers, including meta
 
 ## Frozen operating inputs (separate from subject content)
 
-Required operating reading began with frozen README.md, then wiki/anatomy.md. All five full required operating files (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md), the harness-supplied root AGENTS.md and the holding-policy excerpt of collatz/library/_index.md were read. Their examples, research names and links were operating context only; none of their targets was followed. All three steps continued the same reviewer session; subsequent steps rechecked identities. No optional approach-vetting, Lean, authoring, campaign launch/runtime guide or other operating page was opened.
-
-## Deployed native operating documents
-
-All ten deployed operating documents (node charter, configuration, template record, three step files and four skill files) were verified as regular files against OPERATING_INPUTS.json before reading, and read in full. The first combined display truncated inside the Fractal skill; that complete identity-checked skill was subsequently displayed/read separately. No missing operating text remains from that display truncation.
-
-Actual own HEAD and the literal charter pin matched the frozen commit. Effective config/step frontmatter preserve the accepted route, no effort override, and backstop:false with blind/sealed/local/no-sync/no-detached/zero child caps. No .codex config, other agent directory, credential file, credential target or credential hash was inspected. No other node content was read, apart from this examination’s own continuation/scratch/returns.
+Required operating reading began with frozen README.md, then wiki/anatomy.md. All five full required operating files (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md), the root AGENTS.md as supplied and the holding-policy excerpt of collatz/library/_index.md were read. Their examples, research names and links were operating context only; none of their targets was followed. No optional approach-vetting, Lean, authoring or other operating page was opened.
 
 ## Primary pages: rendering, display, context and assessment
 
-Each selected page was independently rendered with `pdftoppm -f PAGE -l PAGE -r 150 -png -singlefile FROZEN_PDF PREFIX`. All seven resulting full PNGs were displayed using view_image at original detail. No crop or author image was used. Each selected page was separately extracted with `pdftotext -f PAGE -l PAGE -layout FROZEN_PDF PAGE.txt`; all seven complete text files were displayed/read. This was PDF text extraction, not OCR. The exact per-page rendered/text bytes are retained under primary_pages/ and identified below.
+Each selected page was independently rendered with `pdftoppm -f PAGE -l PAGE -r 150 -png -singlefile FROZEN_PDF PREFIX`. All seven resulting full PNGs were displayed using view_image at original detail. No crop or author image was used. Each selected page was separately extracted with `pdftotext -f PAGE -l PAGE -layout FROZEN_PDF PAGE.txt`; all seven complete text files were displayed/read. This was PDF text extraction, not OCR. The per-page rendered/text files were delivered under primary_pages/ with the original return and are listed below.
 
 | One-based page | Rendered | Displayed | Text extracted/read | Selected semantic assessment | Other full-page context actually read, without proof/truth assessment |
 | ---: | --- | --- | --- | --- | --- |
@@ -57,32 +49,30 @@ Each selected page was independently rendered with `pdftoppm -f PAGE -l PAGE -r 
 | 7 | Full, 150 dpi | Full, no crop | Full/full | (3.7), literal coset discrepancy and (3.8), Theorem 3.1/(3.9) with printed attribution, kernel definition, Theorem 4.2 and both conditions (F2/F8–F11) | Automatic-sequence definition, Theorem 4.1 and Note 4.3; no independent automaticity/equivalence result or source-proof verification |
 | 8 | Full, 150 dpi | Full, no crop | Full/full | Printed page number and “Proof of Theorem 4.2” heading location only (F1/F13) | Formal-series/algebraic background, Theorems 4.4/4.5, and opening proof text/formula through the page-ending incomplete sentence. No correctness assessment of these results or proof-derived inference; no continuation beyond page 8 |
 
-No page 5 or any other page was rendered, displayed, text-extracted or semantically read. Full-PDF bytes were hashed; `pdfinfo -f 1 -l 1` was processed mechanically and only the file page-count field (11) was exposed. No additional page content was obtained from that metadata check. Printed selected page numbers agree with one-based file page numbers.
+No page 5 or any other page was rendered, displayed, text-extracted or semantically read. `pdfinfo -f 1 -l 1` was processed mechanically and only the file page-count field (11) was exposed. No additional page content was obtained from that metadata check. Printed selected page numbers agree with one-based file page numbers.
 
-| Own artifact | Page | Bytes |
-| --- | ---: | ---: |
-| `primary_pages/page_01.png` | 1 | 321272 |
-| `primary_pages/page_01.txt` | 1 | 4825 |
-| `primary_pages/page_02.png` | 2 | 313472 |
-| `primary_pages/page_02.txt` | 2 | 3388 |
-| `primary_pages/page_03.png` | 3 | 400257 |
-| `primary_pages/page_03.txt` | 3 | 3893 |
-| `primary_pages/page_04.png` | 4 | 348143 |
-| `primary_pages/page_04.txt` | 4 | 3354 |
-| `primary_pages/page_06.png` | 6 | 325469 |
-| `primary_pages/page_06.txt` | 6 | 3397 |
-| `primary_pages/page_07.png` | 7 | 277704 |
-| `primary_pages/page_07.txt` | 7 | 3123 |
-| `primary_pages/page_08.png` | 8 | 294925 |
-| `primary_pages/page_08.txt` | 8 | 3435 |
+| Own artifact | Page |
+| --- | ---: |
+| `primary_pages/page_01.png` | 1 |
+| `primary_pages/page_01.txt` | 1 |
+| `primary_pages/page_02.png` | 2 |
+| `primary_pages/page_02.txt` | 2 |
+| `primary_pages/page_03.png` | 3 |
+| `primary_pages/page_03.txt` | 3 |
+| `primary_pages/page_04.png` | 4 |
+| `primary_pages/page_04.txt` | 4 |
+| `primary_pages/page_06.png` | 6 |
+| `primary_pages/page_06.txt` | 6 |
+| `primary_pages/page_07.png` | 7 |
+| `primary_pages/page_07.txt` | 7 |
+| `primary_pages/page_08.png` | 8 |
+| `primary_pages/page_08.txt` | 8 |
 
 ## Other actual exposure and limits
 
-- Harness/user commission and step prompts, root AGENTS instructions, developer/tool instructions and the available-skill catalog were read. Only the four manifest-listed native skill bodies were read.
-- Read-only Git metadata: own-worktree HEAD and exactly the eleven input mode/type/blob rows. Complete payloads and later keeper copies were hashed mechanically. No excluded partial-file bytes reached semantic tool output.
-- Native outputs read: own empty subscription tables at startup, preparation end, WORK start/end and final delivery; own remaining time/cost at preparation, WORK and final-delivery checkpoints; complete own finish/stop command help. Final closure records identify the permitted own-finish action after package publication. No inbox/feed/activity or other-node data was read.
-- Own continuation, identity/exposure records, render/text artifacts, partial/final report/map, reconstruction instructions/code and keeper bytes were the only additional filesystem reads/writes. STOP existence-or-symlink, local UTC, exact rendering-tool path resolution and mechanical check/copy/hash outputs were inspected. No broad process search or background writer was used.
+- Read-only Git metadata for exactly the eleven input paths was read. No excluded partial-file bytes reached semantic tool output.
+- The reviewer's own identity/exposure records, render/text artifacts, report/map drafts, reconstruction instructions/code and keeper bytes were the only additional filesystem reads/writes. No broad repository search was used.
 - The held-source statements and permitted arithmetic/index translations are the assessed items. Source proofs, contextual additional results, journal-publication metadata, citation-circulation history and historical author reading behavior are not independently established. Selected proof contexts end outside the packet and remain unresolved. None supplies a proof/truth warrant.
 - No linked research/catalog target, other primary/edition/erratum, prior report, author/private-root material, omitted consumer line, ledger or dependency standing was read. No math computation, trajectory experiment, automaton reconstruction, Lean, claim/tier or consumer-result verdict occurred.
 
-No excluded-content exposure is recorded. REPORT.md gives the source-facing comparison findings F1–F14 and the scoped PASS. The exact exposure of contextual proof/other-result text is broader than the semantic assessment and is disclosed above. The final private package is identified by handoff.ready.json; exact file hashes and residual/writer closure facts are recorded there. Final delivery adds only own-package integrity reads and the permitted lifecycle action; no additional mathematical context is consumed.
+No excluded-content exposure is recorded. REPORT.md gives the source-facing comparison findings F1–F14 and the scoped PASS. The exact exposure of contextual proof/other-result text is broader than the semantic assessment and is disclosed above.

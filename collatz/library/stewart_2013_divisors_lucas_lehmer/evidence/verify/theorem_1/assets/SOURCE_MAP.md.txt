@@ -4,11 +4,11 @@ Final source map. REPORT.md gives a scoped PASS for literal source-statement fid
 
 ## Frozen identity and reconstruction
 
-All Git inputs below are pinned to commit `32f81992f067a88df97639cb5ac5908582b82986`, tree `0a8e03455262cd4616210ef136f560e0921e9c54`. Every whole-file byte count, SHA-256, Git blob SHA-1, and Git mode matched before semantic reading. The required INPUT_MANIFEST.json bytes are retained at `keeper_inputs/INPUT_MANIFEST.json`. The designated OPERATING_INPUTS.json bytes are retained at `keeper_inputs/OPERATING_INPUTS.json`. The commission supplies no independent expected digest for the latter manifest.
+All Git inputs below are pinned to commit `32f81992f067a88df97639cb5ac5908582b82986`, tree `0a8e03455262cd4616210ef136f560e0921e9c54`. Every whole-file identity matched before semantic reading.
 
 The allowed Git-byte snapshot lives at `keeper_inputs/frozen/`. Unrestricted files use their repository-relative paths. Restricted files exist only under their source path plus `.lines-FIRST-LAST`; their whole-file bodies have not been saved. These retained bytes support reconstruction of the permitted packet even if the historical commit is not available. They do not reconstruct the excluded full consumer or catalog, and they do not constitute a complete Git tree.
 
-For a clone containing the full commit, use selected-path `git archive --format=tar COMMIT -- PATH...`, selecting exactly the eleven manifest paths. The archive was held in memory, not written as a keeper containing excluded full bodies. For every member, check regular-file type, byte count, SHA-256, and Git blob SHA-1 before display; verify Git mode/blob with `git ls-tree COMMIT -- PATH`. Git blob identity is SHA1 of `b"blob " + str(len(b)).encode() + b"\0" + b`. For a restricted member, process whole bytes opaquely, then use the exact slice procedure below and write only the named slices. No newline conversion, text decoding/re-encoding, trimming, or unlabeled concatenation is permitted.
+For a clone containing the full commit, use selected-path `git archive --format=tar COMMIT -- PATH...`, selecting exactly the eleven manifest paths. The archive was held in memory, not written as a keeper containing excluded full bodies. For every member, check regular-file type and verify its Git mode with `git ls-tree COMMIT -- PATH` before display. For a restricted member, process whole bytes opaquely, then use the exact slice procedure below and write only the named slices. No newline conversion, text decoding/re-encoding, trimming, or unlabeled concatenation is permitted.
 
 ```python
 lines = whole_file_bytes.splitlines(keepends=True)
@@ -17,16 +17,16 @@ begin = sum(len(line) for line in lines[:first_line - 1])
 end = begin + len(excerpt)
 ```
 
-Check each inclusive range against its recorded byte interval, length, and SHA-256. For the holding policy, line 970 was mechanically confirmed as the exact `***` separator before the body slice. The separator and excluded surrounding content were not displayed. All output copies have regular-file mode 100644. Copy verification is an identity check only; it supplies no source-reading or truth warrant.
+Check each inclusive range against its recorded byte interval. For the holding policy, line 970 was mechanically confirmed as the exact `***` separator before the body slice. The separator and excluded surrounding content were not displayed. All output copies have regular-file mode 100644. Copy verification is an identity check only; it supplies no source-reading or truth warrant.
 
-## Source subjects and primary — full identities
+## Source subjects and primary
 
-| Repository-relative path | Mode | Bytes | Git blob SHA-1 | Actual semantic reading |
-| --- | --- | ---: | --- | --- |
-| `collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` | 100644 | 5294 | `f3295833b949df5ccf4b9ccb25d5d1359a27983f` | Full digest lines 1–87 read; source-facing scope assessed as detailed in REPORT.md. |
-| `collatz/library/stewart_2013_divisors_lucas_lehmer/theorem_1.md` | 100644 | 6446 | `a1639b430ca05a27089045370cc066c82eb3fcef` | Full theorem page lines 1–145 read; Theorem 1 and necessary explicit definitions/qualifications assessed. |
-| `collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf` | 100644 | 259247 | `df23581aab01d4112675a315fd3f263b391b47a3` | Whole bytes hashed/copied; only pages 1–4 rendered, displayed and read as separately registered below. |
-| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 100644 | 39855 | `c570b73fee2b63fc38f25c9f7e717b0e7771b2da` | Exactly lines 455–470 read from the sixteen-line slice; source-facing 455–466 assessed, 467–470 context only. |
+| Repository-relative path | Actual semantic reading |
+| --- | --- |
+| `collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` | Full digest lines 1–87 read; source-facing scope assessed as detailed in REPORT.md. |
+| `collatz/library/stewart_2013_divisors_lucas_lehmer/theorem_1.md` | Full theorem page lines 1–145 read; Theorem 1 and necessary explicit definitions/qualifications assessed. |
+| `collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf` | Whole bytes hashed/copied; only pages 1–4 rendered, displayed and read as separately registered below. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | Exactly lines 455–470 read from the sixteen-line slice; source-facing 455–466 assessed, 467–470 context only. |
 
 ## Exact excerpts and separate assessment labels
 
@@ -42,12 +42,6 @@ Ranges are one-based and inclusive. Byte intervals are zero-based and half-open 
 ## Git operating-policy identities and actual reads
 
 The seven operating-policy files (`README.md`, `wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md`, `campaign/guides/verification.md`, `AGENTS.md`, and `collatz/library/_index.md` lines 971–1014 only) are operating rules, not mathematical subjects. General examples and links in these permitted pages were read as operating context; no link was followed.
-
-## Deployed operating identities and actual reads
-
-All ten deployed operating documents (node charter, configuration, template record, three step files and four skill files) were semantically read in full; initially truncated permitted displays were completed by subsequent displays. No `.codex` configuration, credential, credential target, or excluded node content was inspected.
-
-Other actual operating exposure consists of the commission/harness instructions and the two identity manifests, each in full; command help for `fractal radio subs`, `fractal node time remaining`, `fractal node cost remaining`, `fractal node finish`, and `fractal node stop`; and the reviewer's own empty subscription table and own remaining-resource outputs. No native message/activity or other node listing was read. The reviewer's newly created REPORT.md, SOURCE_MAP.md, frontier, and own mechanical receipts are continuation records, not additional independent source inputs.
 
 ## Primary rendering, display, reading, and assessment register
 
@@ -112,13 +106,11 @@ No necessary explicit support for the assessed fidelity comparison was found out
 
 ## Keeper snapshot inventory
 
-The following files are exact input copies, verified when written and rechecked at the WORK boundary and by fresh selected-path Git extraction during final delivery. The four independently generated primary images are inventoried separately above. Final checks confirm all input/image identities and complete reading labels; no background writer remains. No listed final artifact is edited after publication.
+The following files are exact input copies, verified when written and rechecked by fresh selected-path Git extraction during final delivery. The four independently generated primary images are inventoried separately above.
 
-| Output-relative path | Bytes |
-| --- | ---: |
-| `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` | 5294 |
-| `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/theorem_1.md` | 6446 |
-| `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf` | 259247 |
-| `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-455-470` | 1187 |
-| `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-455-466` | 917 |
-| `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-467-470` | 270 |
+- `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md`
+- `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/theorem_1.md`
+- `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf`
+- `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-455-470`
+- `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-455-466`
+- `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-467-470`

@@ -14,3 +14,9 @@ updated: 2026-09-11T01:52:43Z
 [[library/terras_1976_stopping_time_problem/evidence/verify/_index|verify/]]: Independent statement-fidelity reviews with their exact subjects and source reconstruction.
 
 ***
+
+This directory holds the source-fidelity examination record for this source
+and the exact inputs needed to recover its scope: the frozen source card and
+extract pages it reviewed and the consumer indices it compared them against.
+Retaining a record verifies no source proof, consumer application or claim
+tier.

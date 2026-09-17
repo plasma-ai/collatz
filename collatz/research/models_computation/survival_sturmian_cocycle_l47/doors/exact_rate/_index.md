@@ -10,14 +10,16 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-15T12:54:42Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/_index|..]]
 
-[[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/evidence/_index|evidence/]]: ...
+[[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/evidence/_index|evidence/]]: Exploratory Lean construction for the Construction and Lemmas 3–4 of the
+matrix-lift argument, with its clause-to-declaration correspondence; an
+author check outside the accepted import closure, conferring no tier.
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift|mather_language_lift]]: Finite-memory language lift for the Morris variational interface: a
 first-letter-labeled higher-block graph with one matrix block per edge

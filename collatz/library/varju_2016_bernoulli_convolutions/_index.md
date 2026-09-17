@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/varju_2016_bernoulli_convolutions/varju_2016_bernoulli_convolutions.pdf|varju_2016_bernoulli_convolutions.pdf]] is the canonical source.
 
+Held as
+[varju_2016_bernoulli_convolutions.pdf](varju_2016_bernoulli_convolutions.pdf):
+274,980 bytes, SHA-256
+`26eabdc37e59b44804d9b679acfeb95a7ba25625657f6c066770f76b9d292977`.
+
 ## Digest and reading status
 
 Peter P. Varju, *Recent progress on Bernoulli convolutions*, arXiv:1608.04210v1

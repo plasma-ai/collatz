@@ -30,11 +30,12 @@ concern positive rational cycles, as detailed below. It must not be read here
 as an exclusion of negative cycles or as a theorem about a corpus-defined
 class of balanced or Christoffel words.
 
-**Read status: partial statement and definition extraction.** The displayed
-statement and the listed definitions were compared against page images.
-The trivial-cycle boundary and the correspondence to the corpus terminology
-remain unresolved. No complete, unqualified theorem import or blanket
-claims-checked status is asserted.
+**Read status: claims checked**, limited to the displayed statement and the
+listed definitions; the proof is unread. The displayed statement and the
+listed definitions were compared against page images. The trivial-cycle
+boundary and the correspondence to the corpus terminology remain unresolved.
+No complete, unqualified theorem import or blanket claims-checked status is
+asserted.
 
 The proof begins immediately after the statement on printed page 8
 (PDF index 8). Only its heading was inspected for this location; its argument

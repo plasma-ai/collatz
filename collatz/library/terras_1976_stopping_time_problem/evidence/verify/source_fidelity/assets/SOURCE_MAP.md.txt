@@ -1,16 +1,6 @@
----
-name: library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/source_map
-desc: |
-  Printed-page mapping and reproducible Poppler image instructions for the Terras source-fidelity review.
-tags: []
-sources: []
-created: 2026-09-11T01:51:24Z
-updated: 2026-09-11T01:51:40Z
----
+# Independent source-image map
 
-# library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/source_map
-
-This map accompanies [the review](_index.md). It identifies the Terras article within the
+This map accompanies `REPORT.md`. It identifies the Terras article within the
 held seven-sheet PDF and the source images used for the focused comparison.
 The article is Riho Terras, *A stopping time problem on the positive integers*,
 *Acta Arithmetica* 30 (1976), 241-252.
@@ -43,10 +33,10 @@ From the repository root, with Poppler installed, choose an output directory
 outside tracked content and render the canonical source. For example:
 
 ```sh
-mkdir -p tmp/terras_source_fidelity_1743
+mkdir -p tmp/terras_source_fidelity
 pdftoppm -png -r 180 \
   collatz/library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf \
-  tmp/terras_source_fidelity_1743/terras_sheet
+  tmp/terras_source_fidelity/terras_sheet
 ```
 
 The separate larger inspections used PDF sheet 3 at 300 dpi with the following

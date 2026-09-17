@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/zdun_2014_embedding_problem_iteration/zdun_2014_embedding_problem_iteration.pdf|zdun_2014_embedding_problem_iteration.pdf]] is the canonical source.
 
+Held as
+[zdun_2014_embedding_problem_iteration.pdf](zdun_2014_embedding_problem_iteration.pdf):
+411,333 bytes, SHA-256
+`0ab9d453b3d71bbf04e07ba51cd6459ffaa5064a54a949994e6b1ebe7122988d`.
+
 ## Digest and reading status
 
 Marek Cezary Zdun, *The embedding problem in iteration theory*, ESAIM

@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bourgain_varju_2010_expansion_sld/bourgain_varju_2010_expansion_sld.pdf|bourgain_varju_2010_expansion_sld.pdf]] is the canonical source.
 
+Held as
+[bourgain_varju_2010_expansion_sld.pdf](bourgain_varju_2010_expansion_sld.pdf):
+210,796 bytes, SHA-256
+`4cca2184078d800609defec5ed4dcc5be736180d9a7c02924690d98babdd0356`.
+
 ## Digest and reading status
 
 Jean Bourgain and Peter P. Varju, *Expansion in SL_d(Z/qZ), q arbitrary*,

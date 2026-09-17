@@ -7,7 +7,7 @@
     7,
     8
   ],
-  "tools_versions": "Poppler 26.07.0 (observed in PREPARE)",
+  "tools_versions": "Poppler 26.07.0",
   "commands": [
     {
       "argv": [
@@ -273,5 +273,7 @@
   "retention_edition": {
     "kind": "mechanically rebased selected-page command record",
     "maintenance": "../RETENTION.json"
-  }
+  },
+  "outputs_retained": false,
+  "outputs_note": "The outputs listed above are the names the commands wrote to; they are not retained. Rerun the commands on the held PDF on the source card to regenerate them."
 }

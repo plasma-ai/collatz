@@ -47,9 +47,10 @@ The principal exclusion is
 [[library/knight_2026_high_cycles/theorem_5_4|Theorem 5.4 (Main result), with its definitions and unresolved boundary]],
 printed page 8, PDF index 8 (file page 9).
 
-Read status: **partial statement and definition reading**. Inspected material
-comprises the cover for identity; printed pages 1–2 for the map and cycle
-ordering; selected passages of page 3 for parity vectors, Equation (2.1),
+Read status: **claims checked**, limited to the statement line of Theorem 5.4
+and the definitions it uses; the rest of the paper is unread. Inspected
+material comprises the cover for identity; printed pages 1–2 for the map and
+cycle ordering; selected passages of page 3 for parity vectors, Equation (2.1),
 positive terms and the restriction to aperiodic vectors; the opening circuit
 definition on page 4; Definition 4.1 on page 5; and the statement line of
 Theorem 5.4 on page 8. These are six distinct content pages, with partial

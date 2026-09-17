@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-14T21:28:37Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/schinzel_1967_two_theorems_gelfond
@@ -15,7 +15,7 @@ updated: 2026-09-14T21:28:37Z
 [[library/schinzel_1967_two_theorems_gelfond/fundamental_logarithm_estimate_interfaces|fundamental_logarithm_estimate_interfaces]]: Schinzel's Section 2 Theorems 1 and 2: prime-ideal order and ordinary
 modulus estimates, with complete opening parameters and dependence cases.
 
-[[library/schinzel_1967_two_theorems_gelfond/source.pdf|source.pdf]]: ...
+[[library/schinzel_1967_two_theorems_gelfond/schinzel_1967_two_theorems_gelfond.pdf|schinzel_1967_two_theorems_gelfond.pdf]]: ...
 
 ***
 
@@ -23,7 +23,7 @@ modulus estimates, with complete opening parameters and dependence cases.
 
 A. Schinzel, *On two theorems of Gelfond and some of their applications*, Acta Arithmetica 13(2) (1967), 177–236.
 
-[Public bibliographic record](https://doi.org/10.4064/aa-13-2-177-236). Journal scan in facing-page spreads; journal year verified on the printed title page. Held as [source.pdf](source.pdf): 3,268,911 bytes, SHA-256 `6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2`. The scan is retained unchanged, with 31 physical file pages. Page references use printed journal pagination. File page 1 contains the title page on the right (printed p. 177, unnumbered on that title page), beside p. 176 of the preceding article; file page 2 contains pp. 178–179, and file page 3 contains pp. 180–181. The header of p. 236 is visible on the left of file page 31. These locators distinguish the article's printed range from the surrounding spread content.
+[Public bibliographic record](https://doi.org/10.4064/aa-13-2-177-236). Journal scan in facing-page spreads; journal year verified on the printed title page. Held as [schinzel_1967_two_theorems_gelfond.pdf](schinzel_1967_two_theorems_gelfond.pdf): 3,268,911 bytes, SHA-256 `6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2`. The scan is retained unchanged, with 31 physical file pages. Page references use printed journal pagination. File page 1 contains the title page on the right (printed p. 177, unnumbered on that title page), beside p. 176 of the preceding article; file page 2 contains pp. 178–179, and file page 3 contains pp. 180–181. The header of p. 236 is visible on the left of file page 31. These locators distinguish the article's printed range from the surrounding spread content.
 
 ## Digest and reading status
 

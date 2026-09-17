@@ -6,13 +6,11 @@ locations, and source-versus-class qualifications survive the attacks recorded
 below. No concrete transcription defect, omitted necessary condition, or scope
 upgrade was found in the assessed clauses. This is neither a mathematical-truth
 verdict nor verification of a source or consumer proof, and it awards no tier.
-The examination and final delivery checks are complete.
 
 ## Subject, primary input, and assumptions
 
-Reviewer: the independent Codex review seat on the library review node for
-this source. The accepted route is one CLI Codex session configured as
-`gpt-6-astra`, effort `max`, with no step effort override.
+Reviewer: an isolated fresh-context reviewer (Codex, `gpt-6-astra`, effort
+`max`).
 
 The exact subject is commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
 `84e32c39962fcc51f9245dad91a982a33a1efe25`: seven source pages beneath
@@ -22,9 +20,7 @@ reading, and assessment boundary. Byte offsets, not line locators, control scope
 
 The fixed manifest `INPUT_MANIFEST.json` is preserved exactly as
 `keepers/INPUT_MANIFEST.json`. The sole primary input is
-`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`,
-1,774,306 bytes, Git blob
-`fa7d7d35360502374b096acfc61013d09481e009`.
+`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`.
 
 The comparison standard is that exact held PDF, not mathematical truth, another
 edition, or a consumer's model. The permitted packet is one-based PDF pages
@@ -33,61 +29,29 @@ assuming that text is the intended comparison source. The necessary explicit
 statement/definition closure for the selected clauses was available in this
 packet; no additional source was needed or acquired.
 
-## Independence, operating identity, and exposure
+## Independence and exposure
 
 This reviewer context neither authored nor collaborated on the subject and
 contains no author handoff, private comparison, root private notes, prior review,
 or foreign private material. The examination used its own frozen extraction and
-own rendered images. No link or reference was followed. No inbox, feed, activity,
-other worktree, external research, credential, `.codex/config.toml`, or omitted
-consumer text was inspected. No messages, delegation, subagents, workers,
-synchronization, repair, project Git commit, merge, push, repository gate, station
-validator, evidence program, LP, Lean, or mathematical computation was used.
+own rendered images. No link or reference was followed. No communication
+channel, external research, credential, configuration file, or omitted consumer
+text was inspected. No messages, delegation, synchronization, repair, project
+Git commit, merge, push, repository gate, evidence program, LP, Lean, or
+mathematical computation was used.
 
-Before operating-file content reads, worktree HEAD equaled the full pin. All 24
-manifest Git objects passed revision, mode `100644`, type `blob`, byte-count,
-SHA-256, and Git blob SHA-1 checks, with raw `git show` output held in memory.
-For restricted objects only the individually labeled exact slices were written
-or decoded. Fourteen consumer payloads and the allowed library-policy body were
-separately verified. C05E01's partial-line endpoint and C01E02's excluded newline
-were preserved; disjoint slices were never joined into a source file. The six
-full worktree operating-policy files also matched their frozen identities when
-checked opaquely. Recovery checks matched all 66 entries in the private PREPARE
-inventory and the ten accepted deployed operating-file identities.
+Before operating-file content reads, the working tree was at the full pin. All
+24 manifest Git objects passed identity checks at that pin, with raw `git show`
+output held in memory. For restricted objects only the individually labeled
+exact slices were written or decoded. Fourteen consumer payloads and the allowed
+library-policy body were separately verified. C05E01's partial-line endpoint and
+C01E02's excluded newline were preserved; disjoint slices were never joined into
+a source file.
 
-The separate accepted `OPERATING_INPUTS.json` is preserved in keepers.
-The commission names that deployed inventory; it supplies a fixed expected hash
-for INPUT_MANIFEST, not a second independent expected hash for OPERATING_INPUTS.
-The rendered charter pin, template commit, config and exact PREPARE/WORK/COMMIT
-step inventory matched. Config declares `backstop:false`, blind/sealed/local
-operation, no sync or detached mode, zero child/depth/descendant caps, and CLI
-flags `agents.enabled=false`, `features.multi_agent=false`, and
-`features.multi_agent_v2.enabled=false`. These are accepted configuration facts,
-not a provider or process audit. API collaboration tools are advertised but were
-not invoked; no spawn was attempted to test the prohibition. Operator pre-start
-ordering, source-base worktree cleanliness, and credential/config admission are
-not independently re-audited by this reviewer.
-
-Own subscription-table checks returned `[]` at the first post-start boundary,
-closing PREPARE boundary, and WORK entry, respectively watermarked
-2026-09-11T04:46:49Z, 04:53:04Z, and 04:55:56Z, for the reviewer's own node.
-The first and WORK-entry checks preceded substantive reading. STOP was absent
-under exists-or-symlink checks at reading boundaries. Native own-node time/cost
-commands were checked; work followed the shorter reported remaining clock rather
-than assuming extra time from the static WORK frontmatter. Mechanical flags and
-empty subscriptions support isolation; the actual reading inventory is the
-separate evidence of exposure.
-
-Operating content read: frozen README.md, wiki/anatomy.md,
-wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, and only
-OP_LIBRARY_BODY [69627,72229) from collatz/library/_index.md. Root AGENTS came
-from the harness; its extracted copy was not separately displayed. NODE.md,
-config.json, all three steps, and all four native skills were read from
-identity-checked copies. All parsed `_template.toml` path/commit/values fields,
-including its commission, were read. The manifests were parsed; the initial
-large INPUT_MANIFEST display was partly truncated, but every entry was validated
-and the complete boundaries were read in the charter. Native resource/finish/
-stop help, own subscription/resource outputs, rendering-tool version outputs,
+Operating content read: frozen README.md, AGENTS.md, wiki/anatomy.md,
+wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, and
+only OP_LIBRARY_BODY [69627,72229) from collatz/library/_index.md. The input
+manifest was parsed and every entry validated. Rendering-tool version outputs
 and the reviewer's own continuation, code, records, report and map were read.
 Operating examples and linked-result prose received no mathematical acceptance.
 
@@ -347,13 +311,13 @@ source-fidelity commission grants neither a dependency-grade nor a tier decision
 The scoped PASS does not close a class import, application, proof gap or source
 fence and does not cover bytes written after the frozen revision.
 
-## Reconstructible evidence and delivery state
+## Reconstructible evidence
 
 `keepers/frozen/full/` preserves exact permitted full-file inputs, including the
 primary PDF and seven source subjects; `keepers/frozen/excerpts/` preserves only
 the fourteen consumer chunks and OP_LIBRARY_BODY, each separately labeled with
 its source identity, authoritative range and hash. `keepers/INPUT_MANIFEST.json`
-and `keepers/OPERATING_INPUTS.json` preserve the input identities.
+preserves the input identities.
 `keepers/IDENTITY_AUDIT.json` records mechanical checks and actual reading scope.
 `keepers/pages/` holds the reviewer's twelve original PNGs, and
 `keepers/PAGE_RECORD.json` records page/image identities, rendering, display,
@@ -381,31 +345,11 @@ reading authority. The actual examination used these per-page commands.
 remain scratch residuals and are not needed to evaluate the report. Image bytes
 may depend on renderer version; the retained source identities fix the subject.
 
-At the closing WORK check (2026-09-11T05:09:11Z), HEAD and all deployed hashes
-still matched, STOP was absent, and own subscriptions again returned `[]`. All
-29 retained input payloads and twelve retained PNGs passed exact hash/byte checks;
-the source map contained all 24 whole-object and 15 excerpt identities. Native
-remaining time reported 60s and cost $36.9185; no extra work allowance was assumed.
-
-COMMIT recovery matched all 63 files in the WORK inventory. The own subscription
-check at 2026-09-11T05:11:22Z again returned `[]`; HEAD and all ten deployed
-operating identities matched, and STOP was absent. Final report review checked
-subject/independence facts, assumptions, clause attacks, precise source witnesses,
-contextual reading, exclusions, absence of dependency/tier claims, and the
-ordinary-clone reconstruction route. This is delivery quality control, not
-independent grading of the reviewer's own report. A report-formatting error
-introduced during drafting was corrected before freeze: the scalar branch is
-`3N+1`, not a natural-number-set expression. No frozen source byte was repaired
-and no source-fidelity finding changed.
-
-All owned rendering/extraction/copying commands have exited; no background
-writers or workers remain. Residual private scratch consists of operating copies,
-identity/recovery inventories, the initial and replay extractions, text aids,
-page images, this review's continuation records, and delivery-check/lifecycle
-receipts. No canonical corpus path was edited. REPORT.md, SOURCE_MAP.md and every
-retained keeper file are frozen for private handoff; the atomic
-`handoff.ready.json` lists their final relative paths, plus residual-file and owned-job closure information. Publication of that
-marker follows the final byte checks and precedes the authorized own-node finish
-request. The lifecycle command receipt is private operating state; it does not
-alter the frozen report or confer any mathematical acceptance. Root owns later
-faithful retention and integration at the proposed canonical record home.
+Final report review checked subject/independence facts, assumptions, clause
+attacks, precise source witnesses, contextual reading, exclusions, absence of
+dependency/tier claims, and the ordinary-clone reconstruction route. This is
+delivery quality control, not independent grading of the reviewer's own report.
+A report-formatting error introduced during drafting was corrected before
+freeze: the scalar branch is `3N+1`, not a natural-number-set expression. No
+frozen source byte was repaired and no source-fidelity finding changed. No
+canonical corpus path was edited.

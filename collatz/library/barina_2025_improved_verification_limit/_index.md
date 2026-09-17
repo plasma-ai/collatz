@@ -6,16 +6,16 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Barina (2025): improved verification limit
 
 [[library/_index|..]]
 
-[[library/barina_2025_improved_verification_limit/section_6|section_6]]: The 2025 article reports convergence for every positive start below 2^71; no computation rerun.
+[[library/barina_2025_improved_verification_limit/barina_2025_improved_verification_limit.pdf|barina_2025_improved_verification_limit.pdf]]: ...
 
-[[library/barina_2025_improved_verification_limit/source.pdf|source.pdf]]: ...
+[[library/barina_2025_improved_verification_limit/section_6|section_6]]: The 2025 article reports convergence for every positive start below 2^71; no computation rerun.
 
 ***
 
@@ -27,6 +27,6 @@ The paper documents a distributed exhaustive search, accelerating elementary des
 
 The mathematical limitation is decisive: a finite initial interval leaves all larger starts unresolved. This source also does not supply a new corpus audit of the search or justify a cycle bound without the separate argument connecting coverage to that bound. Its date must remain attached when compared with later computations.
 
-The unchanged [publisher PDF](source.pdf) is redistributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), expressly stated in the article's Open Access notice. Original author and publisher attribution are retained.
+The unchanged [publisher PDF](barina_2025_improved_verification_limit.pdf) is redistributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), expressly stated in the article's Open Access notice. Original author and publisher attribution are retained.
 
-Held as [source.pdf](source.pdf): 862,781 bytes, SHA-256 `764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06`.
+Held as [barina_2025_improved_verification_limit.pdf](barina_2025_improved_verification_limit.pdf): 862,781 bytes, SHA-256 `764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06`.

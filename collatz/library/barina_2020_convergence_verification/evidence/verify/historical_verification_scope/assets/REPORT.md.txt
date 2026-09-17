@@ -1,21 +1,19 @@
 # Barina historical verification scope: independent source-statement review
 
-Decision: **PASS**, within the commissioned source-statement scope. The attempted source-fidelity refutation failed: no concrete error was found in the historical statement, necessary explicit definitions, inspected source locations, or the stated source-to-consumer qualifications. This is **refutation-failed for the scoped fidelity question**, not a proof, historical-computation, consumer-application, numerical, or tier verdict. The scoped examination is complete; this report and its exact keeper inputs form the final private delivery.
+Decision: **PASS**, within the commissioned source-statement scope. The attempted source-fidelity refutation failed: no concrete error was found in the historical statement, necessary explicit definitions, inspected source locations, or the stated source-to-consumer qualifications. This is **refutation-failed for the scoped fidelity question**, not a proof, historical-computation, consumer-application, numerical, or tier verdict. The scoped examination is complete.
 
 ## Subject, reviewer, and exact scope
 
-Reviewer: the isolated CLI Codex/gpt-6-astra session on the library review node for this source. The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
 
 Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
 Frozen tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
-The exact input manifest is retained at [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json). Its commissioned original location was the input directory of the run.
-
 The two full subject pages are `collatz/library/barina_2020_convergence_verification/_index.md` (called **card** below) and `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md` (called **extraction**). Additional interfaces are only these separately retained inclusive excerpts:
 
 - `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`: lines 31–37, 103–118, and 161–171.
 - `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md`: lines 139–145.
 
-The sole primary input is `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`: 205829 bytes. Only one-based PDF pages **1, 2, 3, 6, 7** were rendered or read. [SOURCE_MAP.md](SOURCE_MAP.md) records every file, range, identity, rendered image, actual contextual read, and assessed clause separately.
+The sole primary input is `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`. Only one-based PDF pages **1, 2, 3, 6, 7** were rendered or read. [SOURCE_MAP.md](SOURCE_MAP.md) records every file, range, identity, rendered image, actual contextual read, and assessed clause separately.
 
 In the reviewer's words, the assessed claim is that the held manuscript reports a distributed project's verification of the Collatz conjecture during September 2019–May 2020 for positive integer starts strictly below `2^68`; the source's necessary ordinary/shortcut formulas, convergence convention and stopping terminology are represented accurately; and this statement reading leaves the additional inclusive endpoint and convention identification required by the consumer's H(V) unresolved. The two source pages and allowed consumer clauses must not convert that report into an independent computation or application warrant.
 
@@ -23,13 +21,9 @@ The report assumes neither that the reported computation is correct nor that H(V
 
 ## Independence and input controls
 
-Before operating-file content reads, the reviewer checked the child HEAD, commit object, and tree against the full pin. The immutable input manifest hash matched. All twelve allowed Git files matched their declared mode, blob identity, byte length and SHA-256; all five permitted excerpts matched their separate lengths and hashes. `git archive` was restricted to those twelve paths. Whole consumer/index bytes were processed mechanically in memory with `splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])`; only the permitted separately labeled excerpts were persisted and displayed. No omitted neighboring text was read to complete sentences truncated by an excerpt boundary.
+All twelve allowed Git files and all five permitted excerpts were checked against the manifest at the full pin before reading. `git archive` was restricted to those twelve paths. Whole consumer/index bytes were processed mechanically in memory with `splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])`; only the permitted separately labeled excerpts were persisted and displayed. No omitted neighboring text was read to complete sentences truncated by an excerpt boundary.
 
-All ten deployed operating-file identities matched the separately accepted [OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json). The checked charter and recorded template pins matched; the configuration recorded the accepted single Codex/gpt-6-astra route, max effort without step effort overrides, blind/sealed isolation, local operation, sync/detached false, zero delegation caps, and backstop false. Source and operating identities remained unchanged at WORK entry, WORK return, and COMMIT entry.
-
-Own subscription-table checks returned empty arrays at the first boundary after startup, at PREPARE return, immediately before substantive WORK reading, at WORK return, and at COMMIT entry. These checks support channel isolation; they do not establish what was read. The actual exposure inventory supplies that separate record. The global STOP path was absent under exists-or-symlink checks at the reading boundaries.
-
-No author-provided private material or page images, prior report, private root notes, inbox, other worktree, sibling work, external source, citation target or additional PDF page was read. No excluded exposure or wiring defect occurred. No author communication, delegation, web research, synchronization, project commit/merge, broad gate or canonical evidence-home edit occurred. The operator's historical pre-init worktree cleanliness and pre-start credential/project-trust checks were not independently observed; the reviewer did not inspect `.codex/config.toml`, credentials, symlink targets or credential hashes.
+No author-provided private material or page images, prior report, private notes, other worktree, sibling work, external source, citation target or additional PDF page was read. No excluded exposure occurred. No author communication, delegation, web research, synchronization, project commit/merge, broad gate or canonical evidence-home edit occurred.
 
 ## Primary observations and adversarial comparisons
 
@@ -113,7 +107,7 @@ The page-6 opening fragment depends on omitted preceding context and remains uni
 
 ## Reproduction and retained evidence
 
-The keeper contains the exact nine fully allowed Git files, five separately labeled excerpts, both identity manifests, the source/read map, and the reviewer's five complete page images. Exact sizes and hashes appear in SOURCE_MAP.md and the keeper manifests. Full consumer files and the full holding-policy index are not retained in the keeper. [READ_COVERAGE.json](keeper/READ_COVERAGE.json) distinguishes rendering, display, actual reading, contextual exposure, and assessment. [RENDER_MANIFEST.json](keeper/RENDER_MANIFEST.json) records the own images and renderer version.
+The original return's keeper held the exact nine fully allowed Git files, five separately labeled excerpts, both identity manifests, the source/read map, and the reviewer's five complete page images. Full consumer files and the full holding-policy index were not retained in the keeper. [READ_COVERAGE.json](keeper/READ_COVERAGE.json) distinguished rendering, display, actual reading, contextual exposure, and assessment. [RENDER_MANIFEST.json](keeper/RENDER_MANIFEST.json) recorded the own images and renderer version.
 
 From an ordinary clone containing the subject commit, with Python 3, Git and Poppler's `pdftoppm` installed, run from this report's directory, substituting the clone path and a new output directory:
 
@@ -121,10 +115,10 @@ From an ordinary clone containing the subject commit, with Python 3, Git and Pop
 python3 keeper/rebuild_inputs.py --repo /path/to/clone --output /path/to/new_reconstruction --render
 ```
 
-The helper verifies the exact manifest, Git tree, mode/blob identities, lengths and SHA-256 values, writes only permitted full files or labeled excerpts, and renders only pages 1, 2, 3, 6, 7. The retained images were generated with pdftoppm 26.07.0 at 200 dpi, 1654 by 2339 pixels; each image was displayed whole at original detail. Reproduction of bytes is mechanical evidence, not an automated fidelity verdict. A changed manifest or any file/excerpt identity mismatch must fail. The successful rebuild matched all fourteen permitted files and all five inspected images byte for byte. Appending one newline to a separate manifest copy caused rejection before output creation. [VALIDATION.json](keeper/VALIDATION.json) records both checks; all owned jobs completed.
+The helper verifies the exact manifest, Git tree, mode/blob identities, lengths and SHA-256 values, writes only permitted full files or labeled excerpts, and renders only pages 1, 2, 3, 6, 7. The delivered images were generated with pdftoppm 26.07.0 at 200 dpi, 1654 by 2339 pixels; each image was displayed whole at original detail. Reproduction of bytes is mechanical evidence, not an automated fidelity verdict. A changed manifest or any file/excerpt identity mismatch must fail. The successful rebuild matched all fourteen permitted files and all five inspected images byte for byte. Appending one newline to a separate manifest copy caused rejection before output creation. [VALIDATION.json](keeper/VALIDATION.json) recorded both checks.
 
 The exact ordinary-clone subject can be reconstructed without private author context. Absolute paths in the preserved commissioning manifests are provenance, not runtime dependencies of the helper. Source-fidelity reasoning and comparison witnesses are retained in this report; no mathematical checker was invented for a noncomputational reading task.
 
-## Delivery state
+## Scope of this report
 
-The private delivery consists of REPORT.md, SOURCE_MAP.md, keeper inputs and [CLOSEOUT.json](CLOSEOUT.json). All owned render/rebuild processes and the deliberate failure check have completed; no background writer remains. CLOSEOUT.json records residual private files and owned job closure. `handoff.ready.json` is the completion marker, published atomically only after the final files are frozen; it lists every delivered file with its final path, byte size and SHA-256. The own-node lifecycle finish follows publication. No project Git commit or canonical evidence-home edit is part of this delivery. This report covers only the frozen revision identified above; it does not review any later correction or confer standing on an application.
+No project Git commit or canonical evidence-home edit is part of this examination. This report covers only the frozen revision identified above; it does not review any later correction or confer standing on an application.

@@ -5,18 +5,18 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/adamczewski_faverjon_2020_multivariate_mahler
 
 [[library/_index|..]]
 
-[[library/adamczewski_faverjon_2020_multivariate_mahler/addendum.pdf|addendum.pdf]]: ...
+[[library/adamczewski_faverjon_2020_multivariate_mahler/adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf|adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf]]: ...
 
-[[library/adamczewski_faverjon_2020_multivariate_mahler/final_main.pdf|final_main.pdf]]: ...
+[[library/adamczewski_faverjon_2020_multivariate_mahler/adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf|adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf]]: ...
 
-[[library/adamczewski_faverjon_2020_multivariate_mahler/preprint_v1.pdf|preprint_v1.pdf]]: ...
+[[library/adamczewski_faverjon_2020_multivariate_mahler/adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf|adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf]]: ...
 
 ***
 
@@ -33,15 +33,20 @@ Use the [author final main text](https://adamczewski.perso.math.cnrs.fr/MahlerFi
 and [separate addendum](https://adamczewski.perso.math.cnrs.fr/MahlerFiniteAutomata_Addendum.pdf)
 for further extraction. Redistribution rights for those files were not
 established. The final main text has 68 pages and is internally dated
-10 February 2025. Held as [final_main.pdf](final_main.pdf): 894,739 bytes,
-SHA-256
+10 February 2025. Held as
+[adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf](adamczewski_faverjon_2020_multivariate_mahler_final_main.pdf):
+894,739 bytes, SHA-256
 `4212120254f76f388d291b70862a753feaa658678cd9772e97fa72e19753786f`. The
-addendum has 7 pages. Held as [addendum.pdf](addendum.pdf): 404,374 bytes,
-SHA-256
+addendum has 7 pages. Held as
+[adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf](adamczewski_faverjon_2020_multivariate_mahler_addendum.pdf):
+404,374 bytes, SHA-256
 `0ae48e8bf96f84b18f573788a9a6867775510e8bb18d23a67dc47df2d3919526`. The
 historical [arXiv:2012.08283v1](https://arxiv.org/abs/2012.08283v1),
-15 December 2020, is retained unchanged as [preprint_v1.pdf](preprint_v1.pdf)
-under its [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+15 December 2020, is retained unchanged under its
+[CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/). Held as
+[adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf](adamczewski_faverjon_2020_multivariate_mahler_arxiv_v1.pdf):
+658,301 bytes, SHA-256
+`36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e`.
 **That preprint is not the final main article or the addendum.**
 
 Read status: **unread** for main theorem consumption. The final abstract,

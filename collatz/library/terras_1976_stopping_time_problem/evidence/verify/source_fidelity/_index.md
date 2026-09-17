@@ -1,5 +1,5 @@
 ---
-name: library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743
+name: library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity
 desc: |
   Independent fidelity review of the Terras coding and stopping-time extracts; source proofs and consumer standing are outside its verdict.
 tags: []
@@ -8,20 +8,26 @@ created: 2026-09-11T01:51:24Z
 updated: 2026-09-11T01:51:40Z
 ---
 
-# library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743
+# library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity
 
 [[library/terras_1976_stopping_time_problem/evidence/verify/_index|..]]
 
-[[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/source_map|source_map]]: Printed-page mapping and reproducible Poppler image instructions for the Terras source-fidelity review.
+[[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/source_map|source_map]]: Printed-page mapping and reproducible Poppler image instructions for the Terras source-fidelity review.
 
 ***
 
-The [original review](assets/REPORT.md.original.txt) and
-[original image map](assets/SOURCE_MAP.md.original.txt) are the reviewer's
-documents, findings theirs; their PDF, manifest and frozen-subject digests
-were taken out under convention 9, and their verdict, subject revision and
-paths are unchanged. The exact reviewed inputs are preserved as plain files
-under `assets/input/`. This filed copy
+The [original review](assets/REPORT.md.txt) and
+[original image map](assets/SOURCE_MAP.md.txt) are the reviewer's documents,
+findings theirs; their PDF, manifest and frozen-subject digests, the commission
+number in the reviewer line and in the example scratch path, and the harness
+names in the exposure paragraph were taken out under convention 9; the reviewer
+is named by role and model, and their verdict, subject revision and paths are
+unchanged. The two documents were renamed from `REPORT.md.original.txt` and
+`SOURCE_MAP.md.original.txt` to the sibling records' `.md.txt` form. This home
+was renamed from a directory name carrying that commission number to
+`source_fidelity`; the manifest's `durable_home` and the retained review's
+durable-home line follow the rename. The exact reviewed inputs are preserved as
+plain files under `assets/input/`. This filed copy
 changes only wiki metadata, heading levels and retained-input paths, and
 writes its subject section in its own sentences: it states that the base
 revision is in this repository's history, lists the subject files rather than
@@ -35,7 +41,8 @@ separately from those subject bytes.
 
 ### Subject and verdict
 
-**Reviewer:** separately commissioned Codex/Astra Surveyor, `source_fidelity_1743`.
+**Reviewer:** a separately commissioned, isolated fresh-context reviewer
+(Codex, gpt-6-astra).
 This is a focused source-statement fidelity review, not a proof audit, a claim
 tier review, or a grading decision.
 
@@ -67,7 +74,7 @@ including the source card's own SHA-256 provenance line for the held PDF; each
 subject and consumer row's `snapshot_path` names its retained copy before that
 appended `.txt`, and the `source` row's staging path holds no retained copy.
 This review's durable home is:
-`collatz/library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/`.
+`collatz/library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/`.
 The manifest also identifies the frozen supporting consumer indices by path.
 The manifest lists the mathematical inputs only; the operating-instruction
 entries the reviewer read (root guidance, README, corpus anatomy and
@@ -135,12 +142,12 @@ crops were also made for Definition 1.10, Theorem 1.11, and equation (6).
 Author images and author page notes were not used. The sheet/page mapping and
 reproduction instructions are retained in `source_map.md`.
 
-No author handoff, live Radio or inbox, session history, other worktree, sibling
-review, or excluded private context was read. No mathematical steering was
-received before this verdict. There was no delegation, source acquisition,
-network access, Fractal operation, repository-wide search or gate, commit, or
-push. This is an account of the reviewer's actual exposure, not a claim to have
-independently inspected campaign wiring or provider configuration.
+No author handoff, message channel, other worktree, sibling review, or excluded
+private context was read. No mathematical steering was received before this
+verdict. There was no delegation, source acquisition, network access,
+repository-wide search or gate, commit, or push. This is an account of the
+reviewer's actual exposure, not a claim to have independently inspected the
+isolation wiring or provider configuration.
 
 ### Source comparison
 

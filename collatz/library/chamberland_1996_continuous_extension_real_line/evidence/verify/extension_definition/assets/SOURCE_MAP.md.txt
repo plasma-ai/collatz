@@ -1,45 +1,38 @@
 # Source and access map — final examination record
 
 Frozen revision: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
-All identities below were mechanically checked against the frozen Git bytes or accepted deployed manifest before semantic reading.
-The scoped source-statement fidelity decision is PASS; mathematical truth and inherited standing are not assessed. Paths below are repository-relative unless explicitly described as deployed operating paths.
+All identities below were mechanically checked against the frozen Git bytes before semantic reading.
+The scoped source-statement fidelity decision is PASS; mathematical truth and inherited standing are not assessed. Paths below are repository-relative.
 
 ## Subject and primary identities
 
-| Path | Role / actual access | Bytes | Git blob SHA-1 |
-| --- | --- | ---: | --- |
-| `collatz/library/chamberland_1996_continuous_extension_real_line/_index.md` | Full content extracted and read; only commissioned source clauses assessed | 4448 | `af4f8a0aec280effe9702d739a3c8d17103a467b` |
-| `collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md` | Full content extracted and read; only commissioned source clauses assessed | 4593 | `fd4ccde8d245e61cadc040cedefee07700f9c10e` |
-| `collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf` | Full PDF opaquely hashed/extracted; only file pages 1–2 rendered, displayed, and read | 162368 | `88a413303d531e6bb7dc470cb494b6962d1b3ce5` |
-| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | Whole blob only opaque in memory; exactly two separately labeled excerpts read | 9838 | `7ab4b232fad3102df1cb3b8f86f377214b89f508` |
+| Path | Role / actual access |
+| --- | --- |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/_index.md` | Full content extracted and read; only commissioned source clauses assessed |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md` | Full content extracted and read; only commissioned source clauses assessed |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf` | Full PDF opaquely extracted; only file pages 1–2 rendered, displayed, and read |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | Whole blob only opaque in memory; exactly two separately labeled excerpts read |
 
-All four whole-source identities above have Git mode `100644`. No full consumer file is present in the frozen extraction.
+No full consumer file is present in the frozen extraction.
 
 ## Separately labeled exact excerpts
 
-| Source path | Inclusive lines | Label / actual access | Bytes |
-| --- | --- | --- | ---: |
-| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 15–19 | limited setting context only; read exactly, with no verdict on its mathematical assertions | 305 |
-| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 93–100 | source-facing attribution assessment only; read exactly; whole-integer/analytic proof and machine-evidence language is context without verdict | 589 |
+| Source path | Inclusive lines | Label / actual access |
+| --- | --- | --- |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 15–19 | limited setting context only; read exactly, with no verdict on its mathematical assertions |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 93–100 | source-facing attribution assessment only; read exactly; whole-integer/analytic proof and machine-evidence language is context without verdict |
 
-The consumer spans remain disjoint and retain their labels. Their Git blob SHA-1 values are `97375f0d04b72765a44ba581f5cd45215574e6b1` (15–19) and `ca52249ecad40dbbedd8a45453f4653c78025975` (93–100). No omitted neighboring consumer line was displayed or read.
-The holding-policy parent file has 72280 bytes, Git blob `8ef00cef83c391d87635f8a1626e9e4410f751f6`, mode `100644`. Only lines 971–1014 were saved/read; the frontmatter, generated navigation, and all other bytes were processed opaquely only. A closing opaque byte comparison confirmed the exact `***` separator on line 970; that line was not displayed.
+The consumer spans remain disjoint and retain their labels. No omitted neighboring consumer line was displayed or read.
+Of the holding-policy parent file only lines 971–1014 were saved/read; the frontmatter, generated navigation, and all other bytes were processed opaquely only. A closing opaque byte comparison confirmed the exact `***` separator on line 970; that line was not displayed.
 
 ## Frozen operating inputs
 
-The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md were read in full from the frozen extraction; of collatz/library/_index.md only lines 971–1014 were read. All operating Git paths have mode `100644`. The root AGENTS instructions were supplied by the harness and its frozen file was only extracted, not separately displayed; this map does not assert a separately performed literal comparison between the harness rendering and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md were read in full from the frozen extraction; of collatz/library/_index.md only lines 971–1014 were read. The root AGENTS instructions were read as supplied and its frozen file was only extracted, not separately displayed; this map does not assert a separately performed literal comparison between the supplied text and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
 
-## Deployed operating inputs
+## Manifests and own records actually read
 
-The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to the commissioned node directory. Each was checked as a regular file against `OPERATING_INPUTS.json`, copied into this review's scratch, and read there in full.
-
-## Manifests and command documentation actually read
-
-- `INPUT_MANIFEST.json`: read in full; exact copy accompanies the report.
-- `OPERATING_INPUTS.json`: read in full; exact copy accompanies the report.
-- Native help: `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, and `fractal node stop --help`, each read in full. Help is operating context, not subject evidence.
-- Own native subscription and resource results were read; they contain only the commissioned node's subscription metadata and remaining-resource figures. Their private snapshots are outside the source-fidelity warrant.
-- Own generated identity/continuation records are permitted review state. No prior or third-party report was read. Own frontier, access/identity records, current REPORT.md, SOURCE_MAP.md, reconstruction instructions/code, keeper inventories, and the final handoff record were read or checked as this examination's own artifacts. Lifecycle-command results contain only this node's completion metadata; they are not source evidence.
+- `INPUT_MANIFEST.json`: read in full.
+- The reviewer's own generated identity records are permitted review state. No prior or third-party report was read. Own access/identity records, current REPORT.md, SOURCE_MAP.md, reconstruction instructions/code and keeper inventories were read or checked as this examination's own artifacts.
 
 ## Primary coverage register
 
@@ -56,12 +49,12 @@ The renderer was `pdftoppm 26.07.0`. Each command specified the same page as bot
 required symbols and labels were readable on the actual images. No claimed
 support is based solely on successful rendering. No PDF page-count query ran.
 
-| Keeper image | File / printed page confirmed from image | Dimensions | Bytes | Displayed / actual text read |
-| --- | --- | --- | ---: | --- |
-| `images/file_page_1.png` | 1 / 1 | 1530 × 1980 | 89850 | Entire image displayed; all visible text read |
-| `images/file_page_2.png` | 2 / 2 | 1530 × 1980 | 106519 | Entire image displayed; all visible text read |
+| Image (original return) | File / printed page confirmed from image | Dimensions | Displayed / actual text read |
+| --- | --- | --- | --- |
+| `images/file_page_1.png` | 1 / 1 | 1530 × 1980 | Entire image displayed; all visible text read |
+| `images/file_page_2.png` | 2 / 2 | 1530 × 1980 | Entire image displayed; all visible text read |
 
-The original scratch PNGs and delivered keeper PNGs are byte-identical copies,
+The reviewer's working PNGs and the delivered PNGs were byte-identical copies,
 not four separate renders. No reconstructed or converted primary text artifact
 exists. Source images were created and inspected before opening the two source
 subjects and consumer excerpts.
@@ -117,11 +110,9 @@ spans was inspected.
 
 ## Reconstruction and keeper inventory
 
-The handoff preserves `frozen/<repository-path>` for each full-content Git input,
-`excerpts/<repository-path>.lines<FIRST>-<LAST>.txt` for the three permitted
-spans, `operating/<deployed-path>` for all ten accepted operating snapshots, and
-the two images above. The top-level manifests retain the exact complete
-identity specifications. `REPRODUCE.md` and `reconstruct_inputs.py` give a
+The original return preserved `frozen/<repository-path>` for each full-content
+Git input, `excerpts/<repository-path>.lines<FIRST>-<LAST>.txt` for the three
+permitted spans, and the two images above. `REPRODUCE.md` and `reconstruct_inputs.py` give a
 clone-relative mechanical reproduction route. The script processes excluded
 consumer/index bytes only opaquely and writes only their permitted excerpts.
 It does not display source text or inspect primary page content. Its optional
@@ -142,6 +133,4 @@ above; its factual truth is not asserted by the source-fidelity decision.
 There was no excluded exposure or observed isolation defect. The incomplete P2
 final sentence and C19 continuation were not completed; neither is needed for a
 commissioned clause. No required explicit-definition closure remains missing.
-The scoped decision is PASS. The final report, this map, and the exact keeper
-files are identified by `handoff.ready.json`; no further source reading or
-mathematical assessment occurred during package validation.
+The scoped decision is PASS.

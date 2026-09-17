@@ -4,44 +4,44 @@ Status: completed source-statement review; scoped PASS. Mechanical hashing, cont
 
 Frozen commit: `dbf627eff7ec6344598667c63f933f33c0348eab`; tree: `8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498`.
 
-INPUT_MANIFEST.json: 17352 bytes. All identities below were independently checked. The adjacent manifest and `frozen_inputs/EXTRACTION_IDENTITIES.json` preserve the machine-readable full/slice inventory.
+All identities below were independently checked against the manifest.
 
 ## Subject and primary whole-file identities
 
-| Source path | Bytes | Mode | Git blob SHA-1 | Actual reading |
-|---|---:|---|---|---|
-| `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` | 4789 | `100644` | `eb8f42dfe7a6f3f1bc570cddb17fce5a75253c63` | Full frozen Markdown file read |
-| `collatz/library/laurent_2008_two_logs_interpolation_ii/corollary_2.md` | 6939 | `100644` | `4852bddcb1c0fc8b1a6aaf5c061a4bf2f0546a92` | Full frozen Markdown file read |
-| `collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf` | 255863 | `100644` | `ce1e47b5a1e2c6570ba6b186d6cbfa60ebc31e0c` | Only original PDF pages 1–4, complete images; no other primary content displayed/read |
-| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 4906 | `100644` | `e98b16243413945458a8e93b7821c6530bbb4077` | Only named note/context ranges below; excluded whole-file bytes handled mechanically only |
-| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 2888 | `100644` | `8f2f53e93aa74036dc15f22b06e06ac7a0288c46` | Only named note/context ranges below; excluded whole-file bytes handled mechanically only |
+| Source path | Actual reading |
+|---|---|
+| `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` | Full frozen Markdown file read |
+| `collatz/library/laurent_2008_two_logs_interpolation_ii/corollary_2.md` | Full frozen Markdown file read |
+| `collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf` | Only original PDF pages 1–4, complete images; no other primary content displayed/read |
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | Only named note/context ranges below; excluded whole-file bytes handled mechanically only |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | Only named note/context ranges below; excluded whole-file bytes handled mechanically only |
 
 ## Exact excerpts: distinct notes, context, and operating policy
 
 Ranges are inclusive original line numbers at the full pin. Aggregate consumer excerpts were hashed; all their content was read through the separately displayed note/context slices. No neighboring lines were read. Separate ranges were never concatenated without labels.
 
-| Source path | Lines | Bytes | Reading and assessment role |
-|---|---|---:|---|
-| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 46–69 | 1457 | aggregate permitted excerpt: all content read via the separate slices below |
-| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 46–51 | 377 | new source-facing qualification note; all selected lines read and assessed for qualification only |
-| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 52–69 | 1080 | unchanged original consumer context; no mathematical or application verdict; all selected lines read only as context |
-| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 31–43 | 838 | aggregate permitted excerpt: all content read via the separate slices below |
-| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 31–35 | 355 | new source-facing qualification note; all selected lines read and assessed for qualification only |
-| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 36–43 | 483 | unchanged original consumer context; no mathematical or application verdict; all selected lines read only as context |
-| `collatz/library/_index.md` | 972–1015 | 2602 | All 44 selected lines read as operating policy; no links followed; header/navigation excluded |
+| Source path | Lines | Reading and assessment role |
+|---|---|---|
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 46–69 | aggregate permitted excerpt: all content read via the separate slices below |
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 46–51 | new source-facing qualification note; all selected lines read and assessed for qualification only |
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 52–69 | unchanged original consumer context; no mathematical or application verdict; all selected lines read only as context |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 31–43 | aggregate permitted excerpt: all content read via the separate slices below |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 31–35 | new source-facing qualification note; all selected lines read and assessed for qualification only |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 36–43 | unchanged original consumer context; no mathematical or application verdict; all selected lines read only as context |
+| `collatz/library/_index.md` | 972–1015 | All 44 selected lines read as operating policy; no links followed; header/navigation excluded |
 
 L116 ends mid-sentence at original line 43. No continuation was read. No consumer formula, model, comparison, scale, uniformity, beta0, primitive-part claim, crossing, residual window, or application was mathematically evaluated.
 
 ## Primary renders and displayed images
 
-Renderer: Poppler pdftoppm 26.07.0, 160 dpi. Each initial image was displayed in full with original detail, then copied unchanged into this package. The delivered render utility was separately run on the same four pages; its four PNGs matched exactly and were not separately displayed. Thus there were two renderings per permitted page, four full-page displays, and no extra page, crop, OCR, or text extraction.
+Renderer: Poppler pdftoppm 26.07.0, 160 dpi. Each initial image was displayed in full with original detail, then copied unchanged into the original return. The delivered render utility was separately run on the same four pages; its four PNGs matched exactly and were not separately displayed. Thus there were two renderings per permitted page, four full-page displays, and no extra page, crop, OCR, or text extraction.
 
-| Original PDF page | Printed page | Retained inspected image | Bytes | Displayed region |
-|---:|---:|---|---:|---|
-| 1 | 325 | `primary_pages/page_01.png` | 297423 | Entire page; original detail |
-| 2 | 326 | `primary_pages/page_02.png` | 240123 | Entire page; original detail |
-| 3 | 327 | `primary_pages/page_03.png` | 256249 | Entire page; original detail |
-| 4 | 328 | `primary_pages/page_04.png` | 253811 | Entire page; original detail |
+| Original PDF page | Printed page | Inspected image (original return) | Displayed region |
+|---:|---:|---|---|
+| 1 | 325 | `primary_pages/page_01.png` | Entire page; original detail |
+| 2 | 326 | `primary_pages/page_02.png` | Entire page; original detail |
+| 3 | 327 | `primary_pages/page_03.png` | Entire page; original detail |
+| 4 | 328 | `primary_pages/page_04.png` | Entire page; original detail |
 
 ## Actual text read versus assessed support
 
@@ -82,7 +82,7 @@ The primary full-byte identity was checked. The 24-page extent, ending page 348,
 
 ## Reconstructing the examined bytes
 
-The permitted packet is retained under `frozen_inputs/`. Full files use `git/SOURCE_PATH`; excerpt-only files use `excerpts/SOURCE_PATH.lines-FIRST-LAST.md`. Whole excerpt-only files were never written. The immutable INPUT_MANIFEST.json and generated EXTRACTION_IDENTITIES.json give original paths, commit, whole-file mode/blob/byte/SHA-256, inclusive ranges, labels, and actual extracted-byte hashes.
+The permitted packet was delivered under `frozen_inputs/` with the original return. Full files used `git/SOURCE_PATH`; excerpt-only files used `excerpts/SOURCE_PATH.lines-FIRST-LAST.md`. Whole excerpt-only files were never written.
 
 ```sh
 python3 reconstruct_inputs.py --repo /path/to/clone --output /new/packet
@@ -93,7 +93,6 @@ The clone must contain the full subject commit. No historical author context is 
 
 ## Other actual reads, exclusions, and owned artifacts
 
-Both manifests were read in full. Required native help read: radio subs, node time remaining, node cost remaining, node finish, node stop. Own-node subscription and resource outputs were read. No activity/inbox/feed/process listing was read. Own frontier, identity and coverage JSON, reconstructed allowed copies, utility code, report and source map are this reviewer's artifacts, not author evidence. The rendering tool availability/version was checked locally. No mathematical evidence code, Lean file, dependency ledger, other worktree, private author/root material, previous report, other job, or external source was read. Optional approach_vetting and Lean operating pages were not needed/read.
+The input manifest was read in full. The reviewer's own identity and coverage JSON, reconstructed allowed copies, utility code, report and source map are this reviewer's artifacts, not author evidence. The rendering tool availability/version was checked locally. No mathematical evidence code, Lean file, dependency ledger, other worktree, private author material, previous report, or external source was read. Optional approach_vetting and Lean operating pages were not needed/read.
 
-No excluded-content exposure is known. ACTUAL_SOURCE_COVERAGE.json is the machine-readable reading census. The final handoff.ready.json lists every frozen delivery file, size and SHA-256, and records writer closure and private residual files. It is an operational delivery record, not an additional source or mathematical warrant.
-
+No excluded-content exposure is known. ACTUAL_SOURCE_COVERAGE.json in the original return was the machine-readable reading census.

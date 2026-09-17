@@ -20,7 +20,7 @@ PDF page 4, left and right halves of the
 [held source](terras_1976_stopping_time_problem.pdf).
 
 **Read status: claims checked.** The author checked the stated clauses and
-needed definitions against page images. In [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/_index|the separate source-fidelity review]],
+needed definitions against page images. In [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/_index|the separate source-fidelity review]],
 a separately commissioned reader found no required source-fidelity correction
 to the frozen extraction. The proof pointers below are locations only; source
 proofs and consumer standing were not audited.

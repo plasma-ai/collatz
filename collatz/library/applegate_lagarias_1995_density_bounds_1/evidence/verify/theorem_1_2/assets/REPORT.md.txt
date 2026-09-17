@@ -15,16 +15,13 @@ of contextual material are outside the decision.
 
 ## Subject, reviewer and exact inputs
 
-Reviewer: the single isolated Codex session commissioned for this
-examination.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 The reviewer neither authored nor collaborated on the subject, had not built on
 it before this examination, and received no private author/collaborator context,
 suggested verdict or earlier report.
 
 Frozen commit: `f298f5c78deb1085c381fbc8b23a008d693c4555`.
 Frozen tree: `35f8f4f38e664c6eca181e064e51a59cc995758c`.
-The actual worktree HEAD, column-zero charter pin and template-record pin agreed
-with the complete commit before operating reads and at subsequent boundaries.
 The commit/tree objects were locally present. Examination used a selected-path
 Git archive extraction of these bytes, never live author source files.
 
@@ -39,23 +36,18 @@ The sole consumer is
 source-facing content was assessed only as itemized in SOURCE_MAP.md.
 
 The sole primary is
-`collatz/library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf`,
-1,344,584 bytes.
+`collatz/library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf`.
 Only one-based PDF pages 1 and 3 were independently rendered and read.
 
-The exact commissioned input manifest is retained as
-`keepers/INPUT_MANIFEST.json`: 14,446 bytes.
-`keepers/OPERATING_INPUTS.json` is 2,473 bytes.
-The latter records the accepted deployed operating identities separately from
-the mathematical subject. SOURCE_MAP.md gives every Git path, whole-file mode,
-blob and size, exact excerpt ranges, primary images, actual reading and clause
-comparisons. The exact allowed input set
-is retained under `keepers/frozen/` and `keepers/excerpts/`.
+SOURCE_MAP.md gives every Git path, exact excerpt ranges, primary images,
+actual reading and clause comparisons. The exact allowed input set was
+delivered under `keepers/frozen/` and `keepers/excerpts/` with the original
+return.
 
 ## Independence, isolation and reading
 
-All 11 allowed Git input identities and ten deployed operating-file identities
-were verified before reading and rechecked on continuation. Excerpt-only whole
+All 11 allowed Git input identities were verified before reading and rechecked
+at the examination's boundaries. Excerpt-only whole
 files were handled as bytes in memory for identity and extraction. Only the
 named ranges were persisted; their original newlines and range labels were
 preserved. The consumer aggregate 41–60 and both partitions remain distinct.
@@ -63,28 +55,17 @@ The aggregate was not separately displayed; its contents were read through the
 two labeled partitions. No excluded consumer line or library-index header was
 read or persisted.
 
-The verified effective configuration specifies the exact accepted command
-`codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`,
-`gpt-6-astra`, `effort: max`, no step effort override, zero child caps,
-`blind: true`, `sealed: true`, `local: true`, `sync: false`, `detached: false`
-and `backstop: false`. The own subscription table was empty after startup,
-before substantive reading, and at checked continuation boundaries. STOP was
-absent under exists-or-symlink checks; native resource checks permitted work.
-These facts support isolation but do not prove unobserved operator actions or
-provider internals. No historical pre-init/admission claim is invented here.
+The required repository operating pages were read; the root AGENTS was read
+as supplied and its frozen Git counterpart was checked mechanically. No
+optional approach/Lean page or linked mathematical page was opened. A
+truncated display was subsequently completed. No excluded-content exposure
+occurred.
 
-Required operating rules, both manifests, charter, config, template record,
-three steps and four deployed skills were read. Root AGENTS was harness
-provided; its frozen Git counterpart was checked mechanically. No optional
-approach/Lean page or linked mathematical page was opened. An operating-document
-display was truncated; missing permitted material was subsequently displayed
-successfully. No excluded-content exposure occurred.
-
-The reviewer read no author worktree, private notes, plans, comparison, images,
-inbox, activity, other report, credential file or `.codex/config.toml`. No
-external source, alternate edition, erratum, message, child, subagent, detached
-worker, mathematical computation, evidence/Lean run, source repair, project
-commit, merge, synchronization or repository gate was used.
+The reviewer read no author worktree, private notes, plans, comparison, images
+or other report. No external source, alternate edition, erratum, message,
+mathematical computation, evidence/Lean run, source repair, project commit,
+merge, synchronization or repository gate was used, and no part of the
+examination was delegated.
 
 The primary was inspected before reading I, R or C, and independent primary
 observations were saved first. The four coverage categories are:
@@ -244,8 +225,8 @@ not to later edits or the mathematical truth of Theorem 1.2.
 
 ## Retained evidence and reconstruction
 
-The keeper packet retains the exact allowed full files and exact excerpts, the
-commissioned identity manifests, and the two original reviewer-generated page
+The original return's keeper packet held the exact allowed full files and
+exact excerpts, the identity manifests, and the two reviewer-generated page
 images. SOURCE_MAP.md provides reconstruction and image commands. The extraction
 and rendering helper performs byte-identity and page-selection operations only;
 it is not mathematical evidence or a theorem checker. Its retained-packet verify,

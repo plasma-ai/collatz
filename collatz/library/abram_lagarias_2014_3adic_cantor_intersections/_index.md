@@ -5,14 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-09T19:02:04Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/abram_lagarias_2014_3adic_cantor_intersections
 
 [[library/_index|..]]
 
-[[library/abram_lagarias_2014_3adic_cantor_intersections/source.pdf|source.pdf]]: ...
+[[library/abram_lagarias_2014_3adic_cantor_intersections/abram_lagarias_2014_3adic_cantor_intersections.pdf|abram_lagarias_2014_3adic_cantor_intersections.pdf]]: ...
 
 [[library/abram_lagarias_2014_3adic_cantor_intersections/theorem_1_6|theorem_1_6]]: Theorem 1.6 constructs finite presentations and computes their 3-adic Hausdorff dimensions.
 
@@ -25,7 +25,8 @@ translates of 3-adic Cantor sets*, Journal of Fractal Geometry 1 (2014),
 349–390. Inspected version: [arXiv:1308.3133v1](https://arxiv.org/abs/1308.3133v1),
 14 August 2013, 31 pages.
 The inspected version is retained unchanged. Held as
-[source.pdf](source.pdf): 372,071 bytes, SHA-256
+[abram_lagarias_2014_3adic_cantor_intersections.pdf](abram_lagarias_2014_3adic_cantor_intersections.pdf):
+372,071 bytes, SHA-256
 `9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a`.
 
 ## Digest and reading status

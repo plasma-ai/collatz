@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Lower bounds for the total stopping time of 3x+1 iterates
 
 [[library/_index|..]]
 
-[[library/applegate_lagarias_2003_total_stopping_time/source.pdf|source.pdf]]: ...
+[[library/applegate_lagarias_2003_total_stopping_time/applegate_lagarias_2003_total_stopping_time.pdf|applegate_lagarias_2003_total_stopping_time.pdf]]: ...
 
 [[library/applegate_lagarias_2003_total_stopping_time/theorem_1_1|theorem_1_1]]: A ones-ratio of at least 14/29 infinitely often, and the resulting total-stopping-time lower bound.
 
@@ -28,7 +28,9 @@ The inspected [full text](https://arxiv.org/pdf/math/0103054v1) is
 and labels, not assumed journal pagination. The published citation is also
 listed in the [author's bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html).
 The legacy arXiv license supplies no verified general redistribution
-permission. Held as [source.pdf](source.pdf): 214,665 bytes, SHA-256
+permission. Held as
+[applegate_lagarias_2003_total_stopping_time.pdf](applegate_lagarias_2003_total_stopping_time.pdf):
+214,665 bytes, SHA-256
 `ae21894767381d64405719666f4abb617ef241a731da3723a8696fe2ff8a4407`.
 
 **Read status: claims checked for Theorem 1.1, preprint p. 4**, with the map,

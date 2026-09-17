@@ -2,11 +2,11 @@
 
 **Decision: PASS — focused source-statement fidelity.** Refutation-failed for the commissioned fidelity assertions: no concrete misstatement, omitted statement condition, erroneous attribution/location, unsupported scope upgrade, or inadequate qualification was found in the selected comparisons. This decision concerns the exact frozen text below. It awards no independent tier and makes no mathematical-truth or proof-verification claim.
 
-The commissioned examination is complete. This is the final report for private filesystem delivery. The atomically published `handoff.ready.json` identifies the frozen report, source map and keeper files by exact path, size and SHA-256; it is the package publication record.
+The commissioned examination is complete.
 
 ## Subject, reviewer and assumptions
 
-Reviewer: the isolated Codex session commissioned for this examination. The accepted deployed route is `gpt-6-astra`, effort `max`, with agents disabled. No delegation occurred.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). No delegation occurred.
 
 Frozen revision: `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. The question is whether the two Korec source pages and the selected Korec source-facing consumer clauses distinguish literal primary statements, explicitly labeled elementary convention translations, and unread or unverified coverage.
 
@@ -14,15 +14,13 @@ The full source-page subjects are `collatz/library/korec_1994_density_estimate/_
 
 Only inclusive lines 90–111 of `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and lines 21–30 of `collatz/library/reading_routes.md` were read. The subject clauses are the Korec attribution/statement/qualification within L32 lines 104–108 and reading-route lines 25–29. L32 lines 90–91 give map/domain context and 109–111 comparison-use context. The finite-stopping-time words preceding Korec in line 104, membership/axiom/proof assertions, other-paper claims, and the Tao transition remain outside the verdict. No linked target was followed.
 
-The sole primary is `collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf`, 383521 bytes. Exactly one-based PDF pages 1–6 were independently rendered and displayed. All six were permitted source context; the selected fidelity assessment remains Theorem 1/display (2), necessary explicit definitions, literal source-facing attributions and qualifications, elementary convention translations, and location labels.
+The sole primary is `collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf`. Exactly one-based PDF pages 1–6 were independently rendered and displayed. All six were permitted source context; the selected fidelity assessment remains Theorem 1/display (2), necessary explicit definitions, literal source-facing attributions and qualifications, elementary convention translations, and location labels.
 
 The held primary supplies statements and explicit definitions, not an assumed proof warrant. Ordinary elementary meanings of powers, logarithm notation and finite-set density changes are used only for the convention checks expressly commissioned. The source theorem, lemmas, proofs and examples are not independently established; L32's argument and actual dependencies are not audited. No inherited reading status or claim standing is treated as acceptance.
 
 ## Exact inputs and reconstruction
 
-`inputs/INPUT_MANIFEST.json` is an exact keeper copy of the commissioned input manifest. `inputs/OPERATING_INPUTS.json` is an exact copy of the accepted deployed-identity manifest, with every listed deployed file checked against it.
-
-All 12 Git-input paths were obtained using a selected-path `git archive` at the full pin. Their whole-file SHA-256, byte counts, Git blob SHA-1 and modes matched the manifest before content was displayed. For each excerpt-only input, whole bytes were processed mechanically in memory, using `splitlines(keepends=True)` and joining `[first_line-1:last_line]`; excluded text was neither displayed nor persisted. Only the named excerpt bytes were written, with original range labels and independently computed excerpt hashes. `SOURCE_MAP.md` records the identities and ranges. `inputs/frozen/` preserves these full or excerpt-only inputs without newline normalization.
+All 12 Git-input paths were obtained using a selected-path `git archive` at the full pin and matched the manifest before content was displayed. For each excerpt-only input, whole bytes were processed mechanically in memory, using `splitlines(keepends=True)` and joining `[first_line-1:last_line]`; excluded text was neither displayed nor persisted. Only the named excerpt bytes were written, with original range labels. `SOURCE_MAP.md` records the paths and ranges. `inputs/frozen/` in the original return preserved these full or excerpt-only inputs without newline normalization.
 
 `reconstruct_inputs.py` reproduces this mechanical extraction from an ordinary clone containing the pinned commit. From this package directory, run:
 
@@ -30,29 +28,25 @@ All 12 Git-input paths were obtained using a selected-path `git archive` at the 
 python3 reconstruct_inputs.py --repo /path/to/ordinary/clone --output /path/to/new/extraction
 ```
 
-The script uses only the standard library and selected Git objects; it does not run repository code, consult the network, render a PDF, display subject prose, or establish mathematical truth. The output path must not exist. Keeper input bytes also remain available if the historical Git object later becomes unavailable; their identity does not depend on a private author worktree.
+The script uses only the standard library and selected Git objects; it does not run repository code, consult the network, render a PDF, display subject prose, or establish mathematical truth. The output path must not exist.
 
 ## Eligibility and isolation
 
-This review context has neither authored nor helped construct the subject and contains no prior author/collaborator discussion or prior-review material. This is the reviewer's attestation about its actual session, not a claim to have independently audited host/provider telemetry. No author's live content, plans, handoff, scratch, images, private root notes, intake material, other jobs, inbox, activity feed, or sibling verdict has been consumed. No known out-of-packet exposure has occurred.
+This review context has neither authored nor helped construct the subject and contains no prior author/collaborator discussion or prior-review material. This is the reviewer's attestation about its actual context. No author's live content, plans, handoff, images, private notes, or sibling verdict has been consumed. No known out-of-packet exposure has occurred.
 
-Before operating-file content reads, the actual review worktree HEAD was checked against the full pin. All seven allowed worktree operating-file byte identities matched the frozen manifest, and all 10 deployed operating files matched the separate accepted identity manifest. The charter's column-zero full `pin:` line, the template source/path and pin record, and all three steps were checked. The recorded template is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`.
-
-The deployed configuration has `backstop: false`, `blind: true`, `sealed: true`, `local: true`, `sync: false`, `detached: false`, zero depth/children/descendants, one iteration and no step retries. It names the required source-base branch. Its model/effort and agent-disable flags match the accepted settings; the steps have no agent/model/effort/provider override, and the WORK frontmatter records the commissioned 45-minute timeout. The reviewer honored the nearer limit reported by the native remaining-time command. The reviewer did not inspect `.codex/config.toml`, credentials, or credential symlink targets. Operator-owned pre-init/pre-start source-base cleanliness and hidden CLI settings were not independently inspected; the reviewer's observations are limited to the accepted manifest, the allowed deployed files, and actual HEAD.
-
-The reviewer's first post-start, PREPARE-close, WORK-entry, WORK-close, COMMIT-entry and COMMIT-prepublication subscription checks all returned an empty table. The WORK-entry check occurred before substantive reading. An empty table supports isolation without establishing the exposure history. Before delivery, native queries were restricted to the reviewer's own subscription table and resources, plus permitted command help. The final own lifecycle finish is separately authorized after package publication. The global STOP marker was absent under exists-or-symlink checks. No node was initialized, started, retried, synchronized, unsealed, or delegated by this session, and no message was sent. No project file was edited and no project commit, merge, push, gate, hook, or station validator was run.
+No message was sent and no part of the examination was delegated. No project file was edited and no project commit, merge, push, gate or hook was run.
 
 ## Actual reading and primary-render coverage
 
 Both source pages were read in full with their original line numbers, and each consumer was read only from its retained, byte-verified excerpt. `SOURCE_MAP.md` gives every original path, whole-file identity, retained range/hash and actual exposure. The digest's contextual link descriptions were visible within the permitted full-page read but were not assessed.
 
-The required operating material was read during PREPARE and remains in this same review session: the input/deployed manifests; verified deployed charter, configuration, template record, three steps and four named native operating skills; frozen README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md in full; and only the library holding-policy body at original lines 973–1016. Root AGENTS came from the harness and its frozen bytes were checked mechanically. No general operating link was followed. The short truncation in the first charter output was completed by a separate final-section display. Own continuation and generated records were read, not anyone else's private material.
+The required operating material was read before the subject and remains in this same review context: frozen README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md in full; and only the library holding-policy body at original lines 973–1016. Root AGENTS was read as supplied and its frozen bytes were checked mechanically. No general operating link was followed. A short truncation in a first display was completed by a separate final-section display. The reviewer's own generated records were read, not anyone else's private material.
 
 The reviewer generated six full-page PNGs with Poppler `pdftoppm` 26.07.0, arguments `-f 1 -l 6 -r 144 -png`. Each is 953 × 1350 pixels. All six were displayed at original detail, without crops. A bounded `pdfinfo -f 1 -l 6` invocation was processed mechanically for the total page-count field, which is six; other metadata was not displayed. No OCR or PDF text extraction was run. No other page or primary was exposed.
 
 The whole cover and journal-page prose were read as context; nonselected proof/example displays were context-scanned without algebraic verification or transcription. Page 2's definitions and Theorem 1 were read clause by clause. Page 3's discussion and lemma preparation, pages 4–5's proof text, page 5's example introduction, and page 6's examples, references and end matter were visible and context-read. That exposure did not become a proof or other-result truth assessment. The exact per-page distinction is recorded in the map and `renders/RENDER_MANIFEST.json`.
 
-The six independently generated images are retained unchanged under `renders/`. From this package directory, they can be reproduced into a new directory with:
+The six independently generated images were delivered unchanged under `renders/` with the original return. They can be reproduced into a new directory with:
 
 ```sh
 mkdir new_renders
@@ -108,6 +102,6 @@ There was no target-trajectory experiment, source/consumer proof reconstruction,
 
 The report was checked against the focused-review requirements of frozen wiki/verification.md and campaign/guides/verification.md: exact subject and question; reviewer eligibility and actual exposures; explicit assumptions; concrete attacks and their results; unresolved context and exclusions; exact inputs, image identities and reconstruction instructions. The whole-statement tier checklist and kernel/grading contracts are inapplicable to this commissioned product and are not claimed as satisfied by the PASS.
 
-The mechanical extraction helper was executed successfully; all 12 reconstructed full/excerpt inputs matched the original extraction and delivered keeper bytes. The images were generated independently by this reviewer and their delivered copies matched their source hashes. These checks concern bytes and reproduction, not mathematical truth. A PREPARE closeout command had a quoting syntax error before execution; its corrected version succeeded and caused no excluded exposure.
+The mechanical extraction helper was executed successfully; all 12 reconstructed full/excerpt inputs matched the original extraction and delivered keeper bytes. The images were generated independently by this reviewer and their delivered copies matched their originals. These checks concern bytes and reproduction, not mathematical truth. A closeout command had a quoting syntax error before execution; its corrected version succeeded and caused no excluded exposure.
 
-The completed assessment, source map, helper, exact selected inputs and six render keepers are delivered at the commissioned private output surface. Final checks compare all keeper bytes with their frozen input/render identities and check the report/map for the commissioned coverage and limits. The settled 24-file package is frozen before atomic publication of `handoff.ready.json`, which lists its final file identities, residual private files and owned-job closure. All review-owned render/reconstruction/check subprocesses have exited; no background writer, worker or delegated job remains. The authorized own lifecycle finish follows publication and does not add evidentiary weight. Project files and the canonical verification home were not edited; root owns later retention and integration. Raw runtime and allowance records remain private.
+Project files and the canonical verification home were not edited.

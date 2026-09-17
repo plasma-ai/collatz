@@ -1,7 +1,6 @@
 {
   "kind": "F2_RJ_INPUT_IDENTITIES",
-  "stage": "WORK_COMPLETE",
-  "reviewer_node": "main.f2_rj_source_fidelity_v2",
+  "reviewer": "an isolated fresh-context reviewer (Codex, gpt-6-astra)",
   "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
   "source_accounts": [
@@ -21,7 +20,7 @@
       ],
       "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
       "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/_index.md",
-      "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+      "content_display_note": "Entire admitted Markdown or exact excerpt read."
     },
     {
       "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
@@ -39,7 +38,7 @@
       ],
       "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
       "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md",
-      "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+      "content_display_note": "Entire admitted Markdown or exact excerpt read."
     },
     {
       "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
@@ -57,7 +56,7 @@
       ],
       "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
       "working_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md",
-      "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+      "content_display_note": "Entire admitted Markdown or exact excerpt read."
     }
   ],
   "primary_holding": {
@@ -113,12 +112,12 @@
     "whole_object_searched": false,
     "delivery_snapshot": "artifacts/subject/consumer_excerpt.txt",
     "working_snapshot": "artifacts/subject/consumer_excerpt.txt",
-    "content_display_note": "Entire admitted Markdown or exact excerpt read in WORK."
+    "content_display_note": "Entire admitted Markdown or exact excerpt read."
   },
   "note": "Exact working extraction and byte-identical delivery snapshots verified. All three Markdown pages and exact consumer excerpt were read; primary access remained restricted to pages 1,2,3,4,5,10,11. Whole consumer remained opaque except the slice.",
   "retention_edition": {
     "kind": "portable scientific metadata edition",
-    "maintenance": "Digest and byte-count members omitted; the subject is identified by its revision and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path.",
+    "maintenance": "Digest and byte-count members omitted; the subject is identified by its revision and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path; the reviewer's node name, the delivery-stage marker and the step name in the display notes are removed, and the reviewer is named by role and model.",
     "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
   }
 }

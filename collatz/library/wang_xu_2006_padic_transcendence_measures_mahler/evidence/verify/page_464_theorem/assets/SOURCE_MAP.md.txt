@@ -2,22 +2,22 @@
 
 Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`. Status: completed focused source-fidelity comparison, decision FAIL.
 
-Original supplied identity manifest: 12422 bytes. All entries below were checked against the reviewer’s own selected-path `git archive`, with exact mode/blob and byte identities. Whole-object hashing grants no whole-content reading.
+All entries below were checked against the reviewer’s own selected-path `git archive` at the frozen revision. Whole-object hashing grants no whole-content reading.
 
 ## Frozen files
 
-| Original repository-relative path | Mode | Git blob SHA-1 | Bytes | Actual content read |
-| --- | --- | --- | ---: | --- |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | `100644` | `b7eb2010c9d055c23e16273abdbafab04704aff1` | 3499 | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf` | `100644` | `5641c0a244f5f5782915de093fc3d6259d598d6f` | 431083 | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
-| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | `100644` | `23506699cceeec30c9f203ce8cb41b9f97aeb68f` | 43473 | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
-| `README.md` | `100644` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 | Full frozen operating page |
-| `wiki/anatomy.md` | `100644` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 | Full frozen operating page |
-| `wiki/verification.md` | `100644` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 | Full frozen operating page |
-| `campaign/AGENTS.md` | `100644` | `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 | Full frozen operating page |
-| `campaign/guides/verification.md` | `100644` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 | Full frozen operating page |
-| `AGENTS.md` | `100644` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 | Harness-provided instructions only; frozen/live file identity checked, archive content not separately displayed |
-| `collatz/library/_index.md` | `100644` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | 72229 | Only original lines 970–1013 (holding policy) |
+| Original repository-relative path | Actual content read |
+| --- | --- |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf` | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
+| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
+| `README.md` | Full frozen operating page |
+| `wiki/anatomy.md` | Full frozen operating page |
+| `wiki/verification.md` | Full frozen operating page |
+| `campaign/AGENTS.md` | Full frozen operating page |
+| `campaign/guides/verification.md` | Full frozen operating page |
+| `AGENTS.md` | Supplied instructions only; frozen file identity checked, archive content not separately displayed |
+| `collatz/library/_index.md` | Only original lines 970–1013 (holding policy) |
 
 ## Exact retained excerpts
 
@@ -45,17 +45,17 @@ The source-card statement and attributed transcendence fragments alone are asses
 
 Only these three full pages may be consumed. No page 4+, external source, reference target, other edition, or independently derived missing definition is authorized. A page-limited text extraction was also displayed (initially truncated, then all nonwhitespace text for pages 1–3 in a compacted display). It was garbled and supplied no reliable wording. No source verdict relies on it.
 
-## Deployed operating inputs
+## Other operating reading
 
-Both supplied manifests were read in full. The root AGENTS instructions and commission were also received in the conversation. Help read: `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, `fractal node stop --help`. Native output read: only the reviewer’s own subscription table and resource remaining commands. The optional approach-vetting and Lean operating pages have not been read; no general links were followed.
+The input manifest was read in full. The root AGENTS instructions and commission were also received. The optional approach-vetting and Lean operating pages have not been read; no general links were followed.
 
 ## Reconstruction and examination boundary
 
-From an ordinary clone that contains the frozen commit, select exactly the ten repository-relative paths above with `git archive --format=tar dc4da98f50618f1db8372ddbd4421f532af498c5 -- PATH...`. Stream the tar bytes in memory. Compare each file with the table’s whole size/SHA-256 and the corresponding `git ls-tree` mode/blob at the pin. For byte excerpts, select `whole_bytes[start:end]`; for line excerpts, select `b"".join(whole_bytes.splitlines(keepends=True)[first_line-1:last_line])`. Compare every saved excerpt with its size and hash above. Save only the authorized full primary/operating paths or exact excerpt bytes; never display or save the excluded whole source-card/consumer/library-index text.
+From an ordinary clone that contains the frozen commit, select exactly the ten repository-relative paths above with `git archive --format=tar dc4da98f50618f1db8372ddbd4421f532af498c5 -- PATH...`. Stream the tar bytes in memory. Compare each file with the corresponding `git ls-tree` entry at the pin. For byte excerpts, select `whole_bytes[start:end]`; for line excerpts, select `b"".join(whole_bytes.splitlines(keepends=True)[first_line-1:last_line])`. Compare every saved excerpt with its bounds above. Save only the authorized full primary/operating paths or exact excerpt bytes; never display or save the excluded whole source-card/consumer/library-index text.
 
 The held PDF and all three permitted full pages were visually read. Exact image identities and page-limited commands are retained in RENDERING.json and summarized below. Excerpt identities alone do not establish statement fidelity.
 
-Private continuation retains `tmp/b127_prepare/IDENTITY_CHECKS.json`, `READ_COVERAGE.json`, the two supplied manifests, the permitted full files under `frozen/`, and exact excerpts under `excerpts/`, all beneath this examination’s own node directory. Those paths are recovery aids; the frozen commit plus original paths/bounds and identities above are the subject references. The final frozen delivery is identified by handoff.ready.json; private continuation is outside that frozen package.
+The frozen commit plus the original paths and bounds above are the subject references.
 
 
 ## Statement and witness locations
@@ -98,13 +98,13 @@ pdftoppm -f 2 -l 2 -singlefile -r 300 -png inputs/primary.pdf pdf_page_2_300dpi
 
 All four outputs were viewed in full at original image detail. These are locally generated source-page renders, not author-supplied images. The successful byte reconstruction and rendering runs each completed; no owned job remains active.
 
-| Retained full-page render | PDF page | DPI | Bytes |
-| --- | ---: | ---: | ---: |
-| `renders/pdf_page_1.png` | 1 | 180 | 152818 |
-| `renders/pdf_page_2.png` | 2 | 180 | 105704 |
-| `renders/pdf_page_3.png` | 3 | 180 | 102704 |
-| `renders/pdf_page_2_300dpi.png` | 2 | 300 | 117930 |
+| Retained full-page render | PDF page | DPI |
+| --- | ---: | ---: |
+| `renders/pdf_page_1.png` | 1 | 180 |
+| `renders/pdf_page_2.png` | 2 | 180 |
+| `renders/pdf_page_3.png` | 3 | 180 |
+| `renders/pdf_page_2_300dpi.png` | 2 | 300 |
 
-Renderer: Poppler pdftoppm 26.07.0. The garbled page-1–3 text aid is scratch-only: 22178 bytes. Its command is `pdftotext -f 1 -l 3 -layout inputs/primary.pdf pdf_pages_1_3.txt`. All nonwhitespace text was displayed after whitespace compaction; no reconstructed glyph or OCR interpretation was used. Whole-page visual reading is the primary witness.
+Renderer: Poppler pdftoppm 26.07.0. The garbled page-1–3 text aid is scratch-only. Its command is `pdftotext -f 1 -l 3 -layout inputs/primary.pdf pdf_pages_1_3.txt`. All nonwhitespace text was displayed after whitespace compaction; no reconstructed glyph or OCR interpretation was used. Whole-page visual reading is the primary witness.
 
-The reviewer also read only its own frontier, identity/coverage records, manifests, extraction, generated render/text records, reconstruction metadata and authored report/map during the examination and final delivery checks. These are continuation and reproduction surfaces, not additional source statements. handoff.ready.json was published after owned writers settled; no later source bytes are included in the verdict.
+The reviewer also read only its own continuation notes, identity/coverage records, manifest, extraction, generated render/text records, reconstruction metadata and authored report/map during the examination and final delivery checks. These are continuation and reproduction surfaces, not additional source statements. No later source bytes are included in the verdict.

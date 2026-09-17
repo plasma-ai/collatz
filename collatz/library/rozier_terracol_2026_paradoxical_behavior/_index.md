@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Rozier–Terracol (2026): paradoxical behavior
@@ -15,7 +15,7 @@ updated: 2026-09-17T04:55:48Z
 
 [[library/rozier_terracol_2026_paradoxical_behavior/corollary_3_3|corollary_3_3]]: Finiteness of all paradoxical finite segments implies universal positive-integer convergence.
 
-[[library/rozier_terracol_2026_paradoxical_behavior/source.pdf|source.pdf]]: ...
+[[library/rozier_terracol_2026_paradoxical_behavior/rozier_terracol_2026_paradoxical_behavior.pdf|rozier_terracol_2026_paradoxical_behavior.pdf]]: ...
 
 [[library/rozier_terracol_2026_paradoxical_behavior/theorem_3_2|theorem_3_2]]: Infinite stopping time forces infinitely many paradoxical segments at power-of-two multiples of the start.
 
@@ -29,4 +29,4 @@ A finite shortcut-map segment is paradoxical when its parity-derived multiplicat
 
 [[library/rozier_terracol_2026_paradoxical_behavior/theorem_3_2|Theorem 3.2]] turns a hypothetical infinite stopping time into infinitely many paradoxical segments beginning at power-of-two multiples of that start. [[library/rozier_terracol_2026_paradoxical_behavior/corollary_3_3|Corollary 3.3]] consequently gives a sufficient finiteness condition for the Collatz conjecture. It does not establish that condition, nor say that checking a finite range proves it. Segment length is part of the object being counted; infinitely many segments need not have distinct starting integers.
 
-The [exact PDF](https://arxiv.org/pdf/2502.00948v5) is licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Held as [source.pdf](source.pdf): 411,893 bytes, SHA-256 `cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883`.
+The [exact PDF](https://arxiv.org/pdf/2502.00948v5) is licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Held as [rozier_terracol_2026_paradoxical_behavior.pdf](rozier_terracol_2026_paradoxical_behavior.pdf): 411,893 bytes, SHA-256 `cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883`.

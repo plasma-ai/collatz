@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Brox (2000): cycles with few descents
 
 [[library/_index|..]]
 
-[[library/brox_2000_cycles_few_descents/source.pdf|source.pdf]]: ...
+[[library/brox_2000_cycles_few_descents/brox_2000_cycles_few_descents.pdf|brox_2000_cycles_few_descents.pdf]]: ...
 
 [[library/brox_2000_cycles_few_descents/theorem_1_1|theorem_1_1]]: Only finitely many odd-integer cycles satisfy delta(Gamma) < 2 log |Gamma|.
 
@@ -27,6 +27,6 @@ Brox compresses the shortcut map to its odd terms and records the power of two r
 
 This is useful for organizing cycle searches by structural complexity instead of solely by length. It leaves cycles outside the stated descent regime untouched, does not enumerate the finite exceptional collection, and does not prove the absence of nontrivial positive cycles. Importing it into a positive-cycle argument therefore requires retaining its precise parameter convention.
 
-The unchanged [journal PDF](source.pdf) comes from [the primary digitization](https://matwbn.icm.edu.pl/ksiazki/aa/aa92/aa9229.pdf). The [publisher record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/en/publishing-house/journals-and-series/acta-arithmetica/all/92/2/111840/collatz-cycles-with-few-descents) expressly offers CC-BY reuse; it does not specify a license version in the inspected label.
+The unchanged [journal PDF](brox_2000_cycles_few_descents.pdf) comes from [the primary digitization](https://matwbn.icm.edu.pl/ksiazki/aa/aa92/aa9229.pdf). The [publisher record](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/en/publishing-house/journals-and-series/acta-arithmetica/all/92/2/111840/collatz-cycles-with-few-descents) expressly offers CC-BY reuse; it does not specify a license version in the inspected label.
 
-Held as [source.pdf](source.pdf): 213,119 bytes, SHA-256 `87af604f8633382219843027dc46b70e300b5027cceab58e5515374632f5feed`.
+Held as [brox_2000_cycles_few_descents.pdf](brox_2000_cycles_few_descents.pdf): 213,119 bytes, SHA-256 `87af604f8633382219843027dc46b70e300b5027cceab58e5515374632f5feed`.

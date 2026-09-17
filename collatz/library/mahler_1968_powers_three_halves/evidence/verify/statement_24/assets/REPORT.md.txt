@@ -15,14 +15,11 @@ from this reviewer's observations.
 
 ## Subject and independent reviewer
 
-Reviewer: the isolated surveyor session on the independent verification node.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 The frozen subject is commit `80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, tree
 `3d633a9132796aae172487c05aa93c4e6c389c7f`.
 
-The immutable input manifest was retained as `keeper_inputs/INPUT_MANIFEST.json`
-beside the separately supplied `keeper_inputs/OPERATING_INPUTS.json`.
-`SOURCE_MAP.md` and `INPUT_IDENTITIES.json` separate the mathematical subjects
-from operating identities.
+`SOURCE_MAP.md` separates the mathematical subjects from operating inputs.
 
 The following abbreviations identify exact repository paths and inclusive lines:
 
@@ -35,8 +32,7 @@ The following abbreviations identify exact repository paths and inclusive lines:
   are unchanged context only.
 
 The sole primary is
-`collatz/library/mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf`,
-728960 bytes.
+`collatz/library/mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf`.
 **P1/P2/P3/P10** denote one-based PDF pages. These are the only pages rendered,
 displayed, or read; they are not interchangeable with journal page labels.
 
@@ -45,36 +41,15 @@ displayed, or read; they are not interchangeable with journal page labels.
 This reviewer has no author or collaborator context and did not help construct
 the subject. No author handoff, private comparison, plan, memory, message, page
 image, prior review/report, sibling verdict, or unrelated research input was
-read. There was no external lookup, inbox/feed inspection, repository-wide
-search, broad process listing, synchronization, or delegation. Allowed operating
+read. There was no external lookup, repository-wide search, synchronization, or
+delegation. Allowed operating
 documents were read after identity checks; their links did not expand scope.
 
-Before operating-file content was displayed, HEAD was checked against the full
-pin and the commit/tree objects were found locally. The named source-base branch
-was observed clean at the pin in its separate ordinary worktree through Git
-identity/status only. These observations do not reconstruct the operator's
-earlier admission, initialization, or pre-start actions. The rendered charter
-and recorded template pin agree with the subject.
-
-The ten named deployed operating files matched their manifest sizes and hashes.
-The config contains the exact commissioned agents-off CLI, `gpt-6-astra`, effort
-`max`, `backstop:false`, blind/sealed/local operation, no sync or detached
-operation, and zero child caps. None of the three steps overrides agent, model,
-provider, effort, or detached settings. This is a configuration comparison, not
-process inspection. No `.codex/config.toml`, credential file, credential symlink
-target, host credential hash, or excluded deployment file was inspected. The
-manifest's aggregate deployment count/hash was not recomputed.
-
-The own subscription table returned `[]` at the first post-start boundary,
-before substantive reading, and again at the PREPARE return, WORK entry,
-WORK return, COMMIT entry, and the final prepublication boundary.
-Watermarks identified this node. Empty subscriptions support isolation but do
-not establish what a context consumed. No wiring defect or excluded exposure
-was observed. HEAD, manifests, deployed identities, and the frozen extraction
-matched at WORK entry, WORK return, and COMMIT entry; all four rendered image
-identities also matched their inventory. STOP was absent under
-exists-or-symlink checks; resource diagnostics remain private and did not
-expand authority.
+The commit/tree objects were found locally and all eleven Git entries matched
+the manifest before semantic reading. Frozen inputs and manifests were
+rechecked at the examination's boundaries without drift; all four rendered
+image identities also matched their inventory. No excluded exposure was
+observed.
 
 ## Literal statement and explicit definition closure
 
@@ -190,19 +165,18 @@ asserts no mathematical standing or promotion for D/S/C.
 
 ## Mechanical evidence and reconstruction
 
-All eleven Git entries matched the manifest's full sizes, SHA-256 values, blob
-identities, and modes before semantic reading. Only those paths were archived
-at the full pin. For excerpt-limited files, whole bytes were used in memory for
+All eleven Git entries matched the manifest before semantic reading. Only those
+paths were archived at the full pin. For excerpt-limited files, whole bytes were used in memory for
 identity and `splitlines(keepends=True)` selection; only the named inclusive
 ranges were retained. The consumer's complete permitted excerpt and its three
-partitions retain distinct hashes. Only holding-index lines 970–1013 were read;
+partitions retain distinct labels. Only holding-index lines 970–1013 were read;
 the final exact separator at 969 was checked mechanically. Excluded consumer
 and holding-index portions were neither displayed nor written to full-file
 extractions.
 
 `reconstruct_inputs.py` was run successfully against the local pinned Git object
-store. All fourteen retained files/excerpts matched the initial extraction and
-keeper copies by size and SHA-256. This is input reconstruction, not mathematical
+store. All fourteen delivered files/excerpts matched the initial extraction and
+keeper copies. This is input reconstruction, not mathematical
 evidence; no clean-clone execution is claimed. An ordinary clone containing the
 pin can rebuild the permitted bytes:
 
@@ -214,7 +188,8 @@ python /path/to/delivery/reconstruct_inputs.py \
 ```
 
 `render_pages.py` independently rendered only P1/P2/P3/P10 at 170 dpi using
-PyMuPDF 1.28.2. Exact images and render inventory are retained in `page_images/`.
+PyMuPDF 1.28.2. Exact images and render inventory were delivered in
+`page_images/` with the original return.
 The helper checks the primary hash and loads only the four allowed indices,
 without text extraction. With PyMuPDF available, regenerate into a new directory:
 
@@ -228,23 +203,9 @@ Rendering, display, reading, and assessment remain separate in the source map.
 An early combined operating-document display was truncated; complete bounded
 redisplays resolved it before substantive reading, with no excluded exposure.
 No source repair, canonical-home edit, repository gate, Git commit, hook bypass,
-merge, push, or station validator was performed.
+merge, or push was performed.
 
-## Delivery state
+## Completeness
 
-The focused examination and its package check are complete. The private delivery
-contains this report, the source map, exact keeper inputs and manifests, input
-identities, the two reconstruction/rendering utilities, four page images, and
-their rendering inventory. `handoff.ready.json` identifies the final frozen file
-paths. This is filesystem delivery; canonical
-retention and integration remain the operator's separate responsibility.
-
-No background job, delegate, or other owned writer remains active. All rendering,
-extraction, and validation invocations completed synchronously. The private
-original extraction, verified operating snapshots, reconstruction-check copy,
-own continuation, and boundary/coverage/closure records remain residual files;
-none is a missing source premise. Their inventory and the own lifecycle receipt
-remain private. The lifecycle finish is requested only after the frozen package
-and atomic ready-file publication have been checked. No mathematical comparison
-within the commissioned literal packet remains unfinished; the exclusions above
-remain exclusions from the verdict.
+No mathematical comparison within the commissioned literal packet remains
+unfinished; the exclusions above remain exclusions from the verdict.

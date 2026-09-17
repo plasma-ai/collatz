@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Matthews–Watts: generalized Syracuse dynamics
 
 [[library/_index|..]]
 
-[[library/matthews_watts_1984_generalized_syracuse/source.pdf|source.pdf]]: ...
+[[library/matthews_watts_1984_generalized_syracuse/matthews_watts_1984_generalized_syracuse.pdf|matthews_watts_1984_generalized_syracuse.pdf]]: ...
 
 [[library/matthews_watts_1984_generalized_syracuse/theorem_3|theorem_3]]: Uniform frequencies for generalized Syracuse orbits on Z_d, with the integer-orbit limitation explicit.
 
@@ -27,7 +27,9 @@ was read visually; its five spreads include the preceding article's p. 166.
 References here use printed page numbers. The
 [publisher landing page](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/43/2/104150/a-generalization-of-hasse-s-generalization-of-the-syracuse-algorithm)
 labels the article's download CC-BY, without specifying a license version.
-Held as [source.pdf](source.pdf): 332,544 bytes, SHA-256
+Held as
+[matthews_watts_1984_generalized_syracuse.pdf](matthews_watts_1984_generalized_syracuse.pdf):
+332,544 bytes, SHA-256
 `ebfd8a3c23477409820dda5a05bcecf08b7ad2007133b023c1ca6776687437b1`.
 
 **Read status: claims checked** for Theorem 3, including the defining

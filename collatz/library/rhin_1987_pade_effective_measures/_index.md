@@ -28,12 +28,17 @@ calculable but unspecified threshold.
 
 [[library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]] is the canonical source.
 
+Held as
+[rhin_1987_pade_effective_measures.pdf](rhin_1987_pade_effective_measures.pdf):
+490,221 bytes, SHA-256
+`1ada4c7f51933af33feb14757e4fcd46c19f33748da93d950b8e6a9b647cfd1e`.
+
 ## Digest and reading status
 
 Georges Rhin, *Approximants de Padé et mesures effectives
 d'irrationalité*, in Séminaire de Théorie des Nombres, Paris 1985-86
 (C. Goldstein, ed.), Progr. Math. 71, Birkhäuser, Boston, 1987,
-155-164. Held as a sponsor-purchased copy (the chapter is paywalled,
+155-164. The held copy is sponsor-purchased (the chapter is paywalled,
 doi 10.1007/978-1-4757-4267-1_11; no open copy exists). The primary
 printed source of the Proposition (p. 160): for integers u0, u1, u2
 with H = max(|u1|, |u2|) >= 2, inequality (7)

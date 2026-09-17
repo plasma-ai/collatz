@@ -1,62 +1,50 @@
 # Source map, exact inputs, and actual reading
 
-Decision: PASS for the scoped historical source-statement fidelity comparison described in REPORT.md. This map records permitted and actual reading separately from assessment; no source proof, computation, consumer mathematics or tier is verified. This map is part of the completed private delivery identified by handoff.ready.json.
+Decision: PASS for the scoped historical source-statement fidelity comparison described in REPORT.md. This map records permitted and actual reading separately from assessment; no source proof, computation, consumer mathematics or tier is verified.
 
 Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`; tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
 
-Exact input manifest: [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json). Separately accepted deployed operating manifest: [keeper/OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json). Absolute deployment paths in those preserved manifests are provenance, not reconstruction requirements.
-
 ## Exact Git inputs
 
-All entries below matched the pin, Git mode `100644`, blob SHA-1, raw byte length and SHA-256 before reading. Every whole-file byte grant is restricted by the excerpt/page boundaries below. Full consumer files and the full holding-policy index were handled mechanically in memory only and are not retained.
+All entries below were checked against the manifest at the pin before reading. Every whole-file byte grant is restricted by the excerpt/page boundaries below. Full consumer files and the full holding-policy index were handled mechanically in memory only and are not retained.
 
 ### `collatz/library/barina_2020_convergence_verification/_index.md`
 
 - Role: `source_page_subject_full_content`.
-- Whole-file bytes: 5788.
-- Git blob SHA-1: `685d3b71be55869a1da7e9ebce6bcde5edc4a828`.
-- Retained extraction: full permitted file; 5788 bytes; [keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md).
+- Delivered extraction: full permitted file; [keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md).
 - Actual reading: entire frozen page, including metadata/navigation and qualification-only consumer hooks. Assessment is restricted to commissioned historical source clauses and stated separation/warrant limits; links not followed.
 
 ### `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md`
 
 - Role: `source_page_subject_full_content`.
-- Whole-file bytes: 7375.
-- Git blob SHA-1: `33b3ec7c35bbd2ac3e1c1a4d3bfdd34736da318c`.
-- Retained extraction: full permitted file; 7375 bytes; [keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md).
+- Delivered extraction: full permitted file; [keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md).
 - Actual reading: entire frozen page, including metadata/navigation and qualification-only consumer hooks. Assessment is restricted to commissioned historical source clauses and stated separation/warrant limits; links not followed.
 
 ### `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`
 
 - Role: `primary`.
-- Whole-file bytes: 205829.
-- Git blob SHA-1: `9178ae7de4bc50ad6de2bafec292c3d927e73a49`.
-- Retained extraction: full permitted file; 205829 bytes; [keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf](keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf).
-- Actual content reading: only one-based page images 1, 2, 3, 6, 7, whole images; no OCR/text extraction. Complete PDF bytes hashed and preserved. No other page body, page-count metadata, or alternate edition inspected.
+- Delivered extraction: full permitted file; [keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf](keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf).
+- Actual content reading: only one-based page images 1, 2, 3, 6, 7, whole images; no OCR/text extraction. No other page body, page-count metadata, or alternate edition inspected.
 
 ### `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`
 
 - Role: `consumer_source_interface_subject_and_narrow_context`.
-- Whole-file bytes: 10997.
-- Git blob SHA-1: `ec7cc46e077278b7a2d9b2910fbe029700a5d827`.
-- Retained extraction: inclusive lines 31–37; 463 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37).
-- Retained extraction: inclusive lines 103–118; 1190 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118).
-- Retained extraction: inclusive lines 161–171; 761 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171).
+- Delivered extraction: inclusive lines 31–37; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37).
+- Delivered extraction: inclusive lines 103–118; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118).
+- Delivered extraction: inclusive lines 161–171; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171).
 - Actual reading: all listed disjoint excerpts, each displayed with source line numbers; no other line, header, neighboring continuation or linked target read. Clause limits below apply.
 
 ### `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md`
 
 - Role: `consumer_source_interface_subject_and_narrow_context`.
-- Whole-file bytes: 9978.
-- Git blob SHA-1: `a073bb63ebeabf9000ad96d8545ae7663dbb7175`.
-- Retained extraction: inclusive lines 139–145; 522 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145](keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145).
+- Delivered extraction: inclusive lines 139–145; [keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145](keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145).
 - Actual reading: all listed disjoint excerpts, each displayed with source line numbers; no other line, header, neighboring continuation or linked target read. Clause limits below apply.
 
 ### Operating inputs
 
 The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md,
-campaign/AGENTS.md, campaign/guides/verification.md and the harness-provided
-root AGENTS.md (role `operating_policy_only`) were read entirely as operating
+campaign/AGENTS.md, campaign/guides/verification.md and the root AGENTS.md as
+supplied (role `operating_policy_only`) were read entirely as operating
 context; links and examples did not expand scope. The root AGENTS.md frozen
 copy was checked mechanically and not separately displayed. Of
 collatz/library/_index.md (role `operating_holding_policy_body_only`) only
@@ -92,13 +80,13 @@ No formulas or numerical consequences were recomputed. No W92*, L227/L230, L9/L8
 
 Primary renderer: `pdftoppm 26.07.0`, 200 dpi, full-page PNG, 1654 × 2339 pixels. Each displayed image below was independently generated from the held frozen PDF and displayed once whole at original detail. No crops, OCR, text extraction, author images or external images were used.
 
-| One-based file page | Printed numeral | Own displayed image | Bytes |
-| --- | --- | --- | ---: |
-| 1 | none | [keeper/primary_render/page_001.png](keeper/primary_render/page_001.png) | 319861 |
-| 2 | 2 | [keeper/primary_render/page_002.png](keeper/primary_render/page_002.png) | 490760 |
-| 3 | 3 | [keeper/primary_render/page_003.png](keeper/primary_render/page_003.png) | 437064 |
-| 6 | 6 | [keeper/primary_render/page_006.png](keeper/primary_render/page_006.png) | 482701 |
-| 7 | 7 | [keeper/primary_render/page_007.png](keeper/primary_render/page_007.png) | 372869 |
+| One-based file page | Printed numeral | Own displayed image |
+| --- | --- | --- |
+| 1 | none | [keeper/primary_render/page_001.png](keeper/primary_render/page_001.png) |
+| 2 | 2 | [keeper/primary_render/page_002.png](keeper/primary_render/page_002.png) |
+| 3 | 3 | [keeper/primary_render/page_003.png](keeper/primary_render/page_003.png) |
+| 6 | 6 | [keeper/primary_render/page_006.png](keeper/primary_render/page_006.png) |
+| 7 | 7 | [keeper/primary_render/page_007.png](keeper/primary_render/page_007.png) |
 
 Every item visible on each of these five pages was read. The following inventory separates assessed support from contextual reading, including contextual material that gives no assessed support.
 
@@ -146,22 +134,14 @@ The reconstruction helper subsequently rendered the same five pages in a second 
 
 No explicit definition, closure or application premise was inferred from proof/algorithm/contextual text. The page-6 opening fragment was left unresolved without reading page 5. The source computation, Table 1 performance comparisons, other project histories, path-record passages and conclusion are not verified by this review. No accidental excluded exposure occurred.
 
-## Operating identities, actual reads, and isolation
+## Operating reads
 
-Template provenance: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. All ten deployed files (node charter, configuration, template record, three step files and four skill files) were regular files, identity-checked before native commands and read completely as operating instructions; paths are relative to this review's own node directory. They were checked again at WORK entry, WORK return and COMMIT entry.
-
-Actual operating reads also include both named identity manifests; the full frozen README, anatomy, neutral verification standard, campaign AGENTS and campaign verification adapter; holding-policy index lines 971–1014 only; harness-provided root AGENTS and current commission. Optional general reading links were not followed. An initial combined operating response was truncated/omitted; missing wiki/verification.md, campaign AGENTS, NODE.md middle, all steps and _template.toml content was recovered by bounded redisplays. No substantive or excluded content was involved.
-
-Required native command help read: `fractal radio subs --help`, `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, `fractal node stop --help`. Runtime reads were restricted to own subscription table and own remaining resources. No inbox, feed, activity listing, broad process listing, other worktree, credential file or prohibited agent-configuration file was inspected. Own subscription checks at the first post-start boundary, PREPARE return, pre-substantive WORK entry, WORK return and COMMIT entry were empty.
-
-Checked effective settings: full charter and recorded native/template pin; base branch source-barina-r-b8fdc81b; one Codex/gpt-6-astra session, effort max, no agent/model/effort override in any step; zero child/depth/descendant caps; blind/sealed true; local true; sync/detached false; backstop false. Operator pre-init and credential/trust actions were not independently observed. No delegation or author communication occurred.
+Actual operating reads also include the full frozen README, anatomy, neutral verification standard, campaign AGENTS and campaign verification adapter; holding-policy index lines 971–1014 only; and the root AGENTS as supplied. Optional general reading links were not followed. An initial combined operating response was truncated; the missing wiki/verification.md and campaign AGENTS content was recovered by bounded redisplays. No substantive or excluded content was involved. No delegation or author communication occurred.
 
 ## Exact reconstruction and mechanical checks
 
-Use [keeper/rebuild_inputs.py](keeper/rebuild_inputs.py) with the exact retained INPUT_MANIFEST.json, an ordinary clone containing the pin, and a new output directory. The command in REPORT.md requires only Python 3, Git and optionally Poppler. The helper uses selected-path git archive, checks the full identities, then uses `bytes.splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])` for each separately labeled inclusive excerpt. It never writes or displays excluded consumer/index content.
+Use [keeper/rebuild_inputs.py](keeper/rebuild_inputs.py) with the exact INPUT_MANIFEST.json from the original return, an ordinary clone containing the pin, and a new output directory. The command in REPORT.md requires only Python 3, Git and optionally Poppler. The helper uses selected-path git archive, checks the full identities, then uses `bytes.splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])` for each separately labeled inclusive excerpt. It never writes or displays excluded consumer/index content.
 
-The helper was run against the subject clone with rendering enabled. All fourteen permitted output files (nine full files and five excerpts) matched the keeper exactly; all five reconstructed images matched the inspected images. A separate manifest altered by appending one newline failed with `Input manifest identity mismatch` before creating an output directory. [keeper/VALIDATION.json](keeper/VALIDATION.json) records these checks and the closed owned jobs. These are identity/extraction/rendering checks, not verification of the historical computation or an automated source-fidelity verdict.
+The helper was run against the subject clone with rendering enabled. All fourteen permitted output files (nine full files and five excerpts) matched the keeper exactly; all five reconstructed images matched the inspected images. A separate manifest altered by appending one newline failed with `Input manifest identity mismatch` before creating an output directory. [keeper/VALIDATION.json](keeper/VALIDATION.json) recorded these checks. These are identity/extraction/rendering checks, not verification of the historical computation or an automated source-fidelity verdict.
 
-[keeper/EXTRACTION_IDENTITY.json](keeper/EXTRACTION_IDENTITY.json), [keeper/READ_COVERAGE.json](keeper/READ_COVERAGE.json), and [keeper/RENDER_MANIFEST.json](keeper/RENDER_MANIFEST.json) provide machine-readable exact input and coverage records. No private author artifact or prior session is needed to reconstruct the assessed bytes.
-
-The final private package contains no active background writer. [CLOSEOUT.json](CLOSEOUT.json) records owned job closure and residual private files. `handoff.ready.json` identifies the final frozen files by path, size and SHA-256 and is published atomically after their final checks. Lifecycle finish follows that publication.
+[keeper/EXTRACTION_IDENTITY.json](keeper/EXTRACTION_IDENTITY.json), [keeper/READ_COVERAGE.json](keeper/READ_COVERAGE.json), and [keeper/RENDER_MANIFEST.json](keeper/RENDER_MANIFEST.json) provided machine-readable exact input and coverage records in the original return. No private author artifact is needed to reconstruct the assessed bytes.

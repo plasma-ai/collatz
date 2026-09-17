@@ -1,5 +1,5 @@
 {
-  "kind": "F2_DM_INPUT_IDENTITIES",
+  "kind": "INPUT_IDENTITIES",
   "stage": "FINAL_INPUT_IDENTITIES; completed focused source-fidelity classification",
   "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",

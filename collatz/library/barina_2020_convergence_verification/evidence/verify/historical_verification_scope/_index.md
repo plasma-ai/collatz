@@ -103,9 +103,9 @@ warrant or changes a claim tier.
 
 ## Held primary identity and complete exposure
 
-The primary is David Barina, *Convergence verification of the Collatz problem*.
-The [held PDF](../../../barina_2020_convergence_verification.pdf) is 205,829
-bytes. The reviewer reports seeing the title, author, Journal of Supercomputing
+The primary is David Barina, *Convergence verification of the Collatz problem*,
+the [held PDF](../../../barina_2020_convergence_verification.pdf) on the source
+card. The reviewer reports seeing the title, author, Journal of Supercomputing
 manuscript heading, manuscript-number and received/accepted placeholders, and
 FIT/Brno affiliation. The first page has no printed numeral; the other
 inspected pages bear numerals 2, 3, 6 and 7.
@@ -149,42 +149,44 @@ exposure is reported.
 ## Independence and historical disclosures
 
 The reviewer reports an isolated context with no authorship, collaboration or
-private author context, and no prior report, private root note, inbox,
-sibling work or external-source exposure. No author communication, delegation
-or source-link expansion occurred. It reports checking the twelve Git input
-identities and five separately labeled excerpts, and the ten operating-file
-identities, before the relevant reads and at later boundaries.
+private author context, and no prior report, private notes, sibling work or
+external-source exposure. No author communication, delegation or source-link
+expansion occurred. It reports checking the twelve Git input identities and
+five separately labeled excerpts before the relevant reads and at later
+boundaries.
 
 The original report/map distinguish operating-document reads from source
 assessment and record redisplays recovering a truncated combined operating
-response. The root rules were harness-provided; the matching frozen root
-AGENTS copy was identity-checked without a separate display. Reported own empty
-subscription observations support the stated channel-isolation account, not
-what was actually read. Historical pre-init cleanliness and credential/trust
-actions were not independently observed by the reviewer. Those limits and the
-full exposure inventory remain reviewer disclosures, not a newly certified
-whole-session history or independent proof by the filing agent.
+response. The root rules were read as supplied; the matching frozen root
+AGENTS copy was identity-checked without a separate display. The full exposure
+inventory remains a reviewer disclosure, not a newly certified history or an
+independent proof by this filing.
 
-The filing agent read the complete original report/map, intake qualifications
-and the selected documentary source text. Original PDF, image and helper bytes
-were handled only as opaque retained data. No primary rendering/reading, helper
-execution, fresh mathematical examination or new fidelity verdict was performed
-for this filing.
+This filing read the complete original report/map and the selected documentary
+source text. Original PDF, image and helper bytes were handled only as opaque
+retained data. No primary rendering/reading, helper execution, fresh
+mathematical examination or new fidelity verdict was performed for this filing.
 
 ## Preserved records
 
-The [original report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
-comparison, excerpt range, read-scope statement and finding is theirs. The
-source map's input inventory lists the mathematical inputs only; the
-operating-environment files the examiner could read (repository instructions,
-wiki conventions, campaign guides and the deployed node files) are named in
-prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs. Per-file SHA-256 columns and hash sentences and the
-reviewer's deployment identifier were taken out of both documents under
-convention 9; the subject revision, paths, read scopes, findings and PASS
-verdict are unchanged. The reviewed source pages are preserved under
-`assets/subject/` as described above.
+The [original report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison,
+excerpt range, read-scope statement and finding is theirs. The source map's
+input inventory lists the mathematical inputs by path and reading depth; the
+repository pages the examiner read as operating context (README, wiki
+conventions and campaign guides at the subject revision) are named in prose as
+isolation facts and omitted from the inventory because they are not mathematical
+inputs. Under convention 9 the following were taken out of both documents:
+per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
+repository files, manifests and slices; the reviewer's deployment identifiers,
+so that the reviewer is named by role and model only; the inventory of the
+reviewer's own deployment files; and the passages recording the reviewer's
+operating context and delivery state, which `wiki/verification.md` excludes from
+the durable record. The sentences that described the delivered input copies,
+page images, helpers and records as retained were put in the past tense, so that
+they describe the original return. The subject revision, paths, read scopes,
+comparisons, findings and PASS verdict are unchanged. The reviewed source pages
+are preserved under `assets/subject/` as described above.
 
 The examiner's five page images, the identity manifests, the coverage and
 render records, the rebuild helper and the delivery records from the original

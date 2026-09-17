@@ -25,11 +25,18 @@ algebraic-gloss, application, inherited-claim or verification-tier verdict.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the reviewer's documents; every verdict, comparison row, excerpt range and
-finding is theirs. Per-file digests (the manifest, PDF, page-image and excerpt
-digests and the SHA-256 columns of the map's tables), the inventories of
-repository operating-policy files and deployed operating files, and the
-reviewer's deployment identifier were taken out under convention 9. The
-report's qualifications and excluded comparisons remain part of its result.
+finding is theirs. Under convention 9 the following were taken out: per-file
+digests (the manifest, PDF, page-image and excerpt digests and the SHA-256
+columns of the map's tables); byte counts and Git blob ids of repository files,
+manifests and slices; the inventories of the reviewer's own deployment files;
+the reviewer's deployment identifiers, so that the reviewer is named by role and
+model only; and the passages recording the reviewer's operating context and
+delivery state, which `wiki/verification.md` excludes from the durable record.
+The sentences that described the delivered input copies, page images, helpers
+and records as retained were put in the past tense, so that they describe the
+original return. The subject revision, paths, read scopes, comparisons, findings
+and verdict are unchanged. The report's qualifications and excluded comparisons
+remain part of its result.
 
 ## Exact subject and scope
 
@@ -59,22 +66,21 @@ The consumer is
 Only its source-facing note at **reviewed lines 35–45** was assessed. The
 permitted read envelope was lines **34–66**; line 34 and lines 46–66 were
 unchanged context. That envelope is preserved as reviewed under
-`assets/subject/` as `_index.md.lines_34-66`. The incomplete sentence ending
+`assets/subject/` as `_index.md.lines-34-66.txt`. The incomplete sentence ending
 at line 66 was not completed. The inherited integer-seed, map, entropy and
 ghost comparisons receive no truth or application verdict. The
 import-only/no-export fence remains in force.
 
 The reviewer also read holding-policy lines 970–1013 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
-that revision. The source map's tables name the mathematical inputs and the
+that revision. The source map names the mathematical inputs and the
 holding-policy excerpt (`collatz/library/_index.md` lines 970–1013); the
 reviewer also read, at that revision and in full, `README.md`, `AGENTS.md`,
 `wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md` and
-`campaign/guides/verification.md`, and the deployed node's instruction files,
-whose inventory is not kept. The report describes the return the reviewer
-delivered (its readiness marker, keeper inputs, page images and helper
-utilities); that return is not kept, and the subject pages above and the held
-PDF are what remain of it.
+`campaign/guides/verification.md`. The report describes the return the reviewer
+delivered (its keeper inputs, page images and helper utilities); that return
+is not kept, and the subject pages above and the held PDF are what remain of
+it.
 
 ## Reading is separate from assessment
 

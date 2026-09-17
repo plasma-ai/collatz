@@ -41,26 +41,28 @@ provenance line for the held PDF:
   digest) and `theorem_1.md` (the result page), both read in full, as
   `_index.md.txt` and `theorem_1.md.txt`;
 - `collatz/theory/g0_cycles/L229_w92_window/obstruction_map.md`, lines 58–60, as
-  `obstruction_map.md.lines-58-60`: only the line-60 source attribution, link
-  and qualifier were assessed;
+  `obstruction_map.md.lines-58-60.txt`: only the line-60 source attribution,
+  link and qualifier were assessed;
 - `collatz/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md`,
-  lines 327–331, as `_index.md.lines-327-331`: only the lines 330–331 source
-  attribution, link and qualifier were assessed.
+  lines 327–331, as `_index.md.lines-327-331.txt`: only the lines 330–331
+  source attribution, link and qualifier were assessed.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the reviewer's documents; every comparison, excerpt range, source-facing
 exclusion and finding, and the original FAIL, are theirs. Per-file digests,
-the deployed operating-file inventory and the reviewer's deployment identifier
-were taken out under convention 9. The reviewer also read holding-policy lines
-971–1014 of `collatz/library/_index.md` and the repository's operating and
-policy pages at that commit. The source map's operating-policy table names
+byte counts and Git blob identifiers, the deployed operating-file inventory,
+the configuration, subscription-table and lifecycle sentences and the
+reviewer's deployment identifier were taken out under convention 9; the
+reviewer is named by role and model. The reviewer also read holding-policy
+lines 971–1014 of `collatz/library/_index.md` and the repository's operating
+and policy pages at that commit. The source map's operating-policy table names
 those pages by path alongside the mathematical inputs; the deployed
 operating-environment files are not mathematical inputs and their inventory is
-not kept. The report describes
-the return the reviewer delivered (its readiness marker, input snapshots, page
-images and helper scripts); that return is not kept, and the subject pages
-above and the [held PDF](../../../zudilin_2007_three_halves_power_bound.pdf)
-on the source digest are what remain of it.
+not kept. The report describes the return the reviewer delivered (its input
+snapshots, page images and helper scripts); that return is not kept, and the
+subject pages above and the
+[held PDF](../../../zudilin_2007_three_halves_power_bound.pdf) on the source
+digest are what remain of it.
 
 The original review read only primary PDF pages 1–4, both full source pages,
 L229 lines 58–60 and L529 lines 327–331 within their stated source-facing

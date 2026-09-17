@@ -5,14 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/bell_coons_rowland_2013_mahler_dichotomy
 
 [[library/_index|..]]
 
-[[library/bell_coons_rowland_2013_mahler_dichotomy/source.pdf|source.pdf]]: ...
+[[library/bell_coons_rowland_2013_mahler_dichotomy/bell_coons_rowland_2013_mahler_dichotomy.pdf|bell_coons_rowland_2013_mahler_dichotomy.pdf]]: ...
 
 [[library/bell_coons_rowland_2013_mahler_dichotomy/theorem_1|theorem_1]]: The simultaneous differential and Mahler conditions imply rationality.
 
@@ -27,7 +27,8 @@ The Corollary 8 reading below uses the
 [published journal PDF](https://cs.uwaterloo.ca/journals/JIS/VOL16/Bell/bell2.pdf),
 11 pages, whose printed page numbers are its PDF page numbers. A DOI is not
 asserted. No explicit redistribution license was established. Held as
-[source.pdf](source.pdf): 162,623 bytes, SHA-256
+[bell_coons_rowland_2013_mahler_dichotomy.pdf](bell_coons_rowland_2013_mahler_dichotomy.pdf):
+162,623 bytes, SHA-256
 `30f18ea08b996f607243206d29497ba98d4d9522eed392a098f122af10ca56cb`. The
 arXiv v2 file (10 pages) and the
 [author-hosted preprint](https://ericrowland.github.io/papers/The_rational--transcendental_dichotomy_of_Mahler_functions.pdf)

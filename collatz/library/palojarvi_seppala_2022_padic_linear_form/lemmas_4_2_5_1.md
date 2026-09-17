@@ -21,12 +21,13 @@ These are also one-based PDF pages; their zero-based indices are 6–7 and 8.
 Both labels are printed in this version. Lemma 4.2 constructs the coefficients;
 the displayed determinant is in Lemma 5.1.
 
-**Read status: partial statement extraction.** The formulas and parameter
-clauses below were read clause by clause on page images and compared with
-this transcription. The normalization correspondence and the boundary
-convention identified below remain unresolved. This is not a blanket
-claims-checked record for an application, a proof verification, or an
-independent assessment. The paper's main lower bound is not extracted here.
+**Read status: claims checked**, limited to the formulas and parameter clauses
+below; the rest of the paper is unread. The formulas and parameter clauses
+below were read clause by clause on page images and compared with this
+transcription. The normalization correspondence and the boundary convention
+identified below remain unresolved. This is not a blanket claims-checked
+record for an application, a proof verification, or an independent
+assessment. The paper's main lower bound is not extracted here.
 
 ## Parameters and coefficient definitions
 

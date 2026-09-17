@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-09-13T19:28:50Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/corvaja_zannier_2005_height_sunit_points
@@ -18,7 +18,8 @@ reformulation (1.3), and an explicit map of supplied and missing conventions.
 
 [[library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf|corvaja_zannier_2005_height_sunit_points.pdf]]: ...
 
-[[library/corvaja_zannier_2005_height_sunit_points/evidence/_index|evidence/]]: ...
+[[library/corvaja_zannier_2005_height_sunit_points/evidence/_index|evidence/]]: Retained source-statement examination record for Corvaja and Zannier (2005)
+and its exact examined inputs.
 
 ***
 

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-09-11T05:35:34Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/bugeaud_corvaja_zannier_2003_gcd_upper_bound
@@ -15,7 +15,8 @@ updated: 2026-09-11T05:35:34Z
 
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf]]: ...
 
-[[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/_index|evidence/]]: ...
+[[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/_index|evidence/]]: Retained source-statement examination record for Bugeaud, Corvaja and Zannier
+(2003) and its exact examined inputs.
 
 ***
 

@@ -35,18 +35,25 @@ The decision belongs to those exact source records and source-facing L171
 excerpts. The documentary filing notes added later are not newly reviewed
 source assertions, and this filing awards no mathematical tier.
 
-Read the [report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) for the examiner's question, assumptions,
+Read the [report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) for the examiner's question, assumptions,
 eligibility/isolation account, literal comparisons, attempted refutations,
-actual access and limits; every comparison, excerpt range, read-scope
-statement and finding is the examiner's. The source map's input inventory
-lists the mathematical inputs only; the operating-environment files the
-examiner could read (repository instructions, wiki conventions, campaign
-guides and the deployed node files) are named in prose as isolation facts and
-omitted from the inventory because they are not mathematical inputs. Per-file
-SHA-256 columns and hash sentences and the reviewer's deployment identifier
-were taken out of both documents under convention 9; the subject revision,
-paths, read scopes, findings and PASS verdict are unchanged.
+actual access and limits; every comparison, excerpt range, read-scope statement
+and finding is the examiner's. The source map's input inventory lists the
+mathematical inputs by path and reading depth; the repository pages the examiner
+read as operating context (README, wiki conventions and campaign guides at the
+subject revision) are named in prose as isolation facts and omitted from the
+inventory because they are not mathematical inputs. Under convention 9 the
+following were taken out of both documents: per-file SHA-256 columns and hash
+sentences; byte counts and Git blob ids of repository files, manifests and
+slices; the reviewer's deployment identifiers, so that the reviewer is named by
+role and model only; the inventory of the reviewer's own deployment files; and
+the passages recording the reviewer's operating context and delivery state,
+which `wiki/verification.md` excludes from the durable record. The sentences
+that described the delivered input copies, page images, helpers and records as
+retained were put in the past tense, so that they describe the original return.
+The subject revision, paths, read scopes, comparisons, findings and PASS verdict
+are unchanged.
 
 ## Assessment and reading boundary
 

@@ -1,42 +1,38 @@
 # Source map: Kesten Theorem 4 fidelity review
 
-Completed and checked source-statement comparison. Decision: PASS within the assessment and limits in REPORT.md. The atomic handoff.ready.json marker identifies the frozen final package.
+Completed and checked source-statement comparison. Decision: PASS within the assessment and limits in REPORT.md.
 
 ## Fixed identities
 
 All repository inputs below are pinned to `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
 
-The complete identity manifest is retained byte-for-byte as `INPUT_MANIFEST.json` (13,016 bytes). The deployed manifest is retained byte-for-byte as `OPERATING_INPUTS.json` (2,455 bytes).
-
 ## Subject and primary files
 
-| Repository-relative path | Git mode / blob SHA-1 | Whole bytes | Actual semantic reading |
-| --- | --- | --- | --- |
-| `collatz/library/kesten_1966_bounded_remainder/_index.md` | `100644` / `fd7056454bc48d93ec5be4d023024aceb5b0cbfa` | 4772 | Full frozen source page, inclusive lines 1–89. |
-| `collatz/library/kesten_1966_bounded_remainder/theorem_4.md` | `100644` / `bba1ed5bc64284911eb57abebdb8fd105dff8bc1` | 6241 | Full frozen source page, inclusive lines 1–123. |
-| `collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | `100644` / `8b80da59b2d24b3cee7fe5c03d6c06da319cf2c9` | 3476268 | Only original PDF pages 1, 2, 11; exact rendered/read/assessed limits below. Whole-file byte hash only. |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | `100644` / `bd0a73d37b4f59659aa8e876a87af4e4a84754a1` | 11014 | Only the separate inclusive ranges 47–57 and 130–140; whole-file identity was mechanical. |
+| Repository-relative path | Actual semantic reading |
+| --- | --- |
+| `collatz/library/kesten_1966_bounded_remainder/_index.md` | Full frozen source page, inclusive lines 1–89. |
+| `collatz/library/kesten_1966_bounded_remainder/theorem_4.md` | Full frozen source page, inclusive lines 1–123. |
+| `collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | Only original PDF pages 1, 2, 11; exact rendered/read/assessed limits below. |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | Only the separate inclusive ranges 47–57 and 130–140; whole-file identity was mechanical. |
 
 ## Byte-preserving excerpt identities
 
 Every range is inclusive. Whole-file identity checking was mechanical and did not display or semantically read omitted lines. The three allowed slices were written as separate labeled files; disjoint consumer ranges were never concatenated.
 
-| Source path | Inclusive lines | Extracted bytes | Actual semantic reading |
-| --- | --- | --- | --- |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 47–57 | 652 | This exact labeled slice read in full; assessment restricted as commissioned. |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 130–140 | 883 | This exact labeled slice read in full; assessment restricted as commissioned. |
+| Source path | Inclusive lines | Actual semantic reading |
+| --- | --- | --- |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 47–57 | This exact labeled slice read in full; assessment restricted as commissioned. |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 130–140 | This exact labeled slice read in full; assessment restricted as commissioned. |
 
 The holding-policy slice is only original lines 973–1016, after the separator identified by the manifest at line 972. No omitted header, navigation, bibliography tail, or separator line was semantically read. Consumer 47–57 is J7 notation context only; only Kesten-facing clauses of 130–140 were assessed. The incomplete final sentence is left incomplete.
 
 ## Repository operating inputs
 
-The five required full policy documents (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md) were read from the verified frozen extraction; root AGENTS was supplied by the harness and mechanically matched against Git/worktree bytes. The holding-policy body of collatz/library/_index.md was read only through its allowed slice, inclusive lines 973–1016. General reading links were not followed.
+The five required full policy documents (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md) were read from the verified frozen extraction; root AGENTS was read as supplied and mechanically matched against its Git bytes. The holding-policy body of collatz/library/_index.md was read only through its allowed slice, inclusive lines 973–1016. General reading links were not followed.
 
-## Deployed operating inputs
+## Other permitted reads
 
-The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review’s node directory. Each was verified as a regular file with the accepted identity before any content display, then copied to private scratch and read there in full. No credential or `.codex/` path was inspected. The source template identity is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`; the actual deployed manifest, rather than an assumed template reproduction, supplied the identities that were checked.
-
-Additional permitted text read: the supplied commission/harness context; the full two JSON manifests; command help for `fractal node time remaining`, `cost remaining`, `finish`, and `stop`; own subscription and resource-command results. The identity record, report, source map, reconstruction helper, and frontier are this reviewer’s own outputs. No optional approach-vetting/Lean operating page was opened.
+Additional permitted text read: the supplied commission context and the input manifest. The identity record, report, source map and reconstruction helper are this reviewer’s own outputs. No optional approach-vetting/Lean operating page was opened.
 
 ## Primary access: four distinct categories
 
@@ -72,20 +68,20 @@ C47–57 was read as setting/notation context only, including its standing and c
 
 ## Reviewer image identities
 
-Renderer: `pdftoppm version 26.07.0` (Poppler). The canonical PDF was hashed before rendering. Full-page commands used `-f N -l N -r 150 -png -singlefile` for N = 1, 2, 11, separately. The extra page-1 renderer crop used `-f 1 -l 1 -r 300 -x 1755 -y 0 -W 1755 -H 2484 -png -singlefile`. No other PDF page was rendered or text-extracted.
+Renderer: `pdftoppm version 26.07.0` (Poppler). The held PDF was the rendering input. Full-page commands used `-f N -l N -r 150 -png -singlefile` for N = 1, 2, 11, separately. The extra page-1 renderer crop used `-f 1 -l 1 -r 300 -x 1755 -y 0 -W 1755 -H 2484 -png -singlefile`. No other PDF page was rendered or text-extracted.
 
-| Keeper image | Source page/region | Bytes |
-| --- | --- | --- |
-| `images/pdf_page_01.png` | PDF 1, full sheet, 150 dpi | 589453 |
-| `images/pdf_page_02.png` | PDF 2, full sheet, 150 dpi | 525020 |
-| `images/pdf_page_11.png` | PDF 11, full sheet, 150 dpi | 521778 |
-| `images/pdf_page_01_right_300dpi.png` | PDF 1, right-half crop, 300 dpi; crop rectangle above | 316362 |
+| Image (original return) | Source page/region |
+| --- | --- |
+| `images/pdf_page_01.png` | PDF 1, full sheet, 150 dpi |
+| `images/pdf_page_02.png` | PDF 2, full sheet, 150 dpi |
+| `images/pdf_page_11.png` | PDF 11, full sheet, 150 dpi |
+| `images/pdf_page_01_right_300dpi.png` | PDF 1, right-half crop, 300 dpi; crop rectangle above |
 
 The complete source-page subjects are read at D1–89 and T1–123. The primary row in the input identity table denotes whole-file byte hashing and only the above page reads, not whole-PDF semantic access. The consumer row denotes mechanical whole-file identity plus only the two allowed slice reads, never full-file semantic reading.
 
 ## Retained exact inputs and reconstruction
 
-`inputs/git/` retains every allowed full Git file and, for each excerpt-limited file, only its separately named `.lines-FIRST-LAST.excerpt` files. Paths preserve the original repository path. `inputs/deployed/` retains exactly the ten regular operating files named by OPERATING_INPUTS.json. No credential or other node-private file is included. These copies preserve the original manifest identities, independently of later availability of a private branch.
+In the original return, `inputs/git/` held every allowed full Git file and, for each excerpt-limited file, only its separately named `.lines-FIRST-LAST.excerpt` files. Paths preserved the original repository path.
 
 From an ordinary clone containing the exact subject commit, run:
 
@@ -100,10 +96,10 @@ source_lines = whole_git_bytes.splitlines(keepends=True)
 excerpt = b"".join(source_lines[first_line - 1:last_line])
 ```
 
-The optional rendering recreates only the four images above. Renderer/version changes can change PNG bytes; exact PDF bytes, page numbers, resolution, crop, and independent visual comparison define the source comparison. The four images above are the images actually displayed; their identity is the page, resolution and crop recorded here. Deployed operating files are preserved directly and checked against their separate manifest; the helper does not reconstruct a node, inspect credentials, start a worker, or use Fractal.
+The optional rendering recreates only the four images above. Renderer/version changes can change PNG bytes; exact PDF bytes, page numbers, resolution, crop, and independent visual comparison define the source comparison. The four images above are the images actually displayed; their identity is the page, resolution and crop recorded here.
 
 The final report contains the attacks and their results. No mathematical computation, evidence entry point, Lean module, ledger, linked claim, outside source, author image, or prior report was used. No source or corpus file was repaired. The initial tar-header-mode assertion error and bounded reread after an operating-output truncation are disclosed in REPORT.md; neither affected the frozen bytes or expanded access.
 
-The delivered reconstruction helper was executed against the pinned Git object with rendering enabled into fresh own scratch. All 12 permitted full/excerpt files and all four regenerated image byte identities matched the keeper inputs exactly. The regenerated images were not additionally displayed. The ten delivered deployed operating copies also matched their manifest. This is reproducibility of the input/view pipeline, not independent mathematical computation.
+The delivered reconstruction helper was executed against the pinned Git object with rendering enabled. All 12 permitted full/excerpt files and all four regenerated image byte identities matched the keeper inputs exactly. The regenerated images were not additionally displayed. This is reproducibility of the input/view pipeline, not independent mathematical computation.
 
-Final package checks confirmed all 31 expected regular keeper files, no extra output file or symlink, no whole consumer/holding-policy file in the retained extraction, and exact subject/deployed/image identities. The reconstruction helper bytes are unchanged from its successful rerun. Final checks compared the report and source map against the commissioned focused-review contract without assigning an independent grade or tier.
+The report and source map were compared against the commissioned focused-review contract without assigning an independent grade or tier.

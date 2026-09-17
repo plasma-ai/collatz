@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-11T06:13:10Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/barina_2020_convergence_verification
@@ -15,7 +15,8 @@ updated: 2026-09-11T06:13:10Z
 
 [[library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf|barina_2020_convergence_verification.pdf]]: ...
 
-[[library/barina_2020_convergence_verification/evidence/_index|evidence/]]: ...
+[[library/barina_2020_convergence_verification/evidence/_index|evidence/]]: Retained source-statement examination record for Barina (2020) and its exact
+examined inputs.
 
 [[library/barina_2020_convergence_verification/historical_verification_scope|historical_verification_scope]]: Barina's unnumbered Section 5 historical report for positive starts below
 2^68, with descent semantics and the inclusive-endpoint consumer gap.

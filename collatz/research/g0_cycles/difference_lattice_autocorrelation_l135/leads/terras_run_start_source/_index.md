@@ -47,7 +47,7 @@ and Corollary 1.3]] now pin the finite-word coding statement to printed
 pp. 242-243 of the
 [[library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf|held
 1976 article]]. The
-[[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/_index|independent
+[[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/_index|independent
 source-fidelity review]] found no required correction in that extraction.
 Both the extraction and review report that visual searches of printed
 pp. 241-252 did not locate an explicit all-ones-word identification with

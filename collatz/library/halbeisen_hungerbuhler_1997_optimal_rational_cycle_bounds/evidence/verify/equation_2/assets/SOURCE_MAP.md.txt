@@ -6,60 +6,50 @@ All references below concern these exact bytes. `REPORT.md` records a limited PA
 
 ## Manifest and input extraction
 
-Exact `INPUT_MANIFEST.json`: 14191 bytes. Its original commissioned location is the input directory of the supplied run; the delivery retains its unchanged bytes.
-
-Every whole-file identity below was checked for pinned revision, Git mode, Git blob SHA-1, byte count and SHA-256 before reading. The files were obtained by `git archive` of only the eleven named paths. For files with `allowed_excerpts`, complete bytes were processed in memory, split using `splitlines(keepends=True)`, then selected with `b"".join(lines[first_line-1:last_line])`. Only separately labeled excerpts were retained. No omitted consumer/index content was displayed.
+Every whole-file identity below was checked against the manifest at the pinned revision before reading. The files were obtained by `git archive` of only the eleven named paths. For files with `allowed_excerpts`, complete bytes were processed in memory, split using `splitlines(keepends=True)`, then selected with `b"".join(lines[first_line-1:last_line])`. Only separately labeled excerpts were retained. No omitted consumer/index content was displayed.
 
 ## Exact Git files, retained paths, and actual reading
 
 ### `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `d1e8a1517f6946694f4079cf1f3af19649eeabc4`.
-- Whole bytes: 5465.
-- Retained byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`.
+- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Delivered byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`.
 - Actual access: All lines 1–100 displayed and read. The finite packet, title/authorship/local locators, translation labels and coverage wording were assessed. Lines 78–100 were assessed only for their explicit catalog boundary; the named results/uses and cycle synopsis were not judged. Bibliographic/extent limits remain below.
 
 ### `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `aa2c64dfaadf1a4437a7e6617c0b02e6ef307308`.
-- Whole bytes: 7188.
-- Retained byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`.
+- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Delivered byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`.
 - Actual access: All lines 1–165 displayed and read. Finite definitions/notation, map and index translations, locators, and qualification boundaries assessed. Bibliographic/extent questions remain limited as below; excluded-result references were not followed.
 
 ### `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `821a75bdc9d252b1fc865296c30504cf5f508158`.
-- Whole bytes: 216615.
-- Retained byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`.
+- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- Delivered byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`.
 - Actual access: Whole bytes identity-checked and used as renderer input. Exactly pages 1–3 rendered and viewed; all three visible author-copy labels independently confirmed. No other page rendered/read and no text extraction, OCR, or full-document metadata inspection.
 
 ### `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `900a45856fffd837552ac3c7d126b9845522b1b7`.
-- Whole bytes: 13838.
-- **Inclusive lines 1–21**: 1206 bytes.
-  Retained byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-1-21.txt`.
-- **Inclusive lines 69–79**: 310 bytes.
-  Retained byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-69-79.txt`.
+- Revision: `6ccffb3482075ce488dab948864c57a68239832c`.
+- **Inclusive lines 1–21**.
+  Delivered byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-1-21.txt`.
+- **Inclusive lines 69–79**.
+  Delivered byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-69-79.txt`.
 - Actual semantic access: both permitted ranges in full, with their labels preserved. Finite source-facing clauses were assessed; program/real-conjugacy/infinite-word framing remained context. No omitted line, F import/definition, fixture, or linked route was read. No execution or import occurred.
 
 ### Operating inputs
 
-The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (revision `6ccffb3482075ce488dab948864c57a68239832c`, mode `100644`) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was supplied by the harness and read there; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 (2602 bytes) were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (revision `6ccffb3482075ce488dab948864c57a68239832c`) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was read as supplied; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed.
 
 ## Reviewer images and assessed primary locations
 
 Own renderings were generated directly from the verified frozen PDF with `pdftoppm` version **26.07.0**, PNG, **180 dpi**, and literal page limits **`-f 1 -l 3`**. All three files were displayed at original resolution and semantically read. No page image was inherited from an author or another reviewer. `RENDERING.json` retains the portable rendering identity record.
 
-| Image | Dimensions | Bytes |
-| --- | --- | ---: |
-| `images/page-01.png` | 1530 × 1980 | 143971 |
-| `images/page-02.png` | 1530 × 1980 | 156391 |
-| `images/page-03.png` | 1530 × 1980 | 134875 |
+| Image | Dimensions |
+| --- | --- |
+| `images/page-01.png` | 1530 × 1980 |
+| `images/page-02.png` | 1530 × 1980 |
+| `images/page-03.png` | 1530 × 1980 |
 
 | Confirmed author-copy / PDF page | Exact primary location | Assessed subject clauses | Comparison limit |
 | --- | --- | --- | --- |
@@ -90,17 +80,13 @@ Context reading did not supply proof-derived warrant. The finite-definition comp
 - **Excluded results:** D 78–100 qualifies cycle/Lemma-9/L-ID hooks; E qualifies [6] and other excluded results. Their boundary is checked, their assertions/uses are not judged. No target was followed.
 - **Consumer:** C 2–7 and 20–21 contain broader framing; only the finite source interface and literal real maps are assessed. Omitted lines, F identity/behavior, fixtures, execution, validation, convergence/conjugacy, and proof/application standing remain unexamined.
 
-## Deployed operating inputs and other permitted reads
+## Other permitted reads
 
-`OPERATING_INPUTS.json` was read from its commissioned input location. No separate expected checksum for this manifest was prescribed; its enumerated accepted deployment identities were verified before reading. The ten deployed documents it names (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory; all ten were semantically read as operating context.
-
-The charter pin, template source/pin, config values, and all three step settings were checked. A single truncated charter-tail display was redisplayed and read before native commands. The unlisted deployed files and manifest aggregate count/checksum were not independently inspected or recomputed. `.codex/config.toml`, credentials, and other worktrees were not read.
-
-Other actual operating reads: the harness commission/root instructions; the own verified frontier; current HEAD/tree and STOP-marker state; own subscription tables and resource readings; native finish/stop/time-remaining help; renderer availability and `pdftoppm -v`; the two authorized manifests; the own extraction/config/native-boundary/checkpoint/render/access records; and the reviewer-authored report, map, helper, and keeper bytes for preparation and mechanical validation. These are own operating/return records, not private author inputs. No optional operating page outside the manifest or linked research page was opened.
+Other actual operating reads: the commission and root instructions; renderer availability and `pdftoppm -v`; the input manifest; the own extraction, render and access records; and the reviewer-authored report, map, helper, and keeper bytes for preparation and mechanical validation. These are own operating/return records, not private author inputs. No optional operating page outside the manifest or linked research page was opened.
 
 ## Mechanical-only access and ungranted exposure
 
-Complete C and holding-policy-index bytes were processed only in memory for identity/excerpt extraction; excluded portions were not displayed or retained whole. Exact allowed files/excerpts were extracted twice, mechanically compared, and copied to the delivery. Full PDF bytes were hashed and read by the renderer, with only pages 1–3 requested. All three generated images were displayed; there are no undisplayed page-image or OCR/text products. No PDF page 4–13 was rendered, OCR/text-processed or viewed. Mechanical processing contributes identity, not additional coverage.
+Complete C and holding-policy-index bytes were processed only in memory for identity/excerpt extraction; excluded portions were not displayed or retained whole. Exact allowed files/excerpts were extracted twice, mechanically compared, and copied to the delivery. Full PDF bytes were read by the renderer, with only pages 1–3 requested. All three generated images were displayed; there are no undisplayed page-image or OCR/text products. No PDF page 4–13 was rendered, OCR/text-processed or viewed. Mechanical processing contributes identity, not additional coverage.
 
 **Ungranted semantic exposure: none.** No wiring or identity defect was detected before or after the substantive reads. The permitted same-page context listed above is not ungranted exposure.
 
@@ -112,7 +98,7 @@ The delivered byte-preserving helper uses the adjacent exact manifest and requir
 python3 /path/to/delivery/reconstruct_inputs.py --repo /path/to/ordinary-clone --output /path/to/new-extraction
 ```
 
-The helper checks the commit/tree, selected archive path set, mode/blob/size/SHA-256 and each exact inclusive excerpt, and writes allowed full files under `frozen/` and labeled excerpts under `excerpts/`. The delivered `keeper_inputs/` has those same allowed bytes. The helper was run against the pinned local Git object and all twelve outputs matched the first extraction by size and SHA-256. No separate clean-clone run is claimed. This is an identity/extraction procedure, not mathematical executable evidence.
+The helper checks the commit/tree, selected archive path set, mode/blob/size/SHA-256 and each exact inclusive excerpt, and writes allowed full files under `frozen/` and labeled excerpts under `excerpts/`. The delivered `keeper_inputs/` had those same allowed bytes. The helper was run against the pinned local Git object and all twelve outputs matched the first extraction. No separate clean-clone run is claimed. This is an identity/extraction procedure, not mathematical executable evidence.
 
 To reproduce the three selected renderings from the delivered PDF, use an unused image-output directory; with `pdftoppm` 26.07.0 the retained command is:
 
@@ -122,7 +108,3 @@ pdftoppm -f 1 -l 3 -r 180 -png /path/to/delivery/keeper_inputs/frozen/collatz/li
 ```
 
 The original invocation produced only page-01.png, page-02.png and page-03.png, with empty stdout/stderr. Different renderer versions may produce different image bytes; the held source PDF (revision and path above), page-selection options, image dimensions and visible page labels fix what was examined. Do not render or inspect other pages to reproduce this scoped review.
-
-## Delivery state
-
-This map accompanies the completed finite-definition assessment and exact keepers. The final twenty-file set is identified by paths, sizes and SHA-256 in the atomically published `handoff.ready.json`; all data files are frozen against ordinary writes before that publication. Git modes above identify the source objects; the delivery freeze changes only filesystem write permissions, not retained bytes. The marker also records residual scratch and owned-job closure. All owned jobs are settled. No repository commit, canonical-home edit, source repair, broad gate or station validator was performed. The own-node lifecycle finish follows successful package/marker validation. These closeout facts add no mathematical coverage.

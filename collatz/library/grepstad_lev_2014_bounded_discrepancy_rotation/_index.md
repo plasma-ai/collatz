@@ -26,6 +26,11 @@ the unresolved zero-measure endpoint of the printed statement.
 
 [[library/grepstad_lev_2014_bounded_discrepancy_rotation/grepstad_lev_2014_bounded_discrepancy_rotation.pdf|grepstad_lev_2014_bounded_discrepancy_rotation.pdf]] is the canonical source.
 
+Held as
+[grepstad_lev_2014_bounded_discrepancy_rotation.pdf](grepstad_lev_2014_bounded_discrepancy_rotation.pdf):
+499,575 bytes, SHA-256
+`1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4`.
+
 ## Digest and reading status
 
 Sigrid Grepstad and Nir Lev, *Sets of bounded discrepancy for

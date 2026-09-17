@@ -2,17 +2,15 @@
 
 **Decision: PASS, within the commissioned source-statement fidelity scope.** The attempted attacks found no omitted or altered literal theorem clause, mislabeled supplied convention, wrong assessed source locator, or unqualified application warrant in the assessed surfaces. This is not a proof, numerical, order, application, other-result-truth, historical-reading, or tier verdict. The exclusions below are material to this decision.
 
-The commissioned examination and private delivery checks are complete. Corpus retention and integration remain the root/operator's separate responsibility.
-
 ## Subject and decision question
 
-Reviewer: the isolated Codex/gpt-6-astra review context on the independent verification node.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 
 Frozen subject commit: `32f81992f067a88df97639cb5ac5908582b82986`.
 
 Frozen subject tree: `0a8e03455262cd4616210ef136f560e0921e9c54`.
 
-The immutable input manifest, `INPUT_MANIFEST.json`, and the designated deployed operating manifest, `OPERATING_INPUTS.json`, were supplied with the commission. Unlike the first manifest, no separate expected digest for the operating manifest was supplied in the commission; its named deployed-file identities were checked.
+The input manifest supplied with the commission fixed the subject paths and ranges below.
 
 The two full source-page subjects are:
 
@@ -21,21 +19,19 @@ The two full source-page subjects are:
 
 The only consumer is `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`, inclusive lines 455–470. Only source-facing lines 455–466 are assessed. Lines 467–470, including the completion of the sentence crossing that boundary, are order/application context only.
 
-The sole primary source is `collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf`, 259247 bytes. Only its one-based PDF pages 1, 2, 3, and 4 may be rendered or read. The question is whether the two source pages and the source-facing consumer prefix faithfully represent literal Theorem 1/display (7), necessary explicit definitions and hypotheses, supplied conventions, and the exact effective-threshold dependencies.
+The sole primary source is `collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf`. Only its one-based PDF pages 1, 2, 3, and 4 may be rendered or read. The question is whether the two source pages and the source-facing consumer prefix faithfully represent literal Theorem 1/display (7), necessary explicit definitions and hypotheses, supplied conventions, and the exact effective-threshold dependencies.
 
-`SOURCE_MAP.md` supplies each Git path, complete identity, extracted range, byte interval, and reading status. The retained `keeper_inputs/` snapshot preserves the allowed inputs, including only the permitted slices of excerpt-restricted files. This is an identity and reconstruction record; it is not mathematical evidence of the theorem's truth.
+`SOURCE_MAP.md` supplies each Git path, extracted range, byte interval, and reading status. The retained `keeper_inputs/` snapshot preserves the allowed inputs, including only the permitted slices of excerpt-restricted files. This is an identity and reconstruction record; it is not mathematical evidence of the theorem's truth.
 
 ## Eligibility, isolation, and their evidential limits
 
 Before this assignment, this review context had not authored, collaborated on, previously examined, or built on the subject. Its initial subject information consists of the commissioned scope and identity packet. No author's live source page, handoff, plans, private comparison, messages, scratch, page images, prior report, root private notes, or sibling material has been consumed. No excluded communication or accidental excluded-content exposure is known in this context. The operating pages themselves contain permitted general examples and references; none of their links was followed.
 
-Before reading worktree operating-file contents, the reviewer confirmed that HEAD equals the full frozen pin and that the stop marker is absent using exists-or-symlink semantics. All ten regular deployed files named by `OPERATING_INPUTS.json` matched their byte counts and SHA-256 values before semantic reading. The exact column-zero charter `pin:` line, the template's pin, the subject tree, all eleven Git input identities, and the seven deployed Git-policy identities matched.
+Before reading operating-file contents, the reviewer confirmed that the working tree was at the frozen pin and that all eleven Git input identities matched.
 
-The inspected effective native config carries the exact command `codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`, model `gpt-6-astra`, effort `max`, null provider, `backstop: false`, local operation, no sync or detached mode, blind and sealed isolation, zero child/depth/descendant caps, and no retries. All three step frontmatters were read; none overrides agent, provider, model, effort, or detached settings. No agent or worker was delegated or spawned.
+No communication channel was opened during the examination.
 
-The reviewer checked only its own subscription table after startup, before frozen policy-body reading, and again at the next boundary. Those checks and the WORK and COMMIT boundary checks returned the empty JSON array and confirmed the acting node was the independent verification node. No inbox, feed, activity listing, or other communication channel was opened. Empty subscriptions and matching configuration support isolation; they do not establish historical reading by any other actor or independently reproduce the operator's pre-start checks. The separate source-base worktree and the operator's admission records were not inspected. The prohibited `.codex/config.toml`, its hash, credentials, and credential targets were not inspected.
-
-No initialization, start, continuation, retry, fetch, repository-object transfer, merge, synchronization, project edit, project commit, broad repository gate, station validator, or mathematical/evidence/Lean execution was performed. Executed Python was confined to input identity, byte-preserving extraction, operating checks, bounded rendering orchestration, and record creation. Native examination calls were limited to the commissioned help, own subscriptions, and remaining-resource queries. The separate final lifecycle finish request is permitted only after readiness publication. No Web or external source was used.
+No project edit, project commit, repository gate, or mathematical/evidence/Lean execution was performed. Executed Python was confined to input identity, byte-preserving extraction, bounded rendering orchestration, and record creation. No Web or external source was used.
 
 ## Independent restatement and attribution boundary
 
@@ -49,11 +45,11 @@ There is no printed coprimality, positivity of the two integer expressions, real
 
 ## Actual reading and primary inspection
 
-All input identity, operating-policy, and deployed-file reads are enumerated in SOURCE_MAP.md. The identity/extraction procedure from PREPARE was preserved. At WORK entry the full pin, tree, both manifests, all ten deployed identities, and every permitted extracted input matched again. The stop marker was absent, and this node's subscription table was empty. No source bytes were repaired or changed.
+All input identity and operating-policy reads are enumerated in SOURCE_MAP.md. Every permitted extracted input matched its identity again before substantive reading. No source bytes were repaired or changed.
 
 The reviewer read the two full frozen Markdown source pages: digest lines 1–87 and theorem page lines 1–145. The reviewer read exactly consumer lines 455–470 from the sixteen-line frozen slice; no neighboring line was displayed. The source-facing prefix 455–466 and context-only completion 467–470 retain distinct byte identities and assessment labels.
 
-The reviewer independently rendered exactly one-based PDF pages 1, 2, 3, and 4 with Poppler pdftoppm, using separate `-f PAGE -l PAGE -singlefile -r 180 -png` calls on the frozen canonical PDF. Each resulting 1530 by 1980 image was displayed in full at original resolution. No crop, author image, OCR, text extraction, metadata/page-count query, other PDF page, edition, Web source, or followed citation was used. Rendering and viewing are documented separately in SOURCE_MAP.md, with exact PNG hashes and reproduction instructions.
+The reviewer independently rendered exactly one-based PDF pages 1, 2, 3, and 4 with Poppler pdftoppm, using separate `-f PAGE -l PAGE -singlefile -r 180 -png` calls on the frozen canonical PDF. Each resulting 1530 by 1980 image was displayed in full at original resolution. No crop, author image, OCR, text extraction, metadata/page-count query, other PDF page, edition, Web source, or followed citation was used. Rendering and viewing are documented separately in SOURCE_MAP.md, with reproduction instructions.
 
 All printed text on those four full-page images was actually read, including surrounding results and explanatory proof text. Actual contextual exposure was broader than the assessed support:
 
@@ -66,7 +62,7 @@ No assessed clause had an unresolved legibility or transcription issue. Contextu
 
 ## Clause-by-clause comparison
 
-In the table, **D** denotes the frozen source digest `_index.md`, **T** its `theorem_1.md`, and **C** the sole consumer. Their full paths and byte identities are in the subject block and SOURCE_MAP.md. Page numbers below refer to both the printed label and the one-based PDF page actually viewed. A matching row means source fidelity only.
+In the table, **D** denotes the frozen source digest `_index.md`, **T** its `theorem_1.md`, and **C** the sole consumer. Their full paths are in the subject block and SOURCE_MAP.md. Page numbers below refer to both the printed label and the one-based PDF page actually viewed. A matching row means source fidelity only.
 
 | Check and attempted failure | Exact primary locator | Assessed subject locator | Finding and limit |
 | --- | --- | --- | --- |
@@ -118,14 +114,12 @@ These exclusions are not repaired by proof text encountered on pages 1–4. No i
 
 ## Final checks, reproduction, and delivery
 
-The exact permitted inputs, separate consumer hashes/ranges, operating identities, image hashes and bounded rendering procedure are preserved in SOURCE_MAP.md and the keeper snapshot. A reader can reconstruct the assessed bytes and repeat the same literal comparisons without author-private material. The source map distinguishes raw PDF-byte custody, independently rendered pages, displayed images, actual contextual reading, and assessed support.
+The exact permitted inputs, consumer ranges and bounded rendering procedure are preserved in SOURCE_MAP.md and the delivered keeper snapshot. A reader can reconstruct the assessed bytes and repeat the same literal comparisons without author-private material. The source map distinguishes raw PDF-byte custody, independently rendered pages, displayed images, actual contextual reading, and assessed support.
 
 The final report was checked against the focused-review requirements of frozen `wiki/verification.md` and its adapter `campaign/guides/verification.md`: exact question/subject, explicit assumptions, eligible independent context, actual reading and isolation limits, adversarial comparisons, findings, excluded support, and reproducible retained inputs. This is the reviewer's delivery self-check, not independent grading of its own report or completion of a whole-claim tier contract.
 
-Mechanical final checks freshly reran selected-path Git extraction at the full pin. They verified all eleven whole-file identities (bytes, SHA-256, Git blob and mode), all four permitted slices and offsets, the exact holding-policy separator, equality with both retained copies, and absence of restricted whole-file copies. The ten deployed operating identities and the input manifests still match; HEAD remains at the full pin. All 25 keeper inputs and four inspected image files match their recorded byte identities. The final report/map carry consistent completed-reading and assessment labels. No mechanical failure remains. These checks add no mathematical or proof warrant to the literal comparisons.
+Mechanical final checks freshly reran selected-path Git extraction at the full pin and verified all eleven whole-file identities, all four permitted slices and offsets, the exact holding-policy separator, and absence of restricted whole-file copies. These checks add no mathematical or proof warrant to the literal comparisons.
 
-The package contains 31 final artifacts: REPORT.md, SOURCE_MAP.md, 25 exact keeper-input files, and four primary images. All owned generators and file writers have completed; there is no outstanding background job. The reviewer makes no further changes to the listed final artifacts after readiness publication. The manifest does not claim that an own-node finish request has already completed; that lifecycle action follows publication.
+The delivered package contained REPORT.md, SOURCE_MAP.md, 25 exact keeper-input files, and four primary images.
 
-All source and consumer comparisons concern only commit `32f81992f067a88df97639cb5ac5908582b82986`. Neither the subject nor the proposed canonical evidence home was edited. There was no project commit, merge, push, hook bypass, broad gate, station validation, or external message. This is private filesystem delivery for later root retention selection.
-
-Residual private files consist of this examination's own frozen scratch copy, input-manifest copies, identity/read/render/resource/delivery receipts, and continuation frontier. Their locations and closure disposition are recorded in the readiness manifest; they are not extra mathematical inputs or unfinished work. Subsequent publication-check and own lifecycle receipts remain private. No executable mathematical evidence or unfinished calculation is being left behind.
+All source and consumer comparisons concern only commit `32f81992f067a88df97639cb5ac5908582b82986`. Neither the subject nor the proposed canonical evidence home was edited.

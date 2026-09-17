@@ -22,6 +22,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/neklyudov_2021_functional_analysis_collatz/neklyudov_2021_functional_analysis_collatz.pdf|neklyudov_2021_functional_analysis_collatz.pdf]] is the canonical source.
 
+Held as
+[neklyudov_2021_functional_analysis_collatz.pdf](neklyudov_2021_functional_analysis_collatz.pdf):
+224,601 bytes, SHA-256
+`c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3`.
+
 ## Digest and reading status
 
 Mikhail Neklyudov, *Functional Analysis Approach to the Collatz Conjecture*,

@@ -214,14 +214,17 @@ Sections 3–5. These are dependency and proof-location pointers only.
 Their proofs and the whole statements of those three theorems are not
 verified by this extraction.
 
-**Read status: partially covered because the printed definitions conflict.**
-Theorem 2.2's explicit hypotheses and conclusion (2.16)–(2.17), the
-literal definitions/LP text on pages 3–5, and the discrepancies above
-have been compared clause by clause with page images. The map convention
-was checked on file page 1. The source assertions and contextual
-readings are identified separately; a fully reconciled program and any
-general-target bridge remain outside that coverage. No source proof,
-LP feasibility or independently accepted extraction is claimed here.
+**Read status: claims checked**, limited to Theorem 2.2's explicit
+hypotheses and conclusion (2.16)–(2.17) and the literal definitions and
+LP text on pages 3–5, whose printed conflicts are recorded above; the
+proof is unread. Theorem 2.2's explicit hypotheses and conclusion
+(2.16)–(2.17), the literal definitions/LP text on pages 3–5, and the
+discrepancies above have been compared clause by clause with page images.
+The map convention was checked on file page 1. The source assertions
+and contextual readings are identified separately; a fully reconciled
+program and any general-target bridge remain outside that coverage. No
+source proof, LP feasibility or independently accepted extraction is
+claimed here.
 The older [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83 standing account]]
 records a literature-interface audit of its imported statement and
 constants. That existing record remains about its original import; no

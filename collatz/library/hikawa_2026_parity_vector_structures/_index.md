@@ -23,10 +23,11 @@ of Parity Vectors for the Accelerated Collatz Map*,
 DOI 10.13140/RG.2.2.29894.84804/1. The record identifies v2.1 with an
 author upload dated 2026-08-02.
 
-**Read status:** selected primary HTML inspected. The v2.1 preprint is
-published only on the publication record above, to which the DOI resolves,
-and that record serves no PDF to a non-interactive fetch, so the exact PDF
-and page images could not be obtained here. Comparing the selected
+**Read status: unread**; selected primary HTML was inspected, but the
+consumed statements have not been compared with the exact pages. The v2.1
+preprint is published only on the publication record above, to which the DOI
+resolves, and that record serves no PDF to a non-interactive fetch, so the
+exact PDF and page images could not be obtained here. Comparing the selected
 definitions, equations (18)-(22), Proposition 6.2, Theorem 6.3, Remark 6.5
 and Conjecture 7.1 against the exact pages is an open source obligation, to
 be met when a copy is obtained by hand. No copy is purchased: purchases are

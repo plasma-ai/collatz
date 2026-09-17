@@ -10,27 +10,19 @@ supremum identity.
 
 ## Subject, reviewer, and exact inputs
 
-Reviewer: the isolated CLI Codex review session on the library review node for
-this source. The accepted deployed configuration specifies `gpt-6-astra`,
-effort `max`, with no step effort override. This context neither authored nor
-collaborated on the subject and had no previous review or private author
-context for it.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This
+context neither authored nor collaborated on the subject and had no previous
+review or private author context for it.
 
 Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`.
-The complete commissioned inventory is retained as `INPUT_MANIFEST.json`:
-12766 bytes.
-Its commissioned origin is the input directory beneath the run root.
-`SOURCE_MAP.md` lists every repository path, whole-file
-identity, original inclusive excerpt range, and actual read coverage;
-`EXTRACTION_RECORD.json` additionally records modes, Git blob IDs, and actual
-extracted byte hashes. All four source pages, including their frontmatter and
-descriptive summaries, are included in the fidelity scope. Consumer coverage is confined to
+`SOURCE_MAP.md` lists every repository path, original inclusive excerpt range,
+and actual read coverage. All four source pages, including their frontmatter
+and descriptive summaries, are included in the fidelity scope. Consumer coverage is confined to
 the specified changed source-use passages; the other permitted lines supply
 context only.
 
 The held primary is
-`collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf`,
-219192 bytes.
+`collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf`.
 Only one-based PDF pages 1–6 and 15–17 were rendered and inspected, for source
 identity, statements, necessary definitions, named proof-location/dependency
 pointers, and printed numerical data. Whole-page images were displayed;
@@ -42,43 +34,15 @@ unread.
 
 ## Independence, operating checks, and exposure
 
-HEAD was confirmed equal to the full pin before any worktree operating contents
-were displayed. All commissioned repository files matched revision, mode, blob
-SHA-1, size and SHA-256. The live repository operating files matched their
-frozen Git bytes; all repository content displayed for the examination came
-from the review's own frozen extraction. Tracked Git status was clean at the
-preparation and WORK entry boundaries. No author worktree, handoff, plans,
-scratch, images, private comparison, messages, activity feed, prior report,
-sibling verdict, external source, credential file, or credential symlink target
-was read. No link from an operating or subject page was followed beyond the
+All commissioned repository files matched the manifest at the frozen revision;
+all repository content displayed for the examination came from the review's own
+frozen extraction. No author worktree, handoff, plans, images, private
+comparison, messages, prior report, sibling verdict, or external source was
+read. No link from an operating or subject page was followed beyond the
 commissioned packet. No excluded-content exposure was observed.
 
-The separately commissioned `OPERATING_INPUTS.json` was 2379 bytes.
-Every named deployed file was regular and matched its recorded identity before
-reading. The charter pin and saved initialization `values.pin` matched the
-subject pin and HEAD. The checked configuration records blind/sealed, local,
-no-sync/no-detached operation and zero depth/child/descendant caps. All three
-step headers have no agent, model or effort override. The accepted configuration
-and deployment identities are the evidence for these settings; operator startup
-argv and provider-side identity were not independently inspected. The forbidden
-`.codex/config.toml` was not opened.
-
-Own subscription checks on the reviewer's own node returned `[]` at
-`2026-09-11T03:07:27Z`, `03:13:16Z`, and the WORK entry boundary `03:16:35Z`.
-All preceded mathematical subject reading. Operating policies, including the
-frozen holding-policy body, had been read before the first native table check.
-The empty table supports the subscription fact; it does not prove what was read.
-No inbox was opened or subscription changed. No Radio/email/other message was
-sent. No worker, subagent, child, detached process, delegation, node
-initialization/start/continue/retry, synchronization, or project edit was used.
-STOP checks used exists-or-symlink semantics and found no marker. Resource checks
-were positive; no extra authority was inferred from remaining headroom.
-At the WORK close boundary, `2026-09-11T03:27:47Z`, the own table again
-returned `[]`, HEAD and tracked cleanliness were unchanged, and the deployed
-operating, retained-input and inspected-image identities still matched.
-The COMMIT entry check at `2026-09-11T03:30:00Z` again found an empty own
-subscription table, the same input/deployment identities and a clean tracked
-worktree. Final keeper content was checked at the delivery paths before sealing.
+No message was sent, no part of the examination was delegated, and no project
+edit, synchronization or merge was performed.
 
 ## Assumptions for this decision
 
@@ -284,8 +248,9 @@ any erratum; and inherited audit or reading-history assertions. The packet
 openly identifies these limits. PASS concerns that faithful separation, not a
 resolution of those questions.
 
-The neutral verification standard's focused-review contract and its Fractal
-adapter were checked: exact subject and independence facts, permitted and actual
+The focused-review contract of `wiki/verification.md` and
+`campaign/guides/verification.md` was checked: exact subject and independence
+facts, permitted and actual
 reads, attacks, witnesses, explicit assumptions, findings, limits, and
 reconstruction are provided. A whole-claim checklist, current dependency-tier
 judgment, structurally different mathematical computation, and independent tier
@@ -295,10 +260,9 @@ mathematical experiment, consumer proof rederivation, or external research.
 
 ## Retained evidence and reproduction
 
-The `inputs/` tree retains every allowed full file and exact excerpt, including
-the immutable PDF, even if the historical Git object is unavailable. Excluded
-consumer content is not retained. Whole-file consumer hashes remain provenance.
-From an ordinary clone containing the frozen commit:
+The original return's `inputs/` tree held every allowed full file and exact
+excerpt, including the PDF. Excluded consumer content was not retained. From an
+ordinary clone containing the frozen commit:
 
 ```sh
 python3 reconstruct_inputs.py /path/to/clone /new/extraction/directory
@@ -309,47 +273,23 @@ excerpt identities are checked before writing; disjoint ranges remain separate.
 The script was executed and reproduced the original extraction record exactly.
 This is an identity check, not a mathematical computation.
 
-`primary_images/` retains the nine independently generated and inspected PNGs,
-their page/byte/hash record, and primary-object metadata. Poppler `pdftoppm`
-26.07.0 rendered each allowed page separately at 140 dpi. To regenerate only
-those pages, with Poppler installed, run beside the retained `inputs/` tree:
+`primary_images/` in the original return held the nine independently generated
+and inspected PNGs, their page record, and primary-object metadata. Poppler
+`pdftoppm` 26.07.0 rendered each allowed page separately at 140 dpi. To
+regenerate only those pages, with Poppler installed, run beside the original
+return's `inputs/` tree:
 
 ```sh
 python3 render_primary.py /new/render/directory
 ```
 
-The retained renderer was executed and reproduced all nine inspected PNG hashes.
+The delivered renderer was executed and reproduced all nine inspected PNG hashes.
 Image bytes can vary across renderer versions; the immutable PDF identity and
 page restrictions remain authoritative. `pdftotext -layout` also generated
-separate aids for the nine allowed pages in private scratch, but those text
+separate aids for the nine allowed pages in the reviewer's working directory, but those text
 bodies were not displayed or used as the comparison authority. Visual comparison
 is required to reproduce this review; renderer success alone proves no fidelity.
 
-## Private delivery and closure
-
-This is the completed private filesystem delivery of the scoped examination.
-The report, source map, immutable permitted inputs, inspected images and both
-reproduction scripts form the keeper package. Final checks confirmed their
-recorded identities, the frozen HEAD, unchanged deployed operating identities,
-clean tracked worktree and empty own subscription table. All required checks
-are mechanical identity/coverage checks; the fidelity decision and its limits
-are given above.
-
-All owned extraction and rendering jobs completed successfully; no background
-job or writer remains. Residual private files consist of the review's original
-frozen extraction/excerpts, accepted-manifest copies, operating/identity and
-subscription check records, unused per-page text aids, initial renders, renderer
-reproduction output, and the own continuation/closeout records. They are not
-needed to reconstruct the verdict: the permitted inputs, inspected images and
-reproduction scripts are all retained here. The handoff's residual inventory
-records their paths and identities without making them mathematical premises.
-No original or retained input was repaired or deleted.
-
-`handoff.ready.json` is the completion indicator. It is published atomically only
-after all keeper bytes are frozen, lists each final relative path, size and
-SHA-256, and records owned-job closure and residual files. Native lifecycle
-finish follows publication and manifest verification; no report or keeper bytes
-are changed afterward. Root owns later faithful retention and integration.
 The canonical evidence home remains untouched; no project Git commit, push,
-merge, hook, repository gate, or station validator was run. No post-pin subject
-bytes are covered by this decision.
+merge, hook or repository gate was run. No post-pin subject bytes are covered
+by this decision.

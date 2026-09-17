@@ -13,11 +13,9 @@ The local caption-location qualification below is part of the finding.
 
 ## Subject, reviewer, and exact inputs
 
-Reviewer: the isolated Codex/gpt-6-astra session commissioned for this
-examination.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 Frozen commit: `c96542d63dfb3cbf34639cbdc60a78319f115da7`.
 Frozen tree: `f30a8ca9a37153047e19173ff55b88fa53f1c39e`.
-`INPUT_MANIFEST.json`: 27800 bytes.
 
 The full source-page subjects are
 `collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md`
@@ -30,7 +28,7 @@ and the four separately named gamma_2/5/7/9 quotation slices. The aggregate is
 not an aggregate assessment grant. Six context slices remain context only.
 
 The sole primary is the sibling
-`applegate_lagarias_1995_density_bounds_2.pdf`, 1050578 bytes.
+`applegate_lagarias_1995_density_bounds_2.pdf`.
 I independently rendered only one-based PDF pages 1, 2, 3, 4, 6, and 10 and
 inspected all six full images. No OCR or primary text extraction was used.
 `SOURCE_MAP.md` records exact full-file and excerpt identities, page/image
@@ -40,37 +38,20 @@ identities, actual reading, assessed support, and exclusions separately.
 
 In the available reviewer context I neither authored nor helped construct the
 subjects. No author/collaborator private context, prior review, sibling verdict,
-author image, inbox, or excluded primary page was supplied or read. Reading
+author image, or excluded primary page was supplied or read. Reading
 the frozen subjects' author-history disclosures does not independently confirm
 those histories or cure any disclosed incident.
 
-Before reading operating contents, I checked HEAD against the full pin, local
-commit/tree availability, the manifest hash, every named Git file's size,
-SHA-256, Git blob SHA-1 and mode, and all ten deployed operating identities.
-Git inputs were read from my own selected-path `git archive` extraction.
+Before reading subject contents, I checked the commit/tree availability and
+every named Git file against the manifest. Git inputs were read from my own
+selected-path `git archive` extraction.
 Restricted full files were handled opaquely in memory and retained only as
 exact named slices. All thirteen slices passed their individual identity
 checks; full-line slices also matched `splitlines(keepends=True)` extraction.
 The eleven consumer parts are disjoint and cover exactly the permitted envelope.
 
-The accepted deployed manifest is `OPERATING_INPUTS.json`, 2521 bytes.
-The commission supplies that manifest's path and accepted file identities;
-it does not separately supply its expected whole-manifest hash. Every named
-regular deployed file matched before reading. The charter/template pin and
-configuration match the accepted full pin, exact agents-off command, model,
-effort, blind/sealed/local operation, no synchronization or detached operation,
-zero child caps, and `backstop: false`; no step route/effort override appears.
-No excluded `.codex/config.toml` or credential surface was inspected.
-
-Own subscription checks returned `[]` with the correct acting-node watermark
-at the first post-start boundary, preparation close, before substantive
-WORK reading, WORK close, and final package review. Empty subscriptions support the observed wiring, not a historical
-claim about exposure. STOP checks used exists-or-symlink semantics and were
-negative at the recorded boundaries. Rechecks found no input/deployment drift.
-Own resource readings are retained privately. Operator-only pre-init worktree,
-root admission, actual launch history, and excluded agent configuration checks
-were not independently inspected. No init, start, retry, delegation, message,
-merge, synchronization, external lookup, repository gate, or canonical edit was
+No part of the examination was delegated, and no message, merge,
+synchronization, external lookup, repository gate or canonical edit was
 performed by this reviewer.
 
 ## Literal table comparison
@@ -81,9 +62,9 @@ with subscript k and superscript star. They match extraction lines 33–34.
 The complete table has rows k=2 through 9 and no k=1 row.
 
 Each cell below was compared as a string, not evaluated. All sixteen match
-extraction lines 35–42. `PRIMARY_TABLE_STRINGS.json` preserves my manual
-image transcription; agreement with that file is not a substitute for image
-inspection or a numerical certificate.
+extraction lines 35–42. `PRIMARY_TABLE_STRINGS.json` in the original return
+preserved my manual image transcription; agreement with that file is not a
+substitute for image inspection or a numerical certificate.
 
 | k | Primary lambda string | Primary gamma string | Frozen extraction |
 | --- | --- | --- | --- |
@@ -269,17 +250,14 @@ The result is a focused PASS on that enumerated literal scope only. It is not
 whole-statement proof verification and establishes no independent tier.
 No PASS is assigned to any context-only clause or excluded attribution.
 
-The output package contains this report, `SOURCE_MAP.md`, the exact manifests,
+The original return contained this report, `SOURCE_MAP.md`, the exact manifests,
 permitted frozen files and separately named slices under `inputs/`, the six
 inspected images and image manifest, the manual table-string record, and
 `extract_inputs.py`. `REPRODUCE.md` gives a clone-relative extraction and
 page-rendering route. The reconstruction helper was executed successfully;
-all eleven full identities, thirteen named slices, and all retained bytes
+all eleven full identities, thirteen named slices, and all delivered bytes
 matched the initial extraction. It checks byte identities, not mathematics.
 Human page-image comparison is the substantive fidelity examination.
 
-The completed private package is the commissioned delivery. Its final file
-inventory, byte sizes, SHA-256 values, and residual/owned-job accounting are
-recorded in `handoff.ready.json`. No background writer or delegated job remains;
-all keeper writers have settled. The reviewed subject and canonical corpus
-paths were not changed, and no project Git commit was made.
+The reviewed subject and canonical corpus paths were not changed, and no
+project Git commit was made.

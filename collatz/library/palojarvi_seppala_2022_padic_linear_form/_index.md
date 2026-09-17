@@ -56,7 +56,8 @@ names Yu's bound, and L591's import row and L219's chim_wild_prime_cap lead
 list this paper as background, without substituting its bound for their inputs.
 Those other consumer attributions have not been re-examined here.
 
-The Padé machinery has a **partial statement extraction** in
+The Padé machinery has a **claims checked** extraction, limited to Lemmas 4.2
+and 5.1, in
 [[library/palojarvi_seppala_2022_padic_linear_form/lemmas_4_2_5_1|Lemmas 4.2 and 5.1, including their coefficient and normalization definitions]].
 Lemma 4.2 defines the coefficients; Lemma 5.1 displays the determinant.
 The

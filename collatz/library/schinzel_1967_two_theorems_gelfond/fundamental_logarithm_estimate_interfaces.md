@@ -13,9 +13,11 @@ updated: 2026-09-14T21:28:37Z
 
 A. Schinzel, *On two theorems of Gelfond and some of their applications*,
 Acta Arithmetica 13(2) (1967), 177–236, §2, **Theorems 1 and 2**, printed
-p. 180. Both statements occupy the left half of [source.pdf](source.pdf#page=3),
+p. 180. Both statements occupy the left half of
+[schinzel_1967_two_theorems_gelfond.pdf](schinzel_1967_two_theorems_gelfond.pdf#page=3),
 after the opening integer notation and before Lemma 1. Their definitions begin
-on printed p. 179, the right half of [file page 2](source.pdf#page=2).
+on printed p. 179, the right half of
+[file page 2](schinzel_1967_two_theorems_gelfond.pdf#page=2).
 The [source card](_index.md) records the held edition and wider reading limits.
 
 Read status: **claims checked** for these two statements and their opening

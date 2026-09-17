@@ -26,6 +26,11 @@ cyclotomic values, with its parameter hypotheses and threshold dependencies.
 
 [[library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|stewart_2013_divisors_lucas_lehmer.pdf]] is the canonical source.
 
+Held as
+[stewart_2013_divisors_lucas_lehmer.pdf](stewart_2013_divisors_lucas_lehmer.pdf):
+259,247 bytes, SHA-256
+`72cc5a8a864ae9d3b0eb98504dd87afe5adafcc23067ab0ecb5c656417f0e8c4`.
+
 The held document is C. L. Stewart, *On divisors of Lucas and Lehmer numbers*,
 with the printed version stamp **arXiv:1008.1274v1 [math.NT], 6 Aug 2010**.
 It has 18 PDF pages. Its title, author, and version stamp were inspected on the

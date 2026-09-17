@@ -27,12 +27,14 @@ The [original report](assets/REPORT.md.txt) identifies the misplaced
 outer exponent and omitted parameter restrictions and exponent definitions.
 The [original source map](assets/SOURCE_MAP.md.txt) records every selected
 input and reading surface. Both are the reviewer's documents, findings theirs;
-their per-file digests, the deployed operating-file inventory, the
-delivery-marker sentences and the reviewer's deployment identifier were taken
-out under convention 9. The report's phrase “refuted-as-stated” concerns
-fidelity of the recorded transcription, not the source theorem, a consumer
-claim or an inherited tier. Reported matches for the other selected hypotheses
-remain clause-level transcription findings only.
+their per-file digests, byte counts, Git modes and blob identifiers, the
+deployed operating-file inventory, the commission code, the station template
+reference, the delivery-marker, configuration, subscription-table and lifecycle
+sentences and the reviewer's deployment identifier were taken out under
+convention 9; the reviewer is named by role and model. The report's phrase
+“refuted-as-stated” concerns fidelity of the recorded transcription, not the
+source theorem, a consumer claim or an inherited tier. Reported matches for the
+other selected hypotheses remain clause-level transcription findings only.
 
 The source card separately records the reported formula, domain, height,
 quantifier and locator corrections. They are author-recorded repairs with no
@@ -61,21 +63,17 @@ history, so the reviewed bytes are read from it directly:
 The reviewer also read holding-policy lines 970–1013 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The source map's file table names those pages by path alongside
-the mathematical inputs; the deployed operating-environment files are named in
-prose as isolation facts and omitted from that table because they are not
-mathematical inputs. The report describes the return the reviewer delivered
-(its readiness marker, primary copy, exact fragments, page renders, manifests
-and reproduction helper); that return and the filing-time supplement of
-manifests and policy pages are not kept, and the cited revision and the held
-PDF are what identify its subject.
+the mathematical inputs; the deployed operating-environment files were not
+mathematical inputs and are not named. The report describes the return the
+reviewer delivered (its primary copy, exact fragments, page renders, manifest
+and reproduction helper); that return is not kept, and the cited revision and
+the held PDF are what identify its subject.
 
 ## Reported reading and limitations
 
 The reviewer reports an independent context without authorship, collaboration,
-prior review or author advocacy. Identity and empty-subscription checks are
-reported observations, not an archival certificate of historical isolation.
-The native template record was read only for key names, path, commit and pin;
-its other values were not displayed. The original operating and exposure
+prior review or author advocacy. Identity checks are reported observations,
+not an archival certificate of historical isolation. The original exposure
 assertions remain unchanged.
 
 The reviewer reports reading full PDF pages 1–3 and a second full-page rendering

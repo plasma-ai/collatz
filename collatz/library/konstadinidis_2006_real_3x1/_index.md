@@ -21,6 +21,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/konstadinidis_2006_real_3x1/konstadinidis_2006_real_3x1.pdf|konstadinidis_2006_real_3x1.pdf]] is the canonical source.
 
+Held as [konstadinidis_2006_real_3x1.pdf](konstadinidis_2006_real_3x1.pdf):
+156,058 bytes, SHA-256
+`9b46f0e1661b89014094e1652040ecd19a63fcd098e092ac6975d50816974ee1`.
+
 ## Digest and reading status
 
 Pavlos B. Konstadinidis, *The Real 3x+1 Problem*, arXiv:math/0410481v3

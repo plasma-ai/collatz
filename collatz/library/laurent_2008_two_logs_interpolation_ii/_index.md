@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T08:32:32Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/laurent_2008_two_logs_interpolation_ii
@@ -22,7 +22,8 @@ bound, inherited hypotheses, height and scale definitions, and the C2
 row of Table 1. Statement checked against page images; source proof and
 corpus applications unchecked.
 
-[[library/laurent_2008_two_logs_interpolation_ii/evidence/_index|evidence/]]: ...
+[[library/laurent_2008_two_logs_interpolation_ii/evidence/_index|evidence/]]: Retained source-statement examination record for Laurent (2008), Corollary 2,
+and its exact examined inputs.
 
 [[library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf|laurent_2008_two_logs_interpolation_ii.pdf]]: ...
 

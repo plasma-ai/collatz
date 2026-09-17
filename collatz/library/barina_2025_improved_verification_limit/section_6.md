@@ -21,6 +21,6 @@ This is exhaustive coverage of the starting interval, not a sample of large inpu
 
 ## Provenance and limits
 
-**Read status: claims checked; computational verification not rerun.** The statement and dated table entry were inspected in the [publisher PDF](source.pdf), page 12 of 14. The paper describes distributed algorithms and work accounting; neither implementation correctness nor completion of the underlying search has been independently audited here.
+**Read status: claims checked; computational verification not rerun.** The statement and dated table entry were inspected in the [publisher PDF](barina_2025_improved_verification_limit.pdf), page 12 of 14. The paper describes distributed algorithms and work accounting; neither implementation correctness nor completion of the underlying search has been independently audited here.
 
 The result can be cited as published computational coverage with this limitation. It is not a new proof of universal convergence, a current project-counter value, or an independently certified corpus computation. Section 6 also mentions a cycle-length consequence from another reference; that separate bound and its bridge are not imported by this page.

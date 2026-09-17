@@ -1,6 +1,6 @@
 # Frozen Rudolph source-fidelity examination
 
-**Reviewer:** independent Codex surveyor, node `main.f2_rj_source_fidelity_v2`.
+**Reviewer:** an isolated fresh-context reviewer (Codex, gpt-6-astra).
 **Subject:** commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`.
 **Delivery status:** **COMPLETE_WITH_FINDINGS**. This is a completed focused
@@ -13,14 +13,11 @@ The exact reviewed account paths are:
 - `collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md`.
 
 The primary is
-`collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`,
-463520 bytes.
+`collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`.
 Only one-based file pages **1, 2, 3, 4, 5, 10, 11** were decoded or read.
 
 The sole consumer is
-`collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md`,
-whole-object Git mode/blob `100644 / 305a0d54fc4ac6787bdf84505092005d5e841990`,
-16006 bytes.
+`collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md`.
 That whole object was processed opaquely only. The readable subject is exactly
 original bytes **[12013,12792)**, 779 bytes,
 original lines 228–238. All relative bytes [0,779) were admitted, without a
@@ -191,21 +188,17 @@ views, not that label.
 ## Independence, actual coverage and attack method
 
 I am neither an author nor a collaborator on the frozen subject. This context
-began with the harness instructions and the commission, without construction,
-prior substantive review, integration, intake discussion, author advocacy or
-another review's continuation. The scientific reads remained confined to the
-three frozen account snapshots, exact consumer slice, and own views/text aids
-of the seven permitted primary pages. No links into other research or proofs
-were followed. No other primary bytes were acquired.
+began with the repository's instructions and the commission, without
+construction, prior substantive review, integration, intake discussion, author
+advocacy or another review's continuation. The scientific reads remained
+confined to the three frozen account snapshots, exact consumer slice, and own
+views/text aids of the seven permitted primary pages. No links into other
+research or proofs were followed. No other primary bytes were acquired.
 
-The admitted operating files were identity-checked before content reading;
-root AGENTS was already harness-provided. The current node configuration matched
-the operating manifest's expressly refreshed configuration binding; its recorded
-pre-clamp hash was not treated as current. The own subscription table was empty,
-with blind/sealed settings and sync disabled. No messages, peers, subagents,
-other jobs, other memory or excluded source aids were accessed. These facts
-support current-context isolation; they do not certify anyone else's history.
-There was no observed excluded exposure or subject drift.
+The admitted operating files were identity-checked before content reading. No
+messages, peers, other jobs, other memory or excluded source aids were accessed.
+These facts support current-context isolation; they do not certify anyone else's
+history. There was no observed excluded exposure or subject drift.
 
 I attacked source attribution through five concrete comparisons: dropped hats
 or P in the theorem; changed circle hypotheses and entropy quantifiers; changed
@@ -246,18 +239,16 @@ class symbol has a readable witness and an unresolved *interpretive attribution*
 in I07, not a missing source page. **Unresolved interpretations:** I01, I03,
 I05–I11. Other row-specific explanatory and consumer matches retain their limits.
 
-The package retains exact scientific inputs under `artifacts/subject/` and own
-selected-page images/text under `artifacts/primary_views/`.
+The package retains exact scientific inputs under `artifacts/subject/`; own
+selected-page images and text aids are not retained.
 `INPUT_IDENTITIES.json` binds the original Git identities and snapshots.
-`PRIMARY_READ_RECORD.json` records actual tools/commands, coverage and artifact
-hashes. `SOURCE_MAP.md` supplies the witnesses and classifications. COMMIT's
-private manifest and ready marker bind the checked package; they add no
-scientific findings or independent grade.
+`PRIMARY_READ_RECORD.json` records actual tools/commands and coverage.
+`SOURCE_MAP.md` supplies the witnesses and classifications.
 
 To reproduce the compared subject from an ordinary clone containing the pin,
 read only the three named blobs and held PDF with `git cat-file blob
-COMMIT:PATH`; compare their modes, blob identifiers, byte lengths and SHA-256
-against `INPUT_IDENTITIES.json`. Process the named whole consumer blob opaquely
+COMMIT:PATH`; compare their modes and blob identifiers against
+`INPUT_IDENTITIES.json`. Process the named whole consumer blob opaquely
 and copy only bytes [12013,12792), comparing the resulting raw 779 bytes before
 reading. The retained snapshots supply the same inputs without requiring
 private branches or operational records. The input identity file gives the

@@ -7,14 +7,15 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-11T10:08:57Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/maynard_2016_primes_restricted_digits
 
 [[library/_index|..]]
 
-[[library/maynard_2016_primes_restricted_digits/evidence/_index|evidence/]]: ...
+[[library/maynard_2016_primes_restricted_digits/evidence/_index|evidence/]]: Retained source-statement examination record for Maynard (2016), Lemma 10.1,
+and its exact examined inputs.
 
 [[library/maynard_2016_primes_restricted_digits/lemma_10_1|lemma_10_1]]: Maynard's Lemma 10.1: the decimal normalized Fourier bound, its exact
 modulus hypotheses, and the immediate definitions in the held v2.

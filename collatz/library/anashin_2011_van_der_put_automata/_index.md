@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
-updated: 2026-09-11T06:29:32Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/anashin_2011_van_der_put_automata
@@ -16,7 +16,8 @@ updated: 2026-09-11T06:29:32Z
 
 [[library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf|anashin_2011_van_der_put_automata.pdf]]: ...
 
-[[library/anashin_2011_van_der_put_automata/evidence/_index|evidence/]]: ...
+[[library/anashin_2011_van_der_put_automata/evidence/_index|evidence/]]: Retained source-statement examination record for Anashin (2011), Theorem 4.2,
+and its exact examined inputs.
 
 [[library/anashin_2011_van_der_put_automata/theorem_4_2|theorem_4_2]]: Anashin's Theorem 4.2: a 1-Lipschitz p-adic map has a finite automaton
 realization exactly when its normalized van der Put coefficients form

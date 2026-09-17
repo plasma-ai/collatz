@@ -4,12 +4,10 @@
 
 ## Subject, reviewer, and assumptions
 
-Reviewer: the isolated surveyor session on the independent verification node.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 
 Frozen subject commit: `fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8`.
 Frozen tree: `22e5a96adbca053bf26f8ab67747343e84844490`.
-Required `INPUT_MANIFEST.json`: 15,642 bytes.
-Separately supplied `OPERATING_INPUTS.json`: 2,483 bytes; its observed hash identifies the deployed-identity source, rather than an independently supplied expected hash for that manifest.
 
 The full source-page subjects are:
 
@@ -18,7 +16,7 @@ The full source-page subjects are:
 
 The only consumer input is `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md`, lines 341–347. Assessment there covers exactly the 71-byte citation on line 342 and the source-facing reading notice on lines 345–347. Surrounding assertions remain context.
 
-The sole primary is `collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf`, 693,499 bytes. I inspected my own complete-page images of exactly one-based PDF pages 1, 5, 6, and 33. No OCR, text extraction, additional page, other edition, external source, or followed citation was used.
+The sole primary is `collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf`. I inspected my own complete-page images of exactly one-based PDF pages 1, 5, 6, and 33. No OCR, text extraction, additional page, other edition, external source, or followed citation was used.
 
 The supplied PDF bytes are the commissioned source artifact. Their publisher provenance, authentication against an external edition, total page count, and publication history are not assumptions established by this review. The task is fidelity to literal statements and necessary explicit definitions in this fixed packet. It does not assume or establish that those statements or their contextual formulas are mathematically proved.
 
@@ -26,15 +24,13 @@ For compact locators below, **card** means the first source page, **extraction**
 
 ## Independence and boundary checks
 
-I am neither the subject's author nor a collaborator in constructing it. This context contains only the commission, authorized operating inputs, frozen subjects/primary, and this examination's own records. No author private plan, handoff, comparison, message, scratch, page image, prior report, root note, other job, or sibling verdict was read. Reading the commissioned author-written source pages is disclosed below and supplies no independent warrant by itself. No accidental excluded exposure is known.
+I am neither the subject's author nor a collaborator in constructing it. This context contains only the commission, authorized operating inputs, frozen subjects/primary, and this examination's own records. No author private plan, handoff, comparison, message, page image, prior report, private note, or sibling verdict was read. Reading the commissioned author-written source pages is disclosed below and supplies no independent warrant by itself. No accidental excluded exposure is known.
 
-HEAD equaled the full pin before operating-file content reading and remained there at the recorded preparation and WORK boundaries. The pin's tree, charter's column-zero pin, and manifest pin fields agree. All 11 Git input paths were verified for mode, blob SHA-1, byte count, and SHA-256. All 10 deployed operating documents were checked as regular non-symlink files against their exact byte counts and SHA-256 values before reading; verified copies were read in private scratch. The WORK entry rechecked the manifests, every extracted input, and native identities.
+All 11 Git input paths were verified against the manifest at the pinned revision, and every extracted input was rechecked at the examination's boundaries.
 
-The effective authorized config contains exactly `codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`, model `gpt-6-astra`, effort `max`, no provider or step effort/agent/model override, blind/sealed/local operation, sync and detached disabled, `backstop:false`, and zero child caps. No `.codex/config.toml`, credential file, credential target, or host credential hash was inspected. Pre-start operator actions and the actual host configuration beyond the commissioned effective settings were not independently inspected.
+No communication, delegation, synchronization, fetch, or merge was performed.
 
-Only the own-node subscription table was queried. It returned `[]`, acting as the independent verification node, at the first active-session boundary before substantive reading, at PREPARE return, and immediately before WORK's source reading (watermarks respectively `2026-09-11T08:39:56Z`, `08:44:51Z`, and `08:46:23Z`). This supports isolation; it does not certify everything a process could access. No inbox, feed, activity listing, other subscription table, or message body was opened. No communication, delegation, worker, synchronization, initialization, start, continue, retry, fetch, or merge was performed.
-
-STOP was checked with exists-or-symlink semantics at entry and natural boundaries and was absent. Own-node resource checks remained within the applicable counters. No source or canonical corpus file was edited. No evidence program, mathematical helper, Lean execution, numerical experiment, repository gate, station validator, project Git commit, hook, or push ran. Mechanical hashing/extraction and PDF rendering are the only computational support for this fidelity review.
+No source or canonical corpus file was edited. No evidence program, mathematical helper, Lean execution, numerical experiment, repository gate, project Git commit, hook, or push ran. Mechanical hashing/extraction and PDF rendering are the only computational support for this fidelity review.
 
 ## Literal statement and immediate definitions
 
@@ -120,24 +116,18 @@ PASS means that the commissioned literal clauses, explicit definitions, observed
 
 ## Retained evidence and reconstruction
 
-`SOURCE_MAP.md` records the complete actual read set and exact source/excerpt identities. `EXTRACTION_LEDGER.json` maps all 14 retained full inputs/excerpts/partitions/slices to their Git path, pin, mode, whole-file identity, range, and extracted-byte hash. `keeper_inputs/git/` preserves full-content authorized Git inputs; `keeper_inputs/excerpts/` preserves only authorized ranges from the two excerpt-limited files. Both original manifests are retained unchanged. Exact verified native operating documents are also retained privately under `operating_inputs/native/`, identified by the operating manifest and delivered extraction ledger. These are operating provenance for root retention selection, not mathematical source or a proposed public corpus addition.
+`SOURCE_MAP.md` records the complete actual read set and exact source/excerpt ranges. In the original return, `EXTRACTION_LEDGER.json` mapped all 14 delivered full inputs/excerpts/partitions/slices to their Git path, pin and range; `keeper_inputs/git/` held full-content authorized Git inputs and `keeper_inputs/excerpts/` only authorized ranges from the two excerpt-limited files.
 
-`READING_RECORD.json` separately records every rendered page, displayed complete-page pixel region, actual reading including context, and assessed support. `page_images/RENDER_MANIFEST.json` pins the four independently generated images by byte count/hash. The renderer was `pdftoppm` 26.07.0 at 144 dpi. `render_pages.py` verifies the exact PDF identity and renders only pages 1, 5, 6, and 33. From this package directory, a reader can recreate those page views with:
+`READING_RECORD.json` in the original return separately recorded every rendered page, displayed complete-page pixel region, actual reading including context, and assessed support; `page_images/RENDER_MANIFEST.json` listed the four independently generated images. The renderer was `pdftoppm` 26.07.0 at 144 dpi. `render_pages.py` verifies the exact PDF identity and renders only pages 1, 5, 6, and 33. From this package directory, a reader can recreate those page views with:
 
 ```sh
 python3 render_pages.py --pdf keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf --out rerendered_pages
 ```
 
-This is a rendering/reconstruction command, not a mathematical evidence test. Image bytes can depend on renderer version; the retained primary and inspected-image hashes identify this review's actual input and exposure. No independent mathematical code or proof leg was manufactured.
+This is a rendering/reconstruction command, not a mathematical evidence test. Image bytes can depend on renderer version; the held primary and the recorded pages and resolution identify this review's actual input and exposure. No independent mathematical code or proof leg was manufactured.
 
 The focused-report requirements in `wiki/verification.md` and `campaign/guides/verification.md` were applied: exact subject, independent context, explicit assumptions, concrete adversarial comparisons, limitations, retained inputs, and a scoped decision. The whole-claim tier checklist and kernel fidelity requirements are inapplicable to this commission. General policy examples did not expand the read set.
 
-## Delivery state
+## Closing scope
 
-The completed private package contains the report, source map, exact permitted Git inputs, independent page images and their rendering code, original manifests, and exact permitted native operating provenance. `CLOSURE.json` records owned-job closure and residual-file disposition. Listed file contents are not modified after publication.
-
-All rendering/writing commands completed synchronously; no background job or independent writer was created. Scratch residuals are this review's verified input/operating copies and own check records. They remain private and are not mathematical evidence beyond the exact inputs also delivered here. No corpus file or proposed canonical home was edited; root owns retention and integration. No Git commit, hook, repository gate or station validator ran.
-
-Final closure checks reverify the manifest, every retained Git input/excerpt, every native operating copy, and all four inspected-image identities, along with HEAD, STOP absence and own subscriptions. The own subscription table was empty at COMMIT entry (`2026-09-11T09:00:13Z`, acting as the independent verification node), as at the earlier recorded boundaries. Package inspection and reconstruction checks added no primary-page exposure or source-statement comparison. Any final additional own subscription check is recorded in the private closure record and readiness metadata.
-
-The report was checked against the focused-review contract without self-grading for a tier. Required subject/independence facts, scope, explicit assumptions, concrete comparison witnesses and attacks, limitations and unresolved context, input identities, reproduction instructions, and the scoped PASS are present. Finalization corrects only the prior checkpoint's delivery-state wording and retains the examination's mathematical scope and findings unchanged. Own-node lifecycle finish follows readiness publication; its receipt is kept in private continuation rather than editing this frozen report.
+No corpus file or proposed canonical home was edited. No Git commit, hook, or repository gate ran. The report was checked against the focused-review contract without self-grading for a tier. Required subject/independence facts, scope, explicit assumptions, concrete comparison witnesses and attacks, limitations and unresolved context, input identities, reproduction instructions, and the scoped PASS are present.

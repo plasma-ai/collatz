@@ -17,7 +17,7 @@ updated: 2026-09-11T12:30:22Z
 This record preserves an independent examiner's reported **PASS** within a
 focused source-statement comparison. It concerns the exact preserved source
 pages, necessary explicit definitions and selected source-facing qualifications
-of Theorem 10, and only the 376-byte qualification in the preserved consumer.
+of Theorem 10, and only the qualification fragment in the preserved consumer.
 It is not proof verification, an application result, a whole-statement fidelity
 audit of a Collatz claim or a tier.
 
@@ -39,7 +39,7 @@ the held PDF as it stood on the source card and the extraction at that
 revision.
 
 The consumer comparison attaches only to the retained L346 snapshot, bytes
-[7334,7710) of that file, exactly 376 bytes. The fragment starts on line 134
+[7334,7710) of that file. The fragment starts on line 134
 and ends inside line 138 after `attribution.`. The following space, `The` and
 newline remain context. The other four named consumer slices and
 holding-policy slice retain their original context roles. The holding-policy
@@ -81,14 +81,20 @@ clause findings; every finding and its wording is the examiner's.
 
 - [Original report](assets/REPORT.md.txt) and [original source map](assets/SOURCE_MAP.md.txt)
   are the examiner's documents, edited in place under convention 9: their
-  per-file SHA-256 columns and hash sentences were taken out, the deployment
-  identifiers were taken out of the Reviewer line, and the source map's
-  inventory of operating inputs (repository instructions, wiki conventions,
-  campaign guides and the deployed node files) was replaced by prose naming
-  those pages and their reading depth. The input inventory lists the
-  mathematical inputs and the holding-policy file with their byte counts and
-  Git blob ids. Every clause finding C01–C20, comparison row, isolation
-  statement and the PASS verdict are unchanged.
+  per-file SHA-256 columns and hash sentences, the byte counts and Git blob ids
+  of repository files, and the byte counts of manifests and slices were taken
+  out; the Reviewer line names the reviewer by role and model only; the source
+  map's inventory of operating inputs was replaced by prose naming the
+  repository pages read (README, wiki conventions and campaign guides at the
+  subject revision) and their reading depth, and its inventory of the reviewer's
+  own deployment files was taken out; and the passages recording the reviewer's
+  operating context and delivery state, which `wiki/verification.md` excludes
+  from the durable record, were taken out. The sentences that described the
+  delivered input copies, page images, helpers and records as retained were put
+  in the past tense, so that they describe the original return. The input
+  inventory lists the mathematical inputs and the holding-policy file by path
+  and reading depth. Every clause finding C01–C20, comparison row, the
+  independence facts and the PASS verdict are unchanged.
 - The reviewed subject pages are preserved under `assets/subject/` as described
   above.
 - The examiner's page renders, extraction and rendering helpers, manifests,

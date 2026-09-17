@@ -2,84 +2,71 @@
 
 **Final source map. Scoped source-fidelity decision: PASS; no proof or numerical certification.**
 
-Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`. The adjacent immutable
-`INPUT_MANIFEST.json` is authoritative for the commissioned set.
-`EXTRACTION_RECORD.json` records actual extracted bytes and their provenance.
-Every entry below was mechanically identity-checked before any content display.
+Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`. Every entry below
+was mechanically identity-checked against the manifest before any content
+display.
 
 ## Substantive subject and primary inventory
 
 All paths in this table are repository-relative. All four source pages were read
 in full; every permitted consumer excerpt and all nine primary page images
 were read for the commissioned purposes, with detailed coverage below.
-Whole-file sizes below are provenance; consumer originals were not displayed
-or written in full. Git modes and blob IDs are in the JSON record.
+Consumer originals were not displayed or written in full.
 
-| Source path | Whole bytes | Permitted read coverage |
-| --- | ---: | --- |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/_index.md` | 8505 | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1.md` | 3781 | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2.md` | 10891 | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2.md` | 5754 | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf` | 219192 | One-based PDF pages 1–6 and 15–17 only |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 17187 | 134–182 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 10585 | 60–65; 109–116; 140–179 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 12311 | 103–117 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 24110 | 496–504 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 15394 | 113–127; 133–145 (inclusive original lines) |
-| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 3060 | 22–36 (inclusive original lines) |
+| Source path | Permitted read coverage |
+| --- | --- |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/_index.md` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1.md` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2.md` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2.md` | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf` | One-based PDF pages 1–6 and 15–17 only |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 134–182 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 60–65; 109–116; 140–179 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 103–117 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 496–504 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 113–127; 133–145 (inclusive original lines) |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 22–36 (inclusive original lines) |
 
 ## Exact permitted excerpts
 
-Each range is a separate byte-preserving file under `inputs/excerpts/` plus
-its repository source path and `FIRST-LAST.md`. All nine consumer excerpts were
+Each range was a separate byte-preserving file under the original return's
+`inputs/excerpts/`, named by its repository source path and `FIRST-LAST.md`. All nine consumer excerpts were
 read within their source-use/context distinction. The holding-policy body was
 read as operating policy.
 
-| Source path | Inclusive lines | Extracted bytes | Subject ranges within consumer |
-| --- | --- | ---: | --- |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 134–182 | 3278 | 136–146; 148–149; 156–178 |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 60–65 | 379 | Context only |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 109–116 | 395 | 109–112 |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 140–179 | 2222 | 140–162; 175–179 |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 103–117 | 1185 | 103–110 |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 496–504 | 682 | 496–502 |
-| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 113–127 | 1145 | 113–121; 124–124 |
-| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 133–145 | 1015 | 133–134; 139–140 |
-| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 22–36 | 1046 | 22–36 |
+| Source path | Inclusive lines | Subject ranges within consumer |
+| --- | --- | --- |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 134–182 | 136–146; 148–149; 156–178 |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 60–65 | Context only |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 109–116 | 109–112 |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 140–179 | 140–162; 175–179 |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 103–117 | 103–110 |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 496–504 | 496–502 |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 113–127 | 113–121; 124–124 |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 133–145 | 133–134; 139–140 |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 22–36 | 22–36 |
 
 ## Actual operating reads
 
 Repository operating document content (README.md, wiki/anatomy.md,
 wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md in
 full, and original lines 973–1016 of collatz/library/_index.md) was read from
-`inputs/frozen/` or the byte-identical private frozen extraction, except the
-harness-provided root AGENTS. General reading links were not followed. No approach-vetting, Lean, claim ledger,
+the review's frozen extraction, except the root AGENTS, which was read as
+supplied. General reading links were not followed. No approach-vetting, Lean, claim ledger,
 claim-evidence, or prior-report file was opened. The two named consumer
 `_proof.md` files were read only through their permitted excerpts.
 
-All deployed operating identities were checked against the separately commissioned
-`OPERATING_INPUTS.json` (2379 bytes).
-The ten deployed files (node charter, configuration, template record, three step
-files and four skill files) are relative to this review node. No agent config or
-credential file was opened. Their bodies remain private operating inputs, outside
-the mathematical input snapshot.
-
-Additional permitted operating reads: both commissioned manifests in full;
-help for `fractal radio subs`, `fractal node time remaining`,
-`fractal node cost remaining`, `fractal node finish`, and `fractal node stop`;
-own subscription-table JSON at the first and close preparation boundaries and
-WORK entry and close, COMMIT isolation checks, and remaining-resource results
-(including explicit step/run time scopes). The extraction and
-reconstruction code handled only the paths and byte ranges listed above.
+Additional permitted operating reads: the commissioned input manifest in full.
+The extraction and reconstruction code handled only the paths and byte ranges
+listed above.
 
 ## Primary rendering, labels, and actual comparison locations
 
-The independently rendered images are `primary_images/page_NN.png`. Each was
-viewed directly; `RENDER_RECORD.json` records sizes and SHA-256 values.
+The independently rendered images were `primary_images/page_NN.png` in the
+original return. Each was viewed directly.
 Only pages 1–6 and 15–17 were rendered. Whole-page images were displayed, but
 semantic comparison was limited to the purposes/blocks below. No source proof
-was verified. Per-page layout-text aids were generated in private scratch and
+was verified. Per-page layout-text aids were generated in the reviewer's working directory and
 were not displayed or used as authority.
 
 | File page / image | Printed label | Actual reading and comparison use |
@@ -94,10 +81,9 @@ were not displayed or used as authority.
 | 16 / `page_16.png` | 16 | Theorem 6.1 statement/counting definition; immediate proof's Theorem 2.2, k=11, lambda=1.7922310 inputs; Table 2 introduction, caption, columns, full k=11 row, all ten gamma entries; first mean display at foot. |
 | 17 / `page_17.png` | 17 | Opening second-mean display; paragraph defining lambda_k as a feasibility supremum; numerical/supremum context, including the explicit attainment condition in the final discussion. No lifting/equivalence proof was verified. |
 
-Mechanical PDF-object metadata was inspected using `pdfinfo` and retained in
-`primary_images/PDF_METADATA.txt`: title/version, 21 pages, 219192 bytes,
-Ghostscript producer, creation/modification dates, and other displayed object
-metadata. This was an identity check, not reading additional mathematical pages.
+Mechanical PDF-object metadata was inspected using `pdfinfo`: title/version, 21
+pages, Ghostscript producer, creation/modification dates, and other displayed
+object metadata. This was an identity check, not reading additional mathematical pages.
 
 ## Source-page clause-group comparisons
 
@@ -187,8 +173,7 @@ edition and inherited audit histories remain outside the warrant. No missing
 outside input prevents deciding the fidelity of the explicit distinctions in
 this packet. The complete report records a scoped PASS and no independent tier.
 
-Own frontier, report drafts, extraction/render scripts, retained copies and own
-check records were used as continuation/artifacts, not as author advocacy or
-independent mathematical premises. Final frozen keeper identities, owned-job
-closure and residual inventory are recorded by the atomic handoff manifest.
-The final package adds no mathematical input or post-pin subject coverage.
+The reviewer's own report drafts, extraction/render scripts, retained copies
+and check records were used as working artifacts, not as author advocacy or
+independent mathematical premises. The final package adds no mathematical input
+or post-pin subject coverage.

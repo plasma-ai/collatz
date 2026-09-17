@@ -16,9 +16,8 @@ independent tier, consumer application, or whole-route acceptance is claimed.
 
 ## Subject, reviewer, and exact scope
 
-Reviewer: the isolated CLI Codex context on the library review node for this
-source. This context did not author, collaborate on, or previously build on the
-subject.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This
+context did not author, collaborate on, or previously build on the subject.
 
 Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
 Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
@@ -31,13 +30,12 @@ and honest qualification. Other catalog hooks were not mathematical subjects.
 
 The sole consumer is
 `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
-Only inclusive lines 440–449 were read: whole-file bytes [23206,23915),
-709 bytes. Only prefix [23206,23802), 596 bytes, is a fidelity subject. The other 113 excerpt bytes are application-boundary
-context; their assertions received no verdict.
+Only inclusive lines 440–449 were read: whole-file bytes [23206,23915). Only
+the prefix [23206,23802) is a fidelity subject. The remaining excerpt bytes are
+application-boundary context; their assertions received no verdict.
 
 The sole primary is
-`collatz/library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf`,
-191501 bytes.
+`collatz/library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf`.
 Full file pages 1–4 were read from this review's own full-page renders and own
 layout text. No other PDF page was rendered, text-extracted, or read.
 SOURCE_MAP.md records all source, excerpt, operating and rendering identities,
@@ -173,35 +171,17 @@ the geometric parenthesis or accepting the consumer's intended use.
 
 ## Independence, operating checks, and actual exposure
 
-No private author/root notes, author worktree contents, prior source version,
-handoff, prior report, sibling verdict, message channel, or external research
-was read. No children, subagents, delegated reviewers or detached workers were
-created. No repository-wide search, broad process listing, synchronization,
-merge or message send was performed. The frozen subject was not edited.
+No private author notes, author worktree contents, prior source version,
+prior report, sibling verdict, message channel, or external research was read.
+No part of the examination was delegated. No repository-wide search,
+synchronization, merge or message send was performed. The frozen subject was
+not edited.
 
-HEAD and tree were verified before operating content was opened. The deployed
-charter, configuration, template record, all three steps and four native skills
-matched the accepted byte counts and hashes before reading, and were rechecked
-at WORK entry. The full rendered pin matches the subject. The accepted
-configuration has blind/sealed/local true, sync/detached/backstop false, zero
-child caps, the specified CLI Codex route, gpt-6-astra and max effort, without a
-step effort override. The configured base branch matches the commission.
-Operator pre-start source-base and credential/trust checks were not independently
-inspected; other worktrees and `.codex/config.toml` stayed excluded.
-
-The own subscription table was observed empty after startup before primary or
-standalone subject reading, again at the preparation boundary, and at WORK
-entry immediately before those reads, and at the pre-delivery boundary. The first observation's watermark was
-`as of 2026-09-11T04:50:37Z`, recorded against the reviewer's own node.
-Required manifests and operating documents preceded that first query. The input
-manifest was read in full and contains quoted card statement/status and consumer
-prefix bytes; those permitted embedded quotations were therefore exposed before
-the first table observation. They were not compared to a primary source at
-that stage. This timing is disclosed rather than treating the later empty table
-as a retrospective measurement of earlier wiring. No unexpected subscription
-or excluded-content exposure was observed. No inbox, feed or activity listing
-was queried. Eligibility facts concern this context; unseen operator activity
-has not been independently audited.
+The input manifest was read in full and contains quoted card statement/status
+and consumer prefix bytes; those permitted embedded quotations were therefore
+exposed before primary reading. They were not compared to a primary source at
+that stage. No excluded-content exposure was observed. Eligibility facts
+concern this context.
 
 All substantive inputs were read from the verified frozen extraction. Whole
 consumer/index blobs were handled opaquely for identity/range extraction, with
@@ -215,11 +195,9 @@ Theorem, Lemmas 1 and 2, and the Proposition 1 statement and partial proof lying
 within those pages. None receives a truth, proof-correctness or other-result
 verdict. There was no exposure outside the closed source/consumer packet.
 
-STOP was checked with exists-or-symlink semantics at natural boundaries, and
-native remaining time/cost were read. No observed stop condition caused an
-expansion or additional run. Identity, hashing, rendering, text location and
-file reconstruction were the only computations. No mathematical evidence
-program, Lean task, repository gate or station validator was executed.
+Identity, hashing, rendering, text location and file reconstruction were the
+only computations. No mathematical evidence program, Lean task or repository
+gate was executed.
 
 ## Standing, omissions, and scoped decision
 
@@ -253,14 +231,11 @@ the exact inputs from an ordinary clone containing the frozen commit. The
 mechanical reconstruction helper was run successfully into a new private
 extraction, checking all ten permitted Git input records and exact ranges.
 It supplies no mathematical warrant. Exact source-card bytes, consumer excerpt,
-held PDF, and the own four-page images/text are preserved under `inputs/` and
-`source_pages/`; their roles are listed in SOURCE_MAP.md.
+held PDF, and the own four-page images/text were delivered under `inputs/` and
+`source_pages/` with the original return; their roles are listed in
+SOURCE_MAP.md.
 
 This is a limited terminal return because explicit definition closure is not
 available inside the authorized packet. No scope expansion is requested or
-performed. The final report, map and keeper bytes are identified by the
-atomically published handoff.ready.json after freezing; the commission requires
-the own stop lifecycle command for this INCOMPLETE return. No project Git commit, canonical-home edit, push or merge is
-part of delivery. All owned tool jobs complete synchronously; no background
-writer or delegated job remains. Private residual extraction, rendering and
-mechanical-check files remain in this examination's own scratch only.
+performed. No project Git commit, canonical-home edit, push or merge is part
+of this examination.

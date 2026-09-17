@@ -5,14 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/adamczewski_bell_smertnig_2023_height_gap
 
 [[library/_index|..]]
 
-[[library/adamczewski_bell_smertnig_2023_height_gap/source.pdf|source.pdf]]: ...
+[[library/adamczewski_bell_smertnig_2023_height_gap/adamczewski_bell_smertnig_2023_height_gap.pdf|adamczewski_bell_smertnig_2023_height_gap.pdf]]: ...
 
 [[library/adamczewski_bell_smertnig_2023_height_gap/theorems_1_1_1_2|theorems_1_1_1_2]]: Exact height-growth alternatives, with the source’s infinitely-often lower bound.
 
@@ -22,13 +22,19 @@ Boris Adamczewski, Jason Bell, and Daniel Smertnig, *A height gap theorem for
 coefficients of Mahler functions*, Journal of the European Mathematical Society
 **25** (2023), 2525–2571. [DOI](https://doi.org/10.4171/JEMS/1244).
 The [published author-hosted PDF](https://adamczewski.perso.math.cnrs.fr/Height_Gap_Theorem.pdf)
-is retained unchanged as [source.pdf](source.pdf), under its explicit
+is retained unchanged as
+[adamczewski_bell_smertnig_2023_height_gap.pdf](adamczewski_bell_smertnig_2023_height_gap.pdf),
+under its explicit
 [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/), printed on
 p. 2525. Attribution remains in the PDF and this card. The earlier
 [arXiv:2003.03429v2](https://arxiv.org/abs/2003.03429v2) is a separate version.
 The [EMS publisher file](https://ems.press/content/serial-article-files/32888)
 is the same typeset edition as the held copy (47 pages, the same first page
 and creation date) with different bytes; it is not held a second time.
+Held as
+[adamczewski_bell_smertnig_2023_height_gap.pdf](adamczewski_bell_smertnig_2023_height_gap.pdf):
+545,607 bytes, SHA-256
+`fb09f44a38c2af296f3d70b2cfde698134d1d879dc7e3c0750d7fe55de996785`.
 
 Read status: **claims checked** for the Mahler definition, logarithmic absolute
 Weil height, Landau convention, and Theorems 1.1–1.2, pp. 2526–2528; proofs not

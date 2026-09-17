@@ -50,8 +50,9 @@ changed by this filing.
 
 The held primary is Krasikov and Lagarias, *Bounds for the 3x+1 Problem using
 Difference Inequalities*, arXiv `math/0205002v1`, dated April 30, 2002.
-The [canonical primary PDF](../../../krasikov_lagarias_2003_bounds_difference_inequalities.pdf)
-is 219,192 bytes.
+The primary is the
+[held PDF](../../../krasikov_lagarias_2003_bounds_difference_inequalities.pdf)
+on the source card.
 The report distinguishes that held preprint from the inherited journal citation
 and does not report a journal-edition or erratum comparison.
 
@@ -92,13 +93,13 @@ The reviewer reports a separate isolated context with no authorship,
 collaboration, previous review or private author context for this subject. It
 reports using its own frozen extraction and independently generated primary
 images, following no links beyond the commissioned packet, and receiving no
-excluded author, sibling-review, inbox or external-source material. It reports
+excluded author, sibling-review or external-source material. It reports
 no delegation and no excluded-content exposure. These are retained reviewer
-assertions, not historical facts newly established by the filing agent.
+assertions, not historical facts newly established by this filing.
 
 The original report and map enumerate the permitted inputs and actual read set.
-Their reading and isolation assertions are not independently recertified by the
-filing agent, who issues no fresh source-fidelity verdict.
+Their reading and isolation assertions are not independently recertified by
+this filing, which issues no fresh source-fidelity verdict.
 
 ## Unresolved readings and limits
 
@@ -119,18 +120,24 @@ this source-fidelity verdict.
 
 ## Preserved records
 
-The [original report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
-comparison, excerpt range, read-scope statement and finding is theirs. The
-source map's input inventory lists the mathematical inputs only; the
-operating-environment files the examiner could read (repository instructions,
-wiki conventions, campaign guides and the deployed node files) are named in
-prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs. Per-file SHA-256 columns and hash sentences and the
-reviewer's deployment identifier were taken out of both documents under
-convention 9; the subject revision, paths, read scopes, findings and PASS
-verdict are unchanged. The reviewed source pages are preserved under
-`assets/subject/` as described above.
+The [original report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison,
+excerpt range, read-scope statement and finding is theirs. The source map's
+input inventory lists the mathematical inputs by path and reading depth; the
+repository pages the examiner read as operating context (README, wiki
+conventions and campaign guides at the subject revision) are named in prose as
+isolation facts and omitted from the inventory because they are not mathematical
+inputs. Under convention 9 the following were taken out of both documents:
+per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
+repository files, manifests and slices; the reviewer's deployment identifiers,
+so that the reviewer is named by role and model only; the inventory of the
+reviewer's own deployment files; and the passages recording the reviewer's
+operating context and delivery state, which `wiki/verification.md` excludes from
+the durable record. The sentences that described the delivered input copies,
+page images, helpers and records as retained were put in the past tense, so that
+they describe the original return. The subject revision, paths, read scopes,
+comparisons, findings and PASS verdict are unchanged. The reviewed source pages
+are preserved under `assets/subject/` as described above.
 
 The examiner's nine page images and render record, the input manifest, both
 extraction records, the two helpers and the completion marker from the

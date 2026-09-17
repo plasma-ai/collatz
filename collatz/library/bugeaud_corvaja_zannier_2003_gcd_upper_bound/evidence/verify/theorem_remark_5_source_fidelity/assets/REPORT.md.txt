@@ -11,52 +11,36 @@ application, or tier verdict.
 
 ## Subject and independence
 
-Reviewer: the isolated CLI Codex/gpt-6-astra surveyor session on the library
-review node for this source. This is a focused examination charged to refute
-source fidelity, neither report grading nor a whole-statement audit.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This is a
+focused examination charged to refute source fidelity, neither report grading
+nor a whole-statement audit.
 
 Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
 Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
-The supplied `INPUT_MANIFEST.json` is 18,911 bytes.
 The accompanying `SOURCE_MAP.md` gives every exact input identity, excerpt range,
 actual read, mechanical check, source locator, and reconstruction instruction.
 
-The card subject is the existing 180-byte substring [1894,2074), within the
-751-byte line-43 status paragraph [1862,2613), of
+The card subject is the existing substring [1894,2074), within the line-43
+status paragraph [1862,2613), of
 `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md`.
-The consumer subject is only the 457-byte attribution prefix [22598,23055) of
+The consumer subject is only the attribution prefix [22598,23055) of
 `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
 Only its inclusive lines 431–439 were read; bytes [23055,23206) were read as
 application-boundary context and receive no verdict. The sole primary input is
-`collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf`:
-108,570 bytes.
+`collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf`.
 Only full PDF file page 1 was rendered and read.
 
 This review context has neither authored nor collaborated on the subject and
 contains no prior author/collaborator analysis of it. The allowed input manifest
 itself quotes the card status/statement and consumer prefix; these were seen
 before primary reading and were treated as the subject to test, not support for
-it. All substantive reads used this review's own frozen extraction.
+it. All substantive reads used this review's own frozen extraction. All ten
+frozen file identities matched the manifest before reading.
 
-Own HEAD equaled the full subject pin before operating reads. STOP was checked
-with exists-or-symlink semantics and was absent at the recorded boundaries.
-All ten frozen file identities and all ten deployed operating-file identities
-matched before reading. The rendered pin and accepted effective configuration
-matched: CLI Codex/gpt-6-astra, max effort, no step agent/model/effort override,
-blind/sealed/local operation, no sync or detached operation, zero child caps,
-and `backstop:false`. Own subscription checks after startup, at the preparation
-boundary, immediately before substantive work, at WORK close, and at the
-final delivery boundary returned `[]`, attributed to this node. These are
-boundary observations, not proof of all historical reads.
-
-No inbox, feed, activity listing, other job, author/private material, prior
-report, excluded primary page, linked source, or external research was read.
-No communication, subscription change, synchronization, delegation, node
-initialization or restart occurred. No credential or `.codex/config.toml` was
-inspected. Operator pre-init/pre-start acts and provider internals were not
-independently reconstructed; own post-start HEAD and the supplied accepted
-operating identities were checked. No isolation defect or excluded exposure was
-observed.
+No message, other review, author/private material, prior report, excluded
+primary page, linked source, or external research was read. No communication,
+synchronization or delegation occurred. No isolation defect or excluded
+exposure was observed.
 
 ## Primary witnesses and edition boundary
 
@@ -171,9 +155,8 @@ claim ledger were read or used; no dependency-tier ruling is commissioned.
 
 Actual primary pages read: **[1] only**, by own complete rendering and own
 page-restricted text extraction. Exposure to primary pages 2–4: **none**.
-No evidence program, Lean code, repository gate, station validator, project Git
-commit, push, merge, source-page repair or canonical verification-home edit was
-performed. No broader mathematical or bibliographic acceptance follows.
+No evidence program, Lean code, repository gate, project Git commit, push,
+merge, source-page repair or canonical verification-home edit was performed. No broader mathematical or bibliographic acceptance follows.
 
 ## Reproduction and delivery state
 
@@ -184,25 +167,11 @@ consumer prefix. Restricted whole-file bytes are handled opaquely, never
 printed or written. Working copies of the named inputs were hashed opaquely
 for identity; substantive reading used only the frozen packet.
 
-`frozen_inputs/EXTRACTION.json` records the reconstructed identities.
-`primary_page_1/` retains the actual full-page image, raw text, PDF metadata and
-clone-relative rendering instructions with tool versions and hashes. The
+`frozen_inputs/EXTRACTION.json` in the original return recorded the
+reconstructed identities; `primary_page_1/` held the actual full-page image, raw
+text, PDF metadata and clone-relative rendering instructions with tool
+versions. The
 source map gives concrete reruns. These checks establish input and reading
 identity; they do not constitute mathematical evidence or a proof check.
 
-The completed report, source map and keepers form the final private delivery.
-Their byte identities are fixed by the accompanying atomic `handoff.ready.json`
-inventory; that marker lists every final path, byte count and SHA-256. The
-report and keeper bytes are made read-only before marker publication. Final
-checks compare actual keeper bytes with the pinned manifest and rendering
-identities, and confirm the exact attribution ranges and report scope.
-
-All owned commands have completed; there is no owned background writer, child,
-or unsettled job. The marker records the remaining own private scratch files
-and continuation path. Those residual files hold only permitted frozen/deployed
-copies, own rendering outputs, mechanical records and continuation; they are
-not additional mathematical evidence or dependencies of the delivered subject.
-No project Git commit or canonical-home edit is part of this delivery. The
-own-node finish request follows readiness publication; no terminal lifecycle
-state is certified by the report at freeze. Root owns faithful retention and
-integration into the canonical verification home.
+No project Git commit or canonical-home edit is part of this examination.

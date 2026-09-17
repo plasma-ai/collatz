@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-09T19:02:04Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Invariant measures and the set of exceptions to Littlewood's conjecture
 
 [[library/_index|..]]
 
-[[library/einsiedler_katok_lindenstrauss_2006_littlewood/source.pdf|source.pdf]]: ...
+[[library/einsiedler_katok_lindenstrauss_2006_littlewood/einsiedler_katok_lindenstrauss_2006_littlewood.pdf|einsiedler_katok_lindenstrauss_2006_littlewood.pdf]]: ...
 
 [[library/einsiedler_katok_lindenstrauss_2006_littlewood/theorem_1_5|theorem_1_5]]: The Littlewood exceptional set has Hausdorff dimension zero.
 
@@ -26,7 +26,8 @@ The inspected edition is [arXiv:math/0612721v1](https://arxiv.org/abs/math/06127
 December 22, 2006, with journal pagination. The
 [primary PDF](https://arxiv.org/pdf/math/0612721v1) is publicly accessible.
 The inspected version is retained unchanged. Held as
-[source.pdf](source.pdf): 441,125 bytes, SHA-256
+[einsiedler_katok_lindenstrauss_2006_littlewood.pdf](einsiedler_katok_lindenstrauss_2006_littlewood.pdf):
+441,125 bytes, SHA-256
 `8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36`.
 
 **Read status: claims checked for Theorem 1.3 and Corollary 1.4, p. 515,

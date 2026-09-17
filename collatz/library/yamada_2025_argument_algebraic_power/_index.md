@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/yamada_2025_argument_algebraic_power/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]] is the canonical source.
 
+Held as
+[yamada_2025_argument_algebraic_power.pdf](yamada_2025_argument_algebraic_power.pdf):
+321,452 bytes, SHA-256
+`3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9`.
+
 ## Digest and reading status
 
 Tomohiro Yamada, *A note on Laurent's paper on linear forms in two logarithms:

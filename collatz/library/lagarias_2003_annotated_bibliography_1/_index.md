@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|lagarias_2003_annotated_bibliography_1.pdf]] is the canonical source.
 
+Held as
+[lagarias_2003_annotated_bibliography_1.pdf](lagarias_2003_annotated_bibliography_1.pdf):
+590,093 bytes, SHA-256
+`99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71`.
+
 ## Digest and reading status
 
 Jeffrey C. Lagarias, *The 3x+1 Problem: An Annotated Bibliography (1963-1999)*,

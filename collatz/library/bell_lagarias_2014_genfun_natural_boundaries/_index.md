@@ -26,6 +26,11 @@ bridge to a forward value-set indicator.
 
 [[library/bell_lagarias_2014_genfun_natural_boundaries/bell_lagarias_2014_genfun_natural_boundaries.pdf|bell_lagarias_2014_genfun_natural_boundaries.pdf]] is the canonical source.
 
+Held as
+[bell_lagarias_2014_genfun_natural_boundaries.pdf](bell_lagarias_2014_genfun_natural_boundaries.pdf):
+179,593 bytes, SHA-256
+`f65785666dc864a73594377a52bd52ecc4bc107450e4e2496b9386e2411a815a`.
+
 The held edition is [arXiv:1408.6884v1](https://arxiv.org/abs/1408.6884v1).
 The first file page identifies Jason P. Bell and Jeffrey C. Lagarias and bears
 the arXiv date 28 August 2014; its internal date line reads 22 August 2014,

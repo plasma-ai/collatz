@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/chamberland_2015_averaging_structure/chamberland_2015_averaging_structure.pdf|chamberland_2015_averaging_structure.pdf]] is the canonical source.
 
+Held as
+[chamberland_2015_averaging_structure.pdf](chamberland_2015_averaging_structure.pdf):
+133,022 bytes, SHA-256
+`9af4ec6034c169773f3b021a7e64a8b53ab0744691f90ec1b325c8f6123d5e3e`.
+
 ## Digest and reading status
 
 Marc Chamberland, *Averaging Structure in the 3x+1 Problem*, J. Number

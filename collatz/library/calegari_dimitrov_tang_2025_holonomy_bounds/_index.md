@@ -22,6 +22,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/calegari_dimitrov_tang_2025_holonomy_bounds/calegari_dimitrov_tang_2025_holonomy_bounds.pdf|calegari_dimitrov_tang_2025_holonomy_bounds.pdf]] is the canonical source.
 
+Held as
+[calegari_dimitrov_tang_2025_holonomy_bounds.pdf](calegari_dimitrov_tang_2025_holonomy_bounds.pdf):
+751,610 bytes, SHA-256
+`5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1`.
+
 ## Digest and reading status
 
 Frank Calegari, Vesselin Dimitrov, and Yunqing Tang, *Arithmetic

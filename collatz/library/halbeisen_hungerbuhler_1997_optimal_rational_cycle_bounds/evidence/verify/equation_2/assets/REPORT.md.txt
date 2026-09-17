@@ -2,36 +2,31 @@
 
 **Decision: PASS, limited to the commissioned finite-definition and source-notation question.** No concrete misstatement, missing finite condition, order/index error, incorrect packet locator, or unlabeled consumer normalization was found in the assessed clauses. The source-fidelity refutation attempt was **refutation-failed** within this scope. This report awards no independent tier and accepts no source proof, cycle result, program correctness claim, or Collatz application.
 
-The source-location map is partial. The global convention for N, exact journal-page correspondence, bibliographic venue/date/catalog provenance, and independent physical page count remain unverified as detailed below. This PASS does not certify those unresolved metadata or convention questions. This is the completed private examination. Its final delivered file identities are carried by `handoff.ready.json`.
+The source-location map is partial. The global convention for N, exact journal-page correspondence, bibliographic venue/date/catalog provenance, and independent physical page count remain unverified as detailed below. This PASS does not certify those unresolved metadata or convention questions.
 
 ## Subject and exact inputs
 
-Reviewer: the isolated CLI Codex / gpt-6-astra context on the library review node for this source. This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
 
 Frozen subject: `6ccffb3482075ce488dab948864c57a68239832c`.
 Tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.
-Exact input manifest: `INPUT_MANIFEST.json`.
 
 The following labels identify exact frozen paths, not linked targets newly inspected:
 
 - **D:** `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`, all lines 1–100.
 - **E:** `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`, all lines 1–165.
-- **P:** the same folder's `halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`, 216615 bytes. Only one-based PDF pages 1–3 were rendered and read.
+- **P:** the same folder's `halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`. Only one-based PDF pages 1–3 were rendered and read.
 - **C:** `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`, only inclusive lines **1–21** and **69–79**, in separately labeled byte-exact files.
 
-`SOURCE_MAP.md` records whole-file identities, exact excerpt ranges, image dimensions and sizes, source positions, operating reads, and reconstruction instructions. `keeper_inputs/` retains exactly the permitted full inputs and labeled excerpts. Whole-file identity processing of C grants no reading of its omitted lines.
+`SOURCE_MAP.md` records the input paths, exact excerpt ranges, image dimensions, source positions, operating reads, and reconstruction instructions. `keeper_inputs/` in the original return held exactly the permitted full inputs and labeled excerpts. Whole-file identity processing of C grants no reading of its omitted lines.
 
 ## Eligibility, isolation, and assumptions
 
-This reviewer neither authored nor collaborated on the frozen subject and had not previously built on it. The basis is the context actually available to this reviewer: the commission and harness rules, permitted manifests/operating guidance, the frozen extraction, and this examination's own records. No private author explanation, plan, handoff, page image, earlier report, sibling verdict, or prior comparison was supplied or read. The reviewer created the three page images independently.
+This reviewer neither authored nor collaborated on the frozen subject and had not previously built on it. The basis is the context actually available to this reviewer: the commission, the permitted operating guidance, the frozen extraction, and this examination's own records. No private author explanation, plan, handoff, page image, earlier report, sibling verdict, or prior comparison was supplied or read. The reviewer created the three page images independently.
 
-Before worktree operating reads, HEAD and its tree matched the full pin. The required input-manifest hash, all eleven Git input identities, and all ten enumerated deployed operating identities matched before semantic reading. The charter's column-zero pin and template pin matched. The deployed template source is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`.
+All eleven Git input identities matched the manifest before semantic reading. No message, external research, synchronization, merge, other worktree, or delegation was used.
 
-The accepted node configuration matched Codex / gpt-6-astra at `max`, one iteration, no retries or child capacity, `blind:true`, `sealed:true`, `local:true`, `sync:false`, `detached:false`, and **`backstop:false`**. No deployed step overrides agent, provider, model, effort, or detachment. The WORK file specifies 45 minutes; the tighter current timeout reported by the native clock was respected. No configuration was changed.
-
-Own subscription checks at the first native boundary after startup, PREPARE return, WORK entry, WORK return, and COMMIT entry returned empty tables with the correct acting-node watermark. Empty wiring supports isolation; the actual-access inventory below establishes what this reviewer consumed. STOP was absent under exists-or-symlink checks at natural boundaries. No inbox, feed, activity table, unsealing, subscription mutation, message, external research, synchronization, merge, other worktree, or delegation was used.
-
-The operator's pre-init source-base cleanliness and pre-start admission were not reconstructed from private records. The reviewer checked the allowed current identities and settings, not `.codex/config.toml`, credentials, unlisted deployment files, or provider billing. All permitted operating pages were read in PREPARE and remain in this review context. No general reading link was followed. No boundary defect or ungranted semantic exposure was detected.
+All permitted operating pages were read before the subject and remain in this review context. No general reading link was followed. No boundary defect or ungranted semantic exposure was detected.
 
 The comparison assumes only the commissioned ordinary interpretation of finite binary words, composition notation, finite indices, and arithmetic/empty-sum conventions. It does not settle the source's global N convention or supply closure from an adjacent proof.
 
@@ -89,11 +84,11 @@ These are permitted same-page context reads, not contamination and not extra ass
 
 ### 3. Mechanical processing without semantic coverage
 
-Full Git bytes were obtained by selected-path archive and checked for mode, blob SHA-1, byte count, and SHA-256. Full C and holding-policy-index bytes existed only in memory for identity/excerpt extraction; excluded portions were never displayed or retained whole. The exact `splitlines(keepends=True)` / joined inclusive-range procedure and hashes are retained in the manifest, source map, and reconstruction helper.
+Full Git bytes were obtained by selected-path archive and checked against the manifest. Full C and holding-policy-index bytes existed only in memory for identity/excerpt extraction; excluded portions were never displayed or retained whole. The exact `splitlines(keepends=True)` / joined inclusive-range procedure is recorded in the source map and reconstruction helper.
 
 The complete PDF was read as bytes for identity and renderer input. Only pages 1–3 were requested for rendering. The three resulting PNGs were subsequently displayed, so none remains an unviewed generated image. No page 4–13 was rendered, displayed, OCR-processed, or text-extracted. No text extraction or OCR was performed on any page. No document-wide metadata inspection or independent page count was performed.
 
-Two own mechanical extractions matched all twelve retained full-file/excerpt outputs; authorized copies were placed in `keeper_inputs/`, and the three viewed images in `images/`. Those copies and hash checks do not add semantic coverage. No mathematical executable evidence was generated. Operating documents were read as operating context, as separately inventoried in the source map.
+Two own mechanical extractions matched all twelve full-file/excerpt outputs; authorized copies were delivered in `keeper_inputs/`, and the three viewed images in `images/`, with the original return. Those copies and identity checks do not add semantic coverage. No mathematical executable evidence was generated. Operating documents were read as operating context, as separately inventoried in the source map.
 
 ### 4. Ungranted semantic exposure
 
@@ -107,12 +102,12 @@ The global N convention remains unresolved in the allowed text; the extraction a
 
 Historical assertions that an author previously inspected images or checked claims are not independently audited events here. This reviewer independently verifies the displayed finite clauses and their current locator/qualification wording. No inherited standing or L-ID/tier decision is included. No dependency-standing reading is applicable or authorized for this focused definition review.
 
-The omitted C context, the identity/implementation of F, input validation, list mutation behavior, fixtures, consumer execution, infinite series/conjugacy, program correctness, proof legs, evidence/Lean, applications, and novelty were not examined. No source proof or new mathematics was supplied. No source-page repair, canonical-home change, project Git commit, push, merge, hook bypass, repository gate, or station validator was performed.
+The omitted C context, the identity/implementation of F, input validation, list mutation behavior, fixtures, consumer execution, infinite series/conjugacy, program correctness, proof legs, evidence/Lean, applications, and novelty were not examined. No source proof or new mathematics was supplied. No source-page repair, canonical-home change, project Git commit, push, merge, hook bypass, or repository gate was performed.
 
 ## Reconstructible delivery
 
-The package contains the exact manifest, a narrowly scoped mechanical reconstruction helper, the authorized full-file/excerpt keeper inputs, the reviewer's page images, this report, and the source map. It can be inspected without author-private context. `SOURCE_MAP.md` gives clone-relative identities and commands to reconstruct the inputs and re-render only pages 1–3. The helper was run against the pinned local Git object and its twelve outputs matched the initial extraction; a separate clean-clone run is not claimed.
+The original return contained the exact manifest, a narrowly scoped mechanical reconstruction helper, the authorized full-file/excerpt keeper inputs, the reviewer's page images, this report, and the source map. It could be inspected without author-private context. `SOURCE_MAP.md` gives clone-relative identities and commands to reconstruct the inputs and re-render only pages 1–3. The helper was run against the pinned local Git object and its twelve outputs matched the initial extraction; a separate clean-clone run is not claimed.
 
-All owned commands and writers are synchronous and settled; no background job exists. Final closeout checked the report against the focused-report requirements in the frozen verification standard and its Fractal adapter: exact subject, eligibility/isolation, explicit assumptions, falsifiable literal comparisons, findings and limits, four separate access categories, and reconstructible keeper inputs. This is report validation, not self-grading or a mathematical tier audit.
+The report was checked against the focused-report requirements in the frozen `wiki/verification.md` and `campaign/guides/verification.md`: exact subject, eligibility/isolation, explicit assumptions, falsifiable literal comparisons, findings and limits, four separate access categories, and reconstructible keeper inputs. This is report validation, not self-grading or a mathematical tier audit.
 
-The final package contains twenty files: this report, the source map, exact input manifest, reconstruction helper, portable rendering record, twelve permitted full-file/excerpt inputs, and three viewed page images. Their content hashes and sizes are checked before freezing their filesystem write permissions. `handoff.ready.json` is published atomically and records that final file set and owned-job closure. Private scratch retains the two extraction copies, rendering copy, operating/access/checkpoint records, and own continuation; these residuals are not additional source evidence or additional delivered claims. The marker records their inventory. No background writer remains. The own-node lifecycle finish is issued only after the frozen package and marker have been checked. Canonical retention and integration belong to the operator; this delivery makes no repository commit.
+This examination made no repository commit.

@@ -74,9 +74,9 @@ catalog/Alessandri claims remain unassessed. Recoverability of the whole
 consumer page does not enlarge its reviewed excerpts. Author reading history
 and the examiner's own access remain distinct.
 
-The examiner reports independence, frozen input checks, empty own subscriptions
-and no author/prior-review context. Those are original reported observations,
-not a new archival certificate of historical isolation. The original mechanical
+The examiner reports independence, frozen input checks and no
+author/prior-review context. Those are original reported observations, not a
+new archival certificate of historical isolation. The original mechanical
 tar-header assertion correction and repaired operating-display truncation remain
 in the report. No prior Kesten examination is reused or credited here.
 
@@ -86,15 +86,21 @@ The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the examiner's documents; every comparison, excerpt range, read-scope
 statement and finding is theirs, including the original mechanical tar-header
 assertion correction and the repaired operating-display truncation. The source
-map's input inventory lists the mathematical inputs only; the
-operating-environment files the examiner could read (repository instructions,
-wiki conventions, campaign guides and the deployed node files) are named in
-prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs. Their per-file SHA-256 columns and hash sentences and the
-reviewer's deployment identifier were taken out under convention 9; the
-subject revision, paths, read scopes, findings and PASS verdict are unchanged.
-The reviewed source pages are preserved under `assets/subject/` as described
-above.
+map's input inventory lists the mathematical inputs by path and reading depth;
+the repository pages the examiner read as operating context (README, wiki
+conventions and campaign guides at the subject revision) are named in prose as
+isolation facts and omitted from the inventory because they are not mathematical
+inputs. Under convention 9 the following were taken out of both documents:
+per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
+repository files, manifests and slices; the reviewer's deployment identifiers,
+so that the reviewer is named by role and model only; the inventory of the
+reviewer's own deployment files; and the passages recording the reviewer's
+operating context and delivery state, which `wiki/verification.md` excludes from
+the durable record. The sentences that described the delivered input copies,
+page images, helpers and records as retained were put in the past tense, so that
+they describe the original return. The subject revision, paths, read scopes,
+comparisons, findings and PASS verdict are unchanged. The reviewed source pages
+are preserved under `assets/subject/` as described above.
 
 The examiner's four images, both manifests, the operating copies, the
 reconstruction helper and the ready marker from the original return are not
@@ -102,6 +108,6 @@ retained. The report's mentions of them describe the original delivery; the
 images are reproducible from the held PDF at the recorded pages, resolution
 and crop, and the helper was never mathematical evidence and was not run by
 the filing. Historical machine-local paths in the original documents are
-provenance only. Later intake, watcher and closure records remain external and
-do not amend the original review. Repository checks do not widen the original
+provenance only. Later closure records remain external and do not amend the
+original review. Repository checks do not widen the original
 fidelity decision.

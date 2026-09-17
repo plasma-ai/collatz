@@ -26,6 +26,11 @@ updated: 2026-09-11T05:58:23Z
 
 [[library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf|wang_2006_padic_transcendence_mahler_values.pdf]] is the canonical source.
 
+Held as
+[wang_2006_padic_transcendence_mahler_values.pdf](wang_2006_padic_transcendence_mahler_values.pdf):
+189,744 bytes, SHA-256
+`0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7`.
+
 ## Digest and reading status
 
 Tian Qin Wang, *p-adic Transcendence and p-adic Transcendence Measures for
@@ -54,8 +59,13 @@ coprimality normalization of `A/B` and `C/D` as the one hypothesis to
 carry.
 Author-recorded source use: [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3 proposes Theorem 1's n_0 = 1 case as a second cover of its transcendence leg]]. This application and its claimed independence remain unverified. The [[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]] concerns the selected source transcription, not an application verdict.
 
-Read status: author-recorded repair of the explicit integer qualification for
-`ρ`, prompted by the [[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL]].
-That finding remains FAIL for its frozen subject. This repair has no fresh
-source-fidelity verdict; the `n_0 = 1` reduction and second-cover application
-remain unverified, and source proofs are not verified.
+Author-recorded read status: **claims checked**, limited to the setting and
+Theorem 1 as transcribed above, on the strength of the clause-by-clause
+comparison in the
+[[library/wang_2006_padic_transcendence_mahler_values/evidence/verify/theorem_1/_index|original scoped FAIL report]];
+the rest of the paper is unread. The explicit integer qualification for `ρ`
+is the author-recorded repair that report prompted, adopted in this
+transcription. That finding remains FAIL for its frozen subject. This repair
+has no fresh source-fidelity verdict; the `n_0 = 1` reduction and
+second-cover application remain unverified, and source proofs are not
+verified.

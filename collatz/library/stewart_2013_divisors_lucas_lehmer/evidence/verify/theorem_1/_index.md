@@ -22,12 +22,13 @@ the live source pages are documentary additions, outside those snapshots.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
 are the examiner's documents; every comparison row, excerpt range, read-scope
-statement and finding is theirs. Per-file digests, the inventories of
-repository operating-policy files and deployed operating files (with their
-keeper-copy rows), the delivery-marker sentences and the examiner's deployment
-identifier were taken out under convention 9. Their account of eligibility,
-reading, attacks and limits is preserved; this retention adds no independent
-examination.
+statement and finding is theirs. Per-file digests, byte counts and Git blob
+identifiers, the inventories of repository operating-policy files and deployed
+operating files (with their keeper-copy rows), the delivery-marker,
+configuration, subscription-table and lifecycle sentences, and the examiner's
+deployment identifier were taken out under convention 9; the examiner is named
+by role and model. Their account of eligibility, reading, attacks and limits is
+preserved; this retention adds no independent examination.
 
 ## Reviewed subject
 
@@ -39,7 +40,7 @@ that commit, with `.txt` appended to the Markdown filenames:
 - `collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` (the source
   digest, 87 lines) and `theorem_1.md` (145 lines), both read in full;
 - `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`,
-  lines 455–470, as `_index.md.lines-455-470`: the assessed source-facing
+  lines 455–470, as `_index.md.lines-455-470.txt`: the assessed source-facing
   prefix is lines 455–466 and lines 467–470 are unassessed context.
 
 The primary is the
@@ -49,13 +50,12 @@ PDF pages 1–4. The examiner also read holding-policy lines 971–1014 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The source map's input inventory lists the mathematical inputs
 only; the operating-environment files the examiner could read (repository
-instructions, wiki conventions, campaign guides and the deployed node files)
-are named in prose as isolation facts and omitted from the inventory because
-they are not mathematical inputs. The
-report describes the return the examiner delivered (its readiness marker,
-keeper inputs and page images), and its artifact counts describe that full
-return; that return is not kept, and the subject pages above and the held PDF
-are what remain of it.
+instructions, wiki conventions and campaign guides) are named in prose as
+isolation facts and omitted from the inventory because they are not
+mathematical inputs. The report describes the return the examiner delivered
+(its keeper inputs and page images), and its artifact counts describe that
+full return; that return is not kept, and the subject pages above and the held
+PDF are what remain of it.
 
 ## Decision boundary
 

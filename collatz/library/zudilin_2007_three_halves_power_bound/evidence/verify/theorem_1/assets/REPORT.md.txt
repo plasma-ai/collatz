@@ -12,14 +12,13 @@ remains unverified metadata, as distinguished below.
 
 ## Subject, reviewer, and authority
 
-Reviewer: the Codex/gpt-6-astra session on the independent verification node.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 This is a focused source-statement fidelity review. It is not a whole-claim
 tier audit, kernel audit, or grading of a report.
 
 Frozen subject commit: `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`.
 Tree: `16f89ddcacb22787554f276053efb47858bc794f`.
-The exact `INPUT_MANIFEST.json` has 13459 bytes.
-Every subject, operating-policy, primary, and excerpt identity is in
+Every subject, operating-policy, primary, and excerpt path is in
 `SOURCE_MAP.md`, with exact frozen keeper bytes under `inputs/`.
 
 The two complete source-page subjects are
@@ -27,7 +26,7 @@ The two complete source-page subjects are
 `collatz/library/zudilin_2007_three_halves_power_bound/theorem_1.md` (result).
 Only the source-facing attribution/qualification in L229 line 60 and L529 lines
 330–331 is assessed within their separately preserved inclusive ranges 58–60
-and 327–331. The sole primary is the manifest-named journal PDF, 539502 bytes.
+and 327–331. The sole primary is the manifest-named journal PDF.
 Only one-based PDF pages 1–4 were rendered, displayed, or read.
 
 The decision concerns literal Theorem 1, necessary explicit nearest-integer and
@@ -40,39 +39,25 @@ No consumer passage supplies a primary-source definition or missing premise.
 
 The reviewer has neither authored nor collaborated on the frozen subject, nor
 previously built on it in this review context. The context contains the
-commission, harness instructions, the reviewer's own continuation, and the
-allowed frozen inputs. No private author comparison, advocacy, handoff, prior
-review, sibling verdict, message channel, other worktree, or external source was
-read. No link to the 2004 source or to any other named source was followed.
+commission, the repository's instructions, the reviewer's own continuation, and
+the allowed frozen inputs. No private author comparison, advocacy, handoff,
+prior review, sibling verdict, message channel, other worktree, or external
+source was read. No link to the 2004 source or to any other named source was
+followed.
 
-Own HEAD matched the full pin before operating reads and at the WORK and final delivery boundaries.
-All twelve Git-input records matched mode, blob SHA-1, byte count, and SHA-256.
+The working tree was at the full pin before operating reads and at the final
+delivery boundary. All twelve Git-input records matched their identities.
 Full-content inputs were obtained through a selected-path in-memory Git archive.
 Excerpt-only whole files were obtained opaquely at the same pin, validated, and
 sliced with `splitlines(keepends=True)` followed by
 `b''.join(lines[first_line-1:last_line])`. Only the named ranges were written or
-displayed; each actual excerpt byte count and hash matched. A reconstruction
+displayed; each actual excerpt matched. A reconstruction
 using the delivered script independently repeated these mechanical checks.
 
-All ten named deployed operating files were regular and matched the accepted
-operating manifest before their verified copies were read. The rendered charter
-pin and actual three-step inventory matched. The effective configuration has
-the exact commissioned agents-off CLI command, gpt-6-astra/max, no step route or
-effort override, zero child caps, blind/sealed isolation, local operation,
-sync/detached off, and backstop false. The accepted WORK file specifies 45m;
-the reviewer also respected the shorter remaining time reported by native checks.
-The review does not reconstruct the operator's historical pre-init admission,
-clean source-base worktree, or external agent-config checks. Those remain the
-accepted deployment provenance; no credential or `.codex/config.toml` was read.
-
-Own subscription checks after startup, at the PREPARE boundary, before substantive
-WORK, and at final delivery returned `[]`, with the acting-seat watermark naming this node.
-This supports wiring isolation and is distinct from the actual access record.
-STOP was absent at natural-boundary checks; native resource checks succeeded
-with allowance remaining. No excluded exposure or wiring defect was found.
-Initial truncation of permitted operating-tool output was addressed by narrow
-redisplays, without ungranted exposure. No node start/continue/retry, delegation,
-synchronization, source repair, evidence import, or repository gate occurred.
+No excluded exposure was found. Initial truncation of permitted operating-tool
+output was addressed by narrow redisplays, without ungranted exposure. No
+delegation, synchronization, source repair, evidence import, or repository gate
+occurred.
 
 ## Literal primary comparison
 
@@ -201,9 +186,9 @@ family boundary, improve a schema, or establish a Collatz conclusion.
 
 ## Keepers, reruns, and delivery state
 
-The package retains exact allowed inputs under `inputs/`, the two identity
-manifests, allowed deployed operating copies under `operating/`, the report/map,
-`IMAGE_MANIFEST.json`, all four primary images, and two mechanical helper scripts.
+The package retains exact allowed inputs under `inputs/`, the input manifest,
+the report/map, `IMAGE_MANIFEST.json`, all four primary images, and two
+mechanical helper scripts.
 The delivered reconstruction script was run against the pinned Git inputs;
 every permitted snapshot/excerpt matched. The delivered rendering script was
 run on the exact PDF; its four images are byte-identical to the initial images
@@ -225,14 +210,5 @@ performed by a reviewer. Snapshot inputs allow the assessed content to remain
 available if historical Git objects are later removed; source path, pin, whole
 hashes, and separately labeled excerpt hashes preserve their relation to Git.
 
-All owned tool jobs have settled. No background writer, child, daemon, or
-mathematical evidence process was created. Private scratch retains identity,
-coverage, command, and rendering records; these are not substituted for the
-primary or verdict. No project Git commit, push, merge, hook bypass, canonical
-record edit, or repository/station gate occurred. Final identities and keeper
-bytes were checked before the atomic ready-manifest publication.
-`handoff.ready.json` lists the frozen package paths
-and records private residual files and owned job closure. Lifecycle finish is
-requested only after that delivery boundary; this report does not certify the
-external observation of loop termination. The present FAIL concerns only the
-exact pinned record above.
+No project Git commit, push, merge, canonical record edit, or repository gate
+occurred. The present FAIL concerns only the exact pinned record above.

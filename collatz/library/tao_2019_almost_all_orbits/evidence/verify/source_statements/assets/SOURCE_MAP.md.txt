@@ -2,39 +2,37 @@
 
 **Scoped decision: PASS — refutation-failed for the commissioned source-fidelity clauses only.** No proof, mathematical-truth, other-result, class-application, standing or tier verdict follows. REPORT.md contains attacks F01–F10 and exact limits.
 
-Frozen revision: `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`; tree `84e32c39962fcc51f9245dad91a982a33a1efe25`. Every Git object below is mode `100644`, type `blob`, and was checked against the fixed manifest before reading. `keepers/INPUT_MANIFEST.json` preserves all original scope instructions, exact whole-file and excerpt identities. Physical copies are under `keepers/frozen/`; those include only permitted whole files or separately labeled slices.
+Frozen revision: `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`; tree `84e32c39962fcc51f9245dad91a982a33a1efe25`. Every Git object below was checked against the fixed manifest before reading. `keepers/INPUT_MANIFEST.json` preserves all original scope instructions, exact whole-file and excerpt identities. Physical copies are under `keepers/frozen/`; those include only permitted whole files or separately labeled slices.
 
 ## Seven source-page subjects
 
 All seven were read in full, including metadata, links and contextual discussion; no link was followed. “Assessed” below is strictly narrower than “read.”
 
-| Repository-relative path | Bytes | Git blob SHA-1 | Assessed source clauses and limits |
-| --- | ---: | --- | --- |
-| `collatz/library/tao_2019_almost_all_orbits/_index.md` | 8891 | `8826960489e1f65a740580526f332dc8fe67e9e3` | F01/F08/F09: 38–69, 90–100, 133–153; 101–131 qualification only. Total page count, journal details and author reading history unassessed. |
-| `collatz/library/tao_2019_almost_all_orbits/character_sum_scope.md` | 6596 | `3ab7216875c0c1d8dd6857c1958747b6062a0a20` | F01/F03–F09: 15–55 literal source scope; 57–88 applicability/history qualifications only. |
-| `collatz/library/tao_2019_almost_all_orbits/lemma_1_12.md` | 3136 | `c0c93e52a588fced2b489b0a6f38ba4608d7cfab` | F06: 21–51 statement/aliases/initial-condition attribution; 53–72 scope and proof-location metadata. |
-| `collatz/library/tao_2019_almost_all_orbits/proposition_1_14.md` | 4274 | `a0961a1239ddcf0524737c844e4c8415e548cb76` | F03/F05/F08: 21–81 objects, oscillation, bound and TV convention; 83–106 scope/proof pointers only. |
-| `collatz/library/tao_2019_almost_all_orbits/proposition_1_17.md` | 5673 | `b779f33ba31de90ddc5d7b55539bf9d216715251` | F03/F04/F08: 23–82 definitions and source bound; 84–89 sign-translation labeling only (reason unverified); 91–125 scope/proof pointers only. |
-| `collatz/library/tao_2019_almost_all_orbits/remark_1_18.md` | 3291 | `4e2ae1d60133d80b9c9ed3687138f7e26c2910e5` | F07: 21–51 aliases/display/equivalence attribution/index boundary; mean-zero/triangle reasoning unverified. 53–72 exclusions/qualifications. |
-| `collatz/library/tao_2019_almost_all_orbits/theorem_1_3.md` | 4659 | `93c980c57f094b878b4c94c51b98d0964b72fdd8` | F02/F08/F09: 23–86 definitions, theorem and shortcut-source comparison; 88–119 consumer qualifiers and proof-location metadata only. |
+| Repository-relative path | Assessed source clauses and limits |
+| --- | --- |
+| `collatz/library/tao_2019_almost_all_orbits/_index.md` | F01/F08/F09: 38–69, 90–100, 133–153; 101–131 qualification only. Total page count, journal details and author reading history unassessed. |
+| `collatz/library/tao_2019_almost_all_orbits/character_sum_scope.md` | F01/F03–F09: 15–55 literal source scope; 57–88 applicability/history qualifications only. |
+| `collatz/library/tao_2019_almost_all_orbits/lemma_1_12.md` | F06: 21–51 statement/aliases/initial-condition attribution; 53–72 scope and proof-location metadata. |
+| `collatz/library/tao_2019_almost_all_orbits/proposition_1_14.md` | F03/F05/F08: 21–81 objects, oscillation, bound and TV convention; 83–106 scope/proof pointers only. |
+| `collatz/library/tao_2019_almost_all_orbits/proposition_1_17.md` | F03/F04/F08: 23–82 definitions and source bound; 84–89 sign-translation labeling only (reason unverified); 91–125 scope/proof pointers only. |
+| `collatz/library/tao_2019_almost_all_orbits/remark_1_18.md` | F07: 21–51 aliases/display/equivalence attribution/index boundary; mean-zero/triangle reasoning unverified. 53–72 exclusions/qualifications. |
+| `collatz/library/tao_2019_almost_all_orbits/theorem_1_3.md` | F02/F08/F09: 23–86 definitions, theorem and shortcut-source comparison; 88–119 consumer qualifiers and proof-location metadata only. |
 
 The source-card catalog at line locators 101–131 was read only to check separation from the selected Tao packet. No L437/L433/L434/L302/L435/L492/Mazur result, history or standing was accepted. Source-card lines 38 and 94 claim 58 total pages; this nonselected metadata assertion was not independently checked. The 2022 journal citation and agreement with that edition were not checked. Historical author “claims checked” statements were read but not independently certified.
 
-## Nine consumer whole-object identities
+## Nine consumer whole objects
 
 Whole objects were fetched opaquely for hashing/slicing. No excluded consumer byte was decoded, displayed, written, or semantically read. C08E01 and C09E01 equal their file extents but were still treated as labeled excerpts.
 
-| Repository-relative path | Bytes | Git blob SHA-1 |
-| --- | ---: | --- |
-| `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | 10362 | `bf9498edd81bf91750a2e036b2481333c563c55d` |
-| `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | 6756 | `e4f8517f5737e2a0b84f9106b484200d6ed5bf19` |
-| `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_index.md` | 12532 | `ca115c82abfa8b8d639216ae89d6f0307f8942e9` |
-| `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | 13012 | `3aad62ab0cf8f9ec531be59f08b2a9bdd4734c7e` |
-| `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_index.md` | 14757 | `3327787422795095fcde5017b69d5e0a32fd6221` |
-| `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md` | 17923 | `2a7bcf0bd2cee89f8a58f6c6644bfb47e02424bc` |
-| `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | 17454 | `438ef4d49c0b9cb4fb1d4fb9f00b87fde7353344` |
-| `collatz/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index.md` | 3948 | `61baed48c69970001d71ded3aaf647084f978084` |
-| `collatz/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index.md` | 3058 | `c322b0a60e7943637a620138fa9549feca7563f6` |
+- `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md`
+- `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md`
+- `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_index.md`
+- `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md`
+- `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_index.md`
+- `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md`
+- `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`
+- `collatz/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index.md`
+- `collatz/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index.md`
 
 ## Fourteen exact consumer excerpts
 
@@ -73,9 +71,9 @@ The commission’s assessment boundaries, preserved without upgrading contextual
 
 ## Primary identity, rendering and actual page reading
 
-`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`: 1774306 bytes; Git blob SHA-1 `fa7d7d35360502374b096acfc61013d09481e009`. Its first displayed page identifies the title, Terence Tao, arXiv:1909.03562v7 [math.PR], 16 Jul 2026. The printed/file labels agree on every selected page. No other edition was acquired and no total-page-count inspection was performed.
+`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`. Its first displayed page identifies the title, Terence Tao, arXiv:1909.03562v7 [math.PR], 16 Jul 2026. The printed/file labels agree on every selected page. No other edition was acquired and no total-page-count inspection was performed.
 
-Each named page below was rendered independently by the reviewer using Poppler `pdftoppm` 26.07.0 at 144 dpi with identical `-f P -l P`, displayed via `view_image` with original detail, and read/scanned as full-page context. These are twelve pages, not whole-paper coverage. PNGs are retained under `keepers/pages/pdf_PP.png`; exact image hashes, byte counts and tool versions are in `keepers/PAGE_RECORD.json`. Page-limited layout text aids were generated with `pdftotext` 26.07.0 but were not semantically read and remain private scratch.
+Each named page below was rendered independently by the reviewer using Poppler `pdftoppm` 26.07.0 at 144 dpi with identical `-f P -l P`, displayed at original detail, and read/scanned as full-page context. These are twelve pages, not whole-paper coverage. PNGs are retained under `keepers/pages/pdf_PP.png`; exact image hashes, byte counts and tool versions are in `keepers/PAGE_RECORD.json`. Page-limited layout text aids were generated with `pdftotext` 26.07.0 but were not semantically read and remain private scratch.
 
 | File page | Printed label | Rendered | Displayed | Content actually read | Selected assessment |
 | ---: | ---: | --- | --- | --- | --- |
@@ -96,15 +94,11 @@ Contextual reading unresolved by this review includes all source proofs, mechani
 
 ## Frozen operating files and actual readings
 
-OP_LIBRARY_BODY: [69627,72229), 2,602 bytes, line locators 970–1013 after separator line 969. No frontmatter/navigation outside this body was read. No general reading link was followed, and no other wiki/research/Lean page was opened.
-
-## Deployed operating inputs
-
-The two input manifests were parsed/read as identity and boundary metadata; the initial large INPUT_MANIFEST terminal output was partly truncated, but full entries were validated and complete boundaries read in the charter. Their preserved identities are in REPORT.md. Actual step-directory filenames, worktree HEAD/tree, STOP exists-or-symlink observations, own empty subscription-table outputs, own remaining-time/cost outputs, native time/cost/finish/stop help, installed-renderer availability and version output were also read as operating data. No process listing or agent/credential configuration was inspected.
+OP_LIBRARY_BODY: [69627,72229), line locators 970–1013 after separator line 969. No frontmatter/navigation outside this body was read. No general reading link was followed, and no other wiki/research/Lean page was opened.
 
 ## Reviewer-authored files used
 
-Only this examination’s own memory/frontier.md, private identity/recovery inventories, excerpt metadata, extraction code/replay results, rendered page images, PAGE_RECORD.json, WORK_READING.json, report, map and keeper copies were read or written outside the named inputs. PDF layout text aids were generated but never semantically read. The prior PREPARE report was this reviewer’s own partial work; no prior independent/foreign report was read.
+Only this examination’s own continuation notes, identity inventories, excerpt metadata, extraction code/replay results, rendered page images, page record, report, map and keeper copies were read or written outside the named inputs. PDF layout text aids were generated but never semantically read. No prior independent report was read.
 
 Input reconstruction code: `keepers/extract_frozen.py`, run once successfully into separate owned scratch; all 29 payloads matched the original extraction. It is a byte-identity/extraction procedure, not a mathematical checker. REPORT.md supplies rerun/rendering instructions. No gates or claim evidence ran.
 
@@ -123,4 +117,4 @@ Input reconstruction code: `keepers/extract_frozen.py`, run once successfully in
 | F09 | Exact consumer slices and source/class scope sentences | Selected witnesses above | PASS assessed source clauses; inherited consumer content outside verdict |
 | F10 | Strongest defect attacks across F02–F07 | Direct comparisons above | No literal defect found; no mathematical-truth, proof, class or tier conclusion |
 
-COMMIT added no source or consumer semantic readings. It re-read the reviewer’s own report and continuation, checked retained-file identities and scope coverage, corrected a draft-only scalar/set formatting error, and prepared the final atomic ready inventory. This delivery check is not independent grading and changed no frozen subject or fidelity finding.
+The final delivery check added no source or consumer semantic readings. It re-read the reviewer’s own report, checked retained-file identities and scope coverage, and corrected a draft-only scalar/set formatting error. It is not independent grading and changed no frozen subject or fidelity finding.

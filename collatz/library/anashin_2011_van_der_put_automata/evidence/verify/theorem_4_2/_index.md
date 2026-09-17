@@ -108,8 +108,8 @@ state set, minimal state count or linked consumer result.
 
 The held source is Vladimir Anashin, *Automata finiteness criterion in terms of
 van der Put series of automata functions*, arXiv `1112.5089v1` [cs.FL],
-21 December 2011. The [held PDF](../../../anashin_2011_van_der_put_automata.pdf)
-is 192,921 bytes.
+21 December 2011. The primary is the
+[held PDF](../../../anashin_2011_van_der_put_automata.pdf) on the source card.
 Theorem 4.2 is on manuscript/file page 7, zero-based index 6; its proof heading
 is on page 8, index 7. Selected printed page numbers agree with file pages.
 The reported eleven-page count came from filtered metadata, not additional
@@ -154,35 +154,36 @@ automaton reconstruction, evidence or Lean computation supports the verdict.
 
 R2 reports a separate context without authorship, collaboration, private author
 material, earlier review, sibling verdict or author images. It records its own
-exact input/operating checks and empty own-subscription observations at the
-specified boundaries. Those observations support its isolation account, not
-the contents of historical reading; the complete exposure inventory supplies
-the latter assertion. Operator pre-init/pre-start actions and historical
-source-base cleanliness were not independently inspected.
+exact input checks; the complete exposure inventory supplies the account of
+what was read.
 
-The operating account includes recovery of a truncated Fractal-skill display
-by a complete reread, and harness-provided root instructions without redisplaying
-the extracted AGENTS copy. R2 reports no delegation or excluded-content exposure.
-Those are retained reviewer disclosures, not a new whole-session audit by the
-filing agent. The filing reads the current R2 reports and selected documentary
-text only; primary PDF/images/page text, original helpers and the earlier
-review's report/map remain opaque. Mechanical filing checks create no fresh
+R2 reports no delegation or excluded-content exposure. Those are retained
+reviewer disclosures, not a new audit by this filing. The filing reads the
+current R2 reports and selected documentary text only; primary PDF/images/page
+text, original helpers and the earlier review's report/map remain opaque.
+Mechanical filing checks create no fresh
 source-fidelity or proof verdict.
 
 ## Preserved records
 
-The [original R2 report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
-comparison row, read-scope statement and finding is theirs. The source map's
-input inventory lists the mathematical inputs only; the operating-environment
-files the examiner could read (repository instructions, wiki conventions,
-campaign guides and the deployed node files) are named in prose as isolation
-facts and omitted from the inventory because they are not mathematical inputs.
-Per-file SHA-256 columns and hash sentences and the reviewer's deployment
-identifier were taken out of both documents under convention 9; the subject
-revision, paths, read scopes, findings and PASS verdict are unchanged. The
-reviewed subject pages are preserved under `assets/subject/` as described
-above.
+The [original R2 report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison
+row, read-scope statement and finding is theirs. The source map's input
+inventory lists the mathematical inputs by path and reading depth; the
+repository pages the examiner read as operating context (README, wiki
+conventions and campaign guides at the subject revision) are named in prose as
+isolation facts and omitted from the inventory because they are not mathematical
+inputs. Under convention 9 the following were taken out of both documents:
+per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
+repository files, manifests and slices; the reviewer's deployment identifiers,
+so that the reviewer is named by role and model only; the inventory of the
+reviewer's own deployment files; and the passages recording the reviewer's
+operating context and delivery state, which `wiki/verification.md` excludes from
+the durable record. The sentences that described the delivered input copies,
+page images, helpers and records as retained were put in the past tense, so that
+they describe the original return. The subject revision, paths, read scopes,
+comparisons, findings and PASS verdict are unchanged. The reviewed subject pages
+are preserved under `assets/subject/` as described above.
 
 The examiner's page images and page texts, the identity manifests, the
 reconstruction helper and instructions and the delivery marker from the R2

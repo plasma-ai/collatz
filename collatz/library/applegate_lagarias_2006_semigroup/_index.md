@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # The 3x+1 Semigroup
 
 [[library/_index|..]]
 
-[[library/applegate_lagarias_2006_semigroup/source.pdf|source.pdf]]: ...
+[[library/applegate_lagarias_2006_semigroup/applegate_lagarias_2006_semigroup.pdf|applegate_lagarias_2006_semigroup.pdf]]: ...
 
 [[library/applegate_lagarias_2006_semigroup/theorem_1_1|theorem_1_1]]: Exact characterization by absence of a factor 3 in the reduced denominator.
 
@@ -26,8 +26,9 @@ The inspected [primary full text](https://arxiv.org/pdf/math/0411140v2) is
 [arXiv:math/0411140v2](https://arxiv.org/abs/math/0411140v2), deposited May 4,
 2005 and internally dated April 20. Pages and labels here refer to that
 prepublication version. A general redistribution grant was not verified
-under its legacy arXiv license. Held as [source.pdf](source.pdf): 183,248
-bytes, SHA-256
+under its legacy arXiv license. Held as
+[applegate_lagarias_2006_semigroup.pdf](applegate_lagarias_2006_semigroup.pdf):
+183,248 bytes, SHA-256
 `284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3`.
 
 **Read status: claims checked for Theorem 1.1, preprint p. 2**, including the

@@ -2,7 +2,8 @@
 
 ## Subject and verdict
 
-**Reviewer:** separately commissioned Codex/Astra Surveyor, `source_fidelity_1743`.
+**Reviewer:** a separately commissioned, isolated fresh-context reviewer
+(Codex, gpt-6-astra).
 This is a focused source-statement fidelity review, not a proof audit, a claim
 tier review, or a grading decision.
 
@@ -31,7 +32,7 @@ review's subject. All paths in the following table are below
 
 The exact snapshots are retained at the manifest's `input/subject/` paths under
 this review's durable home:
-`collatz/library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/`.
+`collatz/library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/`.
 The manifest also identifies the frozen supporting consumer indices by path.
 For source reconstruction, use the primary PDF at its canonical home; a second
 copy at the manifest's original staging path is unnecessary. Consumer comparisons
@@ -93,12 +94,12 @@ crops were also made for Definition 1.10, Theorem 1.11, and equation (6).
 Author images and author page notes were not used. The sheet/page mapping and
 reproduction instructions are retained in `SOURCE_MAP.md`.
 
-No author handoff, live Radio or inbox, session history, other worktree, sibling
-review, or excluded private context was read. No mathematical steering was
-received before this verdict. There was no delegation, source acquisition,
-network access, Fractal operation, repository-wide search or gate, commit, or
-push. This is an account of the reviewer's actual exposure, not a claim to have
-independently inspected campaign wiring or provider configuration.
+No author handoff, message channel, other worktree, sibling review, or excluded
+private context was read. No mathematical steering was received before this
+verdict. There was no delegation, source acquisition, network access,
+repository-wide search or gate, commit, or push. This is an account of the
+reviewer's actual exposure, not a claim to have independently inspected the
+isolation wiring or provider configuration.
 
 ## Source comparison
 

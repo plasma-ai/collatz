@@ -22,6 +22,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/wu_2000_linear_independence_thesis/wu_2000_linear_independence_thesis.pdf|wu_2000_linear_independence_thesis.pdf]] is the canonical source.
 
+Held as
+[wu_2000_linear_independence_thesis.pdf](wu_2000_linear_independence_thesis.pdf):
+2,634,997 bytes, SHA-256
+`b4d6d392f9a71a33053c29aed57d884b41639ee9779d12279eb3268479f8f2c4`.
+
 ## Digest and reading status
 
 Qiang Wu, *Mesure d'indépendance linéaire de logarithmes et diamètre

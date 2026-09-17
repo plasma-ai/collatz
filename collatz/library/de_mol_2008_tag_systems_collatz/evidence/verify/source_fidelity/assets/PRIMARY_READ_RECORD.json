@@ -1,7 +1,7 @@
 {
-  "kind": "F2_DM_PRIMARY_READ_RECORD",
+  "kind": "PRIMARY_READ_RECORD",
   "delivery_status": "COMPLETE_WITH_FINDINGS",
-  "reviewer": "fresh Codex surveyor, main.f2_dm_source_fidelity_v2, selected gpt-6-astra/max",
+  "reviewer": "an isolated fresh-context reviewer (Codex, gpt-6-astra)",
   "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
   "primary": {
@@ -85,8 +85,8 @@
         "L04",
         "C02"
       ],
-      "image": "artifacts/primary/page_01.png",
-      "text_aid": "artifacts/primary/page_01.txt",
+      "image": null,
+      "text_aid": null,
       "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
     },
     {
@@ -128,8 +128,8 @@
         "I14",
         "C06"
       ],
-      "image": "artifacts/primary/page_02.png",
-      "text_aid": "artifacts/primary/page_02.txt",
+      "image": null,
+      "text_aid": null,
       "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
     },
     {
@@ -160,8 +160,8 @@
         "I09",
         "C05"
       ],
-      "image": "artifacts/primary/page_05.png",
-      "text_aid": "artifacts/primary/page_05.txt",
+      "image": null,
+      "text_aid": null,
       "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
     },
     {
@@ -192,8 +192,8 @@
         "I09",
         "C05"
       ],
-      "image": "artifacts/primary/page_06.png",
-      "text_aid": "artifacts/primary/page_06.txt",
+      "image": null,
+      "text_aid": null,
       "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
     },
     {
@@ -253,8 +253,8 @@
         "C03",
         "C05"
       ],
-      "image": "artifacts/primary/page_07.png",
-      "text_aid": "artifacts/primary/page_07.txt",
+      "image": null,
+      "text_aid": null,
       "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
     },
     {
@@ -301,8 +301,8 @@
         "C05",
         "C06"
       ],
-      "image": "artifacts/primary/page_08.png",
-      "text_aid": "artifacts/primary/page_08.txt",
+      "image": null,
+      "text_aid": null,
       "comparison_basis": "Own rendered image controls notation, subscripts, primes, layout and page label; own text aid supports wording. No proof, example or operational calculation checked."
     }
   ],
@@ -310,7 +310,7 @@
     "renderer": "pdftoppm, Poppler 26.07.0",
     "extractor": "pdftotext, Poppler 26.07.0",
     "metadata": "pdfinfo, Poppler 26.07.0",
-    "display": "functions.exec calling tools.view_image with default high detail, then image(data URL), in page pairs [1,2], [5,6], [7,8]",
+    "display": "image viewer at default high detail, in page pairs [1,2], [5,6], [7,8]",
     "text_display": "cat of own selected-page text files only",
     "account_display": "nl -ba on full frozen S and T files; cat of exact raw consumer excerpt",
     "orchestration": "Python standard-library subprocess invoked the selected Poppler programs separately for each explicit allowed page; no separate extraction/rendering helper file, OCR or alternate primary was used"
@@ -537,63 +537,10 @@
     }
   ],
   "command_provenance": "artifacts/PRIMARY_COMMANDS.json is the portable edition of the actual selected-page commands. Only paths/tool locations were rebased; parameters and scientific scope are unchanged. RETENTION.json records the path changes; retention_edition below discloses the identity members this edition dropped and where the reviewed PDF now lives.",
-  "own_primary_artifacts": [
-    {
-      "path": "artifacts/primary/pdfinfo.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_01.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_01.png",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_02.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_02.png",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_05.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_05.png",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_06.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_06.png",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_07.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_07.png",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_08.txt",
-      "regular_file": true
-    },
-    {
-      "path": "artifacts/primary/page_08.png",
-      "regular_file": true
-    }
-  ],
+  "own_primary_artifacts": [],
   "source_markdown_read": {
-    "S": "entire 4255-byte frozen source card, lines 1-83",
-    "T": "entire 9310-byte frozen theorem account, lines 1-180",
+    "S": "entire frozen source card, lines 1-83",
+    "T": "entire frozen theorem account, lines 1-180",
     "treatment": "Reviewed authored artifact; exposition and reading labels were not used as evidence of mathematical truth or historical verification."
   },
   "consumer_read": {

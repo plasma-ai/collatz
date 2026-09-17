@@ -24,6 +24,11 @@ word structures, with the explicit signatures and parameter conventions.
 
 [[library/hieronymi_2021_decidability_sturmian_words/hieronymi_2021_decidability_sturmian_words.pdf|hieronymi_2021_decidability_sturmian_words.pdf]] is the canonical source.
 
+Held as
+[hieronymi_2021_decidability_sturmian_words.pdf](hieronymi_2021_decidability_sturmian_words.pdf):
+600,286 bytes, SHA-256
+`20aa73e84524bb77651b869ada598cc10db649447ba1f30b8d804bf132a7d316`.
+
 ## Digest and reading status
 
 Philipp Hieronymi, Dun Ma, Reed Oei, Luke Schaeffer, Chris Schulz, and Jeffrey

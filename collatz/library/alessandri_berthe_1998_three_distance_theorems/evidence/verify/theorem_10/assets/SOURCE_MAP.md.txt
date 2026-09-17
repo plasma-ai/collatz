@@ -8,24 +8,24 @@ certification, or a tier. All Git inputs are pinned to
 
 ## Input identities and reconstruction
 
-All entries below were obtained by selected-path Git archive; whole lengths,
-SHA-256, Git blob SHA-1 and mode were checked before reading. Every mode is
-`100644`. Exact permitted full files are at `keeper_inputs/git/<source path>`.
+All entries below were obtained by selected-path Git archive at the pinned
+commit and checked against the manifest before reading. Exact permitted full
+files were delivered at `keeper_inputs/git/<source path>`.
 Restricted whole consumer/holding files were used only as opaque bytes in
 memory; they are not persisted. Their labeled slices are listed below.
 
-| Repository source path | Whole bytes | Git blob SHA-1 | Actual reading |
-| --- | ---: | --- | --- |
-| `collatz/library/alessandri_berthe_1998_three_distance_theorems/_index.md` | 5966 | `2a137a41392286db16a910ae75c24bdcf7abbe0d` | Whole source card, including inherited/historical/context prose; only commissioned source-facing clauses assessed |
-| `collatz/library/alessandri_berthe_1998_three_distance_theorems/theorem_10.md` | 11032 | `49fc3286d2821080e67f2aaa882c901656f43bf1` | Whole source card, including inherited/historical/context prose; only commissioned source-facing clauses assessed |
-| `collatz/library/alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf` | 245863 | `128a3c169da50a7f5881213956d0dad5cec70b3e` | Whole bytes hashed; only eight pages rendered/displayed/read as detailed below |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 11298 | `79024afec09b4a531d538eea80a8112a9f2877b8` | Only five named slices read; whole-file content otherwise opaque |
-| `collatz/library/_index.md` | 72302 | `0d4c19e8a1889d322b92ea36fc51cb01d19be2f5` | Only holding body lines 971–1014 read, in full; navigation excluded |
+| Repository source path | Actual reading |
+| --- | --- |
+| `collatz/library/alessandri_berthe_1998_three_distance_theorems/_index.md` | Whole source card, including inherited/historical/context prose; only commissioned source-facing clauses assessed |
+| `collatz/library/alessandri_berthe_1998_three_distance_theorems/theorem_10.md` | Whole source card, including inherited/historical/context prose; only commissioned source-facing clauses assessed |
+| `collatz/library/alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf` | Only eight pages rendered/displayed/read as detailed below |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | Only five named slices read; whole-file content otherwise opaque |
+| `collatz/library/_index.md` | Only holding body lines 971–1014 read, in full; navigation excluded |
 
 The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md,
 campaign/AGENTS.md and campaign/guides/verification.md were read in full as
-frozen operating text with no links followed; the root AGENTS.md was
-harness-supplied and its frozen file bytes verified opaquely.
+frozen operating text with no links followed; the root AGENTS.md was read as
+supplied and its frozen file checked opaquely.
 
 ## Authorized consumer bytes
 
@@ -34,15 +34,15 @@ Bounds are zero-based, end-exclusive; LF bytes are preserved. Each listed
 slice was displayed and read separately. The aggregate repeats its three
 constituent partitions; it does not grant assessment of the surrounding prose.
 
-| Label | Byte bounds | Bytes | Located lines | Assessment scope |
-| --- | --- | ---: | --- | --- |
-| `consumer_context_130_145` | `[7094,8261)` | 1167 | 130–145 | Context only; no mathematical/application verdict |
-| `source_qualification_only` | `[7334,7710)` | 376 | 134–138 | C19: entire 376-byte fragment only |
-| `prior_context_130_133` | `[7094,7334)` | 240 | 130–133 | Context only; no mathematical/application verdict |
-| `following_context_through_145` | `[7710,8261)` | 551 | 138–145 | Context only; no mathematical/application verdict |
-| `setting_context_47_57` | `[2529,3181)` | 652 | 47–57 | Context only; no mathematical/application verdict |
+| Label | Byte bounds | Located lines | Assessment scope |
+| --- | --- | --- | --- |
+| `consumer_context_130_145` | `[7094,8261)` | 130–145 | Context only; no mathematical/application verdict |
+| `source_qualification_only` | `[7334,7710)` | 134–138 | C19: entire fragment only |
+| `prior_context_130_133` | `[7094,7334)` | 130–133 | Context only; no mathematical/application verdict |
+| `following_context_through_145` | `[7710,8261)` | 138–145 | Context only; no mathematical/application verdict |
+| `setting_context_47_57` | `[2529,3181)` | 47–57 | Context only; no mathematical/application verdict |
 
-Each slice is retained at `keeper_inputs/excerpts/consumer/<label>.md`.
+Each slice was delivered at `keeper_inputs/excerpts/consumer/<label>.md`.
 The assessed fragment ends after `attribution.` inside line 138; the following
 space, `The`, and newline remain context. The three adjacent partitions
 reconstruct the aggregate exactly. The setting remains separate. No excluded
@@ -52,11 +52,11 @@ completed, and no Kesten/old-2n/setting truth was adjudicated.
 ## Holding-policy body
 
 `collatz/library/_index.md`: label `holding_policy_body_971_1014`, inclusive
-lines 971–1014, bytes `[69700,72302)`, 2602 bytes.
-Stored at `keeper_inputs/excerpts/holding_policy_body_971_1014.md`.
+lines 971–1014, bytes `[69700,72302)`.
+Delivered at `keeper_inputs/excerpts/holding_policy_body_971_1014.md`.
 The actual final exact `***` separator is on line 970, checked mechanically.
 The body was read in full for operating policy only. No generated navigation
-was read. Its source whole-file identity is in the input table.
+was read. Its source path is in the input table.
 
 ## Primary: rendered, displayed, read, and assessed
 
@@ -66,22 +66,22 @@ reproduction. Only the initial images were displayed, each as a complete
 1224×1584 image without a crop. All visible text was read. No OCR or PDF text
 extraction ran. No page outside this set, especially 25 or 30, was displayed,
 rendered, or semantically read. The renderer loaded only the selected pages.
-The source PDF is the verified canonical bytes in the input table.
+The source PDF is the held PDF named in the input table.
 
 Renderer: `PyMuPDF 1.28.2`; scale 2 (144 dpi), RGB, no alpha.
 The initial and reproduced PNGs compare byte-for-byte equal; render identity
 alone is not a reading or assessment record.
 
-| File page / zero-based index | Printed page | Image | Bytes | Displayed region |
-| --- | ---: | --- | ---: | --- |
-| 1 / 0 | 1 | `page_001.png` | 181774 | Entire image |
-| 5 / 4 | 5 | `page_005.png` | 220914 | Entire image |
-| 6 / 5 | 6 | `page_006.png` | 218075 | Entire image |
-| 7 / 6 | 7 | `page_007.png` | 203138 | Entire image |
-| 8 / 7 | 8 | `page_008.png` | 229548 | Entire image |
-| 14 / 13 | 14 | `page_014.png` | 190015 | Entire image |
-| 15 / 14 | 15 | `page_015.png` | 191239 | Entire image |
-| 16 / 15 | 16 | `page_016.png` | 162285 | Entire image |
+| File page / zero-based index | Printed page | Image | Displayed region |
+| --- | ---: | --- | --- |
+| 1 / 0 | 1 | `page_001.png` | Entire image |
+| 5 / 4 | 5 | `page_005.png` | Entire image |
+| 6 / 5 | 6 | `page_006.png` | Entire image |
+| 7 / 6 | 7 | `page_007.png` | Entire image |
+| 8 / 7 | 8 | `page_008.png` | Entire image |
+| 14 / 13 | 14 | `page_014.png` | Entire image |
+| 15 / 14 | 15 | `page_015.png` | Entire image |
+| 16 / 15 | 16 | `page_016.png` | Entire image |
 
 | PDF page | Actual text/items read | Assessed clauses and limits |
 | ---: | --- | --- |
@@ -138,48 +138,18 @@ results are PASS in the stated scope, with disclosures and exclusions retained.
 | C16 | theorem_10.md 149–154 | PDF 15 final paragraph; PDF 8 general-complexity paragraph | The eventual form p(n)=an+b with a≤p is printed on PDF 15. PDF 8 points to Theorem 10 and [1] and separately mentions Rote’s p(n)=2n for every n. The extraction does not promote that reference mention to a theorem about J7. |
 | C17 | theorem_10.md 185–190 | PDF 15 final sentence; PDF 8 parenthetical proof pointer | Theorem 10 is on printed/file page 16. The lead-in says the theorem is proved in [1]; PDF 8 sends the reader to [1] for the whole proof. The bibliography item, its internal location, and other versions remain uninspected. |
 | C18 | _index.md 18–20,39–40,53–64,93–99; theorem_10.md 121–132,149–154,177–181 | PDF 16 literal theorem/first remark; PDF 8 reference paragraph; subject’s explicit limitations | Scoped source-facing consequences preserve eventuality, both thresholds, and the distinction between the general theorem, separate remark, and Sturmian example. The direct binary-2n clause is only reported unlocated in the inspected packet. No global absence, binary specialization, all-length result, or consumer match is asserted by this examination. |
-| C19 | consumer source_qualification_only bytes [7334,7710), exactly 376 bytes | PDF 16 theorem; frozen source-card statement and limitation paragraphs | The eventual-affine formula with two threshold indices is accurately attributed. Claims-checked/not-proof language is the source card’s author disclosure; its historical truth is not independently reconstructed. The sentence explicitly withholds the J7 parameter/length match. Only these bytes are assessed, ending at attribution.; no following Kesten text is included. |
+| C19 | consumer source_qualification_only bytes [7334,7710) | PDF 16 theorem; frozen source-card statement and limitation paragraphs | The eventual-affine formula with two threshold indices is accurately attributed. Claims-checked/not-proof language is the source card’s author disclosure; its historical truth is not independently reconstructed. The sentence explicitly withholds the J7 parameter/length match. Only these bytes are assessed, ending at attribution.; no following Kesten text is included. |
 | C20 | _index.md location table 83–90; theorem_10.md location table 201–208 | Printed numerals and local headings/items on all eight permitted PDF pages | The selected printed/file-page locators match. Full 1–30 pagination, page-30 history, journal details, old consumer-revision history, and historical crop/reading boundaries remain outside assessment. The full actual page readings here are recorded separately. |
 
-## Deployed operating inputs
-
-The ten deployed operating files (node charter, configuration, template record,
-three step files and four skill files) were regular files, were verified against
-the deployed manifest before decoding, and were read in full. The initial
-combined display truncated part of the charter; a subsequent display of lines
-180 through its end supplied the omitted text. Their identities are separate
-from the subject pin.
-
-The charter pin and newline-exact commission match the template record; all
-32 config fields match the accepted typed profile, including the explicit
-agents-off CLI and backstop false. The three steps have no agent/model/effort
-override. WORK’s deployed frontmatter is 45 minutes; the live native timer
-reported the next timeout under the node’s ordinary limit, so the examination
-was completed within that reported remaining allowance. No timeout was widened.
-
-No `.codex/config.toml`, credentials, credential target or hash, other agent
-directory, native script, other worktree, private operator note, author material,
-or prior report was read. Operator pre-init/pre-start history was not
-independently reconstructed. No general reading links were followed, including
-approach-vetting, Lean, research, bibliography, and old-consumer links.
-
 ## Other actual reads and mechanical checks
-
-Read harness root AGENTS and rendered user charter/step; both supplied identity
-manifests; this review’s own frontier, identity/read/checkpoint records; own
-subscription tables and time/cost outputs; help for own finish, stop and time
-remaining; available-tool metadata only; renderer availability/version and its
-deprecation message. No external app or research call was made. Own generated
-report/map/helper/keeper bytes were read or compared for delivery checks.
 
 `extract_inputs.py` reproduced the permitted input bytes once.
 `render_selected.py` reproduced the eight inspected images once. Neither is a
 mathematical experiment or proof leg. No source proof, calculation, threshold
-specialization, dependency-tier read, evidence/Lean run, repository gate,
-station validator, Git commit, merge, synchronization, message, or delegated
-worker was used. Detailed runtime resource logs remain in private scratch.
+specialization, dependency-tier read, evidence/Lean run, repository gate, Git
+commit, merge, or message was used, and no part of the examination was
+delegated.
 
-The scoped source-fidelity examination is complete. The final payload is
-identified by handoff.ready.json; CLOSEOUT.json records the private residual
-inventory and owned-job closure. No further source assessment, consumer bridge,
-or tier is supplied by the mechanical delivery checks.
+The scoped source-fidelity examination is complete. No further source
+assessment, consumer bridge, or tier is supplied by the mechanical delivery
+checks.

@@ -11,8 +11,8 @@
     7,
     8
   ],
-  "report_and_map": "The reviewer's text with its SHA-256 sentences omitted under convention 9, the L03 observation cell reworded without its hash clause and the retention sentence naming the held PDF as the primary; findings, locators and verdicts unchanged. Later live source-card edits are not subjects of these examinations.",
-  "metadata_policy": "Metadata editions disclose mechanical path/tool-location changes and omit runtime-only commissioning identities. Original scientific observations, read coverage, independence attestations, input identities, source snapshots and consumer slice bytes are preserved. Reconstructing the scientific comparison needs no private branch, original manifest, launch record or session artifact.",
+  "report_and_map": "The reviewer's text with its SHA-256 sentences omitted under convention 9, the L03 observation cell reworded without its hash clause and the retention sentence naming the held PDF as the primary; findings, locators and verdicts unchanged. Later live source-card edits are not subjects of these examinations. Later, under the same convention, the reviewer line was reduced to role and model, the consumer object's blob id and byte count and the primary's byte count were omitted, the step names, subscription-table sentence and custody sentence were removed, the retention paragraph was made to say that the page views are not retained, and both files were renamed to the sibling records' names REPORT.md.txt and SOURCE_MAP.md.txt. Later still, the L03 cell's byte count of the held PDF was omitted in favor of the card's provenance line, and the commission prefix was dropped from the two JSON records' kind labels.",
+  "metadata_policy": "Metadata editions disclose mechanical path/tool-location changes and omit runtime-only commissioning identities. Original scientific observations, read coverage, independence attestations, input identities, source snapshots and consumer slice bytes are preserved. Reconstructing the scientific comparison needs no private branch, original manifest, launch record or private artifact.",
   "maintenance_changes": [
     {
       "file": "INPUT_IDENTITIES.json",
@@ -675,20 +675,70 @@
       "file": "SOURCE_MAP.md",
       "pointer": "row L03",
       "operation": "replace the independent-hash clause with the statement that the retained PDF is the commissioned primary; verdict unchanged"
+    },
+    {
+      "file": "artifacts/primary/",
+      "operation": "removed the thirteen reviewer-produced page images, text aids and pdfinfo output; they are derivatives of the held PDF, reproducible with the recorded commands, and the library cites rather than copies its sources"
+    },
+    {
+      "file": "PRIMARY_READ_RECORD.json",
+      "pointer": "/own_primary_artifacts, /page_coverage/*/image, /page_coverage/*/text_aid",
+      "operation": "own_primary_artifacts emptied and the image/text_aid members set to null because the views are not retained; the command records remain"
+    },
+    {
+      "file": "PRIMARY_READ_RECORD.json",
+      "pointer": "/reviewer, /tools/display",
+      "operation": "reviewer named by role and model only, deployment identifier removed; display tool named generically"
+    },
+    {
+      "file": "PRIMARY_READ_RECORD.json",
+      "pointer": "/source_markdown_read",
+      "operation": "omit the byte counts of the frozen source pages"
+    },
+    {
+      "file": "artifacts/PRIMARY_COMMANDS.json",
+      "pointer": "/outputs_retained",
+      "operation": "added: false; the listed outputs are the commands' output names, not retained files"
+    },
+    {
+      "file": "REPORT.md.txt",
+      "pointer": "reviewer line, frozen-subject paragraph, independence paragraph, retention paragraph, closing sentence",
+      "operation": "reviewer named by role and model only; consumer blob id and byte count and primary byte count omitted; step names, subscription-table sentence and custody sentence removed; retention paragraph says the page views are not retained"
+    },
+    {
+      "file": "REPORT.md, SOURCE_MAP.md",
+      "operation": "renamed to REPORT.md.txt and SOURCE_MAP.md.txt, the sibling records' names; contents unchanged by the rename"
+    },
+    {
+      "file": "RETENTION.json",
+      "pointer": "/metadata_policy, /omitted/0",
+      "operation": "reworded two harness words in the retention notes themselves"
+    },
+    {
+      "file": "SOURCE_MAP.md.txt",
+      "pointer": "row L03",
+      "operation": "omit the held PDF's byte count; the cell now says the byte count and independently computed digest agreed with the card's provenance line and that the held PDF on the source card is the primary; verdict unchanged"
+    },
+    {
+      "file": "PRIMARY_READ_RECORD.json, INPUT_IDENTITIES.json",
+      "pointer": "/kind",
+      "operation": "drop the commission prefix from the record-format labels; the evidence entry point does not read this member",
+      "new_value": "PRIMARY_READ_RECORD, INPUT_IDENTITIES"
     }
   ],
   "omitted": [
-    "Launch/process/usage records, operating manifests, inboxes, private session artifacts and original input-manifest scaffolding.",
-    "Whole consumer object; only its opaque Git identity and the exact assessed slice are retained."
+    "Launch/process/usage records, operating manifests, message stores, private artifacts and original input-manifest scaffolding.",
+    "Whole consumer object; only its opaque Git identity and the exact assessed slice are retained.",
+    "Reviewer-produced page images and text aids of the held PDF (formerly artifacts/primary/); the examination read the held PDF on the source card at the recorded revision, and the commands that produced these views (pages and resolution) remain in PRIMARY_READ_RECORD.json and artifacts/PRIMARY_COMMANDS.json."
   ],
   "files": [
     {
-      "path": "REPORT.md",
-      "standing": "independent focused review; reviewer's text with digest sentences omitted"
+      "path": "REPORT.md.txt",
+      "standing": "independent focused review; reviewer's text with digest sentences, byte counts and blob ids of repository files, deployment identifiers and operating-context sentences omitted"
     },
     {
-      "path": "SOURCE_MAP.md",
-      "standing": "independent focused review; reviewer's text with digest sentences omitted"
+      "path": "SOURCE_MAP.md.txt",
+      "standing": "independent focused review; reviewer's text with digest sentences, byte counts and blob ids of repository files, deployment identifiers and operating-context sentences omitted"
     },
     {
       "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
@@ -701,58 +751,6 @@
     {
       "path": "artifacts/inputs/consumer_excerpt.txt",
       "standing": "exact examined consumer slice; whole object deliberately omitted"
-    },
-    {
-      "path": "artifacts/primary/pdfinfo.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_01.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_01.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_02.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_02.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_05.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_05.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_06.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_06.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_07.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_07.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_08.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
-    },
-    {
-      "path": "artifacts/primary/page_08.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "INPUT_IDENTITIES.json",

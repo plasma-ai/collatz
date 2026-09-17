@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Adamczewski–Bugeaud: algebraic digit complexity
 
 [[library/_index|..]]
 
-[[library/adamczewski_bugeaud_2007_digit_complexity/source.pdf|source.pdf]]: ...
+[[library/adamczewski_bugeaud_2007_digit_complexity/adamczewski_bugeaud_2007_digit_complexity.pdf|adamczewski_bugeaud_2007_digit_complexity.pdf]]: ...
 
 [[library/adamczewski_bugeaud_2007_digit_complexity/theorem_1b|theorem_1b]]: Irrational algebraic p-adic numbers have superlinear block complexity in their actual Hensel digits.
 
@@ -25,7 +25,8 @@ I. Expansions in integer bases*, Annals of Mathematics **165** (2007),
 The version read is the [author-hosted published PDF](https://adamczewski.perso.math.cnrs.fr/ComplexityI.pdf),
 with journal pagination, rather than arXiv:math/0511674v1. No explicit
 redistribution license was established for this copy. Held as
-[source.pdf](source.pdf): 374,668 bytes, SHA-256
+[adamczewski_bugeaud_2007_digit_complexity.pdf](adamczewski_bugeaud_2007_digit_complexity.pdf):
+374,668 bytes, SHA-256
 `42a33c6188f935cf0f9fe4f1f36ba08ffe68b9c3874a1f6196026557ae8a4b65`.
 
 **Read status: claims checked** for Theorem 1B, printed p. 561, and the

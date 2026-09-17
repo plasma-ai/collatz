@@ -1,7 +1,6 @@
 {
   "kind": "F2_RJ_PRIMARY_READ_RECORD",
-  "stage": "WORK_COMPLETE",
-  "reviewer_node": "main.f2_rj_source_fidelity_v2",
+  "reviewer": "an isolated fresh-context reviewer (Codex, gpt-6-astra)",
   "subject_commit": "6655b1716df715c0c7e36b51b1c4d3f763bec682",
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
   "primary": {
@@ -130,201 +129,7 @@
     }
   ],
   "consumer_excerpt_actually_read": true,
-  "own_primary_artifacts": [
-    {
-      "path": "artifacts/primary_views/page_1.png",
-      "file_page_1_based": 1,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_1.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_1.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_1.txt",
-      "file_page_1_based": 1,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_1.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_1.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_2.png",
-      "file_page_1_based": 2,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_2.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_2.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_2.txt",
-      "file_page_1_based": 2,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_2.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_2.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_3.png",
-      "file_page_1_based": 3,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_3.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_3.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_3.txt",
-      "file_page_1_based": 3,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_3.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_3.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_4.png",
-      "file_page_1_based": 4,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_4.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_4.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_4.txt",
-      "file_page_1_based": 4,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_4.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_4.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_5.png",
-      "file_page_1_based": 5,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_5.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_5.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_5.txt",
-      "file_page_1_based": 5,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_5.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_5.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_10.png",
-      "file_page_1_based": 10,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_10.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_10.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_10.txt",
-      "file_page_1_based": 10,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_10.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_10.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_11.png",
-      "file_page_1_based": 11,
-      "kind": "full page render",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_11.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_11.png",
-        "detail": "original"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_11.txt",
-      "file_page_1_based": 11,
-      "kind": "full selected-page text aid",
-      "displayed": true,
-      "display_tool": "exec_command cat",
-      "note": "No other PDF page was decoded by this command.",
-      "working_path": "artifacts/primary_views/page_11.txt",
-      "actual_display_arguments": {
-        "cmd": "cat artifacts/primary_views/page_11.txt"
-      }
-    },
-    {
-      "path": "artifacts/primary_views/page_5_measure_class_detail.png",
-      "file_page_1_based": 5,
-      "kind": "own renderer crop of permitted page",
-      "displayed": true,
-      "display_tool": "view_image detail=original",
-      "crop_at_dpi_400": {
-        "x": 200,
-        "y": 2150,
-        "width": 2200,
-        "height": 650
-      },
-      "working_path": "artifacts/primary_views/page_5_measure_class_detail.png",
-      "actual_display_arguments": {
-        "path": "artifacts/primary_views/page_5_measure_class_detail.png",
-        "detail": "original"
-      }
-    }
-  ],
+  "own_primary_artifacts": [],
   "comparisons": [
     {
       "row_id": "A01",
@@ -1061,7 +866,7 @@
       "stderr_first_line": "pdfinfo version 26.07.0"
     }
   ],
-  "exposure_note": "Only the three frozen account pages, the 779-byte consumer slice, and own images/text aids for file pages 1,2,3,4,5,10,11 were scientifically read. No other primary page or edition, author image/text aid, linked research/proof, prior review, inbox, peer, external source or mathematical evidence program was accessed. Incidental permitted source proofs were encountered as text, without checking, reproducing or extending their arguments.",
+  "exposure_note": "Only the three frozen account pages, the 779-byte consumer slice, and own images/text aids for file pages 1,2,3,4,5,10,11 were scientifically read. No other primary page or edition, author image/text aid, linked research/proof, prior review, message channel, peer, external source or mathematical evidence program was accessed. Incidental permitted source proofs were encountered as text, without checking, reproducing or extending their arguments.",
   "limits": [
     "Text extraction loses hats, subscripts and displayed formulas; the primary images supplied the decisive symbol comparisons.",
     "The printed projection display and Corollary 4.10 retain notation ambiguities; no repair or erratum was checked.",
@@ -1411,7 +1216,7 @@
   "completion_status": "All required literal comparisons completed; interpretation classifications remain limited as recorded.",
   "retention_edition": {
     "kind": "portable scientific metadata edition",
-    "maintenance": "Digest and byte-count members omitted; the subject is identified by its revision and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path; render commands rebased from the working copy to the held PDF.",
+    "maintenance": "Digest and byte-count members omitted; the subject is identified by its revision and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path; render commands rebased from the working copy to the held PDF; the reviewer's node name and the delivery-stage marker are replaced by the reviewer's role and model; the reviewer's page renders and text aids formerly listed under own_primary_artifacts are not retained, and the page-limited commands in primary_commands_actually_used reproduce them from the held PDF; the exposure note's harness word for the unread message channel is replaced by 'message channel'.",
     "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
   }
 }

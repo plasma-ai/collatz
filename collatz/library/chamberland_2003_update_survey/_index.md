@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/chamberland_2003_update_survey/chamberland_2003_update_survey.pdf|chamberland_2003_update_survey.pdf]] is the canonical source.
 
+Held as
+[chamberland_2003_update_survey.pdf](chamberland_2003_update_survey.pdf):
+250,580 bytes, SHA-256
+`cb5164aba0f0b2a5341a1d1def22d237b02b7bfc0a8aee8754839e96064a0bc7`.
+
 ## Digest and reading status
 
 Marc Chamberland, *An Update on the 3x+1 Problem*, 2003 (author's

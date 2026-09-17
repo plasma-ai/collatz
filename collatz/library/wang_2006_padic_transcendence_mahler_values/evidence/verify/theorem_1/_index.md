@@ -26,9 +26,11 @@ The [original report](assets/REPORT.md.txt) identifies the omitted
 express requirement that rho be an integer; the lower bound alone was recorded.
 The [original source map](assets/SOURCE_MAP.md.txt) records every exact input
 and reading location. Both are the reviewer's documents, findings theirs; their
-per-file digests, the keeper-derivative and deployed operating-file inventories,
-the delivery-marker sentence and the reviewer's deployment identifier were
-taken out under convention 9. Other
+per-file digests, byte counts and Git blob identifiers, the keeper-derivative
+and deployed operating-file inventories, the delivery-marker, configuration,
+subscription-table and lifecycle sentences, the station template reference and
+the reviewer's deployment identifier were taken out under convention 9; the
+reviewer is named by role and model. Other
 selected clauses and the narrow Wang/Theorem 1 attribution survived that
 review's transcription attacks.
 These are the original reviewer's findings, not a theorem disproof, application
@@ -57,20 +59,17 @@ history, so the reviewed bytes are read from it directly:
 The reviewer also read holding-policy lines 970–1013 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The source map's file table names those pages by path alongside
-the mathematical inputs; the deployed operating-environment files are named in
-prose as isolation facts and omitted from that table because they are not
-mathematical inputs. The report describes the return the reviewer delivered
-(its readiness marker, keeper inputs, page renders and text aids, manifests and
+the mathematical inputs; the deployed operating-environment files were not
+mathematical inputs and are not named. The report describes the return the
+reviewer delivered (its keeper inputs, page renders and text aids, manifest and
 reconstruction helper); that return is not kept, and the cited revision and the
 held PDF are what identify its subject.
 
 ## Reported reading and limitations
 
 The reviewer reports an independent context without authorship, collaboration,
-prior assessment or author-private inputs. Empty own subscriptions and input
-identity checks are reported observations, not a filing certificate of historical
-isolation. No independently expected operating-manifest digest was supplied to
-that reviewer; it reports checking each listed deployed file individually.
+prior assessment or author-private inputs. Input identity checks are reported
+observations, not a filing certificate of historical isolation.
 
 The reviewer reports rendering and reading all PDF pages 1–3, with matching
 page-bounded text aids. Assessment stayed on the selected statement and its

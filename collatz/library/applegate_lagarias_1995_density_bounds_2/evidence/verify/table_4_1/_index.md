@@ -91,18 +91,24 @@ are authoritative; covering line numbers never enlarge a partial slice.
 
 ## Preserved records
 
-The examiner's [report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) are its own documents; every comparison
-row, slice boundary, read-scope statement and finding is the examiner's. The
-source map's input inventory lists the mathematical inputs only; the
-operating-environment files the examiner could read (repository instructions,
-wiki conventions, campaign guides and the deployed node files) are named in
-prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs. Per-file SHA-256 columns and hash sentences and the
-reviewer's deployment identifier were taken out of both documents under
-convention 9; the subject revision, paths, read scopes, findings and PASS
-verdict are unchanged. The reviewed source pages are preserved under
-`assets/subject/` as described above.
+The examiner's [report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) are its own documents; every comparison row,
+slice boundary, read-scope statement and finding is the examiner's. The source
+map's input inventory lists the mathematical inputs by path and reading depth;
+the repository pages the examiner read as operating context (README, wiki
+conventions and campaign guides at the subject revision) are named in prose as
+isolation facts and omitted from the inventory because they are not mathematical
+inputs. Under convention 9 the following were taken out of both documents:
+per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
+repository files, manifests and slices; the reviewer's deployment identifiers,
+so that the reviewer is named by role and model only; the inventory of the
+reviewer's own deployment files; and the passages recording the reviewer's
+operating context and delivery state, which `wiki/verification.md` excludes from
+the durable record. The sentences that described the delivered input copies,
+page images, helpers and records as retained were put in the past tense, so that
+they describe the original return. The subject revision, paths, read scopes,
+slice boundaries, comparisons, findings and PASS verdict are unchanged. The
+reviewed source pages are preserved under `assets/subject/` as described above.
 
 The examiner's six page images, numeric aid, identity manifests, helper
 sources and delivery records from the original return are not retained. The

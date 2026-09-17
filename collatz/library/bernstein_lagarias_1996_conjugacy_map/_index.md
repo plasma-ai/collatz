@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bernstein_lagarias_1996_conjugacy_map/bernstein_lagarias_1996_conjugacy_map.pdf|bernstein_lagarias_1996_conjugacy_map.pdf]] is the canonical source.
 
+Held as
+[bernstein_lagarias_1996_conjugacy_map.pdf](bernstein_lagarias_1996_conjugacy_map.pdf):
+329,231 bytes, SHA-256
+`13b45ce8f71e107a60a5c2193ba6b781c753ffc701953d19f0dc440da934a525`.
+
 ## Digest and reading status
 
 Daniel J. Bernstein and Jeffrey C. Lagarias, *The 3x+1 conjugacy map*,

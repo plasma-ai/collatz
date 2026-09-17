@@ -2,42 +2,30 @@
 
 Frozen subject: `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. This map separates byte handling from semantic reading and source assessment. The commissioned substantive reading and fidelity comparisons are complete. REPORT.md records a focused PASS; no proof warrant follows from a matched hash, render, or contextual reading.
 
-## Input manifest identities
-
-Both manifest files (`inputs/INPUT_MANIFEST.json` and `inputs/OPERATING_INPUTS.json`) were read in full. Copies in this package have identical bytes to the commissioned originals.
-
 ## Git subject and primary identities
 
-Every row below is at the full frozen commit; all Git modes are `100644`. Full hashes for excerpt-only inputs were checked mechanically without displaying excluded text.
+Every path below is at the full frozen commit. Whole-file identities for excerpt-only inputs were checked mechanically without displaying excluded text.
 
-| Repository-relative source path | Bytes | Git blob SHA-1 |
-| --- | ---: | --- |
-| `collatz/library/korec_1994_density_estimate/_index.md` | 3654 | `3c03dbc8730ff2538d235da27fff2d9df77a3389` |
-| `collatz/library/korec_1994_density_estimate/theorem_1.md` | 4756 | `9b7a86456cb1003c77c8313d1875cf8fe7844312` |
-| `collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf` | 383521 | `ac0b2010b2c5e80efe0434de9f1bb82765ca976d` |
-| `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` | 9457 | `2f9add440054f0af43b0f338937fd5eba3dfd0d2` |
-| `collatz/library/reading_routes.md` | 14338 | `cd0662d92dc767d4c81bbab85504c58e76e4f7fa` |
+- `collatz/library/korec_1994_density_estimate/_index.md`
+- `collatz/library/korec_1994_density_estimate/theorem_1.md`
+- `collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf`
+- `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md`
+- `collatz/library/reading_routes.md`
 
 ## Operating Git identities
 
-Operating inputs are separate from subject inputs. The seven operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided AGENTS.md and collatz/library/_index.md, of which only source lines 973–1016 were read) matched their frozen Git counterparts before content reads and were read as frozen operating text.
+Operating inputs are separate from subject inputs. The seven operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the AGENTS.md as supplied and collatz/library/_index.md, of which only source lines 973–1016 were read) matched their frozen Git counterparts before content reads and were read as frozen operating text.
 
 ## Exact retained excerpt bytes
 
 Ranges are inclusive original source lines. Excerpts use byte-preserving `b"".join(data.splitlines(keepends=True)[first-1:last])`. No disjoint ranges were concatenated. The whole-file metadata appears in the tables above.
 
-| Source path | Lines | Extracted bytes | Actual read and verdict boundary |
-| --- | --- | ---: | --- |
-| `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` | 90–111 | 1537 | Read only this retained excerpt in WORK; only its commissioned Korec clauses were assessed, other included clauses remained context. |
-| `collatz/library/reading_routes.md` | 21–30 | 652 | Read only this retained excerpt in WORK; only its commissioned Korec clauses were assessed, other included clauses remained context. |
+| Source path | Lines | Actual read and verdict boundary |
+| --- | --- | --- |
+| `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` | 90–111 | Read only this retained excerpt; only its commissioned Korec clauses were assessed, other included clauses remained context. |
+| `collatz/library/reading_routes.md` | 21–30 | Read only this retained excerpt; only its commissioned Korec clauses were assessed, other included clauses remained context. |
 
-In `inputs/frozen/`, full inputs retain their repository-relative names. Each excerpt is retained under its source name plus `.lines-FIRST-LAST.txt`; there is no persisted full copy of an excerpt-only input.
-
-## Deployed operating identities and exposure
-
-These are accepted deployed bytes, separate from the subject Git commit. Every one of the ten deployed operating documents (node charter, configuration, template record, three step files and four skill files) was read in full from a verified copy beneath this examination’s own scratch `deployed/` directory. No other native file is implicitly permitted.
-
-The initial combined charter output was briefly truncated in its final section; that final section was separately displayed to complete the read. The native documents contain examples and links that were read only as operating text; none expanded the commissioned authority. The accepted hidden `.codex` settings and credential surfaces were not inspected.
+In the original return's `inputs/frozen/`, full inputs kept their repository-relative names. Each excerpt was kept under its source name plus `.lines-FIRST-LAST.txt`; there was no persisted full copy of an excerpt-only input.
 
 ## Subject semantic read register
 
@@ -54,18 +42,18 @@ REPORT.md provides the clause-by-clause attack/comparison register. Metadata tim
 
 ## Primary rendering, display and context register
 
-All six selected pages were rendered independently by this reviewer using Poppler pdftoppm 26.07.0, `-f 1 -l 6 -r 144 -png`. All six 953 × 1350 PNGs were displayed at original detail in two groups (PDF 1–3 and PDF 4–6); no crop or text/OCR extraction was made. Whole PDF bytes were hashed, and the six-page total was checked mechanically with bounded pdfinfo metadata. No other page exists in this held copy and none was displayed.
+All six selected pages were rendered independently by this reviewer using Poppler pdftoppm 26.07.0, `-f 1 -l 6 -r 144 -png`. All six 953 × 1350 PNGs were displayed at original detail in two groups (PDF 1–3 and PDF 4–6); no crop or text/OCR extraction was made. The six-page total was checked mechanically with bounded pdfinfo metadata. No other page exists in this held copy and none was displayed.
 
 Each full-page display exposed all page content. Prose was read as context, nonselected proof/example displays were context-scanned, and only the named selected clauses/locations were assessed. This does not assert transcription or independent validation of every proof/example formula.
 
-| PDF page / printed page | Actual retained image | Bytes |
-| --- | --- | ---: |
-| 1 / cover | `renders/pdf-1.png` | 91666 |
-| 2 / 85 | `renders/pdf-2.png` | 177846 |
-| 3 / 86 | `renders/pdf-3.png` | 167103 |
-| 4 / 87 | `renders/pdf-4.png` | 152823 |
-| 5 / 88 | `renders/pdf-5.png` | 140497 |
-| 6 / 89 | `renders/pdf-6.png` | 160763 |
+| PDF page / printed page | Image (original return) |
+| --- | --- |
+| 1 / cover | `renders/pdf-1.png` |
+| 2 / 85 | `renders/pdf-2.png` |
+| 3 / 86 | `renders/pdf-3.png` |
+| 4 / 87 | `renders/pdf-4.png` |
+| 5 / 88 | `renders/pdf-5.png` |
+| 6 / 89 | `renders/pdf-6.png` |
 
 | PDF page | Actual context exposure/read | Semantically assessed | Explicitly unassessed |
 | --- | --- | --- | --- |
@@ -80,16 +68,14 @@ All necessary selected definition/statement text was readable and closed on prin
 
 ## Other actual exposures and mechanical checks
 
-- User commission/current steps and harness root AGENTS/skill catalog were read. All required native operating documents and the five full frozen operating pages plus the holding-policy excerpt were read as recorded above. Their incidental mathematical examples and links were not assessed or followed. No optional additional operating page was opened.
+- The commission and root AGENTS were read. The five full frozen operating pages plus the holding-policy excerpt were read as recorded above. Their incidental mathematical examples and links were not assessed or followed. No optional additional operating page was opened.
 - Named Git metadata, selected-path archive bytes, allowed whole-file hashes and exact excerpt extraction were processed. No repository-wide content search, history traversal, other worktree read or broad process listing occurred.
-- Required native help read: own radio subs, time remaining, cost remaining, finish and stop. Own first post-start, PREPARE-close, WORK-entry, WORK-close, COMMIT-entry and COMMIT-prepublication subscription outputs were empty; no inbox, feed, activity, other-job record or message channel was opened.
-- Own resource outputs and clock readings were consulted. STOP was checked for existence or symlink only; no marker content was read. All allowance snapshots and command logs remain in private scratch.
 - `shutil.which` inspected availability of pdftoppm/pdftotext/mutool. Only pdftoppm rendering/version and bounded pdfinfo page-count metadata were executed; pdftotext, mutool and OCR were not executed.
-- Own manifests/copies, frontier, identity/extraction records, command snapshots, report/map/helper and renderer records were read or mechanically processed. The successful reconstruction helper created a second selected-input extraction; all initial, reproduced and delivered input hashes matched. A transient PREPARE closeout-command quoting error failed before execution and was corrected.
-- No web, outside primary/edition/erratum, external research, author message, delegated worker, source/consumer proof verification, mathematical evidence, trajectory experiment, new constant, Lean, project gate or source repair occurred. No known excluded-content exposure or identity drift is recorded. During COMMIT, only own continuation, report/map, keeper/operating byte identities, own resource/subscription outputs and delivery metadata were read; no new substantive source exposure occurred.
+- Own manifest copies, identity/extraction records, report/map/helper and renderer records were read or mechanically processed. The successful reconstruction helper created a second selected-input extraction; all initial, reproduced and delivered inputs matched. A transient closeout-command quoting error failed before execution and was corrected.
+- No web, outside primary/edition/erratum, external research, author message, delegation, source/consumer proof verification, mathematical evidence, trajectory experiment, new constant, Lean, project gate or source repair occurred. No known excluded-content exposure or identity drift is recorded.
 
 ## Reproduction, assessed decision and delivery limits
 
-Use `reconstruct_inputs.py` and the retained input manifest as described in REPORT.md to rebuild the selected Git inputs from an ordinary clone containing the full pin. Full/excerpt keeper bytes are included. The helper fails on wrong manifest, Git identity, file length/hash or excerpt length/hash; success establishes byte identity only. Use the report’s bounded pdftoppm command to reproduce pages 1–6. `renders/RENDER_MANIFEST.json` records the actual image identities and separate reading/assessment scopes.
+Use `reconstruct_inputs.py` and the input manifest as described in REPORT.md to rebuild the selected Git inputs from an ordinary clone containing the full pin. Full/excerpt keeper bytes were included in the original return. The helper fails on wrong manifest, Git identity, file length/hash or excerpt length/hash; success establishes byte identity only. Use the report’s bounded pdftoppm command to reproduce pages 1–6. `renders/RENDER_MANIFEST.json` in the original return recorded the actual image identities and separate reading/assessment scopes.
 
-REPORT.md records PASS for the selected source-statement fidelity comparisons and elementary conventions. No proof, mathematical truth, historical-author-activity certification, actual consumer-dependency audit or tier follows. The commissioned coverage is complete. Final checks and the atomic handoff.ready.json publication identify the frozen 24-file package and record residual private files plus owned-job closure. The authorized own lifecycle finish follows publication; it adds no source or proof warrant. All review-owned jobs are settled and no background writer remains. Root handles later faithful retention and integration.
+REPORT.md records PASS for the selected source-statement fidelity comparisons and elementary conventions. No proof, mathematical truth, historical-author-activity certification, actual consumer-dependency audit or tier follows. The commissioned coverage is complete.

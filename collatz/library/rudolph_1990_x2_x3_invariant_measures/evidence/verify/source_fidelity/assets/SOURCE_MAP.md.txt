@@ -1,6 +1,6 @@
 # Rudolph focused source-fidelity map
 
-Reviewer: the independent Codex surveyor at `main.f2_rj_source_fidelity_v2`.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 Subject commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`; tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`.
 This map compares attribution and literal wording, not mathematical truth.
@@ -14,7 +14,7 @@ line numbers refer to the exact frozen Markdown bytes, with the first line 1.
 - **T**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md`.
 - **K**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md`.
 - **C**: `collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md`, **only** original bytes `[12013,12792)`, represented by the 779-byte `consumer_excerpt.txt`. Relative offsets below are half-open and never include surrounding bytes.
-- **PDF**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`, 463520 bytes.
+- **PDF**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`.
 
 `f/p` means one-based PDF file page / visible printed locator. The first page's
 395 is the beginning of the article range in its journal header, rather than a

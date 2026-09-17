@@ -5,14 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-09T19:02:04Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/lagarias_2009_ternary_expansions_powers_2
 
 [[library/_index|..]]
 
-[[library/lagarias_2009_ternary_expansions_powers_2/source.pdf|source.pdf]]: ...
+[[library/lagarias_2009_ternary_expansions_powers_2/lagarias_2009_ternary_expansions_powers_2.pdf|lagarias_2009_ternary_expansions_powers_2.pdf]]: ...
 
 [[library/lagarias_2009_ternary_expansions_powers_2/theorem_1_4|theorem_1_4]]: Theorem 1.4 bounds digit-omitting doubling times uniformly over nonzero 3-adic inputs.
 
@@ -26,7 +26,8 @@ London Mathematical Society 79 (2009), 562–588,
 Statements inspected in [arXiv:math/0512006v4](https://arxiv.org/abs/math/0512006v4),
 11 July 2008, a 28-page preprint.
 The inspected version is retained unchanged. Held as
-[source.pdf](source.pdf): 282,733 bytes, SHA-256
+[lagarias_2009_ternary_expansions_powers_2.pdf](lagarias_2009_ternary_expansions_powers_2.pdf):
+282,733 bytes, SHA-256
 `565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c`.
 
 ## Digest and reading status

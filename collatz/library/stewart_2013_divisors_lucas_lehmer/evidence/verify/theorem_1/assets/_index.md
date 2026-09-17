@@ -20,5 +20,5 @@ statement and finding is theirs.
 `.txt` appended to the Markdown filenames, the exact pages the examiner read at
 commit `32f81992f067a88df97639cb5ac5908582b82986`, which is not in this
 repository's history: the source digest and `theorem_1.md` in full, and the
-consumer's read envelope, lines 455–470, as `_index.md.lines-455-470`. The
+consumer's read envelope, lines 455–470, as `_index.md.lines-455-470.txt`. The
 primary is the held PDF on the [source digest](../../../../_index.md).

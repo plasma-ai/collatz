@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/evertse_2014_linear_forms_logarithms/evertse_2014_linear_forms_logarithms.pdf|evertse_2014_linear_forms_logarithms.pdf]] is the canonical source.
 
+Held as
+[evertse_2014_linear_forms_logarithms.pdf](evertse_2014_linear_forms_logarithms.pdf):
+280,769 bytes, SHA-256
+`c5c0fd7c0bb6f72cab4425449d8b4579695ffb900bca877882f254a1923983d7`.
+
 ## Digest and reading status
 
 Jan-Hendrik Evertse, *Linear forms in logarithms* (Chapter 5 of the

@@ -5,15 +5,13 @@ fidelity scope.** The frozen source pages and the permitted L171 attribution
 clauses survived the literal formula, domain, locator, definition-closure, and
 qualification attacks below. This does not establish an analytic fact, integer
 agreement, dynamics, consumer correctness, a publication mapping, or a tier.
-The substantive examination and final package check are complete. This is the
-final private report; `handoff.ready.json` identifies its frozen bytes and all
-keeper files for retention by the root.
+The substantive examination is complete.
 
 ## Subject, question, and reviewer
 
-Reviewer: the independent surveyor session on the library review node for
-this source. The reviewer did not author or collaborate on the subject and
-entered without author/collaborator context. No grader is commissioned here.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra). The
+reviewer did not author or collaborate on the subject and entered without
+author/collaborator context. No grader is commissioned here.
 This is a focused source-fidelity examination, not a whole-statement tier
 audit, an analytic proof audit, or report grading.
 
@@ -32,8 +30,7 @@ The two complete source subjects are
 byte sequences; no neighboring continuation was read.
 
 The sole primary is
-`collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf`:
-162368 bytes.
+`collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf`.
 Only its one-based file pages 1–2 were rendered, displayed, and read. The
 reviewer's images independently establish printed labels 1 and 2; below,
 **P1** and **P2** mean those file/printed pages. They establish no correspondence
@@ -62,16 +59,9 @@ by this examination. No surrounding mathematical premise receives acceptance.
 
 ## Independence and boundary checks
 
-The child HEAD, the subject object in the designated input repository, and the
-commissioned clean source-base branch resolve to the full pin and tree. These
-are observed current identities; I did not independently observe the operator's
-historical pre-init/start actions. Source-base access was restricted to the
-expressly commissioned Git identity/cleanliness metadata.
-
 Before reading repository operating pages or subject text, all eleven Git input
-paths matched
-the manifest's revision, Git mode/blob, byte count, and SHA-256; each of the
-three allowed excerpts matched its exact byte identity too. Full-content paths
+paths and each of the three allowed excerpts matched the manifest at the pinned
+revision. Full-content paths
 came from selected-path `git archive` at the pin. For excerpt-only paths, full
 Git bytes remained opaque in memory: `splitlines(keepends=True)` followed by
 `b''.join(lines[first_line-1:last_line])`. Only the separately labeled spans
@@ -79,40 +69,23 @@ were saved or displayed. The library body selector was also checked by an
 opaque comparison of the specified line 970 separator. Neither the complete
 consumer nor complete library index was written to the extraction or keepers.
 
-All ten named deployed operating files were regular and matched the accepted
-operating manifest before reading. The charter's column-zero pin and recorded
-native pin in `_template.toml` match the subject. The deployed configuration
-has the required exact command
-`codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`,
-`gpt-6-astra`/`max`, `backstop:false`, local/blind/sealed operation, no sync or
-detached mode, and zero child caps. The three accepted steps have no agent,
-provider, model, effort, or detached override. These findings concern the
-accepted deployed files; no host agent configuration or historical launch log
-was inspected. `.codex/config.toml`, credentials, and credential symlink
-contents or hashes were excluded throughout.
+Frozen inputs and manifests were rechecked at the examination's boundaries
+without drift. Actual access is itemized separately below.
 
-Own subscription checks after startup, at PREPARE close, before substantive
-WORK, at WORK close, and at the final delivery boundary returned empty arrays
-identifying this node. STOP checks used
-exists-or-symlink semantics and found no marker; native queries showed remaining
-resources. Frozen inputs, manifests, and deployed identities were rechecked at
-step boundaries without drift. These mechanical facts support isolation but do
-not prove reading history; actual access is itemized separately below.
-
-No private author material, private root notes, other job, prior report, sibling verdict,
-inbox, omitted consumer text, linked proof/evidence, other edition, external
-source, or uncommissioned page was read. No reference or link was followed, no
-Radio/email/other message was sent, and no worker was delegated or launched.
-There was no excluded exposure or observed wiring defect. A combined operating
-text display was truncated and was then reissued completely within the same
-permitted read set; this was not an isolation breach.
+No private author material, private notes, prior report, sibling verdict,
+omitted consumer text, linked proof/evidence, other edition, external source,
+or uncommissioned page was read. No reference or link was followed, no message
+was sent, and no part of the examination was delegated. There was no excluded
+exposure. A combined operating text display was truncated and was then
+reissued completely within the same permitted read set; this was not an
+isolation breach.
 
 ## Four distinct coverage records
 
 **Rendered/mechanical.** I rendered exactly P1 and P2 with Poppler
 `pdftoppm 26.07.0`, one page per command, `-singlefile -r 180 -png`, using the
-verified frozen PDF. The 1530 × 1980 PNGs are preserved under `images/` and
-listed in `SOURCE_MAP.md`. No PDF text extraction or OCR ran and no other PDF
+verified frozen PDF. The 1530 × 1980 PNGs were delivered under `images/` with
+the original return and are listed in `SOURCE_MAP.md`. No PDF text extraction or OCR ran and no other PDF
 page was rendered. P1 rendering emitted a nonfatal Type 3 glyph bounding-box
 warning; the required title, map, formulas, domain symbols, and page labels were
 visually readable. The verdict relies on their inspection, not the renderer's
@@ -238,7 +211,7 @@ The source records' 18-page count, inherited 1996 journal citation and pages
 495–509, author-hosted Grinnell provenance, and characterization of the embedded
 text layer have not been verified. No PDF page-count inspection, OCR/text
 extraction, catalog lookup, source acquisition, or publication mapping was
-performed. Matching the 162368 bytes and SHA-256 establishes identity to the
+performed. Matching the held PDF's byte identity establishes identity to the
 commissioned held file, not those catalog assertions.
 
 S48–60's dynamics and consumer hooks, the attractor coordinates, S61–62's
@@ -261,13 +234,12 @@ source, consumer, or report is promoted or graded by this decision.
 ## Delivery and reproducibility
 
 `SOURCE_MAP.md` preserves complete input and excerpt identities, exact source
-locations, and actual access. `frozen/` preserves the permitted full Git inputs;
-`excerpts/` preserves only the three exact spans. `images/` contains the two
-reviewer-created page images, and `operating/` contains exact accepted operating
-snapshots for the private handoff. `REPRODUCE.md` reconstructs the allowed bytes
-and renders only P1–P2 from an ordinary clone. These are mechanical procedures,
-not mathematical verification code. No mathematical code or claim evidence was
-run, and no independent proof leg is claimed.
+locations, and actual access. In the original return, `frozen/` held the
+permitted full Git inputs, `excerpts/` only the three exact spans, and
+`images/` the two reviewer-created page images. `REPRODUCE.md` reconstructed
+the allowed bytes and rendered only P1–P2 from an ordinary clone. These are
+mechanical procedures, not mathematical verification code. No mathematical code
+or claim evidence was run, and no independent proof leg is claimed.
 
 The report was checked against the focused-report requirements in the frozen
 `wiki/verification.md` and `campaign/guides/verification.md`: exact question and
@@ -276,26 +248,11 @@ attacks with precise support and limits, the absence of a commissioned
 dependency-standing read, and reconstructible keeper inputs. This completeness
 check is not independent grading of this report and awards no tier.
 
-The exact reconstruction helper already passed its extraction check and its
-one-byte-changed-manifest failure check. The final helper hash matches those
-tested bytes. Final package checks compare the report's manifest/image identities
-and all full-input, excerpt, and operating keeper hashes. These mechanical
-checks certify the identified bytes, not the mathematical or historical claims.
-
-All owned rendering, extraction, test, and copy commands completed; no background
-writer or job is open. Residual private scratch consists of the original frozen
-and operating inputs, three excerpts, two original PNGs, identity/access/native
-check records, a byte-only reconstruction directory, and the negative-test
-helper/altered-manifest fixture. That rejected fixture produced no destination
-and is not a keeper input. No pending owned tool session or worker remains.
-
-The final package is frozen by its per-file hashes in the atomically published
-`handoff.ready.json`; no frozen report or keeper is to be changed afterward.
-Lifecycle completion is recorded in the examination's private continuation after
-publication, without changing these report bytes. No project Git commit, source
-repair, canonical verification-home edit, hook, broad gate, merge, or publication
-was performed. The eventual durable record home remains subject to root retention
-selection; the private operating snapshots are not mathematical corpus prose.
+No project Git commit, source repair, canonical verification-home edit, hook,
+broad gate, merge, or publication was performed.
+The exact reconstruction helper passed its extraction check and its
+one-byte-changed-manifest failure check. These mechanical checks certify the
+identified bytes, not the mathematical or historical claims.
 
 The scoped decision is **PASS (refutation-failed for source-statement fidelity
 only)**. It carries no verdict on mathematical truth or inherited standing.

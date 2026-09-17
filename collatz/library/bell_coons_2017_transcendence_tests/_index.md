@@ -5,14 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/bell_coons_2017_transcendence_tests
 
 [[library/_index|..]]
 
-[[library/bell_coons_2017_transcendence_tests/source.pdf|source.pdf]]: ...
+[[library/bell_coons_2017_transcendence_tests/bell_coons_2017_transcendence_tests.pdf|bell_coons_2017_transcendence_tests.pdf]]: ...
 
 ***
 
@@ -23,7 +23,8 @@ The working text is [arXiv:1511.07530v1](https://arxiv.org/abs/1511.07530v1),
 24 November 2015. Its first page also prints “Date: April 17, 2018”; these two
 labels are retained as a version discrepancy, not silently reconciled. A DOI
 and identity with the published text have not been checked. No explicit
-redistribution license was established. Held as [source.pdf](source.pdf):
+redistribution license was established. Held as
+[bell_coons_2017_transcendence_tests.pdf](bell_coons_2017_transcendence_tests.pdf):
 165,145 bytes, SHA-256
 `80829e1a53d2f3cb8d58ecd0bc186f51032c631b2f0f5bdd69840d679341d78f`.
 

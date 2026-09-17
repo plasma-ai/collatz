@@ -20,7 +20,7 @@ the left and right halves of PDF page 2 of the
 printed p. 241, PDF page 1, right half.
 
 **Read status: claims checked.** The statements and definitions below were
-checked by the author against page images. In [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/_index|the separate source-fidelity review]],
+checked by the author against page images. In [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/_index|the separate source-fidelity review]],
 a separately commissioned reader found no required source-fidelity correction
 to the frozen extraction. The source proofs and consumer standing were not
 audited.

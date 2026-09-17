@@ -25,6 +25,11 @@ updated: 2026-09-11T05:58:23Z
 
 [[library/wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf|wang_xu_2006_padic_transcendence_measures_mahler.pdf]] is the canonical source.
 
+Held as
+[wang_xu_2006_padic_transcendence_measures_mahler.pdf](wang_xu_2006_padic_transcendence_measures_mahler.pdf):
+431,083 bytes, SHA-256
+`6ff1af7d9fa54c7052dc08be04b804df222e9b9130ca698c81f1caefd9201e5a`.
+
 ## Digest and reading status
 
 Wang Tian-qin and Xu Guang-shan, *p-adic Transcendence Measures for the
@@ -79,8 +84,11 @@ clause at `f(z) = A/B + (C/D)·f(z^d)`, `b = p^w` (or `r p^w / s`): here
 which Bugeaud-Yao's `B·C·D ≠ 0` along the orbit supplies.
 Author-recorded source use: [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle §7.3 proposes this Theorem's measure as a transcendence leg for its paperfolding close]]. That consequence and application remain unverified. The [[library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL]] concerns the selected source transcription.
 
-Read status: author-recorded transcription repair using the explicit
-corrections in the [[library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL report]].
-The original finding remains FAIL for its frozen subject; this repaired
-transcription has no fresh source-fidelity verdict. The consequence and
-application remain unverified, and source proofs are not verified.
+Author-recorded read status: **claims checked**, limited to the setting and
+the Theorem (p. 464) as transcribed above, on the strength of the
+clause-by-clause comparison in the
+[[library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/_index|original scoped FAIL report]],
+whose explicit corrections this transcription adopts; the rest of the paper
+is unread. The original finding remains FAIL for its frozen subject; this
+repaired transcription has no fresh source-fidelity verdict. The consequence
+and application remain unverified, and source proofs are not verified.

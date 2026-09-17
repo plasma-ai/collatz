@@ -43,7 +43,7 @@ of the first and last sheets belong to neighboring articles. Held as
 ## Digest and reading status
 
 **Read status: claims checked, for the listed clauses only.** The author
-compared the extraction with page images; [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/_index|the separate source-fidelity review]]
+compared the extraction with page images; [[library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity/_index|the separate source-fidelity review]]
 found no required correction in the frozen statements or reviewed application
 presentation. Its verdict does not audit source proofs, consumer proofs,
 consumer standing, or the inherited Corpus context assertions below. The

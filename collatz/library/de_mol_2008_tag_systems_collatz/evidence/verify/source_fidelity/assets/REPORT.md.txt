@@ -8,8 +8,7 @@ the consumer compresses that distinction into wording that admits a broader
 source-attribution reading. This is a completed classification of attribution,
 not acceptance of the inferences or verification of any mathematical argument.
 
-**Reviewer:** the fresh Codex surveyor context in node
-`main.f2_dm_source_fidelity_v2`, selected route `gpt-6-astra`, effort `max`.
+**Reviewer:** an isolated fresh-context reviewer (Codex, gpt-6-astra).
 **Subject commit:** `6655b1716df715c0c7e36b51b1c4d3f763bec682`.
 **Subject tree:** `d171f031f7c235b7330dc8dcd179c8854989bbb9`.
 
@@ -21,12 +20,10 @@ The frozen subject consists of:
   `collatz/theory/models_computation/L17_tag_system_equivalence/_index.md`.
 
 The held primary is
-`collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf`,
-196655 bytes.
+`collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf`.
 I used only one-based PDF file pages **1, 2, 5, 6, 7, 8**. The consumer's
-whole opaque object is mode `100644`, blob
-`5e8cc7f36858bc2f7f9c92a25f5e65612c4ae515`, 10104 bytes. Its exact excerpt
-is 588 bytes. Relative bytes `[0,447)` were assessed for source-facing
+whole object was handled opaquely; its exact excerpt is the byte interval
+above. Relative bytes `[0,447)` were assessed for source-facing
 attribution; `[447,588)` were read as context only. The commissioned line labels are
 111–118; the byte interval, not complete-line rounding, controls coverage.
 
@@ -37,7 +34,7 @@ standard, without an assumed correction from a journal edition or erratum.
 Printed assertions are evidence of wording only. I did not assume their
 mathematical truth, a definition of zero in `N`, or the correctness of L17's
 dictionary, proof or applications. No dependency-standing read is applicable
-or commissioned. [SOURCE_MAP.md](SOURCE_MAP.md) supplies the clause-level
+or commissioned. [SOURCE_MAP.md.txt](SOURCE_MAP.md.txt) supplies the clause-level
 comparisons and limits; [INPUT_IDENTITIES.json](INPUT_IDENTITIES.json) binds
 the exact inputs.
 
@@ -46,19 +43,16 @@ the exact inputs.
 I am neither an author nor a collaborator on the subject. This context began
 with the commission and operating instructions, without prior construction,
 substantive review, author reasoning, parent integration or intake discussion.
-PREPARE and WORK belong to this same examination. That is an attestation about
-my actual context, not independent certification of provider history.
+That is an attestation about my actual context, not independent certification
+of provider history.
 
-I checked the permitted operating identities before reading their documents,
-verified the subject's Git objects and raw extraction, and used those frozen
-copies. The selected controls were blind and sealed, with sync disabled and
-zero child and retry allowances; the first own subscription table was empty.
-No inbox, feed, peer message, author aid, other review, excluded page, consumer
-proof, or surrounding consumer bytes were displayed or read. The whole consumer
-was handled only opaquely for identity and exact slicing; its excerpt was
-copied without newline normalization. An empty table supports channel isolation
-but does not itself establish what was read. No excluded mathematical step was
-performed. I neither changed the subject nor repaired its exposition.
+I verified the subject's Git objects and raw extraction, and used those frozen
+copies. No message, author aid, other review, excluded page, consumer proof, or
+surrounding consumer bytes were displayed or read, and no part of the
+examination was delegated. The whole consumer was handled only opaquely for
+identity and exact slicing; its excerpt was copied without newline
+normalization. No excluded mathematical step was performed. I neither changed
+the subject nor repaired its exposition.
 
 I read both frozen Markdown pages in full, the entire supplied excerpt, and
 the full content of all six allowed PDF pages as context. I generated my own
@@ -196,10 +190,10 @@ example, formula equality or proof dependency was performed.
 The exact accounts and raw excerpt are retained under `artifacts/inputs/`;
 the primary is the held PDF on the source card,
 `collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf`.
-Own page images, text aids and metadata are under `artifacts/primary/`;
-`artifacts/PRIMARY_COMMANDS.json` records the actual render/extract commands.
-These artifacts, the clause locators and input identities make the comparison
-reproducible without any author aid or private worktree. On a copy of the
+Own page images, text aids and metadata are not retained;
+`artifacts/PRIMARY_COMMANDS.json` records the actual render/extract commands
+that produced them. The held PDF, the clause locators and input identities make
+the comparison reproducible without any author aid or private worktree. On a copy of the
 delivered inputs, an installed Poppler 26.07.0 can regenerate a selected page
 using, for example:
 
@@ -222,5 +216,4 @@ commissioned classification. UNRESOLVED inference rows mean the mathematical
 truth was outside authority, not that an unseen page was silently supplied.
 No source proof, application, general theorem, universality result, claim tier
 or Collatz conclusion is validated or refuted. This report is not self-graded
-and covers only the frozen subject, not later corrections. Root owns custody,
-grading weight and filing.
+and covers only the frozen subject, not later corrections.

@@ -24,6 +24,11 @@ and finiteness nonattainment, with selected Theorem 2.3 extremal-word clauses.
 
 [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf|The held PDF]] is the canonical source for this account.
 
+Held as
+[hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf](hare_morris_sidorov_theys_2011_finiteness_counterexample.pdf):
+426,018 bytes, SHA-256
+`882516616182669c64234d5f09d8558384b9c61d4c9642b6151905d491d49b2d`.
+
 Kevin G. Hare, Ian D. Morris, Nikita Sidorov, and Jacques Theys, *An explicit
 counterexample to the Lagarias-Wang finiteness conjecture*. The held file has
 27 pages. Its first page bears the strip `arXiv:1006.2117v2 [math.OC] 11 Nov 2010`

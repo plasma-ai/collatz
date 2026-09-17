@@ -24,20 +24,19 @@ verdict nor a proof or mathematical-falsehood verdict.
 
 The subject is revision `dc4da98f50618f1db8372ddbd4421f532af498c5`, which is
 in the repository's history. The frozen source card `_index.md` at that
-revision (3,037 bytes) is recoverable with
+revision is recoverable with
 `git show dc4da98f50618f1db8372ddbd4421f532af498c5:collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md`.
 Full-card reading was allowed for identity and status qualification; only the
 named Corollary 1 statement/attribution was a fidelity subject. Its statement
-occupies original offsets 2106–2289, 183 bytes. Other catalog hooks were not
+occupies original offsets 2106–2289. Other catalog hooks were not
 audited.
 
 The only consumer is
 `research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
 Only original inclusive lines 440–449 at the same revision were read: offsets
-23206–23915, 709 bytes. Its first 596 bytes, offsets 23206–23802, were the
-source-attribution subject; the remaining 113 bytes were application
-context. No other consumer lines or linked targets received review.
-Whole-file identity is not reading coverage.
+23206–23915. Its prefix at offsets 23206–23802 was the source-attribution
+subject; the remainder was application context. No other consumer lines or
+linked targets received review. Whole-file identity is not reading coverage.
 
 The filing changes the card and selected consumer domain from `G_m^2(Q)` to
 `G_m^2(Q̄)`, where `Q̄` denotes the algebraic closure of `Q`, as an
@@ -80,8 +79,9 @@ consumer reasoning.
 
 The held source is Pietro Corvaja and Umberto Zannier, *A lower bound for the
 height of a rational function at S-unit points*, arXiv `math/0311030v2`, with
-the displayed date 22 April 2004. The [canonical PDF](../../../corvaja_zannier_2005_height_sunit_points.pdf)
-is 191,501 bytes.
+the displayed date 22 April 2004. The primary is the
+[held PDF](../../../corvaja_zannier_2005_height_sunit_points.pdf) on the source
+card.
 The inherited *Monatsh. Math.* 144 (2005), 203–224 publication citation was not
 independently checked against a journal edition. Printed pages 1–4 match the
 held file labels; no journal-page mapping or erratum comparison was established.
@@ -100,18 +100,17 @@ These neighboring results/proofs were permitted context, with no truth,
 proof-correctness or other-result verdict. The remaining 14 PDF pages and
 referenced works were not read. The raw text is not authoritative for glyphs
 such as the missing bar. No primary image or text was semantically read or
-rendered by the filing agent.
+rendered by this filing.
 
 ## Independence and limits
 
 The original reviewer reports a separate isolated context without authorship,
 collaboration, prior review or private author context for the subject; no
-sibling-review, inbox or outside-source material; no delegation; and no
-references followed beyond the packet. Its own exact-input and exposure account
-is preserved in full. Manifest-embedded subject quotations were read before
-the first reported empty own-subscription observation. Later empty observations
-do not retrospectively establish that earlier boundary. These are retained
-historical disclosures, not a new isolation certification by the filing agent.
+sibling-review or outside-source material; no delegation; and no references
+followed beyond the packet. Its own exact-input and exposure account is
+preserved in full. Manifest-embedded subject quotations were read before the
+primary. These are retained historical disclosures, not a new isolation
+certification by this filing.
 
 Missing definition closure, consumer consequences, applications, exceptional-set
 geometry, all proof validity, mathematical truth, other results and unrelated
@@ -122,17 +121,24 @@ domain correction.
 
 ## Preserved records
 
-The [original report](assets/REPORT.md.txt) and
-[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
-comparison, excerpt range, finding and read-scope statement is theirs,
-including the INCOMPLETE verdict. The source map's input inventory lists the
-mathematical inputs only; the operating-environment files the examiner could
-read (repository instructions, wiki conventions, campaign guides and the
-deployed node files) are named in prose as isolation facts and omitted from
-the inventory because they are not mathematical inputs. Per-file SHA-256
-columns and hash sentences and the reviewer's deployment identifier were taken
-out of both documents under convention 9; the subject revision, paths, read
-scopes, findings and INCOMPLETE verdict are unchanged.
+The [original report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison,
+excerpt range, finding and read-scope statement is theirs, including the
+INCOMPLETE verdict. The source map's input inventory lists the mathematical
+inputs by path and reading depth; the repository pages the examiner read as
+operating context (README, wiki conventions and campaign guides at the subject
+revision) are named in prose as isolation facts and omitted from the inventory
+because they are not mathematical inputs. Under convention 9 the following were
+taken out of both documents: per-file SHA-256 columns and hash sentences; byte
+counts and Git blob ids of repository files, manifests and slices; the
+reviewer's deployment identifiers, so that the reviewer is named by role and
+model only; the inventory of the reviewer's own deployment files; and the
+passages recording the reviewer's operating context and delivery state, which
+`wiki/verification.md` excludes from the durable record. The sentences that
+described the delivered input copies, page images, helpers and records as
+retained were put in the past tense, so that they describe the original return.
+The subject revision, paths, read scopes, comparisons, findings and INCOMPLETE
+verdict are unchanged.
 
 The examiner's four page images and text extraction, its copies of the source
 card, consumer excerpt and held PDF, the identity manifests, the reconstruction

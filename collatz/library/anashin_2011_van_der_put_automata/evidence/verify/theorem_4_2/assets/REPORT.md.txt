@@ -4,7 +4,7 @@
 
 ## Exact subject and reviewer
 
-Reviewer: the independent CLI Codex session commissioned for this examination, configured as `gpt-6-astra`, effort `max`, with no step agent/model/effort override.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 
 Frozen subject revision: `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`.
 
@@ -15,21 +15,17 @@ The source-page subjects are, in full:
 
 The sole consumer is `collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`, cited as **C**. Only inclusive lines **43–65** and **150–172** were read, as separate labeled excerpts. C43–65 is notation/application context only. The source-facing clauses in C150–154 and C158–171 are assessed; the C152 prefix-split display, C155–156 NC1 assertion and its conclusion are outside the verdict. C150 begins in mid-sentence and C65 ends in mid-sentence; no omitted line was read to complete either boundary.
 
-The sole primary is `collatz/library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf`: **192921 bytes**. All PDF locations below are one-based file pages; the selected pages' printed manuscript numbers agree. Only pages **1, 2, 3, 4, 6, 7, 8** were rendered or text-extracted, and all seven were displayed and read in full. Page 5 and all other pages were not rendered, displayed or text-read.
+The sole primary is `collatz/library/anashin_2011_van_der_put_automata/anashin_2011_van_der_put_automata.pdf`. All PDF locations below are one-based file pages; the selected pages' printed manuscript numbers agree. Only pages **1, 2, 3, 4, 6, 7, 8** were rendered or text-extracted, and all seven were displayed and read in full. Page 5 and all other pages were not rendered, displayed or text-read.
 
-The exact supplied `INPUT_MANIFEST.json` was **13034 bytes**; the separately supplied `OPERATING_INPUTS.json` was **2460 bytes**.
-
-SOURCE_MAP.md and INPUT_IDENTITIES.json preserve exact paths, whole-file identities, excerpt identities, source locations and actual exposure. The exact permitted Git extractions are retained under `keeper_inputs/`; my own page images and page-bounded text are under `primary_pages/`. REPRODUCE.md explains reconstruction. None of the mathematical assessment depends on private author context.
+SOURCE_MAP.md preserves exact paths, excerpt ranges, source locations and actual exposure. The exact permitted Git extractions were delivered under `keeper_inputs/`, and my own page images and page-bounded text under `primary_pages/`, with the original return. None of the mathematical assessment depends on private author context.
 
 ## Eligibility, isolation and assumptions
 
-I neither authored nor collaborated on the subject, and my session had no earlier construction/use of it, author handoff, private argument, earlier review, sibling verdict or author-supplied image. The basis is my actual session context and the reads recorded in SOURCE_MAP.md; this is not an external audit of identities outside the session.
+All Git inputs were extracted at the full pin and checked against the manifest before reading and again at the examination's boundaries. No message, external search, extra source, other worktree, broad repository search, synchronization or merge was used, and no part of the examination was delegated.
 
-Before operating-file reads, the actual review worktree's HEAD matched the full pin, and all ten deployed native operating files matched their separately supplied expected sizes and SHA-256 values as regular files. The charter's literal `pin:` line matched the same full commit. The effective config retained the accepted base branch, `backstop:false`, blind/sealed/local operation, no synchronization or detached execution, zero child/depth/descendant caps, and the accepted agent/model/effort. All three deployed steps were read. All operating and extracted identities were rechecked at the WORK boundary; delivered keeper/primary identities and the reconstruction output were checked at WORK closeout, with identities checked again for final delivery.
+I neither authored nor collaborated on the subject, and my context had no earlier construction/use of it, author handoff, private argument, earlier review, sibling verdict or author-supplied image. The basis is my actual context and the reads recorded in SOURCE_MAP.md; this is not an external audit of identities outside it.
 
-The own-node subscription table was empty at the first native boundary after startup, again after the operating reads, before substantive WORK reads, at WORK closeout, and during final delivery checks. Empty subscriptions support isolation, but do not establish what was read. The STOP marker was absent under exists-or-symlink checks at the examination boundaries. No inbox, feed, activity listing, message, subscription mutation, unsealing, external search, extra source, other worktree, broad repository/process search, synchronization, merge or delegated worker was used. Neither `.codex/config.toml` nor any credential file, credential target or credential hash was inspected.
-
-Operator pre-init/pre-start actions and the separate source-base worktree's historical cleanliness were not independently inspected. Those remain operator responsibilities; the reviewer directly checked its own HEAD and the accepted deployed identities/settings. The examination assumes the commission's admission of this session and treats the held primary as the source to be represented. It does not assume that the source's proofs are valid or that the author's recorded reading history is established.
+The examination treats the held primary as the source to be represented. It does not assume that the source's proofs are valid or that the author's recorded reading history is established.
 
 ## Restatement of the selected source statement
 
@@ -72,6 +68,6 @@ The forecast map, carry assertions, strict-past consequences, infinite-state res
 
 ## Delivery and mechanical checks
 
-The completed private package retains this report, SOURCE_MAP.md, exact identity manifests, twelve permitted Git extractions, seven independent page images with their seven page-text counterparts, and reconstruction instructions/utility. The extraction utility was executed against the fixed Git revision and every reconstructed file matched its recorded identity; the delivered keeper and primary artifacts also passed final size/SHA-256 checks. These checks verify input and delivery integrity, not mathematical truth or a source proof. The focused-report requirements of the frozen neutral verification standard and its Fractal adapter were checked without asserting a tier or grading this report.
+The original return delivered this report, SOURCE_MAP.md, the twelve permitted Git extractions, seven independent page images with their seven page-text counterparts, and reconstruction instructions/utility. The extraction utility was executed against the fixed Git revision and every reconstructed file matched its recorded identity. These checks verify input integrity, not mathematical truth or a source proof. The focused-report requirements of the frozen `wiki/verification.md` and `campaign/guides/verification.md` were checked without asserting a tier or grading this report.
 
-No project file was repaired; no project Git commit, push, merge, hook bypass, repository gate or station validator was used. No canonical evidence home was edited. All owned rendering, extraction and check subprocesses exited before final freeze; there is no owned background job, child or delegated writer. Private scratch and continuation remain outside the retained mathematical comparison. The final `handoff.ready.json` identifies every frozen package file by path, byte size and SHA-256 and records residual-file and writer-closure facts. Publication of that marker precedes the permitted own-node lifecycle finish action. This report covers only the frozen subject revision, and root owns later retention and integration.
+No project file was repaired; no project Git commit, push, merge, hook bypass or repository gate was used. No canonical evidence home was edited. This report covers only the frozen subject revision.

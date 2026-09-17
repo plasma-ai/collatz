@@ -33,6 +33,11 @@ has 38 file pages. Printed and file page numbers agree at the inspected
 locations 1, 2, 3, 18, 19 and 20. Its stable version reference is
 [arXiv:math/0403190v1](https://arxiv.org/abs/math/0403190v1).
 
+Held as
+[damanik_lenz_2004_uniform_ergodic_theorem.pdf](damanik_lenz_2004_uniform_ergodic_theorem.pdf):
+453,541 bytes, SHA-256
+`907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289`.
+
 The existing bibliographic record also gives Duke Math. J. 133 (2006),
 95–123. That journal edition has not been inspected or compared with the held
 preprint; result labels and page references here refer only to the held v1.

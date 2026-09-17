@@ -4,35 +4,29 @@ This map separates allowed scope, mechanically retained bytes, semantic reading,
 
 ## Identity manifests
 
-- `keeper_inputs/INPUT_MANIFEST.json`: read in full after matching the commissioned hash.
-- `keeper_inputs/OPERATING_INPUTS.json`: read in full as the commissioned deployed operating identity source. No separate expected hash for this manifest was supplied.
-- `INPUT_IDENTITIES.json`: this reviewer's generated mechanical identity inventory; it separates Git inputs from deployed operating files.
+- The input manifest was read in full.
 
 ## Full source-page subjects
 
-Both files were mechanically archived, hashed, and copied to `keeper_inputs/frozen/` under their original repository-relative paths. D (`_index.md`) lines 1–83 and S (`statement_24.md`) lines 1–152 were displayed with original line numbers and read in full. Their literal statement/convention content and bounded source-facing qualifications were assessed as mapped below. Author reading history, catalog associations, and mathematical/algebraic application glosses retain the explicit limits in REPORT.md.
+Both files were mechanically archived and copied to the original return's `keeper_inputs/frozen/` under their original repository-relative paths. D (`_index.md`) lines 1–83 and S (`statement_24.md`) lines 1–152 were displayed with original line numbers and read in full. Their literal statement/convention content and bounded source-facing qualifications were assessed as mapped below. Author reading history, catalog associations, and mathematical/algebraic application glosses retain the explicit limits in REPORT.md.
 
-| Repository-relative path | Bytes | Git blob SHA-1 | Git mode |
-| --- | ---: | --- | --- |
-| `collatz/library/mahler_1968_powers_three_halves/_index.md` | 4423 | `d33e6c3d2f5f07a34077eb8025e05102b60241ba` | `100644` |
-| `collatz/library/mahler_1968_powers_three_halves/statement_24.md` | 5639 | `9b199dc169534c9eecc9d3d25584a2303abfe619` | `100644` |
+- `collatz/library/mahler_1968_powers_three_halves/_index.md`
+- `collatz/library/mahler_1968_powers_three_halves/statement_24.md`
 
 ## Sole primary PDF
 
-| Repository-relative path | Bytes | Git blob SHA-1 | Git mode |
-| --- | ---: | --- | --- |
-| `collatz/library/mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf` | 728960 | `13a7c552dbd6e9eba5abb796414adfe4ee420a79` | `100644` |
+`collatz/library/mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf`, the held PDF on the source card.
 
 The reviewer independently rendered only one-based pages 1, 2, 3, and 10 using `render_pages.py`, PyMuPDF 1.28.2, 170 dpi, RGB without alpha. Each entire PNG was displayed with `view_image` at original rendered resolution. No crop, separate region image, OCR, or PDF text extraction was made. Rendering records alone confer no reading/assessment credit; the actual coverage follows separately.
 
-| PDF page / zero-based index | Entire image rendered and displayed | Pixel dimensions | PNG bytes |
-| --- | --- | --- | ---: |
-| 1 / 0 | `page_images/page_01.png` | 667 × 1284 | 51676 |
-| 2 / 1 | `page_images/page_02.png` | 828 × 1324 | 227510 |
-| 3 / 2 | `page_images/page_03.png` | 831 × 1324 | 229919 |
-| 10 / 9 | `page_images/page_10.png` | 828 × 1201 | 261067 |
+| PDF page / zero-based index | Entire image rendered and displayed | Pixel dimensions |
+| --- | --- | --- |
+| 1 / 0 | `page_images/page_01.png` | 667 × 1284 |
+| 2 / 1 | `page_images/page_02.png` | 828 × 1324 |
+| 3 / 2 | `page_images/page_03.png` | 831 × 1324 |
+| 10 / 9 | `page_images/page_10.png` | 828 × 1201 |
 
-`page_images/render_inventory.json` records selected page rectangles, image identities, and renderer settings. It deliberately leaves reading status to this map. No PDF page outside 1/2/3/10 was rendered, text extracted, displayed, or semantically read. The total PDF page count and general document metadata were not queried. Full-file hashing establishes the supplied primary identity only.
+`page_images/render_inventory.json` in the original return recorded selected page rectangles and renderer settings. It deliberately left reading status to this map. No PDF page outside 1/2/3/10 was rendered, text extracted, displayed, or semantically read. The total PDF page count and general document metadata were not queried.
 
 | PDF page | Actual text/items read from the full image | Assessed primary clauses | Context read but not assessed |
 | ---: | --- | --- | --- |
@@ -45,24 +39,22 @@ The reviewer independently rendered only one-based pages 1, 2, 3, and 10 using `
 
 ## Consumer: exact excerpt and separate partitions
 
-| Repository-relative path | Bytes | Git blob SHA-1 | Git mode |
-| --- | ---: | --- | --- |
-| `collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md` | 6389 | `35f80188deca42548e8bc0b59e8baf5922ac10ce` | `100644` |
+`collatz/research/spine_potential/g1_tower_kill_l527/leads/mahler_sparse_decoupling/_index.md`.
 
 The whole file was obtained only as Git bytes in memory for hashing and line extraction. Content outside lines 34–66 was not displayed, semantically read, or written to an extraction file. The three separately labeled partitions (34–34, 35–45, 46–66) were displayed with original line numbers and read in full. The complete 34–66 keeper was mechanically verified but not additionally displayed as a combined excerpt.
 
-| Inclusive lines | Role | Bytes | Byte offsets, start inclusive / end exclusive |
-| --- | --- | ---: | --- |
-| 34–66 | entire permitted read excerpt; only 35–45 are assessable | 2119 | 1471 / 3590 |
-| 34–34 | unchanged original consumer context; no mathematical or application verdict | 47 | 1471 / 1518 |
-| 35–45 | new source-facing qualification note | 776 | 1518 / 2294 |
-| 46–66 | unchanged original consumer context; no mathematical or application verdict | 1296 | 2294 / 3590 |
+| Inclusive lines | Role | Byte offsets, start inclusive / end exclusive |
+| --- | --- | --- |
+| 34–66 | entire permitted read excerpt; only 35–45 are assessable | 1471 / 3590 |
+| 34–34 | unchanged original consumer context; no mathematical or application verdict | 1471 / 1518 |
+| 35–45 | new source-facing qualification note | 1518 / 2294 |
+| 46–66 | unchanged original consumer context; no mathematical or application verdict | 2294 / 3590 |
 
-Each range is preserved separately as `keeper_inputs/excerpts/` plus the original repository-relative path and `.lines_FIRST-LAST`. No disjoint ranges were concatenated. The full 34–66 excerpt is an additional permitted contiguous extract. The incomplete sentence at line 66 must not be completed by reading further. No inherited consumer assertion is assessed. Line 34 supplies only the visible end of the unchanged fence. Lines 46–66 include the heading and inherited ghost/map/entropy/seed comparison, which were read as context without algebraic comparison or truth assessment. Line 66 ends with “The”; no text beyond it was read.
+Each range was delivered separately as `keeper_inputs/excerpts/` plus the original repository-relative path and `.lines_FIRST-LAST`. No disjoint ranges were concatenated. The full 34–66 excerpt is an additional permitted contiguous extract. The incomplete sentence at line 66 must not be completed by reading further. No inherited consumer assertion is assessed. Line 34 supplies only the visible end of the unchanged fence. Lines 46–66 include the heading and inherited ghost/map/entropy/seed comparison, which were read as context without algebraic comparison or truth assessment. Line 66 ends with “The”; no text beyond it was read.
 
 ## Frozen repository operating inputs
 
-These identities are operating policy only, separate from the mathematical subjects. `README.md` was read before `wiki/anatomy.md`. All five mandatory operating documents were subsequently read in full from the verified frozen extraction. Root `AGENTS.md` was already supplied by the harness; its Git bytes were mechanically checked and retained, without a separate semantic reread of that file. All embedded examples/navigation in the displayed policy documents count as operating context read; their destinations were not followed.
+These identities are operating policy only, separate from the mathematical subjects. `README.md` was read before `wiki/anatomy.md`. All five mandatory operating documents were subsequently read in full from the verified frozen extraction. Root `AGENTS.md` was read as supplied; its Git bytes were mechanically checked, without a separate semantic reread of that file. All embedded examples/navigation in the displayed policy documents count as operating context read; their destinations were not followed.
 
 Actual complete frozen operating-file reading: `README.md`, `wiki/anatomy.md`, `wiki/verification.md`, `campaign/AGENTS.md`, and `campaign/guides/verification.md`. Conditional operating links such as `wiki/approach_vetting.md`, `lean/README.md`, and `wiki/lean_authoring.md` were not opened; this examination does not choose a research route or perform a kernel fidelity audit.
 
@@ -70,30 +62,21 @@ Actual complete frozen operating-file reading: `README.md`, `wiki/anatomy.md`, `
 
 Only lines 970–1013 inclusive were displayed and read, including all policy prose and the subject-guide link labels in that body. No link was followed. The header and generated catalog/navigation above the body were neither displayed nor semantically read. The exact final `***` separator at line 969 was located by a mechanical byte comparison; no other line content was displayed for that check.
 
-The allowed body has 2602 bytes, byte offsets 69660–72262 (end exclusive). Its keeper is `keeper_inputs/excerpts/collatz/library/_index.md.lines_970-1013`.
-
-## Deployed operating inputs
-
-All ten were read in full from verified private snapshots, including the complete charter, recorded template, effective config, all three steps, and the four native operating skills. An initially truncated combined display was replaced by complete bounded displays of the affected files.
-
-No other deployed file was enumerated or read. In particular, `.codex/config.toml`, other agent directories, credential material, inboxes, other sessions' memory and plans, deployed scripts, and other sessions were excluded. Only this examination's own continuation and generated scratch/delivery were used. The manifest's aggregate deployment count/hash was not independently recomputed. Native skill examples did not expand authority.
+The allowed body is byte offsets 69660–72262 (end exclusive). Its keeper in the original return was `keeper_inputs/excerpts/collatz/library/_index.md.lines_970-1013`.
 
 ## Other actual operating observations
 
-- Harness-provided commission, PREPARE, WORK and COMMIT instructions, repository AGENTS, and tool/skill catalog metadata were received as operating context.
-- Git HEAD/commit/tree identity and the named source-base branch/worktree status were read. No content from the source-base worktree was opened.
-- Only this node's subscription table was inspected; its first post-start result, PREPARE-return check, WORK-entry check, WORK-return check, COMMIT-entry check, and final prepublication check were all the empty JSON array. No message listing or message body was read.
-- Native remaining-time and remaining-cost command output was read. Command help was read in full for `fractal radio subs`, `fractal node time remaining`, `fractal node cost remaining`, `fractal node finish`, and `fractal node stop`.
-- The STOP path was examined by existence-or-symlink checks only. The UTC clock was read.
-- Own generated identity/check files and keeper bytes were mechanically read to produce this delivery; own report, map, and extraction utility are reviewer-authored continuation artifacts, not additional source inputs.
+- The commission and the repository AGENTS were received as operating context.
+- Git commit/tree identity was read. No content from any other worktree was opened.
+- Own generated identity/check files and keeper bytes were mechanically read to produce this delivery; own report, map, and extraction utility are reviewer-authored artifacts, not additional source inputs.
 
 ## Rebuilding the permitted bytes
 
 `reconstruct_inputs.py` takes the immutable manifest and an ordinary clone containing the full pin. It checks the manifest SHA-256, commit/tree, each whole-file SHA-256/size/blob/mode, and every excerpt hash/size/offset. It uses `git archive` only for the manifest paths, then byte `splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])`. It retains only permitted whole files or individually labeled allowed excerpts. Its output inventory records source paths, revision, and actual extracted identities.
 
-The keeper set includes the permitted Git inputs under `keeper_inputs/frozen/` and `keeper_inputs/excerpts/`, plus the two identity manifests. Deployed operating snapshots and raw resource/isolation diagnostics remain private. Exact keeper identities are recorded in `INPUT_IDENTITIES.json`; the final ready-file inventory identifies the frozen report/map and keeper package.
+The original return's keeper set included the permitted Git inputs under `keeper_inputs/frozen/` and `keeper_inputs/excerpts/`.
 
-The reconstruction utility was run against the local pinned Git object store. All fourteen retained files/excerpts matched the initial extraction and delivered copies by size and SHA-256. That utility checks the byte reconstruction route only; no clean-clone execution is claimed. Primary-image inspection and the focused source-fidelity assessment were performed separately and are mapped above and below.
+The reconstruction utility was run against the local pinned Git object store. All fourteen delivered files/excerpts matched the initial extraction and delivered copies. That utility checks the byte reconstruction route only; no clean-clone execution is claimed. Primary-image inspection and the focused source-fidelity assessment were performed separately and are mapped above and below.
 
 ## Clause-to-source comparison map
 
@@ -117,4 +100,4 @@ The strongest attempted refutation was a transfer from real Z-numbers or their c
 
 P10's opening count fragment continues an excluded preceding page, and its (23) reference was not followed. That antecedent remains unresolved contextual reading and provides no assessed support. The incomplete C66 sentence remains unfinished. No other contextual ambiguity was identified that blocks the literal packet comparison.
 
-The full image set, exact allowed Git keeper set, both manifests, identity inventory, extraction utility, rendering utility, REPORT and SOURCE_MAP constitute the completed private delivery. The final frozen file identities are listed in the atomically published `handoff.ready.json`. Own observations, continuation, boundary/resource/closure records, original extraction, and reconstruction-check copy remain private residuals. All owned synchronous jobs completed; no background job or delegated writer was launched. No canonical corpus home was edited. The operator separately owns retention and integration.
+No canonical corpus home was edited.

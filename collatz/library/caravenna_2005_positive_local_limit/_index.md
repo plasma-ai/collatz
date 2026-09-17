@@ -8,14 +8,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T08:47:00Z
-updated: 2026-09-15T09:05:00Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/caravenna_2005_positive_local_limit
 
 [[library/_index|..]]
 
-[[library/caravenna_2005_positive_local_limit/positive_local_limit.pdf|positive_local_limit.pdf]]: ...
+[[library/caravenna_2005_positive_local_limit/caravenna_2005_positive_local_limit.pdf|caravenna_2005_positive_local_limit.pdf]]: ...
 
 [[library/caravenna_2005_positive_local_limit/theorem_2|theorem_2]]: Theorem 2 on printed page 2: a uniform conditioned local limit on
 a translated lattice. The Bernoulli tilt meets the hypotheses,
@@ -27,7 +27,8 @@ Francesco Caravenna, *A Local Limit Theorem for random walks conditioned
 to stay positive*, [arXiv:math/0406182v2](https://arxiv.org/abs/math/0406182v2),
 5 November 2005. The inspected copy is the twenty-page
 [primary PDF](https://arxiv.org/pdf/math/0406182v2). Held as
-[positive_local_limit.pdf](positive_local_limit.pdf): 285,803 bytes, SHA-256
+[caravenna_2005_positive_local_limit.pdf](caravenna_2005_positive_local_limit.pdf):
+285,803 bytes, SHA-256
 `9ce23a5eb1b9328a2d96309acd1c4c34e3d3806e93950450d9593a112d7e7b6d`.
 
 **Read status: claims checked, selected scope.** Printed pages 1--2 were

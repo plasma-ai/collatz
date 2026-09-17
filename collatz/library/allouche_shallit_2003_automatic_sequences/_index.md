@@ -22,11 +22,16 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/allouche_shallit_2003_automatic_sequences/allouche_shallit_2003_automatic_sequences.pdf|allouche_shallit_2003_automatic_sequences.pdf]] is the canonical source.
 
+Held as
+[allouche_shallit_2003_automatic_sequences.pdf](allouche_shallit_2003_automatic_sequences.pdf):
+3,037,170 bytes, SHA-256
+`37c0d6512b86578450da9a7d46a1a0ef323c3a2c271d33a02cdab357ed50d1fc`.
+
 ## Digest and reading status
 
 Jean-Paul Allouche and Jeffrey Shallit, *Automatic Sequences: Theory,
 Applications, Generalizations*, Cambridge University Press, 2003
-(587 pp.). Held as a sponsor-purchased copy. Chapter 3 (numeration
+(587 pp.). The held copy is sponsor-purchased. Chapter 3 (numeration
 systems) is the citation base for Ostrowski numeration as
 [[theory/g0_cycles/L187_rung_sum_completeness/_index|L187 consumes it: the
 unique-digit-expansion and carry rules its rung-sum enumeration

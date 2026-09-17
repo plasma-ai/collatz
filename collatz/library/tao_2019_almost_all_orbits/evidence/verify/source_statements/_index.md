@@ -25,11 +25,13 @@ The reviewed subject is `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
 The [original source map](assets/SOURCE_MAP.md.txt) records the clause-level
 findings, fourteen separately labeled consumer excerpts and four-way account of
 rendering, display, contextual reading and assessment. Both are the reviewer's
-documents, findings theirs; their per-file digests, the inventories of
-repository operating-policy files and deployed operating files, the
-delivery-marker sentences and the reviewer's deployment identifier were taken
-out under convention 9, and their subject revision, paths, scope and verdict
-are unchanged.
+documents, findings theirs; their per-file digests, byte counts and Git blob
+identifiers, the inventories of repository operating-policy files and deployed
+operating files, the mentions of the deployed operating manifest, the
+delivery-marker, configuration, subscription-table and accounting sentences and
+the reviewer's deployment identifier were taken out under convention 9; the
+reviewer is named by role and model, and their subject revision, paths, scope
+and verdict are unchanged.
 
 ## Frozen subject and filing boundary
 
@@ -55,17 +57,19 @@ The reviewer also read holding-policy lines 970–1013 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that commit. The source map's input inventory lists the mathematical inputs
 only; the operating-environment files the reviewer could read (repository
-instructions, wiki conventions, campaign guides and the deployed node files)
-are named in prose as isolation facts and omitted from the inventory because
-they are not mathematical inputs. The
-report describes the return the reviewer delivered (its readiness marker,
-keeper inputs, identity audit, page record, page images and extraction
-helper); that return is not kept, and the subject pages, the consumer excerpts
-below and the held PDF are what remain of it.
+instructions, wiki conventions and campaign guides) are named in prose as
+isolation facts and omitted from the inventory because they are not
+mathematical inputs. The report and source map describe the return the
+reviewer delivered under `keepers/` (frozen inputs, manifest, identity audit,
+page record, twelve page renders and the extraction helper); none of it is
+tracked in this repository. What remains of it are the subject pages and
+consumer excerpts under `assets/subject/` and the held PDF; the renders are
+reproducible from the held PDF with the page-limited commands the report
+gives.
 
 ## Primary and actual exposure
 
-The primary is the 1,774,306-byte
+The primary is the
 [held source PDF](../../../tao_2019_almost_all_orbits.pdf) on the
 [source card](../../../_index.md). The reviewer reports
 its title-page arXiv v7 identity dated 16 July 2026. The 2022 journal edition,
@@ -135,7 +139,7 @@ The reviewer reports an eligible separate context without authorship,
 collaboration, prior review or private author/root context, using its own frozen
 inputs and images. It reports no excluded consumer reading, reference following,
 external acquisition or delegation. Those are preserved reviewer assertions,
-not historical isolation facts newly certified by the filing agent.
+not historical isolation facts newly certified at filing.
 
 The original report leaves source proofs, mechanisms and contextual results
 unverified: among them Remark 1.4, Theorem 1.6 and deductions, Proposition 1.9,
@@ -147,7 +151,8 @@ The detailed F01–F10 attacks and exclusions remain in the originals.
 
 The historical `keepers/extract_frozen.py` command in the original report
 required a caller-supplied clone containing the exact reviewed commit, the exact
-manifest and a new destination. That object is not in this repository's
-history; use the preserved subject pages and excerpts directly. Original
-rendering instructions likewise confer no fresh assessment; no PDF was parsed,
-rendered or viewed during this retention assembly.
+manifest and a new destination. Neither the helper nor the manifest is
+retained, and that commit is not in this repository's history; use the
+preserved subject pages and excerpts directly. Original rendering instructions
+likewise confer no fresh assessment; no PDF was parsed, rendered or viewed
+during this retention assembly.

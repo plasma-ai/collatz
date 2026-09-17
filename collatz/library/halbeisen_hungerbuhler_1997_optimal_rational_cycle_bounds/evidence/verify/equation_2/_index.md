@@ -14,13 +14,12 @@ updated: 2026-09-11T06:30:10Z
 
 ***
 
-The [original report](assets/REPORT.txt) records **PASS /
+The [original report](assets/REPORT.md.txt) records **PASS /
 refutation-failed**, limited to finite-definition and source-notation fidelity
-and the expressly commissioned finite consumer normalization and reindexing.
-The [source map](assets/SOURCE_MAP.txt) gives its comparisons, actual access and
-unresolved locations. This focused assessment awards no claim tier and
-accepts no source proof, cycle result, program correctness or Collatz
-application.
+and the expressly commissioned finite consumer normalization and reindexing. The
+[source map](assets/SOURCE_MAP.md.txt) gives its comparisons, actual access and
+unresolved locations. This focused assessment awards no claim tier and accepts
+no source proof, cycle result, program correctness or Collatz application.
 
 ## Exact subject and independence
 
@@ -42,14 +41,13 @@ that file at the reviewed revision is byte-identical to its copy at main
 revision `d0da78f6b72e`, so `git show d0da78f6b72e:<path>` recovers it.
 Whole-file identity processing does not enlarge those consumer ranges.
 
-The reviewer identifies itself as an isolated CLI Codex / gpt-6-astra
-context. It reports no subject authorship, collaboration or prior use, no
-supplied private author explanation or earlier review, empty subscriptions and
-no ungranted semantic exposure. It independently rendered, displayed and read
-PDF pages 1–3. These are attributed findings from its original report; this
-filing does not certify unobserved operator or session actions. The earlier
-incomplete examination remains separate and unchanged and supplies no
-scientific credit.
+The reviewer is an isolated fresh-context reviewer (Codex, gpt-6-astra). It
+reports no subject authorship, collaboration or prior use, no supplied private
+author explanation or earlier review, and no ungranted semantic exposure. It
+independently rendered, displayed and read PDF pages 1–3. These are attributed
+findings from its original report; this filing does not certify unobserved
+actions. The earlier incomplete examination remains separate and unchanged and
+supplies no scientific credit.
 
 The three imports were selected explicitly from the reviewed revision. Its
 parent already held author edits and was not the canonical base. The
@@ -97,17 +95,25 @@ the retained report.
 
 ## Preserved records
 
-The [original report](assets/REPORT.txt) and [source map](assets/SOURCE_MAP.txt)
-are the examiner's documents; every comparison, excerpt range, read-scope
-statement and finding is theirs. The source map's input inventory lists the
-mathematical inputs only; the operating-environment files the examiner could
-read (repository instructions, wiki conventions, campaign guides and the
-deployed node files) are named in prose as isolation facts and omitted from
-the inventory because they are not mathematical inputs. Per-file SHA-256
-columns and hash sentences and the reviewer's deployment identifier were taken
-out of both documents under convention 9; the subject revision, paths, read
-scopes, findings and PASS verdict are unchanged. The reviewed source pages are
-preserved under `assets/subject/` as described above.
+The [original report](assets/REPORT.md.txt) and [source
+map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every comparison,
+excerpt range, read-scope statement and finding is theirs. They were renamed
+from `REPORT.txt` and `SOURCE_MAP.txt` to the sibling records' names. The source
+map's input inventory lists the mathematical inputs by path and reading depth;
+the repository pages the examiner read as operating context (README, wiki
+conventions and campaign guides at the subject revision) are named in prose as
+isolation facts and omitted from the inventory because they are not mathematical
+inputs. Under convention 9 the following were taken out of both documents:
+per-file SHA-256 columns and hash sentences; byte counts and Git blob ids of
+repository files, manifests and slices; the reviewer's deployment identifiers,
+so that the reviewer is named by role and model only; the inventory of the
+reviewer's own deployment files; and the passages recording the reviewer's
+operating context and delivery state, which `wiki/verification.md` excludes from
+the durable record. The sentences that described the delivered input copies,
+page images, helpers and records as retained were put in the past tense, so that
+they describe the original return. The subject revision, paths, read scopes,
+comparisons, findings and PASS verdict are unchanged. The reviewed source pages
+are preserved under `assets/subject/` as described above.
 
 The examiner's three page images, the input manifest, rendering record and
 reconstruction helper, and the delivery marker from the original return are
@@ -117,12 +123,3 @@ images are reproducible from the held PDF at the recorded pages and
 resolution, and the helper was never mathematical evidence and was not
 executed during filing. Historical absolute paths in the original documents
 are provenance, not dependencies needed to inspect the retained records.
-
-## Documentary limits
-
-Later intake records preserved contradictory original closure summaries (a
-false generic handoff-marker flag and a zero image count despite matching
-keeper identities and three images); the producing code was not audited and
-the twenty frozen keepers did not change. Spending and resource holds remain
-external operational records; this filing asserts no total bill or current
-resource position. These qualifications add no mathematical coverage.

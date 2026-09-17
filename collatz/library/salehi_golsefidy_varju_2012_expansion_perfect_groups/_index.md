@@ -30,6 +30,11 @@ is the canonical source: Alireza Salehi Golsefidy and Péter P. Varjú,
 while its title date is November 12, 2018. Both dates occur in this same
 holding; their cause is not established here. The PDF contains 62 pages.
 
+Held as
+[salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf](salehi_golsefidy_varju_2012_expansion_perfect_groups.pdf):
+654,686 bytes, SHA-256
+`3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68`.
+
 The inherited journal citation is *Geom. Funct. Anal.* **22** (2012),
 1832–1891. That publication information has not been independently checked
 against the inspected primary pages, and the journal version has not been read.
@@ -47,7 +52,8 @@ Finiteness of $S$ is explicit in the abstract; the theorem itself does not
 repeat that word. The extraction preserves this distinction and the separate
 large-prime-factor wording of the abstract and introduction.
 
-**Read status: partial statement/definition extraction.** Theorem 1 as printed
+**Read status: claims checked**, limited to Theorem 1 as printed and the
+enumerated definitions; the rest of the paper is unread. Theorem 1 as printed
 and the enumerated definitions were compared clause by clause with page images.
 This is an author reading, not a fully closed import interface or independent
 acceptance. No source proof was followed or verified. No theorem estimate is

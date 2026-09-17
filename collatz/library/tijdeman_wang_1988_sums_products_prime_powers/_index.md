@@ -5,17 +5,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-09T19:02:04Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # library/tijdeman_wang_1988_sums_products_prime_powers
 
 [[library/_index|..]]
 
-[[library/tijdeman_wang_1988_sums_products_prime_powers/source.pdf|source.pdf]]: ...
-
 [[library/tijdeman_wang_1988_sums_products_prime_powers/theorem_4|theorem_4]]: Theorem 4: exceptional shape and four decompositions for large rational
 numbers with more than three prime-power representations.
+
+[[library/tijdeman_wang_1988_sums_products_prime_powers/tijdeman_wang_1988_sums_products_prime_powers.pdf|tijdeman_wang_1988_sums_products_prime_powers.pdf]]: ...
 
 ***
 
@@ -23,7 +23,7 @@ numbers with more than three prime-power representations.
 
 R. Tijdeman and Lianxiang Wang, *Sums of products of powers of given prime numbers*, Pacific Journal of Mathematics 132(1) (1988), 177–193.
 
-[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal PDF, including publisher cover and back matter; journal year verified on the printed title page. Held as [source.pdf](source.pdf): 1,500,476 bytes, SHA-256 `dd2668115132836b858ee757e868cd445fbfddb23f3ccf2ef7f81459104d5141`. The inspected PDF is retained unchanged. Page references use printed journal pagination.
+[Public bibliographic record](https://msp.org/pjm/1988/132-1/p10.xhtml). Journal PDF, including publisher cover and back matter; journal year verified on the printed title page. Held as [tijdeman_wang_1988_sums_products_prime_powers.pdf](tijdeman_wang_1988_sums_products_prime_powers.pdf): 1,500,476 bytes, SHA-256 `dd2668115132836b858ee757e868cd445fbfddb23f3ccf2ef7f81459104d5141`. The inspected PDF is retained unchanged. Page references use printed journal pagination.
 
 ## Digest and reading status
 

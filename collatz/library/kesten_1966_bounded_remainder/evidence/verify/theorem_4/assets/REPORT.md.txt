@@ -8,8 +8,7 @@ and explicit application limits found no concrete mismatch. Here
 **refutation-failed** concerns only that fidelity assertion. It is not a truth,
 proof, historical-verification, application, claim-standing, or tier verdict.
 
-Reviewer: the independent CLI Codex session on the library review node for
-this source.
+Reviewer: an isolated fresh-context reviewer (Codex, gpt-6-astra).
 Frozen subject: `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
 
 The full source-page subjects are:
@@ -27,18 +26,12 @@ attribution, conventions, and explicit application limits assessed. The partial
 sentences at the excerpt boundaries were not completed from neighboring lines.
 
 The sole primary was the held PDF at
-`collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf`,
-3,476,268 bytes.
+`collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf`.
 Only original one-based PDF pages **1, 2, and 11** were rendered, displayed,
 or read. The source packet supplies the explicit definitions needed for this
 statement comparison; no proof-derived closure was supplied.
 
-The exact supplied Git-input manifest is retained as `INPUT_MANIFEST.json`:
-13,016 bytes.
-Its commissioned original was the copy in the input directory of the run.
-`OPERATING_INPUTS.json` separately identifies the accepted deployment: 2,455
-bytes.
-`SOURCE_MAP.md` gives every input identity, allowed excerpt, actual access,
+`SOURCE_MAP.md` gives every input path, allowed excerpt, actual access,
 comparison location, image identity, and reconstruction procedure.
 
 ## What the source explicitly states
@@ -148,61 +141,42 @@ packet that prevents the commissioned comparison.
 
 ## Independence and input control
 
-This session neither authored nor collaborated on the frozen subject and had
+This reviewer neither authored nor collaborated on the frozen subject and had
 not previously built on it. It read only the commissioned frozen inputs,
-permitted operating material, and its own continuation/outputs. No author
-handoff, private reasoning, prior report, private root note, message, or author
-image was supplied or read. It generated the displayed images itself.
+permitted operating material, and its own outputs. No author handoff, private
+reasoning, prior report, private note, message, or author image was supplied
+or read. It generated the displayed images itself.
 
-Before any operating content read, own HEAD and the input-manifest hash were
-checked. All 11 Git inputs matched the pinned commit, mode, blob SHA-1, size,
-and SHA-256; all 10 regular deployed operating files matched their manifest.
-The current worktree operating-policy bytes and the rendered charter pin also
-matched. The selected-path archive stayed in memory while excerpt-limited
-files were sliced with `splitlines(keepends=True)` and the named inclusive
-ranges. Only the three permitted slices were written, retaining path/range
-labels and exact byte hashes. No omitted consumer or holding-policy content
-was displayed. Rechecks at the examination boundaries found no identity drift.
+All 11 Git inputs matched the manifest at the pinned commit before any
+operating content read. The selected-path archive stayed in memory while
+excerpt-limited files were sliced with `splitlines(keepends=True)` and the
+named inclusive ranges. Only the three permitted slices were written, retaining
+path/range labels. No omitted consumer or holding-policy content was displayed.
+Rechecks at the examination boundaries found no identity drift.
 
-The verified deployment records `gpt-6-astra`, effort `max`, CLI agents disabled,
-no per-step model/effort/agent override, `blind: true`, `sealed: true`,
-`local: true`, `sync: false`, `detached: false`, `backstop: false`, and zero
-child/depth/descendant caps. These are configuration observations, not an audit
-of the provider or launcher. Operator-owned pre-start checks were not repeated
-through excluded `.codex/` or credential reads. Own subscription queries were
-empty at the first post-start boundary, the preparation close, and the WORK
-entry before substantive reading, the WORK close, and the final package
-boundary. Empty tables support isolation without proving
-reading history; the actual reads are separately disclosed.
-
-No inbox/activity/process census, broad repository search, external source,
-worker/delegation, message, synchronization, merge, project commit, corpus gate,
-or station validator was used. STOP was checked with exists-or-symlink semantics
-at natural boundaries and was absent. Resource checks were observed without
-extending authority; private continuation retains their operational details.
+No broad repository search, external source, delegation, message,
+synchronization, merge, project commit, or corpus gate was used.
 
 The initial extraction verifier's unnecessary tar-mode assertion failed because
 the archive header was 0664 while the required Git mode was 100644. The content
 identities matched. Removing only that extra assertion retained the commissioned
 Git-mode check. This mechanical error caused no input drift, excluded exposure,
-or node retry. A truncated early operating display was repaired by complete
-bounded rereads of the affected anatomy and charter documents.
+or retry. A truncated early operating display was repaired by complete
+bounded rereads of the affected documents.
 
 ## Reproducibility and delivery
 
-The package retains byte-identical permitted inputs under `inputs/git/`, with
-whole excerpt-limited files replaced by their separate range slices; accepted
-deployed operating documents under `inputs/deployed/`; and the four reviewer-
-created images under `images/`. The root manifests identify every source byte.
+The original return held byte-identical permitted inputs under `inputs/git/`,
+with whole excerpt-limited files replaced by their separate range slices, and
+the four reviewer-created images under `images/`.
 `reconstruct_inputs.py` rebuilds the permitted Git extraction from the exact
 commit and can reproduce the selected-page renders. It performs only mechanical
 identity/extraction/rendering work and supplies no mathematical proof check.
 The source map records the tool version, settings, and the page, resolution
 and crop of each image.
-The delivered helper was run into fresh own scratch with rendering enabled:
-all 12 allowed full/excerpt input files and all four images reproduced
-exactly. The ten delivered deployed files matched their accepted manifest.
-The recreated images were not additionally displayed.
+The delivered helper was run with rendering enabled: all 12 allowed
+full/excerpt input files and all four images reproduced exactly. The recreated
+images were not additionally displayed.
 
 The report was checked against the focused-review requirements in
 `wiki/verification.md` and `campaign/guides/verification.md`: exact subject,
@@ -211,16 +185,6 @@ comparisons, qualified findings, and reconstructible inputs are supplied.
 The whole-claim tier checklist, proof re-derivation, mathematical computational
 legs, live dependency grades, and independent grading are not commissioned.
 
-The substantive examination and final package checks are complete. The 31-file
-package contains the report, source map, two exact manifests, reconstruction
-helper, 12 permitted Git full/excerpt inputs, 10 accepted deployed inputs, and
-four reviewer-created images. `handoff.ready.json` identifies the frozen final
-paths, byte counts, and SHA-256 values and is the atomic publication marker.
-
-No owned background writer or job remains active. Private scratch retains the
-reviewer's extraction, access/identity records, original and reproduced renders,
-package checks, and continuation; the handoff marker lists those residual paths.
-They are not additional mathematical keeper inputs. The canonical corpus
-verification home has not been edited. Integration, historical verification,
-and any later claim or tier decision belong to the authorized recipient,
-outside this review.
+The canonical corpus verification home has not been edited. Integration,
+historical verification, and any later claim or tier decision belong outside
+this review.

@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf|bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf]] is the canonical source.
 
+Held as
+[bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf](bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf):
+340,204 bytes, SHA-256
+`1d69c93456687f09ed8c479c9e852dbade8fc811e60e2541ecc76fa7e1c3d1c5`.
+
 ## Digest and reading status
 
 Jean Bourgain, Sergei Konyagin, and Igor Shparlinski, *Distribution of elements

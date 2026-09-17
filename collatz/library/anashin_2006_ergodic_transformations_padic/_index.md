@@ -21,6 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/anashin_2006_ergodic_transformations_padic/anashin_2006_ergodic_transformations_padic.pdf|anashin_2006_ergodic_transformations_padic.pdf]] is the canonical source.
 
+Held as
+[anashin_2006_ergodic_transformations_padic.pdf](anashin_2006_ergodic_transformations_padic.pdf):
+309,941 bytes, SHA-256
+`df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4`.
+
 ## Digest and reading status
 
 Vladimir Anashin, *Ergodic transformations in the space of p-adic integers*,

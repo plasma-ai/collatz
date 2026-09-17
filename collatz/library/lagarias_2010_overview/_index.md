@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-09T19:02:04Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # The 3x+1 Problem: An Overview
 
 [[library/_index|..]]
 
-[[library/lagarias_2010_overview/source.pdf|source.pdf]]: ...
+[[library/lagarias_2010_overview/lagarias_2010_overview.pdf|lagarias_2010_overview.pdf]]: ...
 
 ***
 
@@ -25,7 +25,7 @@ The inspected [primary full text](https://arxiv.org/pdf/2111.02635v1) is
 2021; its first page explicitly identifies the 2010 publication. The deposit
 is not evidence of an updated 2021 survey.
 The inspected version is retained unchanged. Held as
-[source.pdf](source.pdf): 548,762 bytes, SHA-256
+[lagarias_2010_overview.pdf](lagarias_2010_overview.pdf): 548,762 bytes, SHA-256
 `e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b`.
 
 **Read status: claims checked only for the elementary map conventions in

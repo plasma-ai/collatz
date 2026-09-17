@@ -4,18 +4,17 @@
 
 Frozen commit: `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`; tree:
 `16f89ddcacb22787554f276053efb47858bc794f`. All Git-input rows use that same commit.
-`INPUT_MANIFEST.json`: 13459 bytes.
-Every whole-file mode/blob/size and every actual extracted-byte size below matched.
+Every whole-file identity and every extracted excerpt matched.
 
 ## Frozen subjects and primary
 
-| Repository path | Whole bytes | Mode / Git blob SHA-1 | Actual semantic access |
-| --- | ---: | --- | --- |
-| `collatz/library/zudilin_2007_three_halves_power_bound/_index.md` | 4058 | `100644` / `9390206532dbd291036dedd5b852710a0e999e69` | Entire frozen page read; only commissioned source-facing claims assessed. |
-| `collatz/library/zudilin_2007_three_halves_power_bound/theorem_1.md` | 5377 | `100644` / `b9513877786582251d5ac75ff59a6a1a00c5735b` | Entire frozen page read; only commissioned source-facing claims assessed. |
-| `collatz/library/zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf` | 539502 | `100644` / `71c08f6528e7ff40c54a341d4070048dd2ba8360` | Full images of PDF pages 1–4 only; four-category record below. |
-| `collatz/theory/g0_cycles/L229_w92_window/obstruction_map.md` | 6682 | `100644` / `9115032dbebefb2e4b2c0f74f35c0097f6adec23` | Only the separately labeled granted excerpt, in full. |
-| `collatz/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md` | 23926 | `100644` / `49cfea03ed4d4e7a11c9fd0b53d77b8058056f19` | Only the separately labeled granted excerpt, in full. |
+| Repository path | Actual semantic access |
+| --- | --- |
+| `collatz/library/zudilin_2007_three_halves_power_bound/_index.md` | Entire frozen page read; only commissioned source-facing claims assessed. |
+| `collatz/library/zudilin_2007_three_halves_power_bound/theorem_1.md` | Entire frozen page read; only commissioned source-facing claims assessed. |
+| `collatz/library/zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf` | Full images of PDF pages 1–4 only; four-category record below. |
+| `collatz/theory/g0_cycles/L229_w92_window/obstruction_map.md` | Only the separately labeled granted excerpt, in full. |
+| `collatz/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md` | Only the separately labeled granted excerpt, in full. |
 
 ## Exact excerpts
 
@@ -82,26 +81,25 @@ metadata; it was neither checked by counting nor inferred from printed ranges.
 
 ## Frozen operating policies
 
-| Repository path | Whole bytes | Mode / Git blob SHA-1 | Actual read coverage |
-| --- | ---: | --- | --- |
-| `README.md` | 5631 | `100644` / `b51acda76e911f8f6883c642c25b87035d8b17ff` | Full frozen text read. |
-| `wiki/anatomy.md` | 21493 | `100644` / `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | Full frozen text read. |
-| `wiki/verification.md` | 24138 | `100644` / `a9968cd02e2bb63496a7098d83ec50e034640e2b` | Full frozen text read. |
-| `campaign/AGENTS.md` | 4498 | `100644` / `2f385d9aa115192888a21de35592806cdae04fb3` | Full frozen text read. |
-| `campaign/guides/verification.md` | 15686 | `100644` / `c45aa5da368cc4cee09d0c621d4e137019845c43` | Full frozen text read. |
-| `AGENTS.md` | 6118 | `100644` / `74e7998b69b0af0652c56eb6b51d13e91bc25289` | Harness instructions read; frozen file mechanically checked only, not separately displayed. |
-| `collatz/library/_index.md` | 72281 | `100644` / `b9d8023d7e055469d8de56b1837bd27a25977e58` | Only lines 971–1014 read; whole file hashed opaquely. |
+| Repository path | Actual read coverage |
+| --- | --- |
+| `README.md` | Full frozen text read. |
+| `wiki/anatomy.md` | Full frozen text read. |
+| `wiki/verification.md` | Full frozen text read. |
+| `campaign/AGENTS.md` | Full frozen text read. |
+| `campaign/guides/verification.md` | Full frozen text read. |
+| `AGENTS.md` | Read as the supplied instructions; frozen file mechanically checked only, not separately displayed. |
+| `collatz/library/_index.md` | Only lines 971–1014 read; whole file hashed opaquely. |
 
 No general operating link was followed. Optional approach-vetting or Lean pages
 were not opened; the specific commission supplied the focused source-review rules.
 
-## Deployed operating identities and own records
+## Own records
 
-Additional actual reads comprised the two identity manifests; own frontier,
-identity/configuration/coverage/render/validation records and report/map drafts;
-own subscription/time/cost output; finish/stop command help; renderer availability
-and `pdftoppm -v` output. Own code and keeper files were authored/checked. Private
-raw records remain under this examination’s scratch; no unrelated file was read.
+Additional actual reads comprised the input manifest; own continuation,
+identity/coverage/render/validation records and report/map drafts; renderer
+availability and `pdftoppm -v` output. Own code and keeper files were
+authored/checked. No unrelated file was read.
 
 ## Reconstruction and scope limits
 

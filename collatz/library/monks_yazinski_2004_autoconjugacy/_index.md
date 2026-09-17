@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-17T04:55:48Z
+updated: 2026-09-17T09:26:49Z
 ---
 
 # Monks–Yazinski: the autoconjugacy of the 3x+1 function
 
 [[library/_index|..]]
 
-[[library/monks_yazinski_2004_autoconjugacy/source.pdf|source.pdf]]: ...
+[[library/monks_yazinski_2004_autoconjugacy/monks_yazinski_2004_autoconjugacy.pdf|monks_yazinski_2004_autoconjugacy.pdf]]: ...
 
 [[library/monks_yazinski_2004_autoconjugacy/theorem_2_1|theorem_2_1]]: Exact rational and positive-integer equivalences for the shortcut-map autoconjugacy.
 
@@ -25,7 +25,9 @@ function*, Discrete Mathematics **275** (2004), 219–236.
 The text read is the [author manuscript](https://monks.scranton.edu/files/pubs/AutoConjV13.pdf),
 dated July 10, 2002; page references below use that manuscript, not the journal
 pagination. No explicit redistribution license was established for this copy.
-Held as [source.pdf](source.pdf): 172,339 bytes, SHA-256
+Held as
+[monks_yazinski_2004_autoconjugacy.pdf](monks_yazinski_2004_autoconjugacy.pdf):
+172,339 bytes, SHA-256
 `3fcf49c2e0a24a65c6ed11cd25d34964e4949e26e6a381181c5e6d6ae31ed7e1`.
 
 **Read status: claims checked** for Theorem 2.1, including its final

@@ -26,12 +26,18 @@ selected source-facing consumer notes at subject
 it is not a new examination, a proof certificate or a claim/tier promotion.
 
 The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
-are the reviewer's documents, findings theirs; their per-file digests, the
-inventories of repository operating-policy files and deployed operating files,
-the delivery-marker sentence and the reviewer's deployment identifier were
-taken out under convention 9. The source page's later documentary status
-changes do not replace the exact examined source snapshots preserved under
-`assets/subject/`.
+are the reviewer's documents, findings theirs. Under convention 9 the following
+were taken out: per-file digests; byte counts and Git blob ids of repository
+files, manifests and slices; the inventories of the reviewer's own deployment
+files; the reviewer's deployment identifiers, so that the reviewer is named by
+role and model only; and the passages recording the reviewer's operating context
+and delivery state, which `wiki/verification.md` excludes from the durable
+record. The sentences that described the delivered input copies, page images,
+helpers and records as retained were put in the past tense, so that they
+describe the original return. The subject revision, paths, read scopes,
+comparisons, findings and verdict are unchanged. The source page's later
+documentary status changes do not replace the exact examined source snapshots
+preserved under `assets/subject/`.
 
 ## Reviewed subject
 
@@ -46,10 +52,10 @@ for the held PDF:
   source digest, 89 lines) and `corollary_2.md` (the extraction, 157 lines),
   both read in full;
 - `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md`,
-  lines 46-69, as `_index.md.lines-46-69.md.txt`: the assessed note is lines
+  lines 46-69, as `_index.md.lines-46-69.txt`: the assessed note is lines
   46-51 and lines 52-69 are unassessed context;
 - `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md`,
-  lines 31-43, as `_index.md.lines-31-43.md.txt`: the assessed note is lines
+  lines 31-43, as `_index.md.lines-31-43.txt`: the assessed note is lines
   31-35 and lines 36-43 are unassessed context.
 
 The primary is the
@@ -58,13 +64,13 @@ The primary is the
 PDF pages 1-4. The reviewer also read holding-policy lines 972-1015 of
 `collatz/library/_index.md` and the repository's operating and policy pages at
 that revision. The source map's input inventory lists the mathematical inputs
-only; the operating-environment files the reviewer could read (repository
-instructions, wiki conventions, campaign guides and the deployed node files)
+by path and reading depth; the repository pages the reviewer read as operating
+context (README, wiki conventions and campaign guides at the subject revision)
 are named in prose as isolation facts and omitted from the inventory because
-they are not mathematical inputs. The
-report describes the return the reviewer delivered (its readiness marker,
-frozen input copies, page images and helper utilities); that return is not
-kept, and the subject pages above and the held PDF are what remain of it.
+they are not mathematical inputs. The report describes the return the reviewer
+delivered (its frozen input copies, page images and helper utilities); that
+return is not kept, and the subject pages above and the held PDF are what
+remain of it.
 
 ## Statement scope and actual context
 
