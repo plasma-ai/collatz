@@ -180,7 +180,10 @@ in the claim folder's `Statement.lean`, proved in `Proof.lean` with
 the Syracuse bridge and orbit-window pins in `Fidelity.lean`. It
 passes the axiom audit (propext, Classical.choice, Quot.sound; no
 sorry, no native_decide) and renders the whole statement faithfully,
-confirmed by a non-author statement audit.
+confirmed by a non-author statement audit. No record of that statement
+audit (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's price side: the quarter-bit
@@ -193,7 +196,10 @@ into the LP hook]].
   [[theory/spine_potential/L142_syracuse_wedge_price/_proof|_proof]]; holding
   at tier 2 -- the kernel declaration `Collatz.L142.claim` (eight named
   parts) passes the axiom audit and renders the whole statement
-  faithfully, confirmed by a non-author statement audit.
+  faithfully, confirmed by a non-author statement audit. No record of
+  that statement audit (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record is
+  filed under `evidence/verify/` or the tier is revised.
 - [x] Machine evidence green in quick and full modes; the campaign's
   one evidence-precision finding (tie evaluation at the exit block)
   folded at source with no booking changed.

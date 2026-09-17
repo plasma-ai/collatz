@@ -136,7 +136,10 @@ field exists in the Lean corpus, passes the axiom audit (propext,
 Classical.choice, Quot.sound; no sorry, no native_decide), and
 renders the whole statement faithfully -- the floor-defined
 Christoffel words and the loophole classification included --
-confirmed by a non-author statement audit. The executed port path is
+confirmed by a non-author statement audit. No record of that statement
+audit (revision, scope, verdict) is retained in this repository; the
+tier rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised. The executed port path is
 recorded on the
 [[research/g0_cycles/c1_kernel_l375/doors/kernel_port/_index|kernel_port]]
 door.
@@ -154,7 +157,11 @@ landed and the prior-art boundary disclosed.
 - [x] Proved floors-free, both signs, with the loophole cells
   classified elementarily; evidence green in both modes.
 - [x] Tier 2: the named Lean declaration passes the axiom audit and
-  a non-author statement audit confirms whole-statement fidelity.
+  a non-author statement audit confirms whole-statement fidelity. No
+  record of that statement audit (revision, scope, verdict) is
+  retained in this repository; the tier rests on this card's
+  assertion until a record is filed under `evidence/verify/` or the
+  tier is revised.
 - [x] Novelty bounded against Knight's published exclusion; what
   this page adds (C1 at every rotation, both signs, powers, the
   loophole cells) is stated exactly.

@@ -140,8 +140,10 @@ C2'b into a proved Direction A and an exactly-located open Direction B\]\].
 
 **Standing.** Proved (see [_proof.md](_proof.md)), tier 2: the kernel triple
 below passes the axiom audit and renders the whole statement faithfully in
-seventeen named parts, each confirmed by a non-author statement audit. The
-claim carries the full
+seventeen named parts, each confirmed by a non-author statement audit. No
+record of that statement audit (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record is filed
+under `evidence/verify/` or the tier is revised. The claim carries the full
 kernel triple: `Collatz.L213.claim` proves `Collatz.L213.statement`
 (`lean/Collatz/Wall/L213_LastLetterShift/`, Statement/Proof/Fidelity beside the
 retained shift engine `Shift.lean` and the census leaf `Census.lean`), rendering
@@ -200,6 +202,9 @@ r7 frontier door is the live continuation.
   pinning and the nine-class census); the shift engine `towerOK_lastMod_iff`
   (with `directionA` and `last_letter_parity`) stays load-bearing beside the
   triple; whole-statement fidelity confirmed by non-author audit -- tier 2.
+  No record of that audit (revision, scope, verdict) is retained in this
+  repository; the tier rests on this card's assertion until a record is filed
+  under `evidence/verify/` or the tier is revised.
 - [ ] Direction B as posed here -- taken up by
   [[theory/wall/chains/L216_direction_b_confinement/_index|L216]], closed through r \<=
   6 by [[theory/wall/chains/L224_c2b_theorem_r6/_index|L224]]; the live continuation is

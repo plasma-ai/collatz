@@ -139,13 +139,19 @@ T_q u >= u at any q >= 100663/10^5, in both gauges) together with
 the gamma bracket, the budget bracket, and the K-L separation --
 passes the axiom audit (propext, Classical.choice, Quot.sound; no
 sorry, no native_decide), and renders the whole statement
-faithfully, confirmed by a non-author statement audit.
+faithfully, confirmed by a non-author statement audit. No record of
+that statement audit (revision, scope, verdict) is retained in this
+repository; the tier rests on this card's assertion until a record
+is filed under `evidence/verify/` or the tier is revised.
 
 ## Roadmap
 
 - [x] Proved, tier 2: the declaration `Collatz.L175.claim` exists in
   the Lean corpus, passes the axiom audit, and renders the whole
-  statement faithfully, confirmed by a non-author statement audit.
+  statement faithfully, confirmed by a non-author statement audit. No
+  record of that statement audit (revision, scope, verdict) is retained
+  in this repository; the tier rests on this card's assertion until a
+  record is filed under `evidence/verify/` or the tier is revised.
 - [x] Machine evidence green in quick and default modes; q-coverage is
   total (the potential argument covers q >= 21/20, the corner chain
   covers [100663/10^5, 21/20] with exact adjacency).

@@ -72,7 +72,10 @@ in the claim folder's `Statement.lean`, with the two transfer arms stated
 through L24's schema hypothesis at the two named instantiations), passes
 the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
 native_decide), and renders the whole statement faithfully, confirmed by a
-non-author statement audit.
+non-author statement audit. No record of that statement audit (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim in the interface stratum: the map bridges fixing
@@ -90,6 +93,9 @@ and nothing outstanding on the card.
   named instantiations.
 - [x] Holding at tier 2 -- the kernel declaration `Collatz.L25.claim`
   passes the axiom audit and renders the whole statement faithfully,
-  confirmed by a non-author statement audit.
+  confirmed by a non-author statement audit. No record of that statement
+  audit (revision, scope, verdict) is retained in this repository; the
+  tier rests on this card's assertion until a record is filed under
+  `evidence/verify/` or the tier is revised.
 - [x] The campaign's precision repairs are disclosed and absorbed into
   the proof page's case split and remark guard.

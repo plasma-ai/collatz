@@ -83,7 +83,10 @@ part defs, proof by the minimal-counterexample argument in `Proof.lean`,
 statement-fidelity pins in `Fidelity.lean`), passes the axiom audit
 (propext, Classical.choice, Quot.sound; no sorry, no native_decide), and
 renders the whole statement faithfully, confirmed by a non-author
-statement audit.
+statement audit. No record of that statement audit (revision, scope,
+verdict) is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the tier is
+revised.
 
 ## Roadmap
 
@@ -93,7 +96,10 @@ convergence, with no certificate-side content of its own to extend.
 - [x] Proved by the self-contained minimal-counterexample argument in
   [_proof.md](_proof.md); holding at tier 2 -- the kernel declaration
   `Collatz.L24.claim` passes the axiom audit and renders the whole
-  statement faithfully, confirmed by a non-author statement audit.
+  statement faithfully, confirmed by a non-author statement audit. No
+  record of that statement audit (revision, scope, verdict) is retained
+  in this repository; the tier rests on this card's assertion until a
+  record is filed under `evidence/verify/` or the tier is revised.
 - [x] Evidence green: the exhaustive finite-model search, the two
   zero-cost weakenings, mutation falsifiability, and the converse
   non-vacuity witness.

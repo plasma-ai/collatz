@@ -140,7 +140,10 @@ kill in the family factors through\]\].
 **Standing.** Proved (see [_proof.md](_proof.md)), tier 2: the kernel triple
 below passes the axiom audit and renders the whole statement faithfully,
 confirmed clause-by-clause (all 21 conjuncts) by a non-author statement
-audit. The claim carries the full
+audit. No record of that statement audit (revision, scope, verdict) is
+retained in this repository; the tier rests on this card's assertion until a
+record is filed under `evidence/verify/` or the tier is revised.
+The claim carries the full
 kernel triple: `Collatz.L212.claim` proves `Collatz.L212.statement`
 (`lean/Collatz/Wall/L212_ChainStructureTheorem/`, Statement/Proof/Fidelity
 beside the retained Theorem T engine `realized_iff_tower` and the suffix
@@ -208,7 +211,10 @@ the r \<= 6 closures -- lives on the r7 frontier door of
 - [x] Kernel triple `Collatz.L212.claim` (whole statement: D, T, V, Corollary
   VR, Corollary A, with the conventions parts), the Theorem T engine
   `realized_iff_tower` retained beside it; whole-statement fidelity confirmed
-  by non-author audit -- tier 2.
+  by non-author audit -- tier 2. No record of that audit (revision, scope,
+  verdict) is retained in this repository; the tier rests on this card's
+  assertion until a record is filed under `evidence/verify/` or the tier is
+  revised.
 - [x] The campaign's redundancy lemma stands recorded: Theorem T's r-level tower
   is implied by its level 0 alone.
 - [ ] The uniform-in-r mechanism past the r \<= 6 closures -- held on

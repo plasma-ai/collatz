@@ -99,7 +99,10 @@ mechanism, and the singleton and edge legs — failed to refute the claim;
 and the declaration named in the `lean:` field exists in the Lean corpus,
 passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry, no
 native_decide), and renders the whole statement faithfully, confirmed by a
-non-author statement audit.
+non-author statement audit. No record of that statement audit (revision,
+scope, verdict) is retained in this repository; the tier rests on this
+card's assertion until a record is filed under `evidence/verify/` or the
+tier is revised.
 
 **Area frame.** [[theory/g0_cycles/_index|The g0_cycles chapter frames this
 claim as the foundation stratum's map-convention anchor: the bridge
@@ -114,6 +117,9 @@ conclusion]].
 - [x] Tier 2: the kernel declaration `Collatz.L1.claim` passes the axiom
   audit and renders the whole statement faithfully (non-author statement
   audit); an independent fresh-context refutation campaign failed to refute.
+  No record of that statement audit (revision, scope, verdict) is retained
+  in this repository; the tier rests on this card's assertion until a
+  record is filed under `evidence/verify/` or the tier is revised.
 - [ ] Kernel-side bridge: a declaration identifying this claim's cycle
   encoding (finite sets) with the periodic-point encoding of
   [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]], so the two kernel

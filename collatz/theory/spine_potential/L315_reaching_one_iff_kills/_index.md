@@ -67,9 +67,12 @@ is consumed -- the equivalence layer is anchor-free.
 `lean:` field is kernel-proved, type-checks against its statement shell,
 passes the axiom audit (propext, Classical.choice, Quot.sound; no sorry,
 no native_decide), and renders the whole statement faithfully, confirmed
-by a non-author statement audit. The four component targets it relates --
-the charter conjecture and the three kills -- all remain open; the tier
-is the equivalence's, never theirs.
+by a non-author statement audit. No record of that statement audit
+(revision, scope, verdict) is retained in this repository; the tier
+rests on this card's assertion until a record is filed under
+`evidence/verify/` or the tier is revised. The four component targets it
+relates -- the charter conjecture and the three kills -- all remain
+open; the tier is the equivalence's, never theirs.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the campaign's three-front decomposition: the
@@ -80,7 +83,10 @@ chapter's three kill shells, which stay open by design]].
 
 - [x] The equivalence proved, holding at tier 2: `Collatz.L315.claim`
   is kernel-proved, passes the axiom audit, and renders the whole
-  statement faithfully, confirmed by a non-author statement audit.
+  statement faithfully, confirmed by a non-author statement audit. No
+  record of that statement audit (revision, scope, verdict) is retained
+  in this repository; the tier rests on this card's assertion until a
+  record is filed under `evidence/verify/` or the tier is revised.
 - [x] The assembly is anchor-free: the
   [[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] bridges
   forward, the orbit pigeonhole plus the kernel-proved horn partition

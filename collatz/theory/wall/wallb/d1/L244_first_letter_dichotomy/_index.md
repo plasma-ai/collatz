@@ -97,7 +97,11 @@ content: a joint-build statement-side verification including the
 domain-fixedness rider, and a full unfolding audit reducing both
 declarations to mathlib primitives and matching the dichotomy to its
 statement (the form deviation disclosed) and the owner form to the
-collapse congruence verbatim. This claim folder's
+collapse congruence verbatim. No record of those statement audits
+(revision, scope, verdict), nor the scrutiny record said to carry
+them, is retained in this repository; the tier rests on this card's
+assertion until a record is filed under `evidence/verify/` or the
+tier is revised. This claim folder's
 own machine leg is a bounded exact-arithmetic recheck of both
 displays over an explicit finite window in both signs.
 
@@ -110,6 +114,10 @@ with no doors.
   pass the axiom audit and render the whole statement faithfully,
   confirmed by non-author statement audit (plus two further
   independent statement audits, including a full unfolding audit).
+  No record of those statement audits (revision, scope, verdict) is
+  retained in this repository; the tier rests on this card's
+  assertion until a record is filed under `evidence/verify/` or the
+  tier is revised.
 - [x] The explicit-disjunction form deviation is disclosed as form,
   not content.
 - [x] The machine leg rechecks both displays in exact arithmetic

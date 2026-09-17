@@ -114,7 +114,10 @@ independent rho implementations, and both directions of clause (c) to n =
 13 — failed to refute the claim; and the declaration named in the `lean:`
 field exists in the Lean corpus, passes the axiom audit (propext,
 Classical.choice, Quot.sound; no sorry, no native_decide), and renders the
-whole statement faithfully, confirmed by a non-author statement audit.
+whole statement faithfully, confirmed by a non-author statement audit. No
+record of that statement audit (revision, scope, verdict) is retained in
+this repository; the tier rests on this card's assertion until a record is
+filed under `evidence/verify/` or the tier is revised.
 Chaining the kernel forms of L1 and
 L2 requires the cycle-encoding bridge noted on
 [[theory/g0_cycles/L1_cycle_bijection/_index|L1]].
@@ -139,7 +142,10 @@ realizability caveat is part of the statement, not a gap.
 
 - [x] Proved; tier 2: the declaration `Collatz.L2.claim` passes the
   axiom audit and renders the whole statement faithfully, confirmed by
-  a non-author statement audit.
+  a non-author statement audit. No record of that statement audit
+  (revision, scope, verdict) is retained in this repository; the tier
+  rests on this card's assertion until a record is filed under
+  `evidence/verify/` or the tier is revised.
 - [x] Survived an independent fresh-context refutation campaign
   (integral-realizer scan to n = 17, exhaustive formal-orbit and
   rho-bound checks).
