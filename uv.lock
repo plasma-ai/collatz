@@ -833,14 +833,15 @@ wheels = [
 
 [[package]]
 name = "plasma-wiki"
-version = "1.3.1"
+version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "pyyaml" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/be/24c9e0b8a2b42131cb347153a49c860766e2e8fbad768b1cd5e3aa817040/plasma_wiki-1.3.1.tar.gz", hash = "sha256:1ff5f098e0c171423f4e69a8f4796a89255b8f36c7b04e2caf7891e025c2f11b", size = 140718, upload-time = "2026-08-25T21:51:56.439Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/da/99/e1e495a874c5dffc20dfd87f46a296defa5c478326a52ec10080e6cc547e/plasma_wiki-1.4.0.tar.gz", hash = "sha256:61e0a9e526748d67a6b3a5e134cbcf53186b50c04e52aba807220a16303be77c", size = 178526, upload-time = "2026-09-17T21:19:41.438Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/98/23/62134ac7d3e38ca6801b722fd84c501820729de6ea29a3e0a9cb40ac0488/plasma_wiki-1.3.1-py3-none-any.whl", hash = "sha256:817eb562dc4c4d961c2549975c821acffb3b8f13bad59a0939df18813190e24c", size = 135887, upload-time = "2026-08-25T21:51:54.962Z" },
+    { url = "https://files.pythonhosted.org/packages/04/6b/dda89144deaae607f405afe744b6af644583767b1f6b3ba0056b13c35267/plasma_wiki-1.4.0-py3-none-any.whl", hash = "sha256:1b005cef5dbbe95ef1fd6eb4a98c3b35cf607a0267dcff448754163c8c330ac4", size = 165930, upload-time = "2026-09-17T21:19:39.875Z" },
 ]
 
 [[package]]
