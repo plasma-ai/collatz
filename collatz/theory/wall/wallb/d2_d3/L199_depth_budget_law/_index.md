@@ -178,7 +178,8 @@ every pinned census number by a structurally disjoint word-side DFS
 (no orbit iteration on the counting path), re-derived the bijection by
 explicit inverse construction, re-ran the frozen author evidence from
 committed bytes, and filed a clean dependency check — the only
-consumed premise, L167, stood at tier 1 at verdict filing; the SETTING
+consumed premise, L167, stood at tier 1 at verdict filing (L167 reads
+tier 0 in the live ledger since 5155ab64 lowered it); the SETTING
 import is definitional with the definition displayed inline. The
 commissioner's verdict is refutation-failed / contract met. The
 adopted keeper legs and the graded report live at

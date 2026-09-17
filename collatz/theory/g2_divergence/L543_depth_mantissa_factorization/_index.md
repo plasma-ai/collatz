@@ -136,7 +136,7 @@ modulo \(2\), but their first Syracuse letters are respectively \(2\) and
 the exact equality uses \(2^{E+1}\).  The evidence leg keeps this example as
 a negative control rather than silently adopting the stronger wording.
 
-**Cross-area alias (the in-tree tier-1 form).** The congruence-realization
+**Cross-area alias (the in-tree form).** The congruence-realization
 content of clauses (d)/(e) is an object other areas hold under their own
 names.  The dictionary sends the Syracuse word \((v_1,\dots,v_r)\) to the
 length-\(E\) T-parity word \(1\,0^{v_1-1}\cdots 1\,0^{v_r-1}\), with
@@ -212,13 +212,14 @@ No recorded schedule count is adopted.
 
 **Next:**
 
-1. Re-base clauses (d)/(e) on the in-tree tier-1 bijection, through the
-   word dictionary in the cross-area alias above:
+1. Re-base clauses (d)/(e) on the in-tree bijection, through the word
+   dictionary in the cross-area alias above:
    [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's window bijection]]
-   at \((k,d)=(E,l)\), or
-   [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A)]].  This is
-   the one move that replaces a quoted, author-recorded link in the CARRY/DEEP
-   supply chain feeding L566 and L567 with a tier-1 filed one.
+   (tier 1) at \((k,d)=(E,l)\), or
+   [[theory/g0_cycles/L118_joint_local_blindness/_index|L118 part (A)]] (tier 0,
+   author-recorded).  This is the one move that replaces a quoted,
+   author-recorded link in the CARRY/DEEP supply chain feeding L566 and L567
+   with an in-tree filed one.
 2. Audit clause (d) against the quoted convention for “scale,” preserving the
    \(2^{E+1}\) exact-word fence.
 3. Re-run both evidence modes before any consumer spends the congruence-class

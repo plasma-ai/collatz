@@ -274,7 +274,9 @@ runnable under `evidence/verify/`. No novelty is claimed (standing
 embargo; the components are classical and named as such — the
 parity-vector bijection Terras/Everett with Lagarias's 2-adic
 conjugacy, lifting the exponent at 2 — and the inverse-cylinder
-construction is published in substance).
+construction is published in substance). The statement's SETTING
+gloss "L379, tier 1" records the standing L379 held until 5155ab64
+lowered it; L379 reads tier 0 in the live ledger.
 
 ## Known consumers
 

@@ -46,8 +46,9 @@ exclusion. The strip verdict below is a true theorem, but **its conclusion on
 the residual class is subsumed**: the free zone
 `2^{d_r + O_r} <= 3^{O_r}(M+1)` — [[theory/g1_tower/L308_tower_ledger/_index|L308]](TL3)
 integer form (a) at ledger tier 0, composed with
-[[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s LOCK primitive as cited by
-[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a), also tier 0 — already
+[[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s LOCK primitive
+(also tier 0) as cited by
+[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) (tier 1) — already
 confines every 14/41 depth-strip anchor to `O_r < 1.6763·log2(M+1)`, hence
 to a finite opening window on every orbit whose odd-step count grows, with
 **no exception clause**. The strip theorem's own content is therefore the

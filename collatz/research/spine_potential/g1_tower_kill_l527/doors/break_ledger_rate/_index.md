@@ -1678,9 +1678,10 @@ produce a resource contradiction, at any `N`.
   `J`-account.
 - **Floor on that envelope (proved from
   [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](a) — tier
-  0, read live; refuted-as-stated at its independent verification on
-  card-surface defects with the mathematics surviving, the card carrying
-  the repairs from that verification — at `M = 1`).** All but finitely many attached hops have
+  1, read live; the pre-repair card refuted-as-stated at its independent
+  verification on card-surface defects with the mathematics surviving,
+  the repaired card carrying those repairs and surviving the post-repair
+  pass — at `M = 1`).** All but finitely many attached hops have
   `m_{r_i} m_{r_i^+} ≥ 3`, so the envelope is
   `≥ (N − c_O) log2 3 = Ω(N)`.
 - **Demand (conditional on

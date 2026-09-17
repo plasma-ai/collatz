@@ -185,7 +185,9 @@ candidate-proof as the statement labels it. Tier stays 0 throughout on
 this row's own gates (NBT-Q's candidate-proof rung; no fresh pass on the
 repaired card since the pin-70354aa1 cycle's coverage repairs landed);
 the consumed L577 row is read live at tier 1 (the batch
-dependency-ordered verify pass ran and booked it). Nothing here
+dependency-ordered verify pass ran and booked it). The statement's
+gloss "L379, tier 1" records the standing L379 held until 5155ab64
+lowered it; L379 reads tier 0 in the live ledger. Nothing here
 promotes.
 
 ## Roadmap

@@ -162,17 +162,18 @@ refuted-as-stated on two counts, repaired and disclosed here: (1) the
 unqualified "twin-symmetric throughout" clause fell to the exact
 twin-cycle counterexample now standing as the statement's PLUS-LANE
 ONLY fence; (2) the load-bearing imports — L577(A),(B),(D),(E),
-L578(a)–(d), L579(vi) — are tier-0 rows, so parts (b), (c) and (d)
-inherit provisional standing until those foundations pass their own
-verification (the propagation rule, disclosed loud; promotion is not
-this card's to make). The plus-lane package (a)–(h) itself — the
-`Q = 0` fence, the seed-27 tie, the all-anchor predecessor
-convention, and the exact score/bank algebra included — survived the
-pass's attacks at full strength. The repaired statement is
-author-recorded — not tier 1; its re-verification is owed. The pass's
-structurally disjoint harness is preserved runnable under
-`evidence/verify/`. Every proof re-walked whole within the authoring
-chain with zero gaps; nothing here promotes.
+L578(a)–(d), L579(vi) — then stood below independent verification,
+so parts (b), (c) and (d) inherited provisional standing (the
+propagation rule, disclosed loud; promotion is not this card's to
+make); L577, L578 and L579 read tier 1 in the live ledger. The
+plus-lane package (a)–(h) itself — the `Q = 0` fence, the seed-27
+tie, the all-anchor predecessor convention, and the exact score/bank
+algebra included — survived the pass's attacks at full strength. The
+repaired statement is author-recorded — not tier 1; its
+re-verification is owed. The pass's structurally disjoint harness is
+preserved runnable under `evidence/verify/`. Every proof re-walked
+whole within the authoring chain with zero gaps; nothing here
+promotes.
 
 ## Known consumers
 
@@ -191,18 +192,17 @@ chain with zero gaps; nothing here promotes.
 - [x] Statement, proof, and runnable evidence filed.
 - [x] Independent fresh-context adversarial pass — pre-repair
   statement adjudicated refuted-as-stated (the twin-symmetry clause;
-  the tier-0 standing of the L577/L578/L579 imports); the twin clause
-  is repaired to the PLUS-LANE ONLY fence with the exact
-  `5 → 7 → 10 → 5` counterexample on the card, the import standing is
-  disclosed in Current standing, and the pass's harness is adopted
-  under `evidence/verify/`. The plus-lane package (a)–(h) survived
-  whole.
+  the L577/L578/L579 imports then standing below independent
+  verification); the twin clause is repaired to the PLUS-LANE ONLY
+  fence with the exact `5 → 7 → 10 → 5` counterexample on the card,
+  the import standing is disclosed in Current standing, and the
+  pass's harness is adopted under `evidence/verify/`. The plus-lane
+  package (a)–(h) survived whole.
 - [ ] Fresh-context re-verification of the repaired statement.
-- [ ] The L577/L578/L579 foundations pass verification (the batch
-  pass) — parts (b), (c) and (d) ride their tier-0 standing until
-  then.
+- [x] The L577/L578/L579 foundations pass verification (the batch
+  pass) — all three read tier 1 in the live ledger, so parts (b), (c)
+  and (d) no longer inherit provisional standing from them.
 
 **Next:**
 
 1. Re-verification of the repaired statement.
-2. The import-foundation verifications as the batch pass lands.

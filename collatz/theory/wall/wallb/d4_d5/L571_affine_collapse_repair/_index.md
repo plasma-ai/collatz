@@ -206,7 +206,9 @@ statement (iv) called the six word<->class bijections identical — the one clau
 this row narrows; every other clause of L560 survived its independent
 verification, and the adopted refutation harness beside L560's evidence re-runs
 against this row's subject matter unchanged. The surviving fragments of both are
-restated here with proof rather than cited.
+restated here with proof rather than cited. The statement's two glosses "cited
+at tier 1" on L167 record the standing at bfff36c3; L167 reads tier 0 in the
+live ledger since 5155ab64 lowered it.
 
 **Tier 1.** The whole statement survived the independent batch
 fresh-context adversarial verification (its L571 section of the report

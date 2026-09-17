@@ -157,7 +157,9 @@ compound closure that uses the fifth family — L167 states that family by its
 parameter congruence `z == -inv(3) mod 2^(t+1)` and asserts no density for
 it, so nothing imported here carries the defective price; the affine identity
 and transport, the entire corrected price sheet, non-eating and survival, and
-the verdict are proved in `_proof.md`.
+the verdict are proved in `_proof.md`. The statement's two glosses "cited at
+tier 1" on L167 record the standing at bfff36c3; L167 reads tier 0 in the live
+ledger since 5155ab64 lowered it.
 
 **How to verify.** Read `_proof.md` in order: Lemma 4 (scaling) is the pivot —
 every price in Lemma 5 is one application of it, and the corrected compound row

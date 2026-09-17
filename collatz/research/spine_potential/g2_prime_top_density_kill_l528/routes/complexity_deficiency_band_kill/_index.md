@@ -230,7 +230,7 @@ sawtooth's word-level `(RES)` countermodel role.
 - **Band family (the kill's target)**: fires — and it reads value data
   (the collision step), so the word-ledger fence is satisfied, not
   violated; the word dies only as an orbit.
-- **Convergent realizers / L582** (proved, tier 1 read live):
+- **Convergent realizers / L582** (proved, tier 2 read live):
   consistent — every finite band prefix is convergent-realized; the
   kill is asymptotic, needing one fixed divergent integer realizing
   every prefix.

@@ -246,7 +246,9 @@ L34's verbatim, the finite-prefix realization fact is L600 THEOREM 2's, and
 the strategy — a 2-adic word satisfying every necessary condition, so that
 only integrality is missing — is the classical Z_2 shift obstruction the
 Bernstein–Lagarias conjugacy already carries. The prior-art
-sweep (Steiner / Simons–de Weger) remains owed.
+sweep (Steiner / Simons–de Weger) remains owed. The statement's gloss
+"L379, tier 1" records the standing L379 held until 5155ab64 lowered
+it; L379 reads tier 0 in the live ledger.
 
 ## Known consumers
 

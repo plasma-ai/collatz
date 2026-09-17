@@ -34,11 +34,11 @@ reduction — four mutations firing.
 **Status: open; tier 0 throughout.** Nothing here asserts a tier the tree can
 warrant beyond author-recorded standing. No claim id is minted.
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](i)–(ii)
-(tier 1) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) are
+(tier 2) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) are
 cited at their filed tiers;
-[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] and
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 1, read
-live.
+[[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 and
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 1,
+read live.
 
 ## Setting
 
@@ -164,7 +164,7 @@ computation `C_{s+d} = 3^d C_s + 2^s(3^d − 2^d)`,
 length `g_{N−1}` backwards by (i) gives
 `a_{end of run N−1} ≡ −2^{g_{N−1}} (mod 3^{D_N})`; reducing modulo
 `3^{d_{N−1}}` against (ii) gives `2^{g_{N−1}} ≡ 1 (mod 3^{d_{N−1}})`.
-**L582(ii)** (tier 1: `2` is a primitive root mod `3^k`) makes the order
+**L582(ii)** (tier 2: `2` is a primitive root mod `3^k`) makes the order
 `2·3^{d_{N−1}−1}`, which is even. ∎
 
 *The converse is false (computational evidence).* The divisibility does not

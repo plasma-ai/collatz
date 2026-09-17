@@ -33,9 +33,10 @@ finite-automaton impossibility and no downstream G2-prime kill is obtained.
 claim — it is the displayed integer recurrence, a representative bound, and
 unit arithmetic. On the conservative reading that the sign/twin context is
 premise-bearing, the live rows read at the pass were L146 and L147 (proved,
-tier 1), L260 and L261 (proved, tier 2), and L683 (proved, tier 1), none
-stale; L34 is the ghost identification target, and L528 is the open target,
-not a premise. No load-bearing citation sat below tier 1.
+then tier 1), L260 and L261 (proved, then tier 2), and L683 (proved, then
+tier 1), none stale at that revision; L34 is the ghost identification target,
+and L528 is the open target, not a premise. No load-bearing citation sat below
+tier 1 at that revision.
 
 ## No tier asserted
 

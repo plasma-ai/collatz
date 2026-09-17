@@ -167,7 +167,9 @@ two-sign errors. Any tier is asserted on independent verification, never
 by the author; the validity premises read live (L379 THEOREM U at tier 0,
 author-recorded; L561(e) and L557(c) at tier 1); L568 and L579 are
 terminology/identification-target citations only, not validity premises.
-Adoption history: adopted onto
+The statement's gloss "L379, tier 1" records the standing L379 held until
+5155ab64 lowered it; L379 reads tier 0 in the live ledger. Adoption
+history: adopted onto
 L428's ladder after a challenge pass of record (the identity
 machine-walked, both exhibits verified, two-sign completeness held),
 same-chain.

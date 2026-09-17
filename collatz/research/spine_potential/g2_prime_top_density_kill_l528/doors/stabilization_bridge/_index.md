@@ -35,9 +35,9 @@ out (ii) closes L528 by contradiction: NT — every fixed-width tame set
 finite, for every tail base — is a THEOREM on divergent orbits
 ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] +
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e),
-both tier 1), so any proof that Div ∧ H2_V forces cofinal tameness
-kills the residual outright. The old pd-clock-to-tame-clock coupling
-returns aimed the other way (the
+L683 at tier 2 and L325(e) at tier 1), so any proof that Div ∧ H2_V
+forces cofinal tameness kills the residual outright. The old
+pd-clock-to-tame-clock coupling returns aimed the other way (the
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]]
 retirement's bar-3 note). The residual's rank currently places out
 (iii) (force non-divergence) FIRST and this door second — this door's
@@ -108,7 +108,7 @@ its pinch is excluded before any attempt, per the vetting lens.
   blind to realizability — Stewart/Yu/Bugeaud-type included — can
   supply it below the kill's own strength. An engine hunt is not a
   separate leg worth pursuing. The unanchored full-coset variant dies
-  separately (L582(ii), tier 1: the full-coset minimum is
+  separately (L582(ii), tier 2: the full-coset minimum is
   identically 1).
 
 ## Candidate deaths (with bricks)

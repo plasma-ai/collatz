@@ -138,9 +138,11 @@ reviewed text only in its dependency paragraph's tier gloss on
 L10(a')/L115(i), which 5155ab64 changed. MASTER and the prefix cylinders
 consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
-(the statement's gloss "tier 1 read live" on L10(a')/L115(i) records the
-ledger as it stood when the statement was filed; both premises are consumed
-at the standing on their own cards); the finite-bank/anchor package consumes
+(the statement's glosses "tier 1 read live" on L10(a')/L115(i) and on L379
+record the standing at bfff36c3, the reviewed revision; L10, L115 and L379
+read tier 0 in the live ledger since 5155ab64 lowered them, and all three
+are consumed at the standing on their own cards); the finite-bank/anchor
+package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and

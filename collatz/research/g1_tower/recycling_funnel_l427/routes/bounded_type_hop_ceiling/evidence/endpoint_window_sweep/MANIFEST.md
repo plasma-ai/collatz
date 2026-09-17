@@ -60,12 +60,12 @@ python3 sweep.py            # full box (minutes); exit 0 = green
 python3 sweep.py --smoke    # small box smoke test (seconds)
 ```
 
-## Consumption (tiers read live at run time)
+## Consumption (tiers read live)
 
 L379 THEOREM U (tier 0, identity re-verified per hop), L591 (A.4)/(C.2)
 constants as filed (tier 0, consumed as printed, never sampled), L328
 EIM(14.3, 360, 1) (tier 0, consumed through the safe rational chain),
-L580(b) bridge identity shape (tier 0, re-verified exactly per window),
+L580(b) bridge identity shape (tier 1, re-verified exactly per window),
 L34 ghost (tier 0, as mutation control), L592/L610/L612/L613 statements
 (tier 0, cited for the boundary adjudication in the report -- none of
 their proofs is consumed by the harness).

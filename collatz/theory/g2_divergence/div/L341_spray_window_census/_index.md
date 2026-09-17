@@ -143,9 +143,12 @@ timeless-prose law. The divergence-forcing reading of (viii) rests on
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], claims of
 this corpus at tier 1; its finite-hover-mass antecedent is unconditionally
 satisfied on distinct-values orbits by
-[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b). What the
-tree cannot warrant has narrowed to this claim's own analytic clauses
-(v)-(vii), which remain at their recorded standing.
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b). The
+statement's gloss "at their tier-0 standing" on L533 and L534 records the
+standing at 9f9c5f8c; both read tier 1 since fb87dd6b and are consumed at
+the standing on their own cards. What the tree cannot warrant has narrowed
+to this claim's own analytic clauses (v)-(vii), which remain at their
+recorded standing.
 
 **How to verify.** `evidence/main.py` runs the exhaustive
 orbit-free census at j = 10 and 12 (`--full` adds j = 14): for

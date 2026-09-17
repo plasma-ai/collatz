@@ -158,7 +158,7 @@ e^{175·α^{2/3}} ceiling. A family whose first-hits track the CEILING
 is the first empirical signature that the true repulsion law lives
 at Vinogradov scale; its defining block condition is germ-scale by
 construction if it survives the convergent-realizer battery
-([[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]], tier 1,
+([[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]], tier 2,
 supplies the battery witnesses).
 
 ## Walls and lens

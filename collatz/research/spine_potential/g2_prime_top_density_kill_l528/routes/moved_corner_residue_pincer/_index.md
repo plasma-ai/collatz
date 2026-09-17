@@ -608,7 +608,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]](5)
    with the L577 contingency named (tier 1 read live), frame
    [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]] (proved,
-   tier 0 read live): corner empty + the post-FLOOR DIV side gives
+   tier 2 read live): corner empty + the post-FLOOR DIV side gives
    kill(FaceCARRY) and kill(FaceDIV), hence L528. The composed warrant
    is the contiguous held prefix only; with gaps 4 and 5 open the map
    warrants nothing about L528 — it navigates.
@@ -744,7 +744,7 @@ Mint, hold, and intake decisions on this page's audited material
 
 ## Fences
 
-- **L582** (proved, tier 1 read live) consumed, not violated: every
+- **L582** (proved, tier 2 read live) consumed, not violated: every
   finite prefix has convergent realizers, so the word law is a germ
   statement — only the infinitely-often form over the infinite word
   stands, and that is what the all-`j` pinch contradicts. The
