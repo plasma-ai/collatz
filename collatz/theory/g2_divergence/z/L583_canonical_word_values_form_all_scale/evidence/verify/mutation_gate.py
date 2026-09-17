@@ -21,7 +21,6 @@ REL = Path("math/g2_divergence/z/L583_canonical_word_values_form_all_scale/evide
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("frozen_archive_root")
-    parser.add_argument("--timeout", type=int, required=True)
     args = parser.parse_args()
     source = Path(args.frozen_archive_root).resolve() / REL
     text = source.read_text()
@@ -34,7 +33,6 @@ def main() -> int:
         path.write_text(mutant)
         proc = subprocess.run(
             [sys.executable, str(path)], text=True, capture_output=True,
-            timeout=args.timeout,
         )
     expected_mutants = ["ceiling b=66", "ceiling b=489", "ceiling b=24736"]
     seen = [s for s in expected_mutants if s in proc.stdout]

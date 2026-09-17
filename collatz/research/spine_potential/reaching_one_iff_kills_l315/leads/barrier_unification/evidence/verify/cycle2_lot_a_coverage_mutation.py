@@ -65,7 +65,6 @@ def main() -> int:
             check=False,
             text=True,
             capture_output=True,
-            timeout=60,
         )
         print(completed.stdout, end="")
         if completed.stderr:

@@ -1,10 +1,11 @@
-"""Bound one subprocess group and retain its identity and actual disposition.
+"""Run one subprocess group and retain its identity and actual disposition.
 
 Every post-spawn operation is inside the cleanup boundary. ``closed`` means
 the direct child was reaped and its dedicated process group was observed
 absent. Failed creation/custody or unobserved group closure stays unknown.
-Cleanup allows two seconds for TERM and two more for KILL, beyond the job
-deadline. A failed receipt write cannot bypass cleanup or certify closure.
+Cleanup allows two seconds for TERM and two more for KILL. A failed receipt
+write cannot bypass cleanup or certify closure. A stop file that exists before
+a launch stops the run there; the interrupted work stays incomplete.
 """
 
 import json
@@ -16,13 +17,13 @@ from pathlib import Path
 
 
 class Execution:
-    def __init__(self, directory, seconds):
+    def __init__(self, directory, stop_file=None):
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
         self.started = time.monotonic()
         self.launched_unix_seconds = time.time()
-        self.timeout_seconds = seconds
-        self.deadline = self.started + seconds
+        self.stop_file = None if stop_file is None else Path(stop_file)
+        self.stopped = False
         self.events = []
         self.environment = os.environ.copy()
         for key in ('VIRTUAL_ENV', 'UV_PROJECT', 'UV_PROJECT_ENVIRONMENT',
@@ -30,17 +31,12 @@ class Execution:
             self.environment.pop(key, None)
         self.save()
 
-    def remaining(self):
-        seconds = int(self.deadline - time.monotonic())
-        if seconds < 1:
-            raise TimeoutError('execution deadline exhausted')
-        return min(seconds, 3600)
-
     def save(self):
         (self.directory / 'execution.json').write_text(json.dumps({
             'supervisor_pid': os.getpid(), 'parallel_workers': 1,
             'launched_unix_seconds': self.launched_unix_seconds,
-            'timeout_seconds': self.timeout_seconds,
+            'stop_file': None if self.stop_file is None else str(self.stop_file),
+            'stopped': self.stopped,
             'elapsed_seconds': time.monotonic() - self.started, 'events': self.events,
         }, indent=2) + '\n')
 
@@ -55,6 +51,7 @@ class Execution:
     @classmethod
     def close_group(cls, process):
         # A leader that already exited may have left live group members.
+        # Closure grace after a stop or an abnormal exit; it bounds no mathematics.
         for signum in (signal.SIGTERM, signal.SIGKILL):
             try:
                 os.killpg(process.pid, signum)
@@ -70,15 +67,18 @@ class Execution:
                 time.sleep(0.01)
         raise TimeoutError('child/process-group closure unobserved after TERM/KILL')
 
-    def run(self, name, command, allowed=(0,), ceiling=3600):
-        seconds = min(self.remaining(), ceiling)
+    def run(self, name, command, allowed=(0,)):
+        if self.stop_file is not None and self.stop_file.exists():
+            self.stopped = True
+            self.save()
+            raise InterruptedError('stop-file')
         command = ['nice', '-n', '10', *map(str, command)]
         stdout_path = self.directory / f'{name}.stdout.txt'
         stderr_path = self.directory / f'{name}.stderr.txt'
         started = time.monotonic()
         with stdout_path.open('w') as stdout, stderr_path.open('w') as stderr:
             event = {'name': name, 'pid': None, 'process_group': None,
-                     'launched_unix_seconds': time.time(), 'timeout_seconds': seconds,
+                     'launched_unix_seconds': time.time(),
                      'command': command, 'returncode': None, 'closed': False,
                      'custody': 'unknown'}
             self.events.append(event)
@@ -91,18 +91,18 @@ class Execution:
                                            env=self.environment, start_new_session=True)
                 event.update(pid=process.pid, process_group=process.pid)
                 self.save()
-                print(f'{name}: PID {process.pid}, timeout {seconds}s', flush=True)
-                code = process.wait(timeout=seconds)
+                print(f'{name}: PID {process.pid}', flush=True)
+                code = process.wait()
             except BaseException as error:
                 event['error'] = f'{type(error).__name__}: {error}'
                 raise
             finally:
-                # Delay installed TERM/INT/ALRM exceptions until bounded
-                # cleanup and the final receipt attempt have completed.
+                # Delay installed TERM/INT exceptions until bounded cleanup
+                # and the final receipt attempt have completed.
                 previous_mask = None
                 try:
                     previous_mask = signal.pthread_sigmask(
-                        signal.SIG_BLOCK, {signal.SIGTERM, signal.SIGINT, signal.SIGALRM})
+                        signal.SIG_BLOCK, {signal.SIGTERM, signal.SIGINT})
                 finally:
                     try:
                         try:

@@ -59,21 +59,17 @@ def incomplete_summary(status):
     return {key: value for key, value in status.items() if key != 'inputs'}
 
 
-def generate(destination, cap, timeout, pilot_records=0):
+def generate(destination, cap, pilot_records=0, stop_file=None):
     destination = Path(destination).resolve()
     require(not destination.exists(), 'destination already exists; choose a fresh directory')
     require(type(pilot_records) is int and 0 <= pilot_records <= MAX_CANDIDATES,
             'pilot record limit outside resource bound')
-    require(type(timeout) is int and 1 <= timeout <= 3600, 'timeout must be 1..3600 seconds')
     inputs = input_record(cap)
     output = HOME / 'output'
     output.mkdir(exist_ok=True)
     directory = Path(tempfile.mkdtemp(prefix='generation_', dir=output))
-    execution = Execution(directory, timeout)
+    execution = Execution(directory, stop_file)
     print(f'Work files: {directory}', flush=True)
-
-    def expired(_signum, _frame):
-        raise TimeoutError('generation deadline; no completed input published')
 
     def interrupted(_signum, _frame):
         # Let the active subprocess's finally block close its process group.
@@ -81,10 +77,8 @@ def generate(destination, cap, timeout, pilot_records=0):
         signal.signal(signal.SIGINT, signal.SIG_IGN)
         raise InterruptedError('generation interrupted; input incomplete')
 
-    old_handler = signal.signal(signal.SIGALRM, expired)
     old_term = signal.signal(signal.SIGTERM, interrupted)
     old_int = signal.signal(signal.SIGINT, interrupted)
-    signal.alarm(timeout)
     try:
         rows = zero_classes(inputs)
         require(inputs['expected_candidates'] <= MAX_CANDIDATES, 'candidate resource limit')
@@ -96,13 +90,12 @@ def generate(destination, cap, timeout, pilot_records=0):
         }, indent=2) + '\n')
         print('Exact preflight: ' + json.dumps(census, sort_keys=True), flush=True)
         scanner_input(directory / 'input.txt', inputs)
-        flags_code, flags = execution.run('gmp_flags', ['pkg-config', '--cflags', '--libs', 'gmp'],
-                                         ceiling=30)
+        flags_code, flags = execution.run('gmp_flags', ['pkg-config', '--cflags', '--libs', 'gmp'])
         require(flags_code == 0, 'GMP flags unavailable')
         compiler = shlex.split(os.environ.get('CC', 'cc'))
         executable = directory / 'scanner'
         execution.run('build', [*compiler, '-O3', '-std=c11', '-Wall', '-Wextra', '-Werror',
-                      HOME / 'util/scanner.c', '-o', executable, *shlex.split(flags)], ceiling=60)
+                      HOME / 'util/scanner.c', '-o', executable, *shlex.split(flags)])
         raw_path = directory / 'case_2e55.tsv'
         accounting_path = directory / 'accounting.json'
         code, _ = execution.run('scan', [executable, H, cap, directory / 'input.txt',
@@ -121,8 +114,8 @@ def generate(destination, cap, timeout, pilot_records=0):
             with gzip.GzipFile(filename='', fileobj=target, mode='wb', mtime=0) as zipped:
                 shutil.copyfileobj(source, zipped)
         replay_code, replay_text = execution.run('replay', [sys.executable, '-B',
-            HOME / 'util/checker.py', '--manifest', metadata, '--certificates', witnesses,
-            '--timeout', execution.remaining()], allowed=(0, 3))
+            HOME / 'util/checker.py', '--manifest', metadata, '--certificates', witnesses],
+            allowed=(0, 3))
         require(replay_code == code, 'discovery and replay completion status differ')
         replay = json.loads(replay_text)
         require(replay['candidate_offsets_sha256'] == census['candidate_offsets_sha256'],
@@ -134,24 +127,19 @@ def generate(destination, cap, timeout, pilot_records=0):
             'result': replay, 'identity': identity,
         }, indent=2) + '\n')
         execution.save()
-        execution.remaining()
         destination.parent.mkdir(parents=True, exist_ok=True)
         # Never replace an old retained pair. A single same-filesystem rename
         # publishes both files only after exact replay; earlier failures leave
         # useful bytes in the original output work directory.
         require(not destination.exists(), 'destination appeared during generation')
         os.rename(ready, destination)
-        signal.alarm(0)
         print(json.dumps({'published': str(destination), 'result': replay,
                           'identity': identity}, sort_keys=True), flush=True)
         return replay_code
     except (ValueError, OSError, EOFError, subprocess.SubprocessError, TypeError, KeyError) as error:
-        signal.alarm(0)
         status = incomplete(directory, inputs, error)
         print('INCOMPLETE ' + json.dumps(incomplete_summary(status), sort_keys=True), file=sys.stderr)
         return 2
     finally:
-        signal.alarm(0)
-        signal.signal(signal.SIGALRM, old_handler)
         signal.signal(signal.SIGTERM, old_term)
         signal.signal(signal.SIGINT, old_int)

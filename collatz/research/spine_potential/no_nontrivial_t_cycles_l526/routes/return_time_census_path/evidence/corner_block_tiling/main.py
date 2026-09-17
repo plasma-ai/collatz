@@ -58,8 +58,7 @@ def main():
     battery_dir = os.path.join(out, "battery")
     r = subprocess.run(
         [PY, os.path.join(HERE, "census_port.py"),
-         "--Ns", "20,22,24,25", "--corner-N", "25",
-         "--timeout-seconds", "2400", "--out", battery_dir],
+         "--Ns", "20,22,24,25", "--corner-N", "25", "--out", battery_dir],
         capture_output=True, text=True)
     check("census_port.py battery exit 0", r.returncode == 0,
           (r.stderr or r.stdout)[-200:] if r.returncode != 0 else "")

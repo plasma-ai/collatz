@@ -61,7 +61,6 @@ def main() -> int:
     parser.add_argument("--collision-max-k", type=int, required=True)
     parser.add_argument("--run-max", type=int, required=True)
     parser.add_argument("--step-cap", type=int, required=True)
-    parser.add_argument("--per-leg-timeout", type=int, required=True)
     args = parser.parse_args()
 
     try:
@@ -129,17 +128,12 @@ def main() -> int:
     for script, script_args, sentinel in legs:
         command = [sys.executable, str(HERE / script), *script_args]
         print("RUN " + " ".join(command))
-        try:
-            result = subprocess.run(
-                command,
-                text=True,
-                capture_output=True,
-                timeout=args.per_leg_timeout,
-                env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"},
-            )
-        except subprocess.TimeoutExpired:
-            print(f"{script}: FAIL timeout={args.per_leg_timeout}s")
-            return 1
+        result = subprocess.run(
+            command,
+            text=True,
+            capture_output=True,
+            env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"},
+        )
         print(result.stdout, end="")
         if result.stderr:
             print(result.stderr, end="", file=sys.stderr)

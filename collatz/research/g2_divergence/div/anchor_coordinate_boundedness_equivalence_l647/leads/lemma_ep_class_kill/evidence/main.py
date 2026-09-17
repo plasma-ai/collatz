@@ -9,7 +9,7 @@ the battery exits 0.  The courtesy transcript is rewritten on every run.
 from pathlib import Path
 import subprocess,sys
 E=Path(__file__).resolve().parent;O=E/'output';O.mkdir(exist_ok=True)
-p=subprocess.run([sys.executable,str(E/'util/probe_ep_class.py')],capture_output=True,text=True,timeout=120)
+p=subprocess.run([sys.executable,str(E/'util/probe_ep_class.py')],capture_output=True,text=True)
 (O/'ep_breadth.txt').write_text(p.stdout+p.stderr)
 if p.returncode:
     print((O/'ep_breadth.txt').read_text(),file=sys.stderr);raise SystemExit(p.returncode)

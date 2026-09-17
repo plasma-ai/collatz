@@ -33,13 +33,13 @@ L618_PY="$PWD/tmp/venv/bin/python3"
 ## Fifth-route mathematical attack
 
 ```sh
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . \
   --out-dir \
   tmp/execute/lot4/math_real
 
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . \
   --out-dir \
@@ -63,13 +63,13 @@ weight, duplicate monomial, universal-coprimality assertion, and bit count.
 ## Self-containment and reproducibility surface
 
 ```sh
-timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . \
   --out-dir \
   tmp/execute/lot4/surface_real
 
-timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . \
   --out-dir \
@@ -89,13 +89,13 @@ L337 dependency; every mutation flips its respective predicate.
 ## Frozen author reproduction
 
 ```sh
-timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . \
   --out-dir \
   tmp/execute/lot4/author_real
 
-timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . \
   --out-dir \
@@ -111,13 +111,13 @@ reject a false count of 17 and a one-byte report mutation.
 ## Verdict-time dependency check
 
 ```sh
-timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . \
   --out-dir \
   tmp/execute/lot4/dependency_real
 
-timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
+env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
   collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . \
   --out-dir \

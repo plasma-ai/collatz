@@ -87,7 +87,7 @@ git archive --format=tar a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc \
   math/g2_divergence/z/L583_canonical_word_values_form_all_scale \
   | tar -x -C <scratch>/frozen
 python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/mutation_gate.py \
-  <scratch>/frozen --timeout 120
+  <scratch>/frozen
 ```
 
 Expected: the mutant's own `ALL PASS` with `ceiling b=66`, `ceiling b=489`

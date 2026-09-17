@@ -117,22 +117,7 @@ static u64 rho_direct_mod(const std::vector<int>& word, u64 modulus) {
     return rho;
 }
 
-static void enforce_deadline(
-    const std::chrono::steady_clock::time_point& start, int timeout_seconds
-) {
-    auto elapsed = std::chrono::duration<double>(
-        std::chrono::steady_clock::now() - start
-    ).count();
-    if (elapsed > timeout_seconds) throw std::runtime_error("registered timeout reached");
-}
-
-static CellResult run_cell(
-    int j,
-    int r,
-    const std::string& outdir,
-    int timeout_seconds,
-    const std::chrono::steady_clock::time_point& global_start
-) {
+static CellResult run_cell(int j, int r, const std::string& outdir) {
     const auto conv = convergents();
     auto [p, q] = conv.at(j);
     auto [pnext, qnext] = conv.at(j + 1);
@@ -262,8 +247,6 @@ static CellResult run_cell(
                         << (s2 - s1) << '\t' << (s3 - s2) << '\t'
                         << x << '\t' << rp << '\n';
                 }
-                if ((res.raw & ((1u << 20) - 1)) == 0)
-                    enforce_deadline(global_start, timeout_seconds);
             }
         }
     }
@@ -341,27 +324,22 @@ static void write_json(const std::string& path, const std::vector<CellResult>& c
     }
     out << "  ],\n"
         << "  \"fallback_used\": false,\n"
-        << "  \"registered_raw_cap\": 50000000,\n"
-        << "  \"timeout_seconds\": 1800\n"
+        << "  \"registered_raw_cap\": 50000000\n"
         << "}\n";
 }
 
 int main(int argc, char** argv) {
     try {
         std::string outdir;
-        int timeout_seconds = 1800;
         for (int i = 1; i < argc; ++i) {
             std::string arg = argv[i];
             if (arg == "--out" && i + 1 < argc) outdir = argv[++i];
-            else if (arg == "--timeout-seconds" && i + 1 < argc)
-                timeout_seconds = std::stoi(argv[++i]);
-            else throw std::runtime_error("usage: census --out DIR [--timeout-seconds N]");
+            else throw std::runtime_error("usage: census --out DIR");
         }
         if (outdir.empty()) throw std::runtime_error("--out is required");
-        const auto start = std::chrono::steady_clock::now();
         std::vector<CellResult> results;
-        results.push_back(run_cell(5, 4, outdir, timeout_seconds, start));
-        results.push_back(run_cell(7, 5, outdir, timeout_seconds, start));
+        results.push_back(run_cell(5, 4, outdir));
+        results.push_back(run_cell(7, 5, outdir));
         write_json(outdir + "/census_raw.json", results);
         std::cout << "P3 modular census complete\n";
         for (const auto& c : results) {

@@ -2,9 +2,8 @@
 """Re-run the adopted probe legs from temp copies, keeping this dir byte-stable.
 
 Copies each probe script to its own scratch dir under the repo's
-git-excluded tmp/, runs it with a timeout, and asserts the verdict
-fields that carry the route page's quoted results. Exit 0 = every
-leg green.
+git-excluded tmp/, runs it, and asserts the verdict fields that carry
+the route page's quoted results. Exit 0 = every leg green.
 """
 
 import json
@@ -35,7 +34,7 @@ for leg in LEGS:
     shutil.copy(HERE / leg, work / leg)
     cp = subprocess.run(
         ["nice", "-n", "15", sys.executable, leg],
-        cwd=work, capture_output=True, text=True, timeout=900,
+        cwd=work, capture_output=True, text=True,
     )
     assert cp.returncode == 0, f"{leg} exited {cp.returncode}:\n{cp.stderr[-2000:]}"
     for vf in work.glob("*verdict*.json"):

@@ -23,7 +23,7 @@ def arrays(g,E):
 
 def lg(q):return math.log2(q.numerator)-math.log2(q.denominator)
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--q1-verdict',required=True);ap.add_argument('--max-seconds',type=float,default=120);a=ap.parse_args();start=time.monotonic()
+ ap=argparse.ArgumentParser();ap.add_argument('--q1-verdict',required=True);a=ap.parse_args();start=time.monotonic()
  old={r['g']:r for r in json.load(open(a.q1_verdict))['dp_rows']};rows=[];fail=[]
  for g in [25,30,40,50,75,100,150,200]:
   E=Ecanon(g);d=math.floor(1.5*g)+2;n=d-2;lower,F,T=arrays(g,E);K=F[g][E];P=0;S=Fraction(0);cells=[]
@@ -38,7 +38,6 @@ def main():
   rows.append({'g':g,'E':E,'d':d,'n':n,'weight_cells':len(cells),'log2_collision_multiplier':lg(X),
                'D2_weight':lg(A),'log2_ballot_correction':lg(corr),'ballot_correction':float(corr),
                'bound_n_plus_1':n+1})
-  if time.monotonic()-start>a.max_seconds:fail.append({'kind':'timeout','g':g});break
  result={'factorisation_ok':not fail,'rows':rows,'failures':fail,
          'memo':'At chosen depth, the all-code collision exponent equals the Renyi-2 divergence of the actual weight law from Binomial(n,1/2), up to the explicitly polynomial ballot correction.',
          'elapsed_seconds':time.monotonic()-start}

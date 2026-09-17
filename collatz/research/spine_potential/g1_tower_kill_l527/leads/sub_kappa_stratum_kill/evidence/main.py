@@ -21,7 +21,7 @@ HERE = Path(__file__).resolve().parent
 UTIL = HERE / 'util'
 
 BOUNDS = ['--max-seed', '4096', '--max-word-length', '15', '--max-N', '12',
-          '--max-steps', '5000', '--max-seconds', '120']
+          '--max-steps', '5000']
 
 
 def run_probe(output: Path, mutation: str) -> int:

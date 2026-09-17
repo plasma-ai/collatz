@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import itertools
 import json
-import signal
 from collections import Counter
 from pathlib import Path
 
@@ -164,11 +163,8 @@ def level(j: int, direct_limit: int) -> dict:
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--timeout-seconds", type=int, default=180)
     parser.add_argument("--direct-checks-per-level", type=int, default=1000)
     args = parser.parse_args()
-    signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("alarm")))
-    signal.alarm(args.timeout_seconds)
     args.out.mkdir(parents=True, exist_ok=True)
     rows = [level(j, args.direct_checks_per_level) for j in (7, 8)]
     result = {

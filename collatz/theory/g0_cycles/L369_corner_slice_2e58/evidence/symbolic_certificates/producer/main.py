@@ -7,7 +7,6 @@ repeating their discovery and does not invoke the independent checker.
 
 import argparse
 from pathlib import Path
-import signal
 import sys
 
 from test_controls import run_tests
@@ -19,7 +18,6 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--quick', action='store_true')
     args = parser.parse_args()
-    signal.alarm(1100)
     context = load_context()
     home = Path(__file__).resolve().parent.parent / 'assets'
     try:

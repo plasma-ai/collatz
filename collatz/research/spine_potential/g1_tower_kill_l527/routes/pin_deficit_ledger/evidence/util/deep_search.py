@@ -54,10 +54,14 @@ def main() -> None:
     ap.add_argument("--deficit-bits", type=int, required=True)
     ap.add_argument("--target-run", type=int, required=True)
     ap.add_argument("--min-odd-mass", type=int, required=True)
-    ap.add_argument("--timeout-seconds", type=float, required=True)
+    ap.add_argument(
+        "--max-transitions",
+        type=int,
+        required=True,
+        help="stop after N transitions; the retained run reached 765952",
+    )
     ap.add_argument("--json-out", type=Path, required=True)
     args = ap.parse_args()
-    deadline = time.monotonic() + args.timeout_seconds
     started = time.monotonic()
 
     beam = [
@@ -65,7 +69,8 @@ def main() -> None:
         for d in range(args.d0_min, args.d0_max + 1)
     ]
     transitions = 0
-    timed_out = False
+    ceiling_hit = False
+    ceiling_level = None
     witness = None
     global_best: list[tuple[int, int, State]] = []
     serials = itertools.count()
@@ -74,8 +79,9 @@ def main() -> None:
     for level in range(1, args.levels + 1):
         next_heap = []
         for state in beam:
-            if time.monotonic() >= deadline:
-                timed_out = True
+            if transitions >= args.max_transitions:
+                ceiling_hit = True
+                ceiling_level = level
                 break
             n2, o2, c2 = consume_block(state)
             modulus = 3**o2
@@ -89,8 +95,9 @@ def main() -> None:
             ):
                 pin = (a * pow(pow(2, n2 + seg_lo, modulus), -1, modulus)) % modulus
                 for dp in range(seg_lo, seg_hi + 1):
-                    if transitions % 4096 == 0 and time.monotonic() >= deadline:
-                        timed_out = True
+                    if transitions >= args.max_transitions:
+                        ceiling_hit = True
+                        ceiling_level = level
                         break
                     if dp > seg_lo:
                         pin = (pin * inv2) % modulus
@@ -128,9 +135,9 @@ def main() -> None:
                     if run >= args.target_run:
                         witness = child
                         break
-                if timed_out or witness is not None:
+                if ceiling_hit or witness is not None:
                     break
-            if timed_out or witness is not None:
+            if ceiling_hit or witness is not None:
                 break
         beam = [item[2] for item in sorted(next_heap, reverse=True)]
         if beam:
@@ -149,7 +156,7 @@ def main() -> None:
             }
             level_rows.append(row)
             print(json.dumps(row, sort_keys=True), flush=True)
-        if timed_out or witness is not None or not beam:
+        if ceiling_hit or witness is not None or not beam:
             break
 
     best_ever = sorted(global_best, reverse=True)
@@ -158,7 +165,8 @@ def main() -> None:
         "search_kind": "bounded beam; exact contiguous low/near-critical/high segments",
         "transitions_tested": transitions,
         "levels_completed": len(level_rows),
-        "timed_out": timed_out,
+        "transition_ceiling_hit": ceiling_hit,
+        "ceiling_level": ceiling_level,
         "elapsed_seconds": time.monotonic() - started,
         "witness_found": witness is not None,
         "witness": compact_state(witness) if witness else None,
@@ -172,7 +180,8 @@ def main() -> None:
             {
                 "transitions_tested": transitions,
                 "levels_completed": len(level_rows),
-                "timed_out": timed_out,
+                "transition_ceiling_hit": ceiling_hit,
+                "ceiling_level": ceiling_level,
                 "witness_found": witness is not None,
                 "best_deficit_bits_ever": best_ever[0][0] if best_ever else None,
                 "best_max_run": max((s.max_run for s in beam), default=None),

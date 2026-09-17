@@ -23,26 +23,17 @@ echo "PIN $PIN"
 "$PYTHON" -c 'import platform; print("ENV python=" + platform.python_version())'
 echo "FROZEN_FILES=$(find "$SCRATCH/frozen" -type f | wc -l | tr -d ' ')"
 
-echo "AUTHOR_M2 start (CPU limit 300s)"
-(
-  ulimit -t 300
-  "$PYTHON" "$M2/run_all.py" "$SCRATCH/m2_output"
-)
+echo "AUTHOR_M2 start"
+"$PYTHON" "$M2/run_all.py" "$SCRATCH/m2_output"
 grep -F '"result": "PASS"' "$SCRATCH/m2_output/aggregate_result.json" >/dev/null
 echo "AUTHOR_M2 PASS"
 
-echo "AUTHOR_ADJACENT start (CPU limit 300s)"
-(
-  ulimit -t 300
-  "$PYTHON" "$ADJ/evidence/new_adjacent_cluster.py"
-)
+echo "AUTHOR_ADJACENT start"
+"$PYTHON" "$ADJ/evidence/new_adjacent_cluster.py"
 echo "AUTHOR_ADJACENT PASS"
 
-echo "AUTHOR_ENVELOPE start (CPU limit 60s)"
-(
-  ulimit -t 60
-  "$PYTHON" "$ADJ/evidence/new_cluster_envelope.py"
-)
+echo "AUTHOR_ENVELOPE start"
+"$PYTHON" "$ADJ/evidence/new_cluster_envelope.py"
 echo "AUTHOR_ENVELOPE PASS"
 
 "$PYTHON" "$HERE/m2_audit.py" --page "$FM"

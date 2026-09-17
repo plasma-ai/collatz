@@ -3,7 +3,7 @@
 
 Only m=7 or m=8 is accepted.  Banked, independently produced
 factorizations are reused after exact multiplication checks; the one new
-cyclotomic part is factored in a child process with a wall-clock guard.
+cyclotomic part is factored in a child process.
 """
 
 from __future__ import annotations
@@ -30,16 +30,12 @@ def factor_worker(value: int, queue: mp.Queue) -> None:
         queue.put(("error", repr(exc)))
 
 
-def guarded_factor(value: int, seconds: int) -> tuple[dict[int, int] | None, str]:
+def guarded_factor(value: int) -> tuple[dict[int, int] | None, str]:
     ctx = mp.get_context("fork")
     queue = ctx.Queue()
     proc = ctx.Process(target=factor_worker, args=(value, queue))
     proc.start()
-    proc.join(seconds)
-    if proc.is_alive():
-        proc.terminate()
-        proc.join()
-        return None, f"timeout>{seconds}s"
+    proc.join()
     if queue.empty():
         return None, f"worker-exit-{proc.exitcode}-without-result"
     tag, payload = queue.get()
@@ -88,11 +84,11 @@ def banked_factorizations() -> dict[int, dict[int, int]]:
 
 
 def exact_factor(
-    value: int, bank: dict[int, dict[int, int]], seconds: int
+    value: int, bank: dict[int, dict[int, int]]
 ) -> tuple[dict[int, int] | None, str]:
     if value in bank:
         return bank[value], "banked+rechecked"
-    return guarded_factor(value, seconds)
+    return guarded_factor(value)
 
 
 def merge_factorizations(
@@ -107,9 +103,9 @@ def merge_factorizations(
 
 
 def order_prime_power(
-    base: int, p: int, exponent: int, seconds: int
+    base: int, p: int, exponent: int
 ) -> tuple[int | None, str]:
-    pm1_fac, source = guarded_factor(p - 1, seconds)
+    pm1_fac, source = guarded_factor(p - 1)
     if pm1_fac is None:
         return None, f"p-1 factor failed: {source}"
     group_order = (p - 1) * p ** (exponent - 1)
@@ -164,7 +160,7 @@ def longest_consecutive(values: list[int]) -> tuple[int, list[int]]:
     return len(best), best
 
 
-def analyze(m: int, seconds: int) -> dict[str, object]:
+def analyze(m: int) -> dict[str, object]:
     started = time.monotonic()
     n = 2 * m
     delta, exponent_sum = 22 * m, 34 * m
@@ -179,7 +175,7 @@ def analyze(m: int, seconds: int) -> dict[str, object]:
     for e in divisors:
         value = cyclotomic_part(e, x, y)
         product *= value
-        fac, source = exact_factor(value, bank, seconds)
+        fac, source = exact_factor(value, bank)
         part_rows.append(
             {
                 "e": e,
@@ -214,7 +210,7 @@ def analyze(m: int, seconds: int) -> dict[str, object]:
     per_prime = []
     base = 2**exponent_sum
     for p, a in sorted(factors.items()):
-        order, source = order_prime_power(base, p, a, seconds)
+        order, source = order_prime_power(base, p, a)
         per_prime.append(
             {
                 "p": str(p),
@@ -311,12 +307,11 @@ def analyze(m: int, seconds: int) -> dict[str, object]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--m", type=int, required=True)
-    parser.add_argument("--part-timeout", type=int, required=True)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    if args.m not in ALLOWED_M or args.part_timeout <= 0:
-        raise SystemExit("REGISTERED-DOMAIN GUARD: m in {7,8}, timeout > 0")
-    result = analyze(args.m, args.part_timeout)
+    if args.m not in ALLOWED_M:
+        raise SystemExit("REGISTERED-DOMAIN GUARD: m in {7,8}")
+    result = analyze(args.m)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     digest = {
         key: result.get(key)

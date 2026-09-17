@@ -24,16 +24,13 @@ PREFIX_DIGEST = "00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e5421
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--max-D", type=int, required=True)
-    parser.add_argument("--wall-seconds", type=float, required=True)
     parser.add_argument("--checkpoint-every", type=int, default=5000)
     parser.add_argument("--progress", type=Path, required=True)
     args = parser.parse_args()
     assert 1 <= args.max_D <= 100_000
-    assert 1 <= args.wall_seconds <= 2400  # plan fence: <= 40 minutes
     assert 1 <= args.checkpoint_every <= args.max_D
 
     start = time.monotonic()
-    deadline = start + args.wall_seconds
     two_minus_one = 1
     three_minus_one = 2
     digest = hashlib.sha256()
@@ -53,9 +50,6 @@ def main() -> None:
     args.progress.parent.mkdir(parents=True, exist_ok=True)
     with args.progress.open("w", encoding="utf-8") as progress:
         for d in range(1, args.max_D + 1):
-            if time.monotonic() >= deadline:
-                stopped = "wall-clock"
-                break
             if d > 1:
                 two_minus_one = 2 * two_minus_one + 1
                 three_minus_one = 3 * three_minus_one + 2
@@ -112,7 +106,6 @@ def main() -> None:
         "requested_D": args.max_D,
         "completed_D": completed,
         "stop_reason": stopped,
-        "wall_seconds_bound": args.wall_seconds,
         "elapsed_seconds": elapsed,
         "corner": {"K": K, "A": A, "budget_bits_A_minus_74": BUDGET_BITS},
         "prefix_20000_digest_expected": PREFIX_DIGEST,

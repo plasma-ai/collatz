@@ -242,7 +242,7 @@ for \(9^q\equiv-7\), reproducing LEMMA S's recorded \(u^*\); and for
 statements do not use.
 
 ```sh
-timeout 900 python3 evidence/descent_tail_budget.py
+python3 evidence/descent_tail_budget.py
 ```
 
 Fences: a statement about a proof device, not about orbits — it shows
@@ -280,7 +280,7 @@ mutation included) over \(2\le D\le10\), \(4\le B\le60\), \(m=3\) checks
 144,571 triples to the exact real-valued tape boundary: zero instances.
 
 ```sh
-timeout 900 python3 evidence/terminal_chain_scan.py
+python3 evidence/terminal_chain_scan.py
 ```
 
 The congruence is exact algebra (candidate proof, tier 0); the ruling-out

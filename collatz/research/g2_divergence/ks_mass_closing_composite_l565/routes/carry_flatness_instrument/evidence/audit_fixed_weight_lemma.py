@@ -24,7 +24,7 @@ def arrays(g,E):
  return lower,F,Q,tails
 
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--max-g',type=int,default=200);ap.add_argument('--crosscheck',required=True);ap.add_argument('--max-seconds',type=float,default=300);a=ap.parse_args();assert a.max_g==200
+ ap=argparse.ArgumentParser();ap.add_argument('--max-g',type=int,default=200);ap.add_argument('--crosscheck',required=True);a=ap.parse_args();assert a.max_g==200
  start=time.monotonic();fail=[];cells=0;max_compression=[];computed={}
  for g in range(2,a.max_g+1):
   E=Ecanon(g);lower,F,Q,tails=arrays(g,E);gmax=(0,None)
@@ -44,7 +44,6 @@ def main():
     if comp>gmax[0]:gmax=(comp,{'d':d,'k':k,'B':B,'F':Fdk,'factor_bound':factor})
     if 13<=g<=22:computed[(g,d,k)]={'Kdk':K,'Pdk':P,'feasible_codes':Fdk,'binomial_codes':B}
   max_compression.append({'g':g,'max_B_over_F':gmax[0],**(gmax[1] or {})})
-  if time.monotonic()-start>a.max_seconds:fail.append({'kind':'timeout','after_g':g});break
  # Cross-check the earlier independent table byte-for-field on exact integers.
  with open(a.crosscheck) as f:
   for r in csv.DictReader(f,delimiter='\t'):

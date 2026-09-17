@@ -3,10 +3,8 @@
 from __future__ import annotations
 import argparse,json,time
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--timeout-seconds',type=int,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
-deadline=time.monotonic()+a.timeout_seconds
-def guard():
- if time.monotonic()>deadline: raise TimeoutError('whole-run guard hit')
+p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
+started=time.monotonic()
 def digits3(n,length):
  ds=[0]*length
  for i in range(length-1,-1,-1): ds[i]=n%3;n//=3
@@ -45,7 +43,6 @@ assert len(rule_table)==72
 rows=[json.loads(line) for line in a.rows.read_text().splitlines()]
 checks=0; plus_mutations=0; unique=0; first=[]
 for row in rows:
- guard()
  b=int(row['input_b']);D0=int(row['D_input']);D1=int(row['D_output'])
  d=int(row['d_current']);delta=int(row['d_next']);q=1<<(1+delta)
  inp=digits3(b,D0)
@@ -95,7 +92,7 @@ record={'verdict':verdict,'registered_rows':len(rows),'rows_checked':checks,
  'fence':{'stores_modulus_as_ternary_word_length':True,'constructs_binary_3_power':False,
           'carry_states_max':7,'quota_tape_bounded':False},
  'scope':'one-round schema faithfulness on registered stage-a domain; no SAT or termination certificate',
- 'first_rows':first,'elapsed_seconds':a.timeout_seconds-(deadline-time.monotonic())}
+ 'first_rows':first,'elapsed_seconds':time.monotonic()-started}
 a.output.write_text(json.dumps(record,indent=2,sort_keys=True)+'\n')
 print(json.dumps({k:v for k,v in record.items() if k!='first_rows'},indent=2,sort_keys=True))
 raise SystemExit(0 if verdict=='SCHEMA-DRAFTED-FENCE-LEGAL' else 2)

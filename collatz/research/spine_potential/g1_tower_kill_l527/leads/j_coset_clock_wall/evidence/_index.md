@@ -31,7 +31,7 @@ From this evidence directory, regenerate the battery before its extract:
 
 ```sh
 mkdir -p output
-python3 util/full_battery.py --seed-start 1 --seed-stop 5000 --skeleton-n-min 20 --skeleton-n-max 200 --orbit-cap 600000 --tail 48 --word-max-length 14 --timeout-seconds 180 --json-out output/full_battery.json
+python3 util/full_battery.py --seed-start 1 --seed-stop 5000 --skeleton-n-min 20 --skeleton-n-max 200 --orbit-cap 600000 --tail 48 --word-max-length 14 --json-out output/full_battery.json
 python3 util/extract_r4_r5.py --input output/full_battery.json --output output/r4_r5.json
 ```
 

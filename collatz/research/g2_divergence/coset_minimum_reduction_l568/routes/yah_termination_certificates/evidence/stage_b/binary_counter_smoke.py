@@ -3,9 +3,7 @@
 from __future__ import annotations
 import argparse,hashlib,json,random,time
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--timeout-seconds',type=int,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();deadline=time.monotonic()+a.timeout_seconds
-def guard():
- if time.monotonic()>deadline:raise TimeoutError
+p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();started=time.monotonic()
 
 def rules_for(op,k,prefix,back):
  bits=[(k>>i)&1 for i in range(k.bit_length())];R=[]
@@ -39,7 +37,6 @@ def number(tok):
 def run(c,op):
  tok=[('A0_0' if op=='add' else 'S0_0')]+bits(c)+['E']
  for st in range(10000):
-  guard()
   if 'BACK1' in tok or 'BACK2' in tok:return {'accept':True,'value':number(tok),'steps':st}
   nxt=None
   for i in range(len(tok)):
@@ -61,5 +58,5 @@ raw=json.dumps(R,sort_keys=True,separators=(',',':')).encode();a.rules.write_tex
 rec={'verdict':'BINARY-COUNTER-COMPRESSION-PASS','rules':len(R),'fixed_constants':{'add':581,'conditional_subtract':1419},
  'counter_values_checked':checked,'exhaustive_range':[0,20000],'large_256_bit_controls':200,'max_steps':maxsteps,
  'subtraction_accepts_iff_ge_1419':True,'tape_unbounded':True,'max_lhs_tokens':max(len(r['lhs']) for r in R),
- 'max_rhs_tokens':max(len(r['rhs']) for r in R),'elapsed_seconds':a.timeout_seconds-(deadline-time.monotonic())}
+ 'max_rhs_tokens':max(len(r['rhs']) for r in R),'elapsed_seconds':time.monotonic()-started}
 a.output.write_text(json.dumps(rec,indent=2,sort_keys=True)+'\n');print(json.dumps(rec,indent=2,sort_keys=True))

@@ -63,11 +63,10 @@ From the repository root:
 uv run --no-sync python collatz/theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement/main.py
 ```
 
-Expected runtime is about two minutes; each of eight invocations has a
-180-second cap. `--extract PATH` writes the frozen subject to a new directory
-for inspection before the replay. The keeper itself retains its original
-`--quick` and `--negative` interfaces. The filing wrapper changes no keeper
-check and asserts no independent grade.
+Expected runtime is about two minutes. `--extract PATH` writes the frozen
+subject to a new directory for inspection before the replay. The keeper itself
+retains its original `--quick` and `--negative` interfaces. The filing wrapper
+changes no keeper check and asserts no independent grade.
 
 ## Filed edition
 

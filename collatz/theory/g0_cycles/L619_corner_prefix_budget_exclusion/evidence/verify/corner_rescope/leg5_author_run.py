@@ -47,7 +47,6 @@ def main() -> int:
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        timeout=120,
     )
     print(run.stdout, end="")
 

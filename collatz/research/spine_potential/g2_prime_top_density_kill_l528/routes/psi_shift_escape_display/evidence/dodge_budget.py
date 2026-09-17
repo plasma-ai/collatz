@@ -16,7 +16,7 @@ def min_integer_C(phi:Fraction,g:int,V:int):
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--beam-verdict',required=True);ap.add_argument('--beam-replay',required=True)
-    ap.add_argument('--V',type=int,default=2);ap.add_argument('--max-sites',type=int,default=10);ap.add_argument('--max-seconds',type=float,default=30)
+    ap.add_argument('--V',type=int,default=2);ap.add_argument('--max-sites',type=int,default=10)
     a=ap.parse_args();assert (a.V,a.max_sites)==(2,10);start=time.monotonic()
     bv=json.load(open(a.beam_verdict)); old=json.load(open(a.beam_replay)); blocks=[tuple(x) for x in bv['witness']['blocks']]
     D=N=c=0;states=[]

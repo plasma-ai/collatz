@@ -38,7 +38,6 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--max-W',type=int,default=24)
     ap.add_argument('--horizon',type=int,default=128)
-    ap.add_argument('--max-seconds',type=float,default=180)
     a=ap.parse_args(); assert a.max_W==24 and a.horizon==128
     start=time.monotonic(); results=[]
     beatty=[ceil_log2_pow3(t+1)-ceil_log2_pow3(t) for t in range(a.horizon)]
@@ -65,7 +64,6 @@ def main():
                          'product_gauge_identity':True,
                          'frobenius_squared_equal':True,'gap_ratio_exact':'1'})
         results.append({'W':W,'one_step':one,'patterns':pats})
-        if time.monotonic()-start>a.max_seconds: raise TimeoutError('internal bound reached')
     out={'item':'C','driver_assertions':'PASS','outcome':'falsified-as-probed',
          'twist':'(-1)^v on each allowed valuation edge',
          'exact_obstruction':'T_jump=(-1)^jump D A_jump D, so every product is signed D-conjugate to the untwisted product',

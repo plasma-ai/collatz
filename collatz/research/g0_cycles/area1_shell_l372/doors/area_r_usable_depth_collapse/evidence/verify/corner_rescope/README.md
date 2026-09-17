@@ -19,7 +19,7 @@ From the repository root, run the complete battery with an explicit
 tree-under-test:
 
 ```sh
-timeout 900s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/run_all.py \
   --repo-root .
 ```

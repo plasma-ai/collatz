@@ -55,8 +55,9 @@ ordered band and exact-z streams, rejects 28 planted faults, tests refusal
 under Python optimization, and compares both legacy witness prefixes literally.
 It takes about a minute on a contemporary workstation. `--quick` checks the
 complete candidate census and short rejection controls, but does **not** replay
-all retained witnesses. Every invocation has a configurable deadline no longer
-than 3600 seconds; timeout is incomplete work.
+all retained witnesses. Every invocation runs to completion or stops on a stop
+file (`--stop-file PATH`, checked before each child launch); interrupted work
+is incomplete and is never reported as PASS.
 
 To reconstruct the pair from source, choose a fresh destination directory:
 
@@ -64,7 +65,7 @@ To reconstruct the pair from source, choose a fresh destination directory:
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/main.py --generate --output-dir collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/output/regenerated
 ```
 
-The commands require a POSIX system for deadlines and process control.
+The commands require a POSIX system for process control.
 Generation also requires a C11 compiler, GMP with `pkg-config`, and a platform
 with 64-bit `unsigned long`; replay uses Python and the retained numerical source.
 The generator first checks the complete dual census, then discovers witnesses,
@@ -78,7 +79,7 @@ after child creation. An execution event is `closed` only after the direct
 child is reaped and its dedicated process group is observed absent, including
 members surviving the leader. Failed creation or unobserved custody retains
 an unknown disposition. Cleanup allows two seconds after TERM and two more
-after KILL beyond the job deadline; interrupted work remains incomplete.
+after KILL; interrupted work remains incomplete.
 The [bounded process controls](test_execution.py) exercise injected receipt,
 diagnostic and signal failures, unknown custody, and an exited leader with a
 surviving group member. They perform no numerical census or witness discovery:

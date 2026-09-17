@@ -18,12 +18,12 @@ preserved harness free of generated caches.
 ## Independent mathematical battery and author reproduction
 
 ```sh
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
   --out-dir tmp/execute/lot3/independent
 
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
   --out-dir tmp/execute/lot3/controls \
@@ -57,11 +57,11 @@ count.  Each must print `CONTROL FLIPPED`; acceptance exits nonzero.
 ## Surviving reproducibility-note attack
 
 ```sh
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root .
 
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . --controls
 ```
@@ -74,11 +74,11 @@ repairs both phrases in memory and must print `CONTROL FLIPPED`.
 ## Depth-two sequence-inventory attack
 
 ```sh
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py \
   --repo-root .
 
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py \
   --repo-root . --controls
 ```
@@ -95,12 +95,12 @@ inventory fence in memory; it must exclude the witness and print
 ## Strict dependency attack
 
 ```sh
-timeout 120s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/dependency_attack.py \
   --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a \
   --report collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope_report.md
 
-timeout 120s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/dependency_attack.py \
   --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a \
   --report collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope_report.md \

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact bounded census for non-adjacent three-unit seam support."""
 from __future__ import annotations
-import argparse, itertools, json, math, signal, time
+import argparse, itertools, json, math
 from collections import Counter
 from pathlib import Path
 
@@ -59,8 +59,7 @@ def normalized_certificate(p,q,pp,qp,D,U,terms):
             if best is None or cand<best:best=cand
     return best
 
-def census(j, deadline, skip_f2=False):
-    if time.monotonic()>deadline: raise TimeoutError('pre-level timeout')
+def census(j, skip_f2=False):
     p,q=CONV[j];pp,qp=CONV[j-1];w=WORDS[j]
     assert len(w)==q and sum(w)==p
     E=[0]
@@ -122,7 +121,6 @@ def census(j, deadline, skip_f2=False):
           if not dom:stats['F1_resisting']+=1
           coeff[(pair[0],single[0])]+=1
           valgaps[(pair[1]-single[1],pair[2]-single[2])]+=1
-      if r%64==0 and time.monotonic()>deadline:raise TimeoutError(f'F1 timeout r={r}')
     # F2: no adjacent seams in the fixed-cut interior convention.
     if not skip_f2:
      for s1 in range(1,q-4):
@@ -150,7 +148,6 @@ def census(j, deadline, skip_f2=False):
                near=True;stats['F2_near_pairs']+=1
                near_gaps[(seams[b]-seams[a],)]+=1
            if near:stats['F2_near_sites']+=1
-         if (stats['F2_formal']&((1<<18)-1))==0 and time.monotonic()>deadline:raise TimeoutError(f'F2 timeout formal={stats["F2_formal"]}')
     stats['direct_word_identity_checks']=direct_checks
     stats['F1_dominance_fraction']=[stats['F1_dominance_ge2'],stats['F1_valid']]
     stats['F1_transport_fraction']=[stats['F1_transport_closed'],stats['F1_valid']]
@@ -164,13 +161,12 @@ def census(j, deadline, skip_f2=False):
     return stats
 
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--min-j',type=int,default=5);ap.add_argument('--max-j',type=int,default=5);ap.add_argument('--timeout-seconds',type=int,default=180);ap.add_argument('--skip-f2',action='store_true');ap.add_argument('--out',type=Path,required=True);a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--min-j',type=int,default=5);ap.add_argument('--max-j',type=int,default=5);ap.add_argument('--skip-f2',action='store_true');ap.add_argument('--out',type=Path,required=True);a=ap.parse_args()
  if not(5<=a.min_j<=a.max_j<=8):raise SystemExit('range must be within 5..8')
- signal.signal(signal.SIGALRM,lambda *_:(_ for _ in()).throw(TimeoutError('alarm')));signal.alarm(a.timeout_seconds)
- a.out.mkdir(parents=True,exist_ok=True);deadline=time.monotonic()+a.timeout_seconds
+ a.out.mkdir(parents=True,exist_ok=True)
  rows=[]
  for j in range(a.min_j,a.max_j+1):
-  r=census(j,deadline,a.skip_f2);rows.append(r);(a.out/f'j{j}.json').write_text(json.dumps(r,indent=2)+'\n');print(json.dumps({k:r[k] for k in r if isinstance(r[k],(int,str))},sort_keys=True),flush=True)
+  r=census(j,a.skip_f2);rows.append(r);(a.out/f'j{j}.json').write_text(json.dumps(r,indent=2)+'\n');print(json.dumps({k:r[k] for k in r if isinstance(r[k],(int,str))},sort_keys=True),flush=True)
  out={'arithmetic':'Python arbitrary-precision integers; no float decisions','range':[a.min_j,a.max_j],'rows':rows}
  (a.out/'result.json').write_text(json.dumps(out,indent=2)+'\n')
 if __name__=='__main__':main()

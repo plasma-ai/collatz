@@ -15,6 +15,9 @@ Registered convention implemented:
   vacuous when m < 0.
 - proxies: slope_A 10000*g > 6637*j ; ceiling_B g > ceil(6637*j/10000).
 - display: chain <= 0.66*j + 1, tested as 100*c > 66*j + 100 (violation).
+
+A STOP file named by --stop-file ends the run at the next polled exit (every
+65536 exits); the record is then status incomplete and the exit code is 2.
 """
 import argparse, json, sys, time
 from pathlib import Path
@@ -22,10 +25,9 @@ from pathlib import Path
 ap = argparse.ArgumentParser()
 ap.add_argument('--levels', nargs='+', type=int, required=True)
 ap.add_argument('--step-cap', type=int, default=100_000)
-ap.add_argument('--budget-seconds', type=int, required=True)
+ap.add_argument('--stop-file', type=Path, default=None)
 ap.add_argument('--output-json', type=Path, required=True)
 a = ap.parse_args()
-deadline = time.monotonic() + a.budget_seconds
 
 def census(j):
     lo = 1 << j
@@ -43,8 +45,8 @@ def census(j):
                        'first_plus1_witness': None}
     thr_B = (6637 * j + 9999) // 10000   # ceil(6637 j/10000)
     for x in range(lo + 1, hi, 2):
-        if time.monotonic() > deadline:
-            raise TimeoutError(f'budget hit inside j={j} at exit {x}')
+        if a.stop_file is not None and (x & 0xffff) == 1 and a.stop_file.exists():
+            raise RuntimeError(f'stop-file seen inside j={j} at exit {x}')
         t = 3 * x + 1
         y = t >> ((t & -t).bit_length() - 1)
         if y >= lo:

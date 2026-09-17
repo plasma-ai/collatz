@@ -3,10 +3,8 @@
 from __future__ import annotations
 import argparse,hashlib,json,time
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--timeout-seconds',type=int,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args()
-deadline=time.monotonic()+a.timeout_seconds
-def guard():
- if time.monotonic()>deadline:raise TimeoutError('whole-run guard hit')
+p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args()
+started=time.monotonic()
 def digits3(n,L):
  out=[0]*L
  for i in range(L-1,-1,-1):out[i]=n%3;n//=3
@@ -68,7 +66,6 @@ def rewrite_once(tokens,choose_j=None):
 def run_branch(b,D0,d,delta,j,stepcap=10000):
  tokens=['L',f'B{d}{delta}']+digits3(b,D0)+['R']
  for steps in range(stepcap):
-  guard()
   if len(tokens)>=2 and tokens[-2]=='R' and tokens[-1].startswith('ACCEPT_'):
    return {'complete':True,'steps':steps,'digits':tokens[1:-2],
            'parity':int(tokens[-1].rsplit('_',1)[1])}
@@ -94,12 +91,11 @@ for row in rows:
 def dec(c):
  state=0
  while state<1419:
-  guard()
   if c==0:return None
   c-=1;state+=1
  return c
 def inc(c):
- guard();return c+581
+ return c+581
 assert dec(1418) is None and dec(1419)==0 and inc(0)==581
 c=0;parts=[]
 for delta in (2,2,2,1):
@@ -114,6 +110,6 @@ record={'verdict':'LITERAL-LOCAL-SMOKE-PASS','rows_checked':complete,'failed_car
  'max_steps_one_branch':max_steps,'unique_accepting_branch_every_row':True,'all_values_and_parities_match':True,
  'quota_boundary_and_pattern_smoke':True,'quota_partial_scaled_credit':parts,
  'scope':'well-formed one-round configurations; arbitrary-string termination and SAT interpretation not tested',
- 'first':first,'elapsed_seconds':a.timeout_seconds-(deadline-time.monotonic())}
+ 'first':first,'elapsed_seconds':time.monotonic()-started}
 a.output.write_text(json.dumps(record,indent=2,sort_keys=True)+'\n')
 print(json.dumps({k:v for k,v in record.items() if k!='first'},indent=2,sort_keys=True))

@@ -26,7 +26,6 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--horizon',type=int,default=30);ap.add_argument('--max-d',type=int,default=16)
     ap.add_argument('--max-g',type=int,default=4);ap.add_argument('--per-stratum',type=int,default=120)
-    ap.add_argument('--max-seconds',type=float,default=300)
     a=ap.parse_args();assert (a.horizon,a.max_d,a.max_g,a.per_stratum)==(30,16,4,120)
     # Seed by the filed C block.
     seed=State(0,0,0,2,(),0,0,0,0);seed=advance(seed,4,2)
@@ -57,7 +56,6 @@ def main():
         census.append({'step':step+1,'beam':len(beam),'strata':len(strata),
                        'max_h2':max((s.h2mask.bit_count() for s in beam),default=0),
                        'max_rho':max((rho(s) for s in beam),default=float('-inf'))})
-        if time.monotonic()-start>a.max_seconds:raise TimeoutError('internal bound reached')
     candidates=[]
     for s in beam:
         hc=s.h2mask.bit_count();last10=(s.h2mask&((1<<10)-1)).bit_count()

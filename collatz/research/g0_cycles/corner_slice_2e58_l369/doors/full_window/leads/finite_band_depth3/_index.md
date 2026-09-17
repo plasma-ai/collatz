@@ -325,15 +325,15 @@ rebuilds the full construction and compares every retained record, then
 checks disjointness, endpoint counts and firing-subcylinder inclusion.
 The witness is mathematical data, not a saved success result.
 
-The executable checks the object limit before every record and has a wall
-clock limit. If either limit interrupts it, it exits 2 and writes the
-completed records and exact counts to an explicit partial-state file.
-Only complete records contribute to that state's counts. Its unclassified
-set is the full phase interval minus the union of the processed supports;
-its occupancy is `N_20 - known_firings - known_nonfirings`. This retains all
-unvisited occupied branches. The file is marked as having incomplete
-validation, even if construction happened to finish before later checks
-were interrupted. A partial run never supplies the full result's PASS.
+The executable checks the object limit before every record. If the limit or
+SIGTERM interrupts it, it exits 2 and writes the completed records and exact
+counts to an explicit partial-state file. Only complete records contribute to
+that state's counts. Its unclassified set is the full phase interval minus the
+union of the processed supports; its occupancy is
+`N_20 - known_firings - known_nonfirings`. This retains all unvisited occupied
+branches. The file is marked as having incomplete validation, even if
+construction happened to finish before later checks were interrupted. A
+partial run never supplies the full result's PASS.
 
 The
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth2/_index|depth-two

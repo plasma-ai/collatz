@@ -7,7 +7,6 @@ import argparse
 import heapq
 import json
 import math
-import time
 from pathlib import Path
 
 
@@ -109,24 +108,18 @@ def main() -> None:
     ap.add_argument("--top-k", type=int, required=True)
     ap.add_argument("--actual-orbit-top", type=int, required=True)
     ap.add_argument("--orbit-cap", type=int, required=True)
-    ap.add_argument("--timeout-seconds", type=float, required=True)
     ap.add_argument("--json-out", type=Path, required=True)
     args = ap.parse_args()
     assert 2 <= args.d_min <= args.d_max
-    deadline = time.monotonic() + args.timeout_seconds
 
     heap: list[tuple[float, int, tuple]] = []
     serial = 0
     pairs = 0
-    timed_out = False
     thresholds = {"1/2": 0, "3/4": 0, "7/8": 0, "15/16": 0}
     bins: dict[int, dict] = {}
     largest_d_completed: int | None = None
 
     for d in range(args.d_min, args.d_max + 1):
-        if time.monotonic() >= deadline:
-            timed_out = True
-            break
         modulus = 3**d
         lo = d + 1
         hi = (5 * d + 2) // 3
@@ -135,9 +128,6 @@ def main() -> None:
         inv2 = pow(2, -1, modulus)
         rho = pow(pow(2, lo + 1, modulus), -1, modulus)
         for dp in range(lo, hi + 1):
-            if pairs % 4096 == 0 and time.monotonic() >= deadline:
-                timed_out = True
-                break
             if dp > lo:
                 rho = (rho * inv2) % modulus
             mp = rho if rho & 1 else rho + modulus
@@ -176,17 +166,12 @@ def main() -> None:
                 heapq.heapreplace(heap, (theta, serial, payload))
             serial += 1
             pairs += 1
-        if timed_out:
-            break
         largest_d_completed = d
 
     ranked_raw = sorted(heap, reverse=True)
     candidates = [compact_candidate(*payload) for _, _, payload in ranked_raw]
     actual_checked = 0
     for candidate in candidates[: args.actual_orbit_top]:
-        if time.monotonic() >= deadline:
-            timed_out = True
-            break
         x0 = candidate.pop("x0")
         candidate["x0_bits"] = x0.bit_length()
         candidate["x0_sha"] = __import__("hashlib").sha256(str(x0).encode()).hexdigest()
@@ -200,10 +185,9 @@ def main() -> None:
 
     result = {
         "parameters": vars(args) | {"json_out": str(args.json_out)},
-        "search_scope": "exhaustive in (d,d') until timeout; least odd local realizer",
+        "search_scope": "exhaustive in (d,d') through d-max; least odd local realizer",
         "pairs_tested": pairs,
         "largest_d_completed": largest_d_completed,
-        "timed_out": timed_out,
         "exact_threshold_counts": thresholds,
         "dyadic_bin_maxima": [bins[k] for k in sorted(bins)],
         "top_candidates": candidates,
@@ -215,7 +199,6 @@ def main() -> None:
             {
                 "pairs_tested": pairs,
                 "largest_d_completed": result["largest_d_completed"],
-                "timed_out": timed_out,
                 "exact_threshold_counts": thresholds,
                 "dyadic_bin_maxima": result["dyadic_bin_maxima"],
                 "top_theta": candidates[0]["theta_local"] if candidates else None,

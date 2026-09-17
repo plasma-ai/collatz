@@ -21,7 +21,7 @@ per-component contract verdicts, the reproduced C4/C5
 evidence-gating exhibit with the repair applied on this tree, and
 both graders named.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/_index|harness/]]: The runnable verifier-side harness for the Zone-II statement, written from the frozen card's definitions rather than the author's probe code: seven audit legs plus an author-gate attack, driven by run_all.py under bounded_run.py's time budget, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author's exit-gating claim.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/_index|harness/]]: The runnable verifier-side harness for the Zone-II statement, written from the frozen card's definitions rather than the author's probe code: seven audit legs plus an author-gate attack, driven by run_all.py, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author's exit-gating claim.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/report|report]]: Verdict-bearing independent adversarial audit of the frozen Zone-II statement card, its five-probe evidence tree, and the sibling dlog-boundary resolution paragraph.
 
@@ -30,7 +30,7 @@ both graders named.
 `grading_record.md` is the report reviewer's grading record for the
 independent fresh-context verification of this lead. The verifier's full
 report and runnable harness are adopted beside it (report at `report.md`,
-harness rerun via `harness/bounded_run.py`); the verdict-bearing content is
+harness rerun via `harness/run_all.py`); the verdict-bearing content is
 also quoted in the grading record. Both records are edited in place under
 convention 9 (node and branch names taken out); their subject revision,
 paths, scope, dates and verdicts are unchanged.

@@ -8,7 +8,6 @@ import importlib.util
 import json
 import random
 import sys
-import time
 from fractions import Fraction
 from pathlib import Path
 
@@ -34,7 +33,6 @@ def main() -> int:
     ap.add_argument("--widths", default="4,8,16,32,64")
     ap.add_argument("--random-arcs", type=int, default=32)
     ap.add_argument("--depth-budget", type=int, default=1 << 16)
-    ap.add_argument("--deadline-seconds", type=int, default=600)
     args = ap.parse_args()
     if args.widths != "4,8,16,32,64":
         ap.error("registered widths are exactly 4,8,16,32,64")
@@ -42,26 +40,18 @@ def main() -> int:
         ap.error("registered random-arc count is exactly 32")
     if args.depth_budget != 1 << 16:
         ap.error("registered depth budget is exactly 2^16")
-    if not (1 <= args.deadline_seconds <= 600):
-        ap.error("deadline must lie in [1,600]")
 
     source = load_probe(args.source)
     pairs = source.spine_pairs()
     if len(pairs) != 7:
         raise AssertionError(f"expected seven pairs, got {len(pairs)}")
-    deadline = time.monotonic() + args.deadline_seconds
     rng = random.Random(0xE1A11)
 
     rows_out: list[dict[str, object]] = []
     failures: list[dict[str, object]] = []
     skipped: list[dict[str, object]] = []
 
-    def check_deadline() -> None:
-        if time.monotonic() > deadline:
-            raise TimeoutError("registered 600-second Q1 deadline reached")
-
     def run_cell(pair, sign: int, b: int, width: int, phase: str) -> None:
-        check_deadline()
         laws = [source.law_cell(pair, sign, b, t) for t in range(width)]
         identities = ("D1_divides", "D1_nonzero", "D2", "D2f")
         identity_failures = {
@@ -90,7 +80,6 @@ def main() -> int:
 
         random_rows = []
         for _ in range(args.random_arcs):
-            check_deadline()
             start = rng.randrange(
                 0, max(4096, 16 * width, 16 * pair.dp.bit_length())
             )

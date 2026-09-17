@@ -23,7 +23,7 @@ REPO_ROOT = next(
 )
 pdf=REPO_ROOT/shelf  # repository root; the library card holds the paper
 assert pdf.is_file(),shelf
-p=subprocess.run([sys.executable,str(E/'util/wtm_battery.py')],capture_output=True,text=True,timeout=120)
+p=subprocess.run([sys.executable,str(E/'util/wtm_battery.py')],capture_output=True,text=True)
 (O/'wtm_breadth.txt').write_text(p.stdout+p.stderr)
 if p.returncode:
     print((O/'wtm_breadth.txt').read_text(),file=sys.stderr);raise SystemExit(p.returncode)

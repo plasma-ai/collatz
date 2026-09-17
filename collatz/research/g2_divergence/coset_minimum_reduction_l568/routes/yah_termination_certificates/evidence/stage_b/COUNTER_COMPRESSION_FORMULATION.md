@@ -22,4 +22,4 @@ Pre-registered pass conditions:
 3. every rule has lhs length at most two, state/rule count independent of counter magnitude, and the tape remains unbounded;
 4. the complete typed arithmetic+compact-counter SRS reproduces the same 2,360 one-round stage-(a) handoffs.
 
-This is a semantics-preserving search-surface compression, not a bound on capital and not a termination certificate. Guard: 1,800 seconds.
+This is a semantics-preserving search-surface compression, not a bound on capital and not a termination certificate. Bound: the exhaustive range `0<=c<=20000` with its 200 controls, and the registered 2,360-row handoff domain.

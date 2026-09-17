@@ -36,7 +36,7 @@ def partition(items,key):
     return sorted(sorted(x) for x in z.values())
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--max-g',type=int,default=10);ap.add_argument('--max-seconds',type=float,default=180)
+    ap=argparse.ArgumentParser();ap.add_argument('--max-g',type=int,default=10)
     a=ap.parse_args();assert a.max_g==10;start=time.monotonic();rows=[];mutation_hits=0
     for g in range(2,a.max_g+1):
         E=(3**g).bit_length();allw=list(compositions(E,g));good=[w for w in allw if admissible(w)]
@@ -57,7 +57,6 @@ def main():
             assert occ<=M
             P=sum(len(x)**2 for x in za.values());assert P*M>=len(good)**2
         rows.append({'g':g,'E':E,'all_compositions':len(allw),'K':len(good),'cycle_bound':len(allw)/g})
-        if time.monotonic()-start>a.max_seconds:raise TimeoutError
     assert mutation_hits>0
     out={'audit':'PASS','rows':rows,'wrong_clip_depth_mutation_rejections':mutation_hits,'elapsed_seconds':time.monotonic()-start}
     here=pathlib.Path(__file__).resolve().parent;(here/'audit_verdict.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

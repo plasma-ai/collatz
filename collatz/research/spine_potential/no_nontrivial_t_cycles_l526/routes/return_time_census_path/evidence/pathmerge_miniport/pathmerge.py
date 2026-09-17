@@ -5,11 +5,10 @@ from pathlib import Path
 
 def T(n):return n//2 if n%2==0 else (3*n+1)//2
 
-def classify(N,deadline,use_merge):
+def classify(N,use_merge):
     domain=1<<(N-2); active=bytearray(b'\1')*domain; stack=[(3,8,2,2)]
     nodes=branches=descent_prunes=merge_prunes=weighted=leaves=0;t0=time.monotonic()
     while stack:
-        if nodes&65535==0 and time.monotonic()>deadline:raise TimeoutError(('classify',N,nodes))
         n0,m,k,f=stack.pop();nodes+=1
         assert n0%4==3 and n0<(1<<k) and m==iterate(n0,k)
         reason=None
@@ -45,10 +44,9 @@ def iterate(n,k):
     for _ in range(k):n=T(n)
     return n
 
-def direct(N,active,deadline,use_merge):
+def direct(N,active,use_merge):
     mis=steps=surv=desc=merge=0;first=[];t0=time.monotonic()
     for idx,got in enumerate(active):
-        if idx&65535==0 and time.monotonic()>deadline:raise TimeoutError(('direct',N,idx))
         n=3+4*idx;m=n;reason=None
         for _ in range(N):
             m=T(m);steps+=1
@@ -64,11 +62,11 @@ def direct(N,active,deadline,use_merge):
         seconds=time.monotonic()-t0)
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--Ns',default='20,22,24');ap.add_argument('--timeout-seconds',type=int,default=300);ap.add_argument('--out',type=Path,required=True)
+    ap=argparse.ArgumentParser();ap.add_argument('--Ns',default='20,22,24');ap.add_argument('--out',type=Path,required=True)
     a=ap.parse_args();Ns=[int(x) for x in a.Ns.split(',')];assert all(8<=N<=26 for N in Ns);a.out.mkdir(parents=True,exist_ok=True)
-    deadline=time.monotonic()+a.timeout_seconds;rows=[]
+    rows=[]
     for N in Ns:
-        base,b=classify(N,deadline,False);merged,m=classify(N,deadline,True);v=direct(N,merged,deadline,True)
+        base,b=classify(N,False);merged,m=classify(N,True);v=direct(N,merged,True)
         assert v['mismatches']==0 and v['direct_survivors']==m['survivors']
         row=dict(N=N,domain=1<<(N-2),unmerged=b,merged=m,direct_merged=v,
             node_reduction=b['nodes']-m['nodes'],node_reduction_ppm=(b['nodes']-m['nodes'])*1_000_000//b['nodes'],

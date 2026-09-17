@@ -1,10 +1,10 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness
-desc: 'The runnable verifier-side harness for the Zone-II statement, written from the frozen card''s definitions rather than the author''s probe code: seven audit legs plus an author-gate attack, driven by run_all.py under bounded_run.py''s time budget, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author''s exit-gating claim.'
+desc: 'The runnable verifier-side harness for the Zone-II statement, written from the frozen card''s definitions rather than the author''s probe code: seven audit legs plus an author-gate attack, driven by run_all.py, with the Pocklington primality fixtures re-verified independently; the expected verdict is 15 corroborations and 1 reproduced refutation of the author''s exit-gating claim.'
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T06:11:34Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness
@@ -14,8 +14,6 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/README|README]]: Runnable verifier-side harness for the Zone-II statement pinned at 8c826aa4, adopted whole from the verify steward; exact rerun command, arithmetic discipline, disjoint-route rationale, and per-module falsifiers.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/author_gate_attack.py|author_gate_attack.py]]: ...
-
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/bounded_run.py|bounded_run.py]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/c1_coordinate.py|c1_coordinate.py]]: ...
 
@@ -41,9 +39,9 @@ updated: 2026-09-05T00:54:50Z
 
 The adopted verifier-side harness: seven audit legs and an
 author-gate attack, all written from the frozen card's definitions
-and dispatched by run_all.py, with bounded_run.py adding the time
-budget. Every load-bearing decision is exact integer arithmetic, and
-the fixtures' primality certificates are re-verified by common.py,
-so their truth does not depend on the generator. The expected pass
-line reports 15 corroborations and 1 reproduced refutation — the
-frozen author's false exit-gating claim, not a harness failure.
+and dispatched by run_all.py. Every load-bearing decision is exact
+integer arithmetic, and the fixtures' primality certificates are
+re-verified by common.py, so their truth does not depend on the
+generator. The expected pass line reports 15 corroborations and 1
+reproduced refutation — the frozen author's false exit-gating claim,
+not a harness failure.

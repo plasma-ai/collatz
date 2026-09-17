@@ -35,7 +35,6 @@ def run(checker: Path, output: Path) -> subprocess.CompletedProcess[str]:
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         check=False,
-        timeout=180,
     )
 
 

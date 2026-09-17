@@ -20,7 +20,6 @@ updated: 2026-09-05T00:54:50Z
 Run from the repository root:
 
 ```sh
-ulimit -t 600
 python3 collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/verify_lot3.py
 ```
 

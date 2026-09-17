@@ -20,14 +20,13 @@ DOOR_REL = pathlib.Path(
 )
 
 
-def run(command: list[str], cwd: pathlib.Path, timeout: int = 600) -> subprocess.CompletedProcess[str]:
+def run(command: list[str], cwd: pathlib.Path) -> subprocess.CompletedProcess[str]:
     result = subprocess.run(
         command,
         cwd=cwd,
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        timeout=timeout,
         env={"PATH": str(pathlib.Path(sys.executable).parent) + ":/usr/bin:/bin"},
     )
     print(f"$ {' '.join(command)}")
@@ -61,6 +60,7 @@ def main() -> int:
                 ["git", "-C", str(repo), "archive", PIN, SHELL],
                 stdout=out,
                 stderr=subprocess.PIPE,
+                # Hang guard on the git helper, not on the mathematics.
                 timeout=60,
             )
         if archived.returncode:

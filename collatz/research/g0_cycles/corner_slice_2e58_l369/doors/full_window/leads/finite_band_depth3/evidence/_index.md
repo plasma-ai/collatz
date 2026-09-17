@@ -149,25 +149,20 @@ and check the retained witness; they never accept a saved PASS banner.
 
 `--max-cylinders` sets a hard limit from 1 through 1,000,000, counting
 both a firing cylinder and its whole-prefix support when applicable.
-`--max-seconds` defaults to 300; a positive `STEP_LIMIT_SECONDS` further
-clamps it to 90% of that launch allowance. The clamp does not deduct time
-already spent by the caller. A caller starting later must set `--max-seconds`
-below its actual remaining allowance, reserving time for the partial-state
-write. A cap, wall-clock limit or SIGTERM exits 2 and saves complete records to
-`--partial-output` (default `evidence/output/partial.json.gz`, ignored).
+The cap or SIGTERM exits 2 and saves complete records to `--partial-output`
+(default `evidence/output/partial.json.gz`, ignored).
 The file identifies the exact unclassified set as the phase interval
 minus the union of the processed supports, and marks validation incomplete.
 An interrupted validation may retain a complete construction with zero
 unclassified occupancy; it still exits 2, not PASS. A checkpoint from a
 planted defect remains labeled with that control and is not validated data.
 
-For example, these commands must exit 2 and preserve partial data:
+For example, this command must exit 2 and preserve partial data:
 
 ```sh
 uv run --no-sync python collatz/research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/evidence/main.py --max-cylinders 10
-uv run --no-sync python collatz/research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/evidence/main.py --max-seconds 0.001
 ```
 
-The first retains at most ten cylinder descriptions. In either case every
-unprocessed candidate remains in the explicitly defined unclassified set;
-none is removed by a Haar tail estimate.
+It retains at most ten cylinder descriptions. In that case every unprocessed
+candidate remains in the explicitly defined unclassified set; none is removed
+by a Haar tail estimate.

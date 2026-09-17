@@ -64,8 +64,8 @@ and the original rectangular bounds.  Per row:
 
 The global verdict is `short-vector-found` if any row has a certified hit;
 it is `no-short-vector-at-naive-density-threshold` only if all fourteen
-rows carry the stated absence certificate; all other complete or timed-out
-configurations are `unresolvable-from-rows`.
+rows carry the stated absence certificate; all other configurations are
+`unresolvable-from-rows`.
 
 This is a probe of the **absence-of-near-periods instantiation**, not of the
 full constant-factor fiber bound.  A hit falsifies that instantiation only:
@@ -74,8 +74,7 @@ counts, so cancellation or an over-wide enemy box remains possible.
 
 ## Bounds and reproducibility
 
-The driver must be invoked with explicit `--per-row-timeout` and
-`--overall-timeout`; child searches are killed at those limits and recorded.
+The driver runs every row to completion and records worker errors.
 No randomized reduction is used.  Arithmetic entering every certificate is
 exact; floating-point Gram--Schmidt internal to fplll is not trusted for the
 certificate checks.

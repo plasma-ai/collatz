@@ -32,10 +32,8 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--tsv", required=True, type=Path)
-    parser.add_argument("--timeout-seconds", type=int, default=1800)
     args = parser.parse_args()
     start = time.monotonic()
-    deadline = start + args.timeout_seconds
     conv = convergents()
     words = standard_words()
     rows = []
@@ -71,8 +69,6 @@ def main() -> None:
                 "candidate_holds": consecutive and len(states) == expected,
             }
         )
-        if time.monotonic() > deadline:
-            raise TimeoutError("registered timeout reached")
     with args.tsv.open("w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]), delimiter="\t")
         writer.writeheader()

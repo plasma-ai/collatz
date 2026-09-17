@@ -65,7 +65,6 @@ def main() -> int:
     ap.add_argument("--max-j", type=int, required=True)
     ap.add_argument("--t-min", type=int, default=2)
     ap.add_argument("--t-max", type=int, default=6)
-    ap.add_argument("--time-cap", type=float, required=True)
     ap.add_argument("--validate-through-j", type=int, default=12)
     args = ap.parse_args()
 
@@ -73,7 +72,6 @@ def main() -> int:
     rows = []
     checked = 0
     completed_through = {}
-    timed_out = False
     for t in range(args.t_min, args.t_max + 1):
         completed_through[str(t)] = t - 1
         for j in range(max(t + 1, 2), args.max_j + 1):
@@ -89,11 +87,6 @@ def main() -> int:
                     best, witness = r, zeros
                 count += 1
                 checked += 1
-                if (count & 0x3FFFF) == 0 and time.monotonic() - started > args.time_cap:
-                    timed_out = True
-                    break
-            if timed_out:
-                break
             rows.append(
                 {
                     "j": j,
@@ -107,22 +100,18 @@ def main() -> int:
                 }
             )
             completed_through[str(t)] = j
-        if timed_out:
-            break
 
     out = {
         "arithmetic": "exact integer residues; floating log is display only",
         "max_j_requested": args.max_j,
         "t_range": [args.t_min, args.t_max],
-        "time_cap_seconds": args.time_cap,
-        "timed_out": timed_out,
         "completed_through_j_by_t": completed_through,
         "patterns_checked": checked,
         "elapsed_seconds": time.monotonic() - started,
         "rows": rows,
     }
     print(json.dumps(out, indent=2, sort_keys=True))
-    return 2 if timed_out else 0
+    return 0
 
 
 if __name__ == "__main__":

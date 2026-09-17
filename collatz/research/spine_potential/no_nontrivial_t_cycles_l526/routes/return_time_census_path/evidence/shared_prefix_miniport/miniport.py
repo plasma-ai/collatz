@@ -29,7 +29,7 @@ def stack_bytes(stack: list[tuple[int, int, int, int]]) -> int:
     )
 
 
-def classify(N: int, deadline: float) -> tuple[bytearray, dict[str, int | float]]:
+def classify(N: int) -> tuple[bytearray, dict[str, int | float]]:
     """Return 1 for classes with no descent in their first N steps."""
     domain = 1 << (N - 2)  # n == 3 mod 4 below 2^N
     active = bytearray(b"\x01") * domain
@@ -39,8 +39,6 @@ def classify(N: int, deadline: float) -> tuple[bytearray, dict[str, int | float]
     max_stack_bytes = stack_bytes(stack)
     t0 = time.monotonic()
     while stack:
-        if nodes & ((1 << 16) - 1) == 0 and time.monotonic() > deadline:
-            raise TimeoutError(f"N={N}, nodes={nodes}")
         n0, m, k, f = stack.pop()
         nodes += 1
         assert 0 <= n0 < (1 << k) and n0 % 4 == 3
@@ -93,9 +91,7 @@ def classify(N: int, deadline: float) -> tuple[bytearray, dict[str, int | float]
     }
 
 
-def validate_direct(
-    N: int, active: bytearray, deadline: float
-) -> dict[str, int | float]:
+def validate_direct(N: int, active: bytearray) -> dict[str, int | float]:
     t0 = time.monotonic()
     mismatches = 0
     first_mismatches = []
@@ -104,8 +100,6 @@ def validate_direct(
     survivor_xor = 0
     direct_survivors = 0
     for idx in range(len(active)):
-        if idx & ((1 << 16) - 1) == 0 and time.monotonic() > deadline:
-            raise TimeoutError(f"N={N}, direct inputs={idx}")
         n = 3 + 4 * idx
         m = n
         descended = False
@@ -138,18 +132,16 @@ def validate_direct(
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--Ns", default="20,22,24")
-    ap.add_argument("--timeout-seconds", type=int, default=300)
     ap.add_argument("--out", type=Path, default=Path("."))
     args = ap.parse_args()
     Ns = [int(x) for x in args.Ns.split(",") if x]
     if not Ns or any(N < 8 or N > 26 for N in Ns):
         raise SystemExit("bounded N range refused")
     args.out.mkdir(parents=True, exist_ok=True)
-    deadline = time.monotonic() + args.timeout_seconds
     rows = []
     for N in Ns:
-        active, dp = classify(N, deadline)
-        direct = validate_direct(N, active, deadline)
+        active, dp = classify(N)
+        direct = validate_direct(N, active)
         row = {**dp, **direct}
         row["states_per_input"] = row["dp_nodes"] / row["domain"]
         row["direct_steps_per_input"] = row["direct_steps"] / row["domain"]
@@ -167,7 +159,6 @@ def main() -> None:
     result = {
         "source": "https://arxiv.org/abs/2602.10466, Algorithm 2",
         "scope": "n == 3 mod 4, descent sieve only, first N modified-Collatz steps",
-        "timeout_seconds": args.timeout_seconds,
         "rows": rows,
     }
     result_path = args.out / "result.json"

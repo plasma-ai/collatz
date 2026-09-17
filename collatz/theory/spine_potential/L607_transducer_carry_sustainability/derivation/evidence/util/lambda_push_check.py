@@ -188,7 +188,6 @@ def main():
             [sys.executable, __file__, "--mutate", name],
             capture_output=True,
             text=True,
-            timeout=3600,
         )
         try:
             out = json.loads(r.stdout.strip().splitlines()[-1])

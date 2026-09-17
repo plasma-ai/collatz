@@ -220,14 +220,14 @@ and leaves its destination absent:
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/main.py --generate --pilot-records 10000 --output-dir collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/output/pilot_example
 ```
 
-Each generator or checker invocation accepts `--timeout` in 1..3600 seconds.
-The generator runs one subprocess at a time under `nice`, bounds every child
-by its remaining deadline, and records process identity and actual closure in
-ignored output. On timeout it terminates its own subprocess group and waits
-for closure. Metadata is limited to one million bytes; individual input and
-TSV token lengths are bounded. All accepted arithmetic is integer arithmetic;
-wall-clock quantities and deliberately malformed numeric fixtures do not enter
-mathematical acceptance.
+The generator accepts `--stop-file PATH` and launches no further child once
+that file exists. It runs one subprocess at a time under `nice` and records
+process identity and actual closure in ignored output. On interruption it
+terminates its own subprocess group and waits for closure. Metadata is
+limited to one million bytes; individual input and TSV token lengths are
+bounded. All accepted arithmetic is integer arithmetic; wall-clock quantities
+and deliberately malformed numeric fixtures do not enter mathematical
+acceptance.
 
 Only a fully exhausted, replayed input pair is published by a directory rename
 into a previously absent destination. Incomplete raw witnesses, certified
@@ -237,7 +237,7 @@ ordered raw prefix length, and unprocessed candidate occupancy. The raw prefix
 is not thereby accepted: its full candidate population remains unaccepted
 until exact replay. The incomplete record has a distinct schema and cannot be
 mistaken for a completed `L369_BOUNDED_V2` input. No hidden restart follows a
-timeout or pilot limit.
+stop file, an interruption or a pilot limit.
 
 The [scanner source](util/scanner.c) retains the old GMP forward witness
 recurrence with an h55-only internal input protocol, a freshly supplied census,

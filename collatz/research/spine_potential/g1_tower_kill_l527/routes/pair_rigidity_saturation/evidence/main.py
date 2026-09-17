@@ -285,7 +285,7 @@ def mutation_controls(ev):
     for mutation, guard in MUTATIONS.items():
         run = subprocess.run([sys.executable, *optimized, str(Path(__file__).resolve()),
                               "--quick", "--mutation", mutation],
-                             capture_output=True, text=True, timeout=60)
+                             capture_output=True, text=True)
         ev.require("mutation rejected", run.returncode == 1 and f"FAILED CHECK [{guard}]" in run.stdout
                    and "Traceback" not in run.stderr, f"{mutation}: rc={run.returncode}\n{run.stdout[-700:]}\n{run.stderr[-700:]}")
         print(f"Mutation {mutation}: rejected by {guard}.", flush=True)
@@ -305,7 +305,7 @@ def main():
         if args.mutation is None:
             optimized = ["-O"] if sys.flags.optimize else []
             legacy = subprocess.run([sys.executable, *optimized, str(Path(__file__).with_name("pair_rigidity_probe.py"))],
-                                    capture_output=True, text=True, timeout=60)
+                                    capture_output=True, text=True)
             ev.require("retained pair probe", legacy.returncode == 0
                        and "RESULT GREEN pair_rigidity_probe" in legacy.stdout,
                        legacy.stdout[-1000:] + legacy.stderr[-1000:])

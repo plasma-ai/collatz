@@ -58,7 +58,7 @@ def actual_consumers(root, symbolic, path, inputs, expected):
     for engine, driver in (('checker', CHECKER_DRIVER), ('producer', PRODUCER_DRIVER)):
         command = [sys.executable, '-c', driver, str(symbolic / engine), str(path),
                    str(inputs / 'case_2e55.json'), str(inputs / 'case_2e55.tsv.gz')]
-        result = subprocess.run(command, cwd=root, capture_output=True, text=True, timeout=900)
+        result = subprocess.run(command, cwd=root, capture_output=True, text=True)
         require(result.returncode == 0, f'{engine} failed: ' + result.stdout + result.stderr)
         report = json.loads(result.stdout)
         require(report['accept'] == expected, f'{engine} outcome differs')

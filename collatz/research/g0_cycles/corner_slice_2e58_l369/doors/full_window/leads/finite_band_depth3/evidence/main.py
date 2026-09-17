@@ -59,18 +59,16 @@ and ``--control split-automatic`` are defects and must exit 1.  No random
 sampling; no Python ``assert`` statements. Runtime is approximately a minute,
 depending on the machine. The default run also checks every retained witness
 record. ``--write-witness PATH`` rebuilds that file after successful checks.
-The hard object and wall-clock limits are ``--max-cylinders`` (at most
-1,000,000, including whole-prefix supports) and ``--max-seconds`` (default
-300, clamped to a positive STEP_LIMIT_SECONDS when present). A limit or
-SIGTERM exits 2 and writes an explicit partial construction to
-``--partial-output``; no partial execution reports the complete result.
+The hard object limit is ``--max-cylinders`` (at most 1,000,000, including
+whole-prefix supports). The limit or SIGTERM exits 2 and writes an explicit
+partial construction to ``--partial-output``; no partial execution reports
+the complete result.
 """
 
 from __future__ import annotations
 
 import gzip
 import json
-import os
 import signal
 import sys
 import time
@@ -1278,7 +1276,7 @@ def run_checks(args: Namespace, state: dict) -> int:
 
 
 def main() -> None:
-    """Enforce object/time limits and preserve an explicit state on interruption."""
+    """Enforce the object limit and preserve an explicit state on interruption."""
     parser = evidence_parser(__doc__)
     parser.add_argument(
         '--control',
@@ -1292,7 +1290,6 @@ def main() -> None:
         help='plant a defect; the run must then exit 1',
     )
     parser.add_argument('--max-cylinders', type=int, default=CYLINDER_CAP)
-    parser.add_argument('--max-seconds', type=float, default=300)
     parser.add_argument('--witness', type=Path, default=WITNESS)
     parser.add_argument(
         '--write-witness', type=Path, help='write a witness after all other checks pass'
@@ -1305,29 +1302,18 @@ def main() -> None:
     args = parser.parse_args()
     if not 1 <= args.max_cylinders <= CYLINDER_CAP:
         parser.error(f'--max-cylinders must be between 1 and {CYLINDER_CAP}')
-    if not 0 < args.max_seconds < float('inf'):
-        parser.error('--max-seconds must be positive and finite')
-    launch_limit = os.environ.get('STEP_LIMIT_SECONDS')
-    seconds = args.max_seconds
-    if launch_limit is not None and float(launch_limit) > 0:
-        seconds = min(seconds, float(launch_limit) * 0.9)
     lo = -(-(B_21 + 2) // 2 ** (R + 1))
     hi = (B_20 + 1) // 2 ** (R + 1)
     state = {'leaves': [], 'phase_interval': [lo, hi], 'stage': 'initial_checks'}
 
     def interrupt(signum: int, frame: FrameType | None) -> None:
-        del frame
-        raise ConstructionLimit(
-            'wall_time' if signum == signal.SIGALRM else 'termination'
-        )
+        del signum, frame
+        raise ConstructionLimit('termination')
 
-    old_alarm = signal.signal(signal.SIGALRM, interrupt)
     old_term = signal.signal(signal.SIGTERM, interrupt)
-    signal.setitimer(signal.ITIMER_REAL, seconds)
     try:
         result = run_checks(args, state)
     except ConstructionLimit as exc:
-        signal.setitimer(signal.ITIMER_REAL, 0)
         payload = partition_payload(state['leaves'], *state['phase_interval'])
         payload.update(
             status='PARTIAL',
@@ -1343,8 +1329,6 @@ def main() -> None:
         )
         result = 2
     finally:
-        signal.setitimer(signal.ITIMER_REAL, 0)
-        signal.signal(signal.SIGALRM, old_alarm)
         signal.signal(signal.SIGTERM, old_term)
     sys.exit(result)
 

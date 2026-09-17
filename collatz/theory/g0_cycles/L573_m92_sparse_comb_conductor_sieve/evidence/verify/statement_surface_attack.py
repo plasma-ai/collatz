@@ -38,6 +38,7 @@ def extract(repo_root: Path, destination: Path) -> None:
         ["git", "-C", str(repo_root), "archive", COMMIT, ROOT],
         check=True,
         stdout=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     ).stdout
     with tarfile.open(fileobj=io.BytesIO(data), mode="r:") as archive:

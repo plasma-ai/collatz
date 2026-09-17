@@ -13,10 +13,8 @@ from pathlib import Path
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--timeout-seconds", type=int, default=1800)
     args = parser.parse_args()
     start = time.monotonic()
-    deadline = start + args.timeout_seconds
     checked = 0
     max_q = 0
     cardinality_histogram: Counter[int] = Counter()
@@ -63,8 +61,6 @@ def main() -> None:
                         "expected": expected,
                     }
                 )
-        if time.monotonic() > deadline:
-            raise TimeoutError("registered timeout reached")
     result = {
         "status": "pass" if not counterexamples else "counterexample",
         "directive_family": {

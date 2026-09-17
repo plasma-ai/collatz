@@ -190,8 +190,8 @@ The quick mode executes only the complete 332-candidate case. Replay validates
 both retained pairs without discovery or reference killing; quick replay
 validates only the 332-candidate pair. Every driver mode runs the checker fault
 controls. Fresh modes also exercise the cap-2 survivor and scanner range/cap
-refusals. All modes are single-worker and use a 1700-second driver deadline,
-with at most 1200 seconds for any subprocess; a timeout is incomplete work.
+refusals. All modes are single-worker; interrupted work is incomplete and is
+never reported as PASS.
 Optional measurements and stdout captures belong in private or ignored output,
 and are distinct from the mathematical input pairs retained in assets.
 

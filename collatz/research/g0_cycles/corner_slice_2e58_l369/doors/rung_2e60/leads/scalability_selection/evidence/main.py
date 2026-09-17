@@ -22,7 +22,6 @@ import importlib.util
 import json
 import os
 import sys
-import time
 from collections import Counter, defaultdict
 from fractions import Fraction
 from pathlib import Path
@@ -34,7 +33,6 @@ BASE = ROOT / 'collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence'
 Q = 1 << 100
 CAP = 3000
 DIRECT_CAP = 100000
-STARTED = time.monotonic()
 WALKS = 0
 MAX_DEPTH = 0
 
@@ -95,7 +93,6 @@ def walk(x, t, *, depth=None):
     word = []
     first = None
     for n in range(1, (depth or CAP)+1):
-        require(time.monotonic()-STARTED < 60, 'sixty-second probe limit')
         numerator = 3*y+1
         a = v2(numerator)
         yn = numerator >> a

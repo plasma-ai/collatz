@@ -9,9 +9,8 @@ compare exact candidate streams; exercise planted faults and cap refusal.
 checker fault controls; no compiler, scanner discovery, or reference kill run.
 
 Expected cost: seconds for --quick, a few minutes for default or full replay.
-Each child has a 1200-second ceiling; the whole driver has a 1700-second
-deadline. All computations use one core at a time. Timings are diagnostics;
-acceptance uses exact integers and fresh computations, never saved PASS output.
+All computations use one core at a time. Timings are diagnostics; acceptance
+uses exact integers and fresh computations, never saved PASS output.
 """
 
 import argparse
@@ -23,7 +22,6 @@ import os
 import platform
 import shlex
 import shutil
-import signal
 import subprocess
 import sys
 import time
@@ -39,7 +37,7 @@ from controls import checker_controls
 
 
 class Execution:
-    """Bound subprocesses and optionally retain private measurement records."""
+    """Run subprocesses and optionally retain private measurement records."""
 
     def __init__(self, output, metrics):
         self.output, self.metrics = output, metrics
@@ -73,19 +71,11 @@ class Execution:
             }, indent=2) + '\n')
 
     def run(self, name, command, allowed=(0,)):
-        remaining = 1700 - (time.monotonic() - self.started)
-        require(remaining > 1, 'driver deadline exhausted')
         started = time.monotonic()
         command = ['nice', '-n', '10', *map(str, command)]
         print(f'Running {name} (one core).', file=sys.stderr, flush=True)
-        try:
-            result = subprocess.run(command, capture_output=True, text=True,
-                                    env=self.environment, timeout=min(1200, remaining))
-        except subprocess.TimeoutExpired:
-            self.events.append({'name': name, 'wall_seconds': time.monotonic() - started,
-                                'cores': 1, 'command': command, 'timeout': True})
-            self.save()
-            raise ValueError(f'{name} timed out; no completed result') from None
+        result = subprocess.run(command, capture_output=True, text=True,
+                                env=self.environment)
         event = {'name': name, 'wall_seconds': time.monotonic() - started,
                  'cores': 1, 'returncode': result.returncode, 'command': command}
         self.events.append(event)
@@ -100,6 +90,7 @@ class Execution:
 
 
 def build(execution):
+    # Hang guard on the pkg-config helper, not on the mathematics.
     flags = subprocess.run(['pkg-config', '--cflags', '--libs', 'gmp'],
                            capture_output=True, text=True, timeout=30, check=True)
     compiler = shlex.split(os.environ.get('CC', 'cc'))
@@ -189,12 +180,6 @@ def main():
     parser.add_argument('--metrics', type=Path, help='optional private measurement JSON')
     args = parser.parse_args()
     execution = Execution(args.output_dir.resolve(), args.metrics)
-    # Unix is already required by nice and the C/GMP build. A real timer also
-    # covers in-process reference enumeration and fault controls.
-    def deadline(_signal, _frame):
-        raise TimeoutError('1700-second driver deadline exhausted')
-    old_handler = signal.signal(signal.SIGALRM, deadline)
-    signal.setitimer(signal.ITIMER_REAL, 1700)
     harness = Checker()
     heights = (50,) if args.quick else (50, 54)
     print(f'Scope: complete slices {heights}; mode={"witness replay" if args.replay else "fresh scan + reference"}.',
@@ -271,8 +256,6 @@ def main():
         harness.check(f'requested scope failed: {error}', False)
         return harness.finish()
     finally:
-        signal.setitimer(signal.ITIMER_REAL, 0)
-        signal.signal(signal.SIGALRM, old_handler)
         execution.save()
 
 

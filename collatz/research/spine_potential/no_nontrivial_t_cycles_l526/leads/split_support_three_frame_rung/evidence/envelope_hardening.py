@@ -12,7 +12,6 @@ import argparse
 import csv
 import itertools
 import json
-import signal
 from collections import Counter
 from fractions import Fraction
 from pathlib import Path
@@ -306,10 +305,7 @@ def base_region_census(j: int) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--timeout-seconds", type=int, default=300)
     args = parser.parse_args()
-    signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("alarm")))
-    signal.alarm(args.timeout_seconds)
     args.out.mkdir(parents=True, exist_ok=True)
 
     alpha_lo, alpha_hi = alpha_interval()

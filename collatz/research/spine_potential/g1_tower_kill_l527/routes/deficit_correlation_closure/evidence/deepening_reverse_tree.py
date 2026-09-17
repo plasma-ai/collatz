@@ -17,8 +17,7 @@ This script:
     screen (at L=13) through N=50, testing every odd n<2^N by the full pd/Q
     definitions at V=5.
 
-Hard bounds: L<=13, reverse depth N<=50, orbit cap 1,000,000, external
-subprocess timeout supplied by the runner.
+Hard bounds: L<=13, reverse depth N<=50, orbit cap 1,000,000.
 """
 
 from orbitlib import analyze

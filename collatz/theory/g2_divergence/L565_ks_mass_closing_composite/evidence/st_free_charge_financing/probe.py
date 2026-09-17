@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact small-j gap-weighted census for the displayed ST-free proxy."""
 from __future__ import annotations
-import argparse, json, time
+import argparse, json
 from collections import defaultdict
 from fractions import Fraction
 from pathlib import Path
@@ -9,14 +9,10 @@ from pathlib import Path
 p=argparse.ArgumentParser()
 p.add_argument('--levels',nargs='+',type=int,default=[10,12,14])
 p.add_argument('--step-cap',type=int,default=100_000)
-p.add_argument('--timeout-seconds',type=int,required=True)
 p.add_argument('--output-json',type=Path,required=True)
 p.add_argument('--output-table',type=Path,required=True)
 a=p.parse_args()
-deadline=time.monotonic()+a.timeout_seconds
 
-def guard():
-    if time.monotonic()>deadline: raise TimeoutError('whole-run guard hit')
 def v2(n): return (n & -n).bit_length()-1
 def ceil_log2_pos(n):
     # ceil(log2 n), integer-exact
@@ -32,7 +28,6 @@ def census(j):
     total=0; absorbed=0; max_gap=0
     rows=[]
     for x in range(lo+1,hi,2):
-        guard()
         t=3*x+1; vv=v2(t); y=t>>vv
         if y>=lo: continue
         g=1; E=vv; vals=[y]

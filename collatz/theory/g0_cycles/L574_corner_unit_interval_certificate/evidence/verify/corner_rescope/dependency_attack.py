@@ -22,6 +22,7 @@ def git_text(repo_root: Path, *arguments: str) -> str:
         stderr=subprocess.PIPE,
         text=True,
         check=False,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=120,
     )
     require(

@@ -152,7 +152,6 @@ def thick_phase_mutation(source: str) -> dict[str, object]:
             check=False,
             capture_output=True,
             text=True,
-            timeout=60,
         )
     caught = run.returncode != 0 or "RESULT THICK_PHASE_IS_O_LOG_N" not in run.stdout
     return {

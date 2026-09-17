@@ -37,7 +37,7 @@ payloads = {}
 for script in PROBES:
     proc = subprocess.run(
         [sys.executable, str(HERE / "util" / script)],
-        capture_output=True, timeout=300,
+        capture_output=True,
     )
     check(f"{script} exits 0", proc.returncode == 0)
     payloads[script] = json.loads(proc.stdout)

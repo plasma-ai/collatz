@@ -20,7 +20,6 @@ WORK = HERE / "work"
 LOGS = HERE / "logs"
 M_BITS = 700
 BLOCK_COUNT = 220
-TIMEOUT_SECONDS = 600
 
 
 def reset_dir(path: Path) -> None:
@@ -31,18 +30,14 @@ def reset_dir(path: Path) -> None:
 
 def run_driver(filename: str) -> dict:
     started = time.monotonic()
-    try:
-        cp = subprocess.run(
-            ["nice", "-n", "15", sys.executable, filename],
-            cwd=WORK,
-            text=True,
-            capture_output=True,
-            timeout=TIMEOUT_SECONDS,
-            check=False,
-        )
-        rc, stdout, stderr, timed_out = cp.returncode, cp.stdout, cp.stderr, False
-    except subprocess.TimeoutExpired as exc:
-        rc, stdout, stderr, timed_out = 124, exc.stdout or "", exc.stderr or "", True
+    cp = subprocess.run(
+        ["nice", "-n", "15", sys.executable, filename],
+        cwd=WORK,
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    rc, stdout, stderr = cp.returncode, cp.stdout, cp.stderr
     elapsed = time.monotonic() - started
     stem = Path(filename).stem
     (LOGS / f"{stem}.stdout.txt").write_text(stdout)
@@ -50,7 +45,6 @@ def run_driver(filename: str) -> dict:
     return {
         "filename": filename,
         "returncode": rc,
-        "timed_out": timed_out,
         "wall_seconds": elapsed,
         "pass_lines": sum(line.startswith("PASS ") for line in stdout.splitlines()),
         "fail_lines": sum(line.startswith("FAIL ") for line in stdout.splitlines()),
@@ -96,7 +90,7 @@ def main() -> int:
     for filename in ("main.py", "padic_mahler_instance.py"):
         shutil.copy2(SOURCE / filename, WORK / filename)
 
-    # One orchestration session, two separately bounded filed drivers.
+    # One orchestration session, two filed drivers.
     drivers = {
         filename: run_driver(filename)
         for filename in ("main.py", "padic_mahler_instance.py")
@@ -141,7 +135,7 @@ def main() -> int:
     z_star = (n_star_x + 1) % modulus
     typed_checks = {
         "filed_drivers_exit_zero": all(
-            d["returncode"] == 0 and not d["timed_out"] and d["fail_lines"] == 0
+            d["returncode"] == 0 and d["fail_lines"] == 0
             for d in drivers.values()
         ),
         "n_star_x_equals_nu": n_star_x == nu,

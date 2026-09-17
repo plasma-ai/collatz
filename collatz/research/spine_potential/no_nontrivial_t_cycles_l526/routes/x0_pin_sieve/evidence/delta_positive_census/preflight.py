@@ -6,15 +6,10 @@ import argparse
 import csv
 import json
 import math
-import signal
 from pathlib import Path
 
 CF = [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1]
 CANDIDATES = {5: 4, 7: 5, 9: 5, 11: 5}
-
-
-def alarm_handler(*_: object) -> None:
-    raise TimeoutError("registered timeout reached")
 
 
 def convergents() -> list[tuple[int, int]]:
@@ -36,10 +31,7 @@ def separated_triples(n: int) -> int:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", required=True)
-    parser.add_argument("--timeout-seconds", type=int, default=60)
     args = parser.parse_args()
-    signal.signal(signal.SIGALRM, alarm_handler)
-    signal.alarm(args.timeout_seconds)
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)

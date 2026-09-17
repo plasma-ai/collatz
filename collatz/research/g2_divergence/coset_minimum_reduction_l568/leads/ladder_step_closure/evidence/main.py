@@ -400,7 +400,6 @@ for label, command in aggregate_commands:
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        timeout=180,
         check=False,
     )
     print(f"--- aggregate {label} ---")

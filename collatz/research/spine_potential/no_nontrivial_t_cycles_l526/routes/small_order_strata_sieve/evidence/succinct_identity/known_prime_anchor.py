@@ -69,8 +69,9 @@ result = {
     "known_p_divides_G_d_by_succinct_identity": True,
     "scope_limit": (
         "One inhabited large-order stratum is identified. A direct targeted "
-        "H_d computation at d=p-1 hit 180 seconds and supplies no artifact; "
-        "no interval beyond the exhaustive prefix d<=20000 is scanned."
+        "H_d computation at d=p-1 is not attempted by this program and "
+        "supplies no artifact; no interval beyond the exhaustive prefix "
+        "d<=20000 is scanned."
     ),
 }
 print(json.dumps(result, indent=2, sort_keys=True))

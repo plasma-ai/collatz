@@ -32,7 +32,6 @@ def digest(path: Path) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--timeout-seconds", type=int, default=120)
     ap.add_argument("--out", type=Path, default=Path("."))
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
@@ -59,8 +58,6 @@ def main() -> None:
         witness_hist = Counter()
         shift_hist = Counter()
         for cfg in gen:
-            if time.monotonic() - started > args.timeout_seconds:
-                raise TimeoutError(f"{name}: after {total} rows")
             total += 1
             cert1 = certificates(Dp, cfg, factor)
             cert2 = certificates(Dpp, cfg, factor)

@@ -11,8 +11,8 @@ antichains, and rational Taylor enclosures.  This leg instead uses:
   varying witness (no Taylor-enclosure code); and
 * exact ``Fraction`` pushforwards for the resolvent algebra.
 
-SMT calls carry explicit millisecond caps.  Every mathematical decision apart
-from the deliberately analytic oscillation leg is exact.
+Every mathematical decision apart from the deliberately analytic oscillation
+leg is exact.
 """
 
 from __future__ import annotations
@@ -69,7 +69,7 @@ def add_antichain_constraints(
                 solver.add(z3.Or(z3.Not(chosen[i]), z3.Not(chosen[j])))
 
 
-def synthesize_levels_witness(timeout_ms: int) -> tuple[set[Node], set[Node]]:
+def synthesize_levels_witness() -> tuple[set[Node], set[Node]]:
     """SMT-synthesize, rather than replay, the 1,1,2,3,5,6 witness."""
     depth = 5
     counts = [1, 1, 2, 3, 5, 6]
@@ -77,7 +77,6 @@ def synthesize_levels_witness(timeout_ms: int) -> tuple[set[Node], set[Node]]:
     present = {u: z3.Bool(f"lw_p_{u[0]}_{u[1]}") for u in nodes}
     chosen = {u: z3.Bool(f"lw_a_{u[0]}_{u[1]}") for u in nodes}
     solver = z3.Solver()
-    solver.set(timeout=timeout_ms)
     solver.add(present[(0, 0)])
     for j, r in nodes:
         solver.add(z3.Implies(chosen[(j, r)], present[(j, r)]))
@@ -139,7 +138,7 @@ def direct_congruence_proxy(depth: int) -> list[Node]:
     ]
 
 
-def congruence_antichain(timeout_ms: int) -> tuple[list[Node], list[Node]]:
+def congruence_antichain() -> tuple[list[Node], list[Node]]:
     depth = 14
     P = direct_congruence_proxy(depth)
     expected_counts = [2 ** (j - theta_proxy(j)) for j in range(depth + 1)]
@@ -147,7 +146,6 @@ def congruence_antichain(timeout_ms: int) -> tuple[list[Node], list[Node]]:
 
     chosen = [z3.Bool(f"cp_a_{j}_{r}") for j, r in P]
     solver = z3.Solver()
-    solver.set(timeout=timeout_ms)
     add_antichain_constraints(solver, P, chosen)
     numerators = [(2**j) * (3 ** (depth - j)) for j, _ in P]
     solver.add(z3.Sum([z3.If(x, w, 0) for x, w in zip(chosen, numerators)])
@@ -200,7 +198,7 @@ def indicator_caterpillar_check() -> None:
 
 
 def content_smt(
-    P: set[Node], gamma: Fraction, lam: Fraction, timeout_ms: int
+    P: set[Node], gamma: Fraction, lam: Fraction
 ) -> z3.CheckSatResult:
     """Generic rational-linear feasibility, not the explicit gauge formula."""
     nodes = sorted(P)
@@ -210,7 +208,6 @@ def content_smt(
         for u in nodes
     }
     solver = z3.Solver()
-    solver.set(timeout=timeout_ms)
     solver.add(content[(0, 0)] == 1)
     for u in nodes:
         solver.add(content[u] >= 0)
@@ -348,7 +345,6 @@ def regular_variation_algebra() -> tuple[mp.mpf, mp.mpf]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--smt-timeout-ms", type=int, default=30_000)
     parser.add_argument("--dps", type=int, default=100)
     parser.add_argument("--resolvent-terms", type=int, default=40)
     args = parser.parse_args()
@@ -375,14 +371,14 @@ def main() -> int:
         "duplicated-image mutation rejected"
     )
 
-    levels_P, levels_A = synthesize_levels_witness(args.smt_timeout_ms)
+    levels_P, levels_A = synthesize_levels_witness()
     print(
         "2d strictness SMT synthesis: level counts "
         f"{level_counts(levels_P)}, antichain size {len(levels_A)}, "
         "mass 316/243"
     )
 
-    proxy_P, proxy_A = congruence_antichain(args.smt_timeout_ms)
+    proxy_P, proxy_A = congruence_antichain()
     proxy_mass = sum(
         (Fraction(2, 3) ** j for j, _ in proxy_A), Fraction(0)
     )
@@ -395,11 +391,9 @@ def main() -> int:
     indicator_caterpillar_check()
     cat = caterpillar(14)
     for lam in (Fraction(11, 10), Fraction(3, 2), Fraction(19, 10)):
-        result = content_smt(cat, Fraction(15, 8), lam, args.smt_timeout_ms)
+        result = content_smt(cat, Fraction(15, 8), lam)
         assert result == z3.sat, f"caterpillar content SMT at {lam}: {result}"
-    infeasible = content_smt(
-        levels_P, Fraction(3, 2), Fraction(3, 2), args.smt_timeout_ms
-    )
+    infeasible = content_smt(levels_P, Fraction(3, 2), Fraction(3, 2))
     assert infeasible == z3.unsat, f"strictness content SMT: {infeasible}"
     print(
         "2d feasibility: infinite caterpillar packing bound <1 proved by "

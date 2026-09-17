@@ -74,6 +74,7 @@ def main() -> int:
         check=True,
         text=True,
         stdout=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=10,
     ).stdout.strip()
     archive = subprocess.run(
@@ -81,6 +82,7 @@ def main() -> int:
         cwd=root,
         check=True,
         stdout=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=30,
     ).stdout
     with tempfile.TemporaryDirectory(prefix="rigidity_pin_") as tmp:

@@ -12,7 +12,6 @@ import argparse
 from fractions import Fraction
 import json
 from pathlib import Path
-import signal
 import sys
 
 from util.arithmetic import (
@@ -198,8 +197,6 @@ def main():
           or args.object_limit is not None or args.manifest_byte_limit is not None
           or args.no_budget_clipping):
         parser.error('input bindings and h55 tuning options require --h 55')
-    # A timeout is incomplete execution, never a partial certificate by itself.
-    signal.alarm(1100)
     if args.h == 55:
         from util.h55_production import run_h55
         return run_h55(args)

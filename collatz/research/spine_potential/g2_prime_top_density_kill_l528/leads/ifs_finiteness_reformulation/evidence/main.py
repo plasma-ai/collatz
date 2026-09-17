@@ -66,13 +66,11 @@ def main() -> int:
     upper = QUICK_UPPER if args.quick else FULL_UPPER
     run(["util/probe.py", "--outdir", str(OUT), "--lower", "4",
          "--upper", str(upper), "--start-depth", "12", "--max-depth", "64",
-         "--leaf-ceiling", "1000000", "--node-ceiling", "5000000",
-         "--timeout-seconds", "3300"])
+         "--leaf-ceiling", "1000000", "--node-ceiling", "5000000"])
 
     cert = OUT / "certificate.jsonl.gz"
     audit = ["util/audit.py", "--certificate", str(cert), "--lower", "4",
              "--upper", str(upper), "--max-rows", "400000",
-             "--timeout-seconds", "600",
              "--output", str(OUT / "audit.json")]
     if not args.quick:
         audit += ["--expected-sha256", FULL_SHA,

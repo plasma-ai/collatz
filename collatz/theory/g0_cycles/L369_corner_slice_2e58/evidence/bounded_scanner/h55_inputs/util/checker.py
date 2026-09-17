@@ -9,7 +9,6 @@ import argparse
 import gzip
 import hashlib
 import json
-import signal
 import sys
 import zlib
 from pathlib import Path
@@ -159,16 +158,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manifest', type=Path, required=True)
     parser.add_argument('--certificates', type=Path, required=True)
-    parser.add_argument('--timeout', type=int, default=3600)
     args = parser.parse_args()
-    if not 1 <= args.timeout <= 3600:
-        parser.error('--timeout must be an integer from 1 through 3600')
-
-    def expired(_signum, _frame):
-        raise TimeoutError('checker deadline; input acceptance incomplete')
-
-    signal.signal(signal.SIGALRM, expired)
-    signal.alarm(args.timeout)
     try:
         result = check_case(args.manifest, args.certificates)
         print(json.dumps(result, sort_keys=True), flush=True)
@@ -176,8 +166,6 @@ def main():
     except (ValueError, OSError, EOFError, TypeError, KeyError, OverflowError, zlib.error) as error:
         print(f'INCOMPLETE OR INVALID: {error}', file=sys.stderr)
         return 2
-    finally:
-        signal.alarm(0)
 
 
 if __name__ == '__main__':

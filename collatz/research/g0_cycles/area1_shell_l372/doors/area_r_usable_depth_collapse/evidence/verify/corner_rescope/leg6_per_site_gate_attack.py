@@ -34,6 +34,7 @@ def main() -> int:
                 ["git", "-C", str(repo), "archive", PIN, MEMBER],
                 stdout=out,
                 stderr=subprocess.PIPE,
+                # Hang guard on the git helper, not on the mathematics.
                 timeout=60,
             )
         if result.returncode:
@@ -64,7 +65,6 @@ def main() -> int:
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=180,
         )
         print(run.stdout, end="")
         print(f"observed_exit={run.returncode}")

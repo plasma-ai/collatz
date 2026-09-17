@@ -363,7 +363,6 @@ def run_author(claim: Path, out_dir: Path) -> tuple[str, int, int, int]:
         stderr=subprocess.STDOUT,
         text=True,
         check=False,
-        timeout=300,
     )
     output = completed.stdout
     (out_dir / "author_stdout.txt").write_text(output)
@@ -490,7 +489,6 @@ def controls(
         stderr=subprocess.STDOUT,
         text=True,
         check=False,
-        timeout=300,
     )
     (out_dir / "author_mutation_stdout.txt").write_text(mutation.stdout)
     audit.control(

@@ -57,7 +57,6 @@ def run() -> list[str]:
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
             text=True,
-            timeout=600,
         )
         output = completed.stdout
 

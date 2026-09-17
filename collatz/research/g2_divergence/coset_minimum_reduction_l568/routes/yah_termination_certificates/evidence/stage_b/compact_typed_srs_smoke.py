@@ -3,9 +3,7 @@
 from __future__ import annotations
 import argparse,hashlib,json,time
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--typed-arithmetic-rules',type=Path,required=True);p.add_argument('--counter-rules',type=Path,required=True);p.add_argument('--timeout-seconds',type=int,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();deadline=time.monotonic()+a.timeout_seconds
-def guard():
- if time.monotonic()>deadline:raise TimeoutError
+p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--typed-arithmetic-rules',type=Path,required=True);p.add_argument('--counter-rules',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();started=time.monotonic()
 def digits3(n,L):
  z=[0]*L
  for i in range(L-1,-1,-1):z[i]=n%3;n//=3
@@ -43,7 +41,6 @@ def run(row,c,cap=10000):
  b=int(row['input_b']);D=int(row['D_input']);d=int(row['d_current']);delta=int(row['d_next']);j=int(row['j'])
  tok=['L',f'S{d}']+digits3(b,D)+['R','C']+cbits(c)+['E']
  for n in range(cap):
-  guard()
   if n and tok[:2]==['L',f'S{delta}']:return {'kind':'boundary','steps':n,'tokens':tok}
   nxt=step(tok,delta,j)
   if nxt is None:return {'kind':'stuck','steps':n,'tokens':tok}
@@ -66,5 +63,5 @@ rec={'verdict':'COMPACT-TYPED-SRS-SMOKE-PASS','rules':len(R),'rule_reduction_fro
  'rows_checked':len(rows),'odd_boundaries_recreated':odd,'even_fire_terminals':even,'insufficient_d1_blocks':blocked,
  'all_values_parities_capitals_match':True,'max_lhs_tokens':max(len(r['lhs']) for r in R),'max_rhs_tokens':max(len(r['rhs']) for r in R),
  'total_steps':steps,'max_steps_row':mx,'counter_tape_unbounded':True,'scope':'well-formed typed handoff; no termination interpretation',
- 'elapsed_seconds':a.timeout_seconds-(deadline-time.monotonic())}
+ 'elapsed_seconds':time.monotonic()-started}
 a.output.write_text(json.dumps(rec,indent=2,sort_keys=True)+'\n');print(json.dumps(rec,indent=2,sort_keys=True))

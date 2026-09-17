@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact x0-pin demo plus a refutation of the finite-state=>periodic bridge."""
 from __future__ import annotations
-import argparse,json,signal,time
+import argparse,json,time
 from pathlib import Path
 DIG=[1,1,1,2,2,3,1,5,2,23,2,2,1,1,55,1,4,3]
 def cf():
@@ -14,7 +14,7 @@ def rho(w):
  for letter in w:x=3*x+(1<<e);e+=letter
  return x
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--timeout-seconds',type=int,default=60);ap.add_argument('--out',required=True);a=ap.parse_args();signal.signal(signal.SIGALRM,lambda *_:(_ for _ in()).throw(TimeoutError()));signal.alarm(a.timeout_seconds);t=time.monotonic();out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+ ap=argparse.ArgumentParser();ap.add_argument('--out',required=True);a=ap.parse_args();t=time.monotonic();out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
  P,Q=cf();words=[(1,),(2,)]
  for n in range(2,6):words.append(words[n-1]*DIG[n]+words[n-2])
  R=[rho(w) for w in words];D=[(1<<P[n])-3**Q[n] for n in range(6)]

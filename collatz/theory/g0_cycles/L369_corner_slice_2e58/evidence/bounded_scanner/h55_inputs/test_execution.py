@@ -93,7 +93,7 @@ class ExecutionTests(unittest.TestCase):
         self.record['event'] = dict(execution.events[-1])
 
     def receipt_failure(self, execution_class, persistent=False):
-        execution = execution_class(self.directory, 15)
+        execution = execution_class(self.directory)
         real_save = execution.save
         fired = False
 
@@ -108,7 +108,7 @@ class ExecutionTests(unittest.TestCase):
         with mock.patch.object(subprocess, 'Popen', self.spawn), \
                 mock.patch.object(execution, 'save', save):
             with self.assertRaisesRegex(OSError, 'injected post-spawn'):
-                execution.run('receipt_failure', self.running_command(), ceiling=3)
+                execution.run('receipt_failure', self.running_command())
         self.assertTrue(fired)
         return execution
 
@@ -124,15 +124,15 @@ class ExecutionTests(unittest.TestCase):
         self.record['unwritable_final_receipt'] = stored
 
     def test_post_spawn_print_failure(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         with mock.patch.object(subprocess, 'Popen', self.spawn), \
                 mock.patch.object(builtins, 'print', side_effect=BrokenPipeError('injected print')):
             with self.assertRaisesRegex(BrokenPipeError, 'injected print'):
-                execution.run('print_failure', self.running_command(), ceiling=3)
+                execution.run('print_failure', self.running_command())
         self.assert_closed(execution)
 
     def test_post_spawn_signal_handler_exception(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         real_save = execution.save
         fired = False
 
@@ -151,26 +151,26 @@ class ExecutionTests(unittest.TestCase):
             with mock.patch.object(subprocess, 'Popen', self.spawn), \
                     mock.patch.object(execution, 'save', save):
                 with self.assertRaisesRegex(InterruptedError, 'injected post-spawn signal'):
-                    execution.run('signal_failure', self.running_command(), ceiling=3)
+                    execution.run('signal_failure', self.running_command())
         finally:
             signal.signal(signal.SIGTERM, old_handler)
         self.assertTrue(fired)
         self.assert_closed(execution)
 
     def test_mask_failure_does_not_bypass_cleanup(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         with mock.patch.object(subprocess, 'Popen', self.spawn), \
                 mock.patch.object(builtins, 'print', side_effect=BrokenPipeError('injected print')), \
                 mock.patch.object(signal, 'pthread_sigmask', side_effect=OSError('injected mask')):
             with self.assertRaisesRegex(OSError, 'injected mask'):
-                execution.run('mask_failure', self.running_command(), ceiling=3)
+                execution.run('mask_failure', self.running_command())
         self.assert_closed(execution)
 
     def test_creation_failure_remains_unknown(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         with mock.patch.object(subprocess, 'Popen', side_effect=OSError('injected creation')):
             with self.assertRaisesRegex(OSError, 'injected creation'):
-                execution.run('creation_failure', self.running_command(), ceiling=3)
+                execution.run('creation_failure', self.running_command())
         event = json.loads((self.directory / 'execution.json').read_text())['events'][-1]
         self.assertIsNone(event['pid'])
         self.assertFalse(event['closed'])
@@ -178,11 +178,11 @@ class ExecutionTests(unittest.TestCase):
         self.record['event'] = event
 
     def test_cleanup_failure_remains_unknown(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         with mock.patch.object(subprocess, 'Popen', self.spawn), \
                 mock.patch.object(execution, 'close_group', side_effect=OSError('injected custody')):
             with self.assertRaisesRegex(OSError, 'injected custody'):
-                execution.run('custody_failure', [sys.executable, '-B', '-c', 'pass'], ceiling=3)
+                execution.run('custody_failure', [sys.executable, '-B', '-c', 'pass'])
         event = json.loads((self.directory / 'execution.json').read_text())['events'][-1]
         self.assertFalse(event['closed'])
         self.assertEqual(event['custody'], 'unknown')
@@ -190,7 +190,7 @@ class ExecutionTests(unittest.TestCase):
         self.record['event'] = event
 
     def test_exited_leader_with_live_group_member(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         script = '''import os, signal, time
 read_fd, write_fd = os.pipe()
 if os.fork() == 0:
@@ -205,15 +205,15 @@ os.read(read_fd, 1)
 os._exit(0)
 '''
         with mock.patch.object(subprocess, 'Popen', self.spawn):
-            code, _ = execution.run('exited_leader', [sys.executable, '-B', '-c', script], ceiling=3)
+            code, _ = execution.run('exited_leader', [sys.executable, '-B', '-c', script])
         self.assertEqual(code, 0)
         self.assert_closed(execution)
 
     def test_successful_api_and_allowed_exit(self):
-        execution = Execution(self.directory, 15)
+        execution = Execution(self.directory)
         with mock.patch.object(subprocess, 'Popen', self.spawn):
             code, text = execution.run('allowed_exit', [sys.executable, '-B', '-c',
-                'print("fixture output"); raise SystemExit(2)'], allowed=(2,), ceiling=3)
+                'print("fixture output"); raise SystemExit(2)'], allowed=(2,))
         self.assertEqual((code, text), (2, 'fixture output\n'))
         self.assert_closed(execution)
 

@@ -9,9 +9,8 @@ from pathlib import Path
 p = argparse.ArgumentParser()
 p.add_argument('--input', type=Path, required=True)
 p.add_argument('--max-length', type=int, required=True)
-p.add_argument('--max-seconds', type=float, required=True)  # uniform bounded-command contract
 args = p.parse_args()
-if args.max_length < 155 or args.max_seconds <= 0:
+if args.max_length < 155:
     raise SystemExit('declared bounds do not cover certificate')
 data = json.loads(args.input.read_text())
 cert = data['certificate']

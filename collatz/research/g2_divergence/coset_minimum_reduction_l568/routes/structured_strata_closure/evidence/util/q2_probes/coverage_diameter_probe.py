@@ -16,7 +16,6 @@ This driver:
   * performs the pre-registered dlog mutation and (19,12) key-1 controls.
 
 All arithmetic is exact Python integer arithmetic.  There is no random input.
-Bound the wall clock on invocation as documented in run.sh.
 """
 
 from __future__ import annotations

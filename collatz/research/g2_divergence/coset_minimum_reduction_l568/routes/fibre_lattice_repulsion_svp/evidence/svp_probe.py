@@ -2,8 +2,8 @@
 """Exact weighted-SVP probe for the fourteen L568 calibration rows.
 
 Run with the pinned scratch environment documented in FORMULATION.md.  The
-parent process enforces both per-row and overall wall-clock limits by spawning
-one worker process per row.  A global short-vector verdict exits 1 by design:
+parent process spawns one worker process per row and runs every row to
+completion.  A global short-vector verdict exits 1 by design:
 the exit code means the proposed absence heuristic was falsified, not that the
 driver malfunctioned.  JSON fields, not that exit code, carry the evidence.
 """
@@ -233,7 +233,7 @@ def worker(row_index: int) -> int:
     return 0
 
 
-def write_global(results: list[dict[str, Any]], args: argparse.Namespace) -> dict[str, Any]:
+def write_global(results: list[dict[str, Any]]) -> dict[str, Any]:
     statuses = [x.get("status") for x in results]
     if "short-vector-found" in statuses:
         verdict = "short-vector-found"
@@ -247,12 +247,8 @@ def write_global(results: list[dict[str, Any]], args: argparse.Namespace) -> dic
         "probe": "fourteen-row-u-twisted-corner-weighted-svp",
         "formulation_sha256": hashlib.sha256(FORMULATION.read_bytes()).hexdigest(),
         "dependency_versions": {"fpylll": "0.6.4", "cysignals": "1.12.5"},
-        "bounds": {
-            "per_row_timeout_seconds": args.per_row_timeout,
-            "overall_timeout_seconds": args.overall_timeout,
-        },
         "rows_expected": len(ROW_SPECS),
-        "rows_completed": sum(x.get("status") != "timeout" for x in results),
+        "rows_completed": len(results),
         "rows": results,
         "verdict": verdict,
         "verdict_fields": {
@@ -267,65 +263,37 @@ def write_global(results: list[dict[str, Any]], args: argparse.Namespace) -> dic
     return result
 
 
-def parent(args: argparse.Namespace) -> int:
-    start = time.monotonic()
+def parent() -> int:
     results: list[dict[str, Any]] = []
     for index, spec in enumerate(ROW_SPECS):
-        elapsed = time.monotonic() - start
-        remaining = args.overall_timeout - elapsed
-        if remaining <= 0:
-            results.append(
-                {
-                    "row_index": index,
-                    "name": spec[0],
-                    "status": "timeout",
-                    "timeout_kind": "overall",
-                }
-            )
-            write_global(results, args)
-            continue
-        timeout = min(args.per_row_timeout, remaining)
         cmd = [sys.executable, str(Path(__file__).resolve()), "--worker-row", str(index)]
-        try:
-            proc = subprocess.run(
-                cmd,
-                cwd=ROOT,
-                text=True,
-                stdout=subprocess.PIPE,
-                stderr=subprocess.STDOUT,
-                timeout=timeout,
-            )
-            if proc.returncode != 0:
-                entry = {
-                    "row_index": index,
-                    "name": spec[0],
-                    "status": "worker-error",
-                    "returncode": proc.returncode,
-                    "output": proc.stdout,
-                }
-            else:
-                lines = [line for line in proc.stdout.splitlines() if line.strip()]
-                entry = json.loads(lines[-1])
-                entry["worker_output"] = proc.stdout
-        except subprocess.TimeoutExpired as exc:
+        proc = subprocess.run(
+            cmd,
+            cwd=ROOT,
+            text=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+        )
+        if proc.returncode != 0:
             entry = {
                 "row_index": index,
                 "name": spec[0],
-                "status": "timeout",
-                "timeout_kind": "per-row",
-                "timeout_seconds": timeout,
-                "partial_output": (exc.stdout or "")
-                if isinstance(exc.stdout, str)
-                else (exc.stdout or b"").decode(errors="replace"),
+                "status": "worker-error",
+                "returncode": proc.returncode,
+                "output": proc.stdout,
             }
+        else:
+            lines = [line for line in proc.stdout.splitlines() if line.strip()]
+            entry = json.loads(lines[-1])
+            entry["worker_output"] = proc.stdout
         results.append(entry)
-        global_result = write_global(results, args)
+        global_result = write_global(results)
         print(
             f"ROW {index + 1:02d}/{len(ROW_SPECS)} {spec[0]}: "
             f"{entry['status']}",
             flush=True,
         )
-    global_result = write_global(results, args)
+    global_result = write_global(results)
     print(json.dumps({"final_verdict": global_result["verdict"]}, sort_keys=True))
     return 1 if global_result["verdict"] == "short-vector-found" else 0
 
@@ -333,12 +301,7 @@ def parent(args: argparse.Namespace) -> int:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("--worker-row", type=int)
-    parser.add_argument("--per-row-timeout", type=float, default=120.0)
-    parser.add_argument("--overall-timeout", type=float, default=1500.0)
-    args = parser.parse_args()
-    if args.per_row_timeout <= 0 or args.overall_timeout <= 0:
-        parser.error("timeouts must be positive")
-    return args
+    return parser.parse_args()
 
 
 def main() -> int:
@@ -347,7 +310,7 @@ def main() -> int:
         if not 0 <= args.worker_row < len(ROW_SPECS):
             raise SystemExit("worker row out of range")
         return worker(args.worker_row)
-    return parent(args)
+    return parent()
 
 
 if __name__ == "__main__":

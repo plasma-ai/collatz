@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Scaled exact U' falsification census fixed in FORMULATION.md."""
-import json,random,time
+import json,random
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-SEED=20260730; NSTATES=5000; HOPS=160; DEPTH=400; NODE_CAP=5_000_000; INTERNAL=190
+SEED=20260730; NSTATES=5000; HOPS=160; DEPTH=400; NODE_CAP=5_000_000
 
 def b_of(D,H,C):
  P=3**D;r=(C*pow(pow(2,H,P),-1,P))%P
@@ -92,22 +92,20 @@ def twin():
  return {'alive':True,'depth':400,'b':b,'dp':dp,'all_d2':all(x==2 for x in path)}
 
 def main():
- start=time.monotonic();tw=twin();print('TWIN',json.dumps(tw),flush=True)
+ tw=twin();print('TWIN',json.dumps(tw),flush=True)
  states=make_states();rails=rail_states(); print(f'DATASET base={len(states)} rails={len(rails)}',flush=True)
- rows=[];completed={str(s):0 for s in (40,20,6)};stop=False
+ rows=[];completed={str(s):0 for s in (40,20,6)}
  with (HERE/'rows.jsonl').open('w') as f:
-  # Strongest slack first; a time-bound still returns the most falsifying pass.
+  # Strongest slack first.
   for slack in (40,20,6):
    seq=states+[(tag,st) for tag,st,_,_ in rails]
    for idx,(style,st) in enumerate(seq):
     r=extinction(st,slack);r.update({'slack':slack,'index':idx,'style':style})
     f.write(json.dumps(r)+'\n');f.flush();rows.append(r);completed[str(slack)]+=1
     if not r['extinct']:print('CENSORED',json.dumps(r),flush=True)
-    if time.monotonic()-start>=INTERNAL:stop=True;break
    print('SLACK_DONE',slack,completed[str(slack)],flush=True)
-   if stop:break
  result={'formulation':'FORMULATION.md','seed':SEED,'base_states':len(states),'rail_states':len(rails),
-         'twin':tw,'completed_by_slack':completed,'internal_time_bound':INTERNAL,'stopped':stop,
+         'twin':tw,'completed_by_slack':completed,
          'rows':rows,'censored':[r for r in rows if not r['extinct']],
          'scope':'exact completed rows only; censored means finite cap, never an infinite-path certificate'}
  out=HERE.parent/'output';out.mkdir(exist_ok=True)

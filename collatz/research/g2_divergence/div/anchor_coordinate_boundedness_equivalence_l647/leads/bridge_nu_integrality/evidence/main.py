@@ -10,7 +10,7 @@ import subprocess,sys
 E=Path(__file__).resolve().parent; U=E/'util'; O=E/'output'; O.mkdir(exist_ok=True)
 legs=[('probe_02_tif_bridge.py','bridge_breadth.txt'),('rep_clock_census.py','rep_clock.txt'),('rung_shadow_cargo.py','rung_shadow.txt')]
 for script,outname in legs:
-    p=subprocess.run([sys.executable,str(U/script)],capture_output=True,text=True,timeout=120)
+    p=subprocess.run([sys.executable,str(U/script)],capture_output=True,text=True)
     (O/outname).write_text(p.stdout+p.stderr)
     if p.returncode:
         print((O/outname).read_text(),file=sys.stderr); raise SystemExit(p.returncode)

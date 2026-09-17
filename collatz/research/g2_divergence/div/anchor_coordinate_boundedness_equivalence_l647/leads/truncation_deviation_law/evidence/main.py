@@ -11,7 +11,7 @@ from pathlib import Path
 import subprocess,sys,json
 E=Path(__file__).resolve().parent; U=E/'util/min_phi_census.py'; A=E/'assets/deep_results24.json'; O=E/'output';O.mkdir(exist_ok=True)
 def run(args,out):
-    p=subprocess.run([sys.executable,str(U),*args],capture_output=True,text=True,timeout=300)
+    p=subprocess.run([sys.executable,str(U),*args],capture_output=True,text=True)
     (O/out).write_text(p.stdout+p.stderr)
     if p.returncode:
         print((O/out).read_text(),file=sys.stderr);raise SystemExit(p.returncode)

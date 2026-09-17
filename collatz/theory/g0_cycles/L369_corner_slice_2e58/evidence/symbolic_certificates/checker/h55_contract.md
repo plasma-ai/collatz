@@ -327,10 +327,8 @@ H55 accepts at most 6000000 candidates before a candidate walk, 1000000 orbit
 objects and a 128 MiB manifest. The byte limit is checked after JSON decoding
 and before mathematical work; pathological parsing/memory exhaustion is not
 an acceptance. Every orbit certificate has depth at most 3000 and the original
-proper-cycle/tail bounds. Substantial invocations require an external deadline
-no longer than 3600 seconds and the caller's remaining authorized window.
-Timeout or interruption is incomplete work. It must not be reported as a valid
-partial input or silently restarted.
+proper-cycle/tail bounds. Interruption is incomplete work. It must not be
+reported as a valid partial input or silently restarted.
 
 The three additional controls can also be run by name through
 `test_h55.py`, using `H55Controls.test_valid_v1_alpha_is_still_forbidden_for_h55`,

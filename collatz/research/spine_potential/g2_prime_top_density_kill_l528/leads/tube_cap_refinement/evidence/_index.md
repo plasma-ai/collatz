@@ -32,4 +32,4 @@ is an exact integer power comparison; decimals appear only in report
 strings. `util/tube_certificate.py` is the deep generator that
 reproduces both counts from scratch (recorded runtimes: 22.3 s at
 L=155, 159.5 s at L=300, byte-identical reproduction at L=300); it is
-the reproduction path, not part of the bounded run.
+the reproduction path, not part of the driver's run.

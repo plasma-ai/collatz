@@ -97,8 +97,8 @@ prefixes; quick checks 20.
 ## Failure controls
 
 Every ordinary run launches each listed corruption and requires exit 1 from
-its intended mathematical guard. A timeout, import error, or traceback does
-not count as a successful rejection.
+its intended mathematical guard. An import error or traceback does not count
+as a successful rejection.
 
 | `--mutation` | Changed quantity | Required rejecting guard |
 |---|---|---|

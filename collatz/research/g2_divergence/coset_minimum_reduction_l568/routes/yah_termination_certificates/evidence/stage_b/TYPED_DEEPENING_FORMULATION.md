@@ -21,6 +21,6 @@ branches locally to the two next depths, performs the affine/division phases, se
 
     L S_delta [D+d output digits] R C u^c' E.
 
-On every fresh stage-(a) row, run the complete typed system. For odd outputs use the minimal passing counter (`c=0` for delta=2, `c=1419` for delta=1), require the exact next boundary state, and separately require that delta=1 at c=1418 blocks. For even outputs require terminal parity-fire before quota mutation. All rules must have lhs length at most two and be independent of D and c. Guard: 1,800 seconds.
+On every fresh stage-(a) row, run the complete typed system. For odd outputs use the minimal passing counter (`c=0` for delta=2, `c=1419` for delta=1), require the exact next boundary state, and separately require that delta=1 at c=1418 blocks. For even outputs require terminal parity-fire before quota mutation. All rules must have lhs length at most two and be independent of D and c. Bound: the registered 2,360-row transition domain.
 
 Passing closes only the typed handoff implementation obligation. It does not prove arbitrary malformed strings terminating, termination of the dynamic subsystem, or the door bridge.

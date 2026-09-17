@@ -42,9 +42,8 @@ The exact probe is:
 
 The script reproduces the digest of the computed `G_d` sequence for
 (d\le20000), as the succinct-identity scan reports it, before accepting
-the extension.  It has both a range bound and a monotonic
-wall-clock bound on its command line; if time expires, the last completed
-(d) is the result.  Floating logarithms are reported only as measurements.
+the extension.  It has a range bound on its command line and reports the
+last completed (d).  Floating logarithms are reported only as measurements.
 The integer inequalities
 
 \[

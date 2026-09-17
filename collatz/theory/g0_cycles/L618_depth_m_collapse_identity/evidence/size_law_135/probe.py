@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact-integer re-derivation for the L618 size-law lead."""
 from __future__ import annotations
-import argparse, csv, json, math, signal, time
+import argparse, csv, json, math, time
 from pathlib import Path
 import gmpy2
 
@@ -12,10 +12,6 @@ def pow3(n): return Z(3) ** n
 
 DIGITS = [1,1,1,2,2,3,1,5,2,23,2,2,1,1,55,1,4,3]
 TARGET_JS = set(range(2, 17))  # all pairs: sandwich coverage 135/135
-
-class TimedOut(Exception): pass
-
-def alarm_handler(signum, frame): raise TimedOut("explicit timeout reached")
 
 def cf(digits):
     pm2,pm1=0,1; qm2,qm1=1,0; ps=[]; qs=[]
@@ -36,9 +32,8 @@ def v3_exact(n, expected):
     return rem==0 and q%3!=0
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--max-j',type=int,default=16); ap.add_argument('--certify-through',type=int,default=17); ap.add_argument('--sign-through',type=int,default=17); ap.add_argument('--timeout-seconds',type=int,default=600); ap.add_argument('--out',required=True)
+    ap=argparse.ArgumentParser(); ap.add_argument('--max-j',type=int,default=16); ap.add_argument('--certify-through',type=int,default=17); ap.add_argument('--sign-through',type=int,default=17); ap.add_argument('--out',required=True)
     args=ap.parse_args(); out=Path(args.out); out.mkdir(parents=True,exist_ok=True)
-    signal.signal(signal.SIGALRM, alarm_handler); signal.alarm(args.timeout_seconds)
     t0=time.monotonic(); ps,qs=cf(DIGITS[:args.certify_through+1])
     # Exact CF certification.
     uni=[]
@@ -151,6 +146,4 @@ def main():
     if not exceptions_empty: raise SystemExit(1)
 
 if __name__=='__main__':
-    try: main()
-    except TimedOut as e:
-        print(json.dumps({'status':'timeout','error':str(e)})); raise SystemExit(124)
+    main()

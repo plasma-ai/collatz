@@ -3,9 +3,7 @@
 from __future__ import annotations
 import argparse,hashlib,json,time
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--timeout-seconds',type=int,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();deadline=time.monotonic()+a.timeout_seconds
-def guard():
- if time.monotonic()>deadline:raise TimeoutError('whole-run guard')
+p=argparse.ArgumentParser();p.add_argument('--rows',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);a=p.parse_args();started=time.monotonic()
 def digits3(n,L):
  z=[0]*L
  for i in range(L-1,-1,-1):z[i]=n%3;n//=3
@@ -67,7 +65,6 @@ def run(row,c,cap=200000):
  b=int(row['input_b']);D=int(row['D_input']);d=int(row['d_current']);delta=int(row['d_next']);j=int(row['j'])
  tok=['L',f'S{d}']+digits3(b,D)+['R','C']+['u']*c+['E'];initial=list(tok)
  for n in range(cap):
-  guard()
   # A new boundary after at least one rewrite.
   if n and len(tok)>2 and tok[0]=='L' and tok[1]==f'S{delta}':return {'kind':'boundary','steps':n,'tokens':tok}
   # even terminal or insufficient-counter stuck
@@ -100,5 +97,5 @@ rec={'verdict':'TYPED-HANDOFF-SMOKE-PASS','rows_checked':len(rows),'odd_boundari
  'max_lhs_tokens':max(map(lambda r:len(r['lhs']),RULES)),'max_rhs_tokens':max(map(lambda r:len(r['rhs']),RULES)),
  'total_steps_passing_rows':steps,'max_steps_passing_row':mx,'well_formed_type_preserved_on_all_odd_rows':True,
  'scope':'complete handoff on well-formed rows; malformed-string type introduction and dynamic termination unproved',
- 'first':first,'elapsed_seconds':a.timeout_seconds-(deadline-time.monotonic())}
+ 'first':first,'elapsed_seconds':time.monotonic()-started}
 a.output.write_text(json.dumps(rec,indent=2,sort_keys=True)+'\n');print(json.dumps({k:v for k,v in rec.items() if k!='first'},indent=2,sort_keys=True))

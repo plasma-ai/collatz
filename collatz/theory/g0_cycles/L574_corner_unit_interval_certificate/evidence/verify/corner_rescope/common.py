@@ -87,6 +87,7 @@ def frozen_claim(repo_root: Path, destination: Path) -> tuple[Path, str]:
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         check=False,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=120,
     )
     require(

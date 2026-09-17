@@ -23,7 +23,6 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--output-dir", type=Path, default=HERE / "output"
     )
-    parser.add_argument("--smt-timeout-ms", type=int, default=30_000)
     parser.add_argument("--dps", type=int, default=100)
     parser.add_argument("--resolvent-terms", type=int, default=40)
     args = parser.parse_args(argv)
@@ -34,8 +33,6 @@ def main(argv: list[str] | None = None) -> int:
     command = [
         sys.executable,
         str(HERE / "lot2_independent.py"),
-        "--smt-timeout-ms",
-        str(args.smt_timeout_ms),
         "--dps",
         str(args.dps),
         "--resolvent-terms",

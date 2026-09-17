@@ -17,7 +17,6 @@ def parse_args():
     p = argparse.ArgumentParser()
     p.add_argument("--max-words", type=int, required=True)
     p.add_argument("--max-translations", type=int, required=True)
-    p.add_argument("--timeout", type=float, required=True)
     return p.parse_args()
 
 
@@ -41,26 +40,12 @@ def main() -> int:
     if total_words > args.max_words or total_translations > args.max_translations:
         raise SystemExit("pre-registered enumeration cap too small")
 
-    def deadline_check(counter: int) -> None:
-        if counter % 65536 == 0 and time.monotonic() - start > args.timeout:
-            partial = {
-                "complete": False,
-                "reason": "timeout",
-                "counter": counter,
-                "timeout_seconds": args.timeout,
-            }
-            (HERE / "reconcile_46075.json").write_text(
-                json.dumps(partial, indent=2, sort_keys=True) + "\n"
-            )
-            raise TimeoutError("bounded reconciliation timed out")
-
     powers = [1 << e for e in exponents]
     v2 = 0
-    for counter, digits in enumerate(itertools.product(*(range(w) for w in widths)), 1):
+    for digits in itertools.product(*(range(w) for w in widths)):
         a = sum(d * p for d, p in zip(digits, powers))
         residue = (u * a) % modulus
         v2 += 0 < residue < q
-        deadline_check(counter)
 
     pos = [max(t, 0) for t in x]
     neg = [max(-t, 0) for t in x]
@@ -69,7 +54,7 @@ def main() -> int:
     min_circular_distance = modulus
     displacement_failures = 0
     ranges = [range(w - abs(t)) for w, t in zip(widths, x)]
-    for counter, common in enumerate(itertools.product(*ranges), 1):
+    for common in itertools.product(*ranges):
         a = sum((c + p) * power for c, p, power in zip(common, pos, powers))
         b = sum((c + n) * power for c, n, power in zip(common, neg, powers))
         ra, rb = (u * a) % modulus, (u * b) % modulus
@@ -91,7 +76,6 @@ def main() -> int:
             rb,
             modulus - rb,
         )
-        deadline_check(counter)
 
     result = {
         "complete": True,
@@ -99,7 +83,6 @@ def main() -> int:
         "enumeration_bounds": {
             "max_words": args.max_words,
             "max_translations": args.max_translations,
-            "timeout_seconds": args.timeout,
         },
         "words_enumerated": total_words,
         "translations_enumerated": total_translations,

@@ -149,7 +149,6 @@ def ols_slope(rows, key, cutoff=0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-g", type=int, default=12)
-    ap.add_argument("--max-seconds", type=float, default=400)
     ap.add_argument("--archive", required=True)
     a = ap.parse_args()
     start = time.monotonic()
@@ -259,9 +258,6 @@ def main():
             "support_depths_checked": support_checks,
             "converse_first_counterexample": first_conflict,
         })
-        if time.monotonic() - start > a.max_seconds:
-            failures.append({"leg": "timeout", "after_g": g})
-            break
 
     # High precision constants, derived independently.
     getcontext().prec = 80
@@ -314,9 +310,6 @@ def main():
                 dp_mismatches.append({"g": g, "key": key, "new": row[key], "archive": ar[key]})
         if not cauchy_exact:
             failures.append({"leg": "cauchy", "g": g})
-        if time.monotonic() - start > a.max_seconds:
-            failures.append({"leg": "timeout", "during_dp_g": g})
-            break
     if dp_mismatches:
         failures.append({"leg": "dp_reproduction", "mismatches": dp_mismatches})
 

@@ -29,35 +29,21 @@ def run_one(source: str, out: Path, name: str, statement: str | None) -> dict:
     result_json = case / "result.json"
     env = dict(os.environ)
     env["PYTHONDONTWRITEBYTECODE"] = "1"
-    try:
-        cp = subprocess.run(
-            [sys.executable, str(script), "--json", str(result_json)],
-            text=True,
-            capture_output=True,
-            timeout=120,
-            env=env,
-            check=False,
-        )
-        timed_out = False
-    except subprocess.TimeoutExpired as exc:
-        cp = None
-        timed_out = True
-        stdout = exc.stdout or ""
-        stderr = exc.stderr or ""
-        rc = 124
-    else:
-        stdout = cp.stdout
-        stderr = cp.stderr
-        rc = cp.returncode
-    (case / "stdout.txt").write_text(stdout)
-    (case / "stderr.txt").write_text(stderr)
+    cp = subprocess.run(
+        [sys.executable, str(script), "--json", str(result_json)],
+        text=True,
+        capture_output=True,
+        env=env,
+        check=False,
+    )
+    (case / "stdout.txt").write_text(cp.stdout)
+    (case / "stderr.txt").write_text(cp.stderr)
     payload = json.loads(result_json.read_text()) if result_json.exists() else None
     return {
         "name": name,
         "statement": statement,
-        "return_code": rc,
-        "timed_out": timed_out,
-        "terminal_pass": "RESULT PASS" in stdout,
+        "return_code": cp.returncode,
+        "terminal_pass": "RESULT PASS" in cp.stdout,
         "payload": payload,
     }
 

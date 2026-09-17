@@ -8,8 +8,7 @@ CRT predicate used by the finite-alphabet evidence; it checks both all local
 subgroup conditions and compatibility of the local dlogs.
 
 Finite bounds are the seven WITNESSES below and at most
-2*|Q_k|*K_k <= 4400 parameter triples per witness.  Use run.sh's wall-clock
-timeout as the command-line bound.
+2*|Q_k|*K_k <= 4400 parameter triples per witness.
 """
 
 from __future__ import annotations

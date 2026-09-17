@@ -10,7 +10,7 @@ perturbed by +2), each required to fail. Exits 0 = green.
 The deep generator util/tube_certificate.py reproduces both counts from
 scratch (recorded runtimes: 22.3 s at L=155, 159.5 s at L=300, with a
 byte-identical second run at L=300); it is the reproduction path, not
-part of this driver's bounded run.
+part of this driver's run.
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ LEGS = [
 def run_verifier(script: Path, payload: Path, max_length: int) -> int:
     proc = subprocess.run(
         [sys.executable, str(script), '--input', str(payload),
-         '--max-length', str(max_length), '--max-seconds', '120'],
+         '--max-length', str(max_length)],
         capture_output=True, text=True)
     return proc.returncode
 

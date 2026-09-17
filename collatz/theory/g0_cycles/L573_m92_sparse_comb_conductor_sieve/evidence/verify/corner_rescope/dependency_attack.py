@@ -79,6 +79,7 @@ def main() -> int:
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=30,
     ).stdout.strip()
     ledger_bytes = subprocess.run(
@@ -92,6 +93,7 @@ def main() -> int:
         check=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     ).stdout
     rows = ledger_rows(ledger_bytes.decode())

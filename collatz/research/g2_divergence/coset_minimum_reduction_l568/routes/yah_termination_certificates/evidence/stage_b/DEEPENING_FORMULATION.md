@@ -24,6 +24,6 @@ For each fresh stage-(a) row and each candidate carry j, execute only these lite
 5. each rule `H(q,r,p) a -> y H(q,r',p')` consumes exactly one input digit and emits one output digit;
 6. only remainder-zero heads rewrite at the right delimiter.
 
-PASS requires, over all 2,360 rows and all q candidate carries: exactly one completing branch per row, the completed token word and parity equal stage (a), every rewrite touches at most two input tokens, and the generated rule set is finite and D-independent. Separately generate and execute the finite unary quota-controller rules at its two boundary teeth (1418 blocks, 1419 reaches zero) and on the `(2,2,2,1)` credit pattern. Whole-run guard: 1,800 seconds.
+PASS requires, over all 2,360 rows and all q candidate carries: exactly one completing branch per row, the completed token word and parity equal stage (a), every rewrite touches at most two input tokens, and the generated rule set is finite and D-independent. Separately generate and execute the finite unary quota-controller rules at its two boundary teeth (1418 blocks, 1419 reaches zero) and on the `(2,2,2,1)` credit pattern. Whole-run bound: the registered 2,360-row transition domain with all q candidate carries per row.
 
 This still does not prove termination on arbitrary malformed strings or generate a SAT interpretation. It targets only the hidden-global-operation risk in the breadth schema.

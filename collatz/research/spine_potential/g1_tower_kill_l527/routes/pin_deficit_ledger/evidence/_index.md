@@ -36,10 +36,17 @@ coverage; assertion fields are cached observations and do not replace rerunning.
   lie in `[−8, 0]`, with carry-sign and dropped-`2^N` mutations firing.
 - `util/search_deficit_words.py` and `util/deep_search.py` search adaptively for
   a designed-word deficit enemy: at least 32 deficit bits at eight consecutive
-  anchors and odd mass at least 500. `assets/deficit_breadth.json` and
-  `assets/deficit_deep.json` retain their bounds, actual best schedules and
-  finite coverage. Across 901,632 transitions the maximum observed deficit is
-  19 bits. These beam searches establish no range theorem.
+  anchors and odd mass at least 500. `assets/deficit_breadth.json` is a
+  bounded sample: 135,680 transitions, eleven complete beam levels and 4,303
+  transitions into the twelfth, the count its retained run reached;
+  `--max-transitions 135680` reproduces that coverage.
+  `assets/deficit_deep.json` is a bounded sample: 765,952 exact transitions,
+  thirteen complete beam levels and 53,109 transitions into the fourteenth;
+  `--max-transitions 765952` reproduces it. Both retain their bounds, actual
+  best schedules and finite coverage. Across 901,632 transitions the maximum
+  observed deficit is 19 bits. The retained records list the allowance each
+  recorded run ran under; the counts above are the bounds that now govern.
+  These beam searches establish no range theorem.
 - [The shrinking-target formulation](../obstruction_form.md) states the exact
   open cocycle problem: the pin walk is a `×2^{−1}` orbit segment modulo `3^O`
   under `O⁺ = O + d` and `C⁺ = 3^d C + 2^N(3^d − 2^d)`.

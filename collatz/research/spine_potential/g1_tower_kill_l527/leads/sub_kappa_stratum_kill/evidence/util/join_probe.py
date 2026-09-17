@@ -25,7 +25,6 @@ def parse_args():
     p.add_argument('--max-word-length', type=int, required=True)
     p.add_argument('--max-N', type=int, required=True)
     p.add_argument('--max-steps', type=int, required=True)
-    p.add_argument('--max-seconds', type=float, required=True)
     p.add_argument('--mutation', choices=('none', 'carry', 'cutoff'), default='none')
     p.add_argument('--output', type=Path, required=True)
     return p.parse_args()
@@ -62,16 +61,9 @@ def main() -> int:
         raise SystemExit('invalid --max-word-length')
     if not (1 <= args.max_N <= 30):
         raise SystemExit('invalid --max-N')
-    if args.max_steps <= 0 or args.max_seconds <= 0:
-        raise SystemExit('invalid step/time bound')
+    if args.max_steps <= 0:
+        raise SystemExit('invalid step bound')
     start = time.monotonic()
-
-    def time_guard(stage: str):
-        if time.monotonic() - start > args.max_seconds:
-            payload = {'status': 'timeout', 'stage': stage, 'elapsed': time.monotonic()-start}
-            args.output.write_text(json.dumps(payload, indent=2)+'\n')
-            print(json.dumps(payload))
-            raise SystemExit(124)
 
     # Independent finite parity-vector/cylinder check, exhaustive over words.
     word_rows = 0
@@ -101,7 +93,6 @@ def main() -> int:
             print(f'CHECK_FAIL bijection N={N} residues={len(seen)}', file=sys.stderr)
             return 2
         max_residue_level = N
-        time_guard('word_bijection')
 
     # Escape-cutoff and exact U growth checks on bounded real orbit prefixes.
     checked_cutoffs = 0
@@ -174,8 +165,6 @@ def main() -> int:
                 widened = factors + [parity_factor(x, N)]
                 if len(set(widened)) != len(widened):
                     sharp_witness = {'seed': seed, 'N': N, 'tau': tau, 'x_tau': x}
-        if seed % 128 == 0:
-            time_guard('orbit_cutoffs')
 
     if args.mutation == 'cutoff':
         print('MUTATION_UNDETECTED: no cutoff collision in declared range', file=sys.stderr)
@@ -189,7 +178,6 @@ def main() -> int:
             'max_word_length': args.max_word_length,
             'max_N': args.max_N,
             'max_steps': args.max_steps,
-            'max_seconds': args.max_seconds,
         },
         'word_rows_checked': word_rows,
         'bijection_verified_through_N': max_residue_level,

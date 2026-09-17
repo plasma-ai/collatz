@@ -87,7 +87,6 @@ def main() -> int:
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=300,
             check=False,
         )
     stdout_path = out_dir / "author_stdout.txt"

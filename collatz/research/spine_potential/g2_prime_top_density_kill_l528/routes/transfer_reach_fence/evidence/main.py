@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 def run(script: str) -> str:
     proc = subprocess.run(
         [sys.executable, str(HERE / "util" / script)],
-        capture_output=True, text=True, timeout=1200,
+        capture_output=True, text=True,
     )
     assert proc.returncode == 0, f"{script} exited {proc.returncode}"
     return proc.stdout

@@ -313,6 +313,7 @@ def git_bytes(repo_root: Path, revision: str, path: str) -> bytes:
         check=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     )
     return result.stdout
@@ -395,6 +396,7 @@ def run_author_evidence(
         check=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     ).stdout
     with tempfile.TemporaryDirectory(prefix="l618-author-") as temporary:
@@ -408,7 +410,6 @@ def run_author_evidence(
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=300,
             check=False,
         )
         regenerated_report = (evidence / "output" / "report.json").read_bytes()

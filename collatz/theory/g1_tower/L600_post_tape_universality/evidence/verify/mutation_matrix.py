@@ -125,7 +125,6 @@ def main() -> int:
                 stdout=subprocess.PIPE,
                 stderr=subprocess.STDOUT,
                 text=True,
-                timeout=180,
             )
             red = visibly_red(proc.returncode, proc.stdout)
             print(

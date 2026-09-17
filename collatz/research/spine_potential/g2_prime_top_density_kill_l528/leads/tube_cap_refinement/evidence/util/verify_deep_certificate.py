@@ -6,9 +6,8 @@ from pathlib import Path
 p=argparse.ArgumentParser()
 p.add_argument('--input',type=Path,required=True)
 p.add_argument('--max-length',type=int,required=True)
-p.add_argument('--max-seconds',type=float,required=True)
 a=p.parse_args()
-assert a.max_length>=300 and a.max_seconds>0
+assert a.max_length>=300
 d=json.loads(a.input.read_text()); c=d['certificate']
 L=c['length']; A=c['legal_words']
 expected=97874595907040324930341428660317266888766834904823806227422065271385190

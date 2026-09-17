@@ -29,9 +29,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 
-def run(tmp, args, timeout=600):
+def run(tmp, args):
     r = subprocess.run([sys.executable] + args, cwd=tmp, capture_output=True,
-                       text=True, timeout=timeout)
+                       text=True)
     return r.returncode
 
 
@@ -49,8 +49,7 @@ def main():
 
         # 1. Item (ii): the probe exits 1 by design on falsification --
         # assert the verdict fields, never the exit code.
-        run(tmp, ["lte_probe.py", "--max-g", "14", "--max-b", "12",
-                  "--max-seconds", "300"])
+        run(tmp, ["lte_probe.py", "--max-g", "14", "--max-b", "12"])
         v = verdict(tmp, "verdict.json")
         if v.get("outcome") != "falsified-as-probed":
             fails.append("lte:outcome")
@@ -58,8 +57,7 @@ def main():
             fails.append("lte:stated_lte_failures")
 
         # 2. Item (iii): exact gauge coboundary, ratio exactly 1.
-        run(tmp, ["twist_probe.py", "--max-W", "24", "--horizon", "128",
-                  "--max-seconds", "180"])
+        run(tmp, ["twist_probe.py", "--max-W", "24", "--horizon", "128"])
         v = verdict(tmp, "verdict.json")
         if v.get("outcome") != "falsified-as-probed":
             fails.append("twist:outcome")
@@ -68,8 +66,7 @@ def main():
 
         # 3. Q1 independent audit (reads prefix_dp_verdict.json from the
         # archive dir, which is the temp copy itself).
-        run(tmp, ["audit_q1.py", "--max-g", "14", "--max-seconds", "400",
-                  "--archive", str(tmp)])
+        run(tmp, ["audit_q1.py", "--max-g", "14", "--archive", str(tmp)])
         v = verdict(tmp, "verdict.json")
         for k in ("converse_ok", "rotation_ok", "entropy_ok", "slope_match",
                   "mutation_ok"):
@@ -83,8 +80,7 @@ def main():
         # 4. Fixed-weight lemma audit (hard-guarded to its registered
         # domain g=200; cross-checks the enumerated cells).
         run(tmp, ["audit_fixed_weight_lemma.py", "--max-g", "200",
-                  "--crosscheck", str(tmp / "all_cells.tsv"),
-                  "--max-seconds", "300"])
+                  "--crosscheck", str(tmp / "all_cells.tsv")])
         v = verdict(tmp, "lemma_verdict.json")
         for k in ("candidate_lemma_survived", "uniform_occupancy_identity",
                   "rotation_support_bound", "collision_bound",
@@ -94,7 +90,7 @@ def main():
 
         # 5. Weight-divergence factorization against the Q1 DP rows.
         run(tmp, ["weight_factorization.py", "--q1-verdict",
-                  str(tmp / "q1_verdict.json"), "--max-seconds", "120"])
+                  str(tmp / "q1_verdict.json")])
         v = verdict(tmp, "weight_factorization_verdict.json")
         if v.get("factorisation_ok") is not True:
             fails.append("factorisation:ok")

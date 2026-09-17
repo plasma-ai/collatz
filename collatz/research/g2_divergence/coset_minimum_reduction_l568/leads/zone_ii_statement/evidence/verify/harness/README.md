@@ -19,8 +19,7 @@ card's definitions, not copied from the author's probe code.
 From the repository root:
 
 ```sh
-python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/bounded_run.py \
-  --seconds 1800
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/run_all.py
 ```
 
 Read both the printed final line and the process status. The expected final line
@@ -32,8 +31,7 @@ ZONE-II VERIFIER HARNESS: PASS (15 corroborations, 1 reproduced refutation)
 
 The reproduced refutation is expected: it is the frozen author's false
 exit-gating claim, not a failure of this harness. Any assertion mismatch,
-exception, unexpected result count, or 1,800-second timeout makes this harness
-exit nonzero.
+exception, or unexpected result count makes this harness exit nonzero.
 
 The code uses only the Python standard library. A scratch virtual environment
 may be used, but no third-party package is required. The Pocklington fixture was

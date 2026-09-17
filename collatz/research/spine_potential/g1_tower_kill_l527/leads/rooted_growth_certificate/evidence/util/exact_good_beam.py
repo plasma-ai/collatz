@@ -290,7 +290,7 @@ def main() -> None:
             "size_candidates": len(candidates),
         }
         rows.append(row)
-        # Checkpoint every completed layer so a command-level timeout leaves a
+        # Checkpoint every completed layer so an interrupted run leaves a
         # machine-readable exact envelope instead of only a terminal log.
         checkpoint = {
             "scope": {

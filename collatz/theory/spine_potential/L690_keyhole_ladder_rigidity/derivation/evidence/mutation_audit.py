@@ -84,7 +84,7 @@ def main() -> int:
             target = Path(tmp) / "main.py"
             target.write_text(source.replace(mutation["old"], mutation["new"]))
             proc = subprocess.run([sys.executable, str(target)],
-                                  capture_output=True, text=True, timeout=600)
+                                  capture_output=True, text=True)
         killed = proc.returncode != 0 and mutation["failure"] in proc.stdout
         overall &= killed
         results.append({"mutation": mutation["name"], "exit": proc.returncode,

@@ -171,6 +171,7 @@ def git_show(repo_root: Path, path: str) -> bytes:
         check=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     )
     return result.stdout

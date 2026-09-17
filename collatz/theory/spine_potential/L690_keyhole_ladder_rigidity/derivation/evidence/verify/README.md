@@ -33,10 +33,10 @@ The aggregate runs every leg twice.  The ordinary run must exit zero.  Its
 `--negative-control` run deliberately corrupts a load-bearing boundary or
 identity and must exit nonzero; a surviving mutation fails the aggregate.
 Each leg's module docstring names the corrupt input and the check expected to
-fail, and each leg has a 300-second subprocess bound in `main.py`.  The
-`leg_evidence_coverage.py` leg re-archives the frozen pin from git history,
-so the pinned subject bytes must remain available. The report beside this
-file records every component verdict; rerun the legs to check the evidence.
+fail.  The `leg_evidence_coverage.py` leg re-archives the frozen pin from git
+history, so the pinned subject bytes must remain available. The report beside
+this file records every component verdict; rerun the legs to check the
+evidence.
 
 ## Arithmetic discipline
 

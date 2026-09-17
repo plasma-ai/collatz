@@ -235,10 +235,10 @@ on the
 [[library/yolcu_aaronson_heule_2021_automated_collatz/_index|source card]]
 (the record at the audited pin is an honest annotation of an unresolved
 gap, not a verifiable leg); (2) supply
-the regeneration commands verbatim and runnable -- the four bounded
+the regeneration commands verbatim and runnable -- the four
 invocations of `literal_srs_smoke.py`, `full_typed_srs_smoke.py`,
 `binary_counter_smoke.py`, and `compact_typed_srs_smoke.py` with
-explicit rows/rules/output/timeout arguments (bare script names exit
+explicit rows/rules/output arguments (bare script names exit
 asking for required arguments); (3) a current-pin keeper leg whose
 exit gates all three repairs (the retained keeper pins the pre-repair
 commit and its reproducibility findings are informational only). The

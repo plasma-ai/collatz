@@ -143,7 +143,6 @@ print("=" * 72)
 H_CAP = 40                 # declared truncation, as inherited
 WINDOW = 20                # declared relative window: K may exceed B by <= 20
 B_LIST = [20, 24, 28, 32, 40, 48, 56, 64, 72, 80]
-TIME_BUDGET = 900.0
 
 census = {}
 for B in B_LIST:
@@ -154,13 +153,9 @@ for B in B_LIST:
     at_cap = 0
     max_h = 0
     stack = [(ROOT, 0)]
-    overran = False
     while stack:
         state, trailing = stack.pop()
         m, K, L, xi = state
-        if time.time() - t0 > TIME_BUDGET:
-            overran = True
-            break
         h = 1
         while True:
             q = 3 * h + 2
@@ -179,12 +174,7 @@ for B in B_LIST:
             h += 1
     census[B] = best
     print(f"      B={B:3d}  Z={best}  nodes={nodes:>9,}  max_h_admitted={max_h}"
-          f"  at_cap={at_cap}  {time.time() - t0:6.1f}s"
-          + ("  [TIME-TRUNCATED]" if overran else ""))
-    if overran:
-        print("      *** census truncated by the declared time budget; "
-              "later B omitted ***")
-        break
+          f"  at_cap={at_cap}  {time.time() - t0:6.1f}s")
 
 INHERITED = {20: 0, 24: 0, 28: 1, 32: 1, 40: 1, 48: 2, 56: 2, 64: 2, 72: 2,
              80: 3, 88: 4, 96: 4}

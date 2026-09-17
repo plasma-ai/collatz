@@ -25,14 +25,13 @@ def patch_once(path: Path, old: str, new: str) -> None:
     path.write_text(text.replace(old, new, 1))
 
 
-def run(script: Path, *args: str, timeout: int = 240) -> subprocess.CompletedProcess[str]:
+def run(script: Path, *args: str) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
         [sys.executable, str(script), *args],
         cwd=script.parent,
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
-        timeout=timeout,
         check=False,
     )
 

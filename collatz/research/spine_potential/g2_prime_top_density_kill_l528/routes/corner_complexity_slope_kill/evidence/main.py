@@ -21,7 +21,7 @@ MARKERS = [
 def main() -> int:
     proc = subprocess.run(
         [sys.executable, str(HERE / "util" / "verify.py")],
-        capture_output=True, text=True, timeout=1200,
+        capture_output=True, text=True,
     )
     out = proc.stdout
     for marker in MARKERS:

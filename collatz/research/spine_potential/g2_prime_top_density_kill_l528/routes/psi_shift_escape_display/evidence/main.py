@@ -30,9 +30,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 
 
-def run(tmp, args, timeout=600):
+def run(tmp, args):
     r = subprocess.run([sys.executable] + args, cwd=tmp, capture_output=True,
-                       text=True, timeout=timeout)
+                       text=True)
     return r.returncode
 
 
@@ -50,7 +50,7 @@ def main():
 
         # 1. The display machine check at the full registered ensembles.
         run(tmp, ["psi2_probe.py", "--V", "2", "--max-all-length", "5",
-                  "--max-separator-macros", "8", "--max-seconds", "300"])
+                  "--max-separator-macros", "8"])
         v = verdict(tmp, "verdict.json")
         if v.get("outcome") != "survived-probe":
             fails.append("psi2:outcome")
@@ -70,7 +70,7 @@ def main():
         run(tmp, ["dodge_budget.py", "--beam-verdict",
                   str(tmp / "beam_verdict.json"), "--beam-replay",
                   str(tmp / "beam_replay.json"), "--V", "2",
-                  "--max-sites", "10", "--max-seconds", "30"])
+                  "--max-sites", "10"])
         v = verdict(tmp, "verdict.json")
         if v.get("inequality_holds_at_witness") is not True:
             fails.append("dodge:inequality")

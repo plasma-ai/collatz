@@ -31,6 +31,7 @@ def frozen_text(repo_root: Path) -> str:
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         text=True,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     )
     return result.stdout

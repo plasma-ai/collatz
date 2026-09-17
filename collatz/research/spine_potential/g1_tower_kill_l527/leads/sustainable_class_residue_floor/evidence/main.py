@@ -35,10 +35,9 @@ def run(script: str, *args: str) -> subprocess.CompletedProcess:
 
 def main() -> int:
     proc = run("residue_floor.py", "--max-j", "20",
-               "--t-min", "2", "--t-max", "6", "--time-cap", "60",
+               "--t-min", "2", "--t-max", "6",
                "--validate-through-j", "12")
     out = json.loads(proc.stdout)
-    assert not out["timed_out"]
     rows = out["rows"]
     assert len(rows) > 0
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:

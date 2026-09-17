@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T06:11:34Z
 ---
 
 # research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/evidence
@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|..]]
 
 [[research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/evidence/FORMULATION|FORMULATION]]: P-1 pre-registered formulation for the c'(tau) census — the finite
-BOUNDED/UNBOUNDED classifier, thresholds, and guards, fixed before
+BOUNDED/UNBOUNDED classifier and its thresholds, fixed before
 computation.
 
 [[research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/evidence/analyze.py|analyze.py]]: ...

@@ -9,14 +9,13 @@ import subprocess
 import sys
 
 
-def run(command: list[str], expected_zero: bool, label: str, timeout: int) -> bool:
+def run(command: list[str], expected_zero: bool, label: str) -> bool:
     print(f"\n=== {label} ===")
     result = subprocess.run(
         command,
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        timeout=timeout,
     )
     print(result.stdout, end="")
     print(
@@ -38,15 +37,15 @@ def main() -> int:
     outcomes: list[bool] = []
 
     pairs = [
-        ("leg1_direct_necklace.py", "--control-admit-invalid", 360),
-        ("leg2_coalescence.py", "--control-bad-exponent", 180),
-        ("leg3_wrap_transport.py", "--control-bad-sign", 180),
-        ("leg4_frame_arithmetic.py", "--control-bad-constant", 180),
+        ("leg1_direct_necklace.py", "--control-admit-invalid"),
+        ("leg2_coalescence.py", "--control-bad-exponent"),
+        ("leg3_wrap_transport.py", "--control-bad-sign"),
+        ("leg4_frame_arithmetic.py", "--control-bad-constant"),
     ]
-    for index, (name, control, limit) in enumerate(pairs, start=1):
+    for index, (name, control) in enumerate(pairs, start=1):
         base = [py, str(here / name)]
-        outcomes.append(run(base, True, f"leg{index} real", limit))
-        outcomes.append(run(base + [control], False, f"leg{index} control", limit))
+        outcomes.append(run(base, True, f"leg{index} real"))
+        outcomes.append(run(base + [control], False, f"leg{index} control"))
 
     author = [
         py,
@@ -54,13 +53,12 @@ def main() -> int:
         "--repo-root",
         str(repo),
     ]
-    outcomes.append(run(author, True, "leg5 real", 600))
+    outcomes.append(run(author, True, "leg5 real"))
     outcomes.append(
         run(
             author + ["--control-expected-count"],
             False,
             "leg5 control",
-            60,
         )
     )
 
@@ -70,13 +68,12 @@ def main() -> int:
         "--repo-root",
         str(repo),
     ]
-    outcomes.append(run(gate, True, "leg6 real attack", 240))
+    outcomes.append(run(gate, True, "leg6 real attack"))
     outcomes.append(
         run(
             gate + ["--control-repaired-gate"],
             False,
             "leg6 control",
-            240,
         )
     )
 

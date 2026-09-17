@@ -27,9 +27,8 @@ hash_outputs() {
 }
 
 hash_outputs >"$SCRATCH/before.sha256"
-echo "AUTHOR_REPRO start (CPU limit 600s)"
+echo "AUTHOR_REPRO start"
 (
-  ulimit -t 600
   cd "$LOT/evidence"
   "$PYTHON" main.py
 )
@@ -138,10 +137,7 @@ expect_flip generator_regression "$PYTHON" "$HERE/surface_audit.py" \
 expect_flip history_core_change "$PYTHON" "$HERE/history_scope.py" \
   --repo "$WORKTREE" --control
 
-(
-  ulimit -t 600
-  "$PYTHON" "$HERE/direct_reproduction.py" --lot "$LOT"
-)
+"$PYTHON" "$HERE/direct_reproduction.py" --lot "$LOT"
 expect_flip direct_modulus "$PYTHON" "$HERE/direct_reproduction.py" \
   --lot "$LOT" --control
 

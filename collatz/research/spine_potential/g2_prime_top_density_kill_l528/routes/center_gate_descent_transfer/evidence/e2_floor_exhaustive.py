@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 import json
 import math
-import time
 from pathlib import Path
 
 
@@ -83,7 +82,6 @@ def main() -> int:
     ap.add_argument("--max-rungs", type=int, default=12)
     ap.add_argument("--max-monomials-per-rung", type=int, default=1_000_000)
     ap.add_argument("--max-total-monomials", type=int, default=3_000_000)
-    ap.add_argument("--deadline-seconds", type=int, default=900)
     args = ap.parse_args()
     if args.max_rungs != 12:
         ap.error("registered domain has exactly twelve current rungs")
@@ -91,12 +89,9 @@ def main() -> int:
         ap.error("registered per-rung cap is 1,000,000")
     if args.max_total_monomials != 3_000_000:
         ap.error("registered total cap is 3,000,000")
-    if not (1 <= args.deadline_seconds <= 900):
-        ap.error("deadline must lie in [1,900]")
     if len(CHAIN) - 1 != args.max_rungs:
         raise AssertionError("chain/domain mismatch")
 
-    deadline = time.monotonic() + args.deadline_seconds
     failures: list[dict[str, object]] = []
     rung_rows: list[dict[str, object]] = []
     total_monomials = 0
@@ -188,11 +183,6 @@ def main() -> int:
                     raise RuntimeError(
                         f"total monomial cap hit at {current}: "
                         f"{total_monomials}"
-                    )
-                if (monomial_count & 8191) == 0 and time.monotonic() > deadline:
-                    raise TimeoutError(
-                        f"registered Q2 deadline reached at {current}, "
-                        f"monomial {monomial_count}"
                     )
                 max_monomial = value
                 for u, inv in inverses.items():

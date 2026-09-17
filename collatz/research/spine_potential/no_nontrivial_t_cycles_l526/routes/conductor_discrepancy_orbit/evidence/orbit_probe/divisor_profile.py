@@ -47,10 +47,8 @@ def main() -> None:
     parser.add_argument("--triples-tsv", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--tsv", required=True, type=Path)
-    parser.add_argument("--timeout-seconds", type=int, default=1800)
     args = parser.parse_args()
     start = time.monotonic()
-    deadline = start + args.timeout_seconds
     assert math.prod(FACTORS) == MODULUS
     assert all(is_prime_64(p) for p in FACTORS)
     with args.triples_tsv.open(newline="") as handle:
@@ -103,8 +101,6 @@ def main() -> None:
                 "total_miss": state_survivors == 0,
             }
         )
-        if time.monotonic() > deadline:
-            raise TimeoutError("registered timeout reached")
     with args.tsv.open("w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(rows[0]), delimiter="\t")
         writer.writeheader()

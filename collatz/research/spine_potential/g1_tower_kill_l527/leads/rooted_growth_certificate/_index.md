@@ -145,10 +145,10 @@ the three verified Mersenne members (4\,773; 68\,743; 689\,233 runs) —
 zero mismatches.
 
 ```sh
-timeout 600 python3 evidence/util/run_calculus.py
-timeout 600 python3 evidence/util/rs_verify.py --cases small \
+python3 evidence/util/run_calculus.py
+python3 evidence/util/rs_verify.py --cases small \
   --output evidence/output/rs_verify_small.json
-timeout 3600 python3 evidence/util/rs_verify.py --cases m7 \
+python3 evidence/util/rs_verify.py --cases m7 \
   --output evidence/output/rs_verify_m7.json
 ```
 
@@ -1064,16 +1064,16 @@ frontier is \(V\le26\), with \(V=27\) unresolved.
 The long probes are reproducible from this lead's `evidence/util/`:
 
 ```sh
-timeout 600 python3 evidence/util/reverse_root_probe.py \
+python3 evidence/util/reverse_root_probe.py \
   --root 873957452025164307455 --V 26 --max-depth 1900 \
   --print-every 100 --output evidence/output/reverse_v26_h1900.json
 
-timeout 600 python3 evidence/util/exact_good_beam.py \
+python3 evidence/util/exact_good_beam.py \
   --V 26 --design equal --max-depth 116 --beam 40000 \
   --good-small-pct 30 --good-hash-pct 30 --hash-seed 0 \
   --output evidence/output/beam_v26_default.json
 
-timeout 600 python3 evidence/util/exact_good_beam.py \
+python3 evidence/util/exact_good_beam.py \
   --V 26 --design equal --max-depth 110 --beam 40000 \
   --good-small-pct 50 --good-hash-pct 10 --hash-seed 0 \
   --output evidence/output/beam_v26_small.json

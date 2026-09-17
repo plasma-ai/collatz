@@ -79,7 +79,6 @@ def main():
     ap.add_argument('--V',type=int,default=2)
     ap.add_argument('--max-all-length',type=int,default=5)
     ap.add_argument('--max-separator-macros',type=int,default=8)
-    ap.add_argument('--max-seconds',type=float,default=300)
     a=ap.parse_args(); assert (a.V,a.max_all_length,a.max_separator_macros)==(2,5,8)
     start=time.monotonic(); ensembles={}
 
@@ -115,7 +114,6 @@ def main():
     assert total['display_checks']==total['intersection']
     total['nonzero_h2_fraction']=total['intersection']/total['t_nonzero']
     elapsed=time.monotonic()-start
-    if elapsed>a.max_seconds: raise TimeoutError('internal bound reached')
     result={'item':'D','driver_assertions':'PASS','outcome':'survived-probe','V':a.V,
             'ensembles':ensembles,'total':total,'elapsed_seconds':elapsed,
             'scope':'Exact finite e4 ensemble species; no inference about the infinite tail condition.'}

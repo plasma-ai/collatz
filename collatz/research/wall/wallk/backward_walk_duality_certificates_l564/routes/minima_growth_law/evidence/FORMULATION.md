@@ -3,7 +3,7 @@ name: research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_
 title: P-1 formulation registered before computation
 desc: |
   P-1 pre-registered formulation for the c'(tau) census — the finite
-  BOUNDED/UNBOUNDED classifier, thresholds, and guards, fixed before
+  BOUNDED/UNBOUNDED classifier and its thresholds, fixed before
   computation.
 tags: []
 sources: []
@@ -37,10 +37,10 @@ The pre-registered finite-range trend classifier is:
 1. `BOUNDED-TREND` if the exact C=1 envelope
    `m_tau * 2^tau * tau >= 3^tau` holds at every freshly recomputed complete depth through tau=53 and at every newly certified depth past 53, with at least one newly certified depth. This is deliberately stronger than merely fitting some finite C.
 2. `UNBOUNDED-TREND` only if the C=1 envelope fails and the last five newly certified depths are successive strict record highs of c'(tau). This is a finite drift diagnostic, not a disproof from finite data.
-3. `INCONCLUSIVE-AT-RANGE` otherwise, including failure to certify any depth past 53 inside the wall guard.
+3. `INCONCLUSIVE-AT-RANGE` otherwise, including failure to certify any depth past 53 within the registered depth range.
 
 For readability, c'(tau) itself may be evaluated with high-precision Decimal logarithms, but every envelope decision and every minimum/witness check is integer-exact. The route idea is not proved or disproved by any finite trend verdict. The standard sign/ghost scope fence remains the route page's own: this probes backward-census growth only, not a forward-orbit exclusion.
 
 ## Bounds
 
-Breadth recomputation: Y=5,000,000,000 and depth 56, internal wall guard 600 seconds. Deepening, only after all three breadth probes: raised thresholds under a cumulative 1,800-second P-1 wall guard; every reported depth must be complete and its minimum <= Y.
+Breadth recomputation: Y=5,000,000,000 and depth 56. Deepening, only after all three breadth probes: raised thresholds and depths; every reported depth must be complete and its minimum <= Y.

@@ -33,7 +33,7 @@ From this evidence directory, reproduce the data into ignored output:
 
 ```sh
 mkdir -p output
-python3 util/search_sag.py --d-min 2 --d-max 512 --top-k 16 --actual-orbit-top 8 --orbit-cap 200000 --timeout-seconds 120 --json-out output/bounded512.json
+python3 util/search_sag.py --d-min 2 --d-max 512 --top-k 16 --actual-orbit-top 8 --orbit-cap 200000 --json-out output/bounded512.json
 ```
 
-Check the reported completed depth and timeout flag before comparing coverage.
+Check the reported completed depth before comparing coverage.

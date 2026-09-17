@@ -203,7 +203,7 @@ exactly; (W2)'s zero-anchor prelude and \(v_2(9^q-1)=3\) confirmed;
 (W3)'s depth \(=D=\lceil(V+7)/3\rceil\) confirmed.
 
 ```sh
-timeout 2400 python3 evidence/util/mersenne_witnesses.py
+python3 evidence/util/mersenne_witnesses.py
 ```
 
 The \(V=7\) member \(2^{360686}-1\) is verified by the streaming two-pass

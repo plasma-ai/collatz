@@ -33,9 +33,9 @@ CALIBRATION = (
 ).resolve()
 
 
-def run(cmd: list[str], *, timeout: int, stdout_path: Path) -> None:
+def run(cmd: list[str], *, stdout_path: Path) -> None:
     with stdout_path.open("w", encoding="utf-8") as out:
-        proc = subprocess.run(cmd, cwd=UTIL, stdout=out, stderr=subprocess.STDOUT, timeout=timeout)
+        proc = subprocess.run(cmd, cwd=UTIL, stdout=out, stderr=subprocess.STDOUT)
     if proc.returncode != 0:
         raise SystemExit(f"command failed ({proc.returncode}): {' '.join(cmd)}")
 
@@ -45,15 +45,15 @@ def main() -> None:
     with tempfile.TemporaryDirectory() as scratch:
         check = Path(scratch)
         run([py, "check_committed_class_objects.py", "--input", str(CALIBRATION),
-             "--output", str(check / "committed_class_checks.json")], timeout=120,
+             "--output", str(check / "committed_class_checks.json")],
             stdout_path=check / "committed_class_checks_stdout.txt")
         run([py, "probe_relation_witnesses.py", "--output", str(check / "relation_witnesses.json")],
-            timeout=120, stdout_path=check / "relation_witnesses_stdout.txt")
-        run([py, "probe_37.py", "--output", str(check / "deepen_37_result.json")], timeout=30,
+            stdout_path=check / "relation_witnesses_stdout.txt")
+        run([py, "probe_37.py", "--output", str(check / "deepen_37_result.json")],
             stdout_path=check / "deepen_37_stdout.txt")
-        run([py, "probe04.py"], timeout=300, stdout_path=check / "probe04_stdout.txt")
+        run([py, "probe04.py"], stdout_path=check / "probe04_stdout.txt")
         run([py, "verify_product.py", "--limit", "10000000", "--blocks", "100",
-             "--output", str(check / "verify_product_result.json")], timeout=600,
+             "--output", str(check / "verify_product_result.json")],
             stdout_path=check / "verify_product_stdout.txt")
 
         class_rows = json.loads((check / "committed_class_checks.json").read_text())

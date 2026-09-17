@@ -3,7 +3,7 @@
 This filing wrapper extracts the nine frozen mathematical inputs with
 ``git archive`` at the reviewed revision and runs the frozen keeper, its
 negative controls, and the frozen author programs/controls. It does not grade
-the report. Default runtime is about two minutes; each leg has a 180-second cap.
+the report. Default runtime is about two minutes.
 --extract requires a new output directory.
 """
 
@@ -73,7 +73,7 @@ def replay(target):
         (author/'bracket_check.py',['--control','unsafe-width'],1,'CONTROL_FLIPPED'),
     ]
     for script,flags,expected,marker in jobs:
-        result=subprocess.run([sys.executable,'-I','-S',str(script),*flags],cwd=target,capture_output=True,text=True,timeout=180)
+        result=subprocess.run([sys.executable,'-I','-S',str(script),*flags],cwd=target,capture_output=True,text=True)
         print(result.stdout,end='')
         if result.stderr:
             print(result.stderr,end='',file=sys.stderr)

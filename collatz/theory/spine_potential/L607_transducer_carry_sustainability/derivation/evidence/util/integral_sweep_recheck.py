@@ -165,7 +165,7 @@ def main():
             r = subprocess.run(
                 [sys.executable, __file__, "--m-lo", "3", "--m-hi", "9",
                  "--mutate", name],
-                capture_output=True, text=True, timeout=3600,
+                capture_output=True, text=True,
             )
             try:
                 out = json.loads(r.stdout.strip().splitlines()[-1])

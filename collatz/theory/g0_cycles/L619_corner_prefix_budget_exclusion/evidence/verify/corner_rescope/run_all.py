@@ -16,7 +16,6 @@ def run(command: list[str], expected: int, label: str) -> bool:
         text=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
-        timeout=180,
     )
     print(result.stdout, end="")
     print(f"observed_exit={result.returncode}, expected_exit={expected}")

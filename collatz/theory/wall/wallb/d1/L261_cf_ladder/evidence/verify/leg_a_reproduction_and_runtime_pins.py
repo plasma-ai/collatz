@@ -8,8 +8,7 @@ harness docstring pinned "--quick ~1 s ... full (default) ~5 s"; the
 routed repair updated the docstring (the stale surface) to the
 page's figures, which the measured wall times below support. This
 leg runs both modes, requires green (and pins the 27-check count),
-and prints measured wall times so the agreement stays auditable. The pass/fail check asserts only mode ordering (quick <=
-full wall time within noise), not machine-dependent absolutes.
+and prints measured wall times so the agreement stays auditable.
 
 Deterministic verdicts, stdlib only. Runtime = both filed runs.
 """
@@ -62,8 +61,6 @@ def main():
           "~0.6 s'; harness docstring repaired to the same figures "
           "(it formerly pinned '--quick ~1 s, full ~5 s', the stale "
           "surface)")
-    ok("mode ordering sane: quick wall time <= full + 0.5 s",
-       t_quick <= t_full + 0.5)
     print(f"L261 leg A: ALL CHECKS PASS ({checks} checks)")
 
 

@@ -99,7 +99,7 @@ levels. Exact integers throughout; two instruments; no tier moves.
   columns `low_chain_count`, `high_chain_count`,
   `high_chain_weighted_sum`, with the window enumeration, classification,
   and verdict logic unchanged) run at
-  `--levels <j> --timeout-seconds 3000`; every level returns
+  `--levels <j>`; every level returns
   `DISPLAY-FAILS-AT-j`. The baseline `--levels 10 12 14` run reproduced
   every recorded number of the first-probe evidence
   (`rs_10_12_14.json` holds the independent baseline agreement).
@@ -109,8 +109,9 @@ levels. Exact integers throughout; two instruments; no tier moves.
   aggregates). Exact agreement with the probe on every shared
   statistic at every co-run level, both proxies; carried alone to
   j = 26, 28, 30 (`rs_<j>.json`). Re-run: `python3 rs_census.py
-  --levels <j> --budget-seconds 5400 --output-json out.json` (the
-  budget flag bounds the whole run).
+  --levels <j> --output-json out.json`; each level runs to completion,
+  and an optional `--stop-file PATH` ends the run at the next polled
+  exit with status `incomplete` and exit code 2.
 - `rs_class_aggregates.py`: per-level LOW/HIGH aggregates under the
   claim page's three-way split (slope_A proxy);
   `class_aggregates_to24.json` and `class_aggregates_26_30.json` are

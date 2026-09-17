@@ -54,7 +54,6 @@ def logratio(P,K,n):
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--max-g',type=int,default=200)
-    ap.add_argument('--max-seconds',type=float,default=600)
     a=ap.parse_args(); assert a.max_g==200
     here=pathlib.Path(__file__).resolve().parent; start=time.monotonic()
     enum_rows={}
@@ -87,7 +86,6 @@ def main():
                        'chosen_ratio_log2':logratio(row,K,n),
                        'cauchy_lower_ratio_log2':lower_lr,
                        'cycle_lower_bound_log2':math.log2(cycle)})
-        if time.monotonic()-start>a.max_seconds: raise TimeoutError('internal bound reached')
     result={'driver_assertions':'PASS','enumerator_validation':validation,'scales':scales,
             'asymptotic_constants':{'alpha':math.log2(3),
              'family_entropy_rate':math.log2(3)*(-(1/math.log2(3))*math.log2(1/math.log2(3))-(1-1/math.log2(3))*math.log2(1-1/math.log2(3))),

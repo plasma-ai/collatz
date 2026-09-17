@@ -236,11 +236,12 @@ map. It runs the unchanged
 [Python keeper](assets/examiner/keeper/check.py) from that reconstructed tree,
 then elaborates its frozen FORMAL_SURFACE.lean and
 [FidelityChecks.lean](assets/examiner/keeper/FidelityChecks.lean) with
-`lake env lean` from the checkout's `lean/` directory. Each child command has
-a 180-second timeout. The driver has no scan, search or quick mode.
-`--repo-root` selects a checkout explicitly; `--inputs` forwards a specified
-witness file to the existing Python keeper for failing-input checks, while
-retaining every binding check. The unchanged
+`lake env lean` from the checkout's `lean/` directory. The `git show` reads
+carry a hang guard; the keeper and `lake env lean` runs have no time bound.
+The driver has no scan, search or quick mode. `--repo-root` selects a
+checkout explicitly; `--inputs` forwards a specified witness file to the
+existing Python keeper for failing-input checks, while retaining every
+binding check. The unchanged
 [keeper README](assets/examiner/keeper/README.md) documents the individual
 reruns and controls under the original filenames. Those individual commands
 require a reconstructed tree, as does the portable report's command section.

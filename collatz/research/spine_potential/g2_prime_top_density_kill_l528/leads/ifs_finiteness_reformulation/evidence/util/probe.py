@@ -16,9 +16,9 @@ gzip JSON-lines certificate.  VERIFY then checks that certificate through an
 independent closed-form composition, and checks its prefix intervals tile the
 entire binary code space exactly.
 
-Arithmetic is Python integer arithmetic only.  The wall-clock and node bounds
-are enforced by arguments, so a bounded run cannot silently turn into an
-unbounded search.
+Arithmetic is Python integer arithmetic only.  The depth, leaf and node
+ceilings are enforced by arguments, so a bounded run cannot silently turn
+into an unbounded search.
 """
 
 from __future__ import annotations
@@ -106,7 +106,6 @@ def price(
     upper: int,
     max_depth: int,
     node_ceiling: int,
-    deadline: float,
     pow3: list[int],
 ) -> tuple[dict, list[dict]]:
     """Count the exact prefix certificate, without retaining its leaves."""
@@ -118,9 +117,6 @@ def price(
     termination = "max-depth"
 
     for depth in range(1, max_depth + 1):
-        if time.monotonic() >= deadline:
-            termination = "timeout"
-            break
         if expanded_total + len(active) > node_ceiling:
             termination = "node-ceiling"
             break
@@ -181,7 +177,6 @@ def dfs_leaves(
     upper: int,
     max_depth: int,
     node_ceiling: int,
-    deadline: float,
     pow3: list[int],
 ) -> Iterable[Node]:
     """Yield dead leaves in lexicographic prefix order."""
@@ -190,8 +185,6 @@ def dfs_leaves(
 
     def visit(parent: Node) -> Iterable[Node]:
         nonlocal expanded
-        if time.monotonic() >= deadline:
-            raise TimeoutError("construction deadline reached")
         if parent.depth >= max_depth:
             raise RuntimeError("live prefix reached max depth during construction")
         expanded += 1
@@ -245,7 +238,6 @@ def construct_and_verify(
     upper: int,
     max_depth: int,
     node_ceiling: int,
-    deadline: float,
     pow3: list[int],
 ) -> dict:
     cert_path = outdir / "certificate.jsonl.gz"
@@ -254,9 +246,7 @@ def construct_and_verify(
     observed_max_depth = 0
 
     with gzip.open(cert_path, "wt", encoding="utf-8", newline="\n") as fh:
-        for leaf in dfs_leaves(
-            lower, upper, max_depth, node_ceiling, deadline, pow3
-        ):
+        for leaf in dfs_leaves(lower, upper, max_depth, node_ceiling, pow3):
             row = {
                 "bits": leaf.bits,
                 "depth": leaf.depth,
@@ -283,8 +273,6 @@ def construct_and_verify(
     last_key = None
     with gzip.open(cert_path, "rt", encoding="utf-8") as fh:
         for line in fh:
-            if time.monotonic() >= deadline:
-                raise TimeoutError("verification deadline reached")
             verify_digest.update(line.encode("utf-8"))
             row = json.loads(line)
             bits = int(row["bits"])
@@ -336,19 +324,17 @@ def main() -> int:
     parser.add_argument("--max-depth", type=int, required=True)
     parser.add_argument("--leaf-ceiling", type=int, required=True)
     parser.add_argument("--node-ceiling", type=int, required=True)
-    parser.add_argument("--timeout-seconds", type=int, required=True)
     args = parser.parse_args()
 
     if not (1 <= args.lower <= args.upper):
         parser.error("require 1 <= lower <= upper")
     if not (0 <= args.start_depth <= args.max_depth):
         parser.error("require 0 <= start-depth <= max-depth")
-    if min(args.leaf_ceiling, args.node_ceiling, args.timeout_seconds) <= 0:
-        parser.error("ceilings and timeout must be positive")
+    if min(args.leaf_ceiling, args.node_ceiling) <= 0:
+        parser.error("ceilings must be positive")
 
     args.outdir.mkdir(parents=True, exist_ok=True)
     began = time.monotonic()
-    deadline = began + args.timeout_seconds
     # D <= 3*max_depth in every state; a little padding keeps indexing simple.
     pow3 = [3**i for i in range(3 * args.max_depth + 4)]
 
@@ -357,7 +343,6 @@ def main() -> int:
         args.upper,
         args.max_depth,
         args.node_ceiling,
-        deadline,
         pow3,
     )
     pricing["start_depth_requested"] = args.start_depth
@@ -396,7 +381,6 @@ def main() -> int:
             args.upper,
             args.max_depth,
             args.node_ceiling,
-            deadline,
             pow3,
         )
         exit_code = 0

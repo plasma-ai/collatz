@@ -3,8 +3,7 @@
 
 This is an independent adaptation of the survey recipe.  It adds an explicit
 THEOREM-U/conductor-ratio check (R5), an exhaustive cylinder-bijection check
-through a command-line word length, timeout accounting, and machine-readable
-output.
+through a command-line word length, and machine-readable output.
 """
 
 from __future__ import annotations
@@ -12,7 +11,6 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-import time
 from fractions import Fraction
 from pathlib import Path
 
@@ -118,12 +116,10 @@ def main() -> None:
     ap.add_argument("--orbit-cap", type=int, required=True)
     ap.add_argument("--tail", type=int, default=48)
     ap.add_argument("--word-max-length", type=int, required=True)
-    ap.add_argument("--timeout-seconds", type=float, required=True)
     ap.add_argument("--json-out", type=Path, required=True)
     args = ap.parse_args()
     assert 1 <= args.seed_start < args.seed_stop
     assert args.skeleton_n_min <= args.skeleton_n_max
-    deadline = time.monotonic() + args.timeout_seconds
 
     seeds = list(range(args.seed_start, args.seed_stop))
     seeds += [
@@ -152,12 +148,8 @@ def main() -> None:
     failures: list[list] = []
     seen_seeds: set[int] = set()
     unique_hop_fingerprints: set[tuple] = set()
-    timed_out = False
 
-    for index, seed in enumerate(seeds):
-        if index % 32 == 0 and time.monotonic() >= deadline:
-            timed_out = True
-            break
+    for seed in seeds:
         if seed < 1 or seed in seen_seeds:
             continue
         seen_seeds.add(seed)
@@ -304,16 +296,11 @@ def main() -> None:
                     5 * d0 != acc_mut + weight * 5 * dlast
                 )
 
-    cylinder = None
-    if not timed_out and time.monotonic() < deadline:
-        cylinder = check_cylinder(args.word_max_length)
-    elif not timed_out:
-        timed_out = True
+    cylinder = check_cylinder(args.word_max_length)
 
     result = {
         "parameters": vars(args) | {"json_out": str(args.json_out)},
         "arithmetic": "exact integers and Fraction",
-        "timed_out": timed_out,
         "counts": counts,
         "unique_hop_fingerprints": len(unique_hop_fingerprints),
         "cylinder": cylinder,
@@ -324,8 +311,6 @@ def main() -> None:
     print(json.dumps(result, indent=2, sort_keys=True))
     if failures:
         sys.exit(1)
-    if timed_out:
-        sys.exit(2)
     if not counts["R1_carry_mutation_fired"]:
         raise AssertionError("carry mutation did not fire")
     if not counts["R2_drop_tau_mutation_fired"]:

@@ -59,7 +59,6 @@ def run(repo_root: Path, controls: bool) -> int:
             stderr=subprocess.STDOUT,
             text=True,
             check=False,
-            timeout=300,
         )
         require(author.returncode == 0, "frozen author evidence did not exit 0")
         printed_passes = sum(

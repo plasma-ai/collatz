@@ -42,6 +42,7 @@ def frozen_claim(repo_root: Path) -> Iterator[Path]:
         check=True,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     )
     with tempfile.TemporaryDirectory(prefix="l573-pool4-frozen-") as tmp:

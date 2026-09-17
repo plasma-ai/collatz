@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import time
 from dataclasses import dataclass
 from fractions import Fraction
 from pathlib import Path
@@ -94,11 +93,9 @@ def main() -> None:
     ap.add_argument("--d0", type=int, required=True)
     ap.add_argument("--levels", type=int, required=True)
     ap.add_argument("--width-denominator", type=int, required=True)
-    ap.add_argument("--timeout-seconds", type=float, required=True)
     ap.add_argument("--json-out", type=Path, required=True)
     args = ap.parse_args()
     assert args.d0 >= 2 and args.levels >= 1 and args.width_denominator >= 2
-    deadline = time.monotonic() + args.timeout_seconds
 
     # At each current depth retain the exact largest possible upper multiplier
     # m_u/m_0.  It is the adversarial path for a lower bound on m_0.
@@ -107,13 +104,9 @@ def main() -> None:
     }
     cone_rows: list[dict] = []
     transitions = 0
-    timed_out = False
     uniform_floors: list[int] = []
 
     for level in range(1, args.levels + 1):
-        if time.monotonic() >= deadline:
-            timed_out = True
-            break
         next_states: dict[int, DriftState] = {}
         best_lower: int | None = None
         best_data: dict | None = None
@@ -122,9 +115,6 @@ def main() -> None:
             assert choices.stop - 1 <= (5 * d + 2) // 3
             modulus = 3**d
             for dp in choices:
-                if transitions % 256 == 0 and time.monotonic() >= deadline:
-                    timed_out = True
-                    break
                 upper = state.upper * Fraction(3**d + 1, 1 << (dp + 1))
                 pin = pow(pow(2, dp + 1, modulus), -1, modulus)
                 lower = ceil_ratio(pin * upper.denominator, upper.numerator)
@@ -141,8 +131,6 @@ def main() -> None:
                 candidate = DriftState(dp, upper, state.path + (dp,))
                 if incumbent is None or upper > incumbent.upper:
                     next_states[dp] = candidate
-            if timed_out:
-                break
         if best_lower is not None:
             floor_bits = best_lower.bit_length() - 1
             uniform_floors.append(floor_bits)
@@ -157,12 +145,12 @@ def main() -> None:
             cone_rows.append(row)
             print("CONE " + json.dumps(row, sort_keys=True), flush=True)
         states = next_states
-        if timed_out or not states:
+        if not states:
             break
 
     path_results = {}
     mutation_sign = mutation_drop = 0
-    if not timed_out and len(cone_rows) == args.levels:
+    if len(cone_rows) == args.levels:
         selectors = {
             "bottom": lambda xs: xs[0],
             "midpoint": lambda xs: xs[len(xs) // 2],
@@ -207,7 +195,6 @@ def main() -> None:
         "arithmetic": "exact integers and Fraction",
         "transitions_tested_exhaustively_within_cone": transitions,
         "levels_completed": len(cone_rows),
-        "timed_out": timed_out,
         "cone_rows": cone_rows,
         "uniform_floors_strictly_increase": floors_strictly_increase,
         "path_results": path_results,
@@ -222,7 +209,6 @@ def main() -> None:
             {
                 "transitions": transitions,
                 "levels": len(cone_rows),
-                "timed_out": timed_out,
                 "floors": uniform_floors,
                 "floors_strictly_increase": floors_strictly_increase,
                 "all_par_checks": all_par_checks,

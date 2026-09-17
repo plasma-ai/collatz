@@ -46,7 +46,6 @@ def run(args: argparse.Namespace) -> int:
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
-        timeout=120,
         check=False,
     )
     print("--- frozen author stdout ---")
@@ -120,6 +119,6 @@ def parse_args() -> argparse.Namespace:
 if __name__ == "__main__":
     try:
         raise SystemExit(run(parse_args()))
-    except (CheckFailure, subprocess.TimeoutExpired) as error:
+    except CheckFailure as error:
         print(f"HARNESS FAILURE: {error}")
         raise SystemExit(1)

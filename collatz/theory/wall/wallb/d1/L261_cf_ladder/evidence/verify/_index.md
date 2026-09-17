@@ -37,8 +37,8 @@ the repaired state. Committed here otherwise verbatim, runnable,
 stdlib-only.
 
 **What they check.** `leg_a_reproduction_and_runtime_pins.py` --
-both modes green (27 checks), measured wall times printed, mode
-ordering asserted. `leg_b_bitlength_tolerance_and_wider_floor.py`
+both modes green (27 checks), measured wall times printed.
+`leg_b_bitlength_tolerance_and_wider_floor.py`
 -- bit_length(D) = 1040 AND D^2 > 2^2079 (so 2^1039.5 < D <
 2^1040: the statement's nearest-power gloss and the evidence's
 floor gloss were both right, one convention now used); an

@@ -138,10 +138,9 @@ The limits are 3000 odd blocks and 2^22 examined nonempty classes per slice.
 Optional smaller caps produce valid partial manifests. On class exhaustion,
 the current node and every pending nonempty node become forced residual
 leaves. On depth exhaustion, the current support becomes a residual leaf.
-The remaining supports retain the same partition argument. A wall-time
-interruption is incomplete execution and never implies a residual count or
-absence of candidates. Each command has a 1100-second wall-time alarm and
-uses one process; no C helper is used.
+The remaining supports retain the same partition argument. An interruption
+is incomplete execution and never implies a residual count or absence of
+candidates. Each command uses one process; no C helper is used.
 
 ## Exact coverage and compression
 
@@ -175,9 +174,8 @@ the count. This implements the finite occupancy requirement described in
 ## Replay, discovery and controls
 
 Run from the repository root with its local `.venv`. Allow a minute for the
-full replay on typical hardware; all commands retain the fixed wall-time
-bound. The default entry point replays both sufficient manifests and every
-control without rerunning discovery:
+full replay on typical hardware. The default entry point replays both
+sufficient manifests and every control without rerunning discovery:
 
 ```sh
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/main.py

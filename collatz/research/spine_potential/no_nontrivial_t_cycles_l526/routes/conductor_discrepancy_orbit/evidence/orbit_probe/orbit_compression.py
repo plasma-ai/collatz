@@ -49,10 +49,8 @@ def main() -> None:
     parser.add_argument("--states-tsv", required=True, type=Path)
     parser.add_argument("--triples-tsv", required=True, type=Path)
     parser.add_argument("--census-json", required=True, type=Path)
-    parser.add_argument("--timeout-seconds", type=int, default=1800)
     args = parser.parse_args()
     start = time.monotonic()
-    deadline = start + args.timeout_seconds
 
     conv = convergents()
     j, r = 7, 5
@@ -174,8 +172,6 @@ def main() -> None:
                                 nearest_above_window_pin = x
                                 nearest_above_window_configuration = config
                             in_window += int(1 <= x <= window)
-                if time.monotonic() > deadline:
-                    raise TimeoutError("registered timeout reached")
 
     assert min_positive_pin is not None
     assert min_positive_pin_configuration is not None
@@ -220,8 +216,6 @@ def main() -> None:
                     next_key = tuple(sorted(key + ((z, c),)))
                     next_dp[(True, next_key)] += count
         dp = dict(next_dp)
-        if time.monotonic() > deadline:
-            raise TimeoutError("registered timeout reached in state DP")
     dp_triple_counts: Counter[
         tuple[tuple[int, int], tuple[int, int], tuple[int, int]]
     ] = Counter()

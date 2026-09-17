@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-SUBPROCESS_TIMEOUT_SECONDS = 180
+GIT_TIMEOUT_SECONDS = 180
 
 
 def require(condition: bool, message: str) -> None:
@@ -42,7 +42,8 @@ def committed_bytes(root: Path, revision: str, path: str) -> bytes:
         [git, "-C", str(root), "show", f"{revision}:{path}"],
         check=False,
         capture_output=True,
-        timeout=SUBPROCESS_TIMEOUT_SECONDS,
+        # Hang guard on the git helper, not on the mathematics.
+        timeout=GIT_TIMEOUT_SECONDS,
     )
     require(result.returncode == 0, f"Cannot read {path} at {revision}")
     return result.stdout
@@ -163,9 +164,7 @@ def stage_keeper(assets: Path, destination: Path) -> Path:
 
 
 def run_existing(argv: list[str], cwd: Path) -> None:
-    result = subprocess.run(
-        argv, cwd=cwd, check=False, timeout=SUBPROCESS_TIMEOUT_SECONDS
-    )
+    result = subprocess.run(argv, cwd=cwd, check=False)
     require(result.returncode == 0, f"Existing keeper command failed: {argv}")
 
 

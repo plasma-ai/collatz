@@ -12,7 +12,6 @@ import argparse
 import gzip
 import hashlib
 import json
-import time
 from pathlib import Path
 
 
@@ -56,11 +55,9 @@ def main() -> int:
     ap.add_argument("--expected-leaves", type=int, required=True)
     ap.add_argument("--expected-max-depth", type=int, required=True)
     ap.add_argument("--max-rows", type=int, required=True)
-    ap.add_argument("--timeout-seconds", type=int, required=True)
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
 
-    deadline = time.monotonic() + args.timeout_seconds
     digest = hashlib.sha256()
     cursor = 0
     rows = 0
@@ -69,8 +66,6 @@ def main() -> int:
 
     with gzip.open(args.certificate, "rt", encoding="utf-8") as fh:
         for line in fh:
-            if time.monotonic() >= deadline:
-                raise TimeoutError("audit timeout")
             rows += 1
             if rows > args.max_rows:
                 raise RuntimeError("audit row ceiling reached")

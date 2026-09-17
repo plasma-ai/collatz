@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-import itertools,json,signal,time
+import itertools,json
 from pathlib import Path
 import probe
 inp=Path(__file__).resolve().parent/'assets'/'horizon_j12'/'j12.json'
 out=Path(__file__).resolve().parent/'output'/'horizon_j12'/'extended_shifts.json'
 out.parent.mkdir(parents=True,exist_ok=True)
 r=json.load(inp.open());j=12;p,q=probe.CONV[j];pp,qp=probe.CONV[j-1];D=(1<<p)-3**q;U=(1<<pp)-3**qp;A=p+pp-2;eps=(-1)**j
-signal.signal(signal.SIGALRM,lambda *_:(_ for _ in()).throw(TimeoutError('120s')));signal.alarm(120)
 rows=[]
 for x in r['failure_examples']:
  terms=[tuple(x['pair']),tuple(x['single'])];best=None;closed=[]

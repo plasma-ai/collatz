@@ -54,5 +54,4 @@ one-ulp error bounds. All claim decisions are exact.
 
 Expected peak memory is about 75 MiB (the complete forward-log array), and the
 bounded loop has exactly 17,218,216 iterations. Typical runtime is under one
-minute per invocation. The `--author-evidence` mode has a separate five-minute
-subprocess timeout.
+minute per invocation.

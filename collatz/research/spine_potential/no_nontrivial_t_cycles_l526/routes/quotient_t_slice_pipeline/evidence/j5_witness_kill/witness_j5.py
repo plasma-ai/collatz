@@ -104,7 +104,6 @@ def digest(path: Path) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-exponent", type=int, default=32)
-    ap.add_argument("--timeout-seconds", type=int, default=120)
     ap.add_argument("--out", type=Path, default=Path("."))
     args = ap.parse_args()
     if not (1 <= args.max_exponent <= 128):
@@ -120,8 +119,6 @@ def main() -> None:
     direct_hits = 0
     total = 0
     for seams in itertools.combinations(range(1, q + 1), 3):
-        if time.monotonic() - start > args.timeout_seconds:
-            raise TimeoutError(f"after {total} configurations")
         for signs in itertools.product((-1, 1), repeat=3):
             total += 1
             candidates = []

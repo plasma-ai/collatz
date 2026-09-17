@@ -65,7 +65,6 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--max-g',type=int,default=14)
     ap.add_argument('--max-b',type=int,default=12)
-    ap.add_argument('--max-seconds',type=float,default=300)
     args=ap.parse_args()
     assert args.max_g==14 and args.max_b==12, 'pre-registered range is g<=14,b<=12'
     start=time.monotonic(); cases=[]
@@ -103,8 +102,6 @@ def main():
                           'two_defect_pairs':two,
                           'two_defect_share':two/total if total else 0.0,
                           'chi':chi})
-            if time.monotonic()-start>args.max_seconds:
-                raise TimeoutError(f'internal {args.max_seconds}s bound reached after g={g},b={b}')
         cases.append({'g':g,'E':E,'K':K,'buckets':bdata})
 
     stated_failures=[x for x in lte if not x['stated_holds']]

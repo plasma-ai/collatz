@@ -94,8 +94,7 @@ The [evidence entry](evidence/_index.md) runs the complete retained
 construction and compares every witness record, with a second bounded
 recount and separately scoped direct evaluations. No cached output is
 accepted as a check. The default run takes approximately a minute on a
-prepared machine; it uses an explicit deadline and preserves partial
-state if interrupted.
+prepared machine; it preserves partial state if interrupted.
 
 ## Roadmap
 

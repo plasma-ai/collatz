@@ -5,8 +5,7 @@
     "max_seed": 4096,
     "max_word_length": 15,
     "max_N": 12,
-    "max_steps": 5000,
-    "max_seconds": 120.0
+    "max_steps": 5000
   },
   "word_rows_checked": 65534,
   "bijection_verified_through_N": 15,
@@ -21,5 +20,5 @@
     "tau": 18,
     "x_tau": 350
   },
-  "elapsed_seconds": 0.277371916003176
+  "elapsed_seconds": 2.4965298329479992
 }

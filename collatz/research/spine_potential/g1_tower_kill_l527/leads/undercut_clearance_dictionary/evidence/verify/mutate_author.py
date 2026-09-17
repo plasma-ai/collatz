@@ -39,7 +39,6 @@ def run_mutation(
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=120,
             check=False,
         )
         output.mkdir(parents=True, exist_ok=True)

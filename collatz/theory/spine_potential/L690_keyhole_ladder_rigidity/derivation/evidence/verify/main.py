@@ -29,7 +29,6 @@ def main() -> int:
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=300,
             check=False,
         )
         print(f"=== {leg} ===")
@@ -43,7 +42,6 @@ def main() -> int:
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=300,
             check=False,
         )
         if mutation.returncode == 0:

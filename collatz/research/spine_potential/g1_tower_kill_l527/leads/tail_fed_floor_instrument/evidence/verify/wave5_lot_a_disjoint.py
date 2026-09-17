@@ -186,7 +186,6 @@ def main() -> int:
             [sys.executable, str(mutant), str(Path(tmp) / "out")],
             text=True,
             capture_output=True,
-            timeout=120,
             check=False,
         )
     assert proc.returncode == 0

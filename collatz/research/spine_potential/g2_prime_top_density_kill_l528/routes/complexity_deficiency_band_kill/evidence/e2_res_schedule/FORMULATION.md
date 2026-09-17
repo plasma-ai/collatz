@@ -25,9 +25,7 @@ that test.  Run a self-contained deterministic materialization to horizon
 4. repaired W4 counts are 82 <= 1620 for theta=4 and 196 <= 6480 for
    theta=16.
 
-Arithmetic is exact integer/rational arithmetic.  The history search is
-bounded by `timeout 120s`; the materialization and independent audit are each
-bounded by `timeout 300s`.  A mismatch in any expected datum falsifies the
-re-materialization as probed.  Passing all expected values establishes only
-recovery of the word-level countermodel package: it supplies no fixed realizer
-and does not settle (RES).
+Arithmetic is exact integer/rational arithmetic.  A mismatch in any expected
+datum falsifies the re-materialization as probed.  Passing all expected values
+establishes only recovery of the word-level countermodel package: it supplies
+no fixed realizer and does not settle (RES).

@@ -178,10 +178,10 @@ exhaustion preserves every pending support; depth exhaustion preserves the
 current support. A completed bounded construction still receives every
 validation stage and may print `ACCEPT PARTIAL residual=N`. Limits too small
 even for the initial residual partition, a missing or unfinished input,
-invalid data, or a timeout are incomplete/failed execution. They never
+invalid data, or an interruption are incomplete/failed execution. They never
 produce an accepted partial manifest. Validated output is written atomically;
 an interrupted temporary file has no acceptance meaning. Each CLI invocation
-has an 1100-second alarm, uses one process, and has no automatic restart.
+uses one process and has no automatic restart.
 
 The nine acceptance stages are schema, freshly derived constants and domain,
 forcing, certificates and ALPHA, occupancy, disjointness, partition, PINCH,

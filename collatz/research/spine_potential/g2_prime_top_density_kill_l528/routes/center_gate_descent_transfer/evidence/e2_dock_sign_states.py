@@ -6,7 +6,6 @@ from __future__ import annotations
 import argparse
 import json
 import random
-import time
 from collections import Counter
 from fractions import Fraction
 from pathlib import Path
@@ -99,7 +98,6 @@ def main() -> int:
     ap.add_argument("--w", type=int, default=2)
     ap.add_argument("--path-cap", type=int, default=10_000)
     ap.add_argument("--event-cap", type=int, default=2_000_000)
-    ap.add_argument("--deadline-seconds", type=int, default=900)
     args = ap.parse_args()
     if (
         args.seed_limit,
@@ -111,12 +109,9 @@ def main() -> int:
         args.event_cap,
     ) != (1 << 16, 64, 128, 38, 2, 10_000, 2_000_000):
         ap.error("registered Q3 finite domain mismatch")
-    if not (1 <= args.deadline_seconds <= 900):
-        ap.error("deadline must lie in [1,900]")
     if EPRIME != -139:
         raise AssertionError(EPRIME)
 
-    deadline = time.monotonic() + args.deadline_seconds
     seen_by_n = {
         n: set() for n in range(args.n_min, args.n_max + 1)
     }
@@ -143,9 +138,6 @@ def main() -> int:
     stop_reason = None
 
     for seed in range(1, args.seed_limit, 2):
-        if time.monotonic() > deadline:
-            stop_reason = f"deadline before seed {seed}"
-            break
         states = [seed]
         while states[-1] not in (1, 2):
             if len(states) > args.path_cap:

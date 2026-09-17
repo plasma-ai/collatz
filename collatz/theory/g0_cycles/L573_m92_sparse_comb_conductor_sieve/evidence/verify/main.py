@@ -819,6 +819,7 @@ def run_author_evidence(repo_root: Path, out_dir: Path, audit: Audit) -> None:
         ["git", "-C", str(repo_root), "archive", FROZEN_COMMIT, CLAIM_PATH],
         check=True,
         stdout=subprocess.PIPE,
+        # Hang guard on the git helper, not on the mathematics.
         timeout=60,
     ).stdout
     with tempfile.TemporaryDirectory(prefix="l573-frozen-") as temporary:
@@ -831,7 +832,6 @@ def run_author_evidence(repo_root: Path, out_dir: Path, audit: Audit) -> None:
             text=True,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
-            timeout=300,
             check=False,
         )
     author_stdout = out_dir / "author_stdout.txt"

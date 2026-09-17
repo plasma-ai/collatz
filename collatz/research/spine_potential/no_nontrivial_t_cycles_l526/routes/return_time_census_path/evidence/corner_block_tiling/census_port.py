@@ -152,7 +152,7 @@ def write_class_reason(
 
 
 def classify(
-    N: int, base: int, config: Config, deadline: float
+    N: int, base: int, config: Config
 ) -> tuple[bytearray, dict[str, object]]:
     """Classify all base+n, n==3 mod 4 and 0<=n<2^N."""
     domain = 1 << (N - 2)
@@ -166,8 +166,6 @@ def classify(
     max_stack = 1
     t0 = time.monotonic()
     while stack:
-        if nodes & 65535 == 0 and time.monotonic() > deadline:
-            raise TimeoutError((config.name, "classify", N, base, nodes))
         n0, m, k, f, b = stack.pop()
         nodes += 1
         assert 0 <= n0 < (1 << k) and n0 % 4 == 3
@@ -328,7 +326,6 @@ def validate_direct(
     base: int,
     reasons: bytearray,
     config: Config,
-    deadline: float,
 ) -> dict[str, object]:
     t0 = time.monotonic()
     mismatches = 0
@@ -350,8 +347,6 @@ def validate_direct(
     survivor_xor = 0
 
     for idx, got in enumerate(reasons):
-        if idx & 65535 == 0 and time.monotonic() > deadline:
-            raise TimeoutError((config.name, "direct", N, base, idx))
         n = base + 3 + 4 * idx
         expected, diag = individual_reason(n, N, config)
         direct_reason_counts[REASON_NAMES[expected]] += 1
@@ -413,9 +408,7 @@ def aligned_corner_base(N: int) -> int:
     return base
 
 
-def audit_full_prefix_fidelity(
-    N: int, base: int, deadline: float
-) -> dict[str, object]:
+def audit_full_prefix_fidelity(N: int, base: int) -> dict[str, object]:
     """Audit every shortcut prefix, even after an exclusion has fired.
 
     This is intentionally separate from `validate_direct`: the latter stops at
@@ -441,8 +434,6 @@ def audit_full_prefix_fidelity(
     steps = 0
     t0 = time.monotonic()
     for idx in range(domain):
-        if idx & 65535 == 0 and time.monotonic() > deadline:
-            raise TimeoutError(("full-prefix-audit", N, base, idx))
         n = base + 3 + 4 * idx
         m = n
         f = 0
@@ -557,18 +548,16 @@ def audit_full_prefix_fidelity(
     }
 
 
-def run_band(N: int, base: int, kind: str, deadline: float) -> dict[str, object]:
+def run_band(N: int, base: int, kind: str) -> dict[str, object]:
     configs: dict[str, dict[str, object]] = {}
     integrated_reasons = None
     for config in CONFIGS:
-        reasons, stats = classify(N, base, config, deadline)
+        reasons, stats = classify(N, base, config)
         configs[config.name] = stats
         if config.name == "integrated":
             integrated_reasons = reasons
     assert integrated_reasons is not None
-    direct = validate_direct(
-        N, base, integrated_reasons, CONFIGS[-1], deadline
-    )
+    direct = validate_direct(N, base, integrated_reasons, CONFIGS[-1])
     assert direct["mismatches"] == 0
     assert (
         direct["direct_survivors"]
@@ -585,7 +574,7 @@ def run_band(N: int, base: int, kind: str, deadline: float) -> dict[str, object]
         assert direct["safe_budget_equalities"] == 0
         assert direct["budget_pruned_with_discrepancy"] == 0
         assert direct["budget_pruned_with_threshold_equality"] == 0
-        full_prefix_audit = audit_full_prefix_fidelity(N, base, deadline)
+        full_prefix_audit = audit_full_prefix_fidelity(N, base)
         assert full_prefix_audit["discrepancy_points"] == 0
         assert full_prefix_audit["first_descent_disagreement_inputs"] == 0
         assert full_prefix_audit["threshold_equalities"] == 0
@@ -722,7 +711,6 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--Ns", default="20,22,24,25")
     parser.add_argument("--corner-N", type=int, default=25)
-    parser.add_argument("--timeout-seconds", type=int, default=900)
     parser.add_argument(
         "--out",
         type=Path,
@@ -736,12 +724,11 @@ def main() -> None:
     if not 8 <= args.corner_N <= 27:
         raise SystemExit("bounded corner N range refused")
     args.out.mkdir(parents=True, exist_ok=True)
-    deadline = time.monotonic() + args.timeout_seconds
     rows: list[dict[str, object]] = []
     for N in Ns:
-        rows.append(run_band(N, 0, "below-origin", deadline))
+        rows.append(run_band(N, 0, "below-origin"))
     corner_base = aligned_corner_base(args.corner_N)
-    rows.append(run_band(args.corner_N, corner_base, "corner", deadline))
+    rows.append(run_band(args.corner_N, corner_base, "corner"))
 
     result = {
         "status": "completed exact bounded computation",
@@ -761,7 +748,6 @@ def main() -> None:
         "runtime": {
             "python": platform.python_version(),
             "implementation": platform.python_implementation(),
-            "timeout_seconds": args.timeout_seconds,
         },
         "scope": {
             "below_origin": "all n == 3 mod 4 below each 2^N; predicate-transcription test, not a corner-cycle theorem",

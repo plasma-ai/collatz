@@ -6,7 +6,6 @@ import argparse
 import itertools
 import json
 import math
-import signal
 from collections import Counter
 from fractions import Fraction
 from pathlib import Path
@@ -294,11 +293,8 @@ def level(j: int, direct_limit: int):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--timeout-seconds", type=int, default=360)
     parser.add_argument("--direct-checks-per-level", type=int, default=1000)
     args = parser.parse_args()
-    signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("alarm")))
-    signal.alarm(args.timeout_seconds)
     args.out.mkdir(parents=True, exist_ok=True)
 
     assert 3**13 > 596 * 1412

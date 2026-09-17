@@ -160,13 +160,13 @@ def run():
             command.extend(['--input-meta', str(inputs / 'case_2e55.json'),
                             '--input-witnesses', str(inputs / 'case_2e55.tsv.gz')])
         started = time.monotonic()
-        result = subprocess.run(command, cwd=root, capture_output=True, text=True, timeout=900)
+        result = subprocess.run(command, cwd=root, capture_output=True, text=True)
         require(result.returncode == 0 and result.stdout.strip() == 'ACCEPT COMPLETE', 'separate consumer did not accept: ' + result.stdout + result.stderr)
         print(f'PASS h{h} separate consumer: ACCEPT COMPLETE; elapsed {time.monotonic() - started:.6f}s', flush=True)
         if h == 55:
             wrong = [*command[:3], '--input-meta', str(root / SCANNER / 'assets/case_2e54.json'),
                      '--input-witnesses', str(root / SCANNER / 'assets/case_2e54.tsv.gz')]
-            result = subprocess.run(wrong, cwd=root, capture_output=True, text=True, timeout=900)
+            result = subprocess.run(wrong, cwd=root, capture_output=True, text=True)
             require(result.returncode == 1 and result.stdout.startswith('REJECT 9 '), 'wrong actual input pair did not reject at stage9: ' + result.stdout + result.stderr)
             print('PASS h55 wrong retained h54 pair: ' + result.stdout.strip(), flush=True)
             check_retained_h55(root, ASSETS, c, manifest, report)

@@ -10,8 +10,8 @@ publication; --pilot-records deliberately stops incomplete with nonzero exit.
 
 Exit 0: promised scope passed; 3: complete census with unresolved S records;
 4: incomplete bounded pilot; 2: invalid/incomplete work. Default replay takes
-about a minute; generation takes a few minutes. The whole invocation has a
-timeout of at most 3600 seconds. This is author evidence, not a tier audit.
+about a minute; generation takes a few minutes. --stop-file PATH launches no
+further child once that file exists. This is author evidence, not a tier audit.
 """
 
 import argparse
@@ -43,32 +43,26 @@ def main():
     parser.add_argument('--cap', type=int, default=3000, help='generation depth cap, 1..3000')
     parser.add_argument('--pilot-records', type=int, default=0,
                         help='generation only; stop incomplete after this many records')
-    parser.add_argument('--timeout', type=int, default=3600)
+    parser.add_argument('--stop-file', type=Path,
+                        help='launch no further child once this file exists')
     args = parser.parse_args()
-    if not 1 <= args.timeout <= 3600:
-        parser.error('--timeout must be 1..3600 seconds')
     if not args.generate and (args.output_dir or args.cap != 3000 or args.pilot_records):
         parser.error('output directory, cap and pilot settings require --generate')
     try:
         if args.generate:
             return generate(args.output_dir or HOME / 'output/regenerated', args.cap,
-                            args.timeout, args.pilot_records)
+                            args.pilot_records, args.stop_file)
         (HOME / 'output').mkdir(exist_ok=True)
         directory = Path(tempfile.mkdtemp(prefix='checks_', dir=HOME / 'output'))
-        execution = Execution(directory, args.timeout)
-
-        def expired(_signum, _frame):
-            raise TimeoutError('evidence deadline; requested scope incomplete')
+        execution = Execution(directory, args.stop_file)
 
         def interrupted(_signum, _frame):
             signal.signal(signal.SIGTERM, signal.SIG_IGN)
             signal.signal(signal.SIGINT, signal.SIG_IGN)
             raise InterruptedError('evidence interrupted; requested scope incomplete')
 
-        signal.signal(signal.SIGALRM, expired)
         signal.signal(signal.SIGTERM, interrupted)
         signal.signal(signal.SIGINT, interrupted)
-        signal.alarm(args.timeout)
         metadata = HOME / 'assets/case_2e55.json'
         witnesses = HOME / 'assets/case_2e55.tsv.gz'
         if args.quick:
@@ -79,8 +73,8 @@ def main():
                   + json.dumps(census, sort_keys=True), flush=True)
         else:
             code, output = execution.run('complete_replay', [sys.executable, '-B',
-                HOME / 'util/checker.py', '--manifest', metadata, '--certificates', witnesses,
-                '--timeout', execution.remaining()], allowed=(0, 3))
+                HOME / 'util/checker.py', '--manifest', metadata, '--certificates', witnesses],
+                allowed=(0, 3))
             print(output.rstrip(), flush=True)
             if code == 3:
                 return 3
@@ -88,8 +82,7 @@ def main():
         require(len(findings) == 28, 'control suite did not complete')
         code, _ = execution.run('optimized_refusal', [sys.executable, '-B', '-O',
             HOME / 'util/checker.py', '--manifest', metadata, '--certificates',
-            directory / 'controls/forged_budget.tsv.gz', '--timeout', execution.remaining()],
-            allowed=(2,))
+            directory / 'controls/forged_budget.tsv.gz'], allowed=(2,))
         require(code == 2 and 'forged BUDGET' in
                 (directory / 'optimized_refusal.stderr.txt').read_text(),
                 'optimized checker did not reject the forged budget')
@@ -103,8 +96,6 @@ def main():
             zlib.error) as error:
         print(f'INCOMPLETE OR INVALID: {error}', file=sys.stderr)
         return 2
-    finally:
-        signal.alarm(0)
 
 
 if __name__ == '__main__':

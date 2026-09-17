@@ -7,7 +7,6 @@ constants and runs all nine stages; there is no production bypass.
 
 import argparse
 from pathlib import Path
-import signal
 import sys
 
 from util.h55_input import MANIFEST_BYTE_LIMIT
@@ -20,7 +19,6 @@ def main():
     parser.add_argument('--input-meta', type=Path)
     parser.add_argument('--input-witnesses', type=Path)
     args = parser.parse_args()
-    signal.alarm(1100)
     try:
         manifest = load_manifest(args.manifest)
         if type(manifest) is dict and manifest.get('format') == 'symbolic_prefix_certificates/2':

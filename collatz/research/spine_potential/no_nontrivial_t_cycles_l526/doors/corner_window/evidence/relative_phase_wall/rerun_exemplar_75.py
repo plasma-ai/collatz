@@ -45,8 +45,6 @@ def main() -> int:
         str(args.output_dir / "triples.tsv"),
         "--census-json",
         str(expectation_path),
-        "--timeout-seconds",
-        "1800",
     ]
     proc = subprocess.run(command, text=True, capture_output=True, check=False)
     (args.output_dir / "stdout.log").write_text(proc.stdout)

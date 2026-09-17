@@ -57,5 +57,5 @@ The cycle's author-rerun leg is the route's own wrapper,
 producer + disjoint audit whole):
 
 ```sh
-python3 ../run_fresh_stage_a.py --timeout-seconds 240
+python3 ../run_fresh_stage_a.py
 ```

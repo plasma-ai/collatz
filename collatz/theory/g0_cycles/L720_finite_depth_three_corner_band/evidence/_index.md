@@ -39,8 +39,8 @@ uv run --no-sync python collatz/theory/g0_cycles/L720_finite_depth_three_corner_
 
 All arguments are forwarded unchanged. `--quick` reduces direct blocks
 and endpoint walks while retaining the full exact partition and recount.
-Each documented `--quick --control NAME` command must reject. Object or
-wall-clock interruption exits 2 and preserves explicit partial supports,
+Each documented `--quick --control NAME` command must reject. Object-limit
+interruption or SIGTERM exits 2 and preserves explicit partial supports,
 known nonfirings and unclassified occupancy; it never reports the complete
 theorem. See the retained evidence page for exact controls, witness identity
 and partial-output options. Saved command output is not evidence replay.

@@ -15,7 +15,7 @@ or rational arithmetic.  They do not import the frozen author's implementation.
 Run the complete battery from the repository root:
 
 ```sh
-timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
+env PYTHONDONTWRITEBYTECODE=1 python3 \
   collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/run_all.py \
   --repo-root . \
   --out-dir tmp/lot5/harness

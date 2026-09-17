@@ -2,9 +2,9 @@
 """Mutation audit of the four repaired THETA2 evidence surfaces.
 
 The input is a fresh `git archive` extraction rooted at ``--frozen-root``.
-Every subprocess is bounded.  The script exits zero only when the three
-filed ungated-result defects reproduce and the THETA pairs/D2/E2 repairs
-actually make their aggregator go red.
+The script exits zero only when the three filed ungated-result defects
+reproduce and the THETA pairs/D2/E2 repairs actually make their aggregator
+go red.
 """
 
 from __future__ import annotations
@@ -32,7 +32,6 @@ def run(script: Path, cwd: Path) -> tuple[int, str]:
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
-        timeout=180,
     )
     return proc.returncode, proc.stdout
 

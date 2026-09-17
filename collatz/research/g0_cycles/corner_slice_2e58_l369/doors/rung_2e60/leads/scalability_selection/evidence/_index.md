@@ -27,11 +27,11 @@ uv run --no-sync python collatz/research/g0_cycles/corner_slice_2e58_l369/doors/
 Exit 0 checks the finite facts used by the
 [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/scalability_selection/resolution_bounds|necessary-resolution argument and its counterexamples]].
 The script uses Python integers and exact rational arithmetic, rebuilding
-the shared L369 constant sandwich. It has a 100000 direct-start ceiling,
-depth cap 3000 and a 60-second orbit-probe limit. The fixed run makes 341
-direct-start evaluations: the 332 retained h = 50 starts to first firing,
-seven of those starts again through depth 48, and the two primitive DIP
-controls. Its maximum actual depth is 67. Expected runtime is a few seconds.
+the shared L369 constant sandwich. It has a 100000 direct-start ceiling and
+depth cap 3000. The fixed run makes 341 direct-start evaluations: the 332
+retained h = 50 starts to first firing, seven of those starts again through
+depth 48, and the two primitive DIP controls. Its maximum actual depth is 67.
+Expected runtime is a few seconds.
 The h = 54 diagnostic reads 37027 existing objects and evaluates prefix
 algebra and finite endpoints; it performs no h = 54 direct orbit walks.
 The larger-slice band populations are checked by floor formulas on the

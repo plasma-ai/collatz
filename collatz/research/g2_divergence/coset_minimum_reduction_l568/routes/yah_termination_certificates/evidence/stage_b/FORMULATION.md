@@ -35,4 +35,4 @@ The exact local rule schema, phase measures, and the one-round encoding lemma ar
 - `FENCE-BLOCKED` iff any faithful rule requires states growing with D, global binary conversion of `3^D`, or a bounded quota tape.
 - `INCOMPLETE` otherwise, with the first missing rule/faithfulness leg named.
 
-This probe drafts and smoke-tests one transition schema only. It does not run SAT, produce a termination interpretation, prove extinction, or establish the full door-bar equivalence. Whole-run guard: 1,800 seconds; registered transition domain: the fresh 2,360-row stage-(a) driver domain.
+This probe drafts and smoke-tests one transition schema only. It does not run SAT, produce a termination interpretation, prove extinction, or establish the full door-bar equivalence. Whole-run bound: the registered transition domain, the fresh 2,360-row stage-(a) driver domain.

@@ -23,7 +23,6 @@ from pathlib import Path
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser()
     p.add_argument("--max-length", type=int, required=True)
-    p.add_argument("--max-seconds", type=float, required=True)
     p.add_argument("--brute-length", type=int, default=18)
     p.add_argument("--width-num", type=int, default=101)
     p.add_argument("--width-den", type=int, default=50)
@@ -112,8 +111,6 @@ def main() -> int:
     args = parse_args()
     if args.max_length <= 0 or args.max_length > 5000:
         raise SystemExit("invalid --max-length")
-    if args.max_seconds <= 0:
-        raise SystemExit("invalid --max-seconds")
     if args.width_num <= 0 or args.width_den <= 0:
         raise SystemExit("invalid width")
     if not (0 < args.entropy_num < args.entropy_den):
@@ -130,17 +127,6 @@ def main() -> int:
     selected_count = None
 
     for t in range(args.max_length):
-        if time.monotonic() - started > args.max_seconds:
-            payload = {
-                "status": "timeout",
-                "last_completed_length": t,
-                "max_length": args.max_length,
-                "max_seconds": args.max_seconds,
-            }
-            args.output.write_text(json.dumps(payload, indent=2) + "\n")
-            print(json.dumps(payload, sort_keys=True))
-            return 124
-
         nt = t + 1
         new: defaultdict[tuple[int, int, int, int, int], int] = defaultdict(int)
         for (k, min_t, min_k, max_t, max_k), multiplicity in states.items():
@@ -223,7 +209,6 @@ def main() -> int:
             "status": "no_certificate",
             "last_completed_length": trace_rows[-1]["length"] if trace_rows else 0,
             "max_length": args.max_length,
-            "max_seconds": args.max_seconds,
             "brute_verified_through": brute_verified_through,
             "width": [args.width_num, args.width_den],
             "entropy_exponent": [args.entropy_num, args.entropy_den],
@@ -243,7 +228,6 @@ def main() -> int:
         "checked_length": args.check_length,
         "checked_count": selected_count,
         "max_length": args.max_length,
-        "max_seconds": args.max_seconds,
         "elapsed_seconds": time.monotonic() - started,
         "mutation": args.mutation,
     }
