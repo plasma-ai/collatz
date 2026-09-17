@@ -5,7 +5,7 @@ desc: |
   mutation controls, dispatched by main.py: the primary four-leg
   battery (exhaustive depth census, boundary-ray rows,
   mandatory-visit family tie, the (19,12) scope scan, gap
-  classification); three independent probes (own factorisation,
+  classification); three independent probes (own factorization,
   Pohlig-Hellman, CRT merge; the eligibility identity; the
   lowest-endpoint lemma with the (84,53) counter-witness); the
   clause-2a/2b converse drivers; and seven named mutation controls,

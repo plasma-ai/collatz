@@ -104,7 +104,7 @@ weaker than the unconditional `p_w(K) ≤ R_w(K) < h_K`. Hence at every
 `K ≥ K₀`, SPI's consequence on the enemy, computed from everything `DIV* ∩ H1`
 provides about `H*`, is weaker than a triviality.
 
-**Eventuality is honoured, per the corrected cap law.** The categorical
+**Eventuality is honored, per the corrected cap law.** The categorical
 every-`K` form is **not** claimed. The finitely many `K < K_0` are **not**
 excluded: closing L527 through them would require the entropy bar at one
 specific bounded `K` with constants beating `K_0` — explicit, and unpromising
@@ -112,7 +112,7 @@ because an H1-derived entropy bar is asymptotic. This inertness is **not** an
 instance of the corrected cap law: that law needs an exponential height envelope
 `Φ(n) ≥ 2^{γn}` because the height enters it multiplicatively, whereas SPI takes
 the height's logarithm, so the universal ceiling alone suffices and no height
-lower bound is hypothesised.
+lower bound is hypothesized.
 
 ### 3. The shape is closed, not just the instance — pincer, `Proved` + `Candidate proof`
 

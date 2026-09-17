@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.** The
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed-minimum
 door names its terrain: the transport-recursion opener, the boxed
-quadratic-form leg, the occupancy conjecture, the prime-power analogue
+quadratic-form leg, the occupancy conjecture, the prime-power analog
 at 3^tau, and the discipline riders, sign economy included]]. Five
 recorded candidates, each supplying one piece, together arm most of
 that terrain, and composed they isolate the whole composition's
@@ -93,7 +93,7 @@ order/index caps that make the small-element count bound E in the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/dlog_avoidance_count/_index|dlog_avoidance_count
 lead's reformulation]] an explicit per-rung constant.
 
-**Piece four: the floor family (the 3^tau analogue).** The
+**Piece four: the floor family (the 3^tau analog).** The
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/tower_pruning_transfer/_index|tower_pruning_transfer
 lead]] arms the door's prime-power opener:
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564's

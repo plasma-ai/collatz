@@ -23,6 +23,6 @@ updated: 2026-09-05T00:54:50Z
 The sweep is a sensitivity diagnostic, not an application with
 Stewart's actual effective constant (which the paper does not make
 explicit); the C = 0 column is formal and the D <= 25 rows are
-outside the theorem's range, both labelled rather than used. The leg
+outside the theorem's range, both labeled rather than used. The leg
 prices the engine at computable scales; it discharges no bridge
 obligation.

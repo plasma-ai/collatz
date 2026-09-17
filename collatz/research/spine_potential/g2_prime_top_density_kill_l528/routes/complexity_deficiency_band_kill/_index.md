@@ -159,7 +159,7 @@ positive-integer orbit (`evidence/main.py`, exact at finite scale).
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
 carries a tier-0 candidate proof of the same shape (its greedy member
 has `p(N) = O_c(N^{kappa+2})` at every target — rotation normal form,
-Matveev finite type, labelled boundary-order lemma). It INFORMS this
+Matveev finite type, labeled boundary-order lemma). It INFORMS this
 route and is not load-bearing here: the ceiling leg above is
 self-contained and sharper (`O(N^3)`), so the route no longer waits on
 the kin's pooled audit for any leg of its own.

@@ -1,4 +1,4 @@
-"""Sub-octave (1, (X*+1)/T] occupancy at analogue cells, integer-only comparison."""
+"""Sub-octave (1, (X*+1)/T] occupancy at analog cells, integer-only comparison."""
 from itertools import combinations
 
 TOP_NUM, TOP_DEN = 153391691602650261472, 10**20  # (X*+1)/T at Decimal prec 400

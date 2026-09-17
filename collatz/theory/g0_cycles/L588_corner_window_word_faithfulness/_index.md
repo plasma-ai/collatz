@@ -59,7 +59,7 @@ statement: |
   of (ii) may be deleted outright: for every odd x of the corner window
   in (iii) and every 1 <= j <= 122, x_j < x if and only if
   2^{c_j} > 3^j, with no condition on the prefix. The certificate is
-  the realisable-word envelope RHO(j, c) = 3^{j-1} +
+  the realizable-word envelope RHO(j, c) = 3^{j-1} +
   SUM_{i=1}^{j-1} 3^{j-1-i} min(2^{c-(j-i)}, 4^i X*), with
   X* = 17233559145553948757361 the window ceiling:
   RHO(j, c) < 11235001691093021257303 (2^c - 3^j) holds at every
@@ -68,7 +68,7 @@ statement: |
   the extremal cap-feasible weight assignment (c-j+1, 1, ..., 1) there
   already carries
   3^122 (1 + 2^73) - 2^195 >= 11235001691093021257303 (2^195 - 3^123),
-  so every envelope derived from the chain and realisability caps fails
+  so every envelope derived from the chain and realizability caps fails
   at j = 123, and frame deletion past 122 needs residue-class
   information ((3/2)^125 < 11235001691093021257303 <= (3/2)^126
   exactly). Not claimed: any index j >= J (at j = J the envelope
@@ -223,8 +223,8 @@ word weights is impossible.)
    \]
 
    with no condition on the prefix at all. The certificate is the
-   realisable-word envelope: every length-\(j\) word of total weight \(c\)
-   realised by an odd \(x\le X^{*}=17233559145553948757361\) has
+   realizable-word envelope: every length-\(j\) word of total weight \(c\)
+   realized by an odd \(x\le X^{*}=17233559145553948757361\) has
 
    \[
    \rho_j\ \le\ \mathrm{RHO}(j,c)\ :=\ 3^{\,j-1}
@@ -237,7 +237,7 @@ word weights is impossible.)
    method's ceiling, not the relaxation's: the extremal cap-feasible weight
    assignment \((c-j+1,1,\dots,1)\) at \((123,195)\) already carries
    \(3^{122}(1+2^{73})-2^{195}\ge11235001691093021257303\,(2^{195}-3^{123})\),
-   so every envelope derived from the chain and realisability caps alone fails
+   so every envelope derived from the chain and realizability caps alone fails
    there; deleting the frame past \(j=122\) needs residue-class information,
    not sharper constants. (For scale, the chain carry runs as
    \((3/2)^{\,j-1}\), and exactly
@@ -262,7 +262,7 @@ The frame is part of the claim, not hidden context. What is **not** asserted:
   every \(x\equiv165\pmod{2^{28}}\) above \(218\) descends at \(j=17\) — and no
   witness below the floor bears on item 2. Whether item 2 survives deleting its
   frame at the remaining indices \(123\le j<J\) is **open**. What is proved
-  is that the carry bound of the proof's section 2 has no frame-free analogue
+  is that the carry bound of the proof's section 2 has no frame-free analog
   and that no envelope built from item 4's caps alone passes \(j=123\); a
   heuristic estimate (recorded
   in `_proof.md` §7, not claimed) puts any witness at an orbit that dips to
@@ -355,8 +355,8 @@ lemma. It is off by default.
   below \(10^6\).
 - [x] Explicit corner-window floor and integer endpoints certified.
 - [x] The frame deleted outright on the initial sub-horizon \(1\le j\le122\)
-  by the realisable-word envelope, with the exact method ceiling certified at
-  \((j,c)=(123,195)\): every envelope built from the chain and realisability
+  by the realizable-word envelope, with the exact method ceiling certified at
+  \((j,c)=(123,195)\): every envelope built from the chain and realizability
   caps alone fails there, so extension past \(122\) needs residue-class
   information.
 - [x] Independent adversarial audit of the dossier (pool #2, steward
@@ -388,7 +388,7 @@ lemma. It is off by default.
 - [ ] Execute the recorded repair shapes at the owner's pen: relabel
   the \(x=1\) leg as historical boundary regression, add a page-coupled
   current qualifier/first-descent leg, and narrow the j = 123 sentence
-  to the proved chain/realisability-cap family.
+  to the proved chain/realizability-cap family.
 - [ ] Residual audit surfaces for any tier motion (any tier move
   is the auditor's). Highest-risk surfaces, named by the author chain: the
   headroom of the unrefined bound, which clears its cutoff by only \(0.017\%\),

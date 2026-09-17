@@ -6,7 +6,7 @@ Independent build of the route's greedy strip witness (a third
 implementation; strip_gap_probe.py beside this script is one of the other
 two). Exact integer arithmetic for the word itself (P tracked as a pair of
 big integers 3^A / 2^B); the height envelope is measured in log-space floats
-and labelled as a float shadow.
+and labeled as a float shadow.
 
 Checks:
   1. build cross-validation: N at end of stage 36 equals 43873 (strip_gap
@@ -57,7 +57,7 @@ def build_word(max_stage):
     # P = 3^A / 2^B tracked exactly via big integers T3 = 3^A, T2 = 2^B.
     word = bytearray([1])  # the initial '1'
     T3, T2 = 3, 2          # after the initial 1: P = 3/2
-    # float shadows for the envelope (labelled float; the word is exact)
+    # float shadows for the envelope (labeled float; the word is exact)
     logP = math.log2(3) - 1.0
     S = 1.0 / 3.0          # the initial odd step at k=0 contributes 2^0/3^1
     log_env_max = -1e18

@@ -6,7 +6,7 @@ desc: |
   perturbation pushed through a single Z-linear form
   Phi(n) = beta * SUM_z n_z G^z (mod D_r), whose kernel is a lattice
   of determinant ell in dimension |I|; at (7, 5) all 505 census
-  collisions are minimal-length kernel vectors realising the conductor
+  collisions are minimal-length kernel vectors realizing the conductor
   identities.  Reformulation, equivalent; the forcing instrument it
   opens is geometry of numbers, not exponential sums.
 tags: []

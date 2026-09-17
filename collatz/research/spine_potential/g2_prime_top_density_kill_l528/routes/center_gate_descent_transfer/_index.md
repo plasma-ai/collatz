@@ -26,7 +26,7 @@ admissible-window descent-law leg with its exact guard-boundary
 extension, the monomial-window floor legs (three-rung and exhaustive
 twelve-rung through the 1040-bit conductor), the D2 dock-death audit
 plus the sign-sensitive dock candidates' null-calibrated and
-per-seam-fibre audits (all three candidate states die), and the
+per-seam-fiber audits (all three candidate states die), and the
 exhaustive anchored-smallness enumeration with exact degeneracy
 classification.
 
@@ -164,7 +164,7 @@ to a per-rung statement at one explicit arc per rung:
    must condition on data strictly stronger than that state AND account for
    the identical twin saturation — a sign-sensitive state, per the
    sign-site. **The three census-level sign-sensitive appendages are
-   dead as probed** (the null-audit and seam-fibre legs in
+   dead as probed** (the null-audit and seam-fiber legs in
    `evidence/`): appending the anchor/e′ sign pair or the exact
    reservoir sign to the folded carry address adds a CONSTANT map tag
    (one value on the whole positive census — bijective to the dead
@@ -175,13 +175,13 @@ to a per-rung statement at one explicit arc per rung:
    null battery at either domain (6969/36233 against null max
    8192/36233; 17891/139913 against 20053/139913) — the apparent signal
    is exactly the sparsity cost of appending any same-support datum —
-   and every bulk seam fibre occupies 1,781–7,104 carry classes against
+   and every bulk seam fiber occupies 1,781–7,104 carry classes against
    the declared 169-class target (0 of 6 pass). Strengthened fence: at
    census granularity, seam/sign/carry appendages saturate too. The one
-   surviving reading is the RARE-FIBRE loophole — the deep-seam fibres
+   surviving reading is the RARE-FIBER loophole — the deep-seam fibers
    (93 of 139,913 events) do fall below 169 classes, so a dock revives
    only through a theorem forcing cofinal docked returns into rare,
-   increasing-depth seam fibres, which no finite-prefix census
+   increasing-depth seam fibers, which no finite-prefix census
    supplies: forcing-side content, owned by the (α)/(β) joints below.
    What the floor does not give: the mid-range
    (position-aware) regime and the germ-side dock — named gaps below.
@@ -269,7 +269,7 @@ two-clock alignment (pd clock vs tame clock) — the door's bar clause 3.
 sign-sensitive appendages (seam valuation, anchor/e′ sign, reservoir
 sign) are dead as probed per the mechanism-A block, so a surviving dock
 must either read a datum no per-event census carries or arrive as the
-rare-fibre cofinal-forcing theorem, after (α)/(β) sharpen what the dock must carry.
+rare-fiber cofinal-forcing theorem, after (α)/(β) sharpen what the dock must carry.
 
 **Probes (all three run; outcomes folded into the mechanism blocks
 above, decisive legs in `evidence/`, bare run exit 0).** (P-descent)
@@ -293,8 +293,8 @@ silent narrowing. (P-floor-exhaustive) survived the full twelve-rung
 enumeration — the floor's mint spec now rides the elementary two-sign
 argument with the finite scans as its hypothesis checks.
 (P-dock-signs) the three census-level sign-sensitive appendages died
-on the pre-committed null-calibrated and fibre rules; the strengthened
-fence and the rare-fibre loophole are recorded in the mechanism-A
+on the pre-committed null-calibrated and fiber rules; the strengthened
+fence and the rare-fiber loophole are recorded in the mechanism-A
 block and gap (v).
 
 **What landing gives.** The center gate stops being a family of unposed

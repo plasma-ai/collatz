@@ -115,7 +115,7 @@ def n2_intrinsic_compatibility() -> None:
         for key, fib in brute.items():
             if F_A(key[0], key[1], A) != sorted(fib):
                 bad.append((A, key))
-        # and on unrealised readings the O(1) formula must return empty
+        # and on unrealized readings the O(1) formula must return empty
         for rho4 in range(11):
             for rhoA in range(M - 3):
                 if (rho4, rhoA) not in brute and F_A(rho4, rhoA, A):

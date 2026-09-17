@@ -225,7 +225,7 @@ this account. Deliberate source reading and author comparisons cover:
 Full-page displays incidentally exposed adjacent text: the abstract and other
 introduction text and the rest of Theorem 1 on page 1; preceding commentary,
 the Main Theorem and proof strategy on page 2; and continued strategy,
-acknowledgements, the Subspace Theorem and Lemma 1 on page 3. These incidental
+acknowledgments, the Subspace Theorem and Lemma 1 on page 3. These incidental
 displays are not deliberate extraction or verification of those subjects.
 Pages 4–18 were not rendered or read.
 

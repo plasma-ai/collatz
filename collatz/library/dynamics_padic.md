@@ -27,7 +27,7 @@ positive integers under the proposed transformation.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic]]
 - [[library/anashin_2011_van_der_put_automata/_index|anashin_2011_van_der_put_automata]]

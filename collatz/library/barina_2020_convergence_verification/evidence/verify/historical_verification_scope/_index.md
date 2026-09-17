@@ -136,7 +136,7 @@ particular:
   omitted preceding page and remains unresolved; page 5 was not read to complete it.
 - Page 7 included all Table 1 headings, six rows and caption, the historical
   continuation, path-record definition/prediction/display (7)/starting-value
-  material, conclusion and acknowledgement.
+  material, conclusion and acknowledgment.
 
 Contextual algorithms, literature, computations, tables, path records and
 proof-bearing assertions receive no verification credit and supply no missing

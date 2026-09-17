@@ -84,7 +84,7 @@ ray stays 0 mod 3, so the ray equality (c) and its count hold **verbatim**
 above multiples of 3. Clauses (a)/(b)/(d) do not mirror: Cm has at least
 three periodic orbits in Z_{>=1} -- through 1 (1 -> 2 -> 1), through 5
 (5 -> 14 -> 7 -> 20 -> 10 -> 5), and through 17 (odd values
-17, 25, 37, 55, 41, 61, 91) -- so the Cm-analogue of Anc(1) provably
+17, 25, 37, 55, 41, 61, 91) -- so the Cm-analog of Anc(1) provably
 misses the basins of the other cycles. The +1 sign enters this claim only
 through (a) + (d) (which cycle exists, what reaches it), never through the
 ray structure (c).

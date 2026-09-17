@@ -45,7 +45,7 @@ rows.
   increasing (cross-multiplied exactly: the difference is
   `2a^3+6a^2+4a+1`), `r(3) = 45/4 > 10`, and the least witness depth
   with `r(a) > C` is exact for `C = 10^2, 10^4, 10^8`.
-- **D. Q2 accounting and a labelled calibration.** Over every subset
+- **D. Q2 accounting and a labeled calibration.** Over every subset
   of a scanned finite universe, removed demand is at most `|E|/3` and
   removed slack stays under `3/20`. Beside it, an explicitly logical
   calibration -- two unbounded-support proxies sharing no fixed
@@ -71,7 +71,7 @@ rows.
   `(A,K,D_previous,b)` = `(5,3,1,0)`, `(8,5,5,1)`, `(19,12,13,2)`,
   and `(27,17,7153,3)`. For each sign it constructs exactly the
   single class `s*3^b*(D_previous)^(-1)<2>` and records its size
-  and minimum. Those minima are labelled calibration, `b` is a
+  and minimum. Those minima are labeled calibration, `b` is a
   specimen input rather than a claim about L568's unfiled `b_k`,
   and no ladder generation or transport theorem is inferred.
 - **G. Orbit-side depth events.** Six sample shortcut-T orbits are

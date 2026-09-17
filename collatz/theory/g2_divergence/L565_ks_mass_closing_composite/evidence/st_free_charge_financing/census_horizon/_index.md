@@ -88,7 +88,7 @@ What it certifies, by leg:
 `E0(g) = floor(g log2 3)` is computed exactly as `(3**g).bit_length() - 1`;
 apart from the fourteen (A) self-validation checks noted above, no floating
 point decides any verdict. The `g`-interval edges are found by
-bisection around the interior minimiser `g ~ j/log2 3`, which is legitimate
+bisection around the interior minimizer `g ~ j/log2 3`, which is legitimate
 because `log2 B(.,j)` is decreasing while `E0(g) < j` and increasing after, so
 the financed set is a single interval.
 

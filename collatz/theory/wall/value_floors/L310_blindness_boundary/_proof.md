@@ -63,7 +63,7 @@ lower by exactly
 both depths being zero. The tightening amount depends on the
 anchor positions alone, so the coast-cone family -- as a
 geometric/order object -- is determined by, and determines
-nothing beyond, the anchor-position sequence; relabelling by
+nothing beyond, the anchor-position sequence; relabeling by
 consecutive differences, the lag sequence. QED
 
 **The discriminating contrast.** Across general pd anchors the
@@ -108,7 +108,7 @@ word-level certificate streams on
 
 *Every class-C functional is constant along each maximal halving
 run; in particular it cannot distinguish the coast anchors inside
-a run from their neighbours, and assigns the whole run the single
+a run from their neighbors, and assigns the whole run the single
 value of its shared odd part.*
 
 **Proof.** A class-C value at a point factors through

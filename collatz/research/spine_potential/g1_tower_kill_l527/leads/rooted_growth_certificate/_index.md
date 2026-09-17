@@ -422,7 +422,7 @@ m\bigl((2D+2)-3\log_2A_D\bigr)+5L\ \ge\ 2D+2 .
 \tag{FEAS}
 \]
 
-Minimising the pinned word length \(W=m(D+1)+L\) subject to (FEAS) gives the
+Minimizing the pinned word length \(W=m(D+1)+L\) subject to (FEAS) gives the
 word cost of a THEOREM-H witness at \(V=3D-3\). For every \(D\le10\) the
 optimum is \(m=3,L=0\) and
 \[
@@ -467,7 +467,7 @@ approach-vetting page (its information and certificate cost section).
 **Relation to THEOREM FC.** FC is a complete finite certificate language: it
 displays every needed finite suffix record and clearance attainer and seals the
 unseen suffix with a potential endpoint, and it is an iff. THEOREM H is neither
-a replacement nor a second completeness theorem; it is a specialised analytic
+a replacement nor a second completeness theorem; it is a specialized analytic
 compression on the designed-chain class that replaces FC's displayed seal with
 one integer comparison on one value, and takes its clearances from THEOREM A's
 exact recursion rather than from crossing bookkeeping. It remains only

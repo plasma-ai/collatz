@@ -6,7 +6,7 @@ desc: |
   extension, the monomial-window floor legs (three-rung and exhaustive
   twelve-rung through the 1040-bit conductor), the D2 dock-death audit
   plus the sign-sensitive dock candidates' null-calibrated and
-  per-seam-fibre audits (all three candidate states die), and the
+  per-seam-fiber audits (all three candidate states die), and the
   exhaustive anchored-smallness enumeration with exact degeneracy
   classification.
 tags: []
@@ -106,7 +106,7 @@ recurs across all eight nontrivial rungs; the thirteen y = 1 hits of the
 window/degeneracy machinery excludes the known small element). A wider
 run of the same enumeration extended six rungs through (1054,665) with
 zero further events and classified all 125 non-t=0 degeneracies into the
-four predicted cancelling-pair types.
+four predicted canceling-pair types.
 
 **Leg 5 —
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e1_guard_boundary.py|e1_guard_boundary.py]]
@@ -159,14 +159,14 @@ incremental TV 17891/139913 against null max 20053/139913.
 
 **Leg 8 —
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/evidence/e2_dock_seam_fibres.py|e2_dock_seam_fibres.py]].**
-The per-seam fibre census at the registered odd-seed domain < 2^18,
-closing the S1 rescue reading: every bulk seam fibre (d = 0..5, each
+The per-seam fiber census at the registered odd-seed domain < 2^18,
+closing the S1 rescue reading: every bulk seam fiber (d = 0..5, each
 with ≥ 1% of the 139,913 events) occupies 1,781–7,104 carry classes —
-all far above the declared 169-class dock target; 0 of 6 bulk fibres
-pass. The rare deep-seam fibres (d = 9..13, 93 of 139,913 events)
+all far above the declared 169-class dock target; 0 of 6 bulk fibers
+pass. The rare deep-seam fibers (d = 9..13, 93 of 139,913 events)
 fall below 169 classes and are the recorded UNFORCED loophole: without
 a theorem forcing cofinal docked returns into rare increasing-depth
-seam fibres — which no finite-prefix census supplies — the census
+seam fibers — which no finite-prefix census supplies — the census
 neither uses nor rules out that reading.
 
 **What none of this checks.** These are finite lead probes: no leg

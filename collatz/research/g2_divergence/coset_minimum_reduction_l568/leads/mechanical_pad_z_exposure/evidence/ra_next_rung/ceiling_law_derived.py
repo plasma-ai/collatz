@@ -64,7 +64,7 @@ from pathlib import Path
 
 # CF of log2 3, certified term by term by indep_cf.py (Stern-Brocot descent +
 # interval CF).  Terms past index 11 are NOT certified there and are used only
-# for the clearly-labelled projection block at the end.
+# for the clearly-labeled projection block at the end.
 CF_CERTIFIED = [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2]
 
 
@@ -254,7 +254,7 @@ def main() -> int:
     out["measured_rungs"] = rows
 
     # --- projection: the ladder's ceilings without computing any rung ---
-    # CONDITIONAL, and doubly labelled: (i) on the plateau data at each rung,
+    # CONDITIONAL, and doubly labeled: (i) on the plateau data at each rung,
     # (ii) on CF terms past index 11, which indep_cf.py does NOT certify.
     print("\n=== PROJECTION (conditional; CF terms past a11 are UNCERTIFIED) ===")
     ext = CF_CERTIFIED + [1, 1, 55, 1, 4, 3, 1, 1, 2, 1]

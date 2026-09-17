@@ -35,7 +35,7 @@ p-adique entre puissances de nombres algébriques*, J. Number Theory 61
 irma.math.unistra.fr/~bugeaud/travaux/logpadicdef.ps, converted to PDF;
 29 pp.). Effective lower bounds, via interpolation determinants, for
 the p-adic distance between two integral powers of algebraic numbers --
-the p-adic analogue of Laurent's two-logarithm papers, with numerical
+the p-adic analog of Laurent's two-logarithm papers, with numerical
 constants roughly twenty times sharper than the prior p-adic record.
 Named verbatim by
 [[research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's

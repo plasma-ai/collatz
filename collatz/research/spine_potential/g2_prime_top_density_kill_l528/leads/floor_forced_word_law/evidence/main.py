@@ -205,7 +205,7 @@ def anchor_hop_battery() -> dict:
 
 
 def odd_clock_battery() -> dict:
-    """Check L325's finite renormalisation identities independently."""
+    """Check L325's finite renormalization identities independently."""
     seeds = [1, 3, 5, 7, 27, 97, 871]
     prefixes = 0
     factor_mutation_failures = 0

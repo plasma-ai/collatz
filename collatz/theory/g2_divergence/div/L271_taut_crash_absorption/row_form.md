@@ -66,7 +66,7 @@ identity is map-generic, and L142's own scope section states the
 derivation of its part (ii) runs verbatim on (3, -1) -- gives
 2^e x_p prod x_j = x_0 prod (3 x_j - 1) < x_0 (10/3)^p prod x_j, so
 2^e < (x_0/x_p)(10/3)^p <= (10/3)^p. Raise to the 4th power and
-compare 10^{4p} < (3^4 2^7)^p: cancelling 3^{4p}, 2^{4e} < 2^{7p},
+compare 10^{4p} < (3^4 2^7)^p: canceling 3^{4p}, 2^{4e} < 2^{7p},
 i.e. 4e <= 7p - 1. QED.
 
 No off-base floor is needed at c = -1: the per-factor bound holds

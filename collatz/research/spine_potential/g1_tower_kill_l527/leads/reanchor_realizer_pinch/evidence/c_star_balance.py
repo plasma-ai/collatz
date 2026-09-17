@@ -4,7 +4,7 @@
 At an odd state j >= K with depth d = d_j and first following zero e = j + d:
     x_j+1 = 2^d u  >= 2^d                        (u odd, u >= 1)
     x_j+1 = (x_e+1)(2/3)^d  >  mu^V (2/3)^d      (by (2) at the zero e)
-so x_j+1 >= max(2^d, mu^V (2/3)^d).  The worst d minimises that max.  This
+so x_j+1 >= max(2^d, mu^V (2/3)^d).  The worst d minimizes that max.  This
 computes the balance point exactly and compares with the file's constant.
 Decimal is used only to DISPLAY; the identity is proved symbolically below.
 """

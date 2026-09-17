@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence
 desc: |
-  Machine evidence for L582: exhaustive materialisation over all
+  Machine evidence for L582: exhaustive materialization over all
   502 nonzero words of length 1..8 -- carry, discrete log over the
   3-smooth order, realizer n_E, true T-orbit run with parity-word
   match, power-of-two endpoint, and convergence to 1 -- plus the
@@ -42,11 +42,11 @@ two `[PASS]` lines and `all L582 checks passed` = green.
 
 **Legs.**
 
-- **Exhaustive materialisation (statement (iii)/(iv)):** for every
+- **Exhaustive materialization (statement (iii)/(iv)):** for every
   nonzero word u of length 1..8 (502 words), compute c_u, verify
   gcd(c_u, 3) = 1, find E by brute-force discrete log over the full
   3-smooth order 2·3^{O-1}, lift E until E >= N+2 and 2^E > c_u,
-  materialise n_E, run the TRUE T-orbit checking the parity word
+  materialize n_E, run the TRUE T-orbit checking the parity word
   letter by letter, assert the endpoint is 2^{E-N}, and run to 1.
   This implementation is structurally independent of the 4.3 attack's
   driver (brute-force dlog vs Pohlig–Hellman; written from the
@@ -70,7 +70,7 @@ two `[PASS]` lines and `all L582 checks passed` = green.
   steward's frozen record-audit leg is `verify/audit_record.py`.
 
 **Corroboration during authoring** (independent implementations, not
-committed here): 1,013 completions materialised through length 9
+committed here): 1,013 completions materialized through length 9
 (largest start 6556 bits) by a structurally separate driver, and the
-m = 3 fence-prefix completion materialised at 1281 bits with its pd
+m = 3 fence-prefix completion materialized at 1281 bits with its pd
 anchors verified under the corpus D3 classifier.

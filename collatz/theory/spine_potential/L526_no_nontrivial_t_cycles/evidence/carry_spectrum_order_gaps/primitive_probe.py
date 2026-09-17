@@ -13,7 +13,7 @@ together with Delta > 0.
 That naming conflates two different data:
 
     (P)  gcd(c, Delta) = 1          -- primitivity
-    (U)  c = 1                      -- the literal unit normalisation
+    (U)  c = 1                      -- the literal unit normalization
 
 The c = Delta saturation control tests only the failure of (P).  If there is a
 positive affine cell with Delta > 1 that is PRIMITIVE and still inhabited by an
@@ -102,7 +102,7 @@ def main() -> int:
             # verify the cycle equation exactly
             s = carry(word)
             assert x0 * delta == c * s, (c, cyc, x0, delta, s)
-            # the corner-window analogue: is x0 at or above t0 = floor(3^K/Delta)?
+            # the corner-window analog: is x0 at or above t0 = floor(3^K/Delta)?
             t0 = 3**k // delta
             witnesses.append(
                 {

@@ -120,7 +120,7 @@ def admissible(x: int) -> bool:
     A := {x odd > 0 : v_2(x+1) in {1,2} and g(x) = 1}.  Corner-confinement is
     the chain condition "every anchor of the orbit lies in A" — the next
     anchor's depth is constrained by ITS membership in A, never by this test,
-    which is what makes A a set characterised at modulus 16.
+    which is what makes A a set characterized at modulus 16.
     """
     if not (x & 1) or x <= 0:
         return False
@@ -469,7 +469,7 @@ def twin_control() -> dict[str, object]:
     """ODD's form transports to 3x-1, and the twin's realized cycle satisfies it.
 
     On the minus lane the anchor form is x = 2^d m + 1 with d = v_2(x-1), so the
-    linearising shift is w^- = x+1 and letter 1 again gives w^-' = 3 w^-/4.  The
+    linearizing shift is w^- = x+1 and letter 1 again gives w^-' = 3 w^-/4.  The
     twin therefore has a corner-confined orbit -- the realized cycle
     5 -> 7 -> 10 -> 5 -- whose valuations are odd.  ODD is consequently a
     NECESSARY condition and not a kill: an instrument closing GAP A from ODD

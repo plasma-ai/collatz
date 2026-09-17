@@ -146,7 +146,7 @@ kill-or-continue experiment, unrun unless marked.
   every HR-horn instrument shares) past the current corpus stream,
   with exact brackets. First test: certify the next digits with
   exact enclosures.
-- **The integer Kac analogue.** Mech: an exact integer-level
+- **The integer Kac analog.** Mech: an exact integer-level
   Kac-type identity stratum over the finite window; a usable
   identity, not a kill. Not probed.
 - **The mod-3 image bit.** Mech: the classical mod-3 image

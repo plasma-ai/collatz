@@ -3,7 +3,7 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/l
 desc: |
   Exact stdlib-only check for the carry-spectrum gap instrument lead.
   main.py: the F1-F4 engine — toys 101/431/1967, all 15 reachable
-  analogue cells, both inhabited twins, both inhabited literal base-5
+  analog cells, both inhabited twins, both inhabited literal base-5
   rigs, exact state counts, and eight registered controls each shown
   silent on the literal input and firing on a perturbation in the same
   run, with computed trigger values persisted in the report. Exits 0
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 One exact engine for the lead's F1-F4 results: toy moduli, all
-reachable analogue cells, the inhabited twins and base-5 rigs, and the
+reachable analog cells, the inhabited twins and base-5 rigs, and the
 exact state counts, with eight registered controls that must stay
 silent on the literal input and fire on perturbations in the same run.
 status=pass is the expected terminal line.

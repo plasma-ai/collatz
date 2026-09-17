@@ -155,7 +155,7 @@ A candidate passes this door only if ALL of:
    criticality, states where the L34 ghost exits (the ghost fails
    the cleared 3x+1 relation at roughly half its labels — exact
    arithmetic, not word statistics), and states what its twin
-   analogue does at the twin's own site.
+   analog does at the twin's own site.
 4. **Wall duties**: accounts for
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s
    adaptive aperiodic bulk honestly — a periodic-core or

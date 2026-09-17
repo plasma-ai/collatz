@@ -4,7 +4,7 @@
 This is a falsification engine, not a proof assistant.  It checks every
 finite arithmetic site in DERIVATION.md, independently encloses the corner
 determinant size by exact Fraction arithmetic, verifies the four head/tail
-reductions on every applicable one-jump word in the 15-cell analogue battery,
+reductions on every applicable one-jump word in the 15-cell analog battery,
 and runs verdict-flipping controls (translated target, same-size unrelated
 replacement, planted divisibility, perturbed modulus, and inhabited twins).
 
@@ -527,7 +527,7 @@ check("CONTROL sign mutation fires: signed-Delta proof abstains, |Delta| mutatio
 out_arg = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("output")
 out_arg.mkdir(parents=True, exist_ok=True)
 
-# Strip the huge per-word identity internals from analogue summary; retain
+# Strip the huge per-word identity internals from analog summary; retain
 # exact counts and enough representative records to reproduce each class.
 analogue_report = []
 for row in analogue_rows:

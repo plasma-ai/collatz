@@ -134,7 +134,7 @@ exactly the count a uniformly random numerator gives. *Proof.* Lemma 1. ∎
 parity word of the seed `1`, `w = (1,0,1,0,…)`, so `X̂ = D` and
 `gcd(X̂,D) = D > 1`. *Proof.* The seed `1` realizes that word and
 `R_A = n mod 2^A` for an actual seed (L600); then `X̂ = (1·D mod 2^A) = D`
-because `0 < D < 2^A`. ∎ No census and no factorisation is used.
+because `0 < D < 2^A`. ∎ No census and no factorization is used.
 
 **(e) The two proved weld shapes.** The existential CRT-lift statement is
 **vacuous**: some lift lies in `F` for every word by (a), and (b) says that

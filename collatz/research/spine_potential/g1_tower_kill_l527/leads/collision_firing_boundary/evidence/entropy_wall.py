@@ -208,7 +208,7 @@ print("=== no firing above an explicit K_0 => sup_K Theta_w(K) is FINITE ===")
 
 
 def blocks_only(depths):
-    """Block peaks (peak_n, peak_O) without materialising the word."""
+    """Block peaks (peak_n, peak_O) without materializing the word."""
     out, N, O = [], 0, 0
     for D in depths:
         m = 0

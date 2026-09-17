@@ -22,7 +22,7 @@ Grid (declared before running):
     inputs x0 in 0..INPUT_MAX, counter cap CAP, step cap STEPS.
 
 A witness is a program with b(P) > Q that is compatible on R.  Its existence
-would show the bound is a strict artefact of all-configuration correctness.
+would show the bound is a strict artifact of all-configuration correctness.
 
 Usage: python3 grade_census.py [OUTPUT_JSON]
 """

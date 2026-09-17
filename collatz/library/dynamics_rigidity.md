@@ -27,7 +27,7 @@ bare transfer of an almost-everywhere assertion.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb]]
 - [[library/varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions]]

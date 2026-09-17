@@ -43,7 +43,7 @@ mechanism: on the u = 1 side that means beating the exponent-2 Dirichlet quality
 (walled — see L377's
 [[research/g1_tower/u1_residual_collapse_l377/doors/s3_giant_o/_index|s3_giant_o]] door:
 the mechanism direction is open, the constant direction is not); on the u != 1
-side, an unfenced analogue of PW-2 (the inhomogeneous form of the L328 genre —
+side, an unfenced analog of PW-2 (the inhomogeneous form of the L328 genre —
 nothing of the kind is in the corpus, though
 [[library/mignotte_voutier_2022_three_logs_kit/_index|the linear-forms shelf holds the
 Mignotte-Voutier three-logs kit for exactly this inhomogeneous shape, a

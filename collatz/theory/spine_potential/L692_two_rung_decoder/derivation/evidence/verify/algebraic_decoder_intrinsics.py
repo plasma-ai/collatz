@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Symbolic/closed-form attacks on D2 and D7--D9.
 
-No seed-domain fibre enumeration is used for the decoder.  Fibres are obtained
+No seed-domain fiber enumeration is used for the decoder.  Fibers are obtained
 from the canonical numerator equation x = rho + tD and modular inversion.
 All arithmetic is integer modular arithmetic.
 """
@@ -83,7 +83,7 @@ def symbolic_decoder() -> None:
 
 
 def intrinsic_local_edges() -> None:
-    """Attack N2 without enumerating seeds: inspect symbolic fibre transitions."""
+    """Attack N2 without enumerating seeds: inspect symbolic fiber transitions."""
     heights = (5, 7, 9)
     readings: dict[int, list[tuple[int, int, tuple[int, ...]]]] = {}
     for a in heights:
@@ -109,7 +109,7 @@ def intrinsic_local_edges() -> None:
                 condition_b = (min(high) & mask) in low
                 all_map = all((z & mask) in low for z in high)
                 # This is the load-bearing N2 step.  It works only because a
-                # high fibre is a singleton or the universal {0,1} fibre.
+                # high fiber is a singleton or the universal {0,1} fiber.
                 assert condition_b == all_map
                 if condition_b:
                     accepted_edges += 1

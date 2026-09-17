@@ -130,7 +130,7 @@ def s2():
 
 # ---------------------------------------------------------- language helpers
 def nfa_language_upto(states, trans, maxlen):
-    """All words over {'1','2'} of length <= maxlen labelling some path.
+    """All words over {'1','2'} of length <= maxlen labeling some path.
 
     trans: dict (state, label) -> set(states). Start set = all states
     (all initial, all final: factor language).

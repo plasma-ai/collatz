@@ -61,7 +61,7 @@ function equals minus the plus-map's at the negated seed,
 coefficientwise -- the per-orbit face of the smooth-flow
 reflection. The family transports verbatim under negation:
 statement by statement, every sign-visible differential found
-(pole radii either side of the unit circle, cancelled necklace
+(pole radii either side of the unit circle, canceled necklace
 residues, inventory constants, dyadic valuations of the
 variation family's coefficients) is a re-encoding of
 sign(2^p - 3^m) or the cycle inventory. As a sign-detector the

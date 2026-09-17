@@ -119,7 +119,7 @@ off Z, 9654 live-tested pairs, 741 nonlive-tested pairs, and the
 
 ***
 
-**Significance.** The prime-free generalisation of
+**Significance.** The prime-free generalization of
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]]'s
 Archimedean engine: certified fractional separation of a truncated
 carry sum from Z, transported across a word family ~10^1665 times

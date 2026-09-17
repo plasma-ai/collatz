@@ -12,7 +12,7 @@ Legs, in order (each verdict read back immediately after its run):
                             expected: all audit booleans true, no refutation).
   4. audit_fixed_weight_lemma.py -- fixed-weight lemma DP audit through
                             g=200 against all_cells.tsv (expected: survived).
-  5. weight_factorization.py -- the weight-divergence factorisation check
+  5. weight_factorization.py -- the weight-divergence factorization check
                             against the Q1 DP rows (expected: ok).
 
 Exits 0 iff every recorded verdict reproduces. Scripts write their outputs
@@ -92,7 +92,7 @@ def main():
             if v.get(k) is not True:
                 fails.append(f"lemma:{k}")
 
-        # 5. Weight-divergence factorisation against the Q1 DP rows.
+        # 5. Weight-divergence factorization against the Q1 DP rows.
         run(tmp, ["weight_factorization.py", "--q1-verdict",
                   str(tmp / "q1_verdict.json"), "--max-seconds", "120"])
         v = verdict(tmp, "weight_factorization_verdict.json")

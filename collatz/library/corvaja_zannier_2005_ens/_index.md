@@ -80,7 +80,7 @@ to which every convergence statement refers; h_S(x) = Σ_{v∉S} log⁺|x|_v
 is the S-height, which vanishes for S-integers; for vectors, h(z) is the
 projective logarithmic height and ĥ(z), ĥ_S(z) are the sums of the
 h(z_i), h_S(z_i); power series Σ_i a_i X^i in the power-series ring
-C_ν⟦X_1, …, X_n⟧ are assumed convergent in a neighbourhood of the origin
+C_ν⟦X_1, …, X_n⟧ are assumed convergent in a neighborhood of the origin
 of C_ν^n, and points with non-zero coordinates are viewed in G_m^n(K),
 operations coordinatewise.
 

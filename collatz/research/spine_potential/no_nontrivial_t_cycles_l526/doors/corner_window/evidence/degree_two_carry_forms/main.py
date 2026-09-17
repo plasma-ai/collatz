@@ -388,7 +388,7 @@ check(
 )
 
 # D3: and where Z is NONempty the conditions genuinely bite -- so D1/D2 are not
-# artefacts of a degenerate rank computation.  (2,4) with blocks (2,1),(2,1) is
+# artifacts of a degenerate rank computation.  (2,4) with blocks (2,1),(2,1) is
 # outside the interpolation hypothesis but is the smallest cell with cycles.
 n24 = 7
 u24 = closure_vector([(2, 1), (2, 1)])

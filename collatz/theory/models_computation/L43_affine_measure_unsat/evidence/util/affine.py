@@ -177,7 +177,7 @@ def build_system(system, mod=None):
     value all are; when the a-count residue varies with u (odd
     u-coefficient vs the modulus), u = M t + off splits the row into
     M exact sub-rows with fixed pre/post residues, t >= 0 ranging
-    over the same cone. Sub-rows are labelled by the PRE state's
+    over the same cone. Sub-rows are labeled by the PRE state's
     i-residue. Slope conditions whose coefficient vector is
     identically zero are omitted."""
     rows, X, m, prod = SYSTEMS[system]

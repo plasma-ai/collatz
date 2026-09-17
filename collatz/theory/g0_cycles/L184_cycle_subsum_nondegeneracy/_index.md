@@ -112,7 +112,7 @@ uniformly in k at its bottom instance. The boundary-sharpness part
 calibrates hypothesis design downstream: any nondegeneracy input to a
 counting argument must be anchored to the cycle equation (or its sign
 structure) rather than to cycle-shaped data, since the latter admits
-the explicit degenerate families catalogued here.
+the explicit degenerate families cataloged here.
 Holding at tier 1: an independent fresh-context refutation campaign --
 an independent census and subsum recount reproducing all 8 + 27 box
 solutions with exact tie sets, sign swap, and min-subsum floor, plus

@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 mutation controls, dispatched by main.py: the primary four-leg
 battery (exhaustive depth census, boundary-ray rows,
 mandatory-visit family tie, the (19,12) scope scan, gap
-classification); three independent probes (own factorisation,
+classification); three independent probes (own factorization,
 Pohlig-Hellman, CRT merge; the eligibility identity; the
 lowest-endpoint lemma with the (84,53) counter-witness); the
 clause-2a/2b converse drivers; and seven named mutation controls,
@@ -156,7 +156,7 @@ rung, with no rung dependence whatever.
 and `D` odd with `v_2(g) = b <= w-1 < w` gives `v_2(D u - X_0) = b`: the
 quotient is an odd integer.  It is positive (`u >= 1`, `D > 2^w > X_0`) and
 `< D` (`D u - X_0 < D 2^b`).  It is the right residue: `R = (q-2^w)2^(A-w)`
-gives `X = [DR]_{2^A} = 2^(A-w) X_0`, so the normalised base is
+gives `X = [DR]_{2^A} = 2^(A-w) X_0`, so the normalized base is
 `b_0 = [-2^(A-w) X_0]_D` and `B_s = [b_0 2^(-s)]_D = [-X_0 2^(-b)]_D`;
 multiplying the quotient by `2^b` returns `D u - X_0 == -X_0 (mod D)`, and it
 already lies in `(0,D)`.  For the dip: tape eligibility and `u >= 1` force
@@ -297,7 +297,7 @@ and is not ambient density; the ambient zero-read counts are
 
 **4. Consequence for a supply law.**  An eventual designated-read extinction
 statement on this family is false, and not by a boundary case: any gate
-recovering it would have to exclude `96.1%` of the family, characterised by a
+recovering it would have to exclude `96.1%` of the family, characterized by a
 condition on the 12-bit head that is independent of the conductor, the sheet
 and the depth.  What clause 1 supplies in its place is a **rung-level**
 criterion — the read law's window parameter `v` meets near-criticality of the
@@ -338,7 +338,7 @@ local relation, as
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]]
 records; the standing selector witness `32984 + 2^732 + 2^926 + 2^1444`
 terminates in 6646 shortcut steps with peak bit length 1445, freshly
-recomputed.  Every parameter's finite-depth thread is realised by an actual
+recomputed.  Every parameter's finite-depth thread is realized by an actual
 terminating orbit: the seed `q · 2^{A_top - 10}` halves through every
 designated state and its odd part (below `2^12`) reaches 1 by direct
 computation — for `q = 3072` this seed is `3 · 2^{A_top}`, reaching 1 in

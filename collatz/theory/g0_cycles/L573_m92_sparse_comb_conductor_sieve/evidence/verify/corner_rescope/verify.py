@@ -113,7 +113,7 @@ def sparse_word(
     r: int,
     h: int,
 ) -> tuple[int, ...]:
-    """Small-cell analogue of L573's family."""
+    """Small-cell analog of L573's family."""
     rear_count = blocks - 2
     final_letter = a - k - blocks + 2
     if (

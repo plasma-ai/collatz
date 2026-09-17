@@ -161,7 +161,7 @@ stream. `NT <=> not CT` is exact, so the faces cover and are disjoint, and
 **No depth/gap-ledger argument closes the frozen `FaceCARRY`.** The evidence
 exhibits an explicit stream — `g_j = 1` throughout, `d_j = 2` except `d_j = 1`
 at `j = 2^t` — on which NT holds for every tested `W` with definite
-stabilisation indices and H2 holds with `V = 1` at every tested block. So (3)'s
+stabilization indices and H2 holds with `V = 1` at every tested block. So (3)'s
 slope runaway and (4)'s cofinal cheap blocks are **jointly satisfiable in the
 `(d, g)` coordinates alone**. The stream is a grammar object: it carries no
 mantissa and satisfies no THEOREM U hop constraint, so it fences a route and
@@ -265,7 +265,7 @@ L579(vi) carries it) and sharper at `g = 1`; the bank it bounds is
 ledger-capped, `Σ_j u_j ≤ (2/(x_{r_0}+1))·Σ_j 2^{−R_j}`, converging
 geometrically whenever the slope excess is linear — **on this route's own
 fence-witness stream** (`g_j = 1`; `d_j = 2` except `d_j = 1` at `j = 2^t`)
-the whole series is certified below 31, so any orbit realising that word has
+the whole series is certified below 31, so any orbit realizing that word has
 a bounded bank; and the bank's divergence is EQUIVALENT to the word
 criterion `Σ_j 2^{−R_j} = ∞` (mechanism kin at tier 1: L325(c)), so the bank
 carries no non-ledger content in either direction. The fence therefore
@@ -299,7 +299,7 @@ The imported theorem on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]
 gives `sum_odd 1/x < infinity` on every divergent positive orbit. Composed
 with the anchor/odd-run comparison, L379's factor bracket, and the exact
-anchor factorisation, it forces
+anchor factorization, it forces
 
 ```
 P_inf < infinity,

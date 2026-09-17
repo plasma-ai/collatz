@@ -82,7 +82,7 @@ def audit(m, periods, V):
         if D3(depth, k, horizon) == 3 * depth[k]:
             pd_shallow.append(k)
 
-    # FLOOR occupancy proxy: with A growing geometrically the renormalised value
+    # FLOOR occupancy proxy: with A growing geometrically the renormalized value
     # grows geometrically, so each dyadic block is visited O(1) times.  Count the
     # visits per dyadic block of the exact value proxy R_p = A at odd points.
     visits = {}

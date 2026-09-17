@@ -33,7 +33,7 @@ one-object reduction]] already did the typing work -- "one
 Banach-Tarski invariant" is four carrier demands (D1 operator, D2
 S-arithmetic boundary, D3 Schreier, D4 mass/capacity) plus three
 bridge theorems -- and left the entries around it unordered. Read each
-neighbouring entry for the ROLE it plays rather than the object it
+neighboring entry for the ROLE it plays rather than the object it
 studies, and six links appear that between them supply an acceptance
 test, a reformulated target, a first construction, an admissibility
 filter, a design law, and a vetting discipline: the parts of a

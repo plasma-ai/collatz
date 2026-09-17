@@ -42,7 +42,7 @@ in-folder per the area's evidence self-containment law):
    (3*300 >= 2*100); the deferral-ledger identity EXACT in vivo:
    3 dep = 2 g + D3(x_0) with D3(x_0) = 700 (3*300 = 2*100 + 700);
    the interior Phi drop is EXACTLY 2^1400
-   (Phi(x_0) = 2^1400 Phi(x_100), the x^24 factor cancelling).
+   (Phi(x_0) = 2^1400 Phi(x_100), the x^24 factor canceling).
 5. TR-3 the R3 witness family eng(t, 1) = 3 2^t - 1,
    t in {8, 16, ..., 64}: every member is pd at index 0 with
    v = t exactly (launch depths unbounded along the family); the

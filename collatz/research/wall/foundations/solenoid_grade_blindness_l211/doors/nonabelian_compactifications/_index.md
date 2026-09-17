@@ -31,7 +31,7 @@ than a coboundary -- is not excluded by this claim. This is the same boundary L6
 records for the cocycle annihilation (its nonabelian_home door,
 [[research/wall/foundations/no_affine_linearization_l66/doors/nonabelian_home/_index|there]]
 judged far-fetched, not impossible); for this claim's per-word, sign-parametric
-form no candidate object, no rigidity mechanism, and no analogue of the
+form no candidate object, no rigidity mechanism, and no analog of the
 blindness identity is known on the non-abelian side. The door wakes if such a
 home is exhibited in which the per-letter dynamics of the two signs genuinely
 differ -- that is, in which some computable invariant of the compactified

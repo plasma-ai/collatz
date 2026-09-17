@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Per-seam fibre census for the S1 replacement-dock candidate."""
+"""Per-seam fiber census for the S1 replacement-dock candidate."""
 
 from __future__ import annotations
 

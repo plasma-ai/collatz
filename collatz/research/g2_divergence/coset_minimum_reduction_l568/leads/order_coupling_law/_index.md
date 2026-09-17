@@ -37,7 +37,7 @@ consume it.
 |2^A - 3^K| with gcd(m, 6) = 1.  Put P = ord_m(2), R = ord_m(3),
 g = gcd(P, R), p' = P/g, r' = R/g.  Then p' | A and r' | K.  Proof:
 2^A = 3^K (mod m), so 2^{AR} = (3^R)^K = 1 (mod m), hence P | AR;
-cancelling g and using gcd(p', r') = 1 gives p' | A.  Symmetrically
+canceling g and using gcd(p', r') = 1 gives p' | A.  Symmetrically
 3^{KP} = 2^{AP} = 1 (mod m) gives r' | K.
 
 **The composition — a rectangle constraint on the relation lattice.**

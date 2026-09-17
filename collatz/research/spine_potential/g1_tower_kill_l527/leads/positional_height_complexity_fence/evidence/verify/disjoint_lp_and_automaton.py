@@ -192,7 +192,7 @@ def run(drop_hereditary: bool) -> None:
     #   p_i=d_i+sum_{r=0}^{i-2}d_r+i+3.
     # Hence Delta_{i+1}-Delta_i is delta_increment(d_{i-1}).  This function
     # is 9-periodic (adding 9 to a adds 15 to b, with affine terms
-    # cancelling), so the exact residue table proves it is nonnegative for
+    # canceling), so the exact residue table proves it is nonnegative for
     # every integer a.  Thus Delta_58=4 makes every later ratio strictly
     # above 19/10, rather than merely producing one finite crossover.
     for i in range(2, len(rows)):

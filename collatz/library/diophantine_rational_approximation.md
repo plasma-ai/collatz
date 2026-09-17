@@ -31,7 +31,7 @@ specialization results without a new argument.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/bugeaud_yao_2017_padic_irrationality_exponents/_index|bugeaud_yao_2017_padic_irrationality_exponents]]
 - [[library/wang_xu_2006_padic_transcendence_measures_mahler/_index|wang_xu_2006_padic_transcendence_measures_mahler]]

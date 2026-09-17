@@ -44,7 +44,7 @@ Checks:
   E4  B1 converse display (mechanism (b) on the realized sample): on
       the four honest transients 27/703/871/626331 (147 blocks, count
       pinned), the per-step carry law agrees with the deposit
-      recursion, (MASTER) holds, the anchor factorisation
+      recursion, (MASTER) holds, the anchor factorization
       x_{r_j} + 1 = (n+1) 2^{rho_j} P_j holds exactly with the
       even-step bank P_j >= 1 nondecreasing; on all 140
       past-threshold blocks ((n+1) P_j < 2^{N_j}, count pinned) the
@@ -286,7 +286,7 @@ def run_e4():
             # (MASTER).
             if M * x != q * n + c:
                 fail("E4-master", f"seed {n} D={D}")
-            # anchor factorisation with the even-step bank, exact.
+            # anchor factorization with the even-step bank, exact.
             if (x + 1) * M * P.denominator != (n + 1) * q * P.numerator:
                 fail("E4-factorisation", f"seed {n} D={D}")
             # the bank: P_j >= 1, nondecreasing (the +1's second entry).

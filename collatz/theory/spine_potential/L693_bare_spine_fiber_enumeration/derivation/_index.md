@@ -374,7 +374,7 @@ Writing \(\beta_K=\{K\alpha\}\), (B) reads
 \(\varepsilon=q\alpha-p\), \(0<\lvert\varepsilon\rvert<1/q<w/2\). For any
 \(N\), the points \(\beta_{N+mq}=\{\beta_N+m\varepsilon\}\) march around the
 circle in steps of \(\lvert\varepsilon\rvert\); after
-\(\lceil1/\lvert\varepsilon\rvert\rceil\) steps the walk has travelled a full
+\(\lceil1/\lvert\varepsilon\rvert\rceil\) steps the walk has traveled a full
 revolution, and steps shorter than the arc cannot jump over it, so some
 \(K=N+mq\ge N\) is \(Q_0\)-banded. \(\square\)
 
@@ -518,9 +518,9 @@ i.e. \(0<S_{i+1}<2^{A_i}\), by exact integer arithmetic.
 Then, by exact rational interval arithmetic on that window alone: \(K\) is
 \(6\)-banded (the window lies inside \((8/7,7/6]\)); \(A(K)-A(K-12)=19\)
 (because \(\rho\,2^{19}/3^{12}\in(1.1509634,1.1509638)\subset[1,2)\), so no
-rescaling occurs); \(K-12\) is \(6\)-banded (that same normalised interval lies
+rescaling occurs); \(K-12\) is \(6\)-banded (that same normalized interval lies
 inside \((8/7,7/6]\)); none of the eleven interior \(K-j\), \(1\le j\le11\), can
-be banded (each normalised \(\rho_{K-j}\)-interval is disjoint from
+be banded (each normalized \(\rho_{K-j}\)-interval is disjoint from
 \((8/7,7/6]\)); and \((\mathrm H)\)'s upper bound *is*
 \(0<S_K<2^{A-19}=2^{A(K-12)}\).  So every \(K\) satisfying \((\mathrm H)\) makes
 \((K-12,K)\) a consecutive greedy pair violating S-dominance.  The window has
@@ -591,7 +591,7 @@ itself.**
 
 ## Relation to the north star
 
-This is the lossy-regime analogue of the well-posedness the rigidity lead's
+This is the lossy-regime analog of the well-posedness the rigidity lead's
 Question 3 settles for tight ladders: a `Collatz ⟺ keyhole` statement on a
 lossy spine is exactly (8) — the keyhole side quantifies over valid readings
 and their reading-computable fibers, at the price of a finite universal

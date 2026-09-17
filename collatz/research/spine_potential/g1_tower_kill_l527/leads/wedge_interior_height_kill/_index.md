@@ -94,7 +94,7 @@ geometrically and Stolz–Cesàro applies: `d_j/A_j → R − 1` and
 on the third face. So `Δ_j → ∞` at speed linear in `A_j` and
 `Σ_j 2^{−Δ_j} < ∞` — exactly the H-convergence form of the criterion's
 firing hypothesis (`H_J` converges as soon as `Σ 2^{−Δ_j} < ∞`, the form
-that strictly generalises the bounded-gap corollary), which nowhere
+that strictly generalizes the bounded-gap corollary), which nowhere
 mentions `R > 5/3`.
 
 Second, `Φ` fires. `log₂Φ_J = e_J − A_J log₂3 − log₂H_J` with
@@ -207,7 +207,7 @@ and the deposit-sum domination is exactly the required carry-sum bound.
 integers and `Fraction` only:
 
 - **Wedge membership.** Integer certificates (`2^33 > 3^20`,
-  `2^21 < 3^20`, and cellwise analogues) that the three tested cells
+  `2^21 < 3^20`, and cellwise analogs) that the three tested cells
   `(R, β) = (8/5, 1/20), (8/5, 1/10), (8/5, 1/4)` sit strictly inside
   the open wedge with `R < 5/3` — cells R2's reading places beyond the
   corridor's parametrization — and that the `(3/2, 0)` control is

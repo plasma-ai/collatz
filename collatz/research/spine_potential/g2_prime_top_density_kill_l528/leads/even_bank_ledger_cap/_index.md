@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence/_index|evidence/]]: Machine evidence for the even-bank ledger cap (word-decided form):
-the exact anchor factorisation, the rational cap, the fence-witness
+the exact anchor factorization, the rational cap, the fence-witness
 stream's whole-series bound below 31, L379's f-bracket against the
 reset-toll floor term, clause (f)'s cone with the bank retained,
 the stage-doubled convergence refutation, the adaptive-greedy band
@@ -63,7 +63,7 @@ and the identification, not the algebra.
 
 **Verification and repair record.** Independent fresh-context
 adjudication of the superseded formulation is **refuted-as-stated**. Its
-half-open telescope, exact factorisation, cap, fence-word bound, retained
+half-open telescope, exact factorization, cap, fence-word bound, retained
 clause (f), both directions of the bank equivalence, epsilon direction,
 initial-segment fence, and L393-cell identification survived. Its
 stage-doubled corner witness did not: in the stated order its ledger series is
@@ -86,7 +86,7 @@ ceiling's clause (f), a function of the `(d, g)` word alone. Note
 `2^{−R_j} = 2^{D_j+E_j}/3^{D_j}` is exactly rational: every display below is
 decidable in integer arithmetic.
 
-## (a) The anchor factorisation — L579(vi) in `x_r+1` coordinates
+## (a) The anchor factorization — L579(vi) in `x_r+1` coordinates
 
 ```
 x_{r_j} + 1 = (x_{r_0} + 1) · 3^{D_j}/2^{D_j+E_j} · P_j = (x_{r_0} + 1)·2^{R_j}·P_j
@@ -114,7 +114,7 @@ check), so no constant below 1 can hold, and 1 itself would need a lower
 bound on `P_j` absorbing `(x+1)/x` — unavailable at the first block.
 
 **The reading, and the reason this lead exists.** The right-hand side is a pure
-`(d,g)`-ledger quantity, the seed entering only through the single normalisation
+`(d,g)`-ledger quantity, the seed entering only through the single normalization
 `x_{r_0}+1`. So the even bank's *size* is ledger-bounded. The ceiling's
 Reopening condition item 2 rests on the premise that the bank "is the only
 Archimedean term in the instrument and the only one the `(d,g)` ledger cannot
@@ -137,12 +137,12 @@ excess grows **linearly**, and the whole infinite series is certified in exact
 integers: `Σ_{j≥1} 2^{−R_j} < 31` (head `Σ_{j≤12000} = 30.97763…` as one
 integer comparison at common denominator `3^{2J}`; tail by the closed form
 `Σ_{j≥M} j x^j = x^M(M/(1−x)+x/(1−x)^2)` at `x = 8/9` under the per-j majorant
-`(3/2)^{κ_j} ≤ (3/2)j`). By (b) **any positive orbit realising this word has
+`(3/2)^{κ_j} ≤ (3/2)j`). By (b) **any positive orbit realizing this word has
 `log_2 P_∞ < 31/ln 2 < 45`: the even bank is bounded.**
 
 **Scope, stated loud, exactly as the route scopes its own fence.** The witness
 stream is a grammar object: it carries no mantissa and satisfies no THEOREM U hop
-constraint. (c) is therefore a conditional statement about any orbit realising the
+constraint. (c) is therefore a conditional statement about any orbit realizing the
 word. It fences injection 2 and says nothing directly about orbits.
 
 ## (d) The restrictive-sign consumer already exists — and still does not bite
@@ -212,7 +212,7 @@ injects exactly the non-ledger content this page's fences leave open.  On
 every divergent positive shortcut orbit it gives a convergent all-odd
 reciprocal sum, hence a convergent anchor subseries.  The upper half of
 L379's factor bracket then makes `sum u_j` finite, so `P_inf < infinity`;
-the exact factorisation in (a) gives
+the exact factorization in (a) gives
 `sum_j 2^{-R_j} < infinity`; and
 `u_j <= 2^{g_j}/A_j <= 2u_j` gives convergent per-block carry mass.  The
 odd-clock transports are L325(c)'s filed five-way equivalence, cited rather
@@ -421,4 +421,4 @@ proof and not an orbit construction.
 - **Scope, stated loud.** Nothing here proves L527, L528, L529, that either
   frozen face is empty, or the conjecture. It closes one named injection into one
   instrument, identifies its residue with a chartered cell, and its (c) is
-  conditional on realisation of a grammar word.
+  conditional on realization of a grammar word.

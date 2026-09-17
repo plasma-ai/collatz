@@ -21,7 +21,7 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|ccchallenge_pipeline/]]: Open lead: the Collatz Conjecture Challenge (ccchallenge.org) is
 mechanizing the Collatz literature in proof assistants --
-Krasikov-Lagarias 2003 and Terras 1976 in formalisation, Eliahou
+Krasikov-Lagarias 2003 and Terras 1976 in formalization, Eliahou
 1993 and Bernstein-Lagarias 1996 queued for audit. Downstream
 faces: this claim's exact-LP-certification need, L119's
 kernel-grade conditional ladder venue, L46's Eliahou-genre

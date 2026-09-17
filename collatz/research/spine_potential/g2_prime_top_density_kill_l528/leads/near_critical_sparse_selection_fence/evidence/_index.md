@@ -108,8 +108,8 @@ squaring and cross-checked against two independently power-certified brackets.
 ## Scope
 
 The word is a max-plus grammar object. The driver does not search for or assert
-an infinite positive-orbit realisation, and the parent page prices what a
-realisation would have to consume. The band is verified on the blocks the
+an infinite positive-orbit realization, and the parent page prices what a
+realization would have to consume. The band is verified on the blocks the
 driver builds; the infinite conclusions are carried by the parent page's band
 lemma and closed forms, not extrapolated from the sample. Block sizes
 grow geometrically, so the materialized prefix covers fewer blocks than the

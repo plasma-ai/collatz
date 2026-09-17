@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence
 desc: |
-  Machine evidence for the rung-transfer break, labelled by what each
+  Machine evidence for the rung-transfer break, labeled by what each
   file actually checks: main.py asserts the refutations and both
   circularity identities (exit 0 = green); adversarial.py asserts only
   its four guarded-fragment R2 rows (membership, scalar, anchor-lift,

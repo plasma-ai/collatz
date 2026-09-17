@@ -57,7 +57,7 @@ nonzero exit or a truncated run):
     shallow pd times past block \(\lfloor(5V-5)/3\rfloor\) for
     \(V\in\{3,5,8\}\); exact-rational strict DIV\* growth at every block
     end plus the integer certificate \(3^{O_N}\ge2^{N+\lfloor N/5\rfloor}\);
-    a support tally labelled finite-evidence-only; the general-\(A\)
+    a support tally labeled finite-evidence-only; the general-\(A\)
     \(1^\infty\)-extension identity at all four certified rungs for three
     prefixes; the sweep over ALL 256 cylinders at \((8,5)\); and 64
     deterministic cylinders at \((19,12)\).

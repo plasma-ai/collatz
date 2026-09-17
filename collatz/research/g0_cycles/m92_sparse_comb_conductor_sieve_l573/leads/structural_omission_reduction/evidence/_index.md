@@ -28,7 +28,7 @@ divisors -- p = 17218217 is the only prime factor of Delta below
 1e11. Enumeration completeness: the count equals pi(1e11) - pi(2e8)
 exactly (cited published constants). Both in-run controls pass on
 every invocation: p itself is HIT when in range; the planted
-neighbour 17218219 is not.
+neighbor 17218219 is not.
 
 [[research/g0_cycles/m92_sparse_comb_conductor_sieve_l573/leads/structural_omission_reduction/evidence/defect_reduction.py|defect_reduction.py]]: ...
 

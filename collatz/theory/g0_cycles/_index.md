@@ -301,7 +301,7 @@ exactly K = 205632218873398596256 odd steps and A =
 minimum in (T', T' + 2^58], T' = (3^K - 2^K)/(2^A - 3^K) the cell
 floor. Certified integer census of 1,042,488,102 candidates, zero
 survivors, exact whole-slice accounting; unconditional at the
-cell, m-free. The 2^60 analogue is NOT asserted. Proved; map:
+cell, m-free. The 2^60 analog is NOT asserted. Proved; map:
 shortcut T.
 
 [[theory/g0_cycles/L370_duty_atlas_descent/_index|L370_duty_atlas_descent/]]: L370 (duty-atlas descent decoupling): the fused duty atlas
@@ -550,7 +550,7 @@ cycle-equation side.
 3^(g kh) (coprime direction), a fixed prime p appears exactly at the
 multiples of its rank of apparition e = ord_p(2^nh 3^-kh), with
 v_p(D(g)) = v_p(D(e)) + v_p(g/e) (lifting the exponent). Per-prime
-behaviour along rays is fully rigid; small primes cannot carry any
+behavior along rays is fully rigid; small primes cannot carry any
 single D(g)'s mass. Sign-blind input. Proved; map: cycle-equation
 side.
 

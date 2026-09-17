@@ -297,7 +297,7 @@ inside. Checked by exact integer comparison `2^{p−q} < 3^q` at
 control `8/3` failing it (`2^5 > 3^3`) — the count never closes at any
 admissible rate, and the threshold is real. No truncated `log2(3)`
 anywhere; every corner sign is an integer power comparison. Scope: gap-one
-words; the multi-gap analogue of `O_{r_i}/d_i -> 1/(rho−1)` is not
+words; the multi-gap analog of `O_{r_i}/d_i -> 1/(rho−1)` is not
 established.
 
 **So the residual obligation is a 2-adic digit statement, not a size

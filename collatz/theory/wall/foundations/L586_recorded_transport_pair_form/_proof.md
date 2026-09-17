@@ -232,7 +232,7 @@ tail class is eventually periodic, and then the class's primitive period is
 the component's primitive cyclic word.  (Forward: a cycle's itinerary is
 periodic.  Backward: if \(\sigma^m\beta_c(u)\) has period \(p\) then
 \(\beta_c(T_c^{m+p}u)=\beta_c(T_c^{m}u)\), so \(T_c^{m+p}u=T_c^mu\) by
-Lemma 3.)  This is the shortcut-on-\(\mathbb Z\) analogue of L11(1), which
+Lemma 3.)  This is the shortcut-on-\(\mathbb Z\) analog of L11(1), which
 states the same equivalence for the charter map on \(\mathbb Z_{\ge1}\); the
 kinship is recorded and nothing here re-proves L11.
 

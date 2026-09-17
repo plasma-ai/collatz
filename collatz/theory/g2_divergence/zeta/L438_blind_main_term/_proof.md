@@ -94,7 +94,7 @@ ell(W(y), V^infinity) >= j, and since j <= A this says exactly: the
 first j letters of V equal the first j letters of W(y). The
 remaining A - j letters are free: exactly 2^{A-j} words. QED.
 
-Every trace of y and of d has cancelled: y enters only through
+Every trace of y and of d has canceled: y enters only through
 which j-prefix is selected, never how many words carry it, and d
 enters only through which itinerary W(y) is walked. The count is
 blind. Where the sign *does* enter the lane's objects -- the

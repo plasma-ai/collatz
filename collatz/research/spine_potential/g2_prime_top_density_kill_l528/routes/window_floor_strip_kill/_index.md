@@ -75,7 +75,7 @@ by L10(a′)/L115(i), both tier 1, so the composition rests on tier-1 ground
 (see ledger_census_power_saving). Fallback carrier: L379's plus-lane
 f-bracket with L647's anchor factorization and finite bank — correct, but
 cited at TIER-0 COMPOSITION grade (inside L647 those items sit in the
-HYPOTHESES BANK labelled "FORCED PACKAGE, tier-0 compositions", not in the
+HYPOTHESES BANK labeled "FORCED PACKAGE, tier-0 compositions", not in the
 tier-1 CLAIM). The original citation here — L146 P3 deposit positivity as
 the height carrier — was WRONG twice over (L146(P3) is the orbit-affine
 presentation, not the forward anchor factorization; and the composition

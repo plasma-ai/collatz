@@ -56,7 +56,7 @@ low-slice branch in case (ii) and (i)'s valuation argument otherwise.
 3. Every s_j with j >= r+2 begins with s_{r+1} s_r (when a_{r+2} >= 2 this uses
    that s_{r+1} = s_r^{a_{r+1}} s_{r-1} itself begins with s_r). At the seam
    s_* = q_{r+1} + q_r − 1 the prefix is s_{r+1}s_r minus its final letter, so
-   E_{s_*} = b+1 for r even and b for r odd; the neighbouring jump is 2, so
+   E_{s_*} = b+1 for r even and b for r odd; the neighboring jump is 2, so
    exactly one of {b, b+1} is a height and u(s,d) = b has the **unique global**
    solution (s_*, sigma) with sigma = (−1)^{r+1}.
 4. Under (i), s_j also begins with s_{r+1}s_r s_r, and the same argument at

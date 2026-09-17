@@ -44,7 +44,7 @@ T-cycle C of period N:
 The twin map is T'(n) = n/2 (n even), (3n - 1)/2 (n odd); its known
 cycles are {1}, {5, 7, 10} and the 17-cycle of period 11 with 7 odd
 steps. Sign receipts against T' are carried at every stage: an
-argument that would also prove the (false) twin analogue is
+argument that would also prove the (false) twin analog is
 rejected.
 
 ## 1. Theorem E: the two charts are one class
@@ -369,7 +369,7 @@ inside it the alphabet argument applies.
 
 Now the forcing. The concatenation laws
 rho(uv) = 3^(K_v) rho(u) + 2^|u| rho(v) and
-Delta-analogues give the exact transport identity
+Delta-analogs give the exact transport identity
 2^|u| rho(vu) = 3^(K_u) rho(uv) + Delta(uv) rho(u), so for any
 m' | Delta, gcd(rho, m') is rotation-invariant (2 and 3 are units
 mod m'). The coprimality law for balanced necklaces

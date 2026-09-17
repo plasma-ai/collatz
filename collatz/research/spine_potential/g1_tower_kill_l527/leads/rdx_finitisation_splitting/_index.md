@@ -1,10 +1,10 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting
 desc: |
-  The SUST finitisation step named exactly: (S) ⟺ (S_tail) ∧ RDX
+  The SUST finitization step named exactly: (S) ⟺ (S_tail) ∧ RDX
   (candidate proof), and word-level RDX is FALSE by the burst–cooldown
   witness w*, an explicit DIV* word meeting every positional corpus
-  law — so a finitisation proof must consume ν(w)-integrality on the
+  law — so a finitization proof must consume ν(w)-integrality on the
   DIV* ∧ ¬H1 class, and RDX-TIF is a second Bernstein–Lagarias slice
   disjoint from TIF*'s. The steering lemma prescribes a realizer digit
   per cycle: enemy words with 2-adically irrational realizers, and the
@@ -47,7 +47,7 @@ Define, per orbit:
 > with `Q > V` are eventually of bounded length.
 
 Then `(S) ⟺ (S_tail) ∧ RDX`, and with the SUST page's candidate
-`(S_tail) ⟺ L527`, **the finitisation step is exactly RDX** and
+`(S_tail) ⟺ L527`, **the finitization step is exactly RDX** and
 `(S) ⟺ L527 ∧ RDX`. Proof sketch: forward, shift the divergent `¬H1`
 orbit to an odd seed `n < 2^B`, take `V` from (S) joined with `V₁`; past
 the DIV\* onset every late `Q > V` run is `(B,V)`-sustainable, so bounded
@@ -60,7 +60,7 @@ inference anywhere; the walk consumes the SUST page's candidate
 `(S_tail) ⟺ L527` bridge and does not promote it.
 
 Consequences: (1) RDX is `¬H1`-class content — the do-not-weaken wall's
-filing discipline binds: any RDX fragment is finitisation/H2-side
+filing discipline binds: any RDX fragment is finitization/H2-side
 material, never L527 progress. (2) The tower's demand machinery (the
 `φ(Q) → ∞` bar, the two-thirds-rate deep hits) is unavailable on RDX's
 class by hypothesis — the dips reset the demand side infinitely often.
@@ -71,7 +71,7 @@ Consistency with the
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|SUST page]]
 as printed, checked clause by clause: its strength sandwich
 `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527` leaves `(S_tail) ⟹ (S)` open, and the
-splitting refines that exact gap as RDX; its finitisation-seam ruling
+splitting refines that exact gap as RDX; its finitization-seam ruling
 requires consuming pd-anchor STRUCTURAL laws (the Q-recursion, R-A,
 financing), which remain available on the `¬H1` class, while what this
 page removes is only the H1-CONDITIONAL demand consequences — structural
@@ -122,7 +122,7 @@ orbit, which nothing here bears on.
 
 ## The upgraded seam ruling (the wall this witness builds)
 
-The SUST page's finitisation-seam ruling ("any proof must consume
+The SUST page's finitization-seam ruling ("any proof must consume
 pd-anchor structure, never sequence combinatorics") is upgraded:
 pd-anchor structure is **necessary but not sufficient**. Scope stated
 carefully (the wording that is warranted): any **universal implication
@@ -136,7 +136,7 @@ infinite word — tape-finiteness itself is such a tail functional; the
 wall constrains law-consuming derivations, not arbitrary functionals.)
 Composed with L600's COROLLARY, the surviving inputs are the infinite
 tail itself, the seed's bitlength consumed structurally through `ν(w)`,
-or the pre-killed archimedean class. **The bar shape: a finitisation
+or the pre-killed archimedean class. **The bar shape: a finitization
 proof must distinguish two words sharing every enumerated positional
 invariant, which only `ν(w)`'s digit tail does — it must consume
 integrality on the DIV\* ∧ ¬H1(episode-unbounded) word class.** The
@@ -162,7 +162,7 @@ sign-site of this whole lead.
 ## The steering lemma: integrality consumed on the enemy class
 
 Everything in this section is DIV\* ∧ ¬H1 class material —
-finitisation-side, never L527 progress (H2 flag). Sign-blind flag
+finitization-side, never L527 progress (H2 flag). Sign-blind flag
 carried honestly: the construction transports verbatim to 3x−1; this is
 lawful because the deliverable is non-integrality of DESIGNED words —
 true in both signs — never a no-divergence conclusion.
@@ -237,13 +237,13 @@ is strength calibration. Dedupe note of record: this is NOT L600's
 THEOREM 1 (which realizes arbitrary words after tape exhaustion — a
 different object with a different quantifier).
 
-## The profile geometry that survives (true fragments, not finitisers)
+## The profile geometry that survives (true fragments, not finitizers)
 
 Exact dip–episode bookkeeping from the record ledger and the depth-supply
 cap (candidate proofs; verified exactly on w\*'s bracketed episodes and on
 a census of 613K+ low-bracketed episode ledgers over exhaustive odd seeds
 `< 2^18` plus 10,000 64-bit terminating seeds, zero failures — shape data
-only, all analysed orbits terminate): a deep episode entry is forced far
+only, all analyzed orbits terminate): a deep episode entry is forced far
 from a dip (entry gap `≥ d₀ + (3d₁ − V)/2`); after a dip the clearance
 rebuilds at most 2 per elapsed clock step (`Q_i ≤ V + 2(e_i − e₀)` — the
 cap's currency is clock); R-A bounds the episode's clock and depth mass;
@@ -285,7 +285,7 @@ TIF\*'s. Bridge obligation, with its cost stated: consuming the BL open
 half imports a full open problem.
 
 **The floor instance, assessed (a pair, replacing the bare instance).**
-The first mandatory consequence of any finitisation proof splits into:
+The first mandatory consequence of any finitization proof splits into:
 
 - **The proved rung**: (S2) steered irrationality — explicit
   enemy-class words with 2-adically irrational realizers, at candidate
@@ -325,7 +325,7 @@ identity; two-gap freedom; S1/S2 — each a page or less of elementary
 integer arithmetic, no imports); the ν-digit census extended past
 20,000 letters; and any progress on the hard cell (a rigid,
 decision-free enemy word with provably non-integer realizer) — which
-would close the finitisation for a witness family and calibrate the
+would close the finitization for a witness family and calibrate the
 integrality methods TIF\* itself needs, against the recorded
 circularity wall.
 
@@ -338,7 +338,7 @@ bank direction; COROLLARY input classes; THEOREM 2 for the finite-window
 face), L601 (tier 0: the tape dictionary, DIV\* positionality, `ν = Φ`),
 and the SUST lead's R-A law and sandwich as candidate proofs (open, tier
 0 — cited, never promoted). (S) is a sufficient condition for L527,
-strictly stronger unless finitised — never a reduction. L527's horn is
+strictly stronger unless finitized — never a reduction. L527's horn is
 the TENDING form; every per-window statement here is H2-flagged. This
 lead BOUNDS NOTHING about integer orbits: it walls a mechanism class and
 names the surviving carrier; the witness is a word whose integral
@@ -347,7 +347,7 @@ realizability is not asserted.
 ## Assessment and dependency exposure
 
 **The lead's main product is a refutation.** The burst–cooldown
-witness `w*` shows that word-level RDX is FALSE, so the finitisation
+witness `w*` shows that word-level RDX is FALSE, so the finitization
 step cannot be closed positionally — any proof must consume
 `ν(w)`-integrality on the `DIV* ∧ ¬H1(episode-unbounded)` word class.
 This changed the assessment of the tape-path map's GAP t2 (the note

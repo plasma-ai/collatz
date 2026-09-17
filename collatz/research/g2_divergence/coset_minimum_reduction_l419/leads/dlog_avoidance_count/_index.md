@@ -89,7 +89,7 @@ the avoidance clause stays the honest residual.
 
 - **DL-DOMAIN (prime supply or composite transfer).** Either prove
   that an infinite wall-relevant subsequence has prime D_k with
-  nontrivial, controlled index, or prove a residue-ring analogue
+  nontrivial, controlled index, or prove a residue-ring analog
   uniform in the actual composite D_k, with CRT factor losses and
   zero divisors explicit in the error term -- merely writing
   p = D_k in the prime display is invalid. The

@@ -21,7 +21,7 @@ band.  This word carries both.
 
 Scope, stated in the artifact so it cannot be lost: this is a WORD-level
 object.  Nothing here asserts Delta | S(W), an integer closing start, or the
-MCLD survivor congruence.  L118(B) (tier 1, read live) realises the word as
+MCLD survivor congruence.  L118(B) (tier 1, read live) realizes the word as
 integer orbit segments and explicitly not as a cycle.  It kills the block-
 law/band route to (TC); it says nothing about L526.
 
@@ -133,7 +133,7 @@ for (s, d), want in [((4, 1), -1), ((3, 1), -1), ((1, 1), +1), ((1, 2), +1)]:
 
 # ---------------------------------------------------------------------------
 # 2.  The closed form for W = E^N G^p R^q, verified against the LITERAL carry
-#     sum on a grid of small analogues before it is used at the corner.
+#     sum on a grid of small analogs before it is used at the corner.
 #
 #     Composing the three affine phases (fixed points -u, 1, v):
 #         S(W)/3^K = u(1 - a^-N) + (1 - gamma) theta beta + (1 - beta) v theta

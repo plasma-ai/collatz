@@ -6,7 +6,7 @@ Runs all four engines and exits 0 only if all do:
 * `dilation_wall.py` -- the corrected ladder, the exact corner factor-mismatch
   certificate (max overlap 67 of 91, at least 24 unmatched per side, 176
   candidate dilations, 887,166 extra-congruence rows excluded), the 15-cell
-  analogue battery, the inhabited twins, and the four mandatory
+  analog battery, the inhabited twins, and the four mandatory
   verdict-flipping controls;
 * `weight_wall.py` -- the weight-agnostic enlargement: both carry bit-splits and
   the 2-3 shuffle relation for arbitrary weights, the m=5 cousin-rig

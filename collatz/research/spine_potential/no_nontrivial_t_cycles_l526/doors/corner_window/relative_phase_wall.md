@@ -216,7 +216,7 @@ translates \(C_m+t\) that straddle \(0\) are exactly
 \(t\in[\Delta-\max C_m,\Delta)\), so an instrument entitled to assume "my
 target does not wrap" is not phase-blind, and §1's hit-phase witness is
 not controlled to lie outside that window. The crack is structural, not
-an artefact of one partition: \(|C_m|\le2^{A_m}<2^{A_m+(\log_23-1)K_m}\),
+an artifact of one partition: \(|C_m|\le2^{A_m}<2^{A_m+(\log_23-1)K_m}\),
 so the guaranteed size of \(\mathcal T\) from one source point never
 exceeds the wrapping window at any cell — the canonical 92-block
 partition of §2 does **not** close it.

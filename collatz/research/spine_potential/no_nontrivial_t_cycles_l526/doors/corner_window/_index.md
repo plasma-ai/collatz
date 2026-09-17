@@ -53,7 +53,7 @@ filed at the rung its artifacts support.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]]: Program page for route (ii)'s surviving obligation. The
 completion-side clause of universal_crossing_collision is false as
-posed (an occupied fibre forces C >= L/M), and the corner's dense
+posed (an occupied fiber forces C >= L/M), and the corner's dense
 regime has measure 2^-2.4e20. Wherever the exact per-prefix
 criterion holds, the carry map is injective mod the actual lcm, the
 completion count is 0/1, and the whole obligation is one
@@ -234,7 +234,7 @@ structural kill of a named wall, never a cost reduction.
 (3) THE FIXED-CONDUCTOR RESIDUE CERTIFICATE IS DOMINATED AT EVERY DEPTH. The
 class-level demand any prime p | Delta forces is x-free
 (b_A - S = Delta identically, so closure gives S == b_A == 0
-mod d for every divisor d | Delta, x cancelling exactly), so its
+mod d for every divisor d | Delta, x canceling exactly), so its
 whole power is counting against the admissible completion set --
 and the counting fails at every depth: p = 17218217 ~ 2^24.04 is
 the ONLY prime factor of Delta below 2e8 with v_p(Delta) = 1
@@ -285,7 +285,7 @@ is the exponential-congruence reformulation (the
 lead]]). Rungs: Lemma C and Lemma D's attractor statement are
 candidate proofs; the exact-rational attractor covering survived the
 source page's recorded independent verification, which refuted the
-finite-family error bound. The analogue-cell saturation and corner
+finite-family error bound. The analog-cell saturation and corner
 separation data are computational evidence, corroboration only.
 
 FOURTH AMENDMENT (the counting route above m = 92 measured out at the

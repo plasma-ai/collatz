@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 destination (default `output/report.json` beside itself), and exits nonzero
 when a registered finite check fails. It checks `1<=k<=64`, exact
 first-anchor deficits on `D in {1,2,3}`, `g in {1,2,3,5}` and
-`4<=m<=12`, rebuilding the exact affine carry `C_t` rather than relabelling
+`4<=m<=12`, rebuilding the exact affine carry `C_t` rather than relabeling
 the carry-free proxy, and one rebuilt mutation. The finite grid supports but
 does not prove the asymptotic statement.
 

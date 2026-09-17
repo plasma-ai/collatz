@@ -51,11 +51,11 @@ divides both conductors only if `p | N(U)`.
 `2^n x_μ = 3^f x_ν + S(U)` mod `g` gives `−2^n ≡ −3^f + S(U)`, i.e. `g | N(U)`. ∎
 
 `N(U)` is the image of `−1` under the block map `y ↦ (3^fy + S(U))/2^n`, up to the
-normalisation `x_μ + 1 = N(U)/2^n`: conductor sharing says exactly that the block
+normalization `x_μ + 1 = N(U)/2^n`: conductor sharing says exactly that the block
 map moves `−1` by a multiple of the shared modulus. The `+1` is the whole source
 of the constraint; the twin sign `3x−1` replaces `N(U)` by `S(U) − 2^n + 3^f`.
 
-**Specialisation.** For adjacent crossings `U = 1^s0^d`: `S(U) = 3^s − 2^s`,
+**Specialization.** For adjacent crossings `U = 1^s0^d`: `S(U) = 3^s − 2^s`,
 `N(U) = 2^s(2^d − 1)`, odd part `2^d − 1` — the recorded adjacent collision bound,
 recovered as one case.
 
@@ -67,8 +67,8 @@ recovered as one case.
 2. if `z ≥ 1`, `2^n − 2^f ≤ N(U) < 2^z3^f + 2^n`;
 3. hence between distinct crossings `log_2 gcd(u_ν,u_μ) < 1.585·n + 1`.
 
-*Proof.* `S(U)` is minimised over words with `f` ones in `n` slots by the ones at
-`0..f−1`, giving `3^f − 2^f`, and maximised by the ones at the top, giving
+*Proof.* `S(U)` is minimized over words with `f` ones in `n` slots by the ones at
+`0..f−1`, giving `3^f − 2^f`, and maximized by the ones at the top, giving
 `2^z(3^f − 2^f)`. So `N(U) ≥ 2^n − 2^f`, zero only when `n = f`, where the
 all-ones word attains it; and `N(U) < 2^z3^f + 2^n ≤ 2^{1.585n+1}`. ∎
 
@@ -79,7 +79,7 @@ to carry it,** `n > (log_2 p − 1)/1.585`.
 ## N3 — conductor floor trade
 
 *Rung: candidate proof, conditional on the window floor.* With every element of a
-hypothesised corner cycle exceeding the tracked floor `t_0` (cited),
+hypothesized corner cycle exceeding the tracked floor `t_0` (cited),
 `u_ν > t_0/2^{s_ν}`; and because the word's ones are partitioned by its maximal
 runs, whose lengths are exactly `s_ν = v_2(x_ν+1)`, one has `Σ_ν s_ν = K` and
 therefore, for every `S ≥ 1`,
@@ -114,9 +114,9 @@ sub-blocks of the word.
   `#{V : S(V) ≡ t (mod L)} ≤ C·binom(a,k)/L` — **false as posed, walled on the
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]]
   page (W): `Σ_t N_L(t)^2 ≥ Σ_t N_L(t) = M` and `max_t N_L(t) ≥ 1`, so an
-  occupied fibre forces `C ≥ L/M`, and the repair by an `ord_L(2)` hypothesis
+  occupied fiber forces `C ≥ L/M`, and the repair by an `ord_L(2)` hypothesis
   fails on an explicit injective Mersenne family.** Saturation (the companion
-  page's Result 2) gives non-emptiness of this fibre below its bar — but that
+  page's Result 2) gives non-emptiness of this fiber below its bar — but that
   bar is `min{k−b, a−k−5b}+1 ≈ 1.2e20` (≈67 bits) and the actual conductor
   lcms are already 71–73 bits at the first crossing, so it does not reach the
   moduli this clause consumes. **Above
@@ -182,7 +182,7 @@ satisfies
 measured as `log_2 c̄ − log_2 r + 2.5` over `r = 10 … 10^5` for random 30-bit and
 70-bit conductors (two independent implementations agree; see Evidence), with
 actual crossing conductors running a further ≈ 1–1.6 bits *below* the random
-populations (less waste — favourable). **The yield of this instrument degrades
+populations (less waste — favorable). **The yield of this instrument degrades
 like `log_2 r`.**
 
 (iv) *Corner estimate.* With `log_2 c̄ ≈ log_2 t_0 − λ = 73.25 − λ` from N3, the
@@ -191,7 +191,7 @@ yield is `(73.25 − λ) − log_2 r + 2.5` bits per crossing against the `5.52`
 partition; `log_2 H = 66.70`), and the corner's own statistics give `λ ≈ 2`,
 i.e. `r ≈ K/2` (`log_2 = 66.48`). At `λ = 2` the yield is `≈ 7.05–7.27` bits per
 crossing — heuristically sufficient across the whole range, but with a margin of
-only **≈ 1.5–1.8 bits per crossing** (`≈ 1.9` on the most favourable constants).
+only **≈ 1.5–1.8 bits per crossing** (`≈ 1.9` on the most favorable constants).
 Two sensitivities, on the record: (a) the margin is consumed by `log_2 r`, so the
 mechanism is tightest at the top of the crossing range — with the measured
 `+2.5` constant the crossover sits at `log_2 r ≈ 68.4`, above the corner's own
@@ -263,7 +263,7 @@ whose `j = 0` term is `|{W}|·E_x[1/L_r(x)]` (the moment estimated in N7) and wh
 `j ≠ 0` terms are twisted carry sums with an exact transfer-operator form (state:
 partial carry mod `L` and ones used). **The decay obligation is exactly a
 main-term moment bound plus a bound on the `j ≠ 0` sum — but at the corner
-that second half is not a spectral gap.** At any start whose fibre is
+that second half is not a spectral gap.** At any start whose fiber is
 occupied, `|Σ_{j≠0} ζ^{−jt} Ŝ_L(j)| ≥ L − M`, so the `j ≠ 0` part exceeds the
 `j = 0` part `Ŝ_L(0) = M` by the factor `L/M − 1`; under the `L'_r ≥ 46^r`
 scale that is `≥ 2^{2.3957e20}` at `r = ⌊K/2⌋`. No estimate uniform in `x` can
@@ -316,8 +316,8 @@ full current primary-source audit remains the open act.
 library/_index.md only, exit 0 required. N1 on 1,309,404 real crossing pairs (400 random
 odd starts × 160 steps), of which 557,053 share a nontrivial odd factor (largest
 2,006,693,546,589; widest sharing gap 159 letters, so non-adjacent recycling is
-exercised, not hypothesised); N2's vanishing case, size bounds and `log_2 gcd`
-bound on the same pairs; N2's adjacent specialisation; N3's run-length identity
+exercised, not hypothesized); N2's vanishing case, size bounds and `log_2 gcd`
+bound on the same pairs; N2's adjacent specialization; N3's run-length identity
 `Σ s_ν = K` with `s_ν = v_2(x_ν+1)` over 300 real trajectories, and the exception
 count; N4 on 3,000 random conductor vectors. Two controls, each of which must
 flip a check: `main.py defect` (wrong sign on `3^f`) and `main.py n4` (doubled

@@ -48,7 +48,7 @@ positive density (~0.35).
 
 **Consequence.** No conjunction of the FLOOR-side density/average laws
 with H2 read as a COUNTING hypothesis can prove PF-H2-minus: the entire
-conjunction is realised by a word. In particular the
+conjunction is realized by a word. In particular the
 "upgrade H2 to positive density" repair is dead in advance — the
 witness already has positive density. Any proof of the residual must
 consume the individual cells' exact arithmetic (one fixed integer at
@@ -112,7 +112,7 @@ fence is not one lucky word, so
 Behind it sits the Terras parity-vector bijection (residues mod 2^N to
 length-N words — the cylinder congruence,
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) terrain):
-each integer n <= B realises exactly ONE length-N word, so word-level
+each integer n <= B realizes exactly ONE length-N word, so word-level
 enemies are exponentially abundant while small realizers are linearly
 scarce — and "n's word satisfies the post-FLOOR laws for every N" IS
 the negation of PF-H2-minus, so no counting over word space, however
@@ -246,7 +246,7 @@ class, not a sharper bound at fixed data — the shape any
 least-representative / S-unit import must have (the scope of the
 cross-horn map's entry 9, sharpened). No-free-lunch, so nobody need
 re-walk it: the
-height-minimising extension of a word prefix follows the actual orbit
+height-minimizing extension of a word prefix follows the actual orbit
 of the current least representative, so a bounded-height word is
 eventually a fixed integer's orbit word — and that restatement is
 PF-H2-minus itself.

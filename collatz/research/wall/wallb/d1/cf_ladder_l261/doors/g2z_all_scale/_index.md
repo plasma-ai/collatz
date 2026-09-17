@@ -48,7 +48,7 @@ cell fires at every value scale B ≤ B_safe = ⌊log2(q'(2^{h'−2}−2q)−1)�
 
 - **(R-a) RUNG AVAILABILITY — DISSOLVED, not proved.** Its recorded
   sufficient form h' ≥ max(h + b0 + 6 − ⌊log2 q'⌋, 2h − q + 6) is an
-  artefact of the shorter window h'−2; at L583's window h+h'−2 the
+  artifact of the shorter window h'−2; at L583's window h+h'−2 the
   requirement collapses to h' ≥ max(B+2, 8), which the ladder serves
   unconditionally (successor numerators are unbounded). No CF-growth
   hypothesis and no certified-ladder extension is needed.

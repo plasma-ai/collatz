@@ -4,7 +4,7 @@ desc: |
   Open door: raise the floor exponent by consuming sharper
   root-uniform predecessor floors through the same mod-3 bridge --
   the bridge is floor-agnostic, so every new ladder rung lands an
-  L81-analogue by a two-line consumption. First materialized rung:
+  L81-analog by a two-line consumption. First materialized rung:
   L104 at theta = 27/64.
 tags: []
 sources: []
@@ -36,7 +36,7 @@ predecessor-floor ladder (deeper class systems over
 [[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40]]'s
 tree machinery; the 27/64 rung is
 [[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]], the
-sharpened floor L104 consumes) each land an L104-analogue the same
+sharpened floor L104 consumes) each land an L104-analog the same
 way.
 
 What this door does NOT do: no ladder rung with theta < 1 closes the distance to

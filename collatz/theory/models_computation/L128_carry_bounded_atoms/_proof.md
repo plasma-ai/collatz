@@ -146,7 +146,7 @@ page ever consumed the one-sided form.
 r-side path keeps two-sided margin M_0 has length >
 log_{m/2}(M_0 / delta): deep separations are forced to be long.
 This is the quantitative reason the effective-endpoint tables need
-depth to grow, and the W^(C)-analogue of the depth bound in the
+depth to grow, and the W^(C)-analog of the depth bound in the
 Terras coding wall (L69), with (m/2)^t in place of mod-2^j
 congruence.
 

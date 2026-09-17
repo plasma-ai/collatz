@@ -30,7 +30,7 @@ floor(W/2^h) window representatives, W = X* - t_0 - 1.
 Lower bound on the price at horizon h:
     price(h) >= max( classes(h) , s * classes(h) * floor(W/2^h) )
 (the DP must at least visit each surviving class; and each surviving window
-integer must still be resolved individually at s odd steps).  Minimising over h
+integer must still be resolved individually at s odd steps).  Minimizing over h
 gives the rigorous floor.
 """
 from __future__ import annotations

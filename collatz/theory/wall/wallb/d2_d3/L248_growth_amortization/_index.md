@@ -69,7 +69,7 @@ statement: |
   (n0, r), taking s_1 >= H/(1-c)^r with
   H = max(m, ceil(log2 n0), 1) keeps the r validity points and
   endpoint at exponents at least H (no landing
-  analysis, no F-a analogue); both ends are powers of 2, and
+  analysis, no F-a analog); both ends are powers of 2, and
   2^s == 0 mod 2^m for s >= m, so at m <= 4 the gamma difference
   is EXACTLY 0: r*delta <= C with r unbounded — at C = 0 no
   delta > 0 exists at all (general m: r*delta <= osc(gamma) + C).
@@ -218,7 +218,7 @@ growing-window charge.
 - **F-a inheritance.** The c = 1 kill assumes L247's H_Fa and inherits
   its margin-event/z-ladder obligation verbatim; every quantitative ceiling on
   the committed chains (r <= 16) is unconditional. The c < 1
-  power-of-2 kill has NO F-a analogue — the chain family is
+  power-of-2 kill has NO F-a analog — the chain family is
   explicit, with no landing analysis.
 - **c > 1.** A transfer of the vacuity verdict (L200, sibling row
   cited in prose), not a kill proved here; recorded so the

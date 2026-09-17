@@ -105,7 +105,7 @@ leg-A exact zero -- an exactly on-lattice offset -- and such a table
 is excluded. This re-execution computes every digit by a single
 exact integer route (no floats, no intervals), so the cross-leg
 agreement clause -- a guard against the interval leg's undecidable
-floors -- has no analogue to enforce; the surviving content of the
+floors -- has no analog to enforce; the surviving content of the
 frozen rule is its exclusion, and the surrogate applied here is: a
 table is admissible iff its offset is not exactly on-lattice. The
 substitution is faithful because a leg-B partial arose only at the

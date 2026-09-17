@@ -220,13 +220,13 @@ before any attack on the conjuncts begins.
 ## Binding design constraint 1 — the consolidation frame
 
 Carried as a frame only; no proof imported. The frame: 2 is the only prime
-whose fibre-split leaves a single consolidable room — even moduli are the
+whose fiber-split leaves a single consolidable room — even moduli are the
 unique consolidation license; every odd prime forces divided,
 non-transferable budgets. Mapped onto `Delta = 2^A - 3^K`: the even-modulus
 side of every rung lives in one tower — the cylinders `Z/2^{A_j}` form a
 single inverse system inside `Z_2` — while the odd side's conductors `D_j`
 are pairwise unrelated odd moduli forming no inverse system, so each
-reading `r_j mod D_j` is a per-fibre budget consumed at its own rung only.
+reading `r_j mod D_j` is a per-fiber budget consumed at its own rung only.
 Nothing in the statement or in either direction's obligations ever
 transfers data between distinct odd conductors.
 
@@ -260,13 +260,13 @@ depth-`D` window's completion demand consolidates into one even-modulus
 room with zero odd part — and N2's toll index `2^{g_i + d_{i+1}}` pins the
 same pure-2 index a second, independent time: the frame's signature
 prediction for the even side, confirmed. The odd-side prediction —
-per-fibre, non-transferable budgets — is confirmed three ways in-corpus: no
+per-fiber, non-transferable budgets — is confirmed three ways in-corpus: no
 function of any fixed finite family of readings decides DIV* or H1 (the
 finite-reading impossibility theorem); the H1 depth is not a class function
 of the odd-conductor coset (five-conductor witnesses
 `(13, 1), (5, 1), (7, 1), (11, 3), (25, 9)`); and the would-be odd-side
 consolidation license — L568's bidirectional inventory — is refuted as
-stated, with a defect record identifying exactly the per-fibre lift-and-anchor
+stated, with a defect record identifying exactly the per-fiber lift-and-anchor
 haulage. Fence (ii) of
 [[research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography]]
 is respected by construction: consolidation is spent only on coordinate

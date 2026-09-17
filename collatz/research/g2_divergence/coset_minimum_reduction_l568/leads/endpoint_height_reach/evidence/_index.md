@@ -46,7 +46,7 @@ exit-determining.
   collar as one interval per height; the reach tables at both rungs; the
   lift/height incomparability witnesses; the forced/free dichotomy across
   all 73 carry classes with the full Boolean lattice on the 13 free
-  closers realised; the phase-by-phase zone census (356 of 1705 phases
+  closers realized; the phase-by-phase zone census (356 of 1705 phases
   wholly Zone II at the rung's own scale); and the
   read-set/windowed-minimum identity in the correct boundary form --
   readable closers are the v-bad states among `B_v..B_l`, nonemptiness is

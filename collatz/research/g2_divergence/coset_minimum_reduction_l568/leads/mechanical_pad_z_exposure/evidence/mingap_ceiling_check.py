@@ -10,7 +10,7 @@ Proof: x_j = A(j) x_r P(j) >= 1 gives A(j) >= 1/(x_r P(j)) >= 1/(x_r P(N)) since
 P is nondecreasing; hence A(N)/min_j A(j) <= A(N) x_r P(N) = x_N.
 
 CONSEQUENCE.  On a divergent germ the door's F-B row bounds x_N = O(x_r p^{1/9})
-at W-tame times (L326's global cap through the exact factorisation), so the
+at W-tame times (L326's global cap through the exact factorization), so the
 MIN-GAP ratio -- recorded at the windowed_minimum_bound door as a well-posed
 open question with only a numerical probe ("running max grows on every tested
 seed") -- can diverge no faster than p^{1/9}.  Any MIN-GAP mechanism asserting

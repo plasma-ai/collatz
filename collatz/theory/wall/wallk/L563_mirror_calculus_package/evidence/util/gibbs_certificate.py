@@ -160,7 +160,7 @@ def partition_float(theta: float, lam: float) -> float:
 
 
 def best_lambda(theta: float) -> tuple[float, float]:
-    """Ternary-search the minimising lambda and return ``(lambda, Z)``."""
+    """Ternary-search the minimizing lambda and return ``(lambda, Z)``."""
 
     low, high = 0.0, 40.0
     for _ in range(300):

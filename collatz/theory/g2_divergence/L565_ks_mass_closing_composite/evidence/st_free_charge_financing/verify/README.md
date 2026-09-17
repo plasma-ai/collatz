@@ -61,7 +61,7 @@ Each group's `README` page carries its lot's verdict detail and rerun recipe.
 - **(d)** — the frozen numerical core survives the disjoint sampled recount:
   the filters are vacuous at the checked levels and the display violations are
   real. The lot falls on a clean-rerun command that necessarily fails, on
-  falsely characterising two shared-core programs as independent, on an
+  falsely characterizing two shared-core programs as independent, on an
   unqualified non-exact halving trend, on extending finite data to feasibility
   consequences, and on consuming tier-0 L341.
 

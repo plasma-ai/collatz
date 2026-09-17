@@ -37,5 +37,5 @@ Exact integer and F_p polynomial arithmetic throughout (Sylvester
 determinants, finite-field gcds). Nondegenerate controls give
 Res = 7, 37, 8149 at d = 6, 18, 28 with the divisibility law exact at
 every prime through 97; the witness R_6 = (T-1)(T^3+1) and its
-d = 18, 28 analogues realize the resultant-zero degenerate branch. The
+d = 18, 28 analogs realize the resultant-zero degenerate branch. The
 captured output is `assets/resultant_cells.json`.

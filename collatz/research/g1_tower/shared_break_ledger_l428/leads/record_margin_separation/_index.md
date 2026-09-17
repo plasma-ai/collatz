@@ -116,7 +116,7 @@ recursion in the hop data `(d', g)`. Both statements, with their arguments and a
 runnable check, are filed as
 [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|L527's
 anchor_clearance_reduction route]]; this lead does not restate them. So the
-programme this claim names survives intact — its equivalence statement needs
+program this claim names survives intact — its equivalence statement needs
 replacing, not abandoning, and the named missing object (the divergent-side
 demand rate law) is untouched either way.
 

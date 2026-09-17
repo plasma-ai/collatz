@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/evidence
 desc: |
-  Machine evidence for the full-fibre lead: exact set equality
+  Machine evidence for the full-fiber lead: exact set equality
   C_n = S_n on a declared conductor grid, the conductor-free order
   statistics at every rank, the counting identity, the pinned
   positions of the value 5, and the exact best-window table B(n,L)

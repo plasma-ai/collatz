@@ -1124,7 +1124,7 @@ lead, composed with post-tape universality's THEOREM 2). Branch (ii) yields
 the SUST instrument
 ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]]):
 SUFFICIENT, NOT equivalent — the strength sandwich prices it strictly
-between L529 and L527, and the finitisation step is its entire open
+between L529 and L527, and the finitization step is its entire open
 content. The named missing object therefore stands unchanged: a
 sign-bearing global anti-saturation/prepayment theorem, not finite seed
 cardinality.
@@ -1236,7 +1236,7 @@ of record is filed on
   asserting INJ on H1 windows would be circular. The missing map from
   clearance to either bank IS the demand-rate law, not a corollary of the
   algebra.
-- **(S) read as a reduction — dead unless the finitisation is
+- **(S) read as a reduction — dead unless the finitization is
   supplied.** Walling brick: the strength sandwich
   `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527` plus the dual H2-overlap witness (an
   abstract sequence; its realizability as an orbit is a prose judgment and
@@ -1258,9 +1258,9 @@ The door-relevant conclusion is a wall on an instrument class, not a step
 toward L527.**
 
 A rational germ `G_{a,b}(x) = 4bx + a` (`b` odd, `v2(a) ≥ 2`) has
-**centre** `ξ = −a/(4b) ∈ Z₂` and **resolution**
+**center** `ξ = −a/(4b) ∈ Z₂` and **resolution**
 `ρ = v2(ξ + 1) = v2(a − 4b) − 2`. Since the checkpoint depth `v2(x+1)` is
-2-adic distance to `−1`, the resolution is how deeply the centre agrees
+2-adic distance to `−1`, the resolution is how deeply the center agrees
 with `−1`. From the recorded distance identity
 `v2(4bx + a) = 2 + v2(x − ξ)`
 ([[theory/wall/wallb/connector/L331_prepayment_ledger/_index|L331]]'s mechanism
@@ -1269,7 +1269,7 @@ behind COROLLARY TG) and the valuation-of-a-difference law:
 - **TRICHOTOMY.** For an integer `x` of checkpoint depth `d`:
   `v2(G(x)) = 2 + d` if `d < ρ`; `= 2 + ρ` if `d > ρ`; `≥ 3 + ρ` and
   otherwise unconstrained if `d = ρ`. So a germ read is the checkpoint
-  depth **truncated at the centre's resolution**, except on the knife
+  depth **truncated at the center's resolution**, except on the knife
   edge `d = ρ`.
 - **SINGLE-GERM BLINDNESS ON THE PD STREAM.** Under H1, instantiating the
   depth bound at `V = ρ` gives an index past which every pd time has
@@ -1283,9 +1283,9 @@ behind COROLLARY TG) and the valuation-of-a-difference law:
   `v2(G(x)) = 2 + v2(x+1)` identically — the germ IS the ordinary
   checkpoint depth plus 2. Every other fixed germ is capped at `2 + ρ`
   past depth `ρ`. At a depth-`d` anchor the best read available from any
-  centre of resolution `≠ d` is `2 + d`, the ordinary depth itself — so
+  center of resolution `≠ d` is `2 + d`, the ordinary depth itself — so
   an infinite fixed menu gains nothing off the knife edge `d = ρ`; ON the
-  knife edge a centre agreeing with the anchor beyond its own resolution
+  knife edge a center agreeing with the anchor beyond its own resolution
   reads strictly deeper than `2 + d` (constructed witnesses ride the
   evidence battery on the
   [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability
@@ -1322,12 +1322,12 @@ corridor/cycle-core object.)
   stream).
 - Any "phase-matched countdown transferred verbatim from the corridor to
   the pd-anchor stream" — dead. Brick, theorem: the phase-transport law
-  (the one-hop carry vanishes only under transport of the centre), so the
+  (the one-hop carry vanishes only under transport of the center), so the
   countdown is a full-period matched-phase law, not a same-fixed-germ law
   at intermediate anchors.
 
 **Scope, loud.** This walls FIXED menus. It does not exclude an
-orbit-adaptive centre rule, and it prices that route exactly: the centre
+orbit-adaptive center rule, and it prices that route exactly: the center
 must sit on the moving knife edge `v2(ξ_k + 1) = d_k`, so the read
 becomes `2 + v2(x_k − ξ_k)` — a 2-adic Diophantine-approximation demand
 on the actual orbit, not a germ menu. The shape is
@@ -1344,8 +1344,8 @@ rational shifts can be scrapped on **resolution** grounds before the
 affine-covariance battery is run — a cheaper first filter, and the
 binding one.
 
-**Reopening condition.** A theorem selecting centres along the actual
-positive pd-anchor stream with the centre held on the moving knife edge
+**Reopening condition.** A theorem selecting centers along the actual
+positive pd-anchor stream with the center held on the moving knife edge
 — the exact price is `v2(ξ_k + 1) = d_k` at each anchor, whereafter the
 read is the Diophantine demand `2 + v2(x_k − ξ_k)`. Breaking odd-affine
 covariance is NOT the binding constraint — resolution is.
@@ -1369,7 +1369,7 @@ to a bounded additive error, so it is not new. This filter is strictly
 cheaper than, and prior to, the affine-covariance battery.
 
 **Scope, loud.** Fixed polynomial observables over `Z₂` only. Not
-covered: orbit-adaptive centres, observables reading several orbit points
+covered: orbit-adaptive centers, observables reading several orbit points
 jointly (the clearance is one — the classification constrains its
 summands), non-polynomial 2-adic functions (the finiteness of `M` needs
 finitely many roots), and anything archimedean. Nothing here bears on
@@ -1391,7 +1391,7 @@ member of the same two-parameter family, coordinates `(α, βμ)`. **The
 corpus's `(24, 15)` and `(24, 5)` choices exhaust this class up to the
 two exponents and a bounded factor.** A candidate needing a second
 funding channel must leave the class in one of exactly three named ways:
-an orbit-adaptive centre (the knife edge above); a non-polynomial 2-adic
+an orbit-adaptive center (the knife edge above); a non-polynomial 2-adic
 read (the classification's compactness step needs finitely many roots);
 or a sequence-level functional of the depth stream rather than a point
 observable.
@@ -1599,7 +1599,7 @@ below, this closes the `J > 0` coset-cost injection site (the successor
 re-aim recorded on
 [[research/spine_potential/g1_tower_kill_l527/leads/anchor_chain_drop_forcing/_index|the
 anchor-chain lead]], its §3, aimed at this door's bar): route (i) of the
-C2–C6 escape map (orbit-adaptive centres reading the same cylinder) dies
+C2–C6 escape map (orbit-adaptive centers reading the same cylinder) dies
 here; route (iii)'s one C6-clean currency (first-occurrence prime
 support) is priced slack in the companion record.
 
@@ -2064,7 +2064,7 @@ computable in general — see the horizon clause below). Hence
 coordinates there is exactly ONE degree of freedom, the seed. Every
 forced-window condition is a condition on that one parameter, and
 consecutive conditions are nested refinements, in all three coordinate
-systems (centres, least residues, hit quotients). Even the pd-gap free
+systems (centers, least residues, hit quotients). Even the pd-gap free
 zone (the score telescope: every gap anchor `s` has
 `2(t_{i+1} − s) < 3(L_{i+1} − 1)`; verified at all 72,630 full-stream
 boundary pairs — at depth-zero successors vacuously, their gaps are
@@ -2161,7 +2161,7 @@ the cylinder identity.
   `δ = 5105`: the ceiling clears at `m = 7`, and by `m = 9` the
   residue returns `K = 20,357`, `ρ = 20,356 = K − 1`, score
   `+15,251`) — and proves nothing about existence. If `w` IS realized
-  by `M` then `H_i` is a finite integer and `r_i^{(m)}` stabilises at
+  by `M` then `H_i` is a finite integer and `r_i^{(m)}` stabilizes at
   `H_i` once `K > log₂H_i`; hence `sup_m ρ_i^{(m)} = ∞` at fixed `i`
   is EQUIVALENT to `H_i ∉ Z_{≥0}` — the conclusion itself. Saturation
   at large `K` is the *signature* of non-realizability, never a

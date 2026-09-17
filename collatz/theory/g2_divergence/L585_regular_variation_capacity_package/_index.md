@@ -93,7 +93,7 @@ there ([[library/bingham_goldie_teugels_regular_variation/_index|card]];
 publisher preview).  Cautions recorded on the card: the "lower direction" of
 Theorem 1.5.6(i) used in clause 2a is a consequence of the printed two-sided
 ratio bound (y = X fixed), not a printed clause; both theorems are printed
-for positive measurable functions of a real variable on a neighbourhood of
+for positive measurable functions of a real variable on a neighborhood of
 infinity, and the step to the integer weight w(x) = x^{-rho} L(x)
 (interpolation, or the sequence theory of § 1.9, not held) is not stated on
 this page or its reports; and the preview read is the 1989 paperback's 2001

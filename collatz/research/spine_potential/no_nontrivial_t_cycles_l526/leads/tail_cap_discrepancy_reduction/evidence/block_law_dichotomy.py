@@ -5,7 +5,7 @@ The mathematical proof is in block_law_dichotomy.md.  This driver:
   * pins the s,d convention to the filed MCLD/L118/L620 bytes;
   * re-derives the two affine macros with Fraction arithmetic;
   * checks the exact limiting carry-band margin;
-  * checks three explicit upper-approximation analogue cells;
+  * checks three explicit upper-approximation analog cells;
   * checks the compressed actual-corner block schedule.
 
 It takes its JSON destination through --output, defaulting beside itself.

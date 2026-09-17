@@ -2,7 +2,7 @@
 name: library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces
 title: "de Weger: Theorems 5.1, 5.5, 6.1 and 6.2"
 desc: |
-  Labelled S-integer bounds and census statements from CWI Tract 65,
+  Labeled S-integer bounds and census statements from CWI Tract 65,
   with prime sets, exponent conventions, table scope, dependencies and
   a comparison with the L579 citation; missing source clauses remain explicit.
 tags: []
@@ -21,7 +21,7 @@ It has 216 physical file pages. Printed pages 1–103 correspond to file pages
 8–110, printed 106–203 to file 111–208, and printed 205–212 to file 209–216.
 Printed 104–105 and 204 are absent. Page references below name both systems.
 
-**Reading standing.** The four labelled statements, their local domain and
+**Reading standing.** The four labeled statements, their local domain and
 exponent definitions, and the table headers below were read and compared with
 the page images. This is author statement reading, not proof verification or
 an independent examination. The numerical example at the missing end of
@@ -142,7 +142,7 @@ for an inspected $C_2<X_0$ display.
 **Location:** Section 5.4, printed 107 / file 112. The six primes are those
 specified immediately before it on printed 106. Writing the dummy exponents
 in the definition of $S$ as $a_i$, to distinguish them from the signed
-coordinates introduced below, the labelled statement is:
+coordinates introduced below, the labeled statement is:
 
 **Theorem 5.5.** The diophantine inequality
 
@@ -428,7 +428,7 @@ quoted fragment below is evaluated only as a source-use clause.
 | “Thm 5.1: $C_2<1.35\cdot10^{36}$” | Theorem 5.1's general formula and $X<C_2$ are present. Printed 108 quotes $X<X_0=1.35\cdot10^{36}$ from the missing end-of-5.2 example. | Literal $C_2<X_0$ display unresolved in this scan. Retain the readable starting-bound quotation with this gap. |
 | “for $\{2,\ldots,13\}$, $\delta=1/2$” | Printed 106 specifies exactly $\{2,3,5,7,11,13\}$, the first six primes, for the Chapter 5 example; $x,y>0$, $(x,y)=1$, strict (5.1). | Spell out the six primes; do not read the ellipsis as all integers or an arbitrary prime set. |
 | “the finished censuses” | Theorems 5.5 and 6.2 assert exact totals for their distinct objects. Theorems 5.1 and 6.1 supply upper bounds. | Separate census assertions from numerical bounds; none is independently verified here. |
-| “Thm 5.5's exactly 605 solutions” | Exactly the coprime ordered pairs in the displayed six-prime $S\times S$ with $0<x-y<\sqrt y$. | Matches the labelled theorem's complete-count assertion, including domain and strict inequality. |
+| “Thm 5.5's exactly 605 solutions” | Exactly the coprime ordered pairs in the displayed six-prime $S\times S$ with $0<x-y<\sqrt y$. | Matches the labeled theorem's complete-count assertion, including domain and strict inequality. |
 | “in coprime $\{2,\ldots,13\}$-integers” | Positive integers with nonnegative prime exponents; $(x,y)=1$; $S$ includes 1. | Coprimality is essential to the count and to identifying absolute signed valuations with product valuations. |
 | “reduced box $\vert ord_2\vert \le42, \vert ord_3\vert \le27$” | First two coordinates of (5.17): $\vert \operatorname{ord}_2(x/y)\vert \le42$, $\vert \operatorname{ord}_3(x/y)\vert \le27$; four further bounds are 18, 15, 12, 11. | Supported as a source-reported necessary search box, not by the theorem's 571-solution presentation box and not as a sufficient condition for being a solution. |
 | “Thm 6.1 ($C_8<5.60\cdot10^{27}$)” | Printed 118's example is the **six-prime** set, with normalized $x+y=z$; Theorem 6.1 bounds $m(xyz)$. The $\{2,3,5\}$ example has $3.98\cdot10^{17}$. | Match the constant to its prime set and exponent-size parameter. The numerical quotation is read; its calculation is not checked. |

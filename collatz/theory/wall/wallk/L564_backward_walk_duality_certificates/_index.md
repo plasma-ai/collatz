@@ -50,7 +50,7 @@ statement: |
       122112112112211112221211212211112122112121212212111122
       has rep_{3^54}(gamma_w) = 971546410 < 10^9.
 
-  (5) MINIMA. The least positive odd representative, minimised over
+  (5) MINIMA. The least positive odd representative, minimized over
       off-stem w in {1,2}^tau, is tabulated exactly with a word witness
       for every 2 <= tau <= 53 (evidence output; at tau = 1 the two
       stems exhaust {1,2}^1, so no off-stem word exists). Restricting further to

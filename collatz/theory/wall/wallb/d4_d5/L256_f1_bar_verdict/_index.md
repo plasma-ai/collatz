@@ -199,7 +199,7 @@ T-window evaluator is cross-checked against the canonical window
 evaluator maintained in L167's evidence (runtime import from its
 committed home — cited, never copied, per the custody rule) on 144
 overlapping windows. Block arithmetic is NEW surface with no
-canonical analogue — stated loud; its correctness legs are the
+canonical analog — stated loud; its correctness legs are the
 exact identities F1-B/F1-COH machine-run on the whole pool plus the
 hand-checked centerpiece battery.
 
@@ -278,7 +278,7 @@ carries the shared preamble.
    recorded attack surfaces are the cycle censuses, the localization
    laws, and the tie-impossibility of the block protocol.
 3. Block arithmetic is new surface with no canonical evaluator
-   analogue (stated loud at the mechanical gate) — a second
+   analog (stated loud at the mechanical gate) — a second
    independent block-arithmetic leg would harden that gate.
 
 ## Research

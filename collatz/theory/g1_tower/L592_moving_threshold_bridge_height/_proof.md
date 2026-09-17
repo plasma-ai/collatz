@@ -73,7 +73,7 @@ H1 implication beyond the statement's own late-window setup.
 
 Let `t_- = min_{i<J} t_i`, `t_+ = max_{i<J} t_i`, and let `H >= J` be the
 number of all-anchor hops in the stretch. Iterating (H-REC) forward from the
-minimising index and (H-DROP) backward from it (and `102 > 5/2`):
+minimizing index and (H-DROP) backward from it (and `102 > 5/2`):
 
     t_+ < 102^{J-1} (t_- + 1).                                    (2.5)
 

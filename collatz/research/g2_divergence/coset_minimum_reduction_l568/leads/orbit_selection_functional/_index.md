@@ -35,7 +35,7 @@ content controls each exit nonzero.
 **Status: open.**  This lead defines the local semantics the fourth hatch of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
 item 5 asks for -- a non-lift relation deciding which anchored events a word
-reads -- proves its local characterisation, exhibits an exact sublevel set that
+reads -- proves its local characterization, exhibits an exact sublevel set that
 is not budget-reachable, and then records the exact boundary at which the
 relation stops being the residual-orbit reading L568's conditional clause
 needs.  Every result is elementary and author-recorded; the cost of the
@@ -142,7 +142,7 @@ integer `N` above reaches `1` in exactly `6646` steps of the map
 even with all four mandatory Zone-II events licensed.  More precisely, no
 selector factoring only through the carriage identity, the current-rung
 coset/phase defects, and the displayed finite tape block can infer divergence
-or H1 from a perfect local match: this word realises the match data and
+or H1 from a perfect local match: this word realizes the match data and
 terminates.  An L568 residual-geometry inventory must therefore add a global
 admissibility gate or an all-rung orbit-state alignment; finite local
 completion matching is insufficient.  This is the exact failed direction of the

@@ -10,7 +10,7 @@ and replaced here; the identity checks in that script are unaffected.
 Correct discriminator: for sum_j a_j with a_j >= 0, the dyadic block sums
 S_m = sum_{n in [2^m, 2^{m+1})} a_j tend to 0 for a convergent series and
 stay bounded away from 0 for these power-law divergent ones.  Both
-behaviours are read off directly.
+behaviors are read off directly.
 
 The band case needs no probe at all and is stated analytically:
 rho_j = c log2 j gives sum_j 2^{-s rho_j} = sum_j j^{-sc}, divergent iff

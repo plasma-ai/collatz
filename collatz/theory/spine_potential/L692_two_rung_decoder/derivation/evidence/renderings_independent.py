@@ -2,7 +2,7 @@
 """Independent exact checks for the 61.5 two-rung decoder.
 
 This driver deliberately does not import ``main.py`` and does not enumerate
-fibres by the lift formula used there.  It maps every seed residue directly to
+fibers by the lift formula used there.  It maps every seed residue directly to
 its pair of positioned residues, groups the resulting readings, and checks the
 claimed partition.  It also reconstructs finite parity words independently
 from the cylinder congruence and checks the eventually-one witness by exact

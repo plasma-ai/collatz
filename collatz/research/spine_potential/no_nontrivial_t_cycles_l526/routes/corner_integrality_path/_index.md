@@ -92,7 +92,7 @@ navigation, never standing.
    the statements of record,
    [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/_index|L573]] with
    [[theory/g0_cycles/L574_corner_unit_interval_certificate/_index|L574]]
-   the prime-free generalisation and
+   the prime-free generalization and
    [[theory/g0_cycles/L575_corner_deviation_gap_fence/_index|L575]] the
    design fence, stand as RE-SCOPED tier-0 successors per the repairs
    their independent verification licensed — that verification
@@ -259,7 +259,7 @@ navigation, never standing.
    a fixed bar
    ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]]):
    its old completion-side multiplicity clause is false as posed
-   (occupied fibre forces C >= L/M; the order-hypothesis repair
+   (occupied fiber forces C >= L/M; the order-hypothesis repair
    fails on an explicit injective family), the ~1.5-1.9
    bits-per-crossing margin was an instrument artifact, and above
    r_2 = ceil((2A-K)/8) the completion count is a 0/1 indicator —

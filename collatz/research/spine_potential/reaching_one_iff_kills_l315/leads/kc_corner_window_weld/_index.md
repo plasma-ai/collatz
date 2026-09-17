@@ -211,10 +211,10 @@ the pre-kill; a finite syntactic classification against the test's
 stated classes, exact and stdlib. (ii) Transcribe \(K_C\) through
 the function-field fence (\(2\to t\), \(3\to1+t\): carry
 \(\rho_t\), conductor \(\Delta_t=t^A+(1+t)^K\)) and decide the
-analogue at the \((2^k-1,\,2(2^k-1))\) witness cells in exact
+analog at the \((2^k-1,\,2(2^k-1))\) witness cells in exact
 GF(2) arithmetic. Either outcome of (ii) is a binding filter line
-for this page: an analogue failure extends the ring-generic
-pre-kill to \(K_C\) verbatim; an analogue survival localizes which
+for this page: an analog failure extends the ring-generic
+pre-kill to \(K_C\) verbatim; an analog survival localizes which
 wall a \(K_C\) pose escapes and why. Both legs are exact stdlib
 computations at committed small cells — the fence's evidence
 already carries the cell family.

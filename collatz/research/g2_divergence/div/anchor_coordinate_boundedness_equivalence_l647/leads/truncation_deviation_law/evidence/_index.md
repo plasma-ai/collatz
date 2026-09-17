@@ -8,7 +8,7 @@ desc: |
   3^D n_min + c = 2^N y), reproducing every recorded exact minimum
   (log2 min Phi rising 47.42 to 57.94 from j = 20 to 24), zero
   codes with Phi <= 1024 at any j = 5..24, and the sign-flipped
-  twin's exact bounded analogue 5(8/9)^j.
+  twin's exact bounded analog 5(8/9)^j.
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z

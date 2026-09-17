@@ -23,7 +23,7 @@ verification notes, not a tier assertion.
 Codes M1--M8 are the eight canonical modes, in their filed order; P1--P8 are
 the eight named patterns, in their filed order.  “Clean” means the attack found
 no instance; “N/A” is an explicit not-applicable verdict; “Finding” names an
-actual defect.  The two neighbouring disciplines are recorded after the table,
+actual defect.  The two neighboring disciplines are recorded after the table,
 not promoted into checklist rows.
 
 | item | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 |
@@ -33,23 +33,23 @@ not promoted into checklist rows.
 | M3 heuristic as proof | Clean: Kronecker plus exact inequalities; computations only corroborate | Clean: modular inversion proof | Clean: suffix-max proof and direct definitions | Clean: affine recurrence proof | Clean: explicit indistinguishable witnesses | Clean as logic; dependency status is not hidden | Clean raw algebra, but definition clash remains | Clean finite-set inverse-system proof | Clean bijection/count proof |
 | M4 circular Collatz-equivalent use | N/A | N/A | N/A | N/A | N/A | Clean on circularity: the composition asserts equivalences conditionally and no factor's truth; **dependency failure is distinct** | N/A | N/A | N/A |
 | M5 density exception dropped | Clean: D>1 failure is explicitly finite and discarded; every tail remains dense | N/A | Clean: all-one and non-all-one EP cases both handled | Clean: M>1 and M<1 handled; equality impossible | N/A | N/A | N/A | N/A | N/A |
-| M6 2-adic conjugacy misuse | Clean: conclusion is exactly membership in N inside Z2 | Clean: no shift statement is transported to integers | Clean: word/seed map only re-encodes a word; fibre checked separately | Clean: no integer-orbit conclusion is inferred from Z2 | Clean: rational Z2 witnesses are used only as parity words/readings | Clean: quantification is over valid coordinates and substituted tape forms | N/A | Clean: inverse limit constructs a Z2 seed, no integer claim | N/A |
+| M6 2-adic conjugacy misuse | Clean: conclusion is exactly membership in N inside Z2 | Clean: no shift statement is transported to integers | Clean: word/seed map only re-encodes a word; fiber checked separately | Clean: no integer-orbit conclusion is inferred from Z2 | Clean: rational Z2 witnesses are used only as parity words/readings | Clean: quantification is over valid coordinates and substituted tape forms | N/A | Clean: inverse limit constructs a Z2 seed, no integer claim | N/A |
 | M7 finite verification overreach | Clean: universal proof is displayed and evidence labels finite scope | Clean: algebraic proof covers all A | Clean: EP proof is general; 510 author cases are corroboration | Clean: affine proof is general | Clean: witness proof is general | N/A textual substitution | Clean raw formula has a proof; finite tests are not the defect | Clean: general inverse-limit proof, finite evidence labeled | Clean: general count proof; Q table is exactly the named finite spine |
 | M8 relaxed convergence substituted | N/A | N/A | N/A | Clean: exact G recurrence and ordinary Tendsto criterion, no average | N/A | N/A | N/A | N/A | N/A |
 | P1 model-class transport | N/A | N/A | N/A | N/A | N/A | Clean entailment syntax: each KR formula was matched literally to L684--L689; their tier-0 standing still fails (e) | **Finding:** the semantic class of “admissible rung” changes after the proposition | N/A | Clean: “lossy-only cannot decode” follows from common {0,1,2}, not nomenclature |
 | P2 finite-to-uniform | Clean: [n,4n] explicitly depends on n; exact infinite density proof | Clean: A-dependence shown symbolically | Clean: no finite-period cap in proof | Clean: p,a explicit, no sampled uniform constant | Clean: maximum height depends on the chosen family | N/A | Clean raw identity uniform in A, but outside ruled class | Clean: at most two candidates means O(1) big-integer **operations**, not constant bit time | Clean: Q=1/Q≥2 proof is uniform; {6,…,478} only names the finite spine |
 | P3 consequence sentences | Clean: master-ladder and “tail necessary” consequences rederived | Clean: cofinal-height decoder follows letterwise | Clean with qualification: witnesses are non-vacuous; universal identity still inherits the disclosed vacuity | Clean: “re-encoding, not simplification” accurate | Clean: “unbounded tail necessary” is exactly the witness theorem | **Finding:** coordinate equivalences are asserted from live tier-0 bridge rows | **Finding:** frontmatter, Proposition, and “non-minimal” consequence retain the rejected K=0 horn | Clean: “removes reference, not information” matches clause (b) | Clean: exactness is local/tight; lossy-only failure has explicit {0,1,2} obstruction |
 | P4 sequence inventory | Clean: spread subsequence and consecutive-rung S inventory named | Clean: cofinal tight heights named | Clean: k ranges over all natural positions of decoded word | Clean: N ranges over decoded prefix lengths | Clean: fixed finite family has a maximum height A | Clean: valid master coordinates are named | Clean: height inventory explicit | Clean: unbounded A-set enumerated A_i and consecutive pairs named | Clean: universal rung vs finite transport-spine inventory separated |
-| P5 reproducibility notes | Clean: all six shell commands printed substantive PASS and exit 0 | Clean: fibre counts match card | Clean: 510 periods and exceptional words match | Clean: EP and carry rows match | Clean: finite witnesses match | N/A: textual substitution, checked against exact ledger transcript | **Finding:** intrinsics driver prints `N1_rung_A0_admissible...PASS` while the card files K≥1 | Clean: 10 rows and six mutations match | Clean: Q list/range and mutation counts match |
+| P5 reproducibility notes | Clean: all six shell commands printed substantive PASS and exit 0 | Clean: fiber counts match card | Clean: 510 periods and exceptional words match | Clean: EP and carry rows match | Clean: finite witnesses match | N/A: textual substitution, checked against exact ledger transcript | **Finding:** intrinsics driver prints `N1_rung_A0_admissible...PASS` while the card files K≥1 | Clean: 10 rows and six mutations match | Clean: Q list/range and mutation counts match |
 | P6 verdict words | Clean: report uses full words | Clean | Clean | Clean | Clean | Clean | Clean | Clean | Clean |
 | P7 certified brackets fail loud | Clean: no returned bracket; bounded searches print FAIL and exit nonzero if no hit | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A |
 | P8 decorative harness | Clean: target-13 K=1 and non-natural 1/3 are failing inputs | Clean: constant anchor leaves rho=1 doubleton | Clean: flipped bit and convention mismatch fail | Clean: suppressing the +1 carry fails | Clean: rung (10,1) distinguishes a witness when bound is violated | Clean: altering any substituted antecedent/consequent fails exact row match | **Finding:** author mutation suite never tests official K≥1 against its K=0 claim; verifier control does and refutes it | Clean: minima equality rejects genuine seed 2049 | Clean: claiming lossy-only decoding fails on seed 2 |
 
-Neighbouring discipline, dedupe-before-testing: no significance claim or orbit
+Neighboring discipline, dedupe-before-testing: no significance claim or orbit
 ensemble statistic occurs, so it is not applicable to D1--D9.  The deterministic
 random-orbit leg makes no statistical inference.
 
-Neighbouring discipline, evidence-tests-its-own-clauses: the author mutation
+Neighboring discipline, evidence-tests-its-own-clauses: the author mutation
 batteries fire on all 18 advertised mutations.  D7's official-admissibility
 clause is unwatched and contradicted by its own main driver.  D9's strong
 boundary language was under-watched in the author tree; the verifier leg supplies
@@ -125,11 +125,11 @@ closed form rather than extrapolated enumeration.
    residues mod 16 are respectively (5,6) and (10,11), on which the anchor
    values are (7,2) and (3,9), so both collisions die.
 3. Cofinality, not every height, is enough because each fixed decoded letter is
-   determined once a singleton fibre occurs above its index.
+   determined once a singleton fiber occurs above its index.
 
 ## D2 (d) strongest attack
 
-The mandatory disjoint leg solved the fibres symbolically at A=5,8,12,16,19.
+The mandatory disjoint leg solved the fibers symbolically at A=5,8,12,16,19.
 It predicted exactly 2^A-1 nonempty pair readings and {0,1} as the only
 doubleton without enumerating seeds.  A constant-anchor mutation leaves the
 rho=1 pair unresolved.  The attack failed on the claim.  Evidence:
@@ -146,7 +146,7 @@ ledger dependency remains.
 ## D3 (a) restatement
 
 Phi_H1 applies L601's run-depth/pd/H1 formula to the decoded coordinate word.
-It equals H1 on every word, including the {0,1} decoder fibre because both fibre
+It equals H1 on every word, including the {0,1} decoder fiber because both fiber
 words and the selected representative fail H1.  On an eventually periodic word
 it holds exactly for an eventually all-one tail.  The page explicitly discloses
 that an infinite word with no pd positions satisfies the implication-shaped H1
@@ -161,7 +161,7 @@ conventions, exactly as the card warns.
 
 ## D3 (c) weakest steps
 
-1. Equality must be checked on the decoder's double fibre; depths (0) for
+1. Equality must be checked on the decoder's double fiber; depths (0) for
    0-infinity and (1,0) for (10)-infinity give recurring finite-depth pd
    positions, so all relevant H1 values are false.
 2. For a non-all-one periodic tail, depths are bounded and
@@ -185,7 +185,7 @@ classification witness has recurring pd positions.  Direct decoding of twelve
 **Current L601 reading:** L601 is tier 0 and carries the root-recorded
 whole-statement disclosure defect.  If D3 is classified as consuming L601's H1
 assertion, (e) fails at present.  If, as the proof indicates, it quotes only the
-well-defined runDepth/WordIsPd/WordH1 definitions and proves the fibre facts
+well-defined runDepth/WordIsPd/WordH1 definitions and proves the fiber facts
 itself, the report-contract definitional-material exception applies; the
 semantic equivalence is unbroken.
 
@@ -197,7 +197,7 @@ fidelity. The accepted classification is recorded in `grading_record.md`.
 
 Phi_DIV computes the exact cylinder scale G_N from decoded bits, retaining the
 `+q_N 2^N` carry.  It equals DIV* on every word and is constant false on the
-decoder double fibre.  For an eventually periodic tail of length p with a ones,
+decoder double fiber.  For an eventually periodic tail of length p with a ones,
 it holds exactly when 3^a>2^p.
 
 ## D4 (b) checklist verdicts
@@ -212,7 +212,7 @@ averaged growth.
 2. If the multiplier is above one every positive initial G diverges; below one
    the period subsequence and intermediate phases remain bounded; equality is
    impossible.
-3. On the {0,1} fibre, G for 0-infinity tends to 0 and G for (10)-infinity
+3. On the {0,1} fiber, G for 0-infinity tends to 0 and G for (10)-infinity
    alternates 1,2, so canonicalization preserves falsehood.
 
 ## D4 (d) strongest attack
@@ -354,8 +354,8 @@ definition and assertions.
 
 Fixing the anchor and any unbounded sequence of high tight heights, a raw
 residue sequence comes from a 2-adic seed exactly when every local two-rung
-fibre is nonempty and the minimum of each next fibre reduces to a member—not
-necessarily the minimum—of the preceding fibre.  Each test uses at most two
+fiber is nonempty and the minimum of each next fiber reduces to a member—not
+necessarily the minimum—of the preceding fiber.  Each test uses at most two
 rungs and a constant number of big-integer operations.
 
 ## D8 (b) checklist verdicts
@@ -365,17 +365,17 @@ minimum-versus-membership edge, and O(1) wording received the hardest scrutiny.
 
 ## D8 (c) weakest steps
 
-1. Condition (b), apparently about only the minimum, makes **every** high-fibre
-   element reduce into the low fibre because each high fibre is a singleton or
+1. Condition (b), apparently about only the minimum, makes **every** high-fiber
+   element reduce into the low fiber because each high fiber is a singleton or
    {0,1}; this is exactly where D2 is used.
-2. Nonempty finite fibres with total reduction maps form an inverse system;
+2. Nonempty finite fibers with total reduction maps form an inverse system;
    stable images make it surjective and yield a compatible infinite thread.
 3. “O(1)” counts big-integer operations, not bit complexity; the candidate set
    has size one plus the predicate rho_A<3.
 
 ## D8 (d) strongest attack
 
-The verifier generated fibres only from the symbolic numerator formula and
+The verifier generated fibers only from the symbolic numerator formula and
 checked 6,974 same-anchor transition edges at heights 5,7,9.  For every edge,
 minimum-membership was equivalent to all-elements-map.  The tempting equality
 of minima fails on genuine seed z=2^11+1=2049, while the filed membership test
@@ -385,7 +385,7 @@ limit proof closes the infinite case.  Evidence:
 
 ## D8 (e) dependency check
 
-D8 depends internally on D2's fibre dichotomy.  Verification order is D2
+D8 depends internally on D2's fiber dichotomy.  Verification order is D2
 before D8, with no cycle, so the batch-internal dependency passes.  The rest is
 an explicit finite inverse-system argument; no outside ledger premise is used.
 

@@ -28,7 +28,7 @@ sieves yield checkable certificates for a rigorously reduced infinite family.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/de_mol_2008_tag_systems_collatz/_index|de_mol_2008_tag_systems_collatz]]
 - [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|de_mol_2009_solvability_boundaries_tag_systems]]

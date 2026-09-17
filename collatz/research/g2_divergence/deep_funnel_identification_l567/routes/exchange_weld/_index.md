@@ -59,7 +59,7 @@ and the index-3 descent from <8> to <2> is priced closed — exact and free
 at full cosets (where both sides are conductor-free small), sharp factor 4
 plus one padding index in the exporting direction, free-as-subset in the
 consuming direction with the cost relocated into the bound's conductor
-scope (the 3^tau analogue, a strengthening of the demanded theorem, not a
+scope (the 3^tau analog, a strengthening of the demanded theorem, not a
 bridge).
 
 **Scope fence, machine-certified.** The general-pivot label-closure clause

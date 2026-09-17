@@ -1,7 +1,7 @@
 ---
 name: research/models_computation/congruence_covering_partition_l68/doors
 desc: |
-  Doors of L68: the walled refutation program cataloguing the
+  Doors of L68: the walled refutation program cataloging the
   recorded independent attack surface (fresh DP, brute force,
   exhaustive automaton comparison, layer-2 recount, and the repaired
   novelty clause), and the open program for a growth law of the
@@ -30,7 +30,7 @@ this tree) confirmed the P1-P4 mathematics under its own legs
 while refuting two statement wordings -- the lo quantification and
 the layer-1 identity -- both repaired at source, the two refuting
 legs now permanent evidence legs. The attack surface stays
-catalogued here.
+cataloged here.
 
 ***
 

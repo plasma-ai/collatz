@@ -178,7 +178,7 @@ class was already known inhabited — the AP ramps of
 are `DIV* ∧ H1` and satisfy FLOOR geometrically.) `w_2` is the critical
 surviving control, and it resolves the disjunction left open in
 `tape_weld_dichotomy` (g) — "either the class is empty … or every prefix is
-realized" — in favour of the second branch, for the FLOOR-narrowed class.
+realized" — in favor of the second branch, for the FLOOR-narrowed class.
 
 **Null controls, in the same table as the discriminated class.** Comfortably
 divergent AP ramps satisfy FLOOR geometrically (automatic, not informative);
@@ -636,7 +636,7 @@ are proved, the non-existence of every possible race is not.
   mantissa consequences from FLOOR and records `Σ_p 1/R_p < ∞`. This entry
   ports the same law into the L527 tape lane and proves the port washes out —
   one bound, two consumers, opposite verdicts, the pattern that page's
-  neighbourhood already records. (III) also gives that recorded line a route
+  neighborhood already records. (III) also gives that recorded line a route
   with one fewer tier-0 link.
 - `tape_weld_dichotomy`: this entry sharpens its (f) — the named FLOOR tail
   realizes every finite numerator, so (f)'s FLOOR branch has no informative

@@ -47,7 +47,7 @@ statement: |
   n = 3*2^72 - 1 = 14167099448608935641087 (the window is a strict
   sub-octave, 2^73 < t_0 < X* < 2^74, so v_2(n+1) = 73 is uninhabited
   and v_2(n+1) = 72 forces u = 3); if s_1 <= 26 then s_2 <= 114 (the cap
-  t + max{k : 2^{k+t+1} <= 3^t (X*+1) + 2^t}, maximised at t = 26);
+  t + max{k : 2^{k+t+1} <= 3^t (X*+1) + 2^t}, maximized at t = 26);
   unconditionally s_2 <= 186 (the m = 1 gap inequality at s_1 = 72);
   and s_2 >= 150 forces s_1 >= 49. A
   sparse-comb word (L573's family) can be a candidate word (that is,

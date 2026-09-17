@@ -48,7 +48,7 @@ realizer.
 law]] is the ladder's step identity, and the seam identity (depth =
 parity run-length, the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/pd_word_class_dictionary/_index|word-class
-dictionary]]'s trace) makes the pd-anchor ladder the site's analogue of
+dictionary]]'s trace) makes the pd-anchor ladder the site's analog of
 the continued-fraction denominator ladder: the decomposition half is
 measure-free bookkeeping. (b) Within one ladder block, the indices
 contributing to S carry pairwise-distinct odd integer values, so the

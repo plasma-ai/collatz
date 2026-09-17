@@ -55,11 +55,11 @@ fields recorded on the route page.
                            datum cardinality 1) and S1's incremental TV
                            does not beat the eight-replica same-support
                            null battery (the dock candidates die).
-  e2_dock_seam_fibres.py   the per-seam fibre census at the registered
+  e2_dock_seam_fibres.py   the per-seam fiber census at the registered
                            odd-seed domain < 2^18: the driver asserts no
-                           bulk seam fibre reaches the declared 169-class
+                           bulk seam fiber reaches the declared 169-class
                            dock target (0 of 6 pass; the rare deep-seam
-                           fibres remain the recorded unforced loophole).
+                           fibers remain the recorded unforced loophole).
 
 All arithmetic on decisive paths is exact int/Fraction inside the probes.
 Exit 0 means every assertion below passed.

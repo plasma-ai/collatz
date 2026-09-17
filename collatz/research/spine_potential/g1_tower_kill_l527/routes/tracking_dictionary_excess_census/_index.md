@@ -64,7 +64,7 @@ structure: tracking freezes the least representative (`R_N = R_ℓ` along
 any tracked stretch; `R` changes exactly at non-tracked letters, by
 `+2^N`), the exactly-tracked continuation is unique while the
 EVENTUALLY-tracking continuations of a length-`ℓ` prefix form exactly the
-fibre `{orbit word of R_ℓ + t·2^ℓ : t ∈ Z_{≥0}}` — choosing a continuation
+fiber `{orbit word of R_ℓ + t·2^ℓ : t ∈ Z_{≥0}}` — choosing a continuation
 that eventually tracks is choosing the representative, every unit of `t`
 paid in seed bits above the read prefix (gaining pd depth beyond the
 representative's budget IS spending seed bits above the read prefix).
@@ -206,7 +206,7 @@ Hence `δ(u) ≤ 0` always, with equality **iff** `u = 1^q`. *Proof.* Put
 tripled once per subsequent one — exactly `−K₀(u)`. ∎
 
 **The window law (Candidate proof).** For a forced all-odd window
-`w_t…w_{t+L−1} = 1^L`, with target centre
+`w_t…w_{t+L−1} = 1^L`, with target center
 `A(t) = −(C_t + 2^t)3^{−O_t} ∈ Z₂`:
 `ρ_{t+L} = A(t) + 2^{t+L}3^{−O_{t+L}}`, hence
 `3^{O_t}ν(w) + C_t + 2^t ≡ 0 (mod 2^{t+L})`. The `+2^t` is
@@ -229,9 +229,9 @@ the exact-depth convention at a depth-zero pd time. For forced windows
 `δ(1^L v) = 2^L δ(v) = −2^L K₀(v)`; in (ii) `δ(1^{t'−t}) = 0` by
 LEMMA Z's sign law. The same proof includes `L=0` or `L'=0`: a
 depth-zero start is necessarily a boundary start, while `L'=0` can be
-the co-terminal endpoint of a nested run. ∎ **Totalisation corollary:**
+the co-terminal endpoint of a nested run. ∎ **Totalization corollary:**
 `IsPd` (L527's statement module) is a predicate on every time and H1
-quantifies over pd TIMES; along the full pd stream the centre is
+quantifies over pd TIMES; along the full pd stream the center is
 constant inside each odd run and moves only across run boundaries. A
 law stated only on positive-depth anchors would not cover the horn's
 quantifier.
@@ -257,7 +257,7 @@ TENDING horn is exactly `v2(3^{L_i+b_i}H_i + K₀(v_i)) − h_i → ∞` — the
 horn in a currency that does not freeze at tape exhaustion. This is an
 **equivalent formulation, not a reduction**.
 
-**Integer specialisation and the wall (Candidate proof).** For
+**Integer specialization and the wall (Candidate proof).** For
 `ν(w) = m ≥ 1` and `N ≥ bit_length(m)` the least representative is `m`
 itself: every refinement lift is 0 and the forced classes are the
 nested cylinders of one integer (measured: 102,857 post-exhaustion
@@ -298,7 +298,7 @@ surface are author-recorded (tier 0) pending a fresh non-author pass.
 ## The toll-transfer seed-lift law and its reach
 
 **Tier 0 (author-recorded), composed at tier 0 on this front's own
-chain; every rung labelled inline — no clause is promoted by its
+chain; every rung labeled inline — no clause is promoted by its
 author.** This section records the seed-lift upgrade of the hit
 recurrence, the two-word family kill it powers, the parametric wedge at
 its honest rung, and the deficit criterion that measures the
@@ -380,7 +380,7 @@ certified by `3^{12} > 2^{19}` and `2^5 > 3^3`. The rung is a
 DOWNGRADE because two quantifiers are not discharged: (a) "for all
 sufficiently large `d₀`" is never made effective — the ATS instance
 needs `d₀ ≥ 24` precisely because two displays of the derivation need
-`2g_i + 2 ≤ d_i`, no analogue is stated for general `(R, β)`, and near
+`2g_i + 2 ≤ d_i`, no analog is stated for general `(R, β)`, and near
 the wedge boundary the required `d₀` blows up unbounded; (b) DIV* is
 asserted through an explicit constant (`2^{d_i+g_i}/3^{d_i} < 1/2`)
 that holds for general `(R, β)` only eventually — the early blocks
@@ -473,7 +473,7 @@ blocks; `w_R` to the w_r_rent_witness lead's literal rule (`d₁ = 8`,
 (ATS0/ATS2, `w_R`, `w*`, four wedge-frontier probes); gates: `w_R`
 fires with best sub-critical score 858, the `(9/8, 1/10)` frontier
 does not, the tail saturation floors hold, and the disclosed
-verdict-string behaviour is pinned so it cannot silently change out
+verdict-string behavior is pinned so it cannot silently change out
 from under the disclosure above. Run
 `python3 toll_deficit_criterion_probe.py`; expect
 `RESULT GREEN toll_deficit_criterion_probe` (JSON under

@@ -49,7 +49,7 @@ ones known to r = 20; unconsumed).
 [[research/wall/value_floors/mean_lag_floor_cap3_l472/_index|mean_lag_floor_cap3_l472/]]: Extending L472's cap-3 mean-lag floor tau_3 = 6c/(3c-4) to general
 depth caps: per-cap floors tau_M read off each cap's ramp, with the
 toll shape deficit_M/(M+1) x c a conjecture until a general-cap ramp
-exists (cap 2 gives c, cap 3 gives 3c/2). The cap-3 analogue of the
+exists (cap 2 gives c, cap 3 gives 3c/2). The cap-3 analog of the
 bounded-lag witness question (whether sup-lag growth is forced) is
 unworked, waiting on the cap-3 clause inventory beyond the ramp, and
 nothing downstream consumes either extension.
@@ -63,7 +63,7 @@ integrality, as an aggregate statement over the corridor cells an
 orbit occupies. A dormant door extends the floor to deeper depth caps
 through the per-cap ramps (cap 3 is L472).
 
-[[research/wall/value_floors/segment_exchange_ledger_collapse_l471/_index|segment_exchange_ledger_collapse_l471/]]: The cap-3 analogue of L471's segment exchange: a seam lemma and a
+[[research/wall/value_floors/segment_exchange_ledger_collapse_l471/_index|segment_exchange_ledger_collapse_l471/]]: The cap-3 analog of L471's segment exchange: a seam lemma and a
 closure theorem at depth cap 3 that would collapse the cap-3 reader
 hunt onto the lag multiset, as Theorem X1 and Corollary LC do at
 cap 2. Dormant: the cap-3 clause inventory beyond the ramp, which

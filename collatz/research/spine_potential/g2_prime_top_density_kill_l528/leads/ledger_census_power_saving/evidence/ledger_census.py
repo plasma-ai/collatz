@@ -2,7 +2,7 @@
 """CONVERGE 135.1 new work: the LEDGER-CENSUS chain, machine-checked.
 
 The inherited composition routes its height carrier through the anchor
-factorisation x_{r_j}+1 = (n+1)2^{rho_j}P_j with a finite even-step bank
+factorization x_{r_j}+1 = (n+1)2^{rho_j}P_j with a finite even-step bank
 -- which L647 carries in its HYPOTHESES BANK as a *tier-0 composition*.
 This script checks a replacement chain that needs only tier-1 rows:
 
@@ -87,7 +87,7 @@ for n in SEEDS:
         # (1) MASTER
         if 2**N * anchor != 3**D * n + c:
             seed_ok["master"] = False
-        # (3) the factorisation in the deposit coordinate
+        # (3) the factorization in the deposit coordinate
         two_rho = Fraction(3**D, 2**N)
         gamma = Fraction(c, 3**D)
         if Fraction(anchor) != two_rho * (n + gamma):

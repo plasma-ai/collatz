@@ -266,7 +266,7 @@ log2 3 - 1 = 0.58496 over the whole prefix. The measured minimum
 of j/bitlen(h) over every exhaustively found first mismatch is
 0.7143 (h < 2^18), 0.7000 (< 2^22), 0.6923 (< 2^26) — above the
 ceiling 1/log2 3 = 0.63093 and decreasing with the domain — and
-every minimiser is a family member, so the decrease is the family
+every minimizer is a family member, so the decrease is the family
 walking to its own limit ((t+2)/bitlen(head_t) -> 1/log2 3 from
 above), not drift toward a counterexample. The corridor ceiling is
 therefore sharp at the family: no cruder epoch/density bound can

@@ -66,7 +66,7 @@ statement: |
   re-certification becomes affordable as depth budget grows;
   (g) NOT a kill (loud): the floor is a necessary condition on
   divergence, not a bound on integral orbits. No cap-3 sup-lag
-  round is run (no witness-stream analogue of L312(i)), and
+  round is run (no witness-stream analog of L312(i)), and
   M >= 4 constants are not claimed.
 status: proved
 tier: 0

@@ -50,7 +50,7 @@ statement: |
   2-adically-stable, or finite-depth-3-adic argument can prove the
   converse; the fence is DISJUNCTIVE: an instrument escapes it
   exactly by consuming Archimedean seed-size input (as L346's
-  Proposition U does). The twin (3n-1) analogue of the gap closes
+  Proposition U does). The twin (3n-1) analog of the gap closes
   by ledger positivity: the phenomenon is +1-exclusive at the
   deficit-ledger layer. (d) REDUCTION: kill(FD) reduces to exactly
   the two-band residual that owns kill(S) -- every inhabitant of

@@ -220,7 +220,7 @@ modulo odd \(D_j\), so
 \]
 
 L375(i), tier 2, gives \(\gcd(\rho_j,D_j)=1\) for the standard
-Christoffel necklace and every rotation.  Cancelling \(\rho_j\) in the gcd
+Christoffel necklace and every rotation.  Canceling \(\rho_j\) in the gcd
 gives (7). \(\square\)
 
 Thus a depth-transfer gcd request is not an independent property of the
@@ -229,9 +229,9 @@ governing divisor law is likewise proved here.  Let \(g=\gcd(D_i,D_j)\)
 and \(d=|p_iq_j-p_jq_i|\).  Modulo \(g\),
 \(2^{p_i}\equiv3^{q_i}\) and
 \(2^{p_j}\equiv3^{q_j}\).  Raising these congruences to \(q_j,q_i\)
-respectively and cancelling the unit power of \(2\) gives
+respectively and canceling the unit power of \(2\) gives
 \(2^d\equiv1\pmod g\) (\(g\) is odd, every \(D\) being odd).  Raising them
-to \(p_j,p_i\) and cancelling the unit power of \(3\) gives
+to \(p_j,p_i\) and canceling the unit power of \(3\) gives
 \(3^d\equiv1\pmod g\) (\(3\nmid g\), since \(3\mid g\) would force
 \(3\mid2^{p_j}\)).  Therefore
 

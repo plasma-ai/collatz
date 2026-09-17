@@ -100,7 +100,7 @@ theorem. Section 3 (pages 149–155) proves Theorem 1 and Corollary 2
 through the set M_2 of 2-adic integers whose digits form a mechanical
 word (Definition 10), the Halbeisen–Hungerbühler counting function ϕ
 (Definition 13) and Lemmas 11–21; Section 4 (pages 155–161) shows that
-the real-valued analogue Φ_R(1c_α) is a devil's staircase and introduces
+the real-valued analog Φ_R(1c_α) is a devil's staircase and introduces
 a dual map Φ* whose real expansion converges.
 
 The corpus consumes the paper as prior art and as a printed handle, never

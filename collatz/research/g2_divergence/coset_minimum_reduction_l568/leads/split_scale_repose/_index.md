@@ -113,7 +113,7 @@ Esseen's inequality is the mechanical bridge from this frame's measured
 quantity to the sup-over-anchors form, `+1`-blind and declared so.
 
 **Lens.**  Completion pair R x Z_2 as the ladder poses it; the transfer
-identity is the fair-share reduction of the fibre count (this page's
+identity is the fair-share reduction of the fiber count (this page's
 display).  The prefix-vs-full discrepancy carries ALL the `+1`: the
 sign enters through the unit's dlog coordinate `s` (the gate of Lemma
 D), the untwisted `s = 0` stratum is the measured 102.9x enemy, and

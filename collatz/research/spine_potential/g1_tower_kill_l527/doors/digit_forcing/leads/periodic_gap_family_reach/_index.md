@@ -26,7 +26,7 @@ inventory, clearance form, DIV*, deficit parities) on periodic and
 bounded-aperiodic gaps with a geometric-gap mutation control; and
 independent_check.py, a shared-nothing exact-rational verification
 (206 checks, 0 failures) of the block telescope, the L696
-specialisation, grammar existence, and the tower-word section.
+specialization, grammar existence, and the tower-word section.
 Finite exact-arithmetic support only.
 
 ***
@@ -180,7 +180,7 @@ applies exactly when the gap sequence is eventually periodic — a predicate
 that reads the schedule and computes no lift packet. Bounded-but-aperiodic
 gap sequences satisfy every hypothesis and still escape the grammar.
 
-**Scope fence.** This is an *instrument-reach* characterisation, not the
+**Scope fence.** This is an *instrument-reach* characterization, not the
 door's exact obstruction: an escaping gap sequence says nothing about whether
 its `ν` is rational — whether bounded-aperiodic gap words have irrational
 `ν` is open. The theorems above say nothing about the tower word `w*` (the
@@ -188,7 +188,7 @@ evidence directory's final section records the companion block-start defect
 computation consumed by the door page's collapse-frontier prose); no
 universal sub-critical statement is proved; and no novelty or priority is
 asserted. Consumed rows: L577 (tier 1), L601 (tier 0), L698 (tier 0), L699
-(tier 0); L699's own row directs the independent audit to prioritise its
+(tier 0); L699's own row directs the independent audit to prioritize its
 general-`L` Padé existence/nonvanishing step, and Y2 inherits that risk in
 full.
 
@@ -207,7 +207,7 @@ control that breaks sub-criticality and names the failing predicate.
 
 `evidence/independent_check.py` — shared-nothing exact-rational
 verification: the block telescope against L601's raw `ν` on six `(D,g)`
-families including a non-periodic control, the specialisation to L696's own
+families including a non-periodic control, the specialization to L696's own
 `H_g` (coefficient-for-coefficient, and formula-`P` reproduction at
 `a = b = g`), grammar existence with exact `P` and `c` for alternating gaps
 and general periods, the square-spike escape at twelve bases, a

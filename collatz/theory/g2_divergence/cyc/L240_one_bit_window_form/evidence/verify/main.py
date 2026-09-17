@@ -16,7 +16,7 @@ ln3 = 2 atanh(1/2) -- the path the filed evidence declares it avoids):
     -- the filed evidence checks the v2 mechanism per residue class;
     I test the actual QUANTIFIED statement shape: at cell (8,5)
     (Delta = 13) with window W = (0, 39] chosen so Delta*39/2^8 =
-    1.98 < 2 (the one-bit analogue), enumerate ALL words V (length 8,
+    1.98 < 2 (the one-bit analog), enumerate ALL words V (length 8,
     5 ones) with x_+(V) in W and ALL integers n in W with agreement
     >= 8: verify j in {-1, 0, +1} exhaustively, odd j has agreement
     EXACTLY 8, agreement >= 9 forces j = 0, and REAL j = +1 and

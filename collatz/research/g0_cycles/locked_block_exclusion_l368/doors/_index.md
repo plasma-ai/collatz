@@ -2,7 +2,7 @@
 name: research/g0_cycles/locked_block_exclusion_l368/doors
 desc: |
   Doors of L368: the multi-block residual class via a three-letter
-  rank-rotation analogue (open), lock-frontier upgrades and
+  rank-rotation analog (open), lock-frontier upgrades and
   discovery past j = 25 (open), and the kernel-formalization planks
   of the elementary exclusion (dormant).
 tags: []
@@ -31,7 +31,7 @@ a backchain cap of ~4e8 and compiled arithmetic).
 [[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/_index|multi_block_cycles/]]: Open door: extend the rank-rotation mechanism past one binade --
 a two-block window has three letters {1, 2, 3} and two cuts, the
 sandwich becomes an interval-exchange order pattern, and the open
-question is whether a three-letter analogue of the adjacent-swap
+question is whether a three-letter analog of the adjacent-swap
 smooth-difference module exists to power the coprimality endgame.
 
 ***

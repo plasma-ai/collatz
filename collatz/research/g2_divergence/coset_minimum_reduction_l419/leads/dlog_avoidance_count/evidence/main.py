@@ -6,7 +6,7 @@ Source of rungs
 The literal RUNGS tuples are parsed from L419's own evidence checker
 (collatz/theory/g2_divergence/L419_coset_minimum_reduction/evidence/main.py) without
 importing it, so no conductor constant is silently hand-copied.  Four later
-rung pairs named in L419's author-recorded prose are separately labelled
+rung pairs named in L419's author-recorded prose are separately labeled
 ``prose_extension``; no order/index claim is made for those pairs.
 
 What is checked

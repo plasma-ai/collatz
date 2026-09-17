@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint verification harness
 (verify_lot1.py) — backward-generated honest hops, the autonomous
 anchor recurrence, exhaustive max-plus recursion, suffix-score
-dynamic programming — and the catalogue of inputs that make each
+dynamic programming — and the catalog of inputs that make each
 leg fail, from the exclusive reset/carry counterexample to the
 seed-4 tiling boundary.
 

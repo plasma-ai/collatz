@@ -101,7 +101,7 @@ denominator range — pays every front below at once.
 
 On the g1 side,
 [[theory/spine_potential/L607_transducer_carry_sustainability/derivation/derivation|derivation]]
-N20.2/N20.3 (candidate proofs, tier 0; conditional where labelled)
+N20.2/N20.3 (candidate proofs, tier 0; conditional where labeled)
 push divergent-orbit boundary-hit pass-gaps up `alpha`'s
 continued-fraction denominator ladder, and the standing rider — "No
 effective irrationality measure for `alpha` is asserted or consumed" —
@@ -197,7 +197,7 @@ evidence leg reproduces exactly those ten by the same comparison kind.
 
 Every object composed here is tier 0 except L261 (tier 2, background
 cross-check only): N20/N20.1/N20.2/N20.3 are candidate proofs on the
-derivation page (conditional where labelled); L608 is tier 0 with its
+derivation page (conditional where labeled); L608 is tier 0 with its
 tier-1 gate open; the reuse law is a tier-0 lemma proved in place on
 the resonance-runs lead; the keyhole (S) note and the digit-factory
 row are tier-0 lead and door prose (the latter an unprobed pose); `p*`

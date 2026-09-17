@@ -90,12 +90,12 @@ The D-refinements chain through d > D in exact integers:
 - **Mass horn.** DL3c's integer form is 3^{48O} Phi(x_a) <=
   2^{48n} Phi(x_{b*}); the case hypothesis in integer form is
   Phi(x_a) > 2^D Phi(x_{b*}). Composing: 2^{48n} Phi(x_{b*}) >=
-  3^{48O} Phi(x_a) > 3^{48O} 2^D Phi(x_{b*}), and cancelling the
+  3^{48O} Phi(x_a) > 3^{48O} 2^D Phi(x_{b*}), and canceling the
   positive integer Phi(x_{b*}) gives 2^{48n} > 3^{48O} 2^D — the
   mass exceeds D/2 as an exact power comparison.
 - **Depth horn.** DL3c's integer form is
   Phi(x_{b*}) 2^{30 v(x_a)} > Phi(x_a); composing with
-  Phi(x_a) > 2^D Phi(x_{b*}) and cancelling Phi(x_{b*}) gives
+  Phi(x_a) > 2^D Phi(x_{b*}) and canceling Phi(x_{b*}) gives
   2^{30 v(x_a)} > 2^D, i.e. 30 v(x_a) > D.
 
 Both horns land strictly above the D-thresholds because d > D

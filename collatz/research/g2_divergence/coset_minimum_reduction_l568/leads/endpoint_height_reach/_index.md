@@ -103,7 +103,7 @@ the clip is vacuous at this base, checked), the closers reachable at height
     #     1    2    3    5   11   13   14
 
 so at the rung's own dyadic scale exactly one closer is reachable, and the
-full catalogue needs height `1616`.  For comparison item 5 measures the lift
+full catalog needs height `1616`.  For comparison item 5 measures the lift
 budget reaching `176, 211, 386, 962` offsets at `B = 0, 1, 255, 2^32-1`; the
 height budget at `l = A = 19` reaches `20` offsets, **below the `B = 0` lift
 reach**.  At `(27,17)` (`D = 5077565`, `P = 1001140`, `rho = 36`, 7826 closers
@@ -118,7 +118,7 @@ height below that reads it.  The height bound therefore bites at the same rung
 where item 5's lift bound starts to bite, and for the same structural reason.
 
 **4. The two budgets are incomparable.**  The height budget is not the collar
-parameterisation rewritten, which is what item 5 warns a target-indexed lift
+parameterization rewritten, which is what item 5 warns a target-indexed lift
 budget `B(m)` would be.  At `(19,12)`, over all 36 licensed labels:
 
 | closer | min lift | min height |
@@ -143,8 +143,8 @@ residues carrying a given base are the `~2^A/D` consecutive integers
 - a closer whose window lies **above** the block (`h >= A + v`) is free: its
   tape bits may be prescribed without changing the residue, the numerator, or
   the base.  At `(19,12)` the remaining 13 closers all satisfy `h >= A + v`,
-  and every subset of them is realised exactly by a positive-integer seed of
-  the same base -- the realisable read families are the full Boolean lattice
+  and every subset of them is realized exactly by a positive-integer seed of
+  the same base -- the realizable read families are the full Boolean lattice
   on 13 atoms, beside the one forced closer.
 
 So the completion-reading relation carries orbit-side information only inside
@@ -192,7 +192,7 @@ set of clause 2: the closers whose readable endpoints fit within height `l`
 -- an upper bound on the read set of every individual word of the base,
 never a per-word realization statement.  Inside the forced band a v-bad
 catalog state is read exactly by the residues whose block matches
-(clause 10), and bases exist whose rung-scale words realise no catalog
+(clause 10), and bases exist whose rung-scale words realize no catalog
 state at all (exhaustively censused at the audit rungs (13,8) and (12,7):
 89 of 1392 and 112 of 1804 unit bases carry a nonempty rung-scale catalog
 with no realizing residue).  The identity is exact and is checked as a set
@@ -264,7 +264,7 @@ spine rung `(A,K)` with `A` at or above the orbit's minimum height, a
 divergent orbit **mandatorily presents rung-scale points** -- the height
 collar of clause 2 is a constraint the orbit cannot refuse at its own scale.
 This answers the question clause 8 left open, in the affirmative and
-unconditionally: admissible residual orbits realise heights at the rung's
+unconditionally: admissible residual orbits realize heights at the rung's
 own scale at every rung above their minimum, because every positive orbit
 does.  Checked exhaustively on whole trajectories, including the recorded
 1445-bit terminating witness of
@@ -313,7 +313,7 @@ to the computable carry set `G`), whether or not anyone selects anything.
 The rung-scale demand side of L568's missing inventory clause is therefore
 an **exact residue statement with no functional in it**: which anchored
 events an orbit reads at scale is decided by which residues its mandatory
-scale-`A` visits realise.  This closes the fourth hatch at rung scale from
+scale-`A` visits realize.  This closes the fourth hatch at rung scale from
 the opposite side of the tape-local no-go of clause 5: there, the licensed
 family moves with the word; here, the word has no freedom at all.  What the
 hatch leaves open is now a single question: the joint distribution of
@@ -326,7 +326,7 @@ band, at the height costs of clauses 3-4.
 
 **12. The all-endpoint head coordinate.**  This clause moves the read
 coordinate off the lowest endpoint.  Notation as above: `A >= 1`, `D >= 3`
-odd, `m = 2^A + R` with `0 < R < 2^A`, `X = [DR]_{2^A}`, normalised base
+odd, `m = 2^A + R` with `0 < R < 2^A`, `X = [DR]_{2^A}`, normalized base
 `b_0 = [-X]_D`, carry recurrence `B_{s+1} = (B_s + (B_s mod 2)D)/2`.  A read
 at endpoint `s` is a `v`-dip (`s >= v`, `B_s` odd, `2^v B_s < D`) at a
 position where `m`'s tape block on `[s-v, s]` is `0^v 1`.
@@ -436,7 +436,7 @@ there.  (d) 267,157 tape-eligible endpoints, `A in [7,14]`, odd `D < 300`;
 the six tabulated conductors.  All zero mismatches.  Nothing in this clause
 concerns actual orbits or the residual class: as clause 11 records, which
 events an orbit reads is decided by which residues its mandatory visits
-realise, and this clause classifies those residues at every endpoint rather
+realize, and this clause classifies those residues at every endpoint rather
 than only the lowest — (e) is an exact decomposition and the observation is
 an observation, never a density or equidistribution claim.
 
@@ -489,7 +489,7 @@ relation, as
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|orbit_selection_functional]]
 records with an exact terminating witness.  The height law bounds which
 events a word **can** read; clause 9 makes scale visits mandatory but says
-nothing about which residues they realise; sufficiency is false as stated:
+nothing about which residues they realize; sufficiency is false as stated:
 `height >= h` does not produce a read.  The window-continuity mechanism of
 clause 9 is textbook-elementary; no novelty is claimed for it -- what is
 recorded is its weld to the reading semantics, which upgrades the height

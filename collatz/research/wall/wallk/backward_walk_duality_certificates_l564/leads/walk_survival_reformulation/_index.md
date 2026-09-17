@@ -89,7 +89,7 @@ point. Hence:
 reason an aggregate calculus cannot close this gap however sharp its statistics
 get: no distributional estimate decides the fate of one prescribed orbit. It
 records WHY the five-direction gap measurement recorded on the kernel-K door
-reaches a wall, and it replaces a diffuse programme with a single question.
+reaches a wall, and it replaces a diffuse program with a single question.
 
 **Evidence, and exactly what it warrants.** Computational evidence, executed
 and re-runnable at
@@ -146,13 +146,13 @@ and the derived record sequence 4, 10, 91,
 103, 155, 175, 263, 334, 6922, 15148, 16606, 24394, ... is absent from the
 OEIS (probed with and without multiplicities; the empty result validated by
 a control probe). The equivalence packaging carries the estate's novelty
-weight; the walk map and its death question do not. The neighbouring
+weight; the walk map and its death question do not. The neighboring
 both-parity scan already named on this claim's roadmap may overlap it.
 
 **What would upgrade it.** Three things, in order. (i) Prove the reverse-reading
 identity for all `tau` directly from clause (1), which turns the equivalence from
 conditional into a theorem. (ii) Prior-art largely settled at theorem level
 (the prior-art lead beside this one; residue: the Banerji primary and the three
-named completeness-neighbour checks recorded there). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
+named completeness-neighbor checks recorded there). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
 no non-dying divergent orbit — which is where the estate's pointwise gap now
 lives.

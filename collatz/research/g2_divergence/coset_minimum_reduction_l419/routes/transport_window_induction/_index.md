@@ -105,7 +105,7 @@ window [0, T] with 2^T < D_k,
 M_k(±, [0,T]) >= (M'_{k-1}([0,T]) D_k - 2^T)/D_{k-1}, where M'_{k-1} is
 the minimum of the **exact transported carries** on the same offsets
 with sign, beta, phase, and index retained (the strengthened lemma's B
-below). It does not licence substitution of the previous rung's
+below). It does not license substitution of the previous rung's
 pinned-window head minimum — killed by the first permanent brick below.
 On the minus sign the one-step transport is exact up to the drift term:
 the normalized per-step loss is at most 3^beta 2^{t_+}/(D_k D_{k-1})

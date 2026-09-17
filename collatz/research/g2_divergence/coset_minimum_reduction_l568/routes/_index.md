@@ -57,12 +57,12 @@ per-factor demand floor, and (FA-II) a certified finite-window
 decision for r < R(pi). Calibrated onsets; the sole open arithmetic
 content is the X_d cap. Lead language throughout.
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp/]]: Open route (lead): the k=2 digit-fibre upper bound as a repulsion
+[[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/_index|fibre_lattice_repulsion_svp/]]: Open route (lead): the k=2 digit-fiber upper bound as a repulsion
 statement for the u-twisted corner lattice, now probed. The
 naive-box short-vector ABSENCE instantiation is falsified with
 exact certificates on 13/14 decided rows; at the 46075
 calibration row the certified near-period's translation family
-misses the zero-anchored fibre while |V_2| = 10 clears — the
+misses the zero-anchored fiber while |V_2| = 10 clears — the
 obstruction is location/anchoring, not absence-of-relations.
 Successors named; the l1 fair-share reduction is the positive
 half.

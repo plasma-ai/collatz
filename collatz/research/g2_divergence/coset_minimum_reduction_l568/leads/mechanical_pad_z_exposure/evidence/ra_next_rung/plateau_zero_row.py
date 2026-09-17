@@ -4,14 +4,14 @@
 THEOREM.  Let (p, q) be a supercritical convergent of L3 = log2 3 (3^q > 2^p),
 let W be the canonical mechanical word W(n) = e(n+1) - e(n) with
 e(n) = max{a : 3^a <= 2^n} = floor(n*alpha), alpha = 1/L3, and let the profile be
-the lower Christoffel word of slope beta = q/p.  Then, minimised over ALL p
+the lower Christoffel word of slope beta = q/p.  Then, minimized over ALL p
 phases, the prefix defect count is zero exactly for L <= p - 1:
 
     d_min(L) = 0  <=>  L <= p - 1,      and phase 0 is optimal.
 
 PROOF.  The profile's periodic extension at phase j is the mechanical word of
 slope beta with intercept rho = {j*beta} (beta = q/p has period p and
-gcd(q,p) = 1, so the p phases realise exactly the intercepts j/p).  Summing
+gcd(q,p) = 1, so the p phases realize exactly the intercepts j/p).  Summing
 letters, agreement of W and s_{beta,rho} on [0, L) is equivalent to equality of
 every prefix count:
 

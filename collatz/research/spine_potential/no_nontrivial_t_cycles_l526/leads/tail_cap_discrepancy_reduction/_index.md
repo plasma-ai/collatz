@@ -129,7 +129,7 @@ lower edge for `λ > 1.71`. **They do not — and the failure is total.**
 - **The variable-cell family.** With macros `E = (4,1)^4 (3,1)^2`
   (22 ones, 28 steps) and `R = (1,2)`, the words `W = E^N R^M` along
   upper continued-fraction convergents `M/N` of
-  `α = log(2^28/3^22)/log(8/3)` (irrational by unique factorisation)
+  `α = log(2^28/3^22)/log(8/3)` (irrational by unique factorization)
   give infinitely many positive cells whose words satisfy the **full
   carry band** — the normalized carry tends to
   `u + v = 41470607017/31112624153 + 1/5`, below `767/500` by the exact

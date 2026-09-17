@@ -1,12 +1,12 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp
 desc: |
-  Open route (lead): the k=2 digit-fibre upper bound as a repulsion
+  Open route (lead): the k=2 digit-fiber upper bound as a repulsion
   statement for the u-twisted corner lattice, now probed. The
   naive-box short-vector ABSENCE instantiation is falsified with
   exact certificates on 13/14 decided rows; at the 46075
   calibration row the certified near-period's translation family
-  misses the zero-anchored fibre while |V_2| = 10 clears — the
+  misses the zero-anchored fiber while |V_2| = 10 clears — the
   obstruction is location/anchoring, not absence-of-relations.
   Successors named; the l1 fair-share reduction is the positive
   half.
@@ -35,7 +35,7 @@ serving the upper-bound half of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]]
 (`|V_2(q)| ≤ C·q·2^{−2L}`, absolute C; the lower-bound/supply half is
 out of scope here). Wall pricing unchanged (L260/L261 tier 2, L321
-tier 1 — ledger rows); sign-site: the +1 enters at the fibre carry
+tier 1 — ledger rows); sign-site: the +1 enters at the fiber carry
 `u = −q mod 2^{kS}` with q riding `3^Δ − 2^S`; the page's unit-falsity
 witness (u = +1 admits `2^Δ − 1` members, u = −1 exactly zero) is the
 exhibit that no unit-invariant assembly can close the bound.
@@ -70,11 +70,11 @@ is dead at any fidelity in this box form.
 calibration row (π = 122222, q = 46075) the certified short vector
 COEXISTS with `|V_2| = 10 < q/4096`: exhaustively, none of the 186,624
 common translations of the certified difference has an endpoint in the
-zero-anchored fibre `(0, q)` — minimum circular distance from zero
+zero-anchored fiber `(0, q)` — minimum circular distance from zero
 250604 > 5q (evidence/output/reconcile_46075.json; the tracked
 order-import gate re-run green including the two-way `|V_2| = 10`
 check). A difference vector supplies no basepoint condition: the
-lattice detects closeness somewhere on the circle, the fibre is
+lattice detects closeness somewhere on the circle, the fiber is
 anchored at zero. **The bound's obstruction is location/anchoring, not
 absence-of-relations** — this is the mechanism candidate for the
 measured 43×–10⁸× margins on the page's fourteen-row block.

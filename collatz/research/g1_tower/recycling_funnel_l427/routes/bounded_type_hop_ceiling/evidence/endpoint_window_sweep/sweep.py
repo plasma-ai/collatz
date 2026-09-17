@@ -9,7 +9,7 @@ W consecutive anchor hops of a distinct-value positive T-orbit,
     Lambda_W := A_W ln2 - D_0 ln3 + ln(m_W/m_0) = Sum_{n<W} ln f_n
               in (0, W/x_min],
 
-interior mantissas cancelled; L591(A.4) converts to an effective x_min
+interior mantissas canceled; L591(A.4) converts to an effective x_min
 ceiling.  This harness executes the posed falsifier sweep -- all anchor pairs
 with banks (odd mantissas) <= 31 at hop distances W <= 64, complete for
 source box (m_0 <= 31 odd, d_0 <= 400) by hop-map totality -- and the four

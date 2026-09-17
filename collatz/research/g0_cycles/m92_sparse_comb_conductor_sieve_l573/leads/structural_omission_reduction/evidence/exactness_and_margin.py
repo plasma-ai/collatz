@@ -16,7 +16,7 @@ anything; floats appear only inside printed detail strings):
       closes the bar at fixed conductor p, however sharp the omission proof.
   N3  the conductor sieve's extended limit: no prime divisor of Delta below the
       recorded bound.  This program re-checks the two controls of the sieve
-      (p itself is found; a planted neighbour is not) and the recorded bound is
+      (p itself is found; a planted neighbor is not) and the recorded bound is
       passed in as --sieve-limit.
 
 Planted controls flip throughout.  Standard library only; Delta itself (~3.3e20

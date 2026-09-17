@@ -74,7 +74,7 @@ author-recorded, no tier.**
 
 ## The census
 
-The two-shift cover generalises to `r` seams unchanged: `r+1` monomials, one global
+The two-shift cover generalizes to `r` seams unchanged: `r+1` monomials, one global
 shift `t in {0,1}` (multiplication by `(2^{p_j}/3^{q_j})^t == 1 mod D_j`), removal
 of the common 2- and 3-content, each term below `M/(r+1)`, and a W2 (exactly one
 2-exponent zero) or W3 (exactly one 3-exponent zero) witness. The T-shift wants
@@ -118,7 +118,7 @@ door]]. The durable content here (the T/H window law, the class census, the
 
 ## Caveats, stated
 
-- This census tests the natural **one-shift** generalisation, not L576's own
+- This census tests the natural **one-shift** generalization, not L576's own
   three-shift predicate; the repaired three-shift bridge does close the whole
   residual (candidate, audit pending, per the door). What the census
   establishes is the residual's **shape and size**, independent of the cover

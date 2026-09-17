@@ -101,7 +101,7 @@ past `r ~ 46`, where `N_r = F/(2 * 3^{r+1}) + O(1)` drops below one candidate
 per band. The demonstration at `r = 20` sits well inside both bounds
 (edge fractional parts 0.970489 and 0.793285).
 
-**Prior art.** The first-order parametrisation `x = 2^k a - 1` with
+**Prior art.** The first-order parametrization `x = 2^k a - 1` with
 `y = 3^k a - 1` is Simons–de Weger's local-minimum ascent form (Acta Arith.
 117 (2005) 51–70; author-hosted v1.44, 2010, §2). Their exclusions run
 through a global chain equation and transcendence estimates and reach

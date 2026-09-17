@@ -60,7 +60,7 @@ classical best-approximation property of convergent denominators: if
 q_k, q_{k+1} are consecutive convergent denominators of an irrational
 delta, every l with 1 <= l < q_{k+1} has ||l delta|| >= ||q_k delta||.
 (Standard proof: write (l, nearest integer to l delta) in the
-unimodular basis of the neighbouring convergent vectors; the
+unimodular basis of the neighboring convergent vectors; the
 coordinates are nonzero
 integers of opposite-sign contributions unless l is q_k itself, and
 either coordinate's contribution already exceeds ||q_k delta||.)

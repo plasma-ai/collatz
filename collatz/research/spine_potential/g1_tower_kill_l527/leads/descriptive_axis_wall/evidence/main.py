@@ -9,9 +9,9 @@ Nothing here imports or reuses the attack's code.  Four blocks:
      formula R_N = -C_N 3^{-O_N} mod 2^N used by the attack's THEOREM C0/C.
 
   B. Vacuity of C0's hypothesis on the target class: for integer seeds M the
-     residue sequence R_N stabilises at M, so the exponential supply demand
-     SD_c fails at every c>0 for every integer-realised word.  (The
-     complexity half -- realisable => computable => zero lower constructive
+     residue sequence R_N stabilizes at M, so the exponential supply demand
+     SD_c fails at every c>0 for every integer-realized word.  (The
+     complexity half -- realizable => computable => zero lower constructive
      dimension -- is an argument, recorded in CONVERGENCE.md, not a check.)
 
   C. L614's saturation word 1^{d_0} 0 1^{d_0+1} 0 1^{d_0+2} 0 ... : anchor
@@ -24,7 +24,7 @@ Nothing here imports or reuses the attack's code.  Four blocks:
      verdict -- log2(H*(p(K))/2^K) falls, so that word is in the FIRING class.
 
 Exact integer arithmetic everywhere except the positional height exponents,
-which are computed in log2 space with log-sum-exp (labelled FP below).
+which are computed in log2 space with log-sum-exp (labeled FP below).
 """
 
 from __future__ import annotations
@@ -94,7 +94,7 @@ for m in range(1, 257):
     stab_rows.append({"M": m, "N": n, "R_N": r})
 check("B: R_N = M for every integer seed 1..256 once 2^N > M", worst == 0,
       {"seeds": 256, "mismatches": worst})
-# The demand SD_c(w) asks R_N >= 2^{floor(cN)} eventually; at a stabilised
+# The demand SD_c(w) asks R_N >= 2^{floor(cN)} eventually; at a stabilized
 # R_N = M this fails for every c > 0.  Exhibit the failure explicitly.
 fail_rows = []
 for m in (1, 7, 27, 55, 175, 27 * 2 ** 10 + 1):

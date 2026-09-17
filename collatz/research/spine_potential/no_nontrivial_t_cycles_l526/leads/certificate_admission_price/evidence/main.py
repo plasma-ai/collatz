@@ -25,7 +25,7 @@ only; tier-0 candidate material, nothing above tier 0 is asserted):
   5. The (9,5) leg's full-conductor complement: over the same sweep, 0 of
      all 29,900,930 multisets land in [1, W_9] modulo the full conductor
      D_5 (least positive pin mod D_5 is reported), so the total miss holds
-     at (9,5) while its localisation to the single prime P fails; the
+     at (9,5) while its localization to the single prime P fails; the
      least in-window witness at P is given explicit pairwise-nonadjacent
      realizing sites.
   6. The L118 twin control: the 3x-1 pin 2363*139^{-1} is 17 and inhabited

@@ -38,7 +38,7 @@ adversarial audit** (the cited L11/L35 mechanisms retain their ledger
 standing); the reach
 measurements (four dead constructions, the density wall) are **computational
 evidence**; the currency judgment and the pinch conjecture are **heuristic**,
-labelled where they appear. No tier is asserted: nothing here has been through
+labeled where they appear. No tier is asserted: nothing here has been through
 an independent pass.
 
 ## The law
@@ -141,7 +141,7 @@ spends a positive-density stretch inside one repeated block above that fraction
 — are therefore dead by elementary means, and the surviving family is the
 high-word-complexity one.
 
-**Heuristic (labelled, not proved).** The live currency on this face is word
+**Heuristic (labeled, not proved).** The live currency on this face is word
 complexity rather than clearance. The same constant appears on the other side of
 that lane: [[theory/g2_divergence/L544_deep_funnel_single_inequality/_index|L544]](c)'s
 complexity floor `p_w(N) > 1.7095(N − log₂ y*)`, whose `1.7095` is — per
@@ -366,7 +366,7 @@ and `L_i = D_i + b_i` (its parity length). If
   `q_i L_i − D_i·log_2 3 − ρ_{j_i} → +∞`
 
 then `ν(W_ε)` has infinitely many nonzero binary digits; equivalently THEOREM
-C's normalisation does not annihilation-stabilise; equivalently `Φ_j → ∞`
+C's normalization does not annihilation-stabilize; equivalently `Φ_j → ∞`
 (I.6).
 
 **Proof.** Suppose `ν = n` has finite support. By (0.1) and I.5, `n ≥ 1` is

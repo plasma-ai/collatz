@@ -33,7 +33,7 @@ non-holonomic outright, not merely irrational.
 **The missing engine.** L172's front half runs on the
 Skolem-Mahler-Lech theorem's territory: rational coefficient
 sequences with infinitely many equal-spaced agreements force
-periodicity. The holonomic analogue -- does the zero set (or an
+periodicity. The holonomic analog -- does the zero set (or an
 agreement set) of a holonomic sequence decompose into a finite set
 plus finitely many arithmetic progressions? -- is Rubel's problem,
 open in the literature. The strongest partial result on record is

@@ -130,7 +130,7 @@ cite Everest–van der Poorten–Shparlinski–Ward's *Recurrence Sequences*
 (AMS 2003) as a modern reference for Fatou's normalization, not this
 paper. Bell–Chen (J. Combin. Theory Ser. A 151 (2017) 241–253), Szegő
 (1922) and Carlson (1921), named beside this paper on the lead, are not
-held. The shelf neighbours are
+held. The shelf neighbors are
 [[library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|Bell–Miles–Ward (2013)]]
 and
 [[library/bell_lagarias_2014_genfun_natural_boundaries/_index|Bell–Lagarias (2014)]]

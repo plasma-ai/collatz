@@ -70,7 +70,7 @@ statement: |
   m'·2^{d'+g} = 3^d·m − (2^g − 1) = 8, so the twin telescope factor
   is 1 − (2^g − 1)/(3^d m) = 8/9 < 1, not (d)'s
   1 + (2^g − 1)/(3^d m) = 10/9 > 1, and its logarithmic error is
-  negative, not positive; a sign-adjusted twin analogue may exist but
+  negative, not positive; a sign-adjusted twin analog may exist but
   is not claimed here. The initial segment fence and quantifier
   discipline of L577 are inherited verbatim. [map: T]
 status: proved

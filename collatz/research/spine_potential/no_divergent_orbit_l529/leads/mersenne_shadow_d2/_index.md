@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/mersenne_shadow_d2/evidence/_index|evidence/]]: Exhaustive exact check of the Mersenne-shadow dictionary at
 modulus 2^(3r+1) and the self-liquidating exit law over all
-positive odd integers below the bound, with both neighbouring
+positive odd integers below the bound, with both neighboring
 modulus constants refuted.
 
 ***
@@ -39,7 +39,7 @@ the natural share 1/6. The shadow dictionary is exact: **at least `r`
 consecutive climbing blocks from `x` iff `x ≡ −5 (mod 2^{3r+1})`** —
 equivalently the maximal initial run is `max(0, floor((v2(x+5)−1)/3))` —
 verified exhaustively over all 8,388,608 positive odd `x < 2^24` with zero
-failures and both neighbouring constants refuted (x=3 kills `c=0`, x=11
+failures and both neighboring constants refuted (x=3 kills `c=0`, x=11
 kills `c=2`). Exit of a full stretch maps `2^{3L}s − 5 ↦ 9^L s − 5`
 exactly: pure stretching is self-liquidating (an all-climbing orbit forces
 `x = −5`, not positive), and a stretch of `r` blocks forces

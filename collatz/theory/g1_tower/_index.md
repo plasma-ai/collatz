@@ -201,11 +201,11 @@ law, not a payment/supply law. Map: T.
 
 [[theory/g1_tower/L593_first_attainer_financing_law/_index|L593_first_attainer_financing_law/]]: L593 (the first-attainer financing law): for every anchor the
 clearance is financed by the FIRST pd anchor after it — four faces
-of one object (first-attainer, nearest-neighbour, record ledger,
+of one object (first-attainer, nearest-neighbor, record ledger,
 terminal spike), the two repairs (reset tie priority; Q > 0
 unclipped) in the statement, the scope correction (a sharpening of
 L578(e)), and the L305 join (a join, not a rename). Composed with
-L577(E), H1 becomes a nearest-neighbour demand on consecutive pd
+L577(E), H1 becomes a nearest-neighbor demand on consecutive pd
 anchors, TENDING preserved termwise. Map: T.
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/_index|L594_exit_regime_r1_r2/]]: L594 (R-1/R-2, the near-critical exit regime — one card, two

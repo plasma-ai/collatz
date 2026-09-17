@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/carry_spectrum_gap_instrument/evidence/_index|evidence/]]: Exact stdlib-only check for the carry-spectrum gap instrument lead.
 main.py: the F1-F4 engine — toys 101/431/1967, all 15 reachable
-analogue cells, both inhabited twins, both inhabited literal base-5
+analog cells, both inhabited twins, both inhabited literal base-5
 rigs, exact state counts, and eight registered controls each shown
 silent on the literal input and firing on a perturbation in the same
 run, with computed trigger values persisted in the report. Exits 0
@@ -135,7 +135,7 @@ only in finite validation and control paths.
 
 ## Check
 
-`evidence/main.py` — toys `101 / 431 / 1967`, all 15 reachable analogue cells,
+`evidence/main.py` — toys `101 / 431 / 1967`, all 15 reachable analog cells,
 both inhabited twins, both inhabited literal base-5 rigs, exact state counts,
 and eight registered controls (translated target, planted hit, structure-blind
 same-size, twins, F1 index mutation, displacement tautology, route

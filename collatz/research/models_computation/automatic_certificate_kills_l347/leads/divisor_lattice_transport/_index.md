@@ -42,7 +42,7 @@ divisibility event q | RHS at scale pair (K, A) IS L6(iv)'s
 criterion at the composed word, Y is L6(ii)'s rational fixed point
 x_0(ww', d) turned integer, and the exact return identity
 T^K(Y) = Y that Lemma C delivers is the cycle. L347's own page reads
-the identification in the mirror: for the 3n-1 analogue the margin
+the identification in the mirror: for the 3n-1 analog the margin
 equation has zero-margin solutions at every scale -- the lifted
 cycles. The g0_cycles divisor estate -- everything the band proves
 about primes of D = 2^n - 3^k -- therefore transports verbatim to

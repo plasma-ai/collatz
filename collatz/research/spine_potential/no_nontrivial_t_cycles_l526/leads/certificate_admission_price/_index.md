@@ -104,14 +104,14 @@ Two consequences the table settles.
    and the same sweep tracks the full conductor: **0 of all 29,900,930
    multisets land in [1, W_9] modulo D_5** (least positive pin mod D_5:
    14,809,323,195), so the total miss holds at (9, 5) while its
-   localisation to the single prime P fails.
+   localization to the single prime P fails.
 2. **At the Delta > 0 cell (9, 6) the certificate is impossible, not
    merely absent** — the strongest form the failure takes. D_9 = 2^24727 − 3^15601 > 0, so this is a genuine
    sign-site cell; its conductor D_6 = 11·467·11,979,433·657,030,219,467
    has one prime above W_9 = 497,157,067, and there the maximum gap is
    16,390,447 < W_9 — no phase whatsoever certifies. The total miss
    modulo the full conductor D_6 still holds (0 in-window of 620,620
-   realized triples): what fails is the localisation to a single prime.
+   realized triples): what fails is the localization to a single prime.
 
 Along the ladder the price rises while the supply stands still. At a
 fixed conductor D_r the realized window W = q_j q_{j+1} grows without

@@ -378,7 +378,7 @@ def check_corner():
           f"positions={positions}")
     check("own_corner_all_margins_positive", slack > 0 and ones > 0 and positions > 0)
     # Delta = 2^A - 3^K.  Delta has ~1e20 bits, so decide its two needed
-    # properties without materialising it:
+    # properties without materializing it:
     #  - Delta = 2^A - 3^K = (-1)^A mod 3, never 0 mod 3 (exact, modular);
     #  - Delta > 0 iff A/K > log2 3.  The cell's positivity is corpus ground
     #    (the L526/L369 corner cell); here it is only CONFIRMED numerically at

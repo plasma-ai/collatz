@@ -36,7 +36,7 @@ that route card is under independent audit and nothing here modifies it.
 Rungs, per clause: the covering/code-transfer argument is a **candidate
 proof awaiting adversarial audit**; the two certificates are **exact
 computation** at exactly their stated lengths; the corner reading is
-**prose judgment**, labelled. Conventions: gap-one anchor words
+**prose judgment**, labeled. Conventions: gap-one anchor words
 `d_i ∈ {1,2}`, `λ = log₂3`, `γ = (2−λ)/(λ−1)`,
 `q_t = (λ−1)(d_1+…+d_t) − t` with `q_0 = 0`.
 

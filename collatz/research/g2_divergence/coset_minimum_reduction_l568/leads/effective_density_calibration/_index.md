@@ -2,7 +2,7 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration
 desc: |
   Open lead: effective x2x3 results are the unconditional
-  effective technology on the windowed object's 3-power analogue,
+  effective technology on the windowed object's 3-power analog,
   L561's inverse-cube orbit. BLMV's headline triple-log density
   excludes N=3^n verbatim, but its prime-power machinery is
   tower-native, and Gayfulin-Moshchevitin removes the coprimality exclusion
@@ -33,7 +33,7 @@ repulsion hook]].
 
 **The object match.** The windowed coset-minimum object is the
 visitation structure of the <2>-orbits {b 2^i mod D} at S-unit
-conductors, and its 3-power-conductor analogue already stands in
+conductors, and its 3-power-conductor analog already stands in
 the corpus:
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's
 inverse-cube orbit M_n(k) = rep_{3^n}(2^{-1}8^{-k}) -- the
@@ -48,7 +48,7 @@ funnel identification]]. Within that fence, the positional
 visitation statement for the 3-power orbit is the named open item
 of
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|L561's
-full-fibre lead, whose executed probe already calibrates window
+full-fiber lead, whose executed probe already calibrates window
 length against conductor computationally and names a proved
 two-sided bound for B(n,L) as its upgrade]] -- the upper bound
 being exactly what limits any segment-based approach.

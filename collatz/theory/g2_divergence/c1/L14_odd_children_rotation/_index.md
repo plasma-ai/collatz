@@ -103,7 +103,7 @@ coset walk M_n(k) = rep(2^{-1} 8^{-k} mod 3^n) -- a genuine unit-group
 walk, the exponent progression -(3k+1) in discrete-log-base-2
 coordinates -- whose open item is the order of visitation on proper
 segments, never which values occur]]. The rotation sigma is its affine
-cousin with multiplier 4 = 2^2, but an analogue, not a sibling under one
+cousin with multiplier 4 = 2^2, but an analog, not a sibling under one
 chart: over Z[1/3] the conjugation x -> x + 1/3 turns sigma into
 multiplication by 4, and no such conjugation exists mod 3^h -- 3 is not
 invertible, and exactly that failure is what makes sigma a single full

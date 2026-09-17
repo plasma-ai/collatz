@@ -6,7 +6,7 @@ desc: |
   the prefix-code/Hamming-tail obstruction memo survives an
   independent four-leg adversarial audit. The LTE-only
   reconstruction and the literal (-1)^v twist are refuted exactly.
-  The fixed-weight lemma and weight-divergence factorisation isolate
+  The fixed-weight lemma and weight-divergence factorization isolate
   the exact repair fork. main.py reproduces all five recorded
   verdicts in a temp copy.
 tags: []

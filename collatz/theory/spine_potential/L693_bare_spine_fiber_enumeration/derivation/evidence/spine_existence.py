@@ -19,7 +19,7 @@ certifies:
   reading through a prefix whose fiber cardinalities differ at the next rung.
 
 Exhaustive brute force is impossible on L* (its first rung already has
-A = 41), so the reading-vs-seed agreement here is SAMPLED and labelled as
+A = 41), so the reading-vs-seed agreement here is SAMPLED and labeled as
 such; the exhaustive 2^19 agreement lives on the Stern--Brocot spine in the
 ATTACK evidence, and the universal statement is proved in NEW_THEOREMS.md.
 """

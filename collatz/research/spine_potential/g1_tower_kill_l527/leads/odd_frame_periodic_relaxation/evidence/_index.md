@@ -32,5 +32,5 @@ and no decimal display anywhere. The default run sweeps all `4096` label
 subsets of `Q12` for the negative controls; `--quick` sweeps the `792`
 seven-element subsets only. Exit 0 certifies the arithmetic layer the lead
 card states — never the received construction's covering-system semantics
-(label legality, the single-use discipline, the fibre-demand derivation,
+(label legality, the single-use discipline, the fiber-demand derivation,
 `R*`, `s_p`, `Π`, `margin`), which the driver does not reconstruct.

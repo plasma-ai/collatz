@@ -2,7 +2,7 @@
 name: research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/mather_language_lift
 desc: |
   Finite-memory language lift for the Morris variational interface: a
-  first-letter-labelled higher-block graph with one matrix block per edge
+  first-letter-labeled higher-block graph with one matrix block per edge
   reproduces the constrained finite-length norm suprema of the memory-m
   outer language exactly. Morris Theorem 2.1 applies, and the outer rates
   decrease to the constrained rate. Records the zero-growth case, the
@@ -338,10 +338,10 @@ Hence \(\mu(U)=0\), and by invariance \(\mu(\sigma^{-k}U)=0\) for all
 \(\mathcal L(\varepsilon,k+1)=0\) by Lemma 3, so the infimum is
 \(-\infty\). \(\square\)
 
-At **positive** growth the lemma applies to every maximiser of the first
+At **positive** growth the lemma applies to every maximizer of the first
 and third expressions, since their value \(\log\varrho(A,X_m)\) is finite.
 At **zero** growth it has no content: every measure and every point has
-value \(-\infty\), a maximiser may charge illegal words, and equality to
+value \(-\infty\), a maximizer may charge illegal words, and equality to
 \(-\infty\) alone rules nothing out. This is the exact scope of the
 constrained statement below.
 
@@ -378,7 +378,7 @@ measure \(\mu:=(\Lambda^{-1})_*\nu\) on \(E_m^{\mathbb N}\) supported on
 \(\Sigma(G_m)\), with equal integrals term by term; so each constrained
 expression is at most the corresponding full-shift expression, which is
 \(\log\varrho(A,X_m)\). If \(\varrho(A,X_m)>0\), the ergodic full-shift
-maximiser \(\mu^*\) and the pointwise maximiser \(\varepsilon^*\) are legal
+maximizer \(\mu^*\) and the pointwise maximizer \(\varepsilon^*\) are legal
 by Lemma 6, and \(\nu^*:=\Lambda_*\mu^*\), \(x^*:=\Lambda(\varepsilon^*)\)
 attain the first and third constrained expressions. For ergodicity, the
 inverse image under \(\Lambda\) of a Borel set invariant modulo \(\nu^*\)
@@ -493,7 +493,7 @@ The following are gaps or provisional premises, not results of this page.
 
 ## Attempts and scoped failures
 
-- **Last-letter labels.** Labelling an edge by its last letter
+- **Last-letter labels.** Labeling an edge by its last letter
   \(e_{m+1}\) makes a length-\(n\) path carry the letters
   \(w_{m+1}\cdots w_{n+m}\) of its underlying word, so the label words are
   the \(n\)-blocks that have an \(m\)-letter left context in \(L(X_m)\).
@@ -516,8 +516,8 @@ The following are gaps or provisional premises, not results of this page.
 - **Reading the measure supremum as constrained.** Theorem 2.1's suprema
   are over the full edge shift. Restricting them to legal paths is a
   proved step (Lemma 6) at positive growth. At zero growth, the constrained
-  equalities follow separately and legal maximisers exist, but full-shift
-  maximisers need not be legal. Neither assertion is part of the source
+  equalities follow separately and legal maximizers exist, but full-shift
+  maximizers need not be legal. Neither assertion is part of the source
   theorem's stated domain.
 - **Irreducibility or ontoness.** No assumption that \(G_m\) is strongly
   connected or that \(\sigma\) is onto \(X\) is needed anywhere above;

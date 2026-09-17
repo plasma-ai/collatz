@@ -37,7 +37,7 @@ against; its doubly logarithmic strength is recorded where it is cited.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/evertse_2014_linear_forms_logarithms/_index|evertse_2014_linear_forms_logarithms]]
 - [[library/evertse_2023_linear_forms_logarithms/_index|evertse_2023_linear_forms_logarithms]]

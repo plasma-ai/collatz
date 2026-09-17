@@ -53,7 +53,7 @@ conclusion on the automatic slice's first inhabitant. The hook: on a
 k-automatic word the exponent staircase of L601's telescope is
 k-REGULAR — the one stratum where the seed series is a Mahler-type
 object in print's own grammar (Mahler functional equations; the
-k-regular sequence shelf; the p-adic analogue of the
+k-regular sequence shelf; the p-adic analog of the
 Adamczewski–Bugeaud digit line is an unobtained trail named on the
 survey record). Either outcome files: a proof is the first
 foreign-method TIF* instance beyond hand-built mechanisms; a located

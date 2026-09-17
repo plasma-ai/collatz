@@ -133,7 +133,7 @@ The drivers and their verdict lines:
 
 - `q3_weld_check.py <out>/q3_weld_check.json` — the two-shell weld:
   independent original-seed cylinders, `tau = H` against the closed
-  packet formula, the block partition and Lemma E0 factorisation on
+  packet formula, the block partition and Lemma E0 factorization on
   literal integer prefixes, the depth-two run endpoint; three
   sign/endpoint mutations must fail (required line: `PASS q3: 8190
   packets, 3066 E0 factors, 50000 run endpoints`).

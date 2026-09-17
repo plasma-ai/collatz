@@ -18,7 +18,7 @@ checks only; NO L528 conclusion. What it checks:
           above by 6 - rho_j -> -infinity: the TM code is OUTSIDE Z'
           (measured max E' over the prefix reported);
       A5. digit-stream statistics at the horizon: #1-digits, largest 0-run
-          (falsifier direction for the non-stabilisation principle: a 0-run
+          (falsifier direction for the non-stabilization principle: a 0-run
           comparable to the horizon would be a red flag);
       A6. factor complexity p_W(n) of the coded word on a long prefix
           (evidence for the linear-complexity x exponential-height

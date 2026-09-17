@@ -43,14 +43,14 @@ The driver uses only integers and `Fraction`. Exit 0 plus the final
 2. 10,000 exact greedy blocks, with both sides of the band read as integer
    power comparisons;
 3. the suffix-score drop and `Q in {1,4}` on every checked block;
-4. the exact anchor factorisation, L379 bracket, carry comparison, and
+4. the exact anchor factorization, L379 bracket, carry comparison, and
    anchor/odd-run reciprocal comparison on honest orbit prefixes;
-5. L325's two renormalisation identities on independent odd-clock prefixes;
+5. L325's two renormalization identities on independent odd-clock prefixes;
 6. a non-orbit algebraic model with unbounded odd mantissas and total factor
    mass strictly below `1/3`, separating the two meanings of “bank”.
 
 The reverse-greedy mutation must break the band, and dropping or sign-flipping
-the bank factor must break every honest-hop factorisation. The computation
+the bank factor must break every honest-hop factorization. The computation
 cannot prove FLOOR, infinite convergence, divergence, or infinite orbit
 realization; those are proof/import obligations on the parent page.
 

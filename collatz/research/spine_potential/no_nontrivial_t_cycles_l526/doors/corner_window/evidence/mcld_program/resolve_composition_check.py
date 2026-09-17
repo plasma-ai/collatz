@@ -7,7 +7,7 @@ SS8 composition argument:
   Under the collapse-universality replacement clause, with the HONEST
   trivial charge M_r(x) per exceptional start (I_x <= M_r(x); the I_x <= 1
   charge is lawful only under collapse, which is exactly what fails on E_r)
-  and the bar's own decay normalisation |R_r| (not |X_r|), both clause-3
+  and the bar's own decay normalization |R_r| (not |X_r|), both clause-3
   routes still force E_r = emptyset at every band r >= r_2:
 
   - outright kill: the composed bound is (interval count) + sum_{E_r} M_r(x)
@@ -106,7 +106,7 @@ def main():
               r_max_early * lo_p > (A - 2 * r_max_early + 72 + margin) * q,
               "the forcing holds across the whole band range [r_2, r_max]")
 
-    # -- CONVERGE's variant (charge 1, normalise |X_r|), for the record ----
+    # -- CONVERGE's variant (charge 1, normalize |X_r|), for the record ----
     # allowance <= 46^{-r2} * |X_r|: certified below 2^{-(3.04e20)}.
     var_margin = 304 * 10**18
     check("converge_variant_allowance_also_below_1",

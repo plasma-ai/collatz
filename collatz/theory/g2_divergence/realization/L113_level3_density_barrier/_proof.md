@@ -301,7 +301,7 @@ mod-3 condition at every level; P1's chain starts at k = 1 harmlessly.
 ## 7. Remark S (freedom stratification -- why the barrier rises)
 
 At level k the model's steering freedom is the choice of mod-3^k lift
-of a mod-3^{k-1}-determined value (Lemma 1 and its analogues at the
+of a mod-3^{k-1}-determined value (Lemma 1 and its analogs at the
 other levels): the freedom lives exactly one 3-adic layer above what
 level-(k-1) data determines, and level-k derivations see that layer.
 

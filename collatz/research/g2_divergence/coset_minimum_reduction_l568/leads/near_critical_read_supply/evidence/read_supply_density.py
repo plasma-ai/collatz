@@ -12,7 +12,7 @@ Objects.
   rung (A,K), D = |2^A - 3^K| odd, margin M = 2^A / D, v = 6.
   A height-A residue R (0 < R < 2^A) reads at its lowest endpoint h = v_2(R)
   iff h >= v, its head B is odd and 2^v B < D  (class theorem).
-  For fixed h the converse parametrisation counts residues with head B at
+  For fixed h the converse parametrization counts residues with head B at
   multiplicity c_h(B) = floor(J_h(B)/2) for B odd, J_h(B) = floor((L+B-1)/D),
   L = 2^(A-h).
 

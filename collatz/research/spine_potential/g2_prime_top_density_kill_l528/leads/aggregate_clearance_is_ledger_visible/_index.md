@@ -49,7 +49,7 @@ counts with `P_i = Π_{odd t}(1 + 1/(3x_t))`.
 **The identity consumed.** `Q_i = 3d_{i+1} − 2τ_i` exactly. **Cite
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](b)** — which is
 unconditional and states the accounting identity with the witness taken as the
-*earliest later anchor realising the closed maximum* — together with
+*earliest later anchor realizing the closed maximum* — together with
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](A)/(B) for the step
 that identifies that anchor as the next pd anchor: if `ρ*` is the earliest
 attainer then `B_ρ ≤ B_{ρ*}` for every later anchor `ρ`, so `ρ*` is pd by

@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/evidence/_index|evidence/]]: Exit-determining leg for the pincer's arithmetic, identity audit
 and lane-B probe: (MASTER), the deposit recursion, anchor
-factorisation and pinch; A1 with the Gamma law and
+factorization and pinch; A1 with the Gamma law and
 Phi-monotonicity; CLOSURE, the B1 display, the jaw; cylinder
 bridge, defect localization; the twin break-site and g-parity
 separation; the counting kill on the macro families; the unified
@@ -106,7 +106,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
    (both tier 1 read live) and L577(C)(D) (tier 1 read live): on every divergent
    orbit the forced package holds — finite bank `P_inf < infinity`, NT,
-   convergent ledger — and the exact anchor factorisation
+   convergent ledger — and the exact anchor factorization
    `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to `P_inf`.
    Scope: plus lane only (no twin FLOOR). Buys: the pinch's upper jaw
    and the corner's own hypotheses as free inputs.
@@ -119,7 +119,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    `1 <= G_N <= Q_N` with `m_N > 0`; "unconditional" means no corner/NT/H2/
    FLOOR/seed hypothesis, but the statement still presumes a positive integral
    endpoint. (ii) The **pinch lemma B1**: **proved** — `(n+1) P_j < 2^{N_j}`
-   with the anchor factorisation gives `0 < x_{r_j} < 3^{D_j}`, so the residue
+   with the anchor factorization gives `0 < x_{r_j} < 3^{D_j}`, so the residue
    is its own positive representative; past `J` with `2^{N_J} > (n+1) P_inf`
    the threshold holds for every `j >= J`, no asymptotics. Conditional on the
    finite bank from step 2, not on any post-FLOOR lead. (iii) The **coherence
@@ -288,7 +288,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    zero margin that must be rechecked if the alphabet changes; without
    it the unrefined form already gives RATE. Measured growth is
    `log2 n_min ~ N_j`, so the proved floor is about a factor `9/4` off
-   and is not sharp. The catalogue has a second proved member: the
+   and is not sharp. The catalog has a second proved member: the
    regular-paperfolding code (`u_{4n} = 1`, `u_{4n+2} = 0`,
    `u_{2n+1} = u_n`), whose generating series is the paper's `G_{0,2}`
    with Mahler equation `G = 1/(1-z^4) + z G(z^2)` (their (4.6) at
@@ -854,7 +854,7 @@ Mint, hold, and intake decisions on this page's audited material
 - **Endpoint two-sided pinching is dead by exact closure.** On a realized
   orbit `(n+1) P_j = 2^{N_j}(x_{r_j}+1)/3^{D_j} = n + Gamma_j + 2^{-rho_j}`
   identically, so upper and lower jaws read at the same `j` meet with no slack.
-  The identity is a theorem (given the anchor factorisation); that it kills the
+  The identity is a theorem (given the anchor factorization); that it kills the
   lever is prose judgment. Reopening condition: any lever that does not read
   both jaws at the same index.
 - **Twin/sign, exhibited.** The `+1` enters the conversion twice —
@@ -899,7 +899,7 @@ reading.
 
 `evidence/main.py` (exit 0 = green, a few seconds) checks exactly: the
 per-step carry law against the deposit recursion and (MASTER) on all
-147 blocks of the four honest transients; the anchor factorisation with
+147 blocks of the four honest transients; the anchor factorization with
 the exact even-step bank product; the pinch identity on all 140
 past-threshold blocks (both counts pinned); the A1 storage identity,
 the exact `Gamma` increment law, and strict `Phi` monotonicity on every

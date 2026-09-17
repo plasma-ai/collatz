@@ -202,7 +202,7 @@ positions apart, so at `N=17q+r`, `0≤r<17`,
 `P_N ≥ (3^16/2^17)^q(3/2)^r → ∞`; thus every `w_b` has DIV\*. Its run
 lengths recover `b`, making `b ↦ w_b` injective and the stratum
 continuum-sized. The full proof, exact gating evidence (one firing
-mutation, on the separation family — coverage labelled on the evidence
+mutation, on the separation family — coverage labeled on the evidence
 page), and Lean pins are the
 [[research/g1_tower/tape_infinitude_form_l601/leads/pdfree_vacuity_stratum/_index|pdfree_vacuity_stratum]]
 source. The stratum is also HARMLESS: no eventually-pd-free word is

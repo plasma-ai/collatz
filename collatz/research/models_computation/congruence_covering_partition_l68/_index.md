@@ -6,7 +6,7 @@ desc: |
   exact minimal automaton sizes. The open question is a growth law for
   the minimal ND_k automaton sizes, whose k <= 22 sequence stalls at
   non-Beatty levels (near-plateaus 24/25, 111/112, 1581/1582). Also
-  kept: the catalogued attack surface, including the two statement
+  kept: the cataloged attack surface, including the two statement
   wordings refuted and repaired at source.
 tags: []
 sources: []
@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/models_computation/_index|..]]
 
-[[research/models_computation/congruence_covering_partition_l68/doors/_index|doors/]]: Doors of L68: the walled refutation program cataloguing the
+[[research/models_computation/congruence_covering_partition_l68/doors/_index|doors/]]: Doors of L68: the walled refutation program cataloging the
 recorded independent attack surface (fresh DP, brute force,
 exhaustive automaton comparison, layer-2 recount, and the repaired
 novelty clause), and the open program for a growth law of the

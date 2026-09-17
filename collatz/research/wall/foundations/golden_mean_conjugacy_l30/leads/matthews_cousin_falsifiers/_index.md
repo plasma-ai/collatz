@@ -85,7 +85,7 @@ setting differs, the door stays dormant under its own law, and
 nothing here answers its question.
 
 **Library state.** The corpus library/_index.md holds only Matthews-Watts
-ergodicity, catalogued as an obstruction
+ergodicity, cataloged as an obstruction
 ([[library/collatz|the Collatz catalog]]), and the annotated
 bibliography that pins the entries above; the divergent-example
 papers themselves are absent and want acquisition rows.

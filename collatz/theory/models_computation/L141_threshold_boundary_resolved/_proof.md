@@ -211,7 +211,7 @@ at all, polynomials being Q-valued, so (GM) holds vacuously. Either way the
 habitat statement stands; the ordinal case stays open only on the killing side,
 as
 [[research/models_computation/nonaffine_boundary_empty_l140/doors/beyond_the_seeded_shapes/_index|L140's
-residual catalogue]] records. Together with L140 (capped v_2 keying dead for
+residual catalog]] records. Together with L140 (capped v_2 keying dead for
 every cutoff; lex secondaries dead), the growing-modulus territory is not a
 corner case: it is the necessary habitat of any surviving MS certificate, and
 (c-inf) being blocked-not-decided is the honest frontier of the whole MS
@@ -261,7 +261,7 @@ COROLLARY (D' mirror)) — a fortiori no D' threshold-form
 boundary exists.
 No sound-for-both-signs mechanism derives a descent conclusion,
 so the sign duty is respected: the kill consumes the tie-forcing
-families of the 3n+1 realized digraph, and its D' analogue holds
+families of the 3n+1 realized digraph, and its D' analog holds
 for the separate (cycle) reason.
 
 ## Machine check

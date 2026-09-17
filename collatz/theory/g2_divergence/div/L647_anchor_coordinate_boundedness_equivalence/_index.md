@@ -43,10 +43,10 @@ statement: |
   L325, both tier 1 read live, and L577(C)(D), tier 1 read live,
   over L683 FLOOR, tier 1) on every divergent positive T-orbit:
   finite bank P_inf < infinity, NT, convergent ledger, and the exact
-  anchor factorisation x_{r_j} + 1 = (n+1) 2^{rho_j} P_j with P_j
+  anchor factorization x_{r_j} + 1 = (n+1) 2^{rho_j} P_j with P_j
   the even-step bank product, prod over even steps of (1 + 1/(x_i+1)),
   increasing to P_inf; (B1, pinch, tier-0 candidate, conditional on
-  the finite bank) (n+1) P_j < 2^{N_j} with the anchor factorisation
+  the finite bank) (n+1) P_j < 2^{N_j} with the anchor factorization
   gives 0 < x_{r_j} < 3^{D_j}, so the residue is its own positive
   representative -- past J with 2^{N_J} > (n+1) P_inf the threshold
   holds for every j >= J, no asymptotics. CLAIM (the equivalence, in

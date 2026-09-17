@@ -1,7 +1,7 @@
 ---
 name: research/wall/value_floors/segment_exchange_ledger_collapse_l471/doors/deeper_cap_exchange
 desc: |
-  The cap-3 exchange analogue: a seam lemma and closure theorem
+  The cap-3 exchange analog: a seam lemma and closure theorem
   at depth cap 3, which would collapse the cap-3 reader hunt onto
   the lag multiset as at cap 2. The floor direction stands
   (L472), but the cap-3 clause inventory beyond the ramp -- the
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/value_floors/L471_segment_exchange_ledger_collapse/_index|L471]]
 closes the reader hunt above the lag multiset at depth cap 2. The
-same collapse at cap 3 would need the cap-3 analogues of both
+same collapse at cap 3 would need the cap-3 analogs of both
 lemmas: a locality lemma (the suffix functional as a w(3)-window
 form on capped words -- the window arithmetic is on
 [[theory/wall/value_floors/L310_blindness_boundary/_index|L310]]) and a
@@ -30,7 +30,7 @@ seam lemma deriving a universal opening signature from the
 committed cap-3 clauses. The floor direction at cap 3 stands as
 [[theory/wall/value_floors/L472_mean_lag_floor_cap3/_index|L472]], but
 the cap-3 clause inventory beyond the ramp (the entry-gate and
-gap-cap analogues that would force the seam signature) is
+gap-cap analogs that would force the seam signature) is
 uncommitted sibling terrain, so the exchange theorem has no
 committed clauses to ride on.
 

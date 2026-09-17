@@ -96,7 +96,7 @@ case is maximal.** The covered configurations are exactly
 
 The `(m,s) = (2; 2,2)` row uses (1.11)'s FIRST leg,
 `γ = β + 5/32 − 289/(900π²) − Z(4,1)`, and fails as well — so the
-perimeter is not an artefact of one leg of (1.11).
+perimeter is not an artifact of one leg of (1.11).
 
 **Exact certificates, no floating point.**
 

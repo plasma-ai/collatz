@@ -95,7 +95,7 @@ these carrier forms and nothing more.
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] (tier
 0) names the theorem as "the bridge" of its argument, "read here in two
 published forms" (the two carriers), lists the book among the archimedean
-analogues of its THEOREM NT, and records that the book was not inspected
+analogs of its THEOREM NT, and records that the book was not inspected
 "beyond its table of contents";
 [[theory/g1_tower/L696_doubling_ladder_mahler_class/audit|L696's audit]]
 lists the monograph as a general reference and consumes no theorem from
@@ -107,7 +107,7 @@ script `padic_mahler_instance.py` checks a hypothesis it labels
 "Nishioka 1.5.1: m n^2 < rho^2", a chapter 1 statement not read here and
 carried by no card;
 [[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|sturmian_corridor_annex]]
-asks for a 2-adic-point analogue of "the Nishioka-type value statement"
+asks for a 2-adic-point analog of "the Nishioka-type value statement"
 and records none confirmed in print. The p-adic Mahler-value cards
 [[library/wang_2006_padic_transcendence_mahler_values/_index|Wang (2006)]]
 and

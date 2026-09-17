@@ -7,7 +7,7 @@ desc: |
   minimum in (T', T' + 2^58], T' = (3^K - 2^K)/(2^A - 3^K) the cell
   floor. Certified integer census of 1,042,488,102 candidates, zero
   survivors, exact whole-slice accounting; unconditional at the
-  cell, m-free. The 2^60 analogue is NOT asserted. Proved; map:
+  cell, m-free. The 2^60 analog is NOT asserted. Proved; map:
   shortcut T.
 tags: []
 sources: []

@@ -153,7 +153,7 @@ the counter/Parikh one, where the printed shelf now reaches:
 ω-regular separability of Büchi VASS languages is decidable
 (STACS 2023 — and its inseparability-witness discipline is the wall
 half's template); separability of Parikh automata is decidable
-(ICALP 2017) while the visibly-one-counter analogue is undecidable;
+(ICALP 2017) while the visibly-one-counter analog is undecidable;
 the ambient ω-Parikh theory is printed (FSTTCS 2022; its
 blind-counter variant is the class-(α) vocabulary above); and the
 WSTS corollary — if the two sides land in one WSTS class,

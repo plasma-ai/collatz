@@ -119,7 +119,7 @@ prefix. Hence no charge assigning a summable total from the
 bounded-seed transcript alone can exist: the same transcript occurs on
 convergent orbits with arbitrarily large prior S, and a shape-dependent
 charge growing on the deep spikes is not summable. The clock-coupling
-gap (obstruction (ii)) is *realised* by the witness, not assumed away:
+gap (obstruction (ii)) is *realized* by the witness, not assumed away:
 N_m is tame BEFORE the 1^{d_m} spike and s_m is shallow-pd AFTER it, at
 multiplier > (3/2)^{d_m}. **Reopening condition:** a charge that reads
 the funding stream at the germ's own base value (not the seed

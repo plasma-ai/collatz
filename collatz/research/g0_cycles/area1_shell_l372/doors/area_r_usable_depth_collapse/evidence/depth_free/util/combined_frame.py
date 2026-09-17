@@ -19,7 +19,7 @@ extra freedom here):
 and C = SUM(terms) == D_r rho(w')  (mod D_j).  Each term may then be moved
 along the lattice direction (u, v) -> (u + k p_j, v - k q_j), which is the
 identity 2^{p_j} == 3^{q_j} (mod D_j) and so preserves the class; k ranges over
-the shift set.  Normalising by the (possibly negative) exponent minima gives
+the shift set.  Normalizing by the (possibly negative) exponent minima gives
 C', still congruent to a unit times C.  A certificate is 0 < |C'| < |D_j|.
 
 Every accepted certificate is re-checked against D_r rho(w') mod D_j, so an

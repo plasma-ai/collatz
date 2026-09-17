@@ -4,7 +4,7 @@ desc: |
   Door RETIRED TO INSURANCE post-FLOOR: SC_HIRC's object family
   (escaping germs with cofinal W-tameness) is EMPTY on divergent
   orbits by L683 + L325(e) (tier 1 both), so the WITHOUT-FLOOR
-  programme survives only as insurance against L683's loss. The
+  program survives only as insurance against L683's loss. The
   door's L581/SC_HIRC structure and dead-list bricks are
   FLOOR-independent (audited row by row); reopening condition:
   L683 refuted or downgraded. Live successor obligation:

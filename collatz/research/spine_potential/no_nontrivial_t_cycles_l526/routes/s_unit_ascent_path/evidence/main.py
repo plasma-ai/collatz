@@ -10,7 +10,7 @@ Transcribed to F_2[t] by 2 -> t, 3 -> 1 + t, a word w = (l_1, ..., l_K)
     e_j = l_1 + ... + l_j (e_0 = 0),
     Delta_t = t^A + (1+t)^K            (char 2: + is -),
 
-the exact analogue of the integer carry rho and conductor Delta. This
+the exact analog of the integer carry rho and conductor Delta. This
 script verifies, in exact GF(2) polynomial arithmetic (integers as bit
 masks, standard library only, deterministic, under a minute):
 
@@ -30,7 +30,7 @@ masks, standard library only, deterministic, under a minute):
     strictly below A/2. The linear-in-A gcd degree is a property of the
     cells (K, A) = (2^k - 1, 2(2^k - 1)), not of F_2[t] words at large.
  5. The mechanism: the char-2 Frobenius (1+t)^(2^k) = t^(2^k) + 1,
-    checked for k = 2, 3, 4 — the identity that has no integer analogue.
+    checked for k = 2, 3, 4 — the identity that has no integer analog.
 
 Exit 0 = every check passes; writes output/results.json.
 """

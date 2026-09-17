@@ -331,7 +331,7 @@ The restatement chain, with standings:
 
 Choosing `d_{N+1}` at each hop to violate exactness degenerates:
 `b_N` is even at every hop, so both choices violate, the rule never
-binds, and the word drifts into the constant depth-two neighbourhood
+binds, and the word drifts into the constant depth-two neighborhood
 already closed by the periodic dichotomy
 ([[theory/g2_divergence/zeta/L268_chi_completeness_rotation/_index|L268]](a),
 [[theory/g2_divergence/zeta/L440_truncated_explicit_formula/_index|L440]](c)).
@@ -441,7 +441,7 @@ Fraction comparison; run commands and green lines on its card.
 the exclusion law, the cap law, the `O(q^4)` factor bound and the
 greedy kill are **candidate proofs awaiting adversarial audit**; every
 certificate table is **computational evidence** at exactly its stated
-range; the trichotomy reading is **prose judgment**, labelled where it
+range; the trichotomy reading is **prose judgment**, labeled where it
 appears. No tier is asserted; nothing here has been through an
 independent pass.
 
@@ -712,7 +712,7 @@ Rungs per clause: the construction, strip, corner-conjunction membership,
 factor bound, and the kill below `θ*` are **candidate proofs awaiting
 adversarial audit** (tier 0); the `θ = 1/4` certificate tables are
 **computational evidence** at exactly their stated ranges; the two closing
-readings are **prose judgment**, labelled. Extra conventions here:
+readings are **prose judgment**, labeled. Extra conventions here:
 `μ = log₂3`, `β = log₂(4/3) = 2 − μ`, `θ₀ = β/λ = 0.7095…`.
 
 #### The θ-bracket family

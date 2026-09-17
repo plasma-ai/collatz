@@ -165,7 +165,7 @@ checked exactly.
 - [x] Fixed-depth halo exclusion is walled — depth blindness is proved, and the
   decisive depth re-poses the problem
   ([[research/wall/adelic/halo_law_l219/doors/halo_depth_exclusion/_index|halo_depth_exclusion]]).
-- [ ] A wild-prime analogue of the law — run/block-statistic rules killed at
+- [ ] A wild-prime analog of the law — run/block-statistic rules killed at
   p = 5 and machine-refuted for every wild p <= 59, open beyond —
   [[research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue/_index|o2_wild_prime_analogue]].
 - [ ] Tier 0 — author-recorded only; independent fresh-context

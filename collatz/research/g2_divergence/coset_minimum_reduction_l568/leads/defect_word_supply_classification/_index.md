@@ -79,7 +79,7 @@ exactly the conductors that carry the witnesses.
   4069, 4087 — all tiny — and 527345 with I = 1728 vs 1074 residues).
 - **And the same vacuity is certified on L568's own recursive domain** —
   not merely on the calibration grid. Exact ⟨2⟩-coset partition at the
-  rungs with D < 10^7, discrete-log labelling (every dlog pow-verified)
+  rungs with D < 10^7, discrete-log labeling (every dlog pow-verified)
   at the rest: the pooled supply is surjective at depth 0, 0, 1, 1, 2, 2,
   1, 2 at the eight non-degenerate rungs, with
   `I = 1, 1, 4, 4, 48, 112, 32, 1920` — at (149,94) from the full

@@ -12,7 +12,7 @@ Checks:
       k) and the block deposit recursion
       c_{j+1} = 3^{d_{j+1}} c_j + 2^{N_j} (3^{d_{j+1}} - 2^{d_{j+1}})
       agreeing exactly at every block.
-  C2  Anchor factorisation: x_{r_j} + 1 = (n+1) 2^{rho_j} Q_j with
+  C2  Anchor factorization: x_{r_j} + 1 = (n+1) 2^{rho_j} Q_j with
       Q_j = prod over even steps (1 + 1/(x_i+1)) exact rational and
       strictly increasing in j (2^{rho_j} = 3^{D_j}/2^{N_j} exact).
   C3  PINCH: past the effective threshold (n+1) Q_j < 2^{N_j}, the least
@@ -303,7 +303,7 @@ def run_orbit_checks():
             # C1b: MASTER.
             if (1 << N) * x != threeD * n + c:
                 fail("C1-master", f"seed {n} D={D}")
-            # C2: anchor factorisation via the even-step bank product.
+            # C2: anchor factorization via the even-step bank product.
             if (x + 1) * (1 << N) * Q.denominator != (n + 1) * threeD * Q.numerator:
                 fail("C2-factorisation", f"seed {n} D={D}")
             # C3: pinch past the effective threshold.

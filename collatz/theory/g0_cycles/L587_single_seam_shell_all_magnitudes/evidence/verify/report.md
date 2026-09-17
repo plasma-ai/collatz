@@ -184,7 +184,7 @@ vacuous; (\\mu=1) is the previously excluded L372 area-1 shell.
    magnitude-2 hits; replacing one (D_5) test modulus by (1) injects a
    claimed-range hit. Every control prints `VERDICT=FAIL` and exits nonzero.
 
-The neighbouring evidence-clause discipline bites here: neither the false
+The neighboring evidence-clause discipline bites here: neither the false
 (V\\ge-1) sentence nor the omitted intermediate magnitudes had a frozen leg that
 would turn red. Ensemble deduplication is not applicable.
 

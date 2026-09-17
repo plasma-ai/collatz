@@ -152,7 +152,7 @@ divergent orbits); nothing here decides G0-shaped questions -- the
 infinite branch of (a) is precisely a nontrivial in-block cycle,
 which for the charter map on positives is the cycle face's
 territory. Known scope pins, recorded honestly: the cap is
-in-block; its O(j)-strength CROSS-RUN transplant (a chain analogue
+in-block; its O(j)-strength CROSS-RUN transplant (a chain analog
 across same-block runs) is obstructed in the source program's later
 motion (registry row L390's Theorem B, plain text -- not filed in
 this corpus), so consumers attacking the spray residual should not

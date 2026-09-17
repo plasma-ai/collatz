@@ -3,7 +3,7 @@
 
 The corner claim rests on  rho(w) >= 3^(K-1) * M_w  with
 M_w = sum_m 2^(d_m) 2^((m-beta)/K).  Here that inequality (and the matching
-upper bound with the factor R) is checked LITERALLY at analogue cells by
+upper bound with the factor R) is checked LITERALLY at analog cells by
 exhaustive enumeration, with a control that must fire.
 """
 from decimal import Decimal, getcontext

@@ -113,7 +113,7 @@ mod 2^k into first-dip classes and the never-dipped set ND_k, with the
 exact minimal automaton sizes. The open question is a growth law for
 the minimal ND_k automaton sizes, whose k <= 22 sequence stalls at
 non-Beatty levels (near-plateaus 24/25, 111/112, 1581/1582). Also
-kept: the catalogued attack surface, including the two statement
+kept: the cataloged attack surface, including the two statement
 wordings refuted and repaired at source.
 
 [[research/models_computation/cousin_kill_rig_l42/_index|cousin_kill_rig_l42/]]: Approaches around L42's 3n-1 tag rig D' and its sign gate for
@@ -223,7 +223,7 @@ margin/Q corollary's converse, which nothing downstream needs yet.
 [[research/models_computation/negation_conjugation_transducer_l491/_index|negation_conjugation_transducer_l491/]]: Around the negation conjugation transducer: making the sufficient-only
 fusion principle decide something where no fixed-point boundary
 analysis exists (weighted or automatic-class state spaces, beyond
-L70's exact law); a catalogue of where to probe the argument (the s =
+L70's exact law); a catalog of where to probe the argument (the s =
 0 corner, the all-integers quantifier on t, the class-track-only
 tensor, one-sided fusion bookkeeping); and a walled map of instrument
 classes that cannot read the sign of b, each kill author-recorded with

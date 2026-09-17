@@ -337,7 +337,7 @@ so `sum_{i<N} delta_i = E log_r 2 - D(t) + O(1)` with drift `D(t) = sum_{odd j<t
 p = 0.557525... ,   1 - p = 0.442475...
 ```
 
-so any divergent orbit whose offsets lie in `E_8`'s language must hit that block density. Labelled computational evidence because it inherits N3's height cap.
+so any divergent orbit whose offsets lie in `E_8`'s language must hit that block density. Labeled computational evidence because it inherits N3's height cap.
 
 **Attribution.** N4's asymptotic content is the classical odd-density/stopping-time accounting (Terras 1976; Everett 1977; the `log 2 / log 3` threshold) written in tape coordinates — stated here so the filing does not present it as novel. What is not classical is N2's exact per-step threshold and N3's local forbidden factors.
 
@@ -367,7 +367,7 @@ so any divergent orbit whose offsets lie in `E_8`'s language must hit that block
 
 **Deviation from the rotation, measured (computational evidence, `k <= 59`).** The realized threshold is `2 n_{k-1}`, the ideal one `2 M (3/2)^{k-1}`; they differ by `2 theta_{k-1} < 2`. Hence **at most two even sources per length class** disagree with the rotation coding — a count that does not decay (`theta_k` does not tend to 0) but whose density within the class decays like `(2/3)^k`. Measured: `len⟨n⟩ = floor(log_r n - log_r M)` fails at exactly one `n` per class for `k = 4..44` (41 exceptions total); the offset criterion disagrees at 1–2 even `x` per class for `k = 5..59` (75 total), e.g. 1 exceptional source out of `1.3 x 10^10` at `k = 59`.
 
-**Consequence for (G3).** The residual channel is now named exactly: the deviation of the realized offset word from a rigid rotation *is* the `ceil`-jitter sequence `theta_k` of the `ceil(3x/2)` recursion — the route's recorded Z-number data in its own coordinate — together with the odd step's `O(1/x)` drift `log_r(1 + 1/(3x))`, which perturbs the intercept but no longer the factor statistics once `x` is large. (G3)'s tail-coherence demand becomes: can an orbit persistently occupy the `O(1)`-per-class exceptional sources? Sharp and well-posed, where the previous formulation was not. No kill follows, and none is claimed: a Sturmian offset word is compatible with every deficit behaviour, its mean being pinned to `log_r 2` by N4 (N8 sharpens this to bounded discrepancy). Content flows inward only; nothing is exported to the Z-number problem.
+**Consequence for (G3).** The residual channel is now named exactly: the deviation of the realized offset word from a rigid rotation *is* the `ceil`-jitter sequence `theta_k` of the `ceil(3x/2)` recursion — the route's recorded Z-number data in its own coordinate — together with the odd step's `O(1/x)` drift `log_r(1 + 1/(3x))`, which perturbs the intercept but no longer the factor statistics once `x` is large. (G3)'s tail-coherence demand becomes: can an orbit persistently occupy the `O(1)`-per-class exceptional sources? Sharp and well-posed, where the previous formulation was not. No kill follows, and none is claimed: a Sturmian offset word is compatible with every deficit behavior, its mean being pinned to `log_r 2` by N4 (N8 sharpens this to bounded discrepancy). Content flows inward only; nothing is exported to the Z-number problem.
 
 ## N6. The `11` ban for consecutive halvings: exception set exactly `{4}`
 
@@ -393,13 +393,13 @@ Consequence at candidate rung for the computed range: a realized pass sequence w
 
 The conjecture this computes toward — for every factor length `m` there is a finite `k(m)` with `L(E_{k(m)})`'s length-`<= m` factors exactly Sturmian — is **not claimed**; whether the per-height union underlying each `E_k` stabilizes at all heights is the same `n_ell`-mantissa (Z-number-wall) question as N3's cap.
 
-## N8. Bounded discrepancy: the factor-forcing programme has a ceiling
+## N8. Bounded discrepancy: the factor-forcing program has a ceiling
 
 > **CANDIDATE THEOREM N8 (candidate proof, tier 0).** If an infinite offset word is the Sturmian coding of the rotation by `alpha` (any intercept), then its partial sums satisfy `|sum_{i<N} delta_i - N log_r 2| <= 1` for every `N`. Consequently a Sturmian offset word imposes no constraint on the deficit `Delta(t) = O(t) - sum delta_i` beyond the exact mean: the deficit demand `Delta -> inf` is decided entirely by the printed schedule against `E(t) log_r 2 + O(1)`.
 
 *Proof.* With `w_i = 1` iff pass `i` wraps (i.e. `delta_i = 1`), `sum_{i<N} w_i = floor(phi + N alpha) - floor(phi)` for the intercept `phi` — the defining counting identity of the mechanical word — so `|sum w_i - N alpha| <= 1`; and `delta_i = 2 - w_i` gives `sum delta_i = 2N - sum w_i = N(2 - alpha) ± 1 = N log_r 2 ± 1`. ∎
 
-**Programme consequence (conditional, stated as such).** N7 computes the exact window hierarchy converging, on the probed horizon, to precisely the Sturmian language. IF that convergence is the true limit (per factor length — the Z-wall-capped conjecture above), then the entire factor-forcing line has a proven ceiling: its limit object is a language every word of which is compatible with the H1 deficit demand by N8. A kill in this coordinate then cannot come from factor structure at any window scale; it must come from the coherence channel — the intercept dynamics under the forced writes, i.e. which `theta`-exceptional sources an integral orbit can persistently occupy. This extends N4's walling brick from means to all factor-level structure, conditionally; the unconditional parts are N4 (means) and N8's discrepancy identity.
+**Program consequence (conditional, stated as such).** N7 computes the exact window hierarchy converging, on the probed horizon, to precisely the Sturmian language. IF that convergence is the true limit (per factor length — the Z-wall-capped conjecture above), then the entire factor-forcing line has a proven ceiling: its limit object is a language every word of which is compatible with the H1 deficit demand by N8. A kill in this coordinate then cannot come from factor structure at any window scale; it must come from the coherence channel — the intercept dynamics under the forced writes, i.e. which `theta`-exceptional sources an integral orbit can persistently occupy. This extends N4's walling brick from means to all factor-level structure, conditionally; the unconditional parts are N4 (means) and N8's discrepancy identity.
 
 ## N9. The exact lifted-phase engine, and the `+1` as a nonnegative drift
 
@@ -704,7 +704,7 @@ The table's search ceiling is `m < 60`; values reported at 59 by the
 evidence are the ceiling, not the true `M(H)` (`U2_UNIFORM_FENCE`,
 `R5_G_AND_FENCE_TABLES`).
 
-**Rate (conditional result, labelled as such).** Any effective
+**Rate (conditional result, labeled as such).** Any effective
 irrationality measure `|| k beta || >= c k^(-kappa)` — of the kind
 Baker-type theory for linear forms in two logarithms supplies — upgrades
 `M(H) -> infinity` to `M(H) >= (c' n_H)^(1/(1+kappa))`, polynomial in the
@@ -729,7 +729,7 @@ often in the offset word, hence all Sturmian, hence lies in `X_alpha` (a
 subshift is determined by its language). The offset word is infinite
 because every infinite orbit has infinitely many even passes (D2/N4). ∎
 
-**Consequence for the programme (the load-bearing use).** N8 proved that
+**Consequence for the program (the load-bearing use).** N8 proved that
 a Sturmian offset word has discrepancy `|sum_(i<N) delta_i - N beta| <= 1`
 and drew the factor-forcing ceiling *conditionally* on the window
 hierarchy converging to the Sturmian language — a conditional standing on
@@ -1318,7 +1318,7 @@ heights `k_(l+1)` are distinct; the exits are distinct orbit values
 `n_(a_l)`, so the `a_l` are distinct. Hence both sums are dominated by
 `sum_(j >= 1) r^(-j) < infinity`. ∎
 
-**Rate (conditional result, labelled as such).** Any effective irrationality
+**Rate (conditional result, labeled as such).** Any effective irrationality
 measure `|| M alpha || >= c M^(-lambda)` — Baker-type linear forms in two
 logarithms, the same generic citation shape N14's rate remark already
 carries — upgrades N20.2 to exponential sparsity in the height:
@@ -1773,7 +1773,7 @@ alone, now with `sum_l ||M_l alpha|| < 6033` absolute (N23\*\*) and the
 low-region occupation sublinear (N24.1). The wanted instrument is
 unchanged in kind: an upper bound on consecutive boundary-hit pass-gaps.
 The occupancy route to that upper bound fails for a nameable reason: the
-occupancy budget is a lifetime budget over a region, not a localisation
+occupancy budget is a lifetime budget over a region, not a localization
 in time — nothing forbids the inter-hit passes from happening above the
 hit's height, so bounding `M_l` needs a re-descent count placed in time,
 which N24 does not supply.
@@ -2439,7 +2439,7 @@ Two footholds. First, N27.0's `F = q_m x_m/n` turns the jaw into
 be whose `m`-pass excursion at least triples while spending `o >= m+2` odd
 steps. Second, the accounting that kills the ghost: a leading zero-run of length
 `Z` forces `v_2(n) = Z+1`, each pass spends `h_j` further bits through
-`2^(h_j) | (y_j+1)`, totalling the `N = m + o` bits of the parity word, against
+`2^(h_j) | (y_j+1)`, totaling the `N = m + o` bits of the parity word, against
 `C_m <= 2^m`. Turning that accounting into an inequality on `n` is the whole of
 (Q-INT).
 
@@ -2537,7 +2537,7 @@ python3 collatz/theory/spine_potential/L607_transducer_carry_sustainability/deri
 
 The executed run reports Q1–Q6 and four subprocess mutations in `output/report.json`; Q4 checked 3,193,745 realized transitions across the exhaustive and calibration corpus. The finite checks make no limit claim. Four mutations fail by the intended named predicates: deletion of the write-1 (`Q1_GROWTH_LAW`), tightening the sharp scale bound (`Q2_SCALE_BOUNDS`), deletion of a rebuilt NFA edge (`Q4_WINDOW_ACTION`), and insertion of an accepted word into the forbidden list (`Q5_OFFSET_LANGUAGE`).
 
-Independent verifier legs under `evidence/util/` (stdout-only; each states what it checks and fails loudly by predicate name): `independent_check.py` (V1–V8: length classes, growth law, scale bounds, offset criterion, realized `11`/`121`/`12121` hunts, mean offset, window states), `compare_artifact.py` (the exact relation `E_k` versus the generated `output/window_automata.json`), `block_density.py` (the block characterisation and forced density), `sturmian.py` and `sturmian_by_height.py` (the rotation identification and its measured deviation by height), `resolve_check.py` (S1–S6: a fourth implementation — length classes, offset rule, exact relation with through-12 forbidden factors, the artifact's `minimal_forbidden_through_12` fields, the boundary-certified Sturmian comparison, and the realized gap-factor census), `ek_probe.py` (N7's `k = 9..14` computation).
+Independent verifier legs under `evidence/util/` (stdout-only; each states what it checks and fails loudly by predicate name): `independent_check.py` (V1–V8: length classes, growth law, scale bounds, offset criterion, realized `11`/`121`/`12121` hunts, mean offset, window states), `compare_artifact.py` (the exact relation `E_k` versus the generated `output/window_automata.json`), `block_density.py` (the block characterization and forced density), `sturmian.py` and `sturmian_by_height.py` (the rotation identification and its measured deviation by height), `resolve_check.py` (S1–S6: a fourth implementation — length classes, offset rule, exact relation with through-12 forbidden factors, the artifact's `minimal_forbidden_through_12` fields, the boundary-certified Sturmian comparison, and the realized gap-factor census), `ek_probe.py` (N7's `k = 9..14` computation).
 
 The short-factor package N9-N15 carries three further exit-determining
 legs under `evidence/util/`, each with its own isolated mutation battery

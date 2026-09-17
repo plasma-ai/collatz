@@ -12,7 +12,7 @@ those rungs via discrete logarithms:
   * (Z/D)* = prod_p (Z/p)* (D squarefree, asserted), each cyclic with a
     certified generator (all prime factors of p-1 checked).
   * dlog by Pohlig-Hellman + BSGS; every dlog re-verified by pow().
-  * Q = (Z/D)*/<2> labelled through the diagonalized relation lattice:
+  * Q = (Z/D)*/<2> labeled through the diagonalized relation lattice:
     A = prod Z/(p-1), t = dlog vector of 2, lattice L = rows of
     [diag(p-1); t]; column reduction V with diagonal form s gives
     label(u) = (dlog(u) . V) mod s.  |Q| = prod s_i, cross-checked against

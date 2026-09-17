@@ -274,7 +274,7 @@ cylinder's exact count differs from `N_20 / M_L` by less than one, so
 `|(C_3 - C_2) - N_20 p_L| < 137,670`; the actual sum of absolute corrections
 is about `18,560`. Comparison only, under L620(C) and (D) provisionally: the
 residual lies about `16.8` below `N_20 sigma_3` at L620's displayed bracket
-`[0.066220417180682, 0.066220417180685]`, the analogue of L718's depth-two
+`[0.066220417180682, 0.066220417180685]`, the analog of L718's depth-two
 gap of between `9` and `10`. The finite residual fraction
 `0.066220417149441...` is an integer proportion and `sigma_3` is a Haar
 probability; they are not identified, and no Haar mass removes or bounds

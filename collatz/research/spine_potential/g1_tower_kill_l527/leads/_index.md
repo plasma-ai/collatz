@@ -99,7 +99,7 @@ its residue is irrationality over Q and an exact block-margin
 identity.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/_index|descriptive_axis_wall/]]: The wall on descriptive-axis instruments (candidate proof; tier 0):
-no complexity-, effective-dimension- or randomness-flavoured demand
+no complexity-, effective-dimension- or randomness-flavored demand
 law can serve the rank-1 door. W1 (cited from L601): R_N -> infinity
 IS the target, never a reduction. W2: realizable words are
 computable, so the dimension criterion is vacuous on L527's
@@ -147,7 +147,7 @@ POSITIVE topological entropy, the first on this class -- and the
 arbitrary-polynomial cap (H_infty) at full exponential complexity
 (candidate proof). A companion w_FS attains the full-shift 2^K
 ceiling with the same cap, making the fence's SUBEXPONENTIAL
-hypothesis un-wideable. A re-parameterised W_dB mechanism; novelty
+hypothesis un-wideable. A re-parameterized W_dB mechanism; novelty
 owed. Positional only: closes nothing.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/g1_function_field_fence/_index|g1_function_field_fence/]]: The G0 function-field fence transported to the S-unit alignment
@@ -268,7 +268,7 @@ map F_{3/2}, so carry-decoupling seed counting is the published
 ghost-killing instrument class; the transplant obligation is a
 sparse-confinement decoupling (H1 confines only pd times, published
 needs every step), yielding an explicit O(x^gamma) count of
-H1-prefix realizers — finitisation currency, an instrument ceiling,
+H1-prefix realizers — finitization currency, an instrument ceiling,
 never the kill; bridge obligation stated.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/merged_immune_geography/_index|merged_immune_geography/]]: The wall's silence and the bridge's sub-critical immunity are one
@@ -357,10 +357,10 @@ published p-adic windows covering L3 are the Väänänen–Wallisser
 pair (1989 imported on the ramp lead; 1991 measure strength) — the
 fence's force is entirely off-ray.
 
-[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The SUST finitisation step named exactly: (S) ⟺ (S_tail) ∧ RDX
+[[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting/]]: The SUST finitization step named exactly: (S) ⟺ (S_tail) ∧ RDX
 (candidate proof), and word-level RDX is FALSE by the burst–cooldown
 witness w*, an explicit DIV* word meeting every positional corpus
-law — so a finitisation proof must consume ν(w)-integrality on the
+law — so a finitization proof must consume ν(w)-integrality on the
 DIV* ∧ ¬H1 class, and RDX-TIF is a second Bernstein–Lagarias slice
 disjoint from TIF*'s. The steering lemma prescribes a realizer digit
 per cycle: enemy words with 2-adically irrational realizers, and the
@@ -468,7 +468,7 @@ itself.
 definitions, the conditional (S) ⟹ L527 at candidate proof, the
 zero-threshold obstruction SUST(B,0) = ∞, and the strength
 sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts
-beyond L527 is the finitisation step, exhibited non-free by a
+beyond L527 is the finitization step, exhibited non-free by a
 dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
 with its computational record and calibration, the R-A
 pd-sparsity law, and the FS-escape steer with its negative
@@ -476,7 +476,7 @@ answer.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residue_floor/_index|sustainable_class_residue_floor/]]: The sustainable-class residue floor: ∃G_V ↑ ∞ bounding below the least
 odd seed realizing a V-sustainable pd-interval of clock length L — any
-growing G_V finitises (S) with explicit F(B). The fixed-t rung is
+growing G_V finitizes (S) with explicit F(B). The fixed-t rung is
 candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
 the relaxation wall; (b) closes as a question (the pin-floor transfer
 is an identity); the counting face must supply G_V, whose problem now

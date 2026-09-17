@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CV3: the branch-violating escape class (CONVERGE 4.10 new work).
 
-CV2's criterion localises non-realization to ONE hop with modulus <= 8.  That
+CV2's criterion localizes non-realization to ONE hop with modulus <= 8.  That
 turns the diagonal construction into a one-valuation greedy choice:
 
     having fixed d_0..d_N (hence b_N), compute v = v_2(3^{d_N} b_N + 1);
@@ -73,7 +73,7 @@ def build(hops: int, control, forced_depth_when_free: int | None = None):
             forced_one += int(options[0] == 1)
             pick = options[0]
         depths.append(pick)
-        # record the realised violation at hop n (uses d_{n+1} just chosen)
+        # record the realized violation at hop n (uses d_{n+1} just chosen)
         tested += 1
         violations += int(v2(3 ** depths[n] * b + 1) != 1 + depths[n + 1])
         if n % max(1, hops // 6) == 0 or n == hops:

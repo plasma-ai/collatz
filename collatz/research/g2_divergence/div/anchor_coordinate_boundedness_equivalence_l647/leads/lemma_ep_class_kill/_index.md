@@ -118,7 +118,7 @@ rational-versus-integer step.
 
 **What would sharpen this.**  Author the candidate proof at claim
 standard (the assembly above written out, junction bookkeeping included);
-run the battery over a catalogue of EP profiles beyond the two
+run the battery over a catalog of EP profiles beyond the two
 representatives — including at least one cell with `m >= 1` AND
 `d > 1`, the parameter region where a wrong profile constant is
 visible (the two filed profiles have `m = 0` or `d = 1`, where the

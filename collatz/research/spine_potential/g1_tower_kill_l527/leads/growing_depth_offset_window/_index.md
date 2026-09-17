@@ -126,7 +126,7 @@ Let `z_0, z_1, …` follow unit-gap blocks `A_d(z) = (3^d z + 2^d)/2^{d+1}`
 with all depths `d_j ≥ 2`, and take `N_j`, `D_j`, `ρ_j`, `S_j` exactly as
 on the steady-drift lead. Then, by the same proofs:
 
-1. **Offset form (Lemma-S analogue).** `z_j = 2^{ρ_j}(z_0 + S_j)` with
+1. **Offset form (Lemma-S analog).** `z_j = 2^{ρ_j}(z_0 + S_j)` with
    `2^{ρ_j} = 3^{D_j}/2^{N_j}` and `S_j = Σ_{i<j} 2^{N_i+d_i}/3^{D_{i+1}}`
    — dividing the §5 LEMMA's ledger by `2^{N_j}`, verbatim.
 2. **Convergence; the depth hypothesis is load-bearing.** The deposit
@@ -135,12 +135,12 @@ on the steady-drift lead. Then, by the same proofs:
    invariant plus the seed. At depth 1 the ratio is `4/3` and a depth-1
    tail has **no** convergent `S_∞` — "any unit-gap schedule" without the
    `d ≥ 2` qualifier is false and is not asserted anywhere on this page.
-3. **Tail recursion (Lemma-T analogue).** `Σ^{(j)} := 2^{ρ_j}(S_∞ − S_j)`
+3. **Tail recursion (Lemma-T analog).** `Σ^{(j)} := 2^{ρ_j}(S_∞ − S_j)`
    satisfies `Σ^{(j)} = (2^{d_j+1}/3^{d_j})·(1/2 + Σ^{(j+1)})` — the
    recursion is schedule-free. The two-sided interval `[8/11, 4]` of the
    source's Lemma T is `{2,3}`-alphabet-specific; the schedule-general
    bounds are `0 < Σ^{(j)} ≤ 9·(2/3)^{d_j} ≤ 4`.
-4. **Window reading (Theorem-W analogue).** `v₂(z_j) = d_j`, so
+4. **Window reading (Theorem-W analog).** `v₂(z_j) = d_j`, so
    `2^{d_j} | z_j`, and `z_j = Θ_j − Σ^{(j)}` with `Θ_j = 2^{ρ_j}Θ`;
    hence `Θ_j mod 2^{d_j} = Σ^{(j)}`, well-posed because
    `Σ^{(j)} ∈ (0, 4]` and `2^{d_j} ≥ 4`. The boundary case
@@ -178,7 +178,7 @@ Precision the composition must carry (and the proposed comparison must respect):
 
 **Binding caveat, inherited from the source.** On `{2,3}` Theorem W is
 PROVED to be a pure reformulation of P5 (the source page's
-honest-accounting block); the growing-depth analogue must be presumed a
+honest-accounting block); the growing-depth analog must be presumed a
 reformulation too. The value of this lead is the register unification and
 the single shared external target — never a new constraint.
 

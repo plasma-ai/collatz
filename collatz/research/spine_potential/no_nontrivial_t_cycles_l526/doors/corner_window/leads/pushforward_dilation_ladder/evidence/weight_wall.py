@@ -134,7 +134,7 @@ check("CONTROL mutations FIRE: swapping D3->D2 in (R3), the phase index in (R2),
       "and the 3-dilation in (S) each break the identity",
       mut1 and mut2 and mut3, f"{mut1},{mut2},{mut3}")
 
-# ----------------------------- 2. character specialisation is the carry set --
+# ----------------------------- 2. character specialization is the carry set --
 print("\n=== 2. character specialisation reproduces the literal carry sums ===")
 
 
@@ -179,7 +179,7 @@ for a, k, N in ((7, 3, 101), (9, 4, 431), (11, 4, 1967), (5, 2, 7)):
 check("w_eta specialisation of F_{a,k} is exactly the carry character sum, "
       "at every frequency of four moduli", spec_ok)
 
-# (S) at the character specialisation, exactly in Z[Z/N] (verifies the corpus
+# (S) at the character specialization, exactly in Z[Z/N] (verifies the corpus
 # form: f_{a,k}(eta) + e(2^a eta) f_{a,k-1}(3eta)
 #     = f_{a,k}(2eta) + e(3^{k-1} eta) f_{a,k-1}(2eta) ).
 s_char_ok = True

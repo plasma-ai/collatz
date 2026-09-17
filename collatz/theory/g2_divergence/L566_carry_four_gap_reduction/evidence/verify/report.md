@@ -220,7 +220,7 @@ Named patterns:
    independent harness leaves all 15 author checks unchanged while making the
    target mass divergent.
 
-The neighbouring dedupe-before-testing discipline is inapplicable because no
+The neighboring dedupe-before-testing discipline is inapplicable because no
 orbit-ensemble significance test is used. The evidence-tests-its-own-clauses
 discipline fails where it bites: no evidence leg would turn red solely because
 the actual up-window cap, Lemma-ST scope extension, or window-to-run

@@ -3,7 +3,7 @@ name: research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_com
 desc: |
   Open door: extend the discrete Sturmian argument CROSS-BLOCK --
   words over the block-transition alphabet with a zone-separation
-  analogue at block exits -- toward a global corridor-complexity
+  analog at block exits -- toward a global corridor-complexity
   bound. The in-window proof is window-uniform (any [P, 2P)), which
   is exactly the shape a corridor argument consumes; the missing
   piece is the exit/entry letter calculus between windows.
@@ -26,7 +26,7 @@ The complexity bound p_W(m) <= m+1 of part (c) is per-window: it
 counts itineraries while the orbit dwells in one [P, 2P). The door
 is the cross-block extension -- words over the block-transition
 alphabet (which block next, entering high or low), with a
-zone-separation analogue at block exits playing the role that
+zone-separation analog at block exits playing the role that
 step_zone's image gap plays inside the window. The target is a
 global corridor-complexity bound: subexponentially few realizable
 corridor itineraries, which is the counting currency a

@@ -115,7 +115,7 @@ verification) and is equally the D3-totality argument already on
 [[theory/wall/wallb/d1/L292_three_roads/_index|L292]] — **cite, never
 re-prove**; the duplicate ruling of record stands. The in-place
 re-proof in the statement above exists for self-containedness of this
-lead only, and is labelled as such.
+lead only, and is labeled as such.
 
 ## What would sharpen this
 

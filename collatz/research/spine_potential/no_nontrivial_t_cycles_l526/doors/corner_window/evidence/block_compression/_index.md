@@ -2,7 +2,7 @@
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/block_compression
 desc: |
   The block_compression page's engines (stdlib, exact): Lemma A on
-  1387 block configurations, the analogue and sub-octave occupancy
+  1387 block configurations, the analog and sub-octave occupancy
   rows, the corner comb family with the max-gap ladder, the exact IFS
   covering check and N_occ bound with the depth-20 hardened rows, the
   P(n) prefix census through n = 32, the comb-family membership

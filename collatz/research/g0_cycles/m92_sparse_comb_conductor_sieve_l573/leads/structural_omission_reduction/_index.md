@@ -312,7 +312,7 @@ structural reason the fixed-conductor route had to be posed as a *reach* theorem
 over completions in the first place, and the reason the counting cannot be
 evaded by evaluating more of the word. **[Accounting, not an instrument: the
 survivor counts are equidistribution heuristics — expectations, never bounds —
-and are labelled as such.]**
+and are labeled as such.]**
 
 ## 5. N3 — the conductor sieve, extended (computational evidence)
 

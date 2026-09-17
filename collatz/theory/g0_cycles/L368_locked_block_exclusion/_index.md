@@ -157,7 +157,7 @@ exclusion that widens the front beyond the W92* crown]].
 
 **Next:**
 
-1. The multi-block door's open question -- does a three-letter analogue
+1. The multi-block door's open question -- does a three-letter analog
    of the adjacent-swap/smooth-difference module exist? Any success bites
    directly into the residual class from the opposite side to the
    Hercher-side instruments.

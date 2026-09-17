@@ -362,7 +362,7 @@ check(
     all(r == 29 for row in fs7_deep for r in row),
     f"{fs7_deep}",
 )
-# eq (9)/(10): the transported centre kills the carry -- Fraction arithmetic
+# eq (9)/(10): the transported center kills the carry -- Fraction arithmetic
 tr_bad = 0
 for x in range(LO + 1, LO + 2001, 2):
     d = v2(x + 1)

@@ -52,7 +52,7 @@ X*_4(93) = 2808750422773255314326, X*_4(94) = 2808750422773266481959.
 A hypothetical cycle at the spine-j cell has odd elements x_r,
 r in Z/K, with v_r := v_2(3 x_r + 1) summing to A. Its minimum x_min
 satisfies x_min == 3 (mod 4) and v_2(3 x_min + 1) = 1 (at a minimum
-both odd neighbours are >= x_min; x == 1 (mod 4) would give
+both odd neighbors are >= x_min; x == 1 (mod 4) would give
 x_1 <= (3x + 1)/4 < x).
 
 ## 2. The hover frame
@@ -261,7 +261,7 @@ The exact frame re-derives independently: duty-window denominator
 box #((2^71, X*_2(94)] cap 3 mod 4) = 1,724,323,616,395,236,705,045.
 The measured 30k-node build gives the ledger (class_kill
 1,258,589,436,343,296,077,967; descent-reduction
-456,821,259,829,009,679,219 — the one [H]-via-L183-flavoured mass;
+456,821,259,829,009,679,219 — the one [H]-via-L183-flavored mass;
 frontier 8,912,920,222,930,947,859), which conserves mass EXACTLY
 against the independently derived raw root mass. One frontier integer
 under two denominators is the settled convention pair: 99.0208%

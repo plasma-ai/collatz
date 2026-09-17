@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 
 All verdict-bearing arithmetic in the three verifier programs is integer or
 `fractions.Fraction` arithmetic. Floating point appears only in a
-parenthesised ratio display in `independent_horizon.py`; no assertion reads
+parenthesized ratio display in `independent_horizon.py`; no assertion reads
 it. The scripts need only a standard-library/_index.md Python 3.
 
 From the repository root, rerun exactly:

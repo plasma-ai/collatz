@@ -29,7 +29,7 @@ until someone needs the coupling channel measured past 2 sigma.
 
 [[research/g2_divergence/div/run_count_law_kernel_l348/doors/cross_block_complexity/_index|cross_block_complexity/]]: Open door: extend the discrete Sturmian argument CROSS-BLOCK --
 words over the block-transition alphabet with a zone-separation
-analogue at block exits -- toward a global corridor-complexity
+analog at block exits -- toward a global corridor-complexity
 bound. The in-window proof is window-uniform (any [P, 2P)), which
 is exactly the shape a corridor argument consumes; the missing
 piece is the exit/entry letter calculus between windows.

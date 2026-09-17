@@ -52,7 +52,7 @@ order induction (with the evenness step displayed), the
 bijection step through L260(T1), and the tail-score preservation
 of displayed pd certificates.
 
-[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]: Machine evidence for L582: exhaustive materialisation over all
+[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|evidence/]]: Machine evidence for L582: exhaustive materialization over all
 502 nonzero words of length 1..8 -- carry, discrete log over the
 3-smooth order, realizer n_E, true T-orbit run with parity-word
 match, power-of-two endpoint, and convergence to 1 -- plus the

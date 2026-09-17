@@ -145,7 +145,7 @@ merely postulated away. This row is that exhibit for s5, the second
 instrument through the lane's bar after the first germ R_A1 and the
 first whose data signature is the door's named object: a
 sign-dependent shift set. The two-face theorem TQ7 resolves what a
-tail-quiet recession analogue at the -7 shift would have to be — not
+tail-quiet recession analog at the -7 shift would have to be — not
 a universal law but a constructive dichotomy: tail-quiet is the
 generic face, its failure locus is an explicit 2-adic class, and the
 failure is exactly the sign-reading. The class-exit pair makes the

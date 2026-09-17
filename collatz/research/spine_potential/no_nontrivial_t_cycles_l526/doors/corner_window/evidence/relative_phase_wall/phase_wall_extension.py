@@ -286,7 +286,7 @@ def w5() -> None:
         return worst
 
     def I_target_shape(P, C, a_coeff, N, d):
-        # The CYCLIC shape: lexicographically least rotation.  Normalising by
+        # The CYCLIC shape: lexicographically least rotation.  Normalizing by
         # min(C) instead is NOT translation-invariant once the translate wraps
         # -- that near-miss is what exposed the wrapping crack closed by W6.
         return min(tuple(sorted((c - c0) % N for c in C)) for c0 in C)

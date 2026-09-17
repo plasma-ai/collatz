@@ -80,7 +80,7 @@ step from u_{j+1} gives 3 u_{j+1} + 1 = 2 u_j with u_j odd, so the
 letter is exactly 1). Each step multiplies u + 1 by 2/3, so the
 deep end u_L = 2^L t - 1 is the small end of the run and the attach
 state u_0 ~ 3^L t is the large end. The tower -1 mod 3^L is the
-3-adic analogue, at the other prime, of the 2-adic ladder
+3-adic analog, at the other prime, of the 2-adic ladder
 n == -1 mod 2^K that feeds v_2(n + 1).
 
 ## RX3: congruence-relaxation blindness (c = +1)

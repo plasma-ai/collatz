@@ -30,7 +30,7 @@ The obstruction:
   O2  consequently every such block's first even exit is a pd time of DEPTH 0,
       so no index K makes every later pd time have depth > 0: H1 fails at V = 0;
   O3  the count of depth-0 pd times before the horizon is large and they recur
-      in every late block -- recurrence, not a finite artefact.
+      in every late block -- recurrence, not a finite artifact.
 
 Reporting horizon: statements are read only over the first three quarters of the
 constructed schedule, so that the truncation of the (unbuilt) tail cannot affect

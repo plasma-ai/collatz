@@ -96,15 +96,15 @@ cell translation applies.
 
 - **s_2 given s_1 = t:** from step 2,
   2^{s_2 - t} <= x_{t+1} + 1 <= (3^t (X*+1) + 2^t)/2^{t+1}, i.e.
-  2^{s_2 + 1} <= 3^t (X*+1) + 2^t. The cap is maximised at t = 26
+  2^{s_2 + 1} <= 3^t (X*+1) + 2^t. The cap is maximized at t = 26
   among t <= 26, where it equals 114 (3^26 * 2^73 + 2^25 < 2^115);
-  over all t <= 72 it is maximised at t = 72, where it equals 186.
+  over all t <= 72 it is maximized at t = 72, where it equals 186.
   Reaching s_2 >= 150 needs 2^{151} <= 3^t (X*+1) + 2^t, i.e.
   t >= 49.
 - **Comb spacing:** for a word with m = 2 deviations below its comb
   (L573's shape: levels t, then r = s_2, then the comb r + jh), the
   gap cap at s = r <= 114 from step 3 is
-  2^{h + r + 2} <= 3^r (X* + 4) + 2^{r+2}, maximised at r = 114,
+  2^{h + r + 2} <= 3^r (X* + 4) + 2^{r+2}, maximized at r = 114,
   where h <= 138. With t in [2,26], r in [max(16, t+2), 114]
   (2397 pairs) and h in [2,138] (137 values), at most
   2397 * 137 = 328389 sparse-comb triples are candidate-relevant --

@@ -137,7 +137,7 @@ The statement has four main clauses and one consequence sentence:
    `[11235001691093021257303,17233559145553948757361]`, and every member exceeds
    `1.35 X_w`.
 5. On `1 <= j <= 122`, the frame is deleted for that corner window by the stated
-   realisable-word envelope `RHO(j,c)`. The envelope inequality holds for every
+   realizable-word envelope `RHO(j,c)`. The envelope inequality holds for every
    admissible `c` through `j = 122` and first fails at `(j,c) = (123,195)`. The
    extremal cap-feasible vector already fails there, establishing the ceiling
    for bounds that use only those two caps.
@@ -158,11 +158,11 @@ sentence that exceeds them.
    hypothesis, recorded under the consequence and inventory checks below, not an
    almost-all argument.
 2. **Induction presupposing termination — not applicable.** The induction is
-   over the finite transfer/carry recurrences and the elementary realisability
+   over the finite transfer/carry recurrences and the elementary realizability
    bound. No orbit-termination claim is assumed.
 3. **Probabilistic or averaging heuristic — survived.** The only heuristic,
    concerning the likely scale of a frame-free witness for `123 <= j < J`, is
-   labelled heuristic and explicitly not claimed. No theorem clause depends on
+   labeled heuristic and explicitly not claimed. No theorem clause depends on
    it.
 4. **Circular Collatz-equivalent premise — survived.** The proof is
    self-contained apart from its exact finite certificate. It does not assume
@@ -180,7 +180,7 @@ sentence that exceeds them.
    semiconvergent partition. Clause (iv)'s range is genuinely finite and
    exhaustively enumerated.
 8. **Relaxed or averaged dynamics substituted — survived.** The `RHO` envelope
-   dominates every realisable word by two proved coordinatewise caps, and its
+   dominates every realizable word by two proved coordinatewise caps, and its
    strict threshold inequality is then transferred back to the exact odd orbit.
    The relaxed vector at `(123,195)` is used only to prove a limitation of that
    cap-only method.
@@ -216,7 +216,7 @@ sentence that exceeds them.
    `VERDICT=PASS`; all four mathematics-changing controls print `VERDICT=FAIL`
    and exit 1.
 
-The neighbouring merged-orbit deduplication discipline is not applicable: there
+The neighboring merged-orbit deduplication discipline is not applicable: there
 is no statistical orbit-ensemble claim. The evidence-per-clause discipline fails
 exactly at the first-descent consequence: the driver tests threshold semantics
 but never asserts equality when the threshold is attained, which is the omitted
@@ -301,7 +301,7 @@ but never asserts equality when the threshold is attained, which is the omitted
    coordinatewise bounds yields `RHO(j,c)`. Exact enumeration verifies
    `RHO(j,c) < T'_odd(2^c-3^j)` for every admissible `c` through `j=122`. At
    `(123,195)`, the vector `c_i=72+i` meets the chain bound with equality and
-   meets every realisability cap; summing it gives exactly
+   meets every realizability cap; summing it gives exactly
    `3^122(1+2^73)-2^195`, already at least the right side. Thus no envelope
    required to dominate every vector satisfying only these caps can pass that
    cell.
@@ -405,7 +405,7 @@ git show main.collatz.g0:math/lemmas.md |
 
 printed L1 and L2 as proved at tier 2 and L369, L370, and L371 as proved at tier
 1, all without stale marks. The other assessed foundational rows are not consumed by
-this proof: L328, L372, and L375 supply neighbouring chains, while L337 is tier
+this proof: L328, L372, and L375 supply neighboring chains, while L337 is tier
 0 and is not cited here. L227–L230 and L573–L575 are expressly disclaimed; L526
 is only the roadmap target. There is no batch-internal dependency and no
 citation cycle. Contract part (e) therefore passes vacuously, but it cannot

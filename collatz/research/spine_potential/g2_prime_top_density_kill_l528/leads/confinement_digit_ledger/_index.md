@@ -113,7 +113,7 @@ because the word begins with an odd letter, and by cylinder uniqueness it is
 strictly increasing (`(9z+4)/8 > z`, `(27z+8)/16 > z`), the iterates are
 strictly increasing integers, and within-block values dominate their anchor.
 Its word has depth `≤ 3` at every time, so with `A_k = 3·depth(k) − 2k ≤ 9−2k
-→ −∞` every tail has a maximising index; the maximiser is a pd time in L527's
+→ −∞` every tail has a maximizing index; the maximizer is a pd time in L527's
 sense, so pd times of depth `≤ 3` are cofinal and `V = 3` witnesses the L528
 enemy shape. Conversely an L528 enemy inside the family is exactly such a
 realizer, whose seed has finite support. ∎
@@ -153,7 +153,7 @@ tier 2, then forbids any positive realizer, even eventually.
 forces every `a_s = 0` and `g ≡ 1` forces every `c_s = 0`.
 
 (3) By I.1, `−ν = 1 + Σ_j X_j` with `X_j = 2^{D_{j+1}+j}3^{−D_{j+1}}`. (This is
-L602's telescope `−ν = 1 + Σ_i (2^{g_i}−1)X_i` specialised to `g ≡ 1`, where the
+L602's telescope `−ν = 1 + Σ_i (2^{g_i}−1)X_i` specialized to `g ≡ 1`, where the
 Mersenne factor `2^{g_i}−1 = 1` and the split clause is vacuous.) If
 `X_{Kn+s} = A_s z_s^n q^{−binom(n,2)}`, then `D_{Kn+s+1} = −v_3(X_{Kn+s})` would
 carry a quadratic term unless `v_3(q) = 0`, and a quadratic term contradicts the
@@ -273,7 +273,7 @@ mean depth `> log_{3/2} 2 ≈ 1.7095`.
 even-step values `z_{p_i} = 3^{d_i}a_i`, and `1 ≤ P_j ≤ P_∞ ≤ e^{4/(n+1)} ≤ e^2`.
 
 *Proof.* `z_{j+1} = (3/2)^{d_j}z_j/2·(1+1/z_{p_j})` and `ρ_{j+1}−ρ_j = d_jλ−1`,
-so the factorisation is the telescoped block map. Since `z_{i+1} > (9/8)z_i`,
+so the factorization is the telescoped block map. Since `z_{i+1} > (9/8)z_i`,
 `z_{p_i} = (3/2)^{d_i}z_i ≥ (9/4)(9/8)^i(n+1)`, so `Σ_i 1/z_{p_i} ≤ 4/(n+1)`. ∎
 
 **THEOREM E.** With the sharpened excess `E'(j,r) = 3r − ρ_j = E(j,r) + j`, let
@@ -331,7 +331,7 @@ and no further. Since `ρ_j ≥ j·log_2(9/8)` grows linearly, the L260 defect-f
 mechanism can only ever reach codes containing repetitions of **linear** length.
 Codes of bounded repetition — Thue–Morse and its kin — are outside its reach for
 this exact reason. A different global input, not a better ledger, is required:
-a pointwise non-stabilisation principle for (C.4), i.e. a proof that the
+a pointwise non-stabilization principle for (C.4), i.e. a proof that the
 recursively determined parity forecast in `y_t ≡ ω_t (mod 2)` disagrees with the
 prescribed word infinitely often.
 
@@ -399,7 +399,7 @@ repeat runs byte-identical):
     mutations rejected: 3/3 (deposit position; lift parity; even-step +1)
 
 It checks all prefixes of all 256 eight-block codes five ways (direct cylinder
-residues, digit recursion I.2, deposit ledger I.1, raw carry normalisation
+residues, digit recursion I.2, deposit ledger I.1, raw carry normalization
 C.1–C.4, block packets I.3), a 160-anchor actual integer prefix realizer with
 159 I.4 determinism hops, the genre fixtures, the annihilation criterion on two
 prefix families, and nine exact THEOREM A window certificates. The three
@@ -418,7 +418,7 @@ scanned positive orbits and 256 constructed realizers; the `d ≥ 2` scope
 boundary exhibited at unit depth; output at
 `evidence/l647_discharge_check.out.txt`): `L647 DISCHARGE CHECK PASS`.
 
-`evidence/sharpened_horn_a.py` (Lemma E0's exact factorisation on 775 real
+`evidence/sharpened_horn_a.py` (Lemma E0's exact factorization on 775 real
 orbits, the bank bound, the powers-code `E` vs `E'` table, and the
 critical-window code certifying `Z ⊊ Z'` — `E' ≥ m → +∞` with `E ≤ −340` and
 falling, aperiodicity certified; output at `evidence/sharpened_horn_a.out.txt`):

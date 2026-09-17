@@ -53,7 +53,7 @@ R_j = O(2^j/(j^2 (log j)^{1+eps})), since the up-entry count ceiling
 alone leaves a divergent j/18 envelope. The one lead reads Tao's
 entropy decrement argument as a published mechanism of that shape,
 with the return-gap pin as the candidate per-entry information cost
-and L31's limit-measure frame as the setting; no Collatz analogue of
+and L31's limit-measure frame as the setting; no Collatz analog of
 its cross-scale transport is known.
 
 [[research/g2_divergence/div/divclose_equivalence_package_l325/_index|divclose_equivalence_package_l325/]]: Doors of the reciprocal-sum floor program set up by L325's five-way

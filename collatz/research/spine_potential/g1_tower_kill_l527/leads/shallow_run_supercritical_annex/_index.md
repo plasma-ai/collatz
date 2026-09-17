@@ -214,7 +214,7 @@ Shape and estimate only; nothing below is run or landed here.
    instance and a ceil-3d/2 ray prefix, certifying the depth-2-run window
    class empty (respectively finite) so `E'` never fires — mapping the
    annexed boundary from the survivor side. The slope-irrational Sturmian
-   stratum is dropped from any such run unless a non-unit-gap analogue of
+   stratum is dropped from any such run unless a non-unit-gap analog of
    `E'` is first defined (off `U` the scalar does not exist). A finite
    exact-integer prefix walk reusing the builders already committed on the
    two owner pages' evidence; small. Any survivor exhibiting `E' → ∞` is an

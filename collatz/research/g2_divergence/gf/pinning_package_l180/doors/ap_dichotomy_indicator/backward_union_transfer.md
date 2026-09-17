@@ -177,7 +177,7 @@ $$
 
 The disjoint union $B=O\sqcup H$ gives the exact identity
 $\chi_O=b-h$. The correction $h$ is not a polynomial. For every $a\ge1$,
-$2^a x_0$ belongs to $B$. If it equalled some $x_j$, then
+$2^a x_0$ belongs to $B$. If it equaled some $x_j$, then
 $x_{j+a}=x_0$, contradicting nonrepetition. These infinitely many values
 therefore belong to $H$. Both $b$ and $h$ have radius exactly $1$; analytic
 extension of $h$ to a larger disk centered at zero cannot be assumed.

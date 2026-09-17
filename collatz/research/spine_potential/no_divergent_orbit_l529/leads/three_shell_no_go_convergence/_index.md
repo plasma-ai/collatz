@@ -65,7 +65,7 @@ unreviewed adverse verdict. The comparison inherits those qualifications.
 **Leg 4 (one filed mechanism).**
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]:
 the recorded exclusion mechanism fires through a tail
-complexity functional (`p_w`), and its conclusion is the tail behaviour
+complexity functional (`p_w`), and its conclusion is the tail behavior
 of the least representatives. This supplies one tail-data approach,
 alongside the proposed integrality reading of `ν(w)`.
 

@@ -2,7 +2,7 @@
 """CONVERGE 2.11 new work, part 2: measure the cell occupancy AT THE CORNER CELL.
 
 Lemma A collapses the corner residual to 184 integers, so the class can be
-sampled at the corner itself instead of extrapolated from analogue cells.  This
+sampled at the corner itself instead of extrapolated from analog cells.  This
 builds an explicit descending-comb sub-family of the m=92 class,
 
     blocks j = 1..91:  (k_j, e_j) in {5,6} x {1,2}      (two knob bits each)

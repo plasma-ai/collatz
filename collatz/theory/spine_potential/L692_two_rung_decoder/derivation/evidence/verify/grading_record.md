@@ -41,7 +41,7 @@ place).
 - **C3(e): classified under the definitional-material exception —
   (e) PASSES.** C3 quotes L601's well-defined definitions (the WordH1
   pd-free-word convention, which this lead's page discloses explicitly
-  as the Φ_H1 vacuity disclosure) and proves the fibre facts on its own
+  as the Φ_H1 vacuity disclosure) and proves the fiber facts on its own
   surface; both executed witnesses decide H1 non-vacuously, so C3 does
   not consume L601's H1 assertion as a premise. The same pd-free
   vacuity boundary is disclosed in-kernel on L601's statement surface

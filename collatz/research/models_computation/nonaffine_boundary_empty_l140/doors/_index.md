@@ -25,7 +25,7 @@ banks, not eventually periodic), non-polynomial primaries
 (fractional powers, super-polynomial, mixed forms), secondaries
 consuming unbounded non-periodic data, and genuinely
 ordinal-valued primaries that do not factor through Q_{>=0}. Each
-escape route is catalogued with the exact hypothesis of the kill
+escape route is cataloged with the exact hypothesis of the kill
 machinery it evades.
 
 [[research/models_computation/nonaffine_boundary_empty_l140/doors/boundary_cone_corroboration/_index|boundary_cone_corroboration/]]: Open machine-corroboration program: per-cutoff boundary-only cone

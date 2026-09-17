@@ -125,7 +125,7 @@ Strassmann companion's fresh-context walk; and any composition making the
 The map is one of this shell's live end-to-end maps (tier 0
 throughout, links read live). Link 1 held (L315, tier 2, read live);
 link 2 held at its stated rung (L601's card with its owed
-re-verification travelling); link 3's fallback structure confirmed
+re-verification traveling); link 3's fallback structure confirmed
 (the map's spine survives on L601's PROPOSITION if the dictionary mint
 dies); link 4's collision coordinate re-derived at the 3.17 pass (the
 elementary chain holds; the formally-stronger-than-L527 honesty note
@@ -135,7 +135,7 @@ is correct and stays).
 one open leg with its `4^{−D}` measure-level price intact. **One
 proposed instrument for it is DEAD (3.17): the alignment recurrence
 read as an independent per-window cost.** The recurrence was derived
-exactly and totalised
+exactly and totalized
 ([[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]):
 the forced classes are nested parity cylinders of ONE object, and on an
 integer seed the class stream freezes (zero refinement lifts past the

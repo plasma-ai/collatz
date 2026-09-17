@@ -107,7 +107,7 @@ a growth-ceiling toll of d(l) c / 4 bits. Exactly,
 d(l) = 6 + ((3l - 6) mod 4) for l >= 4,
 minimized at d = 6 exactly when l == 2 mod 4 -- including
 the floor cell l = 14. Per re-issue the minimum toll in bits of
-growth ceiling is therefore 6c/4 = 3c/2 (the cap-2 analogue was
+growth ceiling is therefore 6c/4 = 3c/2 (the cap-2 analog was
 deficit 3 on the 3O-vs-2l ledger, toll 3c/3 = c). The exceptional
 cell tolls (12 - 4c)/4 = 3 - c bits, positive iff c < 3 iff
 124 < 41 x 2^3 = 328: cheaper per event than a ramped re-issue,
@@ -143,11 +143,11 @@ the monotonicity. QED (f)
 
 The floor is a necessary condition on divergence at cap 3, not a bound on
 integral orbits: the reader prices re-certification, it does not confront it. A
-kill through R3_J needs an integral upper wall -- the cap-3 analogue of the
+kill through R3_J needs an integral upper wall -- the cap-3 analog of the
 question on L312's
 [[research/wall/value_floors/mean_lag_floor_l312/doors/integral_upper_wall/_index|integral_upper_wall]]
 door; none exists and none is claimed. No cap-3 sup-lag round is run: whether a
-bounded-lag certificate stream threads the committed cap-3 clauses (the analogue
+bounded-lag certificate stream threads the committed cap-3 clauses (the analog
 of L312(i)) needs the cap-3 clause inventory beyond the ramp, which is sibling
 terrain. M >= 4 constants are not claimed; the per-cap toll shape is recorded as
 conjecture on the

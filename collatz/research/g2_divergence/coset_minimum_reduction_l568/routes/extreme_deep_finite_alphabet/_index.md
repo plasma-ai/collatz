@@ -157,7 +157,7 @@ anchored effective engine anywhere on the route.
 
 **What is not claimed.**  No all-rung theorem; the census is exact
 finite data on the recorded cells only, with the three continuation
-cells labelled inferred; the embedded large factorizations are checked
+cells labeled inferred; the embedded large factorizations are checked
 arithmetically but their prime factors are not re-certified by a
 primality proof in the evidence; the Poisson and accident-budget
 figures are recorded exact computations quoted here with their census

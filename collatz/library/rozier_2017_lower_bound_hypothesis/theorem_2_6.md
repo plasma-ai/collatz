@@ -73,7 +73,7 @@ reads the proof's harmonic bound ∏(1 + 1/(3m_k)) ≤ j^{1/6} over distinct
 odd terms as the published sibling of its distinct-values telescope; and
 [[research/wall/wallk/backward_walk_duality_certificates_l564/routes/minima_growth_law/_index|L564's minima_growth_law route]]
 names the same harmonic control as the proved fragment whose drift term
-has no 3-adic analogue. Cautions: the hypothesis that the j + 1 terms
+has no 3-adic analog. Cautions: the hypothesis that the j + 1 terms
 n, …, T^{(j)}(n) are distinct excludes every window through a cycle;
 q < j is required; the polynomial factor is the theorem's j^{-1/6}, not
 LBH's j^{-C}; and n ranges over all of I(j, q), not only I_0(j, q).

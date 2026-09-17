@@ -69,7 +69,7 @@ Setting (page 59). F_p is the residue field modulo a large prime p, its
 elements identified with {0, 1, ..., p - 1}; G is a subgroup of the
 multiplicative group F_p^*; I = {L + 1, ..., L + N} (mod p) is an
 interval of N = |I| < p elements; x_0 in F_p^*. The paper asks for the
-asymptotic behaviour and upper bounds of |x_0 G ∩ I|, the number of
+asymptotic behavior and upper bounds of |x_0 G ∩ I|, the number of
 elements of the coset x_0 G falling in I, and recalls (displays (1)-(2),
 pages 59-60) that a bound Δ on the exponential sums over G gives
 |x_0 G ∩ I| - |G||I|/p ≪ Δ log p, a route that other methods beat in

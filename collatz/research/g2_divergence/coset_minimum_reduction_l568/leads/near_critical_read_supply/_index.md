@@ -80,7 +80,7 @@ here:
 
 - **the biconditional packaging** (clause 1 states the necessary direction;
   its proof steps are each equivalences, and the converse is made explicit);
-- **the converse parametrisation**: for `h`, `1 <= B < D`, and `j >= 1` with
+- **the converse parametrization**: for `h`, `1 <= B < D`, and `j >= 1` with
   `0 < jD - B < L` and `j` even iff `B` odd, the residue
   `rho = [D^{-1}(jD - B)]_L`, `R = 2^h rho` is the unique height-`A` residue
   with valuation `h` and endpoint head `B`;
@@ -410,7 +410,7 @@ does **not** yield read supply. `(1054,665)` has margin `22,906.8...` —
 double `(84,53)`'s and still sits beneath `2^-13`. The two effects cancel by
 construction: a larger margin admits more endpoint scales `h` (gaining `~M`),
 while the small-head clip `2^v B < D` is a fixed fraction `2^-v` of a conductor
-that shrinks like `1/M`. **Any programme that hopes to reach R4 by selecting
+that shrinks like `1/M`. **Any program that hopes to reach R4 by selecting
 ever more near-critical rungs is refuted by (b).**
 
 **(d) Scope caution: which censuses measure this.** By
@@ -448,7 +448,7 @@ range, evidence neither for R4-U nor against it.
 adaptively selected sequence into a target of density below `2^-13` that does
 not grow with near-criticality, at heights beyond `10^6`. This closes, with a
 stated reason, every route that works by counting at one rung, by increasing the
-margin, or by finite evidence; it leaves the equidistribution-flavoured imports
+margin, or by finite evidence; it leaves the equidistribution-flavored imports
 (the non-anchored bodies) as the only families with a target of the right shape,
 and gives them a quantified target for the first time.
 
@@ -496,7 +496,7 @@ only as the posed Zone-II question; refuted L419 is never cited as support.
 Cross-link
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/confinement_digit_ledger/_index|confinement_digit_ledger]]
 (L528's ladder, tier 0): its exact criterion (C.4) and the orbit-global
-gate crux of clauses 5–7 share one crux shape — global non-stabilisation
+gate crux of clauses 5–7 share one crux shape — global non-stabilization
 of a plus-sign-generated deterministic carry — rendered in two different
 coordinate systems, parity-time `(a_t, kappa_t)` there against
 conductor-offset `(B_h, j)` with subgroup membership plus smallness here.

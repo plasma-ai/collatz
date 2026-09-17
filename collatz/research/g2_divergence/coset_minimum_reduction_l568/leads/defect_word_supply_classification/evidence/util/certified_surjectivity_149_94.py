@@ -5,7 +5,7 @@ P21 = 353617911534038093791.
 Same method as certified_surjectivity.py, generalized to the prime-power
 component (Z/7^3)* (cyclic, phi = 294): unit group = product of five
 cyclic components; Pohlig-Hellman + BSGS dlogs per component (every dlog
-pow-verified); quotient (Z/D)*/<2> labelled through the diagonalized
+pow-verified); quotient (Z/D)*/<2> labeled through the diagonalized
 relation lattice; rotation labels by the exact transport
 rho(yx) = 2^{E(y)} 3^{-|y|} rho(xy) (mod D), sample-verified.
 

@@ -42,7 +42,7 @@ supply-theorem shape the kill(FD) obstruction inventory on
 lists as O1 -- the two doors want the same theorem). The mod-2
 parity program's periodic core wants that same Maynard-template
 instrument in the opposite, easier direction (an upper bound on a
-digit-restricted fibre count, not supply), so three obligations
+digit-restricted fiber count, not supply), so three obligations
 share one analytic input -- the estimate is carried on
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|L568's
-digit-fibre-count lead]].
+digit-fiber-count lead]].

@@ -31,7 +31,7 @@ Battery:
      as the exact integer check 2*p <= 5*K + 4*ceil(log2 K); display p/K.
   E. THE KILL, exact: log2 H*_w(h_K) > p_w(K)/q for q in
      {1, ceil(log2 K), ceil(sqrt K), 5, K}: sufficient bit_length check
-     q*(bitlen(num)-1-m) >= p+1 (num = 3^O + C at the maximising m), with
+     q*(bitlen(num)-1-m) >= p+1 (num = 3^O + C at the maximizing m), with
      exact big-integer fallback num^q > 2^(m*q + p) when inconclusive.
   F. The F''-route arithmetic at denominator 5, exact:
      5*(lambda*K - 1) > p_w(K)  <=>  3^(5K) > 2^(5K + p + 5).

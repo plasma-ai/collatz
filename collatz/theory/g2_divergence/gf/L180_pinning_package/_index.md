@@ -103,7 +103,7 @@ machine-checked there), so radii cannot carry a 3-versus-5 distinction; any
 future positive criterion's discriminant must live in the one-step ratio-set
 data ({1/2} u (a, a+1] at C-norm; margins 3 < 2^2 < 5), exactly as family C's
 remark pins down. The open program that would use these walls -- a
-Polya-Carlson/Szego analogue below radius 1, and the two residual routes it
+Polya-Carlson/Szego analog below radius 1, and the two residual routes it
 leaves -- is recorded on the doors, not claimed:
 [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion]]
 (the named theorem target, five proven constraints, and the sharpened odd-prime

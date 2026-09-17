@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/corner_slice_2e58_l369/doors/full_window
 desc: |
-  Open full-window programme: 563389222690813436909 first-order
+  Open full-window program: 563389222690813436909 first-order
   candidates up to the conditional closing endpoint, whose height above
   the cell floor lies between 2^72 and 2^73. L718 counts exact depth-two
   certificate firing in one finite band; L719 supplies a bounded-start
@@ -165,11 +165,11 @@ finite same-tail collection below the saturation bar is walled
 with it, and the whole rotated vector of moving-cofactor
 congruences collapses to the single divisibility lcm_nu c_nu | D
 of one scalar defect, so no method in this family yields independent
-fibres. The surviving crossing-language obligation is the moving-conductor
+fibers. The surviving crossing-language obligation is the moving-conductor
 decay program, now stated, with what would close it, on its own page
 ([[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/mcld_program|mcld_program]],
 open): the completion-side multiplicity clause it used to carry is
-false as posed (an occupied fibre forces C >= L/M, and the repair
+false as posed (an occupied fiber forces C >= L/M, and the repair
 by an order hypothesis fails on an explicit injective family), the
 ~1.5-1.9 bits-per-crossing margin was an instrument artifact (the
 constant was measured as max over mean-on-support, which equals the

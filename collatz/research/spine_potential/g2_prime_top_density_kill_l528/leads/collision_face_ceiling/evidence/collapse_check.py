@@ -7,7 +7,7 @@ CLAIM UNDER TEST (this verifier's own):
     where F_past = sum_{i in past window}(d_i + 1) is the past window's
     2-adic clock.  I.e. Theorem R is the K=0 (pure future / pure 2-adic)
     case of itself, applied at the shifted position t-K with window K+L.
-    The "past 3-adic leg" is a re-parametrisation, not a second completion.
+    The "past 3-adic leg" is a re-parametrization, not a second completion.
 
 Algebra:
     rho_t - rho_{t-K} = P*log2(3/2) - K = P*log2(3) - P - K

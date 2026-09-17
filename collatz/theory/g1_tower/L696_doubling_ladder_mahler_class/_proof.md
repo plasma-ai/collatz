@@ -296,7 +296,7 @@ satisfies
 \]
 
 Every nonzero integer obeys `v_2(N)<=log_2|N|`.  Combining (16)--(17) and
-cancelling `2n` would bound
+canceling `2n` would bound
 
 \[
  D2^{n-1}\bigl(18-11\log_2 3\bigr)

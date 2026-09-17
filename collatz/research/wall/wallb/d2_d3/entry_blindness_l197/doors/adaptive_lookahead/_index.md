@@ -5,7 +5,7 @@ desc: |
   data (path potential ahead of the start) instead of the start's:
   adaptive/lookahead scheduling. Walled — the shape L167 walls for
   fixed atoms (Proposition 2, adaptive windows; the alias theorem
-  guards the re-labelling escape), and any registration must
+  guards the re-labeling escape), and any registration must
   confront that statement first.
 tags: []
 sources: []
@@ -32,7 +32,7 @@ scheduling.
 L167's Proposition 2 ("adaptive window length — the kill survives
 amortization") extends the fixed-window kill to adaptive schedules
 with k(x) bounded by a K_max, and L167's alias theorem
-(shifted-potential enrichment) guards the re-labelling escape. Two
+(shifted-potential enrichment) guards the re-labeling escape. Two
 honesty data travel with the brick and are part of this door's
 record: Proposition 2 is prose-level analysis by L167's own
 grading (its supporting identities are mechanized; the case

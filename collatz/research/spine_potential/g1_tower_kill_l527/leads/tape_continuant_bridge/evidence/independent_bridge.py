@@ -309,7 +309,7 @@ check(bad is None, "(ZR) recursion at rungs j=5,6", f"{probes} offset probes"
 
 
 # --------------------------------------------------------------------------
-# (BAND) -- prefix compatibility and the band characterisation
+# (BAND) -- prefix compatibility and the band characterization
 # --------------------------------------------------------------------------
 
 bad = None
@@ -446,11 +446,11 @@ check(len(xs) == (1 << A8), "(b) prefix -> Xhat is a bijection onto [0,2^A)",
       f"{len(xs)} distinct canonical numerators at A=8")
 
 
-# (c0) THE UNIVERSAL KILL, factorisation-free.
+# (c0) THE UNIVERSAL KILL, factorization-free.
 #   R_A = 1 for the parity word of the seed 1 (w = 1,0,1,0,...), so
 #   Xhat = (1 * D mod 2^A) = D whenever 0 < D < 2^A, whence
 #   gcd(Xhat, D) = D > 1.  This refutes the universal canonical-lift unit
-#   weld at EVERY rung with 1 < D < 2^A -- no census, no factorisation, and
+#   weld at EVERY rung with 1 < D < 2^A -- no census, no factorization, and
 #   the witness word is the trivial orbit's own word.
 rows_c0 = []
 bad = None

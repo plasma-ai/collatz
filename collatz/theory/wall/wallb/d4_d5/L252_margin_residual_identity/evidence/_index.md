@@ -29,7 +29,7 @@ the P-C congruence equivalence; both P-R bound tiers with the
 fails-somewhere witness and the recession-exit inequality; the
 committed q = 9 example; the P-W window legs (identity, constancy,
 DESC/JUMP degeneracy, CLIMB bar value, letter-blindness,
-general-q analogues); the realization-face census (42 classes /
+general-q analogs); the realization-face census (42 classes /
 110 chains at r <= 3, E <= 20); the P-V valuation response; the
 P-T worked cell; and the mechanical gate. The gate imports the
 canonical window evaluator at runtime from the L167 evidence home

@@ -275,7 +275,7 @@ evaluator is cross-checked against the canonical window evaluator
 maintained in L167's evidence (runtime import from its committed
 home — cited, never copied, per the custody rule) on 144 overlapping
 windows. The INTO-1 class arithmetic is NEW surface with no
-canonical analogue — stated loud; its correctness legs are the
+canonical analog — stated loud; its correctness legs are the
 forward-replay and margin-identity integrity checks on the
 full-window chains plus the published-anchor citation checks against
 the committed C2'b pages.

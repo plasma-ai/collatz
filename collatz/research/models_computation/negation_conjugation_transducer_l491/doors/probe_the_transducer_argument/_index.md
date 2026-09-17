@@ -1,7 +1,7 @@
 ---
 name: research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument
 desc: |
-  Open door (attack catalogue): the catalogue's opening moves were
+  Open door (attack catalog): the catalog's opening moves were
   executed by the independent fresh-context verification recorded
   on the claim page, which holds at tier 1 on that record; the
   remaining entries stand for any deeper pass. Where an attacker
@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Open.** The catalogue's opening moves were executed by the
+**Open.** The catalog's opening moves were executed by the
 independent fresh-context verification recorded on the claim page
 (its implementation frozen before any author surface was read) --
 the negative-t quantifier probe, the every-input transducer

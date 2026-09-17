@@ -7,7 +7,7 @@ desc: |
   or one-step-implies clauses (2)–(5); the walk map and its death
   question ARE published (Banerji 1996). Citation obligations minted:
   walk system, minima law, class-tree measure, stall trace (Rozier
-  §5(ii)). Neighbour checks A–L MC64-I and arXiv:1204.3904 done;
+  §5(ii)). Neighbor checks A–L MC64-I and arXiv:1204.3904 done;
   Wirsching DM148 remains owed.
 tags: []
 sources: []
@@ -57,7 +57,7 @@ On the Bernstein/Wirsching half, clauses L563(a)/(c) and L564(1)
 reduce to published statements plus one-step bridges — carried with
 their named homes on the mirror package's published-rebase route —
 while clause (2) came back unpublished there too. Of the three
-completeness-neighbour checks once owed, two are now done from
+completeness-neighbor checks once owed, two are now done from
 primary text (both papers' full texts read at theorem level; the
 corpus library/_index.md holds the A–L PDFs): **A–L MC64-I** contains
 tree-leaf counting with Chernoff bounds (Theorems 1.1/1.2/2.1,
@@ -81,7 +81,7 @@ each) — studies the deterministic minimal-exponent backward walk,
 CONJECTURES every walk dies (reaches a multiple of 3), and asserts a
 ternary-automaton computability for it (carried at the annotation's own
 hedge). The walk-death question is therefore prior art AS A QUESTION;
-the correction is folded into the neighbouring
+the correction is folded into the neighboring
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation]]
 lead, whose survival-census identity, basin framing, and equivalence
 packaging remain unfound in print. Banerji's primary text is
@@ -101,10 +101,10 @@ published name for the one-prescribed-orbit wall this estate keeps
 meeting (Mahler 1968, held on the corpus's diophantine shelf), and the
 Bernstein–Lagarias sentence that their results "are not related to the
 3x+1 Conjecture in any immediate way" is a quotable fence for
-weighing conjugacy-flavoured attacks.
+weighing conjugacy-flavored attacks.
 
 **What would sharpen it.** The Banerji primary (interlibrary/T&F); the
-Wirsching DM148 primary (the one completeness-neighbour check still
+Wirsching DM148 primary (the one completeness-neighbor check still
 owed above); and source confirmation of the far-side attribution
 details carried at hedge (Crandall 1978's endpoint-1 display — cite
 no theorem number until read at source).

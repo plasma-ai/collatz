@@ -268,7 +268,7 @@ u = 1:  X < 520·H·O^{13.3}.
 
 That is this section's telescope display verbatim (`O = D_0`, `ν = A_W`
 exactly; `ε·ln2 = Λ_W`): L579(vi)'s exact telescope with interior
-mantissas cancelled, priced ONCE per window against L591(A.4) on the
+mantissas canceled, priced ONCE per window against L591(A.4) on the
 unequal face — the referee record's four wording seams are absorbed by the
 mint (nonvanishing = carry positivity via L381's pair ledger; one L328
 application per window on the equal face; the LTE clause inert here; the
@@ -406,7 +406,7 @@ No published text prices binary-digit runs of orbit VALUES on
 non-periodic 3x+1 trajectories, by any method; the run objects in print
 are parity-word runs, and Rozier–Terracol's Appendix A (Lemma A.1 —
 no paradoxical window with parity vector `1^q 0^{j−q}`, proved by
-elementary manipulation, their own text noting the cyclic analogue
+elementary manipulation, their own text noting the cyclic analog
 needed transcendence) is the PARITY-WORD shadow of the two-run
 collapse, not the object: no digit reading of values, no depth ceiling,
 no bank pricing. The per-hop two-log + Rhin shape on non-cycle windows
@@ -418,7 +418,7 @@ exponents with the digit exponents free and touches the hop family
 only at three-binary-digit sources (the unique 3-power case
 `3^4 = 81 = 2^6 + 2^4 + 1` — the census row `(4,4,5,1)`); Szalay's
 `2^a ± 2^b + 1 = x²` lists close the `m = m' = 1`, even-`D` slice
-(already closed in-corpus); Luca's odd-prime analogue is the `v_3`
+(already closed in-corpus); Luca's odd-prime analog is the `v_3`
 mirror's lane, not this route's; Tijdeman–Wang 1988 is a COUNT bound
 that composes with these size displays. Both displays stand uncovered
 as statements. The citation obligation of record: Vojta 1983 —

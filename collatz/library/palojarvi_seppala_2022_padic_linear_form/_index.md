@@ -40,7 +40,7 @@ No other edition or erratum has been inspected.
 
 Neea Palojärvi and Louna Seppälä, *A p-adic lower bound for a linear
 form in logarithms*, arXiv:2107.00971v2 (2022; 30 pp.). Explicit p-adic
-analogue of Baker-type lower bounds (the Yu line of results): bounds the
+analog of Baker-type lower bounds (the Yu line of results): bounds the
 p-adic valuation of linear forms in logarithms. The modern explicit tool
 of the Yu line that
 [[research/g0_cycles/ray_zsygmondy_l75/doors/bhv_primitive_ladder/_index|L75's

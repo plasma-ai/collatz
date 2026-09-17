@@ -27,7 +27,7 @@ retained in this repository). Candidate proof awaiting
 adversarial audit. Consumes L328 at its live tier and the (S1)/(S2)/L618/
 selector package at their tier-0 candidate standing. This page carries the
 adjacent, two-step, and fixed-horizon results as one dossier: they share
-their method and their constants specialise into one another.
+their method and their constants specialize into one another.
 
 ## Statements
 
@@ -61,7 +61,7 @@ plus finite data.
     two-step endpoint margin        = 1382635079/1250
     F_27 = 196418,  F_34 = 5702887,  F_28 = 317811
 
-and the fixed-horizon machinery specialises exactly: T(2), B(2), C(2) reproduce
+and the fixed-horizon machinery specializes exactly: T(2), B(2), C(2) reproduce
 the adjacent constants and T(3), B(3), C(3) the two-step constants. The
 envelopes hold for every m from 2 to 200; (m, k_m, J_m) = (2,18,29), (3,22,36),
 (4,26,43), (5,30,49), (6,34,56), (7,38,63), (8,42,70).
@@ -70,7 +70,7 @@ envelopes hold for every m from 2 to 200; (m, k_m, J_m) = (2,18,29), (3,22,36),
 dossier's j_0 = 28. This is not an inconsistency — the adjacent proof
 evaluates its monotone endpoint at F_27 = 196418 while the uniform route must
 clear 2^18 = 262144, and F_27 < 2^18 < F_28. Both stand; the adjacent bound is
-the sharper specialisation.
+the sharper specialization.
 
 ## Honesty fences
 

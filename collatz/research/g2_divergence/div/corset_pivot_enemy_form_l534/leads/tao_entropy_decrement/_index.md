@@ -74,7 +74,7 @@ both recorded:
   `L >= L**(j) ~ log_3(2) j ~ 0.63 j`]], prices each dwell-`L` block entry
   at `E_dyn(L)` bits of pinned 2-adic data — reaching full block pinning at
   the unique-rep threshold. This is the per-entry information cost a
-  decrement ledger needs: the structural analogue of the entropy cost that
+  decrement ledger needs: the structural analog of the entropy cost that
   multiplicativity supplies in the Chowla argument.
 - **A frame in which the ledger can be posed.**
   [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31's
@@ -86,7 +86,7 @@ both recorded:
 
 **Fence, carried.** The published argument leans on multiplicativity: the
 correlation between scales is transported by sampling along primes, and that
-transport is what the decrement charges. No Collatz analogue of that
+transport is what the decrement charges. No Collatz analog of that
 transport is recorded anywhere in this tree; the pin is a candidate
 replacement input, not a proved one, and the adaptation from
 logarithmically averaged multiplicative ensembles to the empirical
@@ -126,7 +126,7 @@ page carries.
 **What would upgrade it.** Three steps, in order. (i) Acquire the paper
 (and the Duke refinement) onto the shelf with a card read against this
 claim's enemy form — either the decrement's correlation input has a
-statable orbit analogue or the obstruction is recorded here and the lead
+statable orbit analog or the obstruction is recorded here and the lead
 graves citing it. (ii) A worked toy:
 [[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30's golden-mean
 conjugacy — the charter map on `Z_2` conjugate to the golden-mean subshift

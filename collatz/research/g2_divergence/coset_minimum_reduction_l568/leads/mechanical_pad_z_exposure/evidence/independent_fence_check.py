@@ -67,7 +67,7 @@ def S_of(w, A, N, base=0):
     """L581's strict supercritical mass at N, read in the tail based at `base`.
 
     S(N) = (A(N)/3) sum_{base<=j<N, w_j=1, A(j)<A(N)} 1/A(j); the base
-    normalisation cancels (FENCE_THEOREM (10b)), so tail-relative S is the same
+    normalization cancels (FENCE_THEOREM (10b)), so tail-relative S is the same
     formula with the sum restricted to j >= base.
     """
     tot, cnt = F(0), 0
@@ -177,7 +177,7 @@ def dlog_2(target, O):
 def completion_exponent(c_u, O, N):
     """least E >= max(N+2, bitlen c_u) with 2^E == c_u (mod 3^O).
 
-    Never materialises 2^E: E can be of order 3^O.  Positivity of
+    Never materializes 2^E: E can be of order 3^O.  Positivity of
     n_E = (2^E - c_u)/3^O follows from E >= bitlen(c_u), divisibility from the
     congruence.
     """
@@ -323,7 +323,7 @@ def main():
     notes["prefix_len"], notes["prefix_ones"] = len(pref), O
     notes["E_bits"] = E.bit_length() if E else None
 
-    # ---- V8 Lemma 2 materialised exhaustively on short words --------------
+    # ---- V8 Lemma 2 materialized exhaustively on short words --------------
     bad, total, conv = None, 0, 0
     for L in range(1, a.small_len + 1):
         for v in range(1, 2 ** L):
@@ -353,7 +353,7 @@ def main():
         f"explicit positive integer whose orbit lands on 2^(E-N) and reaches 1"
         + (f"; FIRST FAILURE {bad}" if bad else ""))
 
-    # ---- V9 Corollary 3 end-to-end on materialised convergent completions --
+    # ---- V9 Corollary 3 end-to-end on materialized convergent completions --
     # for short words containing an interior zero-depth pd anchor, check the
     # anchor survives on the TRUE integer orbit under the corpus D3.
     tested, failed = 0, []
@@ -408,8 +408,8 @@ def main():
         f"everywhere; corpus D3 == word functional on the first 200 positions"
         + (f"; FAILURES {dfail[:3]}" if dfail else ""))
 
-    # ---- V11 integer-orbit realisation of the fence transcript ------------
-    # least positive representative of the class realising (construction through
+    # ---- V11 integer-orbit realization of the fence transcript ------------
+    # least positive representative of the class realizing (construction through
     # s_M) + Z zeros, Z chosen so any continuation's score at s_M is negative.
     M = min(3, a.stages)
     pre = w[: marks[M - 1]["s"] + 1]
@@ -443,7 +443,7 @@ def main():
         f"(D3 terminal horizon {hz}); S(N_m)={[float(s) for s in Sreal]} > m/3")
     notes["V11_x0_bits"] = x0.bit_length()
 
-    # ---- V12 reset law on the realised orbit (transfer identity) ----------
+    # ---- V12 reset law on the realized orbit (transfer identity) ----------
     pdt = [k for k in range(N3) if ds[k] == 3 * v2(xs[k] + 1)]
     lawfail, gaps = 0, 0
     for s, sp in zip(pdt, pdt[1:]):

@@ -35,7 +35,7 @@ is s -> (2s - 1)/3 < (2/3) s: deficits against the ideal geometric
 profile c F(e, o) GROW under subsequent even steps (doubling doubles
 the deficit), so the induction fails in direction and no root size
 fixes it uniformly along deep odd-heavy paths without a genuinely
-different argument. The level-3 analogue of this route was attempted
+different argument. The level-3 analog of this route was attempted
 and refuted on exactly this point -- the drafted +1 root size was
 shown insufficient once deficit doubling was accounted -- which is
 why the level-3 and level-4 constructions both claim -1-native

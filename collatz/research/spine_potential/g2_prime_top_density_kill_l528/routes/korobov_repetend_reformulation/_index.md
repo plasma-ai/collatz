@@ -117,7 +117,7 @@ named.
 
 The combined-sum prime-support vacuum, recorded here because this
 route's conductor species are where the demand recurs: NO published
-Zsygmondy-for-sums analogue exists (primitive-divisor statements for
+Zsygmondy-for-sums analog exists (primitive-divisor statements for
 S-unit combinations of three or more terms), and the obstruction is
 real, not bibliographic — 3-term S-unit sums vanish or go smooth in
 engineered families. The published heir of the demand is the

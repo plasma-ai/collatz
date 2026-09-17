@@ -22,7 +22,7 @@ updated: 2026-09-09T20:49:41Z
 [[library/bingham_goldie_teugels_regular_variation/bingham_goldie_teugels_regular_variation_preview.pdf|bingham_goldie_teugels_regular_variation_preview.pdf]]: ...
 
 [[library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|theorem_1_2_1]]: Theorem 1.2.1 (page 6), the Uniform Convergence Theorem: if l is
-slowly varying (positive, measurable on a neighbourhood of infinity,
+slowly varying (positive, measurable on a neighborhood of infinity,
 l(lambda x)/l(x) -> 1 for every lambda > 0) then the convergence is
 uniform on each compact lambda-set in (0, infinity); Theorem 1.2.1B
 (page 8) is the Baire version.
@@ -117,7 +117,7 @@ carries the same floor as tier-0 maturation. The two statements match
 the print, with two readings the consumers make silently: the lower
 bound is the case y = X of Potter's two-sided bound (i), and both
 theorems are stated for positive measurable functions of a real
-variable on a neighbourhood of infinity, while L585's weight is
+variable on a neighborhood of infinity, while L585's weight is
 indexed by positive integers — the passage to an integer-indexed
 weight (by interpolation, or through the book's separate treatment of
 regularly varying sequences in § 1.9, not held) is not stated on the

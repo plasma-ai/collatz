@@ -106,7 +106,7 @@ is honest: the shared-prefix class recursion, pathmerge, and mod-9
 sieves are prior art (V. Angeltveit, arXiv:2602.10466 -- and the
 pathmerge/mod-9 cuts are UNSOUND as cycle-minimum exclusions, per the
 route page's binding fence); B_k is the classical cycle-equation
-numerator rho_k reparametrised (rho_k = 3^f(1 + B_k) - 2^k); the new
+numerator rho_k reparametrized (rho_k = 3^f(1 + B_k) - 2^k); the new
 object is R_min and the class predicate it certifies at the named
 exponent pair.
 

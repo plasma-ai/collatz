@@ -33,14 +33,14 @@ Statement checked here (see the route's (T15) for the prose):
     (iii) y_0 = -Phi_R(u^(L)) + (2^L/3^{H_L}) y_L exactly, and the residual
           vanishes, so Phi_R(v(y_0)) = -y_0 exactly;
     (iv)  one letter state with v_2 < 0 certifies aperiodicity forever;
-    (v)   both arithmetic types are realised densely -- every dyadic in the
+    (v)   both arithmetic types are realized densely -- every dyadic in the
           interval (Q \\ Q_odd) and every a/b with b odd, a even (Q_odd).
   Hence no property of Phi_R(v) distinguishes the aperiodic supercritical
   low-lift words that are parity vectors of Q_odd elements from those that are
   not: the genuine T-orbits of the Q_odd witnesses are all finite.
 
 Convention fixtures replay the paper's OWN printed values, so the coordinates
-are the source's and not a private normalisation.
+are the source's and not a private normalization.
 
 Every comparison is exact integer/Fraction arithmetic; no floats decide.
 """

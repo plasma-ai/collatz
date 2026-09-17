@@ -122,7 +122,7 @@ broken zero-run carry at their named checks.
 6. **Structured-numerator kill (universal, no census needed):** the
    parity word of the seed `1` gives `X̂_j = D_j`, hence
    `gcd(X̂_j, D_j) = D_j > 1`, **at every rung** — the canonical unit weld
-   is false without any factorisation. The census illustration: at
+   is false without any factorization. The census illustration: at
    `(A,K) = (19,12)` the period-11 mask-12 word gives
    `(O_A, C_A, X̂, D) = (4, 41140, 88780, 7153)` with `gcd(X̂, D) = 23`.
    Noncanonical lifts can be put in arbitrary classes modulo `D` without

@@ -141,7 +141,7 @@ consecutive deep pair with m' = m, contradicting the theorem. QED.
 
 - **Sharp at v >= 2.** At depth threshold 1 every odd point
   qualifies, and the trivial cycle 1 -> 1 realizes m' = m = 1 between
-  consecutive depth-1 points. No analogue of the theorem can hold at
+  consecutive depth-1 points. No analog of the theorem can hold at
   v >= 1.
 - **Consecutive only.** Long-range germ returns (same mantissa at two deep
   points with other deep points between) are real and are not excluded — they

@@ -255,7 +255,7 @@ check(
 )
 
 # CONTROL G'. if a block has K_i >= 2 the carry set is NOT a singleton, so the
-# freezing is specific to K_i = 1 and not an artefact.
+# freezing is specific to K_i = 1 and not an artifact.
 gc_rows = [{"block_cell": (a, k),
             "|C_i'|": len({S(v) for v in words(a, k) if v[0] == 1})}
            for a, k in [(4, 2), (5, 2), (5, 3), (6, 3), (6, 4)]]

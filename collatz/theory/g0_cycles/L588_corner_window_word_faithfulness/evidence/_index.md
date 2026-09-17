@@ -83,7 +83,7 @@ last line. What the run certifies:
   `T' > 1.35 X_w`, the explicit odd window endpoints, and `X* < 2^74`.
 - **The horizon obstruction.** The error at `j = J` and the resulting envelope,
   asserted above the corner floor.
-- **The frame-free sub-horizon.** Statement item 4's realisable-word envelope
+- **The frame-free sub-horizon.** Statement item 4's realizable-word envelope
   `RHO(j, c) = 3^{j-1} + SUM 3^{j-1-i} min(2^{c-(j-i)}, 4^i X*)` tested at
   every `1 <= j <= 122` and every admissible `c`, all exact integers, with
   the recorded worst cases asserted (`j = 41` at `c = 65`; `j = 121` at
@@ -93,7 +93,7 @@ last line. What the run certifies:
   already meets the floor times the gap, so every cap-derived envelope fails
   at `j = 123`); the exact bracket `(3/2)^125 < T'_odd <= (3/2)^126`;
   `c_j >= 195` at any word-descent `j >= 123` from `2^194 < 3^123`, with the
-  realising class modulus `2^{c_j+1} >= 2^196` against the window width
+  realizing class modulus `2^{c_j+1} >= 2^196` against the window width
   (`< 2^73`); the modulus exhibit (the length-17 word of `x = 165` is
   invariant under `+k 2^28` and broken under some `+k 2^27`, likewise
   `x = 7, j = 6` under `2^14` versus `2^13`); and a frame-free brute-force

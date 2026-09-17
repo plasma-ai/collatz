@@ -1346,7 +1346,7 @@ has a verdict-flipping preserved leg.
    \(d=|p_iq_j-p_jq_i|\), then \(g\) is odd and \(3\nmid g\).
    Raising
    \(2^{p_i}\equiv3^{q_i}\) and
-   \(2^{p_j}\equiv3^{q_j}\pmod g\) to the two cross-powers and cancelling
+   \(2^{p_j}\equiv3^{q_j}\pmod g\) to the two cross-powers and canceling
    the units \(2\) and \(3\) gives
    \(2^d\equiv3^d\equiv1\pmod g\).  Hence
    \[
@@ -1827,7 +1827,7 @@ parent ledger at verdict filing.
 
 The frozen card declares exactly
 `depends_on: [L2, L230, L370, L371]`.  The open L588 branch is named in the
-statement’s NOT-claimed fence and in a separately labelled conditional part;
+statement’s NOT-claimed fence and in a separately labeled conditional part;
 none of its assertions is needed for clauses (i) or (ii), so its omission from
 `depends_on` is correct.  L619 consumes no claim from lots 1–4 and therefore has
 no same-batch premise to grade.  Every load-bearing external row is at tier at

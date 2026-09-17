@@ -192,7 +192,7 @@ for `r >= r_2` count starts `x` whose actual tail target
 `t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r) mod L'_r(x)` belongs to the
 free-tail carry interval. One certified empty band excludes its entire admitted
 `lambda` range. Completion is already a zero-or-one indicator, so a bound on
-fibre multiplicity cannot supply that exclusion. The needed comparison is
+fiber multiplicity cannot supply that exclusion. The needed comparison is
 oriented, global, and at the full modulus. Fourier magnitudes, local decodes,
 and nonnegative normalized kernels do not provide it.
 
@@ -272,7 +272,7 @@ has an unverified tier-0 candidate for B3. The
 and
 [[research/spine_potential/g1_tower_kill_l527/doors/recycling_funnel/_index|recycling-funnel]]
 approaches need a divergent-side demand-rate law and a recycling composition
-that threads the relevant fibres. Finite-window additive versions are dead.
+that threads the relevant fibers. Finite-window additive versions are dead.
 A surviving rate argument must instead supply an ineffective per-orbit tail
 law, or a functional `Psi(w,K)` that lower-bounds every realizer and tends to
 infinity on the residual cell.
@@ -297,7 +297,7 @@ tier 0. The chain
 and
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry nonstabilisation]]
 is author-recorded at tier 0. It exhausts the named Archimedean mechanism on
-its stated families and exposes a pointwise nonstabilisation/nonvanishing
+its stated families and exposes a pointwise nonstabilization/nonvanishing
 input; it does not prove L528. L651 is a tier-0 KS-ledger power-saving bound
 under its cited inputs; its source-scope ruling and whole-row audit obligation
 remain part of the claim. The
@@ -367,14 +367,14 @@ nor of linear-corridor type.
 
 ### The paperfolding instance and its limits
 
-The carry-nonstabilisation page, section 7.3, closes the named instance
+The carry-nonstabilization page, section 7.3, closes the named instance
 `T_pf(128/243) not in -(27/2)(269/115 + Z_{>=0})` by prior art. Its
 clause-by-clause source read applies the Remark after Bugeaud–Yao Theorem 3.1
 at `(p,w,r,s) = (2,7,1,243)` to the paperfolding series `G_(0,2)`, then uses
 the proved affine transfer to obtain transcendence in `Q_2`. The source read
 is author-recorded; the transcendence clause is checked against the held
 Wang–Xu theorem and independently the held Wang 2006 Theorem 1. This does not
-close the general nonstabilisation problem or justify re-opening that point
+close the general nonstabilization problem or justify re-opening that point
 instance as unsolved.
 
 The exact-integer partial remains useful methodology: if the value is `p/q`

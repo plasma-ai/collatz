@@ -130,7 +130,7 @@ profile's periodic extension at a phase, cell fire test
    fires at EVERY rung with h' ≥ 8 (B_safe ≥ h'−2), so (R-a) is
    dissolved — no certified-ladder extension is required. Recorded,
    unexplained: the best phases (569 = 84 + 485; 19) carry the CF
-   structure — Ostrowski-flavoured, not load-bearing.
+   structure — Ostrowski-flavored, not load-bearing.
 5. **Consequence for the slow fence family — excluded at EVERY base
    value** (L583 Theorem C + the order-of-quantifiers argument: rung
    first, then the least pad stage with L_m ≥ N+1; the pad envelope's

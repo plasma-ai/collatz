@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clea
 desc: |
   Exact-integer evidence for the cofinal-clearance inventory fence:
   both parametric grammar families and every clearance formula, the
-  zero-density CARRY specialisation with quadratic skipped mass, an
+  zero-density CARRY specialization with quadratic skipped mass, an
   alternating exact slope-steering run, the two periodic predecessor
   words, and the seed-63 finite genuine-map shadow. Standard library;
   the driver writes structured JSON to a caller-selected directory.
@@ -50,7 +50,7 @@ carried by the proofs on the parent page, not extrapolated from the sample.
    and filler clearance formula by a direct future-score maximum; selected
    density falls while skipped mass is exactly quadratic, and every macro
    multiplier dominates `(9/8)^{K_n+1}`. A second, independently
-   parameterised 73-macro replay varies both `G_n` and `K_n` to stress the
+   parameterized 73-macro replay varies both `G_n` and `K_n` to stress the
    arbitrary-parameter formulas.
 3. Sixty Family-Z macro-blocks satisfy selected clearance zero and every
    skipped formula by the same independent maximum.
@@ -64,5 +64,5 @@ carried by the proofs on the parent page, not extrapolated from the sample.
 ## Scope
 
 The generated schedules are max-plus grammar objects. The driver does not
-search for or assert their infinite positive-orbit realisation. `summary.json`
+search for or assert their infinite positive-orbit realization. `summary.json`
 records parameters and exact integer counters, not floating approximations.

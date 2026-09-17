@@ -4,7 +4,7 @@ desc: |-
   Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is
   the published home of the question shared by L548's F1
   minimand, L379's break targets, and this claim's windowed minima
-  with their 3^tau analogue -- powers of 2 entering shallow 3-adic
+  with their 3^tau analog -- powers of 2 entering shallow 3-adic
   neighborhoods of small integers -- framed 3-adically like the
   coset families, where the Stewart entry is framed by digit sums.
   No shelf card, absent from the lead sheet; L9's Erdos-ternary
@@ -34,7 +34,7 @@ small integers a signed power of 2 reaches in a shallow 3-adic
 neighborhood]]; and this claim's own windowed coset minima at S-unit
 conductors D = |2^A - 3^K|, where
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the
-windowed_minimum_bound door names the prime-power analogue at 3^tau
+windowed_minimum_bound door names the prime-power analog at 3^tau
 as the mechanical opener that unblocks the kernel side]]. All three
 windows ask the same thing: when, and how often, does a power of 2
 enter a shallow 3-adic neighborhood of a small integer.

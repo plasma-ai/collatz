@@ -201,7 +201,7 @@ of (iv), a 3-versus-2 specific fact. 3n-1 (charter-style, odd
 n -> 3n - 1): the odd-step increment is log 3 + log(1 - 1/(3 n_j))
 with error terms in [log(2/3), 0), so on a period
 0 = a log 3 - e log 2 + E_p with E_p < 0 forces 3^a > 2^e — the
-cycle inequality reverses, integer form via the (i)-analogue
+cycle inequality reverses, integer form via the (i)-analog
 n_0 (2^e - 3^a) = rho_p < 0 (every summand of rho carries the sign
 of the additive constant -1). The two known positive 3n-1 cycles
 comply: the period-5 cycle through 5 (odd values {5, 7}) has

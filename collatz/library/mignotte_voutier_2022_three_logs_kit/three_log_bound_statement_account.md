@@ -387,7 +387,7 @@ page 2, the stated locator portion of section 1.6 and section 2.1 on page 3,
 sections 2.1–2.2 on page 4, and section 2.2's completion and the literal
 Theorem 2.1 with footnote 1 on page 5. The author's own full-page renderings
 also displayed neighboring background, numerical/code and future-work text,
-acknowledgements, and method/comparison commentary. Those neighboring regions
+acknowledgments, and method/comparison commentary. Those neighboring regions
 were not studied as selected results, proofs, comparisons, or application
 strategy. No page 6 or later page was read. The source proof, code and
 appendix remain unread, and there is no independent statement-fidelity or

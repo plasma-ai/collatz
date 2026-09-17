@@ -86,7 +86,7 @@ interval closure lowers the door's finishing cost only if
 
 ## The measurement — rung: computational evidence
 
-Full enumeration of the m-block class at analogue cells (convergent cells of
+Full enumeration of the m-block class at analog cells (convergent cells of
 \(\log_23\) with \(\Delta>0\)), counting cells of the *same* band shape:
 
 | cell | m | in-band points | cells hit / available | occupancy |
@@ -244,7 +244,7 @@ certificate consumes closure). Any 5b-heavy certificate must also be
 reconciled with the design's own gate 1, since by L118(A) each such closure is
 exactly one congruence class mod \(2^{n(w)}\), i.e. finite local data.
 
-**Where the content must come from instead.** At every analogue cell tested the
+**Where the content must come from instead.** At every analog cell tested the
 number of in-band words with an *integral* affine fixed point is zero, and the
 heuristic says why: the demand is \(\Delta\mid S(w)\) with
 \(\log_2\Delta\approx A-73.25\), so the expected count over the whole class is

@@ -385,7 +385,7 @@ OUT["N2b"] = {"all_fail_upto_density": str(dens_all_fail),
 
 # (c) the extremal arrangements at t = 18 by continuant K (display only --
 #     the BAND above is decided by the exact Perron criterion, per the 2.10
-#     REVIEW correction; K here records maximisers, never classifies).
+#     REVIEW correction; K here records maximizers, never classifies).
 zig_is_max = []
 for n2 in range(1, T):
     lo_k = hi_k = None
@@ -423,7 +423,7 @@ def W_reach(r, hi=1 << 20):
         x = Q[r + 1] ** 4
         # extend the ladder virtually with the worst case for (W): the real
         # q_j is unknown past 119, so bound the reach with the SLOWEST growth
-        # (all-1 tail), which maximises the reach -- an upper estimate.
+        # (all-1 tail), which maximizes the reach -- an upper estimate.
         if mid > 118 - r:
             break
         if W_of(r, r + mid):

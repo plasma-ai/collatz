@@ -166,7 +166,7 @@ The confirmed shelf state behind both lines: Bugeaud-Corvaja-Zannier
 proves gcd(2^n - 1, 3^n - 1) <= exp(eps n) for all large n with NO
 computable threshold (ineffective, subspace-theorem provenance); the
 integer Ailon-Rudnick statement (gcd = 1, or bounded, infinitely
-often) remains a conjecture; the function-field analogues do not
+often) remains a conjecture; the function-field analogs do not
 transfer; Vojta/abc-conditional rows carry their hypotheses on their
 face.
 

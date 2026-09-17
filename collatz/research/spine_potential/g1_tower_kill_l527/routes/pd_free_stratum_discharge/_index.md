@@ -115,7 +115,7 @@ contraction; the pinch is 2-adic depth demanded (`2^{v_k} | x_k + 1`)
 against the archimedean cap `x_k + 1 ≤ (M+1)(3/2)^k`. The instrument
 consumes realized integrality, so it is ghost-separating by design
 ([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read live). Conclusions are
-divergence-side non-realizability; the `3x−1` analogue rides `x − 1`
+divergence-side non-realizability; the `3x−1` analog rides `x − 1`
 identically, and no cycles-side claim is made.
 
 ## Assessment

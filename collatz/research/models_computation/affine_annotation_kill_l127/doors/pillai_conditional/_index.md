@@ -60,5 +60,5 @@ on these rigs. The replacement is effective and in-tree at L328's
 recorded provenance grade (the measure consumes Rhin's published
 Proposition), though not elementary — the elementary fragment
 above keeps its interest, and the rigs of other odd m, for which
-the corpus holds no effective log2(m) analogue, stay
+the corpus holds no effective log2(m) analog, stay
 external-conditional as recorded above.

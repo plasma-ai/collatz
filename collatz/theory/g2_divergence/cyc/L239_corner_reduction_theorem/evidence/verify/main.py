@@ -22,7 +22,7 @@ Legs (all my own code, no imports from the claim's evidence):
     and all V in the class with ell(W(n), V^inf) >= p + t:
     j := (Delta n - c(V))/2^p is an integer with 2^t | j,
     |j| <= Jmax (my certified bound), and t >= tau forces j = 0
-    (tau = my computed threshold analogue of the p'+7).
+    (tau = my computed threshold analog of the p'+7).
     c(V) is computed by direct affine composition (NOT the page's
     sigma formula), so a convention error in the formula would split.
  D. Twin gate fresh: my own mirrored walker, exhaustive odd minima
@@ -273,7 +273,7 @@ def toy_cell(label, p, q, minus, ln2, ln3, m_list):
             c_val, k = c_by_composition(w, minus)
             # fixed point x = c_signed/Delta uniformly on both sides
             x_fix = Fraction(c_val, delta_cell)
-            # class membership (the V_92 analogue): x_fix in (0, x_c)
+            # class membership (the V_92 analog): x_fix in (0, x_c)
             if not (0 < x_fix and x_fix < x_c[0]):
                 if not (x_fix <= 0 or x_fix > x_c[1]):
                     raise RuntimeError("x_fix vs x_c undecided at toy cell")

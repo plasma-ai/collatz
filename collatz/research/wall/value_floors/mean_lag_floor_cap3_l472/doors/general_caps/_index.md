@@ -40,6 +40,6 @@ exceptional-cell audit (which lags admit more odd steps than the
 ramp formula allows, and by how much) is the one step needing
 care. Or the cap-3 clause inventory beyond the ramp lands: then
 the missing cap-3 SUP-LAG round -- is a bounded-lag certificate
-stream legal at cap 3, the analogue of L312(i)? -- becomes
+stream legal at cap 3, the analog of L312(i)? -- becomes
 runnable, completing the cap-3 verdict split. The door is
 dormant because nothing downstream consumes either extension.

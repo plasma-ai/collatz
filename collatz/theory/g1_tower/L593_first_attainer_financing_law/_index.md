@@ -3,11 +3,11 @@ name: theory/g1_tower/L593_first_attainer_financing_law
 desc: |
   L593 (the first-attainer financing law): for every anchor the
   clearance is financed by the FIRST pd anchor after it — four faces
-  of one object (first-attainer, nearest-neighbour, record ledger,
+  of one object (first-attainer, nearest-neighbor, record ledger,
   terminal spike), the two repairs (reset tie priority; Q > 0
   unclipped) in the statement, the scope correction (a sharpening of
   L578(e)), and the L305 join (a join, not a rename). Composed with
-  L577(E), H1 becomes a nearest-neighbour demand on consecutive pd
+  L577(E), H1 becomes a nearest-neighbor demand on consecutive pd
   anchors, TENDING preserved termwise. Map: T.
 tags: []
 sources: []
@@ -19,7 +19,7 @@ statement: |
   ATTAINER j OF M IS PRECISELY THE FIRST PD ANCHOR AFTER i, and:
 
       Q_i = max(0, 3d_j − 2(ρ_j − e_i))                    (first-attainer)
-      Q_i = max(0, Θ_i),  Θ_i = 2d_i + 3d_j − 2(ρ_j − ρ_i) (nearest-neighbour)
+      Q_i = max(0, Θ_i),  Θ_i = 2d_i + 3d_j − 2(ρ_j − ρ_i) (nearest-neighbor)
       Σ_{h<s} Q_{i_h} = 5Σ_{h≤s} d_{i_h} − 3d_{i_0} − 2d_{i_s} − 2(ρ_{i_s} − ρ_{i_0})
                                                             (record ledger)
       3d_j − 2g_h = Q_i + 2(e_h − e_i)   (Q_i > 0)          (terminal spike)
@@ -75,12 +75,12 @@ pinning the two exhaustive bounds of record.
 ***
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames the tower
-program whose H1 demand this claim makes nearest-neighbour]].
+program whose H1 demand this claim makes nearest-neighbor]].
 
 ## Significance
 
 The financing identity that turns the clearance demand into a
-nearest-neighbour law: composed with
+nearest-neighbor law: composed with
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E), H1 is
 equivalent to `2δ_k + 3δ_{k+1} − 2(ρ_{k+1} − ρ_k) → ∞` over CONSECUTIVE pd
 anchors — the entry-3 hinge of the

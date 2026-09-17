@@ -9,7 +9,7 @@ Exhaustive head scans reach 2^28 and find nothing; the family is the extremal
 object, so a falsifier -- if it exists -- most plausibly lives 3-adically NEAR
 a family member: the steering gap a_i depends on h mod 3^(i+2), so heads
 h = head_t + s*3^r share the family's word for roughly r epochs and deviate
-exactly where the family's event sits.  This driver sweeps that neighbourhood
+exactly where the family's event sits.  This driver sweeps that neighborhood
 at heads far beyond any exhaustive domain (hundreds of bits), reporting the
 minimum offset and the minimum epoch/bitlen ratio attained.
 

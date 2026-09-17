@@ -85,7 +85,7 @@ q v_(j+1) - 1 = 2^(sigma_j) v_j over j = 0..r-1:
 
 Each right-hand factor rewrites as q v_j (1 - 1/(q v_j)), so the
 right side is q^r * PROD_(j=1..r) v_j * PROD_(j=1..r)
-(1 - 1/(q v_j)). Cancelling PROD_(j=1..r-1) v_j (all nonzero)
+(1 - 1/(q v_j)). Canceling PROD_(j=1..r-1) v_j (all nonzero)
 leaves the exact identity
 
 2^E v_0 = q^r v_r PROD_(j=1..r) (1 - 1/(q v_j)).

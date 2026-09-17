@@ -58,7 +58,7 @@ repaired to the corrected core of the statement. The claim's
 evidence keeps the catch permanently falsifiable: it produces an
 exact SAT witness for the mistranslated set and verifies the
 corrected set UNSAT side by side. Sub-rows on this page's pages are
-labelled by a-count parity directly, so the translation step that
+labeled by a-count parity directly, so the translation step that
 caused the slip no longer exists in the committed encoding.
 
 **Why it is walled.** Every prong of the program is absorbed as a

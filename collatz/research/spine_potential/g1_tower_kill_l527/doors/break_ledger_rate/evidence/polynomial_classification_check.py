@@ -102,7 +102,7 @@ print(f"       M (max v2 of each u over residues mod 2^14): "
 
 # ---------------------------------------------------------------------------
 # Prescribed root sets: (numerator, denominator) with odd denominator, so the
-# centre xi = num/den lies in Z_2 and rho = v2(xi + 1) = v2(num + den) - 0.
+# center xi = num/den lies in Z_2 and rho = v2(xi + 1) = v2(num + den) - 0.
 ROOTS = [
     (-1, 1),      # xi = -1  : rho = infinity  (contributes to mu)
     (-5, 1),      # xi = -5  : rho = v2(-4) = 2
@@ -110,7 +110,7 @@ ROOTS = [
     (-1, 3),      # xi = -1/3: rho = v2(-1/3 + 1) = v2(2/3) = 1
     (0, 1),       # placeholder replaced below
 ]
-ROOTS[4] = (-(21805902836 // 4), 3**19 - 2**30)  # the committed germ's centre, xi = -(A/4)/B
+ROOTS[4] = (-(21805902836 // 4), 3**19 - 2**30)  # the committed germ's center, xi = -(A/4)/B
 
 
 def rho_of(num: int, den: int) -> float:

@@ -56,7 +56,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Suite B — the fence.** The stream `g_j = 1` for all `j`, `d_j = 2` except
 `d_j = 1` at `j = 2^t`, over 400 blocks: NT holds for every `W <= 12` with
-definite stabilisation indices `I(W) = 18, 24, 29, 39, ...`; H2 holds with
+definite stabilization indices `I(W) = 18, 24, 29, 39, ...`; H2 holds with
 `V = 1` at all 358 tested blocks; the hop inequality holds at every hit. Two
 mutations convict — all `d_j = 1` kills NT, all `d_j = 3` kills H2.
 

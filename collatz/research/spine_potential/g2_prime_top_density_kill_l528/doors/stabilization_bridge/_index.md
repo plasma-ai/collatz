@@ -116,7 +116,7 @@ its pinch is excluded before any attempt, per the vetting lens.
   choosing the next depth to violate branch exactness degenerates —
   b_N is even at every hop, both choices violate, the rule never
   binds, and the word drifts into the constant depth-two
-  neighbourhood the periodic dichotomy closes.
+  neighborhood the periodic dichotomy closes.
   Brick: the closed form b_N = 3^{D_N} − 1 on that word, plus
   L268(a)/L440(c). Never re-walk without a mechanism controlling the
   parity of b_N.

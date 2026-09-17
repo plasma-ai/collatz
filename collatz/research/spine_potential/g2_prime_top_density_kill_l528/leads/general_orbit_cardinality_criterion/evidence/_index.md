@@ -71,7 +71,7 @@ formula), `C_π/G/M_π` from the standing closed forms, certified
 multiplicative orders (factorization by trial division plus
 deterministic Miller–Rabin, verified by multiply-back; each order
 certified by pow-check plus prime-divisor minimality), the
-stabilised-`r` covering check at every `0 ≤ r ≤ 1 + v_3(S)` —
+stabilized-`r` covering check at every `0 ≤ r ≤ 1 + v_3(S)` —
 asserting 129 classes/116 phase-killed at L = 15 and 155/19 at
 L = 16; **(2)** Lemma P1 on three recorded instances (every
 hypothesis re-verified, then the conclusion

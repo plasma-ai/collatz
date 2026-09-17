@@ -7,7 +7,7 @@ desc: |
   arbitrary-polynomial cap (H_infty) at full exponential complexity
   (candidate proof). A companion w_FS attains the full-shift 2^K
   ceiling with the same cap, making the fence's SUBEXPONENTIAL
-  hypothesis un-wideable. A re-parameterised W_dB mechanism; novelty
+  hypothesis un-wideable. A re-parameterized W_dB mechanism; novelty
   owed. Positional only: closes nothing.
 status: open
 created: 2026-07-31T10:45:00Z
@@ -52,7 +52,7 @@ Conventions are `positional_height_complexity_fence`'s and
 L527's strong reading.
 
 **Mechanism honesty.** The mechanism is `equal_composition_debruijn_class`'s,
-re-parameterised, not a new construction: the same anchor / separator /
+re-parameterized, not a new construction: the same anchor / separator /
 equal-composition-cell block shape, the same greedy height band, the same pd
 grammar. The marginal content against that filing is exactly (1) the
 complexity exponent — `2^{Θ(√K)} → 2^{Θ(K)}`, zero to positive topological
@@ -315,7 +315,7 @@ block(u) = 1^{d_q} 0 u 0^{z(u)},
 `z(u) ≥ 1` the largest integer keeping `3^{O′} ≥ 2^{N′}` at the block end
 (the greedy zero tail; exact integer rule). The single design change against
 `w_FE`: the gadget is raw, not equal-composition-coded — the greedy tail
-alone re-synchronises the height band to `1 ≤ P < 2` at every block start, so
+alone re-synchronizes the height band to `1 ≤ P < 2` at every block start, so
 the gadget alphabet is free and plateau `K` exhibits all `2^K`
 length-`K` words as factors. The pd-verification lemma transfers verbatim: anchor scores
 strictly descend (`δ_i = 5d + 2g − 3d′ ≥ (22/7)d − 20 > 0`, `g` the gap
@@ -434,7 +434,7 @@ height and `DIV* ∩ H1` on this tape, and a targeted sweep of the disjunctive
 `w_FE`, the mechanism-honesty block above already sets the construction
 against `equal_composition_debruijn_class`, whose recorded prior-art table
 (six primary contacts plus the nearest de Bruijn/Collatz precedent) covers the
-shared mechanism; no pass has run on the full-exponential re-parameterisation
+shared mechanism; no pass has run on the full-exponential re-parameterization
 itself. Novelty owed, never asserted.
 
 ## Scope

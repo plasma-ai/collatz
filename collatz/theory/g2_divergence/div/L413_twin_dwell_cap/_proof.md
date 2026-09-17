@@ -386,7 +386,7 @@ sum_runs dwell 2^{-j(run)} <= sum_{j>=2} (2 L*(j) - 1) R_j 2^{-j}
 with R_j the entry count into B_j (group runs by block and apply
 Corollary A- run by run) -- the same reduction shape as L343's
 Corollary D. (The plus-side cashing of that shape through the
-run-mass identity is L343/L330 territory; no twin analogue of
+run-mass identity is L343/L330 territory; no twin analog of
 L330(a) is claimed here.)
 
 **Corollary E (in-block twin cycle sparsity).** For every j >= 3

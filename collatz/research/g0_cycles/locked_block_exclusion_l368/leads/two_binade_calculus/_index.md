@@ -4,7 +4,7 @@ desc: |
   Open lead: three doors name one missing object. L348's
   cross_block_complexity (exit/entry letter calculus between
   windows), this claim's multi_block_cycles (three-letter
-  rank-rotation analogue), and L329's multiblock_pinning gate are
+  rank-rotation analog), and L329's multiblock_pinning gate are
   the same two-binade extension of one proved engine: the
   two-letter cut dichotomy with an exact integer image gap. The
   cut-backchain identity makes L413's certified chain walk its
@@ -35,7 +35,7 @@ work begins.
 cross_block_complexity door asks for the exit/entry letter calculus between
 windows, toward a global corridor-complexity bound]];
 [[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/_index|this
-claim's multi_block_cycles door asks for a three-letter rank-rotation analogue
+claim's multi_block_cycles door asks for a three-letter rank-rotation analog
 on a two-block window -- three letters, two cuts, the sandwich an
 interval-exchange order pattern]]; and
 [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|L329's

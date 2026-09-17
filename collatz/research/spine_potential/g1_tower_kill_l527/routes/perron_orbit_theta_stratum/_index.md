@@ -77,7 +77,7 @@ Borel–Dwork conclusion-type failure in a new costume).
 condition (b) in `|·|₂`. The arithmetic legs (heights, T-independence,
 the Masser/Corvaja–Zannier vanishing theorems) are place-free or
 algebraic; the analytic leg has the standard C₂ maximum-principle
-analogue; precedents: Adams (Amer. J. Math. 88 (1966) — the p-adic
+analog; precedents: Adams (Amer. J. Math. 88 (1966) — the p-adic
 Gelfond–Schneider auxiliary-function machine, the correct precedent
 class for the estimates, not a Mahler-method print) and BDGP's p-adic
 run (the Manin case; Pellarin's survey states the p-adic clause;

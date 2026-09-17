@@ -5,7 +5,7 @@ rule in corner_budget_lemma.md, to PRICE the cycle-minimum-sound instrument.
 The attack's `corner_budget` config costs 284,795 class nodes and is credited
 with a 343,765 marginal.  Both figures include the pathmerge cut, which this
 pass finds unsound as a cycle-minimum exclusion (it only ever fires with an
-even step into y, i.e. exactly when p is off the hypothesised cycle).  This
+even step into y, i.e. exactly when p is off the hypothesized cycle).  This
 driver re-prices with pathmerge removed, and with pathmerge kept but demoted
 to a node-sharing device that may not *exclude*.
 

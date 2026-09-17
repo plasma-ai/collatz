@@ -103,7 +103,7 @@ inherits the asymmetry explicitly through the sign of D.
 strengthening — deriving the positive-side profile from cousin-side data
 by "transporting" the forced class through the sign flip — fails at a
 precise step: the orientation D > 0 implies D = -3^k (mod 8) is what
-rho-positivity supplies, and its cousin analogue names a DIFFERENT class;
+rho-positivity supplies, and its cousin analog names a DIFFERENT class;
 the two sides' forced classes are facts about different residues (5/7 vs
 1/3 mod 8), not one fact seen from two sides. The forcing table above is
 the sharp, sign-explicit statement; the escape cell (k even, n odd) has

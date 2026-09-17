@@ -81,7 +81,7 @@ B are convergent-free; the A = 3 budget theorem, the total rotation
 order (argmax at the previous convergent numerator), and the extremal
 limits are proved at SUPERCRITICAL rungs (3^q > 2^h), and the corner
 sits on the opposite side of log2 3 (Delta > 0) -- their corner-side
-analogues are work the upgrade owes, not citations. Second, L363 is
+analogs are work the upgrade owes, not citations. Second, L363 is
 word-level exact arithmetic -- its own fence says no orbit statement,
 no map dynamics, no sign content -- so the transported calculus is
 sign-blind and can only ever be the instrument of a residue argument,
@@ -100,7 +100,7 @@ that normal form, and with it
 [[theory/g0_cycles/L371_t_equals_f/_index|L371-style determinant-prime
 certificates -- the corner strip is already killed by three modexp
 residues at the determinant prime 17218217]]. A route files when the
-corner-side (upper-convergent) analogue of Lemma B's rotation calculus
+corner-side (upper-convergent) analog of Lemma B's rotation calculus
 is written down together with its normal form; the lead dies if the
 corner's displacement ball provably escapes every rotation's deviation
 window with no block-granularity residue structure surviving the

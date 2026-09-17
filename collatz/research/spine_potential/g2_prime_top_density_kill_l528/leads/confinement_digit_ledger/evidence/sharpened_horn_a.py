@@ -15,7 +15,7 @@ so the forcing excess sharpens from  E(j,r) = 3r - D_j*lambda  to
 
 Checked here, exactly (Fraction arithmetic; no floats in any assertion):
 
-  (E1) the factorisation z_{N_j} = (n+1) 2^{rho_j} P_j, as an exact identity
+  (E1) the factorization z_{N_j} = (n+1) 2^{rho_j} P_j, as an exact identity
        3^{D_j}(n+1)P_j = 2^{N_j} z_{N_j}, on real positive orbits;
   (E2) the bank bound sum_i 1/z_{p_i} <= 4/(n+1) <= 2, hence P_inf <= e^2;
   (E3) Z is contained in Z': the powers code of Horn A stays in the class;
@@ -76,7 +76,7 @@ def code_depths(code, count):
 def critical_window_code(nwin):
     """A code whose m-th zero window is the SHORTEST one with 3r >= rho_j + m.
 
-    Between windows the code is all ones (d=3), which maximises D_j and so
+    Between windows the code is all ones (d=3), which maximizes D_j and so
     makes Horn A's excess E = E' - j as negative as possible.
     """
     eps, wins = [], []
@@ -96,7 +96,7 @@ def critical_window_code(nwin):
 def main():
     print(STAMP)
 
-    # (E1)+(E2): the exact factorisation and the bank bound, on real orbits.
+    # (E1)+(E2): the exact factorization and the bank bound, on real orbits.
     tested = maxbank = 0
     worst = Fraction(0)
     for n in range(3, 200000, 2):

@@ -13,7 +13,7 @@ Legs:
       run as a census over primitive supercritical patterns.
   (4) the exact decision T5 on the residual pairs inside the gate's word fuse,
       asserting no surviving orbit.  Pairs beyond the fuse are covered by the
-      wider vectorised run recorded in the campaign scratch, not here.
+      wider vectorized run recorded in the campaign scratch, not here.
   (5) teeth: freeing two separator bits must BREAK the criterion at the first
       pattern (freeing one must not); the traveling identity must fail at the
       wrong exponent pair; and honest shift-coordinate forward iteration must

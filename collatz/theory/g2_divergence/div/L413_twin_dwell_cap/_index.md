@@ -181,7 +181,7 @@ cycle sparsity bound L*(j) to zero, and certifies that the j = 2
 exception list every consumer of the L343/L413 pair must name is
 complete.
 
-**What this claim does NOT assert.** No twin analogue of L330's
+**What this claim does NOT assert.** No twin analog of L330's
 run-mass identity is claimed, so the plus side's reciprocal-floor
 cashing of the run-mass shape has no twin counterpart here. The
 Padovan-fallback route to a weaker import-free twin cap

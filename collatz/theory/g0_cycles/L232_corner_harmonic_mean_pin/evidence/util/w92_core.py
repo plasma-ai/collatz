@@ -545,7 +545,7 @@ X0 = 2**71 - 1
 Q43 = 205632218873398596256
 P43 = 325919355854421968365
 
-#: neighbouring convergents (certified in W92.convergents)
+#: neighboring convergents (certified in W92.convergents)
 Q42 = 127940101513462006853
 P42 = 202780263237295321099
 Q44 = 7736332199829210068325

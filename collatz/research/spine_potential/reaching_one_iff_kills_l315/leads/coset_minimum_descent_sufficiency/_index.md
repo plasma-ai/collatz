@@ -241,7 +241,7 @@ Two precisions keep the statement honest.  First, orbit-freeness is a fact
 about the written vocabulary, not a claim of orbit-independent content: by
 Lemma P the decoded word \(W_N(z)\) is extensionally the first-\(N\) parity
 word of \(z\)'s shortcut orbit, so \(K_{\rm cmd}\) is an orbit statement
-re-coordinatised, and the differential against the published frontier lives
+re-coordinatized, and the differential against the published frontier lives
 in the coordinate and the certificate vehicle (Section 8).  Second, the
 clause \(2^N\mid b\) in (K1) is redundant: by Lemma D the decoded residue is
 \(z\bmod2^N\), so \(w\) is \(z\)'s own cylinder word and Lemma P makes the
@@ -357,7 +357,7 @@ The first is the finite digit transfer; the second is the integer-lift transfer.
 \]
 
 The \(3n-1\) twin has \(b_-(z,w)=3^kz-c_w\), generally a different coset and
-a different integer lift.  The change cannot be cancelled: for \(w=110\),
+a different integer lift.  The change cannot be canceled: for \(w=110\),
 \(c_w=5\) and
 
 \[

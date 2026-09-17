@@ -25,7 +25,7 @@ cheap exclusion of the AP branch is known; chi_O forgets orbit
 order, so even a resolution yields no D2 leverage as stated.
 
 [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion/]]: Open door: the named theorem target the package fences -- a
-Polya-Carlson/Szego analogue below radius 1 for integer series
+Polya-Carlson/Szego analog below radius 1 for integer series
 with one-step ratio set {1/2} u (3,4]. Five proven constraints
 from the package; two residual routes: (d) an odd-prime
 valuation-growth lemma (sharpened to an existing-theorem crossing

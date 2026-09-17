@@ -4,7 +4,7 @@ desc: |
   Extending L472's cap-3 mean-lag floor tau_3 = 6c/(3c-4) to general
   depth caps: per-cap floors tau_M read off each cap's ramp, with the
   toll shape deficit_M/(M+1) x c a conjecture until a general-cap ramp
-  exists (cap 2 gives c, cap 3 gives 3c/2). The cap-3 analogue of the
+  exists (cap 2 gives c, cap 3 gives 3c/2). The cap-3 analog of the
   bounded-lag witness question (whether sup-lag growth is forced) is
   unworked, waiting on the cap-3 clause inventory beyond the ramp, and
   nothing downstream consumes either extension.

@@ -1,4 +1,4 @@
-"""N3's block characterisation and the forced density, checked as arithmetic.
+"""N3's block characterization and the forced density, checked as arithmetic.
 
 With {11, 121, 2222} all forbidden, an infinite offset word decomposes uniquely
 into blocks `122` and `1222`:

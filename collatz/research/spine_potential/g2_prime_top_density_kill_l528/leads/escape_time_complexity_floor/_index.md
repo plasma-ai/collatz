@@ -33,7 +33,7 @@ int/Fraction, stdlib only; exit 0 = green.
 **Lead, tier 0 (author-recorded).** Rungs, per clause: Theorems A and B and
 their corollaries are **candidate proofs awaiting adversarial audit**; the
 battery is **computational evidence**; the interpretive reading (what the
-law recovers and what it adds) is **prose judgment**, labelled where it
+law recovers and what it adds) is **prose judgment**, labeled where it
 appears. No tier is asserted.
 
 Conventions: `T(x) = (3x+1)/2` at odd `x`, `x/2` at even (the shared tools
@@ -202,7 +202,7 @@ rational — no transcendental step.)
 The orbit's height at time `j` is thus determined by the word's odd count
 to within `√(2j+1)`; on a divergent orbit
 `G = limsup_j (O_j·log₂3 − j)/j` **exactly** — the growth rate is a word
-statistic. The lower half is the shortcut-pole analogue of
+statistic. The lower half is the shortcut-pole analog of
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)'s
 `n_k ≥ 3^{a(k)}n_0/2^{e(k)}` (tier 1). Theorem B's `o(j)` step is closed:
 `log₂Q_j ≤ ½log₂(2j+1)`, no Cesàro averaging, no divergence hypothesis.

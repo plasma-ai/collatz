@@ -9,13 +9,13 @@ number per rung, I = phi(D)/ord_D(2), the count of <2>-cosets of units mod D:
   * which branch of the coverage dichotomy (DICH) does the rung sit in, i.e. is
     N_3 = K * sum_{m<=3} C(K,m) 2^m at least I, or below it?
 
-Computing I needs D's factorisation, which the earlier probe did not have.  This
+Computing I needs D's factorization, which the earlier probe did not have.  This
 driver supplies it: deterministic Miller-Rabin plus Pollard rho-Brent, then
-phi(D) from the factorisation and ord_D(2) from phi's divisors (by the CRT-free
+phi(D) from the factorization and ord_D(2) from phi's divisors (by the CRT-free
 route: ord is the least e | phi with 2^e = 1).
 
 Pollard rho uses a FIXED seed sequence, so the run is deterministic.  Exit 0 iff
-every factorisation verifies by remultiplication and every ord divides phi.
+every factorization verifies by remultiplication and every ord divides phi.
 """
 
 from __future__ import annotations
@@ -90,7 +90,7 @@ def rho_brent(n: int) -> int:
 
 
 def factorise(n: int, budget_digits: int = 26) -> dict[int, int] | None:
-    """Full factorisation, or None if a composite cofactor exceeds the budget."""
+    """Full factorization, or None if a composite cofactor exceeds the budget."""
     out: dict[int, int] = {}
     for p in SMALL_PRIMES:
         while n % p == 0:

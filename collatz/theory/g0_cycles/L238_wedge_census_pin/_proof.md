@@ -127,7 +127,7 @@ own frozen script (provenance, not re-run here):
   {K theta'} and A = 2K - floor(K theta'), proxy a
   continued-fraction convergent of theta' with q* ~ 1e40, a
   split-free loop-based wrap-point-descent enumerator with its own
-  derivation and its own analogues of the D1/D2 certificates
+  derivation and its own analogs of the D1/D2 certificates
   (window-pad assert; theta'-side wraparound guard with its own
   largest-convergent certificate), and both filter comparisons as
   certified exact-interval decisions — no float decision anywhere.

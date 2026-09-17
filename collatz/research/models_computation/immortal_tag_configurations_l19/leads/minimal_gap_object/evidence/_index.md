@@ -75,7 +75,7 @@ The checks print their own claim and the numbers read:
   modulus 1;
 - perturbing one live branch by \(+1\) breaks the step-exactness check;
 - the toys' tables carry no branch of affine intercept exactly \(+1\), while the
-  zero-target-plus-one machine carries three — the absence is a labelling
+  zero-target-plus-one machine carries three — the absence is a labeling
   artifact and carries no structural weight;
 - the purely multiplicative compiler on `zero_test` has modulus
   \(770=2\cdot5\cdot7\cdot11\), is step-exact on \([0,7]^2\), and has every

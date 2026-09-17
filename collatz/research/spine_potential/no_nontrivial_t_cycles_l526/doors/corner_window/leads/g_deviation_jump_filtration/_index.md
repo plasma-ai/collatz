@@ -127,7 +127,7 @@ so, `S` being a unit, `rho(w) = 0 (mod N)` **iff** `B(w) = 0 (mod N)`. A
 ## Rung 5 — the `J <= 1` strata are closure-free (candidate proof)
 
 *No admissible word with `J(w) <= 1` satisfies `rho(w) = 0 (mod N)`.*
-Unconditional: no size chain, no factorisation of `N`, no certified bound.
+Unconditional: no size chain, no factorization of `N`, no certified bound.
 
 1. `J = 0`: `B(w) = 2^(d)`, a unit. (The stratum is the two words `d in {0,1}`.)
 2. `J = 1`: dividing `B(w) = 0` by the unit `2^(d^(0))` gives
@@ -182,7 +182,7 @@ With no restriction on `d`: put `c = min d`, `h_m = d_m - c`, and let
 
 The corner closure condition is one congruence whose only free data are the
 **run boundaries of the deviation vector's superlevel sets**, weighted by
-powers of two. Rungs 4 and 6 are its `J`-graded and two-level specialisations,
+powers of two. Rungs 4 and 6 are its `J`-graded and two-level specializations,
 and `J = 0` is the case where the left side is empty.
 
 ## Rung 8 — the window mass collapse (candidate proof)
@@ -311,7 +311,7 @@ below `-65`. This is an exact crown-existence classification from (C1)-(C3)
 and the corridor alone.
 
 **Scope.** The engine battery runs the corner's slab constants at every
-analogue cell (hence its seven analogue-only signature rows) and cannot test
+analog cell (hence its seven analog-only signature rows) and cannot test
 the deep-arc lemma, which is corner-geometric; that lemma's constant is
 verified separately in rung 11. Engines: `evidence/crown_normal_form.py` and
 the independent `evidence/crown_normal_form_audit.py`.
@@ -353,7 +353,7 @@ equation
 with no absolute value; the `+1` is consumed explicitly and is worth exactly
 one `Delta` (drop it and the identity fails by `-Delta`).
 
-**Wall.** The middle block realises every cardinality `n` in the range above
+**Wall.** The middle block realizes every cardinality `n` in the range above
 on a single fixed crown, so **no term cap below `n_max + 2` covers the class
 of universal unit-gap telescopes at the actual corner** — in particular a
 hoped `<= 13`-term reduction is false. Bounded dyadic mass plus the unit-climb
@@ -378,7 +378,7 @@ method rung 12's census inherits.
 — the pointwise-minimal descent mass. Every valley arc dominates it (rung 9's
 minimal extension), every arc start lies in `[beta, K)` (rung 9's exit shape),
 and the length-`N` itinerary is constant on the intervals cut by
-`{j alpha mod K}`. Minimising over all 236 classes at `N = 400`:
+`{j alpha mod K}`. Minimizing over all 236 classes at `N = 400`:
 
 \[
  \Phi = 1.4291338580330526\ldots \qquad(\text{exact rational in the report}),
@@ -405,7 +405,7 @@ corollary is affected: they all ride the ceiling.)
 the short arc is exactly one valley site); and
 `min(case-2) + g(1) = 2.2146 > 2.136` (the long arc is a case-1 arc). The
 crown therefore sits in a `sigma`-window of width `<= 5` containing `beta`.
-Enumerating every legal pattern and labelling and screening with rung 9's
+Enumerating every legal pattern and labeling and screening with rung 9's
 load screen leaves exactly six crowns
 (offsets `j` in `beta + j alpha (mod K)`; levels in the same order):
 
@@ -421,7 +421,7 @@ load screen leaves exactly six crowns
 with four further `(C1)-(C3)`-legal configurations excluded by the ceiling.
 Each of rung 9's six signature rows has an explicit corner witness passing
 the load screen, so the six-row list is attained at the corner itself, not
-merely at analogue cells.
+merely at analog cells.
 
 **The crown side as explicit constants.** `G^alpha = 3/2` and `G^beta = 4/3`
 in `(Z/Delta)^*` (immediate from `G^K = 2`, `G^A = 3`), so a crown site
@@ -470,7 +470,7 @@ crown-`{beta}` standard-descent baseline has `M_w = 3 - O(1e-42)` — just
 below the integer-window floor — and its `x` sits just under `T`, **inside** the demand
 window `(t0, X*]` as a real though not as an integer. The exact corridor's
 floor is attained; the inertness of the unweighted floor (rung 11) is an
-artefact of that coordinate.
+artifact of that coordinate.
 
 **Consequences.** With the weighted long-arc floor `WAF = 1.498402011930`
 (rung 11's itinerary-class enumeration, weighted, with a rigorous per-class
@@ -506,7 +506,7 @@ shrink; valid for arcs of at least 400 sites) and `w(m) >= 3/4`,
   `2beta - alpha = 5K - 3A > 0` and `< beta` at the corner slope). The
   nearest excluded rows: the gap-three two-run at `4.7778`, the three-site
   run `{alpha, 0, beta}` at `4.8750`, a second three-site run at `5.0000`.
-  The fourth crown's shape is realised by admissible words at the analogue
+  The fourth crown's shape is realized by admissible words at the analog
   cells (6 of 792 words at `(12,7)`, 90 of 11,440 at `(16,9)`), and the
   legality rules used by the census match a brute-force enumeration of every
   word at those cells with zero violations.
@@ -536,9 +536,9 @@ Both engines carry the discriminating controls.
 window is not closed by this rung; the valley data is the single remaining
 unknown, and rung 10 says no universal unit-gap telescope reduces it.
 Engines: `evidence/weighted_census.py` (corrected census, controls),
-`evidence/crown_census_audit.py` (independent audit path, analogue ground
+`evidence/crown_census_audit.py` (independent audit path, analog ground
 truth), `evidence/weighted_verify.py` (the sandwich verified literally on
-903 analogue words with a weight-shift control firing 401/401; the census
+903 analog words with a weight-shift control firing 401/401; the census
 constants recomputed through the `G`-power machinery).
 
 ## Rung 13 — the arc-ladder (budgeted jump) normal form (candidate proof)
@@ -820,7 +820,7 @@ open (see rung 15).
 
 **Engines.** `evidence/vertex_and_one_jump.py` (25 checks: exact-Fraction
 re-certification of `Delta > 2^(A-74)`; 2,501,389 words enumerated at all 15
-reachable analogue cells, the whole demand hitting exactly `(2,1)` and `(4,2)`;
+reachable analog cells, the whole demand hitting exactly `(2,1)` and `(4,2)`;
 440 structurally applicable one-jump rows at the 7 non-degenerate empties with
 direct/raw/head/tail agreement and zero mismatches, 87 of them fourth-crown;
 Decimal-60 budget and horizon) and `evidence/vertex_and_one_jump_audit.py`
@@ -971,7 +971,7 @@ slack-constant display defect (the slack constant
 `a + 2bB` yields ceilings 77/79/77/79, contradicting the table on two
 crowns).
 
-**Analogue-cell battery.** `evidence/mcut_battery.py` — 7 checks, 0 failures:
+**Analog-cell battery.** `evidence/mcut_battery.py` — 7 checks, 0 failures:
 every one of the 2,501,389 words at the 15 reachable cells is enumerated, the
 44,368 real admissible census-crown ladders (per crown 20,299 / 9,611 / 9,611 /
 4,847; per jump count `J = 1..7` with 43,928 of them multi-jump) are run through
@@ -1178,7 +1178,7 @@ bracket certified in the engine's corrected-`Q` block).
 
 **Engine.** `evidence/mcut_transfer.py` — 64 checks, 0 failures, stdlib only,
 exact `Fraction`/big-integer arithmetic: the exact accounting and envelope on
-all four crowns; the 15-cell analogue battery (all 2,501,389 words enumerated,
+all four crowns; the 15-cell analog battery (all 2,501,389 words enumerated,
 44,368 admissible crown ladders, 177,450 adjacent pairs, `(T)` exact on every
 one); a deterministic nonvacuous parity population (16 small-cell ladders
 genuinely satisfying `Delta | R_0`: 53 internal cuts, 53 even, 0 odd, with the
@@ -1465,7 +1465,7 @@ instance at `(A,K) = (6,4)`, `Delta = -17`, crown `{beta}`, `m = 0`, depth
 `rises = (2,1)` gives `R_0 = 210 \equiv -11 \pmod{Delta}`; the difference `96`
 has `v_2 = 5`.
 
-### Sign-site, fences, and analogue calibration
+### Sign-site, fences, and analog calibration
 
 The `+1` is encoded in the oriented determinant and the crown forcing term, but
 the sign-bearing factor `Delta` cancels from this comparison when `(T)` is
@@ -1488,7 +1488,7 @@ integers, both bare-run from this directory with outputs in the gitignored
 `evidence/output/`, terminal `status=pass`.
 
 1. `evidence/mersenne_rigidity.py` — 17 checks, 0 failures: all 2,501,389
-   words at the 15 reachable analogue cells, all 44,368 admissible crown
+   words at the 15 reachable analog cells, all 44,368 admissible crown
    ladders, all 177,450 adjacent cuts classified — 30,767 equality cuts
    splitting 14,563 FORCED / 16,204 DEEP with **zero DEAD**, 144,948
    certified-vacuous and 1,735 neither rows all carrying `v_2(X_m) >= g_m`,
@@ -1503,7 +1503,7 @@ integers, both bare-run from this directory with outputs in the gitignored
    same-bit-length odd factor, signed-to-absolute twin, translated target
    (`t = 10 mod 13`, correction `-1`), budget depth, 2-local phase shift
    (FORCED → DEAD, so the zero-DEAD sentinel demonstrably can fail), and
-   the neighbouring integer-cylinder class.
+   the neighboring integer-cylinder class.
 2. `evidence/mersenne_rigidity_audit.py` — the independent audit path,
    33 checks, 0 failures, on a fresh implementation of rung 15(a)'s row
    (1-indexed, a deliberately different code shape): the sweep over a
@@ -1523,10 +1523,10 @@ integers, both bare-run from this directory with outputs in the gitignored
    rows), with a 200/200 planted-divisible control. Five further
    perturbation controls on its own code path (unit-phase shift to DEAD,
    twin `|Delta|` mutation, floor-quotient correction `(C) = -1`, the
-   `(CY)` cylinder with neighbour-class failure, budget-endpoint
+   `(CY)` cylinder with neighbor-class failure, budget-endpoint
    domination).
 
-**Analogue calibration, honestly.** All 44,368 analogue crown ladders are
+**Analog calibration, honestly.** All 44,368 analog crown ladders are
 **nonclosing**, so the zero-DEAD result there is the wall rather than
 discrimination; the two true-cycle cells `(2,1)`/`(4,2)` have no applicable
 crown-jump sites (`Delta = 1`; `gcd(4,2) = 2`), so their consistency check is
@@ -1650,7 +1650,7 @@ for `R_m/Delta`, deeper row reads, or a global observable outside `(Qloc)`.
 positive quotients are where the map's `+1` is consumed. At the inhabited twin
 `Delta = -139`, signed quotients are negative and the absolute-value mutation
 fails the transfer control. Evidence: rung 16's `evidence/mcut_transfer.py`
-(the analogue battery and the translated-target, structure-blind, twin, and
+(the analog battery and the translated-target, structure-blind, twin, and
 coefficient-mutation controls all live there).
 
 **Corollary (verified, `evidence/sliver_collapse.py`, 8 checks, 0 failures).**
@@ -1730,7 +1730,7 @@ filtration are what this page adds. Whether the composition is new is
 ## Check
 
 `evidence/main.py` — 37 checks over the 62 cells with `K < A < 2K`, `A <= 20`:
-the normal form on every word (647,787), the admissibility characterisation in
+the normal form on every word (647,787), the admissibility characterization in
 both directions (647,787 words and 425,339 box vectors), the telescoped
 equation for `J <= 3` (12,178 words), each step of rung 5 at every
 `(cell, m_1)` pair plus a second enumeration proof that no admissible `e = +1`
@@ -1768,7 +1768,7 @@ as an independent second path) — all 647,787 admissible words at the 62
 cells: (C1)-(C3) and the local crown implications on every word; the `R,T`
 normal form and minimal-extension properties at all 60,864 `2alpha>K`
 corridor instances; the 13-row normalized-slab signature list exactly
-attained (seven rows declared analogue-only); the eleven `(11,7)` twin
+attained (seven rows declared analog-only); the eleven `(11,7)` twin
 closures structurally contained; a translated-target detector finding three
 genuine `t=1` words with both populations flipping under target exchange;
 mutation, structure-blind and containment controls, each silent on the real
@@ -1799,9 +1799,9 @@ dropping the exit-label-0 rule admits a spurious fifth crown).
 `evidence/crown_census_audit.py` — the independent audit path: the fourth
 crown's exact `13/3` floor, the nearest excluded rows, the legality rules
 against brute force at `(12,7)`/`(16,9)` (12,232 words, zero violations),
-the fourth crown's shape realised among admissible words, and the `68/27`
+the fourth crown's shape realized among admissible words, and the `68/27`
 constant in a literal `(Z/N)^*` with a wrong-constant control.
-`evidence/weighted_verify.py` — the sandwich literal on 903 analogue words
+`evidence/weighted_verify.py` — the sandwich literal on 903 analog words
 (weight-shift control firing 401/401) and the census constants through the
 `G`-power machinery.
 
@@ -1809,7 +1809,7 @@ constant in a literal `(Z/N)^*` with a wrong-constant control.
 
 `evidence/vertex_and_one_jump.py` (rung 14) — 25 checks: exact-Fraction
 re-certification of `Delta > 2^(A-74)`; 2,501,389 words at all 15 reachable
-analogue cells with the whole demand hitting exactly `(2,1)` and `(4,2)`;
+analog cells with the whole demand hitting exactly `(2,1)` and `(4,2)`;
 440 one-jump rows at the 7 non-degenerate empties with direct/raw/head/tail
 agreement (87 fourth-crown); Decimal-60 budget and horizon; every mandated
 control flipping in the same run. `evidence/vertex_and_one_jump_audit.py` —
@@ -1825,7 +1825,7 @@ ceiling, 4/4) and the kill-above-ceiling proxy (8/8).
 checks: legality-asserted `R_m`, adversarial heights to `2^200 - 1`,
 `log_2 3` by direct big-integer power comparison, `J >= 90` under the
 sharp (REC) constant, the slack-display defect pinned).
-`evidence/mcut_battery.py` — the analogue battery (7 checks: all 44,368
+`evidence/mcut_battery.py` — the analog battery (7 checks: all 44,368
 real admissible census-crown ladders at every cut, 221,818 instances,
 zero mismatches/nonpositives).
 
@@ -1839,7 +1839,7 @@ and the historic `delta*` digits excluded; firing sensitivity control).
 `evidence/mcut_transfer.py` (rung 16) — 64 checks in five blocks: the exact
 corner accounting (per crown, the `J = 90` forced-transition minimum, its DP
 endpoint, and an all-internal-cuts-unforced `J = 91` profile with gaps `>= 4`
-inside the weighted budget), the analogue-cell battery, six verdict-flipping
+inside the weighted budget), the analog-cell battery, six verdict-flipping
 controls (translated target, structure-blind coefficient family, inhabited
 twin under sign mutation, RHS coefficient mutation, sharp-constant inflation,
 odd-`b` parity), the nonvacuous `(E)`/`(V)` population count, and the

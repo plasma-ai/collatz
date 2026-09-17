@@ -3,7 +3,7 @@
 
 The proposed DEAD/FORCED/DEEP classifier is evaluated in the localization
 Z_(2), where X_m=R_m/Delta exists for every staircase because Delta is odd.
-The expected result is a WALL: all real analogue staircases are accepted,
+The expected result is a WALL: all real analog staircases are accepted,
 including all nonclosures.  Every perturbation control is run through the
 same local congruence or transfer path and must flip its baseline verdict.
 
@@ -270,7 +270,7 @@ for A, K in CELLS:
         hits += int(is_hit)
 
         # The crown coordinate is a permutation only in the coprime, nontrivial
-        # determinant cells used by the filed analogue battery.  The two true
+        # determinant cells used by the filed analog battery.  The two true
         # cycle cells are still enumerated for ground truth below, but have no
         # applicable crown-jump sites.
         if Delta <= 1 or not bool(cd["coprime"]):

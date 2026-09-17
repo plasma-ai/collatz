@@ -131,14 +131,14 @@ its own claim.
   family, the twin's cycles, and 5x+1 (the feasibility gap is
   the signal). First test: the two-block-type linear system by
   hand in exact rationals.
-- **Fuel-labelled dependency pairs.** Mech: semantic labelling
+- **Fuel-labeled dependency pairs.** Mech: semantic labeling
   of the string-rewriting encoding by (value mod 2^{B+1},
   mod 3); translate kernel amortization and deep-ladder
   constants into hand-built strictly-decreasing weights on deep
   labels (imported, not searched); the dependency-pair stack
   then closes only the shallow residual. Wall: labels are the 2-
   and 3-adic data of the +1; the seeded weights are
-  plus-sign-only theorems. First test: the B = 2 labelling (~176
+  plus-sign-only theorems. First test: the B = 2 labeling (~176
   rules), verify the model condition, arctic search with the
   seed frozen.
 - **Non-idempotent intersection types.** Mech: minimal

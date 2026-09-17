@@ -108,7 +108,7 @@ the same `−1` pin and the same L29(i). Since `{m ≤ M}` is
 is the unbounded-but-smooth regime — e.g. `m_r = 3^{a_r}` with
 `a_r → ∞` — which L580(a) cannot see. The price of the generalization is
 the injection seam above: with `m` no longer fixed, tuple → state
-uniqueness dies. (B) is the arithmetic analogue of L580(a)'s Archimedean
+uniqueness dies. (B) is the arithmetic analog of L580(a)'s Archimedean
 consequence chain, and against the rank-1 door's fragment ledger it
 narrows F-2's surviving complement: the unbounded bank must carry
 unbounded prime support ((B)(iv)), with `B`-smooth anchors at density

@@ -442,7 +442,7 @@ Because \(D<2^A\), \(\lceil2^A/D\rceil\ge2\).  Conversely, for every
 - **2-adic conjugacy misuse — true-for-the-shift is not true-for-the-integers:**
   not found.
 - **finite verification (~2^71) cited as more than base-case coverage:** not
-  found; finite sweeps are labelled corroboration.
+  found; finite sweeps are labeled corroboration.
 - **convergence of a relaxed or averaged system standing in for the actual
   orbit:** not-applicable.
 - **Model-class transport instead of entailment:** not-applicable.
@@ -602,7 +602,7 @@ nonnegative integer, alongside the ordinary integer realizing the prefix.
   not found; diagonal exclusion is exactly what proves the 2-adic word is not
   an integer seed.
 - **finite verification (~2^71) cited as more than base-case coverage:** not
-  found; finite cylinder sweeps are labelled evidence, while universality is
+  found; finite cylinder sweeps are labeled evidence, while universality is
   proved.
 - **convergence of a relaxed or averaged system standing in for the actual
   orbit:** not found; DIV* is checked by an exact lower bound on \(P_N\), and
@@ -626,7 +626,7 @@ nonnegative integer, alongside the ordinary integer realizing the prefix.
   `leg_tif_witness.py --negative-control` changes the odd inverse branch and
   fails the exhaustive \(A=8\) bijection.
 
-The neighbouring dedupe-before-testing discipline is not applicable: no orbit
+The neighboring dedupe-before-testing discipline is not applicable: no orbit
 ensemble significance test occurs.  The evidence-tests-its-own-clauses
 discipline was separately applied: the witness and hierarchy mutations all
 died, and the independent backward-prefix route supplies a non-author

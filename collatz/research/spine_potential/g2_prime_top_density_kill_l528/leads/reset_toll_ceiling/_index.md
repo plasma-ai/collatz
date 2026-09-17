@@ -141,7 +141,7 @@ hop is L577(D), `2^{d'+g} m' = A + (2^g − 1) =: B`. The clearance is
 Taking `log_2` of the window form `27^{O}·m_{start}^3 < 2^{5E+ΣQ_j}·m_{end}^3`,
 substituting the exact transfer
 `log_2 m_{end} = d_{start} + log_2 m_{start} + ΔF + log_2 P − d_{end}` with
-`ΔF = (log_2 3 − 1)O − E`, and cancelling, the toll becomes exactly
+`ΔF = (log_2 3 − 1)O − E`, and canceling, the toll becomes exactly
 `Σ_j Q_j > 3O − 2E + 3d_{end} − 3d_{start} − 3log_2 P`. Because `P > 1`,
 the toll alone gives only `ΣQ > S1 − 3log_2 P`; it does **not** give
 `ΣQ ≥ S1`. The latter inequality holds independently, by summing L577(C)'s

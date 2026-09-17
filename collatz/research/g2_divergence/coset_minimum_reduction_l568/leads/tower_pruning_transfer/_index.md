@@ -80,20 +80,20 @@ has its stem -- k == -1 (mod P_n) carries M_n = 4 at every level,
 L561's unique full-period minimizer, staying below every threshold
 forever exactly as L564's clause (3) stems do -- and
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
-full-fibre lead's counting identity makes the survivor count below a
+full-fiber lead's counting identity makes the survivor count below a
 fixed threshold level-independent (about 2Y/9 exponent residues, each
 value attained once per period)]], so the pruned tree neither empties
 nor explodes: it tracks a sparse fixed population of surviving
 exponents walking down the tower. The certified output is positional
 -- which windows the survivors enter -- which is precisely the
-visitation question the full-fibre lead relocates the open direction
+visitation question the full-fiber lead relocates the open direction
 to, and the windowed statement's exclusion of the stem is the same
 shape discipline as L564's off-stem qualifier and this claim's pinned
 offset-windowed form.
 
 **Nearest recorded ground.** The
 [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|windowed_minimum_bound
-door's opener "the prime-power analogue at 3^tau (mechanical,
+door's opener "the prime-power analog at 3^tau (mechanical,
 unblocks the kernel side)"]] names the conductor family but neither
 L564's mechanism nor L561's coset;
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/character_sum_long_window_law/_index|the

@@ -30,7 +30,7 @@ def expand(display: str) -> tuple[int, ...]:
     return tuple(int(c) for c in display)
 
 
-# tau, display, claimed representative, which minimum it realises
+# tau, display, claimed representative, which minimum it realizes
 WITNESSES = (
     (54, "122112112112211112221211212211112122112121212212111122", 971546410,
      "min off-stem; the deepest off-stem class below 10^9"),

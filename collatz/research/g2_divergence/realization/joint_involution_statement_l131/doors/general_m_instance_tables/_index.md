@@ -29,7 +29,7 @@ every odd m >= 3, and the backward dictionary plus column-opening
 trichotomy are already stated and proved at general m on
 [[theory/g2_divergence/c1/L106_deviation_cell_derivation/_index|L106]]
 (the dictionary and trichotomy this claim's prediction leg
-consumes). What has not been produced is the general-m analogue of
+consumes). What has not been produced is the general-m analog of
 the instance table: the derived deviation-cell tables for m = 5, 7,
 11, ... in the chain formalism, matched against independent
 derivations in the forward state-machine formalism.

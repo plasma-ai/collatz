@@ -51,7 +51,7 @@ def fin(g, j, p):
 
 
 def g_min(j):
-    """interior minimiser of B(.,j): E0(g) ~ j  <=>  g ~ j / log2 3."""
+    """interior minimizer of B(.,j): E0(g) ~ j  <=>  g ~ j / log2 3."""
     return max(2, (j * 100000) // 158496)
 
 

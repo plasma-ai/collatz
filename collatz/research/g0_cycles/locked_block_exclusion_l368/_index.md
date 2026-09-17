@@ -20,7 +20,7 @@ updated: 2026-09-07T06:00:46Z
 [[research/g0_cycles/_index|..]]
 
 [[research/g0_cycles/locked_block_exclusion_l368/doors/_index|doors/]]: Doors of L368: the multi-block residual class via a three-letter
-rank-rotation analogue (open), lock-frontier upgrades and
+rank-rotation analog (open), lock-frontier upgrades and
 discovery past j = 25 (open), and the kernel-formalization planks
 of the elementary exclusion (dormant).
 

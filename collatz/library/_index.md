@@ -677,7 +677,7 @@ power savings.
 [[library/mazur_2026_natural_density_log_time/_index|mazur_2026_natural_density_log_time/]]: Version 2 proves, for every f tending to infinity, natural density one of
 positive starts with a raw Collatz iterate below f(N) within C_Coll log N
 steps, C_Coll = 1509503/(5000 log 2) < 436, and the odd-relative Syracuse
-analogue with C_Syr < 145, through a fixed-target rate with exponent
+analog with C_Syr < 145, through a fixed-target rate with exponent
 d < 5/143 from Rhin's measure. Claims checked, proofs not verified. Descent
 below a growing threshold is not convergence to 1; the companion Lean
 package is published externally and is not audited here.

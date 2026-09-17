@@ -15,7 +15,7 @@ updated: 2026-09-14T20:23:09Z
 [[library/_index|..]]
 
 [[library/morris_2011_mather_sets_jsr/maximal_growth_mather_interface|maximal_growth_mather_interface]]: Morris v1, Theorem 2.1, Proposition 2.2 and Theorem 2.3: variational
-growth, maximising measures and Mather sets, with exact hypotheses and
+growth, maximizing measures and Mather sets, with exact hypotheses and
 the unresolved periodic-versus-aperiodic consumer interface.
 
 [[library/morris_2011_mather_sets_jsr/morris_2011_mather_sets_jsr.pdf|morris_2011_mather_sets_jsr.pdf]]: ...
@@ -55,7 +55,7 @@ have not been verified. The existing hooks above remain prospective.
 
 The canonical
 [[library/morris_2011_mather_sets_jsr/maximal_growth_mather_interface|maximal-growth and Mather-set interface]]
-states the original labelled results, their norm and measure hypotheses,
+states the original labeled results, their norm and measure hypotheses,
 the exact coverage limits, and the missing identifications for L47's
 periodic-versus-aperiodic comparison. It supplies no comparison inequality.
 
@@ -74,7 +74,7 @@ equality with this held v1 has not been checked.
 Printed and physical file page numbers agree on inspected pages 1–6. The
 selected interface consists of the growth and norm conventions on pages 1–2,
 the index space, invariant measures and cocycle on page 3, Theorem 2.1 and the
-maximising-measure/extremality definitions on page 4, Proposition 2.2 across
+maximizing-measure/extremality definitions on page 4, Proposition 2.2 across
 pages 4–5, and Theorem 2.3, including its definition of the Mather set and five
 properties, on page 5. Page 6, before Section 3, places their proofs in
 Section 4 and identifies preparatory Section 3 and appendix dependencies.

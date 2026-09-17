@@ -94,7 +94,7 @@ Every claim-bearing report section names both `+1` sites.
 
 Both are engaged only in the ladder membership leg and in each smooth Euclid
 row's derived carry-state congruence. **The grid and residual statistics carry
-no `D'`/offset anchor and are therefore labelled sign-blind finite calibration**
+no `D'`/offset anchor and are therefore labeled sign-blind finite calibration**
 in the program's own output, not evidence about the carry ledger.
 
 ## Bands, made exact
@@ -215,7 +215,7 @@ nothing about the route's status. The failing grid is a finite fact about `1 <= 
 it fires the route page's declared kill condition and the implication is written
 above, but filing a route dead is not this program's act. `A,K <= 12` cannot
 establish any asymptotic statement in either direction, and the heuristic that
-the pattern persists beyond these caps is labelled heuristic in the output, never
+the pattern persists beyond these caps is labeled heuristic in the output, never
 a verdict.
 
 ## Invocation

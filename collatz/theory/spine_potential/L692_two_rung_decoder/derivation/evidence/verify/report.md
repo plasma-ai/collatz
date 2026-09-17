@@ -124,7 +124,7 @@ assertion.  No load-bearing live-ledger row is used.
 
 For each A≥5, readings at (4,3) and (A,1) partition Z/2^A into singletons and
 the sole doubleton {0,1}.  Cofinal high tight heights therefore decode every
-2-adic seed, choosing 0 on the universal fibre, and recover its parity word
+2-adic seed, choosing 0 on the universal fiber, and recover its parity word
 letterwise elsewhere.
 
 ## C2 (b) checklist verdicts
@@ -141,7 +141,7 @@ letterwise elsewhere.
 - P2 clean: candidate count is proved uniformly in A.
 - P3 clean: the cofinal-tail decoder consequence follows letterwise.
 - P4 clean: cofinal tight heights are the stated inventory.
-- P5 clean: author fibre counts at every named height match.
+- P5 clean: author fiber counts at every named height match.
 - P6 clean: full verdict word below.
 - P7 not applicable.
 - P8 clean: a constant anchor leaves the rho=1 doubleton and fails.
@@ -154,7 +154,7 @@ rho=2 candidate pairs.  Cofinality then supplies every finite decoded prefix.
 
 ## C2 (d) strongest attack
 
-The verifier solved fibres through the numerator equation and a modular inverse,
+The verifier solved fibers through the numerator equation and a modular inverse,
 never enumerating seeds.  It predicted 2^A-1 readings and the sole {0,1}
 doubleton at A=5,8,12,16,19.  This disjoint attack failed to refute the theorem.
 See `algebraic_decoder_intrinsics.py`.
@@ -168,7 +168,7 @@ No ungraded external claim remains load-bearing.
 ## C3 (a) restatement
 
 Phi_H1 applies L601's run-depth, pd, and H1 definitions to the decoded word.
-It equals H1 for every word, including the {0,1} fibre, and on eventually
+It equals H1 for every word, including the {0,1} fiber, and on eventually
 periodic words holds exactly for an eventually all-one tail.  The page discloses
 that the implication is vacuous on a pd-free tail and says its classification
 witnesses have recurring pd positions.
@@ -187,14 +187,14 @@ witnesses have recurring pd positions.
 - P2 clean: no finite-period bound enters the theorem.
 - P3 clean with disclosed qualification: concrete witnesses are non-vacuous.
 - P4 clean: all decoded positions are quantified.
-- P5 clean: exceptional-fibre and 510-period outputs match.
+- P5 clean: exceptional-fiber and 510-period outputs match.
 - P6 clean: full verdict word below.
 - P7 not applicable.
 - P8 clean: flipped-bit and pd-convention controls fail as intended.
 
 ## C3 (c) weakest steps
 
-The double fibre must preserve H1; both 0-infinity and (10)-infinity have
+The double fiber must preserve H1; both 0-infinity and (10)-infinity have
 recurring pd positions of bounded depth and fail.  On a non-all-one periodic
 tail, bounded depths make 3d_k-2k tend to minus infinity, so suffix maxima recur
 at bounded depth.  Finally, the universal identity must not be confused with a
@@ -213,7 +213,7 @@ See `positional_predicates.py`.
 
 **Current reading:** L601 stands at tier 0 with the recorded disclosure-only
 fidelity defect.  If C3 is classified as consuming its H1 assertion, (e) fails;
-if it quotes only the well-defined definitions and proves the fibre facts, the
+if it quotes only the well-defined definitions and proves the fiber facts, the
 definitional-material exception applies and the semantic equivalence passes.
 
 **Post-repair reading:** with the same pd-free convention disclosed on L601,
@@ -224,7 +224,7 @@ selects the applicable reading.
 
 Phi_DIV computes the exact cylinder scale G from decoded bits, including the
 `+q_N 2^N` carry.  It equals DIV* on all words and is false on both members of
-the decoder double fibre.  An eventually periodic tail of period p and a ones
+the decoder double fiber.  An eventually periodic tail of period p and a ones
 satisfies it exactly when 3^a>2^p.
 
 ## C4 (b) checklist verdicts
@@ -241,7 +241,7 @@ satisfies it exactly when 3^a>2^p.
 - P2 clean: p and a are explicit parameters.
 - P3 clean: “re-encoding, not simplification” is accurate.
 - P4 clean: all prefix lengths N are quantified.
-- P5 clean: author carry, fibre, and EP outputs match.
+- P5 clean: author carry, fiber, and EP outputs match.
 - P6 clean: full verdict word below.
 - P7 not applicable.
 - P8 clean: suppressing the +1 carry changes G and fails.
@@ -251,7 +251,7 @@ satisfies it exactly when 3^a>2^p.
 A zero bit maps G to G/2 and a one bit to (3G+1)/2.  A period therefore has
 multiplier 3^a/2^p and nonnegative intercept.  Multiplier above one forces every
 positive orbit to infinity; below one keeps the period subsequence and phases
-bounded; equality is impossible.  The double-fibre scales are 2^-N and the
+bounded; equality is impossible.  The double-fiber scales are 2^-N and the
 alternating values 1,2.
 
 ## C4 (d) strongest attack
@@ -413,9 +413,9 @@ No outside theorem is needed.  The refutation is internal to the frozen card.
 ## C8 (a) restatement
 
 For the anchor and any unbounded list of high tight heights, a raw residue
-sequence is realized by a 2-adic seed exactly when each two-rung fibre is
-nonempty and the next fibre's minimum reduces to a **member**, not necessarily
-the minimum, of the preceding fibre.  Every clause uses at most two rungs and a
+sequence is realized by a 2-adic seed exactly when each two-rung fiber is
+nonempty and the next fiber's minimum reduces to a **member**, not necessarily
+the minimum, of the preceding fiber.  Every clause uses at most two rungs and a
 constant number of big-integer operations.
 
 ## C8 (b) checklist verdicts
@@ -440,8 +440,8 @@ constant number of big-integer operations.
 ## C8 (c) weakest steps
 
 Minimum-membership must imply every element maps; it does because each higher
-fibre is a singleton or {0,1}.  Stable images of nonempty finite fibres yield a
-surjective inverse subsystem and compatible thread.  The O(1) fibre formula has
+fiber is a singleton or {0,1}.  Stable images of nonempty finite fibers yield a
+surjective inverse subsystem and compatible thread.  The O(1) fiber formula has
 one candidate plus the single test rho_A<3.
 
 ## C8 (d) strongest attack
@@ -455,7 +455,7 @@ infinite inverse-limit step.  See
 
 ## C8 (e) dependency check
 
-C8 uses C2's fibre dichotomy.  Verification order is C2 before C8, with no
+C8 uses C2's fiber dichotomy.  Verification order is C2 before C8, with no
 cycle; this batch-internal dependency passes.  No outside ledger premise is
 used.
 

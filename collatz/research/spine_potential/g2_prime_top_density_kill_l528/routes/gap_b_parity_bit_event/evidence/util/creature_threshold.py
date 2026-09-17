@@ -130,7 +130,7 @@ def L268_R(word: list[int]) -> int:
 
 
 def build_gap_one_creature(depths: list[int]) -> dict | None:
-    """L268(a) forward direction with c = d(W): does the cycle materialise?"""
+    """L268(a) forward direction with c = d(W): does the cycle materialize?"""
     syr = syracuse_word_from_blocks(depths)
     r, E = len(syr), sum(syr)
     d = (1 << E) - 3**r

@@ -83,7 +83,7 @@ inequality itself.
 **The Hochman bridge.** Backward Syracuse as a 2-3 affine
 iterated function system whose exact overlaps are the closed
 chains -- cycles as exact overlaps of a Bernoulli-convolution
-analogue; the inverse entropy theorem would convert dimension
+analog; the inverse entropy theorem would convert dimension
 deficit into super-exponentially close cylinder pairs. Killed at
 the wall in one line, and the kill is a reusable fixture -- **the
 negation-isometry fixture**: the Hochman-compatible offset

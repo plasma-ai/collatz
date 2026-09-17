@@ -102,7 +102,7 @@ the bulk, exhibiting that that schedule's kill needs the digit layer).
 (iii) The stratum-B closure: reach = ∞ words die with explicit K(M);
 the one published-shape lever to grow the stratum is a polynomial
 complexity bound of explicit degree for bracket words along
-Hardy-field sequences x^θ + linear (degree < 1/θ; the generalised
+Hardy-field sequences x^θ + linear (degree < 1/θ; the generalized
 polynomial case is covered in the literature but the Hardy-field case
 is not — checked at theorem level against the published statements).
 

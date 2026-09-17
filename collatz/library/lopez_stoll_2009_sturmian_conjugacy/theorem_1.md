@@ -62,6 +62,6 @@ covers only the intercept-0 mechanical words 1c_α, and c_α, 0c_α through
 the page-144 relations — the corpus's canonical word
 W(n) = ⌊(n+1)β⌋ − ⌊nβ⌋ (n ≥ 0) of slope β = log_3 2 is 0c_β, so its seed
 is 3Φ(1c_β) + 1; the partial sums are rationals with odd denominators and
-the theorem asserts 2-adic convergence only, the real-valued analogue of
+the theorem asserts 2-adic convergence only, the real-valued analog of
 Section 4 being a different object; and nothing is proved about the digit
 complexity of Φ(1c_α), which the paper's examples only suggest.

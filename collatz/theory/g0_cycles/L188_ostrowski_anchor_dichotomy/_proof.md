@@ -106,7 +106,7 @@ beta_{M2+1}; at m = M1 > M2 there is no even site above and
 delta >= beta_{M1} directly.
 
 *Proof (witness).* Admissibility: each capped even digit c_j = a_{j+1}
-has odd left-neighbour zero; c_{m+1} = a_{m+2} - 1 is under its cap
+has odd left-neighbor zero; c_{m+1} = a_{m+2} - 1 is under its cap
 (when a_{m+2} = 1 the site is simply empty and the identity below
 still telescopes). The q-telescope gives b_F(m) = q_m + (q_{m+2} -
 q_m - q_{m+1}) + sum over even j in [m+3, M2] of (q_{j+1} - q_{j-1})

@@ -119,7 +119,7 @@ BATTERY = list(range(3, 700, 2)) + [10_087, 2**20 - 5, 2**31 + 11, 3**17]
 
 def leg_ab(mutate_factorisation: bool = False,
            invert_cap: bool = False) -> dict:
-    """(A) the exact anchor factorisation; (B) the cap."""
+    """(A) the exact anchor factorization; (B) the cap."""
     nfac = ncap = 0
     tightest = None
     for seed in BATTERY:

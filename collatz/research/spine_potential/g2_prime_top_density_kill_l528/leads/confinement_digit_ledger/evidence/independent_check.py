@@ -4,7 +4,7 @@
 Written from THEOREM.md's STATED RULES only; it shares no code with the
 attack's driver.  Where the attack computes a number, this recomputes it by a
 different route (brute-force cylinder search vs. closed formula; direct
-2-adic series vs. raw-column carry normalisation).
+2-adic series vs. raw-column carry normalization).
 """
 
 from fractions import Fraction
@@ -58,7 +58,7 @@ def deposit_ledger(blocks, N):
 
 
 def carry_bits(blocks, horizon):
-    """(C.1)-(C.3): raw columns of A = 1 + sum 2^p 3^{-D_next}, normalised."""
+    """(C.1)-(C.3): raw columns of A = 1 + sum 2^p 3^{-D_next}, normalized."""
     bits, kappa = [], 0
     for t in range(horizon):
         a = 1 if t == 0 else 0

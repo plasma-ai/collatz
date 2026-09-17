@@ -25,7 +25,7 @@ What is checked
   obtained from y=D/W.
 
 Stewart's Theorem 1 assumes n>25 and C>0.  Rows outside that range and the
-formal C=0 sweep are labelled rather than used as theorem applications.
+formal C=0 sweep are labeled rather than used as theorem applications.
 
 Green condition (exit 0): every internal exactness check passes AND the
 priced crossover holds -- the largest valid swept integer consequence stays

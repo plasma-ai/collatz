@@ -13,7 +13,7 @@ Runs, in order, with real exit codes:
                         measured converse, its minimal rung covers, and
                         an independent hostile rectangle;
   own_depth_law.py      independent re-derivation of the census and the
-                        boundary ray (own factorisation, own
+                        boundary ray (own factorization, own
                         Pohlig-Hellman, own CRT merge);
   own_read_free_classification.py
                         independent re-derivation of the eligibility

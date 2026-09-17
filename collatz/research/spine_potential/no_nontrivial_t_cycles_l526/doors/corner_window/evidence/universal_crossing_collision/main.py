@@ -128,7 +128,7 @@ def check_N1_N2(starts=400, steps=160):
                         ok_size = False
                 else:
                     ok_fix = ok_fix and Nu == 0
-        # adjacent specialisation: U = 1^s 0^d has N = 2^s (2^d - 1)
+        # adjacent specialization: U = 1^s 0^d has N = 2^s (2^d - 1)
         for m in idx:
             s = v2(vals[m] + 1)
             u = (vals[m] + 1) // 2 ** s

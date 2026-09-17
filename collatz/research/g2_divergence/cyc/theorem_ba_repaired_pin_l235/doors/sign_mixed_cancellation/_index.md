@@ -33,12 +33,12 @@ LARGE common magnitude contributes almost nothing to the total Lambda
 while each block individually sits at small k_b, nowhere near a deep
 convergent. The tiny total Lambda < m/X then says nothing about any
 individual block: the approximation depth is carried jointly by the
-cancelling pair, not by any single k_b. No per-block conclusion can be
+canceling pair, not by any single k_b. No per-block conclusion can be
 extracted from the sum bound alone, which is the only analytic input
 available on the sign side. This is a prose walling (no theorem is
 cited): the specific approach "per-block chaining from the C4 sum
 bound" is dead; a genuinely different mechanism for sign-mixed words
-(joint constraints on cancelling pairs, second-moment inputs) would be
+(joint constraints on canceling pairs, second-moment inputs) would be
 a different door on a different claim.
 
 **Sharpness exhibit.** The 3n-1 twin's 17-cycle has blocks

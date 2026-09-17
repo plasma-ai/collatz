@@ -62,7 +62,7 @@ without printing it, while the corpus credits that bound to
 
 ## Digest and reading status
 
-§ 1 (pages 815–817) sets the programme: symbolic trajectories as
+§ 1 (pages 815–817) sets the program: symbolic trajectories as
 sequences of generating symbols under admissibility rules from the
 Poincaré fundamental group; recurrence and transitivity; the
 recurrency index R(n), "a minimum number m such that each block of m
@@ -103,7 +103,7 @@ index* R_h(n); a ray or trajectory with R_h(n) for each n is
 7.1: a limit trajectory t of a recurrent trajectory s is recurrent,
 s is a limit trajectory of t, and R_s(n) = R_t(n). Theorem 7.2 (page
 828): a trajectory is recurrent if and only if it is minimal (the
-symbolic analogue of a theorem of Birkhoff). Lemma 7.1: P(n + 1) ≥ P(n)
+symbolic analog of a theorem of Birkhoff). Lemma 7.1: P(n + 1) ≥ P(n)
 for the number P(n) of different n-blocks of a trajectory. Theorem 7.3
 (page 828): a trajectory t for which P(m + 1) = P(m) for some m has a
 period ω ≤ P(m); Corollary (page 829): for a non-periodic trajectory

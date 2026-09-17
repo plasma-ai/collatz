@@ -14,7 +14,7 @@ Two facts make the family usable at EVERY m:
     constant term and per-jump shares each dominated by that jump's own term
     (ratios (2/3)^(j_k+ell) 2^alpha >= 1 and (3/2)^(L-j_k) >= 1).
   * SIZE: with the position-weighted corridor bound
-    sum_k d_k (2/3)^(j_k) <= B (the crown's normalised budget, rung 13(d)),
+    sum_k d_k (2/3)^(j_k) <= B (the crown's normalized budget, rung 13(d)),
     R_m < (a + 2 b B) 2^(A - j_(m+1)) 3^(j_m).
 
 The oriented sandwich 0 < R_m < Delta then forces, for EVERY m,
@@ -114,7 +114,7 @@ for name, (a, b, ell) in CROWNS.items():
         jumps = [(j, 3)]
         r0 = r_m(a, b, ell, al, A_, L, jumps, 0)
         r1 = r_m(a, b, ell, al, A_, L, jumps, 1)
-        # ATTACK's tail row Q (its normalisation) and head row H (its normalisation)
+        # ATTACK's tail row Q (its normalization) and head row H (its normalization)
         n = L - j
         Q = {"beta": 2 ** (al + n) + 3 * 3**n - 4 * 2**n,
              "00": 5 * 2 ** (al + n) + 18 * 3**n - 24 * 2**n,

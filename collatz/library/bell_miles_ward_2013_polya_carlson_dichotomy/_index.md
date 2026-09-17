@@ -14,7 +14,7 @@ updated: 2026-09-14T21:28:37Z
 
 [[library/_index|..]]
 
-[[library/bell_miles_ward_2013_polya_carlson_dichotomy/algebraic_dynamics_dichotomy_interface|algebraic_dynamics_dichotomy_interface]]: Bell–Miles–Ward's labelled rationality and natural-boundary results for
+[[library/bell_miles_ward_2013_polya_carlson_dichotomy/algebraic_dynamics_dichotomy_interface|algebraic_dynamics_dichotomy_interface]]: Bell–Miles–Ward's labeled rationality and natural-boundary results for
 periodic-point generating functions and algebraic dynamical zeta functions,
 with arithmetic hypotheses, radius normalizations, and missing orbit bridges.
 
@@ -36,7 +36,7 @@ dynamical zeta functions of compact group automorphisms, with the natural-bounda
 proved for families of S-integer systems. Raw material for
 [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
 mt1_below_radius_one_criterion door, whose named theorem target is a
-Polya-Carlson/Szego analogue below radius 1 -- this paper is the shelf's
+Polya-Carlson/Szego analog below radius 1 -- this paper is the shelf's
 specimen of pushing the dichotomy beyond its classical home]], including that
 door's residual routes (d)/(e) and the algebraization-criteria upgrade path (the
 Borel-Dwork line) on [[theory/g2_divergence/gf/L180_pinning_package/_index|L180's

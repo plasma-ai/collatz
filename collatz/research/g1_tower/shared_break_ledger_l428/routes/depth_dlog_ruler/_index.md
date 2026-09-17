@@ -137,7 +137,7 @@ drop. Writing `Φ = 2^{−(d'+g)}·f = m'·(3^d m)^{−1} ∈ Z_2^×`:
 ε' = ε·ε(Φ),   θ' = w + dlog_3(ε(Φ)·Φ),   w' = θ' + d'
 ```
 
-— the G1 analogue of the coset-minimum reduction's descent step
+— the G1 analog of the coset-minimum reduction's descent step
 `δ_k = dlog(3^K·e'^{−1})` with the prime roles swapped: this walk moves on
 the `⟨3⟩`-line mod `2^L` with steps from the unit parts of the `+1`'s
 telescope factors, and division by `2^{d'+g}` is pure level descent — one

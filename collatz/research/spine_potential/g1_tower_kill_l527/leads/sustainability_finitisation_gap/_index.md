@@ -5,7 +5,7 @@ desc: |
   definitions, the conditional (S) ⟹ L527 at candidate proof, the
   zero-threshold obstruction SUST(B,0) = ∞, and the strength
   sandwich L529 ⟹ (S) ⟹ (S_tail) ⟺ L527 — everything (S) asserts
-  beyond L527 is the finitisation step, exhibited non-free by a
+  beyond L527 is the finitization step, exhibited non-free by a
   dual H2-overlap witness. Carries the SUST_pd(B,1) ≤ B conjecture
   with its computational record and calibration, the R-A
   pd-sparsity law, and the FS-escape steer with its negative
@@ -35,7 +35,7 @@ re-derivations on disjoint bands), run by a thin exit-0 driver.
 carries its own rung — candidate proof, conjecture, or computational
 evidence, exactly as marked — and nothing here is a claim of record.
 The instrument is SUFFICIENT for L527, never claimed equivalent: the
-sandwich below places it exactly, and the finitisation step is its
+sandwich below places it exactly, and the finitization step is its
 entire open content.**
 
 ## The instrument, exactly
@@ -176,11 +176,11 @@ a disguised restatement of the full no-divergence horn, and a proof of
 sharp next question**: not "can we bound `SUST_pd(B,1)`?" but — is
 there any orbit-side reason a divergent orbit with infinitely many
 low-clearance pd anchors cannot have arbitrarily long high-clearance
-episodes? That is the finitisation, and it is now the whole gap.
+episodes? That is the finitization, and it is now the whole gap.
 
 ## The dual H2-overlap witness (abstract)
 
-An abstract sequence, **not asserted realisable as an orbit** — the
+An abstract sequence, **not asserted realizable as an orbit** — the
 realizability question is a prose judgment and is marked so; the same
 caveat the instrument record's own H2-overlap witness carries. Take
 the clearance sequence along pd anchors to be `Q_i = 0` when `i` is a
@@ -195,7 +195,7 @@ This is the exact dual of the instrument record's own witness. That
 one (isolated spikes: `Q_i = i` at powers of two, `0` elsewhere, max
 run 1) shows H1 cannot be weakened to mere unboundedness — the
 direction the conditional needs. This one (rare dips) shows the
-finitisation cannot be had for free — the direction the conditional's
+finitization cannot be had for free — the direction the conditional's
 *strength* turns on.
 
 ## The conjectural target SUST_pd(B,1) ≤ B (CONJECTURE)
@@ -327,17 +327,17 @@ across all `V`).
 constrains the sustainable regime's geometry, not its horizon; no
 divergence statement; twin-symmetric.
 
-## The finitisation gap is an H1/H2 seam
+## The finitization gap is an H1/H2 seam
 
-Per seed, the finitisation step ((S_tail) ⟹ (S)) says: arbitrarily
+Per seed, the finitization step ((S_tail) ⟹ (S)) says: arbitrarily
 long `V`-good windows recurring infinitely often — an H2/limsup shape
 — must be upgraded to an eventually-always tail (H1 shape) or bounded.
 The dual witness above shows the upgrade is FALSE at sequence level,
 so the rank-1 door's clause-2 discipline (never weaken H1's TENDING
-form to infinitely-often) applies to the finitisation step ITSELF: any
+form to infinitely-often) applies to the finitization step ITSELF: any
 proof of it must consume pd-anchor structure — the `Q`-recursion and
 financing laws — not sequence combinatorics. This pins WHERE the
-finitisation proof must live.
+finitization proof must live.
 
 ## The FS-escape steer, and its answer
 
@@ -418,7 +418,7 @@ in the steer above, ride here unchanged.)
   score 16, `65536 > 64000`). The attainment of the defining max needs
   only `a, b > 0`, via `T^k(x) + 1 ≤ (3/2)^k(x+1)` and the certificate
   `3³ < 2⁵`. The committed `(19,30)` germ satisfies the repaired
-  hypothesis. **The unhypothesised form must never be displayed** — it
+  hypothesis. **The unhypothesized form must never be displayed** — it
   was the pose's own statement and it is wrong.
 - **Kill tests (executed).** The six standing SUST fixtures, the affine
   covariance battery, and the constant-stride ghost. Outcomes: the
@@ -434,9 +434,9 @@ in the steer above, ride here unchanged.)
   sizes lack (25 of 40 ghost transitions disagree with arithmetic `T`).
 - **Sign story.** The `+1` enters at the odd carry `4b − a` and, on a
   hop, through `4b·2^d(2^g − 1)` — THEOREM U's own carry. In the
-  phase-matched version it is absorbed into transport of the centre.
+  phase-matched version it is absorbed into transport of the center.
   This does **not** make the observable sign-consuming: under `3x + c`
-  both centre and carries scale by `c` and the reads are untouched.
+  both center and carries scale by `c` and the reads are untouched.
 
 *The verdict.* The fixed `(19,30)` germ is a valid
 **periodic-phase residency diagnostic** and is **not admitted** as the
@@ -466,7 +466,7 @@ representative's 2-adic agreement exceeds 29 — FS's own precision
 hypothesis — so the FS-vs-TG contrast is "constant 29 against a
 30-per-period countdown", with no exceptions to hedge.
 
-*Reopening condition.* A theorem that selects centres along the actual
+*Reopening condition.* A theorem that selects centers along the actual
 positive pd-anchor stream with resolution tracking the anchors' own
 depths, converts ordinary H1 clearance in its TENDING form (never
 merely-unbounded) into sustained reads, and is not a finite-window
@@ -521,15 +521,15 @@ consumed as the sandwich's endpoints;
 for the steer only (open, untiered — nothing in it is cited as
 established). This lead BOUNDS NOTHING: it is a strength calibration
 and an instrument record, not a step toward L527; the witness is an
-abstract sequence with no claimed integral realisation.
+abstract sequence with no claimed integral realization.
 
 ## Where effort on (S) should go
 
 **Direct work on (S) is de-prioritized, with the reason on the
-record.** The finitisation-gap analysis and the burst-cooldown
+record.** The finitization-gap analysis and the burst-cooldown
 witness `w*`
 ([[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]])
-locate the whole difficulty of (S) in its finitisation step and prove
+locate the whole difficulty of (S) in its finitization step and prove
 that step is not positionally closable; independently, the supply
 lane's route-(i) corollary (a witness word carries `DIV* ∧ H1` outright
 with no low bank) shows "consume the infinite tail" is insufficient by

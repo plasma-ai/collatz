@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CONVERGE 2.9 NEW WORK (2): the DE(b) depth-existence question, decided
-exactly on certified continued-fraction digits, plus the generalised C2
+exactly on certified continued-fraction digits, plus the generalized C2
 obstruction.
 
 The plan's pose asks for exact per-level certificates on the finite range
@@ -13,7 +13,7 @@ depth with exact integer predicates:
          2^N q_{r+1}^4 > ( q_j (q_j+q_{j+1}) 9^(m-2) )^4
     (G)  q_j > 2^(m+1)
 
-2^N is never materialised; the comparison is done on exact bit-length bounds,
+2^N is never materialized; the comparison is done on exact bit-length bounds,
 which makes every YES a proof and every NO a proof (both directions are
 bracketed, and any undecided row is reported rather than guessed).
 
@@ -166,7 +166,7 @@ def main() -> int:
             continue
         # second disjunct 3^d < 49^4 q_{j+1}^4, compared in log2 via exact
         # bit-length brackets (d can be astronomically large, so 3^d is never
-        # materialised): log2(3^d) > d*(3/2) and log2(rhs) < 4*6 + 4*bl(q).
+        # materialized): log2(3^d) > d*(3/2) and log2(rhs) < 4*6 + 4*bl(q).
         rhs_hi = 24 + 4 * Q[j + 1].bit_length()
         if d * 3 // 2 < rhs_hi:
             # small d: decide exactly
@@ -200,7 +200,7 @@ def main() -> int:
         "renewal_positions_count": sum(1 for a in cf[1:] if a >= 3),
     }
 
-    # ---------------- O: the generalised obstruction ------------------------
+    # ---------------- O: the generalized obstruction ------------------------
     obs = []
     for n in (10, 12, 15, 20, 30, 60, 120):
         if n > len(cf):

@@ -3,13 +3,13 @@
 
 The load-bearing arithmetic is stdlib-only and exact.  Rational atanh
 enclosures certify every logarithmic floor/ceiling used in the corner
-accounting; the analogue battery enumerates its sites from code.  The driver
+accounting; the analog battery enumerates its sites from code.  The driver
 takes ``--outdir`` and defaults beside itself so a verifier can rerun without
 overwriting the attack artifacts.
 
 RESOLVE additions (160.1, appended after independent verification): a
-deterministic nonvacuous (E)/(V) population (the analogue battery's own
-evenness line is vacuous -- no census-crown analogue ladder happens to close),
+deterministic nonvacuous (E)/(V) population (the analog battery's own
+evenness line is vacuous -- no census-crown analog ladder happens to close),
 its odd-b firing control, and a corrected-Q invariance block.  The inherited
 ``Q_LO``/``Q_HI`` below import rung 8's enclosure, whose lower endpoint was
 REFUTED by the 160.1 verification chain (true ``2^A/Delta = ...257302.4389``;
@@ -600,7 +600,7 @@ check(twin_delta == -139 and twin_rows == [834, 2780]
       f"signed_delta={twin_delta} quotients={[-6,-20]} signed_rhs={twin_right} "
       f"abs_mutant_rhs={twin_abs_right}")
 
-# Coefficient mutation on the exact same analogue tuple must break the identity.
+# Coefficient mutation on the exact same analog tuple must break the identity.
 mut_left, mut_right = transfer_tuple(3, 2, 1, 8, 5, [(2, 1)], 0)
 check(mut_left == mut_right and mut_left != 3 * (2 ** 8 - 3 ** 5),
       "CONTROL mutating b on only the asserted RHS is detected",

@@ -3,7 +3,7 @@ name: theory/g2_divergence/L561_coset_segment_dichotomy/evidence
 desc: |
   Deterministic exact-integer checks for L561: primitive-root and
   order certificates, equality of the cube image with <8>, exact
-  mod-9 localisation, the unique full-period minimum 4, and the
+  mod-9 localization, the unique full-period minimum 4, and the
   dyadic--triadic carry identity on declared finite grids.
 tags: []
 sources: []

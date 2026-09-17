@@ -70,7 +70,7 @@ n >= 1.
 **(b) Positive cycles force 2^n > 3^k.** All k >= 1 terms of rho_n are
 positive, so rho_n > 0; with x_0 > 0 the equation forces 2^n - 3^k > 0.
 The sign flips for cycles with all elements negative: rho_n > 0 still, and
-x_0 < 0 forces 2^n < 3^k -- the behaviour of the known negative cycles;
+x_0 < 0 forces 2^n < 3^k -- the behavior of the known negative cycles;
 see [[theory/g0_cycles/L3_cycle_product_identity/_index|L3]] for the instance
 checks.
 

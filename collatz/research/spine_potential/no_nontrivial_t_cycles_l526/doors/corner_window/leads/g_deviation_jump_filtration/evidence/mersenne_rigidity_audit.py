@@ -7,7 +7,7 @@ filed page with 1-indexed jumps -- deliberately different in shape from
 independent code paths:
 
   1. the independent sweep: (T)/(Qloc)/localization/(M)/collapse on a
-     strictly larger family than the analogue battery (synthetic staircases,
+     strictly larger family than the analog battery (synthetic staircases,
      negative-Delta twin cells, corner-like ratios), with five perturbation
      controls, each of which must fire;
   2. the row-depth ledger (DL0+): D is odd, the next-rise-only congruence
@@ -25,7 +25,7 @@ independent code paths:
   6. the rung 15(a) iff stress, nonclosure direction: no nonclosing crown
      ladder has ``Delta | R_m`` at any cut (the enumeration and crown
      classifier are imported from ``mersenne_rigidity.py`` beside this
-     file -- inherited enumeration, labelled as such; the QUESTION is this
+     file -- inherited enumeration, labeled as such; the QUESTION is this
      engine's own).
 
 Stdlib only, exact integers/Fractions throughout. ``--outdir`` defaults
@@ -775,7 +775,7 @@ def section_6(outdir: Path) -> None:
 
     # The word enumeration and crown classifier are the wall engine's, imported
     # from mersenne_rigidity.py beside this file -- inherited enumeration,
-    # labelled as such; the QUESTION (integrality on nonclosures) is this
+    # labeled as such; the QUESTION (integrality on nonclosures) is this
     # engine's own.  The import runs the wall engine's own battery (a free
     # re-run of engine 1); its report lands inside this engine's outdir.
     wall_path = Path(__file__).with_name("mersenne_rigidity.py")

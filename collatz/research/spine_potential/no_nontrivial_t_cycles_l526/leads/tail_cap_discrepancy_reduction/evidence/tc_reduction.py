@@ -38,7 +38,7 @@ and the HEIGHT branch of (TC) is UNCONDITIONAL for f_r >= 2.
 The companion bound delta_r <= log2(767/500) = 0.6175 is already forced by
 (BAND) itself, so the whole obligation is a two-sided strip of width 2.845 bits
 about the line of slope log2(3) -- a bounded-remainder condition on the parity
-word, not a new localisation theorem.
+word, not a new localization theorem.
 
 Exact rational arithmetic only; standard library only.
 

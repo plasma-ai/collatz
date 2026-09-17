@@ -106,7 +106,7 @@ honest limits below.
 
 Counts-not-locates (no heights, no onset, no last occurrence — the
 uniform-count import's own fence). Per fixed `S`: joint support growing
-unboundedly slowly is NOT excluded (the exact analogue of the
+unboundedly slowly is NOT excluded (the exact analog of the
 bounded-bank rows' no-scale-uniformity). Silent on the near-critical
 staircase (its mantissas are generic integers). No per-window law, no
 rate. The surviving complement, named exactly: single-sided S-unit hops

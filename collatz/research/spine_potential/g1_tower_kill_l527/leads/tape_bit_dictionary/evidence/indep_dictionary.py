@@ -10,9 +10,9 @@ Checks:
   1. residue existence + UNIQUENESS mod 2^N for every word of length <= LMAX;
   2. (D)  eta_N = w_N XOR (y_N mod 2);
   3. (B)  H = 3^{-O_r} (A_{d,g} - y_r)  mod 2^{d+g}, A = -1 + 2^d 3^{-d};
-  4. the local characterisation  z starts 1^d 0^g  <=>  z = A_{d,g} mod 2^{d+g},
+  4. the local characterization  z starts 1^d 0^g  <=>  z = A_{d,g} mod 2^{d+g},
      by brute force over all residues;
-  5. the same on real orbits: R_N = n mod 2^N is verified to realise the
+  5. the same on real orbits: R_N = n mod 2^N is verified to realize the
      prefix by replaying the genuine orbit of n mod 2^N;
   6. mutation controls: each check must FAIL under a deliberate corruption.
 """
@@ -43,7 +43,7 @@ def iterate(x: int, k: int) -> int:
 
 
 def residues_realising(word: list[int]) -> list[int]:
-    """Every r in [0,2^N) whose GENUINE integer orbit realises `word`."""
+    """Every r in [0,2^N) whose GENUINE integer orbit realizes `word`."""
     N = len(word)
     return [r for r in range(1 << N) if word_of(r, N) == word]
 
@@ -123,7 +123,7 @@ def check_orbits(seed_max: int, cap: int, controls: dict[str, int]) -> dict[str,
             O.append(O[-1] + word[k])
         Rs = [n % (1 << N) for N in range(L + 1)]
         for N in range(L + 1):
-            # PROVE R_N realises the prefix by replaying its genuine orbit.
+            # PROVE R_N realizes the prefix by replaying its genuine orbit.
             assert word_of(Rs[N], N) == word[:N], ("prefix", n, N)
         for N in range(L):
             eta = (Rs[N + 1] - Rs[N]) >> N

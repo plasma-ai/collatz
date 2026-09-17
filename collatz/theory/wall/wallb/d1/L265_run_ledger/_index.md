@@ -102,7 +102,7 @@ statement: |
   are untouched here; (4) tail statement only, eta~ priced at odd
   points >= 41 (the tail past s0 grants it) — the >= 41 hypothesis
   is load-bearing: the pricing certificate holds at 41
-  (124^256 < 2^3 123^256) and its analogue fails at 39
+  (124^256 < 2^3 123^256) and its analog fails at 39
   (118^256 > 2^3 117^256). Every quantitative leg above is
   machine-checked in exact integer arithmetic by this claim's
   evidence [map: T, q = 3]

@@ -13,7 +13,7 @@ two exponents are admissible.
 Two legs, every verdict exact integer arithmetic:
 
   * the wall construction end to end at two parameter sets --
-    (d0=5, V=4, W=4) and (d0=12, V=30, W=1000) -- schedule realised and
+    (d0=5, V=4, W=4) and (d0=12, V=30, W=1000) -- schedule realized and
     all-pd against the executed complete orbit, all CG clauses, the
     suffix-invariance equalities, the whole core tape-zero bit by bit, the
     inverse-cylinder identity and the DIV gauge at every core clock time,
@@ -25,7 +25,7 @@ Two legs, every verdict exact integer arithmetic:
     witnesses every transplantation-prelude anchor has depth exactly 1,
     every pd one has clearance <= 5 (measured <= 4), and ALL of them violate
     the threshold clause -- so a finite demand naming those indices is NOT
-    realised, and the cofinality clause carries its block-support
+    realized, and the cofinality clause carries its block-support
     restriction.
 
 Runs from its own directory with no arguments; writes only into ./output/;
@@ -135,7 +135,7 @@ def least_k_3d_le_2k(d: int) -> int:
 
 
 def minimal_lift(word: tuple[int, ...]) -> int:
-    """Least positive integer realising a finite shortcut parity word.
+    """Least positive integer realizing a finite shortcut parity word.
 
     Independent construction: forward bit-by-bit determination, verified by
     replay.  (Terras/Everett cylinder bijection, classical.)
@@ -198,7 +198,7 @@ def cg_clauses(rows: list[dict[str, Any]], lo: int, hi: int, V: int) -> dict[str
             "cg.two_thirds", Q == 3 * R["d"] - 2 * tau and 3 * R["d"] > 2 * tau,
             f"Q={Q} D={R['d']} tau={tau}",
         )
-        # the attainer really is the earliest maximiser: no anchor strictly
+        # the attainer really is the earliest maximizer: no anchor strictly
         # between contributes the max, checked directly on the row list
         between = [
             r for r in rows if L["e"] < r["rho"] < R["rho"]
@@ -381,7 +381,7 @@ def gauge_min_over(gauge: list[tuple[int, int]], lo: int, hi: int, W: int) -> di
 
 
 def completion(word: tuple[int, ...]) -> dict[str, Any]:
-    """Completion lemma, re-derived: z realising `word` with T^N(z) = 2^h.
+    """Completion lemma, re-derived: z realizing `word` with T^N(z) = 2^h.
 
     The group order ord_{3^O}(2) = 2*3^(O-1) is re-derived here instead of
     assumed, and the resulting h is verified by replaying the whole word.

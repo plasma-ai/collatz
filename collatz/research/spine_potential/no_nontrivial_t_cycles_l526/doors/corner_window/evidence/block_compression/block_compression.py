@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """CONVERGE 2.11 new work: the m-block compression of the corner residual, the
 certificate-size floor for interval closure, and the integral-fixed-point census
-at analogue cells.
+at analog cells.
 
 Three results are checked here (statements and proofs in CONVERGENCE.md):
 
@@ -13,10 +13,10 @@ Three results are checked here (statements and proofs in CONVERGENCE.md):
 * LEMMA C (certificate floor).  Any RC92 certificate whose leaves all close by
   lattice-disjointness needs >= N_occ/2 leaves, N_occ = number of 4*delta cells
   in the band carrying a language point.
-* CENSUS.  At analogue cells with Delta > 0, how many m-block words have an
+* CENSUS.  At analog cells with Delta > 0, how many m-block words have an
   INTEGRAL affine fixed point inside the band -- i.e. how often the target
   theorem's conclusion fails for the reason that has nothing to do with
-  realisability.
+  realizability.
 
 All deciding arithmetic is exact integer/Fraction.  Decimal appears only for the
 corner-scale bit counts, at two precisions.
@@ -177,7 +177,7 @@ print(f"  interval closure beats the ceiling only if N_occ < 2*2^64.44 "
       f"of the {n_cells} cells")
 
 # ----------------------------------------------------------------------
-# CENSUS at analogue cells: integral affine fixed points inside the band.
+# CENSUS at analog cells: integral affine fixed points inside the band.
 # ----------------------------------------------------------------------
 def census(k_total: int, a_total: int, m_values: tuple[int, ...]) -> dict:
     """Count m-block words whose rational fixed point is an integer in the band."""

@@ -83,7 +83,7 @@ dependencies, not kernel imports).
 | Integer update `(f, b)` | `prefixState` | Odd: `(f+1, 3*b)`; even at explicit time `k`: `(f, b + 2^k)`. |
 | `B_k = b/3^f`, `f = f_k` | `prefixState_budget_spec` | Binds both components of the recursive integer state to `oddSteps` and the filed sum on the theorem surface. |
 | Shared-prefix transfer | `SamePrefix`, `prefixState_eq_of_samePrefix`, `oddSteps_eq_of_samePrefix`, `prefixBudget_eq_of_samePrefix` | Quantifies both starts and every time `< k`; the whole `(f, b)` state and budget transfer. |
-| Odd sign-site `x_{i+1} + 1 = 3(x_i + 1)/2` | `two_mul_collatzT_add_one_of_odd`, `normalizedY_succ_of_odd` | The unique load-bearing `+1` site; no twin analogue stated. |
+| Odd sign-site `x_{i+1} + 1 = 3(x_i + 1)/2` | `two_mul_collatzT_add_one_of_odd`, `normalizedY_succ_of_odd` | The unique load-bearing `+1` site; no twin analog stated. |
 | Even increment `2^i/3^{f_i}` | `normalizedY_succ_of_even` | Exact rational increment. |
 | `Y_k = x + 1 + B_k` | `normalizedY_telescope` | Induction over shortcut time with the filed budget. |
 | Closure `B_A = (x+1)Delta/3^K` | `closure_budget_identity` | Hypotheses exactly `T^[A] x = x` and `oddSteps x A = K`; no minimality. |

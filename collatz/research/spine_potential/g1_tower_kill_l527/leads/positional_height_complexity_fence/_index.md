@@ -87,7 +87,7 @@ the seed-`1` trajectory rather than to a hypothetical realizer.
 
 Rungs per clause: LEMMA 1′, LEMMA 2′, THEOREM D′, COROLLARY R′, and
 COROLLARY F′ are **Proved** (own chain, tier 0); the F1-face reading at the
-end is **prose judgment**, labelled. Evidence: `evidence/fhi_main.py` and
+end is **prose judgment**, labeled. Evidence: `evidence/fhi_main.py` and
 `evidence/fhi_dictionary.py` (run commands on the evidence card).
 
 > **LEMMA 1′ (ceiling, ones-count form).** For every word and every `N`,
@@ -155,11 +155,11 @@ added to `P_N` gives the exact expansion
 *Upper:* at each `j ≤ N` the expansion has `1 + O_j` terms, each at most
 `2^{ε(i,j)} ≤ 2^{E_w(N)}` and all but the first carrying the coefficient `½`, so
 `H_w(j) ≤ (1 + O_j/2)·2^{E_w(N)} ≤ (1+O_N)·2^{E_w(N)}`; take the max over `j`.
-*Lower:* by LEMMA 2′ at a maximising factor, `H*_w(N) + 1 > 2^{E_w(N)}`. If
+*Lower:* by LEMMA 2′ at a maximizing factor, `H*_w(N) + 1 > 2^{E_w(N)}`. If
 `2^{E_w(N)} ≥ 2` this gives `H*_w(N) > 2^{E_w(N)} − 1 ≥ ½·2^{E_w(N)}`; if
 `2^{E_w(N)} < 2` then already `H*_w(N) ≥ H_w(0) = 1 > ½·2^{E_w(N)}`. ∎
 
-The lower half is deliberately **not** argued from the expansion: a maximising
+The lower half is deliberately **not** argued from the expansion: a maximizing
 window absorbs ones leftward (extending across a one raises the excess by
 `log₂3 − 1 > 0`), so its start is `0` or a zero-successor — and zero-successor
 windows are exactly the ones the expansion does not carry. Per-time the

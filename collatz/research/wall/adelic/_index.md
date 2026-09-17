@@ -47,7 +47,7 @@ bit-position target. Dormant: sharpening the corner slack from
 ~26.55 to ~6.53 bits via L239's certified window row.
 
 [[research/wall/adelic/halo_law_l219/_index|halo_law_l219/]]: L219's halo law reads the 2-adic valuation of the cycle-equation
-discrepancy as a word-agreement length. Open: an analogue at a wild
+discrepancy as a word-agreement length. Open: an analog at a wild
 prime p >= 5 -- run- and block-statistic rules are killed at p = 5
 by a same-cell pair and machine-refuted for every p <= 59, open
 beyond. Walled: deciding cycle existence from halo data at any fixed

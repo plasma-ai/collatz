@@ -19,7 +19,7 @@ What this checks
 4. Cousin blocks (sign-blindness): under Cm (3n-1 charter-style) the
    ray equality and exact count above multiples of 3 hold verbatim
    (backward BFS with the mirrored branching test m == 2 (mod 6));
-   and the (a)/(d) analogues BREAK: the explicit Cm-cycles through
+   and the (a)/(d) analogs BREAK: the explicit Cm-cycles through
    1 (period 2), 5 (period 5), and 17 (period 18) are verified as
    periodic orbits, so Cm's ancestor set of 1 provably misses the
    basins of 5 and 17.
@@ -119,7 +119,7 @@ def check_membership_of_three(checker):
 
 def check_cousin_cycles(checker):
     """Leg 4: the explicit Cm-cycles through 1, 5, 17 are periodic --
-    the (a)/(d) analogues break under the cousin map."""
+    the (a)/(d) analogs break under the cousin map."""
     for start, period in ((1, 2), (5, 5), (17, 18)):
         value = start
         for _ in range(period):

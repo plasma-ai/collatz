@@ -399,7 +399,7 @@ def stream_prefix_sums(d, g):
 
 def stream_nt_holds_upto(d, g, W_max):
     """For each W <= W_max find the least I with 3^{D_i} > 2^{D_i+G_i+W} for
-    every i in [I, nblocks].  Returns {W: I} (None if never stabilises)."""
+    every i in [I, nblocks].  Returns {W: I} (None if never stabilizes)."""
     D, G, _ = stream_prefix_sums(d, g)
     n = len(d)
     res = {}

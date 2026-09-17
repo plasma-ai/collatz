@@ -23,7 +23,7 @@ What is checked, in order:
    step-exactness check.
 5. Sign site: no branch of the toys' tables has affine intercept exactly +1, and
    a machine whose zero target is its source label plus one DOES produce such
-   branches -- so the absence is a labelling artifact, not a structural fact.
+   branches -- so the absence is a labeling artifact, not a structural fact.
 6. The purely multiplicative (Conway/FRACTRAN) compiler on one toy: all affine
    intercepts are zero by construction; the step identity holds.
 7. The single-completion fence (N1): over a grid of prime powers p^e and base

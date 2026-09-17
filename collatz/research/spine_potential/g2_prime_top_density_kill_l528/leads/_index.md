@@ -53,7 +53,7 @@ subclass, first theorem on the datum. Carries the folded
 demand-law flank (firing/exclusion law, greedy-witness kill,
 O(q^4) bound, theta-bracket kill, cap law). Tier 0.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle/]]: The pointwise carry non-stabilisation principle (NSP), claim-shaped
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle/]]: The pointwise carry non-stabilization principle (NSP), claim-shaped
 on the unit-gap family; a first proved class by a new instrument
 (THEOREM U's injective universal pair-balance collapse, the
 Pade/doubling pinch, infinite support on shifted-TM tails);

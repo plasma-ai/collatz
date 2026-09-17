@@ -6,7 +6,7 @@ desc: |
   the tape face makes the kill a digit statement, the stratum
   trichotomy prices the archimedean channel out of two strata, and
   the confinement ledger is the instrument shelf on the canonical
-  cell. Gaps g1-g4; g1 (pointwise non-stabilisation) is the
+  cell. Gaps g1-g4; g1 (pointwise non-stabilization) is the
   posed sub-problem — first proved class and prior-art instance
   close on carry_nonstabilisation_principle. Tier 0.
 tags: []
@@ -191,7 +191,7 @@ no importable engine below the kill's strength).
    A2).
 
 7. **GAP g1 — the aperiodic seed-support input: the pointwise
-   non-stabilisation principle (owner: the mod2_parity_program door's
+   non-stabilization principle (owner: the mod2_parity_program door's
    class-level bar, whose staged retune names the seed-support criterion as
    the target; the rung's first filed instrument is
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|carry_nonstabilisation_principle]]).
@@ -293,7 +293,7 @@ no importable engine below the kill's strength).
    `p_j = N_j + d_j` — verified exactly mod `2^800` on a depth-{3,4}
    gap-{1,2} witness (`evidence/main.py` check B): the first construction
    step is done at spot-check level; missing: the criterion/packet/forcing
-   analogues and the bank normalization (THEOREM D's real-side bank
+   analogs and the bank normalization (THEOREM D's real-side bank
    diverges below mean depth `log_{3/2}2 ≈ 1.7095` — the scope note is
    sharp); owner: unfilled ground on this shelf. **(c)** the near-critical
    depth-1-containing face (mean depth near the threshold; the band-locked
@@ -457,13 +457,13 @@ reopening condition is the stated obstruction failing, never a re-walk.
   recorded on the card (its §7.3, author-recorded): the flagship value
   carries a conditional 2-adic irrationality measure
   `μ(T(128/243)) ≤ 14/(14 − log₂ 243) = 2.3044…` with per-member
-  analogues, its transcendence clause read against the held Wang–Xu [WX06]
+  analogs, its transcendence clause read against the held Wang–Xu [WX06]
   Theorem and the held Wang 2006 Theorem 1 — an effectivity upgrade beyond
   what the kill needs. The balanced-scale tower framing
   `z_{k,w} = 2^{3k+w}/3^{2k+w}` (macro-alphabet collapse at every scale
   pair) is subsumed by THEOREM U's letter-scaled diagonal on the filed
   card; recorded here only as the coordinate in which the scalar-Mahler
-  catalogue's class-completion question is posed.
+  catalog's class-completion question is posed.
 
 ## What would sharpen this map
 

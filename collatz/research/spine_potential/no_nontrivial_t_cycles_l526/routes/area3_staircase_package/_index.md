@@ -118,7 +118,7 @@ this law as its feasibility check.
 
 The staircase program extends verbatim to semiconvergent standard cells
 (`w = s_{j-1}^b s_{j-2}`, `1 <= b < a_j`): the mediant Wronskian is again
-`+-2^{P-2}` (verified at `(7,11)`), size analogues exist at mediant cells,
+`+-2^{P-2}` (verified at `(7,11)`), size analogs exist at mediant cells,
 and the collapse/normalization/witness mechanics never used convergency.
 The natural theorem shape: no integer `3x+-1` cycle of either sign has a
 word in the metric area `<= 3` shell of ANY corridor standard necklace --

@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corne
 desc: |
   Exit-determining leg for the pincer's arithmetic, identity audit
   and lane-B probe: (MASTER), the deposit recursion, anchor
-  factorisation and pinch; A1 with the Gamma law and
+  factorization and pinch; A1 with the Gamma law and
   Phi-monotonicity; CLOSURE, the B1 display, the jaw; cylinder
   bridge, defect localization; the twin break-site and g-parity
   separation; the counting kill on the macro families; the unified
@@ -67,7 +67,7 @@ mutation was run on a scratch copy and its nonzero exit read from the printed
   (`cylinder_min(Q, C, H)` → `H + 1`, the wrong convention) → `FAIL C5-mu`.
 - C6 CLOSURE: drop the seed's `+1` (`(n + 1) * Q` → `n * Q`) →
   `FAIL C6-closure`; dropping the `+1` inside the bank factor
-  (`(x + 2)/(x + 1)` → `(x + 1)/(x + 1)`) kills the factorisation upstream
+  (`(x + 2)/(x + 1)` → `(x + 1)/(x + 1)`) kills the factorization upstream
   (`FAIL C2-factorisation`), so the bank's `+1` is load-bearing twice.
 - C7 wrap margin: perturb the pinned proximity numerator by one →
   `FAIL C7-ratio`.

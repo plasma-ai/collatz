@@ -92,7 +92,7 @@ def run():
           ratio_hi <= 2 and ratio_lo < Fraction(1, 10),
           f"observed range [{float(ratio_lo):.6f}, {float(ratio_hi):.6f}] over {n} blocks")
 
-    # on REAL orbits: xhat_J really is the orbit value (up to the seed normalisation)
+    # on REAL orbits: xhat_J really is the orbit value (up to the seed normalization)
     worst = None
     tested = 0
     for seed in range(3, 2000, 2):
@@ -129,7 +129,7 @@ def run():
         for J in range(1, len(rows)):
             P = Fraction(3 ** rows[J]["A"], 2 ** rows[J]["r"])
             S = S_at(w, rows[J]["r"])
-            xhat = P * (M + S)              # the seed-M normalisation
+            xhat = P * (M + S)              # the seed-M normalization
             xr = M
             for _ in range(rows[J]["r"]):
                 xr = T(xr)

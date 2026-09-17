@@ -414,7 +414,7 @@ are not smuggled into the unconditional fixed-cell theorem.
   leg, exact small-cell leg, transcendental enclosure leg, exact count/threshold
   leg, and author-rerun leg. Exact witnesses are listed in part (d).
 
-The neighbouring deduplication discipline is inapplicable because no orbit
+The neighboring deduplication discipline is inapplicable because no orbit
 ensemble statistic is used. The evidence-tests-its-own-clauses discipline bites
 exactly at the false method sentence above; the verifier's exhaustive orbit
 supplies the missing certificate but does not make the frozen description true.
@@ -676,7 +676,7 @@ and Theorem (21') hypotheses.
   its stated domain because there are no eligible integral inputs; dropping its
   tail or correction changes the fire count but leaves false kills at zero.
 
-The neighbouring orbit-ensemble deduplication rule is inapplicable. The
+The neighboring orbit-ensemble deduplication rule is inapplicable. The
 evidence-tests-its-own-clauses rule bites at the false (2^{30}) sentence and at
 the integral-input vacancy in the small-cell subcheck.
 
@@ -938,7 +938,7 @@ step (x\\mapsto(3x+1)/2^e).
   monomials; universal coprimality; wrong bit count; truncated W2S set; and a
   one-byte mutation of the regenerated author report.
 
-The neighbouring merged-orbit deduplication rule is inapplicable. The
+The neighboring merged-orbit deduplication rule is inapplicable. The
 evidence-tests-its-own-clauses rule identifies two frozen-package coverage
 omissions—the full coefficient-one inventory and the (j=14) bit counts—which the
 preserved verifier leg tests directly.

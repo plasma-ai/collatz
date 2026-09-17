@@ -133,7 +133,7 @@ value rests on a pruned branch. The least positive odd member of a class is
 `rep` when `rep` is odd and `rep + 3^tau` otherwise, since `3^tau` is odd; a
 pruned word (`rep > Y`) therefore has least odd member exceeding `Y` in both
 parities, so a tabulated odd minimum at most `Y` is exact over ALL off-stem
-words, retained or pruned. The minimiser can carry an even `rep`: at `tau = 2`
+words, retained or pruned. The minimizer can carry an even `rep`: at `tau = 2`
 the tabulated odd minimum is `13 = 4 + 3^2`, attained at the word `12` whose
 representative is `4`.
 

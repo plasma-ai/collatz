@@ -42,7 +42,7 @@ Here K counts odd steps, A counts all shortcut steps, and F is L369's
 rational floor `T'`. The held exclusion is exactly
 `x_min not in (F,F+2^58]`, supplied by
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 at tier 1]].
-The programme decision is to retain that boundary. The candidate-accounting
+The program decision is to retain that boundary. The candidate-accounting
 interface, the cycle-identity correspondence and the bounded-start firing
 supplement supply no complete certificate coverage for a larger slice.
 The interfaces below identify what such coverage or a stronger implication

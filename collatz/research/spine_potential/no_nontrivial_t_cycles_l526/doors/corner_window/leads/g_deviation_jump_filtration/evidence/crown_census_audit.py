@@ -4,8 +4,8 @@
 Second code path (written blind to weighted_census.py's internals during the
 adversarial audit that refuted the earlier three-crown census): re-derives the
 crown legality rules from (C1)/(C2)/(C3) directly, validates them against a
-brute-force enumeration of EVERY word at two analogue cells (zero tolerance),
-exhibits the fourth crown's shape among real analogue words, and re-computes
+brute-force enumeration of EVERY word at two analog cells (zero tolerance),
+exhibits the fourth crown's shape among real analog words, and re-computes
 the corner floors for the four survivors and the nearest excluded rows.
 """
 from decimal import Decimal, getcontext

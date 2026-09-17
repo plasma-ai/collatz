@@ -482,7 +482,7 @@ on the initial sub-horizon \(1\le j\le122\); at the remaining indices
 \(123\le j<J\), frame deletion is **open**. What is proved about the
 obstruction there is this: without a floor, (5) yields nothing better than
 \(r_{i+1}\le r_i+(x+r_i)/3\), which grows geometrically, so the method of
-section 2 has no frame-free analogue. Beyond that, a *heuristic* estimate —
+section 2 has no frame-free analog. Beyond that, a *heuristic* estimate —
 assuming the normalized carry \(r_j=\frac13\sum_{i<j}2^{\varepsilon_i}\) is
 dominated by the term at the prefix minimum, so that
 \(r_j\approx x/(3\mu_j)\) — suggests a counterexample would need
@@ -504,7 +504,7 @@ The horizon is strict, and it is the largest this mechanism admits. At
  p_{23}-J\alpha=1.296484925663\ldots\times10^{-12},
 \]
 
-and the analogue of (10) is about \(5.1013\times10^{22}\), above the corner
+and the analog of (10) is about \(5.1013\times10^{22}\), above the corner
 floor. Because that rung sits at \(J\) itself, every horizon beyond \(J\)
 inherits it, so no larger horizon can be certified this way. This does not
 disprove faithfulness at or beyond \(J\); it shows the envelope used here no
@@ -514,9 +514,9 @@ claimed.
 ## 8. Deleting the frame on an initial sub-horizon
 
 Section 2's carry bound is linear in \(1/\mu\) and therefore has no
-frame-free analogue. A different bound does, on an initial segment of the
+frame-free analog. A different bound does, on an initial segment of the
 horizon: drop the orbit entirely and bound the carry over all words a window
-input could realise.
+input could realize.
 
 Fix \(j\ge1\) and \(c=c_j\). Since
 \(\rho_j=\sum_{i<j}3^{\,j-1-i}2^{c_i}\) is strictly increasing in every
@@ -525,13 +525,13 @@ constraints do so:
 
 1. **Chain.** \(c_0=0\), and each of the \(j-i\) letters after step \(i\)
    contributes at least \(1\), so \(c_i\le c-(j-i)\).
-2. **Realisability.** \(x_i\ge1\) with \(2^{c_i}x_i=3^ix+\rho_i\) gives
+2. **Realizability.** \(x_i\ge1\) with \(2^{c_i}x_i=3^ix+\rho_i\) gives
    \(2^{c_i}\le 3^ix+\rho_i\); and \(\rho_i\le x(4^i-3^i)\) by induction
    (\(\rho_0=0\); and
    \(\rho_{i+1}=3\rho_i+2^{c_i}\le 3x(4^i-3^i)+3^ix+x(4^i-3^i)
    =x(4^{i+1}-3^{i+1})\)), whence \(2^{c_i}\le 4^ix\).
 
-Hence for every odd \(x\le X^{*}\) realising any length-\(j\) word of
+Hence for every odd \(x\le X^{*}\) realizing any length-\(j\) word of
 total weight \(c\),
 
 \[
@@ -542,7 +542,7 @@ total weight \(c\),
 the \(i=0\) term being exactly \(3^{\,j-1}\) because \(2^{c_0}=1\), with
 \(X^{*}=17233559145553948757361\) the window ceiling. The admissible \(c\)
 at index \(j\) are those with \(3^j<2^c\le 4^jX^{*}\) — word descent, and
-realisability at \(i=j\).
+realizability at \(i=j\).
 
 By (4) a word-descent index \(j\) is an integer-descent index for a given
 \(x\) exactly when \(x>\rho_j/(2^{c_j}-3^j)\). So if
@@ -570,7 +570,7 @@ than a factor \(1.2\) — the tightest index of the sub-horizon; \(j=122\) at
 
 The failure at \(j=123\) is the method's ceiling, not the term-wise
 relaxation's. The extremal cap-feasible weight assignment at \((123,195)\) is
-\((c-j+1,1,\dots,1)\) — chain caps met with equality, and the realisability
+\((c-j+1,1,\dots,1)\) — chain caps met with equality, and the realizability
 cap holds at every \(i\) since \(2^{c-j+1}=2^{73}\le4X^{*}\) — and its
 carry is exactly
 
@@ -581,7 +581,7 @@ carry is exactly
  \;\ge\;T'_{\mathrm{odd}}\,\bigl(2^{195}-3^{123}\bigr).
 \]
 
-Every upper envelope derived from the chain and realisability caps alone must
+Every upper envelope derived from the chain and realizability caps alone must
 dominate that assignment, so every such envelope fails the test at
 \((123,195)\): deleting the frame past \(j=122\) by a residue-blind
 word-level bound of this shape is impossible whatever its constants, and
@@ -591,7 +591,7 @@ runs as \((3/2)^{\,j-1}\), and exactly
 
 Past the ceiling the obstruction is arithmetic rather than analytic: a
 word-descent index \(j\ge123\) has \(2^{c_j}>3^{123}>2^{194}\), so
-\(c_j\ge195\), and the odd integers realising a given length-\(j\) word
+\(c_j\ge195\), and the odd integers realizing a given length-\(j\) word
 form one residue class of modulus \(2^{c_j+1}\ge2^{196}\) — the first
 \(j\) letters are pinned by \(x\bmod2^{c_j+1}\) — while the whole corner
 window is \(5998557454460927500058<2^{73}\) wide. Such a class meets the
@@ -615,7 +615,7 @@ samples, checks first-descent threshold semantics for every odd \(x\le20000\),
 checks the above-floor carry bound and the relaxed threshold envelope of (10) on
 complete orbit prefixes with \(\mu\) taken as the running prefix minimum,
 confirms the word-level frame criterion at five floors, certifies §8's
-realisable-word envelope at every index through \(122\) with its exact first
+realizable-word envelope at every index through \(122\) with its exact first
 failure and cap-ceiling at \((123,195)\), the \((3/2)\) bracket, the
 residue-class modulus, and a window brute-force cross-check at small \(j\),
 and executes the

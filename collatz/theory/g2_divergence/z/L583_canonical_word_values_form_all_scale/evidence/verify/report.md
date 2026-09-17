@@ -146,7 +146,7 @@ exclusion, not L362's already known tail sentence. The row expressly does
 not handle band-wide excursions, bound deviation cost, compose an excursion
 count, or prove L528. The word arithmetic is sign-blind, but the kill is not:
 the \(+1\) sign enters at L261's positive affine floor, and no \(3x-1\)
-analogue is claimed.
+analog is claimed.
 
 ## Lot 2 (L584) — checklist
 

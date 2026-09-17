@@ -60,7 +60,7 @@ covers archimedean and p-adic places alike; the hypotheses are that the
 coefficients are algebraic, that the series converges near the origin in
 C_ν^n, that the points are S-units of K tending to zero in K_ν^n on which
 f vanishes, and the height condition ĥ(x_h) = O(−log max_i |x_{hi}|_ν),
-the analogue of condition (2) of Theorem 1, which the print calls
+the analog of condition (2) of Theorem 1, which the print calls
 "crucial" (page 78). The conclusion is a finiteness statement, not an
 effective one. In the corpus the theorem is named by
 [[research/spine_potential/g1_tower_kill_l527/routes/perron_orbit_theta_stratum/_index|the

@@ -129,7 +129,7 @@ the distinctness hypothesis, exactly where the 3x-1 Syracuse cycles
 {1, 5, 17} and every convergent 3x+1 orbit live; no cycle exclusion is
 attempted or implied. No emptiness of regime I: divergence is not
 excluded, its shape is constrained. No transport of any exclusion to
-3n-1 or 5n+1: the -1 analogue dies by positivity (the additive channel
+3n-1 or 5n+1: the -1 analog dies by positivity (the additive channel
 points down, no linear floor forms), and genuine 5x+1 divergence is
 drift-driven with unbounded-above discrepancy, correctly untouched.
 The corridor constants are certified, not sharp (at x_0 = 1, W = 1 the

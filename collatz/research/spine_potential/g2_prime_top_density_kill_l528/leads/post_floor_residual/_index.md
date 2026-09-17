@@ -212,8 +212,8 @@ The mirror statement is ill-formed verbatim (its depth is v_2(x-1), its
 carry subtractive, its bank factors below 1, and L683 has no twin
 counterpart), so the twin duty for the STATEMENT is discharged as
 non-transport. It is NOT discharged as "provably false on the twin":
-the sign-transformed divergence-only analogue is unknown, and the
-twin's cycles refute only the unrestricted mirror FLOOR analogue, which
+the sign-transformed divergence-only analog is unknown, and the
+twin's cycles refute only the unrestricted mirror FLOOR analog, which
 is not the statement. Any mechanism proposed against PF-H2-minus still
 owes the twin test at its own site.
 

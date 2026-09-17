@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/uss_j0_unified_join/evidence
 desc: |
   Probe battery for the join: ledger identity, mod-8 orbit receipt,
-  the (VL) valuation ladder with break behaviour, collar-threshold
+  the (VL) valuation ladder with break behavior, collar-threshold
   margin receipts, pd-shape witnesses, twin exhibit, and the
   certified H1-family design guards — 126,469 exit-determining
   checks, exact integer arithmetic. Exit 0 = pass.

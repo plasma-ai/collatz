@@ -11,7 +11,7 @@ S1. Every D = |2^A - 3^K| is the realizer conductor, the +1 shadow.  D is the
     modulus of membership and the scale in every threshold.
 S2. P D' == sigma 2^t (mod D) is the digit-recurrence state equation at offset
     t, hence the +1 carry ledger itself.  A residue census without D' and t is
-    explicitly labelled sign-blind calibration.
+    explicitly labeled sign-blind calibration.
 
 Arithmetic and deterministic order
 ----------------------------------

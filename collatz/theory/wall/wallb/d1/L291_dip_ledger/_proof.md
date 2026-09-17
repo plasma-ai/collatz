@@ -189,7 +189,7 @@ Phi(x_b) 2^d <= ... — more directly, the per-step ledger telescoped
 over [a, b) gives 2^n x_b = 3^O x_a * prod(1 + 1/(3 x_j)) over odd
 steps j, and the correction product is >= 1, so 3^O x_a <= 2^n x_b.
 (The log form above is this inequality with the depth terms of Phi
-cancelled exactly — the multiplicative shadow of the identity.)
+canceled exactly — the multiplicative shadow of the identity.)
 Reading: on a dip segment the ones-density O/n sits below the
 critical 1/L3 by (d + 15 Delta_v)/(24 n L3) — dips are
 below-critical stretches.

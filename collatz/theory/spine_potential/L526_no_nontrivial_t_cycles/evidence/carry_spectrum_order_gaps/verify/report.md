@@ -380,7 +380,7 @@ claim surfaces; they are not silently identified with Theorems 1--7.
    prose, not on Theorems 1--7.**  Section 4a labels its entropy numbers
    heuristic, correctly.  But the later sentence that the 3-adic direction is
    closed “by cost at the only depth that is not feasible” has no proved cost
-   lower bound for the entire interval `A/6 < m < K`; the small-analogue
+   lower bound for the entire interval `A/6 < m < K`; the small-analog
    calibration and an approximate `binom(A,K)` tree price do not prove that
    consequence.
 4. **Circular use of a Collatz-equivalent statement — clear.**  Theorem 3

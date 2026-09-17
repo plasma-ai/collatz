@@ -70,7 +70,7 @@ def word(n, *gens):
 # --------------------------------------------------- (I) the orbit count on Z
 sign_ok = True
 for n in range(1, 50_001):
-    # undirected T-neighbours of a positive n are positive; of a negative n negative
+    # undirected T-neighbors of a positive n are positive; of a negative n negative
     nbrs = [T(n), 2 * n] + ([(2 * n - 1) // 3] if (2 * n - 1) % 3 == 0
                             and ((2 * n - 1) // 3) % 2 == 1 else [])
     if any(v <= 0 for v in nbrs):

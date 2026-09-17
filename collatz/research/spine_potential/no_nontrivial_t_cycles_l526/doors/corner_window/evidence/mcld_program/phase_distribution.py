@@ -16,7 +16,7 @@ measured and the two agreeing on uniformity is itself information).
 
 Delta has ~3.3e20 bits and is never formed: every quantity is computed by
 modular exponentiation, so every number handled here is a few hundred bits.
-The 3-free conductor lcm needs no factorisation -- math.lcm and 3-removal
+The 3-free conductor lcm needs no factorization -- math.lcm and 3-removal
 suffice -- so this measurement is independent of the exact battery's
 Pollard-rho path.
 

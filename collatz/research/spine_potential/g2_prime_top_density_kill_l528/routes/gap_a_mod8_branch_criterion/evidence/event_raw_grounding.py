@@ -342,7 +342,7 @@ def main() -> int:
     out["general_multistep_words"] = len(gwords)
     out["general_multistep_brute_forced"] = gchecked
 
-    # B=1 specialisation of the general formulas
+    # B=1 specialization of the general formulas
     for h in (1, 2, 3, 4):
         want(general_tau(1, h, 1) == tau_of(h), f"general/B1 tau mismatch at h={h}")
 

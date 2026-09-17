@@ -30,7 +30,7 @@ crossed-product C*-algebra carrying both expansions with the cocycle
 as genuine cohomology -- is not excluded by this claim.
 
 What is known: only equivalences and reformulations, no leverage -- no candidate
-object with a rigidity mechanism, and no non-abelian analogue of the x2-x3
+object with a rigidity mechanism, and no non-abelian analog of the x2-x3
 dichotomies at the needed strength. The honest assessment is far-fetched, not
 impossible. The door wakes if a noncommutative home is exhibited in which the
 cocycle survives with a rigidity theorem whose conclusion is pointwise on a

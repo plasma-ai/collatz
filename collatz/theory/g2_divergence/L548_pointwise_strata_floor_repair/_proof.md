@@ -291,7 +291,7 @@ Since \(x_n+1>x_n\), substituting (23) into (22), using
 \[
  A=A_q+\alpha k+A_u,\qquad n=|q|+\Lambda,
 \]
-and cancelling \(A_u+1\) yields
+and canceling \(A_u+1\) yields
 \[
  A_q+\alpha k
  \le\log_2x_0+(\log_23)|q|+\log_2v+\epsilon_w+r_k,                 \tag{24}

@@ -924,7 +924,7 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
    conjugacy alone cannot prove this because \(\mathbb Z_{\ge0}\) is Haar-null
    in \(\mathbb Z_2\).
 
-Primary or catalogued source locations used for this survey include
+Primary or cataloged source locations used for this survey include
 library/bernstein_1994_noniterative_2adic/bernstein_1994_noniterative_2adic.pdf,
 library/bernstein_lagarias_1996_conjugacy_map/bernstein_lagarias_1996_conjugacy_map.pdf,
 library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf,

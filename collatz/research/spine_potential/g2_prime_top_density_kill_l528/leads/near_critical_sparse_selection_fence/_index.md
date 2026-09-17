@@ -267,7 +267,7 @@ one letter that carries both at once.
 
 The band lemma above proves `sum_i 2^{-R_i} = infinity` for every `n` on the
 sub-family `G_n ≡ 0`, `Δ_0 ≥ 7`. The imported reciprocal-sum theorem, composed
-with the exact anchor factorisation and L379's factor bracket on
+with the exact anchor factorization and L379's factor bracket on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]],
 forces `sum_i 2^{-R_i} < infinity` on every divergent positive orbit.
 Therefore, conditional on that sub-family's tier-0 candidate proof, no
@@ -319,8 +319,8 @@ rephrasing of the consecutive-tail error.
 
 No member is asserted to satisfy THEOREM U, to be an infinite positive orbit, or
 to disprove L528, L527, or the conjecture. Finite depth/gap prefixes have the
-ordinary parity-cylinder realisations already recorded on the face-freeze route;
-finite realisability supplies no infinite orbit. The band lemma is proved for
+ordinary parity-cylinder realizations already recorded on the face-freeze route;
+finite realizability supplies no infinite orbit. The band lemma is proved for
 every `n` on the sub-family `G_n ≡ 0` with `Δ_0 ≥ 7`, which carries all four
 conclusions; on the two-letter family the band is verified finitely only, and
 no statement over all `n` is asserted there. Both are replayed by the drivers. This page fences

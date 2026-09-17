@@ -120,7 +120,7 @@ a_0 ∏(X − α_i) ∈ Z[X].
 under the finite places of S, every triple not S-equivalent to a triple in
 (O_K \ {0})³ of height at most exp{(C_1 s)^{C_2 s} P^{d+1}} has at most
 s + 1 solutions, C_1 and C_2 explicitly computed numbers depending only on d
-and |D_K|; the method is Baker's and its p-adic analogue, and the exceptional
+and |D_K|; the method is Baker's and its p-adic analog, and the exceptional
 classes are "at least in principle, effectively determinable".
 [[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/theorem_3|Theorem 3]]
 (page 463): if β_1 x' + β_2 y' = β_3 has at least s + 2 solutions in
@@ -137,7 +137,7 @@ example]] (page 476): for K = Q and every sufficiently large s there are a set
 S of cardinality s and infinitely many pairwise S-inequivalent
 (n + 1)-tuples for which (7) has at least exp((4 + o(1))(s/log s)^{1/2})
 non-degenerate solutions, so the constants two and s + 1 of Theorems 1–2
-have no analogue in more than two unknowns; and it cites the Evertse–Győry
+have no analog in more than two unknowns; and it cites the Evertse–Győry
 bound of 2^{(n+1)!} subspaces, held on
 [[library/evertse_gyory_1988_weighted_unit_equations/_index|the Evertse–Győry
 card]], whose Theorem 4 generalizes Theorem 1 here. §1 (pages 464–466)

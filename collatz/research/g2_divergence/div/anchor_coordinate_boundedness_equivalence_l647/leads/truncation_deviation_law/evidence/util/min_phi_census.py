@@ -81,7 +81,7 @@ if a.asset:
     print(f'PASS adopted minima reproduced exactly through j={J}')
 assert all(r['le_1024']==0 for r in rows[4:]), rows[4:]
 print(f'PASS no Phi<=1024 codes for every j=5..{J}')
-# The 3x-1 mutation on (2,1)^j has residue +5 and analogue 5*(8/9)^j.
+# The 3x-1 mutation on (2,1)^j has residue +5 and analog 5*(8/9)^j.
 for j in range(1,J+1):
     y0,R0,D0,N0,code0=mins[j][0]
     assert code0==0 and (D0,N0)==(2*j,3*j)

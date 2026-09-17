@@ -179,7 +179,7 @@ those rows are tier 0 and cannot be proof edges; the classical contact is the
 Bernstein–Lagarias 2-adic conjugacy plus the characterization of `Z_{≥0} ⊂ Z_2`
 as the terminating expansions. What is new is the **identification**: the G1
 tape lane is the fourth inhabitant of this coordinate system. By the math
-layer's own labelling law this is an **equivalent formulation, not a
+layer's own labeling law this is an **equivalent formulation, not a
 reduction** — the target is not more tractable than TIF\*, it is TIF\* in these
 coordinates — and the page's standing reading is unchanged: the normal form is a
 coordinate system, not an instrument. Runnable check for this section (three
@@ -372,7 +372,7 @@ driver; the external diagonal subclass is context, not a premise. None of
 those coordinates proves the adaptive statement: on the actual greedy path,
 an anchored-floor theorem is equivalent to unboundedness of the induced
 2-adic seed residues, hence equivalent to the original corner kill. The
-remaining centre gate is **pointwise nonavoidance for that adaptive path**,
+remaining center gate is **pointwise nonavoidance for that adaptive path**,
 not another coordinate change and not a categorical entropy argument.
 
 **Status of the missing object (cross-reference, tier 0).** The band-to-digit

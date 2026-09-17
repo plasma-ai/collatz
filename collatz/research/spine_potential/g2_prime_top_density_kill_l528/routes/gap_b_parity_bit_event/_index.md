@@ -136,7 +136,7 @@ Two corollaries:
   `v_2(b_i^2 - 1)` is 3 or 4. A pure-depth-2 all-odd run is caged at capital
   `<= 3` off its rides.
 
-Every decided clause specialises to a row of M1's filed mod-16 census and is
+Every decided clause specializes to a row of M1's filed mod-16 census and is
 **uniform in the funded rail's capital** (the census truncates at mod 16 and
 lumps every `phi >= 4` into one cell).  The zero-constant ride laws give the
 exact *funded-rail* successor valuation (`phi' = phi-3` on the plus ride and
@@ -261,7 +261,7 @@ in tension with the banked R3 theorem.
 
 (T3) says why this family is not an accident of the ledger coordinate: it sits
 at `phi == 1` with twin capital exactly 3 (or exactly 2) at every index --
-**inside (E3)'s undecided cell and its capital-3 neighbour**, where every
+**inside (E3)'s undecided cell and its capital-3 neighbor**, where every
 decided clause is vacuous or permissive. Consequently:
 
 > **Brick (prose judgment).** No GAP B argument whose only dynamical input is a
@@ -1876,7 +1876,7 @@ genuine `T`-orbits of every named witness are finite (`-6 → -3 → -4 → -2 �
 cycling), so each is a concrete affine pseudo-ghost of exactly the kind L34
 predicts.
 
-### (T15-REACH) The barrier persists in every neighbourhood above the critical density — theorem
+### (T15-REACH) The barrier persists in every neighborhood above the critical density — theorem
 
 Notation as above, shifted: `u = y - 5`, so `A(u) = (9/8)u` and
 `B(u) = (3/4)u - 3/2` (exact block identities `A = g₀g₁g₁`, `B = g₀g₁` in `y`,
@@ -2055,7 +2055,7 @@ spaced `2/B` apart in `y`-space, so the union over `B` is dense in
   enters at a named site. But carrying the `+1` is not enough — the missing
   datum is parity/integrality, not the additive constant.
 - **Ghost (L34):** the barrier is the ghost made concrete inside this
-  route's class, in every neighbourhood above the critical density:
+  route's class, in every neighborhood above the critical density:
   prescribed threshold words with accumulating bounded pseudo-orbits whose
   `Φ_R` is arithmetically arbitrary; every even-over-odd start is already a
   first-bit parity mismatch (the prescribed word begins with `1`), and the
@@ -2317,7 +2317,7 @@ without bound as \(M\to\infty\).
 
 #### Critical-shell witnesses
 
-Both behaviours occur when \(K_j/j\to p_*\).  The following are explicit
+Both behaviors occur when \(K_j/j\to p_*\).  The following are explicit
 valid depth words.
 
 *Divergent witness.*  Put \(K_j=\lfloor p_*j\rfloor\) and
@@ -2833,7 +2833,7 @@ the twin realizes density 1 on the same class, so the kill must spend
   GAP B and, with M2 and (E'), refutes positive realization on the residual
   class.
 - **Reduction.** Not yet a reduction: (T1) is an exact accounting
-  reformulation. (T3) *is* a reduction of the search space -- it localises the
+  reformulation. (T3) *is* a reduction of the search space -- it localizes the
   open bit to one named cell -- but (T4) shows that cell is precisely where the
   coordinate goes blind. It never reduces the problem to a finite automaton or
   a periodic core.

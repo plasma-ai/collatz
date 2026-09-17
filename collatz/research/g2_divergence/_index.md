@@ -113,7 +113,7 @@ order imports, termination certificates) and the inventory (no-go
 results, congruence covers).
 
 [[research/g2_divergence/coset_segment_dichotomy_l561/_index|coset_segment_dichotomy_l561/]]: Observations around L561's cube coset 2^{-1}<8> modulo 3^n, whose
-full-period minimum is the constant 4: the mod-9 localisation is an
+full-period minimum is the constant 4: the mod-9 localization is an
 equality, so a full period's value set is conductor-free and the open
 proper-segment question is where the inverse-cube orbit visits its
 small values, not which values occur; Konyagin-Shparlinski

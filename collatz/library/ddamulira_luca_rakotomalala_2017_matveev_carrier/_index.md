@@ -40,7 +40,7 @@ reads "11 pages"). The arXiv record gives the journal reference
 which Crossref resolves to Proceedings – Mathematical Sciences (Indian
 Academy of Sciences) **127** (2017), no. 3, 411–421, published online 10 May
 2017; the version of record was not inspected. The arXiv text thanks the
-referee and J. J. Bravo in its acknowledgements.
+referee and J. J. Bravo in its acknowledgments.
 
 The inspected copy is the arXiv v1 PDF (`https://arxiv.org/pdf/1707.07229v1`).
 Held as
@@ -79,7 +79,7 @@ n − 4 < c_1 m and n − 1 > c_1(m − 1) with c_1 = log 2/log α; a computer
 search settles n ≤ 400; for n ≥ 400 Theorem 2 is applied with l = 3,
 (η_1, η_2, η_3) = (√5, α, 2), (d_1, d_2, d_3) = (−1, n, −m), L = Q(√5),
 d_L = 2 and A_1 = log 5, A_2 = log α, A_3 = 2 log 2 — non-integral choices,
-so the paper's own application does not honour the "positive integers"
+so the paper's own application does not honor the "positive integers"
 wording — yielding min{(n − n_1) log α, (m − m_1) log 2} < 1.2 × 10^{12}
 (1 + log n); two cases follow, each closed by a Baker–Davenport reduction
 after Dujella and Pethő and by Legendre's criterion, forcing n < 400. The

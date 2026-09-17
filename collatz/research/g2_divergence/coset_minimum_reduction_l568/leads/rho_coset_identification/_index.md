@@ -117,7 +117,7 @@ closed form. Fix the lower mechanical word
 `ρ(x) = Σ_i 3^{|x|−1−i} 2^{h_i}` (the Böhm–Sontacchi numerator,
 `h_i` the prefix heights), `D(x) = 2^{E(x)} − 3^{|x|}`, and
 `W(x,y) = ρ(x)D(y) − ρ(y)D(x)`. Call cells `(A_u,K_u)`, `(A_v,K_v)`
-unimodular when `A_u K_v − A_v K_u = −1` (Stern–Brocot neighbours),
+unimodular when `A_u K_v − A_v K_u = −1` (Stern–Brocot neighbors),
 with mediant `m = (A_u+A_v, K_u+K_v)`.
 
 > **(UW)** For every unimodular pair, `W(w_u, w_v) = 2^x 3^b` —
@@ -161,7 +161,7 @@ j = 2..7); the mechanical words at the same cells are proper
 rotations, `ρ` is not rotation-invariant, and at `(19,12)` vs
 `(8,5)` the mechanical `W = +2^7 3^{11}`. (UW) is the
 rotation-canonical form that holds at every unimodular pair; N5 is
-its standard-word, consecutive-convergent specialisation.
+its standard-word, consecutive-convergent specialization.
 
 **Single-step only, permanently.** A multi-step version would need
 `S_a(u) = Σ_{t<a} 3^{(a−1−t)|u|}2^{tE(u)}` to be `{2,3}`-smooth,

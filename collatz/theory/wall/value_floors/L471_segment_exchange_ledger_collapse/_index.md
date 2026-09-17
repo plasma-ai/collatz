@@ -210,7 +210,7 @@ pure-chain convergent-side anchor close the suite.
 - [x] The hunt space above the cap-2 ledger is closed; the surviving question is
   [[research/wall/value_floors/mean_lag_floor_l312/doors/integral_upper_wall/_index|integral_upper_wall]]
   on L312.
-- [ ] The cap-3 exchange analogue:
+- [ ] The cap-3 exchange analog:
   [[research/wall/value_floors/segment_exchange_ledger_collapse_l471/doors/deeper_cap_exchange/_index|deeper_cap_exchange]]
   (dormant; waits on the cap-3 clause inventory beyond the ramp, and nothing
   downstream consumes the closure).

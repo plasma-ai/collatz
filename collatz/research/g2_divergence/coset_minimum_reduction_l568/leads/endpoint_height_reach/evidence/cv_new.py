@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 137.2 -- NEW WORK: the all-endpoint generalisation of C1.
+"""CONVERGE 137.2 -- NEW WORK: the all-endpoint generalization of C1.
 
 The attack's C1 classifies reads at the LOWEST endpoint h = v2(R) only.  This
 script states and tests the general-endpoint classification, of which C1 is the

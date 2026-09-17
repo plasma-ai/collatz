@@ -8,7 +8,7 @@ N1  the zero-carry closed form of the segment defect
     identity 3^{o(v)} = K(v) + 2^{|v|} - K0(v), and the POSITIVE-TERM form of
     the hit recurrence   2^{h+L'} H' = 3^{L+b} H + K0(v).
 
-N2  totalisation of the transfer law over the FULL pd stream: for two forced
+N2  totalization of the transfer law over the FULL pd stream: for two forced
     windows with t <= t' <= t+L (nested / overlapping), the segment is 1^s,
     so delta = 0 and the centre is unchanged.  For arbitrary chosen forced
     lengths the hit law is 2^(s+L') H' = 3^s 2^L H; H'=3^s H is exactly the
@@ -270,7 +270,7 @@ def check_orbits(seed_max: int) -> dict[str, int]:
                     fail("N2/nested-segment-all-ones", f"seed={seed} {a}->{bb}")
                 if 3 ** sum(seg) - K(seg) - (1 << s) != 0:
                     fail("N2/nested-delta-zero", f"seed={seed} {a}->{bb}")
-                # centres coincide exactly (cross-multiplied)
+                # centers coincide exactly (cross-multiplied)
                 lhs = -(carry[bb] + (1 << bb)) + (carry[a] + (1 << a)) * 3 ** (
                     odd[bb] - odd[a]
                 )

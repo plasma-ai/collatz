@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact checks for Q2 adaptive-modulus factorisation and saturation.
+"""Exact checks for Q2 adaptive-modulus factorization and saturation.
 
 Usage:
     python3 q2_adaptive_dichotomy.py [OUTPUT_JSON]

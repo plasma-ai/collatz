@@ -42,7 +42,7 @@ machine-certified computation); Corollaries RC2–RC4 are consequences of
 tier-0 candidate inputs (`Z ⊊ Z′ ⊊ V`, THEOREM W(b), CG′) and are never
 stronger than their weakest input; the `E_T` measurements are **computational
 evidence** at their stated ranges; the inventory reading is **prose judgment**,
-labelled where it appears. No tier is asserted; nothing here has been through
+labeled where it appears. No tier is asserted; nothing here has been through
 an independent pass.
 
 Conventions: `d ∈ {2,3}^ℕ` is a steady-drift depth word;
@@ -119,7 +119,7 @@ literally in the drivers).
 **The two-sided form is an identity with the one-sided form** — not a
 coupling of a future 2-adic window to a past 3-adic window, and not a second
 mechanism. With a two-sided repeat of past length `K` and future length `L`
-at centres `s < t`, and `P = Σ_{i=t−K}^{t−1}d_i`,
+at centers `s < t`, and `P = Σ_{i=t−K}^{t−1}d_i`,
 
 ```
 ρ_t − ρ_{t−K} = P·log₂3 − P − K
@@ -155,7 +155,7 @@ mutation control firing whenever `K > 0` (`evidence/resolve_check.py`).
 `0 ≤ i < (3L − C_n)/δ` is therefore distinct. ∎
 
 This finite form is the one depth-coordinate statement the parity route does
-not carry as stated: the analogue, in the germ's own coordinates, of the
+not carry as stated: the analog, in the germ's own coordinates, of the
 finite floor criterion on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]].
 
@@ -411,7 +411,7 @@ wall-SEVEN placement.
 the exhibited collision's exact score is slack in PB3's constants; whether the
 sup `E(d*)` is attained at `(208,240,60)` is evidence (the argmax freezes over
 a `3000`-position scan), not proof. The exact recurrence threshold for the
-general unit-gap `{2,3}` class — the analogue of PB2's `2c/7` slope — is open
+general unit-gap `{2,3}` class — the analog of PB2's `2c/7` slope — is open
 (PB2 quantifies the pair-balanced stratum only). Whether `d*` has a realizer is
 settled off this page: off-face says nothing here — Theorem CF is silent —
 but
@@ -489,7 +489,7 @@ section 2); the context constructions are not needed for the conclusion, only
 to make the exclusion *effective* at a stated scale, which is what this
 constant provides.
 
-## 6. Effect on the instrument inventory (prose judgment, labelled)
+## 6. Effect on the instrument inventory (prose judgment, labeled)
 
 1. The
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]

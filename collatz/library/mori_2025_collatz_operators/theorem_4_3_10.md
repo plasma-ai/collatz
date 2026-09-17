@@ -55,7 +55,7 @@ equivalent:
 on the page image of page 16 of arXiv v2, the setting on the text layer of pages
 13–14; same labels and wording in the v1 text layer. The print derives it "from
 Theorem 4.3.9 and Corollary 4.3.7": Corollary 4.3.7 (page 15) is the
-sufficiency, via Theorem 4.3.6 and Lemma 4.3.5 (the analogue of
+sufficiency, via Theorem 4.3.6 and Lemma 4.3.5 (the analog of
 [[library/mori_2025_collatz_operators/lemma_4_2_2|Lemma 4.2.2]] for the orbit
 equivalence by P); Theorem 4.3.9 (page 16) is the necessity, whose proof "is the
 same as Theorem 4.2.6" given Lemma 4.3.8 (page 16), which assumes the conjecture

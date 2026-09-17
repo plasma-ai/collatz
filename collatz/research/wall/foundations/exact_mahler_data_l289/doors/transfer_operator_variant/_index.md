@@ -35,7 +35,7 @@ placement follows the branch structure of C). The identical machinery
 applies: expand each summand through the binomial transforms of the
 claim's (4d) (the substitution y -> 2y through the binom(2y, m)
 transform; the substitution y -> (y-1)/3 through the inverse-branch
-analogue), producing an explicit integer-matrix action on Mahler
+analog), producing an explicit integer-matrix action on Mahler
 coefficients with its own band and column structure.
 
 **Why dormant.** No downstream consumer exists: the level-blindness

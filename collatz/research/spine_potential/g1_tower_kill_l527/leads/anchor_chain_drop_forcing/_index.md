@@ -120,7 +120,7 @@ Fully audited witnesses
 (two distinct orbit configurations, several seeds each).
 
 **Consequence for §1: N1 is non-vacuous and strictly stronger than
-DL-6.** The class §1 finitises is demonstrably larger than the cascade
+DL-6.** The class §1 finitizes is demonstrably larger than the cascade
 class. And §1's recursion is exercised on that class: on every
 strictly-deeper witness, DL-1 (`3D ≥ 5h−2`), DL-4 in exact integer power
 form, the FLOOR bridge as a strict rational inequality, and §1's

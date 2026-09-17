@@ -74,7 +74,7 @@ authors' correction") follows it; Lemma 5.5, Theorem 5.6, Theorem 5.7, Corollary
 5.8 and Remark 5.9 become Lemma 5.6, Theorems 5.7–5.8, Corollary 5.9 and Remark
 5.10; and v3 adds a Section 6 on implications. Neither file prints a usage
 notice. Appendix A names the Lean 4 repository
-(`github.com/rwst/Superlinear-Complexity`), and the acknowledgements state that
+(`github.com/rwst/Superlinear-Complexity`), and the acknowledgments state that
 an AI coding assistant was used for the formalization under the author's
 direction; the repository was not inspected.
 

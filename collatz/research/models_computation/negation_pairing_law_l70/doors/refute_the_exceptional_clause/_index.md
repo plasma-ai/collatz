@@ -5,7 +5,7 @@ desc: |
   is the one place an independent attack ever drew blood in this
   claim family -- a prose clause asserting s = 0 as the UNIQUE fixed
   class of neg_l fell (neg_l fixes {0, 2^(l-1)} at every level); the
-  repair survived a full fresh attack program. The catalogued
+  repair survived a full fresh attack program. The cataloged
   surface: clause-level readings, one-point facts, bracket collapse,
   circularity, independent re-implementation.
 tags: []

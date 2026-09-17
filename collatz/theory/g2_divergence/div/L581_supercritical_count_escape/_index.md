@@ -122,7 +122,7 @@ constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
   A(N) = 3^{-{N beta}} < 1 for every N >= 1, so the all-time inventory
   has no positive record) while the evidence computed a shifted phase
   not named on the card; the evidence advertised exact arithmetic but
-  decided its B3 growth predicate on floats and labelled a finite
+  decided its B3 growth predicate on floats and labeled a finite
   4096-letter computation unbounded; the proof's S(N) > nu(N)/3 failed
   on the empty sum; and the corollary consumes batch-mate L584, whose
   lot-2 verdict was refuted-as-stated. Repaired in place — the

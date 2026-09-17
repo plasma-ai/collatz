@@ -108,7 +108,7 @@ Canonical modes (each: verdict, and where I looked):
 Named patterns:
 
 - **Model-class transport instead of entailment** — n/a in form; the
-  nearest analogue (the F-d "new mechanism, not a re-arming" claim) was
+  nearest analog (the F-d "new mechanism, not a re-arming" claim) was
   checked for entailment: the chain ledger spends window COMPOSITION,
   which the fixed-template LP never exposed; the mechanisms are genuinely
   distinct. No transport error.

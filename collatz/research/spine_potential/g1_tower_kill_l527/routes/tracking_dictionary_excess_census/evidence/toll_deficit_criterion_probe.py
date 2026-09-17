@@ -254,7 +254,7 @@ def main() -> int:
     saturation_floor(report["w_R"], 995, 1000)
     saturation_floor(report["ATS0"], 999, 1000)
     saturation_floor(report["ATS2"], 999, 1000)
-    # the disclosed verdict-string behaviour, pinned so it cannot silently
+    # the disclosed verdict-string behavior, pinned so it cannot silently
     # change out from under the filed disclosure
     assert report["ATS0"]["subcritical_pairs"] == 3
     assert report["ATS0"]["verdict"].startswith("does NOT fire")

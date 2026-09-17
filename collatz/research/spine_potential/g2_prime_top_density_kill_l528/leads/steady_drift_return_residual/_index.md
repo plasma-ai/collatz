@@ -46,7 +46,7 @@ promoted by its author.
 
 **Dependency disclosure, stated at the standing actually consumed.** The
 Φ-equivalence consumes L647's storage identity A1
-(`Φ_j = n_min(j) + Γ_j`) and nesting mechanisms (a)/(b) — labelled tier-0
+(`Φ_j = n_min(j) + Γ_j`) and nesting mechanisms (a)/(b) — labeled tier-0
 candidate **inside that row's own hypotheses bank** — at that standing,
 never at the row's ledger tier; the realizer-side implication also uses
 L647's finite-bank/B1 side at its recorded tier-0 standing. The kill half
@@ -732,14 +732,14 @@ constancy — thereby reconstructing the Archimedean seed itself. On the
 integer under the identical eventual-constancy criterion, and their
 increments are the cylinder lifts (P5.8). The still-missing criterion is
 therefore not a third completion: it must prove a pointwise mismatch or
-non-stabilisation between the future-reading 2-adic cylinder tower and
+non-stabilization between the future-reading 2-adic cylinder tower and
 the same bounded seed reconstructed from retained odd/prefix history.
 This settles the observable-class dichotomy, not P5; nothing here forces
-the required non-stabilisation.
+the required non-stabilization.
 
 *Sign, ghost and creature audit (decoder and sixth wall together).* The
 `+1` is spent in `B`, hence in the image coset, the decoder, and the
-cylinder class; the factorisation and the saturation wall remain valid
+cylinder class; the factorization and the saturation wall remain valid
 with altered minus-lane constants — they constrain readers rather than kill
 orbits. The deposit-free ghost survives finite fibers, as it must. No
 periodicity or cycle premise is used, so the creature is untouched.
@@ -911,23 +911,23 @@ history strong enough to force their mismatch.
 **Sign and wall scope.** The `+1` enters the unrolled ledger as each
 deposit `2^{p_i}`, and those deposits determine both the cylinder
 residue and the packet `H_j = τ_j`. On the minus lane the constants and
-fixed points change, so no plus-lane non-stabilisation transports. The
+fixed points change, so no plus-lane non-stabilization transports. The
 deposit-free ghost has a formal germ but no literal plus deposit packets
 tied to a diagonal positive seed. No periodic argument is used; periodic
 codes remain separately covered by L260 (tier 2).
 
 **Honesty fence.** The weld is an exact identification and obstruction
-statement. It proves neither pointwise packet non-stabilisation, P5, nor
+statement. It proves neither pointwise packet non-stabilization, P5, nor
 L528.
 
 **Evidence.** `q3_weld_check.py` (stdlib, exact integers and fractions,
 output path as an argument): independently constructs the original-seed
 cylinders, checks `τ = H` against the closed packet formula (8,190
 packets), checks the finite block partition and the Lemma E0
-factorisation on literal integer prefixes (3,066 factors) and the
+factorization on literal integer prefixes (3,066 factors) and the
 depth-two run endpoint (50,000 endpoints); three sign/endpoint mutations
 must fail. Its finite scope does not check the infinite equivalence or
-the open non-stabilisation statement. `independent_bruteforce.py`
+the open non-stabilization statement. `independent_bruteforce.py`
 (stdlib, output path as an argument): a small-domain brute audit
 independent of the closed-form constructions — literal schedules and
 full residue scans, 346,200 literal seeds and 14,940 odd-map points
@@ -1442,7 +1442,7 @@ contains three consecutive depth-2 blocks; rung (ii) is not met.
 of U2's peel or of the IFS certificate.
 
 **Honesty fence.** THEOREM QP kills one countable pair-balanced class. It
-proves neither packet non-stabilisation for every germ, P5, nor L528, and it
+proves neither packet non-stabilization for every germ, P5, nor L528, and it
 does not meet rung (ii). Its standing is tier 0 throughout.
 
 **Evidence.** `pb4_tschakaloff_verdict.py` (stdlib, exact integers and

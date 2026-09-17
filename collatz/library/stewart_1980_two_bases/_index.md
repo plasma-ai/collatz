@@ -64,7 +64,7 @@ with C > 0 effectively computable in terms of a and b only. The same page
 notes that Senge–Straus follows at alpha = beta = 0, since each digit sum
 is at least the number of nonzero digits, and that for log a / log b
 rational the count L_{0,a,0,b}(n) equals 2 infinitely often. Theorem 2
-(same page) is the analogue for the digits of a linear recurrence with a
+(same page) is the analog for the digits of a linear recurrence with a
 dominant root; the corpus does not consume it. Theorem 1 is the reference
 two-base digit-rigidity theorem, effective but doubly logarithmic in the
 value scale.

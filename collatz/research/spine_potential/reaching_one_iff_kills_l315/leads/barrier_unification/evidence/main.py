@@ -110,7 +110,7 @@ QUOTED_ROWS = (
 
 
 def split_row(line: str) -> list[str]:
-    """Split a ledger table row, honouring the backslash-escaped literal pipes."""
+    """Split a ledger table row, honoring the backslash-escaped literal pipes."""
 
     cells: list[str] = []
     current: list[str] = []

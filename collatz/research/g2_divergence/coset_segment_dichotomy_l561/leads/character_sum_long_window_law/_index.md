@@ -40,7 +40,7 @@ explicit power of the order, and a nontrivial windowed bound forces
 equidistribution of the value multiset \(\{M_n(k):k\in W\}\) across the
 available residues — which
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|the
-full-fibre lead]] pins as exactly the classes \(4,5\bmod9\) below the
+full-fiber lead]] pins as exactly the classes \(4,5\bmod9\) below the
 conductor, before asking for precisely a positional statement for this orbit.
 Equidistribution above the crossover length forces the windowed minimum down
 to the discrepancy scale — small, not floor-supporting — so no
@@ -67,7 +67,7 @@ programs at once — navigation only: the gate's conductors are the S-units
 is asserted, matching L548's own fence.
 
 **What it rests on.** L561 clauses (a)-(b) — the full order of \(2\) modulo
-every 3-power and the mod-9 localisation — on the corpus side; the tract,
+every 3-power and the mod-9 localization — on the corpus side; the tract,
 cited above in full, on the literature side.  The tract is not on the shelf:
 the nearest held material,
 [[library/number_theory_exponential_sums|the exponential-sums shelf]],
@@ -91,6 +91,6 @@ prime-power reduction at maximal order — and state the crossover window
 length explicitly against the wall-relevant window scale, the scope-fence
 seam window-zone localization names as its load-bearing unknown.  Crossover
 below that scale: this promotes to a route, the long-window half of the
-positional statement the full-fibre lead asks for.  Crossover above it: the
+positional statement the full-fiber lead asks for.  Crossover above it: the
 lead is inert on the windows that matter — an outcome worth recording in its
 own right, as the L545 pricing made explicit at these conductors.

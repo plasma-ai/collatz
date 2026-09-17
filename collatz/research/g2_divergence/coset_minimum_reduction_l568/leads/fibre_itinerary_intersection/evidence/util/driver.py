@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact driver for the fibre-itinerary identity chain at the four
+"""Exact driver for the fiber-itinerary identity chain at the four
 enumerable decided rows.  For each row it computes, by independent
 implementations, (i) the parity-itinerary counts V_1, V_2 (canonical
 representatives, inverse-doubling reading via modular powers), (ii) the

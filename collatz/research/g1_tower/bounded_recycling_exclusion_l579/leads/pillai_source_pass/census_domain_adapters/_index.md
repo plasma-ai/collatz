@@ -233,8 +233,8 @@ same row; these counts describe test cases, not distinct solutions.
 
 | Family | Cases | Fixed inputs and checked distinction |
 | --- | --- | --- |
-| Coordinate catalogue | 576 | All $a$ in `0..5 × 0..3 × 0..2 × 0..1 × 0..1 × 0..1`, with $b=0$; repeated-multiplication construction versus factorization and power construction. |
-| Positive value grid | 1600 | Every `(x,y)` in `1..40 × 1..40`; compare admission with the independently constructed coordinate catalogue, including coprime signed round trips beyond binary exponents. |
+| Coordinate catalog | 576 | All $a$ in `0..5 × 0..3 × 0..2 × 0..1 × 0..1 × 0..1`, with $b=0$; repeated-multiplication construction versus factorization and power construction. |
+| Positive value grid | 1600 | Every `(x,y)` in `1..40 × 1..40`; compare admission with the independently constructed coordinate catalog, including coprime signed round trips beyond binary exponents. |
 | Binary coordinate pairs | 4096 | Every $(a,b)$ in $\{0,1\}^6\times\{0,1\}^6$; direct versus coordinate hypotheses, product-exponent size, and reversible signed coordinates when coprime. |
 | Role grid | 1920 | Three ordered prime roles; `x0,x1,u` each `0..3`; `w` in `{-3,-1,0,1,3}`; both equation signs. |
 | Derived multipliers | 150 | Three roles, `x0,x1` each `0..4`, both signs; strip powers of $p$ from the signed numerator to construct $u,w$, retaining the three zero differences as rejected controls. |
@@ -243,7 +243,7 @@ same row; these counts describe test cases, not distinct solutions.
 | Small-$u$ box endpoints | 24 | Each role and exponent at and one above its small-$u$ bound, tested at both $u=2$ and $u=3$. |
 | JSON controls | 4 | Duplicate keys, malformed JSON, transport byte cap, and one valid row through the parser. |
 
-The catalogue contains every six-prime integer at most 40: the first omitted
+The catalog contains every six-prime integer at most 40: the first omitted
 single-prime powers are $2^6,3^4,5^3,7^2,11^2,13^2$, each greater than 40.
 Thus the value grid's membership comparison does not reuse the division-based
 membership predicate. In the pair routes, gcd versus disjoint supports and

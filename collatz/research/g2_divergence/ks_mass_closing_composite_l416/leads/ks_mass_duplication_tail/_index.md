@@ -62,7 +62,7 @@ uniform legs:
 
 1. map every counted level-\(j\) beyond-\(\Theta\) tube to a state of an
    augmented difference-inequality recurrence at a height cutoff \(X_j\), with
-   a bounded fibre independent of \(j\);
+   a bounded fiber independent of \(j\);
 2. compare the recurrence's height normalization with Haar tube mass
    \(2^{-j}\), without assuming that residue cylinders have comparable least
    positive representatives; and
@@ -76,7 +76,7 @@ Neither an injection nor a bounded-multiplicity comparison is recorded here.
 Accordingly, “run the existing inequalities and obtain
 \(2^{0.96j}\)” is not yet a well-posed bounded probe.  The first executable
 increment is to write the augmented state recurrence and prove the
-bounded-fibre/normalization lemma; only then can a finite linear-program
+bounded-fiber/normalization lemma; only then can a finite linear-program
 certificate test a sub-duplication exponent.  A finite table of levels without
 the inductive propagation leg would be calibration, not the advertised tail
 bound.  No such probe has been run.
@@ -100,7 +100,7 @@ To obtain #P_j<=2^(theta j), the bridge must prove the level-uniform lower
 bound m_j>=w(root)(lambda/2^theta)^j.  This is the nonvacuous clause; without
 it the resolvent construction above manufactures a weight for free.
 
-A per-root fibre version cannot replace the tube statement.  Realizability of
+A per-root fiber version cannot replace the tube statement.  Realizability of
 word u over root x is one congruence modulo 3^a(u), and double counting gives
 
     sum_(x mod 3^j) #fibre_words_j(x) = sum_(|u|=j) 3^(j-a(u)).
@@ -127,7 +127,7 @@ recorded on the one-object card is therefore the whole regularly-varying
 floor. Card cautions on the two imports: the "lower direction" of
 Theorem 1.5.6(i) is a consequence of the printed two-sided ratio bound
 (the case y = X fixed), not a printed clause; both theorems are stated
-for positive measurable functions of a real variable on a neighbourhood
+for positive measurable functions of a real variable on a neighborhood
 of infinity, and the passage to the integer weight w(x) = x^{-rho} L(x)
 (by interpolation, or by the book's sequence theory of Section 1.9, not
 held) is not stated here; and the corpus's DOI is the 2013 online
@@ -203,7 +203,7 @@ Its mechanism: the gated branch moves n between residue classes mod 3 while
 the height register is residue-blind, so a bounded mod-3-periodic factor is
 free in the RV register and pays real deficit in the branch bookkeeping. It
 is twin-blind -- the mirrored construction on (2x + 1)/3 at x == 1 (mod 3),
-with h relabelled by the transposition 1 <-> 2, carries the identical
+with h relabeled by the transposition 1 <-> 2, carries the identical
 certificate and the identical asymptotic worst case 1.7118463857...
 
 **Consequence: the whole content of this demand is the level-uniformity
@@ -272,7 +272,7 @@ k_u = #(children of u in P_{j+1}) and K_j = max over P_j of k_u, admissible
 since #P_j <= prod K_i always, that demands a uniform per-node bound where
 the target asks only for an aggregate count. So neither natural content
 class converts a count into the clause. Any surviving instrument is a
-non-uniform, non-indicator content, and its existence is now characterised
+non-uniform, non-indicator content, and its existence is now characterized
 exactly. For an ancestor-closed property family P on the tube tree, a
 content satisfying sub-duplication and the level-uniformity clause at
 exponent theta exists for some lambda > 0 iff it exists for every

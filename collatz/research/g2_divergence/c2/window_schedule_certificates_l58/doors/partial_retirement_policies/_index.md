@@ -53,7 +53,7 @@ constraints are linear in rho for a fixed weight vector c, so
 alternating (c, rho) optimization is the natural search, with exact
 rational certification of any incumbent by the existing verifier
 path (rationals clear to integers by homogeneity, Definition G1
-Remark (b)); (c) the full Krasikov-Lagarias analogue: joint
+Remark (b)); (c) the full Krasikov-Lagarias analog: joint
 nonlinear optimization of weights and schedule, certified after the
 fact by the exact rational test r^q >= Bhi^p.
 

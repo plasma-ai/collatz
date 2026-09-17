@@ -4,7 +4,7 @@ title: 'Signed Schreier geometry: the orbit/component correspondence'
 desc: |
   The section map s bijects G_T-orbits on Z with undirected
   T-components; corollaries: at least five G_T-orbits on Z with
-  equality iff Collatz plus the negative-side analogue, the explicit
+  equality iff Collatz plus the negative-side analog, the explicit
   five-word G_5 descent set, and the proved descent-depth bound
   d(n) <= 3 sigma_T(s(n)) + 1. Lead-language support for the
   signed_schreier_geometry entry; tier 0 by construction.

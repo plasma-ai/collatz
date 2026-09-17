@@ -88,7 +88,7 @@ def main() -> int:
     viol = {"A": 0, "B": 0, "C": 0, "D": 0}
     max_M = 0
     max_dprime_in_chain = 0
-    # closest approach of the draft display [B]: minimise
+    # closest approach of the draft display [B]: minimize
     # log2(RHS) - log2(LHS) proxy via Fraction ratio; store top rows
     closest_B = None  # (ratio_num, ratio_den, seed, M, dO, dEv, Q0)
     witness_max_M = None

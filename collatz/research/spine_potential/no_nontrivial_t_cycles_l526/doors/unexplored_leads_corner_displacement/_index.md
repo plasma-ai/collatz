@@ -195,7 +195,7 @@ pose.
   the WRONG residue -- the incidence phase is the tail target
   t_x(r) = 2^(A - n_r) x - 3^(k_r) x_(n_r) mod L'_r(x) (witnessed
   in the corner door's evidence); any instantiation re-poses at
-  t_x(r); (2) above r_2 a per-fibre estimate is a misidentified
+  t_x(r); (2) above r_2 a per-fiber estimate is a misidentified
   quantity (bar clause 1), so the one-sum framing survives only as
   an averaging input for the interval-avoidance count or in the
   r < r_2 fallback. Sign: the +1 through the realized target. Not
@@ -205,7 +205,7 @@ pose.
   [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/universal_crossing_collision|the
   collision page]]'s N9 names); demand: a uniform-in-odd-L bounded
   fiber constant with polynomial-in-L loss (a carry-chain
-  Magee-Oh-Winter analogue; Bourgain-Varju multi-scale as
+  Magee-Oh-Winter analog; Bourgain-Varju multi-scale as
   template); the corner scales make the demand generous (symbol
   budget / log2 L >= 3e17). Named published void it must fill
   (quotable): no published twist reads its modulus off the orbit
@@ -215,7 +215,7 @@ pose.
   L/M - 1 (>= 2^2.4e20 at r = K/2), so no estimate uniform in x
   can hold; the operator's lawful surface is the IMAGE structure
   of the tail-target map (bar clause 1) or the r < r_2 fallback
-  states, never a fibre gap. Re-aim before any probe. Sign: the
+  states, never a fiber gap. Re-aim before any probe. Sign: the
   realized modulus from x+1. Not probed.
 - **Uniform odd-modulus carry equidistribution (reformulation).**
   Mech: a single uniform odd-modulus fiber bound -- stronger than
@@ -272,8 +272,8 @@ pose.
   (N(U)); the assembly claims an estimate at both signs (licensed
   reduction mode -- an estimate, never exclusion). Decoupler and
   exceptional-prime legs not probed.
-- **The smooth fibre law and the escape cascade.** Mech: (a) an
-  exact DP (state = residue x ones-used) computes full fibre
+- **The smooth fiber law and the escape cascade.** Mech: (a) an
+  exact DP (state = residue x ones-used) computes full fiber
   vectors; recorded measurement: contraction 0.42-0.48
   bits/position UNIFORM across prime, smooth, Mersenne-collapsed,
   and prime-power moduli; signed targets Poisson-null at BOTH
@@ -282,7 +282,7 @@ pose.
   divisor-of-Delta artifact. (b) The component-budget escape
   cascade (Graham-Ringrose grammar): allocate the in-tree
   (4/3)-orbit escape per CRT component (Sum 32 b_i^2 <= s),
-  extending the two-sided fibre law ~3e7-fold in modulus bits
+  extending the two-sided fiber law ~3e7-fold in modulus bits
   exactly on the annealed-floor stratum; named toy verification:
   the cascade identity at L = 341*127. Standing: strong recorded
   evidence, not independently re-run. First test: re-run the DP

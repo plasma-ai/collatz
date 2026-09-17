@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/HARNESS_NOTES|HARNESS_NOTES]]: How to run the structurally disjoint reproduction
 (verify_lot2.py) — reverse radix decoding, homogeneous bit and
 pair matrices with direct fixed points, exact rational shortcut
-iteration — and the catalogue of inputs that make each leg fail,
+iteration — and the catalog of inputs that make each leg fail,
 from the bridge-constant mutation to the two-hop ternary
 non-nesting witness.
 

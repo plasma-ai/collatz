@@ -4,7 +4,7 @@ title: The moving-conductor LCM decay program
 desc: |
   Program page for route (ii)'s surviving obligation. The
   completion-side clause of universal_crossing_collision is false as
-  posed (an occupied fibre forces C >= L/M), and the corner's dense
+  posed (an occupied fiber forces C >= L/M), and the corner's dense
   regime has measure 2^-2.4e20. Wherever the exact per-prefix
   criterion holds, the carry map is injective mod the actual lcm, the
   completion count is 0/1, and the whole obligation is one
@@ -97,15 +97,15 @@ family).*
 The clause posed on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/universal_crossing_collision|universal_crossing_collision]]
 N5 is `max_t N_L(t) ≤ C·binom(a,k)/L` for odd 3-free `L`, with the
-second-moment analogue `Σ_t N_L(t)^2 ≤ C·M^2/L`. Both are false without a
+second-moment analog `Σ_t N_L(t)^2 ≤ C·M^2/L`. Both are false without a
 size hypothesis, for one reason:
 
     Σ_t N_L(t)^2 ≥ Σ_t N_L(t) = M   and   max_t N_L(t) ≥ 1,
 
-so at an occupied fibre either form forces `C ≥ L/M`. **`L ≤ CM` is a necessary
+so at an occupied fiber either form forces `C ≥ L/M`. **`L ≤ CM` is a necessary
 dense-range hypothesis, not a technical convenience.**
 
-The natural repair — hypothesising `ord_L(2) > a`, since N5 records the
+The natural repair — hypothesizing `ord_L(2) > a`, since N5 records the
 periodicity floor `≳ a/ord_L(2)` as the known obstruction — does not work. The
 integer carry map is injective on `V_{a,k}` (parity decoding: `S` is odd iff
 slot 0 is selected, its weight `3^{k−1}` being the only odd term; subtract and
@@ -114,7 +114,7 @@ halve to recurse), with
     S_min = 3^k − 2^k,      S_max = 2^{a−k}(3^k − 2^k).
 
 Hence for odd `B > a` and `L_B = 2^B − 1 > S_max − S_min`: `L_B` is odd,
-`L_B ≡ 1 (mod 3)`, reduction stays injective, every occupied fibre has size
+`L_B ≡ 1 (mod 3)`, reduction stays injective, every occupied fiber has size
 one, and `ord_{L_B}(2) = B > a` (no `0 < d < B` can work since
 `0 < 2^d − 1 < L_B`). Exact rows: `(a,k,B) = (12,7,17), (16,10,23), (20,13,29)`
 force `C ≥ 165.4936…, 1047.5283…, 6925.5793…`. **The obstruction is sparse
@@ -170,7 +170,7 @@ not a correction to the completion clause; the dense case is empty.**
 *Rung: candidate proof awaiting adversarial audit (elementary, given T).*
 
 By T, `N_L(t_x(r)) = M/L + L^{−1} Σ_{j≠0} ζ^{−j t_x(r)} Ŝ_L(j)`, whose `j = 0`
-term is exactly the start-side moment's summand. If the fibre is occupied then
+term is exactly the start-side moment's summand. If the fiber is occupied then
 `N_L(t_x(r)) ≥ 1`, so
 
     | Σ_{j≠0} ζ^{−j t_x(r)} Ŝ_L(j) |  ≥  L·N_L(t_x(r)) − M  ≥  L − M,
@@ -184,12 +184,12 @@ making the `j ≠ 0` sum small relative to the main term, uniformly in `x` — c
 hold at any occupied start at the corner. The companion page's N9 framing
 ("a main-term moment bound plus a spectral gap for that twisted operator") is
 inoperative there. What survives is a bound on `Σ_x`, i.e. cancellation across
-the start family, equivalently a count of the starts whose fibre is occupied.
+the start family, equivalently a count of the starts whose fiber is occupied.
 
-*The vacuous alternative is not a cheaper route.* If no start's fibre is
+*The vacuous alternative is not a cheaper route.* If no start's fiber is
 occupied the statement is empty — but a hypothetical corner cycle with start `x`
 has `S(W) = xΔ` exactly, so by the Object's transport its own tail word
-occupies the fibre at `t_x(r)` by construction. Pointwise emptiness across a band is therefore
+occupies the fiber at `t_x(r)` by construction. Pointwise emptiness across a band is therefore
 logically identical to "no corner cycle with a start in that band", and cannot
 serve as an intermediate lemma. Only the aggregate count is a genuine step.
 
@@ -207,7 +207,7 @@ and reports `max/mean`, with the mean taken on the support, i.e.
 two agree exactly (`1.0866`). N8's ten cells are `binom(18,9) = 48620` against
 `L ≤ 127`, so the measurement was taken entirely where the two constants
 coincide and quoted where they diverge. The affordability of the completion side
-was an artefact of the instrument, not of the arithmetic.
+was an artifact of the instrument, not of the arithmetic.
 
 ## L — how much room the equidistribution reading has left
 
@@ -337,7 +337,7 @@ sample.*
 Sections C and TT leave one question: where does the tail target
 `t_x(r) = 2^{A−n_r}x − 3^{k_r}x_{n_r} mod L'_r(x)` sit inside
 `[0, L'_r(x))`? Nothing else in this door measures the phase — N8 measures
-fibre multiplicities, N7 measures lcm waste, neither touches it. Measured
+fiber multiplicities, N7 measures lcm waste, neither touches it. Measured
 here: the tail target (the obligation's own residue), and beside it the
 full-word variant `xΔ mod L'_r(x)` (per fixed `x` an affine
 reparameterization of the same class structure; the two agreeing on
@@ -345,7 +345,7 @@ uniformity is itself information).
 
 `Δ` has ≈3.3e20 bits and is never formed: every quantity is one modular
 exponentiation each for `2^{A−n_r}`, `3^{k_r}`, `2^A`, `3^K`, and the 3-free
-conductor lcm needs no factorisation, so this measurement shares no machinery
+conductor lcm needs no factorization, so this measurement shares no machinery
 with the exact battery.
 
 Two structurally different start populations strictly inside the corner window
@@ -387,7 +387,7 @@ proves the following, in this order.
 
 1. **Incidence.** Bound `Σ_{x ∈ X_r} N_{L'_r(x)}(t_x(r))` directly, at the
    actual phase (the Object's tail target; `xΔ` in its place is the wrong
-   residue, witnessed in the evidence). A per-fibre bound of the form
+   residue, witnessed in the evidence). A per-fiber bound of the form
    `C M_r / L'_r` is inadmissible: by W it forces `C ≥ L'_r/M_r`, and by D
    the regime where it could have content has measure `≤ C_s 2^{A−e(r)}`.
    Any spectral-gap clause must state, and defeat, the amplification factor
@@ -420,7 +420,7 @@ proves the following, in this order.
    never an unpaired moment. Status note: no clause of this bar
    discharges section D's opening hypothesis (the start-side moment "as
    posed"); D stands verbatim as a conditional, and clause 1's
-   per-fibre no-go rests on W alone, which is unconditional.
+   per-fiber no-go rests on W alone, which is unconditional.
 3. **Composition.** Substitute into the exact band census at the chosen
    band(s) and obtain `N_r = 0` outright — a complete kill for the stated
    λ-range — or `N_r/|R_r| ≤ C Θ^r` with `Θ < 1/46`, preserving at least one
@@ -430,7 +430,7 @@ proves the following, in this order.
 
 **No-go form.** The program fails the bar if its completion clause is any
 unrestricted `max_t N_L(t) ≤ C M/L` or `Σ_t N_L(t)^2 ≤ C M^2/L`; if it measures
-the completion constant with a support-normalised measurement (I); if it
+the completion constant with a support-normalized measurement (I); if it
 supplies a pointwise emptiness lemma in place of the aggregate count (X, the
 vacuous-alternative clause); or if it proves a decay law across bands that
 never reaches an empty band — decay is how a program reaches an empty band,
@@ -520,7 +520,7 @@ correction preserving W, D, X and I verbatim.
 `evidence/mcld_program/main.py` — exact integers and `Fraction`s, standard
 library/_index.md only, exit 0 required. Forty checks over nine sections: the
 transfer identity against direct enumeration on five cells including a
-non-3-free modulus; the occupied-fibre wall on four cells and the three
+non-3-free modulus; the occupied-fiber wall on four cells and the three
 order-independent witness rows with `ord_L(2)` exhausted rather than argued;
 the corner thresholds with `46^r > 2^{e(r)}` verified literally for
 `1 ≤ r < 400`; the Markov step and the corner exponent; the amplification
@@ -535,11 +535,11 @@ tail-target transport — on literal shortcut trajectories over two toy corner
 cells with every tail enumerated and the survivor condition tested on the
 full-word carry directly, the transport identity `survivor ⟺ S(V) ≡ t_x(r)`,
 the closed form against the prefix-law route, Result 1's `r = 1`
-specialisation, the 0/1 collapse count with interval necessity, and the
+specialization, the 0/1 collapse count with interval necessity, and the
 witnesses that `xΔ mod L'` is the wrong incidence residue. Eight planted
 controls, each mutating a live decision path and each exiting 1:
 `--control transfer` (a group-ring transition exponent), `wall` (the
-fibre-uniqueness detector), `threshold` (the `46^2 > 2^{11}` atom), `amplify`
+fiber-uniqueness detector), `threshold` (the `46^2 > 2^{11}` atom), `amplify`
 (the `L/M − 1` factor), `instrument` (the support/modulus divisor), `lambda`
 (the `K/r_0` threshold), `collapse` (the `276 > 2^8` atom, which moves the
 derived `r_2`), `phase` (`xΔ` in place of the tail target in the transport
@@ -626,7 +626,7 @@ it.
 **Next.** The interval-membership count is the entire program above `r_2`: how
 many corner-window starts `x` have `t_x(r)` in
 `[S_min(a_r,k_r), S_max(a_r,k_r)]`? The transfer operator of T is the tool for
-the image's structure, not for a fibre estimate — there is no fibre to
+the image's structure, not for a fiber estimate — there is no fiber to
 estimate. Section P says the phase shows no visible bias at measurable depth.
 The obligation is *not* an equidistribution theorem: this door's index records
 `2999134612042387894158` live odd minima (≈ 2^{71.345}) against a modulus above

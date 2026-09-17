@@ -3,7 +3,7 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/e
 desc: |
   The MCLD program page's engines (stdlib, exact): main.py — the
   exact battery over the page's sections (transfer identity,
-  occupied-fibre wall, thresholds, measures);
+  occupied-fiber wall, thresholds, measures);
   converge_collapse_population.py — what the zero-one collapse
   consumes on the toy cells; converge_independent_moment.py — an
   independent re-derivation of the toy annealed moment;

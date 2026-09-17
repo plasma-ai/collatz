@@ -99,7 +99,7 @@ output a certified table of conductor-indexed proper-segment floors
 `min_{k_2 in I} M_{2k_1}(k_2)`, stated in
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's own coordinates —
 its M_n(k) = rep_{3^n}(2^{-1} 8^{-k}) at n = 2k_1 is F1's minimand, the same
-expression and not an analogue]]. That is exactly the object L561's fence
+expression and not an analog]]. That is exactly the object L561's fence
 places outside its own assertion — beyond the constant pointwise floor 4 it
 gives no bound, in either direction, on any proper segment — and the kind of
 object

@@ -280,7 +280,7 @@ defects:
   comparison `10/3>1`, before its transplantation into a valid h55 residual
   partition is rejected at stage 4. The h55 prohibition is tested with a valid
   annotation, not just malformed statistics.
-- Relabelling every empty-word residual as BUDGET and advertising zero residual
+- Relabeling every empty-word residual as BUDGET and advertising zero residual
   rejects at stage 4 because certificate depth must be at least one.
 - A valid complete symbolic partition bound to a well-formed gzip missing only
   the last candidate rejects at stage 9, at the final expected input record.

@@ -78,7 +78,7 @@ four, and Theorem 3 classifies the D < 10^{12} with three or four. Theorems
 solution, which makes each equation solvable in finitely many steps, and
 Theorem 1 is a lower bound for the approximation of √2 by rationals with
 power-of-two denominators, proved by Siegel's hypergeometric method as
-refined by Baker. Theorem 5 (§7) is an analogue for other integers; the
+refined by Baker. Theorem 5 (§7) is an analog for other integers; the
 appendix (§8, pages 408–409) tabulates all odd D with |D| < 1000 and two or
 more solutions (Table I), powers of two and the nearest odd squares
 (Table II), and the binary expansion of √2 (Table III).
@@ -115,7 +115,7 @@ type I, II, III equation has at most 5, 4, 4 solutions and any other at most
 3, and for D < 10^{12} exactly 4, 3, 3 and at most 2 — and Theorem 4
 (page 403), at most four solutions for every odd D ∈ N, by a 2-adic power
 series argument on √(1 + z² − 6z). §7 (pages 405–408): Theorem 5, the
-analogue of Theorem 1 for odd powers of an integer N under a hypothesis
+analog of Theorem 1 for odd powers of an integer N under a hypothesis
 x² + Δ = w. The conventions matter for reuse: D is fixed and the unknowns
 are a square and a power of two; Lemmas 6 and 8 assume D ≡ 1 (mod 8) and D
 not a square, which for odd x with k ≥ 3 is the residue forced by the

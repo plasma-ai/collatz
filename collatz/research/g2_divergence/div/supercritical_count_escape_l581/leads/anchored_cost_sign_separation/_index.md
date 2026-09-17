@@ -112,7 +112,7 @@ recorded on that door beside this note.
 ## What is NOT claimed
 
 No divergence kill; no progress on PF-H2-minus or L528; no claim that
-the mirror's divergence-only FLOOR analogue is true or false; no claim
+the mirror's divergence-only FLOOR analog is true or false; no claim
 that Z+ >= 1 per deep run funds anything (the finite-word fence and its
 LATE-PHASE-COMPLETION gap are untouched). The separators L260/L261
 (tier 2) and L321 (tier 1) remain the obstacle to be met.

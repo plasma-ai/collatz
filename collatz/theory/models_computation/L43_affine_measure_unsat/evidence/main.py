@@ -53,7 +53,7 @@ from util.affine import (D_ROWS, ONE, build_system, farkas_dual,
                          table_mismatches, verify_dual)
 
 # The corrected minimal core of the mod-2 D system, keyed by the
-# constraint labels of util.affine.build_system (sub-rows labelled by
+# constraint labels of util.affine.build_system (sub-rows labeled by
 # the pre state's i-residue).
 CORE_LABELS = [
     "T1: S1(i,j) i>=3 -> S1(i-2,j+1) [i%2=1] :: corner",

@@ -2,7 +2,7 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate
 desc: |
   Open lead: the periodic core's one remaining opening is a
-  CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
+  CONSTANT-FACTOR upper bound on a digit-restricted fiber count,
   |V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Three-door
   convergence: L393's two-band residual and L565's up-window tail
   want the hard lower-bound half of the same Maynard-template
@@ -48,8 +48,8 @@ gap-one depth-{1,2} corner grammar — the integers whose `L` forced
 separator bits vanish, equivalently the sumset
 `J_0 + J_1 + … + J_{L-1}` of `L` scaled intervals
 `J_i = 2^{s_i}·[0, 2^{d_i})` of lengths `2^{d_i} ∈ {2,4}` — and
-`A_k ⊂ [0, B^k)` its `k`-block analogue, the words with all `L·k`
-forced separator bits zero (`A_1 = Q_π`). The object is the fibre
+`A_k ⊂ [0, B^k)` its `k`-block analog, the words with all `L·k`
+forced separator bits zero (`A_1 = Q_π`). The object is the fiber
 count at `k ≤ 2`:
 
     |V_k(q)| = #{ a ∈ A_k : u·a mod 2^{kS} ∈ (0, q) },
@@ -62,7 +62,7 @@ no multiplicative-order lower bound computes it, and the
 order-bound literature is the wrong shelf for it.
 
 **The Fourier shape (first formulation).** The indicator of `A_k`
-factorises over the forced bit positions `f_i`,
+factorizes over the forced bit positions `f_i`,
 
     1_{A_k}(a) = Π_i (1 + (−1)^{bit_{f_i}(a)}) / 2,
 
@@ -131,7 +131,7 @@ the fourteen rows are the decided hard-class set, not all patterns.
 
 **The three-door convergence.** Three obligations of the g2 program
 want one analytic instrument — the Maynard restricted-digits template
-catalogued at
+cataloged at
 [[library/number_theory_exponential_sums|the exponential-sums
 shelf]].
 [[research/g2_divergence/exact_factorization_l393/doors/two_band_residual/_index|L393's
@@ -142,7 +142,7 @@ up-window-tail door]] (which records that those two doors want the
 same theorem) want a LOWER bound — supply, many digit-constrained
 survivors — the hard direction, the one the full circle method
 exists for. This lead wants an UPPER bound — few digit-restricted
-words land in the fibre — the major-arc/easy half of the same
+words land in the fiber — the major-arc/easy half of the same
 decomposition. One estimate, obtained once, used three times; the
 statement is self-contained and independent of every Collatz fence.
 
@@ -170,7 +170,7 @@ residue-class theorem.
 **The literature home, read at theorem level (tier 0; survey
 reading — statements checked at source, none consumed).** None of
 the four named sources states a theorem whose hypotheses contain the
-fibre count; two failures recur — modulus-coprime-to-base, and
+fiber count; two failures recur — modulus-coprime-to-base, and
 unit-uniformity. Per source: EMS 1998 requires `gcd(a, g(g−1)) = 1`
 (dead at base-power moduli), a global restricted alphabet (one
 symbol left in base 2), and a digits→∞ error term. The
@@ -192,7 +192,7 @@ citation). Maynard 2016's ℓ¹/moment/level-set kit (Lemmas
 gap-2/3 pattern at the cost of re-proving two block-matrix spectral
 bounds (absolute constants); it yields the full-modulus moment sums,
 which are unit-invariant — and unit-invariant pieces provably cannot
-finish: at the same `A_2`, the unit `u = +1` admits `2^Δ − 1` fibre
+finish: at the same `A_2`, the unit `u = +1` admits `2^Δ − 1` fiber
 members against the budget `C·2^{Δ−L}`, while `u = −1` admits
 exactly `0`. Any proof of the displayed bound must consume the
 3-power structure of `u = −q mod 2^{kS}` — the carry is where the
@@ -221,7 +221,7 @@ constants, uniform over `π`) is provable now and is independent of
 the exclusion.
 
 **Counting convention (binds any evidence filed on this lead).**
-V-counts are unfiltered: the fibre interval is all of `(0, q)`, with
+V-counts are unfiltered: the fiber interval is all of `(0, q)`, with
 no coprimality or reachability filter on the residue
 `u·a mod 2^{kS}`. The periodic core's projection criterion — which
 compares the image `P_{π,r}(D,k)` of `V_k(q)` in `Z/D` at a divisor

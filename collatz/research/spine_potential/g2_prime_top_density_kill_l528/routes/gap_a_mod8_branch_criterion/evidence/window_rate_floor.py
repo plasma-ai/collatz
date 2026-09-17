@@ -214,7 +214,7 @@ def _sharp_crossing(count: int, C0: int, A: int, E: int) -> bool:
 
     Equivalent to (count - C0)^200 > A^200 * 2^E (both sides positive).  A
     bit-length pre-screen decides all clear cases; the 200th power is
-    materialised only when the intervals overlap.
+    materialized only when the intervals overlap.
     """
     lhs = count - C0
     if lhs <= 0:

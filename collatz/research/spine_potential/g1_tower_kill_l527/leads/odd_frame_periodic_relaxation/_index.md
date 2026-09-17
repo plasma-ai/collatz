@@ -44,7 +44,7 @@ identity, the unions, the margins) or checked for internal consistency in
 received, not derived. What it does not hold is the object's **semantic
 layer** — what a label is, when a label is legal, the single-use
 discipline, the transport of the aperiodicity forcing into a covering
-frame, the capacity functional `R*`, the derivation of the fibre demand,
+frame, the capacity functional `R*`, the derivation of the fiber demand,
 and the descent identity's `s_p`, `Π` and `margin` — which the
 correspondence names but does not exhibit. Per the corpus law those parts
 are flagged **reconstruction-owing**: they cannot be carried as warrant,
@@ -89,7 +89,7 @@ that export runs in.
    exactly when 2 leaves the frame runs in the same direction as the first
    binding design constraint of
    [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole_iff_program]]:
-   2 is the only prime whose fibre-split leaves a single consolidable
+   2 is the only prime whose fiber-split leaves a single consolidable
    room; even moduli are the unique consolidation license; every odd prime
    forces divided, non-transferable budgets. The odd-frame witness is that
    constraint read from the covering side — remove 2 from the frame and
@@ -135,7 +135,7 @@ and 2 only. The two exact product unions of the partition are
     U(F2) = 1 − ∏_{q∈F2} (1 − q/(q−1)^2) = 18399161165360471/42568187904000000,
     U(F1) = 1 − ∏_{q∈F1} (1 − q/(q−1)^2) = 793471671529/1835352981504,
 
-with `U(F2) < U(F1)`. Against the tower family's fibre demand
+with `U(F2) < U(F1)`. Against the tower family's fiber demand
 
     d0(L_u) = 10319523074926259863084211/24058793327597715456000000
 
@@ -175,7 +175,7 @@ is not a corpus theorem, and no page may cite it as one.
 ## The frame functional: one symbol, two frames
 
 `d0` names a **frame functional**, never a constant. For a frame `L` with
-tower prime `p` at depth `v`, the fibre demand is
+tower prime `p` at depth `v`, the fiber demand is
 
     d0(L) = 1 − R*(L0),    L0 = L / p^v  the parent frame,
 
@@ -269,7 +269,7 @@ recorded as open rather than resolved:
   (`F2` the unique subset with its union; `d0(L_u)` no subset's union or
   complement). Internal consistency only.
 - Not held: the covering semantics (label legality, the single-use
-  discipline, the fibre-demand derivation), the transport of the
+  discipline, the fiber-demand derivation), the transport of the
   aperiodicity forcing into a covering frame, the composition law's `R*`,
   the slacks' definitions, and the descent identity's `s_p`, `Π`,
   `margin`. Every object on this page is tier 0; the eventually-periodic

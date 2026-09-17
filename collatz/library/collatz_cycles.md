@@ -32,7 +32,7 @@ coverage to a cycle bound.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/hercher_2023_no_mcycles_91/_index|hercher_2023_no_mcycles_91]]
 - [[library/bohm_sontacchi_1978_cycles_given_length/_index|bohm_sontacchi_1978_cycles_given_length]]

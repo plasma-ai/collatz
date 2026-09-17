@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """L644 sign exhibit: the twin offset-3 family, and the plus low-offset families.
 
-The 18-bit twin scan's offset-3 minimisers are heads 10, 91, 820, 7381 --
+The 18-bit twin scan's offset-3 minimizers are heads 10, 91, 820, 7381 --
 h_{k+1} = 9 h_k + 1, i.e.
 
     h_k = (9^(k+2) - 1) / 8 = 1 + 9 + ... + 9^(k+1),
 
 with the first mismatch at epoch 2k+3, offset 3, margin m = +1.  This driver
 tests the family at exact arithmetic well past the scan domain, and censuses
-the plus-sign minimisers of each open margin class for the same kind of
+the plus-sign minimizers of each open margin class for the same kind of
 structure.  All-assert; exits 0 only if every stated member fires as stated.
 """
 

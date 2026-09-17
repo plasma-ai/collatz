@@ -21,7 +21,7 @@ updated: 2026-07-30T20:00:00Z
 **Standing:** author-recorded, tier 0. Results (A), (A'), (A''), (B), (C), (D)
 and the characterization in (G2) are proved here from the definitions and cited
 rows only; results (E), (F) and every count in (G2) are exact finite
-computations, labelled as such. Nothing below is independently verified.
+computations, labeled as such. Nothing below is independently verified.
 
 Throughout, `alpha = log_2 3` with convergents `p_i/q_i`, `D_i = 2^(p_i) - 3^(q_i)`,
 and the selector predicates are the ones fixed in
@@ -194,8 +194,8 @@ invariant — the normalized continuant is — and the threshold constant is
 * at `t = 18` the order-dependent band is **`{10}` twos alone** (zero
   failures among all 31,824 words at `(18,11)`); every order fails at
   `<= 9` twos, every order wins at `>= 11` twos. The extremal arrangements
-  are recorded, not assumed: the maximiser (by continuant) is the blocked
-  word `2^a 1^b 2`, the minimiser the alternating word — display only; the
+  are recorded, not assumed: the maximizer (by continuant) is the blocked
+  word `2^a 1^b 2`, the minimizer the alternating word — display only; the
   band is decided by the Perron criterion;
 * with the norm bound below, the some-survive crossover density is
   **exactly `sigma*`** with

@@ -588,7 +588,7 @@ The kernel-held clock (`two_pow_mul_iterate_add_one_le` in
 `lean/Collatz/SpinePotential/L527_G1TowerKill/Statement.lean`) gives
 `2^k(T^k(y)+1) ≤ 3^k(y+1) = 3^k 2^L H`, hence `2^{a+k} ≤ 3^k 2^L H`.
 Cube; the violation is the integer inequality `3a ≥ 3L + 2k + 1`; so
-`2^{3L+5k+1} ≤ 27^k 2^{3L} H³`, and cancelling `2^{3L}` gives
+`2^{3L+5k+1} ≤ 27^k 2^{3L} H³`, and canceling `2^{3L}` gives
 `2·32^k ≤ 27^k H³`. ∎ The certificate is the kernel's own `3³ < 2⁵`
 localized at the present term; the budget is `H` alone, never the size
 of `y`.

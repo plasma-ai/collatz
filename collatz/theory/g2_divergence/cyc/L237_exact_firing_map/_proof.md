@@ -288,5 +288,5 @@ equality-unreachable convention.
 The fence is L235's, inherited verbatim: at EVERY floor the map
 prices the all-upper word class only. No wedge cell (m, K, x_min) is
 removed at any floor, including X*; the sign-mixed escape (two
-blocks with cancelling forms carrying the approximation depth) is
+blocks with canceling forms carrying the approximation depth) is
 untouched at every price point.

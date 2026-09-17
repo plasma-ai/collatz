@@ -305,7 +305,7 @@ def main() -> int:
                 conv_rows += 1
                 if not 267 * xn > 1250 * x0:
                     conv_ok = False
-            # element-pin (R-1): (TC)-analogue <=> x_n in explicit window
+            # element-pin (R-1): (TC)-analog <=> x_n in explicit window
             mincap = min(Fraction(2 ** a - 2 ** (k - 1)),
                          Fraction(3 ** (k + 1) - 2 ** (k + 1), 2))
             tc_holds = Fraction(SV - (3 ** k - 2 ** k)) < mincap

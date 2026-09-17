@@ -284,8 +284,8 @@ check("every E=4 configuration is decided (no undecided rows)",
       all(c["vmin_upper"] < screen4 or c["vmin_lower"] >= screen4
           for c in census))
 
-# Are all six signature rows realised AT THE CORNER?  The 62-cell battery only
-# shows they occur at analogue cells; the load screen decides the corner.
+# Are all six signature rows realized AT THE CORNER?  The 62-cell battery only
+# shows they occur at analog cells; the load screen decides the corner.
 print("\n=== 3b. corner realizability of each of the six rows ===")
 row_witness = {}
 for sig, pattern, labels, bi in (

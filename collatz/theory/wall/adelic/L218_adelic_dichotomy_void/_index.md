@@ -68,7 +68,7 @@ layer in closed form.
 
 [[theory/wall/adelic/L218_adelic_dichotomy_void/evidence/_index|evidence/]]: Machine evidence for L218: the exhaustive both-twins census
 (dichotomy, both local congruences, all three void inequalities,
-per-hit orbit closure, the exact 37-point catalogue at K <= 10),
+per-hit orbit closure, the exact 37-point catalog at K <= 10),
 the adelic ledger balance of every realized cycle class, the
 void-width witnesses at (2,4) and (8,13), the LTE ruler, the A3
 word-repulsion leg on the 17-class, the (7,11) worked void
@@ -95,7 +95,7 @@ furnish at exponents (K, N), so no further per-word congruence or valuation
 refinement at 2 or 3 can add exclusion power beyond the window test (the walled
 doors record what this kills). The remaining difficulty is a distribution
 problem at the wild places — the primes p >= 5 dividing Delta — and the
-archimedean window; the honest frontier is catalogued on
+archimedean window; the honest frontier is cataloged on
 [[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221]]'s open
 [[research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|wild-places
 door]].
@@ -176,7 +176,7 @@ green in quick and full modes: the exhaustive census over all cells
 1 <= K <= 10, K <= N <= 2K + 1 (478,191 pointed words, 75 cells,
 both twins) verifies the dichotomy and all three void inequalities
 in exact integers on every word, finds EXACTLY the 37-point known
-catalogue of integer points — x = +1 at (K, 2K), x = -1 at (K, K),
+catalog of integer points — x = +1 at (K, 2K), x = -1 at (K, K),
 {-5, -7} at (2K', 3K'), the seven 17-class rotations at (7, 11) —
 with each hit closing its actual T-orbit in N steps and matching
 sign(Delta), and verifies the exact adelic ledger balance of every
@@ -188,7 +188,7 @@ The twins are FOUND, not excluded.
 
 - [x] Proved for every cell (K, N) with K >= 1 and Delta != 0
   ([_proof.md](_proof.md)); the census evidence is green in both
-  modes, finds exactly the 37-point catalogue, and the twins are
+  modes, finds exactly the 37-point catalog, and the twins are
   found, not excluded.
 - [x] The linear-forms / measure-improvement road is walled — the measure
   exponent mu is absent from the frame
@@ -206,7 +206,7 @@ The twins are FOUND, not excluded.
    its exact checklist.
 2. Push the remaining integrality question where this page points: the
    distribution problem at the wild places and the archimedean window,
-   catalogued on L221's open
+   cataloged on L221's open
    [[research/wall/adelic/deep_agreement_rigidity_l221/doors/wild_places_obstruction/_index|wild-places
    door]].
 

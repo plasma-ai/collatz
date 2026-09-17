@@ -66,7 +66,7 @@ L568's own nine-rung ladder. Filed so the next reader of the
 reopening clause does not rebuild it.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate/]]: Open lead: the periodic core's one remaining opening is a
-CONSTANT-FACTOR upper bound on a digit-restricted fibre count,
+CONSTANT-FACTOR upper bound on a digit-restricted fiber count,
 |V_2(q)| <= C*q*2^{-2L}, not an order lower bound. Three-door
 convergence: L393's two-band residual and L565's up-window tail
 want the hard lower-bound half of the same Maynard-template
@@ -93,7 +93,7 @@ L419's ladder (L419 itself is refuted-as-written terrain:
 citable, never relied on).
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/effective_density_calibration/_index|effective_density_calibration/]]: Open lead: effective x2x3 results are the unconditional
-effective technology on the windowed object's 3-power analogue,
+effective technology on the windowed object's 3-power analog,
 L561's inverse-cube orbit. BLMV's headline triple-log density
 excludes N=3^n verbatim, but its prime-power machinery is
 tower-native, and Gayfulin-Moshchevitin removes the coprimality exclusion
@@ -111,7 +111,7 @@ set fixed by the rung residue alone; and the read coordinate is
 carried at every endpoint, dlog-free.  Tier-0 author-recorded.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/_index|fibre_itinerary_intersection/]]: Exact identity chain (candidate, tier 0): the digit-restricted
-fibre count |V_k(q)| equals the count of residues rho in (0,q)
+fiber count |V_k(q)| equals the count of residues rho in (0,q)
 whose inverse-doubling parity itinerary vanishes at the k*L
 forced positions, and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
 on the M_pi-part.  Verified by four independent implementations;
@@ -149,7 +149,7 @@ at every rung. Tier-0 lead material.
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/lagarias_ternary_home/_index|lagarias_ternary_home/]]: Open lead: Lagarias 2009 (Ternary expansions of powers of 2) is
 the published home of the question shared by L548's F1
 minimand, L379's break targets, and this claim's windowed minima
-with their 3^tau analogue -- powers of 2 entering shallow 3-adic
+with their 3^tau analog -- powers of 2 entering shallow 3-adic
 neighborhoods of small integers -- framed 3-adically like the
 coset families, where the Stewart entry is framed by digit sums.
 No shelf card, absent from the lead sheet; L9's Erdos-ternary

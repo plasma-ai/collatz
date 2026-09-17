@@ -135,7 +135,7 @@ alignment set meets a run twice, which it does at any fixed demand \(\eta\)
 (FACT PI records a 217-time instance on \(w^*\)).  What the consumer needs, and
 gets for free, is the class count: the normalized tuple has \(2Z_w(t)\)
 entries, nondecreasing in \(t\) and unbounded on any word with infinitely many
-one-runs, so cofinally many alignment times realise infinitely many distinct
+one-runs, so cofinally many alignment times realize infinitely many distinct
 projective classes.  G1's finiteness then still contradicts realization.
 (Words in \(\mathcal T_K\) with only finitely many one-runs need no G1 at all:
 past the last run the form's valuation is frozen —

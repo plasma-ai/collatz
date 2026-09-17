@@ -88,7 +88,7 @@ are interpreted through the publication notes and do not promise absent files in
   `source/arithmetic-expressions.txt`; `source/excerpt-index.json`;
   `mathematical-specification.md.txt`; `paper-identity.json`;
   `environment/lean/{lean-toolchain, lakefile.toml, lake-manifest.json}`;
-  licence notices `source/{LICENSE, NOTICE, RIGHTS.md}`.
+  license notices `source/{LICENSE, NOTICE, RIGHTS.md}`.
 - **Keeper code.** [FidelitySpec.lean](../assets/fidelity_v2/independent/FidelitySpec.lean)
   (transcribed recipe), [Fidelity.lean](../assets/fidelity_v2/independent/Fidelity.lean)
   (kernel-checked statement-side checks) and
@@ -200,7 +200,7 @@ Scope note: this is a fidelity examination. Items that concern the analytic proo
   is the correct reading (liminf of `A/X` over `X → ∞` is at least `c`). Proof level: outside scope.
 - **2-adic conjugacy misuse.** Inapplicable: the statement is about the integer map `collatzC`.
 - **Finite verification cited as more than base-case coverage.** Not present in the statement or
-  extracts. The keeper's small-value probes (starts 1, 2, 27) are labelled non-proofs.
+  extracts. The keeper's small-value probes (starts 1, 2, 27) are labeled non-proofs.
 - **Relaxed or averaged system standing in for the actual orbit.** Not present: `collatzC^[k] n = 1`
   is the actual orbit.
 
@@ -236,7 +236,7 @@ Named patterns:
 - **A gate that reads caches instead of re-running.** Inapplicable to this report's checks: the
   keeper module is compiled from source by `lake build <module>`; no cached summary is read.
 
-Neighbouring disciplines: overlapping orbits before statistical inference — inapplicable (no
+Neighboring disciplines: overlapping orbits before statistical inference — inapplicable (no
 statistical inference at statement level). Coverage of computational checks — stated per check
 below; none is presented as proving the theorem.
 
@@ -435,7 +435,7 @@ vacuous interpretation was found in the frozen subject. Non-blocking observation
   (`densityConstant = Spec.c`, `cutoff = Spec.X0`) was established by hand and confirmed at
   elaboration level (syntactic identity after unfolding), but every attempt to have the kernel
   re-check such a proof on this toolchain ended in "deep recursion detected" or a deterministic
-  timeout, because the kernel's definitional-equality check attempts to normalise the astronomical
+  timeout, because the kernel's definitional-equality check attempts to normalize the astronomical
   powers. No executed mutation results are available. A grader should weigh the constant
   correspondence as a hand-and-elaborator check, not as a kernel certificate.
 
@@ -478,7 +478,7 @@ clean-checkout kernel audit; none is made here.
   kernel-check on this toolchain**: the elaborator closes the goals by syntactic rewriting, but the
   kernel's re-check reports "(kernel) deep recursion detected" / "deterministic timeout" even for
   the first layer (`renewalPriority (2^170) = Spec.T_star`), because its definitional-equality
-  procedure normalises the astronomical powers. It is delivered as the exact statement of what was
+  procedure normalizes the astronomical powers. It is delivered as the exact statement of what was
   checked at elaboration level and as a starting point for a toolchain where the kernel guards
   such reductions.
 - No file contains `axiom`, `sorry`, `native_decide`, `unsafe`, `implemented_by`, `extern`, or

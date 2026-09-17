@@ -120,7 +120,7 @@ kills are theorem-level: no LP run and no certificate search is
 part of the decision, and the evidence corroborates arithmetic
 facts and exhibits kill instances rather than substituting for the
 proof. The seeded shapes exhaust neither non-affine boundaries nor
-threshold forms: what remains open is catalogued on the doors, and
+threshold forms: what remains open is cataloged on the doors, and
 the threshold-form split lives on
 [[theory/models_computation/L141_threshold_boundary_resolved/_index|L141]].
 No Lean declaration is
@@ -141,7 +141,7 @@ COROLLARY (D' mirror), so no shape decision arises there.
   here.
 - [ ] Boundary shapes beyond the seeded pair — uncapped v_2 keying,
   non-polynomial primaries, unbounded secondaries, ordinal-valued primaries —
-  undecided, each catalogued with the hypothesis it evades:
+  undecided, each cataloged with the hypothesis it evades:
   [[research/models_computation/nonaffine_boundary_empty_l140/doors/beyond_the_seeded_shapes/_index|beyond_the_seeded_shapes]].
 - [ ] Per-cutoff boundary-only cone LPs with Farkas duals for shape (b) —
   designed but never built; the decision does not depend on it:
@@ -153,7 +153,7 @@ COROLLARY (D' mirror), so no shape decision arises there.
 
 1. Push
    [[research/models_computation/nonaffine_boundary_empty_l140/doors/beyond_the_seeded_shapes/_index|beyond_the_seeded_shapes]],
-   starting from its catalogue — uncapped v_2 keying is the nearest escape route
+   starting from its catalog — uncapped v_2 keying is the nearest escape route
    to the proved machinery (the capped reduction's exact periodicity is what
    fails there).
 2. Build the per-cutoff cone systems at

@@ -715,12 +715,12 @@ def relaxed_frame_anchors(
 def frame_free_subhorizon(report: Report, quick: bool) -> None:
     """Certify statement item 4 / proof section 8: the frame-free sub-horizon.
 
-    The realisable-word envelope
+    The realizable-word envelope
 
       RHO(j, c) = 3^{j-1} + SUM_{i=1}^{j-1} 3^{j-1-i} min(2^{c-(j-i)}, 4^i X*)
 
-    dominates rho_j over every length-j word of total weight c realised by an
-    odd x <= X_STAR (chain cap c_i <= c-(j-i); realisability cap
+    dominates rho_j over every length-j word of total weight c realized by an
+    odd x <= X_STAR (chain cap c_i <= c-(j-i); realizability cap
     2^{c_i} <= 4^i x).  When RHO(j, c) < EXPECTED_WINDOW_MIN * (2^c - 3^j) at
     every admissible c (3^j < 2^c <= 4^j X_STAR), every corner-window input
     integer-descends at every word-descent index j, with no hypothesis on the

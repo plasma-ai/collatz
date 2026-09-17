@@ -45,7 +45,7 @@ constants, not as a path to the floor.
 
 **What reopening looks like.** Enumerate the admissible successor
 pairs mod 9 (respecting the valuation split v = 1, 2, >= 3), compute
-the pair-level extremal packing analogue of L326's m_i scale, and
+the pair-level extremal packing analog of L326's m_i scale, and
 re-run the cap derivation; the deliverable is a sharpened
 ln(10/9) + 1/3 + (1/9) ln(3k-2) with certified constants. Any claim
 beyond constants (a decaying-density mechanism) would have to break

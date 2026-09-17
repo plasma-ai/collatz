@@ -24,7 +24,7 @@ threshold t >= 2, G_t applies A when u < t, else B.  Then, for every start in
         families are aperiodic (expanding-period fixed points have odd
         denominator -- composition arithmetic checked on sample periods).
 
-Hence aperiodic supercritical gap-one low-lift words realise Phi_R values of
+Hence aperiodic supercritical gap-one low-lift words realize Phi_R values of
 both arithmetic types at densities arbitrarily close to p* from above: the
 (T15-BAR) barrier bites at the threshold, not only at p >= 21/22.
 

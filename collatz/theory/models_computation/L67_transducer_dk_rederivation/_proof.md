@@ -129,7 +129,7 @@ reversed order (T_rel o R_j) is strictly worse (wall at j = 5 for m = 3) --
 recorded as a dead end on the
 [[research/models_computation/transducer_dk_rederivation_l67/doors/close_the_algebra_free_gap/_index|close_the_algebra_free_gap]]
 door, where the routes past the wall (and the one that is not a route) are
-catalogued.
+cataloged.
 
 ## Remarks
 

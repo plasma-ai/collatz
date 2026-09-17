@@ -75,7 +75,7 @@ the collection of sets containing 0. Section 2 builds the L^2 functions
 f_n on the Bernoulli space {0, 1}^Z behind Theorem C, Section 3 turns the
 mean into amenability criteria (Lemma 3.1, Proposition 3.3), and Section 4
 proves Theorem A on page 10 from Lemma 4.2 (for minimal T the image of
-pi_p has the ubiquitous pattern property), Lemma 4.1 (the stabilisers of
+pi_p has the ubiquitous pattern property), Lemma 4.1 (the stabilizers of
 the sets E△N are then locally finite) and Proposition 3.3. No proof is
 reproduced here.
 

@@ -42,7 +42,7 @@ Inputs consumed:
 Template: [[theory/g2_divergence/b1/L104_sharpened_power_floor/_index|L104]]
 (the same statement at the 27/64 rung), whose _proof.md Remark 1
 pre-authorizes exactly this substitution: each new rung theta' lands
-an analogue by the same two-line consumption. The proof below is
+an analog by the same two-line consumption. The proof below is
 L104's with L148 in place of the 27/64 floor; nothing else changes.
 
 **Interface check (load-bearing).** L148's quantifiers have the SAME

@@ -166,7 +166,7 @@ def L(s):
 
 
 def s0_of(D):
-    """Least s with L(s) >= D, by closed form; verified against its neighbours."""
+    """Least s with L(s) >= D, by closed form; verified against its neighbors."""
     s = -(-(D * K + 1) // ALPHA) - 1
     return s
 

@@ -86,7 +86,7 @@ sparsification-op mechanics. Exact integer determinants
 **Significance.** The sharp post-mortem of the determinant attack on the
 below-radius-1 wall: the named theorem target of
 [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|L180's
-mt1 door]] (a Polya-Carlson/Szego analogue below radius 1) was attacked at its
+mt1 door]] (a Polya-Carlson/Szego analog below radius 1) was attacked at its
 determinant core through the adelic product formula at p = 2, and this page is
 the exact record of why that route cannot work: the requirement is quadratic in
 m, the entire first-order 2-adic toolbox delivers a parity-word functional that

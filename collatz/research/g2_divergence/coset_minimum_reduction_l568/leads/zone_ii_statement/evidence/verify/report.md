@@ -156,7 +156,7 @@ decisions, periods, deep factorizations, base origins, and base anchor counts.
   leg. Changing a radius, translate, factor, origin, or Pocklington witness
   fails an assertion.
 
-Neighbouring-discipline pointers: no orbit-ensemble statistic invokes
+Neighboring-discipline pointers: no orbit-ensemble statistic invokes
 `wiki/approach_vetting.md`'s dedupe-before-testing rule. Clause coverage was
 checked under `wiki/anatomy.md`'s evidence-tests-its-own-clauses
 rule; the author-gating failure is filed under C4/C5.
@@ -237,7 +237,7 @@ threshold is false, with four exact witnesses.
   deleting a listed value, replacing 25 by Zone-I value 35, or changing the
   radius fails.
 
-Neighbouring-discipline pointers: no ensemble statistic is present. The C2
+Neighboring-discipline pointers: no ensemble statistic is present. The C2
 exact-set leg directly enforces the clause-coverage discipline of
 `wiki/anatomy.md`.
 
@@ -313,7 +313,7 @@ universal shape; the card supplies four.
 - **A harness leg with no failing input is decoration:** Clear. Requiring gap 8
   fails at every pinned \(k=4\) key.
 
-Neighbouring-discipline pointers: no ensemble statistic is used. The
+Neighboring-discipline pointers: no ensemble statistic is used. The
 clause-coverage weakness is the absent displayed S3 formula, recorded here
 rather than hidden.
 
@@ -403,7 +403,7 @@ nonzero.
   frozen S2 probe.** Its false internal verdict does not affect its exit status.
   The verifier replacement does fail on \(x=1\).
 
-Neighbouring-discipline pointers: no ensemble statistic is used. The frozen
+Neighboring-discipline pointers: no ensemble statistic is used. The frozen
 S2 probe violates the clause-testing discipline identified at
 `wiki/anatomy.md`; the independent replacement is exit-gated.
 
@@ -494,7 +494,7 @@ path, so its evidence claim is false.
   `rung5_exact_deep.py`.** It only prints. The verifier PH/CRT leg is
   assertion-gated and supplies explicit failing mutations.
 
-Neighbouring-discipline pointers: no orbit-ensemble statistic is used. The
+Neighboring-discipline pointers: no orbit-ensemble statistic is used. The
 frozen deep probe violates the clause-testing discipline at
 `wiki/anatomy.md`; its independent replacement does not.
 
@@ -569,7 +569,7 @@ Thus the offset of value 1 is exactly the anchor pole at 370; value
   fails the pole equality; any added/deleted census value fails exact-set
   equality.
 
-Neighbouring-discipline pointers: neither neighboring discipline is triggered
+Neighboring-discipline pointers: neither neighboring discipline is triggered
 beyond the direct clause-coverage check.
 
 ## C6 (c) weakest steps
@@ -635,7 +635,7 @@ counting candidates each have exact counterexamples.
   Zone-II classification of 35, gap 8, or deep witness 1 each fails a named
   conjunction clause.
 
-Neighbouring-discipline pointers: no ensemble statistic occurs. The paragraph's
+Neighboring-discipline pointers: no ensemble statistic occurs. The paragraph's
 clauses have direct verifier legs.
 
 ## C7 (c) weakest steps

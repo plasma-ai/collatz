@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/evidence
 desc: |
   Machine evidence for the even-bank ledger cap (word-decided form):
-  the exact anchor factorisation, the rational cap, the fence-witness
+  the exact anchor factorization, the rational cap, the fence-witness
   stream's whole-series bound below 31, L379's f-bracket against the
   reset-toll floor term, clause (f)'s cone with the bank retained,
   the stage-doubled convergence refutation, the adaptive-greedy band
@@ -37,7 +37,7 @@ for the stage-doubled word), all asserted at run time.
 
 ## The legs
 
-- **(A) anchor factorisation.** `(x_{r_j}+1)·2^{D_j+E_j} = (x_{r_0}+1)·3^{D_j}·P_j`
+- **(A) anchor factorization.** `(x_{r_j}+1)·2^{D_j+E_j} = (x_{r_0}+1)·3^{D_j}·P_j`
   on every anchor of the battery, in the multiplicative form so no logarithm
   enters.
 - **(B) the cap.** `Σ u_j < (1/(x_{r_0}+1))·Σ 2^{D+E}/3^D` on every prefix, with
@@ -87,7 +87,7 @@ for the stage-doubled word), all asserted at run time.
 
 Each leg carries a mutation the driver requires to fail:
 
-- dropping the `(1+u)` factor from (A)'s right side breaks the factorisation;
+- dropping the `(1+u)` factor from (A)'s right side breaks the factorization;
 - replacing `2^{D+E}/3^D` by `3^D/2^{D+E}` in (B) inverts the cap and it fails;
 - replacing `2 log_2 3 − 3` by `log_2 3 − 2` in (C) makes the coefficient
   negative and the series diverge;

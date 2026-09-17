@@ -60,7 +60,7 @@ Mathematik, Bonn, MPI/87-20" (page 186), the report that de Weger's
 tract cites as Yu [1987], "to appear in Acta Arith.", and quotes as its
 Lemma 2.6 (recorded on the
 [[library/de_weger_1989_algorithms_diophantine_equations/lemma_2_6|de
-Weger card]]); the acknowledgement on page 112 says the research was
+Weger card]]); the acknowledgment on page 112 says the research was
 done at the Max-Planck-Institut für Mathematik, Bonn, on an Alexander
 von Humboldt fellowship. The print's title omits the "the" of the
 report's title. The report itself is not held; what this card compares

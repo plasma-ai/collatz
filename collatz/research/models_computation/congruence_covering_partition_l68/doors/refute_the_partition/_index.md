@@ -8,7 +8,7 @@ desc: |
   while refuting two statement wordings -- the lo quantification and
   the layer-1 identity -- both repaired at source, the two refuting
   legs now permanent evidence legs. The attack surface stays
-  catalogued here.
+  cataloged here.
 tags: []
 sources: []
 status: walled

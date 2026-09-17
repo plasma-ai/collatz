@@ -27,7 +27,7 @@ convergent t-subsequences stabilize every finite read set, so the
 slope rows remain pure alpha rows. Second, CRT supplies boundary
 residue classes on which every u in U reads a pinned finite depth,
 so the beta-free cancellation of the shallow form has a finite-U
-analogue with those classes in place of 2 mod 4.
+analog with those classes in place of 2 mod 4.
 
 **Why dormant.** Nothing downstream consumes a finite-U kill: every
 committed row in the door program is stated at U_PRIMARY. The

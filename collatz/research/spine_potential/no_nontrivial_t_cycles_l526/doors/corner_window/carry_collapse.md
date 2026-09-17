@@ -175,7 +175,7 @@ obvious escape from the wall above — move the instrument inward, where the
 endpoints are unknown orbit points — is not an escape but a \(10^{18}\)-fold
 price increase on the same mechanism.
 
-*Scope limit:* the corner numbers characterise the two 2.13 witness
+*Scope limit:* the corner numbers characterize the two 2.13 witness
 profiles' drift walk, not every admissible corner word.
 
 ## Sign site and twin

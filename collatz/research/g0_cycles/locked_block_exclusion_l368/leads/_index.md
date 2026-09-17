@@ -30,7 +30,7 @@ L368's lock census and frontier.
 [[research/g0_cycles/locked_block_exclusion_l368/leads/two_binade_calculus/_index|two_binade_calculus/]]: Open lead: three doors name one missing object. L348's
 cross_block_complexity (exit/entry letter calculus between
 windows), this claim's multi_block_cycles (three-letter
-rank-rotation analogue), and L329's multiblock_pinning gate are
+rank-rotation analog), and L329's multiblock_pinning gate are
 the same two-binade extension of one proved engine: the
 two-letter cut dichotomy with an exact integer image gap. The
 cut-backchain identity makes L413's certified chain walk its

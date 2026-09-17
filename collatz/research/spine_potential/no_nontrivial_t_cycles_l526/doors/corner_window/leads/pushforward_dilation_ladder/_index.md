@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/pushforward_dilation_ladder/evidence/_index|evidence/]]: Machine evidence for the pushforward_dilation_ladder lead: main.py
 drives four stdlib-only exact-arithmetic engines — the corrected
-ladder and corner factor-mismatch certificate with the analogue
+ladder and corner factor-mismatch certificate with the analog
 battery and mandatory controls, the weight-agnostic wall with the
 m = 5 cousin-rig counter-models, the scarcity currency pre-kill,
 and the independent third implementation with the free-ring
@@ -132,7 +132,7 @@ monomials by \((i,j)\leftrightarrow3^i2^j\) and let \(w:\mathbb N^2\to R\) be an
  \qquad (D_2w)(i,j)=w(i,j{+}1),\quad (D_3w)(i,j)=w(i{+}1,j).
 \]
 
-The literal block factor is the character specialisation
+The literal block factor is the character specialization
 \(w_\eta(i,j)=e_\Delta(\eta3^i2^j)\), under which \(D_2w_\eta=w_{2\eta}\),
 \(D_3w_\eta=w_{3\eta}\) and \(F_{a,k}[w_\eta]=f_{C(a,k)}(\eta)\).
 
@@ -150,7 +150,7 @@ case the surviving factors have every 3-exponent raised by one, in the second
 every 2-exponent. Neither split reads a value of \(w\). ∎
 
 Equating them at level \(a+1\) gives the **2-3 shuffle relation**, which at the
-character specialisation reads
+character specialization reads
 
 \[
  f_{a,k}(\eta)+e_\Delta(2^a\eta)f_{a,k-1}(3\eta)

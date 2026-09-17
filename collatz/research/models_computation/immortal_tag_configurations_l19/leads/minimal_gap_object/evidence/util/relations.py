@@ -249,7 +249,7 @@ def main() -> int:
                         key = (delta, kind_s)
                         relation_log.setdefault(key, set())
                         for form, value in forced.items():
-                            # normalise: report  (coeffs) = value / (Q h)
+                            # normalize: report  (coeffs) = value / (Q h)
                             relation_log[key].add((form, Fraction(value, Q * h)))
             if len(verdicts) != 1:
                 failures.append(

@@ -9,7 +9,7 @@ Standard library only; every acceptance decision is exact integer arithmetic.
 Self-contained: it re-implements T, d, D3, the anchor stream and the 2-adic
 realizer rather than importing them, so it is a check and not a restatement.
 
-D3 is computed by materialising the orbit to the value 1 and adding the exact
+D3 is computed by materializing the orbit to the value 1 and adding the exact
 contribution of the 1,2,1,2 tail; no analytic truncation rule is used, so
 LEMMA Gamma and LEMMA B are never assumed by the routine that tests them.
 """

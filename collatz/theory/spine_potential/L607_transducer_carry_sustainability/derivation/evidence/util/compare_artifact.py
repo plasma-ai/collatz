@@ -179,7 +179,7 @@ def main():
             print(f"   exact k={k}: {sorted(ex)}")
             print(f"   ghost k={k}: {sorted(ghost)}")
 
-        # does the exact relation stabilise in height?
+        # does the exact relation stabilize in height?
         heights = sorted(per)
         tails = {}
         for h in heights:

@@ -12,7 +12,7 @@ base 5 it is not.  So the natural candidate separating statement is
     (SC)   C(A,K) < Delta   ==>   N(0) = 0.
 
 This engine tests (SC) on the corpus's own falsification ground: the reachable
-analogue cells of base 3, plus bases 5 and 7 as the cousin rigs.  A candidate
+analog cells of base 3, plus bases 5 and 7 as the cousin rigs.  A candidate
 currency that fails on the calibration ground is pre-killed before any
 instrument is built on it.
 

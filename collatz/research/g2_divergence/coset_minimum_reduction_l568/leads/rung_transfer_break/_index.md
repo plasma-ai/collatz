@@ -20,7 +20,7 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/_index|evidence/]]: Machine evidence for the rung-transfer break, labelled by what each
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/_index|evidence/]]: Machine evidence for the rung-transfer break, labeled by what each
 file actually checks: main.py asserts the refutations and both
 circularity identities (exit 0 = green); adversarial.py asserts only
 its four guarded-fragment R2 rows (membership, scalar, anchor-lift,
@@ -72,7 +72,7 @@ with the two counterexample cells recorded below as the narrowing
 witness; the CIRC-2 consequence sentence is reworded to the equivalence
 the identity proves, not an impossibility; and the two author evidence
 legs with no failing input (`window_census.py`, and all but the R2 rows
-of `adversarial.py`) are relabelled as printed reports here and on the
+of `adversarial.py`) are relabeled as printed reports here and on the
 evidence index — their assertion-bearing reproduction is the verifier's
 independent legs. No surviving formula changes. The lead remains
 author-recorded.

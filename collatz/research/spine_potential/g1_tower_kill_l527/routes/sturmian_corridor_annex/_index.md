@@ -102,7 +102,7 @@ not apply here. Library check precedes any web fetch
   VERIFICATION OWED before B2 is assessed: the candidate p-adic Mahler
   body must be checked at the 2-adic point in print — the named p-adic
   Mahler treatment appears to live in positive characteristic, and no
-  2-adic-point analogue of the Nishioka-type value statement has been
+  2-adic-point analog of the Nishioka-type value statement has been
   confirmed in print; a citation that does not survive this check
   moves B2 from library/_index.md work to new mathematics.
 

@@ -65,7 +65,7 @@ not absent from Anc(1) -- 3 itself converges.
 **Exact but thin.** Each ray has counting function ~ log_2 x: density
 zero. The value of (c) is as the first template of the target shape -- an
 explicit congruence-defined family whose backward recursion closes with
-equality. The exact-cover program hunts positive-density analogues; the
+equality. The exact-cover program hunts positive-density analogs; the
 rotation structure ([[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]],
 which consumes (c) to absorb ray subtrees) and the child-count identity
 ([[theory/g2_divergence/c1/L36_child_count_identity/_index|L36]], whose composition
@@ -79,7 +79,7 @@ m == 2 (mod 6), hence m == 2 (mod 3), so the ray equality (c) holds
 **verbatim** above multiples of 3 (the evidence checks it). Clauses (a),
 (b), (d) are where the sign lives: Cm has at least the cycles through 1
 (1 -> 2 -> 1), through 5 (5 -> 14 -> 7 -> 20 -> 10 -> 5), and through 17,
-so the Cm-analogue of Anc(1) provably misses the other cycles' basins. The
+so the Cm-analog of Anc(1) provably misses the other cycles' basins. The
 +1 enters this claim only through (a) + (d) -- which cycle exists and what
 reaches it -- never through the ray structure (c). Any proposed cover
 mechanism relying solely on (c)-type local closure is therefore sign-blind
@@ -93,12 +93,12 @@ through Anc(1) membership deliberately). `evidence/main.py` verifies the
 cycle and attachment structure from L12's preimage formula, checks the ray
 equality and the exact count above 3-multiples by backward breadth-first
 search, and runs the cousin blocks: verbatim ray equality under Cm plus the
-explicit Cm-cycles through 1, 5, and 17 that break the (a)/(d) analogues.
+explicit Cm-cycles through 1, 5, and 17 that break the (a)/(d) analogs.
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
 L13 as the backward-tree lane's global shape: one cycle, one tree entry,
 and the first equality-grade exact subsystem -- the density-zero
-template the exact-cover program hunts positive-density analogues of]].
+template the exact-cover program hunts positive-density analogs of]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), consuming

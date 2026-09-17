@@ -1,7 +1,7 @@
 """Driver: the 2^(3r+1) Mersenne-shadow dictionary and exit law.
 
 Exhaustive exact check over all positive odd x below 2^20; exits 0 on zero
-dictionary/exit-law failures with both neighbouring constants refuted.
+dictionary/exit-law failures with both neighboring constants refuted.
 """
 import sys, runpy, os
 sys.argv = ["probe.py", "--max-x-exclusive", str(2**20)]

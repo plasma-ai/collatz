@@ -3,7 +3,7 @@
 
 The author's U_2 checker uses forward signature refinement and all-pairs
 greatest-fixed-point deletion.  This leg instead reads the frozen table directly
-from ``git archive`` and minimizes the labelled transition system by queued
+from ``git archive`` and minimizes the labeled transition system by queued
 reverse-preimage splitters.  The remaining checks rederive the repaired
 modulus-axis algebra, the six-phase DEC invariant, the five-observation floor,
 the valuation threshold, and Corollary G with integers and ``Fraction`` only.

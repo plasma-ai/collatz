@@ -32,7 +32,7 @@ minimum exactly at position 0.
 
 This engine verifies:
   (1) the theorem empirically: random block words in the regime at three
-      analogue cells (and synthetic descending words), rational T-orbit
+      analog cells (and synthetic descending words), rational T-orbit
       simulated exactly (Fractions), min index must be 0 -- and a PLANTED
       CONTROL family violating the regime (lambda*k - e < 0 blocks first)
       where the min must move off 0 in at least one case;

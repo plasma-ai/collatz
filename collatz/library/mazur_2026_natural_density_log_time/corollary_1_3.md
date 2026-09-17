@@ -59,7 +59,7 @@ non-claims, including that descent below √N is not arrival at 1. The paper
 (page 4) and the publisher's boundary record both confine the lower clock to
 this corollary and its square-root target: it says nothing about the general
 growing-threshold theorem and nothing about Syracuse time, where equality in
-Lemma 7.1 along a chain of halvings has no analogue. The formal counterpart
+Lemma 7.1 along a chain of halvings has no analog. The formal counterpart
 `ndRhinRawCollatzSqrtLogTimeBracket` records natural density one of the set
 of positive N having a witness with all four conditions of (6), the pointwise
 clause being the separate theorem `Tao.collatz_sqrt_hit_time_lower`; see the

@@ -54,7 +54,7 @@ to the stated totals.
 
 INDEPENDENT ADJUDICATION (pin 9b36b5b9). Verdict: refuted-as-stated on the
 dependency clause, not on the conditional cancellation/coset algebra. The
-verifier independently cancelled denominators and rebuilt bridge blocks, and
+verifier independently canceled denominators and rebuilt bridge blocks, and
 found no conditional-algebra counterexample; nevertheless the actual bridge
 rides the out-of-batch tier-0 parity-transfer/shift-coordinate chain, so no
 survival filing or stronger rung follows. The corrected dependency inventory
@@ -170,7 +170,7 @@ For a class representative `π`, with `Δ, S, B = 2^S, F = 3^Δ - 2^S`,
    `min_k 2^{kΔ}·⌈M·3^r/B^k⌉ < ord_{M·3^r}(B)`, that pair is dead.
 4. Otherwise **exact decision (§8) on a safe superset**: every
    reachable reduced numerator lies in the CRT set
-   `X = c⟨3⟩_M × (Z/3^r)^*` (§4), parametrised by
+   `X = c⟨3⟩_M × (Z/3^r)^*` (§4), parametrized by
    `(a, b) ∈ Z/A × Z/E` (`A = ord_M(3)`, `E = φ(3^r)`; 2 is a
    primitive root mod `3^r`) with `n ↔ (c·3^a mod M, 2^b mod 3^r)`.
    Multiplication by `B` translates `(a, b)` by `(Δ, S)` because
@@ -260,7 +260,7 @@ survivors and zero unresolved at every period of 15–26 that has exact
 pairs**: all 157,843 exact pairs and all 7,939,101 candidate orbits,
 every orbit re-walked from a second anchor. And `-1 ∈ ⟨3⟩ (mod M_π)`
 fails at all 15 tracked conductors, so `-c⟨3⟩` really is a disjoint
-coset rather than the same one relabelled — the run is not a
+coset rather than the same one relabeled — the run is not a
 tautology. The periods with no exact pairs are lane-symmetric for
 free: (T7) is sign-blind and the criterion does not see `c`. So the
 period-15–26 boundary computation is lane-symmetric outright. Periods
@@ -270,7 +270,7 @@ coset and remain the twin-side gap — a matter of compute, not an obstruction.
 **Enumeration note (why the `2^L` ceiling is not a boundary).**
 Supercriticality `3^{L+K} > 2^{2L+K}` forces `K > 0.7095·L` depth-2
 blocks, so the domain is `Σ_{K > 0.7095·L} C(L, K)`, a small fraction
-of `2^L` — sweeping all `2^L` masks was an implementation artefact of
+of `2^L` — sweeping all `2^L` masks was an implementation artifact of
 earlier sweeps, not a bound. The pattern counts above are
 independently cross-checked against the Möbius primitive-necklace
 formula `Σ_{d | gcd(L,K)} μ(d)·C(L/d, K/d)` summed over the
@@ -510,7 +510,7 @@ is zero, i.e. `a = 0`, contradicting `a > 0`. ∎
 
 so the non-3 part of `o` is constant in `r ≥ 1` and its 3-part is
 `3^{max(v_3(ord_{M_π}(2)), r-1)}`. Hence `g_r` is non-decreasing in
-`r` and **stabilises at `r = 1 + v_3(S)`**: checking
+`r` and **stabilizes at `r = 1 + v_3(S)`**: checking
 `0 ≤ r ≤ 1 + v_3(S)` proves (T7) for every `r ≥ 0`.
 
 **The `D | q` shortcut is invalid** — this fence is the section's
@@ -647,7 +647,7 @@ number of breaking primes among the prime factors of `3^Δ - 2^S` is
 about `ln ln F/(S(S-1))` per layer — of order `10^{-4}` at the
 corollary's scales — so the exhaustive census above and the trial
 sweep (no `p ≡ 1 (mod S)` with `p ≤ 2·10⁶` divides any
-prime-`S` layer's conductor through period 36) are the expected behaviour, not
+prime-`S` layer's conductor through period 36) are the expected behavior, not
 luck: the first failure of the prime-`S` hypothesis is heuristically
 far beyond any computationally reachable period. (Heuristic, quantified
 by the lemma; no claim that failures never occur.)
@@ -874,7 +874,7 @@ scratch in exact integers: necklace enumeration with the Möbius
 cross-check, the standing closed forms, certified orders
 (factorization by trial division plus deterministic Miller–Rabin,
 verified by multiply-back; each order certified by pow-check plus
-prime-divisor minimality), the stabilised-`r` covering check —
+prime-divisor minimality), the stabilized-`r` covering check —
 asserting 129 classes/116 phase-killed at 15 and 155/19 at 16;
 (2) Lemma P1's hypotheses and conclusion re-verified on three
 recorded instances and the T7-prime hypothesis checked on the full
@@ -905,7 +905,7 @@ MITM completeness argument (each allowed word pins one residue mod
 `B^2`; `q < B^2` throughout); the census's primitivity and
 supercriticality filters; the §9 leans exactly as listed in §1; the
 split-run bookkeeping of the sweeps; §9b's covering argument, `g_r`
-stabilisation, structural ceiling and 2-run facts, the T7-prime
+stabilization, structural ceiling and 2-run facts, the T7-prime
 corollary and Lemma P1; and §1's transversal lemma and the
 author-recorded 15–32 extension reports' heavy sweeps (three
 implementations at 15–26, two at 27–29, one at 30–32, as recorded

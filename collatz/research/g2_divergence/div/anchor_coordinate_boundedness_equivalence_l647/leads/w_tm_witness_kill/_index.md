@@ -88,7 +88,7 @@ through the cylinder ladder.
 **What would sharpen this.**  An independent fresh-context audit of the
 composed chain (the candidate proof is complete in the preserved
 audit); then the AB/BA embedding template run over the automatic-word
-catalogue (Stern, paperfolding) — each new word that lands is another
+catalog (Stern, paperfolding) — each new word that lands is another
 decided point of the immune family, and a template that lands uniformly
 would be the family statement this entry expressly does not make.
 

@@ -6,7 +6,7 @@ desc: |
   (verify_lot1.py) — target-first code-automaton paths, an
   adversarial de Bruijn prefix with exact-integer band recovery,
   and independent series enclosures of h0 and c* — and the
-  catalogue of inputs that make each leg fail, from the de Bruijn
+  catalog of inputs that make each leg fail, from the de Bruijn
   count mutation to the collapsed h0 interval.
 tags: []
 sources: []

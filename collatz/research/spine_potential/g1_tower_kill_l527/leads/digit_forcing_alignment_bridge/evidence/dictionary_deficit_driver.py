@@ -1,6 +1,6 @@
 """Independent CONVERGE verifier for the 1.20 attack product, plus the new work.
 
-Nothing here is imported from or modelled on `tmp/attack/bridge_driver.py`.
+Nothing here is imported from or modeled on `tmp/attack/bridge_driver.py`.
 w* is rebuilt from the rule stated on the corpus page
 (`collatz/research/spine_potential/g1_tower_kill_l527/leads/reanchor_realizer_pinch/_index.md`,
 THEOREM T: window `W(L, kappa)`, blocks `L_i = 2^(i+4)`, `kappa_i = 25(i+1)`),

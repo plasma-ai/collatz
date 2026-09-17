@@ -179,7 +179,7 @@ never consumed.
   a translation-based kill would be dishonest. The honest
   reconstruction is F3-T's: DEF_c(r, E) = [the one signed system
   reaches fixed point c in shape (r, E)] — target-point LOCATION,
-  the exact analogue of L256's BSD(c; n) = BSD(+1; c*n): leg (iii)
+  the exact analog of L256's BSD(c; n) = BSD(+1; c*n): leg (iii)
   T3. By F3-M the same read is the solvability of the C2'a
   congruence over the (r, E) word population: also leg (iv). Doubly
   dead.

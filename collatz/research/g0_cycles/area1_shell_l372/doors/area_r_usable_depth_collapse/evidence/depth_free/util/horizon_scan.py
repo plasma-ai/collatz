@@ -1,7 +1,7 @@
 """Structured scan: is the depth-free frame a one-parameter condition?
 
-The size count in `03_depth_coordinate_evidence.md` says the normalisable
-2-power is m_2 = min(b_r, E_{S_1} - 1) and the normalisable 3-power is 0, while
+The size count in `03_depth_coordinate_evidence.md` says the normalizable
+2-power is m_2 = min(b_r, E_{S_1} - 1) and the normalizable 3-power is 0, while
 every defect monomial has the same size up to the balanced word's bounded
 discrepancy.  If that is right, certification should depend almost entirely on
 E_{S_1} -- the height at the FIRST moved seam -- and hardly at all on S_2, S_3.

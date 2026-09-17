@@ -159,7 +159,7 @@ Readings the chart forces, each with its warrant named:
 Attribution, exact: the theorem-shaped content is the criterion algebra
 above — immune implies silent. The sharper reading on the wall page —
 that the family's firing condition is the negation of a bound H1 cannot
-force — is that page's paragraph labelled *Consequence for the roadmap
+force — is that page's paragraph labeled *Consequence for the roadmap
 (judgment)*, consumed here as recorded judgment, never as part of the
 proposition's proof.
 

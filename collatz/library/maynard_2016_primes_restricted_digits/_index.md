@@ -63,8 +63,8 @@ exponent c < 1 -- beaten below capacity by supply, not per-block packing]],
 [[research/g2_divergence/ks_mass_closing_composite_l565/doors/up_window_tail/_index|L565's
 up-window-tail door, which states the two doors want the same theorem]], and
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|L568's
-digit-fibre-count lead, where the periodic core needs an upper bound on a
-digit-restricted fibre count]]. The direction splits: the two doors want the
+digit-fiber-count lead, where the periodic core needs an upper bound on a
+digit-restricted fiber count]]. The direction splits: the two doors want the
 hard lower-bound half (supply -- many digit-constrained survivors, the direction
 the full circle method exists for), the lead the easy upper-bound / major-arc
 half of the same decomposition. Prospective -- the three pages name the shared
@@ -89,15 +89,15 @@ on page 33. That proof text was not verified, algebraically compared or used
 to supply a missing assessed premise. The record keeps implicit-domain
 interpretations distinct from explicit source hypotheses. It verifies no source
 proof, main prime theorem, other result, consumer application, exclusion,
-decimal-to-other-base or fibre transfer, formal domain closure, or tier.
+decimal-to-other-base or fiber transfer, formal domain closure, or tier.
 
 The paper remains a template, with no estimate imported: L568's
-digit-fibre-count lead names the Lemma 10.2-10.4
+digit-fiber-count lead names the Lemma 10.2-10.4
 ℓ¹/moment/level-set kit as transferable only at the price of re-proving
 two block-matrix spectral bounds ("an obligation, never an assumption")
 and records a base-power exclusion using Lemma 10.1's conditions
 (`q_1 > 1`, `(q_1, 10) = 1`). Those conditions have been checked against
 the printed statement; the exclusion verdict has not been assessed here.
 L393's two-band-residual and L565's up-window-tail doors and L568's
-fibre-lattice route name the same template shape. Their proposed uses and
+fiber-lattice route name the same template shape. Their proposed uses and
 the other named results are outside this statement extraction.

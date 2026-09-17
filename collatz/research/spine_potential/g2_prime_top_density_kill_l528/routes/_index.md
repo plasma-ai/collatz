@@ -87,7 +87,7 @@ firing-condition card.
 cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze held at tier 0 with its clearance
 contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
-both tier 1, its WITHOUT-FLOOR programme insurance only), one
+both tier 1, its WITHOUT-FLOOR program insurance only), one
 gap: entry 4, the CARRY face, owned by this front, is the whole
 remaining obligation and equals the unsplit {Div and H2} = empty
 (the PF-H2-minus residual lead).
@@ -277,7 +277,7 @@ binary support of the fixed seed nu(w). Held prefix at tier 1;
 the tape face makes the kill a digit statement, the stratum
 trichotomy prices the archimedean channel out of two strata, and
 the confinement ledger is the instrument shelf on the canonical
-cell. Gaps g1-g4; g1 (pointwise non-stabilisation) is the
+cell. Gaps g1-g4; g1 (pointwise non-stabilization) is the
 posed sub-problem — first proved class and prior-art instance
 close on carry_nonstabilisation_principle. Tier 0.
 

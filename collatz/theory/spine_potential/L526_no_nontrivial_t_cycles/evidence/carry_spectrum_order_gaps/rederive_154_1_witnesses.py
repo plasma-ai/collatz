@@ -115,7 +115,7 @@ def universal_ladder(height: int, length: int) -> list[Fraction]:
 
 
 def caps(a: int, k: int) -> tuple[Fraction, Fraction, Fraction]:
-    """(B_H, B_L, B) in normalised coordinates, per universal_ladder_lemma.md."""
+    """(B_H, B_L, B) in normalized coordinates, per universal_ladder_lemma.md."""
     h = a - k
     b_h = Fraction(4 * (2 ** (h + 1) - 1))
     b_l = 8 * (Fraction(3, 2) ** (k + 1) - 1)

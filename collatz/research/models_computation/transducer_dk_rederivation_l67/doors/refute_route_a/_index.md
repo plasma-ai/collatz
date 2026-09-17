@@ -25,7 +25,7 @@ is a finite machine-checked statement, so the wall is the evidence
 itself, re-established on every run, plus the failure of every attack
 below. A refuter who finds a fresh angle should push here first.
 
-**The attack surface, catalogued.** The claim can be false in
+**The attack surface, cataloged.** The claim can be false in
 exactly four ways, and each names its attack:
 
 1. **The encoding bridge lies.** If any pipeline operation broke

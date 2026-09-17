@@ -15,7 +15,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|..]]
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/block_compression/_index|block_compression/]]: The block_compression page's engines (stdlib, exact): Lemma A on
-1387 block configurations, the analogue and sub-octave occupancy
+1387 block configurations, the analog and sub-octave occupancy
 rows, the corner comb family with the max-gap ladder, the exact IFS
 covering check and N_occ bound with the depth-20 hardened rows, the
 P(n) prefix census through n = 32, the comb-family membership
@@ -52,7 +52,7 @@ the suite with planted controls and a deterministic rerun.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/mcld_program/_index|mcld_program/]]: The MCLD program page's engines (stdlib, exact): main.py — the
 exact battery over the page's sections (transfer identity,
-occupied-fibre wall, thresholds, measures);
+occupied-fiber wall, thresholds, measures);
 converge_collapse_population.py — what the zero-one collapse
 consumes on the toy cells; converge_independent_moment.py — an
 independent re-derivation of the toy annealed moment;
@@ -75,7 +75,7 @@ conditions, the Delta > 2^(A-74) certificate, Theorems 1-6, the
 blindness control, the twin split; resolve_check.py — the
 independent fourth implementation: ln-free certificates, Theorems
 1-6 on fresh data, the safe constants pinned, Theorem 7;
-sieve_calibration.py — the Section-5a analogue cells: survivor
+sieve_calibration.py — the Section-5a analog cells: survivor
 counts, reachable sets, head/tail synergy.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/relative_phase_wall/_index|relative_phase_wall/]]: The relative_phase_wall page's engines (stdlib, exact; Delta is
@@ -97,7 +97,7 @@ integers, and the corner comparisons at Decimal 300/500. Expected:
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/universal_crossing_collision/_index|universal_crossing_collision/]]: The universal_crossing_collision page's engines (stdlib, exact
 integers): main.py — N1 on real crossing pairs, N2's bounds and
-adjacent specialisation, N3's run-length identity, N4 on conductor
+adjacent specialization, N3's run-length identity, N4 on conductor
 vectors, N6's parity criterion, plus exit-1 controls;
 third_check.py — a fully independent second battery with its own
 harness and RNG; p1_multiplicity_check.py — the completion-side

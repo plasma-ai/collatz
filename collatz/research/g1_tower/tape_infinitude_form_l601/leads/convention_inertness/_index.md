@@ -129,15 +129,15 @@ word has an all-ones tail from `k`, so every later position has depth `⊤` and
 is pd outright; take `K₀` itself. Otherwise `runDepth w k = D` is finite, and
 the ceiling above forces every `m ≥ k` to have finite depth with
 `3d(m) + 2k ≤ 3D + 2m`, i.e. `φ(m) ≤ φ(k)`. So the ℕ-valued deficit
-`φ(k) − φ(m)` is defined on the whole tail `m ≥ K₀`; minimise it. The
-minimiser `m₀` satisfies `φ(m) ≤ φ(m₀)` for every `m ≥ m₀`, so `m₀` is pd and
+`φ(k) − φ(m)` is defined on the whole tail `m ≥ K₀`; minimize it. The
+minimizer `m₀` satisfies `φ(m) ≤ φ(m₀)` for every `m ≥ m₀`, so `m₀` is pd and
 `m₀ ≥ K₀`. ∎
 
 The content is that a bounded-above set of integers attains its maximum. The
 consequence is that the `∃ K₀` in `Fidelity.lean`'s boundary `example` adds
 nothing: **the class on which `WordH1` is vacuous is exactly the pd-free
 class**, and it is exactly `{w : φ_w unbounded above}`. That is a clean
-characterisation of the boundary the whole convention question is about.
+characterization of the boundary the whole convention question is about.
 
 ## THEOREM (pd is an anchor-only record, in word coordinates)
 
@@ -206,15 +206,15 @@ All on `propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no new axiom.
 
 - The pd-recurrence transport is one-directional: a non-realized word may
   still have recurrent pd positions. The stratum result therefore narrows the
-  enemy class but does not characterise it.
+  enemy class but does not characterize it.
 - `anchor_supply_bound` is a ceiling. The floor — the divergent-side rate law
   `break_ledger_rate` demands — is untouched.
 - The reduction content of the first two theorems is SUBSUMED by the existing
-  `tifStar_iff_canonical` (`Minimal.lean`), which localises TIF\* to canonical
+  `tifStar_iff_canonical` (`Minimal.lean`), which localizes TIF\* to canonical
   realizer words outright — a strictly stronger narrowing. What is new here is
   pointwise and definitional: statements about *individual* words
   (`wB_not_realizes`, `not_hasFiniteBinarySupport_of_not_pd`) and about the
   *convention* (`tifStar_iff_recurrent`), neither of which the canonical
-  localisation gives. Read as enemy-class narrowing, this lead adds nothing;
+  localization gives. Read as enemy-class narrowing, this lead adds nothing;
   read as whole-statement fidelity, it closes the surface the L601 fidelity
   audit called defective.

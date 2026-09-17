@@ -34,7 +34,7 @@ SCOPE.  Everything here is ladder-grade support for an open lead, not a
 claim of record.  (1) and (3) are exact integer and rational arithmetic and
 carry their stated ranges; the counting is b-blind, so the reciprocal bound
 in (3) states one and the same number for the b = +1 root set S_V and for
-the b = -1 never-dip analogue (whose embedding into coefficient survival is
+the b = -1 never-dip analog (whose embedding into coefficient survival is
 strict at every level).  (2) is a finite fidelity check of a symbolic
 inequality chain over stated windows -- it corroborates the chain, it does
 not establish it.  (4) is a measurement over a finite census: the twin

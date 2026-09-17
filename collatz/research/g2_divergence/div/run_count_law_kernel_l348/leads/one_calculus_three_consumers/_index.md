@@ -39,7 +39,7 @@ missing extension past one binade three doors ask for under three names:
 claim's cross_block_complexity door, the exit/entry letter calculus between
 windows toward a global corridor-complexity bound]];
 [[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/_index|L368's
-multi_block_cycles door, the three-letter rank-rotation analogue on a
+multi_block_cycles door, the three-letter rank-rotation analog on a
 two-block window]]; and
 [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|L329's
 multiblock_pinning door, the position-tracked D-block count behind its

@@ -27,7 +27,7 @@ audited at every node by an independent carry satisfying
 3^D n_min + c = 2^N y), reproducing every recorded exact minimum
 (log2 min Phi rising 47.42 to 57.94 from j = 20 to 24), zero
 codes with Phi <= 1024 at any j = 5..24, and the sign-flipped
-twin's exact bounded analogue 5(8/9)^j.
+twin's exact bounded analog 5(8/9)^j.
 
 ***
 
@@ -95,7 +95,7 @@ node by an independently updated carry satisfying
 `10.519029523080` bits, so the pre-registered `<= 1`-bit plateau
 counter-signal is FALSE; no code has `Phi_j <= 1024` at any
 `j = 5..24`; the sign-flipped periodic twin has the exact bounded
-analogue `5 (8/9)^j`, decreasing.  The compactness gap, part of this
+analog `5 (8/9)^j`, decreasing.  The compactness gap, part of this
 entry: the minimizing code CHANGES with depth (changing ancestries), so
 the exhaustive table exhibits growth without producing any coherent
 infinite enemy — the census proves no divergence statement and none is

@@ -212,7 +212,7 @@ this page. No Lean declaration exists for this claim in this tree.
   two statement wordings, repaired at source, repair re-verdicted NOT
   REFUTED; the two refuting legs are permanent evidence legs and the
   second route is preserved runnable.
-- [x] The recorded attack surface is catalogued and walled --
+- [x] The recorded attack surface is cataloged and walled --
   [[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition]].
 - [ ] A growth law for the minimal ND_k automaton sizes --
   [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|ndk_growth_law]]

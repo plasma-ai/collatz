@@ -130,6 +130,6 @@ count difference is carried purely by the additive +-1 channel —
 the u-fiber over A === 1, where psi acts as u -> 1 - u and the
 defect is always the zero-state pair {(1,0), (1,1)}. Sign-blindness
 of the two rigs dies precisely on the 2-adic marginal stratum, the
-non-archimedean analogue of the archimedean marginal band
+non-archimedean analog of the archimedean marginal band
 (multiplier M = 6^D in [1/6, 6]; L44 terrain, interpretation only —
 nothing here consumes it).

@@ -64,7 +64,7 @@ inside the carry `c_w`.
 **The L561 segment reading.** Through the F1 identity
 `m(w) + 5 = 3^{2k_2+1} M` with `M = rep_{3^{2k_1}}(2^{-1} 8^{-k_2})` —
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's M_n(k) at
-n = 2k_1, the same expression and not an analogue]], as L548's body records —
+n = 2k_1, the same expression and not an analog]], as L548's body records —
 the floor becomes certified early-position data on the cube coset:
 
 ```
@@ -89,7 +89,7 @@ only 4 (`k_2 = 9`, floor `(5*10^9+5)/3^19 = 4.30...`), the congruence
 excludes 5. What the floors and that congruence certify is visitation-order
 data in precisely the sense
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|L561's
-full-fibre lead relocates the open proper-segment question to — the order of
+full-fiber lead relocates the open proper-segment question to — the order of
 visitation, never which values occur]]: at every conductor with `k_1 >= 27`
 neither 4 nor 5 occurs in the canonical window's first ten positions — floors
 alone leave 5 open only at `k_2 = 9`, and the congruence closes it

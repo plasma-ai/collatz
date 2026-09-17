@@ -986,9 +986,9 @@ last jump index obeys `5J+7 <= K_J <= log2 X*`, so `J <= (log2 X* - 7)/5`;
 bound at a stated rate, and only the jump-index bound itself is missing.
 
 **(SHIFT-ID) What `c_n` is in the corpus's vocabulary.**  `m_{n+1} = m_n +
-c_n 2^{K_n}` is the event-clock analogue of the filed DICT shift
+c_n 2^{K_n}` is the event-clock analog of the filed DICT shift
 `n_min^+(j) = n_min(j) + t_j 2^{N_j}` (a different clock — event vs return
-block — so an analogue, not the same object), and (LIFT) is an exact closed
+block — so an analog, not the same object), and (LIFT) is an exact closed
 formula for a shift of that species.  It is manifestly NON-LOCAL in the
 run/reset stream (it reads the whole carry `kappa_n`), which **confirms** the
 filed non-locality judgment ("`t_j` is not a function of any reset window of
@@ -1095,7 +1095,7 @@ bounded by a constant.
 Jump-stream profiles at depth 120, with the heuristic beside them: `all_h1`
 0 zeros (heuristic 3.75), `all_h2` 0 (0.469), `all_h3` 0 (0.059), `alt_12`
 1 (2.109), `alt_13` 3 (1.904), `alt_23` 0 (0.264), and the filed
-`{2,3}`-Champernowne creature 0 (0.288).  **The heuristic, labelled as such:**
+`{2,3}`-Champernowne creature 0 (0.288).  **The heuristic, labeled as such:**
 `c_n` is a residue in `[0, 2^{q_n})`, so `P(c_n = 0) ≈ 2^{-q_n} =
 2^{-(3h_n+2)}` — the chance of a free continuation is exactly `2^{-(bit cost of
 the event)}`.  Gain equals price exactly; that is the saturation signature at
@@ -1213,7 +1213,7 @@ the valuation exactly `5r+3`, so with `J_r := e+1` (odd)
 
 The first values are `J_r = 55, 1239, 22743, 1235159, 8575191, 42129623`, at
 seed-bit price `K_r = 3J_r + 9 < 2^{5r+3}`.  The full carrier integers were
-materialised and walked through `r = 3` (terminal 72,098 bits); higher rows are
+materialized and walked through `r = 3` (terminal 72,098 bits); higher rows are
 certified by exact modular arithmetic.
 
 **(E-UNIV) Every finite event word is a zero-jump continuation after one
@@ -2450,7 +2450,7 @@ that no bounded-horizon or retained-height surrogate can stand in — their
 seed varies with `K`, so they are not an infinite trajectory; and the
 aperiodic square-index reset word (`R_K = O(sqrt K)`,
 `Delta_K = alpha K - O(sqrt K)`) shows the sign is not a periodic-core
-artefact.
+artifact.
 
 The remaining obligation is the stabilization question: prove that the
 nested least-positive representatives cannot stabilize to one positive
@@ -2933,7 +2933,7 @@ quantifier, so this map warrants no claim about L528.
 ## Fence audit
 
 - No equidistribution, Weyl, density, averaging, or genericity step appears
-  in any kill; the one aggregate fact (the counting law) is labelled and
+  in any kill; the one aggregate fact (the counting law) is labeled and
   fenced out of every argument.
 - PT's 160-row carrier is used only for its exact one-hop identity; no Markov
   closure or bounded-precision iteration is asserted.
@@ -2967,7 +2967,7 @@ quantifier, so this map warrants no claim about L528.
    open.
 2. **Fence legality: PASS for the partial theorems.** Every kill step is
    pointwise exact algebra with growing precision; the aggregate facts are
-   labelled and fenced; D's Cesaro step is `epsilon_i -> 0` on one divergent
+   labeled and fenced; D's Cesaro step is `epsilon_i -> 0` on one divergent
    orbit, not an average over orbits.
 3. **`+1`, margin, ghost, twin: PASS for the partial theorems.** The sign
    sites and all controls are explicit above — the return deposit, D's
@@ -2986,7 +2986,7 @@ quantifier, so this map warrants no claim about L528.
    the theorem's domain; together with `mod8_return_criterion.py` it gives an
    explicit C/F/G/D coverage map.  Every law-grade driver has fail-loud
    checks and its advertised mutation teeth; the two measurement appendices
-   are labelled teethless and ground no law.  Generated paths are relative,
+   are labeled teethless and ground no law.  Generated paths are relative,
    and independent-location regeneration is byte-identical.
 
 Therefore this filing is ground gained and **not bar-passing**.  GAP A and
@@ -3158,7 +3158,7 @@ The door status and bar are unchanged.
 changes no door verdict, mints nothing, discharges no bar clause).**  An
 earlier version calling the carrier a "carrier reduction" is SUPERSEDED
 and must not be adjudicated: verification
-found that characterisation unsupported (the target of the equivalence IS
+found that characterization unsupported (the target of the equivalence IS
 GAP A's corner obligation on the `B = 1` face, and four independent legs out
 of the carrier all return to an already-walled object — dead-route census
 entries (D1)–(D4) above).
@@ -3288,7 +3288,7 @@ BAR, and nothing here is partial credit at the door.  Item 2 is a heuristic;
 it prices an instrument, never an orbit, and must never be consumed as an input
 to a kill.  If the program's judgment is that a predicted-false target still
 deserves a proof attempt, this proposal should be declined — it is a
-prioritisation call.
+prioritization call.
 
 ## Evidence and reproduction
 
@@ -3604,7 +3604,7 @@ threads, with their exact reopening conditions, are:
    item changes no door bar or status and is not itself a GAP-A or L528
    kill. A complete fixed-`M` reachability model must be established
    or refuted before extending the theorem program. This item
-   supersedes every "finite" characterisation of `(COVER-Q)` on this page:
+   supersedes every "finite" characterization of `(COVER-Q)` on this page:
    the question is an infinite uniform family of finite problems, with
    `L_M` membership itself an open reachability dependency.
 3. **The `Phi/Z` reopening.**  Prove an exact lower bound on `Phi_j` or `Z_j`
@@ -3731,9 +3731,9 @@ most tempting next target.  This section assesses it.  All statements tier 0; ev
 mutation teeth), `evidence/b1_census_uniform_window.py` (the uniform-window
 census and stability sweep), and the two measurement appendices
 `evidence/frontier_entropy.py` and `evidence/covering_probe.py` (model and
-probe measurements, labelled — no mutation teeth; they ground no law).
+probe measurements, labeled — no mutation teeth; they ground no law).
 
-**(RENORM) The jump-free dynamics, renormalised.**  Ladder rung: proved.
+**(RENORM) The jump-free dynamics, renormalized.**  Ladder rung: proved.
 Write a legal state as `xi_n = 2^{3h_n−1} b_n`, `b_n` odd, `b_n ≡ 5 (mod 8)` —
 which is `(NJ-UNIQUE)`'s gate.  Then (E-Z1) collapses to `xi_{n+1} =
 (3^{2h_n+1} b_n + 1)/8`, so an entire jump-free tail is the single recursion

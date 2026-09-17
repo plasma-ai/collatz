@@ -27,7 +27,7 @@ def first_anchor_deficits(D: int, g: int, k: int, m_max: int) -> list[dict[str, 
 
     With ``T^t(x)=(3^O*x+C)/2^t``, an all-one block of length ``d`` sends
     ``C`` to ``3^d*C + 2^t*(3^d-2^d)``.  A zero block changes only ``t``.
-    Thus this routine rebuilds the schedule rather than relabelling a proxy.
+    Thus this routine rebuilds the schedule rather than relabeling a proxy.
     """
 
     t = 0

@@ -340,7 +340,7 @@ print("PASS (4000 random + exhaustive small + Fibonacci/descend-by-1"
       " megacase + driver)")
 
 # ---------------------------------------------------------------------------
-# [5] proxy + fuzz budget (D1-analogue) + wraparound guard (D2-analogue)
+# [5] proxy + fuzz budget (D1-analog) + wraparound guard (D2-analog)
 # ---------------------------------------------------------------------------
 
 X0 = 2 ** 71 - 1
@@ -379,14 +379,14 @@ PSTAR, QSTAR = PTP[JSTAR], QTP[JSTAR]
 ERR = max(abs(THETAP[0] - F(PSTAR, QSTAR)), abs(THETAP[1] - F(PSTAR, QSTAR)))
 FUZZ_VAL = KCAP * ERR                     # max |K theta' - K p*/q*| over census
 PAD = max(2, math.ceil(FUZZ_VAL * QSTAR) + 1)
-# D1-analogue: the window pad spent must cover the certified scaled fuzz
+# D1-analog: the window pad spent must cover the certified scaled fuzz
 assert F(PAD - 1) >= FUZZ_VAL * QSTAR, "window pad does not cover proxy fuzz"
 print("[5] proxy: theta'-convergent q* = %d (index %d, ~1e%d)"
       % (QSTAR, JSTAR, len(str(QSTAR)) - 1))
 print("    |theta' - p*/q*| <= %.3e ; K*err over census <= %.3e ; pad = %d"
       % (float(ERR), float(FUZZ_VAL), PAD))
 
-# D2-analogue: wraparound guard. Window sits at the BOTTOM [0, W]; a true
+# D2-analog: wraparound guard. Window sits at the BOTTOM [0, W]; a true
 # candidate with {K theta'} < fuzz could have residue wrap to the TOP and be
 # missed. Excluded by best approximation on theta': for K <= KCAP < q_{J+1},
 # ||K theta'|| >= ||q_J theta'|| with q_J the largest theta'-convergent

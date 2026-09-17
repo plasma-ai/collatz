@@ -142,7 +142,7 @@ not 3n+1-specific: branch-node algebra, the chain law, the window, and
 the alpha-boost mechanism instantiate for every qn +- 1 map
 (sign-blind infrastructure at exponent grade); the C-specific residue
 is alpha's value and the sign of the correction. The evidence keeps
-the 3n - 1 and 5n + 1 analogues green as controls -- a failure there
+the 3n - 1 and 5n + 1 analogs green as controls -- a failure there
 would be the anomaly.
 
 **How to verify.** [_proof.md](_proof.md) is the complete argument:

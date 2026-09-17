@@ -7,7 +7,7 @@ Whitespace may cross source lines. Exact arithmetic classifies every display:
 ``ROUND-DOWN`` permits ``=`` only with an ellipsis or explicit truncation
 marker. Exact displays always pass.
 
-Markdown-emphasis lead-ins and parenthesised equals are parsed deliberately.
+Markdown-emphasis lead-ins and parenthesized equals are parsed deliberately.
 The only exclusions are the two semantic L148 fixture vectors, pinned by path
 and display text. Exponent-form displays are outside this rule and disclosed in
 ``OUT_OF_SCOPE``; the current exact examples are

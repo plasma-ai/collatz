@@ -4,7 +4,7 @@
 CV3 as posed FAILS.  The greedy "choose d_{n+1} to violate exactness" word
 degenerates: at every hop the valuation v = v_2(3^{d_n} b_n + 1) is 0, so
 both depth choices violate and the rule never binds; the word drifts into the
-constant depth-two neighbourhood (b_n = 3^{D_n} - 1, even), which the filed
+constant depth-two neighborhood (b_n = 3^{D_n} - 1, even), which the filed
 periodic dichotomy already closes.  Diagnostic below, both for the greedy
 rule and for its inverted twin.
 

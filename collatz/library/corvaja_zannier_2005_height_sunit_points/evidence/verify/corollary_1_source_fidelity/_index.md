@@ -92,7 +92,7 @@ retained. The complete within-page exposure was:
 
 - Page 1: identity, abstract, introduction and Theorem 1.
 - Page 2: adjacent commentary, Corollary 1, the Main Theorem and proof-strategy text.
-- Page 3: further strategy text, acknowledgements, Section 2 definitions,
+- Page 3: further strategy text, acknowledgments, Section 2 definitions,
   the Subspace Theorem, Lemma 1 and its proof reference.
 - Page 4: Lemma 2 and its proof, Proposition 1 and the opening of its proof.
 

@@ -130,7 +130,7 @@ An audit of a later form must identify the actual statement it reads instead
 of treating the pin as a verdict. Each target needs exact surviving/refuted
 scope and a disjoint harness with planted controls. The moving-target
 interval-avoidance count itself remains an open mathematical task; changing
-it to a fibre-multiplicity count would answer a different question.
+it to a fiber-multiplicity count would answer a different question.
 
 **S-unit alignment bridge.** The
 [[research/spine_potential/g1_tower_kill_l527/routes/sunit_alignment_bridge/_index|bridge core]]

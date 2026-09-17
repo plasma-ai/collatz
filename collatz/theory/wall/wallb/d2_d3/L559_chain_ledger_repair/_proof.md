@@ -36,7 +36,7 @@ therefore be applied exactly \(r\) times:
 \[
   R(x_{i+1})-R(x_i)\le-\delta.
 \]
-Summing and cancelling the \(r-1\) interior values gives
+Summing and canceling the \(r-1\) interior values gives
 \[
   R(x_{r+1})-R(x_1)\le-r\delta,
 \]

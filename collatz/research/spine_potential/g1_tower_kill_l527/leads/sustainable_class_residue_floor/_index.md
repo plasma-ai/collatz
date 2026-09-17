@@ -3,7 +3,7 @@ name: research/spine_potential/g1_tower_kill_l527/leads/sustainable_class_residu
 desc: |
   The sustainable-class residue floor: ∃G_V ↑ ∞ bounding below the least
   odd seed realizing a V-sustainable pd-interval of clock length L — any
-  growing G_V finitises (S) with explicit F(B). The fixed-t rung is
+  growing G_V finitizes (S) with explicit F(B). The fixed-t rung is
   candidate-proved; no printed antecedent. Obstructions: (a) CLOSED by
   the relaxation wall; (b) closes as a question (the pin-floor transfer
   is an identity); the counting face must supply G_V, whose problem now
@@ -44,9 +44,9 @@ mod `2^j` per word):
 > length `L` — with the prefix-through-window selection: the whole
 > initial segment ending at the window — satisfies `n ≥ G_V(L)`.
 
-Any growing `G_V` finitises: `SUST_T(B, V) ≤ G_V^{-1}(2^B)` gives (S)
+Any growing `G_V` finitizes: `SUST_T(B, V) ≤ G_V^{-1}(2^B)` gives (S)
 with an explicit `F(B)` — (S) being a sufficient condition for L527,
-strictly stronger unless finitised, never a reduction. The floor is the
+strictly stronger unless finitized, never a reduction. The floor is the
 first candidate on this ladder strictly weaker than L529 (it does not
 preclude divergence, only cheap divergence at every bitlength) yet
 sufficient for the sandwich rung. It is bar-lawful against the
@@ -390,7 +390,7 @@ census forfeits the mechanism's real strength.
 ## Assessment
 
 **What the lead offers.** A growing `G_V`
-would finitise (S) with an explicit `F(B)` — this is a real instrument
+would finitize (S) with an explicit `F(B)` — this is a real instrument
 design on the counting face, with the fixed-t rung candidate-proved and
 an exhaustive machine face. The two named obstructions (t growing
 linearly on sustainable intervals; the factor-vs-prefix bridge) are the

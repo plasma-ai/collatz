@@ -76,7 +76,7 @@ This is precisely where the \(+1\) enters. In the affine carry
 
 The sign is positive-lane data; replacing \(3n+1\) by \(3n-1\) does not
 preserve (1)–(5). (\(B_k\) is thereby the classical cycle-equation
-numerator \(\rho_k\) reparametrised — the novelty of this dossier is the
+numerator \(\rho_k\) reparametrized — the novelty of this dossier is the
 transfer in §2, never the functional.)
 
 If the orbit closes at the cell — \(x_A = x\) with \(f_A = K\) — then

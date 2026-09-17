@@ -197,7 +197,7 @@ CORNER_SIGNATURES = {
 }
 
 # What the finite 62-cell battery actually attains under the normalized mass
-# slab.  Seven E=5/E=6 rows are explicitly analogue-only; the deep-arc theorem
+# slab.  Seven E=5/E=6 rows are explicitly analog-only; the deep-arc theorem
 # eliminates them at the actual corner.
 BATTERY_SIGNATURES = CORNER_SIGNATURES | {
     (5, 0), (3, 1), (1, 2),

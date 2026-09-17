@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/_index|evidence/]]: Exact-integer evidence for the cofinal-clearance inventory fence:
 both parametric grammar families and every clearance formula, the
-zero-density CARRY specialisation with quadratic skipped mass, an
+zero-density CARRY specialization with quadratic skipped mass, an
 alternating exact slope-steering run, the two periodic predecessor
 words, and the seed-63 finite genuine-map shadow. Standard library;
 the driver writes structured JSON to a caller-selected directory.
@@ -96,7 +96,7 @@ Q_i=max(0, max_{k>i}(3d_k−2(p_k−e_i))).
 An anchor is pd exactly when `S_i≥S_k` for every `k>i`. These definitions
 imply L577(C)'s max recursion identically; they are the precise
 depth/position projection of the anchor stream, with no mantissa or orbit
-realisation added.
+realization added.
 
 ## Family P: cofinal clearance at most four
 
@@ -222,7 +222,7 @@ The density wall on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]]
 is explicitly computational evidence, not a theorem, and its search space is
 the equality family `g≡1`, `d∈{1,2}` with H2 at every anchor. Family P's
-zero-density CARRY specialisation inserts selected depths
+zero-density CARRY specialization inserts selected depths
 `H_{n+1}=2K_n+2`, outside that family; those unbounded, sparse separators are
 exactly the skipped inventory the cofinal hypothesis leaves free. The proved
 repetition law may still kill particular members as honest infinite orbits,
@@ -262,7 +262,7 @@ rephrasing of the consecutive-tail error.
 
 No member is asserted to satisfy THEOREM U, to be an infinite positive orbit,
 or to disprove L528. Every finite depth/gap prefix has the ordinary parity
-cylinder realisations already recorded on the face-freeze route, but that
-finite realisability supplies no infinite orbit. This page definitively fences
+cylinder realizations already recorded on the face-freeze route, but that
+finite realizability supplies no infinite orbit. This page definitively fences
 the cofinal-to-consecutive move at the L577 max-plus ledger level and no
 higher.

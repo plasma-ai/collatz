@@ -164,7 +164,7 @@ corrections)" as the strongest classical primitive-divisor machinery
 and walls its transport to the coprime directions; it consumes no
 statement of this paper.
 
-**Read status: claims checked.** The definitions and the programme of
+**Read status: claims checked.** The definitions and the program of
 pages 299–301, the coordinates and restrictions (3.1)–(3.3) of pages
 307–308, the case analyses of pages 308–312 (read for the bold marks and
 the printed (a, b) forms, not audited as proofs) and Théorème 4.1 with

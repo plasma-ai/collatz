@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 structural reason -- the death is of the idea as posed, not of a
 crude version:
 
-- **Linnik dispersion / large sieve / Bombieri-Vinogradov analogues**
+- **Linnik dispersion / large sieve / Bombieri-Vinogradov analogs**
   average over MANY moduli; the family has one conductor per rung, so
   the average at best re-derives the pooled/deduped null -- which the
   claim's SHAPE UNIQUENESS clause already records as the only

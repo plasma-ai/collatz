@@ -23,7 +23,7 @@ Archimedean engine with the comb structure stripped out: L573's proof
 has two engines -- a conductor-prime sieve and a one-cent fractional
 separation -- and only the sieve needs the uniform rear comb (it is
 what makes S(w) mod p affine in z^r). The separation argument alone,
-generalised, is a theorem about the whole cell.
+generalized, is a theorem about the whole cell.
 
 ## Theorem G
 
@@ -173,8 +173,8 @@ complete-period carry sum is outside the killed class.
 Theorem 21' inequality); not the floor buy (no starting value
 verified); not L369 (disjoint x-range, by step 5); not L371(iv) (its
 strip ends near T + 2^{29.96}, inside L369's slice). Honest caveat: it
-IS L573's Archimedean half, generalised -- the novelty is the
-generalisation and the architectural finding, not a second mechanism.
+IS L573's Archimedean half, generalized -- the novelty is the
+generalization and the architectural finding, not a second mechanism.
 
 **Falsehood control (non-vacuous).** The certificate, stated exactly
 with no thresholds, run over every word of every cell with K <= 8 and

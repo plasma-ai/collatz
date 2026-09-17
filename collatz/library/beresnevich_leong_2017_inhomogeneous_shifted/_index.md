@@ -78,10 +78,10 @@ the other of the two at distance at least ½‖q_K α‖ ≥ 1/(4q_{K+1}) from
 with the order of the gaps (Theorem 3, pages 4–5, "not new", proved in
 § 2.1 on pages 6–7); the proof of Theorem 1 from Theorem 3 occupies
 pages 8–11 (§ 3.1 the semi-homogeneous case, § 3.2 arbitrary γ); § 4
-(pages 11–13) gives Theorem 4 (page 12), the analogue of Theorem 1 for
+(pages 11–13) gives Theorem 4 (page 12), the analog of Theorem 1 for
 T_N^b(α, γ) = Σ_{0≤n≤N, n≠n′} 1/{nα − γ}^b with explicit constants in
 the cases b > 1 and b < 1, and Remark 6 (page 13), which notes that a
-nearest-integer analogue follows as in Corollary 1 and leaves bounds for
+nearest-integer analog follows as in Corollary 1 and leaves bounds for
 the weighted sums Σ 1/(n^a {nα − γ}^b) and Σ 1/(n^a ‖nα − γ‖^b), a ≥ 0,
 b > 0, to the reader by partial summation. Nothing past Corollary 1 is
 consumed.

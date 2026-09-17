@@ -30,7 +30,7 @@ load-bearing arithmetic facts, the mirror sign datum, and mutation
 controls — it does not exercise the polynomial hypothesis itself
 the way [[theory/models_computation/L51_per_residue_affine_impossibility/_index|L51]]'s
 evidence exercises the affine one (instance-grid UNSAT with
-independently verified Farkas duals). The degree-2 analogue is
+independently verified Farkas duals). The degree-2 analog is
 well-defined: for each small modulus M and window [N1, N2], the
 exact-rational system "t(n) = P_(n mod M)(n) with deg <= 2, t
 nonnegative on the window, t decreasing across every odd (n >= 3)

@@ -109,7 +109,7 @@ def main() -> int:
         }
         if err:
             ok = False
-    # Heuristic (labelled as such): c_n is a residue in [0, 2^{q_n}), so
+    # Heuristic (labeled as such): c_n is a residue in [0, 2^{q_n}), so
     # P(c_n = 0) ~ 2^{-q_n} = 2^{-(3h_n+2)} -- the chance of a FREE continuation
     # is exactly 2^{-(bit cost of the event)}.  This is the pay-as-you-go
     # balance at the minimum's clock, and it is why no counting argument can

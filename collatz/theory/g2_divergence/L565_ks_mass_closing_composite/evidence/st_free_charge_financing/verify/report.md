@@ -732,7 +732,7 @@ non-dipping cheap windows with gap (g>\Theta_\epsilon(j)).
    inference. The verifier legs reject explicit one-cell, one-count, and
    decreasing-word-profile mutations.
 
-The neighbouring dedupe-before-testing discipline is not implicated. The
+The neighboring dedupe-before-testing discipline is not implicated. The
 evidence-tests-its-own-clauses discipline fails at the monotonicity, exact-log,
 necessity, and universal-census clauses just identified.
 

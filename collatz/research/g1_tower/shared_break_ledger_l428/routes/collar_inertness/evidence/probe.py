@@ -82,7 +82,7 @@ def main():
     collar_max = {"g": (-1, None), "dp": (-1, None)}
     # Proxy collar, stated exactly:
     #   C * bit_length(stem) * bit_length(d)^2 <= d.
-    # This is a stricter, finite binary-height analogue of h(m~) <=
+    # This is a stricter, finite binary-height analog of h(m~) <=
     # d/(C log(d)^2); it does not claim to use 04-C's analytic C.
     for d in range(32, args.collar_d_max + 1):
         logceil = d.bit_length()

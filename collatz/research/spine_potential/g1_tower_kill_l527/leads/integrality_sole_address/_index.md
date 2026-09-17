@@ -27,7 +27,7 @@ zero violations. Realized-word counting equals positional counting.
 ***
 
 **Status: open (candidate routing consequence; tier 0,
-author-recorded). Rungs are labelled per sentence; the routing
+author-recorded). Rungs are labeled per sentence; the routing
 identification at the end is prose judgment, not a theorem.** L614's
 corollaries carry a verifier-filed refuted-as-stated verdict, not yet
 adjudicated, on their finite-prefix-to-integer transfer; their repair

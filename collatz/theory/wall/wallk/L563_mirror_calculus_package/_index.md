@@ -22,7 +22,7 @@ statement: |
   transfer is Phi_w(x) = (3^tau x + c_w)/2^A. rep_m(u) is the least
   positive representative of a nonzero class modulo m. Then:
 
-  (a) FOLLOWER CLASS. A positive odd x realises w with exact valuations
+  (a) FOLLOWER CLASS. A positive odd x realizes w with exact valuations
       and odd endpoint iff 3^tau x + c_w == 2^A (mod 2^(A+1)). That
       congruence has the single odd solution class
       r_w = rep_{2^(A+1)}(3^(-tau)(2^A - c_w)), the representative is
@@ -160,7 +160,7 @@ intended source package — the SBC refutation — is not here and is deliberate
 outside the statement; it is recorded as a lead with its missing definitions
 named, and the roadmap carries it.
 
-**Two neighbours, cited not re-proved.** L545's counting law
+**Two neighbors, cited not re-proved.** L545's counting law
 `N_tau(Y) <= 2 Y^(log_3 2)` is a strictly sharper *aggregate* statement than
 (d) and is the right cite for any Archimedean count; (d) is a different,
 slack-indexed tail. L564 carries the exit leg's census certificates on the

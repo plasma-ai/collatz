@@ -54,7 +54,7 @@ door]] asks for the exit/entry letter calculus between windows, toward a
 global corridor-complexity bound -- the one door on this claim whose payoff
 grew. The
 [[research/g0_cycles/locked_block_exclusion_l368/doors/multi_block_cycles/_index|multi_block_cycles
-door]] asks for a three-letter rank-rotation analogue on a two-block window:
+door]] asks for a three-letter rank-rotation analog on a two-block window:
 three letters {1, 2, 3}, two cuts, the image sandwich becoming an
 interval-exchange order pattern. These are one object -- a two-window word
 calculus across the seam -- read once as a complexity bound and once as a

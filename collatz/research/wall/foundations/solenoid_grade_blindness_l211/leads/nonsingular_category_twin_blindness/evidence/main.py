@@ -29,7 +29,7 @@ Certified here:
         FREE direction of the bridge is opposite for the two twins
 
 C6 -- the filtered-return dichotomy on G = Z[1/6] x| <2,3> acting on (R, m).
-Certified here: dense admissible translations realise every admissible slope
+Certified here: dense admissible translations realize every admissible slope
 inside a fixed positive-measure A (so the filtered gap is the constant Delta_N),
 while a locally finite translation pricing -- including the WORD-LENGTH ball in
 the two inverse branches -- admits an interval meeting none of its own images,

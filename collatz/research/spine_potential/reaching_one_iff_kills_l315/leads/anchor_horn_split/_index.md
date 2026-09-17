@@ -128,7 +128,7 @@ dominates its interior.  At an even-run position the value is even, so
 \(k=0\) term at an odd position is \(\ge3>0\); even positions never
 dominate.  Hence the maximum over all \(k\) is the maximum over run
 openings, i.e. over anchors, which is the displayed formula.  \(IsPd\)
-is that maximum equalling the \(k=0\) term.  The two interior cases
+is that maximum equaling the \(k=0\) term.  The two interior cases
 repeat the computation with the base point moved.  Attainment and
 finiteness of the maximum are L527's `d3_isGreatest` and
 `d3Term_le_bound`; they are cited, not reproved. \(\square\)
@@ -141,7 +141,7 @@ needed to evaluate it.
 
 ## 3. Proposition 3 (what the retired H2_V clause actually was)
 
-Specialising Proposition 2 to consecutive anchors (\(j'=j+1\)) and
+Specializing Proposition 2 to consecutive anchors (\(j'=j+1\)) and
 reindexing, present-domination at anchor \(j\) requires
 
 \[

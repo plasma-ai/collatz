@@ -3,7 +3,7 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/l
 desc: |
   Machine evidence for the pushforward_dilation_ladder lead: main.py
   drives four stdlib-only exact-arithmetic engines — the corrected
-  ladder and corner factor-mismatch certificate with the analogue
+  ladder and corner factor-mismatch certificate with the analog
   battery and mandatory controls, the weight-agnostic wall with the
   m = 5 cousin-rig counter-models, the scarcity currency pre-kill,
   and the independent third implementation with the free-ring
@@ -43,7 +43,7 @@ per-check `[PASS]` rows and its own terminal `status=pass`).
 - `dilation_wall.py` — R1–R3 and the bare-class wall: the corrected ladder
   (with the wrong-index mutation control), the exact corner factor-mismatch
   certificate (176 candidates, max overlap 67, 887,166 extra-congruence rows
-  excluded), the 15-cell analogue battery, the inhabited twins, and the four
+  excluded), the 15-cell analog battery, the inhabited twins, and the four
   mandatory verdict-flipping controls.
 - `weight_wall.py` — R4: the weight-agnostic bit-splits and shuffle relation,
   the m = 5 cousin-rig counter-models and the computed empty-cell control,

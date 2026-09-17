@@ -248,7 +248,7 @@ every threshold r < 1 there is NO true criterion of the shape
 "integer coefficients + R_infty >= r + all p-adic radii = 1 (or any
 radii condition satisfied by some H_T, in particular any
 threshold-type condition) => rational". A Polya-Carlson/Szego
-analogue below radius 1 must use more than adelic radius data; the
+analog below radius 1 must use more than adelic radius data; the
 one-step ratio-set hypothesis ({1/2} u (3, 4] for 3x+1 C-norm) is
 essential, not decorative.**
 

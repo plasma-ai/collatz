@@ -118,7 +118,7 @@ exponents s_{i+1} = s_i - floor(c*s_i) shrinking geometrically. For
 `s_{i+1} >= (1-c)s_i` shows that any integer
 `s_1 >= H/(1-c)^r` keeps the r validity points and the endpoint at
 exponents at least H. Thus every (n0, r) has an explicit start:
-no landing analysis, no z-ladder, no F-a analogue (the
+no landing analysis, no z-ladder, no F-a analog (the
 committed instances run r in {20, 40} at c in {1/2, 2/3} with every
 element >= 2^61). Both ends are powers of 2; at the forced
 triple-zero cone the R-difference is the gamma difference; and

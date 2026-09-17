@@ -30,7 +30,7 @@ What this checks
    identically; CLIMB margin = c*(3^K - 2^K) = c*bar_3(K);
    letter-blindness (JUMP_X extended first letter e = t + 1 grows
    with recession while rho of a 1-letter word = 1 identically).
-6. P-W general-q anchor analogues at q in {5, 9}: constant letters
+6. P-W general-q anchor analogs at q in {5, 9}: constant letters
    nu_2(q - 1), margin word-determined constant.
 7. P-R realization face at (3, +1, +1): 42 realized (r, E) classes
    / 110 chains at r <= 3, E <= 20, sharp bound on all, CLIMB exit
@@ -296,7 +296,7 @@ def main():
                   'word) = 1 identically — rho never reads the final '
                   'letter', blind_ok)
 
-    # -- 6. P-W general-q anchor analogues ------------------------------
+    # -- 6. P-W general-q anchor analogs ------------------------------
     genq_ok = True
     for q in (5, 9):
         e_letter = v2(q - 1)

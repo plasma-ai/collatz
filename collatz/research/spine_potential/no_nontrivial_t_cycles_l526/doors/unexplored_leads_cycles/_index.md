@@ -60,7 +60,7 @@ experiment, unrun unless marked otherwise.
 
 - **The carry-locating function-field sandbox.** Mech: run the
   gcd-geometry program over F_q(t), where Mason-Stothers is
-  effective and the function-field Collatz analogue is solved;
+  effective and the function-field Collatz analog is solved;
   tag every lemma CARRY-FREE-DEPENDENT vs CARRY-ROBUST,
   localizing the integer problem's hardness as "controlling the
   carries of +1 inside a gcd inequality". Wall: exempt by
@@ -192,7 +192,7 @@ experiment, unrun unless marked otherwise.
   problem for SAT-searched interpretations; the full ladder
   gives the cycle kill for all lengths at once. Wall: the strict
   set is DEFINED by v_2(n+1); rung-1 certificates verified not
-  to transport to the twin. First test: the labelled rung-1
+  to transport to the twin. First test: the labeled rung-1
   system (~44 rules) through automated termination provers,
   24h.
 

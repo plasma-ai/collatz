@@ -33,7 +33,7 @@ pre-denominator-clearing Lemma-4.2 matrix from the source's printed
 formulas, checks all 4,032 regime pairs (raw ratio `-1/24`; cleared by
 `d_2, d_3, d_4 = (2, 6, 12)`, product 144, ratio `-6` — both
 normalizations), runs the full rescaling sweep, and carries two
-mutation controls (a perturbed entry and the misparenthesised
+mutation controls (a perturbed entry and the misparenthesized
 determinant formula, both rejected). Exit 0 = green.
 
 `independent_h1.py` (independent implementation from the source's

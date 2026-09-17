@@ -30,7 +30,7 @@ material.
 ***
 
 One lead stands on this claim, open. The off-stem census weld
-identifies the end class this claim minimises with the object the
+identifies the end class this claim minimizes with the object the
 wallk backward-walk census certifies — same map, same words, same
 carry — observes that every defect word begins with letter 1 and
 so sits off both census stems, and reads the census floor and

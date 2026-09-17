@@ -1,7 +1,7 @@
 ---
 name: research/wall/adelic/halo_law_l219/doors/o2_wild_prime_analogue
 desc: |
-  Open door: is there any wild-prime analogue of the halo law — a
+  Open door: is there any wild-prime analog of the halo law — a
   rule computing v_p of the cycle-equation quantities from word
   statistics at a prime p >= 5? No run/block-statistic rule exists:
   killed at p = 5 by an explicit same-cell pair with identical run
@@ -62,7 +62,7 @@ and stops at 59.
 that none exists at any wild prime, from the isometry/exogeneity
 mechanism made rigorous — would settle the door. A positive law of
 any strength would be a new lever on the wild-place obstruction
-terrain catalogued on
+terrain cataloged on
 [[theory/wall/adelic/L221_deep_agreement_rigidity/_index|L221]]'s open
 door; a negative theorem would wall this door and sharpen that
 frontier's honesty. Statistics finer than the run multiset are not

@@ -142,7 +142,7 @@ Notation as in the criterion above. Write `P_J` for the block truncation
 *Proof.* Regrouping the telescope gives
 `P_J = −(C_{e_J} + 2^{e_J})·3^{−A_{J+1}}`. The cylinder identity at time
 `e_J` (where `O_{e_J} = A_{J+1}`) is `2^{e_J}x_{e_J} = 3^{A_{J+1}}M + C_{e_J}`.
-Substituting and cancelling `3^{A_J}M` leaves
+Substituting and canceling `3^{A_J}M` leaves
 `Z_J = 2^{e_J}(x_{e_J}+1)/3^{d_J}`; the run law gives
 `x_{e_J}+1 = 3^{d_J}m_J`. ∎
 
@@ -182,7 +182,7 @@ read at an anchor;
 
 `H_J` bounded is not a side condition on divergent words: `H_J` converges
 as soon as `Σ_j 2^{−Δ_j} < ∞`, e.g. as soon as `Δ_j ≥ (2+ε)log₂ j`. This
-also strictly generalises the criterion's bounded-gap corollary, which
+also strictly generalizes the criterion's bounded-gap corollary, which
 demanded bounded gaps AND `d_j → ∞`.
 
 ## The surplus demand law

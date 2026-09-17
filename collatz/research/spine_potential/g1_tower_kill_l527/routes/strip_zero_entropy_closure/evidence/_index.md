@@ -35,6 +35,6 @@ Both drivers run from this directory with `python3 <name>.py`, stdlib only,
 and exit 0 exactly when every check passes (each prints
 `CHECKS=<n> FAILURES=0`). Every mathematical verdict is an exact integer
 comparison, except `strip_complexity_quadratic.py`'s height-envelope shadow,
-which is log-space floating point and labelled as such. Each driver accepts
+which is log-space floating point and labeled as such. Each driver accepts
 an optional output path for its results JSON as its first argument and
 writes no file without one.

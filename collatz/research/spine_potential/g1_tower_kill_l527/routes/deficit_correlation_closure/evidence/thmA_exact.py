@@ -85,7 +85,7 @@ def main():
               f"(uniform AP + geometric tail K<={N-r} + atom law above; "
               f"{atom_checks} atom checks)  PASS")
 
-    # grammar-flavoured prefix event (union of cylinders): any event measurable
+    # grammar-flavored prefix event (union of cylinders): any event measurable
     # in the first r letters inherits exactness -- spot-check with a compliance
     # -shaped event: 'the first anchor has depth >= 3' (letters w_0..w_3).
     r = 4

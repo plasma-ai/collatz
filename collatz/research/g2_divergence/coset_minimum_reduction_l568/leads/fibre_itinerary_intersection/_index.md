@@ -2,7 +2,7 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection
 desc: |
   Exact identity chain (candidate, tier 0): the digit-restricted
-  fibre count |V_k(q)| equals the count of residues rho in (0,q)
+  fiber count |V_k(q)| equals the count of residues rho in (0,q)
   whose inverse-doubling parity itinerary vanishes at the k*L
   forced positions, and |V_2| = |W meet 2^S W| = |W meet 3^Delta W|
   on the M_pi-part.  Verified by four independent implementations;
@@ -31,7 +31,7 @@ individually both ways.
 ***
 
 **Status: open.  Tier 0 (author-recorded).**  An exact identity chain
-re-expressing the fibre count of
+re-expressing the fiber count of
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]]
 (that page's object, conventions, and consumers bind here; V-counts
 unfiltered, rotation pinned) in unanchored dynamical coordinates, on
@@ -163,7 +163,7 @@ operator of the carry ledger.
 
 **Lens.**  Completion pair R x Z_2 as the ladder poses it; the transfer
 identity is L568(1)'s zero-run dictionary read pointwise (the identity
-chain is that dictionary's fibre form).  The `+1` enters through the
+chain is that dictionary's fiber form).  The `+1` enters through the
 genesis `3^Delta - 2^S`: the conductor IS the sign-site, the state
 recurrence adds `+q` at every odd step, and the twist that kills
 rotation-autonomous combinatorics is exactly the x3^Delta shift.  The

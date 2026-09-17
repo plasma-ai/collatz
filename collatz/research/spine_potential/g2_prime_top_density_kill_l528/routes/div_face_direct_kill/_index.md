@@ -5,7 +5,7 @@ desc: |
   cofinal-tameness clock. Post-FLOOR state: three held links
   (L315 tier 2; the freeze held at tier 0 with its clearance
   contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
-  both tier 1, its WITHOUT-FLOOR programme insurance only), one
+  both tier 1, its WITHOUT-FLOOR program insurance only), one
   gap: entry 4, the CARRY face, owned by this front, is the whole
   remaining obligation and equals the unsplit {Div and H2} = empty
   (the PF-H2-minus residual lead).
@@ -65,7 +65,7 @@ that datum or it is wall-blind.
    side is stated. The live obligation is the **unsplit** {Div and H2} = empty.
 
 3. HELD (empty by citation -- L683 + L325(e), both tier 1; the literal
-   WITHOUT-FLOOR programme survives as insurance only) -- the DIV face:
+   WITHOUT-FLOOR program survives as insurance only) -- the DIV face:
    {Div and CT and H2} = empty, historically posed WITHOUT FLOOR
    (owner: this front; the door program's bar object). What must
    exist: a functional Psi of the orbit's anchor-window data that is (i)
@@ -139,7 +139,7 @@ that datum or it is wall-blind.
    integer inequality, no off-by-one. Hence CT_W fails on every divergent
    orbit and {Div and CT and H2} = empty for every depth bound, without
    using the H2 conjunct and without any L393 clause. The advertised
-   WITHOUT-FLOOR programme is *not* proved and survives only as insurance
+   WITHOUT-FLOOR program is *not* proved and survives only as insurance
    ([[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]],
    retired to insurance at that door);
    the unresolved mathematics has relocated to entry 4, not disappeared.
@@ -201,7 +201,7 @@ that datum or it is wall-blind.
    successor's displayed dominant case was proved unsatisfiable at
    every pattern and repaired in place, and the surviving successor is
    a disjunction whose genuinely open residual is a constant-factor
-   digit-fibre count bound
+   digit-fiber count bound
    ([[research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index|digit_fibre_count_estimate]],
    spawn material); the aperiodic bulk
    -- this entry's obligation -- is untouched by it, and the parity

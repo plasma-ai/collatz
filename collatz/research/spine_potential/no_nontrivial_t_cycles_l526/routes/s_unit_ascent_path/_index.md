@@ -252,7 +252,7 @@ trivial-necklace powers — is FALSE over F_2[t], with committed witnesses.
 Transcribe `2 -> t`, `3 -> 1 + t`, so a word `w = (l_1, ..., l_K)` has
 carry `rho_t(w) = SUM_i (1+t)^{K-i} t^{e_{i-1}}` (`e_j` the partial
 letter sums) and conductor `Delta_t = t^A + (1+t)^K` — the exact
-analogue of the integer pair. At the cells
+analog of the integer pair. At the cells
 `(K, A) = (2^k - 1, 2(2^k - 1))` primitive words exist whose gcd with
 `Delta_t` has degree a bounded fraction of the cell size: exhaustively,
 `deg gcd = 8 >= A/2` at `k = 3` (witness `(6, 2, 1, 1, 1, 1, 2)`, 14
@@ -265,7 +265,7 @@ maxima 4, 0, 4, 2 at the control cells `(7, 13)`, `(7, 15)`, `(6, 12)`,
 `(5, 10)`, every one strictly below `A/2` — so the linear-in-`A` gcd
 degree is a property of the cell family, not of function-field words at
 large. The mechanism is the char-2 Frobenius
-`(1+t)^{2^k} = t^{2^k} + 1`, which has no integer analogue; `evidence/`
+`(1+t)^{2^k} = t^{2^k} + 1`, which has no integer analog; `evidence/`
 re-verifies all of it in exact GF(2) arithmetic.
 
 What the fence yields (a standing negative-space instrument on the gcd

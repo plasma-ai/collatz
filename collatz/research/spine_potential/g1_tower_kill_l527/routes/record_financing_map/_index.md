@@ -204,7 +204,7 @@ record), the first attainer `j` of `M` is precisely the first pd anchor
 after `i`, and
 
     Q_i = max(0, 3d_j − 2(ρ_j − e_i))                    (first-attainer)
-    Q_i = max(0, Θ_i),  Θ_i = 2d_i + 3d_j − 2(ρ_j − ρ_i) (nearest-neighbour)
+    Q_i = max(0, Θ_i),  Θ_i = 2d_i + 3d_j − 2(ρ_j − ρ_i) (nearest-neighbor)
     Σ_{h<s} Q_{i_h} = 5Σ_{h≤s} d_{i_h} − 3d_{i_0} − 2d_{i_s} − 2(ρ_{i_s} − ρ_{i_0})
                                                           (record ledger)
     3d_j − 2g_h = Q_i + 2(e_h − e_i)   (Q_i > 0)          (terminal spike)

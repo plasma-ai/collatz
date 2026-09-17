@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CONVERGE 2.9 NEW WORK: the low-run renewal reach (Theorem R), and the
-finite-prefix generalisation of the C2 obstruction.
+finite-prefix generalization of the C2 obstruction.
 
 Two new results, both exact-integer:
 
@@ -15,7 +15,7 @@ is explicit:  q_i <= 2q_{i-1}+q_{i-2} <= 3q_{i-1}.  This replaces gamma^m by
 (8/5)m and turns the (W2) reach from linear-in-j into linear-in-N (i.e.
 exponential in r); (G) then becomes the binding constraint.
 
-O (obstruction, generalised).  C2's countermodel is stated for the first TEN
+O (obstruction, generalized).  C2's countermodel is stated for the first TEN
 certified digits.  For ANY prefix length n whose digits are all <= 358, the
 same 2-tail construction satisfies L328's inequality (via the
 badly-approximable estimate 1/((A+2)q^2)) and kills every W-admissible depth
@@ -108,7 +108,7 @@ def W_holds_exact(P, Q, r, j):
     """Corpus (W) at (r,j), decided by exact integer comparison.
 
     N = 2(p_{r+1}-p_r) - b - 23 >= 0  and  2^N q_{r+1}^4 > (q_j(q_j+q_{j+1})9^(m-2))^4.
-    2^N is never materialised: we compare bit-length bounds, which is a
+    2^N is never materialized: we compare bit-length bounds, which is a
     SUFFICIENT test (bl(x)-1 <= log2 x < bl(x)).
     """
     m = j - r
@@ -279,7 +279,7 @@ def main() -> int:
                       if c7_m else None})
     rep["reach_comparison"] = reach
 
-    # (the generalised obstruction is carried by de_b_scan.py, not here)
+    # (the generalized obstruction is carried by de_b_scan.py, not here)
 
     rep["status"] = "pass" if not failures else "fail"
     rep["failures"] = failures

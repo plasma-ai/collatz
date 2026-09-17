@@ -3,7 +3,7 @@ name: library/bingham_goldie_teugels_regular_variation/theorem_1_2_1
 title: "Theorem 1.2.1: the Uniform Convergence Theorem"
 desc: |
   Theorem 1.2.1 (page 6), the Uniform Convergence Theorem: if l is
-  slowly varying (positive, measurable on a neighbourhood of infinity,
+  slowly varying (positive, measurable on a neighborhood of infinity,
   l(lambda x)/l(x) -> 1 for every lambda > 0) then the convergence is
   uniform on each compact lambda-set in (0, infinity); Theorem 1.2.1B
   (page 8) is the Baire version.
@@ -20,12 +20,12 @@ updated: 2026-09-09T20:49:41Z
 ## Statement
 
 Definition (§ 1.2, page 6). Let ℓ be a positive measurable function,
-defined on some neighbourhood [X, ∞) of infinity, and satisfying
+defined on some neighborhood [X, ∞) of infinity, and satisfying
 
     ℓ(λx)/ℓ(x) → 1    (x → ∞)    ∀λ > 0;    (1.2.1)
 
 then ℓ is said to be *slowly varying* (in Karamata's sense). The
-neighbourhood [X, ∞) "is of little importance; we may (and often
+neighborhood [X, ∞) "is of little importance; we may (and often
 shall) suppose ℓ defined on (0, ∞) — for instance, by taking
 ℓ(x) ≡ ℓ(X) on (0, X)."
 
@@ -67,7 +67,7 @@ at tier 0, and the verification reports of L585 and
 list the theorem as one of the two imported results. The compact λ-set
 is what makes the ratio with the moving λ_x = y_x/x converge, which is
 the point of citing the UCT rather than (1.2.1). Cautions: the print
-requires ℓ positive and measurable (or Baire) on a neighbourhood of
+requires ℓ positive and measurable (or Baire) on a neighborhood of
 infinity, a function of a real variable; L585's weight is indexed by
 integers, and the consumer pages do not say how L is extended to a
 real variable or which sequence version is meant. The theorem gives

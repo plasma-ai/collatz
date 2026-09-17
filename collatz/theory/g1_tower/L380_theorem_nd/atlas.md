@@ -55,7 +55,7 @@ certificates re-run and their measure inputs cited to
    fence.** Corollary fence-death of large sectors: every sector
    with x + 1 >= 2^341 is dead through the fence (integer
    certificate 10^4 * 2^341 > 3290268 * 10^100, sharp — 2^340
-   fails); the twin analogue dies at 2^342 (constant 4935402,
+   fails); the twin analog dies at 2^342 (constant 4935402,
    sharp at 2^341). Equivalently: dead strips v + log2 m >= 341
    (plus) / 342 (twin), no per-sector computation.
 4. **Sector exchange-rate form** (RECORDED; sums and bracket

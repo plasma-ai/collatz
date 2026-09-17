@@ -83,20 +83,20 @@ Then with `C(a,k) = { Σ_j 3^{k−j}2^{q_j} : 0 ≤ q_1 < … < q_k < a }`,
 nonzero mod 3 — that inclusion is exact. Conversely reserve the top `6b`
 positions for the `b` highest ranks: since 2 has order 6 mod 9, the parity of
 `d_i` fixes the digit mod 3 and the three admissible values in any window of six
-consecutive integers realise all three lifts mod 9, at least two of which leave a
-unit quotient, so the induction over the `b` digits realises **every** unit mod
+consecutive integers realize all three lifts mod 9, at least two of which leave a
+unit quotient, so the induction over the `b` digits realizes **every** unit mod
 `3^b` with `1 ≤ d_0 < … < d_{b−1} ≤ 6b`. The remaining `k−b` ones lie in
 `[0, a−6b)` and contribute `3^b c` with `c ∈ C(a−6b, k−b)`, which is `≡ 0` mod
 `3^b` and therefore cannot disturb the fixed 3-part. Shifting one of those ones
 up by a position changes the value by `3^{k−j}2^{q}`, a unit mod `M`; `M−1`
 disjoint (one, adjacent hole) pairs give `M−1` independent unit increments, and a
 set closed under translation by a generator of `Z/M` is all of `Z/M`, so the
-lower part realises every residue mod `M`. `3^b` is invertible mod `M`, and CRT
+lower part realizes every residue mod `M`. `3^b` is invertible mod `M`, and CRT
 closes it. ∎
 
 The hypotheses are sufficient, not necessary, and the bar is attained: at
 `(a,k,u) = (8,5,13)`, past the bar, the image omits a residue. No multiplicity
-law and no orbit realisation is claimed.
+law and no orbit realization is claimed.
 
 ## Result 3 — the finite same-tail residue language, below its bar
 
@@ -152,7 +152,7 @@ moving-cofactor congruences is the single condition
 
     lcm_ν c_ν | D.
 
-There are no independent tail fibres to multiply: every selected congruence
+There are no independent tail fibers to multiply: every selected congruence
 inspects the same scalar defect. At consecutive crossings, with `x+1 = 2^su`,
 `3^su − 1 = 2^dy`, `y+1 = 2^hu_2`,
 
@@ -172,7 +172,7 @@ collections below its bar; Result 5 collapses the full vector. Writing
 
     M > min{ k − b, a − k − 5b } + 1,
 
-and below that bar an argument must prove fibre-multiplicity decay, not mere
+and below that bar an argument must prove fiber-multiplicity decay, not mere
 nonemptiness. The surviving obligation:
 
 > **Moving-conductor LCM decay lemma (MCLD), OPEN.** On the explicitly counted

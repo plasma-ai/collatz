@@ -277,7 +277,7 @@ cylinders have total periodic mass `327/1024` and exact band count
 | forty / `(C_2 - C_1)` | 0.770944143209130... | share of the kill new at the second crossing |
 
 The 77.09% figure is the share of the additional depth-two kill, whose
-Haar alpha-test analogue is `sigma_1 - sigma_2`. The family's share of the
+Haar alpha-test analog is `sigma_1 - sigma_2`. The family's share of the
 total finite event is about 37.89%. The finite count uses Lemma 5's
 threshold proof for r = 20, nu = 2, together with exact interval endpoints;
 neither an unrestricted alpha-only rule nor another band's firing count

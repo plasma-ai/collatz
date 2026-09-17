@@ -317,7 +317,7 @@ inside them honest.
   `Collatz.L<id>` namespace before digesting (blind-spot closure
   regression-proved on two independent part-body mutations). Never cite the
   legacy field as statement-fidelity evidence for a named-parts claim; the
-  Fidelity pins and hand-transcription probes remain the actual defence.
+  Fidelity pins and hand-transcription probes remain the actual defense.
 - **Residual fingerprint blind spot (bare shared namespace).** Constants in the
   bare `Collatz` namespace (`collatzT`, shared coordinates, connector decls) are
   tracked by NO digest: `sha256Unfolded` unfolds the claim's own namespace only,

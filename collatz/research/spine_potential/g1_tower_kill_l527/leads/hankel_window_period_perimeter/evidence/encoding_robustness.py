@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CONVERGE 3.16 new work N4: is the m <= 2 perimeter an artefact of ONE encoding?
+"""CONVERGE 3.16 new work N4: is the m <= 2 perimeter an artifact of ONE encoding?
 
 The period-p bridge (general_period_bridge.py) needs the 2p values
 f_(q')(x) at x in {mu Q^(-t), mu 2^(-H) Q^(-t) : 0 <= t < p}, where

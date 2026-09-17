@@ -280,7 +280,7 @@ value `2660/473`, the manuscript's citation record (zero indexed citing
 works, so no published commentary or refutation of it exists to be
 found), the rational-cycle catalogs (Böhm–Sontacchi; Lagarias 1990;
 Halbeisen–Hungerbühler; Simons–de Weger), and the conjugacy-side
-neighbours (Yazinski, arXiv:1102.5547; Rozier, arXiv:1805.00133);
+neighbors (Yazinski, arXiv:1102.5547; Rozier, arXiv:1805.00133);
 MathSciNet is authentication-walled.  The absence of a prior refutation
 is warranted by obscurity, not depth — the target manuscript is
 unpublished and uncited — so the technique's external worth rides on the

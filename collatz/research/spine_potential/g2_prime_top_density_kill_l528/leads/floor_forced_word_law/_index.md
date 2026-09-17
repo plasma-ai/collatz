@@ -95,7 +95,7 @@ L379's upper factor bracket gives `0 < u_j < 1/x_{r_{j+1}}`. Therefore
 P^ev_infinity < infinity.
 ```
 
-The exact factorisation already filed on
+The exact factorization already filed on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]
 is
 
@@ -131,7 +131,7 @@ sum_j 2^{g_j}/A_j < infinity.
 
 Finally apply
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
-directly to FLOOR. Its odd-step product `P^odd`, renormalised value `y`, and
+directly to FLOOR. Its odd-step product `P^odd`, renormalized value `y`, and
 Syracuse ratio `R_p = 3^p/2^{e_p}` satisfy
 
 ```
@@ -179,7 +179,7 @@ corner the rest of this page analyzes.
 
 **A second, independent route to `NT`.** The forced package above already
 gives `sum_j 2^{-rho_j} < infinity`, hence `rho_j -> infinity` along anchors;
-and the slope excess is minimised over a block at its two endpoints (it rises
+and the slope excess is minimized over a block at its two endpoints (it rises
 by `log_2 3 - 1` per odd step and falls by one per even step), so
 anchor-`rho` runaway is `R_k -> infinity` on the whole clock. The two routes
 agree.
@@ -404,7 +404,7 @@ The telescope therefore reads exactly, up to one additive orbit constant: a
 mantissa-bank spike of size `S` at hop `N` on a divergent orbit certifies
 accumulated depth-deficit at least `S - log_2 m_0 - (sum_n u_n)/ln 2`, with no
 dependence on `N`. The same identity read the other way is this page's
-factorisation: `sum_{n<N}(L3 d_n - d_{n+1} - g_n) = rho_N + d_0 - d_N`, so the
+factorization: `sum_{n<N}(L3 d_n - d_{n+1} - g_n) = rho_N + d_0 - d_N`, so the
 two displays are one identity in two coordinates.
 
 This is a statement about L579's row and belongs with that claim;
@@ -547,7 +547,7 @@ is exactly what balances them. Two instruments quantify the obligation:
   positive-integer realization of the witness word has `m_0 >= r_6000`, a
   16,298-bit integer, so `m_0 >= 2^16297` and
   `x_{r_0} = 4 m_0 - 1 > 2^16298`. On genuine orbits the floor never exceeds
-  the true mantissa and stabilises at it once the modulus passes it (the
+  the true mantissa and stabilizes at it once the modulus passes it (the
   lemma's sharpness control). The exact mutation control
   `r_75=r_76=50549900000907449615000653288161807513069645792263573402069269217279`
   rules out any strict per-prefix-rise reading. Nothing here proves `(r_N)`
@@ -607,7 +607,7 @@ twin FLOOR obtainable by the same import route, the decrements are summable
 after a finite prefix (a divergent integer orbit eventually exceeds every
 fixed bound, else a bounded value repeats and the orbit is eventually
 periodic), the signed tail product converges absolutely to a nonzero limit,
-and the twin factorisation supplies the convergent-ledger direction; nothing
+and the twin factorization supplies the convergent-ledger direction; nothing
 here asserts that twin import. The plus-lane bank-divergence equivalence does
 not transport. L325's odd-clock package is cited only on the plus lane. The
 moved-corner grammar is sign-blind and survives verbatim as a grammar, not as

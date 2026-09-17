@@ -49,7 +49,7 @@ the examples, or the shared code.
 
 The catalog holds the source for
 [[research/g1_tower/recycling_funnel_l427/doors/above_fence_boundary/_index|L427's
-above-fence-boundary door, which records that an unfenced analogue
+above-fence-boundary door, which records that an unfenced analog
 of PW-2 -- an inhomogeneous form of the L328 genre, the shape of the
 collar O*L3 - log2(u) -- is nothing the corpus has]]. This catalog hook
 remains prospective: the catalog records no named supplier or carried use

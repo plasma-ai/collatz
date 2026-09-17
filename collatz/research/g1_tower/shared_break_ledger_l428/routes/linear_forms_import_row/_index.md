@@ -329,7 +329,7 @@ which is bounded by (C.1) for the independent pair
 4. **Bugeaud–Laurent.**  Equality
    `alpha_1^{b_1} = alpha_2^{b_2}` is excluded by multiplicative
    independence.  The dependent rational face is not discarded:
-   (C.3), or its signed LTE analogue, evaluates it exactly.
+   (C.3), or its signed LTE analog, evaluates it exactly.
 5. **Fixed type.**  In (I.5), `c > 0` makes the form in (I.6)
    strictly positive.  If `c = 0`, the form can vanish at the matching
    `⟨2,3⟩`-ratio, but for fixed `(μ, μ')` there is at most one exponent

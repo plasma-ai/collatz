@@ -8,11 +8,11 @@ last section.  Exit 0 iff every check passes.
 Sections, in the page's order:
 
   T   the integral group-ring transfer identity and its character evaluation
-  W   the occupied-fibre wall: any relative bound forces C >= L/M, and the
+  W   the occupied-fiber wall: any relative bound forces C >= L/M, and the
       failure is not repairable by an order hypothesis
   R   the corner thresholds r0, r1 and the band counts
   D   under P2, the dense branch has measure at most 2^A C_s theta^r
-  X   at an occupied sparse fibre the j != 0 part exceeds the main term by
+  X   at an occupied sparse fiber the j != 0 part exceeds the main term by
       L/M - 1
   I   the measured-constant scope gap: max/mean-on-support equals max*L/M only
       on saturation
@@ -24,13 +24,13 @@ Sections, in the page's order:
       corner cells, the survivor condition L' | S(W) - x*Delta is exactly
       S(V) == t_x(r) mod L' with t_x(r) = 2^(A-n_r) x - 3^(k_r) x_(n_r);
       the closed form equals the prefix-law route and Result 1's r = 1
-      specialisation; in the collapse regime the survivor count is 0/1 and
+      specialization; in the collapse regime the survivor count is 0/1 and
       the x*Delta residue is witnessed WRONG as the incidence target
 
 Controls (each mutates the live decision path it names and must exit 1):
 
   --control transfer     a live group-ring transition exponent
-  --control wall         the fibre-uniqueness detector
+  --control wall         the fiber-uniqueness detector
   --control threshold    the 46^2 > 2^11 atom
   --control amplify      the L/M - 1 amplification factor
   --control instrument   the support/modulus divisor in the constant comparison
@@ -129,9 +129,9 @@ def main() -> int:
             f"total={sum(direct)} max={max(direct)}",
         )
 
-    # -- W: the occupied-fibre wall ----------------------------------------
+    # -- W: the occupied-fiber wall ----------------------------------------
     # (i) Universal: sum_t N^2 >= sum_t N = M and max_t N >= 1, so either the
-    #     max-fibre form or the second-moment form forces C >= L/M.
+    #     max-fiber form or the second-moment form forces C >= L/M.
     universal = True
     for a, k, L in [(9, 4, 13), (10, 5, 21), (11, 5, 25), (12, 6, 35)]:
         counts = fibres(a, k, L)
@@ -141,7 +141,7 @@ def main() -> int:
     check("W_occupied_fibre_forces_C", universal, "C >= L/M on 4 cells")
 
     # (ii) The failure is not repairable by an order hypothesis: for odd B > a
-    #      with 2^B - 1 above the carry range, every fibre has size one and
+    #      with 2^B - 1 above the carry range, every fiber has size one and
     #      ord_L(2) = B > a.
     for a, k, B in [(12, 7, 17), (16, 10, 23), (20, 13, 29)]:
         L = 2**B - 1
@@ -206,7 +206,7 @@ def main() -> int:
                 markov = False
     check("D_markov", markov, "P(L<=B) <= B E[1/L]")
 
-    # -- X: the j != 0 part dominates at an occupied sparse fibre -----------
+    # -- X: the j != 0 part dominates at an occupied sparse fiber -----------
     for a, k, B in [(12, 7, 17), (16, 10, 23)]:
         L, M = 2**B - 1, comb(a, k)
         top = max(fibres(a, k, L).values())

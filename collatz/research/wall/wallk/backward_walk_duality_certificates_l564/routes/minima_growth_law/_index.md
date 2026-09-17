@@ -65,7 +65,7 @@ evidence of the law.)
 is a census certificate at EVERY threshold simultaneously — survival
 depth S(y) <= log_{3/2} y + C' log_{3/2} log y + O(1) — flooring the
 f=1 pointwise objects at every depth (not just tau >= 55) where the
-neighbouring
+neighboring
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/f1_off_stem_census_floor/_index|f1_off_stem_census_floor]]
 lead now has a single-threshold floor, and handing the
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/four_move_supply_weld/_index|four_move_supply_weld]]
@@ -78,7 +78,7 @@ for distinct-term windows with ones-ratio at most log_3 2; statement
 checked against the print, proof not verified) controls the harmonic
 product along the walk exactly as the mirror telescope would here (the
 carry telescope of the mirror package's slack identity supplies the
-3-adic half), but his deterministic drift term has no analogue the class
+3-adic half), but his deterministic drift term has no analog the class
 membership controls: here 3^tau 2^(-A) ranges over [(3/4)^tau,
 (3/2)^tau] on the binary alphabet and is small precisely at the minima
 (the tabulated subcritical exceptions at tau = 39..43 are exactly the
@@ -98,7 +98,7 @@ its simplest stratum's difficulty at the other prime.
    mirror of Rozier's C ~ 1; a drifting c' KILLS the ansatz as posed.
 2. Derive closed forms for the one-defect/F1 words by the carry
    telescope (the stems' method; the F1 identity m(w)+5 = 3^(2k2+1) M
-   on the neighbouring census-floor lead supplies the 3-adic
+   on the neighboring census-floor lead supplies the 3-adic
    divisibility half) and run the Archimedean/3-adic balancing — either
    an unconditional tau-exponential floor on that sub-family (a proved
    fragment of the law) or the discrete-log obstruction, filed with

@@ -307,7 +307,7 @@ horizon is window-forced, none needs integrality — and the realized census
 agrees (20,002 orbits: every Sturmian-forbidden factor occurrence sits below
 height 10). And since a Sturmian offset word has
 `|sum delta_i - N log_r 2| <= 1` (the mechanical counting identity), a
-factor-forcing programme whose limit is the rotation coding **cannot alone
+factor-forcing program whose limit is the rotation coding **cannot alone
 contradict the deficit demand**: if the computed convergence is the true limit
 (a Z-wall-capped conjecture, not claimed), the factor line has a proven
 ceiling, extending the mean-band brick from averages to all factor-level
@@ -439,8 +439,8 @@ minimal word and has stood open since 1968 — even the letter-occurrence
 infinitely-often on a comparable carry word. The problems are
 wall-complementary: their once-suffices demand would die on this
 corpus's finite-window universality (L600, tier 0), and this shell's
-tail demand has no analogue wall on their side; the transportable
-content is the counting method (already fenced into the finitisation
+tail demand has no analog wall on their side; the transportable
+content is the counting method (already fenced into the finitization
 lane) and the affine push-out computation. The lawful residue after
 the walls take their cuts is the **state-conditioned push-out**: the
 designed missing lemma "on any DIV*∧H1 word past the `Q > V` onset,

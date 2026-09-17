@@ -5,7 +5,7 @@ desc: |
   3^(g kh) (coprime direction), a fixed prime p appears exactly at the
   multiples of its rank of apparition e = ord_p(2^nh 3^-kh), with
   v_p(D(g)) = v_p(D(e)) + v_p(g/e) (lifting the exponent). Per-prime
-  behaviour along rays is fully rigid; small primes cannot carry any
+  behavior along rays is fully rigid; small primes cannot carry any
   single D(g)'s mass. Sign-blind input. Proved; map: cycle-equation
   side.
 tags: []
@@ -55,7 +55,7 @@ any ray. New (ray-primitive) primes p = 1 (mod e) enter at each level
 e >= 2 (L75), and every prime, once entered at its rank of apparition e,
 recurs exactly on the multiples of e with valuation frozen at v_p(D(e))
 except for the +v_p(g/e) lift (this claim). Nothing about D(g)'s
-factorization is free to move: per-prime behaviour along rays is
+factorization is free to move: per-prime behavior along rays is
 completely rigid.
 
 **The consumable mass bound (per level).** At any single level g,
@@ -104,7 +104,7 @@ consumes]].
 
 ## Roadmap
 
-Closed — nothing open; per-prime behaviour along rays is completely
+Closed — nothing open; per-prime behavior along rays is completely
 rigid, and the quantitative counting consequences live downstream (L79,
 L80), not here.
 

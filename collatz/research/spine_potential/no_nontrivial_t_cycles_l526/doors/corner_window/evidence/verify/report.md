@@ -178,7 +178,7 @@ classification pieces survive.
 | capped bracket routine fails silently | **Passed.** The exact-rational corner certificate returns `UNDECIDED` under its deliberately insufficient (T=5) input and only certifies at adequate precision. |
 | harness leg has no failing input | **Passed.** The verifier leg has three printed failing inputs: coefficient (1), the unfiltered projection, and the (K=4) boundary mutation. |
 
-The neighbouring home-page disciplines were also checked where they bite. No
+The neighboring home-page disciplines were also checked where they bite. No
 orbit statistics occur. Evidence does not test its own Theorem-D clause on
 composite (N): `main.py` explicitly continues past every nonprime modulus;
 the verifier leg supplies the missing red input.
@@ -226,7 +226,7 @@ If its function is zero on (R^n), then (r(0)=0) gives (c=0). For each
 (i), the equations at (e_i) and (-e_i) are
 (a_i+b_i=0) and (-a_i+b_i=0). Since (2) is a unit, both (a_i) and
 (b_i) vanish. Evaluation at (e_i+e_j) then gives (d_{ij}=0). No
-nonunit is cancelled, so zero divisors in odd composite (N) cause no gap.
+nonunit is canceled, so zero divisors in odd composite (N) cause no gap.
 For (m=1), the remainder is just a constant and the same (r(0)) argument
 applies; this also repairs the pinned proof's harmless omission of a possible
 linear term in its one-variable sentence. Thus the universal wall itself
@@ -469,7 +469,7 @@ conjunction for this whole-page verdict.
 | capped bracket routine fails silently | **Passed.** The exact atanh tails are explicit geometric upper bounds. `truncated_log` and `bad_window` flip the sign and W6 legs rather than returning a cap artifact. No search cap is reported as a certificate. |
 | harness leg has no failing input | **Passed.** Five verifier mutations each turn exactly one named leg red; the values are listed below. |
 
-The neighbouring orbit-statistics discipline is not triggered: no significance
+The neighboring orbit-statistics discipline is not triggered: no significance
 claim over an orbit ensemble occurs. Clause-to-evidence coverage was checked at
 the points where it matters; in particular, the frozen extension engine's
 original W6f check is not accepted as the a-fortiori proof by itself. The
@@ -1500,7 +1500,7 @@ of notation.
 | exceptional sets dropped from density | **No density occurs, but a domain stratum is dropped.** Adjacent odd-map letters \(\ge2\) merge under L370 while remaining separate shortcut-profile blocks. Those words are absent from the 27-case inventory. |
 | 2-adic conjugacy misuse | **Not applicable.** The word conversion is a direct parity-gap calculation, not a shift conjugacy. |
 | finite verification presented as universal proof | **The actual three-profile-block corner result survives.** Its 27 cases are the complete finite disjunction after the stated relaxation. The separate “two independent exact verifiers” claim for the 92-rotation witness is not reproducible from the commissioned tree. |
-| relaxed/averaged system substituted for an orbit | **Not found.** The eased inequalities are used in the sound direction: infeasibility of a survival-favouring relaxation excludes the narrower three-profile-block system. |
+| relaxed/averaged system substituted for an orbit | **Not found.** The eased inequalities are used in the sound direction: infeasibility of a survival-favoring relaxation excludes the narrower three-profile-block system. |
 | model-class transport instead of entailment | **Not applicable.** No axiom extension is classified. |
 | finite instances promoted to an infinite-family uniform bound | **Not found in the surviving fragment.** The page keeps toy censuses, the exact corner cell, and the posed \(m\ge92\) bulk instrument separate. |
 | consequence sentences as independent claim surfaces | **Two consequences fail independently.** “Every \(m=3\) corner word” does not follow under L370's rung definition, and the stated from-directory/exact witness rerun is false. The narrow \(m=92\) fence itself is scoped honestly. |
@@ -1730,7 +1730,7 @@ PYTHON=python3 bash <verify-node>/harness/lot5_m3_corner_pin/rerun.sh
 
 Author corner route: direct log enclosure plus Fourier--Motzkin elimination of
 27 six-variable cases. Verifier corner route: a different log identity,
-survival-favouring coarse rational constants, two sum substitutions, and exact
+survival-favoring coarse rational constants, two sum substitutions, and exact
 four-dimensional vertex enumeration. Author toy route: grouped-profile carry
 form. Verifier fidelity route: build the shortcut word, scan its carry
 letter-by-letter, convert cyclic odd-position gaps to L370 letters, and rotate
@@ -1762,7 +1762,7 @@ Named verifier failing inputs:
 1. `fidelity_wrong_witness`: decrement the final odd-run in the exact toy
    witness; only the word-rung fidelity leg fails its cell/sigma receipt.
 
-2. `corner_analogue`: replace the corner by the feasible analogue
+2. `corner_analogue`: replace the corner by the feasible analog
    \((13,21)\); only the all-27-infeasible corner leg fails.
 
 3. `checker_gate_suppressed`: replace the observed planted-failure exit by

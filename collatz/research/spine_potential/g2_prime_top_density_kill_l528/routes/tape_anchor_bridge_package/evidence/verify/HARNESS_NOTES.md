@@ -5,7 +5,7 @@ desc: |
   How to run the structurally disjoint reproduction
   (verify_lot2.py) — reverse radix decoding, homogeneous bit and
   pair matrices with direct fixed points, exact rational shortcut
-  iteration — and the catalogue of inputs that make each leg fail,
+  iteration — and the catalog of inputs that make each leg fail,
   from the bridge-constant mutation to the two-hop ternary
   non-nesting witness.
 tags: []

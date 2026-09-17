@@ -33,7 +33,7 @@ probe, not a bound; nothing here is a claim of record.**
 ## The transport (what the foreign field's one per-orbit theorem needs)
 
 The eventually-always-hitting literature performs exactly the
-infinitely-often → eventually-always upgrade the finitisation step of the
+infinitely-often → eventually-always upgrade the finitization step of the
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|SUST instrument]]
 needs — and every printed EAH theorem concludes for almost-every point of
 an invariant measure, with the every-point upgrade FALSE in print
@@ -190,13 +190,13 @@ compactified gauge proved as blind as the fixed-shift one).
 
 ## Reformulation entries carried (contract form, corrected bridge prices)
 
-The finitisation as uniform syndeticity: (S) ⟺ the low set (Q or
+The finitization as uniform syndeticity: (S) ⟺ the low set (Q or
 per-anchor-span Δ failures) is syndetic with uniform gap over the finite
 seed class — exact once "low" includes both failure kinds; free
 bookkeeping; its value is closing the topological shelf (enemy word
 closures contain `1^∞` — the ghost, `ν(1^∞) = −1` — hence are never
 minimal, so uniform-recurrence-from-minimality imports are structurally
-unavailable). The finitisation as non-singularity: (S_tail) per seed =
+unavailable). The finitization as non-singularity: (S_tail) per seed =
 the orbit is not a singular point of the pd-record system — the
 recommended frame; its bridge is this page's conjecture, and its record
 gauge must be defined before it is more than analogy. Return-set

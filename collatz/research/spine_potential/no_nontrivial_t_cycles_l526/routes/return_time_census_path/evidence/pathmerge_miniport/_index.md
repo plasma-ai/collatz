@@ -40,7 +40,7 @@ Port engineering datum beside `evidence/shared_prefix_miniport/`,
 validating the classwise-exact propagation of the path-merging sieve.
 FENCE CONTEXT (the route index's r2 fence, binding): path-merging and
 mod-9 smaller-predecessor cuts are UNSOUND as cycle-minimum exclusions
-in this map's census — their licence is strong induction on starts, a
+in this map's census — their license is strong induction on starts, a
 convergence census's — so this datum is consumable for
 convergence-census work only, never as a sieve owed to this map's
 kill. Path-merging here is the paper's named sieve, not

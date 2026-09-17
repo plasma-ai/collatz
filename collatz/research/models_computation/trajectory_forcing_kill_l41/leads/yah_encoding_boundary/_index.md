@@ -95,7 +95,7 @@ dormant door leads that presuppose exactly this SRS genre --
 depth-budget relative-termination ladder over the known 11-rule
 string-rewriting system]] and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/unexplored_leads_shallow_hover/_index|L528's
-fuel-labelled dependency pairs with arctic search]] -- carry no
+fuel-labeled dependency pairs with arctic search]] -- carry no
 citation and record different connections.
 
 **What it buys.** The models_computation fence inventory, by

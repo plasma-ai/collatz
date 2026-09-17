@@ -203,7 +203,7 @@ index in range, verifies that `N_r >= 0` implies `a_{r+1} >= 3` at every index,
 recomputes `N_3 = -26` and `a_4 = 2`, computes each admissible depth's certified
 level set and verifies it is an interval, and verifies that every Cond_3-failing
 level in range is reached by at least one admissible depth. `2^{N_r}` is never
-materialised (`N_r` reaches ~10^13): where `N_r` is at least the bit length of
+materialized (`N_r` reaches ~10^13): where `N_r` is at least the bit length of
 (W2)'s right-hand side the inequality is immediate, and otherwise `2^{N_r}` is
 small — both branches exact. Cond_3's own predicate uses a declared shortcut
 with an asserted certificate: for `q_j - 3q_{j-1} > 400` the script asserts

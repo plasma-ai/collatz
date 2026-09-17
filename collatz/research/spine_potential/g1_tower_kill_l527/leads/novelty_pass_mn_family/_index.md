@@ -44,7 +44,7 @@ slope-vs-slope at the universal envelope `x_n < (3/2)^n(x_0+1)`. With
 orbit determinism this excludes, in substance, EVERY aperiodic word of
 liminf complexity slope `< κ` — an uncountable published exclusion
 family (every Sturmian word included), fifteen years in print. The
-density-side analogue (Monks–Yazinski Thm 2.7(b), corpus-pinned) gives
+density-side analog (Monks–Yazinski Thm 2.7(b), corpus-pinned) gives
 the other published-in-substance uncountable family. Consequences:
 bare-uncountability readings of the family kill are NOT novel, and the
 `κ` provenance can be shorted to this primary (printed constant

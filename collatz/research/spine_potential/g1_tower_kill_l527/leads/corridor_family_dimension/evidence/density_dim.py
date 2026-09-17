@@ -116,7 +116,7 @@ def main():
     # For rho > 1/2, m = ceil(rho N):
     #   Sum_{j >= m} C(N, j) <= rho^{-m} (1 - rho)^{-(N - m)}
     # (equivalently Sum_{j>=m} C(N,j) rho^m (1-rho)^{N-m} <= 1, which is the
-    # binomial identity minorised at its smallest retained term).
+    # binomial identity minorized at its smallest retained term).
     ok_ch = True
     detail_rows = []
     for rho in (Fraction(2, 3), Fraction(7, 11), Fraction(41, 65)):

@@ -295,7 +295,7 @@ supply. The twin naked rate 41 A_2 > 17 O holds per-pair for
 (consumed as recorded; its taxes are lane-asymmetric) shows a
 violating twin pair requires 8 (E_0 + N_2) <= 3 Dd, impossible for
 Dd <= 2 with k >= 1, and k = 0 dies as in R3. The surviving corner
-is priced, not killed: the analogue of (I)-(II) leaves the sliver
+is priced, not killed: the analog of (I)-(II) leaves the sliver
 (24/17)(65 - 41 L3) A_2 < 9 Dd + 3 - 24 k - |SUM eps_-|, whose
 width is the C1 certificate slack 65 - 41 L3 ~ 0.0166. The scope is
 sharp: the recorded witness x_0 = 25104713858611985 (with class

@@ -5,7 +5,7 @@ desc: |
   read the sign on the transducer/valuation terrain -- J numerator
   lawlessness, ANF and Mahler-decay nulls, the Delta fiber-code
   transducer kill, the pure-map dlog closure with its certified
-  transport catalogue, the Mahler-Newton clean negative, and the
+  transport catalog, the Mahler-Newton clean negative, and the
   synchronous-product decoupling. Negative knowledge, each kill
   graded by its scope; all kills author-recorded only (Tier-0
   capped).
@@ -50,7 +50,7 @@ this theorem (audited exhaustively, 13/13 blocks). Grade:
 SCOPE-BOUNDED. Reopening condition: refute the two-line-provable
 closure (a bug find, itself valuable).
 
-**The certified transport catalogue (kill-on-sight list).**
+**The certified transport catalog (kill-on-sight list).**
 Proved forced-equal between the signs by the transportability
 criterion (nu-commuting formula on a nu-closed domain), then
 certified rather than observed: comb periods; the

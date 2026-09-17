@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Primality labelling is graded: a Miller-Rabin composite verdict is a
+Primality labeling is graded: a Miller-Rabin composite verdict is a
 certificate at any size, a prime verdict only below the proved
 Sorenson-Webster bound, and indices print NOT COMPUTED past the
 order-walk cap rather than being guessed. The leg assesses the domain

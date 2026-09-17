@@ -35,7 +35,7 @@ and Proposition 26.
 all integers m congruent to n modulo p^k (Israel J. Math. 168 (2008), page
 65).
 
-[[library/akiyama_frougny_sakarovitch_2008/proposition_26|proposition_26]]: If q > 1, then no element of W_{p/q}, the set of infinite words labelling
+[[library/akiyama_frougny_sakarovitch_2008/proposition_26|proposition_26]]: If q > 1, then no element of W_{p/q}, the set of infinite words labeling
 paths from the root of the tree T_{p/q}, other than 0^ω is eventually
 periodic (Israel J. Math. 168 (2008), page 75); by Definition 33, W_{p/q}
 is the set of p/q-expansions of real numbers.
@@ -135,11 +135,11 @@ is not realized by a finite transducer.
 
 Section 4 (pages 70–79), the tree T_{p/q}: Definition 16 — the partial
 maps τ_a(n) = (pn + a)/q where this is an integer, d(n) the set of digits
-a for which τ_a(n) is defined, nodes labelled by integers with root 0 and
-an edge labelled a from n to τ_a(n) — with I_{p/q} the subtree whose path
+a for which τ_a(n) is defined, nodes labeled by integers with root 0 and
+an edge labeled a from n to τ_a(n) — with I_{p/q} the subtree whose path
 labels avoid a leading 0 (Proposition 17: for q ≠ 1 no two subtrees of
 I_{p/q} are isomorphic), the minimal and maximal words, the sequence G_k
-(Definition 20), and W_{p/q}, the infinite words labelling infinite paths
+(Definition 20), and W_{p/q}, the infinite words labeling infinite paths
 from the root (Notation 25, page 74), whose finite prefixes are exactly
 the words of 0*L_{p/q}.
 [[library/akiyama_frougny_sakarovitch_2008/proposition_26|Proposition 26]]
@@ -162,7 +162,7 @@ z (3/2)^n = h_n + r_n with r_n ∈ [0, 1/2), the parity of h_n puts
 z (3/2)^n / 2 in [0, 1/6) ∪ [2/3, 3/4) for all n (17), so a Z-number z has
 two 3/2-expansions by Theorem 49; Mahler's expansion of {z} for a given
 h_0 = ⌊z⌋ is the minimal word w(h_0) of T_{3/2} starting at a node
-labelled h_0, it must contain no factor 11, and the nonexistence of
+labeled h_0, it must contain no factor 11, and the nonexistence of
 Z-numbers is transferred to showing that no n has w(n) meeting those
 constraints.
 

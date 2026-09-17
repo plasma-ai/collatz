@@ -171,12 +171,12 @@ from this directory.
    Matveev, Izv. Math. 64 (2000), 1217–1269, Corollary 2.3. Applied to
    `ms − p`: **the rotation slope `s` has finite Diophantine type**,
    `‖ms‖ ≥ C₁m^{−κ}`.
-3. HELD — the labelled-boundary order lemma (tier 0, this entry's
+3. HELD — the labeled-boundary order lemma (tier 0, this entry's
    candidate; evidence leg checks the predicted late rotation languages
    at `ℓ ∈ {4,…,24}` with a firing wrong-slope mutation). A
    length-`ℓ` greedy factor starting at `n` is determined by floors of
    the rotation perturbed by `δ_{n,r} ≤ C₂ℓ/n`; the unperturbed
-   labelled circle points have pairwise spacing `≥ C₁ℓ^{−κ}`, so for
+   labeled circle points have pairwise spacing `≥ C₁ℓ^{−κ}`, so for
    `n ≥ C₃ℓ^{κ+1}` no boundary crosses another and the factor set
    is contained in the `(ℓ+1)`-word rotation language (containment
    suffices for the count that follows). Early starts contribute

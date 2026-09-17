@@ -1,7 +1,7 @@
 ---
 name: library/bell_miles_ward_2013_polya_carlson_dichotomy/algebraic_dynamics_dichotomy_interface
 desc: |
-  Bell–Miles–Ward's labelled rationality and natural-boundary results for
+  Bell–Miles–Ward's labeled rationality and natural-boundary results for
   periodic-point generating functions and algebraic dynamical zeta functions,
   with arithmetic hypotheses, radius normalizations, and missing orbit bridges.
 tags: []
@@ -222,7 +222,7 @@ $$
 It concludes that $F_S$ admits some circle of radius $R\leq1$ as its natural
 boundary. The inherited condition $|r|_p=1$ for $p\in T$ is explicitly recalled
 at the start of its proof. The sparsity condition is on **the complement $T$**,
-not on $S$. The labelled statement does not identify a numerical value of $R$,
+not on $S$. The labeled statement does not identify a numerical value of $R$,
 and this account does not replace its conclusion by $R=1$ or by an entropy
 formula. Its argument is on pp. 13–14, using the preceding Lemmas 11 and 12.
 Lemma 1 is the source's natural-boundary transfer to the associated zeta.
@@ -316,7 +316,7 @@ radius computation for an arbitrary prime-set system or a proposed forward
 orbit. The theorem's rational branch is the case with no unit place in any
 $S_j$; the source then has $f(n)\equiv1$ and a rational zeta. The displayed
 entropy and dominant-term formulas have been read as normalization data, not
-independently derived. The labelled theorem itself gives no separate explicit
+independently derived. The labeled theorem itself gives no separate explicit
 radius formula for its rational branch; no such additional computation is
 claimed here. Theorem 15's argument is on pp. 16–17 and uses Lemma 17.
 
@@ -425,6 +425,6 @@ The remaining source limitations are specific:
   The 2014 publication citation on the source card has not been checked against
   that edition, nor have errata or other versions been searched.
 
-These limitations do not change the recorded clauses of the selected labelled
+These limitations do not change the recorded clauses of the selected labeled
 statements. They delimit what the source extraction and any proposed consumer
 use can claim.

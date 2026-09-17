@@ -78,6 +78,6 @@ the cutoff tail), this yields for every m a CONVERGENT positive-integer
 orbit carrying m genuine depth-0 pd anchors with post-anchor reset
 seed 0 and a prior width-1 tame endpoint with S > m/3 — the
 transport-depletion verdict recorded there. The m = 3 case has been
-materialised as an explicit 1281-bit integer with all three anchors
+materialized as an explicit 1281-bit integer with all three anchors
 verified pd of depth 0 under the corpus's own D3 classifier, and 1080
 consecutive-pd gaps on that orbit satisfying the reset law exactly.

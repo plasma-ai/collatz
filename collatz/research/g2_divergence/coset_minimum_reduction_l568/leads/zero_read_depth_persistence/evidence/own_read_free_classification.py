@@ -14,7 +14,7 @@ Three results, each exit-bound:
       always satisfies the tape clause but carries an EVEN completion state
       (whenever the odd cofactor is below D), hence never reads.  Therefore
       every q whose consecutive set-bit gaps are all <= 6 is read-free at
-      EVERY rung -- a whole exactly-characterised family of boundary rays,
+      EVERY rung -- a whole exactly-characterized family of boundary rays,
       not the single ray q=3072 of the attack's C5.
 
   P3  MARGINAL READ RATE.  The census collapse 100 -> 37 -> 4 -> 2 is the

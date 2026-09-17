@@ -42,7 +42,7 @@ verification tier and none is promoted by its author.
 half of the TRANSFER consumes bridge `digit_forcing_alignment_bridge`'s
 N1(1)(2)(3), N1′ and R2 at their live **tier-0** standing. [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s row is ledger
 tier 1, but the sub-objects used — the storage identity A1
-(`Phi_j = n_min(j) + Gamma_j`) and the nesting mechanisms (a)/(b) — are labelled
+(`Phi_j = n_min(j) + Gamma_j`) and the nesting mechanisms (a)/(b) — are labeled
 **tier-0 candidate inside that row's own hypotheses bank**, and are consumed at
 that standing, not at the row's. [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]/[[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] are used only for their statements as
 pinned in `collatz/lemmas.md`. No clause here implies L528 or the Collatz
@@ -175,7 +175,7 @@ obligation is exactly `Φ_j → ∞` — or prove both that no L528 enemy is bou
 sparse enemies are all super-critical, since by THEOREM D sparsity is necessary
 for the channel to fire and never sufficient.
 
-This is the G2′ analogue of COROLLARY N1′ and is only as strong as the bridge
+This is the G2′ analog of COROLLARY N1′ and is only as strong as the bridge
 package it consumes. It closes a lane; it does not wall the kill. **Scope
 fence:** the partition and this ruling are word-level statements about
 *corner words* — an enemy word outside the corner class (NT, the convergent

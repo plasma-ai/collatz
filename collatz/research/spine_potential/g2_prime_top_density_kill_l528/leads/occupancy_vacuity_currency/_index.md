@@ -205,7 +205,7 @@ keeps that channel fenced at **both** of its named walls, not one:
   channel of the rigid-rotation lift;
 - **Arm 2**'s pass-gap upper bound survives with the occupancy route's miss
   recorded exactly: "the occupancy budget is a lifetime budget over a
-  region, not a localisation in time — nothing forbids the inter-hit passes
+  region, not a localization in time — nothing forbids the inter-hit passes
   from happening above the hit's height, so bounding `M_l` needs a
   re-descent count placed in time, which N24 does not supply."
 

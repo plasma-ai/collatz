@@ -29,7 +29,7 @@ statement: |
   and Q = 7 > 5d. (b) THE FINANCING CAP, EXACT (E, O) FORM
   (unconditional — every positive orbit, every anchor with Q_r > 0,
   no hypotheses): let the attaining witness be the earliest later
-  anchor r_{j*} realising the closed maximum, tau = r_{j*} − e,
+  anchor r_{j*} realizing the closed maximum, tau = r_{j*} − e,
   D = v(x_{r_{j*}}), and let the witness window [e, r_{j*}] have O
   odd and E even steps (O + E = tau; E >= g >= 1 always, since x_e
   is even). Then the accounting identity Q_r = 3D − 2·tau holds

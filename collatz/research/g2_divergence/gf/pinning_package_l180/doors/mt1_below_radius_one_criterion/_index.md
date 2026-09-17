@@ -2,7 +2,7 @@
 name: research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion
 desc: |
   Open door: the named theorem target the package fences -- a
-  Polya-Carlson/Szego analogue below radius 1 for integer series
+  Polya-Carlson/Szego analog below radius 1 for integer series
   with one-step ratio set {1/2} u (3,4]. Five proven constraints
   from the package; two residual routes: (d) an odd-prime
   valuation-growth lemma (sharpened to an existing-theorem crossing
@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 **The target.** A rationality criterion below radius 1: for integer
 power series whose one-step coefficient ratios lie in the orbit
 ratio set ({1/2} u (3, 4] for 3x+1 C-norm), rational-or-else at
-R_infty in (0, 1) -- a Polya-Carlson/Szego analogue where the
+R_infty in (0, 1) -- a Polya-Carlson/Szego analog where the
 classical theorems demand radius exactly 1. Combined with
 [[theory/g2_divergence/gf/L172_rational_genfun_periodicity/_index|L172]],
 such a criterion applied to a putative D2 orbit's F_n would be a

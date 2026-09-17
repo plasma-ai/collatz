@@ -47,7 +47,7 @@ def cf(n):
 # Exact certification reaches a_16: beyond that 3^{q_n} leaves integer range
 # (q_15 > 10^7 already).  Digits a_17.. are taken from the 32.1 reduction note's
 # pinned list (tier 0, cited not re-derived) and used ONLY in the clearly
-# labelled look-ahead section.
+# labeled look-ahead section.
 NMAX = 17
 AD = cf(NMAX)
 PINNED_TAIL = [4, 3, 1, 1, 15, 1, 9, 2, 5, 7, 1, 1, 4, 8]  # a_16..a_29, cited
@@ -94,7 +94,7 @@ def leg2(r, j):
     """2^{N_r} q_{r+1}^4 > (q_j (q_j+q_{j+1}) 9^{m-2})^4, exactly.
 
     N_r reaches ~10^13 in the look-ahead range, so 2^{N_r} is never
-    materialised: if N_r is at least the bit length of the right-hand side the
+    materialized: if N_r is at least the bit length of the right-hand side the
     inequality is immediate (q_{r+1} >= 1), and otherwise 2^{N_r} is small.
     """
     m = j - r

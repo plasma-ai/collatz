@@ -15,7 +15,7 @@ updated: 2026-09-12T00:50:34Z
 
 [[research/g0_cycles/corner_slice_2e58_l369/_index|..]]
 
-[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window/]]: Open full-window programme: 563389222690813436909 first-order
+[[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/_index|full_window/]]: Open full-window program: 563389222690813436909 first-order
 candidates up to the conditional closing endpoint, whose height above
 the cell floor lies between 2^72 and 2^73. L718 counts exact depth-two
 certificate firing in one finite band; L719 supplies a bounded-start

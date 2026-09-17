@@ -202,7 +202,7 @@ independent rows, 2,701 corner pairs, 46,539 schema words, 7 twin rotations,
 **The boundary/determinant route is DEAD, by theorem.** The periodic-suffix
 concatenation identity \(dS(w)-s\Delta=3^{rK(P)}(dS(Q)-sD(Q))\) (for
 \(w=QP^r\)) appears to force \(\Delta\) to divide a window-bounded positive
-bracket; it does not consume \(\Delta\): the \(\Delta\)-cancelled quotient
+bracket; it does not consume \(\Delta\): the \(\Delta\)-canceled quotient
 is exactly a local endpoint gap, and the surviving divisibility
 \(3^{rK(P)}\mid dx-s\) is the terminal 3-adic parity cylinder — a
 fixed-conductor enumeration (conductor \(3^{rK(P)}\)), the class the door's

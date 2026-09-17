@@ -115,7 +115,7 @@ m < (i / 3) 2^i. For b = -1 the remainder is nonpositive and the
 same identity forces a dip at the first deficit, so a minus start
 that never dips survives coefficients at every level.
 
-Localise this dyadically. With q(k) = ceil(log2(k/3)) and
+Localize this dyadically. With q(k) = ceil(log2(k/3)) and
 L(k) = k - 1 - q(k), the map i -> i 2^i is increasing and
 3 * 2^{q(k)} >= k > L(k), so (i/3) 2^i < 2^{k-1} for every
 i <= L(k). Hence every never-dipping m in (2^{k-1}, 2^k] survives

@@ -134,7 +134,7 @@ def main() -> int:
                     f"packet|{prefix}|{d}|{r_base}|{r_next}|{tau}|{packet_formula}\n".encode()
                 )
 
-    # Exact E0 factorisation on literal prefix realizers.  Use three lifts of
+    # Exact E0 factorization on literal prefix realizers.  Use three lifts of
     # every cylinder so the check is not specialized to its least member.
     for length in range(1, 10):
         for word in itertools.product((2, 3), repeat=length):

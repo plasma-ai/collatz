@@ -25,7 +25,7 @@ quantifiers checked in
 [[theory/g2_divergence/b1/L104_sharpened_power_floor/_proof|L104's proof]]
 (every
 positive-integer root not divisible by 3, every real x >= root,
-absolute constants, even roots included) lands its own L104-analogue
+absolute constants, even roots included) lands its own L104-analog
 through
 [[theory/g2_divergence/b1/L81_power_law_size_floor/_index|L81]]'s
 floor-agnostic bridge by the same two-line consumption. The question

@@ -61,7 +61,7 @@ reopens only under its stated condition.**
   fenced lane (L591's standing applies). Supply-side calibration only.
 - **Bailey–Crandall / normality-from-dynamics**: wall-killed as a
   demand law (the walled conclusion classes: almost-all and
-  randomness-flavoured statements; the target is a single computable
+  randomness-flavored statements; the target is a single computable
   branch).
 - **Cobham family (Cobham/Durand; Adamczewski–Bell and Schäfke–Singer
   Mahler-Cobham; Hieronymi–Schulz logic Cobham)**: CONFIDENT ABSENCE

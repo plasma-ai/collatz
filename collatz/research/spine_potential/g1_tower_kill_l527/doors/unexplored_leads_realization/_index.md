@@ -228,7 +228,7 @@ produces independent value graduates to its own claim.
   Sturmian-only classification of the full corner is dead: the free
   band subshift carries entropy of roughly `0.8` bits per hop, and
   only the greedy member is low-complexity. `2^Q`/mass functionals,
-  rational-shift record menus, adaptive-centre schemes, 3-side defect
+  rational-shift record menus, adaptive-center schemes, 3-side defect
   streams, and self-menu pairs are renames of the seed floor. The
   q-difference, Roth/Ridout, and FLP genre verdicts live on their own
   pages

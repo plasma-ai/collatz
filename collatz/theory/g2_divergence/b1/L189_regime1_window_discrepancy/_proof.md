@@ -136,7 +136,7 @@ assumed anywhere, so the floor holds across arbitrarily deep
 downward excursions (the crash shapes). Positivity enters here twice:
 the division by x_0 > 0, and the +1 sign of the additive channel
 (each summand is positive) -- exactly the sign whose failure kills
-the -1 analogue (Sign checks, item 2).
+the -1 analog (Sign checks, item 2).
 
 ## Step 2 (Packing cap)
 
@@ -251,7 +251,7 @@ conventions.
    "divergent" into the distinctness hypothesis, never to exclude;
    and Step 1's floor direction consumes positivity (division by
    x_0 > 0, the +1 sign of the additive channel).
-2. **The -1 analogue dies by positivity, separately.** For
+2. **The -1 analog dies by positivity, separately.** For
    (a, b) = (3, -1) (equivalently 3n + 1 on negative integers) the
    L92 identities are map-generic with b/a = -1/3:
    y_p = x_0 - (1/3) sum_{j<p} R_j^{-1} -- the additive channel

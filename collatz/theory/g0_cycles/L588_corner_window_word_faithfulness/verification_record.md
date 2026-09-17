@@ -42,7 +42,7 @@ The three deciding surfaces:
   keeper script reads the current card and no new leg exists.
 - **The j = 123 sentence.** The caps-family wall is overstated as
   universal residue-class necessity; what is proved is the
-  chain/realisability-cap family's failure at (j, c) = (123, 195).
+  chain/realizability-cap family's failure at (j, c) = (123, 195).
 
 **Repair shapes (recorded, not executed):** relabel the `x = 1` leg as
 historical boundary regression, add a page-coupled current

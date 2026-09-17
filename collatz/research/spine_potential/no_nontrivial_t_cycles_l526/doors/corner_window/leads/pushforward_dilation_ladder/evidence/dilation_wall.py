@@ -8,7 +8,7 @@ This is a standard-library-only, exact-integer engine.  It verifies:
   residue distributions;
 * pivot/dilation covariance of the *complete* oriented integrand;
 * the corner canonical profile's exact factor-mismatch obstruction;
-* all 15 reachable analogue cells through A <= 24 and both inhabited twins;
+* all 15 reachable analog cells through A <= 24 and both inhabited twins;
 * four verdict-flipping controls, each using the same count/covariance path as
   the unperturbed instance.
 
@@ -314,7 +314,7 @@ def corner_formal_certificate() -> dict[str, object]:
 
     # Exhaust the complete autocorrelation support.  For any nonzero formal
     # dilation delta, overlap can occur only when delta is a difference inside
-    # one of the three type-labelled frequency sets.  Enumerating exactly those
+    # one of the three type-labeled frequency sets.  Enumerating exactly those
     # candidates is therefore complete.
     candidate_deltas = {0}
     delta_lifts: dict[int, tuple[int, int]] = {0: (0, 0)}

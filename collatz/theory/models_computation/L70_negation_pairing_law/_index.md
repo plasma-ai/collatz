@@ -178,7 +178,7 @@ the clause was prose-only (no proof step of (I)-(IV) consumes a fixed-point
 count), and the repaired form stated here survived a subsequent full independent
 attack program; the
 [[research/models_computation/negation_pairing_law_l70/doors/refute_the_exceptional_clause/_index|refute_the_exceptional_clause]]
-door catalogues that surface. No Lean declaration exists for this claim in this
+door catalogs that surface. No Lean declaration exists for this claim in this
 tree.
 
 ## Roadmap

@@ -2,7 +2,7 @@
 name: research/g2_divergence/coset_segment_dichotomy_l561/leads
 desc: |
   The claim's lead folder: durable observations on the cube
-  coset modulo 3^n -- the mod-9 localisation is an equality, not an
+  coset modulo 3^n -- the mod-9 localization is an equality, not an
   inclusion, so a full period's value set is completely pinned and
   conductor-free, and what stays open for proper segments is the
   order of visitation, never which values occur; and the
@@ -28,7 +28,7 @@ power of the order, so the windowed minimum goes small above
 the crossover and L568's missing repulsion localizes to short
 windows on the kernel branch.  Tier-0 context.
 
-[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|coset_is_full_mod9_fibre/]]: Open lead: L561's mod-9 localisation is an equality, not an
+[[research/g2_divergence/coset_segment_dichotomy_l561/leads/coset_is_full_mod9_fibre/_index|coset_is_full_mod9_fibre/]]: Open lead: L561's mod-9 localization is an equality, not an
 inclusion -- the coset 2^{-1}<8> is exactly the residues 4 and 5
 modulo 9 below 3^n, by inclusion plus a cardinality count against
 clause (a).  A full period's value set is therefore conductor-free,

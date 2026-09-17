@@ -223,7 +223,7 @@ Reading of the constants (the "why now" of the closure):
   positivity q_u x + A_u > 0 with A_u = (+1)-signed (L260 T2 sign
   content). On 3n-1 the analogous (*) cannot be written (supercritical
   poles positive); on divergence words P± substitutes (see sec. 6), so
-  the twin analogue of J6/BK-2 is TRUE but asserts nothing about twin
+  the twin analog of J6/BK-2 is TRUE but asserts nothing about twin
   cycles (periodic words, exempt) — fence-compliant per the package's
   sec. 9 analysis, which carries over verbatim.
 

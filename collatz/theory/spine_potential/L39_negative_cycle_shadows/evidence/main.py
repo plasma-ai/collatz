@@ -6,7 +6,7 @@ close exactly with the stated (v,t)-profiles; the give-back rule S_gb
 never fires on either cycle word; the cycles' integer shadow classes
 (depth d_L = sigma*L + t_max + 1) force L full periods of the
 (v,t)-itinerary onto positive integers, carry no S_gb fire, and grow
-by the exact cycle ratio per period with the gauge cancelling at
+by the exact cycle ratio per period with the gauge canceling at
 period marks; the depth ledger is tight at max-t-closing phases;
 odd-modulus refinements do
 not exclude shadow members; every arrival at 1 fires S_gb; and the

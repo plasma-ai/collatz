@@ -7,7 +7,7 @@ desc: |
   bounded-aperiodic gaps with a geometric-gap mutation control; and
   independent_check.py, a shared-nothing exact-rational verification
   (206 checks, 0 failures) of the block telescope, the L696
-  specialisation, grammar existence, and the tower-word section.
+  specialization, grammar existence, and the tower-word section.
   Finite exact-arithmetic support only.
 tags: []
 sources: []

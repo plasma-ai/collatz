@@ -291,7 +291,7 @@ this kill as its first gap in chain order is accurate.
    reconciliation): (i) the SUST instrument
    ([[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]])
    — sufficient, sandwiched `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`, open
-   content exactly the finitisation step; its six kill-test outcomes on
+   content exactly the finitization step; its six kill-test outcomes on
    the lead. (ii) The tape lane for branch (i) is WALLED: the dictionary
    is content-free past bitlength
    ([[research/spine_potential/g1_tower_kill_l527/leads/tape_bit_dictionary/_index|tape_bit_dictionary]];

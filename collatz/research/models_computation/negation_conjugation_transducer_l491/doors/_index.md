@@ -3,7 +3,7 @@ name: research/models_computation/negation_conjugation_transducer_l491/doors
 desc: |
   Doors of L491: the open program to make the sufficient-only fusion
   principle earn its keep on state notions with no fixed-point
-  boundary analysis, the standing attack catalogue (its opening
+  boundary analysis, the standing attack catalog (its opening
   moves executed by the independent tier-1 verification), and the
   walled sign-instrument null map -- the graded map of instrument
   classes that cannot read the sign on the transducer/valuation
@@ -26,7 +26,7 @@ and automatic-class state spaces. The program: find a state notion
 where Psi_l is right-unique one-sided only, making the >= clause
 earn its keep.
 
-[[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument/]]: Open door (attack catalogue): the catalogue's opening moves were
+[[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument/]]: Open door (attack catalog): the catalog's opening moves were
 executed by the independent fresh-context verification recorded
 on the claim page, which holds at tier 1 on that record; the
 remaining entries stand for any deeper pass. Where an attacker
@@ -39,7 +39,7 @@ fusion principle's one-sided case.
 read the sign on the transducer/valuation terrain -- J numerator
 lawlessness, ANF and Mahler-decay nulls, the Delta fiber-code
 transducer kill, the pure-map dlog closure with its certified
-transport catalogue, the Mahler-Newton clean negative, and the
+transport catalog, the Mahler-Newton clean negative, and the
 synchronous-product decoupling. Negative knowledge, each kill
 graded by its scope; all kills author-recorded only (Tier-0
 capped).
@@ -48,6 +48,6 @@ capped).
 
 Two doors open, one walled: the fusion principle's general-setting
 program (its home rig application is superseded by L70's exact law),
-the catalogue of where a fresh attacker should probe the mechanism
+the catalog of where a fresh attacker should probe the mechanism
 (its opening moves executed by the independent tier-1 verification),
 and the walled sign-instrument null map.

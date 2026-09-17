@@ -276,7 +276,7 @@ The recursion behind (ii) is \(3z_{i+1}=z_i-2^{-d_i}\), i.e.
 \(2^{d_i}z_i=3\cdot2^{d_i}z_{i+1}+1\) — the inverse Collatz step
 \(y\mapsto(2^dy-1)/3\), whose branching is exactly (iv).
 
-### 5a. Calibration at the reachable analogues — rung: computational evidence
+### 5a. Calibration at the reachable analogs — rung: computational evidence
 
 The cells where \(\Delta=2^A-3^K\) is tiny relative to \(2^A\) — the convergent
 cells of \(\log_23\) — have the corner's shape (a narrow window \(x\le T\)) and
@@ -400,7 +400,7 @@ locating the census margin is the whole problem.
 
 **Where the covering threshold sits.** Below the slack bound the covering is
 Theorem 7's, by proof. Beyond it the evidence is computational: for the
-reachable analogue cells the image \(C(A,K)\bmod M\) is *all* of
+reachable analog cells the image \(C(A,K)\bmod M\) is *all* of
 \(\mathbb Z/M\) for every tested modulus coprime to 6 once \(\binom AK\)
 exceeds \(M\) by a modest factor (5 cells, 12 moduli; the failures at small
 \(\binom AK\) are forced by \(|\text{image}|\le\binom AK\)) — the observed
@@ -431,7 +431,7 @@ the six directions listed; this is a census, not a classification theorem.
   \(t_*=(\Delta-1)/2\) moves every odd-frequency summand into the third
   quadrant. True, and true **for any subset of \([1,\Delta2^{-E})\)
   whatsoever**: the only hypothesis consumed is \(\max C<\Delta/4\), and the
-  translation behaviour is the character covariance
+  translation behavior is the character covariance
   \(f_\xi(t)=e_\Delta(\xi t)f_\xi(0)\). It clears the §8 translation
   pre-filter on the letter while being blind to the target's content, which is
   the recorded \((7,5)\) vacuity in a new coordinate.
@@ -465,7 +465,7 @@ moment split with its \(H\ge2\) side condition and the three real twin cycles;
 Theorem 3 over 1600 \((x,N)\) rows with the peel bijective mod \(2^n\),
 \(n\le12\); Theorem 5 over 37002 congruence rows plus the real-cycle
 instances and the branching counts (18 of 27 residues hit at \(m=3\), maximal
-fibre 90).
+fiber 90).
 
 `evidence/padic_depth_wall/resolve_check.py` is the independent fourth
 implementation (series-free and ln-free certificates: square-and-compare
@@ -483,7 +483,7 @@ at \(s=M-1\); the \((8,5)\), \(M=13\) non-covering control). Terminal line
 `status=pass`; re-run the instrument to check the stated cases.
 
 `evidence/padic_depth_wall/sieve_calibration.py` carries §5a: the 15 reachable
-analogue cells with \(A\le24\), each cell's true cycles by orbit simulation,
+analog cells with \(A\le24\), each cell's true cycles by orbit simulation,
 the depth-\(h\) survivor counts at every depth, the depth-\(m\) reachable-set
 sizes against their moduli, and the head/tail synergy test. Its terminal
 line is `status=pass`; re-run it to check these finite observations.

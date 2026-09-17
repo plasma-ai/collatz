@@ -44,7 +44,7 @@ Rozier, or Bernstein/Bernstein–Lagarias/Wirsching complexes states
 or one-step-implies clauses (2)–(5); the walk map and its death
 question ARE published (Banerji 1996). Citation obligations minted:
 walk system, minima law, class-tree measure, stall trace (Rozier
-§5(ii)). Neighbour checks A–L MC64-I and arXiv:1204.3904 done;
+§5(ii)). Neighbor checks A–L MC64-I and arXiv:1204.3904 done;
 Wirsching DM148 remains owed.
 
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation/]]: Open lead: the census minimum of clause (5) equals a pure integer

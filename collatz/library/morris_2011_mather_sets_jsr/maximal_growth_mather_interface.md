@@ -2,7 +2,7 @@
 name: library/morris_2011_mather_sets_jsr/maximal_growth_mather_interface
 desc: |
   Morris v1, Theorem 2.1, Proposition 2.2 and Theorem 2.3: variational
-  growth, maximising measures and Mather sets, with exact hypotheses and
+  growth, maximizing measures and Mather sets, with exact hypotheses and
   the unresolved periodic-versus-aperiodic consumer interface.
 tags: []
 sources: []
@@ -199,7 +199,7 @@ not state that replacement for the last one. Unlike the next two results,
 Theorem 2.1 has no printed positive-joint-spectral-radius assumption;
 the source's \(\log0=-\infty\) convention remains in force.
 
-## Maximising measures and extremal sequences
+## Maximizing measures and extremal sequences
 
 Immediately after Theorem 2.1, page 4 defines
 
@@ -231,7 +231,7 @@ that both definitions are unaffected by replacing the Euclidean matrix
 norm with any other matrix norm, using equivalence of norms in finite
 dimension.
 
-## Proposition 2.2 — structure and norm independence of maximising measures
+## Proposition 2.2 — structure and norm independence of maximizing measures
 
 **Source location:** printed/file pages 4–5, including the continuation at
 the top of page 5. Let \(\mathcal A\subset M_d(\mathbb C)\) be compact
@@ -282,7 +282,7 @@ is the theorem's printed numbering.
 \(Z_{\mathcal A}\) is compact and nonempty, and
 \(\sigma Z_{\mathcal A}=Z_{\mathcal A}\).
 
-**(2) Maximising measures characterized by mass on the Mather set.** For
+**(2) Maximizing measures characterized by mass on the Mather set.** For
 every \(\mu\in\mathcal M_\sigma\),
 
 \[
@@ -351,8 +351,8 @@ reading. Only that bounded excerpt supplies consumer context here.
 | Products and admissible sequences | Full one-sided shift; \(A_{x_n}\cdots A_{x_1}\). | Continued-fraction periodic approximants. | Identify the words and product order; justify any proposed passage from a constrained family of words to this full-shift interface. |
 | Growth quantities | Joint spectral radius, integrated logarithmic norm growth, pointwise root growth, and the particular normalized spectral-radius limsup in (3). | Perron data, periodic roots and an aperiodic rate. | Establish agreement of objects and normalization before comparing values. |
 | Periodic products | No periodic-attainment conclusion appears in Theorem 2.1, Proposition 2.2 or Theorem 2.3. | Periodic approximation is the posed comparison. | A maximizing measure or nonempty Mather set does not supply a named maximizing periodic product in these statements. The periodic-versus-aperiodic bridge remains open. |
-| Maximising measures | Invariant Borel probability measures; the variational criterion or Theorem 2.3(2). | No measure or support identification. | Supply the relevant measure and establish its invariance and maximising criterion. |
-| A particular aperiodic sequence | Mather-set membership gives (4); recurrence is additionally required for (3); weak extremality is the premise of (5). | An aperiodic rate, without these source hypotheses. | Identify the sequence and prove the hypothesis needed for the chosen clause. Existence of an ergodic maximiser or an almost-everywhere growth statement does not identify that sequence. |
+| Maximizing measures | Invariant Borel probability measures; the variational criterion or Theorem 2.3(2). | No measure or support identification. | Supply the relevant measure and establish its invariance and maximizing criterion. |
+| A particular aperiodic sequence | Mather-set membership gives (4); recurrence is additionally required for (3); weak extremality is the premise of (5). | An aperiodic rate, without these source hypotheses. | Identify the sequence and prove the hypothesis needed for the chosen clause. Existence of an ergodic maximizer or an almost-everywhere growth statement does not identify that sequence. |
 | Equality in an extremal norm | Relative product boundedness and an extremal vector norm in (4). | Neither condition is supplied. | Establish those extra conditions if this equality is to be used. |
 
 These are author-recorded interface obligations. The source statements have
@@ -366,7 +366,7 @@ sequence; no comparison inequality or exact-rate conclusion is obtained.
 | Page 1 | Title/version strip; spectral radius and joint spectral radius definitions and limit/infimum convention. |
 | Page 2 | Equation (1); Section 2 logarithm, norm, extremal-norm and relative-product-boundedness conventions. |
 | Page 3 | Relative-product-boundedness/extremal-norm equivalence as source attribution; index and shift spaces; measure classes and topology; cocycle; equation (2). |
-| Page 4 | Equation (3); source-attributed almost-everywhere formula; complete Theorem 2.1; maximising measures and extremal-sequence definitions; start of Proposition 2.2. |
+| Page 4 | Equation (3); source-attributed almost-everywhere formula; complete Theorem 2.1; maximizing measures and extremal-sequence definitions; start of Proposition 2.2. |
 | Page 5 | End of Proposition 2.2; Mather-set definition and all five Theorem 2.3 clauses, with the recurrence-definition limitation above. |
 | Page 6, before Section 3 | Explicit proof pointer: Theorem 2.1, Proposition 2.2 and Theorem 2.3 are proved in Section 4, following preparatory Section 3; the first two also depend on general subadditive results in the appendix. |
 

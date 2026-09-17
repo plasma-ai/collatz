@@ -63,7 +63,7 @@ proof verified. As printed:
   endpoint mantissas ride in the coefficients under a
   coefficient-uniform bound at fixed group. The constructions' anatomy
   (one two-term subequation padded with fixed coordinates and a moving
-  prime coefficient) has no analogue in the fixed normalized hop
+  prime coefficient) has no analog in the fixed normalized hop
   equation.
 - EGST Theorems 2/3 are a printed EFFECTIVE complement at `n = 2`
   (Baker's method: at most `s + 1` solutions outside explicitly

@@ -36,6 +36,6 @@ instance's transport law is already verified. What is missing is
 the structure theory: which (q, c) put 1 on a k-cycle for each k,
 whether the cycle branch is bijective with a rank-shifted chain set
 (the k = 1 bijection uses uniqueness of the loop letter, which has
-no obvious k >= 2 analogue), and whether beater exchange survives
+no obvious k >= 2 analog), and whether beater exchange survives
 the longer block. Nothing is known to obstruct the extension; the
 door is dormant because nobody has pushed it.

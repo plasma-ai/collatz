@@ -69,7 +69,7 @@ carries no i.o./all slack."]
 **(3) Forward direction: a bounded corner word populates the kill
 set.** Suppose some corner word keeps `Phi_j` bounded along a
 subsequence. By (1) one positive integer `m` realizes the whole word.
-On a realized word the anchor factorisation is the exact identity
+On a realized word the anchor factorization is the exact identity
 `x_{r_j} + 1 = (m+1) 2^{rho_j} P_j` with the even-step bank
 `P_j >= 1` (every factor `1 + 1/(x_i+1)` exceeds 1 on a positive
 orbit), so NT (`rho_j -> infinity`) drives `x_{r_j} -> infinity` — in
@@ -86,7 +86,7 @@ infinitely often forces one positive integer to realize the whole word
 **(4) Converse: B1 bounds `Phi_j` on every realized divergent orbit.**
 Let an orbit with seed `n` lie in the kill set. The forced package
 holds on it — finite bank `P_inf < infinity`, NT, convergent ledger,
-and the anchor factorisation with `P_j` increasing to `P_inf` (the
+and the anchor factorization with `P_j` increasing to `P_inf` (the
 route page's held row: tier-0 compositions riding L379's f-bracket and
 L325 over L683 FLOOR, with L577(C)(D)) — and its block word is a
 corner word a fortiori (L577(C)/the freeze's transfer). Past `J` with

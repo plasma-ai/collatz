@@ -65,7 +65,7 @@ MUTATIONS = {
         "        hi = min(hi, ell - 1 - index)",
         "        hi = min(hi, ell - index)",
     ),
-    # the claimed fibre on the negative side
+    # the claimed fiber on the negative side
     "negative_fiber": (
         "EXPECTED_NEGATIVE_FIBER = (-6, -5, -4, -3, -2, -1)",
         "EXPECTED_NEGATIVE_FIBER = (-7, -6, -5, -4, -3, -2, -1)",

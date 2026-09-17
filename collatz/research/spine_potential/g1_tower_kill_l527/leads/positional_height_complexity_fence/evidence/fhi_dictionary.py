@@ -177,7 +177,7 @@ def main():
        star_hi)
 
     # REGRESSION CONTROL (proof-step pin).  The lower half of the running-max
-    # dictionary is NOT provable per-time from the expansion: a maximising
+    # dictionary is NOT provable per-time from the expansion: a maximizing
     # window over ALL factors absorbs ones leftward (extending across a one
     # raises the excess by log2(3) - 1 > 0), so its start i has i = 0 or
     # w_{i-1} = 0 -- and windows starting after a ZERO are exactly the ones

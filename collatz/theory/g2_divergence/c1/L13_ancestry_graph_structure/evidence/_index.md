@@ -30,4 +30,4 @@ BFS = doubling ray, ancestor count = floor(log2(x/m)) + 1 at several
 cutoffs); the orbit of 3 verbatim; and the cousin blocks -- the same
 ray checks under Cm (3n-1), plus the explicit Cm-cycles through 1
 (period 2), 5 (period 5), and 17 (period 18) that break the (a)/(d)
-analogues and localize the sign.
+analogs and localize the sign.

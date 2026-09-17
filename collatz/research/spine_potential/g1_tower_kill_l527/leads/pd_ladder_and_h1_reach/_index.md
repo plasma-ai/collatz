@@ -82,7 +82,7 @@ realizer needed.)
 > `3v_{i+1} > 3v_i + 2g_i − 5` whenever `v_i ≥ 2` and `g_i ≥ 2`.
 
 *Proof.* The upper bound is `A_{k_{i+1}} ≤ A_{k_i}`. For the lower bound: for
-every `l > k_i` one has `A_l ≤ A_{k_{i+1}}`, because the least maximiser `l*` of
+every `l > k_i` one has `A_l ≤ A_{k_{i+1}}`, because the least maximizer `l*` of
 `A` on `[l,∞)` is itself pd, hence `l* ≥ k_{i+1}`, and
 `A_{k_{i+1}} = max_{≥k_{i+1}}A ≥ A_{l*} = max_{≥l}A`. Apply at `l = k_i+1`,
 which carries `v_l = v_i−1` because `k_i` opens a run of `v_i ≥ 2` ones. ∎

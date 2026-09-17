@@ -35,7 +35,7 @@ For a row with pattern `pi=(d_0,...,d_(L-1))`, put
 The fourteen rows are the twelve rows in the order-import evidence table
 with `q=M_pi < 2^S`, together with the displayed period-20 row
 `pi=12122212222221222122`, `M_pi=100739194820401`, at `r=0,1`.
-The two evidence-table rows with `q>2^S` are excluded exactly as the fibre
+The two evidence-table rows with `q>2^S` are excluded exactly as the fiber
 lead says.
 
 ## Exact integral weighting and decision rule
@@ -68,8 +68,8 @@ rows carry the stated absence certificate; all other complete or timed-out
 configurations are `unresolvable-from-rows`.
 
 This is a probe of the **absence-of-near-periods instantiation**, not of the
-full constant-factor fibre bound.  A hit falsifies that instantiation only:
-the survey itself requires reconciliation with the observed near-naive fibre
+full constant-factor fiber bound.  A hit falsifies that instantiation only:
+the survey itself requires reconciliation with the observed near-naive fiber
 counts, so cancellation or an over-wide enemy box remains possible.
 
 ## Bounds and reproducibility

@@ -44,7 +44,7 @@ statement: |
 
   whose right side tends to `2`. Since `2>log_2(3)`, a finite `L`
   gives a contradiction. Thus the genre
-  has no margin analogue of the theta genre's escape strip.
+  has no margin analog of the theta genre's escape strip.
 
   INSTRUMENT-REACH COROLLARY AND EXACT ENTRY CONDITION. Whenever a
   parity schedule's zero-exponent/coefficient series closes, by exact
@@ -131,7 +131,7 @@ The recorded relations for the whole W/P1/K/NT package live here; the
 statement fences above already decline novelty, and these notes are the
 record those fences anticipate. Nothing below changes any standing.
 
-- **Nearest published neighbour (adjacent technique, same shape at a
+- **Nearest published neighbor (adjacent technique, same shape at a
   different point set).** Bugeaud and Yao, *Hankel determinants, Pade
   approximations, and irrationality exponents for p-adic numbers*, Ann.
   Mat. Pura Appl. 196 (2017) 929-946 (held at
@@ -149,14 +149,14 @@ record those fences anticipate. Nothing below changes any standing.
   Han, Wen and Yao, *Hankel determinants, Pade approximations, and
   irrationality exponents*, Int. Math. Res. Not. 2016, no. 5, 1467-1496.
 
-- **The archimedean analogue of NT is classical (covers a different
+- **The archimedean analog of NT is classical (covers a different
   completion).** For an M-function `f` over a number field `k` and
   algebraic `alpha` with `0<|alpha|<1`, not a pole, `f(alpha)` is
   transcendental or lies in `k(alpha)`, with a decision algorithm:
   [[library/nishioka_1996_lnm1631/_index|Nishioka, *Mahler Functions and Transcendence*, Springer LNM 1631 (1996)]];
   Philippon, J. Lond. Math. Soc. (2015); Adamczewski-Faverjon,
   as Theorem 6.3 of Adamczewski's survey *Mahler's method* (Doc. Math.,
-  Mahler Selecta). The complex-value analogue of THEOREM NT is fully
+  Mahler Selecta). The complex-value analog of THEOREM NT is fully
   subsumed by these. The statement here is fenced against that reading --
   the value is 2-adic and is never identified with a real sum -- so the
   classical theorems do not cover it; they bound its novelty envelope to
@@ -219,7 +219,7 @@ record those fences anticipate. Nothing below changes any standing.
   Zahlen*, Compositio Math. 2 (1935) 259-275 -- the obvious citation
   guess for a p-adic Mahler method -- is not one: it is the p-adic
   Gelfond method for `log alpha/log beta` at algebraic p-adic points near
-  1, not a p-adic analogue of Mahler's `f(z^n)` method, and covers
+  1, not a p-adic analog of Mahler's `f(z^n)` method, and covers
   nothing in this genre. Its Satz 1, a p-adic Liouville-type polynomial
   lower bound, is the classical ancestor of the two-completion pinch
   L697 instantiates.

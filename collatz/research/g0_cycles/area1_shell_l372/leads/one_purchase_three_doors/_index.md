@@ -76,7 +76,7 @@ equation's single-positive-term sign structure, not by cycle
 shape]] -- on this claim's ladder consulted elsewhere only by the
 bcz_gcd_upper_bound staircase, never by the two-defect frontier
 door itself -- is exactly that input: a balancing corner/straddle
-configuration, two window monomials cancelling against each other,
+configuration, two window monomials canceling against each other,
 is a proper-subsum-degeneracy event on the cycle equation, the
 object the floor bounds. An instrument consuming the floor
 consumes solutionhood/sign, precisely what L184's boundary-sharp

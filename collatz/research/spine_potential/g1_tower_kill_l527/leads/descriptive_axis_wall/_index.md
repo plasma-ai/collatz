@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall
 desc: |
   The wall on descriptive-axis instruments (candidate proof; tier 0):
-  no complexity-, effective-dimension- or randomness-flavoured demand
+  no complexity-, effective-dimension- or randomness-flavored demand
   law can serve the rank-1 door. W1 (cited from L601): R_N -> infinity
   IS the target, never a reduction. W2: realizable words are
   computable, so the dimension criterion is vacuous on L527's
@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/evidence/_index|evidence/]]: One stdlib-only driver, no arguments, exit 0 = green: main.py (33
 checks) — brute-force residue-map confirmation for N <= 12
 (bijection plus the closed formula R_N = -C_N 3^{-O_N} mod 2^N),
-R_N = M stabilisation for integer seeds 1..256 with the exponential
-supply demand failing at integer-realised words, and the W3 witness
+R_N = M stabilization for integer seeds 1..256 with the exponential
+supply demand failing at integer-realized words, and the W3 witness
 certifications: L614's saturation word lands in the residual cell
 (rising log2 F(K)) while the greedy strip witness fires.
 
@@ -50,7 +50,7 @@ The rank-1 door's demand law cannot be a statement about the description
 complexity of the word. Any demand law must be TRUE at every word of the cell
 it covers; the fence's residual cell contains an explicitly computable word;
 and computable words have prefix complexity `O(log N)`. So every
-complexity-, effective-dimension- or randomness-flavoured demand fails on the
+complexity-, effective-dimension- or randomness-flavored demand fails on the
 cell before it is even tested against integrality.
 
 ## Notation
@@ -128,7 +128,7 @@ computable" is immediate, and "computable sequences have zero effective
 dimension" is textbook algorithmic information theory — the assembly is new
 to this corpus only. The wall reading (no effective-dimension/randomness
 criterion can exclude a divergent integer orbit — the algorithmic-information
-analogue of the almost-all/all wall) is judged *known in spirit, unlocated in
+analog of the almost-all/all wall) is judged *known in spirit, unlocated in
 print*; a literature search must settle the print question before any
 mint from this page.
 
@@ -181,10 +181,10 @@ mint from this page.
 
 `evidence/main.py` (33 checks, zero failures; stdlib only; exact integer
 arithmetic except the height exponents, which are log-space floating point
-and labelled as such in the script's docstring). It (i) rebuilds the residue
+and labeled as such in the script's docstring). It (i) rebuilds the residue
 map by brute force for `N ≤ 12` and confirms the closed formula,
 (ii) confirms `R_N = M` for every integer seed `1..256` and that the
-exponential supply demand fails at every integer-realised word,
+exponential supply demand fails at every integer-realized word,
 (iii) certifies `w*`'s decreasing scores, growing clearances, endpoint `P`
 growth, quadratic complexity ratio (`p(K)/K² = 0.1875…0.2565` at `K = 8..48`)
 and rising

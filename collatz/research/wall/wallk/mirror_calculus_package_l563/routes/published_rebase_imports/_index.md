@@ -8,7 +8,7 @@ desc: |
   count are Krasikov/Wirsching displays — concentrating the
   estate's novelty weight on L564(2)'s pruning-completeness
   certificate, the one clause found unpublished. Three
-  completeness-neighbour checks remain before novelty hardens.
+  completeness-neighbor checks remain before novelty hardens.
 tags: []
 sources: []
 status: open
@@ -75,7 +75,7 @@ on-ladder lemmas: the Bernstein clock dictionary (d_i = A_i; odd endpoint
 window-coordinate dictionary (window reps <-> end class + excess pattern)
 with the arXiv-only proofs re-checked on import (they are elementary and
 short; Thm 8's congruence already confirmed numerically). (ii) Run the
-three named completeness-neighbour checks before L564(2)'s novelty
+three named completeness-neighbor checks before L564(2)'s novelty
 language hardens: Wirsching's Discrete Math. 148 "small sequences"
 section (the known snippet is fiber-uniqueness, not monotone pruning),
 Applegate–Lagarias Math. Comp. 64 (1995) I (prunes multiples of 3, not

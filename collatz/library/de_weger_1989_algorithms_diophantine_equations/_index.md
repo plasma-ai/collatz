@@ -21,7 +21,7 @@ updated: 2026-09-14T20:27:00Z
 ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under a Kummer independence condition,
 as quoted with its constant table on pages 31-32 of the tract.
 
-[[library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|sunit_census_statement_interfaces]]: Labelled S-integer bounds and census statements from CWI Tract 65,
+[[library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|sunit_census_statement_interfaces]]: Labeled S-integer bounds and census statements from CWI Tract 65,
 with prime sets, exponent conventions, table scope, dependencies and
 a comparison with the L579 citation; missing source clauses remain explicit.
 
@@ -32,7 +32,7 @@ a comparison with the L579 citation; missing source clauses remain explicit.
 Benne M. M. de Weger, *Algorithms for Diophantine Equations*, CWI Tract
 **65**, Centrum voor Wiskunde en Informatica, Amsterdam, 1989, 212 pages,
 ISBN 90 6196 375 3. The tract publishes the author's Leiden research of
-1983–1987 under R. Tijdeman and F. Beukers (Acknowledgements), Chapter 4
+1983–1987 under R. Tijdeman and F. Beukers (Acknowledgments), Chapter 4
 being joint work with A. Pethő and Chapter 8 with N. Tzanakis; "the
 results of this chapter have been published in de Weger [1987]" opens
 Chapter 5 (page 102). No DOI is recorded, and a Crossref bibliographic
@@ -116,7 +116,7 @@ bounded_type_hop_ceiling route]] and
 pillai_source_pass lead]], which also names Theorems 5.1, 5.5, 6.1 and
 6.2 in its bounds-and-censuses citation. The
 [statement interfaces](sunit_census_statement_interfaces.md) distinguish the
-four labelled statements, their exact domains and the limited scope of their
+four labeled statements, their exact domains and the limited scope of their
 printed tables, and compare only that lead's six-line citation. Chapter 3's
 inhomogeneous lattice reduction, also named as transportable machinery,
 remains unread here;
@@ -124,7 +124,7 @@ remains unread here;
 cycle_lineage_prior_pass lead]] names the same reduction technology, and
 [[research/spine_potential/g1_tower_kill_l527/routes/pair_rigidity_saturation/_index|the
 pair_rigidity_saturation route]] cites Sections 3.9 and 3.11 as the
-pure-form frame. The neighbouring cards on the linear-forms shelf are
+pure-form frame. The neighboring cards on the linear-forms shelf are
 [[library/bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent
 1996]], L591's two-logarithm 2-adic leg, and
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä

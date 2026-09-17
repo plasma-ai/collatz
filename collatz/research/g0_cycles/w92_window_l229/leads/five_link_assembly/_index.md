@@ -68,7 +68,7 @@ entry adds their composition, never a duplicate of any one of them.
   Lemma B proves the deviation multiset of every rotation of the
   mechanical rung profile is exactly q consecutive integers, the
   extremal rotation pinned]] (the supercritical-side rotation order
-  owes its corner-side analogue, the sibling's recorded fence),
+  owes its corner-side analog, the sibling's recorded fence),
   [[theory/g0_cycles/L120_achievable_set_parametrization/_index|L120, which
   parametrizes the corner's full word population as the displacement
   ball of the mechanical rung word with rho as its evaluator]], and

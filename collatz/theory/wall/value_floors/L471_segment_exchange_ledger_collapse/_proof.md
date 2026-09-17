@@ -195,7 +195,7 @@ No kill: X1 and LC close the reader-shape question and bound no integral orbit.
 Every stream above is an engineered word-level object; the (102, 0, 17) exhibit
 in particular shows legality is strictly weaker than divergence-compatibility.
 The alphabet-general step rides exactly on XL2's committed-clause derivation, no
-wider. Deeper caps are not priced: the cap-3 analogue of X1 + LC would need the
+wider. Deeper caps are not priced: the cap-3 analog of X1 + LC would need the
 cap-3 clause inventory beyond the ramp, and no such round exists (see the
 [[research/wall/value_floors/segment_exchange_ledger_collapse_l471/doors/deeper_cap_exchange/_index|deeper_cap_exchange]]
 door).

@@ -257,7 +257,7 @@ results["refutation_control_example"] = example
 # --------------------------------------------------------------------------
 # The tuple Phi_W(z) is a function of the word alone; only the coefficients
 # see (m_0, m_W).  Check it on real chains with UNBOUNDED mantissas: take two
-# chains whose words agree in no way, and confirm that (i) re-labelling the
+# chains whose words agree in no way, and confirm that (i) re-labeling the
 # endpoint mantissas to arbitrary odd values keeps the tuple fixed and moves
 # only the coefficients, and (ii) the normalized equation still evaluates to 1
 # exactly when the coefficients are the true ones.

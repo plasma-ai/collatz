@@ -138,8 +138,8 @@ n ∈ N_1 ∪ N_2). On a Hilbert space with complete orthonormal system
 and T_2 e_n = e_{P(n)} on N_2 (0 on N_1) define S_1 = T_1* T_2* and
 S_2 = T_2*; Proposition 4.3.4: C*(S_1, S_2) = C*(T_1, T_2) and it is
 isomorphic to O_2. With ∼ now the orbit equivalence by P, Lemma 4.3.5 is
-the analogue of Lemma 4.2.2, Theorem 4.3.6 and Corollary 4.3.7 the
-analogues of Theorem 4.2.3 and Corollary 4.2.4, Lemma 4.3.8 (which assumes
+the analog of Lemma 4.2.2, Theorem 4.3.6 and Corollary 4.3.7 the
+analogs of Theorem 4.2.3 and Corollary 4.2.4, Lemma 4.3.8 (which assumes
 the conjecture) and Theorem 4.3.9 the necessity, and
 [[library/mori_2025_collatz_operators/theorem_4_3_10|Theorem 4.3.10]]
 (page 16) the equivalence: C*(S_1, S_2) has no non-trivial reducing
@@ -150,7 +150,7 @@ operators of Section 4.2.
 Section 5 (pages 17–26) generalizes to maps satisfying the bounded
 condition (Definition 5.1.1: X is a disjoint union of X_1, …, X_k with f
 injective on each X_i; Example 5.1.2 lists the qx+1 maps for odd q > 0 and
-the 3x+d maps for odd d > 0), with Lemma 5.1.7 (the analogue of Lemma
+the 3x+d maps for odd d > 0), with Lemma 5.1.7 (the analog of Lemma
 4.2.2 for C*(T_1, …, T_k)), Theorem 5.1.8 (some e_x is cyclic iff all
 points of X are orbit equivalent) and Corollary 5.1.9 (sufficiency); the
 separating condition with Theorem 5.2.4 (necessity), Cuntz–Krieger
@@ -185,7 +185,7 @@ the irreducibility equivalence "on the Mori card at its own grade"; and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/schreier_spectral_measure/_index|schreier_spectral_measure]]
 notes that Mori's own operators act on l^2(N) while its Cuntz–Li form
 lives on l^2(Z). No theory page consumes the paper. The nearest shelf
-neighbour is
+neighbor is
 [[library/neklyudov_2021_functional_analysis_collatz/_index|Neklyudov (2021)]],
 the functional-analytic dictionary on
 [[library/collatz_analytic|the analytic shelf]].

@@ -18,7 +18,7 @@ updated: 2026-09-09T15:23:06Z
 
 ## Statement
 
-The source prints no labelled lemma. The statement is a sentence inside
+The source prints no labeled lemma. The statement is a sentence inside
 the determination of "toutes les fractions rationnelles A(z)/B(z)
 développables en série entière en z, à coefficients entiers, de rayon de
 convergence égal à un" (page 369). With A and B assumed to have integer

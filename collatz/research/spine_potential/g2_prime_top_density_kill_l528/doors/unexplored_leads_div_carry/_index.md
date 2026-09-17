@@ -245,7 +245,7 @@ are recorded-only measurement data.
   B-automaton cost function.
 - **The carry-cocycle dictionary: the map as its solved linear
   part twisted by the carry process.** Mech: the integer map
-  equals the solved F_2[x] analogue plus a carry cocycle, and
+  equals the solved F_2[x] analog plus a carry cocycle, and
   the carry chain at an odd step has length exactly v_2(n+1);
   decompose iterates into the solved linear part plus carry
   corrections (the carries-process chain); on a bounded-depth

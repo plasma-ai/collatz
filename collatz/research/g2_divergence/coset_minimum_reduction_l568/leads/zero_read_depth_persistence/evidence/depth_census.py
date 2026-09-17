@@ -5,7 +5,7 @@ Independent re-derivation of every advertised number in the staged
 `zero_read_depth_persistence` and `mandatory_visit_supply_obstruction`
 drafts, from the stated rule only (endpoint_height_reach clauses 7/10 read
 against L568's unconditional dictionary).  Imports nothing from any prior
-driver; own factorisation (trial + Pollard rho), own Miller-Rabin, own
+driver; own factorization (trial + Pollard rho), own Miller-Rabin, own
 subgroup machinery (enumerated <2> sets at small conductors, the
 order/pairwise-gcd criterion at large ones, cross-validated against the
 sets where both run).
@@ -117,7 +117,7 @@ def is_prime(n: int) -> bool:
 
 
 def factor(n: int) -> dict[int, int]:
-    """Own factorisation: trial division then deterministic-seed rho."""
+    """Own factorization: trial division then deterministic-seed rho."""
     out: dict[int, int] = {}
     for p in range(2, 100000):
         if p * p > n:

@@ -3,7 +3,7 @@
 
 Machine-checkable support for the argument in NEW_RESULT.md:
 
-  (i) the coarsest instruction-labelled bisimulation never merges two states
+  (i) the coarsest instruction-labeled bisimulation never merges two states
       with different observations (opcode, counter), so
       b(P) >= #{observations present in P}  -- checked exhaustively over every
       two-state and three-state elementary two-counter program;
@@ -43,7 +43,7 @@ def succs(row):
 
 
 def coarsest(prog):
-    """Coarsest instruction-labelled bisimulation, as a state->block map."""
+    """Coarsest instruction-labeled bisimulation, as a state->block map."""
     states = sorted(prog)
     seed = sorted({obs(prog[q]) for q in states})
     blk = {q: seed.index(obs(prog[q])) for q in states}

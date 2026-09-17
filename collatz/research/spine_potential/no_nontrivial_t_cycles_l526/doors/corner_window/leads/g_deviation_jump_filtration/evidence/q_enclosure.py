@@ -101,7 +101,7 @@ check(THETA[1] < F(12_841_079, 10 ** 29),
       f"theta_hi={float(THETA[1]):.12e}")
 
 # CONTROL (must fire): the pipeline is sensitive to its inputs — at the
-# neighbouring numerator A+1 the same code path must land on a different
+# neighboring numerator A+1 the same code path must land on a different
 # floor (2^(A+1)/Delta' with Delta' = 2^(A+1) - 3^K is nowhere near Q).
 LAM_C = lambda_interval(A + 1, K)
 D_C = LAM_C[0] - LAM_C[0] * LAM_C[0] / 2

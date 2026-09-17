@@ -51,7 +51,7 @@ remains open and inherits no conclusion from the positional witness.
 ## Would deliver
 
 For a positive-integer orbit satisfying H1, extract a positive-entropy
-empirical limit, classify it as Haar by an affine analogue of
+empirical limit, classify it as Haar by an affine analog of
 Rudolph--Johnson, and contradict H1 by Haar recurrence. Per-orbit ineffective
 exclusion is lawful currency for this horn by the sibling
 [[research/spine_potential/g1_tower_kill_l527/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note]].
@@ -195,14 +195,14 @@ construction; through \(w^*\) it costs checking the four displays above.
 
 **Open increment (not part of the theorem).** \(w^*\) also appears to be
 positionally divergent, which would extend the corollary to the
-divergence-hypothesised variant "divergent and hits \(E\) i.o.
+divergence-hypothesized variant "divergent and hits \(E\) i.o.
 \(\Rightarrow\neg\)H1" — the form the horn wants. Measured one-density
 \(0.9837\) against \(\log_3 2 = 0.6309\); per-block minima of
 \(\lfloor\log_2 P_N\rfloor\) nondecreasing over the last 100 blocks at the
 probed size. Sketch: over block \(j\),
 \(\Delta\log_2 P \ge D_j(\log_2 3 - 1) - q_j - 2 \to \infty\). Rung:
 computational evidence plus a sketch. The corridor's `DIV*` non-vacuity
-clauses are unaudited here, and one normalisation visibly fails on \(w^*\) as
+clauses are unaudited here, and one normalization visibly fails on \(w^*\) as
 written (\(\lfloor\log_2 P_N\rfloor\) dips to \(-2\) on the opening blocks,
 so the \(P \ge 1\) band does not hold there; repairable by lengthening
 \(D_1\), but unaudited). Anyone promoting this increment owes that audit.

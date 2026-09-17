@@ -32,12 +32,12 @@ Values of Functions Satisfying Algebraic Functional Equation of Mahler
 Type*, Adv. Math. (China) 35 (2006), no. 4, 463-475 (publisher PDF, 13
 pages; Zbl 1482.11142, MR2289669, ISSN 1000-0917, article ID
 1000-0917(2006)04-0463-13; no DOI). The source Bugeaud-Yao cite as [WX06,
-p. 464]: the p-adic analogue of Topfer's transcendence measures for
+p. 464]: the p-adic analog of Topfer's transcendence measures for
 Mahler-type functional equations. Field and height setting (held PDF page 1): `p` a fixed prime,
 `C_p` the completion of the algebraic closure of `Q_p`, `K ⊆ C_p` a number
 field. The house of an algebraic number is the maximum absolute value of
 its conjugates; polynomial height is the maximum of the houses of its
-coefficients. Analytic setting (printed p. 464): `f : U → C_p` holomorphic on a neighbourhood `U ⊆ {|z|_p < 1}` of
+coefficients. Analytic setting (printed p. 464): `f : U → C_p` holomorphic on a neighborhood `U ⊆ {|z|_p < 1}` of
 `0`, transcendental over `C_p(z)`, with expansion coefficients in `K`. The
 Theorem (p. 464): if `f` satisfies `P(z, f(z), f(z^d)) = 0` with
 `P ∈ K[z, y, u]`, `deg_u P = m ≥ 1`, fixed positive integer `d ≥ 2`, and the conditions (2)

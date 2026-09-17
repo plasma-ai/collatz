@@ -138,7 +138,7 @@ on page 33. That proof text was not verified, algebraically compared or used
 to supply a missing assessed premise. The record keeps implicit-domain
 interpretations distinct from explicit source hypotheses. It verifies no source
 proof, main prime theorem, other result, consumer application, exclusion,
-decimal-to-other-base or fibre transfer, formal domain closure, or tier.
+decimal-to-other-base or fiber transfer, formal domain closure, or tier.
 
 The report distinguishes observed edition/date/page labels from unverified
 70-page extent, publication, provenance, redistribution and original-filename
@@ -154,5 +154,5 @@ at base-power moduli. Its two named conditions, $q_1>1$ and
 $(q_1,10)=1$, occur in the printed statement. This page makes the full
 statement and normalization available for that citation. It does not assess
 the exclusion verdict, verify an application, or import an estimate into
-the consumer. Any decimal-to-other-base or fibre transfer remains outside
+the consumer. Any decimal-to-other-base or fiber transfer remains outside
 this extraction.

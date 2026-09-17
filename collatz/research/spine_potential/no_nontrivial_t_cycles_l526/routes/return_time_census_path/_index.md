@@ -98,7 +98,7 @@ stack is the pinning stack — and diverge at every gap.
    [[theory/g0_cycles/L588_corner_window_word_faithfulness/_index|L588 roadmap]]
    are to label the x = 1 leg as a historical boundary regression,
    add a page-coupled current-qualifier/first-descent leg, and narrow
-   the j = 123 sentence to the proved chain/realisability-cap family.
+   the j = 123 sentence to the proved chain/realizability-cap family.
    This map retains r1 as open; provisional use of the candidate frame
    inherits those qualifications.
 7. **GAP r2 — the certified class-level computation (owner: the front
@@ -137,8 +137,8 @@ stack is the pinning stack — and diverge at every gap.
 
    FENCE (binding on every filing from this map): the path-merging and
    mod-9 smaller-predecessor cuts are UNSOUND in this census. Their
-   licence is strong induction on the starting integer — a CONVERGENCE
-   census's licence. Here nothing below the window is cleared as
+   license is strong induction on the starting integer — a CONVERGENCE
+   census's license. Here nothing below the window is cleared as
    convergent, only as a cycle minimum; and the one branch on which the
    predecessor cut would be valid (odd step into the merge target) is
    provably never reached, because it IS descent at the previous index

@@ -7,7 +7,7 @@ desc: |
   alone leaves a divergent j/18 envelope. The one lead reads Tao's
   entropy decrement argument as a published mechanism of that shape,
   with the return-gap pin as the candidate per-entry information cost
-  and L31's limit-measure frame as the setting; no Collatz analogue of
+  and L31's limit-measure frame as the setting; no Collatz analog of
   its cross-scale transport is known.
 tags: []
 sources: []

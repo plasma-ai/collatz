@@ -27,7 +27,7 @@ the named candidate is excursion control.
 [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|theta_ladder/]]: Open door: raise the floor exponent by consuming sharper
 root-uniform predecessor floors through the same mod-3 bridge --
 the bridge is floor-agnostic, so every new ladder rung lands an
-L81-analogue by a two-line consumption. First materialized rung:
+L81-analog by a two-line consumption. First materialized rung:
 L104 at theta = 27/64.
 
 ***

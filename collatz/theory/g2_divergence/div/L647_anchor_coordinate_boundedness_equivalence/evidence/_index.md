@@ -62,7 +62,7 @@ file is self-contained.
 - **E4 (B1 converse display, mechanism (b) on the realized sample):**
   on the four honest transients 27/703/871/626331 (147 blocks, count
   pinned): per-step carry law vs the deposit recursion, (MASTER), the
-  anchor factorisation with the even-step bank `P_j >= 1`
+  anchor factorization with the even-step bank `P_j >= 1`
   nondecreasing; on all 140 past-threshold blocks the residue is its
   own positive representative and
   `Phi_j = (n+1) P_j - 2^{-rho_j} < (n+1) max_j P_j` exactly.

@@ -1,9 +1,9 @@
 """Evidence for L582 (finite-word convergent completion).
 
-Exhaustive materialisation over every nonzero parity word of length 1..8
+Exhaustive materialization over every nonzero parity word of length 1..8
 (502 words): compute the affine carry c_u, verify gcd(c_u, 3) = 1, solve
 2^E == c_u (mod 3^O) by brute force over the 3-smooth order 2*3^(O-1),
-lift E until E >= N+2 and 2^E > c_u, materialise n_E = (2^E - c_u)/3^O,
+lift E until E >= N+2 and 2^E > c_u, materialize n_E = (2^E - c_u)/3^O,
 run the true T-orbit, and assert: the parity word matches u, the endpoint
 after N steps is 2^(E-N), and the orbit reaches 1. Then the primitive-root
 certificate at large O (O = 3039, the 4.3 construction's own prefix scale):

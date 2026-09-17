@@ -47,7 +47,7 @@ of arXiv:1204.2132v3 (identified on the source digest). The proof of Theorem A
 stands on page 10: Lemma 4.2 (page 9) shows that for minimal T the injective
 image pi_p of the topological full group in W(Z), given by g(T^j p) =
 T^{pi_p(g)(j)} p for a point p, has the ubiquitous pattern property; Lemma 4.1
-(page 9) makes the stabilisers of the sets E△N locally finite; Proposition 3.3
+(page 9) makes the stabilizers of the sets E△N locally finite; Proposition 3.3
 (page 8) then yields amenability from the invariant mean of Theorem C, whose
 construction is Sections 2–3. None of this was read beyond the statements. The
 paper itself notes (page 1) that the statement fails for the full group of two
@@ -63,7 +63,7 @@ constant exponent), and
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|the
 gt_tarski_side lead]] cites it as habitat only, since its generators
 scale. Cautions: the theorem needs a single homeomorphism (the paper's
-own remark rules out its Z^2 analogue), and the pieces must partition the
+own remark rules out its Z^2 analog), and the pieces must partition the
 Cantor space into open sets, with the map a homeomorphism; passing
 amenability to a subgroup of the full group is the standard closure
 property, not a statement of this paper. No claim consumes the theorem.

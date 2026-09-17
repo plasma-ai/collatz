@@ -2,7 +2,7 @@
 name: research/g2_divergence/coset_segment_dichotomy_l561
 desc: |
   Observations around L561's cube coset 2^{-1}<8> modulo 3^n, whose
-  full-period minimum is the constant 4: the mod-9 localisation is an
+  full-period minimum is the constant 4: the mod-9 localization is an
   equality, so a full period's value set is conductor-free and the open
   proper-segment question is where the inverse-cube orbit visits its
   small values, not which values occur; Konyagin-Shparlinski
@@ -19,7 +19,7 @@ updated: 2026-09-07T06:00:46Z
 [[research/g2_divergence/_index|..]]
 
 [[research/g2_divergence/coset_segment_dichotomy_l561/leads/_index|leads/]]: The claim's lead folder: durable observations on the cube
-coset modulo 3^n -- the mod-9 localisation is an equality, not an
+coset modulo 3^n -- the mod-9 localization is an equality, not an
 inclusion, so a full period's value set is completely pinned and
 conductor-free, and what stays open for proper segments is the
 order of visitation, never which values occur; and the

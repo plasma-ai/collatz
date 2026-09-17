@@ -13,7 +13,7 @@ with P_N and S_N functions of the parity word alone.  Since 1 <= n < infinity,
 (the two differ by the fixed factor n:  P_N(1+S_N) <= x_N <= n P_N(1+S_N)).
 So DIV* is a positional condition equivalent to divergence for EVERY positive
 integer seed.  Checked here: the identity itself on real orbits, and DIV*'s
-behaviour on divergent-shaped templates versus real (convergent) orbits.
+behavior on divergent-shaped templates versus real (convergent) orbits.
 """
 from __future__ import annotations
 

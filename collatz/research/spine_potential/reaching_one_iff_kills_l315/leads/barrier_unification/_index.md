@@ -111,7 +111,7 @@ valid subspace empty: instantiate validity's universal at `w_c`. In the
 semantic reading, a structure `M ⊨ A ∧ ¬Q` gives `A ⊬ Q` by soundness alone —
 no completeness theorem is used.
 
-The lemma is elementary. The content of this lead is what it organises and what
+The lemma is elementary. The content of this lead is what it organizes and what
 §2 decides.
 
 **Non-circularity guard** (load-bearing; without it any no-go can be "proved"

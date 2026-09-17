@@ -107,7 +107,7 @@ the exponent and the scope:
 One rider, tracking only:
 [[research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipeline/_index|the
 ccchallenge sibling]] -- the external mechanization effort lists
-Krasikov-Lagarias 2003 as being formalised, which, once a landed
+Krasikov-Lagarias 2003 as being formalized, which, once a landed
 artifact is audited and re-run under the corpus evidence contract,
 is the kernel-grade twin of link 1. Track, take nothing on faith.
 

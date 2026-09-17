@@ -30,7 +30,7 @@ for a prefix `u` and suffix `s`, immediate from the summand rule.
 
 ## (a) The follower class
 
-**Forward.** If `x` realises `w` with exact valuations, induction on the letters
+**Forward.** If `x` realizes `w` with exact valuations, induction on the letters
 gives `Phi_w(x) = x_end` with `x_end` odd, i.e.
 `3^tau x + c_w == 2^A (mod 2^(A+1))`.
 
@@ -133,7 +133,7 @@ fixed `k`, `e in {3k+1, 3k+2, 3k+3}` with relative measures `4 : 2 : 1`; and
 `q = 2^(e - 3k - 1) * odd`, so `e = 3k+1` gives `L`, `e = 3k+3` gives
 `q == 4 (mod 8)`, i.e. `S`, and `e = 3k+2` gives `q == 2 (mod 4)`, which one
 further uniform digit splits evenly between `X` and `x`. (The case
-`q == 0 (mod 8)` cannot occur, since `e <= 3k+3`.) Normalising `4:1:1:1` gives
+`q == 0 (mod 8)` cannot occur, since `e <= 3k+3`.) Normalizing `4:1:1:1` gives
 `(4/7, 1/7, 1/7, 1/7)`.
 
 **Irreducibility.** `x == 11 (mod 32)` forces `x + 5 == 16 (mod 32)`, hence
@@ -141,7 +141,7 @@ further uniform digit splits evenly between `X` and `x`. (The case
 `L`, with probability 1. So no conditional class law with `P(L) = 4/7` can hold
 on a stratum refining `x == 3 (mod 8)`; likewise `x == 27 (mod 32)` yields no
 `L` at all at `k = 1`. The uniformity hypothesis is therefore load-bearing at
-full 2-adic depth and cannot be localised.
+full 2-adic depth and cannot be localized.
 
 ## (f) Weak duality and the Gibbs certificate
 

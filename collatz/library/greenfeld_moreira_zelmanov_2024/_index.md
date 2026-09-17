@@ -92,7 +92,7 @@ Corollary 5.5 on finitely generated simple algebras with growth
 nf(n) ⪯ γ_A(n) ⪯ n²f(n). In v1 the section is § 5, pages 15–18, with
 the same construction and alphabet size f(1); v1's Proposition 1.2
 omits "unbounded", which v2 adds and its Lemma 5.1 uses as
-lim f(n) = ∞. The acknowledgement (v2 page 3) thanks the referee.
+lim f(n) = ∞. The acknowledgment (v2 page 3) thanks the referee.
 
 **Hooks.** One research page consumes the proposition.
 [[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|strip_zero_entropy_closure]]

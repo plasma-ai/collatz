@@ -73,7 +73,7 @@ law were not examined.
   pages linked from the L620 card, L369's `evidence/main.py` and
   `bounded_scanner/`, L2's evidence, any author plan, memory, or sibling
   material.
-- The subject stayed unchanged: the worktree HEAD equalled the pin at the
+- The subject stayed unchanged: the worktree HEAD equaled the pin at the
   start of every step and the extraction was re-verified against the pinned
   revision at the start of WORK. The commission's quotation of (B) matches the
   frozen statement frontmatter verbatim. The communication-instruction

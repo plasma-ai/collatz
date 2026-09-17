@@ -22,7 +22,7 @@ they do not replace checking a theorem's actual hypotheses.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/chamberland_2003_update_survey/_index|chamberland_2003_update_survey]]
 - [[library/lagarias_2003_annotated_bibliography_1/_index|lagarias_2003_annotated_bibliography_1]]

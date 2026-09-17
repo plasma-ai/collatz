@@ -32,7 +32,7 @@ repair is the standing OPEN ITEM).
 ***
 
 Every statement on this page is **Candidate proof awaiting adversarial audit**
-(tier 0, own chain) unless it is labelled *Computational evidence*, in which
+(tier 0, own chain) unless it is labeled *Computational evidence*, in which
 case it holds at its displayed finite range only. Nothing here closes L527.
 
 The pose this page answers: the successor demand of
@@ -138,7 +138,7 @@ orbit: if an integer `M ≥ 1` had an orbit word with pd anchor depths
 That is exactly the object G1 denies, so "no H1 witness exists" is the open
 no-divergence question itself, never a free premise: what is proved here is
 only the conditional (H1 witness ⟹ divergent orbit). Unconditionally, the
-amortisation obstruction records that the alignment congruences alone are too
+amortization obstruction records that the alignment congruences alone are too
 weak; it does **not** wall the digit-forcing route, and must not be read as
 doing so.
 

@@ -1,4 +1,4 @@
-# Weight-divergence factorisation (tier-0 reformulation lead)
+# Weight-divergence factorization (tier-0 reformulation lead)
 
 The fixed-weight lemma identifies exactly where Item A's all-weight collision obstruction lives.
 

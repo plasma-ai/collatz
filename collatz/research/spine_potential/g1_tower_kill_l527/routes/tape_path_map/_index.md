@@ -5,7 +5,7 @@ desc: |
   the tape-infinitude equivalence (L601), the finite-window
   obstruction theorem (L600), the tape-bit dictionary, and the SUST
   instrument as held links; proving (S) — any sustainable-horizon
-  bound F(B) — and the finitisation step as the ordered gap list.
+  bound F(B) — and the finitization step as the ordered gap list.
   The kill portfolio's second map, distinct from the clearance
   path: it drops the block/window/ledger machinery and fights on
   integrality of the 2-adic seed. Lead language.
@@ -91,7 +91,7 @@ the two meet only at the war statement itself.
    (with L577's clause (F) supplying pd-anchor recurrence), and the
    strength sandwich `L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`: the instrument is
    sufficient, strictly between the no-divergence horn and the kill
-   unless the finitisation step is supplied; the zero-threshold
+   unless the finitization step is supplied; the zero-threshold
    obstruction `SUST(B,0) = ∞` fixes the quantifier order. The link
    supplies the exact statement of what remains.
 
@@ -115,7 +115,7 @@ the two meet only at the war statement itself.
    pd-sparsity law's dual face (the lead's R-A: pd blocks supply > 2/5
    of a sustainable window's clock plus V/5 per anchor).
 
-7. **GAP t2 — the finitisation step as its own object (owner: the
+7. **GAP t2 — the finitization step as its own object (owner: the
    rank-1 door; spawn material if a leaf-sized statement carves
    out).** What must exist: `(S_tail) ⟹ (S)` — no infinite
    V-sustainable tail implies uniformly bounded finite sustainable
@@ -126,7 +126,7 @@ the two meet only at the war statement itself.
    structure — any t2 proof must consume pd-anchor structure (the
    Q-recursion and financing laws), never sequence combinatorics
    alone; this is the door's clause-2 discipline applied to the
-   finitisation itself. REASSESSED by the burst-cooldown witness `w*`
+   finitization itself. REASSESSED by the burst-cooldown witness `w*`
    ([[research/spine_potential/g1_tower_kill_l527/leads/rdx_finitisation_splitting/_index|rdx_finitisation_splitting]]):
    word-level RDX is FALSE, so t2 cannot be closed positionally at
    all — any t2 proof must consume `ν(w)`-integrality on the

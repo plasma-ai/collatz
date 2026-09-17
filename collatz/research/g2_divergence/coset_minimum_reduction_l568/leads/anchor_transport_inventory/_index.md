@@ -188,7 +188,7 @@ cannot serve the generic-offset zone -- reaching a generic Zone-II offset needs
 enumerating the coset, the cost `zone_ii_statement` records as prohibitive
 (3.6e10 states per coset already at `(46,29)`).  Four hatches are open and are
 named rather than dismissed: a target-indexed budget `B(m)` (legitimate, but by
-the exact conversion it is the collar parameterisation rewritten, so it gains no
+the exact conversion it is the collar parameterization rewritten, so it gains no
 offsets); a richer anchor lattice (reach is linear in `|Lambda|`, so it must
 grow to the size of the coset -- the same degeneration); a statement serving
 Zone I only (sound, but that zone is already covered unconditionally); and a

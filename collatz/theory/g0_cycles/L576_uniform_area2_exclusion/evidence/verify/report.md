@@ -176,7 +176,7 @@ three, or nonconvergent cells.
    mathematics-changing controls, and every control printed `VERDICT=FAIL` and
    exited 1.
 
-The neighbouring deduplication discipline is not applicable because no orbit
+The neighboring deduplication discipline is not applicable because no orbit
 ensemble or statistical significance claim occurs. The evidence-per-clause
 discipline survives: direct numerator census tests the finite and `j = 3`
 clauses, exact margin and interlock legs test the uniform bridge, and the cycle

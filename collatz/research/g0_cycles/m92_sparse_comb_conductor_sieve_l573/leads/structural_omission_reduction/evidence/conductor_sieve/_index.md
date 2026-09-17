@@ -8,7 +8,7 @@ desc: |
   1e11. Enumeration completeness: the count equals pi(1e11) - pi(2e8)
   exactly (cited published constants). Both in-run controls pass on
   every invocation: p itself is HIT when in range; the planted
-  neighbour 17218219 is not.
+  neighbor 17218219 is not.
 tags: []
 sources: []
 created: 2026-07-30T15:16:56Z

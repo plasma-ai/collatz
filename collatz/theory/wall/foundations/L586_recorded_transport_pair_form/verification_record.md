@@ -110,7 +110,7 @@ countersign cures the author-equals-commissioning-manager defect, so the
 tree warrants tier 1 on the whole five-clause statement as stated, subject
 to the owner's full-card fidelity walk at the row edit — executed at that
 edit: the card's clauses (i)–(v) each agree with the report's audited
-restatements (tail classes labelling components with numerical
+restatements (tail classes labeling components with numerical
 reconstruction; sign purity, zero, cyclic mark formula, and the
 information-theoretic aperiodic mark; interface-factoring invariants as
 functions of the pair; negation identifying the unmarked twins while the

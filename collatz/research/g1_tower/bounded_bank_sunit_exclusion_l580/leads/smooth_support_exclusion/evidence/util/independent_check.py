@@ -250,7 +250,7 @@ def psi_audit(events: list[dict]) -> dict:
     M(B) = max({J_r : pplus(r) <= B} u {0}) is a nondecreasing step function
     jumping only at observed pplus values, so it is evaluated on the observed
     breakpoints rather than on every integer (the same definition, no cap
-    artefact).  psi(j) = max({B <= j : M(B) < j} u {1}).
+    artifact).  psi(j) = max({B <= j : M(B) < j} u {1}).
     """
     if not events:
         return {"ok": False, "reason": "no events"}

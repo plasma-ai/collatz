@@ -152,7 +152,7 @@ construction's own definition (the word is the verdict note's
 inhabited-defect witness; L577/L601 enter only through the already-verified
 membership facts, which this section does not re-prove). Finite shadow:
 `evidence/strip_complexity_quadratic.py` (8 checks, zero failures; exact
-integer arithmetic for the word, float log-space labelled for the envelope;
+integer arithmetic for the word, float log-space labeled for the envelope;
 an independent build, cross-validated against `strip_gap_probe.py` at stage
 36 and a second independent build at stage 48).
 

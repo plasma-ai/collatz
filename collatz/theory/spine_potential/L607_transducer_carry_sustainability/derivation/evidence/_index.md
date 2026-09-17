@@ -58,7 +58,7 @@ Six stdout-only scripts, each a fresh implementation from the stated arithmetic 
 
 - `independent_check.py` — `V1`–`V8`: length classes vs the `ceil(3x/2)` recursion, the growth telescope, exact scale bounds, the offset threshold criterion, realized `11`/`121`/`12121` occurrence hunts with height qualification, realized mean-offset census, window state sets and realized edges;
 - `compare_artifact.py` — builds the exact height-indexed window relation (interval preimages, no transducer, no sampling) and diffs it edgewise against the generated automata (soundness with zero slack; ghost surplus counts);
-- `block_density.py` — the `{122, 1222}` block characterisation (exhaustive both directions to length 16) and the forced block density against the pinned mean;
+- `block_density.py` — the `{122, 1222}` block characterization (exhaustive both directions to length 16) and the forced block density against the pinned mean;
 - `sturmian.py`, `sturmian_by_height.py` — the rotation-coding step laws checked exactly, factor complexity, and the measured per-height deviation (the `theta_k` exception census);
 - `resolve_check.py` — `S1`–`S6`: a fourth implementation of the length-class/offset laws, the exact relation with complete minimal forbidden factors through length 12, verification of the artifact's `minimal_forbidden_through_12` fields by an independent subset construction, the boundary-certified Sturmian factor comparison through length 12 (certified rational bounds on `alpha`), and the realized gap-factor census (`CALIBRATION_NOT_PROOF`);
 - `ek_probe.py` — the exact relation at `k = 9..14`: through-12 minimal forbidden factors and the convergence to the Sturmian set at `k = 13` (calibration for derivation N7);

@@ -155,7 +155,7 @@ on (3, 1) at length 2) showing the sufficient-only scoping is honest on the live
 rig itself; both mutation controls caught; the dependency audit confirmed
 depends_on [] with the one-step form proved in-page. The
 [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]]
-door catalogues where an attacker should start; the campaign executed its
+door catalogs where an attacker should start; the campaign executed its
 opening moves. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
@@ -174,7 +174,7 @@ opening moves. No Lean declaration exists for this claim in this tree.
 - [ ] Making the fusion principle earn its keep beyond the extension-state rig
   (superseded there by L70's exact law):
   [[research/models_computation/negation_conjugation_transducer_l491/doors/fusion_beyond_boundary_rigs/_index|fusion_beyond_boundary_rigs]].
-- [ ] The remaining entries of the attack catalogue (its opening moves were
+- [ ] The remaining entries of the attack catalog (its opening moves were
   executed by the verification campaign):
   [[research/models_computation/negation_conjugation_transducer_l491/doors/probe_the_transducer_argument/_index|probe_the_transducer_argument]].
 - [ ] No Lean declaration exists for this claim in this tree.
@@ -184,7 +184,7 @@ opening moves. No Lean declaration exists for this claim in this tree.
    analysis -- weighted or automatic-class state spaces -- where
    Psi_l is right-unique one-sided only, so the >= clause decides
    something L70 cannot (fusion_beyond_boundary_rigs).
-2. Run the remaining attack catalogue entries: the s = 0 corner of the
+2. Run the remaining attack catalog entries: the s = 0 corner of the
    two's-complement argument, the class-descent induction, the
    tensor convention, and the one-sided right-uniqueness bookkeeping
    (probe_the_transducer_argument).

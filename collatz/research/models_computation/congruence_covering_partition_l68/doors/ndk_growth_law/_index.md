@@ -38,6 +38,6 @@ suggest |ND_{k+1}|min = |ND_k|min + 1 exactly at some stalls).
 (ii) Transfer-matrix the alive trie quotient along the staircase:
 between Beatty levels the drift condition is frozen, so the
 hash-consed signature dynamics is autonomous there. (iii) Compare
-with the dipped-set state complexity growth catalogued on
+with the dipped-set state complexity growth cataloged on
 [[theory/models_computation/L20_dk_exactly_regular/_index|L20]]'s
 side; the survivor and event machines share the staircase clock.

@@ -3,7 +3,7 @@
 L372 clause (ii) names the boundary "the two-defect corner/STRADDLE 4-term
 S-unit family".  This run makes "straddle" quantitative.
 
-The two-shift cover generalises verbatim to r moved seams: the collapse has r+1
+The two-shift cover generalizes verbatim to r moved seams: the collapse has r+1
 monomials, one global shift t in {0,1} is applied, the common 2- and 3-content is
 removed, each term must be < M/(r+1), and nonvanishing needs a W2 (exactly one
 2-exponent zero) or W3 (exactly one 3-exponent zero) witness.  The T-shift wants
@@ -59,7 +59,7 @@ for j in (5, 6, 7):
                  "in_window" if (not small and not large) else
                  "all_small" if small else "all_large")
             cls[k]+=1
-            # generalised cover: 3 monomials, one shift
+            # generalized cover: 3 monomials, one shift
             mono=[( (-1)**j, 1, p+pp-2, 0)]
             for s,d in ((s1,d1),(s2,d2)):
                 V = E[s] - (1 if d<0 else 0)

@@ -91,7 +91,7 @@ multiplier is level-j-trivial, 3^a === 1 (mod 2^j) — the
 multiplier's content is invisible at level j and the count
 difference is carried purely by the additive +-1 channel (the
 u-fiber over A === 1). Sign-blindness dies precisely on the 2-adic
-marginal stratum. This is the non-archimedean analogue of the
+marginal stratum. This is the non-archimedean analog of the
 archimedean marginal band (window multiplier M = 6^D in [1/6, 6],
 multiplier near 1 in absolute value; L44 terrain): in both regimes
 the sign of the additive constant becomes visible exactly where the

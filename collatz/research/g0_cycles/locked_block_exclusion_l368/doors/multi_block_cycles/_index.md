@@ -4,7 +4,7 @@ desc: |
   Open door: extend the rank-rotation mechanism past one binade --
   a two-block window has three letters {1, 2, 3} and two cuts, the
   sandwich becomes an interval-exchange order pattern, and the open
-  question is whether a three-letter analogue of the adjacent-swap
+  question is whether a three-letter analog of the adjacent-swap
   smooth-difference module exists to power the coprimality endgame.
 tags: []
 sources: []
@@ -28,7 +28,7 @@ sandwich becomes an interval-exchange order pattern instead of a
 rotation. The proof's engine room -- the intercept-shift/adjacent-swap
 lemma feeding the smooth-difference kill (sections 4(b)-(d) of
 [_proof.md](../../../../../theory/g0_cycles/L368_locked_block_exclusion/_proof.md)) -- is genuinely two-letter; whether a
-three-letter analogue exists is the open question, and it is where this
+three-letter analog exists is the open question, and it is where this
 method meets the window program on the few-descent-runs side.
 
 **Why open.** Nothing is walled: the rank argument itself (a finite

@@ -98,7 +98,7 @@ step before it.
 
 **COROLLARY F (fresh primes).** Under either theorem's hypothesis,
 infinitely many of those checkpoint values introduce a prime dividing
-no earlier one — the argument consumes only a tail, so a stabilised
+no earlier one — the argument consumes only a tail, so a stabilized
 support would be a finite `S` on that tail.
 
 **COROLLARY N (census).** In Theorem C0's setting the odd-step

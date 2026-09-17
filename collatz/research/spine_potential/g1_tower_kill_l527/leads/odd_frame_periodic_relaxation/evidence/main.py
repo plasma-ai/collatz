@@ -4,12 +4,12 @@
 The lead carries, as received from private correspondence with another
 research group (2026), an explicit tower of odd covering frames
 L_u = 3^u Q12^2 and the exact rationals attached to it (the per-prime label
-masses, the two product unions of the F1/F2 partition, the tower-family fibre
+masses, the two product unions of the F1/F2 partition, the tower-family fiber
 demand and its payment margin), the frame functional d0(L) = 1 - R*(L0) at
 its two received frames, and the arena trio.  This script re-derives the
 ARITHMETIC LAYER of that correspondence and nothing else -- it does not
 reconstruct the covering-system semantics (label legality, the single-use
-discipline, the capacity functional R*, the fibre-demand derivation, the
+discipline, the capacity functional R*, the fiber-demand derivation, the
 descent identity's s_p and Pi):
 
 1. Q12 = 5*7*11*13*17*19*23*29*31*37*41*43 = 2180460221945005 is the product

@@ -15,7 +15,7 @@ What this checks
    (M - S_w)/|Delta| > (2^K - 1) B); and the void: no |rhat| lands
    in (B, (2^K - 1) B). Per hit: the actual shortcut orbit of rhat
    follows the word's parity pattern and closes in N steps. The
-   integer-point catalogue equals EXACTLY the structural expectation
+   integer-point catalog equals EXACTLY the structural expectation
    (x = -1 at (K, K); x = +1 at (K, 2K); {-5, -7} at (2j, 3j); the
    seven 17-class rotations at (7, 11)) - 37 points at K_MAX = 10 -
    the realized 3n-1 twin cycles are FOUND, not excluded.
@@ -155,7 +155,7 @@ def check_word(S, Delta, M, rhat, B, K):
 
 
 def expected_catalogue(K_max):
-    """The structural integer-point catalogue for the K <= K_max,
+    """The structural integer-point catalog for the K <= K_max,
     N <= 2K + 1 envelope: {(K, N): sorted points}."""
     cat = {}
     for K in range(1, K_max + 1):
@@ -170,7 +170,7 @@ def expected_catalogue(K_max):
 
 
 def check_census(checker, K_max):
-    """Leg 1: exhaustive census, catalogue equality, orbit closure."""
+    """Leg 1: exhaustive census, catalog equality, orbit closure."""
     found = {}
     words = 0
     cells = 0

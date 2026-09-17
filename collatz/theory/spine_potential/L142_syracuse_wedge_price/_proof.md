@@ -31,7 +31,7 @@ left, x_0 prod_{1<=j<=p} x_j = x_p prod_{0<=j<p} x_j, giving
 
     2^e x_p prod_{j<p} x_j = x_0 prod_{j<p} (a x_j + b).
 
-Every term is a positive integer and nothing is cancelled: this is
+Every term is a positive integer and nothing is canceled: this is
 the renormalized product identity (i') of
 [[theory/spine_potential/L92_renormalized_value_identity/_index|L92]] with
 denominators cleared. QED (i).

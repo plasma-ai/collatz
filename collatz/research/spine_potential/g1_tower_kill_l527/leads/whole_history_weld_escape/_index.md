@@ -33,7 +33,7 @@ tier is asserted; the lead remains tier 0.
 ***
 
 **Status: open; tier 0 throughout — author-recorded. Rung:
-`Computational evidence` for the sweeps (extrapolations labelled as such);
+`Computational evidence` for the sweeps (extrapolations labeled as such);
 `candidate proof` for Proposition Δ; one open question sized as a claim.**
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]] and
@@ -130,7 +130,7 @@ missed them.
 
 Least seed with `k ≥ 2`, in bits: `9.6, 9.8, 9.8, 10.9, 15.0, 19.3` at
 `V = 1, 2, 3, 5, 7, 10` — a slope of ≈ 1.4–1.7 bits of seed per unit
-threshold from `V = 3` on (extrapolation, labelled as such). That law
+threshold from `V = 3` on (extrapolation, labeled as such). That law
 placed `V = 12`'s first two-anchor witness near `2^22`; extending the
 sweep to `4·10^7` odd seeds found it at **seed 7429887 = 2^22.8** — a
 23-bit seed whose pd-anchor clearance prefix stays above 12 through two
@@ -208,7 +208,7 @@ horizon.
 ## Fences
 
 1. **Rung honesty.** §§2–4 are computational evidence; the ≈ 1.5–1.6
-   bits/V slope is an extrapolation, labelled as such. Proposition Δ is a
+   bits/V slope is an extrapolation, labeled as such. Proposition Δ is a
    candidate proof of the *marginal* law only; no bound on `Δ` given a
    grammar shape, and no existence theorem for §6's statement, is proved
    or implied.
@@ -255,7 +255,7 @@ census slice and the named witnesses this page's claims lean on.
 - The
   [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|break_ledger_rate]]
   door: after the CG threshold collapse recorded there, the door's
-  surviving target is finite-flavoured — the whole-history demand's one
+  surviving target is finite-flavored — the whole-history demand's one
   open link — rather than "consume the eventually-always quantifier" in
   the abstract.
 - The demand this page quantifies is certified and measured on

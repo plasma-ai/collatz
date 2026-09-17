@@ -15,7 +15,7 @@ Domain: germ grid b odd in {1,3,5,...,25} x a in 4*{1..400} with v2(a) >= 2,
 anchors x = 2^d*m - 1 for d = 0..40 and a mantissa set disjoint from the
 transfer-law probe's ranges (m odd in {1,3,...,999} plus five huge
 mantissas).  Exact
-Python integers throughout; rationals only via Fraction for the centre.
+Python integers throughout; rationals only via Fraction for the center.
 
 Falsifiers: any trichotomy mismatch; any depth>rho anchor whose read differs
 from v2(a-4b); any finite-menu max read that is not the stated constant past

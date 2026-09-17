@@ -163,7 +163,7 @@ exactly `span(1,−1,1)`, i.e. `q`. Scope: linear forms only, that
 eigenfactor only, constant coefficients, zero-lift edges only.
 
 **THE DEPOSIT ARM (proved statement, tier 0).** `S` retains the whole
-positive deposit instead of cancelling it: consecutive weights have
+positive deposit instead of canceling it: consecutive weights have
 ratio `2^{d_{j+1}+1}/3^{d_{j+1}} ∈ {8/9, 16/27}` — indexed by
 `d_{j+1}`, not `d_j` — so `S` converges, `S_∞ ≤ 4`. `P` vanishes
 **identically** on the deposit-free ghost (`B ≡ 0`), is strictly
@@ -176,7 +176,7 @@ collision face's spend).
 **RNEP (candidate proof awaiting non-author adversarial audit,
 tier 0).** Call a *regular normalized echo potential* any
 `M_j = F(X_j, …, X_{j−h})`, `X_i = (q_i, S_i, m_i)`, with fixed finite
-lag `h` and `F` locally Lipschitz on a neighbourhood of the closure of
+lag `h` and `F` locally Lipschitz on a neighborhood of the closure of
 the tail state set. On an eventual zero-kick tail every such `M` has
 **finite total variation**: `Σ|Δq| = q_J`, `Σ|ΔS| = S_∞ − S_J`,
 `Σ|Δm| = 0`, and a uniform Lipschitz constant on the compact lagged

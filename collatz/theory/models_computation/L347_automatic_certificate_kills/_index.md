@@ -143,7 +143,7 @@ is the same sign gate that
 tag-system level and
 [[theory/models_computation/L491_negation_conjugation_transducer/_index|L491]]
 formalizes as a transducer conjugation. In Lemma C the +1 enters
-through the registers c_w: for the 3n-1 analogue the margin equation
+through the registers c_w: for the 3n-1 analog the margin equation
 has zero-margin solutions (the lifted cycles) at every scale, while
 here every solution is priced by a divisibility event against
 q = |2^K - 3^A|.

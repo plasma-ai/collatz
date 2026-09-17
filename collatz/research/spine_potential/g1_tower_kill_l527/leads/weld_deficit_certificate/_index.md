@@ -277,7 +277,7 @@ is
 **Consequence for the route.** Redistributing which links sit before and after
 the seed horizon gains nothing: the deficit price of moving the record past the
 tape equals the compliance price of the pre-tape links it removes. The demand is
-therefore not an artefact of where the horizon falls, and closing it requires the
+therefore not an artifact of where the horizon falls, and closing it requires the
 deficit/compliance correlation itself — the open core stated below. This walls
 "move the global record past the tape" as a shortcut, with FACT B as the
 walling brick.

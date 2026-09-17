@@ -25,7 +25,7 @@ certificate exists. Open.
 data (path potential ahead of the start) instead of the start's:
 adaptive/lookahead scheduling. Walled — the shape L167 walls for
 fixed atoms (Proposition 2, adaptive windows; the alias theorem
-guards the re-labelling escape), and any registration must
+guards the re-labeling escape), and any registration must
 confront that statement first.
 
 ***

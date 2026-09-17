@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 **The approach.** Extend the u = 1 fence argument to the u != 1
 face by producing one floor ||O L3 - beta_u|| >= f(O) > 0 valid
-uniformly over all ratio heights — the direct analogue of the
+uniformly over all ratio heights — the direct analog of the
 homogeneous fenced measure, which would kill the whole face below
 the fence with no exceptional set.
 

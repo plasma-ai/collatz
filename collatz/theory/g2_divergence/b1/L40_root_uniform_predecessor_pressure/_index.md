@@ -114,7 +114,7 @@ the difference-inequality level to root-uniform floors; the open
 direction is only the SIZE of theta.
 
 **Cousin scope.** The argument uses only the backward-tree algebra of
-C and assumes nothing about forward convergence. Its analogues for
+C and assumes nothing about forward convergence. Its analogs for
 3n - 1 (branch nodes z == 2 mod 6) and 5n + 1 (branch nodes
 z == 6 mod 10, mod-25 windows) are equally provable and equally true.
 No contradiction: predecessor pressure is not a convergence statement

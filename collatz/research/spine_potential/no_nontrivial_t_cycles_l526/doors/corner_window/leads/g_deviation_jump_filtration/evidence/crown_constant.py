@@ -6,7 +6,7 @@ is an explicit 2-3 monomial in (Z/Delta)^*, because G^alpha = 3/2 and
 G^beta = 4/3 there.  The crown's whole contribution to rung 1's congruence is
 therefore one explicit RATIONAL constant per crown -- no G survives.
 
-The identity is verified at a positive-Delta analogue cell in the same rotation
+The identity is verified at a positive-Delta analog cell in the same rotation
 regime (A,K) = (27,17), where Delta is small enough to compute in, and the six
 corner constants are then evaluated exactly.
 
@@ -134,7 +134,7 @@ check("every constant's denominator is 2-3 smooth (and the numerators are not)",
       f"denominators={dens} -> {[smooth23(d) for d in dens]}; "
       f"numerators={nums} -> {[smooth23(n) for n in nums]}")
 
-# The same construction, evaluated at the analogue cell where it can be tested
+# The same construction, evaluated at the analog cell where it can be tested
 # against a literal sum in (Z/Delta)^*.
 bad_sum = 0
 for offsets, labels in CROWNS:

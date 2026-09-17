@@ -7,7 +7,7 @@ desc: |
   ghost-killing instrument class; the transplant obligation is a
   sparse-confinement decoupling (H1 confines only pd times, published
   needs every step), yielding an explicit O(x^gamma) count of
-  H1-prefix realizers — finitisation currency, an instrument ceiling,
+  H1-prefix realizers — finitization currency, an instrument ceiling,
   never the kill; bridge obligation stated.
 tags: []
 sources: []
@@ -30,7 +30,7 @@ pricing read from.
 
 **Status: open (tier 0, author-recorded; a reformulation-quarry entry in
 contract form). Serves gap g1 indirectly, through the SUST instrument's
-finitisation currency; the library/_index.md fence stands — import structure,
+finitization currency; the library/_index.md fence stands — import structure,
 never export into Mahler's Z-number problem.**
 
 **Primary-source scope.** [[library/mahler_1968_powers_three_halves/statement_24|Mahler's numbered result (24) and conventions (1)–(2)]]
@@ -81,7 +81,7 @@ alphabet whose admissible words are exponentially thin among integer
 seeds; the published decoupling requires every-step confinement, and the
 mismatch (sparse vs every-step) is the entire gap. **Yield if landed:**
 an `O(x^γ)`, `γ < 1` explicit, count of seeds realizing H1-prefixes to a
-horizon — the finitisation currency of
+horizon — the finitization currency of
 [[research/spine_potential/g1_tower_kill_l527/leads/sustainability_finitisation_gap/_index|sustainability_finitisation_gap]].
 **Ceiling, stated at entry:** an instrument, never the kill — finite
 seed cardinality is recorded as insufficient on the rank-1 door's dead list

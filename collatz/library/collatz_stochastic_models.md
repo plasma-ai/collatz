@@ -33,7 +33,7 @@ for arithmetic starts selected by their own trajectory.
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/chamberland_2015_averaging_structure/_index|chamberland_2015_averaging_structure]]
 - [[library/kontorovich_lagarias_2009_stochastic_models/_index|kontorovich_lagarias_2009_stochastic_models]]

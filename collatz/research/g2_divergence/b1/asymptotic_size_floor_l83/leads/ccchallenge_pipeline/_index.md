@@ -3,7 +3,7 @@ name: research/g2_divergence/b1/asymptotic_size_floor_l83/leads/ccchallenge_pipe
 desc: |
   Open lead: the Collatz Conjecture Challenge (ccchallenge.org) is
   mechanizing the Collatz literature in proof assistants --
-  Krasikov-Lagarias 2003 and Terras 1976 in formalisation, Eliahou
+  Krasikov-Lagarias 2003 and Terras 1976 in formalization, Eliahou
   1993 and Bernstein-Lagarias 1996 queued for audit. Downstream
   faces: this claim's exact-LP-certification need, L119's
   kernel-grade conditional ladder venue, L46's Eliahou-genre
@@ -30,7 +30,7 @@ Nothing external is consumed, and nothing here asserts standing.
 (ccchallenge.org) is mechanizing the Collatz literature in proof
 assistants, and its queue lands exactly on this corpus's named
 needs. Per the project's own tracking: Krasikov-Lagarias 2003 and
-Terras 1976 are being formalised, and Eliahou 1993 and
+Terras 1976 are being formalized, and Eliahou 1993 and
 Bernstein-Lagarias 1996 are listed ready to be audited. Three corpus
 faces sit exactly downstream of that queue:
 
@@ -91,7 +91,7 @@ J. C. Lagarias, "The 3x+1 conjugacy map", Canad. J. Math. 48 (1996)
 held source on the analytic shelf]]); S. Eliahou, "The 3x+1 problem:
 new lower bounds on nontrivial cycle lengths", Discrete Math. 118
 (1993) 45-56 (no held copy; citation only). The pipeline's status
-lines -- what is queued, what is in formalisation -- are the
+lines -- what is queued, what is in formalization -- are the
 tracking site's self-report and warrant nothing beyond navigation.
 
 **Chains toward.** G2' via this claim's x^0.84 B-floor branch: a

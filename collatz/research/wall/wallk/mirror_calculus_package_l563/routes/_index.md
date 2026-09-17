@@ -23,7 +23,7 @@ is Daudin–Pierre's window congruence, L564(1)'s local rule and
 count are Krasikov/Wirsching displays — concentrating the
 estate's novelty weight on L564(2)'s pruning-completeness
 certificate, the one clause found unpublished. Three
-completeness-neighbour checks remain before novelty hardens.
+completeness-neighbor checks remain before novelty hardens.
 
 ***
 

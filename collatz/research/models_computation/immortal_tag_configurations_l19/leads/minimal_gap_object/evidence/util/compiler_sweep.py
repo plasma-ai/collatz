@@ -109,7 +109,7 @@ def compatible(program, labels, Q: int, configs) -> bool:
 
 
 def bisimulation_blocks(program) -> tuple[int, ...]:
-    """Coarsest instruction-labelled bisimulation on a deterministic program."""
+    """Coarsest instruction-labeled bisimulation on a deterministic program."""
     def kind(desc):
         return desc[0] if desc[0] == "H" else f"{desc[0]}{desc[1]}"
 
@@ -236,7 +236,7 @@ def controls(report: dict) -> list[str]:
         failures.append("control a: HALT and INC(0) were called bisimilar")
 
     # C-b: a deeper separation that only the refinement loop can see -- two
-    # DECJZ(0) states whose zero targets differ behaviourally.
+    # DECJZ(0) states whose zero targets differ behaviorally.
     program = (
         ("D", 0, 0, 2),   # 0: zero -> HALT
         ("D", 0, 1, 3),   # 1: zero -> INC(0) loop

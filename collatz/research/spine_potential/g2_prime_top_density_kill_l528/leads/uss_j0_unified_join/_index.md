@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/uss_j0_unified_join/evidence/_index|evidence/]]: Probe battery for the join: ledger identity, mod-8 orbit receipt,
-the (VL) valuation ladder with break behaviour, collar-threshold
+the (VL) valuation ladder with break behavior, collar-threshold
 margin receipts, pd-shape witnesses, twin exhibit, and the
 certified H1-family design guards — 126,469 exit-determining
 checks, exact integer arithmetic. Exit 0 = pass.
@@ -182,7 +182,7 @@ first boundary where the join statement acquires a corner-word clause.
 - **Ghost (L34, tier 1 read live):** everything here is valuations and
   residues of actual integers built from one concrete 2-adic seed; the
   mechanisms cannot be stated on the ghost. E-U additionally consumes an
-  integer defect floor with no ghost analogue.
+  integer defect floor with no ghost analog.
 - **Fenced non-finding (recorded so nobody re-walks it):** the apparent
   filler/insertion cylinder contradiction at a junction is NOT one — the
   two pins live at different orbit times and pull back to the SAME nested

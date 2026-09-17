@@ -95,7 +95,7 @@ sign of an aperiodic class effectively.
 | Certified-bracket functions fail loudly | **Not applicable.** There is no capped enclosure routine. Both author orbit loops do raise on cap exhaustion. |
 | Harness leg with no failing input is decoration | **Finding in author evidence.** The fifth “mutation” is literally `require(False is True, ...)`, so it rejects without exercising the component-equivalence implementation. The endpoint-plus-one germ mutation is also algebraically automatic. The underlying positive checks are nontrivial, but those mutation labels do not establish their sensitivity. |
 
-The neighbouring evidence discipline was also checked: the statement's
+The neighboring evidence discipline was also checked: the statement's
 universal clauses have symbolic proofs, while the author's finite leg does not
 by itself test the negative direction of tail equivalence. The independent
 harness below supplies exact period-side and integer-side tests, but remains

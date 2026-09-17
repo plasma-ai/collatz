@@ -13,7 +13,7 @@ updated: 2026-09-05T08:30:44Z
 
 These sources develop tools for stochastic objects. The cards provide reading
 maps and record their actual read depth; no Collatz transfer theorem is supplied
-by cataloguing them. Read alongside
+by cataloging them. Read alongside
 [[library/collatz_stochastic_models|the Collatz stochastic sources]] and the
 [[library/reading_routes|ensemble-to-arithmetic route]].
 

@@ -47,7 +47,7 @@ the check.
 
 **Bank-freeness is checked structurally, not statistically.** The tuple
 constructor `phi(ds, gs)` takes no mantissa argument at all, so the group
-cannot see the endpoints; the checks confirm that re-labelling the endpoint
+cannot see the endpoints; the checks confirm that re-labeling the endpoint
 mantissas to arbitrary odd values moves the coefficients and leaves the
 tuple fixed, while the true coefficients still solve the equation exactly.
 The real-orbit battery exercises mantissas up to `7838755`, far outside any
@@ -74,7 +74,7 @@ rather than at `B_1`: at `B_1` the inequality `N <= D^2 B_1` is vacuous on
 any window a machine can build, so testing it there would verify nothing.
 The sharpness construction is the falsifier that matters — it exhibits, for
 every `(D,B)`, a word attaining `N = D^2 B`, which is what makes the
-square-root rate a ceiling rather than an artefact of the argument.
+square-root rate a ceiling rather than an artifact of the argument.
 
 The run checks finite algebraic and combinatorial seams only. It neither
 proves the imported ESS theorem nor infers anything about divergent orbits

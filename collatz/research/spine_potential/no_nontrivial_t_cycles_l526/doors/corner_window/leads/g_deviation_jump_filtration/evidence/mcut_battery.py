@@ -1,9 +1,9 @@
-"""CONVERGE 121.3 — the analogue-cell battery for the m-cut rung.
+"""CONVERGE 121.3 — the analog-cell battery for the m-cut rung.
 
 `mcut.py` tests the family on RANDOM ladders.  Random ladders are not admissible
 words: a real word's excess staircase is nondecreasing with e_0 = 0 and its
 jumps are the positions where it rises.  This engine re-runs the family on every
-REAL admissible word of census-crown shape at the reachable analogue cells, at
+REAL admissible word of census-crown shape at the reachable analog cells, at
 every cut index, and adds the cell-specific ceiling as a falsification test.
 
 The battery cannot be vacuous by construction: it prints the word counts, the

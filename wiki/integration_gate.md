@@ -97,7 +97,7 @@ complete repair list.
   allocation is unused across history or disjoint from another unpublished
   block. Maintainers must establish that separately before assigning a block.
   Refuted and retired IDs must never be reused, even when their old cards are no
-  longer visible to the screen. A claim is recognised by the corpus frontmatter
+  longer visible to the screen. A claim is recognized by the corpus frontmatter
   contract — its index page declares `id: L<n>` — so a lead, route or evidence
   path that merely wears a claim-shaped name is not misread as a mint.
 - **C4 tier honesty.** Every tier increase — on a claim page or in a ledger row,
@@ -169,9 +169,9 @@ requires judgment before a new screen.
   screen cannot tell author from non-author, and cannot establish that an audit
   covered the whole statement.
 - **Whether an edit inside an admitted claim folder is the mechanical repair the
-  task authorised or a substantive change it deferred.** Both look identical to
+  task authorized or a substantive change it deferred.** Both look identical to
   a path check. The admission therefore carries its license class in the ruling
-  record — the named mechanical edit class the task authorised — and a merge
+  record — the named mechanical edit class the task authorized — and a merge
   whose diff touches an admitted path is read against that class before the
   verdict is consumed: path admission is entry, never license.
 - **The content of the shared wiki root.** Every candidate is admitted to write

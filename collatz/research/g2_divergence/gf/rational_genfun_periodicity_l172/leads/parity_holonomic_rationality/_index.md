@@ -100,9 +100,9 @@ object rather than opening it.
 gf-lane files -- this claim and its doors,
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174's Hankel
 cap, which locates its dead adelic route against the mt1 target
-named as a Polya-Carlson/Szego analogue below radius 1]], and L180
+named as a Polya-Carlson/Szego analog below radius 1]], and L180
 with [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|its
-mt1 door, whose named theorem target carries the same analogue
+mt1 door, whose named theorem target carries the same analog
 below radius 1]] -- with no citation held: none of Szego 1922, van
 der Poorten-Shparlinski 1996, Bell-Chen 2017, or Carlson 1921 is
 recorded anywhere on the shelves. van der Poorten-Shparlinski 1996 is

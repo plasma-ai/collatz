@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence
 desc: |
-  Machine evidence for the carry non-stabilisation principle: the
+  Machine evidence for the carry non-stabilization principle: the
   RESOLVE battery (397,513 exact checks: THEOREM U's seed identity,
   injectivity, U2's peel, W's paperfolding invariants, LEMMA M's
   transport, truncation table, TM square kill); two shared-nothing
@@ -19,7 +19,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/README|README]]: Section map for the carry non-stabilisation battery —
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/README|README]]: Section map for the carry non-stabilization battery —
 resolve_battery.py's sections A-H (word cross-definitions, THEOREM
 U's three-route seed identity, the injectivity valuation, the U2
 peel, THEOREM W invariants, LEMMA M's pullback, the T_pf functional

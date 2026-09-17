@@ -243,7 +243,7 @@ NOT through the observed 13-recurrence, which is data, not law,
 and dies at the (149,94) rung); the boxed quadratic-form leg at
 the named conductor (proved necessary by the recorded negative
 space); the occupancy conjecture (any polylog proof beats every
-character-sum route here); and the prime-power analogue at 3^tau
+character-sum route here); and the prime-power analog at 3^tau
 (mechanical, unblocks the kernel side). Discipline riders: carry
 "nontrivial" in the sieve theorem; the deduped null is pooled/band
 only; sign economy prefers sign-blind conductors (-1 in <2>, twin

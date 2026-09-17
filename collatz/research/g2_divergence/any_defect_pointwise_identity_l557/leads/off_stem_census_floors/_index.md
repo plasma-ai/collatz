@@ -27,7 +27,7 @@ updated: 2026-09-05T00:54:50Z
 standing its own page carries — the wallk certificates at tier 0 — and nothing
 here moves any standing.
 
-**Where it points.** The object this claim minimises and the object the wallk
+**Where it points.** The object this claim minimizes and the object the wallk
 census certifies are one object under two names.
 [[theory/wall/wallk/L564_backward_walk_duality_certificates/_index|L564 defines the
 end class `gamma_w = c_w 2^{-A} mod 3^tau` with
@@ -59,7 +59,7 @@ L564's certificates read onto it verbatim:
 - **Clause (2), the transport law.** The left-extension pin
   `gamma_{as} == gamma_s (mod 3^{|s|})` makes least representatives monotone up
   the power-of-three conductor ladder, so threshold pruning is complete — a
-  proved windowed transport law on the `3^n` branch, the exact analogue of the
+  proved windowed transport law on the `3^n` branch, the exact analog of the
   full-period-to-windowed transport corollary that
   [[research/g2_divergence/coset_minimum_reduction_l568/doors/scope_fence_overlap/_index|L568's
   scope-fence door records as owed at the S-unit conductors]]. The statement

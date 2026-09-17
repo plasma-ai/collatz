@@ -116,7 +116,7 @@ statement: |
   < 2^28): m = -1 -> 4, m <= -5 -> 7 (head 37367), m > 0 -> >= 8.
   min epoch/bitlen(head) over swept events: 0.7143 (< 2^18) down to
   0.6667 (< 2^30, low-offset slice) -- decreasing with the domain,
-  NOT a floor; its minimisers are family members, so the decrease
+  NOT a floor; its minimizers are family members, so the decrease
   is the family walking to its own limit 1/log2 3, not drift toward
   a counterexample. [map: T; q = 3 committed domain]
 status: proved
@@ -273,7 +273,7 @@ C source (see the scan_ext_c page; ~minutes at -O3).
   (the pool-9 consumption-exposure note above).
 - [ ] OPEN (from the extension): prove that (I)'s failure set is
   exactly the spike set rather than merely containing it; the
-  one-epoch-per-pair characterisation is machine-asserted on 524232
+  one-epoch-per-pair characterization is machine-asserted on 524232
   epochs and follows from
   [[theory/wall/wallb/d2_d3/L645_drift_threshold/_index|L645]](T7) wherever the
   carriers apply.

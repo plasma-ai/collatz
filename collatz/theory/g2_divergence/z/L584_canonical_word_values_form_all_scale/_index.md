@@ -36,7 +36,7 @@ statement: |
   canonical prefix W[0, L) has at most one defect against the fixed
   phase for every L <= L* = h + h' - 1, the shifted window
   W[1 : 1 + L) is defect-free for every L <= h + h' - 2, and both
-  endpoints are exact after minimising over ALL h phases: the
+  endpoints are exact after minimizing over ALL h phases: the
   minimum phase defect is exactly 1 at length L*, exactly 2 at
   length L* + 1, and the shifted window's minimum is 0 at length N,
   1 at N + 1. (This is the corpus form of the published initial-power
@@ -58,18 +58,18 @@ statement: |
   M = q'(2^{h'-2} - 2q) and B_safe = floor(log2(M - 1)). Then M > 1
   and, for every integer 0 <= B <= B_safe, D 2^B + c_max < 2^N; so
   by L261 THEOREM A at d = 0 (tier 2, cited) no positive integral
-  T-orbit window whose entering value is <= 2^B realises
+  T-orbit window whose entering value is <= 2^B realizes
   W(1), ..., W(h + h' - 2). Moreover B_safe >= h' - 2. Since
   supercritical successor numerators are unbounded, EVERY fixed
   value scale is served by some rung: no positive integral T-orbit
-  tail realises the intercept-zero canonical word or its one-letter
+  tail realizes the intercept-zero canonical word or its one-letter
   shift, at any value scale. The proof consumes L363's
   all-rotation budget c_max < q 3^q < q 2^{h+1} (tier 1, cited) and
   no hypothesis on partial-quotient growth. CONSEQUENCE FOR THE
   RECORDED RESIDUAL: (R-a) as recorded on L261's g2z_all_scale door
   and in L441's residual -- rung availability, with its sufficient
   form h' >= max(h + b0 + 6 - floor(log2 q'), 2h - q + 6) -- is
-  DISSOLVED, not proved: both terms are artefacts of the shorter
+  DISSOLVED, not proved: both terms are artifacts of the shorter
   window h' - 2, and at window length h + h' - 2 the requirement
   collapses to h' >= max(B + 2, 8).
   (THEOREM U, the intercept-uniform values form.) Let h' >= 8 and
@@ -132,7 +132,7 @@ statement: |
   5.4, max 23), so no excursion-count composition follows from the
   band geometry alone.
   SCOPE, LOUD. The tail-level SENTENCE is not new: L362 (tier 1)
-  already proves that no integral T-orbit tail realises any
+  already proves that no integral T-orbit tail realizes any
   slope-1/L3 mechanical word, sign-blind. What is added here is
   exactly what L362 disclaims -- finite windows, values form,
   effective per-rung ceilings -- which is the form the padded enemy
@@ -148,7 +148,7 @@ statement: |
   SIGN SITE. Lemma P and Lemma D+ are sign-blind word/arithmetic
   facts. The +1 enters exactly at L261 THEOREM A's positive affine
   constants and supercritical run floor: on the 3x-1 twin the affine
-  constant changes sign and no twin analogue of Theorem A is
+  constant changes sign and no twin analog of Theorem A is
   carried, so the exclusion fails vacuously there, as the two-
   completion pinch requires. The constant-stride ghost keeps the
   word combinatorics and loses the positive-integer run floor. No

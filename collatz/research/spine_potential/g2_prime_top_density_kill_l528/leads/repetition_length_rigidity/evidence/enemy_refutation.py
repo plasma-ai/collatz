@@ -58,7 +58,7 @@ def minimal_cylinder_seed(bits: list[int]) -> int:
     """The least positive integer whose parity word starts with `bits`.
 
     The cylinder is one residue class mod 2^L; its least positive member is the
-    cheapest orbit that follows the word, so it maximises the enemy's chances.
+    cheapest orbit that follows the word, so it maximizes the enemy's chances.
     """
     o, L, c = affine(bits)
     r = (-c * pow(3**o, -1, 1 << L)) % (1 << L)

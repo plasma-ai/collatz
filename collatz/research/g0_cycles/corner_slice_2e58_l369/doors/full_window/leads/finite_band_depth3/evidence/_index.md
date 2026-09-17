@@ -159,7 +159,7 @@ The file identifies the exact unclassified set as the phase interval
 minus the union of the processed supports, and marks validation incomplete.
 An interrupted validation may retain a complete construction with zero
 unclassified occupancy; it still exits 2, not PASS. A checkpoint from a
-planted defect remains labelled with that control and is not validated data.
+planted defect remains labeled with that control and is not validated data.
 
 For example, these commands must exit 2 and preserve partial data:
 

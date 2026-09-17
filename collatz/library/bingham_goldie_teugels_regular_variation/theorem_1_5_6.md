@@ -21,7 +21,7 @@ updated: 2026-09-09T20:49:41Z
 ## Statement
 
 Setting. ℓ is slowly varying in the sense of § 1.2 (page 6): positive,
-measurable on a neighbourhood of infinity, with ℓ(λx)/ℓ(x) → 1 for
+measurable on a neighborhood of infinity, with ℓ(λx)/ℓ(x) → 1 for
 every λ > 0 (see
 [[library/bingham_goldie_teugels_regular_variation/theorem_1_2_1|Theorem 1.2.1]]);
 f is regularly varying of index ρ in the sense of § 1.4 (pages 16–20,

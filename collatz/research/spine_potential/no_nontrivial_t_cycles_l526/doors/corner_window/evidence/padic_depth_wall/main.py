@@ -371,7 +371,7 @@ def main() -> int:
            "a^2 - 2(k+1)^2": a0 * a0 - 2 * (k0 + 1) ** 2})
 
     # ------------------------------------------------------------------
-    # V7.  Theorem B's cone arithmetic in an exact finite analogue, and its
+    # V7.  Theorem B's cone arithmetic in an exact finite analog, and its
     #      structure-blindness: an arbitrary set of the same size passes.
     # ------------------------------------------------------------------
     aa, kk = 9, 6

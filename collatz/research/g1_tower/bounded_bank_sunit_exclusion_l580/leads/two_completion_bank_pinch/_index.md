@@ -154,7 +154,7 @@ solution list, and it does so on a strict slice of the square.
 the positive Mersenne carry `2^g − 1`, equivalently the `−1` in
 `3^d·m − 1`, which is L146 P3's additive channel in anchor coordinates —
 but it is **not consumed**: the pinch is twin-blind, since the `3n−1`
-analogue negates the carry and both bounds survive unchanged. Recorded as a
+analog negates the carry and both bounds survive unchanged. Recorded as a
 limit, not hidden.
 
 **Where the Archimedean input comes from is the point.** A conditional-route
@@ -181,6 +181,6 @@ the load-bearing half here.
 2. **MOVING-BANK.** Replace fixed `M` by `M(Q)` tracking the contemporaneous
    clearance. *Kill:* if the cutoff grows faster than `Q` for every
    admissible `M(Q)`.
-3. **MULTI-HOP.** Find the analogue for `W >= 2`, where the endpoint-only
+3. **MULTI-HOP.** Find the analog for `W >= 2`, where the endpoint-only
    identity has `2W+1` directions. *Kill:* a proof that no two-log
    degeneration exists past `W = 1`.

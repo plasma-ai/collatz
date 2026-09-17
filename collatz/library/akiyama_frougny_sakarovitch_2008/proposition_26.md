@@ -2,7 +2,7 @@
 name: library/akiyama_frougny_sakarovitch_2008/proposition_26
 title: "Proposition 26: no expansion of a real but 0^ω is eventually periodic"
 desc: |
-  If q > 1, then no element of W_{p/q}, the set of infinite words labelling
+  If q > 1, then no element of W_{p/q}, the set of infinite words labeling
   paths from the root of the tree T_{p/q}, other than 0^ω is eventually
   periodic (Israel J. Math. 168 (2008), page 75); by Definition 33, W_{p/q}
   is the set of p/q-expansions of real numbers.
@@ -18,9 +18,9 @@ updated: 2026-09-09T20:37:38Z
 
 ## Statement
 
-Setting (Section 4, pages 70–74). T_{p/q} is the labelled infinite tree
-whose nodes are labelled by integers with root 0, a node n having a child
-τ_a(n) = (pn + a)/q, joined by an edge labelled a, for each digit a ∈ A
+Setting (Section 4, pages 70–74). T_{p/q} is the labeled infinite tree
+whose nodes are labeled by integers with root 0, a node n having a child
+τ_a(n) = (pn + a)/q, joined by an edge labeled a, for each digit a ∈ A
 making this an integer (Definition 16). W_{p/q} is the set of infinite
 words over A that label infinite paths starting from the root (Notation
 25, page 74); its finite prefixes are exactly the words of 0*L_{p/q}, and

@@ -102,12 +102,12 @@ uniform upper bound on ell. The example at `r=20`, `ell<=644` is an
 implication for an actual such cylinder, not its construction. Neither the
 threshold bound nor the small Haar tail supplies finite endpoint counts or
 an empty residual. Those obligations remain in
-[[research/g0_cycles/corner_slice_2e58_l369/doors/_index|the corner programme's
+[[research/g0_cycles/corner_slice_2e58_l369/doors/_index|the corner program's
 finite-cylinder and coverage analysis]].
 
 **Provenance.** This claim retains the bounded-start supplement and its
 conditional consequences from
-[[research/g0_cycles/corner_slice_2e58_l369/doors/_index|the corner programme's
+[[research/g0_cycles/corner_slice_2e58_l369/doors/_index|the corner program's
 position-threshold calculation]], as recorded at source revision
 `8d714493ec1b39b6ef10576bd7e7ed0a4fa5709e`, in the section
 "A bounded-start supplement". The proof and all exact constants needed here

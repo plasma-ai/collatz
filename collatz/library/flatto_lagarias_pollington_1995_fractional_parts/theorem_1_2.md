@@ -33,7 +33,7 @@ is defined by the half-open condition s ≤ {ξ(p/q)^n} < s + t (display
 p > q^2 makes q − pt < 0 under (C1*); the proof establishes a "partial
 decoupling condition", the integer parts g_n = [ξ(p/q)^n] iterating a map
 T_{p/q} on Z^+ with a deterministic relation between g_n and
-x_n = {ξ(p/q)^n} but no analogue of the fractional-part map; the result
+x_n = {ξ(p/q)^n} but no analog of the fractional-part map; the result
 was originally developed in Pollington's 1978 thesis. For p/q = 3/2 the
 widest band is [1/5, 4/5] (s = 1/5, t = 3/5, where (C2*) holds with both
 equalities, 1/5 ≤ 1/5 ≤ 1/5), and page 128 sets this beside Pollington's

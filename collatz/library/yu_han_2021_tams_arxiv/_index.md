@@ -139,7 +139,7 @@ Theorem 1.6 and Corollary 1.7 (page 3) assume dim_H A_2 + dim_H A_3 < 1.
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/_index|L568's
 fibre_itinerary_intersection lead]] names "direct counting in the Han Yu
 style" as a donor genre without a statement. No theory page consumes the
-paper. Its shelf neighbours are
+paper. Its shelf neighbors are
 [[library/rudolph_1990_x2_x3_invariant_measures/_index|Rudolph (1990)]]
 and
 [[library/bourgain_lindenstrauss_michel_venkatesh_2009_effective_xaxb/_index|Bourgain–Lindenstrauss–Michel–Venkatesh (2009)]]

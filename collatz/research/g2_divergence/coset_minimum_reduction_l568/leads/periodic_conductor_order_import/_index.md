@@ -288,7 +288,7 @@ allowed words `a = a_0 + a_1·B + … + a_{k-1}·B^{k-1}` (`a_j ∈ Q_π`),
 since the `k`-digit condition on `n` is exactly `n ≡ -q·a (mod B^k)`.
 The formula accounts for both losses that a naive CRT split suppresses:
 collisions between allowed words, and collisions among the
-arithmetic-progression fibres after projection.
+arithmetic-progression fibers after projection.
 
 **Claim PC (candidate proof awaiting adversarial audit).** At a fixed
 `(π, r)`: if there are `D ∈ 𝒟_{π,r}` and `k ≥ 1` with
@@ -310,7 +310,7 @@ tail (T4) this yields all-pattern PP-COS-ESC — the factor split
 enters only at the projection. At `D = q`,
 `P_{π,r}(q, k) = |V_k(q)| ≤ 2^{kΔ}·⌈q/B^k⌉`, so the corrected size
 demand above is a sufficient certificate for the refinement; the
-converse is false — exact word and fibre collisions can make the
+converse is false — exact word and fiber collisions can make the
 capacity criterion true where the coarse count fails. The
 formulation is exact but is not by itself a tractability reduction:
 computing the capacity at `D = q` is essentially the finite
@@ -364,7 +364,7 @@ cannot touch — and the missing theorem is **loose, not sharp**: the
 observed margin at the large prime factor is five orders of
 magnitude, so any upper bound of roughly the heuristic size
 `P(D,k) ≲ q·2^{-kL}` (the expected number of `k`-digit-restricted
-words whose fibre lands in `(0,q)`) would discharge these rows with
+words whose fiber lands in `(0,q)`) would discharge these rows with
 room to spare. The ask is *any* non-tautological estimate, not a
 sharp one.
 
@@ -425,7 +425,7 @@ when `log M ≍ L` and `S ≍ L`. The corrected demand asks
 i.e. `exp(Ω(L))`: that is the exact exponent shortfall. The
 factor-aware refinement changes the desired input — an upper bound
 for `P_{π,r}(D,k)` below a local order, with the
-arithmetic-progression fibres retained — and no source below supplies
+arithmetic-progression fibers retained — and no source below supplies
 such a structured window-projection estimate.
 
 - **Bugeaud–Corvaja–Zannier**, *An upper bound for the G.C.D. of
@@ -473,7 +473,7 @@ such a structured window-projection estimate.
   (arXiv:1108.5209): `p^{1/2+o(1)}` order lower bounds for almost
   all primes; under GRH `ord_N(b) > N^{1-ε}` on a density-one set of
   moduli; average-order information. All quantify almost-all or
-  average behaviour. The reduced conductors
+  average behavior. The reduced conductors
   `(3^Δ - 2^S)/gcd(C_π, 3^Δ - 2^S)` form a thin, sign-dependent
   structured family — a density-zero exceptional set may contain
   every member — and the base `2^S` varies with the pattern:

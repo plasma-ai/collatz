@@ -23,7 +23,7 @@ uniform (F-2adic) depth-flatness input (DP-exact through g=200);
 the prefix-code/Hamming-tail obstruction memo survives an
 independent four-leg adversarial audit. The LTE-only
 reconstruction and the literal (-1)^v twist are refuted exactly.
-The fixed-weight lemma and weight-divergence factorisation isolate
+The fixed-weight lemma and weight-divergence factorization isolate
 the exact repair fork. main.py reproduces all five recorded
 verdicts in a temp copy.
 
@@ -66,7 +66,7 @@ throughout; no claim of record is made here.
 probes at `g = 13/14/15`: the zero-run dictionary validated with zero
 exceptions against the true forward census; counts fair to `g/j = 1.56`;
 depth-collision flatness within a factor `<= 3.46` of random at every depth
-(a small-fibre record the larger fibres break — the probe verdicts below);
+(a small-fiber record the larger fibers break — the probe verdicts below);
 `k = 2` collision statistic `chi ~ 1.000`. Energy alone finances the strip
 `(Theta_eps j, ~0.675j)`; the full flatness pair finances to `~1.33j`.
 Fourier side: band-conditioned word-tree cancellation anchors at Tao,
@@ -84,16 +84,16 @@ fire — and symmetrically, any proof must be valid for the convergent bulk:
 orbit-layer machinery (H2 depth caps, tameness) cannot finance it.
 
 **Sign-site and wall check.** The `+1` enters through the self-affine carry
-recursion `r(vw) = (2^v r(w) - 1)/3`; the twin analogue is not fatal
+recursion `r(vw) = (2^v r(w) - 1)/3`; the twin analog is not fatal
 (census-layer divergence financing — the wall to check is the ghost, not the
 twin), and the ghost answer is that the instrument consumes the actual 2-adic
 digit law of the carry rationals, which L34's ghost class (tier 1) lacks.
 
 **Probe verdicts (exact arithmetic; the record lives in `evidence/`).**
 
-(i) *Depth-collision flatness at the near-critical fibres:
+(i) *Depth-collision flatness at the near-critical fibers:
 falsified-as-probed, with a machine-audited candidate obstruction.* The
-small-fibre band `<= 3.46` does not persist: exact full-address enumeration
+small-fiber band `<= 3.46` does not persist: exact full-address enumeration
 gives peak ratios `4.779, 5.518, 5.518, 6.305, 6.305` at `g = 18..22` and
 `7.249` at `(g,E) = (23,37)` (250,945,398 words), and an exact prefix-code
 DP that reproduces every enumerated `P_d` extends the ratio to `265,465.11`
@@ -114,7 +114,7 @@ obstructs ONLY the uniform 2-adic depth-flatness input; it refutes neither
 (DECAY) nor the archimedean/moment leg.
 
 (ii) *LTE-only two-defect reconstruction: falsified-as-probed.* On the
-exact `(13,21)`/`(14,23)` fibres, two-defect pairs are `15/16851` and
+exact `(13,21)`/`(14,23)` fibers, two-defect pairs are `15/16851` and
 `139/420114` of the `b = 12` bucket-collision pairs (a `>99.9%` miss), and
 the identity `v_2(3^u - 1) = 2 + v_2(u)` quoted above is false at every odd
 `u` (the correct split: `1` for odd `u`, `2 + v_2(u)` for even `u`). Only
@@ -134,13 +134,13 @@ parity.
 by an elementary candidate lemma (`evidence/fixed_weight_lemma.txt`,
 DP-audited over 811,543 nonempty canonical cells through `g = 200`,
 brute-checked through `g = 12`, and extending to arbitrary nonempty
-`E`-fibres across 224,273 cells): at fixed `(d,k)` every feasible code has
+`E`-fibers across 224,273 cells): at fixed `(d,k)` every feasible code has
 the same completion multiplicity, so
 `P_{d,k} = K_{d,k}^2/F_{d,k} <= (d-1-k) K_{d,k}^2/binom(d-2,k)` —
 within-weight support compression is at most the polynomial factor
 `d-1-k`. Weight-alone conditioning is NOT sufficient: ambient fixed-weight
 peaks still grow (`2.946` to `6.878` over `g = 13..22`, slope `0.1251`
-bits/`g` — `evidence/global_verdict.json`), and the exact factorisation
+bits/`g` — `evidence/global_verdict.json`), and the exact factorization
 (`evidence/weight_divergence_factorisation.txt`) makes the remainder
 precise: with `mu_k = K_{d,k}/K` and `nu_k = binom(d-2,k)/2^{d-2}`, the
 all-code collision multiplier equals

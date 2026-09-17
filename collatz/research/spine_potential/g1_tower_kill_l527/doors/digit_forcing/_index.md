@@ -141,7 +141,7 @@ reads the same wound as its link-5 gap.
   proves every integer Mahler grammar `H = P + cH(x^s)`, `s ≥ 2`, with
   non-rational solution has a guaranteed pinch-ratio lower bound rising to
   `2 > log₂3` —
-  the genre has **no analogue of the theta genre's `theta*` escape strip**.
+  the genre has **no analog of the theta genre's `theta*` escape strip**.
   The obstruction is the **collapse** step alone — whether a schedule's
   zero-exponent grammar closes under a finite integer Mahler grammar — and
   that is decidable on a schedule without computing the packet, which is
@@ -206,7 +206,7 @@ reads the same wound as its link-5 gap.
   audit of its Adamczewski–Bugeaud attribution before it is relied on. The unified
   pullback ranks last: its congruence family is the banked alignment
   dictionary, and its one genuinely non-archimedean face — 3-adic
-  cancellation in the reduced pullback centre, measured by
+  cancellation in the reduced pullback center, measured by
   `h_t = min{O_t, v₃(C_t+2^t)}`, which is exactly that route's own probed
   `v₃`-defect statistic — is **empty on `w*`**. The reason is arithmetic:
   `G_t = C_t+2^t` triples on every one-step and adds `2^t` on every
@@ -228,7 +228,7 @@ reads the same wound as its link-5 gap.
   closed form is THEOREM N2's one-step valuation in new notation, and its
   remaining anti-concentration demand is the forbidden measure-to-pointwise
   upgrade absent a deterministic schedule invariant — its machine-refuted
-  neighbours and its refutation of the `E ≤ 1` excess cap remain the
+  neighbors and its refutation of the `E ≤ 1` excess cap remain the
   corpus's record of that ground and are unaffected by this judgment.
 
 **Program scope.** The bar above is the program's fixed test. Results of

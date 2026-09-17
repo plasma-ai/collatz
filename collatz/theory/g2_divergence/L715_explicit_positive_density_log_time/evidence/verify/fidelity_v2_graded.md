@@ -158,7 +158,7 @@ The report has identifiable subject/independence facts and parts (a) restatement
 | Harness with no failing input | Successful statement keepers have substantive boundaries; constant mutation harness receives no evidentiary weight because its baseline fails and it was not run to completion |
 | Gate reads cached summaries | Absent: actual clean gate and current keeper sources executed, including a fresh corpus build and live audit |
 
-Neighbouring disciplines: no statistical inference from overlapping orbits is used. Source fidelity and computational coverage have been separately checked against actual expressions, exact delivered versions and rerun results. No equality of output logs is treated as an independent computation.
+Neighboring disciplines: no statistical inference from overlapping orbits is used. Source fidelity and computational coverage have been separately checked against actual expressions, exact delivered versions and rerun results. No equality of output logs is treated as an independent computation.
 
 
 ## Kernel checks and exact limitations

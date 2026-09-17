@@ -36,7 +36,7 @@ Executed counts, pinned per mode:
 
 - **Bounded default** (`8 300`): 511 words, 4,097 residue-uniqueness
   confirmations, 3,586 word-sweep (D) checks, 522 word-sweep (B)
-  checks; local-A characterisation 144; orbit sweep 300 seeds / 9,500
+  checks; local-A characterization 144; orbit sweep 300 seeds / 9,500
   letters / 9,500 (D) / 2,022 (B); naive-law refutations 696; mutation
   controls fire 4,692 and 1,859 times. Prints `"result": "PASS"`.
 - **Full run** (`python3 indep_dictionary.py`, defaults `12 3000`,

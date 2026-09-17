@@ -7,7 +7,7 @@ desc: |
   blindness control, the twin split; resolve_check.py — the
   independent fourth implementation: ln-free certificates, Theorems
   1-6 on fresh data, the safe constants pinned, Theorem 7;
-  sieve_calibration.py — the Section-5a analogue cells: survivor
+  sieve_calibration.py — the Section-5a analog cells: survivor
   counts, reachable sets, head/tail synergy.
 tags: []
 sources: []
@@ -29,5 +29,5 @@ updated: 2026-09-05T00:54:50Z
 
 Three engines beside the p-adic depth wall page: the primary 19-check
 battery, the independent fourth implementation on fresh data, and the
-Section-5a analogue-cell calibration. Each takes an output directory,
+Section-5a analog-cell calibration. Each takes an output directory,
 prints one line per check, and ends with status=pass.

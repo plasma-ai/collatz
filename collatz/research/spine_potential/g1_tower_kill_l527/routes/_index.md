@@ -338,7 +338,7 @@ L527 whole.
 the tape-infinitude equivalence (L601), the finite-window
 obstruction theorem (L600), the tape-bit dictionary, and the SUST
 instrument as held links; proving (S) — any sustainable-horizon
-bound F(B) — and the finitisation step as the ordered gap list.
+bound F(B) — and the finitization step as the ordered gap list.
 The kill portfolio's second map, distinct from the clearance
 path: it drops the block/window/ledger machinery and fights on
 integrality of the 2-adic seed. Lead language.

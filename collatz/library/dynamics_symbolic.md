@@ -33,7 +33,7 @@ conclusion. See [[library/reading_routes|the series reading route]].
 
 ## Source catalog
 
-Sources in this subject are catalogued individually:
+Sources in this subject are cataloged individually:
 
 - [[library/allouche_shallit_2003_automatic_sequences/_index|allouche_shallit_2003_automatic_sequences]]
 - [[library/ostrowski_1922_hamburg/_index|Ostrowski (1922): the original source of the Ostrowski numeration system L187 consumes, read here only as Allouche–Shallit's Theorem 3.9.1]] (unread; no copy held).

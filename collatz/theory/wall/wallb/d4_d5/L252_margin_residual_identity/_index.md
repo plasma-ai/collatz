@@ -128,7 +128,7 @@ coordinate enters any certificate; no certificate is emitted.
 **Scope and fences (loud).** The chain enumeration is capped at
 r <= 4 and letters <= 10 (1256 chains across the 12 cells); the
 window grids run K in {2, 5, 8}, t to 601, members above 2^180, 216
-windows; the general-q anchor analogues run at q in {5, 9} per the
+windows; the general-q anchor analogs run at q in {5, 9} per the
 standing {3, 5, 9} rule. Lemmas M0 and M1 are exact and uncapped —
 the caps bound only the machine sweeps, and a fence-bounded
 not-found is a fence datum, never a non-existence datum. The

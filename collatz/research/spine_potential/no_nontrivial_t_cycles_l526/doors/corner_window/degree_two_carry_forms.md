@@ -279,7 +279,7 @@ closing tuples \(L\equiv0\). ∎
 \(\deg q=2\): the same factorization holds at every \(S\)-degree.
 Closure is consumable exactly once, and linearly, by any carry-form
 congruence instrument of any degree. (The trichotomy's interpolation
-leg, by contrast, is degree-sensitive — a degree-\(d\) analogue needs
+leg, by contrast, is degree-sensitive — a degree-\(d\) analog needs
 \(d+1\) pairwise-unit-difference carries per block, which is
 cell-dependent for \(d\ge3\): the differences involve \(2^j-1\)
 factors not automatically prime to \(N\).)

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle
 desc: |
-  The pointwise carry non-stabilisation principle (NSP), claim-shaped
+  The pointwise carry non-stabilization principle (NSP), claim-shaped
   on the unit-gap family; a first proved class by a new instrument
   (THEOREM U's injective universal pair-balance collapse, the
   Pade/doubling pinch, infinite support on shifted-TM tails);
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilisation principle: the
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilization principle: the
 RESOLVE battery (397,513 exact checks: THEOREM U's seed identity,
 injectivity, U2's peel, W's paperfolding invariants, LEMMA M's
 transport, truncation table, TM square kill); two shared-nothing
@@ -45,7 +45,7 @@ open with an exact named bar.
 The setting is `confinement_digit_ledger`'s §0, consumed by citation and not
 restated: depths `d_j = 2 + ε_j ∈ {2,3}`, unit gaps, `D_j = Σ_{i<j} d_i`,
 `N_j = D_j + j`, `p_j = N_j + d_j = D_{j+1} + j`, the seed `ν(W_ε) ∈ Z_2`, the
-deposit ledger I.1, the raw-column carry normalisation C.1–C.4, the elementary
+deposit ledger I.1, the raw-column carry normalization C.1–C.4, the elementary
 fact (0.1) that `ν` has finitely many nonzero binary digits iff `ν ∈ Z_{≥0}`,
 and the identifications I.5 / I.6. `λ = log_2(3/2)`, `ρ_j = D_jλ − j`, with the
 rational enclosure `7/12 < λ < 3/5` (`3^12 > 2^19`, `3^5 < 2^8`).
@@ -60,7 +60,7 @@ depth `5/2`), containing Thue–Morse itself as the fixed point `μ(t) = t`.
 
 ## 1. The principle, claim-shaped
 
-The normalisation **annihilation-stabilises after column `B`** if `b_t = 0` for
+The normalization **annihilation-stabilizes after column `B`** if `b_t = 0` for
 every `t ≥ B` — equivalently C.4 holds from `B` on, equivalently `ν ∈ Z_{≥0}`.
 This does *not* say the integer carry `κ_t` becomes constant, and its negation
 does *not* say `b_{p_j} = 1` at infinitely many deposit sites (§7 of
@@ -219,8 +219,8 @@ such claim is used. In particular irrationality transfers in both directions.
 ## 5. THEOREM 3 — the proved class, and its honest placement
 
 Let `T_orb` be the codes eventually equal to `σ^m(t)` or `σ^m(1−t)` for some
-`m ≥ 0`. For every `ε ∈ T_orb`, `#supp_2 ν(W_ε) = ∞`: the normalisation does
-not annihilation-stabilise, `Φ_j → ∞` by I.6, and by I.5 no member is an L528
+`m ≥ 0`. For every `ε ∈ T_orb`, `#supp_2 ν(W_ε) = ∞`: the normalization does
+not annihilation-stabilize, `Φ_j → ∞` by I.6, and by I.5 no member is an L528
 enemy.
 
 *Proof.* THEOREM 2 makes both base seeds irrational (via THEOREM U's `ξ = t`
@@ -686,7 +686,7 @@ Both statements stand.
 
 Nothing here disturbs THEOREM U, THEOREM 2, THEOREM U2 or LEMMA M.
 
-## 8. The L527-side analogue, stated and not claimed
+## 8. The L527-side analog, stated and not claimed
 
 L601's original tape form is `DIV*(w) ∧ H1(w) ⟹ #supp_2 ν(w) = ∞`; L687
 (tier 0) gives the minimal form `H1(w) ⟹ #supp_2 ν(w) = ∞`. Every code in

@@ -14,7 +14,7 @@ Checked, at the recorded rungs (19,12) and (27,17) of the transport spine:
      own phase tau.
   3. Reach.  Counts of readable v-bad chain heads at each height, at both
      rungs, including the rung's own dyadic scale.
-  4. Incomparability.  The height budget is not the lift collar reparameterised:
+  4. Incomparability.  The height budget is not the lift collar reparameterized:
      exact witnesses whose lift order and height order disagree.
   5. Forced/free dichotomy.  Occurrences whose tape window lies inside the rung
      residue block are read or not according to the residue -- across every

@@ -89,7 +89,7 @@ own label, [[library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10|Coroll
 ## Dictionary for the symbolic lift
 
 Section 2, **396–398 / PDF 2–4**, builds the symbolic systems from the six
-arcs of the equal-interval partition of the circle, labelled
+arcs of the equal-interval partition of the circle, labeled
 \(\Sigma=\{0,1,2,3,4,5\}\). Write \(I_j\) for the arc with endpoints
 \(j/6\) and \((j+1)/6\), with the boundary-coding convention described
 below. The source's \(F_T(i)\) consists of the indices of arcs covered by

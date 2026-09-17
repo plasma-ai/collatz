@@ -7,7 +7,7 @@ desc: |
   (fractional powers, super-polynomial, mixed forms), secondaries
   consuming unbounded non-periodic data, and genuinely
   ordinal-valued primaries that do not factor through Q_{>=0}. Each
-  escape route is catalogued with the exact hypothesis of the kill
+  escape route is cataloged with the exact hypothesis of the kill
   machinery it evades.
 tags: []
 sources: []
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Open.** L140 decides the two seeded shapes; this door
-catalogues what remains, with the exact hypothesis each escape
+catalogs what remains, with the exact hypothesis each escape
 route evades. Any future MS boundary work should start here rather
 than re-deriving the frontier.
 

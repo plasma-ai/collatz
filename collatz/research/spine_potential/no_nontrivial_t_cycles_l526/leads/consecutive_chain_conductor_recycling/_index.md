@@ -52,7 +52,7 @@ odd residue with the cell's 2-adic signature (35, 462, 75,582 starts;
 zero literal positive closures exist at these cells, which is the
 recorded reason the signature population is the exact nonempty
 interpretation): the law holds over 1,033,354 crossing pairs and
-1,403,254 triples; at (12,20) the 71,362 prime-labelled recycling pairs
+1,403,254 triples; at (12,20) the 71,362 prime-labeled recycling pairs
 compress to 64,304 consecutive edges and composition regenerates every
 longer pair. Twin control: on the inhabited 3n-1 cycle through 17 the
 natural carrier is x - 1 with exact drift -N(U); all gcd-chain checks

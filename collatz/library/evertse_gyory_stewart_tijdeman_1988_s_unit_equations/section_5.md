@@ -27,7 +27,7 @@ Setting (page 464): the equation
 with (α_1, ..., α_{n+1}) ∈ (K*)^{n+1} and n > 2. If U_S is infinite, an
 equation of this type may have infinitely many solutions for which some
 non-empty proper subsum of α_1 x_1 + ... + α_n x_n vanishes; such solutions
-are called degenerate. S-equivalence of (n + 1)-tuples is the analogue of
+are called degenerate. S-equivalence of (n + 1)-tuples is the analog of
 (2).
 
 The result (page 464, proved in §5 on page 476): for K = Q and for any

@@ -110,7 +110,7 @@ liminf. ∎
 
 *Proof (ceiling — the matching upper half).* `F` is covered by its `2^{f(N)}`
 cylinders of diameter `2^{−N}`, and for any `s > liminf f(N)/N` the `s`-sum
-`2^{f(N)}·2^{−sN}` vanishes along a minimising subsequence, so
+`2^{f(N)}·2^{−sN}` vanishes along a minimizing subsequence, so
 `dim_H F ≤ liminf f(N)/N = λ/(2 log₂3)` — the same value the mass
 distribution gives from below. Hence `dim_H F = λ/(2 log₂3)` exactly. ∎
 
@@ -177,7 +177,7 @@ metrically permissive: it pins the cumulative density with zero slack.
 `ρ ∈ (1/2, log₃2)` every `DIV*` word eventually keeps `O_N ≥ ρN`. At scale
 `2^{−N}` the set with that property from index `M` on is covered by the
 cylinders with at least `m = ⌈ρN⌉` ones, at most
-`Σ_{j≥m}C(N,j) ≤ ρ^{−m}(1−ρ)^{−(N−m)}` of them (minorise the binomial
+`Σ_{j≥m}C(N,j) ≤ ρ^{−m}(1−ρ)^{−(N−m)}` of them (minorize the binomial
 identity at its smallest retained term — verified as an exact `Fraction`
 inequality on a grid of `N ≤ 1000` and three rationals `ρ`). The per-letter
 covering exponent tends to `H(ρ)`, so every `s > H(ρ)` has vanishing `s`-sum;
@@ -268,7 +268,7 @@ at any `n₀ ≥ K` it produces `n₀ < T₁ < T₂ < …` with
 **What it says.** `H1` is not only a depth-divergence condition; it is a
 **spacing** condition. An `H1` word can never coast: after every zero it must
 re-anchor to a run whose length is at least two thirds of the distance
-travelled to reach it. That is the precise sense in which `H1` costs tape,
+traveled to reach it. That is the precise sense in which `H1` costs tape,
 and it is exactly the constraint that produces `ρ*` in THEOREM D — the reason
 `2/5` of the tape is rigid at the ceiling is that `2/5` is the density floor
 this law imposes.
@@ -321,7 +321,7 @@ density.
 ## Measured
 
 Four drivers, stdlib only; exact integers and `Fraction`s decide every
-structural verdict (the labelled float comparisons are the density limit and
+structural verdict (the labeled float comparisons are the density limit and
 the scheme table). Landing zone `evidence/output/`, regenerate on demand;
 committed outputs carry no evidentiary weight.
 
@@ -338,7 +338,7 @@ committed outputs carry no evidentiary weight.
   `d_i = 339 + 300⌊i/8⌋` over 40 blocks — band clean, `P_N ≥ 1` everywhere,
   pd set equal to the closed form, per-plateau minimum pd depth positive and
   strictly increasing, maximum gap run `≤ ℓ − 1 = 7` (no anchor merge), all
-  35 head cells realised. Run: `python3 evidence/main.py <out.json>`. Prints
+  35 head cells realized. Run: `python3 evidence/main.py <out.json>`. Prints
   `CHECKS=23 FAILURES=0`. (Its `w_FE` block builder is imported from
   `evidence/deep_checks.py`, carried beside it.)
 - `evidence/h1_density.py` — THEOREM E's two conclusions audited on both

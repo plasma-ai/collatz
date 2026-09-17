@@ -412,7 +412,7 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
   that every gate the verdict rides re-executes its generators; re-run them
   yourself where the reading leaves doubt.
 
-Two neighbouring disciplines live elsewhere: account for overlapping orbits
+Two neighboring disciplines live elsewhere: account for overlapping orbits
 before statistical inference under [[approach_vetting]], and match each proof or
 computational check to its actual coverage under
 [[anatomy#evidence|the evidence contract]].

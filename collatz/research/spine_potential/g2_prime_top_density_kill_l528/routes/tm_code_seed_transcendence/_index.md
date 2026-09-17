@@ -79,7 +79,7 @@ language throughout; every carrier is named at its live ledger tier.
      (char-p function fields). FLAG from the Nishioka card (unread beyond
      Springer's two-page preview of chapter 5): the evidence script
      `evidence/padic_mahler_instance.py` (lines 22, 30, 200) checks a
-     hypothesis labelled "Nishioka 1.5.1: m n^2 < rho^2" — a chapter 1
+     hypothesis labeled "Nishioka 1.5.1: m n^2 < rho^2" — a chapter 1
      statement no card carries and the card could not read; the label and
      the inequality are unverified.
    - **In-corpus: the denominator collapse (Liouville dissolution).**

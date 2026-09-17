@@ -225,7 +225,7 @@ GAP t2.
 
 **Row 4's warrant of record:** no categorical fence is claimed — the
 every-`K` CAP consequence (`Φ(p_w(K)) ≥ 2^{γ2^{hK}} > 2^K + 2` at every `K`)
-is withdrawn: finite localisation does not negate an existential firing
+is withdrawn: finite localization does not negate an existential firing
 condition, and family cardinality does not give memberwise complexity. What
 is proved: (a) the mechanism's universal exclusion is DEFEATED on an
 explicit member — THEOREM N's `sup_K Θ_w(K) ≤ 2^{64}+1 < ∞` (this page),
