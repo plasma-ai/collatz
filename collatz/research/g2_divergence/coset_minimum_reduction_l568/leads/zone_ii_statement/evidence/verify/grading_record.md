@@ -21,15 +21,16 @@ the frozen revision, not a tier move. The current repository standard is
 `wiki/verification.md`; promotion requires independent verification.
 
 Source report: `evidence/verify/report.md`, adopted from the independent
-verification node (report commit `d4b2054`). Frozen subject: the author
+verifier (report commit `d4b2054`). Frozen subject: the author
 branch at freeze, commit `8c826aa4b8410e5b7d226684be1f33d2228056a4` — this
 lead's statement card, its five-probe evidence tree, and the sibling
 `window_zone_localization` paragraph headed "Dlog-boundary resolution".
-Verifier harness rerun:
+Verifier harness rerun, from the repository root (the verifier's timed
+wrapper `bounded_run.py --seconds 1800` was removed at commit `ed130cb7`;
+`run_all.py` runs the same legs):
 
 ```sh
-python3 math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/bounded_run.py \
-  --seconds 1800
+python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/run_all.py
 ```
 
 final printed inventory `ZONE-II VERIFIER HARNESS: PASS (15 corroborations,
@@ -82,15 +83,15 @@ exit 1.
 
 ## Graders
 
-- **Report reviewer:** the author-branch reviewer, parent of the
-  verification node — contract graded PASS, per-component verdicts consumed
+- **Report reviewer:** the author-branch reviewer, the verifier's
+  commissioner — contract graded PASS, per-component verdicts consumed
   at filed standing, the C4/C5 repair applied and re-verified as above.
 - **Independent countersign:** root reviewer — grading upheld. The root's independent
   pass re-checked seed exclusion (blind refutation charge, no leaked
   verdicts; sealed inbox, merge-base unmoved at the pin), re-graded the
   report against the contract from its bytes, and re-tested the C4/C5
   exhibit on a scratch copy of the live tree (clean run exits 0; the
-  steward's exact `WITNESS[5]` mutation exits 1 with the certificate
+  verifier's exact `WITNESS[5]` mutation exits 1 with the certificate
   failure surfaced — the repair holds as recorded above). Verdicts stand
   as consumed at filed standing; this grading record does not authorize a
   tier promotion.

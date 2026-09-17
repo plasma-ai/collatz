@@ -308,7 +308,7 @@ no importable engine below the kill's strength).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/uss_j0_unified_join/_index|uss_j0_unified_join]].
 
 9. **GAP g3 — the sparse sub-critical stratum (THEOREM S's; owner: unfilled
-   ground, this front — flagged, not booked).** Non-empty by exact witness
+   ground, this program — flagged, not booked).** Non-empty by exact witness
    (band_deficit's staged construction: insertion runs `R_i → ∞` into (2,1)
    filler grown until `⌊ρ⌋ ≥ 2R_i`). The unit-gap face already carries the
    identification (THEOREM D via link 6's transfer: bounded Φ ⟺ finite
@@ -321,11 +321,11 @@ no importable engine below the kill's strength).
    currently addresses this stratum's forcing.
 
 10. **GAP g4 — the super-critical channel's warrant (a standing-verification
-    link; owner: the root's df_bridge verification lane).** Link 5's
-    stratum-(iii) kill consumes the
+    link; owner: the digit_forcing_alignment_bridge verification lane).**
+    Link 5's stratum-(iii) kill consumes the
     [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/_index|digit_forcing_alignment_bridge]]'s
-    N1(2)/R2 at tier-0 candidate standing. One independent six-lot
-    verification cycle has landed on the bridge page: four lots
+    N1(2)/R2 at tier-0 candidate standing. One independent six-leg
+    verification cycle has landed on the bridge page: four legs
     refutation-failed, two refuted-as-stated with the repairs filed there —
     N1′ holds in the repaired TWO-CHANNEL form (`δ` and `δ̂` separate
     unboundedly with opposite signs; the one-scalar ruling is
@@ -469,9 +469,8 @@ reopening condition is the stated obstruction failing, never a re-walk.
 
 The ordered gap list is the sharpening program: g1's remaining ground
 (bounded repetition demand minus the closed instance — the card's §7.3),
-then g2(a)/(b) census
-arithmetic, then g3's insertion-phase mechanism, with g4 riding the root's
-verification lane. The graded intermediate target (zero-window excess
-`Θ(log j)`) is the cheapest next calibration object: one focused
-construction locates the true difficulty between THEOREM E's reach and the
-named witness.
+then g2(a)/(b) census arithmetic, then g3's insertion-phase mechanism, with
+g4 riding the digit_forcing_alignment_bridge verification lane. The graded
+intermediate target (zero-window excess `Θ(log j)`) is the cheapest next
+calibration object: one focused construction locates the true difficulty
+between THEOREM E's reach and the named witness.

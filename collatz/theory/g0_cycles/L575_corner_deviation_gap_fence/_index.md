@@ -195,14 +195,16 @@ restated whole is the open act; no independent tier is asserted.
   admissible), and the unconditional s_2 ceiling moved 190 -> 186
   (`evidence/first_deviation_cap/`, exact integers, self-anchored on
   the filed 114/190 rows).
-- [x] Pool #3 independent verification: refuted-as-stated on the pinned
+- [x] The pooled fresh-context verification (report of record at
+  `evidence/verify/report.md`): refuted-as-stated on the pinned
   necessity sentence (gap_bound.py:24, 150 stated as necessary; exact
   certified threshold 139, J = 2 attains) and the denominator-shifted
   guard (independent_caps.py:167); both repaired in place, evidence
   green at 28 PASS rows with the planted 4c regression. The
   mathematical core survived all attacks. Keeper harness:
-  evidence/verify/ (pool #3 steward, frozen-pin instrument).
-- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 1,
+  evidence/verify/ (the reviewer's frozen-pin instrument).
+- [x] The later pooled corner re-verification returned:
+  REFUTED-AS-STATED (its L575 section,
   `evidence/verify/corner_rescope_report.md`) —
   "The repaired canonical frontmatter proposition survived every
   independent attack in this pass" but the page falsely said the
@@ -219,7 +221,7 @@ restated whole is the open act; no independent tier is asserted.
   independent implementations, 340,978,513 integers, zero survivors)
   gives s_1 <= 43 and hence s_2 <= 141 at COMPUTATIONAL-EVIDENCE
   provenance -- consume it only at that provenance until an
-  independent re-run rides a pooled verify docket; the statement
+  independent verification re-runs it; the statement
   clause carries the proved 72/186 caps, never these.
 - [ ] Depth extension if a successor family needs it: caps on s_3 and
   beyond follow from the same element bound (the m = 2 instance

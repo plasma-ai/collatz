@@ -171,7 +171,7 @@ convention, and the exact score/bank algebra included — survived the
 pass's attacks at full strength. The repaired statement is
 author-recorded — not tier 1; its re-verification is owed. The pass's
 structurally disjoint harness is preserved runnable under
-`evidence/verify/`. Every proof re-walked whole within this front's
+`evidence/verify/`. Every proof re-walked whole within the authoring
 chain with zero gaps; nothing here promotes.
 
 ## Known consumers
@@ -199,10 +199,10 @@ chain with zero gaps; nothing here promotes.
   whole.
 - [ ] Fresh-context re-verification of the repaired statement.
 - [ ] The L577/L578/L579 foundations pass verification (the pooled
-  docket) — parts (b), (c) and (d) ride their tier-0 standing until
+  pass) — parts (b), (c) and (d) ride their tier-0 standing until
   then.
 
 **Next:**
 
 1. Re-verification of the repaired statement.
-2. The import-foundation verifications as the pooled docket lands.
+2. The import-foundation verifications as the pooled pass lands.

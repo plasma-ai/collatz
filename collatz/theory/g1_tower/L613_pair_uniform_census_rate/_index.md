@@ -260,10 +260,11 @@ python3 collatz/theory/g1_tower/L613_pair_uniform_census_rate/evidence/main.py \
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The pooled dependency-ordered docket pass of record (freeze pin
+The pooled dependency-ordered verification pass of record (freeze pin
 837cce4d) adjudicated the pinned card refuted-as-stated, graded and
-accepted by the commissioning front, on four surfaces, each repaired per
-the quoted shape. (1) Clause (f)'s even-`M` threshold, quoted: "The
+accepted in the commissioning chain, not by the author, on four
+surfaces, each repaired per the quoted shape. (1) Clause (f)'s
+even-`M` threshold, quoted: "The
 record display in (d) exceeds M exactly when 2⌈√(N/B_1)⌉−1 > 2h,
 equivalently √(N/B_1) > h", so the printed threshold "is exact for odd M
 (up to the immaterial unattainable equality) but only sufficient for
@@ -296,7 +297,7 @@ under `evidence/verify/` (structurally disjoint: FKM Lyndon
 concatenation, valuation left-inverse rank, algebraic anchor
 generation, rational log-2 enclosure, fresh-symbol infinite extensions;
 six named failing inputs). The row stays proved, tier 0, as repaired;
-the pooled post-repair re-verification of that wave returned
+the pooled post-repair re-verification of that batch returned
 refuted-as-stated on card surfaces with the mathematics surviving —
 the surface repairs are on this card — and the standing gate is the
 next pooled re-verify pass over the repaired statement. Statement-fidelity
@@ -308,8 +309,8 @@ statement traced to its proof or evidence line; no orphan claims.
 - [x] Orbit-freeness and bank-freeness of the count, the place where
   divergence actually enters, the diversity pigeonhole, the record law,
   the sharpness construction, and the price display.
-- [x] Statement repair per the pooled docket verdict (owner's pen): the
-  exact even-`M` threshold in (f); (e)'s onset/rarity half scoped to
+- [x] Statement repair per the pooled verification verdict (by the owner):
+  the exact even-`M` threshold in (f); (e)'s onset/rarity half scoped to
   the finite extremal object; the evidence notes corrected (fourteen
   checks, float-priced display named) and the vertical-family check
   given a genuine gate; the three carrier edges restated as explicit
@@ -325,7 +326,7 @@ statement traced to its proof or evidence line; no orphan claims.
 **Next:**
 
 1. The re-verification pass on the repaired row (pooled with the
-   docket's repaired rows: L610, L611, L612, and L591's repaired
+   batch's repaired rows: L610, L611, L612, and L591's repaired
    clauses) — this row is worthless if L611 or L612 fails.
 2. Take (e) to the door as a currency price, and look for the frequency law
    in a currency that is not a multiplicity bound.

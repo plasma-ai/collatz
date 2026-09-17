@@ -172,8 +172,8 @@ imports a grade.
 
 ## Roadmap
 
-- [x] Independent fresh-context adversarial verification ran
-  (verify pool, lot 4): refuted-as-stated — the sign-sensitive
+- [x] Independent fresh-context adversarial verification ran:
+  refuted-as-stated — the sign-sensitive
   telescope/peel of (b)/(c) fail on the mirror c = -1 (witness: the
   one-letter word (1), Q_w = -2), (e)'s irreducibility sentence was
   refuted by a proper kernel-preserving 2-adic refinement, and the

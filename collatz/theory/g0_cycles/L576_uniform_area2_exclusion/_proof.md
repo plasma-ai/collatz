@@ -285,7 +285,8 @@ cover starts at j = 6; j = 3, 4, 5 close by the finite scans, and the
 j = 5 case-tree clauses were separately proved by the second-cycle
 verifier's own exhaustive enumeration — the original "j >= 4" header
 overstated the derivation's scope and was graded refuted-as-stated,
-narrow, by the root's docket-B verdict; see the roadmap). For j >= 6:
+narrow, by the second-cycle verifier's verdict; see the roadmap). For
+j >= 6:
 
 D'-collapse (used when a_j >= 2):
 

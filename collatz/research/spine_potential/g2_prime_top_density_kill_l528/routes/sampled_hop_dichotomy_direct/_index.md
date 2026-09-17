@@ -68,11 +68,11 @@ MANTISSA: m' > A^{1−o(1)}·2^{−(5/3)V}, next depth relative-o(1), endpoint g
    has cofinally many pd anchors with `Q_r ≤ 5V`; everything below
    consumes only the charge, never pd-ness, and only the bounded cofinal
    form — no tending statement anywhere.
-3. GAP — mint the display in its adaptive form (owner: the g2p front; the
+3. GAP — mint the display in its adaptive form (owner: the L528 program; the
    derivation is three lines on L577(C)/(D); the exact probe and the
    adaptive-form probe are green in `evidence/`). Delivers: on any
    divergent H2 orbit at least one channel recurs cofinally.
-4. GAP — the gap-channel arm (owner: the g2p front, on the
+4. GAP — the gap-channel arm (owner: the L528 program, on the
    windowed-minimum door's terrain; fences carried: the critical
    mechanical countermodel and the realizability fence). What must exist:
    an incompatibility between divergence (values → ∞), cofinally many
@@ -83,7 +83,7 @@ MANTISSA: m' > A^{1−o(1)}·2^{−(5/3)V}, next depth relative-o(1), endpoint g
    per-hop crash price. First step: on designed budget-legal schedules,
    test whether cone-legal filler outruns the sampled crash mass at
    unbounded precision — falsifiable bookkeeping on exact words.
-5. GAP — the mantissa-channel arm (owner: the g2p front; the cofactor lane
+5. GAP — the mantissa-channel arm (owner: the L528 program; the cofactor lane
    on [[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/_index|cofactor_divides_carry]] as the seam supplier; fences carried: the
    conductor-5 capacity family kills every local reading; the cofactor
    saturation family kills any generic-daylight reading — separation must

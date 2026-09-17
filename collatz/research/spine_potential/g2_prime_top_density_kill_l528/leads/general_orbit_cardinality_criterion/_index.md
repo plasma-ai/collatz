@@ -772,8 +772,8 @@ unsatisfiable at every pattern — `Δ ≥ L` gives `S/L ≥ 2`, so
 `2^{ΔS/L} ≥ 4^Δ > 3^Δ > F ≥ M_π > φ(M_π) ≥ ord_{M_π}(2^S)` for
 every `M_π > 1` (machine-checked over all 61,003 primitive
 supercritical patterns of periods 2–20, zero exceptions, two
-independent enumerators; independently corroborated by the node's
-scout census). The statement is posed in the coset-minimum program's
+independent enumerators; a further exploratory census, not retained
+here, agreed). The statement is posed in the coset-minimum program's
 own vocabulary as the
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index|periodic_conductor_order_import]]
 lead on L568's ladder, where its sharpenings (the ⟨3⟩-coset clause,

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T23:21:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence
@@ -21,8 +21,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/main.py|main.py]]: ...
 
-[[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/results.json|results.json]]: ...
-
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/_index|verify/]]: Preserved disjoint verifier leg and candidate package verdict for ALET.
 
 ***
@@ -30,5 +28,7 @@ updated: 2026-09-05T00:54:50Z
 Re-run from this directory:
 
 ```sh
-python3 main.py --output results.json
+mkdir -p output && python3 main.py --output output/results.json
 ```
+
+`output/` is ignored; no result file is retained.

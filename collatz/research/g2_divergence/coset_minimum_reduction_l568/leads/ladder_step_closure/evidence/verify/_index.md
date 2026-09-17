@@ -5,7 +5,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:06:21Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify
@@ -21,12 +21,14 @@ all-parts package and its mathematical core.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_prune_mutation.py|cycle2_lot_b_prune_mutation.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/report|report]]: Second-independent-cycle adversarial verify-steward report for the frozen BARRIER and STEPCL docket, with contract-complete candidate verdicts on both lots.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/report|report]]: Second-independent-cycle adversarial verification report for the frozen BARRIER and STEPCL commission, with contract-complete candidate verdicts on both.
 
 ***
 
 Both candidate verdicts attach only to their named surface at frozen pin
 `481aa091`; later author repairs inherit neither verdict. Tier 0 throughout.
 The report is the verifier's document, edited in place under convention 9
-(node and branch names taken out); its subject revision, paths, scope, dates
-and verdicts are unchanged.
+(node and branch names taken out; the step names and the message-delivery
+line removed from its independence and verdict sections; the adopted legs'
+paths maintained to the present tree); its subject revision, paths, scope,
+dates and verdicts are unchanged.

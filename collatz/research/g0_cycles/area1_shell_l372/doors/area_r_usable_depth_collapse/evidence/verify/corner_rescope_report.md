@@ -1,7 +1,7 @@
 ---
 name: research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report
 title: Pooled G0 corner verification report
-desc: Pool-4 pooled corner re-verification report; lot 6 carries the M21-X mixed-rung door verdict (refuted-as-stated on the exit contract).
+desc: Pooled fresh-context corner re-verification report over six subjects; its Lot 6 section carries the M21-X mixed-rung door verdict (refuted-as-stated on the exit contract).
 tags: []
 sources: []
 created: 2026-07-30T14:04:31Z
@@ -76,8 +76,8 @@ finding only; it moves neither a tier nor the door’s bar.
 
 ## Vehicle and frozen artifact
 
-- Verify vehicle: the independent verification node, on its own branch cut
-  from the author branch.
+- Verify vehicle: the independent fresh-context verifier, on its own branch
+  cut from the author branch.
 - Author branch at freeze, pinned commit:
   `42d65f4366d45736499f7c469a453643ab532b87`.
 - Frozen paths read from committed bytes:
@@ -163,35 +163,35 @@ finding only; it moves neither a tier nor the door’s bar.
 - Preserved verifier code, integrated per lot at the judged claim's own
   verification home — the `evidence/verify/corner_rescope/` directory under
   each home below, whose `README.md` carries the lot's rerun instructions:
-  - lot 1 under `math/g0_cycles/L575_corner_deviation_gap_fence`:
+  - lot 1 under `collatz/theory/g0_cycles/L575_corner_deviation_gap_fence`:
     `verify.py`, `reproducibility_attack.py`, and
     `twin_consequence_attack.py`;
-  - lot 2 under `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve`:
+  - lot 2 under `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve`:
     `verify.py`, `common.py`, `proof_surface_attack.py`,
     `author_reproduction.py`, and `dependency_attack.py`;
-  - lot 3 under `math/g0_cycles/L574_corner_unit_interval_certificate`:
+  - lot 3 under `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate`:
     `common.py`, `verify.py`, `surface_attack.py`, `staircase_attack.py`, and
     `dependency_attack.py`;
-  - lot 4 under `math/g0_cycles/L618_depth_m_collapse_identity`:
+  - lot 4 under `collatz/theory/g0_cycles/L618_depth_m_collapse_identity`:
     `common.py`, `mathematical_attack.py`, `surface_attack.py`,
     `author_reproduce.py`, and `dependency_check.py`;
-  - lot 5 under `math/g0_cycles/L619_corner_prefix_budget_exclusion`:
+  - lot 5 under `collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion`:
     `leg1_mechanism.py`, `leg2_swap_rmin.py`, `leg3_caps_chain.py`,
     `leg4_closure_exclusion.py`, `leg5_author_run.py`, and `run_all.py`;
   - lot 6 under
-    `math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse`:
+    `collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse`:
     `leg1_direct_necklace.py`, `leg2_coalescence.py`,
     `leg3_wrap_transport.py`, `leg4_frame_arithmetic.py`,
     `leg5_author_battery.py`, `leg6_per_site_gate_attack.py`, and
     `run_all.py`.
-- Scratch convention: bare `tmp/...` paths in this report name the steward
-  node’s isolated scratch home (session-local, not retained); re-runs may
-  recreate them under the repository’s git-excluded `tmp/`.
+- Scratch convention: bare `tmp/...` paths in this report name the verifier’s
+  isolated scratch directory (not retained); re-runs may recreate them under
+  the repository’s git-excluded `tmp/`.
 
 ## Independence
 
-The fresh-context verifier was the independent verification node, distinct
-from the author node. It started without tracked residue and accepted no
+The fresh-context verifier was independent of the author and worked on its
+own branch. It started without tracked residue and accepted no
 upstream merge. Each of the six assessments used a fresh committed-byte
 extraction at `42d65f4366d45736499f7c469a453643ab532b87`, with the scope
 recorded in the frozen inventory above. No author working-tree content was
@@ -405,8 +405,8 @@ preserve L575(i) verbatim: it changes \(x+1\) to \(x-1\) and residue
 Runnable witness:
 
 ```sh
-tmp/venv/bin/python \
-  math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/twin_consequence_attack.py \
+python3 \
+  collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/twin_consequence_attack.py \
   --repo-root .
 ```
 
@@ -426,8 +426,8 @@ contain 15 and 12 checks, advertising 27. Fresh execution from a new
 Runnable exhibit:
 
 ```sh
-tmp/venv/bin/python \
-  math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/reproducibility_attack.py \
+python3 \
+  collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/reproducibility_attack.py \
   --repo-root .
 ```
 
@@ -435,8 +435,8 @@ It printed `[15, 12] -> total 27`, fresh return code 0, fresh PASS rows 28,
 and `REPRODUCIBILITY MISMATCH FOUND True`. Its control:
 
 ```sh
-tmp/venv/bin/python \
-  math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/reproducibility_attack.py \
+python3 \
+  collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/reproducibility_attack.py \
   --repo-root . --controls
 ```
 
@@ -448,9 +448,9 @@ The disjoint reproduction leg is structurally separate from the authors’
 routes. Author leg 1 uses `Fraction` and upward one-step power searches; author
 leg 2 uses integer upward one-step searches. This verifier imports neither,
 enumerates parameter ranges downward, and locates power thresholds by monotone
-bisection. It also does not use pool 3’s bit-length cap primitive. Its normal
-and control commands are the first two commands in
-`math/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/README.md`.
+bisection. It also does not use the earlier pooled verification’s bit-length
+cap primitive. Its normal and control commands are the first two commands in
+`collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/corner_rescope/README.md`.
 
 ### (e) Dependency check
 
@@ -600,9 +600,9 @@ of the whole row, not a counterexample to the fixed-cell conductor theorem.
   printed 31 PASS rows from 31 static `checks.check` sites, ended
   `ALL CHECKS PASS`, and regenerated the class table with its expected
   digest, 337,651-row count, and header.  Neither `_index.md` nor
-  `evidence/_index.md` advertises a conflicting check count.  The pool-3
-  instruments’ older pin is disclosed and was not run as this verifier’s
-  tool.
+  `evidence/_index.md` advertises a conflicting check count.  The earlier
+  pooled verifier’s instruments’ older pin is disclosed and was not run as
+  this verifier’s tool.
 - **Verdict words spelled in full: survived.** This report uses
   `refuted-as-stated` and `refutation-failed` only in their full meanings.
 - **Certified-bracket functions fail loudly: survived.** The author routine
@@ -732,14 +732,14 @@ primitive_checks=[z^(p-1)==1, z^((p-1)/q)!=1 for q in ORDER_FACTORS]
 The runnable commands were:
 
 ```sh
-python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
+python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/independent
-python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
+  --out-dir tmp/corner_rescope/L573/independent
+python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/verify.py \
   --repo-root . \
-  --out-dir tmp/execute/lot2/controls \
+  --out-dir tmp/corner_rescope/L573/controls \
   --controls
-python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/proof_surface_attack.py \
+python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/proof_surface_attack.py \
   --repo-root . --controls
 ```
 
@@ -751,16 +751,16 @@ pass uses three quotient log tables plus CRT and the independent
 was imported.
 
 The frozen-author reproduction, including its two planted metadata controls,
-is runnable as documented in `math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/README.md`; it runs the author
+is runnable as documented in `collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/README.md`; it runs the author
 program only as the subject under test and never imports it into an independent
 leg.
 
 The strongest whole-row attack **succeeded** at the dependency boundary:
 
 ```sh
-python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
+python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
   --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a
-python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
+python3 collatz/theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
   --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a --controls
 ```
 
@@ -1065,10 +1065,10 @@ are:
 
 ```sh
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
-  math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py \
+  collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py \
   --repo-root .
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
-  math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py \
+  collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py \
   --repo-root . --controls
 ```
 
@@ -1083,10 +1083,10 @@ A separate frozen-surface attack exhibited both false reproducibility notes:
 
 ```sh
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
-  math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/surface_attack.py \
+  collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root .
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 python3 \
-  math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/surface_attack.py \
+  collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . --controls
 ```
 
@@ -1097,7 +1097,7 @@ The real command printed the skipped word
 in memory and printed `CONTROL FLIPPED`.
 
 The independent mathematical battery and its twelve planted mutations are
-the first two commands in `math/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/README.md`.  Every control
+the first two commands in `collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/README.md`.  Every control
 flipped, including exact threshold-boundary crossings, the \(2^{57}\) census
 edge \((10030,365,0)\), starved analytic precision, and the false-kill word
 \((2,2)\).  Disjointness is structural: the independent census clears
@@ -1254,8 +1254,9 @@ unsupported reproducibility sentence refutes the dossier as stated.
   \(0\le r<j\).  No assertion about arbitrary parity words is introduced.
 - **Reproducibility notes are claims: refuted.** A complete frozen
   `git ls-tree` inventory has three Python programs under the L618 tree:
-  the author evidence, the pool-3 verifier, and the open size-law lead’s
-  `probe.py`.  Only the first two implement all four L618 clauses.  The lead
+  the author evidence, the earlier pooled verifier’s leg, and the open
+  size-law lead’s `probe.py`.  Only the first two implement all four L618
+  clauses.  The lead
   identifies its target as the size-law addendum and has no \(\rho\),
   transfer-determinant, or matching implementation.  Thus the proof’s
   “three independent implementations” sentence at `_proof.md:24–28` has no
@@ -1363,8 +1364,8 @@ programs.  It derives the 17 continued-fraction digits from an exact rational
 log enclosure, evaluates \(\rho\) right-to-left, builds \(K\) by products of
 \(2\times2\) transfer matrices, enumerates matchings by combinations of
 nonadjacent edges, and computes cross-conductor gcds by modular powers plus the
-separately re-derived divisor bound.  It imports no author or pool-3 verifier
-module.  The bounded real run printed:
+separately re-derived divisor bound.  It imports no author or earlier pooled
+verifier module.  The bounded real run printed:
 
 ```text
 PASS  Leg B transfer-matrix determinant identity at all 91 pairs
@@ -1407,55 +1408,56 @@ printed exactly 16 PASS rows and `ALL 16 CHECKS PASSED`, and regenerated
 `report.json` and `python_version.txt` byte-identical to the committed files
 at the pinned commit.
 
-The executed commands, with all outputs under the node’s scratch tree, were:
+The executed commands, with all outputs under the verifier’s scratch directory,
+were:
 
 ```sh
-L618_PY="$PWD/tmp/venv/bin/python3"
+L618_PY="python3"
 
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/math_real_05
+  tmp/corner_rescope/L618/math_real_05
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/mathematical_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/math_controls \
+  tmp/corner_rescope/L618/math_controls \
   --controls
 
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/surface_real_04
+  tmp/corner_rescope/L618/surface_real_04
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/surface_attack.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/surface_controls_04 \
+  tmp/corner_rescope/L618/surface_controls_04 \
   --controls
 
 timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/author_real_01
+  tmp/corner_rescope/L618/author_real_01
 timeout 180s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/author_reproduce.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/author_controls_01 \
+  tmp/corner_rescope/L618/author_controls_01 \
   --controls
 
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/dependency_real_01
+  tmp/corner_rescope/L618/dependency_real_01
 timeout 60s env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
-  math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
+  collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/dependency_check.py \
   --repo-root . --out-dir \
-  tmp/execute/lot4/dependency_controls_01 \
+  tmp/corner_rescope/L618/dependency_controls_01 \
   --controls
 ```
 
 The control runs printed seven, three, two, and three `CONTROL FLIPPED` rows,
 respectively.  Full rerun notes are preserved in
-`math/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/README.md`.
+`collatz/theory/g0_cycles/L618_depth_m_collapse_identity/evidence/verify/corner_rescope/README.md`.
 
 ### (e) Dependency check
 
@@ -1783,11 +1785,11 @@ From the repository root, the complete real/control battery was:
 
 ```sh
 timeout 300s env PYTHONDONTWRITEBYTECODE=1 \
-  tmp/venv/bin/python3 -u \
-  math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/run_all.py \
+  python3 -u \
+  collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/run_all.py \
   --repo-root . \
   --out-dir \
-  tmp/lot5/harness_run_01
+  tmp/corner_rescope/L619/harness_run_01
 ```
 
 It printed:
@@ -1807,7 +1809,7 @@ The five controls respectively altered the even-step pair update, shifted the
 \(R_{\min}\) exponent, shifted the certified floor, changed `>` to `>=` at an
 equality witness, and changed the advertised PASS count.  All exited nonzero
 at the named surface.  Individual commands and control syntax are preserved in
-`math/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/README.md`.
+`collatz/theory/g0_cycles/L619_corner_prefix_budget_exclusion/evidence/verify/corner_rescope/README.md`.
 
 ### (e) Dependency check
 
@@ -2209,7 +2211,7 @@ verifier code, was:
 
 ```sh
 timeout 900s env PYTHONDONTWRITEBYTECODE=1 python3 \
-  math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/run_all.py \
+  collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/run_all.py \
   --repo-root .
 ```
 
@@ -2230,7 +2232,7 @@ exponent, reversed the wrap identity sign, changed \(191/60\) to \(191/61\),
 changed the expected cyclic total to 146,009, and supplied the absent
 per-site nonzero gate.  Every control printed `CONTROL FLIPPED` and exited
 nonzero.  The commands are also preserved in
-`math/g0_cycles/L372_area1_shell/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README.md`.
+`collatz/research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README.md`.
 
 ### (e) Dependency check
 

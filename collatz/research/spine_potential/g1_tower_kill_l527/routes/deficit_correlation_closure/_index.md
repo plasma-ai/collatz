@@ -604,7 +604,7 @@ clock-bounded (`a ≤ bitlen(2^L H·3^k) − 1 − k`), so pd-ness of `y` is a
 function of the first `W* + 1` parity letters, `W*` an explicit integer
 function of `(L, H)`, numerically `≈ L + 20·log₂H`. On the H1 anchor
 stream this budgets the `i`-th anchor's pd certificate at
-`L_i + O(log₂H_i)` letters — the same `H_i` that carries the 3.17
+`L_i + O(log₂H_i)` letters — the same `H_i` that carries the
 valuation law (the carry-seed recurrence section on
 [[research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index|tracking_dictionary_excess_census]]).
 (d) *The two-completion fence, load-bearing*: on `Z₂` the surrogate is
@@ -641,6 +641,6 @@ recurrence stream.
 rate law is the same certificate family as forward existence
 (seed-dependent budget); this is a decision law with a seed-free
 site-local budget. Kernel: `d3Term_le_bound` is the global bound; this
-is its localization. Verification state: 3.17 chain (RESOLVE-authored;
-attached-audit SURVIVED — a rung confirmation, never a tier; the audit
-record itself is not retained in the repository).
+is its localization. Verification state: author-recorded; an
+attached author-side audit SURVIVED — a rung confirmation, never a tier; the
+audit record itself is not retained in the repository.

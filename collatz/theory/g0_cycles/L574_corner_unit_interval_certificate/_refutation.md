@@ -48,8 +48,8 @@ window's live population sits strictly above F + 2^58: the bottom
 census calls it live. With the sharp certified bound
 T < floor(T) + 1, exact reverse enumeration rules out 741 of the
 10395 pairs; even the coarse T < 2^74 bound rules out 368.
-Re-verified by the commissioning front in exact rational arithmetic
-before this label moved.
+Re-verified in exact rational arithmetic at adjudication, before this
+label moved.
 
 ## Also recorded: the census leg is decoration
 
@@ -68,7 +68,7 @@ staircase endpoints (150, 302), and the 1692-digit coverage count —
 survived the independent pass's re-derivation; the base off-integer
 calculations for the outer-box pairs also stand. The repair restates
 Corollary G2 over the outer box with liveness as a tested predicate
-and re-enters the verify channel as the restated whole. The
+and awaits independent verification as the restated whole. The
 statement's candidate-vacuity clause consumes L575's fence; L575 is
 refuted as stated with its caps surviving as a fragment — the strict
 batch rule makes that citation a defect the repair restates against

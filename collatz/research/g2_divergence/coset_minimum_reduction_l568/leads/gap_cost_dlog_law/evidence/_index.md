@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence
@@ -28,8 +28,6 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence/padic_two_log_fit_report|padic_two_log_fit_report]]: The fit driver run report: certified Bugeaud-Laurent caps at the
 64-bit million-depth maximum and the deep witness, from exact
 rational log enclosures only.
-
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence/padic_two_log_fit_results.json|padic_two_log_fit_results.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/gap_cost_dlog_law/evidence/probe.py|probe.py]]: ...
 

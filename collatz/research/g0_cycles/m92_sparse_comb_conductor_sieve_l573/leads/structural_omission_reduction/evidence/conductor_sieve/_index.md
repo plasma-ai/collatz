@@ -26,9 +26,10 @@ updated: 2026-09-05T01:00:21Z
 ***
 
 The extended conductor sieve for the structural-omission lead:
-conductor_sieve_ext.c is the instrument (compile and run per its link
-row; two in-run controls print on every invocation), the worker logs
-are recorded stdout over the nine splits of [1e9, 1e11] plus
-[2e8, 1e9), and completeness.txt reconciles the summed prime counts
-against pi(1e11) - pi(2e8) exactly. Logs carry zero evidentiary
-weight — re-run the workers to regenerate.
+conductor_sieve_ext.c is the instrument (compile and run it over
+[2e8, 1e11] in any splitting into disjoint ranges; two in-run controls
+print on every invocation), and completeness.txt is the retained
+reconciliation of the summed prime counts over the nine splits of
+[1e9, 1e11] plus [2e8, 1e9) against pi(1e11) - pi(2e8) exactly. The
+per-split stdout logs are not retained and carry no evidentiary
+weight — re-run the sieve over [2e8, 1e11] to regenerate them.

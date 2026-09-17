@@ -25,10 +25,10 @@ updated: 2026-09-05T00:54:50Z
 **Status: open route (tier 0 throughout, author-recorded; the two candidate
 proofs survived a fresh-context adversarial audit at this ladder's own rung —
 a rung on this ladder, never a corpus tier). Mint decision belongs to the
-L527 front; this entry is the pose, its evidence summary, and its honest
+L527 program; this entry is the pose, its evidence summary, and its honest
 scope fences.**
 
-## The pose (candidate proof, tier 0 pending the front's grading)
+## The pose (candidate proof, tier 0 pending grading on the L527 program)
 
 **The sharp carry ceiling and the all-state 3-adic pin, in L601 tape
 coordinates.** For every parity word and every `N` with `O_N = r`:
@@ -95,7 +95,7 @@ this ladder's tier-0 rung)
   survives and is strengthened (optimality of `H`); the autonomy recursion
   survives in both branches including modulus-lift validity.
 
-## Map sketch (for the front to adopt, rank, or grade dead)
+## Map sketch (for the L527 program to adopt, rank, or grade dead)
 
 1. **Pin (this route).** Candidate-proved above; kernel-priceable over
    `Collatz.L601` (tiers read live: L601 proved 0, L687 proved 0, L688
@@ -117,7 +117,7 @@ this ladder's tier-0 rung)
    least-residue stream.** Implication direction: equivalent (both sides land
    back on L527 via L687); bridge price: the two candidate lemmas plus
    L601/L687, all present at their live tiers.
-3. **Residual-cell demand law (GAP, owner: the L527 front).** On the
+3. **Residual-cell demand law (GAP, owner: the L527 program).** On the
    self-generated class the whole state is `(y_j, 3^{O_j})` with `y_j`
    evolving by `T` and H1 constraining the word; a kill needs H1 to force the
    residue stream to exit every cell cofinally — the tail-exclusion. Nothing

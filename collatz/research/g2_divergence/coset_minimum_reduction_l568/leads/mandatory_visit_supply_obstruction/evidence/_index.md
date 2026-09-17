@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:34:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence
@@ -29,8 +29,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/mutation_controls.py|mutation_controls.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/_index|verify/]]: The independent blind-steward refutation harness for the
-supply-persistence docket (this card whole, and clauses 1-4 of
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/_index|verify/]]: The independent blind-verifier refutation harness for the
+supply-persistence commission (this card whole, and clauses 1-4 of
 zero_read_depth_persistence), preserved runnable: four exit-bound
 legs recompute the lowest-endpoint pinch and its sharp witnesses,
 the 1968-head tape family and depth rows, the 100/92/83

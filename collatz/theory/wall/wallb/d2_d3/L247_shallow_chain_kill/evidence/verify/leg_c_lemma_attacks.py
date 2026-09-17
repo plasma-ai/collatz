@@ -1,7 +1,7 @@
 """L247 verify leg C — adversarial attacks on the backward-construction
 lemmas.
 
-Verify steward of the independent verification node; fresh code, exact
+The independent verifier's leg; fresh code, exact
 integer arithmetic only (no float anywhere). Each lemma of the frozen
 statement's BACKWARD CONSTRUCTION paragraph is attacked with exhaustive
 small ranges plus randomized large probes concentrated near the

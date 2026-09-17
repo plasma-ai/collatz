@@ -22,7 +22,7 @@ divergent positive orbit; no such start is known. Consequently this candidate
 neither proves nor disproves the Collatz conjecture, and no novelty or
 priority claim is made for the Garcia–Tal formalization (the "first
 formalization" note in the leaf's record is UNVERIFIED — single-source — and
-must not ride any filing or radio).
+must not ride any filing or message).
 
 Ground truth read for this transcription:
 

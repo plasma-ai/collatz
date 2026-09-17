@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/integrality_floor_sufficiency/evidence
@@ -24,8 +24,8 @@ definitions (imports no filed evidence code) attacking the rotation
 identity at fresh periods, the full period-25 necklace census,
 repetition scaling, and the exact 15/37 attainment, with four
 fail-closed mutation controls.  Author-side under the tier law — one
-grading cycle at the commissioning pen, not an independent steward
-cycle; the card stays tier 0.
+grading cycle by the commissioning reviewer, not an independent
+verification cycle.
 
 ***
 

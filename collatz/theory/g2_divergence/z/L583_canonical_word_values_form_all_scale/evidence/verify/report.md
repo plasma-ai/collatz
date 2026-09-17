@@ -17,7 +17,7 @@ updated: 2026-09-09T05:26:58Z
 # theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report
 
 Retained lot 2 of the four-lot pooled fresh-context verification report
-of the independent verification node, filed at commit 50226448. Its
+of the independent verifier, filed at commit 50226448. Its
 subject was the L584 card frozen at the pin below — the minted statement
 whose surviving core this row (L583) remints, as the card's
 remint-provenance section records; the card's roadmap cites this lot for
@@ -30,20 +30,20 @@ statement (pin `a2bc488a`) is a different report, recorded in the README
 beside this page.
 
 **Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
-blob `3f241806047c4acf76091f2ed453be671f1282ee`, read with
-`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`.
-Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
-path from the tree and ignored it, and the report never had a home in the
-corpus proper (theory, research, library), which is why it is filed here.
-The original is 1291 lines. A readable copy,
+the report of record `REPORT.md` in the verification vehicle's runtime
+directory at that commit. Commit
+`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
+directory from the tree and ignored it, and the report never had a home in
+the corpus proper (theory, research, library), which is why it is filed here.
+The original is 1291 lines. Its readable copy,
 `evidence/verify/assets/original_report_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
-verification home, the first lot's claim, whose index records the provenance
-and lists the copy's substitutions]]. The lot sections below are lines
-502–779 of the original, with one substitution: the dependency check's
-ledger read command, which the original wrote against the parent branch,
-is written here against that branch's tip at filing time, `409cdd53`; the
-readable copy writes the same commit in full.
+verification home, the first lot's claim, whose index records the source
+path and revision and lists the copy's substitutions]]. The lot sections
+below are lines 502–779 of the original, with one substitution: the
+dependency check's ledger read command, which the original wrote against
+the parent branch, is written here against that branch's tip at filing
+time, `409cdd53`; the readable copy writes the same commit in full.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-lot frozen read sets), its `## Independence` section (lines
@@ -58,8 +58,8 @@ the report at commit 50226448.
 
 **Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
-The Independence section records the L584 card's frozen Git blob as
-`2bfa9911735c9590103019a367bfb8341481c186`.
+The Independence section records the L584 card's object id at the pin and
+that its nine target files' digests were preserved at extraction.
 Frozen pages and code read for this lot, quoted verbatim from the subject
 block:
 
@@ -86,9 +86,9 @@ read at filing time, the one line written against a revision rather than
 kept verbatim. The audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
-reviewer only as the independent verification node and its branch; its
-prose is first person and names no person, model, or seat beyond that node
-name. It names no grader and contains no grading section. Nothing is added
+reviewer only by the verification vehicle's branch name (written
+`<verify-node>` in the readable copy); its prose is first person and names
+no person or model beyond that name. It names no grader and contains no grading section. Nothing is added
 here.
 
 **Verdict of this lot.** **refuted-as-stated** on three independent

@@ -184,7 +184,7 @@ margin fixed points and the q = 3-only Collatz-step identification,
 the corner-family walk with the pairing-depth identities, the
 last-letter invariance sweep behind (iii), and the 41/21 vs 34/9
 ladder census -- all in exact integer arithmetic. Tier 1: survived
-the wall steward's adversarial adjudication (NOT REFUTED); the
+the independent adversarial adjudication (NOT REFUTED); the
 second-route legs A/B are committed runnable under `evidence/verify/`.
 
 ## Roadmap
@@ -194,7 +194,7 @@ second-route legs A/B are committed runnable under `evidence/verify/`.
   q = 3-only Collatz-step identification, the depth identification
   (ii), and ends-complementarity (iii), all on
   [_proof.md](_proof.md).
-- [x] Tier 1: survived the wall steward's adversarial adjudication
+- [x] Tier 1: survived the independent adversarial adjudication
   (NOT REFUTED), second-route legs A/B committed runnable under
   `evidence/verify/` (loop-iff to q <= 201, appends walked on
   104 chains, corner family t = 1..16).

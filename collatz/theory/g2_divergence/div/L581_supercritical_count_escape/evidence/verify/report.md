@@ -16,7 +16,7 @@ updated: 2026-09-09T05:26:58Z
 # theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report
 
 Retained lot 3 of the four-lot pooled fresh-context verification report
-of the independent verification node, filed at commit 50226448 — the
+of the independent verifier, filed at commit 50226448 — the
 report the card's roadmap cites, charged to refute L581 frozen at the pin
 below. The lot's own sections — restatement, checklist, weakest steps,
 strongest attack, dependency check, verdict — are reproduced below
@@ -26,20 +26,20 @@ repairs the card records answer this lot's defects; the repaired
 statement's own independent re-verification has not run.
 
 **Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
-blob `3f241806047c4acf76091f2ed453be671f1282ee`, read with
-`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`.
-Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
-path from the tree and ignored it, and the report never had a home in the
-corpus proper (theory, research, library), which is why it is filed here.
-The original is 1291 lines. A readable copy,
+the report of record `REPORT.md` in the verification vehicle's runtime
+directory at that commit. Commit
+`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
+directory from the tree and ignored it, and the report never had a home in
+the corpus proper (theory, research, library), which is why it is filed here.
+The original is 1291 lines. Its readable copy,
 `evidence/verify/assets/original_report_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
-verification home, the first lot's claim, whose index records the provenance
-and lists the copy's substitutions]]. The lot sections below are lines
-781–1035 of the original, with one substitution: the dependency check's
-ledger read command, which the original wrote against the parent branch,
-is written here against that branch's tip at filing time, `409cdd53`; the
-readable copy writes the same commit in full.
+verification home, the first lot's claim, whose index records the source
+path and revision and lists the copy's substitutions]]. The lot sections
+below are lines 781–1035 of the original, with one substitution: the
+dependency check's ledger read command, which the original wrote against
+the parent branch, is written here against that branch's tip at filing
+time, `409cdd53`; the readable copy writes the same commit in full.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-lot frozen read sets), its `## Independence` section (lines
@@ -54,12 +54,9 @@ the report at commit 50226448.
 
 **Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
-The Independence section records the frozen Git blobs of the card,
-proof, main evidence and capped-stream leg as
-`298c0515f66a5bfc34f00e0ce3a46c9d3a9af685`,
-`2ebb1777ceebb72ce424238405c348fbad453d33`,
-`1609b5e28ee412dd5791703c5b6728bc627bada1` and
-`e3a33a4a6271a96bdb3715ae6cf7afbfe086ffdc`. The dependency check reads
+The Independence section records that all 16 target files of this lot
+(the card, proof, main evidence and capped-stream leg among them)
+matched their objects at the pin. The dependency check reads
 lot 2 (L584) as a batch-internal premise of the row's corollary.
 Frozen pages and code read for this lot, quoted verbatim from the subject
 block:
@@ -84,9 +81,9 @@ read at filing time, the one line written against a revision rather than
 kept verbatim. The audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
-reviewer only as the independent verification node and its branch; its
-prose is first person and names no person, model, or seat beyond that node
-name. It names no grader and contains no grading section. Nothing is added
+reviewer only by the verification vehicle's branch name (written
+`<verify-node>` in the readable copy); its prose is first person and names
+no person or model beyond that name. It names no grader and contains no grading section. Nothing is added
 here.
 
 **Verdict of this lot.** **refuted-as-stated** on the row whole, with

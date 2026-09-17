@@ -43,18 +43,23 @@ exactly the sense the corner_window door's p-adic depth wall leaves
 open: no absolute values (the gap is signed one-sided data at the
 literal phase), no p-adic decode of the pivot.
 
-## What is verified at toys (evidence/, re-run from this location)
+## What is verified at toys (re-run from the L526 evidence directory)
+
+The scripts and records named in this section live in
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/_index|the L526 evidence directory for this route]]
+(`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/`); this route directory holds no evidence of its own.
 
 - Exhaustive spectra at all cells with A <= 11 (35–330 elements) pass
   every L371(ii) bottom control exactly: the only values <= 3^K are
   3^K − 2^K and 3^K − 2^(K−1), 3^K itself is absent, and the first
-  value above is 3^K + 2^(K−2) (`evidence/probe.py`,
+  value above is 3^K + 2^(K−2) (`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/probe.py`,
   `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/assets/spectrum_census.json`).
 - The bottom ladder is rigid: for every 3 <= K <= 20 at A = K + 5, the
   first seven offsets above 3^K, divided by 2^(K−3), are exactly
   2, 4, 10, 11, 19, 20, 22, and the entire 24-rung prefix is identical
   at (4,9) and (4,11) though the moduli are 431 and 1967
-  (`evidence/deep_probe.py`, `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/assets/deep_spectrum_census.json`).
+  (`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/deep_probe.py`,
+  `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/assets/deep_spectrum_census.json`).
 - The oriented signal exists and separates the completions at toys:
   actual targets thread the deeper spectrum with exact one-sided gaps
   (first target gaps 1 and 11 at modulus 431; 3 and 5 at modulus
@@ -64,8 +69,8 @@ literal phase), no p-adic decode of the pivot.
 - The kill condition is answered negatively on an exhaustive battery
   of all 78 cells with 3 <= K < A <= 15 (42 forward, 36 twin; 64,826
   spectrum words, 1,496 in-range targets, window 8 per side;
-  `evidence/falsifier_probe.py`, summary
-  `evidence/falsifier_report.md`): at fixed (K, x) the near-target
+  `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/falsifier_probe.py`, summary
+  `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/falsifier_report.md`): at fixed (K, x) the near-target
   offset vectors differ across A in all 657 comparisons — raw,
   divided exactly by the bottom ladder's normalizer 2^(K−3), and
   anchor-free (384/384 forward–forward, 48/48 twin–twin, 225/225
@@ -75,8 +80,8 @@ literal phase), no p-adic decode of the pivot.
   rank-preserving off-target controls change the vector). The twin
   control reproduces exactly its 11 zero upper gaps at
   x in {17, 25, 34, 37, 41, 55, 61, 68, 82, 91, 136}.
-- The anchor decomposition (`evidence/falsifier_audit.py`, durable
-  aggregates `evidence/falsifier_audit_results.json`): within a fixed
+- The anchor decomposition (`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/falsifier_audit.py`, durable
+  aggregates `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/falsifier_audit_results.json`): within a fixed
   cell and a fixed insertion-rank gap, the entire raw variation
   across targets is the uniform anchor translation — all 179 pairs in
   the 47 same-cell/same-rank groups differ by exactly one
@@ -131,11 +136,11 @@ so no corner extrapolation is claimed from measurement alone; the
 corner sits ~1e19 octaves past the last measured rung.
 
 What converts the measurement into a decision is the
-universal-prefix lemma (`evidence/universal_ladder_lemma.md`, with
-`evidence/universal_ladder_adversarial.md` and the exhaustive bounded
-check `evidence/universal_ladder_audit.py`): an elementary proof at
+universal-prefix lemma (`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma.md`, with
+`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_adversarial.md` and the exhaustive bounded
+check `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_audit.py`): an elementary proof at
 tier 1 — survived independent fresh-context adversarial verification
-whole; the verification of record and countersign are on the
+whole; the verification record is on the
 evidence page; it carries no ledger row — that as ordered sets the
 normalized spectrum below the first cap B = min(B_H, B_L) is the
 universal ladder U ∩ [0, B), U = {4·Σ (3/2)^j (2^{e_j}−1)},
@@ -199,7 +204,8 @@ are author-recorded at tier 0. They owe independent fresh-context adversarial
 verification before tier promotion. Provisional reuse retains their tier-0
 standing and does not itself trigger review. This debt does not include the
 universal-prefix lemma, which already survived its own fresh-context
-verification, or the countersigned relative-phase wall.
+verification, or the relative-phase wall, whose verification record is on
+its own page.
 
 ## Adjacent in-tree strata, distinguished
 
@@ -248,7 +254,8 @@ the unit-defect object of
 distinguished above from this route's gap-order-statistic object.
 (Brute-force corroboration: odd 3-free `c <= 199`, starts `x < 4000`,
 value box 30,000 — 341 distinct cycles found, zero primitive with
-`Δ > 1`; `evidence/primitive_probe.py` + `evidence/window_and_rigidity.py`.)
+`Δ > 1`; `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/primitive_probe.py` +
+`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/window_and_rigidity.py`.)
 The conjugacy is classical in the `3x+c` literature; the consequence for
 the battery is recorded here. Tier 0.
 
@@ -266,5 +273,5 @@ control needs no such sharpening: ten of the 56 carry sums at
 `(K,A) = (5,8)`, `c = Δ = 13` — 251, 259, 283, 287, 319, 323, 331, 341,
 347, 367 — lie in that cell's band `(243, 372.8]`, and all ten are actual
 positive `3n+13` cycles. Both filed countermodels thus survive window
-restriction (`evidence/window_and_rigidity.py`, run
-`evidence/primitive_probe.py` first). Tier 0.
+restriction (`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/window_and_rigidity.py`, run
+`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/primitive_probe.py` first). Tier 0.

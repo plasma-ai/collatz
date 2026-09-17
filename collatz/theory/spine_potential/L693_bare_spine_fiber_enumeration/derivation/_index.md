@@ -660,12 +660,12 @@ by AST from the rigidity evidence, never retyped.
    an independent pass — the recorded reason the L693–L695 mint was
    carried) and the L693/L694 card-to-statement pairings per those
    rows' own roadmaps. Theorems 1–6 and the composition are adjudicated
-   on the docket of record (`evidence/verify/report.md` and
+   in the verification report of record (`evidence/verify/report.md` and
    `grading_record.md`: C1–C3 refutation-failed covering the
    reconstruction theorems and the composition; C4 adjudicated on
    Theorem 6's boundary — Theorem 6 proper, R1 and the S-dominance
    addendum survived; the unqualified consequence refuted and repaired
-   at the commissioning pen).
+   by the owner).
 2. Kernelization: Theorems 1, 2, 4 and the composition are finite-per-depth,
    elementary, and iff-shaped — natural kernel targets once claim ids are
    minted; the composition's kernel form would sit beside L684–L689 as the

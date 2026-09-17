@@ -115,5 +115,5 @@ transitivity proof
 to Z-scope; the negative-orbit statements and the
 explicit five-word set are not in the paper, and no
 independent-claim value is asserted here -- graduation, if ever
-warranted, is a grading decision for the owning front. The machine
+warranted, is a grading decision for the owning program. The machine
 legs live under evidence/ with the standard contract.

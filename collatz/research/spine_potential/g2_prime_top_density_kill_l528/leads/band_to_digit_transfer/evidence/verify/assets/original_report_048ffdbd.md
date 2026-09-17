@@ -2,7 +2,7 @@
 
 **Outcome: Disproved.**
 
-- **Verify vehicle:** the independent verification node
+- **Verify vehicle:** the independent fresh-context verifier
 - **Author branch under audit:** the author branch, frozen at the pinned commit
 - **Pinned commit:** `8ee55f1541b24c237907c71b685b8a01ad9d845a`
 - **Filing state:** all six lots filed.
@@ -14,8 +14,8 @@
   `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` at the docket pin,
   the same tree at judged row pin
   `bfee10d38d829b5326df0e757213070aea9bde8d`, and
-  the earlier verification node's report plus its `harness/lot1_l571/` tree
-  at that node's committed record `50226448`.
+  the earlier pooled verification's report plus its `harness/lot1_l571/` tree
+  at its committed record `50226448`.
 - **Frozen L302 pages/code read for lot 6:**
   `math/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`, `_proof.md`,
   `evidence/main.py`, `evidence/output/nu2_census.md`, and the repoint-only
@@ -27,47 +27,39 @@
 
 ## Independence
 
-- **Committed-clean / no merge:** PREPARE ran before any verifier artifact was
-  authored and found the branch committed-clean, with no `.git/MERGE_HEAD` and
-  no merge commit between the author branch and `HEAD`.  At filing, `git log
-  --merges` over that range still printed no commit; `git status --short` listed
-  only this node's report/harness/memory/plan artifacts and no `math/`, `wiki/`,
-  or `helm/` path.  The second filing recheck printed the same no-merge state
-  and again listed only node-seed artifacts.
-- **Merge-base:** PREPARE printed
+- **Committed-clean / no merge:** before any verifier artifact was authored the
+  branch was committed-clean, with no `.git/MERGE_HEAD` and no merge commit
+  between the author branch and `HEAD`.  At filing, `git log --merges` over
+  that range still printed no commit, and `git status --short` listed only the
+  verifier's own report and harness artifacts and no `math/`, `wiki/`, or
+  `helm/` path.  The second filing recheck printed the same no-merge state.
+- **Merge-base:** the initial merge-base was
   `8ee55f1541b24c237907c71b685b8a01ad9d845a`, equal to the pin.  The filing
   recheck printed `1ae4838ccfa078a325330a765e663cd1e7a69eb1`.  Cause probes
-  identify that commit as exactly this vehicle's seed-init commit; `HEAD` did
-  not move, and the parent acquired that commit through its outward merge of
-  the root branch.  No other verifier-branch commit entered the merge-base.
-  The pin/hash, subscription, and inbox checks below remained green, so the
-  standing pre-adjudication rule permits proceeding through this movement.
-  PREPARE and filing for lots 3–4 both printed the same re-based hash, with no
-  further movement.  Filing for lots 5–6 again printed that exact hash and no
-  merge commit.
+  identify that commit as exactly the verifier branch's own initial commit;
+  `HEAD` did not move, and the parent acquired that commit through its outward
+  merge of the root branch.  No other verifier-branch commit entered the
+  merge-base.  The pin, subscription, and inbox checks below remained green,
+  so the standing pre-adjudication rule permits proceeding through this
+  movement.  The rechecks for lots 3–4 and for lots 5–6 printed the same
+  re-based hash and no merge commit, with no further movement.
 - **Pin resolution:** `git cat-file -e
   8ee55f1541b24c237907c71b685b8a01ad9d845a^{commit}` printed `OK`; the second
   filing's `git cat-file -t` printed `commit`.
-- **Archive-only artifact:** PREPARE extracted `git archive
-  8ee55f1541b24c237907c71b685b8a01ad9d845a` under the node's
-  `tmp/pin_8ee55f15/`.  The extracted lead page and
+- **Archive-only artifact:** the subject was extracted with `git archive
+  8ee55f1541b24c237907c71b685b8a01ad9d845a` into the verifier's scratch.  The
+  extracted lead page and
   `git show 8ee55f1541b24c237907c71b685b8a01ad9d845a:<lead-page>` independently
   hashed to the same SHA-256.
   The second filing repeated the two-hash comparison with the same result.  No
   target working tree was read.  Lot 5 and Lot 6 were independently
-  re-extracted by bounded `git archive` commands; their complete SHA-256
-  manifest is `tmp/execute/frozen_sha256.txt`.
-- **Subscriptions:** two auto-wired parent subscriptions were removed in
-  PREPARE before any feed read.  Both first PLAN and filing-time
-  `fractal radio subs --json` printed `[]`; PREPARE, EXECUTE, and filing for
-  lots 3–4 again printed `[]`; the Lot-5/Lot-6 filing printed the empty
-  header once more.  No subscription was added.
-- **Inbox UUID log:** PREPARE, first EXECUTE check, and filing-time
-  `fractal radio messages --all --json` for the first filing each printed
-  `[]`; PREPARE, EXECUTE, and filing for the second filing again printed `[]`
-  (0 unread/0 total).  There are no UUIDs to log.  No inbox body, reply,
-  reaction, or feed was opened.  The final passive Lot-5/Lot-6 listing again
-  printed `[]`.
+  re-extracted by bounded `git archive` commands.
+- **Subscriptions:** two automatically configured parent subscriptions were
+  removed before any feed read.  The subscription table was empty at every
+  check from the first plan through each filing, and no subscription was
+  added.
+- **Inbox:** the inbox held no messages at any check through every filing;
+  no inbox body, reply, reaction, or feed was opened.
 - **Excluded material:** no author plan, memory, detached record, post-pin
   demand-law flank, or upstream working-tree artifact was read.
 
@@ -944,18 +936,18 @@ scope-language issue does not weaken the commissioned one-way result.
 
 This lot adjudicates the **adoption record**, not L571's mathematics.  The
 record says that the whole L571 statement frozen at
-`bfee10d38d829b5326df0e757213070aea9bde8d` survived the independent pool3
-vehicle's first, dependency-ordered lot.  It attributes a full
+`bfee10d38d829b5326df0e757213070aea9bde8d` survived the earlier pooled
+verification's first, dependency-ordered lot.  It attributes a full
 refutation-failed result to a three-leg harness: complete-period valuation
 census including the exact \(13/512\) anchor, word-first reverse construction
 with affine/label tests, and formal-polynomial Farkas cancellation with
 positive CRT slices.  It further says that this harness is structurally
-disjoint, that the commissioning review seat graded it, and that the warrant is
+disjoint, that the commissioning reviewer graded it, and that the warrant is
 limited to the statement's witnessed inventory without enlarging any reader,
 multiplier, density, or finite-window fence.
 
 The adopted card at the docket pin promotes the row prose/roadmap to tier 1,
-leaves the mathematical statement unchanged, and points to the pool3 report at
+leaves the mathematical statement unchanged, and points to that report at
 commit `50226448`.  Under the verifier charter, that adoption also owes a
 durable keeper leg in the claim's `evidence/verify/` home and an accurate
 description of which reproduction routes are structurally disjoint.
@@ -976,7 +968,7 @@ description of which reproduction routes are structurally disjoint.
 | Infinite-family uniformity from finite instances | Not triggered by the record; its verdict is expressly fenced to the quantified pinned statement. |
 | Consequence sentences as separate surfaces | **Triggered.**  The Tier-1 paragraph's consequence that a “structurally disjoint three-leg harness” warrants adoption is inaccurate as to Leg 1 and omits the required keeper-leg adoption. |
 | Sequence quantifier missing an inventory bound | Not triggered.  “Witnessed inventory” and the non-enlargement fence are explicit in both report and card. |
-| Reproducibility notes as claims | The three cited pool3 commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
+| Reproducibility notes as claims | The three cited earlier-report commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
 | Verdict words abbreviated | Not triggered.  The pool report and card spell the underlying result in full. |
 | Certified-bracket cap artifact | Not applicable.  No enclosure routine is used. |
 | Harness leg with no failing input | The substantive reverse, census, and Farkas legs can fail and print named mutations.  The defect is instead that one census leg shares the author's primitive and none of the relied-on legs was graduated into L571's legal keeper home. |
@@ -1000,7 +992,7 @@ prose, and roadmap state.  The adopted paragraph repeats the pool verdict's
 witnessed-inventory limitation and explicitly refuses to enlarge reader,
 multiplier, density, or finite-window scope.  This part survives.
 
-**2. Contract completeness of the underlying report.**  Pool3 Lot 1 has all
+**2. Contract completeness of the underlying report.**  Its Lot 1 has all
 six required headings, all sixteen checklist modes, a vehicle/freeze header,
 four isolation results, empty subscriptions and UUID log, three weakest-step
 derivations, an exhibited attack, the live L167 dependency check, a full
@@ -1012,10 +1004,10 @@ survives.
 keeper legs to graduate to the claim's `evidence/verify/` home at adoption.
 The adopted L571 tree has only `_index.md`, `_proof.md`,
 `evidence/_index.md`, and `evidence/main.py`; no keeper leg or adopted report
-exists there.  In addition, pool3 `predicate_census.py` and author
+exists there.  In addition, the earlier `predicate_census.py` and author
 `five_family_census_ok` both ascend through a complete power-of-two period,
 build the same five sets from the same divisibility predicates, intersect
-them, and count their union.  Pool3 Leg 1 broadens the grid, but it is not a
+them, and count their union.  That Leg 1 broadens the grid, but it is not a
 different enumeration direction or algorithmic primitive.  The reverse-word
 and formal-Farkas legs remain genuinely disjoint, so this finding does not
 re-adjudicate the mathematics; it refutes the record's unqualified
@@ -1035,16 +1027,16 @@ git ls-tree -r --name-only \
   math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 ```
 
-printed nothing.  The three pool3 legs are relied on by the card but remain
-only under a verifier seed path.  This violates the adoption duty in
+printed nothing.  The three earlier legs are relied on by the card but remain
+only under that verifier's runtime path.  This violates the adoption duty in
 `wiki/nodes/verify.md`; a pointer to commit `50226448` is not the mandated
 claim-local keeper adoption.
 
 Second, source comparison refuted the report's portrayal of the author as
-using only predicted-class construction.  Both the author and pool3 Leg 1 use
+using only predicted-class construction.  Both the author and that Leg 1 use
 `for x in range(period)`, the same CLIMB/DESC/JUMP/compound predicates,
 pairwise intersections, and exact union cardinality.  This is a shared bug
-class under the contract's definition.  Pool3 Legs 2 and 3 use different
+class under the contract's definition.  The earlier Legs 2 and 3 use different
 primitives and remain valuable.
 
 The foreign harness itself is reproducible:
@@ -1072,7 +1064,7 @@ id=L571 area=wall status=proved tier=1
 ```
 
 Neither carries a stale marker.  L167 is the sole mathematical premise of the
-judged L571 proof and is checked in the pool3 report; L571 is the row whose
+judged L571 proof and is checked in the earlier report; L571 is the row whose
 adoption record is under review, not an external premise.  L204, L249, and
 L560 occur only as refuted predecessor/comparison rows and supply nothing to
 this adoption.  Dependency check (e) therefore passes.  The fatal findings are

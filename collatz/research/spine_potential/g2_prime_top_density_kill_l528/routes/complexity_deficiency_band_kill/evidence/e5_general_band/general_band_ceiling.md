@@ -120,6 +120,6 @@ indices; `p(8,16,24,32)` = (9,26,50,85) / (9,26,56,91) / (9,26,63,116).
   threshold is the ceiling's artifact — but the chain does **not**
   close at `theta = 1/2` as proved and is not claimed.
 
-No fresh literature search has been run by any seat on this node; no
+No fresh literature search has been run for this route; no
 novelty is claimed for the ceiling's type (factor complexity of
 first-difference codings of `ceil(linear + slowly varying)` words).

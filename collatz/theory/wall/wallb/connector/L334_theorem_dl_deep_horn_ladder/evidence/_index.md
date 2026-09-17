@@ -38,5 +38,5 @@ docstring), and the tower-lift and counterexample protocols are documented
 in-file.
 
 `verify/` preserves, verbatim and runnable, the adversarial legs of the
-wall steward adjudication of this claim (see the claim's standing and the
+independent adjudication of this claim (see the claim's standing and the
 verify card).

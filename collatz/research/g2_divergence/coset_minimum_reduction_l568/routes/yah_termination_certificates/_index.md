@@ -190,13 +190,13 @@ before each computation (the FORMULATION files beside each leg).
 
 **Stage-(b) verification record (three legs, from an independent
 fresh-context verifier's cycle).** The quota-gap certificate
-leg (lot 2) and the door-bridge leg (lot 3): REFUTATION-FAILED —
+leg and the door-bridge leg: REFUTATION-FAILED —
 the exact inequality, both equivalences, and the conditional preload
 role survived independent exact recomputation and the consuming-site
 audit; the bridge is genuinely ONE-WAY and CONDITIONAL with its premise
 inventory disclosed (E′ not inverted) — survived-cycle marks, first
 independent cycle; neither verifies M2 nor strengthens the route beyond
-its tier-0 conditional wording. The encoding-lemma leg (lot 1):
+its tier-0 conditional wording. The encoding-lemma leg:
 REFUTED-AS-STATED on ARTIFACT FIDELITY ONLY — the 223-rule
 legal-boundary arithmetic and counter semantics SURVIVED the attacks;
 the three false evidence assertions at the audited pin were (i) the
@@ -220,11 +220,11 @@ the claimed regeneration commands REFUTED-AS-STATED -- only script
 names are on the page, and bare invocations fail at required
 arguments. The verifier's disjoint keeper harness is retained at
 `evidence/stage_b/verify_lots/` and re-runs clean from the filed
-location (lots 2–3: zero false leaves; lot 1: the false leaves are
-exactly the pin-state artifact defects, preserved as the refutation
-record), but it pins the pre-repair commit and none of its
-reproducibility findings gates its exit -- it verifies the old-pin
-mathematical core, never the later repairs.
+location (the quota-gap and door-bridge legs: zero false leaves; the
+encoding-lemma leg: the false leaves are exactly the pin-state artifact
+defects, preserved as the refutation record), but it pins the pre-repair
+commit and none of its reproducibility findings gates its exit -- it
+verifies the old-pin mathematical core, never the later repairs.
 
 **Open verification obligation — artifact provenance and reproducibility.**
 Independent verification is required for the following repairs, in dependency
@@ -247,11 +247,11 @@ commit and its reproducibility findings are informational only). The
 What remains before stage (c): the quantified macro-step encoding
 lemma at candidate-proof rung (`ENCODING_LEMMA_AUDIT.md`'s candidate
 proof of the prefix invariant and unique-carry lemma is still
-author-recorded — the lot-1 leg attacked the boundary arithmetic and
-artifacts, not that lemma); then translation of the 223-rule system
-into the certificate-search format with the five mutation teeth
-retained. No SAT or interpretation search has run — the stage-(c) gate
-stands.
+author-recorded — the encoding-lemma leg attacked the boundary
+arithmetic and artifacts, not that lemma); then translation of the
+223-rule system into the certificate-search format with the five
+mutation teeth retained. No SAT or interpretation search has run — the
+stage-(c) gate stands.
 
 **Fence-legality.** The repunit brick is evaded by full-string state
 (no fixed-modulus closed dynamics); no equidistribution step

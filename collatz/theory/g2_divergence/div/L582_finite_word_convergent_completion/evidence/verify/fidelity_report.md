@@ -21,7 +21,7 @@ correspondence half of L582's tier-2 gate. It does not audit the Lean proofs,
 re-prove L582, or move the ledger tier.
 
 **Vehicle:** an isolated fresh-context non-author statement-fidelity
-steward.
+reviewer.
 
 **Freeze:** the author branch at freeze; pinned commit
 `5b452fa9fb5e61463189df82519fdd0ab2ec0603`.

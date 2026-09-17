@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -172,8 +172,8 @@ Lemmas S/T/T-prime, Theorem W) is schedule-general on unit-gap
 words with all depths >= 2. On the ceil-3d/2 ray the tail factor
 2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into
 confinement to a shrinking 2-power window: near-integrality in the
-survivor's own Mahler-3/2 register. One effective external
-statement would settle g2p's effective-avoidance question and this
+survivor's own Mahler-3/2 register. One effective external statement
+would settle the L528 program's effective-avoidance question and this
 ray together. Tier 0; 20-block exact driver green.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/guarded_three_lift_system/_index|guarded_three_lift_system/]]: A finite pass-density lower operator for guarded reverse Collatz

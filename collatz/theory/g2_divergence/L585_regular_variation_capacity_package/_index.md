@@ -109,7 +109,7 @@ identity:
 python collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/main.py
 ```
 
-The independent verifier's structurally disjoint lot-2 checker is preserved
+The independent verifier's structurally disjoint checker is preserved
 under `evidence/verify/`.  Its verification record is held on
 `verification_record.md`; any assertion above tier 0 is the commissioning
 parent's act, not this filing's.

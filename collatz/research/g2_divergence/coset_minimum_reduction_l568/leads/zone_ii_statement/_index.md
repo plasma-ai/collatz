@@ -44,7 +44,7 @@ probe surfaces were refuted-as-stated on evidence gating (exits not bound
 to the printed verdicts) and are repaired in the present tree — the grading
 record with per-component verdicts, the quoted exhibit, and both graders is
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/grading_record|evidence/verify/grading_record]]
-(root countersign pending; no tier asserted).
+(pending acceptance; no tier asserted).
 
 **Coordinate and dlog-anchor lattice.**  Use the pinned transport spine,
 indexed from 0:

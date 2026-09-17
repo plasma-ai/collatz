@@ -178,8 +178,8 @@ above.
 3. The doubly-exponentially-lingering churn/count gap — the lingering
    face's residual survival channel inside R even after the CZ import.
 4. Reload-frequency pricing / single-branch exit as separate horn-local
-   statements (owners g2p / g1) — open regardless of link 5's unification;
-   the unification only removes the duplication.
+   statements (owners: the L528 and L527 programs) — open regardless of
+   link 5's unification; the unification only removes the duplication.
 
 ## The G1 leg, read from L527's side
 
@@ -194,9 +194,9 @@ reading: the G1 leg — links 1–5 as they bear on L527; the G2' bookkeeping
    until the seam repairs and a verify pass moves the row, the chart's
    link 2 INFORMS navigation and supports nothing — consistent with the
    panel's own tier honesty, made explicit here.
-2. **Link 3's mint (owner: g1) is acknowledged as this front's debt** —
-   the trichotomy/discharge mint remains to be made; it rides this
-   front's roadmap, not silently.
+2. **Link 3's mint (owner: the L527 program) is acknowledged as this
+   program's debt** — the trichotomy/discharge mint remains to be made; it
+   rides this program's roadmap, not silently.
 3. **The toll landing supplies link 5's G1 face its first concrete
    payer:** the depth-event cap (`k_N ≡ −q_N 3^{−O_N} (mod 2^Λ)` against
    digit supply, `+1` spent as deposit positivity) is exactly the

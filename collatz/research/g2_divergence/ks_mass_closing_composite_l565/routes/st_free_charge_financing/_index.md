@@ -306,9 +306,9 @@ exit side cannot. So pose instead:
 > `j^{-4}` fraction of the `2^{j-1}` exits.
 
 (D)'s saturation cannot bite here: nothing is counted per word. Measured
-(`evidence/census_horizon/exit_side_survival.py`, deterministic seeds, tail fit
-with the transient dropped), the confined-excursion survival decays
-**geometrically**:
+(`collatz/theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/census_horizon/exit_side_survival.py`,
+deterministic seeds, tail fit with the transient dropped), the
+confined-excursion survival decays **geometrically**:
 
 | `j` | `K` | dip floor | samples | fitted range | cost/step | L341(v)'s constant |
 |---:|---:|---:|---:|---:|---:|---:|

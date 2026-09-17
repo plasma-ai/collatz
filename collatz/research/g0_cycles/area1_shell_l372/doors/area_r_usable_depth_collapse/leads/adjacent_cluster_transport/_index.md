@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T13:12:38Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: Evidence for the adjacent-cluster transport lead -- new_adjacent_cluster.py derives the cluster coalescence identity and runs the per-site exact certificate at j = 7,8; new_cluster_envelope.py closes j = 7..13 by widened T/H envelopes; the two logs are their captured transcripts (re-run to regenerate).
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/evidence/_index|evidence/]]: Evidence for the adjacent-cluster transport lead -- new_adjacent_cluster.py derives the cluster coalescence identity and runs the per-site exact certificate at j = 7,8; new_cluster_envelope.py closes j = 7..13 by widened T/H envelopes; both print their transcripts and no log is retained.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record|verification_record]]: Non-author adversarial disposition for this lead's re-scoped page
 (frozen pin 5204a79c) — refuted-as-stated on page

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:22:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence
@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/main.py|main.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/_index|verify/]]: Verification record and preserved keeper leg for the pinch
-route's fresh-context steward cycle: verdict refuted-as-stated
+route's fresh-context verification cycle: verdict refuted-as-stated
 at the frozen pin on the c-uniform O_c(N) ramp count (exact de
 Bruijn counterexample family), the rotation-language equality,
 and the exact-arithmetic evidence descriptor — with the repaired

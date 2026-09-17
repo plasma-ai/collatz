@@ -212,7 +212,7 @@ tiers read live; the map asserts navigation, never standing):
    frontier pinned to the m = 92 corner cell with its window and
    closing price -- the same pinning stack the map of record consumes;
    every conditional carried verbatim, none discharged here.
-4. GAP -- mint the order carrier (owner: the g0_cycles front). The
+4. GAP -- mint the order carrier (owner: the L526 program). The
    designed lead: one claim carrying the master form, the norm identity
    N(3 - 2 alpha^L) = 3^K - 2^A, the demand equivalence, the
    witness/sign law, and corner principality. It delivers the demand as

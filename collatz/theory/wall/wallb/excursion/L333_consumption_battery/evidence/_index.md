@@ -51,6 +51,6 @@ bytes: full ~2 s, --quick ~2 s (quick trims the P2 sweep to
 v_0 <= 501 and N1 to k <= 10; every verdict leg and every witness
 leg is kept). 26 checks, both modes exit 0.
 
-`verify/` preserves, verbatim and runnable, the adversarial legs of the wall
-steward adjudication of this claim (see the claim's standing and the verify
-card).
+`verify/` preserves, verbatim and runnable, the adversarial legs of the
+independent adjudication of this claim (see the claim's standing and the
+verify card).

@@ -67,7 +67,7 @@ stack is the pinning stack — and diverge at every gap.
    functional, and the closed strip below the threshold — the census's
    cheapest stratum is already dead and its accounting discipline exists.
 6. **GAP r1 — descent word-faithfulness at the corner window (owner: the
-   G0 front; the natural home of its resolution is the full-window
+   L526 program; the natural home of its resolution is the full-window
    program that L369's door structure names).** What must exist: for
    every odd x in the explicit corner window and every
    1 <= j < 137528045312 (the Cor-29 convergent denominator), word
@@ -101,7 +101,7 @@ stack is the pinning stack — and diverge at every gap.
    the j = 123 sentence to the proved chain/realizability-cap family.
    This map retains r1 as open; provisional use of the candidate frame
    inherits those qualifications.
-7. **GAP r2 — the certified class-level computation (owner: the front
+7. **GAP r2 — the certified class-level computation (owner: the program
    that assesses g1's closing computations).** The class-level
    instrument now exists at candidate: the corner-prefix budget exclusion
    ([[theory/g0_cycles/L619_corner_prefix_budget_exclusion/_index|L619]],

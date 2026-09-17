@@ -202,7 +202,7 @@ The author's exact full evidence was also rerun from pinned bytes:
 
 ```sh
 python3 <fresh-pin>/math/wall/foundations/L586_recorded_transport_pair_form/evidence/main.py \
-  --output-dir <node-scratch>/author_evidence_out
+  --output-dir <scratch>/author_evidence_out
 ```
 
 Its printed results were `cyclic_pair_form: PASS (exit 0)`,

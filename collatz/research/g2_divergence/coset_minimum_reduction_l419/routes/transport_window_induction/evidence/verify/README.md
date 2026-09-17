@@ -56,7 +56,7 @@ Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
-## Wave 5 / FIFTH frozen verdict
+## FIFTH frozen verdict at pin 078a0492
 
 At frozen commit `078a0492eb6911dc3263b4f392ff34aa1f0e526e`, the independent
 candidate verdict was **refutation-failed**. Backwards generation of each

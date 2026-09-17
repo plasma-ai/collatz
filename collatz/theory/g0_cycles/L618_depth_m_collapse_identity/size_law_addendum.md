@@ -33,7 +33,7 @@ exceptions), the exception lists gate the exit code, the manifest
 lists exactly the committed files, the default reproduces the
 committed artifact, and the arithmetic backend version rides the
 receipt. The non-author
-audit of the repaired page has run (pool 8, lot 5 -- see
+audit of the repaired page has run (see
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]])
 and returned refuted-as-stated, the size law and all 135 exact rows
 surviving by name; the open act before any tier motion is executing
@@ -42,8 +42,8 @@ remove) the F-cap configuration inventory, derive the matching
 expansion locally or wait for an admissible L618 grade in place of the
 L618(ii) consumption, canonicalize the receipt by excluding timing or
 stating an exact tested normalization, and replace the displayed
-`O(3)` with a proved hard error or an honest `O(1)` -- then re-entry
-on the pooled channel.
+`O(3)` with a proved hard error or an honest `O(1)` -- then a further
+independent verification.
 
 The size law for the normalized depth-m cofactor `K_{r,j}` of
 [[theory/g0_cycles/L618_depth_m_collapse_identity/_index|L618]] (proved, tier 0
@@ -52,7 +52,7 @@ where the derivations overlap. The normalization of record is the
 **T-form** (strip the unit prefactor `2^{b_r}` mod `D_j`), with the
 F-cap/two-column ledger form recorded beside it as the equivalent
 ledger-optimum dual and the conversion stated -- both on this one page,
-per the owning front's normalization ruling. Tier-0 throughout: this
+per the normalization ruling of record. Tier-0 throughout: this
 addendum informs the dossier, never supports it; nothing here carries a
 tier the tree cannot warrant.
 

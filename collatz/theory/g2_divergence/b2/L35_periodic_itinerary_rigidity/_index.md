@@ -138,8 +138,8 @@ design. The claim holds at tier 1: an independent fresh-context
 refutation campaign -- the filed (i)/(ii)/(iii) audited as a faithful
 expansion of the row of record (the satisfiability phrasing MORE
 careful than the row's compression; the historic dependency repair
-carried in depends_on), all four proof steps re-derived as hostile
-referee (the block composition F(x) = (3^a x + R)/2^p with integer R
+carried in depends_on), all four proof steps re-derived as a hostile
+reviewer (the block composition F(x) = (3^a x + R)/2^p with integer R
 and denominator exactly 2^p; the contraction case's limsup bound plus
 bounded-integer-orbit pigeonhole; the rigidity case's 2-adic kill --
 D = 3^a - 2^p odd, the orbit forced onto c = -R/D which is then a

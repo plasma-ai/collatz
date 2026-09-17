@@ -82,8 +82,8 @@ chain mechanism.
 
 Research records ideas and approaches in the form that suits them. A note
 can pose a question, compare methods, preserve an experiment, explain a dead
-end, or identify missing mathematics. No campaign lifecycle or fixed template
-is required.
+end, or identify missing mathematics. No lifecycle or fixed template is
+required.
 
 The [[research/frontiers|research frontiers]] collect the main open directions.
 The [[research/verification_obligations|verification obligations]] distinguish

@@ -32,12 +32,13 @@ checks; no float in any assertion; horizons fixed and printed):
       max 35; EJS-type control family
 - [G] T_pf functional equation + doubling expansion (mod 2^420); truncation
       height table (deficit -> -infinity); v2(E(alpha^k)) = 1+21k spot-check
-- [H] the TM-square kill re-derivation (CONVERGE section 5 spot-check)
+- [H] the TM-square kill re-derivation (section 5 spot-check)
 
 Run:  python3 resolve_battery.py report.txt
 Output committed beside it: resolve_battery_report.txt (deterministic).
 
 The attack drivers (thue_morse_nsp_driver.py, independent_audit.py) and the
 convergence battery (converge_independent_check.py) belong to the same
-filing; all three were re-run from byte-identical copies (SHA-256
-verified) and reproduced their recorded outputs byte-for-byte.
+filing; each is deterministic, writes its report to the path given as its
+one positional argument (pass a scratch path), and fails by assertion, so
+re-run it and require exit 0. No report is retained.

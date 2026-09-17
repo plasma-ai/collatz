@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_f/README|README]]: The steward's lot-(f) harness note, adopted: the complete symbolic
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_f/README|README]]: The verifier's lot-(f) harness note, adopted: the complete symbolic
 quotient-table replacement for the author's forward sweeps, the T1
 ledger check on every all-odd word in bound with its charge-two
 control, and the two fixed-origin states that disprove the exact
@@ -26,7 +26,7 @@ successor-capital consequence.
 
 ***
 
-The original attack behind the route's pool8 counterexample to exact
+The original attack behind the route's counterexample to exact
 successor capital (the route's own driver `evidence/util/pool8_counterexample_check.py`
 re-implements the pair). T1's exact ledger and T3's parity decision boundary
 survived; the exact-successor-capital increment did not.

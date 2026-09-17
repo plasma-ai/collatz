@@ -213,7 +213,7 @@ statement shells; no tier rides any of them.
    prices is untouched, and closing the G4 formulation gap means pinning the
    height-to-tube map and root ensemble on
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]'s residue tubes, not
-   only \(\Theta\).  Second instrument fence, from the owning front's
+   only \(\Theta\).  Second instrument fence, from the owning program's
    convergence pass on its door candidates: **no linear corridor** — any
    DIV-face instrument whose trigger needs an \(x_N - \kappa N\)-type linear
    residual allowance is pre-killed by
@@ -301,8 +301,8 @@ statement shells; no tier rides any of them.
    rung, all but finitely many rungs with summable slack, or one sufficiently
    deep rung with orbit-uniform constants; its RIDER prevents spending the
    apparent margin before that quantifier and the conductor weld are proved.
-   RE-ASSESSED against the owning front's refutation certificates (its
-   forced-window reduction route, walled on the front's board with exact
+   RE-ASSESSED against the owning program's refutation certificates (its
+   forced-window reduction route, walled on that program's board with exact
    certificates): the residual read as "a lower bound on a windowed
    \(\langle2\rangle\)-coset minimum" is refuted over both forced-window
    families as specified — L557's \(3^q\) decider is dead outright (at
@@ -320,7 +320,7 @@ statement shells; no tier rides any of them.
 10. **GAP, NARROWED -- the face freeze exists at tier 0; what remains is
     the choice of face reading and the lanes' scope debts (owner:
     [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|the open L528
-    shell]], the choice and its prosecution the g2p front's).**  The first
+    shell]], the choice and its prosecution the L528 program's).**  The first
     construction this entry demanded is done: the
     [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form
     route]] freezes the two face predicates on the *global* L393
@@ -336,7 +336,7 @@ statement shells; no tier rides any of them.
     the literal same-checkpoint reading of the area chapter's phrase is
     obstructed (\(\neg\)ACT \(\not\Rightarrow\) NT -- grammar countermodel),
     so reading the recorded working advice as the global freeze is a
-    definitional choice the owning front must make explicitly; and the lanes
+    definitional choice the owning program must make explicitly; and the lanes
     stand asymmetrically to their faces -- L396/L566 target exactly FaceCARRY
     while L393/L565 target the strictly larger \(\{Div\wedge CT\}\), so the
     H2 conjunct is unspent on the DIV face (the route's second posed
@@ -481,14 +481,14 @@ for entry 9, not a lower bound.  Keeping these rows visible but outside the
 ordered implication prevents a local theorem from masquerading as a horn
 kill.
 
-## Literature flags for the owning fronts
+## Literature flags for the owning programs
 
-No external theorem is imported by this draft.  Before a front claims novelty
+No external theorem is imported by this draft.  Before a program claims novelty
 or fixes a final statement, entry 3 is flagged for a primary-source check
 against the classical parity-vector/\(2\)-adic conjugacy and stopping-time
 literature; the KS-mass program retained under entry 6 is flagged for a
 source-level scope check on every Lemma-ST/corridor estimate L565 inherited;
 and entry 9 is flagged for primary results on least representatives of
 multiplicative subgroup cosets and effective S-unit equations at varying
-composite conductors.  These are survey obligations for the owning fronts,
+composite conductors.  These are survey obligations for the owning programs,
 not support for any link here.

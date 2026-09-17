@@ -32,7 +32,7 @@ reproducer.
 
 ## Verdict of record (graded accepted)
 
-An isolated fresh-context verify steward audited the frozen pd-horizon
+An isolated fresh-context verifier audited the frozen pd-horizon
 package at commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated** on two surfaces; the grade was accepted, and both
 flags were repaired on the live route page and evidence:
@@ -61,6 +61,6 @@ procedure, the finite word-window consequence, the Z2-FALSE fence
 identity — warrant the decision law), and the exact-integer
 kernel-composability calculation.
 
-The keeper legs beside this record are the steward's instruments,
+The keeper legs beside this record are the verifier's instruments,
 adopted unchanged; `README` carries the rerun commands and the named
 failing inputs.

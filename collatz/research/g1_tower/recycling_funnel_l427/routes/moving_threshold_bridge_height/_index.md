@@ -311,7 +311,7 @@ astronomical on all sampled windows.  The driver instead checks its
 specialization algebra and the exact bridge/floor/cap legs, and labels
 the small fake-constant harness only as a mutation control.
 
-## Composed at the exit (the owning front's fragment note)
+## Composed at the exit (the owning area's fragment note)
 
 Composed against the exit census and the divergent-side exit supply on
 the rank-1 door

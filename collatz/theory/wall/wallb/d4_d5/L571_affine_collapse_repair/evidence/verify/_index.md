@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
-updated: 2026-09-17T05:19:32Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/_index|..]]
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the pooled verify steward's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README|README]]: The three keeper legs of the pooled fresh-context verification's harness carrying L571's refutation-failed pass — exact-arithmetic, pin-bound, author-independent — with the run commands, GREEN sentinels, and each leg's route relation to the author evidence stated exactly.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
 
@@ -52,32 +52,47 @@ shares the author's complete-period predicate-scan primitive — the
 route relation is stated leg by leg, never as a blanket disjointness
 claim.
 
+**Pin binding of the legs.** Each leg's `bind_frozen_artifact` resolves
+its audited page at the pin (`git rev-parse <pin>:<path>`) and prints the
+object it resolved to. As filed, each leg also compared that object id
+with a constant written into the leg and refused to run on a mismatch;
+under convention 9 no program refuses to run because another page's hash
+changed, so the comparison and its constant are removed from all three
+legs (`farkas_survival.py`, `predicate_census.py`,
+`reverse_word_affine.py`). The pin resolution, the printed line and every
+mathematical check are unchanged; all three legs rerun green (exit 0)
+after the edit.
+
 **Preserved original report.** `assets/original_report_50226448.md` is the
-whole four-lot report of the independent verification node, recovered from
-commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was
-the node's tracked runtime record `REPORT.md`, blob
-`3f241806047c4acf76091f2ed453be671f1282ee`. Commit
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the runtime
-records from the tree; the report never had a home in the corpus proper
-(theory, research, library), which is why it is filed here. The original is
-1291 lines and is read from the repository history with
-`git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`. The readable copy
-differs from it by three mechanical substitutions and on no other line. The
-verification node's name is written `<verify-node>`, the placeholder the
-corpus's other adopted pooled reports use for the verify vehicle, in the
-header's vehicle and branch lines and as the prefix of every `harness/…` and
-`tmp/…` path in the Independence and Harness index sections (19 lines, 30
-occurrences), so that the copy names no node and no runtime path. The author
-branch's name is written `<author-branch>` in the two Independence facts that
-record the merge log and the merge-base against it (lines 63 and 68). In the
-four dependency-check ledger reads (lines 474, 729, 983 and 1241) the author
-branch's name is resolved to the commit the branch stood at when the lots were
-filed, `409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the Independence
-section records as the parent's most recent advance, so that each command
-replays from the repository history and prints the same rows. Substituting the
-names back at the lines listed restores the original byte for byte; the
-original bytes are those of blob `3f241806047c4acf76091f2ed453be671f1282ee`.
-The copy was filed as `assets/verify_g2p_pool3_REPORT_50226448.md`. Lot 1
+whole four-lot report of the independent verifier, recovered from commit
+`50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was the
+verification vehicle's tracked `REPORT.md`, read with
+`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`.
+Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the
+runtime records from the tree; the report never had a home in the corpus
+proper (theory, research, library), which is why it is filed here. The
+original is 1291 lines. The readable copy differs from it in mechanical
+ways only. The verification vehicle's name is written `<verify-node>`, the
+placeholder the corpus's other adopted pooled reports use for the verify
+vehicle, in the header's vehicle and branch lines and as the prefix of
+every `harness/…` and `tmp/…` path in the Independence and Harness index
+sections (19 lines, 30 occurrences), so that the copy names no vehicle and
+no runtime path. The author branch's name is written `<author-branch>` in
+the two Independence facts that record the merge log and the merge-base
+against it (original lines 63 and 68). In the four dependency-check ledger
+reads (original lines 474, 729, 983 and 1241) the author branch's name is
+resolved to the commit the branch stood at when the lots were filed,
+`409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the Independence section
+records as the parent's most recent advance, so that each command replays
+from the repository history and prints the same rows. The Independence
+section's two communications paragraphs (original lines 111–118) are
+reduced to their facts — the subscription table empty at every check, no
+message received, nothing opened — without the original's messaging
+command names, counts and step names, and its isolation facts 1 and 2 and
+the template note (original lines 56–60, 66–67 and 104–107) are written
+without step names or vehicle-local wording. Every lot section, the
+Harness index with its rerun commands and printed results, and the subject
+revision, paths, scope, dates and verdict are the report as written. Lot 1
 (L571) is extracted on
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 retained lot-1 report page beside this index]] (one wrapped line rejoined and

@@ -13,7 +13,7 @@ updated: 2026-07-30T19:16:11Z
 Original lead: **E2 re-materialization**.
 
 Probe exactly the plan's recipe.  Locate, in the repository history starting
-at commit `15a0cc73`, the archived RESOLVE package source script.  Preserve
+at commit `15a0cc73`, the archived package source script.  Preserve
 the source bytes.  Repair only W4: its loop must test the L581 altitude at
 the pre-step `A(j)` and must not multiply the odd-step numerator by 3 before
 that test.  Run a self-contained deterministic materialization to horizon

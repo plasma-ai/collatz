@@ -11,7 +11,7 @@ desc: >-
   archimedean/moment leg is untouched.
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument
@@ -24,8 +24,10 @@ the prefix-code/Hamming-tail obstruction memo survives an
 independent four-leg adversarial audit. The LTE-only
 reconstruction and the literal (-1)^v twist are refuted exactly.
 The fixed-weight lemma and weight-divergence factorization isolate
-the exact repair fork. main.py reproduces all five recorded
-verdicts in a temp copy.
+the exact repair fork. main.py regenerates all five verdicts in a
+temp copy and checks each against its expected fields; the retained
+records are prefix_dp_verdict.json, q1_verdict.json and
+global_verdict.json.
 
 ***
 

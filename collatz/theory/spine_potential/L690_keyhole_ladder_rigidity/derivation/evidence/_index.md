@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:58:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence
@@ -20,8 +20,6 @@ updated: 2026-09-05T00:54:50Z
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/main.py|main.py]]: ...
 
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/mutation_audit.py|mutation_audit.py]]: ...
-
-[[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/mutation_results.json|mutation_results.json]]: ...
 
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/question3_impossibility.py|question3_impossibility.py]]: ...
 
@@ -69,6 +67,11 @@ Exact rerun:
 ```sh
 python3 evidence/main.py
 ```
+
+`mutation_audit.py` is the planted-mutation audit, which must fail closed. It
+writes its report to the path given by `--output` (pass a scratch path; the
+default lands beside the script); the claim's `evidence/main.py` runs it with
+a scratch path, and no report is retained here.
 
 `question3_impossibility.py` is the standalone output-taking certificate for
 the universal \(0,1\) collision: the same 189-rung sweep and pinned-ladder

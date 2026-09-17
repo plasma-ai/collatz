@@ -130,8 +130,8 @@ realizers evidences clause 3 (falsification value only).
 A four-clause sweep (whole-ladder scope; object-not-id; the standing
 coordinate substitutions; both clocks) of the sampled object and the
 duality against the published literature, sources fetched and hashed,
-both parts of Lagarias's annotated bibliography (arXiv collatz/0309224,
-collatz/0608208) grepped in full text:
+both parts of Lagarias's annotated bibliography (arXiv:math/0309224,
+arXiv:math/0608208) grepped in full text:
 
 - The sampled coset-minimum stream itself (least representatives of
   `±3^{-j}` cosets mod `2^K`, `j` varying; windowed minima): not found

@@ -298,7 +298,8 @@ the residual.
   above rather than being assumed here. The
   [[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|L620
   verification record distinguishes the surviving fragments from the
-  unaudited repaired whole statement]].
+  repaired whole statement, which two examiner reports have read without
+  an accepted grade]].
 - **Context only.** L719's position guard corroborates H3 on this finite
   domain. The direct size bound supplies the threshold and finite t range.
 - **Remaining scope.** The depth-three event has a complete author-recorded

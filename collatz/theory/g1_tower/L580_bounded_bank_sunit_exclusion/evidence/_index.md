@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence
@@ -18,8 +18,6 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|..]]
 
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/main.py|main.py]]: ...
-
-[[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/results.json|results.json]]: ...
 
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/evidence/verify/_index|verify/]]: The keeper harness of the independent verification wave whose
 adversarial pass adjudicated the pre-repair statement
@@ -35,3 +33,7 @@ main.py re-derives every finitely-checkable leg with exact integers,
 while verify/ holds the independent harness whose pass adjudicated
 the pre-repair statement refuted-as-stated on the missing frozen
 Evertse-1984 carrier — findings the repaired card consumed.
+
+No run record is retained beside the driver: `python3 main.py` writes
+its result summary to `output/results.json` (a positional output path
+overrides that destination), and the run is the evidence.

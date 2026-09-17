@@ -234,19 +234,19 @@ this witness is open (the lead below).
 
 Proved, tier 0 — author-recorded; one within-chain adversarial walk and two
 independent within-chain implementations of the checks (raw-replay spine and
-inverse-cylinder spine); a steward-filed, UNGRADED fresh-context verdict
-stands at
+inverse-cylinder spine); an UNGRADED fresh-context verdict filed by an
+independent reviewer stands at
 [[theory/g1_tower/L614_supply_side_positional_saturation/verification_record|verification_record]]
 — refuted-as-stated on the corollary 2-adic-transfer, evidence-gating, and
 dependency-contract surfaces, clauses (a)-(e) surviving whole — no graded
-independent pass, and the corollaries' statement repair is owed at the
-owner's pen. No novelty is claimed: L600/L601 already
+independent pass, and the corollaries' statement repair falls to the
+owner. No novelty is claimed: L600/L601 already
 name the obstruction class and its integrality address, the variant ray is
 L34's verbatim, the finite-prefix realization fact is L600 THEOREM 2's, and
 the strategy — a 2-adic word satisfying every necessary condition, so that
 only integrality is missing — is the classical Z_2 shift obstruction the
-Bernstein–Lagarias conjugacy already carries. The fleet-wide prior-art
-sweep (Steiner / Simons–de Weger docket) remains owed.
+Bernstein–Lagarias conjugacy already carries. The prior-art
+sweep (Steiner / Simons–de Weger) remains owed.
 
 ## Known consumers
 

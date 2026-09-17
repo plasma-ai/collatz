@@ -16,7 +16,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e/README|README]]: The steward's lot-(e) harness note, adopted: the structurally
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/lot_e/README|README]]: The verifier's lot-(e) harness note, adopted: the structurally
 disjoint reverse transfer attack behind the route's 6,152-row
 survival statement, its disjointness argument, and the two concrete
 failing inputs (the left-shifted window and the x-1 sign flip).

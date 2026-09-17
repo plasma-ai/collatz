@@ -119,7 +119,8 @@ class is killed on the l = 1 arm, floor-guarded avoidance is dead at
 every scale (the family), and the open l = 1 classes are m <= -5 and
 m > 0.
 
-POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7 refuted old L645's all-epoch
+FRAGMENT-SURVIVAL NOTE. A pooled fresh-context verification refuted
+old L645's all-epoch
 recurrence, but independently reconstructed L646's spine, window
 and family clauses. S3 consumes only repaired L645's positive-drift
 agreed-prefix envelope, which remains valid through the first
@@ -161,9 +162,8 @@ python3 collatz/theory/wall/wallb/d2_d3/L646_spine_window_family/evidence/main.p
   the closed firing lemma recorded; both machine legs green.
 - [x] Consequences folded into the margin_events door's frontier
   prose.
-- [ ] VERIFY DEBT: fresh-context adversarial verification owed —
-  this claim enters the node's verify docket; tier 0 until that
-  pass lands.
+- [ ] VERIFY DEBT: fresh-context adversarial verification owed;
+  tier 0 until that pass lands.
 
 **Next:**
 

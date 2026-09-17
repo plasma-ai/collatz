@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T02:39:47Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/evidence
@@ -24,8 +24,6 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/evidence/strip_complexity_quadratic.py|strip_complexity_quadratic.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/evidence/strip_gap_probe.py|strip_gap_probe.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/evidence/strip_gap_results.json|strip_gap_results.json]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/evidence/wf_skeleton_probe.py|wf_skeleton_probe.py]]: ...
 

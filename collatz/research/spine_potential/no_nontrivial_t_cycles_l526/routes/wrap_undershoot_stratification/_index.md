@@ -114,8 +114,8 @@ diversity only.
    floor), with the corner window's recorded m = 92 sharpening
    carried as tier-0 context (door page authoritative). The link
    delivers: only m >= 92 strata remain for the bulk instrument.
-4. GAP — the grouped-form identity as a minted claim (owner: the g0
-   front; ids from its block). What must exist: the per-rotation
+4. GAP — the grouped-form identity as a minted claim (owner: the L526
+   program; ids from its block). What must exist: the per-rotation
    grouped-form identity and the undershoot kill test stated and
    proved as a ledger row (the toy censuses above are its evidence
    base). What it delivers: the stratifier becomes citable carrier
@@ -123,7 +123,7 @@ diversity only.
    harness's identity check into a claim-shaped statement at one toy
    cell.
 5. GAP — the bulk instrument on the no-undershoot stratum at m >= 92
-   (owner: the g0 front). What must exist: an exact instrument
+   (owner: the L526 program). What must exist: an exact instrument
    consuming the exceedance pattern plus the closure congruence to
    empty the stratum the classifier cannot. What it delivers against
    the target: with links 1-4 held, the corner's remaining m >= 92
@@ -179,5 +179,5 @@ eta ~ 2^-72.7). Both preserved 184-block counting-admissible witness
 profiles (the corner_window door's carry_collapse witness data) inhabit
 it: 368/368 rotations survive, per-rotation exceedance counts 4..180.
 Checker: `evidence/m3_corner_pin/walk_record_witness_test.py`. The bulk
-instrument's enemy stratum is thereby named; the pose stays with the g0
-front.
+instrument's enemy stratum is thereby named; the pose stays with the
+L526 program.

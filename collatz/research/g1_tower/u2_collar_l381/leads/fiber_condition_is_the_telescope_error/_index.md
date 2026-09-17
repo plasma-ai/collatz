@@ -104,7 +104,7 @@ route]].
 The surviving corners are exactly: (1) the `u = 1` diagonal, where L376
 fires for free; (2) windows with `X ≤ 41.2·ℓ²`, i.e. values polynomially
 small in the window length — where the finite/structural schedules live,
-including the rank-1 door's `g ≡ 1` sanity schedule. A crew aimed at the
+including the rank-1 door's `g ≡ 1` sanity schedule. An attack aimed at the
 fiber face must be aimed at (1) and (2), never at the general witness
 stream. On the H1 witness stream specifically, the companion lead
 [[research/g1_tower/u2_collar_l381/leads/witness_stream_eventually_on_fiber/_index|witness_stream_eventually_on_fiber]]

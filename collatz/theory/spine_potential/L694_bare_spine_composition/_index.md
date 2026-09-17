@@ -92,7 +92,7 @@ The keyhole program's Phase-2 shape at full width: the conjecture itself,
 and each of L315's four shells, rendered as reading-quantified
 iff-components on an explicit spine whose hypotheses are all discharged.
 The conditionality is exactly the named tier-0 rows — when the
-L601/L684-L689 fidelity class and L690's core countersign, this row's
+L601/L684-L689 fidelity class and L690's core audit land, this row's
 condition empties without any edit here.
 
 ## Proof
@@ -105,8 +105,8 @@ substitution through the parity-vector bijection into L684-L689's
 kernel-pinned iff declarations; the L(6) construction discharges
 cofinality, admissibility, (LC), spread and the first-rung caps by band
 selection and Dirichlet-class arguments only (CV1-clean; no effective
-input).  The content survived the verify_compositions steward's
-independent hostile cycle; the steward's C3 (e)-ruling — the in-statement
+input).  The content survived the compositions package's
+independent hostile cycle; the reviewer's C3 (e)-ruling — the in-statement
 conditionality is exactly right, not the definitional-material exception —
 is graded on the shared derivation package's verify surface and is carried here
 verbatim.
@@ -133,14 +133,14 @@ with the composed-predicate legs) in place, bare python3.
 ## Current standing
 
 Proved (conditional as stated), tier 0 — author-recorded.  Clause content
-survived one independent hostile steward cycle (verify_compositions; C4's
-overreach in the shared derivation was repaired at the commissioning pen and is
+survived one independent hostile verification cycle (C4's overreach in the
+shared derivation was repaired by the author and is
 excluded from this row's statement); this card/statement pairing is newly
 minted and has not itself been audited.
 
 ## Roadmap
 
-- [x] Exact conditional statement; L(6) realizability; steward cycle over
+- [x] Exact conditional statement; L(6) realizability; independent cycle over
   the source clauses; (e)-dependency grading.
 - [ ] Fresh-context adversarial audit of this card's statement pairing.
 - [ ] Discharge the condition: L601's whole-statement fidelity obligation
@@ -151,7 +151,7 @@ minted and has not itself been audited.
 
 **Next:**
 
-1. A verify steward adversarially audits the card-to-derivation correspondence
-   (natural docket: beside the shared package's repaired Theorem 6 sentence
-   and L693's pairing).
+1. An independent reviewer adversarially audits the card-to-derivation
+   correspondence (naturally beside the shared package's repaired Theorem 6
+   sentence and L693's pairing).
 2. Kernel target for the re-quantification identity after that audit.

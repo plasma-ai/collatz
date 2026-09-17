@@ -32,8 +32,8 @@ n + 1 = 8 = 2^3,                        so v_2(n + 1) = 3.
 ```
 
 5 != 3, inside the literal "any cell / every odd n" quantifier. One
-line of integer arithmetic; re-verified independently by the verify
-steward (docket #1) and by the commissioning front before this label
+line of integer arithmetic; re-verified independently by the first
+commissioned audit and again at adjudication before this label
 moved.
 
 ## Where the proof breaks
@@ -56,6 +56,6 @@ fence (iii) survive as the strictly narrower fragment — the caps were
 additionally re-derived by the independent pass through a route
 different from both author evidence legs. Fragment survival is not
 promotion: the repaired statement (the identity under an explicit
-v_2(n+1) < A) re-enters the verify channel as a whole. The evidence
+v_2(n+1) < A) awaits independent verification as a whole. The evidence
 documentation's advertised check count (15) exceeds the fresh log's
 PASS rows (14); the repair pass corrects it.

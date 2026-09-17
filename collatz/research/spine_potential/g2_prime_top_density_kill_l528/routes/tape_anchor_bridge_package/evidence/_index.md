@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:22:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/main.py|main.py]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/_index|verify/]]: Verification record and preserved keeper leg for the bridge
-package's steward cycle: refuted-as-stated at the frozen pin —
+package's verification cycle: refuted-as-stated at the frozen pin —
 the unqualified two-prime nesting sentence is false (exact
 two-hop ternary witness), the L568 consequence drops its
 inventory hypothesis, and the load-bearing tier-0 demand-law

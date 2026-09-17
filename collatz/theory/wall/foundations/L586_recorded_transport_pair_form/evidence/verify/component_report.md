@@ -1,7 +1,7 @@
 ---
 name: theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report
 title: Fresh-context audit of the D1-D3 and Theorem R lots
-desc: Contract-complete verify-steward report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+desc: Contract-complete independent verification report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 tags: []
 sources:
   - https://doi.org/10.1017/CBO9780511721434
@@ -26,14 +26,16 @@ are candidate audit verdicts only; this report makes no tier move.
 
 ## Header block
 
-- Verify vehicle: `verify_d1d3_thmr`.
+- Verify vehicle: an isolated fresh-context verifier.
 - Frozen source branch: the author branch at freeze.
 - Pinned commit:
   `000f274e3b86af8167b2a0700c6a80094d9da96b` (tree
   `7e40a55312bfb5cea5272d6f9f6b229111bbb993`).
-- Lot 1 claim/proof artifact, read as a whole at the pin: the authoring
-  cell's node-memory `obstruction_draft.md`, under the runtime root at
-  `git show 000f274e3b86af8167b2a0700c6a80094d9da96b:.fractal/main.collatz.research.bt_d1_d3_cell/memory/obstruction_draft.md`.
+- Lot 1 claim/proof artifact, read as a whole at the pin: the author's draft
+  `obstruction_draft.md`, read at the pin from its then runtime location and
+  retained verbatim as `assets/frozen_subject/obstruction_draft.md` beside
+  this report, whose verification index records its source path at commit
+  `000f274e3b86af8167b2a0700c6a80094d9da96b`.
 - Lot 1 definitional context, read at the pin:
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index.md`,
@@ -50,7 +52,7 @@ are candidate audit verdicts only; this report makes no tier move.
   `feasibility_check.py`, and `output/`.
 - Every frozen byte above was extracted with
   `git archive 000f274e3b86af8167b2a0700c6a80094d9da96b <path>`,
-  then read under the verify node's own scratch `tmp/pin/` extraction. No
+  then read under the verifier's own scratch `tmp/pin/` extraction. No
   working-tree version of a frozen artifact was used.
 
 ## Independence
@@ -574,11 +576,11 @@ not consumed; L315 is only program context.
 ## Lot 1 — disjoint reproduction leg
 
 The preserved leg is adopted at
-`math/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py`.
+`collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py`.
 Its bounded standalone rerun is:
 
 ```sh
-python3 math/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py \
+python3 collatz/theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/lot1_integer_orbits.py \
   --bound 1000000 --max-steps 20000 --germ-samples 2000 --path-length 100
 ```
 
@@ -885,7 +887,7 @@ The pushforward counts each domain point once, positivity justifies Tonelli,
 and the factor is exactly \(\lambda/(\lambda-1)\). A 41-term
 exact-`Fraction` truncation checked the finite-tail identity and rejected a
 duplicated-image mutation. The theorem survived. The evidence mutation above,
-preserved in the steward's harness leg `frozen_surface_audit.py`, proves
+preserved in the verifier's harness leg `frozen_surface_audit.py`, proves
 that the frozen harness does not watch this theorem.
 
 **(e) Dependency check.** Batch claim 2a was verified first and passed.
@@ -1013,20 +1015,20 @@ are proved within this claim and do not cite another claim in the batch.
 ## Lot 2 — disjoint reproduction leg
 
 The preserved leg is adopted at
-`math/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py`;
+`collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py`;
 dependencies are pinned in the adjacent `assets/requirements.txt`. Its
 bounded standalone rerun, with those requirements installed, is:
 
 ```sh
-python3 math/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py \
+python3 collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/lot2_independent.py \
   --smt-timeout-ms 30000 --dps 100 --resolvent-terms 40
 ```
 
 The frozen-evidence attacks are separately preserved, bounded, in the
-steward's harness leg `frozen_surface_audit.py`, which ran in the verify
-node and is not among the adopted per-lot legs. That script itself extracts both source files by `git archive` at the pin,
+verifier's harness leg `frozen_surface_audit.py`, which ran in the
+verifier's own tree and is not among the adopted per-lot legs. That script itself extracts both source files by `git archive` at the pin,
 checks the absent lot-1 tree, performs the lot-2 false-norm mutation in
-node-local scratch, and requires the false line and green author sentinel to
+the verifier's scratch, and requires the false line and green author sentinel to
 appear together.
 
 The frozen author route grows property trees forward, computes the bespoke
@@ -1054,12 +1056,12 @@ The run produced:
 - generic content constraints `sat` at three \(\lambda\)'s for the caterpillar
   and `unsat` for the strictness family.
 
-The top-level rerun for both lots was the steward's harness driver
-`main.py`, executed in the verify node under `ulimit -t 600`; the two
+The top-level rerun for both lots was the verifier's harness driver
+`main.py`, executed in the verifier's own tree under `ulimit -t 600`; the two
 adopted per-lot legs above rerun individually with the pinned arguments. It
 printed `ALL INDEPENDENT LOTS PASSED`. Integer, rational, SMT, and
 high-precision disciplines and every failing input are recorded in the
-steward's harness `README.md` in its node memory.
+verifier's harness `README.md` beside that driver.
 
 ## Lot 2 — verdicts
 
@@ -1104,7 +1106,7 @@ The strongest verified mathematical result is mixed:
 2. Filed finding on 1a--1e (promotion-blocking, not statement-falsifying):
    the frozen claim surface's scope note asserts executable evidence that is
    absent from the pinned committed tree and cannot be rerun; the artifact
-   itself marks those paths as node scratch, so the staged verification state
+   itself marks those paths as scratch, so the staged verification state
    carries zero evidentiary weight at the pin.
 3. Claim 1f is mathematically refuted as written: the invariant
    \(I=\operatorname{sgn}(c)\) factors through the recorded global bit while

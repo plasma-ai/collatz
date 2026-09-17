@@ -14,7 +14,7 @@ updated: 2026-08-05T00:00:00Z
 
 # L568 maintained convention leg
 
-This is the maintained convention leg named by the steward's repair shape
+This is the maintained convention leg named by the reviewer's repair shape
 on the claim's verification record: it audits that the card's live
 `statement:` still carries the ruled table conventions and the live
 recomputation sentence. The frozen historical leg at
@@ -35,7 +35,7 @@ comparison):
 
 A red run marks divergence between the live card and this freeze. A
 deliberate card-clause edit re-freezes `main.py` and this README together,
-at the owner's pen, in the same commit.
+by the owner, in the same commit.
 
 ## Exact rerun
 

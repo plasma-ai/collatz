@@ -27,7 +27,7 @@ identification by the exact witness d=(1,2), g=(1), N=1, with
 Theorem 1, the residue/endpoint identities, Theorems 3-4,
 Corollary 5, and Theorem D surviving by name. The exact certificate
 and a disjoint seed-first/matrix reproduction are kept beside the
-record. Card repair owed at the research front's pen; no tier
+record. Card repair owed to the lead's author; no tier
 asserted.
 
 ***

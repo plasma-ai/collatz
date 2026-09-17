@@ -186,8 +186,8 @@ explicit \(x > X_w\) frame its own proof derives, and every
 corner-window element satisfies \(x > X_w\) (the window sits above
 \(1.35\,X_w\)), so the FRAMED sentence — now the row's statement of
 record — is exactly what this part cites. The remaining condition is
-L588's own standing (open row, candidate; pool #4 re-verification of
-the repaired statement is its named verify debt), never a missing
+L588's own standing (open row, candidate; independent re-verification
+of its repaired statement is its open debt), never a missing
 qualifier.
 
 For an odd landing after \(j\) Syracuse steps, the coefficient decision

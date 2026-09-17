@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:25:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free
@@ -47,15 +47,11 @@ updated: 2026-09-05T01:00:21Z
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/hr_geometric_gap.py|hr_geometric_gap.py]]: ...
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/hr_geometric_gap_output.json|hr_geometric_gap_output.json]]: ...
-
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/independent_audit.py|independent_audit.py]]: ...
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/main.py|main.py]]: ...
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_check.py|norm_bound_check.py]]: ...
-
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/norm_bound_output.json|norm_bound_output.json]]: ...
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/depth_free/renewal_reach.py|renewal_reach.py]]: ...
 

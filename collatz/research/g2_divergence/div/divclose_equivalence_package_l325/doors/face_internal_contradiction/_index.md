@@ -53,8 +53,8 @@ partner rather than a prose one.
 **Honesty rider.** The face kill and the bare floor are not proved
 interchangeable (the direction gap named on the claim index): winning
 through this door empties the tame face but does NOT by itself prove
-the reciprocal-sum floor. A future agent must decide which target it
-is attacking before spending here.
+the reciprocal-sum floor. Whoever attacks through this door must decide
+which target they are attacking before spending here.
 
 **Recorded sharpening of the rider (registry standing, not refiled
 in this corpus).** The direction gap is now factored exactly in the

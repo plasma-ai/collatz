@@ -160,8 +160,9 @@ of algebra, beta-free on the shallow boundary]].
 **Standing.** **REFUTED AS STATED.** The statement's law says `alpha = 0`
 is forced by L301, and corollary (i)'s full-strength unbounded conclusion
 consumes L247.  Both were tier 0 at verdict filing; L301 was also refuted
-earlier in the docket.  Rule 1 applies before the stale rule because the
-dependency failure is itself an auditable substantive proof gap.
+earlier in the same pooled verification.  Rule 1 applies before the stale
+rule because the dependency failure is itself an auditable substantive
+proof gap.
 
 This is a proof-standing refutation: it is not a counterexample to the
 proposition.  The telescope, boundary-read inequality, and beta-free
@@ -184,7 +185,7 @@ evidence here emits the budget in the law's orientation.
 
 - [x] Contract-complete verification outcome booked: refuted as stated at
   frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of
-  the second independent verification node's report, recorded on
+  the second independent verifier's report, recorded on
   [[theory/wall/wallb/d2_d3/L246_chain_ledger/evidence/verify/_index|evidence/verify/]].
 - [x] The exact unproved load-bearing premises and consuming sites are
   recorded above; the bar was not rewritten.

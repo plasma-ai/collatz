@@ -22,9 +22,9 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open route (tier 0 throughout, author-recorded). Owner: g2p —
-this is the corrected reload-frequency pose. The cap face of the same law
-files on L527's ladder
+**Status: open route (tier 0 throughout, author-recorded). Owner: the L528
+program — this is the corrected reload-frequency pose. The cap face of the
+same law files on L527's ladder
 ([[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/_index|event_stream_cap]],
 which carries the shared event dictionary, its verification record, and the
 calibration gates); the value-chart address of both faces is link 5 of

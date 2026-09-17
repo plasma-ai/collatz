@@ -203,11 +203,11 @@ not prove ESS or exhaust a divergent orbit.
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The pooled dependency-ordered docket pass of record (freeze pin
+The pooled dependency-ordered verification pass of record (freeze pin
 837cce4d) adjudicated the pinned card refuted-as-stated, graded and
-accepted by the commissioning front, on a false consequence note and two
-dependency edges, quoted: "At the largest allowed ε=1, the card's own
-formula gives K_ε=2, not 1", so
+accepted in the commissioning chain, not by the author, on a false
+consequence note and two dependency edges, quoted: "At the largest
+allowed ε=1, the card's own formula gives K_ε=2, not 1", so
 "N_1 = ⌈2(q_M²(B_1+B_2)+1)⌉ > 2 exp(6·30^15)" and the density modulus
 "cannot first bite near exp(4·18^9), whose logarithmic exponent is only
 793437161472. Moreover C_M(1)=q_M²B_1, so the unqualified approximation
@@ -226,8 +226,9 @@ The pass's keeper harness is adopted under `evidence/verify/`
 (structurally disjoint: closed-endpoint anchor jumps, valuation
 left-inverse rank certificates, subset-by-cardinality window
 enumeration; four named failing inputs). The row stays proved, tier 0,
-as repaired; the pooled post-repair re-verification (docket #7:
-L610–L613 with L591's repaired clauses) is the named next gate.
+as repaired; no post-repair re-verification of this row is recorded on
+this card, and the pooled pass over L610–L613 with L591's repaired
+clauses remains an open obligation.
 Statement-fidelity pass run: every quantifier, hypothesis, and constant
 in the repaired statement traced to its proof or evidence line; no
 orphan claims.
@@ -237,8 +238,8 @@ orphan claims.
 - [x] Fixed-group normalization, rank, nondegeneracy equivalence, word
   injection, whole-orbit count, window laws, and negative onset cut
   assembled with runnable evidence.
-- [x] Statement repair per the pooled docket verdict (owner's pen): the
-  density-onset note restated at the B_{K_ε} modulus; the L580(b) and
+- [x] Statement repair per the pooled verification verdict (by the owner):
+  the density-onset note restated at the B_{K_ε} modulus; the L580(b) and
   L611 edges restated as explicit conditionals; the pass's keeper
   harness adopted under evidence/verify/.
 - [ ] The pooled post-repair re-verification of the repaired row
@@ -249,7 +250,7 @@ orphan claims.
 **Next:**
 
 1. The re-verification pass on the repaired row (pooled with the
-   docket's repaired rows: L610, L611, L613, and L591's repaired
+   batch's repaired rows: L610, L611, L613, and L591's repaired
    clauses).
 2. Compose the count currency with L610 and the standing bank-length
    pricing without smuggling in a location or pd-transfer claim.

@@ -38,8 +38,8 @@ children carry exact residues.
 **The identity conjecture (a provable lemma target).** The
 untruncated C-native Perron value of the k-level system matches the
 gamma_k ladder of Krasikov-Lagarias 2003 (Bounds for the 3x+1
-problem using difference inequalities, Acta Arith. 109; arXiv
-collatz/0205002, Table 2, map T) to all printed decimals:
+problem using difference inequalities, Acta Arith. 109; arXiv:math/0205002,
+Table 2, map T) to all printed decimals:
 0.4365884 vs gamma_2 = 0.4365880 (k = 2), 0.611262 vs
 gamma_3 = 0.6112620 (k = 3), and the k = 4 comparison repeats the
 pattern. This is unlikely to be numerology: both sides are

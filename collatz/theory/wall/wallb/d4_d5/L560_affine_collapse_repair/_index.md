@@ -201,7 +201,7 @@ stated, permanently, like its predecessor L249.
 - [x] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
       quantifier, at `q = 3` and its twin.
 - [x] Independent whole-statement verification: **refuted as stated** at
-      statement (iv)'s bijection-identity sub-clause (fresh-context steward,
+      statement (iv)'s bijection-identity sub-clause (fresh-context reviewer,
       pin `1daf126`; report and keeper harness adopted at `evidence/verify/`).
       Clauses (i), (ii), (iii), (v) and the remainder of (iv) survived.
 - [x] Terminal for this id: the one-clause narrowing is refiled as

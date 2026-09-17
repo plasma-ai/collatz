@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence
@@ -18,8 +18,6 @@ updated: 2026-09-07T06:00:46Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/DERIVATION|DERIVATION]]: The boxed exact finite tail-minimum bound and the two-part obstruction to the asymptotic instantiation.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/FORMULATION|FORMULATION]]: The formulation frozen before probing, quoted verbatim.
-
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/output.json|output.json]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/rozier_terracol_import/evidence/probe.py|probe.py]]: ...
 
@@ -33,5 +31,5 @@ constant is load-bearing (the 1/(3h) ↦ 1/(4h) weakening fails on all 593
 pairs, so the check is not vacuous). The derivation note carries the boxed
 exact finite tail-minimum bound together with the two-part obstruction to
 instantiating it asymptotically; the formulation note freezes the checked
-statement as it stood before execution. Rerunning probe.py regenerates
-output.json; committed outputs carry no evidentiary weight on their own.
+statement as it stood before execution. No output is committed:
+probe.py prints its transcript, so re-run it and require exit 0.

@@ -249,6 +249,6 @@ record. Flag, not a survey.
 
 It files no claim and mints no id: both equivalences are one-line kernel facts
 over existing definitions, and minting an id for them would present bookkeeping
-as ground. It does not rank — the owning front's roadmap owns ranking. It grants
-no tier to any cell's program, and it does not repair L396's or L566's wording,
-though it supplies what a repair would need.
+as ground. It does not rank — the owning program's roadmap owns ranking. It
+grants no tier to any cell's program, and it does not repair L396's or L566's
+wording, though it supplies what a repair would need.

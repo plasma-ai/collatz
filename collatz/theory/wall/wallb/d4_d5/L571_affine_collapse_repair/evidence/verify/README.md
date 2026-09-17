@@ -2,7 +2,7 @@
 name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/README
 title: L571 — adopted keeper legs of the independent verification
 desc:
-  The three keeper legs of the pooled verify steward's harness carrying L571's
+  The three keeper legs of the pooled fresh-context verification's harness carrying L571's
   refutation-failed pass — exact-arithmetic, pin-bound, author-independent —
   with the run commands, GREEN sentinels, and each leg's route relation to the
   author evidence stated exactly.
@@ -14,13 +14,14 @@ updated: 2026-09-05T00:54:50Z
 
 # L571 — adopted keeper legs of the independent verification
 
-The three legs of the pooled verify steward's harness whose
+The three legs of the pooled fresh-context verification's harness whose
 refutation-failed pass carries this row's tier (the card's tier
 paragraph holds the grading record), adopted here as the claim-local
 keeper home. All verdict paths use exact Python integers and
 `fractions.Fraction`; no leg imports the author's evidence or uses
-floating point. Each leg binds itself to the frozen Git blob at pin
-`bfee10d38d829b5326df0e757213070aea9bde8d` before checking anything.
+floating point. Each leg binds itself to the frozen pin
+`bfee10d38d829b5326df0e757213070aea9bde8d`, resolving its audited page
+there, before checking anything.
 
 Run from the repository root:
 

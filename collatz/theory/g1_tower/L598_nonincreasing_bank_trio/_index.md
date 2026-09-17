@@ -129,7 +129,7 @@ regime on [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]]).
   them only at bounded gaps); the strict-drop budget itself; every
   configuration where the bank RISES.
 
-## Fence ruling (the door's N1/N2, ruled by a non-author seat of record)
+## Fence ruling (the door's N1/N2, ruled by a non-author of record)
 
 The door carries N1 (pairwise-Diophantine instruments cannot be the rate
 law) and N2 (the per-hop bank price of a landing depth is an identity —

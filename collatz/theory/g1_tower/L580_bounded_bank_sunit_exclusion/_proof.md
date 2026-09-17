@@ -48,7 +48,7 @@ printed — QUALITATIVE: Evertse 1984 (Compositio 53, Theorem 1 /
 Corollary 1) bounds neither the solutions nor their number; explicit
 solution-count bounds for these equations are later, separate results
 and are not consumed here. This proof consumes existence-finiteness
-only. (Clause verified against the paper by the scout's five-seam
+only. (Clause verified against the paper by the five-seam
 primary-source pass of record.) This import is the claim's named
 conditionality; it is cited, hypothesis-audited below, and never
 re-proved.

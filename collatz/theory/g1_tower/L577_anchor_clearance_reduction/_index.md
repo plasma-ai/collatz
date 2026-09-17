@@ -146,16 +146,16 @@ is what carries the claim for divergent orbits.
 
 Proved, tier 1 — the pinned statement survived an independent fresh-context
 adversarial verification charged to refute it: the pooled dependency-ordered
-pass (L577, L578, L579, L580, the repaired L428), an isolated verify vehicle
-reading only bytes at pin `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed
-L577 refutation-failed — the only row of its five-row docket to pass whole —
-with no L577(C)/(D) tripwire fired. The card directory is byte-identical to
+verification (L577, L578, L579, L580, the repaired L428), an isolated
+fresh-context pass reading only bytes at pin
+`3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed L577 refutation-failed —
+the only row of its five-row batch to pass whole — with no L577(C)/(D)
+tripwire fired. The card directory is byte-identical to
 that pin at booking (the sole post-pin edit is one consumer cross-note line
-in the roadmap, outside the statement). The tier is asserted by the
-commissioning front on the steward's independent pass, never by the author
-seat; the arguments originated on L527's ladder (the
-`anchor_clearance_reduction` route, now pointing here) and were walked whole
-on independent implementations within this front before the pass. Further
+in the roadmap, outside the statement). The tier is asserted on that
+independent pass, never by the author; the arguments originated on L527's
+ladder (the `anchor_clearance_reduction` route, now pointing here) and were
+walked whole on independent same-chain implementations before the pass. Further
 independent whole-statement verification remains an open obligation.
 
 **Literature question requiring a primary-source check.** The
@@ -163,8 +163,8 @@ component run law is classical (Syracuse in x+1 coordinates; recorded as such
 on L379's page); the novelty question concerns the assembled reduction — the
 positional pd criterion, the clearance recursion, and the H1 iff — checked
 against the parity-vector / 2-adic conjugacy / stopping-time classics and the
-two flagged preprints (arXiv 2603.25753, arXiv 2605.13886) on the scout's
-docket.
+two flagged preprints (arXiv 2603.25753, arXiv 2605.13886) awaiting the
+primary-source literature pass.
 
 ## Roadmap
 
@@ -183,9 +183,9 @@ docket.
   [[research/spine_potential/g1_tower_kill_l527/leads/clearance_conditioned_wall/_index|clearance_conditioned_wall]]
   lead.
 - [x] Independent fresh-context verification: refutation-failed under the
-  pooled dependency-ordered pass at pin `3b0c8dd0` (the docket's one
-  whole-row pass); tier 1 booked by the commissioning front.
-- [ ] Literature flag discharged by the scout's primary-source pass.
+  pooled dependency-ordered pass at pin `3b0c8dd0` (the batch's one
+  whole-row pass); tier 1 asserted on that pass.
+- [ ] Literature flag discharged by the primary-source literature pass.
 
 **Next:**
 

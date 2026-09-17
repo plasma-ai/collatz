@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify
 desc: |
   Verification record and preserved keeper leg for the bridge
-  package's steward cycle: refuted-as-stated at the frozen pin —
+  package's verification cycle: refuted-as-stated at the frozen pin —
   the unqualified two-prime nesting sentence is false (exact
   two-hop ternary witness), the L568 consequence drops its
   inventory hypothesis, and the load-bearing tier-0 demand-law
@@ -30,8 +30,8 @@ non-nesting witness.
 
 ***
 
-**The verdict of record.** An isolated fresh-context non-author steward
-pass (the independent verification node, lot 2, at the root's pen)
+**The verdict of record.** An isolated fresh-context non-author pass (the
+independent verifier's second subject, graded by the root reviewer)
 audited this route frozen at pinned commit
 `363fde285d4b853069cfe1c820ea5d7b50278498` and returned
 **REFUTED-AS-STATED**; the frozen whole falls in three independent ways:
@@ -70,7 +70,7 @@ triggered).
 
 **Fences.** The verdict neither closes nor adjudicates L528, and asserts
 no tier move. Repair of the card's unqualified nesting sentence and
-unfenced L568 consequences is owed at the owner's pen; this record does
+unfenced L568 consequences is owed to the card's author; this record does
 not edit the card.
 
 **The keeper leg** is preserved verbatim (`verify_lot2.py`, notes and

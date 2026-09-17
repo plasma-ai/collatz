@@ -44,8 +44,11 @@ commissioned to refute the whole displayed L204 statement at frozen pin
 here verbatim by the commissioning manager; the graded report is
 preserved beside the legs as `report.txt`. The report and `README.txt`
 are the verifier's documents, edited in place under convention 9: the
-node and its branch are written by role; the subject revision, paths,
-legs, findings and verdict are the reviewed text.
+verifier and its branch are written by role, and the report's independence
+section is reduced to its facts (the subscription table empty, no message
+received, the isolation facts) without the original's messaging command
+names, counts and step names; the subject revision, paths, legs, findings
+and verdict are the reviewed text.
 Revision `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the
 repository's history. The reviewed pages at it are preserved as plain
 files under `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,

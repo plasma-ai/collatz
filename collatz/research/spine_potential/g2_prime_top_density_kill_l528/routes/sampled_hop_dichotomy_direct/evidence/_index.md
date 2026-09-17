@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:14:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence
@@ -21,15 +21,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence/adaptive_probe.py|adaptive_probe.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence/adaptive_results.json|adaptive_results.json]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence/interpretation_audit|interpretation_audit]]: Adversarial separation of the exact display from the fixed-kappa
 channel prose: the local countermodel family, the kappa < 3/8
 threshold, and the adaptive-split repair.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence/probe.py|probe.py]]: ...
-
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/sampled_hop_dichotomy_direct/evidence/results.json|results.json]]: ...
 
 ***
 

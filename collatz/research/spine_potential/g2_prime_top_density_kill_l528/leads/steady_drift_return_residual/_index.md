@@ -894,7 +894,7 @@ be nonzero on bounded-run germs.
 **What remains after the weld.** The missing object can now be stated
 once:
 
-> **Pointwise packet non-stabilisation.** For every fixed infinite
+> **Pointwise packet non-stabilization.** For every fixed infinite
 > `{2,3}`-depth germ, the uniquely determined block packets `H_j = τ_j`
 > are nonzero infinitely often; equivalently, the carry-annihilation
 > recursion cannot have an all-zero output tail.

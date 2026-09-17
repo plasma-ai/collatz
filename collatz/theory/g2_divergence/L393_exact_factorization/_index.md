@@ -76,7 +76,7 @@ depends_on:
   - L346
   - L535
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization
@@ -97,7 +97,7 @@ behind the fake-DIV emptiness, the dip-cost chain P_p >=
 2^{d-W}/x_0 at every scanned tame index, and the Terras-lifting
 fence realizing the all-odd never-tame word by genuine integer
 orbits to 2-adic depth 200. verify/ holds the adopted independent
-steward harness. Exit 0 = green.
+verification harness. Exit 0 = green.
 
 ***
 
@@ -199,7 +199,7 @@ claim, with its open clauses (c) and (d), remains separate.
 **Repair record.** The statement's earlier consequence sentence ("the
 cell's emptiness is what makes the factorization exact") was refuted
 as stated by independent adversarial verification (an isolated
-fresh-context verify steward, report at `a6e54796`, with the
+fresh-context verification, report at `a6e54796`, with the
 verdict accepted by a non-author grader): the
 displayed equivalence holds by the partition alone, in both
 directions, with clause (b) used in neither — exhaustive cell logic,
@@ -213,13 +213,18 @@ consumer.
 
 **Verification record (clauses (a)+(b), the owner's grade).** The
 REPAIRED statement of clauses (a)+(b) has survived TWO independent
-fresh-context adversarial cycles: the pool4 verify steward (lot 1,
-report committed at 2ea1eea7 under its runtime root, read with
-`git show 2ea1eea7:.fractal/main.collatz.g2p.verify_g2p_pool4/REPORT.md`),
-and a separate regrade steward (disjoint harness, git-archive
-isolation, blind to the first cycle; verdict REFUTATION-FAILED on the
-complete bounded (a)+(b)-repaired docket; report committed at
-6b3e19e1). The tier-1 warrant for clauses (a)+(b) therefore stands on
+fresh-context adversarial cycles: the pooled fresh-context
+verification whose lot 1 was this statement (report of record filed
+at commit 2ea1eea7; its readable copy is
+`evidence/verify/assets/pooled_report_2ea1eea7.md`, with provenance
+and substitutions recorded on
+[[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|the
+verification home]]), and a separate regrade verification (disjoint
+harness, git-archive isolation, blind to the first cycle; verdict
+REFUTATION-FAILED on the complete bounded repaired (a)+(b)
+statement; report of record filed at commit 6b3e19e1, readable copy
+`evidence/verify/assets/regrade_report_6b3e19e1.md` on the same
+home). The tier-1 warrant for clauses (a)+(b) therefore stands on
 this tree with both verdicts cited. The ROW's tier is held at 0 solely
 by clauses (c) and (d), which carry no independent verification — the
 ledger's single tier column prices the whole statement, and this card
@@ -252,15 +257,15 @@ door.
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
   obstruction inventory.
 - [x] Clauses (a)+(b) received an independent fresh-context
-  adversarial verification (the isolated verify steward reporting at
+  adversarial verification (the isolated fresh-context pass reporting at
   `a6e54796`):
   refuted-as-stated on the exactness-attribution sentence alone; the
   factorization, emptiness, one-way scope, and dip cost all survived;
   repaired in place (shape 1, narrow kill(DIV) kept).
 - [x] The REPAIRED (a)+(b) statement survived two further independent
-  fresh-context cycles (the pool4 verify steward, lot 1; the regrade
-  steward reporting at `6b3e19e1`, refutation-failed, disjoint
-  harness) — the tier-1 warrant for (a)+(b) stands on the tree; see
+  fresh-context cycles (the pooled verification reporting at `2ea1eea7`;
+  the separate regrade reporting at `6b3e19e1`, refutation-failed,
+  disjoint harness) — the tier-1 warrant for (a)+(b) stands on the tree; see
   the verification record. The row's tier is held at 0 by (c)+(d)
   alone.
 - [ ] Tier 0: clauses (c) and (d) have no independent fresh-context

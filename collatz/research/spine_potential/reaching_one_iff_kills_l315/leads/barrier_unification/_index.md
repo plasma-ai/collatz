@@ -234,9 +234,9 @@ bridge: L315 makes the G0 kill a *named component* of the conjecture, so L5 bars
 any fragment-internal argument for that component. Its residual obligation is
 exactly "is the derivation from the conjecture to the component internal to the
 fragment?", which fails for L5 by expressibility — so L5's bite lands on the
-component's argument, which is where the G0 front already takes it: the live
-`corner_integrality_path` route escapes through integrality at the corner,
-exactly L5's stated exemption.
+component's argument, which is where the L526 program already takes it: the
+live `corner_integrality_path` route escapes through integrality at the
+corner, exactly L5's stated exemption.
 
 **The two upgrades, stated.**
 

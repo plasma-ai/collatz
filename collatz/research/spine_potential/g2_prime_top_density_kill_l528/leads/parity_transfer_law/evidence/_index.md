@@ -48,7 +48,7 @@ no evidentiary weight of its own.
    original carry recurrence, every correction lift found by
    exhaustive enumeration of the at most 16 candidates — and returns
    exactly 5 words / 1,610 transitions. The checker's enemy leg
-   consumes the all-odd enemy dossier of the 4.11 detached chain
+   consumes the all-odd enemy dossier of a detached earlier chain's
    records, not part of this tree, and is not exercised here.
 
 Printed output of a green run, whole:

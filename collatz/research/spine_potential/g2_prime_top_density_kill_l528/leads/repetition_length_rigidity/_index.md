@@ -440,10 +440,13 @@ inequality `≥ 5b/2` is `2^8 > 3^5`. There is no arithmetic conflict between
 this page and `collision_face_ceiling`'s Corollary CG′: CG′ says the face is
 silent on the nonempty `E < ∞` stratum, not that it is silent on Thue–Morse.
 
-**Evidence.** `evidence/bounded_demand_sharp.py` (this page: the sharp-supply
-demand profiles — Thue–Morse excess doubling at every `b = 2^m` — and the
-bounded-demand search whose finds are mid-density low-repetition codes at
-1-density ≈ 0.31; output `evidence/bounded_demand_sharp_report.txt`), and the
+**Evidence.** `evidence/family_and_evasion.py` and `evidence/pinning.py`
+(this page: the member-family and early-square checks, the occurrence scans
+of the dead constructions, and the bounded-demand search in narrow density
+windows against the 0.29047 threshold, which walls every window below 0.31
+and finds a low-repetition code at 1-density 0.3317 — printed output is the
+record, no output file is committed; the sharp-supply demand profiles have no
+committed driver and stand as unbacked prose), and the
 sibling lead's `evidence/converge_independent_check.py` §E (the square
 identity for `m = 1…11`; the block data; the divisibility `2^{2L} | Gx + α`
 on honest least realizers of `σσ` at `b = 2, 4, 8`; the excess enclosure; the

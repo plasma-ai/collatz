@@ -17,19 +17,21 @@ original lot sections are reproduced below verbatim, including the original
 restatements, checklist, weakest steps, strongest attack, dependency check and
 verdict. Their scope remains the historical frozen subject.
 
-**Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
-blob `036eef2d02c2d85e74ba765bb658e0808158d589`; the six-lot report of the
-independent verification node. It was tracked at that commit and removed with
-the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04).
-The original contains 1,258 lines. Its
-[readable copy](assets/original_report_048ffdbd.md) is held at the first subject’s
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
-The readable copy names the verifier, the author branch, the earlier
-verification node and the root branch by role where the original named them,
-drops the runtime-root prefix from the six harness commands, and omits the
-three SHA-256 values recorded in the Independence section.
-Original lines 137–947 are appended below without any substitution or
-reflow.
+**Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`
+(2026-07-30), blob `036eef2d02c2d85e74ba765bb658e0808158d589`; the six-lot
+report of the pooled fresh-context verification. It was tracked at that commit
+and removed with the runtime records at
+`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04). The original contains
+1,258 lines. Its [readable copy](assets/original_report_048ffdbd.md) is held at
+the first subject’s
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification
+home, which records the copy’s substitutions]]. The readable copy names the
+verifier, the author branch, the earlier pooled verification and the root branch
+by role where the original named them, drops the runtime-root prefix from the
+six harness commands, reduces the Independence section to the facts it records,
+writes the lot 5 section’s run names by role, and omits the three SHA-256 values
+recorded in the Independence section; the filing page lists each substitution.
+Original lines 137–947 are appended below without any substitution or reflow.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these
@@ -42,14 +44,15 @@ by this report-text filing.
 
 **Historical paths.** The original `math/` paths refer to the subject pin,
 not the present corpus layout. The report’s `harness/` and `tmp/execute/`
-references identify the original verifier estate. Current subject homes are
+references identify the verifier’s own runtime tree at that commit, not a
+corpus path. Current subject homes are
 provided for navigation; no original lot path or assessed subject is repointed.
 
-**Attribution, as the report records it.** The header identifies the verifier
-as the independent verification node and the subject as the author branch at
+**Attribution, as the report records it.** The header identifies the verifier as
+the independent fresh-context verifier and the subject as the author branch at
 freeze, commit `8ee55f1541b24c237907c71b685b8a01ad9d845a`. This archival
-transcription supplies no new reviewer or grader, no new mathematical audit,
-and no tier assertion.
+transcription supplies no new reviewer or grader, no new mathematical audit, and
+no tier assertion.
 
 **Frozen subject.** Subject pin `8ee55f1541b24c237907c71b685b8a01ad9d845a`.
 For lots 1–4 the source block names

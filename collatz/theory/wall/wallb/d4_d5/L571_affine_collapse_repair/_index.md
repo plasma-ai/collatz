@@ -208,9 +208,9 @@ the adopted refutation harness beside L560's evidence re-runs against this row's
 subject matter unchanged. The surviving fragments of both are restated here with
 proof rather than cited.
 
-**Tier 1.** The whole statement survived the independent fresh-context
-adversarial verification of the pooled verify steward (lot 1 of its
-report at commit `50226448`, retained as
+**Tier 1.** The whole statement survived the independent pooled
+fresh-context adversarial verification (its L571 section of the report
+at commit `50226448`, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 retained tier-1 verification report under evidence/verify/]]), charged to
 refute the row frozen at pin
@@ -231,13 +231,13 @@ structurally disjoint from the author route. The affine, AP-price, survival,
 sign-transport, family-bijection, and fenced Farkas conclusions all survived
 the attacks; the verdict is limited to the pinned statement's witnessed
 inventory and does not enlarge its explicit reader, multiplier, density, or
-finite-window fences. The commissioning node's review seat graded that
-non-author record and adjudicated the move; the warrant is the steward's
+finite-window fences. The commissioning grader graded that non-author
+record and adjudicated the move; the warrant is the independent
 verification, never self-promotion.
 
 This grading record was itself adjudicated **refuted-as-stated** — record
 only, no finding on the mathematics and no tier move — on the report of
-the later pooled verify steward (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|its lot-5 report retained under evidence/verify/]]),
+the later pooled fresh-context verification (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|its report on this record, retained under evidence/verify/]]),
 for two record defects, both repaired here: the relied-on keeper legs had
 no claim-local home (they are now adopted under `evidence/verify/`, re-run
 green from this tree), and the harness was described as unqualifiedly
@@ -258,12 +258,12 @@ stated leg by leg). The record warrants exactly what it asserts.
       natural-density-zero corollary.
 - [x] The s4/s4b BAR verdict with an explicit upper-natural-density-zero
       quantifier, at `q = 3` and its twin.
-- [x] Independent whole-statement verification: the pooled steward's
+- [x] Independent whole-statement verification: the pooled
       fresh-context adversarial pass returned refutation-failed on the whole
       displayed statement, fenced to the witnessed inventory (the tier
       paragraph above).
 - [x] Grading record adjudicated refuted-as-stated — record only, no tier
-      move — by the later pooled verify steward ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|its retained lot-5 report]]); repairs applied: the keeper legs adopted under
+      move — by the later pooled fresh-context verification ([[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/second_pool_report|its retained report]]); repairs applied: the keeper legs adopted under
       `evidence/verify/` (all three re-run green from this tree) and the
       census leg named as a shared-primitive reproduction rather than a
       disjoint route.

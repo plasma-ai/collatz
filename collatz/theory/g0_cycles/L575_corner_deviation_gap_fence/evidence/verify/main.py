@@ -8,8 +8,8 @@ evidence from the pinned Git commit as a reproducibility check.
 
 Run from the repository root:
 
-    python3 harness/L575/main.py
-    python3 harness/L575/main.py --controls
+    python3 collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/main.py
+    python3 collatz/theory/g0_cycles/L575_corner_deviation_gap_fence/evidence/verify/main.py --controls
 
 The second command first runs every real leg and then demonstrates one planted
 input mutation per leg that makes that leg reject.  An expected rejection is

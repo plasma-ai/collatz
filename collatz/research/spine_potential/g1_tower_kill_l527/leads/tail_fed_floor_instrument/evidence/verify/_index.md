@@ -1,7 +1,8 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify
 desc: |
-  Wave-7 extension plus preserved disjoint verifier leg and candidate package verdict for FLOOR2.
+  Later-cycle extension plus preserved disjoint verifier leg and candidate
+  package verdict for FLOOR2.
 tags: []
 sources: []
 created: 2026-07-31T07:15:00Z

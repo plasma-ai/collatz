@@ -92,5 +92,5 @@ scans are untouched.
 
 Rewrite L372 §3 with the two-shift cover as a proposed proof replacement, price
 the re-audit (the statement does not move, so the tier does not move; a
-non-author read of the new §3 is the whole cost), and hand it to the owning front
-for L372's ladder.
+non-author read of the new §3 is the whole cost), and hand it to the owner of
+L372's ladder.

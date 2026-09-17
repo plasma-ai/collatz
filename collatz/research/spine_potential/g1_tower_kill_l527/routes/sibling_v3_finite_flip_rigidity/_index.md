@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 **Status: open route (tier 0 throughout, author-recorded; the candidate
 proof survived a fresh-context adversarial audit at this ladder's own rung —
 no step breaks; one mandatory scope correction and one attribution
-obligation, both folded below). Mint decision belongs to the L527 front.**
+obligation, both folded below). Mint decision belongs to the L527 program.**
 
 Vocabulary: "Hamming-finite fiber" = one finite-flip equivalence class
 (countable); "family" = the full free-filler choice continuum
@@ -91,7 +91,7 @@ rung)
    infinite binary support; no DIV* hypothesis.
 2. **Per-fiber counting (this route's pose; tier-0 candidate).** Within any
    free-filler family, each Hamming-finite fiber holds at most one
-   3-integral seed. Gap: none at fiber level (audited); owner: L527 front
+   3-integral seed. Gap: none at fiber level (audited); owner: L527 program
    (mint).
 3. **B2, the whole remaining obstruction (GAP; owner: g1,
    measure-extraction fold).** Upgrade per-FIBER to per-FAMILY: two words at
@@ -103,7 +103,7 @@ rung)
    genre) and rational-base rigidity (Mahler Z-numbers;
    Akiyama–Frougny–Sakarovitch). A genuine open wall: linear-exponent
    2-adic S-unit series have no published integrality classification.
-4. **Coverage gap (named; owner: L527 front — where any kill hope honestly
+4. **Coverage gap (named; owner: L527 program — where any kill hope honestly
    dies today).** TIF*_min quantifies over ALL H1 words; the free-filler
    families cover only the slot-structured stratum. Even with B2 paid
    family-wide, the filler-free residual (the saturation word of

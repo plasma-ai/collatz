@@ -8,11 +8,11 @@ desc: |
   2^{d-W}/x_0 at every scanned tame index, and the Terras-lifting
   fence realizing the all-odd never-tame word by genuine integer
   orbits to 2-adic depth 200. verify/ holds the adopted independent
-  steward harness. Exit 0 = green.
+  verification harness. Exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-24T11:54:19Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/L393_exact_factorization/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|verify/]]: Independent verify lane for L393: the adopted steward harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers.
+[[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|verify/]]: Independent verify lane for L393: the adopted independent harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers; assets/ holds the readable copies of the two (a)+(b) reports of record.
 
 ***
 

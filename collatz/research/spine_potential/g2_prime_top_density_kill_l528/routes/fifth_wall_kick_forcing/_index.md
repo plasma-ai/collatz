@@ -108,8 +108,8 @@ The only end-to-end path this survey sights that is not gravestoned:
 5. **HELD at tier-0 candidate — `Φ_∞ = ∞` ⟺ kicks infinitely often
    (P5.10, with the wrap-count I1 and kicked-contraction I2
    coordinates verified exactly in `evidence/verify_core.py`).**
-6. **GAP (the single missing object; owner: the G2′ front,
-   steady-seam pen).** The kick-forcing principle: every P5 germ
+6. **GAP (the single missing object; owner: the G2′ program,
+   steady-seam side).** The kick-forcing principle: every P5 germ
    receives kicks `τ_j ≠ 0` infinitely often in the kicked
    contraction `frac_{j+1} = (frac_j + τ_j + ε_j)/2^{d_j+1}`. Its
    obligations, assembled from the walls: consume the

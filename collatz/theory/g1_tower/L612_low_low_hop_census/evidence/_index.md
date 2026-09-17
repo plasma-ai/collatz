@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L612_low_low_hop_census/evidence
@@ -16,8 +16,6 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/L612_low_low_hop_census/_index|..]]
 
 [[theory/g1_tower/L612_low_low_hop_census/evidence/main.py|main.py]]: ...
-
-[[theory/g1_tower/L612_low_low_hop_census/evidence/results.json|results.json]]: ...
 
 [[theory/g1_tower/L612_low_low_hop_census/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
 adversarial audit adjudicated the pre-repair card refuted-as-stated

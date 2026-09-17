@@ -57,5 +57,5 @@ dependencies):
 
 Committed reports carry zero evidentiary weight; all six drivers are
 deterministic and their outputs are byte-reproducible across runs and
-environments (the package battery's report was reproduced byte for byte at
-four seats).
+environments (the package battery's report was reproduced byte for byte in
+four independent reruns).

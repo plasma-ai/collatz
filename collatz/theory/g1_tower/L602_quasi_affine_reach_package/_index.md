@@ -234,7 +234,7 @@ clause: the telescope identity, the one-period collapse, and Lemma A
 are proved (exact elementary algebra, machine-checked); Theorem C's
 classification, Lemmas B–C, Theorem R, and the corollary's
 identification are candidate proofs, with the unsplit (Bang) joint the
-classification's highest-risk step. Single-seat authored (the derivation
+classification's highest-risk step. Single-author (the derivation
 package's fence); the package records a second, independent implementation
 exercising Lemma B's lexicographic tie branch and Lemma C's exact
 value on every lex-tie schedule of the census (380 schedules, 14,391

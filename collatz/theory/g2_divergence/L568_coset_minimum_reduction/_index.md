@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L568_coset_minimum_reduction
 desc: |
   L568 (elementary coset dictionary + conditional reduction --
-  refuted as stated by the pool2 pooled verification, re-scoped
+  refuted as stated by pooled fresh-context verification, re-scoped
   in place): for every odd D >= 3 and unit b, the
   zero-run/twin/sieve dictionary holds unconditionally; IF an
   exhaustive bidirectional inventory theorem carries lift,
@@ -73,8 +73,8 @@ and
 remain at their predecessor paths. They target L568's corrected object, but no
 local L568 route directory is asserted. The planted-S-unit probe fired that
 route's declared kill condition at its probed range (A,K <= 12; the surviving
-terrain is A,K <= 8) -- re-scope or grave sits with the g2p front's adoption
-docket.
+terrain is A,K <= 8) -- whether to re-scope or grave that route is an open
+decision recorded here.
 
 **Significance.** This is the board's center gate, carried at its warranted
 strength. The elementary coset dictionary -- zero-run law, z_max formula, run
@@ -129,14 +129,14 @@ reads; the edge asserts navigation, no standing moves.
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
-pooled fresh-context verification charged to refute it -- the pool2 steward,
-whose report is committed at this claim's
-`evidence/verify/report.md` (lot 4), with its
+pooled fresh-context verification charged to refute it, whose report of
+record is committed at this claim's
+`evidence/verify/report.md`, with its
 runnable harness beside it at
 `evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: the unconditional elementary
 dictionary plus the conditional reduction. The original statement is
-superseded -- retained in git and quoted whole in the report's lot-4
+superseded -- retained in git and quoted whole in the report's
 restatement -- and, per the L416--L419 precedent, a superseded statement stays
 citable, never relied on. The elementary layer stands with proof: in the
 inverse-doubling digit recurrence an even state is halved until it first
@@ -174,22 +174,24 @@ leg above checks the current card; the frozen reconstruction is not part of
 this top-level aggregate.
 
 **Verification notes (author-side; tier language unchanged).** The elementary
-layer carries three independent re-derivations beyond the author leg. First, the
-pool2 steward's structurally disjoint exact-arithmetic harness -- 13,230 unit
+layer carries three independent re-derivations beyond the author leg. First,
+the pooled verification's structurally disjoint exact-arithmetic harness
+(`evidence/verify/harness/`) -- 13,230 unit
 pairs over odd 3 <= D <= 255, 909,774 small-case digits, and both signs at
 four selected S-unit conductors -- found no defect in the dictionary clauses
 (1)--(3). Second, a separately written author-side re-derivation re-walked the
-whole derivation independently with its own harness, reproduced the pool2
-sweep totals exactly from an independent implementation, and added two riders:
-the exactness identity S*D = b*(2^P - 1) tying one period's digit polynomial S
-to the expanded rational -b/D, and the no-all-odd-coset lemma (no coset of <2>
-is all-odd in canonical representatives, so z_max >= 1 always). Both are
+whole derivation independently with its own harness, reproduced the pooled
+verification's sweep totals exactly from an independent implementation, and
+added two riders: the exactness identity S*D = b*(2^P - 1) tying one period's
+digit polynomial S to the expanded rational -b/D, and the no-all-odd-coset
+lemma (no coset of <2> is all-odd in canonical representatives, so z_max >= 1
+always). Both are
 author-side verification notes: the row stays tier 0, and only an isolated
 verify child moves tiers. Third, the elementary layer and the 18-cell
 table carry the structurally disjoint reproduction leg at
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint_harness/_index|evidence/verify/disjoint_harness/]],
-adopted with a later isolated non-author pass (a fresh-context verify
-steward dedicated to this row, pin `363fde28`) that returned
+adopted with a later isolated non-author pass (a fresh-context
+verification dedicated to this row, pin `363fde28`) that returned
 refuted-as-stated on the pinned finite-data/reproducibility surface -- the
 elementary dictionary, the conditional reduction clause, and all 18 exact
 cells surviving by name -- see
@@ -203,7 +205,8 @@ counterexample 39/3 = 13, whose quotient occurs only at offset 202742 --
 outside the ruled window -- so the sieve lemma is a full-period statement,
 never a windowed one.
 
-**Defect record (pool2, lot 4).** The exact defects of the superseded
+**Defect record (from the pooled verification report).** The exact defects of
+the superseded
 statement, each with the audit's finding:
 
 | Defect | Audit finding |
@@ -239,14 +242,14 @@ context, not consumption.
 
 ## Roadmap
 
-- [x] Refuted as stated by the pool2 pooled verification (lot 4) and
+- [x] Refuted as stated by pooled fresh-context verification and
   re-scoped in place onto the warranted clause set: the elementary
   dictionary (unconditional, with proof above) plus the conditional
   reduction. The defect record above carries the exact findings.
 - [x] The elementary layer's derivation independently re-walked twice
-  (pool2's structurally disjoint harness; a second author-side
-  re-derivation with identical sweep totals and the S*D = b*(2^P - 1)
-  exactness rider) -- author-side notes, tier unchanged.
+  (the pooled verification's structurally disjoint harness; a second
+  author-side re-derivation with identical sweep totals and the
+  S*D = b*(2^P - 1) exactness rider) -- author-side notes, tier unchanged.
 - [x]
   [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_table_pass/_index|windowed_table_pass]]
   -- MET at recorded standing: the independent adversarial recomputation is
@@ -309,7 +312,7 @@ context, not consumption.
    corollary must now be written against the lead's exact loss law, or the
    fence redrawn; it is the first construction step toward the inventory
    theorem the conditional reduction assumes.
-3. The co-tending wave, ranked into the inventory obligation (adoption
+3. The co-tending leads, ranked into the inventory obligation (adoption
    recorded; CONSUMPTION fenced behind the pooled verify-before-consume
    pass now staged):
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/_index|anchor_transport_inventory]]
@@ -323,9 +326,9 @@ context, not consumption.
    (the absence heuristic falsified 13/14 with exact certificates; the
    surviving obstruction is LOCATION/ANCHORING -- the refine is
    zero-anchor coupling or the frequency-side h <= 2^{2S}/q). The
-   E-4/imprimitive_telescope spawn ruling (the non-coprime compatibility
-   fiber) rests at this front's pen, ranked into the next spawn wave.
-   SECOND CO-TENDING WAVE (port, adopted/ranked 135.1 into this same
+   E-4/imprimitive_telescope ruling (the non-coprime compatibility
+   fiber) is open, not yet made.
+   SECOND CO-TENDING GROUP (adopted into this same
    obligation; same consumption fence):
    [[research/g2_divergence/coset_minimum_reduction_l568/leads/import_triviality_frontier/_index|import_triviality_frontier]]
    ADOPTED (the Burgess import bar strengthened -- the deepest published
@@ -347,7 +350,7 @@ context, not consumption.
    E-4/imprimitive_telescope and the T8'(iv) quarter-cut.
    CONSUMPTION FENCE: these contributions require independent verification
    of the anchor_transport_inventory they consume. Its independent audit
-   (pool9, lot c) found anchor_transport_inventory
+   (a later pooled fresh-context verification) found anchor_transport_inventory
    refuted-as-stated -- item 1's licensed-record iff fails at the exact
    witness u = 3^5 = 243 between rungs (8,5) -> (19,12) (every unit and
    budget filter passes while licensed membership holds only at the
@@ -356,7 +359,7 @@ context, not consumption.
    coordinate bijection with its inverse/lift/budget inequalities, the
    collision decidability and six-rung census, the capped
    canonical-offset counts, and the budget-reach lemma survived
-   refutation at the tier-0 pen (no promotion). The consumption fence
+   refutation, recorded at tier 0 (no promotion). The consumption fence
    STANDS, sharpened: no consumer cites item 1's licensed-record iff or
    item 5's Zone-I sentence; the surviving arithmetic stays
    adoption-recorded at tier 0 until the lead's statement repair lands.

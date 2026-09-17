@@ -235,9 +235,9 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 
 ## Refutation and remint (of record)
 
-The pool3 verify pass
+The pooled fresh-context verification pass
 ([[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|its
-lot-2 report, retained in the remint's verification lane]]) returned
+report, retained in the remint's verification lane]]) returned
 **refuted-as-stated** on the minted statement above, with three named
 defects — the window-price display, the all-phase endpoint clause, and
 the L320(c) citation — and the core surviving whole (the plateau, D+,

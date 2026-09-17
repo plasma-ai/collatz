@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L565_ks_mass_closing_composite
 desc: |
   L565 (conditional KS-mass cashing lemma -- refuted as stated by
-  the pool2 pooled verification, re-scoped in place): under five
+  pooled fresh-context verification, re-scoped in place): under five
   named financing hypotheses (exhaustive window-class allocation,
   per-class charge/count caps, an all-levels up-exit tail,
   convention routing, dominance over sum_j j R_j 2^{-j}) the
@@ -96,21 +96,21 @@ with L343, the statement's setting: T(x) = (3x+1)/2 for odd x and x/2 for even
 x on distinct-values positive T-orbits (all divergent orbits)]].
 
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L565 as the closing composite of its spray frontier: the KS-mass
-bound financed leg by leg, whose two-band closure would pay both
-cells of the floor]].
+L565 as the DIV face's conditional KS-mass cashing lemma: refuted as
+stated and re-scoped in place, with its ledger conclusion supplied by
+L651 at that row's live tier and the floor itself held by L683]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original unconditional statement was **refuted as stated** by
-independent pooled fresh-context verification charged to refute it -- the pool2
-steward, whose report is committed at this claim's
-`evidence/verify/report.md` (lot 1), with its
+independent pooled fresh-context verification charged to refute it, whose
+report of record is committed at this claim's
+`evidence/verify/report.md`, with its
 runnable countermodel harness beside it at
 `evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: a conditional cashing lemma
 whose five hypotheses name exactly what the refutation showed missing. The
 original statement is superseded -- retained in git and quoted whole in the
-report's lot-1 restatement -- and, per the L416--L419 precedent, a superseded
+report's restatement -- and, per the L416--L419 precedent, a superseded
 statement stays citable, never relied on. What survives, warranted: the
 primary arithmetic implication (O(j) charge against an eventual
 O(2^j/j^3) count); the low-chain ST-free implication (O(j^2) charge against
@@ -125,8 +125,8 @@ functions Theta_eps(j) and r(j) + 1; and the conditional cashing through
 1, with L343 already discharging the hover channel. No unconditional bound on
 the actual lifetime counts N^bT_j, no exhaustive partition of actual runs, and
 no DIV closure survives. The exact-arithmetic author leg (`evidence/main.py`,
-the caps as named hypotheses) and the independent pool2 leg both support the
-surviving arithmetic; the pool2 leg additionally supplies logical
+the caps as named hypotheses) and the independent verification leg both support
+the surviving arithmetic; that leg additionally supplies logical
 countermodels proving that finite certification plus quoted slopes does not
 entail the universal orbit assertion.
 
@@ -178,13 +178,14 @@ nonmovable theorem signs `2^{E+1}>3^g` (positive affine carry from `3x+1`),
 L330(c)'s `#up=#down+1`, and carry positivity. The split provides no
 sign-blind kill; it is only a conditional financing schema.
 
-**Defect record (pool2, lot 1).** The exact defects of the superseded
+**Defect record (from the pooled verification report).** The exact defects of
+the superseded
 statement, each with the audit's witness or missing-warrant citation:
 
 | Defect | Location / type | Audit witness or missing warrant |
 |---|---|---|
 | G1, composed write-up | Missing entailment | No disjoint/exhaustive allocation of every entry R_j to the charged window classes; L539 merely quotes the all-other-classes conclusion. |
-| G2, up-window tail | Infinite-family gap | The exact range stops at j = 100000. The pool2 countermodel N_j = 0 up to 100000, N_j = floor(2^j/j) afterward satisfies the finite-range package and has every charged term at least 83/250. |
+| G2, up-window tail | Infinite-family gap | The exact range stops at j = 100000. The verification's countermodel N_j = 0 up to 100000, N_j = floor(2^j/j) afterward satisfies the finite-range package and has every charged term at least 83/250. |
 | G3, Lemma-ST scope | Quantifier/scope gap | ST is stated for crossing windows; the superseded statement applied it to every beyond-threshold non-dipping window. The j^4 fallback is only conditional until its cap covers the same exhaustive class. |
 | G4, convention/threshold pin | Definition gap | The superseded statement substituted rounded leading slopes for the exact functions. The exact countermodel Theta-hat(j) = ceil(6637 j / 10000), R-hat(j) = floor(6309 j / 10000) + 2 has equality at j = 40. |
 | Source caps | Contract-(e) and content gap | L536--L539 are tier 0 and their own evidence expressly does not prove the cocycle/Paley-Zygmund theorem, hidden-factor count, far-band asymptotic, visit cap, or class partition. |
@@ -199,8 +200,7 @@ both summable and uniformly strictly sub-duplicating, so every witness of bare
 sub-duplication is irregular at some scale), and its Theorem R converts
 level-uniform content feasibility into finite-antichain packing -- prosecutable
 on the pinned beyond-Theta tube family, exactly the window family this row's
-hypotheses charge. Its tier-1 standing is read live from the ledger; the
-countersign is the root's.
+hypotheses charge. Its tier-1 standing is read live from the ledger.
 
 **What this claim does NOT assert (G5).** FLOOR additionally needs
 kill(FD) -- delivered only through
@@ -219,23 +219,23 @@ L565 remains a valid conditional theorem schema: none of its five hypotheses
 or implications is retracted.  Its stated conclusion
 `sum_j j R_j 2^{-j}<infinity` is the target of L651 (tier read live), which
 supplies it on every divergent positive orbit using the per-window census and
-run injection with none of L565's clauses.  **Grading of record (pool9 pooled
-verification, lot a):** the retirement of the five-clause financing program
-rode L651's pinned sharp-route proof chain and is refuted-as-stated at that
-chain; L651's proof is restated in place at the conservative census exponent
-(139/140), and the retirement re-arms only when that restatement survives a
-fresh adversarial audit.  Until then the retirement is not of record; the
-fenced reading (no carry-flatness/DECAY route charges those clauses merely to
-re-buy the ledger L651 targets) stands as working advice at L651's tier-0
-standing, and the window classification remains usable only for a separately
-named non-ledger payoff.
+run injection with none of L565's clauses.  **Grading of record (pooled
+fresh-context verification):** the retirement of the five-clause financing
+program rode L651's pinned sharp-route proof chain and is refuted-as-stated
+at that chain; L651's proof is restated in place at the conservative census
+exponent (139/140), and the retirement re-arms only when that restatement
+survives a fresh adversarial audit.  Until then the retirement is not of
+record; the fenced reading (no carry-flatness/DECAY route charges those
+clauses merely to re-buy the ledger L651 targets) stands as working advice at
+L651's tier-0 standing, and the window classification remains usable only for
+a separately named non-ledger payoff.
 
 ## Roadmap
 
-- [x] Refuted as stated by the pool2 pooled verification (lot 1) and
+- [x] Refuted as stated by pooled fresh-context verification and
   re-scoped in place onto the warranted conditional clause set; the defect
   record above carries the exact witnesses.
-- [x] Adopted onto the owning front's working board at tier-0 standing,
+- [x] Adopted at tier-0 standing,
   with the price note of record: this row's target ({divergent and
   cofinally tame} empty, via FLOOR) buys MORE than the frozen DIV face
   needs — the H2 conjunct is unspent here, and the H2-restricted
@@ -257,7 +257,7 @@ named non-ledger payoff.
   [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] (tier read
   live): the target sum_j j R_j 2^{-j} < infinity is supplied on every
   divergent positive orbit with none of hypotheses (1)--(5) -- the
-  independent-target-discharge section above, which carries the pool9
+  independent-target-discharge section above, which carries the
   grading of record: the retirement re-arms only when L651's conservative
   restatement survives a fresh audit. L565 itself is neither refuted nor
   stale.

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:12:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence
@@ -27,8 +27,6 @@ strictness, empty-count edge. No gap found; author-side pass only.
 [[research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence/proof_audit|proof_audit]]: Four-step candidate derivation of the band form; the only
 non-word import is L581's existing L326(iii)/L325(c) bridge.
 Tier-0 lead record.
-
-[[research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence/results.json|results.json]]: ...
 
 [[research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence/verify/_index|verify/]]: Independent verification lane for the band-form escape route: the proof-audit README and verify_band_form.py, an exact attack leg disjoint from the author probe -- it iterates actual shortcut-Collatz orbits by integer value, shifts the tail origin, recomputes odd returns by the Syracuse valuation primitive, checks the L325(c) tail-factor bridge and the local band assertions, and executes two hypothesis-teeth controls.
 

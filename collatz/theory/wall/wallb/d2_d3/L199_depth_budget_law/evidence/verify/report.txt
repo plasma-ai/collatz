@@ -2,32 +2,31 @@
 
 ## Header block
 
-- **Vehicle**: the independent verification node — fresh-context verify
-  steward under `wiki/nodes/verify.md`, commissioned by the author
-  branch's commissioning manager.
+- **Vehicle**: the independent verifier — a fresh-context verification
+  under `wiki/nodes/verify.md`, commissioned by the author branch's
+  commissioning manager.
 - **Branch**: the author branch at freeze (the verifier runs on its own
   branch off it).
 - **Pinned commit**: `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`.
-- **Artifact read** (committed bytes only, via `git archive <pin>` into node
-  scratch; never a working tree) — rooted paths:
+- **Artifact read** (committed bytes only, via `git archive <pin>` into the
+  verifier's scratch; never a working tree) — rooted paths:
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/_index.md`
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/_proof.md`
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/_index.md`
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/main.py`
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/doors/_index.md`
   - `math/wall/wallb/d2_d3/L199_depth_budget_law/doors/sporadic_deep_enders/_index.md`
-- **Also read**: live `math/lemmas.md` (SENTINEL reconciliation at PLAN and
-  the (e) reads at filing time); `wiki/nodes/verify.md` (whole);
+- **Also read**: live `math/lemmas.md` (the sentinel reconciliation at the
+  start and the (e) reads at filing time); `wiki/nodes/verify.md` (whole);
   `tools/tools/core/maps.py` and `tools/tools/core/harness.py` (this
   branch's committed shared package — map-convention confirmation and the
   Checker output protocol); `math/g0_cycles/_index.md` at the pin (the
   bare-"L7" disambiguation passage, see finding F2).
-- **Harness**: the verify steward's attack harness, adopted whole at
+- **Harness**: the verifier's attack harness, adopted whole at
   `evidence/verify/` in this claim directory — seven legs, each with rerun
   instructions in its header;
   `bash math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/verify/run_all.sh`
-  runs every leg and exits 0 iff all pass (in the verify node,
-  `scripts/test.sh` invoked it). Exact-arithmetic discipline:
+  runs every leg and exits 0 iff all pass. Exact-arithmetic discipline:
   every claim-bearing computation in every leg is Python arbitrary-precision
   integer arithmetic; no floats appear anywhere in the legs.
 
@@ -299,31 +298,27 @@ under the concurrent wallb verification), L167 `proved`/tier 1, L196
 
 ## Independence section
 
-- **Subscription check** (charter self-check at first PLAN, re-checked at
-  EXECUTE): `fractal radio subs` — EMPTY at every check this run (header
-  row only; nothing auto-wired, nothing to unsubscribe, nothing
+- **Subscription check**: the subscription table was empty at every check
+  this run (nothing auto-wired, nothing to unsubscribe, nothing
   subscribed before this verdict).
-- **Inbox arrivals**: `fractal radio messages` — 0 unread, 0 total at
-  PREPARE, PLAN, EXECUTE start, and verdict filing. No arrival UUIDs to
-  log; no KILL/STOP received. The seal was never exercised because
-  nothing arrived.
-- **Four isolation facts** (each read from command output this
-  iteration, recorded in `memory/isolation.md`):
+- **Inbox arrivals**: no message was received at any check from the start
+  through verdict filing; no stop instruction arrived. The seal was never
+  exercised because nothing arrived.
+- **Four isolation facts** (each read from command output):
   1. Worktree committed-clean, no merge state: `git status` → "nothing to
      commit, working tree clean"; no MERGE_HEAD;
      `git log --merges` from the author branch to HEAD → empty.
   2. Merge-base against the parent branch:
      `git merge-base` of HEAD and the author branch =
      `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, equal to the pin,
-     recorded at first iteration (16.1) — unmoved (this is the first and
-     verdict-filing iteration).
+     recorded at the first check — unmoved through verdict filing.
   3. Pin resolves: `git cat-file -e 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
-     → exit 0 (checked at PREPARE and again at EXECUTE).
+     → exit 0 (checked at the start and again before filing).
   4. Artifact read from committed bytes:
      `git archive 9c3fef7… math/wall/wallb/d2_d3/L199_depth_budget_law`
-     extracted into node scratch (`tmp/artifact/`, 6 files) — the only
-     bytes of the claim this verification read; leg H re-extracts from the
-     pin on every run.
+     extracted into the verifier's scratch (`tmp/artifact/`, 6 files) — the
+     only bytes of the claim this verification read; leg H re-extracts from
+     the pin on every run.
 
 ## Disjointness of the reproduction legs (named, per contract)
 

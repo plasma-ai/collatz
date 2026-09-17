@@ -21,10 +21,10 @@ candidate record at tier 0 and makes no promotion.
 ## Surface 1: frozen all-parts package
 
 At frozen commit `481aa091a36a0ab7c77f9bca3de595b024b3ff88`, the candidate
-verdict is **refuted-as-stated**. The docket included a `Pi^0_2` preamble absent
-from the authenticated four-file tree, and a separate mutation showed that the
-exact 2 M / 2 R / 5 C census was not exit-determining. These are verdicts on the
-frozen package, not on later repaired bytes.
+verdict is **refuted-as-stated**. The commission included a `Pi^0_2` preamble
+absent from the authenticated four-file tree, and a separate mutation showed
+that the exact 2 M / 2 R / 5 C census was not exit-determining. These are
+verdicts on the frozen package, not on later repaired bytes.
 
 ## Surface 2: mathematical core at the same pin
 
@@ -39,8 +39,8 @@ The preserved exact legs are `cycle2_lot_a_scaling.py`,
 `cycle2_lot_a_docket_presence.py`, and
 `cycle2_lot_a_coverage_mutation.py`. The latter two target a `git archive` of
 the frozen pin; their artifact-root and scratch-root arguments preserve that
-boundary. They are byte-identical adoptions of the verify steward's
-child-memory harness originals `lot_a_scaling`, `lot_a_docket_presence`, and
+boundary. They are byte-identical adoptions of the verifier's
+harness originals `lot_a_scaling`, `lot_a_docket_presence`, and
 `lot_a_coverage_mutation`.
 Representative reruns from the repository root:
 

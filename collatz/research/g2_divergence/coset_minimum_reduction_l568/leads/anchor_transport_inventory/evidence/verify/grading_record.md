@@ -3,10 +3,10 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport
 title: Report-contract grading record
 desc: |
   The report reviewer's grading record for the fresh-context
-  adversarial pass over the compositions docket's inventory half
+  adversarial pass over the compositions commission's inventory half
   (components C5-C8): the accepted verdicts of record and the
   report-review classification of the (e) dependency record on
-  C8.  The docket report of record is adopted whole on
+  C8.  The commission's report of record is adopted whole on
   bare_spine_composition's verify surface.
 tags: []
 sources: []
@@ -22,7 +22,7 @@ repository's independent verification requirements.
 
 Source report:
 [[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/report|report.md]]
-(the steward's report of record, adopted whole on the docket's
+(the verifier's report of record, adopted whole on the commission's
 bare-spine surface; C1-C4 are graded there).
 
 ## Accepted verdicts of record

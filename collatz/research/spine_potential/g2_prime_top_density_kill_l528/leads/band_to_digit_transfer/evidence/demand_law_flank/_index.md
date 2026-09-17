@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank
 desc: |
-  Exact-integer evidence for the demand-law flank (the root front's
-  construction folded into this lead): main.py (greedy word, formula
+  Exact-integer evidence for the demand-law flank (a construction
+  from another page folded into this lead): main.py (greedy word, formula
   (11), band/strip/carry, the cylinder tower on T, factor counts vs
   O(q^4), collision/c-family certificates, the firing condition on
   orbit data, the positive-entropy boundary word);

@@ -25,4 +25,4 @@ independent fresh-context refutation pass, then the mint.
 ***
 
 The shelf holds sharpenings and successor statements of the count
-escape, filed for the owning front to adopt, rank, or grade dead.
+escape, filed for the owning program to adopt, rank, or grade dead.

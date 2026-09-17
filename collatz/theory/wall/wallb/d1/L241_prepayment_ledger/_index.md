@@ -197,7 +197,7 @@ consumed the bridge). The unresolved faces are doors: the
 checkpoint-depth tower (the e2_8(iii) named gap) and the density band
 above delta*_B.
 
-**Downstream consumption exposure (pool9 pooled verification, lot c).**
+**Downstream consumption exposure (from a pooled fresh-context verification).**
 The
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/pd_predecessor_closure/_index|pd_predecessor_closure]]
 lead on L528's ladder declares W2i -- this row's per-step recurrence

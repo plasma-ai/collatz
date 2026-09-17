@@ -65,7 +65,7 @@ lead on [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s
 ladder at that lead's own tier-0, author-recorded standing, riding
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2).
 
-**Source-scope ruling of record (pool9 pooled verification, lot a).**
+**Source-scope ruling of record (pooled fresh-context verification).**
 The lead's sharp-vs-conservative exponent question is ruled
 CONSERVATIVE: the sharpened 138/139 route is an internally correct
 integer certificate that no frozen, auditable source statement
@@ -77,7 +77,8 @@ closed-form tail stands, and the constant 343000000 is retained by
 recomputation, never silently. The pinned sharp-route proof is
 refuted-as-stated by that pass; the conservative restatement in the
 proof page is the candidate proof of record, tier 0, awaiting fresh
-whole-row adversarial verification (the OPEN ITEM docket below).
+whole-row adversarial verification (the outstanding-verification
+section below).
 
 **Significance.** This is
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s stated
@@ -87,7 +88,7 @@ five financing clauses: run injection is free from maximality, and the
 census power saving buys exactly the factor j (and every polynomial
 factor) that the five-clause program was assembled to finance. The
 retirement of L565's schema as a route to its own conclusion is a
-consequence surface riding THIS row's proof chain: the pool9 pass
+consequence surface riding THIS row's proof chain: that pooled pass
 refuted the pinned sharp-route chain as stated, so the retirement is
 not of record until the conservative restatement survives a fresh
 audit (the grading note is carried on L565's page); the window
@@ -106,20 +107,21 @@ dossier, and no twin counterpart is filed.
 
 - [x] Minted from the KS-LEDGER section of the
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]
-  lead, which posed the row as a filing question for the owning front.
+  lead, which posed the row as a filing question.
   Tier 0; machine gate green (the proof's arithmetic legs in exact
   integer/Fraction arithmetic).
 - [x] The discharge note on
   [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s page
-  carries the pool9 grading: the retirement rides this row's chain and
+  carries the grading of record: the retirement rides this row's chain and
   re-arms only when the conservative restatement survives a fresh
   audit; L565 is neither refuted nor stale.
-- [x] The sharp-vs-conservative exponent ruling landed (pool9, lot a):
+- [x] The sharp-vs-conservative exponent ruling landed (pooled verification):
   conservative 139/140 selected; the pinned sharp-route proof
   refuted-as-stated; the constant recomputed and restated in place at
   the conservative exponent -- never silently retained.
 - [ ] Fresh whole-row adversarial verification of the conservative
-  chain -- the OPEN ITEM docket below; no promotion before that pass.
+  chain -- the outstanding-verification section below; no promotion
+  before that pass.
 
 ## Outstanding independent verification
 
@@ -131,7 +133,7 @@ N_j <= 8(j+1)2^{(139/140)j} over L683's dossier from the source's
 printed certificates only (the ruled route; the sharp 138/139 integer
 certificate stays a lead-internal fact, never the census input) --
 together with fail-loud repairs of that lead's evidence gates (the
-pool9 pass found ledger_census.py printing a red boolean and exiting 0,
+pooled pass found ledger_census.py printing a red boolean and exiting 0,
 and ks_ledger_discharge.py floating where its page says Fraction);
 then (2) this row's conservative restatement whole -- run injection,
 head, the q = 140 tail-majorant certificate, the all-m moment clause --

@@ -56,9 +56,14 @@ where the seed layout used node-dir paths. The graded report is
 preserved beside the legs as `report.txt`; it, `README.txt` and the
 docstrings of `leg_b_forward_affine.py` and `leg_c_lemma_attacks.py`
 are the verifier's documents, edited in place under convention 9 to
-name the author branch and the verification vehicle by role, with
-their subject revision, paths, read scopes, checks, findings and
-verdict unchanged. Revision
+name the author branch and the verification vehicle by role and to
+reduce the report's independence section to its facts (the
+subscription table empty, no message received, the four isolation
+facts) without the original's messaging command names, counts and step
+names, with their subject revision, paths, read scopes, checks,
+findings and verdict unchanged. The same role wording is applied to
+the `run_all.sh` header, `README.txt` and the docstring of
+`l247lib.py`. Revision
 `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
 history. The reviewed pages at it are preserved as plain files under
 `../assets/frozen_subject_9c3fef71/`: `_index.md.txt`, `_proof.md.txt`,

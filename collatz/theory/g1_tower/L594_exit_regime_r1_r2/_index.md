@@ -112,22 +112,22 @@ regenerates and nothing beyond it.
 
 ## Current standing
 
-Proved as repaired, tier 1 — asserted by the commissioning front (root
-countersign flagged), never the author's seat; the statement above is
+Proved as repaired, tier 1 — asserted on the independent verification
+recorded below, never by the author; the statement above is
 the repaired statement, and the refuted verdict attaches to the
-pre-repair statement only. A second independent cycle (the root pool's second-cycle docket,
-lot 2, structurally disjoint from the first vehicle) refuted the
-pre-repair card AS PRINTED on two defects, graded at the root pen: (1)
-R-2's proof consumes L579(iv) load-bearing at tier 0 while the
+pre-repair statement only. A second independent cycle (a pooled pass
+structurally disjoint from the first) refuted the pre-repair card AS
+PRINTED on two defects, graded in the commissioning chain, not by the
+author: (1) R-2's proof consumes L579(iv) load-bearing at tier 0 while the
 pre-repair card labeled the result `proved` — the composition is valid
 but the result is CONDITIONAL until L579(iv) survives an independent
-pass (and L579 is itself refuted-as-stated in the owner's adjudication
-wave, so the condition is live); (2) the exact wild-subcorpus census is
+pass (and L579 is itself refuted-as-stated in the owner's adjudication,
+so the condition is live); (2) the exact wild-subcorpus census is
 not reproducible from the frozen artifact (its generator is absent — an
 unauditable whole-statement clause; the count was not numerically
 contradicted). R-1 SURVIVES both cycles outright (the cofactor law
 `s(b·2^{d′+g} − a·3^d) = 2^g − 1`, coprimality at `g = 1` immediate).
-Repair is the owner's pen: restate R-2 as an explicit conditional (or
+Repair falls to the owner: restate R-2 as an explicit conditional (or
 prove the bounded-tail exclusion in place), and commit the census
 generator with pinned counts or delete the census sentence. The repair
 executes exactly that shape, on the conservative branch of both
@@ -138,12 +138,12 @@ the statement keeping exactly the counts the committed evidence
 regenerates (the full-corpus identity census and the firing mutation
 control), labeled as such. The tier gate recorded with that repair —
 L579's repaired card surviving a verification pass — has since cleared:
-L579 survived the repair-wave docket's isolated blind pass
+L579 survived the post-repair verification's isolated blind pass
 refutation-failed and holds tier 1 (read live). The paragraph below
 records the FIRST cycle's result, kept for the record.
 
-First cycle: authored and verified same-chain
-(non-author within the front). The pinned statement survived an
+First cycle: authored and verified same-chain (a non-author pass
+within the authoring chain). The pinned statement survived an
 independent fresh-context adversarial verification charged to refute it,
 reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`:
 R-1 is proved outright under that pass (the substitution
@@ -154,13 +154,12 @@ the infinitely-often quantifier) failed — and the census totals
 reproduced on a disjoint direct-anchor route. The tier assertion's gate is
 CLEARED on both legs: L577's leg is met (the pooled dependency-ordered
 pass adjudicated L577 refutation-failed; the ledger row holds tier 1),
-and L579's leg is met (the repaired card survived the repair-wave
-docket's isolated blind pass refutation-failed; the ledger row holds
+and L579's leg is met (the repaired card survived the post-repair
+verification's isolated blind pass refutation-failed; the ledger row holds
 tier 1). This row's own independent fresh-context verification survived
 at the pin above (R-1 outright; R-2 as exactly the explicit conditional
-on L579(iv) it states), so the row is asserted tier 1 by the
-commissioning front — never by the author's seat — with the root
-countersign flagged on the radio. The consequence
+on L579(iv) it states), so the row is asserted tier 1 on that
+record — never by the author. The consequence
 sentence is pinned to its colon clause's narrow reading in the statement. Row
 citations read live tiers: L379 tier 1 (fenced to hop identities), L577
 and L579 tier 1, L428 open (machinery citation).
@@ -170,7 +169,7 @@ and L579 tier 1, L428 open (machinery citation).
 - [x] Statement (both parts, with the census fact's rung named inside),
   proof, and runnable evidence with pinned census counts filed; the
   rank-1 door's clause-1 repair and refuting-mechanism blocks point here.
-- [x] Statement repair per the second-cycle verdict (owner's pen): R-2
+- [x] Statement repair per the second-cycle verdict (by the owner): R-2
   explicitly conditional on L579(iv); the unreproducible wild-subcorpus
   census sentence deleted, the reproducible counts kept and labeled.
 - [x] Independent fresh-context adversarial verification (run at the pin
@@ -178,9 +177,8 @@ and L579 tier 1, L428 open (machinery citation).
   consequence sentence pinned to its colon clause's narrow reading).
 - [x] Tier assertion: both gate legs met (L577 refutation-failed under
   the pooled dependency-ordered pass; L579's repaired card
-  refutation-failed under the repair-wave docket's isolated blind pass)
-  — asserted tier 1 by the commissioning front, root countersign
-  flagged.
+  refutation-failed under the post-repair verification's isolated blind
+  pass) — asserted tier 1 on those records.
 
 **Next:**
 

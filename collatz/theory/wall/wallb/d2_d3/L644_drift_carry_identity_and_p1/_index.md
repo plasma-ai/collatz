@@ -163,7 +163,8 @@ adversarial verification. This claim is the P+ arm's instrument and
 the corridor fence for L247's F-a door; the door page carries the
 consequences (the P+ arm section and the location form).
 
-POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7 independently rederived (I),
+FRAGMENT-SURVIVAL NOTE. A pooled fresh-context verification
+independently rederived (I),
 P1/C1, the event-side carry identities, and the stated local
 clauses on 55 genuine first events. The repaired L645 row changes
 only the transition out of a margin event. L644(I) and every
@@ -174,8 +175,8 @@ The refuted sqrt-composition remains dead. This repair is
 author-recorded and does not replace the owed fresh whole-row
 verification.
 
-POOL-9 CONSUMPTION-EXPOSURE NOTE (lot b of the sealed five-lot
-docket). The pooled fresh-context audit of L645 rules that its
+CONSUMPTION-EXPOSURE NOTE. The pooled fresh-context audit of L645
+rules that its
 T8'(iv) word-only quarter-cut and its stated negative-arm identity
 consume L644(I) LOAD-BEARING at this row's tier-0, author-recorded
 standing -- neither proved locally there nor a same-batch result --
@@ -267,10 +268,9 @@ C source (see the scan_ext_c page; ~minutes at -O3).
 - [x] (I), P1, C1, (K weakened to forced thresholds), (L), (V),
   (B) recorded with proofs; six machine legs green.
 - [x] Refuted sqrt-composition fenced loudly in the statement.
-- [ ] VERIFY DEBT: fresh-context adversarial verification owed —
-  this claim enters the node's verify docket; tier 0 until that
-  pass lands. L645's T8'(iv) repair is gated on this row's (I)
-  (the pool-9 consumption-exposure note above).
+- [ ] VERIFY DEBT: fresh-context adversarial verification owed;
+  tier 0 until that pass lands. L645's T8'(iv) repair is gated on
+  this row's (I) (the consumption-exposure note above).
 - [ ] OPEN (from the extension): prove that (I)'s failure set is
   exactly the spike set rather than merely containing it; the
   one-epoch-per-pair characterization is machine-asserted on 524232

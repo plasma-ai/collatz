@@ -27,7 +27,7 @@ deliberately red negative control.
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/check_core.py|check_core.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/first_cycle_record|first_cycle_record]]: First-cycle survival record: an independent, non-author,
-fresh-context steward charged to refute the AP-ramp candidate at
+fresh-context verifier charged to refute the AP-ramp candidate at
 pinned commit 9aa42d28 returned refutation-failed — the collapse to
 a single Tschakaloff value, the specialized 2-adic Tschakaloff
 lemma, tail transport, and the family's DIV*-and-H1 membership all
@@ -41,7 +41,7 @@ retained; no tier moved.
 
 ## Second-cycle survival record (graded accepted)
 
-An isolated fresh-context verify steward attacked the R1/R2 core at
+An isolated fresh-context verifier attacked the R1/R2 core at
 commit `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; the pass was graded
 accepted and the core **survived — a second survived independent
 cycle** (the author-chain audit and the first independent cycle are
@@ -71,6 +71,6 @@ the mint HELD decision of record is the lead page's.
 
 **Still open:** the strip `1 <= h`, `h/c <= theta*`.
 
-The keeper leg `check_core.py` is the steward's instrument, adopted
+The keeper leg `check_core.py` is the verifier's instrument, adopted
 unchanged; `README` carries the rerun command and the named failing
 inputs.

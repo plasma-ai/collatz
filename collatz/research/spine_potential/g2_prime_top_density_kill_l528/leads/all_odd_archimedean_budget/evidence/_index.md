@@ -30,8 +30,8 @@ pinned onset at depth exactly 465, with the deepest surviving path's
 realized density, its headroom above (M2)'s floor, and the
 contrapositive length bound it tests. The wider measurements the lead
 quotes (the constraint-free 2683-depth tree, the 112-onset horizon
-sweep, the 450-hop certificate's margin trace) are the 4.11 detached
-chain records'.
+sweep, the 450-hop certificate's margin trace) are records of a detached
+earlier chain, not retained here.
 
 Printed tail of a green run:
 

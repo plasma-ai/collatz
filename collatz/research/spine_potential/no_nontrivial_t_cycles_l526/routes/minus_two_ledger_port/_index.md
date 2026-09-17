@@ -194,4 +194,4 @@ the first nonzero kill content on this route and would immediately
 call for reassessment; a foreign-tool bridge (theta-series or
 class-field statement
 about represented multiples of Delta) that couples to L371's strip
-would move the route to door-grade material for the owning front.
+would move the route to door-grade material for the owning program.

@@ -27,4 +27,7 @@ hypothesis check, exiting 0 only when the finite arithmetic passes,
 the preserved audit states the single-word tier-0 scope, and the
 primary source is held at its library card path. The transcendence
 theorem itself is consumed through the preserved audit, never
-machine-reproved.
+machine-reproved. The audit record is the auditor's document, edited in
+place under convention 9: one word of its inventory paragraph was replaced so
+that the unpreserved scripts are named by kind rather than by origin,
+keeping its subject, scope, findings and dates.

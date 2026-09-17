@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/pool8_lot4/README
-title: Lot 4 — m=2 kill plus adjacent-cluster re-scope
+title: m=2 kill plus adjacent-cluster re-scope (the pooled report's Lot 4)
 desc: |
-  Runbook for the lot-4 harness: run.sh extracts frozen commit
+  Runbook for the Lot 4 harness: run.sh extracts frozen commit
   5204a79c itself and reruns all three author engines by an
   independent route that never imports a target script. The m=2
   calculations and the width-three table survive; the largest-start
@@ -16,7 +16,7 @@ created: 2026-08-05T21:00:58Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Lot 4 — m=2 kill plus adjacent-cluster re-scope
+# m=2 kill plus adjacent-cluster re-scope (the pooled report's Lot 4)
 
 Run from anywhere inside the repository:
 

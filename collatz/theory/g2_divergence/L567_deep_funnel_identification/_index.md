@@ -1,8 +1,8 @@
 ---
 name: theory/g2_divergence/L567_deep_funnel_identification
 desc: |
-  L567 (conditional funnel transfer -- refuted as stated by the
-  pool2 pooled verification, re-scoped in place): the
+  L567 (conditional funnel transfer -- refuted as stated by
+  pooled fresh-context verification, re-scoped in place): the
   depth-mantissa identity v_2(x - x') = min(d, d') (d != d') or
   d + v_2(m - m') (d = d') holds unconditionally; L548's f = 1
   kernel identity stops at conductor 3^{2k_1}, not an L568
@@ -70,31 +70,32 @@ witnessed as one object from three directions]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
-pooled fresh-context verification charged to refute it -- the pool2 steward,
-whose report is committed at this claim's
-`evidence/verify/report.md` (lot 3), with its
+pooled fresh-context verification charged to refute it, whose report of
+record is committed at this claim's
+`evidence/verify/report.md`, with its
 runnable harness beside it at
 `evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: the depth-mantissa identity,
 the conductor/subgroup obstruction, and the conditional transfer. The original
 statement is superseded -- retained in git and quoted whole in the report's
-lot-3 restatement -- and, per the L416--L419 precedent, a superseded statement
+restatement -- and, per the L416--L419 precedent, a superseded statement
 stays citable, never relied on. What survives, warranted: the depth-mantissa
 identity, with elementary proof (subtracting the displays gives
 x - x' = 2^d m - 2^{d'} m'; for d < d' factor out 2^d and the remaining
 factor is odd, symmetrically for d' < d; for d = d' distinctness gives
-v_2(x - x') = d + v_2(m - m')) -- pool2 additionally checked 523,776 distinct
+v_2(x - x') = d + v_2(m - m')) -- the audit also checked 523,776 distinct
 odd pairs through 2047 and 344,405 nonvacuous expulsion scales; the
 conductor/subgroup obstruction (3^{2k} is not an S-unit conductor for k >= 1,
-and <8> has index 3 in <2> mod 3^{2k}), independently re-derived by pool2 by
+and <8> has index 3 in <2> mod 3^{2k}), re-derived by the independent audit by
 the mod-3/mod-8 plus LTE argument recorded on
 [[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]'s page -- the
-finite pool2 sweep is an independent check, not the proof of its unbounded
+finite audit sweep is an independent check, not the proof of its unbounded
 quantifier; and the conditional transfer, which is transitivity. The
 obstruction proves the funnel weld is MISSING; nothing on this page supplies
 it.
 
-**Defect record (pool2, lot 3).** The exact defects of the superseded
+**Defect record (from the pooled verification report).** The exact defects of
+the superseded
 statement, each with the audit's finding:
 
 | Defect | Audit finding |
@@ -130,7 +131,7 @@ kill(DIV).
 
 ## Roadmap
 
-- [x] Refuted as stated by the pool2 pooled verification (lot 3) and
+- [x] Refuted as stated by pooled fresh-context verification and
   re-scoped in place onto the warranted clause set; the defect record above
   carries the exact findings.
 - [x] The surviving arithmetic stands with proof on this page: the

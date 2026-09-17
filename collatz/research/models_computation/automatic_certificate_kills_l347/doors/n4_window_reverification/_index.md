@@ -56,7 +56,7 @@ specific to 3 states).
    accumulation; the pinned cores make warm-started replays cheap).
    Evidence-contract policy: solver dependencies do not enter
    `evidence/` — a solver-based re-establishment lives with the
-   verifying node's record, and this door then cites it.
+   independent verification's record, and this door then cites it.
 2. A solver-free exhaustive backtracking search over complete
    4-state machines: lazily assign the 16 transition entries along a
    trie of the obligation words, pruning on any forced verdict

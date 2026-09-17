@@ -38,8 +38,9 @@ python3 main.py
 
 Standard library/_index.md only; no third-party dependency, no network, no input file.
 Exit 0 means every leg is green; any failure prints its witness and exits 1.
-The frozen `output` beside this page is a convenience only — it carries zero
-evidentiary weight, and the run is the evidence.
+No transcript is retained beside this page: the run is the evidence, and
+`python3 main.py` prints the full transcript (redirect it to a scratch
+path to keep a disposable copy).
 
 ## What each leg decides
 

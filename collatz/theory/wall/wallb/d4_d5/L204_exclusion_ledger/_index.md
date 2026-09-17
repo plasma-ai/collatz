@@ -252,7 +252,7 @@ shape toward exceptional-set structure rather than budget arithmetic.
   regression).
 - [x] Contract-complete verification outcome booked: refuted as
   stated at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` by
-  the grade of the commissioning manager on an isolated
+  the grade of the commissioning grader on an isolated
   fresh-context verifier's report (locus = the compound EVEN3X1
   parenthetical; every other displayed clause survived attack; the
   adopted keeper legs and graded report live under

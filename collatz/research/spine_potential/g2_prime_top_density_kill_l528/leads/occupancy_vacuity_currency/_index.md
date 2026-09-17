@@ -69,7 +69,7 @@ a theorem may move wall text, and none is moved here.
 
 ## 1. The import question and both fronts
 
-The g2p front's standing obligation on its sub-critical families is
+The L528 program's standing obligation on its sub-critical families is
 non-archimedean. The RULING on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band_deficit_partition]]
 (consumed for exactly this) quantifies it: every route through the corner-word

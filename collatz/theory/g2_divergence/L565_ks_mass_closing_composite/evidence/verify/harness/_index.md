@@ -4,14 +4,14 @@ desc: 'The rerunnable refutation harness for L565: verify_l565.py, structurally 
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|..]]
 
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/README|README]]: Rebuild and rerun recipe for the pool2 lot-1 refutation leg verify_l565.py kept in this directory.
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/README|README]]: Rebuild and rerun recipe for the pooled verification's lot-1 refutation leg verify_l565.py kept in this directory.
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/verify_l565.py|verify_l565.py]]: ...
 

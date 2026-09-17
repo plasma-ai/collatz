@@ -193,7 +193,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    normalizations have the same extension on the corner class. No orbit
    quantifier remains.
 5. GAP — **the repulsion itself, with the anchored form corrected**
-   (owner: the door program for the windowed forms; this front for the
+   (owner: the door program for the windowed forms; this program for the
    mantissa side). The survey's weakest anchored form X1 (*for every
    corner word and every `C`, infinitely many `j` have
    `rep_{3^{D_j}}(c_j 2^{-N_j}) > C 2^{rho_j}`*) **collapses to the face
@@ -256,12 +256,12 @@ corner a fortiori (L577(C)/the freeze's transfer).
    +infinity` for every corner word. It restates the face wherever
    endpoint depths are bounded cofinally and carries genuine
    letter-indexed content when `delta_L -> infinity`, which the corner
-   hypotheses admit (scout calibration: the extremal word
-   `delta_L = L + 1` with tolls at the powers of two, exact through 64
-   blocks — no asymptotic claim). No pointwise rate uniform in the clock
-   alone exists: the seed-1 diagonal `(10)^k` attains the subcritical
-   floor `n_min(N_L) >= 2^{-rho_L} - Gamma_L` with equality, so the
-   living species is ledger-calibrated and uniform over ADAPTIVELY
+   hypotheses admit (an earlier calibration, not retained here: the
+   extremal word `delta_L = L + 1` with tolls at the powers of two, exact
+   through 64 blocks — no asymptotic claim). No pointwise rate uniform in
+   the clock alone exists: the seed-1 diagonal `(10)^k` attains the
+   subcritical floor `n_min(N_L) >= 2^{-rho_L} - Gamma_L` with equality,
+   so the living species is ledger-calibrated and uniform over ADAPTIVELY
    CHOSEN corner words. **Explicit members satisfy RATE with a limit, by
    macro-series transcendence** — for a macro-coded word the realizer is
    the 2-adic value of a power series at a rational argument, so
@@ -678,20 +678,20 @@ observations; ensembles and horizons as stated, nothing asymptotic):
   supersedes the old identity verdicts): the exhaustive wrap census was
   reproduced — 323,847 prefixes, 2,839,993 offsets, 6,286 wraps, all at
   `t - N = -4`, none at or right of the endpoint. Finite ensemble only.
-- **Adversarial corridor beam** (scout record, not rerun here): a
-  width-256 search with forced depth growth reached about quadratic
-  growth in `log2 n_min^+ - delta`, 452 bits at 40 blocks, saturating
-  its information floor `~ N_j - 2j`. Calibration; width pruning forbids
-  an asymptotic conclusion.
+- **Adversarial corridor beam** (an earlier calibration note, not retained
+  here and not rerun): a width-256 search with forced depth growth reached
+  about quadratic growth in `log2 n_min^+ - delta`, 452 bits at 40 blocks,
+  saturating its information floor `~ N_j - 2j`. Calibration; width
+  pruning forbids an asymptotic conclusion.
 - **Re-entry sharpening**: the exact identity
   `log2 G_j - rho_j = log2((n+1) P_j) - delta_j` explains why every
   realized corner orbit eventually re-enters at every index; only
   returns at growing depth remain informative.
-- **Greedy dodge**: the scout's deterministic greedy adversary on
-  `{(2,1), (3,1), (4,2)}` was reproduced through 300 blocks with maximum
-  3-adic deviation 4. The merge-side scout record also reports 1,022
-  forced two-term reductions with zero failures; that separate count was
-  not rerun here.
+- **Greedy dodge**: the deterministic greedy adversary of an earlier
+  calibration note on `{(2,1), (3,1), (4,2)}` was reproduced through 300
+  blocks with maximum 3-adic deviation 4. That note, not retained here,
+  also reports 1,022 forced two-term reductions with zero failures; that
+  separate count was not rerun here.
 - **Infinite dodge (the constructed enemy)**: the separator-code
   construction turns the finite signal into a proof-level infinite
   enemy — maximum deviation 4 for every binary code, one free bit per

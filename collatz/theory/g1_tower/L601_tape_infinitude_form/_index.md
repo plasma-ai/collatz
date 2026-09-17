@@ -376,7 +376,7 @@ adversarial pass adjudicated the pre-repair card refuted-as-stated on
 two defects, both repaired here: (1) the positionality inventory
 consumed L600's LEMMA A while L600's own pinned statement fell in the
 same batch — the bank criterion is now derived inline from THEOREM U
-(the steward's offered repair shape; inline chosen over repointing, so
+(the reviewer's offered repair shape; inline chosen over repointing, so
 this row stands free of L600's standing) and the L600 census is read
 as bare-id corroboration only, the declared edge dropped; (2) the
 template note and `tape_infinitude.py` asserted infinite

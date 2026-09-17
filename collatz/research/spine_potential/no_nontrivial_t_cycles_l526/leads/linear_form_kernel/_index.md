@@ -92,8 +92,8 @@ separating the box from W = 203,490 cosets in dimension 46 is a tight regime,
 not a soft one. A usable bound has to beat that, and no bound is claimed
 here.
 
-**Upgraded at 2.15 from observation to theorem, at the corner's own
-modulus.** The vacuity is no accident of (7, 5): the door's
+**Upgraded in a later author pass from observation to theorem, at the corner's
+own modulus.** The vacuity is no accident of (7, 5): the door's
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/relative_phase_wall|relative_phase_wall
 page]] proves every phase-blind summary — covering radius, successive
 minima, short-vector saturation, Fourier magnitudes, even the complete

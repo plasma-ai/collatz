@@ -34,7 +34,7 @@ adopted runnable beside this record. No tier is asserted.
 
 ## Verdict of record (graded accepted)
 
-A pooled isolated fresh-context verify steward audited this lead's
+A pooled isolated fresh-context verifier audited this lead's
 frozen repaired evidence at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated** on three surfaces; the grade was accepted, and

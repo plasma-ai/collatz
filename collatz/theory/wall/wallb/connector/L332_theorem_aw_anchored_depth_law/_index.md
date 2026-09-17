@@ -189,9 +189,9 @@ is forced onto exactly two horns — the deep ladder with its 2/3
 escalation law, or the shallow premium horn whose rate is the
 dichotomy's one honestly unpriced half]].
 
-**Standing.** Proved, tier 1: survived the steward verification pass charged to
-refute it, its promotion recorded with the verdicts and folds executed; the
-argument is rewritten in full on
+**Standing.** Proved, tier 1: survived the independent verification pass
+charged to refute it, its promotion recorded with the verdicts and folds
+executed; the argument is rewritten in full on
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_proof|_proof]].
 Machine evidence re-derives the climb mechanics exhaustively below 2^16 on both
 signs and on grid members to ~2^180, certifies the descent certificates and the
@@ -215,7 +215,7 @@ door.
   dispositioned (cofinality sourcing folded in via
   [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]], the consumed
   dependency row; the two lane terms defined; the clause (iv)
-  sharpening filed); the steward's legs are preserved runnable under
+  sharpening filed); the reviewer's legs are preserved runnable under
   evidence/verify/.
 - [x] Machine evidence green (exhaustive AW-1/AW-2 sweeps on both
   signs with the exact exception census {3, 7, 11}, the four

@@ -69,7 +69,7 @@ the H2 hypothesis must enter through a non-budget channel.
    (tier 1): the hover channel is closed and the floor reduces to the
    SPRAY residual — capping block-entry counts R_j at
    O(2^j/(j^2 (log j)^{1+eps})).
-6. GAP — the H2-conditioned spray cap (owner: this front, jointly with
+6. GAP — the H2-conditioned spray cap (owner: this program, jointly with
    the floor program's spray terrain). On germs with H2-at-V the
    anchors carry a FINITE type alphabet (sigma, rho) with
    sigma ≤ 3V and rho ∈ Z/2^{V+1} (the reset route's constancy razor),

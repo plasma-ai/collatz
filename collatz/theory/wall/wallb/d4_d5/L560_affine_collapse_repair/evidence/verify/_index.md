@@ -42,8 +42,12 @@ here by the commissioning manager (legs verbatim; the runner adapted
 only to run from this corpus home with no machine-local paths); the
 graded report is preserved beside the legs as `report.txt`. The report
 and `README.txt` are the verifier's documents, edited in place under
-convention 9: the node and its branch are written by role; the subject
-revision, paths, legs, findings and verdict are the reviewed text.
+convention 9: the verifier and its branch are written by role, and the
+report's independence and filing sections are reduced to their facts (the
+subscription table empty, no message received, the four isolation facts)
+without the original's messaging command names, counts, step names and
+verdict-delivery line; the subject revision, paths, legs, findings and
+verdict are the reviewed text.
 Revision `1daf126307b33f8a11b2d1582d6b5690043c82c0` is not in the
 repository's history. The reviewed pages at it are preserved as plain
 files under `../assets/frozen_subject/`: `_index.md.txt`,

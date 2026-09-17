@@ -33,7 +33,7 @@ FACT PI.
 ***
 
 **Status: open route (tier 0 throughout, author-recorded). Standing: a
-posed route, not yet taken up as an attack. The L527 front owns any
+posed route, not yet taken up as an attack. The L527 program owns any
 prosecution; the route shares its engine with the complexity-floor
 reformulation. Implication direction: weaker-but-informative relative to
 L527, and conditionally sufficient only for the few-run subspace jaw

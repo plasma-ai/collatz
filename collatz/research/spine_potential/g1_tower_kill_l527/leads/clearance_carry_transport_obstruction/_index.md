@@ -31,10 +31,10 @@ JSON result, never substring-matched).
 
 ***
 
-**Naming.** Distinct from the scout's perimeter route
+**Naming.** Distinct from the earlier-filed perimeter route
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail/_index|routes/clearance_carry_perimeter_rail]]
 (an attack route on the carry-digit rail, originally filed under this
-page's name and renamed at the ladder owner's pen): this page is the obstruction
+page's name and renamed on the ladder's own page): this page is the obstruction
 RECORD of the settled pose — the exact lift-aware transport, the 14/41
 strip verdict, and the composed frontier — which any attack consumes,
 never re-derives.

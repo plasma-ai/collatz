@@ -105,7 +105,7 @@ sign-site this claim reads as a resource. Any novelty language on this
 claim's card must name the conditional (Rozier–Terracol) and
 measure-side (Kontorovich–Miller) contacts; with that naming, the
 S-unit-scope novelty embargo's factual basis is discharged — the card
-flag itself is the owning front's pen. The claim's novelty flag rests
+flag itself is the card owner's pen. The claim's novelty flag rests
 on the lineage half, the
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|Evertse
 fidelity pass]], and this verdict, with the contact-naming discipline

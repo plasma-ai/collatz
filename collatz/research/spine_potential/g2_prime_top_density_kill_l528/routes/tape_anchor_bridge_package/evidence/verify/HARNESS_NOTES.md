@@ -1,6 +1,6 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/tape_anchor_bridge_package/evidence/verify/HARNESS_NOTES
-title: Bridge-package steward harness
+title: Bridge-package verifier harness
 desc: |
   How to run the structurally disjoint reproduction
   (verify_lot2.py) — reverse radix decoding, homogeneous bit and
@@ -14,7 +14,7 @@ created: 2026-08-05T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Bridge-package steward harness
+# Bridge-package verifier harness
 
 Run from the repository root (stdlib only, exact `int`/`Fraction`
 arithmetic; about five seconds):

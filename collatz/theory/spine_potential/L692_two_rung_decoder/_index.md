@@ -69,8 +69,9 @@ adjacent; by the translate criterion ([[theory/spine_potential/L691_keyhole_ladd
 and the `(4,3)` anchor numerators `{0, 7, 14}` against threshold `5` kill
 the last two. The converse is the universal collision (L691 (i), kernel
 `res_zero_eq_res_one`). The content survived an in-chain graded audit and
-the renderings steward's independent hostile docket — its decoder
-component adjudicated refutation-failed — on the node's record.
+the renderings package's independent hostile verification — its decoder
+component adjudicated refutation-failed — on the record at
+[[theory/spine_potential/L692_two_rung_decoder/derivation/evidence/verify/_index|derivation/evidence/verify/]].
 
 ## Scope and sign-site
 
@@ -94,9 +95,10 @@ and `lake exe audit --check` from `lean/`.
 ## Current standing
 
 Proved, tier 0 — author-recorded. The content survived two independent
-verification passes (an in-chain graded audit; the renderings steward's
-docket — the decoder component and its consuming rendering components all
-adjudicated refutation-failed); this card/statement pairing is newly
+verification passes (an in-chain graded audit; the renderings package's
+independent verification — the decoder component and its consuming
+rendering components all adjudicated refutation-failed); this
+card/statement pairing is newly
 minted and has not itself been audited.
 
 ## Roadmap
@@ -109,7 +111,8 @@ minted and has not itself been audited.
 
 **Next:**
 
-1. A verify steward adversarially audits the card-to-derivation correspondence.
+1. An independent reviewer adversarially audits the card-to-derivation
+   correspondence.
 2. The kernel decoder is finite case analysis over `N` per height —
    a natural extension of `KeyholeRigidityCore.lean`.
 

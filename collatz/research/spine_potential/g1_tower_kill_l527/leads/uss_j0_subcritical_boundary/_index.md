@@ -52,10 +52,11 @@ class entirely (the fence below).
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/_index|band_deficit_partition]]'s
 TRANSFER and the bridge's N1/N1′/R2 are tier 0 (candidate proofs, own
 chains); the bridge package's verification record is its first completed
-independent six-lot cycle (frozen pin 402c91c3,
+independent six-leg cycle (frozen pin 402c91c3,
 [[research/spine_potential/g1_tower_kill_l527/leads/digit_forcing_alignment_bridge/evidence/verify/README|the bridge's verify record]]):
-lots 1/2/4/6 `refutation-failed`, lots 3 (THEOREM N1 + COROLLARY N1′) and 5
-(THEOREM R2) `refuted-as-stated` with the two-channel repair filed on the
+the THEOREM A, COROLLARY B, THEOREM N2 and package-head legs
+`refutation-failed`, the THEOREM N1 + COROLLARY N1′ and THEOREM R2 legs
+`refuted-as-stated` with the two-channel repair filed on the
 bridge page — "zero failures" describes only the keeper-leg reruns, and this
 entry consumes the repaired two-channel frame only. USS-J0 is tier 0
 author-recorded (126,469 exit-determining checks), with the I.5-L527

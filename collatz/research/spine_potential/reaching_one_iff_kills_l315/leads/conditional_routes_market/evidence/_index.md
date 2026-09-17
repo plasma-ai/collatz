@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/evidence
@@ -19,8 +19,6 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/evidence/ess_bridge_report|ess_bridge_report]]: The probe run report: 149,720 windows of exact Fraction checks
 of the normalized bridge identity and all recovery ratios, with
 the corrupted-gap-word implementation mutation caught.
-
-[[research/spine_potential/reaching_one_iff_kills_l315/leads/conditional_routes_market/evidence/ess_bridge_results.json|ess_bridge_results.json]]: ...
 
 ***
 

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T08:29:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor/evidence
@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/_index|verify/]]: The corpus-local adoption bundle for L683's tier-2 verification
 record: the non-author whole-statement fidelity audit
-(fidelity_report.md) by the fresh-context steward at the frozen
+(fidelity_report.md) by the fresh-context reviewer at the frozen
 commit, verdict fidelity-confirmed — the type of Collatz.L683.claim
 renders the complete ledger statement whole, with no material
 omission, weakening, undisclosed convention, or hidden vacuity. The

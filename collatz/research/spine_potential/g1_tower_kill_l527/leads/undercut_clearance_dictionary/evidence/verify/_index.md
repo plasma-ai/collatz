@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify
 desc: |
-  Steward-filed, UNGRADED verdict: refuted-as-stated — clause (D)'s
+  Verifier-filed, UNGRADED verdict: refuted-as-stated — clause (D)'s
   advertised tight tuple is impossible under its own Q_t > 0 terrain, and
   the four advertised pd-chain mutation-control tallies are printed but
   never asserted. The seed-447 cascade attack was WITHDRAWN. The last-pd
@@ -25,12 +25,12 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-## Steward-filed record (UNGRADED)
+## Verifier-filed record (UNGRADED)
 
-**Standing: steward-filed, UNGRADED.** An isolated fresh-context
-verify steward filed this verdict at commit
+**Standing: verifier-filed, UNGRADED.** An isolated fresh-context
+verifier filed this verdict at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157`; no grading iteration ran
-on it, so it stands at steward-filed standing only — never as an
+on it, so it stands at verifier-filed standing only — never as an
 accepted grade.
 
 **Verdict as filed: refuted-as-stated**, on these surfaces:
@@ -55,7 +55,7 @@ positive-demand terrain reduction; and pd-chain clauses (i)–(v). All
 source transcriptions — L577 prefix/attainment/TENDING, L334(DL-2),
 L379 positive hop carry, L683 reciprocal sum — match exactly.
 
-The steward's instruments are adopted unchanged beside this record:
+The verifier's instruments are adopted unchanged beside this record:
 `check.py`, the direct pairwise-pd reproduction (integer-only; green
 on the live tree, and it prints the inadmissible-tight-case
 certificate for seed 447), and `mutate_author.py`, the author

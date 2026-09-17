@@ -63,7 +63,7 @@ import record:
 the universal axiom audit (standard trio, no sorry, no native_decide) —
 the eight modules under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`.
 (ii) Whole-statement fidelity is confirmed by a non-author statement
-audit: an isolated fresh-context fidelity steward,
+audit: an isolated fresh-context fidelity reviewer,
 auditing at pinned commit `7840f2ce30cbd07cdf88029c005e29590e612c18`,
 returned **fidelity-confirmed** — the declaration's type renders the
 complete ledger statement whole (positive universal domain, exact
@@ -80,7 +80,7 @@ sixteen-item checklist closed) on a custody-frozen dossier, followed by
 a non-author commissioning grading that re-ran the structurally
 disjoint reproduction leg and the dyadic-summation leg fresh with
 byte-matching verdict lines and confirmed the sealed-inbox independence
-record. The warrant is the stewards' verification, never
+record. The warrant is the independent reviewers' verification, never
 self-promotion.
 
 ## Scope, stated loud

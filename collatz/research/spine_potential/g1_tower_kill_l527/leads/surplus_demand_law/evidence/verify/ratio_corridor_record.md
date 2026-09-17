@@ -18,7 +18,7 @@ updated: 2026-09-05T00:54:50Z
 
 This is the verification record of the **ratio-corridor candidate** — the
 corridor instance that the lead page's deduplication paragraph names as
-folding in here. Two isolated, independent, fresh-context verify stewards,
+folding in here. Two isolated, independent, fresh-context verifiers,
 each charged to refute, each returned **refutation-failed**. This page is
 the record of both cycles; the two structurally disjoint keeper legs are
 adopted runnable beside it.
@@ -90,7 +90,7 @@ reading, retained on this record).
 
 ## Second cycle (vehicle `verify_ratio_corridor2`) — refutation-failed
 
-An isolated fresh-context steward, blind to the first cycle, at the same
+An isolated fresh-context verifier, blind to the first cycle, at the same
 statement and corpus pins. **Statement-fidelity verdict:** the committed
 row is a compressed but faithful statement of the frozen hypotheses and
 consequences — no material lost quantifier; the row's suppression of the

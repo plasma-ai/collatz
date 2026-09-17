@@ -1,6 +1,6 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/HARNESS_NOTES
-title: Pinch-route steward harness
+title: Pinch-route verifier harness
 desc: |
   How to run the structurally disjoint verification harness
   (verify_lot1.py) — target-first code-automaton paths, an
@@ -14,7 +14,7 @@ created: 2026-08-05T00:00:00Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Pinch-route steward harness
+# Pinch-route verifier harness
 
 Run from the repository root (stdlib only, exact `int`/`Fraction`
 arithmetic; the full run takes about 90 seconds):

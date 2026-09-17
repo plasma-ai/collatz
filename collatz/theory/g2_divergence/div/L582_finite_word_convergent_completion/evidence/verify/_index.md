@@ -2,7 +2,7 @@
 name: theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify
 desc: |
   The corpus-local adoption bundle for L582's verification record:
-  the pooled steward's independent keeper leg (verify_l582.py,
+  the pooled fresh-context verification's independent keeper leg (verify_l582.py,
   residue-first cylinders + BSGS discrete logs + closed-form D3
   tail; verdict refutation-failed over all 2,036 nonzero words
   through length 10) with its exact witness table
@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T22:04:54Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/_index|..]]
 
-[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/README|README]]: Rerun and sensitivity recipe for the pool2 lot-5 keeper harness verify_l582.py and its completion table kept in this directory.
+[[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/README|README]]: Rerun and sensitivity recipe for the pooled verification's keeper harness verify_l582.py and its completion table kept in this directory.
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/audit_l582.py|audit_l582.py]]: ...
 
@@ -40,8 +40,8 @@ only, deterministic, exit 0 = green. Every rerun below uses only
 committed bytes — `tmp/` paths are git-excluded scratch outputs.
 
 **Leg 1 — `verify_l582.py` (the pooled verification harness).**
-Author: the isolated pool2 verify steward, an independent
-verification node, charged to refute L582 frozen at
+Author: the pooled fresh-context verification's independent verifier,
+charged to refute L582 frozen at
 pin `dc7eab8c759a9aad567565a1301e03056373abae`; verdict
 **refutation-failed** on the whole statement. Structurally disjoint
 from `evidence/main.py`: it composes the affine branches for the
@@ -73,22 +73,35 @@ n_E = (2^E − carry)/3^O plus the independently enumerated residue,
 endpoint exponent, finite-prefix D3 values, pd positions, and largest
 post-cutoff score.
 
-**Leg 2 — `audit_record.py` (the 4.11 record audit).** Author: the
-pool4 verify steward (2ea1eea7), charged against
-the L582 verification RECORD frozen at pin
+**Leg 2 — `audit_record.py` (the record audit).** Author: the
+independent verifier of a later pooled fresh-context verification,
+charged against the L582 verification RECORD frozen at pin
 `97dee8c3ceefca73a2079e4a4250a6d240d02449` — not against the row's
-mathematics. A third route: it resolves the record's cited references
+mathematics. That verification's report of record, filed at commit
+`2ea1eea7`, is retained as a readable copy,
+`theory/g2_divergence/L393_exact_factorization/evidence/verify/assets/pooled_report_2ea1eea7.md`,
+under
+[[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|L393's
+verification home, its first lot's claim, whose index records the
+provenance and the copy's substitutions]]; this record audit is its
+Lot 5. A third route: it resolves the record's cited references
 as Git objects at the pin, reconstructs every completion
 last-letter-first from its power-of-two endpoint, directly replays
 all 2,036 integer prefixes against the committed table, and audits
 the claim tree against the grading contract. At the pin the pooled
-harness, its README and the completion table were tracked under the
-pool steward's record tree, at
-`git show 97dee8c3:.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l582/`,
-and the pooled report at that tree's `REPORT.md`; the audit reads them
-there in the archive and compares the durable `verify_l582.py` and
-`completion_table.jsonl` beside it byte for byte with those pinned
-files. From the repo root:
+harness, its README, the completion table and the pooled report were
+tracked in the pooled verification vehicle's runtime directory, not
+beside the claim; the audit locates that directory inside the
+`git archive` extraction of the pin by pattern, reads them there, and
+compares the durable `verify_l582.py` and `completion_table.jsonl`
+beside it byte for byte with those pinned files. The pooled report of
+record itself is retained as a readable copy, edited in place under
+convention 9, at
+`theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/report.md`
+under
+[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/_index|L565's
+verification home, its first lot's claim]]; L582 is its Lot 5. From
+the repo root:
 
 ```sh
 mkdir -p tmp/l582_record_frozen
@@ -108,8 +121,8 @@ record even now that the bundle exists. Teeth (each must exit
 nonzero): `--tooth corrupt_first_E`, `--tooth ignore_adoption_gap`,
 `--tooth ignore_recipe_gap`, `--tooth ignore_grader_gap`.
 
-The fidelity report is the fidelity steward's document, edited in place
-under convention 9: its vehicle and freeze lines name the steward and
+The fidelity report is the fidelity reviewer's document, edited in place
+under convention 9: its vehicle and freeze lines name the reviewer and
 the author branch by role, and its dependency-check command is written
 against the parent commit it read; the pinned commit, read surface,
 findings and verdict are unchanged.

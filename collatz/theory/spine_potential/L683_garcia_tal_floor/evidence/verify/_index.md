@@ -3,7 +3,7 @@ name: theory/spine_potential/L683_garcia_tal_floor/evidence/verify
 desc: |
   The corpus-local adoption bundle for L683's tier-2 verification
   record: the non-author whole-statement fidelity audit
-  (fidelity_report.md) by the fresh-context steward at the frozen
+  (fidelity_report.md) by the fresh-context reviewer at the frozen
   commit, verdict fidelity-confirmed — the type of Collatz.L683.claim
   renders the complete ledger statement whole, with no material
   omission, weakening, undisclosed convention, or hidden vacuity. The
@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor/evidence/verify
@@ -33,7 +33,7 @@ record; refutes nothing; L683's tier cell is untouched.
 
 [[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/docket_check.py|docket_check.py]]: ...
 
-[[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: The non-author steward's whole-statement fidelity audit closing
+[[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report|fidelity_report]]: The non-author reviewer's whole-statement fidelity audit closing
 L683's tier-2 gate: the pinned ledger row restated with its scope
 fences, the type of Collatz.L683.claim checked against it across
 the eight kernel modules and connector surfaces at the frozen
@@ -41,7 +41,7 @@ commit, the staged author record audited rather than trusted, and
 the verdict fidelity-confirmed. Mathematical correctness is outside
 the commission; the sole question is statement fidelity.
 
-[[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/_index|staged_record/]]: The kernel node's staged L683 filing package, kept beside the
+[[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/_index|staged_record/]]: The kernel author's staged L683 filing package, kept beside the
 fidelity audit that cross-checked it as permitted author record:
 the landing record for the Lean triple, the staged README, the
 review probe, and the statement-correspondence note.

@@ -3,8 +3,8 @@ name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/e
 desc: |
   Adopted keeper legs from non-author verification cycles of this
   door's pages — durable copies of verification evidence that
-  otherwise rides only node scratch: the pool9 steward's five-lot
-  report of record, the steward's disjoint Lot-2 audit legs, and
+  otherwise rides only the verifiers' scratch: the pooled fresh-context
+  verification's five-lot report of record, its disjoint Lot 2 audit legs, and
   relative_phase_wall_epsilon_keeper.py, which re-derives the
   avoid-side epsilon certificate by the root countersign's disjoint
   route (eps = 2^-74 + 2^-100), with its discriminating eps73 control
@@ -12,14 +12,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:15:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/relative_phase_wall/_index|relative_phase_wall/]]: The pool9 Lot-2 steward's disjoint verifier legs for the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/relative_phase_wall/_index|relative_phase_wall/]]: The pooled fresh-context verifier's disjoint Lot 2 legs for the
 relative-phase wall, adopted whole: audit.py re-attacks the wall
 with Smith invariants at composite moduli, definition-level closure
 tests, a fourth exact logarithm decomposition, integer
@@ -29,7 +29,7 @@ plants named bad inputs that must be detected.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/relative_phase_wall_epsilon_keeper.py|relative_phase_wall_epsilon_keeper.py]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report|report]]: The pool9 verify steward's five-lot report of record over the corner-window docket at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Lot 2, the relative-phase wall), adopted whole.
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report|report]]: The pooled fresh-context verification's five-lot report of record over the corner-window commission at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Lot 2, the relative-phase wall), adopted whole.
 
 ***
 
@@ -41,13 +41,14 @@ Run from this directory (stdlib only, deterministic, no file writes):
 | `python3 relative_phase_wall_epsilon_keeper.py --control eps73` | `RPW_EPSILON_KEEPER_CONTROL_DETECTED: eps=2^-73 certificate correctly fails` | 1 |
 
 The keeper is an adoption, not a new grading act: the derivation rule,
-the ~1.681 ratio, and the failing control are the root countersign's
-(its audits ledger, "Countersign — g0's relative_phase_wall tier-1
-booking (pool9 Lot 2)"); this copy makes the avoid-side leg re-runnable
-from the corpus after node teardown. Committed logs are provenance
-only — re-run before trusting.
+the ~1.681 ratio, and the failing control are the root countersign's,
+from its countersign of the relative-phase wall's tier-1 booking (the
+pooled verification's Lot 2); this copy makes the avoid-side leg
+re-runnable from the corpus without the countersign's scratch. Committed
+logs are provenance only — re-run before trusting.
 
 `report.md` is the verifier's own five-lot report, filed whole. Its
 header was edited in place under convention 9: the frozen commit, the
-read paths, the lot scope and every verdict are the filed ones, and the
-reviewer is named by role.
+read paths, the lot scope and every verdict are the filed ones, the
+reviewer is named by role, and the verifier's own working directory is
+written as the placeholder `<verify-node>`.

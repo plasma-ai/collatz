@@ -282,7 +282,7 @@ None yet.
   decorative, and the declared L604 dependency fails the batch
   citation rule (L604's own row was refuted-as-stated on evidence in
   the same batch); the RESTRICTED-family mathematics itself survived
-  the independent attack (steward report, docket #11).
+  the independent attack (see the verification record).
 - [ ] OPEN ITEM (repair debt, exact shape): exact-vector assertions
   on the subcritical decisions and selector counts, independent
   suffix-max clearance recomputation in the checker, named firing

@@ -339,11 +339,12 @@ are an external check on the enumeration, not part of any claim.]
 
 Controls (both required, both pass on every invocation): the known divisor
 `p = 17218217` IS reported when the scanned range covers it (`HIT prime divisor
-of Delta: 17218217`), and the planted neighbour `17218219` is not. This is also
+of Delta: 17218217`), and the planted neighbor `17218219` is not. This is also
 a third independent re-derivation of `p | Delta`. Source
 `evidence/conductor_sieve/conductor_sieve_ext.c` defines the enumeration.
 The count is retained in `evidence/conductor_sieve/completeness.txt`;
-re-run the source over the stated nine ranges to verify it.
+re-run the source over `[2e8, 1e11]` (in any splitting into disjoint
+ranges) and sum the printed counts to verify it.
 
 By N2b this is a two-sided fact: it removes `[2e8, 1e11]` from reopening
 condition 2's search, and it confirms that any prime the search does eventually
@@ -365,8 +366,8 @@ find is automatically large enough to close the depth-20 margin.
 4. **N2 falls** if the door bar's quantity is depth rather than population, or
    if a bound on cell-consistent realizable completions is exhibited that is not
    the kill.
-5. **N3 falls** on any recorded HIT in the worker logs, or if either sieve
-   control fails.
+5. **N3 falls** on any HIT printed by a re-run of the sieve over `[2e8, 1e11]`
+   (in any splitting), or if either sieve control fails.
 
 ## 7. Sign story
 
@@ -387,5 +388,5 @@ shows the word frame does not omit the residue under any certified predicate.
 The surviving shapes are the walled lead's reopening conditions 2 (a larger
 conductor — one more prime, per N2b, none below `1e11` per N3) and 3 (anything
 modulo `Delta` itself, the full integrality condition, which is `g1`'s real
-target). The composition finding for the front's map — that the residue half is
+target). The composition finding for the area's map — that the residue half is
 not separable — is recorded here, not entered into the map from this page.

@@ -90,7 +90,7 @@ three times, in claims that never touched this ladder:
 
 The literature side is tier-0 context: I. Krasikov and J. C.
 Lagarias, "Bounds for the 3x+1 problem using difference
-inequalities", Acta Arith. 109 (2003) 237-258 (arXiv collatz/0205002)
+inequalities", Acta Arith. 109 (2003) 237-258 (arXiv:math/0205002)
 -- Table 2 for the gamma_k ladder and the k = 11 attribution to
 D. Applegate's numeric computation, the appendix for the k = 2
 system printed in full

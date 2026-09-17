@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T02:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence
@@ -20,8 +20,6 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/bar_currency_witness.py|bar_currency_witness.py]]: ...
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/exit_price_probe.py|exit_price_probe.py]]: ...
-
-[[theory/g1_tower/L594_exit_regime_r1_r2/evidence/exit_price_results.json|exit_price_results.json]]: ...
 
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/main.py|main.py]]: ...
 
@@ -36,7 +34,8 @@ statement's census clause asserts exactly what `main.py` regenerates at
 its default census bounds — the pinned full-corpus counts — and nothing
 beyond it. Expected runtime: minutes, dominated by the census sweep.
 
-`exit_price_results.json` records every exact rational as a numerator and
+`main.py` regenerates `output/exit_price_results.json` on every run and
+retains no copy; the file records every exact rational as a numerator and
 denominator pair. An integer beyond 2048 bits is written compactly as its
 bit length, its first and last twelve bytes in hex, and the SHA-256 of its
 big-endian bytes — a digest of the computed integer, not of any file.

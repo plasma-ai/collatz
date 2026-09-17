@@ -20,7 +20,7 @@ target from that commit and did not read a working-tree target.  The preserved
 legs use exact integer or `fractions.Fraction` arithmetic and do not import an
 author module.
 
-## Lot C / FLOOR2 verdict (verbatim)
+## FLOOR2 verdict (verbatim, the pooled report's Lot C)
 
 - Classical/Archimedean interface, conditional Abel–Dini bound, critical pair,
   washout and two censuses, conditional F-TIF, repaired VII/VII′ scopes, and
@@ -46,7 +46,7 @@ Each positive command must exit zero with its `LOT_*_DISJOINT_PASS` sentinel.
 Each mutation command must exit nonzero at the named check.  These are
 candidate verifier verdicts only.
 
-## Wave 5 / KAPPA frozen verdict
+## KAPPA frozen verdict at pin 078a0492
 
 Frozen commit: `078a0492eb6911dc3263b4f392ff34aa1f0e526e`.
 Candidate verdict: **refuted-as-stated**. The plateau and cross-place
@@ -65,11 +65,14 @@ python3 collatz/research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor
 This candidate frozen-pin verdict makes no tier promotion; repaired author
 bytes do not inherit its standing.
 
-## Wave 7 / KAPPA frozen verdict
+## KAPPA frozen verdict at pin 27137c35
 
-Frozen commit: `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`. Candidate package verdict: **refuted-as-stated**. The
-chartroom grading record concurs with this frozen-surface verdict. The (I)–(V), (VII), sparse/periodization, (VIII), and scoped compression core was refutation-failed; (VI) remained explicitly L601-conditional.
-The repaired bytes inherit neither candidate verdict and make no tier claim.
+Frozen commit: `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`. Candidate package
+verdict: **refuted-as-stated**. The non-author grading record concurs with this
+frozen-surface verdict. The (I)–(V), (VII), sparse/periodization, (VIII), and
+scoped compression core was refutation-failed; (VI) remained explicitly
+L601-conditional. The repaired bytes inherit neither candidate verdict and make
+no tier claim.
 
 The preserved structurally disjoint verifier was copied into the in-tree
 keeper as `wave7_verify_kappa.py` from verifier report commit `61bdc604`:

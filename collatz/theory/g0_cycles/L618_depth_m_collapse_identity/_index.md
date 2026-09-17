@@ -96,7 +96,8 @@ identity package. No tier is asserted.
 gcd(rho_j, D_j) = 1]] to the proof dossier; apart from that and the
 L372(iii) import, everything is proved inside the dossier.
 
-**Roadmap.** Pool #3 independent verification returned
+**Roadmap.** The pooled fresh-context verification (report of record
+at `evidence/verify/report.md`) returned
 refuted-as-stated on part (e) alone — L337 (tier 0) was a declared
 load-bearing premise (N1/N2/N6) and depends_on omitted L372 while the
 statement consumes [[theory/g0_cycles/L372_area1_shell/_index|L372]](iii)'s
@@ -106,8 +107,9 @@ Repaired by self-containment: the adjacent Wronskian and the
 cross-conductor divisor law are now proved inside the dossier (proof
 sections 1 and 4; N1 was already local), depends_on = [L372, L375],
 L337 demoted to prior-occurrence lineage throughout. Keeper harness:
-evidence/verify/ (pool #3 steward, frozen-pin instrument — it grades
-the frozen pin and correctly keeps firing there). Pool #4 re-verification returned: REFUTED-AS-STATED (lot 4,
+evidence/verify/ (the reviewer's frozen-pin instrument — it grades
+the frozen pin and correctly keeps firing there). The later pooled
+corner re-verification returned: REFUTED-AS-STATED (its L618 section,
 `evidence/verify/corner_rescope_report.md`) —
 "The self-containment repair is exact ... All four mathematical
 clauses and both advertised bit counts survived a fifth exact
@@ -117,11 +119,11 @@ preserves two programs auditing all four clauses (the third is the
 unrelated size-law lead). The repaired
 sentence names exactly the two preserved implementations plus
 the distinct cross-check — a successor tier-0 statement, not an
-upgrade; the fifth-route survival is pool4's finding, citable as the
-report's, never a tier. Open acts: the size-law addendum is FILED against the repaired statement
+upgrade; the fifth-route survival is the re-verification's finding,
+citable as the report's, never a tier. Open acts: the size-law
+addendum is FILED against the repaired statement
 (size_law_addendum.md beside the proof, candidate tier 0); its pooled
-non-author audit returned refuted-as-stated (pool 8, lot 5, frozen pin
-5204a79c — see
+non-author audit returned refuted-as-stated (frozen pin 5204a79c — see
 [[theory/g0_cycles/L618_depth_m_collapse_identity/verification_record|verification_record]]:
 the undefined F-cap inventory and the inadmissible L618(ii) consumption
 decide, with the two-sided size law and all 135 exact rows surviving by

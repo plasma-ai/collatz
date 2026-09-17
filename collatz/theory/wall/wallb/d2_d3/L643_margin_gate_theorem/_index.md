@@ -114,7 +114,8 @@ two-sided tension ("heavy word AND light window") becomes a
 statement about <= 3 steps and the margin classes whose orbits are
 spine-legal to their gate.
 
-POOL-7 FRAGMENT-SURVIVAL NOTE. Pool 7's forward-first leg
+FRAGMENT-SURVIVAL NOTE. A pooled fresh-context verification's
+forward-first leg
 independently checked G1-G4 on 55 genuine first events. G3
 consumes only [[theory/wall/wallb/d2_d3/L645_drift_threshold/_index|L645]]'s
 exact event interval and positive-arm
@@ -175,9 +176,8 @@ python3 collatz/theory/wall/wallb/d2_d3/L643_margin_gate_theorem/evidence/main.p
   reproduces at larger scale).
 - [x] Gate form folded into the margin_events door's frontier
   prose.
-- [ ] VERIFY DEBT: fresh-context adversarial verification owed —
-  this claim enters the node's verify docket; tier 0 until that
-  pass lands.
+- [ ] VERIFY DEBT: fresh-context adversarial verification owed;
+  tier 0 until that pass lands.
 
 **Next:**
 

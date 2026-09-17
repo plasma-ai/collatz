@@ -39,7 +39,7 @@ remains tier 0.
 
 ***
 
-**Status: open; tier 0 throughout — author-recorded, this front. Rung:
+**Status: open; tier 0 throughout — author-recorded. Rung:
 candidate proof.** Nothing on this page asserts a tier the tree cannot
 warrant. [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
 [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]],

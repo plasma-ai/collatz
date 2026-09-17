@@ -92,8 +92,10 @@ no self-promotion. A non-author grader then re-ran the structurally
 disjoint reproduction leg and the dyadic-summation leg fresh (byte-matching
 verdict lines), confirmed the pass's independence record from its command
 output, and recorded the grade. The independent pass and the non-author
-grade together warrant tier 1 for the boxed statement; the tier is asserted
-at the ledger row (L683), as the ledger records it.
+grade together warrant tier 1 for the boxed statement. The ledger row (L683)
+stands at tier 2 on the further warrant its card records — the kernel
+declaration `Collatz.L683.claim` plus a non-author whole-statement fidelity
+audit — and the tier is asserted there, as the ledger records it.
 
 ## The two consequences (cofinally-tame side; kill(FD) through L393(a))
 

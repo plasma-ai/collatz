@@ -70,7 +70,7 @@ The proof is Lemma 1 and Theorem 2 in this claim's
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/_index|derivation package]]
 (candidate proofs recorded there with the full argument, including the
 converse direction and the `A_J -> infinity` upgrade); the content survived
-the independent hostile verification cycle of this lane's rigidity steward,
+the independent hostile verification cycle of the rigidity package,
 graded on the record. The finite core of the mechanism is kernel-backed:
 `Collatz.KeyholeRigidity.res_succ_iff` (the single-rung translate criterion)
 and `Collatz.KeyholeRigidity.res_zero_eq_res_one` (the universal adjacent
@@ -101,10 +101,10 @@ The kernel core builds with the corpus: `lake build` and
 ## Current standing
 
 Proved, tier 0 — author-recorded. The derivation content survived one independent
-fresh-context adversarial verification cycle (the rigidity steward's docket,
-graded on the record); this card/statement pairing is newly minted and has
-not itself been audited. The kernel core proves the single-rung mechanism
-only, not the ladder statement.
+fresh-context adversarial verification cycle (the rigidity package's
+verification report, graded on the record); this card/statement pairing is
+newly minted and has not itself been audited. The kernel core proves the
+single-rung mechanism only, not the ladder statement.
 
 ## Roadmap
 
@@ -116,6 +116,7 @@ only, not the ladder statement.
 
 **Next:**
 
-1. A verify steward adversarially audits the card-to-derivation correspondence.
+1. An independent reviewer adversarially audits the card-to-derivation
+   correspondence.
 2. The ladder-level kernel target extends `KeyholeRigidityCore.lean` from the
    single-rung criterion to the (LC) interval theorem.

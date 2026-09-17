@@ -192,13 +192,15 @@ the open act; no independent tier is asserted.
   progressions (r >= 154), candidate relevance consumes L575's
   repaired fence, the predecessor witness is an executed regression,
   and the generated class-table digest is exit-determining.
-- [x] Pool #3 independent verification: refuted-as-stated on the
+- [x] The pooled fresh-context verification (report of record at
+  `evidence/verify/report.md`): refuted-as-stated on the
   proof-method sentence (_proof.md:65, "exhaustive log table" vs the
   actual prime-cofactor exponent certificate); repaired in place. The
   conductor sieve's mathematics survived all attacks; part (e)'s batch
-  reading clears with L575's repair in the same wave. Keeper harness:
-  evidence/verify/ (pool #3 steward, frozen-pin instrument).
-- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 2,
+  reading clears with L575's repair in the same batch. Keeper harness:
+  evidence/verify/ (the reviewer's frozen-pin instrument).
+- [x] The later pooled corner re-verification returned:
+  REFUTED-AS-STATED (its L573 section,
   `evidence/verify/corner_rescope_report.md`) —
   "The repaired proof-method sentence matches the frozen code, and
   the sparse-comb fixed-cell nonintegrality theorem, 337,650
@@ -209,17 +211,18 @@ the open act; no independent tier is asserted.
   strict batch rule. The repaired
   clause declares its L575 conditionality explicitly in the
   statement — a scope annotation, not a math change; the
-  unconditional fixed-cell theorem is untouched. Pool4's ruling on
-  the record (report lines ~893–908, corrected here at 2.14 after
-  pool7 lot 6 found the prior paraphrase invented): the batch rule
-  is ROW-level, never fragment-level, so the only contract-compliant
-  whole-row verdict was refuted-as-stated even though the verifier
-  independently reproduced the exact L575 fence/caps this row
-  consumes and recorded that lot 1's refutations (twin-duty
-  sentence, stale check-count prose) "do not mathematically falsify"
-  them. The 2.11 re-scope answers exactly that ruling: the clause
-  now rides L575's stated hypotheses and provisional standing
-  explicitly, and no conditional-clear is claimed from pool4 —
+  unconditional fixed-cell theorem is untouched. The re-verification's
+  ruling on the record (its L573 section's dependency check, corrected
+  here at 2.14 after a later independent verification found the prior
+  paraphrase invented): the batch rule is ROW-level, never
+  fragment-level, so the only contract-compliant whole-row verdict was
+  refuted-as-stated even though the verifier independently reproduced
+  the exact L575 fence/caps this row consumes and recorded that its L575
+  refutations (twin-duty sentence, stale check-count prose) "do not
+  mathematically falsify" them. The 2.11 re-scope answers exactly that
+  ruling: the clause now rides L575's stated hypotheses and provisional
+  standing explicitly, and no conditional-clear is claimed from the
+  re-verification —
   the whole-row verdict stands as filed, with the surviving
   fixed-cell fragment and the re-scoped clause the row's honest
   content.
@@ -228,7 +231,7 @@ the open act; no independent tier is asserted.
   clears the repaired fence first.
 
 **Next:** independently audit the restated whole. Nothing else on this
-row moves the kill; the front's next swing is priced on
+row moves the kill; the next move on this front is priced on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/_index|the
 corner_window door]] against its stated bar (candidate-relevant
 integers per odd step), which this row scores zero on.

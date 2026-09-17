@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/evidence/verify
 desc: |
-  Independent verification leg adopted from the repair-regrade steward
-  (lot 2, freeze 7840f2ce): the exact keeper computation behind
+  Independent verification leg adopted from the post-repair verifier
+  (its second subject, freeze 7840f2ce): the exact keeper computation behind
   the page's repaired EXTREMAL approach clause — exact LP vertices, a
   17,583-state suffix automaton agreeing with the closed factor
   formula at K = 64..1024, the exact i = 58 counterexample to
@@ -25,8 +25,8 @@ updated: 2026-09-05T00:54:50Z
 
 ## The adopted keeper leg
 
-`disjoint_lp_and_automaton.py` is the repair-regrade steward's disjoint
-keeper leg (the independent post-repair verification node, lot 2,
+`disjoint_lp_and_automaton.py` is the post-repair verifier's disjoint
+keeper leg (the independent post-repair verifier's second subject,
 judged at freeze `7840f2ce30cbd07cdf88029c005e29590e612c18`), adopted
 whole and preserved runnable; the checks
 are never edited (a check that needs changing gets a new leg). It is

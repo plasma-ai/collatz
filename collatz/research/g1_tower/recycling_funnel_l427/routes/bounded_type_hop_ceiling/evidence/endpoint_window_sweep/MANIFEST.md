@@ -1,6 +1,6 @@
 ---
 name: research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/evidence/endpoint_window_sweep/MANIFEST
-title: '20.3 / src01 -- endpoint-bank window ceiling: boundary falsifier sweep'
+title: 'Endpoint-bank window ceiling: boundary falsifier sweep'
 desc: |
   The sweep pack's manifest: what each artifact is, the declared box,
   and the check inventory.
@@ -10,11 +10,11 @@ created: 2026-07-30T13:37:07Z
 updated: 2026-07-30T13:37:07Z
 ---
 
-# 20.3 / src01 -- endpoint-bank window ceiling: boundary falsifier sweep
+# Endpoint-bank window ceiling: boundary falsifier sweep
 
-Survey seat 01 artifacts (G1 scout, iteration 20.3). Scratch only; never
-committed; TIER-0 LEAD MATERIAL. The report of record is
-`../01_endpoint_census_boundary.md`.
+The sweep pack's artifacts; tier-0 lead material. Its results are recorded on
+[[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
+bounded-type hop-ceiling route page]].
 
 ## Contents
 

@@ -39,9 +39,9 @@ updated: 2026-09-05T00:54:50Z
 
 Run commands and expected printed lines are on
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/block_compression|the
-block_compression page]]. One declared delta from the 2.11 CONVERGE
-scratch source: `prefix_entropy.py`'s range literal was widened
+block_compression page]]. One declared delta from the scratch source
+it was filed from: `prefix_entropy.py`'s range literal was widened
 `range(4, 27, 2)` → `range(4, 33, 2)` at filing so the committed
 engine reproduces every quoted row (n = 28/30/32 independently
-verified at 2.11 RESOLVE). Outputs are regenerate-on-demand and never
+re-derived before filing). Outputs are regenerate-on-demand and never
 committed.

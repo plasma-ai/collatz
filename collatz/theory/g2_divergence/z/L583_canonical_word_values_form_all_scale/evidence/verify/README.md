@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 
 # Sealed six-lot cycle, lot (a) — verdict record and adopted legs
 
-Source: an isolated fresh-context verify steward's sealed six-lot report,
+Source: an isolated fresh-context verifier's sealed six-lot report,
 frozen pin `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc` (the durable reference;
 an ancestor of the corpus history). L583's whole page was that docket's lot
 (a). The report is adopted whole at
@@ -97,9 +97,10 @@ and `ceiling b=24736` observed, then
 
 ## Provenance
 
-Both legs are adopted byte-identical to the steward's filing. This page is the
-steward's lot-(a) harness note with its verdict record folded in; the only
+Both legs are adopted byte-identical to the verifier's filing. This page is the
+verifier's lot-(a) harness note with its verdict record folded in; the only
 change to its rerun recipes is that they name the committed copies and rebuild
-the frozen extraction from the pin rather than reaching into a node estate.
+the frozen extraction from the pin rather than reaching into a runtime
+directory.
 Committed output carries zero evidentiary weight — re-run before trusting a
 line above.

@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify
 desc: |
   Verification record and preserved keeper leg for the pinch
-  route's fresh-context steward cycle: verdict refuted-as-stated
+  route's fresh-context verification cycle: verdict refuted-as-stated
   at the frozen pin on the c-uniform O_c(N) ramp count (exact de
   Bruijn counterexample family), the rotation-language equality,
   and the exact-arithmetic evidence descriptor — with the repaired
@@ -29,8 +29,8 @@ count mutation to the collapsed h0 interval.
 
 ***
 
-**The verdict of record.** An isolated fresh-context non-author steward
-pass (the independent verification node, lot 1, at the root's pen)
+**The verdict of record.** An isolated fresh-context non-author pass (the
+independent verifier's first subject, graded by the root reviewer)
 audited this route frozen at pinned commit
 `363fde285d4b853069cfe1c820ea5d7b50278498` and returned
 **REFUTED-AS-STATED** on three auditable claim surfaces:
@@ -71,8 +71,8 @@ classification belongs to the commissioning chain.
 
 **Fences.** The verdict neither closes nor adjudicates L528, and asserts
 no tier move; the route card's chain-(I) flag carries this report. Repair
-of the three refuted sentences on the route card is owed at the owner's
-pen; this record does not edit the card.
+of the three refuted sentences on the route card is owed to the card's
+author; this record does not edit the card.
 
 **The keeper leg** is preserved verbatim (`verify_lot1.py`, notes and
 failing inputs in `HARNESS_NOTES.md`). Run from the repository root:

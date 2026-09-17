@@ -303,7 +303,7 @@ status: proved
 tier: 0
 depends_on: [L29, L328, L379, L591]
 created: 2026-07-30T06:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L610_two_run_hop_ceiling
@@ -314,7 +314,7 @@ updated: 2026-09-05T00:54:50Z
 certificate driver (envelope steps, fixpoint side conditions, linear
 form + slope, kappa = 1 endpoint bridge, negative controls, realized-hop
 control), the door-battery falsifier sweep with two mutation controls,
-and the RESOLVE-pass third-implementation recheck (36 certificates).
+and the third-implementation recheck (36 certificates).
 
 ***
 
@@ -377,7 +377,7 @@ hops, all 695,100 hops with `m' <= 31`, zero failures) with two mutation
 controls firing 695,100/695,100 and 334,644/334,644
 (`evidence/two_run_sweep.py`).
 
-A second runnable, `evidence/resolve_recheck.py` (the RESOLVE-pass third
+A second runnable, `evidence/resolve_recheck.py` (the third
 implementation: independent log brackets, exact rationals), re-certifies
 the constants and adds the three closing certificates — the §3(b) slope
 step, the §5 endpoint bridge, and the supply-channel lead's universal
@@ -392,9 +392,10 @@ certification scope.
 
 Proved as repaired, tier 0 — the statement above is the repaired
 statement; the refuted verdict attaches to the pre-repair statement only.
-The pooled dependency-ordered docket pass of record (freeze pin
+The pooled dependency-ordered verification pass of record (freeze pin
 837cce4d) adjudicated the pinned card refuted-as-stated, graded and
-accepted by the commissioning front, on two independent defects, quoted:
+accepted in the commissioning chain, not by the author, on two
+independent defects, quoted:
 "the pinned card overstates what its author scripts certify" — in the
 pinned `evidence/main.py`, `c_hi_at_1` is formed from upper bounds and
 then used to claim the lower bounds `c_M >= e^11` and
@@ -412,17 +413,18 @@ certification note is narrowed to what the committed scripts certify
 under `evidence/verify/`, whose Leg A proves `log c_M >= 11` and shows
 the theorem itself still holds), and every L591-consuming display is
 restated as an explicit conditional on repaired L591(A.4)/(C.2)/(C.3),
-read live at that row. The row stays proved, tier 0, as repaired; the
-pooled post-repair re-verification (docket #7: L610–L613 with L591's
-repaired clauses) is the named next gate. Statement-fidelity pass run:
-every quantifier, hypothesis, and constant in the repaired statement
-traced to its proof or evidence line; no orphan claims.
+read live at that row. The row stays proved, tier 0, as repaired; no
+post-repair re-verification of this row is recorded on this card, and
+the pooled pass over L610–L613 with L591's repaired clauses remains an
+open obligation. Statement-fidelity pass run: every quantifier,
+hypothesis, and constant in the repaired statement traced to its proof
+or evidence line; no orphan claims.
 
-The paragraph below records the pre-docket verification state, kept for
-the record. The statement survived two fresh-context
-verification passes (CONVERGE and RESOLVE, same iteration) that walked every
-load-bearing step, re-checked every imported constant against L591 as filed,
-and re-ran every computation from digest-proved copies; those passes are
+The paragraph below records the pre-pass verification state, kept for
+the record. The statement survived two same-chain fresh-context
+verification passes that walked every load-bearing step, re-checked
+every imported constant against L591 as filed, and re-ran every
+computation from digest-proved copies; those passes are
 verification, not the independent adversarial audit tier 1 requires, and the
 card claims no more. An earlier posed form of this claim carried a sign
 error in the archimedean display and an unsupported `7.5*10^13 * ln M`
@@ -434,8 +436,8 @@ certificate. No novelty assertion is made.
 - [x] Two-run displays, uniform carry cap, envelope, displayed ceiling,
   linear form on `M <= 10^100`, orbit consequence, C→T transfer lemma,
   `kappa = 1` floor, and runnable evidence.
-- [x] Statement repair per the pooled docket verdict (owner's pen): the
-  fixpoint-certificate note narrowed to what the committed scripts
+- [x] Statement repair per the pooled verification verdict (by the owner):
+  the fixpoint-certificate note narrowed to what the committed scripts
   certify; every L591-consuming display an explicit conditional on
   repaired L591(A.4)/(C.2)/(C.3); the pass's keeper harness adopted
   under evidence/verify/.
@@ -443,14 +445,14 @@ certificate. No novelty assertion is made.
   gate; the pre-repair card's pass returned refuted-as-stated on the
   certification note and the L591 dependency edge — the mathematics
   survived it conditional on L591's repaired clauses).
-- [ ] Position on L427's `bounded_type_hop_ceiling` route once the parent's
-  scout integration lands the sharpened route text.
+- [ ] Position on L427's `bounded_type_hop_ceiling` route once the
+  sharpened route text lands.
 - [ ] The open half: WHEN low landings occur. Nothing here touches it.
 
 **Next:**
 
 1. The re-verification pass on the repaired row (pooled with the
-   docket's repaired rows: L611, L612, L613, and L591's repaired
+   batch's repaired rows: L611, L612, L613, and L591's repaired
    clauses).
 2. The recurrence question, which is the door's injection (b) and is not
    advanced by this card.

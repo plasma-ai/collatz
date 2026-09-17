@@ -123,7 +123,7 @@ facts only.
 **Roadmap.**
 
 - Independent adversarial audit: FIRST CYCLE SURVIVED
-  (refutation-failed; pool4 lot 5,
+  (refutation-failed; the pooled corner re-verification's L619 section,
   `evidence/verify/corner_rescope_report.md` --
   no counterexample, missing hypothesis, scope leak, or dependency
   failure; frozen author evidence reproduced, 16 PASS rows).

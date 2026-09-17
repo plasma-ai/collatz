@@ -64,7 +64,7 @@ would change the assessment — unrun unless marked otherwise.
   deposit dictionary]],
   [[research/spine_potential/g1_tower_kill_l527/leads/keyhole_depth_gauge/_index|keyhole
   depth gauge]]); the six laws as one instrument card beside
-  L690–L692 remain unfiled — graduation is the owning front's call.
+  L690–L692 remain unfiled — graduation is the owning program's call.
   Upgrade: an adversarial re-derivation of the six laws (never run).
 - **Corrected CF geography of tightness.** Tightness is dense and
   generic: every height carries a tight (A,1) rung, and minus-tight

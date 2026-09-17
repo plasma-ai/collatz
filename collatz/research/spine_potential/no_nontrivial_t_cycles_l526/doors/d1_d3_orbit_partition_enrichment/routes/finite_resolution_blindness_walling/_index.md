@@ -78,7 +78,7 @@ together: this one, and "classify harder." The remaining direction is not a
 missing admissibility theorem: the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/bar_clause_iii_unadjudicable/_index|clause-(iii)
 lead]] records that no such theorem can exist as posed, and the residual
-call (amendment or DEAD-clause sharpness judgment) is the owning front's.
+call (amendment or DEAD-clause sharpness judgment) is the owning program's.
 
 **Reopening condition.** A blindness result whose quantifier covers
 infinite-depth tail-class data — a non-separation pair indistinguishable by

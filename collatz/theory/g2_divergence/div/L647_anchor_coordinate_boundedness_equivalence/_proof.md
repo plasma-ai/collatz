@@ -25,7 +25,7 @@ from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 route page — the consequence paragraph of its audited item 4 and the
 rows that paragraph consumes — where the equivalence was verdicted in
-the routes crew's pooled identity audit (merged at commit 1e7a8618),
+the pooled identity audit (merged at commit 1e7a8618),
 carried on that page. The consumed rows
 keep their own standings: A1 and B1 are tier-0 candidates (A1's
 boundary case — equality does not wrap, and both bad branches are

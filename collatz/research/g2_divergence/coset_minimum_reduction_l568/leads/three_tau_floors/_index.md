@@ -44,4 +44,4 @@ here transports onto the S-unit conductor family.
 
 **Lens.** In floor (b) the linear form's "−1" IS the carry identity's +1
 (the L561(e) duality, tier 1) — the sign enters through the carry term of
-the two-log form. Adoption and ranking are the owning front's.
+the two-log form. Adoption and ranking are the owning program's.

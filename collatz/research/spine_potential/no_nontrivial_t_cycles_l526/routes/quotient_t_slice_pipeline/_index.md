@@ -84,7 +84,7 @@ The `K = 2` effective gcd template -- `gcd(3 + 2^b, 2^A - 9)` divides
 `2^{|A-2b|} - 1` off a classified exceptional subtorus -- is a two-line
 effective statement with its evidence scoped, and buys the statement
 template ("effective off classified families") plus the first
-bounded-K/moving-A staircase leg. Minting is the owning front's pen; this
+bounded-K/moving-A staircase leg. Minting is the owning program's decision; this
 route only poses it.
 
 ## Posed sub-problem

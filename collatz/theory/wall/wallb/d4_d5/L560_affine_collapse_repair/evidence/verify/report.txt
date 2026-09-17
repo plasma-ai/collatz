@@ -2,15 +2,15 @@
 
 ## Header block
 
-- **Vehicle:** the independent verification node — a spawned fresh-context
-  verify child under `wiki/nodes/verify.md`, commissioned by the author
-  node. Single claim; no batch.
+- **Vehicle:** the independent verifier — a fresh-context verification
+  under the verification contract `wiki/nodes/verify.md`, commissioned by
+  the author. Single claim; no batch.
 - **Branch:** the author branch at freeze; **pinned commit:**
   `1daf126307b33f8a11b2d1582d6b5690043c82c0`.
 - **Frozen artifact read** (committed bytes only, extracted by
   `git archive 1daf126307b33f8a11b2d1582d6b5690043c82c0
-  math/wall/wallb/d4_d5/L560_affine_collapse_repair` into the node's
-  `tmp/frozen/`):
+  math/wall/wallb/d4_d5/L560_affine_collapse_repair` into the verifier's
+  scratch `tmp/frozen/`):
   - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/_index.md`
   - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/_proof.md`
   - `math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index.md`
@@ -23,11 +23,10 @@
   `math/wall/wallb/d4_d5/L249_affine_collapse/_index.md` (the s4/s4b shape
   registration), `math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md`
   (the quoted refuted row).
-- **Harness:** the verify steward's attack harness, adopted whole at
+- **Harness:** the verifier's attack harness, adopted whole at
   `evidence/verify/` in this claim directory —
   `run_all.sh` runs legs 1–5 and exits 0 iff all pass (verified: all
-  five pass from a clean state; in the verify node, `scripts/test.sh`
-  invoked it). Exact
+  five pass from a clean state). Exact
   arithmetic discipline: every leg is integer / `fractions.Fraction` only —
   no floats, no sampling. Rerun:
   `bash math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/verify/run_all.sh`
@@ -316,24 +315,22 @@ No batch-internal dependencies (single-claim report).
 
 ## Independence section
 
-- **Subscription check:** subscription table EMPTY at first PLAN
-  (`fractal radio subs` — header only, zero rows), nothing auto-wired,
-  nothing subscribed at any point before this filing; re-verified empty at
-  verdict-filing time.
-- **Inbox arrivals:** zero messages total across the whole run (listed at
-  PREPARE, at each step's radio-first, and at filing: "0 unread (0 total)").
-  No arrival UUIDs to log; no KILL/STOP received; nothing was opened, so
-  the seal was never tested.
+- **Subscription check:** the subscription table was empty at the first
+  check, nothing was auto-wired, nothing was subscribed at any point before
+  this filing, and it was empty again at verdict-filing time.
+- **Inbox arrivals:** no message was received at any check before filing;
+  no stop instruction arrived; nothing was opened, so the seal was never
+  tested.
 - **Four isolation facts, each read from command output:**
-  1. Worktree committed-clean throughout (only this node's own scaffold,
-     its session estate seed); no `MERGE_HEAD`,
+  1. Worktree committed-clean throughout (only the verifier's own
+     scaffold); no `MERGE_HEAD`,
      no conflict markers; `git log --merges` from the author branch to
      `HEAD` prints nothing — no merge commit on this branch.
-  2. Merge-base against the parent recorded at first iteration as
+  2. Merge-base against the parent recorded at the first check as
      `1daf126307b33f8a11b2d1582d6b5690043c82c0` and re-read at filing time:
      unchanged (the parent tip advanced to `96045482f66e…` after the
      freeze, but the base is unmoved — nothing upstream was integrated).
-  3. The pinned commit still resolves at every iteration
+  3. The pinned commit still resolves at every check
      (`git cat-file -e 1daf126307b33f8a11b2d1582d6b5690043c82c0` → OK).
   4. The artifact was read exclusively from `git archive` of that pin into
      `tmp/frozen/` (never from any working tree); pin-context pages were
@@ -366,10 +363,7 @@ No batch-internal dependencies (single-claim report).
 
 ## Filing
 
-- Report: filed from the verify node's own branch; adopted whole at
+- Report: filed from the verifier's own branch; adopted whole at
   `evidence/verify/report.txt` in this claim directory (this file).
-- Harness: the node's attack harness, adopted whole at `evidence/verify/`
-  in this claim directory (`run_all.sh` exit 0 verified; in the node,
-  `scripts/test.sh` invoked it).
-- Verdict radioed to the commissioning author node at priority 7 with the
-  filed report path and the pin.
+- Harness: the verifier's attack harness, adopted whole at `evidence/verify/`
+  in this claim directory (`run_all.sh` exit 0 verified).

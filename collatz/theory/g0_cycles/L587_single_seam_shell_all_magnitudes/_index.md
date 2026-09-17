@@ -201,7 +201,8 @@ letter-valid clause holds there, vacuously.
 ## Standing
 
 Open; candidate proof, author-recorded, no tier. Independent verification
-(pool #2, run by the independent verification node) returned
+(the first cycle, whose harness and report are retained at
+`evidence/verify/`) returned
 **refuted-as-stated on three statement-surface witnesses** — the `V >= -1`
 parenthetical (false at j = 5, s = 1, delta = -4, where V = -2), the proof's
 wrap `nu = 0` sentence (false for every odd mu, where c = 0 forces nu = -1),
@@ -214,8 +215,9 @@ size estimate — the one proof obligation those repairs left open — is
 now written into section 5's wrap block at candidate ((W0)/(W1)/(WM):
 both wrap terms below `B_0/9` under the stated `mu_max(j)` budget, W2
 parity witness, no new hypothesis); the wrap block's estimate is reproduced under pooled
-verification — the pool-6 second cycle closed the wrap estimate, and
-the pool-8 lot-2 disjoint integer-only leg reproduced all 922 wrap rows
+verification — the second pooled cycle closed the wrap estimate, and
+the repaired-dossier verification's disjoint integer-only leg
+reproduced all 922 wrap rows
 (the 464 odd-wrap rows against the exact W0/W1 bound); see
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record|verification_record]].
 Proof: `_proof.md`. Exact
@@ -232,16 +234,16 @@ the twin/loophole fixtures).
   magnitude budget (section 5), the Cond+-failing levels scoped (section 6).
 - [x] Machine leg green: cover exhaustive at j = 5, 7, 8 over the magnitude
   ladder; magnitude-2 census exhaustive at j = 3..8 with controls.
-- [x] Independent adversarial audit of the dossier (pool #2): three
+- [x] Independent adversarial audit of the dossier (the first cycle): three
   statement-surface refutations, repaired in place; the exclusion mechanism
   survived counterexample search. Keeper harness:
-  `evidence/verify/` (the steward's three-leg harness with flipping
+  `evidence/verify/` (the reviewer's three-leg harness with flipping
   controls).
 - [x] The wrap `nu = -1` branch's size estimate — discharged at candidate
   by the section-5 wrap block ((W0)/(W1)/(WM): both wrap terms below
   `B_0/9` under the stated `mu_max(j)` budget, W2 parity witness, no new
   hypothesis); the verifier's 922-row exact scan is now corroboration,
-  not the warrant. Enters the next pooled verification with the
+  not the warrant. Entered the second pooled verification with the
   dossier.
 - [x] Second pooled adversarial cycle run: verdict refuted-as-stated on
   three dossier surfaces — the open/discharged wrap-status contradiction
@@ -253,12 +255,14 @@ the twin/loophole fixtures).
   All three surfaces repaired in place: keeper index brought current,
   the census rerun made index-preserving, the cover docstring made
   honest about its Decimal seeds.
-- [x] Regrade of the repaired dossier ran as pool 8, lot 2 (frozen pin
-  5204a79c): refuted-as-stated narrowly on two dossier record surfaces
+- [x] Regrade of the repaired dossier ran as a third independent cycle
+  (frozen pin 5204a79c; see the verification record): refuted-as-stated
+  narrowly on two dossier record surfaces
   (keeper currentness; the j = 22 sentence), with the divisibility
-  exclusion, both licensed pool6 repairs, and the full population
-  surviving by name — no counterexample; not a survival of the dossier
-  as stated, so no kernel-queue routing.
+  exclusion, both repairs the second cycle licensed, and the full
+  population surviving by name — no counterexample; not a survival of
+  the dossier as stated, so it is not a candidate for kernel
+  formalization.
 - [ ] Execute the recorded repair shapes at the owner's pen: make the
   keeper tree explicitly historical and pin-scoped, add a page-coupled
   current-repair leg, and delete/qualify the j = 22 sentence or

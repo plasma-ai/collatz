@@ -2,8 +2,8 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/evidence/verify
 desc: |
   Independent verification legs adopted from the corridor-packages
-  steward (lots 1-2, pin 009a3af4): disjoint exact rebuilds of w_FE
-  and w_FS (binary-search greedy counts, forward-future pd scans, the
+  verifier (its first two subjects, pin 009a3af4): disjoint exact rebuilds
+  of w_FE and w_FS (binary-search greedy counts, forward-future pd scans, the
   tail inequality in integer-power form) and the exact counterexample
   probe against the pinned float density gate. Named red inputs
   --m-shift=1, --shallow, --candidate-count=630930.
@@ -27,8 +27,8 @@ updated: 2026-09-05T00:54:50Z
 
 ## The adopted keeper legs
 
-Three legs from the corridor-packages steward (the independent
-verification node, judged at pin
+Three legs from the corridor-packages verifier (the independent
+fresh-context verifier, judged at pin
 `009a3af42b189bd38eb6cf0a99a102c5c69b9313`), adopted whole and preserved
 runnable; the checks are never edited (a check that needs changing gets
 a new leg). Each is stdlib-only, imports no author evidence module, and

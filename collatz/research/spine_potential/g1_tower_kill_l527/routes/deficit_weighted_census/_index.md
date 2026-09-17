@@ -130,7 +130,7 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
    branch per window, not a spreading front; condensation, if it
    happens, happens along one recursion.
 
-5. **GAP (the posed missing input; owner: this front, jointly with the
+5. **GAP (the posed missing input; owner: this program, jointly with the
    pin route — the same object).** **The θ-weighted recurrent-exit
    law.** On class survivors, exits recur with divergent total weighted
    rate: `W_{N+1} ≤ (1 − η_N)·W_N` with `Σ η_N = ∞` suffices, and any
@@ -164,7 +164,7 @@ identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
    [[research/spine_potential/g1_tower_kill_l527/leads/ineffectivity_quantifier_note/_index|ineffectivity_quantifier_note]]).
 
 6. **HELD — the face-to-horn composition boundary (owner: the L527
-   front).** This route lives on the gap-1 face; the terrain fence
+   program).** This route lives on the gap-1 face; the terrain fence
    (pin_deficit_ledger link 7) covers the other gap-1 regimes, and the
    `g ≥ 2` / mixed-gap terrain needs the census equivalence re-derived
    per window shape (the weight and the scale-tail are class-agnostic;

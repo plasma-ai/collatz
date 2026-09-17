@@ -4,7 +4,7 @@ desc: 'Independent verification lane for L567: the pooled fresh-context verifica
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/L567_deep_funnel_identification/evidence/verify
@@ -13,7 +13,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/harness/_index|harness/]]: The rerunnable attack harness for L567: verify_l567.py, importing no claim code -- it exhausts the L543 depth-mantissa factorization on odd pairs, searches a bounded box for counterexamples to 3^(2k) != |2^A - 3^K|, enumerates <2> and <8> modulo 3^(2k) checking index 3, and byte-compares the arithmetic rider shared by L566 and L567 -- plus the README rerun and negative-control recipe.
 
-[[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/report|report]]: Pool2 pooled fresh-context verification record; its lot-3 verdict refutes L567 as stated, with the factorization/rider harness kept beside it.
+[[theory/g2_divergence/L567_deep_funnel_identification/evidence/verify/report|report]]: The pooled fresh-context verification record; its lot-3 verdict refutes L567 as stated, with the factorization/rider harness kept beside it.
 
 ***
 

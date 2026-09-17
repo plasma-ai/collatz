@@ -2,13 +2,14 @@
 name: theory/g0_cycles/L576_uniform_area2_exclusion
 desc: |
   L576 (the uniform area-2 exclusion, open; repaired dossier is a
-  candidate proof awaiting audit): for every convergent level j >= 4,
-  no rotation of the standard necklace with two distinct signed unit
-  defects has D_j | rho — letter-valid or not. The predecessor dossier
-  was refuted as stated by audit (Lemma SZ underived); the repair
-  derives the bridge from the same imports with exact integer predicates
-  49 q_{j+1} / 16 q_{j+1}. Independent audit of the repaired whole is
-  the open act.
+  candidate proof, one audit filed, ungraded): for every convergent
+  level j >= 4, no rotation of the standard necklace with two distinct
+  signed unit defects has D_j | rho — letter-valid or not. The
+  predecessor dossier was refuted as stated by audit (Lemma SZ
+  underived); the repair derives the bridge from the same imports with
+  exact integer predicates 49 q_{j+1} / 16 q_{j+1}. One independent
+  audit of the repaired whole is filed pre-adjudication; its grading
+  is the open act.
 tags: []
 sources: []
 id: L576
@@ -118,11 +119,11 @@ j = 5..8, the identity and Cond tables (verdict threaded), the tail
 boundary instance, and the finite base scan at j = 3, 4, 5; exit 0 =
 green.
 
-**Standing.** Open; the dossier standing is **candidate proof
-awaiting adversarial audit** (tier 0, author-recorded) — the
+**Standing.** Open; the dossier standing is **candidate proof, one
+pre-adjudication audit filed, ungraded** (tier 0, author-recorded) — the
 repaired successor of a dossier refuted as stated by its
-commissioned independent audit (docket #1, pinned commit 92e35f0),
-with the killing arithmetic re-verified by the commissioning front
+commissioned independent audit (the first cycle, pinned commit
+92e35f0), with the killing arithmetic re-verified at adjudication
 and retained in the proof's correction records. What the audit
 killed and the repair replaces: Lemma SZ's asserted 3.53/3.47/3.36/
 2.47 margins (underived; the dominant H2a requirement is exactly
@@ -140,12 +141,14 @@ EIM displays are exact, the evidence gains the j = 3, 4, 5
 definition-first scan leg, the 16 q_{j+1} threshold, and the
 Cond-table verdict threaded into the driver's exit code. The audit's
 witness family rides the companion probe as a regression fixture.
-The repaired whole re-enters the verify channel (staged for the next
-pooled verify pass); independent fresh-context audit is the open
-act, and no tier is asserted. Highest-risk surfaces for that audit,
-recorded by the repairing iteration: splice fidelity of the repaired
-sections against the unchanged collapse/normalization/W2S/rotation
-sections; the general terminal X2''/top-pair algebra beyond the
+The repaired whole has since had one independent fresh-context audit,
+filed pre-adjudication (refutation-failed; harness and report retained
+at `evidence/verify/`, see the roadmap); grading and any tier motion
+remain the grader's, and no tier is asserted. Highest-risk surfaces for
+that audit, recorded by the repairing iteration: splice fidelity of the
+repaired sections against the unchanged
+collapse/normalization/W2S/rotation sections; the general terminal
+X2''/top-pair algebra beyond the
 exhaustively tested a_j = 1 level (j = 6; symbolically re-derived
 and adversarially spot-checked at j = 12, 13 in the iteration
 record); the L328-dependent tail; whole-statement fidelity at j = 3.
@@ -154,7 +157,7 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
 
 - [x] Statement of record posed and filed with the candidate-proof
   dossier and exact-arithmetic evidence at every enumerable level.
-- [x] Root docket-B verdict on the repaired Lemma SZ:
+- [x] Second-cycle independent verdict on the repaired Lemma SZ:
   REFUTED-AS-STATED, narrow — the "j >= 4" header overstated the
   uniform derivation's scope (proved uniform at j >= 6; j = 6, 7, 8
   machine-exhaustive; the j = 5 clauses proved by the verifier's own
@@ -176,13 +179,14 @@ record); the L328-dependent tail; whole-statement fidelity at j = 3.
   repaired whole stands at candidate proof awaiting adversarial
   audit, tier 0.
 - [x] Independent fresh-context adversarial audit of the REPAIRED
-  dossier (pool #2, run by the independent verification node):
+  dossier (the fresh-context verification whose harness and report
+  are retained at `evidence/verify/`):
   **refutation failed** — the repaired dossier survived a four-leg
   disjoint attack (finite ground truth, W2S surface, margin splice, tail
   interlocks; each leg with a planted flipping control), with three
-  non-load-bearing findings disclosed in the graded report. Keeper
+  non-load-bearing findings disclosed in the report. Keeper
   harness and report adopted at `evidence/verify/`. Any tier motion
-  remains the gate's, not this page's.
+  remains the grader's, not this page's.
 - [x] The magnitude-2 single-defect component of the metric area-2
   shell: landed at every magnitude as
   [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]

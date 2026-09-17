@@ -6,8 +6,8 @@ desc: |
   words with all depths >= 2. On the ceil-3d/2 ray the tail factor
   2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into
   confinement to a shrinking 2-power window: near-integrality in the
-  survivor's own Mahler-3/2 register. One effective external
-  statement would settle g2p's effective-avoidance question and this
+  survivor's own Mahler-3/2 register. One effective external statement
+  would settle the L528 program's effective-avoidance question and this
   ray together. Tier 0; 20-block exact driver green.
 tags: []
 sources: []
@@ -70,7 +70,7 @@ Two fronts hold, separately, a named object beyond their instruments:
   the barrier flag places its seed in the `⌊c(3/2)^j⌋`-exponent lacunary
   family — the classical Mahler 3/2 problem — and leaves the claim-sized
   lane `pade_threshold_below_log2_3`.
-- **g2p's effective-avoidance need.** The G2′ door
+- **The L528 program's effective-avoidance need.** The G2′ door
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing]]
   names as its live object (b) the effective-avoidance question of
   Theorem W on

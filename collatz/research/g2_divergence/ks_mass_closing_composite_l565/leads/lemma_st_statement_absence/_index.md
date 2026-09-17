@@ -73,4 +73,4 @@ provenance fork settled (one lookup in the source registry's two
 candidate rows); failing that, the composite's citable form pinned so
 that no leg consumes an unstated lemma — the three-way split the
 financing route poses. Door re-typing and any new door minted from this
-observation belong to the front that owns the claim's doors.
+observation belong to the program that owns the claim's doors.

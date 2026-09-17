@@ -1,6 +1,6 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/cofinal_clearance_inventory_fence/evidence/verify/HARNESS_NOTES
-title: Lot 3 independent leg
+title: Independent leg (the pooled report's Lot 3)
 desc: |
   How to run the structurally disjoint verification leg
   (verify_lot3.py) and what it does differently from the frozen
@@ -15,7 +15,7 @@ created: 2026-07-30T13:34:09Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Lot 3 independent leg
+# Independent leg (the pooled report's Lot 3)
 
 Run from the repository root:
 

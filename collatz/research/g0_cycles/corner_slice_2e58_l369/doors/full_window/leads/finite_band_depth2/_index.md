@@ -31,8 +31,8 @@ planted controls.
 sketch. Not a route (ii) instrument and not a clearance of band 20.** The
 count below is exact at author-recorded standing. The exclusion uses L620(B)
 provisionally; L620(C) and its probability brackets enter only comparisons.
-The repaired L620 statement has not received independent whole-statement
-verification, and this lead does not supply such verification.
+Two examiner reports have read the repaired L620 statement without an accepted
+grade, so L620 remains tier 0; this lead does not verify it either.
 
 ## Target
 
@@ -293,13 +293,16 @@ follows from this result.
   interval; only `x <= b_20 <= F(1 + q^{20})` and the two edges enter.
 - **Provisional (tier 0).** L620 part (B), the displacement identity and
   conditional certificate: a named surviving fragment of the pooled
-  verification (verify pool 10, lot 4), inside a repaired whole statement
-  that has had no non-author audit. Checked here at `nu = 2` by the four-line
+  fresh-context verification of L620, inside a repaired whole statement that
+  two later examiner reports have read without an accepted grade (the focused
+  L620(B) assessment reports refutation-failed for (B) under L2 and L369; the
+  whole-statement examination returns mixed scope findings; neither is a
+  grade, and L620 remains tier 0). Checked here at `nu = 2` by the four-line
   derivation and by the evidence program's word-based recomputation on
   `23,929` algebraic instances; the check is the author's and confers no
   tier. L620 parts (C) and (D) enter only the comparison section.
 - **Inherited verification gap.** L620's
-  [[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification record documents the earlier verdict and the unaudited repair]].
+  [[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification record documents the earlier verdict, the author-executed repair and the two examiner reports]].
   The named surviving fragments were the beta telescope, displacement
   identity and conditional certificate, fresh-unit phase law, displayed
   decimals, outer depth-three bracket and its stated lower bound, and

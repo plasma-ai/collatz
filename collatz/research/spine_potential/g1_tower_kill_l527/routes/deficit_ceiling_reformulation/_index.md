@@ -61,7 +61,7 @@ The counting face survives in exactly one form, and the two natural
 alternatives are refuted with machine certificates — the false forms
 are kept below as fences.
 
-> **The grammar (the finitisation, made exact).** For `V, N ≥ 1`, the
+> **The grammar (the finitization, made exact).** For `V, N ≥ 1`, the
 > pd-terminated witnessed guard grammar is
 > `G_V(N) := { u ∈ {0,1}^N : u_{N−1} = 1`, and every position `k`
 > outside `u`'s final maximal 1-run with depth `a_k(u) ≤ V` (0-letters,

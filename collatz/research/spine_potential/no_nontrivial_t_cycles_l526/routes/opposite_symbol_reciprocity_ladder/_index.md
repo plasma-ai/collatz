@@ -80,7 +80,7 @@ antipodal/two-term-reducible words (half-turn symmetry, factor
 1. HELD — L1, L2 (tier 2, read live; scope: positive T-cycles and the
    cycle-equation stratum). The closure demand whose two-term-reducible
    strata the symbol law prices.
-2. GAP — the stratum inventory lemma (owner: the g0 front). What must
+2. GAP — the stratum inventory lemma (owner: the L526 program). What must
    exist: a classification "every m >= 92 word is two-term-reducible,
    antipodal-degenerate, or primitive" with the primitive class
    characterized exactly (the sieve's half-turn witnesses say the
@@ -88,7 +88,7 @@ antipodal/two-term-reducible words (half-turn symmetry, factor
    symbol law plus the sieve then cover everything but the primitive
    class by named instruments. First construction step: census the
    reducibility classes of m <= 4-block words at the toy cells.
-3. GAP — the symbol law as a minted claim (owner: the g0 front).
+3. GAP — the symbol law as a minted claim (owner: the L526 program).
    What must exist: the opposite-symbol trichotomy stated and proved
    as a ledger row; the k = 1..305 ladder verification is its
    evidence base. First construction step: the unit-case proof at one

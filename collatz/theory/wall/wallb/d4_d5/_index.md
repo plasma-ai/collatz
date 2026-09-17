@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/wall/wallb/d4_d5
@@ -160,8 +160,8 @@ Syracuse aggregation of T_{q,c}.
 
 [[theory/wall/wallb/d4_d5/L303_valuation_windows/_index|L303_valuation_windows/]]: STALE VERIFICATION — the marking rule keeps this fragment-survival
 dependent of refuted L204 stale. The sanctioned note records
-three enumerated clauses but does not lift the mark; only the
-verify channel re-proving the dependent whole does.
+three enumerated clauses but does not lift the mark; only an
+independent re-verification of the dependent whole does.
 Valuation-growth windows bar-fail: v_p(c_w) cannot be a
 measure-relaxed decrease shape -- pairing caps validity density
 at 1/2 at every depth, so the exceptional set never tends to 0.

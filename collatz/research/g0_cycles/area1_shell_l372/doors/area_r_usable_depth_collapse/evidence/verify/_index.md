@@ -4,7 +4,7 @@ desc: Non-author verification record for the door's M21-X mixed-rung dossier -- 
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify
@@ -13,7 +13,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/_index|corner_rescope/]]: Independent verification harness for Theorem M21-X (the mixed 2+1 rung) -- six verifier-owned legs in exact integer/rational arithmetic (direct necklace reproduction, coalescence, wrap transport, frame arithmetic, the author battery, the per-site gate attack), run by run_all.py, which requires every real leg to pass and every planted control to flip.
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report|corner_rescope_report]]: Pool-4 pooled corner re-verification report; lot 6 carries the M21-X mixed-rung door verdict (refuted-as-stated on the exit contract).
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope_report|corner_rescope_report]]: Pooled fresh-context corner re-verification report over six subjects; its Lot 6 section carries the M21-X mixed-rung door verdict (refuted-as-stated on the exit contract).
 
 ***
 
@@ -22,5 +22,8 @@ corner_rescope/ preserves the independent six-leg harness (exact
 integer arithmetic, planted controls that must flip), and
 corner_rescope_report records the pooled verdict — refuted-as-stated
 on the exit contract. The report is the verifier's document, edited in
-place under convention 9 (node and branch names taken out); its subject
+place under convention 9 (node and branch names taken out; the verifier's
+scratch directory and its virtual environment written by role; the earlier
+pooled verification written by role; the preserved legs' homes, rerun paths
+and output directories maintained to the present tree); its subject
 revision, paths, scope, dates and verdicts are unchanged.

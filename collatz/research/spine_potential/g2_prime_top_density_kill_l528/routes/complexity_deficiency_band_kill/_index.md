@@ -111,7 +111,7 @@ kills the designed family as orbit words, not the whole corner and not
 L528; the `+1` is spent in the plus-lane FLOOR bank/value pin, and the
 cubic word theorem is sign-independent — it does not transport that
 pin to the twin. The proof is elementary and imports no theorem; no
-fresh literature search has been run by any seat on this node, so no
+fresh literature search has been run for this route, so no
 novelty is claimed for the ceiling's type.
 
 **The kill in anchor-coordinate currency (tier 0, candidate

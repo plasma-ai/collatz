@@ -49,7 +49,7 @@ substitute for the windowed-table pass.
 
 The elementary identity layer this leg certifies additionally carries two
 independent re-derivations, recorded as author-side verification notes on the
-claim page (tier unchanged): the pool2 steward's structurally disjoint
+claim page (tier unchanged): the pooled verification's structurally disjoint
 exact-arithmetic harness (committed with its report under the claim's
 `evidence/verify/`), and a second author-side
 re-derivation whose independent harness reproduced the same sweep totals

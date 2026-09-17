@@ -120,8 +120,8 @@ two stems, shows the threshold optimal, and strengthens `10^9` to `5*10^9`.
 
 ## Roadmap
 
-- [x] Independent fresh-context adversarial verification ran
-  (verify pool, lot 3): refuted-as-stated on clause (5)'s tau = 1
+- [x] Independent fresh-context adversarial verification ran:
+  refuted-as-stated on clause (5)'s tau = 1
   boundary (no off-stem word exists at tau = 1) and a false
   3^19-vs-5e9 inequality in clause (4)'s proof (the corrected 3^21
   bound preserves the clause); repaired in place — clause (5) now

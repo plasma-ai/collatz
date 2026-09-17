@@ -268,10 +268,10 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 ## Roadmap
 
 - [x] Independent fresh-context adversarial verification ran (the
-  pool3 verify steward reporting at commit 50226448, lot 2, its report
+  pooled fresh-context verification reporting at commit 50226448, its report
   retained as
   [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|the
-  retained lot-2 verification report under evidence/verify/]]):
+  retained verification report under evidence/verify/]]):
   refuted-as-stated on three named defects — the window-price display
   listed Lambda + N (312/2672/126792) where Theorem U's windows have
   length Lambda (230/2105/101013; the committed occurrence leg checks
@@ -285,7 +285,7 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
   display corrected to Lambda, the all-phase exactness scoped to the
   seven machine-swept rungs, L320(c) cited at its tier-0 ledger
   standing and added to depends_on, and the least-serving-rung
-  asymptotic h' ~ b (also failed by the steward for lack of an
+  asymptotic h' ~ b (also failed by the reviewer for lack of an
   overshoot bound) marked measured, not derived. The fixed-phase
   plateau, the D+ sandwich, Theorem C's cell inequality with
   B_safe >= h' - 2, Theorem U's recurrence-based core, the carry bound
@@ -309,7 +309,7 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 This row is the REMINT of
 [[theory/g2_divergence/z/L584_canonical_word_values_form_all_scale/_index|L584]]'s
 surviving core, separated after the
-pool3 verify pass returned refuted-as-stated on L584's minted
+pooled verification pass returned refuted-as-stated on L584's minted
 statement with three named defects (the window-price display, the
 all-phase endpoint clause, the L320(c) citation) and the core
 surviving (the plateau, D+, Theorem C, U, the carry and pigeonhole
@@ -318,7 +318,7 @@ repair pass's statement, under its own immutable id and requiring
 independent verification of that precise statement. Author-recorded
 (tier 0) until that regrade.
 
-**Adjudication record (repair/regrade lot 7).** The occurrence/recurrence
+**Adjudication record (repair/regrade).** The occurrence/recurrence
 step in Theorem U is load-bearing, so L346 is now explicit in `depends_on`;
 the former omission flag is retired, without changing the row's tier-0
 standing. The aggregate runner and output directory already carry the L583

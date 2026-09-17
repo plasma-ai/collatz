@@ -5,7 +5,7 @@ desc: |
   never materialized): phase_wall.py — the rational-log certificate
   for Delta > 2^(A-74), the weighted-binomial C(A,K) certificate, the
   92-block data, and finite phase models, run with its controls by
-  run_all.py; phase_wall_extension.py — the four CONVERGE extensions;
+  run_all.py; phase_wall_extension.py — its four extensions;
   three mutually independent re-derivations using disjoint log
   decompositions; the (7,5) exemplar replay; and main.py
   orchestrating the full battery.
@@ -38,8 +38,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 The wall's battery is deliberately redundant: the attack pair, the
-CONVERGE extensions, and two later fully independent implementations
-use disjoint logarithm decompositions and separate counting routes, so
-no shared series or code path can carry a common bug. main.py runs
-everything, including the verdict-flipping controls, into a temporary
-output tree.
+phase_wall_extension.py extensions, and two later fully independent
+implementations use disjoint logarithm decompositions and separate
+counting routes, so no shared series or code path can carry a common
+bug. main.py runs everything, including the verdict-flipping controls,
+into a temporary output tree.

@@ -17,7 +17,7 @@ updated: 2026-08-05T00:00:00Z
 # research/spine_potential/g1_tower_kill_l527/leads/whole_history_weld_escape/verification_record
 
 An isolated fresh-context non-author verifier (the independent
-verification node for the demand-law cluster, scoped to PROPOSITION Δ
+verifier for the demand-law cluster, scoped to PROPOSITION Δ
 only) audited this lead's filed package frozen at commit
 `879fe71bb18eb0f708ab72ddedf2da16f55613b9` and returned
 **refuted-as-stated**, verbatim: "PROPOSITION Δ itself survived every

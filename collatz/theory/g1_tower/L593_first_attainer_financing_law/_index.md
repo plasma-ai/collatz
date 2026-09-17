@@ -117,9 +117,9 @@ every role, including the `Q = 0` face the clipped formulas hide.
 
 Proved, tier 0 — author-recorded. Adoption history: the law survived one
 independent fresh-context adversarial pass (a full re-derivation in this
-front's coordinates) and one detached re-walk that re-ran every check from
+card's coordinates) and one detached re-walk that re-ran every check from
 a clean destination with byte-identical outputs — both non-author with
-respect to the map but SAME-CHAIN (this front). An outside fresh-context
+respect to the map but SAME-CHAIN. An outside fresh-context
 adversarial pass, charged to refute and reading only bytes at pin
 `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived all four faces on a
 structurally disjoint route (exhaustive finite depth/gap words plus
@@ -132,9 +132,9 @@ score −5 against the immediate anchor's −7), and the harness now checks
 the raw first attainer on every role including that face, with its own
 firing mutation control. Tier stays 0: the row consumes L577 at its
 live tier 1 (the pooled dependency-ordered verify pass ran and booked
-it; this row's own tier assertion is a separate act). Custody: this
-front (transferred at adoption). Row citations read live tiers: L577 and
-L578 tier 1, L305 tier 1, L428 open (machinery citation).
+it; this row's own tier assertion is a separate act). Row citations read
+live tiers: L577 and L578 tier 1, L305 tier 1, L428 open (machinery
+citation).
 
 ## Roadmap
 

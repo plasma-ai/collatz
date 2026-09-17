@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/L393_exact_factorization/evidence/verify
-desc: 'Independent verify lane for L393: the adopted steward harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers.'
+desc: 'Independent verify lane for L393: the adopted independent harness verify_l393_ab.py, structurally disjoint from evidence/main.py -- exhaustive Boolean cell-model enumeration over all 16 occupancy masks, raw one-step-T orbit prefixes from its own seed stream, Fraction-only atanh log enclosures with a proved tail bound, and a frozen-byte leg pinning the pre-repair page as the refutation record the repair answers; assets/ holds the readable copies of the two (a)+(b) reports of record.'
 tags: []
 sources: []
 created: 2026-07-30T15:29:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/evidence/verify
 
 [[theory/g2_divergence/L393_exact_factorization/evidence/_index|..]]
 
-[[theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record/_index|staged_record/]]: The kernel node's staged L393(a)+(b) statement-correspondence
+[[theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record/_index|staged_record/]]: The kernel author's staged L393(a)+(b) statement-correspondence
 package, kept in the claim's verify lane as the object of the open
 re-audit: the staging README (the modules at filing, the
 auditor's reading list, the disclosed safe-direction rendering
@@ -50,3 +50,79 @@ verdict-carrier sentence concerns the pre-repair pin and is historical
 provenance). Named failing inputs: `--mutation partition_overlap`,
 `--mutation wrong_kill_fd`, `--mutation assert_b_required`,
 `--dip-constant 100`, `--log-terms-cap 1`, or a wrong `--pin`.
+
+**Preserved reports of record (`assets/`).** The two independent
+verifications of the repaired clauses (a)+(b) that the card's
+verification record cites filed their reports inside the verification
+vehicles' runtime directories, which commit
+`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed from
+the tree; neither report ever had a home in the corpus proper (theory,
+research, library), which is why readable copies are filed here. Each
+copy keeps every lot's restatement, checklist, weakest steps, strongest
+attack, dependency check and verdict, the harness index with its rerun
+commands and printed results, and the subject revision, paths, scope,
+dates and verdict as written; the differences from the original are
+mechanical and listed below. In both copies a SHA-256 that the report's
+prose gives as the identity of a repository file is omitted, keeping the
+sentence it supported (a byte match, or a read by commit and path);
+digests inside a program's own printed output are kept as that program's
+record of what it ran with.
+
+`assets/pooled_report_2ea1eea7.md` is the five-lot pooled fresh-context
+verification report whose Lot 1 is the repaired (a)+(b) statement at
+pin `97dee8c3ceefca73a2079e4a4250a6d240d02449` (verdict
+refutation-failed) and whose Lot 5 audits L582's verification record.
+It is recovered from commit `2ea1eea7f176339bb547703b3d2d7b8c6d70a538`
+(2026-07-30), where it was the vehicle's tracked `REPORT.md`, read with
+`git show 2ea1eea7:.fractal/main.collatz.g2p.verify_g2p_pool4/REPORT.md`;
+the original is 2069 lines. The copy writes the vehicle's name and
+runtime directory `<verify-node>` (the placeholder the corpus's other
+adopted pooled reports use), the author branch `<author-branch>`, the
+earlier pooled verification's runtime directory that Lot 5 audits
+`<audited-verify-node>` (in the header, the Harness index and the two
+Lot 5 sentences that named that vehicle, original lines 1832 and
+1947), and the first (a)+(b) cycle's runtime directory
+`<first-verify-node>`; writes "the vehicle's own state file and
+isolation record" for the two state files in the Lot 5 read list
+(original line 46); resolves the four dependency-check ledger reads
+written against the author branch to the parent tip the Independence
+section records at every verdict,
+`0745ba5658eb08bd22e338986502a5f69ae29144`, so each replays from the
+repository history; reduces the Independence section (original lines
+66–139) to its facts — the isolation checks without step names or
+command transcripts, the subscription and inbox facts without the
+messaging command names and counts, and the sentences that every
+extraction matched `git show` byte for byte kept while the SHA-256
+values are omitted; omits the SHA-256 of the regenerated L582 table at
+both places it is written (original lines 438 and 2016), keeping the
+byte-match sentences, and the SHA-256 of the saved ledger snapshot in
+Lot 5's dependency check (original lines 2044–2045), keeping the read
+by commit and path; and writes "the verifier's venv" for the vehicle's
+venv (original line 358).
+
+`assets/regrade_report_6b3e19e1.md` is the report of the separate
+fresh-context verification of the repaired (a)+(b) statement at pin
+`363fde285d4b853069cfe1c820ea5d7b50278498` (verdict
+refutation-failed; disjoint harness; blind to the first cycle),
+recovered from commit `6b3e19e1837a082cfebd1ced6a144a59dbf70ec3`
+(2026-07-30), where it was the vehicle's tracked `REPORT.md`, read with
+`git show 6b3e19e1:.fractal/main.collatz.verify_l393a_regrade/REPORT.md`;
+the original is 495 lines. The copy writes the vehicle `<verify-node>`
+and the author branch `<author-branch>`; resolves the dependency-check
+ledger read to the parent head the report records,
+`77fe4b8304f45bb94eb23b21da2a21d18b096cc3`; replaces the header's two
+lists of station instruction pages and of the vehicle's own state files
+(original lines 28–52) by the verification contract, the corpus law
+pages the report actually read, and the verifier's two harness files,
+and writes "no other verification vehicle's directory" in the
+no-contaminated-reads line that follows (original line 53); writes "a
+prior verifier's report" for the earlier report in finding 13
+(original line 174) and "first isolation baseline" and "first
+baseline" for the step-named baseline in the Independence section
+(original lines 458 and 466); and in the Independence section omits
+two abbreviated file hashes (keeping the sentence that the pinned claim
+and proof reproduced byte for byte) and reduces the communications item
+to its facts. The verifier's disjoint harness, `harness/README.md` and
+`harness/verify_l393_repaired.py` beside the report at that commit, is
+not adopted here; it is read from that commit's tree at the same
+directory.

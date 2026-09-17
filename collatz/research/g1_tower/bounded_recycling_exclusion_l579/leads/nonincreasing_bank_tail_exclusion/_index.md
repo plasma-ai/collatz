@@ -34,7 +34,7 @@ anchors are maximal-odd-run starts, `x_r + 1 = 2^d·m` with `m` odd,
 NON-INCREASING RUN of length `N` is `N` consecutive hops with
 `m_{n+1} <= m_n` throughout. `L3 = log2 3`.
 
-## NBT — the tail exclusion (proved statement, tier 0, own-chain)
+## NBT — the tail exclusion (proved statement, tier 0, author-recorded)
 
 *No divergent positive T-orbit has an infinite anchor tail on which
 `m_{n+1} <= m_n`. Equivalently: on every divergent positive T-orbit the
@@ -61,12 +61,13 @@ at `d_n < D0`, so depths are eventually `< 99` permanently. (6) Then
 anchor values are bounded by `2^{99}·m`, against divergence (L29(i),
 values → ∞) and anchor recurrence (L577(A)). ∎
 
-Non-author audit on record: one fresh-context pass within this front's
-chain walked every step and found it correct; a second seat re-derived
-steps (2)–(4) independently at the audit of the quantitative form below.
-Tier stays 0 — all passes are same-chain.
+Non-author audit on record: one fresh-context pass walked every step and
+found it correct; a second reader re-derived steps (2)–(4) independently
+at the audit of the quantitative form below. Tier stays 0 — all passes
+are within the author's own working context, not independent
+verification.
 
-## NBT-F — the per-hop frozen depth crash (proved statement, tier 0, own-chain)
+## NBT-F — the per-hop frozen depth crash (proved statement, tier 0, author-recorded)
 
 *Every frozen anchor hop on any positive T-orbit satisfies the exact
 integer inequality*
@@ -119,9 +120,9 @@ min-depth 4; longest run 19, at seed `2^107 − 1`, shallow) — consistent
 with frozen rarity, and the constraint lives exactly where H1's tension
 lives. The proof of NBT-Q has ONE non-author pass (the audit of record:
 full re-derivation plus a fresh digest-verified control run,
-byte-identical results); its author seat and auditor seat are distinct,
-both same-chain — the rung stays candidate-proof until an independent
-fresh-context verification.
+byte-identical results); its author and auditor are distinct but share
+one working context — the rung stays candidate-proof until an
+independent fresh-context verification.
 
 ## Positioning (checked live against the ledger)
 
@@ -146,7 +147,7 @@ fresh-context verification.
   them only at bounded gaps); the strict-drop budget itself; every
   configuration where the bank RISES.
 
-## Fence ruling (the door's N1/N2, ruled by a non-author seat of record)
+## Fence ruling (the door's N1/N2, ruled by a non-author reviewer of record)
 
 The door carries N1 (pairwise-Diophantine instruments cannot be the rate
 law) and N2 (the per-hop bank price of a landing depth is an identity —

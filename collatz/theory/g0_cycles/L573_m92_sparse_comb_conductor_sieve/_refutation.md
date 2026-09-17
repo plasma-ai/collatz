@@ -45,8 +45,8 @@ certificate, n_2 = 16228335776023252927213), so
 x = b_2 + tail > n_2 + 1. Since the certified bases b_t strictly
 decrease in t, n_2 + 1 is the largest upper endpoint among the 25
 listed intervals: this member's x lies in none of them. Re-verified
-by the commissioning front in exact integer arithmetic before this
-label moved (the displayed fraction is exact:
+in exact integer arithmetic at adjudication, before this label moved
+(the displayed fraction is exact:
 2 * 11235001691093021257301 * 65536 = 1472594141654944482236956672
 and 3^16 = 43046721).
 
@@ -63,7 +63,7 @@ member above is NONexceptional: it dies by the conductor prime
 (Delta does not divide S), not by interval enclosure — its escape
 refutes the consequence sentence, not the exclusion. The repair
 scopes the interval sentence to the exceptional progressions
-(r >= 154) and re-enters the verify channel as the restated whole.
+(r >= 154) and awaits independent verification as the restated whole.
 The statement's candidate-relevance clause consumes L575's corner
 caps; L575 is refuted as stated with the caps surviving as a
 fragment, and the strict batch rule makes that citation a defect the

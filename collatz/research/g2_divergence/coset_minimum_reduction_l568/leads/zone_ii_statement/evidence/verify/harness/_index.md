@@ -4,14 +4,14 @@ desc: 'The runnable verifier-side harness for the Zone-II statement, written fro
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-09-17T06:11:34Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/_index|..]]
 
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/README|README]]: Runnable verifier-side harness for the Zone-II statement pinned at 8c826aa4, adopted whole from the verify steward; exact rerun command, arithmetic discipline, disjoint-route rationale, and per-module falsifiers.
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/README|README]]: Runnable verifier-side harness for the Zone-II statement pinned at 8c826aa4, adopted whole from the verifier; exact rerun command, arithmetic discipline, disjoint-route rationale, and per-module falsifiers.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/author_gate_attack.py|author_gate_attack.py]]: ...
 

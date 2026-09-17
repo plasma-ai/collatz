@@ -45,7 +45,7 @@ enumeration); the v1 PDF remains downloadable and was read whole.
   run statistics. No future-conditioned record, no potential with a
   carry/reset recursion, no horn partition. His Map Balance Theorem
   (per-residue balance to within 1 at every modulus 2^K) is an
-  independent, outside confirmation of the front's marginal wall: "all
+  independent, outside confirmation of this area's marginal wall: "all
   residual bias is orbit-level, not map-level." ORTHOGONAL; no priority
   threat.
 - **Niu**: Terras/Everett parity-vector machinery; sharp finitary

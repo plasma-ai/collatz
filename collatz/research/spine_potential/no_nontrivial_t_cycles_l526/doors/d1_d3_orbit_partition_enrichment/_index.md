@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-29T13:40:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment
@@ -23,7 +23,7 @@ updated: 2026-09-07T06:00:46Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/leads/_index|leads/]]: Leads of the D1-D3 door: durable observations about the door's own
 bar and its adjudicability. One entry: the bar's clause (1)(iii)
 is not adjudicable as an extensional condition, with two proposed
-amendments for the owning front.
+amendments for the owning program.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/d1_d3_orbit_partition_enrichment/routes/_index|routes/]]: Routes of the D1-D3 door: approach-specific derivations of the
 cell's close or kill. One entry, dead: walling the cell from the
@@ -119,7 +119,7 @@ of the walling are dead on the record (the
 blindness route]] on this door's route shelf; and "classify harder,"
 exhausted because the interface's reading at fixed sign is already
 maximal — isomorphic to the problem's own coordinates). The door
-therefore remains open; the owning front's decision on the
+therefore remains open; the owning program's decision on the
 clause-(iii) finding is TAKEN and recorded in the bar block's
 amendment (anti-circularity moved into clause (3), where it is
 derivational and checkable), still pending an independent pass on

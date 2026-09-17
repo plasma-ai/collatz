@@ -17,7 +17,7 @@ updated: 2026-09-09T05:26:58Z
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report
 
 Retained lot 4 of the four-lot pooled fresh-context verification report
-of the independent verification node, filed at commit 50226448 — the
+of the independent fresh-context verifier, filed at commit 50226448 — the
 report the lead page's verification and repair record cites. The subject
 is a tier-0 lead, not a claim row, and the report moves no tier. The
 lot's own sections — restatement, checklist, weakest steps, strongest
@@ -27,12 +27,11 @@ in place of the branch that held it. The in-place repairs the lead page
 records answer this lot's three defects.
 
 **Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
-blob `3f241806047c4acf76091f2ed453be671f1282ee`, read with
-`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`.
-Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
-path from the tree and ignored it, and the report never had a home in the
-corpus proper (theory, research, library), which is why it is filed here.
-The original is 1291 lines. A readable copy,
+where the report was the verifier's tracked `REPORT.md` in its own runtime
+tree. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed
+that tree from the repository and ignored it, and the report never had a home
+in the corpus proper (theory, research, library), which is why it is filed
+here. The original is 1291 lines. A readable copy,
 `evidence/verify/assets/original_report_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first lot's claim, whose index records the provenance
@@ -75,11 +74,10 @@ commit 50226448; `409cdd53:math/lemmas.md` is the parent branch's ledger as
 read at filing time, the one line written against a revision rather than
 kept verbatim. The audited subject is unchanged.
 
-**Attribution, as the report records it.** The report identifies the
-reviewer only as the independent verification node and its branch; its
-prose is first person and names no person, model, or seat beyond that node
-name. It names no grader and contains no grading section. Nothing is added
-here.
+**Attribution, as the report records it.** The report identifies the reviewer
+only as the independent verifier and its branch; its prose is first person and
+names no person or model. It names no grader and contains no grading section.
+Nothing is added here.
 
 **Verdict of this lot.** Lot-level **refuted-as-stated**, with twelve of
 the fourteen asserted results surviving and the exact defects named per

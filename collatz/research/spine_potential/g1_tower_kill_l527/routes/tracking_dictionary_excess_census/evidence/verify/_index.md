@@ -35,7 +35,7 @@ gating reproducer.
 
 ## Verdict of record (graded accepted)
 
-An isolated fresh-context verify steward audited the frozen carry-seed
+An isolated fresh-context verifier audited the frozen carry-seed
 recurrence package at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated** on evidence/scope surfaces; the grade was
@@ -71,7 +71,7 @@ BOUNDARY positive-term hit and exact valuation identities, the
 nested-hit clause in exact-depth/co-terminal form, the THEOREM U
 one-hop specialization, and the integer bitlength freeze.
 
-The keeper legs beside this record are the steward's independent
+The keeper legs beside this record are the verifier's independent
 exact-arithmetic instruments, adopted unchanged; `README` carries the
 exact rerun commands, the disjointness account, and each leg's named
 failing input.

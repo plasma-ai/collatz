@@ -51,8 +51,8 @@ record.
    the score-unbounded corollary of the pd ladder's realizer bound
    retires the whole super-5/3 growth cone, exact probes staged — so
    the exclusion program narrows to score-bounded words, where the pd machinery
-   is total. Gap inside the link: the mint (owner: this shell's front,
-   with the L601 vacuity-convention paragraph the root's).
+   is total. Gap inside the link: the mint (owner: this shell's program,
+   with the L601 vacuity-convention paragraph belonging to L601's card).
 
 3. **HELD (candidate, audit-gated) — the structured-collapse
    classification.** The periodic-increment sector's seeds collapse to
@@ -66,28 +66,28 @@ record.
    [[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]]
    provably cannot reach (edit ratio → 1 against κ ≳ 127).
 
-4. **GAP — the base analytic audit** (owner: the g1 front; already
-   commissioned on
+4. **GAP — the base analytic audit** (owner: the g1 program; already
+   posed on
    [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality]]).
    On survival, the J = 1 collapse class dies per-family (ramps, combs,
    the L614 linear ray), the widened-lemma fold rides the same audit as
    a one-page increment, and the measure endgame's transport ring adds
    the first uncountable covered neighborhood.
 
-5. **GAP — the AMV retrieval** (owner: the research front, per the
-   standing routing). 2-adic linear independence of same-`q` Tschakaloff
-   values in distinct `Q^Z`-cosets (the q-Siegel–Shidlovskii genre,
-   Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007); companion
-   Matala-aho, PRSE A 132 (2002)) — the one input the J ≥ 2 wall
-   waits on, with the canonical minimal test pairs already minted
-   (gap-split pairs with argument ratio a pure 2-power; half-coset
-   pairs one square root from the degenerate locus). On landing, the
-   entire quasi-linear stratum inherits candidate non-integrality
-   through the collapse identities; the anticipated failure mode (a
-   large-|q|-only window) still kills all but finitely many `c`.
+5. **GAP — the AMV retrieval** (owner: this ladder). 2-adic linear
+   independence of same-`q` Tschakaloff values in distinct `Q^Z`-cosets
+   (the q-Siegel–Shidlovskii genre, Amou–Matala-aho–Väänänen, Acta
+   Arith. 127 (2007); companion Matala-aho, PRSE A 132 (2002)) — the one
+   input the J ≥ 2 wall waits on, with the canonical minimal test pairs
+   already minted (gap-split pairs with argument ratio a pure 2-power;
+   half-coset pairs one square root from the degenerate locus). On
+   landing, the entire quasi-linear stratum inherits candidate
+   non-integrality through the collapse identities; the anticipated
+   failure mode (a large-|q|-only window) still kills all but finitely
+   many `c`.
 
 6. **GAP — the ratio-corridor lacunarity candidate** (owner: this
-   shell's front, behind its posed independent verification). A
+   shell's program, behind its posed independent verification). A
    block-boundary two-completion argument — the exact 2-adic tail
    valuation of the seed series against the archimedean size of the
    cleared integer — yields, at candidate strength: every bounded-gap

@@ -52,7 +52,7 @@ congruence in pure 2-3 exponent arithmetic at the conductor,
 Baker-licensed terrain -- and carries its probe's outcome: the
 declared kill condition fired at A,K <= 12 (unplanted coset
 minima below D/(8I)), so the surviving terrain is A,K <= 8, with
-re-scope or grave left to the adopting front. Each carries its posed sub-problem, first
-probe, and stated kill conditions. Adoption and ranking belong to
-the front that owns the claim; the ladder holds the researched
-candidates, tier-0 by construction.
+re-scope or grave left to the adopting program. Each carries its
+posed sub-problem, first probe, and stated kill conditions. Adoption
+and ranking belong to the program that owns the claim; the ladder
+holds the researched candidates, tier-0 by construction.

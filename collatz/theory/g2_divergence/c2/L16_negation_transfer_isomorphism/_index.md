@@ -164,8 +164,8 @@ small levels, and the barrier follows from them plus L15's soundness applied on
 the T_{-1} side. The original vacuity defect and its anchor-axiom repair are
 recorded above as permanent method lessons -- the vacuity-lesson block IS this
 page's statement-repair declaration; there is no separate repair marker. The
-claim holds at tier 1: an independent fresh-context refutation campaign -- the
-repaired falsifier corollary re-derived as hostile referee (the pullback
+claim holds at tier 1: an independent fresh-context refutation pass -- the
+repaired falsifier corollary re-derived as a hostile reviewer (the pullback
 preserves the class-blind anchor precisely because it names no residue; cycle
 arithmetic hand-checked around the full 11-cycle; Lemma E's consumption of L15
 soundness at bases 5 and 17 verified legitimate), the statement audited against

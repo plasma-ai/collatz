@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/evidence
@@ -17,8 +17,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/evidence/FORMULATION|FORMULATION]]: The S2 formulation frozen before execution; finite-prefix scope stated.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/evidence/output.json|output.json]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/refill_supply_census/evidence/probe.py|probe.py]]: ...
 
 ***
@@ -26,6 +24,5 @@ updated: 2026-09-05T00:54:50Z
 probe.py builds the deterministic CRT hop schedule, verifies its
 50,171-bit least realizer hop by hop on the genuine orbit, and
 tallies the refill totals against the record-only telescoping
-control; FORMULATION freezes the finite-prefix scope. Committed
-outputs carry zero evidentiary weight; re-run `python3 probe.py` and
-require exit 0.
+control; FORMULATION freezes the finite-prefix scope. No output is
+committed; re-run `python3 probe.py` and require exit 0.

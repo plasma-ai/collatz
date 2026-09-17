@@ -736,7 +736,7 @@ hierarchy converging to the Sturmian language — a conditional standing on
 the route's Z-number wall. N14.1 reaches the ceiling on the integral side
 with no such hypothesis:
 
-> **the factor-forcing programme cannot kill L527.** No forbidden-factor
+> **the factor-forcing program cannot kill L527.** No forbidden-factor
 > statement about the offset word — at any factor length, from any window
 > scale, exact or freed — can contradict an H1-TENDING divergent orbit,
 > because the realized word's shift-limit set already lies in a subshift
@@ -1325,7 +1325,7 @@ carries — upgrades N20.2 to exponential sparsity in the height:
 `m + 1 >= (c / (G + C r^(-mu)))^(1/lambda)` for an exit at height `mu`. No
 constant is asserted or consumed.
 
-> **N20.3 (candidate proof, tier 0; conditional result where labelled) —
+> **N20.3 (candidate proof, tier 0; conditional result where labeled) —
 > iterated-exponential sparsity under exponential growth.** Let a divergent
 > orbit have infinitely many thin hits and `y_j >= A rho^j` (`rho > 1`) in
 > the pass index — a regime with finite total drift, since

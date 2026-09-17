@@ -369,7 +369,7 @@ algebra, exact finite witnesses, and negative controls only.
 
 ## What remains before mint
 
-An independent seat must compare every quantifier and displayed factor
+An independent reviewer must compare every quantifier and displayed factor
 against the three frozen PDFs, in particular the carrier's
 “positive integers” seam, de Weger's Kummer-degree condition, and the
 squared-log dependence in Bugeaud–Laurent.  The parent must allocate

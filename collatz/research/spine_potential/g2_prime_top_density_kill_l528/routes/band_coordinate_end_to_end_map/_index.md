@@ -166,8 +166,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    telescope import and the counting quantifiers).
 
 8. **GAP g2 — the successor face: cell C, band-locked gap-one depth-{1,2}
-   words at `c ≥ c_*` with FORCED `h_w ∈ [1/c, h_0]` (owner: the g2p
-   front).** What must exist: an instrument separating REALIZABLE band
+   words at `c ≥ c_*` with FORCED `h_w ∈ [1/c, h_0]` (owner: the L528
+   program).** What must exist: an instrument separating REALIZABLE band
    words from the full band language at entropy above `1/c` — pure counting
    cannot (the binomial cap is sharp on the full language), so any
    improvement must consume realization data. Three named arms, none held:
@@ -189,7 +189,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    θ-bracket boundary exponent `θ* = (√13−3)/2` is a HEIGHT exponent
    while the tube cap of link 6 is an ENTROPY rate — dimensionally
    incomparable, no numerical comparison composes.
-   **Deficit-partition fence (tier-0 candidate, owning-front composition).**
+   **Deficit-partition fence (tier-0 candidate, owning-program composition).**
    Every word on cells B/C has the gap-one depth-{1,2} grammar, hence run bound
    M=2.  On the corner scope NT gives
    `hat_delta_j = floor(rho_j)-d_{j+1} -> +infinity`; deposit positivity gives
@@ -271,7 +271,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    positive-entropy members and no single complexity growth can
    honestly be assigned to "the family".
 
-9. **GAP g3 — cell D (owner: the g2p front).** Two sub-fronts:
+9. **GAP g3 — cell D (owner: the L528 program).** Two sub-fronts:
    (a) *general-alphabet band words* — link 3's dictionary gives
    polynomial anchor heights at any grammar and depths automatically
    logarithmic under the band, so the escape-time floor generalizes with
@@ -332,7 +332,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    so any alphabet change lowering a gap to `0` or raising a depth
    past `4` breaks H2_2 at `V = 2`.
 
-10. **GAP g4 — cell E, the superpolynomial face (owner: the g2p front; its
+10. **GAP g4 — cell E, the superpolynomial face (owner: the L528 program; its
     one named instrument, the middle-row complexity lever
     `p_w(q) = O(q^γ)` with `γ < 1/θ*`, is routed ground).** The floor
     mechanism has no categorical fence against this cell.  The corrected

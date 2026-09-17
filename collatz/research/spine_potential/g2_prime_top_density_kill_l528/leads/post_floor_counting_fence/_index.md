@@ -108,7 +108,7 @@ deterministic pseudo-random schedules also satisfied the whole
 post-FLOOR conjunction during authoring, but no committed leg runs
 them; the entropy core rests on the certificate, not on them. The
 fence is not one lucky word, so
-"measure-zero artefact of a periodic construction" does not retire it.
+"measure-zero artifact of a periodic construction" does not retire it.
 Behind it sits the Terras parity-vector bijection (residues mod 2^N to
 length-N words — the cylinder congruence,
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) terrain):

@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/report
 title: Pooled fresh-context verification report — five-lot filing
-desc: The pool9 verify steward's five-lot report of record over the corner-window docket at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Lot 2, the relative-phase wall), adopted whole.
+desc: The pooled fresh-context verification's five-lot report of record over the corner-window commission at pin fcd08fb4 — four refuted-as-stated verdicts and one refutation-failed verdict (Lot 2, the relative-phase wall), adopted whole.
 tags: []
 sources: []
 created: 2026-07-31T18:18:16Z
@@ -17,8 +17,8 @@ countersigner.
 
 ## Header — vehicle, freeze, and rooted paths
 
-- Verify vehicle: the independent verification node (bounded-service
-  verify steward, charged to refute), working on its own branch.
+- Verify vehicle: the independent fresh-context verifier, charged to refute,
+  working on its own branch.
 
 - Frozen commit: `fcd08fb40b8834aa267eda51b37269f495dc6fba` on the author
   branch at freeze.
@@ -26,8 +26,8 @@ countersigner.
 - Frozen verifier charter read:
   `wiki/nodes/verify.md`.
 
-- Node home: `<verify-node>` below denotes the verify steward's own node
-  estate, a session home outside the corpus; Lot 2's decisive audit
+- Verifier home: `<verify-node>` below denotes the verifier's own working
+  directory outside the corpus, not retained; Lot 2's decisive audit
   harness is adopted beside this report at `relative_phase_wall/audit.py`.
 
 - Lot-1 claim page read:

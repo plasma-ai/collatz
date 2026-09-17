@@ -127,7 +127,7 @@ end GREEN with zero failures.
 ## Current standing
 
 Proved, tier 0 — author-recorded; the proof was walked line by line by a
-non-author fresh-context pass within this front's chain — not tier 1, the
+non-author fresh-context pass within the authoring chain — not tier 1, the
 pass is same-chain. An outside fresh-context adversarial pass, charged to
 refute and reading only bytes at pin
 `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the construction on

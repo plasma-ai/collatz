@@ -43,7 +43,7 @@ finite endpoint count.
 ## Exact firing before density
 
 The
-[[research/g0_cycles/corner_slice_2e58_l369/_index|programme composition]]
+[[research/g0_cycles/corner_slice_2e58_l369/_index|program composition]]
 uses the rational floor `F=(3^K-2^K)/Delta`, `N=3^K-2^K`, `q=2/3`, and
 `b_r=floor(F(1+q^r))`. In band `(b_(r+1),b_r]`, a first-order candidate
 satisfies `x=-1 mod 2^(r+1)`. Use the notation of

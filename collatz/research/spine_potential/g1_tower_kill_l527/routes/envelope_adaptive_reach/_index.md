@@ -98,7 +98,7 @@ mutation → rejected by the exact generator). Scope, loud:
 classifier validates conventions and the three-versus-one separation,
 nothing more.
 
-## Posed sub-problem (what a front node attacks)
+## Posed sub-problem (what a sustained attack takes up)
 
 1. Write the six-line proof of A4 (collision + necessity, exactly the
    mechanism above) at full rigor — every ingredient is held: L260(T1)

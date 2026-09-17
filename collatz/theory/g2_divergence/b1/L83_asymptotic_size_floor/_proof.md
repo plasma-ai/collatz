@@ -37,7 +37,7 @@ Inputs consumed:
   through a minimum which lies in S_V; in particular B nonempty
   implies S_V nonempty).
 - [[library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|Krasikov-Lagarias
-  2003]] (Acta Arith. 109; arXiv collatz/0205002; map T throughout): Thm 6.1
+  2003]] (Acta Arith. 109; arXiv math/0205002; map T throughout): Thm 6.1
   (general-target ineffective floor) for part (b); Thm 2.2 (scale-free LP form)
   plus the Table 2 k = 11 feasible point for part (c), with the numeric-LP
   provenance flag stated in the claim.

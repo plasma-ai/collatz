@@ -132,7 +132,7 @@ Then:
 > (a) `(S_tail) ⟺ L527`; (b) `(S) ⟹ (S_tail)`, and the converse is
 > open; (c) `L529 ⟹ (S)`. Consequently
 > **`L529 ⟹ (S) ⟹ (S_tail) ⟺ L527`**, and everything (S) asserts
-> beyond L527 is the **finitisation step**: "no infinite sustainable
+> beyond L527 is the **finitization step**: "no infinite sustainable
 > tail ⟹ uniformly bounded finite sustainable horizons".
 
 *Proof of (a).* (⟸, i.e. `¬(S_tail) ⟹ ¬L527`.) `¬(S_tail)` gives a `B`
@@ -167,7 +167,7 @@ has `Q > V`, so `SUST_pd(B,V) = 0 < ∞`. ∎
 **Consequences.** (1) **(S) is not a reduction**: `(S_tail)` is L527
 unpacked, so the only thing (S) gains is a finite handle, and it gains
 it by assuming exactly the step nobody can prove. Every record of it
-must say "sufficient condition, strictly stronger unless finitised" — never
+must say "sufficient condition, strictly stronger unless finitized" — never
 "reduction". (2) **(S) is nevertheless a bona fide intermediate**: by
 (c) it is no stronger than
 [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]], so it is not

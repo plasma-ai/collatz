@@ -23,7 +23,7 @@ updated: 2026-09-05T00:54:50Z
 
 ## Verdict of record (graded accepted)
 
-A pooled isolated fresh-context verify steward audited this lead's
+A pooled isolated fresh-context verifier audited this lead's
 frozen evidence surface at commit
 `aca633b3f2da7d2e677e98f97ccf10bf3372f157` and filed
 **refuted-as-stated on the evidence gate alone**; the grade was

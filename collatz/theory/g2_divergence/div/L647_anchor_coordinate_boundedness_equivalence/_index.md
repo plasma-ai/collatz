@@ -110,11 +110,12 @@ only; exit 0 = green.
 
 ***
 
-**Tier 1; independently survived a fresh-context adversarial cycle.** Pool 7
-at pin 9b36b5b9 attacked A1's wrap condition, the nested-cylinder
-stabilization limit, strict Phi monotonicity, both directions, the plus-lane
-scope, all five evidence legs, and every dependency. Its verdict was
-refutation-failed. MASTER and the prefix cylinders consume
+**Tier 1; independently survived a fresh-context adversarial cycle.** An
+isolated fresh-context verification at pin 9b36b5b9 attacked A1's wrap
+condition, the nested-cylinder stabilization limit, strict Phi
+monotonicity, both directions, the plus-lane scope, all five evidence legs,
+and every dependency. Its verdict was refutation-failed. MASTER and the
+prefix cylinders consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]];
 the finite-bank/anchor package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
@@ -124,8 +125,8 @@ the finite-bank/anchor package consumes
 recorded in the live ledger. A1 and B1 are local mechanisms rederived by the
 verifier rather than unverified external premises.
 
-Verification record: the pool7 fresh-context verify steward, an
-independent verification node, target pin 9b36b5b9, Lot 4. Exact ruling:
+Verification record: an isolated fresh-context verification, target pin
+9b36b5b9. Exact ruling:
 “refutation-failed — A1's wrap condition,
 the nesting/stabilization limit, strict Phi monotonicity, both implications,
 the plus-lane scope, the five-leg gate, and every load-bearing dependency
@@ -156,7 +157,7 @@ exact plus integrality at every hop.
 ## Roadmap
 
 - [x] Minted from the moved_corner_residue_pincer route page's audited
-  equivalence paragraph; the cited audit is the routes crew's pooled
+  equivalence paragraph; the cited audit is the pooled
   identity audit (commit 1e7a8618), carried on the route page. Tier 0;
   machine gate green.
 - [x] Composition recorded on
@@ -167,9 +168,9 @@ exact plus integrality at every hop.
   the exact caution that the route's augmented minimum n_min^+(j)
   differs from this claim's plain n_min(j) by exactly t_j 2^{N_j}.
   The composition did not itself discharge the verify debt; that
-  debt was discharged separately by the pool-7 cycle recorded below.
-- [x] Independent fresh-context adversarial verification survived (pool 7,
-  pin 9b36b5b9, Lot 4); tier 1 warranted. The open mathematical gap remains
+  debt was discharged separately by the fresh-context cycle recorded below.
+- [x] Independent fresh-context adversarial verification survived (pin
+  9b36b5b9); tier 1 warranted. The open mathematical gap remains
   repulsion/unboundedness of Phi on every corner word, not verification of
   this equivalence.
 

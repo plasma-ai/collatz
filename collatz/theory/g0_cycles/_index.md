@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-13T14:11:58Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g0_cycles
@@ -415,13 +415,14 @@ s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
 for the sparse-comb candidate range. Map: shortcut T.
 
 [[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
-candidate proof awaiting audit): for every convergent level j >= 4,
-no rotation of the standard necklace with two distinct signed unit
-defects has D_j | rho — letter-valid or not. The predecessor dossier
-was refuted as stated by audit (Lemma SZ underived); the repair
-derives the bridge from the same imports with exact integer predicates
-49 q_{j+1} / 16 q_{j+1}. Independent audit of the repaired whole is
-the open act.
+candidate proof, one audit filed, ungraded): for every convergent
+level j >= 4, no rotation of the standard necklace with two distinct
+signed unit defects has D_j | rho — letter-valid or not. The
+predecessor dossier was refuted as stated by audit (Lemma SZ
+underived); the repair derives the bridge from the same imports with
+exact integer predicates 49 q_{j+1} / 16 q_{j+1}. One independent
+audit of the repaired whole is filed pre-adjudication; its grading
+is the open act.
 
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
 convergent level satisfying L372's master condition Cond+(j), no

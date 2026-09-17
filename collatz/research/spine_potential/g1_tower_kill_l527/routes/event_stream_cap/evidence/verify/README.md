@@ -1,6 +1,6 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/README
-title: Wave-7 independent verification record
+title: Later-cycle independent verification record
 desc: |
   Candidate verdict on the frozen BUNDLE package, surviving mathematical core,
   two-surface boundary, and preserved exact reruns.
@@ -10,13 +10,14 @@ created: 2026-08-01T02:30:00Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Wave-7 independent verification record
+# Later-cycle independent verification record
 
 [[research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify/_index|..]]
 
-At frozen commit `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`, the candidate package verdict is
-**refuted-as-stated**. The chartroom grading record concurs with that frozen-surface
-verdict. This is a tier-0 candidate record and makes no promotion.
+At frozen commit `27137c35e2cb7dfd60c4ffee7f9b9add303ec276`, the candidate
+package verdict is **refuted-as-stated**. The non-author grading record concurs
+with that frozen-surface verdict. This is a tier-0 candidate record and makes no
+promotion.
 
 ## Surface 1: frozen package
 

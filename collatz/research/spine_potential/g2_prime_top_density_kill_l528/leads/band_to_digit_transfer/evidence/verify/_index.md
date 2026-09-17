@@ -1,8 +1,8 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify
 desc: |
-  The retained six-lot report of the independent verification node: source
-  revision and path, a readable copy with its substitutions recorded, and
+  The retained six-lot report of the pooled fresh-context verification:
+  source revision and path, a readable copy with its substitutions recorded, and
   verbatim lots 1–4 for this lead, with pointers to the L571 record and L302
   reconstruction lots.
 tags: []
@@ -21,7 +21,7 @@ sections, attribution, and the original mixed verdicts.
 
 ***
 
-The six-lot report of the independent verification node is retained here
+The six-lot report of the pooled fresh-context verification is retained here
 because its first four subjects are sections A, B, D and E′ of the
 band-to-digit transfer lead.
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|The retained lots 1–4 page preserves their full historical assessment]];
@@ -30,33 +30,44 @@ band-to-digit transfer lead.
 
 **Preserved original.** The source is commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`
 (2026-07-30), blob `036eef2d02c2d85e74ba765bb658e0808158d589`, the six-lot
-report of the independent verification node. It was a tracked runtime record
+report of the pooled fresh-context verification. It was a tracked runtime record
 at that commit. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04)
 removed the runtime records from the tree. The original contains 1,258 lines
 and is read from the repository history by its blob id with
 `git cat-file -p 036eef2d02c2d85e74ba765bb658e0808158d589`.
 
-The [readable copy](assets/original_report_048ffdbd.md) carries every
-lot section, finding and verdict as the verifier wrote them. It differs from
-the original in three mechanical ways. In the shared sections the verify
-vehicle and the author branch under audit (original lines 5–6) are named by
-role; the earlier verification node whose report and harness the lot 5 read
-list cites (lines 17–19) is named by role at its committed record; the ledger
-and Independence sentences that named the author branch and the root branch
-(lines 26, 33–34 and 43) name them by role; and the Harness index commands
-(lines 89, 97, 105, 113, 121 and 129) drop the runtime-root prefix, so each
-names its harness file relative to the verification node’s root. The harness
-files are read from history with
-`git show 048ffdbd4cd8258dc8860dc482dab6ecab552be3:.fractal/main.collatz.g2p.verify_g2p_pool5/harness/<file>`,
-and the commands ran from the worktree root, so `--root .` is the repository
-root. The earlier node’s record is
-`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`, with
-its `harness/lot1_l571/` tree beside it. In the Independence section (original
-lines 55–65) the three SHA-256 values the verifier recorded for its frozen
-extractions are omitted; the sentences reporting that the extractions matched
-are kept. All substitutions are within the shared subject block, Independence
-and Harness index; no lot section is changed. The copy was filed as
-`assets/verify_g2p_pool5_report_048ffdbd.md`.
+The [readable copy](assets/original_report_048ffdbd.md) carries every lot
+section, finding and verdict as the verifier wrote them. It differs from the
+original in mechanical ways only. In the shared sections the verify vehicle and
+the author branch under audit (original lines 5–6) are named by role; the
+earlier pooled verification whose report and harness the lot 5 read list cites
+(lines 17–19) is named by role at its committed record; the ledger and
+Independence sentences that named the author branch and the root branch (lines
+26, 33–34 and 43) name them by role; and the Harness index commands (lines 89,
+97, 105, 113, 121 and 129) drop the runtime-root prefix, so each names its
+harness file relative to the verifier’s own root. The harness files were
+committed beside the report at commit
+`048ffdbd4cd8258dc8860dc482dab6ecab552be3`, in the `harness/` directory of the
+verifier’s runtime tree that commit `c38df5ac` removed with the other runtime
+records; `git ls-tree -r --name-only 048ffdbd` lists them under that
+directory, and they are not adopted here. The commands ran from the worktree
+root, so `--root .` is the repository root. The earlier pooled verification’s
+report of record is the report committed at `50226448`, whose readable copy is
+`evidence/verify/assets/original_report_50226448.md` under
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571’s
+verification home]], with its `harness/lot1_l571/` tree beside it at that
+commit. In the Independence section (original lines 29–79) the three SHA-256
+values and the scratch manifest path the verifier recorded for its frozen
+extractions are omitted, the sentence reporting that the lead page’s two
+extractions matched is kept, and the bullets are reduced to the independence
+facts they record (committed-clean base, merge-base movement and its cause, pin
+resolution, archive-only reads, empty subscription table, empty inbox, excluded
+material) without the original’s command names, step names, per-check counts
+and scratch paths. In the lot 5 section the earlier pooled verification, its
+legs and its report are written by role where the original wrote a run name and
+the commissioning reviewer is written by role (original lines 953–954, 959, 964,
+985, 1009, 1021, 1024, 1044–1045, 1050, 1053 and 1081). No other lot section is
+changed. The copy is filed as `assets/original_report_048ffdbd.md`.
 
 The shared subject block (lines 1–28), Independence (29–79), and Harness
 index (80–136) remain in the full retained report. The lot pages reproduce

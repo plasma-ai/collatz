@@ -5,7 +5,7 @@ desc: |
   certificate driver (envelope steps, fixpoint side conditions, linear
   form + slope, kappa = 1 endpoint bridge, negative controls, realized-hop
   control), the door-battery falsifier sweep with two mutation controls,
-  and the RESOLVE-pass third-implementation recheck (36 certificates).
+  and the third-implementation recheck (36 certificates).
 tags: []
 sources: []
 created: 2026-07-30T06:40:00Z

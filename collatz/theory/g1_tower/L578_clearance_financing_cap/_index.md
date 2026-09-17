@@ -149,17 +149,18 @@ to N = 200.
 
 Proved, tier 1 — the repaired pinned statement survived an independent
 fresh-context adversarial verification charged to refute it: the pooled
-repair-wave docket (L600, L601, L599, L428, then the spare lot L578, L579,
-L580), an isolated verify vehicle reading only bytes at pin
+post-repair verification (L600, L601, L599, L428, then L578, L579, L580),
+an isolated fresh-context pass reading only bytes at pin
 `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
 refutation-failed — the repaired eq21 leg is the actual clause-(c)
 consequence, has no bypass, and is exit-determining; the mathematical
 package and the O = 0 fence survived. The card directory is byte-identical
-to that pin at booking. The tier is asserted by the commissioning front on
-the steward's independent pass, never by the author seat.
+to that pin at booking. The tier is asserted on that independent pass,
+never by the author.
 
-Earlier standing, kept for the record: author-recorded this front; walked
-and re-derived on two independent in-front implementations. The pooled independent docket pass
+Earlier standing, kept for the record: author-recorded; walked and
+re-derived on two independent same-chain implementations. The pooled
+independent verification pass
 adjudicated the pre-repair package refuted-as-stated on its
 evidence-coverage surface alone: the harness's eq21 pinch leg was
 decorative (its comparison was ORed with True) and its raw predicate —
@@ -207,11 +208,10 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   clause-(c) consequence and is exit-determining (the decorative bypass and
   reversed c_6 factor the pooled pass refuted are gone).
 - [x] Independent fresh-context verification of the repaired package:
-  refutation-failed under the repair-wave docket's isolated blind pass at
-  pin `751891a6` (the pre-repair package's pooled pass had returned
-  refuted-as-stated on the evidence-coverage surface only; clauses (a)–(f)
-  survived it); tier 1 booked by the commissioning front, root countersign
-  filed.
+  refutation-failed under the post-repair pooled verification's isolated
+  blind pass at pin `751891a6` (the pre-repair package's pooled pass had
+  returned refuted-as-stated on the evidence-coverage surface only;
+  clauses (a)–(f) survived it); tier 1 asserted on that pass.
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this

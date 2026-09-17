@@ -23,10 +23,11 @@ updated: 2026-07-31T08:52:22Z
 ***
 
 **Tier: 0 (author-recorded).** Rungs are stated per result; no
-verification tier is asserted anywhere on this page. Produced by the
-2.14 chain (ATTACK: the universal wall and its companion walls;
-CONVERGE: the trichotomy, corollaries, and local-adaptive closure;
-RESOLVE: the granularity closure and the method-independent engines).
+verification tier is asserted anywhere on this page. Produced in three
+author passes (the attack pass: the universal wall and its companion walls;
+the convergence pass: the trichotomy, corollaries, and local-adaptive
+closure; the resolution pass: the granularity closure and the
+method-independent engines).
 
 ## 1. Setting and the class
 
@@ -172,7 +173,7 @@ the counting constraint \(\sum K_i=K\) *is* the fiber, already spent.)
 > searches and the pricing rule) — SURVIVED the same pass**, as did
 > the universal collapse (§2), Lemma A, E/E′, Theorem F (§5, "no
 > smuggled premise, no field assumption"), and G/H under the
-> \(K\le A-2\) fence. Verification pending countersign; no tier is
+> \(K\le A-2\) fence. Verification pending acceptance; no tier is
 > asserted. Secondary note from the same pass: §10's "exact
 > arithmetic" blanket overstates one corner-gap leg computed in
 > 80-digit Decimal (an exact-Fraction certificate covers the same
@@ -325,7 +326,7 @@ predicates, it does not exclude cycles.
 
 ## 8. Anchor record
 
-The mandatory rename test fired on the 2.14 instrument branch: the
+The mandatory rename test fired on the instrument branch: the
 universal complementary-pair candidate's numerator is the closure form
 itself (for complementary \(U,V\) the two closure numerators are
 \(S(UV)\), \(S(VU)\) — unit multiples of \(L\)), so the candidate was
@@ -338,7 +339,7 @@ Bilinear collapse and the
 carry-degree-one anchors; L573's conductor comb is a proper-divisor
 family outside the full-hyperplane class.
 
-**Published frontier (the committed scout2 Böhm–Sontacchi brief):** no
+**Published frontier (the committed Böhm–Sontacchi literature brief):** no
 published bilinear/quadratic layer exists on the cycle-equation
 numerators, so the collapse and factorization results above are
 corpus-bespoke at that layer; each individual algebraic step is
@@ -406,7 +407,7 @@ prints `checks=<n> failures=0` then `status=pass`.
   side; 5 checks, 2 controls (the 1.585 surrogate reverses the sign;
   a low-precision run returns UNDECIDED rather than a verdict).
 - `evidence/degree_two_carry_forms/quadratic_wall.py` and
-  `independent_division_check.py` — the 2.14 ATTACK engines (56 and 11
+  `independent_division_check.py` — the attack-pass engines (56 and 11
   checks): exhaustive classifications over F_13 and Z/25, the
   three-carry grid, exact integer quotient collapse at the proxy cells
   (5,8), (41,65), (306,485) with unreduced coefficients >= Delta, the

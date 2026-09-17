@@ -23,8 +23,8 @@ updated: 2026-07-31T00:38:52Z
 
 **Tier: 0 (author-recorded).** No verification tier is asserted. The
 rung is *candidate proof awaiting adversarial audit*: proved by an
-argument independently re-derived step by step at 2.11 CONVERGE and
-re-audited by the 2.11 REVIEW engine, not yet through a fresh-context
+argument independently re-derived step by step in a second author pass and
+re-audited by a third, not yet through a fresh-context
 adversarial cycle.
 
 ## Statement
@@ -102,7 +102,7 @@ The \(+1\) is consumed in the homogeneous coordinate \(x+1\):
 initial state \(-\delta(x-1)\); all 11 named twin fixtures (\(\{1\}\),
 \(\{5,7,10\}\), the seven odd rotations of the 17-cycle) close at
 residual zero, and the sign-blind \(+1\) transport is negative on all
-of them. Scope honesty per the 2.11 audit: this makes the *demand*
+of them. Scope honesty per the author-side audit: this makes the *demand*
 inhabited on the twin — the anchor and language membership are NOT
 sign-consuming by themselves; any future kill content built on this
 page must exhibit a covering ingredient that FAILS on the twin

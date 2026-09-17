@@ -84,7 +84,7 @@ active depth (r = 8) still satisfies (G) while (W) fails there — the
 2-bar self-repairs the coefficient gap forever and expires every
 window. Moreover Cond_3 fails at every level of the 2-bar tail
 (q_j < 3q_{j-1} throughout), so DE(b)'s restriction to Cond_3-failing
-levels gives the family no escape. (Clause attribution: 2.10,
+levels gives the family no escape. (Clause attribution:
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/demand_set|demand_set]].)
 
     python3 evidence/depth_free/de_b_certificate.py > /tmp/de_b.json   # prints JSON to stdout; exit 0
@@ -101,6 +101,6 @@ not evade L5/L118/L167. It agrees with the live L328 card's own stated scope:
 the measure tames large partial quotients and supplies no recurring
 continued-fraction growth lower bound.
 
-**Provenance.** The ten-digit witness is ATTACK 2.9's, independently
-re-derived by this seat from the corpus hypotheses. The generalization to
-every finite prefix is this seat's own. Tier 0 throughout.
+**Provenance.** The ten-digit witness is from an earlier pass of this door,
+independently re-derived here from the corpus hypotheses. The generalization
+to every finite prefix is this page's own. Tier 0 throughout.

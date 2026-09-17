@@ -25,7 +25,7 @@ updated: 2026-09-05T00:54:50Z
 this claim is for).
 
 **The approach.** Krasikov-Lagarias 2003 (Bounds for the 3x+1 problem
-using difference inequalities, Acta Arith. 109; arXiv collatz/0205002)
+using difference inequalities, Acta Arith. 109; arXiv:math/0205002)
 prove, for the shortcut map T(n) = n/2 (n even), (3n + 1)/2 (n odd):
 
 - **Theorem 6.1:** for each positive target a with 3 nmid a,

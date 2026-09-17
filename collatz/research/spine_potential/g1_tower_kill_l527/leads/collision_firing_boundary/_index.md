@@ -30,7 +30,7 @@ checks) the carrier weld, family_kill.py re-run as source audit.
 
 ***
 
-**Status: open; tier 0 throughout — author-recorded, this front. Rungs:
+**Status: open; tier 0 throughout — author-recorded. Rungs:
 candidate proofs awaiting adversarial audit; every exclusion statement is
 CONDITIONAL on the filed exclusion law's own tier-0 rung
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/height_complexity_collision/_index|height_complexity_collision]]

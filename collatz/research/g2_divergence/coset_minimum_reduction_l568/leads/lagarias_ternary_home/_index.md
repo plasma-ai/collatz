@@ -41,8 +41,8 @@ enter a shallow 3-adic neighborhood of a small integer.
 
 **The published home.** J. C. Lagarias, *Ternary expansions of
 powers of 2*, Journal of the London Mathematical Society (2) 79
-(2009), no. 3, 562-588 (DOI 10.1112/jlms/jdn080; arXiv
-collatz/0512006) is the published home of exactly that intersection
+(2009), no. 3, 562-588 (DOI 10.1112/jlms/jdn080;
+arXiv:math/0512006) is the published home of exactly that intersection
 problem: the orbit closure of {2^k} in Z_3 read against
 digit-restricted and small targets, Erdos's omitted-digit
 conjecture (2^n has a ternary digit 2 for every n > 8), counting

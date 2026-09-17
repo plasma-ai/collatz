@@ -21,8 +21,8 @@ their mathematical statements were independently corroborated.
 
 ## Header block
 
-- **Verify vehicle:** the independent verification node, a single-mission
-  verify-profile blind leaf on its own branch.
+- **Verify vehicle:** the independent fresh-context verifier, blind to the
+  author and working on its own branch.
 - **Frozen subject:** the author branch at freeze, commit
   `8c826aa4b8410e5b7d226684be1f33d2228056a4`.
 - **Map convention:** shortcut `T`, with the `3n-1` twin only where the frozen
@@ -36,11 +36,12 @@ their mathematical statements were independently corroborated.
   `math/g2_divergence/L568_coset_minimum_reduction/leads/window_zone_localization/_index.md`,
   paragraph headed `Dlog-boundary resolution`.
 - **Verifier harness:** adopted at `evidence/verify/harness/`.
-  Exact bounded rerun, from the repository root:
+  Exact rerun, from the repository root (the timed wrapper `bounded_run.py
+  --seconds 1800` recorded here was removed at commit `ed130cb7`;
+  `run_all.py` runs the same legs):
 
   ```sh
-  python3 math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/bounded_run.py \
-    --seconds 1800
+  python3 collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/zone_ii_statement/evidence/verify/harness/run_all.py
   ```
 
   The recorded verification completed with exit status 0: 15 corroborations
@@ -52,8 +53,8 @@ The following facts were read from command output, not inferred.
 
 1. **Committed-clean/no-merge fact.** At freeze and again before verdict,
    `HEAD` was `8c826aa4b8410e5b7d226684be1f33d2228056a4`. `git status --porcelain`
-   showed only one untracked entry, the node's own report/harness seed;
-   there were no unmerged paths or changes outside that seed. A merge log
+   showed only one untracked entry, the verifier's own report and harness
+   directory; there were no unmerged paths or changes outside it. A merge log
    (`git log --merges`) from the author branch to `HEAD` printed no commit
    and `MERGE_HEAD` was absent.
 2. **Merge-base fact.** `git merge-base` of `HEAD` and the author branch

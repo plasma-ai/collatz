@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 `main.py` (`python3 main.py`, under ten seconds) runs
 `carry_chain_audit.py` at its default, all odd seeds `≤ 100,000`. The
-audit shares no code with the front's other probes; every verdict is an
+audit shares no code with the area's other probes; every verdict is an
 exact integer comparison (`2^a` against `3^b·(x+1)^3` forms — no floats
 in any verdict). Executed counts, pinned:
 

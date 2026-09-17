@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate. util/ carries the primary exact probes for (T3b)–(T16), including T16's deposit-ledger and pool8 repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five discriminating witnesses. Every driver takes an explicit scratch output destination; committed outputs carry no evidentiary weight.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate. util/ carries the primary exact probes for (T3b)–(T16), including T16's deposit-ledger and post-verification repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five discriminating witnesses. Every driver takes an explicit scratch output destination; committed outputs carry no evidentiary weight.
 
 ***
 
@@ -97,10 +97,10 @@ measured slack into a theorem.
 ## (T3) The capital decision boundary
 
 **Ladder rung: candidate proof awaiting adversarial audit on the decided
-clauses; exact-successor-capital consequence disproved.**  Pool8's symbolic
-quotient-table attack (786,408 states) preserved the decision boundary and
-funded-rail laws; the counterexample below strikes the stronger
-successor-capital reading.
+clauses; exact-successor-capital consequence disproved.**  The pooled
+fresh-context verification's symbolic quotient-table attack (786,408 states)
+preserved the decision boundary and funded-rail laws; the counterexample
+below strikes the stronger successor-capital reading.
 
 Let `M = D_{N+1}`. On the filed grammar, requiring the next representative odd:
 
@@ -146,13 +146,13 @@ use only the plus funded-rail law and survive unchanged.  (C-mod3) is an
 infinite family of dead cylinders at unbounded modulus; it is consistent with
 the banked brick that mod-`2^k` relaxed automata bound exactly 1 at every `k`.
 
-**Pool8 counterexample to exact successor capital.**  The fixed-origin words
-`(1,2,1,1)` at `N=2` and `(1,2,2,2,1,1)` at `N=4` have respectively
-`(D,b,b')=(3,25,19)` and `(7,2185,1639)`.  They share the displayed key
-`(d,M mod 2,phi,psi,d')=(1,0,1,3,1)`, and the funded twin rail agrees exactly
-in both (`psi'=1=psi-2`), but their successor capitals are respectively 2
-and 3.  Thus the laws read the funded rail exactly while the other rail can
-depend on deeper digits of `b' +/- 1`.  (Exact recomputation:
+**The pooled verification's counterexample to exact successor capital.**
+The fixed-origin words `(1,2,1,1)` at `N=2` and `(1,2,2,2,1,1)` at `N=4`
+have respectively `(D,b,b')=(3,25,19)` and `(7,2185,1639)`.  They share the
+displayed key `(d,M mod 2,phi,psi,d')=(1,0,1,3,1)`, and the funded twin rail
+agrees exactly in both (`psi'=1=psi-2`), but their successor capitals are
+respectively 2 and 3.  Thus the laws read the funded rail exactly while the
+other rail can depend on deeper digits of `b' +/- 1`.  (Exact recomputation:
 `evidence/util/pool8_counterexample_check.py`, 594 twin and 76 plus funded
 rides in its exhaustive small-word range.)
 
@@ -401,10 +401,10 @@ the endpoint law with the all-low bound; four mutations firing
 (`window_offset_left`, `twin_minus_one`, `parity_not_complemented`,
 `t_window_bit`); exit 0.
 
-**Pool8 adjudication.**  The mathematical identity `b_N = G_N`, the clock
-weld, and the parity criterion survived a structurally disjoint 6,152-row
-reverse enumeration, including the discriminating attack on the bit at
-`L_N+d_N` versus either adjacent bit and both sign mutations.  That
+**Pooled-verification adjudication.**  The mathematical identity `b_N = G_N`,
+the clock weld, and the parity criterion survived a structurally disjoint
+6,152-row reverse enumeration, including the discriminating attack on the
+bit at `L_N+d_N` versus either adjacent bit and both sign mutations.  That
 enumeration is retained and runnable at
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/verify/pool8/_index|evidence/verify/pool8/]],
 beside the symbolic ledger leg that produced the successor-capital
@@ -1921,9 +1921,9 @@ p_hi(t)  = (b + ε_max)/(a + b + ε_max).
 > **Corollary (the barrier at the threshold).** For every `δ > 0` there are
 > aperiodic gap-one low-lift words with ALL density accumulation inside
 > `(p*, p* + δ)` — take `t` with `p_hi(t) < p* + δ` — whose real Φ-values
-> realise dense sets of **both** arithmetic types (`Q_odd` and `Q∖Q_odd`).
+> realize dense sets of **both** arithmetic types (`Q_odd` and `Q∖Q_odd`).
 > Hence the failure of the audited real-to-parity inference persists in
-> every neighbourhood above the critical density: real convergence,
+> every neighborhood above the critical density: real convergence,
 > boundedness/accumulation of the pseudo-orbit, and membership of the real
 > value in `Q_odd` do not identify the prescribed word with that value's
 > 2-adic parity vector — exactly where GAP B's residual enemy lives.
@@ -2134,7 +2134,7 @@ Proposed brick text (superseded; see above):
 > **The archimedean coordinate is information-free on the residual enemy
 > class.** Inside the gap-one low-lift class, at every depth-2 block density
 > in `(p*, 1)`, there are aperiodic words whose pseudo-orbits are bounded
-> (hence accumulating) and whose real conjugacy-series values `Φ_R` realise
+> (hence accumulating) and whose real conjugacy-series values `Φ_R` realize
 > dense sets of `Q_odd` and `Q \ Q_odd` values whose genuine `T`-orbits are
 > all finite. Consequently no property of `Φ_R(v)` — rationality, denominator
 > parity, irrationality, boundedness or accumulation of the real pseudo-orbit
@@ -2701,8 +2701,8 @@ restricting them to gap sites is literal GAP B.
 5. **Runnable exact evidence — discharged for the filed product.**  The
    primary driver has five mutation teeth; a shared-nothing exhaustive-cylinder
    path checks the ledger, `Sigma`, `Phi`, raw carry, and forecast identities;
-   the pool8 counterexample is independently recomputed.  These are finite
-   checks only.
+   the pooled verification's counterexample is independently recomputed.
+   These are finite checks only.
 
 ### Exact roadblocks
 
@@ -2713,10 +2713,10 @@ restricting them to gap sites is literal GAP B.
 * **Carry-annihilation wall.**  A new deposit meets every earlier inverse-unit
   column and the unbounded carry.  Even deposits spaced by two or three columns
   can be annihilated; C.4 is a criterion, not a nonvanishing theorem.
-* **Capital wall.**  Pool8 refutes “exact successor capital”: the funded rail
-  is exact, while the other rail depends on deeper digits.  The capital-2 cell
-  remains the local unresolved cell, and no local-capital law closes the
-  class-level event.
+* **Capital wall.**  The pooled verification refutes “exact successor
+  capital”: the funded rail is exact, while the other rail depends on deeper
+  digits.  The capital-2 cell remains the local unresolved cell, and no
+  local-capital law closes the class-level event.
 
 ### Reopening coordinates, ranked
 

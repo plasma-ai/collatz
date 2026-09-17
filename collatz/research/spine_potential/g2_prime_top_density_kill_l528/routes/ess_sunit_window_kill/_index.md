@@ -244,7 +244,7 @@ this bridge.
    window family is consumed in full-conductor form (mechanism
    fires) or irreducibly per-prime (mechanism silent; the factoring
    wall). This is a read of L568's window clauses owned by the G2′
-   front — the door page is not this route's pen. The ruling of
+   program — the door page is not this route's to edit. The ruling of
    record lives on
    [[research/g2_divergence/coset_minimum_reduction_l568/doors/windowed_minimum_bound/_index|the door page]]
    (read: full-conductor consumption fires; "per-prime" names only the
@@ -294,7 +294,7 @@ the route the same way, per the anchor barrier.
    degenerate tree is drafted mint-ready on the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/degenerate_tree_lemma|degenerate-tree lemma]]
    page (tier 0; a standalone claim requires a coordinated ID allocation).
-3. Gap (owner: this front): the composed theorem — ESS count ⇒
+3. Gap (owner: this program): the composed theorem — ESS count ⇒
    windowed minima → ∞ in the door's exact statement shape
    (full-conductor form; audit item 4 decides the shape, and the
    anchor barrier bars translated-anchor shapes).

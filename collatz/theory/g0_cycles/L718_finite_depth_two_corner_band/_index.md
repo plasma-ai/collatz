@@ -65,8 +65,10 @@ planted controls and separately scoped small-cell and Haar comparisons.
 **Standing.** Proved at tier 0, author-recorded. The finite partition and
 the threshold bound establish the stated single-band result at that
 standing. L620(B) is a provisional, author-recorded premise; its
-depth-two identity is also derived in [_proof.md](_proof.md). The repaired
-whole L620 statement has not received independent whole-statement
+depth-two identity is also derived in [_proof.md](_proof.md). Two
+examiner reports have read the repaired L620 statement (one focused on
+part (B), one whole-statement) with mixed scope findings and no accepted
+grade (see L620's card); it has no accepted independent whole-statement
 verification. This claim neither supplies that verification nor raises
 L620's tier.
 

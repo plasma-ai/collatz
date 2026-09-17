@@ -136,7 +136,7 @@ behind them, the band-scale verification gaps above m = 92
 (odd-index champion checks and witness floor-provenance --
 checkable computations, not conceptual doors); the
 structural-omission sub-problem remains open, recorded on its own
-page under the owning front.
+page under the owning program.
 
 **The fixed bar (stated before any instrument is assessed).** A
 corner residue theorem earns its keep iff it excludes a positive

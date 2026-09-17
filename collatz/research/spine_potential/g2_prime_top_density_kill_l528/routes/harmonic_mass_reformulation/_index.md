@@ -99,7 +99,7 @@ foreign counting tools fire on the shell).
    bridge: a divergent tail whose selected odd points are distinct with
    divergent reciprocal sum places those points, past a finite prefix,
    in `S_B` for every `B`, with `Sum_{n in S_B} 1/n = infinity`
-   (owner: this front; the four-line proof is
+   (owner: this program; the four-line proof is
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/harmonic_mass_reformulation/derivation|the derivation]] —
    no estimate of `B`, no uniform stopping time, no H2 — and the
    machine harness checks its bookkeeping exactly). Contrapositive
@@ -113,7 +113,7 @@ foreign counting tools fire on the shell).
    to FaceCARRY. The composed warrant of this map is its contiguous
    held prefix at the lowest tier on the chain; with the bridge still a
    gap, the map warrants nothing about L528 — it navigates.
-4. GAP — MASS-TaoCC itself (owner: this front, with the import lane;
+4. GAP — MASS-TaoCC itself (owner: this program, with the import lane;
    the posed sub-problem of record). Measured honestly against the
    literature:
    [[theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]] T3

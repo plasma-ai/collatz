@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/_index|..]]
 
-[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete verify-steward report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/component_report|component_report]]: Contract-complete independent verification report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/grading_contract_check.py|grading_contract_check.py]]: ...
 
@@ -50,9 +50,9 @@ with its mechanical checker adopted beside it as
 The frozen Lot 1 subject named by [component_report.md](component_report.md)
 is retained verbatim as
 [obstruction_draft.md](assets/frozen_subject/obstruction_draft.md), extracted
-from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`, blob
-`c27374189475dba49d8aa3f5c1a76d2594e91736`: the authoring cell's node-memory
-`obstruction_draft.md`, which lived under the runtime root at that commit as
+from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`: the author's draft
+`obstruction_draft.md`, which lived in the author's runtime directory at that
+commit and is read with
 `git show 000f274e3b86af8167b2a0700c6a80094d9da96b:.fractal/main.collatz.research.bt_d1_d3_cell/memory/obstruction_draft.md`.
 It preserves the original filename and scratch-path references; the author's
 absent scratch checks are not recovered by this archive. The five surviving
@@ -63,5 +63,8 @@ tier-1 countersign.
 
 [component_report.md](component_report.md) and [report.md](report.md) are
 the verifiers' documents, edited in place under convention 9: they name the
-author branch and the verification vehicles by role, and their subject
-revisions, paths, read scopes, dates, findings and verdicts are unchanged.
+author branch and the verifiers by role, name the Lot 1 artifact by its
+retained copy beside them, write the caller-chosen output directory as
+`<scratch>`, and write the two adopted legs' paths and rerun commands at
+the legs' present paths; their subject revisions, paths, read scopes,
+dates, findings and verdicts are unchanged.

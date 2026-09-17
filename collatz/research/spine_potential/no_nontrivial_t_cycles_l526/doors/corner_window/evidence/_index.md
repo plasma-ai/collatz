@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:38:52Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence
@@ -39,7 +39,7 @@ closure; granularity.py — Theorems E/F with Corollary E-prime;
 crosscheck.py — method-independent set equality of the universal
 wall; corner_sign_certificate.py — the certified enclosure
 2^(A-74) < Delta < 2^(A-73); quadratic_wall.py and
-independent_division_check.py — the 2.14 ATTACK engines.
+independent_division_check.py — the attack-pass engines.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/full_modulus_m2/_index|full_modulus_m2/]]: The two-block (m = 2) kill engine for the
 full_modulus_exponential_congruence lead: two_block_kill.py exhausts
@@ -82,7 +82,7 @@ counts, reachable sets, head/tail synergy.
 never materialized): phase_wall.py — the rational-log certificate
 for Delta > 2^(A-74), the weighted-binomial C(A,K) certificate, the
 92-block data, and finite phase models, run with its controls by
-run_all.py; phase_wall_extension.py — the four CONVERGE extensions;
+run_all.py; phase_wall_extension.py — its four extensions;
 three mutually independent re-derivations using disjoint log
 decompositions; the (7,5) exemplar replay; and main.py
 orchestrating the full battery.
@@ -106,8 +106,8 @@ table. Both batteries expect the terminal line RESULT: PASS.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/evidence/verify/_index|verify/]]: Adopted keeper legs from non-author verification cycles of this
 door's pages — durable copies of verification evidence that
-otherwise rides only node scratch: the pool9 steward's five-lot
-report of record, the steward's disjoint Lot-2 audit legs, and
+otherwise rides only the verifiers' scratch: the pooled fresh-context
+verification's five-lot report of record, its disjoint Lot 2 audit legs, and
 relative_phase_wall_epsilon_keeper.py, which re-derives the
 avoid-side epsilon certificate by the root countersign's disjoint
 route (eps = 2^-74 + 2^-100), with its discriminating eps73 control

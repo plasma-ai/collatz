@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T02:17:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle
@@ -22,9 +22,9 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilization principle: the
-RESOLVE battery (397,513 exact checks: THEOREM U's seed identity,
-injectivity, U2's peel, W's paperfolding invariants, LEMMA M's
-transport, truncation table, TM square kill); two shared-nothing
+`resolve_battery.py` battery (397,513 exact checks: THEOREM U's seed
+identity, injectivity, U2's peel, W's paperfolding invariants, LEMMA
+M's transport, truncation table, TM square kill); two shared-nothing
 attack drivers (deposit/product identities, Pade order/doubled
 valuation, finite-prefix transport); and the convergence battery
 (seed three ways, Pade data without rationality, shift transport,
@@ -67,8 +67,8 @@ does *not* say `b_{p_j} = 1` at infinitely many deposit sites (§7 of
 `confinement_digit_ledger` records the refuted sitewise form: 66 zeros against
 62 ones on the executed powers prefix).
 
-> **NSP (open).** For every aperiodic code `ε`, the raw-column normalisation
-> does not annihilation-stabilise: `#supp_2 ν(W_ε) = ∞`.
+> **NSP (open).** For every aperiodic code `ε`, the raw-column normalization
+> does not annihilation-stabilize: `#supp_2 ν(W_ε) = ∞`.
 
 By I.5 this is exactly L528 restricted to this family; by I.6 it is exactly
 `Φ_j(W_ε) → ∞`. Two controls are built into the quantifier and both are

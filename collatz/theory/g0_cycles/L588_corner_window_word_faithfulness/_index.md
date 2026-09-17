@@ -312,12 +312,13 @@ The statement therefore carries `depends_on: []`.
 ## Standing
 
 Open; candidate proof, author-recorded, no tier. Independent verification
-(pool #2) refuted one statement surface — the unqualified first-descent
-sentence, witness \(x=1\) — now repaired in place with the explicit
-\(x>X_w\) frame its own proof derives; the framed theorem and its
+(the first cycle, whose harness and report are retained at
+`evidence/verify/`) refuted one statement surface — the unqualified
+first-descent sentence, witness \(x=1\) — now repaired in place with the
+explicit \(x>X_w\) frame its own proof derives; the framed theorem and its
 certificates survived every other attack. The repaired statement's
-pooled re-verification has run (most recently pool 8, lot 3, judged
-against the pool6 repair license; see
+pooled re-verification has run (most recently a third cycle, judged
+against the second cycle's repair license; see
 [[theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record|verification_record]])
 — refuted-as-stated narrowly on three licensed scope surfaces (stale
 keeper README, absent current-statement first-descent leg, overstated
@@ -359,8 +360,9 @@ lemma. It is off by default.
   \((j,c)=(123,195)\): every envelope built from the chain and realizability
   caps alone fails there, so extension past \(122\) needs residue-class
   information.
-- [x] Independent adversarial audit of the dossier (pool #2, run by the
-  independent verification node): **refuted-as-stated on one statement
+- [x] Independent adversarial audit of the dossier (the first cycle,
+  whose harness and report are retained at `evidence/verify/`):
+  **refuted-as-stated on one statement
   surface** — the unqualified first-descent sentence, exact witness
   \(x=1\) (word descent at \(j=1\), no integer-descent index) — with the
   principal framed theorem and its numerical certificates surviving every
@@ -377,15 +379,16 @@ lemma. It is off by default.
   NO counterexample to the repaired mathematical statement (the 44
   half-open stretches, the unimodular lemma, and the (123,195) envelope
   failure all reproduced). Both surfaces repaired in place.
-- [x] Regrade of the repaired dossier ran as pool 8, lot 3 (frozen pin
-  5204a79c, judged against the pool6 repair license): refuted-as-stated
+- [x] Regrade of the repaired dossier ran as a third independent cycle
+  (frozen pin 5204a79c, judged against the second cycle's repair
+  license; see the verification record): refuted-as-stated
   narrowly on three licensed scope surfaces — the stale keeper README
-  calling \(x=1\) a current counterexample, the pool6-required
-  current-statement first-descent leg absent, and the j = 123 sentence
-  overstated as universal residue-class necessity — with the
+  calling \(x=1\) a current counterexample, the current-statement
+  first-descent leg the second cycle required absent, and the j = 123
+  sentence overstated as universal residue-class necessity — with the
   word-faithfulness mathematics, the four-control repair, and the whole
   population by a disjoint word-first route surviving by name (not a
-  survival as stated, so no kernel-queue routing).
+  survival as stated, so not a candidate for kernel formalization).
 - [ ] Execute the recorded repair shapes at the owner's pen: relabel
   the \(x=1\) leg as historical boundary regression, add a page-coupled
   current qualifier/first-descent leg, and narrow the j = 123 sentence

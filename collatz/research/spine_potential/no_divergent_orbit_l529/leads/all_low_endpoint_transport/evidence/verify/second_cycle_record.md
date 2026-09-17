@@ -8,7 +8,7 @@ desc: |
   Theorem 1, the residue/endpoint identities, Theorems 3-4,
   Corollary 5, and Theorem D surviving by name. The exact certificate
   and a disjoint seed-first/matrix reproduction are kept beside the
-  record. Card repair owed at the research front's pen; no tier
+  record. Card repair owed to the lead's author; no tier
   asserted.
 tags: []
 sources: []
@@ -20,8 +20,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/evidence/verify/_index|..]]
 
-An isolated fresh-context non-author pass (pooled second-cycle steward,
-lot A) audited the lead package at pin
+An isolated fresh-context non-author pass (the pooled second-cycle
+verifier, its Lot A section) audited the lead package at pin
 `009a3af42b189bd38eb6cf0a99a102c5c69b9313` and returned
 **refuted-as-stated** on the package. The displayed tape-residue and
 endpoint identities survive; what fails is Lemma 2's explicit
@@ -110,8 +110,8 @@ records beside it.
 
 ## Standing (no tier asserted)
 
-The repair shape is recorded as the steward filed it and is owed at the
-research front's pen, not executed here: retain the finite residue and
+The repair shape is recorded as the verifier filed it and is owed to the
+lead's author, not executed here: retain the finite residue and
 endpoint identities but delete the canonical-mantissa/whole-anchor
 identification; or lift one further dyadic bit, require the next tape
 letter to be zero (equivalently the terminal quotient odd), and choose the

@@ -17,8 +17,8 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record
 
-An isolated fresh-context non-author pass (the independent verification
-node, harness preserved under `evidence/verify/pool8_lot4/`, frozen pin
+An isolated fresh-context non-author pass (the independent verifier,
+harness preserved under `evidence/verify/pool8_lot4/`, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) audited this lead's m = 2
 section and returned **refuted-as-stated** on one prose surface, with
 the mathematical core surviving whole: the two-block contradiction, the
@@ -48,6 +48,6 @@ harness leg.
 ## Standing (no tier asserted)
 
 No standing changes on this record: the m = 2 kill keeps its candidate rung
-and its window conditionality; the prose repair is the owner's pen.
+and its window conditionality; the prose repair belongs to the card's author.
 Until it lands, the largest-start parenthetical stands refuted as
 stated above.

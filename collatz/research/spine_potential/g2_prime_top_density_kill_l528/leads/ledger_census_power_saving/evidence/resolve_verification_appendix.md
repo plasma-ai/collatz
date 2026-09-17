@@ -1,6 +1,6 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/evidence/resolve_verification_appendix
-title: RESOLVE verification appendix — 135.1 (for the ledger_census_power_saving lead's evidence)
+title: Author-side shared-nothing check appendix (for the ledger_census_power_saving lead's evidence)
 desc: |
   Verification appendix for the independent resolve_independent.py
   pass: the 138/139 exponent audit as exact integer inequalities, the
@@ -15,10 +15,10 @@ created: 2026-07-31T22:32:12Z
 updated: 2026-07-31T22:32:12Z
 ---
 
-# RESOLVE verification appendix — 135.1 (for the ledger_census_power_saving lead's evidence)
+# Author-side shared-nothing check appendix (for the ledger_census_power_saving lead's evidence)
 
-Author-record attribution: detached RESOLVE assessment 135.1 by the author
-node (Claude Fable 5). The retained instrument is
+Author-record attribution: a detached author-side assessment. The retained
+instrument is
 `resolve_independent.py` beside this appendix. This is a tier-0
 assessment; it does not establish independent non-author verification
 or promote a claim.

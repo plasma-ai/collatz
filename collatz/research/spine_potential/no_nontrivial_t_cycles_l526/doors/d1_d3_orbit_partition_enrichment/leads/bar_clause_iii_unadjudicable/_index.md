@@ -7,7 +7,7 @@ desc: |
   holds, the tautological and harmless presentations are pointwise
   equal, while if it fails the CLOSED branch is vacuous. The
   admissibility theorem the clause seems to demand cannot exist as
-  posed. Two amendments proposed for the owning front. Tier 0
+  posed. Two amendments proposed for the owning program. Tier 0
   (candidate proof awaiting adversarial audit).
 tags: []
 sources: []
@@ -63,9 +63,9 @@ function.  The cell can still die by the route the bar already provides —
 the DEAD clause (obstruction recorded at the transport-interface level,
 sharp enough) is disjoint from clause (iii), and the pair-form record with
 its corollaries is such an obstruction on the whole line; whether it is
-“sharp enough” is the owning front's judgment.
+“sharp enough” is the owning program's judgment.
 
-**Two amendments, proposed (the front's call, never this lead's).**
+**Two amendments, proposed (the owning program's call, never this lead's).**
 
 - **Amendment A (one sentence; recommended).** Strike “non-tautologically”
   from clause (1)(iii) and let clause (3)'s “no target instrument inserted
@@ -80,16 +80,17 @@ its corollaries is such an obstruction on the whole line; whether it is
   the tautological presentation re-enters; cutting \(\mathcal L\) below
   that removes the interface's own component partition.
 
-**What would upgrade this lead.** The front's amendment decision; or a
-re-posed bar clause that quantifies intensionally, to which the proposition
-would no longer apply; or an adversarial audit refuting the proposition
-(the pointwise equality under \(\mathcal K\) and the vacuity under
-\(\lnot\mathcal K\) are the two legs to attack).
+**What would upgrade this lead.** The owning program's amendment decision;
+or a re-posed bar clause that quantifies intensionally, to which the
+proposition would no longer apply; or an adversarial audit refuting the
+proposition (the pointwise equality under \(\mathcal K\) and the vacuity
+under \(\lnot\mathcal K\) are the two legs to attack).
 
 **Fences.** The proposition is about the bar as written on the door page;
-if the front amends the bar, it applies to the amended clause only if that
-clause still quantifies extensionally.  The \(\mathcal K\)-fails leg is a
-case split, not a suggestion that \(\mathcal K\) fails; the corpus records
-\(\mathcal K\) as open.  Nothing here proves or refutes L526, L529, or
-L586, nothing walls the door or the cell, and no tier above 0 is asserted.
-No literature claim attaches: the bar is this door's own object.
+if the owning program amends the bar, it applies to the amended clause
+only if that clause still quantifies extensionally.  The
+\(\mathcal K\)-fails leg is a case split, not a suggestion that
+\(\mathcal K\) fails; the corpus records \(\mathcal K\) as open.  Nothing
+here proves or refutes L526, L529, or L586, nothing walls the door or the
+cell, and no tier above 0 is asserted.  No literature claim attaches: the
+bar is this door's own object.

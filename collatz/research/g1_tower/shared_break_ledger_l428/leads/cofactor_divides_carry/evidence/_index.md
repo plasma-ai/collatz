@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/evidence
@@ -23,8 +23,6 @@ updated: 2026-09-05T00:54:50Z
 m = 3(5+32t), m' = 3(1+6t) attains gcd(m, m') = 2^g - 1 = 3 for
 every t: the cofactor law is exactly saturated at every height.
 
-[[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/evidence/saturation_results.json|saturation_results.json]]: ...
-
 [[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/evidence/window_census_probe.py|window_census_probe.py]]: ...
 
 ***
@@ -38,3 +36,14 @@ the cofactor is the gcd, the divisibility `gcd(m, m') | 2^g − 1` with
 with the complete solution set of `2^k = 3^d + 1`, and two mutation
 controls (reversed carry sign; `s | 2^g + 1`) that must fail. Standard
 library/_index.md only, exact integers, deterministic, seconds. Exit 0 = green.
+
+`saturation_family.py` takes its bounds and output path on the command
+line; the recorded run was
+
+    python3 saturation_family.py --t-max 100000 --pd-t-max 20000 \
+      --hop-cap 10000 --output <scratch>/saturation_results.json
+
+(100,001 family members checked; in the 20,001-orbit pd scan under a
+10,000-hop cap no orbit hits the cap and 18,650 pairs are consecutive pd
+anchors with clearance `Q = 2`). No result file is retained; the run
+prints `PASS` and exits 0.

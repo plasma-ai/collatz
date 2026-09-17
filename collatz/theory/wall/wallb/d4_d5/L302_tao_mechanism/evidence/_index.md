@@ -39,7 +39,7 @@ sign(L_q - 2) = sign(q - 4) by integer power comparison; and the
 exact partial-sum identity sum_{i<=K} i 2^-i = 2 - (K + 2) 2^-K on
 the ladder K <= 20 and at K = 60, behind E[a] = 2.
 
-[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|The retained pool5 lot-6 report records the assessment of the frozen M1–M5 reconstruction and its repointed supply]].
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|The retained report of the later pooled verification records the assessment of the frozen M1–M5 reconstruction and its repointed supply]].
 Its [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/_index|verification home links the exact original report and source provenance]].
 Retention does not lift the existing stale marker or extend the reported
 assessment to the cited external paper.

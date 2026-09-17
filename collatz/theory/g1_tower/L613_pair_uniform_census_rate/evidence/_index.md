@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T08:07:16Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L613_pair_uniform_census_rate/evidence
@@ -18,8 +18,6 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/L613_pair_uniform_census_rate/_index|..]]
 
 [[theory/g1_tower/L613_pair_uniform_census_rate/evidence/main.py|main.py]]: ...
-
-[[theory/g1_tower/L613_pair_uniform_census_rate/evidence/results.json|results.json]]: ...
 
 [[theory/g1_tower/L613_pair_uniform_census_rate/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
 audit adjudicated the pre-repair card refuted-as-stated -- clause
@@ -37,7 +35,9 @@ decision is exact (`int`, `fractions.Fraction`, `math.isqrt`). The price
 DISPLAY alone is float-priced (`math.log`/`math.log2`) — the decimal
 price statement is carried by the independent rational-enclosure leg
 under `verify/`, which encloses `log 2` between exact rational partial
-sums. The driver performs fourteen exit-determining checks.
+sums. The driver performs fourteen exit-determining checks and writes its
+result summary to `output/results.json` (`--output` changes the
+destination); no run record is retained.
 
 **The vertical-family check gates the realized count itself.** The
 `Cp_vertical_family_low_landings_are_few` gate is `max < 40` over the

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-17T08:16:47Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -48,7 +48,8 @@ budget theorems, the constant-2 kill, and the periodic-pattern
 kill through period 14. The bar is fixed in advance.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
-tier-1 theorem on divergent orbits, L683 + L325(e)) from H2. The
+theorem on divergent orbits composed from L683, tier 2, and L325(e),
+tier 1) from H2. The
 instrument space is narrowed by theorem to one datum — Archimedean
 stabilization of the least cylinder representatives — consumed
 through an orbit-level law; word data, local residues, mantissa

@@ -45,7 +45,8 @@ never enumerates words:
   across targets at fixed rank gap — 179/179 same-rank pairs — and
   distinct across A in all 657 cross-cell comparisons, reproducing
   from signatures alone the two-layer aggregates recorded durably in
-  the route's `evidence/falsifier_audit_results.json`.
+  the route's L526 evidence file
+  `collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/falsifier_audit_results.json`.
 - Twin duty: the eleven (7,11) closure ranks emerge as exact
   rung-boundary hits of the merge (zero upper gap produced by the
   generator without any membership test), and the forward first

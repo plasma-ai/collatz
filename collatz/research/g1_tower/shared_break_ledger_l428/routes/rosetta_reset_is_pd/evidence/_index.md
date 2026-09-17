@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence
@@ -20,15 +20,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence/join_probe.py|join_probe.py]]: ...
 
-[[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence/join_results.json|join_results.json]]: ...
-
 [[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence/probe.py|probe.py]]: ...
 
 [[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence/proof_and_join_audit|proof_and_join_audit]]: The two-line positional proof of the reset/pd biconditional and
 the exact L305/L241 index-conversion join with its scope
 qualification and checkpoint slack.
-
-[[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence/results.json|results.json]]: ...
 
 [[research/g1_tower/shared_break_ledger_l428/routes/rosetta_reset_is_pd/evidence/spacing_probe.py|spacing_probe.py]]: ...
 

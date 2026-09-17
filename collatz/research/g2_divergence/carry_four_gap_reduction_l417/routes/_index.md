@@ -35,5 +35,5 @@ an enormous factor. It carries its posed sub-problem (the
 funnel-consumption lemma: exact quantifier per consumer clause,
 dependency map onto the unfiled rows, the RIDER boundary) and
 carries the RIDER fence explicitly rather than spending it.
-Adoption and ranking belong to the front that owns the claim; the
+Adoption and ranking belong to the program that owns the claim; the
 ladder holds the researched candidate, tier-0 by construction.

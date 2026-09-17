@@ -46,7 +46,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
    mint dies: L601's PROPOSITION alone already gives finite support ⟹
    ν(w) = M ∈ Z_{≥1} realizes w in full — the map's spine survives on
    L601; the dictionary adds the local bit mechanism (the forecast stream)
-   that link 5's alignment analysis consumes. Owner: the L527 front (mint
+   that link 5's alignment analysis consumes. Owner: the L527 program (mint
    decision; see the dictionary route's posed sub-problems).
 
 4. **The collision coordinate (elementary; this entry's contribution).**
@@ -90,7 +90,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
    channel is machine-confirmed; the multi-slot system scalarizes exactly at
    candidate level with collaboration transparent — so the alignment cost
    is one forced residue class of index 2^{D−O(1)} per window, against
-   grammar-legal supply linear in position). Gap owner: the L527 front,
+   grammar-legal supply linear in position). Gap owner: the L527 program,
    with g1's L577 anchor calculus as the schedule supplier. This leg is
    the open problem re-coordinatized — the map's claim is that every
    other link is held, cheap, or fenced, and this one names its own
@@ -127,7 +127,7 @@ throughout, links read live). Link 1 held (L315, tier 2, read live);
 link 2 held at its stated rung (L601's card with its owed
 re-verification traveling); link 3's fallback structure confirmed
 (the map's spine survives on L601's PROPOSITION if the dictionary mint
-dies); link 4's collision coordinate re-derived at the 3.17 pass (the
+dies); link 4's collision coordinate re-derived in a later author pass (the
 elementary chain holds; the formally-stronger-than-L527 honesty note
 is correct and stays).
 

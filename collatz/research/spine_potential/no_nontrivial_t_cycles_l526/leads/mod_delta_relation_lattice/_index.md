@@ -49,6 +49,6 @@ dead, the neutral lemma stands.
 **What would upgrade it.** (a) A general-cell proof (the box argument
 is elementary: a nontrivial box relation would force 2^a 3^b = 1 + t
 Delta with |t| < 1, hence t = 0, hence a multiplicative relation
-between 2 and 3 — transcribe and mint via the owning front); (b) a
+between 2 and 3 — transcribe and mint via the owning program); (b) a
 named consumer that spends the sign, at which point the lead promotes
 on the consumer's merits, not its own.

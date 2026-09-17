@@ -21,8 +21,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Lead, tier 0 (author-recorded; the statement is the root front's,
-relayed by steer and carried here at the owning ladder).**
+**Lead, tier 0 (author-recorded; the statement was posed elsewhere in the corpus
+and is carried here at the owning ladder).**
 
 **Statement.** Every Family-N word of the band sub-family — the
 members with `G_n ≡ 0` and `Δ_0 ≥ 7`, exactly those for which

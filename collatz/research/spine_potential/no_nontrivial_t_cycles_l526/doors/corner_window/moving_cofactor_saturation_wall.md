@@ -23,14 +23,14 @@ updated: 2026-07-31T22:40:00Z
 ***
 
 **Tier: 0 (author-recorded).** Rungs stated per result; no verification tier is
-asserted anywhere on this page. Results 1–5 are the 133.1 attack's, walked step
-by step and re-run from an independent implementation at that iteration's
-convergence pass; the scope clauses in Result 3 and Result 6 are the convergence
-pass's corrections. Everything here is elementary; the value is that the moving
-(nonlinear, actual-phase) cofactor instrument — the one candidate the
-carry-collapse fence does *not* pre-kill — is closed exactly at the corner's own
-constants, and that its whole crossing vector is reduced to a single scalar
-divisibility.
+asserted anywhere on this page. Results 1–5 are the first attack pass's,
+walked step by step and re-run from an independent implementation at that
+iteration's convergence pass; the scope clauses in Result 3 and Result 6 are
+the convergence pass's corrections. Everything here is elementary; the value
+is that the moving (nonlinear, actual-phase) cofactor instrument — the one
+candidate the carry-collapse fence does *not* pre-kill — is closed exactly at
+the corner's own constants, and that its whole crossing vector is reduced to a
+single scalar divisibility.
 
 ## Setting
 

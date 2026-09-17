@@ -76,4 +76,4 @@ unbounded zone.
 **Lens.** The +1 enters as the coset generator's carry provenance and the
 conductor relation. The twin answer on the classification is exact in the
 box: the twin-degenerate cell is empty. Adoption and ranking are the
-owning front's.
+owning program's.

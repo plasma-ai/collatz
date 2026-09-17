@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/report
 title: Pooled fresh-context verification report
-desc: Pool2 pooled fresh-context verification record; its lot-4 verdict refutes L568 as stated, with the identity-attack harness kept beside it.
+desc: The pooled fresh-context verification record; its lot-4 verdict refutes L568 as stated, with the identity-attack harness kept beside it.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z
@@ -10,8 +10,7 @@ updated: 2026-09-05T00:54:50Z
 
 # Pooled fresh-context verification report
 
-- **Verify vehicle:** the pool2 verify steward, an isolated fresh-context
-  verification node
+- **Verify vehicle:** an isolated fresh-context verifier
 
 - **Frozen author branch:** the author branch at freeze, commit `dc7eab8c`
 
@@ -24,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
   premise; no such reference is silently treated as passing, and there is no
   citation cycle.
 
-- **Frozen-byte read method:** `git archive` from the pin into node scratch,
-  never a working tree.
+- **Frozen-byte read method:** `git archive` from the pin into the verifier's
+  scratch, never a working tree.
 
 - **Scratch placeholder:** `<scratch>/` in reproduction recipes is a
   caller-chosen temporary directory. Its `tmp/` tree holds a Python virtual
@@ -1101,7 +1100,7 @@ statistical sample. The frozen author's evidence does **not** exercise clause
 (iv): no D3 or pd calculation occurs in `evidence/main.py`. Thus the author
 evidence leaves that statement surface unwatched under
 `node_authoring.md`'s evidence rule. This verifier's independent closed-form
-tail leg supplies a red-capable reproduction, but it remains in the node seed
+tail leg supplies a red-capable reproduction, but it remains in the verifier's seed
 unless the commissioner adopts it; no tier is asserted here.
 
 ## Lot 5 (L582) — weakest steps
@@ -1284,7 +1283,7 @@ full-limit assertion, but any minted statement should say “for all
 sufficiently late \(N\in B_W\)” (or “whenever \(\nu(N)>0\)”).
 
 **Recomputation.** The frozen author probe, rerun with explicit bounds and
-the node's pinned Python, printed all five checks and both mutation controls
+the verifier's pinned Python, printed all five checks and both mutation controls
 PASS over 16,384 words, 688,128 endpoints, 57,729 band endpoints, and
 15,945 crossings; its failures list is empty. That finite result is not
 used as a global proof.

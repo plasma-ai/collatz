@@ -10,7 +10,7 @@ desc: |
   door's F-ledger complement narrows to the unbounded bank. Map: T.
 tags: []
 sources:
-  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the scout's five-seam pass of record: licensed as printed; its lead page is this claim's leads/evertse_primary_pass); the NOVELTY half of the docket item is delivered (the scout's divergent-side sweep of record: all three objects not found in print; contacts named below))"
+  - "J.-H. Evertse, On sums of S-units and linear recurrences, Compositio Mathematica 53 (1984), 225-244, Theorem 1 / Corollary 1. https://www.numdam.org/item/CM_1984__53_2_225_0.pdf (no frozen copy carried; the import is cited by locator only — the primary-source FIDELITY verification landed (the five-seam primary-source pass of record: licensed as printed; its lead page is this claim's leads/evertse_primary_pass); the NOVELTY check is delivered (the divergent-side literature sweep of record: all three objects not found in print; contacts named below))"
   - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354. https://www.numdam.org/item/CM_1988__66_3_329_0.pdf (cross-check of the weighted formulation)"
 id: L580
 statement: |
@@ -148,32 +148,33 @@ finiteness is not a finite check).
 
 Proved, tier 1 — conditional on the cited Evertse import, exactly as
 stated: the repaired pinned statement survived an independent fresh-context
-adversarial verification charged to refute it — the pooled repair-wave
-docket (L600, L601, L599, L428, then the spare lot L578, L579, L580), an
-isolated verify vehicle reading only bytes at pin
+adversarial verification charged to refute it — the pooled post-repair
+verification (L600, L601, L599, L428, then L578, L579, L580), an isolated
+fresh-context pass reading only bytes at pin
 `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
 refutation-failed: both repaired notes are accurate, the finite assembly
 reproduces, and the S-unit theorem's hypotheses are met. The card statement
 and proof are byte-identical to that pin at booking (the sole post-pin
 delta in the directory is a regenerated committed output JSON on a ladder
 lead's evidence, outside the statement; committed outputs carry no
-evidentiary weight). The tier is asserted by the commissioning front on the
-steward's independent pass, never by the author seat.
+evidentiary weight). The tier is asserted on that independent pass,
+never by the author.
 
-Earlier standing, kept for the record: author-recorded this front,
-conditional on the cited Evertse import; the assembly was independently re-derived twice in-front
+Earlier standing, kept for the record: author-recorded, conditional on
+the cited Evertse import; the assembly was independently re-derived twice
+same-chain
 (both nondegeneracy arguments, the place sets, the ratio recovery, the
 L29(i) step) and its checkable legs re-run from digest-verified copies
-with byte-identical outputs. The pooled independent docket pass (this
+with byte-identical outputs. The pooled independent verification pass (this
 claim its fourth row) adjudicated the pre-repair card refuted-as-stated on
-two false card notes alone — a lead-arrival note and a docket-position
+two false card notes alone — a lead-arrival note and a batch-position
 note, both corrected — while the S-unit mathematics, the Evertse assembly
 and hypothesis audit, the ineffectivity fence, and the named-contact
 scopes survived primary-source, proof, evidence, mutation, and
 structurally disjoint attack. Tier stays 0 until the repaired card
 survives a fresh pass.
 
-**Novelty flag (DISCHARGED — both halves of the scout's pass of record
+**Novelty flag (DISCHARGED — both halves of the literature pass of record
 landed: fidelity licensed as printed on all five seams; the
 divergent-side sweep found none of the three objects in print).** S-unit
 and Baker-type finiteness applied to 3x+1 structures is classical on the
@@ -198,10 +199,10 @@ only, stated against those contacts; the sweep's report of record is
 - [x] Legs (a)/(b) proved conditional on the cited import; evidence green;
   filed on the rank-1 door's fragment ledger as F-2.
 - [x] Independent fresh-context verification of the repaired card:
-  refutation-failed under the repair-wave docket's isolated blind pass at
-  pin `751891a6` (the docket's fourth row; the pre-repair card's pass had
-  returned refuted-as-stated on the two corrected notes only); tier 1
-  booked by the commissioning front, root countersign filed.
+  refutation-failed under the post-repair pooled verification's isolated
+  blind pass at pin `751891a6` (the batch's fourth row; the pre-repair
+  card's pass had returned refuted-as-stated on the two corrected notes
+  only); tier 1 asserted on that pass.
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with
   the clearance — the named open lane toward
@@ -216,10 +217,10 @@ only, stated against those contacts; the sweep's report of record is
 
 **Next:**
 
-1. The moving-threshold bridge-height lane (spawn material; gated on the
+1. The moving-threshold bridge-height lane (a separate lane; gated on the
    linear-forms import row).
 
-## Ladder cross-reference (the five leads, ranked; the owning front's pen)
+## Ladder cross-reference (the five leads, ranked)
 
 The ladder's entries serve one program — pricing the bounded/structured
 bank through the S-unit reduction — and they compose, not compete:
@@ -261,11 +262,11 @@ bank through the S-unit reduction — and they compose, not compete:
    counterpart; the transportable half (champion tables, lattice
    reduction) is instrument material only.
 
-Cross-ladder: the scout-filed S-unit lattice route on
+Cross-ladder: the S-unit lattice route on
 [[theory/g1_tower/L428_shared_break_ledger/_index|L428]]'s ladder
 (any-size banks in finitely generated lattices) extends this program
-past bounded/smooth support entirely — its grading rides the owning
-front's next intake, and its adjacency to ranks 1 and 3 is recorded
+past bounded/smooth support entirely — its grading is pending, and its
+adjacency to ranks 1 and 3 is recorded
 here so the two ladders compose deliberately, never by accident.
 
 ## Research

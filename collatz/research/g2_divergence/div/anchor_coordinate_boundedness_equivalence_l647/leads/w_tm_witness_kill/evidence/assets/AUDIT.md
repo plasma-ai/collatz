@@ -126,7 +126,7 @@ What this evidence tree actually holds:
   and is not the audited object).  `../main.py` checks that holding by path.
 - `AUDIT.md` (this document): the audit record.
 
-NOT preserved (recorded honestly): the original session scripts and
+NOT preserved (recorded honestly): the original exploratory scripts and
 transcripts this audit was first run with — `probe_wtm_mahler.py`,
 `output.txt`, `deep_audit.py`, `deep_audit_output.txt`,
 `deep_audit_output_attempt1.txt`, `theorem_extract.txt`, `SOURCE.txt`.

@@ -26,12 +26,15 @@ explicit missing-warrant admission; or violating either exact arithmetic
 interval.  ``--negative-control`` removes L396's two missing-pass admissions
 in memory and exits 0 only if the ordinary checker detects that mutation.
 
-Exact rerun from repository root, with ``<node>`` the pool steward's session
-node home (scratch outside the durable corpus):
+Exact rerun from the repository root, with ``<scratch>`` any writable
+directory outside the corpus holding a full ``git archive`` extraction of
+commit dc7eab8c759a9aad567565a1301e03056373abae (the leg also reads the
+``math/wall/wallb/connector/L402_am3_arrival_lock`` card):
 
-  <node>/tmp/venv/bin/python \
+  git archive dc7eab8c759a9aad567565a1301e03056373abae | tar -xf - -C <scratch>
+  python3 \
     collatz/theory/g2_divergence/L566_carry_four_gap_reduction/evidence/verify/harness/verify_l566.py \
-    --root <node>/tmp/execute/frozen
+    --root <scratch>
 """
 
 from __future__ import annotations

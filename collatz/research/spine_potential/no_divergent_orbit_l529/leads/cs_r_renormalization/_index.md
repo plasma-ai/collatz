@@ -144,7 +144,7 @@ before it is relied on.
    the fourth-lane composition on dual_completion_demand_law's
    evidence). First construction step: file B-b verbatim from the
    dichotomy page. Delivered: CS-R <=> L529-critical exactly.
-3. GAP (the war; owner: the L529 front) -- the frozen-phase theorem
+3. GAP (the war; owner: the L529 program) -- the frozen-phase theorem
    for the 2-adic-twisted deposit sums per admissible word. First
    construction step, RE-BASED per the fired falsifier above: specify
    the Ostrowski substitution operator (substitution word, phase,

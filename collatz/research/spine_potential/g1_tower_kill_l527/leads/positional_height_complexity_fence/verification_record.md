@@ -17,7 +17,7 @@ updated: 2026-08-05T00:00:00Z
 # research/spine_potential/g1_tower_kill_l527/leads/positional_height_complexity_fence/verification_record
 
 An isolated fresh-context non-author verifier (the independent
-verification node for the demand-law cluster, in the fidelity pass of
+verifier for the demand-law cluster, in the fidelity pass of
 its review) audited the carrier-weld and strata surfaces that read this
 fence as their carrier, frozen at commit
 `879fe71bb18eb0f708ab72ddedf2da16f55613b9`, and returned

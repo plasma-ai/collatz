@@ -4,7 +4,7 @@ desc: |
   Evidence home for the shared-break-ledger card. The card's author
   evidence lives with its leads (the record-margin separation's
   machine face rides that lead's own evidence home); this directory
-  holds the keeper harness of the independent verification wave under
+  holds the keeper harness of the independent verification pass under
   verify/.
 tags: []
 sources: []

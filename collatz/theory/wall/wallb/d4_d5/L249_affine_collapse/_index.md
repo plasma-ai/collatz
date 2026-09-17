@@ -231,7 +231,7 @@ as stated) and its one-clause narrowing
 
 - [x] Contract-complete verification outcome booked: refuted as stated at
   frozen pin `c4f63274ec2969223b6bda01b5f6321a74d6e370` by the grade of
-  the second independent verification node's report, recorded on
+  the second independent verifier's report, recorded on
   [[theory/wall/wallb/d4_d5/L249_affine_collapse/evidence/verify/_index|evidence/verify/]].
 - [x] The exact unproved load-bearing premises and consuming sites are
   recorded above; the bar was not rewritten.

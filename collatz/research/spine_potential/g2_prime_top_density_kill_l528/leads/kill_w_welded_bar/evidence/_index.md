@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T22:15:27Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence
@@ -17,8 +17,6 @@ updated: 2026-09-07T06:00:46Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/FORMULATION|FORMULATION]]: The formulation frozen before execution — the block-capacity currency probe against the KILL-W boundary.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/output.json|output.json]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/kill_w_welded_bar/evidence/probe.py|probe.py]]: ...
 
 ***
@@ -26,5 +24,5 @@ updated: 2026-09-07T06:00:46Z
 probe.py rebuilds the geometric-tower realizer from its design and
 certifies the welded bar's block arithmetic by exact sixth-power
 comparisons; FORMULATION freezes the probe's terms against the KILL-W
-boundary. Committed outputs carry zero evidentiary weight; re-run
-`python3 probe.py` and require exit 0.
+boundary. No output is committed; re-run `python3 probe.py` and require
+exit 0.

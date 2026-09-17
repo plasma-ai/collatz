@@ -191,8 +191,8 @@ under the twin) and the label transport that carries residue alphabets
 across it. The supply is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
 which carries the package at tier 1 — the whole L571 statement survived
-independent fresh-context adversarial verification (the pooled verify
-steward, lot 1 of its report at commit `50226448`, retained as
+independent fresh-context adversarial verification (the pooled
+verification's L571 section of its report at commit `50226448`, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 tier-1 verification report kept under L571's evidence/verify/]];
 refutation-failed, fenced to the pinned statement's witnessed inventory)
@@ -209,14 +209,14 @@ predecessors [[theory/wall/wallb/d4_d5/L249_affine_collapse/_index|L249]] and
 refuted as stated and supply nothing here. The repoint alone does not
 lift `standing: stale`: a fresh whole-row verification of this row must
 be graded first — gated on the upstream verification of this row's
-supply rows, sequenced behind the root's verify
-docket #1, the L195/L196/L200 verification pass (the roadmap records
+supply rows, sequenced behind the L195/L196/L200 verification pass
+(the roadmap records
 the gate). Until that graded pass, the cards and ledger state the
 truth, and the remaining chain is named.
 
 **Verification record.** The repointed whole row was adjudicated
-**refuted-as-stated** on the report of the later pooled verify steward
-(commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]) — the
+**refuted-as-stated** on the report of the later pooled fresh-context
+verification (commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained report]]) — the
 verdict binds to the frozen, self-contained M1–M5 reconstruction and
 its repointed supply, never to the cited external paper — and this
 record repairs the row's account to its surviving strength. Survives:
@@ -267,11 +267,11 @@ remains un-claimed.
 - [ ] Fresh whole-row verification graded — only that pass lifts
   `standing: stale`; until it lands this row may not be newly cited.
   Explicit gate: the pass remains gated on the upstream verification
-  of this row's supply rows, sequenced behind the root's verify
-  docket #1, the L195/L196/L200 verification pass (the unverified
+  of this row's supply rows, sequenced behind the L195/L196/L200
+  verification pass (the unverified
   roots under the d2_d3 lifts), which has not landed.
 - [x] Repoint record adjudicated refuted-as-stated by the later pooled
-  verify steward ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]); repairs
+  fresh-context verification ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained report]]); repairs
   applied: the record re-scoped to the surviving legs with the M3/M4
   gaps stated (the verification record above), the decorative L204
   dependency edge dropped, the stale marker kept.

@@ -71,8 +71,8 @@ that package's Question 3 (iv) (candidate proof: at a tight `(A,1)` rung collide
 seeds are adjacent with `[-3 nu]_{2^A} in {0,1,2}`; reduction mod 16 leaves
 `{0, 5, 10}`; the `(4,3)` anchor numerators `{0, 7, 14}` against threshold 5
 kill the last two; the converse is (i)); the content survived the rigidity
-steward's independent hostile cycle and the commissioning chain's graded
-audit — docket report and grading record at
+package's independent hostile cycle and the commissioning chain's graded
+audit — verification report and grading record at
 [[theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/verify/_index|L690's shared derivation verification package]].
 
 ## Scope and sign-site
@@ -96,9 +96,9 @@ from `lean/`.
 ## Current standing
 
 Proved, tier 0 — author-recorded. Clause content survived independent
-verification cycles (the rigidity steward's docket; an in-chain graded
-audit); this card/statement pairing is newly minted and has not itself
-been audited.
+verification cycles (the rigidity package's independent verification; an
+in-chain graded audit); this card/statement pairing is newly minted and has
+not itself been audited.
 Kernel backing covers (i) and (iii) exactly; (ii) and (iv) are prose-side.
 
 ## Roadmap
@@ -110,6 +110,7 @@ Kernel backing covers (i) and (iii) exactly; (ii) and (iv) are prose-side.
 
 **Next:**
 
-1. A verify steward adversarially audits the card-to-derivation correspondence.
+1. An independent reviewer adversarially audits the card-to-derivation
+   correspondence.
 2. Extend the kernel core to the L* optimum: the mod-16 reduction and the
    anchor-kill are finite case analysis over `N`.

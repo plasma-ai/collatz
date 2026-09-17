@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Independent refutation harness for frozen claim L565.
 
-Rerun from the repository root, with ``<node>`` the pool steward's session
-node home (scratch outside the durable corpus):
+Rerun from the repository root, with ``<scratch>`` any writable directory
+outside the corpus holding a ``git archive`` extraction of the pin:
 
-  <node>/tmp/venv/bin/python \
-    math/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/verify_l565.py \
-    --root <node>/tmp/frozen
+  git archive dc7eab8c759a9aad567565a1301e03056373abae math/g2_divergence \
+    | tar -xf - -C <scratch>
+  python3 \
+    collatz/theory/g2_divergence/L565_ks_mass_closing_composite/evidence/verify/harness/verify_l565.py \
+    --root <scratch>
 
 The input root must be an extraction of commit
 dc7eab8c759a9aad567565a1301e03056373abae made with ``git archive``.

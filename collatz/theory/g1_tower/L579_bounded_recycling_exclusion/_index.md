@@ -204,18 +204,18 @@ gcd 3 not dividing 2^4 + 1 = 17.
 
 Proved, tier 1 — the repaired pinned statement survived an independent
 fresh-context adversarial verification charged to refute it: the pooled
-repair-wave docket (L600, L601, L599, L428, then the spare lot L578, L579,
-L580), an isolated verify vehicle reading only bytes at pin
+post-repair verification (L600, L601, L599, L428, then L578, L579, L580),
+an isolated fresh-context pass reading only bytes at pin
 `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
 refutation-failed — the N3 control, results path, and ceiling unit are
 repaired; the finite and asymptotic scopes survived the attack. The card
-directory is byte-identical to that pin at booking. The tier is asserted by
-the commissioning front on the steward's independent pass, never by the
-author seat.
+directory is byte-identical to that pin at booking. The tier is asserted on
+that independent pass, never by the author.
 
-Earlier standing, kept for the record: author-recorded this front; the
-assembly was independently re-derived and its evidence freshly re-run under
-this front's adversarial audit. The pooled independent docket pass adjudicated the pre-repair package
+Earlier standing, kept for the record: author-recorded; the assembly was
+independently re-derived and its evidence freshly re-run under a same-chain
+adversarial audit. The pooled independent verification pass adjudicated the
+pre-repair package
 refuted-as-stated on evidence and consequence surfaces — an inverted
 (decorative) N3 plus-carry mutation control, a committed keeper snapshot
 whose embedded output path broke the promised byte-match, and (v)'s
@@ -227,13 +227,13 @@ byte-identically under the documented command, and the (v) display carries
 the exact additive unit. Tier stays 0 until the repaired package survives a
 fresh pass.
 
-**Novelty flag (live until the scout's primary-source pass).** Equations
+**Novelty flag (live until the primary-source literature pass).** Equations
 2^a·mu − 3^b·mu' = c are classical (Pillai; Herschfeld; Stroeker–Tijdeman),
 and the LTE sparsity of same-type solutions is elementary arithmetic; the
 corpus grep found no row stating either the sparsity display or the orbit
 assembly, and the assembly onto the anchor stream via pigeonhole on hop types
-appears to be this corpus's. The scout's docket carries the Pillai-equation
-literature check alongside the standing flags on
+appears to be this corpus's. The pending primary-source literature pass
+carries the Pillai-equation check alongside the standing flags on
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s card.
 
 ## Roadmap
@@ -244,20 +244,19 @@ literature check alongside the standing flags on
   telescope error on divergent orbits is an orbit constant
   (Σ eps_n <= (Σ u_n)/ln 2 < ∞), so deficit certificates are N-free there;
   the log-in-count display remains the general-tail claim.
-- [x] The docket pass's evidence/consequence repairs: N3 control polarity
+- [x] The pooled pass's evidence/consequence repairs: N3 control polarity
   (fires, exit-determining, witness named), keeper snapshot byte-match
   restored, (v)'s exact B >= 2·⌈B/2⌉ − 1 unit carried.
 - [x] Independent fresh-context verification of the repaired package:
-  refutation-failed under the repair-wave docket's isolated blind pass at
-  pin `751891a6` (the pre-repair package's pooled pass had returned
-  refuted-as-stated on the surfaces above; clauses (i)–(vi) survived its
-  disjoint route); tier 1 booked by the commissioning front, root
-  countersign filed.
+  refutation-failed under the post-repair pooled verification's isolated
+  blind pass at pin `751891a6` (the pre-repair package's pooled pass had
+  returned refuted-as-stated on the surfaces above; clauses (i)–(vi)
+  survived its disjoint route); tier 1 asserted on that pass.
 - [ ] The sparse-recurrence extension toward L427(b): between
   non-consecutive recurrences depth can reset, so the window's
   monotone-depth control is lost; LTE sparsity gives type-recurrence
   separations, but the a-side bound needs a new growth control —
-  claim-sized, spawn material. The qualitative rung is landed:
+  claim-sized, for a separate claim. The qualitative rung is landed:
   [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](b) (tier
   read live; ineffective) gives return-hop distance → ∞ per fixed
   (M, K); the open extension is the effective moving-threshold version.

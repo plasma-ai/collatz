@@ -192,8 +192,8 @@ below. The universal algebra rests on `_proof.md`; the finite constructor is
 reproduced in the author evidence, and the adopted verifier legs check the
 same inventory by structurally different routes.
 
-**Tier 1.** The commissioning manager graded the contract-complete report of
-the isolated verification vehicle against the whole displayed statement frozen
+**Tier 1.** The commissioning grader graded the contract-complete report of
+the isolated verifier against the whole displayed statement frozen
 at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. The verifier was charged to
 refute and returned **refutation-failed**. Its strongest attack rebuilt the
 seven chains as raw data, rechecked every hop with a one-shot affine-fold

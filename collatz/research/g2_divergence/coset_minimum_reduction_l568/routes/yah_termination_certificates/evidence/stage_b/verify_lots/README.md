@@ -17,11 +17,11 @@ Two disjoint keeper harnesses from the stage-(b) independent verification
 cycle (a blind independent verifier's fresh-context pass), retained in
 this route's evidence and runnable from this location. Standard
 library only; all mathematical decisions use arbitrary-precision
-integers and exact token rewrites (the lots-2–3 leg restricts its power
-comparison to manually normalized base-10,000 limbs); no floating-point
-value enters a verdict.
+integers and exact token rewrites (the quota-gap and door-bridge leg
+restricts its power comparison to manually normalized base-10,000
+limbs); no floating-point value enters a verdict.
 
-## Encoding-lemma leg (lot 1) — independent static/macro/counter attack
+## Encoding-lemma leg — independent static/macro/counter attack
 
 ```sh
 python3 independent_lot1.py --output lot1_independent.json \
@@ -37,7 +37,7 @@ artifacts are recorded on the route page's stage-(b) verification
 record. The mathematical legs (223-rule boundary arithmetic, counter
 semantics) pass.
 
-## Quota-gap certificate and door-bridge legs (lots 2–3) — independent arithmetic/quota/scope attack
+## Quota-gap certificate and door-bridge legs — independent arithmetic/quota/scope attack
 
 ```sh
 python3 independent_lots23.py --output lots23_independent.json \

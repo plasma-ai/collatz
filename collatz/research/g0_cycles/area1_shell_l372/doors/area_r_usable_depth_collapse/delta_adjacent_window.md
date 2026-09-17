@@ -44,8 +44,8 @@ f(2^17) = 20721511/1000 > 20000.
 ## Conditionality
 
 DE(a) closes **conditionally**: Corollary D and the (S1)/(S2) package are
-own-chain tier-0 candidates, so this is not an unconditional theorem. The
-(S2) conductor-size input is proved self-contained below with exact
+author-recorded tier-0 candidates, so this is not an unconditional theorem.
+The (S2) conductor-size input is proved self-contained below with exact
 constants, so the window conditions only on (S1) + L328 + the displayed
 (S2) proof — no silent dependency on the whole `s1_size_lemma` package for
 the conductor-size input. The statement of record for the shared (S2)

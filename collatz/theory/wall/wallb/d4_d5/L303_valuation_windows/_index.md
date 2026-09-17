@@ -3,8 +3,8 @@ name: theory/wall/wallb/d4_d5/L303_valuation_windows
 desc: |
   STALE VERIFICATION — the marking rule keeps this fragment-survival
   dependent of refuted L204 stale. The sanctioned note records
-  three enumerated clauses but does not lift the mark; only the
-  verify channel re-proving the dependent whole does.
+  three enumerated clauses but does not lift the mark; only an
+  independent re-verification of the dependent whole does.
   Valuation-growth windows bar-fail: v_p(c_w) cannot be a
   measure-relaxed decrease shape -- pairing caps validity density
   at 1/2 at every depth, so the exceptional set never tends to 0.
@@ -213,10 +213,10 @@ door.
 
 **STALE VERIFICATION — sanctioned fragment-survival note.**
 The marking rule keeps a fragment-survival dependent stale: survival evidence
-rides the card as this sanctioned note, and only the verify channel
-re-proving the dependent whole lifts the mark. The note records why the L204
-defect does not refute this row; it neither lifts the stale mark nor licenses
-reliance on L303.
+rides the card as this sanctioned note, and only an independent
+re-verification of the dependent whole lifts the mark. The note records why
+the L204 defect does not refute this row; it neither lifts the stale mark nor
+licenses reliance on L303.
 
 The declared premise
 [[theory/wall/wallb/d4_d5/L204_exclusion_ledger/_index|L204]] is refuted as stated at
@@ -243,9 +243,9 @@ density and never its value, and (iv)'s necessity floor
 families can only raise. The stale mark therefore records the fragment-survival
 dependence even though the sanctioned note isolates surviving fragments; the
 survival finding is not an exemption. This row's verification remains held
-until the verify channel re-proves the dependent whole; only that whole-row
-verification lifts the mark. The row is not to be relied on as support before
-then, and it is not itself refuted.
+until an independent verification re-proves the dependent whole; only that
+whole-row verification lifts the mark. The row is not to be relied on as
+support before then, and it is not itself refuted.
 Author-recorded, tier 0.
 
 **Recorded defect in the L204 context sentence (independent of the

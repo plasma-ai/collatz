@@ -1,6 +1,6 @@
 #!/bin/bash
 # L247 verification harness — runs every leg; exits 0 iff all pass.
-# Written by the independent verification node against revision
+# Written by the independent verifier against revision
 # 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d (see _index.md).
 # See README.txt for the legs, the disjointness statement, and the
 # exact-arithmetic discipline. Rerun: bash run_all.sh

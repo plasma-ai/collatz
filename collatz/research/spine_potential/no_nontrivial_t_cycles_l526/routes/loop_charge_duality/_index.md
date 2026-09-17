@@ -74,7 +74,7 @@ known before it runs.
 ## Bridge obligation
 
 The equivalence itself is unminted: the mint (statement + the two-way
-argument + the forest evidence leg) is the owning front's pen, and until
+argument + the forest evidence leg) is the owning program's decision, and until
 it lands the route is two open problems -- its standing rests on the
 bridge.
 After the mint, the route's product is the re-opened certificate search

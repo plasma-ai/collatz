@@ -58,5 +58,5 @@ two negative controls (a poisoned survival claim fires the cap
 checker, a corrupted accumulator fires the ledger checker).
 
 `verify/` preserves, verbatim and runnable, the adversarial legs of the
-wall steward adjudication of this claim (see the claim's standing and the
+independent adjudication of this claim (see the claim's standing and the
 verify card).

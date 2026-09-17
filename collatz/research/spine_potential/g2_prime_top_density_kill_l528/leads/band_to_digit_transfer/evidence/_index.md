@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T18:50:00Z
-updated: 2026-09-17T05:19:32Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence
@@ -34,8 +34,8 @@ floor is open, so no L528 conclusion.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/cv4_parity_criterion.py|cv4_parity_criterion.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|demand_law_flank/]]: Exact-integer evidence for the demand-law flank (the root front's
-construction folded into this lead): main.py (greedy word, formula
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|demand_law_flank/]]: Exact-integer evidence for the demand-law flank (a construction
+from another page folded into this lead): main.py (greedy word, formula
 (11), band/strip/carry, the cylinder tower on T, factor counts vs
 O(q^4), collision/c-family certificates, the firing condition on
 orbit data, the positive-entropy boundary word);
@@ -77,8 +77,8 @@ mutation controls). Stdlib only; integer/Fraction verdicts.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/transfer_common.py|transfer_common.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verify/]]: The retained six-lot report of the independent verification node: source
-revision and path, a readable copy with its substitutions recorded, and
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verify/]]: The retained six-lot report of the pooled fresh-context verification:
+source revision and path, a readable copy with its substitutions recorded, and
 verbatim lots 1–4 for this lead, with pointers to the L571 record and L302
 reconstruction lots.
 
@@ -108,8 +108,8 @@ Primary implementation (the attack dossier's drivers; each takes
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/transfer_common.py|transfer_common.py]] or any driver, checks every primary result JSON,
   requires all mutations FIRED (run after a full primary pass).
 
-Second implementation (verification seat, written from the statements
-alone): [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/independent_verify.py|independent_verify.py]] (true-orbit anchoring binding the recursion
+Second implementation (an independent verification pass, written from the
+statements alone): [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/independent_verify.py|independent_verify.py]] (true-orbit anchoring binding the recursion
 to the real shortcut dynamics; general-(d,g) C1 at 4.78M valuation
 checks; both-direction zero-run checks; the g-parity crack witnesses),
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/converge_attack.py|converge_attack.py]] (the CV1 interface identity on corner and realizable
@@ -122,8 +122,8 @@ sufficient-never-necessary mutation).
 greedy construction — its inverted-rule mutation firing 400/400 IS the
 evidence that the greedy rule never binds; never part of the green gate.
 
-Third implementation (resolution seat, written from the statements
-alone; shared machinery in [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/resolve_common.py|resolve_common.py]]):
+Third implementation (a further independent pass, written from the
+statements alone; shared machinery in [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/resolve_common.py|resolve_common.py]]):
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r1_digit_extraction.py|r1_digit_extraction.py]] (72,000 true-orbit states; cross-stage cylinder
 coherence; two-route S2 agreement at H ≈ 834–900),
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r2_dictionary.py|r2_dictionary.py]] (15,976 (C,P) pairs including C > P; both zero-run
@@ -135,7 +135,7 @@ battery on every adversarial word),
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/r4_diagonal.py|r4_diagonal.py]] (exhaustive cylinder-formula validation, 4,094 words /
 2.1M membership⟺congruence checks; the two-route coordinate weld).
 
-Fourth implementation (audit seat):
+Fourth implementation (the audit pass):
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/review_audit.py|review_audit.py]] (4,824 true-orbit states with the CV1 identity exact;
 43,740 exhaustive tail-valuation checks; the constant word's closed
 forms; the PQ-alternating corner word with CV1's F-best identity in
@@ -143,7 +143,7 @@ integer bit arithmetic and sign separation at every hop).
 
 The demand-law flank
 ([[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/demand_law_flank/_index|demand_law_flank/]]):
-the root front's independent exact-integer drivers for the lead's
+independent exact-integer drivers for the lead's
 demand-law flank — the greedy word and its kill, the `c`-family, the
 firing condition on real orbit data, the cap-law boundary word, and
 the `θ = 1/4` middle-row certificates with mutation controls. Run

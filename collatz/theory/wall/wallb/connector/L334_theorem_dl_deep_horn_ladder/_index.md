@@ -246,7 +246,7 @@ family is expelled from deep anchor structure at depth >= 17 —
 cascades terminate, so the deep horn's whole residue is one undercut
 event, handed to the ledger that prices it]].
 
-**Standing.** Proved, tier 1: survived the steward verification pass
+**Standing.** Proved, tier 1: survived the independent verification pass
 charged to refute it, its promotion recorded with the verdicts and
 folds executed; the argument
 is rewritten in full on

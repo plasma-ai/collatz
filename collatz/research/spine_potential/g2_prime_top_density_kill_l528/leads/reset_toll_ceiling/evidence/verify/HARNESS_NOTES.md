@@ -1,6 +1,6 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/reset_toll_ceiling/evidence/verify/HARNESS_NOTES
-title: Lot 1 independent harness
+title: Independent harness (the pooled report's Lot 1)
 desc: |
   How to run the structurally disjoint verification harness
   (verify_lot1.py) — backward-generated honest hops, the autonomous
@@ -14,7 +14,7 @@ created: 2026-07-30T13:34:09Z
 updated: 2026-09-05T00:54:50Z
 ---
 
-# Lot 1 independent harness
+# Independent harness (the pooled report's Lot 1)
 
 Run from the repository root:
 

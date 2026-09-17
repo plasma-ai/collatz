@@ -101,7 +101,7 @@ cosets appears in any of them.
   P(k*,+;T)`, and separately for the minus sign when the full L568
   two-sign family is advanced.
 
-Q3U is NOT "choose a favourable rung after seeing the orbit", and it
+Q3U is NOT "choose a favorable rung after seeing the orbit", and it
 is NOT `for every O there is k(O)`. That second form has a different
 quantifier order and is not a single-rung theorem at all: it needs
 the bound across the whole set of rungs an orbit may select, which

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence
@@ -15,8 +15,6 @@ updated: 2026-09-17T00:52:45Z
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|..]]
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py|main.py]]: ...
-
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/results.json|results.json]]: ...
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: The keeper harness of the pooled independent docket pass whose
 adversarial audit adjudicated the pre-repair card refuted-as-stated

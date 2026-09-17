@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T21:33:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence
@@ -21,15 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence/band_deficit_driver.py|band_deficit_driver.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence/band_deficit_report.json|band_deficit_report.json]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence/pd_shadow_driver.py|pd_shadow_driver.py]]: ...
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence/pd_shadow_report.json|pd_shadow_report.json]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence/sparse_subcritical_driver.py|sparse_subcritical_driver.py]]: ...
-
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_deficit_partition/evidence/sparse_subcritical_report.json|sparse_subcritical_report.json]]: ...
 
 ***
 
@@ -40,6 +34,6 @@ dependencies):
     python <path>/band_deficit_driver.py <out>/band_deficit_report.json
     python <path>/sparse_subcritical_driver.py <out>/sparse_subcritical_report.json
 
-Committed reports carry zero evidentiary weight; all three drivers are
-deterministic and their reports are byte-reproducible across runs and
-environments.
+No report is committed; all three drivers are deterministic (their
+reports are byte-reproducible across runs and environments), so re-run
+them with a scratch output path and require exit 0.

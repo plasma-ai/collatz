@@ -169,11 +169,11 @@ The heuristic that says it should be provable: the admissible class has
 A-73.25\), so the expected number of vanishing sums is
 \(2^{11279-3.26\times10^{20}}\).
 
-**Twin-spend obligation, inherited (2.11 audit):** any kill content posed on
-this lead must fail on the \((11,7)\) \(\Delta=-139\) cell and the 17-cycle's
-rotations for a stated sign-consuming reason. The m=1 kill already spends the
-sign correctly (it consumes \(1<2^{A-K}<\Delta\), which is \(\Delta>0\)
-material); the \(m\ge2\) pose must keep that discipline.
+**Twin-spend obligation, inherited from the author-side audit:** any kill
+content posed on this lead must fail on the \((11,7)\) \(\Delta=-139\) cell
+and the 17-cycle's rotations for a stated sign-consuming reason. The m=1 kill
+already spends the sign correctly (it consumes \(1<2^{A-K}<\Delta\), which is
+\(\Delta>0\) material); the \(m\ge2\) pose must keep that discipline.
 
 ## Runnable check
 
@@ -197,7 +197,7 @@ Expected terminal line: `AGGREGATE RESULT PASS` (3,025 identity rows, 8,281
 independent rows, 2,701 corner pairs, 46,539 schema words, 7 twin rotations,
 4 planted controls rejected).
 
-## The third dead end, and the corrected walling form — 2.13 verdicts
+## The third dead end, and the corrected walling form
 
 **The boundary/determinant route is DEAD, by theorem.** The periodic-suffix
 concatenation identity \(dS(w)-s\Delta=3^{rK(P)}(dS(Q)-sD(Q))\) (for
@@ -210,7 +210,7 @@ second amendment already walls. Proof, generalization to every
 \(\mathbb Z\)-linear carry functional, the \(n_0=46\) cost bound, and the
 \(r=1\) HIT exhibit: the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/carry_collapse|carry_collapse]]
-wall page (2.11 terminal 3-adic, the 2.12 \(m=2\) complement, and this
+wall page (the terminal 3-adic collapse, the \(m=2\) complement, and this
 route are one object there — three re-encodings of the same collapse).
 
 **The exclusion clause was nonetheless met (witness note).** The route does
@@ -229,7 +229,7 @@ and its mechanism is the enumeration above — a shape lesson, not a
 cost reduction. A standalone in-corpus checker for the profile invariants is an
 open evidence debt of this lead.
 
-**The walling bar for this lead is corrected (2.13).** A wall of the form
+**The walling bar for this lead is corrected.** A wall of the form
 "witness pairs the congruence-plus-window coupling cannot separate" is
 unprovable because false: the coupling residue is the fixed unit
 \(-3^{-K}S(w)\bmod\Delta\) and \(S\) is injective on the cell, so the

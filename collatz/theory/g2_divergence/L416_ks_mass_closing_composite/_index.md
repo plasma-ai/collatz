@@ -104,7 +104,7 @@ linear cone. Tier-0 by construction; one directory per idea.
 
 ***
 
-**Significance.** This is kill(S)'s single remaining object. After
+**Significance.** This was kill(S)'s recorded closing shape. After
 the dwell-cap theorem
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] closed the
 hover channel, the DIV face's floor program reduced to the spray
@@ -115,15 +115,17 @@ cap and the run-mass ledger
 ([[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a)),
 delivers the reciprocal-sum floor on every distinct-values orbit.
 Because every divergent orbit has pairwise distinct values, the
-composite closes the DIV face outright; and by the factorization
-[[theory/g2_divergence/L393_exact_factorization/_index|L393]](d), the same
-two-band closure simultaneously pays the kill(FD) cell -- one
-purchase, both cells of the floor.
+composite, had it held, would have closed the DIV face outright; and by
+the factorization
+[[theory/g2_divergence/L393_exact_factorization/_index|L393]](d) the same
+two-band closure would have paid the kill(FD) cell as well. The floor
+itself is held by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2), and
+the qualified successor of this refuted row is L565.
 
-**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter frames
-L416 as the closing composite of its spray frontier: the KS-mass
-bound financed leg by leg, whose two-band closure would pay both
-cells of the floor]].
+**Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter keeps
+L416 on the ledger as one of the four refuted predecessors L416--L419, each
+with its refutation and qualified successor -- here L565]].
 
 **Original recorded standing (retained as artifact).** Recorded by its author; tier 0.
 The setting and closing chain consume the filed lane at its own tiers: the face

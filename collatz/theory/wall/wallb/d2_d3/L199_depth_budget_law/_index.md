@@ -163,9 +163,8 @@ verified, the anchor counterexample machine-confirmed, and a skeptic
 re-check ran green on the restated form. The cross-row note of that
 verification calls this row otherwise self-contained.
 
-**Tier 1.** The commissioning manager (the wallb restoration lane, on
-the author branch) graded the contract-complete report of an isolated
-fresh-context verifier (the independent verification node, on its own
+**Tier 1.** The commissioning grader graded the contract-complete
+report of an isolated fresh-context reviewer (working on its own
 branch) against the frozen statement at
 pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. The verifier was
 charged to refute the whole displayed row; it restated every clause,
@@ -185,7 +184,7 @@ adopted keeper legs and the graded report live at
 
 - [x] Contract-complete verification outcome booked: refutation
   failed at frozen pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`;
-  tier 1 asserted by the commissioning manager (record in Standing;
+  tier 1 asserted by the commissioning grader (record in Standing;
   keeper legs and graded report under `evidence/verify/`).
 - [x] Proved: the window bijection, the guaranteed-membership budget
   k + d <= n - 1 with its sharp boundary (the anchor class holds

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:11:55Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger
@@ -26,14 +26,13 @@ mass sums, digest reproduction, and the stated qualifiers.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/probe.py|probe.py]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/progress.jsonl|progress.jsonl]]: ...
-
 ***
 
 The extended scan and its independent aggregate audit, each beside its
-prose note (formulation and deepening). Committed logs and the
-progress file are provenance only — re-run the engines; exit 0 is
-green.
+prose note (formulation and deepening). No run log is retained: re-run
+the engines and require exit 0. `python3 probe.py --max-D 100000
+--progress output/progress.jsonl` writes its checkpoint file under
+ignored `output/`.
 
 The two digests in `assets/` are digests of computed integers.
 `gcd_mass_bounds.json` carries `prefix_20000_digest_expected` and

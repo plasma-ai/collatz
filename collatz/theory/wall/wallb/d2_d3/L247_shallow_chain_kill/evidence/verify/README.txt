@@ -3,7 +3,7 @@
 Independent attack and verification harness for the whole-row
 verification of L247 (`math/wall/wallb/d2_d3/L247_shallow_chain_kill`)
 at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, run by the independent
-verification node's verify steward. The report consuming these legs is
+verifier. The report consuming these legs is
 `report.txt` beside the legs.
 
 ## Rerun

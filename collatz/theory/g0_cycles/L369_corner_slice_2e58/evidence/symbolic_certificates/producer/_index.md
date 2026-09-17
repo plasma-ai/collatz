@@ -262,7 +262,7 @@ same command with `--write-fixtures`. It then executes the full control suite.
 
 ## Matching lower bounds and residual comparison
 
-[[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|L721's separately retained incompatible basis proves that the h55 family's122317 objects and 6045462 letters attain the fixed-word minima]].
+[[theory/g0_cycles/L721_clipped_fixed_word_partitions/_index|L721's separately retained incompatible basis proves that the h55 family's 122317 objects and 6045462 letters attain the fixed-word minima]].
 The original numerical asset and its construction metadata remain unchanged.
 A frozen clipped alternative attains the same costs with 102337 singleton
 objects instead of 103896, without a singleton optimality claim. The

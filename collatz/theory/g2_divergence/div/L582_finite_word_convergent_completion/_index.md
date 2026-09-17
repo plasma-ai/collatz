@@ -95,7 +95,7 @@ bijection step, as the statement's map bracket records]].
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide).
 (ii) Whole-statement fidelity is confirmed by a non-author statement
-audit: an isolated fresh-context fidelity steward,
+audit: an isolated fresh-context fidelity reviewer,
 auditing at pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
 returned **fidelity-confirmed** — the declaration renders the ledger
 statement's four clauses without a dropped quantifier, hypothesis,
@@ -103,8 +103,7 @@ fence, map convention, or certificate clause, with every total
 definition fenced before it contributes to the conjunction; the full
 audit report is adopted at `evidence/verify/fidelity_report.md`.
 (iii) The adversarial history beneath it: the whole statement survived
-the independent fresh-context adversarial verification of the pooled
-verify steward (the pool2 verification node), charged to
+the independent pooled fresh-context adversarial verification charged to
 refute the row frozen at pin
 `dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
 **refutation-failed** on a structurally disjoint harness — residue-first
@@ -114,19 +113,20 @@ nonzero words through length 10, including the clause (iv) surface the
 author leg does not exercise. The adopted keeper leg, its exact witness
 table, and the self-contained in-repo rerun recipe live under
 `evidence/verify/` — the durable record of that verification. The
-pool2 grading record remains incomplete as annotated: the adjudication
-was recorded only as "the commissioning node's review seat" — the second
-grader is unnamed, and no durable pass/void grading record accompanies
-that move (found by the pool4 verify steward, reporting at 2ea1eea7;
-annotated here, not repaired by invention — see the verification
-record below). The tier-2 warrant does not lean on that
+pooled verification's grading record remains incomplete as annotated:
+the adjudication was recorded only by a role phrase naming no grader —
+the second grader is unnamed, and no durable pass/void grading record
+accompanies that move (found by a later fresh-context verification,
+reporting at 2ea1eea7; annotated here, not repaired by invention — see
+the verification record below). The tier-2 warrant does not lean on that
 grading: it stands on the kernel triple and the fidelity audit. The
-warrant is the stewards' verification, never self-promotion.
+warrant is the independent reviewers' verification, never
+self-promotion.
 
 ## Roadmap
 
 - [x] **Verify leg:** independent fresh-context adversarial pass
-  complete — the whole statement survived the pooled steward's disjoint
+  complete — the whole statement survived the pooled verification's disjoint
   harness (refutation-failed).
 - [x] **Tier-2 gate:** kernel triple (`Collatz.L582.claim`) plus the
   non-author whole-statement fidelity audit (fidelity-confirmed;
@@ -143,35 +143,34 @@ warrant is the stewards' verification, never self-promotion.
 The L582 verification RECORD — this card's tier paragraph, the
 evidence page's verify-leg entry, and the cited pooled report/harness
 — was adjudicated **refuted-as-stated** at the 4.11 REVIEW on the
-report of the pool4 verify steward (2ea1eea7).
+report of the later fresh-context verification (2ea1eea7).
 Record defects only: the row's mathematics and its ledger standing
 were not re-adjudicated and are untouched. Defects found:
 
 - the corpus-local adoption bundle was missing — no `evidence/verify/`
   tree existed, and the keeper leg was cited only at a
-  teardown-sensitive node path (repaired: the bundle now lives at
+  path outside the repository (repaired: the bundle now lives at
   `evidence/verify/`);
-- the second grader was unnamed — "the commissioning node's review
-  seat" names no vehicle and carries no durable pass/void grading
-  record (annotated honestly in the tier paragraph; no name is
-  invented);
+- the second grader was unnamed — the recorded role phrase names no
+  vehicle and carries no durable pass/void grading record (annotated
+  honestly in the tier paragraph; no name is invented);
 - the advertised literal rerun recipe depended on uncommitted runtime
-  paths (a node-local venv and frozen tree) and exited 127 from
+  paths (a machine-local venv and frozen tree) and exited 127 from
   committed bytes (repaired: the `evidence/verify/` recipes use only
   in-repo artifacts).
 
 What survives: the pooled harness reconstructs green from committed
 bytes — 9/9 grouped checks over 2,036 words, the regenerated table
 byte-identical to the committed one, the negative control red — and
-the steward's independent record audit replayed all 2,036 certificates
+the independent record audit replayed all 2,036 certificates
 by a third route (last-letter-first reconstruction plus direct integer
 replay), confirming the stated author/verifier structural
 disjointness. The defects are adoption-surface defects, not
 mathematical ones.
 
-## Pool-7 record reconciliation
+## Later record reconciliation
 
-Pool 7 froze the L582 record at pin
+A later fresh-context verification froze the L582 record at pin
 `9b36b5b9bea603d9a4b19902368e6f029dd66905` and returned
 **refuted-as-stated** on the record only: at that freeze, the adopted bundle
 still named no second grader and carried no durable verdict-bearing
@@ -186,6 +185,6 @@ is `fidelity-confirmed` for the whole statement frozen at
 `5b452fa9fb5e61463189df82519fdd0ab2ec0603`, and paired it with the existing
 kernel triple `Collatz.L582.statement` / `.claim` / `.refutation` on the
 standard axiom trio. Thus the current tier-2 warrant does not rely on the
-defective pool-2 grading phrase attacked by pool 7: it relies on the kernel
+defective grading phrase that verification attacked: it relies on the kernel
 triple plus the later adopted, named non-author whole-statement fidelity audit.
-No statement repair or tier change is owed by the pool-7 verdict.
+No statement repair or tier change is owed by that verdict.

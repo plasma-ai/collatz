@@ -54,8 +54,8 @@ interfaces and dependencies.
 ## Independence
 
 1. **Committed base/no merge.** At the pre-filing snapshot,
-   `git status --short --branch` printed only node-local report/memory files
-   and node-local untracked plan/harness paths, all below
+   `git status --short --branch` printed only the verifier's own report and
+   memory files and its untracked plan/harness paths, all below
    `<verify-node>/`; there was no project diff
    outside the verifier seed. `git rev-parse -q --verify
    MERGE_HEAD` printed no object and the explicit wrapper printed
@@ -64,7 +64,7 @@ interfaces and dependencies.
    seed contains its committed prior-lot filings; all current Lot-4 changes
    remain confined to that seed. No `math/`, `wiki/`, `helm/`, `lean/`, or
    `tools/` path changed.
-2. **Invariant merge-base.** The first PREPARE and every EXECUTE recheck printed
+2. **Invariant merge-base.** Every isolation check printed
    `git merge-base HEAD <author-branch> =
    bfee10d38d829b5326df0e757213070aea9bde8d`. The parent advanced while this
    pass ran, most recently to `409cdd536f2e4fb1105a7bfa19ef411c499330e0`,
@@ -103,19 +103,17 @@ files' Git blobs were, in page/index/main/adversarial/census order,
 `c42934cc...`; `tmp/execute/lot4_blob_manifest.txt` printed five `MATCH`
 lines and `MATCHED_TARGET_FILES=5`.
 
-The PREPARE template also contained the older resolving ancestor
+The commissioning template also contained the older resolving ancestor
 `f372071c8d662b6387106d16d5453362d52dcf81`. The mission, `HEAD`, the
 merge-base, and the quoted card text all select `bfee10d3...`; every lot read
 used that mission pin. This stale template fill did not alter the freeze.
 
-**Subscription independence.** The first PLAN check and every EXECUTE
-pre-filing check of `fractal radio subs --json` printed `[]`. Nothing was
-auto-wired and this node has subscribed to no channel.
+**Subscription independence.** The subscription table was empty at every
+check before each filing. Nothing was auto-wired and the verifier subscribed
+to no channel.
 
-**Inbox UUID log.** Passive `fractal radio messages --json` metadata listings
-at PLAN, EXECUTE start, and immediately before each filing printed
-`0 unread (0 total)` and `[]`. There are no UUIDs to log. No inbox body, feed,
-sibling report, author plan, or author memory was opened.
+**Inbox.** No message arrived at any check before each filing. No inbox
+body, feed, sibling report, author plan, or author memory was opened.
 
 ## Harness index
 

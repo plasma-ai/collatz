@@ -112,8 +112,8 @@ library/_index.md only, under a second.
 Proved as repaired, tier 0 — the tier-1 mark came off at the second
 independent cycle and stays off; the statement above is the repaired
 statement, and the refuted verdict attaches to the pre-repair statement
-only. A second fresh-context adversarial pass (the root pool's
-second-cycle docket, lot 3, structurally disjoint from the first
+only. A second fresh-context adversarial pass (a pooled pass
+structurally disjoint from the first
 cycle's vehicle) refuted the PRE-REPAIR statement on three surface defects,
 each re-verified arithmetically at grading: (1) the parenthetical "its
 iff-form false" is wrong — the floor implication's converse is
@@ -127,7 +127,7 @@ minimum over `0 ≤ j ≤ 9` (`M_16(6) = 1497515` is smaller), so "shared
 extremal realizers" cannot cover the second exhibit as printed. The CORE
 survives: the identity, the slot renaming, the no-converse fence (the
 second pass confirmed it load-bearing), and the first exhibit's three
-readings all held both cycles. Repair is the owner's pen: state the
+readings all held both cycles. Repair falls to the owner: state the
 exact `m' = r + q·3^d` form with its genuine iff, print both
 next-modulus exclusions, and state a segment for the large exhibit.
 The repair executes exactly that shape: the statement states the exact
@@ -146,7 +146,7 @@ second cycle did not repeat, never to the three clauses above.
 
 First cycle: the pinned statement survived an independent
 fresh-context adversarial verification charged to refute it — an isolated
-verify vehicle reading only bytes extracted by `git archive` from pin
+fresh-context pass reading only bytes extracted by `git archive` from pin
 `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, with an empty subscription
 table and a sealed inbox from orientation to filing, sharing no code with
 the author leg. Its verdict is refutation-failed: the face condition
@@ -163,8 +163,8 @@ structurally disjoint route (a quotient recurrence, not modular
 inversion, giving `M_6(4) = 59` as the unique minimum of
 `[365, 319, 131, 472, 59]` and `M_16(9) = 1768513`; a forward scan giving
 `R2(6,1,12) = 663`), with 65,536 anchors checked exactly and zero
-two-sign errors. The tier is asserted by the commissioning front, never
-the author; the validity premises read live at tier 1 (L379 THEOREM U,
+two-sign errors. Any tier is asserted on independent verification, never
+by the author; the validity premises read live at tier 1 (L379 THEOREM U,
 L561(e), L557(c)); L568 and L579 are terminology/identification-target
 citations only, not validity premises. Adoption history: adopted onto
 L428's ladder after a challenge pass of record (the identity
@@ -175,8 +175,8 @@ same-chain.
 
 - [x] Statement and runnable evidence filed; the source route points here.
 - [x] Independent fresh-context verification: refutation-failed at the
-  pin above; tier 1 asserted by the commissioning front.
-- [x] Statement repair per the second-cycle verdict (owner's pen): the
+  pin above; tier 1 asserted on that pass, since withdrawn (see standing).
+- [x] Statement repair per the second-cycle verdict (by the owner): the
   exact `m' = r + q·3^d` floor form with its genuine iff; both
   next-modulus exclusions in the two-sign characterization; a stated
   segment for the `M_16` exhibit.

@@ -16,21 +16,20 @@ updated: 2026-09-09T05:26:58Z
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report
 
 Retained lot 1 of the four-lot pooled fresh-context verification report of
-the independent verification node, recorded at commit 50226448 — the report
+the independent verifier, recorded at commit 50226448 — the report
 the card's Tier 1 paragraph cites, charged to refute L571 frozen at the pin
 below. The lot's own sections — restatement, checklist, weakest steps,
 strongest attack, dependency check, verdict — are reproduced below verbatim
 apart from two disclosed substitutions, recorded under Source.
 
 **Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), the
-tracked runtime record `REPORT.md` of the independent verification node, blob
-`3f241806047c4acf76091f2ed453be671f1282ee`. Commit
+report of record `REPORT.md` in the verification vehicle's runtime directory
+at that commit. Commit
 `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the runtime
 records from the tree, and the report never had a home in the corpus proper
 (theory, research, library), which is why it is filed here. The original is
-1291 lines and is read from the repository history with
-`git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`; that blob holds
-its exact bytes. The readable copy
+1291 lines; the index beside this page records its source path and the
+command that reads it from the repository history. The readable copy
 `evidence/verify/assets/original_report_50226448.md` differs from it by the
 disclosed substitutions its index records and sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
@@ -79,19 +78,19 @@ block:
 **Historical paths.** Paths inside the report are kept verbatim and refer to
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
-leads; `harness/…` and `tmp/execute/…` name files of the verification node's
+leads; `harness/…` and `tmp/execute/…` name files of the verification vehicle's
 own runtime directory at commit 50226448, written `<verify-node>/` in the
 readable copy; the dependency check's ledger read is the author branch's
 `math/lemmas.md` as it stood at filing time, commit 409cdd53 (see Source). No
 path has been repointed, so the audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
-reviewer only as the independent verification node, by its branch name
-(written `<verify-node>` in the readable copy); its prose is first person
-and names no person, model, or seat beyond that name. It names no grader
-and contains no grading section. The card's sentence that
-the commissioning node's review seat graded this record and adjudicated the
-move is the card's own record, not the report's. Nothing is added here.
+reviewer only by the verification vehicle's branch name (written
+`<verify-node>` in the readable copy); its prose is first person and names
+no person or model beyond that name. It names no grader and contains no
+grading section. The card's sentence that the commissioning reviewer graded
+this record and adjudicated the move is the card's own record, not the
+report's. Nothing is added here.
 
 **Verdict of this lot.** **refutation-failed** — the whole pinned
 statement, limited to its witnessed inventory and explicit fences, as the

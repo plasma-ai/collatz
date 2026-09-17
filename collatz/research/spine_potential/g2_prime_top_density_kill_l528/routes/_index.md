@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-17T08:16:47Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -317,7 +317,7 @@ form — almost every {P,Q} residual word has finite reach via the
 010-junction decoder transport — is a named proof obligation, not
 established here.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the tier-1 L683 dossier
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/window_floor_strip_kill/_index|window_floor_strip_kill/]]: One step before its dyadic summation, the L683 dossier (tier 2)
 contains a strictly stronger per-window theorem — WINDOW-FLOOR:
 N_J <= 8(J+1)*2^{J*delta2} points per dyadic block, J >= 29, with
 sharp in-tree exponent delta2 = 138/139. Composed with the

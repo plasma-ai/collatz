@@ -188,7 +188,7 @@ the horocyclic kick, the mixed-modulus involution, the gated inverse
 branch), and
 [[research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction/_index|L337's
 perpetuity-quasimorphism lead]] requires twin-oddness -- a conclusion
-that flips under the twin swap -- so both dockets' candidates run
+that flips under the twin swap -- so both leads' candidates run
 these harnesses before they earn theory investment.
 
 **Relation to the certificate-side sign fences.** The property this

@@ -6,7 +6,7 @@ desc: |
   threshold chart; Lemmas A-C and Theorem R at every anchor of 407
   schedules; R.1's negative direction via the exact carry recursion;
   the no-cancellation sweep; the independent census with lex-tie
-  closure and doubling probe; and the fourth-seat K=4 brute-force
+  closure and doubling probe; and the fourth independent K=4 brute-force
   audit. main.py aggregates and asserts every all-green closing line
   (exit 0 = green).
 tags: []
@@ -39,6 +39,6 @@ updated: 2026-09-05T00:54:50Z
 
 Every decisive check is exact — integer or rational comparisons, with
 high-precision 2-adic arithmetic confined to the collapse battery. The
-census, reach-cell, and fourth-seat K=4 legs are independent
+census, reach-cell, and fourth independent K=4 legs are independent
 implementations of the same claims, so their agreement is a cross-check
 rather than a replay; main.py is the single aggregating entry point.

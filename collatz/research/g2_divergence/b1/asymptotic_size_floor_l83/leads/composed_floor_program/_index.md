@@ -131,7 +131,7 @@ certificate-vs-certificate.
 carrying its own endpoint quotes and honesty notes, and the two
 held sources, tier-0 context throughout: I. Krasikov and J. C.
 Lagarias, "Bounds for the 3x+1 problem using difference
-inequalities", Acta Arith. 109 (2003) 237-258 (arXiv collatz/0205002)
+inequalities", Acta Arith. 109 (2003) 237-258 (arXiv:math/0205002)
 --
 [[library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf|the
 held source on the analytic shelf]] -- and David Applegate and

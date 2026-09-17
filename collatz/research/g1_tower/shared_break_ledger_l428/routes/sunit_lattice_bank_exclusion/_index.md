@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g1_tower/shared_break_ledger_l428/routes/sunit_lattice_bank_exclusion
@@ -24,8 +24,8 @@ updated: 2026-09-05T00:54:50Z
 anchor hops over all odd seeds below 20,000; zero THEOREM U
 failures; carry-sign mutation firing everywhere; zero vanishing
 proper subsums; exact extraction recovery; the S = {5,7} realized
-double-S-unit solutions collapsing to seven ESS tuples), and the
-pinned Evertse-Schlickewei-Schmidt primary.
+double-S-unit solutions collapsing to seven ESS tuples), with the
+Evertse-Schlickewei-Schmidt primary cited from its library card.
 
 ***
 
@@ -96,11 +96,11 @@ Prove the extraction lemma ((3) above, one page: injectivity for
 `3 ∉ S`; the finite-fiber note for `3 ∈ S`; the three vanishing-subsum
 cases against arbitrary S-unit mantissas), and re-walk the bounded-bank
 assembly's ratio-recovery and nondegeneracy-pullback steps under the
-enlarged group `Γ = G^{2W+1}` for (A-bridge). Acceptance: a
-referee-green adversarial walk, the executed probe re-run
-independently, and the card stating the delta against the per-fixed-pair
-uniform count (one count over the infinite lattice family) plus the
-honest limits below.
+enlarged group `Γ = G^{2W+1}` for (A-bridge). Acceptance: an
+adversarial walk passed by a non-author reviewer, the executed probe
+re-run independently, and the card stating the delta against the
+per-fixed-pair uniform count (one count over the infinite lattice
+family) plus the honest limits below.
 
 ## Honest limits (ride any consumer)
 

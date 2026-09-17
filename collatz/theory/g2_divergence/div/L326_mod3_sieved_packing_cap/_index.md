@@ -185,7 +185,7 @@ which recovers the filed cap as a corollary); the true constant is 4/3
 (independently reconfirmed). This is a constants note, not a statement
 repair: the statement of record keeps its certified displayed constants
 (certified, not optimized — this card's own discipline), and any tightening
-is the owning front's action, through the same exact integer-power
+is a separate act, through the same exact integer-power
 certification.
 
 ## Roadmap

@@ -80,7 +80,7 @@ The identity is already filed, and this page consumes it as a citation:
   that;
 - \(\nu_j=n_{\min}(j)=R_{N_j}\) is B1 of
   [[research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/bridge_nu_integrality/_index|bridge_nu_integrality]]
-  (tier 0, one hostile grading cycle at the commissioning pen), together
+  (tier 0, one author-side hostile grading cycle), together
   with its carry weld B0 (\(O_{N_j}=D_j\), \(C_{N_j}=c_j\)) and seed
   identification B2 (\(\nu(w')=\lim_j n_{\min}(j)\)); that page already
   names the digit-forcing bridge as the L527 pass-through.
@@ -229,9 +229,10 @@ author-recorded, and nothing here promotes it.
   §10 equivalence): candidate proofs with one author-side hostile grading
   cycle only; tier 0.
 - **Bridge side** (N1, R2): the cores survived one independent
-  fresh-context cycle, but inside lots refuted as stated — the frozen
-  record beside the bridge rules its lots 1–2 refutation-failed and lots
-  3 and 5 refuted-as-stated with the two-channel repair filed on the
+  fresh-context cycle, but inside legs refuted as stated — the frozen
+  record beside the bridge rules its THEOREM A and COROLLARY B legs
+  refutation-failed and its THEOREM N1 and THEOREM R2 legs refuted-as-stated
+  with the two-channel repair filed on the
   page. Only the repaired two-channel \(\delta\)-vs-\(\hat\delta\) form is
   consumed here; R2's wedge-wide kill is **conjectured** (two cells
   proved) and is not consumed.

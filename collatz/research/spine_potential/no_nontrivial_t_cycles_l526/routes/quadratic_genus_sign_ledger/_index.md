@@ -75,8 +75,8 @@ Two halves, in order. (1) The ledger statement: at corner parity,
 `Delta == 7 (mod 8)` and some `p == 7 (mod 8)` divides `Delta` to odd
 multiplicity, with the explicit `sqrt 2` and the one-congruence collapse
 -- statement plus evidence leg (a small-cell grid over the cells of
-corner parity, plus corner spot-checks); minting is the owning front's
-pen.
+corner parity, plus corner spot-checks); minting is the owning
+program's decision.
 (2) The consumption experiment -- the route's former deciding half.
 **This half is dead by its own criterion.** The criterion was "a null
 result at every small cell kills the consumption half early", and the

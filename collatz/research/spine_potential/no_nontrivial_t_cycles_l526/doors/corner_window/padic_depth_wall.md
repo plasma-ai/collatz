@@ -26,9 +26,10 @@ updated: 2026-08-01T06:00:00Z
 tier is asserted anywhere on this page.
 
 **Independent fresh-context verification of the merged page bytes, verdict of
-record (the pool 10 verification, Lot 2 of its report): REFUTED-AS-STATED
-at Theorem 5(iii) ONLY.** The least depth at which (ii) pins a corner cycle
-minimum is **46, not 47**:
+record (the pooled fresh-context verification's report of record, retained at
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the verification report]],
+in its depth-wall section): REFUTED-AS-STATED at Theorem 5(iii) ONLY.** The
+least depth at which (ii) pins a corner cycle minimum is **46, not 47**:
 the canonical form is the endpoint pinning
 `3^46 < t_0 < X* < 2·3^46` (window length
 `X* − t_0 = 5998557454460927500060 < 3^46 = 8862938119652501095929`),
@@ -42,7 +43,7 @@ the page survived the stipulated attacks, with the SAFE Theorem-4
 constants pinned as `9.8155e19` / `28.70` (the previously displayed
 `9.8156e19` / `28.71` are not safe lower bounds). The (iii) repair is
 EXECUTED below; the wall's conclusions never leaned
-on the 47. Results 1–2 are the 2.16 attack's,
+on the 47. Results 1–2 are the first attack pass's,
 re-derived independently at its convergence pass; results 3–6 are that pass's
 own; result 7 and the exact-constant corrections are the resolution pass's. Every
 result is *elementary* — the value is that the whole local instrument family
@@ -91,7 +92,7 @@ Put \(H=a-k+1=1307468880228514915\) (odd, and \(1\le H<k\)). For
 > \(C+t\), then \(J(t)\equiv-3^{k-1}+Ht\pmod{2^H}\). Since \(H\) is odd, \(J\)
 > recovers \(t\bmod 2^H\).
 
-This is the 2.16 ATTACK's Theorem A; Theorem 2 below is its exact
+This is the first attack pass's Theorem A; Theorem 2 below is its exact
 generalization and the form that should be used.
 
 ## 2. The general-depth law — same rung

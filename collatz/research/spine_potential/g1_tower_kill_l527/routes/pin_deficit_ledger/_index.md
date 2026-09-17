@@ -186,7 +186,7 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    forced depth growth is itself the starvation mechanism.
 
 6. **GAP (the posed sub-problem, restated at its post-dichotomy
-   position; owner: this front). The single-branch exit problem —
+   position; owner: this program). The single-branch exit problem —
    deficit rigidity in steering-capacity form.** By link 5 the
    shrinking-target problem splits: everything above the fresh ceiling
    is exact integer Syracuse (all-points, word-rigid — no measure

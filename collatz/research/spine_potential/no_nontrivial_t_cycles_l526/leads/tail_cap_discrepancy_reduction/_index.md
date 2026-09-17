@@ -43,7 +43,7 @@ The corner_window door's MCLD program collapses the completion count to a
 0/1 indicator above `r_2`, identifying a surviving residue with a single
 tail carry `S(V)` in the residual cell `(k_r, a_r) = (K - f_r, A - n_r)`.
 To read that tail with the universal-prefix lemma
-(`routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma.md`,
+(`collatz/theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/universal_ladder_lemma.md`,
 tier 1 — read live) one must first know the tail sits below the residual
 cell's own first cap:
 
@@ -158,7 +158,7 @@ words as integer orbit segments, explicitly never as cycles.
 
 ## The band forbids the strip (the lead finding)
 
-**The block-carry identity (prior art in this tree — filed at 133.1 in
+**The block-carry identity (prior art in this tree — first filed in
 `doors/corner_window/evidence/moving_cofactor_saturation_wall/profile_family.py:10`;
 the driver asserts that string against the filed bytes).** For any word
 with blocks `(s_ν, d_ν)`, `ν = 1..r`, prefix sums `f_ν, n_ν` and

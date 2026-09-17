@@ -11,26 +11,22 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T01:29:08Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/evidence
 
 [[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/_index|..]]
 
-[[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/evidence/audit_output.json|audit_output.json]]: ...
-
 [[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/evidence/b3_clearance_audit.py|b3_clearance_audit.py]]: ...
 
 [[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/evidence/b3_witness_probe.py|b3_witness_probe.py]]: ...
-
-[[research/spine_potential/g1_tower_kill_l527/routes/sturmian_corridor_annex/evidence/output.json|output.json]]: ...
 
 ***
 
 Two independent implementations, stdlib-only, exact integer
 arithmetic throughout (every log2(3) decision is an integer power
-comparison); committed outputs carry no weight — re-run to verify.
+comparison); no output is committed — re-run each and require exit 0.
 
 - [b3_witness_probe.py](b3_witness_probe.py) — builds 401 blocks in
   five (alpha, c) cells (four corrected-live including the witness

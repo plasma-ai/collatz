@@ -74,7 +74,7 @@ corollary of the equivalence — a theorem proved on ALL words of a
 structural stratum could be strictly stronger than the kill and still
 be a legitimate proof route; the equivalence prices engines that
 deliver caps below the firing threshold, nothing more. The door-brick
-adoption is the door owner's pen; this entry is the claim-level
+adoption is a decision for the door page; this entry is the claim-level
 record.
 
 ## Evidence standing

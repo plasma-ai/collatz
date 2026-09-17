@@ -122,7 +122,7 @@ The independent verifier's integer-orbit leg for the five cyclic component
 claims is preserved under `evidence/verify/`, and the grading record is held
 on `verification_record.md`.  The whole full-interface statement survived
 its own charged fresh-context pass (all five clauses and the whole statement
-refutation-failed), and the commissioning root's non-author countersign
+refutation-failed), and the commissioning grader's non-author countersign
 warrants the tier-1 standing; the countersign record and the full-card
 fidelity walk executed at the row edit are held on `verification_record.md`.
 
@@ -138,7 +138,7 @@ fidelity walk executed at the row edit are held on `verification_record.md`.
 - [ ] The stronger non-tautology/walling inference is not this claim's
   obligation: the commissioning door records that its bar's clause (1)(iii)
   is not adjudicable as an extensional condition, and the remaining call
-  there is the owning front's.
+  there is that door's own.
 
 **Next**
 

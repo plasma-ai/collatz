@@ -18,10 +18,11 @@ updated: 2026-07-30T21:15:53Z
 
 # The corrected demand-set theorem for DE_sel: HR, WR, CP exactly
 
-(Retitled at 2.15 per the pool7 lot-4 verdict: theorem (D) assigns the
-three-clause conjunction to DE_sel — full selector availability — and
-DE_b is obtained by dropping CP; the original title's "DE(b)" contradicted
-the page's own §"The exact demand-set theorem".)
+(Retitled after a later non-author verification pass, whose report is not
+retained here: theorem (D) assigns the three-clause conjunction to DE_sel —
+full selector availability — and DE_b is obtained by dropping CP; the
+original title's "DE(b)" contradicted the page's own §"The exact demand-set
+theorem".)
 
 **Ladder label:** candidate proof awaiting adversarial audit.  This is
 author-work at tier 0.  The finite range is a candidate computer-assisted
@@ -42,9 +43,9 @@ The proposed replacement of clause 1 by “the run average is at least `3/2`”
 is false, even as an asymptotic criterion; the exact witness: the periodic
 word `(2,2,1,2,1,2,1)` has run average `11/7 > 3/2` and still fails (G) —
 the correction is exactly HR's dyadically normalized continuant condition.
-(The 2.15 repair inlines this witness; the page originally cited a
+(The retitling repair inlines this witness; the page originally cited a
 companion file `average_failure_and_correction.md` that was never
-committed — the pool7 lot-4 verdict's dangling-citation finding.)
+committed — the same verification pass's dangling-citation finding.)
 
 The exact computation in `demand_set_check.py` additionally certifies all
 three clauses, including actual cross-conductor coprimality, at every
@@ -103,7 +104,8 @@ nomenclature ambiguity already present in the working pages, write
 \end{aligned}
 \]
 
-The 2.10 plan asks for the latter by explicitly naming coprimality.
+The conditional selector statement asks for the latter by explicitly
+naming coprimality.
 
 ## The exact demand-set theorem
 
@@ -257,7 +259,7 @@ finite expiration: once it fails (W), it fails (W) at every later level.
 WR is consequently an interval-cover condition: new active depths must
 arrive before all \(G\)-surviving old intervals expire.
 
-For comparison with the 2.9 renewal statement, here is an in-seat
+For comparison with the earlier renewal statement, here is this page's own
 re-derivation with exact constants.  Assume
 \(a_{r+2},\ldots,a_j\le2\), put \(m=j-r\),
 \(\ell=\operatorname{bitlength}(q_{r+1})\), and use L328's live
@@ -307,8 +309,8 @@ The reconciliation with the \(2\)-bar wall is now exact.  On an eventual
 all-\(2\) tail there are no new active depths by (1).  The last old depth
 can satisfy HR forever by all-\(2\) self-repair, but every one of the
 finitely many old (W) intervals expires.  Hence the beta tail dies through
-WR, not HR.  (The kill level itself, j*(10) = 950 for beta_10, is 2.9's,
-proved in `selector_l328_obstruction.md`; what is new here is the clause
+WR, not HR.  (The kill level itself, j*(10) = 950 for beta_10, is earlier
+work, proved in `selector_l328_obstruction.md`; what is new here is the clause
 attribution — (W) expiration with (G) still alive.)
 
 ## Clause CP: exact conductor decision from a small determinant

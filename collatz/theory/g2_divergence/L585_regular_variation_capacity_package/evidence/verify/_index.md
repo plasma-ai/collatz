@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-05T01:00:21Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify
@@ -24,7 +24,7 @@ committed report, and the verdict inventory.
 
 [[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete verify-steward report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
+[[theory/g2_divergence/L585_regular_variation_capacity_package/evidence/verify/report|report]]: Contract-complete independent verification report on the two lots frozen at 000f274e3b86af8167b2a0700c6a80094d9da96b.
 
 ***
 
@@ -44,7 +44,9 @@ This archive concerns the D1–D3 component verdicts. L585's tier-1 warrant
 rests on Lot 2 clauses 2a–2d, as recorded in
 [verification_record.md](../../verification_record.md).
 
-The report is the verify steward's document, edited in place under
-convention 9: its header block names the verification node and the
-author branch by role and reads the lot-1 artifact by `git show` at the
-pin; the pinned commit, read sets, findings and verdicts are unchanged.
+The report is the verifier's document, edited in place under
+convention 9: its header block names the verifier and the author branch
+by role, names the lot-1 artifact by its retained copy under L586's
+verification home, and its adopted-leg paths and rerun commands are
+written at the legs' present paths; the pinned commit, read sets,
+findings and verdicts are unchanged.

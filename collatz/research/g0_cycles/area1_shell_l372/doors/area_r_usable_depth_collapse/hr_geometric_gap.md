@@ -184,7 +184,7 @@ invariant — the normalized continuant is — and the threshold constant is
   survives: every periodic `{1,2}`-word of period `<= 12` and density `1/2`
   has `f(2^k) > 0`;
 * exhaustively over ALL words in `{1,2}^t`, `t <= 18`, by the exact Perron
-  criterion (2.10 correction: the continuant entry `K` vs `2^T` is a proxy
+  criterion (later correction: the continuant entry `K` vs `2^T` is a proxy
   the blocked word at `(13,7)` refutes — `K = 6656 <= 2^13` yet trace 8358
   gives `f(2^13) = -1359873 < 0`, it SURVIVES): the lowest density at which
   *some* arrangement survives is **`7/13`** (average `20/13 = 1.5384...`; the
@@ -206,10 +206,11 @@ invariant — the normalized continuant is — and the threshold constant is
   have exponential Perron rate `(a/(a+b)) log(1+sqrt2) +
   (b/(a+b)) log phi`, the eigenvector overlap changing only a bounded
   prefactor) — a finite blocked witness survives already at
-  `52/98 = 26/49 < 7/13` (pool7 lot-5 correction of the earlier
+  `52/98 = 26/49 < 7/13` (corrected at a later non-author verification
+  pass, whose report is not retained here, from the earlier
   `(sigma*, 7/13]` interval sentence).
 
-## The norm bound (2.10, RESOLVE seat): one direction IS a theorem
+## The norm bound: one direction IS a theorem
 
 **Standing: author-recorded, tier 0 (candidate proof).**
 
@@ -278,8 +279,8 @@ bounded prefactor), so the infimum of surviving densities equals
 rotations of the blocked word `2^7 1^6` (trace 8358,
 `f(2^13) = -1359873 < 0`) — and a blocked witness survives already at
 density `52/98 = 26/49 < 7/13`. (The page's earlier "crossover lies in
-`(sigma*, 7/13]`" sentence was refuted by the Perron-rate argument —
-pool7 lot-5 verdict; the norm bound's own direction stands.)
+`(sigma*, 7/13]`" sentence was refuted by the Perron-rate argument at
+that verification pass; the norm bound's own direction stands.)
 
 ## Fences and scope
 
@@ -319,7 +320,7 @@ At an active depth `r`, the two clauses have allowances of different orders:
   (`a_{r+1} = 3`, where `N_r = p_{r-1} - 21`; and `a_{r+1} >= 4`, where
   `N_r >= a_{r+1}p_r/4`) the ratio `N_r/l` grows exponentially in `r`.
 
-Measured, exactly (2.10 correction — `T_1` is the last PASSING `t`, so
+Measured, exactly (later correction — `T_1` is the last PASSING `t`, so
 `T_1(8) = 37`: `t = 38` gives `1012694259971 <= 2^40`): `T_W/T_1 = 5.25`
 at `r = 8`, `2.17e3` at `r = 13`, `1.27e27` at `r = 60`, `6.65e44` at
 `r = 100`.
@@ -380,7 +381,7 @@ here: the page's earlier ten-level census sentence ("at 10 levels every
 `(r, j) = (15, 24)` — active, (G), and (W) all hold, `d = 13263`, and
 `H_d = gcd(2^13263 - 1, 3^13263 - 1) = 1`, cross-conductor coprime
 outright — and the advertised engine printed, never computed, that
-inventory (pool7 lot-5 verdict).
+inventory (the same verification pass's finding).
 
 **Consequence for the demand set.** With (A')-(D) for HR and (F) for WR, all
 three clauses now read as explicit conditions on continued-fraction
@@ -406,8 +407,8 @@ every index `j` with `a_j <= 2` there is a digit `>= 3` in
 an equivalence: (A'') is ladder-aware, no reverse implication is
 supplied, and an abstract CF with a huge digit at index 20 and all
 later digits 1 has HR at `j = 100` with no digit `>= 3` in the stated
-window (pool7 lot-5 correction of the earlier "is exactly"). Checker:
-`evidence/depth_free/cond3_scope.py` (control `assume_all_levels` must
+window (the verification pass's correction of the earlier "is exactly").
+Checker: `evidence/depth_free/cond3_scope.py` (control `assume_all_levels` must
 exit nonzero).
 
 ## Checker

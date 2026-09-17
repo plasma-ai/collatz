@@ -445,7 +445,7 @@ no-cancellation structural sweep over 2,958,876 schedules
 implementation producing the `(3246, 219, 3027, 1464)` census, its per-K
 split, the exact rho-window enclosures, the lex-tie closure (380
 schedules, 14,391 anchors, 0 mismatches), and the presentation-doubling
-probe (`evidence/resolve_reach_verify.py`); and a fourth-seat
+probe (`evidence/resolve_reach_verify.py`); and a fourth independent
 adversarial audit re-implementing Lemmas A-C, Theorem R, and the
 no-cancellation aggregation on fresh `K = 4` ground — 260 schedules,
 145,600 anchors, complete brute-force pd/clearance with exact

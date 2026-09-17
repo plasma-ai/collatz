@@ -25,4 +25,4 @@ structurally empty. Lead language throughout.
 ***
 
 The shelf holds researched welds between the funnel's identified
-objects; the owning front adopts, ranks, or grades each dead.
+objects; the owning program adopts, ranks, or grades each dead.

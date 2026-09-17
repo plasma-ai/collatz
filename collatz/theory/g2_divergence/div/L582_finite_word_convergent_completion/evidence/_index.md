@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T21:15:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence
@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/main.py|main.py]]: ...
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/_index|verify/]]: The corpus-local adoption bundle for L582's verification record:
-the pooled steward's independent keeper leg (verify_l582.py,
+the pooled fresh-context verification's independent keeper leg (verify_l582.py,
 residue-first cylinders + BSGS discrete logs + closed-form D3
 tail; verdict refutation-failed over all 2,036 nonzero words
 through length 10) with its exact witness table
@@ -56,8 +56,8 @@ two `[PASS]` lines and `all L582 checks passed` = green.
   maximal proper-divisor powers (3^{O-1} and 2·3^{O-2}) miss 1,
   mod 3^O.
 - **Independent verify leg (non-author, preserved runnable):**
-  `verify/verify_l582.py`, the adopted keeper leg of the pool2 verify
-  steward, with its exact witness
+  `verify/verify_l582.py`, the adopted keeper leg of the pooled
+  verification, with its exact witness
   table `verify/completion_table.jsonl` and a self-contained in-repo
   rerun recipe on
   [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/_index|verify/]]
@@ -67,7 +67,7 @@ two `[PASS]` lines and `all L582 checks passed` = green.
   maximum; 2,036 nonzero words through length 10, including the D3/pd
   clause (iv) surface `main.py` leaves unexercised). The record's
   4.11 repair is on the claim card's verification record; the
-  steward's frozen record-audit leg is `verify/audit_record.py`.
+  verification's frozen record-audit leg is `verify/audit_record.py`.
 
 **Corroboration during authoring** (independent implementations, not
 committed here): 1,013 completions materialized through length 9

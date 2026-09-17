@@ -39,5 +39,5 @@ funnel-consumption lemma: exact quantifier per consumer clause,
 dependency map onto live tier-0 L543--L545 plus blocked L401 and narrow
 L548, the RIDER boundary) and
 carries the RIDER fence explicitly rather than spending it.
-Adoption and ranking belong to the front that owns the claim; the
+Adoption and ranking belong to the program that owns the claim; the
 ladder holds the researched candidate, tier-0 by construction.

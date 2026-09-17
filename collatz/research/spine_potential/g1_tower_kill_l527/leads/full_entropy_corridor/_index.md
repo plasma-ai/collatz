@@ -525,7 +525,7 @@ it makes no new factor-language claim.
 (exact, stdlib only; output-report path as argument). Printed headline:
 `PASS named_exclusion_driver families=2 depth_mutations=1 CHECKS=4 FAILURES=0`.
 
-## Assessment (the G1 front's dichotomy cross-note)
+## Assessment (the dichotomy cross-note)
 
 Tier 0 as labeled. This lead and
 [[research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/_index|corridor_family_dimension]]

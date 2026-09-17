@@ -14,7 +14,7 @@ and since -ln(1-eps) < eps/(1-eps) it SUFFICES that g > eps/(1-eps).
 This driver computes g with stdlib decimal at 120 digits (cross-checked
 at 150 digits), compares against eps/(1-eps), and requires the ratio
 g/threshold to sit in the countersign's stated bracket (~1.681). The
-steward harness's only negative control acts on the hit side; this leg
+verifier harness's only negative control acts on the hit side; this leg
 covers the avoid side. Discriminating control: --control eps73 replaces
 eps by 2^-73, for which the test must FAIL (exit 1) -- g is about
 0.84 * 2^-73, so a certificate one bit stronger is false.

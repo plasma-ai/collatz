@@ -198,17 +198,18 @@ python3 \
   collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py
 ```
 
-The source theorems remain imported facts; a fresh-context steward must
-audit the transcription and every hypothesis before this row is consumed
-outside its authoring chain.
+The source theorems remain imported facts; an independent fresh-context
+reviewer must audit the transcription and every hypothesis before this row
+is consumed outside its authoring chain.
 
 ## Current standing
 
 Proved as repaired, tier 0 — the card above is the repaired card; the
 refuted verdict attaches to the pre-repair card only.  The pooled
-dependency-ordered docket pass of record (freeze pin 837cce4d)
-adjudicated the pinned card refuted-as-stated, graded and accepted by
-the commissioning front, on exactly one defect, quoted: "On PDF page 2,
+dependency-ordered verification pass of record (freeze pin 837cce4d)
+adjudicated the pinned card refuted-as-stated, graded and accepted in
+the commissioning chain, not by the author, on exactly one defect,
+quoted: "On PDF page 2,
 equation (1.3) literally quantifies nonempty I ⊆ {1,…,r}, whereas ESS
 and L611 require I ⊆ {1,…,n}.  This is an evident source typo, not a
 counterexample to ESS, but silently repairing it makes the card's
@@ -223,14 +224,13 @@ harness is adopted under `evidence/verify/` (structurally disjoint:
 prime-factor synthesis and a balanced product tree, fraction-free rank
 elimination, closed-form anchor generation; three named failing inputs).
 The named gate is now PASSED: the pooled post-repair re-verification
-(the regrade-wave docket, isolated blind pass at its recorded pin)
+(an isolated blind pass at its recorded pin)
 adjudicated this repaired row REFUTATION-FAILED whole — the carrier-seam
 disclosure matches the authenticated sources, the ESS and
 Evertse–Győry transcriptions and specialization survived, all
 reproducibility notes reran as stated, and no load-bearing dependency
-was found. The row is asserted tier 1 by the commissioning front —
-never by the author's seat — with the root countersign flagged on the
-radio.  Statement-fidelity pass run: every quantifier,
+was found. The row is asserted tier 1 on that re-verification —
+never by the author.  Statement-fidelity pass run: every quantifier,
 hypothesis, and constant in the repaired statement traced to its
 source-transcription or evidence line; no orphan claims.
 
@@ -242,8 +242,8 @@ in this corpus.
 
 - [x] Primary ESS transcription, carrier reconciliation, held sources,
   specialization constants, and runnable seam checks assembled.
-- [x] Statement repair per the pooled docket verdict (owner's pen): the
-  carrier's eq (1.3) index-set seam disclosed in place of the false
+- [x] Statement repair per the pooled verification verdict (by the owner):
+  the carrier's eq (1.3) index-set seam disclosed in place of the false
   "no discrepancy remains" note; the pass's keeper harness adopted
   under evidence/verify/.
 - [ ] The pooled post-repair re-verification of the repaired row (the

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T12:56:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence
@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/pd_block_chain.py|pd_block_chain.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify/_index|verify/]]: Steward-filed, UNGRADED verdict: refuted-as-stated — clause (D)'s
+[[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/evidence/verify/_index|verify/]]: Verifier-filed, UNGRADED verdict: refuted-as-stated — clause (D)'s
 advertised tight tuple is impossible under its own Q_t > 0 terrain, and
 the four advertised pd-chain mutation-control tallies are printed but
 never asserted. The seed-447 cascade attack was WITHDRAWN. The last-pd

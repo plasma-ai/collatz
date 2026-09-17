@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T09:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence
@@ -27,8 +27,6 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/block_law_dichotomy.py|block_law_dichotomy.py]]: ...
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/block_law_results.json|block_law_results.json]]: ...
-
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/corner_tc_countermodel.json|corner_tc_countermodel.json]]: ...
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/corner_tc_countermodel.py|corner_tc_countermodel.py]]: ...
@@ -38,8 +36,6 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/excursion_bridge.py|excursion_bridge.py]]: ...
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/excursion_bridge_control.json|excursion_bridge_control.json]]: ...
-
-[[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/excursion_bridge_results.json|excursion_bridge_results.json]]: ...
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tail_cap_discrepancy_reduction/evidence/resolve_check.json|resolve_check.json]]: ...
 
@@ -70,9 +66,9 @@ re-run before trusting):
 | `tc_witness_check.py` | `python3 tc_witness_check.py` | `CONVERGE_TC_WITNESS_CHECK_OK` | 0 |
 | `strip_upper_edge.py` | `python3 strip_upper_edge.py` | `CONVERGE_STRIP_EDGE_OK` | 0 |
 | `delta_dynamics.py` | `python3 delta_dynamics.py` | `CONVERGE_DELTA_DYNAMICS_OK` | 0 |
-| `block_law_dichotomy.py` | `python3 block_law_dichotomy.py --output block_law_results.json` | `RESULT: PASS (39/39 checks)` | 0 |
+| `block_law_dichotomy.py` | `python3 block_law_dichotomy.py --output output/block_law_results.json` | `RESULT: PASS (39/39 checks)` | 0 |
 | planted control | `python3 block_law_dichotomy.py --control cap --output block_law_control.json` | `RESULT: FAIL (34/38 checks)` | 1 |
-| `excursion_bridge.py` | `python3 excursion_bridge.py --output excursion_bridge_results.json` | `RESULT: PASS (45/45 checks)` | 0 |
+| `excursion_bridge.py` | `python3 excursion_bridge.py --output output/excursion_bridge_results.json` | `RESULT: PASS (45/45 checks)` | 0 |
 | planted control | `python3 excursion_bridge.py --control sign --output excursion_bridge_control.json` | `RESULT: FAIL (42/45 checks)` | 1 |
 | `band_strip_count.py` | `python3 band_strip_count.py --output band_strip_count.json` | `RESULT: PASS (23/23 checks)` | 0 |
 | planted control | `python3 band_strip_count.py --control shift --output /tmp/bs_control.json` | `RESULT: FAIL (21/23 checks)` | 1 |
@@ -89,7 +85,7 @@ fails all 2,805 identity rows; the corner `--control order` (swaps the
 `G` and `R` phases of `W*`) fails exactly the carry-band and
 terminal-breach rows — the phase order is load-bearing; the resolve
 `--control sign` (flips the tail law) fails exactly the tail-law row.
-The `CONVERGE_` terminal-line prefixes on the first-filing drivers
-record their authoring seat (the 133.3 engine-naming precedent); the
+The `CONVERGE_` terminal-line prefixes on the first-filing drivers are
+those drivers' own naming and identify the leg, nothing more; the
 adjudication drivers print `RESULT:` lines and record their JSON
 `--output` beside themselves.

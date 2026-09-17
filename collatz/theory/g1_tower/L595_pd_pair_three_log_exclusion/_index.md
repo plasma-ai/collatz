@@ -155,7 +155,7 @@ The statement records its rung honestly; nothing here promotes.
 Linear forms in logarithms applied to 3x+1 structures are classical on
 the cycle side (Steiner; Simons–de Weger). Whether the divergent-side
 pd/witness application appears in print is UNCHECKED — the primary-source
-pass has not run; it rides the scout's docket beside the import row's
+pass has not run; it is pending beside the import row's
 transcription task. Until it lands, this card asserts nothing about
 priority, in any wording.
 
@@ -174,9 +174,9 @@ priority, in any wording.
   asserts nothing about priority until it lands).
 - [ ] The named residue toward the rank-1 door's bar: single-sided low
   returns, pair-max localization, levels → increments (the source route's
-  docket).
+  open items).
 
 **Next:**
 
 1. The pooled dependency-ordered verify pass over the consumed spine rows.
-2. The scout's primary-source pass on the divergent-side application.
+2. The primary-source literature pass on the divergent-side application.

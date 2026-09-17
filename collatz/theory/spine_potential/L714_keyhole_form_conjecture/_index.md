@@ -359,9 +359,9 @@ not posed.
    the L693/L694 pairings
    ([[theory/spine_potential/L693_bare_spine_fiber_enumeration/_index|L693]],
    [[theory/spine_potential/L694_bare_spine_composition/_index|L694]]) are gated
-   on the pooled keyhole estate pass; the terminal declaration owes its
-   own non-author whole-statement fidelity. Only the recorded audit acts
-   close this.
+   on the pooled verification of the keyhole package; the terminal
+   declaration owes its own non-author whole-statement fidelity. Only the
+   recorded audit acts close this.
 4. **Ladder existence at candidate standing.** Clause (a) is a tier-0
    candidate; until it lands at kernel strength, non-vacuity of the outer
    quantifier is author-recorded only. Deeper: (S) along the convergents
@@ -424,11 +424,11 @@ are the post-pose fight, outside the bridge.
 - [ ] Spread-ladder existence at kernel strength: an irrational-rotation
   density import plus a finite interleave lemma, neither in the tree.
 - [ ] The warrant acts: the L601 non-author re-audit, the L684-L689
-  fidelity countersign class, the terminal declaration's own
+  fidelity audit class, the terminal declaration's own
   whole-statement fidelity audit.
 - [ ] The conjuncts themselves -- (G0-K), (G1-K), (G2P-K) -- refuted or
   proved in keyhole coordinates, each spending the `+1` at a named
-  carrier; outside the bridge, on the owning fronts' boards
+  carrier; outside the bridge, on the owning claims' own pages
   ([[theory/spine_potential/L526_no_nontrivial_t_cycles/_index|L526]],
   [[theory/spine_potential/L527_g1_tower_kill/_index|L527]],
   [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]).
@@ -437,7 +437,7 @@ are the post-pose fight, outside the bridge.
 
 1. Refute the `NatKR` rendering adversarially at the
    [[theory/spine_potential/L692_two_rung_decoder/derivation/_index|keyhole_shell_rendering]]
-   docket -- the Proposition, the spread construction, the renderings --
+   derivation -- the Proposition, the spread construction, the renderings --
    before any kernel send.
 2. Shape and prove the `NatKR` kernel pair and the glue target against
    this row, the spread ladder a hypothesis-carrying parameter, never

@@ -7,12 +7,14 @@ desc: |
   independent four-leg adversarial audit. The LTE-only
   reconstruction and the literal (-1)^v twist are refuted exactly.
   The fixed-weight lemma and weight-divergence factorization isolate
-  the exact repair fork. main.py reproduces all five recorded
-  verdicts in a temp copy.
+  the exact repair fork. main.py regenerates all five verdicts in a
+  temp copy and checks each against its expected fields; the retained
+  records are prefix_dp_verdict.json, q1_verdict.json and
+  global_verdict.json.
 tags: []
 sources: []
 created: 2026-07-31T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence
@@ -31,13 +33,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/global_verdict.json|global_verdict.json]]: ...
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/lemma_verdict.json|lemma_verdict.json]]: ...
-
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/lte_match_table.txt|lte_match_table.txt]]: ...
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/lte_probe.py|lte_probe.py]]: ...
-
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/lte_verdict.json|lte_verdict.json]]: ...
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/main.py|main.py]]: ...
 
@@ -57,13 +55,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/twist_probe.py|twist_probe.py]]: ...
 
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/twist_verdict.json|twist_verdict.json]]: ...
-
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/weight_divergence_factorisation.txt|weight_divergence_factorisation.txt]]: ...
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/weight_factorization.py|weight_factorization.py]]: ...
-
-[[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/weight_factorization_verdict.json|weight_factorization_verdict.json]]: ...
 
 ***
 

@@ -1,8 +1,8 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify
 desc: |
-  The independent blind-steward refutation harness for the
-  supply-persistence docket (this card whole, and clauses 1-4 of
+  The independent blind-verifier refutation harness for the
+  supply-persistence commission (this card whole, and clauses 1-4 of
   zero_read_depth_persistence), preserved runnable: four exit-bound
   legs recompute the lowest-endpoint pinch and its sharp witnesses,
   the 1968-head tape family and depth rows, the 100/92/83
@@ -36,11 +36,11 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 The verifier's own exact-arithmetic attack harness, written blind from the
-docket statements by an isolated fresh-context steward charged to refute
-them, preserved runnable.  Every decision uses Python integers, exact
-modular arithmetic, or an integer comparison; factorizations are certified
-by prime tests and multiply-back; no float decides a sign, sheet, read,
-count, orbit, or verdict.
+commissioned statements by an isolated fresh-context verifier charged to refute
+them, preserved runnable.  Every decision uses Python integers, exact modular
+arithmetic, or an integer comparison; factorizations are certified by prime
+tests and multiply-back; no float decides a sign, sheet, read, count, orbit, or
+verdict.
 
 Legs (run by `run_all.py`, which prints PASS/FAIL per leg, regenerates a
 `last_results.json` snapshot beside itself, and exits zero only when all
@@ -60,7 +60,7 @@ four pass):
   2-power-residue scope reading, the zero-word case, and the live ledger
   rows (L260, L261, L568, L582) at their stated standings.  Carries one
   mechanical self-containment repair at adoption (the ledger is read from
-  the repository working tree instead of a campaign branch ref); the
+  the repository working tree instead of a named branch reference); the
   checks themselves are byte-identical to the origin legs.
 
 Run (`run_all.py` imports `sympy`, which is not in the repository's dependency

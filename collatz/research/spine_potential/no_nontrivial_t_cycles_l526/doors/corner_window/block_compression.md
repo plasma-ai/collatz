@@ -74,7 +74,7 @@ each cell contains exactly one, so an interval containing none has length
 language point in the band, hence every occupied cell. \(\square\)
 
 **Corner constants** (Decimal, precisions 200 and 400 agreeing to 21 digits;
-independently reproduced at 160/320 by the 2.11 REVIEW engine):
+independently reproduced at 160/320 by a second author-side engine):
 \(\log_2T=73.2504184291943385161\); band top \((X^*+1)/T=1.53391691602650261472\);
 \(4\delta=2^{-71.250418429194338516}\);
 \(N_{\rm cells}=(X^*-t_0)/4=1499639363615231875015=2^{70.3451055927698571468}\).
@@ -136,8 +136,9 @@ interval** \(I=[1995/601,\,633/115]=[3.319467\ldots,\,5.504347\ldots]\).
 \(f_i\) is increasing, so \(\min V,\max V\) are the extreme branches' fixed
 points, giving \(I\). The four images of \(I\) cover \(I\) with no gap —
 overlap margins 0.223894, 0.152333, 0.316101, verified in **exact rational
-arithmetic** by the 2.11 REVIEW engine (the fixed points and image endpoints
-are exact fractions). So \(I\) is invariant, hence \(V=I\). \(\square\)
+arithmetic** by a second author-side engine (the fixed points and image
+endpoints are exact fractions). So \(I\) is invariant, hence \(V=I\).
+\(\square\)
 
 **Corollary (the occupancy figure) — REFUTED-AS-STATED; the occupancy
 conclusion is OPEN pending a finite-net lemma.** The original display
@@ -199,11 +200,11 @@ words displace the minimum). No held predicate prunes the family.
 A mode-5b leaf closes on a depth-\(n\) parity cylinder, which by L118(A) is one
 class mod \(2^n\) — the design text carries one cylinder per node, so a
 cylinder closure kills one shared-prefix class at a time (the per-class
-reading; recorded as the textual one at 2.11 RESOLVE). A class word's prefix
-must obey \(B_i\le H_0\le(X^*+1)/T\) at every depth (an inequality of the
-same shape as L619's, cited as definitional context — the page consumes no
-L619 clause as a premise). **DEMOTED from a floor to a measurement:** the
-budget condition is *necessary* for a class word, so
+reading; recorded as the textual one in the resolution pass). A class
+word's prefix must obey \(B_i\le H_0\le(X^*+1)/T\) at every depth (an
+inequality of the same shape as L619's, cited as definitional context —
+the page consumes no L619 clause as a premise). **DEMOTED from a floor to
+a measurement:** the budget condition is *necessary* for a class word, so
 \(P(n)=\#\{\)length-\(n\) words with \(B_n\le(X^*+1)/T\}\) counts the
 budget-surviving cylinders, and reading it as "leaves needed \(\ge P(n)\)"
 reverses a necessary condition into a lower bound — that reversal is

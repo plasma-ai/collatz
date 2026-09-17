@@ -1,7 +1,7 @@
 ---
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/report
 title: Second-cycle verification report
-desc: Second-independent-cycle adversarial verify-steward report for the frozen BARRIER and STEPCL docket, with contract-complete candidate verdicts on both lots.
+desc: Second-independent-cycle adversarial verification report for the frozen BARRIER and STEPCL commission, with contract-complete candidate verdicts on both.
 tags: []
 sources: []
 created: 2026-07-31T16:35:40Z
@@ -12,8 +12,8 @@ updated: 2026-09-05T00:54:50Z
 
 ## Header block
 
-- **Verify vehicle:** the independent verification node, an isolated
-  second-cycle verify steward and not an author or consumer of the package.
+- **Verify vehicle:** the independent fresh-context verifier, isolated for a
+  second cycle and not an author or consumer of the package.
 - **Frozen subject:** the author branch at freeze, commit
   `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
 - **Lot A claim page:**
@@ -63,8 +63,8 @@ updated: 2026-09-05T00:54:50Z
   `math/g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index.md`.
   The sibling route was read only to determine whether it, rather than the
   frozen STEPCL tree, carried the docketed strengthened transport lemma.
-- **First-cycle record read, not evidence:** the first-cycle verification
-  node's report at commit `2d729e2a` was read solely to exclude its STEPCL
+- **First-cycle record read, not evidence:** the first-cycle verifier's
+  report at commit `2d729e2a` was read solely to exclude its STEPCL
   algorithms from the independent route.
   Those algorithms are recorded in the separation assessment below.
 
@@ -74,9 +74,9 @@ updated: 2026-09-05T00:54:50Z
 
 ## Independence
 
-- **Committed-clean/no-merge boundary.** PREPARE printed a committed-clean
-  worktree, absent `MERGE_HEAD`, and no merge commit between the author
-  branch and `HEAD`. The Lot B boundary recheck again printed
+- **Committed-clean/no-merge boundary.** The initial check printed a
+  committed-clean worktree, absent `MERGE_HEAD`, and no merge commit between
+  the author branch and `HEAD`. The Lot B boundary recheck again printed
   `MERGE_HEAD absent` and no merge commit. Only the verifier's own
   assessment material changed; no corpus path was edited.
 - **Merge-base and the pre-adjudicated outward merge.** The original isolation
@@ -86,10 +86,11 @@ updated: 2026-09-05T00:54:50Z
   `c064fd443687931d1646484f950c58c7d221922e`, and merge-base
   `4c69f8d4f45e328317ef40b72778a0330c900804`. The cause is exactly the standing
   pre-adjudicated outward-integration case recorded at the first pass: the
-  parent contains merge `5f2b16df` of this node through commit `4c69f8d4` and
-  no parent byte entered the worktree. After Lot A's own commit, neither tip is
-  an ancestor of the other and the commits past the author branch are exactly
-  this node's Lot A commit `c58c8283`; the literal base remains `4c69f8d4`.
+  parent contains merge `5f2b16df` of the verifier's branch through commit
+  `4c69f8d4` and no parent byte entered the worktree. After Lot A's own
+  commit, neither tip is an ancestor of the other and the commits past the
+  author branch are exactly the verifier's Lot A commit `c58c8283`; the
+  literal base remains `4c69f8d4`.
 - **Pin resolution.** `git cat-file -t
   481aa091a36a0ab7c77f9bca3de595b024b3ff88` printed `commit`.
 - **Archive read.** `git archive` at that pin produced the L315 context card
@@ -288,7 +289,7 @@ not cite STEPCL, so no batch-internal dependency exists.
 ## Lot A — disjoint reproduction leg
 
 The preserved harness legs are adopted at
-`math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/`
+`collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/`
 under `cycle2_`-prefixed names.
 
 The author's ray route selects `ε_i` by directly advancing `F^k` from the next
@@ -302,11 +303,11 @@ or a per-modulus control choice cannot occur in this primitive; conversely, a
 scaling/coefficient error would not be shared by the author's direct `F^k`
 simulation. This is structural, not merely code-level, disjointness.
 
-Rerun, in the local stdlib-only Python 3.13.12 venv, with exact integers and no
-floats:
+Rerun from the repository root, with stdlib-only Python 3.13.12, exact
+integers and no floats:
 
 ```sh
-python3 math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/cycle2_lot_a_scaling.py \
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_scaling.py \
   --steps 4096 --max-k 32
 ```
 
@@ -319,7 +320,7 @@ The decisive artifact leg is rerun after extracting the pin to a scratch
 root:
 
 ```sh
-python3 math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/evidence/verify/cycle2_lot_a_docket_presence.py \
+python3 collatz/research/spine_potential/reaching_one_iff_kills_l315/leads/barrier_unification/evidence/verify/cycle2_lot_a_docket_presence.py \
   --artifact-root <extracted-481aa091>
 ```
 
@@ -559,7 +560,7 @@ share no files, so there is no batch-internal dependency or cycle.
 ## Lot B — disjoint reproduction leg
 
 The preserved harness legs are adopted at
-`math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/verify/`
+`collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/`
 under `cycle2_`-prefixed names.
 
 The author obtains q by cycling powers until 3 enters `<2>`, walks a fixed
@@ -577,12 +578,12 @@ trial-division bug.
 Rerun with stdlib-only Python 3.13.12 and exact integers, no floats:
 
 ```sh
-python3 -B math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_cyclic_q.py
+python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_cyclic_q.py
 
-python3 -B math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_docket_presence.py \
+python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_docket_presence.py \
   --artifact-root <extracted-481aa091>
 
-python3 -B math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_prune_mutation.py \
+python3 -B collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/evidence/verify/cycle2_lot_b_prune_mutation.py \
   --artifact-root <extracted-481aa091> \
   --scratch-dir <scratch>
 ```
@@ -619,8 +620,6 @@ makes the seven-row mutant nonzero.
   the reproduction-scope and evidence-gating defects supply two further fatal
   filed-part errors. The universal mathematical conductor/fan/BETA core itself
   survived.
-- **Verdict delivery:** parent inbox UUID `4023E2FB`; root countersigner copy
-  UUID `B3EBE1AA`, both priority 6 with this report and harness paths named.
 
 ## Attacks that failed
 

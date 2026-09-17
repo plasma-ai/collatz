@@ -2,7 +2,7 @@
 name: theory/g2_divergence/L566_carry_four_gap_reduction
 desc: |
   L566 (conditional CARRY branch template -- refuted as stated by
-  the pool2 pooled verification, re-scoped in place): for a
+  pooled fresh-context verification, re-scoped in place): for a
   CARRY-face orbit with carrier depth d_i = v_2(x_i + 1), IF a
   proved SAT package kills every bounded-depth alternative and a
   proved DEEP inventory/weld plus a consumer-strength windowed
@@ -78,14 +78,14 @@ universal design law]].
 
 **Standing (refuted as stated; re-scoped in place).** Recorded by its author;
 tier 0. The row's original statement was **refuted as stated** by independent
-pooled fresh-context verification charged to refute it -- the pool2 steward,
-whose report is committed at this claim's
-`evidence/verify/report.md` (lot 2), with its
+pooled fresh-context verification charged to refute it, whose report of
+record is committed at this claim's
+`evidence/verify/report.md`, with its
 runnable harness beside it at
 `evidence/verify/harness/`. The statement now
 carried is the re-scoped warranted clause set: the conditional two-branch
 sufficiency template. The original statement is superseded -- retained in git
-and quoted whole in the report's lot-2 restatement -- and, per the L416--L419
+and quoted whole in the report's restatement -- and, per the L416--L419
 precedent, a superseded statement stays citable, never relied on. What
 survives, warranted: the depth dichotomy (every integer-valued depth sequence
 is bounded or unbounded -- classical logic, supplying only the SAT/DEEP case
@@ -93,7 +93,7 @@ split, not L396's F1/F2 structure); the scalar displays (for every a >= 2,
 3/(5a^3) < 1/(a + 1), the inequality reversing at a = 1; 0 < log2 3 - 3/2
 because 3^2 > 2^3; and the exact rational enclosure 1.5849625 <= log2 3 <
 1.5849626 reproducing the displayed seven-place truncation 0.0849625...); the
-rider obstruction, independently re-derived by pool2 (for k >= 1, 3^{2k} is
+rider obstruction, re-derived by the independent audit (for k >= 1, 3^{2k} is
 never of the form |2^A - 3^K| for nonnegative A, K -- mod 3 kills every case
 with K >= 1 or A = 0, and for K = 0 < A the residue 2^A - 1 == 7 mod 8 at
 A >= 3 against 3^{2k} == 1 mod 8, with A = 1, 2 giving 1, 3 < 9 -- and <8> has
@@ -104,7 +104,8 @@ proves a bridge is NEEDED; it does not supply one. No branch theorem, four-gap
 exhaustiveness, "all other methods closed", or necessity/design-law sentence
 survives.
 
-**Defect record (pool2, lot 2).** The exact defects of the superseded
+**Defect record (from the pooled verification report).** The exact defects of
+the superseded
 statement, each with the audit's finding:
 
 | Defect | Audit finding |
@@ -131,7 +132,7 @@ on by the re-scoped statement.
 
 ## Roadmap
 
-- [x] Refuted as stated by the pool2 pooled verification (lot 2) and
+- [x] Refuted as stated by pooled fresh-context verification and
   re-scoped in place onto the warranted conditional clause set; the defect
   record above carries the exact findings.
 - [x] The surviving arithmetic stands with proof on this page (depth

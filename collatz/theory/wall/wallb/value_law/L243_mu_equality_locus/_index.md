@@ -191,14 +191,14 @@ witness, every pinned equality count, beater census, and
 winning-letter set, the underbid-without-winning exhibit, the
 periodicity agreements, the (5, +1) cycle face with its block law,
 and the general-q dichotomy -- all in exact integer arithmetic.
-Tier 1: survived the steward verification pass charged to refute it,
+Tier 1: survived the independent verification pass charged to refute it,
 its promotion recorded with the verdicts and folds executed.
 
 ## Roadmap
 
 - [x] Proved: LS, LS-REC (with the R = 1 boundary witness), EQ-CHAR,
   and the (5, +1) period-2 block law, all on [_proof.md](_proof.md).
-- [x] Tier 1: survived the wall steward's adversarial adjudication
+- [x] Tier 1: survived the independent adversarial adjudication
   (NOT REFUTED), with second-route legs A/B/C committed runnable
   under `evidence/verify/` and the three menu concerns
   dispositioned.

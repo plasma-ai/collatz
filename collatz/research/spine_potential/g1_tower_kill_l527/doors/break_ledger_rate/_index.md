@@ -224,7 +224,7 @@ content is exactly the separate provability of (i) from arithmetic and
 
 | Ψ | (i) | (ii) on `C_res` | Verdict and warrant |
 |---|---|---|---|
-| `Θ_w(K) = (2^K+1)/H*_w(p_w(K))` — the collision mechanism | proved (the firing inequality `2^K + 2 ≤ M·H*_w(p_w(K)) + 1`, `positional_height_complexity_fence`) | **FALSE** | THEOREM N: `sup_K Θ_w ≤ 2^{64}+1` on an explicit positive-entropy member (`collision_firing_boundary`), memberwise, K-range closed at every `K ≥ 65` by T1/T2 and finitely below; the root's reach bounds price it numerically (rate ceiling `γ·2^h ≤ log₂(9/4) < 2` so `K_0 ≥ 3` always; firing window `(log₂(M·h_1 − 1), K_0(γ,h))`, so reach is `M < 2^{K_0}+1`) |
+| `Θ_w(K) = (2^K+1)/H*_w(p_w(K))` — the collision mechanism | proved (the firing inequality `2^K + 2 ≤ M·H*_w(p_w(K)) + 1`, `positional_height_complexity_fence`) | **FALSE** | THEOREM N: `sup_K Θ_w ≤ 2^{64}+1` on an explicit positive-entropy member (`collision_firing_boundary`), memberwise, K-range closed at every `K ≥ 65` by T1/T2 and finitely below; the reach bounds filed on `collision_firing_boundary` price it numerically (rate ceiling `γ·2^h ≤ log₂(9/4) < 2` so `K_0 ≥ 3` always; firing window `(log₂(M·h_1 − 1), K_0(γ,h))`, so reach is `M < 2^{K_0}+1`) |
 | `Ψ_desc(w,N) = 2^{K(w↾N) − a·log₂N − a} − 1` — description length | proved (the coding inequality `K(σ) ≤ log₂(R_N(σ)+1) + a·log₂N + a`; the additive constant is load-bearing — the constant-free display fails at `(N, R_N) = (1, 0)`, where its right side is zero while prefix-free universality forces `K(0) ≥ 1`; for `N ≥ 2` the constant absorbs into `a·log₂N`) | **FALSE** | the descriptive-axis wall (W3): L614's saturation word is a computable member of `C_res`, and computable words have `K(w↾N) = O(log N)` |
 | `Ψ_lock(w,r) = (2^{⌈Q_r/5⌉} − 1)/H_w(r)` — the LOCK in the clearance currency | proved (below) | **not new** | Observation Z (below): unbounded only where the mantissa bank stays bounded — an inventory of which L579 excludes only the consecutive bounded-gap face on divergent orbits |
 | the per-fiber 2-adic irrationality measure ([[research/spine_potential/g1_tower_kill_l527/routes/measure_extraction_endgame/_index|measure_extraction_endgame]], reach widened by [[research/spine_potential/g1_tower_kill_l527/routes/qlane_fold_program/_index|qlane_fold_program]]) | proved-candidate on covered fibers, height-arrival PASSED (a tail-consuming instrument; certificates of height `2^{0.9796K} < 2^K`) | **fails by GRAMMAR-ARRIVAL** | the instrument requires exact-ladder words, and generic residual-cell members never arrive; a landed measure yields the per-fiber zero-run modulus `≤ (μ − 1)N + log₂(1/C)` — the lift-bit tail killed on the covered fibers; the integer-slice weakening `μ_Z` (denominators `A₁ = 1`) is all TIF* needs |
@@ -567,7 +567,7 @@ The census establishes **nothing** about a divergent orbit, about H1, or
 about L527. It can falsify unconditional identities and price candidate
 state variables — which is exactly and only how it is used above.
 
-Runnable checks (beside the 3.4 scripts in `evidence/`): the
+Runnable checks (beside the earlier scripts in `evidence/`): the
 independent re-implementations `evidence/indep_census.py` (structural
 counts, the face table over all exits),
 `evidence/indep_census_blockexits.py` (the face table restricted to
@@ -882,7 +882,7 @@ exactly. Ledger so far:
 
 The moving-threshold bridge-height law
 ([[research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height]],
-this front's custody) composed at the exit. **Split by rung — do not merge
+this program's custody) composed at the exit. **Split by rung — do not merge
 these.**
 
 1. *Proved statement (tier 0, import-free).* At an eligible pd-projected
@@ -997,8 +997,8 @@ error, `c = 5 − 3·L3`, `c_6 = 5 − 3·log2(19/6)`.
   `ΣQ ≥ (5 − 2log₂3)Σd` needs the strictly stronger growing-margin face
   (`… − W` for every fixed `W`), which no corpus row supplies — on the
   named face the additive `−3d_1 + 3` is part of the claim. Partial
-  credit under bar clause 2; opens nothing. (Taken from the root's
-  staged derivation and adversarially re-walked on this front.)
+  credit under bar clause 2; opens nothing. (Taken over from a staged
+  derivation and adversarially re-walked here.)
 - **H2-overlap, run and stated:** every display above survives weakening
   H1's TENDING hypothesis (divergence only, or H1 only through positive
   clearance) — by bar clause 2 they open nothing; they are the price
@@ -2024,7 +2024,7 @@ are at best linear in the heights of `H` and `K₀`; but `log₂H_i` grows
 linearly in `t_i` along a divergent orbit, and the demand to be
 contradicted, `h_i + L_{i+1} ≤ log₂(y_{t_{i+1}}+1)`, is also linear in
 `t` — the bound sits at or above the demand at every scale: **vacuous**.
-This is the 3.12 pre-kill's structural miss ("seed-window smallness
+This is the earlier pre-kill's structural miss ("seed-window smallness
 vacuous, late-window misses by `C·log d`") reappearing one step past
 the currency change. The clearance-currency restatement does not pay
 the linear-forms wall; it relocates the horn. Free-zone verdict: the
@@ -2086,7 +2086,7 @@ resource bound.
 > `y_{t_i} ≥ 2^{L_i} − 1` against the growth law), (ii) a Diophantine
 > input (an effective irrationality measure — L328's role in the depth
 > law), or (iii) a counting statement over a family rather than along
-> one orbit. Applied retrospectively, this test pre-kills the 3.17
+> one orbit. Applied retrospectively, this test pre-kills a later pass's
 > leg-4 hope before construction. It stands beside the anchor
 > free-zone gate, not in place of it.
 

@@ -33,7 +33,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Five engines beside the MCLD program page: the main exact battery, two
-CONVERGE measurement legs, the phase-distribution measurement, and the
-RESOLVE composition-forcing check. All run on stdlib exact arithmetic
+measurement legs, the phase-distribution measurement, and the
+composition-forcing check. All run on stdlib exact arithmetic
 with exit 0 as the pass criterion; floats appear only in display
 columns and the explicitly heuristic yield curve.

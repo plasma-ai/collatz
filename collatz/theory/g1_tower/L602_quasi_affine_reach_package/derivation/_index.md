@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T12:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L602_quasi_affine_reach_package/derivation
@@ -34,7 +34,7 @@ collapse/family battery at two 2-adic precisions; the exact VW
 threshold chart; Lemmas A-C and Theorem R at every anchor of 407
 schedules; R.1's negative direction via the exact carry recursion;
 the no-cancellation sweep; the independent census with lex-tie
-closure and doubling probe; and the fourth-seat K=4 brute-force
+closure and doubling probe; and the fourth independent K=4 brute-force
 audit. main.py aggregates and asserts every all-green closing line
 (exit 0 = green).
 
@@ -250,24 +250,24 @@ of chain link 4, not a payment.
 - The negative face is syntactic: outside the class the named moves fail; no
   claim is made that no theta or Mahler representation exists.
 - The `ell`-minimality caveat binds every FAIL verdict.
-- Items 2, 3, 5, 6, 7 are CONVERGE-authored single-seat work and carry the
+- Items 2, 3, 5, 6, 7 are single-author work and carry the
   same candidate-proof rung; independent audit is owed.
 - Lemma B's lexicographic tie branch and Lemma C's exact value were
-  additionally exercised at RESOLVE by a second, independent implementation
+  additionally exercised by a second, independent implementation
   on every lex-tie schedule of the census (380 schedules including non-unit
   intercepts, 14,391 anchors, complete quadratic-envelope brute-force
   horizons): 0 mismatches; Lemma B's condition (ii) binds on 181 of them.
   L577(A) was re-verified against all-times records on a fourth independent
   tape implementation.
-- A fourth-seat adversarial audit re-implemented Lemmas A-C, Theorem R, and
-  the no-cancellation aggregation independently on fresh K=4 ground (260
+- A fourth independent adversarial audit re-implemented Lemmas A-C, Theorem R,
+  and the no-cancellation aggregation independently on fresh K=4 ground (260
   schedules, 145,600 anchors, complete brute-force pd/clearance with exact
   quadratic-envelope horizons): 0 mismatches, 0 vanishing orbits with ell
   running to 8; Lemma B's condition (ii) binds on 53 of them
   (evidence/audit_k4_reach.py).
 - What survives of the presentation caveat: cancellation cannot lower `ell` for
   a given presentation, so only the choice of a coarser (minimal-period)
-  presentation can -- a finite decidable question, flagged as spawn material.
+  presentation can -- a finite decidable question, flagged for a separate claim.
 
 ## Re-run
 

@@ -15,23 +15,26 @@ updated: 2026-09-09T06:16:54Z
 Retained lot 5 of the six-lot frozen-docket verification report. The
 original lot sections are reproduced below verbatim, including the original
 restatements, checklist, weakest steps, strongest attack, dependency check and
-verdict. Their scope remains the historical frozen subject. This page was
-filed as `pool5_report`.
+verdict. Their scope remains the historical frozen subject.
 
 **Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
 blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md`, the tracked
-runtime record of the independent verification node at that commit, removed
+runtime record of the independent verifier at that commit, removed
 with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
 (2026-09-04). The original contains 1,258 lines and is read from the
 repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
 Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/original_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
 The readable copy names the verifier, the author branch, the earlier
-verification node and the root branch by role where the original named them,
+verifier and the root branch by role where the original named them,
 drops the runtime-root prefix from the six harness commands, and omits the
 three SHA-256 values recorded in the Independence section; that verification
-home lists each difference from the original blob. Original lines 949–1094
-are appended below without any substitution or reflow.
+home lists each difference from the original. Original lines 949–1094 are
+appended below without reflow and with one substitution: the earlier
+four-lot verification's run name is written `four-lot` at its ten
+occurrences (preceded by "The" at the three where the name opened a
+sentence), and its commissioning grader is written `reviewer` where the
+original named a review seat.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these
@@ -48,7 +51,7 @@ references identify the original verifier estate. Current subject homes are
 provided for navigation; no original lot path or assessed subject is repointed.
 
 **Attribution, as the report records it.** The header identifies the reviewer
-only as the independent verification node, by branch name, and the subject as
+only as the independent verifier, by branch name, and the subject as
 the author branch at freeze, the subject pin below. Those are the historical
 identities retained here. This archival transcription supplies no new
 reviewer or grader, no new mathematical audit, and no tier assertion.
@@ -76,18 +79,18 @@ asserts no rerun and no tier move.
 
 This lot adjudicates the **adoption record**, not L571's mathematics.  The
 record says that the whole L571 statement frozen at
-`bfee10d38d829b5326df0e757213070aea9bde8d` survived the independent pool3
+`bfee10d38d829b5326df0e757213070aea9bde8d` survived the independent four-lot
 vehicle's first, dependency-ordered lot.  It attributes a full
 refutation-failed result to a three-leg harness: complete-period valuation
 census including the exact \(13/512\) anchor, word-first reverse construction
 with affine/label tests, and formal-polynomial Farkas cancellation with
 positive CRT slices.  It further says that this harness is structurally
-disjoint, that the commissioning review seat graded it, and that the warrant is
+disjoint, that the commissioning reviewer graded it, and that the warrant is
 limited to the statement's witnessed inventory without enlarging any reader,
 multiplier, density, or finite-window fence.
 
 The adopted card at the docket pin promotes the row prose/roadmap to tier 1,
-leaves the mathematical statement unchanged, and points to the pool3 report at
+leaves the mathematical statement unchanged, and points to the four-lot report at
 commit `50226448`.  Under the verifier charter, that adoption also owes a
 durable keeper leg in the claim's `evidence/verify/` home and an accurate
 description of which reproduction routes are structurally disjoint.
@@ -108,7 +111,7 @@ description of which reproduction routes are structurally disjoint.
 | Infinite-family uniformity from finite instances | Not triggered by the record; its verdict is expressly fenced to the quantified pinned statement. |
 | Consequence sentences as separate surfaces | **Triggered.**  The Tier-1 paragraph's consequence that a “structurally disjoint three-leg harness” warrants adoption is inaccurate as to Leg 1 and omits the required keeper-leg adoption. |
 | Sequence quantifier missing an inventory bound | Not triggered.  “Witnessed inventory” and the non-enlargement fence are explicit in both report and card. |
-| Reproducibility notes as claims | The three cited pool3 commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
+| Reproducibility notes as claims | The three cited four-lot commands were rerun verbatim from bytes matching commit `50226448` and reproduced every printed count.  The separate claim that the keeper evidence was adopted is false by tree enumeration. |
 | Verdict words abbreviated | Not triggered.  The pool report and card spell the underlying result in full. |
 | Certified-bracket cap artifact | Not applicable.  No enclosure routine is used. |
 | Harness leg with no failing input | The substantive reverse, census, and Farkas legs can fail and print named mutations.  The defect is instead that one census leg shares the author's primitive and none of the relied-on legs was graduated into L571's legal keeper home. |
@@ -132,7 +135,7 @@ prose, and roadmap state.  The adopted paragraph repeats the pool verdict's
 witnessed-inventory limitation and explicitly refuses to enlarge reader,
 multiplier, density, or finite-window scope.  This part survives.
 
-**2. Contract completeness of the underlying report.**  Pool3 Lot 1 has all
+**2. Contract completeness of the underlying report.**  The four-lot Lot 1 has all
 six required headings, all sixteen checklist modes, a vehicle/freeze header,
 four isolation results, empty subscriptions and UUID log, three weakest-step
 derivations, an exhibited attack, the live L167 dependency check, a full
@@ -144,10 +147,10 @@ survives.
 keeper legs to graduate to the claim's `evidence/verify/` home at adoption.
 The adopted L571 tree has only `_index.md`, `_proof.md`,
 `evidence/_index.md`, and `evidence/main.py`; no keeper leg or adopted report
-exists there.  In addition, pool3 `predicate_census.py` and author
+exists there.  In addition, four-lot `predicate_census.py` and author
 `five_family_census_ok` both ascend through a complete power-of-two period,
 build the same five sets from the same divisibility predicates, intersect
-them, and count their union.  Pool3 Leg 1 broadens the grid, but it is not a
+them, and count their union.  The four-lot Leg 1 broadens the grid, but it is not a
 different enumeration direction or algorithmic primitive.  The reverse-word
 and formal-Farkas legs remain genuinely disjoint, so this finding does not
 re-adjudicate the mathematics; it refutes the record's unqualified
@@ -167,16 +170,16 @@ git ls-tree -r --name-only \
   math/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
 ```
 
-printed nothing.  The three pool3 legs are relied on by the card but remain
+printed nothing.  The three four-lot legs are relied on by the card but remain
 only under a verifier seed path.  This violates the adoption duty in
 `wiki/nodes/verify.md`; a pointer to commit `50226448` is not the mandated
 claim-local keeper adoption.
 
 Second, source comparison refuted the report's portrayal of the author as
-using only predicted-class construction.  Both the author and pool3 Leg 1 use
+using only predicted-class construction.  Both the author and four-lot Leg 1 use
 `for x in range(period)`, the same CLIMB/DESC/JUMP/compound predicates,
 pairwise intersections, and exact union cardinality.  This is a shared bug
-class under the contract's definition.  Pool3 Legs 2 and 3 use different
+class under the contract's definition.  The four-lot Legs 2 and 3 use different
 primitives and remain valuable.
 
 The foreign harness itself is reproducible:
@@ -204,7 +207,7 @@ id=L571 area=wall status=proved tier=1
 ```
 
 Neither carries a stale marker.  L167 is the sole mathematical premise of the
-judged L571 proof and is checked in the pool3 report; L571 is the row whose
+judged L571 proof and is checked in the four-lot report; L571 is the row whose
 adoption record is under review, not an external premise.  L204, L249, and
 L560 occur only as refuted predecessor/comparison rows and supply nothing to
 this adoption.  Dependency check (e) therefore passes.  The fatal findings are

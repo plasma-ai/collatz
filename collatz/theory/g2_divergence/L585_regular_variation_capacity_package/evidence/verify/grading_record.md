@@ -68,7 +68,7 @@ python grading_contract_check.py \
 ```
 
 (`grading_contract_check.py` is adopted beside this record; run from this
-directory. The adjacent committed `component_report.md` is also the script's
+directory. The adjacent committed `report.md` is also the script's
 default report, so the explicit `--report` option may be omitted.) The
 script checks structure and verdict vocabulary only; mathematical
 correctness remains represented by the report's candidate verdicts and the

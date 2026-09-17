@@ -1,6 +1,6 @@
 """L247 verify leg B — structurally disjoint forward reproduction.
 
-Verify steward of the independent verification node; written fresh from
+The independent verifier's leg; written fresh from
 the frozen L247 statement at pin 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d
 (no author code consulted for this leg's machinery). Exact arithmetic:
 Python integers and fractions.Fraction only; no float on any verdict

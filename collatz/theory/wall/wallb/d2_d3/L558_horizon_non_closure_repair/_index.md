@@ -182,9 +182,9 @@ whatever standing the ledger row carries. It is orientation only here: it is
 absent from `depends_on`, and no sentence of this claim asserts its conclusion.
 
 **Standing and verification (dual; no tier motion).** Status remains `proved`,
-tier 0. The commissioning manager graded the contract-complete report of the
-isolated fresh-context verification vehicle against the whole displayed
-statement frozen at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. The
+tier 0. The commissioning grader graded the contract-complete report of the
+isolated fresh-context verifier against the whole displayed statement
+frozen at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. The
 verifier was charged to refute and returned **refutation-failed** after
 independently re-deriving the family formulas, extracting the JUMP_X1 fibers
 without presupposing the classes, and attacking each slope row with hostile

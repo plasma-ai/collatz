@@ -47,5 +47,5 @@ L298's committed census as data, and the toll rungs r_1..r_4 are
 pinned as exact integers.
 
 `verify/` preserves, verbatim and runnable, the adversarial legs of the
-wall steward adjudication of this claim (see the claim's standing and the
+independent adjudication of this claim (see the claim's standing and the
 verify card).

@@ -211,7 +211,7 @@ approximant).
    folded into the paragraph's attribution above. With the discharge the
    entry is route-shaped: the posed sub-problem is item 2's uniform
    cross-rung finiteness input; re-shelving under `routes/` belongs to the
-   owning front.
+   owning program.
 2. A uniform cross-rung argument consuming the structural data the probe
    validated (strictly-increasing integer anchors, exact per-rung
    rigidities, thinness `3/16` per block) — the named missing mathematics,

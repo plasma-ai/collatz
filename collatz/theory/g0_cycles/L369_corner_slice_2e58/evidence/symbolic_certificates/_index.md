@@ -44,7 +44,7 @@ return `ACCEPT COMPLETE`, exit 0, with residual occupancy zero. Their
 certificate counts are 161, 37027 and 122317 (14 DIP and 122303 BUDGET
 objects at h55); each includes a further 73 PINCH entries.
 
-[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index|The programme lead composes the extremal-member proof, exact finite coverage, measured compression and bounded extension proposal]].
+[[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index|The program lead composes the extremal-member proof, exact finite coverage, measured compression and bounded extension proposal]].
 The exclusion implication uses L369 proof sections 3--5; numerical checks
 re-execute the bounded scanner's retained constant derivation. The three
 products are author-recorded checks: all three slices lie inside L369's

@@ -18,7 +18,7 @@ updated: 2026-08-05T00:00:00Z
 # research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/verification_record
 
 An isolated fresh-context non-author verifier (the independent
-verification node for the corridor packages) audited this lead frozen at
+verifier for the corridor packages) audited this lead frozen at
 commit `009a3af42b189bd38eb6cf0a99a102c5c69b9313` in three lots (the lot
 numbers name the retained legs under `evidence/verify/`) and
 returned **refuted-as-stated** on all three — refutations of the

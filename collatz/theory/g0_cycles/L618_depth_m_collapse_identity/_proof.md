@@ -23,7 +23,7 @@ N2 closed form is also identity (4) inside L372's tier-1 proof dossier,
 checked exactly at \(j=2..13\) by its evidence). No novelty is claimed
 for those inputs. Clauses verified by the two preserved independent
 implementations — the author evidence (`evidence/main.py`) and the
-pool-3 verifier (`evidence/verify/`) — with a methodologically
+independent verifier (`evidence/verify/`) — with a methodologically
 distinct cross-check (exact rational elimination of the continuant
 from the \((\rho,D)\) pairs) riding the evidence.
 

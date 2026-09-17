@@ -4,14 +4,14 @@ desc: Independent verification harness for Theorem M21-X (the mixed 2+1 rung) --
 tags: []
 sources: []
 created: 2026-08-05T01:37:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/_index|..]]
 
-[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pool-4 lot-6 harness preserved for the M21-X mixed-rung door.
+[[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/README|README]]: Rerun instructions and leg inventory for the pooled verification's harness preserved for the M21-X mixed-rung door.
 
 [[research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/evidence/verify/corner_rescope/leg1_direct_necklace.py|leg1_direct_necklace.py]]: ...
 

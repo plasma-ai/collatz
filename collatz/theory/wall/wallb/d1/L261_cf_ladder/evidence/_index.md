@@ -39,5 +39,5 @@ coarse-rung honesty checks, and the descent witnesses. Two
 independent word evaluators guard the orbit primitives.
 
 `verify/` preserves, verbatim and runnable, the adversarial legs of the
-wall steward adjudication of this claim (see the claim's standing and the
+independent adjudication of this claim (see the claim's standing and the
 verify card).

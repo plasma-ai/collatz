@@ -25,8 +25,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Provenance.** `main.py` was written by the fresh-context verifier of
 the z/c2 stragglers band during L441's adversarial verification round
-and committed here verbatim from its inline radio delivery (no edits;
-no flags parsed -- `--quick` is accepted and ignored).
+and adopted here unchanged, first tracked at revision `f58f5409` (no
+edits; no flags parsed -- `--quick` is accepted and ignored).
 
 **What it adds.** The theorem is tested on real orbits, not only via
 its proof: the direct hunt walks every odd start below 2^14 and shows

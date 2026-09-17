@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/reaching_one_iff_kills_l315/leads/anchor_coordinate_sufficiency/evidence
@@ -25,8 +25,8 @@ hostile pass: an independent implementation of the card's displayed
 definitions (imports no filed evidence code) attacking the forced
 package, the B1 non-wrap pinch, the reverse-realizer split, the H2_V
 coverage gap on (j,1), and the period-14 K_C census. Author-side under
-the tier law — one grading cycle at the commissioning pen, not an
-independent steward cycle; the card stays tier 0.
+the tier law — one grading cycle by the commissioning reviewer, not an
+independent verification cycle; the card stays tier 0.
 
 ***
 

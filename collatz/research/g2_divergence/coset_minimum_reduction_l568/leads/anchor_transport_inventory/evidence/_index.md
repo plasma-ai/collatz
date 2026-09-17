@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T13:55:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/evidence
@@ -21,10 +21,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/evidence/main.py|main.py]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/anchor_transport_inventory/evidence/verify/_index|verify/]]: The report reviewer's grading record for the compositions
-docket's inventory half (C5-C8: all refutation-failed, accepted at
+commission's inventory half (C5-C8: all refutation-failed, accepted at
 standing; the C8 (e) record classified as a split — lemma proper
 passes, composed pincer/hatch consequences dependency-tier).  The
-docket report of record is adopted whole on
+commission's report of record is adopted whole on
 bare_spine_composition's verify surface.
 
 ***

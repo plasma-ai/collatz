@@ -96,6 +96,6 @@ descent, census, or universal-gcd claim; does not address (W)-depth existence,
 (G), or conductor coprimality. It does **not** claim the printed (H4) predicate
 is true in the low slice — it proves it false there and repairs the consequence.
 
-**Provenance.** ATTACK 2.9; independently re-derived step by step and
-re-checked against `s1_size_lemma.md`'s A_n/B_n and `selector_theorem.md`'s
-A-rule by this seat. Tier 0.
+**Provenance.** Taken from an earlier pass of this door; independently
+re-derived here step by step and re-checked against `s1_size_lemma.md`'s
+A_n/B_n and `selector_theorem.md`'s A-rule. Tier 0.

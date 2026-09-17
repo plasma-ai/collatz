@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T17:42:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/g1_tower/u2_collar_l381/leads/fiber_condition_is_the_telescope_error/evidence
@@ -18,10 +18,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g1_tower/u2_collar_l381/leads/fiber_condition_is_the_telescope_error/evidence/main.py|main.py]]: ...
 
-[[research/g1_tower/u2_collar_l381/leads/fiber_condition_is_the_telescope_error/evidence/results.json|results.json]]: ...
-
 ***
 
-Committed output carries no evidentiary weight: re-run `main.py`
-(exit 0 = green) and read the transcript against the docstring's
-check list.
+No output is committed: re-run `main.py` (exit 0 = green) and read the
+transcript against the docstring's check list. Pass a scratch path as
+the one positional argument for its JSON summary; the default lands
+beside the driver.

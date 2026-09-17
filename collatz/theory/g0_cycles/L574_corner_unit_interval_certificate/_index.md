@@ -201,7 +201,8 @@ no independent tier is asserted.
   mutation, the Theorem-G check count is corrected to 24, and the
   candidate-fence clause distinguishes the exact threshold s_2>=139
   from the sufficient staircase value P_2=150.
-- [x] Pool #3 independent verification: refuted-as-stated on two
+- [x] The pooled fresh-context verification (report of record at
+  `evidence/verify/report.md`): refuted-as-stated on two
   sentences — the predecessor _refutation.md's "below 2^30"
   parenthetical (exact floor 221648310657874607 > 2^57; the needed
   < 2^58 bound survived) and the falsehood control's "both signs"
@@ -209,10 +210,11 @@ no independent tier is asserted.
   repaired in place. Theorem G, the exact threshold 139, the
   infinite-tail enclosure, and the depth-two census survived all
   attacks; part (e)'s batch reading clears with L575's repair in the
-  same wave. Keeper harness: evidence/verify/ (pool #3 steward,
+  same batch. Keeper harness: evidence/verify/ (the reviewer's
   frozen-pin instrument; NOTE its main.py requires --repo-root and
   --out-dir explicitly).
-- [x] Pool #4 re-verification returned: REFUTED-AS-STATED (lot 3,
+- [x] The later pooled corner re-verification returned:
+  REFUTED-AS-STATED (its L574 section,
   `evidence/verify/corner_rescope_report.md`) —
   "The repaired rational floor, exact Theorem-G threshold 139,
   depth-one core, 10,395-pair depth-two census, and Corollary G2
@@ -221,17 +223,18 @@ no independent tier is asserted.
   depth-two staircase advertised without its J = 91 fence (exact
   witness J=1,335,003, s_1=5, s_2=119, s_m=P_m thereafter), two
   reproducibility notes (the theorem_g utility docstring's "both
-  signs"; the pool3 report's "34 pass rows" where the run prints 44),
+  signs"; the first report's "34 pass rows" where the run prints 44),
   and part (e)'s L575 consumption at tier 0. The repaired staircase
   sentence carries its J = 91 fence
   with the witness in statement and proof, the docstring aligned to
-  the proof's sign domain, the pool3 report line carries a bracketed
-  pool4 correction (frozen record, never silently rewritten), and
-  the candidate-fence clause declares its L575 conditionality — a
-  successor tier-0 statement, not an upgrade. Pool4's exhibit
-  commands are the regression
-  (`harness/lot3_l574/staircase_attack.py --repo-root .` →
-  REFUTATION EXHIBITED; `--controls` → CONTROL FLIPPED with the
+  the proof's sign domain, the first report line carries a bracketed
+  correction from the re-verification (frozen record, never silently
+  rewritten), and the candidate-fence clause declares its L575
+  conditionality — a successor tier-0 statement, not an upgrade. The
+  re-verification's exhibit commands are the regression (from the
+  repository root,
+  `python3 collatz/theory/g0_cycles/L574_corner_unit_interval_certificate/evidence/verify/corner_rescope/staircase_attack.py --repo-root .`
+  → REFUTATION EXHIBITED; `--controls` → CONTROL FLIPPED with the
   J=91 fence inserted).
 - [ ] Nothing else: the depth-3 census (~1.1e7 certified residues) is
   feasible but buys a smaller word yield than depth 2 (clause 3's

@@ -375,7 +375,7 @@ mechanically.
    law is L337(N6): gcd(D_i, D_j) | gcd(2^d - 1, 3^d - 1) at
    d = |p_i q_j - p_j q_i|. The independently computed coprimality
    chart (87 pairs, j <= 20, m = 3..8: (11,7) the only resonance;
-   at j = 11 depths 3,4,5,6,8 all coprime) is recorded scout evidence
+   at j = 11 depths 3,4,5,6,8 all coprime) is recorded exploratory evidence
    (tier 0) for the depth selector's feasibility. For honesty
    everywhere: the level-restricted depth-3 clause of the ORIGINAL
    W_mS pose was never falsified — gcd(K_{j-3,j}, D_j) = 1 at every
@@ -477,7 +477,7 @@ mechanically.
    method.
 2. **Cross-conductor depth selector.** Given a size-surviving set of
    depths, select one avoiding gcd(D_{j-m}, D_j) > 1, or file the
-   first level where every survivor has a common factor. The scout's
+   first level where every survivor has a common factor. The recorded
    coprimality chart (bar item 5) says the selection problem is easy
    through j = 20, but no fixed-window design closes it: witnessed
    gcd-resonance runs chain DISTINCT primes across consecutive depths

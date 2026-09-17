@@ -14,7 +14,7 @@ updated: 2026-09-05T00:54:50Z
 
 # First completed independent verification cycle — adopted keeper legs
 
-Source: the sealed fresh-context verify steward's six-lot report on
+Source: the sealed fresh-context verifier's six-lot report on
 this package, frozen pin `402c91c3` (the post-repair bytes,
 byte-identical to the card here).
 Verdicts, in dependency order: lots 1 (THEOREM A), 2 (Corollary B +
@@ -29,8 +29,8 @@ This page and the adopted legs are the six-lot report's corpus
 record (the frozen pin `402c91c3` is the durable reference).
 
 Grading: the verify vehicle asserts no tier; the record is graded
-ASSERTED at a non-author seat, with the decisive exhibits re-verified
-by hand at that seat (the opposite-sign family `O_t = 7`,
+ASSERTED by a non-author grader, with the decisive exhibits re-verified
+by hand by that grader (the opposite-sign family `O_t = 7`,
 `C_t = 2059·2^{t−8}`, `δ(t,2) = 1` vs `δ̂(t,2) = 9 − t`) and the
 lot-3/lot-5 keeper legs re-run from branch bytes. Dependency audit:
 L577 (live tier 1) is the sole external load-bearing premise; L260
@@ -40,7 +40,7 @@ target, never a premise. An earlier attempted cycle was voided by an
 isolation breach and carries zero verification weight — this record
 is the package's first completed cycle.
 
-The six keeper legs below are the steward's structurally disjoint
+The six keeper legs below are the verifier's structurally disjoint
 reproductions, adopted verbatim (only renamed `lotN_reproduce.py`).
 Each is stdlib-only and exit-determining with a named failing input:
 
@@ -74,7 +74,7 @@ python3 lot5_reproduce.py
 python3 lot6_reproduce.py
 ```
 
-(Paths relative to this directory. Lots 3 and 5 were re-run fresh at
-the grading seat from branch bytes and reproduced their recorded
+(Paths relative to this directory. Lots 3 and 5 were re-run fresh by
+the grader from branch bytes and reproduced their recorded
 outputs exactly — `TOTAL_BAD=0` with the recorded failing inputs
 `--overstrengthen` / `--erase-carry-gap` firing.)

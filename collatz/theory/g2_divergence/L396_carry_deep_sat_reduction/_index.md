@@ -52,9 +52,9 @@ the depth dichotomy every downstream CARRY object rides. The CARRY
 face itself is
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)'s
 never-cofinally-tame residual, consumed as the face definition. The
-four-gap reduction
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] takes
-its branch split and its forced structure from here; the funnel
+conditional branch template
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] shares
+its depth split by classical logic and consumes none of its results; the funnel
 identification
 [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]
 lives entirely on the DEEP branch this claim names. The split
@@ -98,16 +98,17 @@ statement says so and asserts no fresh proof. (3) The survivor
 clause asserts NON-uniqueness (Q_S and {s_2(x+1) <= S} also pass
 both fences) — the weaker, honest form of the refuted over-claim.
 (4) The owed fresh pass on (F1)/(F2) is carried as the
-forced_structure_pass door, and the one consumer
+forced_structure_pass door; the conditional template
 ([[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]])
-quotes this row at its tier-0 standing.
+cites this row as read context only and consumes none of its results.
 
 **What this claim does NOT assert.** No branch is killed and no
 survivor is unique. The split does not by itself make progress on
 kill(CARRY): its value is that the SAT branch inherits the
 saturation/occupancy forcing and the DEEP branch inherits the
-funnel -- both quoted at recorded standing in
-[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]].
+funnel -- both at this row's recorded standing; the conditional template
+[[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]] cites this
+row as read context, not consumption.
 
 ## Roadmap
 
@@ -123,8 +124,8 @@ funnel -- both quoted at recorded standing in
 **Next:**
 
 1. forced_structure_pass -- the cheapest owed item on the CARRY
-   board; landing it puts a fully recorded-tier chain under the
-   SAT half of L566's reduction.
+   board; landing it gives (F1)/(F2) their first independent pass (L566's
+   template consumes none of them).
 2. survivor_gate -- fund its two named slots against the class
    (R_S, Q_S, {s_2(x+1) <= S} all pass both fences).
 

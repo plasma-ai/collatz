@@ -478,10 +478,10 @@ L568-lift obstruction; and the conditional coordinate-only shell forms.
 1. Independent audit of the unaudited residue: the card-to-statement
    pairings of the minted L691/L692 rows (L692's own card records its
    pairing as not yet audited) and D6's dependency residue (the
-   L684–L689 bridge rows' countersign behind L601's gate). The decoder
+   L684–L689 bridge rows' fidelity audits behind L601's gate). The decoder
    theorem, the two divergence-side renderings, the impossibility
    theorem, the four substitutions, and the integrality Proposition and
-   spread construction are adjudicated on the docket of record
+   spread construction are adjudicated in the verification report of record
    (`evidence/verify/report.md` and `grading_record.md`: D1–D5/D8/D9
    refutation-failed; D6/D7 refuted-as-stated adjudicated).
 2. Kernelization: the decoder theorem and both \(\Phi\)-equivalences are

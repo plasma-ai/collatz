@@ -1,7 +1,8 @@
 ---
 name: research/spine_potential/g1_tower_kill_l527/routes/event_stream_cap/evidence/verify
 desc: |
-  Preserved Wave-7 exact verifier and frozen-surface candidate verdict for BUNDLE.
+  Preserved exact verifier of the later independent cycle (report commit
+  61bdc604) and frozen-surface candidate verdict for BUNDLE.
 tags: []
 sources: []
 created: 2026-08-01T02:30:00Z

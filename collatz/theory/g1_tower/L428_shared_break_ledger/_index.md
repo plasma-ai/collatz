@@ -72,7 +72,7 @@ statement: |
 status: open
 depends_on: [L378, L379, L381, L577, L579]
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # theory/g1_tower/L428_shared_break_ledger
@@ -82,7 +82,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/L428_shared_break_ledger/evidence/_index|evidence/]]: Evidence home for the shared-break-ledger card. The card's author
 evidence lives with its leads (the record-margin separation's
 machine face rides that lead's own evidence home); this directory
-holds the keeper harness of the independent verification wave under
+holds the keeper harness of the independent verification pass under
 verify/.
 
 ***
@@ -139,7 +139,7 @@ kernel-backed do-not-weaken warning governs this row: the
 merely-unbounded form overlaps H2, and a G1 kill formalized against
 it would register false progress (the defect exhibit is preserved in
 L527's proof file). The repaired equivalence, assembled from proved
-legs, SURVIVED the pooled independent docket pass as one statement
+legs, SURVIVED the pooled independent verification pass as one statement
 (L577, L578, L579, L580, this row): equivalence means clearance
 tending along pd anchors, the abstract schedules claim only
 schedule-law non-entailment, the cofactor/LOCK fences are correct,
@@ -149,10 +149,10 @@ grounds, both repaired: the consumed batch-internal L579 package was
 itself refuted-as-stated (the consumed L579(iv) bounded-tail
 fragment survived the pass's independent rederivation; L579's
 evidence and consequence surfaces are repaired on L579's card, and
-L579's repaired card has since survived the repair-wave docket's
+L579's repaired card has since survived the post-repair verification's
 isolated blind pass refutation-failed and holds tier 1, so this
 row's provisional rider is discharged), and the card's two
-pooled-docket rosters disagreed about L580 (they now agree: L577,
+pooled-pass rosters disagreed about L580 (they now agree: L577,
 L578, L579, L580, this row). The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
 on the surviving face (unbounded bank or gaps; concretely the g ≡ 1
@@ -188,10 +188,10 @@ may be read with H1 alone.
   gaps, sparse recurrences (L427(b)), the g ≡ 1 coset demand.
 - [ ] An adversarial pass returning clean on this row's full package —
   its L579 gate has cleared (L579's repaired card survived the
-  repair-wave docket's isolated blind pass refutation-failed and holds
+  post-repair verification's isolated blind pass refutation-failed and holds
   tier 1), leaving the clean full-package pass itself as the open act
   (the pooled pass's grounds here, the L579 batch dependency and a
-  docket-roster contradiction, are repaired; the equivalence as one
+  batch-roster contradiction, are repaired; the equivalence as one
   statement survived that pass).
 
 **Next:**

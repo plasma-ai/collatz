@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T15:30:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence
@@ -43,7 +43,8 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/sparse_liouville_witness.py|sparse_liouville_witness.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/_index|verify/]]: Wave-7 extension plus preserved disjoint verifier leg and candidate package verdict for FLOOR2.
+[[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/verify/_index|verify/]]: Later-cycle extension plus preserved disjoint verifier leg and candidate
+package verdict for FLOOR2.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/evidence/wave7_repair_guard.py|wave7_repair_guard.py]]: ...
 

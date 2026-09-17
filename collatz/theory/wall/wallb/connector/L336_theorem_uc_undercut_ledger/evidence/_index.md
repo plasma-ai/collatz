@@ -37,5 +37,5 @@ holds, non-pd -> 4 Phi_y < Phi; probes at x = 11/13; first kills
 are restated in the claim's statement, and every machine value
 quoted in prose is transcribed verbatim from its output. Runtimes:
 ~0.2 s `--quick`, ~0.5 s full. `verify/` preserves, verbatim
-and runnable, the two adversarial legs of the steward adjudication
+and runnable, the two adversarial legs of the independent adjudication
 that repaired the y/x BRIDGE clause (see the claim's standing).

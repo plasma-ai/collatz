@@ -36,5 +36,5 @@ window convention, and evaluator protocol are documented in its docstring
 and restated in the claim's Scope prose.
 
 `verify/` preserves, verbatim and runnable, the adversarial legs of the
-wall steward adjudication of this claim (see the claim's standing and the
+independent adjudication of this claim (see the claim's standing and the
 verify card).

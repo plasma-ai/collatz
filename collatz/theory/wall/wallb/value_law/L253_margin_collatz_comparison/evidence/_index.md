@@ -33,6 +33,6 @@ Run `python3 main.py` (add `--quick` for the reduced corner
 range and letter-shift sweep). Exit 0 = green; exact integer
 arithmetic only. Quick ~0.1 s, full ~0.2 s.
 
-`verify/` preserves, verbatim and runnable, the adversarial legs of the wall
-steward adjudication of this claim (see the claim's standing and the verify
-card).
+`verify/` preserves, verbatim and runnable, the adversarial legs of the
+independent adjudication of this claim (see the claim's standing and the
+verify card).

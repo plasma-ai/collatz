@@ -44,7 +44,7 @@ The `F_0` base inequality needs `E_A > log2 K_{r,j} + b + 3 - log2|D_j|` —
 the exact normalized family is `K·2^{b-E_A+1} < |D_j|/4`, which costs three
 bits, not the two an earlier draft of this line printed (witness to the
 one-bit gap: `K = 1, b = 10, D = 17, E_A = 8` passes the `+2` form and fails
-the exact form; the 2.9 wave's staged proofs use the exact `+3` form
+the exact form; the door's staged proofs use the exact `+3` form
 throughout); the
 `F_3` base inequality needs `alpha(C+1) < log2|D_j| - log2 K_{r,j} - 2`, with
 `alpha = log_2 3` and `b = p_{r+1} + p_r - 2`. Since `E_s = alpha·s + O(1)`, a
@@ -117,7 +117,7 @@ exact-integer computation:
 **The existence measurement below is superseded by a decided
 certificate.** The former row "levels 8..30 admitting some depth with
 `Delta > 0` — all" was a floating-point measurement; it is replaced by an
-exact decision (`evidence/depth_free/de_b_certificate.py`, the 2.9 wave):
+exact decision (`evidence/depth_free/de_b_certificate.py`):
 for **every** level `8 <= j <= 117` there exists a depth `3 <= r <= j-2`
 satisfying the corpus's exact (W) and (G) — every admissible depth scanned,
 exact integer brackets in **both** directions (a YES and a NO are each

@@ -504,7 +504,7 @@ x >= m. QED
    and the untruncated C-native k = 2 supremum matches the
    shortcut-map value gamma_2 = 0.4365880 of Krasikov-Lagarias 2003
    (Bounds for the 3x+1 problem using difference inequalities, Acta
-   Arith. 109; arXiv collatz/0205002) to the printed precision. The
+   Arith. 109; arXiv math/0205002) to the printed precision. The
    tradeoffs bought by certifying below the supremum: charter-map
    nativeness, EFFECTIVE constants (explicit c_*, K = 1, all real
    x >= m), no cycle exclusion in the statement (the

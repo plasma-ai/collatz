@@ -8,7 +8,7 @@ desc: |
   crosscheck.py — method-independent set equality of the universal
   wall; corner_sign_certificate.py — the certified enclosure
   2^(A-74) < Delta < 2^(A-73); quadratic_wall.py and
-  independent_division_check.py — the 2.14 ATTACK engines.
+  independent_division_check.py — the attack-pass engines.
 tags: []
 sources: []
 created: 2026-07-31T09:10:00Z

@@ -1,7 +1,7 @@
 ---
 name: theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record
 desc: |
-  The kernel node's staged L393(a)+(b) statement-correspondence
+  The kernel author's staged L393(a)+(b) statement-correspondence
   package, kept in the claim's verify lane as the object of the open
   re-audit: the staging README (the modules at filing, the
   auditor's reading list, the disclosed safe-direction rendering

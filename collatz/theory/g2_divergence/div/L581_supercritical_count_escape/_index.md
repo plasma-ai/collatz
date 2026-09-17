@@ -114,7 +114,7 @@ constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
 ## Roadmap
 
 - [x] Independent fresh-context adversarial verification ran (the
-  pool3 verify steward reporting at commit 50226448, lot 3, its report
+  pooled fresh-context verification reporting at commit 50226448, its report
   retained as
   [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|the
   retained verification report under evidence/verify/]]):
@@ -126,13 +126,13 @@ constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
   decided its B3 growth predicate on floats and labeled a finite
   4096-letter computation unbounded; the proof's S(N) > nu(N)/3 failed
   on the empty sum; and the corollary consumes batch-mate L584, whose
-  lot-2 verdict was refuted-as-stated. Repaired in place — the
+  verdict in the same cycle was refuted-as-stated. Repaired in place — the
   corollary names the positive-time inventory N >= 1 and the shift-3
   schedule, the proof carries the rotation argument for infinitely
   many positive-time records and states S(N) >= nu(N)/3 (strict when
   nu(N) > 0), B3 decides on exact Fractions and claims only finite
   growth, and L584 is cited at its repaired statement (tier 0 — its
-  Theorem C core with B_safe >= h' - 2 survived lot 2's independent
+  Theorem C core with B_safe >= h' - 2 survived that cycle's independent
   attacks). The main cofinally-tame escape theorem — the even-run and
   crossing lemmas, the three-case analysis, the L325(c) bridge and the
   L326(iii) interface — survived; the verdict is not a counterexample

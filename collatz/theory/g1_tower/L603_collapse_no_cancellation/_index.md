@@ -183,10 +183,10 @@ consequence above).
 
 Proved, tier 0 — author-recorded; candidate proof (elementary, three
 steps). The card's earlier three-step v₃ proof was REFUTED by the
-pooled verify docket (#10): its step-2 valuation identity is false
+pooled verification pass: its step-2 valuation identity is false
 (`v₃(1 − 2^{e_s}) = 1` at `e_s = 2`), and steps 2–3 died with it. The
-proof on the card is the steward's 2-adic replacement, verified by a
-three-seat author-side chain (walk + independent full-depth
+proof on the card is the reviewer's 2-adic replacement, verified by
+three author-side passes (a walk plus an independent full-depth
 re-derivation, including the completed two-level boundary-coordinate
 derivation) — a rung confirmation, never a tier. One non-author
 machine pass is recorded on the lead — an independent fourth

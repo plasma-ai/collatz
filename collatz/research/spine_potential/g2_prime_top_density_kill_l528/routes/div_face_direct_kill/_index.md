@@ -67,7 +67,7 @@ that datum or it is wall-blind.
 3. HELD (empty by citation -- L683 (tier 2) + L325(e) (tier 1); the literal
    WITHOUT-FLOOR program survives as insurance only) -- the DIV face:
    {Div and CT and H2} = empty, historically posed WITHOUT FLOOR
-   (owner: this front; the door program's bar object). What must
+   (owner: this program; the door program's bar object). What must
    exist: a functional Psi of the orbit's anchor-window data that is (i)
    non-finitary -- built from asymptotic/germ-scale word conditions no
    convergent orbit's initial segment satisfies -- with (ii) Div and CT

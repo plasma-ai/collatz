@@ -2,8 +2,8 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/corridor_family_dimension/evidence/verify
 desc: |
   Independent verification legs adopted from the corridor-packages
-  steward (lots 3-5, pin 009a3af4): disjoint exact rebuilds of LEMMA
-  A's control family with THEOREM B's free-bit arithmetic and the
+  verifier (its third to fifth subjects, pin 009a3af4): disjoint exact
+  rebuilds of LEMMA A's control family with THEOREM B's free-bit arithmetic and the
   COROLLARY C isometry, the density law's sharpness and covering bound
   with THEOREM D's admissibility sweep, and the desert word w_D from
   the prose rule alone. Named red inputs --phi1=110,
@@ -28,8 +28,8 @@ updated: 2026-09-05T00:54:50Z
 
 ## The adopted keeper legs
 
-Three legs from the corridor-packages steward (the independent
-verification node, judged at pin
+Three legs from the corridor-packages verifier (the independent
+fresh-context verifier, judged at pin
 `009a3af42b189bd38eb6cf0a99a102c5c69b9313`), adopted whole and preserved
 runnable; the checks are never edited (a check that needs changing gets
 a new leg). Each is stdlib-only, imports no author evidence module, and

@@ -189,9 +189,9 @@ exactly as Theorem 4 predicts.
 > of `(r_N)`"). The other two marginal items of (C) — the hypotheses weakened
 > to `B` alone, and the frontier rate — are untouched.
 
-*Ownership.* L528's ladder is g2p's. Corollary 5 is recorded here and radioed
-to that front; the re-scoping of (C) is theirs to make, and no edit to their
-page is made from here.
+*Ownership.* L528's ladder is L528's own page. Corollary 5 is recorded here
+for that page to take up; the re-scoping of (C) belongs on that page, and no
+edit to it is made from here.
 
 ## 3. The digit formula the endpoint carries
 

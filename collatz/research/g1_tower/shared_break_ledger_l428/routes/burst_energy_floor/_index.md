@@ -11,8 +11,8 @@ desc: |
   cumulative face onto the sqrt-occupancy law.
 tags: []
 sources:
-  - "C. Hercher, There are no Collatz m-cycles with m <= 91, J. Integer Seq. 26 (2023), Art. 23.3.5 = arXiv:2201.00406v3; Lemma 22 (held: collatz/library/collatz/cycles/hercher_2023_no_mcycles_91.pdf)"
-  - "J. Simons, B. de Weger, Theoretical and computational bounds for m-cycles of the 3n+1 problem, Acta Arith. 117 (2005) 51-70; elaborated v1.44 (2010) SS6.2 (held: collatz/library/diophantine/linear_forms/simons_de_weger_2010_mcycles_bounds.pdf) -- champion table reproduced at printed strength and retired as an import (even-index-only)"
+  - "C. Hercher, There are no Collatz m-cycles with m <= 91, J. Integer Seq. 26 (2023), Art. 23.3.5 = arXiv:2201.00406v3; Lemma 22 (held: collatz/library/hercher_2023_no_mcycles_91/hercher_2023_no_mcycles_91.pdf)"
+  - "J. Simons, B. de Weger, Theoretical and computational bounds for m-cycles of the 3n+1 problem, Acta Arith. 117 (2005) 51-70; elaborated v1.44 (2010) SS6.2 (held: collatz/library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf) -- champion table reproduced at printed strength and retired as an import (even-index-only)"
   - "D. H. Lehmer, Euclid's algorithm for large numbers, Amer. Math. Monthly 45 (1938) 227-233; R. P. Brent, Computation of the regular continued fraction for Euler's constant, Math. Comp. 31 (1977) 771-777 (the certified digits -> certified quotients template)"
 status: open
 created: 2026-07-30T04:30:00Z

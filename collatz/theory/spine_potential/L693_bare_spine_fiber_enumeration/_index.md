@@ -91,8 +91,9 @@ the translate-run structure and size bound by [[theory/spine_potential/L690_keyh
 (read live at `proved | 0`); support constancy because fiber members differ
 by ordinary integers and a straddle would need `-1` and `0` in one fiber,
 killed at every rung by `r(0) = 0 != S = r(-1)`.  The content survived the
-verify_compositions steward's independent hostile cycle at these clauses,
-on the node's record.
+compositions package's independent hostile verification at these clauses,
+on the record at
+[[theory/spine_potential/L693_bare_spine_fiber_enumeration/derivation/evidence/verify/_index|derivation/evidence/verify/]].
 
 ## Scope and sign-site
 
@@ -114,13 +115,13 @@ python3, outputs under the package's gitignored output homes.
 ## Current standing
 
 Proved, tier 0 — author-recorded.  Clause content survived one independent
-hostile steward cycle (verify_compositions, graded on the shared derivation package's
+hostile verification cycle (graded on the shared derivation package's
 verify surface); this card/statement pairing is newly minted and has not
 itself been audited.
 
 ## Roadmap
 
-- [x] Exact statement; exhaustive finite certificates; steward cycle over
+- [x] Exact statement; exhaustive finite certificates; independent cycle over
   the source clauses.
 - [ ] Fresh-context adversarial audit of this card's statement pairing.
 - [ ] Kernelize (i)-(ii): the lift filter and the (LC) injectivity are
@@ -128,6 +129,7 @@ itself been audited.
 
 **Next:**
 
-1. A verify steward adversarially audits the card-to-derivation correspondence
-   (natural docket: beside the shared package's repaired Theorem 6 sentence).
+1. An independent reviewer adversarially audits the card-to-derivation
+   correspondence (naturally beside the shared package's repaired Theorem 6
+   sentence).
 2. Kernel target after that audit.

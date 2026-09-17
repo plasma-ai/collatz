@@ -4,7 +4,7 @@ desc: Exact drivers for the full-entropy corridor — main.py (construction and 
 tags: []
 sources: []
 created: 2026-07-31T10:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T09:33:17Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/evidence
@@ -21,11 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/evidence/named_exclusion_driver.py|named_exclusion_driver.py]]: ...
 
-[[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/evidence/named_exclusion_report.json|named_exclusion_report.json]]: ...
-
 [[research/spine_potential/g1_tower_kill_l527/leads/full_entropy_corridor/evidence/verify/_index|verify/]]: Independent verification legs adopted from the corridor-packages
-steward (lots 1-2, pin 009a3af4): disjoint exact rebuilds of w_FE
-and w_FS (binary-search greedy counts, forward-future pd scans, the
+verifier (its first two subjects, pin 009a3af4): disjoint exact rebuilds
+of w_FE and w_FS (binary-search greedy counts, forward-future pd scans, the
 tail inequality in integer-power form) and the exact counterexample
 probe against the pinned float density gate. Named red inputs
 --m-shift=1, --shallow, --candidate-count=630930.

@@ -261,7 +261,7 @@ adversarial verification is owed.
   predicate each accept deliberate corruption while printing PASS);
   the seed-lift law, lift dichotomy, adjacent-gap lemma, and
   general-`K₀(v)` form all survived the independent mathematical
-  attack (steward report, docket #11).
+  attack (see the verification record).
 - [ ] OPEN ITEM (repair debt, exact shape): gate the three computed
   results with exact-vector assertions + named firing doubling/flip
   controls (the `pd_horizon_check.py` `expected_counts` pattern);

@@ -66,7 +66,7 @@ For any two contiguous cyclic factors \(U,V\) with endpoints
 
 *Proof.* Substitute the Lemma into both carries and expand. \(\square\)
 
-**Corollary (the 2.13 boundary theorem).** If \(U,V\) are complementary
+**Corollary (the boundary theorem).** If \(U,V\) are complementary
 (\(w=UV\), so \(y_U=z_V=x\) and \(z_U=y_V=y\)), the two mixed terms vanish
 identically and
 
@@ -77,8 +77,8 @@ identically and
 \]
 
 The prefix reading is \(\bigl(D(U)x-S(U)\bigr)/2^{A(U)}=x-z_U\). This is the
-2.13 localization theorem, obtained here for **every ordered pair of
-contiguous factors, interior included**, not only for a boundary word
+first attack pass's localization theorem, obtained here for **every ordered
+pair of contiguous factors, interior included**, not only for a boundary word
 against its own complement.
 
 ## Theorem (linear-instrument wall) — rung: candidate proof
@@ -163,8 +163,8 @@ boundary and the interior only \(R\) changes; the arithmetic does not.
 - Cycle minimum \(x\): \(R\) is the **window**,
   \(X^*-t_0=5998557454460927500060\;(\sim2^{72})\) — thresholds
   \(n_0=46\), \(a_0=73\).
-- Interior block start \(y_j\): \(R\) is the **orbit spread**. Both 2.13
-  witness profiles reach a maximum prefix drift of
+- Interior block start \(y_j\): \(R\) is the **orbit spread**. Both
+  retained witness profiles reach a maximum prefix drift of
   \(7.850503\times10^{19}\) bits, so the top block start is
   \(\sim2^{7.85\times10^{19}+73}\) — thresholds \(\sim7.85\times10^{19}\)
   letters (2-adic), \(\sim4.95\times10^{19}\) odd letters (3-adic).
@@ -175,7 +175,7 @@ obvious escape from the wall above — move the instrument inward, where the
 endpoints are unknown orbit points — is not an escape but a \(10^{18}\)-fold
 price increase on the same mechanism.
 
-*Scope limit:* the corner numbers characterize the two 2.13 witness
+*Scope limit:* the corner numbers characterize the two retained witness
 profiles' drift walk, not every admissible corner word.
 
 ## Sign site and twin
@@ -283,8 +283,8 @@ corner:
 This is the second theorem-grade brick beside the collapse wall: the
 collapse wall closes \(\mathbb Z\)-linear routes in the carries; the size
 wall closes every small-expression route regardless of algebraic form. The
-three recorded dead ends (2.11 terminal 3-adic, 2.12 m=2 complement, 2.13
-branch (a)) sit in the intersection.
+three recorded dead ends (the terminal 3-adic collapse, the m=2 complement,
+and the first attack pass's branch (a)) sit in the intersection.
 
 > **Count margin (no pigeonhole at any coarsening) — rung: candidate
 > proof.** \(\#\{\text{corner words}\}=\binom{A}{K}\le2^{A\,H(K/A)}\) with
@@ -358,8 +358,8 @@ five verdict-flipping controls. Expected terminal line: `status=pass`.
 
 Witness data: `evidence/carry_collapse/profile.json` and `profile_B.json`
 — the two 184-block counting-admissible window-live corner profiles of the
-2.13 attack record (exact block data; totals hit the corner cell, terminal
-suffix \((1^{48}0^{30})^2\), minimum R1 margin numerator
+first attack pass's record (exact block data; totals hit the corner cell,
+terminal suffix \((1^{48}0^{30})^2\), minimum R1 margin numerator
 3444377820496411293106, minimum proper-prefix drift numerator
 245875282659861121781 over \(q_{42}\), normalized sums in
 \((1, 25322779/18743296]\)). Verified this iteration by two independent
