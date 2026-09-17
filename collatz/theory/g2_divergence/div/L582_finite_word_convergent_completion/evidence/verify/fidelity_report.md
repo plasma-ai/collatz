@@ -20,10 +20,10 @@ rendering choices visible. This is only the non-author whole-statement
 correspondence half of L582's tier-2 gate. It does not audit the Lean proofs,
 re-prove L582, or move the ledger tier.
 
-**Vehicle:** `main.collatz.verify_l582_fidelity`, a fresh-context non-author
-statement-fidelity steward.
+**Vehicle:** an isolated fresh-context non-author statement-fidelity
+steward.
 
-**Freeze:** branch `main.collatz`; pinned commit
+**Freeze:** the author branch at freeze; pinned commit
 `5b452fa9fb5e61463189df82519fdd0ab2ec0603`.
 
 **Frozen read surface:**
@@ -542,14 +542,14 @@ fidelity verdict.
 
 ## (e) Dependency check
 
-The sanctioned filing-time command was:
+The sanctioned filing-time command, written here against the parent
+commit `fe05a1d6d8c611b19d03bf47916a36f6e64fb2b3` that it read, was:
 
 ```sh
-git show main.collatz:math/lemmas.md |
+git show fe05a1d6d8c611b19d03bf47916a36f6e64fb2b3:math/lemmas.md |
   awk 'index($0,"| L582 |") || index($0,"| L260 |") || index($0,"| L315 |")'
 ```
 
-It read parent commit `fe05a1d6d8c611b19d03bf47916a36f6e64fb2b3`.
 The printed rows report:
 
 - L582: `g2_divergence`, proved, tier 1, `Collatz.L582.claim`;

@@ -76,8 +76,8 @@ finding only; it moves neither a tier nor the door’s bar.
 
 ## Verifier and frozen artifact
 
-- Independent verifier: `main.collatz.g0.verify_corner_pool4`.
-- Author branch at freeze: `main.collatz.g0`.
+- Independent verifier: the fresh-context verification node.
+- Author branch at freeze: the author's branch, pinned at the commit below.
 - Pinned commit:
   `42d65f4366d45736499f7c469a453643ab532b87`.
 - Frozen paths read from committed bytes:
@@ -189,10 +189,10 @@ finding only; it moves neither a tier nor the door’s bar.
 
 ## Independence
 
-The fresh-context verifier was `main.collatz.g0.verify_corner_pool4`,
-distinct from the author `main.collatz.g0`. It started without tracked
-residue and accepted no upstream merge. Each of the six assessments used a
-fresh committed-byte extraction at
+The fresh-context verifier was the independent verification node, distinct
+from the author's branch. It started without tracked residue and accepted no
+upstream merge. Each of the six assessments used a fresh
+committed-byte extraction at
 `42d65f4366d45736499f7c469a453643ab532b87`, with the scope recorded in
 the frozen inventory above. No author working-tree content was read, and
 scratch from another assessment was not adopted.

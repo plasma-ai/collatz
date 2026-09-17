@@ -2,8 +2,8 @@
 
 **Outcome: Disproved.**
 
-- **Verify vehicle:** `main.collatz.g2p.verify_g2p_pool5`
-- **Author branch under audit:** `main.collatz.g2p`
+- **Verify vehicle:** the independent verification node
+- **Author branch under audit:** the author branch, frozen at the pinned commit
 - **Pinned commit:** `8ee55f1541b24c237907c71b685b8a01ad9d845a`
 - **Filing state:** all six lots filed.
 - **Frozen lead page read for lots 1–4:**
@@ -14,24 +14,23 @@
   `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` at the docket pin,
   the same tree at judged row pin
   `bfee10d38d829b5326df0e757213070aea9bde8d`, and
-  `.fractal/<main.collatz.g2p.verify_g2p_pool3>/REPORT.md` plus
-  `.fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot1_l571/` at
-  committed pool3 record `50226448`.
+  the earlier verification node's report plus its `harness/lot1_l571/` tree
+  at that node's committed record `50226448`.
 - **Frozen L302 pages/code read for lot 6:**
   `math/wall/wallb/d4_d5/L302_tao_mechanism/_index.md`, `_proof.md`,
   `evidence/main.py`, `evidence/output/nu2_census.md`, and the repoint-only
   context
   `doors/sigma_variant_refinement/_index.md`.
-- **Live dependency ledger:** `math/lemmas.md` as committed on
-  `main.collatz.g2p`; all filings read it at parent commit
+- **Live dependency ledger:** `math/lemmas.md` as committed on the author
+  branch; all filings read it at parent commit
   `2d1cc5fb0cc519c6d2e9255f3ddc9534e8764e50`.
 
 ## Independence
 
 - **Committed-clean / no merge:** PREPARE ran before any verifier artifact was
   authored and found the branch committed-clean, with no `.git/MERGE_HEAD` and
-  no merge commit in `main.collatz.g2p..HEAD`.  At filing, `git log --merges
-  main.collatz.g2p..HEAD` still printed no commit; `git status --short` listed
+  no merge commit between the author branch and `HEAD`.  At filing, `git log
+  --merges` over that range still printed no commit; `git status --short` listed
   only this node's report/harness/memory/plan artifacts and no `math/`, `wiki/`,
   or `helm/` path.  The second filing recheck printed the same no-merge state
   and again listed only node-seed artifacts.
@@ -40,7 +39,7 @@
   recheck printed `1ae4838ccfa078a325330a765e663cd1e7a69eb1`.  Cause probes
   identify that commit as exactly this vehicle's seed-init commit; `HEAD` did
   not move, and the parent acquired that commit through its outward merge of
-  `main.collatz`.  No other verifier-branch commit entered the merge-base.
+  the root branch.  No other verifier-branch commit entered the merge-base.
   The pin/hash, subscription, and inbox checks below remained green, so the
   standing pre-adjudication rule permits proceeding through this movement.
   PREPARE and filing for lots 3–4 both printed the same re-based hash, with no
@@ -81,7 +80,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 
   ```sh
   timeout 120s python3 \
-    .fractal/<main.collatz.g2p.verify_g2p_pool5>/harness/lot1_digit_reverse.py \
+    harness/lot1_digit_reverse.py \
     --alphabet-max 3 --hops 4
   ```
 
@@ -89,7 +88,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 
   ```sh
   timeout 120s python3 \
-    .fractal/<main.collatz.g2p.verify_g2p_pool5>/harness/lot2_backward_weld.py \
+    harness/lot2_backward_weld.py \
     --max-modulus 63 --digits 6
   ```
 
@@ -97,7 +96,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 
   ```sh
   timeout 120s python3 \
-    .fractal/<main.collatz.g2p.verify_g2p_pool5>/harness/lot3_interface_identity.py \
+    harness/lot3_interface_identity.py \
     --hops 9
   ```
 
@@ -105,7 +104,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 
   ```sh
   timeout 120s python3 \
-    .fractal/<main.collatz.g2p.verify_g2p_pool5>/harness/lot4_parity_certificate.py \
+    harness/lot4_parity_certificate.py \
     --hops 10 --endpoint-lifts 4
   ```
 
@@ -113,7 +112,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 
   ```sh
   timeout 120s python3 \
-    .fractal/<main.collatz.g2p.verify_g2p_pool5>/harness/lot5_record_audit.py \
+    harness/lot5_record_audit.py \
     --root .
   ```
 
@@ -121,7 +120,7 @@ and `fractions.Fraction`, with no floats and no third-party package.
 
   ```sh
   timeout 120s python3 \
-    .fractal/<main.collatz.g2p.verify_g2p_pool5>/harness/lot6_mechanism_census.py \
+    harness/lot6_mechanism_census.py \
     --root . --level 14
   ```
 

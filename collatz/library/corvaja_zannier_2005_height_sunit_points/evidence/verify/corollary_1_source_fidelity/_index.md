@@ -129,7 +129,9 @@ including the INCOMPLETE verdict. The source map's input inventory lists the
 mathematical inputs only; the operating-environment files the examiner could
 read (repository instructions, wiki conventions, campaign guides and the
 deployed node files) are named in prose as isolation facts and omitted from
-the inventory because they are not mathematical inputs.
+the inventory because they are not mathematical inputs. The reviewer's
+deployment identifier was taken out under convention 9; the subject revision,
+paths, read scopes, findings and INCOMPLETE verdict are unchanged.
 
 The examiner's four page images and text extraction, its copies of the source
 card, consumer excerpt and held PDF, the identity manifests, the reconstruction

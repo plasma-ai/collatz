@@ -31,8 +31,8 @@ non-nesting witness.
 ***
 
 **The verdict of record.** An isolated fresh-context non-author steward
-pass (vehicle `main.collatz.verify_pinch_bridge`, lot 2, at the root's
-pen) audited this route frozen at pinned commit
+pass (the independent verification node, lot 2, at the root's pen)
+audited this route frozen at pinned commit
 `363fde285d4b853069cfe1c820ea5d7b50278498` and returned
 **REFUTED-AS-STATED**; the frozen whole falls in three independent ways:
 

@@ -1,7 +1,7 @@
 # Frozen adversarial verification report
 
-- **Vehicle:** `main.collatz.g2p.verify_g2p_pool3`
-- **Branch:** `main.collatz.g2p.verify_g2p_pool3`
+- **Vehicle:** `<verify-node>`
+- **Branch:** `<verify-node>`
 - **Pinned commit:** `bfee10d38d829b5326df0e757213070aea9bde8d`
 - **Verification order:** L571 was verified first, L584 second, L581 third,
   and the `rung_transfer_break` lead fourth. L584 precedes L581 because
@@ -60,12 +60,12 @@ interfaces and dependencies.
    outside the verifier seed. `git rev-parse -q --verify
    MERGE_HEAD` printed no object and the explicit wrapper printed
    `MERGE_HEAD=NONE`.
-   `git log --merges main.collatz.g2p..HEAD` printed no commit. The verifier
+   `git log --merges <author-branch>..HEAD` printed no commit. The verifier
    seed contains its committed prior-lot filings; all current Lot-4 changes
    remain confined to that seed. No `math/`, `wiki/`, `helm/`, `lean/`, or
    `tools/` path changed.
 2. **Invariant merge-base.** The first PREPARE and every EXECUTE recheck printed
-   `git merge-base HEAD main.collatz.g2p =
+   `git merge-base HEAD <author-branch> =
    bfee10d38d829b5326df0e757213070aea9bde8d`. The parent advanced while this
    pass ran, most recently to `409cdd536f2e4fb1105a7bfa19ef411c499330e0`,
    but no parent byte entered this branch. Current
@@ -471,7 +471,7 @@ derivations cover the remaining quantified cases.
 At filing time the sanctioned live read was:
 
 ```sh
-git show main.collatz.g2p:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
+git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
 ```
 
 It printed exactly:
@@ -726,7 +726,7 @@ At filing time the parent branch was
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. A fresh sanctioned read
 
 ```sh
-git show main.collatz.g2p:math/lemmas.md
+git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md
 ```
 
 parsed on unescaped table separators as follows:
@@ -980,7 +980,7 @@ Immediately before filing, the parent tip was
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. The sanctioned read
 
 ```sh
-git show main.collatz.g2p:math/lemmas.md
+git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md
 ```
 
 gave:
@@ -1238,7 +1238,7 @@ fails modular equality, and deleting \(\sigma2^t\) fails CIRC-1.
 ## Lot 4 (rung_transfer_break) — dependency check
 
 At filing time the sanctioned read
-`git show main.collatz.g2p:math/lemmas.md` was from parent commit
+`git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md` was from parent commit
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. L146/L147 stand proved at tier
 1, L260/L261 at tier 2, L343 at tier 1, and L568 at tier 0; none carries a
 stale mark in the printed rows. The `ladder_step_closure` source is itself a

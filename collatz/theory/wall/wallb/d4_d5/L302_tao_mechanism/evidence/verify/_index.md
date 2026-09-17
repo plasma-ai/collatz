@@ -7,16 +7,17 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T06:16:54Z
-updated: 2026-09-09T07:37:27Z
+updated: 2026-09-17T05:19:32Z
 ---
 
 # theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify
 
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/_index|..]]
 
-[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|report]]: Historical pool5 lot 6 on L302’s frozen self-contained reconstruction
-and repointed supply, reproduced verbatim with its refuted-as-stated
-verdict, source boundaries, and unchanged stale-marker limitation.
+[[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|report]]: Historical lot 6 of the six-lot verification on L302’s frozen
+self-contained reconstruction and repointed supply, reproduced verbatim
+with its refuted-as-stated verdict, source boundaries, and unchanged
+stale-marker limitation.
 
 ***
 

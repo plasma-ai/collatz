@@ -28,8 +28,8 @@ updated: 2026-09-05T00:54:50Z
 
 ## The adopted keeper legs
 
-Three legs from the corridor-packages steward (vehicle
-`main.collatz.verify_corridor_packages`, judged at pin
+Three legs from the corridor-packages steward (the independent
+verification node, judged at pin
 `009a3af42b189bd38eb6cf0a99a102c5c69b9313`), adopted whole and preserved
 runnable; the checks are never edited (a check that needs changing gets
 a new leg). Each is stdlib-only, imports no author evidence module, and

@@ -15,9 +15,9 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/post_tape_entry_theorem/verification_record
 
-An isolated fresh-context non-author verifier
-(`main.collatz.g1.verify_demand_cluster`, within its demand-law-cluster
-pass) audited this lead's filed package frozen at
+An isolated fresh-context non-author verifier (the independent
+verification node for the demand-law cluster, within its cluster pass)
+audited this lead's filed package frozen at
 commit `879fe71bb18eb0f708ab72ddedf2da16f55613b9` and returned
 **refuted-as-stated**, verbatim: "Lemma S, W1–W6, the conditional
 no-hijack chain, and the constructed q = 1183 witness survived fresh

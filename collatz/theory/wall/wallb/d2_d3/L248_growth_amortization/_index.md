@@ -242,8 +242,8 @@ loudly as the correction corridor instead of being papered over]].
 
 **Standing.** **GATE B RESOLVED; PROVED AT TIER 0.** After L247 was
 verified first in the same batch, the commissioning manager graded the
-contract-complete whole-row report of
-`presail.collatz.wallb.verify_l247_l248` against these statement bytes frozen at
+contract-complete whole-row report of the isolated fresh-context
+verification node against these statement bytes frozen at
 `516e138917a80a8d9eecd321dd40236f87efafa1`. The mathematical verdict is
 **refutation-failed**. Reading A at \(c=1\) remains explicitly conditional on
 \(H_{\rm Fa}\); Reading A at

@@ -63,7 +63,7 @@ import record:
 the universal axiom audit (standard trio, no sorry, no native_decide) —
 the eight modules under `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`.
 (ii) Whole-statement fidelity is confirmed by a non-author statement
-audit: the fresh-context steward `main.collatz.verify_l683_fidelity`,
+audit: an isolated fresh-context fidelity steward,
 auditing at pinned commit `7840f2ce30cbd07cdf88029c005e29590e612c18`,
 returned **fidelity-confirmed** — the declaration's type renders the
 complete ledger statement whole (positive universal domain, exact

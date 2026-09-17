@@ -40,13 +40,17 @@ commissioned to refute the whole displayed L560 statement at frozen pin
 (`git archive`/`git show` from the pin, never a working tree). Adopted
 here by the commissioning manager (legs verbatim; the runner adapted
 only to run from this corpus home with no machine-local paths); the
-graded report is preserved beside the legs as `report.txt`. Revision
-`1daf126307b33f8a11b2d1582d6b5690043c82c0` is not in the repository's
-history. The reviewed pages at it are preserved as plain files under
-`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
-`evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its
-original path in `provenance.json` there; the author program that leg 5
-replays is the archive in `../assets/frozen_author_rerun/`.
+graded report is preserved beside the legs as `report.txt`. The report
+and `README.txt` are the verifier's documents, edited in place under
+convention 9: the node and its branch are written by role; the subject
+revision, paths, legs, findings and verdict are the reviewed text.
+Revision `1daf126307b33f8a11b2d1582d6b5690043c82c0` is not in the
+repository's history. The reviewed pages at it are preserved as plain
+files under `../assets/frozen_subject/`: `_index.md.txt`,
+`_proof.md.txt`, `evidence__index.md.txt` and `evidence_main.py.txt`,
+each mapped to its original path in `provenance.json` there; the author
+program that leg 5 replays is the archive in
+`../assets/frozen_author_rerun/`.
 
 **What it establishes.** The refutation locus, by exact enumeration:
 the six word<->class maps on `Z/2^s` are each bijections onto `{0,1}^s`

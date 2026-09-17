@@ -30,8 +30,8 @@ count mutation to the collapsed h0 interval.
 ***
 
 **The verdict of record.** An isolated fresh-context non-author steward
-pass (vehicle `main.collatz.verify_pinch_bridge`, lot 1, at the root's
-pen) audited this route frozen at pinned commit
+pass (the independent verification node, lot 1, at the root's pen)
+audited this route frozen at pinned commit
 `363fde285d4b853069cfe1c820ea5d7b50278498` and returned
 **REFUTED-AS-STATED** on three auditable claim surfaces:
 

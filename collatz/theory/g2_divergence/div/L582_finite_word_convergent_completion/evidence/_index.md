@@ -56,8 +56,8 @@ two `[PASS]` lines and `all L582 checks passed` = green.
   maximal proper-divisor powers (3^{O-1} and 2·3^{O-2}) miss 1,
   mod 3^O.
 - **Independent verify leg (non-author, preserved runnable):**
-  `verify/verify_l582.py`, the adopted keeper leg of the pooled verify
-  steward `main.collatz.g2p.verify_g2p_pool2`, with its exact witness
+  `verify/verify_l582.py`, the adopted keeper leg of the pool2 verify
+  steward, with its exact witness
   table `verify/completion_table.jsonl` and a self-contained in-repo
   rerun recipe on
   [[theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/_index|verify/]]

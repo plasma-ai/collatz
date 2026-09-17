@@ -46,7 +46,10 @@ location-adaptations: the repo root is resolved via
 climb, and the printed rerun instructions (`README.txt` and
 `run_all.sh`'s header comment) name the adopted committed path where
 the seed named the verifier workspace path. The graded report is
-preserved beside the legs as `report.txt`. Revision
+preserved beside the legs as `report.txt`; it and `README.txt` are the
+verifier's documents, edited in place under convention 9 to name the
+author branch and the verification vehicle by role, with their subject
+revision, paths, read scopes, findings and verdict unchanged. Revision
 `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
 history. The reviewed pages at it are preserved as plain files under
 `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,

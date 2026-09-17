@@ -36,7 +36,7 @@ demonstrated failing input. Expected verdict: refuted-as-stated.
 
 ***
 
-Independent harness by `main.collatz.g0.verify_pool8`, assessing frozen
+Independent harness by the verification node of pool 8, assessing frozen
 pin `5204a79cc259b282121763f233f2bc7486dde708`. The mathematical checks
 are the verifier's. Relocation changes only bootstrap and invocation
 paths: scratch uses the system temporary directory, and an unused

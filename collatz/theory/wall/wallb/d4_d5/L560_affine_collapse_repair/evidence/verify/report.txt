@@ -2,10 +2,10 @@
 
 ## Header block
 
-- **Vehicle:** verify steward `presail.collatz.wallb.verify_l560` — a spawned
-  fresh-context verify child under `wiki/nodes/verify.md`, commissioned by
-  `presail.collatz.wallb`. Single claim; no batch.
-- **Branch:** `presail.collatz.wallb`; **pinned commit:**
+- **Vehicle:** the independent verification node — a spawned fresh-context
+  verify child under `wiki/nodes/verify.md`, commissioned by the author
+  node. Single claim; no batch.
+- **Branch:** the author branch at freeze; **pinned commit:**
   `1daf126307b33f8a11b2d1582d6b5690043c82c0`.
 - **Frozen artifact read** (committed bytes only, extracted by
   `git archive 1daf126307b33f8a11b2d1582d6b5690043c82c0
@@ -304,7 +304,7 @@ The proof's validity rides on exactly one consumed premise: **L167**
 compound closure) — cited, never re-proved, per the seed's foundations
 block. At filing time L167 stands **proved, tier 1** in BOTH readings of
 the live ledger: this branch's `math/lemmas.md` (frozen at the pin) and the
-commissioning parent's current tip (`presail.collatz.wallb` =
+commissioning parent's current tip (the author branch at
 `96045482f66e…`, whose L167 row reads proved / tier 1). The dependency is
 not in flight; no dual reading is required. L204 appears only as a
 refutation/identification target (its false figures are quoted to be
@@ -327,8 +327,8 @@ No batch-internal dependencies (single-claim report).
 - **Four isolation facts, each read from command output:**
   1. Worktree committed-clean throughout (only this node's own scaffold,
      its session estate seed); no `MERGE_HEAD`,
-     no conflict markers; `git log --merges presail.collatz.wallb..HEAD`
-     prints nothing — no merge commit on this branch.
+     no conflict markers; `git log --merges` from the author branch to
+     `HEAD` prints nothing — no merge commit on this branch.
   2. Merge-base against the parent recorded at first iteration as
      `1daf126307b33f8a11b2d1582d6b5690043c82c0` and re-read at filing time:
      unchanged (the parent tip advanced to `96045482f66e…` after the
@@ -371,5 +371,5 @@ No batch-internal dependencies (single-claim report).
 - Harness: the node's attack harness, adopted whole at `evidence/verify/`
   in this claim directory (`run_all.sh` exit 0 verified; in the node,
   `scripts/test.sh` invoked it).
-- Verdict radioed to `presail.collatz.wallb` at priority 7 with the filed
-  report path and the pin.
+- Verdict radioed to the commissioning author node at priority 7 with the
+  filed report path and the pin.

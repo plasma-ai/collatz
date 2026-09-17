@@ -51,8 +51,8 @@ mathematical identities. No tier motion is asserted here.
 
 ## Verifier and frozen artifact
 
-- Independent verifier: `main.collatz.g0.verify_corner_pool3`.
-- Author branch at freeze: `main.collatz.g0`.
+- Independent verifier: the fresh-context verification node.
+- Author branch at freeze: the author's branch, pinned at the commit below.
 - Pinned commit: `cc80536bce517002b68f5ef7319a0ccdbaa940da`.
 - Frozen paths read, all from `git archive` at that pin:
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
@@ -98,13 +98,13 @@ mathematical identities. No tier motion is asserted here.
 
 ## Independence
 
-The fresh-context verifier was `main.collatz.g0.verify_corner_pool3`,
-distinct from the author `main.collatz.g0`. The verifier started without
-tracked residue or merged author changes and read each claim only through
-`git archive` at `cc80536bce517002b68f5ef7319a0ccdbaa940da`. The frozen
-path inventory above defines the audited subject. No author working tree,
-author message, or subscribed feed informed the mathematical assessment;
-automatically configured feeds were removed before any message was consumed.
+The fresh-context verifier was the independent verification node, distinct
+from the author's branch. The verifier started without tracked residue or
+merged author changes and read each claim only through `git archive` at
+`cc80536bce517002b68f5ef7319a0ccdbaa940da`. The frozen path inventory above
+defines the audited subject. No author working tree, author message, or
+subscribed feed informed the mathematical assessment; automatically
+configured feeds were removed before any message was consumed.
 
 All four assessments concern that same revision. The older profile revision
 `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa` predates the repaired
@@ -781,11 +781,11 @@ positive-side count with the all-sign count; and the broadened/drop-correction
 ((2,2)) witness.
 
 The frozen author command was separately rerun from archived bytes with a
-five-minute bound. It printed all 34 pass rows [corrected by pool4:
-44 PASS rows — 24 theorem rows and ten depth-two rows twice] and
-`L574 EVIDENCE: ALL LEGS PASS`. The regenerated `depth2.tsv` was byte-identical
-to the committed 10,396-line file at the pinned commit, and the summary was
-byte-identical to its committed file.
+five-minute bound. It printed all 34 pass rows [corrected by the later
+independent re-verification: 44 PASS rows — 24 theorem rows and ten depth-two
+rows twice] and `L574 EVIDENCE: ALL LEGS PASS`. The regenerated `depth2.tsv`
+was byte-identical to the committed 10,396-line file at the pinned commit, and
+the summary was byte-identical to its committed file.
 
 Disjointness is structural. The author obtains (T) from fixed-point integer
 atanh series and a degree-eight exponential enclosure; the verifier uses

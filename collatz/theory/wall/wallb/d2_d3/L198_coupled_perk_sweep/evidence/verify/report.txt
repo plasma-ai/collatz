@@ -3,9 +3,9 @@
 ## Header block
 
 - **Vehicle:** `verify_l198` — a spawned verify child under the verify
-  charter (`wiki/nodes/verify.md`), commissioned by
-  `presail.collatz.wallb`; branch `presail.collatz.wallb.verify_l198`.
-- **Frozen artifact:** branch `presail.collatz.wallb`, pinned commit
+  charter (`wiki/nodes/verify.md`), commissioned by the author branch's
+  commissioning manager; run on its own verification branch.
+- **Frozen artifact:** the author branch at freeze, pinned commit
   `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. All artifact reads were
   committed bytes via `git archive <pin>` into this node's scratch —
   never any working tree.
@@ -229,8 +229,8 @@ source accurately.
 
 ## (e) Dependency check — dual readings (cited rows are in flight)
 
-Evaluated against the live `math/lemmas.md` (branch
-`presail.collatz.wallb`, committed bytes) at verdict-filing time:
+Evaluated against the live `math/lemmas.md` (the author branch,
+committed bytes) at verdict-filing time:
 L195 `proved`/0, L196 `proved`/0, L197 `proved`/0, L200 `proved`/0,
 L201 `proved`/1, **L301 `refuted`/0**. L301 was already `refuted` in
 the ledger AT THE PIN — L198's statement cited a refuted row at freeze
@@ -353,12 +353,11 @@ described above.
 - **The four isolation facts** (each read from command output this
   iteration):
   1. Worktree committed-clean at PREPARE; no `MERGE_HEAD`, no conflict
-     markers; `git log --merges presail.collatz.wallb..HEAD` prints
+     markers; `git log --merges` from the author branch to HEAD prints
      nothing — no merge commit on this branch.
-  2. Merge-base against the parent:
-     `git merge-base HEAD presail.collatz.wallb` =
-     `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, recorded at the first
-     iteration and unmoved (identical to the pin).
+  2. Merge-base against the parent: `git merge-base` of HEAD and the
+     author branch = `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, recorded
+     at the first iteration and unmoved (identical to the pin).
   3. The pinned commit resolves:
      `git cat-file -e 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` — ok,
      re-confirmed this iteration.

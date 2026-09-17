@@ -1,5 +1,5 @@
 #!/bin/bash
-# Verify harness for L199 (node presail.collatz.wallb.verify_l199).
+# Verify harness for L199, written by the independent verification node.
 # Runs every attack/reproduction leg; exits 0 iff all pass.
 #
 # Discipline: exact integer arithmetic on every claim-bearing path (no

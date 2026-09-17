@@ -1,6 +1,6 @@
 {
   "kind": "L3G_grader_actual_reads_portable_edition",
-  "node": "main.l3_fidelity_grader",
+  "node": "the grader session (Claude Fable 5.1)",
   "pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "scope_note": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original path and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under ../examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history. Every changed field is recorded in RETENTION.json.",
   "hash_only_touches": [

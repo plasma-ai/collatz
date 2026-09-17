@@ -40,8 +40,8 @@ only, deterministic, exit 0 = green. Every rerun below uses only
 committed bytes — `tmp/` paths are git-excluded scratch outputs.
 
 **Leg 1 — `verify_l582.py` (the pooled verification harness).**
-Author: the isolated pooled verify steward
-`main.collatz.g2p.verify_g2p_pool2`, charged to refute L582 frozen at
+Author: the isolated pool2 verify steward, an independent
+verification node, charged to refute L582 frozen at
 pin `dc7eab8c759a9aad567565a1301e03056373abae`; verdict
 **refutation-failed** on the whole statement. Structurally disjoint
 from `evidence/main.py`: it composes the affine branches for the
@@ -73,8 +73,8 @@ n_E = (2^E − carry)/3^O plus the independently enumerated residue,
 endpoint exponent, finite-prefix D3 values, pd positions, and largest
 post-cutoff score.
 
-**Leg 2 — `audit_record.py` (the 4.11 record audit).** Author: verify
-steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7), charged against
+**Leg 2 — `audit_record.py` (the 4.11 record audit).** Author: the
+pool4 verify steward (2ea1eea7), charged against
 the L582 verification RECORD frozen at pin
 `97dee8c3ceefca73a2079e4a4250a6d240d02449` — not against the row's
 mathematics. A third route: it resolves the record's cited references
@@ -100,3 +100,9 @@ pinned to the pre-repair record, so its findings stand as a frozen
 record even now that the bundle exists. Teeth (each must exit
 nonzero): `--tooth corrupt_first_E`, `--tooth ignore_adoption_gap`,
 `--tooth ignore_recipe_gap`, `--tooth ignore_grader_gap`.
+
+The fidelity report is the fidelity steward's document, edited in place
+under convention 9: its vehicle and freeze lines name the steward and
+the author branch by role, and its dependency-check command is written
+against the parent commit it read; the pinned commit, read surface,
+findings and verdict are unchanged.

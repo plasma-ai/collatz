@@ -26,9 +26,10 @@ The [original source map](assets/SOURCE_MAP.md.txt) records the clause-level
 findings, fourteen separately labeled consumer excerpts and four-way account of
 rendering, display, contextual reading and assessment. Both are the reviewer's
 documents, findings theirs; their per-file digests, the inventories of
-repository operating-policy files and deployed operating files, and the
-delivery-marker sentences were taken out under convention 9, and their subject
-revision, paths, scope and verdict are unchanged.
+repository operating-policy files and deployed operating files, the
+delivery-marker sentences and the reviewer's deployment identifier were taken
+out under convention 9, and their subject revision, paths, scope and verdict
+are unchanged.
 
 ## Frozen subject and filing boundary
 

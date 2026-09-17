@@ -12,9 +12,9 @@ updated: 2026-09-05T00:54:50Z
 
 ## Header block
 
-- **Verify vehicle:** `main.collatz.research.verify_cycle2`, an isolated
+- **Verify vehicle:** the independent verification node, an isolated
   second-cycle verify steward and not an author or consumer of the package.
-- **Frozen branch and commit:** `main.collatz.research` at
+- **Frozen subject:** the author branch at freeze, commit
   `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
 - **Lot A claim page:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index.md`.
@@ -41,9 +41,8 @@ updated: 2026-09-05T00:54:50Z
   `math/g2_divergence/b2/L34_ghost_ray_divergence/_proof.md` was read to audit
   the new ray's class-A membership argument.
 - **Method and dependency surfaces:** the checklist and contract were read from
-  `wiki/nodes/verify.md`; the dependency ledger was read only as the parent
-  branch's committed bytes with
-  `git show main.collatz.research:math/lemmas.md`.
+  `wiki/nodes/verify.md`; the dependency ledger was read only as the author
+  branch's committed bytes of `math/lemmas.md`.
 - **Lot B claim page:**
   `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
 - **Lot B code tree:**
@@ -64,9 +63,9 @@ updated: 2026-09-05T00:54:50Z
   `math/g2_divergence/L419_coset_minimum_reduction/routes/transport_window_induction/_index.md`.
   The sibling route was read only to determine whether it, rather than the
   frozen STEPCL tree, carried the docketed strengthened transport lemma.
-- **First-cycle record read, not evidence:** verifier report commit
-  `2d729e2a`, attributed to `main.collatz.research.verify_postrepair`, was
-  read solely to exclude its STEPCL algorithms from the independent route.
+- **First-cycle record read, not evidence:** the first-cycle verification
+  node's report at commit `2d729e2a` was read solely to exclude its STEPCL
+  algorithms from the independent route.
   Those algorithms are recorded in the separation assessment below.
 
 - **Filing-time ledger read:** the parent-branch ledger read at filing is
@@ -76,8 +75,8 @@ updated: 2026-09-05T00:54:50Z
 ## Independence
 
 - **Committed-clean/no-merge boundary.** PREPARE printed a committed-clean
-  worktree, absent `MERGE_HEAD`, and no merge commit in
-  `main.collatz.research..HEAD`. The Lot B boundary recheck again printed
+  worktree, absent `MERGE_HEAD`, and no merge commit between the author
+  branch and `HEAD`. The Lot B boundary recheck again printed
   `MERGE_HEAD absent` and no merge commit. Only the verifier's own
   assessment material changed; no corpus path was edited.
 - **Merge-base and the pre-adjudicated outward merge.** The original isolation
@@ -89,7 +88,7 @@ updated: 2026-09-05T00:54:50Z
   pre-adjudicated outward-integration case recorded at the first pass: the
   parent contains merge `5f2b16df` of this node through commit `4c69f8d4` and
   no parent byte entered the worktree. After Lot A's own commit, neither tip is
-  an ancestor of the other and `main.collatz.research..HEAD` contains exactly
+  an ancestor of the other and the commits past the author branch are exactly
   this node's Lot A commit `c58c8283`; the literal base remains `4c69f8d4`.
 - **Pin resolution.** `git cat-file -t
   481aa091a36a0ab7c77f9bca3de595b024b3ff88` printed `commit`.

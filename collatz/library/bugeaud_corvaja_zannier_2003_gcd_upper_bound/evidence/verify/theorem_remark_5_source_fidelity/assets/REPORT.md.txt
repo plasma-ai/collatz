@@ -11,9 +11,9 @@ application, or tier verdict.
 
 ## Subject and independence
 
-Reviewer: the isolated CLI Codex/gpt-6-astra surveyor session for assignment
-B033_BCZ_R, node main.lib_b033_bcz_r. This is a focused examination charged to
-refute source fidelity, neither report grading nor a whole-statement audit.
+Reviewer: the isolated CLI Codex/gpt-6-astra surveyor session on the library
+review node for this source. This is a focused examination charged to refute
+source fidelity, neither report grading nor a whole-statement audit.
 
 Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
 Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.

@@ -120,8 +120,7 @@ LATE-PHASE-COMPLETION gap are untouched). The separators L260/L261
 ## Verification record
 
 Adjudicated **refuted-as-stated** on the report of an independent
-fresh-context verification (label main.collatz.g2p.verify_g2p_pool4,
-commit 2ea1eea7), jointly with
+fresh-context verification (report commit 2ea1eea7), jointly with
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/diagonal_exposure_wall/_index|diagonal_exposure_wall]];
 this page is repaired to the surviving core. Defects found here:
 

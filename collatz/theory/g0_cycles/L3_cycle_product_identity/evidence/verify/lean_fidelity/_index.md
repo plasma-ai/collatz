@@ -23,10 +23,10 @@ editions.
 
 ***
 
-The independent Codex examiner `main.l3_fidelity_examiner` returned
+The independent Codex examiner, a fresh blind sealed session, returned
 **refutation-failed** for the complete semantic correspondence between L3's
-frozen prose and `Collatz.L3.statement`. The distinct grader
-`main.l3_fidelity_grader` (Claude Fable 5.1) accepted that finding for the
+frozen prose and `Collatz.L3.statement`. The distinct grader, a fresh blind
+sealed Claude Fable 5.1 session, accepted that finding for the
 shared scope, all five clauses, their consequence sentences and their
 conjunction. The [examiner report](assets/examiner/REPORT.md), its
 [exact structured report](assets/examiner/REPORT.json), the
@@ -162,6 +162,14 @@ GRADING.md are disclosed editions whose changes the two RETENTION.json files
 list. Historical references to later grading in unchanged examiner prose or
 REPORT.json describe that report at completion; the integrator notice records
 the subsequent acceptance.
+
+The examiner REPORT.md reviewer line, both RETENTION.json files, the grader
+ACTUAL_READS.json, BINDINGS.json and the promotion DECISION.json name the
+examiner and grader by role and model, edited in place under convention 9;
+the two RETENTION.json files and PROJECTION.json disclose the changes to the
+records they cover, and the verdicts, subject revisions, paths and dates are
+unchanged. The preserved snapshots, including REPORT.json and GRADING.json,
+keep the session names the examiner and grader wrote.
 
 The [examiner inventory](assets/examiner/ACTUAL_READS.json) and
 [grader inventory](assets/grader/ACTUAL_READS.json) distinguish repository,

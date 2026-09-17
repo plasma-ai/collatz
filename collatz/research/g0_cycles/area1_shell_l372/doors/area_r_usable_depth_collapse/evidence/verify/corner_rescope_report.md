@@ -76,10 +76,9 @@ finding only; it moves neither a tier nor the door’s bar.
 
 ## Vehicle and frozen artifact
 
-- Verify vehicle: `main.collatz.g0.verify_corner_pool4`.
-- Verifier branch: `main.collatz.g0.verify_corner_pool4`.
-- Author branch at freeze: `main.collatz.g0`.
-- Pinned commit:
+- Verify vehicle: the independent verification node, on its own branch cut
+  from the author branch.
+- Author branch at freeze, pinned commit:
   `42d65f4366d45736499f7c469a453643ab532b87`.
 - Frozen paths read from committed bytes:
   - `math/g0_cycles/L575_corner_deviation_gap_fence/_index.md`
@@ -191,13 +190,12 @@ finding only; it moves neither a tier nor the door’s bar.
 
 ## Independence
 
-The fresh-context verifier was `main.collatz.g0.verify_corner_pool4`,
-distinct from the author `main.collatz.g0`. It started without tracked
-residue and accepted no upstream merge. Each of the six assessments used a
-fresh committed-byte extraction at
-`42d65f4366d45736499f7c469a453643ab532b87`, with the scope recorded in
-the frozen inventory above. No author working-tree content was read, and
-scratch from another assessment was not adopted.
+The fresh-context verifier was the independent verification node, distinct
+from the author node. It started without tracked residue and accepted no
+upstream merge. Each of the six assessments used a fresh committed-byte
+extraction at `42d65f4366d45736499f7c469a453643ab532b87`, with the scope
+recorded in the frozen inventory above. No author working-tree content was
+read, and scratch from another assessment was not adopted.
 
 No author message or subscribed feed informed the verification. Automatically
 configured author feeds were removed before any message was consumed, and no
@@ -761,9 +759,9 @@ The strongest whole-row attack **succeeded** at the dependency boundary:
 
 ```sh
 python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
-  --repo-root . --parent-branch main.collatz.g0
+  --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a
 python3 math/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/verify/corner_rescope/dependency_attack.py \
-  --repo-root . --parent-branch main.collatz.g0 --controls
+  --repo-root . --parent-branch 88a7966938475d1a5adb3c57bcbbafb88436a75a --controls
 ```
 
 The first printed `REFUTATION EXHIBITED`: L575 is tier 0 live and lot 1 is

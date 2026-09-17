@@ -103,8 +103,10 @@ statement and finding is theirs. The source map's input inventory lists the
 mathematical inputs only; the operating-environment files the examiner could
 read (repository instructions, wiki conventions, campaign guides and the
 deployed node files) are named in prose as isolation facts and omitted from
-the inventory because they are not mathematical inputs. The reviewed source
-pages are preserved under `assets/subject/` as described above.
+the inventory because they are not mathematical inputs. The reviewer's
+deployment identifier was taken out under convention 9; the subject revision,
+paths, read scopes, findings and PASS verdict are unchanged. The reviewed
+source pages are preserved under `assets/subject/` as described above.
 
 The examiner's three page images, the input manifest, rendering record and
 reconstruction helper, and the delivery marker from the original return are

@@ -191,9 +191,8 @@ under the twin) and the label transport that carries residue alphabets
 across it. The supply is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571]] clause (i),
 which carries the package at tier 1 — the whole L571 statement survived
-independent fresh-context adversarial verification (pooled verify
-steward, node `main.collatz.g2p.verify_g2p_pool3`, lot 1, its report
-retained as
+independent fresh-context adversarial verification (the pooled verify
+steward, lot 1 of its report at commit `50226448`, retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
 tier-1 verification report kept under L571's evidence/verify/]];
 refutation-failed, fenced to the pinned statement's witnessed inventory)
@@ -216,8 +215,8 @@ the gate). Until that graded pass, the cards and ledger state the
 truth, and the remaining chain is named.
 
 **Verification record.** The repointed whole row was adjudicated
-**refuted-as-stated** on the report of verify steward
-main.collatz.g2p.verify_g2p_pool5 ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]) — the
+**refuted-as-stated** on the report of the later pooled verify steward
+(commit `048ffdbd`; [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]) — the
 verdict binds to the frozen, self-contained M1–M5 reconstruction and
 its repointed supply, never to the cited external paper — and this
 record repairs the row's account to its surviving strength. Survives:
@@ -271,8 +270,8 @@ remains un-claimed.
   of this row's supply rows, sequenced behind the root's verify
   docket #1, the L195/L196/L200 verification pass (the unverified
   roots under the d2_d3 lifts), which has not landed.
-- [x] Repoint record adjudicated refuted-as-stated by verify steward
-  main.collatz.g2p.verify_g2p_pool5 ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]); repairs
+- [x] Repoint record adjudicated refuted-as-stated by the later pooled
+  verify steward ([[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|its retained lot-6 report]]); repairs
   applied: the record re-scoped to the surviving legs with the M3/M4
   gaps stated (the verification record above), the decorative L204
   dependency edge dropped, the stale marker kept.

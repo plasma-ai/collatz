@@ -15,8 +15,7 @@ from this reviewer's observations.
 
 ## Subject and independent reviewer
 
-Reviewer: the isolated surveyor session on the independent verification node,
-assignment `B070_MAHLER_R`, commission `collatz-library-readiness-20260909`.
+Reviewer: the isolated surveyor session on the independent verification node.
 The frozen subject is commit `80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, tree
 `3d633a9132796aae172487c05aa93c4e6c389c7f`.
 

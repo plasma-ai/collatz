@@ -182,8 +182,8 @@ consequence does not alter L393's own tier-0 warrant.
 
 **Repair record.** The statement's earlier consequence sentence ("the
 cell's emptiness is what makes the factorization exact") was refuted
-as stated by independent adversarial verification (the isolated verify
-verifier `main.collatz.verify_l393a`, report at `a6e54796`, with the
+as stated by independent adversarial verification (an isolated
+fresh-context verify steward, report at `a6e54796`, with the
 verdict accepted by a non-author grader): the
 displayed equivalence holds by the partition alone, in both
 directions, with clause (b) used in neither — exhaustive cell logic,
@@ -197,10 +197,10 @@ consumer.
 
 **Verification record (clauses (a)+(b), the owner's grade).** The
 REPAIRED statement of clauses (a)+(b) has survived TWO independent
-fresh-context adversarial cycles: the front's pooled verify steward
-`main.collatz.g2p.verify_g2p_pool4` (lot 1, report committed in its
-node tree), and the root's regrade steward
-`main.collatz.verify_l393a_regrade` (disjoint harness, git-archive
+fresh-context adversarial cycles: the pool4 verify steward (lot 1,
+report committed at 2ea1eea7 under its runtime root, read with
+`git show 2ea1eea7:.fractal/main.collatz.g2p.verify_g2p_pool4/REPORT.md`),
+and a separate regrade steward (disjoint harness, git-archive
 isolation, blind to the first cycle; verdict REFUTATION-FAILED on the
 complete bounded (a)+(b)-repaired docket; report committed at
 6b3e19e1). The tier-1 warrant for clauses (a)+(b) therefore stands on
@@ -234,13 +234,14 @@ door.
   -- close the two bands at the 2^j/j^{2+eps} count shape, against the O0-O4
   obstruction inventory.
 - [x] Clauses (a)+(b) received an independent fresh-context
-  adversarial verification (the `main.collatz.verify_l393a` steward):
+  adversarial verification (the isolated verify steward reporting at
+  `a6e54796`):
   refuted-as-stated on the exactness-attribution sentence alone; the
   factorization, emptiness, one-way scope, and dip cost all survived;
   repaired in place (shape 1, narrow kill(DIV) kept).
 - [x] The REPAIRED (a)+(b) statement survived two further independent
-  fresh-context cycles (`main.collatz.g2p.verify_g2p_pool4` lot 1;
-  `main.collatz.verify_l393a_regrade`, refutation-failed, disjoint
+  fresh-context cycles (the pool4 verify steward, lot 1; the regrade
+  steward reporting at `6b3e19e1`, refutation-failed, disjoint
   harness) — the tier-1 warrant for (a)+(b) stands on the tree; see
   the verification record. The row's tier is held at 0 by (c)+(d)
   alone.

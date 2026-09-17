@@ -16,9 +16,9 @@ independent tier, consumer application, or whole-route acceptance is claimed.
 
 ## Subject, reviewer, and exact scope
 
-Reviewer: the isolated CLI Codex context `main.lib_b041_cz_r`, assignment
-`B041_CZ_R`, under commission `collatz-library-readiness-20260909`.
-This context did not author, collaborate on, or previously build on the subject.
+Reviewer: the isolated CLI Codex context on the library review node for this
+source. This context did not author, collaborate on, or previously build on the
+subject.
 
 Frozen commit: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
 Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
@@ -192,7 +192,7 @@ inspected; other worktrees and `.codex/config.toml` stayed excluded.
 The own subscription table was observed empty after startup before primary or
 standalone subject reading, again at the preparation boundary, and at WORK
 entry immediately before those reads, and at the pre-delivery boundary. The first observation's watermark was
-`as of 2026-09-11T04:50:37Z (acting as main.lib_b041_cz_r)`.
+`as of 2026-09-11T04:50:37Z`, recorded against the reviewer's own node.
 Required manifests and operating documents preceded that first query. The input
 manifest was read in full and contains quoted card statement/status and consumer
 prefix bytes; those permitted embedded quotations were therefore exposed before

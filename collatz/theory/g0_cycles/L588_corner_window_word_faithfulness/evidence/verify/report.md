@@ -16,9 +16,9 @@ commands use the verifier harnesses at their current repository locations.
 
 ## Auditor and frozen subject
 
-- **Independent auditor:** `main.collatz.g0.verify_area2_shell`, distinct from
+- **Independent auditor:** the independent verification node, distinct from
   the authoring chain.
-- **Source branch:** `main.collatz.g0`.
+- **Source branch:** the G0 author branch, frozen at the commit below.
 - **Pinned commit:** `2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa`.
 - **Frozen L587 surfaces read:**
   `math/g0_cycles/L587_single_seam_shell_all_magnitudes/_index.md`;
@@ -62,7 +62,7 @@ contained the audited subject files.
 All author material and author-code reruns used that archive, never an author's
 working tree. Automatically enabled parent-message subscriptions were removed
 before any message was consumed. The only live source read was
-`git show main.collatz.g0:math/lemmas.md`, solely for the dependency check in
+the G0 author branch's `math/lemmas.md`, solely for the dependency check in
 part (e); it did not supply the candidate statement or proof. The independent
 harnesses and mathematical findings below retain the assessment's substantive
 record.
@@ -396,10 +396,11 @@ candidate's threshold-success loop.
 
 The card declares `depends_on: []`, faithfully. L1, L2, L369, L370, and L371
 appear only as convention or constant cross-checks, and the proof explicitly
-re-derives every fact used. The sole sanctioned live command
+re-derives every fact used. The sole sanctioned live command, reading the G0
+author branch's `math/lemmas.md` (anchored here to the pinned commit),
 
 ```sh
-git show main.collatz.g0:math/lemmas.md |
+git show 2d3af2e8fd11b7eb45d4180b5758a18ad6b8d5aa:math/lemmas.md |
   rg '^\| L(1|2|328|337|369|370|371|372|375|588) \|'
 ```
 

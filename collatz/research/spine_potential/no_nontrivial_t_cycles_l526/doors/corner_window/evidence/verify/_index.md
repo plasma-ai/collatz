@@ -46,3 +46,8 @@ the ~1.681 ratio, and the failing control are the root countersign's
 booking (pool9 Lot 2)"); this copy makes the avoid-side leg re-runnable
 from the corpus after node teardown. Committed logs are provenance
 only — re-run before trusting.
+
+`report.md` is the verifier's own five-lot report, filed whole. Its
+header was edited in place under convention 9: the frozen commit, the
+read paths, the lot scope and every verdict are the filed ones, and the
+reviewer is named by role.

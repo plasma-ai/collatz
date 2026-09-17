@@ -2,7 +2,7 @@
 
 Independent attack and verification harness for the whole-row
 verification of L198 at pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
-(branch `presail.collatz.wallb`, claim directory
+(the author branch at freeze, claim directory
 `math/wall/wallb/d2_d3/L198_coupled_perk_sweep/`).
 
 Rerun everything from a clean clone of this repo:

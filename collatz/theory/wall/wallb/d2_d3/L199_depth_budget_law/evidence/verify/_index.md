@@ -49,7 +49,11 @@ resolved via `git rev-parse --show-toplevel` where the seed layout used
 a relative climb. The current launcher also puts the live repository root on
 `PYTHONPATH` for the flat `tools` package; the frozen author bytes and graded
 verdict are unchanged. The graded report is preserved beside the legs as
-`report.txt`. Revision `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in
+`report.txt`; it and the `run_all.sh` header are the verifier's documents,
+edited in place under convention 9 to name the author branch and the
+verification vehicle by role, with their subject revision, paths, read
+scopes, findings and verdict unchanged.
+Revision `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in
 the repository's history. The reviewed pages at it are preserved as plain
 files under `../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
 `doors__index.md.txt`, `doors_sporadic_deep_enders__index.md.txt`,

@@ -1,7 +1,7 @@
 {
   "kind": "accepted_grading_retention_with_portable_read_inventory",
-  "reviewer": "main.l3_fidelity_examiner",
-  "grader": "main.l3_fidelity_grader (Claude Fable 5.1, fresh blind sealed node session)",
+  "reviewer": "the independent Codex examiner (fresh blind sealed session)",
+  "grader": "the distinct grader (Claude Fable 5.1, fresh blind sealed session)",
   "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
   "subject_pin_note": "The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
@@ -27,6 +27,10 @@
     "kind": {
       "old": "L3G_grader_actual_reads",
       "new": "L3G_grader_actual_reads_portable_edition"
+    },
+    "node": {
+      "old_description": "The grader's node name.",
+      "new": "the grader session (Claude Fable 5.1)"
     },
     "scope_note": {
       "old_description": "The grader's verbatim original scope note, summarized in original_scope_note_summary.",
@@ -287,8 +291,8 @@
   ],
   "historical_role_workspaces": {
     "grader": {
-      "role_identity": "main.l3_fidelity_grader",
-      "workspace_namespace": ".fractal"
+      "role_identity": "the grader session",
+      "workspace_namespace": "the grader session's runtime root"
     }
   },
   "packaging_edition": {
@@ -322,5 +326,11 @@
     "ACTUAL_READS.json": "The sha256 and bytes members were removed from every read row and from the hash-only touch; portable_edition.original_identity was removed; the scope note and availability texts speak of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
     "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions, the three original path texts and the 22 graded inputs were removed; originals and graded inputs are listed by path. The verbatim original scope note, which carried a digest, is summarized; inventory_changes.scope_note.old_description describes it in place of the verbatim old text. subject_pin_note says that the examined revision is not in this repository's history and names the preserved subject files.",
     "unchanged": "GRADING.json is byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+  },
+  "role_citation_edition": {
+    "convention": "Filed records name reviewers by role and model, not by session, node or harness name (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
+    "ACTUAL_READS.json": "The node member names the grader by role and model; inventory_changes.node records the change. Every read row is unchanged.",
+    "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models without a session or harness name.",
+    "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   }
 }

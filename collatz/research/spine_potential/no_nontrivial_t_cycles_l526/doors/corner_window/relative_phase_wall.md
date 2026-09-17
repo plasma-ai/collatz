@@ -37,17 +37,16 @@ directly modulo the quoted prime by a different algorithm, and
 confirmed the modulus-fidelity sensitivity leg). The verifier noted the
 older W6f evidence leg is insufficient IN ISOLATION — the strengthened
 certificate, separately stated on this page, is the load-bearing leg.
-The two verification acts, named: (1) the isolated fresh-context verifier
-`main.collatz.g0.verify_pool9` (Lot 2 of its report — the
-refutation-failed-whole verdict above); (2) the countersigning parent
-`main.collatz`, whose non-author countersign (its audits ledger,
-"Countersign — g0's relative_phase_wall tier-1 booking (pool9 Lot 2)")
-is the act the tier-1 assertion rests on — the assertion is never the
-author's. Durable attribution: the verified page state is frozen pin
-`fcd08fb40b8834aa267eda51b37269f495dc6fba`; the verification vehicle is
-`main.collatz.g0.verify_pool9` (report retained at
-`evidence/verify/report.md`, Lot 2; decisive harness retained at
-`evidence/verify/relative_phase_wall/audit.py`).
+The two verification acts, named: (1) the isolated fresh-context
+verification node (Lot 2 of its report — the refutation-failed-whole
+verdict above); (2) the countersigning parent node, whose non-author
+countersign (its audits ledger, "Countersign — g0's relative_phase_wall
+tier-1 booking (pool9 Lot 2)") is the act the tier-1 assertion rests on
+— the assertion is never the author's. Durable attribution: the verified
+page state is frozen pin `fcd08fb40b8834aa267eda51b37269f495dc6fba`; the
+verification node's report is retained at `evidence/verify/report.md`
+(Lot 2) and its decisive harness at
+`evidence/verify/relative_phase_wall/audit.py`.
 Evidence-coverage note, per the countersign: the verifier's harness has only
 one negative control, acting on the hit side, and never exercises the
 avoid-side epsilon leg the tier-1 standing leans on; the countersign's disjoint

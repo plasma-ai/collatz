@@ -27,13 +27,13 @@ are candidate audit verdicts only; this report makes no tier move.
 ## Header block
 
 - Verify vehicle: `verify_d1d3_thmr`.
-- Frozen source branch: `main.collatz.research`.
+- Frozen source branch: the author branch at freeze.
 - Pinned commit:
   `000f274e3b86af8167b2a0700c6a80094d9da96b` (tree
   `7e40a55312bfb5cea5272d6f9f6b229111bbb993`).
 - Lot 1 claim/proof artifact, read as a whole at the pin: the authoring
-  cell's node-memory `obstruction_draft.md` (node branch
-  `main.collatz.research.bt_d1_d3_cell`).
+  cell's node-memory `obstruction_draft.md`, under the runtime root at
+  `git show 000f274e3b86af8167b2a0700c6a80094d9da96b:.fractal/main.collatz.research.bt_d1_d3_cell/memory/obstruction_draft.md`.
 - Lot 1 definitional context, read at the pin:
   `math/spine_potential/L526_no_nontrivial_t_cycles/leads/signed_schreier_geometry/_index.md`,
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/d1_d3_orbit_partition_enrichment/_index.md`,

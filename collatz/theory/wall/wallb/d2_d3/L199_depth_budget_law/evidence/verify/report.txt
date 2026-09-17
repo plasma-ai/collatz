@@ -2,11 +2,11 @@
 
 ## Header block
 
-- **Vehicle**: `presail.collatz.wallb.verify_l199` — fresh-context verify
-  steward under `wiki/nodes/verify.md`, commissioned by
-  `presail.collatz.wallb`.
-- **Branch**: `presail.collatz.wallb` (verifier runs on its own branch
-  `presail.collatz.wallb.verify_l199`).
+- **Vehicle**: the independent verification node — fresh-context verify
+  steward under `wiki/nodes/verify.md`, commissioned by the author
+  branch's commissioning manager.
+- **Branch**: the author branch at freeze (the verifier runs on its own
+  branch off it).
 - **Pinned commit**: `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`.
 - **Artifact read** (committed bytes only, via `git archive <pin>` into node
   scratch; never a working tree) — rooted paths:
@@ -311,9 +311,9 @@ under the concurrent wallb verification), L167 `proved`/tier 1, L196
   iteration, recorded in `memory/isolation.md`):
   1. Worktree committed-clean, no merge state: `git status` → "nothing to
      commit, working tree clean"; no MERGE_HEAD;
-     `git log --merges presail.collatz.wallb..HEAD` → empty.
+     `git log --merges` from the author branch to HEAD → empty.
   2. Merge-base against the parent branch:
-     `git merge-base HEAD presail.collatz.wallb` =
+     `git merge-base` of HEAD and the author branch =
      `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, equal to the pin,
      recorded at first iteration (16.1) — unmoved (this is the first and
      verdict-filing iteration).

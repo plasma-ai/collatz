@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T09:19:00Z
-updated: 2026-09-09T07:37:27Z
+updated: 2026-09-17T05:19:32Z
 ---
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify
@@ -23,9 +23,9 @@ updated: 2026-09-09T07:37:27Z
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/farkas_survival.py|farkas_survival.py]]: ...
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|pool5_report]]: Historical pool5 lot 5 on L571’s grading/adoption record, reproduced
-verbatim: refuted-as-stated on that record only, with no finding on
-L571’s mathematics and no tier move.
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|pool5_report]]: Historical lot 5 of the later six-lot verification on L571’s
+grading/adoption record, reproduced verbatim: refuted-as-stated on that
+record only, with no finding on L571’s mathematics and no tier move.
 
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/predicate_census.py|predicate_census.py]]: ...
 
@@ -62,14 +62,20 @@ records from the tree; the report never had a home in the corpus proper
 (theory, research, library), which is why it is filed here. The original is
 1291 lines and is read from the repository history with
 `git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`. The readable copy
-differs from it by exactly one mechanical substitution on 17 lines (28
-occurrences) of the Independence and Harness index sections, and on no line of
-the subject block or any lot section: the vehicle's own runtime directory, the
-prefix of every `harness/…` and `tmp/…` path in the report's commands, is
-written `<verify-node>/`, the placeholder the corpus's other adopted pooled
-reports use for the verify vehicle's directory, so that the copy names no
-runtime path. Substituting the vehicle's directory back for the placeholder
-restores the original byte for byte;
+differs from it by three mechanical substitutions and on no other line. The
+verification node's name is written `<verify-node>`, the placeholder the
+corpus's other adopted pooled reports use for the verify vehicle, in the
+header's vehicle and branch lines and as the prefix of every `harness/…` and
+`tmp/…` path in the Independence and Harness index sections (19 lines, 30
+occurrences), so that the copy names no node and no runtime path. The author
+branch's name is written `<author-branch>` in the two Independence facts that
+record the merge log and the merge-base against it (lines 63 and 68). In the
+four dependency-check ledger reads (lines 474, 729, 983 and 1241) the author
+branch's name is resolved to the commit the branch stood at when the lots were
+filed, `409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the Independence
+section records as the parent's most recent advance, so that each command
+replays from the repository history and prints the same rows. Substituting the
+names back at the lines listed restores the original byte for byte;
 `assets/verify_g2p_pool3_REPORT_50226448.md.gz` (made with `gzip -n`) holds the
 unmodified original bytes, which are those of the blob. Lot 1 (L571) is
 extracted on
@@ -84,10 +90,10 @@ lots are extracted verbatim on their subjects' own verification pages —
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report|lot
 4, the rung_transfer_break lead]].
 
-[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|The separately retained pool5 lot-5 report assesses the frozen grading/adoption record]].
+[[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|The separately retained lot-5 report of the later six-lot verification assesses the frozen grading/adoption record]].
 Its **refuted-as-stated** verdict is record-only, makes no finding on L571’s
-mathematics and moves no tier. The earlier pool3 report and its keeper legs
-remain distinct. The full six-lot pool5 original is read from the repository
+mathematics and moves no tier. The earlier four-lot report and its keeper legs
+remain distinct. The full six-lot original is read from the repository
 history at commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`; its readable
 copy is held at
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the first subject’s verification home]].

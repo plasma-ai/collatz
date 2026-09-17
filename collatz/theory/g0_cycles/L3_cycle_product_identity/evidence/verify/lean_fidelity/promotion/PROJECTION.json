@@ -352,6 +352,30 @@
         "operation": "rename",
         "new_member": "issuer_role",
         "reason": "Name the member by the issuer's role rather than by seat; the value is unchanged."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/name",
+        "operation": "replace",
+        "retained_value": "the independent Codex examiner session",
+        "reason": "Name the examiner by role rather than by session name (convention 9); no revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/name",
+        "operation": "replace",
+        "retained_value": "the distinct grader session (Claude Fable 5.1, fresh blind sealed)",
+        "reason": "Name the grader by role and model rather than by session name (convention 9); no revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/2/evidence",
+        "operation": "replace",
+        "retained_value": "The reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session, are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f.",
+        "reason": "Name the reviewer and grader by role and model rather than by session name (convention 9); the condition, its status and the filing revision are unchanged."
+      },
+      {
+        "json_pointer": "/root_filing/required_citations/2",
+        "operation": "replace",
+        "retained_value": "the reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session (already named on the claim page)",
+        "reason": "Name the reviewer and grader by role and model rather than by session name (convention 9); the citation requirement is unchanged."
       }
     ]
   },

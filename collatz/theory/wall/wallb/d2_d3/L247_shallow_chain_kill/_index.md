@@ -190,8 +190,8 @@ exactly: beyond-budget orbit data, the program's hunted value-reading
 object]].
 
 **Standing.** **GATE B RESOLVED; PROVED AT TIER 0.** The commissioning
-manager graded the contract-complete whole-row report of
-`presail.collatz.wallb.verify_l247_l248` against these statement bytes frozen at
+manager graded the contract-complete whole-row report of the isolated
+fresh-context verification node against these statement bytes frozen at
 `516e138917a80a8d9eecd321dd40236f87efafa1`. The mathematical verdict is
 **refutation-failed**. It verifies the displayed implication
 \(H_{\rm Fa}\Rightarrow\) "no s1 \(c=1\) member"; it does not prove

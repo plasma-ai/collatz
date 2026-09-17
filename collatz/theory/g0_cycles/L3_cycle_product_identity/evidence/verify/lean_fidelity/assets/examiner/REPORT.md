@@ -25,7 +25,7 @@ things. A false mathematical assertion shared by both would not by itself
 show a fidelity mismatch. The counterexamples in this report are to specified
 alternative readings, not a disproof of the shared five-part assertion.
 
-Reviewer: the independent Codex examiner session `main.l3_fidelity_examiner`.
+Reviewer: the independent Codex examiner session.
 The assessed isolated revision is
 `baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
 `3727c5903f32f27abdf9aab4504dcba3b5d9c391`. The commission identifies its

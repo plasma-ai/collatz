@@ -16,11 +16,11 @@ updated: 2026-08-05T00:00:00Z
 
 # research/g0_cycles/area1_shell_l372/doors/area_r_usable_depth_collapse/leads/adjacent_cluster_transport/verification_record
 
-An isolated fresh-context non-author pass (verifier
-`main.collatz.g0.verify_pool8`, frozen pin
-`5204a79cc259b282121763f233f2bc7486dde708`) audited this lead's
-re-scoped page and returned **refuted-as-stated** on page surfaces and
-a strict dependency failure, with the intended core surviving whole:
+An isolated fresh-context non-author pass (the independent verification
+node, frozen pin `5204a79cc259b282121763f233f2bc7486dde708`) audited
+this lead's re-scoped page and returned **refuted-as-stated** on page
+surfaces and a strict dependency failure, with the intended core
+surviving whole:
 the adjacent k = 2 coefficient table, the site counts, and all seven
 envelopes reproduce under an independent route (adjacent standard words
 built as phased rational mechanical words, no target script imported),

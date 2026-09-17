@@ -27,3 +27,6 @@ all-parts package and its mathematical core.
 
 Both candidate verdicts attach only to their named surface at frozen pin
 `481aa091`; later author repairs inherit neither verdict. Tier 0 throughout.
+The report is the verifier's document, edited in place under convention 9
+(node and branch names taken out); its subject revision, paths, scope, dates
+and verdicts are unchanged.

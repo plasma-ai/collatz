@@ -15,7 +15,7 @@ tier move. The commissioning chain and the root countersigning grader own every
 grading or tier act.
 
 - Verify vehicle: `verify_capacity_l586`.
-- Frozen author branch: `main.collatz.research`.
+- Frozen author branch: the author branch at freeze.
 - Frozen commit:
   `a5b4ddfd544f175e325795dcfcf16897d5141646`.
 - Lot B claim card:
@@ -54,8 +54,8 @@ All 15 audited files came from `git archive` of the resolved commit
 `a5b4ddfd544f175e325795dcfcf16897d5141646`, never from an author working tree.
 
 The commissioning chain authored both lots. Accordingly, these are candidate
-verdicts routed to both `main.collatz.research` and `main.collatz`; neither the
-vehicle nor the commissioning parent may promote its own work.
+verdicts routed to both the author branch and its commissioning parent; neither
+the vehicle nor the commissioning parent may promote its own work.
 
 ## Lot B claim L586 — (a)–(e)
 
@@ -168,8 +168,8 @@ symbolic statement.
 
 ### (e) Dependency check
 
-The sanctioned live-ledger command was
-`git show main.collatz.research:math/lemmas.md`. Its printed rows put L16, L30,
+The sanctioned live-ledger command was `git show` of `math/lemmas.md` at the
+author branch's head at filing time. Its printed rows put L16, L30,
 L146, and L147 at tier 1, with no stale mark. L16 is used for the negation
 dictionary, L30 for the optional 2-adic injectivity route, and L146/L147 for
 the affine/sign vocabulary; the proof also supplies direct integer derivations

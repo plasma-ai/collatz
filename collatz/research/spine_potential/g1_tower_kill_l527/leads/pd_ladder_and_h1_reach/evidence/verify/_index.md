@@ -2,7 +2,7 @@
 name: research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/evidence/verify
 desc: |
   Independent verification leg adopted from the repair-regrade steward
-  (verify_fence_regrade, lot 1): a disjoint finite-state attack on the
+  (lot 1, freeze 7840f2ce): a disjoint finite-state attack on the
   schedule-family theorem — exhausts every nondecreasing five-block
   prefix with depths in {21..25}, constructs each greedy word by exact
   integer power tests, recovers the schedule backwards from maximal
@@ -25,8 +25,8 @@ updated: 2026-09-05T00:54:50Z
 ## The adopted keeper leg
 
 `disjoint_schedule_space.py` is the repair-regrade steward's disjoint
-keeper leg for the schedule-family section (vehicle
-`main.collatz.verify_fence_regrade`, lot 1, judged at freeze
+keeper leg for the schedule-family section (the independent post-repair
+verification node, lot 1, judged at freeze
 `7840f2ce30cbd07cdf88029c005e29590e612c18`), adopted whole and
 preserved runnable; the checks are never edited (a check that needs
 changing gets a new leg). It imports no author evidence module and is

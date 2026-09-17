@@ -1000,7 +1000,7 @@ word outright, so the corner's live enemy set is aperiodic words only.
 ## Verification record
 
 The exact layer's four sections were adjudicated on the report of an
-independent fresh-context verifier (`main.collatz.g2p.verify_g2p_pool5`,
+independent fresh-context verifier (
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|its report for lots 1–4 retained under evidence/verify/]]), one verdict per section, this page repaired to
 surviving strength:
 

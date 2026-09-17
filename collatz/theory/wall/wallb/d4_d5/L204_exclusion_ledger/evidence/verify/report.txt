@@ -2,14 +2,14 @@
 
 ## Header block
 
-- **Verify vehicle**: `presail.collatz.wallb.verify_l204` — a spawned
+- **Verify vehicle**: the independent verification node — a spawned
   fresh-context verify steward under the verify charter
-  (`wiki/nodes/verify.md`), commissioned by `presail.collatz.wallb`.
-- **Branch**: `presail.collatz.wallb.verify_l204` (this report and the
+  (`wiki/nodes/verify.md`), commissioned by the author node.
+- **Branch**: the verification node's own branch (this report and the
   harness live on this branch only; no edit to `math/`, `wiki/`, or
   `helm/` exists here).
 - **Pinned commit**: `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`
-  (author branch `presail.collatz.wallb`).
+  (the author branch at freeze).
 - **Rooted paths read**, all from committed bytes at the pin via
   `git archive`/`git show`, never a working tree:
   - `math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md` (the claim
@@ -315,9 +315,9 @@ this row and were not examined.
 
 Read from the live `math/lemmas.md` at filing time — both from this
 node's isolated tree and, read-only via `git show` (no merge, rows
-only), from the commissioning parent's current tip
-(`7c5d0343…`, "Merge branch 'presail.collatz' into
-presail.collatz.wallb"); the two readings AGREE on all three rows:
+only), from the commissioning parent's current tip (`7c5d0343…`, a
+merge commit on the author branch); the two readings AGREE on all three
+rows:
 L204 proved/tier 0; L167 proved/tier 1, not stale; L205 proved/tier 0,
 not stale.
 
@@ -388,11 +388,10 @@ not stale.
 - **Isolation facts** (verify PREPARE profile, each read from command
   output; recorded in `memory/isolation.md`):
   1. Worktree committed-clean at every boundary (`git status`: nothing
-     to commit); no `MERGE_HEAD`; `git log --merges
-     presail.collatz.wallb..HEAD` prints nothing — no merge commit on
-     this branch.
+     to commit); no `MERGE_HEAD`; `git log --merges` from the author
+     branch to `HEAD` prints nothing — no merge commit on this branch.
   2. Merge-base against the parent:
-     `git merge-base HEAD presail.collatz.wallb` =
+     `git merge-base` of `HEAD` and the author branch =
      `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, identical to the
      first-iteration recording — the base never moved. (The parent
      branch itself has advanced to `7c5d0343…`; nothing from it was

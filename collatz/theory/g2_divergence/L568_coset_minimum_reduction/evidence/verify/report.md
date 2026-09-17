@@ -10,9 +10,10 @@ updated: 2026-09-05T00:54:50Z
 
 # Pooled fresh-context verification report
 
-- **Verify vehicle:** `main.collatz.g2p.verify_g2p_pool2`
+- **Verify vehicle:** the pool2 verify steward, an isolated fresh-context
+  verification node
 
-- **Frozen author branch:** `main.collatz.g2p`
+- **Frozen author branch:** the author branch at freeze, commit `dc7eab8c`
 
 - **Pinned commit:** `dc7eab8c759a9aad567565a1301e03056373abae`
 

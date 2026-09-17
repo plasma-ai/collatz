@@ -267,8 +267,9 @@ python3 collatz/theory/g2_divergence/z/L583_canonical_word_values_form_all_scale
 
 ## Roadmap
 
-- [x] Independent fresh-context adversarial verification ran (verify
-  steward main.collatz.g2p.verify_g2p_pool3, lot 2, its report retained as
+- [x] Independent fresh-context adversarial verification ran (the
+  pool3 verify steward reporting at commit 50226448, lot 2, its report
+  retained as
   [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|the
   retained lot-2 verification report under evidence/verify/]]):
   refuted-as-stated on three named defects — the window-price display

@@ -200,6 +200,12 @@
       "old_description": "The independence sentence naming the session that produced registration commit `88b4d390` by a campaign phase identifier.",
       "new": "This is the fresh examiner session commissioned separately from the author\nsession that produced registration commit `88b4d390`, a commit that is not in\nthis repository's history, and separately from that author's collaborators.",
       "classification": "revision-citation edition: the author session is named by role and the registration commit is placed outside this repository's history; no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old_description": "The reviewer sentence naming the examiner session by its node name.",
+      "new": "Reviewer: the independent Codex examiner session.",
+      "classification": "convention-9 edition: the examiner is named by role; no mathematical argument or verdict changed"
     }
   ],
   "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
@@ -219,8 +225,8 @@
   ],
   "historical_role_layouts": {
     "examiner": {
-      "role_identity": "main.l3_fidelity_examiner",
-      "workspace_namespace": ".fractal",
+      "role_identity": "the examiner session",
+      "workspace_namespace": "the examiner session's runtime root",
       "scratch_collection": "tmp",
       "output_bundle": "L3F",
       "output_directory": "report"
@@ -253,5 +259,11 @@
     "ACTUAL_READS.json": "The sha256 member and the matches_pin and matches_canonical_provenance_blob flags were removed from every row; availability text now speaks of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
     "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions and the two original command passages were removed; originals are listed by path.",
     "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
+  },
+  "role_citation_edition": {
+    "convention": "Filed records name reviewers by role and model, not by session, node or harness name (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
+    "REPORT.md": "One further transformation appended above: the reviewer sentence names the examiner by role.",
+    "RETENTION.json": "The historical examiner role layout names the role and its runtime root without a session or harness name.",
+    "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62; REPORT_ORIGINAL.md keeps its sealed bytes."
   }
 }

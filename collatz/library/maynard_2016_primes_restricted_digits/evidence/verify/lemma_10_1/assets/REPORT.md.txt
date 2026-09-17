@@ -4,7 +4,7 @@
 
 ## Subject, reviewer, and assumptions
 
-Reviewer: the isolated surveyor session on the independent verification node, assignment `B072_MAYNARD_R`, commission `collatz-library-readiness-20260909`.
+Reviewer: the isolated surveyor session on the independent verification node.
 
 Frozen subject commit: `fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8`.
 Frozen tree: `22e5a96adbca053bf26f8ab67747343e84844490`.

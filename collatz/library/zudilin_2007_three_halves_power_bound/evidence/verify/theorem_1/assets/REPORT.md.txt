@@ -12,8 +12,7 @@ remains unverified metadata, as distinguished below.
 
 ## Subject, reviewer, and authority
 
-Reviewer: the Codex/gpt-6-astra session on the independent verification node;
-assignment `ZUDILIN_2007_R2`, commission `collatz-library-readiness-20260909`.
+Reviewer: the Codex/gpt-6-astra session on the independent verification node.
 This is a focused source-statement fidelity review. It is not a whole-claim
 tier audit, kernel audit, or grading of a report.
 

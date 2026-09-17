@@ -8,9 +8,8 @@ and explicit application limits found no concrete mismatch. Here
 **refutation-failed** concerns only that fidelity assertion. It is not a truth,
 proof, historical-verification, application, claim-standing, or tier verdict.
 
-Reviewer: the independent CLI Codex session for `main.lib_b044_kesten_r2`,
-assignment `B044_KESTEN_R2`, commission
-`collatz-library-readiness-20260909`.
+Reviewer: the independent CLI Codex session on the library review node for
+this source.
 Frozen subject: `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
 
 The full source-page subjects are:
@@ -36,9 +35,9 @@ statement comparison; no proof-derived closure was supplied.
 
 The exact supplied Git-input manifest is retained as `INPUT_MANIFEST.json`:
 13,016 bytes.
-Its commissioned original is `inputs/B044_KESTEN_R2/INPUT_MANIFEST.json` under
-the supplied run directory. `OPERATING_INPUTS.json` separately identifies the
-accepted deployment: 2,455 bytes.
+Its commissioned original was the copy in the input directory of the run.
+`OPERATING_INPUTS.json` separately identifies the accepted deployment: 2,455
+bytes.
 `SOURCE_MAP.md` gives every input identity, allowed excerpt, actual access,
 comparison location, image identity, and reconstruction procedure.
 

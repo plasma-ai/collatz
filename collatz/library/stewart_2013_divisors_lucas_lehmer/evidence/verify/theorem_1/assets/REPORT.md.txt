@@ -6,7 +6,7 @@ The commissioned examination and private delivery checks are complete. Corpus re
 
 ## Subject and decision question
 
-Reviewer: the isolated Codex/gpt-6-astra review context assigned to `B089_STEWART_R` on the independent verification node, under commission `collatz-library-readiness-20260909`.
+Reviewer: the isolated Codex/gpt-6-astra review context on the independent verification node.
 
 Frozen subject commit: `32f81992f067a88df97639cb5ac5908582b82986`.
 

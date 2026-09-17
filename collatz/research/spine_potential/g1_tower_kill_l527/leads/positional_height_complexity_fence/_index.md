@@ -536,7 +536,8 @@ Every constant is a ratio of `2, 3, 5` from the score `A_k = 3v_k − 2k`: the
 > attained as that limit: the floor is exact on `𝒮`. The exact ratios at
 > `K_i = d_i+2` do **not** approach the limit from below: they are strictly
 > above `19/10` from `i = 58` onward — the independent post-repair
-> verifier (`main.collatz.verify_fence_regrade`) exhibited the exact
+> verifier (its pass judged at freeze
+> `7840f2ce30cbd07cdf88029c005e29590e612c18`) exhibited the exact
 > counterexample at `i = 58`, refuting this page's earlier "approached
 > from below" clause and its `≈ (9/10)(3/5)^m` deficit gloss (the author
 > evidence leg had checked indices `i < 30` only, and the observed

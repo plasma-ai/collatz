@@ -15,9 +15,11 @@ updated: 2026-09-05T00:54:50Z
 
 # Sealed verification report — six-lot frozen docket
 
-- **Vehicle:** `main.collatz.g2p.verify_g2p_pool8` (isolated verify steward).
+- **Vehicle:** the pool8 verify steward, an isolated fresh-context
+  verification node.
 
-- **Commissioning branch:** `main.collatz.g2p`.
+- **Commissioning branch:** the author branch at freeze, commit
+  `a2bc488a`.
 
 - **Frozen commit:** `a2bc488a065c1fc1c36a55e65b32f66ee06ea9fc`.
 

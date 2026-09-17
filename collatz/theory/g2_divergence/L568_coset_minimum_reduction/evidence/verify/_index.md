@@ -39,3 +39,8 @@ pooled fresh-context verdict — L568 refuted as stated — and harness/
 keeps the structurally disjoint identity-attack leg beside it, so
 the word/coset identity checks can be reproduced rather than
 trusted.
+
+The report and the verification record are the stewards' documents,
+edited in place under convention 9: their vehicle lines name each
+verification node by role, and the pinned commits, read sets, findings
+and verdicts are unchanged.

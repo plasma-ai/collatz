@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report
 desc: |
-  Historical lots 1–4 of the pool5 report on band-to-digit transfer
+  Historical lots 1–4 of the six-lot report on band-to-digit transfer
   sections A, B, D and E′, reproduced verbatim with source, shared
   sections, attribution, and the original mixed verdicts.
 tags: []
@@ -24,8 +24,10 @@ the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04).
 The original contains 1,258 lines. Its
 [readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
-The readable copy brackets two node names in eight shared-section paths and
-omits the three SHA-256 values recorded in the Independence section.
+The readable copy names the verifier, the author branch, the earlier
+verification node and the root branch by role where the original named them,
+drops the runtime-root prefix from the six harness commands, and omits the
+three SHA-256 values recorded in the Independence section.
 Original lines 137–947 are appended below without any substitution or
 reflow.
 
@@ -43,11 +45,11 @@ not the present corpus layout. The report’s `harness/` and `tmp/execute/`
 references identify the original verifier estate. Current subject homes are
 provided for navigation; no original lot path or assessed subject is repointed.
 
-**Attribution, as the report records it.** The header identifies the verify
-vehicle as `main.collatz.g2p.verify_g2p_pool5` and the author branch under
-audit as `main.collatz.g2p`. Those are the historical identities retained
-here. This archival transcription supplies no new reviewer or grader, no
-new mathematical audit, and no tier assertion.
+**Attribution, as the report records it.** The header identifies the verifier
+as the independent verification node and the subject as the author branch at
+freeze, commit `8ee55f1541b24c237907c71b685b8a01ad9d845a`. This archival
+transcription supplies no new reviewer or grader, no new mathematical audit,
+and no tier assertion.
 
 **Frozen subject.** Subject pin `8ee55f1541b24c237907c71b685b8a01ad9d845a`.
 For lots 1–4 the source block names

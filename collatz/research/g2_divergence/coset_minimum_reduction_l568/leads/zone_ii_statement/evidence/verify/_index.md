@@ -31,4 +31,6 @@ both graders named.
 independent fresh-context verification of this lead. The verifier's full
 report and runnable harness are adopted beside it (report at `report.md`,
 harness rerun via `harness/bounded_run.py`); the verdict-bearing content is
-also quoted in the grading record.
+also quoted in the grading record. Both records are edited in place under
+convention 9 (node and branch names taken out); their subject revision,
+paths, scope, dates and verdicts are unchanged.

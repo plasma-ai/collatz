@@ -10,10 +10,9 @@ The examination and final delivery checks are complete.
 
 ## Subject, primary input, and assumptions
 
-Reviewer: the independent Codex review seat `main.lib_p01r`, commission
-`collatz-library-readiness-20260909`, assignment P01R, launch
-`foundation-1743-P01-R-r01`. The accepted route is one CLI Codex session configured
-as `gpt-6-astra`, effort `max`, with no step effort override.
+Reviewer: the independent Codex review seat on the library review node for
+this source. The accepted route is one CLI Codex session configured as
+`gpt-6-astra`, effort `max`, with no step effort override.
 
 The exact subject is commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
 `84e32c39962fcc51f9245dad91a982a33a1efe25`: seven source pages beneath
@@ -71,7 +70,7 @@ not independently re-audited by this reviewer.
 
 Own subscription-table checks returned `[]` at the first post-start boundary,
 closing PREPARE boundary, and WORK entry, respectively watermarked
-2026-09-11T04:46:49Z, 04:53:04Z, and 04:55:56Z, acting as `main.lib_p01r`.
+2026-09-11T04:46:49Z, 04:53:04Z, and 04:55:56Z, for the reviewer's own node.
 The first and WORK-entry checks preceded substantive reading. STOP was absent
 under exists-or-symlink checks at reading boundaries. Native own-node time/cost
 commands were checked; work followed the shorter reported remaining clock rather

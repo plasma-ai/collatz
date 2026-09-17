@@ -163,10 +163,10 @@ verified, the anchor counterexample machine-confirmed, and a skeptic
 re-check ran green on the restated form. The cross-row note of that
 verification calls this row otherwise self-contained.
 
-**Tier 1.** The commissioning manager (the wallb restoration lane,
-label `presail.collatz.wallb`) graded the contract-complete report of
-an isolated fresh-context verifier (label
-`presail.collatz.wallb.verify_l199`) against the frozen statement at
+**Tier 1.** The commissioning manager (the wallb restoration lane, on
+the author branch) graded the contract-complete report of an isolated
+fresh-context verifier (the independent verification node, on its own
+branch) against the frozen statement at
 pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`. The verifier was
 charged to refute the whole displayed row; it restated every clause,
 attacked the horizon quantifier by exhaustive depth-forcing search

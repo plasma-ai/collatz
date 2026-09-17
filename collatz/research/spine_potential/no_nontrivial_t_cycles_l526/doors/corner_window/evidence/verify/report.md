@@ -17,21 +17,18 @@ countersigner.
 
 ## Header — vehicle, freeze, and rooted paths
 
-- Verify vehicle: `main.collatz.g0.verify_pool9` (bounded-service verify
-  steward, charged to refute).
+- Verify vehicle: the independent verification node (bounded-service
+  verify steward, charged to refute), working on its own branch.
 
-- Branch: `main.collatz.g0.verify_pool9`.
-
-- Frozen commit: `fcd08fb40b8834aa267eda51b37269f495dc6fba` on
-  `main.collatz.g0`.
+- Frozen commit: `fcd08fb40b8834aa267eda51b37269f495dc6fba` on the author
+  branch at freeze.
 
 - Frozen verifier charter read:
   `wiki/nodes/verify.md`.
 
 - Node home: `<verify-node>` below denotes the verify steward's own node
-  estate (branch `main.collatz.g0.verify_pool9`), a session home outside the
-  corpus; Lot 2's decisive audit harness is adopted beside this report at
-  `relative_phase_wall/audit.py`.
+  estate, a session home outside the corpus; Lot 2's decisive audit
+  harness is adopted beside this report at `relative_phase_wall/audit.py`.
 
 - Lot-1 claim page read:
   `math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/degree_two_carry_forms.md`.

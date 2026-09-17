@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:53:23Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T05:19:32Z
 ---
 
 # theory/wall/wallb/d4_d5/L249_affine_collapse/evidence
@@ -25,8 +25,9 @@ updated: 2026-09-05T00:54:50Z
 including negative starts. Deterministic, exact arithmetic, exit 0 = all named
 checks pass. The source report was graded void on a reporting-ceremony omission,
 so this code carries no tier or refutation warrant unless a contract-complete
-pass later adopts it. Distinct wallb_verify2 keeper legs are now adopted below;
-adoption is custody only and asserts neither tier nor refutation.
+pass later adopts it. Distinct keeper legs from the second verification pass
+are now adopted below; adoption is custody only and asserts neither tier nor
+refutation.
 
 ***
 

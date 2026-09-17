@@ -43,7 +43,9 @@ statement and finding is the examiner's. The source map's input inventory
 lists the mathematical inputs only; the operating-environment files the
 examiner could read (repository instructions, wiki conventions, campaign
 guides and the deployed node files) are named in prose as isolation facts and
-omitted from the inventory because they are not mathematical inputs.
+omitted from the inventory because they are not mathematical inputs. The
+reviewer's deployment identifier was taken out under convention 9; the subject
+revision, paths, read scopes, findings and PASS verdict are unchanged.
 
 ## Assessment and reading boundary
 

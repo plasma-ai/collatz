@@ -53,7 +53,12 @@ verbatim by the commissioning manager, with one location-adaptation in
 `leg_a_author_rerun.sh`: the repo root is resolved via
 `git rev-parse --show-toplevel` and scratch goes to a temp directory
 where the seed layout used node-dir paths. The graded report is
-preserved beside the legs as `report.txt`. Revision
+preserved beside the legs as `report.txt`; it, `README.txt` and the
+docstrings of `leg_b_forward_affine.py` and `leg_c_lemma_attacks.py`
+are the verifier's documents, edited in place under convention 9 to
+name the author branch and the verification vehicle by role, with
+their subject revision, paths, read scopes, checks, findings and
+verdict unchanged. Revision
 `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
 history. The reviewed pages at it are preserved as plain files under
 `../assets/frozen_subject_9c3fef71/`: `_index.md.txt`, `_proof.md.txt`,
@@ -88,7 +93,7 @@ warm start.
 **Gate B legs.** `l247_backward_algebra.py`, `l247_fixtures.py`,
 `l247_tc_fence.py`, `l247_gamma_sign.py`, `l247_disjoint_forward.py` and
 their shared core `l247lib.py` are adopted byte-for-byte from the
-isolated verify channel `presail.collatz.wallb.verify_l247_l248`,
+isolated verify channel of the L247/L248 batch,
 commissioned to refute the whole displayed row frozen at pin
 `516e138917a80a8d9eecd321dd40236f87efafa1` and reading committed bytes
 only. Their disjoint route never executes a backward step: it enumerates

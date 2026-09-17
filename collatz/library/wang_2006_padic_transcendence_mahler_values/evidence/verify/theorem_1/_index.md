@@ -26,8 +26,9 @@ The [original report](assets/REPORT.md.txt) identifies the omitted
 express requirement that rho be an integer; the lower bound alone was recorded.
 The [original source map](assets/SOURCE_MAP.md.txt) records every exact input
 and reading location. Both are the reviewer's documents, findings theirs; their
-per-file digests, the keeper-derivative and deployed operating-file inventories
-and the delivery-marker sentence were taken out under convention 9. Other
+per-file digests, the keeper-derivative and deployed operating-file inventories,
+the delivery-marker sentence and the reviewer's deployment identifier were
+taken out under convention 9. Other
 selected clauses and the narrow Wang/Theorem 1 attribution survived that
 review's transcription attacks.
 These are the original reviewer's findings, not a theorem disproof, application

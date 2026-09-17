@@ -27,3 +27,8 @@ all-parts package and its mathematical core.
 
 Both candidate verdicts attach only to their named surface at frozen pin
 `481aa091`; later author repairs inherit neither verdict. Tier 0 throughout.
+
+`report.md` is the verifier's own second-cycle report, filed whole. Its
+header was edited in place under convention 9: the frozen commit, the
+read paths, the lot scope, the dates and both verdicts are the filed
+ones, and the reviewer is named by role.

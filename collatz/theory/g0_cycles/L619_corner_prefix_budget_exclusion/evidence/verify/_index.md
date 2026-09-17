@@ -29,4 +29,7 @@ whole-statement audit is the open gate.
 Non-author verification record for L619. corner_rescope/ preserves the
 independent five-leg harness (exact arithmetic, planted controls that
 must flip), and corner_rescope_report records the pooled verdict —
-refutation-failed, the first verification cycle survived.
+refutation-failed, the first verification cycle survived. The report
+is the verifier's document, edited in place under convention 9,
+keeping its subject revision, paths, scope, dates and verdict and
+naming the verifier by role.

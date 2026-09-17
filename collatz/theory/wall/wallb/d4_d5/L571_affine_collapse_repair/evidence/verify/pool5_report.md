@@ -1,9 +1,9 @@
 ---
 name: theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report
 desc: |
-  Historical pool5 lot 5 on L571’s grading/adoption record, reproduced
-  verbatim: refuted-as-stated on that record only, with no finding on
-  L571’s mathematics and no tier move.
+  Historical lot 5 of the later six-lot verification on L571’s
+  grading/adoption record, reproduced verbatim: refuted-as-stated on that
+  record only, with no finding on L571’s mathematics and no tier move.
 tags: []
 sources: []
 created: 2026-09-09T06:16:54Z
@@ -25,10 +25,12 @@ with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
 repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
 Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
-The readable copy brackets two verification-node names in eight
-shared-section paths and states the Independence section’s extraction
-matches without quoting digest values. Original lines 949–1094 are
-appended below without any substitution or reflow.
+The readable copy names the verifier, the author branch, the earlier
+verification node and the root branch by role where the original named them,
+drops the runtime-root prefix from the six harness commands, and omits the
+three SHA-256 values recorded in the Independence section; that verification
+home lists each difference from the original blob. Original lines 949–1094
+are appended below without any substitution or reflow.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these
@@ -54,15 +56,15 @@ reviewer or grader, no new mathematical audit, and no tier assertion.
 `8ee55f1541b24c237907c71b685b8a01ad9d845a`. Its lot-5 block names the
 `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` pages and code at that
 pin and at judged-row pin `bfee10d38d829b5326df0e757213070aea9bde8d`.
-It also names `REPORT.md` and `harness/lot1_l571/` in the pool3 verifier’s
+It also names `REPORT.md` and `harness/lot1_l571/` in the earlier verifier’s
 runtime directory at commit `50226448`. The shared source block retains
-those original references; the separately retained pool3 report is
+those original references; that earlier four-lot report is retained as
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the earlier L571 verification report]].
 
 **Historical verdict.** **refuted-as-stated**, limited to the frozen
 **grading/adoption record**. The original verdict explicitly makes no finding
 on L571’s mathematics and moves no tier. This lot is retained separately from
-the earlier pool3 report and does not replace that report or its warrant.
+the earlier four-lot report and does not replace that report or its warrant.
 
 The in-place repairs [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/_index|L571’s card records for this lot]]
 answer its two record defects: the keeper legs adopted under

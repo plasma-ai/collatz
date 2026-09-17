@@ -16,8 +16,8 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L588_corner_window_word_faithfulness/verification_record
 
-An isolated fresh-context non-author pass (verify pool 8, lot 3;
-vehicle `main.collatz.g0.verify_pool8`, frozen pin
+An isolated fresh-context non-author pass (verify pool 8, lot 3; the
+independent verification node, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`, judged against the pool6
 repair license at base `f5846e4a723a0204af3de740b1ea7deb75f726ec`)
 regraded the repaired L588 dossier and returned **refuted-as-stated**
@@ -71,4 +71,6 @@ scope surfaces; the repairs are the owner's pen (the L619 roadmap's
 note that "adjudication and repair ride the L588 row" points exactly
 here). Until they land, the keeper README's `x = 1` label, the missing
 current-statement leg, and the unqualified j = 123 sentence stand
-refuted as stated above.
+refuted as stated above. This record is edited in place under
+convention 9, keeping its frozen pin, verdict and deciding witnesses
+and naming the verifier by role.

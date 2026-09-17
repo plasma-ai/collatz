@@ -9,9 +9,9 @@ from common import t_step
 
 def ledger_rows() -> dict[str, dict[str, object]]:
     # Self-containment repair at adoption (mechanical, per the verify-leg
-    # law): the origin leg read the ledger via the campaign branch ref
-    # `git show main.collatz.port:math/lemmas.md`; the adopted leg reads the
-    # same file from the repository working tree.
+    # law): the origin leg read the ledger as the author branch's committed
+    # `math/lemmas.md` via `git show`; the adopted leg reads the same file
+    # from the repository working tree.
     root = subprocess.run(
         ["git", "rev-parse", "--show-toplevel"],
         check=True, text=True, stdout=subprocess.PIPE,

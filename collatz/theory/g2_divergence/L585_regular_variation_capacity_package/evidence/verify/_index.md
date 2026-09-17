@@ -43,3 +43,8 @@ The shared [report.md](report.md)'s Lot 1 subject is preserved verbatim in
 This archive concerns the D1–D3 component verdicts. L585's tier-1 warrant
 rests on Lot 2 clauses 2a–2d, as recorded in
 [verification_record.md](../../verification_record.md).
+
+The report is the verify steward's document, edited in place under
+convention 9: its header block names the verification node and the
+author branch by role and reads the lot-1 artifact by `git show` at the
+pin; the pinned commit, read sets, findings and verdicts are unchanged.

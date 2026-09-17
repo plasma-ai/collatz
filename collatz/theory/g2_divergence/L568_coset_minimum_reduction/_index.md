@@ -188,8 +188,8 @@ author-side verification notes: the row stays tier 0, and only an isolated
 verify child moves tiers. Third, the elementary layer and the 18-cell
 table carry the structurally disjoint reproduction leg at
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/disjoint_harness/_index|evidence/verify/disjoint_harness/]],
-adopted with a later isolated non-author pass (vehicle
-`main.collatz.verify_l568_coset`, pin `363fde28`) that returned
+adopted with a later isolated non-author pass (a fresh-context verify
+steward dedicated to this row, pin `363fde28`) that returned
 refuted-as-stated on the pinned finite-data/reproducibility surface -- the
 elementary dictionary, the conditional reduction clause, and all 18 exact
 cells surviving by name -- see

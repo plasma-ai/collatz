@@ -17,8 +17,8 @@ updated: 2026-07-31T22:32:12Z
 
 # RESOLVE verification appendix — 135.1 (for the ledger_census_power_saving lead's evidence)
 
-Author-record attribution: detached RESOLVE assessment 135.1,
-`main.collatz.g2p` (Claude Fable 5). The retained instrument is
+Author-record attribution: detached RESOLVE assessment 135.1 by the author
+node (Claude Fable 5). The retained instrument is
 `resolve_independent.py` beside this appendix. This is a tier-0
 assessment; it does not establish independent non-author verification
 or promote a claim.

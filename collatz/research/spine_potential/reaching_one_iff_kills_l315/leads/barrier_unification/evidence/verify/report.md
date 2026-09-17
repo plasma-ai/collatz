@@ -12,9 +12,9 @@ updated: 2026-09-05T00:54:50Z
 
 ## Header block
 
-- **Verify vehicle:** `main.collatz.research.verify_cycle2`, an isolated
+- **Verify vehicle:** the independent verification node, an isolated
   second-cycle verify steward and not an author or consumer of the package.
-- **Frozen branch and commit:** `main.collatz.research` at
+- **Frozen branch and commit:** the author branch at freeze, commit
   `481aa091a36a0ab7c77f9bca3de595b024b3ff88`.
 - **Lot A claim page:**
   `math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unification/_index.md`.
@@ -44,8 +44,8 @@ updated: 2026-09-05T00:54:50Z
   are the bytes at the frozen commit above.
 - **Method and dependency surfaces:** the checklist and contract were read from
   `wiki/nodes/verify.md`; the dependency ledger was read only as the parent
-  branch's committed bytes with
-  `git show main.collatz.research:math/lemmas.md`.
+  branch's committed bytes (the filing-time ledger below) with
+  `git show 25b966fda6ee9b4f87f97c356fb869cea87f62b2:math/lemmas.md`.
 - **Lot B claim page:**
   `math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure/_index.md`.
 - **Lot B code tree:**
@@ -67,9 +67,9 @@ updated: 2026-09-05T00:54:50Z
   The sibling route was read only to determine whether it, rather than the
   frozen STEPCL tree, carried the docketed strengthened transport lemma.
 - **First-cycle record read, not evidence:** the page names verifier report
-  commit `2d729e2a`; the STEPCL section of that verifier's own report (node
-  `main.collatz.research.verify_postrepair`, in its memory at the named
-  commit) was read solely to fence off its preserved algorithms.
+  commit `2d729e2a`; the STEPCL section of that verifier's own report (the
+  first-cycle verification node's runtime record at the named commit) was
+  read solely to fence off its preserved algorithms.
 
 - **Lot B artifact authentication:** the claim page and its
   `evidence/main.py` are the bytes at the frozen commit above.

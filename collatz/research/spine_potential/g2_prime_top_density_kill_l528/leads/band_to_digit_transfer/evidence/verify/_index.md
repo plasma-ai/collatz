@@ -1,20 +1,21 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify
 desc: |
-  The retained six-lot pool5 report: source revision and path, a readable
-  copy with its substitutions recorded, and verbatim lots 1–4 for this
-  lead, with pointers to the L571 record and L302 reconstruction lots.
+  The retained six-lot report of the independent verification node: source
+  revision and path, a readable copy with its substitutions recorded, and
+  verbatim lots 1–4 for this lead, with pointers to the L571 record and L302
+  reconstruction lots.
 tags: []
 sources: []
 created: 2026-09-09T06:16:54Z
-updated: 2026-09-09T07:37:27Z
+updated: 2026-09-17T05:19:32Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|report]]: Historical lots 1–4 of the pool5 report on band-to-digit transfer
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/report|report]]: Historical lots 1–4 of the six-lot report on band-to-digit transfer
 sections A, B, D and E′, reproduced verbatim with source, shared
 sections, attribution, and the original mixed verdicts.
 
@@ -35,18 +36,26 @@ removed the runtime records from the tree. The original contains 1,258 lines
 and is read from the repository history by its blob id with
 `git cat-file -p 036eef2d02c2d85e74ba765bb658e0808158d589`.
 
-The [readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) differs from
-the original in two mechanical ways. In the shared sections, the name of the
-earlier verification node cited in the lot 5 read list is enclosed in angle
-brackets where it appears on original lines 17–18 (two occurrences), and the
-verification node’s own name is likewise bracketed in the Harness index
-commands on lines 89, 97, 105, 113, 121 and 129 (six occurrences), so that the
-bracketed names read as placeholders rather than as repository paths. In the
-Independence section (original lines 55–65) the three SHA-256 values the
-verifier recorded for its frozen extractions are omitted; the sentences
-reporting that the extractions matched are kept. All substitutions are within
-the shared subject block, Independence and Harness index; no lot section is
-changed.
+The [readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) carries every
+lot section, finding and verdict as the verifier wrote them. It differs from
+the original in three mechanical ways. In the shared sections the verify
+vehicle and the author branch under audit (original lines 5–6) are named by
+role; the earlier verification node whose report and harness the lot 5 read
+list cites (lines 17–19) is named by role at its committed record; the ledger
+and Independence sentences that named the author branch and the root branch
+(lines 26, 33–34 and 43) name them by role; and the Harness index commands
+(lines 89, 97, 105, 113, 121 and 129) drop the runtime-root prefix, so each
+names its harness file relative to the verification node’s root. The harness
+files are read from history with
+`git show 048ffdbd4cd8258dc8860dc482dab6ecab552be3:.fractal/main.collatz.g2p.verify_g2p_pool5/harness/<file>`,
+and the commands ran from the worktree root, so `--root .` is the repository
+root. The earlier node’s record is
+`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`, with
+its `harness/lot1_l571/` tree beside it. In the Independence section (original
+lines 55–65) the three SHA-256 values the verifier recorded for its frozen
+extractions are omitted; the sentences reporting that the extractions matched
+are kept. All substitutions are within the shared subject block, Independence
+and Harness index; no lot section is changed.
 
 The shared subject block (lines 1–28), Independence (29–79), and Harness
 index (80–136) remain in the full retained report. The lot pages reproduce

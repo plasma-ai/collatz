@@ -95,7 +95,7 @@ bijection step, as the statement's map bracket records]].
 (i) The named kernel declaration `Collatz.L582.claim` exists and passes
 the universal axiom audit (standard trio, no sorry, no native_decide).
 (ii) Whole-statement fidelity is confirmed by a non-author statement
-audit: the fresh-context steward `main.collatz.verify_l582_fidelity`,
+audit: an isolated fresh-context fidelity steward,
 auditing at pinned commit `5b452fa9fb5e61463189df82519fdd0ab2ec0603`,
 returned **fidelity-confirmed** — the declaration renders the ledger
 statement's four clauses without a dropped quantifier, hypothesis,
@@ -104,7 +104,7 @@ definition fenced before it contributes to the conjunction; the full
 audit report is adopted at `evidence/verify/fidelity_report.md`.
 (iii) The adversarial history beneath it: the whole statement survived
 the independent fresh-context adversarial verification of the pooled
-verify steward (label `main.collatz.g2p.verify_g2p_pool2`), charged to
+verify steward (the pool2 verification node), charged to
 refute the row frozen at pin
 `dc7eab8c759a9aad567565a1301e03056373abae`; its verdict is
 **refutation-failed** on a structurally disjoint harness — residue-first
@@ -117,9 +117,9 @@ table, and the self-contained in-repo rerun recipe live under
 pool2 grading record remains incomplete as annotated: the adjudication
 was recorded only as "the commissioning node's review seat" — the second
 grader is unnamed, and no durable pass/void grading record accompanies
-that move (found by verify steward main.collatz.g2p.verify_g2p_pool4
-(2ea1eea7); annotated here, not repaired by invention — see the
-verification record below). The tier-2 warrant does not lean on that
+that move (found by the pool4 verify steward, reporting at 2ea1eea7;
+annotated here, not repaired by invention — see the verification
+record below). The tier-2 warrant does not lean on that
 grading: it stands on the kernel triple and the fidelity audit. The
 warrant is the stewards' verification, never self-promotion.
 
@@ -143,7 +143,7 @@ warrant is the stewards' verification, never self-promotion.
 The L582 verification RECORD — this card's tier paragraph, the
 evidence page's verify-leg entry, and the cited pooled report/harness
 — was adjudicated **refuted-as-stated** at the 4.11 REVIEW on the
-report of verify steward main.collatz.g2p.verify_g2p_pool4 (2ea1eea7).
+report of the pool4 verify steward (2ea1eea7).
 Record defects only: the row's mathematics and its ledger standing
 were not re-adjudicated and are untouched. Defects found:
 

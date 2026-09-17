@@ -52,11 +52,16 @@ is retained verbatim as
 [obstruction_draft.md](assets/frozen_subject/obstruction_draft.md), extracted
 from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`, blob
 `c27374189475dba49d8aa3f5c1a76d2594e91736`: the authoring cell's node-memory
-`obstruction_draft.md` (node branch
-`main.collatz.research.bt_d1_d3_cell`).
+`obstruction_draft.md`, which lived under the runtime root at that commit as
+`git show 000f274e3b86af8167b2a0700c6a80094d9da96b:.fractal/main.collatz.research.bt_d1_d3_cell/memory/obstruction_draft.md`.
 It preserves the original filename and scratch-path references; the author's
 absent scratch checks are not recovered by this archive. The five surviving
 component verdicts alone warrant no tier;
 [verification_record.md](../../verification_record.md) records the separate
 full-statement pass at `a5b4ddfd544f175e325795dcfcf16897d5141646` and its
 tier-1 countersign.
+
+[component_report.md](component_report.md) and [report.md](report.md) are
+the verifiers' documents, edited in place under convention 9: they name the
+author branch and the verification vehicles by role, and their subject
+revisions, paths, read scopes, dates, findings and verdicts are unchanged.

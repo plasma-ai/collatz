@@ -37,3 +37,7 @@ statement_surface_attack.py the statement-strength leg; report is the
 pooled four-claim report of record. corner_rescope/ preserves the later
 independent harness, with corner_rescope_report carrying its verdict —
 refuted-as-stated, the exact-tail theorem surviving.
+
+report and corner_rescope_report are the verifier's documents, edited in
+place under convention 9: the verifier and the author branch are named by
+role, and each subject revision, path, date and verdict is unchanged.

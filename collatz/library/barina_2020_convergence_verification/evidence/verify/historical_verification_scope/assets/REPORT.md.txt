@@ -4,7 +4,7 @@ Decision: **PASS**, within the commissioned source-statement scope. The attempte
 
 ## Subject, reviewer, and exact scope
 
-Reviewer: the isolated CLI Codex/gpt-6-astra session assigned to `main.lib_b014_barina_r`, assignment `B014_BARINA_R`, under commission `collatz-library-readiness-20260909`. The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
+Reviewer: the isolated CLI Codex/gpt-6-astra session on the library review node for this source. The reviewer did not author or collaborate on the subject and has no author/collaborator context for it.
 
 Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
 Frozen tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.

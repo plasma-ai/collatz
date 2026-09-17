@@ -21,4 +21,6 @@ Non-author verification record for the M21-X mixed-rung dossier.
 corner_rescope/ preserves the independent six-leg harness (exact
 integer arithmetic, planted controls that must flip), and
 corner_rescope_report records the pooled verdict — refuted-as-stated
-on the exit contract.
+on the exit contract. The report is the verifier's document, edited in
+place under convention 9 (node and branch names taken out); its subject
+revision, paths, scope, dates and verdicts are unchanged.

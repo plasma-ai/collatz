@@ -33,22 +33,24 @@ records from the tree, and the report never had a home in the corpus proper
 are preserved as the archive
 `evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md.gz` beside the
 readable copy `evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`,
-which differs from it by one disclosed placeholder substitution; both sit under
+which differs from it by the disclosed substitutions its index records; both
+sit under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first lot's claim, whose index records the provenance
-and that substitution]]. The substitution touches only the shared
-Independence and Harness index sections. The lot sections below
-reproduce lines 311–500 of the original and of the readable copy byte for
-byte except at two points. The line break inside the hyphenated word at the
-end of original line 337 (`upper-natural-` / `density-zero`) is removed,
-rejoining lines 337 and 338, because the wiki linter rejects a hyphenated
-word split across lines. In the dependency check's `git show` command
-(original line 474) the author branch name is replaced by the commit the
-branch stood at when the lot was filed,
+and those substitutions]]. The substitutions touch the header's vehicle and
+branch lines, the shared Independence and Harness index sections, and the
+dependency-check ledger reads. The lot sections below reproduce lines
+311–500 of the original byte for byte except at two points. The line break
+inside the hyphenated word at the end of original line 337
+(`upper-natural-` / `density-zero`) is removed, rejoining lines 337 and 338,
+because the wiki linter rejects a hyphenated word split across lines. In the
+dependency check's `git show` command (original line 474) the author branch
+name is replaced by the commit the branch stood at when the lot was filed,
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the report's Independence
 section records as the parent's most recent advance, so that the command
-replays from the repository history; it prints the same row. No other
-character differs.
+replays from the repository history; it prints the same row. The readable
+copy carries the same resolution at that line, so the sections below differ
+from it only at the rejoined line break. No other character differs.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-lot frozen read sets), its `## Independence` section (lines
@@ -86,9 +88,10 @@ readable copy; the dependency check's ledger read is the author branch's
 path has been repointed, so the audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
-reviewer only as the independent verification node, by its branch name; its
-prose is first person and names no person, model, or seat beyond that name.
-It names no grader and contains no grading section. The card's sentence that
+reviewer only as the independent verification node, by its branch name
+(written `<verify-node>` in the readable copy); its prose is first person
+and names no person, model, or seat beyond that name. It names no grader
+and contains no grading section. The card's sentence that
 the commissioning node's review seat graded this record and adjudicated the
 move is the card's own record, not the report's. Nothing is added here.
 

@@ -17,9 +17,8 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/verification_record
 
-An isolated fresh-context non-author pass (verifier
-`main.collatz.g0.verify_pool8`, harness preserved under
-`evidence/verify/pool8_lot4/`, frozen pin
+An isolated fresh-context non-author pass (the independent verification
+node, harness preserved under `evidence/verify/pool8_lot4/`, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) audited this lead's m = 2
 section and returned **refuted-as-stated** on one prose surface, with
 the mathematical core surviving whole: the two-block contradiction, the

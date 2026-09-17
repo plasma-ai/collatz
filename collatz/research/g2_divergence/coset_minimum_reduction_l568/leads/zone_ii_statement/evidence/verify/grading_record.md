@@ -20,12 +20,12 @@ updated: 2026-09-05T00:54:50Z
 the frozen revision, not a tier move. The current repository standard is
 `wiki/verification.md`; promotion requires independent verification.
 
-Source report: `evidence/verify/report.md`, adopted from the verify vehicle
-(child branch `main.collatz.port.verify_zone_ii`, report commit `d4b2054`).
-Frozen subject: branch `main.collatz.port` at pin
-`8c826aa4b8410e5b7d226684be1f33d2228056a4` — this lead's statement card, its
-five-probe evidence tree, and the sibling `window_zone_localization`
-paragraph headed "Dlog-boundary resolution". Verifier harness rerun:
+Source report: `evidence/verify/report.md`, adopted from the independent
+verification node (report commit `d4b2054`). Frozen subject: the author
+branch at freeze, commit `8c826aa4b8410e5b7d226684be1f33d2228056a4` — this
+lead's statement card, its five-probe evidence tree, and the sibling
+`window_zone_localization` paragraph headed "Dlog-boundary resolution".
+Verifier harness rerun:
 
 ```sh
 python3 math/g2_divergence/L568_coset_minimum_reduction/leads/zone_ii_statement/evidence/verify/harness/bounded_run.py \
@@ -82,9 +82,9 @@ exit 1.
 
 ## Graders
 
-- **Report reviewer:** `main.collatz.port` —
-  contract graded PASS, per-component verdicts consumed at filed standing,
-  the C4/C5 repair applied and re-verified as above.
+- **Report reviewer:** the author-branch reviewer, parent of the
+  verification node — contract graded PASS, per-component verdicts consumed
+  at filed standing, the C4/C5 repair applied and re-verified as above.
 - **Independent countersign:** root reviewer — grading upheld. The root's independent
   pass re-checked seed exclusion (blind refutation charge, no leaked
   verdicts; sealed inbox, merge-base unmoved at the pin), re-graded the

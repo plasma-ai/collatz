@@ -59,3 +59,8 @@ is refuted-as-stated; the report makes no ledger or tier change, and neither
 does this adoption. A normal run of any leg here exits 0 when its finding
 reproduces; committed output carries zero evidentiary weight — re-run before
 trusting.
+
+The report of record is the verify steward's document, edited in place
+under convention 9: its vehicle and commissioning-branch lines name the
+verification node and the author branch by role, and the frozen commit,
+read sets, findings and verdicts are unchanged.

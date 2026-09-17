@@ -6,7 +6,7 @@ The source-location map is partial. The global convention for N, exact journal-p
 
 ## Subject and exact inputs
 
-Reviewer: the isolated CLI Codex / gpt-6-astra context assigned to `main.lib_b045_halbeisen_r2`, assignment `B045_HALBEISEN_R2`, commission `collatz-library-readiness-20260909`. This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
+Reviewer: the isolated CLI Codex / gpt-6-astra context on the library review node for this source. This is a focused source-fidelity review, not grading or a whole-statement mathematical audit.
 
 Frozen subject: `6ccffb3482075ce488dab948864c57a68239832c`.
 Tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.

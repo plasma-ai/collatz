@@ -17,8 +17,8 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/verification_record
 
-An isolated fresh-context non-author pass (verify pool 8, lot 5;
-vehicle `main.collatz.g0.verify_pool8`, frozen pin
+An isolated fresh-context non-author pass (verify pool 8, lot 5; the
+independent verification node, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`, judged against the pooled
 DE-docket repair license) audited the repaired
 [[theory/g0_cycles/L618_depth_m_collapse_identity/size_law_addendum|size_law_addendum]]
@@ -74,3 +74,5 @@ dossier only — the L618 identity package (clauses (i)-(iv)) was not the
 lot's object. The repairs are the owner's pen; until they land, the
 F-cap paragraph, the L618(ii)-consuming step, the byte-reproducibility
 sentence, and the `O(3)` display stand refuted as stated above.
+This record is edited in place under convention 9, keeping its frozen
+pin, verdict and deciding witnesses and naming the verifier by role.

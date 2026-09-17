@@ -124,8 +124,8 @@ the finite-bank/anchor package consumes
 recorded in the live ledger. A1 and B1 are local mechanisms rederived by the
 verifier rather than unverified external premises.
 
-Verification record: fresh-context steward
-`main.collatz.g2p.verify_g2p_pool7`, target pin 9b36b5b9, Lot 4. Exact ruling:
+Verification record: the pool7 fresh-context verify steward, an
+independent verification node, target pin 9b36b5b9, Lot 4. Exact ruling:
 “refutation-failed — A1's wrap condition,
 the nesting/stabilization limit, strict Phi monotonicity, both implications,
 the plus-lane scope, the five-leg gate, and every load-bearing dependency
@@ -157,8 +157,8 @@ exact plus integrality at every hop.
 
 - [x] Minted from the moved_corner_residue_pincer route page's audited
   equivalence paragraph; the cited audit is the routes crew's pooled
-  identity audit (main.collatz.g2p.routes, commit 1e7a8618), carried
-  on the route page. Tier 0; machine gate green.
+  identity audit (commit 1e7a8618), carried on the route page. Tier 0;
+  machine gate green.
 - [x] Composition recorded on
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]:
   that route's item-5 DICT dictionary (tier 0, candidate proof)

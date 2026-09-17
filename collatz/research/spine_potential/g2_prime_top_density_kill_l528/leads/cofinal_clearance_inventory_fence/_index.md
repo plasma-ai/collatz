@@ -41,17 +41,17 @@ post-FLOOR hypothesis set by explicit witness).
 the obstruction it revealed**. No verification tier is asserted.
 
 **Verification record.** This fence survived an independent fresh-context
-refutation cycle run by an independent verifier
-(`main.collatz.verify_carry_shelf`, at commit 026d9233): the refutation
-failed, and the cycle's structurally disjoint keeper leg is preserved verbatim
-at `evidence/verify/` — it attacks the Families P/Z inventory statements with
-independent exact-integer constructions, enumerating every two-macro parameter
-pair in bounded boxes, ranking anchors globally by the positional score
-`S = 3d − 2p`, certifying terminal-anchor dominance before using any finite
-maximum, proving the sparse/run/mass mutations by parameterized witnesses, and
-choosing alternating slope witnesses by bounded linear minimization with exact
-power comparisons. That is an independent survival record and strengthens this
-page's standing; the page remains a lead and asserts no verification tier.
+refutation cycle run by the independent verification node at commit
+026d9233: the refutation failed, and the cycle's structurally disjoint keeper
+leg is preserved verbatim at `evidence/verify/` — it attacks the Families P/Z
+inventory statements with independent exact-integer constructions,
+enumerating every two-macro parameter pair in bounded boxes, ranking anchors
+globally by the positional score `S = 3d − 2p`, certifying terminal-anchor
+dominance before using any finite maximum, proving the sparse/run/mass
+mutations by parameterized witnesses, and choosing alternating slope witnesses
+by bounded linear minimization with exact power comparisons. That is an
+independent survival record and strengthens this page's standing; the page
+remains a lead and asserts no verification tier.
 
 ## Result
 

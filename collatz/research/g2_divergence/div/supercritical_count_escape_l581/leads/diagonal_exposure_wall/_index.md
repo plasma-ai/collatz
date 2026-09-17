@@ -117,8 +117,7 @@ depth >= 3, and the exposure-inertness consequences.
 ## Verification record
 
 Adjudicated **refuted-as-stated** on the report of an independent
-fresh-context verification (label main.collatz.g2p.verify_g2p_pool4,
-commit 2ea1eea7), jointly with
+fresh-context verification (report commit 2ea1eea7), jointly with
 [[research/g2_divergence/div/supercritical_count_escape_l581/leads/anchored_cost_sign_separation/_index|anchored_cost_sign_separation]];
 this page is repaired to the surviving core. Defects found here:
 

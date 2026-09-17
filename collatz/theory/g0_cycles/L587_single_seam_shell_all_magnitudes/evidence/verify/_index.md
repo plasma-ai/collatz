@@ -34,10 +34,12 @@ exclusion survived. Six planted controls must flip.
 
 ***
 
-Independent three-leg harness by `main.collatz.g0.verify_area2_shell`.
+Three-leg harness by the independent verification node.
 The report records its frozen subject, mathematical assessment, and
-verdict-flipping controls. Current standing belongs to the claim's
-verification record.
+verdict-flipping controls. It is the verifier's document, edited in
+place under convention 9, keeping its subject revision, paths, scope,
+dates and verdict and naming the verifier by role. Current standing
+belongs to the claim's verification record.
 
 The three witnessed statement and proof surfaces have repairs on the
 claim page. The wrap `nu = -1` size estimate is supplied by the proof's

@@ -32,16 +32,14 @@ Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
 path from the tree and ignored it, and the report never had a home in the
 corpus proper (theory, research, library), which is why it is filed here.
 The original is 1291 lines. A readable copy,
-`evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`, differs from
-it by one disclosed bracket substitution and sits under
+`evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`, sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first lot's claim, whose index records the provenance
-and that substitution]]. The substitution touches only the shared
-Independence and Harness index sections. The lot sections below are lines
-781–1035 of the original and of the readable copy, with one substitution
-of their own: the dependency check's ledger read command, which the
-original wrote against the parent branch, is written here against that
-branch's tip at filing time, `409cdd53`.
+and lists the copy's substitutions]]. The lot sections below are lines
+781–1035 of the original, with one substitution: the dependency check's
+ledger read command, which the original wrote against the parent branch,
+is written here against that branch's tip at filing time, `409cdd53`; the
+readable copy writes the same commit in full.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-lot frozen read sets), its `## Independence` section (lines

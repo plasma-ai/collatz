@@ -1,9 +1,10 @@
 ---
 name: theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report
 desc: |
-  Historical pool5 lot 6 on L302’s frozen self-contained reconstruction
-  and repointed supply, reproduced verbatim with its refuted-as-stated
-  verdict, source boundaries, and unchanged stale-marker limitation.
+  Historical lot 6 of the six-lot verification on L302’s frozen
+  self-contained reconstruction and repointed supply, reproduced verbatim
+  with its refuted-as-stated verdict, source boundaries, and unchanged
+  stale-marker limitation.
 tags: []
 sources: []
 created: 2026-09-09T06:16:54Z
@@ -25,10 +26,12 @@ with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
 repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
 Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
-The readable copy brackets two verification-node names in eight
-shared-section paths and states the Independence section’s extraction
-matches without quoting digest values. Original lines 1096–1258 are
-appended below without any substitution or reflow.
+The readable copy names the verifier, the author branch, the earlier
+verification node and the root branch by role where the original named them,
+drops the runtime-root prefix from the six harness commands, and omits the
+three SHA-256 values recorded in the Independence section; that verification
+home lists each difference from the original blob. Original lines 1096–1258
+are appended below without any substitution or reflow.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these

@@ -2,8 +2,8 @@
 
 Independent attack and verification harness for the whole-row verification
 of L560 (`math/wall/wallb/d4_d5/L560_affine_collapse_repair/` at pinned
-commit `1daf126307b33f8a11b2d1582d6b5690043c82c0`, branch
-`presail.collatz.wallb`).
+commit `1daf126307b33f8a11b2d1582d6b5690043c82c0`, the author branch at
+freeze).
 
 ## Rerun
 

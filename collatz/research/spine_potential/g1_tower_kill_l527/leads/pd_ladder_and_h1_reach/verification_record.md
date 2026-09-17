@@ -17,9 +17,9 @@ updated: 2026-08-05T00:00:00Z
 
 # research/spine_potential/g1_tower_kill_l527/leads/pd_ladder_and_h1_reach/verification_record
 
-An isolated fresh-context non-author verifier
-(`main.collatz.verify_fence_regrade`) audited the repaired
-schedule-family section of this lead frozen at commit
+An isolated fresh-context non-author verifier (the independent
+post-repair verification node) audited the repaired schedule-family
+section of this lead frozen at commit
 `7840f2ce30cbd07cdf88029c005e29590e612c18` and returned
 **refutation-failed**, verbatim: "The repaired schedule-family surface
 survived every named mathematical, evidence, mutation, consequence, and

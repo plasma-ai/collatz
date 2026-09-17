@@ -36,8 +36,7 @@ lot verdict: refuted-as-stated.
 
 ***
 
-The pool8 steward's preserved lot-4 harness (vehicle
-`main.collatz.g0.verify_pool8`, frozen pin
+The independent verification node's preserved lot-4 harness (frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`), adopted at this lead's
 verification home; it is also the executable carrier for the same
 lot's findings on

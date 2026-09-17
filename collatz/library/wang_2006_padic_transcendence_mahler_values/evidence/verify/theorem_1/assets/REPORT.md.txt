@@ -4,7 +4,7 @@
 
 ## Subject, charge, and exact identity
 
-Assignment `B126_WANG_R`, commission `collatz-library-readiness-20260909`. Reviewer: the isolated CLI Codex / gpt-6-astra session for `main.lib_b126_wang_r`, accepted effort `max`. Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
+Reviewer: the isolated CLI Codex / gpt-6-astra session on the library review node for this source, accepted effort `max`. Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
 
 The assessed statement is exactly UTF-8 bytes [1313,2043) of `collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md`, 730 bytes. Three other specified card fragments supply qualification/identity context only. The consumer read set is exactly inclusive original lines 590–598 of `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md`; comparison is restricted to the source-facing clauses in lines 595–597. `SOURCE_MAP.md` preserves every whole-file and excerpt identity, original location, read boundary, and reconstruction route.
 

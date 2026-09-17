@@ -10,16 +10,17 @@ supremum identity.
 
 ## Subject, reviewer, and exact inputs
 
-Reviewer: the isolated P03R2 CLI Codex review session, node `main.lib_p03r2`.
-The accepted deployed configuration specifies `gpt-6-astra`, effort `max`, with
-no step effort override. This context neither authored nor collaborated on the
-subject and had no previous review or private author context for it.
+Reviewer: the isolated CLI Codex review session on the library review node for
+this source. The accepted deployed configuration specifies `gpt-6-astra`,
+effort `max`, with no step effort override. This context neither authored nor
+collaborated on the subject and had no previous review or private author
+context for it.
 
 Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`.
 The complete commissioned inventory is retained as `INPUT_MANIFEST.json`:
 12766 bytes.
-Its commissioned origin is `inputs/P03R2/INPUT_MANIFEST.json` beneath the
-library-buildout run root. `SOURCE_MAP.md` lists every repository path, whole-file
+Its commissioned origin is the input directory beneath the run root.
+`SOURCE_MAP.md` lists every repository path, whole-file
 identity, original inclusive excerpt range, and actual read coverage;
 `EXTRACTION_RECORD.json` additionally records modes, Git blob IDs, and actual
 extracted byte hashes. All four source pages, including their frontmatter and
@@ -62,7 +63,7 @@ and deployment identities are the evidence for these settings; operator startup
 argv and provider-side identity were not independently inspected. The forbidden
 `.codex/config.toml` was not opened.
 
-Own subscription checks returned `[]`, acting as `main.lib_p03r2`, at
+Own subscription checks on the reviewer's own node returned `[]` at
 `2026-09-11T03:07:27Z`, `03:13:16Z`, and the WORK entry boundary `03:16:35Z`.
 All preceded mathematical subject reading. Operating policies, including the
 frozen holding-policy body, had been read before the first native table check.

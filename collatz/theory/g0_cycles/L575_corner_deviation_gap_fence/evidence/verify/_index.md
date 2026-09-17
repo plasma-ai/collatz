@@ -37,3 +37,6 @@ statement_strength_attack.py the statement-strength leg; report is the
 pooled four-claim report of record. corner_rescope/ preserves the later
 independent harness, with corner_rescope_report carrying its verdict —
 refuted-as-stated, the mathematical core surviving.
+Both reports are their verifiers' documents, edited in place under
+convention 9, keeping their subject revisions, paths, scope, dates and
+verdicts and naming each verifier by role.

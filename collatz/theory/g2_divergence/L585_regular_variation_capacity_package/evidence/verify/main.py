@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Run the preserved independent lot-2 verification leg.
 
-The verifier-authored checker is frozen from
-``main.collatz.research.verify_d1d3_thmr``.  This claim-specific driver is new
-plumbing only; it does not alter the checks.
+The verifier-authored checker is frozen from the independent fresh-context
+verify steward that audited the lots pinned at ``000f274e``.  This
+claim-specific driver is new plumbing only; it does not alter the checks.
 """
 
 from __future__ import annotations

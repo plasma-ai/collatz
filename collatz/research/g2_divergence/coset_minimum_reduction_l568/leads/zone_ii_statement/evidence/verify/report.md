@@ -21,10 +21,9 @@ their mathematical statements were independently corroborated.
 
 ## Header block
 
-- **Verify vehicle:** `main.collatz.port.verify_zone_ii`, a single-mission
-  verify-profile blind leaf.
-- **Branch:** `main.collatz.port.verify_zone_ii`.
-- **Frozen branch and pin:** `main.collatz.port` at
+- **Verify vehicle:** the independent verification node, a single-mission
+  verify-profile blind leaf on its own branch.
+- **Frozen subject:** the author branch at freeze, commit
   `8c826aa4b8410e5b7d226684be1f33d2228056a4`.
 - **Map convention:** shortcut `T`, with the `3n-1` twin only where the frozen
   card expressly invokes its negation control.
@@ -54,12 +53,13 @@ The following facts were read from command output, not inferred.
 1. **Committed-clean/no-merge fact.** At freeze and again before verdict,
    `HEAD` was `8c826aa4b8410e5b7d226684be1f33d2228056a4`. `git status --porcelain`
    showed only one untracked entry, the node's own report/harness seed;
-   there were no unmerged paths or changes outside that seed. `git log --merges main.collatz.port..HEAD` printed no commit and
-   `MERGE_HEAD` was absent.
-2. **Merge-base fact.** `git merge-base HEAD main.collatz.port` printed
-   `8c826aa4b8410e5b7d226684be1f33d2228056a4`, identical to the first recorded
-   merge-base and unmoved even though the parent reference later advanced to
-   `0ce87e9bc90befd348c97ef86544552f85121948`.
+   there were no unmerged paths or changes outside that seed. A merge log
+   (`git log --merges`) from the author branch to `HEAD` printed no commit
+   and `MERGE_HEAD` was absent.
+2. **Merge-base fact.** `git merge-base` of `HEAD` and the author branch
+   printed `8c826aa4b8410e5b7d226684be1f33d2228056a4`, identical to the first
+   recorded merge-base and unmoved even though the parent reference later
+   advanced to `0ce87e9bc90befd348c97ef86544552f85121948`.
 3. **Pin-resolution fact.** `git cat-file -e
    8c826aa4b8410e5b7d226684be1f33d2228056a4^{commit}` succeeded and the explicit
    printed verdict was `pin_resolves=yes`.

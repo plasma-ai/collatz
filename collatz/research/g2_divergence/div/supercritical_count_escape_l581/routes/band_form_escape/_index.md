@@ -45,7 +45,7 @@ J = { odd j : A(j) <= 2^W } (infinite by the word-only counting lemma).
 ```
 
 The sufficiently-late qualifier was pinned by an independent fresh-context
-verification pass over the route (label `main.collatz.g2p.verify_g2p_pool2`):
+verification pass over the route:
 an early band time with nu(N) = 0 has S(N) = 0, so the strict clause holds
 exactly from the first positive prefix count on.
 

@@ -2,10 +2,10 @@
 
 ## Header block — vehicle and freeze
 
-- **Vehicle**: verify steward `presail.collatz.wallb.verify_l247` (spawned
-  verify child under `wiki/nodes/verify.md`), commissioned by
-  `presail.collatz.wallb`.
-- **Branch**: `presail.collatz.wallb`; **pinned commit**:
+- **Vehicle**: the independent verification node's verify steward (spawned
+  verify child under `wiki/nodes/verify.md`), commissioned by the author
+  branch's commissioning manager.
+- **Branch**: the author branch at freeze; **pinned commit**:
   `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`.
 - **Frozen artifact read** (committed bytes via `git archive <pin>`, extracted
   to node scratch, never a working tree) — the whole claim directory
@@ -329,8 +329,8 @@ could inline it and drop the L246 import entirely; the L301 import
   1. Worktree committed-clean of foreign edits, no merge commit:
      `git status` shows only this node's own artifacts (plan, memory,
      attacks, report, scratch); no `MERGE_HEAD`;
-     `git log --merges presail.collatz.wallb..HEAD` prints nothing.
-  2. Merge-base unmoved: `git merge-base HEAD presail.collatz.wallb` =
+     `git log --merges` from the author branch to HEAD prints nothing.
+  2. Merge-base unmoved: `git merge-base` of HEAD and the author branch =
      `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, identical to the
      first-iteration baseline recorded in `memory/isolation.md`.
   3. Pin resolves: `git cat-file -e 9c3fef71fe7d…` exits 0 (checked every

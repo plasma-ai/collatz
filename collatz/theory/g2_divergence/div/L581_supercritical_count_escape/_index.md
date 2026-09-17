@@ -113,8 +113,9 @@ constant-stride ghost is not a T-orbit and A, S, nu are undefined on it.
 
 ## Roadmap
 
-- [x] Independent fresh-context adversarial verification ran (verify
-  steward main.collatz.g2p.verify_g2p_pool3, lot 3, its report retained as
+- [x] Independent fresh-context adversarial verification ran (the
+  pool3 verify steward reporting at commit 50226448, lot 3, its report
+  retained as
   [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|the
   retained verification report under evidence/verify/]]):
   refuted-as-stated — the corollary's record-high sentence omitted its

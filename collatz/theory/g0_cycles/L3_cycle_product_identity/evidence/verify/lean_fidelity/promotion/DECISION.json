@@ -117,7 +117,7 @@
   },
   "prong_2_whole_statement_fidelity_audit": {
     "examiner": {
-      "name": "main.l3_fidelity_examiner",
+      "name": "the independent Codex examiner session",
       "description": "independent Codex examiner, fresh blind sealed session commissioned separately from the session that registered L3 and from that author's collaborators",
       "report_json_exact_graded": {
         "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/REPORT.json"
@@ -135,7 +135,7 @@
       "edition_note": "The retained REPORT.md is a disclosed edition of the graded sealed original: an integrator relocated command/read-set paths, added an edition notice and later replaced its subject identity table by the list of retained subject files; RETENTION.json enumerates every change. REPORT.json and all ten keeper files are exact originals."
     },
     "grader": {
-      "name": "main.l3_fidelity_grader (Claude Fable 5.1, fresh blind sealed node session)",
+      "name": "the distinct grader session (Claude Fable 5.1, fresh blind sealed)",
       "grading_json": {
         "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/grader/GRADING.json"
       },
@@ -223,7 +223,7 @@
     {
       "condition": "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/",
       "status": "MET",
-      "evidence": "Reviewer main.l3_fidelity_examiner and grader main.l3_fidelity_grader are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
+      "evidence": "The reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session, are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
     }
   ],
   "subject_continuity_verified_by_fable": {
@@ -307,7 +307,7 @@
     "required_citations": [
       "the non-author clean gate at dcf6bc8f (its receipt retained as promotion/CLEAN_GATE_SUMMARY.md and promotion/CLEAN_GATE_RECORD.json)",
       "this decision record (retained as promotion/DECISION.json with its edition ledger PROJECTION.json)",
-      "reviewer main.l3_fidelity_examiner and grader main.l3_fidelity_grader (already named on the claim page)"
+      "the reviewer, the independent Codex examiner, and the grader, a Claude Fable 5.1 session (already named on the claim page)"
     ],
     "caution_retained_asset_set": "Retain the gate summary and this decision outside assets/ (evidence/verify/lean_fidelity/promotion/). The evidence entrypoint binds the defining and environment files by revision, stages the keeper from FILING.json and does not read this directory.",
     "gates": "collatz ledger; wiki update/lint on all three roots; collatz gate --lean; the filing commit must leave lean/ unchanged.",

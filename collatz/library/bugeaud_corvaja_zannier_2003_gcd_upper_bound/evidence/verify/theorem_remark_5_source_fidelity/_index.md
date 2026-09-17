@@ -111,7 +111,9 @@ source map's input inventory lists the mathematical inputs only; the
 operating-environment files the examiner could read (repository instructions,
 wiki conventions, campaign guides and the deployed node files) are named in
 prose as isolation facts and omitted from the inventory because they are not
-mathematical inputs.
+mathematical inputs. The reviewer's deployment identifier was taken out under
+convention 9; the subject revision, paths, read scopes, findings and PASS
+verdict are unchanged.
 
 The examiner's page image, raw text, PDF metadata and rendering record, the
 identity manifests, the extraction record, the reconstruction helper and the

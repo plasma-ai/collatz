@@ -11,12 +11,11 @@ keeper files for retention by the root.
 
 ## Subject, question, and reviewer
 
-Reviewer: the independent surveyor session assigned to `B030_CHAMBERLAND_R`,
-node `main.lib_b030_chamberland_r`, commission
-`collatz-library-readiness-20260909`. The reviewer did not author or collaborate
-on the subject and entered without author/collaborator context. No grader is
-commissioned here. This is a focused source-fidelity examination, not a
-whole-statement tier audit, an analytic proof audit, or report grading.
+Reviewer: the independent surveyor session on the library review node for
+this source. The reviewer did not author or collaborate on the subject and
+entered without author/collaborator context. No grader is commissioned here.
+This is a focused source-fidelity examination, not a whole-statement tier
+audit, an analytic proof audit, or report grading.
 
 Frozen commit: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
 Tree: `b6f737e3319c7c9c29d448d6d8c62fdc26137b65`.

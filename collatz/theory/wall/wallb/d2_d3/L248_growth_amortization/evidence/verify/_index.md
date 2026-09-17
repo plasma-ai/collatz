@@ -32,9 +32,8 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Provenance.** The legs and both shared cores are adopted byte-for-byte from
-the isolated fresh-context verify channel
-`presail.collatz.wallb.verify_l247_l248`, commissioned to refute the whole
-displayed L248 row frozen at pin
+the isolated fresh-context verify channel of the L247/L248 batch,
+commissioned to refute the whole displayed L248 row frozen at pin
 `516e138917a80a8d9eecd321dd40236f87efafa1`, reading committed bytes only
 (`git archive` from the pin, never a working tree). Only the runner is new: it
 names the three verifier legs at this corpus home. `l247lib.py` is the shared

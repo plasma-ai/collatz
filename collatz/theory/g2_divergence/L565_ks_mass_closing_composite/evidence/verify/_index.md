@@ -22,3 +22,8 @@ pooled fresh-context verdict — L565 refuted as stated — and harness/
 keeps the structurally disjoint countermodel leg beside it with its
 rebuild-and-rerun recipe, so a re-verifier can reproduce the
 under-support finding rather than trust the record.
+
+The report is the verify steward's document, edited in place under
+convention 9: its vehicle and frozen-branch lines name the verification
+node and the author branch by role, and the pinned commit, read sets,
+findings and verdict are unchanged.

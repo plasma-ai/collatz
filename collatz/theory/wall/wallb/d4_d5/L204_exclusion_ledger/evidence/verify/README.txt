@@ -2,7 +2,7 @@
 
 Independent attack and verification harness for the whole-row verification
 of L204 (`math/wall/wallb/d4_d5/L204_exclusion_ledger/` at pinned commit
-`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, branch `presail.collatz.wallb`).
+`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, the author branch at freeze).
 
 ## Rerun
 

@@ -17,13 +17,13 @@ updated: 2026-09-05T00:54:50Z
 
 # theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/verification_record
 
-An isolated fresh-context non-author pass (vehicle
-`main.collatz.verify_l568_coset`) audited the **re-scoped** L568 statement at
+An isolated fresh-context non-author pass (a verify steward dedicated to
+this row) audited the **re-scoped** L568 statement at
 pin `363fde285d4b853069cfe1c820ea5d7b50278498` and returned
 REFUTED-AS-STATED. This is a distinct, later disposition than the pooled
 pass adopted beside this record at
 [[theory/g2_divergence/L568_coset_minimum_reduction/evidence/verify/report|report]]
-(vehicle `verify_g2p_pool2`, pin `dc7eab8c`, refuting the original
+(the pool2 verify steward, pin `dc7eab8c`, refuting the original
 statement): different vehicle, different pin, different grounds.
 
 The stated core survived by name — the elementary zero-run/twin/sieve

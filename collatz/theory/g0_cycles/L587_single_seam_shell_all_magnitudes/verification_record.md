@@ -14,8 +14,8 @@ updated: 2026-08-05T00:00:00Z
 
 # theory/g0_cycles/L587_single_seam_shell_all_magnitudes/verification_record
 
-An isolated fresh-context non-author pass (verify pool 8, lot 2; vehicle
-`main.collatz.g0.verify_pool8`, frozen pin
+An isolated fresh-context non-author pass (verify pool 8, lot 2; the
+independent verification node, frozen pin
 `5204a79cc259b282121763f233f2bc7486dde708`) regraded the repaired L587
 dossier and returned **refuted-as-stated** — narrowly, on the dossier's
 own record surfaces, not on its divisibility theorem. Survived by name:
@@ -57,4 +57,6 @@ from — and later than — the pool-2 report adopted at
 No tier cell moves on this record: the verdict is on the dossier's
 record surfaces; the repairs are the owner's pen. Until they land, the
 keeper-currentness sentence and the j = 22 sentence stand refuted as
-stated above.
+stated above. This record is edited in place under convention 9,
+keeping its frozen pin, verdict and deciding witnesses and naming the
+verifier by role.
