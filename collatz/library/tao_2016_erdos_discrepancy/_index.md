@@ -24,8 +24,8 @@ January 13, 2017, a 27-page revision carrying the journal publication date
 February 28, 2016. Results here refer to that revision. Its
 [primary PDF](https://arxiv.org/pdf/1509.05363v6) explicitly carries a Creative
 Commons Attribution license on p. 1; copyright remains with Terence Tao.
-The [[library/tao_2016_erdos_discrepancy/source.pdf|bundled copy]] is unchanged;
-the printed grant does not specify a license version. Its SHA-256 is
+The bundled copy is unchanged; the printed grant does not specify a license
+version. Held as [source.pdf](source.pdf): 436,359 bytes, SHA-256
 `9c13d7a396da3354bf30bc719464230cf91ddf16ef0666612c9530b07e1d68a2`.
 
 **Read status: claims checked for Theorem 1.1 and Corollary 1.2, p. 2**, using

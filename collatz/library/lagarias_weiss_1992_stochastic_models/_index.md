@@ -23,4 +23,4 @@ This original model paper belongs beside the later surveys of probabilistic Coll
 
 Before consuming a model theorem, identify the underlying distribution, independence assumptions, stopping convention, and whether its conclusion is almost sure, in expectation, or an asymptotic probability estimate. A theorem for random walks or random trees does not automatically transfer to deterministic Collatz iterates. Any such transfer requires an explicit argument with its own standing.
 
-An [author-uploaded full-text location](https://www.researchgate.net/profile/Jeffrey-Lagarias/publication/265672392_The_3x_1_Problem_Two_Stochastic_Models/links/554a229a0cf29752ee7b4b9a/The-3x-1-Problem-Two-Stochastic-Models.pdf) is available as a reading lead. No PDF is bundled or byte-pinned, and no explicit redistribution grant was verified.
+An [author-uploaded full-text location](https://www.researchgate.net/profile/Jeffrey-Lagarias/publication/265672392_The_3x_1_Problem_Two_Stochastic_Models/links/554a229a0cf29752ee7b4b9a/The-3x-1-Problem-Two-Stochastic-Models.pdf) is available as a reading lead. No PDF is bundled, and no explicit redistribution grant was verified.

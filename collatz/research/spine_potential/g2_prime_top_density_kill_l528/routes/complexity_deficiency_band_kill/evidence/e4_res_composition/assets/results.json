@@ -1,6 +1,7 @@
 {
   "arithmetic": "exact bytes, integers, and Fraction thresholds",
   "completed_troughs": 23,
+  "digest_note": "schedule_sha256 is the digest of the computed 200,000-symbol schedule word, not of a repository file",
   "horizon": 200000,
   "horizons": [
     {

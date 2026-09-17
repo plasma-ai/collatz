@@ -2,11 +2,12 @@
 name: theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion
 desc: |
   L3's completed non-author clean gate and eligible tier-2 promotion
-  decision at dcf6bc8f, with exact pins and disclosed portable projections.
+  decision at dcf6bc8f, cited by revision, with disclosed portable
+  editions.
 tags: []
 sources: []
 created: 2026-09-14T10:13:44Z
-updated: 2026-09-14T10:31:27Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion
@@ -15,7 +16,10 @@ updated: 2026-09-14T10:31:27Z
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/CLEAN_GATE_RECORD.json|CLEAN_GATE_RECORD.json]]: ...
 
-[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md.txt|CLEAN_GATE_SUMMARY.md.txt]]: ...
+[[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY|CLEAN_GATE_SUMMARY]]: Receipt of the validator's clean committed-revision Lean gate at
+dcf6bc8f: exit 0, successful build and audit over 11,333 constants,
+557 modules and 32 claims, fresh refusal self-test stamp, with the
+gated commit, trees, toolchain and package revisions.
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/DECISION.json|DECISION.json]]: ...
 
@@ -30,25 +34,29 @@ Fable's [non-author decision](DECISION.json) warrants tier 2 for
 `bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. It applies the accepted
 whole-statement fidelity finding and completed non-author clean gate, and
 finds the grader's three filing conditions met. Root files the decision
-mechanically; the decision's validity predicate requires the pinned Lean
-subtree, statement and Lean field, and retained evidence identities to remain
-unchanged.
+mechanically. The decision's validity predicate requires the pinned Lean
+subtree, the statement and Lean field, and the retained evidence as filed at
+that commit to remain unchanged; the integrator's records may carry later
+editions only when their own transformation lists disclose every change.
 
-The [gate summary](CLEAN_GATE_SUMMARY.md.txt) preserves the exact original
-PORTABLE_CHECK_SUMMARY.md bytes. Its archival suffix prevents wiki regeneration
-from rewriting the frozen summary. The [structured gate record](CLEAN_GATE_RECORD.json)
+The [gate summary](CLEAN_GATE_SUMMARY.md) is the receipt of the validator's
+gate run of 2026-09-14, citing the gated commit, its paths and the toolchain
+and package revisions. The [structured gate record](CLEAN_GATE_RECORD.json)
 retains the subject, tool pins, declared validator role and results: exit 0,
 the successful clean build and audit, and a fresh refusal self-test stamp.
 The full refusal suite was not rerun. These dated records are not a cached
 substitute for executing a check at a different subject.
 
-The issued decision was 28,376 bytes with SHA-256
-`af864af4b666be90b8a7527f3c9637eb7e0a3876cc5b01891b53b6d8148f13eb`.
-[PROJECTION.json](PROJECTION.json) documents every change in its portable
-edition: routing and machine-local location fields only, plus explicit filing
-metadata. Every scientific, tier, filing-condition, validity, role-disclosure
-and disclosed-limit section is unchanged. The original artifact names and
-hashes are provenance labels, not dependencies on private bodies. No original
+DECISION.json is a disclosed portable edition of the disposition issued on
+2026-09-14. [PROJECTION.json](PROJECTION.json) lists every change in two
+editions. The filing edition carries the issued decision without its routing
+fields, with machine-local locations replaced by their repository roles, and
+with filing metadata added. The revision-citation edition cites the tier-law
+pages, manifest row, gate script, gate packet and retained evidence files by
+revision and path, keeps the run log's output lines, names the record, its
+issuer and the clean-gate intake by role and date, and states the validity
+predicate on the filing revision. Every revision, tier fact, verdict,
+coverage, eligibility, limit and independence fact is unchanged. No original
 location or command is reconstructed or executed by this filing.
 
 Fable discloses its lifecycle-operator role, distinct from author, examiner,
@@ -60,8 +68,7 @@ the decision. Statements there about tier 1 or pending citations describe the
 record at issuance; this filing supplies the authorized citations and records
 the resulting tier 2.
 
-All earlier assets, BINDINGS.json, FILING.json and main.py remain unchanged.
-This directory is outside the entrypoint's fixed asset set; the driver neither
-checks nor executes these new filing records. The original fixture entrypoint
-and retained keepers are separate from the completed clean gate and this
-eligible promotion disposition.
+This directory is outside the evidence entrypoint's asset set; the driver
+neither checks nor executes these filing records. The original fixture
+entrypoint and retained keepers are separate from the completed clean gate
+and this eligible promotion disposition.

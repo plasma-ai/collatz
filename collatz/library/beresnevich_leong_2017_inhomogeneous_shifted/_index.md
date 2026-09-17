@@ -35,12 +35,12 @@ December 2017, 15 pages, the only version; a footnote records EPSRC grant
 EP/J018260/1. The arXiv record carries no journal reference and no DOI, and a
 Crossref bibliographic query on the title and authors returned no matching
 record, so no journal version is asserted here. Inspected copy: the arXiv PDF
-(`https://arxiv.org/pdf/1712.03758v1`), held here as
-[beresnevich_leong_2017_inhomogeneous_shifted.pdf](beresnevich_leong_2017_inhomogeneous_shifted.pdf)
-(192,982 bytes, SHA-256
-`471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`, stamp
-"arXiv:1712.03758v1 [math.NT] 11 Dec 2017"); page numbers below refer to it. The
-copy carries no printed usage notice. The consuming route pins the same SHA-256.
+(`https://arxiv.org/pdf/1712.03758v1`). Held as
+[beresnevich_leong_2017_inhomogeneous_shifted.pdf](beresnevich_leong_2017_inhomogeneous_shifted.pdf):
+192,982 bytes, SHA-256
+`471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`. Its
+stamp reads "arXiv:1712.03758v1 [math.NT] 11 Dec 2017"; page numbers below
+refer to it. The copy carries no printed usage notice.
 
 ## Digest and reading status
 
@@ -89,20 +89,18 @@ consumed.
 The corpus consumes Corollary 1 once, on a research route at tier 0.
 [[research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names it as the inhomogeneous variant of its cumulative floor "at any
-fixed shift γ (moving/shifted targets)", pinning this file's hash and
-recording that all constants are printed and that the bound holds for
-all irrational α; the passage from the reciprocal sum to a lower bound
-on Σ ‖nα − γ‖ ("+ Cauchy–Schwarz, one log worse") is the route's own
-and is not displayed there. Cautions for that use: the corollary
-excludes the index n* of the closest point, whose term can be
-arbitrarily large, so a consumer summing over all indices must treat
-that term separately; the sum runs over 0 ≤ n ≤ N; and K is defined by
-q_K ≤ N < q_{K+1}. On the shelf the paper sits beside the three
-distance theorem of
-[[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé (1998)]]
-and the homogeneous sums of
-[[library/borda_2023_reciprocals_fractional_parts/_index|Borda (2023)]],
-the route's other carrier. No claim consumes it.
+fixed shift γ (moving/shifted targets)", citing this file and recording that all
+constants are printed and that the bound holds for all irrational α; the passage
+from the reciprocal sum to a lower bound on Σ ‖nα − γ‖ ("+ Cauchy–Schwarz, one
+log worse") is the route's own and is not displayed there. Cautions for that
+use: the corollary excludes the index n* of the closest point, whose term can be
+arbitrarily large, so a consumer summing over all indices must treat that term
+separately; the sum runs over 0 ≤ n ≤ N; and K is defined by q_K ≤ N < q_{K+1}.
+On the shelf the paper sits beside the three distance theorem of
+[[library/alessandri_berthe_1998_three_distance_theorems/_index|Alessandri–Berthé
+(1998)]] and the homogeneous sums of
+[[library/borda_2023_reciprocals_fractional_parts/_index|Borda (2023)]], the
+route's other carrier. No claim consumes it.
 
 **Read status: claims checked.** Theorem 1, Remark 1 and Corollary 1
 were read clause by clause on the page images of pages 2–3; the

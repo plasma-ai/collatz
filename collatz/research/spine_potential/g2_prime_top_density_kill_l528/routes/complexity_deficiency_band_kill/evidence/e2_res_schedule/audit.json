@@ -21,6 +21,7 @@
     "schedule length": true
   },
   "completed_cycles": 23,
+  "digest_note": "schedule_sha256 is the digest of the computed 200,000-symbol schedule word, not of a repository file",
   "legacy_counts_negative_control": [
     1,
     96

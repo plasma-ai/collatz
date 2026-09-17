@@ -296,11 +296,10 @@ so its passing result is not unconditional decoration.
 
 ## Lot 1 (L565) — dependency check
 
-The sanctioned live read is
-`git show main.collatz.g2p:math/lemmas.md`, not this frozen worktree's ledger.
-The verdict-time read resolved the parent branch at
-`c194372133602612a412d3101d74840c0a661b7d`; the ledger snapshot's SHA-256 is
-`5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`.
+The sanctioned live read is the parent branch's `math/lemmas.md`, not this
+frozen worktree's ledger. The verdict-time read resolved the parent branch at
+`c194372133602612a412d3101d74840c0a661b7d`, so the ledger read is
+`git show c194372133602612a412d3101d74840c0a661b7d:math/lemmas.md`.
 
 - L325: proved, tier 1, no stale mark — admissible.
 
@@ -534,8 +533,7 @@ failure; the absent load-bearing theorems are.
 ## Lot 2 (L566) — dependency check
 
 The dependency assessment uses `math/lemmas.md` at commit
-`c194372133602612a412d3101d74840c0a661b7d`, with SHA-256
-`5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`.
+`c194372133602612a412d3101d74840c0a661b7d`.
 
 - L325 and L343 are proved, tier 1, with no stale mark. L325 supplies the map
   and face vocabulary. L343 is the tier-1 read-first root and appears here as
@@ -1166,8 +1164,7 @@ post-cutoff score. The proof above shows why this is uniform in \(N,u,E\), so
 the finite run is adversarial corroboration rather than extrapolation.
 
 The preserved output table is
-`math/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/completion_table.jsonl` (2,036 rows, SHA-256
-`aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77`).
+`collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/completion_table.jsonl` (2,036 rows).
 Each row records \(N,u,O,c_u,E\), the residue and endpoint data, all
 finite-prefix D3 values and pd positions, and the largest post-cutoff score.
 The injected carry error is an exhibited failing input. These attacks found
@@ -1176,10 +1173,8 @@ unproved load-bearing step.
 
 ## Lot 5 (L582) — dependency check
 
-At verdict filing, `git show main.collatz.g2p:math/lemmas.md` resolved the
-parent branch at `c194372133602612a412d3101d74840c0a661b7d`; the saved
-snapshot has SHA-256
-`5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`.
+At verdict filing, the parent branch's `math/lemmas.md` resolved at
+`c194372133602612a412d3101d74840c0a661b7d`.
 
 L260, the only `depends_on` row and the only substantive external premise,
 stands `proved`, tier 2, with no stale mark. Its T1 clause is exactly the
@@ -1206,8 +1201,9 @@ commissioner-adoption decision. This report earns and asserts no tier.
 ## Additional audited route (L581 band_form_escape)
 
 **Audit scope.** The independent fresh-context audit also covers the frozen
-route's four-step band-form derivation. The audited route-card SHA-256 is
-`32b61510016973669e337c63da8f71978f1f1fdef41afeab1f97834632ac3818`.
+route's four-step band-form derivation. The audited route card is
+`math/g2_divergence/div/L581_supercritical_count_escape/routes/band_form_escape/_index.md`
+at the subject pin `dc7eab8c759a9aad567565a1301e03056373abae`.
 
 The candidate fixes a shortcut-orbit tail and \(W\), writes
 
@@ -1307,8 +1303,7 @@ or random decision enters.
 
 A filing-time read of the parent ledger at commit
 `c194372133602612a412d3101d74840c0a661b7d` records L325 and L326 proved
-without stale marks; the saved ledger SHA-256 is
-`5848a86fab1a44bf4ca085ceb35a49739ee94e7363a5f33e61fd78ff4449f63e`.
+without stale marks.
 No refuting mathematical defect was found. The finding is the independent
 pass plus the explicit empty-count wording pin; this report does not mint or
 promote a claim.
@@ -1321,22 +1316,17 @@ promote a claim.
 
 2. **Committed-byte extraction.** `git archive --format=tar
    dc7eab8c759a9aad567565a1301e03056373abae math/g2_divergence` produced an
-   archive with 1,991 entries and SHA-256
-   `343199996ee9dd79c51d346224a67ac38d8e10510de130107a743e0656d20be7`;
-   the artifact was extracted from that archive, never read from an author
-   working tree. The separately archived L260 tree has 17 entries and
-   SHA-256
-   `bb46d5fe266adaac28582b5adedd7875c1d8a2642f70b9c2d1d66cdab600a5d0`;
-   the separately archived `tools/` tree has 45 entries and SHA-256
-   `7fb6cc9356bb3ee736c0289658c0feefbb60b92448dd28cdcd094ce100de4739`.
+   archive with 1,991 entries; the artifact was extracted from that archive,
+   never read from an author working tree. The separately archived L260 tree
+   has 17 entries and the separately archived `tools/` tree has 45 entries.
 
 3. **Communication isolation.** The verifier did not consume author
    communications or other agents' output during any part of the audit.
 
 4. **L566 subject.** The 13 named L566/dependency/tool paths and three named
    batch support paths were extracted from the same subject pin. The frozen
-   L566 `_index.md` SHA-256 is
-   `c61d10bc06e14163456923eb82a779b34033137fdee1e68cc70fe7a1f32f7ed6`.
+   L566 card is `math/g2_divergence/L566_carry_four_gap_reduction/_index.md`
+   at that pin.
 
 5. **Dependency scope.** The parent-ledger read was read-only
    and byte-identical to the L566-filing snapshot.
@@ -1371,8 +1361,7 @@ promote a claim.
   only; no floats, randomized choices, or cap-returned estimates.
 
 - **L582 table:** `collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/evidence/verify/completion_table.jsonl`, one exact witness row
-  per checked word; 2,036 rows, 484,827 bytes, SHA-256
-  `aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77`.
+  per checked word; 2,036 rows.
 
 - **L582 negative control:** rerun the independent script with
   `--max-length 6 --negative-control` and omit `--jsonl`. It prints the

@@ -52,16 +52,15 @@ equivalent:
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The theorem was read
-on the page image of page 16 of arXiv v2 (SHA-256 `e8525092…`), the
-setting on the text layer of pages 13–14; same labels and wording in the
-v1 text layer. The print derives it "from Theorem 4.3.9 and Corollary
-4.3.7": Corollary 4.3.7 (page 15) is the sufficiency, via Theorem 4.3.6
-and Lemma 4.3.5 (the analogue of
-[[library/mori_2025_collatz_operators/lemma_4_2_2|Lemma 4.2.2]] for the
-orbit equivalence by P); Theorem 4.3.9 (page 16) is the necessity, whose
-proof "is the same as Theorem 4.2.6" given Lemma 4.3.8 (page 16), which
-assumes the conjecture to show Q e_1 ∈ {0, e_1} for a projection Q in the
-commutant. Nothing here verifies these proofs.
+on the page image of page 16 of arXiv v2, the setting on the text layer of pages
+13–14; same labels and wording in the v1 text layer. The print derives it "from
+Theorem 4.3.9 and Corollary 4.3.7": Corollary 4.3.7 (page 15) is the
+sufficiency, via Theorem 4.3.6 and Lemma 4.3.5 (the analogue of
+[[library/mori_2025_collatz_operators/lemma_4_2_2|Lemma 4.2.2]] for the orbit
+equivalence by P); Theorem 4.3.9 (page 16) is the necessity, whose proof "is the
+same as Theorem 4.2.6" given Lemma 4.3.8 (page 16), which assumes the conjecture
+to show Q e_1 ∈ {0, e_1} for a projection Q in the commutant. Nothing here
+verifies these proofs.
 
 In the corpus,
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's

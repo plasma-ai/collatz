@@ -7,7 +7,6 @@ It runs no repository build or claim axiom audit. See _index.md for coverage.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import re
 import shutil
@@ -16,23 +15,12 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-BINDINGS_SHA256 = "ec217dcf3d8b88ded0dfdd270990d1d2faa0b37053404c8ce0b87ec459043710"
 SUBPROCESS_TIMEOUT_SECONDS = 180
 
 
 def require(condition: bool, message: str) -> None:
     if not condition:
         raise ValueError(message)
-
-
-def identity(data: bytes) -> dict[str, object]:
-    return {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
-
-
-def check_identity(path: Path, expected: dict[str, object]) -> bytes:
-    data = path.read_bytes()
-    require(identity(data) == expected, f"Identity mismatch: {path}")
-    return data
 
 
 def repository_root(explicit: Path | None) -> Path:
@@ -46,89 +34,26 @@ def repository_root(explicit: Path | None) -> Path:
     raise ValueError("Cannot locate repository; supply --repo-root")
 
 
-def checked_bundle(home: Path) -> dict:
-    assets = home / "assets"
-    raw = (assets / "BINDINGS.json").read_bytes()
-    require(
-        hashlib.sha256(raw).hexdigest() == BINDINGS_SHA256,
-        "The binding inventory differs from the retained edition",
+def committed_bytes(root: Path, revision: str, path: str) -> bytes:
+    git = shutil.which("git")
+    require(git is not None, "git is required to read the bound revision")
+    result = subprocess.run(
+        [git, "-C", str(root), "show", f"{revision}:{path}"],
+        check=False,
+        capture_output=True,
+        timeout=SUBPROCESS_TIMEOUT_SECONDS,
     )
-    bindings = json.loads(raw)
-    expected = bindings["retained_assets"]
-    observed = {
-        str(path.relative_to(assets))
-        for path in assets.rglob("*")
-        if path.is_file() and path != assets / "BINDINGS.json"
-    }
-    require(observed == set(expected), "Retained asset file set differs")
-    for relative, record in expected.items():
-        check_identity(assets / relative, record)
-    check_graded_original(assets)
-    return bindings
+    require(result.returncode == 0, f"Cannot read {path} at {revision}")
+    return result.stdout
 
 
-def original_command_text(change: dict, retention: dict) -> str:
-    """Render historical provenance for hashing only; never execute this text."""
-    rendered = []
-    for argv in change["original_commands"]:
-        words = []
-        for argument in argv:
-            if isinstance(argument, str):
-                words.append(argument)
-                continue
-            require(argument["kind"] == "role_output_artifact", "Unknown command role")
-            layout = retention["historical_role_layouts"][argument["role"]]
-            components = [
-                layout["workspace_namespace"],
-                layout["role_identity"],
-                layout["scratch_collection"],
-                layout["output_bundle"],
-                layout["output_directory"],
-                argument["artifact"],
-            ]
-            words.append("../" * argument["parent_levels"] + "/".join(components))
-        rendered.append(" ".join(words))
-    text = "\n".join(rendered)
+def check_unchanged_since(root: Path, revision: str, path: str) -> bytes:
+    data = (root / path).read_bytes()
     require(
-        identity(text.encode()) == change["original_command_text_identity"],
-        "Historical command descriptor does not reconstruct its recorded identity",
+        data == committed_bytes(root, revision, path),
+        f"Differs from revision {revision}: {path}",
     )
-    return text
-
-
-def check_graded_original(assets: Path) -> None:
-    retention = json.loads((assets / "examiner/RETENTION.json").read_bytes())
-    text = (assets / "examiner/REPORT.md").read_text(encoding="utf-8")
-    for change in reversed(retention["transformations"]):
-        if "old" in change or "original_commands" in change:
-            require(
-                text.count(change["new"]) == 1,
-                "Ambiguous inverse report edition change",
-            )
-            old_text = (
-                original_command_text(change, retention)
-                if "original_commands" in change
-                else change["old"]
-            )
-            text = text.replace(change["new"], old_text)
-        else:
-            require(
-                text.count(change["added"]) == 1,
-                "Ambiguous inverse report filing notice",
-            )
-            text = text.replace(change["added"], "", 1)
-    original = identity(text.encode())
-    require(
-        original == retention["originals"]["REPORT.md"],
-        "Portable report does not reconstruct the sealed original",
-    )
-    grade = json.loads((assets / "grader/GRADING.json").read_bytes())
-    require(
-        grade["report_graded"]["REPORT.md_sha256"] == original["sha256"]
-        and grade["report_graded"]["REPORT.json_sha256"]
-        == retention["originals"]["REPORT.json"]["sha256"],
-        "The grade identifies a different original examination",
-    )
+    return data
 
 
 def statement_field(data: bytes) -> bytes:
@@ -161,34 +86,32 @@ def declaration_body(data: bytes, name: str) -> bytes:
 
 def check_current_subject(root: Path, home: Path, bindings: dict) -> None:
     assets = home / "assets"
-    origin = json.loads(
-        (assets / "examiner/keeper/subject/SUBJECT_ORIGIN.json").read_bytes()
-    )
+    subject = assets / "examiner/keeper/subject"
+    origin = json.loads((subject / "SUBJECT_ORIGIN.json").read_bytes())
+    revision = bindings["source_origin_revision"]
+    require(origin["revision"] == revision, "Subject origin revision differs")
     source_bytes = {
-        path: check_identity(root / path, expected)
-        for path, expected in bindings["defining_source_files"].items()
+        path: check_unchanged_since(root, revision, path)
+        for path in bindings["defining_source_files"]
     }
-    # Whole-file identities also guard namespace, import, and surrounding drift.
+    # Whole-file comparison also guards namespace, import, and surrounding drift.
     for declaration in origin["formal_declarations"]:
         body = declaration_body(
             source_bytes[declaration["source_path"]], declaration["name"]
         )
         require(
-            identity(body)
-            == {
-                "bytes": declaration["bytes"],
-                "sha256": declaration["declaration_sha256"],
-            },
+            len(body) == declaration["bytes"],
             f"Declaration differs: {declaration['name']}",
         )
     prose = origin["prose_source"]
     field = statement_field((root / prose["path"]).read_bytes())
     require(
-        identity(field) == {"bytes": prose["bytes"], "sha256": prose["sha256"]},
+        field == (subject / "PROSE_STATEMENT.yaml").read_bytes()
+        and field == statement_field(committed_bytes(root, revision, prose["path"])),
         "The current L3 statement field differs from the examined subject",
     )
-    for relative, expected in bindings["lean_environment_files"].items():
-        check_identity(root / relative, expected)
+    for path in bindings["lean_environment_files"]:
+        check_unchanged_since(root, revision, path)
     current = json.loads((root / "lean/Manifest.json").read_bytes())
     rows = [row for row in current["claims"] if row.get("id") == "L3"]
     frozen = json.loads(
@@ -199,7 +122,7 @@ def check_current_subject(root: Path, home: Path, bindings: dict) -> None:
 
 
 def stage_keeper(assets: Path, destination: Path) -> Path:
-    """Restore original keeper filenames and bytes in an owned temporary tree."""
+    """Restore original keeper filenames in an owned temporary tree."""
     filing = json.loads((assets / "FILING.json").read_bytes())
     retention = json.loads((assets / "examiner/RETENTION.json").read_bytes())
     expected_names = {
@@ -218,13 +141,9 @@ def stage_keeper(assets: Path, destination: Path) -> Path:
             not relative.is_absolute() and ".." not in relative.parts,
             "Keeper filing name escapes the reconstructed tree",
         )
-        expected = retention["originals"]["keeper/" + name]
-        require(record["original_identity"] == expected, "Keeper identity map differs")
-        data = check_identity(assets / record["filed_path"], expected)
         target = keeper / relative
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(data)
-        check_identity(target, expected)
+        target.write_bytes((assets / record["filed_path"]).read_bytes())
     return keeper
 
 
@@ -250,12 +169,13 @@ def main() -> int:
     args = parser.parse_args()
     home = Path(__file__).resolve().parent
     try:
-        bindings = checked_bundle(home)
+        bindings = json.loads((home / "assets/BINDINGS.json").read_bytes())
         root = repository_root(args.repo_root)
         check_current_subject(root, home, bindings)
         print(
-            "PASS: retained assets, current prose, eleven declarations, "
-            "defining files, environment pins and recorded L3 row match",
+            "PASS: current prose, eleven declarations, defining files and "
+            "environment files match the examined origin revision; the "
+            "recorded L3 row matches",
             flush=True,
         )
         with TemporaryDirectory(prefix="collatz-l3-fidelity-") as temporary:

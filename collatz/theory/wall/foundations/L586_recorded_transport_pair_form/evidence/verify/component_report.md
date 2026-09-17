@@ -69,8 +69,7 @@ are candidate audit verdicts only; this report makes no tier move.
 3. **Frozen subject.** The audited commit
    `000f274e3b86af8167b2a0700c6a80094d9da96b` resolved at every isolation check.
 4. **Committed-byte extraction.** All 18 audited paths came from `git archive`
-   of that subject pin, with SHA-256 hashes recorded at extraction; no
-   working-tree artifact was used.
+   of that subject pin; no working-tree artifact was used.
 
 The dependency check was made at verdict filing from the parent branch's
 committed bytes using:

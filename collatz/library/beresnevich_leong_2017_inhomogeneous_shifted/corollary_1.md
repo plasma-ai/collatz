@@ -39,21 +39,19 @@ Then
 
 **Read status: claims checked; proof read, not verified.** The statement
 and its proof were read on the page image of page 3 of the arXiv PDF
-(SHA-256 `471c16d7…`, identified on the source digest), Theorem 1 and
-the definitions on the images and text layer of pages 1–2. The proof
-applies Theorem 1's bound (5) to α and to −α (Remark 1: the q_k are the
-same), adds the two through 1/‖x‖ ≤ 1/{x} + 1/{−x} (7), which gives
-8N(log q_K + 1) + 4q_{K+1}(log(N/q_K) + 1) over n ≠ n′, n″ (9), and
-handles the one remaining index by ‖n′α − n″α‖ ≥ ‖q_K α‖ when n′ ≠ n″,
-so that the farther of the two has reciprocal at most 4q_{K+1}.
-Theorem 1 itself rests on the full three distance theorem (Theorem 3)
-and was not read.
+(identified on the source digest), Theorem 1 and the definitions on the images
+and text layer of pages 1–2. The proof applies Theorem 1's bound (5) to α and to
+−α (Remark 1: the q_k are the same), adds the two through 1/‖x‖ ≤ 1/{x} + 1/{−x}
+(7), which gives 8N(log q_K + 1) + 4q_{K+1}(log(N/q_K) + 1) over n ≠ n′, n″ (9),
+and handles the one remaining index by ‖n′α − n″α‖ ≥ ‖q_K α‖ when n′ ≠ n″, so
+that the farther of the two has reciprocal at most 4q_{K+1}. Theorem 1 itself
+rests on the full three distance theorem (Theorem 3) and was not read.
 
 Use.
 [[research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 names the corollary as the shifted-target variant of its cumulative
 burst-energy floor — "Corollary 1 (all constants printed, all irrational
-α) + Cauchy–Schwarz, one log worse" — pinning this file's SHA-256; the
+α) + Cauchy–Schwarz, one log worse" — citing this file; the
 Cauchy–Schwarz step from the reciprocal sum to a lower bound on the sum
 of the distances is the route's and is not displayed there. Cautions:
 the closest index n* is excluded and its term is unbounded in N and α,

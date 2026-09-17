@@ -91,13 +91,12 @@ margins decrease along every dyadic checkpoint from `K = 16`, and the
 split is stable across 30,000/60,000/120,000/200,000-letter prefixes
 (W★'s count at 200,000 letters reaches the independently filed
 250,000-prefix value `p(512) = 8005`). Runs are reproduction-checked
-(byte-identical duplicate runs; terminal-run SHA-256
-`fb9e4a4a40495f174ff15d53dab121a1eef2d1a2049a9caa21fc378fa54c2a3d`) with
-two mutation gates (aperiodicity certificate dropped → classifier
-explicitly silent; one-letter W★ mutation → rejected by the exact
-generator). Scope, loud: `p_prefix(K) ≤ p_w(K)`, so finite margins prove
-NO infinite liminf; the classifier validates conventions and the
-three-versus-one separation, nothing more.
+(byte-identical duplicate runs) with two mutation gates (aperiodicity
+certificate dropped → classifier explicitly silent; one-letter W★
+mutation → rejected by the exact generator). Scope, loud:
+`p_prefix(K) ≤ p_w(K)`, so finite margins prove NO infinite liminf; the
+classifier validates conventions and the three-versus-one separation,
+nothing more.
 
 ## Posed sub-problem (what a front node attacks)
 

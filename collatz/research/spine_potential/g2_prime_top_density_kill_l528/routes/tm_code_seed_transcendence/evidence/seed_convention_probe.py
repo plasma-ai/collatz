@@ -49,7 +49,6 @@ def run_driver(filename: str) -> dict:
     (LOGS / f"{stem}.stderr.txt").write_text(stderr)
     return {
         "filename": filename,
-        "sha256": hashlib.sha256((WORK / filename).read_bytes()).hexdigest(),
         "returncode": rc,
         "timed_out": timed_out,
         "wall_seconds": elapsed,

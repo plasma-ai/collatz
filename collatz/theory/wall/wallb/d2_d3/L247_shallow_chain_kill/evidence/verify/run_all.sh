@@ -1,6 +1,7 @@
 #!/bin/bash
 # L247 verification harness — runs every leg; exits 0 iff all pass.
-# Verify steward presail.collatz.wallb.verify_l247, pin 9c3fef71fe7d….
+# Written by the independent verification node against revision
+# 9c3fef71fe7d43a7af769ad3548a15c6e2575d9d (see _index.md).
 # See README.txt for the legs, the disjointness statement, and the
 # exact-arithmetic discipline. Rerun: bash run_all.sh
 set -uo pipefail

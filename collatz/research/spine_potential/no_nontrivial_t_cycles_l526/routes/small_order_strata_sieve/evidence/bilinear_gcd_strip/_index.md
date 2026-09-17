@@ -24,5 +24,8 @@ identity with the gcd(A,K) = 1 qualifier and control protocol.
 
 One probe run against a formulation fixed before probing, per the
 experiment discipline: the bilinear identity checks, the planted
-corrupted-H control, and the determinant-strip corollary. The
-committed log is provenance only — re-run the probe.
+corrupted-H control, and the determinant-strip corollary. In
+`assets/bilinear_gcd_census.json`, the `scan_sha256` field repeats the
+digest of the computed corner G_d sequence from the succinct-identity
+scan output; it pins no file. The committed log is provenance only —
+re-run the probe.

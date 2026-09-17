@@ -57,6 +57,7 @@ weight). The row emits no certificates; the first audits' external
 canonical-checker gate is superseded by the self-contained legs
 here.
 
-The finite census rows and hashes are retained at `assets/joint_census.md`.
+The finite census rows and their computed row-set digests are retained at
+`assets/joint_census.md`.
 The independent verifier's original Git path remains unchanged because it
 identifies the census belonging to its frozen audit subject.

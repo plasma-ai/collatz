@@ -33,16 +33,15 @@ Section 3.2.2, "Suffixes".)
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 65 of the held copy (SHA-256 `be565d94…`), the proof and
-footnote on the page image of page 66. The printed proof iterates the
-division k times, q^k n_0 = p^k n_k + q^k π(a_{k−1} ⋯ a_0) (display (4)
-on page 66), subtracts the same relation for m, and uses Lemma 5 to get
-n ≡ m (mod p^k) iff the two length-k suffixes agree (display (5)); the
-count of p^k words in A^k gives the second part. Section 3.2.3 (pages
-66–67) reformulates the proposition as a "boosted Pascal machine" whose
-k rightmost wheels run through every configuration once per period p^k,
-and describes the odometer of the system as a digit-to-digit right
-sequential transducer (Figure 3 for 3/2).
+image of page 65 of the held copy, the proof and footnote on the page image of
+page 66. The printed proof iterates the division k times,
+q^k n_0 = p^k n_k + q^k π(a_{k−1} ⋯ a_0) (display (4) on page 66), subtracts
+the same relation for m, and uses Lemma 5 to get n ≡ m (mod p^k) iff the two
+length-k suffixes agree (display (5)); the count of p^k words in A^k gives the
+second part. Section 3.2.3 (pages 66–67) reformulates the proposition as a
+"boosted Pascal machine" whose k rightmost wheels run through every
+configuration once per period p^k, and describes the odometer of the system as
+a digit-to-digit right sequential transducer (Figure 3 for 3/2).
 
 In the corpus,
 [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's

@@ -1,7 +1,7 @@
 ---
 name: library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/evidence/verify/equation_2
 desc: |
-  Focused independent finite-definition and normalization fidelity report, exact inputs, and custody limits.
+  Focused independent finite-definition and normalization fidelity report, exact inputs and preserved reviewed pages.
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
@@ -24,21 +24,32 @@ application.
 
 ## Exact subject and independence
 
-The assessed revision is `6ccffb3482075ce488dab948864c57a68239832c`, tree
-`804471e71c43b4ee7b2ea06044af8f90eaf63520`. The subject comprises the source
-digest, [equation (2) extraction](../../../equation_2.md), held PDF and only
-historical consumer lines 1–21 and 69–79 in `lopez_stoll_barrier.py`, at the
-exact path and hashes recorded in the source map. Whole-file identity
-processing does not enlarge those consumer ranges.
+The assessed revision is `6ccffb3482075ce488dab948864c57a68239832c`. That
+revision is not in the repository's history, so the reviewed source digest and
+[equation (2) extraction](../../../equation_2.md) are preserved as plain files
+under [`assets/subject/`](assets/subject/), at their repository-relative paths
+of that revision:
+[`_index.md`](assets/subject/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md.txt)
+and
+[`equation_2.md`](assets/subject/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the provenance line for the held PDF as it stood on the source card
+and the extraction at that revision. The held PDF is the one on the source
+card. The subject further comprises only historical consumer lines 1–21 and
+69–79 in
+`research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`;
+that file at the reviewed revision is byte-identical to its copy at main
+revision `d0da78f6b72e`, so `git show d0da78f6b72e:<path>` recovers it.
+Whole-file identity processing does not enlarge those consumer ranges.
 
-The reviewer identifies itself as the isolated CLI Codex / gpt-6-astra
-context `main.lib_b045_halbeisen_r2`. It reports no subject authorship,
-collaboration or prior use, no supplied private author explanation or earlier
-review, empty subscriptions and no ungranted semantic exposure. It
-independently rendered, displayed and read PDF pages 1–3. These are
-attributed findings from its original report; this filing does not certify
-unobserved operator or session actions. The earlier incomplete examination
-remains separate and unchanged and supplies no scientific credit.
+The reviewer identifies itself as an isolated CLI Codex / gpt-6-astra
+context. It reports no subject authorship, collaboration or prior use, no
+supplied private author explanation or earlier review, empty subscriptions and
+no ungranted semantic exposure. It independently rendered, displayed and read
+PDF pages 1–3. These are attributed findings from its original report; this
+filing does not certify unobserved operator or session actions. The earlier
+incomplete examination remains separate and unchanged and supplies no
+scientific credit.
 
 The three imports were selected explicitly from the reviewed revision. Its
 parent already held author edits and was not the canonical base. The
@@ -46,7 +57,8 @@ consumer is the exact reviewed blob: relative to the preceding canonical
 copy, only the source-attribution docstring and a source comment changed.
 Executable code, other formulas and all remaining bytes were preserved.
 The source pages add only documentary status and retention wording beyond
-the reviewed text; the exact earlier pages remain archived.
+the reviewed text; the exact earlier pages are preserved under
+`assets/subject/`.
 
 ## Warrant and limitations
 
@@ -83,53 +95,31 @@ The source pages' historical author-reading accounts are not independently
 reconstructed events. The independent warrant is the scoped comparison in
 the retained report.
 
-## Original return and filing supplement
+## Preserved records
 
-[Original return archive](assets/original_return.tar.gz) retains twenty
-ready-indexed keepers plus the separate ready marker as **21 original files**,
-with exact paths, bytes and actual 0444 modes. Its contents include the report,
-map, INPUT manifest, reconstruction helper, rendering record, twelve
-permitted full-file/excerpt keepers and three reviewer-created images.
-The helper is preserved unchanged and was not executed during filing.
+The [original report](assets/REPORT.txt) and [source map](assets/SOURCE_MAP.txt)
+are the examiner's documents; every comparison, excerpt range, read-scope
+statement and finding is theirs. The source map's input inventory lists the
+mathematical inputs only; the operating-environment files the examiner could
+read (repository instructions, wiki conventions, campaign guides and the
+deployed node files) are named in prose as isolation facts and omitted from
+the inventory because they are not mathematical inputs. The reviewed source
+pages are preserved under `assets/subject/` as described above.
 
-REPORT.txt and SOURCE_MAP.txt are exact byte copies of REPORT.md and
-SOURCE_MAP.md in that archive. Historical absolute paths are preserved
-custody identifiers, not dependencies needed to inspect the retained bytes.
+The examiner's three page images, the input manifest, rendering record and
+reconstruction helper, and the delivery marker from the original return are
+not retained, and neither are the operating-control copies assembled at
+filing. The report's mentions of them describe the original delivery; the
+images are reproducible from the held PDF at the recorded pages and
+resolution, and the helper was never mathematical evidence and was not
+executed during filing. Historical absolute paths in the original documents
+are provenance, not dependencies needed to inspect the retained records.
 
-The separately labeled [filing supplement](assets/filing_supplement.tar.gz)
-contains **thirteen files not delivered by the reviewer**: two whole Git
-identity inputs whose original keepers were only excerpts, the named
-operating manifest, and ten accepted operating controls. Excluded portions of whole consumer
-and catalog files were handled opaquely and receive no additional reading
-or assessment coverage. No credentials or unlisted agent configuration
-are included.
+## Documentary limits
 
-The [custody map](assets/custody.json) binds all eleven Git inputs, three
-distinct LF-bounded slices, three images and ten operating controls, with
-both archive inventories. The original INPUT hash is
-`64c6b13f8aec53b6e1b45c64c17314aa366d9819299ab4a51ab8ea50afc3e7dc`;
-the separately filed operating-manifest hash is
-`977bb9bc693e2b8774b38ba7e089459f95e54b9a1738f0b4a037dfd352182899`.
-
-Archives use sorted relative regular-file entries, original modes, zero
-timestamps and owner IDs, empty owner names, PAX tar, and gzip with empty
-filename, zero timestamp and compression level 9. Repackaging and archive
-roundtrips checked membership, bytes and modes only. They did not execute
-a renderer, preserved helper, consumer or mathematical evidence. The
-original source map retains the reviewer's separately attributed extraction
-and rendering instructions.
-
-## Documentary custody limits
-
-Later intake records preserve contradictory original closure summaries:
-a false generic handoff-marker flag and zero image count despite matching
-keeper identities and three images. Neither field was silently repaired,
-and the producing code was not audited. Watcher missing-marker warnings
-and private acknowledgment-record growth after ready remain separately
-attributed custody facts; the twenty frozen keepers did not change.
-No runtime-wide clean-access finding is inferred.
-
-The original priced usage excludes unknown startup cost. Spending and
-the old and new holds remain external operational records. This filing
-releases nothing and asserts no total bill or current resource position;
-these qualifications add no mathematical coverage.
+Later intake records preserved contradictory original closure summaries (a
+false generic handoff-marker flag and a zero image count despite matching
+keeper identities and three images); the producing code was not audited and
+the twenty frozen keepers did not change. Spending and resource holds remain
+external operational records; this filing asserts no total bill or current
+resource position. These qualifications add no mathematical coverage.

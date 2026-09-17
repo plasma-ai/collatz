@@ -45,16 +45,16 @@ published online first 5 January 2026, DOI
 `10.4171/jems/1753`; the EMS Press page gives submission 30 July 2024
 and acceptance 21 September 2025, with no volume or page numbers yet),
 is not held and was not inspected; its numbering is unverified here.
-Both arXiv versions are held: the
-[inspected v2](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf) (570,803
-bytes, SHA-256
-`89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5`),
-whose page numbers are used below, and
-[v1](greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf) (260,535 bytes,
-SHA-256
-`4b285e9e5b15345d8d6047ad29b8435cdb65235bcc1ddbcf8c59922e48c4108e`),
-compared at the consumed statement. The arXiv copies carry no printed
-usage notice.
+Both arXiv versions are held: the inspected v2, whose page numbers are
+used below, and v1, compared at the consumed statement. Held as
+[greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf):
+570,803 bytes, SHA-256
+`89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5`. Held
+as
+[greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v1.pdf):
+260,535 bytes, SHA-256
+`4b285e9e5b15345d8d6047ad29b8435cdb65235bcc1ddbcf8c59922e48c4108e`. The arXiv
+copies carry no printed usage notice.
 
 ## Digest and reading status
 

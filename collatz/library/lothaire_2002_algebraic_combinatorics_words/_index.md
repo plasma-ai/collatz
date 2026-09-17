@@ -58,22 +58,23 @@ the book itself is authored as "M. Lothaire".
 Inspected copy: the chapter file posted on that page,
 `http://www-igm.univ-mlv.fr/~berstel/Lothaire/ChapitresACW/C2.ps`
 (PostScript produced by dvips(k) 5.86 from the book's TeX source
-`livre.dvi`; 734,152 bytes, SHA-256
-`7fcfce057d40ee0cdc3cc6da806291b041849ac50ca557c43d623cb9d5688a3d`),
-converted to PDF with Ghostscript 10.07.1 and held here as
-[lothaire_2002_algebraic_combinatorics_words.pdf](lothaire_2002_algebraic_combinatorics_words.pdf)
-(58 pages, 439,435 bytes, SHA-256
-`841e68b6cafdb7684aee51051028a8e33ddf4e9f4ffc5f9e970c926b61038348`).
-The file is the typeset chapter, paginated 40–97 with running heads
-"Sturmian Words" and the section titles, without a date or version
-stamp; its pagination is that of the source file, and the printed CUP
-edition's page numbers for chapter 2 were not verified, so every
-locator below is a *chapter file page*. The theorem numbers are the
-book's chapter-section-item numbers. The PDF text layer drops the
-letter "c" from many words; the statements below were read on the page
-images. No printed usage notice appears in the chapter file. No other
-chapter of the book is held; in particular chapter 1, whose Theorem
-1.3.13 chapter 2 relies on, is not.
+`livre.dvi`), converted to PDF with Ghostscript 10.07.1. Held as
+[lothaire_2002_algebraic_combinatorics_words.pdf](lothaire_2002_algebraic_combinatorics_words.pdf):
+439,435 bytes, SHA-256
+`841e68b6cafdb7684aee51051028a8e33ddf4e9f4ffc5f9e970c926b61038348`. The
+PostScript container it was converted from is not held: `C2.ps`, 734,152
+bytes, SHA-256
+`7fcfce057d40ee0cdc3cc6da806291b041849ac50ca557c43d623cb9d5688a3d`, the
+only identity of the edition read. The PDF has 58 pages. The file is the typeset
+chapter, paginated 40–97 with running heads "Sturmian Words" and the section
+titles, without a date or version stamp; its pagination is that of the source
+file, and the printed CUP edition's page numbers for chapter 2 were not
+verified, so every locator below is a *chapter file page*. The theorem numbers
+are the book's chapter-section-item numbers. The PDF text layer drops the letter
+"c" from many words; the statements below were read on the page images. No
+printed usage notice appears in the chapter file. No other chapter of the book
+is held; in particular chapter 1, whose Theorem 1.3.13 chapter 2 relies on, is
+not.
 
 ## Digest and reading status
 

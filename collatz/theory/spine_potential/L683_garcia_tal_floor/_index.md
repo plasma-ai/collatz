@@ -46,12 +46,16 @@ verdict line. Exit 0 = every leg green.
 
 ## Provenance and warrant
 
-The claim is an imported composition: Garcia–Tal (1999) ([[library/garcia_tal_1999_dossier/_index|the custody-frozen dossier card: official.pdf, SHA-256 dc2ab0a006bd…d5c51dd8, proof verified for GT(6) at (M, d) = (3, 2) only]]), the published collision-free-transversal density theorem for generalized `3n+1` maps,
+The claim is an imported composition: Garcia–Tal (1999)
+([[library/garcia_tal_1999_dossier/_index|the dossier card]]: official.pdf,
+proof verified for GT(6) at (M, d) = (3, 2) only), the published
+collision-free-transversal density theorem for generalized `3n+1` maps,
 composed with the collision-freedom embedding (an infinite orbit's values
 are pairwise non-equivalent, so the orbit embeds whole in a complete
 transversal) and exact dyadic summation of the window-uniform bound GT(6)
-at `(M, d) = (3, 2)`. The full composition, source custody (frozen PDF
-SHA-256), verification record, and dual reading live on the import record:
+at `(M, d) = (3, 2)`. The full composition, source custody (the held PDF
+on the library card), verification record, and dual reading live on the
+import record:
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]].
 
 **Tier 2.** All three legs of the tier-2 warrant stand on this tree.

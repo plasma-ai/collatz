@@ -291,9 +291,9 @@ is run only in the separately labeled reproducibility leg.
 
 ## L575 (e) Dependency check
 
-The sanctioned live read was `git show main.collatz.g0:math/lemmas.md`, at
-parent commit `60088d0498436095d52b8cc1d1f74a6635444441`. The bytes read had
-SHA-256 `54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`.
+The sanctioned live read was
+`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+ledger at the parent commit.
 
 | Row  | Use in L575                                                             | Live tier | `standing: stale` |
 | ---- | ----------------------------------------------------------------------- | --------: | ----------------- |
@@ -412,8 +412,7 @@ are not smuggled into the unconditional fixed-cell theorem.
 - **A harness leg with no failing input is decoration: survived.** The
   `--controls` run flipped the forward-orbit/class leg, inverse-free residue
   leg, exact small-cell leg, transcendental enclosure leg, exact count/threshold
-  leg, and regenerated-author digest leg. Exact witnesses are listed in part
-  (d).
+  leg, and author-rerun leg. Exact witnesses are listed in part (d).
 
 The neighbouring deduplication discipline is inapplicable because no orbit
 ensemble statistic is used. The evidence-tests-its-own-clauses discipline bites
@@ -447,9 +446,9 @@ as context rather than rediscovered as a finding.
    formula—not the author's 90-step accumulation—gave nonzero (D_h) for all
    13,506 spacings, with no ratio-one degeneracy. Therefore (-C_t/D_h) has
    exactly one logged exponent. Direct substitution passed for all 337,650
-   pairs. The regenerated table had 337,651 rows and SHA-256
-   `ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef`. Its eight
-   smallest first-admissible triples ((r,h,t)) were \[ \\begin{aligned}
+   pairs. The regenerated table had 337,651 rows and reproduced the author
+   evidence's expected class table exactly. Its eight smallest
+   first-admissible triples ((r,h,t)) were \[ \\begin{aligned}
    &(154,5846,11),(306,10685,3),(318,13502,17),(322,12124,26),\\
    &(327,4283,8),(343,5,24),(379,6826,24),(382,746,11). \\end{aligned} \]
 
@@ -520,9 +519,9 @@ The control command adds `--controls`; it printed flips for:
 
 The frozen author evidence was separately extracted and rerun with
 `--author-evidence`; it printed 30 `PASS` rows and `ALL CHECKS PASS`, then
-regenerated the pinned digest and 337,651-row count. The verifier wrapper, not
-the frozen author program, performs the digest comparison against
-`classes.tsv.summary`.
+regenerated the expected class-table digest and 337,651-row count. The
+verifier wrapper, not the frozen author program, performs the digest
+comparison against `classes.tsv.summary`.
 
 Disjointness is structural. The author obtains each discrete log with BSGS and
 accumulates each (D_h) over 90 terms. The verifier makes one complete
@@ -537,10 +536,10 @@ output is imported into these independent legs.
 
 ## L573 (e) Dependency check
 
-The sanctioned live read was `git show main.collatz.g0:math/lemmas.md` at parent
-commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
-`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. Direct reads
-of the corresponding parent claim cards found no `standing: stale` marker.
+The sanctioned live read was
+`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+ledger at the parent commit. Direct reads of the corresponding parent claim
+cards found no `standing: stale` marker.
 
 | Row  | Use in L573                                                             | Live tier | `standing: stale` |
 | ---- | ----------------------------------------------------------------------- | --------: | ----------------- |
@@ -785,10 +784,8 @@ The frozen author command was separately rerun from archived bytes with a
 five-minute bound. It printed all 34 pass rows [corrected by pool4:
 44 PASS rows — 24 theorem rows and ten depth-two rows twice] and
 `L574 EVIDENCE: ALL LEGS PASS`. The regenerated `depth2.tsv` was byte-identical
-to the committed 10,396-line file, SHA-256
-`3af2b455f2d112a1eef0ff1f1d508d17d9e03fd7e9d44fec22112a7c9f8efae5`; the summary
-was byte-identical at
-`a0fb0a25f1f6f16bf8e07049d5d0a4c9be3d829aff4346b613196e0bec4a2fcb`.
+to the committed 10,396-line file at the pinned commit, and the summary was
+byte-identical to its committed file.
 
 Disjointness is structural. The author obtains (T) from fixed-point integer
 atanh series and a degree-eight exponential enclosure; the verifier uses
@@ -811,10 +808,10 @@ survived.
 
 ## L574 (e) Dependency check
 
-The sanctioned live read was `git show main.collatz.g0:math/lemmas.md`, at
-parent commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
-`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. None of the
-selected generated rows carried a stale marker.
+The sanctioned live read was
+`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+ledger at the parent commit. None of the selected generated rows carried a
+stale marker.
 
 | Row  | Use in L574                                                  | Live tier | `standing: stale` |
 | ---- | ------------------------------------------------------------ | --------: | ----------------- |
@@ -939,7 +936,7 @@ step (x\\mapsto(3x+1)/2^e).
   mutations printed `CONTROL FLIPPED`: a corrupted CF digit; wrong determinant
   sign; wrong two-power; wrong matching-edge weight; dropped and duplicated
   monomials; universal coprimality; wrong bit count; truncated W2S set; and a
-  false author-report digest.
+  one-byte mutation of the regenerated author report.
 
 The neighbouring merged-orbit deduplication rule is inapplicable. The
 evidence-tests-its-own-clauses rule identifies two frozen-package coverage
@@ -1044,8 +1041,8 @@ failed at ((0,13)).
 
 The frozen author evidence was separately extracted and executed within the same
 bounded command. It printed all 16 PASS rows and `ALL 16 CHECKS PASSED`;
-regenerated `report.json` was byte-identical to the committed blob, SHA-256
-`d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029`.
+regenerated `report.json` was byte-identical to the committed file at the
+pinned commit.
 
 Disjointness is structural. The author certifies CF digits by sign alternation
 and mediant crossing, evaluates (\\rho) left-to-right by Horner, computes
@@ -1065,10 +1062,10 @@ is not a tier assertion and moves no tier.
 
 ## L618 (e) Dependency check
 
-The verdict-time sanctioned read was `git show main.collatz.g0:math/lemmas.md`,
-at parent commit `60088d0498436095d52b8cc1d1f74a6635444441`; its SHA-256 was
-`54497dcbf8a3a1ab11e4c1004d61146e45d61530891d9369ad312280330340c9`. The
-generated ledger contained zero `standing: stale` markers.
+The verdict-time sanctioned read was
+`git show 60088d0498436095d52b8cc1d1f74a6635444441:math/lemmas.md`, the
+ledger at the parent commit. The generated ledger contained zero
+`standing: stale` markers.
 
 | Row  | Use in L618                                                | Live standing  | Stale  |
 | ---- | ---------------------------------------------------------- | -------------- | ------ |

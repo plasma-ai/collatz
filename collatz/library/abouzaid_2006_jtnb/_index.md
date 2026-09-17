@@ -37,11 +37,11 @@ print's header reads "Journal de Théorie des Nombres de Bordeaux 18
 Numdam item is JTNB_2006__18_2_299_0). The inspected copy is the
 journal's file at the Centre Mersenne
 (`https://jtnb.centre-mersenne.org/item/10.5802/jtnb.545.pdf`, the link
-Crossref records for the DOI), held here as
+Crossref records for the DOI). Held as
 [abouzaid_2006_jtnb.pdf](abouzaid_2006_jtnb.pdf): 556,620 bytes, SHA-256
-`0fa60f6ac52feb057945365ef9edf7a1382e051fb1f54009a0d10b61239ffc7f`, 16
-PDF pages (a cedram cover sheet, then pages 299–313; printed page n is
-PDF page n − 297), produced by NUMDAM from the author's TeX with a
+`0fa60f6ac52feb057945365ef9edf7a1382e051fb1f54009a0d10b61239ffc7f`. It
+has 16 PDF pages (a cedram cover sheet, then pages 299–313; printed page
+n is PDF page n − 297), produced by NUMDAM from the author's TeX with a
 reliable text layer. The statements below were read on the page images,
 where the bold type that marks the corrections is visible. The cover
 sheet prints this notice, quoted verbatim: "© Université Bordeaux 1,

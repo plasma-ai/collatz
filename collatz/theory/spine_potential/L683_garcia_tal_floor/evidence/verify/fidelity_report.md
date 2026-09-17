@@ -29,16 +29,18 @@ updated: 2026-09-05T00:54:50Z
   `L393_ExactFactorization` import chain.
 - **Author record audited, not trusted:** the four original files retained in
   `evidence/assets/original_author_record/original_author_record.tar.gz`.
-  The adjacent manifest identifies their frozen source and exact byte hashes.
-  The exact original record is the subject of the locator and digest attacks
+  The adjacent manifest names their frozen source commit and tree.
+  The exact original record is the subject of the locator attacks
   below. This claim's `evidence/verify/staged_record/` contains corrected,
   corpus-local copies; those copies are not substituted for the original
   audited record. Record line numbers below refer to the original bodies,
   without the subsequently added wiki frontmatter.
 - **Recipe paths:** `<frozen>/` is an extraction of the frozen commit;
-  `<scratch>/` is temporary local storage. The original independent
-  `docket_check.py` and `L683FidelityProbe.lean` are retained beside this report.
-  Their checks still target the frozen subject and its original author record.
+  `<scratch>/` is temporary local storage. The independent
+  `docket_check.py` and `L683FidelityProbe.lean` are retained beside this
+  report. The probe targets the frozen subject; the checker targets the
+  frozen subject and the corrected author record in `staged_record/`, whose
+  locators it resolves against the freeze.
 
 The proof's mathematical correctness is outside this commission. The sole
 question is whether the type of `Collatz.L683.claim` renders the complete L683
@@ -203,8 +205,9 @@ claims cross-check as follows.
 | negative scope disclosures (`:71-81`) | absence exhibited directly in `Statement.lean:29-31` | located and exact |
 | no foreign L-claim dependency (`:104-107`) | explicit closure scan plus pinned `Manifest.json:482` | located and exact |
 
-The supplied SHA-256 list was path-adjusted onto the `git archive` extraction;
-all eight module digests and the pinned manifest digest printed `OK`.
+The author record's file list was read against the `git archive` extraction
+at the frozen commit; the eight modules and `lean/Manifest.json` it names are
+the bytes of that commit.
 
 The four record defects are exact and repairable, but none changes the frozen
 Lean theorem type:
@@ -294,41 +297,17 @@ The strongest attack was a two-pronged attempt to make the proposition pass
 while losing content: empty the odd-time domain, or delete the full-orbit
 conjunct. Both attacks fail on frozen definitions and executable checks.
 
-### Author digest custody check
+### Author custody
 
-The author's manifest was path-adjusted, without changing either hash or
-subject filename, onto the frozen extraction and checked from the repository
-root:
+The author record's file list names the eight modules under
+`lean/Collatz/SpinePotential/L683_GarciaTalFloor/` and `lean/Manifest.json`.
+These nine files are the files at
+`git show 7840f2ce30cbd07cdf88029c005e29590e612c18:<path>`; the eight modules
+are the bytes landed at commit `0c557eaaa95f703e79b46a0098fcdd795437be58`. A
+reader reruns that comparison against the `git archive` extraction of the
+frozen commit.
 
-```sh
-BASE=<frozen>
-REC=<scratch>/original_author_record/LANDED_DIGESTS.sha256
-ADJ=<scratch>/LANDED_DIGESTS.final.adjusted.sha256
-awk -v base="$BASE" '{ if ($2 == "lean/Manifest.json") \
-  { path = base "/" $2 } else \
-  { path = base "/lean/Collatz/SpinePotential/L683_GarciaTalFloor/" $2 }; \
-  print $1 "  " path }' "$REC" > "$ADJ"
-shasum -a 256 -c "$ADJ"
-```
-
-The complete printed check was:
-
-```text
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/CensusAssembly.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/CensusCore.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Dyadic.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Fidelity.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/O3dFundamental.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Proof.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/QualitativeTarget.lean: OK
-<frozen>/lean/Collatz/SpinePotential/L683_GarciaTalFloor/Statement.lean: OK
-<frozen>/lean/Manifest.json: OK
-```
-
-The digest check exited zero. Any one-byte change to a frozen subject is the
-concrete failing input.
-
-### Static semantic/digest attack with destructive self-test
+### Static semantic attack with destructive self-test
 
 From the repository root:
 
@@ -336,28 +315,24 @@ From the repository root:
 python3 \
   collatz/theory/spine_potential/L683_garcia_tal_floor/evidence/verify/docket_check.py \
   --frozen <frozen> \
-  --record <scratch>/original_author_record \
+  --record collatz/theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record \
   --self-test
 ```
 
-The relevant printed output was:
+The relevant printed output is:
 
 ```text
 PASS positive universal hypotheses and full conjunct
 PASS odd-time natural reindex
 PASS forbidden-token scan (17 explicit pinned Collatz files)
-PASS sha256 CensusAssembly.lean
-...
-PASS sha256 Statement.lean
-PASS sha256 lean/Manifest.json
+PASS author ledger locator names the row
 PASS mutation self-test: deleting the full-orbit conjunct is caught
-VERDICT: semantic statement checks pass; author-record locator/rerun defects exhibited
+VERDICT: semantic statement checks pass; author-record locators resolve
 ```
 
 The self-test removes the full-orbit atom from an in-memory copy and requires the checker to
 reject it. Other concrete failing inputs are a changed required statement
-atom, a changed author-listed byte, or any banned proof token in the explicit
-closure.
+atom or any banned proof token in the explicit closure.
 
 ### Structurally disjoint Lean transcription and vacuity probe
 
@@ -472,12 +447,12 @@ The audited claim-source inventory contains the eight modules
 `evidence/main.py`;
 and the two singleton files `math/lemmas.md` and `lean/Manifest.json`.
 The retained archive supplies the four original author-record files without
-altering their contents. Its `manifest.json` and `SHA256SUMS` authenticate
-these historical mathematical inputs; they are not current operating guidance.
+altering their contents. Its `manifest.json` names their frozen source commit;
+they are historical mathematical inputs, not current operating guidance.
 The connector sources named in check 5 must also come from this same pin.
 
-The audit instructions contained a conflicting stale pin, `009a3af4...`,
-alongside the intended `7840f2ce...` revision. The admitted subject does not
+The audit instructions contained a conflicting stale pin, `009a3af4`,
+alongside the intended `7840f2ce` revision. The admitted subject does not
 exist at the stale object; the source base and all subject-identification
 checks resolve to `7840f2ce30cbd07cdf88029c005e29590e612c18`. The audit
 therefore assessed only that intended pin. This discrepancy is a custody

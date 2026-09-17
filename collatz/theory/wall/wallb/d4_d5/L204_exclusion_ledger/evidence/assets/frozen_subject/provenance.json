@@ -1,0 +1,41 @@
+{
+  "description": "Exact historical pages of the L204 row reviewed by the fresh-context whole-row verification whose legs and graded report sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, door, evidence index, evidence program and committed output, and the author program leg E replays is the archive in frozen_author_rerun/. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "9c3fef71fe7d43a7af769ad3548a15c6e2575d9d",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/_index.md",
+      "git_blob": "c455456621258348c5bd1c344aad5e915acdfbc6"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/_proof.md",
+      "git_blob": "10d2ebb126e324a20d3c4eb7a166b25c1051c917"
+    },
+    {
+      "asset": "doors__index.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/doors/_index.md",
+      "git_blob": "f93254eb9e3e4d0d4506328d425b04f53b4e2ed9"
+    },
+    {
+      "asset": "doors_minimal_budget__index.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/doors/minimal_budget/_index.md",
+      "git_blob": "ff447e88ab26087cf11175eee7c83195dd620718"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/evidence/_index.md",
+      "git_blob": "a5c4093db3b5f43d1d3e757e74f19d4a0fd57935"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/evidence/main.py",
+      "git_blob": "b778239f14b9e69d4727ad497ffdfdfbbcfab673"
+    },
+    {
+      "asset": "evidence_output_ledger_summary.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L204_exclusion_ledger/evidence/output/ledger_summary.md",
+      "git_blob": "0b5b841b0693ea008ce068d6c86493f0ab218695"
+    }
+  ]
+}

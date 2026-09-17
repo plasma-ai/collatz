@@ -18,18 +18,16 @@ restatements, checklist, weakest steps, strongest attack, dependency check and
 verdict. Their scope remains the historical frozen subject.
 
 **Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
-blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md` inside the
-`main.collatz.g2p.verify_g2p_pool5` node estate under runtime root `.fractal/`.
-It was tracked at that commit and removed with the runtime records at
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04).
-The original contains 58,833 bytes and 1,258 lines, SHA-256
-`e1332f924c16f063d86f90de74e24c2adc6ff03c1c6d2f3b7a74f95170f91012`. Its
-[exact gzip archive](assets/verify_g2p_pool5_report_048ffdbd.md.gz) and
-[readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) are held at the first subject’s
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the exact reversible path substitutions]].
-The readable copy brackets two node names in eight shared-section paths; the
-gzip payload is unmodified. Original lines 137–947 are appended below
-without any substitution or reflow.
+blob `036eef2d02c2d85e74ba765bb658e0808158d589`; the six-lot report of the
+independent verification node. It was tracked at that commit and removed with
+the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04).
+The original contains 1,258 lines. Its
+[readable copy](assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
+The readable copy brackets two node names in eight shared-section paths and
+omits the three SHA-256 values recorded in the Independence section.
+Original lines 137–947 are appended below without any substitution or
+reflow.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these

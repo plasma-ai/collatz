@@ -17,33 +17,32 @@ updated: 2026-09-09T05:26:58Z
 # research/g2_divergence/coset_minimum_reduction_l568/leads/rung_transfer_break/evidence/verify/report
 
 Retained lot 4 of the four-lot pooled fresh-context verification report
-of the verify vehicle `main.collatz.g2p.verify_g2p_pool3` — the report
-the lead page's verification and repair record cites. The subject is a
-tier-0 lead, not a claim row, and the report moves no tier. The lot's
-own sections — restatement, checklist, weakest steps, strongest attack,
-dependency check, verdict — are reproduced below verbatim; nothing in
-them has been edited. The in-place repairs the lead page records answer
-this lot's three defects.
+of the independent verification node, filed at commit 50226448 — the
+report the lead page's verification and repair record cites. The subject
+is a tier-0 lead, not a claim row, and the report moves no tier. The
+lot's own sections — restatement, checklist, weakest steps, strongest
+attack, dependency check, verdict — are reproduced below verbatim, except
+that the dependency check's ledger read command names the parent revision
+in place of the branch that held it. The in-place repairs the lead page
+records answer this lot's three defects.
 
-**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (subject line
-"main.collatz.g2p.verify_g2p_pool3: iteration 46.4 (lot 4 verification filed
-with baseline and two independent legs; all four lots complete)", 2026-07-30),
-file `REPORT.md` at the root of the `main.collatz.g2p.verify_g2p_pool3` node
-estate under the runtime root `.fractal/`, where it was a tracked runtime
-record. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed
-those records from the tree and ignored the path, and the report never had a
-home in the corpus proper (theory, research, library), which is why it is
-filed here. The original is 1291 lines, SHA-256
-`d92ff49d51e31ab0b8a6d55fe1ec37f6182e3f25671105fbd40be97388d69cb6`. Its exact
-bytes are preserved as the archive
-`evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md.gz` beside the
-readable copy `evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`,
-which differs from it by one disclosed bracket substitution; both sit under
+**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30),
+blob `3f241806047c4acf76091f2ed453be671f1282ee`, read with
+`git show 50226448:.fractal/main.collatz.g2p.verify_g2p_pool3/REPORT.md`.
+Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed that
+path from the tree and ignored it, and the report never had a home in the
+corpus proper (theory, research, library), which is why it is filed here.
+The original is 1291 lines. A readable copy,
+`evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`, differs from
+it by one disclosed bracket substitution and sits under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first lot's claim, whose index records the provenance
 and that substitution]]. The substitution touches only the shared
-Independence and Harness index sections. The lot sections below are
-byte-identical to lines 1037–1291 of the original and of the readable copy.
+Independence and Harness index sections. The lot sections below are lines
+1037–1291 of the original and of the readable copy, with one substitution
+of their own: the dependency check's ledger read command, which the
+original wrote against the parent branch, is written here against that
+branch's tip at filing time, `409cdd53`.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-lot frozen read sets), its `## Independence` section (lines
@@ -53,8 +52,8 @@ empty inbox) and its `## Harness index` (lines 120–310: every preserved leg
 with its rerun command and printed result) are shared by all four lots and
 apply to this lot. They are retained in the preserved original and are not
 repeated here. Harness items 12–14 are this lot's baseline and two
-independent legs; they were not adopted into this tree and exist only in the
-node estate at commit 50226448.
+independent legs; they were not adopted into this tree and exist only beside
+the report at commit 50226448.
 
 **Frozen subject.** Pin `bfee10d38d829b5326df0e757213070aea9bde8d`;
 verification order L571, L584, L581, then the `rung_transfer_break` lead.
@@ -73,16 +72,16 @@ block:
 **Historical paths.** Paths inside the report are kept verbatim and refer to
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
-leads; `harness/…` and `tmp/execute/…` name files of the node estate at
-commit 50226448; `main.collatz.g2p:math/lemmas.md` is the parent branch's
-ledger as read at filing time. No path has been repointed, so the audited
-subject is unchanged.
+leads; `harness/…` and `tmp/execute/…` name files beside the report at
+commit 50226448; `409cdd53:math/lemmas.md` is the parent branch's ledger as
+read at filing time, the one line written against a revision rather than
+kept verbatim. The audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
-reviewer only as the verification vehicle and branch
-`main.collatz.g2p.verify_g2p_pool3`; its prose is first person and names no
-person, model, or seat beyond that node name. It names no grader and contains
-no grading section. Nothing is added here.
+reviewer only as the independent verification node and its branch; its
+prose is first person and names no person, model, or seat beyond that node
+name. It names no grader and contains no grading section. Nothing is added
+here.
 
 **Verdict of this lot.** Lot-level **refuted-as-stated**, with twelve of
 the fourteen asserted results surviving and the exact defects named per
@@ -294,7 +293,7 @@ fails modular equality, and deleting \(\sigma2^t\) fails CIRC-1.
 ## Lot 4 (rung_transfer_break) — dependency check
 
 At filing time the sanctioned read
-`git show main.collatz.g2p:math/lemmas.md` was from parent commit
+`git show 409cdd53:math/lemmas.md` was from parent commit
 `409cdd536f2e4fb1105a7bfa19ef411c499330e0`. L146/L147 stand proved at tier
 1, L260/L261 at tier 2, L343 at tier 1, and L568 at tier 0; none carries a
 stale mark in the printed rows. The `ladder_step_closure` source is itself a

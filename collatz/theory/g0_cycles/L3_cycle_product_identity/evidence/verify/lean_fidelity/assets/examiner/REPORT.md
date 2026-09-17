@@ -1,16 +1,15 @@
 # L3 whole-statement fidelity examination
 
 > Portable filing edition. The examination and verdict below are the
-> examiner's. The distinct grader accepted the sealed original report
-> identified in RETENTION.json; the retained grade is ../grader/GRADING.md.
-> An integrator relocated command/read-set paths and added this notice.
-> Policy inputs retain exact bytes as .md.txt archives; ../FILING.json
-> restores their original names. Commands below assume a reconstructed
-> examiner tree; ../../_index.md documents the staging driver.
-> The transformation record preserves the original identities and every
-> edition change. References below to later grading describe the report
-> at its completion. L3 remains at tier 1 pending the separate destination
-> check and eligible promotion; this filing makes no tier assertion.
+> examiner's. The distinct grader accepted the sealed original report;
+> the retained grade is ../grader/GRADING.md. An integrator relocated
+> command/read-set paths and added this notice. Policy inputs retain exact
+> bytes as .md.txt archives; ../FILING.json restores their original names.
+> Commands below assume a reconstructed examiner tree; ../../_index.md
+> documents the staging driver. RETENTION.json lists every edition change.
+> References below to later grading describe the report at its
+> completion. L3 remains at tier 1 pending the separate destination check
+> and eligible promotion; this filing makes no tier assertion.
 
 ## Subject, result, and scope
 
@@ -32,16 +31,12 @@ The assessed isolated revision is
 `3727c5903f32f27abdf9aab4504dcba3b5d9c391`. The commission identifies its
 canonical origin as `a92459adfe86c2201a19b0412a57610affb600c9`, tree
 `4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`.
-The exact subject comprises these six repository-relative files:
-
-| Path under `subject/` | Bytes | SHA-256 |
-| --- | ---: | --- |
-| ASSIGNMENT_DRAFT.md | 2556 | fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e |
-| PROSE_STATEMENT.yaml | 868 | c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00 |
-| FORMAL_SURFACE.lean | 3072 | 3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f |
-| SUBJECT_ORIGIN.json | 3882 | 74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7 |
-| TIER_LAW.md | 1751 | e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba |
-| VERIFICATION_POLICY.md | 24138 | 69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e |
+The exact subject comprises six files, retained byte-for-byte under
+`keeper/subject/` (the two policy inputs as `.md.txt` archive copies):
+ASSIGNMENT_DRAFT.md, PROSE_STATEMENT.yaml, FORMAL_SURFACE.lean,
+SUBJECT_ORIGIN.json, TIER_LAW.md and VERIFICATION_POLICY.md. The examined
+worktree revision is not an object of the canonical repository; the statement
+field and declaration bodies were extracted from the canonical origin above.
 
 The mathematical comparison is between the 868-byte statement field and the
 five named proposition bodies, their conjunction, and five shared custom
@@ -63,9 +58,9 @@ makes reconstruction independent of a private branch or this machine's paths.
 
 ## Independence, actual reads, and integrity
 
-This is the fresh examiner session commissioned separately from the session
-that produced registration commit `88b4d390` in phase
-`L3_registration_author_2541`, and separately from that author's collaborators.
+This is the fresh examiner session commissioned separately from the author
+session that produced registration commit `88b4d390`, a commit that is not in
+this repository's history, and separately from that author's collaborators.
 I have no authorship or collaboration context for that work and did not build
 on it. The commission supplies the session-separation history. Inspection of
 this examiner's effective node configuration confirmed blind and sealed
@@ -84,7 +79,7 @@ collaborators were used. No excluded exposure is known. The listed operating
 pages' examples were treated as operating text, without following their links.
 
 [ACTUAL_READS.json](ACTUAL_READS.json) records **31 distinct external input
-files** beyond the six subject files, with observed SHA-256 and purpose:
+files** beyond the six subject files, with namespace, revision and purpose:
 19 operating/environment/provenance inputs and 12 generic Mathlib source files.
 This count does not inflate duplicate reads or byte-identical retained copies.
 The examiner's generated checks, private continuation and mutable read ledger
@@ -92,7 +87,7 @@ are outputs rather than new external evidence; their self-inspection is not
 counted as an additional scientific source. The original inventory recorded absolute observed paths as commissioned.
 The retained portable edition replaces their machine-specific prefix with
 explicit repository, dependency, or environment-record namespaces, preserving
-every observed hash and purpose. Private operational bodies are identified
+every observed path and purpose. Private operational bodies are identified
 only; they are not mathematical reconstruction inputs.
 
 Before reading the nine operating pages I compared their bytes to the
@@ -374,7 +369,7 @@ is the isolated pin identified above. There is no pending dependency grade
 used as a premise in this semantic verdict.
 
 The 12 generic source files read are listed here relative to the pinned
-Mathlib package; their complete observed hashes are in ACTUAL_READS.json.
+Mathlib package at the pinned revision; ACTUAL_READS.json lists them.
 
 | Generic source | Meaning inspected |
 | --- | --- |
@@ -460,7 +455,7 @@ not the absent claim theorem. The retained checks are the source of the
 results, not cached success output.
 The executed source bytes are retained unchanged. keeper/README.md
 also provides location-independent reruns; RETENTION.json records this
-portable edition and the exact original report identity. Representative wrong-count
+portable edition and each of its changes. Representative wrong-count
 and wrong-CF-coefficient input mutations exited nonzero. A Lean mutation of
 (-5)%2=1 to (-5)%2=-1 was also tested and rejected. These controls concern
 checker sensitivity, not a new mathematical counterexample to L3.

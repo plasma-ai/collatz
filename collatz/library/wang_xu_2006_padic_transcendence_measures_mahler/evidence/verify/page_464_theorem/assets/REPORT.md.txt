@@ -1,0 +1,128 @@
+# Wang–Xu p. 464 source-statement fidelity review
+
+## Decision and exact subject
+
+**FAIL — source-statement fidelity.** The claim that the selected source-card display faithfully reports the printed measure is **refuted-as-stated**: the card moves the exponent \(\mu_2\) from the entire sum to its second summand. The selected text also omits source parameter restrictions and the dependence of \(\mu_1\) on \(\epsilon\). This is a completed focused comparison of the commissioned text. It neither refutes the paper's theorem nor verifies a proof, value-transcendence consequence, consumer application, or inherited tier.
+
+Reviewer: the isolated Codex/gpt-6-astra session for B127_WANG_XU_R. Frozen subject revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`. The subject is exactly the five authorized fragments of `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md`, with the statement and separately selected transcendence phrase distinguished from the three qualification fragments. The sole primary is the PDF in that same source directory. Consumer context is only original lines 590–598 of `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md`, with the narrower assessment boundaries below.
+
+The controlling supplied `INPUT_MANIFEST.json` has 12422 bytes. `SOURCE_MAP.md` records every whole-file and excerpt identity and every actual reading surface. `SUBJECT_INPUTS.json` and the exact files in `inputs/` preserve the assessed subject without relying on private author context.
+
+## Independence, assumptions, and authority
+
+This reviewer has no authorship, collaboration, prior-review, or author-advocacy context for the frozen subject. This session checked identities and made its own frozen extraction before reading substantive material. No author's changing subject text, plans, messages, handoff, prior report, sibling verdict, outside source, or linked mathematical target was read. No mathematical truth premise about the primary theorem or consumer is needed for the comparison: the held PDF is the sole source of the statement being reported.
+
+Before operating content was displayed, the actual worktree HEAD was checked against the full subject pin and each deployed operating file against `OPERATING_INPUTS.json` (2454 bytes). The charter pin and the retained native template pin agree with HEAD. The template provenance is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. The required node config matches: one Codex/gpt-6-astra agent at `max`, agent flags disabling multi-agent features, no step agent/effort override, zero child caps, blind/sealed, local/no-sync/no-detached, and `backstop:false`.
+
+The reviewer's own subscription table was empty at the first post-start boundary, after preparation, immediately before substantive reading, and at the final delivery check. Each command confirmed the acting node was the independent verification node. No inbox, feed, activity, other worktree content, broad process information, credential file, or `.codex/config.toml` was inspected. No message, delegation, initialization, launch, continuation, retry, merge, or synchronization was performed. An empty table supports wiring isolation; actual-exposure statements rest on this session's recorded reads. Historical source-base cleanliness and the operator's pre-start agent-configuration checks remain operator-owned facts, not historical actions independently reproduced here.
+
+STOP was checked with exists-or-symlink semantics at the review boundaries and was absent. HEAD, manifests, deployed inputs, and the retained frozen extraction matched their recorded identities on recheck. Resource commands were consulted without treating their reports as new authority. No identity or exposure defect was observed.
+
+## Primary location, definitions, and statement coverage
+
+All of one-based PDF pages 1–3 were independently rendered and visually read. PDF page 2 visibly bears folio **464** and begins with the unnumbered label **Theorem**. Its complete statement ends with the sentence specifying small positive \(\epsilon\) and the positive constant's dependencies, before the two remarks. PDF page 3 visibly bears folio **465**. PDF page 1 is the title/opening page: no separate printed folio 463 is visible; the printed article ID contains `0463-13`. The opening-page locator is therefore recorded as PDF page 1, without claiming to have seen a standalone 463 folio.
+
+The title page supports the authors, paper title, journal volume/issue and year used for identity. Its final paragraph explicitly defines the fixed prime, \(\mathbb Q_p\), \(\mathbb C_p\), and \(K\subseteq\mathbb C_p\) as a finite extension of \(\mathbb Q\). It defines the house of an algebraic number as the maximum absolute value of its conjugates, polynomial height as the maximum of the houses of its coefficients, and \(\mathbb N_0=\mathbb N\cup\{0\}\). The polynomial-height convention is necessary for \(H(Q)\). The analytic assumptions on \(f,U\) are printed at the start of the Theorem on PDF page 2, rather than in the title-page definition paragraph.
+
+In the held statement, \(f:U\to\mathbb C_p\) is holomorphic in a neighborhood of zero contained in the open unit ball, transcendental over \(\mathbb C_p(z)\), and has expansion coefficients in \(K\). It satisfies \(P(z,f(z),f(z^d))=0\), with \(P\in K[z,y,u]\), \(\deg_u P=m\ge1\), and \(d\ge2\) a fixed positive integer. The input is \(\alpha\in K\cap U\setminus\{0\}\). For every \(k\in\mathbb N_0\), the displayed expression \(P(\alpha^{d^k},f(\alpha^{d^k}),u)\) is a nonzero polynomial in the free variable \(u\). Both strict conditions (2) are printed:
+
+\[
+d^2>m^2\max\{d,\deg_yP\},\qquad d>m\deg_yP.
+\]
+
+The measure covers all nonzero \(Q\in\mathbb Z[y]\) with \(\deg_yQ\le D\) and \(H(Q)\le H\), where \(D,H\) are positive numbers. It holds for every sufficiently small positive \(\epsilon\), with a positive real constant \(c\) depending on \(f,\alpha,\epsilon,K\). No extra restriction that \(Q\) be monic or irreducible, or that \(D,H\) be integers, was added in this review.
+
+The necessary opening definitions and the entire selected Theorem are visible within the three-page packet. No missing statement clause or definition was supplied from a proof, a later page, or another source. The statements, remarks and proof text elsewhere on these full pages were read as authorized context only. In particular, the proof of Proposition 3 starts on PDF page 3 and continues outside the packet; its continuation is unresolved here and unnecessary to this source-statement comparison. No proposition, remark, proof, reference target, or other-paper result receives a verdict.
+
+## Decisive witness: the scope of the exponent
+
+The selected card's original partial line 43, entirely within original UTF-8 bytes **[2033,2107)**, records:
+
+\[
+|Q(f(\alpha))|_p\ge
+\exp\!\left(-cD^2\left(D^{\mu_1}+\left(\frac{\log H}{D}\right)^{\mu_2}\right)\right).
+\]
+
+The held Theorem's displayed inequality, immediately after the positive-\(D,H\) clause on printed page 464, instead reads:
+
+\[
+|Q(f(\alpha))|_p\ge
+\exp\!\left(-cD^2\left(D^{\mu_1}+\frac{\log H}{D}\right)^{\mu_2}\right).
+\]
+
+The source places the closing parenthesis after the sum and then applies \(\mu_2\); the card places \(\mu_2\) on the fraction alone. The direct visual witnesses are `renders/pdf_page_2.png` and the independently repeated full-page render `renders/pdf_page_2_300dpi.png`. Their identities are in `RENDERING.json`. This mismatch is sufficient to reject exact source fidelity. No numerical specialization, new measure, asymptotic comparison, or assertion that one bound implies the other was used.
+
+The strongest attack therefore succeeds by direct symbol and parenthesis comparison. It does not depend on the consumer's first-order substitution or on either remark's special cases.
+
+## Quantifiers, domains, and exponent definitions
+
+The display immediately following the inequality explicitly defines:
+
+\[
+\sigma=\frac{2\log(md)}{\log d},
+\]
+
+\[
+\mu_1=
+\bigl(\sigma\log d-\log(m^2d\deg_yP)\bigr)
+\left(\frac{2}{(3-\sigma)\log d}+\epsilon\right),
+\qquad
+\mu_2=
+\frac{(\sigma-1)\log d+\log m}
+{\sigma\log d-\log(m^2d\deg_yP)}.
+\]
+
+These are readings of the printed definitions, not derivations or computed measures. The selected statement fragment ends with exponents in `d, m, deg_y P`; its excluded continuation was not read. It does not give these formulas and does not record \(\epsilon\)'s appearance in \(\mu_1\). Mentioning \(\epsilon\) in the dependency list for \(c\) does not record that additional role.
+
+| Source restriction or convention | Selected-card record | Finding |
+| --- | --- | --- |
+| \(D,H\) positive numbers | Degree and height upper bounds appear, without domains for \(D,H\) | Omitted restrictions in the recorded quantitative statement. |
+| All sufficiently small \(\epsilon\in\mathbb R_+\) | \(\epsilon\) appears only among \(c\)'s dependencies | The quantifier, positivity and smallness restriction are omitted. |
+| \(c\in\mathbb R_+\), depending on \(f,\alpha,\epsilon,K\) | Correct dependency tuple, no positivity statement | Dependency transcription matches; positivity is omitted. |
+| Explicit \(\sigma,\mu_1,\mu_2\) definitions above | Formulas absent; parameter description omits \(\epsilon\) in \(\mu_1\) | Incomplete exponent specification, separate from the misplaced outer power. |
+| \(d\ge2\), a fixed positive integer | Only `d ≥ 2` | Explicit integer/fixed-parameter qualification is omitted. |
+| \(m=\deg_uP\ge1\) | Same | Degree convention retains \(m\)'s integer meaning. |
+| Polynomial height as maximum coefficient house | `H(Q)` without a definition in the selected fragments | Necessary convention is available in the held opening definitions but not stated in the selected card. No conflicting height definition is alleged. |
+| \(k\in\mathbb N_0\) | `k ≥ 0` in the orbit clause | Matches on the ordinary discrete-index reading; the explicit index set is abbreviated. No real-index extension is attributed to the card. |
+
+The restricted comparison cannot credit conditions possibly written in excluded card bytes. These omissions establish that the selected quantitative text does not preserve the complete printed contract. This review does not claim that every omission independently disproves the author's transcendence consequence, or that the source's own hypotheses or formulas have been mathematically verified.
+
+## Attacks that did not find a transcription error
+
+| Clause attacked | Frozen-card witness | Held-source witness and result |
+| --- | --- | --- |
+| Prime, completion and coefficient field | Selected partial lines 34–37 | Opening definitions on PDF page 1 and start of p. 464 Theorem agree. “Number field” matches the source's finite extension of \(\mathbb Q\). |
+| Holomorphic neighborhood, open unit ball, functional transcendence, expansion coefficients | Selected partial lines 36–37 | All are present at the start of p. 464 Theorem. Content matches. The card's collective “Setting (p. 463)” locator is imprecise for these clauses, which are printed on p. 464. |
+| Functional equation and coefficient ring of \(P\) | Selected partial lines 38–39 | Theorem uses exactly \(P\in K[z,y,u]\) and \(P(z,f(z),f(z^d))=0\). No ring substitution found. |
+| \(u/y\) degree roles and both strict inequalities | Selected partial lines 39–40 | \(m=\deg_uP\); both strict conditions (2), including \(\deg_yP\), match. |
+| \(\alpha\) domain | Selected partial line 41 | \(K\cap U\setminus\{0\}\) agrees. The card's “for every” reading is consistent with a theorem for an arbitrary such input and an \(\alpha\)-dependent constant. |
+| Orbit regularity | Selected partial line 41 | Correctly records nonidentity of the polynomial in \(u\) at every nonnegative integer orbit index. It does not assert nonvanishing at every value of \(u\). No computation of an orbit was performed. |
+| Polynomial family and upper bounds | Selected partial line 42 | \(Q\in\mathbb Z[y]\setminus\{0\}\), degree and height upper bounds match; the missing domains are separately recorded above. |
+| Constant dependencies | Selected partial line 44 | The tuple \(f,\alpha,\epsilon,K\) matches the theorem's final sentence. No additional claimed dependence was invented. |
+| Original theorem label and locator | Selected partial line 38; consumer lines 591–592 | The source really has an unnumbered “Theorem” on visibly printed p. 464. |
+
+These failed attacks are clause-level fidelity findings, not mathematical warrant for the theorem or its application.
+
+## The separate transcendence phrase and consumer boundary
+
+The separately selected card bytes **[2219,2247)** say “hence `f(α)` transcendental”. The complete printed Theorem concludes with its quantitative lower bound and parameter definitions; it does not print a separate sentence asserting that phrase. The card's “hence” is an **author consequence**, rather than a literal source quotation or an additional labeled conclusion. The pertinent source conclusion is its all-nonzero-integer-polynomial lower bound. This review records that source relationship without proving the consequence. The card retains the main analytic, functional-equation and regularity setting, but its measure transcription and parameter qualifications have the defects above. No repaired implication or consumer application is supplied.
+
+Consumer lines 591–592 point to the correct Wang–Xu paper and the actual p. 464 Theorem. Lines 593–594 name the correct general kinds of source hypotheses: polynomial degrees, conditions (2), and orbit nonidentity. That is the full consumer-facing comparison. The recorded `m = deg_y P = 1`, reduced inequalities, `B·C·D ≠ 0` along an orbit, and sufficiency of those substitutions are unverified consumer assertions outside this verdict. The phrase “transcendence clause” describes the author's source-level consequence; a separate such sentence is not printed in the Theorem.
+
+Lines 590 and 597–598 and the card's reading-debt fragment identify the reading as author-recorded. Their descriptions of prior reading actions were not verified or adopted as evidence. The retained source-use label is qualification context only; its paperfolding-close assertion and linked target were not assessed. The incomplete consumer \(\mu\) continuation, the other-paper statements in lines 595–597, and every unread earlier/later continuation remain unassessed. No value was assigned to the word “independently” as audit standing.
+
+Remark 2 on p. 464 mentions Theorem 2 in reference [6]. It was read as closed-page context. Neither that comparison nor an assumed identity of its reference was used to waive or validate the consumer's distinct Wang 2006 **Theorem 1** obligation. No other paper or reference list was opened.
+
+## Actual reading, reproducibility, and limits
+
+`SOURCE_MAP.md` lists the exact five card byte fragments, all nine consumer lines, the three full PDF pages, the necessary definitions/statement locations, and all operating inputs. All whole-file byte counts, SHA-256 hashes, Git modes/blobs, and excerpt identities matched the controlling manifest. The reviewer made its own selected-path `git archive` extraction at the full pin. Whole excluded card/consumer/library-index text was processed only in memory for expressly authorized hashing/slicing and was neither displayed nor saved.
+
+Full-page rendering used Poppler `pdftoppm 26.07.0`: pages 1, 2 and 3 at 180 dpi, then page 2 at 300 dpi for the exponent placement. All four full-page images were visually read. Bounded `pdftotext -f 1 -l 3 -layout` produced garbled glyph text. Its initial displayed preview was truncated; a whitespace-compacted display then covered all its nonwhitespace text for pages 1–3. It supplied no reliable wording and was not used for any verdict. No page 4+, source repair, external edition, reference following, mathematical experiment, measure calculation, source/consumer proof verification, evidence execution, or Lean work occurred.
+
+The exact selected text and original PDF are retained in `inputs/`. Run `python reproduce_inputs.py --repo /path/to/ordinary/clone --dest /new/empty/directory` from this delivery directory to reconstruct those seven inputs from the full pin. The command was run successfully during this examination, and every reproduced input matched the initial reviewer extraction. It tests byte identities and slicing only. It raises on a wrong Git mode/blob, byte size, or hash; it is not a mathematical verification leg. `RENDERING.json` supplies the page-limited rendering recipe and image identities. A render using another Poppler version may differ in PNG bytes; the frozen PDF and page restriction remain the source identity.
+
+No claim ledger or dependency standing was read: the commission authorizes a focused source-statement comparison and no L-ID or tier assessment. Bibliographic catalog identifiers, the complete page range/count, no-DOI assertion, historical reading claims and application coverage were retained as qualification context without independent verification. No unresolved contextual proof or bibliographic question was used to complete the selected statement. The direct display defect supports FAIL without deciding those matters.
+
+The report and source map form a final delivery when accompanied by `handoff.ready.json`, which records the frozen file paths. Final checks compared the retained inputs and images with their recorded identities and checked the report against the focused-review requirements: exact subject, eligibility and exposure, assumptions, attempted attacks, direct witnesses, limits, decision and reconstruction. The reconstruction helper was executed as recorded above; no mathematical verification is attributed to these mechanical checks.
+
+All owned rendering, extraction and reconstruction subprocesses have settled; no background writer or delegated worker was launched. Private residual files comprise the original permitted extraction, identity/read-coverage records, rendering records and images, the garbled text aid, and the independent reconstruction, all beneath this examination's own `tmp/b127_prepare/`, plus its own `memory/frontier.md`. The final handoff records that private residual inventory and owned-job closure. No project Git commit, push, merge, gate, hook, station validation, or canonical verification-home edit was performed. The operator owns faithful retention and integration; no independent tier is awarded. The own-node lifecycle action is authorized only after the frozen handoff is published.

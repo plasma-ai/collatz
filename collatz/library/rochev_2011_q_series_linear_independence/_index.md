@@ -50,18 +50,22 @@ No redistribution license has been verified; neither copy carries a printed
 usage notice on the pages read.
 
 - English translation
-  (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullteng&option_lang=eng`):
+  (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullteng&option_lang=eng`).
+  Held as
+  [rochev_2011_q_series_linear_independence_english.pdf](rochev_2011_q_series_linear_independence_english.pdf):
   533,385 bytes, SHA-256
-  `0bcab607afacd68805f5ea76c25e6de0a930464d64fa9b24049709488732b858`,
-  45 pages, pdfeTeX; first-page header "Izvestiya: Mathematics 75:1
+  `0bcab607afacd68805f5ea76c25e6de0a930464d64fa9b24049709488732b858`. It
+  has 45 pages, pdfeTeX; first-page header "Izvestiya: Mathematics 75:1
   177–221 © 2011 RAS(DoM) and LMS / Izvestiya RAN: Ser. Mat. 75:1
   181–224 DOI 10.1070/IM2011v075n01ABEH002531". Page numbers below
   refer to it.
 - Russian original
-  (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullt&option_lang=eng`):
+  (`https://www.mathnet.ru/php/getFT.phtml?jrnid=im&paperid=4062&what=fullt&option_lang=eng`).
+  Held as
+  [rochev_2011_q_series_linear_independence_russian.pdf](rochev_2011_q_series_linear_independence_russian.pdf):
   764,776 bytes, SHA-256
-  `1be95ed52345051c7953a81f5edae9fbf922c122fa2d084c5c9c0096ee115a2e`,
-  44 pages; header "СЕРИЯ МАТЕМАТИЧЕСКАЯ Том 75, № 1, 2011", "УДК 511",
+  `1be95ed52345051c7953a81f5edae9fbf922c122fa2d084c5c9c0096ee115a2e`. It
+  has 44 pages; header "СЕРИЯ МАТЕМАТИЧЕСКАЯ Том 75, № 1, 2011", "УДК 511",
   "© И. П. Рочев, 2011". Its page numbers exceed the translation's by
   4 (Theorem 1.1 on pages 183–184 there, 179–180 in the translation).
 

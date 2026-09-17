@@ -390,8 +390,7 @@ any CPython ≥ 3.10 from the repository root, exit-determining.
 
 `evidence/confinement_digit_driver.py` (the package battery; output path as
 argument, committed at `evidence/confinement_digit_report.txt`, deterministic —
-repeat runs byte-identical, SHA-256
-`df2e7940272cec26d53d1325ea9b2a64746554ccdb31c4d55a2ffcda6041bc3d`):
+repeat runs byte-identical):
 
     CONFINEMENT DIGIT DRIVER PASS
     exit-determining checks: 16770

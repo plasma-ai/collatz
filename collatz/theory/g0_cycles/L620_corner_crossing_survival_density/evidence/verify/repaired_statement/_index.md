@@ -1,9 +1,10 @@
 ---
 name: theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/repaired_statement
 desc: |
-  Unchanged independent examination of the repaired four-part L620 statement,
-  with exact subject bytes and runnable keeper legs. The report separately
-  refutes a universal Scope gloss and leaves DP numerical provenance unverified.
+  Independent examination of the repaired four-part L620 statement at
+  revision 345444af, with its exact subject paths and runnable keeper legs.
+  The report separately refutes a universal Scope gloss and leaves DP
+  numerical provenance unverified.
 tags: []
 sources: []
 created: 2026-09-13T05:31:00Z
@@ -20,13 +21,13 @@ updated: 2026-09-13T13:21:26Z
 
 ***
 
-The [unchanged examination report](assets/report.md) records a fresh-context
-attempt to refute the repaired four-part statement of
+The [examination report](assets/report.md) records a fresh-context attempt
+to refute the repaired four-part statement of
 [[theory/g0_cycles/L620_corner_crossing_survival_density/_index|L620, including the explicit threshold H in its conditional crossing certificate]].
-Its exact mathematical subject consists of nine files: the L2, L369 and
-L620 cards and proofs, and L620's three author programs. Those bytes and
-their input manifest are retained here. The examiner's rules and the
-independence facts are identified in the report and manifest.
+Its exact mathematical subject consists of nine files at revision
+`345444af43d907a6f5046a83cb12d469b1a6ff90`: the L2, L369 and L620 cards and
+proofs, and L620's three author programs, at the paths the report names. The
+examiner's rules and the independence facts are identified in the report.
 
 The examiner reports **refutation-failed on (A)-(D)**, including the
 geometric phase law and its depth-three Haar calculation. It separately
@@ -37,33 +38,24 @@ promotion. The report's exact subject is not silently replaced by later
 claim repairs. Any independent grading or standing decision remains a
 separate record.
 
-## Exact custody and replay
+## Exact subject and replay
 
-The [submitted package](assets/submitted_package.tar.gz) preserves all 32
-inventoried files plus the inventory itself, at their original relative paths
-and with unchanged contents.
-It includes the report, keeper, exact mathematical inputs, original
-inventory, captured outputs and the examiner's explicitly labelled scratch
-probe. The archive container is a filing addition; no submitted mathematical
-or review bytes were edited. Its original `INVENTORY.sha256` has digest
+The frozen subject is the committed content at revision
+`345444af43d907a6f5046a83cb12d469b1a6ff90`, which is in this repository's
+history. The examiner also read the seven repository instruction files at
+that revision (`AGENTS.md`, `README.md`, `campaign/AGENTS.md`,
+`campaign/guides/verification.md`, `wiki/anatomy.md`,
+`wiki/approach_vetting.md`, `wiki/verification.md`). They are operating
+context named in the report's independence section, not part of the
+mathematical subject, and the filing keeps no separate copies of them.
 
-    a5310fc872d5a9a35d65aeaa95a51c32455124e22d5a3feda2469049a60bedf6.
-
-The separate [rule-input archive](assets/frozen_rules.tar.gz) retains the
-seven exact repository instruction files already pinned by the examiner's
-input manifest. These are additional custody copies of the admitted inputs,
-not an enlargement of the examination's mathematical read set. Historical
-Markdown snapshots remain archived so navigation generators cannot rewrite
-them as current corpus pages.
-
-The [keeper](keepers/v3_keeper.py) and report also have unchanged accessible
-copies. The [filing replay](main.py) checks all package hashes and both loose
-copies, validates all nine mathematical and seven rule inputs, extracts a
-temporary copy, and actually executes the frozen programs. It runs the full
-keeper and its seven mutations, then all three author programs and their
-three declared controls. Expected control failures are checked by their
-nonzero exits and diagnostic markers. Captured historical success output
-does not substitute for any of those executions.
+The [keeper](keepers/v3_keeper.py) is the examiner's program, unchanged. The
+[filing replay](main.py) extracts the nine mathematical inputs from the
+pinned revision with `git archive`, then actually executes the frozen
+programs. It runs the full keeper and its seven mutations, then all three
+author programs and their three declared controls. Expected control failures
+are checked by their nonzero exits and diagnostic markers. No captured
+historical output substitutes for any of those executions.
 
 From the repository root:
 
@@ -72,11 +64,23 @@ uv run --no-sync python collatz/theory/g0_cycles/L620_corner_crossing_survival_d
 ```
 
 Expected runtime is about two minutes; each of eight invocations has a
-180-second cap. `--check-custody` performs only the byte checks.
-`--extract PATH` writes the complete original package and frozen rule inputs
-to a new directory for inspection. The keeper itself retains its original
+180-second cap. `--extract PATH` writes the frozen subject to a new directory
+for inspection before the replay. The keeper itself retains its original
 `--quick` and `--negative` interfaces. The filing wrapper changes no keeper
 check and asserts no independent grade.
+
+## Filed edition
+
+The report is filed as the examiner delivered it, with these editorial
+changes: its subject block cites the reviewed revision and repository paths
+in place of a per-file byte list; references to the examiner's delivery
+package, its inventory and its captured outputs are dropped, since the filing
+retains the subject by revision and re-executes every program; and the
+runtime branch and session names are replaced by the revision they resolved
+to. The examiner's delivery note recorded that the keeper reached its
+delivered form after two reviewer-side corrections that never concerned the
+subject, and that the full keeper ran in about 32 s. The mathematics,
+findings, verdicts and independence facts are unchanged.
 
 ## Scope when composing the report
 

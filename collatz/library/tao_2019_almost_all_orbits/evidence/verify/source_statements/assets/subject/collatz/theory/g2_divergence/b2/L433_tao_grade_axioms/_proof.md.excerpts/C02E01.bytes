@@ -1,0 +1,10 @@
+## (L1b) Universality and beta-scaling of the offset functionals
+
+For a gap tuple (g_1, ..., g_m) in Z_{>=1}^m, the defining word
+u = 1 0^(g_1 - 1) 1 0^(g_2 - 1) ... 1 0^(g_m - 1) has exactly m ones,
+so (S) applies with a = m from theta = 0: F_m^beta(g_1..g_m) is the
+explicit expression (S), into which no system data enters --
+F_m^beta is system-independent. Scaling: in (R), R_u(beta) = beta
+R_u(1) (the coefficient of beta is a Z-linear form independent of
+beta), and the fold from theta = 0 is R_u(beta) 2^(-k) mod 3^m;
+hence F_m^beta = beta F_m^1 pointwise in Z/3^m. QED.

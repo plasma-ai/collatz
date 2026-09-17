@@ -42,17 +42,16 @@ journal reference Fundam. Prikl. Mat. **11** (2005), no. 6, 59–64
 [10.1007/s10958-007-0382-0](https://doi.org/10.1007/s10958-007-0382-0)
 (the DOI and the translation's volume and pages confirmed on Crossref;
 the Russian pages rest on the arXiv metadata alone). Inspected copy:
-the arXiv PDF (`https://arxiv.org/pdf/math/0506086`, 108,847
-bytes, SHA-256
-`2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a`,
-stamp "arXiv:math/0506086v1 [math.NT] 5 Jun 2005"); page numbers below
-refer to it. Neither journal version was inspected. The file is
-bundled as
-[the inspected arXiv PDF](zudilin_2005_tschakaloff_irrationality.pdf);
-no redistribution license is verified; the
-ramp lead keeps the arXiv TeX source as its own evidence asset
-(`evidence/assets/literature/zudilin_math0506086.tex`), a different
-file from the PDF hashed here.
+the arXiv PDF (`https://arxiv.org/pdf/math/0506086`, stamp
+"arXiv:math/0506086v1 [math.NT] 5 Jun 2005"); page numbers below refer to
+it. Neither journal version was inspected. Held as
+[zudilin_2005_tschakaloff_irrationality.pdf](zudilin_2005_tschakaloff_irrationality.pdf):
+108,847 bytes, SHA-256
+`2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a`. No
+redistribution license is verified; the ramp lead keeps the arXiv TeX
+source as its own evidence asset
+(`evidence/assets/literature/zudilin_math0506086.tex`), a different file
+from the PDF held here.
 
 ## Digest and reading status
 

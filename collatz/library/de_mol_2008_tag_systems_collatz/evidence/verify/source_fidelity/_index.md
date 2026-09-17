@@ -18,26 +18,33 @@ updated: 2026-09-14T06:29:28Z
 
 ## Subject and standing
 
-The [verbatim report](assets/REPORT.md) and [clause map](assets/SOURCE_MAP.md)
-record a fresh-context source-attribution examination by the Codex surveyor
-identified in the report as `main.f2_dm_source_fidelity_v2`, using
-`gpt-6-astra` at `max` effort. The result is **COMPLETE_WITH_FINDINGS**.
-This is an accepted focused comparison of literal source clauses, with no
-verification tier. Neither the source proof nor L17's argument was examined.
+The [report](assets/REPORT.md) and [clause map](assets/SOURCE_MAP.md) record a
+fresh-context source-attribution examination by an isolated Codex surveyor
+session using `gpt-6-astra` at `max` effort. The result is
+**COMPLETE_WITH_FINDINGS**. This is an accepted focused comparison of literal
+source clauses, with no verification tier. Neither the source proof nor L17's
+argument was examined.
 
 The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card and Theorem 2.1
-account, plus bytes `[5756,6344)` of the L17 card. The 588-byte consumer
-slice has SHA-256
-`f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc`.
-Only relative bytes `[0,447)` received attribution assessment; `[447,588)`
-were context. The whole consumer remained opaque and is not part of this
-retained read set. The [input identities](assets/INPUT_IDENTITIES.json) and
-exact snapshots under `assets/artifacts/inputs/` reconstruct the subject
-without that historical commit or any private workspace.
+account, plus bytes `[5756,6344)` of the L17 card, a 588-byte consumer
+slice. Only relative bytes `[0,447)` received attribution assessment;
+`[447,588)` were context. The whole consumer remained opaque and is not part
+of this retained read set. That commit is not in the repository's history,
+so the exact reviewed pages are preserved as plain files under
+`assets/artifacts/inputs/`: the source card
+[`_index.md`](assets/artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md),
+the account
+[`theorem_2_1.md`](assets/artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md)
+and the consumer slice
+[`consumer_excerpt.txt`](assets/artifacts/inputs/consumer_excerpt.txt),
+kept byte for byte (the card snapshot includes its own provenance line for
+the held PDF as it stood at that commit). The
+[input identities](assets/INPUT_IDENTITIES.json) record their Git modes, blob
+ids, paths and slice offsets.
 
-The primary was the held 196655-byte manuscript, SHA-256
-`72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`.
+The primary was the held 196655-byte manuscript, the
+[PDF on the source card](../../../de_mol_2008_tag_systems_collatz.pdf).
 Only PDF file pages **1, 2, 5, 6, 7 and 8** were admitted. The
 [read record](assets/PRIMARY_READ_RECORD.json) distinguishes images rendered,
 displayed, actually read and assessed. The reviewer read both source accounts
@@ -82,13 +89,15 @@ children or retries. It reports no peer messages, excluded aids, consumer proof
 or surrounding consumer reads. These are specific current-context facts and
 attestations, not a certification of provider history.
 
-The report, clause map, examined source bytes, exact consumer slice and own
-primary views are retained verbatim. The JSON read and identity records are
-**portable metadata editions**: selected-page commands have mechanically rebased
-paths and tool basenames; runtime-only manifest provenance is omitted. The
-[retention manifest](assets/RETENTION.json) gives every file hash, the original
-metadata identities and an explicit list of reductions and path changes.
-Neither the scientific observations nor the report's verdict was rewritten.
+The report, clause map, examined source pages, exact consumer slice and own
+primary views are retained. The JSON read and identity records are **portable
+metadata editions**: selected-page commands have mechanically rebased paths and
+tool basenames, byte-count and digest members are omitted, runtime-only
+manifest provenance is omitted, and the primary is the held PDF on the source
+card rather than a duplicate copy. The
+[retention manifest](assets/RETENTION.json) lists every retained file and an
+explicit list of reductions and path changes. Neither the scientific observations nor the report's verdict was
+rewritten.
 No launch record, allocation, process snapshot or private session material is
 needed for the comparison.
 
@@ -100,8 +109,11 @@ From the repository root, with the shared tools installed:
 uv run --no-sync python collatz/library/de_mol_2008_tag_systems_collatz/evidence/main.py
 ```
 
-This checks retained bytes and scope metadata only. It performs no mathematical
-verification and does not turn cached views into evidence of a proof. For a
-fresh literal comparison, use the held PDF and the clause locators. The report
-gives Poppler 26.07.0 commands for one selected page at a time; run them on a
-copy or direct their outputs to scratch so that the preserved views stay intact.
+This checks that the retained files are present and that the scope metadata
+agree across records. It performs no mathematical verification and does not turn
+cached views into evidence of a proof. For a fresh literal comparison, use the
+held PDF and the clause locators. The report gives Poppler 26.07.0 commands for
+one selected page at a time; run them on a copy or direct their outputs to
+scratch so that the preserved views stay intact. Those commands name the PDF at
+its delivered input path, which is not retained; substitute the held PDF on the
+source card.

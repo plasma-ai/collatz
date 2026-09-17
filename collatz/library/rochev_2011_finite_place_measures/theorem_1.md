@@ -66,12 +66,11 @@ where H = max{H(A⃗), H_0}.
 
 **Read status: claims checked; proof not verified.** The statement and
 its setting were read on the page images of pages 2–3 of the arXiv PDF
-(SHA-256 `32ec29e0…`, identified on the source digest). The proof
-(§§ 2–4, pages 4–11) rests on Lemmas 1–3 quoted without proof from the
-Izvestiya paper and on Proposition 1 (pages 7–8); it was read for
-structure only. The step the corpus cites is the product-formula
-display opening § 4 (page 10), read on the page image: for a linear
-form L_{l,n} with L_{l,n}(A⃗) ≠ 0, with H_w(A) = Π_{v≠w} |A|_v^{κ_v/κ}
+(identified on the source digest). The proof (§§ 2–4, pages 4–11) rests on
+Lemmas 1–3 quoted without proof from the Izvestiya paper and on Proposition 1
+(pages 7–8); it was read for structure only. The step the corpus cites is the
+product-formula display opening § 4 (page 10), read on the page image: for a
+linear form L_{l,n} with L_{l,n}(A⃗) ≠ 0, with H_w(A) = Π_{v≠w} |A|_v^{κ_v/κ}
 and H(A) the full height (page 7),
 
     |L_{l,n}(A⃗)|_w^{κ_w/κ} = Π_{v ∈ M_K \ {w}} |L_{l,n}(A⃗)|_v^{−κ_v/κ}

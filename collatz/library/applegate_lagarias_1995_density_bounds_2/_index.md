@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T12:30:22Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/applegate_lagarias_1995_density_bounds_2
@@ -15,7 +15,7 @@ updated: 2026-09-11T12:30:22Z
 
 [[library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf|applegate_lagarias_1995_density_bounds_2.pdf]]: ...
 
-[[library/applegate_lagarias_1995_density_bounds_2/evidence/_index|evidence/]]: Retained source-statement records and their exact custody inputs.
+[[library/applegate_lagarias_1995_density_bounds_2/evidence/_index|evidence/]]: Retained source-statement records and their exact examined inputs.
 
 [[library/applegate_lagarias_1995_density_bounds_2/table_4_1|table_4_1]]: Table 4.1 of Applegate–Lagarias II: printed numerical values for k=2 through
 9, their no-truncation program, and limits on the historical attribution.
@@ -32,7 +32,9 @@ AMS S0025-5718-1995-1270613-2.
 [[library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf|The held journal PDF]]
 is the canonical source. Its first page prints the journal identity, title,
 authors, and page range. The file has twelve pages, with printed p. 427 at
-PDF page 1 (zero-based index 0). The held bytes are 1,050,578 bytes with SHA-256
+PDF page 1 (zero-based index 0). Held as
+[applegate_lagarias_1995_density_bounds_2.pdf](applegate_lagarias_1995_density_bounds_2.pdf):
+1,050,578 bytes, SHA-256
 `2ab512965be88413a1df8a00e94dcef738e152279610c72363066ecfee0eef81`.
 No alternate edition or external erratum check is recorded.
 

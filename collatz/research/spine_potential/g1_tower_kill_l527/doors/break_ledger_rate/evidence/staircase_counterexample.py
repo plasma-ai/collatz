@@ -120,7 +120,6 @@ def main() -> int:
         "status": "PASS" if ok else "FAIL",
         "arithmetic": "exact Python integers; no floating-point verdict",
         "witnesses": rows,
-        "source_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")

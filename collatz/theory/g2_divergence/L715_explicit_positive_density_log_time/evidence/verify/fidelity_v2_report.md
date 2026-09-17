@@ -16,8 +16,7 @@ updated: 2026-09-07T16:38:27Z
 ## Editorial note and controlling assessment
 
 This is an **edited publication**, not a verbatim copy or a new independent examination.
-Its source is the submitted reviewer report with SHA256
-`0d2d81319c084543aeaa6ecf9936d3c41c0dfcc45595a1c421f037eee12d808c`.
+Its source is the reviewer report submitted at the review revision named under Subject below.
 The [graded assessment](fidelity_v2_graded.md) controls the accepted findings, keeper coverage,
 reproduction instructions, and any resulting standing. Assertions below that a check compiled,
 was kernel-checked, or established a correspondence are preserved historical reviewer claims;
@@ -34,11 +33,22 @@ The publication edits are limited to:
   the process-table item from the excluded-reading list and the redundant workspace-alias list.
   The subject-drift and boundary-event assertions remain, qualified by the graded assessment.
 - Removing the private raw-log, input-administration, and mutation-harness hash inventory while
-  retaining the three submitted Lean-source hashes. The absent mutation scripts are identified
+  retaining the three submitted Lean sources by path. The absent mutation scripts are identified
   as historical private files; their proposed mutations and the lack of executed results remain.
 - Distinguishing private historical log references from retained source evidence, linking the
   reconstructed earlier source, and pointing historical rerun instructions to the controlling
   retained reproduction procedure.
+- Identifying the frozen subject, the submitted report and the examined inputs by revision and
+  repository path in place of the file digests the submitted report carried; the retained assets
+  under `../assets/fidelity_v2/` are the preserved reviewed bytes. In the same edition the
+  inventory `subject.json` and the assets `native/manifest-L715.json`, `paper-identity.json` and
+  `source/excerpt-index.json` were edited to remove digest members; every other preserved asset
+  is byte-identical to the reviewed file, and the mathematical fields of the four edited files
+  (byte ranges, statement digests, identity fields) are unchanged. `native/manifest-L715.json` is
+  the L715 row of `lean/Manifest.json` as `lake exe audit --emit` wrote it at the native source
+  revision `f5da34aad648e87bf63875d61a35beeaa56bf428`; its `statement.sha256` and
+  `statement.sha256Unfolded` fingerprints are that tool's own output for the audited statement
+  and are kept as part of the reviewed subject.
 
 The mathematical restatement, checklist findings, correspondence calculations, attacks,
 consequence analysis, verdict, keeper-check descriptions, and limitations are retained.
@@ -59,26 +69,26 @@ are interpreted through the publication notes and do not promise absent files in
 - **Frozen subject.** Review revision `f1f9195dffcd7b88641c4eb84eb7f0cfb2247aa6` (external
   validation commit), parent = native source revision `f5da34aad648e87bf63875d61a35beeaa56bf428`,
   source tree `6ecaf96bddf8da2efa1067fbdeaaf3a63e29087b` (identities confirmed by the reviewer).
-  The [subject inventory](../assets/fidelity_v2/subject.json) had SHA256
-  `6f877017cdd53496aeb05672e476415ee635fe250aff90eadcc26ed6271e914b` at the reviewed revision.
+  The review revision is not in this repository's history; the native source revision is. The
+  exact reviewed pages are preserved as plain files under `../assets/fidelity_v2/`, listed by
+  asset path and original path in the [subject inventory](../assets/fidelity_v2/subject.json),
+  with the four digest-member edits disclosed in the publication notes above.
   The reviewer reported extracting 32 explicit paths from that revision; every one of the 31
-  allowed inventory entries matched its recorded SHA256 and byte count. The excluded `record/`
+  allowed inventory entries was byte-identical to the frozen asset. The excluded `record/`
   entry was absent from the reviewer's extraction, and the supplied mathematical inputs were
   byte-identical to it. The private input-verification record is not retained as a public warrant;
   the inventory and frozen assets identify the subject retained here.
-  The inventory-level digest `c202f634…` has no documented recipe and was not reproduced by nine
-  simple candidates; the per-file hashes are the binding identity used here.
-- **Exact bytes examined (asset-relative, SHA256 prefix).**
-  `native/claim-statement.txt` 8b1af9f0; `native/claim-consequences.txt` f11759cc;
-  `native/manifest-L715.json` 3c7af8e3; `native/public-types.txt` 56a86f98;
-  `native/lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean.txt` bb6d40d2;
-  `…/Constants.lean.txt` 3e8b832b; `native/lean/Collatz/Core.lean.txt` 70aa32fd;
-  `Core/Maps.lean.txt` 522591f9; `Core/Orbits.lean.txt` 78499857; `Core/ParityVec.lean.txt` ae46980b;
-  `Core/CycleEquation.lean.txt` 4b741686; `source/public-expressions.txt` 655ab48e;
-  `source/arithmetic-expressions.txt` f5d7a332; `source/excerpt-index.json` 0227accb;
-  `mathematical-specification.md.txt` e44c4ed1; `paper-identity.json` 50d32e6f;
-  `environment/lean/{lean-toolchain 72681913, lakefile.toml a92b88a6, lake-manifest.json bb1e3106}`;
-  licence notices `source/{LICENSE b40930bb, NOTICE a511be2d, RIGHTS.md 233fb160}`.
+- **Exact bytes examined (asset-relative).**
+  `native/claim-statement.txt`; `native/claim-consequences.txt`;
+  `native/manifest-L715.json`; `native/public-types.txt`;
+  `native/lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Statement.lean.txt`;
+  `…/Constants.lean.txt`; `native/lean/Collatz/Core.lean.txt`;
+  `Core/Maps.lean.txt`; `Core/Orbits.lean.txt`; `Core/ParityVec.lean.txt`;
+  `Core/CycleEquation.lean.txt`; `source/public-expressions.txt`;
+  `source/arithmetic-expressions.txt`; `source/excerpt-index.json`;
+  `mathematical-specification.md.txt`; `paper-identity.json`;
+  `environment/lean/{lean-toolchain, lakefile.toml, lake-manifest.json}`;
+  licence notices `source/{LICENSE, NOTICE, RIGHTS.md}`.
 - **Keeper code.** [FidelitySpec.lean](../assets/fidelity_v2/independent/FidelitySpec.lean)
   (transcribed recipe), [Fidelity.lean](../assets/fidelity_v2/independent/Fidelity.lean)
   (kernel-checked statement-side checks) and
@@ -103,8 +113,8 @@ are interpreted through the publication notes and do not promise absent files in
   `policy/lean/README.md.txt` (full), `policy/wiki/lean_authoring.md.txt` section "Statement fidelity
   and data discipline" only (plus its heading list), `policy/wiki/approach_vetting.md.txt` heading list
   and the sections "Countermodels for statistical and storage arguments" and "Record the useful
-  mathematics faithfully". Root `AGENTS.md` was auto-loaded by the harness; its bytes at the pin hash
-  to `58277efd…`, identical to `policy/AGENTS.md.txt`. Mathematical inputs: every file listed under
+  mathematics faithfully". Root `AGENTS.md` was auto-loaded by the harness; its bytes at the pin are
+  identical to `policy/AGENTS.md.txt`. Mathematical inputs: every file listed under
   "Exact bytes examined". Mathlib definitional sources read textually, all inside the commission's
   item-6 list: `Data/Nat/Count.lean` (`Nat.count`, `count_eq_card_filter_range`, `count_mono_left`),
   `Logic/Function/Iterate.lean` (`Nat.iterate`), `Data/Nat/Log.lean` (`Nat.clog`),
@@ -117,8 +127,9 @@ are interpreted through the publication notes and do not promise absent files in
   `Section8/ConstantsBridge.lean`, `_proof.md`, bridge or porting notes; the live wiki/README files;
   the other sections of `lean_authoring` and `approach_vetting`; skill bodies; git history beyond the
   identity of the pin and its parent.
-- **Paper.** The version-2 PDF (SHA256 `662016da…`) was not supplied by the operator and was not
-  fetched. Paper clauses were therefore not directly inspected; the transcript
+- **Paper.** The version-2 PDF (identified on the
+  [[library/mazur_2026_positive_density_log_time/_index|source card]]) was not supplied by the
+  operator and was not fetched. Paper clauses were therefore not directly inspected; the transcript
   `mathematical-specification.md.txt` is the only paper-side input, and the licensed source
   expressions are the primary expressions compared.
 - **Subject drift.** None. The worktree HEAD equals the pin throughout; the extraction was read from
@@ -551,15 +562,10 @@ report. See the [graded assessment](fidelity_v2_graded.md).
 `Quot.sound`. The printed type of `statement_iff_spec` is
 `densityConstant = Spec.c → cutoff = Spec.X0 → (Collatz.L715.statement ↔ Spec.theorem11)`.
 
-## SHA256 of the three submitted Lean sources
+## The three submitted Lean sources
 
-These identify the originally submitted source files retained under
-[the independent-source assets](../assets/fidelity_v2/independent/README.md).
+The originally submitted source files are retained byte for byte under
+[the independent-source assets](../assets/fidelity_v2/independent/README.md) as
+`independent/Fidelity.lean`, `independent/FidelityBridge.lean` and `independent/FidelitySpec.lean`.
 The original report's raw-log, input-administration, and absent mutation-harness hash rows are
 omitted; they are not prerequisites for the retained reproduction procedure.
-
-```text
-b857b4ec607c862c43b411b38cbd2aa8a47046b40ce83235074de859401b1ded  Fidelity.lean
-d64b9f0cdee69e08bc429be8f55504d40e98f68189d0c5a7bacca8b246d06cd1  FidelityBridge.lean
-6b3a9ee22ce4d3b2ff4c97e1e1068f014e0ca77b2b82f515c015583eb0acfb6e  FidelitySpec.lean
-```

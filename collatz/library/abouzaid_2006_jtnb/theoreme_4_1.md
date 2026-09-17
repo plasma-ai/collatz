@@ -96,12 +96,11 @@ bold that m = 1 is allowed there.
 
 **Read status: claims checked; proof not verified.** The statement and
 both tables were read on the page images of pages 312–313 (PDF pages
-15–16 of the held copy, SHA-256 `0fa60f6a…`, identified on the source
-digest). The theorem summarizes the case analyses of Section 3 (pages
-307–312), which rest on the cyclotomic criterion of Théorème 2.1 and the
-arithmetic of Section 2; the case analyses were read for their bold
-marks and printed (a, b) forms and were not audited, and Section 2 was
-not read.
+15–16 of the held copy, identified on the source digest). The theorem summarizes
+the case analyses of Section 3 (pages 307–312), which rest on the cyclotomic
+criterion of Théorème 2.1 and the arithmetic of Section 2; the case analyses
+were read for their bold marks and printed (a, b) forms and were not audited,
+and Section 2 was not read.
 
 The theorem is the corrected form of Theorem 1.3 of the
 Bilu–Hanrot–Voutier report, whose Table 3 is transcribed on

@@ -5,7 +5,7 @@
   "publication_date": "2026-09-05",
   "pages": 13,
   "url": "https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf",
-  "sha256": "662016da90b3f611b3a796a478818e835406213ed1a47606d99a822ecd617532",
+  "source_card": "collatz/library/mazur_2026_positive_density_log_time/_index.md",
   "required_mathematical_scope": "Theorem 1.1 and Corollary 1.2 on page 1; finite arithmetic recipe in Section 8, pages 10\u201313",
   "paper_redistributed": false,
   "durable_primary_expression_source": "source/public-expressions.txt and source/arithmetic-expressions.txt (licensed code)"

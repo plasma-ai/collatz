@@ -23,13 +23,14 @@ separately. Three other card fragments supply qualification context. Consumer
 context is exactly original lines 590–598, with the narrow source-facing
 comparison recorded in the report.
 
-The unchanged [original report (gzip)](assets/REPORT.md.txt.gz) identifies the misplaced
+The [original report](assets/REPORT.md.txt) identifies the misplaced
 outer exponent and omitted parameter restrictions and exponent definitions.
-The [original source map](assets/SOURCE_MAP.md.txt) binds every selected input
-and reading surface. Its phrase “refuted-as-stated” concerns fidelity of the
-recorded transcription, not the source theorem, a consumer claim or an inherited
-tier. Reported matches for the other selected hypotheses remain clause-level
-transcription findings only.
+The [original source map](assets/SOURCE_MAP.md.txt) records every selected
+input and reading surface. Both are the report and source map as the reviewer
+wrote them, findings theirs. Its phrase “refuted-as-stated” concerns fidelity
+of the recorded transcription, not the source theorem, a consumer claim or an
+inherited tier. Reported matches for the other selected hypotheses remain
+clause-level transcription findings only.
 
 The source card separately records the reported formula, domain, height,
 quantifier and locator corrections. They are author-recorded repairs with no
@@ -39,6 +40,32 @@ an author-proposed consequence, not a separately printed theorem conclusion;
 its inference and consumer use remain unverified. Degree-one substitutions,
 reduced inequalities, orbit nonvanishing sufficiency, the other paper's proposed
 second cover and claimed independence receive no application credit.
+
+## Reviewed subject
+
+Commit `dc4da98f50618f1db8372ddbd4421f532af498c5` is in this repository's
+history, so the reviewed bytes are read from it directly:
+
+- `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md`,
+  UTF-8 bytes [1397,2189) (the statement subject, partial lines 34–45), the
+  consequence phrase [2219,2247), and the qualification fragments at
+  [946,1363), [3050,3307) and [3308,3499);
+- `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md`,
+  inclusive lines 590–598;
+- the primary, the
+  [held PDF](../../../wang_xu_2006_padic_transcendence_measures_mahler.pdf) on
+  the [source card](../../../_index.md), of which only PDF pages 1–3 were read.
+
+The reviewer also read holding-policy lines 970–1013 of
+`collatz/library/_index.md` and the repository's operating and policy pages at
+that commit. The source map's file table names those pages by path alongside
+the mathematical inputs; the deployed operating-environment files are named in
+prose as isolation facts and omitted from that table because they are not
+mathematical inputs. The report describes the return the reviewer delivered
+(its readiness marker, primary copy, exact fragments, page renders, manifests
+and reproduction helper); that return and the filing-time supplement of
+manifests and policy pages are not kept, and the cited revision and the held
+PDF are what identify its subject.
 
 ## Reported reading and limitations
 
@@ -66,33 +93,5 @@ page-range/count and no-DOI assertions, historical coverage and excluded
 applications remain unchecked.
 
 No primary, image or extracted primary text was semantically read during this
-repair/retention assembly. The 18 original returned files include the ready
-marker, primary and all four PNGs. The exact accepted manifests, six missing
-pinned governance files and holding-policy excerpt are supplied separately in
-[filing-time supplemental inputs](assets/filing_inputs.tar.gz). These nine files
-were not reviewer-delivered keepers and are not new evidence of historical
-reading. The original archive and its manifest remain unchanged.
-
-## Byte custody and reconstruction
-
-The [original-return archive](assets/original_return.tar.gz) preserves every
-original relative filename, file byte and read-only file mode, including the
-ready marker. Only container headers are normalized. The
-[complete custody map](assets/RETENTION.json) records every member identity,
-unchanged report/map content (the separate report copy is gzip-compressed),
-and exact selected-input locations. Original
-manifests and ready markers have not been rewritten.
-
-The archive can be listed or unpacked with an ordinary gzip/tar reader. Its
-relative members contain the selected source fragments and primary; excluded
-whole source-card, consumer and library-index bodies are not supplied as review
-inputs. Original machine-local paths are historical provenance, not dependencies
-for accessing these retained bytes. Original helpers are preserved as opaque
-historical artifacts and were not executed by this filing.
-
-Ready-marker custody establishes file bindings, not successful native discovery,
-historical isolation or complete operational closure. Intake recorded contradictory
-runtime discovery/image-count fields despite matching original inventories; this
-filing does not resolve those marker conventions or infer a favorable decision.
-No mathematical evidence, source proof, consumer application or tier was verified
-by archival or repository checks.
+repair/retention assembly. No mathematical evidence, source proof, consumer
+application or tier was verified by repository checks.

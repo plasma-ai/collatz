@@ -51,14 +51,15 @@ two versions: v1 of 4 April 2014 (46 pages) and v2 of 23 December 2014
 (48 pages), whose first page is stamped "arXiv:1404.1349v2 [math.PR] 23
 Dec 2014" (the compiled date line reads "December 25, 2014"; v1's reads
 "December 3, 2024", an arXiv re-rendering date). Both are held: the
-[inspected v2](champagnat_villemonais_2016_arxiv_v2.pdf) (508,574
-bytes, SHA-256
-`eefa90422eb9215b652dac619f27a7fa8f7217d72cd439eac2e4dcaf48dd7366`),
-in which every statement below was read, and
-[v1](champagnat_villemonais_2016_arxiv_v1.pdf) (501,101 bytes, SHA-256
-`220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e`),
-compared at the consumed statements only. Page numbers below are v2's.
-The arXiv copies carry no printed usage notice.
+inspected v2, in which every statement below was read, and v1, compared
+at the consumed statements only. Held as
+[champagnat_villemonais_2016_arxiv_v2.pdf](champagnat_villemonais_2016_arxiv_v2.pdf):
+508,574 bytes, SHA-256
+`eefa90422eb9215b652dac619f27a7fa8f7217d72cd439eac2e4dcaf48dd7366`. Held
+as [champagnat_villemonais_2016_arxiv_v1.pdf](champagnat_villemonais_2016_arxiv_v1.pdf):
+501,101 bytes, SHA-256
+`220589a36b624757ef46c94a74bbfd02d29742e5dc659961360227a1715b087e`. Page
+numbers below are v2's. The arXiv copies carry no printed usage notice.
 
 ## Digest and reading status
 

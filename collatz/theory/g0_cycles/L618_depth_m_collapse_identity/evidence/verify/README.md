@@ -47,8 +47,8 @@ but its `depends_on` list omits L372.
 
 Controls corrupt `a_9`, the determinant sign and 2-power, the matching edge
 weight, the monomial inventory in both directions, universal coprimality, the
-`j=14` bit count, the W2S level set, and the author-report digest. Each prints
-`CONTROL FLIPPED` only after the real predicate rejects the mutation.
+`j=14` bit count, the W2S level set, and the regenerated author report. Each
+prints `CONTROL FLIPPED` only after the real predicate rejects the mutation.
 
 All loops have fixed input bounds. Standard library only; typical runtime is
 under three minutes, dominated by 91 exact Stein-gcd comparisons and the

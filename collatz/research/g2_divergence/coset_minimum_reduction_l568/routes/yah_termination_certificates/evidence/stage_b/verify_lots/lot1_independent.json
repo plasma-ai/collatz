@@ -35,7 +35,6 @@
       "typed_rules.json": false
     },
     "source_sha256_claim": {
-      "claimed_digest": "93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f",
       "claimed_path": "rewriting-collatz.pdf, the Yolcu-Aaronson-Heule rewriting-termination paper (session-local scratch copy, not retained)",
       "digest_recomputable_from_frozen_bytes": false,
       "source_present_in_sanctioned_worktree": false,

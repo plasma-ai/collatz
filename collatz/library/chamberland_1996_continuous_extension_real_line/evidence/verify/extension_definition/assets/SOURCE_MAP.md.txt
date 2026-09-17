@@ -6,61 +6,37 @@ The scoped source-statement fidelity decision is PASS; mathematical truth and in
 
 ## Subject and primary identities
 
-| Path | Role / actual access | Bytes | SHA-256 | Git blob SHA-1 |
-| --- | --- | ---: | --- | --- |
-| `collatz/library/chamberland_1996_continuous_extension_real_line/_index.md` | Full content extracted and read; only commissioned source clauses assessed | 4448 | `d75cd2501622394341ebf57ff0cae2ed90d9caee2ee14ed8c6629d88b8967e87` | `af4f8a0aec280effe9702d739a3c8d17103a467b` |
-| `collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md` | Full content extracted and read; only commissioned source clauses assessed | 4593 | `c2777d628cc8f5be08024ed8b674c57f359108008a2e3393af50342c747ae46b` | `fd4ccde8d245e61cadc040cedefee07700f9c10e` |
-| `collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf` | Full PDF opaquely hashed/extracted; only file pages 1–2 rendered, displayed, and read | 162368 | `68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a` | `88a413303d531e6bb7dc470cb494b6962d1b3ce5` |
-| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | Whole blob only opaque in memory; exactly two separately labeled excerpts read | 9838 | `76880f4060dcc12f0ac048863eb1fb782f8132aef383b1176d59bfe424bfbfb7` | `7ab4b232fad3102df1cb3b8f86f377214b89f508` |
+| Path | Role / actual access | Bytes | Git blob SHA-1 |
+| --- | --- | ---: | --- |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/_index.md` | Full content extracted and read; only commissioned source clauses assessed | 4448 | `af4f8a0aec280effe9702d739a3c8d17103a467b` |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md` | Full content extracted and read; only commissioned source clauses assessed | 4593 | `fd4ccde8d245e61cadc040cedefee07700f9c10e` |
+| `collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf` | Full PDF opaquely hashed/extracted; only file pages 1–2 rendered, displayed, and read | 162368 | `88a413303d531e6bb7dc470cb494b6962d1b3ce5` |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | Whole blob only opaque in memory; exactly two separately labeled excerpts read | 9838 | `7ab4b232fad3102df1cb3b8f86f377214b89f508` |
 
 All four whole-source identities above have Git mode `100644`. No full consumer file is present in the frozen extraction.
 
 ## Separately labeled exact excerpts
 
-| Source path | Inclusive lines | Label / actual access | Bytes | Extracted-byte SHA-256 |
-| --- | --- | --- | ---: | --- |
-| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 15–19 | limited setting context only; read exactly, with no verdict on its mathematical assertions | 305 | `88c057924ee97da63f941c58b2e4903d133927d664cce87727b05d9ef6ed2060` |
-| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 93–100 | source-facing attribution assessment only; read exactly; whole-integer/analytic proof and machine-evidence language is context without verdict | 589 | `542d2e6ca113b6dabd612b50cf9c72360412f8bacf6178a269616c3832c97d4b` |
-| `collatz/library/_index.md` | 971–1014 | Holding/extraction policy body only; read in full as operating policy | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` |
+| Source path | Inclusive lines | Label / actual access | Bytes |
+| --- | --- | --- | ---: |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 15–19 | limited setting context only; read exactly, with no verdict on its mathematical assertions | 305 |
+| `collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` | 93–100 | source-facing attribution assessment only; read exactly; whole-integer/analytic proof and machine-evidence language is context without verdict | 589 |
 
 The consumer spans remain disjoint and retain their labels. Their Git blob SHA-1 values are `97375f0d04b72765a44ba581f5cd45215574e6b1` (15–19) and `ca52249ecad40dbbedd8a45453f4653c78025975` (93–100). No omitted neighboring consumer line was displayed or read.
-The holding-policy parent file has 72280 bytes, SHA-256 `3c12d4d17201db3b998dc40ab70e93c2360d42bc970bdaa6242069c050c852db`, Git blob `8ef00cef83c391d87635f8a1626e9e4410f751f6`, mode `100644`. Only lines 971–1014 were saved/read; the frontmatter, generated navigation, and all other bytes were processed opaquely only. A closing opaque byte comparison confirmed the exact `***` separator on line 970; that line was not displayed.
+The holding-policy parent file has 72280 bytes, Git blob `8ef00cef83c391d87635f8a1626e9e4410f751f6`, mode `100644`. Only lines 971–1014 were saved/read; the frontmatter, generated navigation, and all other bytes were processed opaquely only. A closing opaque byte comparison confirmed the exact `***` separator on line 970; that line was not displayed.
 
 ## Frozen operating inputs
 
-| Path | Actual semantic read | Bytes (whole file) | Whole-file SHA-256 | Git blob SHA-1 |
-| --- | --- | ---: | --- | --- |
-| `README.md` | Read in full from frozen extraction | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | `b51acda76e911f8f6883c642c25b87035d8b17ff` |
-| `wiki/anatomy.md` | Read in full from frozen extraction | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` |
-| `wiki/verification.md` | Read in full from frozen extraction | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` |
-| `campaign/AGENTS.md` | Read in full from frozen extraction | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | `2f385d9aa115192888a21de35592806cdae04fb3` |
-| `campaign/guides/verification.md` | Read in full from frozen extraction | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | `c45aa5da368cc4cee09d0c621d4e137019845c43` |
-| `AGENTS.md` | Harness-provided instructions read; frozen file only hashed/extracted, not separately displayed | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` |
-| `collatz/library/_index.md` | Only lines 971–1014 read; see separate excerpt identity | 72280 | `3c12d4d17201db3b998dc40ab70e93c2360d42bc970bdaa6242069c050c852db` | `8ef00cef83c391d87635f8a1626e9e4410f751f6` |
-
-All operating Git paths above have mode `100644`. The root AGENTS instructions were supplied by the harness; the table does not assert a separately performed literal comparison between the harness rendering and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md were read in full from the frozen extraction; the root AGENTS.md was harness-provided, its frozen file only hashed/extracted; of collatz/library/_index.md only lines 971–1014 were read. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs. All operating Git paths have mode `100644`. The root AGENTS instructions were supplied by the harness; the table does not assert a separately performed literal comparison between the harness rendering and the frozen file. No links in the operating pages were followed. Optional `wiki/approach_vetting.md`, Lean guidance, authoring guides, and any other repository page were not opened.
 
 ## Deployed operating inputs
 
-Paths in this table are relative to the commissioned node directory. Each was checked as a regular file against `OPERATING_INPUTS.json`, copied into this review's scratch, and read there in full.
-
-| Path | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `NODE.md` | 21614 | `fb11c7845d641f2b1dc94799cba987b83dfdbfb04c1c5a5772dac4fe484d7504` |
-| `config.json` | 793 | `3d630c5a24d6c8042abe9d17ca5a01f8cd134379a28e81d55f2cbb53a493925a` |
-| `_template.toml` | 14788 | `03345899f2f5ce641d3381f032de084a607adadbb50f9e6c5dbd1f7c73024d80` |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to the commissioned node directory. Each was checked as a regular file against `OPERATING_INPUTS.json`, copied into this review's scratch, and read there in full. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 ## Manifests and command documentation actually read
 
-- `INPUT_MANIFEST.json`: read in full; exact copy accompanies the report; SHA-256 `98e39a83961769810a63b21dbc9c541ef3559209bd971314a63a4905252f53bd`.
-- `OPERATING_INPUTS.json`: read in full; exact copy accompanies the report; SHA-256 `9c041f9ba2abcd44450ffdc507ad7fa23d975c93c2bc32f6a0498991803aaf6f`.
+- `INPUT_MANIFEST.json`: read in full; exact copy accompanies the report.
+- `OPERATING_INPUTS.json`: read in full; exact copy accompanies the report.
 - Native help: `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, and `fractal node stop --help`, each read in full. Help is operating context, not subject evidence.
 - Own native subscription and resource results were read; they contain only the commissioned node's subscription metadata and remaining-resource figures. Their private snapshots are outside the source-fidelity warrant.
 - Own generated identity/continuation records are permitted review state. No prior or third-party report was read. Own frontier, access/identity records, current REPORT.md, SOURCE_MAP.md, reconstruction instructions/code, keeper inventories, and the final handoff record were read or checked as this examination's own artifacts. Lifecycle-command results contain only this node's completion metadata; they are not source evidence.
@@ -80,10 +56,10 @@ The renderer was `pdftoppm 26.07.0`. Each command specified the same page as bot
 required symbols and labels were readable on the actual images. No claimed
 support is based solely on successful rendering. No PDF page-count query ran.
 
-| Keeper image | File / printed page confirmed from image | Dimensions | Bytes | SHA-256 | Displayed / actual text read |
-| --- | --- | --- | ---: | --- | --- |
-| `images/file_page_1.png` | 1 / 1 | 1530 × 1980 | 89850 | `16a372ee0614de42e8a385c2c5310f08ac385777d3c252c18a06c1fa6dd75800` | Entire image displayed; all visible text read |
-| `images/file_page_2.png` | 2 / 2 | 1530 × 1980 | 106519 | `507424920ac111f6127ffd8b8de7f6ce208eceb17cbb3ddfb493b80814182a0c` | Entire image displayed; all visible text read |
+| Keeper image | File / printed page confirmed from image | Dimensions | Bytes | Displayed / actual text read |
+| --- | --- | --- | ---: | --- |
+| `images/file_page_1.png` | 1 / 1 | 1530 × 1980 | 89850 | Entire image displayed; all visible text read |
+| `images/file_page_2.png` | 2 / 2 | 1530 × 1980 | 106519 | Entire image displayed; all visible text read |
 
 The original scratch PNGs and delivered keeper PNGs are byte-identical copies,
 not four separate renders. No reconstructed or converted primary text artifact

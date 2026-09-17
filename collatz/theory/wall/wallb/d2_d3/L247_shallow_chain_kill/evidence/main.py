@@ -46,7 +46,9 @@ from tools import Checker, evidence_parser, v2
 
 N0 = 1 << 60
 
-# committed chain-start digests (r = 12, 16), reproduced in full mode
+# sha256 digests of the computed r = 12, 16 chain-start integers (expected
+# values of the deterministic constructor, not digests of any file),
+# reproduced in full mode
 DIGEST_R12 = "a8a45118202e281876d06d64b6d46f2b5d1d27874e3fadc9e936ebd0815e1472"
 DIGEST_R16 = "822c595e2f8629222776c6ab12a1a25607c4cb2b1dc774a0eb27cf9686efe52a"
 

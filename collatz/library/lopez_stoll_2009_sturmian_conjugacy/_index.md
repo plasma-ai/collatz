@@ -40,17 +40,15 @@ for the article; no DOI is printed in the copy.
 
 The inspected copy is the journal's own file
 (`https://math.colgate.edu/~integers/j13/j13.pdf`, linked from the volume 9
-contents page; 610,903 bytes; SHA-256
-`e6901bbe7b84af724575afd8d1b21674df3ced39c70f8c2aef6ac312d5dedf0b`; 22
-pages; running head "INTEGERS: 9 (2009)" with the journal pagination
-141–162; PDF dated 30 April 2009). It is bundled as
-[the inspected journal PDF](lopez_stoll_2009_sturmian_conjugacy.pdf);
-the hash identifies
-the bytes the reading below used. The copy carries no printed usage
-notice, and no redistribution license has been verified. The same
-authors' later items — Integers 12 (2012) #A28 and the unrefereed
-manuscript arXiv:2101.12747 (2021) — are different sources and are not
-covered by this card.
+contents page; 22 pages; running head "INTEGERS: 9 (2009)" with the journal
+pagination 141–162; PDF dated 30 April 2009). Held as
+[lopez_stoll_2009_sturmian_conjugacy.pdf](lopez_stoll_2009_sturmian_conjugacy.pdf):
+610,903 bytes, SHA-256
+`e6901bbe7b84af724575afd8d1b21674df3ced39c70f8c2aef6ac312d5dedf0b`. The copy
+carries no printed usage notice, and no redistribution license has been
+verified. The same authors' later items — Integers 12 (2012) #A28 and the
+unrefereed manuscript arXiv:2101.12747 (2021) — are different sources and are
+not covered by this card.
 
 ## Digest and reading status
 

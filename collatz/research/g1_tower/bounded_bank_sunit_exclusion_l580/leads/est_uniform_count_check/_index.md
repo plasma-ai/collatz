@@ -8,11 +8,11 @@ desc: |
   comparison meets on every row, the card under-claiming; the
   novelty perimeter stands, with a new contact (the EGST Theorem-1
   proof pattern) and a version-drift correction owed upstream. Both
-  1988 primaries fetched, hashed. Tier 0; facts only.
+  primaries carded. Tier 0; facts only.
 tags: []
 sources:
-  - "P. Erdos, C. L. Stewart, R. Tijdeman, Some diophantine equations with many solutions, Compositio Math. 66 (1988), 37-56; fetched, SHA-256 e9a6c57e..."
-  - "J.-H. Evertse, K. Gyory, C. L. Stewart, R. Tijdeman, On S-unit equations in two unknowns, Invent. Math. 92 (1988), 461-477; fetched via GDZ, SHA-256 1422cf54..."
+  - "P. Erdos, C. L. Stewart, R. Tijdeman, Some diophantine equations with many solutions, Compositio Math. 66 (1988), 37-56; fetched; held on the library card erdos_stewart_tijdeman_1988_many_solutions"
+  - "J.-H. Evertse, K. Gyory, C. L. Stewart, R. Tijdeman, On S-unit equations in two unknowns, Invent. Math. 92 (1988), 461-477; fetched via GDZ; held on the library card evertse_gyory_stewart_tijdeman_1988_s_unit_equations"
 status: open
 created: 2026-07-31T00:39:57Z
 updated: 2026-09-05T00:54:50Z
@@ -107,9 +107,8 @@ echoes the counts-not-locates fence.
 
 ## What would sharpen this
 
-Adding the two fetched 1988 primaries (hashes above; the two are now
-carded, see above) and the re-fetched byte-identical Evertse
-constellation to the library shelf; the
+Adding the two fetched 1988 primaries (now carded, see above) and the
+re-fetched byte-identical Evertse constellation to the library shelf; the
 four-term exponential-Diophantine census named on the hop-ceiling
 route's referee list now has a concrete starting corpus (the 2026
 four-term purely-exponential papers, arXiv:2503.00843 and 2508.17601).

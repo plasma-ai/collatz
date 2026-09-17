@@ -2,7 +2,7 @@
 """Aggregate the preserved independent ESSCOUNT reproduction leg.
 
 The helper is an exact byte-copy of the fresh-context verifier's disjoint
-implementation; provenance.sha256 records both source and staged hashes.  This
+implementation, retained as committed at util/verify_leg.py.  This
 wrapper supplies the corpus evidence contract: deterministic fixed bounds, a
 default output beside the driver, read-back checks, and nonzero exit on any
 failed asserted content.

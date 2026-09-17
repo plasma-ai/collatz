@@ -12,9 +12,8 @@ and every composed clause stay at recorded standing -- see the
 claim's doors.
 
 The entry point also runs windowed_table_convention/main.py. That maintained
-leg checks two live card fragments and the SHA-256 digest of the retained
-windowed table. The frozen independent reconstruction has its own separate
-rerun recipe; it is not invoked by this aggregate.
+leg checks two live card fragments. The frozen independent reconstruction has
+its own separate rerun recipe; it is not invoked by this aggregate.
 
 What this checks
 ----------------

@@ -51,7 +51,6 @@ def context(root):
     spec.loader.exec_module(module)
     raw = module.constants()
     result = {k: int(raw[v]) for k, v in [('K', 'K'), ('A', 'A'), ('F', 'floor_T_prime'), ('L400', 'T_lo_2e400'), ('T220', 'T_lo_2e220')]}
-    result['derivation_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
     require(result['K'] - 172 >= 3000, 'legal BUDGET depth changed')
     require(2**271 < 3**171, 'BUDGET tail guard failed')
     require(3**33 < 2**53 < 3**34 and 2**20 * 3**33 < result['F'], 'uniform DIP bound through h55 failed')

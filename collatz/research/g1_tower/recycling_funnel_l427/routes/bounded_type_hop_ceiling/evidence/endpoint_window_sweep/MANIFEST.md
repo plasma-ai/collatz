@@ -3,7 +3,7 @@ name: research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/ev
 title: '20.3 / src01 -- endpoint-bank window ceiling: boundary falsifier sweep'
 desc: |
   The sweep pack's manifest: what each artifact is, the declared box,
-  the check inventory, and the SHA-256 pins of the driver and results.
+  and the check inventory.
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
@@ -24,7 +24,6 @@ committed; TIER-0 LEAD MATERIAL. The report of record is
 | `sweep_results.json` | the run of record (stdout of `python3 sweep.py`; exit 0 = all checks pass AND all mutations fire; VERDICT green, 18,651 windows, zero failures, runtime 6.1 s) |
 | `run.err` | stderr of the run of record (empty on success) |
 | `coord_check.py` | the fold verdict's coordinate identity: L592's `(O, nu)` equals the pose's `(D_0, A_W)` exactly on 500 random windows, each hop walked as `d` odd steps + `g` even steps on the raw T-orbit (exit 0 = green) |
-| `SHA256SUMS.txt` | digests of the three artifacts above at the run of record |
 | `MANIFEST.md` | this file |
 
 ## What the harness does

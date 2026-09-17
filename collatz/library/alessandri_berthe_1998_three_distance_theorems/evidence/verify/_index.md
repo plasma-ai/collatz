@@ -5,14 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-11T11:41:51Z
-updated: 2026-09-11T12:30:22Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/alessandri_berthe_1998_three_distance_theorems/evidence/verify
 
 [[library/alessandri_berthe_1998_three_distance_theorems/evidence/_index|..]]
 
-[[library/alessandri_berthe_1998_three_distance_theorems/evidence/verify/theorem_10/_index|theorem_10/]]: Exact retained Theorem 10 source-facing comparison, frozen consumer boundary and custody records.
+[[library/alessandri_berthe_1998_three_distance_theorems/evidence/verify/theorem_10/_index|theorem_10/]]: Exact retained Theorem 10 source-facing comparison and frozen consumer boundary.
 
 ***
 

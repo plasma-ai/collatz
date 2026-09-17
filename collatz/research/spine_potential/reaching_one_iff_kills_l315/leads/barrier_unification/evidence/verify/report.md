@@ -40,10 +40,8 @@ updated: 2026-09-05T00:54:50Z
   (`math/g2_divergence/L568_coset_minimum_reduction/_index.md`). The proof page
   `math/g2_divergence/b2/L34_ghost_ray_divergence/_proof.md` was read to audit
   the new ray's class-A membership argument.
-- **Artifact authentication:** the Lot A page SHA-256 is
-  `65f951daa22d73443d0cb2aacc70372a8de01b9fb6a18f0918bca854e60f3f08`; its
-  `evidence/main.py` SHA-256 is
-  `2d7795da1aa32342e76c667ce9e5e20674b5610440bb872feda0be0380e412e8`.
+- **Artifact authentication:** the Lot A page and its `evidence/main.py`
+  are the bytes at the frozen commit above.
 - **Method and dependency surfaces:** the checklist and contract were read from
   `wiki/nodes/verify.md`; the dependency ledger was read only as the parent
   branch's committed bytes with
@@ -73,12 +71,10 @@ updated: 2026-09-05T00:54:50Z
   `main.collatz.research.verify_postrepair`, in its memory at the named
   commit) was read solely to fence off its preserved algorithms.
 
-- **Lot B artifact authentication:** the claim-page SHA-256 is
-  `0a543e28d630ca4f0a3a473627ade149a9fdc244ce311a4f42134c046a52aaee`;
-  `evidence/main.py` is
-  `6a1849e252fc859ba822c9862a2ad2fd6e61bd5ed8e4de1cd68df1c8a4b44a43`.
-- **Filing-time ledger authentication:** the parent-branch ledger SHA-256 is
-  `44d5b9cda1b636e42ec37f5a7e54358227f6382d6d32910d787c91749e43bb92`.
+- **Lot B artifact authentication:** the claim page and its
+  `evidence/main.py` are the bytes at the frozen commit above.
+- **Filing-time ledger:** the parent-branch `math/lemmas.md` as committed at
+  `25b966fda6ee9b4f87f97c356fb869cea87f62b2`.
 
 ## Independence
 
@@ -108,9 +104,9 @@ updated: 2026-09-05T00:54:50Z
   fixed-`C_1` collapse; and the read-exemption classification. The pin contains
   no separate first-cycle harness. Those routes were treated as off-limits.
   This pass's reproduction uses a new scaling conjugacy across all moduli,
-  described below, and its decisive artifact attack is a digest-authenticated
-  complete-tree carrier census. Neither is a rerun or paraphrase of either
-  prior route.
+  described below, and its decisive artifact attack is a complete-tree
+  carrier census on the frozen extraction. Neither is a rerun or paraphrase
+  of either prior route.
 - **Lot B second-cycle separation.** The first-cycle record's STEPCL harness
   used determinant-normal fan generation, breadth-first subgroup closure and
   cardinality ratios, exhaustive lane residues/CRT reconstruction, and
@@ -118,7 +114,7 @@ updated: 2026-09-05T00:54:50Z
   Stern--Brocot spine, forward subgroup cycling, iterative CRT merge, and
   complete trial division. Those routes were off-limits. This pass instead
   used primitive-root coordinates with baby-step/giant-step discrete logs and
-  a bulk smallest-prime-factor sieve, together with a digest-authenticated
+  a bulk smallest-prime-factor sieve, together with a frozen-tree
   carrier census and mutation audit. The referenced first-cycle report was
   record only and supplied no evidence for any verdict.
 - **Dependency separation.** The lots share no files and cite neither one
@@ -139,7 +135,7 @@ boundary only as a classification; carries a `Pi-0-2` preamble; and carries the
 five-part evidence package as filed.
 
 **Artifact-completeness finding.** The `Pi-0-2` component is absent. A scan of
-the complete digest-authenticated four-file tree found neither a `Pi-0-2` /
+the complete frozen four-file tree found neither a `Pi-0-2` /
 `Π^0_2` carrier nor an arithmetical-hierarchy preamble. The only two Greek
 `π` hits are the parity symbol in the Ax4/Ax5 construction. Page line 77 instead
 disclaims any formal-complexity hardness theorem; a disclaimer is not the
@@ -246,13 +242,13 @@ mathematical parts below survived.
 
 **(d) Strongest attacks.** The strongest successful attack was the complete-tree
 carrier census: it found no `Pi-0-2` preamble, authenticated both load-bearing
-file digests, and has a negative control that exits nonzero after injecting a
-carrier. The strongest unsuccessful mathematical attack targeted the ray's
-look-ahead induction and the untested `k=1` boundary. It failed because the
-scaling invariant in (c)(3) gives an explicit all-`k` construction and the
-preserved exact harness verified 4,096 steps for every `k=1..32`. A separate
-attempt to overcount Type-C entries also failed: direct row-by-row classification
-returns exactly five.
+files against the frozen commit, and has a negative control that exits
+nonzero after injecting a carrier. The strongest unsuccessful mathematical
+attack targeted the ray's look-ahead induction and the untested `k=1`
+boundary. It failed because the scaling invariant in (c)(3) gives an explicit
+all-`k` construction and the preserved exact harness verified 4,096 steps for
+every `k=1..32`. A separate attempt to overcount Type-C entries also failed:
+direct row-by-row classification returns exactly five.
 
 **Pointed-discipline finding on evidence coverage (not a checklist line
 item).** The verify checklist points this issue to
@@ -319,12 +315,13 @@ python3 math/spine_potential/L315_reaching_one_iff_kills/leads/barrier_unificati
   --artifact-root <extracted-481aa091>
 ```
 
-It authenticates the exact inventory and two digests before reporting the
-missing carrier. A repaired artifact containing the preamble makes it fail. The
-evidence-coverage mutation is separately reproducible with
-`lot_a_coverage_mutation` at `--ghost-steps 2000 --census-n 1000000`, as
-documented in the adopted `README.md` beside these legs; it is an adversarial mutation audit,
-not the disjoint mathematical leg.
+It authenticates the exact inventory and the two load-bearing files against
+the frozen commit before reporting the missing carrier. A repaired artifact
+containing the preamble makes it fail. The evidence-coverage mutation is
+separately reproducible with `lot_a_coverage_mutation` at
+`--ghost-steps 2000 --census-n 1000000`, as documented in the adopted
+`README.md` beside these legs; it is an adversarial mutation audit, not the
+disjoint mathematical leg.
 
 ## Lot A — verdicts
 
@@ -517,8 +514,8 @@ not aggregate the other two runs.
    `s=A K^{-1} mod ord_D(2)`; `(1,2,7)` correctly kills the unpremised form.
 
 **(d) Strongest attacks.** The strongest successful attack was the
-digest-authenticated complete-tree/source-coverage census, followed by the
-PRUNE mutation. It distinguishes a theorem from a sibling-link/check, proves
+complete-tree/source-coverage census on the frozen extraction, followed by
+the PRUNE mutation. It distinguishes a theorem from a sibling-link/check, proves
 the 10+6/3+3 mismatch, and demonstrates a zero-exit seven-row mutant.
 
 The strongest unsuccessful mathematical attack targeted the turn criterion,

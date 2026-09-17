@@ -19,10 +19,8 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import math
-import os
 import platform
 import time
 from dataclasses import dataclass
@@ -649,10 +647,6 @@ def run_band(N: int, base: int, kind: str, deadline: float) -> dict[str, object]
     }
 
 
-def sha256(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
 def render_report(rows: Iterable[dict[str, object]]) -> str:
     lines = [
         "# Exact bounded census probe",
@@ -846,15 +840,6 @@ def main() -> None:
 
     report_path = args.out / "REPORT.md"
     report_path.write_text(render_report(rows))
-    sums_path = args.out / "SHA256SUMS"
-    checked = (Path(__file__), result_path, csv_path, report_path)
-    sums_path.write_text(
-        "".join(
-            f"{sha256(path)}  "
-            f"{Path(os.path.relpath(path.resolve(), args.out.resolve())).as_posix()}\n"
-            for path in checked
-        )
-    )
     print(json.dumps(result, indent=2))
 
 

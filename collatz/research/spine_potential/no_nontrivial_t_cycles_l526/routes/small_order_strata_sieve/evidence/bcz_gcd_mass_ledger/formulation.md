@@ -40,8 +40,9 @@ The exact probe is:
 > factorization-free upper ledger for the radical of the distinct
 > small-order primes.  Neither quantity is a phase decider.
 
-The script reproduces the committed (d\le20000) `G_d` digest before
-accepting the extension.  It has both a range bound and a monotonic
+The script reproduces the digest of the computed `G_d` sequence for
+(d\le20000), as the succinct-identity scan reports it, before accepting
+the extension.  It has both a range bound and a monotonic
 wall-clock bound on its command line; if time expires, the last completed
 (d) is the result.  Floating logarithms are reported only as measurements.
 The integer inequalities

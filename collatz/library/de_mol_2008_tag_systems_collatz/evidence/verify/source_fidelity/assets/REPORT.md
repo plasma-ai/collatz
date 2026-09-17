@@ -22,16 +22,12 @@ The frozen subject consists of:
 
 The held primary is
 `collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf`,
-196655 bytes, SHA-256
-`72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`.
+196655 bytes.
 I used only one-based PDF file pages **1, 2, 5, 6, 7, 8**. The consumer's
 whole opaque object is mode `100644`, blob
-`5e8cc7f36858bc2f7f9c92a25f5e65612c4ae515`, 10104 bytes, SHA-256
-`4ed2421e04929ab2b88a34b856ba7ee322fdde24510f09faf60982c1acd4fb47`.
-Its exact 588-byte excerpt has SHA-256
-`f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc`.
-Relative bytes `[0,447)` were assessed for source-facing attribution;
-`[447,588)` were read as context only. The commissioned line labels are
+`5e8cc7f36858bc2f7f9c92a25f5e65612c4ae515`, 10104 bytes. Its exact excerpt
+is 588 bytes. Relative bytes `[0,447)` were assessed for source-facing
+attribution; `[447,588)` were read as context only. The commissioned line labels are
 111–118; the byte interval, not complete-line rounding, controls coverage.
 
 **Scope and assumptions.** I compared authored source accounts with what the
@@ -200,7 +196,7 @@ example, formula equality or proof dependency was performed.
 The exact accounts, primary and raw excerpt are retained under
 `artifacts/inputs/`. Own page images, text aids and metadata are under
 `artifacts/primary/`; `artifacts/PRIMARY_COMMANDS.json` records the actual
-render/extract commands and hashes. These artifacts, the clause locators and
+render/extract commands. These artifacts, the clause locators and
 input identities make the comparison reproducible without any author aid or
 private worktree. On a copy of the delivered inputs, an installed Poppler
 26.07.0 can regenerate a selected page using, for example:

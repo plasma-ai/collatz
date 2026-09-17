@@ -35,31 +35,26 @@ Crossref bibliographic query returns no record for the article and the Numdam
 catalog record carries none.
 
 The inspected copy is the Numdam digitization (27 PDF pages: the repository
-cover and journal pages 329–354; 1,891,369 bytes; SHA-256
-`2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0`), reached
-from the [catalog record](https://www.numdam.org/item/CM_1988__66_3_329_0/)
-through its PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`).
-It is bundled as
-[the inspected digitization](evertse_gyory_1988_weighted_unit_equations.pdf);
-the hash identifies the bytes the reading below
-used and matches the pin in L611's evidence manifest
-(`evidence/assets/SHA256SUMS`, under the name
-`evertse_gyory_1988_weighted_unit_equations.pdf`) and on L580's
-evertse_primary_pass lead. Its cover carries this notice, quoted verbatim:
-"© Foundation Compositio Mathematica, 1988, tous droits réservés. L’accès
-aux archives de la revue « Compositio Mathematica »
-(http://http://www.compositio.nl/) implique l’accord avec les conditions
-générales d’utilisation (http://www.numdam.org/conditions). Toute
+cover and journal pages 329–354), reached from the
+[catalog record](https://www.numdam.org/item/CM_1988__66_3_329_0/) through its
+PDF link (`https://www.numdam.org/item/CM_1988__66_3_329_0.pdf`). Held as
+[evertse_gyory_1988_weighted_unit_equations.pdf](evertse_gyory_1988_weighted_unit_equations.pdf):
+1,891,369 bytes, SHA-256
+`2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0`. It is the
+copy L611's import row and L580's evertse_primary_pass lead read. Its cover
+carries this notice, quoted verbatim: "© Foundation Compositio Mathematica,
+1988, tous droits réservés. L’accès aux archives de la revue « Compositio
+Mathematica » (http://http://www.compositio.nl/) implique l’accord avec les
+conditions générales d’utilisation (http://www.numdam.org/conditions). Toute
 utilisation commerciale ou impression systématique est constitutive d’une
 infraction pénale. Toute copie ou impression de ce fichier doit contenir la
-présente mention de copyright." (© Foundation Compositio Mathematica, 1988,
-all rights reserved. Access to the archives of the journal "Compositio
-Mathematica" implies agreement with the general conditions of use. Any
-commercial use or systematic printing constitutes a criminal offence. Every
-copy or printout of this file must carry this copyright notice.) The card
-records the notice as printed and infers no license from it. The embedded
-text layer drops every display, so the statements below were read on the
-page images.
+présente mention de copyright." (© Foundation Compositio Mathematica, 1988, all
+rights reserved. Access to the archives of the journal "Compositio Mathematica"
+implies agreement with the general conditions of use. Any commercial use or
+systematic printing constitutes a criminal offence. Every copy or printout of
+this file must carry this copyright notice.) The card records the notice as
+printed and infers no license from it. The embedded text layer drops every
+display, so the statements below were read on the page images.
 
 ## Digest and reading status
 
@@ -109,7 +104,7 @@ The corpus consumes Theorem 1 as a qualitative precursor, never as a number.
 import row]] states it in its own letters F, G (to keep ESS's K, Γ free) as
 the coefficient-uniform bound C_1(n, G), records that it is not explicit for
 n > 2, and never substitutes it for the ESS constant; the row's evidence
-manifest pins the inspected bytes.
+checks its own arithmetic and does not read the copy.
 [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580's bounded-bank
 S-unit exclusions]] list the paper as the cross-check of the weighted
 formulation, and
@@ -122,8 +117,8 @@ coefficients into the group or the place set; the paper prints the group version
 on page 342 (proof of Theorem 3), and the consumer takes the place-set version
 itself. On the research side,
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
-evertse_primary_pass lead]] quotes Theorem 1 verbatim from page 331 with the
-byte pin as the first printed count upgrade of the 1984 finiteness;
+evertse_primary_pass lead]] quotes Theorem 1 verbatim from page 331 of the
+copy it read as the first printed count upgrade of the 1984 finiteness;
 [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 bounded-type hop-ceiling route]] names it with ESS 2002 as the count context
 (how many exceptional hops per pair) beside its own size bounds; and

@@ -25,11 +25,9 @@ London Mathematical Society 79 (2009), 562–588,
 [DOI](https://doi.org/10.1112/jlms/jdn080).
 Statements inspected in [arXiv:math/0512006v4](https://arxiv.org/abs/math/0512006v4),
 11 July 2008, a 28-page preprint.
-The inspected version is retained unchanged as [source.pdf](source.pdf).
-
-Source pin (SHA-256):
-`565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c`
-(282,733 bytes).
+The inspected version is retained unchanged. Held as
+[source.pdf](source.pdf): 282,733 bytes, SHA-256
+`565446e1a1ad3a57f5adb20d500997fb45a2716c98b517c34f8f2d354587370c`.
 
 ## Digest and reading status
 

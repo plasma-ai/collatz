@@ -11,37 +11,28 @@ updated: 2026-09-11T06:29:32Z
 
 [[library/anashin_2011_van_der_put_automata/evidence/verify/_index|..]]
 
-[[library/anashin_2011_van_der_put_automata/evidence/verify/theorem_4_2/RETENTION.json|RETENTION.json]]: ...
-
 ***
 
 **Recorded R2 verdict: PASS within the selected source-statement/convention
-commission.** The unchanged original R2 report, member `REPORT.md` in the
-[current R2 archive](assets/original_return.tar.gz), records comparisons F1–F14
-and a failed attempt to refute the selected fidelity claim. It is exactly
-19,394 bytes, SHA-256
-`2868fe857a0f07d8134a671bbaf013ab547d295a47c5e7219e8a29c2e363dccd`.
+commission.** The [original R2 report](assets/REPORT.md.txt) records
+comparisons F1–F14 and a failed attempt to refute the selected fidelity claim.
 The [original R2 source map](assets/SOURCE_MAP.md.txt) gives the exact inputs,
 locations and complete read/assessment distinction. This is no source-proof,
 mathematical-truth, forecast-restriction, consumer-application or tier verdict.
 
 ## Frozen subject and filing boundary
 
-The reviewed revision is `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`, tree
-`88502f74698cbffdcd1ecb75101c2d2ef04e4ced`. Original `INPUT_MANIFEST.json`
-is 13,034 bytes, SHA-256
-`570f3615cd94ce6c291370ca93c38a1c90eff811847ae22da453ae2a871f7e19`.
-The separate `OPERATING_INPUTS.json` is 2,460 bytes, SHA-256
-`0816eb9368922133bf5315496aa24bc49d43a8bfb8015c52c5d4c4bbf127b597`.
-Both remain unchanged in the [current R2 original-return archive](assets/original_return.tar.gz).
-
-The two full source-page subjects are retained at their original paths under
-`keeper_inputs/frozen/collatz/library/anashin_2011_van_der_put_automata/`:
-
-| Source page | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `_index.md` | 5039 | `4fb7783ed7f2943a1e5f09eb6d4e0e08b911a2315397a015030f4f2a071ba9b8` |
-| `theorem_4_2.md` | 10403 | `894cc83dccf2ff8d39d823d020e7bbe8da5d9705ec728b8cc58a850b6b128c9b` |
+The reviewed revision is `0858dab15f111a8cb1750ae4fe5cb53962e2b0b9`. That
+revision is not in the repository's history, so the two full source-page
+subjects are preserved as plain files under
+[`assets/subject/`](assets/subject/), at their repository-relative paths of
+that revision:
+[`_index.md`](assets/subject/collatz/library/anashin_2011_van_der_put_automata/_index.md.txt)
+and
+[`theorem_4_2.md`](assets/subject/collatz/library/anashin_2011_van_der_put_automata/theorem_4_2.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the source card's own provenance line for the held PDF as it stood at
+that revision. The held PDF is the one on the source card.
 
 Both were read in full, including metadata and qualification-only catalog hooks;
 no linked target was followed. The new filing preserves all their mathematical
@@ -53,20 +44,21 @@ this PASS solely by retaining its filename.
 
 The sole consumer is
 `research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`.
-Its filed bytes exactly equal the reviewed blob: 29,206 bytes, SHA-256
-`88f780bcf425cf2f7ad3a8b653c40d887e4a6dc31b9ea864dcdc7aee7cb3e3e1`.
-Only the following separate inclusive ranges were read:
+Its bytes at the reviewed revision are identical to that file at main revision
+`29e1532e74d6`, so `git show 29e1532e74d6:collatz/research/spine_potential/g1_tower_kill_l527/routes/tracking_dictionary_excess_census/_index.md`
+recovers the reviewed consumer. Only the following separate inclusive ranges
+were read:
 
-| Range at reviewed pin | Bytes | SHA-256 | Role |
-| --- | ---: | --- | --- |
-| 43–65 | 1496 | `0843acf3c874b65bb1aea89d37c0d7ea247d5c270f3985099c8bd4002f18edb1` | Forecast notation/application context only. |
-| 150–172 | 1613 | `93d9579b6e93c7a95319b47b5293dcb1b38ef3554fd3daef87dce10c599c0c99` | Source-facing clauses within 150–154 and 158–171; exclusions below. |
+| Range at reviewed pin | Bytes | Role |
+| --- | ---: | --- |
+| 43–65 | 1496 | Forecast notation/application context only. |
+| 150–172 | 1613 | Source-facing clauses within 150–154 and 158–171; exclusions below. |
 
 The first range ends mid-sentence and the second begins mid-sentence; no omitted
 neighbor was read to complete either seam. The prefix-split display at line 152
 and NC1 assertion/conclusion at 155–156 were permitted context with no verdict.
 Every consumer byte, formula, frontmatter field and standing is preserved from
-the reviewed subject. Whole-file custody hashes are not whole-body read scope.
+the reviewed subject. Whole-file identity is not whole-body read scope.
 
 ## Scoped comparison findings and unresolved application
 
@@ -117,8 +109,7 @@ state set, minimal state count or linked consumer result.
 The held source is Vladimir Anashin, *Automata finiteness criterion in terms of
 van der Put series of automata functions*, arXiv `1112.5089v1` [cs.FL],
 21 December 2011. The [held PDF](../../../anashin_2011_van_der_put_automata.pdf)
-is 192,921 bytes, SHA-256
-`5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219`.
+is 192,921 bytes.
 Theorem 4.2 is on manuscript/file page 7, zero-based index 6; its proof heading
 is on page 8, index 7. Selected printed page numbers agree with file pages.
 The reported eleven-page count came from filtered metadata, not additional
@@ -130,7 +121,7 @@ R2 reports rendering, displaying and reading **all of pages 1, 2, 3, 4, 6, 7
 and 8 as full images and as full separately extracted text files**. The seven
 own PNGs used 150 DPI with no crops or author-provided images; the seven text
 counterparts were actually read, not merely held as unread aids. The original
-map records exact image/text hashes and these complete contextual exposures:
+map records these complete contextual exposures:
 
 - Page 1: identity plus abstract, introduction, dedication, footnotes,
   classification, grant text and reference labels.
@@ -178,43 +169,30 @@ text only; primary PDF/images/page text, original helpers and the earlier
 review's report/map remain opaque. Mechanical filing checks create no fresh
 source-fidelity or proof verdict.
 
-## Complete current and separate earlier custody
+## Preserved records
 
-[RETENTION.json](RETENTION.json) distinguishes two deterministic archives:
+The [original R2 report](assets/REPORT.md.txt) and
+[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
+comparison row, read-scope statement and finding is theirs. The source map's
+input inventory lists the mathematical inputs only; the operating-environment
+files the examiner could read (repository instructions, wiki conventions,
+campaign guides and the deployed node files) are named in prose as isolation
+facts and omitted from the inventory because they are not mathematical inputs.
+The reviewed subject pages are preserved under `assets/subject/` as described
+above.
 
-- The [current R2 original return](assets/original_return.tar.gz) contains all
-  33 ready-indexed payloads plus its exact ready marker: 34 files. The marker
-  is 25,111 bytes, SHA-256
-  `8785d68db2cb13cc733af3375cf45ca2a7d3aa17b13cd766acc0412d3e39e6b8`.
-- The [earlier opaque return](assets/earlier_return_opaque.tar.gz) contains
-  35 indexed payloads plus its ready marker: 36 files. That marker is 10,804
-  bytes, SHA-256
-  `3757271ef938179fb5db8528c8b028baea5c522236949fa0429c096ddc45b21a`.
+The examiner's page images and page texts, the identity manifests, the
+reconstruction helper and instructions and the delivery marker from the R2
+return are not retained. The report's mentions of them describe the original
+delivery; the page images are reproducible from the held PDF at the recorded
+pages and resolution, and the helper was never mathematical evidence.
 
-Every original relative path, byte and mode is preserved. The containers use
-safe relative regular members and deterministic metadata. The current report
-is retained only as the exact `REPORT.md` archive member; the current source
-map also has an unchanged direct `.txt` copy. Earlier report/map/reason
-were not semantically read for filing, and their custody supplies no input,
-argument or favorable warrant to R2. The earlier incomplete standing remains
-separate under its prior disposition; the intake's generic failed label is not
-a new mathematical FAIL assigned here.
+An earlier, incomplete examination of the same subject returned a report and
+map that were never semantically read for filing and supplied no input,
+argument or favorable warrant to R2. Its return is not retained. That earlier
+incomplete standing remains separate under its prior disposition; the intake's
+generic failed label is not a new mathematical FAIL assigned here.
 
-The current return includes all eleven Git input declarations, nine whole
-permitted files, three separately labeled excerpts, seven PNGs and seven page
-texts. The mapping verifies exact mode/blob/bytes/hash and excerpt boundaries;
-full excluded consumer and holding-index bodies are not review inputs. No
-supplement is needed. Originals, manifests and helpers were not rewritten.
-Historical machine-local paths inside them are provenance only.
-
-The original reconstruction utility/instructions remain opaque historical
-records. Their method requires the exact subject Git object and optional
-rendering tools; the reported reconstruction success was not rerun or
-recertified during filing. The archive contains all byte selections from the eleven-entry Git input
-manifest, including the held PDF and the three permitted excerpts, together
-with the seven PNG/text pairs. These retained assets are accessible without the
-original private directory, historical Git object, renderer or helper execution.
-OPERATING_INPUTS.json records the paths, byte sizes and hashes of ten deployed
-operating controls; their bodies are not archived here. Operating-environment
-reconstruction remains outside this retention.
-Mechanical reconstruction or custody alone confers no mathematical standing.
+Historical machine-local paths inside the original documents are provenance
+only. Mechanical reconstruction or custody alone confers no mathematical
+standing.

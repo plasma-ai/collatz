@@ -46,7 +46,6 @@ Run:  PYTHONHASHSEED=0 python resolve_check.py --output resolve_check.json
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import sys
 from fractions import Fraction
@@ -499,14 +498,6 @@ def main() -> int:
         "control": args.control,
         "checks": CHECKS,
         "verdict": "PASS" if ok else "FAIL",
-        "sources_sha256": {
-            "lemmas.md": hashlib.sha256(
-                (repo / "collatz/lemmas.md").read_bytes()).hexdigest(),
-            "lead_page": hashlib.sha256(
-                (repo / "collatz/research/spine_potential/no_nontrivial_t_cycles_l526/leads"
-                        "/tail_cap_discrepancy_reduction/_index.md"
-                 ).read_bytes()).hexdigest(),
-        },
     }
     Path(args.output).write_text(json.dumps(out, indent=1) + "\n")
     print(f"RESULT: {'PASS' if ok else 'FAIL'} ({n_pass}/{n_all} checks)")

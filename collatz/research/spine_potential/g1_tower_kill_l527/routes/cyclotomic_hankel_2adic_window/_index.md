@@ -218,10 +218,8 @@ is P6 on
 - Source provenance: Rochev, Izv. Math. 75:1 (2011) 177–221 — the
   retrieval is made; the statement is verified from the primary page
   images (the proof is unaudited on this tree — UNVERIFIED-IMPORT).
-  The primary PDF/page-image digests are preserved in the node's
-  records; the page-179 image digest for the (1.9) constant is
-  `7c169967c35ae3f274f1aea91594913423804eb6fb321aff3aad7b78dafb22ce`.
-  No PDF is committed.
+  The inspected copies are held on
+  [[library/rochev_2011_q_series_linear_independence/_index|the source card]].
 
 ## The corridor-close map
 

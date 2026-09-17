@@ -1,33 +1,39 @@
 ---
 name: library/garcia_tal_1999_dossier
 desc: |
-  The custody-frozen primary source behind the FLOOR import: Garcia-Tal
-  (1999), the published collision-free-transversal density theorem for
-  generalized 3n+1 maps, held byte-frozen beside its 13-payload adjudication
-  manifest. The official PDF held here carries the digest the consuming pages'
-  custody assertions rest on.
+  The primary source behind the FLOOR import: Garcia-Tal (1999), the
+  published collision-free-transversal density theorem for generalized 3n+1
+  maps, held as the journal PDF the GT-FLOOR adjudication read.
 tags: []
 sources: []
 created: 2026-08-05T20:24:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/garcia_tal_1999_dossier
 
 [[library/_index|..]]
 
-[[library/garcia_tal_1999_dossier/MANIFEST.sha256|MANIFEST.sha256]]: ...
-
 [[library/garcia_tal_1999_dossier/official.pdf|official.pdf]]: ...
-
-[[library/garcia_tal_1999_dossier/source.pdf|source.pdf]]: ...
 
 ***
 
-This source folder is a custody dossier: it holds
-the byte-frozen source files exactly as the GT-FLOOR adjudication froze
-them, under their frozen manifest names rather than `author_year_slug`
-naming, so every held file checks verbatim against the held manifest.
+This source folder holds the journal PDF under the filename the GT-FLOOR
+adjudication gave it, `official.pdf`, rather than `author_year_slug`
+naming. The adjudication worked from a thirteen-payload dossier: this PDF
+under two names, text and page-image conversions of it (source_numbered.txt,
+source.txt, page-4.png, page-5.png), its audit worksheets (audit.py,
+audit_output.txt, AUDIT.md, FORMULATION.md, source_compare.txt,
+source_info.txt) and a fetch trace (heppner_fetch_headers.txt), all listed in
+a byte manifest. Only the PDF is canonical, and the repository holds a
+source's bytes once, under one SHA-256 line on its card, so this folder holds
+the PDF as `official.pdf` alone, with no second copy and no manifest; the
+held file is the whole custody. The conversions are regenerated from it on
+demand; the worksheets' mathematical content is consumed whole on the import
+record and in L683's verification home; the fetch trace's provenance facts
+are carried on this card. The adjudication's own check that all thirteen
+payloads matched its manifest is a fact of that adjudication and is not
+reproducible from this folder.
 
 ## Card catalog
 
@@ -35,11 +41,10 @@ naming, so every held file checks verbatim against the held manifest.
 
 M. V. P. Garcia and F. A. Tal, *A note on the generalized 3n+1
 problem*, Acta Arith. 90 (1999) 245-250, DOI 10.4064/aa-90-3-245-250.
-Six pages, A4, 211,308 bytes, PDF 1.2 (the journal digitization,
-dvipdfm production). **SHA-256
-`dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8`** —
-the digest the import record's custody sentence quotes, and the custody
-L683's provenance section asserts through that record.
+Six pages, A4, PDF 1.2 (the journal digitization, dvipdfm production).
+Held as [official.pdf](official.pdf): 211,308 bytes, SHA-256
+`dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8`.
+The import record and L683's provenance section cite this holding.
 Proves the collision-free-transversal density theorem for the Hasse-map
 family with parameters `(M, d)`, `M < d^{d/(d-1)}`: synchronized
 collision equivalence partitions the positive integers, and every
@@ -60,30 +65,3 @@ an independent classical-case re-derivation with explicit
 `(δ1, δ2) = (1/20, 199/200)`.
 
 Read status: proof verified — the consumed statement is GT(6), the window-uniform bound Theorem 1's proof supplies, at `(M, d) = (3, 2)` only, together with its supporting Lemmas 1–2 and Fundamental Lemma 3. The proof is kernel-checked in `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`: `O3dFundamental.lean` formalizes Lemma 1, Lemma 2 and Fundamental Lemma 3 against the paper's lines with two proof-text repairs made explicit (the anchor `z` may be zero; translated residuals keep their witnesses in the original window), `CensusCore.lean`/`CensusAssembly.lean` replace the Heppner Proposition 1 input with an in-tree census, `Dyadic.lean` proves `GT6Dyadic` (`cvg_gt6Dyadic`) with explicit constants, and `Proof.lean` closes `Collatz.L683.claim` on the standard axiom trio. The line-by-line read of the source is of Fundamental Lemma 3's proof (source lines 153–178) and Theorem 1's hypothesis walk, carried in the kernel files' own line-referenced comments; the whole-statement fidelity audit is adopted at `spine_potential/L683_garcia_tal_floor/evidence/verify/fidelity_report.md` (fidelity-confirmed). The paper's general-parameter theorem and its Proposition 1 census are not verified here; only the specialization the corpus consumes is.
-
-### source.pdf
-
-Byte-identical to official.pdf — same SHA-256
-`dc2ab0a006bdc25430cd14f578439937b37eda3cda0701688be12e49d5c51dd8` —
-held as a separate file only because the adjudication manifest lists
-both names; the byte-identity was itself a verified adjudication fact.
-
-Read status: proof verified — byte-identical to official.pdf (same SHA-256), so every read and check recorded on that card is a read of this file; no page consumes it under this name except the manifest custody check (`shasum -a 256 -c` against its MANIFEST.sha256 row). See official.pdf for the consumed statements and the check's location.
-
-### MANIFEST.sha256
-
-The frozen dossier's SHA-256 manifest: 13 payload rows, all 13 verified
-at the GT-FLOOR adjudication (the "13/13 manifest payloads verified"
-fact asserted on
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import]]).
-The two held payloads (official.pdf, source.pdf) check against their rows verbatim
-(`shasum -a 256 -c`, ignoring rows for unheld payloads). The other eleven
-payloads are not held, per the library law that only the PDF is
-canonical: they were text and page-image conversions of the PDF
-(regenerated from it on demand), the adjudication's audit worksheets —
-whose mathematical content is consumed whole on the import record and
-in L683's verification home — and fetch traces whose provenance facts
-this card carries. Their digests remain checkable against the held
-manifest should copies resurface.
-
-Read status: claims checked — not a paper; the file carries no mathematical statement. Its consumed content is the custody fact: the two held payloads (official.pdf, source.pdf) check against their manifest rows by `shasum -a 256 -c`. The other eleven rows (source_numbered.txt, source.txt, page-4.png, page-5.png, audit.py, audit_output.txt, AUDIT.md, FORMULATION.md, source_compare.txt, source_info.txt, heppner_fetch_headers.txt) name adjudication payloads not held in the library; the 13/13 verification they record was the adjudication's own and is not reproducible from this folder — the library's custody claim is the two digests that are.

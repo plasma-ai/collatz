@@ -3,8 +3,7 @@
 **Final source map. Scoped source-fidelity decision: PASS; no proof or numerical certification.**
 
 Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`. The adjacent immutable
-`INPUT_MANIFEST.json` is authoritative for the commissioned set. Its SHA-256 is
-`8ae7820f866750bda25ff3c9e18cadfb175a17e297704d4c2cce10bd4168899d`.
+`INPUT_MANIFEST.json` is authoritative for the commissioned set.
 `EXTRACTION_RECORD.json` records actual extracted bytes and their provenance.
 Every entry below was mechanically identity-checked before any content display.
 
@@ -13,22 +12,22 @@ Every entry below was mechanically identity-checked before any content display.
 All paths in this table are repository-relative. All four source pages were read
 in full; every permitted consumer excerpt and all nine primary page images
 were read for the commissioned purposes, with detailed coverage below.
-Whole-file sizes and SHA-256 values below are provenance; consumer originals were
-not displayed or written in full. Git modes and blob IDs are in the JSON record.
+Whole-file sizes below are provenance; consumer originals were not displayed
+or written in full. Git modes and blob IDs are in the JSON record.
 
-| Source path | Whole bytes | Whole SHA-256 | Permitted read coverage |
-| --- | ---: | --- | --- |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/_index.md` | 8505 | `2e340a9df808d5a2067a96b3f259feaaf794a9bc0864b0811fbec76d06019514` | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1.md` | 3781 | `00cae31ac5596920ce23bb46befd5d19b42c448c6eeb76c62da527bf25e8d6b6` | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2.md` | 10891 | `0f65eb3e25ab18382a6773845d2b1fdc8e8f44482a2d457ef3b6e79e27023c32` | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2.md` | 5754 | `29264906008086618e985f2201dec760d0c1face0b00a92a4f59bc24ff0ccae6` | Full source page |
-| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf` | 219192 | `e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2` | One-based PDF pages 1–6 and 15–17 only |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 17187 | `bb90b374b7a54ff8ea36cc00682fe2e7673da1d9a9f3df71261891e9aceb4f37` | 134–182 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 10585 | `c7add4d16df6d1f4690941a74a1e2babfcf0d07ac997f6d580bd7cf9a3c42f98` | 60–65; 109–116; 140–179 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 12311 | `9a71ee8bc2d13f6034f7b2fcfb75a5600d604206c89f83fb4b9bf2d8ec1f8588` | 103–117 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 24110 | `30e777699d16bcd9396bc16a888343fe27f8100ed135d44964d0a4c674bbcc32` | 496–504 (inclusive original lines) |
-| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 15394 | `daea8aab8b09a1201d013c6b67e4b6dba3da76e42edf0be7d9b269d3e7d25d4e` | 113–127; 133–145 (inclusive original lines) |
-| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 3060 | `49f8c2cd4aee4f460742d7d21e216e8705f8d9bd861994259ca625410c85b3a8` | 22–36 (inclusive original lines) |
+| Source path | Whole bytes | Permitted read coverage |
+| --- | ---: | --- |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/_index.md` | 8505 | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_6_1.md` | 3781 | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/theorem_2_2.md` | 10891 | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/table_2.md` | 5754 | Full source page |
+| `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf` | 219192 | One-based PDF pages 1–6 and 15–17 only |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 17187 | 134–182 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 10585 | 60–65; 109–116; 140–179 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 12311 | 103–117 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 24110 | 496–504 (inclusive original lines) |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 15394 | 113–127; 133–145 (inclusive original lines) |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 3060 | 22–36 (inclusive original lines) |
 
 ## Exact permitted excerpts
 
@@ -37,56 +36,35 @@ its repository source path and `FIRST-LAST.md`. All nine consumer excerpts were
 read within their source-use/context distinction. The holding-policy body was
 read as operating policy.
 
-| Source path | Inclusive lines | Extracted bytes | Extracted SHA-256 | Subject ranges within consumer |
-| --- | --- | ---: | --- | --- |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 134–182 | 3278 | `ae968fc44eebbd183fbc06e8c60bd4f4e3c7610f01ca8c8b5b4e8f5fce0250b2` | 136–146; 148–149; 156–178 |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 60–65 | 379 | `3b079cb98d0a0488263b36f8a0c9143d574807248661cd8b2052ca2d74de862f` | Context only |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 109–116 | 395 | `694176fb4ba96b3f0d7b700cae7d3e8fa5894b98fbd83377ff2165dcc076c803` | 109–112 |
-| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 140–179 | 2222 | `9bbd6d8ed931826fcb46abb32030eaa218958cc690ec2648fd87e4ec19ab2a84` | 140–162; 175–179 |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 103–117 | 1185 | `8b755e02a87be1791101d411de6187dc8ede8b5d5c874a43d26848ab611f05f9` | 103–110 |
-| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 496–504 | 682 | `b24d25d1b957347222e6d255a9e5b7430b559749f3d73213f22c54533ea30f6b` | 496–502 |
-| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 113–127 | 1145 | `24f6e1c6376f227be7ca131f87a68c7e68922389a5c015c54315056dd9e24b20` | 113–121; 124–124 |
-| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 133–145 | 1015 | `7fe9134c9a79f574bb407a67db1759e6a02ccd1933b0e094b21aabcea1481514` | 133–134; 139–140 |
-| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 22–36 | 1046 | `257d8336cb81d56bfae278ef48193365f45a4bc16ea52464ec8c8e07dbfa4763` | 22–36 |
-| `collatz/library/_index.md` | 973–1016 | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` | Operating policy only |
+| Source path | Inclusive lines | Extracted bytes | Subject ranges within consumer |
+| --- | --- | ---: | --- |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_index.md` | 134–182 | 3278 | 136–146; 148–149; 156–178 |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 60–65 | 379 | Context only |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 109–116 | 395 | 109–112 |
+| `collatz/theory/g2_divergence/b1/L83_asymptotic_size_floor/_proof.md` | 140–179 | 2222 | 140–162; 175–179 |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_index.md` | 103–117 | 1185 | 103–110 |
+| `collatz/theory/g2_divergence/b1/L148_kl_ladder_rung3/_proof.md` | 496–504 | 682 | 496–502 |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 113–127 | 1145 | 113–121; 124–124 |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 133–145 | 1015 | 133–134; 139–140 |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/doors/exact_lp_certification/_index.md` | 22–36 | 1046 | 22–36 |
 
 ## Actual operating reads
 
-Repository operating document content was read from `inputs/frozen/` or the
-byte-identical private frozen extraction, except the harness-provided root AGENTS.
-General reading links were not followed. No approach-vetting, Lean, claim ledger,
+Repository operating document content (README.md, wiki/anatomy.md,
+wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md in
+full, and original lines 973–1016 of collatz/library/_index.md) was read from
+`inputs/frozen/` or the byte-identical private frozen extraction, except the
+harness-provided root AGENTS. General reading links were not followed. No approach-vetting, Lean, claim ledger,
 claim-evidence, or prior-report file was opened. The two named consumer
 `_proof.md` files were read only through their permitted excerpts.
 
-| Repository operating path | Read coverage | Bytes | SHA-256 |
-| --- | --- | ---: | --- |
-| `README.md` | Full document | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` |
-| `wiki/anatomy.md` | Full document | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` |
-| `wiki/verification.md` | Full document | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` |
-| `campaign/AGENTS.md` | Full document | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` |
-| `campaign/guides/verification.md` | Full document | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` |
-| `AGENTS.md` | Harness-provided instructions; Git file identity/extraction only | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` |
-| `collatz/library/_index.md` | Original lines 973–1016 only, after *** | 72478 | `869747a403b86ed1642ab5c633217829c184909a4eadc16cb42b6eee5ccfb34d` |
-
 All deployed operating identities were checked against the separately commissioned
-`OPERATING_INPUTS.json` (2379 bytes, SHA-256
-`5469fab6f22901dd33ba71924ae8ee4ae8c2cfe9d4410b590e6cfab0532c8182`).
-Paths below are relative to this review node. No agent config or credential file
-was opened. Their bodies remain private operating inputs, outside the mathematical
-input snapshot.
-
-| Deployed path | Actual read coverage | Bytes | SHA-256 |
-| --- | --- | ---: | --- |
-| `NODE.md` | Full document | 19164 | `8f9eaccc85f9b8730acbd9c645381af355f4cd5e18ec4f10a99f036e842342ff` |
-| `config.json` | Full document | 772 | `642e1fee7de2527ac6f7d5be3ef3a157e46d78da281ac4e24937b95795ee75f9` |
-| `_template.toml` | Whole file hashed and parsed mechanically; displayed top-level keys, values keys, and values.pin only | 12386 | `8c4c1568df73b1b92f1c8f0bb3cf53c17092abea69e557da2e11a1be93e8e922` |
-| `steps/00-PREPARE.md` | Full document | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
-| `steps/01-WORK.md` | Full document | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
-| `steps/02-COMMIT.md` | Full document | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
-| `skills/fractal/SKILL.md` | Full document | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
-| `skills/memory/SKILL.md` | Full document | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
-| `skills/radio/SKILL.md` | Full document | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
-| `skills/wiki/SKILL.md` | Full document | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+`OPERATING_INPUTS.json` (2379 bytes).
+The ten deployed files (node charter, configuration, template record, three step
+files and four skill files) are relative to this review node. No agent config or
+credential file was opened. Their bodies remain private operating inputs, outside
+the mathematical input snapshot. The inventories of these operating-environment
+files are omitted from this map; they are not mathematical inputs.
 
 Additional permitted operating reads: both commissioned manifests in full;
 help for `fractal radio subs`, `fractal node time remaining`,
@@ -195,8 +173,7 @@ consumer result was independently verified.
 ## Reconstruction checks and unresolved boundaries
 
 Both keeper scripts were executed. The input reconstruction reproduced the
-initial extraction record byte-for-byte, SHA-256
-`024f64d121d996502f431b3c4131919070992bb2bd3f1a762fb2c8d5ef4e2c26`.
+initial extraction record byte-for-byte.
 The independent-page renderer reproduced all nine inspected PNG hashes with
 Poppler 26.07.0 at 140 dpi. These mechanical successes do not validate mathematical
 claims. No numerical value was recalculated; differences between decimal strings

@@ -37,4 +37,6 @@ deletes the staged run tree on success, leaving a run summary. The
 `util/` scripts are maintained, never re-derived, per the corpus law;
 provenance is the origin commit. Both legs run unseeded
 self-tests, so stdout is not byte-reproducible; conclusions and
-the census bytes are.
+the census bytes are. The census digest in `main.py` stays: it is
+the only identity of the ~7 MB artifact of record, which the
+repository does not hold, and the claim is the pin of that object.

@@ -1,0 +1,140 @@
+# Source map — final private handoff
+
+This map accompanies a **PASS for source-statement fidelity only** at frozen commit `fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8`, tree `22e5a96adbca053bf26f8ab67747343e84844490`. It distinguishes exact input identity, actual reading, and assessed support. It is not a proof or tier record.
+
+## Manifests and mechanical extraction
+
+- `INPUT_MANIFEST.json`: read in full; exact commissioned 15,642 bytes.
+- `OPERATING_INPUTS.json`: read in full; 2,483 bytes. This separately supplied deployed manifest is the accepted identity source; its observed hash is not presented as a separately commissioned expected hash.
+- `EXTRACTION_LEDGER.json`: reviewer-generated exact extraction record, with output-relative keeper paths. Whole-file Git identity is recorded separately from extracted excerpt identity.
+- A selected-path `git archive` at the full pin obtained exactly the 11 manifest paths. Both excerpt-limited whole files were held only in memory, mechanically hashed, and split with `splitlines(keepends=True)`. Only the permitted ranges were written or displayed. Disjoint labels were retained.
+- Every Git input was checked for mode, blob SHA-1, whole-file byte count and SHA-256. Every written excerpt/partition/citation was checked against its byte interval, length and SHA-256. No full consumer or full library catalog/index was written into the extraction or keeper packet.
+
+## Full-content subject and primary identities
+
+All Git modes are `100644`. Full-content source pages were read only from the exact private extraction. Whole-file hashing of the consumer granted no additional reading.
+
+| Source path | Whole bytes | Git blob SHA-1 | Actual subject read |
+| --- | ---: | --- | --- |
+| `collatz/library/maynard_2016_primes_restricted_digits/_index.md` | 4516 | `d3021d1635a1d25a2ea9592b04308884b7f04a1f` | Full lines 1–82 displayed/read, including navigation and overview. Assessed Lemma 10.1 source-facing clauses; other-result/application overview excluded. |
+| `collatz/library/maynard_2016_primes_restricted_digits/lemma_10_1.md` | 5790 | `d5b514144b49a19bf7e94ecad6974d93d2b435a5` | Full lines 1–135 displayed/read. Assessed definition/statement/scope/locator clauses; other contextual assertions excluded. |
+| `collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf` | 693499 | `8100cb58873d789b2be8ba9d4be3a1e7febbd067` | Full bytes hashed; only own images of pages 1,5,6,33 displayed/read. No OCR or text extraction. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md` | 19365 | `735ccfb8dbde3a3d9082cdbf76be6856ef46f2b7` | Only lines 341–347 displayed/read, with original line numbers. Only citation slice and lines 345–347 assessed. |
+
+## Excerpts, partitions, and exact citation
+
+Line intervals are inclusive and one-based. Byte intervals are zero-based and half-open in the full frozen file. Each actual hash matched the commissioned hash. Subpartition content was read through the enclosing seven-line excerpt; separate subpartition files were not independently displayed.
+
+| Source path / label | Lines | Full-file bytes [start,end) | Extracted bytes | Reading and assessment |
+| --- | --- | --- | ---: | --- |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md` / lines-341-347 | 341–347 | [18892,19365) | 473 | Entire permitted excerpt read. Citation and notice alone assessed. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md` / lines-341-344 | 341–344 | [18892,19155) | 263 | Read within enclosing excerpt. Context only, except the separately isolated citation. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md` / lines-345-347 | 345–347 | [19155,19365) | 210 | Read within enclosing excerpt; assessed locations and source-facing qualification only. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md` / citation-line-342 | 342–342 | [18970,19041) | 71 | Literal read in manifest and in the enclosing excerpt; assessed only target/attribution identity. |
+| `collatz/library/_index.md` / lines-971-1014 | 971–1014 | [69685,72287) | 2602 | Full allowed body read as policy, including subject-guide link labels. No links followed; no mathematical assessment. |
+
+The exact citation is `[[library/maynard_2016_primes_restricted_digits/lemma_10_1|Lemma 10.1]]`, 71 bytes, within line 342. Its target is the commissioned source-result page. The surrounding base-power/hypothesis claim and reference to four verdicts are not assessed. The four verdicts and neighboring lines were not read.
+
+The holding-policy separator on source line 970 was checked mechanically as exact `***`, without permitting any preceding header/catalog/navigation. Only lines 971–1014 were read as operating policy.
+
+## Independent rendering and actual image display
+
+The primary was rendered with the retained `render_pages.py` using `pdftoppm` 26.07.0 at 144 dpi. Each complete image was displayed once at original detail, using the own locally generated file below. No crop, zoomed derivative, author image, OCR, text extraction, or additional page was used. Full-image display and full contextual reading are broader than assessed support.
+
+| One-based PDF page / observed printed label | Own image | Dimensions | Displayed pixel region [left,top,right,bottom] | Bytes |
+| --- | --- | --- | --- | ---: |
+| 1 / 1 | `page_images/pdf_page_001.png` | 1224×1584 | [0, 0, 1224, 1584] | 278312 |
+| 5 / 5 | `page_images/pdf_page_005.png` | 1224×1584 | [0, 0, 1224, 1584] | 336705 |
+| 6 / 6 | `page_images/pdf_page_006.png` | 1224×1584 | [0, 0, 1224, 1584] | 301255 |
+| 33 / 33 | `page_images/pdf_page_033.png` | 1224×1584 | [0, 0, 1224, 1584] | 204248 |
+
+`page_images/RENDER_MANIFEST.json` records the rendered identities. `READING_RECORD.json` separately records actual display, reading, assessed support, and contextual exclusions. The following is the actual reading record, not the author reading claim:
+
+### PDF page 1 (printed 1)
+
+Complete page: title, author, arXiv/version/date margin, abstract, section 1 opening, displayed A_1 definition and descriptive text, sparsity discussion, prior-work discussion and citation labels, and the proof-method paragraph continuing beyond this page. The continuation was not followed.
+
+Assessed support: Title/author/version/date and printed page label; fixed a_0 and literal A_1 digit-set definition including indexing/digit convention.
+
+Context only: Prime existence claims, sparsity/count assertions, methods, literature results and citation labels. No main-prime-theorem assessment or followed citation.
+
+### PDF page 5 (printed 5)
+
+Complete page: continuing discussion of double sums and Diophantine structure, restricted pairs/major arcs, Type II range, prime minorant and sieve discussion, displayed prime lower-bound shape, numerical-integration comment, GRH remark, and opening of section 3 Notation at the bottom.
+
+Assessed support: Printed page label; section 3 asymptotic notation and subscript dependence of implied constants.
+
+Context only: All preceding method, bound, numerical and GRH text. It was read without verification, algebra, numerical testing, or use as support.
+
+### PDF page 6 (printed 6)
+
+Complete page: section 3 continuation through f asymp g, epsilon and implied constants, X and p conventions, n~X convention, nonnegative-integer summation convention, (3.1), Y convention and section 16 exception, distance/norm notation, indicator, exponential, numerical-estimates paragraph, and entire displayed section 4 structure-of-paper discussion.
+
+Assessed support: Printed page label; required integer-sum, A_1 indicator, e(x), (3.1), Y and separately qualified X conventions; implied constants/epsilon; accuracy of excluding the stated section-16 exception from the decimal extraction.
+
+Context only: f asymp g, p, n~X, distance/norm definitions insofar as not consumed by the selected statement, numerical discussion, and structure-of-paper references to sections 6–13 and propositions/lemmas, including Lemma 8.2. No referenced result was followed or assessed.
+
+### PDF page 33 (printed 33)
+
+Complete page: heading, S_A definition and introductory result relationships, recalled F_Y and scale convention, (10.1), digit/product discussion and (10.2), periodicity and (10.3) with U,V convention, complete Lemma 10.1, and the opening Proof paragraph with the displayed truncated-Taylor inequality chain.
+
+Assessed support: Printed page label and section/lemma/proof-start locations; recalled explicit F_Y and Y convention; every literal Lemma 10.1 clause, including its restatement label, as a statement transcription.
+
+Context only: S_A and the asserted relations among other lemmas, (10.1)–(10.3), product/periodicity discussion, and all proof-opening text/formulas. These were read but not algebraically compared, derived, verified, or used to supply an assessed premise. The meaning/closure of contextual S_A versus A_1 was not resolved or needed for the literal F_Y definition.
+
+No contextual proof/result was verified, algebraically compared, or used to supply a missing hypothesis, definition, closure, or source-to-consumer identification. Reading the page-33 proof opening is disclosed; the author-recorded phrase “proof unread” must not be applied to this reviewer. Contextual product identities and the proof chain remain mathematically unresolved. The literal F_Y definition explicitly uses A_1; contextual S_A need not be identified with it or with a consumer object for this transcription comparison.
+
+## Assessed clause-to-location map
+
+The report contains the full comparison findings and strongest attacks. The source locators below use the observed printed labels, which agree with the selected file pages.
+
+| Assessed item | Primary location | Frozen subject location |
+| --- | --- | --- |
+| Title/author/v2/date | Page 1 title/author/margin | Source card 28–30, 43–44; extraction 14–16 |
+| Fixed a0 and explicit A_1 definition | Page 1 introduction and display | Extraction 27–37 |
+| Integer sums, indicator and e | Page 6 Notation | Extraction 39–42 |
+| Exact F_Y normalization | Page 6 (3.1); page 33 recalled display | Extraction 44–50 |
+| Y convention, section-16 qualification, separate X convention | Page 6 Notation; page 33 recall | Extraction 50–55 |
+| Asymptotic notation and constant dependence | Page 5 Notation opening; page 6 opening; page 33 c clause | Extraction 57–61, 88–91 |
+| Explicit versus implicit domains | Page 6 general convention; page 33 expressly integer a | Extraction 63–68. Added usual-domain words are transparently interpretive, not certified as explicit source declarations. |
+| Label and source restatement attribution | Page 33 lemma label | Extraction 72, 119–121. Lemma 8.2 itself not followed. |
+| q bound, factorization and q1 conditions; no separately printed q2 condition | Page 33 literal lemma | Extraction 74–78, 93–98; source card 77–79 source-condition mention only |
+| Strict eta bound | Page 33 literal lemma | Extraction 80–82, 98 |
+| Any integer a, coprime with q | Page 33 literal lemma | Extraction 84, 99–100 |
+| Conclusion, ≪, sign, logs and absolute c>0 | Page 33 concluding display/sentence | Extraction 86–91 |
+| Locations and limited reading/source scope | Observed pages 1,5,6,33 and proof-start label on 33 | Source card 35–39, 65–82; extraction 20–23, 104–124, 128–135, within source-facing scope |
+| Exact consumer citation | Literal page-33 Lemma 10.1 and canonical extraction identity | Only line-342 citation bytes [18970,19041) |
+| Consumer source-facing notice | Page 33 statement; definitions/conventions pages 1,5–6; source pages scope qualifications | Only lines 345–347 |
+
+The 70-page total, publication entry, original filename/provenance/history, and historical author activity were not independently verified. The prospective prime-result/application overview was read in the authorized subject card but not assessed; no other linked corpus page was opened. Consumer uniformity/exclusion/inherited verdict claims remain context only.
+
+## Frozen Git operating policies
+
+These policies were read in full except the sole holding-policy excerpt. README was read first, then anatomy. Root AGENTS was also harness-provided. Mathematical examples and links in these operating files were context only, not followed or assessed. The documents read in PREPARE remain available in this same review context.
+
+## Deployed native operating documents
+
+The effective agents-off route and all isolation settings match. No `.codex` or credential file/hash was read.
+
+## Other actual operating and own-record exposure
+
+- The harness/root instructions, skill catalog, rendered commission and PREPARE/WORK/COMMIT instructions were read. Only the four commissioned native skill documents were opened. No approach-vetting, kernel guide, station script, root note, inbox, or unrelated file was read.
+- Full help for own subscription, time remaining, cost remaining, finish, and stop commands was read. Only own subscriptions/resources were queried. Empty own subscription returns are recorded for the first active boundary, PREPARE return, and WORK entry (watermarks `2026-09-11T08:39:56Z`, `08:44:51Z`, `08:46:23Z`, all acting as the independent verification node). No pre-start operator record was independently inspected.
+- Tool availability checks covered only named local renderer/text-tool binaries and Python module availability. The `pdftoppm -v` return was read for renderer identity; its printed URLs were not followed. No text tool was executed on the PDF.
+- Own frontier, extraction ledger, check returns, generated reports/map, reading record, rendering code, and retained-image metadata were read or mechanically consumed. These own records supply no additional external/author mathematical input.
+- Truncated combined operating display output during PREPARE was resolved by complete bounded redisplays. The truncation did not cause omitted required operating reads or expanded access.
+- No accidental excluded exposure is known. All actual full-page contextual source reading is disclosed above. No mathematical computation or helper/evidence/Lean execution occurred.
+
+## Reconstruction and keeper boundaries
+
+The exact permitted inputs are present in `keeper_inputs/`; the delivered ledger records each source path, pin, blob/mode, whole-file identity, named line/byte ranges, and actual extracted hash. There are 14 keeper files: nine authorized full-content files and five separately labeled excerpts/partitions/slices. The full consumer and full holding-policy index are absent. No source-byte repair or normalization was applied.
+
+In a clone containing the pin, select only the eleven manifest Git paths with `git archive` at the full commit and check mode/blob/length/hash. For each `allowed_excerpts` path, hold full bytes in memory, run `lines = data.splitlines(keepends=True)` and `excerpt = b"".join(lines[first_line-1:last_line])`, and write/read only the named range after verifying its interval, length and hash. Keep range labels separate. Mechanically verify the holding separator at line 970; do not display preceding text. For the citation, also verify exact bytes [18970,19041) and membership in line 342.
+
+If the old object is not present in a later clone, the retained exact permitted keeper bytes identify the assessed packet; root must preserve ordinary-clone accessibility when selecting retention. Whole-file identities for excerpt-limited sources do not authorize adding their excluded content.
+
+Run the retained `render_pages.py` on the kept PDF to recreate only the four permitted complete-page views. The source hash is checked before rendering. The report gives the package-relative command. Renderer-version differences may alter image bytes; this review pins both the source PDF and the actual inspected images. The script is a reconstruction aid, not a mathematical verification leg.
+
+The WORK return mechanical check reverified all 14 keeper inputs and four image identities, the native/frozen identity boundary, HEAD, and STOP absence. The own subscription table was again `[]` at `2026-09-11T08:57:32Z`, acting as the independent verification node. This check added no primary or subject semantic reading.
+
+Finalization rechecks keeper/native/image identities and the isolation boundary without additional primary exposure. The own subscription table was empty at COMMIT entry (`2026-09-11T09:00:13Z`, acting as the independent verification node). `CLOSURE.json` records the final checks and owned residual/job disposition. Own report/map/ledger/provenance-copy inspection added no new mathematical input. No project commit, canonical-home edit or broad repository gate occurred.

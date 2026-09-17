@@ -39,6 +39,16 @@ displayed L248 row frozen at pin
 (`git archive` from the pin, never a working tree). Only the runner is new: it
 names the three verifier legs at this corpus home. `l247lib.py` is the shared
 arithmetic core the L248 legs import; it carries no L248 check of its own.
+Revision `516e138917a80a8d9eecd321dd40236f87efafa1` is not in the repository's
+history. The reviewed pages at it are preserved as plain files under
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
+`doors__index.md.txt`, `doors_correction_corridor__index.md.txt`,
+`evidence__index.md.txt`, `evidence_main.py.txt`, `leads__index.md.txt`,
+`leads_chain_supply_entropy_budget__index.md.txt`,
+`leads_chain_supply_entropy_budget_evidence__index.md.txt` and
+`leads_chain_supply_entropy_budget_evidence_main.py.txt`, each mapped to its
+original path in `provenance.json` there; `l248_corridor_text.py` reads the
+first two and `evidence_main.py.txt` from that directory.
 
 **Disposition.** The whole-statement verdict is **refutation-failed** and the
 commissioning manager graded the report contract-complete. Clause (e) is filed

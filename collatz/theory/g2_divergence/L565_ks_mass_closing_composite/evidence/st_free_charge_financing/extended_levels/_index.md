@@ -12,14 +12,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/_index|..]]
-
-[[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels/PROBE_DIGESTS.txt|PROBE_DIGESTS.txt]]: ...
 
 [[theory/g2_divergence/L565_ks_mass_closing_composite/evidence/st_free_charge_financing/extended_levels/class_aggregates_26_30.json|class_aggregates_26_30.json]]: ...
 
@@ -94,9 +92,13 @@ levels. Exact integers throughout; two instruments; no tier moves.
 ## Instruments and re-runs
 
 - `verdict_<j>.json` (j = 18, 20, 22, 24): the registered census
-  instrument (a byte-equal copy of `../probe.py` as it stood at the
-  first-probe census; both digests recorded in `PROBE_DIGESTS.txt` —
-  the probe has since gained output-only LOW/HIGH columns) run at
+  instrument (`../probe.py` as committed at
+  `6e1c037de71fa6056005945ba869924edd9f3ebf`, path
+  `math/g2_divergence/L565_ks_mass_closing_composite/routes/st_free_charge_financing/evidence/probe.py`
+  at that commit; the probe has since gained the output-only LOW/HIGH
+  columns `low_chain_count`, `high_chain_count`,
+  `high_chain_weighted_sum`, with the window enumeration, classification,
+  and verdict logic unchanged) run at
   `--levels <j> --timeout-seconds 3000`; every level returns
   `DISPLAY-FAILS-AT-j`. The baseline `--levels 10 12 14` run reproduced
   every recorded number of the first-probe evidence

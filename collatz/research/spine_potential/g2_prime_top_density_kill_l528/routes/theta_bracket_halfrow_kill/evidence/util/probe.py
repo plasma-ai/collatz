@@ -136,7 +136,9 @@ def main():
   allrows.append({'theta':[p,d],'J0':J0,'N':N,'twos':w.count(2),'sam_states':nstates,
                   'word_sha256':__import__('hashlib').sha256(w).hexdigest(),'rows':rows,
                   'seconds':time.time()-t})
- result={'formulation':'FORMULATION.md','mu_interval':[str(MU.lo),str(MU.hi)],
+ result={'formulation':'FORMULATION.md',
+         'digest_note':'word_sha256 is the digest of the computed theta-bracket depth word for that theta, not of a repository file',
+         'mu_interval':[str(MU.lo),str(MU.hi)],
          'N':N,'XCAP':XCAP,'theta_rows':allrows,
          'all_display_bounds_pass':all(x['display_pass'] for a in allrows for x in a['rows']),
          'all_smoke_bounds_pass':all(x['smoke_pass'] for a in allrows for x in a['rows']),

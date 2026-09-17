@@ -67,6 +67,9 @@ EXPECTED_EXCEPTIONAL_TOTAL = 4_032_457_178_060_887_624
 EXPECTED_EXCLUDED_TOTAL = 69_431_714_670_145_654_979_690_933
 INTEGRAL_SURVIVOR_CAP = 0
 GUARANTEED_NONINTEGRAL = EXPECTED_FAMILY_TOTAL
+# Digest of the computed 337,650-row class table: the expected value of
+# this deterministic computation, not a pin of a repository file (the
+# table is regenerated into output/, never committed).
 EXPECTED_CLASSES_SHA256 = (
     "ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef"
 )
@@ -737,7 +740,7 @@ def main() -> int:
     )
 
     # Materialize the large table before rendering the check report, then
-    # read its bytes back.  This makes the frozen digest an exit gate rather
+    # read its bytes back.  This makes the expected digest an exit gate rather
     # than documentation beside an unchecked artifact.
     classes_text = "\n".join(class_rows) + "\n"
     base_floors_text = "\n".join(base_rows) + "\n"
@@ -748,7 +751,7 @@ def main() -> int:
     classes_bytes = classes_path.read_bytes()
     classes_lines = classes_bytes.splitlines()
     checks.check(
-        "generated classes.tsv has the pinned SHA-256, row count, and header",
+        "generated classes.tsv has the expected digest, row count, and header",
         hashlib.sha256(classes_bytes).hexdigest() == EXPECTED_CLASSES_SHA256
         and len(classes_lines) == EXPECTED_CLASSES_ROWS
         and classes_lines[0]

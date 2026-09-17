@@ -30,8 +30,7 @@ law were not examined.
   `verification_record.md`). Assumed premises at the same revision:
   `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/{_index,_proof}.md`
   and `collatz/theory/g0_cycles/L369_corner_slice_2e58/{_index,_proof}.md`,
-  `.../L369_corner_slice_2e58/evidence/_index.md`. The sha256 of every
-  extracted file is in `frozen_subject_sha256.txt` beside this report.
+  `.../L369_corner_slice_2e58/evidence/_index.md`.
 - **Exact question.** Is L620 part (B), namely "with P_nu as displayed,
   P_nu - N q^r = 2^K((3/2)^{K-r}(alpha_nu - 1) - (beta_nu - q^r)); hence if
   alpha_nu > 1 and K - r >= log_{3/2}((2^{D_nu} - 1) 3^{E_nu}) then x is not
@@ -66,7 +65,7 @@ law were not examined.
 - Allowed and actually read: the frozen extraction listed above; the
   operating pages `README.md`, `wiki/anatomy.md`, `wiki/verification.md`,
   `campaign/guides/verification.md`, `campaign/AGENTS.md` (each
-  hash-identical between the worktree and the pinned revision); the review
+  identical between the worktree and the pinned revision); the review
   commission and operating instructions, including root `AGENTS.md`.
   `wiki/approach_vetting.md` was extracted but not opened.
 - Not read: the prior report and keeper leg linked from
@@ -75,10 +74,10 @@ law were not examined.
   `bounded_scanner/`, L2's evidence, any author plan, memory, or sibling
   material.
 - The subject stayed unchanged: the worktree HEAD equalled the pin at the
-  start of every step and the extraction's hashes were re-verified at the
-  start of WORK. The commission's quotation of (B) matches the frozen
-  statement frontmatter verbatim. The communication-instruction departure is
-  disclosed above.
+  start of every step and the extraction was re-verified against the pinned
+  revision at the start of WORK. The commission's quotation of (B) matches the
+  frozen statement frontmatter verbatim. The communication-instruction
+  departure is disclosed above.
 - The dependency-standing read used the commissioned channel only:
   `git rev-parse main` resolved to `ff6c9f2dc4fef9b086b544c458139bb2a8865095`
   (the pin itself), and `git show <REV>:collatz/lemmas.md` shows L2 proved at
@@ -275,19 +274,16 @@ From this directory (or its filed copy), with a stock Python 3:
     for m in identity offbyone threshold alpha edge; do
       python3 l620b_independent_check.py --quick --mutate $m; done   # each must exit 1
 
-To rebuild the assessed subject from this directory in an ordinary clone,
-extract into a fresh directory and verify the complete subject manifest:
+To rebuild the assessed mathematical subject in an ordinary clone, extract it
+from the pinned revision into a fresh directory:
 
     repo=$(git rev-parse --show-toplevel)
     subject_dir=$(mktemp -d)
     git -C "$repo" archive ff6c9f2dc4fef9b086b544c458139bb2a8865095 \
-      README.md campaign/AGENTS.md campaign/guides/verification.md \
-      wiki/anatomy.md wiki/approach_vetting.md wiki/verification.md \
       collatz/theory/g0_cycles/L620_corner_crossing_survival_density \
       collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md \
       collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md \
       collatz/theory/g0_cycles/L369_corner_slice_2e58/_index.md \
       collatz/theory/g0_cycles/L369_corner_slice_2e58/_proof.md \
       collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/_index.md | tar -x -C "$subject_dir"
-    (cd "$subject_dir" && shasum -a 256 -c -) < frozen_subject_sha256.txt
     python3 "$subject_dir/collatz/theory/g0_cycles/L620_corner_crossing_survival_density/evidence/main.py"

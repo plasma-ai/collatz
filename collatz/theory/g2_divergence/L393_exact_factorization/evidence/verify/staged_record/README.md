@@ -3,7 +3,7 @@ name: theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_recor
 title: L393(a)+(b) kernel content — hypothesis-form fragment, permanent plain decls
 desc: |
   Staged L393(a)+(b) filing-package README (tier-0 author record): the
-  three tracked module digests at filing, the fidelity auditor's
+  three tracked modules at filing, the fidelity auditor's
   reading list, and the disclosed safe-direction rendering choices.
   The object of the open re-audit named by the fidelity-audit docket.
 tags: []
@@ -29,10 +29,10 @@ There is therefore **no triple pending** here, and nothing in this
 directory requires a `lean:` pin: like the L581-PI fragment, this kernel
 content has a deliberately narrower scope than the whole claim.
 
-Tracked modules and their digests at filing (70.3):
+Tracked modules, as landed at commit
+`654c6ee1e9c1d5204c65ebee77c5481395c7032c`:
 
 - `Definitions.lean`
-  `1e4fa2492ca57fccb70922f084c9e93d561febc45ae7a17eb6638e796bab3787`
   — the filed coordinates (`e_p`, `R_p = 3^p/2^{e_p}`, partial
   reciprocal mass, the L325 product `P_N`, `y_p`), the axis predicates
   (`L393Divergent`, `L393RatioDrifts`, `L393CofinallyTame`,
@@ -43,7 +43,6 @@ Tracked modules and their digests at filing (70.3):
   `l393_ratioDrifts_iff_not_cofinallyTame`.
 
 - `Factorization.lean`
-  `6cc5d874184abb6f9610cc0b0bf649a653db5a5639ee5058bed14afeea671733`
   — clause (a): `l393_four_cell_classification` (exhaustiveness),
   `l393_cells_pairwise_disjoint` (disjointness — together the filed
   word "classify"), `l393_exact_factorization[_syracuse]`
@@ -52,7 +51,6 @@ Tracked modules and their digests at filing (70.3):
   sole logical use, `l393_killDIV_iff_wholeTameSideEmpty_of_fakeDIV`.
 
 - `FakeDiv.lean`
-  `91113b98802a056b2efed50c12c9c1e4b7add4c580e551449366f03bdd68981b`
   — clause (b), both filed sentences: `l393_fakeDIV_empty[_syracuse]`
   (the fake-DIV cell is empty; **one direction only** — no declaration
   concludes tameness from summability),

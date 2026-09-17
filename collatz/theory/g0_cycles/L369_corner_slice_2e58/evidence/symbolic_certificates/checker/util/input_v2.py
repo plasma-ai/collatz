@@ -23,10 +23,6 @@ from pathlib import Path
 MAX_CANDIDATES = 6_000_000
 MAX_ORBIT_OBJECTS = 1_000_000
 MAX_MANIFEST_BYTES = 128 * 1024 * 1024
-NUMERICAL_HASHES = {
-    'certified.py': 'c1bfb9091bc7d023a7ee807e2d94de42097b4e694fafe2d1ed2408f1c0a3995b',
-    'corner_kernel.py': '7dc9324029f71ab0f32f863878fa8bd7b96a94654104f7c067984457a8d9162b',
-}
 DECIMAL = re.compile(r'(?:0|[1-9][0-9]*)\Z', re.ASCII)
 RECORD = re.compile(rb'([1-9][0-9]*)\t([DBS])\t([1-9][0-9]*)\n\Z')
 

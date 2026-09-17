@@ -20,8 +20,7 @@ import json
 import os
 import sys
 
-# my own re-run's copy, verified byte-identical (sha256 f9fc20d9...) to the
-# attack's and to the digest the report pins
+# my own re-run's copy, verified byte-identical to the attack's
 ATTACK_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                            "..", "output", "window_automata.json")
 

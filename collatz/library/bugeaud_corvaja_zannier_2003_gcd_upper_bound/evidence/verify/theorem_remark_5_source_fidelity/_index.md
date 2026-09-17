@@ -11,11 +11,9 @@ updated: 2026-09-11T05:35:34Z
 
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/verify/_index|..]]
 
-[[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/evidence/verify/theorem_remark_5_source_fidelity/RETENTION.json|RETENTION.json]]: ...
-
 ***
 
-**Recorded verdict: scoped source-statement fidelity PASS.** The unchanged
+**Recorded verdict: scoped source-statement fidelity PASS.** The
 [original report](assets/REPORT.md.txt) accepts the named principal Theorem and
 Remark (5) attribution, with ineffectivity understood only relative to the
 authors' method. It gives no mathematical-truth, proof, consumer-application,
@@ -25,29 +23,22 @@ retains the clause-level findings, exact locators and complete exposure account.
 ## Frozen subject and filing boundary
 
 The original subject is revision `dc4da98f50618f1db8372ddbd4421f532af498c5`,
-tree `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`. The immutable input manifest
-is archive member `INPUT_MANIFEST.json`, 18,911 bytes, SHA-256
-`ef7415e486a01a1743c0ddf385e68dcbc69e7e4be3e27b7ec711ed06bbacca3a`.
-The separate `OPERATING_INPUTS.json` is 2,434 bytes, SHA-256
-`13c9d761d8bb33917901d428f561c645d8c7e0137fa3f4abea48c5001ea6060f`.
-Both remain unchanged in the [original return archive](assets/original_return.tar.gz).
-
-The frozen source card is `_index.md` in this source home: 2,614 bytes,
-SHA-256 `5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9`.
-Its full text was permitted for identity and honest reading-status qualification;
-the actual fidelity subject was the named statement and attribution inside the
-status paragraph. The manifest identifies that 180-byte statement at offsets
-1894–2074. Other catalog hooks and reading-history assertions were not certified.
+which is in the repository's history. The frozen source card is `_index.md`
+in this source home at that revision, recoverable with
+`git show dc4da98f50618f1db8372ddbd4421f532af498c5:collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md`
+(2,614 bytes). Its full text was permitted for identity and honest
+reading-status qualification; the actual fidelity subject was the named
+statement and attribution inside the status paragraph. The manifest identifies
+that 180-byte statement at offsets 1894–2074. Other catalog hooks and
+reading-history assertions were not certified.
 
 The only consumer is
 `research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`.
 Reading was limited to original inclusive lines 431–439: 608 bytes, offsets
-22598–23206, SHA-256
-`a32eca7509a900fe054ebcef40a8aae2134bfa5b37652259a965dbe639cc1d86`.
-Only its 457-byte source-attribution prefix, offsets 22598–23055, was assessed;
-the final 151 bytes supplied application-boundary context. No other consumer
-body or linked target was reviewed. Full-file hashes in the manifest are
-provenance, not full-file reading coverage.
+22598–23206, at the same revision. Only its 457-byte source-attribution
+prefix, offsets 22598–23055, was assessed; the final 151 bytes supplied
+application-boundary context. No other consumer body or linked target was
+reviewed. Whole-file identity is not full-file reading coverage.
 
 The filing preserves the literal theorem and makes the method-relative limit
 explicit in the card and selected consumer prefix. This wrapper, its links,
@@ -77,8 +68,7 @@ outside the verdict.
 The held primary is *An upper bound for the G.C.D. of a^n − 1 and b^n − 1*,
 by Yann Bugeaud, Pietro Corvaja and Umberto Zannier. The
 [canonical PDF](../../../bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf)
-and retained frozen PDF are 108,570 bytes, SHA-256
-`e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`.
+is 108,570 bytes.
 The catalog describes a four-page author copy converted from posted PostScript
 and cites *Math. Z.* 243 (2003), 79–84. The reviewer confirms title/authors on
 held file page 1, not that acquisition history, journal edition, version date
@@ -112,26 +102,23 @@ reports and selected documentary text, but treated the primary images, PDF,
 extracted primary text and original helper as opaque bytes; it performed no
 fresh primary reading, rendering or helper execution.
 
-## Exact retention and reconstruction
+## Preserved records
 
-[RETENTION.json](RETENTION.json) maps all 20 ready-indexed original keepers plus
-`handoff.ready.json` to the 21 members of the deterministic original-return
-archive. Every original relative filename, byte and file mode is preserved.
-`REPORT.md` and `SOURCE_MAP.md` also have the unchanged `.txt` copies linked
-above. Manifests, marker, extraction records and helper were not rewritten.
+The [original report](assets/REPORT.md.txt) and
+[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
+comparison, excerpt range, read-scope statement and finding is theirs. The
+source map's input inventory lists the mathematical inputs only; the
+operating-environment files the examiner could read (repository instructions,
+wiki conventions, campaign guides and the deployed node files) are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs.
 
-The archive includes the original full source-card/PDF/governance snapshots,
-bounded consumer and holding-policy excerpts, extraction map and primary-page
-artifacts. The retention input map binds each permitted selection to its
-original Git mode/blob/bytes/hash and archived member. Full excluded consumer
-and catalog-index bodies are not retained review inputs. Original machine-local
-paths are historical provenance, not clone-required locations.
-
-The original `reconstruct_inputs.py` remains opaque historical material. Its
-reproduction claims are not rerun or newly certified here. The manifest's Git
-reconstruction method requires the exact historical revision, checks whole
-file identities, and extracts only its labeled inclusive line ranges. All
-permitted frozen input bytes are already available in the archive even when
-that Git object or an original private directory is unavailable. No helper or
-primary renderer must run to access those retained bytes; access alone supplies
-no new source-fidelity evidence.
+The examiner's page image, raw text, PDF metadata and rendering record, the
+identity manifests, the extraction record, the reconstruction helper and the
+delivery marker from the original return are not retained. The report's
+mentions of them describe the original delivery; the page image is
+reproducible from the held PDF at the recorded page and resolution, and the
+helper was never mathematical evidence. Every reviewed input is recoverable
+from the repository's history at the revision named above. Original
+machine-local paths are historical provenance, not clone-required locations.
+Access to the reviewed bytes alone supplies no new source-fidelity evidence.

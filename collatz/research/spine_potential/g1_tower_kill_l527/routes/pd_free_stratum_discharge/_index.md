@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T05:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/routes/pd_free_stratum_discharge
@@ -24,8 +24,8 @@ updated: 2026-09-05T00:54:50Z
 exact probes (the realizer certificate at 164,864 bounded orbit
 points with a one-bit tightening mutation; the doubling-ray empty-pd
 witnesses over three schedules with a linear-schedule control),
-payloads pinned byte-for-byte by SHA-256, decisive content fields
-re-asserted from the parsed payloads. Exit 0 = green.
+decisive content fields re-asserted from the parsed payloads. Exit 0 =
+green.
 
 ***
 

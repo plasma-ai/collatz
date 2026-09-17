@@ -1,0 +1,36 @@
+{
+  "description": "Exact historical pages of the L199 row reviewed by the fresh-context whole-row verification whose legs and graded report sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, doors, evidence index and evidence program, and the author program leg H replays is the archive in frozen_author_rerun/. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "9c3fef71fe7d43a7af769ad3548a15c6e2575d9d",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L199_depth_budget_law/_index.md",
+      "git_blob": "69c98296227cf3c0271a462d7fea8e50a12c9b63"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L199_depth_budget_law/_proof.md",
+      "git_blob": "81d980e271b79f8682e88235a2c2e155bca32e56"
+    },
+    {
+      "asset": "doors__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L199_depth_budget_law/doors/_index.md",
+      "git_blob": "a74e8e860554379a19b345a977e0d1317842c861"
+    },
+    {
+      "asset": "doors_sporadic_deep_enders__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L199_depth_budget_law/doors/sporadic_deep_enders/_index.md",
+      "git_blob": "de398182ce75185d24c031dbcbf3daf54ce6578a"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/_index.md",
+      "git_blob": "c1594f2aae1fce6fc6e53c220004132641f64994"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L199_depth_budget_law/evidence/main.py",
+      "git_blob": "0e4f3471d16fb9ffe332117eef1152587a8dbf99"
+    }
+  ]
+}

@@ -36,17 +36,19 @@ print's own header reads "Journal de Théorie des Nombres de Bordeaux 18
 (2006), 125-146", manuscript received 11 March 2004). The inspected copy
 is the journal's open-access file at the Centre Mersenne
 (`https://jtnb.centre-mersenne.org/item/10.5802/jtnb.537.pdf`, the link
-Crossref records for the DOI): 602,777 bytes, SHA-256
-`acf43807ababbdde64541efdad01ee41ccdd65cb404f55f0dc35a24a5d355cce`, 23
-PDF pages (a cedram cover sheet, then pages 125–146; printed page n is
+Crossref records for the DOI). Held as
+[gouillon_2006_two_logarithms_cedram.pdf](gouillon_2006_two_logarithms_cedram.pdf):
+602,777 bytes, SHA-256
+`acf43807ababbdde64541efdad01ee41ccdd65cb404f55f0dc35a24a5d355cce`. It has
+23 PDF pages (a cedram cover sheet, then pages 125–146; printed page n is
 PDF page n − 123), produced by NUMDAM from the author's TeX with a
 reliable text layer; the statements below were nevertheless read on the
 page images. A second copy at Numdam
-(`https://www.numdam.org/item/JTNB_2006__18_1_125_0.pdf`, 607,880 bytes,
-SHA-256 `aaff26d22297f307d32bfcc403b226257673d2c79fc62238a0f64a865d6719a9`)
-has the same cover text and was not read page by page. Both the
-[inspected cedram copy](gouillon_2006_two_logarithms_cedram.pdf) and
-[Numdam alternate](gouillon_2006_two_logarithms_numdam.pdf) are bundled.
+(`https://www.numdam.org/item/JTNB_2006__18_1_125_0.pdf`) has the same
+cover text and was not read page by page. Held as
+[gouillon_2006_two_logarithms_numdam.pdf](gouillon_2006_two_logarithms_numdam.pdf):
+607,880 bytes, SHA-256
+`aaff26d22297f307d32bfcc403b226257673d2c79fc62238a0f64a865d6719a9`.
 The inspected cedram copy's cover sheet prints this notice, quoted
 verbatim: "© Université Bordeaux 1, 2006, tous droits réservés. L'accès
 aux articles de la revue « Journal de Théorie des Nombres de Bordeaux »

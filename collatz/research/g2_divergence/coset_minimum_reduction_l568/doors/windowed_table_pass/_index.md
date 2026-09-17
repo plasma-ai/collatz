@@ -37,9 +37,7 @@ b=1 indexed), and firing mutation controls. The leg lives at
 `evidence/windowed_table_independent/` on this claim, preserved as the
 frozen historical leg (its `README.md` carries the exact rerun command
 against the pinned artifact; the six sublegs run green with
-byte-identical window-table digests across the disjoint routes, table
-sha256
-`0a54b76dee8e9d2e541540b56c2757ad07b8fb58300a670d391c037e9684b126`,
+byte-identical window tables across the disjoint routes,
 while the aggregate's `LOT5_AGGREGATE PASS` line diverges at its frozen
 convention pin — the maintained pin is the convention leg at
 `evidence/windowed_table_convention/`).

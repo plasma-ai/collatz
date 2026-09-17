@@ -27,4 +27,4 @@ The near-linear complexity discussion is conditional on a linear bound for total
 
 The [exact PDF](https://arxiv.org/pdf/2502.16743v1) carries arXiv's nonexclusive distribution license; no broader redistribution grant was verified. Full text is not bundled.
 
-Source pin: SHA-256 `3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262` for the inspected PDF edition (full text not bundled).
+Inspected edition (not bundled): SHA-256 `3b829427203ff32f08095758cacc33f4c3ab62fe141a0a619582d7a7f679f262`, the only identity of the edition read.

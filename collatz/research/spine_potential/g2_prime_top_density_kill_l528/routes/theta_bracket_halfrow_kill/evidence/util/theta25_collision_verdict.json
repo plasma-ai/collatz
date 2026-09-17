@@ -1,4 +1,5 @@
 {
+  "digest_note": "The word digest (word.sha256) is the digest of the computed 60,000-symbol word, not of a repository file. Each pair certificate digest (pair_certificate_sha256, collected by q as pair_digests) is the digest of the computed pair-crossing certificate rows for that q (one line per certified pair: q, i, k, floor_start, floor_end, crossings), not of a repository file.",
   "elapsed_seconds": 25.660818707983708,
   "mu_certificate": {
     "hi": "301994/190537",

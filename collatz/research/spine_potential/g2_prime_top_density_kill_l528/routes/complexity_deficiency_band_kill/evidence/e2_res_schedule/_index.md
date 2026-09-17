@@ -36,11 +36,11 @@ exact Fraction peak comparisons, byte-compares all 200,000 symbols,
 re-checks every pin and W1–W6, and runs the legacy W4 miscount (1,96)
 as a negative control), `verdict.json` and `audit.json`
 (machine-readable records, both runs exit 0 from a clean checkout).
-Provenance: the audited original generator (pre-repair) has SHA-256
-`cbe2c2670eb4d20404b5f3f3107e2e3e32fdcdf9912089fcfa0365c7a54381c5`,
-preserved off-corpus; the leg carries no dependency on that file — the
-schedule identity is pinned by the word's own SHA-256 prefix 72335028,
-and the repair scope (W4 pre-step only) is stated in FORMULATION. The
-schedule binary is not committed — it is deterministically
+Provenance: the generator was recovered from an audited pre-repair source
+that is not part of this repository; the leg carries no dependency on it —
+the schedule identity is the SHA-256 of the computed 200,000-symbol word
+itself (prefix 72335028, recorded as `schedule_sha256` in `verdict.json`
+and `audit.json`), and the repair scope (W4 pre-step only) is stated in
+FORMULATION. The schedule binary is not committed — it is deterministically
 re-materializable from `materialize.py`. Scope: word-level
 countermodel; no fixed realizer; (RES) not settled.

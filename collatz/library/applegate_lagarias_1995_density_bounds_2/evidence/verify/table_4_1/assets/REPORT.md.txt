@@ -1,0 +1,285 @@
+# Focused source-statement fidelity review
+
+**Decision: PASS for the literal source clauses expressly assessed below.**
+The sixteen Table 4.1 decimal strings, printed program with its disclosed
+index convention, and separate Theorem 1.1 formulations survive this focused
+comparison. No mathematical, proof, numerical-certificate, application,
+inherited-claim, historical-exposure, or tier verdict is awarded.
+
+The result does **not** independently establish the later K–L table attribution,
+the author's reading history/nonuse/eligibility, validity of a notation repair,
+or a resolved domain for negative x. These remain outside this acceptance.
+The local caption-location qualification below is part of the finding.
+
+## Subject, reviewer, and exact inputs
+
+Reviewer: the isolated Codex/gpt-6-astra session commissioned for this
+examination.
+Frozen commit: `c96542d63dfb3cbf34639cbdc60a78319f115da7`.
+Frozen tree: `f30a8ca9a37153047e19173ff55b88fa53f1c39e`.
+`INPUT_MANIFEST.json`: 27800 bytes.
+
+The full source-page subjects are
+`collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md`
+(here **digest**) and the sibling `table_4_1.md` (here **extraction**).
+The consumer is
+`collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md`,
+only bytes `[7239,8161)`, lines 133–145. Assessment of that consumer is limited
+to the source-facing part of `consumer_inserted_attribution`, `[7629,7994)`,
+and the four separately named gamma_2/5/7/9 quotation slices. The aggregate is
+not an aggregate assessment grant. Six context slices remain context only.
+
+The sole primary is the sibling
+`applegate_lagarias_1995_density_bounds_2.pdf`, 1050578 bytes.
+I independently rendered only one-based PDF pages 1, 2, 3, 4, 6, and 10 and
+inspected all six full images. No OCR or primary text extraction was used.
+`SOURCE_MAP.md` records exact full-file and excerpt identities, page/image
+identities, actual reading, assessed support, and exclusions separately.
+
+## Independence and operating boundary
+
+In the available reviewer context I neither authored nor helped construct the
+subjects. No author/collaborator private context, prior review, sibling verdict,
+author image, inbox, or excluded primary page was supplied or read. Reading
+the frozen subjects' author-history disclosures does not independently confirm
+those histories or cure any disclosed incident.
+
+Before reading operating contents, I checked HEAD against the full pin, local
+commit/tree availability, the manifest hash, every named Git file's size,
+SHA-256, Git blob SHA-1 and mode, and all ten deployed operating identities.
+Git inputs were read from my own selected-path `git archive` extraction.
+Restricted full files were handled opaquely in memory and retained only as
+exact named slices. All thirteen slices passed their individual identity
+checks; full-line slices also matched `splitlines(keepends=True)` extraction.
+The eleven consumer parts are disjoint and cover exactly the permitted envelope.
+
+The accepted deployed manifest is `OPERATING_INPUTS.json`, 2521 bytes.
+The commission supplies that manifest's path and accepted file identities;
+it does not separately supply its expected whole-manifest hash. Every named
+regular deployed file matched before reading. The charter/template pin and
+configuration match the accepted full pin, exact agents-off command, model,
+effort, blind/sealed/local operation, no synchronization or detached operation,
+zero child caps, and `backstop: false`; no step route/effort override appears.
+No excluded `.codex/config.toml` or credential surface was inspected.
+
+Own subscription checks returned `[]` with the correct acting-node watermark
+at the first post-start boundary, preparation close, before substantive
+WORK reading, WORK close, and final package review. Empty subscriptions support the observed wiring, not a historical
+claim about exposure. STOP checks used exists-or-symlink semantics and were
+negative at the recorded boundaries. Rechecks found no input/deployment drift.
+Own resource readings are retained privately. Operator-only pre-init worktree,
+root admission, actual launch history, and excluded agent configuration checks
+were not independently inspected. No init, start, retry, delegation, message,
+merge, synchronization, external lookup, repository gate, or canonical edit was
+performed by this reviewer.
+
+## Literal table comparison
+
+Primary witness: full PDF page 10, printed p. 436, `images/pdf_page_10.png`.
+The headings are k, lambda with subscript k and superscript star, and gamma
+with subscript k and superscript star. They match extraction lines 33–34.
+The complete table has rows k=2 through 9 and no k=1 row.
+
+Each cell below was compared as a string, not evaluated. All sixteen match
+extraction lines 35–42. `PRIMARY_TABLE_STRINGS.json` preserves my manual
+image transcription; agreement with that file is not a substitute for image
+inspection or a numerical certificate.
+
+| k | Primary lambda string | Primary gamma string | Frozen extraction |
+| --- | --- | --- | --- |
+| 2 | `1.353400` | `0.436589` | Both match |
+| 3 | `1.527595` | `0.611262` | Both match |
+| 4 | `1.612286` | `0.689108` | Both match |
+| 5 | `1.662760` | `0.733580` | Both match |
+| 6 | `1.694451` | `0.760818` | Both match |
+| 7 | `1.720191` | `0.782569` | Both match |
+| 8 | `1.744963` | `0.803196` | Both match |
+| 9 | `1.761532` | `0.816831` | Both match |
+
+The caption's title is “Krasikov lower bounds: No truncation of advanced
+terms”. Its wording matches digest line 40, and the Table 4.1 label and
+p. 436/PDF-page-10 locator match the image.
+
+**Caption-location qualification.** Extraction lines 143–144 say the caption
+is retained verbatim, but the extraction itself does not reproduce that title;
+the exact title is in the companion digest at line 40. Thus the two-page
+record retains it, while the extraction's “retained verbatim” wording has
+support only at that combined-record level. I do not report a caption
+transcription inside the extraction's own table display. This is a local
+presentation omission, not a different primary caption or a lost caption
+from the commissioned pair.
+
+## Printed program and explicit conventions
+
+The following checks compare literal notation and explicit descriptions.
+They do not establish mathematical equivalence, normalization validity,
+feasibility, or any consequence of the program.
+
+| Assessed clause | Frozen location | Primary support and result |
+| --- | --- | --- |
+| Level k concerns congruences modulo 3^k; k >= 2; alpha = log_2 3 | Extraction 51–55 | PDF 3/p. 429, Proposition 2.1 and definition of I_k after (2.7): matches. The displayed decimal approximation to alpha is context only; no calculation was made. |
+| `[3^j]` denotes residue classes congruent to 2 modulo 3, not an integer interval; j substitutes for the source's k | Extraction 57–63 | PDF 3, (2.7), writes `[3^k] := {m (mod 3^k): m ≡ 2 (mod 3)}`. The renaming is disclosed and preserves the printed residue-class convention. |
+| Objective and cap | Extraction 65–67, 83 | PDF 10 program prints maximize `c_1^2` and `c_1^2 <= 1`: matches. |
+| Case m ≡ 2 (mod 9) | Extraction 71–73 | PDF 10 prints `c_k^m <= c_k^{4m} lambda^{-2} + c_{k-1}^{(4m-2)/3} lambda^{alpha-2}`: all indices, fractions, exponents and inequality direction match. |
+| Case m ≡ 5 (mod 9) | Extraction 74–75 | PDF 10 prints `c_k^m <= c_k^{4m} lambda^{-2}`: matches. |
+| Case m ≡ 8 (mod 9) | Extraction 76–78 | PDF 10 prints `c_k^m <= c_k^{4m} lambda^{-2} + c_{k-1}^{(2m-1)/3} lambda^{alpha-1}`: matches. |
+| Coefficient-level inequalities and ranges | Extraction 79–80, 87 | PDF 10 prints `c_j^n <= c_{j+1}^{n+l*3^j}`, all `n in [3^j]`, `l=0,1,2`, `1 <= j <= k-1`; PDF 3 defines the level-k class range for I_k. The extraction's ell for printed l is a notational rendering. All listed literal ranges match. |
+| Printed nonnegativity index order and disclosed normalization | Extraction 81–82, 92–97 | PDF 10 actually prints `c_n^j >= 0`, with `n in [3^j]`, `1 <= j <= k`. PDF 4/p. 430, (2.9c), prints `c_j^n >= 0` with those ranges. The extraction accurately discloses which notation is printed and which it authors. No repair is validated. |
+| Fixed lambda > 1 parameter convention | Extraction 65, 95–97 | PDF 4 sentence introducing (2.9) explicitly says lambda > 1 is fixed. The extraction correctly locates this convention in that earlier introduction; PDF 10 does not separately print that restriction in its program display. I accept the disclosure, not an undisclosed literal quotation of lambda > 1 from p. 436 or a proof of transport between programs. |
+| Subsequent lambda search with c_1^2 = 1 | Extraction 87–90 | PDF 10 paragraph after the program explicitly describes maximizing lambda where the program has a feasible solution with `c_1^2 = 1`: matches as a source description, without a feasibility check. |
+
+No missing explicit alpha, residue-class, congruence-level or coefficient-range
+clause was found within the selected pages for these limited notation checks.
+Auxiliary Theorem 2.1 and the justification for applying or repairing a program
+remain outside assessment.
+
+## Separate counting conventions and Theorem 1.1
+
+PDF 1/p. 427 explicitly gives `T: Z -> Z`. Equation (1.1) prints the odd case
+`(3x+1)/2` and even case `x/2`. Equation (1.2) counts integer starting values
+satisfying `|n| <= x` and reaching the integer target a under some iterate with
+nonnegative iterate index. The following paragraph restricts the lower-bound
+question to `a not congruent to 0 (mod 3)`. Equation (1.3) prints
+`pi_a(x) >= x^gamma` for `x >= x_0(a)`, with gamma > 0.
+These clauses match extraction lines 101–120. The extraction uses n as the map
+argument and explicitly discloses r for the source's iterate index k; r is kept distinct from
+the table's congruence level. The signed-integer count is preserved. No
+signed-to-positive transition or consumer counting bridge is validated.
+
+PDF 2/p. 428, Theorem 1.1/(1.4), prints: for each target a not congruent to
+0 modulo 3 there is a positive constant c_a, with
+`pi_a(x) >= c_a x^{.81}` for all `x >= a`.
+Digest lines 46–49 and extraction lines 122–131 preserve that quantifier,
+constant dependence, exponent string, and the literal `x >= a` condition.
+The theorem line does not separately specify an x domain. The extraction
+explicitly leaves that qualification unresolved; I do the same. This review
+does not extend the assertion to negative x or infer a replacement domain.
+
+The abstract on PDF 1 separately gives the eventual bound
+`pi_a(x) >= x^{.81}` for sufficiently large x, for the stated integer targets.
+Extraction lines 132–134 and digest lines 48–51 accurately distinguish that
+formulation from (1.4) and from the table's `0.816831` string. No effective
+constant, threshold, or equivalence between the printed formulations was
+extracted or established.
+
+The paragraph after Theorem 1.1 on PDF 2 describes writing down a linear
+program and an explicit nonzero feasible solution, says the proof is too long
+to write conveniently, and points to section 3 for obtaining the program.
+Extraction lines 136–139 report that source pointer faithfully. I did not
+check the proof, locate a certificate beyond the packet, evaluate its size,
+or verify the described feasible solution.
+
+## Approximation, exponent, and precision qualifications
+
+On PDF 10 the paragraph following the program explicitly calls the Table 4.1
+quantities approximations, with a hat on lambda-star, to the resulting
+lambda-star quantities for 2 <= k <= 9. This supports extraction lines 22,
+28–31 and 88–90, digest lines 42–44, and the note's approximation qualifier.
+The stars in the headings are present in the primary; the page's approximation
+language is also present. No exact optimum or certified decimal is inferred.
+
+The next paragraph proposes an upper-bound role for the optimized quantities
+and explicitly says it has not been proved. Extraction lines 149–151 preserve
+that unproved role. Conjecture 4.1 and the following argument fragment were
+read as full-page context, without assessment or proof verification.
+
+PDF 6/p. 432, (3.1), prints `gamma = log_2(lambda) = log(lambda)/log(2)`.
+Extraction lines 44–46 reproduce the first defining equality and the correct
+locator. This is a notation comparison only; neither column was recomputed.
+
+On that same page, (2.11) prints the earlier `L_0`-labelled lambda-star
+quantity between its hatted approximation and that approximation plus `10^{-6}`.
+Extraction lines 152–155 correctly identify the printed scope and refuse a
+transfer to the no-truncation program. I checked the literal label and printed
+addend only. No precision guarantee, bracket validity, rounding statement, or
+complete definition/dependency closure for that earlier computation is verified.
+
+## Narrow consumer comparison
+
+The following strings are local quotations from the four commissioned consumer
+slices, not independently established values of a later table. Each matches the
+consumer quotation recorded in extraction lines 163–166; each differs literally
+from the corresponding primary Table 4.1 string.
+
+| Slice | Primary gamma string | Local consumer quotation string | Literal result |
+| --- | --- | --- | --- |
+| `consumer_numerical_quote_gamma_2` | `0.436589` | `0.4365880` | Different |
+| `consumer_numerical_quote_gamma_5` | `0.733580` | `0.7335790` | Different |
+| `consumer_numerical_quote_gamma_7` | `0.782569` | `0.7825670` | Different |
+| `consumer_numerical_quote_gamma_9` | `0.816831` | `0.8168300` | Different |
+
+Thus the inserted note's assertions that the primary prints different digits
+at those four levels and describes approximations are supported by the packet.
+Its characterization of the linked extraction as claims checked with proofs
+and numerical certificates unverified agrees with that extraction's stated
+author status/limitations. This is a comparison of recorded wording, not
+independent confirmation of historical author checking or nonuse.
+
+The opening K–L Table 2 attribution is retained as the consumer's attribution;
+the only primary is Applegate–Lagarias II, so this review does not confirm what
+the later table says or the provenance of its values. The note's k=10,11
+transition, every gamma_10/gamma_11 value/provenance claim, all six context
+slices, and the trailing-zero agreement sentence at extraction line 168 receive
+no numerical or provenance verdict. No zeros were removed, rounding explanation
+attempted, or continuation beyond line 145 read. The discrepancy's cause remains
+unresolved. The P03 numerical/not-certificate qualification was read as context.
+
+## Source identity, exposure, and limitations
+
+PDF 1 visibly supports the journal name, volume 64, number 209, January 1995,
+page range 427–438, article title and both author names. The observed printed
+page labels on PDF pages 1,2,3,4,6,10 are respectively 427,428,429,430,432,436.
+All assessed locators in the subjects agree with these observations. The
+full-PDF byte size/hash was independently checked. The existing AMS identifier
+and total twelve-page count remain inherited metadata, not independently
+established from the six inspected page images. No publisher, edition, erratum,
+rights, source-provenance or historical-acquisition investigation occurred.
+
+Both subject pages were read in full, including application hooks, reading
+status, and incident paragraphs. All eleven consumer partition slices were
+separately displayed and read. The aggregate was hash-checked and retained
+without a separate wholesale assessment. All six permitted full PDF images
+were displayed and read. In particular, this includes the proof/footnote text
+on pages 2–4, the other tables and LP-solution coefficients on page 6, and the
+conjecture/argument fragment on page 10. These are actual contextual exposure,
+not omitted reading. `SOURCE_MAP.md` and `images/IMAGE_MANIFEST.json` enumerate
+those items and their unassessed status. Incomplete boundary sentences and
+auxiliary mathematical context were not resolved by following excluded pages.
+
+No dependency standing was read: this focused source-fidelity commission
+provides no such assessment channel and consumes no claim standing as warrant.
+The source-page hooks, L149 applications, auxiliary theorem and dependency
+closure, source proofs, LP solution/optimization arithmetic, feasibility,
+signed-to-positive transport, numerical certificates and effective constants
+remain unassessed. No hypothetical certificate or mental algebra comparison
+was used to close a missing clause.
+
+## Attack result and retained evidence
+
+The attacks targeted a wrong digit or row, changed congruence branch/exponent,
+silent index swap, wrong parameter locator, lost target/sign/quantifier,
+conflation of Theorem 1.1 with the table, promotion of approximation or an
+unproved role to certification, and unsupported enlargement of the consumer
+quotation comparison. The literal comparisons did not produce a transcription
+refutation. The principal qualifications are the disclosed normalization and
+x-domain boundary, the local caption-location omission, and the inherited
+later-table/history/metadata assertions deliberately left unverified.
+
+The result is a focused PASS on that enumerated literal scope only. It is not
+whole-statement proof verification and establishes no independent tier.
+No PASS is assigned to any context-only clause or excluded attribution.
+
+The output package contains this report, `SOURCE_MAP.md`, the exact manifests,
+permitted frozen files and separately named slices under `inputs/`, the six
+inspected images and image manifest, the manual table-string record, and
+`extract_inputs.py`. `REPRODUCE.md` gives a clone-relative extraction and
+page-rendering route. The reconstruction helper was executed successfully;
+all eleven full identities, thirteen named slices, and all retained bytes
+matched the initial extraction. It checks byte identities, not mathematics.
+Human page-image comparison is the substantive fidelity examination.
+
+The completed private package is the commissioned delivery. Its final file
+inventory, byte sizes, SHA-256 values, and residual/owned-job accounting are
+recorded in `handoff.ready.json`. No background writer or delegated job remains;
+all keeper writers have settled. The reviewed subject and canonical corpus
+paths were not changed, and no project Git commit was made.

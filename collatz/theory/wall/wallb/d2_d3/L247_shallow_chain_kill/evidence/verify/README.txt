@@ -16,8 +16,8 @@ The Python interpreter defaults to `python3` (override with
 `PLASMA_PY=...`); legs B and C are stdlib-only and run on any
 Python >= 3.11. Leg A extracts the pin's preserved input bytes from
 `../assets/frozen_author_rerun/` on every run (into a temp directory,
-wiped on exit). The manifest records every original path and hash; the
-old Git object is not needed.
+wiped on exit). The manifest records every original path and Git blob;
+the old Git object is not needed.
 
 ## Exact-arithmetic discipline
 

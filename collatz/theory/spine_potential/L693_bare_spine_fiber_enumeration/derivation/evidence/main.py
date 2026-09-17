@@ -22,7 +22,6 @@ from __future__ import annotations
 
 import argparse
 import ast
-import hashlib
 import json
 import sys
 from collections import Counter, defaultdict
@@ -81,7 +80,7 @@ def conductor(a: int, k: int) -> int:
     return abs((1 << a) - 3**k)
 
 
-def load_imported_spine(root: Path) -> tuple[list[tuple[int, int]], str, str]:
+def load_imported_spine(root: Path) -> tuple[list[tuple[int, int]], str]:
     source = root / (
         "collatz/theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/main.py"
     )
@@ -93,7 +92,7 @@ def load_imported_spine(root: Path) -> tuple[list[tuple[int, int]], str, str]:
         targets = node.targets if isinstance(node, ast.Assign) else [node.target]
         if any(isinstance(target, ast.Name) and target.id == "SPINE" for target in targets):
             rows = [tuple(row) for row in ast.literal_eval(node.value)]
-            return rows, str(source.relative_to(root)), hashlib.sha256(raw).hexdigest()
+            return rows, str(source.relative_to(root))
     raise RuntimeError(f"SPINE assignment absent from {source}")
 
 
@@ -338,7 +337,7 @@ def main() -> int:
         continuation_terms = ns.continuation_terms
         deep_samples = ns.deep_samples
 
-    imported, source_path, source_sha = load_imported_spine(root)
+    imported, source_path = load_imported_spine(root)
     check(
         "imported spine length",
         len(imported) == EXPECTED_IMPORTED_SPINE_LEN,
@@ -469,7 +468,6 @@ def main() -> int:
         },
         "spine_import": {
             "source": source_path,
-            "sha256": source_sha,
             "rows_including_degenerate": [list(rung) for rung in imported],
         },
         "spine_rows": spine_rows,

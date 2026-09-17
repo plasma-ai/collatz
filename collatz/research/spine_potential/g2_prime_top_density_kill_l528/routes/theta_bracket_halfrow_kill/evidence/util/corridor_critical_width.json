@@ -1,6 +1,7 @@
 {
   "all_1_over_1000_misses_explained": true,
   "deepening_pass": true,
+  "digest_note": "unique_word_sha256 is the digest of the computed unique lambda-corridor word for that row, not of a repository file",
   "one_over_500_flips_at_least_one": true,
   "probe": "P1_critical_width_deepening",
   "rows": [

@@ -251,7 +251,7 @@ The burst regime gains a second, exponential floor: the Ellison bound
 v5 Lemma B.1; primary now fetched and transcribed — W. J. Ellison, "On
 a Theorem of S. Sivasankaranarayana Pillai", Sém. Théorie des Nombres
 de Bordeaux 1970–71, printed exposé n° 12, Numdam id
-STNB_1970-1971____A10_0, PDF SHA-256 `a9281e49…`; the finite patch
+STNB_1970-1971____A10_0; the finite patch
 independently re-verified exactly for `q = 13..3000`, tightest margin
 1.165752 at `q = 17`). Primary-fidelity facts the citation must carry:
 TWO theorems in the paper share the printed label "THEOREM 3" — cite

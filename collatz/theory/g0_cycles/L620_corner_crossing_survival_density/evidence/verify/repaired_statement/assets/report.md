@@ -3,31 +3,17 @@
 ## Subject
 
 - **Reviewer.** Surveyor V3: Claude Fable 5.1 (`claude-fable-5-1`, effort
-  xhigh), a fresh isolated session on Fractal node
-  `main.rehearsal3_corner_programme.l620_repaired_audit` (blind, sealed, no
-  sync, no descendants). Not an author of, or collaborator on, L620, L2, or
-  L369. No grader role is taken here; grading belongs to the separate G3 seat.
+  xhigh), a fresh isolated review session (blind, sealed, no incoming
+  synchronization). Not an author of, or collaborator on, L620, L2, or L369.
+  No grader role is taken here; grading belongs to a separate grader.
 - **Frozen subject.** Revision `345444af43d907a6f5046a83cb12d469b1a6ff90`,
   repository-relative paths
   `collatz/theory/g0_cycles/L620_corner_crossing_survival_density/` —
-  `_index.md` (16214 bytes, sha256
-  `28ae524f1cdc91875c97a47e2f5f320e3d8baec054e8915693d46871e9b85323`),
-  `_proof.md` (8241,
-  `9f9d62805a05824e6cd05061167c8ea40a7d89e18aa90a4465c591e053e17f5f`),
-  `evidence/main.py` (7932,
-  `5ff5932f5560bb2ebd8ea33c8af28cbd90df33e818d6620805fc7f60ca361019`),
-  `evidence/sigma3_exact.py` (9925,
-  `419de0f01a2c0e4a159f5349d734d8a90a54f47d1d87e6b1777bf89e6a41a5b1`),
-  `evidence/bracket_check.py` (10650,
-  `09a318f836e790889b7c6924c157d6152d1017ee1fbcf74bd77da29166d88245`);
-  supporting frozen cards/proofs `L2_cycle_equation_admissibility/_index.md`
-  (`2810e0ab4f84e92b444c774477b45c325bbd783a4543cff306d9129f3c52a26d`),
-  `…/_proof.md` (`c556301a4eb6cd30d39ff867f87526a28e658106b2fa6138da32e45d152e9bc9`),
-  `L369_corner_slice_2e58/_index.md`
-  (`928da2733c30d239f93563effca9d5d33ad24553c8324e13bc8c6f962fdd7053`),
-  `…/_proof.md` (`62701a1cf17d3d6933f4f26f00c708ae2c5143daa7c7851284f49136c5b0f3d1`).
-  The same hashes are in `subject/V3_INPUTS.json` and `INVENTORY.sha256`. Extraction was `git archive` at the pin into private
-  scratch; every byte count and hash was verified before reading.
+  `_index.md`, `_proof.md`, `evidence/main.py`, `evidence/sigma3_exact.py`,
+  `evidence/bracket_check.py`; supporting frozen cards/proofs
+  `collatz/theory/g0_cycles/L2_cycle_equation_admissibility/{_index,_proof}.md`
+  and `collatz/theory/g0_cycles/L369_corner_slice_2e58/{_index,_proof}.md`.
+  Extraction was `git archive` at the pin into private scratch.
 - **Claim scope.** The complete four-part frontmatter statement (A)–(D) of
   L620 including its "Moreover" band-population and census-growth sentences,
   together with every claim-bearing sentence of the frozen card body and
@@ -39,9 +25,8 @@
 - **Independent reasoning and code.** Hand derivations are in sections (c),
   (d) and Findings below. Reviewer code: `keepers/v3_keeper.py` (stdlib only,
   deterministic, exit 0 iff all legs pass; `--negative` runs discriminating
-  mutations that must each fail; `--quick` skips the depth-3 legs). Captured
-  outputs of the author's programs and of the keeper are under
-  `author_runs/` and `keeper_runs/`. Rerun instructions: section "Rerun".
+  mutations that must each fail; `--quick` skips the depth-3 legs). Rerun
+  instructions: section "Rerun".
 
 ## Independence
 
@@ -49,22 +34,20 @@
   evidence, or L2/L369. The commission excluded author plans, private
   motivation, sibling verdicts and prior reports.
 - Allowed and actually read: the nine frozen mathematical files; the seven
-  frozen rule files (`AGENTS.md` via the harness, `README.md`,
+  frozen rule files at the same revision (`AGENTS.md`, `README.md`,
   `wiki/anatomy.md`, `wiki/verification.md`, `wiki/approach_vetting.md`,
-  `campaign/AGENTS.md`, `campaign/guides/verification.md`); the pinned
-  operating files (charter, steps, config, skill docs, `fractal radio subs`
-  help) whose hashes matched `OPERATING_INPUTS_V3.json`; and, at verdict
-  filing only, the three rows L2, L369, L620 of `collatz/lemmas.md` at the
-  resolved revision of branch `main.rehearsal3_corner_programme`.
+  `campaign/AGENTS.md`, `campaign/guides/verification.md`); the operating
+  instructions identified by the commission; and, at verdict filing only,
+  the three rows L2, L369, L620 of `collatz/lemmas.md` at revision
+  `345444af43d907a6f5046a83cb12d469b1a6ff90`.
 - Not read: the `verification_record` page linked from the card, the
   `conditional_certificate/` report, any research door page, L718, L719,
   L371, any inbox, parent plan or sibling product. No repository-wide search
-  was run; all `grep`/`cat` calls were confined to the extraction, the node's
-  own scratch, and the single ledger read above.
-- Subscription table (`fractal radio subs --json --path=<worktree>`) was
-  empty at startup. The frozen subject was unchanged throughout (hashes
-  re-verified at the start of WORK). No excluded communication or search
-  exposure occurred.
+  was run; all `grep`/`cat` calls were confined to the extraction, the
+  reviewer's own scratch, and the single ledger read above.
+- The reviewer's message subscription table was empty at startup. The frozen
+  subject was unchanged throughout (re-verified against the pinned revision at
+  the start of WORK). No excluded communication or search exposure occurred.
 - Author programs were executed from the frozen extraction with
   `python3 -I -S` (isolated path, no site packages); they import only the
   standard library, so no live author module was imported.
@@ -333,7 +316,7 @@ Derived from the frozen statement and proof, including consequence prose:
 | L2 | cycle equation `x·Delta = S(w)`, minimum normalization (odd minimum, `q_1 = 0`), used in W1 (i)–(ii) | status proved, tier 2, `Collatz.L2.claim` | proved, tier 2, no `standing: stale` |
 | L369 | crossing-time expansion (proof §2), ones-run lemma (§3), first-order class and band form (§4), `floor(F) = 11235001691093021257301` (§7), census ladder `332 … 85728330448803` (§4, consumed by main.py) | status proved, tier 1 | proved, tier 1, no `standing: stale` |
 
-Ledger read: branch `main.rehearsal3_corner_programme` resolved to
+Ledger read: the live ledger at verdict filing was at revision
 `345444af43d907a6f5046a83cb12d469b1a6ff90` (identical to the pin); only the
 rows `L2`, `L369`, `L620` of `collatz/lemmas.md` at that revision were read
 (`git show 345444af…:collatz/lemmas.md | grep '^| L2 |'`, etc.). Those rows carry
@@ -464,7 +447,7 @@ the equality and recomputed `S_3` by a different route (keeper L3).
 ## Reviewer computations (keeper legs) and their failing inputs
 
 Route differences from the author's engines are listed in the keeper's
-docstring. Legs and results (`keeper_runs/keeper_full.stdout`):
+docstring. Legs and results:
 
 | leg | content | result | input that makes it fail (`--negative`) |
 | --- | --- | --- | --- |
@@ -498,9 +481,9 @@ the `thresh_ok` leg is not decorative.
   primitives and by a pure-`Fraction` explicit route at reduced caps; a
   pure-`Fraction` route at the full caps was not run (cost).
 - The keeper reached its delivered form after two reviewer-side bug fixes
-  (documented in `keeper_runs/README.md`); no subject-facing result changed.
+  (recorded on the filing page); no subject-facing result changed.
 - Nothing here is a tier assertion; the verdict below is the reviewer's,
-  grading is G3's.
+  grading is the grader's.
 
 ## Verdict
 
@@ -547,6 +530,5 @@ python3 -I -S keepers/v3_keeper.py --negative  # NEGATIVE RESULT: ALL MUTATIONS 
 python3 -I -S keepers/v3_keeper.py --quick     # skips depth-3 legs, ~5 s
 ```
 
-Expected wall time for the full keeper is recorded in
-`keeper_runs/keeper_full.time`. Every constant the keeper compares against
-is copied from the frozen bytes and named in its source.
+The full keeper ran in about 32 s at delivery. Every constant the keeper
+compares against is copied from the frozen bytes and named in its source.

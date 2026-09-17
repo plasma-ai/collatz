@@ -1,6 +1,6 @@
 ---
 name: library/korec_1994_density_estimate/evidence/verify/theorem_1/assets
-desc: Byte-preserving original Korec review files and separately identified filing controls.
+desc: Original Korec review report and source map with the preserved reviewed source pages.
 tags: []
 sources: []
 created: 2026-09-11T06:48:35Z
@@ -9,6 +9,7 @@ updated: 2026-09-11T06:48:35Z
 
 # library/korec_1994_density_estimate/evidence/verify/theorem_1/assets
 
-The archives and custody map retain the exact original review inputs and
-returns. Report and source-map gzip copies decompress to the unchanged
-original bytes. The control supplement is distinct from the original return.
+The report and source-map copies are the examiner's documents; every
+comparison, excerpt range, read-scope statement and finding is theirs.
+`subject/` preserves the two reviewed source pages byte for byte at their
+repository-relative paths of the reviewed revision.

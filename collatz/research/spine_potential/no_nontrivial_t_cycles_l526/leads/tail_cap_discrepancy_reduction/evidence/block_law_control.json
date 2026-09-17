@@ -305,10 +305,5 @@
       5
     ]
   },
-  "sources_sha256": {
-    "l118": "aa514fa30cbc020177d33c9550a388a7c18d1f81cc9f6c6d6f31321daeac53f1",
-    "l620": "53615518ff9c353bbc5fb88a8d2c881a60d2cc915cdd5cd1c1c71888006379e5",
-    "mcld": "e211d9710615c45a819036cb28c8fed68708f103558efef91aceaf44a6e0a60c"
-  },
   "verdict": "FAIL"
 }

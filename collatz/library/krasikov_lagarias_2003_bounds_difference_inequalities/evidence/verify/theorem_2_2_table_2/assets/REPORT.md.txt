@@ -17,8 +17,7 @@ subject and had no previous review or private author context for it.
 
 Frozen revision: `95db850ba522b82f5a312fe7f118a54029f2c40c`.
 The complete commissioned inventory is retained as `INPUT_MANIFEST.json`:
-12766 bytes, SHA-256
-`8ae7820f866750bda25ff3c9e18cadfb175a17e297704d4c2cce10bd4168899d`.
+12766 bytes.
 Its commissioned origin is `inputs/P03R2/INPUT_MANIFEST.json` beneath the
 library-buildout run root. `SOURCE_MAP.md` lists every repository path, whole-file
 identity, original inclusive excerpt range, and actual read coverage;
@@ -30,8 +29,7 @@ context only.
 
 The held primary is
 `collatz/library/krasikov_lagarias_2003_bounds_difference_inequalities/krasikov_lagarias_2003_bounds_difference_inequalities.pdf`,
-219192 bytes, SHA-256
-`e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2`.
+219192 bytes.
 Only one-based PDF pages 1–6 and 15–17 were rendered and inspected, for source
 identity, statements, necessary definitions, named proof-location/dependency
 pointers, and printed numerical data. Whole-page images were displayed;
@@ -54,8 +52,7 @@ sibling verdict, external source, credential file, or credential symlink target
 was read. No link from an operating or subject page was followed beyond the
 commissioned packet. No excluded-content exposure was observed.
 
-The separately commissioned `OPERATING_INPUTS.json` was 2379 bytes, SHA-256
-`5469fab6f22901dd33ba71924ae8ee4ae8c2cfe9d4410b590e6cfab0532c8182`.
+The separately commissioned `OPERATING_INPUTS.json` was 2379 bytes.
 Every named deployed file was regular and matched its recorded identity before
 reading. The charter pin and saved initialization `values.pin` matched the
 subject pin and HEAD. The checked configuration records blind/sealed, local,
@@ -308,8 +305,7 @@ python3 reconstruct_inputs.py /path/to/clone /new/extraction/directory
 
 The adjacent manifest is checked against its commissioned hash. All file and
 excerpt identities are checked before writing; disjoint ranges remain separate.
-The script was executed and reproduced the original extraction record exactly:
-SHA-256 `024f64d121d996502f431b3c4131919070992bb2bd3f1a762fb2c8d5ef4e2c26`.
+The script was executed and reproduced the original extraction record exactly.
 This is an identity check, not a mathematical computation.
 
 `primary_images/` retains the nine independently generated and inspected PNGs,

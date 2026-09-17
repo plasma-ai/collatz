@@ -139,8 +139,9 @@ before exploring an idea. Shared provisional work and editable arguments follow
   check is wrong.
 - **Shell digest loops are a vacuous-success trap.** A zsh loop comparing
   unquoted `$var` digests word-splits to empty-vs-empty and passes on nothing.
-  Byte-identity checks are done in Python -- hashlib over explicit paths, a
-  printed table -- never in an unquoted shell loop.
+  When a page has stated the need for a byte-identity check, it is done in
+  Python -- hashlib over explicit paths, a printed table -- never in an unquoted
+  shell loop.
 - **A card's How-to-verify must run verbatim in its documented environment.**
   State the working directory. New commands using the shared package normally
   run as `uv run --no-sync python <repo-relative-path>` from the repository

@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-30T15:39:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/leads/split_support_three_frame_rung
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 the enumeration/frame-closure engine, horizon and extended-shift
 scans, kill tests, the envelope-hardening and cyclic-wrap engines
 with their corridor table and full-row audits, and per-level result
-tables with SHA256 manifest.
+tables.
 
 ***
 

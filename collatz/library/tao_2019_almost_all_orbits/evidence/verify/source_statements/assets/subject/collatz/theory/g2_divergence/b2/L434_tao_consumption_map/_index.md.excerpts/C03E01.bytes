@@ -1,0 +1,53 @@
+**Significance.** This claim is the bridge of the Tao-grade layer: it
+takes the interface [[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]]
+froze (Ax4 phase, Ax5 joint equidistribution) and matches it,
+object by object, against the mechanism of Tao's almost-bounded-values
+theorem (arXiv 1909.03562: min orbit value < f(N) for almost all N in
+logarithmic density, for any f -> infinity;
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
+records the held arXiv:1909.03562v7 and its exact statement coverage;
+the canonical source pin is available, while class adoption remains
+with the character_sum_import door]]). The deliverable is the
+consumption map (T4): a complete inventory of what the mechanism
+consumes and which axiom feeds each object, so that the distance
+between the class interface and the Tao conclusion is a named, finite
+list rather than a mood. The proved centerpiece T1 is the class-level
+form of "n-step Syracuse residues equidistribute like the Syracuse
+random variable": the phase law of the odd-anchored population
+converges in total variation to the class Syracuse variable
+F_m^beta(G), with explicit error exp(-k/4) + C 2^k N^(-1/2). What
+remains between Ax1-Ax5 and TaoCC is exactly two items, each a door
+below: the first-passage/restart implication [GAP-FP], and the
+character-sum decay import [IMPORT-CS]. The
+[[library/tao_2019_almost_all_orbits/proposition_1_17|canonical Proposition 1.17]]
+pins the source quantifiers on printed/file page 12 of the held v7.
+Its adoption for the class variables remains a separate obligation;
+this source reading closes neither [IMPORT-CS] nor [GAP-FP]. The per-member verdicts on who satisfies
+Ax4/Ax5 are the compliance claim
+[[theory/g2_divergence/b2/L435_tao_axiom_compliance/_index|L435]] (which
+consumes T1's objects and this page's map), and the boundary
+consequences are the capstone claim of the cluster. The class-A
+statistics row of the consumption map, and the measure normalization
+of the target form, consume
+[[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] -- the
+Terras/Korec-grade layer the Tao-grade axioms conservatively extend.
+
+**The correction (T2) is load-bearing.** The exact distribution
+tables (evidence, exact rationals, truncation tail accounted) give
+TV(F_m^1, Unif(Z/3^m)) = 0.333..., 0.460..., 0.490..., 0.506... for
+m = 1..4: the distance to uniform does not decay, because the law is
+supported on the units mod 3 (the law-level shadow of
+[[theory/g2_divergence/b2/L433_tao_grade_axioms/_index|L433]] (L5)) and
+its mod-3 marginal is permanently (0, 1/3, 2/3). Any axiomatization
+or import of the form "the Syracuse residue law is close to uniform
+in TV at its own scale" is FALSE -- machine-refuted, not merely
+unproven -- and T2 exists to keep every downstream consumer honest:
+the selected source bound is
+[[library/tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17's decay at frequencies not divisible by 3]],
+related by the source to
+[[library/tao_2019_almost_all_orbits/proposition_1_14|fine-scale coset oscillation]].
+Neither statement is a global TV-to-uniform estimate. These source
+clauses are author claims checked; source proofs and the class import
+are not verified by that reading. Cite T2 before axiomatizing anything
+Tao-adjacent.
+

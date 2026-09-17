@@ -42,15 +42,13 @@ Academy of Sciences) **127** (2017), no. 3, 411–421, published online 10 May
 2017; the version of record was not inspected. The arXiv text thanks the
 referee and J. J. Bravo in its acknowledgements.
 
-The inspected copy is the arXiv v1 PDF (`https://arxiv.org/pdf/1707.07229v1`),
-held here as
-[ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf](ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf)
-(9 pages; 145,455 bytes; SHA-256
-`9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef`), whose first
-page carries the stamp "arXiv:1707.07229v1 [math.NT] 22 Jul 2017". The hash
-matches the pin on L591's card and in its evidence manifest
-(`evidence/assets/SHA256SUMS`, under the name `arxiv_1707.07229v1.pdf`), which
-`python3 evidence/main.py --frozen <dir>` verifies. The file is LaTeX-produced
+The inspected copy is the arXiv v1 PDF (`https://arxiv.org/pdf/1707.07229v1`).
+Held as
+[ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf](ddamulira_luca_rakotomalala_2017_matveev_carrier.pdf):
+145,455 bytes, SHA-256
+`9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef`. It has
+9 pages, and its first page carries the stamp "arXiv:1707.07229v1 [math.NT]
+22 Jul 2017". It is the copy L591's card reads. The file is LaTeX-produced
 with a reliable text layer; Theorem 2 was read on the page image as well. The
 file prints no usage notice.
 
@@ -94,9 +92,9 @@ Theorem 2 from this copy ("PDF p. 2"), writing D_0 for D and Delta for Λ,
 records that the carrier "literally calls the A_j 'positive integers'" while
 its own application chooses non-integral A_j such as log α, keeps every
 corollary valid under the statement as printed by using integer A_j, and
-pins the hash. Its research copy,
+cites this copy. Its research copy,
 [[research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|the
-linear_forms_import_row route]], carries the same quotation and pin;
+linear_forms_import_row route]], carries the same quotation and citation;
 [[research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|the
 pillai_source_pass lead]] lists "Matveev (verbatim in arXiv 1707.07229 §2)"
 among the engines with all constants; and

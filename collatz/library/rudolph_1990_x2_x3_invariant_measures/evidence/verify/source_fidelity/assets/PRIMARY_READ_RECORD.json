@@ -6,10 +6,8 @@
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
   "primary": {
     "path": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
-    "bytes": 463520,
-    "sha256": "9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85",
     "git_mode_and_blob": "100644 blob bcdb0c3a68917923e850c63d5f5dff152b706f09\tcollatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
-    "snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "snapshot": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
     "snapshot_regular_file": true,
     "snapshot_filesystem_mode": "0444",
     "check": "MATCH",
@@ -20,7 +18,7 @@
       "blob",
       "6655b1716df715c0c7e36b51b1c4d3f763bec682:collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf"
     ],
-    "delivery_snapshot": "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+    "delivery_snapshot": "collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
     "content_display_note": "Whole PDF not displayed; only admitted file pages rendered/read."
   },
   "allowed_file_pages_1_based": [
@@ -137,8 +135,6 @@
   "own_primary_artifacts": [
     {
       "path": "artifacts/primary_views/page_1.png",
-      "bytes": 138615,
-      "sha256": "5fd7a9bd67a7e8b90c631562cab801c09212d32ca67398e101924b59c5c6fad5",
       "file_page_1_based": 1,
       "kind": "full page render",
       "displayed": true,
@@ -152,8 +148,6 @@
     },
     {
       "path": "artifacts/primary_views/page_1.txt",
-      "bytes": 2949,
-      "sha256": "b11a0b5e116a978b172e8251800982c18e8be5d9e67da06efe23befcd2e0c1b4",
       "file_page_1_based": 1,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -166,8 +160,6 @@
     },
     {
       "path": "artifacts/primary_views/page_2.png",
-      "bytes": 141124,
-      "sha256": "c30e4f372d3183eeb0bd24bdc7e7ded3912773eaedf3e34fd4ee7cd1854765db",
       "file_page_1_based": 2,
       "kind": "full page render",
       "displayed": true,
@@ -181,8 +173,6 @@
     },
     {
       "path": "artifacts/primary_views/page_2.txt",
-      "bytes": 3177,
-      "sha256": "714f5adb20063cfeb841d9831bc111169a92f5dac37e1eac0b97dad90b8f2e4d",
       "file_page_1_based": 2,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -195,8 +185,6 @@
     },
     {
       "path": "artifacts/primary_views/page_3.png",
-      "bytes": 115844,
-      "sha256": "df161905ec50462667ce4fad155028911cd14ac407267bf7462994de6a5b452c",
       "file_page_1_based": 3,
       "kind": "full page render",
       "displayed": true,
@@ -210,8 +198,6 @@
     },
     {
       "path": "artifacts/primary_views/page_3.txt",
-      "bytes": 2833,
-      "sha256": "7d689862b4591f62f4f0f4b33f24cd006ea30ce8f307946fcd9f49870f3d5e47",
       "file_page_1_based": 3,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -224,8 +210,6 @@
     },
     {
       "path": "artifacts/primary_views/page_4.png",
-      "bytes": 120730,
-      "sha256": "4bc20ae36e9ce876312b9c34bf497bb8eb16d2b86df4b318f06094d9b7d68357",
       "file_page_1_based": 4,
       "kind": "full page render",
       "displayed": true,
@@ -239,8 +223,6 @@
     },
     {
       "path": "artifacts/primary_views/page_4.txt",
-      "bytes": 2781,
-      "sha256": "20d62d666a202e4fd57eef10c0ce98b9f4373c23a758aac98a5370a24c7210bc",
       "file_page_1_based": 4,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -253,8 +235,6 @@
     },
     {
       "path": "artifacts/primary_views/page_5.png",
-      "bytes": 122804,
-      "sha256": "4cfae820f452d970a99facce8daf16a4bb4fde1173a98cf2d4d09e14c3b95678",
       "file_page_1_based": 5,
       "kind": "full page render",
       "displayed": true,
@@ -268,8 +248,6 @@
     },
     {
       "path": "artifacts/primary_views/page_5.txt",
-      "bytes": 3035,
-      "sha256": "ec4bd312e77f8d2806dee46547ce03627941c7ecc548d53014b7012031672808",
       "file_page_1_based": 5,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -282,8 +260,6 @@
     },
     {
       "path": "artifacts/primary_views/page_10.png",
-      "bytes": 113781,
-      "sha256": "34cf1cd4bb6e327960e93de4c12206f65f62d43cb3310d5dd325796542865400",
       "file_page_1_based": 10,
       "kind": "full page render",
       "displayed": true,
@@ -297,8 +273,6 @@
     },
     {
       "path": "artifacts/primary_views/page_10.txt",
-      "bytes": 2469,
-      "sha256": "8d9c9074e81beb057565fb10668a97fd4961bf426a92d1c706201e7313198cd6",
       "file_page_1_based": 10,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -311,8 +285,6 @@
     },
     {
       "path": "artifacts/primary_views/page_11.png",
-      "bytes": 134022,
-      "sha256": "bc0b6979a95a095d83015fe1bd6279f74ef68b4c438a3161b4d8c84f77bf6e79",
       "file_page_1_based": 11,
       "kind": "full page render",
       "displayed": true,
@@ -326,8 +298,6 @@
     },
     {
       "path": "artifacts/primary_views/page_11.txt",
-      "bytes": 3196,
-      "sha256": "a626d8c2ad2c2638d4bbf72830f9b9065bdc8c5be9875c33c584e5c44f17fab5",
       "file_page_1_based": 11,
       "kind": "full selected-page text aid",
       "displayed": true,
@@ -340,8 +310,6 @@
     },
     {
       "path": "artifacts/primary_views/page_5_measure_class_detail.png",
-      "bytes": 219332,
-      "sha256": "e9a750f97a39d3cb496187052267c6e56ee606a91dc19eaa956d4619d99ed54e",
       "file_page_1_based": 5,
       "kind": "own renderer crop of permitted page",
       "displayed": true,
@@ -1029,7 +997,7 @@
     "pages": 12,
     "argv": [
       "pdfinfo",
-      "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf"
+      "../../../../rudolph_1990_x2_x3_invariant_measures.pdf"
     ],
     "exit_code": 0,
     "output_selection": "Only the Pages: field was displayed or retained; all other metadata output was processed opaquely."
@@ -1136,10 +1104,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_1"
       ],
-      "command": "pdftoppm -f 1 -l 1 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1",
+      "command": "pdftoppm -f 1 -l 1 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1",
       "exit_code": 0,
       "page": 1
     },
@@ -1152,10 +1120,10 @@
         "-l",
         "1",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_1.txt"
       ],
-      "command": "pdftotext -f 1 -l 1 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1.txt",
+      "command": "pdftotext -f 1 -l 1 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_1.txt",
       "exit_code": 0,
       "page": 1
     },
@@ -1171,10 +1139,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_2"
       ],
-      "command": "pdftoppm -f 2 -l 2 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2",
+      "command": "pdftoppm -f 2 -l 2 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2",
       "exit_code": 0,
       "page": 2
     },
@@ -1187,10 +1155,10 @@
         "-l",
         "2",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_2.txt"
       ],
-      "command": "pdftotext -f 2 -l 2 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2.txt",
+      "command": "pdftotext -f 2 -l 2 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_2.txt",
       "exit_code": 0,
       "page": 2
     },
@@ -1206,10 +1174,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_3"
       ],
-      "command": "pdftoppm -f 3 -l 3 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3",
+      "command": "pdftoppm -f 3 -l 3 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3",
       "exit_code": 0,
       "page": 3
     },
@@ -1222,10 +1190,10 @@
         "-l",
         "3",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_3.txt"
       ],
-      "command": "pdftotext -f 3 -l 3 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3.txt",
+      "command": "pdftotext -f 3 -l 3 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_3.txt",
       "exit_code": 0,
       "page": 3
     },
@@ -1241,10 +1209,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_4"
       ],
-      "command": "pdftoppm -f 4 -l 4 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4",
+      "command": "pdftoppm -f 4 -l 4 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4",
       "exit_code": 0,
       "page": 4
     },
@@ -1257,10 +1225,10 @@
         "-l",
         "4",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_4.txt"
       ],
-      "command": "pdftotext -f 4 -l 4 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4.txt",
+      "command": "pdftotext -f 4 -l 4 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_4.txt",
       "exit_code": 0,
       "page": 4
     },
@@ -1276,10 +1244,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_5"
       ],
-      "command": "pdftoppm -f 5 -l 5 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5",
+      "command": "pdftoppm -f 5 -l 5 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5",
       "exit_code": 0,
       "page": 5
     },
@@ -1292,10 +1260,10 @@
         "-l",
         "5",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_5.txt"
       ],
-      "command": "pdftotext -f 5 -l 5 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5.txt",
+      "command": "pdftotext -f 5 -l 5 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5.txt",
       "exit_code": 0,
       "page": 5
     },
@@ -1311,10 +1279,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_10"
       ],
-      "command": "pdftoppm -f 10 -l 10 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10",
+      "command": "pdftoppm -f 10 -l 10 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10",
       "exit_code": 0,
       "page": 10
     },
@@ -1327,10 +1295,10 @@
         "-l",
         "10",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_10.txt"
       ],
-      "command": "pdftotext -f 10 -l 10 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10.txt",
+      "command": "pdftotext -f 10 -l 10 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_10.txt",
       "exit_code": 0,
       "page": 10
     },
@@ -1346,10 +1314,10 @@
         "200",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_11"
       ],
-      "command": "pdftoppm -f 11 -l 11 -r 200 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11",
+      "command": "pdftoppm -f 11 -l 11 -r 200 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11",
       "exit_code": 0,
       "page": 11
     },
@@ -1362,10 +1330,10 @@
         "-l",
         "11",
         "-layout",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_11.txt"
       ],
-      "command": "pdftotext -f 11 -l 11 -layout artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11.txt",
+      "command": "pdftotext -f 11 -l 11 -layout ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_11.txt",
       "exit_code": 0,
       "page": 11
     },
@@ -1389,10 +1357,10 @@
         "650",
         "-png",
         "-singlefile",
-        "artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf",
+        "../../../../rudolph_1990_x2_x3_invariant_measures.pdf",
         "artifacts/primary_views/page_5_measure_class_detail"
       ],
-      "command": "pdftoppm -f 5 -l 5 -r 400 -x 200 -y 2150 -W 2200 -H 650 -png -singlefile artifacts/subject/collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5_measure_class_detail",
+      "command": "pdftoppm -f 5 -l 5 -r 400 -x 200 -y 2150 -W 2200 -H 650 -png -singlefile ../../../../rudolph_1990_x2_x3_invariant_measures.pdf artifacts/primary_views/page_5_measure_class_detail",
       "exit_code": 0,
       "page": 5
     }
@@ -1445,11 +1413,7 @@
   "completion_status": "All required literal comparisons completed; interpretation classifications remain limited as recorded.",
   "retention_edition": {
     "kind": "portable scientific metadata edition",
-    "original_metadata_identity": {
-      "bytes": 86767,
-      "sha256": "1e30bf62108289146c89604fb47e13b06a13669e935f2fd2c67279cae1197374"
-    },
-    "maintenance": "RETENTION.json",
+    "maintenance": "Digest and byte-count members omitted; the subject is identified by its revision and repository-relative paths, with the reviewed Markdown pages and consumer slice preserved under artifacts/subject/ and the primary read at its repository path; render commands rebased from the working copy to the held PDF.",
     "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
   }
 }

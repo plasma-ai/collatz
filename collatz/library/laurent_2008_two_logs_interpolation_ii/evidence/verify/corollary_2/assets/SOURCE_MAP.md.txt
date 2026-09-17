@@ -1,0 +1,103 @@
+# Source and input map
+
+Status: completed source-statement review; scoped PASS. Mechanical hashing, contextual reading, and assessed support are distinguished below.
+
+Frozen commit: `dbf627eff7ec6344598667c63f933f33c0348eab`; tree: `8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498`.
+
+INPUT_MANIFEST.json: 17352 bytes. All identities below were independently checked. The adjacent manifest and `frozen_inputs/EXTRACTION_IDENTITIES.json` preserve the machine-readable full/slice inventory.
+
+## Subject and primary whole-file identities
+
+| Source path | Bytes | Mode | Git blob SHA-1 | Actual reading |
+|---|---:|---|---|---|
+| `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` | 4789 | `100644` | `eb8f42dfe7a6f3f1bc570cddb17fce5a75253c63` | Full frozen Markdown file read |
+| `collatz/library/laurent_2008_two_logs_interpolation_ii/corollary_2.md` | 6939 | `100644` | `4852bddcb1c0fc8b1a6aaf5c061a4bf2f0546a92` | Full frozen Markdown file read |
+| `collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf` | 255863 | `100644` | `ce1e47b5a1e2c6570ba6b186d6cbfa60ebc31e0c` | Only original PDF pages 1–4, complete images; no other primary content displayed/read |
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 4906 | `100644` | `e98b16243413945458a8e93b7821c6530bbb4077` | Only named note/context ranges below; excluded whole-file bytes handled mechanically only |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 2888 | `100644` | `8f2f53e93aa74036dc15f22b06e06ac7a0288c46` | Only named note/context ranges below; excluded whole-file bytes handled mechanically only |
+
+## Exact excerpts: distinct notes, context, and operating policy
+
+Ranges are inclusive original line numbers at the full pin. Aggregate consumer excerpts were hashed; all their content was read through the separately displayed note/context slices. No neighboring lines were read. Separate ranges were never concatenated without labels.
+
+| Source path | Lines | Bytes | Reading and assessment role |
+|---|---|---:|---|
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 46–69 | 1457 | aggregate permitted excerpt: all content read via the separate slices below |
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 46–51 | 377 | new source-facing qualification note; all selected lines read and assessed for qualification only |
+| `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md` | 52–69 | 1080 | unchanged original consumer context; no mathematical or application verdict; all selected lines read only as context |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 31–43 | 838 | aggregate permitted excerpt: all content read via the separate slices below |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 31–35 | 355 | new source-facing qualification note; all selected lines read and assessed for qualification only |
+| `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md` | 36–43 | 483 | unchanged original consumer context; no mathematical or application verdict; all selected lines read only as context |
+| `collatz/library/_index.md` | 972–1015 | 2602 | All 44 selected lines read as operating policy; no links followed; header/navigation excluded |
+
+L116 ends mid-sentence at original line 43. No continuation was read. No consumer formula, model, comparison, scale, uniformity, beta0, primitive-part claim, crossing, residual window, or application was mathematically evaluated.
+
+## Accepted deployed operating identities
+
+No other deployed config or credential file was read.
+
+## Primary renders and displayed images
+
+Renderer: Poppler pdftoppm 26.07.0, 160 dpi. Each initial image was displayed in full with original detail, then copied unchanged into this package. The delivered render utility was separately run on the same four pages; its four PNGs matched exactly and were not separately displayed. Thus there were two renderings per permitted page, four full-page displays, and no extra page, crop, OCR, or text extraction.
+
+| Original PDF page | Printed page | Retained inspected image | Bytes | Displayed region |
+|---:|---:|---|---:|---|
+| 1 | 325 | `primary_pages/page_01.png` | 297423 | Entire page; original detail |
+| 2 | 326 | `primary_pages/page_02.png` | 240123 | Entire page; original detail |
+| 3 | 327 | `primary_pages/page_03.png` | 256249 | Entire page; original detail |
+| 4 | 328 | `primary_pages/page_04.png` | 253811 | Entire page; original detail |
+
+## Actual text read versus assessed support
+
+The complete content of all four primary page images was actually read, including the following context. Author-recorded reading coverage in the subject is not substituted for this reviewer census.
+
+| PDF / printed page | Actual text/items read | Assessed support |
+|---|---|---|
+| 1 / 325 | Full page: journal/year/issue, title, author/Marseille, dedication, introduction and its method/proof-context discussion and unselected-result overview, MSC/keywords, copyright/footer and page label. | Visible bibliographic identity and printed/PDF page mapping only. |
+| 2 / 326 | Full page: continuation paragraph referring to earlier papers; absolute height and ingredients; alpha/logarithm/Lambda/coefficient/modulus/degree setup; full Theorem 1 parameter definitions, hypotheses, displayed conditions, epsilon and Lambda-prime conclusion. | Explicit height and ingredients, nonzero complex algebraic inputs and chosen logarithms, Lambda sign/index placement, positive-integer coefficients, modulus convention and D only. |
+| 3 / 327 | Full page: introductory multiplicative-independence paragraph, Theorem 2 with all parameter definitions/hypotheses/inequalities/constants, following remark, and asymptotic discussion continuing onto page 4. | Printed page/header mapping only. No Theorem 2 or proof-derived support used. |
+| 4 / 328 | Full page: continuation of asymptotic discussion, introductory comparison paragraph, b-prime/A_i setup, coefficient domain, complete Table 1 including context-only C1 row, full Corollaries 1 and 2, following comparison/applicability remarks, concluding Theorem 1 remark and acknowledgements. | Explicit b-prime/A_i definitions; original discrete m headings and C2 row; Corollary 1 hypothesis only; every literal Corollary 2 clause and linkage; locators and bounded source-negative/closure claims only. |
+
+No primary contextual text was used to extend the assessment to Theorem 1 or 2, Corollary 1's conclusion, C1 as another result, source proofs, numerical construction, asymptotic/improvement claims, or applications. Those contextual claims remain unverified here. No assessed clause was illegible or left unresolved. Standard mathematical vocabulary is retained as printed; no proof-derived definition supplies closure.
+
+## Clause-to-source map
+
+Here D means the source digest and E means corollary_2.md, both at the full frozen pin. These are exact frozen original line spans, not excerpts from later revisions.
+
+| Subject locus | Primary location | Comparison and scope |
+|---|---|---|
+| D 34–35; E 16–21 | PDF 1 / 325 title/header; PDF 2 / 326 and PDF 4 / 328 labels and statement locations | Visible author/title/journal/issue/year and selected-page locations match. DOI, ending page, total page count, and external provenance are not established. |
+| E 32–41 | PDF 2 / 326, height formula and immediately surrounding sentences before Theorem 1 | Degree d, leading coefficient a over Z, complex conjugates, sum indices, absolute values, and 1/d all match. |
+| E 43–57 | PDF 2 / 326, paragraphs and displays immediately after height and before Theorem 1 | Nonzero complex algebraic inputs; any logarithm determinations; Lambda ordering; positive integer coefficients; modulus convention; degree ratio all match. |
+| E 59–70 | PDF 4 / 328, first two displays and A-domain sentence above Table 1 | Cross-indexed b-prime, A_i real >1, both i values, and each scale entry match. |
+| E 72–78 | PDF 4 / 328, coefficient-domain paragraph and Corollary 1 opening, then Corollary 2 linkage | Original discrete m domain and explicitly inherited multiplicative independence match. Corollary 1 conclusion excluded. |
+| E 82–100 | PDF 4 / 328, complete Corollary 2; general log setup on PDF 2 / 326 | Fourfold real positivity, non-strict sign, C2 D^4, square, all maximum entries, factors, and each table pair match. Branch/base/separate-Lambda qualifications are bounded as discussed in REPORT.md. |
+| E 102–117 | PDF 4 / 328, Table 1 heading, original m headings and C2 row, coefficient paragraph, Corollary 2 final line | All eleven C2 values and their one-decimal precision match. No construction, interpolation, optimality or extra precision assessed. |
+| D 58–62; E 125–135 | PDF 1–4 labels; explicit setup on PDF 2 / 326 and PDF 4 / 328 | Selected page/index mapping and required explicit symbol/condition closure match. Historical author reading activity is not verified. |
+| D 68–78; E 142–151; L80 46–51 | General statement on PDF 4 / 328 and allowed L80 note/context | Accurate general-statement pointer and separation from unchecked specialization, scales, logarithm comparisons, uniformity, beta0, primitive-part and proof-path consumer assertions. Qualification only. |
+| D 80–84; E 153–157; L116 31–35 | General statement on PDF 4 / 328 and allowed L116 note/context | Genre comparison explicitly does not identify the consumer model as literal Laurent or verify application/crossing/residual-window claims. Qualification only. |
+| D 86–89 | Subject text only; no Yamada primary is allowed | Explicitly unchecked contextual remark; no Yamada truth/application/source match assessed. |
+
+The Table 1 literal column-by-column comparison and the strongest failed attacks are retained in REPORT.md. Page 325's generic discussion of a non-vanishing quantity was read; it is distinguished from the absence of a separately stated Lambda != 0 hypothesis in the formal inspected setup/Corollaries 1–2. No nonvanishing consequence was proved.
+
+## Unassessed metadata and historical assertions
+
+The primary full-byte identity was checked. The 24-page extent, ending page 348, DOI, publisher-supplied acquisition claim, external article/download labels, license terms, and redistribution status were not established from the selected packet. No page-count inspection or publisher visit was made. The visible copyright footer is not an external license warrant. Read-status statements in D 54–64 and E 24–28, 123–138 record the author's comparison; historical reading activity and claims of absent later consultation cannot be reconstructed from these pages.
+
+## Reconstructing the examined bytes
+
+The permitted packet is retained under `frozen_inputs/`. Full files use `git/SOURCE_PATH`; excerpt-only files use `excerpts/SOURCE_PATH.lines-FIRST-LAST.md`. Whole excerpt-only files were never written. The immutable INPUT_MANIFEST.json and generated EXTRACTION_IDENTITIES.json give original paths, commit, whole-file mode/blob/byte/SHA-256, inclusive ranges, labels, and actual extracted-byte hashes.
+
+```sh
+python3 reconstruct_inputs.py --repo /path/to/clone --output /new/packet
+python3 render_primary.py --pdf /new/packet/git/collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf --output /new/page_images
+```
+
+The clone must contain the full subject commit. No historical author context is needed. The extraction utility verifies every identity before writing and uses byte splitlines(keepends=True), retaining original newline bytes and labels. Its rerun matched all 12 input records and 16 output files/slices. An altered manifest was rejected before creating an output directory. The render utility reproduced all four displayed PNGs exactly with the recorded renderer; alternate renderer versions may change PNG hashes without changing the primary identity. These are mechanical checks, not mathematical evidence legs.
+
+## Other actual reads, exclusions, and owned artifacts
+
+Both manifests were read in full. Required native help read: radio subs, node time remaining, node cost remaining, node finish, node stop. Own-node subscription and resource outputs were read. No activity/inbox/feed/process listing was read. Own frontier, identity and coverage JSON, reconstructed allowed copies, utility code, report and source map are this reviewer's artifacts, not author evidence. The rendering tool availability/version was checked locally. No mathematical evidence code, Lean file, dependency ledger, other worktree, private author/root material, previous report, other job, or external source was read. Optional approach_vetting and Lean operating pages were not needed/read.
+
+No excluded-content exposure is known. ACTUAL_SOURCE_COVERAGE.json is the machine-readable reading census. The final handoff.ready.json lists every frozen delivery file, size and SHA-256, and records writer closure and private residual files. It is an operational delivery record, not an additional source or mathematical warrant.
+

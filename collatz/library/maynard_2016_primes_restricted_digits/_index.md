@@ -30,7 +30,9 @@ modulus hypotheses, and the immediate definitions in the held v2.
 The held PDF identifies James Maynard, *Primes with restricted digits*,
 arXiv:1604.01041v2 [math.NT], dated 28 October 2019 in its first-page margin.
 The folder's 2016 identifier does not date this held revision. The earlier
-holding record reports 70 PDF pages. The held-file SHA-256 is
+holding record reports 70 PDF pages. Held as
+[maynard_2016_primes_restricted_digits.pdf](maynard_2016_primes_restricted_digits.pdf):
+693,499 bytes, SHA-256
 `d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a`.
 The earlier record also reports preservation of its original filename and bytes.
 That history, the total page count, publication and provenance metadata, and

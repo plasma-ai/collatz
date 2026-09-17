@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-11T12:30:22Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/alessandri_berthe_1998_three_distance_theorems
@@ -15,7 +15,7 @@ updated: 2026-09-11T12:30:22Z
 
 [[library/alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf|alessandri_berthe_1998_three_distance_theorems.pdf]]: ...
 
-[[library/alessandri_berthe_1998_three_distance_theorems/evidence/_index|evidence/]]: Preserved source-facing examination records and their exact custody inputs.
+[[library/alessandri_berthe_1998_three_distance_theorems/evidence/_index|evidence/]]: Preserved source-facing examination records and their exact examined inputs.
 
 [[library/alessandri_berthe_1998_three_distance_theorems/theorem_10|theorem_10]]: Theorem 10: eventual factor complexity of irrational-rotation codings,
 including boundary-return counts, the connectedness threshold, and the
@@ -76,8 +76,9 @@ with journal pages 103–132. Locations below refer to the author copy, not to a
 assumed journal-page offset. The existing author-copy URL is a provenance
 reference; the held bytes are the source used here.
 
-Held PDF identity: 245863 bytes, Git blob
-`128a3c169da50a7f5881213956d0dad5cec70b3e`, SHA-256
+Held as
+[alessandri_berthe_1998_three_distance_theorems.pdf](alessandri_berthe_1998_three_distance_theorems.pdf):
+245,863 bytes, SHA-256
 `f0ad88b5383e065d475cacab0581a591610c9a18d3b8dd85cf2e9b02cb59ff14`.
 
 | Printed author page | File page (one-based) | PDF index (zero-based) | Inspected region and scope |

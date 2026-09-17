@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T06:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/g2_divergence/div/anchor_coordinate_boundedness_equivalence_l647/leads/w_tm_witness_kill
@@ -26,8 +26,7 @@ exact AB/BA macro carries (287/251 at common totals (D,N) = (5,7)),
 through 2^1024, 256 prefix A1/Phi identities, the formal Thue-Morse
 functional equation through coefficient 511, and the Bugeaud-Yao
 import's numerical hypotheses at (p,w,r,s) = (2,7,1,243); the
-preserved primary-source audit and the paper's digest receipt ride
-as recorded assets.
+preserved primary-source audit rides as a recorded asset.
 
 ***
 
@@ -70,8 +69,8 @@ functional equation through coefficient 511.  The composed battery runs
 from the evidence folder and exits 0; it verifies the import's
 numerical hypotheses and the preserved audit's scope line, and consumes
 the published theorem through the preserved primary-source audit
-(`evidence/assets/AUDIT.md`, with the paper's digest receipt beside
-it) — the theorem is imported, never machine-reproved.
+(`evidence/assets/AUDIT.md`) — the theorem is imported, never
+machine-reproved.
 
 **Scope honesty, part of this entry.**  ONE countable word.  No family
 uniformity is claimed or suggested: the kill decides a single point of
@@ -123,12 +122,11 @@ verification).
 3. **Repaired at review — the source package.**  The evidence
    package's preservation claims were false as filed: the audit
    document listed working files (scripts, transcripts, the PDF
-   itself) that were not committed, the digest receipt named a
+   itself) that were not committed, the source receipt named a
    machine-local path no longer present (a self-containment
    violation), and the evidence entry only regex-matched the receipt
    text.  Repairs in place: the author manuscript is shelved at
-   [[library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the held Bugeaud–Yao card]]
-   (digest byte-equal to the receipt), the receipt names the shelf
-   holding by corpus path, the evidence entry hashes the shelf bytes,
-   and the audit document's artifact list now states exactly what is
-   and is not preserved.
+   [[library/bugeaud_yao_2017_padic_irrationality_exponents/_index|the held Bugeaud–Yao card]],
+   the evidence entry checks that shelf holding by corpus path, and
+   the audit document's artifact list now states exactly what is and
+   is not preserved.

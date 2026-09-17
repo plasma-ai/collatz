@@ -6,12 +6,12 @@ desc: |
   smokes, the 223-rule compact typed system with the binary quota
   tape, the static controller audit, the encoding-lemma /
   bridge-scope / malformed-factoring notes, the integer-exact
-  quota-gap certificate, and the fresh stage-(a) rerun wrapper
-  with the source hash. Verdict JSONs beside each leg.
+  quota-gap certificate, and the fresh stage-(a) rerun wrapper.
+  Verdict JSONs beside each leg.
 tags: []
 sources: []
 created: 2026-07-31T11:31:03Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b
@@ -87,8 +87,6 @@ criteria.
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/schema_smoke.py|schema_smoke.py]]: ...
 
-[[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/source_sha256.txt|source_sha256.txt]]: ...
-
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/static_rule_audit.json|static_rule_audit.json]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence/stage_b/static_rule_audit.py|static_rule_audit.py]]: ...
@@ -104,3 +102,8 @@ criteria.
 Every leg pairs a pre-registered FORMULATION with a verdict JSON;
 the two large generated rule families regenerate from the smoke
 scripts, and the compact 223-rule family is the committed artifact.
+Each committed rule JSON carries `count` and `sha256` for its own
+`rules` array in canonical form -- the digest of the computed rule
+set, which `verify_lots/independent_lot1.py` recomputes -- and
+`fresh_stage_a_result.json` carries `transition_jsonl_sha256`, the
+digest of the transition rows that run regenerates.

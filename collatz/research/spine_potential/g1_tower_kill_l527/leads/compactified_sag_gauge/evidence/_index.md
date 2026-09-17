@@ -25,7 +25,9 @@ top-ranked candidates on their actual positive orbits.
 `assets/bounded512.json` retains the finite family through depth 512: 87,722
 pairs, threshold counts 9,719 / 0 / 0 / 0 at 1/2, 3/4, 7/8 and 15/16,
 the dyadic maxima, candidate anchors and eight actual-orbit checks. This is
-finite mathematical data, not a certificate of a fresh execution.
+finite mathematical data, not a certificate of a fresh execution. The `m_sha`,
+`m_prime_sha` and `x0_sha` fields are SHA-256 digests of the decimal strings
+of the computed integers m, m' and x0, not pins of any file.
 
 From this evidence directory, reproduce the data into ignored output:
 

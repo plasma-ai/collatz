@@ -8,7 +8,6 @@ This format is separate from symbolic_prefix_certificates/1 and /2.
 
 import argparse
 import copy
-import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -46,7 +45,6 @@ def constants():
     spec.loader.exec_module(module)
     raw = module.constants()
     c = {k: int(raw[v]) for k, v in [('K', 'K'), ('A', 'A'), ('F', 'floor_T_prime'), ('L400', 'T_lo_2e400'), ('T220', 'T_lo_2e220')]}
-    c['derivation_sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
     require(c['K'] - 172 >= 3000 and 2**271 < 3**171, 'legal-depth guards fail')
     require(3**33 < 2**53 < 3**34 and 2**20 * 3**33 < c['F'], 'uniform DIP bound fails')
     require(cutoff(c,31) == 11235040752160831571958 > c['F']+(1 << 55), 'h55 initial-ones bound fails')

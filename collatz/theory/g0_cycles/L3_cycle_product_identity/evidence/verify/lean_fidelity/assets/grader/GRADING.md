@@ -1,5 +1,10 @@
 # Grading of the L3 whole-statement fidelity examination report
 
+> Portable filing edition. The grading and verdict below are the grader's;
+> the grade applies to the examiner's sealed original report. An integrator
+> edited two eligibility-table cells and added this notice; RETENTION.json
+> lists every edition change.
+
 **Verdict form: acceptance.** Every claim of the frozen report that bears on its
 verdict passes against the frozen subject, the keeper reruns, and the formal
 surface. No claim is void. No correction is required. Coverage is whole for the
@@ -34,9 +39,9 @@ promotes nothing.
 
 | Disclosure | Finding | Witness |
 | --- | --- | --- |
-| Reviewer is the Codex session `main.l3_fidelity_examiner`, separate from the registration author session (commit `88b4d390`, phase `L3_registration_author_2541`) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
+| Reviewer is the independent Codex examiner session, separate from the registration author session (commit `88b4d390`) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
 | Blind and sealed configuration, disabled sync and agents, zero ceilings, empty subscription table | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, radio table); the commission grades independence as disclosed |
-| Read set: 31 distinct external files, 19 operating/environment/provenance and 12 generic Mathlib sources; no excluded exposure | pass | Examiner `ACTUAL_READS.json` has exactly 31 entries, all under the examiner worktree; 12 under `lean/.lake/packages/mathlib/`, none in another package; the 12 operating/environment files present in my worktree have identical SHA-256 at the pin; `SUBJECT_PROVENANCE.json` copy hash `ed94cb0e…` equals the committed file's hash |
+| Read set: 31 distinct external files, 19 operating/environment/provenance and 12 generic Mathlib sources; no excluded exposure | pass | Examiner `ACTUAL_READS.json` has exactly 31 entries, all under the examiner worktree; 12 under `lean/.lake/packages/mathlib/`, none in another package; the 12 operating/environment files present in my worktree equal the files at the pin; the `SUBJECT_PROVENANCE.json` copy equals the committed file |
 | Operating pages compared to the pin before reading; full `wiki/lean_authoring.md` displayed with truncation, fidelity section fully read | pass; disclosed over-read of an allowed operating page, not contamination | Examiner `ACTUAL_READS.json` `matches_pin: true` on nine pages; the page is in the commission's allowed list |
 | Nine package pins match the commission | pass | `git -C lean/.lake/packages/<pkg> rev-parse HEAD` for all nine equals the commission |
 | Six subject files extracted with the commissioned `git archive`, hashes matched | pass | Subject table in REPORT.md equals my extraction hashes byte for byte |

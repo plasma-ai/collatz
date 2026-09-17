@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L560 row reviewed by the fresh-context whole-row verification whose legs and graded report sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program, and the author program leg 5 replays is the archive in frozen_author_rerun/. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "1daf126307b33f8a11b2d1582d6b5690043c82c0",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L560_affine_collapse_repair/_index.md",
+      "git_blob": "112943aad67afe7ed0332bc322331ece2463342d"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L560_affine_collapse_repair/_proof.md",
+      "git_blob": "6ff9cb4bd69357d586d202be15825f454e6ca7dd"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/_index.md",
+      "git_blob": "d27c27dd0cda86abc23eff48f9f613dfa416b874"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d4_d5/L560_affine_collapse_repair/evidence/main.py",
+      "git_blob": "95235ef0d411fdd113bf586c509cde88f7d52d80"
+    }
+  ]
+}

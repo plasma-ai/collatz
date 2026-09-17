@@ -30,7 +30,9 @@ strip `arXiv:1407.7000v2 [math.LO] 8 Oct 2015` and the separate footer
 `Date: October 15, 2018.` The footer says that a version of the paper will
 appear in the *Notre Dame Journal of Formal Logic*. The journal publication
 cited below is a separate, unexamined edition; identical text or pagination is
-not asserted. The held file has 17 file pages, 156617 bytes, and SHA256
+not asserted. The held file has 17 file pages. Held as
+[hieronymi_terry_2014_ostrowski_addition_automata.pdf](hieronymi_terry_2014_ostrowski_addition_automata.pdf):
+156,617 bytes, SHA-256
 `443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb`.
 
 ## Digest and reading status

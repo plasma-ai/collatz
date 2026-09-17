@@ -40,17 +40,19 @@ Marston Morse and Gustav A. Hedlund" above § 1.
 Inspected copy: the 52 article pages (printed pages 815–866) of the
 Internet Archive's microfilm digitization of the issue, item
 [sim_american-journal-of-mathematics_1938-10_60_4](https://archive.org/details/sim_american-journal-of-mathematics_1938-10_60_4)
-("American Journal of Mathematics 1938-10: Vol 60 Iss 4"; the issue
-file `sim_american-journal-of-mathematics_1938-10_60_4.pdf` has 187
-pages, 33,836,163 bytes, SHA-256
-`3ea0c0d775c4d4ed9bbd3e02add7217186d4396d47bca4be81a3d71b1e31aa9d`,
-and the article is its PDF pages 43–94). Those page objects were copied
-unchanged into a separate file, held here as
-[morse_hedlund_1938_symbolic_dynamics.pdf](morse_hedlund_1938_symbolic_dynamics.pdf)
-(52 pages, 9,485,897 bytes, SHA-256
-`cbfe72bf3297ec5ff75b3e1a9c05866eaadf9cc1d7c433ecca730efb967bc02c`).
-The scan's OCR text layer garbles formulas; the statements below were
-read on the page images. The pages read carry no printed usage notice.
+("American Journal of Mathematics 1938-10: Vol 60 Iss 4"; the article is
+PDF pages 43–94 of the 187-page issue file). Those page objects were copied
+unchanged into a separate file of 52 pages. Held as
+[morse_hedlund_1938_symbolic_dynamics.pdf](morse_hedlund_1938_symbolic_dynamics.pdf):
+9,485,897 bytes, SHA-256
+`cbfe72bf3297ec5ff75b3e1a9c05866eaadf9cc1d7c433ecca730efb967bc02c`. The
+issue file it was cut from is not held:
+`sim_american-journal-of-mathematics_1938-10_60_4.pdf`, 33,836,163 bytes,
+SHA-256
+`3ea0c0d775c4d4ed9bbd3e02add7217186d4396d47bca4be81a3d71b1e31aa9d`, the
+only identity of the edition read. The scan's OCR text layer garbles formulas;
+the statements below were read on the page images. The pages read carry no
+printed usage notice.
 
 This card exists because the sequel
 [[library/morse_hedlund_1940_sturmian_trajectories/_index|Morse–Hedlund (1940)]]

@@ -33,11 +33,10 @@ statement walk is the companion record
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/l326_global_cap_correspondence|l326_global_cap_correspondence]],
 beside this note.
 
-Module digests at filing for the three core modules, as the staging record
-carried them (they match the tracked bytes):
+The three core modules, as landed at commit
+`ebbfe5d072533abac3dc31edf687541dbdc5a3d8`:
 
 - `Content.lean`
-  `2e4066ea5e51f18dedec664835b78e84f205cb7f04bb431ca98f00f34b1292e0`
   — the PI core: tail-window definitions `w, O, A, T_W, ν, S, Ψ`, the
   odd-point coordinates `dt_p, x_p, P_p, R_p`, the inline L325(c)
   factorization and the exact `R_p = A(dt_p)` bridge, distinctness from
@@ -47,7 +46,6 @@ carried them (they match the tracked bytes):
   conclusions under the single divergence hypothesis `L581RatioEscape`.
 
 - `Clause326iii.lean`
-  `49b8af97c01d9e14258c42eb3fc78c3cc6be67c0e0365b193da657fe4856a540`
   — renders the **filed L326(iii) clause** and proves it implies
   `L581RatioEscape` (`Collatz.l581_ratioEscape_of_clause326iii`), hence
   the PI core conditional on the cited clause itself
@@ -55,7 +53,6 @@ carried them (they match the tracked bytes):
   the correspondence chain that was prose.
 
 - `GlobalCap.lean`
-  `4fa35187b233f9b773c951088c4be925bd7b2ccda0dd1c320868e02fc1ba7abe`
   — pushes the exposed hypothesis from L326's *corollary* (iii) to
   L326's **primary** statement, the global cap, by proving the two
   intermediate facts outright: the mod-3 lemma (L325(b)) for the tail's

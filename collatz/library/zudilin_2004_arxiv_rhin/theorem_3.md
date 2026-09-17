@@ -49,21 +49,18 @@ in Q log 2 + Q log 3 satisfies the inequality mu(gamma) < 8.616.
 
 **Read status: claims checked; proof not read.** The display and the
 theorem were read on the page images of v1 page 13 and v2 pages 13-14 of
-the held arXiv copies (SHA-256 `10649942...` and `48f58b01...`,
-identified on the source digest); the two versions print the same
-polynomial, and v2 adds "any nonzero". The essay gives no proof and
+the held arXiv copies (identified on the source digest); the two versions print
+the same polynomial, and v2 adds "any nonzero". The essay gives no proof and
 attributes the construction and the theorem to Rhin's
-[[library/rhin_1987_pade_effective_measures/_index|1987 Séminaire paper]]
-([Rh2] = [16]) with the justification in
-[[library/wu_2003_linear_independence_logs/_index|Wu (2003)]]
-([Wu] = [20]); the primary statement the corpus consumes from Rhin is the
-effective inequality (7) on the
-[[library/rhin_1987_pade_effective_measures/proposition|Rhin card's
-Proposition page]], with its asymptotic companion (8) at exponent 7.616.
-Theorem 3 bounds an irrationality exponent, a statement that admits
-finitely many exceptional approximations by definition; its number 8.616
-exceeds that 7.616 by one, an arithmetic remark of this card, not a
-printed equivalence.
+[[library/rhin_1987_pade_effective_measures/_index|1987 Séminaire paper]] ([Rh2]
+= [16]) with the justification in
+[[library/wu_2003_linear_independence_logs/_index|Wu (2003)]] ([Wu] = [20]); the
+primary statement the corpus consumes from Rhin is the effective inequality (7)
+on the [[library/rhin_1987_pade_effective_measures/proposition|Rhin card's
+Proposition page]], with its asymptotic companion (8) at exponent 7.616. Theorem
+3 bounds an irrationality exponent, a statement that admits finitely many
+exceptional approximations by definition; its number 8.616 exceeds that 7.616 by
+one, an arithmetic remark of this card, not a printed equivalence.
 
 [[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
 source ledger]] consumes only the printed data: the six exponents, which

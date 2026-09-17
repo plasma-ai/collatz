@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L198 row reviewed by the fresh-context whole-row verification whose legs and graded report sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program, and the author program leg 5 replays is the archive in frozen_author_rerun/. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "9c3fef71fe7d43a7af769ad3548a15c6e2575d9d",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index.md",
+      "git_blob": "3c472356fa8d103d7bdf28f56424c8969a3986f1"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L198_coupled_perk_sweep/_proof.md",
+      "git_blob": "4d71ae7485517d7de5f8908fa7debbe81eff72b5"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/_index.md",
+      "git_blob": "0a3ed51ea5b9c670d2f709765d947ca7f2c0effa"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/main.py",
+      "git_blob": "1931bceec629153b4925ff421cb2f144fb06701e"
+    }
+  ]
+}

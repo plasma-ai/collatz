@@ -29,4 +29,4 @@ For integer-cycle research, the useful boundary is between constructing a ration
 
 The exact [primary PDF](https://matwbn.icm.edu.pl/ksiazki/aa/aa56/aa5614.pdf) remains externally linked. No redistribution grant was verified, so no full text is bundled.
 
-Source pin: SHA-256 `7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005` for the inspected PDF edition (full text not bundled).
+Inspected edition (not bundled): SHA-256 `7dc39db8d59c141b19eebfbd76e48c4e7d3906f97d0c7187739d2a7561399005`, the only identity of the edition read.

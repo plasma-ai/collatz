@@ -40,9 +40,11 @@ query returned nothing usable.
 
 The inspected copy is the CWI repository scan reached from the
 [record](https://ir.cwi.nl/pub/13190) through its PDF link
-(`https://ir.cwi.nl/pub/13190/13190D.pdf`): 14,251,605 bytes, SHA-256
-`581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c`, 216
-PDF pages. The scan is not complete: seven pages of front matter are
+(`https://ir.cwi.nl/pub/13190/13190D.pdf`). Held as
+[de_weger_1989_algorithms_diophantine_equations.pdf](de_weger_1989_algorithms_diophantine_equations.pdf):
+14,251,605 bytes, SHA-256
+`581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c`. It has
+216 PDF pages. The scan is not complete: seven pages of front matter are
 followed by printed pages 1–103 (PDF pages 8–110), 106–203 (PDF pages
 111–208) and 205–212 (PDF pages 209–216). Printed pages 104–105, the
 start of Section 5.3 with the end of Theorem 5.1's proof and the
@@ -52,14 +54,10 @@ falls between the end of Chapter 8 (page 203) and the References (page
 page 31, printed pages 31–32 are PDF pages 38–39 and printed page 102
 is PDF page 109. Its text layer is a February 2022 Acrobat OCR pass over
 the 2012 scan that garbles the displays, so the statements below were
-read on the page images. The same bytes are the frozen copy that
-[[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] pins as
-`de_weger_1989_cwi_tract_65.pdf` in its evidence manifest. The file is
-bundled as
-[the inspected CWI scan](de_weger_1989_algorithms_diophantine_equations.pdf).
-The imprint page prints "Copyright © 1989,
-Stichting Mathematisch Centrum, Amsterdam. Printed in the Netherlands";
-no license is inferred from it.
+read on the page images. The same copy is the source
+[[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] reads for its
+import row. The imprint page prints "Copyright © 1989, Stichting Mathematisch
+Centrum, Amsterdam. Printed in the Netherlands"; no license is inferred from it.
 
 ## Digest and reading status
 
@@ -102,8 +100,8 @@ transcribes Lemma 2.6 as its section B, the Yu-lineage 2-adic source
 statement (B.1)–(B.2), specializes it to p = 2 over Q as the cap (B.3),
 and consumes it as published at tier 0, single-source]]; its
 [[theory/g1_tower/L591_linear_forms_import_row/evidence/_index|evidence]]
-checks the SHA-256 pin of this copy, not the theorem. The research copy
-of that row,
+checks the row's specializations and interval arithmetic and reads neither
+this copy nor the theorem. The research copy of that row,
 [[research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|the
 linear_forms_import_row route]], carries the same section, and
 [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|the

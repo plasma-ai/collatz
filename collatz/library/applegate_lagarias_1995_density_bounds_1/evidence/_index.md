@@ -15,4 +15,4 @@ updated: 2026-09-11T11:20:34Z
 
 ***
 
-This directory holds source-review records and their exact custody assets.
+This directory holds source-review records and their exact examined inputs.

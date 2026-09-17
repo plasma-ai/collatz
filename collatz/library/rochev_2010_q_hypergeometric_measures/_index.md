@@ -35,13 +35,13 @@ submitted 28 June 2010, 8 pages, the only version; the arXiv record
 carries no journal reference, and no DOI beyond the arXiv-issued one is
 asserted. The footnote on page 1 records support by RFBR grant
 09-01-00371a. Inspected copy: the arXiv PDF
-(`https://arxiv.org/pdf/1006.5413`, 131,037 bytes, SHA-256
-`1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843`,
-stamp "arXiv:1006.5413v1 [math.NT] 28 Jun 2010"); page numbers below
-refer to it. The file is bundled as
-[the inspected arXiv PDF](rochev_2010_q_hypergeometric_measures.pdf);
-no redistribution
-license is verified, and the copy carries no printed usage notice.
+(`https://arxiv.org/pdf/1006.5413`, stamp "arXiv:1006.5413v1 [math.NT]
+28 Jun 2010"); page numbers below refer to it. Held as
+[rochev_2010_q_hypergeometric_measures.pdf](rochev_2010_q_hypergeometric_measures.pdf):
+131,037 bytes, SHA-256
+`1c2a5d61628cb8cd6777148392ce38a199d0d4f2a10df0e162d8ea72c1c5a843`. No
+redistribution license is verified, and the copy carries no printed usage
+notice.
 
 **Not the arXiv version of the Izvestiya paper.** This note and
 I. P. Rochev, *On linear independence of values of certain q-series*,

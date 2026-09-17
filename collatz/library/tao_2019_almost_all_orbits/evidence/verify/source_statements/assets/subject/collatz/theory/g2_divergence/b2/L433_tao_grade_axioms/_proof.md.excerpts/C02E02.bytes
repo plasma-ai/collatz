@@ -1,0 +1,9 @@
+- L1's algebra consumes only Ax4; L2 only Ax2; L3 only Ax1; L5 only
+  Ax4 and the unit clause. Ax5 is consumed by no derived lemma on
+  this page -- it exists to feed the restart step of the Tao
+  mechanism (see the consumption-map claim), and its m = 0 case is
+  Ax3.
+- The exactness of Ax4 is what makes (S) an identity rather than an
+  approximation: any additive slack in the phase equation would
+  accumulate through the fold and destroy the last-m-blocks
+  stabilization that defines the offset functionals.

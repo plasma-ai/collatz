@@ -62,7 +62,7 @@ adopted at `evidence/verify/report.md`, with its independent harness at
 The isolation record names all four required facts: no merge and no project
 modification in the verifier worktree; invariant merge-base
 `c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42`; resolving frozen pin; and
-fresh `git archive` extraction with SHA-256 inventory.  The verifier consumed no
+fresh `git archive` extraction of that pin.  The verifier consumed no
 author communications and did not delegate the audit.
 
 Candidate verdicts adopted from those bytes:

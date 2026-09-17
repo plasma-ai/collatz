@@ -1,0 +1,262 @@
+# Applegate–Lagarias I Theorem 1.2: focused source-statement fidelity
+
+**Decision: PASS, within the commissioned source-facing scope.** The two frozen
+source pages and consumer lines 41–51 faithfully represent the literal Theorem
+1.2/(1.8), using explicit definitions (1.1)–(1.2) and correctly identified
+notation expansions. The attempted refutation of that attribution found no
+omitted printed hypothesis, changed quantifier/domain, count or map drift,
+incorrect inequality/exponent/cutoff, mistaken selected-page locator, or missing
+necessary explicit definition.
+
+This decision awards no proof, application, effectivity, constant-recovery,
+inherited-claim or tier verdict. Consumer lines 52–60 receive no assessment.
+Historical author-reading statements, unobserved document metadata and the truth
+of contextual material are outside the decision.
+
+## Subject, reviewer and exact inputs
+
+Reviewer: the single isolated Codex session commissioned for this
+examination.
+The reviewer neither authored nor collaborated on the subject, had not built on
+it before this examination, and received no private author/collaborator context,
+suggested verdict or earlier report.
+
+Frozen commit: `f298f5c78deb1085c381fbc8b23a008d693c4555`.
+Frozen tree: `35f8f4f38e664c6eca181e064e51a59cc995758c`.
+The actual worktree HEAD, column-zero charter pin and template-record pin agreed
+with the complete commit before operating reads and at subsequent boundaries.
+The commit/tree objects were locally present. Examination used a selected-path
+Git archive extraction of these bytes, never live author source files.
+
+The full source-page subjects are:
+
+- `collatz/library/applegate_lagarias_1995_density_bounds_1/_index.md` (I);
+- `collatz/library/applegate_lagarias_1995_density_bounds_1/theorem_1_2.md` (R).
+
+The sole consumer is
+`collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`
+(C): only 41–51 assessed, 52–60 context only. I and R were read in full; their
+source-facing content was assessed only as itemized in SOURCE_MAP.md.
+
+The sole primary is
+`collatz/library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf`,
+1,344,584 bytes.
+Only one-based PDF pages 1 and 3 were independently rendered and read.
+
+The exact commissioned input manifest is retained as
+`keepers/INPUT_MANIFEST.json`: 14,446 bytes.
+`keepers/OPERATING_INPUTS.json` is 2,473 bytes.
+The latter records the accepted deployed operating identities separately from
+the mathematical subject. SOURCE_MAP.md gives every Git path, whole-file mode,
+blob and size, exact excerpt ranges, primary images, actual reading and clause
+comparisons. The exact allowed input set
+is retained under `keepers/frozen/` and `keepers/excerpts/`.
+
+## Independence, isolation and reading
+
+All 11 allowed Git input identities and ten deployed operating-file identities
+were verified before reading and rechecked on continuation. Excerpt-only whole
+files were handled as bytes in memory for identity and extraction. Only the
+named ranges were persisted; their original newlines and range labels were
+preserved. The consumer aggregate 41–60 and both partitions remain distinct.
+The aggregate was not separately displayed; its contents were read through the
+two labeled partitions. No excluded consumer line or library-index header was
+read or persisted.
+
+The verified effective configuration specifies the exact accepted command
+`codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`,
+`gpt-6-astra`, `effort: max`, no step effort override, zero child caps,
+`blind: true`, `sealed: true`, `local: true`, `sync: false`, `detached: false`
+and `backstop: false`. The own subscription table was empty after startup,
+before substantive reading, and at checked continuation boundaries. STOP was
+absent under exists-or-symlink checks; native resource checks permitted work.
+These facts support isolation but do not prove unobserved operator actions or
+provider internals. No historical pre-init/admission claim is invented here.
+
+Required operating rules, both manifests, charter, config, template record,
+three steps and four deployed skills were read. Root AGENTS was harness
+provided; its frozen Git counterpart was checked mechanically. No optional
+approach/Lean page or linked mathematical page was opened. An operating-document
+display was truncated; missing permitted material was subsequently displayed
+successfully. No excluded-content exposure occurred.
+
+The reviewer read no author worktree, private notes, plans, comparison, images,
+inbox, activity, other report, credential file or `.codex/config.toml`. No
+external source, alternate edition, erratum, message, child, subagent, detached
+worker, mathematical computation, evidence/Lean run, source repair, project
+commit, merge, synchronization or repository gate was used.
+
+The primary was inspected before reading I, R or C, and independent primary
+observations were saved first. The four coverage categories are:
+
+1. **Rendered:** only PDF pages 1 and 3, separately selected with `-f 1 -l 1`
+   and `-f 3 -l 3`, using Poppler `pdftoppm` 26.07.0, PNG at 170 dpi.
+   The mechanical helper later repeated those same two renders;
+   both PNGs were byte-identical and the duplicate files were not displayed.
+2. **Displayed:** both complete 1190 × 1700 images at original detail, pixel
+   region `[0,0,1190,1700)` for each. No crops or other images were displayed.
+3. **Actually read:** every visible text block on both pages, including the
+   abstract and all neighboring introductory, conjectural, tree/count/weight,
+   comparison and threshold prose and displays. SOURCE_MAP.md inventories these
+   contextual items. No OCR/text-extraction aid was used.
+4. **Assessed:** only the literal theorem/display, necessary explicit definitions,
+   their conventions, selected-page identity/locators and commissioned bounded
+   source-facing attribution. Contextual reading supplies no proof or application
+   support. Page 2 and all other pages were neither rendered nor read.
+
+## Independent restatement and definition closure
+
+On PDF page 1, printed p. 411, the sentence before (1.1) explicitly defines
+\(T:\mathbb Z\to\mathbb Z\). Its odd branch is \((3x+1)/2\) for
+\(x\equiv1\pmod2\); its even branch is \(x/2\) for
+\(x\equiv0\pmod2\). The sentence before (1.2) explicitly permits any
+\(a\in\mathbb Z\). Display (1.2) defines
+
+\[
+\pi_a(x)=\#\{n:|n|\le x\text{ and some }T^{(k)}(n)=a,\ k\ge0\}.
+\]
+
+The printed set does not repeat `n in Z` or an existential-quantifier symbol.
+The declared integer map and the word “some” supply those meanings. R39–40
+explicitly expands them as integer starting inputs and an existential
+nonnegative integer iterate. R43's \(T^{(0)}\) identity is the conventional
+zero-fold iterate, not an additional printed identity formula; (1.2) explicitly
+includes \(k=0\). R44–45 labels the display as a notation expansion. No theorem,
+proof passage, consumer or additional hypothesis is needed for these expansions.
+
+The cardinality counts distinct values of \(n\). Multiple admissible iterates
+for one starting integer do not become additional set elements. The absolute
+value cutoff permits signed starting integers, and \(x\) bounds their size,
+not iteration length or tree level. No positive-only count is substituted.
+
+On PDF page 3, printed p. 413, Theorem 1.2 and (1.8) say that for each target
+\(a\not\equiv0\pmod3\), there is a positive constant \(c_a\) such that
+
+\[
+\pi_a(x)\ge c_a x^{.65}\qquad\text{for all }x\ge|a|.
+\]
+
+The integer target domain comes from the explicit (1.2) introduction.
+Quantifier order is: every permitted integer target; an associated positive
+constant; every cutoff in the stated range. Dependence on \(a\) is permitted,
+not required to be nontrivial. A uniform constant over all targets is not
+asserted. The same chosen constant works throughout that target's cutoff range.
+
+The range includes \(x=|a|\). Neither the theorem nor the necessary definitions
+print a separate integrality restriction on \(x\); R46 reports precisely that
+absence. The usual size-cutoff interpretation allows real cutoffs; an explicit
+printed `x in R` declaration is not being claimed. No large-integer-only or
+“sufficiently large” replacement of the literal range was used.
+
+The target restriction excludes zero because zero is congruent to zero modulo
+3. This is an elementary restatement, not another printed hypothesis. No target
+positivity, oddness/evenness or cycle-membership condition appears. These are
+domain observations only: they establish no source-to-consumer counting or
+reanchoring bridge.
+
+## Adversarial comparisons and findings
+
+**Map and count substitution.** The first attack was to look for the ordinary
+odd rule \(3x+1\), a positive-only map/count, a fixed-level count, counted visits
+or pairs, or omission of zero iterates. The printed integer-map declaration,
+both branches of (1.1), and the literal set in (1.2) defeat those alternative
+readings. I/R describe signed predecessors, R reproduces both branches, and C
+refers to that same explicit extraction. “Each starting integer once” follows
+from the set's elements, without using section 2's discussion of repeated tree
+labels. Including \(k=0\) preserves the permitted identity witness \(n=a\)
+when the cutoff permits it; no cycle or application claim is inferred.
+
+**Quantifier, exponent and endpoint weakening.** The strongest attempted
+refutation was that the extraction had replaced an asymptotic claim by a bound
+including the endpoint, perhaps borrowing the exponent from the abstract. The
+literal Theorem 1.2 itself contains the positive \(c_a\), exponent `.65`, and
+“for all” range \(x\ge|a|\). Thus R52–66 and C43–49 retain the source's
+quantifier order, inequality direction and endpoint. Writing `.65` as `0.65`
+is exact decimal notation, not a rounded or changed exponent. The abstract was
+read as context and supplied none of these assessed clauses.
+
+**Invented target restrictions and hidden integer cutoff.** The general
+integer domain is explicit before (1.2), while the theorem restricts only the
+residue class modulo 3. The source supplies no target positivity, parity or
+cycle condition and no separate integer-only cutoff condition. The subjects'
+careful wording preserves this distinction. Zero's exclusion is the elementary
+consequence already described; it is not a new premise or a bridge.
+
+**Constant and closure overreach.** The literal theorem states positivity and
+existence, with no numerical value, algorithm or effectivity qualifier in that
+statement. I73–74 and R70–71 faithfully attribute those limited facts. This
+finding does not assess the logical sufficiency of an explicit threshold for an
+effective estimate, including R72 or I54, and says nothing about what an unread
+proof or computation supplies. C53–55 remains entirely unassessed even where
+its wording overlaps the assessed source-page statement. The literal (1.8)
+uses \(\pi_a\), whose explicit (1.2) definition uses the explicit (1.1) map;
+no further named result is invoked by the selected statement. R98–99 is
+faithful as a bounded statement-level closure claim, with proof dependencies
+left unaudited. No missing necessary definition locator remains.
+
+**Locations, identity and attributed scope.** The visible first-page banner,
+title, authors and page footer support the printed citation and p. 411 locator;
+the p. 413 header supports the theorem locator. PDF selections 1 and 3
+correspond to zero-based indices 0 and 2. The banner prints the range 411–426;
+this verifies the printed citation text, not the physical last page or full
+extent of the PDF. The PDF byte length and hash were checked. The card's
+16-file-page assertion and catalog identifier were not independently authenticated.
+Its statements about recorded edition/erratum comparisons are historical reading
+qualifications; this review establishes neither edition uniqueness nor absence
+of errata. The displayed source's part-I
+identity is visible; no external journal-version comparison was performed.
+
+The literal theorem is a size-bounded predecessor-count statement, not a
+transcription of a fixed-level estimate. That bounded distinction supports the
+source-facing qualification in I43–48; the historical content of an “older
+card” was not inspected. Application links and gap wording in I50–59 and
+R75–82 identify proposed uses and limitations, not an application verified here.
+Their substantive bridge, recovery, reanchoring and L83 assertions remain
+unassessed. C41 names Theorem 1.2 as Route 2's object; this review checks that
+attribution and no Route 2 application.
+
+Read-status wording in I, R and C explicitly records an author comparison and
+withholds independent/proof acceptance. Its qualification is clear. The review
+does not reconstruct or certify what the author historically read. The
+reviewer's full selected-page contextual reading is separately recorded and
+must not be conflated with the author's reported upper-page inspection.
+
+## Limits, dependency readings and decision boundary
+
+No source proof, computation/certificate, implementation, level-count theorem,
+positive-only counting argument, signed-to-positive bridge, constant recovery,
+off-cycle reanchoring, L83 rider, Step 5 need, application, external comparison
+or tier was assessed. No ledger/dependency standing was read or required for
+this focused attribution question. The selected statement and explicit
+definitions provide the necessary source support; inherited mathematical
+standing is neither a premise nor a conclusion of this report.
+
+All text on the two selected pages was readable. No unresolved transcription or
+necessary-definition ambiguity remains for the assessed clauses. The neighboring
+abstract, conjecture, prior-bound, tree, count, inverse and weight passages were
+read, but their truth and supporting reasoning remain unresolved by this
+examination. No inference was borrowed from them to close the assessed statement.
+
+No defect or unsupported clause was found inside the assessed attribution.
+Unassessed historical, metadata and application claims are not certified by the
+PASS. The finding applies only to the exact frozen bytes and the clause map,
+not to later edits or the mathematical truth of Theorem 1.2.
+
+## Retained evidence and reconstruction
+
+The keeper packet retains the exact allowed full files and exact excerpts, the
+commissioned identity manifests, and the two original reviewer-generated page
+images. SOURCE_MAP.md provides reconstruction and image commands. The extraction
+and rendering helper performs byte-identity and page-selection operations only;
+it is not mathematical evidence or a theorem checker. Its retained-packet verify,
+Git re-extraction and selected-page render commands were run successfully. The
+repeated renders exactly matched both displayed PNG hashes. A synthetic wrong
+manifest was rejected with an identity-mismatch error. Those are mechanical
+checks, not mathematical experiments; no independent proof code was needed
+or authorized.
+
+The report was checked against the focused-review provisions of the frozen
+`wiki/verification.md` and `campaign/guides/verification.md`: exact question and
+subject, eligible isolated context, explicit assumptions and scope, actual
+reading, adversarial comparisons, findings and limits, and retained reconstructible
+inputs. This is a report-completeness check, not independent grading of this report.

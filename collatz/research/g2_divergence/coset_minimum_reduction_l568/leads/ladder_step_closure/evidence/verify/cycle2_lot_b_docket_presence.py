@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Digest-authenticated STEPCL carrier and evidence-scope census.
+"""STEPCL carrier and evidence-scope census on the frozen lead tree.
 
-The leg examines the complete six-file frozen lead tree.  It does not infer
+The leg examines the complete six-file frozen lead tree, a ``git archive``
+extraction of commit ``481aa091a36a0ab7c77f9bca3de595b024b3ff88`` passed as
+``--artifact-root``.  Run from the repository root: the page and driver are
+compared byte-for-byte against ``git show REV:<path>``.  It does not infer
 mathematics from an author's summary: it distinguishes a theorem carrier on the
 claim page from a finite checker for a sibling package, and compares the lead's
 explicit continued-spine verification count with every executable source that
@@ -12,12 +15,13 @@ from __future__ import annotations
 
 import argparse
 import ast
-import hashlib
 import re
+import subprocess
 from math import gcd
 from pathlib import Path
 
 
+REV = "481aa091a36a0ab7c77f9bca3de595b024b3ff88"
 REL = Path("math/g2_divergence/L568_coset_minimum_reduction/leads/ladder_step_closure")
 EXPECTED = {
     "_index.md",
@@ -27,12 +31,16 @@ EXPECTED = {
     "evidence/prune_census.json",
     "evidence/prune_census.py",
 }
-PAGE_SHA = "0a543e28d630ca4f0a3a473627ade149a9fdc244ce311a4f42134c046a52aaee"
-MAIN_SHA = "6a1849e252fc859ba822c9862a2ad2fd6e61bd5ed8e4de1cd68df1c8a4b44a43"
+AUTHENTICATED_FILES = ("_index.md", "evidence/main.py")
 
 
-def sha256(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+def frozen_bytes(relative: str) -> bytes:
+    """Return the bytes of a lead file as committed at REV."""
+    return subprocess.run(  # noqa: S603
+        ["git", "show", f"{REV}:{REL.as_posix()}/{relative}"],  # noqa: S607
+        check=True,
+        capture_output=True,
+    ).stdout
 
 
 def literal_assignment(source: str, name: str):
@@ -96,12 +104,10 @@ def main() -> int:
     if inventory != EXPECTED:
         print(f"FAIL inventory expected={sorted(EXPECTED)} actual={sorted(inventory)}")
         return 1
-    if sha256(page_path) != PAGE_SHA or sha256(main_path) != MAIN_SHA:
-        print(
-            "FAIL digest "
-            f"page={sha256(page_path)} main={sha256(main_path)}"
-        )
-        return 1
+    for relative in AUTHENTICATED_FILES:
+        if (root / relative).read_bytes() != frozen_bytes(relative):
+            print(f"FAIL {relative} does not match its bytes at commit {REV}")
+            return 1
 
     page = page_path.read_text(encoding="utf-8")
     evidence_card = (evidence / "_index.md").read_text(encoding="utf-8")
@@ -156,7 +162,7 @@ def main() -> int:
         and "for n in list(range(-3, 5))" in main_source
     )
 
-    print(f"PASS inventory={len(inventory)} page_sha={PAGE_SHA} main_sha={MAIN_SHA}")
+    print(f"PASS inventory={len(inventory)} frozen_commit={REV}")
     print(
         f"FACT transport_carrier_missing={carrier_missing} "
         f"sibling_evidence_reference={sibling_only}"

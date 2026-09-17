@@ -1,0 +1,124 @@
+# SOURCE_MAP — Stewart Theorem 1/display (7)
+
+Final source map. REPORT.md gives a scoped PASS for literal source-statement fidelity. This map records exact identity, actual reading, contextual exposure, assessed support, and its limits. It supplies no mathematical, proof, application, order, other-result, or tier warrant.
+
+## Frozen identity and reconstruction
+
+All Git inputs below are pinned to commit `32f81992f067a88df97639cb5ac5908582b82986`, tree `0a8e03455262cd4616210ef136f560e0921e9c54`. Every whole-file byte count, SHA-256, Git blob SHA-1, and Git mode matched before semantic reading. The required INPUT_MANIFEST.json bytes are retained at `keeper_inputs/INPUT_MANIFEST.json`. The designated OPERATING_INPUTS.json bytes are retained at `keeper_inputs/OPERATING_INPUTS.json`. The commission supplies no independent expected digest for the latter manifest.
+
+The allowed Git-byte snapshot lives at `keeper_inputs/frozen/`. Unrestricted files use their repository-relative paths. Restricted files exist only under their source path plus `.lines-FIRST-LAST`; their whole-file bodies have not been saved. These retained bytes support reconstruction of the permitted packet even if the historical commit is not available. They do not reconstruct the excluded full consumer or catalog, and they do not constitute a complete Git tree.
+
+For a clone containing the full commit, use selected-path `git archive --format=tar COMMIT -- PATH...`, selecting exactly the eleven manifest paths. The archive was held in memory, not written as a keeper containing excluded full bodies. For every member, check regular-file type, byte count, SHA-256, and Git blob SHA-1 before display; verify Git mode/blob with `git ls-tree COMMIT -- PATH`. Git blob identity is SHA1 of `b"blob " + str(len(b)).encode() + b"\0" + b`. For a restricted member, process whole bytes opaquely, then use the exact slice procedure below and write only the named slices. No newline conversion, text decoding/re-encoding, trimming, or unlabeled concatenation is permitted.
+
+```python
+lines = whole_file_bytes.splitlines(keepends=True)
+excerpt = b"".join(lines[first_line - 1:last_line])
+begin = sum(len(line) for line in lines[:first_line - 1])
+end = begin + len(excerpt)
+```
+
+Check each inclusive range against its recorded byte interval, length, and SHA-256. For the holding policy, line 970 was mechanically confirmed as the exact `***` separator before the body slice. The separator and excluded surrounding content were not displayed. All output copies have regular-file mode 100644. Copy verification is an identity check only; it supplies no source-reading or truth warrant.
+
+## Source subjects and primary — full identities
+
+| Repository-relative path | Mode | Bytes | Git blob SHA-1 | Actual semantic reading |
+| --- | --- | ---: | --- | --- |
+| `collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` | 100644 | 5294 | `f3295833b949df5ccf4b9ccb25d5d1359a27983f` | Full digest lines 1–87 read; source-facing scope assessed as detailed in REPORT.md. |
+| `collatz/library/stewart_2013_divisors_lucas_lehmer/theorem_1.md` | 100644 | 6446 | `a1639b430ca05a27089045370cc066c82eb3fcef` | Full theorem page lines 1–145 read; Theorem 1 and necessary explicit definitions/qualifications assessed. |
+| `collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf` | 100644 | 259247 | `df23581aab01d4112675a315fd3f263b391b47a3` | Whole bytes hashed/copied; only pages 1–4 rendered, displayed and read as separately registered below. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 100644 | 39855 | `c570b73fee2b63fc38f25c9f7e717b0e7771b2da` | Exactly lines 455–470 read from the sixteen-line slice; source-facing 455–466 assessed, 467–470 context only. |
+
+## Exact excerpts and separate assessment labels
+
+Ranges are one-based and inclusive. Byte intervals are zero-based and half-open in the full frozen file. Each row retains its own identity; the source-facing prefix and context completion remain separately labeled. All rows use the same full commit stated above.
+
+| Source path | Lines | Byte interval | Bytes | Actual reading / assessment role |
+| --- | --- | --- | ---: | --- |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 455–470 | `[24402, 25589]` | 1187 | All 16 lines read; only source-facing 455–466 assessed. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 455–466 | `[24402, 25319]` | 917 | Read within the sixteen-line slice; source-facing assessment only. Final sentence continues into context. |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 467–470 | `[25319, 25589]` | 270 | Read within the sixteen-line slice as order/application context only; not verified, refuted, or independently accepted. |
+| `collatz/library/_index.md` | 971–1014 | `[69725, 72327]` | 2602 | All 44 body lines read as operating policy only; no source assessment. |
+
+## Git operating-policy identities and actual reads
+
+These seven files are operating rules, not mathematical subjects. General examples and links in these permitted pages were read as operating context; no link was followed.
+
+## Deployed operating identities and actual reads
+
+All ten files were semantically read in full; initially truncated permitted displays were completed by subsequent displays. No `.codex` configuration, credential, credential target, or excluded node content was inspected.
+
+Other actual operating exposure consists of the commission/harness instructions and the two identity manifests, each in full; command help for `fractal radio subs`, `fractal node time remaining`, `fractal node cost remaining`, `fractal node finish`, and `fractal node stop`; and the reviewer's own empty subscription table and own remaining-resource outputs. No native message/activity or other node listing was read. The reviewer's newly created REPORT.md, SOURCE_MAP.md, frontier, and own mechanical receipts are continuation records, not additional independent source inputs.
+
+## Primary rendering, display, reading, and assessment register
+
+Exactly one-based PDF pages 1–4 were independently rendered from the frozen canonical PDF. Each image is 1530 by 1980 pixels, generated at 180 DPI with pdftoppm, and was displayed in its entirety at original resolution. The displayed region in each image is `(0,0)` through `(1530,1980)`; no crops or partial-region displays were used. All printed text/items on each full-page image were read. Only the separately identified items supplied assessed support.
+
+No OCR or text extraction was used. No other PDF page, page-count/metadata query, author image, edition, citation target or external source was opened. Full-page exposure includes the contextual proof discussion and adjacent results listed below; none was verified or used as proof-derived closure.
+
+| PDF page / printed label | Own image | Rendered | Displayed region | Actual reading | Assessed support |
+| --- | --- | --- | --- | --- | --- |
+| 1 / 1 | `primary_images/pdf_page_1.png` | Yes; 180 DPI | Whole 1530 x 1980 image | Complete printed page | visible identity/location; necessary Lucas/Lehmer definitions only; P definition |
+| 2 / 2 | `primary_images/pdf_page_2.png` | Yes; 180 DPI | Whole 1530 x 1980 image | Complete printed page | Lehmer naming only; Phi_n definition and explicit integrality assertion as attributed text only |
+| 3 / 3 | `primary_images/pdf_page_3.png` | Yes; 180 DPI | Whole 1530 x 1980 image | Complete printed page | omega positive-integer definition only from prior-estimate paragraph; all literal Theorem 1/display (7) clauses |
+| 4 / 4 | `primary_images/pdf_page_4.png` | Yes; 180 DPI | Whole 1530 x 1980 image | Complete printed page | display (8) location and literal distinction from Theorem 1/display (7) only |
+
+Detailed actual reading, including material that contributes no assessed support:
+
+- **Page 1:** title, author, arXiv version/date stamp, printed page label; abstract; Lucas hypotheses and u_n definition; historical prose and references; P definition and its special values; Carmichael/display (1), Zsigmondy-Birkhoff-Vandiver/display (2) and Bang prose; Lehmer hypotheses and odd/even definitions; MSC, keywords, funding footnotes.
+- **Page 2:** printed page label and author header; Lehmer naming and relation prose; Ward/Durst/display (3); Lucas/Lehmer primitive-divisor definitions; Phi_n complex-parameter and positive-index definition, primitive root and product; explicit n>2 integrality sentence; following Lemma 6 citation and prime-factor congruence discussion; display (4), Phi_1/Phi_2 and consequence prose; Schinzel/Baker/Stewart/Voutier/Bilu-Hanrot-Voutier historical threshold/results prose; opening of Schinzel question continued on page 3.
+- **Page 3:** printed page label and running title; completion of Schinzel question; Erdos statement and Murty-Wong abc context; Murata-Pomerance GRH/display (5); Schinzel/Rotkiewicz/Lucas-Lehmer historical refinements and explanatory reasoning; prior estimate hypotheses and omega, q, phi definitions; display (6) and following threshold/proof-method sentences; paper purpose paragraph; entire Theorem 1 and display (7).
+- **Page 4:** printed page label and author header; opening consequence paragraph, display (8), and its following threshold sentence; 104/14e^2 commentary; full proof-method discussion and cited references; ord_p definition and Lemma 8 discussion; Theorem 2/display (9); two following unnumbered ord_p formulas and connecting text; Yamada/Bugeaud-Laurent discussion and display (10).
+
+No assessed clause has an unresolved legibility/transcription issue. Contextual claims and abbreviated proof explanations remain unadjudicated; their source citations were not followed and their implications were not worked out. Their exposure is recorded as reading, not independent acceptance. No accidental excluded-content exposure occurred.
+
+### Exact images and bounded reproduction
+
+| Image path | Bytes |
+| --- | ---: |
+| `primary_images/pdf_page_1.png` | 353278 |
+| `primary_images/pdf_page_2.png` | 451143 |
+| `primary_images/pdf_page_3.png` | 431878 |
+| `primary_images/pdf_page_4.png` | 417722 |
+
+From the private delivery directory, with pdftoppm installed, independently reproduce only the permitted page images with the following bounded calls. `keeper_inputs/frozen/` contains the exact source PDF named here. A different renderer version may change PNG bytes; the exact images actually inspected are retained above, and the canonical PDF identity is independently fixed. No PDF total-page count is needed.
+
+```sh
+pdftoppm -f 1 -l 1 -singlefile -r 180 -png keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf reproduced_page_1
+pdftoppm -f 2 -l 2 -singlefile -r 180 -png keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf reproduced_page_2
+pdftoppm -f 3 -l 3 -singlefile -r 180 -png keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf reproduced_page_3
+pdftoppm -f 4 -l 4 -singlefile -r 180 -png keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf reproduced_page_4
+```
+
+These commands render, but do not display, the chosen pages. Repeat the comparison by viewing each full output image and locating the statements below. Do not render any other page or treat these commands as a proof or numerical check.
+
+## Source comparison register
+
+REPORT.md contains the complete clause-by-clause comparison, failed attacks, and limits. This register identifies the primary locations that actually supplied support; it must not be read as acceptance of surrounding statements. **D** means the full source digest, **T** the full theorem page, and **C** the permitted consumer excerpt identified above.
+
+| Assessed material | Primary locator in own images | Frozen subject locators | Assessment boundary |
+| --- | --- | --- | --- |
+| Visible source identity and selected page locations | Page 1 title, author, vertical arXiv stamp and footer; page 2–4 printed headers | D27–40, 46–47; T14–24, 126–131; C455–458 | 2010 preprint identity and selected page labels; no journal authentication, total count or author-history certification. |
+| Literal complete Theorem 1 / display (7) | Page 3 bottom, paragraph beginning Theorem 1 through display (7) | D4–5, 18–19, 34–55, 59–67; T4–5, 28–59; C460–466 | Domains, quantifiers, integer-expression/root-of-unity hypotheses, bounded object, strict inequalities, constant/exponent notation and exact effective dependencies. Historical reading notices remain author record. |
+| P definition | Page 1 paragraph beginning For any integer m | T63–64, 87–88 | Printed integer domain and special values; absolute-value explanation labeled supplied. |
+| Phi_n, index, product and primitive root | Page 2 paragraph beginning For any integer n > 0, product and next sentence | T66–75, 49–50; C461–464 | Literal definition; no order or factorization-derived inference. |
+| Explicit integrality assertion | Page 2 sentence beginning One may check, before Further | T75–78, 56–59 | Attributed assertion for n > 2 and the stated integer-expression conditions; no proof or reference check. |
+| Omega and threshold term | Page 3 preceding display (6), definition beginning For any positive integer n; Theorem 1 threshold clause | D53–54, 63–65; T36–38, 80–90; C462–464 | Positive-domain definition and literal discriminant dependency; no proof of extension or field/discriminant formula. |
+| Supplied conventions | Printed slash-form in page 3 display (7); explicit definitions just listed | T47–59, 80–90; C464–465 | Attribution/labeling only for grouping, signs, natural-log rendering and threshold enlargement; no mathematical equivalence/validity test. |
+| Necessary Lucas/Lehmer definitions and naming | Page 1 introduction/formulas and bottom Lehmer definition; page 2 opening sentence | D50–51, 62; T94–117 | Literal comparison distinguishes coprimality and parity denominators from Theorem 1; no sequence result or theorem. |
+| Display (8) distinction | Page 4 opening paragraph, display (8), following threshold sentence; compare label/object with page 3 display (7) | D34–37, 65–67; T20–24, 130–131; C457 | Distinct integer-base consequence only; no derivation, truth or separate result/threshold verdict. |
+| Consumer/source-facing scope qualification | Theorem 1 and explicit definitions above; no outside consumer proof or source-to-application mapping | D69–76; T121–145; C455–466 | Accurate citation/statement/dependencies and outstanding application obligations; C467–470 remain solely context. |
+
+No necessary explicit support for the assessed fidelity comparison was found outside pages 1–4. The following remain excluded/unwarranted: D29 total-page count; D41–42 and T132–136 page-15 §5 locator and historical inspection; journal concordance/provenance; all author reading-history certification; inherited D57/page-1 display (2) standing; other-result truth/proofs; D78–87 other corpus hooks; and C467–470 order/scale assertions. Supplied conventions are not upgraded to printed source clauses or mathematically verified equivalences. No consumer face identification, parameter instantiation, proof algebra, threshold calculation, order bridge or tier-ledger reading was made.
+
+## Keeper snapshot inventory
+
+The following files are exact input copies, verified when written and rechecked at the WORK boundary and by fresh selected-path Git extraction during final delivery. The four independently generated primary images are inventoried separately above. Final checks confirm all input/image identities and complete reading labels; no background writer remains. No listed final artifact is edited after publication.
+
+| Output-relative path | Bytes |
+| --- | ---: |
+| `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/_index.md` | 5294 |
+| `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/theorem_1.md` | 6446 |
+| `keeper_inputs/frozen/collatz/library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf` | 259247 |
+| `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-455-470` | 1187 |
+| `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-455-466` | 917 |
+| `keeper_inputs/frozen/collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md.lines-467-470` | 270 |

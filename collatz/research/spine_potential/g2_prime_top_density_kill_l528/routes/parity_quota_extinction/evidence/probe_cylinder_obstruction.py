@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 from fractions import Fraction
-import hashlib
 import json
 from pathlib import Path
 import sys
@@ -105,7 +104,6 @@ def main() -> None:
     result = {
         "probe": "finite_cylinder_negative_rail_indistinguishability",
         "source": str(SOURCE.relative_to(ROOT)),
-        "source_sha256": hashlib.sha256(source_bytes).hexdigest(),
         "registered_K": list(KS),
         "rotation_classes": source["rotation_classes"],
         "rotations_checked": rotations,

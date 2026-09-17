@@ -1,5 +1,6 @@
 {
   "formulation": "FORMULATION.md",
+  "digest_note": "word_sha256 is the digest of the computed theta-bracket depth word for that theta, not of a repository file",
   "mu_interval": [
     "2894197/1826035",
     "301994/190537"

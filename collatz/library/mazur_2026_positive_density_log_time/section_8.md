@@ -131,9 +131,9 @@ contains finite arithmetic definitions independent of the analytic proof
 modules. The native `Section8/ConstantsBridge.lean` proves equality to the
 adapted native copies of the corrected release's public unit-seed definitions;
 the [source map](../../../lean/Collatz/G2Divergence/L715_ExplicitPositiveDensityLogTime/Attribution/source-map.json)
-ties those copies to the upstream files and their hashes. The bridge separates
-arithmetic values from structures carrying proofs, without replacing the
-coefficient or cutoff by existential witnesses or evaluated approximations.
+ties those copies to the upstream files at the release commit. The bridge
+separates arithmetic values from structures carrying proofs, without replacing
+the coefficient or cutoff by existential witnesses or evaluated approximations.
 The [[library/mazur_2026_positive_density_log_time/formalization|formalization record]]
 explains the pinned `Nat.clog` and `Nat.nthRoot` specifications used for the
 ceiling logarithm and floor sixth root. The claim card records the adaptation's

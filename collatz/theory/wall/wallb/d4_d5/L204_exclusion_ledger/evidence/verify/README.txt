@@ -14,7 +14,7 @@ Runs from any clean state with `tar`, Python 3.11+ and the original
 shared-package dependencies installed (see the snapshot README). Legs
 A-D are pure standard library. Total runtime ~15 s. Leg E uses the
 claim-local `../assets/frozen_author_rerun/` snapshot; its manifest lists
-the original paths and hashes, so the historical Git object is not needed.
+the original paths and Git blobs, so the historical Git object is not needed.
 
 ## Exact-arithmetic discipline
 

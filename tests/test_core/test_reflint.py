@@ -558,10 +558,8 @@ def test_machine_local_references_are_findings_in_tracked_files(
     repo: pathlib.Path,
 ) -> None:
     """Test that the convention-8 sweep flags tracked machine-local text."""
-    # offending strings are assembled, so this test file stays clean
-    # under the sweep it tests
     home = '/Use' + 'rs/someone/plasma/collatz'
-    node = '.frac' + 'tal/main.collatz.g0/memory/state.md'
+    node = '.frac' + 'tal/main.example.node/memory/state.md'
     temp = '/priv' + 'ate/tmp/scratch.json'
     write_page(
         repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'notes.md',
@@ -619,7 +617,7 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
     repo: pathlib.Path,
 ) -> None:
     """Test that estate trees are exempt, with the note said, and the guides are not."""
-    node = '.frac' + 'tal/main.collatz.g1/memory/state.md'
+    node = '.frac' + 'tal/main.example.other/memory/state.md'
     write_page(
         repo / 'campaign' / 'guides' / 'operation.md',
         '# chart',
@@ -634,6 +632,25 @@ def test_machine_local_sweep_exempts_estates_but_sweeps_guides(
     assert any('operation.md:3' in i and 'cross-world' in i for i in report.issues)
     assert not any('NODE.md' in i for i in report.issues)
     assert any('machine-local sweep exempts' in n for n in report.notes)
+
+
+def test_revision_anchored_estate_paths_are_paths_at_that_commit(
+    repo: pathlib.Path,
+) -> None:
+    """A `<rev>:` anchor makes an estate path a citation, not a live reference."""
+    node = '.frac' + 'tal/main.example.verify/REPORT.md'
+    write_page(
+        repo / 'collatz' / 'theory' / 'wall' / 'L1_first' / 'report.md',
+        '# report',
+        '',
+        f'Recovered with `git show 50226448:{node}`;',
+        f'it lived at `{node}` at that commit.',
+    )
+    _init_git(repo)
+    report = lint_references(repo)
+    findings = [i for i in report.issues if 'cross-world' in i]
+    assert not any('report.md:3' in f for f in findings), findings
+    assert any('report.md:4' in f for f in findings)
 
 
 def test_machine_local_sweep_checks_station_skills_and_steps(
@@ -657,13 +674,15 @@ def test_machine_local_sweep_checks_station_skills_and_steps(
 
 
 def test_generic_runtime_roots_are_portable_documentation(repo: pathlib.Path) -> None:
-    """Bare runtime roots and parameterized paths do not name a prior run."""
+    """Bare runtime roots and bracketed or parameterized paths pass the sweep."""
+    bracketed = '.frac' + 'tal/<main.example.verify>/REPORT.md'
     write_page(
         repo / 'campaign' / 'guides' / 'runtime.md',
         '# Runtime paths',
         '',
         'The runtime roots are `.fractal/` and `.worktrees/`.',
         'A recipe can use `.worktrees/<branch>`.',
+        f'A retained copy may bracket a node name as `{bracketed}`.',
     )
     _init_git(repo)
     report = lint_references(repo)

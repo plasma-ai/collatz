@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:27:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence
@@ -22,19 +22,17 @@ updated: 2026-09-05T00:54:50Z
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence/mutation_audit.py|mutation_audit.py]]: ...
 
-[[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/ess_uniform_count/evidence/provenance.sha256|provenance.sha256]]: ...
-
 ***
 
 The helper `util/verify_leg.py` is a byte-exact copy of the
 fresh-context verifier's disjoint implementation (it generates real
 parity-run chains, checks L580(b)'s endpoint-only bridge identity,
 nondegeneracy and recovery, and compiles the exponent lattice
-independently of the lead's own construction); `provenance.sha256`
-records the identical digest of the source and staged bytes. The wrapper
-supplies the corpus evidence contract on top: deterministic fixed
-bounds, a default output directory beside the driver, read-back checks,
-and nonzero exit on any failed asserted content.
+independently of the lead's own construction), retained as committed at
+`util/verify_leg.py`. The wrapper supplies the corpus evidence contract
+on top: deterministic fixed bounds, a default output directory beside
+the driver, read-back checks, and nonzero exit on any failed asserted
+content.
 
 ```sh
 python3 main.py            # about a minute; exit 0 = green

@@ -23,8 +23,8 @@ The file/printed page 1 strip reads
 `Date: October 15, 2018.` The footer says that a version of the paper will
 appear in the *Notre Dame Journal of Formal Logic*. The source card's 2018
 journal citation identifies an unexamined edition: no identity of text or
-pagination is asserted. The held PDF has 17 file pages, 156617 bytes and SHA256
-`443e1555be779f4e9ee58d073046ac4291dd3d6130aeade075cff5fe10f906fb`.
+pagination is asserted. The held PDF has 17 file pages; its fingerprint is
+on the source card.
 
 ## Theorem B: literal statement, file/printed page 3
 

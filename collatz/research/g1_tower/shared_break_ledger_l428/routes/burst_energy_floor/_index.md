@@ -52,7 +52,6 @@ carded at
 [[library/borda_2023_reciprocals_fractional_parts/theorem_3|Borda (2023), Theorem 3]]
 with the page-4 passage transcribed verbatim, claims checked, proof not
 verified;
-PDF SHA-256 `b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`;
 any irrational α, any K ≥ 0, `q_K ≤ N < q_{K+1}`):
 
 > For any 1 ≤ n < n′ ≤ N we have 1 ≤ n′ − n < q_{K+1}, hence by the best
@@ -119,9 +118,7 @@ logarithmic: the count bound prices the k-th cheapest block at
 `k/(8q_{K+1})`, not at the worst case. Inhomogeneous variant at any fixed
 shift γ (moving/shifted targets): Beresnevich–Leong, arXiv:1712.03758
 [[library/beresnevich_leong_2017_inhomogeneous_shifted/corollary_1|Corollary 1]]
-(SHA-256
-`471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8`,
-all constants printed, all irrational α) + Cauchy–Schwarz, one log worse.
+(all constants printed, all irrational α) + Cauchy–Schwarz, one log worse.
 The corollary is carded (claims checked; proof not verified); its sum
 omits the closest index `n*`, whose term is unbounded, and the
 Cauchy–Schwarz step is the route's, not the paper's.
@@ -187,9 +184,7 @@ are sub-Legendre, all 11 rung multiples.
    L579(iv) self-termination — it prices exits, never the regime.
 3. **Counting oscillates both ways, certified.** The one-sided
    bounded-remainder criterion (Ying–Zheng arXiv:2210.08441
-   [[library/ying_zheng_2022_bounded_remainder/theorem_1_2|Theorem 1.2]],
-   SHA-256
-   `d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44` —
+   [[library/ying_zheng_2022_bounded_remainder/theorem_1_2|Theorem 1.2]] —
    one-sided boundedness of the local discrepancy iff a CF-divisibility
    `k | q_{m+2n}` holds on a parity-anchored tail) certifiably FAILS at
    L3's dyadic windows (odd `q_k` at both parities on the certified

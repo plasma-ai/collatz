@@ -40,11 +40,11 @@ consumes neither.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of pages 4-6 of the held 1964 Chicago copy (SHA-256 `9fc6553d...`,
-identified on the source digest). The printed proof multiplies the two
-formulas of (7) crosswise and descends to q_0 p_{-1} - p_0 q_{-1} = 1.
-The identity is algebraic in the elements; once the elements are integers
-(section 4) it makes every convergent irreducible (Theorem 11, page 12).
+of pages 4-6 of the held 1964 Chicago copy (identified on the source
+digest). The printed proof multiplies the two formulas of (7) crosswise and
+descends to q_0 p_{-1} - p_0 q_{-1} = 1. The identity is algebraic in the
+elements; once the elements are integers (section 4) it makes every convergent
+irreducible (Theorem 11, page 12).
 
 [[theory/g0_cycles/L75_ray_zsygmondy/_proof|L75's part (iv)]] cites the
 identity as p_j q_{j-1} - p_{j-1} q_j = (-1)^{j-1} "(classical; Khinchin,

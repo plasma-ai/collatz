@@ -17,5 +17,6 @@ updated: 2026-09-11T12:30:22Z
 ***
 
 The [[library/applegate_lagarias_1995_density_bounds_2/evidence/verify/table_4_1/_index|Table 4.1 record]]
-retains the original examiner return and separate missing-input supplements.
-The recorded conclusion applies to its exact reviewed subject and scope.
+retains the examiner's report and source map and preserves the reviewed source
+pages as plain files. The recorded conclusion applies to its exact reviewed
+subject and scope.

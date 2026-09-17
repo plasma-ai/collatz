@@ -19,10 +19,10 @@ any assertion):
   4. Twin control (D): forward_anchor(4, 2, -1) = 4 exactly — the
      transported strict-growth/distinct-anchor step is false on the twin.
 
-At the pinned parameters (--max-z 1000000 --blocks 64 --code-depth 12,
-the defaults) the JSON result must match expected.json byte-for-byte.
-Exit 0 = all assertions passed and, at pinned parameters, the output
-matches the pin. Expected runtime: under a second (almost every seed in
+At the default parameters (--max-z 1000000 --blocks 64 --code-depth 12)
+the JSON result must match expected.json byte-for-byte.
+Exit 0 = all assertions passed and, at the default parameters, the output
+matches expected.json. Expected runtime: under a second (almost every seed in
 the survivor search dies within its first block).
 
 This is tier-0 lead evidence about finite identities and finite search
@@ -40,7 +40,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-PINNED = {"max_z": 1_000_000, "blocks": 64, "code_depth": 12}
+DEFAULTS = {"max_z": 1_000_000, "blocks": 64, "code_depth": 12}
 
 
 def v2(n: int) -> int:
@@ -157,9 +157,9 @@ def bounded_search(max_z: int, blocks: int, sign: int) -> dict[str, object]:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--max-z", type=int, default=PINNED["max_z"])
-    parser.add_argument("--blocks", type=int, default=PINNED["blocks"])
-    parser.add_argument("--code-depth", type=int, default=PINNED["code_depth"])
+    parser.add_argument("--max-z", type=int, default=DEFAULTS["max_z"])
+    parser.add_argument("--blocks", type=int, default=DEFAULTS["blocks"])
+    parser.add_argument("--code-depth", type=int, default=DEFAULTS["code_depth"])
     args = parser.parse_args()
     assert args.max_z >= 1 and args.blocks >= 1 and 1 <= args.code_depth <= 16
 
@@ -202,16 +202,16 @@ def main() -> int:
 
     params = {"max_z": args.max_z, "blocks": args.blocks,
               "code_depth": args.code_depth}
-    if params == PINNED:
+    if params == DEFAULTS:
         expected = (HERE / "expected.json").read_bytes()
         if text.encode() != expected:
-            print("FD3 exact probe: FAIL (output differs from pinned expected.json)")
+            print("FD3 exact probe: FAIL (output differs from expected.json)")
             return 1
         print("FD3 exact probe: PASS (all assertions held; output matches "
-              "pinned expected.json)")
+              "expected.json)")
     else:
         print(text, end="")
-        print("FD3 exact probe: PASS (all assertions held; non-pinned "
+        print("FD3 exact probe: PASS (all assertions held; non-default "
               "parameters, no expected.json comparison)")
     return 0
 

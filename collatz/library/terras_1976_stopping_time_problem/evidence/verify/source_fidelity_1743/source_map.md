@@ -18,9 +18,6 @@ The article is Riho Terras, *A stopping time problem on the positive integers*,
 Canonical source:
 `collatz/library/terras_1976_stopping_time_problem/terras_1976_stopping_time_problem.pdf`
 
-SHA-256:
-`2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89`
-
 Every Terras page in this table was visually inspected from an independent
 Poppler rendering at 180 dpi. Neighboring-article halves were not used as
 mathematical source material.

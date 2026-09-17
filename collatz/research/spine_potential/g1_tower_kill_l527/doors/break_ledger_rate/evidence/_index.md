@@ -103,3 +103,8 @@ verdict. Census figures the door quotes are paired with shared-nothing
 independent re-implementations, and the committed logs, JSON, and TSV
 artifacts beside the scripts carry zero evidentiary weight — re-run to
 verify.
+
+`staircase_counterexamples.json` records each strict step's positive
+difference 3^{qd} − 2^{q(k+1)−p} as a certificate of the computed
+integer — its bit length, leading and trailing hex bytes, and SHA-256 —
+in place of the integer itself.

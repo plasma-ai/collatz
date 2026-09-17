@@ -25,12 +25,9 @@ Mathematical Society **42** (2010), 295–300,
 [DOI](https://doi.org/10.1112/blms/bdp126). Statement numbering here uses the
 inspected nine-page [arXiv:0706.0223v1](https://arxiv.org/abs/0706.0223v1),
 June 1, 2007, rather than asserting comparison with the final journal text.
-Public PDF: [arXiv:0706.0223v1](https://arxiv.org/pdf/0706.0223v1). The held
-copy of this preprint is [source.pdf](source.pdf).
-
-Source pin (SHA-256):
-`f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc`
-(159,080 bytes).
+Public PDF: [arXiv:0706.0223v1](https://arxiv.org/pdf/0706.0223v1). Held as
+[source.pdf](source.pdf): 159,080 bytes, SHA-256
+`f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc`.
 
 **Read status: claims checked for Theorem 1.1, preprint p. 2**, including
 the positive-integer sequence and difference-graph definitions on p. 1.

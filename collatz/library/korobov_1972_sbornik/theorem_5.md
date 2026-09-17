@@ -36,16 +36,15 @@ any n-digit number δ_1 ⋯ δ_n we have
 
 **Read status: claims checked; proof not verified.** The statement was
 read on the page images of Russian page 669 and English page 675 of the
-held copies (SHA-256 `f8d08646…` and `ed8b40d6…`, identified on the source
-digest); both editions print γ = 1/(3·10⁶). The printed proof (Russian
-669–670 / English 675–676), read only in its opening lines, defines t,
-h_1 and h_2 as in the proof of Theorem 3 (display (36): 0.δ_1 ⋯ δ_n =
-t/q^n, h_1 = [t p^α/q^n], h_2 = [(t + 1) p^α/q^n]), writes
-N_P = ((h_2 − h_1)/p^α) P + R (37), and bounds R through Theorem 4 applied
-at the moduli p^{α−ν} with r_ν = r(α − ν)/α for ν < α/4 and a trivial
-estimate beyond; it is not verified. The introduction (Russian 656 /
-English 661) describes the theorem as an asymptotic formula nontrivial
-for roughly the same lower bound on P as Theorem 4.
+held copies (identified on the source digest); both editions print γ =
+1/(3·10⁶). The printed proof (Russian 669–670 / English 675–676), read only in
+its opening lines, defines t, h_1 and h_2 as in the proof of Theorem 3 (display
+(36): 0.δ_1 ⋯ δ_n = t/q^n, h_1 = [t p^α/q^n], h_2 = [(t + 1) p^α/q^n]), writes
+N_P = ((h_2 − h_1)/p^α) P + R (37), and bounds R through Theorem 4 applied at
+the moduli p^{α−ν} with r_ν = r(α − ν)/α for ν < α/4 and a trivial estimate
+beyond; it is not verified. The introduction (Russian 656 / English 661)
+describes the theorem as an asymptotic formula nontrivial for roughly the same
+lower bound on P as Theorem 4.
 
 In the corpus,
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's

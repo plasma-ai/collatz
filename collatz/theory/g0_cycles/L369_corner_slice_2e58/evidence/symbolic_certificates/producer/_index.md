@@ -37,8 +37,8 @@ one additional slice with explicit input-byte binding, exact BUDGET clipping,
 and bounded output size. The [retained h55 manifest](../assets/producer_2e55.json)
 has zero residual, 122317 orbit objects and 6045462 stored prefix letters.
 Its full author replay requires the actual complete numerical input pair;
-[h55 measurements](../assets/producer_2e55_metadata.json) retain its source/input
-identities and separate discovery/check costs. The remaining sections describe
+[h55 measurements](../assets/producer_2e55_metadata.json) retain its input
+binding and separate discovery/check costs. The remaining sections describe
 the preserved h50/h54 v1 path;
 `main.py` keeps that legacy replay scope, including under `--quick`.
 
@@ -73,8 +73,8 @@ All decision arithmetic is Python `int`; compression ratios use `Fraction`.
 The producer and each replay process freshly import and execute
 [the retained constant derivation](../../bounded_scanner/util/certified.py)
 from the repository tree. They never read a generated constant-output file.
-The manifest contains K, A, F, T220, L400 and the SHA-256 of that adapter's
-source. The adapter's behavior is the contract's shared premise. The
+The manifest contains K, A, F, T220 and L400. The adapter's behavior is the
+contract's shared premise. The
 [bounded-scanner contract](../../bounded_scanner/contract.md) supplies the
 retained per-integer input semantics. Those witness records are used only
 after discovery, for the required exhaustive membership cross-check.
@@ -164,8 +164,8 @@ recomputed from the retained manifests without repeating discovery.
 
 | h | DIP objects | BUDGET objects | Candidates per orbit object | Manifest bytes | Maximum n | Maximum m |
 | --- | --- | --- | --- | --- | --- | --- |
-| 50 | 0 | 161 | 332/161 | 43404 | 67 | 84 |
-| 54 | 2 | 37025 | 581384/37027 | 8900110 | 138 | 200 |
+| 50 | 0 | 161 | 332/161 | 43317 | 67 | 84 |
+| 54 | 2 | 37025 | 581384/37027 | 8900023 | 138 | 200 |
 
 The maximum modulus exponent among supports with at least two members is
 49 for h = 50 and 53 for h = 54. Singletons with larger moduli remain in

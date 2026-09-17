@@ -58,7 +58,9 @@ The held PDF identifies itself as arXiv:math/0311030v2, 22 April 2004,
 Pietro Corvaja and Umberto Zannier. Its title and edition appear on file page 1
 (printed page 1). The PDF has 18 file pages; the source home retains the 2005
 publication citation above. No comparison with the journal edition is recorded
-here. The held file has 191501 bytes and SHA256
+here. Held as
+[corvaja_zannier_2005_height_sunit_points.pdf](corvaja_zannier_2005_height_sunit_points.pdf):
+191,501 bytes, SHA-256
 `bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83`.
 
 The bounded primary reading covers the introduction's paragraph introducing

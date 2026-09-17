@@ -1,0 +1,143 @@
+# Maynard Lemma 10.1 — independent source-statement fidelity review
+
+**Decision: PASS, confined to the commissioned source-statement fidelity question.** The attempted refutation of the literal transcription and source-facing qualifications failed: no omitted or altered assessed clause was found. This decision supplies no independent tier, proof verification, consumer-application warrant, or certification of historical author reading.
+
+## Subject, reviewer, and assumptions
+
+Reviewer: the isolated surveyor session on the independent verification node, assignment `B072_MAYNARD_R`, commission `collatz-library-readiness-20260909`.
+
+Frozen subject commit: `fbc8ca79c67da424389b1cd14c7fa50d3d5c17f8`.
+Frozen tree: `22e5a96adbca053bf26f8ab67747343e84844490`.
+Required `INPUT_MANIFEST.json`: 15,642 bytes.
+Separately supplied `OPERATING_INPUTS.json`: 2,483 bytes; its observed hash identifies the deployed-identity source, rather than an independently supplied expected hash for that manifest.
+
+The full source-page subjects are:
+
+- `collatz/library/maynard_2016_primes_restricted_digits/_index.md`, lines 1–82.
+- `collatz/library/maynard_2016_primes_restricted_digits/lemma_10_1.md`, lines 1–135.
+
+The only consumer input is `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/_index.md`, lines 341–347. Assessment there covers exactly the 71-byte citation on line 342 and the source-facing reading notice on lines 345–347. Surrounding assertions remain context.
+
+The sole primary is `collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf`, 693,499 bytes. I inspected my own complete-page images of exactly one-based PDF pages 1, 5, 6, and 33. No OCR, text extraction, additional page, other edition, external source, or followed citation was used.
+
+The supplied PDF bytes are the commissioned source artifact. Their publisher provenance, authentication against an external edition, total page count, and publication history are not assumptions established by this review. The task is fidelity to literal statements and necessary explicit definitions in this fixed packet. It does not assume or establish that those statements or their contextual formulas are mathematically proved.
+
+For compact locators below, **card** means the first source page, **extraction** means `lemma_10_1.md`, and **consumer** means only the seven permitted lines. These abbreviations never expand the read set.
+
+## Independence and boundary checks
+
+I am neither the subject's author nor a collaborator in constructing it. This context contains only the commission, authorized operating inputs, frozen subjects/primary, and this examination's own records. No author private plan, handoff, comparison, message, scratch, page image, prior report, root note, other job, or sibling verdict was read. Reading the commissioned author-written source pages is disclosed below and supplies no independent warrant by itself. No accidental excluded exposure is known.
+
+HEAD equaled the full pin before operating-file content reading and remained there at the recorded preparation and WORK boundaries. The pin's tree, charter's column-zero pin, and manifest pin fields agree. All 11 Git input paths were verified for mode, blob SHA-1, byte count, and SHA-256. All 10 deployed operating documents were checked as regular non-symlink files against their exact byte counts and SHA-256 values before reading; verified copies were read in private scratch. The WORK entry rechecked the manifests, every extracted input, and native identities.
+
+The effective authorized config contains exactly `codex -c agents.enabled=false -c features.multi_agent=false -c features.multi_agent_v2.enabled=false`, model `gpt-6-astra`, effort `max`, no provider or step effort/agent/model override, blind/sealed/local operation, sync and detached disabled, `backstop:false`, and zero child caps. No `.codex/config.toml`, credential file, credential target, or host credential hash was inspected. Pre-start operator actions and the actual host configuration beyond the commissioned effective settings were not independently inspected.
+
+Only the own-node subscription table was queried. It returned `[]`, acting as the independent verification node, at the first active-session boundary before substantive reading, at PREPARE return, and immediately before WORK's source reading (watermarks respectively `2026-09-11T08:39:56Z`, `08:44:51Z`, and `08:46:23Z`). This supports isolation; it does not certify everything a process could access. No inbox, feed, activity listing, other subscription table, or message body was opened. No communication, delegation, worker, synchronization, initialization, start, continue, retry, fetch, or merge was performed.
+
+STOP was checked with exists-or-symlink semantics at entry and natural boundaries and was absent. Own-node resource checks remained within the applicable counters. No source or canonical corpus file was edited. No evidence program, mathematical helper, Lean execution, numerical experiment, repository gate, station validator, project Git commit, hook, or push ran. Mechanical hashing/extraction and PDF rendering are the only computational support for this fidelity review.
+
+## Literal statement and immediate definitions
+
+Page 1 fixes \(a_0\in\{0,\ldots,9\}\) and explicitly defines
+
+\[
+\mathcal A_1=\left\{\sum_{0\le i\le k}n_i10^i:
+ n_i\in\{0,\ldots,9\}\setminus\{a_0\},\ k\ge0\right\}.
+\]
+
+Page 6, equation (3.1), explicitly defines the function used in the lemma:
+
+\[
+F_Y(\theta)=Y^{-\log9/\log10}
+\left|\sum_{n<Y}1_{\mathcal A_1}(n)e(n\theta)\right|.
+\]
+
+That page supplies the nonnegative-integer summation convention, identifies the indicator of \(\mathcal A_1\), and gives \(e(x)=e^{2\pi i x}\). It specifies positive integral powers of ten for \(Y\) whenever \(F_Y\) occurs, with a stated section-16 exception that the extraction expressly sets aside. Page 33 recalls the formula and the integral-power-of-ten convention. The global suitably-large integral-power-of-ten convention for \(X\) is separately identified by the extraction, without inserting \(X\) into this definition.
+
+The complete literal Lemma 10.1 on page 33 says that \(q<Y^{1/3}\) has the form \(q=q_1q_2\), with \((q_1,10)=1\) and \(q_1>1\), and \(\lvert\eta\rvert<Y^{-2/3}/2\). For any integer \(a\) coprime with \(q\),
+
+\[
+F_Y\!\left(\frac aq+\eta\right)
+\ll \exp\!\left(-c\frac{\log Y}{\log q}\right)
+\]
+
+for some absolute constant \(c>0\). Its label is an \(\ell^\infty\) bound and identifies it as Lemma 8.2 restated. The identity of Lemma 8.2 with this result is the source's attribution; the referenced statement was not followed or verified.
+
+The set appearing in the explicit definition of \(F_Y\) is \(\mathcal A_1\). The contextual \(S_{\mathcal A}\) discussion on page 33 does not supply an additional required definition for this literal formula. I made no inference identifying its \(\mathcal A\) with a consumer object, or establishing equivalence of the contextual product formulas and the displayed \(\mathcal A_1\) definition.
+
+## Clause comparisons and adversarial findings
+
+Each comparison below was made against the primary page images, not accepted from the author's comparison record. “Matches” means literal source fidelity at the stated scope, not mathematical verification.
+
+| Attack surface | Primary witness | Frozen subject location | Finding |
+| --- | --- | --- | --- |
+| Wrong source or edition | Page 1 title, author, left margin: arXiv:1604.01041v2 [math.NT], 28 Oct 2019 | Card 28–30, 43–44; extraction 14–16 | Matches. The 2016 folder identifier is explicitly distinguished from the observed held-revision date. |
+| Incorrect page/index locator | Printed labels 1, 5, 6, 33 in the independently rendered file pages 1, 5, 6, 33 | Card 35–38, 68–69; extraction 15–16, 107–112; consumer 345–346 | Matches. Zero-based indices 0, 4, 5, 32 identify those file pages. This does not verify a 70-page total. |
+| Changed forbidden-digit range or set indexing | Page 1 displayed definition and following description | Extraction 27–37 | Matches fixed a_0, all ten candidate digits, exclusion of a_0, indexing 0 through k, and k at least zero. No extra leading-digit convention is supplied or justified by this review. |
+| Wrong summation domain or indicator | Page 6 nonnegative-integer sum convention and indicator sentence | Extraction 39–42, 47 | Matches. No sum over all signed integers or a different digit set is substituted. |
+| Exponential convention drift | Page 6 explicit e(x) definition | Extraction 41 | Matches the 2πi convention. |
+| Changed normalization or misplaced absolute value | Page 6 (3.1), explicitly recalled on page 33 | Extraction 44–50 | Matches exponent −log 9/log 10, the summation cutoff, indicator, phase nθ, and absolute value around the entire exponential sum. |
+| Scale/domain convention conflation | Page 6 Y rule, section-16 parenthesis, and separate X convention; page 33 recall | Extraction 50–55 | Matches the explicitly stated decimal Y convention and accurately labels the separate X convention and excluded section-16 exception. No proof-derived scale restriction is inserted. |
+| Unacknowledged implicit domains | Page 6 says several variables are implicitly nonnegative integers; literal lemma expressly calls a an integer | Extraction 63–68 | The source leaves the other domains implicit. The extraction expressly labels positive-integer factorization and real frequencies as the usual interpretation, not printed domain declarations. This qualification is faithful. This review does not elevate those interpretive words into explicit source hypotheses or a completed formal domain specification. |
+| Dropped or strengthened modulus endpoint | Page 33, first lemma line | Extraction 74–78, 98 | Matches q strictly less than Y^(1/3); the endpoint is not included. |
+| Lost factorization or q1 condition | Page 33, q=q1q2, (q1,10)=1, q1>1 | Extraction 78, 93–97; card 77–79 | All three literal conditions are retained. The source-page remarks name the two q1 conditions accurately; their claimed consumer consequence was not tested. |
+| Imported q2 restriction | Entire literal lemma on page 33 | Extraction 93–97 | No additional q2 size, prime-support, divisibility, or mutual-coprimality condition is printed there. The extraction accurately says those are not part of this printed statement. No hidden restriction was imported from proof/context or another result. |
+| Wrong perturbation exponent, factor, sign, or endpoint | Page 33 eta hypothesis | Extraction 80–82, 98 | Matches absolute eta strictly less than Y^(−2/3)/2, including the factor 1/2 and strict endpoint. |
+| Quantifier or representative-range change | Page 33: any integer a coprime with q | Extraction 84, 99–100 | Matches “any integer” and coprimality with q. No representative restriction, positivity restriction, or replacement of q by q1 is added. No periodicity argument is used for this comparison. |
+| Changed conclusion, sign, or logarithmic denominator | Page 33 concluding display | Extraction 86–91 | Matches argument a/q+eta, ≪, exp, minus sign, log Y numerator, log q denominator, and positive absolute c. |
+| Unsupported constant or asymptotic convention | Page 5 section 3 opening; page 6 epsilon/implied-constant text; page 33 last lemma sentence | Extraction 57–61, 88–91 | Matches the subscript dependence convention and possible dependence on the single fixed sufficiently small positive epsilon, while preserving the expressly absolute c>0. No numerical constant, explicit threshold, or replacement of ≪ by an unqualified ≤ bound is claimed. |
+| Unsupported result/proof location | Page 33 lemma label and Proof start directly below the statement | Extraction 72, 119–121 | Source label and proof-start location match. Neither the content of Lemma 8.2 nor proof validity was checked. Historical author reading claims are not certified. |
+| Source-reading status promoted to independent acceptance | Scope/reading statements in the two source pages, compared with the packet they name | Card 65–71, 77–82; extraction 20–23, 104–124, 128–135 | They expressly limit the author's extraction to statement/definition reading, disclaim independent verification and checked application, and leave the exclusion unassessed. The source-facing qualifications are faithful; historical activity and wider corpus consumption are not established. |
+| Wrong consumer citation target | Exact manifest-pinned 71-byte wikilink on line 342; target is the commissioned extraction's name and literal page-33 lemma | Consumer citation only | The link identifies Maynard's Lemma 10.1 correctly. No surrounding hypothesis-application assertion is included in this verdict. |
+| Mislocated or overstated consumer reading notice | Statement on page 33; definitions/conventions on pages 1, 5–6; source-page qualifications | Consumer 345–347 only | Locations and stated limits match. “Claims checked and proof unread” reports author status, not this reviewer's actual exposure or independent acceptance. The notice expressly withholds assessment of the recorded exclusion. |
+
+The strongest attack was to look for a q2 constraint silently lost or imported during extraction, while also checking that the q1 factor and strict eta/modulus bounds had not been weakened. The complete literal lemma contains exactly the displayed conditions above. The extraction retains them and explicitly declines to add q2 conditions. That source-fidelity attack failed. It says nothing about whether a proof or consumer application needs further premises.
+
+The second attack targeted normalization and hidden domain changes. Both primary occurrences of the explicit F_Y definition agree with the extraction's literal display. The source's informal domain treatment is exposed rather than presented as an explicit declaration: the extraction labels the extra domain words an interpretation. No product identity, proof calculation, leading-zero analysis, numerical threshold, or inferred closure was used to make this comparison succeed.
+
+The source-to-consumer attack asked whether a citation or reading notice converts source reading into proof or application acceptance. The exact notice retains the source locations and explicitly withholds the exclusion assessment. The canonical source page states the same scope. This establishes faithful attribution/qualification, not the surrounding assertion or any inherited verdict.
+
+## Actual reading and unresolved context
+
+All four rendered images were displayed once, at original detail, as complete pages. Their full text and formulas were read, including contextual material. In particular, the opening proof text and displayed Taylor-bound chain on page 33 were read. Describing this reviewer's exposure as “proof unread” would be inaccurate. No proof verification, algebraic comparison, derivation, experiment, or proof-derived inference was performed.
+
+- **Page 1:** read the complete title/author/version margin, abstract, introduction opening, digit-set definition and description, sparsity discussion, prior-work references, and method paragraph continuing off-page. Assessed only source identity, the page label, and the necessary explicit digit-set definition. No continuation or citation was followed.
+- **Page 5:** read all the continuing double-sum/Diophantine discussion, restricted-pair and Type II discussion, minorant/sieve discussion, displayed lower-bound shape, numerical-integration comment, GRH remark, and opening of Notation. Only the page label and required asymptotic-notation convention supplied assessed support.
+- **Page 6:** read all Notation text and the visible structure-of-paper discussion. Assessed the required explicit definitions/conventions specified in the table. Other notation, numerical discussion, result relationships, and section/proposition/lemma references—including Lemma 8.2—were contextual and were not followed or assessed.
+- **Page 33:** read the entire page, including S_A, assertions relating other results, (10.1)–(10.3), product/periodicity text, the U,V convention, literal Lemma 10.1, and opening proof text/formulas. Only the recalled explicit definition/convention, literal lemma, labels, and source/proof locations supplied assessed support. Product-form consistency, periodicity, the F_UV identity, the Taylor inequality chain, and relationships to other results remain unverified and unresolved as mathematical matters.
+
+Both source markdown pages were read in full, including navigation and the prospective prime-theorem/application overview. That overview and its other-result/corpus-application assertions were not assessed. No listed link was followed. The consumer's entire seven-line excerpt was read; the leading fragment about uniformity, the base-power/hypothesis assertion, and the reference to four inherited verdicts remain unresolved context. Neighboring lines and the four verdicts themselves were not read.
+
+These unverified contextual assertions do not supply missing hypotheses or closure for the fidelity decision. Every required literal clause and immediate explicit definition was located within the authorized packet. No required supporting locator outside it was needed for the comparison. The interpretation of other implicitly specified domains remains expressly limited as recorded in the table.
+
+## Explicit omissions and weight of the result
+
+The following claims remain unverified: the 70-page total in card 31 and 45 and extraction 105; the Invent. Math. publication details in card 44–45; original-filename and historical byte-preservation assertions in card 33; historical author image/proof reading; provenance and redistribution terms; other results and wider corpus consumption. The observed title, author, v2 identifier/date, selected printed labels, and full-PDF hash are distinct from these unverified claims.
+
+No main prime theorem, Lemma 8.2 statement, Lemmas 10.2–10.4 statement, other proof/result, consumer-application truth, base-power exclusion, decimal-to-other-base/digit-fibre transfer, or tier was assessed. The source's informal domains are not converted into a formally complete theorem statement. No proof or contextual formula was used to fill any gap. No claim-tier dependency or live ledger reading was commissioned or performed; the only source dependency for this fidelity decision is the fixed PDF packet.
+
+PASS means that the commissioned literal clauses, explicit definitions, observed locators, and qualified source-facing citation/notice survived the stated attempts to find a fidelity defect. It neither promotes the inherited standing nor establishes the truth of the literal lemma or its surrounding mathematics. It covers only the pinned bytes, not later corrections or editions.
+
+## Retained evidence and reconstruction
+
+`SOURCE_MAP.md` records the complete actual read set and exact source/excerpt identities. `EXTRACTION_LEDGER.json` maps all 14 retained full inputs/excerpts/partitions/slices to their Git path, pin, mode, whole-file identity, range, and extracted-byte hash. `keeper_inputs/git/` preserves full-content authorized Git inputs; `keeper_inputs/excerpts/` preserves only authorized ranges from the two excerpt-limited files. Both original manifests are retained unchanged. Exact verified native operating documents are also retained privately under `operating_inputs/native/`, identified by the operating manifest and delivered extraction ledger. These are operating provenance for root retention selection, not mathematical source or a proposed public corpus addition.
+
+`READING_RECORD.json` separately records every rendered page, displayed complete-page pixel region, actual reading including context, and assessed support. `page_images/RENDER_MANIFEST.json` pins the four independently generated images by byte count/hash. The renderer was `pdftoppm` 26.07.0 at 144 dpi. `render_pages.py` verifies the exact PDF identity and renders only pages 1, 5, 6, and 33. From this package directory, a reader can recreate those page views with:
+
+```sh
+python3 render_pages.py --pdf keeper_inputs/git/collatz/library/maynard_2016_primes_restricted_digits/maynard_2016_primes_restricted_digits.pdf --out rerendered_pages
+```
+
+This is a rendering/reconstruction command, not a mathematical evidence test. Image bytes can depend on renderer version; the retained primary and inspected-image hashes identify this review's actual input and exposure. No independent mathematical code or proof leg was manufactured.
+
+The focused-report requirements in `wiki/verification.md` and `campaign/guides/verification.md` were applied: exact subject, independent context, explicit assumptions, concrete adversarial comparisons, limitations, retained inputs, and a scoped decision. The whole-claim tier checklist and kernel fidelity requirements are inapplicable to this commission. General policy examples did not expand the read set.
+
+## Delivery state
+
+The completed private package contains the report, source map, exact permitted Git inputs, independent page images and their rendering code, original manifests, and exact permitted native operating provenance. `CLOSURE.json` records owned-job closure and residual-file disposition. Listed file contents are not modified after publication.
+
+All rendering/writing commands completed synchronously; no background job or independent writer was created. Scratch residuals are this review's verified input/operating copies and own check records. They remain private and are not mathematical evidence beyond the exact inputs also delivered here. No corpus file or proposed canonical home was edited; root owns retention and integration. No Git commit, hook, repository gate or station validator ran.
+
+Final closure checks reverify the manifest, every retained Git input/excerpt, every native operating copy, and all four inspected-image identities, along with HEAD, STOP absence and own subscriptions. The own subscription table was empty at COMMIT entry (`2026-09-11T09:00:13Z`, acting as the independent verification node), as at the earlier recorded boundaries. Package inspection and reconstruction checks added no primary-page exposure or source-statement comparison. Any final additional own subscription check is recorded in the private closure record and readiness metadata.
+
+The report was checked against the focused-review contract without self-grading for a tier. Required subject/independence facts, scope, explicit assumptions, concrete comparison witnesses and attacks, limitations and unresolved context, input identities, reproduction instructions, and the scoped PASS are present. Finalization corrects only the prior checkpoint's delivery-state wording and retains the examination's mathematical scope and findings unchanged. Own-node lifecycle finish follows readiness publication; its receipt is kept in private continuation rather than editing this frozen report.

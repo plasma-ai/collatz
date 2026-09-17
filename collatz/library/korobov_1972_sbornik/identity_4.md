@@ -53,12 +53,11 @@ and that {a q^x/m} = y/m for the residue y of a q^x modulo m.
 **Read status: claims checked; derivation not verified.** The identity,
 its setting and the window choice were read on the page images of Russian
 pages 654–655 and 657–658 and English pages 659–660 and 662–663 of the
-held copies (SHA-256 `f8d08646…` and `ed8b40d6…`, identified on the source
-digest). The two-line derivation in the proof of Theorem 1 was read on
-the same images but is not verified here. The paper uses the identity to
-reduce digit distribution to the count (3) and hence to the trigonometric
-sums S(P) = Σ_{x=0}^{P−1} e^{2πi a q^x/m} (display (5)); Theorem 1's
-completion of the argument uses properties 1° and 2° of T_τ, which
+held copies (identified on the source digest). The two-line derivation in the
+proof of Theorem 1 was read on the same images but is not verified here. The
+paper uses the identity to reduce digit distribution to the count (3) and hence
+to the trigonometric sums S(P) = Σ_{x=0}^{P−1} e^{2πi a q^x/m} (display (5));
+Theorem 1's completion of the argument uses properties 1° and 2° of T_τ, which
 involve the least non-negative residue h′ of h_2 − h_1 modulo m′.
 
 In the corpus,

@@ -52,14 +52,16 @@ Version 2 statement checked; the native L715 claim records adaptation standing.
 
 Lech Mazur, *Explicit Positive-Density Collatz Convergence in Logarithmic Time*,
 version 2, September 5, 2026, 13 pages. The canonical inspected text is the
-[version 2 PDF](https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf).
-Its SHA-256 is
-`662016da90b3f611b3a796a478818e835406213ed1a47606d99a822ecd617532`.
-The paper is linked rather than bundled. The accompanying
+[version 2 PDF](https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf),
+linked rather than bundled. Inspected edition (not bundled): SHA-256
+`662016da90b3f611b3a796a478818e835406213ed1a47606d99a822ecd617532`, the
+only identity of the edition read. The accompanying
 [formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
 and [version 2 artifact page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
-identify the formal source and its supplied evidence. It is a different paper
-from the same author's
+identify the formal source and its supplied evidence: the public source is
+release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, whose public module
+`CollatzPositiveDensity.lean` is the inspected upstream statement file. This
+paper is different from the same author's
 [[library/mazur_2026_natural_density_log_time/_index|natural-density almost-bounded orbits in logarithmic time]]
 (27 pages, version 2 of July 21, 2026), which concerns descent below a growing
 threshold rather than arrival at 1.

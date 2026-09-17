@@ -18,31 +18,37 @@ updated: 2026-09-14T06:29:28Z
 
 ## Subject and standing
 
-The [verbatim report](assets/REPORT.md) and [clause map](assets/SOURCE_MAP.md)
-record the fresh-context examination identified as
-`main.f2_rj_source_fidelity_v2`, selected `gpt-6-astra` at `max` effort.
-The result is **COMPLETE_WITH_FINDINGS**: an accepted focused source-attribution
-comparison, with no proof verification or claim-tier warrant.
+The [report](assets/REPORT.md) and [clause map](assets/SOURCE_MAP.md)
+record the fresh-context examination by an isolated reviewer seat running
+`gpt-6-astra` at `max` effort. They are the report and clause map as the
+reviewer wrote them, findings theirs. The result is
+**COMPLETE_WITH_FINDINGS**: an accepted focused source-attribution comparison,
+with no proof verification or claim-tier warrant.
 
 The exact subject is commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`: the source card, Theorem 4.9 and
 Corollary 4.10 accounts, and only bytes `[12013,12792)` of the
 `rj_affine_rigidity_program` card. All 779 bytes of that consumer slice were
-assessed for source-facing attribution. Its SHA-256 is
-`6b8198fdc769ebf331c1d73d03d0c445182b7794af04e35ab09fc4c9c252f224`.
+assessed for source-facing attribution.
 The whole consumer was handled opaquely; no surrounding argument was read.
-The [input identities](assets/INPUT_IDENTITIES.json) and exact snapshots under
-`assets/artifacts/subject/` preserve everything needed for this comparison
-without the historical commit, private branches or the full consumer object.
+That commit is not in this repository's history. The exact pages the reviewer
+read are preserved as plain files under `assets/artifacts/subject/` at their
+repository-relative paths, byte for byte as reviewed, including the source
+card's own SHA-256 provenance line for the held PDF: the source card
+`_index.md`, `theorem_4_9.md`, `corollary_4_10.md`, and the consumer slice as
+`consumer_excerpt.txt`. The [input identities](assets/INPUT_IDENTITIES.json)
+map each reviewed path and the consumer slice bounds to those snapshots.
 
-The primary was the held 463520-byte PDF, SHA-256
-`9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`.
+The primary was the held 463520-byte
+[PDF](../../../rudolph_1990_x2_x3_invariant_measures.pdf) on the
+[source card](../../../_index.md).
 Admitted file pages were **1, 2, 3, 4, 5, 10 and 11**, corresponding to printed
 395–399, 404 and 405. On file page 10 only the named Lebesgue measure and the
 opening projection notation received assessment. The
 [read record](assets/PRIMARY_READ_RECORD.json) separates full-page exposure
 from assessed regions, including incidental proof context. It records own
-200-dpi page images and a 400-dpi enlargement of the page-5 measure-class line;
+200-dpi page images and a 400-dpi enlargement of the page-5 measure-class line,
+kept under `assets/artifacts/primary_views/`;
 images controlled the hats and formulas that text extraction lost.
 
 ## Findings and disposition
@@ -78,7 +84,7 @@ qualifications. No AIR+, affine-balance, integer-origin, point-mass or other
 consumer law follows from accepting this source comparison.
 
 Astra's integration accepts completion of the literal comparison and retains
-the qualifications. Custody checks and a selected visual check of the
+the qualifications. Scope checks and a selected visual check of the
 measure-class witness are not a second whole-source examination. The source
 accounts remain author-recorded, with this separately attributed focused review.
 
@@ -92,14 +98,17 @@ drift. Its scientific reads were the three accounts, exact slice and admitted
 primary pages. These attestations support the identified context's independence;
 they do not certify provider history or the author's earlier reading record.
 
-The report, clause map, source snapshots, raw slice and primary views are
-verbatim. The read and identity JSON files are **portable metadata editions**
-with mechanical path/tool-location changes and runtime-only manifest provenance
-removed. The [retention manifest](assets/RETENTION.json) records file hashes,
-original metadata identities and every reduction or path change. Scientific
-observations, coverage, independence and verdicts remain attributed to the
-original reviewer. No launch commands, allocations, inboxes, process logs or
-private session files are retained or required.
+The report, clause map, source snapshots, raw slice and primary views are the
+reviewer's, findings theirs. The read and identity JSON files are **portable
+metadata editions**: they identify the subject by its revision, its
+repository-relative paths and the snapshots under `assets/artifacts/subject/`,
+carry no runtime-only manifest provenance, and each file's `retention_edition`
+member states that standing. The read record's render commands name the held
+PDF at its repository path, the same primary the reviewer read from a working
+copy that is not kept. Scientific observations, coverage, independence and
+verdicts remain attributed to the original reviewer. No launch commands,
+allocations, inboxes, process logs or private session files are retained or
+required.
 
 ## Rechecking the retained subject
 
@@ -109,8 +118,9 @@ From the repository root, with the shared tools installed:
 uv run --no-sync python collatz/library/rudolph_1990_x2_x3_invariant_measures/evidence/main.py
 ```
 
-This checks retained bytes and scope metadata only, not mathematical truth.
+This checks that the retained snapshots, primary views and scope metadata are
+present and consistent, not mathematical truth.
 To repeat the literal comparison, use the PDF, selected pages and clause map.
 The report and portable read record give the Poppler 26.07.0 page-limited
 commands and the page-5 crop parameters. Reproduce into scratch or on a copy;
-successful rendering and matching image hashes do not verify the printed proofs.
+successful rendering does not verify the printed proofs.

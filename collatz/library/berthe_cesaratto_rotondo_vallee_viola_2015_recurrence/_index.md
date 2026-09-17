@@ -43,15 +43,15 @@ Crossref gives the editors, the pages and the ISBNs 978-3-662-48056-4 and
 hal-01199096's, whose metadata give the series Lecture Notes in Computer
 Science, volume 9234, pages 116–128. The inspected copy is the author copy on
 Valérie Berthé's page, the file the corpus's two verification reports link
-(`https://www.irif.fr/~berthe/Articles/mfcs.pdf`), held here as
+(`https://www.irif.fr/~berthe/Articles/mfcs.pdf`). Held as
 [berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf](berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf):
 442,157 bytes, SHA-256
-`4163ecbc1362239e667042dece68fae579e1205738bb7163f732591aee1edd7e`, 13 pages
-numbered 1–13 by the authors, pdfTeX, created 12 June 2015, with no LNCS header,
-copyright line or printed usage notice; the statements below were read on its
-page images, and page numbers are the author copy's (Proposition 2 is on page
-3). The LNCS version of record, with its pagination 116–128, and the HAL deposit
-hal-01199096 were not inspected. The paper belongs beside
+`4163ecbc1362239e667042dece68fae579e1205738bb7163f732591aee1edd7e`. It has
+13 pages numbered 1–13 by the authors, pdfTeX, created 12 June 2015, with no
+LNCS header, copyright line or printed usage notice; the statements below were
+read on its page images, and page numbers are the author copy's (Proposition 2
+is on page 3). The LNCS version of record, with its pagination 116–128, and the
+HAL deposit hal-01199096 were not inspected. The paper belongs beside
 [[library/berthe_holton_zamboni_2006_initial_powers/_index|Berthé–Holton–Zamboni
 (2006)]], the Berthé card the same reports consume for the initial-power side of
 the L583 and L584 plateau statements.

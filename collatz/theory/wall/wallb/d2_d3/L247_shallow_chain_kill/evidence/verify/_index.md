@@ -53,7 +53,15 @@ verbatim by the commissioning manager, with one location-adaptation in
 `leg_a_author_rerun.sh`: the repo root is resolved via
 `git rev-parse --show-toplevel` and scratch goes to a temp directory
 where the seed layout used node-dir paths. The graded report is
-preserved beside the legs as `report.txt`.
+preserved beside the legs as `report.txt`. Revision
+`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
+history. The reviewed pages at it are preserved as plain files under
+`../assets/frozen_subject_9c3fef71/`: `_index.md.txt`, `_proof.md.txt`,
+`doors__index.md.txt`, `doors_finite_u_extension__index.md.txt`,
+`doors_margin_events__index.md.txt`, `evidence__index.md.txt` and
+`evidence_main.py.txt`, each mapped to its original path in
+`provenance.json` there; the author program that leg A replays is the archive
+in `../assets/frozen_author_rerun/`.
 
 **What it re-establishes.** The committed exhibits reproduce from
 pinned bytes — including the fact, load-bearing for the (c)-leg
@@ -92,6 +100,21 @@ obsolete `standing: stale` marker and retained **tier 0**, because
 clause (e)'s current reading still fails on tier-0 L196, L200 and L558.
 These legs warrant no promotion. The author-evidence rerun leg of that
 channel is deliberately not adopted: `../main.py` already is that leg.
+Revision `516e138917a80a8d9eecd321dd40236f87efafa1` is not in the
+repository's history. The reviewed pages at it are preserved as plain
+files under `../assets/frozen_subject_516e1389/`: `_index.md.txt`,
+`_proof.md.txt`, `doors__index.md.txt`,
+`doors_finite_u_extension__index.md.txt`,
+`doors_margin_events__index.md.txt`, `evidence__index.md.txt`,
+`evidence_main.py.txt`, `leads__index.md.txt`,
+`leads_backstep_rotation_coding__index.md.txt`,
+`leads_backstep_rotation_coding_evidence__index.md.txt` and
+`leads_backstep_rotation_coding_evidence_main.py.txt`, each mapped to
+its original path in `provenance.json` there. The `DIGEST_R12` and
+`DIGEST_R16` constants in both frozen `evidence_main.py.txt` copies are
+sha256 digests of the computed r = 12, 16 chain-start integers, the
+expected values of the deterministic constructor, not digests of any
+file.
 
 **Running it.** `bash run_all.sh` (exit 0 = all legs pass; exact
 integer arithmetic; per-leg rerun instructions in `README.txt`).

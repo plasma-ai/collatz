@@ -18,7 +18,8 @@ updated: 2026-09-14T10:31:27Z
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/main.py|main.py]]: ...
 
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion/]]: L3's completed non-author clean gate and eligible tier-2 promotion
-decision at dcf6bc8f, with exact pins and disclosed portable projections.
+decision at dcf6bc8f, cited by revision, with disclosed portable
+editions.
 
 ***
 
@@ -29,7 +30,7 @@ frozen prose and `Collatz.L3.statement`. The distinct grader
 shared scope, all five clauses, their consequence sentences and their
 conjunction. The [examiner report](assets/examiner/REPORT.md), its
 [exact structured report](assets/examiner/REPORT.json), the
-[exact grade](assets/grader/GRADING.md) and
+[grade](assets/grader/GRADING.md) and
 [exact structured grade](assets/grader/GRADING.json) retain the reasoning,
 scope and qualifications.
 
@@ -42,8 +43,8 @@ mechanically; this filing adds no examination or verification run.
 
 ## Clean gate and promotion
 
-The [exact portable clean-gate summary](promotion/CLEAN_GATE_SUMMARY.md.txt)
-and [structured gate record](promotion/CLEAN_GATE_RECORD.json) retain the
+The [clean-gate summary](promotion/CLEAN_GATE_SUMMARY.md) and
+[structured gate record](promotion/CLEAN_GATE_RECORD.json) retain the
 completed non-author check at that revision, whose Lean subtree is
 `bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. The clean build and audit
 passed for 11,333 constants, 557 modules and 32 claims. The refusal self-test
@@ -54,18 +55,18 @@ The
 [[theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/promotion/_index|promotion filing]]
 retains Fable's decision and
 its [explicit portable projection](promotion/PROJECTION.json). Its scientific,
-tier, filing-condition, validity, role-disclosure and disclosed-limit sections
-are unchanged. Only routing and machine-local locations are projected out.
-Fable's operator role, distinct sessions and shared model family with the
-grader remain disclosed. The exact statement and Lean field, pinned Lean
-subtree, existing assets and BINDINGS.json must remain unchanged under the
-decision's validity predicate.
+tier, filing-condition, role-disclosure and disclosed-limit sections are
+unchanged; the projection lists every edition change, including the
+revision-citation edition described below. Fable's operator role, distinct
+sessions and shared model family with the grader remain disclosed. The
+statement and Lean field, the pinned Lean subtree, and the retained evidence
+as filed at that revision must remain unchanged under the decision's validity
+predicate, which admits later disclosed editions of the integrator's records.
 
-These records are outside assets/. The existing assets, BINDINGS.json,
-FILING.json and main.py remain byte-identical. The entrypoint does not bind
-or execute the new promotion records. Historical tier-1 and pending-filing
-descriptions in the frozen inputs describe their original dates; the current
-decision is recorded separately here.
+These records are outside assets/. The entrypoint does not bind or execute
+the promotion records. Historical tier-1 and pending-filing descriptions in
+the frozen inputs describe their original dates; the current decision is
+recorded separately here.
 
 ## Exact subject and interpretation
 
@@ -73,14 +74,21 @@ The examined isolated revision is
 `baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
 `3727c5903f32f27abdf9aab4504dcba3b5d9c391`; its supplied canonical origin is
 `a92459adfe86c2201a19b0412a57610affb600c9`, tree
-`4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`.
+`4376b3cd1a24c5f14b5dcc58527126c2b013f0b7`. The examined revision is an
+isolated worktree commit and is not in this repository's history; the exact
+subject files it examined (the six files under
+`assets/examiner/keeper/subject/`) are preserved as plain files, its other
+reads are listed by path in
+[ACTUAL_READS.json](assets/examiner/ACTUAL_READS.json), and the canonical
+origin is in the history.
 The target is `Collatz.L3.claim : Collatz.L3.statement`.
 [PROSE_STATEMENT.yaml](assets/examiner/keeper/subject/PROSE_STATEMENT.yaml)
 retains the exact 868-byte statement field;
 [FORMAL_SURFACE.lean](assets/examiner/keeper/subject/FORMAL_SURFACE.lean)
 retains the exact 3072-byte semantic surface.
 [SUBJECT_ORIGIN.json](assets/examiner/keeper/subject/SUBJECT_ORIGIN.json)
-identifies the eleven declaration bodies and their source paths and hashes.
+identifies the eleven declaration bodies, their source paths and first lines
+at the canonical origin.
 
 The accepted reading uses positive-length nonzero closed shortcut traversals,
 counts odd visits with their multiplicities, and takes the attained minimum
@@ -105,37 +113,52 @@ still lacks its primary report and exact historical subject. The current
 whole-statement fidelity record has its own exact subject and does not repair
 that older record by implication.
 
-## Filing identities and portable editions
+## Preserved snapshots and portable editions
 
 | Retained component | Filing treatment |
 | --- | --- |
-| Examiner REPORT.json and all ten keeper files | Exact original bytes; two policy inputs are filed as .md.txt and restored under their original names for execution |
-| Examiner REPORT.md | Disclosed portable command paths and integrator notices; its transformations reconstruct the exact graded original |
-| Examiner ACTUAL_READS.json | Portable edition with archived-copy references; all 31 observed rows, hashes, purposes and matching flags preserved |
-| Grader GRADING.md and GRADING.json | Exact original bytes |
-| Grader ACTUAL_READS.json | Disclosed portable edition; all 17 observed rows, hashes, byte counts, purposes and ordering preserved, plus its separate hash-only touch |
-| Nine supplied scientific grading inputs | Exact bytes, including subject, kernel and dependency metadata; the two policy copies are filed as .md.txt |
+| Examiner REPORT.json and all ten keeper files | Byte-identical to the filing at dcf6bc8f; two policy inputs are filed as .md.txt and restored under their original names for execution |
+| Examiner REPORT.md | Disclosed portable edition; RETENTION.json lists every edition change |
+| Examiner ACTUAL_READS.json | Portable edition with archived-copy references; all 31 observed rows, purposes, namespaces and revisions preserved |
+| Grader GRADING.json | Byte-identical to the filing at dcf6bc8f |
+| Grader GRADING.md | Disclosed portable edition; RETENTION.json lists every edition change |
+| Grader ACTUAL_READS.json | Disclosed portable edition; all 17 observed rows, purposes and ordering preserved, plus its separate hash-only touch |
+| Nine supplied scientific grading inputs | Byte-identical to the filing at dcf6bc8f, including subject, kernel and dependency metadata; the two policy copies are filed as .md.txt |
 | Lean environment files | Exact pinned toolchain and package manifest, with the nine package revisions |
-| Clean gate and promotion | Exact gate summary and disclosed portable gate/decision records outside the unchanged assets directory |
+| Clean gate and promotion | Disclosed portable gate and decision records outside the assets directory |
 
-The sealed original examiner REPORT.md has SHA-256
-`1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964`;
-the exact grader GRADING.md has SHA-256
-`9f45f8a054e71e8968aa99d034e2a638f8dec63d746bc05b341339ddabf9c5de`.
-[Examiner RETENTION.json](assets/examiner/RETENTION.json) records all thirteen
-original examiner identities, the earlier portable editions and every report
-edition change. [Grader RETENTION.json](assets/grader/RETENTION.json) records
-all original grade identities, every inventory change and the exact 22
-installed scientific input paths. The grade applies to the sealed originals,
-including the original REPORT.md, rather than to a later filing edition.
-Historical references to later grading in unchanged examiner prose or
+Retained records cite the revision they reviewed and repository-relative
+paths; they do not pin repository files by digest. Three groups of files stay
+byte-identical as preserved snapshots because they are the reviewed and
+grading subject, not custody of it: the examiner's sealed keeper program with
+its subject packet (the ten files under `assets/examiner/keeper/`, whose
+`check.py` guards its own six subject inputs and whose `SUBJECT_ORIGIN.json`
+identifies the declaration bodies the grader confirmed at the canonical
+origin), the grader's structured grade (`GRADING.json`, kept as the grader
+wrote it), and the nine `grading_inputs/` files the grader read. Changing any
+of them would change what the examiner ran, what the grader graded, or what
+the grader found. The integrator's wrappers around them,
+[BINDINGS.json](assets/BINDINGS.json), [FILING.json](assets/FILING.json),
+both RETENTION.json files, both ACTUAL_READS.json files, the examiner
+REPORT.md and grader GRADING.md notices and the promotion records, cite
+revisions and paths instead.
+
+[Examiner RETENTION.json](assets/examiner/RETENTION.json) lists the thirteen
+original examiner files, every report edition change with its old and new
+text, and the read-inventory changes. [Grader
+RETENTION.json](assets/grader/RETENTION.json) lists the original grade files,
+every grade and inventory edition change and the 22 installed scientific input
+paths. The grade applies to the sealed originals, including the original
+REPORT.md, rather than to a later filing edition; the retained REPORT.md and
+GRADING.md are disclosed editions whose changes the two RETENTION.json files
+list. Historical references to later grading in unchanged examiner prose or
 REPORT.json describe that report at completion; the integrator notice records
 the subsequent acceptance.
 
 The [examiner inventory](assets/examiner/ACTUAL_READS.json) and
 [grader inventory](assets/grader/ACTUAL_READS.json) distinguish repository,
-pinned Mathlib and private environment identities. Operating records are
-identified by hash and purpose; their private bodies are not corpus inputs.
+pinned Mathlib and private environment reads. Operating records are
+identified by path and purpose; their private bodies are not corpus inputs.
 The historical ASSIGNMENT_DRAFT.md is an exact frozen input, not an active
 instruction.
 
@@ -143,16 +166,16 @@ instruction.
 original input name and maps all ten keeper files into a reconstructed tree.
 The four policy copies are immutable quoted text assets with a `.md.txt`
 suffix: their wiki-relative links retain their original meaning without being
-interpreted as links from this filing location. Their bytes and original
-hashes are unchanged. Both read inventories point to the actual archived
-copies; original input names in the frozen reports are resolved by this map.
+interpreted as links from this filing location. Both read inventories point to
+the actual archived copies; original input names in the frozen reports are
+resolved by this map.
 
 Historical command and operating-location metadata use explicit role-relative
 descriptors: a role identity, the historical workspace layout and an artifact
-name. The driver renders the two original command passages in memory solely
-to verify the sealed report's digest. It never executes those passages,
-consults those historical locations or treats them as external dependencies.
-The descriptors are readable structural provenance, not encoded paths.
+name. They describe the two original command passages of the sealed report.
+The driver never executes those passages, consults those historical locations
+or treats them as external dependencies. The descriptors are readable
+structural provenance, not encoded paths.
 
 The [kernel-surface input](assets/grading_inputs/KERNEL_SURFACE.json) retains
 the L3 generated row and the
@@ -175,21 +198,22 @@ and package dependencies available, run:
 .venv/bin/python collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/main.py
 ```
 
-The [integrator-written entrypoint](main.py) checks the complete retained asset
-file set and hashes against [BINDINGS.json](assets/BINDINGS.json), reconstructs
-the exact original examiner report from the portable edition, and verifies
-that the exact grade identifies that original. It checks the current statement
-field, all eleven declaration bodies, their three complete defining files,
-the Lean environment files and the recorded L3 manifest row. Whole-file
-identity checks guard namespace and import changes as well as declaration
-body changes. The recorded integration basis is
-`fcd0043caac56042c2b44944163ba2b878e224c9`; no adopted commit identity is
-invented by the driver. A changed binding fails and requires an explicit
-filing decision.
+The [integrator-written entrypoint](main.py) reads
+[BINDINGS.json](assets/BINDINGS.json) and compares the current bytes of the
+three complete defining files and the two Lean environment files with
+`git show a92459ad:<path>`, the canonical origin the examined subject was
+extracted from. It checks that the current statement field equals the
+retained PROSE_STATEMENT.yaml and the same field at that revision, that all
+eleven declaration bodies still extract by name with their recorded lengths,
+and that the current L3 manifest row equals the recorded row. Whole-file
+comparison guards namespace and import changes as well as declaration body
+changes. These files are byte-identical at the canonical origin, the recorded
+integration basis `fcd0043caac56042c2b44944163ba2b878e224c9` and the promotion
+revision. A changed binding fails and requires an explicit filing decision.
 
-After these identity checks, the driver creates an owned temporary directory
-and restores all ten keeper files under their original names, checking their
-bytes against the sealed identities. It runs the unchanged
+After these binding checks, the driver creates an owned temporary directory
+and restores all ten keeper files under their original names from the filing
+map. It runs the unchanged
 [Python keeper](assets/examiner/keeper/check.py) from that reconstructed tree,
 then elaborates its frozen FORMAL_SURFACE.lean and
 [FidelityChecks.lean](assets/examiner/keeper/FidelityChecks.lean) with

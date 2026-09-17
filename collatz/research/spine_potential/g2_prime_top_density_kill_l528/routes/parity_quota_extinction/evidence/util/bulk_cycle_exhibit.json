@@ -1,5 +1,6 @@
 {
   "A_fixed_point": "-7256/139",
+  "digest_note": "cycle_certificate_sha256 is, for each K row, the digest of the computed cycle transition rows (one line per transition: t, i, b_mod, phase, d_prev, d_next, b_lift, j, child_b_mod, fuel), not of a repository file",
   "elapsed_seconds": 5.738522917003138,
   "fixed_point_returns": "-7256/139",
   "four_state_rational_exhibit": [

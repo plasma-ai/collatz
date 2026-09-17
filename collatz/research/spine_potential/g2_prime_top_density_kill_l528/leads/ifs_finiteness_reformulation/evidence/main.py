@@ -14,7 +14,8 @@ assertion):
      residue from the finite deposit ledger (never the constructor's
      formulas), re-executes the forward block recurrence on every leaf, and
      checks leaf disjointness plus the exact tiling of all code-prefix
-     units, against the pinned certificate SHA-256.
+     units, and compares the SHA-256 of the computed certificate stream
+     with its expected value.
   3. util/twin_control.py — sign-site control: the plus-lane all-zero
      cylinder dies (first misses [4, 2^60] at depth 21) while the twin
      (3x-1) all-zero cylinder is +4 mod 8^j at every depth and never dies —
@@ -22,7 +23,7 @@ assertion):
 
 Exit 0 = all three legs green. Expected runtime: under a minute (the
 audit leg dominates). --quick runs the same legs over [4, 2^40] without
-the pinned full-range expectations (~seconds).
+the full-range expected values (~seconds).
 
 This is tier-0 lead evidence for a finite interval only: it proves nothing
 about L528 outside the bounded computation.
@@ -42,6 +43,8 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / "output"
 
 FULL_UPPER = 2**60
+# SHA-256 of the computed certificate stream (uncompressed JSONL) over
+# [4, 2^60]; a digest of the run's own output.
 FULL_SHA = "26fa495a5c5f4d1d1347919331db9255850f245acef765af3b9607165298acd1"
 FULL_LEAVES = 324156
 FULL_MAX_DEPTH = 25
@@ -56,7 +59,7 @@ def run(leg: list[str]) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true",
-                    help="bounded [4, 2^40] run without full-range pins")
+                    help="bounded [4, 2^40] run without full-range expected values")
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
 

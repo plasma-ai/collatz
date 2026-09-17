@@ -85,8 +85,8 @@ working tree, private reasoning, messages, or motivating narrative was read,
 and no sibling approach beyond the admitted subject was consulted.
 
 The only additional corpus content was the committed dependency ledger,
-`math/lemmas.md`, whose assessed copy had SHA-256
-`569b604859227ee8a521e170ee6a5bfe0ae956d81b4e96f4dc6c30e572f79969`.
+`math/lemmas.md`, assessed as committed at
+`4ff169c58c30fe570a11fc80fc45dfb36ee5e523`.
 
 ## C1 (a) restatement
 

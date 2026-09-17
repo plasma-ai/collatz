@@ -44,14 +44,13 @@ j < (2q_k ‖q_k α‖)^{−1/2}.
 
 **Read status: claims checked; proof not verified.** The statement was
 read on the page image of page 5 and the quoted step on the page image
-of page 6 of the arXiv PDF (SHA-256 `b2120ab4…`, identified on the
-source digest); the reference list was read in the text layer. The
-proof (pages 6–7) separates the terms with ‖nα‖ < 1/(2n), which the
-Legendre step confines to multiples of the q_k, from the rest, handled
-by summation by parts against
-[[library/borda_2023_reciprocals_fractional_parts/theorem_3|Theorem 3]];
-it was read for structure only, and the deduction q_k | n from
-Legendre's theorem was not checked here.
+of page 6 of the arXiv PDF (identified on the source digest); the reference list
+was read in the text layer. The proof (pages 6–7) separates the terms with ‖nα‖
+< 1/(2n), which the Legendre step confines to multiples of the q_k, from the
+rest, handled by summation by parts against
+[[library/borda_2023_reciprocals_fractional_parts/theorem_3|Theorem 3]]; it was
+read for structure only, and the deduction q_k | n from Legendre's theorem was
+not checked here.
 
 Use.
 [[research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]

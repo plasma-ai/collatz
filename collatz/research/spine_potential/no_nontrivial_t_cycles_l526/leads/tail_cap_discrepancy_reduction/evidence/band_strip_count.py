@@ -50,7 +50,6 @@ strip only implies and is not implied by.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from fractions import Fraction
 from itertools import product
@@ -289,11 +288,6 @@ result = {
         "threshold": [THRESH.numerator, THRESH.denominator],
         "min_band_length": 24,
         "lambda_sliver_excluded": float(lam_all - lam_cut),
-    },
-    "sources_sha256": {
-        "tail_cap_lead": hashlib.sha256(
-            (repo / "collatz/research/spine_potential/no_nontrivial_t_cycles_l526/leads"
-                    "/tail_cap_discrepancy_reduction/_index.md").read_bytes()).hexdigest(),
     },
     "identity_population": {"enumerated_words": rows, "long_words": len(long_cases)},
     "bound": {"sum_cap": [total_cap.numerator, total_cap.denominator],

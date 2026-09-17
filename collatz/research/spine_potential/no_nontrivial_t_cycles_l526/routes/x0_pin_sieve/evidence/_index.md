@@ -42,13 +42,13 @@ exact.
 ***
 
 `pin_sieve_probe/` -- exact integer re-derivation, stdlib Python
-(`probe.py`; receipts `result.json`, hashes `SHA256SUMS.txt`): the j = 5
-demo (pin class 4541 mod 7153 vs window (0, 2173], candidate set
-empty), the twin control (classes 4 mod 13 and 17 mod 7153; realized
-x_0 = 17 inhabits its window), and the bounded executable witnesses
-(periods 1..64) accompanying the nonautonomy obstruction's all-period
-proof in the route entry. Deterministic; every verdict comparison is
-exact integer arithmetic.
+(`probe.py`; receipts `result.json`): the j = 5 demo (pin class 4541
+mod 7153 vs window (0, 2173], candidate set empty), the twin control
+(classes 4 mod 13 and 17 mod 7153; realized x_0 = 17 inhabits its
+window), and the bounded executable witnesses (periods 1..64)
+accompanying the nonautonomy obstruction's all-period proof in the
+route entry. Deterministic; every verdict comparison is exact integer
+arithmetic.
 
 `sign_preflight/` -- the cell-sign preflight (`sign_preflight.py`;
 receipts `sign_preflight.json`, stdout): exact power comparisons

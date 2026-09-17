@@ -79,8 +79,8 @@ depending only on m mod rho.
 
 **Read status: claims checked; proofs not verified.** Theorems 3.109 and
 3.112 with Definitions 3.94 and 3.111 were read on the page images of
-pages 143 and 148–150 of the web edition (SHA-256 `3926a8b1…`,
-identified on the source digest); Theorem 3.23 and the graph
+pages 143 and 148–150 of the web edition (identified on the
+source digest); Theorem 3.23 and the graph
 definitions were read in the text layer. The proof of Theorem 3.109
 (page 149) is a variant of that of Theorem 3.108, using that in a
 strongly connected G(A) every long maximum-weight path crosses the

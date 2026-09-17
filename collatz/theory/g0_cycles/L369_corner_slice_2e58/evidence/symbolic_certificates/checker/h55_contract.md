@@ -42,18 +42,11 @@ It rebuilds the logarithm/Lambda bounds, 400-bit sandwich, floor, T220,
 200 band edges and their tie guards, floor-correction/scale guards, and
 the strict BUDGET tail guard. No cached success or decimal approximation
 selects a candidate. The complete parameter record is compared with this
-fresh result, including its JSON types. V2 also pins the exact shared source
-identities:
-
-| File | SHA256 |
-| --- | --- |
-| `bounded_scanner/util/certified.py` | `c1bfb9091bc7d023a7ee807e2d94de42097b4e694fafe2d1ed2408f1c0a3995b` |
-| `util/corner_kernel.py` | `7dc9324029f71ab0f32f863878fa8bd7b96a94654104f7c067984457a8d9162b` |
-
-The paths in the table are relative to L369's evidence home. These shared
-numerical premises are distinguished from the checker's own acceptance work.
-The v1 path keeps its original input pins, supported heights, certificate and
-conditional-annotation semantics. V1 does not silently admit h55.
+fresh result, including its JSON types. Both source files are read from the
+repository tree by path. These shared numerical premises are distinguished
+from the checker's own acceptance work. The v1 path keeps its original
+retained inputs, supported heights, certificate and conditional-annotation
+semantics. V1 does not silently admit h55.
 
 ## Manifest and CLI
 
@@ -189,8 +182,7 @@ The global stages remain:
 
 1. Manifest format, exact keys/types, canonical residues, sorting and binding
    schema. No input path is opened here.
-2. Re-executed constants, numerical source identity, h55 domain and clipped
-   support containment.
+2. Re-executed constants, h55 domain and clipped support containment.
 3. Every forced prefix, recomputed from its residue, with `m>=c_n+1`.
 4. Every unconditional certificate at its proper extremal member, all depth
    bounds, nonempty orbit objects, and rejection of every nonnull h55 ALPHA.
@@ -247,7 +239,7 @@ controls are author constructions, not measurements of another producer.
 | [Complete refinement](assets/h55/valid_refined_2e55.json) | 15 | 3841287 | 0 |
 
 The complete refinement has 14 DIP objects, 166871 BUDGET objects, 73 PINCH
-classes and no residual leaf. Its manifest occupies 40895875 bytes. The
+classes and no residual leaf. Its manifest occupies 40895788 bytes. The
 retained input occupies 16723 metadata bytes and 27614981 compressed witness
 bytes. These are control-artifact sizes; no compression optimality or
 scalability conclusion follows. Forced-prefix construction performs 95912
@@ -270,17 +262,6 @@ all 3841302 candidates. S contributes zero pointwise D/B replay blocks. A
 separate positive input control changes the first two records to valid B/D
 witnesses, recomputes their complete metadata, and checks both direct witness
 replay and the returned work accounting.
-
-The stored byte identities are:
-
-| File under `assets/h55/` | Bytes | SHA256 |
-| --- | --- | --- |
-| `case_2e55.json` | 16723 | `af479cf87b7df07d959484ea1a96f0433828baa7dc548386536c9838a944cd0f` |
-| `case_2e55.tsv.gz` | 27614981 | `c8ba7122e5616cee7527b9ad8f88bd441e772c785c4ff5091545debb4925ea3f` |
-| `valid_partial_2e55.json` | 9684 | `4eb5a45f2b049f5928e7587e86da3b4e760fbda7df8265e61a4dd0ebfb3a4df7` |
-| `valid_certified_partial_2e55.json` | 10359 | `9d316893a9b0db821ea23b70a15dcef134c4e6cc6eb325d26f1e86985510312e` |
-| `valid_pilot_2e55.json` | 1204412 | `b5166b2d8ec5f6aefc2478aa28beca59b4fdb65d514cefa8f4942e98cf45890d` |
-| `valid_refined_2e55.json` | 40895875 | `3d766eee1f173ec79d0b97232ca273175c2af8fa9ccfe11afce933cbc0e50767` |
 
 [test_h55.py](test_h55.py) exercises the production CLI and API on these
 complete real-domain inputs. Its faults include matching-hash omitted,
@@ -305,13 +286,13 @@ defects:
   the last candidate rejects at stage 9, at the final expected input record.
   The altered byte hashes and sizes agree; zero residual cannot skip exhaustion.
 
-The complete entry point runs 54 author controls, including the complete all-S
+The complete entry point runs 53 author controls, including the complete all-S
 positive case with maximum D/B depth zero, a wrongly reported positive maximum,
 and mixed D/B/S accounting. These cases preserve the complete real-domain
 stream; S contributes no witness replay work or exclusion credit. The retained
 self-made controls do not substitute for acceptance of the actual retained numerical
-input and symbolic manifest. That pairing, its exact identities and
-the separate old production-manifest regressions are recorded in the
+input and symbolic manifest. That pairing and the separate old
+production-manifest regressions are recorded in the
 [symbolic lead](../../../../../../research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/symbolic_prefix_certificates/_index.md).
 
 ## Rerun and resources
@@ -377,4 +358,4 @@ This separate reconstruction check passed for all six files. It includes the
 fixed 10000-node pilot and the complete fixture's 2000000-node ceiling. It
 returns zero exactly when all reconstructed files equal the retained bytes;
 its comparison is not a substitute for production acceptance. It takes about
-half a minute on a prepared machine and is separate from the 54-test suite.
+half a minute on a prepared machine and is separate from the 53-test suite.

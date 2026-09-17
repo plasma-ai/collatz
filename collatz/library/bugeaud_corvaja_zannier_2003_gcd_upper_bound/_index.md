@@ -23,6 +23,11 @@ updated: 2026-09-11T05:35:34Z
 
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf]] is the canonical source.
 
+Held as
+[bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf](bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf):
+108,570 bytes, SHA-256
+`e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`.
+
 ## Digest and reading status
 
 Yann Bugeaud, Pietro Corvaja, and Umberto Zannier, *An upper bound for the

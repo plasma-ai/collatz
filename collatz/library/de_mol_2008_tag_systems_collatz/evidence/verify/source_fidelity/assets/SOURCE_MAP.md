@@ -2,17 +2,14 @@
 
 Subject commit `6655b1716df715c0c7e36b51b1c4d3f763bec682`, tree
 `d171f031f7c235b7330dc8dcd179c8854989bbb9`.
-Primary SHA-256
-`72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`;
-only one-based file pages 1, 2, 5, 6, 7, 8.
+Primary: only one-based file pages 1, 2, 5, 6, 7, 8.
 
 Exact path keys used below:
 
 - **S** = `collatz/library/de_mol_2008_tag_systems_collatz/_index.md`.
 - **T** = `collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md`.
 - **C** = `collatz/theory/models_computation/L17_tag_system_equivalence/_index.md`,
-  only whole-object bytes `[5756,6344)`, excerpt SHA-256
-  `f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc`.
+  only whole-object bytes `[5756,6344)`, excerpt.
 
 S/T locators are inclusive source line numbers, obtained from the full frozen
 files. C locators are **half-open relative byte intervals** in the raw excerpt;
@@ -39,7 +36,7 @@ images supply the exact typography.
 | --- | --- | --- | --- |
 | L01 | S28; T16: author and title | File p. 1 title: *Tag systems and Collatz-like functions*; author Liesbeth De Mol. | MATCH. Journal citation/history is separated in N01. |
 | L02 | S34–37; T17: held manuscript date/footer | File p. 1 footer: “Preprint submitted to Theoretical Computer Science”; “22nd October 2007”. | MATCH. This supports the manuscript identity and displayed date, not a journal-edition comparison. |
-| L03 | S34,41–44; T17: 17 pages, bytes/hash, password-free reading | `pdfinfo`: Pages 17, Encrypted no, File size 196655 bytes; independently hashed retained PDF has the commissioned SHA-256. All selected pages rendered without password. | MATCH for those mechanical facts. “Original filename” is historical context, N01. |
+| L03 | S34,41–44; T17: 17 pages, bytes/hash, password-free reading | `pdfinfo`: Pages 17, Encrypted no, File size 196655 bytes; the retained PDF is the commissioned primary. All selected pages rendered without password. | MATCH for those mechanical facts. “Original filename” is historical context, N01. |
 | L04 | S37–39,61–64; T17–25: file pagination and section locations | Images: file p. 1 title page without numeric label; file pp. 2,5,6,7,8 have the corresponding printed numbers. Section 1.1 starts on 2; section 2 opens on 5 and continues on 6; section 2.1/theorem/rules/displays are on 7, counts/explanation/final paragraph on 8 before 2.2. | MATCH. No positions on other pages or journal pages were inspected. |
 | L05 | T29–31: theorem's function name | P. 7, Theorem 2.1: “The function C(n)”. | MATCH. The quotation retains C rather than substituting C-prime. |
 | L06 | T31: reducibility wording and system name | P. 7, same sentence: “is reducible to a tag system” followed by `T_C`. | MATCH. No stronger kind of equivalence, uniqueness, or correctness claim is supplied by this comparison. |

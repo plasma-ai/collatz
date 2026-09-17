@@ -48,12 +48,12 @@ records give different total page counts (Springer "IX, 191", zbMATH
 "viii, 185 p."); neither count is verified here.
 
 The full text is subscription content and is not held. Held here is
-Springer's free preview of chapter 5,
-[nishioka_1996_lnm1631_preview.pdf](nishioka_1996_lnm1631_preview.pdf)
-(`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`): 84,220
-bytes, SHA-256
-`391f5f85a141f86fc4cbcafc575a3bff0c30a19e964acd4be3b85705a02b4b0e`, two
-page images with a text layer, printed pages 150–151: the chapter title,
+Springer's free preview of chapter 5
+(`https://page-one.springer.com/pdf/preview/10.1007/BFb0093677`). Held as
+[nishioka_1996_lnm1631_preview.pdf](nishioka_1996_lnm1631_preview.pdf):
+84,220 bytes, SHA-256
+`391f5f85a141f86fc4cbcafc575a3bff0c30a19e964acd4be3b85705a02b4b0e`. It is
+two page images with a text layer, printed pages 150–151: the chapter title,
 section 5.1 "Regular sequences", the definitions of the q-kernel and of
 q-regular sequences over a commutative Noetherian ring R, the operators
 τ_a s(n) = s(qn + a), and Theorem 5.1.1 (four equivalent forms of

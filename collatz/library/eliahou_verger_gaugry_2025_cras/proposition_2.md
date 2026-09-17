@@ -37,9 +37,8 @@ Moreover, we have a_0 = 2n_0 − 3n_1 and a_0 ≡ n_1 mod 2.
 
 **Read status: claims checked; proof read, not verified.** Statement and
 proof were read on the page image of printed page 331 of the version of
-record (SHA-256 `c60e9aac…`) and of arXiv page 2 (SHA-256
-`578449b0…`), both identified on the source digest. The proof is the
-display n_0 = (1/2)(a_k (3/2)^k + ⋯ + a_1 (3/2) + a_0) =
+record and of arXiv page 2, both identified on the source digest. The proof is
+the display n_0 = (1/2)(a_k (3/2)^k + ⋯ + a_1 (3/2) + a_0) =
 ((1/2)(a_k (3/2)^{k−1} + ⋯ + a_1)) · 3/2 + a_0/2, whence
 a_0 ≡ 2n_0 mod 3 and ⟨n_1⟩ = a_k ⋯ a_1.
 

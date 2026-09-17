@@ -12,353 +12,291 @@
     8
   ],
   "report_and_map": "Verbatim. Later live source-card edits are not subjects of these examinations.",
-  "metadata_policy": "Metadata editions disclose mechanical path/tool-location changes and omit runtime-only commissioning identities. Original scientific observations, read coverage, independence attestations, input identities, source snapshots and consumer slice bytes are preserved. Original metadata hashes identify provenance; reconstructing the scientific comparison needs no private branch, original manifest, launch record or session artifact.",
-  "original_metadata_identities": {
-    "INPUT_IDENTITIES.json": {
-      "bytes": 5992,
-      "sha256": "fc9183fb5033070a339979a237e01aa84d7c381608fad30a82b8e4235e4ef18d"
-    },
-    "PRIMARY_READ_RECORD.json": {
-      "bytes": 25745,
-      "sha256": "1c4012ba5fd1999cc4b4d78654e1e704c68759a96ceba1d8eb4bc60b6534695e"
-    },
-    "artifacts/PRIMARY_COMMANDS.json": {
-      "bytes": 12944,
-      "sha256": "0d31079bc36ddb7a4348d686927adfeed07a423778f978c9de332131706c70a2"
-    }
-  },
+  "metadata_policy": "Metadata editions disclose mechanical path/tool-location changes and omit runtime-only commissioning identities. Original scientific observations, read coverage, independence attestations, input identities, source snapshots and consumer slice bytes are preserved. Reconstructing the scientific comparison needs no private branch, original manifest, launch record or session artifact.",
   "maintenance_changes": [
     {
       "file": "INPUT_IDENTITIES.json",
       "pointer": "/manifest_identities",
-      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
-      "original_value_sha256": "e84fa663515953ddae509066644ef3bdc258cb1af09c79b00b33aa4a806fb9e2"
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain"
     },
     {
       "file": "INPUT_IDENTITIES.json",
       "pointer": "/retained_input_manifest",
-      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain",
-      "original_value_sha256": "16ea6128a357371b5075f80cb8692e09f3021e0fce3f077a7914d651d2a31a04"
+      "operation": "omit runtime-only manifest provenance; scientific identities and independence remain"
     },
     {
       "pointer": "/snapshots/0/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1fbe5bb70a8275cdd996aa1fa3ec0616924b11148f8be5ebd409a1b00cd9aca3",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
       "file": "INPUT_IDENTITIES.json"
     },
     {
       "pointer": "/snapshots/1/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "4c60317c644d7ffdccb9fea557d3eb245ec05c504c5f299849e801e65aefefa5",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md",
       "file": "INPUT_IDENTITIES.json"
     },
     {
       "pointer": "/snapshots/2/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "f6d22a6f0449c48572a6ec654c305d4ffe66dd985fa585b6c652a305d8d286ee",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "INPUT_IDENTITIES.json"
     },
     {
       "pointer": "/snapshots/3/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "a37dae1e3f17559a6e458c46253f2e62ebca948139a342f929e1fd799251dece",
       "new_value": "artifacts/inputs/consumer_excerpt.txt",
       "file": "INPUT_IDENTITIES.json"
     },
     {
       "pointer": "/tools/renderer",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "e80dc2290e2ccb1567e6025829ba448199ac55aa38f658f44a8e0df79cea8368",
       "new_value": "pdftoppm, Poppler 26.07.0",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/tools/extractor",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "d26761e4e02e0ea5e6d37afa28087984b6dcb3665319bb8eb370816be7b30423",
       "new_value": "pdftotext, Poppler 26.07.0",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/tools/metadata",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "f9fd2b723c3bdcd202ef42a2b5582a70cf1b4f4f216ff0e4f814abcd534da6c9",
       "new_value": "pdfinfo, Poppler 26.07.0",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/0/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "2d561fa6fd238e10e1e81d07f031008d9e4149ee3de08b1dd1fb5904a6b5a17f",
       "new_value": "pdfinfo",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/0/argv/1",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/0/stdout_file",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "bd82305dbb5e2b8b37e0ee99bd1e2cfef56250f8381f2423d3a0c1ef07767670",
       "new_value": "artifacts/primary/pdfinfo.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/1/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/1/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/1/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "75ba1c91f557641b650a3e8830f4b90f07d3c0f694be3673a5f2557acbb2591a",
       "new_value": "artifacts/primary/page_01.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/2/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/2/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/2/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "a23e14a57606e8d14aaf79a754a49b9f6d36568c044b0a0547c14dd99d636b06",
       "new_value": "artifacts/primary/page_01",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/3/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/3/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/3/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "12e1a816d5a56659aeeb097300c1c1b2b4fa2b26b88557a7f05375bb3d56622b",
       "new_value": "artifacts/primary/page_02.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/4/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/4/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/4/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "589bb7cfdb064cc266bb829d81ec4a234daa02ef4e3f6481b2892c576582bcca",
       "new_value": "artifacts/primary/page_02",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/5/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/5/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/5/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "f64d3a96bba1d4db7ca2a4b2739d015c540c23a9242e70a61cb1c90e37764121",
       "new_value": "artifacts/primary/page_05.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/6/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/6/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/6/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "acb2227533e87c6d34dbf1470d0964d738eee084f0f88863ebbebba0dff18c1e",
       "new_value": "artifacts/primary/page_05",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/7/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/7/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/7/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "aa882af5d7132f37501fe63f27e81a084863aed92e9030d8017e337c661ee24c",
       "new_value": "artifacts/primary/page_06.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/8/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/8/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/8/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c494d63d2298f1dbd7a26ffda334669c01dc39db6f6395cd89c4bae1534dfadc",
       "new_value": "artifacts/primary/page_06",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/9/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/9/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/9/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "2b3b5c9e631f208bed95396f1718770d8714994a612e6144a5e6a964e8bf3987",
       "new_value": "artifacts/primary/page_07.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/10/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/10/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/10/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "cc43eb89a02d0b7207d1cb8939882e87aac2ded9ddfdbbdfca8257c197aaffaf",
       "new_value": "artifacts/primary/page_07",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/11/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/11/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/11/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c1660d0f11a7ab889fd98b1e576a4706123f4737b097773d063ad23354b27934",
       "new_value": "artifacts/primary/page_08.txt",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/12/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/12/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "PRIMARY_READ_RECORD.json"
     },
     {
       "pointer": "/commands_actually_used/12/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "7054f65325f6206c16a17938aecc9c9a4c85a35dd715b56a871f9fb8e1f2bdfa",
       "new_value": "artifacts/primary/page_08",
       "file": "PRIMARY_READ_RECORD.json"
     },
@@ -370,366 +308,363 @@
     {
       "pointer": "/commands/0/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "2d561fa6fd238e10e1e81d07f031008d9e4149ee3de08b1dd1fb5904a6b5a17f",
       "new_value": "pdfinfo",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/0/argv/1",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/0/stdout_file",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "bd82305dbb5e2b8b37e0ee99bd1e2cfef56250f8381f2423d3a0c1ef07767670",
       "new_value": "artifacts/primary/pdfinfo.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/1/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/1/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/1/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "75ba1c91f557641b650a3e8830f4b90f07d3c0f694be3673a5f2557acbb2591a",
       "new_value": "artifacts/primary/page_01.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/2/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/2/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/2/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "a23e14a57606e8d14aaf79a754a49b9f6d36568c044b0a0547c14dd99d636b06",
       "new_value": "artifacts/primary/page_01",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/3/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/3/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/3/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "12e1a816d5a56659aeeb097300c1c1b2b4fa2b26b88557a7f05375bb3d56622b",
       "new_value": "artifacts/primary/page_02.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/4/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/4/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/4/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "589bb7cfdb064cc266bb829d81ec4a234daa02ef4e3f6481b2892c576582bcca",
       "new_value": "artifacts/primary/page_02",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/5/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/5/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/5/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "f64d3a96bba1d4db7ca2a4b2739d015c540c23a9242e70a61cb1c90e37764121",
       "new_value": "artifacts/primary/page_05.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/6/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/6/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/6/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "acb2227533e87c6d34dbf1470d0964d738eee084f0f88863ebbebba0dff18c1e",
       "new_value": "artifacts/primary/page_05",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/7/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/7/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/7/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "aa882af5d7132f37501fe63f27e81a084863aed92e9030d8017e337c661ee24c",
       "new_value": "artifacts/primary/page_06.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/8/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/8/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/8/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c494d63d2298f1dbd7a26ffda334669c01dc39db6f6395cd89c4bae1534dfadc",
       "new_value": "artifacts/primary/page_06",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/9/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/9/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/9/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "2b3b5c9e631f208bed95396f1718770d8714994a612e6144a5e6a964e8bf3987",
       "new_value": "artifacts/primary/page_07.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/10/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/10/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/10/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "cc43eb89a02d0b7207d1cb8939882e87aac2ded9ddfdbbdfca8257c197aaffaf",
       "new_value": "artifacts/primary/page_07",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/11/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c01adb3496ef5ec26cd14249effad1d6ed772ee79889ceb280b3af0e56cd8589",
       "new_value": "pdftotext",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/11/argv/8",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/11/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c1660d0f11a7ab889fd98b1e576a4706123f4737b097773d063ad23354b27934",
       "new_value": "artifacts/primary/page_08.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/12/argv/0",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b4304b1b8bcf7cdd3c3977dfbea0be8266a97204622f476f1cfd581310cf4d8d",
       "new_value": "pdftoppm",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/12/argv/9",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "1edf68d3a6e11efe36125785e91558bd6b77b5fba8fe6bbd5fcca2dc8626cab0",
       "new_value": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/commands/12/argv/10",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "7054f65325f6206c16a17938aecc9c9a4c85a35dd715b56a871f9fb8e1f2bdfa",
       "new_value": "artifacts/primary/page_08",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/0/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "bd82305dbb5e2b8b37e0ee99bd1e2cfef56250f8381f2423d3a0c1ef07767670",
       "new_value": "artifacts/primary/pdfinfo.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/1/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "79eb828f9fc00b7d8b1b5a240d3994946c8c809c832be77a86e50d27709e01e2",
       "new_value": "artifacts/primary/page_01.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/2/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "7b91206610cea537d78f99e1046238fad707937b4d0e9b2b151e5a17aba75896",
       "new_value": "artifacts/primary/page_01.png",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/3/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "371dd23f12db7eb0b08e6a10b3dddfb8363f9ceb64a80795443a5ddaa4803da5",
       "new_value": "artifacts/primary/page_02.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/4/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c49e176295f42bb7c4fcc80697a2e7dd975eff8964e687c2c0862d782f5f86bf",
       "new_value": "artifacts/primary/page_02.png",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/5/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "ee8f01e571b75ebebdc5976089edd0768b778721dca4357ef32adcd8c5035029",
       "new_value": "artifacts/primary/page_05.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/6/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "79a4c66a3bd3ad712954f7da62913be6d03b9d0ee169dc1351d38cb05008ef0e",
       "new_value": "artifacts/primary/page_05.png",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/7/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "b49dcc6631375bb0e21dea4e9c5f14e3b939adfbe645b94b22a7258e6765eb8f",
       "new_value": "artifacts/primary/page_06.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/8/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "c292372a8eb753de07b5e833b6564055559dcf1e2069c13b453bfeeee040338c",
       "new_value": "artifacts/primary/page_06.png",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/9/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "7bd559d02384bffa07bd79c683ac1ee5ee8aedcbd7be965fa06425b4d3b6473d",
       "new_value": "artifacts/primary/page_07.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/10/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "33c3d276e868a43dc397a7ae92a539141b582d4246dea2674b51ca57dffaf0bf",
       "new_value": "artifacts/primary/page_07.png",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/11/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "ea57aa9388b70334b5aad16f224d12b89265978d4d670d4cf1423ac7a7cd508c",
       "new_value": "artifacts/primary/page_08.txt",
       "file": "artifacts/PRIMARY_COMMANDS.json"
     },
     {
       "pointer": "/outputs/12/path",
       "operation": "mechanical path rebasing; tool basename retained",
-      "original_value_sha256": "62d382eca1272b228fdd0bae07f05b75ee94dde5ed87f2940ccdf8fe6c612f4f",
       "new_value": "artifacts/primary/page_08.png",
       "file": "artifacts/PRIMARY_COMMANDS.json"
+    },
+    {
+      "file": "RETENTION.json",
+      "pointer": "/files",
+      "operation": "omit byte-count and SHA-256 identity members; retained paths and standings remain, checked by the evidence entry point as present files"
+    },
+    {
+      "file": "RETENTION.json",
+      "pointer": "/original_metadata_identities",
+      "operation": "omit byte-count and SHA-256 identities of the original metadata files"
+    },
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/source_objects, /consumer, /snapshots, /retention_edition",
+      "operation": "omit byte-count and SHA-256 identity members; Git modes, blob ids, paths, slice offsets and read scopes remain"
+    },
+    {
+      "file": "PRIMARY_READ_RECORD.json",
+      "pointer": "/primary, /own_primary_artifacts",
+      "operation": "omit byte-count and SHA-256 identity members"
+    },
+    {
+      "file": "artifacts/PRIMARY_COMMANDS.json",
+      "pointer": "/primary_sha256, /outputs, /retention_edition",
+      "operation": "omit byte-count and SHA-256 identity members"
+    },
+    {
+      "file": "INPUT_IDENTITIES.json",
+      "pointer": "/snapshots/2",
+      "operation": "remove the duplicate PDF snapshot; the examined primary is the held PDF on the source card",
+      "new_value": "../../../../de_mol_2008_tag_systems_collatz.pdf"
+    },
+    {
+      "file": "PRIMARY_READ_RECORD.json",
+      "pointer": "/commands_actually_used/*/argv",
+      "operation": "mechanical path rebasing of the primary to the held PDF on the source card",
+      "new_value": "../../../../de_mol_2008_tag_systems_collatz.pdf"
+    },
+    {
+      "file": "artifacts/PRIMARY_COMMANDS.json",
+      "pointer": "/commands/*/argv",
+      "operation": "mechanical path rebasing of the primary to the held PDF on the source card",
+      "new_value": "../../../../de_mol_2008_tag_systems_collatz.pdf"
+    },
+    {
+      "file": "REPORT.md",
+      "pointer": "retention paragraph and example commands",
+      "operation": "omit the hash clause; the example commands, and the path-rebasing entries above that name the input-tree PDF, refer to the delivered copy of the primary, which is not retained; the examined primary is the held PDF on the source card",
+      "new_value": "../../../../de_mol_2008_tag_systems_collatz.pdf"
     }
   ],
   "omitted": [
@@ -739,135 +674,87 @@
   "files": [
     {
       "path": "REPORT.md",
-      "standing": "verbatim independent focused review",
-      "bytes": 14669,
-      "sha256": "6b73b604837ee936833c2bc928c49b38f6f87e572351f6b312263f2695deae4e"
+      "standing": "verbatim independent focused review"
     },
     {
       "path": "SOURCE_MAP.md",
-      "standing": "verbatim independent focused review",
-      "bytes": 24083,
-      "sha256": "bdca3dfed796a8c5151dd47746560063b819595071cd1f80f289c44b70c92022"
+      "standing": "verbatim independent focused review"
     },
     {
       "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/_index.md",
-      "standing": "exact examined input; selected PDF pages only were assessed",
-      "bytes": 4255,
-      "sha256": "1491ded5ab2c1533a820b5ecb06e706813003f152e536883b70bb72798da8983"
+      "standing": "exact examined input; selected PDF pages only were assessed"
     },
     {
       "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/theorem_2_1.md",
-      "standing": "exact examined input; selected PDF pages only were assessed",
-      "bytes": 9310,
-      "sha256": "4471d4adf46a09565832e96731dc37de450e192a2184dbf5a98669e3adb00318"
-    },
-    {
-      "path": "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
-      "standing": "exact examined input; selected PDF pages only were assessed",
-      "bytes": 196655,
-      "sha256": "72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc"
+      "standing": "exact examined input; selected PDF pages only were assessed"
     },
     {
       "path": "artifacts/inputs/consumer_excerpt.txt",
-      "standing": "exact examined consumer slice; whole object deliberately omitted",
-      "bytes": 588,
-      "sha256": "f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc"
+      "standing": "exact examined consumer slice; whole object deliberately omitted"
     },
     {
       "path": "artifacts/primary/pdfinfo.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 420,
-      "sha256": "0a9ba52eed922d15a77bc3cc8e744912fd31c3444d33eb5b6b8dc48f87ff0206"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_01.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 1463,
-      "sha256": "c4dc2ad9558a45d160bb9aa081c936303efabed2da0a5deff4f1caf6ea61ebc5"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_01.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 190713,
-      "sha256": "3eca703c9d5fe6d7b42df43a9064acc7eeed8e01b74afa5dc2f65165943bc2ee"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_02.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 2063,
-      "sha256": "e3dbb7e4766068c50d58a45fc65479b4a954bf83078614c41623daa9d4ff609c"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_02.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 257450,
-      "sha256": "05a577757d0c571f56642216ae6c4ecf8d3b6ab42258086fcb8107e727e6b767"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_05.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 2573,
-      "sha256": "691602c03601be1ef6010400b79144f144615aa9d2204917e9a374343904e771"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_05.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 325507,
-      "sha256": "cd44c8b83f7a6cee90c967e027f126eb5b3b06975c5a030dd12e9808ef91b2d9"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_06.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 2457,
-      "sha256": "9bde7e1a1f7a819f55325843682cad5f6a4838030b5bf621a65ecba725038072"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_06.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 258075,
-      "sha256": "f50fe95caf40d215b07a81b3932ecf87d5b4a5fd9a58fd6f038c46f653b16edd"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_07.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 2106,
-      "sha256": "6934ff8b3eb75b58a1dd42712d3aa5cb6b89eef45e4d5fe473c1b0d1088c5066"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_07.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 234503,
-      "sha256": "6b708dc86deb5500a6d09d90fc974c29105c15af68f251f997808f6af15a2a06"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_08.txt",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 3345,
-      "sha256": "91f07a4d876d295bf424ea264007bd67ad9b9ccfe2cf3d93fdac640e6b3e4011"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "artifacts/primary/page_08.png",
-      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence",
-      "bytes": 371793,
-      "sha256": "c81d6212d1c30be9415cf371aa1327f2f8b48ec0566ba3fc95b49fffc2b4bb6c"
+      "standing": "verbatim reviewer-produced primary view/text aid; not proof evidence"
     },
     {
       "path": "INPUT_IDENTITIES.json",
-      "standing": "disclosed portable metadata edition",
-      "bytes": 5939,
-      "sha256": "e816d45701d318560c89cebe2069205d1b69cc5437b12d1cea86033a3cce8b98"
+      "standing": "disclosed portable metadata edition"
     },
     {
       "path": "PRIMARY_READ_RECORD.json",
-      "standing": "disclosed portable metadata edition",
-      "bytes": 20586,
-      "sha256": "5c08d6e9c781e7ff9f7ca2146cce3795bb890d76fd89849dc5a56de4be6618a6"
+      "standing": "disclosed portable metadata edition"
     },
     {
       "path": "artifacts/PRIMARY_COMMANDS.json",
-      "standing": "disclosed portable selected-page commands",
-      "bytes": 7632,
-      "sha256": "40f373a37496ed4420603fde45f5998d339b753431b2b16dc42102969e26cb91"
+      "standing": "disclosed portable selected-page commands"
     }
   ]
 }

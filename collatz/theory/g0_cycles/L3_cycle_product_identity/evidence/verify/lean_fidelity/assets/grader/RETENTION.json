@@ -4,47 +4,33 @@
   "grader": "main.l3_fidelity_grader (Claude Fable 5.1, fresh blind sealed node session)",
   "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
+  "subject_pin_note": "The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
   "canonical_origin": "a92459adfe86c2201a19b0412a57610affb600c9",
-  "originals": {
-    "GRADING.json": {
-      "bytes": 3888,
-      "sha256": "853a70ca821aa494f46045ff47345ecbd3d0600e408d57a98ce6e0ff2e629bb3"
-    },
-    "GRADING.md": {
-      "bytes": 16871,
-      "sha256": "9f45f8a054e71e8968aa99d034e2a638f8dec63d746bc05b341339ddabf9c5de"
-    },
-    "ACTUAL_READS.json": {
-      "bytes": 5630,
-      "sha256": "c7f121459c072321924285123b4b07b1d63032abfec465af866326d1c4fa95b1"
-    }
-  },
+  "originals": [
+    "GRADING.json",
+    "GRADING.md",
+    "ACTUAL_READS.json"
+  ],
   "retained": {
     "GRADING.json": {
-      "bytes": 3888,
-      "sha256": "853a70ca821aa494f46045ff47345ecbd3d0600e408d57a98ce6e0ff2e629bb3",
       "standing": "exact"
     },
     "GRADING.md": {
-      "bytes": 16871,
-      "sha256": "9f45f8a054e71e8968aa99d034e2a638f8dec63d746bc05b341339ddabf9c5de",
-      "standing": "exact"
+      "standing": "disclosed portable edition"
     },
     "ACTUAL_READS.json": {
-      "bytes": 9831,
-      "sha256": "e9477c675db569237e6ac52ec1e4d723b45e9af5a379a33f58221ad68cf7ad81",
       "standing": "disclosed portable edition"
     }
   },
-  "original_scope_note": "Files read outside the installed inputs (tmp/L3G_inputs) and the six frozen subject files (git archive of subject/ at the pin). Package git metadata: `git -C lean/.lake/packages/<pkg> rev-parse HEAD` for the nine pinned packages only. Repository-root SUBJECT_PROVENANCE.json was hashed only (sha256 ed94cb0ec8885be428e9a9f57f9d5a2720eb4663b51ae3fc2bee8384abd6c69a, equal to the copy the examiner's read log records); its content was not read. No other file, package, repository, worktree, channel or network source was read.",
+  "original_scope_note_summary": "The grader's original scope note read, in substance: files read outside the installed inputs and the six frozen subject files (git archive of subject/ at the pin); package Git metadata via `git -C lean/.lake/packages/<pkg> rev-parse HEAD` for the nine pinned packages only; repository-root SUBJECT_PROVENANCE.json hashed only, its digest equal to the copy the examiner's read log records, its content not read; no other file, package, repository, worktree, channel or network source read.",
   "inventory_changes": {
     "kind": {
       "old": "L3G_grader_actual_reads",
       "new": "L3G_grader_actual_reads_portable_edition"
     },
     "scope_note": {
-      "old": "Files read outside the installed inputs (tmp/L3G_inputs) and the six frozen subject files (git archive of subject/ at the pin). Package git metadata: `git -C lean/.lake/packages/<pkg> rev-parse HEAD` for the nine pinned packages only. Repository-root SUBJECT_PROVENANCE.json was hashed only (sha256 ed94cb0ec8885be428e9a9f57f9d5a2720eb4663b51ae3fc2bee8384abd6c69a, equal to the copy the examiner's read log records); its content was not read. No other file, package, repository, worktree, channel or network source was read.",
-      "new": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original hash, byte count and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The original scope note and every changed field are recorded in RETENTION.json."
+      "old_description": "The grader's verbatim original scope note, summarized in original_scope_note_summary.",
+      "new": "Portable edition of the grader's observed inventory. The installed scientific inputs were the thirteen exact examiner originals and nine static metadata inputs identified in RETENTION.json; the six frozen subject files are retained with the examiner keeper. The seventeen external reads below remain in their original order with every original path and purpose. Package Git metadata was checked for the nine pinned packages only. SUBJECT_PROVENANCE.json was hashed only, not read. Environment and operating records are identified without copying private bodies. No further scientific input is introduced by this edition. The examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under ../examiner/keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history. Every changed field is recorded in RETENTION.json."
     },
     "read_rows": [
       {
@@ -54,7 +40,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -64,7 +50,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -74,7 +60,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -84,7 +70,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise.",
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
           "retained_copy": "../examiner/keeper/subject/VERIFICATION_POLICY.md.txt"
         }
       },
@@ -95,7 +81,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -105,7 +91,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -115,7 +101,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -125,7 +111,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise."
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise."
         }
       },
       {
@@ -135,7 +121,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise.",
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
           "retained_copy": "../examiner/keeper/subject/FORMAL_SURFACE.lean"
         }
       },
@@ -146,7 +132,7 @@
         "added_fields": {
           "namespace": "examined_repository",
           "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-          "availability": "Observed repository-relative identity; operating identities add no mathematical premise.",
+          "availability": "Observed repository-relative path at the examined revision; operating reads add no mathematical premise.",
           "retained_copy": "../environment/lean-toolchain"
         }
       },
@@ -195,16 +181,12 @@
         "namespace": "grader_environment_record",
         "added_fields": {
           "namespace": "grader_environment_record",
-          "availability": "Observed identity and purpose only; private operational body is not retained or needed to rerun the scientific checks."
+          "availability": "Observed path and purpose only; private operational body is not retained or needed to rerun the scientific checks."
         },
         "original_location": {
           "kind": "role_workspace_record",
           "role": "grader",
           "relative_record": "NODE.md"
-        },
-        "original_path_text_identity": {
-          "bytes": 40,
-          "sha256": "8eb572dad007a4eb1cba87630f234e3d519508dfd8006baa37918a30d3383fa6"
         }
       },
       {
@@ -212,16 +194,12 @@
         "namespace": "grader_environment_record",
         "added_fields": {
           "namespace": "grader_environment_record",
-          "availability": "Observed identity and purpose only; private operational body is not retained or needed to rerun the scientific checks."
+          "availability": "Observed path and purpose only; private operational body is not retained or needed to rerun the scientific checks."
         },
         "original_location": {
           "kind": "role_workspace_record",
           "role": "grader",
           "relative_record": "steps/00-PREPARE.md"
-        },
-        "original_path_text_identity": {
-          "bytes": 52,
-          "sha256": "12cf9a553f2e451f4625dd712875979b7caebfe2faaaac40877cf4c50bfa703d"
         }
       },
       {
@@ -229,16 +207,12 @@
         "namespace": "grader_environment_record",
         "added_fields": {
           "namespace": "grader_environment_record",
-          "availability": "Observed identity and purpose only; private operational body is not retained or needed to rerun the scientific checks."
+          "availability": "Observed path and purpose only; private operational body is not retained or needed to rerun the scientific checks."
         },
         "original_location": {
           "kind": "role_workspace_record",
           "role": "grader",
           "relative_record": "tmp/OPERATING_INPUTS_L3G.json"
-        },
-        "original_path_text_identity": {
-          "bytes": 62,
-          "sha256": "446838b0df8dd31fd640ce6090502ec8ac53b8f6dc19f61e69ec0fd13f83e6f5"
         }
       }
     ],
@@ -248,114 +222,63 @@
     },
     "added_top_level": {
       "portable_edition": {
-        "original_identity": {
-          "bytes": 5630,
-          "sha256": "c7f121459c072321924285123b4b07b1d63032abfec465af866326d1c4fa95b1"
-        },
         "classification": "path namespaces and availability metadata only"
       }
     }
   },
+  "grade_changes": [
+    {
+      "file": "GRADING.md",
+      "classification": "explicit integrator edition notice added after title",
+      "added": "> Portable filing edition. The grading and verdict below are the grader's;\n> the grade applies to the examiner's sealed original report. An integrator\n> edited two eligibility-table cells and added this notice; RETENTION.json\n> lists every edition change.\n\n"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The disclosure cell naming the examiner by its session name and the registration author session by its commit and phase name.",
+      "new": "| Reviewer is the independent Codex examiner session, separate from the registration author session (commit `88b4d390`) and its collaborators;",
+      "classification": "revision-citation edition: the examiner is described by role and the author session by its commit; the disclosure, finding and witness cells are unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The witness clause stating that the 12 operating/environment files have identical SHA-256 at the pin and that the truncated digest of the SUBJECT_PROVENANCE.json copy equals the committed file's digest; the digest is not reproduced.",
+      "new": "the 12 operating/environment files present in my worktree equal the files at the pin; the `SUBJECT_PROVENANCE.json` copy equals the committed file |",
+      "classification": "revision-citation edition: the grader's file comparisons are stated as equal files at the pin without a digest; the finding is unchanged"
+    }
+  ],
   "graded_scientific_inputs": {
-    "examiner_originals": {
-      "REPORT.md": {
-        "bytes": 33476,
-        "sha256": "1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964"
-      },
-      "REPORT.json": {
-        "bytes": 3653,
-        "sha256": "c9225086cc21691f4cac4df0761580370c1e3dcbb9f50472049df9c2a81d9255"
-      },
-      "ACTUAL_READS.json": {
-        "bytes": 13524,
-        "sha256": "3eee28e6ab81459ab9f5c3f6e68db39f730571bab34973924b541ffd91549e82"
-      },
-      "keeper/FidelityChecks.lean": {
-        "bytes": 6877,
-        "sha256": "0b9809b4d054adc906d80e683dd47b883ea8392c84e6a65a3d1744f71a07f7a7"
-      },
-      "keeper/README.md": {
-        "bytes": 5844,
-        "sha256": "a55f833ae31a072e778477d86afd3002a5d620b591ae593f23b66bbef76f2711"
-      },
-      "keeper/check.py": {
-        "bytes": 6826,
-        "sha256": "b61d9b2ce71b9ae561300f14181dbff39c0f9c2fca6207f652757999ed051f4c"
-      },
-      "keeper/subject/ASSIGNMENT_DRAFT.md": {
-        "bytes": 2556,
-        "sha256": "fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e"
-      },
-      "keeper/subject/FORMAL_SURFACE.lean": {
-        "bytes": 3072,
-        "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f"
-      },
-      "keeper/subject/PROSE_STATEMENT.yaml": {
-        "bytes": 868,
-        "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
-      },
-      "keeper/subject/SUBJECT_ORIGIN.json": {
-        "bytes": 3882,
-        "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7"
-      },
-      "keeper/subject/TIER_LAW.md": {
-        "bytes": 1751,
-        "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
-      },
-      "keeper/subject/VERIFICATION_POLICY.md": {
-        "bytes": 24138,
-        "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
-      },
-      "keeper/witnesses.json": {
-        "bytes": 1608,
-        "sha256": "73d697285c58a25cf5463ff964a0379e2e8530c1d239fd711b60f8f360f4e531"
-      }
-    },
-    "static": {
-      "DEPENDENCY_STANDING.json": {
-        "bytes": 1664,
-        "sha256": "8cf2ef8c772f5cb9ee15332b07f6ce9efa429cae9c50b5f4b96cec80bda5c31e"
-      },
-      "DEPENDENCY_STANDING_CURRENT.json": {
-        "bytes": 1990,
-        "sha256": "e258cf0eb3227c50da39c1f8e421977fdb1349d71ad581dea17ca1bc0073340e"
-      },
-      "FORMAL_SURFACE.lean": {
-        "bytes": 3072,
-        "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f"
-      },
-      "KERNEL_AUDIT_HISTORY.json": {
-        "bytes": 1882,
-        "sha256": "192dbf287b3e84282ce5c39d32f6835d47a55b38847b32978159adab15cd525f"
-      },
-      "KERNEL_SURFACE.json": {
-        "bytes": 1702,
-        "sha256": "579f53ca0998a8a80647de025709bba80b761eb86a8bbf45c09c4cc76bb09cbc"
-      },
-      "PROSE_STATEMENT.yaml": {
-        "bytes": 868,
-        "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
-      },
-      "SUBJECT_ORIGIN.json": {
-        "bytes": 3882,
-        "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7"
-      },
-      "TIER_LAW.md": {
-        "bytes": 1751,
-        "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
-      },
-      "VERIFICATION_POLICY.md": {
-        "bytes": 24138,
-        "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
-      }
-    },
+    "examiner_originals": [
+      "REPORT.md",
+      "REPORT.json",
+      "ACTUAL_READS.json",
+      "keeper/FidelityChecks.lean",
+      "keeper/README.md",
+      "keeper/check.py",
+      "keeper/subject/ASSIGNMENT_DRAFT.md",
+      "keeper/subject/FORMAL_SURFACE.lean",
+      "keeper/subject/PROSE_STATEMENT.yaml",
+      "keeper/subject/SUBJECT_ORIGIN.json",
+      "keeper/subject/TIER_LAW.md",
+      "keeper/subject/VERIFICATION_POLICY.md",
+      "keeper/witnesses.json"
+    ],
+    "static": [
+      "DEPENDENCY_STANDING.json",
+      "DEPENDENCY_STANDING_CURRENT.json",
+      "FORMAL_SURFACE.lean",
+      "KERNEL_AUDIT_HISTORY.json",
+      "KERNEL_SURFACE.json",
+      "PROSE_STATEMENT.yaml",
+      "SUBJECT_ORIGIN.json",
+      "TIER_LAW.md",
+      "VERIFICATION_POLICY.md"
+    ],
     "total_distinct_installed_paths": 22,
     "examiner_filing": "../examiner/RETENTION.json"
   },
   "standing": "Accepted whole-statement fidelity finding; current L3 tier remains 1",
   "limits": [
     "The exact original report was graded. Portable report/read-inventory editions are later integrator products with disclosed mechanical changes.",
-    "All original hashes, byte counts, purposes and ordering in the grader inventory are preserved.",
+    "All original paths, purposes and ordering in the grader inventory are preserved.",
     "No private operating, session configuration, receipt, queue or budget bodies are copied.",
     "KERNEL_AUDIT_HISTORY.json is the exact supplied historical scientific projection, not an underlying runtime receipt/log or a new execution.",
     "Historical receipt metadata cannot substitute for a non-author clean-checkout gate at the adopted revision.",
@@ -369,14 +292,6 @@
     }
   },
   "packaging_edition": {
-    "previous_RETENTION.json_identity": {
-      "bytes": 16012,
-      "sha256": "4997459e9084cb723c33f03d00c16df6ebf55769e30aeece6c1ce91efe873bf6"
-    },
-    "previous_ACTUAL_READS.json_identity": {
-      "bytes": 9827,
-      "sha256": "42a75fe8e9e041624663c01cfce84a12e07aab7343b12069595c8112d2b1d7d7"
-    },
     "filing_map": "../FILING.json",
     "filed_static_inputs": {
       "DEPENDENCY_STANDING.json": "../grading_inputs/DEPENDENCY_STANDING.json",
@@ -398,7 +313,14 @@
         "new": "../examiner/keeper/subject/VERIFICATION_POLICY.md.txt"
       }
     ],
-    "role_location_representation": "Three historical operating locations use explicit role-workspace records. Their old path-text identities are preserved; no historical location is read or executed. Original role identity and workspace namespace are plain structural metadata, not an encoded path.",
-    "unchanged_scientific_bytes": "GRADING.md and GRADING.json are exact. All nine static inputs retain exact bytes. All observed inventory hashes, purposes, byte counts, order, and the hash-only touch are preserved."
+    "role_location_representation": "Three historical operating locations use explicit role-workspace records. No historical location is read or executed. Original role identity and workspace namespace are plain structural metadata, not an encoded path.",
+    "unchanged_scientific_bytes": "GRADING.json is exact; GRADING.md is a disclosed edition whose changes grade_changes lists. All nine static inputs retain exact bytes. All observed inventory paths, purposes, order, and the hash-only touch are preserved."
+  },
+  "revision_citation_edition": {
+    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest. GRADING.json and the nine static grading inputs stay byte-identical as preserved snapshots.",
+    "GRADING.md": "Three changes listed in grade_changes, the two edited cells described in place of their old text: an edition notice after the title, the examiner described by role in place of its session name and the author phase name, and the SUBJECT_PROVENANCE.json comparison stated as equal files in place of a digest. The verdict and every finding, witness and reason are otherwise unchanged.",
+    "ACTUAL_READS.json": "The sha256 and bytes members were removed from every read row and from the hash-only touch; portable_edition.original_identity was removed; the scope note and availability texts speak of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
+    "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions, the three original path texts and the 22 graded inputs were removed; originals and graded inputs are listed by path. The verbatim original scope note, which carried a digest, is summarized; inventory_changes.scope_note.old_description describes it in place of the verbatim old text. subject_pin_note says that the examined revision is not in this repository's history and names the preserved subject files.",
+    "unchanged": "GRADING.json is byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   }
 }

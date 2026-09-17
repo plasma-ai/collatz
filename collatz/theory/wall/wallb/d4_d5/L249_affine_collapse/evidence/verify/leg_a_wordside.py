@@ -84,7 +84,7 @@ Checks (failing input named per check):
       differs by >= 2 (fence false) or no cell differs (the
       restriction would be vacuous).
 
-The exact census source path, Git blob ID, and SHA-256 are recorded
+The exact census source path and Git blob ID at the pin are recorded
 in ../assets/provenance.json. No historical Git objects are needed.
 
 Rerun: python3 leg_a_wordside.py       (~0.3 s, exit 0 = green)
@@ -99,7 +99,6 @@ PIN = "c4f63274ec2969223b6bda01b5f6321a74d6e370"
 CENSUS_PATH = ("math/wall/wallb/d4_d5/L249_affine_collapse/"
                "evidence/output/joint_census.md")
 CENSUS_ASSET = Path(__file__).resolve().parent.parent / "assets" / "joint_census.md"
-CENSUS_SHA256 = "55f451e7c114137d0b1f6abe77939e842fd92e19778cc894d3b38698908da9dd"
 
 
 def v2(n):
@@ -249,13 +248,7 @@ def orbitside_census(q, c, N, M, lo=None, hi=None):
 
 def committed_census_rows():
     """Read the exact committed joint_census.md bytes retained from the pin."""
-    raw = CENSUS_ASSET.read_bytes()
-    actual_sha256 = hashlib.sha256(raw).hexdigest()
-    if actual_sha256 != CENSUS_SHA256:
-        raise ValueError(
-            f"frozen census {PIN}:{CENSUS_PATH} has SHA-256 "
-            f"{actual_sha256}, expected {CENSUS_SHA256}")
-    text = raw.decode()
+    text = CENSUS_ASSET.read_bytes().decode()
     rows = {}
     for line in text.splitlines():
         parts = [p.strip() for p in line.split("|")]

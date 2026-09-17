@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-01T07:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/fd3_finiteness_probe
@@ -26,8 +26,6 @@ killed on the twin by the fixed point z=4; the compressed I.4
 citation expanded (tail membership from I.3 + orbit closure + I.1;
 I.4's seed is the odd x_J = z_J - 1). Tier-0 lead record.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/fd3_finiteness_probe/SHA256SUMS|SHA256SUMS]]: ...
-
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/fd3_finiteness_probe/expected.json|expected.json]]: ...
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ifs_finiteness_reformulation/evidence/fd3_finiteness_probe/main.py|main.py]]: ...
@@ -36,7 +34,7 @@ I.4's seed is the odd x_J = z_J - 1). Tier-0 lead record.
 
 The verification record behind the discharge of the entry's one deductive
 obligation (the finiteness-upgrade paragraph; upgrade item 1 on the entry).
-Two files carry it, with `SHA256SUMS` pinning the tree:
+Two files carry it:
 
 - `FD3_hostile_verdict.md` — the refute-first verdict document: per-attack
   verdicts for membership transport, anchor integrality/positivity,
@@ -52,11 +50,11 @@ Two files carry it, with `SHA256SUMS` pinning the tree:
   hop integral, strictly increasing, and landing in the recomputed tail
   cylinder), bounded survivor searches (no plus-lane survivor of 64
   blocks for `z ≤ 10^6`; the twin survivor is exactly `z = 4`), and the
-  twin fixed-point control. At the pinned default parameters the JSON
-  result must match `expected.json` byte-for-byte.
+  twin fixed-point control. At the default parameters the JSON result
+  must match `expected.json` byte-for-byte.
 
 Re-run: `python3 main.py` (from anywhere; paths resolve relative to the
-file). Exit 0 = every assertion held and the pinned output reproduced;
+file). Exit 0 = every assertion held and `expected.json` reproduced;
 runtime under a second.
 
 The bounded searches are finite ABSENCE evidence only and are nowhere

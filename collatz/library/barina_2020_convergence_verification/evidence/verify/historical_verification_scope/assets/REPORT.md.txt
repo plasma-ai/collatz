@@ -8,14 +8,14 @@ Reviewer: the isolated CLI Codex/gpt-6-astra session assigned to `main.lib_b014_
 
 Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
 Frozen tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
-The exact input manifest is retained at [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json), SHA-256 `73c1417739eeb3be6b51a8f24455580adea223595f1525c2f7bf6c001d0c30b9`. Its commissioned original location was `inputs/B014_BARINA_R/INPUT_MANIFEST.json` under the run directory.
+The exact input manifest is retained at [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json). Its commissioned original location was the input directory of the run.
 
 The two full subject pages are `collatz/library/barina_2020_convergence_verification/_index.md` (called **card** below) and `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md` (called **extraction**). Additional interfaces are only these separately retained inclusive excerpts:
 
 - `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`: lines 31–37, 103–118, and 161–171.
 - `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md`: lines 139–145.
 
-The sole primary input is `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`: 205829 bytes, SHA-256 `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`. Only one-based PDF pages **1, 2, 3, 6, 7** were rendered or read. [SOURCE_MAP.md](SOURCE_MAP.md) records every file, range, identity, rendered image, actual contextual read, and assessed clause separately.
+The sole primary input is `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`: 205829 bytes. Only one-based PDF pages **1, 2, 3, 6, 7** were rendered or read. [SOURCE_MAP.md](SOURCE_MAP.md) records every file, range, identity, rendered image, actual contextual read, and assessed clause separately.
 
 In the reviewer's words, the assessed claim is that the held manuscript reports a distributed project's verification of the Collatz conjecture during September 2019–May 2020 for positive integer starts strictly below `2^68`; the source's necessary ordinary/shortcut formulas, convergence convention and stopping terminology are represented accurately; and this statement reading leaves the additional inclusive endpoint and convention identification required by the consumer's H(V) unresolved. The two source pages and allowed consumer clauses must not convert that report into an independent computation or application warrant.
 
@@ -25,7 +25,7 @@ The report assumes neither that the reported computation is correct nor that H(V
 
 Before operating-file content reads, the reviewer checked the child HEAD, commit object, and tree against the full pin. The immutable input manifest hash matched. All twelve allowed Git files matched their declared mode, blob identity, byte length and SHA-256; all five permitted excerpts matched their separate lengths and hashes. `git archive` was restricted to those twelve paths. Whole consumer/index bytes were processed mechanically in memory with `splitlines(keepends=True)` and `b"".join(lines[first_line-1:last_line])`; only the permitted separately labeled excerpts were persisted and displayed. No omitted neighboring text was read to complete sentences truncated by an excerpt boundary.
 
-All ten deployed operating-file identities matched the separately accepted [OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json), whose observed SHA-256 is `798a8e16de562b7a46b494620d3569d93d2ce141f8ea133a9dce67e4e532dc2c`. The checked charter and recorded template pins matched; the configuration recorded the accepted single Codex/gpt-6-astra route, max effort without step effort overrides, blind/sealed isolation, local operation, sync/detached false, zero delegation caps, and backstop false. Source and operating identities remained unchanged at WORK entry, WORK return, and COMMIT entry.
+All ten deployed operating-file identities matched the separately accepted [OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json). The checked charter and recorded template pins matched; the configuration recorded the accepted single Codex/gpt-6-astra route, max effort without step effort overrides, blind/sealed isolation, local operation, sync/detached false, zero delegation caps, and backstop false. Source and operating identities remained unchanged at WORK entry, WORK return, and COMMIT entry.
 
 Own subscription-table checks returned empty arrays at the first boundary after startup, at PREPARE return, immediately before substantive WORK reading, at WORK return, and at COMMIT entry. These checks support channel isolation; they do not establish what was read. The actual exposure inventory supplies that separate record. The global STOP path was absent under exists-or-symlink checks at the reading boundaries.
 

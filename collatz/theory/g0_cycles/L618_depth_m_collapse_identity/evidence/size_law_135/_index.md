@@ -8,14 +8,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:40:10Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/_index|..]]
-
-[[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/SHA256SUMS.txt|SHA256SUMS.txt]]: ...
 
 [[theory/g0_cycles/L618_depth_m_collapse_identity/evidence/size_law_135/pairs.tsv|pairs.tsv]]: ...
 
@@ -40,6 +38,5 @@ committed 18 conductor signs. The backend version is recorded in
 `result.json` (committed receipts: gmpy2 2.3.1), and split/sandwich/
 valuation exceptions gate the exit code (`status: exceptions`,
 exit 1). The c = 4 sandwich is checked on all 135/135 pairs.
-Receipts: `pairs.tsv` (one row per pair), `result.json`, hashes in
-`SHA256SUMS.txt` (exactly the committed files). Deterministic; floats
-never decide a verdict.
+Receipts: `pairs.tsv` (one row per pair) and `result.json`, exactly the
+committed files. Deterministic; floats never decide a verdict.

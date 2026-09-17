@@ -11,6 +11,7 @@ from pathlib import Path
 
 HORIZON = 200_000
 QMAX = 8192
+# SHA-256 of the computed 200,000-symbol schedule word.
 EXPECTED_SHA = "72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e"
 DISPLAY_Q = sorted(set([8, 16, 24, 32] + [1 << k for k in range(14)]))
 
@@ -160,6 +161,10 @@ def main() -> None:
     result = {
         "arithmetic": "exact bytes, integers, and Fraction thresholds",
         "schedule_sha256": digest,
+        "digest_note": (
+            "schedule_sha256 is the digest of the computed 200,000-symbol "
+            "schedule word, not of a repository file"
+        ),
         "horizon": HORIZON,
         "horizons": horizons,
         "peaks": peaks,

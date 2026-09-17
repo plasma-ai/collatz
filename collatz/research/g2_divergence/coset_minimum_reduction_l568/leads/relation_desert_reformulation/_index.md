@@ -54,7 +54,7 @@ against the full lattice, both successive minima certified by exact
 Lagrange–Gauss reduction, independently re-verified by a stdlib
 checker that also rejects a one-coordinate mutation —
 `evidence/probe_relation_desert.py`, `evidence/independent_verify.py`,
-reproduced keys and input digest in `evidence/audit.json`) finds four
+reproduced keys in `evidence/audit.json`) finds four
 classes crossing the constant-one threshold `S‖v‖ ≤ 2^Δ`:
 
 | `(L, K, G, M)` | shortest off-line vector | `S‖v‖/2^Δ` |

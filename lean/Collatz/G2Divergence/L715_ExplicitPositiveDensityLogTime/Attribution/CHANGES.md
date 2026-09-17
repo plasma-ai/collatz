@@ -28,8 +28,8 @@ Proof scripts in 66 selected source files were adjusted from the upstream Lean
 text groups mostly replace proof normalization (`simpa`, `convert`, `ext`, or
 `dsimp`) with existing proof terms, explicit definition/projection rewrites, or
 congruence. The groups count contiguous textual changes, not mathematical
-results. Declaration headers are unchanged. Exact source-form text and selected
-file hashes are recorded in `toolchain_proof_adjustments` in the JSON record.
+results. Declaration headers are unchanged. Exact source-form text is recorded
+in `toolchain_proof_adjustments` in the JSON record.
 
 | Native support file | Changed text groups |
 | --- | ---: |
@@ -143,7 +143,7 @@ separate from these seventeen source edits.
 | [Mixing/Corollary63.lean](../Mixing/Corollary63.lean) | Describe the theorem inputs without presenting them as uncompleted project work. |
 | [Section8/PublicSourceInterface.lean](../Section8/PublicSourceInterface.lean) | Fix the missing space in the public mathematical overview. |
 
-The original rights records and their source hashes are listed under
+The original rights records are listed under
 `retained_original_rights_records` in the JSON record. [RIGHTS.md](RIGHTS.md),
 [license.json](license.json), [LICENSE](LICENSE), [NOTICE](NOTICE), and
 [UPSTREAM_LICENSES/Apache-2.0.txt](UPSTREAM_LICENSES/Apache-2.0.txt) are retained

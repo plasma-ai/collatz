@@ -5,6 +5,7 @@
   },
   "clean_windows": 0,
   "completed_cycles": 23,
+  "digest_note": "schedule_sha256 is the digest of the computed 200,000-symbol schedule word, not of a repository file",
   "failures": [],
   "floor_p_to_one_ninth": 3,
   "horizon": 200000,

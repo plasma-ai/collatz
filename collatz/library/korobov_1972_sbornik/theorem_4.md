@@ -56,15 +56,13 @@ introduction (Russian 656 / English 661) states the same threshold as
 **Read status: claims checked; proof not verified.** The statement, the
 standing assumptions and the remarks were read on the page images of
 Russian pages 656, 666 and 669 and English pages 661, 671 and 674–675 of
-the held copies (SHA-256 `f8d08646…` and `ed8b40d6…`, identified on the
-source digest); both editions print γ = 1/(3·10⁶) in the statement and
-the final display of the proof as |Σ| ≤ 2P p^{−s/(5350 n²)} + P^{3/4} <
-3P^{1 − 1/(3·10⁶ r²)} (Russian 669 / English 674). The proof (Russian
-666–669 / English 671–674), which chooses integers s and n with
-α/(4r) − 1 < s ≤ α/(4r) and α/s − 1 ≤ n < α/s (the unnumbered display
+the held copies (identified on the source digest); both editions print γ =
+1/(3·10⁶) in the statement and the final display of the proof as |Σ| ≤ 2P
+p^{−s/(5350 n²)} + P^{3/4} < 3P^{1 − 1/(3·10⁶ r²)} (Russian 669 / English 674).
+The proof (Russian 666–669 / English 671–674), which chooses integers s and n
+with α/(4r) − 1 < s ≤ α/(4r) and α/s − 1 ≤ n < α/s (the unnumbered display
 before (27), Russian 666 / English 672) and runs through Lemma 3's
-Vinogradov-type mean value, was not read beyond those lines and is not
-verified.
+Vinogradov-type mean value, was not read beyond those lines and is not verified.
 
 In the corpus,
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/korobov_repetend_reformulation/_index|L528's

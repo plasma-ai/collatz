@@ -416,15 +416,8 @@ uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence
 | [producer_2e50.json](../../../../../../../theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/assets/producer_2e50.json) | 0 | `ACCEPT COMPLETE` | 0 | true |
 | [producer_2e54.json](../../../../../../../theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/assets/producer_2e54.json) | 0 | `ACCEPT COMPLETE` | 0 | true |
 
-The exact manifest SHA-256 values are:
-
-| h | SHA-256 |
-| --- | --- |
-| 50 | `5e521fda4d6811375989004a781bb3239b8f53beb43b084fcc97b7382efd36e5` |
-| 54 | `a1f416a90f086dad663cc3f92f0d3e9517a94abc56b4278f1f6c175af2e29100` |
-
-The aggregate checker entry point runs 34 v1 controls and 20 h55 controls,
-54 in total. It exits 0 with stdout `All symbolic checker author controls pass.`
+The aggregate checker entry point runs 33 v1 controls and 20 h55 controls,
+53 in total. It exits 0 with stdout `All symbolic checker author controls pass.`
 when every control passes:
 
 ```sh
@@ -490,7 +483,7 @@ Byte counts have a different basis:
 
 | Representation | 2^50 slice bytes | 2^54 slice bytes |
 | --- | ---: | ---: |
-| symbolic manifest JSON, including constants, PINCH and totals | 43404 | 8900110 |
+| symbolic manifest JSON, including constants, PINCH and totals | 43317 | 8900023 |
 | retained witness TSV, decompressed | 7214 | 13249167 |
 | retained witness TSV, gzip bytes as stored | 3188 | 4778708 |
 | retained JSON metadata | 23228 | 24616 |

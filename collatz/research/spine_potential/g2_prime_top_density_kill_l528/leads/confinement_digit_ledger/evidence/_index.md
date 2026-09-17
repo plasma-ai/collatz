@@ -57,6 +57,5 @@ dependencies):
 
 Committed reports carry zero evidentiary weight; all six drivers are
 deterministic and their outputs are byte-reproducible across runs and
-environments (the package battery's report at SHA-256
-df2e7940272cec26d53d1325ea9b2a64746554ccdb31c4d55a2ffcda6041bc3d, reproduced
-at four seats).
+environments (the package battery's report was reproduced byte for byte at
+four seats).

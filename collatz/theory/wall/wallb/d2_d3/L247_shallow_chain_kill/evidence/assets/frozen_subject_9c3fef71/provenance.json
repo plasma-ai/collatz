@@ -1,0 +1,41 @@
+{
+  "description": "Exact historical pages of the L247 row reviewed by the fresh-context whole-row verification whose legs A-C and graded report sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, doors, evidence index and evidence program, and the author program leg A replays is the archive in frozen_author_rerun/. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict. The DIGEST_R12 and DIGEST_R16 constants in evidence_main.py.txt are sha256 digests of the computed r = 12, 16 chain-start integers, the expected values of the deterministic constructor, not digests of any file.",
+  "source_revision": "9c3fef71fe7d43a7af769ad3548a15c6e2575d9d",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/_index.md",
+      "git_blob": "9323082a60bdb42702803052d36cfd24a24b4e4f"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/_proof.md",
+      "git_blob": "2e62eb8be40a471335be751741b3b8022bfab6c6"
+    },
+    {
+      "asset": "doors__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/_index.md",
+      "git_blob": "461483c2fee88e9abbd204fc118cebe3bd30e1be"
+    },
+    {
+      "asset": "doors_finite_u_extension__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/finite_u_extension/_index.md",
+      "git_blob": "bd1ce343246eb124c5c502f2bdfb293c2d597ecc"
+    },
+    {
+      "asset": "doors_margin_events__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/doors/margin_events/_index.md",
+      "git_blob": "697f198c58ae81baa0b085f791a7fdf47ea637ac"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/_index.md",
+      "git_blob": "d8911ae7b6169a90a0076030825cd5f337f71d67"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L247_shallow_chain_kill/evidence/main.py",
+      "git_blob": "2ebf2cec7afb88811b5ee264e34a957c8e15227c"
+    }
+  ]
+}

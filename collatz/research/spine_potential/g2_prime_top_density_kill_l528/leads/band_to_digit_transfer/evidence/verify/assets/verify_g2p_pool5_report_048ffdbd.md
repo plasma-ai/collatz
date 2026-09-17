@@ -53,16 +53,11 @@
   8ee55f1541b24c237907c71b685b8a01ad9d845a` under the node's
   `tmp/pin_8ee55f15/`.  The extracted lead page and
   `git show 8ee55f1541b24c237907c71b685b8a01ad9d845a:<lead-page>` independently
-  hashed to the same SHA-256,
-  `3b03d6598cb2878d006f2c4ffecf5dc92fa1c9e43e5c9686c6fc3c912371ce1d`.
+  hashed to the same SHA-256.
   The second filing repeated the two-hash comparison with the same result.  No
   target working tree was read.  Lot 5 and Lot 6 were independently
   re-extracted by bounded `git archive` commands; their complete SHA-256
-  manifest is `tmp/execute/frozen_sha256.txt`.  In particular, the frozen L571
-  and L302 cards hash respectively to
-  `8cd4304a85f857503be7b72de0021df5ec49bf930c4cd6a399f6498c2a553dcb`
-  and
-  `05af58a3365bf75648f0972d4324eebd36b29fd7d09cc2e01bb63b29f3b33ebe`.
+  manifest is `tmp/execute/frozen_sha256.txt`.
 - **Subscriptions:** two auto-wired parent subscriptions were removed in
   PREPARE before any feed read.  Both first PLAN and filing-time
   `fractal radio subs --json` printed `[]`; PREPARE, EXECUTE, and filing for

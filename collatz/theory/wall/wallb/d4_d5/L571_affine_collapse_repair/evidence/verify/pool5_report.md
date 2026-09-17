@@ -18,18 +18,17 @@ restatements, checklist, weakest steps, strongest attack, dependency check and
 verdict. Their scope remains the historical frozen subject.
 
 **Source.** Report commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3` (2026-07-30),
-blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md` inside the
-`main.collatz.g2p.verify_g2p_pool5` node estate under runtime root `.fractal/`.
-It was tracked at that commit and removed with the runtime records at
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04).
-The original contains 58,833 bytes and 1,258 lines, SHA-256
-`e1332f924c16f063d86f90de74e24c2adc6ff03c1c6d2f3b7a74f95170f91012`. Its
-[exact gzip archive](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/verify_g2p_pool5_report_048ffdbd.md.gz) and
-[readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/verify_g2p_pool5_report_048ffdbd.md) are held at the first subject’s
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the exact reversible path substitutions]].
-The readable copy brackets two node names in eight shared-section paths; the
-gzip payload is unmodified. Original lines 949–1094 are appended below
-without any substitution or reflow.
+blob `036eef2d02c2d85e74ba765bb658e0808158d589`; `report/report.md`, the tracked
+runtime record of the independent verification node at that commit, removed
+with the runtime records at `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2`
+(2026-09-04). The original contains 1,258 lines and is read from the
+repository history by blob, `git show 036eef2d02c2d85e74ba765bb658e0808158d589`.
+Its [readable copy](../../../../../../../research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/assets/verify_g2p_pool5_report_048ffdbd.md) is held at the first subject’s
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|verification home, which records the copy’s substitutions]].
+The readable copy brackets two verification-node names in eight
+shared-section paths and states the Independence section’s extraction
+matches without quoting digest values. Original lines 949–1094 are
+appended below without any substitution or reflow.
 
 **Shared sections.** The original subject block is at lines 1–28,
 Independence at 29–79, and Harness index at 80–136. They apply to these
@@ -45,18 +44,18 @@ not the present corpus layout. The report’s `harness/` and `tmp/execute/`
 references identify the original verifier estate. Current subject homes are
 provided for navigation; no original lot path or assessed subject is repointed.
 
-**Attribution, as the report records it.** The header identifies the verify
-vehicle as `main.collatz.g2p.verify_g2p_pool5` and the author branch under
-audit as `main.collatz.g2p`. Those are the historical identities retained
-here. This archival transcription supplies no new reviewer or grader, no
-new mathematical audit, and no tier assertion.
+**Attribution, as the report records it.** The header identifies the reviewer
+only as the independent verification node, by branch name, and the subject as
+the author branch at freeze, the subject pin below. Those are the historical
+identities retained here. This archival transcription supplies no new
+reviewer or grader, no new mathematical audit, and no tier assertion.
 
 **Frozen subject.** The report’s subject pin is
 `8ee55f1541b24c237907c71b685b8a01ad9d845a`. Its lot-5 block names the
 `math/wall/wallb/d4_d5/L571_affine_collapse_repair/` pages and code at that
 pin and at judged-row pin `bfee10d38d829b5326df0e757213070aea9bde8d`.
 It also names `REPORT.md` and `harness/lot1_l571/` in the pool3 verifier’s
-node estate at committed record `50226448`. The shared source block retains
+runtime directory at commit `50226448`. The shared source block retains
 those original references; the separately retained pool3 report is
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the earlier L571 verification report]].
 

@@ -35,3 +35,8 @@ the claim's own runnable record, and `main.py` is the claim's gate. The
 statement's census clause asserts exactly what `main.py` regenerates at
 its default census bounds — the pinned full-corpus counts — and nothing
 beyond it. Expected runtime: minutes, dominated by the census sweep.
+
+`exit_price_results.json` records every exact rational as a numerator and
+denominator pair. An integer beyond 2048 bits is written compactly as its
+bit length, its first and last twelve bytes in hex, and the SHA-256 of its
+big-endian bytes — a digest of the computed integer, not of any file.

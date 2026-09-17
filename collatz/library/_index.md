@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-15T17:46:51Z
+updated: 2026-09-17T02:24:17Z
 ---
 
 # library
@@ -466,11 +466,9 @@ with R = (|I|^{1/2} + |G|^{1/2} + |I|^{1/2}|G|^{3/8} p^{-1/8}) p^eps;
 Theorem 2 bounds solutions of x^d = lambda mod p in short intervals by
 p^{1/3 - 1/390 + o(1)}. Statements checked; proofs not read.
 
-[[library/garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The custody-frozen primary source behind the FLOOR import: Garcia-Tal
-(1999), the published collision-free-transversal density theorem for
-generalized 3n+1 maps, held byte-frozen beside its 13-payload adjudication
-manifest. The official PDF held here carries the digest the consuming pages'
-custody assertions rest on.
+[[library/garcia_tal_1999_dossier/_index|garcia_tal_1999_dossier/]]: The primary source behind the FLOOR import: Garcia-Tal (1999), the
+published collision-free-transversal density theorem for generalized 3n+1
+maps, held as the journal PDF the GT-FLOOR adjudication read.
 
 [[library/gouillon_2006_two_logarithms/_index|gouillon_2006_two_logarithms/]]: Gouillon (2006): explicit two-logarithm lower bounds by Schneider's method
 with multiplicity and interpolation determinants; Corollary 2.3 is the

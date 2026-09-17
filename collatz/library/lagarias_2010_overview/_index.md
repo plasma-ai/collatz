@@ -24,11 +24,9 @@ The inspected [primary full text](https://arxiv.org/pdf/2111.02635v1) is
 [arXiv:2111.02635v1](https://arxiv.org/abs/2111.02635v1), deposited November 4,
 2021; its first page explicitly identifies the 2010 publication. The deposit
 is not evidence of an updated 2021 survey.
-The inspected version is retained unchanged as [source.pdf](source.pdf).
-
-Source pin (SHA-256):
-`e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b`
-(548,762 bytes).
+The inspected version is retained unchanged. Held as
+[source.pdf](source.pdf): 548,762 bytes, SHA-256
+`e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b`.
 
 **Read status: claims checked only for the elementary map conventions in
 Section 1 (PDF p. 1).** The introductory framing was read; other theorems and

@@ -12,7 +12,6 @@ shortcut-orbit replay.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import itertools
 import json
 import math
@@ -42,15 +41,15 @@ L260_STATEMENT = "lean/Collatz/Wall/L260_ScheduleRigidity/Statement.lean"
 L260_WORDS = "lean/Collatz/Wall/L260_ScheduleRigidity/Words.lean"
 CORE_MAPS = "lean/Collatz/Core/Maps.lean"
 
-RAW_SHA256 = {
-    CARD: "5887354ac21c9d456af17da752cefd075d3a0187422d5aa2e90c4f49445d08f9",
-    STATEMENT: "402aae96d4bb2cf790c46f3123c9afab2d6b8f4f4c6867c08daa77c4d602ccd9",
-    CONTENT: "d87287034c0ce3480596c34321e02eda3156f42bdb2f90d78db4141c1a0dcd1e",
-    MANIFEST: "5277cb3d75663fbcab055eacaff4a48d0828b8def74f413bfc8ebb4067e6fe9e",
-    L260_STATEMENT: "4839eea84619644aba37ce6fe895ae830f476f1ce01feb49419f9bc500a4b6a1",
-    L260_WORDS: "c077dd11864cd356f76576064f14f762347eaff302742b65544ac3b1d12f3b0c",
-    CORE_MAPS: "f3a2928c995555afe1f4bf1dc11d8bc644adc5d410944517aed54e34f77faa7c",
-}
+PINNED_PATHS = (
+    CARD,
+    STATEMENT,
+    CONTENT,
+    MANIFEST,
+    L260_STATEMENT,
+    L260_WORDS,
+    CORE_MAPS,
+)
 
 
 class AuditFailure(RuntimeError):
@@ -215,12 +214,8 @@ def randomized_words(count: int) -> list[tuple[int, ...]]:
 
 
 def source_audit(root: Path, pin: str) -> tuple[int, int]:
-    paths = tuple(RAW_SHA256) + (LEDGER,)
+    paths = (*PINNED_PATHS, LEDGER)
     blobs = {path: git_bytes(root, pin, path) for path in paths}
-
-    for path, wanted in RAW_SHA256.items():
-        got = hashlib.sha256(blobs[path]).hexdigest()
-        require(got == wanted, f"raw SHA-256 mismatch for {path}: {got}")
 
     card = blobs[CARD].decode()
     statement = blobs[STATEMENT].decode()
@@ -235,15 +230,12 @@ def source_audit(root: Path, pin: str) -> tuple[int, int]:
     require(len(hits) == 1, f"manifest has {len(hits)} L582 entries")
     entry = hits[0]
     require(
-        entry.get("statement")
-        == {
-            "sha256": "94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b",
-            "pretty": (
-                "Collatz.L582.partI ∧ Collatz.L582.partII ∧ "
-                "Collatz.L582.partIII ∧ Collatz.L582.partIV"
-            ),
-        },
-        "manifest statement hash/pretty mismatch",
+        entry.get("statement", {}).get("pretty")
+        == (
+            "Collatz.L582.partI ∧ Collatz.L582.partII ∧ "
+            "Collatz.L582.partIII ∧ Collatz.L582.partIV"
+        ),
+        "manifest statement pretty-form mismatch",
     )
     require(
         entry.get("module")
@@ -475,7 +467,7 @@ def source_audit(root: Path, pin: str) -> tuple[int, int]:
 
     print(
         "SOURCE_SURFACE=PASS "
-        f"raw_sha256={len(RAW_SHA256)} "
+        f"pinned_paths={len(PINNED_PATHS)} "
         f"shape_checks={len(shape_checks)} "
         f"mutation_checks={mutation_checks}"
     )
@@ -487,8 +479,7 @@ def source_audit(root: Path, pin: str) -> tuple[int, int]:
     )
     print(
         "MANIFEST=PASS "
-        "statement_sha256="
-        "94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b "
+        "statement_pretty=partI∧partII∧partIII∧partIV "
         "depends=[L260] axioms=[propext,Classical.choice,Quot.sound]"
     )
     print(

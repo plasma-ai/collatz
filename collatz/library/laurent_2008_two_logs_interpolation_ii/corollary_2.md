@@ -122,12 +122,12 @@ recomputed, and this transcription does not verify that construction.
 
 ## Coverage and limits
 
-The holding record describes a 24-page publisher PDF with SHA-256
-`c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1`.
-The extent, ending page 348, DOI and publisher/download/license assertions
-are inherited or external metadata, not independently verified by this review.
-The following table preserves the historical author's narrower page-image
-account; it is not the later reviewer's full-page contextual read set.
+The holding record describes a 24-page publisher PDF, identified on the
+source card. The extent, ending page 348, DOI and publisher/download/license
+assertions are inherited or external metadata, not independently verified by
+this review. The following table preserves the historical author's narrower
+page-image account; it is not the later reviewer's full-page contextual read
+set.
 
 | Printed page | PDF page (index) | Inspected material retained here |
 | --- | --- | --- |

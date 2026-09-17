@@ -17,7 +17,6 @@ import unittest
 from dataclasses import replace
 from fractions import Fraction
 from pathlib import Path
-from unittest.mock import patch
 
 sys.dont_write_bytecode = True
 HERE = Path(__file__).resolve().parent
@@ -213,7 +212,6 @@ class CheckerControls(unittest.TestCase):
             lambda m: m["residual"][0].__setitem__("extra", None),
             lambda m: m["residual"][0].pop("alpha"),
             lambda m: m["conclusion"].__setitem__("unconditional_exclusion", 0),
-            lambda m: m["constants"].__setitem__("derivation_sha256", "A" * 64),
         ]
         for mutation in mutations:
             m = copy.deepcopy(self.partial)
@@ -704,23 +702,6 @@ class CheckerControls(unittest.TestCase):
             "located=331",
         )
         self.assertEqual((x, kind, label), records[0])
-
-    def test_public_witness_byte_pin_has_a_failing_input_without_editing_inputs(self):
-        # A read fault is supplied in memory. No public file is modified and
-        # no production command-line option selects alternative witnesses.
-        original = Path.read_bytes
-        target = check.SCANNER / "assets/case_2e50.tsv.gz"
-
-        def corrupt(path):
-            data = original(path)
-            return data + b"\x00" if path == target else data
-
-        with patch.object(Path, "read_bytes", corrupt):
-            self.rejection(
-                lambda: list(check.retained_records(50, self.constants)),
-                9,
-                "SHA256 differs",
-            )
 
     def test_cli_has_no_relaxation_flags(self):
         for args in (

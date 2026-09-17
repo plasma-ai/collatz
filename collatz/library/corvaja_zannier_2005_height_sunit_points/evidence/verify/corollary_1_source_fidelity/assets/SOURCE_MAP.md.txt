@@ -7,28 +7,20 @@ All offsets are zero-based, with exclusive upper byte bounds. Line numbers are o
 
 ## Git input identities
 
-| Path | Role | Mode | Git blob SHA-1 | Bytes | SHA-256 |
-| --- | --- | --- | --- | ---: | --- |
-| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` | full_source_card_read_allowed_named_statement_status_clause_subject | `100644` | `a08d21e5ff94f36a5db56c3c731364c0d3f3ae00` | 3037 | `37d945c0f08029ef9fc11ca14b2992fa74d6f9a954062392d601be7d56ab5084` |
-| `collatz/library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf` | primary_closed_page_packet | `100644` | `c379344094be81c070bc76d20bed642148fef7a2` | 191501 | `bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83` |
-| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | one_consumer_excerpt_source_attribution_subject_and_context_only | `100644` | `9325746fa7fc90c840d192b70d3b4df4cdd1033d` | 38776 | `34347ea4ac0679068a79fd35ac5b4b1f8b1aca798c380b888316d2515271215c` |
-| `README.md` | operating_policy_only | `100644` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` |
-| `wiki/anatomy.md` | operating_policy_only | `100644` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` |
-| `wiki/verification.md` | operating_policy_only | `100644` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` |
-| `campaign/AGENTS.md` | operating_policy_only | `100644` | `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` |
-| `campaign/guides/verification.md` | operating_policy_only | `100644` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` |
-| `AGENTS.md` | operating_policy_only | `100644` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` |
-| `collatz/library/_index.md` | operating_holding_policy_body_only | `100644` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | 72229 | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` |
+| Path | Role | Mode | Git blob SHA-1 | Bytes |
+| --- | --- | --- | --- | ---: |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` | full_source_card_read_allowed_named_statement_status_clause_subject | `100644` | `a08d21e5ff94f36a5db56c3c731364c0d3f3ae00` | 3037 |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/corvaja_zannier_2005_height_sunit_points.pdf` | primary_closed_page_packet | `100644` | `c379344094be81c070bc76d20bed642148fef7a2` | 191501 |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | one_consumer_excerpt_source_attribution_subject_and_context_only | `100644` | `9325746fa7fc90c840d192b70d3b4df4cdd1033d` | 38776 |
 
 ## Exact excerpt and subject ranges
 
-| Source path | Inclusive lines | Whole-file byte range | Extracted bytes | SHA-256 |
-| --- | --- | --- | ---: | --- |
-| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` (paragraph) | 47 | [2074,3036) | 962 | `2e7a15e084dd5badf9fed9f2f0f7f56cc5b78968cfc0f5eb5581ffd3e052e3a1` |
-| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` (statement) | 47 | [2106,2289) | 183 | `1ff6990d0eb1284eeea740cb1eb046e0a1569b3c33efc83885f7234a008540ef` |
-| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 440–449 | [23206,23915) | 709 | `b906349e0ff2285b62aa11adb34798f20edb8a7cb0ca44ed8cef770cd0f37cba` |
-| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` (fidelity prefix only) | within 440–449 | [23206,23802) | 596 | `f1a303105073f9876632ac2b55351ddba4852739db33e64bc88ae00b21f5abde` |
-| `collatz/library/_index.md` | 970–1013 | [69627,72229) | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` |
+| Source path | Inclusive lines | Whole-file byte range | Extracted bytes |
+| --- | --- | --- | ---: |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` (paragraph) | 47 | [2074,3036) | 962 |
+| `collatz/library/corvaja_zannier_2005_height_sunit_points/_index.md` (statement) | 47 | [2106,2289) | 183 |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | 440–449 | [23206,23915) | 709 |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` (fidelity prefix only) | within 440–449 | [23206,23802) | 596 |
 
 The holding policy begins after the exact `***` separator at line 969. No header or generated navigation outside lines 970–1013 was displayed. The consumer prefix ends within the allowed ten-line excerpt; its remaining 113 bytes are context only. All table identities were actually checked, including the excerpt blob SHA-1 values retained in INPUT_MANIFEST.json.
 
@@ -49,32 +41,19 @@ The holding policy begins after the exact `***` separator at line 969. No header
 
 ## Deployed operating identities
 
-OPERATING_INPUTS.json SHA-256: `8c837a5502963fb3c0144a49a47ef32a96626386fb68f86f53dab942c7f562c2`. Paths below are relative to this review node directory, not additional corpus subjects.
-
-| Path | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `NODE.md` | 20334 | `8279023f765134ec8c4d5bc1265d13d1ea6087019797de5caf69dbc0b08b2117` |
-| `config.json` | 775 | `e68e73a8cdf81f6c3320bdf2bb4590ef7cdcfaa2896aed7f23acf51160b99bbf` |
-| `_template.toml` | 13542 | `c8a59167ffea49a569f99f69560f0a583c47b3affde802fb61f1d82dd14e56d6` |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+The ten deployed operating files named by OPERATING_INPUTS.json (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory, not additional corpus subjects. Their inventory is omitted from this map, as is the inventory of the frozen operating pages in the Git input table: they are operating-environment files, not mathematical inputs. The frozen operating pages were README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided root AGENTS.md and lines 970–1013 of collatz/library/_index.md.
 
 ## Own generated rendering identities
 
-Each PNG covers its entire selected file page at 150 dpi. All four complete page images and the complete four-page layout text were read in WORK. The hashes fix this reviewer's own generated witnesses; the canonical PDF fixes the source.
+Each PNG covers its entire selected file page at 150 dpi. All four complete page images and the complete four-page layout text were read in WORK. The canonical PDF fixes the source.
 
-| Output | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `page-01.png` | 452053 | `e3daf9be10bbc838046aaeb35388c644171ed46594480eaa5c730df8a8769564` |
-| `page-02.png` | 304576 | `f62e06146a1fcb1b48689e5b2d19f78401c7d929b07d1cff5562e9be8625a383` |
-| `page-03.png` | 338379 | `ffedc614e67c51e672b80ceeeb8bc46bb7cee7d022770a3523e0567ffeb9f45b` |
-| `page-04.png` | 336199 | `43c9c716306ebb221101ac92d11895b112bdd7c3928aae737d8e2597f879b565` |
-| `pages_1_4.txt` | 18552 | `5da130435fda49faa6a262cf80c6cb48a360d718f0531189abb2e5eb80636d48` |
+| Output | Bytes |
+| --- | ---: |
+| `page-01.png` | 452053 |
+| `page-02.png` | 304576 |
+| `page-03.png` | 338379 |
+| `page-04.png` | 336199 |
+| `pages_1_4.txt` | 18552 |
 
 ## Reconstructing the assessed bytes
 
@@ -116,17 +95,17 @@ All primary witnesses below are inside full permitted file pages 1–4. Text loc
 
 These are exact copies of the already-verified frozen source inputs or this review's own generated page witnesses. They add no read permission. In particular, the full held PDF is retained opaquely as a source input, while primary semantic exposure remains pages 1–4 only. No mathematical keeper or proof code was produced.
 
-| Delivered relative path | Bytes | SHA-256 | Role |
-| --- | ---: | --- | --- |
-| `inputs/source_card.md` | 3037 | `37d945c0f08029ef9fc11ca14b2992fa74d6f9a954062392d601be7d56ab5084` | Exact frozen subject/primary input |
-| `inputs/consumer_lines_440_449.md` | 709 | `b906349e0ff2285b62aa11adb34798f20edb8a7cb0ca44ed8cef770cd0f37cba` | Exact frozen subject/primary input |
-| `inputs/held_source.pdf` | 191501 | `bedfe37e5e3bff420921c4d9b71cb4918db9503f24113d7ca8f2e0850c34ca83` | Exact frozen subject/primary input |
-| `source_pages/page-01.png` | 452053 | `e3daf9be10bbc838046aaeb35388c644171ed46594480eaa5c730df8a8769564` | Own generated full-page witness/text; pages 1–4 only |
-| `source_pages/page-02.png` | 304576 | `f62e06146a1fcb1b48689e5b2d19f78401c7d929b07d1cff5562e9be8625a383` | Own generated full-page witness/text; pages 1–4 only |
-| `source_pages/page-03.png` | 338379 | `ffedc614e67c51e672b80ceeeb8bc46bb7cee7d022770a3523e0567ffeb9f45b` | Own generated full-page witness/text; pages 1–4 only |
-| `source_pages/page-04.png` | 336199 | `43c9c716306ebb221101ac92d11895b112bdd7c3928aae737d8e2597f879b565` | Own generated full-page witness/text; pages 1–4 only |
-| `source_pages/pages_1_4.txt` | 18552 | `5da130435fda49faa6a262cf80c6cb48a360d718f0531189abb2e5eb80636d48` | Own generated full-page witness/text; pages 1–4 only |
+| Delivered relative path | Bytes | Role |
+| --- | ---: | --- |
+| `inputs/source_card.md` | 3037 | Exact frozen subject/primary input |
+| `inputs/consumer_lines_440_449.md` | 709 | Exact frozen subject/primary input |
+| `inputs/held_source.pdf` | 191501 | Exact frozen subject/primary input |
+| `source_pages/page-01.png` | 452053 | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/page-02.png` | 304576 | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/page-03.png` | 338379 | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/page-04.png` | 336199 | Own generated full-page witness/text; pages 1–4 only |
+| `source_pages/pages_1_4.txt` | 18552 | Own generated full-page witness/text; pages 1–4 only |
 
-The identical offending eight-byte substring `G_m^2(Q)` has SHA-256 `7c034a5216de6cdb4052c4144892a1be9bce8a65dfe0472d21346ca27f71e575` at both located subject ranges. Those positions were mechanically checked against the frozen card and permitted consumer excerpt.
+The identical offending eight-byte substring `G_m^2(Q)` occurs at both located subject ranges. Those positions were mechanically checked against the frozen card and permitted consumer excerpt.
 
 The overall report is INCOMPLETE because explicit lowercase projective-height definition closure is unconfirmed inside the packet. The source-domain mismatch and completed comparisons are retained separately from that limit. No source proof, height/gcd equivalence, exceptional-set geometry, application or reachable consequence was checked.

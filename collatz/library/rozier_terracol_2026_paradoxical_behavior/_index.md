@@ -29,4 +29,4 @@ A finite shortcut-map segment is paradoxical when its parity-derived multiplicat
 
 The [exact PDF](https://arxiv.org/pdf/2502.00948v5) is licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). It is not bundled; the original digest and linked statements preserve edition-specific provenance without republishing the full text.
 
-Source pin: SHA-256 `cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883` for the inspected PDF edition (full text not bundled).
+Inspected edition (not bundled): SHA-256 `cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883`, the only identity of the edition read.

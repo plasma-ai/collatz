@@ -340,28 +340,24 @@ The common Collatz sign-site is the `+1`: it creates the positive odd
 Mersenne carry `c'`, which makes the endpoint form nonzero.  No
 off-fiber selection and no per-hop error accounting is used.
 
-## Source pins and provenance
+## Sources and provenance
 
-The three source files are frozen with these exact pins (the manifest is
-committed at L591's `evidence/assets/SHA256SUMS` — see
-collatz/theory/g1_tower/L591_linear_forms_import_row/evidence/; the frozen PDFs
-themselves ride the mint packet until the parent places them on the library/_index.md
-shelf). `python3 main.py` from that directory always checks the committed
-manifest against the pins and runs every display/degeneracy/bracket check;
-`--frozen <dir>` additionally verifies the source bytes:
+The three source files are held on their library cards, each with its
+provenance line:
+[[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/_index|Ddamulira–Luca–Rakotomalala 2017]]
+(arXiv 1707.07229v1),
+[[library/de_weger_1989_algorithms_diophantine_equations/_index|de Weger 1989]]
+(CWI Tract 65), and
+[[library/bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent 1996]]
+(the author copy). `python3 main.py` from L591's `evidence/` directory (see
+collatz/theory/g1_tower/L591_linear_forms_import_row/evidence/) runs every
+display/degeneracy/bracket check.
 
-```
-9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef  arxiv_1707.07229v1.pdf
-581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c  de_weger_1989_cwi_tract_65.pdf
-6eb97121480918ce93b957d26e6f2817779478aecc7debe17c5551f9de1a7318  bugeaud_laurent_1996_padic_distance_powers.pdf
-```
-
-- Matveev leg: load-bearing quotation carrier held and hashed; its
-  integer/real wording seam is neutralized by integer parameters.
-- Yu leg: load-bearing primary carrier held and hashed, including both
-  printed pages and the full constant table.
-- Bugeaud–Laurent leg: load-bearing primary author copy held and
-  hashed.
+- Matveev leg: load-bearing quotation carrier held; its integer/real
+  wording seam is neutralized by integer parameters.
+- Yu leg: load-bearing primary carrier held, including both printed pages
+  and the full constant table.
+- Bugeaud–Laurent leg: load-bearing primary author copy held.
 - Mignotte–Voutier (2022/23) is the three-log sharpening bench;
   Palojärvi–Seppälä is the modern Yu-line bench.  Neither is silently
   substituted for the statements above.

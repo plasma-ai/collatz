@@ -6,14 +6,14 @@ What this checks
 Re-executes the frozen battery (protocol.md) from first
 principles and reproduces VERDICT NEGATIVE, plus the geography
 headline facts. The target lists (the pre-registered extraction
-output of the upstream straggler census) are pinned under assets/
-with their hashes checked; everything else -- the continued fraction
+output of the upstream straggler census) are held under assets/ and
+read as committed; everything else -- the continued fraction
 of alpha = log2(3), the offsets, every Ostrowski digit, the first
 entrances, the control manifest, and every criterion -- is recomputed
 here from scratch on certified enclosures.
 
 Quick mode (--quick):
-1.  Asset integrity: sha256 of the three pinned target lists.
+1.  Asset load: the three committed target lists are parsed.
 2.  CF of alpha certified by interval floor-agreement (>= 100 terms,
     fail-loud), the charter denominators 1, 2, 5, 12, 41, 53, 306,
     665, 15601 a prefix of the convergent denominators, convergents

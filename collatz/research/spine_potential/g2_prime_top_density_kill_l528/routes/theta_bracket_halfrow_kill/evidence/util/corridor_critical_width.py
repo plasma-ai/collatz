@@ -118,6 +118,10 @@ def main():
     ]
     result = {
         "probe": "P1_critical_width_deepening",
+        "digest_note": (
+            "unique_word_sha256 is the digest of the computed unique "
+            "lambda-corridor word for that row, not of a repository file"
+        ),
         "rows": rows,
         "all_1_over_1000_misses_explained": all(
             row["lambda_minus_1_over_1000_above_W_min"] for row in rows

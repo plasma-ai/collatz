@@ -47,20 +47,19 @@ O(N^{C(p,q)s}) with constants depending on p and q.
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The theorem and
-Definition 1.4 were read on the page image of page 2 of arXiv v3 (SHA-256
-`52bdc2e1…`, identified on the source digest), the density definitions on
-the page image of page 6; the v2 text layer carries the same label and
-wording, and in v1 the statement is Theorem 8.1 (page 24), with the same
-hypothesis and conclusion and the window variable called a. The proof is
-Section 6 (page 14 onward), which passes to the product set K = A_3 × A_2
-and a line l′ = {y = ux + v}, and rests on the discrepancy lemmas of
-Section 5 and the ergodic sampling theorem of Section 7; it was not read
-and nothing here verifies it. The print states the uniformity in k only;
-the O-constant is not stated to be uniform in u and v. The page-3
-consequences of the theorem's method are Proposition 4.3 (s < 1/27 gives
-H_g(l_{u,v}) = 0 for g(x) = exp(−(−log x)^{27s})) and, for dimension sum
-below 1, Theorem 1.6's o(N) sparseness at every point of l_{u,v}, whose
-object is W(l_{u,v}, a), not the distance-set index of this theorem.
+Definition 1.4 were read on the page image of page 2 of arXiv v3
+(identified on the source digest), the density definitions on the page image of
+page 6; the v2 text layer carries the same label and wording, and in v1 the
+statement is Theorem 8.1 (page 24), with the same hypothesis and conclusion and
+the window variable called a. The proof is Section 6 (page 14 onward), which
+passes to the product set K = A_3 × A_2 and a line l′ = {y = ux + v}, and rests
+on the discrepancy lemmas of Section 5 and the ergodic sampling theorem of
+Section 7; it was not read and nothing here verifies it. The print states the
+uniformity in k only; the O-constant is not stated to be uniform in u and v. The
+page-3 consequences of the theorem's method are Proposition 4.3 (s < 1/27 gives
+H_g(l_{u,v}) = 0 for g(x) = exp(−(−log x)^{27s})) and, for dimension sum below
+1, Theorem 1.6's o(N) sparseness at every point of l_{u,v}, whose object is
+W(l_{u,v}, a), not the distance-set index of this theorem.
 
 In the corpus,
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ladder_slicing_two_base_repulsion/_index|L528's

@@ -34,7 +34,9 @@ The held title page names Alex V. Kontorovich and Jeffrey C. Lagarias,
 2009. This held version is distinct from the AMS 2010 publication attribution
 retained below; equivalence of their pagination is not assumed.
 
-The unchanged PDF has 66 file pages, 823579 bytes, and SHA256
+The unchanged PDF has 66 file pages. Held as
+[kontorovich_lagarias_2009_stochastic_models.pdf](kontorovich_lagarias_2009_stochastic_models.pdf):
+823,579 bytes, SHA-256
 `9648fd7c2164f824f183cba8eab385edb9bf32179a757b1b1f7963a3eb5af70c`.
 The visible page labels agree with one-based file pages 1, 10, and 23–26 at the
 following selected locations:

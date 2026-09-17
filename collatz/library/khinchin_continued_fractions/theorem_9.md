@@ -31,9 +31,9 @@ k >= 0 under the standing assumptions.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page image
-of page 9 of the held 1964 Chicago copy (SHA-256 `9fc6553d...`,
-identified on the source digest); the print derives it from Theorem 8 and
-the corollary (9) of Theorem 2. Multiplied by q_k it reads
+of page 9 of the held 1964 Chicago copy (identified on the source
+digest); the print derives it from Theorem 8 and the corollary (9) of Theorem 2.
+Multiplied by q_k it reads
 |q_k alpha - p_k| < 1/q_{k+1}, the form the corpus uses;
 [[library/khinchin_continued_fractions/theorem_13|Theorem 13]] (page 15)
 is the matching lower bound.

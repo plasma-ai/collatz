@@ -5,7 +5,6 @@ W is the BUDGET debt. These quantities intentionally have separate names.
 """
 
 from dataclasses import dataclass
-import hashlib
 import importlib.util
 from pathlib import Path
 
@@ -39,14 +38,12 @@ class Context:
     F: int
     T220: int
     L400: int
-    digest: str
     edges: tuple
     reference: dict
 
     def wire(self):
         return {'K': str(self.K), 'A': str(self.A), 'F': str(self.F),
-                'T220': str(self.T220), 'L400': str(self.L400),
-                'derivation_sha256': self.digest}
+                'T220': str(self.T220), 'L400': str(self.L400)}
 
     def upper(self, h):
         require(type(h) is int and h in HEIGHTS, 'only h = 50 and h = 54 are supported')
@@ -82,8 +79,7 @@ def load_context():
             'band 201 is not certified at the floor')
     edges = (0, *(int(edge) for edge in constants['edges']), floor)
     return Context(root, int(constants['K']), int(constants['A']), floor,
-                   int(constants['T_lo_2e220']), lo,
-                   hashlib.sha256(path.read_bytes()).hexdigest(), edges, constants)
+                   int(constants['T_lo_2e220']), lo, edges, constants)
 
 
 def occupancy(a, m, lower, upper):

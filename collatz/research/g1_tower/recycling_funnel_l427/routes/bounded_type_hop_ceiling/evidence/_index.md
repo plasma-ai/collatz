@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T13:37:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/evidence
@@ -19,7 +19,7 @@ odd, d_0 <= 400, all W <= 64 — 18,651 low-low windows, checks T1–T7
 green, carry-sign mutation 18,651/18,651, twin battery
 13,911/13,911, ghost vacuous, equal-face L328 routing + K-dagger
 witnesses, creature not excluded; driver, coordinate check, exact
-results, manifest, and SHA-256 pins.
+results, and manifest.
 
 ***
 

@@ -8,15 +8,15 @@ Frozen revision: `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`; tree `84e32c39962fc
 
 All seven were read in full, including metadata, links and contextual discussion; no link was followed. “Assessed” below is strictly narrower than “read.”
 
-| Repository-relative path | Bytes | SHA-256 | Git blob SHA-1 | Assessed source clauses and limits |
-| --- | ---: | --- | --- | --- |
-| `collatz/library/tao_2019_almost_all_orbits/_index.md` | 8891 | `3b2cddaac62cb4e5f83f13ca1bed8c3dbabf7e285529fb43c4b24d442a178edd` | `8826960489e1f65a740580526f332dc8fe67e9e3` | F01/F08/F09: 38–69, 90–100, 133–153; 101–131 qualification only. Total page count, journal details and author reading history unassessed. |
-| `collatz/library/tao_2019_almost_all_orbits/character_sum_scope.md` | 6596 | `5db1b34e071db03f820aadfd6eae13fd4ae0f7acbe4bd39b3908e61398381a83` | `3ab7216875c0c1d8dd6857c1958747b6062a0a20` | F01/F03–F09: 15–55 literal source scope; 57–88 applicability/history qualifications only. |
-| `collatz/library/tao_2019_almost_all_orbits/lemma_1_12.md` | 3136 | `f38ceda57ba61a079e992eabf914c63598cb0d62f551aab7afe843dbce94ca7c` | `c0c93e52a588fced2b489b0a6f38ba4608d7cfab` | F06: 21–51 statement/aliases/initial-condition attribution; 53–72 scope and proof-location metadata. |
-| `collatz/library/tao_2019_almost_all_orbits/proposition_1_14.md` | 4274 | `a417c6e6abd84315081751988c66b259495a9e75ed371f7ad17e6e0a8cd85a99` | `a0961a1239ddcf0524737c844e4c8415e548cb76` | F03/F05/F08: 21–81 objects, oscillation, bound and TV convention; 83–106 scope/proof pointers only. |
-| `collatz/library/tao_2019_almost_all_orbits/proposition_1_17.md` | 5673 | `790ddd5e3315f051d849d92e5f79fb80dbf5443b1c9ac4ac522f1cd1d53cb451` | `b779f33ba31de90ddc5d7b55539bf9d216715251` | F03/F04/F08: 23–82 definitions and source bound; 84–89 sign-translation labeling only (reason unverified); 91–125 scope/proof pointers only. |
-| `collatz/library/tao_2019_almost_all_orbits/remark_1_18.md` | 3291 | `afe2867235fa41c264bf69151de54cd77ffbac061a961be49b35848f723cabfb` | `4e2ae1d60133d80b9c9ed3687138f7e26c2910e5` | F07: 21–51 aliases/display/equivalence attribution/index boundary; mean-zero/triangle reasoning unverified. 53–72 exclusions/qualifications. |
-| `collatz/library/tao_2019_almost_all_orbits/theorem_1_3.md` | 4659 | `6b6eb350bedb623d9d0ba63fe6228228f22afd9d9cfe0d5bf600dd9457f8d85f` | `93c980c57f094b878b4c94c51b98d0964b72fdd8` | F02/F08/F09: 23–86 definitions, theorem and shortcut-source comparison; 88–119 consumer qualifiers and proof-location metadata only. |
+| Repository-relative path | Bytes | Git blob SHA-1 | Assessed source clauses and limits |
+| --- | ---: | --- | --- |
+| `collatz/library/tao_2019_almost_all_orbits/_index.md` | 8891 | `8826960489e1f65a740580526f332dc8fe67e9e3` | F01/F08/F09: 38–69, 90–100, 133–153; 101–131 qualification only. Total page count, journal details and author reading history unassessed. |
+| `collatz/library/tao_2019_almost_all_orbits/character_sum_scope.md` | 6596 | `3ab7216875c0c1d8dd6857c1958747b6062a0a20` | F01/F03–F09: 15–55 literal source scope; 57–88 applicability/history qualifications only. |
+| `collatz/library/tao_2019_almost_all_orbits/lemma_1_12.md` | 3136 | `c0c93e52a588fced2b489b0a6f38ba4608d7cfab` | F06: 21–51 statement/aliases/initial-condition attribution; 53–72 scope and proof-location metadata. |
+| `collatz/library/tao_2019_almost_all_orbits/proposition_1_14.md` | 4274 | `a0961a1239ddcf0524737c844e4c8415e548cb76` | F03/F05/F08: 21–81 objects, oscillation, bound and TV convention; 83–106 scope/proof pointers only. |
+| `collatz/library/tao_2019_almost_all_orbits/proposition_1_17.md` | 5673 | `b779f33ba31de90ddc5d7b55539bf9d216715251` | F03/F04/F08: 23–82 definitions and source bound; 84–89 sign-translation labeling only (reason unverified); 91–125 scope/proof pointers only. |
+| `collatz/library/tao_2019_almost_all_orbits/remark_1_18.md` | 3291 | `4e2ae1d60133d80b9c9ed3687138f7e26c2910e5` | F07: 21–51 aliases/display/equivalence attribution/index boundary; mean-zero/triangle reasoning unverified. 53–72 exclusions/qualifications. |
+| `collatz/library/tao_2019_almost_all_orbits/theorem_1_3.md` | 4659 | `93c980c57f094b878b4c94c51b98d0964b72fdd8` | F02/F08/F09: 23–86 definitions, theorem and shortcut-source comparison; 88–119 consumer qualifiers and proof-location metadata only. |
 
 The source-card catalog at line locators 101–131 was read only to check separation from the selected Tao packet. No L437/L433/L434/L302/L435/L492/Mazur result, history or standing was accepted. Source-card lines 38 and 94 claim 58 total pages; this nonselected metadata assertion was not independently checked. The 2022 journal citation and agreement with that edition were not checked. Historical author “claims checked” statements were read but not independently certified.
 
@@ -24,40 +24,40 @@ The source-card catalog at line locators 101–131 was read only to check separa
 
 Whole objects were fetched opaquely for hashing/slicing. No excluded consumer byte was decoded, displayed, written, or semantically read. C08E01 and C09E01 equal their file extents but were still treated as labeled excerpts.
 
-| Repository-relative path | Bytes | SHA-256 | Git blob SHA-1 |
-| --- | ---: | --- | --- |
-| `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | 10362 | `cb0e8a0b462ceea0f989a90cfbec825615d3229a2630c7f18f5f5f1dd04ce463` | `bf9498edd81bf91750a2e036b2481333c563c55d` |
-| `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | 6756 | `bf1df85678b886445b815cbd902c49d4ad98bd2dacb0021e8bbac7fb9346c731` | `e4f8517f5737e2a0b84f9106b484200d6ed5bf19` |
-| `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_index.md` | 12532 | `00969cd2a50c4e917d90a37c771d1fa50d5c961fe0323eddf5c7ac2c9a32101c` | `ca115c82abfa8b8d639216ae89d6f0307f8942e9` |
-| `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | 13012 | `66d562014b77d88270a9d51488c1bedfcacd436b8e436b917e35e6977899e54a` | `3aad62ab0cf8f9ec531be59f08b2a9bdd4734c7e` |
-| `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_index.md` | 14757 | `ebc0003ca67352167098f1e2c28cb34d4f7bc386457431fbc72f6dc9202e3bad` | `3327787422795095fcde5017b69d5e0a32fd6221` |
-| `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md` | 17923 | `eea53dc555f37765bd44e2ee7a8eea2b300a94b199228afe94328698e188dcdb` | `2a7bcf0bd2cee89f8a58f6c6644bfb47e02424bc` |
-| `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | 17454 | `78961e4932a99fb0afd3e2ac771c0b4788d417fbd5dc54fc8cc69898c1cc7395` | `438ef4d49c0b9cb4fb1d4fb9f00b87fde7353344` |
-| `collatz/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index.md` | 3948 | `360a0f0f9a7bc9bb2e963c53d292edb9316a207cd827863da054a5cb11a6e942` | `61baed48c69970001d71ded3aaf647084f978084` |
-| `collatz/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index.md` | 3058 | `60123f532d3dae2ebfeb3a9536229625338d958ee8c7392abcc1a3845883e8ec` | `c322b0a60e7943637a620138fa9549feca7563f6` |
+| Repository-relative path | Bytes | Git blob SHA-1 |
+| --- | ---: | --- |
+| `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | 10362 | `bf9498edd81bf91750a2e036b2481333c563c55d` |
+| `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | 6756 | `e4f8517f5737e2a0b84f9106b484200d6ed5bf19` |
+| `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_index.md` | 12532 | `ca115c82abfa8b8d639216ae89d6f0307f8942e9` |
+| `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | 13012 | `3aad62ab0cf8f9ec531be59f08b2a9bdd4734c7e` |
+| `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_index.md` | 14757 | `3327787422795095fcde5017b69d5e0a32fd6221` |
+| `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md` | 17923 | `2a7bcf0bd2cee89f8a58f6c6644bfb47e02424bc` |
+| `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | 17454 | `438ef4d49c0b9cb4fb1d4fb9f00b87fde7353344` |
+| `collatz/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index.md` | 3948 | `61baed48c69970001d71ded3aaf647084f978084` |
+| `collatz/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index.md` | 3058 | `c322b0a60e7943637a620138fa9549feca7563f6` |
 
 ## Fourteen exact consumer excerpts
 
 Each entire authorized chunk was read once as displayed text. Offsets are zero-based and end-exclusive; line numbers are locators only. The saved bytes were never stripped, Unicode-normalized, newline-adjusted, widened, or joined to disjoint ranges. Payload home: `keepers/frozen/excerpts/SOURCE_PATH/LABEL.bytes`, with adjacent `.metadata.json`. Display delimiters identified each chunk and were not saved as source bytes.
 
-| Label | Source file | Byte interval | Line locators | Bytes | SHA-256 | Assessment |
-| --- | --- | --- | --- | ---: | --- | --- |
-| C01E01 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | [4321,5733) | 88–109 | 1412 | `0606dfec40cade4676d704c9597a44177cc4b4d2a4b00d0cf250457beb343f03` | Context only; no result/proof/standing verdict |
-| C01E02 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | [5733,6144) | 110–114 | 411 | `a620a765d80711f1b8c711373c67f437d48b3709167e6bdd864eb966ca78f3e1` | F09 PASS for selected source-facing clauses/qualifications only |
-| C02E01 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | [2920,3498) | 68–77 | 578 | `99532e81f82f6dd19a76a85e1d95dedff76952856f5f535ec1dd135e5af30f7c` | Context only; no result/proof/standing verdict |
-| C02E02 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | [6242,6756) | 139–147 | 514 | `8529bbf06dd510f3a3666b993525493ae8b39a08f7bb789502ac015f5d6d0e81` | Context only; no result/proof/standing verdict |
-| C03E01 | `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_index.md` | [4384,7692) | 90–142 | 3308 | `e760acc7936bc537237cb132cc7344ac6966ff743097f9f337d87ce109ab3722` | F09 PASS for selected source-facing clauses/qualifications only |
-| C04E01 | `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | [2520,3191) | 59–69 | 671 | `4eded9fd394d96580e74f275c91282c0d1f9c8c5accce4cfe40be9b168d0bb3e` | F09 PASS for selected source-facing clauses/qualifications only |
-| C04E02 | `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | [9887,12079) | 217–252 | 2192 | `442097992cdd51ae188a100ffadf62c21cc0f653c65aaa73450263079c6d5e1e` | F09 PASS for selected source-facing clauses/qualifications only |
-| C05E01 | `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_index.md` | [8847,9459) | 162–171 | 612 | `a8807e50c4c68b767e730a4f0c6cff13fd5b0ab675883e97b93f1544d484ad76` | F09 PASS for selected source-facing clauses/qualifications only |
-| C06E01 | `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md` | [4964,5602) | 112–122 | 638 | `817a0c4c8f2fcb4ad524d77d8d85f048c432ca3d515563129857ff56384b42e9` | F09 PASS for selected source-facing clauses/qualifications only |
-| C07E01 | `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | [931,1475) | 22–30 | 544 | `a2aedec4368e115d2a8f9c3b8024e7beee4e6dfe1cdf4a87d4f83d80fe8891ba` | Context only; no result/proof/standing verdict |
-| C07E02 | `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | [4276,4292) | 82–82 | 16 | `bec31734dc3a41344ae8b22df0ba04cf7d0b98a2e776df2542df587e96847608` | Context only; no result/proof/standing verdict |
-| C07E03 | `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | [7069,8113) | 141–155 | 1044 | `f627d56bbf2a3634241379ee219c004a391e12ac93ac80630f4f6155a687143c` | Context only; no result/proof/standing verdict |
-| C08E01 | `collatz/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index.md` | [0,3948) | 1–74 | 3948 | `360a0f0f9a7bc9bb2e963c53d292edb9316a207cd827863da054a5cb11a6e942` | F09 PASS for selected source-facing clauses/qualifications only |
-| C09E01 | `collatz/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index.md` | [0,3058) | 1–62 | 3058 | `60123f532d3dae2ebfeb3a9536229625338d958ee8c7392abcc1a3845883e8ec` | F09 PASS for selected source-facing clauses/qualifications only |
+| Label | Source file | Byte interval | Line locators | Bytes | Assessment |
+| --- | --- | --- | --- | ---: | --- |
+| C01E01 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | [4321,5733) | 88–109 | 1412 | Context only; no result/proof/standing verdict |
+| C01E02 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_index.md` | [5733,6144) | 110–114 | 411 | F09 PASS for selected source-facing clauses/qualifications only |
+| C02E01 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | [2920,3498) | 68–77 | 578 | Context only; no result/proof/standing verdict |
+| C02E02 | `collatz/theory/g2_divergence/b2/L433_tao_grade_axioms/_proof.md` | [6242,6756) | 139–147 | 514 | Context only; no result/proof/standing verdict |
+| C03E01 | `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_index.md` | [4384,7692) | 90–142 | 3308 | F09 PASS for selected source-facing clauses/qualifications only |
+| C04E01 | `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | [2520,3191) | 59–69 | 671 | F09 PASS for selected source-facing clauses/qualifications only |
+| C04E02 | `collatz/theory/g2_divergence/b2/L434_tao_consumption_map/_proof.md` | [9887,12079) | 217–252 | 2192 | F09 PASS for selected source-facing clauses/qualifications only |
+| C05E01 | `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_index.md` | [8847,9459) | 162–171 | 612 | F09 PASS for selected source-facing clauses/qualifications only |
+| C06E01 | `collatz/theory/g2_divergence/b2/L437_tao_grade_boundary/_proof.md` | [4964,5602) | 112–122 | 638 | F09 PASS for selected source-facing clauses/qualifications only |
+| C07E01 | `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | [931,1475) | 22–30 | 544 | Context only; no result/proof/standing verdict |
+| C07E02 | `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | [4276,4292) | 82–82 | 16 | Context only; no result/proof/standing verdict |
+| C07E03 | `collatz/theory/wall/wallb/d4_d5/L302_tao_mechanism/_index.md` | [7069,8113) | 141–155 | 1044 | Context only; no result/proof/standing verdict |
+| C08E01 | `collatz/research/g2_divergence/b2/tao_consumption_map_l434/leads/headline_decay_pin/_index.md` | [0,3948) | 1–74 | 3948 | F09 PASS for selected source-facing clauses/qualifications only |
+| C09E01 | `collatz/research/g2_divergence/b2/tao_consumption_map_l434/doors/character_sum_import/_index.md` | [0,3058) | 1–62 | 3058 | F09 PASS for selected source-facing clauses/qualifications only |
 
-C05E01 ends within its final source line; no continuation was read. C01E02 omits its terminating newline. Other excerpt newline/endpoint distinctions are preserved by the fixed hashes and manifest flags.
+C05E01 ends within its final source line; no continuation was read. C01E02 omits its terminating newline. Other excerpt newline/endpoint distinctions are preserved by the manifest flags.
 
 The commission’s assessment boundaries, preserved without upgrading contextual claims:
 
@@ -73,7 +73,7 @@ The commission’s assessment boundaries, preserved without upgrading contextual
 
 ## Primary identity, rendering and actual page reading
 
-`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`: 1774306 bytes; SHA-256 `62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`; Git blob SHA-1 `fa7d7d35360502374b096acfc61013d09481e009`. Its first displayed page identifies the title, Terence Tao, arXiv:1909.03562v7 [math.PR], 16 Jul 2026. The printed/file labels agree on every selected page. No other edition was acquired and no total-page-count inspection was performed.
+`collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`: 1774306 bytes; Git blob SHA-1 `fa7d7d35360502374b096acfc61013d09481e009`. Its first displayed page identifies the title, Terence Tao, arXiv:1909.03562v7 [math.PR], 16 Jul 2026. The printed/file labels agree on every selected page. No other edition was acquired and no total-page-count inspection was performed.
 
 Each named page below was rendered independently by the reviewer using Poppler `pdftoppm` 26.07.0 at 144 dpi with identical `-f P -l P`, displayed via `view_image` with original detail, and read/scanned as full-page context. These are twelve pages, not whole-paper coverage. PNGs are retained under `keepers/pages/pdf_PP.png`; exact image hashes, byte counts and tool versions are in `keepers/PAGE_RECORD.json`. Page-limited layout text aids were generated with `pdftotext` 26.07.0 but were not semantically read and remain private scratch.
 
@@ -96,34 +96,9 @@ Contextual reading unresolved by this review includes all source proofs, mechani
 
 ## Frozen operating files and actual readings
 
-| Repository-relative path | Bytes | SHA-256 | Git blob SHA-1 | Actual reading |
-| --- | ---: | --- | --- | --- |
-| `README.md` | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | Full frozen operating content, including examples/links as context only |
-| `wiki/anatomy.md` | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | Full frozen operating content, including examples/links as context only |
-| `wiki/verification.md` | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | Full frozen operating content, including examples/links as context only |
-| `campaign/AGENTS.md` | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | `2f385d9aa115192888a21de35592806cdae04fb3` | Full frozen operating content, including examples/links as context only |
-| `campaign/guides/verification.md` | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | Full frozen operating content, including examples/links as context only |
-| `AGENTS.md` | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | Harness instructions; extracted copy not separately displayed; Git/worktree bytes hashed opaquely |
-| `collatz/library/_index.md` | 72229 | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | Only OP_LIBRARY_BODY [69627,72229) read; all other whole-object bytes opaque |
-
-OP_LIBRARY_BODY: [69627,72229), 2,602 bytes, SHA-256 `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a`, line locators 970–1013 after separator line 969. No frontmatter/navigation outside this body was read. No general reading link was followed, and no other wiki/research/Lean page was opened.
+OP_LIBRARY_BODY: [69627,72229), 2,602 bytes, line locators 970–1013 after separator line 969. No frontmatter/navigation outside this body was read. No general reading link was followed, and no other wiki/research/Lean page was opened.
 
 ## Deployed operating inputs
-
-Paths below are relative to this own node. Their accepted identities were verified before their copied contents were read, and rechecked at WORK recovery.
-
-| Path | Bytes | SHA-256 | Actual reading |
-| --- | ---: | --- | --- |
-| `NODE.md` | 29759 | `a5ba7b36811f6173debad1d4c11bb75636a054e8964097bba4ee9c65a9b02e5b` | Full operating text |
-| `config.json` | 771 | `b9bc392a79aac8249b7aac48ffd97aba725b26551e3b6ffaa20efcf7f020b07a` | Full operating text |
-| `_template.toml` | 22887 | `53476b4391b7bbb8944da71255cbac4360490ccb91659ab90acd7efe1555dccc` | All parsed path/commit/values fields, complete commission and pin |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` | Full operating text |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` | Full operating text |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` | Full operating text |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` | Full operating text |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` | Full operating text |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` | Full operating text |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` | Full operating text |
 
 The two input manifests were parsed/read as identity and boundary metadata; the initial large INPUT_MANIFEST terminal output was partly truncated, but full entries were validated and complete boundaries read in the charter. Their preserved identities are in REPORT.md. Actual step-directory filenames, worktree HEAD/tree, STOP exists-or-symlink observations, own empty subscription-table outputs, own remaining-time/cost outputs, native time/cost/finish/stop help, installed-renderer availability and version output were also read as operating data. No process listing or agent/credential configuration was inspected.
 

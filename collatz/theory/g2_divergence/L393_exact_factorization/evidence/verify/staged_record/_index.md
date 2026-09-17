@@ -3,13 +3,13 @@ name: theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_recor
 desc: |
   The kernel node's staged L393(a)+(b) statement-correspondence
   package, kept in the claim's verify lane as the object of the open
-  re-audit: the staging README (module digests at filing, the
+  re-audit: the staging README (the modules at filing, the
   auditor's reading list, the disclosed safe-direction rendering
   choices) and the sentence-by-sentence correspondence note.
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record
@@ -17,7 +17,7 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/_index|..]]
 
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record/README|README]]: Staged L393(a)+(b) filing-package README (tier-0 author record): the
-three tracked module digests at filing, the fidelity auditor's
+three tracked modules at filing, the fidelity auditor's
 reading list, and the disclosed safe-direction rendering choices.
 The object of the open re-audit named by the fidelity-audit docket.
 
@@ -35,9 +35,8 @@ package against the three tracked modules at
 `lean/Collatz/G2Divergence/L393_ExactFactorization/`, and the package
 is kept here so the audit's object stays reachable from the claim.
 Record bodies are unchanged apart from two path-law repairs: the
-README's module-digest lines carry the transcription-defect repair an
-earlier fidelity pass filed (the digests here match the tracked module
-bytes), and one aside comparing this fragment to the L581-PI staging
-names that fragment rather than its estate directory. Tier language
-throughout is the record's own: kernel content landed, never a tier —
-the L393 row stays tier 0 until the tree warrants otherwise.
+README's module list cites the tracked modules at their landing commit,
+and one aside comparing this fragment to the L581-PI staging names that
+fragment rather than its estate directory. Tier language throughout is
+the record's own: kernel content landed, never a tier — the L393 row stays
+tier 0 until the tree warrants otherwise.

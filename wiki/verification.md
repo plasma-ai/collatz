@@ -132,6 +132,36 @@ preserved snapshot. Every reference needed to reconstruct the assessed subject
 must resolve from an ordinary clone. Private branches and temporary files are
 not the evidence citation.
 
+A record lists no per-file hashes. The repository does not byte-hash its own
+files unless they are gold, never to be changed; a record names the commit it
+reviewed and the paths, and a reader checks the present against it with
+`git diff <commit> HEAD -- <paths>`. The exceptions are one provenance line
+(size and SHA-256 as obtained) for bytes the repository does not own,
+fingerprints that tooling regenerates, a digest of a computed mathematical
+object recorded as a result, a program's own record of what it ran with, and the
+gold set named in the binding conventions, whose pages say why they are gold.
+For a Lean subject name the commit, its `lean/` subtree object, the modules
+read, the toolchain files at that commit, and the declaration names in
+`lean/Manifest.json`. Filed records may be edited in place, keeping their
+subject revision, paths, scope, dates and verdict, and removing names of people,
+seats, sessions and tool harnesses; the owning page's standing line says whether
+the current text is the reviewed text; when the reviewed bytes were never
+committed, a snapshot under `evidence/assets` is named by path.
+
+**Gold pins.** The byte hashes this repository keeps, each with its reason on
+the page that holds it:
+
+- L369 symbolic certificates: `metadata_sha256` and `witnesses_sha256` bind a
+  certificate to the finite input it certifies.
+- L238: the census identity of a 7 MB object the repository does not hold.
+- L3 `lean_fidelity`: the examiner's sealed keeper and subject packet, the
+  grader's `GRADING.json` and the grading inputs, kept byte-identical as the
+  reviewed and grading subject.
+- Library cards for an inspected edition the repository does not hold, and the
+  three unheld upstream containers: the digest is the only identity of what was
+  read.
+- `lean/Audit/Sha256.lean`: the algorithm's self-test vectors.
+
 A report remains about the subject it actually assessed. A later correction can
 be supported by a new assessment; editing an old report to imply that it
 reviewed the correction is not allowed. Mechanical path maintenance may make a
@@ -158,14 +188,15 @@ reviews retain their stated scope and carry no tier. Tier 2 requires a kernel
 proof and independent whole-statement fidelity audit under the tier law.
 
 A report opens with a **subject** block containing the reviewer identity, the
-frozen subject and its paths, the exact claim scope and convention, and the
-independent reasoning and, when computational, code location and rerun
-instructions. Its **independence** section records how the reviewer was
-separated from authorship, which material was allowed and actually read, whether
-the frozen subject stayed unchanged, and whether any excluded communication or
-search exposure occurred. It records relevant facts and their basis, not a
-runtime transcript. A reader must be able to resolve what was assessed and why
-the review qualifies as independent.
+frozen subject as the commit reviewed and its repository-relative paths, the
+exact claim scope and convention, and the independent reasoning and, when
+computational, code location and rerun instructions. Its **independence**
+section records how the reviewer was separated from authorship, which material
+was allowed and actually read, whether the frozen subject stayed unchanged (the
+commit still resolves and its paths are what was read), and whether any excluded
+communication or search exposure occurred. It records relevant facts and their
+basis, not a runtime transcript. A reader must be able to resolve what was
+assessed and why the review qualifies as independent.
 
 Use identifiable sections for every contract part below; in a batch, file
 (a)–(e) for each claim. Equivalent descriptive headings are acceptable when the

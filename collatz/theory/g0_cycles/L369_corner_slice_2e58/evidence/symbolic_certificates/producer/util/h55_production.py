@@ -1,6 +1,5 @@
 """Production orchestration and exact h55 measurements, separate from discovery."""
 
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -12,14 +11,6 @@ from .arithmetic import ADAPTER, load_context, require
 from .h55_construct import compact, construct_h55
 from .h55_input import MANIFEST_BYTE_LIMIT, OBJECT_LIMIT, preflight
 from .validate import ValidationFailure, validate
-
-
-def source_identity(root):
-    producer = Path(__file__).resolve().parents[1]
-    paths = list(producer.rglob('*.py'))
-    paths += [root / ADAPTER, (root / ADAPTER).parents[2] / 'util/corner_kernel.py']
-    return {str(path.relative_to(root)): hashlib.sha256(path.read_bytes()).hexdigest()
-            for path in sorted(paths)}
 
 
 def timed(function, *args, **kwargs):
@@ -44,7 +35,7 @@ def write_atomic(path, data):
             os.unlink(temporary)
 
 
-def measurements(manifest, statistics, acceptance, data, sources, costs):
+def measurements(manifest, statistics, acceptance, data, costs):
     by_kind = {}
     orbit = []
     for kind in ('dip', 'budget', 'pinch', 'residual'):
@@ -61,8 +52,7 @@ def measurements(manifest, statistics, acceptance, data, sources, costs):
     object_count = len(orbit)
     return {
         'format': 'symbolic_prefix_producer_measurements/2', 'h': 55,
-        'manifest_sha256': hashlib.sha256(data).hexdigest(), 'manifest_bytes': len(data),
-        'input_binding': binding, 'source_sha256': sources,
+        'manifest_bytes': len(data), 'input_binding': binding,
         'author_acceptance': acceptance['accept'], 'kinds': by_kind,
         'alpha_annotated': manifest['totals']['alpha_annotated'],
         'maximum_depth': max((len(obj['word']) for obj in orbit), default=0),
@@ -83,7 +73,6 @@ def measurements(manifest, statistics, acceptance, data, sources, costs):
 def run_h55(args):
     try:
         context, constant_cost = timed(load_context)
-        sources = source_identity(context.root)
         case, preflight_cost = timed(preflight, args.input_meta, args.input_witnesses, context)
         protected = {Path(args.input_meta).resolve(), Path(args.input_witnesses).resolve()}
         symbolic = Path(__file__).resolve().parents[2]
@@ -107,9 +96,8 @@ def run_h55(args):
         acceptance, check_cost = timed(validate, manifest, context,
                                        input_meta=args.input_meta, input_witnesses=args.input_witnesses)
         data, serialization_cost = timed(lambda: compact(manifest) + b'\n')
-        require(source_identity(context.root) == sources, 'producer source changed during production/checking')
         require(len(data) == statistics['manifest_bytes'], 'serialized output differs from exact size accounting')
-        report = measurements(manifest, statistics, acceptance, data, sources, {
+        report = measurements(manifest, statistics, acceptance, data, {
             'fresh_constants': constant_cost, 'input_preflight': preflight_cost,
             'discovery': discovery_cost, 'author_acceptance_replay': check_cost,
             'serialization': serialization_cost,

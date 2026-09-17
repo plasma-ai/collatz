@@ -14,6 +14,18 @@ import time
 
 
 HERE = Path(__file__).resolve().parent
+# The recorded sha256 values are digests of computed objects, not of any
+# repository file.
+WORD_DIGEST_NOTE = (
+    "The word digest (word.sha256) is the digest of the computed "
+    "60,000-symbol word, not of a repository file."
+)
+PAIR_DIGEST_NOTE = (
+    "Each pair certificate digest (pair_certificate_sha256, collected by q "
+    "as pair_digests) is the digest of the computed pair-crossing "
+    "certificate rows for that q (one line per certified pair: q, i, k, "
+    "floor_start, floor_end, crossings), not of a repository file."
+)
 N = 60_000
 QS = (8, 16, 32, 64, 128, 256, 512, 1024)
 XCAP = 200_000
@@ -392,6 +404,7 @@ def main() -> None:
         },
         "mu_certificate": mu_certificate(),
         "root_bits": ROOT_BITS,
+        "digest_note": WORD_DIGEST_NOTE + " " + PAIR_DIGEST_NOTE,
         "word": {
             "length": len(word),
             "twos": word.count(2),
@@ -413,13 +426,19 @@ def main() -> None:
         "elapsed_seconds": time.monotonic() - started,
     }
     (HERE / "collision_table.json").write_text(
-        json.dumps({"rows": rows}, indent=2, sort_keys=True) + "\n"
+        json.dumps(
+            {"digest_note": PAIR_DIGEST_NOTE, "rows": rows},
+            indent=2,
+            sort_keys=True,
+        )
+        + "\n"
     )
     (HERE / "certification_log.json").write_text(
         json.dumps(
             {
                 "mu_certificate": result["mu_certificate"],
                 "root_bits": ROOT_BITS,
+                "digest_note": result["digest_note"],
                 "word": result["word"],
                 "uncertified_anchors_with_exact_gaps": failures,
                 "pair_digests": {

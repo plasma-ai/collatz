@@ -128,7 +128,7 @@ above remains separate.
 for `Collatz.L3.claim : Collatz.L3.statement` at revision
 `dcf6bc8f01071fde76845f9088e3c036245c3a62`, with the retained
 whole-statement fidelity examination and distinct accepted grade, and the
-[completed non-author clean gate](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md.txt).
+[completed non-author clean gate](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_SUMMARY.md).
 This page files that decision; the statement, Lean field, dependencies,
 Lean subtree and existing evidence assets are unchanged.
 
@@ -167,21 +167,22 @@ Fable 5.1 grader `main.l3_fidelity_grader`. The accepted finding covers the
 shared scope, all five clauses and their conjunction: (iii)-(iv) inherit the
 positive-cycle and k >= 1 hypotheses, repeated visits retain multiplicity,
 and negative nontransfer concerns the loss of the positive deductions;
-negative cycle ratios may still be convergents. Exact subject, declaration,
-report and grade identities accompany the record. The older campaign summary
-in Standing still lacks its primary historical report and exact reviewed
-inputs. This new fidelity finding is separate from that historical limitation.
+negative cycle ratios may still be convergents. The exact subject, the
+declarations at their canonical origin revision, the report and the grade
+accompany the record. The older campaign summary in Standing still lacks its
+primary historical report and exact reviewed inputs. This new fidelity finding
+is separate from that historical limitation.
 The [non-author clean gate record](evidence/verify/lean_fidelity/promotion/CLEAN_GATE_RECORD.json)
 records the successful build and axiom audit at `dcf6bc8f`, with Lean subtree
 `bb0d00e7fe46af6c7bd2094b6eaa77679bb6d4e7`. Fable's
 [separate promotion decision](evidence/verify/lean_fidelity/promotion/DECISION.json)
 finds the grader's filing conditions met and warrants tier 2 while that Lean
-subtree, the statement and Lean field, and the retained evidence identities
-remain unchanged. The exact decision preserves the disclosed independence,
-role and interpretation limits. Fable was the lifecycle operator, distinct
-from the examiner, grader and author; the decision discloses the shared model
-family with the grader. The gate checked refusal-stamp freshness and did not
-rerun the full refusal suite.
+subtree, the statement and Lean field, and the retained evidence as filed at
+that revision remain unchanged. The exact decision preserves the disclosed
+independence, role and interpretation limits. Fable was the lifecycle
+operator, distinct from the examiner, grader and author; the decision
+discloses the shared model family with the grader. The gate checked
+refusal-stamp freshness and did not rerun the full refusal suite.
 
 **Literature.** Consistency-only:
 [[library/hercher_2023_no_mcycles_91/_index|the cycles shelf's Hercher card holds

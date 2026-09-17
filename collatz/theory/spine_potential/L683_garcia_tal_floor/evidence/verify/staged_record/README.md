@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/README
 title: L683 author record and correspondence material
-desc: Scope and byte identity of the L683 author record inspected by the independent fidelity audit.
+desc: Scope and identity of the L683 author record inspected by the independent fidelity audit.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z
@@ -24,8 +24,10 @@ satisfied by no known `n`; nothing here bears on the conjecture itself.
    "independent routes" documentation in `Proof.lean` and `Fidelity.lean`.
    The author record identifies the correction as comment-only, with
    equality of the comment-stripped canonical and corrected byte sets.
-   `LANDED_DIGESTS.sha256` identifies the audited files; the independent
-   fidelity report records its cross-check of this author account.
+   The audited files are the eight modules as landed at commit `0c557eaa`,
+   unchanged at the fidelity audit's frozen commit `7840f2ce`; the
+   independent fidelity report records its cross-check of this author
+   account.
 2. **Declaration binding.** `lean: Collatz.L683.claim` identifies the
    kernel declaration and does not promote the claim by itself.
 3. **Independence-sentence correction.** `statement_correspondence.md`
@@ -44,8 +46,8 @@ satisfied by no known `n`; nothing here bears on the conjecture itself.
 ## Contents
 
 - `statement_correspondence.md` — corrected proof-route and quantitative
-  scope notes, the walk-coverage union, axiom assessment, and byte identity.
-- `LANDED_DIGESTS.sha256` — digests of the retained audited byte set.
+  scope notes, the walk-coverage union, axiom assessment, and the canonical
+  and corrected byte sets.
 - `LANDING.md` — the author assessment's scope and relation to the
   subsequent independent fidelity audit.
 

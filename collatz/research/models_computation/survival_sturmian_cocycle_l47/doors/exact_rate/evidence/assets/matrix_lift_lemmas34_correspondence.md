@@ -2,8 +2,7 @@
 
 This exploratory construction targets the Construction and Lemmas 3–4 of
 [the matrix-lift argument](../../mather_language_lift.md) at revision
-`37d5c2f5c2a4bf0437a24e46e1b029644ce34938` (source SHA256
-`63de2eaeb75e0ca80bada20e4172cdba091494096690a194b21077e23bee555b`).
+`37d5c2f5c2a4bf0437a24e46e1b029644ce34938`.
 It is outside the accepted Lean import closure and confers no verification tier.
 
 ## Result and standing

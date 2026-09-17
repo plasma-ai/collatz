@@ -15,17 +15,35 @@ updated: 2026-09-11T08:19:15Z
 
 The retained independent examination returned **PASS (refutation-failed)**
 for the commissioned source-statement fidelity clauses at revision
-`61bd1d485388ad7a5cb422a0eb8962c8389674a8`, tree `b6f737e3319c7c9c29d448d6d8c62fdc26137b65`.
+`61bd1d485388ad7a5cb422a0eb8962c8389674a8`. That revision is not in the
+repository's history, so the two complete source records are preserved as
+plain files under [`assets/subject/`](assets/subject/), at their
+repository-relative paths of that revision:
+[`_index.md`](assets/subject/collatz/library/chamberland_1996_continuous_extension_real_line/_index.md.txt)
+and
+[`extension_definition.md`](assets/subject/collatz/library/chamberland_1996_continuous_extension_real_line/extension_definition.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the provenance line for the held PDF as it stood on the source card
+and the extraction at that revision. The held PDF is the one on the source
+card. The consumer
+`theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md` at
+the reviewed revision is byte-identical to that file at main revision
+`d0a664b5d476`, so
+`git show d0a664b5d476:collatz/theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index.md`
+recovers it.
 The decision belongs to those exact source records and source-facing L171
 excerpts. The documentary filing notes added later are not newly reviewed
 source assertions, and this filing awards no mathematical tier.
 
-Read the unchanged [report](assets/REPORT.md.txt) and
+Read the [report](assets/REPORT.md.txt) and
 [source map](assets/SOURCE_MAP.md.txt) for the examiner's question, assumptions,
 eligibility/isolation account, literal comparisons, attempted refutations,
-actual access and limits. The [custody map](assets/RETENTION.json) binds the
-reviewed inputs, all original files, both archives and the separate identity
-supplements.
+actual access and limits; every comparison, excerpt range, read-scope
+statement and finding is the examiner's. The source map's input inventory
+lists the mathematical inputs only; the operating-environment files the
+examiner could read (repository instructions, wiki conventions, campaign
+guides and the deployed node files) are named in prose as isolation facts and
+omitted from the inventory because they are not mathematical inputs.
 
 ## Assessment and reading boundary
 
@@ -62,47 +80,20 @@ author records. The reviewer reports no necessary explicit-definition closure
 missing within the selected pages; this does not settle the excluded context
 or consumer assertions. This filing does not repeat those source comparisons.
 
-## Original return and separate full identities
+## Original return
 
-[original_return.tar.gz](assets/original_return.tar.gz) contains the unchanged
-original 30 keepers and ready marker: **31 regular files, 613349 member bytes**.
-It preserves the two complete source records, nine total full Git payloads,
-three exact excerpts, ten accepted operating snapshots, two PNGs, manifests,
-report, map, reproduction instructions, opaque reconstruction helper and marker.
-Every member retains its original `0444` mode. Original absolute path strings
-inside historical files are documentary metadata; reconstruction is anchored
-by the reviewed Git revision and archive-relative members.
+The examiner's two page images, the identity manifests, the reproduction
+instructions and reconstruction helper, the ten operating snapshots and the
+delivery marker from the original return are not retained. The report's
+mentions of them describe the original delivery; the images are reproducible
+from the held PDF at the recorded pages and resolution, and the helper was
+never mathematical evidence and was not executed or assessed by the filing.
+Its reported extraction and altered-manifest checks remain examiner reports;
+running it would not reproduce the source-fidelity judgment. Original absolute
+path strings inside the historical documents are documentary metadata;
+reconstruction is anchored by the preserved subject pages and the consumer's
+main-history copy named above.
 
-The direct report/map copies have their original bytes. All original return
-members and their SHA-256 values are enumerated in the custody map; the ready
-marker remains unchanged and does not list itself recursively. The original
-helper was not executed or assessed by the filing process. Its reported
-extraction and altered-manifest checks remain examiner reports; running it does
-not reproduce the source-fidelity judgment.
-
-[whole_git_identity_inputs.tar.gz](assets/whole_git_identity_inputs.tar.gz)
-contains exactly two additional, separately labeled opaque full Git objects:
-the reviewed L171 file and global library index. Each corresponds to mode
-`100644` in Git and is stored as a regular member with mode `0644`. These whole
-objects were absent from the original excerpt-only payloads. They supply
-complete byte identities and do not enlarge the examiner's semantic read set
-or qualify excluded text as reviewed. All ten operating controls already occur
-in the original archive; no duplicate control or later runtime input is added.
-
-Both archives use deterministic standard-library USTAR/gzip packing: sorted
-regular members, stated modes, zero uid/gid/mtime, empty owner/group names,
-empty gzip filename and zero gzip mtime. The filing compared every unpacked
-member's bytes and mode and independently rebuilt each archive identically.
-The source PDF, PNGs and all retained helpers remained opaque and unexecuted.
-
-## Historical metadata qualifications
-
-The custody map preserves two discrepancies in later closure metadata: its
-generic marker-comparison field is false even though the embedded handoff
-equals the actual ready marker, and its image-count field is zero even though
-the original inventory contains two exact PNGs. Neither original field nor
-original file was repaired. The actual ready binding and all 31 file identities
-were checked independently. Later custody/reading/runtime records remain
-separate external records; they are not original keepers or source-fidelity
-evidence. Their identity and the narrowly reported discrepancy fields in the
-custody map do not create a new mathematical or historical-reading verdict.
+Later custody, reading and runtime records remain separate external records;
+they are not original keepers or source-fidelity evidence and create no new
+mathematical or historical-reading verdict.

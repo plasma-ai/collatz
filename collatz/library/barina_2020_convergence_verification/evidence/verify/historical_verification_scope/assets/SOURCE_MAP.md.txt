@@ -4,7 +4,7 @@ Decision: PASS for the scoped historical source-statement fidelity comparison de
 
 Frozen commit: `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`; tree: `8bba7fa6510eb13e3611a86c08eea4697191a1b2`.
 
-Exact input manifest: [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json), SHA-256 `73c1417739eeb3be6b51a8f24455580adea223595f1525c2f7bf6c001d0c30b9`. Separately accepted deployed operating manifest: [keeper/OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json), observed SHA-256 `798a8e16de562b7a46b494620d3569d93d2ce141f8ea133a9dce67e4e532dc2c`. Absolute deployment paths in those preserved manifests are provenance, not reconstruction requirements.
+Exact input manifest: [keeper/INPUT_MANIFEST.json](keeper/INPUT_MANIFEST.json). Separately accepted deployed operating manifest: [keeper/OPERATING_INPUTS.json](keeper/OPERATING_INPUTS.json). Absolute deployment paths in those preserved manifests are provenance, not reconstruction requirements.
 
 ## Exact Git inputs
 
@@ -14,111 +14,55 @@ All entries below matched the pin, Git mode `100644`, blob SHA-1, raw byte lengt
 
 - Role: `source_page_subject_full_content`.
 - Whole-file bytes: 5788.
-- Whole-file SHA-256: `c789524cffae60053d400ee8d7cd2c85e879e8f402cebadc679ff40d532e2ffe`.
 - Git blob SHA-1: `685d3b71be55869a1da7e9ebce6bcde5edc4a828`.
-- Retained extraction: full permitted file; 5788 bytes; SHA-256 `c789524cffae60053d400ee8d7cd2c85e879e8f402cebadc679ff40d532e2ffe`; [keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md).
+- Retained extraction: full permitted file; 5788 bytes; [keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/_index.md).
 - Actual reading: entire frozen page, including metadata/navigation and qualification-only consumer hooks. Assessment is restricted to commissioned historical source clauses and stated separation/warrant limits; links not followed.
 
 ### `collatz/library/barina_2020_convergence_verification/historical_verification_scope.md`
 
 - Role: `source_page_subject_full_content`.
 - Whole-file bytes: 7375.
-- Whole-file SHA-256: `f5b8f1fb1e58e947a5d5b154cb11be8c392a0d07b070ceb56b5d557f9db36a91`.
 - Git blob SHA-1: `33b3ec7c35bbd2ac3e1c1a4d3bfdd34736da318c`.
-- Retained extraction: full permitted file; 7375 bytes; SHA-256 `f5b8f1fb1e58e947a5d5b154cb11be8c392a0d07b070ceb56b5d557f9db36a91`; [keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md).
+- Retained extraction: full permitted file; 7375 bytes; [keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md](keeper/frozen/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md).
 - Actual reading: entire frozen page, including metadata/navigation and qualification-only consumer hooks. Assessment is restricted to commissioned historical source clauses and stated separation/warrant limits; links not followed.
 
 ### `collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf`
 
 - Role: `primary`.
 - Whole-file bytes: 205829.
-- Whole-file SHA-256: `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`.
 - Git blob SHA-1: `9178ae7de4bc50ad6de2bafec292c3d927e73a49`.
-- Retained extraction: full permitted file; 205829 bytes; SHA-256 `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`; [keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf](keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf).
+- Retained extraction: full permitted file; 205829 bytes; [keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf](keeper/frozen/collatz/library/barina_2020_convergence_verification/barina_2020_convergence_verification.pdf).
 - Actual content reading: only one-based page images 1, 2, 3, 6, 7, whole images; no OCR/text extraction. Complete PDF bytes hashed and preserved. No other page body, page-count metadata, or alternate edition inspected.
 
 ### `collatz/theory/g0_cycles/L46_records_are_rungs/_index.md`
 
 - Role: `consumer_source_interface_subject_and_narrow_context`.
 - Whole-file bytes: 10997.
-- Whole-file SHA-256: `c4f439fd379e39fa11d60546c393271ef096c41538039cc91346208da2536792`.
 - Git blob SHA-1: `ec7cc46e077278b7a2d9b2910fbe029700a5d827`.
-- Retained extraction: inclusive lines 31–37; 463 bytes; SHA-256 `ad0df270fa786c69edee387136d66f3b3da909bc269766c45ed1cbece960710e`; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37).
-- Retained extraction: inclusive lines 103–118; 1190 bytes; SHA-256 `c3d2c61b76508dc475059c12ba92ff81cf73b8b638fe2921227d44f5670fe701`; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118).
-- Retained extraction: inclusive lines 161–171; 761 bytes; SHA-256 `8d0634013778064fa1ab02a18e7fa03bcfb99ba02ec97f6378e83a07995b9b78`; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171).
+- Retained extraction: inclusive lines 31–37; 463 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L31-L37).
+- Retained extraction: inclusive lines 103–118; 1190 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L103-L118).
+- Retained extraction: inclusive lines 161–171; 761 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171](keeper/excerpts/collatz/theory/g0_cycles/L46_records_are_rungs/_index.md.L161-L171).
 - Actual reading: all listed disjoint excerpts, each displayed with source line numbers; no other line, header, neighboring continuation or linked target read. Clause limits below apply.
 
 ### `collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md`
 
 - Role: `consumer_source_interface_subject_and_narrow_context`.
 - Whole-file bytes: 9978.
-- Whole-file SHA-256: `ca99bffb645cd551403bb53393cc11dfef0afc4b3cc195c941971e54c4146f67`.
 - Git blob SHA-1: `a073bb63ebeabf9000ad96d8545ae7663dbb7175`.
-- Retained extraction: inclusive lines 139–145; 522 bytes; SHA-256 `fee4a1557b54ae3b16c4a46e4136dc04f9f085781d0a000090ff3f852756912e`; [keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145](keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145).
+- Retained extraction: inclusive lines 139–145; 522 bytes; [keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145](keeper/excerpts/collatz/theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md.L139-L145).
 - Actual reading: all listed disjoint excerpts, each displayed with source line numbers; no other line, header, neighboring continuation or linked target read. Clause limits below apply.
 
-### `README.md`
+### Operating inputs
 
-- Role: `operating_policy_only`.
-- Whole-file bytes: 5631.
-- Whole-file SHA-256: `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493`.
-- Git blob SHA-1: `b51acda76e911f8f6883c642c25b87035d8b17ff`.
-- Retained extraction: full permitted file; 5631 bytes; SHA-256 `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493`; [keeper/frozen/README.md](keeper/frozen/README.md).
-- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
-
-### `wiki/anatomy.md`
-
-- Role: `operating_policy_only`.
-- Whole-file bytes: 21493.
-- Whole-file SHA-256: `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1`.
-- Git blob SHA-1: `5da85106aeaf5f07b376d7d226385fb5b82ff3d7`.
-- Retained extraction: full permitted file; 21493 bytes; SHA-256 `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1`; [keeper/frozen/wiki/anatomy.md](keeper/frozen/wiki/anatomy.md).
-- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
-
-### `wiki/verification.md`
-
-- Role: `operating_policy_only`.
-- Whole-file bytes: 24138.
-- Whole-file SHA-256: `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e`.
-- Git blob SHA-1: `a9968cd02e2bb63496a7098d83ec50e034640e2b`.
-- Retained extraction: full permitted file; 24138 bytes; SHA-256 `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e`; [keeper/frozen/wiki/verification.md](keeper/frozen/wiki/verification.md).
-- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
-
-### `campaign/AGENTS.md`
-
-- Role: `operating_policy_only`.
-- Whole-file bytes: 4498.
-- Whole-file SHA-256: `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b`.
-- Git blob SHA-1: `2f385d9aa115192888a21de35592806cdae04fb3`.
-- Retained extraction: full permitted file; 4498 bytes; SHA-256 `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b`; [keeper/frozen/campaign/AGENTS.md](keeper/frozen/campaign/AGENTS.md).
-- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
-
-### `campaign/guides/verification.md`
-
-- Role: `operating_policy_only`.
-- Whole-file bytes: 15686.
-- Whole-file SHA-256: `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595`.
-- Git blob SHA-1: `c45aa5da368cc4cee09d0c621d4e137019845c43`.
-- Retained extraction: full permitted file; 15686 bytes; SHA-256 `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595`; [keeper/frozen/campaign/guides/verification.md](keeper/frozen/campaign/guides/verification.md).
-- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
-
-### `AGENTS.md`
-
-- Role: `operating_policy_only`.
-- Whole-file bytes: 6118.
-- Whole-file SHA-256: `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970`.
-- Git blob SHA-1: `74e7998b69b0af0652c56eb6b51d13e91bc25289`.
-- Retained extraction: full permitted file; 6118 bytes; SHA-256 `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970`; [keeper/frozen/AGENTS.md](keeper/frozen/AGENTS.md).
-- Actual reading: harness-provided root rules. Matching Git/worktree bytes checked mechanically and preserved; frozen copy not separately displayed.
-
-### `collatz/library/_index.md`
-
-- Role: `operating_holding_policy_body_only`.
-- Whole-file bytes: 72287.
-- Whole-file SHA-256: `f34a4427e5dd3d1127ffec80f0048172f943dc524977e026473657f44355dfce`.
-- Git blob SHA-1: `77085b0c56f4ea369889c3695783fb3569e213b7`.
-- Retained extraction: inclusive lines 971–1014; 2602 bytes; SHA-256 `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a`; [keeper/excerpts/collatz/library/_index.md.L971-L1014](keeper/excerpts/collatz/library/_index.md.L971-L1014).
-- Actual reading: entire permitted frozen extraction, operating context only; links and examples did not expand scope.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md,
+campaign/AGENTS.md, campaign/guides/verification.md and the harness-provided
+root AGENTS.md (role `operating_policy_only`) were read entirely as operating
+context; links and examples did not expand scope. The root AGENTS.md frozen
+copy was checked mechanically and not separately displayed. Of
+collatz/library/_index.md (role `operating_holding_policy_body_only`) only
+inclusive lines 971–1014 were read, as operating context. The inventory of
+these operating-environment files is omitted from this map; they are not
+mathematical inputs.
 
 ## Assessed source-page locations
 
@@ -150,13 +94,13 @@ No formulas or numerical consequences were recomputed. No W92*, L227/L230, L9/L8
 
 Primary renderer: `pdftoppm 26.07.0`, 200 dpi, full-page PNG, 1654 × 2339 pixels. Each displayed image below was independently generated from the held frozen PDF and displayed once whole at original detail. No crops, OCR, text extraction, author images or external images were used.
 
-| One-based file page | Printed numeral | Own displayed image | Bytes | SHA-256 |
-| --- | --- | --- | ---: | --- |
-| 1 | none | [keeper/primary_render/page_001.png](keeper/primary_render/page_001.png) | 319861 | `1d0c3ac0bb0f7e52c580827ab0a2742417aafdfedcabcbc7d8978a277734add0` |
-| 2 | 2 | [keeper/primary_render/page_002.png](keeper/primary_render/page_002.png) | 490760 | `8e2f3232a8759298e16c96be59a3e98d3ea89d7792ec5750092e524daeaaee8b` |
-| 3 | 3 | [keeper/primary_render/page_003.png](keeper/primary_render/page_003.png) | 437064 | `0e0a1936f18653a9008a840a306c14ec036a074ad1de3820ceda31a476a67c5c` |
-| 6 | 6 | [keeper/primary_render/page_006.png](keeper/primary_render/page_006.png) | 482701 | `d3b4261e69d1777aaa872c9c77d49014b704969e0d1e396835fbc9f85e77c505` |
-| 7 | 7 | [keeper/primary_render/page_007.png](keeper/primary_render/page_007.png) | 372869 | `b81e5d91a5545e0ac3ef1075522ae7d06f6bec7f2cad6f613225550d5ece119c` |
+| One-based file page | Printed numeral | Own displayed image | Bytes |
+| --- | --- | --- | ---: |
+| 1 | none | [keeper/primary_render/page_001.png](keeper/primary_render/page_001.png) | 319861 |
+| 2 | 2 | [keeper/primary_render/page_002.png](keeper/primary_render/page_002.png) | 490760 |
+| 3 | 3 | [keeper/primary_render/page_003.png](keeper/primary_render/page_003.png) | 437064 |
+| 6 | 6 | [keeper/primary_render/page_006.png](keeper/primary_render/page_006.png) | 482701 |
+| 7 | 7 | [keeper/primary_render/page_007.png](keeper/primary_render/page_007.png) | 372869 |
 
 Every item visible on each of these five pages was read. The following inventory separates assessed support from contextual reading, including contextual material that gives no assessed support.
 
@@ -206,20 +150,7 @@ No explicit definition, closure or application premise was inferred from proof/a
 
 ## Operating identities, actual reads, and isolation
 
-Template provenance: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. All ten deployed files below were regular files, identity-checked before native commands and read completely as operating instructions; paths are relative to this review's own node directory. They were checked again at WORK entry, WORK return and COMMIT entry.
-
-| Deployed path | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `NODE.md` | 21365 | `975e9f45f9ba4e5be5c89e99c5319cb995a4ea2f9c5445a7d7532176c975301a` |
-| `config.json` | 783 | `b92edb914052d19cf91edec33763b19f17b69c67ac41ec0edc26c92be82c474d` |
-| `_template.toml` | 14538 | `80d4f2c2d57acb676a6a494ff82d3e5b2fea1bd2eb6b0d1ea7c557004e245ff1` |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+Template provenance: `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. All ten deployed files (node charter, configuration, template record, three step files and four skill files) were regular files, identity-checked before native commands and read completely as operating instructions; paths are relative to this review's own node directory. They were checked again at WORK entry, WORK return and COMMIT entry. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 Actual operating reads also include both named identity manifests; the full frozen README, anatomy, neutral verification standard, campaign AGENTS and campaign verification adapter; holding-policy index lines 971–1014 only; harness-provided root AGENTS and current commission. Optional general reading links were not followed. An initial combined operating response was truncated/omitted; missing wiki/verification.md, campaign AGENTS, NODE.md middle, all steps and _template.toml content was recovered by bounded redisplays. No substantive or excluded content was involved.
 

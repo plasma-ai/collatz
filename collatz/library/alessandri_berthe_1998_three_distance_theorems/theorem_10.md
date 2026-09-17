@@ -208,9 +208,8 @@ extracted.
 | 16 | 16 | 15 | Entire Theorem 10 statement and its first remark. |
 | 30 | 30 | 29 | Page numeral only, not bibliography content. |
 
-The held PDF has 30 file pages. Its SHA-256 is
-`f0ad88b5383e065d475cacab0581a591610c9a18d3b8dd85cf2e9b02cb59ff14`
-and its Git blob is `128a3c169da50a7f5881213956d0dad5cec70b3e`.
+The held PDF has 30 file pages; its fingerprint is on the
+[source card](_index.md).
 The retained bibliographic citation is *Enseign. Math.* (2) 44 (1998),
 103–132. The inspected author-copy identity image does not display that
 journal imprint or establish a correspondence to its page numbers. All
@@ -219,7 +218,7 @@ pagination, without an assumed journal-page offset.
 
 ## Retained focused examination
 
-The [[library/alessandri_berthe_1998_three_distance_theorems/evidence/verify/theorem_10/_index|frozen source-statement record preserves the exact examined pages, report, map and custody inputs]].
+The [[library/alessandri_berthe_1998_three_distance_theorems/evidence/verify/theorem_10/_index|frozen source-statement record preserves the exact examined pages, report and map]].
 Its reported PASS concerns the selected literal statement, explicit definitions
 and source-facing qualifications. The consumer comparison is limited to the
 exact archived snapshot and its 376-byte fragment; L346 at its normal corpus

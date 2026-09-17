@@ -31,14 +31,13 @@ Then uv^k belongs to L_{p/q} only if q^{(k−1)|v|} divides π(w) − π(u).
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 65 of the held copy (SHA-256 `be565d94…`). The printed
-proof, read on the same image but not verified, telescopes
-π(uv^k) − π(uv^{k−1}) = (p/q)^{(k−1)|v|} (π(uv) − π(u)) and observes that
-this must be an integer. The paper uses the lemma for Corollary 9
-([[library/akiyama_frougny_sakarovitch_2008/corollary_9|L_{p/q} is not
-context-free]], with the classical pumping lemma) and for Proposition 26
-([[library/akiyama_frougny_sakarovitch_2008/proposition_26|no infinite
-expansion but 0^ω is eventually periodic]]).
+image of page 65 of the held copy. The printed proof, read on the same image but
+not verified, telescopes π(uv^k) − π(uv^{k−1}) = (p/q)^{(k−1)|v|} (π(uv) − π(u))
+and observes that this must be an integer. The paper uses the lemma for
+Corollary 9 ([[library/akiyama_frougny_sakarovitch_2008/corollary_9|L_{p/q} is
+not context-free]], with the classical pumping lemma) and for Proposition 26
+([[library/akiyama_frougny_sakarovitch_2008/proposition_26|no infinite expansion
+but 0^ω is eventually periodic]]).
 
 In the corpus,
 [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's

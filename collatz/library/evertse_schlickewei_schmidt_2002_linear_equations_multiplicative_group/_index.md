@@ -27,6 +27,11 @@ locations is asserted.
 
 [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf]] is the canonical source.
 
+Held as
+[evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf](evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf):
+260,884 bytes, SHA-256
+`6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308`.
+
 ## Digest and reading status
 
 Jan-Hendrik Evertse, Hans Peter Schlickewei, and Wolfgang M. Schmidt,
@@ -49,4 +54,4 @@ spine's new-arithmetic door (L526), whose named next stratum --
 the two-defect corner/straddle four-term family -- nothing yet
 prices]].
 
-Read status: claims checked — Theorem 1.1 (Gamma <= (K^*)^n of finite rank r over an algebraically closed field of characteristic 0; at most exp((6n)^{3n}(r + 1)) nondegenerate solutions of a_1 x_1 + ... + a_n x_n = 1, uniformly in the coefficients) transcribed from journal page 808 of this frozen copy (SHA-256 pinned) at L611 together with the preceding definitions and the following coefficient-uniformity paragraph, and that transcription survived L611's fresh-context adversarial pass (tier 1); the introduction's n = p - 1 lower-bound example (permutations of -zeta - ... - zeta^{p-1} = 1, A(n, 0) >= n!) read and scoped verbatim at L238's proof appendix; the nondegeneracy convention alone is consumed by L184; L220's contrast and the S-unit doors and leads (L5's s_unit_subspace_recast, L372's two_defect_frontier, L526's new_arithmetic, L580's ess_uniform_count) name the count only; proofs not verified — imported as published.
+Read status: claims checked — Theorem 1.1 (Gamma <= (K^*)^n of finite rank r over an algebraically closed field of characteristic 0; at most exp((6n)^{3n}(r + 1)) nondegenerate solutions of a_1 x_1 + ... + a_n x_n = 1, uniformly in the coefficients) transcribed from journal page 808 of this held copy at L611 together with the preceding definitions and the following coefficient-uniformity paragraph, and that transcription survived L611's fresh-context adversarial pass (tier 1); the introduction's n = p - 1 lower-bound example (permutations of -zeta - ... - zeta^{p-1} = 1, A(n, 0) >= n!) read and scoped verbatim at L238's proof appendix; the nondegeneracy convention alone is consumed by L184; L220's contrast and the S-unit doors and leads (L5's s_unit_subspace_recast, L372's two_defect_frontier, L526's new_arithmetic, L580's ess_uniform_count) name the count only; proofs not verified — imported as published.

@@ -16,50 +16,49 @@ The finite search cannot prove an assertion about a hypothetical divergent
 orbit.  Its purpose is counterexample search and independent reproduction of
 all local algebra.  The global proof is in README.md.
 
-Normal rerun from the repository root, with ``<node>`` the pool steward's
-session node home (scratch outside the durable corpus; all bounds are
-explicit):
+Normal rerun from the repository root, with ``<frozen-input-tree>`` a
+``git archive`` extraction of commit ``REV`` below (scratch outside the
+durable corpus; all bounds are explicit).  Each frozen card is compared
+byte-for-byte against ``git show REV:<path>``:
 
-  <node>/tmp/venv/bin/python \
+  python3 \
     collatz/research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence/verify/verify_band_form.py \
-    --root <node>/tmp/execute/frozen \
+    --root <frozen-input-tree> \
     --max-seed 1023 --steps 112 --max-tail 8 --lookahead 128 \
     --W-min -4 --W-max 4
 
 Negative control (must print DETECTED and exit 0):
 
-  <node>/tmp/venv/bin/python \
+  python3 \
     collatz/research/g2_divergence/div/supercritical_count_escape_l581/routes/band_form_escape/evidence/verify/verify_band_form.py \
-    --root <node>/tmp/execute/frozen \
+    --root <frozen-input-tree> \
     --max-seed 1 --steps 8 --max-tail 0 --lookahead 16 \
     --W-min 0 --W-max 0 --negative-control
 
-A counterexample to any normal-mode assertion, a frozen-input hash mismatch,
-or failure of either control makes normal mode exit nonzero.  Floats and
-randomness are not used.
+A counterexample to any normal-mode assertion, a frozen card that differs
+from its bytes at ``REV``, a missing carrier sentence, or failure of either
+control makes normal mode exit nonzero.  Floats and randomness are not used.
 """
 
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
+import subprocess
 from fractions import Fraction
 from pathlib import Path
 
 
-EXPECTED_SHA256 = {
-    "math/g2_divergence/div/L325_divclose_equivalence_package/_index.md":
-        "54e8475514f8a337fd5153ce06d66cd73cf4aea05913ff12490c3e0215c6bc13",
-    "math/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md":
-        "317b1ae3f88a1175ab4aee8f45be3981cef837c235c572bcaa9abd6086e4c6df",
-    "math/g2_divergence/div/L581_supercritical_count_escape/_index.md":
-        "b80f7f809c6a2dc5d0af5ab61335c560b3df5282d61cf9d1b33b6ef8fc6dfbba",
+REV = "dc7eab8c759a9aad567565a1301e03056373abae"
+FROZEN_CARDS = (
+    "math/g2_divergence/div/L325_divclose_equivalence_package/_index.md",
+    "math/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md",
+    "math/g2_divergence/div/L581_supercritical_count_escape/_index.md",
     (
         "math/g2_divergence/div/L581_supercritical_count_escape/routes/"
         "band_form_escape/_index.md"
-    ): "32b61510016973669e337c63da8f71978f1f1fdef41afeab1f97834632ac3818",
-}
+    ),
+)
 
 
 def shortcut(x: int) -> int:
@@ -87,12 +86,21 @@ def multiplier_sequence(bits: list[int]) -> list[Fraction]:
     return ans
 
 
+def frozen_bytes(rel: str) -> bytes:
+    """Return the bytes of a frozen card as committed at REV."""
+    return subprocess.run(  # noqa: S603
+        ["git", "show", f"{REV}:{rel}"], check=True, capture_output=True  # noqa: S607
+    ).stdout
+
+
 def frozen_input_check(root: Path) -> None:
-    for rel, expected in EXPECTED_SHA256.items():
+    for rel in FROZEN_CARDS:
         path = root / rel
-        payload = path.read_bytes()
-        got = hashlib.sha256(payload).hexdigest()
-        assert got == expected, f"frozen hash mismatch: {rel}: {got}"
+        actual = path.read_bytes() if path.is_file() else None
+        assert actual == frozen_bytes(rel), (
+            f"frozen card missing or differing from its bytes at commit {REV} "
+            f"(expected a git archive extraction of {REV}): {rel}"
+        )
 
     route = (
         root
@@ -351,7 +359,7 @@ def main() -> int:
     assert total["band_endpoints"] > 0
     assert total["J_elements_at_band_endpoints"] > 0
     assert total["nu_terms"] > 0
-    print("PASS frozen hashes and statement carriers")
+    print("PASS frozen cards at commit and statement carriers")
     print("PASS independent Syracuse/shortcut tail-factor bridge")
     print("PASS tame-to-next-odd and exact factor-two landing lemmas")
     print("PASS J subset, nu lower bound, and exact S strictness")

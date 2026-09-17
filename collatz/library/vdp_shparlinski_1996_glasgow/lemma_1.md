@@ -38,21 +38,20 @@ coefficients. (Printed page 148.)
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** The lemma was read
-on the page image of printed page 148 of the Cambridge Core copy (SHA-256
-`0080c336…`, identified on the source digest). The printed proof (page
-148) was read on the image but is not verified: multiply by the lowest
-common multiple of the finitely many denominators to make the A_h
-integers; by "a theorem of Carlson and Pólya" (the comments on Problem
-165, Part VIII of Pólya–Szegő [9]; Amice [1, Chapter 5] for more general
-results) the generating function f(X) = Σ A_h X^h is either rational or
-has the unit circle as a natural boundary; f satisfies a linear
-differential equation with polynomial coefficients ([5], [17]; Lemma 2 on
-the same page), and such functions have no natural boundary, so f is
-rational; hence from some h on A_h = Σ_{i=1}^{m} P_i(h) α_i^h (2), and the
-bounded integer values force the α_i to be roots of unity and the P_i to
-be constants. Part (1) of the paper's THEOREM (pages 147–148) is the
-quantitative form: (A_h) is then pure periodic with minimal period
-τ ≤ exp((6n log n)^{1/2}) and H_N(A) ≤ ||A|| exp(O(τ log L + dτ log τ)).
+on the page image of printed page 148 of the Cambridge Core copy
+(identified on the source digest). The printed proof (page 148) was read on the
+image but is not verified: multiply by the lowest common multiple of the
+finitely many denominators to make the A_h integers; by "a theorem of Carlson
+and Pólya" (the comments on Problem 165, Part VIII of Pólya–Szegő [9]; Amice [1,
+Chapter 5] for more general results) the generating function f(X) = Σ A_h X^h is
+either rational or has the unit circle as a natural boundary; f satisfies a
+linear differential equation with polynomial coefficients ([5], [17]; Lemma 2 on
+the same page), and such functions have no natural boundary, so f is rational;
+hence from some h on A_h = Σ_{i=1}^{m} P_i(h) α_i^h (2), and the bounded integer
+values force the α_i to be roots of unity and the P_i to be constants. Part (1)
+of the paper's THEOREM (pages 147–148) is the quantitative form: (A_h) is then
+pure periodic with minimal period τ ≤ exp((6n log n)^{1/2}) and H_N(A) ≤ ||A||
+exp(O(τ log L + dτ log τ)).
 
 In the corpus,
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/leads/parity_holonomic_rationality/_index|L172's

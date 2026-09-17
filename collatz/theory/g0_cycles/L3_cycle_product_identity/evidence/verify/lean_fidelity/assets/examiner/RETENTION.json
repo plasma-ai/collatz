@@ -1,135 +1,62 @@
 {
   "kind": "portable_examination_retention_with_accepted_distinct_grade",
   "standing": "WHOLE_STATEMENT_FIDELITY_GRADE_ACCEPTED_CLAIM_REMAINS_TIER_1",
-  "original_report_identity": {
-    "bytes": 33476,
-    "sha256": "1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964"
-  },
-  "original_read_inventory_identity": {
-    "bytes": 13524,
-    "sha256": "3eee28e6ab81459ab9f5c3f6e68db39f730571bab34973924b541ffd91549e82"
-  },
   "original_subject_revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "original_subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
-  "originals": {
-    "REPORT.md": {
-      "bytes": 33476,
-      "sha256": "1376373d60b3f89efb8358355832d55b978634bfd099f898dcd85af5250bc964"
-    },
-    "REPORT.json": {
-      "bytes": 3653,
-      "sha256": "c9225086cc21691f4cac4df0761580370c1e3dcbb9f50472049df9c2a81d9255"
-    },
-    "ACTUAL_READS.json": {
-      "bytes": 13524,
-      "sha256": "3eee28e6ab81459ab9f5c3f6e68db39f730571bab34973924b541ffd91549e82"
-    },
-    "keeper/FidelityChecks.lean": {
-      "bytes": 6877,
-      "sha256": "0b9809b4d054adc906d80e683dd47b883ea8392c84e6a65a3d1744f71a07f7a7"
-    },
-    "keeper/README.md": {
-      "bytes": 5844,
-      "sha256": "a55f833ae31a072e778477d86afd3002a5d620b591ae593f23b66bbef76f2711"
-    },
-    "keeper/check.py": {
-      "bytes": 6826,
-      "sha256": "b61d9b2ce71b9ae561300f14181dbff39c0f9c2fca6207f652757999ed051f4c"
-    },
-    "keeper/subject/ASSIGNMENT_DRAFT.md": {
-      "bytes": 2556,
-      "sha256": "fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e"
-    },
-    "keeper/subject/FORMAL_SURFACE.lean": {
-      "bytes": 3072,
-      "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f"
-    },
-    "keeper/subject/PROSE_STATEMENT.yaml": {
-      "bytes": 868,
-      "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00"
-    },
-    "keeper/subject/SUBJECT_ORIGIN.json": {
-      "bytes": 3882,
-      "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7"
-    },
-    "keeper/subject/TIER_LAW.md": {
-      "bytes": 1751,
-      "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba"
-    },
-    "keeper/subject/VERIFICATION_POLICY.md": {
-      "bytes": 24138,
-      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e"
-    },
-    "keeper/witnesses.json": {
-      "bytes": 1608,
-      "sha256": "73d697285c58a25cf5463ff964a0379e2e8530c1d239fd711b60f8f360f4e531"
-    }
-  },
+  "originals": [
+    "REPORT.md",
+    "REPORT.json",
+    "ACTUAL_READS.json",
+    "keeper/FidelityChecks.lean",
+    "keeper/README.md",
+    "keeper/check.py",
+    "keeper/subject/ASSIGNMENT_DRAFT.md",
+    "keeper/subject/FORMAL_SURFACE.lean",
+    "keeper/subject/PROSE_STATEMENT.yaml",
+    "keeper/subject/SUBJECT_ORIGIN.json",
+    "keeper/subject/TIER_LAW.md",
+    "keeper/subject/VERIFICATION_POLICY.md",
+    "keeper/witnesses.json"
+  ],
   "retained": {
     "REPORT.md": {
-      "bytes": 34855,
-      "sha256": "f837862ab1695ffe6a450dd89a4751c0b31c3ba8187ba3bf66f6809c9139bf91",
       "standing": "disclosed portable edition"
     },
     "REPORT.json": {
-      "bytes": 3653,
-      "sha256": "c9225086cc21691f4cac4df0761580370c1e3dcbb9f50472049df9c2a81d9255",
       "standing": "exact"
     },
     "ACTUAL_READS.json": {
-      "bytes": 15047,
-      "sha256": "2bf84cb86b09a6b95ba4fadd3213362d9918abec5a4c4040429f3a46f78bbfd6",
       "standing": "disclosed portable edition"
     },
     "keeper/FidelityChecks.lean": {
-      "bytes": 6877,
-      "sha256": "0b9809b4d054adc906d80e683dd47b883ea8392c84e6a65a3d1744f71a07f7a7",
       "standing": "exact"
     },
     "keeper/README.md": {
-      "bytes": 5844,
-      "sha256": "a55f833ae31a072e778477d86afd3002a5d620b591ae593f23b66bbef76f2711",
       "standing": "exact"
     },
     "keeper/check.py": {
-      "bytes": 6826,
-      "sha256": "b61d9b2ce71b9ae561300f14181dbff39c0f9c2fca6207f652757999ed051f4c",
       "standing": "exact"
     },
     "keeper/subject/ASSIGNMENT_DRAFT.md": {
-      "bytes": 2556,
-      "sha256": "fe6b7da50709050b0987f6f23fcab3c5aa2f4cd4b6cd1f5286a4dd4ebc7af56e",
       "standing": "exact"
     },
     "keeper/subject/FORMAL_SURFACE.lean": {
-      "bytes": 3072,
-      "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f",
       "standing": "exact"
     },
     "keeper/subject/PROSE_STATEMENT.yaml": {
-      "bytes": 868,
-      "sha256": "c3123a2fc02198ae292b9a8c0688be3a885c23e276b3dee6d339c01bfbe64e00",
       "standing": "exact"
     },
     "keeper/subject/SUBJECT_ORIGIN.json": {
-      "bytes": 3882,
-      "sha256": "74eea54bab058a30684217dfb758a108d4d9ed15a187fa43a0b743e51805a2e7",
       "standing": "exact"
     },
     "keeper/witnesses.json": {
-      "bytes": 1608,
-      "sha256": "73d697285c58a25cf5463ff964a0379e2e8530c1d239fd711b60f8f360f4e531",
       "standing": "exact"
     },
     "keeper/subject/TIER_LAW.md.txt": {
-      "bytes": 1751,
-      "sha256": "e59ab2629cb91c79a4c790110d20e7087f411a8fa26963b2344f7059933b2eba",
       "standing": "exact original bytes under a disclosed archive filename",
       "original_input_name": "keeper/subject/TIER_LAW.md"
     },
     "keeper/subject/VERIFICATION_POLICY.md.txt": {
-      "bytes": 24138,
-      "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
       "standing": "exact original bytes under a disclosed archive filename",
       "original_input_name": "keeper/subject/VERIFICATION_POLICY.md"
     }
@@ -161,11 +88,7 @@
             "artifact": "keeper/check.py"
           }
         ]
-      ],
-      "original_command_text_identity": {
-        "bytes": 72,
-        "sha256": "8330ebf7896871c96b5d6e3e0671cfffdd4deb0b485fd89a7cd6c1a0a4024e55"
-      }
+      ]
     },
     {
       "file": "REPORT.md",
@@ -195,11 +118,7 @@
             "artifact": "keeper/FidelityChecks.lean"
           }
         ]
-      ],
-      "original_command_text_identity": {
-        "bytes": 120,
-        "sha256": "6f02c2fe27682258b624c352ea9a3b4d0486f61ac353820db453bc5d2f2d181a"
-      }
+      ]
     },
     {
       "file": "REPORT.md",
@@ -235,21 +154,55 @@
       "old": "From an ordinary clone's `lean/` directory, with the pinned dependencies\nlisted above and REPORT_DIR set to this report's absolute directory:",
       "new": "From an ordinary clone's `lean/` directory, with the pinned dependencies\nlisted above and REPORT_DIR set to a reconstructed examiner report\ndirectory containing the keeper's original filenames (see the filing map):",
       "classification": "integrator filing/reproducibility metadata only; commands require reconstructed original keeper names"
+    },
+    {
+      "file": "REPORT.md",
+      "old": "> Portable filing edition. The examination and verdict below are the\n> examiner's. The distinct grader accepted the sealed original report\n> identified in RETENTION.json; the retained grade is ../grader/GRADING.md.\n> An integrator relocated command/read-set paths and added this notice.\n> Policy inputs retain exact bytes as .md.txt archives; ../FILING.json\n> restores their original names. Commands below assume a reconstructed\n> examiner tree; ../../_index.md documents the staging driver.\n> The transformation record preserves the original identities and every\n> edition change. References below to later grading describe the report\n> at its completion. L3 remains at tier 1 pending the separate destination\n> check and eligible promotion; this filing makes no tier assertion.\n\n",
+      "new": "> Portable filing edition. The examination and verdict below are the\n> examiner's. The distinct grader accepted the sealed original report;\n> the retained grade is ../grader/GRADING.md. An integrator relocated\n> command/read-set paths and added this notice. Policy inputs retain exact\n> bytes as .md.txt archives; ../FILING.json restores their original names.\n> Commands below assume a reconstructed examiner tree; ../../_index.md\n> documents the staging driver. RETENTION.json lists every edition change.\n> References below to later grading describe the report at its\n> completion. L3 remains at tier 1 pending the separate destination check\n> and eligible promotion; this filing makes no tier assertion.\n\n",
+      "classification": "integrator edition notice only: identity language replaced by a reference to the edition list; examiner narrative unchanged"
+    },
+    {
+      "file": "REPORT.md",
+      "old_description": "The sentence 'The exact subject comprises these six repository-relative files:' followed by a three-column table (path under subject/, byte count, SHA-256 digest) with one row per subject file: ASSIGNMENT_DRAFT.md, PROSE_STATEMENT.yaml, FORMAL_SURFACE.lean, SUBJECT_ORIGIN.json, TIER_LAW.md, VERIFICATION_POLICY.md. The digests are not reproduced; the files are retained byte-for-byte and check.py guards them.",
+      "new": "The exact subject comprises six files, retained byte-for-byte under\n`keeper/subject/` (the two policy inputs as `.md.txt` archive copies):\nASSIGNMENT_DRAFT.md, PROSE_STATEMENT.yaml, FORMAL_SURFACE.lean,\nSUBJECT_ORIGIN.json, TIER_LAW.md and VERIFICATION_POLICY.md. The examined\nworktree revision is not an object of the canonical repository; the statement\nfield and declaration bodies were extracted from the canonical origin above.\n",
+      "classification": "revision-citation edition: the subject identity table is replaced by the list of retained subject files; no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old": "files** beyond the six subject files, with observed SHA-256 and purpose:",
+      "new": "files** beyond the six subject files, with namespace, revision and purpose:",
+      "classification": "revision-citation edition: read-inventory description follows the retained inventory columns; no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old": "explicit repository, dependency, or environment-record namespaces, preserving\nevery observed hash and purpose. Private operational bodies are identified\nonly; they are not mathematical reconstruction inputs.",
+      "new": "explicit repository, dependency, or environment-record namespaces, preserving\nevery observed path and purpose. Private operational bodies are identified\nonly; they are not mathematical reconstruction inputs.",
+      "classification": "integrator edition notice only; no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old": "Mathlib package; their complete observed hashes are in ACTUAL_READS.json.",
+      "new": "Mathlib package at the pinned revision; ACTUAL_READS.json lists them.",
+      "classification": "revision-citation edition: read-inventory description follows the retained inventory columns; no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old": "The executed source bytes are retained unchanged. keeper/README.md\nalso provides location-independent reruns; RETENTION.json records this\nportable edition and the exact original report identity.",
+      "new": "The executed source bytes are retained unchanged. keeper/README.md\nalso provides location-independent reruns; RETENTION.json records this\nportable edition and each of its changes.",
+      "classification": "integrator edition notice only; no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old_description": "The independence sentence naming the session that produced registration commit `88b4d390` by a campaign phase identifier.",
+      "new": "This is the fresh examiner session commissioned separately from the author\nsession that produced registration commit `88b4d390`, a commit that is not in\nthis repository's history, and separately from that author's collaborators.",
+      "classification": "revision-citation edition: the author session is named by role and the registration commit is placed outside this repository's history; no mathematical argument or verdict changed"
     }
   ],
-  "read_inventory_transformation": "Exactly31 observed rows retained in order, including every original hash, purpose, and matching flag. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Environment bodies are not copied.",
+  "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
   "grade": {
     "path": "../grader/GRADING.json",
     "report_graded": "Exact sealed original REPORT.md and REPORT.json, not a portable filing edition",
-    "verdict": "acceptance",
-    "GRADING.json": {
-      "bytes": 3888,
-      "sha256": "853a70ca821aa494f46045ff47345ecbd3d0600e408d57a98ce6e0ff2e629bb3"
-    },
-    "GRADING.md": {
-      "bytes": 16871,
-      "sha256": "9f45f8a054e71e8968aa99d034e2a638f8dec63d746bc05b341339ddabf9c5de"
-    }
+    "verdict": "acceptance"
   },
   "limits": [
     "No assertion that candidate command spellings were historical commands.",
@@ -259,20 +212,6 @@
     "The missing primary report of the older refutation-campaign summary is not supplied by this new fidelity examination.",
     "Current-source identity checks and the retained grade do not replace a non-author clean-checkout gate or an eligible promotion decision."
   ],
-  "previous_preparation_retention_identity": {
-    "bytes": 8733,
-    "sha256": "94ad66acb61c1d5b17f487881d63ad54008819492ed2eeafd078c6efb8d121ef"
-  },
-  "previous_portable_edition_identities": {
-    "REPORT.md": {
-      "bytes": 34222,
-      "sha256": "d329627e8116dbfed8a7e4c92102da9b064c9c0e7f3592d271748935e1df9eae"
-    },
-    "ACTUAL_READS.json": {
-      "bytes": 15043,
-      "sha256": "28f045cc1452766315659bfe5a15c07b1bb384e6266834afdd0d87243368f739"
-    }
-  },
   "historical_role_layouts": {
     "examiner": {
       "role_identity": "main.l3_fidelity_examiner",
@@ -282,20 +221,8 @@
       "output_directory": "report"
     }
   },
-  "historical_command_representation": "Typed argv descriptors identify a historical role-output artifact and its working-directory relation. The separate role layout explains the original workspace namespace and output collection. Render arguments with one ASCII space and lines with LF solely to reconstruct the sealed report's bytes. The renderer never reads or executes a historical path; no location is an active dependency. This is explicit structural provenance, not an encoded or hidden path.",
+  "historical_command_representation": "Typed argv descriptors identify a historical role-output artifact and its working-directory relation. The separate role layout explains the original workspace namespace and output collection. The descriptors are readable structural provenance of the two original command passages; no historical path is read or executed and no location is an active dependency.",
   "packaging_edition": {
-    "previous_RETENTION.json_identity": {
-      "bytes": 11115,
-      "sha256": "ac2f78a5916b855740eb48ba82cd3dc0d114c0bae8cd5e9eedde623e0b299b43"
-    },
-    "previous_REPORT.md_identity": {
-      "bytes": 34526,
-      "sha256": "124ffad118a8f7042e6bca82c68527f4d930ebc4d1a6c4f9171d5247afb8af9c"
-    },
-    "previous_ACTUAL_READS.json_identity": {
-      "bytes": 15043,
-      "sha256": "28f045cc1452766315659bfe5a15c07b1bb384e6266834afdd0d87243368f739"
-    },
     "filing_map": "../FILING.json",
     "filing_name_changes": {
       "keeper/subject/TIER_LAW.md": "keeper/subject/TIER_LAW.md.txt",
@@ -311,7 +238,14 @@
       }
     ],
     "historical_command_passages": 2,
-    "unchanged_scientific_bytes": "All original subject and keeper bytes, REPORT.json, report argument/verdict and exact graded-original identities are preserved.",
+    "unchanged_scientific_bytes": "All original subject and keeper bytes, REPORT.json, and the report argument and verdict are preserved.",
     "individual_reruns": "Commands in the frozen keeper README and portable report require an original-name reconstructed tree; use the staging driver or FILING.json."
+  },
+  "revision_citation_edition": {
+    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest. The examiner keeper and its subject packet, REPORT.json and the grader's GRADING.json stay byte-identical as preserved snapshots.",
+    "REPORT.md": "Six further transformations appended above: the subject identity table became the list of retained subject files, three read-inventory sentences follow the retained inventory columns, and two integrator notices no longer speak of original identities.",
+    "ACTUAL_READS.json": "The sha256 member and the matches_pin and matches_canonical_provenance_blob flags were removed from every row; availability text now speaks of paths rather than identities. Paths, purposes, namespaces, revisions, retained-copy pointers and row order are unchanged.",
+    "RETENTION.json": "Identity objects for the originals, the retained editions, the previous editions and the two original command passages were removed; originals are listed by path.",
+    "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   }
 }

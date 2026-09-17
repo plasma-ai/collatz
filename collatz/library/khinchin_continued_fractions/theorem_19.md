@@ -34,12 +34,11 @@ is a convergent of the number alpha.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of pages 30-31 of the held 1964 Chicago copy (SHA-256 `9fc6553d...`,
-identified on the source digest). The printed proof reduces the claim,
-"on the basis of Theorem 16", to showing that a/b is a best approximation
-of the second kind of alpha; it was not checked here. The number alpha
-is the real number of Chapter II, represented by its finite or infinite
-continued fraction.
+of pages 30-31 of the held 1964 Chicago copy (identified on the source
+digest). The printed proof reduces the claim, "on the basis of Theorem 16", to
+showing that a/b is a best approximation of the second kind of alpha; it was not
+checked here. The number alpha is the real number of Chapter II, represented by
+its finite or infinite continued fraction.
 
 [[theory/g0_cycles/L3_cycle_product_identity/_proof|L3's proof of (iv)]]
 cites "Legendre's criterion (classical; e.g. Khinchin, Continued

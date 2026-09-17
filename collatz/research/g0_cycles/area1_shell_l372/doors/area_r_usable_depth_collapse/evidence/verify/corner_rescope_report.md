@@ -205,14 +205,11 @@ message body was opened through verdict filing. The separately identified
 live-ledger reads below are the sole exceptions to frozen-source inspection;
 they test dependency standing rather than supply an author's argument.
 
-For the M21-X scope, the exact frozen dossier SHA-256 is
-`0f01611f6ddfbb4f559a3b52bd7302db7d3b434f584aa92380a9905ef6283f78`;
-the `per_site_certificate.py` SHA-256 is
-`d7b220295ce5dd447316ebaf89022d287a52ebc38d856778c45b12875e413709`.
-The frozen ledger SHA-256 is
-`f58e8557af0fda82f2297feac03ff92a4cbddaf6bfa91666aad95da0b618ba59`.
-All verdicts below apply to these frozen statements and programs; they do not
-certify subsequent repairs.
+For the M21-X scope, the frozen dossier and `per_site_certificate.py` are the
+committed files at the pinned commit under the lot-6 paths listed above, and
+the frozen ledger is `math/lemmas.md` at that commit. All verdicts below apply
+to these frozen statements and programs; they do not certify subsequent
+repairs.
 
 ## Lot 1 — L575
 
@@ -460,9 +457,8 @@ and control commands are the first two commands in
 ### (e) Dependency check
 
 The sanctioned verdict-time read was
-`git show main.collatz.g0:math/lemmas.md`. The parent branch resolved to
-`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
-`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+parent ledger at verdict filing.
 
 | Row | Actual use | Live tier | `standing: stale` |
 | --- | --- | ---: | --- |
@@ -604,8 +600,8 @@ of the whole row, not a counterexample to the fixed-cell conductor theorem.
   candidate clause is read.
 - **Reproducibility notes are claims: survived.** A fresh frozen-author run
   printed 31 PASS rows from 31 static `checks.check` sites, ended
-  `ALL CHECKS PASS`, and regenerated the pinned class-table SHA-256,
-  337,651-row count, and header.  Neither `_index.md` nor
+  `ALL CHECKS PASS`, and regenerated the class table with its expected
+  digest, 337,651-row count, and header.  Neither `_index.md` nor
   `evidence/_index.md` advertises a conflicting check count.  The pool-3
   instruments’ older pin is disclosed and was not run as this verifier’s
   tool.
@@ -778,10 +774,9 @@ The control substitutes a tier-1, `refutation-failed` L575 and prints
 ### (e) Dependency check
 
 The sole sanctioned live read was
-`git show main.collatz.g0:math/lemmas.md`.  The parent branch resolved to
-`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
-`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
-Every relevant status was plain `proved`, not `proved (stale)`.
+`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+parent ledger at verdict filing.  Every relevant status was plain `proved`,
+not `proved (stale)`.
 
 | Row | Actual use | Live tier | `standing: stale` |
 | --- | --- | ---: | --- |
@@ -1062,9 +1057,8 @@ carry identity, strict interval margins, 139 endpoint, repaired word counts,
 and complete depth-two partition survived independent implementations.
 The author entry point was rerun from frozen archived bytes under a
 five-minute bound.  It exited 0, printed its terminal marker and 44 PASS
-lines, and regenerated the 10,396-line census table byte-for-byte with
-SHA-256
-`3af2b455f2d112a1eef0ff1f1d508d17d9e03fd7e9d44fec22112a7c9f8efae5`.
+lines, and regenerated the 10,396-line census table byte-for-byte against
+the committed file at the pinned commit.
 
 The strongest mathematical proof-surface attack **succeeded** at the missing
 sequence inventory.  It is the exact \(J=1,335,003\) construction in part
@@ -1121,10 +1115,9 @@ after replacing L575 by an unstaled tier-1, batch-passed input.
 ### (e) Dependency check
 
 The sole sanctioned live read was
-`git show main.collatz.g0:math/lemmas.md`.  The parent branch resolved to
-`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
-`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
-Every listed status was plain `proved`, not `proved (stale)`.
+`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+parent ledger at verdict filing.  Every listed status was plain `proved`,
+not `proved (stale)`.
 
 | Row | Actual use | Live tier | `standing: stale` |
 | --- | --- | ---: | --- |
@@ -1413,12 +1406,8 @@ predicate.
 
 The frozen author evidence was extracted afresh and rerun.  It returned zero,
 printed exactly 16 PASS rows and `ALL 16 CHECKS PASSED`, and regenerated
-byte-identical outputs:
-
-```text
-report.json        d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029
-python_version.txt 40411dc2c2726b4c7024d38318dd8df45c528b49491efb45939dd4a829847d94
-```
+`report.json` and `python_version.txt` byte-identical to the committed files
+at the pinned commit.
 
 The executed commands, with all outputs under the node’s scratch tree, were:
 
@@ -1473,10 +1462,8 @@ respectively.  Full rerun notes are preserved in
 ### (e) Dependency check
 
 The sole sanctioned live-parent content read was
-`git show main.collatz.g0:math/lemmas.md`.  At the read, parent branch
-`main.collatz.g0` resolved to
-`88a7966938475d1a5adb3c57bcbbafb88436a75a`; the ledger bytes had SHA-256
-`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+parent ledger at the read.
 
 | Row | Actual use in L618 | Live standing | Stale |
 | --- | --- | ---: | --- |
@@ -1827,10 +1814,8 @@ at the named surface.  Individual commands and control syntax are preserved in
 ### (e) Dependency check
 
 The sole sanctioned live-parent content read was
-`git show main.collatz.g0:math/lemmas.md`.  At verdict filing,
-`main.collatz.g0` resolved to
-`88a7966938475d1a5adb3c57bcbbafb88436a75a`; those ledger bytes had SHA-256
-`94858031974c82a4cafe1c8cfedd6f6b60ee9e532475c86349028d04bb89b165`.
+`git show 88a7966938475d1a5adb3c57bcbbafb88436a75a:math/lemmas.md`, the
+parent ledger at verdict filing.
 
 | Row | Actual use in the minted L619 theorem | Live standing | Stale |
 | --- | --- | ---: | --- |
@@ -2252,12 +2237,9 @@ nonzero.  The commands are also preserved in
 ### (e) Dependency check
 
 The sole live-parent content read was
-`git show main.collatz.g0:math/lemmas.md`.  At verdict filing,
-`main.collatz.g0` resolved to
-`11dfffd078518e226be80963eaa61d2e5956c4ca`; those ledger bytes had SHA-256
-`66c3cdc6525bbb9e596966d1bd631d0f04874bb93b4bbd8342bb76a44a341215`.
-The frozen ledger hash was
-`f58e8557af0fda82f2297feac03ff92a4cbddaf6bfa91666aad95da0b618ba59`.
+`git show 11dfffd078518e226be80963eaa61d2e5956c4ca:math/lemmas.md`, the
+parent ledger at verdict filing.  The frozen ledger is `math/lemmas.md` at
+the pinned commit.
 
 | Row | Actual use in M21-X | Live standing | Stale |
 | --- | --- | ---: | --- |

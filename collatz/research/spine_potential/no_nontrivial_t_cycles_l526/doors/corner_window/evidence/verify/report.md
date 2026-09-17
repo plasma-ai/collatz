@@ -1002,12 +1002,10 @@ if args.control == "twin":
 The clean and twin runs both have
 `twin_control = {all_inhabited: true, divisors_above_W_7: 11, pins: [17]}`.
 After deleting only the three mode/status fields, their complete JSON payloads
-are equal and have the same SHA-256 digest
-`e99f259a7839137aa609d3684f4d5a72de8debc354e2ce600c69f02fa014221b`.
-Yet the twin mode prints `status=control-detected`. It therefore has no failing
-input and does not flip a verdict-bearing quantity. This is an exact witness
-against the pinned page's two assertions that four controls are planted and
-that all four flip verdicts.
+are equal. Yet the twin mode prints `status=control-detected`. It therefore has
+no failing input and does not flip a verdict-bearing quantity. This is an exact
+witness against the pinned page's two assertions that four controls are planted
+and that all four flip verdicts.
 
 ## Lot 3 — (e) Dependency check
 
@@ -1187,7 +1185,7 @@ sixth is the exact frozen failure.
 |---|---|
 | arbitrary composite divisor and prime powers | **Survived.** The two congruence directions hold for every divisor \(q\mid\Delta\), not just a prime. At the synthetic cell \((K,A)=(2,13)\), \(\Delta'=8183=7^2\cdot167\), \(d=42\), and both the direct and succinct gcds are 49, retaining \(v_7=2\). |
 | composition law | **Survived after expanding a terse sentence.** The page's `p | G_d` wording alone sees only radicals, but the preceding arbitrary-divisor identity supplies the missing valuations. Applying the standard integer gcd law to each of bases 2 and 3 proves the displayed composition equality with multiplicity. Four square-factor stress pairs also agreed. |
-| author clean scan | **Survived.** The fresh run printed the inclusive range, 11,925 nontrivial \(H_d\), maximum \(H_d\) size 328 bits, no nontrivial \(G_d\), and digest `00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218`; its JSON exactly matched the committed provenance file. |
+| author clean scan | **Survived.** The fresh run printed the inclusive range, 11,925 nontrivial \(H_d\), maximum \(H_d\) size 328 bits, no nontrivial \(G_d\), and the \(G_d\)-sequence digest `00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218`; its JSON exactly matched the committed provenance file. |
 | disjoint full-range scan | **Survived.** The determinant-first verifier covered all 20,000 values, found zero even at the larger intermediate \(\gcd(\Delta,2^d-1)\), and obtained the same digest. |
 | order inference and quantifier scope | **Survived.** If \(p\mid\Delta\) and \(r=\operatorname{ord}_p(g)\le20000\), then \(p\mid G_r\), contradicting the scan. At the anchor, \(\operatorname{ord}_p(2)=40609\) while \(\operatorname{ord}_p(3)=\operatorname{ord}_p(g)=17218216\), demonstrating why replacing the joint order by one base would be wrong. |
 | known-prime anchor | **Survived independently.** Deterministic Miller--Rabin says 17,218,217 is prime; modular exponentiation gives \(2^A-3^K\equiv0\pmod p\); iterative Bézout gives \(g=12705234\); and prime-cofactor tests against \(2,53,40609\) give exact order \(p-1\). The nearby prime 17,218,219 is an effective control and has determinant residue 3,698,858. |
@@ -1338,8 +1336,6 @@ small_grid_failures=[]
 process_exit=0
 ```
 
-The output has SHA-256
-`17c8988e8f3f0e18cc4b1d0ba5cc9ee2db88547e3f0c90770bba557112a3580f`.
 Thus a false central corner verdict does not flip the checker verdict. This is
 an exact reproducibility/exit-gating witness; it does **not** contradict the
 clean corner arithmetic, which the disjoint verifier independently confirmed.

@@ -34,12 +34,11 @@ in terms of a and b only. (Printed page 64; definitions on page 63.)
 
 **Read status: claims checked; proof not read.** The statement and its
 definitions were read on the page images of the Waterloo author-institution
-scan (SHA-256 `d536f176…`, identified on the source digest). The inspected
-statement asserts that C is effectively computable in terms of a and b
-without giving a numerical value; the proof is in Section 3, printed
-pages 66–69, with its two lemmas in Section 2 on page 65 (Baker's method
-with Loxton–van der Poorten), not read here; Section 4, pages 69–72,
-proves Theorem 2.
+scan (identified on the source digest). The inspected statement asserts that C
+is effectively computable in terms of a and b without giving a numerical value;
+the proof is in Section 3, printed pages 66–69, with its two lemmas in Section 2
+on page 65 (Baker's method with Loxton–van der Poorten), not read here; Section
+4, pages 69–72, proves Theorem 2.
 
 The paper itself notes (page 64) that Senge and Straus's finiteness
 theorem follows on taking alpha = beta = 0, since the digit sum in a base

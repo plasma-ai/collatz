@@ -15,14 +15,26 @@ updated: 2026-09-11T07:02:21Z
 
 ## Retained scoped finding
 
-**PASS for the original source-statement fidelity subject.** The unchanged
-[report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt) identify
-the independent R2 examination at `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`
-(tree `f7c2dad8641fa719f113cd0fdfc4704378e9d930`). The subject comprises
-the complete original digest and Theorem 4 page. L346 lines 47–57 are setting
-context only; within separately retained lines 130–140, comparison is limited
-to Kesten-facing attribution, conventions and disclosed application limits.
-Partial boundary sentences were not completed.
+**PASS for the original source-statement fidelity subject.** The
+[report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
+identify the independent R2 examination at
+`8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
+The subject comprises the complete original digest and Theorem 4 page. That
+revision is not in the repository's history, so both pages are preserved as
+plain files under [`assets/subject/`](assets/subject/), at their
+repository-relative paths of that revision:
+[`_index.md`](assets/subject/collatz/library/kesten_1966_bounded_remainder/_index.md.txt)
+and
+[`theorem_4.md`](assets/subject/collatz/library/kesten_1966_bounded_remainder/theorem_4.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the source card's own provenance line for the held PDF as it stood at
+that revision. The held PDF is the one on the source card. The consumer
+`theory/g2_divergence/z/L346_balanced_word_kill/_index.md` at the reviewed
+revision is byte-identical to that file at main revision `17205d4eef37`, so
+`git show 17205d4eef37:collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md`
+recovers it. L346 lines 47–57 are setting context only; within lines 130–140,
+comparison is limited to Kesten-facing attribution, conventions and disclosed
+application limits. Partial boundary sentences were not completed.
 
 The review's attacks found no concrete mismatch in the literal opening
 Theorem 4, explicit counting and fractional-part definitions, endpoints,
@@ -58,42 +70,35 @@ remain outside the scoped PASS.
 The positive-integer M horizon remains the extraction's explicit convention;
 no broader horizon equivalence is verified. Index/phase bridges, arbitrary-phase
 or uniform discrepancy, L346 balancedness and kill applicability, and other
-catalog/Alessandri claims remain unassessed. The consumer's whole reviewed blob
-is preserved separately by this filing; this does not enlarge its reviewed
-excerpts. Author reading history and the examiner's own access remain distinct.
+catalog/Alessandri claims remain unassessed. Recoverability of the whole
+consumer page does not enlarge its reviewed excerpts. Author reading history
+and the examiner's own access remain distinct.
 
 The examiner reports independence, frozen input checks, empty own subscriptions
 and no author/prior-review context. Those are original reported observations,
 not a new archival certificate of historical isolation. The original mechanical
 tar-header assertion correction and repaired operating-display truncation remain
-in the unchanged report. No prior Kesten examination is reused or credited here.
+in the report. No prior Kesten examination is reused or credited here.
 
-## Exact byte custody
+## Preserved records
 
-The [original-return archive](assets/original_return.tar.gz) preserves all 31
-original keepers and the exact ready marker: 32 relative filenames, complete
-bytes and original 0444 modes. It includes both source pages, the PDF, four
-images, both manifests, permitted Git inputs/excerpts, all ten accepted operating
-copies and the original helper. Only container headers are normalized.
-The [custody map](assets/RETENTION.json) lists every member and input identity.
-The direct report and source-map text copies are byte-identical.
+The [report](assets/REPORT.md.txt) and [source map](assets/SOURCE_MAP.md.txt)
+are the examiner's documents; every comparison, excerpt range, read-scope
+statement and finding is theirs, including the original mechanical tar-header
+assertion correction and the repaired operating-display truncation. The source
+map's input inventory lists the mathematical inputs only; the
+operating-environment files the examiner could read (repository instructions,
+wiki conventions, campaign guides and the deployed node files) are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The reviewed source pages are preserved under
+`assets/subject/` as described above.
 
-A separate [whole-Git identity supplement](assets/whole_git_identity_inputs.tar.gz)
-contains exactly the reviewed full library index and reviewed full L346 file.
-Their original keepers contain only commissioned slices. These two opaque
-objects preserve whole-file identity and reconstruction; they are filing-time
-supplements, not reviewer-delivered keepers, historical reading evidence or
-permission to read omitted content. The original excerpts and manifests remain
-unchanged, with no additional operating supplement.
-
-Ordinary gzip/tar readers can list or unpack the relative members without the
-historical machine-local paths embedded in original records. The complete
-original ready marker remains unchanged; inventory custody does not certify
-native discovery, runtime summaries or historical operational closure. Later
-intake, watcher and closure records remain external and do not amend the
-original review or publication marker.
-
-The filing handled the primary, images and original helper as opaque bytes.
-No primary source was semantically read, rendered or text-extracted, and no
-original helper, proof or claim evidence was executed by the filing. Repository
-checks do not widen the original fidelity decision.
+The examiner's four images, both manifests, the operating copies, the
+reconstruction helper and the ready marker from the original return are not
+retained. The report's mentions of them describe the original delivery; the
+images are reproducible from the held PDF at the recorded pages, resolution
+and crop, and the helper was never mathematical evidence and was not run by
+the filing. Historical machine-local paths in the original documents are
+provenance only. Later intake, watcher and closure records remain external and
+do not amend the original review. Repository checks do not widen the original
+fidelity decision.

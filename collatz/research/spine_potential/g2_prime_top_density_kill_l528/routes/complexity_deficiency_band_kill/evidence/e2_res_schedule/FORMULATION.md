@@ -12,15 +12,14 @@ updated: 2026-07-30T19:16:11Z
 
 Original lead: **E2 re-materialization**.
 
-Probe exactly the plan's recipe.  Locate, from the parent branch/history and
-starting at commit `15a0cc73`, the archived RESOLVE package source script
-whose recorded SHA-256 begins `cbe2c267`.  Preserve the source bytes and its
-hash.  Repair only W4: its loop must test the L581 altitude at the pre-step
-`A(j)` and must not multiply the odd-step numerator by 3 before that test.
-Run a self-contained deterministic materialization to horizon 200,000 and
-check, with exit-determining assertions:
+Probe exactly the plan's recipe.  Locate, in the repository history starting
+at commit `15a0cc73`, the archived RESOLVE package source script.  Preserve
+the source bytes.  Repair only W4: its loop must test the L581 altitude at
+the pre-step `A(j)` and must not multiply the odd-step numerator by 3 before
+that test.  Run a self-contained deterministic materialization to horizon
+200,000 and check, with exit-determining assertions:
 
-1. `schedule.bin` SHA-256 begins `72335028`;
+1. the materialized word `schedule.bin` has SHA-256 beginning `72335028`;
 2. exactly 23 completed cycles satisfy W1--W6;
 3. exactly 199,966 length-35 windows are checked;
 4. repaired W4 counts are 82 <= 1620 for theta=4 and 196 <= 6480 for
@@ -28,7 +27,7 @@ check, with exit-determining assertions:
 
 Arithmetic is exact integer/rational arithmetic.  The history search is
 bounded by `timeout 120s`; the materialization and independent audit are each
-bounded by `timeout 300s`.  A mismatch in any pinned datum falsifies the
-re-materialization as probed.  Passing all pins establishes only recovery of
-the word-level countermodel package: it supplies no fixed realizer and does
-not settle (RES).
+bounded by `timeout 300s`.  A mismatch in any expected datum falsifies the
+re-materialization as probed.  Passing all expected values establishes only
+recovery of the word-level countermodel package: it supplies no fixed realizer
+and does not settle (RES).

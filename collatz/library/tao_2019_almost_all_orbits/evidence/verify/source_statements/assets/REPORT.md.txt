@@ -6,8 +6,7 @@ locations, and source-versus-class qualifications survive the attacks recorded
 below. No concrete transcription defect, omitted necessary condition, or scope
 upgrade was found in the assessed clauses. This is neither a mathematical-truth
 verdict nor verification of a source or consumer proof, and it awards no tier.
-The examination and final delivery checks are complete. This report and its
-retained inputs form the private frozen delivery identified by handoff.ready.json.
+The examination and final delivery checks are complete.
 
 ## Subject, primary input, and assumptions
 
@@ -22,12 +21,10 @@ The exact subject is commit `91d6f7e3ef930fc90e24c5b8f1b9ef96e8ac0bef`, tree
 nine consumer files. `SOURCE_MAP.md` enumerates every path, identity, range,
 reading, and assessment boundary. Byte offsets, not line locators, control scope.
 
-The fixed manifest `inputs/P01R/INPUT_MANIFEST.json` has SHA-256
-`b06d8a989df0befbcb6aa9066a3756a6714ae06ce92688ea0c0be3cd29baa81c` and is preserved
-exactly as `keepers/INPUT_MANIFEST.json`. The sole primary input is
+The fixed manifest `INPUT_MANIFEST.json` is preserved exactly as
+`keepers/INPUT_MANIFEST.json`. The sole primary input is
 `collatz/library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf`,
-1,774,306 bytes, SHA-256
-`62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`, Git blob
+1,774,306 bytes, Git blob
 `fa7d7d35360502374b096acfc61013d09481e009`.
 
 The comparison standard is that exact held PDF, not mathematical truth, another
@@ -59,8 +56,7 @@ full worktree operating-policy files also matched their frozen identities when
 checked opaquely. Recovery checks matched all 66 entries in the private PREPARE
 inventory and the ten accepted deployed operating-file identities.
 
-The separate accepted `OPERATING_INPUTS.json`, preserved in keepers, has observed
-SHA-256 `5d9311e8bbd69b9571a2b60f5cc8ae0eb5af4c4111ef800b9b60e4d1d959517f`.
+The separate accepted `OPERATING_INPUTS.json` is preserved in keepers.
 The commission names that deployed inventory; it supplies a fixed expected hash
 for INPUT_MANIFEST, not a second independent expected hash for OPERATING_INPUTS.
 The rendered charter pin, template commit, config and exact PREPARE/WORK/COMMIT
@@ -409,8 +405,7 @@ identity/recovery inventories, the initial and replay extractions, text aids,
 page images, this review's continuation records, and delivery-check/lifecycle
 receipts. No canonical corpus path was edited. REPORT.md, SOURCE_MAP.md and every
 retained keeper file are frozen for private handoff; the atomic
-`handoff.ready.json` lists their final relative paths, byte counts and SHA-256
-values, plus residual-file and owned-job closure information. Publication of that
+`handoff.ready.json` lists their final relative paths, plus residual-file and owned-job closure information. Publication of that
 marker follows the final byte checks and precedes the authorized own-node finish
 request. The lifecycle command receipt is private operating state; it does not
 alter the frozen report or confer any mathematical acceptance. Root owns later

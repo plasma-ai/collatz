@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Exact mini-port of Angeltveit's path-merging sieve (Lemmas 2.7--2.8)."""
-import argparse,csv,hashlib,json,time
+import argparse,csv,json,time
 from pathlib import Path
 
 def T(n):return n//2 if n%2==0 else (3*n+1)//2
@@ -63,7 +63,6 @@ def direct(N,active,deadline,use_merge):
         direct_pathmerge_exclusions=merge,mismatches=mis,first_mismatches=first,
         seconds=time.monotonic()-t0)
 
-def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--Ns',default='20,22,24');ap.add_argument('--timeout-seconds',type=int,default=300);ap.add_argument('--out',type=Path,required=True)
     a=ap.parse_args();Ns=[int(x) for x in a.Ns.split(',')];assert all(8<=N<=26 for N in Ns);a.out.mkdir(parents=True,exist_ok=True)
@@ -87,6 +86,5 @@ def main():
         fields=['N','domain','unmerged_nodes','merged_nodes','pathmerge_prune_nodes','survivors','mismatches','node_reduction_ppm','unmerged_seconds','merged_seconds','direct_seconds']
         w=csv.DictWriter(f,fieldnames=fields);w.writeheader()
         for r in rows:w.writerow(dict(N=r['N'],domain=r['domain'],unmerged_nodes=r['unmerged']['nodes'],merged_nodes=r['merged']['nodes'],pathmerge_prune_nodes=r['merged']['pathmerge_prune_nodes'],survivors=r['merged']['survivors'],mismatches=r['direct_merged']['mismatches'],node_reduction_ppm=r['node_reduction_ppm'],unmerged_seconds=r['unmerged']['seconds'],merged_seconds=r['merged']['seconds'],direct_seconds=r['direct_merged']['seconds']))
-    sums=a.out/'SHA256SUMS';sums.write_text(''.join(f'{digest(p)}  {p.name}\n' for p in (Path(__file__),out,flat)))
     print(json.dumps(result,indent=2))
 if __name__=='__main__':main()

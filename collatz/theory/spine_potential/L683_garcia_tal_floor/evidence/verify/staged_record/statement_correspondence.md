@@ -132,14 +132,16 @@ The verification chain refuted the sources' own description of the two
 assembly routes as "independent" (see above). The author record distinguishes
 the original canonical bytes from the corrected bytes retained in the corpus:
 
-- **Canonical bytes** (attack originals; three prior full gates):
-  `Proof.lean 585d1fb9…`, `Fidelity.lean f0a97392…` and six more — full list
-  in the landing record. Their doc comments still carry the refuted
-  "independent routes" wording. This wording is the defect corrected below.
+- **Canonical bytes** (attack originals; three prior full gates): the
+  pre-correction `Proof.lean` and `Fidelity.lean` together with the six
+  modules the correction left untouched. The originals were staging bytes
+  and are not in the repository's history. Their doc comments still carry
+  the refuted "independent routes" wording. This wording is the defect
+  corrected below.
 - **Fixed bytes** (RESOLVE 70.6; doc-comment-only repair of exactly that
-  wording, in `Proof.lean` and `Fidelity.lean`):
-  `Proof.lean 61b7286ad6b0d5e3a1a07c54eacb026a4bae5e803fdad2423f393abeadf5995f`,
-  `Fidelity.lean 5ae6b8d94473f0ef6c6b985aefb24cb2a9d681c603e18f6ed256dc36ecd2dd8b`;
+  wording, in `Proof.lean` and `Fidelity.lean`): the eight modules as
+  landed at commit `0c557eaa` under
+  `lean/Collatz/SpinePotential/L683_GarciaTalFloor/`;
   the other six modules byte-identical to canonical. Comment-stripped
   sources of all eight modules are byte-identical between the two sets
   (machine-proven), so the elaborated content is the same; a fourth full
@@ -147,14 +149,14 @@ the original canonical bytes from the corrected bytes retained in the corpus:
 
 ## Verification scope and rerun
 
-The author verification record concerns commit `830b9788…` and both byte
+The author verification record concerns commit `830b9788` and both byte
 sets above. It reports clean builds with compiled Collatz/Audit artifacts
 removed, plus a manifest audit showing exactly `statement` and `claim`,
 the standard axiom trio, and `depends: []` for L683. Five positive probes
 and three negative controls test correspondence; the negative controls fail
 with `Type mismatch`. A separate blind transcription is `rfl`-equal to
 `statement` and has three negative controls of its own. The canonical-byte
-manifest agrees with the independently generated manifest (`9d97bf40…`);
+manifest agrees with the independently generated manifest;
 the recorded addition is eight modules and one claim, with no shared-row
 changes. These are author assessments retained for the independent audit,
 not substitutes for re-running the committed checks.

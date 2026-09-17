@@ -176,7 +176,8 @@ from
 \]
 rather than the primary leg's \(2\operatorname{atanh}(1/2)\).
 At a different scale and truncation it reproduces all 648 transition
-records byte-canonically, with SHA-256
+records; the SHA-256 of the compact JSON serialization of the computed
+records is
 `8ab253d3b55a8767568b7948c9f2cc6f87148054beb406781c15e0adb897b471`.
 
 Re-run from the repository root:

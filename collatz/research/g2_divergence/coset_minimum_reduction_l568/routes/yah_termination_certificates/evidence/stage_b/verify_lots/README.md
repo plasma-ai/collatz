@@ -45,7 +45,10 @@ python3 independent_lots23.py --output lots23_independent.json \
 ```
 
 The independent check completed with exit 0 and zero false leaves:
-the refutation-failed verdict reproduced from this location.
+the refutation-failed verdict reproduced from this location. Its JSON
+records the positive difference `2^5419 - 3^3419` in decimal together
+with `difference_sha256`, the SHA-256 of that decimal string — a digest
+of the computed integer, not of any file.
 
 ## Author-side rerun
 

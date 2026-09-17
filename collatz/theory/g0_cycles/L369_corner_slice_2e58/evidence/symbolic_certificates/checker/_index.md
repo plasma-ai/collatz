@@ -64,8 +64,8 @@ The cell has `K=205632218873398596256` odd blocks and
 the [certified adapter](../../bounded_scanner/util/certified.py) in every
 production process. It obtains `T220=floor(T'*2^220)`, the lower numerator
 `L400` at scale `2^400`, and the certified band edges. It compares every
-delivered constant and the adapter's actual SHA256 with this fresh result.
-It does not construct the astronomical powers in the definition of T'.
+delivered constant with this fresh result. It does not construct the
+astronomical powers in the definition of T'.
 
 | h | Odd slice | Odd integers | Retained candidates | PINCH occupancy |
 | --- | --- | --- | --- | --- |
@@ -86,8 +86,8 @@ The v1 public retained inputs are
 [case_2e54.json](../../bounded_scanner/assets/case_2e54.json), and
 [case_2e54.tsv.gz](../../bounded_scanner/assets/case_2e54.tsv.gz), with the
 [bounded-scanner contract](../../bounded_scanner/contract.md) defining their
-record semantics. Their exact byte hashes are pinned in `PUBLIC_HASHES`.
-The checker consumes the full retained candidate stream for the chosen slice,
+record semantics. The checker reads them from the repository tree by path.
+It consumes the full retained candidate stream for the chosen slice,
 checks its framing and ordered offsets, and locates every candidate in the
 symbolic partition. It does not rerun the retained per-integer orbit search:
 those records' candidate membership is the public premise. Candidate labels
@@ -122,7 +122,7 @@ in the h55 contract. Object key order is immaterial.
 | --- | --- |
 | Manifest | `format`, `slice`, `constants`, `dip`, `budget`, `pinch`, `residual`, `totals`, `conclusion` |
 | Slice | `h`, `lower_exclusive`, `upper_inclusive`, `odd_integers` |
-| Constants | `K`, `A`, `F`, `T220`, `L400`, `derivation_sha256` |
+| Constants | `K`, `A`, `F`, `T220`, `L400` |
 | DIP or BUDGET entry | `a`, `m`, `word`, `lower_exclusive`, `upper_inclusive`, `occupancy` |
 | PINCH entry | `z`, `cutoff`, `occupancy` |
 | Residual entry | DIP/BUDGET entry keys plus `alpha` |
@@ -131,8 +131,7 @@ in the h55 contract. Object key order is immaterial.
 | Totals | `dip`, `budget`, `pinch`, `residual`, `alpha_annotated` |
 | Conclusion | `residual_occupancy`, `unconditional_exclusion` |
 
-The format identifier and SHA256 are strings; the digest has exactly 64
-lowercase hexadecimal digits. `h`, `m`, `z`, `nu`, `r`,
+The format identifier is a string. `h`, `m`, `z`, `nu`, `r`,
 and word letters are JSON integers. `word` is an array of positive integers.
 All other numerical fields are decimal strings. The four object collections
 and the ALPHA `bands` field are arrays. Residual `alpha` is null or an
@@ -317,9 +316,8 @@ admits more than one implementation reading:
   `by_support_kind` and the matrix `by_witness_kind`. The CLI preserves the
   exact one-line acceptance protocol and prints no additional reports.
 - Each production process reads the manifest once as a bytes snapshot and
-  validates that snapshot. It reads and pins both retained input files for
-  its slice. The checksum is an input identity check, not a substitute for
-  locating the candidate records.
+  validates that snapshot. It reads both retained input files for its slice
+  by path and locates every candidate record in the delivered partition.
 - At each ordinary object check, kind traversal is DIP, BUDGET, residual for
   orbit-only checks and DIP, BUDGET, PINCH, residual for all-support checks.
   Within each array, wire order determines the first object. Check 6 first
@@ -387,11 +385,11 @@ Some predicates are logically implied once earlier checks and fixed premises
 hold. With the exact retained public witnesses, a genuine partition with exact
 PINCH supports already forces their membership property; this does not make
 the separate check-9 implementation optional. Its isolated tests supply a
-missing owner, duplicate owner, PINCH owner, wrong complement, truncated
-record list, and changed public bytes in memory. They demonstrate failing
-inputs for its guards without claiming those are production manifests that
-pass checks 1–8. Likewise isolated endpoint, tail, and ALPHA tests expose
-individual predicates that production bounds can make redundant.
+missing owner, duplicate owner, PINCH owner, wrong complement, and truncated
+record list. They demonstrate failing inputs for its guards without claiming
+those are production manifests that pass checks 1–8. Likewise isolated
+endpoint, tail, and ALPHA tests expose individual predicates that production
+bounds can make redundant.
 
 ## Rerun
 

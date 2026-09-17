@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T00:01:57Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T02:24:17Z
 ---
 
 # research/g1_tower/bounded_bank_sunit_exclusion_l580/leads
@@ -43,7 +43,7 @@ rank, group; coefficient-uniform). The nine-row printed-vs-card
 comparison meets on every row, the card under-claiming; the
 novelty perimeter stands, with a new contact (the EGST Theorem-1
 proof pattern) and a version-drift correction owed upstream. Both
-1988 primaries fetched, hashed. Tier 0; facts only.
+primaries carded. Tier 0; facts only.
 
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|evertse_primary_pass/]]: Report of facts from the Evertse 1984 primary source: Theorem 1 /
 Corollary 1 / Theorem 2 transcribed verbatim with byte provenance,

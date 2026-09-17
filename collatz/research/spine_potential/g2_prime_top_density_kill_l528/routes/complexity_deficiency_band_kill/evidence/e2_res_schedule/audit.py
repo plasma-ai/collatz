@@ -16,6 +16,7 @@ H = 200_000
 XR = 27
 W = 2
 L = 35
+# SHA-256 of the computed 200,000-symbol schedule word.
 EXPECTED_WORD = '72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e'
 
 checks = {}
@@ -166,6 +167,7 @@ result = {
     'arithmetic_model': 'exact Python integers and Fraction thresholds',
     'checks': checks,
     'schedule_sha256': word_hash,
+    'digest_note': 'schedule_sha256 is the digest of the computed 200,000-symbol schedule word, not of a repository file',
     'completed_cycles': len(completed_troughs),
     'windows_checked': windows,
     'repaired_counts': list(pre),

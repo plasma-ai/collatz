@@ -40,12 +40,12 @@ Acta Arithmetica **206** (2022), 97–114, DOI
 [10.4064/aa211015-12-11](https://doi.org/10.4064/aa211015-12-11), which Crossref
 confirms (title, journal, volume, pages, year); the journal version was not
 inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
-`https://arxiv.org/pdf/2210.08441v1`, held here as
-[ying_zheng_2022_bounded_remainder.pdf](ying_zheng_2022_bounded_remainder.pdf)
-(234,405 bytes, SHA-256
-`d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44`, stamp
-"arXiv:2210.08441v1 [math.NT] 16 Oct 2022"). The copy carries no printed usage
-notice.
+`https://arxiv.org/pdf/2210.08441v1`, stamp "arXiv:2210.08441v1 [math.NT]
+16 Oct 2022". Held as
+[ying_zheng_2022_bounded_remainder.pdf](ying_zheng_2022_bounded_remainder.pdf):
+234,405 bytes, SHA-256
+`d29223ab7afc0fd6b38032ee9e3baded174a2fbe372b4b06fa8f3fdde6798f44`. The
+copy carries no printed usage notice.
 
 ## Digest and reading status
 

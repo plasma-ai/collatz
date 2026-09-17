@@ -38,7 +38,6 @@ load-bearing, not cosmetic.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from fractions import Fraction
 from pathlib import Path
@@ -270,15 +269,6 @@ check("odd rate at r_2 is inside the bite range (1.7095, 3.6868]",
 result = {
     "verdict": "PASS" if not failures else "FAIL",
     "control": args.control,
-    "sources_sha256": {
-        "lemmas.md": hashlib.sha256((repo / "collatz/lemmas.md").read_bytes()).hexdigest(),
-        "tail_cap_lead": hashlib.sha256(
-            (repo / "collatz/research/spine_potential/no_nontrivial_t_cycles_l526/leads"
-                    "/tail_cap_discrepancy_reduction/_index.md").read_bytes()).hexdigest(),
-        "mcld_program": hashlib.sha256(
-            (repo / "collatz/research/spine_potential/no_nontrivial_t_cycles_l526/doors"
-                    "/corner_window/mcld_program.md").read_bytes()).hexdigest(),
-    },
     "corner": {"K": K, "A": A, "r_2": r2},
     "word": {"macro_E": [[s, d] for s, d in E], "N": N, "p": p, "q": q,
              "order": "E^N (1,1)^p (1,2)^q" if not swapped else "E^N (1,2)^q (1,1)^p",

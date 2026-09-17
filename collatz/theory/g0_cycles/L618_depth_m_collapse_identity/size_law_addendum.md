@@ -239,7 +239,7 @@ fresh definition-level reimplementation:
 
 CF ladder certified through index 17 (unimodularity + conductor sign
 alternation, exact). Receipts: `evidence/size_law_135/` (`probe.py`,
-`pairs.tsv`, `result.json`, `SHA256SUMS`); deterministic, re-runnable.
+`pairs.tsv`, `result.json`); deterministic, re-runnable.
 
 ## Lens, twin, fences
 

@@ -48,6 +48,9 @@ from the corpus rule (`THEOREM T`'s `W(L,κ)` recursion, `L_i = 2^{i+4}`,
 `κ_i = 25(i+1)`), so agreement between them is agreement of two constructions,
 not of one construction with itself. `deficit_trend.py` extends only the two
 purely combinatorial functionals, which is what lets it reach block 20.
+`bridge_report.json` records, as `wstar_word_prefix_sha256`, the digest of the
+computed `w*` prefix the battery measured (its letters through the last
+reported block).
 
 Exact integer arithmetic throughout; no floating point enters a decision. The
 one floating-point number printed (`log₂3`) is display only — every sign

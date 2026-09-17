@@ -219,10 +219,10 @@ and soundness argument.
 
 | h | candidates | minimum objects | minimum letters | constructed singletons | decoded manifest bytes | stored manifest bytes | stored basis bytes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 50 | 332 | 153 | 6953 | 112 | 41547 | 41547 | 1417 |
-| 54 | 581384 | 27960 | 1362548 | 22717 | 6824984 | 6824984 | 220467 |
-| 55 original producer | 3841302 | 122317 | 6045462 | 103896 | 30070513 | 30070513 | 943356 shared |
-| 55 clipped alternative | 3841302 | 122317 | 6045462 | 102337 | 30070791 | 3859223 gzip | same basis |
+| 50 | 332 | 153 | 6953 | 112 | 41460 | 41460 | 1417 |
+| 54 | 581384 | 27960 | 1362548 | 22717 | 6824897 | 6824897 | 220467 |
+| 55 original producer | 3841302 | 122317 | 6045462 | 103896 | 30070426 | 30070426 | 943356 shared |
+| 55 clipped alternative | 3841302 | 122317 | 6045462 | 102337 | 30070704 | 3859154 gzip | same basis |
 
 The exact clipped manifests are [h50](evidence/assets/clipped_2e50.json),
 [h54](evidence/assets/clipped_2e54.json) and the
@@ -236,9 +236,9 @@ depth and bit requirement. At h55 it also establishes 86911 isolated vertices
 and the depth 177/exponent 261 witness. These force lower bounds; the constructed
 singleton counts remain upper examples, not singleton optima.
 
-The [h55 binding record](evidence/assets/clipped_2e55.binding.json) makes the
-format/input_binding transformation reversible to the exact frozen unbound
-bytes. All mathematical fields are unchanged. The
+The [h55 binding record](evidence/assets/clipped_2e55.binding.json) states the
+format/input_binding transformation; reversing it recovers the unbound family.
+All mathematical fields are unchanged. The
 [parent's combined result](../combined_result.md) records the separate input
 pair, storage, first-depth, isolation and mandatory traversal costs. The h50
 and h54 optimum JSON files still exceed their stored input pairs of 26416 and

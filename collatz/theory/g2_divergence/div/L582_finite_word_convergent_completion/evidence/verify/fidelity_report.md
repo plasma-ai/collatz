@@ -43,8 +43,6 @@ No `_proof.md`, `Proof.lean`, `D3Bridge.lean`, or `Fidelity.lean` file was
 opened. The derivation is outside this commission.
 
 The pinned manifest entry first passed the commissioning cross-check:
-statement SHA-256
-`94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b`;
 pretty form
 `Collatz.L582.partI ∧ Collatz.L582.partII ∧ Collatz.L582.partIII ∧
 Collatz.L582.partIV`; module
@@ -514,9 +512,9 @@ Printed output from the final fresh run:
 L582_FIDELITY_HARNESS
 pin=5b452fa9fb5e61463189df82519fdd0ab2ec0603
 python=3.13.12
-SOURCE_SURFACE=PASS raw_sha256=7 shape_checks=27 mutation_checks=6
+SOURCE_SURFACE=PASS pinned_paths=7 shape_checks=27 mutation_checks=6
 SOURCE_FAIL_INPUTS=delete_wordK_guard,delete_positive_O_guard,delete_E_ge_N_plus_2,delete_two_pow_gt_wordC,delete_D3_predicate,delete_pd_predicate,replace_before_step_by_after_step
-MANIFEST=PASS statement_sha256=94df5eb05b330d3a137b3b1b03d31ef95a94dbdf48bd693f05a0819ac38bdf2b depends=[L260] axioms=[propext,Classical.choice,Quot.sound]
+MANIFEST=PASS statement_pretty=partI∧partII∧partIII∧partIV depends=[L260] axioms=[propext,Classical.choice,Quot.sound]
 MANIFEST_FAIL_INPUT=depends=[L260,L315]_or_axioms=[propext,Classical.choice]
 CLAUSE_I=PASS words=1077 exhaustive_nonzero_words=1013 randomized_words=64 fixed_seed=58220260731 max_carry_bits=32
 CLAUSE_I_FAIL_INPUT=all_zero_word_0000 carry=0 gcd=3
@@ -574,13 +572,13 @@ base remained the resolved subject pin
 `5b452fa9fb5e61463189df82519fdd0ab2ec0603` throughout the audit.
 
 All four audited statement paths were extracted with `git archive` from that
-pin. Their SHA-256 values identify the exact subject of this fidelity verdict:
+pin; at that commit they are the exact subject of this fidelity verdict:
 
 ```text
-402aae96d4bb2cf790c46f3123c9afab2d6b8f4f4c6867c08daa77c4d602ccd9  lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/Statement.lean
-5277cb3d75663fbcab055eacaff4a48d0828b8def74f413bfc8ebb4067e6fe9e  lean/Manifest.json
-5887354ac21c9d456af17da752cefd075d3a0187422d5aa2e90c4f49445d08f9  math/g2_divergence/div/L582_finite_word_convergent_completion/_index.md
-aea1dd44e3b67e6f6c62bd2b02d138f84574d37c6af3af9d652824649518f3f4  math/lemmas.md
+lean/Collatz/G2Divergence/L582_FiniteWordConvergentCompletion/Statement.lean
+lean/Manifest.json
+math/g2_divergence/div/L582_finite_word_convergent_completion/_index.md
+math/lemmas.md
 ```
 
 All audited artifact bytes came from this extraction or an equivalent

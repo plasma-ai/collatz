@@ -23,9 +23,7 @@ number; the descriptive filename records this unnumbered definition.
 
 The [source digest](_index.md) records the inherited 1996 journal citation
 and the held version's identity. Its inherited 18-page count was not
-independently checked by the scoped review below. The held file is 162368
-bytes, with SHA-256
-`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.
+independently checked by the scoped review below.
 The inspected pages carry the numbers 1 and 2; a correspondence to the
 journal's pages 495–509 has not been established.
 

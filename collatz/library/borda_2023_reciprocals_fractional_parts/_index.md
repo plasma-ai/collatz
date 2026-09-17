@@ -44,12 +44,12 @@ Arithmetica **212** (2024), 373–389, DOI
 [10.4064/aa230512-1-1](https://doi.org/10.4064/aa230512-1-1), which Crossref
 confirms (title, journal, volume, pages, year); the journal version was not
 inspected, and page numbers below refer to the arXiv PDF. Inspected copy:
-`https://arxiv.org/pdf/2305.07394v1`, held here as
-[borda_2023_reciprocals_fractional_parts.pdf](borda_2023_reciprocals_fractional_parts.pdf)
-(193,288 bytes, SHA-256
-`b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`, stamp
-"arXiv:2305.07394v1 [math.NT] 12 May 2023"). The copy carries no printed usage
-notice. The consuming route pins the same SHA-256.
+`https://arxiv.org/pdf/2305.07394v1`. Held as
+[borda_2023_reciprocals_fractional_parts.pdf](borda_2023_reciprocals_fractional_parts.pdf):
+193,288 bytes, SHA-256
+`b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455`. Its
+stamp reads "arXiv:2305.07394v1 [math.NT] 12 May 2023". The copy carries no
+printed usage notice.
 
 ## Digest and reading status
 

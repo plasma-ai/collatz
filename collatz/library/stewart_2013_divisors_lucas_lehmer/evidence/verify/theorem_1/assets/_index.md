@@ -1,7 +1,7 @@
 ---
 name: library/stewart_2013_divisors_lucas_lehmer/evidence/verify/theorem_1/assets
 desc: |
-  Exact original return, separate whole-file supplements and portable custody metadata.
+  The Stewart examiner's report and source map, and the exact reviewed subject pages preserved as plain files.
 tags: []
 sources: []
 created: 2026-09-11T00:00:00Z
@@ -12,15 +12,13 @@ updated: 2026-09-11T00:00:00Z
 
 ***
 
-The [original return archive](original_return.tar.gz) preserves 32 original
-regular files and their modes. The [supplemental archive](supplemental_inputs.tar.gz)
-contains only the two whole Git inputs absent from that return. They remain
-separate custody groups.
+The [original report](REPORT.md.txt) and [source map](SOURCE_MAP.md.txt) are
+the examiner's documents; every comparison row, excerpt range, read-scope
+statement and finding is theirs.
 
-[RETENTION.json](RETENTION.json) records every member, directory mode, whole
-Git identity, allowed slice and original operating-control route. The
-[original report](REPORT.md.gz) and [source map](SOURCE_MAP.md.gz) are lossless
-convenience copies whose uncompressed bytes match their original archive
-members. [The portable custody routine](repack_archives.py) checks these
-identities or recovers the groups into a new directory. It does not execute
-archived helpers, render primary pages or verify mathematical assertions.
+`subject/` preserves, as plain files at their repository-relative paths with
+`.txt` appended to the Markdown filenames, the exact pages the examiner read at
+commit `32f81992f067a88df97639cb5ac5908582b82986`, which is not in this
+repository's history: the source digest and `theorem_1.md` in full, and the
+consumer's read envelope, lines 455–470, as `_index.md.lines-455-470`. The
+primary is the held PDF on the [source digest](../../../../_index.md).

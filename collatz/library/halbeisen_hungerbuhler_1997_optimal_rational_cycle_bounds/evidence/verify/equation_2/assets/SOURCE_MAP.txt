@@ -6,7 +6,7 @@ All references below concern these exact bytes. `REPORT.md` records a limited PA
 
 ## Manifest and input extraction
 
-Exact `INPUT_MANIFEST.json`: 14191 bytes; SHA-256 `64c6b13f8aec53b6e1b45c64c17314aa366d9819299ab4a51ab8ea50afc3e7dc`. Its original commissioned location is `inputs/B045_HALBEISEN_R2/INPUT_MANIFEST.json` relative to the supplied run directory; the delivery retains its unchanged bytes.
+Exact `INPUT_MANIFEST.json`: 14191 bytes. Its original commissioned location is the input directory of the supplied run; the delivery retains its unchanged bytes.
 
 Every whole-file identity below was checked for pinned revision, Git mode, Git blob SHA-1, byte count and SHA-256 before reading. The files were obtained by `git archive` of only the eleven named paths. For files with `allowed_excerpts`, complete bytes were processed in memory, split using `splitlines(keepends=True)`, then selected with `b"".join(lines[first_line-1:last_line])`. Only separately labeled excerpts were retained. No omitted consumer/index content was displayed.
 
@@ -16,7 +16,7 @@ Every whole-file identity below was checked for pinned revision, Git mode, Git b
 
 - Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
 - Git blob SHA-1: `d1e8a1517f6946694f4079cf1f3af19649eeabc4`.
-- Whole bytes: 5465; actual verified SHA-256: `826ae594454b4cc346fab1cf28d48235396b3aee676f33cf9d3ac99ec556e5df`.
+- Whole bytes: 5465.
 - Retained byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`.
 - Actual access: All lines 1–100 displayed and read. The finite packet, title/authorship/local locators, translation labels and coverage wording were assessed. Lines 78–100 were assessed only for their explicit catalog boundary; the named results/uses and cycle synopsis were not judged. Bibliographic/extent limits remain below.
 
@@ -24,7 +24,7 @@ Every whole-file identity below was checked for pinned revision, Git mode, Git b
 
 - Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
 - Git blob SHA-1: `aa2c64dfaadf1a4437a7e6617c0b02e6ef307308`.
-- Whole bytes: 7188; actual verified SHA-256: `d543d9bd116dcf9462e47b747fa6748aafb2a8db0638d5bc606105705aaba79b`.
+- Whole bytes: 7188.
 - Retained byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`.
 - Actual access: All lines 1–165 displayed and read. Finite definitions/notation, map and index translations, locators, and qualification boundaries assessed. Bibliographic/extent questions remain limited as below; excluded-result references were not followed.
 
@@ -32,7 +32,7 @@ Every whole-file identity below was checked for pinned revision, Git mode, Git b
 
 - Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
 - Git blob SHA-1: `821a75bdc9d252b1fc865296c30504cf5f508158`.
-- Whole bytes: 216615; actual verified SHA-256: `73b79d1fb89c6a766807dbefca40964757d8f06e0e068831fb6499eceb67e553`.
+- Whole bytes: 216615.
 - Retained byte-exact path: `keeper_inputs/frozen/collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`.
 - Actual access: Whole bytes identity-checked and used as renderer input. Exactly pages 1–3 rendered and viewed; all three visible author-copy labels independently confirmed. No other page rendered/read and no text extraction, OCR, or full-document metadata inspection.
 
@@ -40,79 +40,26 @@ Every whole-file identity below was checked for pinned revision, Git mode, Git b
 
 - Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
 - Git blob SHA-1: `900a45856fffd837552ac3c7d126b9845522b1b7`.
-- Whole bytes: 13838; actual verified SHA-256: `11d580c15a3868c349290d58e406c37d0b438a19f7e90f0b6a68ea451360b523`.
-- **Inclusive lines 1–21**: 1206 bytes; actual extracted SHA-256 `2d9f7fb304e5eeb0723eac95d7a35473dcaf0b65525052a44ae0bd4753f4bff4`.
+- Whole bytes: 13838.
+- **Inclusive lines 1–21**: 1206 bytes.
   Retained byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-1-21.txt`.
-- **Inclusive lines 69–79**: 310 bytes; actual extracted SHA-256 `0e391a86ef14345164f671db932fd082e21d2cd52710c6d36985ee7e155ff753`.
+- **Inclusive lines 69–79**: 310 bytes.
   Retained byte-exact path: `keeper_inputs/excerpts/collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py.lines-69-79.txt`.
 - Actual semantic access: both permitted ranges in full, with their labels preserved. Finite source-facing clauses were assessed; program/real-conjugacy/infinite-word framing remained context. No omitted line, F import/definition, fixture, or linked route was read. No execution or import occurred.
 
-### `README.md`
+### Operating inputs
 
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `b51acda76e911f8f6883c642c25b87035d8b17ff`.
-- Whole bytes: 5631; actual verified SHA-256: `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493`.
-- Retained byte-exact path: `keeper_inputs/frozen/README.md`.
-- Actual access: Full frozen file read as operating guidance; no linked target followed and no mathematical-subject verdict inferred from its examples.
-
-### `wiki/anatomy.md`
-
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `5da85106aeaf5f07b376d7d226385fb5b82ff3d7`.
-- Whole bytes: 21493; actual verified SHA-256: `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1`.
-- Retained byte-exact path: `keeper_inputs/frozen/wiki/anatomy.md`.
-- Actual access: Full frozen file read as operating guidance; no linked target followed and no mathematical-subject verdict inferred from its examples.
-
-### `wiki/verification.md`
-
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `a9968cd02e2bb63496a7098d83ec50e034640e2b`.
-- Whole bytes: 24138; actual verified SHA-256: `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e`.
-- Retained byte-exact path: `keeper_inputs/frozen/wiki/verification.md`.
-- Actual access: Full frozen file read as operating guidance; no linked target followed and no mathematical-subject verdict inferred from its examples.
-
-### `campaign/AGENTS.md`
-
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `2f385d9aa115192888a21de35592806cdae04fb3`.
-- Whole bytes: 4498; actual verified SHA-256: `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b`.
-- Retained byte-exact path: `keeper_inputs/frozen/campaign/AGENTS.md`.
-- Actual access: Full frozen file read as operating guidance; no linked target followed and no mathematical-subject verdict inferred from its examples.
-
-### `campaign/guides/verification.md`
-
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `c45aa5da368cc4cee09d0c621d4e137019845c43`.
-- Whole bytes: 15686; actual verified SHA-256: `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595`.
-- Retained byte-exact path: `keeper_inputs/frozen/campaign/guides/verification.md`.
-- Actual access: Full frozen file read as operating guidance; no linked target followed and no mathematical-subject verdict inferred from its examples.
-
-### `AGENTS.md`
-
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `74e7998b69b0af0652c56eb6b51d13e91bc25289`.
-- Whole bytes: 6118; actual verified SHA-256: `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970`.
-- Retained byte-exact path: `keeper_inputs/frozen/AGENTS.md`.
-- Actual access: Root guidance was supplied by the harness and read there. The exact Git file was mechanically extracted and identity-checked; it was not separately displayed from disk.
-
-### `collatz/library/_index.md`
-
-- Revision: `6ccffb3482075ce488dab948864c57a68239832c`; mode: `100644`.
-- Git blob SHA-1: `6a16f44605aa16d61d7701e8f8ce6a3a60fd0b65`.
-- Whole bytes: 72478; actual verified SHA-256: `869747a403b86ed1642ab5c633217829c184909a4eadc16cb42b6eee5ccfb34d`.
-- **Inclusive lines 973–1016**: 2602 bytes; actual extracted SHA-256 `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a`.
-  Retained byte-exact path: `keeper_inputs/excerpts/collatz/library/_index.md.lines-973-1016.txt`.
-- Actual semantic access: only lines 973–1016, read as holding/extraction operating policy. No frontmatter, generated navigation, or bibliography tail was read. The selection uses the commissioned boundary after the line-972 separator; the separator itself was not separately displayed. No policy link was followed.
+The frozen operating pages README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md (revision `6ccffb3482075ce488dab948864c57a68239832c`, mode `100644`) were read in full as operating guidance; no linked target was followed and no mathematical-subject verdict was inferred from their examples. Root guidance (AGENTS.md) was supplied by the harness and read there; the exact Git file was mechanically extracted and identity-checked, not separately displayed from disk. Of `collatz/library/_index.md` only inclusive lines 973–1016 (2602 bytes) were read, as holding/extraction operating policy: no frontmatter, generated navigation, or bibliography tail was read; the selection uses the commissioned boundary after the line-972 separator, which itself was not separately displayed, and no policy link was followed. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 ## Reviewer images and assessed primary locations
 
 Own renderings were generated directly from the verified frozen PDF with `pdftoppm` version **26.07.0**, PNG, **180 dpi**, and literal page limits **`-f 1 -l 3`**. All three files were displayed at original resolution and semantically read. No page image was inherited from an author or another reviewer. `RENDERING.json` retains the portable rendering identity record.
 
-| Image | Dimensions | Bytes | SHA-256 |
-| --- | --- | ---: | --- |
-| `images/page-01.png` | 1530 × 1980 | 143971 | `99ffc1f9a196933e91c4308afbd2c5f89a74dc930394b156c85b6da6b7113841` |
-| `images/page-02.png` | 1530 × 1980 | 156391 | `576c3a57eacc3ab1fe6ac0a68154f2bf5718a2be4134dc8b25fae381edbf810f` |
-| `images/page-03.png` | 1530 × 1980 | 134875 | `d036274cea72dfe93ca768e9bcf5b8b3ec9ecce679338a08be41c085b8151e0c` |
+| Image | Dimensions | Bytes |
+| --- | --- | ---: |
+| `images/page-01.png` | 1530 × 1980 | 143971 |
+| `images/page-02.png` | 1530 × 1980 | 156391 |
+| `images/page-03.png` | 1530 × 1980 | 134875 |
 
 | Confirmed author-copy / PDF page | Exact primary location | Assessed subject clauses | Comparison limit |
 | --- | --- | --- | --- |
@@ -145,20 +92,7 @@ Context reading did not supply proof-derived warrant. The finite-definition comp
 
 ## Deployed operating inputs and other permitted reads
 
-`OPERATING_INPUTS.json` was read from its commissioned input location. Observed SHA-256: `977bb9bc693e2b8774b38ba7e089459f95e54b9a1738f0b4a037dfd352182899`. No separate expected checksum for this manifest was prescribed; its enumerated accepted deployment identities were verified before reading. The following paths are relative to this review node directory. All ten documents were semantically read as operating context.
-
-| Deployed path | Bytes | Verified SHA-256 |
-| --- | ---: | --- |
-| `NODE.md` | 21465 | `f54e791221fe48ca96b0e9d8dcbd188442b0b1d24ae410c4ac0a86b57e953b0c` |
-| `config.json` | 791 | `1d29e03a349fe42455b830f0939120e042ceeaf1f831773e8bd3a2eb8ab6a917` |
-| `_template.toml` | 14647 | `a302dc5535efaf125b1380370492fb27df0eab71ff281bc3f091e3ae2f4b0121` |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+`OPERATING_INPUTS.json` was read from its commissioned input location. No separate expected checksum for this manifest was prescribed; its enumerated accepted deployment identities were verified before reading. The ten deployed documents it names (node charter, configuration, template record, three step files and four skill files) are relative to this review node directory; all ten were semantically read as operating context. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 The charter pin, template source/pin, config values, and all three step settings were checked. A single truncated charter-tail display was redisplayed and read before native commands. The unlisted deployed files and manifest aggregate count/checksum were not independently inspected or recomputed. `.codex/config.toml`, credentials, and other worktrees were not read.
 

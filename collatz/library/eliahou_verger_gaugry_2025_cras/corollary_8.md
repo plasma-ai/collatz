@@ -37,15 +37,13 @@ odd. Then ⟨T(n)⟩ = ⟨n⟩1.
 
 **Read status: claims checked; proof read, not verified.** Proposition
 7 and Corollary 8 were read on the page images of printed page 332 of
-the version of record (SHA-256 `c60e9aac…`) and of arXiv page 5
-(SHA-256 `578449b0…`); the corollary's proof and Remark 9, on printed
-page 333, were read on the arXiv page-5 image and in the version of
+the version of record and of arXiv page 5; the corollary's proof and Remark 9,
+on printed page 333, were read on the arXiv page-5 image and in the version of
 record's text layer. Proposition 7's proof applies
-[[library/eliahou_verger_gaugry_2025_cras/proposition_2|Proposition 2]]
-to ⟨n⟩1, ⟨n⟩0 and ⟨n⟩2; the corollary is "Immediate from the above
-Proposition". Remark 9 (page 333) reads the corollary as the base-3/2
-counterpart of halving in base 2: for odd n the map n ↦ (3n + 1)/2 "just
-add[s] 1 as rightmost digit".
+[[library/eliahou_verger_gaugry_2025_cras/proposition_2|Proposition 2]] to ⟨n⟩1,
+⟨n⟩0 and ⟨n⟩2; the corollary is "Immediate from the above Proposition". Remark 9
+(page 333) reads the corollary as the base-3/2 counterpart of halving in base 2:
+for odd n the map n ↦ (3n + 1)/2 "just add[s] 1 as rightmost digit".
 
 Use. The route
 [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]

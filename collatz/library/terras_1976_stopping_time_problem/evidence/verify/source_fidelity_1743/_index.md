@@ -16,7 +16,18 @@ updated: 2026-09-11T01:51:40Z
 
 ***
 
-The [verbatim review](assets/REPORT.md.original.txt), [verbatim image map](assets/SOURCE_MAP.md.original.txt), and [retention mapping](assets/RETENTION.json) preserve the exact reviewed inputs and delivery. This filed copy changes only wiki metadata, heading levels, and retained-input paths; archived Markdown input filenames have `.txt` appended without changing their bytes. The verdict covers the frozen subjects; source-page links and reading-status metadata added at filing are recorded separately from those subject bytes.
+The [original review](assets/REPORT.md.original.txt) and
+[original image map](assets/SOURCE_MAP.md.original.txt) are the review and
+image map as the reviewer wrote them, findings theirs; the exact reviewed
+inputs are preserved as plain files under `assets/input/`. This filed copy
+changes only wiki metadata, heading levels and retained-input paths, and
+writes its subject section in its own sentences: it states that the base
+revision is in this repository's history, lists the subject files rather than
+tabulating them, and describes the retained copies and the
+operating-instruction entries. Archived Markdown input filenames have `.txt`
+appended without changing their bytes. The verdict covers the frozen subjects;
+source-page links and reading-status metadata added at filing are recorded
+separately from those subject bytes.
 
 ## Terras source-statement fidelity review
 
@@ -34,33 +45,36 @@ conclusion applies only to the exact subject bytes below.
 
 The primary source is Riho Terras, *A stopping time problem on the positive
 integers*, *Acta Arithmetica* 30 (1976), 241-252. Its canonical retained home is
-[the primary PDF](../../../terras_1976_stopping_time_problem.pdf). Its SHA-256 is
-`2b9c296a05541c5b52f63482a09982519546eba36f581bddd853af6ca014bf89`.
+[the primary PDF](../../../terras_1976_stopping_time_problem.pdf).
 
-The preserved subject is defined by `assets/INPUT_MANIFEST.json`, SHA-256
-`a98b04b88a58424dd211901729351ea652748c30b751a5955b55ab3575b0497b`.
+The preserved subject is defined by `assets/INPUT_MANIFEST.json`.
 Its recorded base revision is
-`b761fd5d05184013f7851678bd04dda498db498c`; the snapshot hashes, rather than an
-assumption that the extracts already existed at that revision, identify this
-review's subject. All paths in the following table are below
+`b761fd5d05184013f7851678bd04dda498db498c`, which is in this repository's
+history; the snapshots themselves, rather than an assumption that the extracts
+already existed at that revision, identify this review's subject. All paths in
+the following list are below
 `collatz/library/terras_1976_stopping_time_problem/`.
 
-| Frozen subject | SHA-256 |
-| --- | --- |
-| `_index.md` | `35a76b73b28ec4ba34b50ca108ba5289d37c091625af51cc7821589417e1ef3a` |
-| `theorem_1_2.md` | `37d6c85e68ca8c2eb2e93178b73a31f26e18e9288e68760376fa72fde8f2cbdd` |
-| `theorems_1_11_and_1_17.md` | `a4162c320e61cffc24c4bb7e939d8ff581e7a09b7e9bac337529ec296b0c5d81` |
+- `_index.md`
+- `theorem_1_2.md`
+- `theorems_1_11_and_1_17.md`
 
 The exact snapshots are retained under `assets/input/subject/`, with `.txt`
-appended to original Markdown filenames. `assets/RETENTION.json` maps every
-original manifest path to its byte-identical retained copy. This review's
-durable home is:
+appended to original Markdown filenames and byte for byte as reviewed,
+including the source card's own SHA-256 provenance line for the held PDF; each
+subject and consumer row's `snapshot_path` names its retained copy before that
+appended `.txt`, and the `source` row's staging path holds no retained copy.
+This review's durable home is:
 `collatz/library/terras_1976_stopping_time_problem/evidence/verify/source_fidelity_1743/`.
-The manifest also identifies the frozen supporting consumer indices and
-operating instructions by path, size, and hash. For source reconstruction, use
-the primary PDF at its canonical home and check the source hash above; a second
-copy at the manifest's original staging path is unnecessary. Consumer comparisons
-refer to the retained `assets/input/consumers/` snapshots, not later live versions.
+The manifest also identifies the frozen supporting consumer indices by path.
+The manifest lists the mathematical inputs only; the operating-instruction
+entries the reviewer read (root guidance, README, corpus anatomy and
+verification rules, and campaign guidance) are named in prose as isolation
+facts and omitted from the manifest because they are not mathematical inputs.
+For source reconstruction, use the primary PDF at its canonical home; a second
+copy at the manifest's original staging path is unnecessary. Consumer
+comparisons refer to the retained `assets/input/consumers/` snapshots, not
+later live versions.
 
 ### Exact scope and assumptions
 

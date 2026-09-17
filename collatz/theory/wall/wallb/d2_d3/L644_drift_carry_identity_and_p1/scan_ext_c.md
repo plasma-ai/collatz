@@ -6,8 +6,6 @@ desc: |
   census, in-window zeros). Verbatim C source in the fenced block
   below — a wiki page-name rule bars raw .c files, so the source
   ships fenced; extract to scan_ext.c and compile with cc -O3.
-  sha256 of the extracted file must equal
-  d2cdc7d8d4078bb06fb33cff88fc579c0a9ab08231a9f3d0c705e63e69c7cf3d.
 created: 2026-07-30T11:30:29Z
 updated: 2026-07-30T11:30:29Z
 ---
@@ -16,14 +14,11 @@ updated: 2026-07-30T11:30:29Z
 
 [[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|..]]
 
-Extract the fenced block below to `scan_ext.c` (strip nothing), verify
-`shasum -a 256` = `d2cdc7d8d4078bb06fb33cff88fc579c0a9ab08231a9f3d0c705e63e69c7cf3d`,
+Extract the fenced block below to `scan_ext.c` (strip nothing),
 compile `cc -O3 -o scan_ext scan_ext.c`, and run as
 `./scan_ext <bits> <sign> <offset-cap>` (e.g. `./scan_ext 30 1 12`
-for the plus domain, `./scan_ext 28 -1 12` for the twin). The fence is byte-pinned
-to the exact source that produced the claim's finite-domain record
-— its internal comment header carries the originating campaign
-marker, preserved verbatim so the hash certifies identity; like
+for the plus domain, `./scan_ext 28 -1 12` for the twin). The fence is the
+exact source that produced the claim's finite-domain record; like
 every committed output, the record itself carries zero evidentiary
 weight: verify by re-running.
 

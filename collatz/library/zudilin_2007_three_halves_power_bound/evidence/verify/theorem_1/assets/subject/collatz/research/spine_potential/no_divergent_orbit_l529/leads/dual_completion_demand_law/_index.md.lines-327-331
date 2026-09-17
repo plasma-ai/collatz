@@ -1,0 +1,5 @@
+- **No generic-frontier claim.** Restricted to generic schedules the schema is
+  empty, so it implies no distance-to-integer bound and improves no published
+  row (Mahler's Z-number count; Flatto–Lagarias–Pollington's 1/3 corridor;
+  the Habsieger/[[library/zudilin_2007_three_halves_power_bound/theorem_1|Zudilin 2007]] `‖(3/2)^k‖` floors). The Zudilin link identifies the historical source
+  statement, author-checked only; independent source fidelity is pending.

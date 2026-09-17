@@ -15,7 +15,6 @@ The planted --control cap changes 767/500 to 766/500 and must exit 1.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from fractions import Fraction
 from pathlib import Path
@@ -81,9 +80,6 @@ sources = {
     "l118": repo / "collatz/theory/g0_cycles/L118_joint_local_blindness/_index.md",
 }
 source_text = {key: path.read_text() for key, path in sources.items()}
-digests = {
-    key: hashlib.sha256(path.read_bytes()).hexdigest() for key, path in sources.items()
-}
 check(
     "MCLD pins the conductor run coordinate s",
     "x_ν + 1 = 2^{s_ν} u_ν" in source_text["mcld"],
@@ -223,7 +219,6 @@ check("corner source records theta in (1,1001/1000)",
 result = {
     "verdict": "PASS" if not failures else "FAIL",
     "control": args.control,
-    "sources_sha256": digests,
     "macro": {
         "E": [[s, d] for s, d in E],
         "R": [[s, d] for s, d in R],

@@ -1,0 +1,84 @@
+---
+name: library/chamberland_1996_continuous_extension_real_line
+desc: |
+  Chamberland (1996): the entire extension f_C(x) = x + 1/4 - ((2x+1)/4)
+  cos(pi x) of the shortcut map -- the primary source of the smooth-flow
+  family's central object.
+tags: []
+sources: []
+created: 2026-07-23T19:53:05Z
+updated: 2026-09-11T05:18:15Z
+---
+
+# library/chamberland_1996_continuous_extension_real_line
+
+[[library/_index|..]]
+
+[[library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]]: ...
+
+[[library/chamberland_1996_continuous_extension_real_line/extension_definition|extension_definition]]: Chamberland's unnumbered extension definition, with the abstract's integer
+domain, the introduction's positive-integer agreement clause, and the
+attribution boundary for L171.
+
+***
+
+## Source
+
+[[library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]] is the canonical source.
+
+The held file has 18 PDF pages and is 162368 bytes, with SHA-256
+`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.
+Its first page identifies Marc Chamberland and the title below. The definition
+is an unnumbered display in Section 1 on printed page 2, PDF page 2
+(zero-based index 1). The abstract and initial map convention are on printed
+page 1, PDF page 1 (index 0). These held-copy page numbers are distinct from
+the journal pagination in the bibliographic citation; their correspondence
+has not been established. The author-hosted provenance and journal citation
+below are inherited catalog information, not publication details confirmed by
+the two inspected page images.
+
+## Digest and reading status
+
+Marc Chamberland, *A continuous extension of the 3x+1 problem to the
+real line*, Dynam. Contin. Discrete Impuls. Systems 2 (1996) 495-509
+(author-hosted PDF from the Grinnell 3x+1 page; 18 pp.; the embedded
+text layer is pre-Unicode-garbled -- read the print, not the
+extraction). Introduces the entire extension
+f_C(x) = x + 1/4 - ((2x+1)/4) cos(pi x) interpolating the shortcut
+map T and establishes its first real-line dynamics, including the
+two attracting cycles on the positive axis (the integer {1, 2} cycle
+and its non-integer companion near {1.1925, 2.1386}). The published
+primary source of the extension the smooth-flow family consumes by
+name:
+[[theory/wall/smooth_flow/L171_connection_cocycle_nonconstant/_index|L171
+states f_C's formula self-containedly, machine-verifies
+f_C(n) = T(n), and certifies its connection cocycle non-constant]];
+[[theory/wall/smooth_flow/L177_flow_embedding_criterion/_index|L177
+converts that into the non-existence of any interpolating semiflow
+for f_C]];
+[[theory/wall/smooth_flow/L178_stage2_annihilation_test/_index|L178 shows
+the modulus is annihilable by slope-faithful deformation]].
+Attribution-grade provenance, not a proof dependency: every f_C fact
+those pages use is re-derived and machine-checked in-tree.
+
+Read status: claims checked — limited to the extension definition and its
+map/domain conventions on the images of printed/PDF pages 1–2. Section 1
+calls its function f entire; the second line of its unnumbered defining
+display agrees literally with the f_C formula quoted above, apart from the
+function name. No proof is verified. The dynamics summary above is inherited
+background outside this reading coverage; no attracting-cycle theorem or
+other dynamics result has been extracted or checked.
+
+The [[library/chamberland_1996_continuous_extension_real_line/extension_definition|canonical
+unnumbered extension definition]] records both printed forms, the precise
+source domains, and the attribution boundary for L171.
+
+The domain wording must be kept explicit. The abstract writes T from the
+integers to the integers and describes f as interpolating T on the real line.
+Section 1 instead introduces T on the positive integers and, on printed
+page 2, explicitly states f(x) = T(x) for positive integers x. It names the
+non-negative study domain as R+ = [0, infinity). Thus negative integers are
+included in the abstract's stated map domain, while the introduction's
+explicit agreement clause is restricted to positive integers. L171's
+every-integer agreement remains its own in-tree derivation; this source
+reading does not verify that derivation or extend the introduction's clause.

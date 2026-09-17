@@ -1,16 +1,12 @@
 {
   "kind": "L3_promotion_portable_filing_transformations",
   "decision_source": {
-    "original_name": "FABLE_L3_NON_AUTHOR_PROMOTION_DISPOSITION_W52_266.json",
-    "bytes": 28376,
-    "sha256": "af864af4b666be90b8a7527f3c9637eb7e0a3876cc5b01891b53b6d8148f13eb"
+    "issued": "The non-author promotion disposition for L3 at revision dcf6bc8f01071fde76845f9088e3c036245c3a62, issued on 2026-09-14 outside the repository and filed here as DECISION.json at commit c3037e69cf838bfd24ae5097bc8f5d791cdea153."
   },
   "portable_decision": {
-    "file": "DECISION.json",
-    "bytes": 28083,
-    "sha256": "7bde8183fb9ecb0f9c8169ad66056c48c21cf3c6fc8e246a6a18be6de7d0535b"
+    "file": "DECISION.json"
   },
-  "unchanged_sections": [
+  "filing_edition_unchanged_sections": [
     "decision",
     "tier_law_applied",
     "prong_2_whole_statement_fidelity_audit",
@@ -22,18 +18,18 @@
     "root_filing",
     "not_asserted"
   ],
-  "preservation_meaning": "All JSON values, strings, numeric types and ordering within arrays in these sections are unchanged. All other values are also unchanged except the explicitly listed routing/location projections and added _portable_filing metadata. JSON serialization is a filing edition, not a new decision.",
+  "preservation_meaning": "In the filing edition, all JSON values, strings, numeric types and ordering within arrays in these sections are unchanged. All other values are also unchanged except the explicitly listed routing/location projections and added _portable_filing metadata; the filing-edition list omits its operations on members the revision-citation edition later removed. JSON serialization is a filing edition, not a new decision. The later revision-citation edition below edits several of these sections; each edit is listed.",
   "decision_transformations": [
     {
       "json_pointer": "/issuer",
       "operation": "replace",
-      "retained_value": "Fable (Claude Fable 5.1 session; captain seat of the Collatz pre-run)",
-      "reason": "Remove the Radio participant routing identifier; issuer model/session and role retained."
+      "retained_value_description": "The issuer's model, session and seat name without the routing identifier; the revision-citation edition below replaces this value by a role description, so the filing-edition text is not re-quoted here.",
+      "reason": "Remove the routing identifier; issuer model/session and seat name retained in the filing edition."
     },
     {
       "json_pointer": "/requested_by",
       "operation": "remove",
-      "reason": "Remove the routing request: Radio sequence and thread locator. The root and issuer role declarations remain exact in independence_and_role_disclosure."
+      "reason": "Remove the routing request (message sequence and thread locator). The root and issuer role declarations remain exact in independence_and_role_disclosure."
     },
     {
       "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/cwd",
@@ -42,146 +38,347 @@
       "reason": "Replace the machine-local checkout location by its repository-root role."
     },
     {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/execution_receipt/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/execution_receipt/source_identity_label",
-      "operation": "add",
-      "retained_value": "EXECUTION_RECEIPT.json",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/gate_result/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/gate_result/source_identity_label",
-      "operation": "add",
-      "retained_value": "GATE_RESULT.json",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/input_pins/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/input_pins/source_identity_label",
-      "operation": "add",
-      "retained_value": "INPUT_PINS.json",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/packet_manifest/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/packet_manifest/source_identity_label",
-      "operation": "add",
-      "retained_value": "MANIFEST.json",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/portable_summary/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/portable_summary/source_identity_label",
-      "operation": "add",
-      "retained_value": "PORTABLE_CHECK_SUMMARY.md",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/report/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/report/source_identity_label",
-      "operation": "add",
-      "retained_value": "REPORT.md",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/root_intake/path",
-      "operation": "remove",
-      "reason": "Remove the private custody location; retain the original artifact name, bytes and SHA-256 as identity metadata, not a live dependency."
-    },
-    {
-      "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records/root_intake/source_identity_label",
-      "operation": "add",
-      "retained_value": "ROOT_L3_CLEAN_GATE_INTAKE_W52_264.json",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
       "json_pointer": "/fable_execution_of_retained_evidence/cwd",
       "operation": "replace",
       "retained_value": "repository_root (canonical checkout at HEAD dcf6bc8f, tracked status clean before and after)",
       "reason": "Replace only the machine-local checkout prefix; preserve the exact parenthetical revision and tracked-state qualification."
     },
     {
-      "json_pointer": "/fable_execution_of_retained_evidence/output_log/path",
-      "operation": "remove",
-      "reason": "Remove the private raw-log location; preserve the original artifact name, byte count and digest. Its body is not a corpus dependency and was not opened."
-    },
-    {
-      "json_pointer": "/fable_execution_of_retained_evidence/output_log/source_identity_label",
-      "operation": "add",
-      "retained_value": "main_py_dcf6bc8f_rerun.log",
-      "reason": "Add the original artifact name at the sibling source_identity_label member; it is identity metadata, not a private file locator."
-    },
-    {
       "json_pointer": "/_portable_filing",
       "operation": "add",
-      "retained_value": {
-        "original_name": "FABLE_L3_NON_AUTHOR_PROMOTION_DISPOSITION_W52_266.json",
-        "original_identity": {
-          "bytes": 28376,
-          "sha256": "af864af4b666be90b8a7527f3c9637eb7e0a3876cc5b01891b53b6d8148f13eb"
-        },
-        "transformation_record": "PROJECTION.json",
-        "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten.",
-        "source_identity_labels": "Original artifact names and hashes identify supplied records; they are not file locators or additional private dependencies.",
-        "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
-      },
-      "reason": "Add exactly the disclosed integrator filing metadata; this final operation is part of the complete replay sequence."
+      "retained_value_description": "The filing metadata object of the filing edition: the issued file's original name and its byte-count and digest identity, the transformation record name PROJECTION.json, an edition sentence, a note on source identity labels, and the historical-tense note. The revision-citation edition below replaces this object, so its filing-edition value is not re-quoted here.",
+      "reason": "Add the disclosed integrator filing metadata; this final operation completes the filing edition."
     }
   ],
   "added_integrator_metadata": "/_portable_filing",
+  "revision_citation_edition": {
+    "convention": "Retained records cite the reviewed revision and repository-relative paths; they do not pin repository files by digest, and they describe seats by role. The decision's revisions, tier facts, verdicts, coverage, eligibility, limits and independence facts are unchanged.",
+    "applies_after": "decision_transformations",
+    "transformations": [
+      {
+        "json_pointer": "/kind",
+        "operation": "replace",
+        "retained_value": "L3_non_author_promotion_disposition",
+        "reason": "Name the record by its role; the issuing cycle identifier is not part of the decision."
+      },
+      {
+        "json_pointer": "/issuer",
+        "operation": "replace",
+        "retained_value": "Non-author promotion decider: a Claude Fable 5.1 session (Fable), distinct from the author, examiner, grader and integrator; lifecycle operator of the examiner, grader and clean-gate work",
+        "reason": "Reduce the seat narrative to a role description; the issuer's model and distinctness from author, examiner, grader and integrator are kept."
+      },
+      {
+        "json_pointer": "/tier_law_applied/source",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "wiki/anatomy.md",
+          "git_blob": "5da85106aeaf5f07b376d7d226385fb5b82ff3d7"
+        },
+        "reason": "Cite the file by repository path and Git blob id at the decision's exact revision; digest and byte-count members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/tier_law_applied/verification_contract",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "wiki/verification.md",
+          "git_blob": "a9968cd02e2bb63496a7098d83ec50e034640e2b"
+        },
+        "reason": "Cite the file by repository path and Git blob id at the decision's exact revision; digest and byte-count members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/tier_law_applied/lean_promotion_rule/source",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "lean/README.md",
+          "git_blob": "5841e77732797fd333278a30eac2004409d612ad"
+        },
+        "reason": "Cite the file by repository path and Git blob id at the decision's exact revision; digest and byte-count members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/manifest_row_at_revision/source",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "lean/Manifest.json",
+          "git_blob": "5104fdd62eaf0cf26d6a2ad88de10a093f7f7d4c"
+        },
+        "reason": "Cite the file by repository path and Git blob id at the decision's exact revision; digest and byte-count members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/manifest_row_at_revision/statement_sha256",
+        "operation": "remove",
+        "reason": "Generated manifest row digest; the row is read from lean/Manifest.json at the exact revision and retained in assets/grading_inputs/KERNEL_SURFACE.json."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/manifest_row_at_revision/statement_sha256Unfolded",
+        "operation": "remove",
+        "reason": "Generated manifest row digest; the row is read from lean/Manifest.json at the exact revision and retained in assets/grading_inputs/KERNEL_SURFACE.json."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/gate_script",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "lean/scripts/gate.sh",
+          "git_blob": "643e3fc83124d5a9497b9e0cb9e1bdaca235fdc1",
+          "working_tree_matches_committed": true,
+          "inspection": "policy, gate source or dependency metadata"
+        },
+        "reason": "Cite the file by repository path and Git blob id at the decision's exact revision; digest and byte-count members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/result/selftest_stamp/expected_digest",
+        "operation": "remove",
+        "reason": "The stamp value is generated content of lean/scripts/selftest.stamp at the exact revision; the gate's freshness result is retained as text."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/records",
+        "operation": "remove",
+        "reason": "Digest identities of the validator's gate packet, whose bodies are not in the repository; the gate facts are retained in CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md."
+      },
+      {
+        "json_pointer": "/prong_1_kernel_proof_and_axiom_audit/non_author_clean_gate/runner_role",
+        "operation": "replace",
+        "retained_value": "A validator declaring no L3 proof or Lean-source authorship (prior role: preparation and operator-source review), per its own gate report and the integrator's intake record of 2026-09-14. Fable did not run the gate; Fable verified the receipt, result, manifest and intake records and the audit and stamp lines in the retained stdout log.",
+        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
+        "operation": "replace",
+        "retained_value": "independent Codex examiner, fresh blind sealed session commissioned separately from the session that registered L3 and from that author's collaborators",
+        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/report_json_exact_graded",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/REPORT.json"
+        },
+        "reason": "Cite the file by repository path at the decision's exact revision; digest and byte-count identity members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/report_md_retained_portable_edition",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/REPORT.md"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/actual_reads_retained",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/ACTUAL_READS.json"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/retention",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/RETENTION.json"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/report_md_graded_sealed_original_sha256",
+        "operation": "remove",
+        "reason": "Digest of the sealed original report, which the repository does not hold; the edition note and examiner/RETENTION.json describe the retained edition's relation to it."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/edition_note",
+        "operation": "replace",
+        "retained_value": "The retained REPORT.md is a disclosed edition of the graded sealed original: an integrator relocated command/read-set paths, added an edition notice and later replaced its subject identity table by the list of retained subject files; RETENTION.json enumerates every change. REPORT.json and all ten keeper files are exact originals.",
+        "reason": "Describe the retained edition without a digest; RETENTION.json carries the edition list."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/grading_json",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/grader/GRADING.json"
+        },
+        "reason": "Cite the file by repository path at the decision's exact revision; digest and byte-count identity members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/grading_md",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/grader/GRADING.md"
+        },
+        "reason": "Cite the file by repository path at the decision's exact revision; digest and byte-count identity members removed under the repository's revision-citation convention."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/actual_reads",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/grader/ACTUAL_READS.json"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/retention",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/grader/RETENTION.json"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
+        "operation": "add",
+        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice and edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "reason": "Describe the retained edition without a digest; RETENTION.json carries the edition list."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examined_subject/note",
+        "operation": "replace",
+        "retained_value": "The examined subject commit lives in an isolated worktree and is not an object of the canonical repository; the retained keeper subject files under assets/examiner/keeper/subject/ (FORMAL_SURFACE.lean, PROSE_STATEMENT.yaml, SUBJECT_ORIGIN.json) carry its exact bytes, and BINDINGS.json binds the canonical declarations to revision a92459adfe86c2201a19b0412a57610affb600c9.",
+        "reason": "Identify the preserved subject snapshot by path and the binding by revision rather than by digest."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/bindings",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/BINDINGS.json"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/filing",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/FILING.json"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/evidence_entrypoint",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/main.py"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/evidence_index",
+        "operation": "replace",
+        "retained_value": {
+          "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/_index.md"
+        },
+        "reason": "The retained file is cited by repository path; later disclosed editions are recorded in its own transformation list, so no edition identity is pinned here."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/0/evidence",
+        "operation": "replace",
+        "retained_value": "Non-author clean gate ./lean/scripts/gate.sh --clean dcf6bc8f01071fde76845f9088e3c036245c3a62 exited 0; its receipt, result, packet manifest and intake records were verified; the gate facts are retained as CLEAN_GATE_RECORD.json and CLEAN_GATE_SUMMARY.md. Citation in the claim page remains for root to file.",
+        "reason": "Cite the retained gate records by path; packet digests removed. CLEAN_GATE_RECORD.json is a projection of the packet, so the gate facts, not the packet bodies, are what is retained."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/1/evidence",
+        "operation": "replace",
+        "retained_value": "BINDINGS.json binds the three defining files (L2 Statement.lean, L3 Definitions.lean, L3 Statement.lean) to revision a92459ad by whole-file comparison; Fable verified these files, Proof.lean, lean-toolchain and lake-manifest.json are byte-identical at a92459ad, fcd0043c and dcf6bc8f, and that the manifest L3 row (statement digests, axioms, empty kernel depends) is identical at a92459ad and dcf6bc8f. The retained evidence entrypoint, executed by Fable at dcf6bc8f, bound the eleven declaration bodies and defining files and reran the unchanged keepers (see fable_execution_of_retained_evidence).",
+        "reason": "State the binding by revision; file digests removed."
+      },
+      {
+        "json_pointer": "/subject_continuity_verified_by_fable/files",
+        "operation": "replace",
+        "retained_value": [
+          "lean/Collatz/G0Cycles/L2_CycleEquationAdmissibility/Statement.lean",
+          "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Definitions.lean",
+          "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Statement.lean",
+          "lean/Collatz/G0Cycles/L3_CycleProductIdentity/Proof.lean",
+          "lean/lean-toolchain",
+          "lean/lake-manifest.json"
+        ],
+        "reason": "List the six paths; their byte identity at the three revisions is the retained fact, checked with git show."
+      },
+      {
+        "json_pointer": "/fable_execution_of_retained_evidence/output_log",
+        "operation": "remove",
+        "reason": "Digest identity of a private raw log whose body is not in the repository; the output lines are retained above."
+      },
+      {
+        "json_pointer": "/disclosed_limits_preserved/5",
+        "operation": "replace",
+        "retained_value": "The retained REPORT.md is a disclosed portable edition of the graded sealed original; REPORT.json and the ten keeper files are exact.",
+        "reason": "Digest of the sealed original removed; the sentence keeps its limit."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/fable_was",
+        "operation": "replace",
+        "retained_value": "lifecycle operator of the examiner and grader sessions and of the clean-gate intake; operator custody only, no mathematical content supplied to either session before its verdict.",
+        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/root",
+        "operation": "replace",
+        "retained_value": "root, the integrator, is the author, supplied no tier assertion, and files this decision mechanically.",
+        "reason": "Reduce the seat narrative to a role description; no revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/validity_predicate/holds_while/1",
+        "operation": "replace",
+        "retained_value": "the retained evidence under evidence/verify/lean_fidelity/ is the filing at revision dcf6bc8f01071fde76845f9088e3c036245c3a62, with the examiner keeper and subject packet, REPORT.json, GRADING.json and the grading_inputs/ files byte-identical to that revision, or a later edition of the integrator's records whose every change is disclosed in the record's own transformation list (examiner and grader RETENTION.json, PROJECTION.json)",
+        "reason": "Name the filing revision instead of file digests; the byte-identical snapshot set and the disclosed-edition rule replace the identity list."
+      },
+      {
+        "json_pointer": "/root_filing/required_citations/0",
+        "operation": "replace",
+        "retained_value": "the non-author clean gate at dcf6bc8f (its receipt retained as promotion/CLEAN_GATE_SUMMARY.md and promotion/CLEAN_GATE_RECORD.json)",
+        "reason": "Cite the retained receipt by path; packet digest removed."
+      },
+      {
+        "json_pointer": "/root_filing/required_citations/1",
+        "operation": "replace",
+        "retained_value": "this decision record (retained as promotion/DECISION.json with its edition ledger PROJECTION.json)",
+        "reason": "Cite the retained record by path; the companion identity file is not retained."
+      },
+      {
+        "json_pointer": "/root_filing/caution_retained_asset_set",
+        "operation": "replace",
+        "retained_value": "Retain the gate summary and this decision outside assets/ (evidence/verify/lean_fidelity/promotion/). The evidence entrypoint binds the defining and environment files by revision, stages the keeper from FILING.json and does not read this directory.",
+        "reason": "Describe the entrypoint's binding by revision; the digest pin it once asserted no longer exists."
+      },
+      {
+        "json_pointer": "/_portable_filing",
+        "operation": "replace",
+        "retained_value": {
+          "transformation_record": "PROJECTION.json",
+          "edition": "Portable projection of the issued non-author decision; no scientific, tier, condition, validity, role-disclosure or disclosed-limit section is rewritten by the filing edition. The revision-citation edition recorded in PROJECTION.json removed digest identities and reduced seat narratives to roles.",
+          "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
+        },
+        "reason": "Filing metadata without the issued file's name and digest; the record is identified by its path and PROJECTION.json."
+      },
+      {
+        "json_pointer": "/independence_and_role_disclosure/fable_was",
+        "operation": "rename",
+        "new_member": "issuer_role",
+        "reason": "Name the member by the issuer's role rather than by seat; the value is unchanged."
+      }
+    ]
+  },
   "original_locations": "Omitted rather than encoded or used as dependencies. The complete issued source is identified above; no original location or command is reconstructed or executed by this filing.",
-  "exact_gate_summary": {
-    "file": "CLEAN_GATE_SUMMARY.md.txt",
-    "original_name": "PORTABLE_CHECK_SUMMARY.md",
-    "bytes": 1789,
-    "sha256": "88b67997d1a686416cb4571242bba30acba7bd9c47a6d64d82fff784771b03bc",
-    "change": "Filename only; exact original bytes. The .md.txt archival suffix avoids wiki rewriting."
+  "gate_summary": {
+    "file": "CLEAN_GATE_SUMMARY.md",
+    "change": "Receipt of the validator's gate run, first filed byte-for-byte as CLEAN_GATE_SUMMARY.md.txt, then rewritten as a wiki page citing the gated commit, its paths and the toolchain and package revisions; the digest lines of the original summary are dropped and the results are unchanged."
   },
   "gate_record": {
     "file": "CLEAN_GATE_RECORD.json",
-    "bytes": 6031,
-    "sha256": "38d5750bc7e7d6b993a2ed92bc9c7e16689c76bea42014183a5f4008e41fb6c4",
-    "prior_portable_record_identity": {
-      "bytes": 5796,
-      "sha256": "527c595b60418d0496febb2ec2db41c0f126f2993c0646b20c845ba07bdecdee"
-    },
     "changes": [
-      "/filing/exact_summary now names CLEAN_GATE_SUMMARY.md.txt",
+      "/filing/exact_summary named CLEAN_GATE_SUMMARY.md.txt in the filing edition; the revision-citation edition entry below supersedes it",
       "/tool_and_environment_pins/retained_environment_files now points to ../assets/environment from this outside-assets directory",
-      "/filing/filing_location_note added to disclose the filename and location mapping"
+      "/filing/filing_location_note added to disclose the filename and location mapping",
+      "/filing now names CLEAN_GATE_SUMMARY.md and omits the packet's original names and digests",
+      "/execution/gate_script, /tool_and_environment_pins/dependency_manifest and /tool_and_environment_pins/audit_manifest cite repository path and Git blob id at the gated commit only",
+      "/checks/selftest_stamp/expected_digest and /tool_and_environment_pins/selftest_surface_digest removed; the freshness result is retained"
     ],
-    "unchanged": "Every gate result, subject, role, tool/environment pin, scope, qualification and original input identity is unchanged."
+    "unchanged": "Every gate result, subject, role, tool/environment pin and scope is unchanged."
   },
-  "existing_corpus_inputs": "No existing asset, BINDINGS.json, FILING.json, keeper, evidence entrypoint or Lean file is changed by this filing.",
+  "existing_corpus_inputs": "The filing commit changed no existing asset, BINDINGS.json, FILING.json, keeper, evidence entrypoint or Lean file. The revision-citation edition rewrote BINDINGS.json, FILING.json, main.py and the integrator's retention and read-inventory records, as their own transformation lists disclose; no keeper, subject, grade, grading input or Lean file changed.",
   "operation_semantics": {
-    "sequence": "Apply decision_transformations in order to the parsed original decision. The sequence is complete and includes the final /_portable_filing addition; apply no implicit extra changes.",
+    "sequence": "Apply decision_transformations in order to the parsed original decision, then revision_citation_edition.transformations in order. The combined sequence is complete; apply no implicit extra changes.",
     "json_pointer": "Slash-separated object-member path with JSON Pointer ~1 and ~0 decoding.",
     "remove": "Require the member to exist, then delete it. No retained_value is specified.",
-    "replace": "Require the member to exist, then assign retained_value at that same pointer.",
-    "add": "Require the parent object to exist and the member to be absent, then insert retained_value at that pointer."
+    "replace": "Require the member to exist, then assign retained_value at that same pointer. A filing-edition entry whose value the revision-citation edition replaces at the same pointer carries retained_value_description instead of retained_value; replaying from the filing commit needs no value for it, since the later replace supplies the retained one.",
+    "add": "Require the parent object to exist and the member to be absent, then insert retained_value at that pointer. The retained_value_description rule for replace applies to add as well.",
+    "rename": "Require the member to exist and new_member to be absent in the same parent object, then move the value to new_member at the member's position. No retained_value is specified."
   }
 }

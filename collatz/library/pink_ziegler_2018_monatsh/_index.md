@@ -45,11 +45,11 @@ für Mathematik **185** (2018), no. 1, 103–131. DOI
 (Crossref, whose issued date is 20 October 2017). The preprint is
 arXiv:1604.04720v1 [math.NT], submitted 16 April 2016, the only version
 on arXiv. The inspected copy is the preprint's arXiv file
-(`https://arxiv.org/pdf/1604.04720v1`), held here as
+(`https://arxiv.org/pdf/1604.04720v1`). Held as
 [pink_ziegler_2018_monatsh.pdf](pink_ziegler_2018_monatsh.pdf): 327,074
 bytes, SHA-256
-`ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723`, 25
-pages stamped "arXiv:1604.04720v1 [math.NT] 16 Apr 2016" on page 1, a
+`ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723`. It has
+25 pages stamped "arXiv:1604.04720v1 [math.NT] 16 Apr 2016" on page 1, a
 LaTeX file with a reliable text layer; the statements below were read on
 the page image of preprint page 8. The journal version was not inspected:
 every page, section, display and theorem number on this card is the
@@ -102,7 +102,7 @@ The corpus names the paper on one research page, twice.
 [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|The
 dlog_linear_forms_trichotomy route]] describes
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
-(C.1)–(C.3) as carrying Bugeaud–Laurent 1996 Theorem 3 as a hashed
+(C.1)–(C.3) as carrying Bugeaud–Laurent 1996 Theorem 3 as a held
 primary, with Pink–Ziegler's Theorem 2 as a corroborating transcription
 of Corollary 1. It cites preprint display (8)'s log isometry with its
 proviso, and later cites "Bugeaud–Laurent, J. Number Theory 61 (1996), 311–342,

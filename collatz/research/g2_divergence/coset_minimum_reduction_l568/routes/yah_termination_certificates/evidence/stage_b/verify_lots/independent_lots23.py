@@ -270,11 +270,6 @@ def main() -> int:
             "maximum_one_letter_shift_delta": maximum_shift_delta,
         },
         "bridge_scope_attack": {
-            "source_sha256": {
-                "DOOR_BRIDGE_SCOPE.md": hashlib.sha256(scope.encode()).hexdigest(),
-                "DOOR_BRIDGE_FORMULATION.md": hashlib.sha256(formulation.encode()).hexdigest(),
-                "_index.md": hashlib.sha256(route.encode()).hexdigest(),
-            },
             "predicates": predicates,
             "mutation_rejections": mutation_rejections,
         },

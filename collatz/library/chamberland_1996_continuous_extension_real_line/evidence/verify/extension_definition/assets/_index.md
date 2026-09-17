@@ -1,6 +1,6 @@
 ---
 name: library/chamberland_1996_continuous_extension_real_line/evidence/verify/extension_definition/assets
-desc: Exact report, source map, original return and separate whole-Git identity archives.
+desc: Exact report and source map, with the reviewed source pages preserved as plain files.
 tags: []
 sources: []
 created: 2026-09-11T07:39:11Z
@@ -11,9 +11,6 @@ updated: 2026-09-11T07:39:11Z
 
 ***
 
-The [report](REPORT.md.txt), [source map](SOURCE_MAP.md.txt) and
-[custody map](RETENTION.json) describe the exact retained decision and files.
-The [original return](original_return.tar.gz) preserves 31 original files.
-The [whole-Git identity supplement](whole_git_identity_inputs.tar.gz) holds
-only the two opaque full identities absent from the original excerpt payloads.
-No included helper is mathematical proof evidence.
+The [report](REPORT.md.txt) and [source map](SOURCE_MAP.md.txt) describe the
+exact retained decision. `subject/` preserves the two reviewed source records
+byte for byte at their repository-relative paths of the reviewed revision.

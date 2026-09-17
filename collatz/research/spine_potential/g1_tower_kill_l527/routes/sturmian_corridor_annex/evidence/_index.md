@@ -40,8 +40,10 @@ comparison); committed outputs carry no weight — re-run to verify.
   5 ell <= Delta_i, the depth floor ceil((3d_{i+1} - 2g_i)/5), and the
   DIV\* sign certificates. Also verifies the drifted-class closed-form
   word (ascent law, bounds tau - 3 <= delta <= tau, summable majorant)
-  at 8,192 placements with exact rational partial sums. Writes
-  output.json beside itself. Exit 0 = green.
+  at 8,192 placements with exact rational partial sums, recording each
+  checkpoint's partial sums as exact intervals together with the digest
+  of the computed fraction (pure_fraction_sha256, drift_fraction_sha256).
+  Writes output.json beside itself. Exit 0 = green.
 - [b3_clearance_audit.py](b3_clearance_audit.py) — independent second
   implementation avoiding materialized words: recomputes L577(E)'s
   future-anchor clearance from the suffix maximum over 1,000 anchors

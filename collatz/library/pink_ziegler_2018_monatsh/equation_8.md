@@ -44,10 +44,9 @@ sign, (or equivalently in equation (8) the = by a ≥ sign)."
 
 **Read status: claims checked; not proved in the source.** The displays
 and their proviso were read on the page image of preprint page 8
-(SHA-256 `ade0c2af…`, identified on the source digest). The paper recalls
-them from the literature ("see e.g. [15, Chapter 5.1]", page 7) and
-proves nothing about them; the journal version's numbering was not
-checked.
+(identified on the source digest). The paper recalls them from the literature
+("see e.g. [15, Chapter 5.1]", page 7) and proves nothing about them; the
+journal version's numbering was not checked.
 
 The proviso is part of the statement: for p = 2 it reads |ξ − 1|_2 < 1/2,
 that is ν_2(ξ − 1) ≥ 2, and at ν_2(ξ − 1) = 1 the print gives only

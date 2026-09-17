@@ -1,0 +1,169 @@
+# Source map — Applegate–Lagarias I Theorem 1.2
+
+Frozen commit: `f298f5c78deb1085c381fbc8b23a008d693c4555`.
+Frozen tree: `35f8f4f38e664c6eca181e064e51a59cc995758c`.
+
+I = the part-I source `_index.md`; R = `theorem_1_2.md`; C = the sole consumer
+path below. Line references are inclusive original frozen-file lines. Reading
+and assessment differ: both I (1–83) and R (1–100) were read in full, while
+the comparison table defines the source-facing assessment. C was read only
+through the separately labeled 41–51 and 52–60 excerpts.
+
+## Subject and primary identities
+
+All whole-byte identities below were checked before semantic reading. Full PDF
+hashing gives no permission to inspect any page beyond the selected pages.
+
+| Path | Mode / Git blob SHA-1 | Bytes | Actual reading |
+| --- | --- | ---: | --- |
+| `collatz/library/applegate_lagarias_1995_density_bounds_1/_index.md` | `100644` / `960b657d1477fbd2990ca1fd7a44f8cf0476b4df` | 4092 | Full file read; source-facing clauses assessed as mapped below. |
+| `collatz/library/applegate_lagarias_1995_density_bounds_1/theorem_1_2.md` | `100644` / `6103a50fedcd1cd60a4696f14a1467822fdeee44` | 4416 | Full file read; source-facing clauses assessed as mapped below. |
+| `collatz/library/applegate_lagarias_1995_density_bounds_1/applegate_lagarias_1995_density_bounds_1.pdf` | `100644` / `596208b271f8a414a5dc2604170c8c8b4bdd941b` | 1344584 | Only PDF 1 and 3 rendered/displayed/read, both in full; no OCR or text extraction. |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md` | `100644` / `46a5ad9c1506920d6d7dc79235db623b3236e61c` | 7023 | Only 41–51 and 52–60 displayed/read; 52–60 context only; aggregate retained but not separately displayed. |
+
+## Exact excerpt identities
+
+Offsets are zero-based and end-exclusive. Each excerpt is an unchanged byte slice
+made using `splitlines(keepends=True)` and `b"".join(lines[first-1:last])`.
+The whole consumer and whole holding-policy index were never persisted or displayed.
+
+| Source path | Lines / role | Byte span | Bytes | Reading / assessment |
+| --- | --- | --- | ---: | --- |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md` | 41–60, aggregate; partitions govern assessment | 1777–3125 | 1348 | Not separately displayed; identical contents read through the two retained partitions. |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md` | 41–51, source-facing literal statement and attribution only | 1777–2510 | 733 | Full excerpt read; source-facing attribution assessed; author history not authenticated. |
+| `collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md` | 52–60, application-gap and incomplete Route 3 context only; no assessment | 2510–3125 | 615 | Full excerpt read; every clause unassessed, including 53–55 and incomplete 60. |
+
+## Operating reads
+
+The frozen repository operating pages (README.md, wiki/anatomy.md,
+wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the
+harness-provided root AGENTS.md and the holding-policy body of
+collatz/library/_index.md) were read as operating rules. Their examples and
+links did not expand the mathematical read set. Each of the ten deployed
+operating files (node charter, configuration, template record, three steps and
+four skills) was a regular file, checked against OPERATING_INPUTS before
+reading its private verified copy, and read in full. The template identity is
+`campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. The
+inventory of these operating-environment files is omitted from this map; they
+are not mathematical inputs.
+
+Both commissioned manifests were read in full. Own subscription-table/time/cost output
+and own finish/stop command help were read. No inbox, activity or other-node
+output was read. The private continuation, own observations, read records and
+these delivery files were also read/maintained; they supply no outside subject
+context. A combined operating-document display was truncated and missing
+permitted sections were redisplayed successfully.
+
+## Primary render and display identities
+
+Renderer: Poppler `pdftoppm` 26.07.0. Separate single-page invocations selected
+only page 1 and only page 3, at 170 dpi. Each PNG is 1190 × 1700 pixels. Both
+complete images were displayed at original detail, covering `[0,0,1190,1700)`.
+No crop, author image, OCR or PDF text extraction was used. A later helper
+reproduction rendered the same two pages once more into private scratch
+`render_reproduction/pdf_page_01.png` and `pdf_page_03.png`; those duplicate
+files matched the two keeper images below exactly and were not displayed. Thus there
+were two render passes over {1,3}, one full-image display of each page, and no
+other rendered page. The relative scratch names document owned duplicate files,
+not required external inputs.
+
+| Keeper image | PDF page | Observed printed page | Bytes |
+| --- | ---: | ---: | ---: |
+| `keepers/primary_images/pdf_page_01.png` | 1 | 411 | 256845 |
+| `keepers/primary_images/pdf_page_03.png` | 3 | 413 | 325948 |
+
+### Actual primary reading, including context
+
+**PDF 1 / printed 411:** all visible text was read: journal banner, title,
+authors, dedication, whole abstract, section 1 heading, integer-map introduction
+and (1.1), Collatz/general-cycle conjecture and finite-verification prose,
+approach/count introduction and (1.2), residue-class/preimage paragraph,
+Conjecture A, (1.3), received/revised dates, classification and copyright/footer.
+Only the explicit map/count definitions and permitted identity/locator facts
+support the assessment; the rest is contextual reading with no truth verdict.
+
+**PDF 3 / printed 413:** all visible text was read: running title and page
+number, complete Theorem 1.2/(1.8), exponent-comparison/part-II paragraph,
+large-weight/upper-bound/Korec/threshold discussion, section 2 heading, tree
+preimage/level-label/cycle-repetition prose, inverse-operator display,
+node/depth prose, (2.1) and adjacent count inequality and citation, restricted
+tree description and (2.2), depth-k/Figure 2.1 pointer, weights prose and (2.3).
+Only Theorem 1.2/(1.8) and the selected identity/locator observations support
+the verdict. No contextual tree result, proof or application was assessed.
+
+The four categories are therefore: rendered pages `{1,3}`; displayed regions
+both full images; actual reading every visible item inventoried above; assessed
+clauses only those in the following table. This context reading is broader than
+the source pages’ reported historical author inspection and supplies no claim
+about that history. No necessary assessed transcription remains unresolved.
+Contextual mathematics and any unselected proofs remain unassessed.
+
+## Clause comparison and boundaries
+
+Each supporting primary locator is inside PDF 1 or PDF 3. “Faithful” below is
+a source-statement finding, not mathematical proof or independent tier.
+
+| Subject location | Clause tested | Primary support / finding |
+| --- | --- | --- |
+| I4–5,18–19,43–48; R4–5 | Signed predecessor-bound summary and distinction from fixed-level estimates | (1.2) and (1.8): faithful at statement level. Historical older-card contents not inspected. |
+| I29–32; R14–16 | Authors, title, part I, journal, volume, issue, date and printed page-range citation | PDF 1 banner/title/authors: text observed. Printed 411–426 is citation text, not inspected last-page/extent evidence. |
+| I33–39 | Catalog/edition/16-page/holding facts, bytes and hash | PDF bytes/hash verified. Catalog record, 16-page count, external journal-version identity, edition/erratum history remain unassessed. Canonical designation is the commissioned input designation. |
+| I69–70; R18–20; C43 | Definition/theorem/display and printed/PDF/index locators | (1.1)–(1.2) on printed 411/PDF 1/index 0; Theorem 1.2/(1.8) on printed 413/PDF 3/index 2: exact. |
+| R24–32; C48 by its explicit extraction reference | T domain and both branches | PDF 1 sentence before (1.1), then (1.1): Z to Z; odd (3x+1)/2, even x/2. Faithful. |
+| R34–40; C43,48–49 | Integer target domain, signed starting-integer set, absolute-value cutoff | PDF 1 introduction and (1.2). The explicit n-in-Z expansion follows the declared integer map; no positive-only domain. Faithful. |
+| R43–45; C49 | Existential integer iterate, k>=0, zero iterate | (1.2) prints “some” and k>=0. R supplies the standard integer-iterate/zero-fold identity expansion and labels it as expansion. No separately printed T^(0)=id formula is claimed. Faithful. |
+| R47–48; C48–49 | Distinct starts, not visits, pairs or levels | (1.2) takes cardinality of a set of n; repeated witnessing k does not duplicate n. This uses no section-2 tree claim. Faithful. |
+| R45–46; C45,49 | Size cutoff versus iteration; x integrality | (1.2) uses \|n\|<=x, while k is an iterate. (1.8) prints x>=\|a\| without a separate integer-x restriction. Faithful; no explicit printed x-in-R declaration asserted. |
+| R52–60; C43–45 | Every permitted target, exists c_a>0, same constant for all x in range | Theorem 1.2/(1.8). Dependence on a permitted; uniformity over all a neither asserted nor refuted. Exact quantifier order retained. |
+| R56,61; C45 | Inequality direction and exponent | (1.8): >= and .65. Decimal 0.65 is identical notation, without rounding. Faithful. |
+| R56,60–61; C45 | Full cutoff range, including endpoint | (1.8): for all x>=\|a\|, including equality. No sufficiently-large replacement; no abstract-derived threshold. Faithful. |
+| R63–64; C46 | Zero exclusion | Printed a not congruent to 0 mod 3 entails a!=0 elementarily; no added printed hypothesis. Faithful restatement, no counting bridge. |
+| R65–66; C46–47 | No target positivity, parity or cycle restriction | Explicit integer domain before (1.2), target restriction in Theorem 1.2: no such extra conditions. Faithful literal-domain statement. |
+| I73–74; R70–71 | Positive existence; no literal numerical value, algorithm or effectivity qualifier | Complete selected Theorem 1.2 contains none of those additional specifications. Faithful statement-level attribution only. |
+| I54; R72 | Threshold sufficiency for effective constant | Wording read. Logical-sufficiency claim expressly unassessed; no proof-effectivity or algorithm conclusion. |
+| I44–48; R98–99 | Necessary explicit definition closure / no further named result in displayed statement | (1.8) uses pi_a from (1.2), which uses T from (1.1). No further named result invoked in the literal statement. Proof dependencies unassessed. |
+| I50–59; R75–82 | Proposed applications, bridge/recovery/reanchoring/L83 qualifications | R77’s signed-count attribution agrees with (1.2). Proposed-use labeling is visible; truth or sufficiency of application/gap assertions unassessed. Links not followed. |
+| I63–65,72–83; R86–100; C50–51 | Author-reading status, claimed inspection/proof limits and nonacceptance qualification | Wording distinguishes author comparison from independent/proof acceptance. Historical activities, prior cards/citations and unread-proof claims not authenticated. Literal constant and closure clauses are separately covered above. |
+| C41–51 | Theorem 1.2 source-facing attribution as a whole | Attribution, loci, map/count reference, target conditions and full inequality agree with the selected literal source and explicit definitions. PASS in this scope. No Route 2 application verdict. |
+| C52–60, including 53–55 | All consumer context and incomplete Route 3 fragment | Read, no clause assessed. Do not extend the source-page constant finding to these consumer lines; no line beyond 60 was read. |
+
+Frontmatter dates, navigation, historical author actions, unobserved metadata,
+and application/proof assertions outside these literal clauses receive no
+independent acceptance. No prior card, linked theorem, other source, consumer
+continuation or dependency ledger was consulted.
+
+## Reconstruction and mechanical checks
+
+The retained full-content paths are `keepers/frozen/<source path>`. Exact
+excerpts are `keepers/excerpts/<source path>.lines-<first>-<last>`. Rebuild from
+an ordinary clone containing the full pin with `keepers/rebuild_packet.py`; its
+manifest guard fixes the complete allowed input set. The helper verifies Git
+mode/blob, whole bytes/hash and each excerpt’s bytes/hash/offsets, and never
+persists whole excerpt-only files. Its `verify` command checks retained bytes.
+Its `render` command selects PDF 1 and PDF 3 separately and refuses another
+page selection; the images are then inspected by a person.
+
+```sh
+python3 keepers/rebuild_packet.py verify --packet keepers
+python3 keepers/rebuild_packet.py extract --repo /path/to/ordinary/clone --dest /path/to/new/packet
+python3 keepers/rebuild_packet.py render --packet keepers --dest /path/to/new/images
+```
+
+The rendering commands are exactly the following forms, separately:
+
+```sh
+pdftoppm -f 1 -l 1 -singlefile -r 170 -png INPUT.pdf OUTPUT/pdf_page_01
+pdftoppm -f 3 -l 3 -singlefile -r 170 -png INPUT.pdf OUTPUT/pdf_page_03
+```
+
+Here INPUT.pdf denotes only the hashed retained primary, not an alternate PDF.
+Renderer versions can alter regenerated PNG bytes. Identity/extraction and render checks do not
+certify a mathematical statement. No source text extraction, numerical
+experiment, proof checker or broad repository test was run.
+
+The helper commands were executed: retained packet verification, fresh exact-pin
+Git extraction, and selected-page rendering all completed successfully. The
+rendered image bytes matched both keeper images. A synthetic `{}` input manifest
+was rejected by the required manifest-hash guard. No subject bytes were changed
+for that rejection check. `keepers/MECHANICAL_CHECKS.json` records these narrow
+results; cached results never replace the supplied rerun commands.

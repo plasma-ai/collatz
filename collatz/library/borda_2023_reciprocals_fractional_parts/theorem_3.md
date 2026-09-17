@@ -53,24 +53,21 @@ range.
 
 **Read status: claims checked; proof not verified.** The statement and
 the quoted passage were read on the page images of pages 3–4 of the
-arXiv PDF (SHA-256 `b2120ab4…`, identified on the source digest). The
-proof (pages 3–5) splits the integral representation (3) of the sum over
-[c/N, R/N], [R/N, 1/2] and [1/2, ∞) with R = (s_K + N/q_K)/8 + c, uses a
-classical discrepancy estimate on the middle range and the count bound
-with a q_K-divisibility split on the first; it was read for structure
-only. At the point of the quoted passage the proof has assumed N > 4c;
-the two quoted sentences use only α irrational and N < q_{K+1}.
+arXiv PDF (identified on the source digest). The proof (pages 3–5) splits the
+integral representation (3) of the sum over [c/N, R/N], [R/N, 1/2] and [1/2, ∞)
+with R = (s_K + N/q_K)/8 + c, uses a classical discrepancy estimate on the
+middle range and the count bound with a q_K-divisibility split on the first; it
+was read for structure only. At the point of the quoted passage the proof has
+assumed N > 4c; the two quoted sentences use only α irrational and N < q_{K+1}.
 
 Use.
 [[research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]
 quotes the passage verbatim as the published carrier of its cumulative
 burst-energy floor, adding the standing hypotheses "any irrational α,
-any K ≥ 0, q_K ≤ N < q_{K+1}" and pinning this file's SHA-256; its two
-following lines — the k-th smallest ‖nα‖ over n ≤ X is at least
-(k − 1)/(4q_{K+1}), so N distinct depths D_n ≤ X carry
-Σ F(D_n) ≥ ln 2 · N(N − 1)/(8 q_{K+1}) — are the route's own
-rearrangement, not the paper's. Cautions: the bound counts
-1 ≤ n ≤ N and is uniform in t; it is a proof step, not a numbered
-statement, so it carries no label to cite beyond "page 4, proof of
-Theorem 3"; and the journal pagination differs from the arXiv pages
-used here.
+any K ≥ 0, q_K ≤ N < q_{K+1}" and citing this file; its two following lines —
+the k-th smallest ‖nα‖ over n ≤ X is at least (k − 1)/(4q_{K+1}), so N distinct
+depths D_n ≤ X carry Σ F(D_n) ≥ ln 2 · N(N − 1)/(8 q_{K+1}) — are the route's
+own rearrangement, not the paper's. Cautions: the bound counts 1 ≤ n ≤ N and is
+uniform in t; it is a proof step, not a numbered statement, so it carries no
+label to cite beyond "page 4, proof of Theorem 3"; and the journal pagination
+differs from the arXiv pages used here.

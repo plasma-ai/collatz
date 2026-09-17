@@ -216,6 +216,12 @@ def main() -> None:
     ]
     result = {
         "probe": "P3_non_saturated_periodic_cycle",
+        "digest_note": (
+            "cycle_certificate_sha256 is, for each K row, the digest of the "
+            "computed cycle transition rows (one line per transition: t, i, "
+            "b_mod, phase, d_prev, d_next, b_lift, j, child_b_mod, fuel), "
+            "not of a repository file"
+        ),
         "operator_interpretation": (
             "literal sparse 0/1-weighted compatible-lift adjacency from the "
             "survey report; no unstated probability normalization"

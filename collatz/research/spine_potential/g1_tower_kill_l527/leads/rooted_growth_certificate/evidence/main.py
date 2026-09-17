@@ -17,7 +17,6 @@ destination is configurable and defaults under evidence/output/.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import subprocess
 import sys
@@ -558,26 +557,18 @@ def check_v27_independent_legs(output_dir: Path) -> dict[str, Any]:
 def check_auxiliary_instruments(
     output_dir: Path, witness_report: Path
 ) -> dict[str, Any]:
-    """Run the D4 repair, pinned beam-ledger audit, and exact calibration."""
+    """Run the D4 repair, beam-ledger audit, and exact calibration."""
     util = HERE / "util"
     assets = HERE / "assets" / "beam_records"
     beams = sorted(assets.glob("beam_*.json"))
-    require(len(beams) == 28, "expected 28 pinned beam records")
+    require(len(beams) == 28, "expected 28 beam records")
     manifest = json.loads((assets / "MANIFEST.json").read_text())
     require(
-        manifest["schema"] == "pinned-heuristic-beam-assets-v1",
+        manifest["schema"] == "heuristic-beam-assets-v1",
         "bad beam asset manifest schema",
     )
-    manifest_rows = {row["file"]: row for row in manifest["files"]}
-    require(set(manifest_rows) == {path.name for path in beams}, "beam manifest set")
-    for path in beams:
-        payload = path.read_bytes()
-        row = manifest_rows[path.name]
-        require(len(payload) == row["bytes"], f"{path.name}: byte count")
-        require(
-            hashlib.sha256(payload).hexdigest() == row["sha256"],
-            f"{path.name}: checksum",
-        )
+    manifest_files = {row["file"] for row in manifest["files"]}
+    require(manifest_files == {path.name for path in beams}, "beam manifest set")
     jobs = [
         (
             "d4_repaired_floor",

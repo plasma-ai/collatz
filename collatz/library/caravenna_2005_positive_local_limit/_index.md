@@ -25,8 +25,9 @@ but the additive error does not supply a bounded-height ballot bound.
 
 Francesco Caravenna, *A Local Limit Theorem for random walks conditioned
 to stay positive*, [arXiv:math/0406182v2](https://arxiv.org/abs/math/0406182v2),
-5 November 2005. The twenty-page [primary PDF](https://arxiv.org/pdf/math/0406182v2)
-is held as `positive_local_limit.pdf`, SHA-256
+5 November 2005. The inspected copy is the twenty-page
+[primary PDF](https://arxiv.org/pdf/math/0406182v2). Held as
+[positive_local_limit.pdf](positive_local_limit.pdf): 285,803 bytes, SHA-256
 `9ce23a5eb1b9328a2d96309acd1c4c34e3d3806e93950450d9593a112d7e7b6d`.
 
 **Read status: claims checked, selected scope.** Printed pages 1--2 were

@@ -26,11 +26,9 @@ three terms: Newman's conjecture*, Acta Arithmetica 214 (2024), 421–458,
 Inspected version: [arXiv:2308.05162v1](https://arxiv.org/abs/2308.05162v1),
 9 August 2023; the manuscript date is 11 August 2023. This preprint supplies
 the theorem numbering used here.
-The inspected version is retained unchanged as [source.pdf](source.pdf).
-
-Source pin (SHA-256):
-`be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be`
-(374,531 bytes).
+The inspected version is retained unchanged. Held as
+[source.pdf](source.pdf): 374,531 bytes, SHA-256
+`be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be`.
 
 ## Digest and reading status
 

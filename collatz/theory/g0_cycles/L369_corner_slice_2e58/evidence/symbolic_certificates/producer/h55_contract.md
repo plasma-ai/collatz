@@ -38,7 +38,7 @@ its [integer kernel](../../util/corner_kernel.py). Every production checker
 process executes that derivation. It establishes the 400-bit sandwich, the
 220-bit lower numerator T220, band edges and scale/tail guards. No cached
 success output or approximate real number chooses a candidate. The manifest
-records K, A, F, T220, L400 and the derivation source SHA-256.
+records K, A, F, T220 and L400.
 
 The complete numerical input uses the
 [bounded-scanner metadata and witness meanings](../../bounded_scanner/contract.md),
@@ -211,18 +211,12 @@ There are **122317** orbit objects: **103896** singleton objects and
 the maximum modulus exponent is **261**, and the maximum exponent among
 multiple-member orbit supports is **54**. The stored words contain
 **6045462** letters in total; the largest orbit support has **290692** members.
-The compact manifest occupies **30070513 bytes**, within the 128 MiB limit.
+The compact manifest occupies **30070426 bytes**, within the 128 MiB limit.
 It examined 229881 nonempty classes, used 14729 exact BUDGET clips, and hit
 no class, depth, object or byte cap. ALPHA occupancy is zero.
 
-| Retained file | Bytes | SHA256 |
-| --- | --- | --- |
-| Symbolic manifest | 30070513 | `d7c102be0f656ef59a690442ed6c048e46fca0c9a345b1a645505563b36b8433` |
-| Input metadata | 24826 | `0b3fcb3fcee79680400341f783fbd0612be625c5211290bd490ccafe01673b32` |
-| Input gzip | 30573343 | `959d3a6872bb87f059318a7b60d49393c3a5173af3fef5e43d80c34213d5ac33` |
-
-The [h55 metadata asset](../assets/producer_2e55_metadata.json) retains exact
-source identities and separate discovery and checking measurements. Discovery
+The [h55 metadata asset](../assets/producer_2e55_metadata.json) retains the
+input binding and separate discovery and checking measurements. Discovery
 took 8.142275125 wall seconds and 8.112000000 CPU seconds; the complete
 author acceptance replay took 51.504366292 wall seconds and 51.357384000 CPU
 seconds. That replay includes all 134989325 supplied input witness steps as
@@ -258,7 +252,7 @@ The existing `main.py` and its `--quick` mode retain their documented v1
 scope and do not supply positive h55 coverage.
 
 The optional measurements file is outside the fixed manifest schema. It
-records the actual source and input hashes; each kind's object count and
+records the input binding; each kind's object count and
 occupancy; empty, singleton and multiple-member counts; maximum prefix and
 modulus; total prefix letters; exact stored bytes; and construction counters.
 Fresh constant derivation, input preflight, discovery, full author replay,

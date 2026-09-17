@@ -38,19 +38,17 @@ satisfies the Følner condition.
 
 **Read status: claims checked; proof not verified.** Definition 23 and
 the theorem were read on the page image of page 15 of arXiv:1603.04212v1
-(SHA-256 `9e4ddbf7…`, identified on the source digest), together with the
-openings of the two proof items: Item 26 (pages 16–17) proves that the
-Følner condition gives an invariant mean, as a weak-star cluster point
-in the compact space of means of the counting means
-mu_F(A) = |A ∩ F| / |F| indexed by the pairs (R, epsilon); Item 36 (page
-21) proves the converse by contraposition, first for the pseudogroup of
-bounded perturbations of the identity on a metric space through
-Theorem 32 and then in general through the metric d_R and Remark 6 (ii).
-Neither proof was read beyond its opening, and Theorem 32 and the
-Hall–Rado theorem (Theorem 35) behind it were not read. The paper notes
-(page 15) that Følner's 1955 theorem, its Namioka simplification and
-Rosenblatt's extension to group actions use functional-analytic
-techniques, while its own proof does not.
+(identified on the source digest), together with the openings of the two proof
+items: Item 26 (pages 16–17) proves that the Følner condition gives an invariant
+mean, as a weak-star cluster point in the compact space of means of the counting
+means mu_F(A) = |A ∩ F| / |F| indexed by the pairs (R, epsilon); Item 36 (page
+21) proves the converse by contraposition, first for the pseudogroup of bounded
+perturbations of the identity on a metric space through Theorem 32 and then in
+general through the metric d_R and Remark 6 (ii). Neither proof was read beyond
+its opening, and Theorem 32 and the Hall–Rado theorem (Theorem 35) behind it
+were not read. The paper notes (page 15) that Følner's 1955 theorem, its Namioka
+simplification and Rosenblatt's extension to group actions use
+functional-analytic techniques, while its own proof does not.
 
 In the corpus,
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/tight_groupoid_localization/_index|L526's

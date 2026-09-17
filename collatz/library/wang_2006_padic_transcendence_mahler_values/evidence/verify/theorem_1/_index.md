@@ -22,18 +22,44 @@ UTF-8 interval [1313,2043); the three other listed card fragments supply
 qualification context. Consumer context is exactly original lines 590–598,
 with source-facing comparison restricted to lines 595–597.
 
-The unchanged [original report](assets/REPORT.md.txt) identifies the omitted
+The [original report](assets/REPORT.md.txt) identifies the omitted
 express requirement that rho be an integer; the lower bound alone was recorded.
-The [original source map](assets/SOURCE_MAP.md.txt) binds all exact inputs and
-reading locations. Other selected clauses and the narrow Wang/Theorem 1
-attribution survived that review's transcription attacks. These are the original
-reviewer's findings, not a theorem disproof, application judgment or tier award.
+The [original source map](assets/SOURCE_MAP.md.txt) records every exact input
+and reading location. Both are the report and source map as the reviewer wrote
+them, findings theirs. Other selected clauses and the narrow Wang/Theorem 1
+attribution survived that review's transcription attacks.
+These are the original reviewer's findings, not a theorem disproof, application
+judgment or tier award.
 
 The source card separately adds the reported integer qualification as an
 author-recorded repair. This original FAIL remains attached to its frozen
 subject and does not examine that repair. The first-order reduction, proposed
 `n_0 = 1` second cover, claimed independence and all consumer substitutions
 remain unverified application reasoning.
+
+## Reviewed subject
+
+Commit `dc4da98f50618f1db8372ddbd4421f532af498c5` is in this repository's
+history, so the reviewed bytes are read from it directly:
+
+- `collatz/library/wang_2006_padic_transcendence_mahler_values/_index.md`,
+  UTF-8 bytes [1313,2043) (the statement subject, partial lines 33–43) and the
+  three qualification fragments at [966,1256), [2791,3064) and [3065,3257);
+- `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md`,
+  inclusive lines 590–598;
+- the primary, the
+  [held PDF](../../../wang_2006_padic_transcendence_mahler_values.pdf) on the
+  [source card](../../../_index.md), of which only PDF pages 1–3 were read.
+
+The reviewer also read holding-policy lines 970–1013 of
+`collatz/library/_index.md` and the repository's operating and policy pages at
+that commit. The source map's file table names those pages by path alongside
+the mathematical inputs; the deployed operating-environment files are named in
+prose as isolation facts and omitted from that table because they are not
+mathematical inputs. The report describes the return the reviewer delivered
+(its readiness marker, keeper inputs, page renders and text aids, manifests and
+reconstruction helper); that return is not kept, and the cited revision and the
+held PDF are what identify its subject.
 
 ## Reported reading and limitations
 
@@ -59,29 +85,5 @@ existence and noncanonical choice of the univariate witness, and the all-index
 condition without promoting them to proved facts.
 
 No primary, image or extracted primary text was semantically read during this
-repair/retention assembly. The 27 original files include the ready marker,
-primary, three PNG/text pairs, accepted manifests, permitted governance bytes
-and holding-policy excerpt. No supplemental input archive is needed.
-
-## Byte custody and reconstruction
-
-The [original-return archive](assets/original_return.tar.gz) preserves every
-original relative filename, file byte and read-only file mode, including the
-ready marker. Only container headers are normalized. The
-[complete custody map](assets/RETENTION.json) records every member identity,
-unchanged direct report/map copies, and exact selected-input locations. Original
-manifests and ready markers have not been rewritten.
-
-The archive can be listed or unpacked with an ordinary gzip/tar reader. Its
-relative members contain the selected source fragments and primary; excluded
-whole source-card, consumer and library-index bodies are not supplied as review
-inputs. Original machine-local paths are historical provenance, not dependencies
-for accessing these retained bytes. Original helpers are preserved as opaque
-historical artifacts and were not executed by this filing.
-
-Ready-marker custody establishes file bindings, not successful native discovery,
-historical isolation or complete operational closure. Intake recorded contradictory
-runtime discovery/image-count fields despite matching original inventories; this
-filing does not resolve those marker conventions or infer a favorable decision.
-No mathematical evidence, source proof, consumer application or tier was verified
-by archival or repository checks.
+repair/retention assembly. No mathematical evidence, source proof, consumer
+application or tier was verified by repository checks.

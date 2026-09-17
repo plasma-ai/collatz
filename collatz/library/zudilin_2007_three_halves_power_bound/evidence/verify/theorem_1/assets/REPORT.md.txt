@@ -1,0 +1,239 @@
+# Zudilin 2007 Theorem 1 — independent source-statement fidelity review
+
+**Scoped decision: FAIL.** The frozen source digest and result page both deny
+that the L229 table names this paper. The commissioned current L229 line 60
+explicitly names and links “Zudilin 2007, Theorem 1.” This is a source-attribution
+contradiction, not a mathematical refutation of Theorem 1 or either consumer.
+The literal theorem and its necessary explicit notation match the primary.
+
+This is the final report of the scoped examination.
+No tier or proof verification is claimed. The holding's asserted total page count
+remains unverified metadata, as distinguished below.
+
+## Subject, reviewer, and authority
+
+Reviewer: the Codex/gpt-6-astra session on the independent verification node;
+assignment `ZUDILIN_2007_R2`, commission `collatz-library-readiness-20260909`.
+This is a focused source-statement fidelity review. It is not a whole-claim
+tier audit, kernel audit, or grading of a report.
+
+Frozen subject commit: `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`.
+Tree: `16f89ddcacb22787554f276053efb47858bc794f`.
+The exact `INPUT_MANIFEST.json` has 13459 bytes.
+Every subject, operating-policy, primary, and excerpt identity is in
+`SOURCE_MAP.md`, with exact frozen keeper bytes under `inputs/`.
+
+The two complete source-page subjects are
+`collatz/library/zudilin_2007_three_halves_power_bound/_index.md` (digest) and
+`collatz/library/zudilin_2007_three_halves_power_bound/theorem_1.md` (result).
+Only the source-facing attribution/qualification in L229 line 60 and L529 lines
+330–331 is assessed within their separately preserved inclusive ranges 58–60
+and 327–331. The sole primary is the manifest-named journal PDF, 539502 bytes.
+Only one-based PDF pages 1–4 were rendered, displayed, or read.
+
+The decision concerns literal Theorem 1, necessary explicit nearest-integer and
+k definitions, visible source/edition identity, locators, and source-facing scope
+qualifications. Proof, generalization, numerical reconstruction, arithmetic
+thresholds, consumer application, other-result truth, and tiers are excluded.
+No consumer passage supplies a primary-source definition or missing premise.
+
+## Independence and exact-input checks
+
+The reviewer has neither authored nor collaborated on the frozen subject, nor
+previously built on it in this review context. The context contains the
+commission, harness instructions, the reviewer's own continuation, and the
+allowed frozen inputs. No private author comparison, advocacy, handoff, prior
+review, sibling verdict, message channel, other worktree, or external source was
+read. No link to the 2004 source or to any other named source was followed.
+
+Own HEAD matched the full pin before operating reads and at the WORK and final delivery boundaries.
+All twelve Git-input records matched mode, blob SHA-1, byte count, and SHA-256.
+Full-content inputs were obtained through a selected-path in-memory Git archive.
+Excerpt-only whole files were obtained opaquely at the same pin, validated, and
+sliced with `splitlines(keepends=True)` followed by
+`b''.join(lines[first_line-1:last_line])`. Only the named ranges were written or
+displayed; each actual excerpt byte count and hash matched. A reconstruction
+using the delivered script independently repeated these mechanical checks.
+
+All ten named deployed operating files were regular and matched the accepted
+operating manifest before their verified copies were read. The rendered charter
+pin and actual three-step inventory matched. The effective configuration has
+the exact commissioned agents-off CLI command, gpt-6-astra/max, no step route or
+effort override, zero child caps, blind/sealed isolation, local operation,
+sync/detached off, and backstop false. The accepted WORK file specifies 45m;
+the reviewer also respected the shorter remaining time reported by native checks.
+The review does not reconstruct the operator's historical pre-init admission,
+clean source-base worktree, or external agent-config checks. Those remain the
+accepted deployment provenance; no credential or `.codex/config.toml` was read.
+
+Own subscription checks after startup, at the PREPARE boundary, before substantive
+WORK, and at final delivery returned `[]`, with the acting-seat watermark naming this node.
+This supports wiring isolation and is distinct from the actual access record.
+STOP was absent at natural-boundary checks; native resource checks succeeded
+with allowance remaining. No excluded exposure or wiring defect was found.
+Initial truncation of permitted operating-tool output was addressed by narrow
+redisplays, without ungranted exposure. No node start/continue/retry, delegation,
+synchronization, source repair, evidence import, or repository gate occurred.
+
+## Literal primary comparison
+
+The reviewer first inspected own full-page primary images, then read the frozen
+source pages and the two allowed consumer excerpts. On PDF page 3, visibly
+printed 312, the complete statement reads:
+
+**Theorem 1.** *The following estimate is valid:*
+
+\[
+\left\|\left(\frac32\right)^k\right\| > 0.5803^k
+=2^{-k\cdot0.78512916\ldots}\qquad\text{for }k\ge K,
+\]
+
+*where \(K\) is a certain effective constant.*
+
+Both decimal strings, the equality sign, and the ellipsis are transcribed as
+printed. Their numerical correctness and a value of K were not recomputed.
+
+| Clause or attack surface | Exact primary support and result |
+| --- | --- |
+| Label, complete statement, and conditions | PDF 3, printed 312, Theorem 1: result lines 24–32 reproduce the entire statement. No extra hypothesis, exception, or named dependency appears inside it. |
+| Object, bases, and exponent placement | The displayed object is the nearest-integer norm of `(3/2)^k`; the lower bound is `0.5803^k`, followed by `2^{-k·0.78512916…}`. Result lines 27–28 retain both bases, all displayed occurrences of k, the minus sign, multiplication, printed digits, and ellipsis. |
+| Strictness and range | The primary lower-bound sign is strict `>`; the printed threshold is non-strict `k ≥ K`. Result lines 27–29 and 34–37 preserve both. There is no claimed range below K. |
+| K and effectiveness | The statement calls K “a certain effective constant.” It gives no numerical value, number domain, or procedure there. Result lines 60–70 preserve this qualitative claim without replacing K by K0 or computing a threshold. The abstract separately says “effectively computable number K”; this is visible source wording, not a computation performed here. |
+| Integer/fractional notation | PDF 2, opening of Section 1, explicitly defines the integer and fractional parts using floor and braces. Result lines 41–48 reproduce the needed notation. |
+| Real nearest-integer distance | The same paragraph explicitly defines `‖x‖ = min({x}, 1−{x})` as the distance from real x to the nearest integer. Result lines 47–51 match it. No tie-breaking choice of an integer is asserted or needed by this distance definition. |
+| Exponent domain and quantifier | PDF 2 explicitly uses integers k in the English abstract and historical discussion. Theorem 1 itself prints `for k ≥ K`; it does not repeat the domain. Result lines 52–55 accurately expose that division and state every integer in the printed range. No real-exponent extension or proof-derived domain closure is supplied. |
+| Definition closure | These explicit opening-page passages supply the needed meanings of the displayed norm and exponent domain. Result lines 93–96 are supported as to completeness of the quoted statement and its necessary notation only. They do not establish the proof or construction of K. |
+
+The attacks on inequality reversal, missing second expression, changed precision,
+threshold strictness, K/K0 substitution, omitted integer-domain context, and
+unsupported definition closure did not reveal a mismatch. No arithmetic,
+threshold search, counterexample computation, or source-proof verification was
+performed. A full tier-audit checklist and live dependency-standing assessment
+are inapplicable to this focused commission; no ledger was read.
+
+## Source identity and locators
+
+The own image of PDF 1 visibly supplies Wadim Zudilin, the norm-bearing title,
+Journal de Théorie des Nombres de Bordeaux, volume 19, issue 1, year 2007,
+article range 311–323, and the CEDRAM article reference printed on the cover.
+The reference text matches digest line 29; the address was not accessed.
+PDF 2 independently shows the title/author and journal header with 311–323.
+This supports the journal/CEDRAM identity claimed by the cards, without checking
+external publisher assertions, another edition, errata, or redistribution terms.
+
+PDF 1 is an unnumbered cover. PDF 2 has the article-range header, with no
+standalone 311 folio observed. PDF 3 visibly carries 312 and PDF 4 visibly
+carries 313. Thus the exact Theorem 1 locator is independently supported on
+PDF 3/printed 312; the needed notation is on PDF 2. Digest lines 34–43 and
+result lines 79–88 distinguish those observations. The result's identification
+of the opening as p. 311 is explicitly described as an identification from the
+header and following folio, not as a directly seen 311 folio. This review uses
+the PDF-2 locator and the visible header, and does not invent a page offset.
+
+Digest line 32 asserts a total of 14 PDF pages. That total is **unresolved
+holding metadata in this review**: it is not visible on the four selected
+images, was not supplied as a verified total in the immutable input manifest,
+and was not independently queried or inferred. The matching whole-PDF hash
+identifies the held bytes but does not visually certify that count. This is not
+a finding that the count is false. It prevents an unqualified acceptance of that
+metadata item and does not remove the independent documentary FAIL below.
+
+## Decisive documentary defect
+
+**F1 — the two source pages contradict the selected current L229 attribution.**
+
+Digest lines 65–66 say: “Its table row does not name Zudilin or this paper”.
+Result lines 102–104 similarly say: “Its table excerpt does not name this paper”.
+Both descriptions locate identification of this 2007 paper at the source card.
+
+But the exact frozen L229 line 60 contains:
+
+```text
+historical specimen: [Zudilin 2007, Theorem 1](../../../library/zudilin_2007_three_halves_power_bound/theorem_1.md) (author-checked statement only; independent source fidelity pending)
+```
+
+That named link resolves by ordinary relative-path normalization to the very
+result-page subject of this review. The contradiction is explicit in the
+commissioned bytes; it needs no omitted consumer line, author history, proof,
+or family computation. Whatever an earlier row may have said is not this frozen
+subject and was not inspected. The source pages' present descriptions of the
+current table attribution are therefore false as written.
+
+This finding concerns documentary attribution and qualification only. It does
+not assess the L229 table's channel inequality, optimum, equality cases,
+“dead forever” assertion, or m-range. It neither strengthens nor refutes a
+consumer application. No repair was made to either source page or consumer.
+
+The current L229 line-60 attribution itself names the correct source result and
+retains its explicit author-checked/independent-source-fidelity-pending qualifier.
+The L529 lines-330–331 wikilink likewise names the allowed result page and
+explicitly labels it as the historical source statement, author-checked only,
+with independent source fidelity pending. These source-facing clauses do not
+claim a checked consumer application. The truth of L529's generic-frontier,
+schema, no-improvement, and other named published-result assertions was not
+assessed. Historical-specimen identification supplies no application warrant.
+
+## Actual coverage and qualifications
+
+`SOURCE_MAP.md` separates rendered artifacts, displayed images/regions, actual
+text read, and assessed support. All four initial images were displayed in full
+at original detail. The reviewer read all visible content, including the cover
+notices, the full opening historical discussion, Section 2's hypergeometric
+formulas and conditions, and PDF 4's Padé discussion, Remark 1, and formulas.
+Those adjacent contexts are recorded as reading. They were not assessed as
+proofs, historical-result truth, valid generalizations, or inputs to definition
+closure. No required text was illegible or left undeciphered for this comparison;
+the mathematical validity of the contextual passages remains unexamined.
+
+The two complete source pages and both complete allowed excerpts were read.
+Their other claim names, consumer mathematics, no-improvement assertions, and
+2004-source mention were orientation/qualification only. No excluded line or
+reference was followed. The historical author-reading descriptions at digest
+lines 50–59 and result lines 74–96 and 108–109 report an author's prior activity;
+the primary cannot reconstruct that activity, and this reviewer does not certify
+it. In particular, the reviewer's full-page context reading differs from the
+historical crop-based account. The report separately establishes its own reading
+and the literal support actually found.
+
+The frozen cards' pending-independent-fidelity qualifications describe their
+standing at the pin. This review does not edit those records, award a tier,
+verify a source proof, claim a numerical K, verify a small-k range, reopen a
+family boundary, improve a schema, or establish a Collatz conclusion.
+
+## Keepers, reruns, and delivery state
+
+The package retains exact allowed inputs under `inputs/`, the two identity
+manifests, allowed deployed operating copies under `operating/`, the report/map,
+`IMAGE_MANIFEST.json`, all four primary images, and two mechanical helper scripts.
+The delivered reconstruction script was run against the pinned Git inputs;
+every permitted snapshot/excerpt matched. The delivered rendering script was
+run on the exact PDF; its four images are byte-identical to the initial images
+actually displayed. Poppler/pdftoppm 26.07.0 was used at 150 DPI. No OCR or PDF
+text extraction was used. The two rendering passes accessed only pages 1–4.
+
+From an ordinary clone with the pin available, run:
+
+```sh
+python3 reconstruct_inputs.py /path/to/clone /new/path/frozen_inputs
+python3 render_pages.py /new/path/frozen_inputs/collatz/library/zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf /new/path/page_images
+```
+
+The scripts validate inputs and fail on an identity mismatch. A different source
+byte/blob/mode or excerpt makes reconstruction fail; a different PDF fails
+before rendering. These are byte reconstruction and rendering utilities, not
+mathematical verification legs. Reading and clause comparison must still be
+performed by a reviewer. Snapshot inputs allow the assessed content to remain
+available if historical Git objects are later removed; source path, pin, whole
+hashes, and separately labeled excerpt hashes preserve their relation to Git.
+
+All owned tool jobs have settled. No background writer, child, daemon, or
+mathematical evidence process was created. Private scratch retains identity,
+coverage, command, and rendering records; these are not substituted for the
+primary or verdict. No project Git commit, push, merge, hook bypass, canonical
+record edit, or repository/station gate occurred. Final identities and keeper
+bytes were checked before the atomic ready-manifest publication.
+`handoff.ready.json` lists the frozen package paths
+and records private residual files and owned job closure. Lifecycle finish is
+requested only after that delivery boundary; this report does not certify the
+external observation of loop termination. The present FAIL concerns only the
+exact pinned record above.

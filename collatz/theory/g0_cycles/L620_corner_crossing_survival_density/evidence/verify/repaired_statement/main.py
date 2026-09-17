@@ -1,15 +1,15 @@
-"""Replay the unchanged repaired-L620 review package from its exact inputs.
+"""Replay the repaired-L620 review from its exact subject at the pinned revision.
 
-This filing wrapper checks custody and runs the frozen keeper, its negative
-controls, and the frozen author programs/controls. It does not grade the
-report. Default runtime is about two minutes; each leg has a 180-second cap.
---check-custody reads bytes only. --extract requires a new output directory.
+This filing wrapper extracts the nine frozen mathematical inputs with
+``git archive`` at the reviewed revision and runs the frozen keeper, its
+negative controls, and the frozen author programs/controls. It does not grade
+the report. Default runtime is about two minutes; each leg has a 180-second cap.
+--extract requires a new output directory.
 """
 
 import argparse
-import hashlib
-import json
-from pathlib import Path, PurePosixPath
+import io
+from pathlib import Path
 import subprocess
 import sys
 import tarfile
@@ -17,7 +17,19 @@ import tempfile
 
 
 HERE=Path(__file__).resolve().parent
-INVENTORY_SHA256='a5310fc872d5a9a35d65aeaa95a51c32455124e22d5a3feda2469049a60bedf6'
+REVISION='345444af43d907a6f5046a83cb12d469b1a6ff90'
+CLAIM='collatz/theory/g0_cycles/L620_corner_crossing_survival_density'
+SUBJECT=[
+    'collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_index.md',
+    'collatz/theory/g0_cycles/L2_cycle_equation_admissibility/_proof.md',
+    'collatz/theory/g0_cycles/L369_corner_slice_2e58/_index.md',
+    'collatz/theory/g0_cycles/L369_corner_slice_2e58/_proof.md',
+    CLAIM+'/_index.md',
+    CLAIM+'/_proof.md',
+    CLAIM+'/evidence/bracket_check.py',
+    CLAIM+'/evidence/main.py',
+    CLAIM+'/evidence/sigma3_exact.py',
+]
 
 
 def require(condition,message):
@@ -25,69 +37,34 @@ def require(condition,message):
         raise ValueError(message)
 
 
-def digest(data):
-    return hashlib.sha256(data).hexdigest()
-
-
-def archive_members(path):
+def frozen_subject():
+    repo_root=subprocess.run(['git','-C',str(HERE),'rev-parse','--show-toplevel'],check=True,capture_output=True,text=True).stdout.strip()
+    archive=subprocess.run(['git','-C',repo_root,'archive','--format=tar',REVISION,'--',*SUBJECT],check=True,capture_output=True).stdout
     result={}
-    with tarfile.open(path,'r:gz') as archive:
-        for member in archive.getmembers():
-            name=PurePosixPath(member.name)
-            require(member.isfile() and not name.is_absolute() and '..' not in name.parts,'invalid archive member')
-            require(str(name)==member.name and member.name not in result,'ambiguous archive member')
-            require(0 <= member.size <= 1024*1024,'archive member exceeds bounded package size')
-            source=archive.extractfile(member)
+    with tarfile.open(fileobj=io.BytesIO(archive),mode='r:') as members:
+        for member in members.getmembers():
+            if not member.isfile():
+                continue
+            source=members.extractfile(member)
             require(source is not None,'missing archive contents')
             result[member.name]=source.read()
+    require(set(result)==set(SUBJECT),'frozen subject is not complete')
+    print('PASS nine frozen mathematical inputs extracted at revision',REVISION)
     return result
 
 
-def custody():
-    files=archive_members(HERE/'assets/submitted_package.tar.gz')
-    require('INVENTORY.sha256' in files,'missing submitted inventory')
-    inventory=files['INVENTORY.sha256']
-    require(digest(inventory)==INVENTORY_SHA256,'submitted inventory differs')
-    expected={}
-    for line in inventory.decode().splitlines():
-        value,name=line.split('  ',1)
-        name=name.removeprefix('./')
-        require(name not in expected and len(value)==64,'invalid inventory row')
-        expected[name]=value
-    require(set(files)==set(expected)|{'INVENTORY.sha256'} and len(files)==33,'submitted package is not complete')
-    for name,value in expected.items():
-        require(digest(files[name])==value,'changed submitted bytes: '+name)
-    require((HERE/'assets/report.md').read_bytes()==files['report.md'],'loose report differs')
-    require((HERE/'keepers/v3_keeper.py').read_bytes()==files['keepers/v3_keeper.py'],'loose keeper differs')
-    subject=json.loads(files['subject/V3_INPUTS.json'])
-    for item in subject['mathematical_files']:
-        data=files['subject/frozen/'+item['path']]
-        require(len(data)==item['bytes'] and digest(data)==item['sha256'],'frozen mathematical input differs')
-    rules=archive_members(HERE/'assets/frozen_rules.tar.gz')
-    require(set(rules)=={item['path'] for item in subject['rule_files']},'frozen rule input set differs')
-    for item in subject['rule_files']:
-        data=rules[item['path']]
-        require(len(data)==item['bytes'] and digest(data)==item['sha256'],'frozen rule input differs')
-    print('PASS unchanged 32 inventoried files plus inventory, nine mathematical inputs and seven rule inputs')
-    return files,rules
-
-
-def extract(files,rules,target):
+def extract(files,target):
     for name,data in files.items():
-        path=target/name
-        path.parent.mkdir(parents=True,exist_ok=True)
-        path.write_bytes(data)
-    for name,data in rules.items():
-        path=target/'frozen_rules'/name
+        path=target/'subject'/name
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_bytes(data)
 
 
 def replay(target):
-    author=target/'subject/frozen/collatz/theory/g0_cycles/L620_corner_crossing_survival_density/evidence'
+    author=target/'subject'/CLAIM/'evidence'
     jobs=[
-        (target/'keepers/v3_keeper.py',[],0,'V3 KEEPER RESULT: ALL LEGS PASSED'),
-        (target/'keepers/v3_keeper.py',['--negative'],0,'NEGATIVE RESULT: ALL MUTATIONS FLIPPED'),
+        (HERE/'keepers/v3_keeper.py',[],0,'V3 KEEPER RESULT: ALL LEGS PASSED'),
+        (HERE/'keepers/v3_keeper.py',['--negative'],0,'NEGATIVE RESULT: ALL MUTATIONS FLIPPED'),
         (author/'main.py',[],0,'ALL CHECKS PASSED'),
         (author/'sigma3_exact.py',[],0,'RESULT: ALL CHECKS PASSED'),
         (author/'sigma3_exact.py',['--mutate'],1,'ANCHOR-sigma1'),
@@ -106,19 +83,16 @@ def replay(target):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--check-custody',action='store_true')
     parser.add_argument('--extract',type=Path)
     args=parser.parse_args()
-    files,rules=custody()
+    files=frozen_subject()
     if args.extract:
         args.extract.mkdir(parents=True,exist_ok=False)
-        extract(files,rules,args.extract)
-        print('Extracted unchanged subject and review inputs to',args.extract)
-    if args.check_custody:
-        return
+        extract(files,args.extract)
+        print('Extracted the frozen subject to',args.extract)
     with tempfile.TemporaryDirectory(prefix='l620_repaired_replay_') as temporary:
         target=Path(temporary)
-        extract(files,rules,target)
+        extract(files,target)
         replay(target)
 
 

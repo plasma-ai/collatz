@@ -43,20 +43,21 @@ it; a Crossref search returned no DOI, and the Russian original in Trudy
 Matematicheskogo Instituta imeni V. A. Steklova 224 was not located, so its
 pagination is omitted. The inspected copy is the arXiv post
 (`https://arxiv.org/pdf/1603.04212v1`, stamped "arXiv:1603.04212v1 [math.GR] 14
-Mar 2016", dated March 15, 2016 on its first page), held here as
+Mar 2016", dated March 15, 2016 on its first page). Held as
 [ceccherini_grigorchuk_delaharpe_1999_amenability.pdf](ceccherini_grigorchuk_delaharpe_1999_amenability.pdf):
 504,375 bytes, SHA-256
-`9e4ddbf71219b16e3e17ae92972fcc2aaf9b3919fad58f4de1bce6c995e91804`, 52 pages
-with a reliable text layer; the statements below were read on the page images,
-and page numbers are the arXiv copy's. Its footnote 1 (page 2) states: "This
-post on arXiv is the published version (Proc. Steklov Inst. Math. 224 (1999),
-57–97) with the following changes: (i) the caution following Definition 28, (ii)
-the addition of a missing hypothesis in Proposition 38 (we are grateful to
-Volker Diekert for having pointed out this omission to us), (iii) the updating
-of some references, and (iv) the correction of a few minor typos. Moreover, we
-have collected comments on several items in a new Chapter VI, after the first
-list of references." None of the changed items is consumed. The Steklov print
-was not inspected. The pages read carry no printed usage notice.
+`9e4ddbf71219b16e3e17ae92972fcc2aaf9b3919fad58f4de1bce6c995e91804`. It has
+52 pages with a reliable text layer; the statements below were read on the
+page images, and page numbers are the arXiv copy's. Its footnote 1 (page 2)
+states: "This post on arXiv is the published version (Proc. Steklov Inst. Math.
+224 (1999), 57–97) with the following changes: (i) the caution following
+Definition 28, (ii) the addition of a missing hypothesis in Proposition 38 (we
+are grateful to Volker Diekert for having pointed out this omission to us),
+(iii) the updating of some references, and (iv) the correction of a few minor
+typos. Moreover, we have collected comments on several items in a new Chapter
+VI, after the first list of references." None of the changed items is consumed.
+The Steklov print was not inspected. The pages read carry no printed usage
+notice.
 
 ## Digest and reading status
 

@@ -155,7 +155,11 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    source and run recipes leaked exactly there), is free of other-world
    references: absolute home paths (a leading slash before `Users/` or `home/`),
    the private temp root, and cross-world node estate paths (a dotted node name
-   under the estate directory). Private runtime data must not appear in the
+   under the estate directory; a path anchored to a revision in `git show` form,
+   `<rev>:` immediately before it, names the path at that commit and passes; a
+   bracketed name under the estate directory is a placeholder whatever it holds
+   and passes, and a retained copy that brackets a real node name records the
+   substitution on its home page). Private runtime data must not appear in the
    publication tree. Outside a Git checkout the tracked-file sweep is skipped
    with a note.
 

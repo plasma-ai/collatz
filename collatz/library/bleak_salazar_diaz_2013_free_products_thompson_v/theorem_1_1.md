@@ -40,17 +40,16 @@ result, states that Z^2 * Z does not embed in FPV.
 
 **Read status: claims checked; proof not verified.** The statement, the
 two class definitions and the consequence sentence were read on the page
-image of page 1 of arXiv:0911.0979v1 (SHA-256 `949433a1…`, identified on
-the source digest), Theorem 1.2 and Lemma 1.3 on page 2, and the proof
-"(of Lemma 1.3 and therefore of Theorem 1.1)" on page 11: by Corollary
-3.7 every group in A is isomorphic to a demonstrative subgroup of V
-(Section 3.2, page 9), copies G_0 and H_1 with demonstration nodes 0 and
-1 move the left and right halves of the Cantor set across each other, so
-the Ping-Pong Lemma 3.1 (page 8) gives the free product, with a separate
-tree-pair computation for Z_2 * Z_2. The lemmas behind Corollary 3.7
-(Lemmas 3.2–3.6) were not read. The version of record was not inspected
-and may number or phrase the statement differently; its abstract lists
-the free group on two generators among the demonstrative subgroups.
+image of page 1 of arXiv:0911.0979v1 (identified on the source digest),
+Theorem 1.2 and Lemma 1.3 on page 2, and the proof "(of Lemma 1.3 and therefore
+of Theorem 1.1)" on page 11: by Corollary 3.7 every group in A is isomorphic to
+a demonstrative subgroup of V (Section 3.2, page 9), copies G_0 and H_1 with
+demonstration nodes 0 and 1 move the left and right halves of the Cantor set
+across each other, so the Ping-Pong Lemma 3.1 (page 8) gives the free product,
+with a separate tree-pair computation for Z_2 * Z_2. The lemmas behind Corollary
+3.7 (Lemmas 3.2–3.6) were not read. The version of record was not inspected and
+may number or phrase the statement differently; its abstract lists the free
+group on two generators among the demonstrative subgroups.
 
 In the corpus,
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ambient_class_transposition_sandwich/_index|L526's

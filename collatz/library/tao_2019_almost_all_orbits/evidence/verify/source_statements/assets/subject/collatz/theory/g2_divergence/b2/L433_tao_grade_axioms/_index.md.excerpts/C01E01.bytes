@@ -1,0 +1,22 @@
+**Significance.** This claim is the root of the Tao-grade layer of the b2
+constraint atlas. The statistics-only interface of
+[[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (Ax1 counting, Ax2
+branch geometry, Ax3 itinerary equidistribution) carries no 3-adic
+structure, and Tao's almost-bounded-values mechanism (arXiv 1909.03562;
+[[library/tao_2019_almost_all_orbits/_index|the analytic shelf's held Tao card
+grounds the mechanism this layer axiomatizes -- the method modeled,
+not a proof dependency]])
+consumes exactly such structure: Syracuse random variables are residues
+mod 3^m driven by the itinerary. Ax4 adds the minimal structure map that
+makes those objects exist -- an exact 3-adic phase equivariant under the
+two branches -- and Ax5 adds the joint counting that makes starting
+residues statistically independent of itinerary words. Everything else
+the mechanism names at class level is DERIVED here: the composition
+algebra (L1), the universal offset functionals and their beta-scaling
+(L1b), the degeneration when beta is not a unit (L1c), totality of the
+Syracuse gap decomposition above the drift floor (L2), well-definedness
+of logarithmic density (L3), and permanent unit support of the phase
+(L5). The consumption map onto Tao's argument, the per-member compliance
+verdicts, and the boundary consequences are the downstream claims of the
+cluster (filed beside this one in b2/).
+

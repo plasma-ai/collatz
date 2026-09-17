@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:49:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g1_tower
@@ -187,8 +187,8 @@ archimedean carrier (Ddamulira–Luca–Rakotomalala), the Yu-lineage
 2-adic bound (de Weger, CWI Tract 65), and Bugeaud–Laurent's
 sharper two-log 2-adic bound — with source-literal specializations,
 three consumer interfaces (C1–C3), the degenerate-case ledger, and
-SHA-256 source pins. Consumed as published; single-source import on
-each leg. Map: none consumed.
+the held library sources. Consumed as published; single-source import
+on each leg. Map: none consumed.
 
 [[theory/g1_tower/L592_moving_threshold_bridge_height/_index|L592_moving_threshold_bridge_height/]]: L592 (the moving-threshold bridge-height law; candidate proof,
 import-conditional on u ≠ 1 via L591's C1, the u = 1 face on L328
@@ -326,7 +326,7 @@ value-transfer lemma behind T-side L29(i) uses. Map: T.
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611_ess_uniform_count_import_row/]]: L611 (the ESS/Evertse-Győry uniform-count import row): the
 coefficient-uniform bound for nondegenerate solutions of a linear
 equation in a finite-rank multiplicative group, with the exact
-exp((6n)^(3n)(r+1)) constant, source pins, a primary-source
+exp((6n)^(3n)(r+1)) constant, held library sources, a primary-source
 transcription, and the bridge-count specialization constants.
 Imported as published; no height or location bound. Map: none.
 

@@ -16,4 +16,4 @@ updated: 2026-09-11T06:52:17Z
 ***
 
 Each retained examination identifies its exact subject, original decision,
-reading boundary and byte-preserving custody.
+reading boundary and preserved reviewed pages.

@@ -44,21 +44,20 @@ No full copy is held. Springer's article page and its
 `content/pdf/10.1007/BF01168299.pdf` both answer a plain HTTP client
 with a JavaScript "Client Challenge" shell (3,038 bytes), so the full
 text was not reached. Springer's free first-page preview
-(`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`,
-94,149 bytes, SHA-256
-`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`)
+(`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`)
 carries article pages 199–200 as page images with an OCR layer that
-garbles the mathematics; the reading below is from the images. The
+garbles the mathematics; the reading below is from the images. Held as
+[vaananen_wallisser_1989_tschakaloff_independence_preview.pdf](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf):
+94,149 bytes, SHA-256
+`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`. The
 DigiZeitschriften digitization of Manuscripta Mathematica holds the
 article as `https://www.digizeitschriften.de/id/365956996_0065|log16`
 (its full-text search returns the title with hits on pages 201, 205 and
 210), but its viewer and image routes do not serve the page images to a
 non-browser client, so pages 201–212 were not inspected; a browser
 session or institutional access may reach them.
-The ramp lead records a SHA-256 (`420703b1…`) for the scan it read;
-that scan is not committed and was not available here. The
-[two-page preview](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf)
-is bundled; the card remains unread.
+The scan the ramp lead read is not committed and was not available here.
+Only the two-page preview is bundled; the card remains unread.
 
 ## Digest and reading status
 

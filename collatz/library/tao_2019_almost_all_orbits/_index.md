@@ -38,8 +38,9 @@ separated from the corpus's class variables and unresolved imports.
 [[library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf|tao_2019_almost_all_orbits.pdf]] is the canonical source.
 
 The held object is the 58-page arXiv:1909.03562v7 PDF, whose first
-page is stamped **16 July 2026**. Its filename is preserved; its size is
-1,774,306 bytes and its SHA-256 is
+page is stamped **16 July 2026**. Its filename is preserved. Held as
+[tao_2019_almost_all_orbits.pdf](tao_2019_almost_all_orbits.pdf): 1,774,306
+bytes, SHA-256
 `62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e`.
 The version-specific primary reference is
 [arXiv:1909.03562v7](https://arxiv.org/abs/1909.03562v7).

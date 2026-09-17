@@ -38,9 +38,10 @@ upgrade the all-parts package and does not attach to later repaired bytes.
 The preserved exact legs are `cycle2_lot_b_cyclic_q.py`,
 `cycle2_lot_b_docket_presence.py`, and
 `cycle2_lot_b_prune_mutation.py`. The latter two target a `git archive` of the
-frozen pin. They are byte-identical adoptions of the verify steward's
-child-memory harness originals `lot_b_cyclic_q`, `lot_b_docket_presence`, and
-`lot_b_prune_mutation`.
+frozen pin; the carrier census also compares the lead page and its
+`evidence/main.py` byte-for-byte with `git show 481aa091:<path>`. They adopt
+the verify steward's harness originals `lot_b_cyclic_q`,
+`lot_b_docket_presence`, and `lot_b_prune_mutation`.
 Representative reruns from the repository root:
 
 ```sh

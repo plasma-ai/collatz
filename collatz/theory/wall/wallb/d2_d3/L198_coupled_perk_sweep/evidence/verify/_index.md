@@ -46,7 +46,13 @@ location-adaptations: the repo root is resolved via
 climb, and the printed rerun instructions (`README.txt` and
 `run_all.sh`'s header comment) name the adopted committed path where
 the seed named the verifier workspace path. The graded report is
-preserved beside the legs as `report.txt`.
+preserved beside the legs as `report.txt`. Revision
+`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
+history. The reviewed pages at it are preserved as plain files under
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
+`evidence__index.md.txt` and `evidence_main.py.txt`, each mapped to its
+original path in `provenance.json` there; the author program that leg 5
+replays is the archive in `../assets/frozen_author_rerun/`.
 
 **What it re-establishes.** Exact traversal completeness at the fiber
 boundaries for all three s1 schedules (three independent routes agreeing

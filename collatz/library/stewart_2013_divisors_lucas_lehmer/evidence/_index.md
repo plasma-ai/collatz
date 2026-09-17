@@ -16,4 +16,4 @@ updated: 2026-09-11T11:19:34Z
 
 ***
 
-[[library/stewart_2013_divisors_lucas_lehmer/evidence/verify/theorem_1/_index|The Theorem 1 record preserves a scoped source-statement examination and its exact inputs]]. Its custody and fidelity limits remain distinct from proof or application verification.
+[[library/stewart_2013_divisors_lucas_lehmer/evidence/verify/theorem_1/_index|The Theorem 1 record preserves a scoped source-statement examination and its exact inputs]]. Its fidelity limits remain distinct from proof or application verification.

@@ -29,7 +29,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 from collections import Counter, defaultdict
 from dataclasses import dataclass
@@ -602,7 +601,6 @@ def main() -> int:
     args = ap.parse_args()
     result, ord_memory, v3_table, exit_tree = census(args.seed_max, args.step_cap)
     result["pilot"] = pilot()
-    result["source_sha256"] = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     result["status"] = (
         "PASS"
         if result["status"] == "PASS"

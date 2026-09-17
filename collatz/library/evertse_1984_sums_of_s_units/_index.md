@@ -42,28 +42,26 @@ bibliographic query returns no record for the article and the Numdam catalog
 record carries none.
 
 The inspected copy is the Numdam digitization (21 PDF pages: the repository
-cover and journal pages 225–244; 1,228,674 bytes; SHA-256
-`5b02e0e31c546f7f8c6c34071b2caa4d7137be24f16d11d483cdcc65377b2f6d`), reached
-from the [catalog record](https://www.numdam.org/item/CM_1984__53_2_225_0/)
-through its PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`).
-It is bundled as
-[the inspected digitization](evertse_1984_sums_of_s_units.pdf);
-the hash identifies the bytes the reading below
-used and matches the pin recorded on L580's evertse_primary_pass lead. Its
-cover carries this notice, quoted verbatim: "© Foundation Compositio
-Mathematica, 1984, tous droits réservés. L’accès aux archives de la revue
-« Compositio Mathematica » (http://http://www.compositio.nl/) implique
-l’accord avec les conditions générales d’utilisation
-(http://www.numdam.org/conditions). Toute utilisation commerciale ou
-impression systématique est constitutive d’une infraction pénale. Toute copie
-ou impression de ce fichier doit contenir la présente mention de copyright."
-(© Foundation Compositio Mathematica, 1984, all rights reserved. Access to the
-archives of the journal "Compositio Mathematica" implies agreement with the
-general conditions of use. Any commercial use or systematic printing
+cover and journal pages 225–244), reached from the
+[catalog record](https://www.numdam.org/item/CM_1984__53_2_225_0/) through its
+PDF link (`https://www.numdam.org/item/CM_1984__53_2_225_0.pdf`). Held as
+[evertse_1984_sums_of_s_units.pdf](evertse_1984_sums_of_s_units.pdf): 1,228,674
+bytes, SHA-256
+`5b02e0e31c546f7f8c6c34071b2caa4d7137be24f16d11d483cdcc65377b2f6d`. It is
+the copy L580's evertse_primary_pass lead read. Its cover carries this notice,
+quoted verbatim: "© Foundation Compositio Mathematica, 1984, tous droits
+réservés. L’accès aux archives de la revue « Compositio Mathematica »
+(http://http://www.compositio.nl/) implique l’accord avec les conditions
+générales d’utilisation (http://www.numdam.org/conditions). Toute utilisation
+commerciale ou impression systématique est constitutive d’une infraction pénale.
+Toute copie ou impression de ce fichier doit contenir la présente mention de
+copyright." (© Foundation Compositio Mathematica, 1984, all rights reserved.
+Access to the archives of the journal "Compositio Mathematica" implies agreement
+with the general conditions of use. Any commercial use or systematic printing
 constitutes a criminal offence. Every copy or printout of this file must carry
 this copyright notice.) The card records the notice as printed and infers no
-license from it. The embedded text layer drops every display, so the
-statements below were read on the page images.
+license from it. The embedded text layer drops every display, so the statements
+below were read on the page images.
 
 ## Digest and reading status
 

@@ -3,7 +3,8 @@
 
 Unlike the primary certificate's direct atanh(1/2) expansion for ln 3,
 this checker uses ln 3 = ln 2 + 2*atanh(1/5).  It independently rebuilds
-the spine and compares a pinned transition digest.
+the spine and compares the digest of the recomputed transition records with
+its expected value.
 """
 
 from __future__ import annotations
@@ -15,6 +16,8 @@ import sys
 from pathlib import Path
 
 
+# SHA-256 of the compact JSON serialization of the 648 computed
+# transition rows.
 EXPECTED_DIGEST = "8ab253d3b55a8767568b7948c9f2cc6f87148054beb406781c15e0adb897b471"
 
 

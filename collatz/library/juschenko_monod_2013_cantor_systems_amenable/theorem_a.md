@@ -43,15 +43,14 @@ gives full weight to the collection of sets containing 0.
 
 **Read status: claims checked; proof not verified.** The three
 statements and the definitions were read on the page images of pages 1–2
-of arXiv:1204.2132v3 (SHA-256 `031fb3d1…`, identified on the source
-digest). The proof of Theorem A stands on page 10: Lemma 4.2 (page 9)
-shows that for minimal T the injective image pi_p of the topological full
-group in W(Z), given by g(T^j p) = T^{pi_p(g)(j)} p for a point p, has the
-ubiquitous pattern property; Lemma 4.1 (page 9) makes the stabilisers of
-the sets E△N locally finite; Proposition 3.3 (page 8) then yields
-amenability from the invariant mean of Theorem C, whose construction is
-Sections 2–3. None of this was read beyond the statements. The paper
-itself notes (page 1) that the statement fails for the full group of two
+of arXiv:1204.2132v3 (identified on the source digest). The proof of Theorem A
+stands on page 10: Lemma 4.2 (page 9) shows that for minimal T the injective
+image pi_p of the topological full group in W(Z), given by g(T^j p) =
+T^{pi_p(g)(j)} p for a point p, has the ubiquitous pattern property; Lemma 4.1
+(page 9) makes the stabilisers of the sets E△N locally finite; Proposition 3.3
+(page 8) then yields amenability from the invariant mean of Theorem C, whose
+construction is Sections 2–3. None of this was read beyond the statements. The
+paper itself notes (page 1) that the statement fails for the full group of two
 commuting homeomorphisms.
 
 In the corpus,

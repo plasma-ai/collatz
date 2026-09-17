@@ -17,8 +17,7 @@ refute source fidelity, neither report grading nor a whole-statement audit.
 
 Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`.
 Frozen tree: `85869bd5102441a32d4dc9ba33ce7eeb6cf000e9`.
-The supplied `INPUT_MANIFEST.json` is 18,911 bytes, SHA-256
-`ef7415e486a01a1743c0ddf385e68dcbc69e7e4be3e27b7ec711ed06bbacca3a`.
+The supplied `INPUT_MANIFEST.json` is 18,911 bytes.
 The accompanying `SOURCE_MAP.md` gives every exact input identity, excerpt range,
 actual read, mechanical check, source locator, and reconstruction instruction.
 
@@ -30,8 +29,7 @@ The consumer subject is only the 457-byte attribution prefix [22598,23055) of
 Only its inclusive lines 431–439 were read; bytes [23055,23206) were read as
 application-boundary context and receive no verdict. The sole primary input is
 `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf`:
-108,570 bytes, SHA-256
-`e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`.
+108,570 bytes.
 Only full PDF file page 1 was rendered and read.
 
 This review context has neither authored nor collaborated on the subject and

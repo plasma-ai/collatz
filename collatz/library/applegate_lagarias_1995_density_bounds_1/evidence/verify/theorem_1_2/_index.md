@@ -2,7 +2,7 @@
 name: library/applegate_lagarias_1995_density_bounds_1/evidence/verify/theorem_1_2
 desc: |
   Scoped source-statement review of Applegate-Lagarias I Theorem 1.2,
-  with exact original products, separate input supplements and custody maps.
+  with its original report, source map and preserved reviewed pages.
 tags: []
 sources: []
 created: 2026-09-11T10:54:45Z
@@ -25,22 +25,27 @@ refutation of those attributions. It is not a verification of the theorem's
 mathematical truth, source proof, consumer application or any Collatz claim tier.
 
 The exact subject revision is
-`f298f5c78deb1085c381fbc8b23a008d693c4555`, tree
-`35f8f4f38e664c6eca181e064e51a59cc995758c`. The original report identifies the
+`f298f5c78deb1085c381fbc8b23a008d693c4555`. The original report identifies the
 source card as I (lines 1–83), extraction as R (1–100), and the named consumer
-as C. These are coordinates in the retained original bytes, before the added
-retention notices and any generated navigation.
+as C. These are coordinates in the reviewed bytes, before the added retention
+notices and any generated navigation.
 
-| Original subject | Bytes | SHA-256 |
-| --- | ---: | --- |
-| source `_index.md` | 4092 | `de2bd0269520d71481a653c34455fc278969cb39eb8e1cba386853853f1a5bc2` |
-| `theorem_1_2.md` | 4416 | `f17281518b4ad5b2140c8dccfa1748a29255e38e2053d90262c393bade2b6ae7` |
-| complete consumer input | 7023 | `55fe98b050fb0159714dce619ed2ca0299a29b4a5695aefbfb0bbc6cdf004b5f` |
+That revision is not in the repository's history, so the two reviewed source
+pages are preserved as plain files under [`assets/subject/`](assets/subject/),
+at their repository-relative paths of that revision:
+[`_index.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_1/_index.md.txt)
+and
+[`theorem_1_2.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_1/theorem_1_2.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the source card's own provenance line for the held PDF as it stood at
+that revision. The held PDF is the one on the source card.
 
 The consumer is
 `research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`.
-Its complete bytes are retained as a separate identity supplement; that
-preservation does not expand the examination's consumer read set.
+Its bytes at the reviewed revision are identical to that file at main revision
+`71e3260b36f0`, so `git show 71e3260b36f0:collatz/research/g2_divergence/b1/asymptotic_size_floor_l83/leads/tree_search_cycle_root/_index.md`
+recovers the reviewed consumer; that recoverability does not expand the
+examination's consumer read set.
 
 ## Assessment and unassessed clauses
 
@@ -73,8 +78,7 @@ this examination. The full source-map table retains all such qualifications.
 
 ## Rendered, displayed, read and assessed
 
-The retained primary is 1,344,584 bytes, SHA-256
-`9bc0d367b297607f8f080faf0dd43a9edf7b6f6cd7650a4afb0ce3eae0f3ebd6`.
+The retained primary is the held PDF on the source card, 1,344,584 bytes.
 The examiner independently rendered only PDF pages 1 and 3 (printed 411 and 413)
 and displayed each complete 1190 × 1700 image at 170 dpi. Every visible text
 block was read, including the neighboring introductory, conjectural, tree,
@@ -85,79 +89,33 @@ verdict for adjacent material. PDF page 2 and all other pages were excluded.
 The report records a second mechanical render of those same two pages with
 identical PNG bytes; the duplicate images were not redisplayed. No crop, OCR or
 PDF text aid was used. This broader reviewer reading is separate from the
-historical author's reported upper-page inspection. Image identities preserve
-the displayed bytes; rendering history is examiner-attributed rather than
-independently replayed by this custody record.
+historical author's reported upper-page inspection. Rendering history is
+examiner-attributed rather than independently replayed by this record.
 
-## Exact original products and separate supplements
+## Preserved records
 
-[The original report](assets/REPORT.md.txt.gz) and
-[the complete source map](assets/SOURCE_MAP.md.txt.gz) are lossless gzip copies.
-Their original bytes are also members of
-[the original return archive](assets/original_return.tar.gz).
+[The original report](assets/REPORT.md.txt) and
+[the complete source map](assets/SOURCE_MAP.md.txt) are the examiner's
+documents; every comparison row, read-scope statement and finding is theirs.
+The source map's input inventory lists the mathematical inputs only; the
+operating-environment files the examiner could read (repository instructions,
+wiki conventions, campaign guides and the deployed node files) are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The reviewed source pages are preserved under
+`assets/subject/` as described above.
 
-| Original record | Decoded bytes | SHA-256 |
-| --- | ---: | --- |
-| REPORT.md | 15874 | `2f085281d6131305c9e944e9dd1dadd662ddad5fc2a4d0eb87ab92addf9e8cec` |
-| SOURCE_MAP.md | 17346 | `d5856352ad16b134a960163a335eb74bdc90c3fccddd279adfed531b9d045a5d` |
-| handoff.ready.json | 10632 | `84a3d732010b30e15f43c0731f9f235000e7f242dbd27baa0fa8147689e0ff18` |
+The examiner's two page images, the identity manifests, the rebuild helper and
+the delivery records from the original return are not retained. The report's
+mentions of them describe the original delivery; the images are reproducible
+from the held PDF at the recorded pages and resolution, and the helper was
+never mathematical evidence. C41–60 remains described by the report as an
+aggregate with the separate assessed 41–51 and unassessed 52–60 partitions;
+byte offsets and original line bounds stay explicit in the source map.
 
-The original archive preserves exactly 22 ready-listed payloads plus the
-separate original ready marker: **23 files, 2,103,497 bytes**. It retains the
-full report/map, both manifests, exact frozen input files and four labeled
-excerpts, both primary images, original helper and original delivery record.
-All original file modes are 0444; the original directory modes 0555 are recorded
-separately in [the member map](assets/original_return.members.json).
-No original product or original mode has been normalized or repaired.
+## Limits
 
-[The separate supplement](assets/supplemental_inputs.tar.gz) contains
-**12 files, 168,645 bytes**: the whole reviewed consumer and catalog inputs,
-plus ten operating-input bodies absent from the original return. The original
-operating manifest supplies their original declared byte identities. These
-copies are explicitly supplemental, not examiner-original return members.
-Their frozen custody-copy modes 0444 are preserved by
-[their separate map](assets/supplemental_inputs.members.json); a custody-copy
-mode is distinct from a Git source mode or a historical deployment permission.
-
-[RETENTION.json](assets/RETENTION.json) maps all eleven whole-Git inputs,
-four exact LF-preserving slices and ten operating bodies to local archive
-members. C41–60 is retained as an aggregate as well as the separate assessed
-41–51 and unassessed 52–60 partitions. The holding-policy body is the exact
-original catalog slice 971–1014 after separator 970. Byte offsets and original
-line bounds remain explicit; no disjoint ranges are joined without labels.
-
-## Portable custody procedure
-
-The [custody helper](assets/repack_archives.py) uses only Python's standard
-library. It checks member census, modes and byte hashes; original ready and
-manifest bindings; Git blob identities reconstructed from retained whole-file
-bytes; all four original slices; operating identities; and decoded report/map
-bytes. It reads neither a historical worktree nor a private runtime directory.
-It performs no primary rendering, semantic inspection or archived-code execution.
-
-From the repository root, its default operation is read-only:
-
-```sh
-python3 collatz/library/applegate_lagarias_1995_density_bounds_1/evidence/verify/theorem_1_2/assets/repack_archives.py
-```
-
-To obtain ordinary files, pass `--extract-to /path/to/new/packet`. To reproduce
-the two tar.gz archives and two report/map gzip files, pass
-`--repack-to /path/to/new/repacked`. Each destination must not exist and its
-parent must already exist. Extraction keeps original and supplemental trees
-separate and restores the declared custody file/directory modes. Neither mode
-executes an original helper. Tar entries use sorted regular-file names, fixed
-owner/time metadata and the recorded file modes; gzip metadata is fixed.
-Compressed bytes can vary with Python/zlib versions, while decoded tar, member
-and report/map bytes remain the custody invariants.
-
-## Custody limits
-
-The archives and maps preserve the declared original review products and
-separately labeled supplements. Byte checks do not certify historical reviewer
-eligibility, subscription isolation, process closure, rendering, billing or
-completeness of private runtime records. Dated external operational records
-remain separate and are not required for this corpus custody procedure.
-Historical machine paths and invocation identifiers inside unchanged originals
-are provenance text; local reconstruction uses the relative member routing.
-No original source, review product, helper or mode is silently repaired.
+Retention does not certify historical reviewer eligibility, subscription
+isolation, process closure, rendering, billing or completeness of private
+runtime records. Dated external operational records remain separate and are
+not required for this record. Historical machine paths and invocation
+identifiers inside the original documents are provenance text.

@@ -12,14 +12,12 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T15:48:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/evidence
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/_index|..]]
-
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/evidence/DIGESTS.txt|DIGESTS.txt]]: ...
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/orbit_selection_functional/evidence/independent_recurrence.py|independent_recurrence.py]]: ...
 

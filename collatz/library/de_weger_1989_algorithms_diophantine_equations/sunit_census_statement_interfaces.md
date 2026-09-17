@@ -15,10 +15,8 @@ updated: 2026-09-14T00:00:00Z
 
 These are source-attributed statements from B.M.M. de Weger,
 *Algorithms for Diophantine Equations*, CWI Tract 65 (1989), ISBN
-90 6196 375 3. The [source card](_index.md) records the edition and holding;
-the [held scan](de_weger_1989_algorithms_diophantine_equations.pdf) has
-14,251,605 bytes, SHA-256
-`581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c`.
+90 6196 375 3. The [source card](_index.md) records the edition and holding
+of the [held scan](de_weger_1989_algorithms_diophantine_equations.pdf).
 It has 216 physical file pages. Printed pages 1–103 correspond to file pages
 8–110, printed 106–203 to file 111–208, and printed 205–212 to file 209–216.
 Printed 104–105 and 204 are absent. Page references below name both systems.
@@ -419,8 +417,7 @@ The [pillai_source_pass citation](../../research/g1_tower/bounded_recycling_excl
 names these results as bounds and finished censuses. The comparison here is
 limited to its six-line passage, lines 57–62 at revision
 `ef9869617fe97a09087916dd75606907577a29d6`: bytes `[2761,3176)`,
-415 bytes, SHA-256
-`82a83e7c08bc0ccd9d0b9915e01a5d1c17c058b241199846d9d428e94b51d8b9`.
+415 bytes.
 The whole consumer and its mathematical argument are not assessed. Each
 quoted fragment below is evaluated only as a source-use clause.
 

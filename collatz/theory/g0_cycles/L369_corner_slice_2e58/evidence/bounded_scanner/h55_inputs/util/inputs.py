@@ -1,6 +1,5 @@
-"""Pinned numerical premise and h55 band geometry; no orbit discovery code."""
+"""Shared numerical premise and h55 band geometry; no orbit discovery code."""
 
-import hashlib
 import importlib.util
 import json
 from functools import lru_cache
@@ -17,10 +16,6 @@ A = 325919355854421968365
 T220 = 18930940399825943773785868528385173381412855408591382486875209016615974114677694156619185
 TOP = F + (1 << H)
 ODDS = 1 << (H - 1)
-PINS = {
-    SCANNER / 'util/certified.py': 'c1bfb9091bc7d023a7ee807e2d94de42097b4e694fafe2d1ed2408f1c0a3995b',
-    SCANNER.parent / 'util/corner_kernel.py': '7dc9324029f71ab0f32f863878fa8bd7b96a94654104f7c067984457a8d9162b',
-}
 
 
 def require(condition, message):
@@ -36,9 +31,6 @@ def canonical(value):
 @lru_cache(maxsize=1)
 def constants():
     """Re-execute the accepted derivation once in each new process."""
-    for path, digest in PINS.items():
-        require(hashlib.sha256(path.read_bytes()).hexdigest() == digest,
-                f'numerical premise identity changed: {path.name}')
     path = SCANNER / 'util/certified.py'
     spec = importlib.util.spec_from_file_location('_h55_numerical_premise', path)
     module = importlib.util.module_from_spec(spec)

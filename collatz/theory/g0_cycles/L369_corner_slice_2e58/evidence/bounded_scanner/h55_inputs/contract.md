@@ -2,7 +2,7 @@
 name: theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/contract
 title: h55 numerical input contract
 desc: |
-  Exact h55 domain, pinned numerical derivation, complete PINCH-complement
+  Exact h55 domain, shared numerical derivation, complete PINCH-complement
   enumeration, DIP/BUDGET/S wire semantics, checker acceptance, bounded
   discovery, incomplete custody, controls, and reproduction commands.
 created: 2026-09-13T04:56:25Z
@@ -46,14 +46,8 @@ These are exactly the integers in `(T', T'+2^55]`.
 
 The common numerical premise is the behavior of the retained
 [constant adapter](../util/certified.py) and
-[corner kernel](../../util/corner_kernel.py), pinned by the new
-[input adapter](util/inputs.py) to these SHA256 identities:
-
-| Source relative to L369 evidence | SHA256 |
-| --- | --- |
-| `bounded_scanner/util/certified.py` | `c1bfb9091bc7d023a7ee807e2d94de42097b4e694fafe2d1ed2408f1c0a3995b` |
-| `util/corner_kernel.py` | `7dc9324029f71ab0f32f863878fa8bd7b96a94654104f7c067984457a8d9162b` |
-
+[corner kernel](../../util/corner_kernel.py), which the new
+[input adapter](util/inputs.py) imports from the repository tree by path.
 Both files remain accessible in the ordinary repository tree. No private
 archive, Git revision lookup, stored success banner, or decimal approximation
 is required. The adapter imports only Python standard-library modules and that
@@ -167,7 +161,7 @@ replay both walked 134989325 odd steps. On the measured workstation discovery
 took about seven seconds, compression and setup several seconds, and replay
 about half a minute; timings are diagnostics, not acceptance conditions.
 
-## Wire format and byte identity
+## Wire format and stored bytes
 
 `case_2e55.json` is UTF-8 JSON with exactly `format`, `input`, and `accounting`.
 The format is `L369_BOUNDED_V2`. All baseline field names and types are kept,
@@ -192,14 +186,10 @@ truncated, omitted, duplicate, extra, or wrongly ordered records fail. A
 truncated gzip member is not valid EOF. As in the baseline, gzip zero padding
 and concatenated members are permissible only if the entire decompressed stream
 is exactly the required stream. Generation emits one member with timestamp
-zero and no embedded filename. Compressed-byte identity is pinned to the actual
-stored file; a different compression-library version need not reproduce the
-same compressed bitstream to reproduce every mathematical record.
-
-| File | SHA256 of stored bytes |
-| --- | --- |
-| `case_2e55.json` | `0b3fcb3fcee79680400341f783fbd0612be625c5211290bd490ccafe01673b32` |
-| `case_2e55.tsv.gz` | `959d3a6872bb87f059318a7b60d49393c3a5173af3fef5e43d80c34213d5ac33` |
+zero and no embedded filename. A different compression-library version need
+not reproduce the same compressed bitstream to reproduce every mathematical
+record; a regenerated pair is therefore a different input for a consumer that
+binds the stored bytes.
 
 A downstream symbolic v2 manifest must bind the actual pair's bytes and sizes,
 then check numerical constants, accounting, complete expected membership, and

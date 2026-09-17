@@ -25,14 +25,44 @@ selected source-facing consumer notes at subject
 **8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498**. This preserves that disposition;
 it is not a new examination, a proof certificate or a claim/tier promotion.
 
-The [original report](assets/REPORT.md.txt.gz) and
-[original source map](assets/SOURCE_MAP.md.txt.gz) are complete, unchanged
-UTF-8 bytes under gzip, also present in the
-[original return archive](assets/original_return.tar.gz). The
-[retention metadata](assets/RETENTION.json) records exact identities and
-portable archive/member mappings. The source page's later documentary
-status changes do not replace the exact examined source snapshots retained
-in that archive.
+The [original report](assets/REPORT.md.txt) and
+[original source map](assets/SOURCE_MAP.md.txt) are the report and source map
+as the reviewer wrote them, findings theirs. The source page's later
+documentary status changes do not replace the exact examined source snapshots
+preserved under `assets/subject/`.
+
+## Reviewed subject
+
+Revision `dbf627eff7ec6344598667c63f933f33c0348eab` is not in this
+repository's history. The exact pages the reviewer read are preserved as plain
+files under [`assets/subject/`](assets/_index.md) at their repository-relative
+paths at that revision, with `.txt` appended to the Markdown filenames, byte
+for byte as reviewed, including the source card's own SHA-256 provenance line
+for the held PDF:
+
+- `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` (the
+  source digest, 89 lines) and `corollary_2.md` (the extraction, 157 lines),
+  both read in full;
+- `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md`,
+  lines 46-69, as `_index.md.lines-46-69.md.txt`: the assessed note is lines
+  46-51 and lines 52-69 are unassessed context;
+- `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md`,
+  lines 31-43, as `_index.md.lines-31-43.md.txt`: the assessed note is lines
+  31-35 and lines 36-43 are unassessed context.
+
+The primary is the
+[held PDF](../../../laurent_2008_two_logs_interpolation_ii.pdf) on the
+[source digest](../../../_index.md); the reviewer rendered and read only its
+PDF pages 1-4. The reviewer also read holding-policy lines 972-1015 of
+`collatz/library/_index.md` and the repository's operating and policy pages at
+that revision. The source map's input inventory lists the mathematical inputs
+only; the operating-environment files the reviewer could read (repository
+instructions, wiki conventions, campaign guides and the deployed node files)
+are named in prose as isolation facts and omitted from the inventory because
+they are not mathematical inputs. The
+report describes the return the reviewer delivered (its readiness marker,
+frozen input copies, page images and helper utilities); that return is not
+kept, and the subject pages above and the held PDF are what remain of it.
 
 ## Statement scope and actual context
 
@@ -43,14 +73,13 @@ definition-closure assertions. The complete mathematical setup, statement
 and table on the [extraction page](../../../corollary_2.md) are preserved.
 
 The reviewer reported rendering, displaying and reading full PDF pages 1-4,
-printed 325-328. Four original PNGs and their rendering identities are retained.
-The rendering record and final ACTUAL_SOURCE_COVERAGE.json distinguish
-rendered, displayed, read and assessed material. Full-page context included
-the introduction and its nonvanishing/proof-method discussion, neighboring
-Theorems 1 and 2, the shared table including C1, Corollary 1's conclusion,
-and surrounding remarks. Those contextual passages received no separate
-result-truth or proof verdict. A second render compared byte identities;
-the report distinguishes that check from the original full-page displays.
+printed 325-328. The report and source map distinguish rendered, displayed,
+read and assessed material. Full-page context included the introduction and
+its nonvanishing/proof-method discussion, neighboring Theorems 1 and 2, the
+shared table including C1, Corollary 1's conclusion, and surrounding remarks.
+Those contextual passages received no separate result-truth or proof verdict.
+A second render compared byte identities; the report distinguishes that check
+from the original full-page displays.
 
 The necessary explicit setup was assessed on printed page 326 and the
 selected scale definitions, inherited hypothesis, C2 row and Corollary 2
@@ -71,11 +100,10 @@ earlier activity.
 
 The verdict assesses only the new source-facing L80 note at reviewed
 lines 46-51 and L116 note at lines 31-35. L80 lines 52-69 and L116 lines
-36-43 provide context without an application verdict. Each exact range is
-retained separately, with its LF bytes. The L116 context ends at the
+36-43 provide context without an application verdict. Each range is
+preserved as reviewed under `assets/subject/`. The L116 context ends at the
 commissioned incomplete sentence; no following line supplies an implied
-completion. The whole consumer files in the supplement provide opaque
-object identity, not wider assessed content.
+completion.
 
 The L80 specialization, scale choices, logarithm comparisons, uniformity,
 beta0 and primitive-part assertions remain unverified. The L116
@@ -84,8 +112,6 @@ of Laurent also remain unverified. No source proof, table construction or
 arithmetic, C1/Corollary 1 conclusion, neighboring result, Yamada comparison
 or other source/application is accepted by this record. No tier is changed.
 
-The held PDF is 255863 bytes, SHA-256
-**c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1**.
 The selected page images support the visible bibliographic identity and
 printed labels 325-328. The claimed 24-page extent, ending page 348, DOI,
 publisher/download attribution and observed license label remain inherited
@@ -93,66 +119,3 @@ or external holding metadata. This review did not independently authenticate
 them, inspect later pages, or determine complete license terms or
 redistribution permission. The earlier incomplete review remains a
 separate historical result and supplies no scientific credit here.
-
-## Original return and separate supplement
-
-The original archive has exactly **29 regular files**: the **28
-ready-indexed keepers totaling 1,482,519 bytes**, plus the **29,927-byte
-original readiness marker**, for **1,512,446 member bytes**. All original
-member names, bytes and frozen modes are preserved. It includes the complete
-report, source map, coverage/identity records, immutable INPUT manifest,
-nine whole Git-input copies, seven separately labeled excerpts, the held PDF,
-four PNGs and the original reconstruction/render helpers. Those helpers and
-the archived absolute runtime paths are inert historical data.
-
-The distinct [supplement](assets/supplemental_inputs.tar.gz) has exactly
-**14 regular files**, all explicitly custodial additions: three whole Git
-identity copies for L80, L116 and the library index; the accepted
-OPERATING_INPUTS.json; and its ten accepted operating control bodies.
-The original return named that operating manifest's hash but did not deliver
-its body or those controls. None of these 14 files is described as
-reviewer-delivered. Their [member map](assets/supplemental_inputs.members.json)
-states each reason and distinguishes frozen-copy mode 0444 from recorded
-Git/deployed mode 100644/0644.
-
-Together the archives retain all **12 pinned Git inputs**, **7 exact
-excerpt identities**, and **10 accepted operating inputs**. The opaque
-whole Git copies permit identity recovery without requiring the historical
-commit in a local object database. The original INPUT and OPER manifests
-are unchanged; the relative mappings in RETENTION.json resolve their
-historical paths. No credential file, credential hash or active control
-surface is supplied by this retention.
-
-## Custody and operational limits
-
-A separately retained external closure recorded
-handoff_matches_marker=false and page_images=0. Bounded intake independently
-found its embedded readiness object equal to the actual unchanged ready
-marker and verified all 28 keepers plus that marker, including four PNGs.
-RETENTION.json preserves both the original false/zero fields and the
-separate byte-level observations, with the closure's exact identity.
-It does not assert an audited explanation for the generic fields.
-
-The complete external closure, later checkpoints and intake reports are
-not added to either archive. The original reviewer-delivered coverage
-record remains in the original archive, with its original standing.
-No runtime-wide clean-access claim, startup-cost resolution or lifecycle
-authority follows from this custody reconciliation.
-
-## Integrity reproduction
-
-The [original member map](assets/original_return.members.json) and
-supplemental member map give sorted names, byte counts, SHA-256 and modes.
-The new standard-library [archive replay script](assets/repack_archives.py)
-decodes both archives in memory, checks every member, recreates deterministic
-USTAR/gzip bytes, and verifies Git-object, excerpt, operating-input and
-report/map mappings. Run it with Python 3 from any working directory.
-It neither executes the original helpers nor parses or displays primary
-documents.
-
-Tar members use recorded modes, zero uid/gid/mtime, empty owner names and
-sorted regular entries. Gzip uses an empty filename, mtime zero and level 9.
-The recorded Python/zlib implementation provides the exact compressed replay;
-uncompressed tar and per-member identities are also retained independently.
-These checks establish custody and reproducible packaging, not mathematical
-fidelity or proof correctness.

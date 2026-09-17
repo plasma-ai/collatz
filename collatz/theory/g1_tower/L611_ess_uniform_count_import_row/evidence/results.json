@@ -8,9 +8,7 @@
     "negative_control_wrong_rank_fires": true,
     "real_hop_ess_nondegeneracy": true,
     "real_hop_normalized_equation": true,
-    "real_hop_word_recovery": true,
-    "source_manifest_matches_pins": true,
-    "tracked_ess_sha256": true
+    "real_hop_word_recovery": true
   },
   "details": {
     "constant_instantiations": {
@@ -35,7 +33,6 @@
         "rank": 9
       }
     },
-    "optional_frozen_source_bytes": "SKIPPED: --frozen was not supplied; pins ride the page",
     "real_hop_battery": {
       "hops": 3106,
       "identity_failures": 0,
@@ -43,11 +40,7 @@
       "recovery_failures": 0,
       "seeds": "odd 1 <= seed < 401",
       "twin_mutation_misses": 0
-    },
-    "tracked_ess": {
-      "path": "math/library/diophantine/s_unit/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf",
-      "sha256": "6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308"
     }
   },
-  "scope": "finite checks certify source identity and specialization seams, not the imported theorems"
+  "scope": "finite checks certify specialization seams, not the imported theorems"
 }

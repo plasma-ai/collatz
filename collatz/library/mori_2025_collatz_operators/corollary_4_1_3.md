@@ -34,18 +34,17 @@ reducing subspaces, then the Collatz conjecture holds. (arXiv v2, page 9.)
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 9 of arXiv v2 (SHA-256 `e8525092…`, identified on the source
-digest); the label and wording are the same in the v1 text layer. The
-printed proof is two lines: by Theorem 3.4.6 every non-zero vector is then
-cyclic for C*(T), and Theorem 4.1.2 (page 9) derives the conjecture from a
-cyclic e_n through Lemma 4.1.1 (page 8), which gives
-closure(C*(T) e_n) ⊆ closure span{e_m : m ∼ n} with ∼ the orbit
+image of page 9 of arXiv v2 (identified on the source digest); the label and
+wording are the same in the v1 text layer. The printed proof is two lines: by
+Theorem 3.4.6 every non-zero vector is then cyclic for C*(T), and Theorem 4.1.2
+(page 9) derives the conjecture from a cyclic e_n through Lemma 4.1.1 (page 8),
+which gives closure(C*(T) e_n) ⊆ closure span{e_m : m ∼ n} with ∼ the orbit
 equivalence of Definition 2.3.1. The paper proves no converse for the
-single-operator formulation, and its abstract says only that this
-condition "implies" the conjecture; the converse is proved for the
-two-operator and Cuntz formulations,
-[[library/mori_2025_collatz_operators/theorem_4_2_7|Theorem 4.2.7]] and
-[[library/mori_2025_collatz_operators/theorem_4_3_10|Theorem 4.3.10]].
+single-operator formulation, and its abstract says only that this condition
+"implies" the conjecture; the converse is proved for the two-operator and Cuntz
+formulations, [[library/mori_2025_collatz_operators/theorem_4_2_7|Theorem
+4.2.7]] and [[library/mori_2025_collatz_operators/theorem_4_3_10|Theorem
+4.3.10]].
 
 In the corpus,
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's

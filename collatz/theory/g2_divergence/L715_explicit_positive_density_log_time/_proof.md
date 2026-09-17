@@ -78,8 +78,8 @@ namespace suffixes remain where they preserve useful lemma correspondence.
 These families organize the argument; they do not impose a linear import order.
 Individual source dependencies cross family boundaries. The portable
 `Attribution/source-map.json` records every adapted source module and its
-original release hash. Each module retains its source attribution, and the
-original code notices accompany the proof.
+original path at the release commit. Each module retains its source
+attribution, and the original code notices accompany the proof.
 
 `Constants.lean` contains only finite arithmetic recipes. In particular its
 coefficient and cutoff do not depend on a proof-carrying analytic packet or on

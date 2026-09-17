@@ -46,11 +46,10 @@ for any integer n with q_{k−1}(alpha) <= n <= q_k(alpha) − 1.
 
 **Read status: claims checked; proof not in this paper.** The statement
 and the definitions were read on the page images of pages 2–3 of the
-author copy (SHA-256 `4163ecbc…`, identified on the source digest). The
-paper states the proposition as a known result of Morse and Hedlund,
-citing their *Symbolic dynamics II. Sturmian trajectories* (1940), and
-gives no proof; none is verified here, and the LNCS version of record
-is unread.
+author copy (identified on the source digest). The paper states the proposition
+as a known result of Morse and Hedlund, citing their *Symbolic dynamics II.
+Sturmian trajectories* (1940), and gives no proof; none is verified here, and
+the LNCS version of record is unread.
 
 In the corpus,
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|L583's

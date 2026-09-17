@@ -35,15 +35,14 @@ digitization that its resolver does not serve, and the publisher page is
 subscription access. Inspected copy: the open author-institution scan
 served by the
 [University of Waterloo](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/j-reine-ange-math-1980.pdf)
-(10 page images, no text layer, 567,539 bytes, SHA-256
-`d536f1760a9064e3f42e90367c5114b61fd967413ca1ba68c0c68670482f1df7`; OEIS
-A004090 links the same file). Public access is not a redistribution
-license; the scan is bundled as
-[the inspected Waterloo copy](stewart_1980_two_bases.pdf). Distinct from the
-held [[library/stewart_1975_greatest_prime_factor/_index|Stewart (1975)]]
-and
-[[library/stewart_2013_divisors_lucas_lehmer/_index|Stewart (2013)]]
-cards.
+(10 page images, no text layer; OEIS A004090 links the same file). Public
+access is not a redistribution license. Held as
+[stewart_1980_two_bases.pdf](stewart_1980_two_bases.pdf): 567,539 bytes,
+SHA-256
+`d536f1760a9064e3f42e90367c5114b61fd967413ca1ba68c0c68670482f1df7`.
+Distinct from the held
+[[library/stewart_1975_greatest_prime_factor/_index|Stewart (1975)]] and
+[[library/stewart_2013_divisors_lucas_lehmer/_index|Stewart (2013)]] cards.
 
 ## Digest and reading status
 

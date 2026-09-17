@@ -2,8 +2,7 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence
 desc: |
   The executed fourteen-row SVP/LLL probe record: FORMULATION.txt
-  (pre-registered, byte-exact, sha256
-  6c0d9a7e10b9463e9c9da4e9add160cc367a84a7c4e87aa89bd295248ef3c4ee),
+  (pre-registered, byte-exact),
   the proved-mode driver (svp_probe.py, fpylll 0.6.4, exits 1 by design
   on falsification — verdict fields are the record), the independent
   stdlib re-verifier (verify_certificates.py), and the exhaustive 46075
@@ -28,8 +27,8 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-Probe protocol: FORMULATION.txt was written and sha-pinned BEFORE
-enumeration (three-valued decision rule pre-registered). The driver
+Probe protocol: FORMULATION.txt was written BEFORE enumeration
+(three-valued decision rule pre-registered). The driver
 runs proved-mode LLL and proved-mode Euclidean SVP per row with exact
 integral scaling; a returned vector counts as a hit only after
 exact-integer recovery and direct verification of the original

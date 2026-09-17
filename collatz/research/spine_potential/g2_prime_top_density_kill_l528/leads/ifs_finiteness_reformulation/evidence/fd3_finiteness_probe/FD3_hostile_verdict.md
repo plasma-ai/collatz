@@ -155,8 +155,7 @@ python3 main.py --max-z 1000000 --blocks 64 --code-depth 12
 Artifacts:
 
 - `fd3_exact_probe.py` — integer/Fraction-only checker;
-- `fd3_exact_probe.out.json` — complete output from the bounded run;
-- `SHA256SUMS` — hashes of the checker and output.
+- `fd3_exact_probe.out.json` — complete output from the bounded run.
 
 The run checked 4,096 depth-12 block codes, 49,152 exact block hops, and
 45,056 tail-cylinder cuts.  Every finite tail anchor matched the independently

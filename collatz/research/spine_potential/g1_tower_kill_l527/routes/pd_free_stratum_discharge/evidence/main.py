@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Exit-determining runner for the pd-free stratum discharge route.
 
-Runs the two staged exact probes (util/), pins each payload byte-for-byte
-by SHA-256, and re-asserts the decisive content fields from the parsed
-payloads so that falsifying the asserted content flips the exit:
+Runs the two staged exact probes (util/) and re-asserts the decisive
+content fields from the parsed payloads so that falsifying the asserted
+content flips the exit:
 
   * probe_score_unbounded: the realizer certificate 2^(v_k+k) <= (M+1)3^k
     holds at every bounded orbit point (zero violations) and the one-bit
@@ -15,7 +15,6 @@ payloads so that falsifying the asserted content flips the exit:
 Exit 0 iff every check passes.
 """
 
-import hashlib
 import json
 import subprocess
 import sys
@@ -23,11 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 
-# Pinned payload digests: byte-identity with the recorded deterministic runs.
-PINS = {
-    "probe_score_unbounded.py": "e4a5446b9c74dc25d3fafe12c4bfc48fdcfcf72deb22a8c990a2291453ffa327",
-    "probe_doubling_ray.py": "ff6d80e1cf4a27a04916d3c1e7e4b9265347cdeaf2cf490a0ea2c1c28823de9f",
-}
+PROBES = ["probe_score_unbounded.py", "probe_doubling_ray.py"]
 
 failures = []
 
@@ -39,14 +34,12 @@ def check(name: str, ok: bool) -> None:
 
 
 payloads = {}
-for script, pin in PINS.items():
+for script in PROBES:
     proc = subprocess.run(
         [sys.executable, str(HERE / "util" / script)],
         capture_output=True, timeout=300,
     )
     check(f"{script} exits 0", proc.returncode == 0)
-    digest = hashlib.sha256(proc.stdout).hexdigest()
-    check(f"{script} payload sha256 == {pin[:12]}...", digest == pin)
     payloads[script] = json.loads(proc.stdout)
 
 # Content assertions (falsifying the asserted content must flip the exit).

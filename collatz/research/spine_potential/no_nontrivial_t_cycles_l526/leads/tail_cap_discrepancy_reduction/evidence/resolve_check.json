@@ -259,9 +259,5 @@
    "detail": "18th-decimal gap = 2"
   }
  ],
- "verdict": "PASS",
- "sources_sha256": {
-  "lemmas.md": "40b44870b3d1d3b91fd0c6fe0e9399f71a1f8bf34e374ded1f511acf6a888ab1",
-  "lead_page": "a64315039d568e9b27ff18ed8e059eb0c3147194498d0b3155fb05e692f303b1"
- }
+ "verdict": "PASS"
 }

@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 The ESS 2002 primary pass owed here at import time is discharged on
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (the Annals
-primary is now byte-pinned on the library/_index.md shelf and transcribed with page
+primary is now held on the library/_index.md shelf and transcribed with page
 provenance; the carrier reconciles exactly; the GSTE coefficient-class
 and EST rank lower bounds are recorded there with their distinct
 attributions, and Rémond's sharper published constant is named). The
@@ -34,26 +34,26 @@ Evertse–Győry–Stewart–Tijdeman (1988), carded at
 (claims checked; construction read, not verified; printed constant
 `4 + o(1)` in `s = |S|`, carried on L611 in Evertse 2004's form).
 
-**Report of facts (tier-0; verbatim transcriptions with byte provenance,
-never verification-by-authority). Serves the claim's source-honest
+**Report of facts (tier-0; verbatim transcriptions from the held library
+sources, never verification-by-authority). Serves the claim's source-honest
 citation: the imported theorem is consumed exactly as printed.**
 
-## Sources, byte-pinned
+## Sources, held on the library shelf
 
 - **Evertse 1984** — "On sums of S-units and linear recurrences,"
   Compositio Math. 53 (1984), no. 2, 225–244; numdam
-  `CM_1984__53_2_225_0.pdf`, 1,228,674 bytes, SHA-256
-  `5b02e0e31c546f7f8c6c34071b2caa4d7137be24f16d11d483cdcc65377b2f6d`;
+  `CM_1984__53_2_225_0.pdf`, held with its provenance line at
+  [[library/evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units]];
   page images are the transcription authority (the embedded OCR layer
   drops displays). Independently fetched and transcribed twice from
   cold contexts with matching readings.
 - **Evertse–Győry 1988** — "On the numbers of solutions of weighted
   unit equations," Compositio Math. 66 (1988), 329–354; numdam
-  `CM_1988__66_3_329_0.pdf`, 1,891,369 bytes, SHA-256
-  `2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0`.
-- **Evertse 2004** (ESS-count carrier) — arXiv:math/0312235v1, 168.3 KB,
-  SHA-256
-  `faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827`.
+  `CM_1988__66_3_329_0.pdf`, held with its provenance line at
+  [[library/evertse_gyory_1988_weighted_unit_equations/_index|evertse_gyory_1988_weighted_unit_equations]].
+- **Evertse 2004** (ESS-count carrier) — arXiv:math/0312235v1, held with
+  its provenance line at
+  [[library/evertse_2004_multiplicative_group_subspaces/_index|evertse_2004_multiplicative_group_subspaces]].
   ESS 2002 itself (Ann. of Math. 155, 807–836) is paywalled; the count
   is transcribed from Evertse's own citation and needs its own primary
   pass at import time.
@@ -151,7 +151,7 @@ finiteness).
   [[library/evertse_gyory_stewart_tijdeman_1988_s_unit_equations/section_5|§5]],
   built on EST's Theorem 3) blocks only coefficient-CLASS
   uniformity claims, not this fixed-Γ use. Import requirement: one row
-  carrying E–G 1988 (pinned above) + ESS 2002 (own primary pass owed);
+  carrying E–G 1988 (held above) + ESS 2002 (own primary pass owed);
   size bounds for the same hops live on
   [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
   hop-ceiling route]] — counts and sizes compose, neither implies the

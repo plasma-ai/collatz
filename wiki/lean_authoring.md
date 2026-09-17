@@ -339,7 +339,7 @@ inside them honest.
 - **Temporal-custody hazards in staged correspondence prose** — the corpus
   timelessness law made executable for statement-correspondence and verification
   packs. Four machine-checkable classes: `mutable_generated_digest` (a digest
-  attached to a regenerating view — pin committed sources; cite generated views
+  attached to a regenerating view — cite sources by commit; cite generated views
   by name, never through a digest); `stale_negative` (an absence assertion
   without an authoring-time frame); `generated_line_anchor` (a generated view
   cited by line number); `unretitled_procedure`/`mutable_expected_count` (an

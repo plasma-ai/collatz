@@ -1,0 +1,136 @@
+# Laurent Corollary 2: independent source-statement fidelity report
+
+**Decision: PASS — refutation-failed within the commissioned source-statement scope.** No discrepancy was found in the selected literal statement, necessary explicit setup, inherited condition, C2 table entries, source locators, or assessed qualification notes. This does not verify Laurent's proof, table construction, any consumer application, or any claim tier. The completed examination and its retained inputs have passed the commissioned delivery checks.
+
+## Subject, reviewer, and assumptions
+
+Reviewer: the single isolated Codex session commissioned as B066_LAURENT_R2 on the independent verification node; deployed route `gpt-6-astra`, effort `max`. This reviewer did not author or collaborate on the subject and had no author/collaborator context, previous report, suggested verdict, or private comparison for it.
+
+Frozen revision: `dbf627eff7ec6344598667c63f933f33c0348eab`.
+Tree: `8dfcd5318d4b918ef14beaa8a1fc7f5dc13e7498`.
+
+The full assessed source pages are `collatz/library/laurent_2008_two_logs_interpolation_ii/_index.md` (89 lines) and `collatz/library/laurent_2008_two_logs_interpolation_ii/corollary_2.md` (157 lines). In this report, **digest** and **extraction** refer to those files respectively, and their line numbers refer to the frozen originals.
+
+The other assessed surfaces are only the new notes in:
+
+- `collatz/research/g0_cycles/primitive_part_effectivity_l80/doors/coprime_base_points/_index.md`, lines 46–51. Original lines 52–69 were read only as preserved context.
+- `collatz/research/g0_cycles/sdw_ceiling_anatomy_l116/doors/m_aware_margin_bound/_index.md`, lines 31–35. Original lines 36–43 were read only as preserved context; the last sentence remains incomplete, and no neighboring line was read.
+
+The sole primary is the supplied Laurent PDF at `collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf`, 255863 bytes. Only original one-based PDF pages 1–4 were rendered or read. They visibly bear printed pages 325–328.
+
+This review assumes the commission's selection of the held edition; it does not establish external acquisition provenance. Standard mathematical terms and notation are retained as printed. In particular, the explicit named hypothesis “multiplicatively independent” is compared as a hypothesis, not supplied from a proof or expanded into a newly assessed theorem. The conclusion is transcription fidelity under the source's conditions, not acceptance of their mathematical consequences or applications.
+
+## Frozen inputs and independence
+
+The immutable INPUT_MANIFEST.json is 17352 bytes. The separately accepted OPERATING_INPUTS.json is 2481 bytes. SOURCE_MAP.md records every input's reading role and source location.
+
+Before operating content was displayed, the actual child HEAD was checked against the full pin, the commit/tree objects were confirmed, all 12 permitted Git files matched their revision/mode/blob/size/SHA-256, and all ten named deployed operating files were verified as regular files with the accepted sizes and hashes. The six whole operating-policy files in the worktree also matched their frozen identities. The rendered charter's column-zero pin and deployed template pin agree with the subject. The template record names `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`. Identities and the permitted frozen extraction were rechecked at the WORK and final delivery boundaries.
+
+The accepted deployed config contains the exact required agents-off command, `backstop:false`, blind/sealed/local operation, no synchronization or detached mode, and zero depth/child/descendant caps. The steps have no agent/model/effort override. The own-node subscription table was empty at the first reviewer boundary after external startup, at PREPARE close, before substantive WORK reading, and at final delivery. No node initialization/start/continue/retry, subagent, message send, inbox/feed/activity read, subscription mutation, synchronization, external research, repository-wide search, or broad process listing occurred. STOP was checked with exists-or-symlink semantics at natural boundaries.
+
+These are observations of the accepted current files and the reviewer's actual context. They do not independently reconstruct the operator's historical pre-init clean source-base worktree check, native startup argv, or credential/project-trust inspection. No other worktree, credential file or target, host credential hash, or `.codex/config.toml` was inspected. No excluded-content exposure or wiring defect is known. Empty subscriptions support isolation but do not replace this reading census.
+
+Selected-path `git archive` at the pin supplied all examination bytes. Whole excerpt-only blobs were handled mechanically in memory for hashing, then sliced with byte `splitlines(keepends=True)` and `b''.join(lines[first_line-1:last_line])`. Only named ranges were written. Separate note/context labels and hashes were preserved. No excluded consumer or holding-index content was decoded for semantic reading or displayed.
+
+## Actual reading and its limits
+
+Both full source-page Markdown files and all four labeled consumer note/context slices were read. The reviewer independently rendered pages 1–4 with Poppler `pdftoppm` 26.07.0 at 160 dpi and displayed each complete image at original detail. No crop, OCR, text extraction, later PDF page, other edition, erratum, cited source, or external link was used. The images and exact identities are retained under `primary_pages/`.
+
+The reviewer read the complete visible content of all four pages, exceeding the author's recorded header-only coverage on pages 1 and 3. That contextual reading is explicitly disclosed:
+
+- Page 1 / printed 325: bibliographic matter, dedication, introduction including its method/proof-context discussion and unselected-result overview, keywords/MSC, and footer. Only visible identity and pagination were assessed.
+- Page 2 / printed 326: introductory continuation, full height and linear-form setup, and the complete neighboring Theorem 1 statement, definitions, conditions, and conclusion. Only the necessary pre-Theorem-1 setup was used as assessed support.
+- Page 3 / printed 327: opening paragraph, complete Theorem 2 statement and constants, the following remark, and the asymptotic discussion. Only header/pagination was assessed. None of its theorem or proof-derived material supplied a premise or definition for the verdict.
+- Page 4 / printed 328: the entire page, including the continuation of the asymptotic discussion, b-prime/A_i setup, complete Table 1, both corollaries, later comparison/applicability remarks, and acknowledgements. Corollary 1's conclusion, C1 entries as another result, and the contextual/asymptotic remarks were not assessed.
+
+Unselected theorem truth, the asymptotic and improvement claims, numerical construction, and cited passages remain unresolved by this review because they were outside assessment scope. No assessed text was illegible or left undecided. Contextual reading is not claimed as proof verification. No source-proof locator was established by this review.
+
+Operating reading comprised the two manifests; frozen README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md; only holding-policy lines 972–1015 of collatz/library/_index.md; deployed NODE.md, config.json, _template.toml, all three steps, and the four deployed Fractal/memory/radio/wiki SKILL.md files. Root AGENTS instructions were supplied by the harness; its Git bytes were hash-checked but not separately displayed. Required own subscription/resource/finish/stop command help and own subscription/resource responses were read. Operating examples and links supplied no mathematical support and were not followed. Own continuation, reconstruction/rendering code, and return artifacts were also read or written. No dependency ledger, source proof/evidence implementation, Lean source, author private material, earlier report, or other job was read.
+
+## Literal statement and clause comparison
+
+The selected statement concerns the source's nonzero algebraic numbers viewed in C, chosen logarithm determinations, positive integers b1 and b2, and Lambda = b2 log(alpha2) − b1 log(alpha1). It retains the global modulus convention and degree parameter D. With the printed height scales A1,A2 and cross-indexed b-prime, multiplicative independence is inherited from the immediately preceding Corollary 1. Corollary 2 additionally requires alpha1, alpha2, and both chosen logarithms all to be real and positive. For each listed table pair (m,C2(m)), it gives the non-strict lower bound
+
+\[
+\log|\Lambda|\geq-C_2D^4
+\left(\max\{\log b'+0.38,m/D,1\}\right)^2\log A_1\log A_2.
+\]
+
+Every comparison below was made against the independently displayed primary images. “Matches” means source fidelity only.
+
+| Item and attempted failure | Exact source witness | Frozen subject locus and result |
+|---|---|---|
+| Height normalization or missing ingredients | Printed 326, paragraph/formula before the linear-form setup: h(alpha) = (1/d)(log\|a\| + sum from i=1 to d of log max(1,\|alpha^(i)\|)); d is degree over Q, a is the leading coefficient of the minimal polynomial over Z, conjugates lie in C | Extraction 32–41: all ingredients, normalization, absolute values, indices, and domains match. |
+| Algebraic-number or logarithm-domain drift | Printed 326: two nonzero algebraic numbers as elements of C; any determinations of their logarithms | Extraction 43–45 matches both clauses. |
+| Linear-form sign/index or coefficient drift | Printed 326: Lambda = b2 log(alpha2) − b1 log(alpha1), with b1,b2 positive integers | Extraction 47–51 matches; no zero, negative, or real coefficient extension is introduced. |
+| Dropped modulus convention | Printed 326: without loss of generality, \|alpha1\|,\|alpha2\| >= 1 | Extraction 51–52 preserves the wording and non-strict inequalities. No proof of the WLOG reduction was assessed. |
+| Degree parameter changed into a specialization | Printed 326: D = [Q(alpha1,alpha2):Q]/[R(alpha1,alpha2):R] | Extraction 54–57 retains numerator, denominator, and fields exactly. No D=1 application was accepted. |
+| b-prime denominators mistakenly aligned with numerators | Printed 328, first display: b1/(D log A2) + b2/(D log A1) | Extraction 59–63 matches the crossed indices and both D factors. |
+| Scale domain, height factor, or maximum entry lost | Printed 328: A1,A2 real >1; log Ai >= max{h(alphai), \|log alphai\|/D, 1/D}, i=1,2 | Extraction 65–70 matches the strict A-domain and all three scale entries, including unscaled height. |
+| Coefficients or m extended beyond the table | Printed 328: m=10,12,...,30; C1=C1(m), C2=C2(m) defined by Table 1 | Extraction 72–73, 108–117 retains the discrete domain and source's C2(m) notation; no interpolated or unlisted m is warranted. |
+| Multiplicative independence omitted from standalone Corollary 2 | Printed 328: Corollary 1's opening hypothesis, followed by Corollary 2's “Suppose moreover” | Extraction 75–78 expressly carries that hypothesis. Corollary 1's separate conclusion was not used. |
+| Positivity of the numbers substituted for positivity of their chosen logarithms | Printed 328: all four numbers alpha1,alpha2,log(alpha1),log(alpha2) are real and positive | Extraction 82–83 and 95–100 match all four requirements. |
+| Strict sign, constant, exponent, or factor changed | Printed 328, Corollary 2 display: >=; minus C2; D^4; squared maximum; offset 0.38; entries m/D and 1; factors log A1 log A2 | Extraction 85–94 matches every listed symbol, sign, exponent, entry, and factor. |
+| Quantification over independently chosen constants | Printed 328, Corollary 2 closing line: each pair (m,C2(m)) from Table 1 | Extraction 91 and 112–117 keep the pair correspondence; no free C2 choice is claimed. |
+
+Table 1's C2 row was compared column by column, without arithmetic recomputation:
+
+| Original m | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 | 26 | 28 | 30 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Printed C2 | 25.2 | 23.4 | 22.1 | 21.1 | 20.3 | 19.7 | 19.2 | 18.8 | 18.4 | 18.1 | 17.9 |
+| Extraction 108–110 | 25.2 | 23.4 | 22.1 | 21.1 | 20.3 | 19.7 | 19.2 | 18.8 | 18.4 | 18.1 | 17.9 |
+
+The row label, original headings, all eleven entries, and one-decimal precision match. Extraction 112–117 expressly avoids optimality, extra precision, interpolation, unlisted m, and construction verification. C1 was visible and read as context but neither transcribed as a reviewed result nor evaluated.
+
+## Strongest attacks, negative claims, and closure
+
+The strongest omission attack was the word “moreover”: a detached statement could silently discard multiplicative independence. The primary places that hypothesis in Corollary 1 immediately above Corollary 2; extraction 75–78 names and carries it. The attack therefore failed on the actual frozen subject.
+
+A second attack separated the general choice of logarithm determinations from the special real-positive convention. The source first allows any determinations (326), then imposes real positivity on both chosen logarithms as well as both algebraic numbers (328). The extraction preserves both layers and adds no principal-branch condition or explicit logarithm-base declaration to the quoted wording. This does not license arbitrary logarithm bases or general complex choices in Corollary 2. No proof-derived interpretation was used to repair the statement.
+
+The third attack checked the easily reversed indices in b-prime, the height versus logarithm/D scales, the degree factors and scale roles, all maximum entries, the non-strict sign, and the table-pair domain. The exact displays and table above defeated those transcription attacks. No numerical construction, special-case evaluation, or consumer scale choice was recomputed.
+
+Extraction 98–100 makes a bounded negative claim about the **inspected setup and Corollaries 1–2**: they state no separate Lambda != 0 hypothesis. That is accurate in those formal passages. Printed page 325 does discuss bounding a non-vanishing quantity, “say Lambda,” in its general methodological introduction. That context was actually read and is disclosed here; the extraction does not claim that the whole introduction or whole paper never mentions non-vanishing. The verdict does not prove Lambda nonzero or waive the printed independence and coefficient conditions.
+
+The explicit setup needed for the extracted statement is present on printed pages 326 and 328: height with its ingredients, the algebraic inputs and logarithm determinations, Lambda and coefficients, modulus convention, D, b-prime, A_i constraints, table coefficients/domain, inherited hypothesis, and the added real-positive condition. Thus the bounded closure assertions at digest 58–60 and extraction 132–135 are supported for these source symbols and conditions. Standard field/algebraic terminology and the named independence property are retained as printed, not asserted to have separate foundational definitions in the packet. No theorem-proof argument, Theorem 2 conclusion, previous paper, or unstated premise supplied closure.
+
+The source-proof truth and the proofs of any implicit standard consequences were not examined. No omitted literal clause or unresolved necessary source support was identified within this defined statement scope.
+
+## Source identity, qualifications, and application boundaries
+
+The visible title page supports Michel Laurent, *Linear forms in two logarithms and interpolation determinants II*, Acta Arithmetica 133.4 (2008), and starting printed page 325. Images 1–4 establish the printed/PDF/index mapping 325/1/0, 326/2/1, 327/3/2, and 328/4/3. The setup is on 326 and the scale definitions, table, inherited condition, and Corollary 2 are on 328. Digest 34–35, 58–62 and extraction 19–21, 125–130 match these locators.
+
+The held PDF's full byte count/hash were checked. The stated 24-page extent, ending page 348, DOI, publisher-supplied provenance, article/download links, and external CC-BY label are inherited metadata or external assertions, not established by these selected page images. They are outside this source-packet verdict; no PDF page-count inspection, publisher browsing, license assessment, or redistribution determination was performed. The visible copyright footer is not treated as proof of any external license claim.
+
+Digest 54–64 and extraction 24–28, 123–138 explicitly present their reading status as an author comparison, not independent acceptance. The primary cannot reconstruct the author's historical reading activity, claims of which proof paragraphs were read, or lack of consultation of another version. Those statements are not independently certified. The reviewer instead records the actual broader contextual reading above.
+
+The source-facing qualification checks passed:
+
+| Surface | Comparison and limit |
+|---|---|
+| Digest 68–78 and extraction 142–151 | L80 is identified as a consumer record; the general source retains D,A1,A2,b-prime and its three-entry maximum. The text explicitly leaves specialization, scales/logarithm comparisons, uniformity/beta0, and primitive-part assertions unchecked. The referenced proof-path statement remains a consumer record, not an audited proof fact. |
+| L80 new note 46–51 | Correctly points to the canonical general Corollary 2 and constants. It explicitly excludes specialization/logarithm comparisons, uniformity, beta0, primitive-part assertions, and source-proof verification from the statement reading. Original 52–69 was read only as context; no claim about its formulas or application truth is accepted. |
+| Digest 80–84 and extraction 153–157 | L116 is genre context only; the polynomial model is not identified as Laurent's literal statement, and model/crossing/residual-window/applicability claims remain unchecked. |
+| L116 new note 31–35 | Correct canonical source pointer and statement-only qualification; no identification of the consumer model as literal source text or verification of crossing/residual-window/application is granted. Original 36–43, including its technology-wide assertion and incomplete final sentence, remains unassessed context. |
+| Digest 86–89 | The Yamada remark is explicitly identified as unchecked contextual material. No Yamada source or application was read or assessed, and no acceptance is transferred from this Laurent comparison. |
+
+No consumer link or proof was followed. No verdict is made on the specialization at (n,2,k,3), D=1/scales, logarithm comparisons, uniformity, beta0/theta(g), primitive-part boundary, polynomial model, crossing calculation, residual window, technology-wide assertion, or Yamada application. The notes' qualifications do not validate the preserved assertions.
+
+## Evidence, reconstruction, and delivery limits
+
+SOURCE_MAP.md and ACTUAL_SOURCE_COVERAGE.json separate rendered pages, images displayed, actual contextual text read, and assessed clauses. The complete permitted frozen input copies are under `frozen_inputs/`; excerpt-only sources remain slices. `primary_pages/` contains the four inspected images and their identities.
+
+From an ordinary clone containing the full subject commit, reconstruct the exact allowed packet:
+
+```sh
+python3 reconstruct_inputs.py --repo /path/to/clone --output /new/packet
+python3 render_primary.py --pdf /new/packet/git/collatz/library/laurent_2008_two_logs_interpolation_ii/laurent_2008_two_logs_interpolation_ii.pdf --output /new/page_images
+```
+
+The utilities require Python 3, Git, and (for rendering) Poppler pdftoppm. Reconstruction verifies the immutable manifest and all full/slice identities before writing. Rendering checks the exact primary hash and permits only original pages 1–4 at 160 dpi. Renderer versions may affect PNG bytes; the retained inspected images and their hashes identify the actual evidence.
+
+Both delivered utilities were run. The reconstructed 12-input inventory and all 16 allowed files/slices matched the initial extraction exactly. A manifest differing by one appended newline was rejected before its output directory was created. The holding-policy separator at original line 971 was mechanically checked without displaying excluded content. The render utility reproduced all four inspected images byte for byte with pdftoppm 26.07.0; its validation copies were not separately displayed. These are identity/rendering checks only, not mathematical computations or alternate proofs. No arithmetic experiment or table recomputation was performed.
+
+This focused report records the exact subject, independence facts, attempted refutation, limits, and reconstructible evidence prescribed by the frozen verification standard and its Fractal adapter. It does not purport to be a whole-claim tier audit or a grading of this report. No dependency standing channel was commissioned or read; no tier is awarded. The favorable source-fidelity decision grants no source-proof, table-construction, or application warrant.
+
+The proposed canonical evidence home remains untouched. No project Git commit, push, merge, hook bypass, broad repository gate, or station validation was performed. No delegated or background job remains. The completed package is delivered privately with frozen file identities and residual-file/writer-closure records in handoff.ready.json. Publication of that manifest precedes the permitted own-node lifecycle finish request; the manifest does not itself certify the later runtime exit.

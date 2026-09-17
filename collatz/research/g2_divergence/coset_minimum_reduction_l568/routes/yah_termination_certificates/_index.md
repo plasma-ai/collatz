@@ -86,7 +86,9 @@ recurrence and the independent canonical definition
 round trips, terminal-zero removals, cone bounds, and top-correction
 parity bits pass; the deposit `−1` conjugacy control passes on every
 transition). A disjoint audit regenerates every transition without
-importing the producer, reproduces its digest, and rejects three
+importing the producer, reproduces the producer's
+`transition_jsonl_sha256` (the digest of the run's own regenerated
+transition rows, not of any committed file), and rejects three
 serialization/arithmetic mutations; deleting the `+1` changes the
 decoded output at all 2,360 transitions and the stale conductor phase
 changes 684 parities — deposit and phase are load-bearing, not
@@ -208,10 +210,12 @@ mutation teeth rejected); the rule-JSON citations corrected to the
 committed compact family, REFUTATION-FAILED -- the replacements
 resolve, canonical hashes/counts pass, and bounded reconstructed
 invocations reproduce the committed compact files byte-for-byte;
-`source_sha256.txt` converted to an honest annotated provenance
-record, but the provenance itself REFUTED-AS-STATED at the
-audited strength -- no cited PDF exists in the frozen artifact,
-so the recorded digest cannot be recomputed from committed bytes; and
+the stage B source receipt (`source_sha256.txt` at the audited pin;
+the held paper's provenance is on its library source card) converted
+to an honest annotated provenance record, but the provenance itself
+REFUTED-AS-STATED at the audited strength -- no cited PDF exists in the
+frozen artifact, so the digest it recorded cannot be recomputed from
+committed bytes; and
 the claimed regeneration commands REFUTED-AS-STATED -- only script
 names are on the page, and bare invocations fail at required
 arguments. The verifier's disjoint keeper harness is retained at
@@ -225,11 +229,12 @@ mathematical core, never the later repairs.
 **Open verification obligation — artifact provenance and reproducibility.**
 Independent verification is required for the following repairs, in dependency
 order: (1) resolve the
-source provenance -- commit or otherwise make resolvable the cited
-`rewriting-collatz.pdf` so its recorded SHA-256
-`93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f`
-recomputes from committed bytes (the current record is an honest
-annotation of an unresolved gap, not a verifiable leg); (2) supply
+source provenance -- the cited `rewriting-collatz.pdf` is not committed
+in this evidence tree; the held arXiv v3 file and its provenance line are
+on the
+[[library/yolcu_aaronson_heule_2021_automated_collatz/_index|source card]]
+(the record at the audited pin is an honest annotation of an unresolved
+gap, not a verifiable leg); (2) supply
 the regeneration commands verbatim and runnable -- the four bounded
 invocations of `literal_srs_smoke.py`, `full_typed_srs_smoke.py`,
 `binary_counter_smoke.py`, and `compact_typed_srs_smoke.py` with

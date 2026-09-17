@@ -52,8 +52,9 @@ C5--C7 survived the attacks below.
   `routes/full_class_inventory_no_go/_index.md` and
   `routes/imprimitive_telescope/_index.md` under the same L568 tree.
 - **Method and dependency surfaces:** the independent verification contract
-  and the committed ledger. The ledger copy used by the audit has SHA-256
-  `717e1120743fbad990b87c6a2f34840c352610188b0e4035e9c5f7426b0cab73`.
+  and the committed ledger. The ledger copy used by the audit is
+  `math/lemmas.md` as committed at
+  `d8e58f9a6c02708797f62a2584f65ac9c843ca52`.
 - **Author rerun substitution:** each L315 command was verbatim except that
   `--root` was set to the frozen archive root above, rather than to a working
   tree.  This is required by the sealed-artifact rule and changes no argument

@@ -38,11 +38,12 @@ hash_outputs >"$SCRATCH/after.sha256"
 diff -u "$SCRATCH/before.sha256" "$SCRATCH/after.sha256"
 before_count="$(wc -l <"$SCRATCH/before.sha256" | tr -d ' ')"
 after_count="$(wc -l <"$SCRATCH/after.sha256" | tr -d ' ')"
-index_hash="$(rg 'mag2_census/output/_index.md$' "$SCRATCH/after.sha256" | awk '{print $1}')"
 test "$before_count" = 14
 test "$after_count" = 14
-test "$index_hash" = 8b12e2806fa171f3ddcc1f77356d096ea4e3bdbd44919416eb86ec0927422d43
-echo "INDEX_PRESERVATION PASS files=14 index_hash=$index_hash"
+git -C "$WORKTREE" show \
+  "$PIN:math/g0_cycles/L587_single_seam_shell_all_magnitudes/evidence/mag2_census/output/_index.md" |
+  cmp - "$LOT/evidence/mag2_census/output/_index.md"
+echo "INDEX_PRESERVATION PASS files=14 index byte-identical to the pinned commit"
 
 expect_flip() {
   local label="$1"

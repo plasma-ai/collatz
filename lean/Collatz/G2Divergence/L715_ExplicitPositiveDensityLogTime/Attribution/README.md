@@ -24,8 +24,8 @@ excerpt accurately. The [change record](CHANGES.md) lists the affected files;
 source declarations. These text-preservation checks do not constitute an
 independent whole-statement fidelity audit.
 
-The [source map](source-map.json) records original whole-module paths and
-SHA-256 hashes alongside their native paths. A whole-module hash does not imply
+The [source map](source-map.json) records original whole-module paths at the
+source release alongside their native paths. A mapped module does not imply
 that every declaration was retained. Imports and namespace roots are adapted
 for the corpus, while source declaration names are kept within their relocated
 namespaces. Compiler-generated private names are regenerated. Selection omits
@@ -51,9 +51,9 @@ release's [LICENSE](LICENSE), [NOTICE](NOTICE), [RIGHTS.md](RIGHTS.md),
 [license.json](license.json), and
 [UPSTREAM_LICENSES/Apache-2.0.txt](UPSTREAM_LICENSES/Apache-2.0.txt) are retained
 verbatim here at the same relative paths used by its rights record. Each is
-copied from that exact path at the source release identified above; source
-hashes are recorded in [adaptations.json](adaptations.json). These are original
-upstream statements of rights and credit, not a claim that the full source
+copied from that exact path at the source release identified above, as listed
+in [adaptations.json](adaptations.json). These are original upstream statements
+of rights and credit, not a claim that the full source
 package, its build scripts, or its other artifacts are included in this folder.
 
 The adapted ordinary-map source preserves the Formal Conjectures Authors' 2025

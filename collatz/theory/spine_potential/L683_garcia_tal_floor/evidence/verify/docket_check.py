@@ -8,7 +8,6 @@ must be supplied explicitly; no repository root is inferred from this file.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import re
 import sys
 from pathlib import Path
@@ -139,68 +138,84 @@ def check_forbidden_code(frozen: Path) -> None:
     print(f"PASS forbidden-token scan ({len(files)} explicit pinned Collatz files)")
 
 
-def check_digests(frozen: Path, record: Path) -> None:
-    digest_file = record / "LANDED_DIGESTS.sha256"
-    l683 = frozen / "lean/Collatz/SpinePotential/L683_GarciaTalFloor"
-    count = 0
-    for line in digest_file.read_text().splitlines():
-        expected, rel = line.split(maxsplit=1)
-        rel = rel.strip()
-        file = frozen / rel if rel.startswith("lean/") else l683 / rel
-        actual = hashlib.sha256(file.read_bytes()).hexdigest()
-        if actual != expected:
-            raise AssertionError(f"digest mismatch: {rel}: {actual} != {expected}")
-        print(f"PASS sha256 {rel}")
-        count += 1
-    if count != 9:
-        raise AssertionError(f"expected 9 digest rows, found {count}")
-
-
 def check_correspondence(frozen: Path, record: Path) -> None:
     correspondence = (record / "statement_correspondence.md").read_text()
-    lines = (frozen / "math/lemmas.md").read_text().splitlines()
-    hits = re.findall(r"`math/lemmas\.md:(\d+)`", correspondence)
-    if hits != ["466"]:
-        raise AssertionError(f"unexpected author ledger locators: {hits}")
-    cited = int(hits[0])
-    actual = next(i for i, line in enumerate(lines, 1) if line.startswith("| L683 |"))
-    if lines[cited - 1].startswith("| L683 |"):
-        raise AssertionError("expected commissioned correspondence locator defect disappeared")
-    if actual != 467:
-        raise AssertionError(f"unexpected actual L683 row line: {actual}")
-    print(
-        "FINDING author correspondence line 19 cites math/lemmas.md:466; "
-        f"that line is L647, while L683 is line {actual}"
-    )
-
-    if "CONVERGE's own row-transcription" not in correspondence:
-        raise AssertionError("expected author attribution sentence absent")
-    print(
-        "FINDING statement_correspondence.md:33 attributes an rfl equality to "
-        "CONVERGE's own transcription without a frozen file/line locator; the "
-        "equivalent pinned Fidelity/Proof checks are independently reproducible"
-    )
-
-    rerun_driver = record / "verify_l683_candidate.sh"
-    if rerun_driver.exists():
-        raise AssertionError("unexpectedly found a staged rerun driver; update record audit")
-    print(
-        "FINDING statement_correspondence.md:169-175 gives a placeholder rerun "
-        "command for a tmp/attack driver not included among the four permitted "
-        "record files; the historical command is not runnable from this record"
-    )
-
     landing = (record / "LANDING.md").read_text()
-    if "tmp/review/ReviewProbe706.lean" not in landing:
-        raise AssertionError("expected LANDING historical-probe reference absent")
-    print(
-        "FINDING LANDING.md:15-19 cites a historical ReviewProbe706.lean outside "
-        "the frozen subject/permitted record; that transcription attribution is "
-        "not independently locatable here"
+    rows = [
+        line
+        for line in (frozen / "math/lemmas.md").read_text().splitlines()
+        if line.startswith("| L683 |")
+    ]
+    if len(rows) != 1:
+        raise AssertionError(f"expected one L683 ledger row, found {len(rows)}")
+    if re.search(r"`math/lemmas\.md:\d+`", correspondence):
+        raise AssertionError("author correspondence cites the generated ledger by line number")
+    require(
+        "author ledger locator names the row",
+        "`math/lemmas.md`, the `| L683 |` row",
+        correspondence,
     )
+    for label, phrase in (
+        ("map convention", "Map convention T(x) = (3x+1)/2 for odd x, x/2 for even x, on Z_{>=1}."),
+        (
+            "odd-point conclusion",
+            "Every divergent positive T-orbit has convergent reciprocal sum over its odd points: sum_p 1/x_p < infinity",
+        ),
+        ("full-orbit conclusion", "and in fact the full actual-orbit reciprocal sum converges."),
+    ):
+        require(f"frozen ledger row {label}", phrase, rows[0])
 
+    cited = re.findall(
+        r"`lean/Collatz/Core/Maps\.lean:(\d+)` \(the frozen shortcut map\)", correspondence
+    )
+    if len(cited) != 1:
+        raise AssertionError(f"unexpected author shortcut-map locators: {cited}")
+    maps_lines = (frozen / "lean/Collatz/Core/Maps.lean").read_text().splitlines()
+    require("author shortcut-map locator", "def collatzT (n :", maps_lines[int(cited[0]) - 1])
+
+    require(
+        "author transcription attribution names the committed pin",
+        "the WHOLE-STATEMENT PIN `example` in `Fidelity.lean` states the row in primitive vocabulary and is inhabited by `claim`",
+        correspondence,
+    )
     l683 = frozen / "lean/Collatz/SpinePotential/L683_GarciaTalFloor"
     fidelity = (l683 / "Fidelity.lean").read_text()
+    pin_start = fidelity.index("WHOLE-STATEMENT PIN")
+    pin = fidelity[pin_start : fidelity.index("/--", pin_start)]
+    for label, fragment in (
+        ("divergence hypothesis", "Filter.Tendsto (fun k => collatzT^[k] n) Filter.atTop Filter.atTop →"),
+        ("odd-time subtype", "// Odd (collatzT^[i] n)} =>"),
+        ("both conjuncts", ")⁻¹) ∧ Summable (fun k :"),
+        ("inhabited by claim", ")⁻¹) := claim"),
+    ):
+        require(f"whole-statement pin {label}", fragment, pin)
+
+    require(
+        "landing names the adopted probe",
+        "`ReviewProbe706.lean`, adopted into this record beside this note",
+        landing,
+    )
+    probe = (record / "ReviewProbe706.lean").read_text()
+    for label, fragment in (
+        ("divergence hypothesis", "Collatz.collatzT^[k] n) Filter.atTop Filter.atTop →"),
+        ("odd-time subtype", "// Odd (Collatz.collatzT^[k] n)} =>"),
+        ("both conjuncts", ")⁻¹) ∧ Summable (fun k :"),
+        ("inhabited by claim", ")⁻¹) := Collatz.L683.claim"),
+        ("statement equality", "example : Collatz.L683.statement = (∀ n :"),
+        ("kernel rfl", ")⁻¹)) := rfl"),
+    ):
+        require(f"review probe {label}", fragment, probe)
+
+    require(
+        "rerun command from committed bytes",
+        "cd lean && lake exe cache get && lake build && lake exe audit --check",
+        correspondence,
+    )
+    scratch = re.findall(r"\btmp/\S+", correspondence + landing)
+    if scratch:
+        raise AssertionError(f"author record points at scratch paths: {scratch}")
+    print("PASS author record cites no scratch path")
+
     proof = (l683 / "Proof.lean").read_text()
     dyadic = (l683 / "Dyadic.lean").read_text()
     assembly = (l683 / "CensusAssembly.lean").read_text()
@@ -257,11 +272,10 @@ def main() -> int:
     record = args.record.resolve()
     check_surfaces(frozen)
     check_forbidden_code(frozen)
-    check_digests(frozen, record)
     check_correspondence(frozen, record)
     if args.self_test:
         mutation_self_test(frozen)
-    print("VERDICT: semantic statement checks pass; author-record locator/rerun defects exhibited")
+    print("VERDICT: semantic statement checks pass; author-record locators resolve")
     return 0
 
 

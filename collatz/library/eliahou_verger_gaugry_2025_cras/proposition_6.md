@@ -35,17 +35,15 @@ Proposition 6 (page 332; Proposition 2.6 on arXiv page 4). Conjectures
 
 **Read status: claims checked; proof read, not verified.** The three
 statements and the proof were read on the page image of printed page
-332 of the version of record (SHA-256 `c60e9aac…`) and of arXiv page 4
-(SHA-256 `578449b0…`). The proof: Conjecture 4 collapses every orbit
-to 1, 2, 1, 2, …; conversely, if Conjecture 4 fails there is m ≥ 10
-with min Ω(m) = m, and induction gives T^{(k)}(m) ≤ (3.1)^{k_1} m/2^k
-with k_1 the number of odd terms among the first k iterates (display
-(2)); since ln 2/ln 3.1 > 0.6, Conjecture 5 forces k_1/k below 0.6 for
-large k and hence T^{(k)}(m) < m, contradicting minimality. The version
-of record thanks the referee "for insisting to formally state
-Proposition 6 and carefully prove it", and the arXiv version keeps that
-sentence with the label "Proposition 6" while numbering the statement
-2.6.
+332 of the version of record and of arXiv page 4. The proof: Conjecture 4
+collapses every orbit to 1, 2, 1, 2, …; conversely, if Conjecture 4 fails there
+is m ≥ 10 with min Ω(m) = m, and induction gives T^{(k)}(m) ≤ (3.1)^{k_1} m/2^k
+with k_1 the number of odd terms among the first k iterates (display (2)); since
+ln 2/ln 3.1 > 0.6, Conjecture 5 forces k_1/k below 0.6 for large k and hence
+T^{(k)}(m) < m, contradicting minimality. The version of record thanks the
+referee "for insisting to formally state Proposition 6 and carefully prove it",
+and the arXiv version keeps that sentence with the label "Proposition 6" while
+numbering the statement 2.6.
 
 Use. The route
 [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy]]

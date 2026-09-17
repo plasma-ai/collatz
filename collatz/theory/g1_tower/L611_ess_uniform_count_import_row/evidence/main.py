@@ -1,49 +1,22 @@
 #!/usr/bin/env python3
 """Finite seam checks for the ESS/Evertse--Gyory import row.
 
-This driver verifies the frozen-source manifest, always verifies the tracked
-ESS PDF, optionally verifies all three frozen PDFs, recomputes the exact
-integer exponents in the displayed ESS constants, and checks the normalized
-W=1 hop equation on real shortcut-T hop data.  It does not prove the imported
-theorems.
+This driver recomputes the exact integer exponents in the displayed ESS
+constants and checks the normalized W=1 hop equation on real shortcut-T hop
+data.  It does not prove the imported theorems; the source PDFs are held on
+their library cards and are not read here.
 
 Standard library only; all mathematical decisions use integers or
 fractions.Fraction.  ``--output`` defaults to ``output/results.json`` relative
-to this file's directory.  ``--root`` defaults to the current working directory.
+to this file's directory.
 """
 
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from fractions import Fraction
 from pathlib import Path
-
-
-PINS = {
-    "evertse_2004_arxiv_math_0312235v1.pdf":
-        "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
-    "evertse_gyory_1988_weighted_unit_equations.pdf":
-        "2b2f0a19781399836ccca57608fb039d39e645d3fea2de2794a33e06d6d990e0",
-    "evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf":
-        "6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308",
-}
-
-ESS_RELATIVE = (
-    "collatz/library/"
-    "evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/"
-    "evertse_schlickewei_schmidt_2002_linear_equations_"
-    "multiplicative_group.pdf"
-)
-
-
-def sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for chunk in iter(lambda: handle.read(1 << 20), b""):
-            digest.update(chunk)
-    return digest.hexdigest()
 
 
 def v2(n: int) -> int:
@@ -95,8 +68,6 @@ def no_nonempty_zero_subsum(terms: list[Fraction]) -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--frozen", type=Path)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--quick", action="store_true")
     args = parser.parse_args()
@@ -104,34 +75,6 @@ def main() -> int:
 
     checks: dict[str, bool] = {}
     details: dict[str, object] = {}
-
-    manifest_path = Path(__file__).with_name("assets") / "SHA256SUMS"
-    manifest = {
-        line.split(maxsplit=1)[1]: line.split(maxsplit=1)[0]
-        for line in manifest_path.read_text().splitlines() if line.strip()
-    }
-    checks["source_manifest_matches_pins"] = manifest == PINS
-
-    ess_path = args.root.resolve() / ESS_RELATIVE
-    ess_hash = sha256(ess_path)
-    checks["tracked_ess_sha256"] = (
-        ess_hash == PINS[ess_path.name]
-    )
-    details["tracked_ess"] = {
-        "path": ESS_RELATIVE,
-        "sha256": ess_hash,
-    }
-
-    if args.frozen is None:
-        details["optional_frozen_source_bytes"] = (
-            "SKIPPED: --frozen was not supplied; pins ride the page"
-        )
-    else:
-        frozen_hashes = {
-            name: sha256(args.frozen / name) for name in sorted(PINS)
-        }
-        checks["all_frozen_source_sha256"] = frozen_hashes == PINS
-        details["frozen_hashes"] = frozen_hashes
 
     log_bound_exponents = {}
     for w in range(1, 5):
@@ -219,8 +162,8 @@ def main() -> int:
         "all_pass": all_pass,
         "arithmetic": "integers and fractions.Fraction only",
         "scope": (
-            "finite checks certify source identity and specialization "
-            "seams, not the imported theorems"
+            "finite checks certify specialization seams, not the imported "
+            "theorems"
         ),
         "checks": checks,
         "details": details,
@@ -230,8 +173,6 @@ def main() -> int:
 
     for name, passed in sorted(checks.items()):
         print(f"{'PASS' if passed else 'FAIL'}  {name}")
-    if args.frozen is None:
-        print("SKIPPED  optional frozen E-G/carrier bytes (--frozen absent)")
     print(f"real-hop battery: {hop_count} hops")
     print(f"log B_1 exponent: {expected_b1}")
     print(f"wrote {output}")

@@ -1,0 +1,11 @@
+The exact truncated tables (evidence, m = 1..4, truncation tail
+accounted) give TV = 0.333..., 0.460..., 0.490..., 0.506...: the
+distance grows. Nothing in this cluster ever imports TV-decay; what
+the selected source states is
+[[library/tao_2019_almost_all_orbits/proposition_1_17|Proposition 1.17's characteristic-function bound]]
+for its Syracuse random residue at frequencies not divisible by 3
+(held arXiv:1909.03562v7, printed/file page 12). The proposition has
+no digit-block hypothesis. Identifying that source law with the class
+variable and adopting the resulting [IMPORT-CS] input remain with
+the door; they are not established by the library statement check.
+

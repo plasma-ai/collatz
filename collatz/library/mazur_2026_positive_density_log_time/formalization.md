@@ -71,17 +71,15 @@ are recorded in `lake-manifest.json`.
 The `formal_source_pin` value
 `3a4127987027d8fea1aff2327f8d050efa2d39cb` in `source-manifest.json` records an
 upstream development origin. It is distinct from the corrected release commit
-above; per-file source hashes identify the distributed bytes.
+above, which identifies the distributed source.
 
-The public source SHA-256 is
-`ea704cf36629f1d11dac79060bf7f73fc03195e9944d9a0c129508b391783a48`;
-the dependency-lock SHA-256 is
-`0c78651fa8272a3c9bca3310539d856dd8e347077c9b3b56ede9a71384522bb5`.
-These agree with the
-[ProofAtlas artifact record](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html).
-All 1,482 Lean files shared by the complete package and its checked-source
-distribution are byte-identical. The complete package additionally supplies
-three `Verification/` modules.
+The public source and dependency-lock digests printed by the
+[ProofAtlas artifact record](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
+agree with the distribution; the
+[[library/mazur_2026_positive_density_log_time/_index|source card]] records the
+public source identity. All 1,482 Lean files shared by the complete package
+and its checked-source distribution are byte-identical. The complete package
+additionally supplies three `Verification/` modules.
 
 The publisher's artifact record reports a successful owning-target build and
 the axiom set `propext`, `Classical.choice`, and `Quot.sound` for the four public
@@ -161,8 +159,8 @@ positivity of the natural cutoff and the sharp `523/50` counting bound. The
 constants are finite arithmetic definitions in `Constants.lean`, with exact
 equalities to the adapted native copies of the corrected release's definitions
 proved in `Section8/ConstantsBridge.lean`. The source map below ties those
-copies to the upstream files and their hashes. A chosen seed or an assumed
-mixing theorem is not an input to the public claim.
+copies to the upstream files at the release commit. A chosen seed or an
+assumed mixing theorem is not an input to the public claim.
 
 The source and corpus use different mathlib revisions. The interpretation of
 their arithmetic functions rests on the specifications at those pins:

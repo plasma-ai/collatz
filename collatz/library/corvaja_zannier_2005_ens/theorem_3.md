@@ -51,10 +51,9 @@ it to Masser's vanishing theorem.
 
 **Read status: claims checked; proof not verified.** The statement was
 read on the page images of pages 79–80 (PDF pages 4–5 of Numdam's file,
-SHA-256 `31296191…`, identified on the source digest). The proof, which
-the introduction says rests on the structure theory of tori passing
-through 0 (Section 2 and Theorem 6) and is given later in the paper, was
-not read.
+identified on the source digest). The proof, which the introduction says rests
+on the structure theory of tori passing through 0 (Section 2 and Theorem 6) and
+is given later in the paper, was not read.
 
 The place ν is fixed on page 77 and otherwise arbitrary, so the theorem
 covers archimedean and p-adic places alike; the hypotheses are that the

@@ -15,7 +15,6 @@ from __future__ import annotations
 import argparse
 from decimal import Decimal, localcontext
 from fractions import Fraction
-from hashlib import sha256
 from math import comb, factorial
 from pathlib import Path
 import subprocess
@@ -24,9 +23,6 @@ import subprocess
 FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
 CLAIM_PATH = "math/g0_cycles/L574_corner_unit_interval_certificate"
 AUTHOR_TABLE_PATH = f"{CLAIM_PATH}/evidence/output/depth2.tsv"
-EXPECTED_AUTHOR_TABLE_SHA256 = (
-    "3af2b455f2d112a1eef0ff1f1d508d17d9e03fd7e9d44fec22112a7c9f8efae5"
-)
 
 K = 205_632_218_873_398_596_256
 A = 325_919_355_854_421_968_365
@@ -273,7 +269,6 @@ def leg_c_depth_two(
         raise TypeError("T endpoints must be fractions")
 
     author_bytes = git_show(repo_root, AUTHOR_TABLE_PATH)
-    author_digest = sha256(author_bytes).hexdigest()
     author_rows = parse_author_table(author_bytes)
     q_powers = {exponent: Q**exponent for exponent in range(2, 401)}
 
@@ -356,10 +351,8 @@ def leg_c_depth_two(
     )
     audit.check(
         "Leg C independent rows match every frozen regenerated author row",
-        row_matches
-        and len(author_rows) == 10_395
-        and author_digest == EXPECTED_AUTHOR_TABLE_SHA256,
-        f"author_sha256={author_digest}; compared_rows={len(author_rows)}",
+        row_matches and len(author_rows) == 10_395,
+        f"compared_rows={len(author_rows)}",
     )
 
     coarse_q = 2**74 * (Q**28 + 2 * Q**400) + Fraction(1, 2)
@@ -413,7 +406,6 @@ def leg_c_depth_two(
         "coarse_q": coarse_q,
         "sharp": sharp,
         "docket_missing_powers": docket_missing_powers,
-        "author_digest": author_digest,
     }
 
 

@@ -35,14 +35,13 @@ eventually periodic. (Page 75.)
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 75 of the held copy (SHA-256 `be565d94…`), with Notation 25
-on the page image of page 74 and Definition 33 on the text layer of page
-79. The print gives no separate proof: the sentence before the
-proposition calls it "a direct consequence of
-[[library/akiyama_frougny_sakarovitch_2008/lemma_8|Lemma 8]]". The
-introduction (page 55) states the same fact for the expansions of reals
-without the exception 0^ω and draws the consequence that no p/q-expansion
-of a real ends with 0^ω, that is, is finite.
+image of page 75 of the held copy, with Notation 25 on the page image of page 74
+and Definition 33 on the text layer of page 79. The print gives no separate
+proof: the sentence before the proposition calls it "a direct consequence of
+[[library/akiyama_frougny_sakarovitch_2008/lemma_8|Lemma 8]]". The introduction
+(page 55) states the same fact for the expansions of reals without the exception
+0^ω and draws the consequence that no p/q-expansion of a real ends with 0^ω,
+that is, is finite.
 
 In the corpus,
 [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|L527's

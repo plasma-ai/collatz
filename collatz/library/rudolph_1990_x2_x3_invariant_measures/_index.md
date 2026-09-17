@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:24:57Z
-updated: 2026-09-14T06:30:38Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/rudolph_1990_x2_x3_invariant_measures
@@ -18,7 +18,7 @@ updated: 2026-09-14T06:30:38Z
 of the original circle maps outside Lebesgue measure, preserving
 the printed hatted-measure-space notation ambiguity.
 
-[[library/rudolph_1990_x2_x3_invariant_measures/evidence/_index|evidence/]]: Retained source-comparison inputs, focused review and custody-only entry point.
+[[library/rudolph_1990_x2_x3_invariant_measures/evidence/_index|evidence/]]: Retained source-comparison inputs, focused review and scope-check entry point.
 
 [[library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf|rudolph_1990_x2_x3_invariant_measures.pdf]]: ...
 
@@ -38,8 +38,10 @@ The held journal PDF identifies receipt on 8 September 1987 and revision on
 printed in the Cambridge University Press footer.
 
 The canonical holding is
-[[library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf|the journal PDF]]:
-12 PDF pages, 463520 bytes, SHA-256
+[[library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf|the journal PDF]],
+12 PDF pages. Held as
+[rudolph_1990_x2_x3_invariant_measures.pdf](rudolph_1990_x2_x3_invariant_measures.pdf):
+463,520 bytes, SHA-256
 `9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`.
 The file is readable and unencrypted. This account uses these held bytes;
 it does not combine another edition, erratum, or later generalization.

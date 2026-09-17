@@ -5,7 +5,7 @@ desc: |
   the enumeration/frame-closure engine, horizon and extended-shift
   scans, kill tests, the envelope-hardening and cyclic-wrap engines
   with their corridor table and full-row audits, and per-level result
-  tables with SHA256 manifest.
+  tables.
 tags: []
 sources: []
 created: 2026-07-30T15:39:10Z

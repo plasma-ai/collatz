@@ -52,33 +52,31 @@ shares the author's complete-period predicate-scan primitive — the
 route relation is stated leg by leg, never as a blanket disjointness
 claim.
 
-**Preserved original report.** `assets/verify_g2p_pool3_REPORT_50226448.md`
-is the whole four-lot report of the verify vehicle
-`main.collatz.g2p.verify_g2p_pool3`, recovered from commit
-`50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it lived as
-`REPORT.md` at the root of that node estate under the runtime root
-`.fractal/`, a tracked runtime record at that commit. Commit
-`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed those records
-from the tree and ignored the path; the report never had a home in the corpus
-proper (theory, research, library), which is why it is filed here. The
-original is 1291 lines with SHA-256
-`d92ff49d51e31ab0b8a6d55fe1ec37f6182e3f25671105fbd40be97388d69cb6`. The
-readable copy differs from it by exactly one mechanical substitution on 17
-lines (28 occurrences) of the Independence and Harness index sections, and on
-no line of the subject block or any lot section: the node-estate directory
-name following `.fractal/` is enclosed in angle brackets, so that the corpus's
-machine-local reference sweep passes on committed content. Removing the two
-brackets on those lines restores the original byte for byte. The readable
-copy brackets the node name to satisfy the machine-local path sweep and is
-exactly invertible; `assets/verify_g2p_pool3_REPORT_50226448.md.gz` (made
-with `gzip -n`, SHA-256 `a81075e5ea23c91c60ce86f29bd8427b7b226e6820f14bc6ada287a736b5259b`)
-holds the unmodified original bytes. `assets/SHA256SUMS` carries both files'
-hashes and, on a comment line, the uncompressed original's. Lot 1 (L571) is
+**Preserved original report.** `assets/verify_g2p_pool3_REPORT_50226448.md` is
+the whole four-lot report of the independent verification node, recovered from
+commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), where it was
+the node's tracked runtime record `REPORT.md`, blob
+`3f241806047c4acf76091f2ed453be671f1282ee`. Commit
+`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the runtime
+records from the tree; the report never had a home in the corpus proper
+(theory, research, library), which is why it is filed here. The original is
+1291 lines and is read from the repository history with
+`git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`. The readable copy
+differs from it by exactly one mechanical substitution on 17 lines (28
+occurrences) of the Independence and Harness index sections, and on no line of
+the subject block or any lot section: the vehicle's own runtime directory, the
+prefix of every `harness/…` and `tmp/…` path in the report's commands, is
+written `<verify-node>/`, the placeholder the corpus's other adopted pooled
+reports use for the verify vehicle's directory, so that the copy names no
+runtime path. Substituting the vehicle's directory back for the placeholder
+restores the original byte for byte;
+`assets/verify_g2p_pool3_REPORT_50226448.md.gz` (made with `gzip -n`) holds the
+unmodified original bytes, which are those of the blob. Lot 1 (L571) is
 extracted on
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report|the
-retained lot-1 report page beside this index]] (one wrapped line rejoined,
-recorded on that page); the other lots are extracted verbatim on their
-subjects' own verification pages —
+retained lot-1 report page beside this index]] (one wrapped line rejoined and
+one branch name resolved to its commit, both recorded on that page); the other
+lots are extracted verbatim on their subjects' own verification pages —
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/evidence/verify/report|lot
 2, the L584 statement that L583 remints]],
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/report|lot
@@ -89,5 +87,7 @@ subjects' own verification pages —
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/pool5_report|The separately retained pool5 lot-5 report assesses the frozen grading/adoption record]].
 Its **refuted-as-stated** verdict is record-only, makes no finding on L571’s
 mathematics and moves no tier. The earlier pool3 report and its keeper legs
-remain distinct. The full six-lot pool5 original and its byte provenance are
-held at [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the first subject’s verification home]].
+remain distinct. The full six-lot pool5 original is read from the repository
+history at commit `048ffdbd4cd8258dc8860dc482dab6ecab552be3`; its readable
+copy is held at
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the first subject’s verification home]].

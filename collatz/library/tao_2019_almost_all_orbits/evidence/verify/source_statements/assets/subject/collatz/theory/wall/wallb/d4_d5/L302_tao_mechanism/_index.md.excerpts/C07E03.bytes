@@ -1,0 +1,15 @@
+**Scope and what is NOT claimed.** The source fence is part of the claim: the
+classification binds to the reconstruction M1-M5, not to the published text, and
+no line-by-line audit of the paper is claimed
+([[library/tao_2019_almost_all_orbits/tao_2019_almost_all_orbits.pdf|the analytic shelf
+holds the Tao 2019 primary text, the binding source for retiring this fence]] --
+reference-only; nothing from the paper is consumed today, and the card's map
+convention differs from the corpus's). The family leg proves fuel inversion at
+q = 5, not falsity of the 5x+1 analog statement. Mechanism-level sigma-blindness
+does not decide whether the full argument's exceptional-set structure admits a
+sigma-variant refinement -- that residue is stated in the claim and held open at
+the
+[[research/wall/wallb/d4_d5/tao_mechanism_l302/doors/sigma_variant_refinement/_index|sigma_variant_refinement]]
+door. M4 is consumed as a black box: nothing here re-proves or audits the
+Fourier/first-passage core, and the classification reads only its declared
+inputs.

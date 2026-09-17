@@ -49,6 +49,8 @@ from tools import Checker, evidence_parser
 HERE = Path(__file__).resolve().parent
 OUT = HERE / 'output'
 
+# the only identity of the ~7 MB census artifact of record, which the
+# repository does not hold; the regenerated census must reproduce it
 CENSUS_SHA = 'eca189d42273b9e6717de118295518a1cc89307465d87d4a436da44100256bca'
 THIRD_BANNER = 'ALL THIRD-IMPLEMENTATION CHECKS PASSED -- kill test GREEN'
 

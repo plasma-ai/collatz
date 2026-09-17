@@ -4,176 +4,132 @@
   "source_tree": "420d5c481274338010b62667f1b7a4b2a92cfee2",
   "reader": "collatz/theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/run_all.sh",
   "archive": "author_rerun.tar.gz",
-  "archive_sha256": "0813016ed4fe83eb88b7f1d6729abca4abbac1fadf4e3ffbacdb3b230de5a239",
-  "archive_bytes": 29034,
   "archive_format": "USTAR, sorted original repository-relative paths, original modes, uid/gid 0, empty owner names, mtime 0; gzip filename empty and mtime 0",
   "files": [
     {
       "path": "math/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/main.py",
       "git_mode": "100644",
       "git_blob": "1931bceec629153b4925ff421cb2f144fb06701e",
-      "bytes": 11358,
-      "sha256": "f98f850ed1d9ca39d3901af40953180d1bf87a6c8374051a65bff803d7768ebb",
       "role": "frozen author program"
     },
     {
       "path": "tools/README.md",
       "git_mode": "100644",
       "git_blob": "436b32176e3e99042c2ca276b10073b3242a310b",
-      "bytes": 3815,
-      "sha256": "1e57cf56ab51f82f5cd970bb0570e1a210783cf63688bc579f8b36a63a7297e7",
       "role": "package installation metadata"
     },
     {
       "path": "tools/pyproject.toml",
       "git_mode": "100644",
       "git_blob": "0c9dc42e243b1816949b85798982342447ff748d",
-      "bytes": 6817,
-      "sha256": "224bc3a8de1cc690d2909d141f87f958d022e273899298c33b3174835412550b",
       "role": "package installation metadata"
     },
     {
       "path": "tools/tools/__init__.py",
       "git_mode": "100644",
       "git_blob": "bf908e47d122b707de5bf02ba8ca93b8d75b8bde",
-      "bytes": 287,
-      "sha256": "fc4c7cbe1c700d9ab4e9ce93330d3bce79d8df4cae1bb71ef5d487364ddb23de",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/cli/__init__.py",
       "git_mode": "100644",
       "git_blob": "93d63273fcec6fc98cbb64fd615d9497878cd7b5",
-      "bytes": 65,
-      "sha256": "6064f7360f3ddab6bdd594d2d78ede8c4c69283ac2ff1d3b55d79de6d9e5284e",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/cli/cmd/__init__.py",
       "git_mode": "100644",
       "git_blob": "185efa5287cf3115f962a5bc0f3beff18071de20",
-      "bytes": 56,
-      "sha256": "eabc4fb95bbf43bf257105a279ee8b45afc31bc3c7d7f9b9d00c5ed8469d1937",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/cli/cmd/tools.py",
       "git_mode": "100644",
       "git_blob": "c9ecf523ebd9bf55a7a6d919e9c03446d6c2b922",
-      "bytes": 6734,
-      "sha256": "3ede835b376e7857c5e85ad8e6231d10e2544f0127346e2cb270e04b2b4f5685",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/cli/main.py",
       "git_mode": "100644",
       "git_blob": "13511ff6af4153e8ddf29aa9902fea98e7250588",
-      "bytes": 569,
-      "sha256": "7d0f40480c1d070b5b12fe2e59accdcbbd727599b2778245cb37e9911e8bcbc9",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/cli/utils.py",
       "git_mode": "100644",
       "git_blob": "d595bb644171e7a368f85c738c007e94b2bba85f",
-      "bytes": 1427,
-      "sha256": "40ec969d54402538e7464a181b3569a018f53741b9bdfab8449b309f29762a2d",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/constants.py",
       "git_mode": "100644",
       "git_blob": "bd97a9170c0308df2545735fea451a50b99ca384",
-      "bytes": 1137,
-      "sha256": "ee67d85edc4331c987c8ecc2aed71c94ef748dbf1b923775d1ecfc80f204ab77",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/__init__.py",
       "git_mode": "100644",
       "git_blob": "f4ecb53b181cf3b3f4a2190c8eb3adb8327de514",
-      "bytes": 235,
-      "sha256": "322320b0615c6d73dad6a9b2742aa0f7708b2dfddb1ec807547cef41b8d18e60",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/dyadic.py",
       "git_mode": "100644",
       "git_blob": "b3e409d75514553037a9f3c1e228fc42e7e49db7",
-      "bytes": 2313,
-      "sha256": "262836b6ef73e60b045d76f78cc7146e01964b9c04733ed046a294f78e70710e",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/exactlog.py",
       "git_mode": "100644",
       "git_blob": "e4698ff15f4d1a53c608a252c0330c16b4130cb5",
-      "bytes": 4844,
-      "sha256": "e4e3bc1688080bbbee8d830e949105f8dfdd77eca1a1b2681f2f7525a60a1675",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/harness.py",
       "git_mode": "100644",
       "git_blob": "fdbd98908fc07fead30108b7425f235f08aef139",
-      "bytes": 3508,
-      "sha256": "3df6a0da46255e7e2e4494d41f8a52f136ee4d6711cf4aabae2788a7ed43d696",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/hooks.py",
       "git_mode": "100644",
       "git_blob": "23ad70809b8806b7b8623a6bf252fb7fb521c436",
-      "bytes": 2812,
-      "sha256": "e9eda6995a44030c5f0c2278db9ad58df76b30634a0036441e416ea09fd3817a",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/ledger.py",
       "git_mode": "100644",
       "git_blob": "2cb38805218743b4115ffb762fb79634be139491",
-      "bytes": 11851,
-      "sha256": "9d2d80ce8e01aa9286af4e763985bf243fd380d33e848aa86d903ec1159d7466",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/maps.py",
       "git_mode": "100644",
       "git_blob": "6ed14c4604bf95c79054c625c62a755bcbc1aae3",
-      "bytes": 4217,
-      "sha256": "8917e4ece0975a8f8557511cd85d6641a6a54dd94c9125366bb7bcc995cd2d41",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/orbits.py",
       "git_mode": "100644",
       "git_blob": "9ba3e7b2395614b5e3ee759344d1bc48c9bb0f3c",
-      "bytes": 6251,
-      "sha256": "ce79a9249c85e7535f3396f17c1e1561490cc032724db0054d7197b0c7f1e364",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/reflint.py",
       "git_mode": "100644",
       "git_blob": "23aadb92d20b0dc2ad372137ad0c781de5292168",
-      "bytes": 22391,
-      "sha256": "9337babbd8c21d8767ef8c779740e3e1d415352ea92e5087e81dcc4619261029",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/core/words.py",
       "git_mode": "100644",
       "git_blob": "1736fa18b8f6a7c9973bf676ee116322fbf8557f",
-      "bytes": 5211,
-      "sha256": "c24ec02c2d48f74597c4c1eb69220a7c179c6daeb3cd9ef14b77962d396b891c",
       "role": "eager tools import closure"
     },
     {
       "path": "tools/tools/typing.py",
       "git_mode": "100644",
       "git_blob": "937ecab92c4705cf0782d2935cc9dee238059244",
-      "bytes": 213,
-      "sha256": "f9eb1eca2050143a6554a78a456c9715df573bd75d6f3cfa1815e3c3464beab4",
       "role": "eager tools import closure"
     }
   ]

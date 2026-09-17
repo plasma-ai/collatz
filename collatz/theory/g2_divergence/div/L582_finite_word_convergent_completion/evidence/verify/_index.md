@@ -64,8 +64,7 @@ python3 collatz/theory/g2_divergence/div/L582_finite_word_convergent_completion/
 ```
 
 Green = 9/9 grouped checks over 2,036 words; the regenerated table is
-byte-identical to the committed `completion_table.jsonl` (SHA-256
-`aa36d1fd8689fe03b6017ab76713f28b25851bc651b56c481105c2e1709fde77`).
+byte-identical to the committed `completion_table.jsonl`.
 Tooth: the same command with `--max-length 6 --negative-control` must
 exit nonzero at an injected carry mismatch. The committed
 `completion_table.jsonl` is the record's exact witness table: one

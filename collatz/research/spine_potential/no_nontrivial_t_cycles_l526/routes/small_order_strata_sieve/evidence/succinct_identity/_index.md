@@ -27,3 +27,8 @@ updated: 2026-09-05T00:54:50Z
 
 Re-run the scripts to reproduce; the recorded JSON is provenance
 only (verify by re-running).
+
+The recorded JSON's `corner_G_sequence_sha256` is the digest of the
+computed `G_d` sequence for d <= 20000 (the rows `d:G_d` joined by
+newlines); the extended scan in `bcz_gcd_mass_ledger` reproduces it
+before extending the range.

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-25T02:33:00Z
-updated: 2026-09-14T06:30:38Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/de_mol_2008_tag_systems_collatz
@@ -17,7 +17,7 @@ updated: 2026-09-14T06:30:38Z
 
 [[library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf|de_mol_2008_tag_systems_collatz.pdf]]: ...
 
-[[library/de_mol_2008_tag_systems_collatz/evidence/_index|evidence/]]: Retained source-comparison inputs, focused review and custody-only entry point.
+[[library/de_mol_2008_tag_systems_collatz/evidence/_index|evidence/]]: Retained source-comparison inputs, focused review and scope-check entry point.
 
 [[library/de_mol_2008_tag_systems_collatz/theorem_2_1|theorem_2_1]]: Theorem 2.1 in the held 2007 manuscript: the three-symbol tag construction,
 its parity displays and counts, with printed map names distinguished from
@@ -40,13 +40,14 @@ the pagination of this file. References here use one-based PDF page numbers.
 The visible page numbers on the inspected PDF pages 2, 5, 6, 7 and 8 agree
 with those file-page numbers; the title page is PDF page 1.
 
-The held file is 196655 bytes, with SHA-256
+Held as
+[de_mol_2008_tag_systems_collatz.pdf](de_mol_2008_tag_systems_collatz.pdf):
+196,655 bytes, SHA-256
 `72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`.
-It is readable without a password and is available in the repository under its
-original filename. The published journal layout has not been inspected or
-collated with this manuscript; journal pagination and theorem wording are not
-substituted for the held text. No separate erratum or revised edition is part
-of this account.
+It is readable without a password and is held under its original filename. The
+published journal layout has not been inspected or collated with this
+manuscript; journal pagination and theorem wording are not substituted for the
+held text. No separate erratum or revised edition is part of this account.
 
 ## Digest and reading status
 

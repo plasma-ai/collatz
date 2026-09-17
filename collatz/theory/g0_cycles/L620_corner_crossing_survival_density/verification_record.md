@@ -62,7 +62,7 @@ arithmetic, with actual cycle-return fixtures and failing mutation controls.
 The report retains a concrete witness showing why the threshold hypothesis
 cannot be dropped, distinguishes the identity from the exclusion conclusion,
 and records the tested cells and untested corner cell. Reproduction commands
-and the exact frozen-subject hashes accompany the checker.
+and the exact frozen-subject revision and paths accompany the checker.
 
 The [editorial note](evidence/verify/conditional_certificate/EDITORIAL_NOTE.md)
 records the filing changes. In particular, the reviewer performed a

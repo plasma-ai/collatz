@@ -6,11 +6,7 @@
   "subject_tree": "d171f031f7c235b7330dc8dcd179c8854989bbb9",
   "primary": {
     "path": "collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
-    "git_mode": "100644",
-    "git_blob_sha1": "1da97eb3c4251f5ded5f0a31d02aa50d80309462",
-    "bytes": 196655,
-    "sha256": "72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc",
-    "matches_manifest": true
+    "git_mode": "100644"
   },
   "allowed_file_pages_1_based": [
     1,
@@ -323,7 +319,7 @@
     {
       "argv": [
         "pdfinfo",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf"
+        "../../../../de_mol_2008_tag_systems_collatz.pdf"
       ],
       "exit_code": 0,
       "stdout_file": "artifacts/primary/pdfinfo.txt",
@@ -339,7 +335,7 @@
         "-layout",
         "-enc",
         "UTF-8",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_01.txt"
       ],
       "exit_code": 0,
@@ -357,7 +353,7 @@
         "150",
         "-singlefile",
         "-png",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_01"
       ],
       "exit_code": 0,
@@ -374,7 +370,7 @@
         "-layout",
         "-enc",
         "UTF-8",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_02.txt"
       ],
       "exit_code": 0,
@@ -392,7 +388,7 @@
         "150",
         "-singlefile",
         "-png",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_02"
       ],
       "exit_code": 0,
@@ -409,7 +405,7 @@
         "-layout",
         "-enc",
         "UTF-8",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_05.txt"
       ],
       "exit_code": 0,
@@ -427,7 +423,7 @@
         "150",
         "-singlefile",
         "-png",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_05"
       ],
       "exit_code": 0,
@@ -444,7 +440,7 @@
         "-layout",
         "-enc",
         "UTF-8",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_06.txt"
       ],
       "exit_code": 0,
@@ -462,7 +458,7 @@
         "150",
         "-singlefile",
         "-png",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_06"
       ],
       "exit_code": 0,
@@ -479,7 +475,7 @@
         "-layout",
         "-enc",
         "UTF-8",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_07.txt"
       ],
       "exit_code": 0,
@@ -497,7 +493,7 @@
         "150",
         "-singlefile",
         "-png",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_07"
       ],
       "exit_code": 0,
@@ -514,7 +510,7 @@
         "-layout",
         "-enc",
         "UTF-8",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_08.txt"
       ],
       "exit_code": 0,
@@ -532,7 +528,7 @@
         "150",
         "-singlefile",
         "-png",
-        "artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf",
+        "../../../../de_mol_2008_tag_systems_collatz.pdf",
         "artifacts/primary/page_08"
       ],
       "exit_code": 0,
@@ -540,84 +536,58 @@
       "stderr": ""
     }
   ],
-  "command_provenance": "artifacts/PRIMARY_COMMANDS.json is the portable edition of the actual selected-page commands. Only paths/tool locations were rebased; parameters and scientific scope are unchanged. RETENTION.json records the original metadata identity and every path change.",
+  "command_provenance": "artifacts/PRIMARY_COMMANDS.json is the portable edition of the actual selected-page commands. Only paths/tool locations were rebased; parameters and scientific scope are unchanged. RETENTION.json records the path changes; retention_edition below discloses the identity members this edition dropped and where the reviewed PDF now lives.",
   "own_primary_artifacts": [
     {
       "path": "artifacts/primary/pdfinfo.txt",
-      "bytes": 420,
-      "sha256": "0a9ba52eed922d15a77bc3cc8e744912fd31c3444d33eb5b6b8dc48f87ff0206",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_01.txt",
-      "bytes": 1463,
-      "sha256": "c4dc2ad9558a45d160bb9aa081c936303efabed2da0a5deff4f1caf6ea61ebc5",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_01.png",
-      "bytes": 190713,
-      "sha256": "3eca703c9d5fe6d7b42df43a9064acc7eeed8e01b74afa5dc2f65165943bc2ee",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_02.txt",
-      "bytes": 2063,
-      "sha256": "e3dbb7e4766068c50d58a45fc65479b4a954bf83078614c41623daa9d4ff609c",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_02.png",
-      "bytes": 257450,
-      "sha256": "05a577757d0c571f56642216ae6c4ecf8d3b6ab42258086fcb8107e727e6b767",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_05.txt",
-      "bytes": 2573,
-      "sha256": "691602c03601be1ef6010400b79144f144615aa9d2204917e9a374343904e771",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_05.png",
-      "bytes": 325507,
-      "sha256": "cd44c8b83f7a6cee90c967e027f126eb5b3b06975c5a030dd12e9808ef91b2d9",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_06.txt",
-      "bytes": 2457,
-      "sha256": "9bde7e1a1f7a819f55325843682cad5f6a4838030b5bf621a65ecba725038072",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_06.png",
-      "bytes": 258075,
-      "sha256": "f50fe95caf40d215b07a81b3932ecf87d5b4a5fd9a58fd6f038c46f653b16edd",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_07.txt",
-      "bytes": 2106,
-      "sha256": "6934ff8b3eb75b58a1dd42712d3aa5cb6b89eef45e4d5fe473c1b0d1088c5066",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_07.png",
-      "bytes": 234503,
-      "sha256": "6b708dc86deb5500a6d09d90fc974c29105c15af68f251f997808f6af15a2a06",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_08.txt",
-      "bytes": 3345,
-      "sha256": "91f07a4d876d295bf424ea264007bd67ad9b9ccfe2cf3d93fdac640e6b3e4011",
       "regular_file": true
     },
     {
       "path": "artifacts/primary/page_08.png",
-      "bytes": 371793,
-      "sha256": "c81d6212d1c30be9415cf371aa1327f2f8b48ec0566ba3fc95b49fffc2b4bb6c",
       "regular_file": true
     }
   ],
@@ -627,8 +597,6 @@
     "treatment": "Reviewed authored artifact; exposition and reading labels were not used as evidence of mathematical truth or historical verification."
   },
   "consumer_read": {
-    "bytes": 588,
-    "sha256": "f5573698233838adf607ff8cb00767a9e6275efd3ba09144d547dfe1be64e7cc",
     "full_relative_interval_read": [
       0,
       588
@@ -680,11 +648,9 @@
   "missing_required_literal_comparisons": [],
   "retention_edition": {
     "kind": "portable scientific metadata edition",
-    "original_metadata_identity": {
-      "bytes": 25745,
-      "sha256": "1c4012ba5fd1999cc4b4d78654e1e704c68759a96ceba1d8eb4bc60b6534695e"
-    },
     "maintenance": "RETENTION.json",
-    "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased."
+    "standing": "Not a new examination. Scientific observations and verdicts remain the original reviewer's; operational-only provenance omitted and paths rebased.",
+    "subject_revision_availability": "Commit 6655b1716df715c0c7e36b51b1c4d3f763bec682 is not in the repository's history. The exact reviewed source pages are preserved as plain files under artifacts/inputs/collatz/library/de_mol_2008_tag_systems_collatz/ (_index.md, theorem_2_1.md) and artifacts/inputs/consumer_excerpt.txt; the reviewed PDF is the card's held copy at collatz/library/de_mol_2008_tag_systems_collatz/de_mol_2008_tag_systems_collatz.pdf.",
+    "identity_edition": "Identity of the primary, the consumer excerpt and the reviewer's own page renders rests on the cited revision, the named paths and the preserved snapshot files; no byte counts, SHA-256 digests or Git blob ids are recorded."
   }
 }

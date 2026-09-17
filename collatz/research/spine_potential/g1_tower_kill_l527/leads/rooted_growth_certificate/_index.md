@@ -1095,7 +1095,7 @@ mixes states that do not carry the required compliant prefix and
 therefore cannot support a width-versus-floor decision.  A mutation
 fixture makes the distinction exact at \(h=10\): the mixed minimum is
 \(-2\), created solely by a guard-illegal state, while (D4) is \(+2\).
-The evidence driver also recomputes (D4) on all 28 pinned beam records.
+The evidence driver also recomputes (D4) on all 28 beam records.
 
 The exact V=27 certificate leaves \(V=28\) as the first unsettled
 threshold.  At \(V=28\), fifteen heuristic beams completed their
@@ -1121,8 +1121,8 @@ search.  It does not turn those ceilings into a word-side exclusion and
 performs no search beyond the settled frontier.
 
 The evidence driver invokes `evidence/util/test_repaired_floor.py` on the
-mutation fixture and all 28 pinned beam records
-(`evidence/assets/beam_records/`, bytes checked against the manifest),
+mutation fixture and all 28 beam records
+(`evidence/assets/beam_records/`, file set checked against the manifest),
 `evidence/util/compile_v28_boundary.py` for the fifteen completed
 envelopes, the two checkpoints, the strict V=28 blocker and the
 no-nonexistence scope, and `evidence/util/free_zone_calibration.py` for

@@ -32,8 +32,8 @@ equivalence saturating L_{p/q} the identity).
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 65 of the held copy (SHA-256 `be565d94…`). The print gives
-no separate proof: the sentence before the corollary says that
+image of page 65 of the held copy. The print gives no separate proof: the
+sentence before the corollary says that
 [[library/akiyama_frougny_sakarovitch_2008/lemma_8|Lemma 8]], "combined
 with the classical 'pumping lemma' (see [12])", implies it; [12] is
 Hopcroft–Motwani–Ullman's *Introduction to Automata Theory, Languages,

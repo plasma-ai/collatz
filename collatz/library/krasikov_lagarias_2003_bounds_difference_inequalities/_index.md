@@ -47,7 +47,9 @@ The Acta Arithmetica citation below identifies the journal publication;
 the journal edition has not been compared with this holding, so its
 pagination and any corrections are not substituted for the preprint's.
 
-The held file has 219192 bytes and SHA-256
+Held as
+[krasikov_lagarias_2003_bounds_difference_inequalities.pdf](krasikov_lagarias_2003_bounds_difference_inequalities.pdf):
+219,192 bytes, SHA-256
 `e85284de1f3a71257fd5d7af3669139093214a9b7252ba6df909115e79db5af2`.
 Its metadata names GPL Ghostscript 10.01.2 as producer and carries a
 November 26, 2024 creation/modification timestamp. These are properties of

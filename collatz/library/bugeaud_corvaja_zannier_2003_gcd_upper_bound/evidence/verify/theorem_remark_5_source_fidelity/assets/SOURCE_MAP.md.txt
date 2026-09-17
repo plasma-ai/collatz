@@ -8,26 +8,19 @@ Whole-file and excerpt identities were independently checked from Git bytes.
 
 ## Frozen file identities
 
-| Repository-relative path | Role | Bytes | SHA-256 | Git blob SHA-1 | Mode |
-| --- | --- | ---: | --- | --- | --- |
-| `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md` | full_source_card_read_allowed_named_statement_status_clause_subject | 2614 | `5d8b66bdf4bdb6fd890a8c7d243d716792666bb037899be1343d0e478ac170d9` | `949c705b80f609f186c9b35eb511613187f0aa02` | `100644` |
-| `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf` | primary_closed_page_packet | 108570 | `e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054` | `4c0f0947164ae24bb75424634343511ef9269171` | `100644` |
-| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | one_consumer_excerpt_source_attribution_subject_and_context_only | 38776 | `34347ea4ac0679068a79fd35ac5b4b1f8b1aca798c380b888316d2515271215c` | `9325746fa7fc90c840d192b70d3b4df4cdd1033d` | `100644` |
-| `README.md` | operating_policy_only | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | `100644` |
-| `wiki/anatomy.md` | operating_policy_only | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | `100644` |
-| `wiki/verification.md` | operating_policy_only | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | `100644` |
-| `campaign/AGENTS.md` | operating_policy_only | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | `2f385d9aa115192888a21de35592806cdae04fb3` | `100644` |
-| `campaign/guides/verification.md` | operating_policy_only | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | `100644` |
-| `AGENTS.md` | operating_policy_only | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | `100644` |
-| `collatz/library/_index.md` | operating_holding_policy_body_only | 72229 | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | `100644` |
+| Repository-relative path | Role | Bytes | Git blob SHA-1 | Mode |
+| --- | --- | ---: | --- | --- |
+| `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/_index.md` | full_source_card_read_allowed_named_statement_status_clause_subject | 2614 | `949c705b80f609f186c9b35eb511613187f0aa02` | `100644` |
+| `collatz/library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf` | primary_closed_page_packet | 108570 | `4c0f0947164ae24bb75424634343511ef9269171` | `100644` |
+| `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md` | one_consumer_excerpt_source_attribution_subject_and_context_only | 38776 | `9325746fa7fc90c840d192b70d3b4df4cdd1033d` | `100644` |
 
 ## Exact range identities
 
-- Card paragraph on source line 43: bytes [1862,2613), 751 bytes; actual SHA-256 `e50fc997e5c39f016a99e51fc798f55cbbab6e91f16cd42b01d49f4235a0b895`.
-- Card statement on source line 43: bytes [1894,2074), 180 bytes; actual SHA-256 `60a3c868a3a4947e587b6138d6c90758b0393d8b132221e67eba386f741db24d`.
-- `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`: inclusive lines 431–439, bytes [22598,23206), 608 bytes; actual SHA-256 `a32eca7509a900fe054ebcef40a8aae2134bfa5b37652259a965dbe639cc1d86`; excerpt Git blob SHA-1 `33636508201a399eb37e046be2bc3c8e386f63b6`.
-- Consumer fidelity subject only: bytes [22598,23055), 457 bytes; actual SHA-256 `e66d97dcb2b663a350a9990d20ea600cb62b7d6bf135a4c940414b76ede9b5e0`. The excerpt remainder [23055,23206), 151 bytes, is application-boundary context only.
-- `collatz/library/_index.md`: inclusive lines 970–1013, bytes [69627,72229), 2602 bytes; actual SHA-256 `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a`; excerpt Git blob SHA-1 `ad58ff3a6ffb3b0cd3f2ebf5568ac67529a94ea6`.
+- Card paragraph on source line 43: bytes [1862,2613), 751 bytes.
+- Card statement on source line 43: bytes [1894,2074), 180 bytes.
+- `collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/periodic_conductor_order_import/_index.md`: inclusive lines 431–439, bytes [22598,23206), 608 bytes; excerpt Git blob SHA-1 `33636508201a399eb37e046be2bc3c8e386f63b6`.
+- Consumer fidelity subject only: bytes [22598,23055), 457 bytes. The excerpt remainder [23055,23206), 151 bytes, is application-boundary context only.
+- `collatz/library/_index.md`: inclusive lines 970–1013, bytes [69627,72229), 2602 bytes; excerpt Git blob SHA-1 `ad58ff3a6ffb3b0cd3f2ebf5568ac67529a94ea6`.
 
 The holding-policy excerpt is only the body after the `***` separator on line 969; the separator, frontmatter, and navigation were not displayed. Restricted full files were handled opaquely for identities and selection. They were never written to either extraction directory.
 
@@ -35,39 +28,19 @@ The holding-policy excerpt is only the body after the `***` separator on line 96
 
 | Input | Actual reading |
 | --- | --- |
-| `INPUT_MANIFEST.json` | Entire manifest, including its quoted card status/statement and consumer prefix; no primary-content verdict from these quotations. |
-| `OPERATING_INPUTS.json` | Entire deployed identity manifest. |
-| `README.md` | Full frozen text. General corpus references seen only as permitted operating context; links not followed. |
-| `wiki/anatomy.md` | Full frozen text. |
-| `wiki/verification.md` | Full frozen text; tail reread to recover tool-output truncation. |
-| `campaign/AGENTS.md` | Full frozen text; reread to recover tool-output truncation. |
-| `campaign/guides/verification.md` | Full frozen text. |
-| `AGENTS.md` | Harness-provided operating text; frozen and working-copy bytes verified mechanically, not separately displayed. |
-| `collatz/library/_index.md` | Only frozen lines 970–1013, exactly the permitted body excerpt. |
 | BCZ source card | Full frozen text, source lines 1–43, read for identity, the named statement, and honest qualifications. No linked target followed. |
 | BCZ PDF | Full file page 1 only, through own full-page rendering and page-restricted raw text. Structural pdfinfo metadata read; pages 2–4 not rendered or semantically read. |
 | Consumer | Exactly inclusive source lines 431–439, bytes [22598,23206), read from the frozen excerpt. Only prefix [22598,23055) assessed; remainder boundary context only. |
+
+The input and operating manifests, the frozen operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md and the harness-provided root AGENTS.md) and only frozen lines 970–1013 of collatz/library/_index.md were read as operating context; two tool-output truncations were recovered by rereading. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 No links were followed. No `wiki/approach_vetting.md`, Lean guide, ledger, other source, primary page outside file page 1, consumer line outside 431–439, prior report, inbox, author material, or private operator note was opened.
 
 ## Deployed operating identities and reading
 
-`OPERATING_INPUTS.json`: 2,434 bytes, observed SHA-256 `13c9d761d8bb33917901d428f561c645d8c7e0137fa3f4abea48c5001ea6060f`. The commission names this separate accepted deployed manifest; no independent manifest hash was supplied. Each listed regular file matched its accepted identity before its copied bytes were read.
+`OPERATING_INPUTS.json`: 2,434 bytes. The commission names this separate accepted deployed manifest; no independent manifest hash was supplied. Each listed regular file matched its accepted identity before its copied bytes were read.
 
-Paths in the following table are relative to this review node. Every listed file was read in full from its identity-checked copy.
-
-| Node-relative operating path | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `NODE.md` | 19839 | `7728e2f082024dcb3599c4af506af2fb412af6d9298768ebb38099d967a9c70e` |
-| `config.json` | 777 | `ee960e5998e48f8ae52e0119cba44147bfc827408ec01f99daa603657000165c` |
-| `_template.toml` | 13048 | `a6351eea612477b34d7882fa4c5ac82f5709c5a61acacec984195ca7cee9e61a` |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` |
+The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review node. Every one was read in full from its identity-checked copy. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 No step supplies an agent/model/effort override; WORK alone supplies a 45-minute timeout. Effective configuration is blind/sealed, local, no-sync, no-detached, zero children/descendants, `backstop:false`, CLI Codex/gpt-6-astra with max effort. Configuration agreement does not independently certify operator pre-start actions or provider internals. The excluded agent config and credential paths were not inspected.
 
@@ -139,11 +112,11 @@ The image is an uncropped 160-DPI rendering. The delivered RENDERING.json
 records the source identity, file-page/printed-page distinction, Poppler
 versions, output hashes, and clone-relative reproduction commands.
 
-| Own derived artifact | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `primary_page_1/page_1.png` | 119608 | `e2d2d43f74a88a211594cb3936f75c24317e3b8bfc3335af246434fbfcf2374f` |
-| `primary_page_1/page_1.txt` | 4504 | `f28b0890c918edb53aea1953f31df0386930879cd2caf6c573788023d337e1cb` |
-| `primary_page_1/pdfinfo.txt` | 544 | `b1fb5337bc51f5b1a70741348e79a6fa2232fb5e12c1a29cefd2d7c60ff7920b` |
+| Own derived artifact | Bytes |
+| --- | ---: |
+| `primary_page_1/page_1.png` | 119608 |
+| `primary_page_1/page_1.txt` | 4504 |
+| `primary_page_1/pdfinfo.txt` | 544 |
 
 The renderer, extractor and metadata tool all reported version 26.07.0. From the
 delivery directory, select a new output directory and use the following recipe.
@@ -157,8 +130,8 @@ pdftotext -f 1 -l 1 -layout frozen_inputs/full/collatz/library/bugeaud_corvaja_z
 ```
 
 Rendering/tool-version differences can change derived output bytes. The frozen
-PDF hash and visible source passages are the authoritative subject identities;
-the listed image hash identifies exactly what this reviewer viewed. PDF metadata
+PDF and visible source passages are the authoritative subject identities;
+the listed image identifies exactly what this reviewer viewed. PDF metadata
 output may also vary with the local time zone. Actual invocations succeeded;
 the equivalent clone-relative recipe avoids dependency on private scratch.
 No mathematical evidence or proof program is part of this reproduction.

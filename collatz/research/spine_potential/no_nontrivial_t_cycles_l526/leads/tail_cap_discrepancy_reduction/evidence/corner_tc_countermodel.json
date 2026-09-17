@@ -202,11 +202,6 @@
     "r_2": 55775811604430667560
   },
   "failures": [],
-  "sources_sha256": {
-    "lemmas.md": "40b44870b3d1d3b91fd0c6fe0e9399f71a1f8bf34e374ded1f511acf6a888ab1",
-    "mcld_program": "3199a3628e267da8fc73faae2218b7fe69bcb809ea5d4c60a893fdf3efd08179",
-    "tail_cap_lead": "a64315039d568e9b27ff18ed8e059eb0c3147194498d0b3155fb05e692f303b1"
-  },
   "verdict": "PASS",
   "word": {
     "N": 6000000000000000000,

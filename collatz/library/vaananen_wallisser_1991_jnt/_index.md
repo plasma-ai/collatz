@@ -39,13 +39,12 @@ Distinct from the 1989 Manuscripta paper carded at
 [[library/vaananen_wallisser_1989_tschakaloff_independence/_index|vaananen_wallisser_1989_tschakaloff_independence]];
 the two share the threshold family Γ(D, 0) and are never merged.
 
-No copy opened here; nothing is identified by hash or bundled, and no
-license is inferred. The publisher's metadata lists the article in
-Elsevier's open archive, and Crossref records an Elsevier open-access
-user-license URL for the version of record; both are metadata, not a
-copy read here or a verified license. The ramp lead records having read
-a twelve-page copy it calls Internet-Archive-preserved; that copy is not
-committed.
+No copy opened here; nothing is bundled, and no license is inferred. The
+publisher's metadata lists the article in Elsevier's open archive, and Crossref
+records an Elsevier open-access user-license URL for the version of record; both
+are metadata, not a copy read here or a verified license. The ramp lead records
+having read a twelve-page copy it calls Internet-Archive-preserved; that copy is
+not committed.
 
 ## Digest and reading status
 

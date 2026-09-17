@@ -1,7 +1,7 @@
 ---
 name: library/applegate_lagarias_1995_density_bounds_2/evidence
 desc: |
-  Retained source-statement records and their exact custody inputs.
+  Retained source-statement records and their exact examined inputs.
 tags: []
 sources: []
 created: 2026-09-11T11:50:38Z

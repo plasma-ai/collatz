@@ -42,19 +42,19 @@ inspected copy shows none of them.
 The inspected copy is the author preprint on Berthé's publication page
 (`https://www.irif.fr/~berthe/Articles/sturm15.pdf`, listed there as
 "Initial powers of Sturmian words, Acta Arithmetica 122 (2006), 315–347";
-318,900 bytes; SHA-256
-`1884429470f3349cda18aee0fa485eac4f0c15ae221209ad322f8e964f8b2993`; 27
-pages with the preprint's own pagination 1–27; pdfTeX file dated 23
+27 pages with the preprint's own pagination 1–27; pdfTeX file dated 23
 October 2005; the first page carries the title, the 1991 MSC line
 "Primary 37B10; Secondary 37A25, 11J70, 68R15" and NSF grant
 acknowledgements). Page numbers below refer to this copy. The version of
 record was not inspected — the publisher sells it, the free Polish
 digital library does not carry volume 122, and no arXiv version was
 located — so statement numbering and wording in print may differ from
-the preprint. It is bundled as
-[the inspected preprint](berthe_holton_zamboni_2006_initial_powers.pdf);
-the copy carries no printed usage
-notice, and no redistribution license has been verified.
+the preprint. Held as
+[berthe_holton_zamboni_2006_initial_powers.pdf](berthe_holton_zamboni_2006_initial_powers.pdf):
+318,900 bytes, SHA-256
+`1884429470f3349cda18aee0fa485eac4f0c15ae221209ad322f8e964f8b2993`. The
+copy carries no printed usage notice, and no redistribution license has
+been verified.
 
 ## Digest and reading status
 

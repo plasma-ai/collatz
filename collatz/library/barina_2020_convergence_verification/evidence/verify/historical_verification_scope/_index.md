@@ -11,36 +11,29 @@ updated: 2026-09-11T06:13:10Z
 
 [[library/barina_2020_convergence_verification/evidence/verify/_index|..]]
 
-[[library/barina_2020_convergence_verification/evidence/verify/historical_verification_scope/RETENTION.json|RETENTION.json]]: ...
-
 ***
 
 **Recorded verdict: scoped historical source-statement and explicit-definition
-fidelity PASS.** The unchanged [original report](assets/REPORT.md.txt) records
-a failed attempt to refute the commissioned fidelity claim. It does not verify
-the historical computation, proofs, consumer applications, numerical choices
-or mathematical tier. The [original source map](assets/SOURCE_MAP.md.txt)
+fidelity PASS.** The [original report](assets/REPORT.md.txt) records a failed
+attempt to refute the commissioned fidelity claim. It does not verify the
+historical computation, proofs, consumer applications, numerical choices or
+mathematical tier. The [original source map](assets/SOURCE_MAP.md.txt)
 retains the comparison locations, exact inputs, complete contextual exposure
 and unresolved matters.
 
 ## Exact subject and filing boundary
 
-The reviewed subject is revision `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`,
-tree `8bba7fa6510eb13e3611a86c08eea4697191a1b2`. The original manifest is
-archive member `keeper/INPUT_MANIFEST.json`, SHA-256
-`73c1417739eeb3be6b51a8f24455580adea223595f1525c2f7bf6c001d0c30b9`.
-The separate `keeper/OPERATING_INPUTS.json` has SHA-256
-`798a8e16de562b7a46b494620d3569d93d2ce141f8ea133a9dce67e4e532dc2c`.
-Both remain unchanged in the [original return archive](assets/original_return.tar.gz).
-
-Both source pages were full-content subjects, including their metadata and
-qualification-only consumer hooks. The exact frozen copies remain under
-`keeper/frozen/collatz/library/barina_2020_convergence_verification/`:
-
-| Source page | Bytes | SHA-256 |
-| --- | ---: | --- |
-| `_index.md` | 5788 | `c789524cffae60053d400ee8d7cd2c85e879e8f402cebadc679ff40d532e2ffe` |
-| `historical_verification_scope.md` | 7375 | `f5b8f1fb1e58e947a5d5b154cb11be8c392a0d07b070ceb56b5d557f9db36a91` |
+The reviewed subject is revision `b8fdc81b0f4a0eb2a4965c50904598fde5388dec`.
+That revision is not in the repository's history, so the two full source-page
+subjects, including their metadata and qualification-only consumer hooks, are
+preserved as plain files under [`assets/subject/`](assets/subject/), at their
+repository-relative paths of that revision:
+[`_index.md`](assets/subject/collatz/library/barina_2020_convergence_verification/_index.md.txt)
+and
+[`historical_verification_scope.md`](assets/subject/collatz/library/barina_2020_convergence_verification/historical_verification_scope.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the source card's own provenance line for the held PDF as it stood at
+that revision. The held PDF is the one on the source card.
 
 The filing preserves the reviewed source bodies except narrow status/retention
 additions and replacement of the stale assertion that no independent record
@@ -52,9 +45,11 @@ this wrapper and generated navigation are outside the reviewed revision and
 receive no new fidelity verdict. A later changed statement does not inherit
 this PASS by keeping its filename.
 
-Consumer reading was restricted to the following separately retained inclusive
-ranges at the subject pin. Whole-file identities in the manifest are custody
-bindings, not permission to read whole consumer bodies.
+Consumer reading was restricted to the following inclusive ranges at the
+subject pin. Both consumer files at the reviewed revision are byte-identical
+to their copies at main revision `cd9b45d8ea23`, so
+`git show cd9b45d8ea23:<path>` recovers them. Whole-file identity is not
+permission to read whole consumer bodies.
 
 | Consumer | Permitted lines | Assessed source-facing portions |
 | --- | --- | --- |
@@ -110,12 +105,10 @@ warrant or changes a claim tier.
 
 The primary is David Barina, *Convergence verification of the Collatz problem*.
 The [held PDF](../../../barina_2020_convergence_verification.pdf) is 205,829
-bytes, SHA-256
-`6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`,
-and is retained among the frozen inputs. The reviewer reports seeing the title,
-author, Journal of Supercomputing manuscript heading, manuscript-number and
-received/accepted placeholders, and FIT/Brno affiliation. The first page has no
-printed numeral; the other inspected pages bear numerals 2, 3, 6 and 7.
+bytes. The reviewer reports seeing the title, author, Journal of Supercomputing
+manuscript heading, manuscript-number and received/accepted placeholders, and
+FIT/Brno affiliation. The first page has no printed numeral; the other
+inspected pages bear numerals 2, 3, 6 and 7.
 
 The final journal volume/page span, online-publication date, FIT-repository
 custody, editorial history and asserted complete eight-page extent were not
@@ -127,8 +120,8 @@ The actual primary reading consisted of **whole one-based file pages 1, 2, 3,
 6 and 7**, including all context on those pages. The five own PNGs were rendered
 with `pdftoppm 26.07.0` at 200 DPI, 1654 × 2339 pixels, and displayed whole at
 original detail. No crops, OCR, text extraction or author-provided images were
-used. The complete contextual exposure is preserved in the original map and
-`keeper/READ_COVERAGE.json`; in particular:
+used. The complete contextual exposure is preserved in the original map; in
+particular:
 
 - Page 1 included the manuscript/contact block, abstract and its algorithm,
   performance and path-record claims, keywords and full Section 1 discussion.
@@ -178,30 +171,24 @@ were handled only as opaque retained data. No primary rendering/reading, helper
 execution, fresh mathematical examination or new fidelity verdict was performed
 for this filing.
 
-## Exact retention and reconstruction
+## Preserved records
 
-[RETENTION.json](RETENTION.json) maps all **29 ready-indexed keepers plus the
-unchanged ready marker** to 30 members of the deterministic
-[original return archive](assets/original_return.tar.gz). Their 2,535,326
-uncompressed bytes, original relative paths and `0444` modes are preserved.
-The archive has only safe relative regular-file members and deterministic
-container metadata. The original reports/maps also have unchanged `.txt`
-copies linked above. No report, map, manifest, marker or helper was rewritten.
+The [original report](assets/REPORT.md.txt) and
+[source map](assets/SOURCE_MAP.md.txt) are the examiner's documents; every
+comparison, excerpt range, read-scope statement and finding is theirs. The
+source map's input inventory lists the mathematical inputs only; the
+operating-environment files the examiner could read (repository instructions,
+wiki conventions, campaign guides and the deployed node files) are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The reviewed source pages are preserved under
+`assets/subject/` as described above.
 
-The mapping covers all twelve original Git declarations, nine whole permitted
-files, five separate consumer/holding-policy excerpts and five image files,
-including exact modes, blob IDs, byte counts, hashes and selection boundaries.
-All permitted snapshots are present in the original delivery. No full excluded
-consumer or holding-policy index is included, and no supplemental source
-reconstruction is needed. Machine-local paths inside unchanged originals are
-historical provenance, not fresh-clone dependencies.
-
-The original `keeper/rebuild_inputs.py` remains an opaque historical member.
-Its recorded method requires an ordinary clone containing the exact subject,
-Python 3, Git and optional Poppler; it checks full identities before extracting
-only the separately labeled allowed files/ranges and selected pages. The
-original report records a successful fourteen-file/five-image rebuild and a
-changed-manifest refusal. Those results were not rerun or recertified here.
-Retained input/image bytes are accessible even if the historical Git object or
-renderer is unavailable, without executing any helper. Reconstruction or byte
-equality alone is not a source-fidelity or mathematical verdict.
+The examiner's five page images, the identity manifests, the coverage and
+render records, the rebuild helper and the delivery records from the original
+return are not retained. The report's mentions of them describe the original
+delivery: the images are reproducible from the held PDF at the recorded pages
+and resolution, and the helper's reported successful rebuild and
+changed-manifest refusal remain the reviewer's reports, not rerun here.
+Machine-local paths inside the original documents are historical provenance,
+not fresh-clone dependencies. Reconstruction or byte equality alone is not a
+source-fidelity or mathematical verdict.

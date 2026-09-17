@@ -52,14 +52,13 @@ factorization at every one of the 305 interior boundaries and the
 normalized quotient form on all 32,444 realized signed-state triples
 (zero mismatches), and reproduces the census multiplicities by an
 independent left-to-right nonadjacency state DP; receipts in
-`orbit_compression.json` (including the SHA-256 digest of the full
-triple table, which regenerates from the script). `state_ladder.py`
-checks the interval law at every available cell 3 <= j <= 12
-(`state_ladder.tsv`); `state_identity_adversarial.py` runs the
-4,096-check directive family (no counterexample;
-`state_identity_adversarial.json`). `divisor_profile.py` reduces the
-compressed pins through every divisor of D_5 = 19 * 29 * 17021 *
-44835377399 above the window: the largest prime alone gives zero
-in-window state triples (`divisor_profile.tsv`). `z_states.tsv` lists
-the 57 letter-valid signed states. Exact integer arithmetic
-throughout; floats never decide.
+`orbit_compression.json`. `state_ladder.py` checks the interval law at
+every available cell 3 <= j <= 12 (`state_ladder.tsv`);
+`state_identity_adversarial.py` runs the 4,096-check directive family
+(no counterexample; `state_identity_adversarial.json`).
+`divisor_profile.py` reduces the compressed pins through every divisor
+of D_5 = 19 * 29 * 17021 * 44835377399 above the window: the largest
+prime alone gives zero in-window state triples
+(`divisor_profile.tsv`). `z_states.tsv` lists the 57 letter-valid
+signed states. Exact integer arithmetic throughout; floats never
+decide.

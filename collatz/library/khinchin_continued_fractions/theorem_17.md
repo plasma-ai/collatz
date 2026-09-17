@@ -45,10 +45,10 @@ p_0/q_0 = a_0/1 is not a best approximation of the second kind because
 
 **Read status: claims checked; proof not read.** The definition and the
 two theorems were read on the page images of pages 24-27 of the held
-1964 Chicago copy (SHA-256 `9fc6553d...`, identified on the source
-digest); the proofs (pages 25-28) were not read for verification. In the
-corpus's notation Theorem 17 says: for a convergent p_n/q_n of alpha and
-integers c, d with 0 < d <= q_n and c/d != p_n/q_n,
+1964 Chicago copy (identified on the source digest); the proofs (pages 25-28)
+were not read for verification. In the corpus's notation Theorem 17 says: for a
+convergent p_n/q_n of alpha and integers c, d with 0 < d <= q_n and c/d !=
+p_n/q_n,
 |d alpha - c| > |q_n alpha - p_n|, outside the trivial exception.
 
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235's

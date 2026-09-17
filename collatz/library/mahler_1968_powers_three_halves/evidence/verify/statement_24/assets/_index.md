@@ -1,8 +1,8 @@
 ---
 name: library/mahler_1968_powers_three_halves/evidence/verify/statement_24/assets
 desc: |
-  Exact Mahler review-return bytes and twelve separately selected custody
-  inputs, with complete member maps and a portable packaging check.
+  The Mahler reviewer's report and source map, and the exact reviewed
+  subject pages preserved as plain files.
 tags: []
 sources: []
 created: 2026-09-11T09:38:03Z
@@ -12,17 +12,14 @@ updated: 2026-09-11T09:38:03Z
 # library/mahler_1968_powers_three_halves/evidence/verify/statement_24/assets
 
 The [review wrapper](../_index.md) defines the reported standing and exclusions.
-[RETENTION.json](RETENTION.json) maps every original and supplemental identity
-without requiring historical runtime paths or a historical Git object store.
 
-The [original return](original_return.tar.gz) preserves 27 unchanged files;
-the [supplement](supplemental_inputs.tar.gz) supplies twelve separately selected
-custodial inputs. Their complete member maps are
-[original](original_return.members.json) and
-[supplemental](supplemental_inputs.members.json).
+The full original [report](REPORT.md.txt) and
+[source map](SOURCE_MAP.md.txt) are the reviewer's documents; every
+comparison row, excerpt range, read-scope statement and finding is theirs.
 
-The full original [report](REPORT.md.txt.gz) and
-[source map](SOURCE_MAP.md.txt.gz) also have exact decoded-byte gzip copies.
-The [standard-library custody recipe](repack_archives.py) verifies identities
-and deterministic packaging only. Original archived helpers remain inert and
-were not executed to prepare this retention.
+`subject/` preserves, as plain files at their repository-relative paths with
+`.txt` appended to the Markdown filenames, the exact pages the reviewer read at
+revision `80fc06bcd6c9e6693e3fdd5b008591bf5f8a539f`, which is not in this
+repository's history: the source digest and `statement_24.md` in full, and the
+consumer's permitted read envelope, lines 34–66, as `_index.md.lines_34-66`.
+The primary is the held PDF on the [source digest](../../../../_index.md).

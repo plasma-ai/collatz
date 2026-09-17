@@ -1,6 +1,5 @@
 {
   "arithmetic": "exact Python integers; no floating-point verdict",
-  "source_sha256": "5fc256577ade26a0a657aafc815be57e64371a5376d75f95fc65fcc9e76612c5",
   "stamp": "3.5",
   "status": "PASS",
   "witnesses": [

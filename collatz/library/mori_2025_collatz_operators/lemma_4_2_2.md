@@ -38,17 +38,16 @@ Lemma 4.2.2. For every n ∈ N,
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 10 of arXiv v2 (SHA-256 `e8525092…`); the label and wording
-are the same in the v1 text layer. The printed proof (pages 10–11) takes
-⊆ from Lemma 4.1.1 and, for ⊇, writes f^k(m) = f^l(n) for m ∼ n, realizes
-the two orbit segments as words T_{i_1} ⋯ T_{i_k} and T_{j_1} ⋯ T_{j_l} in
-T_1 and T_2, and uses the partial-isometry norm bound to get
-(T_{i_1} ⋯ T_{i_k})* e_{f^k(m)} = e_m, whence
-e_m = (T_{i_1} ⋯ T_{i_k})* (T_{j_1} ⋯ T_{j_l}) e_n. The paper uses the
-lemma for Theorem 4.2.3 (some e_n is cyclic iff the conjecture holds) and,
-with Lemma 4.2.5, for Theorem 4.2.6; Lemma 4.3.5 (page 15) is the same
-statement for the Cuntz-type operators on N_1 ∪ N_2, and Lemma 5.1.7
-(page 19) the version for any map satisfying the bounded condition.
+image of page 10 of arXiv v2; the label and wording are the same in the v1 text
+layer. The printed proof (pages 10–11) takes ⊆ from Lemma 4.1.1 and, for ⊇,
+writes f^k(m) = f^l(n) for m ∼ n, realizes the two orbit segments as words
+T_{i_1} ⋯ T_{i_k} and T_{j_1} ⋯ T_{j_l} in T_1 and T_2, and uses the
+partial-isometry norm bound to get (T_{i_1} ⋯ T_{i_k})* e_{f^k(m)} = e_m, whence
+e_m = (T_{i_1} ⋯ T_{i_k})* (T_{j_1} ⋯ T_{j_l}) e_n. The paper uses the lemma for
+Theorem 4.2.3 (some e_n is cyclic iff the conjecture holds) and, with Lemma
+4.2.5, for Theorem 4.2.6; Lemma 4.3.5 (page 15) is the same statement for the
+Cuntz-type operators on N_1 ∪ N_2, and Lemma 5.1.7 (page 19) the version for any
+map satisfying the bounded condition.
 
 What the lemma gives and what it does not. Since C*(T_1, T_2) is closed
 under adjoints, each closed class span M_n = closure span{e_m : m ∼ n} is

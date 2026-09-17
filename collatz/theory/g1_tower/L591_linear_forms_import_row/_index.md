@@ -7,13 +7,13 @@ desc: |
   2-adic bound (de Weger, CWI Tract 65), and Bugeaud–Laurent's
   sharper two-log 2-adic bound — with source-literal specializations,
   three consumer interfaces (C1–C3), the degenerate-case ledger, and
-  SHA-256 source pins. Consumed as published; single-source import on
-  each leg. Map: none consumed.
+  the held library sources. Consumed as published; single-source import
+  on each leg. Map: none consumed.
 tags: []
 sources:
-  - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; frozen copy pinned on this card: sha256 9af6c763…)"
-  - "B. M. M. de Weger, Algorithms for Diophantine Equations, CWI Tract 65 (1989), Lemma 2.6, printed pp. 31–32 (the Yu-lineage primary carrier, including the full constant table; frozen copy pinned on this card: sha256 581a3632…)"
-  - "Y. Bugeaud, M. Laurent, J. Number Theory 61 (1996), Theorem 3 (the sharper two-log 2-adic source; frozen author copy pinned on this card: sha256 6eb97121…)"
+  - "M. Ddamulira, F. Luca, M. Rakotomalala, arXiv 1707.07229v1, §2, Theorem 2 (the Matveev-lineage quotation carrier; held on the library card ddamulira_luca_rakotomalala_2017_matveev_carrier)"
+  - "B. M. M. de Weger, Algorithms for Diophantine Equations, CWI Tract 65 (1989), Lemma 2.6, printed pp. 31–32 (the Yu-lineage primary carrier, including the full constant table; held on the library card de_weger_1989_algorithms_diophantine_equations)"
+  - "Y. Bugeaud, M. Laurent, J. Number Theory 61 (1996), Theorem 3 (the sharper two-log 2-adic source; the author copy is held on the library card bugeaud_laurent_1996_padic_distance_powers)"
 id: L591
 statement: |
   Throughout, `log` means the real natural logarithm and `h` is the absolute
@@ -325,41 +325,34 @@ statement: |
   Mersenne carry `c'`, which makes the endpoint form nonzero.  No
   off-fiber selection and no per-hop error accounting is used.
 
-  ## Source pins and provenance
+  ## Sources and provenance
 
-  The three source files are frozen with these exact pins (the manifest is
-  committed at `evidence/assets/SHA256SUMS`; the frozen PDFs themselves ride
-  the mint packet until the parent places them on the library shelf).
-  `python3 evidence/main.py` always checks the committed manifest against
-  the pins and runs every display/degeneracy/bracket check;
-  `--frozen <dir>` additionally verifies the source bytes:
+  The three source files are held on their library cards, each with its
+  provenance line: `ddamulira_luca_rakotomalala_2017_matveev_carrier`
+  (arXiv 1707.07229v1), `de_weger_1989_algorithms_diophantine_equations`
+  (CWI Tract 65), and `bugeaud_laurent_1996_padic_distance_powers` (the
+  author copy).  `python3 evidence/main.py` runs every
+  display/degeneracy/bracket check.
 
-  ```
-  9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef  arxiv_1707.07229v1.pdf
-  581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c  de_weger_1989_cwi_tract_65.pdf
-  6eb97121480918ce93b957d26e6f2817779478aecc7debe17c5551f9de1a7318  bugeaud_laurent_1996_padic_distance_powers.pdf
-  ```
-
-  - Matveev leg: load-bearing quotation carrier held and hashed; its
-    integer/real wording seam is neutralized by integer parameters.
-  - Yu leg: load-bearing primary carrier held and hashed, including both
-    printed pages and the full constant table.
-  - Bugeaud–Laurent leg: load-bearing primary author copy held and
-    hashed.
+  - Matveev leg: load-bearing quotation carrier held; its integer/real
+    wording seam is neutralized by integer parameters.
+  - Yu leg: load-bearing primary carrier held, including both printed
+    pages and the full constant table.
+  - Bugeaud–Laurent leg: load-bearing primary author copy held.
   - Mignotte–Voutier (2022/23) is the three-log sharpening bench;
     Palojärvi–Seppälä is the modern Yu-line bench.  Neither is silently
     substituted for the statements above.
 
   This is a single-source import on each leg.  Theorems (A.1), (B.2),
   and (C.1) are not “verified” by the finite evidence: they are consumed
-  as published.  The evidence checks transcription pins, specialization
+  as published.  The evidence checks transcribed constants, specialization
   algebra, exact finite witnesses, and negative controls only.
   [map: none consumed -- pure diophantine import row]
 status: proved
 tier: 0
 depends_on: [L381, L328]
 created: 2026-07-30T02:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g1_tower/L591_linear_forms_import_row
@@ -367,8 +360,8 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g1_tower/_index|..]]
 
 [[theory/g1_tower/L591_linear_forms_import_row/evidence/_index|evidence/]]: Runnable exact-arithmetic checks for the linear-forms import row:
-source digests, specialization constants, certified near-convergent
-brackets, degeneracies, and planted false bounds.
+specialization constants, certified near-convergent brackets,
+degeneracies, and planted false bounds.
 
 ***
 
@@ -407,13 +400,10 @@ import, and its "proof" is the frozen sources.
 
 This is a single-source import on each leg: theorems (A.1), (B.2), and (C.1)
 are consumed as published and are NOT verified by the finite evidence. What
-is checkable is checked: `evidence/main.py` always tests the committed
-manifest (`evidence/assets/SHA256SUMS`) against the card's pins and runs
-every display, degeneracy, and bracket check in exact integers or
-`fractions.Fraction` (specialization algebra, certified near-convergent
-brackets, planted false bounds as negative controls); `--frozen <dir>`
-additionally verifies the frozen source PDFs byte-for-byte (they ride the
-mint packet until the parent places them on the library shelf).
+is checkable is checked: `evidence/main.py` runs every display, degeneracy,
+and bracket check in exact integers or `fractions.Fraction` (specialization
+algebra, certified near-convergent brackets, planted false bounds as
+negative controls). The source PDFs are held on their library cards.
 
 Shelf pointers for two of the legs. The archimedean quotation carrier's
 Theorem 2 is carded at
@@ -428,24 +418,24 @@ sufficient condition (0.4).
 ## Current standing
 
 Proved, tier 0 — author-recorded as an import row: the row's warrant is the
-cited sources, consumed as published; the evidence checks transcription
-pins, specialization algebra, exact finite witnesses, and negative controls
-only. The independent quantifier-by-quantifier fidelity audit against the
-frozen shelf has run — a fresh-context adversarial pass charged to refute,
-reading only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`: every
-displayed hypothesis, factor, and branch condition of (A.1)/(B.2)/(C.1) was
-checked against rendered source pages, and the three imports, their
-specializations, all three consumer interfaces, and both annotations of
-record survived. The one refuted surface was the former degenerate-ledger
-item-5 consequence (an infinite affine family at a fixed `c = 0` type —
-false: cancellation forces `2^{a-a'} = 3^{b-b'}`, so a fixed `(mu, mu')`
-admits at most one exponent pair, exactly as the repaired item now
-states). A non-author staging pass re-checked the integer-`A_j` discipline
-(every corollary uses integer `A_j`), the `A_1 A_2 A_3 < 4H(a,b)` step, and
-the `C_A log 3 log 2 > 16 K_3` step by hand (`24·1·(2/3) = 16` exact;
-`log 3 · log 2 > 2/3`), finding no defect. The frontmatter carries the
-statement's real consumption: L381's pair ledger, consumed in
-degenerate-ledger item 3. No novelty assertion is made.
+cited sources, consumed as published; the evidence checks transcribed
+constants, specialization algebra, exact finite witnesses, and negative
+controls only. The independent quantifier-by-quantifier fidelity audit
+against the frozen shelf has run — a fresh-context adversarial pass charged
+to refute, reading only bytes at pin
+`70354aa19b6aa4987e52373e1a79f5f6dce4df49`: every displayed hypothesis,
+factor, and branch condition of (A.1)/(B.2)/(C.1) was checked against
+rendered source pages, and the three imports, their specializations, all
+three consumer interfaces, and both annotations of record survived. The one
+refuted surface was the former degenerate-ledger item-5 consequence (an infinite
+affine family at a fixed `c = 0` type — false: cancellation forces
+`2^{a-a'} = 3^{b-b'}`, so a fixed `(mu, mu')` admits at most one exponent pair,
+exactly as the repaired item now states). A non-author staging pass re-checked
+the integer-`A_j` discipline (every corollary uses integer `A_j`), the
+`A_1 A_2 A_3 < 4H(a,b)` step, and the `C_A log 3 log 2 > 16 K_3` step by hand
+(`24·1·(2/3) = 16` exact; `log 3 · log 2 > 2/3`), finding no defect. The
+frontmatter carries the statement's real consumption: L381's pair ledger,
+consumed in degenerate-ledger item 3. No novelty assertion is made.
 
 ## Roadmap
 

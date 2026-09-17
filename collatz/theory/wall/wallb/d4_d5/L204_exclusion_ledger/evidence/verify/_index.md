@@ -42,7 +42,15 @@ commissioned to refute the whole displayed L204 statement at frozen pin
 `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`, reading committed bytes only
 (`git archive`/`git show` from the pin, never a working tree). Adopted
 here verbatim by the commissioning manager; the graded report is
-preserved beside the legs as `report.txt`.
+preserved beside the legs as `report.txt`. Revision
+`9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` is not in the repository's
+history. The reviewed pages at it are preserved as plain files under
+`../assets/frozen_subject/`: `_index.md.txt`, `_proof.md.txt`,
+`doors__index.md.txt`, `doors_minimal_budget__index.md.txt`,
+`evidence__index.md.txt`, `evidence_main.py.txt` and
+`evidence_output_ledger_summary.md.txt`, each mapped to its original
+path in `provenance.json` there; the author program that leg E replays is the
+archive in `../assets/frozen_author_rerun/`.
 
 **What it establishes.** The refutation locus, by exact full-window
 enumeration at K = 1, t_min in {7, 9, 11}: the depth-t compound slice

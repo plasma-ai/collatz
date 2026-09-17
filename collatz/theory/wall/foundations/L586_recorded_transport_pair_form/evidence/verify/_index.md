@@ -54,8 +54,6 @@ from commit `000f274e3b86af8167b2a0700c6a80094d9da96b`, blob
 `c27374189475dba49d8aa3f5c1a76d2594e91736`: the authoring cell's node-memory
 `obstruction_draft.md` (node branch
 `main.collatz.research.bt_d1_d3_cell`).
-The snapshot has 13,757 bytes and SHA-256
-`9d4fe3aed1bbb3afb40430111e476ba97505ed82b3a0a959df742b88d2c7b2eb`.
 It preserves the original filename and scratch-path references; the author's
 absent scratch checks are not recovered by this archive. The five surviving
 component verdicts alone warrant no tier;

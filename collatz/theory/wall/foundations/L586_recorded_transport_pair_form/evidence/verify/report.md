@@ -52,11 +52,6 @@ remained `c1bb0c2292bc9bb5911e3a6a1aacc9bc9a062b42` throughout the audit.
 
 All 15 audited files came from `git archive` of the resolved commit
 `a5b4ddfd544f175e325795dcfcf16897d5141646`, never from an author working tree.
-The SHA-256 values of the L586 card, proof, and lot-A page were respectively:
-
-- `52e577b53463f2a0931b1151a143c27c4da25df80b7cc477773170eb23cfbef9`;
-- `1b2bb55fe5f341ac68da1f7282d2ca0eb98d85e4c16eb4505ce2e0aee2bb3f91`;
-- `558c714841e0880e4a4eaddf8517c81dd90e02401945a336f2b9c489a645cd5a`.
 
 The commissioning chain authored both lots. Accordingly, these are candidate
 verdicts routed to both `main.collatz.research` and `main.collatz`; neither the

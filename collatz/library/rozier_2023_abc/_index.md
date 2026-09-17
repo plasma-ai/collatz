@@ -27,4 +27,4 @@ The paper is useful when separating arithmetic restrictions on rare finite words
 
 The [exact PDF](https://arxiv.org/pdf/2306.15284v2) uses arXiv's nonexclusive distribution license. No broader redistribution grant was verified, and full text is not bundled.
 
-Source pin: SHA-256 `2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2` for the inspected PDF edition (full text not bundled).
+Inspected edition (not bundled): SHA-256 `2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2`, the only identity of the edition read.

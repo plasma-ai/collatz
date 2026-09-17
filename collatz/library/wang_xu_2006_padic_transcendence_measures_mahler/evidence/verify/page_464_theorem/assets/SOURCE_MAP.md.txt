@@ -1,37 +1,37 @@
 # Source map: Wang–Xu p. 464 fidelity review
 
-Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`. Status: completed focused source-fidelity comparison, decision FAIL. The final delivery is identified by handoff.ready.json.
+Frozen revision: `dc4da98f50618f1db8372ddbd4421f532af498c5`. Status: completed focused source-fidelity comparison, decision FAIL.
 
-Original supplied identity manifest: 12422 bytes, SHA-256 `f1a6419f2303c21a7e1c076154069bec421b0e8e6f758f3bf0e253585c642116`. All entries below were checked against the reviewer’s own selected-path `git archive`, with exact mode/blob and byte identities. Whole-object hashing grants no whole-content reading.
+Original supplied identity manifest: 12422 bytes. All entries below were checked against the reviewer’s own selected-path `git archive`, with exact mode/blob and byte identities. Whole-object hashing grants no whole-content reading.
 
 ## Frozen files
 
-| Original repository-relative path | Mode | Git blob SHA-1 | Bytes | Whole SHA-256 | Actual content read |
-| --- | --- | --- | ---: | --- | --- |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | `100644` | `b7eb2010c9d055c23e16273abdbafab04704aff1` | 3499 | `aa60ce9958b7794914e15225c432b8341198ffd854ff8a501c34e20c9342c38d` | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf` | `100644` | `5641c0a244f5f5782915de093fc3d6259d598d6f` | 431083 | `6ff1af7d9fa54c7052dc08be04b804df222e9b9130ca698c81f1caefd9201e5a` | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
-| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | `100644` | `23506699cceeec30c9f203ce8cb41b9f97aeb68f` | 43473 | `b159296bc3cf3303c938eb5e2f5a508769c2cf8264b3b556cd572cfdd7eac181` | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
-| `README.md` | `100644` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 | `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | Full frozen operating page |
-| `wiki/anatomy.md` | `100644` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 | `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | Full frozen operating page |
-| `wiki/verification.md` | `100644` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 | `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | Full frozen operating page |
-| `campaign/AGENTS.md` | `100644` | `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 | `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | Full frozen operating page |
-| `campaign/guides/verification.md` | `100644` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 | `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | Full frozen operating page |
-| `AGENTS.md` | `100644` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 | `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | Harness-provided instructions only; frozen/live file identity checked, archive content not separately displayed |
-| `collatz/library/_index.md` | `100644` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | 72229 | `3d708bdc012f1113195381dc4d67a3dd8548ea4ec50b9e4ad7de5b9a94757d64` | Only original lines 970–1013 (holding policy) |
+| Original repository-relative path | Mode | Git blob SHA-1 | Bytes | Actual content read |
+| --- | --- | --- | ---: | --- |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | `100644` | `b7eb2010c9d055c23e16273abdbafab04704aff1` | 3499 | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/wang_xu_2006_padic_transcendence_measures_mahler.pdf` | `100644` | `5641c0a244f5f5782915de093fc3d6259d598d6f` | 431083 | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
+| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | `100644` | `23506699cceeec30c9f203ce8cb41b9f97aeb68f` | 43473 | Exact authorized excerpts, or PDF pages 1–3 as specified below; no excluded whole text |
+| `README.md` | `100644` | `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 | Full frozen operating page |
+| `wiki/anatomy.md` | `100644` | `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 | Full frozen operating page |
+| `wiki/verification.md` | `100644` | `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 | Full frozen operating page |
+| `campaign/AGENTS.md` | `100644` | `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 | Full frozen operating page |
+| `campaign/guides/verification.md` | `100644` | `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 | Full frozen operating page |
+| `AGENTS.md` | `100644` | `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 | Harness-provided instructions only; frozen/live file identity checked, archive content not separately displayed |
+| `collatz/library/_index.md` | `100644` | `bd517b78def3e91b1ade04f93bd295e759e69fc6` | 72229 | Only original lines 970–1013 (holding policy) |
 
 ## Exact retained excerpts
 
 Zero-based byte intervals are half-open. Original line ranges are inclusive. Partial boundary lines are not enlarged. Separate excerpts remain separate, including the gap before the attributed transcendence phrase.
 
-| Original path | Excerpt role | Exact bounds | Original line locator | Bytes | Excerpt SHA-256 | Actual content read |
-| --- | --- | --- | --- | ---: | --- | --- |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | page_464_statement_subject | [1397,2189) UTF-8 bytes | 34–45, partial boundaries | 792 | `fa84fe57cb8aaa71b4927d30cb5ed496af94382f8d794035bce4014e9908b793` | Full exact selected excerpt; assessment scope remains restricted |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | attributed_transcendence_conclusion | [2219,2247) UTF-8 bytes | 45–45, partial boundaries | 28 | `9c80720806a5c4a9aef7255510a65d65c05b7cf23a74238a081b8b9cdeb0ff49` | Full exact selected excerpt; assessment scope remains restricted |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | bibliographic_context | [946,1363) UTF-8 bytes | 28–33, partial boundaries | 417 | `abfab10ebceb3ea983b93823746efe6e7ea617ea1e77defd309166f66671168c` | Full exact selected excerpt; assessment scope remains restricted |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | retained_source_use_label | [3050,3307) UTF-8 bytes | 58–58, partial boundaries | 257 | `c4bfb6bf4afd05f883d859260ab2796edbb6294913c6839c3a364f9f96747560` | Full exact selected excerpt; assessment scope remains restricted |
-| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | retained_reading_debt | [3308,3499) UTF-8 bytes | 60–62, partial boundaries | 191 | `a55efc74d0b8a982be9dd162d4b07a988b6ef2e951435b6343fbcbbc014077c7` | Full exact selected excerpt; assessment scope remains restricted |
-| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | closed_consumer_source_attribution_context_with_application_excluded | lines 590–598 | 590–598 | 668 | `930b8bbba0eb1478f44aa9cad47379adf0f1b5f030ef4d0c8cc10775f8a6653b` | Full exact selected excerpt; assessment scope remains restricted |
-| `collatz/library/_index.md` | operating_holding_policy_body_only | lines 970–1013 | 970–1013 | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` | Full selected holding-policy excerpt |
+| Original path | Excerpt role | Exact bounds | Original line locator | Bytes | Actual content read |
+| --- | --- | --- | --- | ---: | --- |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | page_464_statement_subject | [1397,2189) UTF-8 bytes | 34–45, partial boundaries | 792 | Full exact selected excerpt; assessment scope remains restricted |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | attributed_transcendence_conclusion | [2219,2247) UTF-8 bytes | 45–45, partial boundaries | 28 | Full exact selected excerpt; assessment scope remains restricted |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | bibliographic_context | [946,1363) UTF-8 bytes | 28–33, partial boundaries | 417 | Full exact selected excerpt; assessment scope remains restricted |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | retained_source_use_label | [3050,3307) UTF-8 bytes | 58–58, partial boundaries | 257 | Full exact selected excerpt; assessment scope remains restricted |
+| `collatz/library/wang_xu_2006_padic_transcendence_measures_mahler/_index.md` | retained_reading_debt | [3308,3499) UTF-8 bytes | 60–62, partial boundaries | 191 | Full exact selected excerpt; assessment scope remains restricted |
+| `collatz/research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilisation_principle/_index.md` | closed_consumer_source_attribution_context_with_application_excluded | lines 590–598 | 590–598 | 668 | Full exact selected excerpt; assessment scope remains restricted |
+| `collatz/library/_index.md` | operating_holding_policy_body_only | lines 970–1013 | 970–1013 | 2602 | Full selected holding-policy excerpt |
 
 The source-card statement and attributed transcendence fragments alone are assessment subjects. Bibliography, retained source-use label, and reading debt are qualification/identity context only. Consumer comparison is clause-limited as stated in REPORT.md.
 
@@ -46,21 +46,6 @@ The source-card statement and attributed transcendence fragments alone are asses
 Only these three full pages may be consumed. No page 4+, external source, reference target, other edition, or independently derived missing definition is authorized. A page-limited text extraction was also displayed (initially truncated, then all nonwhitespace text for pages 1–3 in a compacted display). It was garbled and supplied no reliable wording. No source verdict relies on it.
 
 ## Deployed operating inputs
-
-These identities come from the separately supplied OPERATING_INPUTS.json (2454 bytes; SHA-256 `f4fc3a1da54c1e9257e781130cfd2305433920096d27a420c0aaebb0cd9914ca`). Paths in this table are relative to this examination’s own node directory. All recorded files were verified as regular files, and hashes were checked before content reading.
-
-| Node-relative path | Bytes | SHA-256 | Actual content read |
-| --- | ---: | --- | --- |
-| `NODE.md` | 23450 | `b43a301ac6bc6bfd6be79d121e1c6f4dd9e9405a820aa7bb3e2ea9f0073a48e1` | Full file |
-| `config.json` | 785 | `97442febe6aec3c86d3ac3b079fcaf5ad06b05abc782b399988788ad68c94282` | Full file |
-| `_template.toml` | 16643 | `c73e15941953c6798714b2374609edb298d2c89e2582c99d4d12e9645d7afb35` | Only top-level key names, path, commit, and values.pin; other values not displayed/read |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` | Full file |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` | Full file |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` | Full file |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` | Full file |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` | Full file |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` | Full file |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` | Full file |
 
 Both supplied manifests were read in full. The root AGENTS instructions and commission were also received in the conversation. Help read: `fractal node time remaining --help`, `fractal node cost remaining --help`, `fractal node finish --help`, `fractal node stop --help`. Native output read: only the reviewer’s own subscription table and resource remaining commands. The optional approach-vetting and Lean operating pages have not been read; no general links were followed.
 
@@ -113,13 +98,13 @@ pdftoppm -f 2 -l 2 -singlefile -r 300 -png inputs/primary.pdf pdf_page_2_300dpi
 
 All four outputs were viewed in full at original image detail. These are locally generated source-page renders, not author-supplied images. The successful byte reconstruction and rendering runs each completed; no owned job remains active.
 
-| Retained full-page render | PDF page | DPI | Bytes | SHA-256 |
-| --- | ---: | ---: | ---: | --- |
-| `renders/pdf_page_1.png` | 1 | 180 | 152818 | `e30f09ca1f670da55847c42df527354615e8e4aa1a84422b7a54441f58698650` |
-| `renders/pdf_page_2.png` | 2 | 180 | 105704 | `6445fc7c1a7bbe80c85fc2778ac17dc39a4d7c994b525e7c210b17244ee03df8` |
-| `renders/pdf_page_3.png` | 3 | 180 | 102704 | `61264e3095fc113401cdf69ed0c1cb0ccc7289e054b28ee102c02bbc7f531035` |
-| `renders/pdf_page_2_300dpi.png` | 2 | 300 | 117930 | `7d89d2fd97b638990e57f472ccf2554dbe056841765383cdeedc4a84b0eb451a` |
+| Retained full-page render | PDF page | DPI | Bytes |
+| --- | ---: | ---: | ---: |
+| `renders/pdf_page_1.png` | 1 | 180 | 152818 |
+| `renders/pdf_page_2.png` | 2 | 180 | 105704 |
+| `renders/pdf_page_3.png` | 3 | 180 | 102704 |
+| `renders/pdf_page_2_300dpi.png` | 2 | 300 | 117930 |
 
-Renderer: Poppler pdftoppm 26.07.0. The garbled page-1–3 text aid is scratch-only: 22178 bytes, SHA-256 `f3be76d422f09adb015c169a925b518e1044714e9500ddd9700d1634982c5208`. Its command is `pdftotext -f 1 -l 3 -layout inputs/primary.pdf pdf_pages_1_3.txt`. All nonwhitespace text was displayed after whitespace compaction; no reconstructed glyph or OCR interpretation was used. Whole-page visual reading is the primary witness.
+Renderer: Poppler pdftoppm 26.07.0. The garbled page-1–3 text aid is scratch-only: 22178 bytes. Its command is `pdftotext -f 1 -l 3 -layout inputs/primary.pdf pdf_pages_1_3.txt`. All nonwhitespace text was displayed after whitespace compaction; no reconstructed glyph or OCR interpretation was used. Whole-page visual reading is the primary witness.
 
-The reviewer also read only its own frontier, identity/coverage records, manifests, extraction, generated render/text records, reconstruction metadata and authored report/map during the examination and final delivery checks. These are continuation and reproduction surfaces, not additional source statements. Exact final delivery hashes are recorded by handoff.ready.json after owned writers settle; no later source bytes are included in the verdict.
+The reviewer also read only its own frontier, identity/coverage records, manifests, extraction, generated render/text records, reconstruction metadata and authored report/map during the examination and final delivery checks. These are continuation and reproduction surfaces, not additional source statements. handoff.ready.json was published after owned writers settled; no later source bytes are included in the verdict.

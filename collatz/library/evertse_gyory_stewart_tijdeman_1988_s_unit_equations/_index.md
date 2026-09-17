@@ -62,28 +62,28 @@ The publisher's copy is subscription access and was not inspected.
 The inspected copy is the Göttingen digitization (GDZ) of the volume, article
 log id LOG_0028 of work PPN356556735_0092
 (`https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0092/LOG_0028.pdf`;
-PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`), held
-here as `evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf`: 19 PDF
-pages (a GDZ title-and-terms sheet, journal pages 461–477 on PDF pages 2–18,
-and a blank page), 1,531,118 bytes, SHA-256
-`1422cf5499e78a6b2dae49e610bc9022e28c45f2de24bdd2612e21bac2c45ddc`, matching
-the pin recorded on the est_uniform_count_check lead. The article pages
-carry no text layer, so every statement below was read on the page images.
-Its first sheet prints these terms, quoted verbatim: "The Goettingen State
-and University Library provides access to digitized documents strictly for
-noncommercial educational, research and private purposes and makes no
-warranty with regard to their use for other purposes. Some of our
-collections are protected by copyright. Publication and/or broadcast in any
-form (including electronic) requires prior written permission from the
-Goettingen State- and University Library. Each copy of any part of this
-document must contain there Terms and Conditions. With the usage of the
-library's online system to access or download a digitized document you
-accept the Terms and Conditions. Reproductions of material on the web site
-may not be made for or donated to other repositories, nor may be further
-reproduced without written permission from the Goettingen State- and
-University Library. For reproduction requests and permissions, please
-contact us. If citing materials, please give proper attribution of the
-source." The card records the terms as printed.
+PURL `http://resolver.sub.uni-goettingen.de/purl?PPN356556735_0092`). Held
+as
+[evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf](evertse_gyory_stewart_tijdeman_1988_s_unit_equations.pdf):
+1,531,118 bytes, SHA-256
+`1422cf5499e78a6b2dae49e610bc9022e28c45f2de24bdd2612e21bac2c45ddc`. It has
+19 PDF pages (a GDZ title-and-terms sheet, journal pages 461–477 on PDF
+pages 2–18, and a blank page) and is the copy the est_uniform_count_check
+lead read. The article pages carry no text layer, so every statement below was
+read on the page images. Its first sheet prints these terms, quoted verbatim:
+"The Goettingen State and University Library provides access to digitized
+documents strictly for noncommercial educational, research and private purposes
+and makes no warranty with regard to their use for other purposes. Some of our
+collections are protected by copyright. Publication and/or broadcast in any form
+(including electronic) requires prior written permission from the Goettingen
+State- and University Library. Each copy of any part of this document must
+contain there Terms and Conditions. With the usage of the library's online
+system to access or download a digitized document you accept the Terms and
+Conditions. Reproductions of material on the web site may not be made for or
+donated to other repositories, nor may be further reproduced without written
+permission from the Goettingen State- and University Library. For reproduction
+requests and permissions, please contact us. If citing materials, please give
+proper attribution of the source." The card records the terms as printed.
 
 ## Digest and reading status
 
@@ -178,7 +178,7 @@ under one effective ceiling — flagged there as unprobed, with the
 S-equivalence normalization still to be unwound and no H1 or tending
 content. The
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/est_uniform_count_check/_index|est_uniform_count_check
-lead]] pinned this copy and records three facts from it: the §5 example does
+lead]] read this copy and records three facts from it: the §5 example does
 not contact L611's import, which never quantifies over the group; Theorems 2
 and 3 are the printed effective complement at n = 2 to the ineffective
 Evertse finiteness; and page 464's identification of P^n(U_S) with the

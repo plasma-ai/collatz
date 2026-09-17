@@ -266,28 +266,23 @@
   "mutations_refuted": {
     "delete_charge": {
       "exit_code": 1,
-      "log": "event_system.mutations/delete_charge.log",
-      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "log": "event_system.mutations/delete_charge.log"
     },
     "event_power": {
       "exit_code": 1,
-      "log": "event_system.mutations/event_power.log",
-      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "log": "event_system.mutations/event_power.log"
     },
     "intersection_d3": {
       "exit_code": 1,
-      "log": "event_system.mutations/intersection_d3.log",
-      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "log": "event_system.mutations/intersection_d3.log"
     },
     "pair_closes_target": {
       "exit_code": 1,
-      "log": "event_system.mutations/pair_closes_target.log",
-      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "log": "event_system.mutations/pair_closes_target.log"
     },
     "sharpen_charge": {
       "exit_code": 1,
-      "log": "event_system.mutations/sharpen_charge.log",
-      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "log": "event_system.mutations/sharpen_charge.log"
     }
   },
   "pass": true,

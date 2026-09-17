@@ -120,10 +120,10 @@ What this evidence tree actually holds:
   the re-runnable exact battery — 13 natural welds, four deep welds through
   `2^1024`, 256 A1 identities, 512 functional-equation coefficients — the
   re-established form of the first-pass and deep-audit legs.
-- `PAPER.sha256`: digest receipt for the primary source, held as the library/_index.md
-  shelf holding it names (the Bugeaud--Yao author manuscript; the published
-  version is a distinct file with a different digest and is not the pinned
-  object).  `../main.py` hashes the shelf bytes against this receipt.
+- The primary source is held at
+  `collatz/library/bugeaud_yao_2017_padic_irrationality_exponents/` (the
+  Bugeaud--Yao author manuscript; the published version is a distinct file
+  and is not the audited object).  `../main.py` checks that holding by path.
 - `AUDIT.md` (this document): the audit record.
 
 NOT preserved (recorded honestly): the original session scripts and

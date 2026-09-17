@@ -7,8 +7,7 @@ desc: |
   through 2^1024, 256 prefix A1/Phi identities, the formal Thue-Morse
   functional equation through coefficient 511, and the Bugeaud-Yao
   import's numerical hypotheses at (p,w,r,s) = (2,7,1,243); the
-  preserved primary-source audit and the paper's digest receipt ride
-  as recorded assets.
+  preserved primary-source audit rides as a recorded asset.
 tags: []
 sources: []
 created: 2026-08-01T06:00:00Z
@@ -26,6 +25,6 @@ updated: 2026-09-05T00:54:50Z
 The W_TM battery: main.py reruns every weld, identity, and
 hypothesis check, exiting 0 only when the finite arithmetic passes,
 the preserved audit states the single-word tier-0 scope, and the
-pinned paper digest carries the recorded SHA-256. The transcendence
+primary source is held at its library card path. The transcendence
 theorem itself is consumed through the preserved audit, never
 machine-reproved.

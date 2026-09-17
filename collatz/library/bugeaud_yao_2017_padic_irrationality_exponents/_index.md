@@ -23,6 +23,11 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bugeaud_yao_2017_padic_irrationality_exponents/bugeaud_yao_2017_padic_irrationality_exponents.pdf|bugeaud_yao_2017_padic_irrationality_exponents.pdf]] is the canonical source.
 
+Held as
+[bugeaud_yao_2017_padic_irrationality_exponents.pdf](bugeaud_yao_2017_padic_irrationality_exponents.pdf):
+363,465 bytes, SHA-256
+`e8f906e6fc16fa33e497792e3e6a42e44aff865cbb18bf7be2ffa51ba7c85143`.
+
 ## Digest and reading status
 
 Yann Bugeaud and Jia-Yan Yao, *Hankel determinants, Pade approximations, and

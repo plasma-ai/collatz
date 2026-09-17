@@ -1,0 +1,112 @@
+# Source map — Zudilin 2007 Theorem 1
+
+**Scoped decision: FAIL on source-page attribution defect F1. Literal theorem and necessary explicit notation match.**
+
+Frozen commit: `8d053ec28f8c8a8150ea660eb81ccb8fbd8ebb28`; tree:
+`16f89ddcacb22787554f276053efb47858bc794f`. All Git-input rows use that same commit.
+`INPUT_MANIFEST.json`: 13459 bytes.
+Every whole-file mode/blob/size/hash and every actual extracted-byte size/hash below matched.
+
+## Frozen subjects and primary
+
+| Repository path | Whole bytes | Mode / Git blob SHA-1 | Actual semantic access |
+| --- | ---: | --- | --- |
+| `collatz/library/zudilin_2007_three_halves_power_bound/_index.md` | 4058 | `100644` / `9390206532dbd291036dedd5b852710a0e999e69` | Entire frozen page read; only commissioned source-facing claims assessed. |
+| `collatz/library/zudilin_2007_three_halves_power_bound/theorem_1.md` | 5377 | `100644` / `b9513877786582251d5ac75ff59a6a1a00c5735b` | Entire frozen page read; only commissioned source-facing claims assessed. |
+| `collatz/library/zudilin_2007_three_halves_power_bound/zudilin_2007_three_halves_power_bound.pdf` | 539502 | `100644` / `71c08f6528e7ff40c54a341d4070048dd2ba8360` | Full images of PDF pages 1–4 only; four-category record below. |
+| `collatz/theory/g0_cycles/L229_w92_window/obstruction_map.md` | 6682 | `100644` / `9115032dbebefb2e4b2c0f74f35c0097f6adec23` | Only the separately labeled granted excerpt, in full. |
+| `collatz/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md` | 23926 | `100644` / `49cfea03ed4d4e7a11c9fd0b53d77b8058056f19` | Only the separately labeled granted excerpt, in full. |
+
+## Exact excerpts
+
+For each range the actual extracted bytes and SHA-256 equal the following values.
+Whole hashes above/below are separate identities, not hashes of the excerpt.
+
+| Repository path | Inclusive lines | Extracted bytes | Read and assessment boundary |
+| --- | --- | ---: | --- |
+| `collatz/theory/g0_cycles/L229_w92_window/obstruction_map.md` | 58–60 | 438 | 58–60 read; only line-60 source attribution/link and qualifier assessed. |
+| `collatz/research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index.md` | 327–331 | 474 | 327–331 read; only lines-330–331 source attribution/link and qualifier assessed. |
+| `collatz/library/_index.md` | 971–1014 | 2602 | Full range read as operating policy only. |
+
+Excerpt snapshots are at `inputs/excerpts/REPOSITORY_PATH.lines-FIRST-LAST`.
+Whole excerpt-only files were obtained opaquely for hashes/slicing and never displayed
+or written to the review extraction. Library-index navigation and consumer omitted
+lines were not read. Line 970 was not displayed; its separator role is inherited
+from the manifest. Full-content snapshots use `inputs/REPOSITORY_PATH`.
+
+## Primary artifacts, display, actual reading, and assessed support
+
+Two render passes generated only one-based pages 1–4, using
+`pdftoppm -f 1 -l 4 -r 150 -png` with Poppler 26.07.0. The first pass wrote
+own scratch `primary_images/page-01.png` through `page-04.png`; all were displayed
+in full with original detail. The delivered script made the retained `images/`
+files below, verified byte-identical to those displayed originals. No crops, OCR,
+PDF text extraction, explicit metadata/page-count inquiry, or page outside 1–4
+was used. Rendering necessarily parses the PDF structure; no additional page
+content or total page count was displayed or relied on.
+
+| PDF page / retained image | Bytes | Display |
+| --- | ---: | --- |
+| 1 / `images/page-01.png` | 402323 | Full original scratch image displayed; retained image byte-identical. |
+| 2 / `images/page-02.png` | 283856 | Full original scratch image displayed; retained image byte-identical. |
+| 3 / `images/page-03.png` | 229975 | Full original scratch image displayed; retained image byte-identical. |
+| 4 / `images/page-04.png` | 185932 | Full original scratch image displayed; retained image byte-identical. |
+
+All visible content on each displayed page was actually read. The scope below
+includes adjacent context as reading and separates it from assessed support.
+
+| PDF page | Actual text/items read, including context | Clauses actually assessed / exact support and limits |
+| --- | --- | --- |
+| 1 | Entire cover: journal masthead/former-name line; author, title, volume, issue, date, article range and reference; copyright/access/use notice; CEDRAM imprint/footer. | Bibliographic identity and literal printed reference; unnumbered cover. Notice wording was context only; no publisher browsing or legal/license assessment. |
+| 2 | Entire article opening: journal header, title/author, French/English abstracts; full Historical overview, Waring/Mahler/Baker–Coates/Beukers/Dubickas/Habsieger discussion, equation (1), definition passages, received/support footnotes. | Title/author/range; explicit floor/fractional notation, `min({x},1−{x})` for real x and distance to nearest integer; integers-k wording. Header 311–323 is not a standalone 311 folio. Historical results, constants, and proof discussion were context only. |
+| 3 | Entire page: folio/running author; continued historical estimate; construction paragraph and series (2); complete Theorem 1; Section 2, hypergeometric series (3), Pochhammer definition, convergence/termination text, Pfaff–Saalschutz (4), Euler–Pochhammer (5) and conditions. | Printed 312 and complete literal Theorem 1: label, object, strict sign, both exponentials/digits/ellipsis, non-strict k≥K and certain effective constant. All remaining mathematical context was read without assessment or proof-derived closure. |
+| 4 | Entire page: folio/running title; Section 3; positive a,b and 2a≤b text; expansion (6); F definition (7), z=1/9 text; Remark 1, Beukers-series relation and parameter discussion; n≤b text and polynomial (8). | Printed 313 and matching running title only. Mathematical text/equations were context read, without truth/proof/generalization assessment. |
+
+No required statement/definition text was illegible. Contextual mathematical
+validity is unexamined. The digest’s total “14 PDF pages” is unresolved inherited
+metadata; it was neither checked by counting nor inferred from printed ranges.
+
+## Clause-to-subject comparison map
+
+| Frozen subject location | Assessment / primary or excerpt support |
+| --- | --- |
+| Digest 25–30; result 14–20 | Visible bibliography and CEDRAM reference match PDF 1–2; canonical-holding designation is a corpus designation, not external authentication. |
+| Digest 32–37; result 79–87 | PDF hash matches; observed cover/header/folios match own images. Fourteen-page total unverified. Opening p. 311 is qualified header/sequence identification; no standalone folio certified. |
+| Digest 41–48; result 24–37 | Full theorem matches PDF 3/312, including both strictness conventions and printed base-2 expression. No numerical recalculation. |
+| Result 41–56 | Explicit definitions and integer-k context match PDF 2. Universal range is the theorem’s k≥K in its explicitly integer context. |
+| Result 60–70 | Literal K/effective-constant qualification, absence of printed numerical threshold/domain/procedure in the quoted statement. Abstract computability wording distinguished from a checked construction. |
+| Digest 50–59; result 74–96, 108–109 | Historical author activity not independently reconstructed. Pending status and bounded statement/proof/application distinctions read as qualifications; current reviewer coverage recorded separately. Explicit necessary-definition closure supported only for literal theorem reading. |
+| Digest 65–66; result 102–104 | F1: denial that L229 names this paper is contradicted by exact frozen L229 line 60, which names Zudilin 2007, Theorem 1 and links this result. |
+| L229 60 | Named historical-source link resolves to the allowed result; author-checked statement only / independent-source-fidelity-pending qualifier retained. Channel/family/equality/dead-boundary text read as context only. |
+| L529 330–331 | Named historical-source wikilink targets the allowed result; author-checked only / pending qualifier retained. Lines 327–329 and no-improvement/schema/other-result assertions are context only. |
+| Digest 61–79; result 98–112 otherwise | Source/application separation retained. No family truth, application bridge, dead-boundary, state-of-the-art, or namesake-2004 provenance verdict. No links followed. |
+
+## Frozen operating policies
+
+No general operating link was followed. Optional approach-vetting or Lean pages
+were not opened; the specific commission supplied the focused source-review rules.
+
+## Deployed operating identities and own records
+
+Additional actual reads comprised the two identity manifests; own frontier,
+identity/configuration/coverage/render/validation records and report/map drafts;
+own subscription/time/cost output; finish/stop command help; renderer availability
+and `pdftoppm -v` output. Own code and keeper files were authored/checked. Private
+raw records remain under this examination’s scratch; no unrelated file was read.
+
+## Reconstruction and scope limits
+
+`reconstruct_inputs.py` reads the exact manifest beside it, checks the pinned
+Git object and every named mode/blob/whole-byte identity, and writes only the
+allowed full paths or separately labeled byte-preserving excerpts. It was run
+and all retained inputs match. `render_pages.py` checks the primary hash before
+rendering precisely pages 1–4. It was run; all retained images match the viewed
+originals byte-for-byte. `IMAGE_MANIFEST.json` carries the image identities.
+Commands are in REPORT.md. These mechanical utilities cannot establish semantic
+reading or mathematical truth. No cached success output serves as a warrant.
+
+No omitted consumer line, additional PDF page, other edition, other named source,
+author private material, prior review, message channel, credential, or external
+publisher site was accessed. No source material was repaired. The source-facing
+attribution contradiction is sufficient for FAIL of the frozen record; the
+unverified total page count and historical activity remain explicitly unresolved.

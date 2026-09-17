@@ -55,27 +55,28 @@ v2 14 July 2026, v3 3 August 2026 ("added figures"); the listing shows no
 journal reference, and the manuscript is unrefereed. The author's affiliation is
 the Institute for Globally Distributed Open Research and Education (IGDORE). The
 inspected copy is v2, the version the corpus cites
-(`https://arxiv.org/pdf/2607.11648v2`), held here as
+(`https://arxiv.org/pdf/2607.11648v2`): 12 pages, stamp "arXiv:2607.11648v2
+[math.NT] 14 Jul 2026". Held as
 [stephan_2026_steering_word_complexity_arxiv_v2.pdf](stephan_2026_steering_word_complexity_arxiv_v2.pdf):
 320,275 bytes, SHA-256
-`5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330`, 12 pages,
-stamp "arXiv:2607.11648v2 [math.NT] 14 Jul 2026". The v3 file
-(`https://arxiv.org/pdf/2607.11648v3`), held here as
-[stephan_2026_steering_word_complexity_arxiv_v3.pdf](stephan_2026_steering_word_complexity_arxiv_v3.pdf)
-(439,410 bytes, SHA-256
-`8ed933403a1843d864a269482d0a505050704c7de72a2448b3224b42b09734ee`, 25 pages),
-was fetched for a numbering comparison only: Sections 2–4 keep their numbers
-(Lemma 2.1, Theorem 2.3, Proposition 2.5, Lemmas 2.7–2.8, Theorem 4.1, Remark
-4.2); Definition 1.2 becomes Definition 1.4 behind a new Proposition 1.2 and
-Corollary 1.3; Theorem 5.3 keeps its number and wording but is retitled "repair
-of [NKR25, Thm. 1.3(i)]"; Remark 5.4 is retitled "a counterexample to the
-printed statement" and a new Remark 5.5 ("The authors' correction") follows it;
-Lemma 5.5, Theorem 5.6, Theorem 5.7, Corollary 5.8 and Remark 5.9 become Lemma
-5.6, Theorems 5.7–5.8, Corollary 5.9 and Remark 5.10; and v3 adds a Section 6 on
-implications. Neither file prints a usage notice. Appendix A names the Lean 4
-repository (`github.com/rwst/Superlinear-Complexity`), and the acknowledgements
-state that an AI coding assistant was used for the formalization under the
-author's direction; the repository was not inspected.
+`5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330`. The v3
+file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages, was fetched for a
+numbering comparison only. Held as
+[stephan_2026_steering_word_complexity_arxiv_v3.pdf](stephan_2026_steering_word_complexity_arxiv_v3.pdf):
+439,410 bytes, SHA-256
+`8ed933403a1843d864a269482d0a505050704c7de72a2448b3224b42b09734ee`. The
+comparison: Sections 2–4 keep their numbers (Lemma 2.1, Theorem 2.3, Proposition
+2.5, Lemmas 2.7–2.8, Theorem 4.1, Remark 4.2); Definition 1.2 becomes Definition
+1.4 behind a new Proposition 1.2 and Corollary 1.3; Theorem 5.3 keeps its number
+and wording but is retitled "repair of [NKR25, Thm. 1.3(i)]"; Remark 5.4 is
+retitled "a counterexample to the printed statement" and a new Remark 5.5 ("The
+authors' correction") follows it; Lemma 5.5, Theorem 5.6, Theorem 5.7, Corollary
+5.8 and Remark 5.9 become Lemma 5.6, Theorems 5.7–5.8, Corollary 5.9 and Remark
+5.10; and v3 adds a Section 6 on implications. Neither file prints a usage
+notice. Appendix A names the Lean 4 repository
+(`github.com/rwst/Superlinear-Complexity`), and the acknowledgements state that
+an AI coding assistant was used for the formalization under the author's
+direction; the repository was not inspected.
 
 ## Digest and reading status
 

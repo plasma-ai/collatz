@@ -53,3 +53,13 @@ The checker index documents the fixed wire contract, ordered rejection
 checks, control-suite command, shared premises and limitations. Acceptance
 requires the retained per-integer input files; cached verdicts are not
 acceptance evidence.
+
+The h55 wire format `symbolic_prefix_certificates/2` carries an
+`input_binding` object whose `metadata_sha256` and `witnesses_sha256` fields
+are SHA-256 digests of the numerical input pair. These two fields stay in the
+certificates by design: a v2 manifest is a statement about one finite input,
+and the digests are how the checker knows which input pair it certifies. It
+refuses a manifest paired with a different pair, including the mathematically
+different self-made pair under `checker/assets/h55/`. No other digest
+identifies a repository file in this evidence; the retained inputs and the
+constant derivation are read from the repository tree by path.

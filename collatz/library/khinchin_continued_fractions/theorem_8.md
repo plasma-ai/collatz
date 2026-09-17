@@ -35,9 +35,9 @@ its odd-order convergents.
 ## Proof and use
 
 **Read status: claims checked; proof not read.** Read on the page images
-of pages 6 and 9 of the held 1964 Chicago copy (SHA-256 `9fc6553d...`,
-identified on the source digest); the print derives Theorem 8 "directly
-from Theorem 4 of the preceding section".
+of pages 6 and 9 of the held 1964 Chicago copy (identified on the source
+digest); the print derives Theorem 8 "directly from Theorem 4 of the preceding
+section".
 
 [[theory/g0_cycles/L5_real_relaxation_barrier/_proof|L5's Step 2]] uses
 the alternation ("they alternate around alpha") to produce infinitely

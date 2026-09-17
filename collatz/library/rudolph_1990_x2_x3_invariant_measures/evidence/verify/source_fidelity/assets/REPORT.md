@@ -14,18 +14,15 @@ The exact reviewed account paths are:
 
 The primary is
 `collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`,
-463520 bytes, SHA-256
-`9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`.
+463520 bytes.
 Only one-based file pages **1, 2, 3, 4, 5, 10, 11** were decoded or read.
 
 The sole consumer is
 `collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md`,
 whole-object Git mode/blob `100644 / 305a0d54fc4ac6787bdf84505092005d5e841990`,
-16006 bytes, SHA-256
-`91cc2450fb37ebd7a42fe69fccc27bc6071b9a6e40a2d6b0ff2850ae90a7f5d8`.
+16006 bytes.
 That whole object was processed opaquely only. The readable subject is exactly
-original bytes **[12013,12792)**, 779 bytes, SHA-256
-`6b8198fdc769ebf331c1d73d03d0c445182b7794af04e35ab09fc4c9c252f224`,
+original bytes **[12013,12792)**, 779 bytes,
 original lines 228–238. All relative bytes [0,779) were admitted, without a
 context-only byte subrange. The slice was copied as raw bytes and compared to
 both the pinned Git slice and the supplied excerpt. No surrounding text was read.

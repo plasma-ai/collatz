@@ -35,7 +35,9 @@ file pages. Inspected manuscript pages 1–4 and 6–7 have the same one-based
 PDF page numbers (zero-based PDF indices 0–3 and 5–6). The journal version
 mentioned below has not been inspected; its pagination is not used here.
 
-The held PDF is 192921 bytes, SHA-256
+Held as
+[anashin_2011_van_der_put_automata.pdf](anashin_2011_van_der_put_automata.pdf):
+192,921 bytes, SHA-256
 `5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219`.
 The finiteness criterion is **Theorem 4.2 (Automata finiteness criterion)**,
 manuscript page 7, PDF page 7 (index 6). The

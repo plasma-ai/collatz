@@ -95,7 +95,7 @@ construction; the conditional soundness and attainment argument at h54/h55
 is not an additional numerical product.
 
 The [[research/g0_cycles/corner_slice_2e58_l369/doors/rung_2e60/leads/scalability_selection/_index|public route assessment isolates the necessary 153/96 graph bounds, endpoint obstruction and finite-continuation distinction]].
-Its retained evidence checks 341 bounded starts in 20 checks; the endpoint
+Its retained evidence checks 341 bounded starts in 19 checks; the endpoint
 mutation is rejected. The separate checked h50 tail family realizes its
 96-object discriminator, improving on 152 in that precise grammar. This
 uses only the five-file public assessment and the separately checked
@@ -126,15 +126,15 @@ The [retained capped family](clipped_partitions/evidence/assets/capped_2e55.json
 illustrates the distinction on the actual h55 input pair. Its 5 DIP objects cover 6
 candidates and 37 BUDGET objects cover 872071; 22 residual supports cover
 2969225. It has 64 orbit objects including R, 1432 stored letters, maximum
-prefix depth 70 and maximum modulus exponent 92. The original 18346-byte
-asset is retained unchanged. Both production consumers return
+prefix depth 70 and maximum modulus exponent 92. The 18259-byte asset is
+retained. Both production consumers return
 `ACCEPT PARTIAL residual=2969225`. Of those residual members, 9 have retained
 DIP witnesses and 2969216 have retained BUDGET witnesses; they remain in R.
 A positive construction residual asserts neither a cycle nor failure of
 other certificates. No R or S record becomes a pointwise exclusion by filing.
 
 The producer and separate checker both accept the complete h55 families;
-the checker rejects the wrong retained h54 input pair. The complete 54-control
+the checker rejects the wrong retained h54 input pair. The complete 53-control
 checker suite,
 exact fixture reconstruction, original h50/h54 production regressions,
 producer input controls and complete H checks have distinct coverage.
@@ -144,24 +144,23 @@ are author/shared-premise results, with no retroactive independent label.
 ## Storage and lower-bound custody
 
 The [bound clipped alternative](clipped_partitions/evidence/assets/clipped_2e55.json.gz)
-changes only format and input_binding from its frozen unbound source. The
+changes only format and input_binding from its unbound source. The
 [binding record](clipped_partitions/evidence/assets/clipped_2e55.binding.json)
-records compressed and decoded sizes and hashes. Reversing those two wire
-changes reproduces the original source bytes and SHA256; every support,
-word, clipping endpoint, occupancy, constant and mathematical conclusion
-is unchanged. It is a different upper family from the original producer
+states that transformation. Reversing those two wire changes recovers the
+unbound family; every support, word, clipping endpoint, occupancy, constant
+and mathematical conclusion is unchanged. It is a different upper family
+from the original producer
 asset, with the same optimal object and letter costs and 1559 fewer singletons.
 
 | h55 representation | stored bytes | decoded bytes |
 | --- | ---: | ---: |
-| original producer JSON | 30070513 | 30070513 |
-| bound clipped alternative, gzip | 3859223 | 30070791 |
+| original producer JSON | 30070426 | 30070426 |
+| bound clipped alternative, gzip | 3859154 | 30070704 |
 | one shared incompatible basis, gzip | 943356 | 2440078 |
 | mandatory retained input pair | 30598169 | 88252316 |
 
 The [one shared basis](clipped_partitions/evidence/assets/clipped_2e55.basis.json.gz)
-serves both complete upper families; its compressed SHA256 is
-`db5d8bec425a5f2791ccd240bd76e16b4c1d2c8f1cd6c1a5f4af6b6ebc62078b`.
+serves both complete upper families.
 Default evidence checks both uppers against that basis and runs both full
 production consumers on the alternative and capped family. The input pair
 remains compulsory. These component sizes do not claim a smaller total

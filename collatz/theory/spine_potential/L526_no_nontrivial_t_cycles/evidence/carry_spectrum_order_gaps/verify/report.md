@@ -30,26 +30,26 @@ This report's citations name those retained paths.
 
 The following frozen, pin-rooted paths were read:
 
-- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index.md`;
-- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma.md`;
+- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/_index.md`;
+- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/routes/carry_spectrum_order_gaps/evidence/universal_ladder_lemma.md`;
 - the adjacent `universal_ladder_adversarial.md`,
   `universal_ladder_audit.py`, `universal_ladder_audit_results.json`, and
   `universal_ladder_audit_run.log`;
 - the adjacent evidence `_index.md`, `formulation.md`, and
   `falsifier_report.md`, for the route claims that consume the candidate;
-- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall.md`;
+- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/padic_depth_wall.md`;
 - its complete `evidence/padic_depth_wall/` tree: `_index.md`, `main.py`,
   `resolve_check.py`, and `sieve_calibration.py`;
-- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index.md`;
+- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/_index.md`;
 - its complete evidence tree, `evidence/_index.md` and `evidence/main.py`;
-- `d4dcc55e…:/math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
+- `d4dcc55e:math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/_index.md`
   for the filed consequence sentences;
-- `d4dcc55e…:/math/g0_cycles/L620_corner_crossing_survival_density/_index.md`;
+- `d4dcc55e:math/g0_cycles/L620_corner_crossing_survival_density/_index.md`;
 - its proof page `_proof.md` and complete evidence tree:
   `evidence/_index.md`, `evidence/main.py`, and
   `evidence/sigma3_exact.py`;
-- `d4dcc55e…:/wiki/nodes/verify.md`, `/wiki/approach_vetting.md`, and
-  `/wiki/nodes/node_authoring.md` for the report and evidence contracts.
+- `d4dcc55e:wiki/nodes/verify.md`, `wiki/approach_vetting.md`, and
+  `wiki/nodes/node_authoring.md` for the report and evidence contracts.
 
 The only additional corpus read was the committed dependency ledger,
 `math/lemmas.md`; its relevant rows are recorded in each dependency assessment.
@@ -64,8 +64,9 @@ from scoped `git archive` extraction of the separately specified subject pin,
 working-tree bytes, or outside messages entered the four assessments.
 
 Subject identity and isolation were checked for each lot. In particular, the
-Lot 3 engine in the targeted frozen extraction had SHA-256
-`865b0fc3915916d5ab314fbce4c431aa3492c923fd71fd32fd63db9f18869d7e`.
+Lot 3 engine in the targeted frozen extraction was
+`math/spine_potential/L526_no_nontrivial_t_cycles/doors/corner_window/leads/theta_phase_certificate/evidence/main.py`
+at the subject pin.
 The ledger assessment is the sole admitted additional corpus material.
 
 ## Lot 1 (a) Restatement
@@ -898,8 +899,8 @@ The frozen engine, rerun from the archived bytes, printed 34 passes including
 the exact gap, zero literal candidates, the least pin and realizing sites, the
 two rational closures, the inhabited twin, and the 32,444/31,939 admissible
 census counts; it ended `TOTAL: 0 FAILURES` and exited 0 under ordinary and
-optimized Python.  Its SHA-256 was the recorded
-`865b0fc3915916d5ab314fbce4c431aa3492c923fd71fd32fd63db9f18869d7e`.
+optimized Python.  The engine was the frozen `evidence/main.py` named in the
+independence section, read at the subject pin.
 Those results do not check the bad dual sign.
 
 The preserved disjoint leg is

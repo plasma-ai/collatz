@@ -1,0 +1,243 @@
+# Alessandri–Berthé Theorem 10: focused source-statement fidelity review
+
+**Decision: PASS within the commissioned source-statement scope.** The two
+frozen source pages and the exact 376-byte consumer qualification faithfully
+represent the inspected literal Theorem 10 and its necessary explicit definition
+packet. The attempted source-fidelity refutations did not find a discrepancy or
+an unsupported necessary clause. This is a focused finding, not proof
+verification, a mathematical-truth verdict, a consumer-application acceptance,
+or a claim tier. The inherited PARTIAL and unresolved direct binary-2n match
+remain unchanged.
+
+This is the completed private examination report. Final payload identities are
+listed in `handoff.ready.json`; `CLOSEOUT.json` records the delivery checks and
+remaining private scratch. Corpus retention and integration belong to the
+authorized integrator.
+
+## Subject, reviewer, and exact inputs
+
+Reviewer: the isolated Codex/gpt-6-astra session commissioned for this
+examination. This reviewer is neither the subject’s author nor a collaborator,
+has not constructed or built on the subject in prior context, and has received
+no author advocacy or prior review.
+
+Frozen commit: `bad80250edf814b9a8ddb17711aa79c27659ea04`.
+Tree: `2954cec9b520ff718e2a06a71496fbb5a69ce5ca`.
+
+The full source-page subjects, both semantically read in full, are:
+
+- `collatz/library/alessandri_berthe_1998_three_distance_theorems/_index.md`
+- `collatz/library/alessandri_berthe_1998_three_distance_theorems/theorem_10.md`
+
+The additional assessed subject is only `source_qualification_only`, bytes
+`[7334,7710)` of
+`collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md`: 376 bytes.
+It begins on line 134 and ends within line 138 immediately after `attribution.`.
+The trailing ` The` and newline belong to the following context, not this
+assessment. All five authorized slices were read, with their distinct roles
+preserved; no other consumer bytes were decoded or displayed.
+
+The sole primary is the bundled
+`alessandri_berthe_1998_three_distance_theorems.pdf`: 245863 bytes.
+Only one-based PDF pages 1, 5, 6, 7, 8, 14, 15, and 16 were rendered, displayed,
+or read. [SOURCE_MAP.md](SOURCE_MAP.md) preserves every file identity, slice,
+source locator, operating read, and actual page-coverage category.
+
+## Independence and operating boundary
+
+The own worktree HEAD and branch were checked before operating content was
+read, and again at step boundaries. HEAD equals the full pin; the exact commit
+and tree are locally present. Every manifest Git path was archived at that pin
+and checked for full length, SHA-256, Git blob SHA-1, and mode. All substantive
+reads used this reviewer’s own frozen extraction or its byte-identical keeper
+copy. The subject was not edited.
+
+All ten regular deployed operating files matched the accepted manifest before
+reading.
+The charter’s single column-zero full pin and newline-exact commission match
+the template record. The template source is
+`campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`.
+All 32 effective config fields match the accepted typed profile, including the
+exact agents-off CLI, model/effort, zero child limits, blind/sealed/local
+operation, disabled sync/detached operation, and `backstop: false`. No step
+agent/model/effort override is present.
+
+The own subscription table was empty at the first post-start boundary, at
+PREPARE closeout, before WORK’s substantive reading, at WORK closeout, and at
+the opening delivery check. STOP checks used
+exists-or-symlink semantics and were clear at recorded boundaries. No inbox,
+feed, message, activity listing, other job, broad repository/process search,
+external source, citation target, other edition, or excluded PDF page was read.
+No child or delegated worker was created. No excluded content was consumed and
+no wiring defect was observed. Full contextual reading on the allowed pages is
+disclosed below; it is authorized exposure, not proof coverage.
+
+The operator’s historical pre-init worktree and external agent-config checks
+were not independently reconstructed. Other worktrees, private operator notes,
+`.codex/config.toml`, credentials, credential targets/hashes, and native scripts
+were excluded and uninspected. This reviewer performed no node initialization,
+start, retry, synchronization, or communication. The identity and empty-table
+observations support isolation; they do not prove an uninspected launch history.
+
+## Literal statement and definition comparison
+
+The source concerns forward codings of an irrational rotation of the circle,
+using the explicitly specified cyclic finite partition and alphabet. With the
+boundary set `F`, its initial count is `k_0 = p = card(F)`. For subsequent
+indices, it counts those boundaries whose backward iterates at every step from
+1 through `n` avoid the entire set `F`. It names the limit `a`, the first index
+`n^(2)` at which the count equals that limit, and the coefficient `b`, which is
+the sum of `k_i - a` for `i = 0,...,n^(2)-1`. The conclusion is `p(n) = an + b`
+for `n >= max(n^(1), n^(2))`, with `n^(1)` the explicitly defined connectedness
+index. This restatement and the extraction were compared to the image of the
+complete theorem, without verifying its argument or calculating any instance.
+
+The following comparisons are the attempted refutations and their outcomes.
+The source-map clause register supplies precise subject lines and page regions
+for every row, also retained in `CLAUSE_MAP.json`.
+
+| Attack surface | Exact comparison and outcome |
+| --- | --- |
+| Circle, boundary normalization, and cyclic endpoints | PDF 5 explicitly identifies the circle with `[0,1[` or `R/Z`, takes `p≥2` ordered boundaries, and sets `beta_p=beta_0`. The extraction retains them. No `beta_0=0` condition was found in this packet. Its wrapped-arc interpretation and `[a,b)` notation render the printed cyclic partition; they are not verbatim source equations. |
+| Rotation, phase, alphabet, and sidedness | PDF 5 prints irrational `alpha` in `(0,1)`, a circle point `x`, the positive orbit, non-negative indexing, alphabet `0,...,p−1`, and the forward coding formula. PDF 6 defines a coding using half-open intervals. The extraction preserves these and introduces no boundary-avoidance restriction. |
+| Factor length and cylinder indexing | PDF 6 defines factors as finite consecutive blocks, length as the number of letters, and `p(n)` as the number of distinct factors. The cylinder has inverse iterates with `j=0,...,n−1` and `w_(j+1)`. Both endpoints and the letter-index shift match. No frequency or density argument was needed. |
+| Connectedness definition and equality case | PDF 7 explicitly explains the repeated-letter notation; PDF 14 identifies `K` for the exceptional interval longer than `sup(alpha,1−alpha)`. PDF 15 defines the largest factor length and explicitly sets the index to 1 if every interval is shorter than or equal to that bound. The extraction retains the equality case. |
+| Threshold notation | PDF 15 and PDF 16 themselves print `n^(1)` and `n^(2)` as parenthesized superscripts. The extraction matches, rather than changing printed subscripts. The commission’s `n_1/n_2` labels are shorthand. |
+| Backward-return direction and full boundary target | PDF 16 uses `R^(−k)(beta_i) not in F` for every integer `k` in the inclusive range `1,...,n`. The extraction uses the same inverse direction, complete target set, count, and endpoints. |
+| Initial value, limit, stabilization, and coefficient | `k_0=p=card(F)`, the limit `a`, the smallest stabilization index, and the sum from 0 through `n^(2)−1` of `k_i−a` match the printed theorem. No index shift or added constant appears. |
+| Eventuality and both thresholds | The displayed condition is `n≥max(n^(1),n^(2))`. Both indices and the inclusive inequality are retained; no all-length formula is supplied. |
+| Rational-independence remark | The first remark prints `1,alpha,beta_1,...,beta_p`, with the earlier cyclic convention still in place, and explicitly states `n^(2)=0`, `b=0`, `a=p`. The extraction preserves that range and keeps the remark separate from the theorem. It does not remove `n^(1)`. |
+| Endpoint extension and Sturmian example | PDF 6 explicitly permits the opposite consistent endpoint convention and gives the two Sturmian partitions and eventual equality of their codings. PDF 7 explicitly concludes `p(n)=n+1` for every `n`. The extraction attributes exactly these statements, without a mixed-endpoint or two-sided extension. |
+| Eventual-affine and proof pointers | PDF 15’s last paragraph prints `a≤p` and points to [1] for the following theorem; PDF 8 points to Theorem 10 and [1] for the whole proof. Its Rote reference separately mentions `p(n)=2n` for every `n`. These locations and limitations match. No cited work was followed. |
+| Source-facing consequence and negative sentences | The extraction keeps the general theorem, sufficient-condition remark, Sturmian example, and unlocated direct binary assertion separate. Its limitations do not assert global absence, a mathematical refutation, a parameter match, or an all-length J7 conclusion. |
+
+The strongest omission attack was to look for a lost threshold through either
+the short-interval alternative or the first rational-independence remark. The
+witnesses resist that attack: the equality-inclusive alternative is explicit on
+PDF 15, and the extraction retains the theorem’s maximum even after recording
+the distinct PDF 16 remark. No threshold was derived, calculated, or
+specialized. A separate direction/index attack checked the backward-return
+condition, its universal finite range, the whole boundary target, the initial
+count, and the coefficient’s upper/lower indices; each matches the printed
+source. These are literal comparison results, not independent proofs that the
+theorem or remark is true.
+
+Several rendering distinctions matter. Section 2 prints the orbit expression
+and names the rotation, while the extraction writes `R(t)={t+alpha}` in those
+coordinates. It is an extraction definition/rendering, not a quotation of a
+standalone source equation. Likewise `[a,b)` replaces `[a,b[`, and the last arc
+is interpreted on the explicitly identified circle. The arbitrary phase,
+finite ordered boundaries, and half-open convention are printed; no missing
+hypothesis was supplied from proof text. Page 1’s fractional-part discussion
+was read only as context, not used to enlarge its identity-only assessment.
+The remark’s `b=0` was checked directly as printed; the extraction’s empty-sum
+sentence was treated as notation explanation, not a newly computed case.
+
+The final PDF 14 argument opening prints an interval length `L>1−alpha`.
+That sentence was read and recorded, but no relation between it and another
+threshold was calculated or used. The assessed convention is the explicit
+exceptional-index setup and PDF 15’s actual definition/case parenthesis.
+Theorem 9’s formula and surrounding derivation were not used to close that
+definition. No necessary definition gap remained in the assessed packet.
+
+## Exact consumer qualification and inherited disclosures
+
+The 376-byte fragment accurately attributes an eventual-affine formula with two
+threshold indices. Its claims-checked/not-proof language reports the source
+card’s author-recorded reading status; this examination does not reconstruct
+that history. Its final sentence explicitly withholds the parameter match and
+required length range for J7’s `2n` attribution. Those limits are faithful to
+the frozen extraction and the literal theorem packet.
+
+The preceding old `2n` attribution, all Kesten language, the settings, and the
+unfinished final continuation are context only. No J7/local proof, consumer
+application, parameter/length match, normalization, endpoint/phase/sidedness
+bridge, boundary relation, balancedness/discrepancy result, or Collatz bridge
+was assessed or supplied. The source-facing columns of the extraction’s
+comparison table were checked against the primary. Its historical
+consumer-column claims and old revision/blob attribution were read as subject
+context; the earlier consumer revision was not opened or audited.
+
+No direct binary-2n clause under the consumer’s stated exclusion was located
+in the inspected literal packet. This is a bounded reading observation, not a
+claim of global absence, a disproof, or a binary specialization. The PDF 8 Rote
+mention is a reference to work on such complexity, not a supplied theorem
+matching this consumer. The source cards’ historical crop tables, claims-checked
+statements, and PARTIAL disclosures are not replaced by this review’s coverage.
+
+## Actual primary coverage and unresolved context
+
+**Rendered:** all and only PDF pages 1, 5, 6, 7, 8, 14, 15, 16, at 144 dpi.
+They were rendered once for inspection and once to check the retained renderer;
+the second set is byte-identical and was not separately displayed.
+**Displayed:** one complete 1224×1584 image of each of those eight pages; no
+crops or external images. **Actually read:** all visible text on each displayed
+page, including contextual unselected results and arguments. **Assessed:** only
+the clauses itemized above and in the source map. No OCR or text extraction was
+used as an aid.
+
+The contextual reading includes the abstract and introduction on PDF 1;
+Theorem 5 and applications on PDF 5; the Fibonacci/substitution material on PDF
+6; density, phase-independence, frequency, and Lemma 1 material on PDF 7; the
+Sturmian converse, balancedness/billiard characterizations, the final `n+k`
+continuation and graph-of-words introduction on PDF 8; the previous theorem’s
+continuation and remarks on PDF 14; Theorem 9 and Lemma 3 on PDF 15; and the
+second remark and Beatty material on PDF 16. Reading these as context grants no
+assessment of their mathematical assertions or arguments. In particular, this
+review read more context than the source cards’ historical crop tables report.
+
+The preceding theorem’s complete statement on PDF 14 is unavailable within its
+page continuation; adjacent sentences at the outer page boundaries and the
+last Beatty continuation remain uncompleted. Those unresolved contexts are not
+used as assessed support. Reference [1] and every other cited work remain
+uninspected. The page images’ printed numerals establish the eight local
+locators. The asserted 30-page span, historical page-30 inspection, retained
+journal citation/imprint, URL provenance, and manuscript/journal version or
+page correspondence were not independently investigated or inferred.
+
+## Mechanical checks, evidence, and limits
+
+The exact input manifest was verified before decoding. A selected-path Git
+archive was held in memory; full consumer and holding-index bytes were used
+only for opaque identity and slice checks. All five consumer slices match their
+separate hashes and lengths; the three adjacent partitions reconstruct the
+aggregate exactly. The assessment ends at the required partial line. The
+holding-policy body is exactly lines 971–1014, bytes `[69700,72302)`, after the
+actual final `***` separator on line 970. No whole restricted file or containing
+archive was persisted. All other permitted full inputs are retained.
+
+`extract_inputs.py` was run once and reproduced the initial permitted extraction
+byte for byte. `render_selected.py` was run once after the initial image render
+and reproduced the eight PNGs byte for byte. Both are mechanical aids, not
+mathematical evidence programs. Input/manifest identity drift makes extraction
+fail; a different PDF identity makes rendering fail. No algebraic or numerical
+experiment, mental specialization, threshold calculation, proof/evidence/Lean
+execution, full repository gate, or station validator was performed. No
+mathematical dependency standing was read; no such tier channel is required or
+used for this focused source review.
+
+For reconstruction from an ordinary clone containing the frozen commit:
+
+```sh
+python extract_inputs.py --repo /path/to/clone \
+  --manifest keeper_inputs/INPUT_MANIFEST.json \
+  --dest /path/to/new/permitted_extraction
+python render_selected.py \
+  --pdf /path/to/new/permitted_extraction/git/collatz/library/alessandri_berthe_1998_three_distance_theorems/alessandri_berthe_1998_three_distance_theorems.pdf \
+  --dest /path/to/new/selected_images
+```
+
+Extraction uses Python’s standard library and Git. Rendering requires PyMuPDF;
+its actual version and image identities are retained in
+`primary_images/RENDER_MANIFEST.json`. Different renderer versions may change
+PNG bytes without changing the primary PDF. The retained images and exact PDF
+are the inspection witnesses. Neither helper opens other source pages or
+follows the private paths named as deployment context in the manifest.
+
+The report follows the focused-review requirements of the frozen
+`wiki/verification.md` and its campaign adapter: exact subject, independent
+context, explicit assumptions and scope, refutation attempts, findings,
+limitations, and reconstructible inputs. The whole-claim proof checklist,
+computational-batch routes, dependency-tier audit, and kernel-fidelity contract
+are not asserted as performed. No canonical corpus page, project commit, push,
+merge, hook, or tier has been changed. No owned background job remains.

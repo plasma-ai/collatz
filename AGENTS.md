@@ -106,7 +106,8 @@ gate executes it.
 4. **Re-runnable evidence.** Verify a claim by running its `evidence/main.py`.
    Cached success output warrants nothing. Preserve necessary witnesses, exact
    inputs, and independent verification records with the mathematical claim. A
-   path change must not change a check or the statement it audited.
+   verification record identifies its subject by git identity (see convention
+   9). A path change must not change a check or the statement it audited.
 5. **Generated views.** Never hand-edit `collatz/lemmas.md`,
    `collatz/standing.md`, `lean/Manifest.json`, or wiki index link rows. Fix
    their source and regenerate.
@@ -120,4 +121,22 @@ gate executes it.
 8. **Self-contained corpus.** Committed content must not depend on machine-local
    paths, private session artifacts, or prior campaign archives. Mathematical
    references and their required evidence must remain accessible to a reader of
-   the repository.
+   the repository. Committed files are identified by commit and path, not by
+   byte hash (see convention 9).
+9. **Git identity, not byte hashes.** A verification, review or acceptance
+   record identifies what it examined by git identity: the commit and the
+   repository-relative paths (line ranges and reading depth where it has them),
+   and nothing else. The owner ruled that a live open-source repository does not
+   byte-hash its own files unless they are gold, never to be changed; here the
+   gold set is the short list under 'Gold pins' in `wiki/verification.md`, each
+   with its reason on its own page. A SHA-256 otherwise appears only as a
+   provenance line for bytes the repository does not own (downloaded source
+   PDFs, upstream archives, web captures), in fingerprints that tooling
+   regenerates (`lean/Manifest.json` declaration hashes,
+   `lean/scripts/selftest.stamp` and other generated views), in a digest of a
+   computed mathematical object recorded as a result, and in a program's own
+   record of what it ran with. No program refuses to run because another
+   program's or page's hash changed; the gate and the tests exercise the
+   programs. Filed records may be edited in place, keeping their subject
+   revision, paths, scope, dates and verdict and removing names of people,
+   seats, sessions and tool harnesses; see `wiki/verification.md`.

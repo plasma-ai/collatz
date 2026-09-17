@@ -218,6 +218,10 @@ for name, passed in pins.items():
 
 verdict = {
     "schedule_sha256": schedule_sha256,
+    "digest_note": (
+        "schedule_sha256 is the digest of the computed 200,000-symbol "
+        "schedule word, not of a repository file"
+    ),
     "horizon": p,
     "peaks_constructed": len(peaks),
     "completed_cycles": completed_cycles,

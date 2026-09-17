@@ -315,9 +315,8 @@ sparse witness's filler shortened below the `(3/2)` threshold.
 
 `evidence/band_deficit_driver.py` (the TRANSFER's driver): 510 exhaustive
 codes, 3,586 block-prefixes, 67,319 exit-determining
-checks, 3/3 mutations rejected, two runs byte-identical at SHA-256
-`c979ba0476fa50f34e29eeb35cf24028c555cd95583ccb1e932d1d3a92b928e9`; it verifies
-the carry transfer against a letter-stepped carry, A1 and `Φ` at each prefix, the
+checks, 3/3 mutations rejected, two runs byte-identical; it verifies the
+carry transfer against a letter-stepped carry, A1 and `Φ` at each prefix, the
 actual least prefix realizer run forward under `T`, the MASTER identity, and
 eventual N1 vacuity.
 
@@ -338,12 +337,11 @@ transfer identity by two independent routes, and the realization block on the
 actual 1243-bit least prefix realizer (forward-`T` parity and depth equality
 at every position, identical pd inventory, MASTER, the closed-form block map
 anchor-by-anchor with strict growth, A1 exact, `Φ` strictly increasing). Two
-runs byte-identical at SHA-256
-`f57de8c78d94358e1c3fb5ec89fe554cc87e56e4fd0e58b3621bb14ff09288a8`. Mutations,
-each rebuilding the object and breaking a named predicate: the `2R` growth
-margin starved to `R/2` (insertion windows go `δ̂ ≤ −2`); runs capped at
-`V = 3` (the straddling gaps never reach the first true threshold); the `+1`
-deposit deleted from the carry (MASTER fails on the actual realizer).
+runs byte-identical. Mutations, each rebuilding the object and breaking a
+named predicate: the `2R` growth margin starved to `R/2` (insertion windows
+go `δ̂ ≤ −2`); runs capped at `V = 3` (the straddling gaps never reach the
+first true threshold); the `+1` deposit deleted from the carry (MASTER fails
+on the actual realizer).
 
 All three drivers state their scope: finite identity and prefix checks only,
 no L528 conclusion.

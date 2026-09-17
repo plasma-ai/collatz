@@ -2,8 +2,8 @@
 name: theory/g1_tower/L591_linear_forms_import_row/evidence
 desc: |
   Runnable exact-arithmetic checks for the linear-forms import row:
-  source digests, specialization constants, certified near-convergent
-  brackets, degeneracies, and planted false bounds.
+  specialization constants, certified near-convergent brackets,
+  degeneracies, and planted false bounds.
 tags: []
 sources: []
 created: 2026-07-29T19:00:00Z
@@ -26,9 +26,8 @@ theorems.  From this directory:
 python3 main.py
 ```
 
-The committed manifest `assets/SHA256SUMS` is always checked against the
-page's pins; `--frozen <dir>` additionally verifies the frozen source
-PDFs byte-for-byte (they ride the mint packet until shelf placement).
+The source PDFs are held on their library cards and are not read by the
+driver.
 
 The output destination may be changed with `--output`; by default it is
 disposable `output/results.json` beside the driver (zero evidentiary

@@ -61,10 +61,10 @@ cannot exist when G is amenable, because 1 = mu(X) = mu(X_1) + mu(X_2)
 
 **Read status: claims checked; proof not verified.** The statement, the
 definitions above and the paragraph locating the proof were read on the
-page images of pages 2–5 of arXiv:1603.04212v1 (SHA-256 `9e4ddbf7…`,
-identified on the source digest). The paper attributes the theorem to
-Tarski ([Tar1]–[Tar3]), notes a Hahn–Banach proof written up in [HS1],
-and derives the first statement from
+page images of pages 2–5 of arXiv:1603.04212v1 (identified on the
+source digest). The paper attributes the theorem to Tarski ([Tar1]–[Tar3]),
+notes a Hahn–Banach proof written up in [HS1], and derives the first statement
+from
 [[library/ceccherini_grigorchuk_delaharpe_1999_amenability/theorem_25|Theorem
 25]] together with Theorem 32 (Chapter III, pseudogroups of bounded
 perturbations of the identity on metric spaces) through its Hall–Rado

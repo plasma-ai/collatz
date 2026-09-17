@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:35:17Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T02:51:59Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/yah_termination_certificates/evidence
@@ -38,8 +38,8 @@ digit schema (RULE_SCHEMA.md), the literal and typed rewrite
 smokes, the 223-rule compact typed system with the binary quota
 tape, the static controller audit, the encoding-lemma /
 bridge-scope / malformed-factoring notes, the integer-exact
-quota-gap certificate, and the fresh stage-(a) rerun wrapper
-with the source hash. Verdict JSONs beside each leg.
+quota-gap certificate, and the fresh stage-(a) rerun wrapper.
+Verdict JSONs beside each leg.
 
 ***
 

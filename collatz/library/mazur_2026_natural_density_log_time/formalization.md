@@ -45,8 +45,7 @@ declarations and modules, gives the reproduction sequence
 `lake env leanchecker --verbose Erdos1135.ND.LogTime.Paper`, warns against
 `lake update`, and repeats the axiom report, adding that `leanchecker` is
 not an independent theorem prover. Appendix E (pages 24–25) describes the
-Rhin reconstruction and prints the size, 37204 bytes, and the SHA-256
-`b7a0854e378a8a519f411bf4b3fd3693bf7b4454f472d1195ee2fcfd3b231e01` of the
+Rhin reconstruction and prints the size, 37204 bytes, and the SHA-256 of the
 generated certificate file `Erdos1135/NumberTheory/Rhin/RemainderCells.lean`.
 
 ## The distribution read here
@@ -63,8 +62,8 @@ manifest total 8,441,407 bytes. The retained
 [corpus archive](proofatlas_checked_source_ca3dd0d63920.tar.gz) contains all
 605 files unchanged, totaling 8,713,038 bytes including the manifest. This is
 a corpus packaging of the held extracted release, not the original publisher
-ZIP. [source_provenance.json](source_provenance.json) records its exact byte
-identity, packaging recipe and the static boundary for native adaptation.
+ZIP. [source_provenance.json](source_provenance.json) records its packaging
+and the static boundary for native adaptation.
 
 The source commit `ca3dd0d63920411213403092aecc6946619eb082` is recorded as
 `packageCommit` and `sourceRightsCommit` in the manifest, as
@@ -75,27 +74,16 @@ are `artifact.known-nd-rhin-log-time.paper-package.v002` and
 `statement.known-nd-rhin-log-time.paper-package.v002` and
 `statement.known-nd-rhin-log-time.raw-sqrt-bracket.v002` under the
 formalization target `target.known.nd-rhin-log-time-paper.v001`. The main
-file `Erdos1135/ND/LogTime/Paper.lean` has 9,536 bytes and SHA-256
-`040eae84c87d52a042c53574a44533091e453b3d0f409d81dd5e951ba294012a`, which is
-also the `sourceArtifactHash` of both evidence records. The manifest
-`proofatlas-source-manifest.json` has SHA-256
-`b5d846a160012e3664ec78c8bfba26c2555f1925672e1363f81fb5e10b0080f1`, and its
-604 per-file SHA-256 digests and byte counts all agree with the files. The
-whole tree has digest
-`e52490b5f4878108f72f3048cf65bed47c79a1b922856a03f8ad215b240ee87c`, computed
-as the SHA-256 of the text made of one newline-terminated line
-`<sha256>  <path>` (two spaces; path relative to the distribution root) for
-each of the 604 manifest-listed files and one such line for
-`proofatlas-source-manifest.json` itself, the 605 lines sorted bytewise; in
-shell, `shasum -a 256` over those 605 paths, piped through `LC_ALL=C sort`
-and then `shasum -a 256`.
+file `Erdos1135/ND/LogTime/Paper.lean` has 9,536 bytes, and the
+`sourceArtifactHash` of both evidence records is the SHA-256 of that retained
+file. The manifest `proofatlas-source-manifest.json` lists the other 604 files
+with byte counts and SHA-256 digests, and all agree with the retained files.
 
 The manifest records `externalDependenciesIncluded: false`: no lakefile,
 `lean-toolchain` or `lake-manifest.json` is shipped, so the tree does not
 build standalone, and the Mathlib commit the paper names cannot be checked
 from it; the evidence records give only
-`leanToolchain: leanprover/lean4:v4.30.0-rc2` and the dependency-lock hash
-`sha256:aa7f99b338983e074e0009a6fe45ff5b326f98249788d4fb45e52020c00b6917`.
+`leanToolchain: leanprover/lean4:v4.30.0-rc2` and a dependency-lock digest.
 The file `Tao/AlmostBounded.lean` and the name
 `taoAlmostBoundedColMin_checked` that Section 8 gives for the Tao precursor
 endpoint occur nowhere in the distribution, which is the import closure of
@@ -111,100 +99,23 @@ that one file only. Of the declarations named in the twenty-eight Appendix F
 entries, every one was found in the module the paper names except the
 precursor endpoint of entry (1).
 
-## Retained archive and byte reproduction
+## Retained archive
 
-The corpus archive has 1,550,748 bytes and SHA-256
-`b791776bfcc55363f0e12290b78425735a12fea8bf9babbcba19fece45eb025f`. Its POSIX
-ustar members use the original relative file paths in bytewise path order,
-with no enclosing directory or directory entries; every member has mode 0644,
-uid/gid and mtime zero, and empty owner/group names. Gzip uses level 9, mtime
-zero and no filename. The provenance record gives the uncompressed tar hash
-and the Python/zlib versions used to encode it. All source bytes, including
+The [[library/mazur_2026_natural_density_log_time/_index|source card]] holds
+the corpus archive and records its identity. The archive's POSIX ustar members
+use the original relative file paths in bytewise path order, with no enclosing
+directory or directory entries; every member has mode 0644, uid/gid and mtime
+zero, and empty owner/group names. Gzip uses level 9, mtime zero and no
+filename. [source_provenance.json](source_provenance.json) records this
+packaging and the compressor used to encode it. All source bytes, including
 `LICENSE`, `NOTICE`, the manifest, continuation and two publisher evidence
 records, survive this normalization of archive metadata.
 
-From the repository root, the following standard-library recipe checks every
-manifest entry and the full tree, then recreates the normalized tar and gzip
-in memory. It needs no external source directory and executes none of the
-packaged code. Exact gzip reproduction uses the recorded compressor
-(Python 3.12.13, zlib 1.2.12); the source-tree and uncompressed-tar hashes
-also identify the contents independently of gzip encoding.
-
-```sh
-uv run --no-sync python - <<'PY'
-import gzip
-import hashlib
-import io
-import json
-import pathlib
-import tarfile
-
-source_home = pathlib.Path("collatz/library/mazur_2026_natural_density_log_time")
-provenance = json.loads((source_home / "source_provenance.json").read_bytes())
-record = provenance["archive"]
-data = (source_home / record["file"]).read_bytes()
-
-def check(condition, message):
-    if not condition:
-        raise SystemExit(message)
-
-check(len(data) == record["bytes"], "Archive byte count mismatch")
-check(hashlib.sha256(data).hexdigest() == record["sha256"], "Archive hash mismatch")
-with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as archive:
-    members = archive.getmembers()
-    check(all(member.isfile() for member in members), "Non-file member")
-    files = {member.name: archive.extractfile(member).read() for member in members}
-check(len(files) == len(members) == provenance["source_tree"]["file_count"],
-      "Missing or duplicate archive member")
-manifest_name = provenance["manifest"]["path"]
-manifest = json.loads(files[manifest_name])
-listed = {item["path"] for item in manifest["files"]}
-check(len(listed) == len(manifest["files"]) == provenance["manifest"]["listed_file_count"],
-      "Manifest file count mismatch")
-check(set(files) == listed | {manifest_name}, "Manifest file set mismatch")
-check(sum(len(files[name]) for name in listed) == provenance["manifest"]["listed_bytes"],
-      "Manifest byte count mismatch")
-check(sum(map(len, files.values())) == provenance["source_tree"]["bytes"],
-      "Source byte count mismatch")
-records = manifest["files"] + provenance["preserved_records"]
-records += [provenance["manifest"], provenance["main_source"]]
-for item in records:
-    body = files[item["path"]]
-    check(len(body) == item["bytes"], "File byte count mismatch: " + item["path"])
-    check(hashlib.sha256(body).hexdigest() == item["sha256"].removeprefix("sha256:"),
-          "File hash mismatch: " + item["path"])
-lines = sorted(f"{hashlib.sha256(body).hexdigest()}  {name}\n".encode("utf-8")
-               for name, body in files.items())
-check(hashlib.sha256(b"".join(lines)).hexdigest() == provenance["source_tree"]["sha256"],
-      "Source tree hash mismatch")
-stream = io.BytesIO()
-with tarfile.open(fileobj=stream, mode="w", format=tarfile.USTAR_FORMAT) as archive:
-    for name in sorted(files, key=lambda name: name.encode("utf-8")):
-        info = tarfile.TarInfo(name)
-        info.size = len(files[name])
-        info.type = tarfile.REGTYPE
-        info.mode = 0o644
-        info.uid = info.gid = info.mtime = 0
-        info.uname = info.gname = ""
-        archive.addfile(info, io.BytesIO(files[name]))
-tar_bytes = stream.getvalue()
-check(len(tar_bytes) == record["uncompressed_tar_bytes"], "Tar byte count mismatch")
-check(hashlib.sha256(tar_bytes).hexdigest() == record["uncompressed_tar_sha256"],
-      "Tar hash mismatch")
-compressed = io.BytesIO()
-with gzip.GzipFile(fileobj=compressed, mode="wb", filename="", mtime=0,
-                   compresslevel=9) as archive:
-    archive.write(tar_bytes)
-check(compressed.getvalue() == data, "Gzip bytes differ; check the recorded compressor")
-print("605 source files match; deterministic archive reproduced.")
-PY
-```
-
-These are ordinary byte-integrity checks. The text inspection and alignment
-limitations below keep their recorded scope; the retained publisher evidence
-remains publisher evidence. Neither the missing external build configuration
-nor the native ND development described below is supplied by packaging the
-source. No proof standing or verification tier changes with this retention.
+The text inspection and alignment limitations below keep their recorded scope;
+the retained publisher evidence remains publisher evidence. Neither the missing
+external build configuration nor the native ND development described below is
+supplied by packaging the source. No proof standing or verification tier
+changes with this retention.
 
 ## Two commits, two records
 
@@ -220,9 +131,10 @@ The publisher's
 [release credit record](https://www.proofatlas.ai/data/releases/natural-density-log-time-collatz.json)
 (schema `proofatlas.public-release-credit.v1`) is the one record naming
 both: its `evidence.sourceCommits` list holds `ca3dd0d6…` and `f386357d…`
-side by side, next to asset entries for the paper PDF (the held file's
-SHA-256 and 253,981 bytes) and for `Paper.lean` (the SHA-256 above), and it
-says nothing about how the two commits relate. The evidence records'
+side by side, next to asset entries for the paper PDF (the size and SHA-256
+of the held file recorded on the source card) and for `Paper.lean` (the
+`sourceArtifactHash` above), and it says nothing about how the two commits
+relate. The evidence records'
 `collectedAt` stamps are 2026-07-17, four days before the paper's version-2
 date. This card keeps the two identifiers distinct: the frozen commit is what
 Section 8 claims was cold-built and replayed, the distributed commit is what
@@ -546,16 +458,16 @@ paper's release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, not from
 this distribution; the two developments do share the Tao precursor
 foundation that the paper says it reuses (pages 2 and 16), together with
 that Section 6 bridge module: of the 383
-upstream modules that L715's `Attribution/source-map.json` records by path
-and SHA-256, 256 have the SHA-256 of the same-named file in this
-distribution's manifest, namely 250 under `Erdos1135/Tao/` (the Fourier,
-Probability, Renewal, Section 5, Section 6 and Syracuse lanes),
-`Erdos1135/Basic.lean`, `Erdos1135/CollatzStep.lean`,
+upstream modules that L715's `Attribution/source-map.json` records by path at
+release commit `0aef8b0cfaaf6959500063472f2e328c60df8d54`, 256 are
+byte-identical to the same-named file in this distribution, namely 250 under
+`Erdos1135/Tao/` (the Fourier, Probability, Renewal, Section 5, Section 6 and
+Syracuse lanes), `Erdos1135/Basic.lean`, `Erdos1135/CollatzStep.lean`,
 `Erdos1135/Terras/Core/Defs.lean`,
 `Erdos1135/Terras/Density/NaturalDensity.lean` and two `ND` support files,
 with proof scripts adjusted in 45 of the 256 for the corpus toolchain; the
 `FormalConjectures` file beneath the `collatzStep` alias is the one
-same-path module whose hash differs. L715 therefore retains
+same-path module whose bytes differ. L715 therefore retains
 `Terras.oddOnly`, `Terras.twoAdicExponent`, `Tao.syracuse`, `Terras.natCount`
 and the `collatzStep` alias as defined above, relocated to `Collatz.L715`,
 from modules byte-identical to the ones read here; `Terras.HasNatDensity`,

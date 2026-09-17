@@ -20,7 +20,6 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 from fractions import Fraction
-from hashlib import sha256
 import io
 from itertools import product
 import json
@@ -36,9 +35,6 @@ FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
 # Exact verdict-time parent ledger recorded in report.md, not a later repair.
 PARENT_COMMIT = "60088d0498436095d52b8cc1d1f74a6635444441"
 CLAIM_PATH = "math/g0_cycles/L618_depth_m_collapse_identity"
-EXPECTED_AUTHOR_REPORT_SHA256 = (
-    "d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029"
-)
 
 # a_0,...,a_14.  The frozen author's program stops at a_13; a_14 is needed
 # only for the statement's explicit j=14 bit-count sentence.
@@ -383,7 +379,7 @@ def surface_attack(repo_root: Path, audit: Audit) -> dict[str, object]:
         "the statement also consumes L372(iii) while depends_on omits L372."
     )
     return {
-        "parent_ledger_sha256": sha256(live_ledger_bytes).hexdigest(),
+        "parent_commit": PARENT_COMMIT,
         "L337": [l337_status, l337_tier],
         "L372": [l372_status, l372_tier],
         "L375": [l375_status, l375_tier],
@@ -422,7 +418,6 @@ def run_author_evidence(
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "author_stdout.txt").write_text(result.stdout)
     (out_dir / "regenerated_report.json").write_bytes(regenerated_report)
-    digest = sha256(regenerated_report).hexdigest()
     audit.check(
         "Leg F frozen author evidence exits 0 and prints ALL 16 CHECKS PASSED",
         result.returncode == 0 and "ALL 16 CHECKS PASSED" in result.stdout,
@@ -430,15 +425,14 @@ def run_author_evidence(
     )
     audit.check(
         "Leg F regenerated report is byte-identical to committed output",
-        regenerated_report == committed_report
-        and digest == EXPECTED_AUTHOR_REPORT_SHA256,
-        f"sha256={digest}; python={regenerated_version}",
+        regenerated_report == committed_report,
+        f"bytes={len(regenerated_report)}; python={regenerated_version}",
     )
     return {
         "returncode": result.returncode,
         "marker": "ALL 16 CHECKS PASSED" in result.stdout,
-        "report_sha256": digest,
         "byte_identical": regenerated_report == committed_report,
+        "report_bytes": regenerated_report,
         "python_version": regenerated_version,
     }
 
@@ -541,12 +535,11 @@ def run_controls(
         f"actual={core['w2s_levels']}",
     )
 
-    invalid_digest = "0" * 64
+    doctored_report = author["report_bytes"] + b"\n"
     audit.check(
-        "CONTROL FLIPPED Leg F: invalid regenerated-report digest is rejected",
-        author["report_sha256"] != invalid_digest
-        and author["report_sha256"] == EXPECTED_AUTHOR_REPORT_SHA256,
-        f"actual={author['report_sha256']}",
+        "CONTROL FLIPPED Leg F: one-byte report mutation is rejected",
+        author["byte_identical"] and author["report_bytes"] != doctored_report,
+        f"bytes={len(author['report_bytes'])}; mutant={len(doctored_report)}",
     )
     audit.finish()
     print("ALL PLANTED CONTROLS FLIPPED")
@@ -867,7 +860,9 @@ def run(args: argparse.Namespace) -> int:
         "K_11_14_bits": k14_bits,
         "D14_bits": d14_bits,
         "surface_attack": surface,
-        "author_evidence": author,
+        "author_evidence": {
+            key: value for key, value in author.items() if key != "report_bytes"
+        },
     }
     (out_dir / "independent_report.json").write_text(
         json.dumps(report, indent=2) + "\n"

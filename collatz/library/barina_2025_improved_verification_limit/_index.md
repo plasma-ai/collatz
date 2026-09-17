@@ -29,4 +29,4 @@ The mathematical limitation is decisive: a finite initial interval leaves all la
 
 The unchanged [publisher PDF](source.pdf) is redistributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), expressly stated in the article's Open Access notice. Original author and publisher attribution are retained.
 
-Source pin: SHA-256 `764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06` for the unchanged bundled PDF.
+Held as [source.pdf](source.pdf): 862,781 bytes, SHA-256 `764fd732ad79545e71440f74bf738bf315b479eb404f68bae2c3b109785a5d06`.

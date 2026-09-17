@@ -3,7 +3,7 @@ name: theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence
 desc: |
   Machine evidence for L573: primality/primitivity certificates at
   p = 17218217, all 337650 exception-class certificates, the class
-  table's pinned-hash exit gate, the 25 base floors from a 400-bit
+  table's expected-digest exit gate, the 25 base floors from a 400-bit
   directed-series sandwich, the r >= 145 tail guard, the exact family
   counts, the saturation and twin-cell controls, the docket coverage
   arithmetic reconciled against L370, and the predecessor witness

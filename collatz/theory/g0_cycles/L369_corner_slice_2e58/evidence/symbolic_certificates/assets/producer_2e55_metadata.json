@@ -23,7 +23,7 @@
       "objects": 0
     },
     "manifest_byte_limit": 134217728,
-    "manifest_bytes": 30070513,
+    "manifest_bytes": 30070426,
     "object_limit": 1000000,
     "singleton_jump_bits": 881670,
     "singleton_modulus_floors": 0,
@@ -88,16 +88,6 @@
     "records": 3841302,
     "witness_odd_steps": 134989325
   },
-  "input_source_sha256": {
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/main.py": "c957187d6a590bd9bcd76f3ac7d0adaf3b63cb3492c2565abc18e5d19104187e",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/census.py": "878be95926514becc6ea3c382ab982c49dda900313b20e6f87e7ffd72ad194e7",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/checker.py": "02864d9a482ed58ad91977a9e320414002f3e818f362aa6e4bfab7c3dcd30f8a",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/controls.py": "520ea8e0039c4044de408d87f7ffb026a9336ad0e07747683c95c11609b54f30",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/execution.py": "fd8b8ad52e4bb4129522f7c167d26431cb992226247b7ae93edf9a85986e1432",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/generate.py": "17c563d1fbbce2617ea1381f3a1633fc61323702c0c2724f16bb4d37da88dede",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/inputs.py": "c72d05b4937893f34f0868a12d87eaaaea6e58a403f73dc4d1049265000076f8",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/util/scanner.c": "f29945c82625d1de9702fa9afa9b3edcabe3db17b3be212ec1f107247399f7b2"
-  },
   "kinds": {
     "budget": {
       "empty_objects": 0,
@@ -129,8 +119,7 @@
     }
   },
   "largest_orbit_occupancy": "290692",
-  "manifest_bytes": 30070513,
-  "manifest_sha256": "d7c102be0f656ef59a690442ed6c048e46fca0c9a345b1a645505563b36b8433",
+  "manifest_bytes": 30070426,
   "maximum_depth": 177,
   "maximum_modulus_exponent": 261,
   "maximum_multiple_member_modulus_exponent": 54,
@@ -145,23 +134,6 @@
   },
   "retained_input_pair_bytes": 30598169,
   "scope": "Author-checked finite partition and measured representation; no tier, optimality or larger-slice claim.",
-  "source_sha256": {
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/util/certified.py": "c1bfb9091bc7d023a7ee807e2d94de42097b4e694fafe2d1ed2408f1c0a3995b",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/check.py": "ae73e1933c7d3a7ab2512c024086594971231c054197dc63c927255b293ccc80",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/main.py": "af43c5b8c2fba889c8a5260bc0da84c0afc079d8735cdbc5179c89971963d0a6",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/produce.py": "4e4e433e98048bbfcf3fe5fdd7510970c003f37930ebd060f9fe101207cdc9c9",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/test_controls.py": "96de9530268e9608b804c119c585435f1c1b61025e93a929011e09eed2cfff8d",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/test_h55.py": "3242702ddccedf99d2f09f6ad913a461f4289bb6f702554cfcdc611e7a05a05d",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/test_h55_input.py": "325c6bbcb65ff6506ee54e6fd2cf18e72daf57a24c3f94fa63e888ea1cd6fde7",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/__init__.py": "137d5902052d58a98b7968959e80eebbf04fcffa64d42a775b4b5822d57f3ad0",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/arithmetic.py": "b766279297eeac849cce12a1454c78fbae69e9694dc157c5a03df3c69dcc54d1",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/controls.py": "65a3a0a92c55e53a0bac97e93c7376b6ef92a0e4f0ffc1d689577a9a212c8c36",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/h55_construct.py": "41397ea80ce3852e790798de35988df808f1f18deab1286012b90bdfeac88d38",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/h55_input.py": "0e2acd81cd8afd2df24a5fc43c93c94a73bf7304023cb1d57baf415c9dd1577b",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/h55_production.py": "b2854b8a01324f04b20083ed227854b2e15903f23f3bfcc350c96d838250ada7",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/producer/util/validate.py": "f79b1f2287d741789f3dab8b8c26fca2b69223cb7ec8e13d31aca8ae06e87a5b",
-    "collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/util/corner_kernel.py": "7dc9324029f71ab0f32f863878fa8bd7b96a94654104f7c067984457a8d9162b"
-  },
   "standalone_author_replay": {
     "accept": "ACCEPT COMPLETE",
     "fresh_process": true,

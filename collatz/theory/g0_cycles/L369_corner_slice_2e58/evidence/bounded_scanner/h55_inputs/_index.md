@@ -6,14 +6,14 @@ desc: |
   witnesses, a separately computed congruence census, rejection controls,
   reproducible construction, and explicit incomplete-input semantics.
 created: 2026-09-13T04:56:25Z
-updated: 2026-09-13T07:39:59Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # Exact h55 numerical inputs
 
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/_index|..]]
 
-[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/contract|contract]]: Exact h55 domain, pinned numerical derivation, complete PINCH-complement
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/contract|contract]]: Exact h55 domain, shared numerical derivation, complete PINCH-complement
 enumeration, DIP/BUDGET/S wire semantics, checker acceptance, bounded
 discovery, incomplete custody, controls, and reproduction commands.
 
@@ -32,10 +32,10 @@ BUDGET**, with no survivors and maximum witness depth **177**. The remaining
 The [computational contract](contract.md) specifies the input format,
 coverage, numerical premise, witness meanings, and failure behavior. The
 [L369 proof supplies PINCH and DIP/BUDGET soundness](../../../_proof.md);
-the numerical constants are rederived using the two explicitly pinned source
-files. The new generator and its separate checker are author-recorded evidence,
-with no independent verification tier. This slice is inside L369's existing
-2^58 interval and does not extend its range.
+the numerical constants are rederived from the two shared source files in the
+repository tree. The new generator and its separate checker are
+author-recorded evidence, with no independent verification tier. This slice
+is inside L369's existing 2^58 interval and does not extend its range.
 
 The [metadata](assets/case_2e55.json) and
 [compressed witness stream](assets/case_2e55.tsv.gz) are the actual numerical

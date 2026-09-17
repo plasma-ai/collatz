@@ -13,6 +13,9 @@ import sys
 from common import PIN, frozen_claim
 
 
+# Digest of the regenerated class table: the expected value of a
+# deterministic computation shared with the author evidence, not a pin of
+# a repository file (the table is regenerated, never committed).
 EXPECTED_DIGEST = (
     "ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef"
 )

@@ -1,175 +1,134 @@
 [
   {
     "path": "README.md",
-    "sha256": "312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493",
     "purpose": "Read operating instructions after pin identity verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "AGENTS.md",
-    "sha256": "e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970",
     "purpose": "Operating instructions loaded by user harness; worktree bytes verified against commissioned pin and canonical provenance",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/anatomy.md",
-    "sha256": "060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1",
     "purpose": "Read operating instructions after pin identity verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/verification.md",
-    "sha256": "69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e",
     "purpose": "Read governing operating contract after pin identity verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
     "retained_copy": "keeper/subject/VERIFICATION_POLICY.md.txt",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "campaign/guides/verification.md",
-    "sha256": "73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595",
     "purpose": "Read governing operating contract after pin identity verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "campaign/AGENTS.md",
-    "sha256": "b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b",
     "purpose": "Read governing operating contract after pin identity verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/approach_vetting.md",
-    "sha256": "d0419cf9a470a34590c6082acf1ae36d22ee19215e6852b6c3a1316be1d311b2",
     "purpose": "Read relevant operating rules for kernel fidelity examination after pin verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "lean/README.md",
-    "sha256": "6a44e6db7c5f5f726a692fb94d42bd4835738c8754c659369890b8453cdd1041",
     "purpose": "Read relevant operating rules for kernel fidelity examination after pin verification",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "wiki/lean_authoring.md",
-    "sha256": "2f995a47b27146ae4aa6460436427c57868b4dcda938e6e5773ea21d04865ad8",
     "purpose": "Permitted Lean operating page read, with statement-fidelity section fully inspected; earlier generic authoring sections output partly truncated; no linked files opened",
-    "matches_pin": true,
-    "matches_canonical_provenance_blob": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "skills/fractal/SKILL.md",
-    "sha256": "3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887",
     "purpose": "Installed native Fractal operating skill; explicitly permitted environment input",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "NODE.md",
-    "sha256": "2bc7b88301b41d71f1a44dc361566f6ffe6b7d4e66abf4d84ca79ec78439a4e6",
     "purpose": "Rendered charter or effective node configuration; permitted environment input",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "config.json",
-    "sha256": "51898d6c70d576a4f59fe3639605b802361b7c636d5f94ae0379aadf0add8586",
     "purpose": "Rendered charter or effective node configuration; permitted environment input",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "steps/00-PREPARE.md",
-    "sha256": "90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a",
     "purpose": "Installed step authority compared with rendered current PREPARE and commission",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "steps/01-WORK.md",
-    "sha256": "501743591d2bed66a5a63b4108f002aa2174735b228a447ae5b5fcacc5b41332",
     "purpose": "Installed step authority compared with rendered current PREPARE and commission",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "steps/02-COMMIT.md",
-    "sha256": "b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84",
     "purpose": "Installed step authority compared with rendered current PREPARE and commission",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "tmp/L3F_inputs/SUBJECT_PROVENANCE.json",
-    "sha256": "ed94cb0ec8885be428e9a9f57f9d5a2720eb4663b51ae3fc2bee8384abd6c69a",
     "purpose": "Commission-permitted provenance copy; check operating and scientific identity sources",
     "namespace": "examiner_environment_record",
-    "availability": "Observed identity and purpose only; private operational body is not a corpus input or rerun dependency."
+    "availability": "Observed path and purpose only; private operational body is not a corpus input or rerun dependency."
   },
   {
     "path": "lean/lake-manifest.json",
-    "sha256": "bb1e31065771f43e895b1f8325a3cf2aa6d05ae4a9e8a3d03213329085b460ce",
     "purpose": "Verify commissioned Lean environment pins and byte-identical allowed elaboration surface",
-    "matches_pin": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "lean/lean-toolchain",
-    "sha256": "72681913b978b3f7c2f48229836771f736f6e97d833917726b2263afbc6108ed",
     "purpose": "Verify commissioned Lean environment pins and byte-identical allowed elaboration surface",
-    "matches_pin": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "lean/Surface.lean",
-    "sha256": "3810edde7879bdf18a265b23b5d4446a32518888cb81c874b649ea9e40a60d3f",
     "purpose": "Verify commissioned Lean environment pins and byte-identical allowed elaboration surface",
-    "matches_pin": true,
     "namespace": "examined_repository",
     "revision": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
     "retained_copy": "keeper/subject/FORMAL_SURFACE.lean",
-    "availability": "Observed repository-relative identity; exact mathematical subject is retained in keeper/subject. Operating identities do not add mathematical dependencies."
+    "availability": "Observed repository-relative path at the examined revision; exact mathematical subject is retained in keeper/subject. Operating reads add no mathematical dependencies."
   },
   {
     "path": "Mathlib/NumberTheory/DiophantineApproximation/ContinuedFractions.lean",
-    "sha256": "f5c6a6d95455e9edee0a0f7f8fe9448df43f3ee7944da75da2fff4d714325b9b",
     "purpose": "Generic definition/import semantics for frozen surface; inspect imports and pertinent declarations",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -177,7 +136,6 @@
   },
   {
     "path": "Mathlib/Analysis/SpecialFunctions/Log/Base.lean",
-    "sha256": "b32ca555817ca6cda34b9701e6ca51196ab88b9c923db8ee3fbd66fbb4be52b7",
     "purpose": "Generic definition/import semantics for frozen surface; inspect imports and pertinent declarations",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -185,7 +143,6 @@
   },
   {
     "path": "Mathlib/Data/Int/Basic.lean",
-    "sha256": "20858534b38dbec0e50508605cd54cedef0137571dab816f13c6846a3dac7676",
     "purpose": "Generic definition/import semantics for frozen surface; inspect imports and pertinent declarations",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -193,7 +150,6 @@
   },
   {
     "path": "Mathlib/Data/Finset/Lattice/Fold.lean",
-    "sha256": "3c2fd67917863bf1cd2d39e8ff5b5a1f4df550a0fcd568e285102d2973b85dbb",
     "purpose": "Generic definition/import semantics for frozen surface; inspect imports and pertinent declarations",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -201,7 +157,6 @@
   },
   {
     "path": "Mathlib/NumberTheory/DiophantineApproximation/Basic.lean",
-    "sha256": "abc84df69b88508535f62fd151f496b3587000aca07e5e3a2f098ce3ffb6b87d",
     "purpose": "Settle generic integer division, nonempty finite infimum, or recursive Real.convergent semantics",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -209,7 +164,6 @@
   },
   {
     "path": "Mathlib/Data/Int/Init.lean",
-    "sha256": "6cb0bd197ee00b411779ecfa29cb3a2ea78d76e7040edc67eb6b43b519532ea7",
     "purpose": "Settle generic integer division, nonempty finite infimum, or recursive Real.convergent semantics",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -217,7 +171,6 @@
   },
   {
     "path": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
-    "sha256": "20c5a159b0a5632de083db76248bf527e8fc13283094d30c53c4489ad2aabed9",
     "purpose": "Confirm standard real logarithm or finite index-set/count/product meaning",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -225,7 +178,6 @@
   },
   {
     "path": "Mathlib/Data/Finset/Range.lean",
-    "sha256": "6278700253a11cbbf7c17a8ff8877ec6b529e09889d234669dd5fe4f43735e7e",
     "purpose": "Confirm standard real logarithm or finite index-set/count/product meaning",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -233,7 +185,6 @@
   },
   {
     "path": "Mathlib/Data/Finset/Filter.lean",
-    "sha256": "c777e9b830557d7b4f903a0fa81c27bec2d89f546dd4ae146122f4bb4882a06d",
     "purpose": "Confirm standard real logarithm or finite index-set/count/product meaning",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -241,7 +192,6 @@
   },
   {
     "path": "Mathlib/Data/Finset/Card.lean",
-    "sha256": "87c674ba5464c7868fb3e253e58a695821bf8841bb4e076bac5d570236dc6229",
     "purpose": "Confirm standard real logarithm or finite index-set/count/product meaning",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -249,7 +199,6 @@
   },
   {
     "path": "Mathlib/Algebra/BigOperators/Group/Finset/Defs.lean",
-    "sha256": "562dacf916c63c599b7c4becbf3bafdbb7fa0b493eb2f6e594f4126a6d91e62c",
     "purpose": "Confirm standard real logarithm or finite index-set/count/product meaning",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",
@@ -257,7 +206,6 @@
   },
   {
     "path": "Mathlib/Algebra/Order/Floor/Defs.lean",
-    "sha256": "092a9f80de098460bcc2a146643150e41c314206812c29451e9c1a6602967338",
     "purpose": "Resolve floor and fractional-part definitions used in Real.convergent",
     "namespace": "mathlib",
     "revision": "79aee35d9696d759b73eed71d7dde666750bc35e",

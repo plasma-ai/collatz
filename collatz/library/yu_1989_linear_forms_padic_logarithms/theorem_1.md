@@ -88,11 +88,10 @@ implies Theorem 1 of Yu [36], the Durham symposium paper.
 
 **Read status: claims checked; proof not verified.** The statement, the
 setting (0.1)–(0.4), the table and the Remark were read on the page
-images (PDF pages 2 and 3 of the scan, SHA-256 `5c685fc1…`, identified
-on the source digest). The proof runs through Chapters 1–5 (pages
-112–185), Chapter 3 being "A proposition towards the proof of Theorem 1"
-and Chapter 5 "Completion of the proofs of Theorems 1 and 2" (contents,
-page 107); none of it was read.
+images (PDF pages 2 and 3 of the scan, identified on the source digest). The
+proof runs through Chapters 1–5 (pages 112–185), Chapter 3 being "A proposition
+towards the proof of Theorem 1" and Chapter 5 "Completion of the proofs of
+Theorems 1 and 2" (contents, page 107); none of it was read.
 
 The theorem is the statement that de Weger's tract quotes as Lemma 2.6
 (Yu) from the Bonn report MPI/87-20, the print's reference [37]; the

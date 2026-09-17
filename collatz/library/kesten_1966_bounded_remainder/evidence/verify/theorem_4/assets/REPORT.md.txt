@@ -29,19 +29,16 @@ sentences at the excerpt boundaries were not completed from neighboring lines.
 
 The sole primary was the held PDF at
 `collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf`,
-3,476,268 bytes, SHA-256
-`a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9`.
+3,476,268 bytes.
 Only original one-based PDF pages **1, 2, and 11** were rendered, displayed,
 or read. The source packet supplies the explicit definitions needed for this
 statement comparison; no proof-derived closure was supplied.
 
 The exact supplied Git-input manifest is retained as `INPUT_MANIFEST.json`:
-13,016 bytes, SHA-256
-`d816c208f46766cd8c00f0fc6923ba979f3646a868166891c8107dd9ccac72d8`.
+13,016 bytes.
 Its commissioned original is `inputs/B044_KESTEN_R2/INPUT_MANIFEST.json` under
 the supplied run directory. `OPERATING_INPUTS.json` separately identifies the
-accepted deployment: 2,455 bytes, SHA-256
-`03a4d3bc88ec7f65d0808bbe228ff7feff30bfac2c62434c303b6ed66e5868d5`.
+accepted deployment: 2,455 bytes.
 `SOURCE_MAP.md` gives every input identity, allowed excerpt, actual access,
 comparison location, image identity, and reconstruction procedure.
 

@@ -25,11 +25,9 @@ Scandinavica **99** (2006), 136–146,
 The inspected source is the eleven-page journal PDF, with printed pagination
 136–146 and receipt date July 20, 2005. It is a published edition, not an
 identified arXiv version.
-The inspected version is retained unchanged as [source.pdf](source.pdf).
-
-Source pin (SHA-256):
-`67e47ec0b0a0283bc202b9ef213194337e85408b63ea2cedee23fa4fa1cf5d8c`
-(103,976 bytes).
+The inspected version is retained unchanged. Held as
+[source.pdf](source.pdf): 103,976 bytes, SHA-256
+`67e47ec0b0a0283bc202b9ef213194337e85408b63ea2cedee23fa4fa1cf5d8c`.
 
 **Read status: claims checked for Theorem 1, p. 136**, together with the
 positive-real-frequency and fractional-part conventions on that page. The

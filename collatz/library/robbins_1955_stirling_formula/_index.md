@@ -20,8 +20,9 @@ updated: 2026-09-15T07:50:16Z
 Herbert Robbins, *A Remark on Stirling's Formula*, **The American
 Mathematical Monthly** 62(1), 26–29 (1955),
 [DOI 10.2307/2308012](https://doi.org/10.2307/2308012).
-The [USC-hosted journal scan](https://dornsife.usc.edu/sergey-lototsky/wp-content/uploads/sites/211/2024/02/Stirling-Robbins.pdf)
-is held as `stirling_robbins.pdf`, SHA-256
+The inspected copy is the
+[USC-hosted journal scan](https://dornsife.usc.edu/sergey-lototsky/wp-content/uploads/sites/211/2024/02/Stirling-Robbins.pdf).
+Held as [stirling_robbins.pdf](stirling_robbins.pdf): 347,321 bytes, SHA-256
 `b4bb1e9209a800c5fc71318a3f27bd1bda000f43348e29e5446a524a85656a5a`.
 Its five PDF pages include a cover sheet.
 

@@ -15,36 +15,40 @@ updated: 2026-09-09T05:26:58Z
 
 # theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/report
 
-Retained lot 1 of the four-lot pooled fresh-context verification report
-of the verify vehicle `main.collatz.g2p.verify_g2p_pool3` — the report
-the card's Tier 1 paragraph cites, charged to refute L571 frozen at the
-pin below. The lot's own sections — restatement, checklist, weakest
-steps, strongest attack, dependency check, verdict — are reproduced
-below verbatim apart from one rejoined line wrap, recorded under Source.
+Retained lot 1 of the four-lot pooled fresh-context verification report of
+the independent verification node, recorded at commit 50226448 — the report
+the card's Tier 1 paragraph cites, charged to refute L571 frozen at the pin
+below. The lot's own sections — restatement, checklist, weakest steps,
+strongest attack, dependency check, verdict — are reproduced below verbatim
+apart from two disclosed substitutions, recorded under Source.
 
-**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (subject line
-"main.collatz.g2p.verify_g2p_pool3: iteration 46.4 (lot 4 verification filed
-with baseline and two independent legs; all four lots complete)", 2026-07-30),
-file `REPORT.md` at the root of the `main.collatz.g2p.verify_g2p_pool3` node
-estate under the runtime root `.fractal/`, where it was a tracked runtime
-record. Commit `c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed
-those records from the tree and ignored the path, and the report never had a
-home in the corpus proper (theory, research, library), which is why it is
-filed here. The original is 1291 lines, SHA-256
-`d92ff49d51e31ab0b8a6d55fe1ec37f6182e3f25671105fbd40be97388d69cb6`. Its exact
-bytes are preserved as the archive
+**Source.** Commit `50226448d37e831c855005480698a6a1ca3bf7a4` (2026-07-30), the
+tracked runtime record `REPORT.md` of the independent verification node, blob
+`3f241806047c4acf76091f2ed453be671f1282ee`. Commit
+`c38df5acb4c6030d2f47bd8c6b657f8bbabbbcb2` (2026-09-04) removed the runtime
+records from the tree, and the report never had a home in the corpus proper
+(theory, research, library), which is why it is filed here. The original is
+1291 lines and is read from the repository history with
+`git cat-file -p 3f241806047c4acf76091f2ed453be671f1282ee`. Its exact bytes
+are preserved as the archive
 `evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md.gz` beside the
 readable copy `evidence/verify/assets/verify_g2p_pool3_REPORT_50226448.md`,
-which differs from it by one disclosed bracket substitution; both sit under
+which differs from it by one disclosed placeholder substitution; both sit under
 [[theory/wall/wallb/d4_d5/L571_affine_collapse_repair/evidence/verify/_index|L571's
 verification home, the first lot's claim, whose index records the provenance
 and that substitution]]. The substitution touches only the shared
 Independence and Harness index sections. The lot sections below
 reproduce lines 311–500 of the original and of the readable copy byte for
-byte except at one point: the line break inside the hyphenated word at the
+byte except at two points. The line break inside the hyphenated word at the
 end of original line 337 (`upper-natural-` / `density-zero`) is removed,
 rejoining lines 337 and 338, because the wiki linter rejects a hyphenated
-word split across lines; no other character differs.
+word split across lines. In the dependency check's `git show` command
+(original line 474) the author branch name is replaced by the commit the
+branch stood at when the lot was filed,
+`409cdd536f2e4fb1105a7bfa19ef411c499330e0`, which the report's Independence
+section records as the parent's most recent advance, so that the command
+replays from the repository history; it prints the same row. No other
+character differs.
 
 **Shared sections.** The report's subject block (pinned commit, verification
 order, per-lot frozen read sets), its `## Independence` section (lines
@@ -75,24 +79,24 @@ block:
 **Historical paths.** Paths inside the report are kept verbatim and refer to
 the tree at the pinned commit, not to the present layout: `math/<area>/…` is
 now `collatz/theory/<area>/…` for claim rows and `collatz/research/…` for
-leads; `harness/…` and `tmp/execute/…` name files of the node estate at
-commit 50226448; `main.collatz.g2p:math/lemmas.md` is the parent branch's
-ledger as read at filing time. No path has been repointed, so the audited
-subject is unchanged.
+leads; `harness/…` and `tmp/execute/…` name files of the verification node's
+own runtime directory at commit 50226448, written `<verify-node>/` in the
+readable copy; the dependency check's ledger read is the author branch's
+`math/lemmas.md` as it stood at filing time, commit 409cdd53 (see Source). No
+path has been repointed, so the audited subject is unchanged.
 
 **Attribution, as the report records it.** The report identifies the
-reviewer only as the verification vehicle and branch
-`main.collatz.g2p.verify_g2p_pool3`; its prose is first person and names no
-person, model, or seat beyond that node name. It names no grader and contains
-no grading section. The card's sentence that the commissioning node's review
-seat graded this record and adjudicated the move is the card's own record,
-not the report's. Nothing is added here.
+reviewer only as the independent verification node, by its branch name; its
+prose is first person and names no person, model, or seat beyond that name.
+It names no grader and contains no grading section. The card's sentence that
+the commissioning node's review seat graded this record and adjudicated the
+move is the card's own record, not the report's. Nothing is added here.
 
 **Verdict of this lot.** **refutation-failed** — the whole pinned
 statement, limited to its witnessed inventory and explicit fences, as the
 verdict section below states.
 
-## Lot 1 (L571) sections, verbatim (lines 311–500 of the original; one line wrap rejoined)
+## Lot 1 (L571) sections, verbatim (lines 311–500 of the original; one line wrap rejoined, one branch name resolved)
 
 ## Lot 1 (L571) — restatement
 
@@ -256,7 +260,7 @@ derivations cover the remaining quantified cases.
 At filing time the sanctioned live read was:
 
 ```sh
-git show main.collatz.g2p:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
+git show 409cdd536f2e4fb1105a7bfa19ef411c499330e0:math/lemmas.md | awk -F'|' '$2 ~ /^ L167 $/ {for (i=2;i<=7;i++) {gsub(/^ +| +$/, "", $i)}; printf "id=%s area=%s status=%s tier=%s lean=%s\n", $2,$4,$5,$6,$7}'
 ```
 
 It printed exactly:

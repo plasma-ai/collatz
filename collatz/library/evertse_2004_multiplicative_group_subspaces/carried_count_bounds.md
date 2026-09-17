@@ -84,7 +84,7 @@ Győry–Stewart–Tijdeman–Evertse lower bound as the novelty fence that rule
 any bound independent of Γ outside finitely many coefficient classes for
 n ≥ 3 (distinct from the Erdős–Stewart–Tijdeman rank lower bound it takes
 from the Annals introduction), and names Rémond's bound without importing it,
-its primary being unpinned.
+its primary not being held.
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|The
 smooth-support lead]] cites the seam in its scope fence.
 

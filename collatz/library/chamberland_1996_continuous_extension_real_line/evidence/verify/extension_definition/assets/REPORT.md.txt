@@ -20,10 +20,6 @@ whole-statement tier audit, an analytic proof audit, or report grading.
 
 Frozen commit: `61bd1d485388ad7a5cb422a0eb8962c8389674a8`.
 Tree: `b6f737e3319c7c9c29d448d6d8c62fdc26137b65`.
-`INPUT_MANIFEST.json` SHA-256:
-`98e39a83961769810a63b21dbc9c541ef3559209bd971314a63a4905252f53bd`.
-`OPERATING_INPUTS.json` SHA-256:
-`9c041f9ba2abcd44450ffdc507ad7fa23d975c93c2bc32f6a0498991803aaf6f`.
 Exact manifests and permitted frozen input bytes accompany this report.
 
 The two complete source subjects are
@@ -38,8 +34,7 @@ byte sequences; no neighboring continuation was read.
 
 The sole primary is
 `collatz/library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf`:
-162368 bytes, SHA-256
-`68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.
+162368 bytes.
 Only its one-based file pages 1–2 were rendered, displayed, and read. The
 reviewer's images independently establish printed labels 1 and 2; below,
 **P1** and **P2** mean those file/printed pages. They establish no correspondence
@@ -117,8 +112,8 @@ permitted read set; this was not an isolation breach.
 
 **Rendered/mechanical.** I rendered exactly P1 and P2 with Poppler
 `pdftoppm 26.07.0`, one page per command, `-singlefile -r 180 -png`, using the
-verified frozen PDF. The 1530 × 1980 PNGs are preserved under `images/` with
-hashes in `SOURCE_MAP.md`. No PDF text extraction or OCR ran and no other PDF
+verified frozen PDF. The 1530 × 1980 PNGs are preserved under `images/` and
+listed in `SOURCE_MAP.md`. No PDF text extraction or OCR ran and no other PDF
 page was rendered. P1 rendering emitted a nonfatal Type 3 glyph bounding-box
 warning; the required title, map, formulas, domain symbols, and page labels were
 visually readable. The verdict relies on their inspection, not the renderer's

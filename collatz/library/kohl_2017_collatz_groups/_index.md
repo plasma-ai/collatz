@@ -62,10 +62,11 @@ Journal of Group Theory **20** (2017), no. 5, 1025–1030, DOI
 adds MR3692062 and Zbl 1400.20022). The inspected copy is the author's
 preprint, linked from that list as the article's download and cited by
 the corpus at this address
-(`https://stefan-kohl.github.io/articles/collatzgroups.pdf`), held here
-as `kohl_2017_collatz_groups.pdf`: 181,728 bytes, SHA-256
-`a47156b13e0b5767e3fbfe236f37fa5a08d548dfb63f52bb34e8791dd2edaff1`, 5
-pages, pdfTeX dated 24 March 2017, same title, no journal header, a 2010
+(`https://stefan-kohl.github.io/articles/collatzgroups.pdf`). Held as
+[kohl_2017_collatz_groups.pdf](kohl_2017_collatz_groups.pdf): 181,728
+bytes, SHA-256
+`a47156b13e0b5767e3fbfe236f37fa5a08d548dfb63f52bb34e8791dd2edaff1`. It has
+5 pages, pdfTeX dated 24 March 2017, same title, no journal header, a 2010
 Mathematics Subject Classification footnote (20B22, 11B99). The journal
 version (6 printed pages) was not inspected; its statement numbering and
 pagination are not verified against the preprint, whose page numbers are

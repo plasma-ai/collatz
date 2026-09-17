@@ -33,7 +33,6 @@ chosen output destination, so a verifier can rerun into a separate directory.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import itertools
 import json
 import subprocess
@@ -419,7 +418,6 @@ def run_mutations(limit: int, output: Path) -> dict[str, Any]:
         results[name] = {
             "exit_code": proc.returncode,
             "log": str(Path(f"{output.stem}.mutations") / f"{name}.log"),
-            "stderr_sha256": hashlib.sha256(proc.stderr.encode()).hexdigest(),
         }
     return results
 

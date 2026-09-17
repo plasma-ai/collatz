@@ -68,7 +68,7 @@ strengths (h = ones among the first ℓ parity letters):
    trajectory of `ζ ∈ Q_odd` is divergent then `liminf h/ℓ` EQUALS
    `ln2/ln3` — the limit symbol in the source's display (14) is
    underlined (`\underline{\lim}`, a liminf, in both the arXiv API
-   abstract and page 6 of the pinned PDF), and the proof's trichotomy
+   abstract and page 6 of the held PDF), and the proof's trichotomy
    (`>`, `<`, "the only remaining possibility") is valid only for a
    quantity that always exists. The proof (§6, via Lemmas 18–26) runs
    through the conjugacy map `Φ` evaluated over Sturmian words in R —
@@ -144,14 +144,12 @@ never assumed from a manuscript.
 ## Grave: verdict, brick, reopening conditions
 
 **Verdict: GRAVE. Brick: a theorem-level defect in the source's proof —
-not a refutation of its statement.** The pin: arXiv 2101.12747v1, PDF
-SHA-256
-`e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a`
-(the same file is held on
+not a refutation of its statement.** The source: arXiv 2101.12747v1, the
+PDF held on
 [[library/lopez_stoll_2021_divergent_rational_orbits/_index|the López–Stoll card]],
-whose reading records that the two quotations below match the print).
+whose reading records that the two quotations below match the print.
 
-In the proof of Theorem 1 (page 29 of the pinned PDF) the manuscript
+In the proof of Theorem 1 (page 29 of that PDF) the manuscript
 argues: "…which implies `Φ_ℝ(v) ∉ Q_odd`. From (15) and (16) it follows
 that the 2-adic `Φ(v)` is aperiodic." Its justification, given under
 (15), is: "If `Φ_ℝ(v)` is an irrational number, then the inverse limit
@@ -232,7 +230,7 @@ family, or that every Archimedean property is information-free.
 
 **Lemma-24 statement adjudication (tier-0 candidate): not rescued, and
 refuted under both printed conventions.**  A whole-manuscript scope read of
-the pinned bytes (front matter, both introduction parts, the §2 model, the
+the held PDF (front matter, both introduction parts, the §2 model, the
 §4–§6 leads and lemma chain, the §7 definition, the appendix) finds no
 standing hypothesis, convention, or definition restricting Lemma 24's word
 `v` beyond aperiodicity and existence of `Phi_R(v)`: `U` is all non-empty

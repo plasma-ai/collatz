@@ -8,7 +8,6 @@ No command-line option changes the production premises.
 from __future__ import annotations
 
 import gzip
-import hashlib
 import importlib.util
 import io
 import json
@@ -39,16 +38,6 @@ KINDS = ('dip', 'budget', 'pinch', 'residual')
 CAP = 3000
 COUNTS = {50: 332, 54: 581384}
 PINCH_COUNTS = {50: 562949953420980, 54: 9007199254159608}
-PUBLIC_HASHES = {
-    50: {
-        'json': 'cd88655f05ba73cd7117e3976c8d41a7b9c621857b190f964a9dad74ae2fba9f',
-        'tsv.gz': '3583b339cc91abb7037578c5707259a93245e17b7679067b7112d23534680675',
-    },
-    54: {
-        'json': '8d51ed6a2db9b14c60ec05c4ceee9a07595b00e8dfb96e2407c2b2f3656e63d2',
-        'tsv.gz': '6ed3dd8c13ccdc990b5b32e3a8947d34e8a0f9db3b10d78f150ce228ad69e3f6',
-    },
-}
 
 
 class Rejection(Exception):
@@ -192,17 +181,9 @@ def check_format(manifest):
     for key in ('lower_exclusive', 'upper_inclusive', 'odd_integers'):
         decimal(section[key], f'slice.{key}')
     section = manifest['constants']
-    keys(section, ('K', 'A', 'F', 'T220', 'L400', 'derivation_sha256'), 'constants')
+    keys(section, ('K', 'A', 'F', 'T220', 'L400'), 'constants')
     for key in ('K', 'A', 'F', 'T220', 'L400'):
         decimal(section[key], f'constants.{key}')
-    digest = section['derivation_sha256']
-    require(
-        type(digest) is str and SHA256.fullmatch(digest) is not None,
-        1,
-        'constants.derivation_sha256',
-        'expected lowercase SHA256',
-        2,
-    )
     seen = {}
     orbit_keys = ('a', 'm', 'word', 'lower_exclusive', 'upper_inclusive', 'occupancy')
     for kind in ORBIT_KINDS:
@@ -317,16 +298,12 @@ class Constants:
     edges: tuple[int, ...]  # b_r is edges[r-1], including b_201.
     wire: dict
     parameters: dict | None = None
-    dependency_sha256: dict | None = None
 
 
 def derive_constants() -> Constants:
     """Execute the sole shared dependency anew; read no generated output."""
     path = SCANNER / 'util/certified.py'
     try:
-        source_hash = hashlib.sha256(path.read_bytes()).hexdigest()
-        kernel_path = SCANNER.parent / 'util/corner_kernel.py'
-        kernel_hash = hashlib.sha256(kernel_path.read_bytes()).hexdigest()
         spec = importlib.util.spec_from_file_location('_symbolic_certified', path)
         require(
             spec is not None and spec.loader is not None,
@@ -345,7 +322,6 @@ def derive_constants() -> Constants:
         'F': values['floor_T_prime'],
         'T220': values['T_lo_2e220'],
         'L400': values['T_lo_2e400'],
-        'derivation_sha256': source_hash,
     }
     edges = tuple(map(int, values['edges'])) + (int(wire['F']),)
     return Constants(
@@ -353,7 +329,6 @@ def derive_constants() -> Constants:
         edges,
         wire,
         values,
-        {'certified.py': source_hash, 'corner_kernel.py': kernel_hash},
     )
 
 
@@ -368,12 +343,6 @@ def check_constants(manifest, constants):
     h = manifest['slice']['h']
     if manifest['format'] == FORMAT_V2:
         require(h == 55, 2, 'slice.h', 'wire v2 requires h=55')
-        require(
-            constants.dependency_sha256 == input_v2.NUMERICAL_HASHES,
-            2,
-            'constants.derivation',
-            'h55 numerical dependency SHA256 differs',
-        )
     else:
         require(h in COUNTS, 2, 'slice.h', 'only 50 and 54 are supported')
     upper = constants.F + (1 << h)
@@ -924,7 +893,7 @@ def check_pinch(manifest, constants):
 
 
 def retained_records(h: int, constants: Constants):
-    """Read the exact public witness bytes, then parse the complete stream."""
+    """Read the retained public witness files, then parse the complete stream."""
     blobs = {}
     for suffix in ('json', 'tsv.gz'):
         path = SCANNER / f'assets/case_2e{h}.{suffix}'
@@ -933,13 +902,7 @@ def retained_records(h: int, constants: Constants):
             blobs[suffix] = path.read_bytes()
         except OSError as exc:
             raise Rejection(9, label, f'cannot read public premise: {exc}', 2) from exc
-        require(
-            hashlib.sha256(blobs[suffix]).hexdigest() == PUBLIC_HASHES[h][suffix],
-            9,
-            label,
-            'public witness SHA256 differs',
-        )
-    # Hash pinning identifies the exact retained JSON; do not import its
+    # The retained JSON is read by its repository path; do not import its
     # scanner/checker or treat its cached success fields as a replay.
     metadata = json.loads(blobs['json'])
     require(

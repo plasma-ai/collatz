@@ -30,7 +30,9 @@ The held copy identifies Neea Palojärvi and Louna Seppälä as its authors
 and prints **arXiv:2107.00971v2 [math.NT], 18 May 2022** on its first page.
 Its public version reference is [arXiv:2107.00971v2](https://arxiv.org/abs/2107.00971v2).
 The PDF has 30 file pages; the inspected printed page numbers agree with
-the one-based file pages. The unchanged holding is 344457 bytes, with SHA-256
+the one-based file pages. Held as
+[palojarvi_seppala_2022_padic_linear_form.pdf](palojarvi_seppala_2022_padic_linear_form.pdf):
+344,457 bytes, SHA-256
 `af85e0636d4e569a75808276d9b068c0e252a3d3796203cc68d5309cdd0a50e2`.
 No other edition or erratum has been inspected.
 

@@ -1,7 +1,7 @@
 ---
 name: library/alessandri_berthe_1998_three_distance_theorems/evidence
 desc: |
-  Preserved source-facing examination records and their exact custody inputs.
+  Preserved source-facing examination records and their exact examined inputs.
 tags: []
 sources: []
 created: 2026-09-11T11:41:51Z

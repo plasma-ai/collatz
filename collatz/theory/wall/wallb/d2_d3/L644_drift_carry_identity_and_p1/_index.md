@@ -125,7 +125,7 @@ depends_on:
   - L645
   - L646
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1
@@ -151,8 +151,6 @@ the family (report-only). Standard library only; exit 0 = green.
 census, in-window zeros). Verbatim C source in the fenced block
 below — a wiki page-name rule bars raw .c files, so the source
 ships fenced; extract to scan_ext.c and compile with cc -O3.
-sha256 of the extracted file must equal
-d2cdc7d8d4078bb06fb33cff88fc579c0a9ab08231a9f3d0c705e63e69c7cf3d.
 
 ***
 

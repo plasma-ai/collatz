@@ -1,0 +1,106 @@
+# Source map
+
+Frozen source identity, actual exposure, and assessed support are separate. The focused verdict is in `REPORT.md`; nothing in an exposure row confers acceptance on incidental text.
+
+## Bound identities
+
+Commit `c96542d63dfb3cbf34639cbdc60a78319f115da7`; tree `f30a8ca9a37153047e19173ff55b88fa53f1c39e`.
+
+`INPUT_MANIFEST.json`: 27800 bytes.
+`OPERATING_INPUTS.json`: 2521 bytes.
+The originals were read at the commissioned input directory; these delivered copies are byte-identical. All source reads used the reviewer’s own frozen archive extraction.
+
+## Subject and primary Git identities
+
+Every listed full identity was checked at the subject pin. Restricted full files were hashed opaquely, not semantically read outside the permitted slices.
+
+| Repository path | Bytes | Git blob SHA-1 | Mode | Actual content exposure |
+| --- | ---: | --- | --- | --- |
+| `collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md` | 4976 | `d737072c4d42dbe40e20ff09447d989324caa014` | `100644` | Entire markdown read; only commissioned source-facing clauses assessed |
+| `collatz/library/applegate_lagarias_1995_density_bounds_2/table_4_1.md` | 9451 | `afc3553828d2402563de96693e75450d579abb4e` | `100644` | Entire markdown read; only commissioned source-facing clauses assessed |
+| `collatz/library/applegate_lagarias_1995_density_bounds_2/applegate_lagarias_1995_density_bounds_2.pdf` | 1050578 | `296680ee5322743a29c9caa10f3510e58ca8851f` | `100644` | Whole bytes hashed/copied; only PDF 1,2,3,4,6,10 rendered/displayed/read |
+| `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` | 15701 | `13d9021f335b8ea511a268ca9fd757a2e43786ab` | `100644` | Only the eleven exact partition slices read; no whole-file content display |
+
+## Operating Git identities
+
+The frozen operating pages (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md, the harness-provided root AGENTS.md and the holding-policy body of collatz/library/_index.md) were checked at the subject pin and read as operating context only. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+
+## Exact named slices
+
+Offsets are zero-based, half-open and authoritative. Line numbers only cover the slice; partial-line boundaries were never rounded. Each full-line slice was additionally compared with `splitlines(keepends=True)` selection. All thirteen slices passed separate size/hash/LF/locator checks. The eleven consumer parts form a disjoint partition of `[7239,8161)`.
+
+Consumer parent: `collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md`.
+Holding parent: `collatz/library/_index.md`.
+Exact delivered slice bytes are at `inputs/slices/LABEL.bin`. Full excluded consumer/holding bytes are not retained.
+
+| Label | Parent | Byte offsets | Bytes | Covering lines | Full-line | Actual read and assessment |
+| --- | --- | --- | ---: | --- | --- | --- |
+| `consumer_read_envelope` | Consumer | `[7239,8161)` | 922 | 133–145 | true | Hash-checked/retained; not separately displayed or assessed wholesale; exact partition read |
+| `consumer_context_1` | Consumer | `[7239,7418)` | 179 | 133–134 | true | Entire slice read as context only; no numerical, provenance, mathematical, application or tier verdict |
+| `consumer_numerical_quote_gamma_2` | Consumer | `[7418,7437)` | 19 | 135–135 | false | Entire slice read; literal local-quotation mismatch comparison only |
+| `consumer_context_2` | Consumer | `[7437,7481)` | 44 | 135–135 | false | Entire slice read as context only; no numerical, provenance, mathematical, application or tier verdict |
+| `consumer_numerical_quote_gamma_5` | Consumer | `[7481,7500)` | 19 | 136–136 | false | Entire slice read; literal local-quotation mismatch comparison only |
+| `consumer_context_3` | Consumer | `[7500,7523)` | 23 | 136–136 | false | Entire slice read as context only; no numerical, provenance, mathematical, application or tier verdict |
+| `consumer_numerical_quote_gamma_7` | Consumer | `[7523,7542)` | 19 | 136–136 | false | Entire slice read; literal local-quotation mismatch comparison only |
+| `consumer_context_4` | Consumer | `[7542,7565)` | 23 | 136–137 | false | Entire slice read as context only; no numerical, provenance, mathematical, application or tier verdict |
+| `consumer_numerical_quote_gamma_9` | Consumer | `[7565,7584)` | 19 | 137–137 | false | Entire slice read; literal local-quotation mismatch comparison only |
+| `consumer_context_5` | Consumer | `[7584,7629)` | 45 | 137–138 | false | Entire slice read as context only; no numerical, provenance, mathematical, application or tier verdict |
+| `consumer_inserted_attribution` | Consumer | `[7629,7994)` | 365 | 138–143 | false | Entire slice read; primary mismatch/approximation clauses assessed; author status wording compared as a report; later-source provenance and k10/11 transition unassessed |
+| `consumer_context_6` | Consumer | `[7994,8161)` | 167 | 144–145 | true | Entire slice read as context only; no numerical, provenance, mathematical, application or tier verdict |
+| `holding_policy_body` | Holding | `[69699,72301)` | 2602 | 971–1014 | true | Entire slice read as operating policy only |
+
+The inserted note begins immediately after the line-138 semicolon. The gamma_11 assignment before it is context. The final sentence at line 145 remains incomplete; no continuation or linked later table was read. The report does not compare gamma_3/4/6/8 context values or extraction line 168 numerically.
+
+## Assessed portions within the inserted note
+
+These are coverage locators within the unchanged manifest-bound inserted-note slice, not replacements for its identity. Later-table attribution remains reported attribution, not independently verified provenance.
+
+| Portion | Whole-file byte offsets | Review role |
+| --- | --- | --- |
+| Opening attribution | `[7629,7700)` | Read as inherited consumer attribution; later-table provenance unassessed |
+| Primary-link/mismatch/approximation clauses | `[7700,7872)` | Compared with primary table and its printed approximation paragraph |
+| Extraction-status wording | `[7872,7963)` | Compared with authored status text only; no independent author-history finding |
+| Later k10/11 transition | `[7963,7994)` | Context only; no value/provenance assessment |
+
+## Deployed operating identities
+
+The ten deployed operating files (node charter, configuration, template record, three steps and four skills) are relative to the commissioned node directory. All were regular files whose identities matched the accepted manifest before full display/read. They were read during PREPARE in this same reviewer context and identity-rechecked at WORK and final package review. No excluded agent directory/configuration/credential content was read. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
+
+## Primary rendering and display
+
+Only these six pages were independently rendered, each with `pdftoppm -f PAGE -l PAGE -singlefile -png -r 170 PDF PREFIX` (Poppler 26.07.0). Each full image was displayed with original detail. Display order was PDF 10,1,2,3,4,6. No crop, OCR or text extraction was used. Every entire selected page was read as context; the narrower support column controls assessment.
+
+| PDF page | Printed label observed | Image path | Bytes | Rendered/displayed | Assessed support |
+| ---: | ---: | --- | ---: | --- | --- |
+| 1 | 427 | `images/pdf_page_01.png` | 294996 | Yes; entire page | Literal identity/header, abstract, map/counting/target/(1.1)-(1.3) |
+| 2 | 428 | `images/pdf_page_02.png` | 311434 | Yes; entire page | Theorem 1.1/(1.4) and following proof pointer as attribution only |
+| 3 | 429 | `images/pdf_page_03.png` | 337829 | Yes; entire page | Explicit k, alpha, residue-class and I_k conventions, including (2.7) |
+| 4 | 430 | `images/pdf_page_04.png` | 277048 | Yes; entire page | Parameter convention before (2.9), explicit coefficient/index/domain notation including (2.9c) |
+| 6 | 432 | `images/pdf_page_06.png` | 266043 | Yes; entire page | (2.11) label/addend/scope as limitation; (3.1) literal notation only |
+| 10 | 436 | `images/pdf_page_10.png` | 277127 | Yes; entire page | Table 4.1 caption/headings/16 strings/rows; printed program; approximation and unproved-role attribution |
+
+## Actual primary items read, including unassessed context
+
+- **PDF 1:** Entire page: journal header, title, authors, dedication, abstract; introduction including (1.1)-(1.3), map/count/target conventions; preceding-result and linear-program narrative; receipt dates, classification, copyright/footer, printed page label. Only commissioned identity, abstract, and (1.1)-(1.3) clauses assessed; all other narrative is context.
+- **PDF 2:** Entire page: Theorem 1.1/(1.4) and following proof-description/pointer; comparison of methods and (1.5); section 2 introduction; (2.1)-(2.4), explanation and footnote 1. Only Theorem 1.1 and proof-attribution paragraph assessed; all remaining definitions, implications, proof-like text and footnote are context, not dependency closure.
+- **PDF 3:** Entire page: (2.5); Proposition 2.1 and (2.6a-c); its proof with inverse-map displays; (2.7), definition of I_k, retarded/advanced/truncation/splitting discussion and (2.8); footnote 2. Only explicit k/alpha/residue-level/I_k conventions assessed. Proof, stronger footnote bound and other clauses read as context only.
+- **PDF 4:** Entire page: opening finite-index/strictly-retarded description and splitting/truncation example; L_mu introduction and fixed lambda>1 sentence; (2.9a-d); encoding description; Theorem 2.1/(2.10) and proof-start through incomplete last sentence. Only explicit parameter and coefficient-index/domain conventions in the introduction/(2.9) assessed. Auxiliary theorem, example and proof-start are context only, with no proof or algebra comparison.
+- **PDF 6:** Entire page: continuation of bisection description and (2.11); upper-bound and method discussion; section 3 opening; complete Table 3.1 and all its displayed strings; (3.1); Table 3.2 and all displayed coefficients; following theoretical-bound sentence and (3.2). Only literal (2.11) scope/limitation and (3.1) notation assessed. Numerical tables, coefficients, proof-like discussion and other formulas are read context only, not calculated or checked.
+- **PDF 10:** Entire page: Table 4.1 caption, headings and rows; no-truncation program and its introduction; approximation and unproved-upper-role paragraphs; Conjecture 4.1; following increasing-in-k assertion, displayed coefficient construction and incomplete closing sentence. Only table, printed program, explicit conventions and source-attribution/limitation paragraphs assessed. Conjecture and following argument fragment are context only; no algebra, proof, optimization, or implication checked.
+
+All incidental primary statements above, including proof text, auxiliary definitions/theorem, other numerical tables, LP coefficients and conjectural/argument fragments, are read context only. They supply no independent proof, certificate, numerical or other-result verdict. No missing continuation was followed. Excluded PDF pages 5,7,8,9,11,12 and every other page were not rendered, displayed, text-extracted, searched or read.
+
+## Other actual exposure and coverage boundaries
+
+- Both full source pages were displayed with line numbers: digest 1–91 and extraction 1–204. All frontmatter, links, application hooks, reading-status and incident paragraphs were read. Assessment is limited to the report matrix; author-history assertions, hooks and later-table provenance remain unverified.
+- All eleven consumer partition slices were individually displayed under their exact labels; the aggregate was not independently displayed. Opening/later attribution and numerical context obtained no verdict by being visible.
+- Full operating reads: the two manifests; the five required frozen Git operating pages; exact holding_policy_body, including its links as text; the harness root AGENTS instructions; and all ten named deployed operating files. No general reading link was followed. A truncated combined operating display during PREPARE was completed by redisplaying the affected text.
+- Command help/output read: the five named native subscription/resource/finish/stop help pages, own subscription/resource results, HEAD/object/hash/STOP/UTC checks, renderer executable locations and version. An initial two-file nl invocation returned usage without displaying a subject; separate permitted single-file displays then succeeded. No activity, inbox, broad process list or external research was requested.
+- Own continuation and generated return/identity/read/render records were read/updated. These are reviewer-authored records, not additional author or primary inputs. Scratch stores exact operational outputs; the mathematical report carries their relevant limits.
+- The AMS identifier, twelve-page count, author exposure/nonuse/eligibility, source-version history, later K–L provenance and consumer applications are not independently established. Only observed first-page bibliographic text and selected page labels are accepted as primary identity/locator support.
+
+## Reconstruction and final scope
+
+`REPRODUCE.md` gives an ordinary-clone extraction and bounded page-rendering route. `extract_inputs.py` ran successfully and reproduced all eleven full Git identities, thirteen slices and every retained byte. `inputs/EXTRACTION_IDENTITY.json` and `INPUT_MANIFEST.json` preserve the exact reconstruction identities. `PRIMARY_TABLE_STRINGS.json` preserves the reviewer’s manual page-image transcription; it is not an optimization or numerical certificate.
+
+The report compares all sixteen table strings, program notation/conventions, separate theorem/abstract/counting clauses, four local quotation mismatches, and commissioned attribution/limitation wording. Numerical calculations, proofs, auxiliary dependency closure, application transport, mathematical evidence/Lean execution and tier/standing readings are excluded. The exact-caption location qualification is in REPORT.md. No later correction is part of this frozen assessment.

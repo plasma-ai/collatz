@@ -1,6 +1,6 @@
 ---
 name: library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/assets
-desc: Original review records, exact custody maps and clearly labeled filing inputs.
+desc: The original review report and source map as the reviewer wrote them.
 tags: []
 sources: []
 created: 2026-09-11T05:57:51Z
@@ -9,7 +9,9 @@ updated: 2026-09-11T05:57:51Z
 
 # library/wang_xu_2006_padic_transcendence_measures_mahler/evidence/verify/page_464_theorem/assets
 
-The archive retains original filenames and bytes. The separate report copy is gzip-compressed unchanged text; its decoded bytes
-and the unchanged source-map copy are identified in RETENTION.json. That map
-also gives the complete original archive member identities;
-any filing-time supplement is separate from the original reviewer delivery.
+The [report](REPORT.md.txt) and [source map](SOURCE_MAP.md.txt) are the
+reviewer's documents; every comparison, excerpt range, read-scope statement and
+finding is theirs. The reviewed subject is read from commit
+`dc4da98f50618f1db8372ddbd4421f532af498c5`, which is in this repository's
+history; the primary is the held PDF on the
+[source card](../../../../_index.md).

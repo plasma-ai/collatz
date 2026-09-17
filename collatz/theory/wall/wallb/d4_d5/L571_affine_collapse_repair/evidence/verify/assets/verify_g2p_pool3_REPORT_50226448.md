@@ -56,7 +56,7 @@ interfaces and dependencies.
 1. **Committed base/no merge.** At the pre-filing snapshot,
    `git status --short --branch` printed only node-local report/memory files
    and node-local untracked plan/harness paths, all below
-   `.fractal/<main.collatz.g2p.verify_g2p_pool3>/`; there was no project diff
+   `<verify-node>/`; there was no project diff
    outside the verifier seed. `git rev-parse -q --verify
    MERGE_HEAD` printed no object and the explicit wrapper printed
    `MERGE_HEAD=NONE`.
@@ -77,13 +77,13 @@ interfaces and dependencies.
    `git archive bfee10d38d829b5326df0e757213070aea9bde8d
    math/wall/wallb/d4_d5/L571_affine_collapse_repair
    math/g0_cycles/L167_marf_no_decrease_certificate | tar -xf - -C
-   .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/execute/frozen`.
+   <verify-node>/tmp/execute/frozen`.
    It printed 15 files. For each extracted file, `git hash-object` agreed with
    `git rev-parse PIN:path`; all 15 comparison lines printed `MATCH`.
    Lot 2 was independently extracted with
    `git archive bfee10d38d829b5326df0e757213070aea9bde8d
    math/g2_divergence/z/L584_canonical_word_values_form_all_scale | tar -xf -
-   -C .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/execute/frozen`.
+   -C <verify-node>/tmp/execute/frozen`.
    Its nine target-file SHA-256 values are preserved in
    `tmp/execute/l584_sha256.txt`; the card's frozen Git blob is
    `2bfa9911735c9590103019a367bfb8341481c186`. The cited interfaces were
@@ -127,7 +127,7 @@ identified separately and do not count as disjoint reproductions.
 1. `harness/lot1_l571/predicate_census.py`
 
    ```sh
-   python3 .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot1_l571/predicate_census.py --root . --max-k 6 --max-period-bits 20 --max-scaling-s 6 --max-scaling-k 4
+   python3 <verify-node>/harness/lot1_l571/predicate_census.py --root . --max-k 6 --max-period-bits 20 --max-scaling-s 6 --max-scaling-k 4
    ```
 
    Direct ascending census of the defining valuation predicates over complete
@@ -136,7 +136,7 @@ identified separately and do not count as disjoint reproductions.
 2. `harness/lot1_l571/reverse_word_affine.py`
 
    ```sh
-   python3 .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot1_l571/reverse_word_affine.py --root . --max-s 14 --depth 24 --max-k 12
+   python3 <verify-node>/harness/lot1_l571/reverse_word_affine.py --root . --max-s 14 --depth 24 --max-k 12
    ```
 
    Word-first backward solution of branch equations, plus large signed affine
@@ -145,7 +145,7 @@ identified separately and do not count as disjoint reproductions.
 3. `harness/lot1_l571/farkas_survival.py`
 
    ```sh
-   python3 .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot1_l571/farkas_survival.py --root . --max-k 12 --max-odd-modulus 31
+   python3 <verify-node>/harness/lot1_l571/farkas_survival.py --root . --max-k 12 --max-odd-modulus 31
    ```
 
    Formal-in-\(L=\log_2 3\) certificate cancellation and positive CRT slice
@@ -163,7 +163,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 4. `harness/lot2_l584/rerun_author.sh`
 
    ```sh
-   PYTHON=.fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l584/bin/python sh .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot2_l584/rerun_author.sh .
+   PYTHON=<verify-node>/tmp/venv_l584/bin/python sh <verify-node>/harness/lot2_l584/rerun_author.sh .
    ```
 
    This is a baseline only: it re-extracts the committed target into a fresh
@@ -172,7 +172,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 5. `harness/lot2_l584/leg_a_plateau.py`
 
    ```sh
-   .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l584/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot2_l584/leg_a_plateau.py --root . --max-h 1054
+   <verify-node>/tmp/venv_l584/bin/python <verify-node>/harness/lot2_l584/leg_a_plateau.py --root . --max-h 1054
    ```
 
    This generates \(e(n)\) by independent big-integer binary searches and
@@ -182,7 +182,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 6. `harness/lot2_l584/leg_b_ladder_ineq.py`
 
    ```sh
-   .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l584/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot2_l584/leg_b_ladder_ineq.py --root . --max-h 301994 --ln2-terms 32
+   <verify-node>/tmp/venv_l584/bin/python <verify-node>/harness/lot2_l584/leg_b_ladder_ineq.py --root . --max-h 301994 --ln2-terms 32
    ```
 
    A Stern--Brocot walk discovers the ladder rather than accepting a typed
@@ -193,7 +193,7 @@ Lot 2 adds one frozen baseline and three independent legs:
 7. `harness/lot2_l584/leg_c_values.py`
 
    ```sh
-   .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l584/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot2_l584/leg_c_values.py --root . --max-factor-h 84 --scan-limit 30000 --carry-length 24 --max-reverse-h 1054
+   <verify-node>/tmp/venv_l584/bin/python <verify-node>/harness/lot2_l584/leg_c_values.py --root . --max-factor-h 84 --scan-limit 30000 --carry-length 24 --max-reverse-h 1054
    ```
 
    This enumerates the complete length-\(\Lambda\) Sturmian factor languages,
@@ -214,7 +214,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 8. `harness/lot3_l581/rerun_author.sh`
 
    ```sh
-   PYTHON=.fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l581/bin/python sh .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot3_l581/rerun_author.sh .
+   PYTHON=<verify-node>/tmp/venv_l581/bin/python sh <verify-node>/harness/lot3_l581/rerun_author.sh .
    ```
 
    Baseline only: it re-extracts the frozen target and runs `main.py` and
@@ -223,7 +223,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 9. `harness/lot3_l581/leg_a_word_cylinders.py`
 
    ```sh
-   .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l581/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot3_l581/leg_a_word_cylinders.py --root . --length 15 --max-words 32768 --max-width 2
+   <verify-node>/tmp/venv_l581/bin/python <verify-node>/harness/lot3_l581/leg_a_word_cylinders.py --root . --length 15 --max-words 32768 --max-width 2
    ```
 
    A global affine congruence solve modulo \(2^{15}\), enumerated in Gray-code
@@ -234,7 +234,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 10. `harness/lot3_l581/leg_b_interfaces.py`
 
     ```sh
-    .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l581/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot3_l581/leg_b_interfaces.py --root . --seeds 27,703,871,6171,77031 --max-steps 5000 --max-odd-points 80 --root-denominator 1000000000
+    <verify-node>/tmp/venv_l581/bin/python <verify-node>/harness/lot3_l581/leg_b_interfaces.py --root . --seeds 27,703,871,6171,77031 --max-steps 5000 --max-odd-points 80 --root-denominator 1000000000
     ```
 
     This computes odd-clock multipliers both by parity counts and by
@@ -245,7 +245,7 @@ Lot 3 adds one frozen baseline and three independent legs:
 11. `harness/lot3_l581/leg_c_mechanical.py`
 
     ```sh
-    .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_l581/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot3_l581/leg_c_mechanical.py --root . --horizon 16384 --identity-samples 256
+    <verify-node>/tmp/venv_l581/bin/python <verify-node>/harness/lot3_l581/leg_c_mechanical.py --root . --horizon 16384 --identity-samples 256
     ```
 
     An incremental exact \(2\)-versus-\(3\) power race replaces the author's
@@ -266,7 +266,7 @@ Lot 4 adds one frozen baseline and two independent legs:
 12. `harness/lot4_rung_transfer_break/baseline/rerun_author.sh`
 
     ```sh
-    bash .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot4_rung_transfer_break/baseline/rerun_author.sh . .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_lot4/bin/python
+    bash <verify-node>/harness/lot4_rung_transfer_break/baseline/rerun_author.sh . <verify-node>/tmp/venv_lot4/bin/python
     ```
 
     Baseline only. It re-extracts all five frozen files, verifies their Git
@@ -277,7 +277,7 @@ Lot 4 adds one frozen baseline and two independent legs:
 13. `harness/lot4_rung_transfer_break/leg_a_algebraic_membership.py`
 
     ```sh
-    .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_lot4/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot4_rung_transfer_break/leg_a_algebraic_membership.py
+    <verify-node>/tmp/venv_lot4/bin/python <verify-node>/harness/lot4_rung_transfer_break/leg_a_algebraic_membership.py
     ```
 
     This eliminates both modular sequences, certifies five exact orders,
@@ -291,7 +291,7 @@ Lot 4 adds one frozen baseline and two independent legs:
 14. `harness/lot4_rung_transfer_break/leg_b_recurrence_and_seam.py`
 
     ```sh
-    .fractal/<main.collatz.g2p.verify_g2p_pool3>/tmp/venv_lot4/bin/python .fractal/<main.collatz.g2p.verify_g2p_pool3>/harness/lot4_rung_transfer_break/leg_b_recurrence_and_seam.py
+    <verify-node>/tmp/venv_lot4/bin/python <verify-node>/harness/lot4_rung_transfer_break/leg_b_recurrence_and_seam.py
     ```
 
     This generates \(y_t,s_t,r_t,\lambda_t\) by coupled doubling recurrences,

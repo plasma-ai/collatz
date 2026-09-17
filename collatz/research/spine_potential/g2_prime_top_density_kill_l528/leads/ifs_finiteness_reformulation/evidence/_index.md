@@ -29,4 +29,4 @@ output matches expected.json byte-for-byte; under a second.
 
 ***
 
-`util/` holds the three probe legs (constructor, independent auditor, twin control); `output/` is exactly what `main.py` writes when it runs (git-excluded; the certificate is regenerated deterministically with a pinned hash); `fd3_finiteness_probe/` is the finiteness-upgrade verification record with its own entry point.
+`util/` holds the three probe legs (constructor, independent auditor, twin control); `output/` is exactly what `main.py` writes when it runs (git-excluded; the certificate is regenerated deterministically and the digest of the computed certificate stream is compared with the expected value in `main.py`); `fd3_finiteness_probe/` is the finiteness-upgrade verification record with its own entry point.

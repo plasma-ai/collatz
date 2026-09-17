@@ -47,13 +47,12 @@ following statements are equivalent.
 
 **Read status: claims checked; proof not verified.** The statement and
 its setting were read on the page images of pages 1–2 of the arXiv PDF
-(SHA-256 `d29223ab…`, identified on the source digest). The proof is
-§§ 2–4 (pages 3–12): the path description of § 2 (Propositions 2.2–2.3,
-Corollary 2.4), the convergent criterion (1) ⟺ (2) in § 3, and the
-type-k pattern theory giving (3) in § 4; it was read for structure only,
-and the definition of type-k tuples (§ 4) was not read. Note that
-q_{−1} = 0 is divisible by every k, so m = −1 in (2) asks k | q_1, q_3,
-q_5, … (the odd case).
+(identified on the source digest). The proof is §§ 2–4 (pages 3–12): the path
+description of § 2 (Propositions 2.2–2.3, Corollary 2.4), the convergent
+criterion (1) ⟺ (2) in § 3, and the type-k pattern theory giving (3) in § 4; it
+was read for structure only, and the definition of type-k tuples (§ 4) was not
+read. Note that q_{−1} = 0 is divisible by every k, so m = −1 in (2) asks k |
+q_1, q_3, q_5, … (the odd case).
 
 Use.
 [[research/g1_tower/shared_break_ledger_l428/routes/burst_energy_floor/_index|burst_energy_floor]]

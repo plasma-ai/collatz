@@ -34,15 +34,14 @@ Rendiconti, Classe di Scienze Fisiche, Matematiche e Naturali, Serie 8,
 by B. de Finetti. No DOI is recorded.
 
 The inspected copy is the bdim digitization (five article pages plus the
-repository cover; 373,523 bytes; SHA-256
-`aa5591bc3bb504a2edfc42dbb19ade98beb63ba6ec3a00f356699e8d161de8d0`),
-reached from the
+repository cover), reached from the
 [catalog record](https://www.bdim.eu/item?id=RLINA_1978_8_64_3_260_0)
 through its PDF link
-(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`).
-It is bundled as
-[the inspected digitization](bohm_sontacchi_1978_cycles_given_length.pdf);
-the hash identifies the bytes the reading below used. Its cover
+(`https://www.bdim.eu/item?fmt=pdf&id=RLINA_1978_8_64_3_260_0`). Held as
+[bohm_sontacchi_1978_cycles_given_length.pdf](bohm_sontacchi_1978_cycles_given_length.pdf):
+373,523 bytes, SHA-256
+`aa5591bc3bb504a2edfc42dbb19ade98beb63ba6ec3a00f356699e8d161de8d0`. Its
+cover
 carries this notice, quoted verbatim: "L’utilizzo e la stampa di questo
 documento digitale è consentito liberamente per motivi di ricerca e
 studio. Non è consentito l’utilizzo dello stesso per motivi commerciali.

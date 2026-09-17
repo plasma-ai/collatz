@@ -95,12 +95,9 @@ def schema(manifest):
     for key in ('lower_exclusive', 'upper_inclusive', 'odd_integers'):
         decimal(cell[key], 'slice.' + key)
     constants = manifest['constants']
-    keys(constants, {'K', 'A', 'F', 'T220', 'L400', 'derivation_sha256'}, 'constants')
+    keys(constants, {'K', 'A', 'F', 'T220', 'L400'}, 'constants')
     for key in ('K', 'A', 'F', 'T220', 'L400'):
         decimal(constants[key], 'constants.' + key)
-    check(type(constants['derivation_sha256']) is str
-          and re.fullmatch(r'[0-9a-f]{64}', constants['derivation_sha256']) is not None,
-          1, 'constants.derivation_sha256', 'expected lowercase SHA-256')
     full_tuples = set()
     lower, upper = int(cell['lower_exclusive']), int(cell['upper_inclusive'])
     for kind in KINDS:

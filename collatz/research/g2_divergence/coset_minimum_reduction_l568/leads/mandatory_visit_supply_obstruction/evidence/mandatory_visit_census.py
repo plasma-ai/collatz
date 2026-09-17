@@ -29,6 +29,8 @@ KEYHOLE_SHEETS = {"plus", "twin", "merged"}
 MUTATIONS = {"none", "threshold_half", "sheet_collapse", "read_top_zero",
              "proxy_odd", "thread_stride"}
 
+# pattern_digest is the SHA-256 of the neutral-encoded joint-table rows the
+# run recomputes for each rung (see pattern_digest below), not a file pin.
 EXPECTED_META = {
     (19, 12): {
         "D": 7153,

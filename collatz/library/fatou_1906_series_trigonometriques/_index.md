@@ -33,17 +33,18 @@ inspected copy is the Project Euclid scan of the article, reached from
 the
 [article page](https://projecteuclid.org/journals/acta-mathematica/volume-30/issue-none/S%C3%A9ries-trigonom%C3%A9triques-et-s%C3%A9ries-de-Taylor/10.1007/BF02418579.full)
 through its download link
-(`https://projecteuclid.org/journalArticle/Download?urlid=10.1007%2FBF02418579`):
+(`https://projecteuclid.org/journalArticle/Download?urlid=10.1007%2FBF02418579`).
+Held as
+[fatou_1906_series_trigonometriques.pdf](fatou_1906_series_trigonometriques.pdf):
 2,801,936 bytes, SHA-256
-`0a4011c7478048acb1c0986236f6ad6df30cc1f1367243e463f887776740961d`, 66
-pages, the printed pages 335–400 with no cover sheet (printed page n is
+`0a4011c7478048acb1c0986236f6ad6df30cc1f1367243e463f887776740961d`. It has
+66 pages, the printed pages 335–400 with no cover sheet (printed page n is
 PDF page n − 334). Page 335 carries the imprint "Acta mathematica. 30.
 Imprimé le 23 novembre 1906" and page 369 "Imprimé le 4 décembre 1906".
 The OCR text layer is unreliable for formulas and accents, so the passage
-below was read on the page images. The file is bundled as
-[the inspected scan](fatou_1906_series_trigonometriques.pdf);
-the pages carry no usage notice and no license is inferred. Springer's
-copy of the same DOI was not reachable by the fetch used here.
+below was read on the page images. The pages carry no usage notice and no
+license is inferred. Springer's copy of the same DOI was not reachable by the
+fetch used here.
 
 ## Digest and reading status
 

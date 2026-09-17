@@ -35,11 +35,11 @@ I. Rochev, *Linear independence measures for values of certain q-series*,
 [arXiv:1102.2014v1](https://arxiv.org/abs/1102.2014) [math.NT], submitted 10
 February 2011, 11 pages, the only version; the footnote on page 1 records
 support by RFBR grant 09-01-00371a. Inspected copy: the arXiv PDF
-(`https://arxiv.org/pdf/1102.2014v1`), held here as
-[rochev_2011_finite_place_measures.pdf](rochev_2011_finite_place_measures.pdf)
-(154,040 bytes, SHA-256
-`32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f`, stamp
-"arXiv:1102.2014v1 [math.NT] 10 Feb 2011"); page numbers below refer to it. The
+(`https://arxiv.org/pdf/1102.2014v1`, stamp "arXiv:1102.2014v1 [math.NT]
+10 Feb 2011"); page numbers below refer to it. Held as
+[rochev_2011_finite_place_measures.pdf](rochev_2011_finite_place_measures.pdf):
+154,040 bytes, SHA-256
+`32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f`. The
 copy carries no printed usage notice.
 
 **A third Rochev paper.** The arXiv record's DOI field carries

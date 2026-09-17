@@ -41,22 +41,23 @@ authors Collin Bleak and Olga Salazar-Diaz with the comment "23 pages, 6
 diagrams, 7 flow schemata"; the sandwich lead below lists its abstract page
 among its sources. The inspected copy is that file
 (`https://arxiv.org/pdf/0911.0979v1`, stamped "arXiv:0911.0979v1 [math.GR] 5 Nov
-2009"), held here as
+2009"). Held as
 [bleak_salazar_diaz_2013_free_products_thompson_v.pdf](bleak_salazar_diaz_2013_free_products_thompson_v.pdf):
 316,888 bytes, SHA-256
-`949433a168580a299d46783f6a543f6f1e86879f8c337c0e2643860b71ba2116`, 23 pages
-with a reliable text layer; the statements below were read on the page images,
-and page numbers are the arXiv copy's. Its title page prints the date "June 15,
-2018", the compile date of arXiv's rendering and not a revision. The version of
-record was not inspected. Its abstract, as Crossref records it, differs from the
-arXiv abstract -- it is phrased through the class D_(V, C) of demonstrative
-subgroups of V, "contains all finite groups, the free group on two generators,
-and Q/Z, and is closed under passing to subgroups and under taking direct
-products of any member by any finite member", states that G wr H embeds in V for
-G a subgroup of V and H in that class and that G * H embeds in V for G, H in it,
-and keeps the non-embedding of Z^2 * Z -- so the published statements and their
-numbering may differ from the arXiv version read here, and every locator on this
-card is the arXiv version's. The pages read carry no printed usage notice.
+`949433a168580a299d46783f6a543f6f1e86879f8c337c0e2643860b71ba2116`. It has
+23 pages with a reliable text layer; the statements below were read on the
+page images, and page numbers are the arXiv copy's. Its title page prints the
+date "June 15, 2018", the compile date of arXiv's rendering and not a revision.
+The version of record was not inspected. Its abstract, as Crossref records it,
+differs from the arXiv abstract -- it is phrased through the class D_(V, C) of
+demonstrative subgroups of V, "contains all finite groups, the free group on two
+generators, and Q/Z, and is closed under passing to subgroups and under taking
+direct products of any member by any finite member", states that G wr H embeds
+in V for G a subgroup of V and H in that class and that G * H embeds in V for G,
+H in it, and keeps the non-embedding of Z^2 * Z -- so the published statements
+and their numbering may differ from the arXiv version read here, and every
+locator on this card is the arXiv version's. The pages read carry no printed
+usage notice.
 
 ## Digest and reading status
 
@@ -99,19 +100,17 @@ ambient_class_transposition_sandwich lead]] writes that the paper proves
 F_2 embeds in V and, with Kohl's identification CT_2(Z) = V, concludes
 that the ambient class-transposition group CT_{2,3}(Z) contains F_2 and
 is non-amenable; it repeats the citation for "the free non-amenable
-object" and lists it in its upgrade condition among the pinned
-citations. The
+object" and lists it in its upgrade condition among the checked citations. The
 [[research/g0_cycles/necklace_gcd_package_l337/leads/perpetuity_quasimorphism_direction/_index|perpetuity_quasimorphism_direction
-lead of L337]] quotes the sandwich's "F_2 inside CT_{2,3}(Z), via Bleak
-and Salazar-Diaz", and the
+lead of L337]] quotes the sandwich's "F_2 inside CT_{2,3}(Z), via Bleak and
+Salazar-Diaz", and the
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/gt_tarski_side/_index|gt_tarski_side
-lead]] restates the containment without naming the paper. The
-attribution to carry: F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, since
-Z is in A, but the paper presents the free subgroups of V as a
-previously observed, obvious consequence rather than as its result, and
-the published abstract lists the free group on two generators among the
-demonstrative subgroups directly; the identification CT_2(Z) = V is
-Kohl's and is not in this paper.
+lead]] restates the containment without naming the paper. The attribution to
+carry: F_2 = Z * Z is Theorem 1.1 at K_1 = K_2 = Z, since Z is in A, but the
+paper presents the free subgroups of V as a previously observed, obvious
+consequence rather than as its result, and the published abstract lists the free
+group on two generators among the demonstrative subgroups directly; the
+identification CT_2(Z) = V is Kohl's and is not in this paper.
 
 **Read status: claims checked, in the arXiv version only.** The
 definitions of FPV and A, Theorem 1.1 and its consequence sentence (page

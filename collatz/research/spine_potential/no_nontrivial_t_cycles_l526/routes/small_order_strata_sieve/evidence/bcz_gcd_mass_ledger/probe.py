@@ -15,6 +15,9 @@ K = 205_632_218_873_398_596_256
 A = 325_919_355_854_421_968_365
 BUDGET_BITS = A - 74
 PREFIX_D = 20_000
+# SHA-256 of the computed G_d sequence for d <= PREFIX_D, the rows "d:G_d"
+# joined by newlines, as the succinct-identity scan reports it
+# (corner_G_sequence_sha256).
 PREFIX_DIGEST = "00313813877d8bbe227ddfe321d27d39a77154ab9ae1bb892c1c02b2f7e54218"
 
 

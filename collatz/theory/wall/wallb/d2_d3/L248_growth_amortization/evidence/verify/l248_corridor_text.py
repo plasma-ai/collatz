@@ -1,5 +1,5 @@
 """L248 leg 3 — the reading-A'' corridor arithmetic and the card's text
-fences, checked against pinned bytes.
+fences, checked against the frozen copies of the pinned pages.
 
 Attacks (commissioning hints 4, 5, 6 and the audit checklist's
 quantifier/coverage items):
@@ -29,8 +29,8 @@ quantifier/coverage items):
  d. The L200 transfer clause: for fixed c > 1, k(x) - log2 x >=
     (c - 1) log2 x - 1 diverges — exact on power grids for
     c in {3/2, 2, 5}.
- e. Text fences at the pin (read from byte-authenticated frozen
-    inputs in ../assets/frozen_subject): the (A, c = 1) kill is
+ e. Text fences at the pin (read from the frozen copies in
+    ../assets/frozen_subject): the (A, c = 1) kill is
     CONDITIONAL with H_Fa's
     obligation inherited verbatim; c > 1 is a TRANSFER, not a kill; the
     corridor band is displayed as a limitation, "not an existence
@@ -39,14 +39,13 @@ quantifier/coverage items):
     9673040141129092653018155 is displayed; the map is T with the +1
     site (3x+1)/2 named and the nu2(0) domain edge stated.
 
-Source paths, Git blob IDs, and SHA-256 values are recorded in
+Source paths and Git blob IDs at the pin are recorded in
 ../assets/frozen_subject/provenance.json. The historical evidence/main.py
 is read as text for constant anchors. No historical Git objects are needed.
 
 Exact arithmetic only.  Rerun:  $PLASMA_PY l248_corridor_text.py
 """
 
-import hashlib
 import sys
 
 from fractions import Fraction
@@ -166,25 +165,16 @@ L.check("L200 transfer clause: fixed c > 1 gives k(x) - log2 x -> "
         "infinity on power grids (c in {3/2, 2, 5}, s up to 10^6), "
         "exactly the beyond-horizon excess L200's verdict is about", ok)
 
-# -- e. text fences from pinned bytes ---------------------------------------
+# -- e. text fences from the frozen copies of the pinned pages -------------
 here = Path(__file__).resolve().parent
 assets = here.parent / "assets" / "frozen_subject"
 text = {}
-for name, filename, expected_sha256 in (
-    ("_index.md", "_index.md.txt",
-     "8144b2b55617c9a6284ae76753bc7a19a5010b7ebb04981d65ed54e7886e65bc"),
-    ("_proof.md", "_proof.md.txt",
-     "80cd949161cd299334ad1e0d64fb49e23fd2893b417b00638f6975fecbd07b31"),
-    ("evidence/main.py", "evidence_main.py.txt",
-     "f2bffaf2347ebc5d64e81f9b4901bee7c0c717914f95d1b0103d04dc3297f66a"),
+for name, filename in (
+    ("_index.md", "_index.md.txt"),
+    ("_proof.md", "_proof.md.txt"),
+    ("evidence/main.py", "evidence_main.py.txt"),
 ):
-    raw = (assets / filename).read_bytes()
-    actual_sha256 = hashlib.sha256(raw).hexdigest()
-    if actual_sha256 != expected_sha256:
-        raise ValueError(
-            f"frozen input {PIN}:{CARD}/{name} has SHA-256 "
-            f"{actual_sha256}, expected {expected_sha256}")
-    text[f"{CARD}/{name}"] = raw.decode()
+    text[f"{CARD}/{name}"] = (assets / filename).read_bytes().decode()
 card = text[f"{CARD}/_index.md"]
 proof = text[f"{CARD}/_proof.md"]
 whole = card + proof

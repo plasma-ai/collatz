@@ -22,7 +22,8 @@ verdict, source boundaries, and unchanged stale-marker limitation.
 
 [[theory/wall/wallb/d4_d5/L302_tao_mechanism/evidence/verify/report|The retained lot-6 report records the historical assessment of L302’s frozen reconstruction and repointed supply]].
 The verdict is **refuted-as-stated** on that subject; it does not adjudicate
-the cited external paper or lift the card’s stale marker. The exact full
-six-lot original is preserved at
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the band-to-digit transfer verification home, with its gzip archive, readable copy and reversible path mapping]].
+the cited external paper or lift the card’s stale marker. The full six-lot
+original is read from the repository history at commit
+`048ffdbd4cd8258dc8860dc482dab6ecab552be3`; its readable copy is held at
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/evidence/verify/_index|the band-to-digit transfer verification home, which records the copy’s substitutions]].
 This is a report-text recovery, not a new audit or evidence run.

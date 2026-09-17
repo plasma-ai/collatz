@@ -4,7 +4,7 @@ desc: 'Independent verify lane for L393: the adopted steward harness verify_l393
 tags: []
 sources: []
 created: 2026-07-30T15:29:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g2_divergence/L393_exact_factorization/evidence/verify
@@ -13,7 +13,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/L393_exact_factorization/evidence/verify/staged_record/_index|staged_record/]]: The kernel node's staged L393(a)+(b) statement-correspondence
 package, kept in the claim's verify lane as the object of the open
-re-audit: the staging README (module digests at filing, the
+re-audit: the staging README (the modules at filing, the
 auditor's reading list, the disclosed safe-direction rendering
 choices) and the sentence-by-sentence correspondence note.
 

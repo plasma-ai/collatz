@@ -1,0 +1,36 @@
+## T4: the consumption map, row by row
+
+Survey-grade inventory of Tao's mechanism, with the class-level
+object and what feeds it. The
+[[library/tao_2019_almost_all_orbits/character_sum_scope|source scope map]]
+pins selected statements in the held arXiv:1909.03562v7, with proofs
+unverified and no comparison to the publisher edition. Source-object
+matching and class adoption remain explicit tasks of the
+character_sum_import door. Mechanism details beyond that selected
+packet remain unexamined by the library extraction.
+
+| Tao object | class-level existence | fed by |
+| --- | --- | --- |
+| Syracuse map / exponents | gap decomposition; total where it matters (L433 (L2)) | Ax2 (+ pi-blocks) |
+| geometric law of exponents | anchored-cylinder counting (T1 Step 3 + Ax5 m' = 0) | Ax3 = Ax5(m' = 0) |
+| Syracuse random variables | universal functionals F_m^beta (L433 (L1b)) | Ax4 (exact equivariance) |
+| stabilization | exact algebra (L433 (L1)) | Ax4 |
+| 3-adic character sums, decay | [IMPORT-CS], abstract; beta-scaling proved below | none (system-independent) + citation |
+| n-step residue equidistribution | T1 (proved above) | Ax3 + Ax4 (+ import downstream) |
+| drift / one-epoch descent | class-A counting statistics | Ax1 + Ax2 + Ax3 (cited: L32) |
+| first passage + restart | **[GAP-FP], the ONE open implication** | Ax5 (m' >= 1) + all of the above |
+| log-density formulation | L433 (L3) + T3 | Ax1 |
+
+The one PROVED piece of the character-sum row: for any unit beta and
+any xi in Z/3^m, |E e_{3^m}(xi F_m^beta)| = |E e_{3^m}((beta xi)
+F_m^1)| exactly, because F_m^beta = beta F_m^1 pointwise (L433
+(L1b)) and xi <-> beta xi is a bijection of Z/3^m. What is NOT
+proved -- and belongs to the door, not to this claim -- is the decay
+statement for these class variables and its use across that
+bijection. The selected source Proposition 1.17 imposes a primitive
+frequency condition, with no digit-block hypothesis. The library
+check preserves the scaling identity's existing warrant; it does
+not audit that argument, establish source-to-class object matching,
+or close the import for every beta. Inhomogeneous offset-word
+functionals remain unsupported by this extracted import.
+

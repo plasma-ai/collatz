@@ -33,7 +33,9 @@ that address has not been separately accessed.
 
 The inherited total of 14 PDF pages remains unverified holding metadata;
 the retained review does not establish that count or assert it false.
-The held PDF has SHA-256
+Held as
+[zudilin_2007_three_halves_power_bound.pdf](zudilin_2007_three_halves_power_bound.pdf):
+539,502 bytes, SHA-256
 `ca339565d774cc74a5a22d46957bba4eda4ab05539cf2761a48cb2d12803820a`.
 PDF page 1 (index 0) is an unnumbered cover. PDF page 2 (index 1) is the
 article opening: its journal header prints the range 311–323, rather than a

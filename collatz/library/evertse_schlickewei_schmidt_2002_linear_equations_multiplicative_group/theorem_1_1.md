@@ -52,7 +52,7 @@ The published proof is in the
 it is imported, not re-proved in this repository.
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611's primary
-transcription and seam audit]] records the frozen-source pin and the
+transcription and seam audit]] records the source it read and the
 independently checked statement transcription. Its primary-source
 nondegeneracy convention resolves a typographical index-set error in a
 secondary carrier; the primary's `{1, ..., n}` convention is used here.

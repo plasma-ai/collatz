@@ -10,13 +10,13 @@ Reviewer: the isolated CLI Codex / gpt-6-astra context assigned to `main.lib_b04
 
 Frozen subject: `6ccffb3482075ce488dab948864c57a68239832c`.
 Tree: `804471e71c43b4ee7b2ea06044af8f90eaf63520`.
-Exact input manifest: `INPUT_MANIFEST.json`, SHA-256 `64c6b13f8aec53b6e1b45c64c17314aa366d9819299ab4a51ab8ea50afc3e7dc`.
+Exact input manifest: `INPUT_MANIFEST.json`.
 
 The following labels identify exact frozen paths, not linked targets newly inspected:
 
 - **D:** `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index.md`, all lines 1–100.
 - **E:** `collatz/library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/equation_2.md`, all lines 1–165.
-- **P:** the same folder's `halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`, 216615 bytes, SHA-256 `73b79d1fb89c6a766807dbefca40964757d8f06e0e068831fb6499eceb67e553`. Only one-based PDF pages 1–3 were rendered and read.
+- **P:** the same folder's `halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf`, 216615 bytes. Only one-based PDF pages 1–3 were rendered and read.
 - **C:** `collatz/research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/util/lopez_stoll_barrier.py`, only inclusive lines **1–21** and **69–79**, in separately labeled byte-exact files.
 
 `SOURCE_MAP.md` records whole-file identities, actual excerpt hashes, image identities, source positions, all operating reads, and reconstruction instructions. `keeper_inputs/` retains exactly the permitted full inputs and labeled excerpts. Whole-file identity processing of C grants no reading of its omitted lines.

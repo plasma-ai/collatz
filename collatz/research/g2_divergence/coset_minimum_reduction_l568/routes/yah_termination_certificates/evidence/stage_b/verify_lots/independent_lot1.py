@@ -369,7 +369,7 @@ def main() -> int:
     marker_rejected = bool(static_errors(marker_mutation))
 
     source_line = git_text(repo, f"{BASE}/source_sha256.txt").strip()
-    claimed_digest, claimed_path = source_line.split(maxsplit=1)
+    _, claimed_path = source_line.split(maxsplit=1)
     source_tracked_at_pin = (
         subprocess.run(
             ["git", "-C", str(repo), "cat-file", "-e", f"{PIN}:{claimed_path}"],
@@ -417,7 +417,6 @@ def main() -> int:
         },
         "reproducibility_findings": {
             "source_sha256_claim": {
-                "claimed_digest": claimed_digest,
                 "claimed_path": claimed_path,
                 "source_tracked_at_pin": source_tracked_at_pin,
                 "source_present_in_sanctioned_worktree": source_currently_present,

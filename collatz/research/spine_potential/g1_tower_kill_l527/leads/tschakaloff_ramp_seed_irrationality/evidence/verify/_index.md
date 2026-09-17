@@ -63,12 +63,10 @@ the finite telescope's terminal boundary term retained, exact
 4. **R2's `q -> q^{k^2}` scaling with `gamma` invariant.**
 
 The Väänänen–Wallisser SATZ hypotheses were checked at the printed
-source (pages 200–201; the scan's SHA-256
-`420703b1071ffaa20a260e9dc566bc0f08856a8230104e2cd4b4a10c2dd6c116`
-matches the pinned record). **The import stays conditional exactly as
-fenced** on this lead; no tier moves anywhere — standing stays as the
-lead states it, and the mint HELD decision of record is the lead
-page's.
+source (pages 200–201, the same scan the lead read). **The import stays
+conditional exactly as fenced** on this lead; no tier moves anywhere —
+standing stays as the lead states it, and the mint HELD decision of
+record is the lead page's.
 
 **Still open:** the strip `1 <= h`, `h/c <= theta*`.
 

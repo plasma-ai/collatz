@@ -49,26 +49,24 @@ Mathematics Subject Classification. Primary: 11K55, 28A50, 28A80, 28D05,
 discrepancy".
 
 Two arXiv copies are held. The inspected copy is v3
-(`https://arxiv.org/pdf/1811.11073v3`), held here as
+(`https://arxiv.org/pdf/1811.11073v3`): 28 pages, stamp "arXiv:1811.11073v3
+[math.NT] 11 Jun 2021", dvips/Ghostscript output with a reliable text
+layer. Held as
 [yu_han_2021_tams_arxiv_v3.pdf](yu_han_2021_tams_arxiv_v3.pdf): 312,048
 bytes, SHA-256
-`52bdc2e1aa8bacdae6ddb0bffd7475888f8a117863020c1640a0286c0511f2c2`, 28
-pages, stamp "arXiv:1811.11073v3 [math.NT] 11 Jun 2021", dvips/Ghostscript
-output with a reliable text layer. The v2 file (also 312,048 bytes) has a
-text layer identical to v3's except for its stamp "arXiv:1811.11073v2
-[math.NT] 26 Feb 2021", so Theorem 1.5 has the same label and wording in
-v2 and v3; v2 is not held here. The first version
-(`https://arxiv.org/pdf/1811.11073v1`), held here as
-[yu_han_2021_tams_arxiv_v1.pdf](yu_han_2021_tams_arxiv_v1.pdf): 882,489
-bytes, SHA-256
-`a26107cf7d8b83cc442f3e85efb6a21a6e38a26bc44ac359ec805cb180b8acd4`, 47
-pages, stamp "arXiv:1811.11073v1 [math.NT] 27 Nov 2018", is a
-differently organized paper whose abstract leads with the binary
-expansions of powers of 3; there the statement corresponding to Theorem
-1.5 is Theorem 8.1 (page 24), with the same hypothesis s < 1/2 and the
-same conclusion #W(|l − l|) ∩ [a + 1, a + N] = O(N^{27s}) uniform in
-a ∈ N, and no "Theorem 1.5" exists (Section 1 of v1 ends with Corollary
-1.2). Neither copy carries a printed usage notice on the pages read.
+`52bdc2e1aa8bacdae6ddb0bffd7475888f8a117863020c1640a0286c0511f2c2`. The v2 file
+(also 312,048 bytes) has a text layer identical to v3's except for its stamp
+"arXiv:1811.11073v2 [math.NT] 26 Feb 2021", so Theorem 1.5 has the same label
+and wording in v2 and v3; v2 is not held here. The first version
+(`https://arxiv.org/pdf/1811.11073v1`), 47 pages, stamp "arXiv:1811.11073v1
+[math.NT] 27 Nov 2018", is a differently organized paper whose abstract leads
+with the binary expansions of powers of 3; there the statement corresponding to
+Theorem 1.5 is Theorem 8.1 (page 24), with the same hypothesis s < 1/2 and the
+same conclusion #W(|l − l|) ∩ [a + 1, a + N] = O(N^{27s}) uniform in a ∈ N, and
+no "Theorem 1.5" exists (Section 1 of v1 ends with Corollary 1.2). Held as
+[yu_han_2021_tams_arxiv_v1.pdf](yu_han_2021_tams_arxiv_v1.pdf): 882,489 bytes,
+SHA-256 `a26107cf7d8b83cc442f3e85efb6a21a6e38a26bc44ac359ec805cb180b8acd4`.
+Neither copy carries a printed usage notice on the pages read.
 
 ## Digest and reading status
 

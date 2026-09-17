@@ -15,20 +15,28 @@ updated: 2026-09-11T12:30:22Z
 ***
 
 This record preserves an examiner's reported **PASS within the selected literal
-source-statement scope**. The exact reviewed subject is
-`c96542d63dfb3cbf34639cbdc60a78319f115da7`, tree
-`f30a8ca9a37153047e19173ff55b88fa53f1c39e`. The original
-[REPORT](assets/REPORT.md.txt.gz) and [SOURCE_MAP](assets/SOURCE_MAP.md.txt.gz)
-are byte-identical after gzip decoding to the archived originals. Their
-assertions about independence, exposure, eligibility and history remain
-attributed assertions; this filing does not independently establish them.
+source-statement scope**. The exact reviewed subject is revision
+`c96542d63dfb3cbf34639cbdc60a78319f115da7`. The original
+[REPORT](assets/REPORT.md.txt) and [SOURCE_MAP](assets/SOURCE_MAP.md.txt) are
+the examiner's documents. Their assertions about independence, exposure,
+eligibility and history remain attributed assertions; this filing does not
+independently establish them.
 
-The reviewed [digest](../../../_index.md),
-[extraction](../../../table_4_1.md) and the selected source-facing qualification
-in L149 are bound by the [portable custody map](assets/RETENTION.json).
-Later filing links and this wrapper are outside the reviewed pin. The
-retained input copies preserve the exact subject even if page metadata or
-navigation changes later. No altered mathematics receives fidelity credit.
+That revision is not in the repository's history, so the reviewed
+[digest](../../../_index.md) and [extraction](../../../table_4_1.md) are
+preserved as plain files under [`assets/subject/`](assets/subject/), at their
+repository-relative paths of that revision:
+[`_index.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_2/_index.md.txt)
+and
+[`table_4_1.md`](assets/subject/collatz/library/applegate_lagarias_1995_density_bounds_2/table_4_1.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the source card's own provenance line for the held PDF as it stood at
+that revision. The held PDF is the one on the source card. The consumer
+`theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md` at the reviewed
+revision is byte-identical to that file at main revision `31d1db48f1ab`, so
+`git show 31d1db48f1ab:collatz/theory/g2_divergence/b1/L149_kl_ladder_rung4/_index.md`
+recovers it. Later filing links and this wrapper are outside the reviewed pin.
+No altered mathematics receives fidelity credit.
 
 ## Statement scope and limits
 
@@ -81,53 +89,23 @@ are excluded from semantic scope. The thirteen named slices comprise the
 consumer envelope, its eleven parts and the holding-policy body. Byte offsets
 are authoritative; covering line numbers never enlarge a partial slice.
 
-## Exact retained inputs
+## Preserved records
 
-The [original archive](assets/original_return.tar.gz) preserves all 38 original
-regular files, including the ready marker, the original manifests and reports,
-primary PDF, six PNGs, numeric aid and original helper sources. Every name,
-member byte and 0444 file mode is unchanged. The eleven original directory
-modes, including the return root, are 0755 and are recorded separately in the
-[original member map](assets/original_return.members.json). Tar members are
-regular files only; directory records are restored by the proposed custody
-helper from the map. No original manifest or contradictory historical field
-has been rewritten.
+The examiner's [report](assets/REPORT.md.txt) and
+[source map](assets/SOURCE_MAP.md.txt) are its own documents; every comparison
+row, slice boundary, read-scope statement and finding is the examiner's. The
+source map's input inventory lists the mathematical inputs only; the
+operating-environment files the examiner could read (repository instructions,
+wiki conventions, campaign guides and the deployed node files) are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs. The reviewed source pages are preserved under
+`assets/subject/` as described above.
 
-The [supplement archive](assets/supplemental_inputs.tar.gz) contains twelve
-separately labelled missing inputs: two whole Git blobs and ten operating
-bodies. These are not original return members. The
-[supplement map](assets/supplemental_inputs.members.json) records their 0444
-custody-copy modes and the separate 0555 portable directory layout. Git source
-modes and historically observed deployed modes are distinct metadata.
-
-The portable map binds all eleven whole Git inputs, all thirteen exact slices
-and all ten operating routes. Historical machine-local paths inside original
-records are inert provenance, not dependencies. Selected bytes are supplied
-within these archives; recovery does not require an old checkout or runtime.
-Administrative runtime records remain external. Their completeness, closure
-and accounting are not established by this custody record.
-
-## Custody recovery source
-
-[repack_archives.py](assets/repack_archives.py) is a proposed standard-library
-custody helper, prepared as source only and not compiled or executed during
-filing preparation. Its default path is intended to check hashes, roster,
-Git-blob identities, exact slice cuts, modes and separate report copies.
-`--extract-to FRESH` is intended to recover both groups with their mapped
-file and directory modes. `--repack-to FRESH` is intended to reproduce the
-four compressed products. These are descriptions of source behavior for
-separate review, not a receipt for execution or authority to run the helper.
-
-The source assigns a fresh outer output directory mode of 0755 and reproduced
-compressed-file modes of 0644. Extraction preserves the mapped member modes.
-Tar headers normalize only uid, gid, mtime and owner names; gzip headers use
-an empty filename and zero mtime. Decoded tar, member and report bytes are the
-identity requirement. Compressed bytes can depend on Python or zlib version;
-no cross-version compressed-byte guarantee is made.
-
-Recovery assumes trusted retained metadata in an ordinary clone. It is not a
-hostile-input, concurrent-mutation or historical-authenticity security boundary.
-Fresh output is nontransactional: failure may leave partial output. There is
-no rollback, cleanup, retry or fsync guarantee. It never executes archived
-helpers or renders or semantically decodes the primary inputs. Passing custody
-checks would establish only the bound bytes and modes, not the source result.
+The examiner's six page images, numeric aid, identity manifests, helper
+sources and delivery records from the original return are not retained. The
+report's mentions of them describe the original delivery; the images are
+reproducible from the held PDF at the recorded pages and resolution, and the
+helpers were never mathematical evidence. Historical machine-local paths
+inside the original documents are inert provenance, not dependencies.
+Administrative runtime records remain external; their completeness, closure
+and accounting are not established by this record.

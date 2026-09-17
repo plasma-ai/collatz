@@ -42,10 +42,12 @@ residue classes of the integers*, Mathematische Zeitschrift **264**
 [10.1007/s00209-009-0497-8](https://doi.org/10.1007/s00209-009-0497-8)
 (Crossref; the author's publication list adds MR2593301 and
 Zbl 1210.20026). The inspected copy is the author's file linked from
-that list (`https://stefan-kohl.github.io/articles/simplegp.pdf`), held
-here as `kohl_2010_residue_class_simple_group.pdf`: 180,613 bytes, SHA-256
-`7d64720a4b50d6d9e54512a7df4e7b1bea1506a5be681d4a540b8b95a8667b52`, 11
-pages, pdfTeX dated 15 September 2009, no journal header, a 2000
+that list (`https://stefan-kohl.github.io/articles/simplegp.pdf`). Held
+as
+[kohl_2010_residue_class_simple_group.pdf](kohl_2010_residue_class_simple_group.pdf):
+180,613 bytes, SHA-256
+`7d64720a4b50d6d9e54512a7df4e7b1bea1506a5be681d4a540b8b95a8667b52`. It has
+11 pages, pdfTeX dated 15 September 2009, no journal header, a 2000
 Mathematics Subject Classification footnote (primary 20E32). The version
 of record (12 printed pages) was not inspected, so page numbers below are
 the author copy's and the printed pagination is not verified. It prints no

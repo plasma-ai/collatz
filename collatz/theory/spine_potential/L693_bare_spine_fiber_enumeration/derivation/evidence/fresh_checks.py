@@ -34,7 +34,6 @@ from __future__ import annotations
 
 import argparse
 import ast
-import hashlib
 import json
 import sys
 from collections import Counter, defaultdict
@@ -162,7 +161,7 @@ def h1_div_surrogate(seed: int) -> tuple[bool, bool]:
     return all(tail), 3 ** sum(tail) > 1 << period
 
 
-def load_imported_spine(root: Path) -> tuple[list[tuple[int, int]], str]:
+def load_imported_spine(root: Path) -> list[tuple[int, int]]:
     source = root / (
         "collatz/theory/spine_potential/L690_keyhole_ladder_rigidity/derivation/evidence/main.py"
     )
@@ -174,7 +173,7 @@ def load_imported_spine(root: Path) -> tuple[list[tuple[int, int]], str]:
         targets = node.targets if isinstance(node, ast.Assign) else [node.target]
         if any(isinstance(t, ast.Name) and t.id == "SPINE" for t in targets):
             rows = [tuple(row) for row in ast.literal_eval(node.value)]
-            return rows, hashlib.sha256(raw).hexdigest()
+            return rows
     raise RuntimeError("SPINE assignment absent")
 
 
@@ -249,8 +248,7 @@ def main() -> int:
         l6_samples = ns.l6_samples
         hunt_cap = ns.hunt_cap
 
-    imported, spine_sha = load_imported_spine(root)
-    print(f"spine import sha256={spine_sha}")
+    imported = load_imported_spine(root)
     rungs = [r for r in imported if conductor(*r) > 1]
 
     # --- Section 1: three-way exhaustive at A=brute_height ---
@@ -557,7 +555,6 @@ def main() -> int:
             "hunt_cap": hunt_cap,
             "arithmetic": "exact Python integers; stdlib only",
         },
-        "spine_import_sha256": spine_sha,
         "ladder_rows": [
             {**row, "ladder": [list(r) for r in row["ladder"]]} for row in ladder_rows
         ],

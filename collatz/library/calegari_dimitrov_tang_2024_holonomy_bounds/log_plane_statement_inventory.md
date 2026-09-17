@@ -18,8 +18,7 @@ of 1, ζ(2), and L(2, χ₋₃)*. The title, author line, and margin strip on
 physical page 1 identify arXiv:2408.15403v2 [math.NT], 16 Sep 2024, agreeing
 with the [[library/calegari_dimitrov_tang_2024_holonomy_bounds/_index|source card
 and its named-candidate reading context]]. The canonical holding is
-[[library/calegari_dimitrov_tang_2024_holonomy_bounds/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|the held PDF]]
-(SHA256 `84c672bd39259ab7cf8e004241f0c132e530d66dff1128d1dc1e7eb653aaa771`).
+[[library/calegari_dimitrov_tang_2024_holonomy_bounds/calegari_dimitrov_tang_2024_holonomy_bounds.pdf|the held PDF]].
 
 This inventory covers visible original statement, definition, and navigation
 material on physical PDF pages 1–12. Their printed numbers are 1–12,

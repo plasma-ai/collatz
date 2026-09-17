@@ -49,7 +49,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-27T12:52:50Z
-updated: 2026-09-09T06:41:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g2_divergence/L568_coset_minimum_reduction
@@ -60,7 +60,7 @@ updated: 2026-09-09T06:41:50Z
 maintained windowed_table_convention pin. The identity checks cover
 the zero-run law, z_max formula, run census, twin negation, sign-split
 criterion and sieve property at sampled conductors and ladder rungs.
-The pin checks live card fragments and the retained table digest.
+The pin checks live card fragments.
 Exit 0 requires every identity check and the pin; the nine-rung
 minima table and windowed constants keep their recorded standing.
 
@@ -160,18 +160,18 @@ uv run --no-sync python collatz/theory/g2_divergence/L568_coset_minimum_reductio
 
 The default run checks the full identity sample and ladder scope documented
 in the driver, then runs `windowed_table_convention/main.py` to check the
-maintained live-card fragments and retained table digest. The aggregate
-fails if an identity check or the convention leg fails. Add `--quick` for
-the driver's smaller identity sample and ladder scope; the maintained
-convention check still runs. These checks leave the mathematical coverage
-and recorded standing of the composed clauses unchanged.
+maintained live-card fragments. The aggregate fails if an identity check or
+the convention leg fails. Add `--quick` for the driver's smaller identity
+sample and ladder scope; the maintained convention check still runs. These
+checks leave the mathematical coverage and recorded standing of the composed
+clauses unchanged.
 
 The frozen [independent windowed-table rerun recipe](evidence/windowed_table_independent/README.md)
 remains separate. Its README records the historical inputs, conventions,
 and rerun procedure. Follow its “Frozen input and interpreter” setup and
 “Exact rerun” command for that archived subject. The maintained convention
-leg above checks the current card and retained table digest; the frozen
-reconstruction is not part of this top-level aggregate.
+leg above checks the current card; the frozen reconstruction is not part of
+this top-level aggregate.
 
 **Verification notes (author-side; tier language unchanged).** The elementary
 layer carries three independent re-derivations beyond the author leg. First, the

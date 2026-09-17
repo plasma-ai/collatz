@@ -39,16 +39,14 @@ submitted 11 December 2003 and the only arXiv version, listed as "12 pages,
 latex file".
 
 The inspected copy is the arXiv v1 PDF
-(`https://arxiv.org/pdf/math/0312235v1`; 12 pages; 172,344 bytes;
-SHA-256 `faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827`),
+(`https://arxiv.org/pdf/math/0312235v1`; 12 pages),
 whose first page carries the stamp "arXiv:math/0312235v1 [math.NT]
-11 Dec 2003". It is bundled as
-[the inspected arXiv PDF](evertse_2004_multiplicative_group_subspaces.pdf);
-the hash identifies the bytes the reading
-below used and matches the pin in L611's evidence manifest
-(`evidence/assets/SHA256SUMS`, under the name
-`evertse_2004_arxiv_math_0312235v1.pdf`) and on L580's evertse_primary_pass
-lead. The file prints no usage notice; the arXiv listing links arXiv's
+11 Dec 2003". Held as
+[evertse_2004_multiplicative_group_subspaces.pdf](evertse_2004_multiplicative_group_subspaces.pdf):
+172,344 bytes, SHA-256
+`faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827`. It is
+the copy L611's import row and L580's evertse_primary_pass lead read. The
+file prints no usage notice; the arXiv listing links arXiv's
 assumed-license notice for 1991–2003 submissions, and no license is inferred.
 Page numbers below are the arXiv pages 1–12, which are the pages the corpus
 cites; the journal pagination 347–355 was not seen.
@@ -99,7 +97,7 @@ evidence]] and
 keeper harness]] describe the seam the independent pass found. On the research
 side,
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/evertse_primary_pass/_index|the
-evertse_primary_pass lead]] pins the bytes and quotes the ESS count from
+evertse_primary_pass lead]] reads this copy and quotes the ESS count from
 page 2;
 [[research/g1_tower/bounded_bank_sunit_exclusion_l580/leads/smooth_support_exclusion/_index|the
 smooth-support lead]] cites the seam in its scope fence; and

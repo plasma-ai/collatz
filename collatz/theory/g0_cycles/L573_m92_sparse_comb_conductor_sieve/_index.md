@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L2, L229, L370, L575]
 created: 2026-07-29T13:37:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve
@@ -93,7 +93,7 @@ nonintegrality theorem is untouched.
 
 [[theory/g0_cycles/L573_m92_sparse_comb_conductor_sieve/evidence/_index|evidence/]]: Machine evidence for L573: primality/primitivity certificates at
 p = 17218217, all 337650 exception-class certificates, the class
-table's pinned-hash exit gate, the 25 base floors from a 400-bit
+table's expected-digest exit gate, the 25 base floors from a 400-bit
 directed-series sandwich, the r >= 145 tail guard, the exact family
 counts, the saturation and twin-cell controls, the docket coverage
 arithmetic reconciled against L370, and the predecessor witness
@@ -160,7 +160,7 @@ shape, exact location, conductor reduction, exceptional emptying).
 Then run the machine leg: `python3 evidence/main.py` (~30 s, standard
 library/_index.md only; writes its recorded tables to `evidence/output/`). Exit
 0 = every certificate, count, control, and exact inequality passes,
-including the generated class table's pinned digest, row count, and
+including the generated class table's expected digest, row count, and
 header, the saturation fixture (all 35 words at (K,A) = (5,8) fail
 c = 1 closure and realize at c* = Delta = 13) and the twin controls
 (the 3x-1 17-cycle's rotations, x = 5, 7 at (2,3), x = 1 at (2)).
@@ -174,7 +174,7 @@ counterexample remains in [_refutation.md](_refutation.md) and is an
 executed regression fixture: it escapes the interval enclosure because
 it is nonexceptional, but the conductor residue still proves it
 nonintegral. The generated 337650-row class table is read back and
-checked against its pinned digest, row count, and header before a
+checked against its expected digest, row count, and header before a
 zero exit. Independent adversarial audit of this restated whole is
 the open act; no independent tier is asserted.
 

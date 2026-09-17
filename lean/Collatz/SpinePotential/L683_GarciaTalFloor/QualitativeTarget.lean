@@ -2,9 +2,10 @@
 The L683 reduction with a qualitative target.
 
 PREFIX PROVENANCE: everything up to the QUALITATIVE WEAKENING banner below is
-the staged draft L683Reduction.lean, quoted byte-for-byte.
-Its sha256 (whole original file, including the tail this probe replaces):
-  27f7610703539e21db840bf93c084c39c3fc5e0562732c1bfe0a47940ccb223b
+the staged draft L683Reduction.lean, quoted byte-for-byte. The whole original
+file, including the tail this probe replaces, is the only file named
+L683Reduction.lean tracked at revision e92f36cd, a runtime record since removed
+from the tree.
 
 The addition proves that GT6Dyadic's explicit threshold 29 can be replaced by an
 EXISTENTIAL threshold without weakening the reduction -- a strictly weaker

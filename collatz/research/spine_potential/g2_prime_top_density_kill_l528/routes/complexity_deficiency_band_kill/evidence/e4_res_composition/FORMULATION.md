@@ -4,11 +4,11 @@ title: Recovered-(RES)-sawtooth composition leg
 desc: |
   Formulation of the composition leg: the recovered (RES) sawtooth is
   regenerated independently with exact thresholds to 200,000 symbols
-  against a pinned SHA-256, a suffix automaton measures its exact
-  factor complexity at three horizons, and a symbol-flip mutation
-  must change the route-facing vector; the log-bounded-rho
-  hypothesis itself is tested by composition_proof.md, whose failure
-  is exit-determining for the composition.
+  against the expected SHA-256 of the computed word, a suffix automaton
+  measures its exact factor complexity at three horizons, and a
+  symbol-flip mutation must change the route-facing vector; the
+  log-bounded-rho hypothesis itself is tested by composition_proof.md,
+  whose failure is exit-determining for the composition.
 tags: []
 sources: []
 created: 2026-07-31T03:37:04Z
@@ -18,8 +18,8 @@ updated: 2026-07-31T03:37:04Z
 # Recovered-(RES)-sawtooth composition leg
 
 The recovered `(RES)` sawtooth is regenerated independently with exact
-`Fraction` thresholds to 200,000 parity symbols. The pinned expected
-SHA-256 is
+`Fraction` thresholds to 200,000 parity symbols. The expected SHA-256 of
+the computed word (a digest of the regenerated symbols, not of any file) is
 
 `72335028b811c9c83c433a4537eba11a19c28c1b46e3dc98f1670b5f1b64aa5e`.
 

@@ -26,12 +26,11 @@ Conjecture*, Proceedings of the American Mathematical Society **134**
 [10.1090/S0002-9939-06-08567-4](https://doi.org/10.1090/S0002-9939-06-08567-4).
 Inspected version: the
 [author-posted revision](https://monks.scranton.edu/files/pubs/SufficiencyRev4.pdf)
-(11 pages, PDF dated 11 August 2005; page numbers below refer to it). The
-inspected file is bundled as the
-[author-posted revision](monks_2006_ap_sufficiency.pdf): SHA-256
-`08b71214f38860e8d9f20b721b79746a4c713c5e02be41d7b3c492825a94ec3c`,
-226,333 bytes. The version of record was not inspected. No redistribution
-license has been verified.
+(11 pages, PDF dated 11 August 2005; page numbers below refer to it). Held as
+[monks_2006_ap_sufficiency.pdf](monks_2006_ap_sufficiency.pdf): 226,333 bytes,
+SHA-256 `08b71214f38860e8d9f20b721b79746a4c713c5e02be41d7b3c492825a94ec3c`.
+The version of record was not inspected. No redistribution license has been
+verified.
 
 ## Digest and reading status
 

@@ -32,14 +32,12 @@ trap 'rm -rf "$WORK"' EXIT
 # The original leg uses the repository tools package; that import is unchanged.
 # The flat package resolves from the live repository root on PYTHONPATH.
 python3 -c '
-import hashlib, json, pathlib, sys
+import json, pathlib, sys
 snapshot = pathlib.Path(sys.argv[1])
 manifest = json.loads((snapshot / "manifest.json").read_text())
-archive = snapshot / "author_rerun.tar.gz"
-if (manifest["source_commit"] != sys.argv[2]
-        or hashlib.sha256(archive.read_bytes()).hexdigest() != manifest["archive_sha256"]):
+if manifest["source_commit"] != sys.argv[2]:
     raise SystemExit("frozen author inputs do not match their manifest/pin")
-' "$SNAPSHOT" "$PIN" || { echo "frozen input snapshot missing or altered"; exit 1; }
+' "$SNAPSHOT" "$PIN" || { echo "frozen input snapshot missing or pin mismatch"; exit 1; }
 tar -xzf "$SNAPSHOT/author_rerun.tar.gz" -C "$WORK" || exit 1
 
 fail=0

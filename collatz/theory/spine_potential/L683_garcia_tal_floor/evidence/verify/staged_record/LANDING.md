@@ -1,7 +1,7 @@
 ---
 name: theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/LANDING
 title: L683 kernel triple — audited author record
-desc: Byte identity, statement correspondence, and scope of the L683 Lean triple's author record, retained with its independent fidelity audit.
+desc: Identity, statement correspondence, and scope of the L683 Lean triple's author record, retained with its independent fidelity audit.
 tags: []
 sources: []
 created: 2026-08-05T01:06:43Z
@@ -11,9 +11,9 @@ updated: 2026-09-05T00:54:50Z
 # L683 kernel triple — audited author record
 
 Landed at `lean/Collatz/SpinePotential/L683_GarciaTalFloor/` (eight modules,
-digests in `LANDED_DIGESTS.sha256` beside this note — the RESOLVE-adjudicated
-FIXED byte-set, whose comment-only delta from the canonical set is
-machine-proven elaboration-invisible). The corresponding declaration is
+as landed at commit `0c557eaa` — the RESOLVE-adjudicated FIXED byte-set,
+whose comment-only delta from the canonical set is machine-proven
+elaboration-invisible). The corresponding declaration is
 `Collatz.L683.claim`; attaching that declaration alone warrants no tier.
 
 The author record refers to commit `830b9788`; its checks covered both the
@@ -22,10 +22,9 @@ canonical and comment-corrected byte sets. Re-run `lake build` and
 on cached gate results. Statement correspondence was examined through three
 independent blind transcriptions from the row (CONVERGE's,
 the attack-inherited probes, and the REVIEW seat's `ReviewProbe706.lean`,
-adopted into this record beside this note with its digest appended to
-`LANDED_DIGESTS.sha256` — claim inhabits the transcription and
-`statement` equals it by kernel `rfl`); seven negative controls across four
-seats, each failing with the printed mismatch.
+adopted into this record beside this note — claim inhabits the
+transcription and `statement` equals it by kernel `rfl`); seven negative
+controls across four seats, each failing with the printed mismatch.
 
 This author record predates the independent whole-statement fidelity audit
 and by itself warrants no tier. The mathematical correspondence is recorded in

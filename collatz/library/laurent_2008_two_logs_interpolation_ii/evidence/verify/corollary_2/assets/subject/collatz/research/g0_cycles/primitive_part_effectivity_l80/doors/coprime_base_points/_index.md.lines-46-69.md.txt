@@ -1,0 +1,24 @@
+**Source reading.** [[library/laurent_2008_two_logs_interpolation_ii/corollary_2|Laurent's original Corollary 2 and Table 1 constants]]
+records the source hypotheses and general bound. That statement-only reading
+checks neither the specialization and its logarithm comparisons nor the
+uniformity, beta0 and primitive-part assertions below; the source proof remains
+unchecked.
+
+**What the known tools give, and where each stops.** Two-log
+linear-forms bounds give the margin side: Laurent's explicit
+two-logarithm theorem (Acta Arith. 133 (2008), Corollary 2 with
+its published constant table) instantiates literally at
+Lambda = k ln 3 - n ln 2 with (b1, alpha1, b2, alpha2) =
+(n, 2, k, 3), D = 1, giving
+log |Lambda| >= -C2(m) (max{log(n/log 3 + k) + 19/50, m})^2 log 3
+with C2(10) = 252/10 down to C2(30) = 179/10 -- an effective,
+uniform-in-(n, k) lower bound on the window margin. Through
+D(1) = 3^k (e^Lambda - 1) this bounds D(1) from below by
+3^k exp(-O(log^2(n + k))) on every window ray at once: it
+certifies that the closeness parameter beta0 of L80(ii) tends to
+1 uniformly along the window, which sharpens theta(g) for every
+g >= 2 without per-ray computation. But it says nothing about how
+D(1)'s mass distributes over primes -- it bounds the size of
+D(1), not its primitive content. On L80's own proof path this
+input is not consumed: the certified-sandwich computation of (iii)
+pins beta0 exactly on the specific first directions, Baker-free.

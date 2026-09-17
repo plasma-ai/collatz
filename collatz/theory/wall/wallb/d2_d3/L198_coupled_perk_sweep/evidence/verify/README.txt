@@ -52,7 +52,7 @@ comparisons (e.g. the bound v <= 2 + log2(K+1) is checked as
   from committed bytes preserved in `../assets/frozen_author_rerun/`
   (author program + tools import closure and installation metadata)
   into an isolated venv. The manifest records the original paths and
-  hashes at the pin; the old Git object is not needed.
+  Git blobs at the pin; the old Git object is not needed.
 
 **No leg is decoration.** `run_all.sh` re-runs legs 1-4 under
 `MUTATE=1`, which flips one expected constant per leg (wrong traversal

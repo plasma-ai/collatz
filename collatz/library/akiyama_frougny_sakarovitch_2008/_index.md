@@ -61,12 +61,12 @@ CNRS/JSPS contract 13 569, and by the 'ACI Nouvelles Interfaces des
 Mathématiques', contract 04 312. April 7, 2006 and in revised form January
 7, 2007". The inspected copy is the file linked from Christiane
 Frougny's publication list at IRIF
-(`https://www.irif.fr/~cf/publications/IJM.pdf`), held here as
+(`https://www.irif.fr/~cf/publications/IJM.pdf`). Held as
 [akiyama_frougny_sakarovitch_2008.pdf](akiyama_frougny_sakarovitch_2008.pdf):
 332,237 bytes, SHA-256
-`be565d942d178a512d46fdd499db427737b951082bb218a97ad1970e963329a7`, 39
-pages carrying the journal's running heads and printed page numbers 53–91
-(PDF page n is printed page n + 52), dvips/Ghostscript output with a
+`be565d942d178a512d46fdd499db427737b951082bb218a97ad1970e963329a7`. It has
+39 pages carrying the journal's running heads and printed page numbers
+53–91 (PDF page n is printed page n + 52), dvips/Ghostscript output with a
 reliable text layer. The publisher's file was not inspected. The copy
 carries no printed usage notice on the pages read.
 

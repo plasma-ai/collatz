@@ -35,16 +35,15 @@ equivalent:
 ## Proof and use
 
 **Read status: claims checked; proof not verified.** Read on the page
-image of page 12 of arXiv v2 (SHA-256 `e8525092…`); same label and wording
-in the v1 text layer. The print derives it "from Theorem 4.2.6 and
-Corollary 4.2.4". Corollary 4.2.4 (page 11) is the sufficiency, from
-Theorem 4.2.3 and Lemma 4.2.2. Theorem 4.2.6 (page 12) is the necessity:
-its proof rewrites (i) as C*(T_1, T_2)′ = CI, equivalently as the
-commutant's projections being {0, I}, and shows for a projection Q in the
+image of page 12 of arXiv v2; same label and wording in the v1 text layer. The
+print derives it "from Theorem 4.2.6 and Corollary 4.2.4". Corollary 4.2.4 (page
+11) is the sufficiency, from Theorem 4.2.3 and Lemma 4.2.2. Theorem 4.2.6 (page
+12) is the necessity: its proof rewrites (i) as C*(T_1, T_2)′ = CI, equivalently
+as the commutant's projections being {0, I}, and shows for a projection Q in the
 commutant that Q e_1 ∈ {0, e_1} (Lemma 4.2.5, page 11, using
 T_2^2 T_1 e_1 = e_1) and that, under the conjecture, every e_n is
-(T_{i_1} ⋯ T_{i_k})* e_1 for the word carrying n to 1, so Q is 0 or I.
-None of this is verified here.
+(T_{i_1} ⋯ T_{i_k})* e_1 for the word carrying n to 1, so Q is 0 or I. None
+of this is verified here.
 
 In the corpus,
 [[research/wall/foundations/no_affine_linearization_l66/leads/mori_reducing_subspaces/_index|L66's

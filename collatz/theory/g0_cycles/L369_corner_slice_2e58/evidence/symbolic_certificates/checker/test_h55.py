@@ -170,10 +170,6 @@ class H55Controls(unittest.TestCase):
         m = copy.deepcopy(self.partial)
         m['constants']['T220'] = str(self.constants.T220 + 1)
         self.reject_manifest(m, 2, 're-executed')
-        c = check.derive_constants()
-        c.dependency_sha256['corner_kernel.py'] = '0' * 64
-        with patch.object(check, 'derive_constants', return_value=c):
-            self.reject_manifest(self.partial, 2, 'dependency SHA256')
 
     def test_forcing_endpoint_depth_and_alpha_faults(self):
         m = copy.deepcopy(self.controlled)

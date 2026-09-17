@@ -36,17 +36,13 @@ ones-positions `a_0 < a_1 < …`. From the carry recursion,
 
 **the corpus's 2-adic seed IS the Bernstein/Bernstein–Lagarias conjugacy
 Φ, verbatim, term by term** — Bernstein 1994's expansion (Proc. AMS
-121(2) 405–408, PDF SHA-256
-`6b17ddffb41416fb04dc0cba487a9c042a1186f40ae1a5d330b83f96770a3562`) and
-Bernstein–Lagarias 1996 eq. (1.6) (Canad. J. Math. 48, 1154–1169,
-retypeset PDF SHA-256
-`13b45ce8f71e107a60a5c2193ba6b781c753ffc701953d19f0dc440da934a525`),
-with `Φ⁻¹(x) = Σ_i (T^i(x) mod 2)·2^i` their (1.5), `Φ(x) ≡ x (mod 2)`
-their (1.4), and solenoidal = 2-adic isometry their Appendix A. The
-residue stream `R_N` is the solenoidal truncation of Φ; the access bit
-is the N-th binary digit of Φ(z); tape-finiteness of `ν(w)` is "Φ(z) is
-a nonnegative integer". Machine check: four seeds, 120 letters, zero
-mismatches
+121(2) 405–408) and Bernstein–Lagarias 1996 eq. (1.6) (Canad. J. Math.
+48, 1154–1169), with `Φ⁻¹(x) = Σ_i (T^i(x) mod 2)·2^i` their (1.5),
+`Φ(x) ≡ x (mod 2)` their (1.4), and solenoidal = 2-adic isometry their
+Appendix A. The residue stream `R_N` is the solenoidal truncation of Φ;
+the access bit is the N-th binary digit of Φ(z); tape-finiteness of
+`ν(w)` is "Φ(z) is a nonnegative integer". Machine check: four seeds,
+120 letters, zero mismatches
 ([[research/spine_potential/g1_tower_kill_l527/routes/sparse_bank_stratification/evidence/_index|the stratification route's evidence]],
 PROBE 1).
 
@@ -58,9 +54,8 @@ PROBE 1).
 - The OPEN half — rational seed ⟹ eventually periodic word — CONTAINS
   TIF\*: TIF\* is its slice `{seed ∈ Z_{≥1}} ∩ {word has DIV* ∧ H1}`.
   No published partial result on any slice exists beyond density floors
-  (Monks–Yazinski 2004, Discrete Math. 275, 219–236, PDF SHA-256
-  `3fcf49c2e0a24a65c6ed11cd25d34964e4949e26e6a381181c5e6d6ae31ed7e1`,
-  Thm 2.7(b): a divergent rational 2-adic's word has liminf ones-density
+  (Monks–Yazinski 2004, Discrete Math. 275, 219–236, Thm 2.7(b): a
+  divergent rational 2-adic's word has liminf ones-density
   `≥ ln2/ln3` — DIV\*∧H1 words satisfy it, so density yields no
   contradiction) and cycle exclusions (bounded depth — the other side
   of H1).

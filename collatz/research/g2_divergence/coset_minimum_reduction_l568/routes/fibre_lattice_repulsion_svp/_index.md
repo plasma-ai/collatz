@@ -14,7 +14,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp
@@ -22,8 +22,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/_index|evidence/]]: The executed fourteen-row SVP/LLL probe record: FORMULATION.txt
-(pre-registered, byte-exact, sha256
-6c0d9a7e10b9463e9c9da4e9add160cc367a84a7c4e87aa89bd295248ef3c4ee),
+(pre-registered, byte-exact),
 the proved-mode driver (svp_probe.py, fpylll 0.6.4, exits 1 by design
 on falsification — verdict fields are the record), the independent
 stdlib re-verifier (verify_certificates.py), and the exhaustive 46075
@@ -58,7 +57,7 @@ model `C_model = 2λ_π²4^L/q` within 7%, the two period-8 rows tight
 fair share is the bounded-height relation lattice
 `Λ_u = {(x,ν) : Σ_i x_i·(u·2^{e_i} mod 2^{2S}) ≡ ν (mod 2^{2S})}` in
 dimension 2L+1. The pre-registered probe (evidence/, formulation
-sha-pinned) ran proved-mode LLL/SVP on the naive box
+pre-registered in FORMULATION.txt) ran proved-mode LLL/SVP on the naive box
 (`|x_i| ≤ D_i − 1`, `|ν| ≤ ⌊q/2⌋`) at the twelve decided order-import
 rows plus the period-20 row at r = 0, 1: **naive-box short vectors
 exist on 13 of 14 rows** (exact-integer recovery, direct congruence and

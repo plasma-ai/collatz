@@ -32,6 +32,9 @@ import tempfile
 
 FROZEN_COMMIT = "cc80536bce517002b68f5ef7319a0ccdbaa940da"
 CLAIM_PATH = "math/g0_cycles/L573_m92_sparse_comb_conductor_sieve"
+# Digest of the regenerated 337,650-row class table: the expected value
+# of a deterministic computation shared with the author evidence, not a
+# pin of a repository file (the table is regenerated, never committed).
 EXPECTED_TABLE_DIGEST = (
     "ef716079c10408d1b3d671323c19993f767e025ed27025aecbe46c7aa2af3cef"
 )
@@ -794,7 +797,7 @@ def run_controls(
 
     invalid_digest = "0" + EXPECTED_TABLE_DIGEST[1:]
     controls.check(
-        "CONTROL FLIPPED Leg F: invalid digest pin rejects generated table",
+        "CONTROL FLIPPED Leg F: corrupted expected table digest rejects table",
         class_data["digest"] != invalid_digest
         and class_data["digest"] == EXPECTED_TABLE_DIGEST,
     )

@@ -1,37 +1,25 @@
 #!/usr/bin/env python3
 """Exact checks for the card-ready linear-forms import draft.
 
-This driver checks source bytes, specialization algebra, exact logarithm
+This driver checks specialization algebra, exact logarithm
 intervals at named near-convergents, degeneracy exclusions, and planted false
 bounds.  It does *not* test Matveev's, Yu's, or Bugeaud--Laurent's theorems:
 those are imported as published.
 
 All mathematical decisions use integers or fractions.Fraction.  No floating
-point arithmetic is used.  The committed manifest (assets/SHA256SUMS) is
-always checked against the page's pins; byte verification of the frozen
-source PDFs additionally runs when --frozen names a directory holding them
-(they ride the mint packet until shelf placement).  --output defaults to
-output/results.json beside this file (disposable, regenerated on every run).
+point arithmetic is used.  The source PDFs are held on their library cards
+and are not read here.  --output defaults to output/results.json beside this
+file (disposable, regenerated on every run).
 """
 
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import math
 from fractions import Fraction
 from pathlib import Path
 
-
-PINS = {
-    "arxiv_1707.07229v1.pdf":
-        "9af6c7636eed929d8e24008d2969da3718ed53cf7091daf15d09dd7dd585dcef",
-    "de_weger_1989_cwi_tract_65.pdf":
-        "581a3632f6b2467282bc912dc3d1a6ee651d3df011fe0e50518487e21e38499c",
-    "bugeaud_laurent_1996_padic_distance_powers.pdf":
-        "6eb97121480918ce93b957d26e6f2817779478aecc7debe17c5551f9de1a7318",
-}
 
 YU_TABLE = {
     "n": [2, 3, 4, 5, 6, 7, 8],
@@ -39,14 +27,6 @@ YU_TABLE = {
     "C1_3": [167881, 104028, 81486, 69657, 62243, 57098, 116055],
     "C1_prime": [87055, 53944, 42255, 36121, 32276, 24584, 311077],
 }
-
-
-def sha256(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as fh:
-        for chunk in iter(lambda: fh.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def log_ratio_bounds(num: int, den: int, terms: int = 180) -> tuple[Fraction, Fraction]:
@@ -107,32 +87,12 @@ def ceil_log2_ratio(num: int, den: int) -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--frozen", type=Path, default=None,
-                        help="directory holding the frozen source PDFs")
     parser.add_argument("--output", type=Path, default=None)
     args = parser.parse_args()
     out_path = args.output or Path(__file__).with_name("output") / "results.json"
 
     checks: dict[str, bool] = {}
     details: dict[str, object] = {}
-
-    # Source provenance: the committed manifest must match the page pins;
-    # source bytes are verified when the frozen copies are supplied.
-    manifest = Path(__file__).with_name("assets") / "SHA256SUMS"
-    pin_lines = {
-        line.split(maxsplit=1)[1]: line.split(maxsplit=1)[0]
-        for line in manifest.read_text().splitlines()
-        if line.strip()
-    }
-    checks["source_manifest_matches"] = pin_lines == PINS
-    if args.frozen is not None:
-        got_hashes = {name: sha256(args.frozen / name) for name in PINS}
-        checks["source_sha256_pins"] = got_hashes == PINS
-        details["source_hashes"] = got_hashes
-    else:
-        details["source_bytes_verified"] = (
-            "SKIPPED: frozen PDFs not supplied (--frozen); pins ride the page"
-        )
 
     # Exact log brackets used by the display derivation.
     ln2_lo, ln2_hi = log_ratio_bounds(2, 1)
@@ -297,9 +257,8 @@ def main() -> int:
     payload = {
         "all_pass": all_pass,
         "arithmetic": "integers and fractions.Fraction only",
-        "scope": ("finite checks certify the committed manifest pins and "
-                  "displayed specializations, not the imported theorems; "
-                  "source bytes are verified only under --frozen"),
+        "scope": ("finite checks certify the displayed specializations, "
+                  "not the imported theorems"),
         "checks": checks,
         "details": details,
     }

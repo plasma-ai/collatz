@@ -196,7 +196,7 @@
   {
    "name": "I4: k >= 3 band crossings all breach (monotone rise; worst is j=3)",
    "pass": true,
-   "detail": "2^9/3^3 = 512/27 = 18.96 > theta*1250/267 = 4.68"
+   "detail": "2^9/3^3 = 512/27 = 18.96... > theta*1250/267 = 4.68..."
   },
   {
    "name": "I4: 3^53 > 2^84 certificate",
@@ -259,9 +259,5 @@
    "detail": "18th-decimal gap = 2"
   }
  ],
- "verdict": "FAIL",
- "sources_sha256": {
-  "lemmas.md": "27dae15224d2e447fdebc40949d286e6004dbb584db32910bf8db95c5f1aab3e",
-  "lead_page": "741a31edc4aad2734120fde61089da4103f7f254605adff7cbd65af31f50f8c8"
- }
+ "verdict": "FAIL"
 }

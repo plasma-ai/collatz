@@ -6,14 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-11T10:16:57Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # library/mahler_1968_powers_three_halves
 
 [[library/_index|..]]
 
-[[library/mahler_1968_powers_three_halves/evidence/_index|evidence/]]: Retained source-review records and custody assets for Mahler's paper.
+[[library/mahler_1968_powers_three_halves/evidence/_index|evidence/]]: Retained source-review records and preserved reviewed pages for Mahler's paper.
 
 [[library/mahler_1968_powers_three_halves/mahler_1968_powers_three_halves.pdf|mahler_1968_powers_three_halves.pdf]]: ...
 

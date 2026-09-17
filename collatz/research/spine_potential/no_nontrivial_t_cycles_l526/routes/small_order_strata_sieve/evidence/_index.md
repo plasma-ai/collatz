@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T06:34:56Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T02:51:59Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence
@@ -15,10 +15,10 @@ updated: 2026-09-05T00:54:50Z
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/_index|..]]
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bcz_gcd_mass_ledger/_index|bcz_gcd_mass_ledger/]]: The extended corner scan and radical-mass ledger: probe.py finds
-G_d = 1 for all d <= 100000 (reproducing the committed 20000-prefix
-digest); aggregate_audit.py independently confirms via one gcd
-against the exact 2,084,082-bit product of all H_d, with a
-planted-conductor control. Exit 0 = green.
+G_d = 1 for all d <= 100000 (reproducing the digest of the computed
+G_d sequence through d = 20000); aggregate_audit.py independently
+confirms via one gcd against the exact 2,084,082-bit product of all
+H_d, with a planted-conductor control. Exit 0 = green.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/small_order_strata_sieve/evidence/bilinear_gcd_strip/_index|bilinear_gcd_strip/]]: The bilinear plus-minus gcd identity probe: exact identity checks
 over exhaustive (c, e) boxes at five cells plus the twin, the

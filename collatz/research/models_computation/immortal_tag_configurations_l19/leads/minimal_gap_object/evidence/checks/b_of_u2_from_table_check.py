@@ -7,8 +7,7 @@ The filing plan commits the serialized table `u2_machine.json` (derived data)
 and never the thesis capsule, so the tracked check must read the table.
 
 Provenance of the table: Ivanov 2015, Sec. 5.2 and Appendix (HAL tel-01272318),
-transcribed capsule sha256 b7e39a9e5f9159dc4e85885c5c1fedd9c9c700652f72049501
-eb1d4679eaea54; serialized table sha256 recorded below and re-checked here.
+transcribed into the committed `data/u2_machine.json`.
 
 Input path is an argument (never `__file__`-relative): the caller passes the
 table's location as resolved from the evidence root.
@@ -20,18 +19,14 @@ Exit 0 iff every printed check passes.
 
 from __future__ import annotations
 
-import hashlib
 import json
 import sys
 from pathlib import Path
 
-TABLE_SHA256 = "349bf830b9d27b89800f1f9b680c0078c6d2a5ccdddca7b1b0cd301f015dada2"
 KASCAK = 396
 
 src = Path(sys.argv[1]).resolve()
-raw = src.read_bytes()
-digest = hashlib.sha256(raw).hexdigest()
-rows = json.loads(raw)
+rows = json.loads(src.read_bytes())
 
 # --- canonical rows: op in {I, D, H}, counter, ordered targets --------------
 mach: dict[int, tuple] = {}
@@ -87,8 +82,6 @@ checks = {
         states == list(range(1, 279)),
     "every target is a state":
         all(t in mach for q in states for t in succ(q)),
-    "table digest matches the recorded provenance pin":
-        digest == TABLE_SHA256,
     "(A) refinement and (B) greatest fixed point agree on the class count":
         len(blocks) == len(gfp),
     "(A) and (B) induce the same partition":
@@ -112,7 +105,7 @@ checks = {
         6 * 65 < KASCAK and 6 * 66 == KASCAK,
 }
 
-print(f"table: {src.name}  sha256 {digest}")
+print(f"table: {src.name}")
 print(f"census: {census}  total {len(states)}")
 print(f"(A) refinement: {len(blocks)} classes in {rounds} rounds")
 print(f"(B) greatest fixed point: {len(gfp)} classes")

@@ -49,7 +49,8 @@ definition-first word rebuilds; `postprocess.py` reconstructs every
 in-window survivor exactly and tests every equality (zero);
 `semantic_reference.py` is an independent exhaustive implementation
 reproducing all tallies, both pin minima, and the survivor-key
-digests. `census.json` carries the tallies (12,752 valid / 4,032
+digests (`survivor_key_sha256`, the digest of the sorted computed
+survivor keys). `census.json` carries the tallies (12,752 valid / 4,032
 in-window at (5, 4); 7,295,302 valid / 0 in-window at (7, 5));
 `survivors_j5.tsv` and `survivor_structure.json` carry the complete
 control-cell survivor record (`analyze_survivors.py` regenerates the

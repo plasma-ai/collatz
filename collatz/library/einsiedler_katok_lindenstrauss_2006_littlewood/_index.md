@@ -25,11 +25,9 @@ and the set of exceptions to Littlewood's conjecture*, Annals of Mathematics
 The inspected edition is [arXiv:math/0612721v1](https://arxiv.org/abs/math/0612721v1),
 December 22, 2006, with journal pagination. The
 [primary PDF](https://arxiv.org/pdf/math/0612721v1) is publicly accessible.
-The inspected version is retained unchanged as [source.pdf](source.pdf).
-
-Source pin (SHA-256):
-`8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36`
-(441,125 bytes).
+The inspected version is retained unchanged. Held as
+[source.pdf](source.pdf): 441,125 bytes, SHA-256
+`8f32c468132cc9cb3441beed933fb31a3dd2799a6ab46cc79c5050492b198a36`.
 
 **Read status: claims checked for Theorem 1.3 and Corollary 1.4, p. 515,
 and Theorem 1.5, p. 516**, with the definitions in Section 1.2. Their proofs

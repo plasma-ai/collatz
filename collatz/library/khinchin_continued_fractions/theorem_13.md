@@ -38,8 +38,8 @@ concerns an irrational alpha.
 
 **Read status: claims checked; proof not read.** Read on the page images
 of page 15 and of the restatement on page 20 of the held 1964 Chicago
-copy (SHA-256 `9fc6553d...`, identified on the source digest).
-Multiplied by q_k it reads |q_k alpha - p_k| > 1/(q_{k+1} + q_k).
+copy (identified on the source digest). Multiplied by q_k it reads
+|q_k alpha - p_k| > 1/(q_{k+1} + q_k).
 
 [[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_proof|L235]]
 records the same bound, "|q_n alpha - p_n| > 1/(q_n + q_{n+1}) = 1/s_n is

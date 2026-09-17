@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import sys
 import time
@@ -136,10 +135,6 @@ def validate_direct(
     }
 
 
-def digest(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--Ns", default="20,22,24")
@@ -196,9 +191,6 @@ def main() -> None:
         "DFS stack, excluding interpreter allocator overhead and the validation "
         "bitmask.  This is a design datum, not a corner-window certificate.\n"
     )
-    sums = args.out / "SHA256SUMS"
-    paths = [Path(__file__), csv_path, result_path, report]
-    sums.write_text("".join(f"{digest(x)}  {x.name}\n" for x in paths))
     print(json.dumps(result, indent=2))
 
 

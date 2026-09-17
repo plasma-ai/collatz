@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
-"""Reproduce the missing-Pi-0-2 finding on the exact frozen Lot A tree."""
+"""Reproduce the missing-Pi-0-2 finding on the exact frozen Lot A tree.
+
+The artifact root is a ``git archive`` extraction of the reviewed commit REV.
+Run from the repository root: the page and driver are compared byte-for-byte
+against ``git show REV:<path>``.
+"""
 
 from __future__ import annotations
 
 import argparse
-import hashlib
 import re
+import subprocess
 from pathlib import Path
+
+
+REV = "481aa091a36a0ab7c77f9bca3de595b024b3ff88"
 
 
 LOT_REL = Path(
@@ -18,8 +26,7 @@ EXPECTED_FILES = {
     "evidence/main.py",
     "evidence/run.log",
 }
-PAGE_SHA256 = "65f951daa22d73443d0cb2aacc70372a8de01b9fb6a18f0918bca854e60f3f08"
-MAIN_SHA256 = "2d7795da1aa32342e76c667ce9e5e20674b5610440bb872feda0be0380e412e8"
+AUTHENTICATED_FILES = ("_index.md", "evidence/main.py")
 PI02 = re.compile(
     r"(?:\bpi\b|Π)\s*(?:[-_^]\s*)?0\s*(?:[-_^]\s*)?2"
     r"|arithmetical\s+hierarchy",
@@ -27,8 +34,12 @@ PI02 = re.compile(
 )
 
 
-def digest(path: Path) -> str:
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+def frozen_bytes(relative: str) -> bytes:
+    return subprocess.run(
+        ["git", "show", f"{REV}:{LOT_REL.as_posix()}/{relative}"],
+        check=True,
+        capture_output=True,
+    ).stdout
 
 
 def main() -> int:
@@ -41,10 +52,9 @@ def main() -> int:
         raise SystemExit(
             f"frozen Lot A file inventory mismatch: got {sorted(files)!r}"
         )
-    if digest(lot / "_index.md") != PAGE_SHA256:
-        raise SystemExit("Lot A page digest does not match the commissioned pin")
-    if digest(lot / "evidence/main.py") != MAIN_SHA256:
-        raise SystemExit("Lot A evidence driver digest does not match the commissioned pin")
+    for relative in AUTHENTICATED_FILES:
+        if (lot / relative).read_bytes() != frozen_bytes(relative):
+            raise SystemExit(f"Lot A {relative} does not match its bytes at commit {REV}")
 
     hits: list[tuple[str, int, str]] = []
     for relative in sorted(EXPECTED_FILES):
@@ -58,8 +68,9 @@ def main() -> int:
         raise SystemExit("Pi-0-2 preamble is present; missing-carrier finding not reproduced")
 
     print(
-        "PASS missing-carrier reproduction: exact pinned Lot A inventory and "
-        "digests matched; no Pi-0-2 or arithmetical-hierarchy preamble occurs"
+        "PASS missing-carrier reproduction: exact frozen Lot A inventory matched "
+        f"and the page and driver equal their bytes at commit {REV}; "
+        "no Pi-0-2 or arithmetical-hierarchy preamble occurs"
     )
     print("negative control: any matching preamble line makes this harness exit nonzero")
     return 0

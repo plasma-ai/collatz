@@ -42,11 +42,11 @@ Mathematics, Academia Sinica, Beijing; the paper is dedicated to the
 memory of V. G. Sprindžuk. The inspected copy is the scan in the
 Polish digital mathematics library
 (`http://matwbn.icm.edu.pl/ksiazki/aa/aa53/aa5321.pdf`, the file the
-journal's IMPAN record for the DOI links), held here as
+journal's IMPAN record for the DOI links). Held as
 [yu_1989_linear_forms_padic_logarithms.pdf](yu_1989_linear_forms_padic_logarithms.pdf):
 7,153,029 bytes, SHA-256
-`5c685fc1a6e0516ff1e58b72919f24b858728b7f5306b9655749bd82423f3e78`, 41
-PDF pages with two printed pages per PDF page and no text layer. PDF page
+`5c685fc1a6e0516ff1e58b72919f24b858728b7f5306b9655749bd82423f3e78`. It has
+41 PDF pages with two printed pages per PDF page and no text layer. PDF page
 1 carries the fascicle's contents page ("Conspectus materiae tomi LIII,
 fasciculi 2") and page 107; PDF page k ≥ 2 carries pages 2k + 104 and
 2k + 105, so Theorem 1 (pages 109–110) sits on PDF pages 2 and 3.

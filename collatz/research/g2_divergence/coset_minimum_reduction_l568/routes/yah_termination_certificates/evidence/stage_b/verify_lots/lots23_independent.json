@@ -25,11 +25,6 @@
       "route_conditional": true,
       "tail_hypotheses_named": true,
       "termination_is_hypothesis": true
-    },
-    "source_sha256": {
-      "DOOR_BRIDGE_FORMULATION.md": "f03cd0d7aa132c0c292883f1237e4b3cb1826a2e6acaa6ef9236b9653f7ff0c6",
-      "DOOR_BRIDGE_SCOPE.md": "e076071e1cdee6b89ff5439390e17b1f9d8d6f1acedbfbca74e0b1195f4e83f9",
-      "_index.md": "12786cc514865b6d62dea4d2dfde7dcc896bc397d642b7c4d247f02fe36fb6bd"
     }
   },
   "pin": "a03277ade1b38b89edc7461f06bce916bc1067aa",

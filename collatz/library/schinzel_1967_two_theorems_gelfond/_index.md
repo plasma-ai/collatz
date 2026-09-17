@@ -23,7 +23,7 @@ modulus estimates, with complete opening parameters and dependence cases.
 
 A. Schinzel, *On two theorems of Gelfond and some of their applications*, Acta Arithmetica 13(2) (1967), 177–236.
 
-[Public bibliographic record](https://doi.org/10.4064/aa-13-2-177-236). Journal scan in facing-page spreads; journal year verified on the printed title page. The inspected encoding is pinned by SHA-256 `6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2` (3,268,911 bytes). The scan is retained unchanged as [source.pdf](source.pdf), with 31 physical file pages. Page references use printed journal pagination. File page 1 contains the title page on the right (printed p. 177, unnumbered on that title page), beside p. 176 of the preceding article; file page 2 contains pp. 178–179, and file page 3 contains pp. 180–181. The header of p. 236 is visible on the left of file page 31. These locators distinguish the article's printed range from the surrounding spread content.
+[Public bibliographic record](https://doi.org/10.4064/aa-13-2-177-236). Journal scan in facing-page spreads; journal year verified on the printed title page. Held as [source.pdf](source.pdf): 3,268,911 bytes, SHA-256 `6fa976083c6bf2846209d5fa58cc71cca9be04d0cfdb514d6d5c549b08fec9d2`. The scan is retained unchanged, with 31 physical file pages. Page references use printed journal pagination. File page 1 contains the title page on the right (printed p. 177, unnumbered on that title page), beside p. 176 of the preceding article; file page 2 contains pp. 178–179, and file page 3 contains pp. 180–181. The header of p. 236 is visible on the left of file page 31. These locators distinguish the article's printed range from the surrounding spread content.
 
 ## Digest and reading status
 

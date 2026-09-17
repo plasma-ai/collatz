@@ -56,8 +56,10 @@ exactly as [[theory/g2_divergence/L393_exact_factorization/_index|L393]] defines
 
 ## The composition (imported, then verified)
 
-Source: Garcia–Tal (1999), the six-page published proof of the collision-free-transversal density theorem for generalized `3n+1` maps (source pinned: official PDF SHA-256 `dc2ab0a006bd…d5c51dd8`, held byte-frozen on [[library/garcia_tal_1999_dossier/_index|the library's custody dossier card, proof verified for GT(6) at (3, 2)]],
-13/13 manifest payloads verified at adjudication).
+Source: Garcia–Tal (1999), the six-page published proof of the
+collision-free-transversal density theorem for generalized `3n+1` maps (the
+PDF is held on [[library/garcia_tal_1999_dossier/_index|the library card,
+proof verified for GT(6) at (3, 2)]]).
 
 1. For the Hasse-map family with parameters `(M, d)`, `M < d^{d/(d-1)}`,
    synchronized collision equivalence (`u ~ v` iff some `r` has
@@ -79,7 +81,7 @@ Source: Garcia–Tal (1999), the six-page published proof of the collision-free-
 ## Verification record
 
 The composition survived an independent, isolated, fresh-context verification
-pass on a frozen dossier: all six rungs held (source
+pass on the held dossier: all six rungs held (source
 fidelity against the published glyphs; the theorem-to-orbit bridge; both
 convention seams; removal of the unread Heppner dependency by a full-strength
 in-pass proof of the needed census; the fence duty including the ghost

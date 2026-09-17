@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-31T22:07:25Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/spine_potential/L683_garcia_tal_floor/evidence/verify
@@ -44,8 +44,7 @@ the commission; the sole question is statement fidelity.
 [[theory/spine_potential/L683_garcia_tal_floor/evidence/verify/staged_record/_index|staged_record/]]: The kernel node's staged L683 filing package, kept beside the
 fidelity audit that cross-checked it as permitted author record:
 the landing record for the Lean triple, the staged README, the
-review probe, the statement-correspondence note, and the landed
-digests.
+review probe, and the statement-correspondence note.
 
 ***
 
@@ -59,3 +58,20 @@ surfaces against the pinned L683 ledger row at frozen commit
 The report retains the admitted subject, independence assessment, exact
 statement correspondence, mathematical findings, and verdict as the durable
 corpus-local record.
+
+`docket_check.py`, the audit's static checker, reads a `git archive`
+extraction of the frozen commit and the corrected author record in
+`staged_record/`; the report's recipe gives the invocation. It requires the
+frozen Lean surfaces verbatim (shortcut map, actual-clock divergence,
+odd-time subtype, reciprocal, both conclusions, the rigid claim), scans the
+explicit import closure for banned proof tokens, and resolves every locator
+the author record states: the `| L683 |` ledger row with its filed phrases,
+the shortcut-map line, the committed WHOLE-STATEMENT PIN inhabited by
+`claim`, the adopted review probe's transcription with its kernel `rfl`, and
+a rerun command naming only committed bytes. With `--self-test` it deletes
+the full-orbit conjunct in memory and requires its own rejection. The four
+locator defects the report exhibits belong to the original author record,
+preserved in the archive under `evidence/assets/original_author_record/`;
+the corrected record cites the generated ledger by row rather than by line
+number, so the checker verifies that row citation and rejects any line
+locator into the ledger.

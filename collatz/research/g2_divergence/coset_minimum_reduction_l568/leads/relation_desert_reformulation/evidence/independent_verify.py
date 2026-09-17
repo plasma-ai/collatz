@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 from math import gcd, isqrt, prod
 from pathlib import Path
@@ -205,7 +204,6 @@ def main() -> None:
     assert mutation_rejected
     verification = {
         "probe": "independent_relation_lattice_verification",
-        "input_sha256": hashlib.sha256(args.input.read_bytes()).hexdigest(),
         "rows_checked": len(result["rows"]),
         "all_basis_relations_and_gauss_certificates_pass": True,
         "short_relation_keys_reproduced": short_keys,

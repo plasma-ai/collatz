@@ -1,0 +1,113 @@
+# Korec source-statement fidelity review
+
+**Decision: PASS — focused source-statement fidelity.** Refutation-failed for the commissioned fidelity assertions: no concrete misstatement, omitted statement condition, erroneous attribution/location, unsupported scope upgrade, or inadequate qualification was found in the selected comparisons. This decision concerns the exact frozen text below. It awards no independent tier and makes no mathematical-truth or proof-verification claim.
+
+The commissioned examination is complete. This is the final report for private filesystem delivery. The atomically published `handoff.ready.json` identifies the frozen report, source map and keeper files by exact path, size and SHA-256; it is the package publication record.
+
+## Subject, reviewer and assumptions
+
+Reviewer: the isolated Codex session commissioned for this examination. The accepted deployed route is `gpt-6-astra`, effort `max`, with agents disabled. No delegation occurred.
+
+Frozen revision: `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`. The question is whether the two Korec source pages and the selected Korec source-facing consumer clauses distinguish literal primary statements, explicitly labeled elementary convention translations, and unread or unverified coverage.
+
+The full source-page subjects are `collatz/library/korec_1994_density_estimate/_index.md` (72 lines) and `collatz/library/korec_1994_density_estimate/theorem_1.md` (115 lines). Digest lines 69–72 are assessed only for their explicit qualification of the contextual sharper_constants/L71 links; their targets and mathematical descriptions are not judged.
+
+Only inclusive lines 90–111 of `collatz/theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and lines 21–30 of `collatz/library/reading_routes.md` were read. The subject clauses are the Korec attribution/statement/qualification within L32 lines 104–108 and reading-route lines 25–29. L32 lines 90–91 give map/domain context and 109–111 comparison-use context. The finite-stopping-time words preceding Korec in line 104, membership/axiom/proof assertions, other-paper claims, and the Tao transition remain outside the verdict. No linked target was followed.
+
+The sole primary is `collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf`, 383521 bytes. Exactly one-based PDF pages 1–6 were independently rendered and displayed. All six were permitted source context; the selected fidelity assessment remains Theorem 1/display (2), necessary explicit definitions, literal source-facing attributions and qualifications, elementary convention translations, and location labels.
+
+The held primary supplies statements and explicit definitions, not an assumed proof warrant. Ordinary elementary meanings of powers, logarithm notation and finite-set density changes are used only for the convention checks expressly commissioned. The source theorem, lemmas, proofs and examples are not independently established; L32's argument and actual dependencies are not audited. No inherited reading status or claim standing is treated as acceptance.
+
+## Exact inputs and reconstruction
+
+`inputs/INPUT_MANIFEST.json` is an exact keeper copy of the commissioned input manifest. `inputs/OPERATING_INPUTS.json` is an exact copy of the accepted deployed-identity manifest, with every listed deployed file checked against it.
+
+All 12 Git-input paths were obtained using a selected-path `git archive` at the full pin. Their whole-file SHA-256, byte counts, Git blob SHA-1 and modes matched the manifest before content was displayed. For each excerpt-only input, whole bytes were processed mechanically in memory, using `splitlines(keepends=True)` and joining `[first_line-1:last_line]`; excluded text was neither displayed nor persisted. Only the named excerpt bytes were written, with original range labels and independently computed excerpt hashes. `SOURCE_MAP.md` records the identities and ranges. `inputs/frozen/` preserves these full or excerpt-only inputs without newline normalization.
+
+`reconstruct_inputs.py` reproduces this mechanical extraction from an ordinary clone containing the pinned commit. From this package directory, run:
+
+```sh
+python3 reconstruct_inputs.py --repo /path/to/ordinary/clone --output /path/to/new/extraction
+```
+
+The script uses only the standard library and selected Git objects; it does not run repository code, consult the network, render a PDF, display subject prose, or establish mathematical truth. The output path must not exist. Keeper input bytes also remain available if the historical Git object later becomes unavailable; their identity does not depend on a private author worktree.
+
+## Eligibility and isolation
+
+This review context has neither authored nor helped construct the subject and contains no prior author/collaborator discussion or prior-review material. This is the reviewer's attestation about its actual session, not a claim to have independently audited host/provider telemetry. No author's live content, plans, handoff, scratch, images, private root notes, intake material, other jobs, inbox, activity feed, or sibling verdict has been consumed. No known out-of-packet exposure has occurred.
+
+Before operating-file content reads, the actual review worktree HEAD was checked against the full pin. All seven allowed worktree operating-file byte identities matched the frozen manifest, and all 10 deployed operating files matched the separate accepted identity manifest. The charter's column-zero full `pin:` line, the template source/path and pin record, and all three steps were checked. The recorded template is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`.
+
+The deployed configuration has `backstop: false`, `blind: true`, `sealed: true`, `local: true`, `sync: false`, `detached: false`, zero depth/children/descendants, one iteration and no step retries. It names the required source-base branch. Its model/effort and agent-disable flags match the accepted settings; the steps have no agent/model/effort/provider override, and the WORK frontmatter records the commissioned 45-minute timeout. The reviewer honored the nearer limit reported by the native remaining-time command. The reviewer did not inspect `.codex/config.toml`, credentials, or credential symlink targets. Operator-owned pre-init/pre-start source-base cleanliness and hidden CLI settings were not independently inspected; the reviewer's observations are limited to the accepted manifest, the allowed deployed files, and actual HEAD.
+
+The reviewer's first post-start, PREPARE-close, WORK-entry, WORK-close, COMMIT-entry and COMMIT-prepublication subscription checks all returned an empty table. The WORK-entry check occurred before substantive reading. An empty table supports isolation without establishing the exposure history. Before delivery, native queries were restricted to the reviewer's own subscription table and resources, plus permitted command help. The final own lifecycle finish is separately authorized after package publication. The global STOP marker was absent under exists-or-symlink checks. No node was initialized, started, retried, synchronized, unsealed, or delegated by this session, and no message was sent. No project file was edited and no project commit, merge, push, gate, hook, or station validator was run.
+
+## Actual reading and primary-render coverage
+
+Both source pages were read in full with their original line numbers, and each consumer was read only from its retained, byte-verified excerpt. `SOURCE_MAP.md` gives every original path, whole-file identity, retained range/hash and actual exposure. The digest's contextual link descriptions were visible within the permitted full-page read but were not assessed.
+
+The required operating material was read during PREPARE and remains in this same review session: the input/deployed manifests; verified deployed charter, configuration, template record, three steps and four named native operating skills; frozen README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md and campaign/guides/verification.md in full; and only the library holding-policy body at original lines 973–1016. Root AGENTS came from the harness and its frozen bytes were checked mechanically. No general operating link was followed. The short truncation in the first charter output was completed by a separate final-section display. Own continuation and generated records were read, not anyone else's private material.
+
+The reviewer generated six full-page PNGs with Poppler `pdftoppm` 26.07.0, arguments `-f 1 -l 6 -r 144 -png`. Each is 953 × 1350 pixels. All six were displayed at original detail, without crops. A bounded `pdfinfo -f 1 -l 6` invocation was processed mechanically for the total page-count field, which is six; other metadata was not displayed. No OCR or PDF text extraction was run. No other page or primary was exposed.
+
+The whole cover and journal-page prose were read as context; nonselected proof/example displays were context-scanned without algebraic verification or transcription. Page 2's definitions and Theorem 1 were read clause by clause. Page 3's discussion and lemma preparation, pages 4–5's proof text, page 5's example introduction, and page 6's examples, references and end matter were visible and context-read. That exposure did not become a proof or other-result truth assessment. The exact per-page distinction is recorded in the map and `renders/RENDER_MANIFEST.json`.
+
+The six independently generated images are retained unchanged under `renders/`. From this package directory, they can be reproduced into a new directory with:
+
+```sh
+mkdir new_renders
+pdftoppm -f 1 -l 6 -r 144 -png inputs/frozen/collatz/library/korec_1994_density_estimate/korec_1994_density_estimate.pdf new_renders/pdf
+```
+
+Image hashes identify the actual images used; another renderer version may produce different raster bytes. The retained PDF, page selection and render parameters reconstruct the visual subject independently of private author images.
+
+## Independent statement comparison
+
+On printed page 85 (PDF 2), the source explicitly declares the nonnegative integers as its domain, gives the shortcut map with odd branch `(3y+1)/2` and even branch `y/2`, and defines the zeroth iterate and recursive iteration for nonnegative indices. Its density definition counts members strictly below the cutoff and divides by the cutoff.
+
+In that convention, the source asserts: fix any real exponent strictly larger than `log_4 3`; the starting values for which there exists an iterate strictly below the corresponding power of that starting value form a set of asymptotic density one. The parameter precedes the set and its density limit. Membership supplies an index for the particular starting value and parameter; the displayed statement supplies no common index or uniform hitting-time bound. The printed existential leaves its domain implicit after the explicit preceding iteration definition. All starting values range over the declared nonnegative domain; Theorem 1 states no further starting-value condition or assumed Collatz-convergence premise. The preceding conjecture discussion is separate context, not a hypothesis added to the displayed theorem.
+
+The extraction preserves that statement. Its explicit `n in N`, named `M_c`, description as ordinary natural density, and explanation of the cutoff unpack the printed definitions; they introduce no additional result. Its displayed strict inequalities, recursive map and density formula match the primary. The summaries in digest lines 4–5 and 18–19, and result-page lines 4–5, agree with the fully stated convention.
+
+## Attacks and findings
+
+Here `D` denotes the Korec digest, `T` the Korec theorem page, `L` the allowed L32 excerpt and `R` the allowed reading-route excerpt. All line references are original frozen-file lines.
+
+| Attack / possible defect | Exact comparison and witness | Finding and limit |
+| --- | --- | --- |
+| Wrong source, edition or page map | D27–39 and T14–19 against PDF 1 cover, PDF 2 header, footers 85–89 and the mechanically checked six-page count | Match: Ivan Korec, title, journal 44 (1994), no. 1, 85–89; cover persistent reference ends `dmlcz/133225`; cover is PDF 1 and journal pages are PDF 2–6. No URL or alternative edition was consulted. |
+| Positive/nonnegative or map drift | T23–38, D44–49/D63–65 and L90–91 against the explicit definitions on PDF 2 | Match: source domain includes zero; consumer map uses positive integers with identical even/odd formulas. L32's surrounding membership assertions were not evaluated. |
+| Density changed to logarithmic, upper, or lower density; cutoff changed | T41–48/T55–59 and R25–28/L106–107 against the density definition immediately above Theorem 1 on PDF 2 | Match: a limit of `card{y in M : y < x}/x`, with strict cutoff, is ordinary natural density. The extraction's “when the limit exists” does not assert existence for arbitrary sets. |
+| Quantifiers exchanged; common set/index or uniform bound imported | D44–49, T52–72, L105–108 and R25–29 against Theorem 1/display (2), PDF 2 | Each real parameter is fixed before the density-one set is formed. A member has some index, allowed to depend on that member and parameter. No uniform index, uniform hitting time or pointwise coverage is claimed. PDF 3's index-bound discussion was read as context, not independently verified. |
+| Strict endpoint weakened or an upper restriction omitted | D46–48, T74–78, L106–108 and R26–28 against the printed `c > log_4 3`, PDF 2 | Match: the lower endpoint is excluded. There is no `c < 1` hypothesis in the theorem statement; `c=1` and `c>1` remain in its stated range. The `c<1` text at the start of the proof on PDF 4 is expressly a without-loss-of-generality step, not a theorem hypothesis. Its mathematical justification was not audited. |
+| Iteration base case silently removed or enlarged | T35–39/T61–62/T80–85, L107 and R27 against the explicit `T^0(y)=y` and recursive convention on PDF 2 | Match: the source's printed `(exists n)` is interpreted under its preceding nonnegative iteration convention; the extraction explicitly explains that expansion. Consumer `k >= 0` preserves it. No fractional or negative iteration convention is introduced. |
+| Strict power inequality mistranslated at zero or at the initial index | T80–85 against PDF 2's map, iteration and strict display | The labeled elementary checks hold: for `c>1` and `y>1`, `y^c>y=T^0(y)`; zero is fixed by the map, and for the permitted positive exponents neither side of the strict zero-input inequality exceeds zero. This checks only the stated convention examples, not general trajectories. |
+| Positive-domain transport changes the density conclusion | D63–65, T87–91 and the positive inputs in L106/R27, using the explicit source domain and density definition | Deleting the possible initial value zero changes a cutoff count by at most one, hence its quotient by at most `1/x`, tending to zero. The restriction preserves the density conclusion. The actual set already excludes zero by the preceding elementary check. No consumer theorem is rederived. |
+| Log notation smuggles an improved constant | D4–5, T74–78, L106 and R26 against `log_4 3` on PDF 2 | Renaming `c` to `theta` and writing `log 3 / log 4` with the same valid logarithm base preserves the exponent condition. No new constant or decimal approximation was calculated. |
+| Density one upgraded to all inputs or reaching 1 | D65–67, T68–72/T95–96, L105–108 and R25–29 against the actual conclusion in display (2) | Match: the statement concerns membership in a density-one set and the strict power inequality. It contains no universal pointwise convergence or hitting-1 conclusion. The pages keep the possible exceptional set and expressly reject the pointwise upgrade. |
+| Proof or another result included in statement-reading credit | D51–58 and T100–115 against the observed statement/definition block, proof-preparation headings and proof locations | The labels restrict “claims checked” to Theorem 1/display (2) and its explicit definitions, mark proof unverified, exclude lemmas/examples/other results/cited works, and call the reading author reading, not independent acceptance. Needed statement/definition closure is present on PDF 2. This tests the content and scope of the coverage claim, not the author's historical actions. |
+| Wrong lemma/proof/end-page locations | D36–39, T106–115 against PDFs 2–6 | Theorem 1/display (2) and definitions: printed 85/PDF 2. Lemmas 1 and 2: printed 86/PDF 3. Proof heading: printed 87/PDF 4. Proof-end text and square precede Example 1 on printed 88/PDF 5. Last journal footer: 89/PDF 6. These are location checks only. |
+| Unsupported attribution of consumer use | D60–65 and T87–96 against L104–111 and R25–29 | The selected consumers name Korec's Theorem 1, preserve fixed-parameter natural-density-one power descent, and say claims checked/proof not verified. L109–111 explicitly describes comparison-only use. This confirms what that passage says; the actual L32 proof and dependency behavior were not read or verified. |
+| Contextual linked claims passed off as part of the source check | D69–72 | D72 explicitly excludes the contextual sharper_constants/L71 links from the recorded source-statement reading. The links were not followed and their mathematical descriptions or standing were not assessed. |
+
+The strongest attempted defect was an apparent scope mismatch between the broad printed exponent range and the narrower `c<1` text visible at the proof start, together with a possible positive-index reading of “eventual descent.” The theorem itself has only the strict lower bound, the proof text labels its narrowing as without loss of generality, and the source expressly defines the zeroth iterate. The extraction states these distinctions, including the elementary `c>1`, `y>1`, `n=0` example. This attack found no omitted theorem condition or index change. The proof's reduction remains unverified.
+
+The other consequential attack was to push the consumers' positive-domain shorthand into a different density theorem or a pointwise claim. The map formulas agree; the finite-domain translation is explicitly explained on the result page; the consumers retain fixed parameters, strict inequalities and nonnegative indices; and the source and consumer text retain the density qualification. No such upgrade was found.
+
+## Unsupported clauses, unresolved context and limits
+
+No unsupported clause or omission was identified within the commissioned literal comparisons and elementary translations. No needed statement, domain, map, iteration or density definition was missing or unreadable in the six-page packet. No uncommissioned inference was used to fill a closure gap.
+
+Several contextual matters deliberately remain unresolved: the truth of the pre-Theorem conjecture-equivalence discussion, other-paper attributions/results, PDF 3's index-bound discussion, the lemmas, the proof's reductions and estimates, and the examples. They were visible and context-read, not validated. The references on PDF 6 were not followed. Their presence does not enlarge this PASS.
+
+The author-reading sentences are retained as author reports of activity. The reviewer independently compared the current claimed statement coverage and locations with the held primary, but cannot certify the author's historical reading actions or an absence of earlier consultations from this closed packet. Likewise, the comparison-only wording is observable; actual consumer proof dependencies remain outside the assessment. No alternative edition or erratum was consulted by this reviewer, and no claim is made that none exists.
+
+There was no target-trajectory experiment, source/consumer proof reconstruction, mathematical evidence run, new constant, Lean development, novelty decision or tier/L-ID judgment. No dependency standing or ledger was read; this focused commission supplies no such channel. Mathematical truth and inherited standing are not conclusions of this review.
+
+## Report checks and delivery state
+
+The report was checked against the focused-review requirements of frozen wiki/verification.md and campaign/guides/verification.md: exact subject and question; reviewer eligibility and actual exposures; explicit assumptions; concrete attacks and their results; unresolved context and exclusions; exact inputs, image identities and reconstruction instructions. The whole-statement tier checklist and kernel/grading contracts are inapplicable to this commissioned product and are not claimed as satisfied by the PASS.
+
+The mechanical extraction helper was executed successfully; all 12 reconstructed full/excerpt inputs matched the original extraction and delivered keeper bytes. The images were generated independently by this reviewer and their delivered copies matched their source hashes. These checks concern bytes and reproduction, not mathematical truth. A PREPARE closeout command had a quoting syntax error before execution; its corrected version succeeded and caused no excluded exposure.
+
+The completed assessment, source map, helper, exact selected inputs and six render keepers are delivered at the commissioned private output surface. Final checks compare all keeper bytes with their frozen input/render identities and check the report/map for the commissioned coverage and limits. The settled 24-file package is frozen before atomic publication of `handoff.ready.json`, which lists its final file identities, residual private files and owned-job closure. All review-owned render/reconstruction/check subprocesses have exited; no background writer, worker or delegated job remains. The authorized own lifecycle finish follows publication and does not add evidentiary weight. Project files and the canonical verification home were not edited; root owns later retention and integration. Raw runtime and allowance records remain private.

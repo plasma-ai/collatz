@@ -64,22 +64,22 @@ Approximatio Commentarii Mathematici **56** (2017), no. 1, 7–23, DOI
 94A17 (arXiv record). The inspected copy is the journal's open file at Project
 Euclid
 (`https://projecteuclid.org/journals/functiones-et-approximatio-commentarii-mathematici/volume-56/issue-1/The-3x1-problem-a-lower-bound-hypothesis/10.7169/facm/1583.pdf`),
-held here as
+17 pages, header "Functiones et Approximatio 56.1 (2017), 7–23, doi:
+10.7169/facm/1583"; PDF page n is printed page n + 6, and page numbers below
+are the printed ones. Held as
 [rozier_2017_lower_bound_hypothesis_journal.pdf](rozier_2017_lower_bound_hypothesis_journal.pdf):
 554,430 bytes, SHA-256
-`1aa7ac1f2638cca4befdf002d2e1b41010cfe3f832a97b15a6c6c87bfb2e5da3`, 17 pages,
-header "Functiones et Approximatio 56.1 (2017), 7–23, doi: 10.7169/facm/1583";
-PDF page n is printed page n + 6, and page numbers below are the printed ones.
-The preprint [arXiv:1510.01610](https://arxiv.org/abs/1510.01610) (v1 6 October
-2015 to v4 17 November 2016, "to appear in Functiones et Approximatio") was also
-fetched (`https://arxiv.org/pdf/1510.01610`, served as v4) and is held here as
-[rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf](rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf)
-(211,826 bytes, SHA-256
-`8b400006c18041421f78aaf11f296d44b64a00d67f9814e76975d40a2eb3996a`, 18 pages,
-stamp "arXiv:1510.01610v4 [math.NT] 17 Nov 2016"); the statements consumed below
-carry the same numbers and wording in both versions, except that the proof of
-Lemma 2.4 says "any integer m" in v4 and "any odd integer m" in print. Neither
-file prints a usage notice.
+`1aa7ac1f2638cca4befdf002d2e1b41010cfe3f832a97b15a6c6c87bfb2e5da3`. The preprint
+[arXiv:1510.01610](https://arxiv.org/abs/1510.01610) (v1 6 October 2015 to v4 17
+November 2016, "to appear in Functiones et Approximatio") was also fetched
+(`https://arxiv.org/pdf/1510.01610`, served as v4): 18 pages, stamp
+"arXiv:1510.01610v4 [math.NT] 17 Nov 2016". Held as
+[rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf](rozier_2017_lower_bound_hypothesis_arxiv_v4.pdf):
+211,826 bytes, SHA-256
+`8b400006c18041421f78aaf11f296d44b64a00d67f9814e76975d40a2eb3996a`. The
+statements consumed below carry the same numbers and wording in both versions,
+except that the proof of Lemma 2.4 says "any integer m" in v4 and "any odd
+integer m" in print. Neither file prints a usage notice.
 
 Rozier's other items cited in the corpus are different sources: the
 parity-sequences paper (Integers 19 (2019), A8; arXiv:1805.00133) is not

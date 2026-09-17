@@ -6,59 +6,35 @@ Completed and checked source-statement comparison. Decision: PASS within the ass
 
 All repository inputs below are pinned to `8cd722c57ce6782380ef7cdeb43cf15e6b94864a`.
 
-The complete identity manifest is retained byte-for-byte as `INPUT_MANIFEST.json` (13,016 bytes; SHA-256 `d816c208f46766cd8c00f0fc6923ba979f3646a868166891c8107dd9ccac72d8`). The deployed manifest is retained byte-for-byte as `OPERATING_INPUTS.json` (2,455 bytes; SHA-256 `03a4d3bc88ec7f65d0808bbe228ff7feff30bfac2c62434c303b6ed66e5868d5`).
+The complete identity manifest is retained byte-for-byte as `INPUT_MANIFEST.json` (13,016 bytes). The deployed manifest is retained byte-for-byte as `OPERATING_INPUTS.json` (2,455 bytes).
 
 ## Subject and primary files
 
-| Repository-relative path | Git mode / blob SHA-1 | Whole bytes / SHA-256 | Actual semantic reading |
+| Repository-relative path | Git mode / blob SHA-1 | Whole bytes | Actual semantic reading |
 | --- | --- | --- | --- |
-| `collatz/library/kesten_1966_bounded_remainder/_index.md` | `100644` / `fd7056454bc48d93ec5be4d023024aceb5b0cbfa` | 4772 / `10db8e7016c4e65b9b093f9b89b69434e204133c0a67805f154f8926b48d81b6` | Full frozen source page, inclusive lines 1–89. |
-| `collatz/library/kesten_1966_bounded_remainder/theorem_4.md` | `100644` / `bba1ed5bc64284911eb57abebdb8fd105dff8bc1` | 6241 / `3d4f35717c1fb6f94dc7797645e148b9b490983f88d70b82b19f1849415a3120` | Full frozen source page, inclusive lines 1–123. |
-| `collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | `100644` / `8b80da59b2d24b3cee7fe5c03d6c06da319cf2c9` | 3476268 / `a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9` | Only original PDF pages 1, 2, 11; exact rendered/read/assessed limits below. Whole-file byte hash only. |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | `100644` / `bd0a73d37b4f59659aa8e876a87af4e4a84754a1` | 11014 / `c3744d892b87410c16af430d26caf8fad1af6bcbccede7bf809add2759053fe2` | Only the separate inclusive ranges 47–57 and 130–140; whole-file identity was mechanical. |
+| `collatz/library/kesten_1966_bounded_remainder/_index.md` | `100644` / `fd7056454bc48d93ec5be4d023024aceb5b0cbfa` | 4772 | Full frozen source page, inclusive lines 1–89. |
+| `collatz/library/kesten_1966_bounded_remainder/theorem_4.md` | `100644` / `bba1ed5bc64284911eb57abebdb8fd105dff8bc1` | 6241 | Full frozen source page, inclusive lines 1–123. |
+| `collatz/library/kesten_1966_bounded_remainder/kesten_1966_bounded_remainder.pdf` | `100644` / `8b80da59b2d24b3cee7fe5c03d6c06da319cf2c9` | 3476268 | Only original PDF pages 1, 2, 11; exact rendered/read/assessed limits below. Whole-file byte hash only. |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | `100644` / `bd0a73d37b4f59659aa8e876a87af4e4a84754a1` | 11014 | Only the separate inclusive ranges 47–57 and 130–140; whole-file identity was mechanical. |
 
 ## Byte-preserving excerpt identities
 
 Every range is inclusive. Whole-file identity checking was mechanical and did not display or semantically read omitted lines. The three allowed slices were written as separate labeled files; disjoint consumer ranges were never concatenated.
 
-| Source path | Inclusive lines | Extracted bytes | Actual extracted SHA-256 | Actual semantic reading |
-| --- | --- | --- | --- | --- |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 47–57 | 652 | `29f11937c808d73233c402ef7da14a4b677747c78f556e4f3d102254461673ed` | This exact labeled slice read in full; assessment restricted as commissioned. |
-| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 130–140 | 883 | `5d03161c13bceff6f3f1abe0f16435e3e3bc299d72e3aa4a0fcd0a34f8be4e6a` | This exact labeled slice read in full; assessment restricted as commissioned. |
-| `collatz/library/_index.md` | 973–1016 | 2602 | `6156290d9451085ded3dab181976c5186fefa73da301cfde4aa63a897c395a5a` | Read in full as operating policy only. |
+| Source path | Inclusive lines | Extracted bytes | Actual semantic reading |
+| --- | --- | --- | --- |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 47–57 | 652 | This exact labeled slice read in full; assessment restricted as commissioned. |
+| `collatz/theory/g2_divergence/z/L346_balanced_word_kill/_index.md` | 130–140 | 883 | This exact labeled slice read in full; assessment restricted as commissioned. |
 
 The holding-policy slice is only original lines 973–1016, after the separator identified by the manifest at line 972. No omitted header, navigation, bibliography tail, or separator line was semantically read. Consumer 47–57 is J7 notation context only; only Kesten-facing clauses of 130–140 were assessed. The incomplete final sentence is left incomplete.
 
 ## Repository operating inputs
 
-The five required full policy documents were read from the verified frozen extraction; root AGENTS was supplied by the harness and mechanically matched against Git/worktree bytes. The holding-policy body was read only through its allowed slice. General reading links were not followed.
-
-| Repository-relative path | Git mode / blob SHA-1 | Whole bytes / SHA-256 | Reading scope |
-| --- | --- | --- | --- |
-| `README.md` | `100644` / `b51acda76e911f8f6883c642c25b87035d8b17ff` | 5631 / `312d40d0b1955f91319f617dd37e7d5915aa78c1a8ca4fdb7df5aa0f7ee3b493` | Full frozen document. |
-| `wiki/anatomy.md` | `100644` / `5da85106aeaf5f07b376d7d226385fb5b82ff3d7` | 21493 / `060ad6fcdd52d0c9486daff2eb63e18d4c18fbe4830d1f3a12fdb720242d6cc1` | Full frozen document. |
-| `wiki/verification.md` | `100644` / `a9968cd02e2bb63496a7098d83ec50e034640e2b` | 24138 / `69a3df62553e7efe5ac002c9312fb4957f0a9d2cc949a4071875310fb169262e` | Full frozen document. |
-| `campaign/AGENTS.md` | `100644` / `2f385d9aa115192888a21de35592806cdae04fb3` | 4498 / `b44f8b9eaf6f2354180e24a91e2a2a1f06f3ae8ef665780baa8f2455c395223b` | Full frozen document. |
-| `campaign/guides/verification.md` | `100644` / `c45aa5da368cc4cee09d0c621d4e137019845c43` | 15686 / `73615a9748c644a5fe1ec93d50054abd898e2901098436cacf793f18f76af595` | Full frozen document. |
-| `AGENTS.md` | `100644` / `74e7998b69b0af0652c56eb6b51d13e91bc25289` | 6118 / `e571569550870bdd18a38fb89b33bbb4fb0ec362d636bb40809f423bdf06d970` | Harness-provided operating instructions; frozen/current file bytes checked mechanically, not separately displayed. |
-| `collatz/library/_index.md` | `100644` / `d40c9f42adcf16d60a384ec66a93772a907b8d49` | 72493 / `fdf8d5d6a2a4328ae9a4c06e54abf3ae0c4c2b1c7c8df0d85d549adf584b61ae` | Only inclusive lines 973–1016. |
+The five required full policy documents (README.md, wiki/anatomy.md, wiki/verification.md, campaign/AGENTS.md, campaign/guides/verification.md) were read from the verified frozen extraction; root AGENTS was supplied by the harness and mechanically matched against Git/worktree bytes. The holding-policy body of collatz/library/_index.md was read only through its allowed slice, inclusive lines 973–1016. General reading links were not followed. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs.
 
 ## Deployed operating inputs
 
-Paths below are relative to this review’s node directory. Each was verified as a regular file with the accepted identity before any content display, then copied to private scratch and read there in full. No credential or `.codex/` path was inspected. The source template identity is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`; the actual deployed manifest, rather than an assumed template reproduction, supplies these hashes.
-
-| Deployed path | Bytes | SHA-256 | Actual reading |
-| --- | --- | --- | --- |
-| `NODE.md` | 20454 | `277ad4840a3a7bb59b912955da2652c29ed84eb6e50c00f22bf85c9d8182288f` | Full verified copy. |
-| `config.json` | 785 | `96d67a6da0e5041cc564bea2801665f3b3454f7a1c94b40c1f2aeced8861e899` | Full verified copy. |
-| `_template.toml` | 13641 | `4dd7240584a379331c4312ad30d4d9eb690a4e8c55c35887aba6a46b740acc27` | Full verified copy. |
-| `steps/00-PREPARE.md` | 1185 | `90ffa8e41f157c6b463dfaebaa2e163eef5c5466a1fb6e280b230e969ca2ca0a` | Full verified copy. |
-| `steps/01-WORK.md` | 2083 | `b4f0f2fc4ed8611aad87292948dc2f4e95d4acdd1e54e42492a5fd3fc056f212` | Full verified copy. |
-| `steps/02-COMMIT.md` | 1369 | `b14c3cdd422ffbeb1f8412fb6db22fb113b77595bf562ea770c74c363611ff84` | Full verified copy. |
-| `skills/fractal/SKILL.md` | 27428 | `3988125faed9e8c0b8a08080a233d86e0de3a1dae354718006ad37e420c5d887` | Full verified copy. |
-| `skills/memory/SKILL.md` | 2696 | `897c408576b5bcd0ccc5a282b179ff4f4e7bc2978207ffa81d136ddc0448450a` | Full verified copy. |
-| `skills/radio/SKILL.md` | 11020 | `1a0f36bb62493bfe2ed0ae224cc02ec72a7d5c9c9ff12b4025afa4943bd5472e` | Full verified copy. |
-| `skills/wiki/SKILL.md` | 5405 | `d643872e73e2b92230d393e6260db10cbae0744691686b849ad7e9a899e24046` | Full verified copy. |
+The ten deployed operating files (node charter, configuration, template record, three step files and four skill files) are relative to this review’s node directory. Each was verified as a regular file with the accepted identity before any content display, then copied to private scratch and read there in full. Their inventory is omitted from this map: they are operating-environment files, not mathematical inputs. No credential or `.codex/` path was inspected. The source template identity is `campaign/stations/surveyor@b761fd5d05184013f7851678bd04dda498db498c`; the actual deployed manifest, rather than an assumed template reproduction, supplies these hashes.
 
 Additional permitted text read: the supplied commission/harness context; the full two JSON manifests; command help for `fractal node time remaining`, `cost remaining`, `finish`, and `stop`; own subscription and resource-command results. The identity record, report, source map, reconstruction helper, and frontier are this reviewer’s own outputs. No optional approach-vetting/Lean operating page was opened.
 
@@ -98,12 +74,12 @@ C47–57 was read as setting/notation context only, including its standing and c
 
 Renderer: `pdftoppm version 26.07.0` (Poppler). The canonical PDF was hashed before rendering. Full-page commands used `-f N -l N -r 150 -png -singlefile` for N = 1, 2, 11, separately. The extra page-1 renderer crop used `-f 1 -l 1 -r 300 -x 1755 -y 0 -W 1755 -H 2484 -png -singlefile`. No other PDF page was rendered or text-extracted.
 
-| Keeper image | Source page/region | Bytes | SHA-256 |
-| --- | --- | --- | --- |
-| `images/pdf_page_01.png` | PDF 1, full sheet, 150 dpi | 589453 | `25080d319ea489a7959fa1fa492ae790517a81dfa355ee9fb22e7c8f54e95878` |
-| `images/pdf_page_02.png` | PDF 2, full sheet, 150 dpi | 525020 | `3b0540a54ea0aac9cce70bbb951dcb65c1344976910953846c013ede74862230` |
-| `images/pdf_page_11.png` | PDF 11, full sheet, 150 dpi | 521778 | `cda04a4605bac35dfc89142a427dd58df08bc0468807e22d47820d9e0e6ba045` |
-| `images/pdf_page_01_right_300dpi.png` | PDF 1, right-half crop, 300 dpi; crop rectangle above | 316362 | `68f423acdf9b22c144d15806bfc1185a38993d9a0b8c8015474905b48c62ba6a` |
+| Keeper image | Source page/region | Bytes |
+| --- | --- | --- |
+| `images/pdf_page_01.png` | PDF 1, full sheet, 150 dpi | 589453 |
+| `images/pdf_page_02.png` | PDF 2, full sheet, 150 dpi | 525020 |
+| `images/pdf_page_11.png` | PDF 11, full sheet, 150 dpi | 521778 |
+| `images/pdf_page_01_right_300dpi.png` | PDF 1, right-half crop, 300 dpi; crop rectangle above | 316362 |
 
 The complete source-page subjects are read at D1–89 and T1–123. The primary row in the input identity table denotes whole-file byte hashing and only the above page reads, not whole-PDF semantic access. The consumer row denotes mechanical whole-file identity plus only the two allowed slice reads, never full-file semantic reading.
 

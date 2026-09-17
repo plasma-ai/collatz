@@ -30,8 +30,9 @@ corpus applications unchecked.
 
 ## Source
 
-[Held PDF](laurent_2008_two_logs_interpolation_ii.pdf), recorded as a
-24-page publisher-supplied copy, 255863 bytes; SHA-256
+The holding is recorded as a 24-page publisher-supplied copy. Held as
+[laurent_2008_two_logs_interpolation_ii.pdf](laurent_2008_two_logs_interpolation_ii.pdf):
+255,863 bytes, SHA-256
 `c51d52f643ceef39ffa2413ca1ab59edba48f9664a87a2d2c55a41dbafb9cdc1`.
 The title-page header identifies Michel Laurent, the exact title, and
 Acta Arithmetica 133.4 (2008). The retained independent review covered

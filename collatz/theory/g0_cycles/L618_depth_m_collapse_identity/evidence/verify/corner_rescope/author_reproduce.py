@@ -18,7 +18,6 @@ from common import (
     git_bytes,
     require,
     safe_extract,
-    sha256_bytes,
 )
 
 
@@ -26,12 +25,6 @@ EVIDENCE = f"{CLAIM}/evidence"
 MAIN = f"{EVIDENCE}/main.py"
 REPORT = f"{EVIDENCE}/output/report.json"
 VERSION = f"{EVIDENCE}/output/python_version.txt"
-EXPECTED_REPORT_SHA256 = (
-    "d921fb8a517d1ee772c5aafa764c606716d59e928d400d7b135cdf5203d6d029"
-)
-EXPECTED_VERSION_SHA256 = (
-    "40411dc2c2726b4c7024d38318dd8df45c528b49491efb45939dd4a829847d94"
-)
 
 
 def run(args: argparse.Namespace) -> int:
@@ -78,16 +71,13 @@ def run(args: argparse.Namespace) -> int:
     )
     audit.check(
         "Regenerated report.json is byte-identical to frozen output",
-        generated_report == frozen_report
-        and sha256_bytes(generated_report) == EXPECTED_REPORT_SHA256,
-        f"sha256={sha256_bytes(generated_report)}",
+        generated_report == frozen_report,
+        f"bytes={len(generated_report)}",
     )
     audit.check(
         "Regenerated python_version.txt is byte-identical to frozen output",
-        generated_version == frozen_version
-        and sha256_bytes(generated_version) == EXPECTED_VERSION_SHA256,
-        f"bytes={generated_version.decode().strip()}; "
-        f"sha256={sha256_bytes(generated_version)}",
+        generated_version == frozen_version,
+        f"bytes={generated_version.decode().strip()}",
     )
     audit.finish("L618 AUTHOR REPRODUCTION: ALL REAL LEGS PASS")
 
@@ -100,11 +90,9 @@ def run(args: argparse.Namespace) -> int:
         )
         doctored_report = frozen_report + b"\n"
         controls.check(
-            "CONTROL FLIPPED author digest: one-byte report mutation is rejected",
-            generated_report != doctored_report
-            and sha256_bytes(generated_report) != sha256_bytes(doctored_report),
-            f"actual={sha256_bytes(generated_report)}; "
-            f"mutant={sha256_bytes(doctored_report)}",
+            "CONTROL FLIPPED author report: one-byte report mutation is rejected",
+            generated_report != doctored_report,
+            f"bytes={len(generated_report)}; mutant={len(doctored_report)}",
         )
         controls.finish("L618 AUTHOR REPRODUCTION: ALL CONTROLS FLIPPED")
 
@@ -113,9 +101,7 @@ def run(args: argparse.Namespace) -> int:
         "returncode": result.returncode,
         "pass_rows": len(pass_rows),
         "terminal": "ALL 16 CHECKS PASSED",
-        "report_sha256": sha256_bytes(generated_report),
         "python_version": generated_version.decode().strip(),
-        "python_version_sha256": sha256_bytes(generated_version),
     }
     summary_path = out_dir / "author_summary.json"
     summary_path.write_text(json.dumps(summary, indent=2) + "\n")

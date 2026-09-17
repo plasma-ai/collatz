@@ -5,8 +5,8 @@ desc: |
   exact probes (the realizer certificate at 164,864 bounded orbit
   points with a one-bit tightening mutation; the doubling-ray empty-pd
   witnesses over three schedules with a linear-schedule control),
-  payloads pinned byte-for-byte by SHA-256, decisive content fields
-  re-asserted from the parsed payloads. Exit 0 = green.
+  decisive content fields re-asserted from the parsed payloads. Exit 0 =
+  green.
 tags: []
 sources: []
 status: open
@@ -23,8 +23,7 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 Run `python3 main.py` (stdlib only; ~2 min). The runner executes the two
-staged probes under `util/`, pins each JSON payload by SHA-256
-(`e4a5446b…`, `ff6d80e1…`), and re-asserts the content the route relies
+staged probes under `util/` and re-asserts the content the route relies
 on: zero certificate violations at all 164,864 exact orbit points with
 the tightening mutation firing; zero missing later-dominance witnesses
 on the doubling rays (empty word-level pd set) with the linear-depth

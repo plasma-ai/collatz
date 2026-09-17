@@ -4,14 +4,14 @@ desc: |
   L611 (the ESS/Evertse-Győry uniform-count import row): the
   coefficient-uniform bound for nondegenerate solutions of a linear
   equation in a finite-rank multiplicative group, with the exact
-  exp((6n)^(3n)(r+1)) constant, source pins, a primary-source
+  exp((6n)^(3n)(r+1)) constant, held library sources, a primary-source
   transcription, and the bridge-count specialization constants.
   Imported as published; no height or location bound. Map: none.
 tags: []
 sources:
-  - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; frozen library SHA-256 6d73f72b..."
-  - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354, Theorem 1 for G^n with G a finitely generated subgroup of F^*; frozen-source pin 2b2f0a19..."
-  - "J.-H. Evertse, Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces, arXiv:math/0312235v1, p. 2; self-citation carrier pin faff4f88..."
+  - "J.-H. Evertse, H. P. Schlickewei, W. M. Schmidt, Linear equations in variables which lie in a multiplicative group, Annals of Mathematics 155 (2002), 807-836, Theorem 1.1; held on the library card evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group"
+  - "J.-H. Evertse, K. Gyory, On the numbers of solutions of weighted unit equations, Compositio Mathematica 66 (1988), 329-354, Theorem 1 for G^n with G a finitely generated subgroup of F^*; held on the library card evertse_gyory_1988_weighted_unit_equations"
+  - "J.-H. Evertse, Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces, arXiv:math/0312235v1, p. 2; self-citation carrier held on the library card evertse_2004_multiplicative_group_subspaces"
 id: L611
 statement: |
   THE ESS/E-G UNIFORM-COUNT IMPORT. Let `K` be an algebraically closed
@@ -47,16 +47,16 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T00:52:45Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
 
 [[theory/g1_tower/_index|..]]
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/_index|evidence/]]: Runnable checks for the ESS/E-G import row: manifest and source
-digests, exact count-constant instantiations, normalized real-hop
-instances, nondegeneracy scans, and planted wrong-sign/rank controls.
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/_index|evidence/]]: Runnable checks for the ESS/E-G import row: exact count-constant
+instantiations, normalized real-hop instances, nondegeneracy scans,
+and planted wrong-sign/rank controls.
 
 ***
 
@@ -64,8 +64,8 @@ instances, nondegeneracy scans, and planted wrong-sign/rank controls.
 
 The frozen Annals PDF is
 `library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf`,
-SHA-256
-`6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308`.
+held with its provenance line on
+[[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|its library card]].
 On PDF page 2 (journal page 808), Theorem 1.1 reads:
 
 > “Suppose Γ has finite rank r. Then the number A(a₁,…,aₙ;Γ) of
@@ -120,18 +120,18 @@ n=r=2W+1,\qquad
 Those three corpus-side obligations are discharged on L612 rather than
 hidden in the import.
 
-## Source pins and provenance
+## Sources and provenance
 
-The manifest at `evidence/assets/SHA256SUMS` pins all three sources.
-`evidence/main.py` always checks the manifest and the on-shelf ESS bytes;
-`--frozen <dir>` additionally verifies the two pins whose source files
-are not yet carried on the library/_index.md shelf.  Without `--frozen`, the driver
-prints a `SKIPPED` line for those optional byte checks, following the
-surviving frozen-source discipline modeled by L591.
+All three sources are held on their library cards, each with its
+provenance line:
+[[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|Evertse–Schlickewei–Schmidt 2002]],
+[[library/evertse_gyory_1988_weighted_unit_equations/_index|Evertse–Győry 1988]],
+and [[library/evertse_2004_multiplicative_group_subspaces/_index|Evertse 2004]]
+(the self-citation carrier).  `evidence/main.py` does not read the PDFs.
 
 L591 is a discipline model only, not a mathematical dependency.  Its
 non-author audit adjudicated that row refuted as stated while preserving
-the source-pin and specialization-checking clauses copied here; none of
+the held-source and specialization-checking clauses copied here; none of
 L591's mathematical assertions is consumed.
 
 The imported theorems themselves are not proved or numerically tested by
@@ -194,12 +194,9 @@ reopened.
 From the repository root:
 
 ```sh
-python3 collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py \
-  --root "$PWD"
+python3 \
+  collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py
 ```
-
-Pass `--frozen <directory>` to verify all three frozen sources
-byte-for-byte.
 
 The source theorems remain imported facts; a fresh-context steward must
 audit the transcription and every hypothesis before this row is consumed
@@ -243,7 +240,7 @@ in this corpus.
 
 ## Roadmap
 
-- [x] Primary ESS transcription, carrier reconciliation, source pins,
+- [x] Primary ESS transcription, carrier reconciliation, held sources,
   specialization constants, and runnable seam checks assembled.
 - [x] Statement repair per the pooled docket verdict (owner's pen): the
   carrier's eq (1.3) index-set seam disclosed in place of the false

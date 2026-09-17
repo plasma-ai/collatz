@@ -42,12 +42,12 @@ journal reference and no DOI, and its metadata title misspells "Conjeture"; the
 manuscript is unrefereed. The authors write from Camataquí, Bolivia, with no
 institution; a footnote records that Peter Stoll (1942–2019) died before the
 posting. The inspected copy is the arXiv file
-(`https://arxiv.org/pdf/2101.12747`), held here as
+(`https://arxiv.org/pdf/2101.12747`). Held as
 [lopez_stoll_2021_divergent_rational_orbits.pdf](lopez_stoll_2021_divergent_rational_orbits.pdf):
 3,711,557 bytes, SHA-256
-`e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a` (the hash
-pinned on the criticality-import route below), 51 pages, stamp
-"arXiv:2101.12747v1 [math.NT] 29 Jan 2021". It prints no usage notice. Page
+`e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a`. It has
+51 pages, stamp "arXiv:2101.12747v1 [math.NT] 29 Jan 2021", and is the copy
+the criticality-import route below read. It prints no usage notice. Page
 numbers below are the PDF's own.
 
 This is a different source from the same authors' refereed paper
@@ -119,10 +119,10 @@ The corpus carries the manuscript at manuscript standing and imports
 nothing from it.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|L528's lopez_stoll_criticality_import route]]
 (dead) posed an audit-then-import of Theorem 1, corrected its own
-quotation from a limit to the printed lower limit, pinned this file by
-its hash, and recorded the proof's break at the passage from
-Φ_R(v) ∉ Q_odd to the aperiodicity of Φ(v) through (15) and (16), quoting
-page 29 and the page-7 sentence above; both quotations match the print.
+quotation from a limit to the printed lower limit, read this file, and
+recorded the proof's break at the passage from Φ_R(v) ∉ Q_odd to the
+aperiodicity of Φ(v) through (15) and (16), quoting page 29 and the page-7
+sentence above; both quotations match the print.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/_index|L528's gap_b_parity_bit_event route]],
 section (T15), refutes with witnesses of its own the displayed auxiliary
 statement it calls "Result 1"; the statement it quotes is the print's

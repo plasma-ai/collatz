@@ -47,9 +47,9 @@ unverified here.
 ## Proof and use
 
 **Read status: unread.** Neither the statement nor the proof of Theorem
-5.1.7 was read; the held preview (SHA-256 `391f5f85...`, identified on
-the source digest) ends at page 151 with Theorem 5.1.1. The carriers'
-own proofs are not verified on their cards either.
+5.1.7 was read; the held preview (identified on the source digest) ends at page
+151 with Theorem 5.1.1. The carriers' own proofs are not verified on their cards
+either.
 
 [[theory/g1_tower/L699_mahler_genre_no_escape_strip/_index|L699]] (tier
 0) uses the dichotomy as "the bridge" between the non-rationality of its

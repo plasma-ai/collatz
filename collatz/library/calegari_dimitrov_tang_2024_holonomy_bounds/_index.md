@@ -59,6 +59,10 @@ The title and author line on physical page 1 agree with the citation above.
 The visible margin strip reads arXiv:2408.15403v2 [math.NT], 16 Sep 2024.
 Physical pages 1–12 have printed page numbers 1–12, respectively; the
 218-page extent remains holding metadata, beyond this page-mapping check.
+Held as
+[calegari_dimitrov_tang_2024_holonomy_bounds.pdf](calegari_dimitrov_tang_2024_holonomy_bounds.pdf):
+4,517,169 bytes, SHA-256
+`84c672bd39259ab7cf8e004241f0c132e530d66dff1128d1dc1e7eb653aaa771`.
 
 No original source-named effective bound with (mu, kappa, q0) for the
 (ln 2, ln 3) plane was located in the permitted visible statement, definition,

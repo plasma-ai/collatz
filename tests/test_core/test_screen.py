@@ -157,13 +157,13 @@ def test_out_of_docket_paths_block_and_admissions_waive(
             Admission(
                 check='C1',
                 path='collatz/theory/g1_tower/stray.md',
-                warrant='captain ruled the stray in (radio ABC123)',
+                warrant='stray admitted by a recorded ruling',
             ),
         ),
     )
     assert result.exit_code == 0, result.lines
     assert any(
-        '[WAIVED] C1' in line and 'captain ruled' in line for line in result.lines
+        '[WAIVED] C1' in line and 'stray admitted' in line for line in result.lines
     )
     assert any('FINAL: PASS' in line for line in result.lines)
 

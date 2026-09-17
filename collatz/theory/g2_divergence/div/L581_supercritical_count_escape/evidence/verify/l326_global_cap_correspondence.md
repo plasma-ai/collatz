@@ -20,9 +20,9 @@ updated: 2026-09-05T00:54:50Z
 Author-recorded correspondence instrument (tier 0 as a record), the
 companion statement walk to
 [[theory/g2_divergence/div/L581_supercritical_count_escape/evidence/verify/kernel_correspondence|kernel_correspondence]].
-The record body below is the staged author note, unchanged: it carries the
-authoring chain's own provenance line (the byte-original digest and the two
-cosmetic defects fixed before staging) and its negative-control kit
+The record body below is the staged author note: it carries the
+authoring chain's own provenance line (the two cosmetic defects fixed before
+staging) and its negative-control kit
 description — the kit modules were authoring-run controls and are not corpus
 files; the durable evidence is the tracked build of the landed modules.
 
@@ -40,11 +40,10 @@ plain-namespace declarations:
 
 It deliberately creates no `Collatz.L<n>` claim surface.
 
-Provenance as staged: ATTACK 70.4's correspondence note (byte original
-digest `a84f560e…`), with the two CONVERGE-found cosmetic defects fixed at
-RESOLVE 70.4 (the missing `+` in the displayed identity; the loose
-induction-base sentence) and a sharp-constant addendum appended. The
-candidate module bytes are unchanged.
+Provenance as staged: the authoring chain's correspondence note, with the
+two cosmetic defects found in review fixed before staging (the missing `+`
+in the displayed identity; the loose induction-base sentence) and a
+sharp-constant addendum appended. The candidate module bytes are unchanged.
 
 ## Exact cap interface
 

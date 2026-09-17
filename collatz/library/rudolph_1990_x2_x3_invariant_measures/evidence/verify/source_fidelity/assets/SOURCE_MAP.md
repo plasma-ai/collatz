@@ -14,7 +14,7 @@ line numbers refer to the exact frozen Markdown bytes, with the first line 1.
 - **T**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/theorem_4_9.md`.
 - **K**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/corollary_4_10.md`.
 - **C**: `collatz/research/spine_potential/g1_tower_kill_l527/leads/rj_affine_rigidity_program/_index.md`, **only** original bytes `[12013,12792)`, represented by the 779-byte `consumer_excerpt.txt`. Relative offsets below are half-open and never include surrounding bytes.
-- **PDF**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`, 463520 bytes, SHA-256 `9016e14ea8a3125dbea8532c6f8b2230fb24a33fe5e8818db8bcf0f7a7b57c85`.
+- **PDF**: `collatz/library/rudolph_1990_x2_x3_invariant_measures/rudolph_1990_x2_x3_invariant_measures.pdf`, 463520 bytes.
 
 `f/p` means one-based PDF file page / visible printed locator. The first page's
 395 is the beginning of the article range in its journal header, rather than a

@@ -14,20 +14,35 @@ updated: 2026-09-11T06:52:17Z
 ***
 
 This record retains the **PASS — focused source-statement fidelity** reported
-for the exact subject `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`, tree
-`9b6fb96c721dfba11d9da063e8385584d5c87378`. The report describes its result as
-refutation-failed for the commissioned comparisons. It grants no proof,
-mathematical-truth, actual consumer-dependency, historical-author-activity,
-pointwise-convergence or tier warrant.
+for the exact subject revision `4bcaa6e8b30b87502bf24033c4c96118cbcd785d`.
+The report describes its result as refutation-failed for the commissioned
+comparisons. It grants no proof, mathematical-truth, actual
+consumer-dependency, historical-author-activity, pointwise-convergence or tier
+warrant.
 
-The unchanged [original report](assets/REPORT.md.txt.gz) and
-[original source map](assets/SOURCE_MAP.md.txt.gz) are gzip copies with exact
-decoded bytes. The [complete original return](assets/original_return.tar.gz)
-preserves all 24 ready-indexed files plus the original ready marker, including
-the exact selected inputs, reconstruction helper and six original page images.
-The [custody map](assets/RETENTION.json) records every original member name,
-byte count, hash and mode, the selected-input coverage, and the container-only
-header normalization. No original manifest is rewritten.
+The [original report](assets/REPORT.md.txt) and
+[original source map](assets/SOURCE_MAP.md.txt) are the examiner's documents;
+every comparison, excerpt range, read-scope statement and finding is theirs.
+The source map's input inventory lists the mathematical inputs only; the
+operating-environment files the examiner could read (repository instructions,
+wiki conventions, campaign guides and the deployed node files) are named in
+prose as isolation facts and omitted from the inventory because they are not
+mathematical inputs.
+
+The reviewed revision is not in the repository's history, so the two reviewed
+source pages are preserved as plain files under
+[`assets/subject/`](assets/subject/), at their repository-relative paths of
+that revision:
+[`_index.md`](assets/subject/collatz/library/korec_1994_density_estimate/_index.md.txt)
+and
+[`theorem_1.md`](assets/subject/collatz/library/korec_1994_density_estimate/theorem_1.md.txt).
+The snapshots are kept byte for byte, with `.txt` appended to each filename,
+including the source card's own provenance line for the held PDF as it stood at
+that revision. The held PDF is the one on the source card. Both consumer files
+at the reviewed revision,
+`theory/g2_divergence/b2/L32_class_a_statistics/_index.md` and
+`library/reading_routes.md`, are byte-identical to their copies at main
+revision `eaad392d9d31`, so `git show eaad392d9d31:<path>` recovers them.
 
 The reviewed source pages are the complete digest (72 original lines) and
 `theorem_1.md` (115 original lines). The consumer reading was restricted to L32
@@ -60,7 +75,7 @@ proof-level reduction, whose justification remains unverified.
 The original report's eligibility, isolation and exposure statements are
 attributed reviewer assertions, not a new audit by this filing seat. Its
 reported completion of an initially truncated charter read and correction of
-a pre-execution quoting error remain in the unchanged record. There is no
+a pre-execution quoting error remain in the report. There is no
 certification of the author's historical reading or of actual L32 argument
 dependencies. Contextual linked targets were not followed. Lemmas, proof
 reductions/estimates, other-paper claims, index-bound discussion, examples,
@@ -68,13 +83,11 @@ conjecture-equivalence discussion and alternative editions remain outside the
 retained assessment. The review does not claim that no other edition or
 erratum exists.
 
-The original keeper set already contains every selected Git input, either in
-full or as its exact commissioned excerpt, plus the original INPUT and
-OPERATING manifests. The separate
-[filing control archive](assets/filing_controls.tar.gz) supplies exact opaque
-copies of the ten accepted controls named by OPERATING_INPUTS and absent from
-the original return. These are filing supplements, not reviewer-delivered
-keepers or evidence of a new run. Historical machine-local paths in the
-unchanged records are inert provenance; selected inputs and controls are
-self-contained. Original helper code is retained opaquely and was not run by
-the filing seat. Runtime and accounting records remain external.
+The examiner's six page images, the input and operating manifests, the
+reconstruction helper and the ready marker from the original return are not
+retained, and neither are the operating-control copies assembled at filing.
+The report's mentions of them describe the original delivery; the images are
+reproducible from the held PDF at the recorded pages and resolution, and the
+helper was never mathematical evidence and was not run by the filing seat.
+Historical machine-local paths in the original documents are inert
+provenance. Runtime and accounting records remain external.
