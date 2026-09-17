@@ -55,7 +55,6 @@ from l247lib import gamma_table, v2
 from l248lib import Legs, k_sched, reads5
 
 L = Legs()
-PIN = "516e138917a80a8d9eecd321dd40236f87efafa1"
 CARD = "math/wall/wallb/d2_d3/L248_growth_amortization"
 
 # -- a. the two-budget residue, mechanically --------------------------------

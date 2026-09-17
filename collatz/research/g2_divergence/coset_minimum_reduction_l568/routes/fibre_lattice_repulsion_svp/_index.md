@@ -22,7 +22,7 @@ updated: 2026-09-17T00:52:45Z
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/routes/fibre_lattice_repulsion_svp/evidence/_index|evidence/]]: The executed fourteen-row SVP/LLL probe record: FORMULATION.txt
-(pre-registered, byte-exact),
+(pre-registered),
 the proved-mode driver (svp_probe.py, fpylll 0.6.4, exits 1 by design
 on falsification — verdict fields are the record), the independent
 stdlib re-verifier (verify_certificates.py), and the exhaustive 46075

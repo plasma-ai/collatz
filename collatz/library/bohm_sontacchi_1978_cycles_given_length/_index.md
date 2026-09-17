@@ -41,16 +41,14 @@ through its PDF link
 [bohm_sontacchi_1978_cycles_given_length.pdf](bohm_sontacchi_1978_cycles_given_length.pdf):
 373,523 bytes, SHA-256
 `aa5591bc3bb504a2edfc42dbb19ade98beb63ba6ec3a00f356699e8d161de8d0`. Its
-cover
-carries this notice, quoted verbatim: "L’utilizzo e la stampa di questo
-documento digitale è consentito liberamente per motivi di ricerca e
+cover carries this notice, quoted verbatim: "L’utilizzo e la stampa di
+questo documento digitale è consentito liberamente per motivi di ricerca e
 studio. Non è consentito l’utilizzo dello stesso per motivi commerciali.
-Tutte le copie di questo documento devono riportare questo
-avvertimento." (Use and printing of this digital document are freely
-permitted for purposes of research and study. Its use for commercial
-purposes is not permitted. All copies of this document must carry this
-notice.) The card records the notice as printed and infers no license
-from it.
+Tutte le copie di questo documento devono riportare questo avvertimento."
+(Use and printing of this digital document are freely permitted for
+purposes of research and study. Its use for commercial purposes is not
+permitted. All copies of this document must carry this notice.) The card
+records the notice as printed and infers no license from it.
 
 ## Digest and reading status
 

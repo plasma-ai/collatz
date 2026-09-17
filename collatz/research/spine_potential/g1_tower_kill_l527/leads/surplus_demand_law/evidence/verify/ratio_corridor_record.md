@@ -139,7 +139,8 @@ is the candidate derivation, not the finite coverage.
 Neither cycle promotes the candidate: it remains a tier-0 ladder entry —
 no ledger row, no tier motion. The decision-bearing fact this record
 carries is the cycle count: the candidate has survived **two independent
-fresh-context adversarial cycles** at the pinned custody bytes. Grading,
-minting, and any fold-in of the corridor instance into the lead page's
-family-kill record remain the owner's acts. The `TIF*` wrapper stays
-exactly as fenced: only as warranted as L601, read live.
+fresh-context adversarial cycles** at the frozen candidate files named
+under Custody. Grading, minting, and any fold-in of the corridor instance
+into the lead page's family-kill record remain the owner's acts. The
+`TIF*` wrapper stays exactly as fenced: only as warranted as L601, read
+live.
