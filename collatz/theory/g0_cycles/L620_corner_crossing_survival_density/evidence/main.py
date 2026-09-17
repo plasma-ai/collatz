@@ -11,9 +11,11 @@ Rebuilds every consumed constant and re-derives every displayed number:
                  sigma_1/sigma_2, geometric tails 2^-91 / 2^-91 + 2^-140);
                  shat_1 must match the recorded display near 4/7 + 2.18e-6, and the
                  dmax(g) pattern must first fail at g = 11 with dmax = 7.
-  4. Band law  -- N_r = F/(2*3^{r+1}) + O(1), checked against the certified
-                 r = 20 count; and the census growth constant 3^{log_(3/2) 4}
-                 checked against L369's certified ladder.
+  4. Band law  -- N_r = F/(2*3^{r+1}) + O(1), checked against the band-20
+                 first-order count that L720's proof computes from the band
+                 edges (L718 states the same count); and the census growth
+                 constant 3^{log_(3/2) 4} checked against L369's certified
+                 ladder.
 
 Exit 0 only if every check passes.  Checks 1-3 and the band-law leg of check 4
 are exact integer / Fraction arithmetic with no floating point in any decision.
@@ -33,7 +35,7 @@ Q = Fraction(2, 3)
 K_CELL = 205_632_218_873_398_596_256
 A_CELL = 325_919_355_854_421_968_365
 FLOOR_F = 11_235_001_691_093_021_257_301          # floor(F), L369 certified
-BAND20_COUNT = 537_027_836_109                    # L369 band form, r = 20
+BAND20_COUNT = 537_027_836_109                    # band-20 count, L720 proof
 LADDER = {50: 332, 54: 581_384, 56: 26_183_104, 57: 168_539_064,
           58: 1_042_488_102, 59: 7_234_909_258, 60: 47_934_314_122,
           64: 85_728_330_448_803}

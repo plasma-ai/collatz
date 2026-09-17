@@ -3,7 +3,7 @@ name: research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_di
 desc: |
   Door RETIRED TO INSURANCE post-FLOOR: SC_HIRC's object family
   (escaping germs with cofinal W-tameness) is EMPTY on divergent
-  orbits by L683 + L325(e) (tier 1 both), so the WITHOUT-FLOOR
+  orbits by L683 (tier 2) + L325(e) (tier 1), so the WITHOUT-FLOOR
   program survives only as insurance against L683's loss. The
   door's L581/SC_HIRC structure and dead-list bricks are
   FLOOR-independent (audited row by row); reopening condition:
@@ -27,7 +27,7 @@ G2′ front. The bar below stays fixed; a candidate's death is recorded on
 this door with its brick, never re-walked.**
 
 **Post-FLOOR status (the retirement, with its bricks).** With
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) and
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
 (tier 1), every divergent orbit has, for every tail base and fixed
 width, only finitely many W-tame times — so this door's object family

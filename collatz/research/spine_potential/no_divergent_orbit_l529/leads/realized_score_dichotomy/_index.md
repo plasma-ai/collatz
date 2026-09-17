@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 **Lead, tier 0 (author-recorded). The composition has been
 independently re-derived and machine-checked (600,000 fresh exact orbit
 clocks; mutation controls firing) — probe evidence, never a tier.** Held inputs cited at live standing:
-L683 (FLOOR, tier 1), L146(P3)/L147(c) (tier 1), L601/L685 tape frames
+L683 (FLOOR, tier 2), L146(P3)/L147(c) (tier 1), L601/L685 tape frames
 (tier 0, cited as leads). The score/summability CORE of this page is not
 novel on this tree: it already lives in
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
@@ -48,7 +48,7 @@ identity m_N := x_N 2^N 3^(-O_N) = n + S_N = n Prod_{odd k<N}
   plus cycle -- and independently by deposit positivity read on the
   self-reading law's diagonal;
 - (ESC) theta_N -> +infinity AND Sigma_{odd k} 2^(-theta_k) < infinity;
-  the orbit diverges; forced by L683 (tier 1): the reciprocal-sum floor
+  the orbit diverges; forced by L683 (tier 2): the reciprocal-sum floor
   bounds the deposit product, so 2^(theta_N) = x_N/m_N -> infinity and
   the deficit sum is verbatim S_infinity < infinity.
 
@@ -103,7 +103,7 @@ score discrepancy.
 
 1. HELD -- L685's shell (tier 0) or L315's two-horn assembly (tier 2):
    L529 read on words.
-2. HELD -- L683 (tier 1): convergent reciprocal sums on divergent
+2. HELD -- L683 (tier 2): convergent reciprocal sums on divergent
    orbits.
 3. HELD -- the product/deposit identity (elementary, L10(b)-shaped,
    machine-verified; core in floor_forced_word_law).

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:36:43Z
-updated: 2026-09-07T16:56:07Z
+updated: 2026-09-17T08:16:47Z
 ---
 
 # theory/g2_divergence
@@ -32,8 +32,9 @@ kill(CARRY-DEEP) AND kill(CARRY-SAT(D))): the CARRY face splits
 exhaustively by whether orbit depths are bounded, with forced
 structure on any realization ((F1) ramp density, (F2) the
 deep-entry floor, (F3) the patched telescope); the windowed
-survivor R_S is A survivor, not THE survivor. The carrier row
-the four-gap reduction L566 rides. Map: T.
+survivor R_S is A survivor, not THE survivor. The CARRY program's
+carrier row; the conditional template L566 shares its depth split
+by classical logic and consumes none of its results. Map: T.
 
 [[theory/g2_divergence/L416_ks_mass_closing_composite/_index|L416_ks_mass_closing_composite/]]: L416 — REFUTED AS WRITTEN: its blanket assertion that the
 financing source rows are not refiled is false because L536--L539
@@ -266,9 +267,13 @@ closing composite
 single remaining object). The CARRY face's known reductions are filed
 alongside them — the depth-split carrier
 ([[theory/g2_divergence/L396_carry_deep_sat_reduction/_index|L396]]) and the
-four-gap reduction
-([[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]), with the
-deep-funnel identification
+conditional branch template
+([[theory/g2_divergence/L566_carry_four_gap_reduction/_index|L566]]: IF a
+proved SAT package kills every bounded-depth alternative and a proved DEEP
+inventory/weld plus a consumer-strength windowed bound kills every
+unbounded-depth orbit, THEN the face is empty — sufficiency only, with no
+four-gap exhaustiveness, no closure of other instrument classes, and no
+universal design law), with the deep-funnel identification
 ([[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]]) and the
 coset-minimum reduction
 ([[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]], the board's

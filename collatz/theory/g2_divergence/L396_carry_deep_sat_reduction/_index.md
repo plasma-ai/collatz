@@ -6,8 +6,9 @@ desc: |
   exhaustively by whether orbit depths are bounded, with forced
   structure on any realization ((F1) ramp density, (F2) the
   deep-entry floor, (F3) the patched telescope); the windowed
-  survivor R_S is A survivor, not THE survivor. The carrier row
-  the four-gap reduction L566 rides. Map: T.
+  survivor R_S is A survivor, not THE survivor. The CARRY program's
+  carrier row; the conditional template L566 shares its depth split
+  by classical logic and consumes none of its results. Map: T.
 tags: []
 sources: []
 id: L396

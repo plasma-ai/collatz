@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-17T08:16:47Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -86,11 +86,11 @@ firing-condition card.
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill/]]: End-to-end map (open): L528 through the face split at the
 cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze held at tier 0 with its clearance
-contingency named; entry 3 EMPTY BY CITATION on L683 + L325(e),
-both tier 1, its WITHOUT-FLOOR program insurance only), one
-gap: entry 4, the CARRY face, owned by this front, is the whole
-remaining obligation and equals the unsplit {Div and H2} = empty
-(the PF-H2-minus residual lead).
+contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
+L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
+one gap: entry 4, the CARRY face, owned by this front, is the
+whole remaining obligation and equals the unsplit
+{Div and H2} = empty (the PF-H2-minus residual lead).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/_index|ess_sunit_window_kill/]]: Open route (conditional mechanism): a separately bounded-coefficient
 five-monomial S-unit equation has only finitely many events over the

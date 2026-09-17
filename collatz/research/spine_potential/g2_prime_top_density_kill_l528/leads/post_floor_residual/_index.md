@@ -155,7 +155,7 @@ segment satisfy exactly
 the depth factor lies in [2^{−V}, 2^V]; (x+1)/x ∈ [1,2]; L325's ledger
 gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
 P ≤ P_∞ < ∞
-([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] tier 1 through
+([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] tier 2 through
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
 tier 1), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
 bounded mantissa ratios against k_0 and the clock agree up to the

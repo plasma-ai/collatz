@@ -119,11 +119,16 @@ classes; an instrument escapes the fence only by consuming
 Archimedean seed size, which is exactly what
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]]'s
 Proposition U does (the one banked instrument every hypothetical
-fake-DIV witness must be screened against). Clause (d) routes the
-remaining half onto terrain already under attack: kill(FD)'s run
-mass rides the same two bands the (S)-leg composite
+fake-DIV witness must be screened against). Clause (d) reduces the
+second cell to terrain already under attack: kill(FD)'s run mass
+rides the same two bands the (S)-leg composite
 [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]
-finances, so one two-band closure pays both faces of the floor.
+finances for kill(S). The floor itself is held by
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2);
+a two-band closure would still buy, on the tier-0
+[[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] weld that
+reduces kill(S) to these bands, kill(S) and, through (d), a second
+route to the floor beside L683.
 
 **How to verify.** [_proof.md](_proof.md) derives (a) and (b) in full
 from the filed equivalence package
@@ -150,11 +155,14 @@ L393 as the DIV face's bookkeeping theorem: the reciprocal-sum floor
 factored exactly into the two kills the face's program attacks, with
 the direction question answered]].
 
-**Current standing.** Recorded by its author in this corpus; tier 0
-until an independent fresh-context adversarial verification
-re-earns the scrutiny grade. Clause (d)'s standing is
-conditional and stated so: its cone includes the filed tier-0 corridor weld
-and window-count rows
+**Current standing.** Recorded by its author in this corpus; row
+tier 0. Clauses (a)+(b) carry a tier-1 fragment warrant, the owner's
+grade on two independent fresh-context cycles cited by revision in
+the verification record below; clauses (c) and (d) have no
+independent verification, and since the ledger's single tier column
+prices the whole statement, they hold the row at 0. Clause (d)'s
+standing is also conditional and stated so: its cone includes the
+filed tier-0 corridor weld and window-count rows
 ([[theory/g2_divergence/div/L535_chain_pin_weld/_index|L535]] and
 [[theory/g2_divergence/div/L341_spray_window_census/_index|L341]]); if L535 falls,
 clause (d) falls. The
@@ -265,9 +273,9 @@ door.
    one closure would give the floor a second route beside L683
    (tier 2), screened first against the Proposition-U law.
 2. Adversarial verification of L535 and clause (d)'s composition.
-3. Adversarial verification of (a)-(c) -- the factorization is the
-   face's bookkeeping theorem and L565 already composes against
-   it.
+3. Adversarial verification of clause (c) -- (a)+(b) already hold
+   their fragment warrant (see the verification record); (c) and
+   (d) are the two clauses holding the row at tier 0.
 
 ## Research
 

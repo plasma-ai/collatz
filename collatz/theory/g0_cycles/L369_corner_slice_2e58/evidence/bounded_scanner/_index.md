@@ -2,9 +2,10 @@
 name: theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner
 desc: |
   Exact C/GMP DIP/BUDGET scanner and separate Python checker for the complete
-  2^50 and 2^54 corner slices. Retained per-candidate witnesses replay forced
-  orbits; distinct enumeration geometries check exact coverage and whole-slice
-  accounting. No 2^58 or 2^60 kill scan is included.
+  2^50 and 2^54 corner slices, with the complete 2^55 witness record under
+  h55_inputs/. Retained per-candidate witnesses replay forced orbits; distinct
+  enumeration geometries check exact coverage and whole-slice accounting. No
+  2^58 or 2^60 kill scan is included.
 tags: []
 sources: []
 created: 2026-09-11T23:36:59Z
@@ -27,11 +28,14 @@ reproducible construction, and explicit incomplete-input semantics.
 
 ***
 
-This probe supplies complete finite certificates for the two smaller slices of
-the L369 corner cell. Its consumer can check each exclusion and the exact
-coverage from the retained witnesses, without trusting a success summary or
-repeating certificate discovery. These are author checks with no change to
-the claim's verification tier.
+This probe supplies complete finite certificates for the 2^50 and 2^54 slices
+of the L369 corner cell; its
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/_index|h55_inputs/ child retains the complete 2^55 record, an exact DIP/BUDGET witness for each of its 3,841,302 candidates, with its own generator, checker and replay command]].
+Its consumer can check each exclusion and the exact coverage from the
+retained witnesses, without trusting a success summary or repeating
+certificate discovery. These are author checks with no change to the claim's
+verification tier; all three slices lie inside the 2^58 exclusion L369 holds
+at tier 1.
 
 The [contract](contract.md) defines the domains, constants, file formats,
 acceptance property, independent implementation boundaries, and the missing
@@ -48,14 +52,15 @@ uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence
 uv run --no-sync python collatz/theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/main.py --replay
 ```
 
-The default builds the scanner, freshly scans both complete cases, checks both
-outputs in separate processes, and runs the supplied reference engine with
-`--full`. It compares the reference enumeration with every actual candidate
-record, then exercises invalid-input and depth-cap controls. `--replay` checks
-both retained witness files and checker fault controls; it performs no scanner
-discovery or reference kill run. Either mode with `--quick` checks only the
-complete 2^50 case, containing 332 candidates. Expect seconds for the quick
-mode and a few minutes for either full mode, depending on the machine.
+The default builds the scanner, freshly scans the complete 2^50 and 2^54
+cases, checks both outputs in separate processes, and runs the supplied
+reference engine with `--full`. It compares the reference enumeration with
+every actual candidate record, then exercises invalid-input and depth-cap
+controls. `--replay` checks both retained h50/h54 witness files and checker
+fault controls; it performs no scanner discovery or reference kill run. Either
+mode with `--quick` checks only the complete 2^50 case, containing 332
+candidates. Expect seconds for the quick mode and a few minutes for either
+full mode, depending on the machine. Neither mode reaches the 2^55 record.
 
 Fresh scanning needs a C11 compiler, GMP development files, and `pkg-config`;
 `CC` may select the compiler. The driver resolves GMP flags through pkg-config
@@ -67,6 +72,10 @@ Retained checker inputs are paired manifests and compressed certificate
 streams under `assets/`: `case_2e50.json` with `case_2e50.tsv.gz`, and
 `case_2e54.json` with `case_2e54.tsv.gz`. Each stream contains the complete
 case, not a sample. The default driver does not overwrite retained assets.
+The 2^55 pair, `case_2e55.json` with `case_2e55.tsv.gz`, lives under
+`h55_inputs/assets/` and is replayed by `h55_inputs/main.py` (about a minute
+for all 3,841,302 witnesses); it is also the input pair the symbolic h55
+manifest is bound to.
 
 To check one supplied pair directly, state the expected domain explicitly:
 

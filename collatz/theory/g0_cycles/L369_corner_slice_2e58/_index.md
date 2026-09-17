@@ -33,7 +33,7 @@ status: proved
 tier: 1
 depends_on: [L2]
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-17T08:16:47Z
 ---
 
 # theory/g0_cycles/L369_corner_slice_2e58
@@ -47,13 +47,14 @@ the DIP and BUDGET kill certificates and their soundness, the
 certified integer constants, and the census record that closes the
 slice; controls and the 2^60 boundary.
 
-[[theory/g0_cycles/L369_corner_slice_2e58/evidence/_index|evidence/]]: Machine evidence for L369: certified integer constants from
-directed-rounding series (the floor, floor(T' 2^220) bit-for-bit,
-200 tie-audited band edges), the candidate census on two
-independent enumeration geometries with exact whole-slice
-accounting at every rung, complete DIP/BUDGET kill runs of the
-2^50 and 2^54 slices, the small-cell positive control, and a
-depth-cap mutation control.
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/_index|evidence/]]: Machine evidence for L369: certified integer constants (the floor,
+floor(T' 2^220) bit-for-bit, 200 tie-audited band edges), the
+candidate census on two independent enumeration geometries with
+exact whole-slice accounting, complete DIP/BUDGET kill runs at
+2^50 and 2^54, and the positive and mutation controls. The bounded
+scanner (2^50, 2^54), its complete h55 input record (2^55) and the
+symbolic partitions of all three slices are author-recorded
+products inside the held 2^58 exclusion.
 
 ***
 
@@ -98,22 +99,29 @@ gives the complete soundness chain.
 The retained
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/_index|bounded
 compiled scanner and separately implemented checker]] also provide complete
-witness pairs for the 2^50 and 2^54 slices. Their replay validates every
-candidate certificate and the whole-slice partition; these author checks
-neither replay the 2^58 machine record nor enlarge the claim.
+witness pairs for the 2^50 and 2^54 slices, and the
+[[theory/g0_cycles/L369_corner_slice_2e58/evidence/bounded_scanner/h55_inputs/_index|complete
+h55 input record retains an exact DIP/BUDGET witness for each of the
+3,841,302 candidates of the 2^55 slice]] (15 DIP, 3,841,287 BUDGET, zero
+survivors, maximum depth 177), replayed by its own `main.py` in about a
+minute. Their replay validates every candidate certificate and the
+whole-slice partition; these author checks neither replay the 2^58 machine
+record nor enlarge the claim, and the 2^55 slice already lies inside it.
 
 
 The retained
 [[theory/g0_cycles/L369_corner_slice_2e58/evidence/symbolic_certificates/_index|symbolic finite-prefix producer and separate checker]]
-also partition both complete 2^50 and 2^54 odd slices into exact PINCH
+also partition the complete 2^50, 2^54 and 2^55 odd slices into exact PINCH
 supports and uniform DIP/BUDGET cylinders. The separate checker returns
-`ACCEPT COMPLETE` with exit 0 and residual occupancy zero for each manifest;
-161 and 37027 certificate objects represent 332 and 581384 retained candidate
-witnesses respectively. This is object compression, not a saving in the
-stored bytes of the delivered formats. These author-recorded products use
-the soundness in proof sections 3--5 and the shared numerical derivation;
-they do not replay the 2^58 kill record, enlarge the exclusion, consume
-conditional ALPHA annotations, or change L369's tier.
+`ACCEPT COMPLETE` with exit 0 and residual occupancy zero for each of the
+three manifests; 161, 37,027 and 122,317 certificate objects represent 332,
+581,384 and 3,841,302 retained candidate witnesses respectively; the 2^55
+manifest is bound to the h55 input record above, which the checker replays
+in full. This is object compression, not a saving in the stored bytes of the
+delivered formats. These author-recorded products use the soundness in proof
+sections 3--5 and the shared numerical derivation; they do not replay the
+2^58 kill record, enlarge the exclusion, consume conditional ALPHA
+annotations, or change L369's tier.
 
 **Standing.** Proved at the stated slice. The kill labels
 (DIP vs BUDGET) are certificates, not canonical: a candidate may

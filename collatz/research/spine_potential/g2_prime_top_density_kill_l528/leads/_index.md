@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-15T17:46:51Z
+updated: 2026-09-17T08:16:47Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -176,13 +176,14 @@ implications close propositionally; the next step is to mint the
 equivalence and run a bounded-length realizer census, which awaits
 a finite-word pd cylinder convention.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR — every divergent positive
-shortcut orbit has convergent odd-point reciprocal sum, via
-collision-free transversal embedding, the window-uniform bound GT(6),
-and exact dyadic summation. Survived a sealed independent six-rung
-verification (refutation-failed) and the commissioning grading. With
-L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
-consequence is dependency-held until then.
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import/_index|garcia_tal_floor_import/]]: Lead: the Garcia-Tal import lands FLOOR (L683, tier 2) — every
+divergent positive shortcut orbit has convergent odd-point
+reciprocal sum, via collision-free transversal embedding, the
+window-uniform bound GT(6), and exact dyadic summation. Survived a
+sealed independent six-rung verification (refutation-failed) and
+the commissioning grading. With L325(e) (tier 1) it empties the
+cofinally-tame side, no L393 clause consumed; through L393(a)
+(tier-1 fragment warrant, tier-0 row) it yields kill(FD).
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion/]]: Lead (Tier 0, author-recorded): the orbit-cardinality counting
 mechanism replacing the -1 involution. A THEOREM lands: no
@@ -244,7 +245,7 @@ windowed band-count, gated by the profiles' dimension sum.
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving/]]: Lead: the per-window census upgrades the FORCED convergent ledger
 from exponent 1 to a power saving — sum (2^{N_j}/3^{D_j})^s <
 infinity for every s > 138/139 (sharp Chernoff exponent) on every
-divergent positive T-orbit. Carried by MASTER + FLOOR (tier 1)
+divergent positive T-orbit. Carried by MASTER + FLOOR (tier 2)
 only, no L647 bank consumed; no band-lock at any c < 139/138.
 Strongest consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely —
 L565's CONCLUSION with no L565 hypothesis, retiring its financing

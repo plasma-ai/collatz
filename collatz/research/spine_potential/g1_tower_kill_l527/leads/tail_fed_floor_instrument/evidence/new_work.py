@@ -13,7 +13,7 @@ Four statements, each machine-checked exactly (integers / Fractions only):
 
   N2e EFFECTIVE FLOOR-TO-LEDGER BOUND (Abel-Dini, explicit).  With
       F = sum over odd points of 1/x_p (finite on every divergent orbit by
-      L683, tier 1),
+      L683, tier 2),
           F >= 3 log(1 + B_R(w)/n),   so   B_R(w) <= n(e^{F/3} - 1),
       and therefore, for EVERY N,
           x_N <= n e^{F/3} * 3^{O_N} / 2^N.
@@ -150,7 +150,7 @@ check("N2e_abel_dini", ad_ok,
       "F >= 3 log(1 + B/n) holds on every tested orbit — " + "; ".join(ad_detail))
 print("NOTE N2e_effective_ceiling: hence B_R(w) <= n(e^{F/3} - 1) and "
       "x_N <= n e^{F/3} 3^{O_N}/2^N for all N; on a divergent orbit F is finite "
-      "by L683 (tier 1), so the ceiling is effective in (n, F)")
+      "by L683 (tier 2), so the ceiling is effective in (n, F)")
 
 
 # ------------------------------- N3: exact denominators and the quality gap

@@ -127,18 +127,21 @@ Monte Carlo with N = 4 * 10^6, anchored on L620's certified low-depth
 brackets, measured about `4.39 nu` bits of phase description. Readings
 of sigma_nu decay gave `0.2113` bits per crossing from a heuristic
 large-deviation calculation, `0.3362` over nu = 17..20 in Monte Carlo,
-and `0.4724` from a grid-depressed monotone-bucketing lower bound.
-Combining those readings with one common resolving modulus suggests
-class counts behaving like `2^((4.39-c) nu)`. This is a model of the
-measured construction, not a uniform modulus bound or a lower bound on
-every possible algorithm.
+and `0.4724` from a grid-depressed monotone-bucketing lower bound (the
+bucketed DP of L620's Lemma E), a reading reported by the author with
+no retained derivation. Combining those readings with one common
+resolving modulus suggests class counts behaving like `2^((4.39-c) nu)`.
+This is a model of the measured construction, not a uniform modulus
+bound or a lower bound on every possible algorithm.
 
 For r = 20, that model puts an enumeration crossover near nu = 9.6
 and extrapolates depth near 147 and a modulus near `2^644` to reach
-sigma below `1/537027836109`, about `1.86e-12`. L620's lower bounds
-sigma_10 >= 2.481e-3 and sigma_20 >= 9.028e-5 bound the corresponding
-Haar alpha-test reductions by about 403 and 11077; transferring such
-bounds to a finite band requires endpoint and omitted-cylinder control.
+sigma below `1/537027836109`, about `1.86e-12`. L620's Lemma E figures
+sigma_10 >= 2.481e-3 and sigma_20 >= 9.028e-5, reported by the author
+with no retained derivation and outside L620's statement, would bound
+the corresponding Haar alpha-test reductions by about 403 and 11077;
+transferring such bounds to a finite band requires endpoint and
+omitted-cylinder control.
 Even a finite expected count below one does not certify an empty residual.
 A class with modulus greater than the interval width may contain one
 integer, and average description length does not bound every class.

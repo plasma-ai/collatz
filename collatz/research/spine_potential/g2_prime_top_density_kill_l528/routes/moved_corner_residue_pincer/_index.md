@@ -95,7 +95,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
 
 1. HELD —
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (proved,
-   tier 1 read live), FLOOR: convergent reciprocal sum over the odd
+   tier 2 read live), FLOOR: convergent reciprocal sum over the odd
    points of every divergent positive T-orbit. Buys: the corner's value
    calibration exists at all.
 2. HELD (tier-0 compositions riding tier-1 rows) —

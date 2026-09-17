@@ -12,17 +12,21 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-09T05:55:00Z
+updated: 2026-09-17T08:16:47Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/doors/carry_four_gaps/_index|carry_four_gaps/]]: Open door (rank 2, CARRY face): kill(CARRY) reduces to exactly
-four named gaps on the depth-split carrier -- the face's first
-named reduction; three gaps live on the bounded branch and the
-fourth is the whole unbounded branch.
+[[research/spine_potential/g2_prime_top_density_kill_l528/doors/carry_four_gaps/_index|carry_four_gaps/]]: Open door (rank 1, CARRY face): L566's conditional two-branch
+sufficiency template on the carrier depth d_i = v_2(x_i + 1) --
+IF a proved SAT package kills the bounded branch and a proved
+DEEP inventory, the L548-to-L568 weld, and a consumer-strength
+windowed-minimum inequality kill the unbounded branch, THEN the
+CARRY face is empty. Its four doors are named obligations
+inside those hypotheses (three on the bounded branch, the
+fourth the DEEP windowed minimum), exhausting neither branch.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/coset_minimum_gate/_index|coset_minimum_gate/]]: Open door (rank 3, the center gate): the windowed
 coset-minimum bound -- the CARRY-DEEP residual, the kernel

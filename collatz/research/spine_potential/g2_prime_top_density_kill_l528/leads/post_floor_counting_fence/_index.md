@@ -148,7 +148,7 @@ zeros then a run of length s_i between them. Then, exactly:
   the accumulated per-cell plus-carry correction is EXACTLY determined
   by {m_0, m_q, P_{0,q}}.
 - **(d)** On a divergent positive orbit P_{0,q} ≤ P_∞ < ∞ by
-  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1)
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2)
   through
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
   (tier 1: sum 1/x_j < ∞ iff P_∞ < ∞, exact two-sided constants), so

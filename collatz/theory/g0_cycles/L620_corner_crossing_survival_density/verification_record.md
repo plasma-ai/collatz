@@ -4,9 +4,10 @@ desc: |
   Non-author adversarial disposition for L620 — refuted-as-stated on the
   narrow universal bounded-depth survival clause with the stated core
   surviving by name, the owner-executed whole-statement repair at the
-  pinned commit, the repaired statement's independent verification gap,
-  and a focused assessment of part (B). No tier is asserted; L620
-  remains tier 0.
+  pinned commit, and the two examiner reports that read the repaired
+  statement: a focused assessment of part (B) and a whole-statement
+  examination with mixed scope findings and no accepted grade. No tier
+  is asserted; L620 remains tier 0.
 tags: []
 sources: []
 created: 2026-08-04T00:00:00Z
@@ -15,16 +16,18 @@ updated: 2026-08-04T00:00:00Z
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/verification_record
 
-An isolated fresh-context non-author pass (verify pool 10, lot 4) audited the
-claim and returned REFUTED-AS-STATED on the narrow universal bounded-depth
-survival clause; the stated core survived by name — the telescope (A), the
-displacement identity and conditional certificate of (B), the fresh-unit
-phase law (C), the decimals at shown precision, the outer `sigma_3` interval
-with the depth-3 kill lower bound, and the band-population and census-growth
-laws. The exact refutation grounds and the surviving fragments are carried in
-the card's Standing section. That pass's report is adopted whole at
+An isolated fresh-context non-author pass — the pooled fresh-context
+verification whose report of record audited L620 against the frozen subject
+at revision `d4dcc55ec53b488eb8d590eaab41c065ebfebbc7` — returned
+REFUTED-AS-STATED on the narrow universal bounded-depth survival clause; the
+stated core survived by name — the telescope (A), the displacement identity
+and conditional certificate of (B), the fresh-unit phase law (C), the decimals
+at shown precision, the outer `sigma_3` interval with the depth-3 kill lower
+bound, and the band-population and census-growth laws. The exact refutation
+grounds and the surviving fragments are carried in the card's Standing
+section. That report is adopted whole at
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|the ladder/corner docket's verification lane]],
-beside its lot-4 keeper leg
+beside its L620 keeper leg
 [[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/lot4_l620_survival_density/verify_lot4.py|verify_lot4.py]]
 — the disjoint symbolic/exact-rational leg that exhibits the refuting
 depth-one cylinder, the omitted survivor mass, and the unsafe width
@@ -40,10 +43,24 @@ The repaired statement is filed at commit
 
 ## Repaired-statement verification
 
-L620 remains tier 0, author-recorded, on the generated ledger. The repaired
-whole statement has not received a non-author audit. The independent verdict
-on the earlier statement establishes the refutation and the named surviving
-fragments; it does not verify the author-executed repair.
+L620 remains tier 0, author-recorded, on the generated ledger. The
+independent verdict on the earlier statement establishes the refutation and
+the named surviving fragments; it does not verify the author-executed repair.
+Two later examiner reports read the repaired statement; neither is a grade,
+and neither moves the row. The focused assessment of part (B), below, covers
+(B) alone. The
+[whole-statement examination](evidence/verify/repaired_statement/_index.md)
+attempted to refute the repaired four-part statement at revision
+`345444af43d907a6f5046a83cb12d469b1a6ff90` and returns three dispositions:
+refutation-failed for the frontmatter clauses (A)–(D), including the
+band-population and census-growth sentences; refuted-as-stated for the proof
+page's former universal Scope gloss ("bounded-depth crossing families
+eventually kill every phase"), against which it exhibits a 2-adic phase whose
+alpha never exceeds `16/33`; and unverified, source missing, for the Lemma E
+DP figures, which no retained program computes. Its keeper and the frozen
+author programs are re-executed by the filing's replay. It awards no grade; a
+whole-row standing decision still needs its scope and the focused
+assessment's scope reconciled with the card.
 
 ## Focused assessment of part (B)
 
@@ -71,5 +88,6 @@ communication prohibition; the operating guide requested that check. This
 departure is disclosed in the report, and the check exposed no message content.
 
 The assessment does not cover parts (A), (C), (D), the Haar law, or downstream
-uses of (B). It awards no tier. The repaired whole-statement verification gap
-remains, and L620 remains tier 0.
+uses of (B). It awards no tier. With the whole-statement examination above it
+leaves the repaired statement read by two examiner reports and without an
+accepted grade; L620 remains tier 0.

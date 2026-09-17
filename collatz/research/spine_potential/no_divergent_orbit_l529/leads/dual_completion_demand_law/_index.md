@@ -386,7 +386,7 @@ the **fourth lane** (TIF\* on `DIV* ∧ H1`), and there it is total: in tape
 coordinates `2^N a_N / 3^{O_N} = R_N + S_N` exactly with
 `a_N = (3^{O_N} R_N + C_N)/2^N ∈ Z_{≥0}`, so bounded carry gives
 floor ⟺ `R_N → ∞` ⟺ no positive realizer, while on the unbounded-carry half
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 1) already
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) already
 excludes every realizer — the composition filed at
 [[research/spine_potential/g1_tower_kill_l527/leads/tail_fed_floor_instrument/_index|tail_fed_floor_instrument]]
 §1(III). The lane therefore has **no unresolved residual**: every hypothetical

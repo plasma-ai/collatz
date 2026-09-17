@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-09-17T07:36:54Z
+updated: 2026-09-17T08:16:47Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -84,29 +84,31 @@ rounded grid computation lower-bounds sigma_nu; its reported depth 3-20
 values are author-recorded, with no retained derivation. Candidate
 proofs awaiting adversarial audit; tier 0.
 
-[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/_index|evidence/]]: L620's engines (stdlib, exact integers/Fraction). main.py checks
-part (A) exhaustively, part (B) on real cell instances, the
-shat_1/shat_2 partial sums, and the population law and growth
-constant against certified counts. sigma3_exact.py, independent
-with no shared code, re-derives the partial sums, brackets sigma_3
-one-sidedly, and validates Lemma E's depth-3 DP bound, plus planted
-controls. bracket_check.py re-derives the certified brackets from
-part (C)'s law by direct enumeration.
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/_index|evidence/]]: L620's stdlib exact-arithmetic engines. main.py checks part (A)
+exhaustively, part (B) on real cell instances, the shat_1/shat_2
+partial sums, and the population law and growth constant against
+the band-20 count and L369's certified ladder. sigma3_exact.py
+re-derives the partial sums, brackets sigma_3 one-sidedly, and
+checks Lemma E's reported depth-3 figure against that bracket, plus
+planted controls. bracket_check.py re-derives the certified brackets
+from part (C)'s law by direct enumeration.
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/verification_record|verification_record]]: Non-author adversarial disposition for L620 — refuted-as-stated on the
 narrow universal bounded-depth survival clause with the stated core
 surviving by name, the owner-executed whole-statement repair at the
-pinned commit, the repaired statement's independent verification gap,
-and a focused assessment of part (B). No tier is asserted; L620
-remains tier 0.
+pinned commit, and the two examiner reports that read the repaired
+statement: a focused assessment of part (B) and a whole-statement
+examination with mixed scope findings and no accepted grade. No tier
+is asserted; L620 remains tier 0.
 
 ***
 
 **Tier 0, author-recorded — no tier is asserted. The page has had one
-non-author adversarial pass (verify pool 10, lot 4: refuted-as-stated on
-three grounds, surviving fragments by name — see Standing); the
-statement above is the author-executed repair, which two later examiner
-reports have read without an accepted grade — see Examiner records.**
+non-author adversarial pass (the pooled fresh-context verification at
+frozen subject `d4dcc55e`: refuted-as-stated on three grounds, surviving
+fragments by name — see Standing); the statement above is the
+author-executed repair, which two later examiner reports have read
+without an accepted grade — see Examiner records.**
 
 **Examiner records.** Two retained reports read the repaired statement;
 neither is a grade, and neither moves the row from tier 0. The
@@ -197,29 +199,36 @@ identity and kill threshold against brute-force cell arithmetic at 37 real
 `(cell, band, x)` instances; recomputes the finite partial sums `shat_1`, `shat_2` (certified
 brackets for `sigma_1`, `sigma_2` after the geometric tails) and checks
 them against the door's recorded `4/7 + 2.18e-6` and against the `dmax(g)` divergence at `g = 11`;
-and checks the band population law against L369's certified `r = 20` count
-(agreement `6.4e-13` relative) and the growth constant against L369's
-certified census ladder. Then run `evidence/sigma3_exact.py` (~2 min): an
+and checks the band population law against the band-20 first-order count
+`537027836109` — the count L720's proof computes as `v_max − v_min + 1`
+from the band edges and L718 states as well; the frozen L369 card and
+proof carry no band-20 count, and the whole-statement examination's
+finding F8 recovers the value from `floor(F)` alone — with agreement
+`6.4e-13` relative, and the growth constant against L369's certified
+census ladder. Then run `evidence/sigma3_exact.py` (a few seconds; the
+whole-statement examination's finding F6 measured 6.6 s): an
 independent implementation (no shared code with `main.py`) that recomputes
 `shat_1`, `shat_2` by its own accumulation — the printed `shat_k = p/q`
 rationals must agree between the two engines — and computes the `sigma_3`
 bracket by the direct six-fold sum with exact dyadic accumulators and
-one-sided truncation, checks consistency of Lemma E's depth-3 DP lower
-bound with the computed upper bound (the lower endpoint exceeds the DP
-bound by about `5.141e-6`), prints scoped Haar-law comparisons, and carries two planted
+one-sided truncation, checks Lemma E's reported depth-3 figure against
+the computed upper bound (the lower endpoint exceeds the figure by about
+`5.141e-6`), prints scoped Haar-law comparisons, and carries two planted
 controls plus a `--mutate` mode (every admissibility shift deepened one
-bit) that must exit 1. Then run `evidence/bracket_check.py` (~30 s):
-the certified-bracket enumeration — `shat_1`/`shat_2` re-derived from
-part (C)'s law by direct enumeration, the surviving cylinders `(91,1)`
-and `(91,1,1,1)` exhibited with masses `2^{-93}`/`2^{-95}`, the exact
-tails `2^{-91}`/`2^{-140}`, finer truncations landing inside the
-brackets, the depth-three tail identity `2^{-51}+2^{-50}+2^{-50} =
-5/2^51`, and the display-law checks; two planted controls
-(`--control skip-survivor`, `--control unsafe-width`) must exit 1.
-Expected terminal line `RESULT: PASS (20/20 checks)`.
+bit) that must exit 1. Then run `evidence/bracket_check.py` (a few
+seconds; 4.0 s in the same finding): the certified-bracket enumeration —
+`shat_1`/`shat_2` re-derived from part (C)'s law by direct enumeration,
+the surviving cylinders `(91,1)` and `(91,1,1,1)` exhibited with masses
+`2^{-93}`/`2^{-95}`, the exact tails `2^{-91}`/`2^{-140}`, finer
+truncations landing inside the brackets, the depth-three tail identity
+`2^{-51}+2^{-50}+2^{-50} = 5/2^51`, and the display-law checks; two
+planted controls (`--control skip-survivor`, `--control unsafe-width`)
+must exit 1. Expected terminal line `RESULT: PASS (20/20 checks)`.
 
-**Standing.** Tier 0, author-recorded. The pooled verification (verify
-pool 10, lot 4) returned REFUTED-AS-STATED on three exact grounds — the
+**Standing.** Tier 0, author-recorded. The
+[[theory/spine_potential/L526_no_nontrivial_t_cycles/evidence/carry_spectrum_order_gaps/verify/report|pooled fresh-context verification]]
+(its report of record with the L620 keeper leg; frozen subject at revision
+`d4dcc55e`) returned REFUTED-AS-STATED on three exact grounds — the
 universal bounded-depth corner threshold corollary fails on a
 positive-mass depth-one Haar cylinder (`r = 2`, `E = K − 3`,
 `alpha_1 ∈ (1,2)` with `P_1 − Nq^2 < 0`; part (D)'s old "exact density"
@@ -267,13 +276,13 @@ reported bounds, not values, and the statement above does not assert them.
   (displayed width `3e-15`) by the direct six-fold sum
   (`evidence/sigma3_exact.py`), Lemma E's depth-3 bound cross-checked against
   it, depth-3 Haar-law comparisons recorded.
-- [x] Non-author audit executed (verify pool 10, lot 4:
-  REFUTED-AS-STATED on the three grounds named in Standing; surviving
-  fragments by name) and the statement repaired at the owner's pen —
-  threshold event retained in (D), `sigma_1`/`sigma_2` re-presented as
-  certified brackets with lawful truncated displays, width annotation
-  replaced by the exact `5/2^51` allowance; `evidence/bracket_check.py`
-  added as the brackets' real-enumeration leg.
+- [x] Non-author audit executed (the pooled fresh-context verification at
+  frozen subject `d4dcc55e`: REFUTED-AS-STATED on the three grounds named
+  in Standing; surviving fragments by name) and the statement repaired at
+  the owner's pen — threshold event retained in (D), `sigma_1`/`sigma_2`
+  re-presented as certified brackets with lawful truncated displays, width
+  annotation replaced by the exact `5/2^51` allowance;
+  `evidence/bracket_check.py` added as the brackets' real-enumeration leg.
 - [x] One finite-band certificate count at r = 20 and depth two,
   with uniform H_2 and exact endpoints, is retained in L718 at tier 0.
   This is a finite integer count, distinct from the Haar mass `1-tau_2`.

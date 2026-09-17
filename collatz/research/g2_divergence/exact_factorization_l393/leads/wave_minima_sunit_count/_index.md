@@ -73,7 +73,7 @@ The implication direction is **weaker-but-informative**.  A closed coupling
 would show that the values on a bounded-depth pd subsequence of a divergent
 orbit have infinitely many prime divisors.  That does not kill L528's horn.
 The old FLOOR payoff is superseded: [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]]
-(tier 1) already proves FLOOR.  Live value remains arithmetic information of
+(tier 2) already proves FLOOR.  Live value remains arithmetic information of
 the L528 shape and a possible input to the dyadic count-shape consumers.
 
 ## Candidate classical-wave theorem, with the object bridge stated

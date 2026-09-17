@@ -338,6 +338,9 @@ print(count, odd, j)
 The open obligations remain a complete `2^60` coverage certificate; a
 finite-cylinder passing count and treatment of its residual for any claimed
 band exclusion; and a mechanism with justified scope and cost for the
-remaining window. L620's repaired whole statement remains without an
-independent audit. None of these obligations is discharged by the product
-identity's kernel encoding or by a Haar pass probability.
+remaining window. Two examiner reports have read L620's repaired whole
+statement — the focused L620(B) assessment at `ff6c9f2d` and the
+whole-statement examination at `345444af`, both retained under L620's
+`evidence/verify/` — and neither is an accepted grade; L620 stays tier 0.
+None of these obligations is discharged by the product identity's kernel
+encoding or by a Haar pass probability.

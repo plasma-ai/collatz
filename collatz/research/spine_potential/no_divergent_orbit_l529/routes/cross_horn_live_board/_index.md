@@ -150,8 +150,9 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/div/L538_far_band_window_cap/_index|L538]],
    [[theory/g2_divergence/L539_chain_suffix_visit_cap/_index|L539]],
    and [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]], the
-   author-recorded KS-mass composite (minimum tier 0; source provenance and
-   every stated window/scope fence retained).**  L565 explicitly consumes the
+   KS-mass composite re-scoped in place to a conditional cashing lemma
+   (minimum tier 0; source provenance and every stated window/scope fence
+   retained).**  L565 explicitly consumes the
    L325/L330/L343 frame and the live tier-0 corridor rows to propose
    \[
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
@@ -159,11 +160,15 @@ statement shells; no tier rides any of them.
    after which run mass and the floor follow on that orbit -- a conclusion the
    held floor L683 (entry 4) now supplies, run mass through L330(a), so this
    link is retained for its own conditional content, not as the face's route.
-   The convergence arithmetic is conditional on the named caps; the full
-   composition has never been independently checked, the far-band exact
-   certificate stops at \(j=100000\), and the Lemma-ST and window conventions
-   have the page's stated scope debts.  The refuted predecessors L416--L419 are
-   not used; this link uses only their live successors L565--L568.
+   The convergence arithmetic is conditional on the named caps; the
+   unconditional composite this row once asserted was refuted as stated by
+   the pooled fresh-context verification recorded at L565's
+   `evidence/verify/` (report with its rerunnable countermodel harness), and
+   the row now carries the re-scoped conditional cashing lemma at tier 0;
+   the far-band exact certificate stops at \(j=100000\), and the Lemma-ST
+   and window conventions have the page's stated scope debts.  The refuted
+   predecessors L416--L419 are not used; this link uses only their live
+   successors L565--L568.
 
 6. **GAP -- the post-floor DIV residual: PF-H2-minus, equivalently the
    unsplit \(\{Div\wedge H2\}=\emptyset\) (owner:

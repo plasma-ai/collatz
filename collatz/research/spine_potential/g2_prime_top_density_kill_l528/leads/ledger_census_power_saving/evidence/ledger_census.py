@@ -13,7 +13,7 @@ This script checks a replacement chain that needs only tier-1 rows:
     hence, with 2^{rho_j} = 3^{D_j}/2^{N_j} and Gamma_j = c_j/3^{D_j}:
         x_{r_j} = 2^{rho_j} (n + Gamma_j),
         Gamma_{j+1} - Gamma_j = 2^{-rho_j}(1 - (2/3)^{d_{j+1}}) in (0, 2^{-rho_j}]
-    and FLOOR (L683, tier 1) closes Gamma_infinity < infinity by discrete
+    and FLOOR (L683, tier 2) closes Gamma_infinity < infinity by discrete
     Gronwall with B_j = Gamma_j + n:
         B_{j+1} <= B_j (1 + 1/x_{r_j}).
 

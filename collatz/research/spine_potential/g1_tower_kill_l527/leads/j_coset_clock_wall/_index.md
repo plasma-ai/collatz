@@ -127,7 +127,7 @@ to infinity. A lower bound on `Σκ` therefore needs a low-height
 occupation law — recurrent even-step mass at sub-geometric heights on an
 H1 tail — which is the door's open supply column itself: the composition
 target (`Σκ = ∞` against
-[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 1) is sound
+[[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2) is sound
 and the missing input is kill-equivalent. Minimal new input that would
 change the answer: any theorem forcing recurrent low-height even-step
 occupation on an H1 tail — then this injection composes with L683 into

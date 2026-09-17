@@ -91,7 +91,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    growth through exponential height). Exhaustive by construction.
 
 5. **HELD at card-recorded state — cell A dies, grammar-universal (tier-0
-   composition on floor_forced_word_law, resting on L683 tier 1 + L379
+   composition on floor_forced_word_law, resting on L683 tier 2 + L379
    tier 1 through link 3).** A divergent positive realization forces the
    ledger series to converge, so every ledger-divergent word is the tail
    word of no divergent positive orbit: FLOOR takes `c ≤ 1`, with NO grammar

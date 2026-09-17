@@ -1,13 +1,14 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/garcia_tal_floor_import
 desc: |
-  Lead: the Garcia-Tal import lands FLOOR — every divergent positive
-  shortcut orbit has convergent odd-point reciprocal sum, via
-  collision-free transversal embedding, the window-uniform bound GT(6),
-  and exact dyadic summation. Survived a sealed independent six-rung
-  verification (refutation-failed) and the commissioning grading. With
-  L393(a) at tier >= 1 this yields kill(DIV) and kill(FD); that
-  consequence is dependency-held until then.
+  Lead: the Garcia-Tal import lands FLOOR (L683, tier 2) — every
+  divergent positive shortcut orbit has convergent odd-point
+  reciprocal sum, via collision-free transversal embedding, the
+  window-uniform bound GT(6), and exact dyadic summation. Survived a
+  sealed independent six-rung verification (refutation-failed) and
+  the commissioning grading. With L325(e) (tier 1) it empties the
+  cofinally-tame side, no L393 clause consumed; through L393(a)
+  (tier-1 fragment warrant, tier-0 row) it yields kill(FD).
 tags: []
 sources: []
 status: open
@@ -94,19 +95,29 @@ output, and recorded the grade. The independent pass and the non-author
 grade together warrant tier 1 for the boxed statement; the tier is asserted
 at the ledger row (L683), as the ledger records it.
 
-## The dependency-held consequence (the dual reading)
+## The two consequences (cofinally-tame side; kill(FD) through L393(a))
 
-- **Current ledger** ([[theory/g2_divergence/L393_exact_factorization/_index|L393]]
-  at tier 0): the further sentence "hence kill(DIV) and kill(FD)" is NOT
-  licensed through this import — L393(a)'s four-cell factorization is the
-  load-bearing premise and holds no independent verification yet. The
-  consequence must not be cited as verified.
-- **Pending** (L393(a) independently at tier ≥ 1, no stale mark): FLOOR
-  crossed with L393(a)'s exhaustive partition of divergent orbits empties
-  both divergent-reciprocal-sum cells, yielding kill(DIV) and kill(FD) — the
-  DIV face of [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]
-  and the cofinally-tame cell with it. L393(a)'s independent verification is
-  therefore the critical open item this import creates.
+- **Cofinally-tame side, no L393 clause consumed:**
+  [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) with
+  [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
+  (tier 1) gives that no divergent positive orbit is cofinally tame, so the
+  whole cofinally-tame side of the divergent-orbit partition is empty on
+  tier-2 and tier-1 rows alone — the DIV face of
+  [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] closes
+  there. That composition is recorded at
+  [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
+  and owes its own claim card.
+- **kill(FD) through L393(a):** read through the four-cell factorization of
+  [[theory/g2_divergence/L393_exact_factorization/_index|L393]](a), FLOOR also
+  empties the (R_p -> infinity, divergent-sum) cell, which is kill(FD).
+  Clauses (a)+(b) of L393 carry a tier-1 fragment warrant, the owner's grade
+  on two independent fresh-context cycles cited by revision on L393's card;
+  the L393 row stays tier 0 because clauses (c)+(d) have no independent
+  verification. The kill(FD) reading rests on L683 (tier 2) and clause (a)'s
+  fragment warrant, inherits that standing, and takes no tier from the L393
+  row; the sentence "hence kill(DIV) and kill(FD)" in L393(a)'s cell
+  vocabulary stays dependency-held there and must not be cited as a
+  whole-row-verified consequence.
 
 Adjacent repair consumed: the L393(b) sentence overstating the
 tameness/reciprocal-sum equivalence was already repaired on the live row to
@@ -119,7 +130,8 @@ Conditional sparsity: nothing here proves divergent orbits exist or decides
 L527/L528/L529 or Collatz. At the four-cell ledger level, the import kills
 the divergent-sum cells directly, and — through L325(e), whose hypothesis it
 discharges — the cofinally-tame cells as well; the shell-level composition
-stated in L393(a)'s cell names remains conditional on that row. It leaves the
+stated in L393(a)'s cell names rides L393(a) at its recorded standing (a
+tier-1 fragment warrant on a tier-0 row). It leaves the
 single surviving cell (`NT` with convergent reciprocal sum), H2's inventory,
 and the CARRY realization problem untouched. It does **not** leave every
 CARRY coordinate unconstrained: through
@@ -148,7 +160,7 @@ mean, not in GT(6).
   that row's repair state — unlike the dependency-held `kill(DIV)`/`kill(FD)`
   sentence above, which is stated in L393(a)'s own cell vocabulary.
 - The [[theory/spine_potential/L529_no_divergent_orbit/_index|L529]] assembly:
-  under the pending reading, the divergence horns reduce to kill(CARRY-side)
+  under the L393(a) reading, the divergence horns reduce to kill(CARRY-side)
   content plus this import — the assembly-level accounting belongs to the
   L529 assembly itself.
 - The seam instruments on this ladder (the

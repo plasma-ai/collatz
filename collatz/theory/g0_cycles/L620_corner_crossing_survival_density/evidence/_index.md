@@ -1,14 +1,14 @@
 ---
 name: theory/g0_cycles/L620_corner_crossing_survival_density/evidence
 desc: |
-  L620's engines (stdlib, exact integers/Fraction). main.py checks
-  part (A) exhaustively, part (B) on real cell instances, the
-  shat_1/shat_2 partial sums, and the population law and growth
-  constant against certified counts. sigma3_exact.py, independent
-  with no shared code, re-derives the partial sums, brackets sigma_3
-  one-sidedly, and validates Lemma E's depth-3 DP bound, plus planted
-  controls. bracket_check.py re-derives the certified brackets from
-  part (C)'s law by direct enumeration.
+  L620's stdlib exact-arithmetic engines. main.py checks part (A)
+  exhaustively, part (B) on real cell instances, the shat_1/shat_2
+  partial sums, and the population law and growth constant against
+  the band-20 count and L369's certified ladder. sigma3_exact.py
+  re-derives the partial sums, brackets sigma_3 one-sidedly, and
+  checks Lemma E's reported depth-3 figure against that bracket, plus
+  planted controls. bracket_check.py re-derives the certified brackets
+  from part (C)'s law by direct enumeration.
 tags: []
 sources: []
 created: 2026-07-31T23:24:34Z
