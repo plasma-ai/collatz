@@ -22,12 +22,13 @@ parent/operator. Regenerate affected views, the ledger before the mathematics
 wiki after claim changes, and run the evidence the changes touch on the final
 candidate. Late changes invalidate affected checks.
 
-With project commit authority, run `fractal commit "<summary>"` and inspect
-its result, the final diff, and any hook rewrites; resolve failures and redo
-the checks that later changes affect. Use `bash "$NODE_DIR/scripts/test.sh"`
-for validation without a commit. Without that authority, deliver only the
-allowed private output. Record the checked revision or handoff and every
-pending obligation in the checkpoint, and report through the commissioned
-channel. Finish with `fractal node finish --reason="<delivered outcome>"` only
-when the deliverable, the child disposition, and the checked commit or handoff
-are complete; otherwise continue useful work within the allowance.
+When the commission authorizes a project commit, run
+`fractal commit "<summary>"` and inspect its result, the final diff, and any
+hook rewrites; resolve failures and redo the checks that later changes affect.
+Use `bash "$NODE_DIR/scripts/test.sh"` for validation without a commit. Without
+that authority, deliver only the allowed private output. Record the checked
+revision or handoff and every pending obligation in the checkpoint, and report
+through the commissioned channel. Finish with
+`fractal node finish --reason="<delivered outcome>"` only when the deliverable,
+the child disposition, and the checked commit or handoff are complete;
+otherwise continue useful work within the allowance.

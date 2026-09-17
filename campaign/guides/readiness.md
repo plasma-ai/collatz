@@ -145,8 +145,10 @@ recorder receipt does not cover these checks. Then a prose-only conditional node
 gate should visibly skip unchanged, previously validated Lean inputs while
 running the other checks. Missing, invalid or mismatched receipts must not grant
 that skip. Input changes during Lean validation must fail and leave no new
-receipt. Parent merge validation remains full; check the actual final bytes
-after hooks.
+receipt. The validated-tree receipt is a gate convenience and never an
+acceptance record; a tier-2 warrant stays bound to its checked commit until a
+fresh non-author clean gate. Parent merge validation remains full; check the
+actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three
@@ -157,12 +159,15 @@ live acceptance.
 
 ## Bounded live acceptance
 
-Use harmless disposable material, explicit spending and work-time bounds, and
-the exact settled station prompts. Confirm effective Fable availability once per
-unchanged route/environment with a bounded low-effort request before paying for
-a mixed launch. That check establishes availability only. A short work ceiling
-is set with `--set 'work_timeout="20m"'`; inspect the rendered steps to confirm
-it took effect.
+Use harmless disposable material, an explicit spend cap, and the exact settled
+station prompts. Confirm effective Fable availability once per unchanged
+route/environment with a bounded low-effort request before paying for a mixed
+launch. That check establishes availability only. The run relies on Fractal's
+own spend caps. The first unit of a run is small and real; it is where the spend
+cap is seen to stop a node. A cap that does not cancel is a defect: stop, fix,
+restart. A node's spend cap and a generous step ceiling bound cost and hangs; no
+deadline inside a mathematical computation, and a step finishes when its work is
+done.
 
 Two focused cases exercise the WORK-owned duties:
 

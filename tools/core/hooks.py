@@ -3,6 +3,12 @@
 One hook is managed: a ``pre-push`` guard that rejects runtime records
 in the tree of each pushed tip and then hands the same ref list to Git
 LFS, which uploads the objects behind the PDF pointers being pushed.
+``.worktrees/``, ``tmp/``, and ``collatz/tmp/`` are rejected whole; under
+``.fractal/`` the guard mirrors Fractal's own law, rejecting the names its
+exclude template hides (``fractal/_assets/git/exclude``, in lockstep with
+the loop markers in ``fractal/constants.py``) and every estate path
+outside its commit pipeline's record allowlist (``fractal/core/commit.py``),
+so a tracked node seed may be published while runtime state may not.
 Clean contribution branches and main may be pushed, even when earlier
 commits contain runtime records. The installer recognizes its current
 and former markers and never clobbers a pre-push hook it did not write.
@@ -28,10 +34,68 @@ _LEGACY_MARKER = (
 
 #: inspect pushed trees, not the checkout or the history being transferred;
 #: the ref list on stdin feeds the guard first and Git LFS second
-_PRE_PUSH_HOOK = f"""#!/bin/sh
+_PRE_PUSH_HOOK = (
+    f"""#!/bin/sh
 {_MARKER}
+"""
+    + r"""# Return success when a pushed tree path is a runtime record: a private
+# prefix, a name Fractal's exclude template hides under .fractal/, or
+# estate content outside Fractal's commit pipeline record allowlist.
+runtime_record() {
+    case "$1" in
+        .worktrees|.worktrees/*|tmp|tmp/*|collatz/tmp|collatz/tmp/*) return 0 ;;
+        .fractal/*) ;;
+        *) return 1 ;;
+    esac
+    # fractal/_assets/git/exclude, mirroring fractal/constants.py: the
+    # database and its sidecars, loop markers and process handles, the
+    # config write lock, logs, agent stderr, and write-atomic temps ...
+    case "${1##*/}" in
+        .db|.db-*|registry.db|registry.db-*) return 0 ;;
+        .status|.paused|.pause_abort|.headless|.pgid|.step_pgid|.pgid.lock) return 0 ;;
+        .socket|.session|config.json.lock|headless.log|setup.log) return 0 ;;
+        claude.err|codex.err|grok.err|opencode.err|omp.err|.*-*.tmp) return 0 ;;
+    esac
+    # ... and its directories (with the commit pipeline's stage excludes):
+    # scratch, agent config, engine-materialized system skills, the wiki
+    # tool's cache, editor state, bytecode, and virtualenvs
+    case "/$1/" in
+        */tmp/*|*/.agents/*|*/.claude/*|*/.codex/*|*/.grok/*) return 0 ;;
+        */.opencode/*|*/.omp/*|*/skills/.system/*|*/.wiki/cache/*) return 0 ;;
+        */.obsidian/*|*/__pycache__/*|*/.venv/*) return 0 ;;
+    esac
+    # fractal/core/commit.py record allowlist: an estate .fractal/<branch>/
+    # holds NODE.md, config.json and _template.toml at its root and text
+    # records under memory/, plans/, scripts/, skills/ and steps/, where
+    # .wiki/ and .gitkeep are the only dot-named entries
+    case "$1" in
+        .fractal/*/*) ;;
+        *) return 0 ;;
+    esac
+    inside=${1#.fractal/*/}
+    case "$inside" in
+        NODE.md|config.json|_template.toml) return 1 ;;
+        memory/*|plans/*|scripts/*|skills/*|steps/*) ;;
+        *) return 0 ;;
+    esac
+    rest=${inside#*/}
+    while [ "$rest" != "${rest#*/}" ]
+    do
+        case "${rest%%/*}" in
+            .wiki) ;;
+            .*) return 0 ;;
+        esac
+        rest=${rest#*/}
+    done
+    case "$rest" in
+        .gitkeep) return 1 ;;
+        .*) return 0 ;;
+        *.csv|*.json|*.md|*.sh|*.toml|*.tsv|*.txt|*.yaml|*.yml) return 1 ;;
+    esac
+    return 0
+}
 refs=$(cat)
-printf '%s\\n' "$refs" | while read -r local_ref local_oid remote_ref remote_oid
+printf '%s\n' "$refs" | while read -r local_ref local_oid remote_ref remote_oid
 do
     [ -n "$local_ref" ] || continue
     # A deletion has an all-zero local object id (SHA-1 or SHA-256).
@@ -39,26 +103,31 @@ do
         *[!0]*) ;;
         *) continue ;;
     esac
-    if ! records=$(git ls-tree -r --name-only "$local_oid" -- \\
+    if ! paths=$(git ls-tree -r --name-only "$local_oid" -- \
         .fractal .worktrees tmp collatz/tmp)
     then
         echo "pre-push hook: cannot inspect pushed tip $local_ref" >&2
         exit 1
     fi
+    records=$(printf '%s\n' "$paths" | while IFS= read -r path
+    do
+        if runtime_record "$path"; then printf '%s\n' "$path"; fi
+    done)
     if [ -n "$records" ]; then
         echo "pre-push hook: runtime records in pushed tip $local_ref:" >&2
-        printf '%s\\n' "$records" >&2
+        printf '%s\n' "$records" >&2
         echo "Keep run records local; publish a clean contribution tree." >&2
         exit 1
     fi
 done || exit 1
 # PDFs are stored in Git LFS; upload the objects behind the pushed pointers.
-command -v git-lfs >/dev/null 2>&1 || {{
+command -v git-lfs >/dev/null 2>&1 || {
     echo "pre-push hook: git-lfs is not installed; PDFs are stored in Git LFS" >&2
     exit 2
-}}
-printf '%s\\n' "$refs" | exec git lfs pre-push "$@"
+}
+printf '%s\n' "$refs" | exec git lfs pre-push "$@"
 """
+)
 
 
 def install_pre_push(root: PathLike) -> bool:

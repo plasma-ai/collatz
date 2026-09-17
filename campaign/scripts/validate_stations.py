@@ -827,7 +827,7 @@ def main():
         hooks = work / 'empty-git-hooks'
         hooks.mkdir()
         run(['git', 'config', 'core.hooksPath', str(hooks)], cwd=fixture)
-        (fixture / '.gitignore').write_text('.fractal/\n.worktrees/\n')
+        (fixture / '.gitignore').write_text('/.worktrees/\n')
         (fixture / '.gitattributes').write_text('**/_index.md merge=wiki\n')
         (fixture / 'frozen-subject.txt').write_text('Frozen subject: version A.\n')
         run(['git', 'add', '--all'], cwd=fixture)

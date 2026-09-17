@@ -110,11 +110,37 @@ uv run --no-sync collatz install-hooks
 ```
 
 The installer writes `.git/hooks/pre-push` to reject pushed tips containing
-runtime records under `.fractal/`, `.worktrees/`, `tmp/`, or `collatz/tmp/`. It
-permits clean main and contribution branches. In a linked worktree the hook
-lands in the clone's shared common Git directory. Re-running is idempotent; the
-installer upgrades its previous blanket-denial hook and refuses to overwrite an
-unrelated hook.
+runtime records, then hands the pushed refs to Git LFS. It permits clean main
+and contribution branches. `.worktrees/`, `tmp/`, and `collatz/tmp/` are
+rejected whole. Under `.fractal/` the guard mirrors Fractal's own publication
+law, read from the Fractal package at `d121b37`, so a tracked node seed
+publishes while runtime state cannot:
+
+- **Rejected anywhere under `.fractal/`**: every name Fractal's exclude template
+  hides (`fractal/_assets/git/exclude`, kept in lockstep with the loop marker
+  constants in `fractal/constants.py`) together with its commit pipeline's stage
+  excludes (`_STAGE_EXCLUDES` in `fractal/core/commit.py`): `.db`, `.db-*`,
+  `registry.db`, `registry.db-*`, `.status`, `.paused`, `.pause_abort`,
+  `.headless`, `headless.log`, `.pgid`, `.step_pgid`, `.pgid.lock`, `.socket`,
+  `.session`, `config.json.lock`, `setup.log`, `claude.err`, `codex.err`,
+  `grok.err`, `opencode.err`, `omp.err`, `.*-*.tmp`, and the directories `tmp/`,
+  `.agents/`, `.claude/`, `.codex/`, `.grok/`, `.opencode/`, `.omp/`,
+  `skills/.system/`, `.wiki/cache/`, `.obsidian/`, `__pycache__/`, and `.venv/`.
+- **Allowed in an estate `.fractal/<branch>/`**: exactly the commit pipeline's
+  record allowlist (`_RECORD_FILES`, `_RECORD_DIRS`, `_RECORD_SUFFIXES`,
+  `_TOOL_STATE_DIRS`, and `_TOOL_STATE_FILES` in `fractal/core/commit.py`):
+  `NODE.md`, `config.json`, and `_template.toml` at the estate root, and under
+  `memory/`, `plans/`, `scripts/`, `skills/`, and `steps/` only files with the
+  suffixes `.csv`, `.json`, `.md`, `.sh`, `.toml`, `.tsv`, `.txt`, `.yaml`, or
+  `.yml`, where `.wiki/` and `.gitkeep` are the only dot-named entries. Every
+  other estate path, and any file directly under `.fractal/`, is rejected.
+
+`fractal track` lifts the user seed's self-ignore so that
+`git add -- .fractal/<root branch>` stages exactly that record set; child
+estates ride their own branches, and the squash toward the base never adds them.
+In a linked worktree the hook lands in the clone's shared common Git directory.
+Re-running is idempotent; the installer upgrades its previous blanket-denial
+hook and refuses to overwrite an unrelated hook.
 
 This is a **tip-tree check**, not a history or prose audit. It does not
 recognize run records copied into ordinary documentation, and cannot establish

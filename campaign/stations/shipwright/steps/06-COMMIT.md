@@ -21,12 +21,12 @@ parent/operator.
 
 Regenerate affected views, the ledger before the mathematics wiki after a claim
 change, and run relevant claim evidence: the repository gate does not replace
-it. When project commits are authorized, run `fractal commit "<summary>"`; its
-lint hook runs the commit battery, so inspect the result and any hook rewrites,
-then repair and rerun affected checks. `bash "$NODE_DIR/scripts/test.sh"` runs
-the same battery without a commit. Without commit authority, deliver only the
-permitted private output; never bypass a denial or manufacture edits to obtain
-a commit.
+it. When the commission authorizes project commits, run
+`fractal commit "<summary>"`; its lint hook runs the commit battery, so inspect
+the result and any hook rewrites, then repair and rerun affected checks.
+`bash "$NODE_DIR/scripts/test.sh"` runs the same battery without a commit.
+Without commit authority, deliver only the permitted private output; never
+bypass a denial or manufacture edits to obtain a commit.
 
 Update the checkpoint with the checked commit or handoff, achieved kernel and
 prose coverage, remaining obligations, and child disposition. Name the

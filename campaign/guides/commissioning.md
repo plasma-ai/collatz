@@ -301,7 +301,10 @@ once (below) so new worktrees receive a copy-on-write cache clone; do not add
 it. In-place gates never fetch the cache: they fail before building from a
 source-only dependency checkout. The Lean leg runs the full build, axiom audit,
 and refusal self-test stamp check. A matching validated-tree receipt permits the
-node's conditional Lean skip; parent validation always runs the full leg.
+node's conditional Lean skip; parent validation always runs the full leg. The
+validated-tree receipt is a gate convenience and never an acceptance record; a
+tier-2 warrant stays bound to its checked commit until a fresh non-author clean
+gate.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns WORK, INTEGRATE, and RESOLVE
@@ -385,13 +388,14 @@ Choose time limits that permit the planned mathematical work and its checks. The
 substantive steps carry the template's `work_timeout` ceiling, which replaces
 `STEP_LIMIT` for those steps; `STEP_LIMIT` bounds the other steps, and the run
 and iteration deadlines cap every step, so the tightest applicable deadline
-wins. A ceiling bounds hangs; it is not a demand for a short proof attempt, and
-a step finishes when its work is done. A step that reaches its ceiling fails:
-the iteration's remaining steps do not run, the loop force-saves, and the next
-iteration can start from the checkpoint. Timeouts are not retried. Price reserve
-from actual filing and integration work, including unfinished useful results.
-Each launch arms a per-run cost cap; authorized campaign totals and restart
-accounting remain private responsibilities of the parent.
+wins. A node's spend cap and a generous step ceiling bound cost and hangs; no
+deadline inside a mathematical computation, and a step finishes when its work is
+done. A step that reaches its ceiling fails: the iteration's remaining steps do
+not run, the loop force-saves, and the next iteration can start from the
+checkpoint. Timeouts are not retried. Price reserve from actual filing and
+integration work, including unfinished useful results. Each launch arms a
+per-run cost cap; authorized campaign totals and restart accounting remain
+private responsibilities of the parent.
 
 Fewer, longer steps give fewer between-step cost checks. Size `--max-step-cost`
 and the total allowance for each substantive interval, including intake and

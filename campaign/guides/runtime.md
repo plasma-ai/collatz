@@ -11,12 +11,13 @@ updated: 2026-09-05T00:00:00Z
 
 # runtime
 
-The tracked `campaign/` directory contains reusable stations and guides. The
-harness-managed `.fractal/` directories, node histories, and private scratch
-contain a particular run. Public contributions contain knowledge a fresh
-contributor can use without clearing old assignments or recovering private
-state. [Corpus anatomy](../../wiki/anatomy.md) owns that boundary for the whole
-repository.
+The tracked `campaign/` directory contains reusable stations and guides.
+Harness-managed `.fractal/` directories contain both committable setup, seed,
+and configuration artifacts and excluded mutable runtime state. Local node
+history and private scratch describe a particular run. Public contributions
+contain knowledge a fresh contributor can use without clearing old assignments
+or recovering private state. [Corpus anatomy](../../wiki/anatomy.md) owns that
+boundary for the whole repository.
 
 ## Private state and durable work
 
@@ -25,6 +26,25 @@ inboxes, queues, plans, process cursors, checkpoints, and run logs in ignored
 `tmp/`, private harness storage, or outside the repository. The operator chooses
 their layout and retention policy. Inert examples may explain a contract; they
 must not purport to be live instructions.
+
+During authorized Fractal work, commit the inspected setup, seed, configuration,
+and generated wiki scaffold in the campaign checkout under the organization's
+Fractal exception. Follow the normal baseline and child-configuration commit
+procedure without seeking a separate approval for those artifacts. This does not
+authorize ordinary project commits, initialization for an unrelated task, or
+publication of private node history.
+
+The installed harness initially self-ignores the user node's seed directory. Use
+`fractal track` in the authorized campaign checkout before its baseline commit,
+and inspect what becomes trackable. Child seeds are trackable without that
+opt-in. Preserve the harness-managed `info/exclude` block: it excludes
+worktrees, databases, status and process markers, agent state, logs, and `tmp/`
+without hiding `NODE.md`, `config.json`, `_template.toml`, steps, or scripts. Do
+not blanket-ignore `.fractal/`, force-add runtime files, or treat an ignored
+values file as protection for its rendered copies. Node-private material belongs
+in an ignored path or outside the worktree. Inspect the actual installed
+exclusions and committed paths; private seed values and continuity records stay
+on local node branches and out of ordinary public corpus ancestry.
 
 Route useful knowledge to its durable home when it is understood:
 

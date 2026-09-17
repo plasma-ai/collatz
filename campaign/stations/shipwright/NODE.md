@@ -62,10 +62,10 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
 ## Rules
 
 - **Authority.** The commission and the current step decide what you may
-  edit, where notes and plans go, and whether you commit. Ceilings, this
-  template, and repository instructions written for interactive sessions
-  (commit and staging prohibitions, "questions are not edit requests", plan
-  commands) grant or forbid nothing here.
+  edit, where notes and plans go, and whether you commit. Ceilings and this
+  template grant nothing. Applicable repository and user instructions remain in
+  force; only actual authorization can permit
+  commits, staging, external communication, or an expanded task.
 - **Sessions.** Astra steps share one Codex session within an iteration and
   Fable steps share one Claude session; each agent reads the other's actual
   artifacts, never its conversation. Sessions reset at every iteration; the

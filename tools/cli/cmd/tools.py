@@ -409,9 +409,12 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
         """Install the repo-local git hooks (the pre-push backstop).
 
         Writes `.git/hooks/pre-push` to reject pushed tips containing
-        private runtime paths: `.fractal/`, `.worktrees/`, `tmp/`, and
-        `collatz/tmp/`. Clean contribution branches may be pushed.
-        The guard checks each tip's tree, not its history.
+        runtime records: `.worktrees/`, `tmp/`, and `collatz/tmp/`
+        whole, and under `.fractal/` the names Fractal's exclude
+        template hides plus every estate path outside its commit
+        pipeline's record allowlist, so tracked node seeds publish
+        while runtime state cannot. Clean contribution branches may
+        be pushed. The guard checks each tip's tree, not its history.
         In a linked worktree the hook lands in the
         clone's shared common git directory, guarding every checkout.
         Re-running is idempotent: the installer overwrites only its

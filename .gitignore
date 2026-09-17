@@ -4,10 +4,6 @@
 /tmp/
 /collatz/tmp/
 
-# Local Fractal runtime and worktrees; reusable integration lives in campaign/
-/.fractal/
-/.worktrees/
-
 # Editor config
 .vscode/
 .cursor/
