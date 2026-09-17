@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L548 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "ad19553d879e3e6fa09c922a75dd2da959ef9a69",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/g2_divergence/L548_pointwise_strata_floor_repair/_index.md",
+      "git_blob": "5e87c025843b0e3ac7a2278c402d1023b58987b3"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/g2_divergence/L548_pointwise_strata_floor_repair/_proof.md",
+      "git_blob": "2ce838e83b98911db512aa43510d22a3f49a8d77"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/g2_divergence/L548_pointwise_strata_floor_repair/evidence/_index.md",
+      "git_blob": "92b54f401d84c44334a348070520c0c4ce8c72d4"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/g2_divergence/L548_pointwise_strata_floor_repair/evidence/main.py",
+      "git_blob": "b71da6b42e57638e951fc8854f825a7df163acda"
+    }
+  ]
+}

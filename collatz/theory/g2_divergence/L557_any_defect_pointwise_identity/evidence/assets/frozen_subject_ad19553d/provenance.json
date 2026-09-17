@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L557 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "ad19553d879e3e6fa09c922a75dd2da959ef9a69",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/g2_divergence/L557_any_defect_pointwise_identity/_index.md",
+      "git_blob": "f4c9b49633ce7954856ff0609a5010c441dde791"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/g2_divergence/L557_any_defect_pointwise_identity/_proof.md",
+      "git_blob": "1691748a10ccc847e87eadac9a78a9c3b187204b"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/g2_divergence/L557_any_defect_pointwise_identity/evidence/_index.md",
+      "git_blob": "e72b7f2056dd9cc09900b47a7e955be001e61079"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/g2_divergence/L557_any_defect_pointwise_identity/evidence/main.py",
+      "git_blob": "072a0ad57d3150a9152064971d466d390748828c"
+    }
+  ]
+}

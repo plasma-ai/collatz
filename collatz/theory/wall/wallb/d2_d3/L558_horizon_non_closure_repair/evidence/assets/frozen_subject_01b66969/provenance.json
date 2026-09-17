@@ -1,0 +1,31 @@
+{
+  "description": "Exact historical pages of the L558 row reviewed by the fresh-context whole-row verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index, evidence program and committed output. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "01b669694c250c06132d1b711d38ec3e5dae0a18",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_index.md",
+      "git_blob": "68d1be330c4c3626329f6d4fc8a3d3556fd5242e"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L558_horizon_non_closure_repair/_proof.md",
+      "git_blob": "58e6d4dc8e17b5c50d3fef2670ddcb4424ea6944"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence/_index.md",
+      "git_blob": "65e0bb8e6c930f7b2fa3c3c5e8f7bd93ed524872"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence/main.py",
+      "git_blob": "25f4f8f32627b96242a273f67db280e912d0e361"
+    },
+    {
+      "asset": "evidence_output_l558_evidence.json.txt",
+      "source_path": "math/wall/wallb/d2_d3/L558_horizon_non_closure_repair/evidence/output/l558_evidence.json",
+      "git_blob": "35d93538a86aa92a663fe6328d6c8bd64a36b0b4"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "description": "Exact historical pages of the L559 row reviewed by the fresh-context whole-row verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, lead, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "01b669694c250c06132d1b711d38ec3e5dae0a18",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L559_chain_ledger_repair/_index.md",
+      "git_blob": "318b450f49dfffa47e0ad1e92afb7e78d06ea9b2"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L559_chain_ledger_repair/_proof.md",
+      "git_blob": "d4b87637bd3e99bbd37bf865134ef8d288f2c544"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/_index.md",
+      "git_blob": "12264aa37108e9613b4230d71ee92f0211a6111d"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/main.py",
+      "git_blob": "72be2e3cf6e5afa490cc256141f5f287bf72f0eb"
+    },
+    {
+      "asset": "leads__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L559_chain_ledger_repair/leads/_index.md",
+      "git_blob": "67fae96937998a708511aee9920d7f3e72bed80a"
+    },
+    {
+      "asset": "leads_fixed_threshold_r_extension__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L559_chain_ledger_repair/leads/fixed_threshold_r_extension/_index.md",
+      "git_blob": "62a6e7b261b35e3c9b7cb0c5d88e3bfa8160b23b"
+    }
+  ]
+}

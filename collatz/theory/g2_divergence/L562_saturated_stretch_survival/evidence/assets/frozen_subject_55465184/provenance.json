@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L562 row reviewed by the fresh-context whole-row verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "55465184a61da3df2b34fbb9dcf21524001ec3bf",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/g2_divergence/L562_saturated_stretch_survival/_index.md",
+      "git_blob": "6ae2ad28b29bd22e09deb20ea02565f89f7a4030"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/g2_divergence/L562_saturated_stretch_survival/_proof.md",
+      "git_blob": "b218d3eb3ef256167a1d1057a85a393d620450aa"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/g2_divergence/L562_saturated_stretch_survival/evidence/_index.md",
+      "git_blob": "abd648730c14b8fefd551811691cee32bba0edd1"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/g2_divergence/L562_saturated_stretch_survival/evidence/main.py",
+      "git_blob": "c41cf0d89cc231f528e7655da3a9ac7ccb545229"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L246 row frozen for the verification whose adopted legs sit in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "c4f63274ec2969223b6bda01b5f6321a74d6e370",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L246_chain_ledger/_index.md",
+      "git_blob": "364a1b127d80c7c8c8245c424b6b4a54c8e066ce"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L246_chain_ledger/_proof.md",
+      "git_blob": "b2aa5f72193af1614bbe835bccf37095b84aeed9"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/wall/wallb/d2_d3/L246_chain_ledger/evidence/_index.md",
+      "git_blob": "589e342052525b2a8fc880b2c0f0b8a0ac9d7a45"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/wall/wallb/d2_d3/L246_chain_ledger/evidence/main.py",
+      "git_blob": "4f81306c1144fd44fe5e986f817285d1d9c98940"
+    }
+  ]
+}

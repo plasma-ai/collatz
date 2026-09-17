@@ -1,0 +1,26 @@
+{
+  "description": "Exact historical pages of the L547 row reviewed by the fresh-context whole-row verification whose adopted checker sits in evidence/verify/. The source revision is not in the repository's history; these plain-file copies preserve the reviewed claim card, proof, evidence index and evidence program. The .txt suffixes protect these frozen bytes from wiki and Python source rewriting. They retain the original audited subject and do not replace the current claim or add a verification verdict.",
+  "source_revision": "ad19553d879e3e6fa09c922a75dd2da959ef9a69",
+  "files": [
+    {
+      "asset": "_index.md.txt",
+      "source_path": "math/g2_divergence/div/L547_logarithmic_corset/_index.md",
+      "git_blob": "b7d00286acb51eb4249da86f736482783407f99f"
+    },
+    {
+      "asset": "_proof.md.txt",
+      "source_path": "math/g2_divergence/div/L547_logarithmic_corset/_proof.md",
+      "git_blob": "d019cb8581ffad107bc9c38c8aa101c9f4e4e8d7"
+    },
+    {
+      "asset": "evidence__index.md.txt",
+      "source_path": "math/g2_divergence/div/L547_logarithmic_corset/evidence/_index.md",
+      "git_blob": "2e7b9c7a529b49c5c2eae92550fe1d7ea6be643b"
+    },
+    {
+      "asset": "evidence_main.py.txt",
+      "source_path": "math/g2_divergence/div/L547_logarithmic_corset/evidence/main.py",
+      "git_blob": "74c7589d360665a7d01d68c5edd296b58b27f65a"
+    }
+  ]
+}
