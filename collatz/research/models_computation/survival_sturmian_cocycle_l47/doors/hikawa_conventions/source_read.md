@@ -2,7 +2,7 @@
 name: research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions/source_read
 desc: |
   Exact Hikawa v2.1 landing-page identity and inspected result labels,
-  with PDF-byte identity, pagination, and page-image verification still open.
+  with the PDF-level page check still open on the library card.
 tags: []
 sources: []
 created: 2026-09-15T07:11:15Z
@@ -23,9 +23,9 @@ lists the target separately from the September paper at DOI
 10.13140/RG.2.2.24486.28480. The latter was not substituted.
 
 **Incomplete source verification.** The landing page and its extracted text
-were inspected; PDF bytes and page images were inaccessible. The bibliography
-says 34 pages, but extracted page markers continue beyond 34. Consequently
-file identity, pagination, and provenance-grade page citations remain open.
+were inspected; the bibliography says 34 pages, but extracted page markers
+continue beyond 34. The PDF-level check is open, and the
+[[library/hikawa_2026_parity_vector_structures/_index|source card records why the exact pages could not be obtained here]].
 The table records text locators, not image-checked citations.
 
 | Text inspected | Content used for comparison |

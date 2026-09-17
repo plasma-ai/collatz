@@ -162,7 +162,10 @@ have the following roles.
 | `Fintype.sum_prod_type`, `Fintype.ofFinite`, `Subtype.finite`, `Fin.castSucc`, `Fin.succ` | Coordinate-sum decomposition, finite prefix types, unchanged prefix indices and shifted suffix indices. |
 | `Pi.topologicalSpace`, `IsClosed`, discrete topology `⊥` | The source's closed one-sided language domain. |
 
-From the repository's `lean/` directory, using the pinned cached environment:
+The command relies on the built Mathlib cache, so a fresh clone first runs
+`lake exe cache get` in `lean/`, the installation step in the root
+`AGENTS.md`. From the repository's `lean/` directory, using the pinned cached
+environment:
 
 ```sh
 lake env lean -DautoImplicit=false ../collatz/research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/evidence/assets/matrix_lift_lemmas34.lean

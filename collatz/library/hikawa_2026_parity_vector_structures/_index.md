@@ -2,8 +2,9 @@
 name: library/hikawa_2026_parity_vector_structures
 desc: |
   Hikawa's parity-vector preprint: selected primary HTML definitions
-  inspected, with a provisional length/weight dictionary. Exact v2.1
-  PDF and page-image comparison remains blocked; no proof audit claimed.
+  inspected, with a provisional length/weight dictionary. The exact v2.1
+  PDF could not be obtained here, so its page comparison stays an open
+  source obligation; no proof audit claimed.
 tags: []
 sources: []
 created: 2026-09-15T06:53:01Z
@@ -22,9 +23,16 @@ of Parity Vectors for the Accelerated Collatz Map*,
 DOI 10.13140/RG.2.2.29894.84804/1. The record identifies v2.1 with an
 author upload dated 2026-08-02.
 
-**Read status:** selected primary HTML inspected. The exact PDF and page
-images are unavailable here; provenance-grade extraction remains blocked.
-No full-proof verification is recorded.
+**Read status:** selected primary HTML inspected. The v2.1 preprint is
+published only on the publication record above, to which the DOI resolves,
+and that record serves no PDF to a non-interactive fetch, so the exact PDF
+and page images could not be obtained here. Comparing the selected
+definitions, equations (18)-(22), Proposition 6.2, Theorem 6.3, Remark 6.5
+and Conjecture 7.1 against the exact pages is an open source obligation, to
+be met when a copy is obtained by hand. No copy is purchased: purchases are
+reserved for crucial theory missing from the library, and the results that
+cite this source are proved from the corpus's own identities. No full-proof
+verification is recorded.
 
 The displayed definitions, equations (18)-(22), and Section 7 use the
 shortcut map and strict coefficient prefixes. Their provisional dictionary
@@ -45,5 +53,5 @@ The pre-proposition uniqueness assertion is unnecessary: 1110 and 1101
 both survive. The source's existence proof still supplies the bound.
 
 The sharp-survival proof derives both projections independently. Its
-fixed-weight conclusion matches the displayed conjecture; confirming
-that comparison against the exact v2.1 pages remains a source obligation.
+fixed-weight conclusion matches the displayed conjecture, subject to the
+open page comparison recorded in the read status above.

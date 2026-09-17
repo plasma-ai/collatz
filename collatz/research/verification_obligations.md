@@ -226,9 +226,9 @@ remain distinct from an optimized cutoff for realized positive integers.
 
 The
 [[library/hikawa_2026_parity_vector_structures/_index|Hikawa account]]
-separately needs exact v2.1 PDF/page-image reconciliation of the selected
-HTML definitions and conjecture. The research generating identities prove
-their explicitly defined counts without importing that source's proof.
+keeps its PDF-level page check open, with the cause recorded on the card.
+The research generating identities prove their explicitly defined counts
+without importing that source's proof.
 The
 [[library/janssen_van_leeuwaarden_2017_spitzer_identity/_index|Spitzer account]]
 records selected statement inspection and a read analytic proof, with its

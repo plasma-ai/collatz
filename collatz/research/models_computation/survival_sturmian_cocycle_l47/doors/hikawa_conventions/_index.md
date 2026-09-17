@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-15T07:11:15Z
-updated: 2026-09-15T07:11:15Z
+updated: 2026-09-17T06:25:49Z
 ---
 
 # research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions
@@ -20,7 +20,7 @@ weight-to-crossing bijection, boundary counts, and crossing-tail identities.
 Full mode enumerates through length 14 and builds the DP through 320.
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions/source_read|source_read]]: Exact Hikawa v2.1 landing-page identity and inspected result labels,
-with PDF-byte identity, pagination, and page-image verification still open.
+with the PDF-level page check still open on the library card.
 
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/hikawa_conventions/weight_length_transfer|weight_length_transfer]]: Self-contained rotation bounds, crossing bijection and tail transform.
 Proves equivalence of weight and length Theta ballot refinements,
