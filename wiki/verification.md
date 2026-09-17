@@ -148,9 +148,9 @@ reviewed and the paths, and a reader checks the present against it with
 (size and SHA-256 as obtained) for bytes the repository does not own,
 fingerprints that tooling regenerates, a digest of a computed mathematical
 object recorded as a result, a program's own record of what it ran with, and the
-gold set named in the binding conventions, whose pages say why they are gold.
-For a Lean subject name the commit, its `lean/` subtree object, the modules
-read, the toolchain files at that commit, and the declaration names in
+gold set the git-identity binding convention names, whose pages say why they are
+gold. For a Lean subject name the commit, its `lean/` subtree object, the
+modules read, the toolchain files at that commit, and the declaration names in
 `lean/Manifest.json`. Filed records may be edited in place, keeping their
 subject revision, paths, scope, dates and verdict, and removing names of people,
 seats, sessions and tool harnesses; the owning page's standing line says whether

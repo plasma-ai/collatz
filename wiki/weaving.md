@@ -278,3 +278,11 @@ These examples show the forms described above when a concrete model would help:
   labeled as such.
 - `collatz/theory/spine_potential/L315_reaching_one_iff_kills/_index.md` —
   roadmap and door prose at the shape the currency test expects.
+
+## Collatz-specific
+
+The rules below are specific to this repository and hold in addition to the
+shared text above; a sentence that differs from the shared text says that it
+governs here.
+
+The exemplar pages named above are pages of this repository.
