@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact weighted-SVP probe for the fourteen L568 calibration rows.
 
-Run with the pinned scratch environment documented in FORMULATION.md.  The
+Run with the pinned scratch environment documented in FORMULATION.txt.  The
 parent process spawns one worker process per row and runs every row to
 completion.  A global short-vector verdict exits 1 by design:
 the exit code means the proposed absence heuristic was falsified, not that the
@@ -22,8 +22,9 @@ from typing import Any
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
-FORMULATION = HERE / "FORMULATION.md"
-OUTPUT = HERE / "svp_verdict.json"
+FORMULATION = HERE / "FORMULATION.txt"
+OUTPUT_DIR = HERE / "output"
+OUTPUT = OUTPUT_DIR / "svp_verdict.json"
 
 # Twelve evidence-table rows with M < 2^S, followed by the displayed
 # period-20 residual row at r=0 and r=1.  M is independently recomputed.
@@ -197,7 +198,7 @@ def worker(row_index: int) -> int:
     # The 0.6.4 macOS wheel embeds a CI-only default-strategy pathname.
     # Preprocessing is disabled below, so an unpruned local table is sufficient
     # to satisfy the loader without changing the proved enumeration.
-    strategy_path = HERE / "unpruned_strategies.json"
+    strategy_path = OUTPUT_DIR / "unpruned_strategies.json"
     if not strategy_path.exists():
         dump_strategies_json(str(strategy_path), [Strategy(i) for i in range(82)])
     BKZ.DEFAULT_STRATEGY = str(strategy_path).encode()
@@ -227,7 +228,7 @@ def worker(row_index: int) -> int:
         **decode_and_check(row, list(shortest)),
         "elapsed_seconds": time.monotonic() - start,
     }
-    path = HERE / f"row_{row_index + 1:02d}_{row['name']}.json"
+    path = OUTPUT_DIR / f"row_{row_index + 1:02d}_{row['name']}.json"
     path.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n")
     print(json.dumps(result, sort_keys=True), flush=True)
     return 0
@@ -306,6 +307,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
+    OUTPUT_DIR.mkdir(exist_ok=True)
     if args.worker_row is not None:
         if not 0 <= args.worker_row < len(ROW_SPECS):
             raise SystemExit("worker row out of range")

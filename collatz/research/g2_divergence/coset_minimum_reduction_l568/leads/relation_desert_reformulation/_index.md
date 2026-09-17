@@ -20,7 +20,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/_index|..]]
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/relation_desert_reformulation/evidence/_index|evidence/]]: Evidence legs for the desert refutation: the exact period-15/16
-relation-lattice sweep (probe_relation_desert.py, sympy, minutes),
+relation-lattice sweep (probe_relation_desert.py, sympy, under a second),
 the stdlib independent verifier (independent_verify.py), and the
 audit record reproducing the four short-relation witness keys and
 all eleven carve-out mismatch keys (audit.json).
@@ -95,8 +95,10 @@ regime the
 tail clause needs (`r ≥ R(π)`, classes clear of the witnesses), then
 audit the bridge against that restricted pose. Regeneration: the
 sweep re-runs via `evidence/probe_relation_desert.py --output
-result.json` (sympy; minutes), and `evidence/independent_verify.py
---input result.json` re-certifies every row.
+result.json --progress progress.json` (sympy; under a second), and
+`evidence/independent_verify.py --input result.json --output
+audit.json` re-certifies every row; the evidence page gives the
+`uv run --with sympy` lines.
 
 **Sign-site.** The `+1` enters through `M_π`. Twin: the relation
 lattice degenerates to `ℤ²` at `M = 1` — realized twin cycles have

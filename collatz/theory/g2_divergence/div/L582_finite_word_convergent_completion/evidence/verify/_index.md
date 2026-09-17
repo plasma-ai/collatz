@@ -81,7 +81,14 @@ mathematics. A third route: it resolves the record's cited references
 as Git objects at the pin, reconstructs every completion
 last-letter-first from its power-of-two endpoint, directly replays
 all 2,036 integer prefixes against the committed table, and audits
-the claim tree against the grading contract. From the repo root:
+the claim tree against the grading contract. At the pin the pooled
+harness, its README and the completion table were tracked under the
+pool steward's record tree, at
+`git show 97dee8c3:.fractal/main.collatz.g2p.verify_g2p_pool2/harness/l582/`,
+and the pooled report at that tree's `REPORT.md`; the audit reads them
+there in the archive and compares the durable `verify_l582.py` and
+`completion_table.jsonl` beside it byte for byte with those pinned
+files. From the repo root:
 
 ```sh
 mkdir -p tmp/l582_record_frozen

@@ -107,3 +107,7 @@ Each committed rule JSON carries `count` and `sha256` for its own
 set, which `verify_lots/independent_lot1.py` recomputes -- and
 `fresh_stage_a_result.json` carries `transition_jsonl_sha256`, the
 digest of the transition rows that run regenerates.
+`run_fresh_stage_a.py` writes its rows, result, audit and log under
+the parent `evidence/output/`; the tracked `fresh_stage_a_result.json`
+and `fresh_stage_a_audit.json` are the recorded reference, and a rerun
+reproduces every member of both but `elapsed_seconds`.

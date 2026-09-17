@@ -95,7 +95,8 @@ def main():
  tw=twin();print('TWIN',json.dumps(tw),flush=True)
  states=make_states();rails=rail_states(); print(f'DATASET base={len(states)} rails={len(rails)}',flush=True)
  rows=[];completed={str(s):0 for s in (40,20,6)}
- with (HERE/'rows.jsonl').open('w') as f:
+ out=HERE.parent/'output';out.mkdir(exist_ok=True)
+ with (out/'rows.jsonl').open('w') as f:
   # Strongest slack first.
   for slack in (40,20,6):
    seq=states+[(tag,st) for tag,st,_,_ in rails]
@@ -108,7 +109,6 @@ def main():
          'twin':tw,'completed_by_slack':completed,
          'rows':rows,'censored':[r for r in rows if not r['extinct']],
          'scope':'exact completed rows only; censored means finite cap, never an infinite-path certificate'}
- out=HERE.parent/'output';out.mkdir(exist_ok=True)
  (out/'results.json').write_text(json.dumps(result,indent=2)+'\n')
  ds=sorted(r['depth'] for r in rows if r['extinct'])
  summ={'completed':len(rows),'completed_by_slack':completed,'censored':len(result['censored']),'twin':tw,

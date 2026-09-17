@@ -23,7 +23,7 @@ def parse_args():
 def main() -> int:
     args = parse_args()
     start = time.monotonic()
-    source = json.loads((HERE / "svp_verdict.json").read_text())
+    source = json.loads((HERE / "output" / "svp_verdict.json").read_text())
     row = next(r for r in source["rows"] if r["name"] == "order_table_46075_r0")
     assert row["status"] == "short-vector-found"
     widths = row["widths"]
@@ -100,7 +100,7 @@ def main() -> int:
     assert result["direct_count_at_or_below_naive"]
     assert sum(tally.values()) == total_translations
     assert displacement_failures == 0
-    (HERE / "reconcile_46075.json").write_text(
+    (HERE / "output" / "reconcile_46075.json").write_text(
         json.dumps(result, indent=2, sort_keys=True) + "\n"
     )
     print(json.dumps(result, indent=2, sort_keys=True))

@@ -27,18 +27,17 @@ PIN = "97dee8c3ceefca73a2079e4a4250a6d240d02449"
 CLAIM = Path(
     "math/g2_divergence/div/L582_finite_word_convergent_completion"
 )
-# Provenance: the lot-5 pooled products were tracked at the pinned commit
-# under a runtime record tree that is not part of the durable corpus.  The
-# keeper harness and completion table below are byte-identical durable
-# copies kept at this claim's verification home; the pooled report's durable
-# copy sits at L565's verification home and the harness README's beside this
-# script.  Replaying this record literally against PIN needs the record-tree
-# paths as recorded in git history at that commit.
-POOL = CLAIM / "evidence/verify"
-POOL_REPORT = Path(
-    "math/g2_divergence/L565_ks_mass_closing_composite"
-    "/evidence/verify/report.md"
-)
+# Provenance: at PIN the lot-5 pooled products were tracked in the pooled
+# verification tree, not beside the claim.  --root is a git archive of PIN
+# and holds exactly one such tree; main() locates it by the pattern below
+# and reads the pooled report, harness README, keeper harness and
+# completion table at their paths inside it.  The keeper harness and
+# completion table also live beside this script as durable copies,
+# compared byte for byte with the pinned files; the harness README beside
+# this script is the in-repo rerun recipe rather than a copy, and the
+# pooled report's durable copy sits at L565's verification home.
+POOL_HARNESS_PATTERN = ".fractal/*/harness/l582"
+DURABLE = Path(__file__).resolve().parent
 EXPECTED_FINDINGS = {
     "missing_corpus_local_adoption_bundle",
     "unnamed_second_grader",
@@ -259,14 +258,23 @@ def main() -> int:
             print("[FAIL] --repo-root is not a Git worktree")
             return 1
 
+    pool_trees = sorted(root.glob(POOL_HARNESS_PATTERN))
+    if len(pool_trees) != 1:
+        print(
+            "[FAIL] expected exactly one pooled verification tree matching "
+            f"{POOL_HARNESS_PATTERN} in --root, found {len(pool_trees)}"
+        )
+        return 1
+    pool = pool_trees[0].relative_to(root)
+    pool_report_path = pool.parents[1] / "REPORT.md"
+
     card_path = CLAIM / "_index.md"
     proof_path = CLAIM / "_proof.md"
     evidence_index_path = CLAIM / "evidence/_index.md"
     author_main_path = CLAIM / "evidence/main.py"
-    pool_report_path = POOL_REPORT
-    pool_readme_path = POOL / "README.md"
-    pool_harness_path = POOL / "verify_l582.py"
-    table_path = POOL / "completion_table.jsonl"
+    pool_readme_path = pool / "README.md"
+    pool_harness_path = pool / "verify_l582.py"
+    table_path = pool / "completion_table.jsonl"
 
     try:
         card = (root / card_path).read_text(encoding="utf-8")
@@ -307,6 +315,18 @@ def main() -> int:
     print(
         f"[PASS] {len(references)} card/evidence/report references resolve "
         f"as committed objects at {args.commit}"
+    )
+
+    for name in ("verify_l582.py", "completion_table.jsonl"):
+        if (root / pool / name).read_bytes() != (DURABLE / name).read_bytes():
+            print(
+                f"[FAIL] durable copy {name} differs from "
+                f"{args.commit}:{(pool / name).as_posix()}"
+            )
+            return 1
+    print(
+        "[PASS] durable keeper harness and completion table are "
+        f"byte-identical to the pooled files at {args.commit}"
     )
 
     if not (

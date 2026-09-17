@@ -22,9 +22,9 @@ def affine_numerator(pattern: tuple[int, ...]) -> int:
 
 
 def main() -> int:
-    data = json.loads((HERE / "svp_verdict.json").read_text())
+    data = json.loads((HERE / "output" / "svp_verdict.json").read_text())
     assert data["formulation_sha256"] == hashlib.sha256(
-        (HERE / "FORMULATION.md").read_bytes()
+        (HERE / "FORMULATION.txt").read_bytes()
     ).hexdigest()
     assert data["rows_expected"] == data["rows_completed"] == len(data["rows"]) == 14
     hits = 0
@@ -125,7 +125,7 @@ def main() -> int:
         "global_verdict": data["verdict"],
         "row_checks": rows_out,
     }
-    (HERE / "certificate_verification.json").write_text(
+    (HERE / "output" / "certificate_verification.json").write_text(
         json.dumps(result, indent=2, sort_keys=True) + "\n"
     )
     print(json.dumps(result, indent=2, sort_keys=True))

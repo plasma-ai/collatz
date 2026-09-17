@@ -78,7 +78,10 @@ decides any verdict; machine tables land under `output/`.
   `attribution_probe.py` (+ the byte-copied `membership_engine.py`)
   attributes every recorded Zone-II bad head to a forward-anchor-empty
   coset and the three deep census roots to anchored cosets by
-  exhaustive anchor-triple enumeration;
+  exhaustive anchor-triple enumeration (its closing cross-check imports
+  `probe` and `result.json` from a sibling `q2_probe_a/` directory that
+  is not in the repository, so it cannot run to completion from the
+  tree);
   `joint_diameter_149_94.py` computes the full (149,94) joint datum --
   certified quotient coordinates (2,2,2,8,30) of index 1920, exact
   diameter 5 with its distance histogram, loudness delta = 1/5 with a

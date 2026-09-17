@@ -104,6 +104,19 @@ independent re-implementations, and the committed logs, JSON, and TSV
 artifacts beside the scripts carry zero evidentiary weight — re-run to
 verify.
 
+`block_census.py` and `indep_controls.py` import `sympy` (`factorint`
+and `n_order`), which is not in the repository's dependency groups.
+Supply it on the command line; from this evidence directory:
+
+```sh
+uv run --no-sync --with sympy python block_census.py \
+  --output output/block_census_results.json
+uv run --no-sync --with sympy python indep_controls.py
+```
+
+The census writes its JSON and the three TSV tables beside the named
+output; both runs take seconds.
+
 `staircase_counterexamples.json` records each strict step's positive
 difference 3^{qd} − 2^{q(k+1)−p} as a certificate of the computed
 integer — its bit length, leading and trailing hex bytes, and SHA-256 —

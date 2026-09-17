@@ -5,8 +5,9 @@ import argparse, subprocess, sys, time
 from pathlib import Path
 argparse.ArgumentParser().parse_args()
 here=Path(__file__).resolve().parent; src=here.parent
-rows=here/'fresh_stage_a_rows.jsonl'; result=here/'fresh_stage_a_result.json'; audit=here/'fresh_stage_a_audit.json'; log=src/'output'/'fresh_stage_a.log'
-log.parent.mkdir(parents=True, exist_ok=True)
+out=src/'output'
+rows=out/'fresh_stage_a_rows.jsonl'; result=out/'fresh_stage_a_result.json'; audit=out/'fresh_stage_a_audit.json'; log=out/'fresh_stage_a.log'
+out.mkdir(parents=True, exist_ok=True)
 cmds=[
  [sys.executable,str(src/'encoding_driver.py'),'--output',str(result),'--rows',str(rows)],
  [sys.executable,str(src/'independent_audit.py'),'--rows',str(rows),'--producer-result',str(result),'--output',str(audit)],

@@ -36,3 +36,23 @@ even-(11,17) tower probe whose Pocklington certificate tree is
 checked by a dependency-free verifier — the fast leg reruns
 verify_certificates.py against tower_certificates.json without
 regenerating the tower.
+
+`census_orders.py`, `calibration.py` and `probe_tower.py` import
+`sympy`, which is not in the repository's dependency groups; supply it
+on the command line. From this evidence directory (the census takes
+its period ceiling and output path as positional arguments; the tower
+probe accepts m = 7 or 8 and reads its certificate bank from
+`assets/`):
+
+```sh
+mkdir -p output
+uv run --no-sync --with sympy python census_orders.py 22 output/s1_out.json
+uv run --no-sync --with sympy python calibration.py
+uv run --no-sync --with sympy python probe_tower.py --m 7 \
+  --output output/tower_m7.json
+uv run --no-sync --with sympy python probe_tower.py --m 8 \
+  --output output/tower_m8.json
+```
+
+Each run takes about a second; `calibration.py` prints the recorded
+`calibration_out.txt` verbatim.

@@ -76,4 +76,10 @@ full-address enumerations (up to 250,945,398 words at (23,37)) ran on the
 compiled enumerator recorded in the probe pass; the DP reproduces their
 every P_d exactly, so the DP carries the record.
 
+`prefix_dp.py` validates its DP against `depth_exact.tsv` and
+`depth_g23.tsv`, the compiled enumerator's row files, which are not
+retained, so it does not run from this tree; its recorded
+`prefix_dp_verdict.json` is reproduced by the independent DP leg of
+`audit_q1.py`, which recomputes every archived scale (main.py leg 3).
+
 Re-run: `python3 main.py` (runs all five legs in a temp copy, ~30 s).

@@ -87,3 +87,11 @@ checkers. In particular, `j12_extended_shifts.py` reads the retained
 `assets/horizon_j12/j12.json` failure set. Fresh script outputs go to ignored
 `output/`; stdout, stderr, execution logs, and the obsolete source manifest
 are not part of the published record.
+
+`assets/breadth/`, `assets/deepening_j6/`, `assets/deepening_j7/` and
+`assets/deepening_j8_F1/` were written before `probe.py` recorded its
+`direct_word_identity_checks` and `F1_shift_patterns` members: the first
+two lack both, the last two lack `F1_shift_patterns`. A rerun reproduces
+every retained member of those tables exactly and adds the missing ones;
+`assets/base_census/`, `assets/shift_patterns_j7/` and
+`assets/shift_patterns_j8/` carry both.

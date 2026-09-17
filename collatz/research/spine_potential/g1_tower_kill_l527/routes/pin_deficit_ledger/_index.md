@@ -117,9 +117,10 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    (restatement of TIF* on this class, never a new reduction): a gap-1
    DIV*∧H1 word admits an integer seed iff its own pin deficit grows at
    full par along its entire tail.** Adaptive falsification hunts
-   (evidence: two bounded beam searches, 901,632 exact transitions
-   through 12–14 levels, thresholds pre-registered at 32 bits over 8
-   consecutive anchors with odd-mass ≥ 500) found no enemy — maximum
+   (evidence: two bounded beam searches totaling 901,632 exact
+   transitions, eleven and thirteen complete beam levels with partial
+   twelfth and fourteenth levels; thresholds pre-registered at 32 bits
+   over 8 consecutive anchors with odd-mass ≥ 500) found no enemy — maximum
    isolated deficit 19 bits — so the 0–4-bit reading is NOT uniform over
    designed schedules, and no eight-hit run was found; a beam survival
    is computational evidence only, never a tail bound.

@@ -105,8 +105,12 @@ env PYTHONDONTWRITEBYTECODE=1 "$L618_PY" -u \
 
 The harness creates a fresh selective Git archive, executes the frozen author
 entry point only as the object under test, requires exactly 16 PASS rows and
-the terminal marker, and compares regenerated output byte-for-byte. Controls
-reject a false count of 17 and a one-byte report mutation.
+the terminal marker, and compares the regenerated `report.json` byte-for-byte
+with the frozen file. It records the regenerated `python_version.txt` beside
+the frozen one (Python 3.13.12) without comparing them: the interpreter
+version is an environment fact, not a mathematical output, and `report.json`
+carries the checked values. Controls reject a false count of 17 and a
+one-byte report mutation.
 
 ## Verdict-time dependency check
 
