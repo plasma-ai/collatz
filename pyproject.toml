@@ -1,7 +1,7 @@
 [project]
 name = "collatz-tools"
 version = "0.1.0"
-description = "Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim ledger generator, the reference linter, the display-extinction gate, and the repo-local hook installer."
+description = "Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim ledger generator, the reference linter, the display-extinction gate, the gate battery, the merge screen, and the repo-local hook installer."
 readme = "tools/README.md"
 requires-python = ">=3.11,<3.15"
 authors = [

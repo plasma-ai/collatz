@@ -3,8 +3,8 @@ name: tools
 desc: |
   The shared Python layer: what tools/ provides (maps, orbit calculus,
   exact arithmetic, the evidence harness), the ledger generator, reference
-  linter, display gate, and hook installer contracts, and how evidence
-  code builds on them.
+  linter, display gate, gate battery, merge screen, and hook installer
+  contracts, and how evidence code builds on them.
 tags: []
 sources: []
 created: 2026-07-23T12:10:08Z
@@ -100,8 +100,9 @@ existing file's frontmatter byte-for-byte (the wiki sweep owns its stamps) and
 rewrites only the body, so the gate is regenerate-and-diff-empty. Malformed
 claim frontmatter (missing id or statement, id/folder mismatch, invalid status,
 standing, or tier, tier on an open claim, tier 2 without `lean:`, duplicate ids)
-or a claim-shaped folder outside a legal claim home (outside theory or inside
-another claim) fails the run, naming every offending file.
+or a claim-shaped folder outside a legal claim home (under a `leads/`,
+`routes/`, or `doors/` folder or inside another claim) fails the run, naming
+every offending file.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
@@ -112,8 +113,7 @@ and `wiki update --check` report stale generated views without rewriting them.
 
 **The stream convention, shared by every command:** findings/issues print to
 stdout; advisory notes and informational detail print to stderr. Scripted
-consumers branch on the exit code and parse stdout only — a parser reading
-stderr as findings rewrites a recorded mis-triage class. Command errors exit 2;
+consumers branch on the exit code and parse stdout only. Command errors exit 2;
 completed checks with failing findings exit 1.
 
 ## Reference linter contract
@@ -130,10 +130,15 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    is blind to directory-form targets that never arrive, so this sweep owns
    them; code-masked and placeholder targets never count.
 3. Generated files regenerate to an empty diff: the ledger and the standing
-   view, each reported as missing or stale by name.
-4. Claim ids and claim directory shapes stay inside `collatz/theory/`. Research
-   has no required lead/route/door taxonomy; its optional organizing labels do
-   not create claims or verification tiers.
+   view, each reported as missing or stale by name. The ledger scan's own
+   findings surface here too: malformed claim frontmatter and, inside
+   `collatz/theory/`, claim-shaped folders nested under a `leads/`, `routes/`,
+   or `doors/` folder or inside another claim. Research has no required
+   lead/route/door taxonomy; its optional organizing labels do not create claims
+   or verification tiers.
+4. Every `depends_on` id in claim frontmatter names an existing claim: an edge
+   naming no claim books exposure against nothing and is unreachable by any
+   blast-radius sweep.
 5. The claim surface and `lean/Manifest.json` join coherently, both directions.
    Forward: every `tier: 2` claim's `lean:` declaration appears in the manifest.
    Kernel-dependency disclosure: every id in a manifest claim row's `depends`
@@ -150,20 +155,28 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    landed first) is an advisory note -- wiki promotion by a non-author remains
    pending -- never a finding. While `lean/` is absent the check is skipped with
    a note.
-6. Machine-local references (convention 8): every tracked text file, read from
-   `git ls-files` and swept UNMASKED (code spans and fences count -- driver
-   source and run recipes leaked exactly there), is free of other-world
-   references: absolute home paths (a leading slash before `Users/` or `home/`),
-   the private temp root, and cross-world node estate paths (a dotted node name
-   under the estate directory; a path anchored to a revision in `git show` form,
-   `<rev>:` immediately before it, names the path at that commit and passes; a
-   bracketed name under the estate directory is a placeholder whatever it holds
-   and passes, and a retained copy that brackets a real node name records the
-   substitution on its home page). A declared sealed snapshot, a byte-exact
-   original whose digest a filed grade names, is exempt and noted; its record
-   page states the exemption and the reason. Private runtime data must not
-   appear in the publication tree. Outside a Git checkout the tracked-file sweep
-   is skipped with a note.
+6. Machine-local references (convention 8): every tracked or non-ignored
+   untracked text file, read from `git ls-files` and swept UNMASKED (code spans
+   and fences count, since code and recipes carry paths too), is free of
+   references into another machine or checkout: absolute home paths (a leading
+   slash before `Users/` or `home/`), the private temp root, paths into a
+   Fractal node's private state, and named checkouts under `.worktrees/`. A
+   node's state lives at `.fractal/<node>/`; a child node's name carries a dot
+   (Fractal names each child after its branch, `<parent>.<child>`, while the
+   root node rides the user's own branch), so a dotted name under `.fractal/`
+   points into one child node's private tree and is a finding labeled
+   `cross-world node path`; a named checkout under `.worktrees/` (where Fractal
+   keeps the per-node Git worktrees) is labeled `cross-world worktree path`. A
+   path anchored to a revision in `git show` form, `<rev>:` immediately before
+   it, names the path at that commit and passes; a bracketed name under
+   `.fractal/` is a placeholder whatever it holds and passes, and a retained
+   copy that brackets a real node name records the substitution on its home
+   page. The `.fractal/` and `.worktrees/` trees are themselves exempt, with a
+   note on stderr. A declared sealed snapshot, a byte-exact original whose
+   digest a filed grade names, is exempt and noted; its record page states the
+   exemption and the reason. Private runtime data must not appear in the
+   publication tree. Outside a Git checkout the machine-local sweep is skipped
+   with a note.
 
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
@@ -196,11 +209,10 @@ errors, excluding symlinks and paths below symlinked directories. It does not
 use the explicit non-Git fallback available to read-only reference/display
 inspection.
 
-The Lean leg delegates build, axiom audit, and refusal-test stamp validation to
-`lean/scripts/gate.sh`. It is heavy and opt-in; skipped legs print SKIPPED
-visibly — a skipped leg is never silently certified. The established output
-label `lean build+audit` is retained for compatibility; it now denotes this
-complete three-part gate, not a stamp-free shortcut.
+The Lean leg, labeled `lean build+audit` in the summary, delegates build, axiom
+audit, and refusal-test stamp validation to `lean/scripts/gate.sh`. It is heavy
+and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
+certified.
 
 Root pytest discovery is limited to `tests/` and `tools/`, including package
 doctests; it does not collect mathematical evidence or campaign scripts. The
@@ -232,8 +244,8 @@ gate executes it.
   `inputs under lean/ changed during validation; rerun the gate (no receipt written)`,
   since the validated bytes are not the bytes the commit would record; like any
   failure, that writes nothing. A commit made without running the gate still
-  invalidates: the receipt names content, not a commit. Version-1 receipts are
-  rejected because they did not certify refusal-stamp validation.
+  invalidates: the receipt names content, not a commit. A receipt whose
+  `version` is not 2 reads as absent.
 - Cold cache: when the legs are due and the compiled mathlib root object is
   missing (`lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean`, or
   the older `lib/Mathlib.olean` layout; a source-only dependency checkout is not
@@ -277,15 +289,15 @@ over PASS; failed commands retain bounded, single-line diagnostics from both
 output streams. Unavailable pre-commit is a FLAG, never PASS. Failed Git file
 enumeration blocks C6 before any mutating hook runs.
 
-The checked-out Python source and project configuration are selected for both
-flat and historical nested layouts, with a fresh bytecode cache per subprocess.
-The interpreter and installed dependencies still come from the invoking
-environment. A project or lockfile change is therefore FLAGGED for a fresh
-environment sync, wheel/install, and entry-point validation outside the screen.
-A passing current-tree ID check does not establish lifetime uniqueness of an
-allocation: C3 does not search a durable history of deleted or retired IDs.
-Maintainers must establish that the allocated block is unused before authorizing
-new claims; this obligation is not discharged by a PASS verdict.
+Screened Python commands load the rehearsed checkout's own `tools` package and
+root `pyproject.toml`, with a fresh bytecode cache per subprocess. The
+interpreter and installed dependencies still come from the invoking environment.
+A project or lockfile change is therefore FLAGGED for a fresh environment sync,
+wheel/install, and entry-point validation outside the screen. A passing
+current-tree ID check does not establish lifetime uniqueness of an allocation:
+C3 does not search a durable history of deleted or retired IDs. Maintainers must
+establish that the allocated block is unused before authorizing new claims; this
+obligation is not discharged by a PASS verdict.
 
 ## Hooks contract
 

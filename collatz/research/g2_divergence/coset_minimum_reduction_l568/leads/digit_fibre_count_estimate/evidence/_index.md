@@ -29,3 +29,14 @@ only when the two fold exhibits with their factor-local grading, the
 75-pattern census with zero full-fold hits, and the fourteen-row
 fold audit with order certificates all reproduce. No outputs are
 committed; the fence figures regenerate on demand.
+
+`util/fence_driver.py` and `util/fence_verify.py` import `numpy`,
+which is not in the repository's dependency groups; `main.py` runs
+both under its own interpreter, so supply it on the command line.
+From the repository root:
+
+```sh
+uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/digit_fibre_count_estimate/evidence/main.py
+```
+
+The battery takes a few seconds.

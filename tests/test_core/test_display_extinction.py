@@ -20,7 +20,7 @@ from tools.core.display_extinction import (
 __all__ = [
     'test_exact_arithmetic_and_policy',
     'test_every_wrap_boundary_retains_original_line',
-    'test_emphasis_parenthesised_equals_and_false_prefixes',
+    'test_emphasis_parenthesized_equals_and_false_prefixes',
     'test_fixture_exclusion_is_path_and_content_pinned',
     'test_eval_failure_is_a_diagnostic_not_a_traceback',
     'test_irrational_certificates_reject_perturbed_digits',
@@ -74,7 +74,7 @@ def test_every_wrap_boundary_retains_original_line(source: str, line: int) -> No
     assert result.hits[0].direction == 'ROUND-UP'
 
 
-def test_emphasis_parenthesised_equals_and_false_prefixes() -> None:
+def test_emphasis_parenthesized_equals_and_false_prefixes() -> None:
     """Test both convergence blind spots and the mandated nonmatches."""
     visible = scan_text(
         'fixture.md',

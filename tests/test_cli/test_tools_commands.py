@@ -31,7 +31,6 @@ __all__ = [
     'test_screen_propagates_verdicts_and_exit_codes',
     'test_install_hooks_plants_the_pre_push_backstop',
     'test_install_hooks_publishes_fractal_setup_and_rejects_its_runtime',
-    'test_install_hooks_upgrades_the_legacy_backstop',
     'test_install_hooks_checks_every_ref_and_skips_deletions',
     'test_install_hooks_never_clobbers_a_foreign_hook',
 ]
@@ -499,26 +498,6 @@ def test_install_hooks_publishes_fractal_setup_and_rejects_its_runtime(
     run_git(clone, 'commit', '-m', 'remove runtime records from published tree')
     result = run_git(clone, 'push', 'origin', 'main')
     assert result.returncode == 0, result.stderr
-
-
-def test_install_hooks_upgrades_the_legacy_backstop(tmp_path: pathlib.Path) -> None:
-    """Upgrade the previously managed blanket no-push hook in place."""
-    run_git(tmp_path, 'init')
-    hook = tmp_path / '.git' / 'hooks' / 'pre-push'
-    hook.write_text(
-        '#!/bin/sh\n'
-        '# standing order 1 backstop: no node or operator ever pushes this repo\n'
-        'exit 1\n',
-        encoding='utf-8',
-    )
-    result = run_collatz(tmp_path, 'install-hooks')
-    assert result.returncode == 0, result.stderr
-    assert result.stdout == 'Wrote .git/hooks/pre-push.\n'
-    assert 'collatz publication guard' in hook.read_text(encoding='utf-8')
-    assert os.access(hook, os.X_OK)
-    result = run_collatz(tmp_path, 'install-hooks')
-    assert result.returncode == 0, result.stderr
-    assert result.stdout == '.git/hooks/pre-push is up to date.\n'
 
 
 def test_install_hooks_checks_every_ref_and_skips_deletions(

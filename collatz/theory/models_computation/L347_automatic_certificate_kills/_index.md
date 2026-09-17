@@ -172,10 +172,19 @@ chapter frames the automatic-certificate lane this claim sweeps:
 uniform all-threshold kills over the P1 descent-certificate class
 at machine scale]].
 
-**How to verify.** `python3 evidence/main.py --quick` (about 5 s) or
-`python3 evidence/main.py` (full, about 30 s; the random-machine
-pumping-invariance sweep dominates, the 4.25M-machine enumeration at
-all six window points takes about 3 s). The evidence
+**How to verify.** `evidence/main.py` imports the shared `tools`
+package and `numpy`; the second is not in the repository's dependency
+groups, so supply it on the command line. From the repository root,
+run:
+
+```sh
+uv run --no-sync --with numpy python collatz/theory/models_computation/L347_automatic_certificate_kills/evidence/main.py
+```
+
+Add `--quick` for the reduced sweep (about 5 s); the full run
+takes about 30 s (the random-machine pumping-invariance sweep
+dominates, the 4.25M-machine enumeration at all six window points
+takes about 3 s). The evidence
 re-derives the family and block form (|F| = 2587, m_stab = 25,
 cmax = 35, exact u (0,0)^t v decomposition with m-independent (u, v)
 at every window exponent of both kills plus spot checks), runs the

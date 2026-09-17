@@ -28,3 +28,14 @@ directory and exiting 0 only when the recorded V-counts,
 intersection and genesis identities, and individual witnesses all
 reproduce. No outputs are committed; the figures regenerate on
 demand.
+
+`util/driver.py` imports `numpy` for the direct A_2 enumeration at
+the 46075 row; it is not in the repository's dependency groups, and
+`main.py` runs the driver under its own interpreter, so supply it
+on the command line. From the repository root:
+
+```sh
+uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/fibre_itinerary_intersection/evidence/main.py
+```
+
+The battery takes a few seconds.

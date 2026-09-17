@@ -15,7 +15,7 @@ STATUSES = ('open', 'proved', 'refuted')
 STANDINGS = ('stale',)
 #: scrutiny tiers a claim can survive
 TIERS = (0, 1, 2)
-#: legacy approach folder names, forbidden as claim homes in theory
+#: optional research organizing folders, never claim homes in theory
 LADDER_DIRS = ('leads', 'routes', 'doors')
 
 #: generated claim ledger filename, at the math root

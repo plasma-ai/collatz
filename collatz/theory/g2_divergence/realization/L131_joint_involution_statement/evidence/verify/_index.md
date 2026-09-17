@@ -41,5 +41,11 @@ the m = 5 leg beyond the primary's range to l = 12: the j = 1
 flip, the j = 2 silence, and the general-m support law
 l >= ord_{2^j}(m) all hold.
 
-**Running it.** `python3 main.py` (~2 s, numpy; flags ignored --
-quick and full are identical; exit 0 = green).
+**Running it.** `main.py` imports `numpy`, which is not in the repository's
+dependency groups; supply it on the command line. From the repository root:
+
+```sh
+uv run --no-sync --with numpy python collatz/theory/g2_divergence/realization/L131_joint_involution_statement/evidence/verify/main.py
+```
+
+A few seconds; flags ignored -- quick and full are identical; exit 0 = green.

@@ -113,13 +113,19 @@ def reflint(app: typer.Typer) -> typer.Typer:
     ) -> None:
         """Lint every reference surface of the repository.
 
-        Checks that relative markdown path references resolve
-        (including plain cross-root links), that wikilinks under the
-        wiki roots resolve to a page or asset, that generated files
-        regenerate to an empty diff, and that tier-2 claims and the Lean manifest name
-        each other exactly (skipped with a note while lean/ is
-        absent). Scripts should branch on the exit code rather than
-        parse the findings (0 clean, 1 findings).
+        Checks six surfaces: relative markdown path references resolve
+        (including plain cross-root links); wikilinks under the wiki
+        roots resolve to a page or asset; generated files regenerate
+        to an empty diff (the ledger scan's claim-frontmatter findings
+        surface here); every `depends_on` id names an existing claim;
+        the claim surface and the Lean manifest name each other
+        exactly (skipped with a note while lean/ is absent); and every
+        tracked or non-ignored untracked text file is free of
+        machine-local references (home paths, the private temp root,
+        paths into another checkout's `.fractal/` or `.worktrees/`
+        tree; those two trees are themselves exempt and noted). Scripts
+        should branch on the exit code rather than parse the findings
+        (0 clean, 1 findings).
         """
         # resolve the repository root
         if path:
@@ -325,7 +331,7 @@ def screen(app: typer.Typer) -> typer.Typer:
         admit: list[str] = admit,
         warrant: list[str] = warrant,
     ) -> None:
-        """Screen a lane candidate before it merges.
+        """Screen a candidate branch before it merges.
 
         The integration gate's runnable carrier
         (wiki/integration_gate.md): resolves the hashes, rehearses the

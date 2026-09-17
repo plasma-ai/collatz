@@ -677,19 +677,15 @@ def test_precommit_does_not_follow_committed_symlinks(
     'path',
     ['tools/probe.py', 'tests/test_probe.py', 'pyproject.toml', 'uv.lock'],
 )
-@pytest.mark.parametrize('layout', ['flat', 'nested'])
 def test_python_surface_changes_run_the_relocated_suite(
-    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch, path: str, layout: str
+    repo: pathlib.Path, monkeypatch: pytest.MonkeyPatch, path: str
 ) -> None:
     """Test source, tests, configuration and lock changes all run pytest."""
-    prefix = '' if layout == 'flat' else 'tools/'
-    config = f'{prefix}pyproject.toml'
-    write_page(repo / config, '[tool.pytest.ini_options]')
-    git(repo, 'add', config)
+    write_page(repo / 'pyproject.toml', '[tool.pytest.ini_options]')
+    git(repo, 'add', 'pyproject.toml')
     git(repo, 'commit', '-qm', 'Python configuration')
     git(repo, 'checkout', '-q', 'lane')
     git(repo, 'merge', '-q', 'main')
-    path = prefix + path
     write_page(repo / path, 'changed Python input')
     lane_commit(repo, 'change a Python input')
 
@@ -698,8 +694,7 @@ def test_python_surface_changes_run_the_relocated_suite(
         if failed:
             assert args[2:4] == ('-c', str(cwd / 'pyproject.toml'))
             assert (cwd / 'pyproject.toml').is_file()
-            math_root = cwd / 'collatz' if layout == 'flat' else cwd.parent / 'collatz'
-            assert math_root.is_dir()
+            assert (cwd / 'collatz').is_dir()
         return subprocess.CompletedProcess(
             args=(name, *args),
             returncode=int(failed),
@@ -723,25 +718,20 @@ def test_python_surface_changes_run_the_relocated_suite(
     assert any('relocated suite failed' in line for line in result.lines)
 
 
-@pytest.mark.parametrize(
-    'path', ['pyproject.toml', 'uv.lock', 'tools/pyproject.toml', 'tools/uv.lock']
-)
+@pytest.mark.parametrize('path', ['pyproject.toml', 'uv.lock'])
 def test_python_metadata_changes_flag_environment_validation(
     repo: pathlib.Path, path: str
 ) -> None:
     """Test passing inherited-environment checks leave metadata validation owed."""
     write_page(repo / path, 'changed Python metadata')
     lane_commit(repo, 'change project metadata')
-    admissions = ()
-    if '/' not in path:
-        admissions = (Admission('C1', path, 'root Python metadata'),)
     result = run_screen(
         repo,
         owner='contributor',
         docket='tools',
         target='main',
         candidate='lane',
-        admissions=admissions,
+        admissions=(Admission('C1', path, 'root Python metadata'),),
     )
     assert result.exit_code == 0, result.lines
     assert result.blocks == [], result.lines
@@ -756,15 +746,12 @@ def test_python_metadata_changes_flag_environment_validation(
     assert result.lines[-1].startswith('FINAL: FLAG')
 
 
-@pytest.mark.parametrize('layout', ['flat', 'nested'])
 def test_screen_runs_the_candidate_cli_from_its_own_checkout(
     tmp_path: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
-    layout: str,
 ) -> None:
     """Test candidate commands cannot certify the ambient installed package."""
-    project = tmp_path if layout == 'flat' else tmp_path / 'tools'
-    package = project / 'tools'
+    package = tmp_path / 'tools'
     write_page(package / '__init__.py', '"""Candidate package."""')
     write_page(package / 'cli' / '__init__.py', '"""Candidate CLI."""')
     write_page(
@@ -773,7 +760,7 @@ def test_screen_runs_the_candidate_cli_from_its_own_checkout(
         '    print("candidate checkout")',
         '    raise SystemExit(7)',
     )
-    # an ambient package must not outrank either candidate source layout
+    # an ambient package must not outrank the candidate source
     ambient = tmp_path / 'ambient'
     write_page(
         ambient / 'tools' / '__init__.py',
@@ -785,7 +772,7 @@ def test_screen_runs_the_candidate_cli_from_its_own_checkout(
     assert result.stdout == 'candidate checkout\n'
     # Python's test runner selects that same candidate source, not the host
     result = tools.core.screen._run_tool(
-        'python', '-c', 'from tools.cli.main import cli; cli()', cwd=project
+        'python', '-c', 'from tools.cli.main import cli; cli()', cwd=tmp_path
     )
     assert result.returncode == 7, (result.stdout, result.stderr)
     assert result.stdout == 'candidate checkout\n'
@@ -796,18 +783,15 @@ def test_screen_runs_the_candidate_cli_from_its_own_checkout(
     assert 'package unavailable in screened checkout' in result.stdout
 
 
-@pytest.mark.parametrize('layout', ['flat', 'nested'])
 @pytest.mark.parametrize('cache', ['local', 'ambient'])
 def test_screen_reloads_same_size_same_mtime_source(
     tmp_path: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
-    layout: str,
     cache: str,
 ) -> None:
     """Test reused checkouts cannot certify a candidate with baseline bytecode."""
     root = tmp_path / 'repo'
-    project = root if layout == 'flat' else root / 'tools'
-    package = project / 'tools'
+    package = root / 'tools'
     write_page(package / '__init__.py', '"""Fixture package."""')
     write_page(package / 'cli' / '__init__.py', '"""Fixture CLI."""')
     source = write_page(
@@ -835,12 +819,12 @@ def test_screen_reloads_same_size_same_mtime_source(
     monkeypatch.delenv('PYTHONPYCACHEPREFIX', raising=False)
     if cache == 'ambient':
         monkeypatch.setenv('PYTHONPYCACHEPREFIX', str(tmp_path / 'ambient_cache'))
-    environment = {**os.environ, 'PYTHONPATH': str(project)}
+    environment = {**os.environ, 'PYTHONPATH': str(root)}
     environment.pop('PYTHONDONTWRITEBYTECODE', None)
     command = 'from tools.cli.main import cli; cli()'
     seeded = subprocess.run(
         [sys.executable, '-c', command],
-        cwd=project,
+        cwd=root,
         capture_output=True,
         text=True,
         env=environment,
@@ -858,26 +842,22 @@ def test_screen_reloads_same_size_same_mtime_source(
     assert source.stat().st_mtime_ns == baseline_stat.st_mtime_ns
     for name, args, cwd in (
         ('collatz', ('reflint',), root),
-        ('python', ('-c', command), project),
+        ('python', ('-c', command), root),
     ):
         result = tools.core.screen._run_tool(name, *args, cwd=cwd)
         assert result.returncode == 7, (result.stdout, result.stderr)
         assert result.stdout == 'modified\n'
 
 
-@pytest.mark.parametrize(
-    ('layout', 'command'),
-    [('flat', 'collatz ledger'), ('nested', 'tools ledger')],
-)
 def test_screen_uses_each_checkouts_own_ledger_generator(
-    tmp_path: pathlib.Path, layout: str, command: str
+    tmp_path: pathlib.Path,
 ) -> None:
-    """Test old and new generated headers are checked by their own generator."""
-    project = tmp_path if layout == 'flat' else tmp_path / 'tools'
-    package = project / 'tools'
+    """Test generated headers are checked by the checkout's own generator."""
+    command = 'candidate ledger'
+    package = tmp_path / 'tools'
     for directory in (package, package / 'core', package / 'cli'):
         write_page(directory / '__init__.py', '"""Fixture package."""')
-    # retain each layout's generator vocabulary instead of borrowing the host's
+    # retain the checkout's generator vocabulary instead of borrowing the host's
     source = pathlib.Path(tools.core.ledger.__file__)
     for name in ('constants.py', 'typing.py'):
         write_page(

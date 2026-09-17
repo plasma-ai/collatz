@@ -1,8 +1,8 @@
 # tools
 
 Shared tooling for the Collatz corpus: canonical maps, orbit calculus, the claim
-ledger generator, the reference linter, the display-extinction gate, and the
-repo-local hook installer.
+ledger generator, the reference linter, the display-extinction gate, the gate
+battery, the merge screen, and the repo-local hook installer.
 
 The package holds the logic the corpus's machine evidence shares, so every
 claim's `evidence/main.py` states its check against one set of exactly-defined
@@ -30,6 +30,10 @@ primitives instead of restating them:
 - `tools.core.display_extinction` -- the display-equality extinction gate behind
   `collatz display-gate` (rational and registered irrational decimal displays
   under `collatz/`).
+- `tools.core.files` -- the working files and prospective tree ids the gate and
+  the screen read, as a commit made now would see them.
+- `tools.core.gate` -- the convention-6 gate battery behind `collatz gate`.
+- `tools.core.screen` -- the merge screen behind `collatz screen`.
 - `tools.core.hooks` -- the repo-local git hook installer (the pre-push
   backstop).
 
@@ -74,18 +78,23 @@ uv run --no-sync collatz reflint --path .
 ```
 
 The linter checks tracked and non-ignored untracked working files, including new
-destinations of unstaged moves. Ignored scratch is excluded. Every relative
-markdown path reference must resolve (including plain cross-root links between
-`collatz/` and `wiki/`), that every wikilink under the wiki roots (`collatz/`,
-`wiki/`, `campaign/guides/`) resolves to a page or asset, that generated files
-regenerate to an empty diff, and -- when `lean/` is present -- that the claim
-surface and `lean/Manifest.json` name each other exactly: tier-2 claims name
-manifest declarations, manifest claim-surface declarations belong to pinned
-claims whose status matches what was declared, and every kernel dependency the
-manifest records for a claim is disclosed in that claim's `depends_on`
-frontmatter. While `lean/` is absent the manifest check is skipped with a note
-on stderr. Findings print as `path:line: message` diagnostics; the exit code is
-the contract (0 clean, 1 findings).
+destinations of unstaged moves. Ignored scratch is excluded. Six surfaces are
+checked: every relative markdown path reference resolves (including plain
+cross-root links between `collatz/` and `wiki/`); every wikilink under the wiki
+roots (`collatz/`, `wiki/`, `campaign/guides/`) resolves to a page or asset;
+generated files regenerate to an empty diff (the ledger scan's claim-frontmatter
+and claim-shape findings surface here); every `depends_on` id names an existing
+claim; when `lean/` is present, the claim surface and `lean/Manifest.json` name
+each other exactly (tier-2 claims name manifest declarations, manifest
+claim-surface declarations belong to pinned claims whose status matches what was
+declared, and every kernel dependency the manifest records for a claim is
+disclosed in that claim's `depends_on` frontmatter; while `lean/` is absent this
+check is skipped with a note on stderr); and every tracked or non-ignored
+untracked text file is free of machine-local references -- absolute home paths,
+the private temp root, and paths into another checkout's `.fractal/` or
+`.worktrees/` tree -- with those two trees themselves exempt and noted on
+stderr. Findings print as `path:line: message` diagnostics; the exit code is the
+contract (0 clean, 1 findings).
 
 Command errors exit 2; completed checks with failing findings exit 1.
 
@@ -112,9 +121,11 @@ uv run --no-sync collatz install-hooks
 The installer writes `.git/hooks/pre-push` to reject pushed tips containing
 runtime records, then hands the pushed refs to Git LFS. It permits clean main
 and contribution branches. `.worktrees/`, `tmp/`, and `collatz/tmp/` are
-rejected whole. Under `.fractal/` the guard mirrors Fractal's own publication
-law, read from the Fractal package at `d121b37`, so a tracked node seed
-publishes while runtime state cannot:
+rejected whole; `.worktrees/` is the directory where the Fractal harness keeps
+the per-node Git worktrees it checks out, hidden from the index by the
+harness-managed `info/exclude` rather than by `.gitignore`. Under `.fractal/`
+the guard mirrors Fractal's own publication law, read from the Fractal package
+at `d121b37`, so a tracked node seed publishes while runtime state cannot:
 
 - **Rejected anywhere under `.fractal/`**: every name Fractal's exclude template
   hides (`fractal/_assets/git/exclude`, kept in lockstep with the loop marker
@@ -139,8 +150,8 @@ publishes while runtime state cannot:
 `git add -- .fractal/<root branch>` stages exactly that record set; child
 estates ride their own branches, and the squash toward the base never adds them.
 In a linked worktree the hook lands in the clone's shared common Git directory.
-Re-running is idempotent; the installer upgrades its previous blanket-denial
-hook and refuses to overwrite an unrelated hook.
+Re-running is idempotent; the installer rewrites only its own hook and refuses
+to overwrite an unrelated hook.
 
 This is a **tip-tree check**, not a history or prose audit. It does not
 recognize run records copied into ordinary documentation, and cannot establish
@@ -173,14 +184,13 @@ separately removes runtime paths may explicitly pass `--exclude-prefix`; the
 screen reports the excluded surface, and the caller remains responsible for
 ensuring those paths are actually removed before publication.
 
-Screened Python commands load the rehearsed checkout's package and
-configuration, including the historical nested layout, with isolated bytecode
-caches. They still use the invoking Python environment. Project or lockfile
-changes therefore receive a FLAG requiring a fresh environment, wheel/install,
-and entry-point check. The screen does not prove lifetime uniqueness of an
-allocated claim ID; the maintainer's allocation review remains required even
-when current-tree ID checks pass. Missing pre-commit is a visible FLAG, not a
-passing check.
+Screened Python commands load the rehearsed checkout's own `tools` package and
+root `pyproject.toml`, with isolated bytecode caches. They still use the
+invoking Python environment. Project or lockfile changes therefore receive a
+FLAG requiring a fresh environment, wheel/install, and entry-point check. The
+screen does not prove lifetime uniqueness of an allocated claim ID; the
+maintainer's allocation review remains required even when current-tree ID checks
+pass. Missing pre-commit is a visible FLAG, not a passing check.
 
 Library use from evidence code:
 

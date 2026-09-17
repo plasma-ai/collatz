@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-05T06:35:55Z
+updated: 2026-09-17T08:42:31Z
 ---
 
 # collatz
@@ -52,8 +52,8 @@ law); this page is the tooling how-to.
 
 [[tools|tools]]: The shared Python layer: what tools/ provides (maps, orbit
 calculus, exact arithmetic, the evidence harness), the ledger generator,
-reference linter, display gate, and hook installer contracts, and how evidence
-code builds on them.
+reference linter, display gate, gate battery, merge screen, and hook installer
+contracts, and how evidence code builds on them.
 
 [[verification|verification]]: Selective independent review of pivotal
 uncertainty, focused assessments, and whole-statement verification: exact

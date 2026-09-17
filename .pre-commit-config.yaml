@@ -1,6 +1,6 @@
 # https://pre-commit.com
 
-exclude: ^(\.hold|\.fractal|\.worktrees|collatz|tmp)/|^lean/(?!scripts/(audit_selftest|gate|selftest_digest)\.sh$)
+exclude: ^(\.fractal|\.worktrees|collatz|tmp)/|^lean/(?!scripts/(audit_selftest|gate|selftest_digest)\.sh$)
 
 repos:
   - repo: local

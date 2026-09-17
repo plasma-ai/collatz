@@ -29,3 +29,14 @@ directory and exiting 0 only when the exact unit and dlog
 identities, Lemma W's bijection premise, the factorization identity,
 and every measured figure reproduce within stated tolerance. No
 outputs are committed; the figures regenerate on demand.
+
+`util/driver.py` and `util/verify.py` import `numpy`, which is not
+in the repository's dependency groups; `main.py` runs both under its
+own interpreter, so supply it on the command line. From the
+repository root:
+
+```sh
+uv run --no-sync --with numpy python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/split_scale_repose/evidence/main.py
+```
+
+The battery takes about half a minute.

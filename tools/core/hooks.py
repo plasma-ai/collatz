@@ -10,8 +10,8 @@ the loop markers in ``fractal/constants.py``) and every estate path
 outside its commit pipeline's record allowlist (``fractal/core/commit.py``),
 so a tracked node seed may be published while runtime state may not.
 Clean contribution branches and main may be pushed, even when earlier
-commits contain runtime records. The installer recognizes its current
-and former markers and never clobbers a pre-push hook it did not write.
+commits contain runtime records. The installer recognizes its own
+marker and never clobbers a pre-push hook it did not write.
 """
 
 from __future__ import annotations
@@ -28,9 +28,6 @@ __all__ = [
 
 #: marker comment the installer recognizes its own hook by
 _MARKER = '# collatz publication guard: pushed tips contain no runtime records'
-_LEGACY_MARKER = (
-    '# standing order 1 backstop: no node or operator ever pushes this repo'
-)
 
 #: inspect pushed trees, not the checkout or the history being transferred;
 #: the ref list on stdin feeds the guard first and Git LFS second
@@ -164,7 +161,7 @@ def install_pre_push(root: PathLike) -> bool:
     hook = git_dir / 'hooks' / 'pre-push'
     if hook.is_file():
         content = hook.read_text(encoding='utf-8')
-        if not any(marker in content for marker in (_MARKER, _LEGACY_MARKER)):
+        if _MARKER not in content:
             raise ValueError(
                 f'Unrecognized pre-push hook at: {hook} (refusing to overwrite)'
             )

@@ -1,7 +1,7 @@
 """Implements the integration gate's merge screen.
 
-The runnable carrier of ``wiki/integration_gate.md``: screen a lane
-candidate before it merges. The screen resolves the target, candidate,
+The runnable carrier of ``wiki/integration_gate.md``: screen a candidate
+branch before it merges. The screen resolves the target, candidate,
 and anchor hashes, rehearses the merge without committing it in a
 scratch worktree, derives the authoritative rehearsed-target delta, and
 runs the seven checks (C1 scope containment, C2 custody, C3 id
@@ -187,7 +187,7 @@ def run_screen(
                 # mechanical recipe: take either side, THEN REGENERATE — a
                 # dual-mint conflict is no-fault and expected on every merge
                 # after the first; without the regenerate, C5 would blame the
-                # lane for drift it never caused (audit finding, fixed)
+                # candidate for drift it never caused
                 for view in conflicted:
                     git('checkout', '--ours', view, cwd=wt)
                     git('add', view, cwd=wt)
@@ -287,7 +287,7 @@ def run_screen(
         # ---- C3 id discipline + C4 tier honesty + C7 refuted standing -------
         # Block-bounds law: a fresh mint with no allocated block given is
         # UNVERIFIABLE, and an unverifiable mandatory check fails safe to
-        # BLOCK — never a silent PASS (audit finding, fixed).
+        # BLOCK — never a silent PASS.
         c3_viol, c4_flags, c7_viol = [], [], []
         c5_fail = []
         fresh_mints = []
@@ -426,22 +426,18 @@ def run_screen(
             p.startswith(('tools/', 'tests/')) or p in ('pyproject.toml', 'uv.lock')
             for _, p in changed
         ):
-            project = wt if (wt / 'pyproject.toml').is_file() else wt / 'tools'
             r4 = _run_tool(
                 'python',
                 '-m',
                 'pytest',
                 '-c',
-                str(project / 'pyproject.toml'),
+                str(wt / 'pyproject.toml'),
                 '-q',
-                cwd=project,
+                cwd=wt,
             )
             if r4.returncode:
                 c6_fail.append(f'pytest: {_failure_detail(r4)}')
-        if any(
-            p in ('pyproject.toml', 'uv.lock', 'tools/pyproject.toml', 'tools/uv.lock')
-            for _, p in changed
-        ):
+        if any(p in ('pyproject.toml', 'uv.lock') for _, p in changed):
             c6_flags.append(
                 'Python project or lock changed: fresh environment sync, wheel/install'
                 ' and entry-point validation required; pytest uses the invoking environment'
@@ -588,30 +584,22 @@ def _run_tool(name: str, *args: str, cwd: Path) -> subprocess.CompletedProcess:
 
     A missing binary returns returncode 127 with the miss named, so a
     caller can distinguish unavailable from failed. Python subprocesses load
-    the screened checkout's package, whether flat or historically nested,
-    never the host's editable install or bytecode from an earlier checkout.
+    the screened checkout's own ``tools`` package, never the host's editable
+    install or bytecode from an earlier checkout.
     """
     import sys
 
     environment = dict(os.environ)
     if name in ('collatz', 'python'):
-        project = next(
-            (
-                path
-                for path in (cwd, cwd / 'tools')
-                if (path / 'tools' / '__init__.py').is_file()
-            ),
-            None,
-        )
-        if project is None and name == 'collatz':
+        if (cwd / 'tools' / '__init__.py').is_file():
+            environment['PYTHONPATH'] = str(cwd)
+        elif name == 'collatz':
             return subprocess.CompletedProcess(
                 args=(name, *args),
                 returncode=127,
                 stdout='collatz package unavailable in screened checkout',
                 stderr='',
             )
-        if project is not None:
-            environment['PYTHONPATH'] = str(project)
     if name == 'collatz':
         command = [
             sys.executable,

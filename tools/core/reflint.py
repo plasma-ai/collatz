@@ -5,14 +5,15 @@ reference in markdown resolves on disk (including the plain relative
 links that cross the ``collatz/`` and ``wiki/`` roots), every wikilink
 under the three wiki roots resolves to a page or asset, the generated
 views (the ledger and the standing table) regenerate to an empty diff,
-and -- when ``lean/`` exists -- the claim surface and
-``lean/Manifest.json`` join coherently: tier-2 claims name manifest
-declarations, manifest claim-surface declarations belong to pinned
-claims whose status matches what was declared, and every kernel
-dependency the manifest records for a claim is disclosed in that
-claim's ``depends_on`` frontmatter, and every non-ignored working-tree
-text file is free of machine-local references (absolute home paths, the
-private temp root, cross-world node estate paths) -- the convention-8
+every ``depends_on`` id names an existing claim, the claim surface and
+``lean/Manifest.json`` join coherently when ``lean/`` exists (tier-2
+claims name manifest declarations, manifest claim-surface declarations
+belong to pinned claims whose status matches what was declared, and
+every kernel dependency the manifest records for a claim is disclosed
+in that claim's ``depends_on`` frontmatter), and every non-ignored
+working-tree text file is free of machine-local references
+(absolute home paths, the private temp root, paths into another
+checkout's ``.fractal/`` or ``.worktrees/`` tree) -- the convention-8
 sweep, unmasked and repository-wide. Findings are ``path:line: message``
 diagnostics; advisory notes (a skipped manifest check while ``lean/`` is
 absent, a proof landed ahead of its wiki promotion) travel separately.
@@ -82,9 +83,11 @@ def lint_references(root: PathLike) -> LintReport:
     Walks all non-ignored working-tree markdown for relative path references that
     fail to resolve, resolves every wikilink under the wiki roots,
     regenerates the ledger and the standing view against ``collatz/``
-    to verify an empty diff, and cross-checks the claim surface against
+    to verify an empty diff, checks that every ``depends_on`` id names
+    an existing claim, cross-checks the claim surface against
     ``lean/Manifest.json`` in both directions -- skipping that check
-    with a note while ``lean/`` is absent.
+    with a note while ``lean/`` is absent -- and sweeps every tracked or
+    non-ignored untracked text file for machine-local references.
     """
     # normalize the root
     root = pathlib.Path(root).expanduser().resolve()
@@ -177,7 +180,7 @@ def _lint_wikilinks(root: pathlib.Path) -> list[str]:
                 # extensionless targets are pages and resolve as
                 # <target>.md; targets with one resolve as-is; an
                 # extensionless target naming a real artifact file
-                # (e.g. SHA256SUMS) resolves literally -- the wiki
+                # (e.g. lean-toolchain) resolves literally -- the wiki
                 # generator itself emits such link rows
                 name = target if pathlib.Path(target).suffix else f'{target}.md'
                 if (wiki_root / name).is_file() or (wiki_root / target).is_file():
@@ -431,9 +434,9 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
     before it, as ``git show`` takes it) is the path at that commit and is
     not a finding; a bracketed name under the estate directory is a
     placeholder whatever it holds and is not one either. The sweep is
-    unmasked (code spans and fences count: driver source and run recipes
-    leaked exactly there) and covers ALL tracked and non-ignored untracked
-    files; binary files are sniffed and skipped. Ignored scratch stays
+    unmasked (code spans and fences count, since code and recipes carry
+    paths too) and covers ALL tracked and non-ignored untracked files;
+    binary files are sniffed and skipped. Ignored scratch stays
     outside the sweep. A declared sealed snapshot (a byte-exact original
     whose digest a filed grade names) is exempt and noted. Outside a Git
     checkout the machine-local sweep is skipped with a note.
@@ -474,7 +477,8 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
                     issues.append(f'{name}:{number}: {label} {match.group(0)!r}')
                     break
     notes.append(
-        'machine-local sweep exempts the node estate trees (private runtime state)'
+        'machine-local sweep exempts the .fractal/ and .worktrees/ trees'
+        ' (private runtime state)'
     )
     return issues, notes
 

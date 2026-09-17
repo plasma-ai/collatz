@@ -63,12 +63,13 @@ four pass):
   the repository working tree instead of a campaign branch ref); the
   checks themselves are byte-identical to the origin legs.
 
-Run (exact versions matter — `run_all.py` asserts them):
+Run (`run_all.py` imports `sympy`, which is not in the repository's dependency
+groups, and asserts its exact version; supply the pinned `sympy` and `mpmath`
+on the command line). From the repository root:
 
 ```sh
-python3 -m venv /tmp/supply-verify-venv
-/tmp/supply-verify-venv/bin/python -m pip install 'sympy==1.14.0' 'mpmath==1.3.0'
-/tmp/supply-verify-venv/bin/python run_all.py
+uv run --no-sync --with 'sympy==1.14.0' --with 'mpmath==1.3.0' \
+  python collatz/research/g2_divergence/coset_minimum_reduction_l568/leads/mandatory_visit_supply_obstruction/evidence/verify/run_all.py
 ```
 
-Runtime is minutes (the 2048-thread orbit walks dominate).
+Runtime is seconds.

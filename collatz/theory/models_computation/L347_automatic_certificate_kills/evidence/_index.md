@@ -30,6 +30,22 @@ N = 4 window are documented in the module docstring and on the claim
 page. Exit 0 iff all checks pass; exact integer arithmetic in every
 verdict-bearing path; deterministic (fixed seeds).
 
+`main.py` imports the shared `tools` package and `numpy`; the second
+is not in the repository's dependency groups, so supply it on the
+command line. From the repository root:
+
+```sh
+uv run --no-sync --with numpy python collatz/theory/models_computation/L347_automatic_certificate_kills/evidence/main.py
+```
+
+Add `--quick` for the reduced sweep (about 5 s); the full run takes
+about 30 s. The battery was exercised with numpy 2.5.3; no
+verdict-bearing path depends on the numpy version. The fixed-seed
+sweeps draw their random words, chain pairs and machines through
+`numpy.random.default_rng`, so a numpy release with a different
+generator stream would change which samples the properties are
+checked on, not the properties or the exact integer arithmetic.
+
 The pinned inputs under `assets/` are provenance records of the
 original SAT-derived window runs (N = 3 and N = 4 verdicts + cores)
 and the nine-obligation core used by the residue control; `main.py`
