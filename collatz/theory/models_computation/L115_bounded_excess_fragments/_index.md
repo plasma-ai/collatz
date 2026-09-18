@@ -44,7 +44,8 @@ statement: |
   implies S_E(k) >= (num/den)^(k-L), and, for 1 < num/den <= 2,
   maxcol_E den^L < num^L implies S_E(k) <= (2 den/num)^L (num/den)^k.
   Certified instances
-  (m = 3, L = 512; largest passing lower, smallest passing upper):
+  (m = 3, L = 512; recorded passing certificates from the evidence's
+  threshold ladder):
   E = 2, 4, 5, 6, 7, 8, 12, 16, 24, 32, 48 with lower 5/3, 9/5,
   28/15, 15/8, 15/8, 17/9, 19/10, 19/10, 19/10, 19/10, 19/10 and
   upper 7/4, 28/15, 17/9, 243/128, 39/20, 39/20, 39/20, 39/20,
@@ -52,7 +53,8 @@ statement: |
   19/10, 19/10 and upper 9/5, 39/20, 63/32, 255/128, 2/1 at
   E = 2, 4, 8, 16, 32 (the E = 32 upper is vacuous: L = 256 is too
   short to separate from 2).
-  (iii) Anti-coverage along a dyadic subsequence (m = 3 only): write
+  (iii) Anti-coverage along a dyadic subsequence (m = 3 only; conditional
+  on the two inputs named below): write
   c = (10/19)^512, u = 19/20, vhat = 483/500. Inputs:
   [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]
   gives N_3(k) >= (19/10)^(k-512);
@@ -61,7 +63,9 @@ statement: |
   N_3(k)/2^k <= vhat^k. The predicate P(J): c u^J >= 2 vhat^(2J)
   (integer form 19^J 10^512 500^(2J) >= 2 * 20^J 19^512 483^(2J))
   is monotone in J and holds exactly for J >= J1 = 18409. For every
-  J >= J1 there is a jump level j in (J, 2J] with g_(j-1)(0)/2^j >=
+  J >= J1 there is a jump level j in (J, 2J] with g_(j-1)(0), the excess-0
+  entry of the untruncated cocycle's vector at level j - 1, satisfying
+  g_(j-1)(0)/2^j >=
   (c/2) u^J / J, and for every E in the certified set {2, 4, 5, 6}
   (upper certificate num/den < 19/10) the fragment share satisfies
   Shed_E(j)/g_(j-1)(0) <= (2 den/num)^512 (19/10)^512 J
@@ -95,6 +99,7 @@ statement: |
 status: proved
 tier: 0
 depends_on:
+  - L47
   - L497
   - L498
 created: 2026-07-23T19:40:00Z
@@ -199,8 +204,26 @@ Every other clause and every certified cell survived the review:
 as an argument from its two inputs, the crossing J1 = 18409 and the
 E0 = 12 incompatibility confirmed; (iv) and (v) in full. The repaired
 statement is a new frozen statement that the record does not warrant
-at any tier: it is author-recorded (tier 0), and a fresh
-refutation-charge review of the repaired card is owed.
+at any tier: it is author-recorded (tier 0), and the fresh
+refutation-charge review it called for is the second record, next.
+
+The repaired statement was reviewed afresh at revision 609646933 by a second
+independent fresh-context refutation-charge review (reviewer: fresh-context
+session, Claude Fable 5.1), verdict **refutation-failed**: every clause
+survived, with six findings, none a counterexample or an unsupported
+load-bearing step; the record is retained under
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_609646933/_index|evidence/verify/refutation_review_609646933/]].
+The separately spawned fresh-context grader (Claude Fable 5.1) graded it
+**WITHHELD** on contract part (e) alone, because the premises the proof
+consumes — L47, L497 and L498 — read tier 0, and required three
+statement-surface repairs before any tier (Findings 1 to 3), made at this
+landing: clause (ii)'s parenthetical now names the evidence's threshold
+ladder, clause (iii) defines g_(j-1)(0) as the excess-0 entry of the
+untruncated cocycle's vector at level j - 1, and L47 joins `depends_on`.
+Clause (iii) also now opens as explicitly conditional on its two inputs, the
+presentation Finding 4 asked for. The grade asserts no tier, and the card
+stays author-recorded (tier 0). Tier 1 needs L47, L497 and L498 at tier 1 and
+a fresh review of the statement as it now stands.
 
 Proved (see [_proof.md](_proof.md)): the truncation
 implements exactly the allowed excess moves, the ledger is
@@ -227,9 +250,10 @@ limit), so no forcing of late death terms exists there and no
 anti-coverage statement is claimed — a subcritical phenomenon.
 Part (iii) is conditional on its two rate inputs at the standings on
 their own cards: L497's floor and L498's decay bound both read tier 0
-in the live ledger (L498 did when the review read it — its Finding 2,
-a tier-0 load-bearing citation for (iii); L497 read tier 1 then and
-was lowered at d27d5376c), and part (ii)'s block superset is L497(i).
+in the live ledger (L498 did when the first review read it — its
+Finding 2, a tier-0 load-bearing citation for (iii); L497 read tier 1
+then and was lowered at d27d5376c; the second review read both, and
+L47, at tier 0), and part (ii)'s block superset is L497(i).
 Author-recorded at tier 0. An independent fresh-context
 verification pass (exact arithmetic throughout) is described here
 as having reproduced the fragment ladder from the statement text
@@ -251,25 +275,27 @@ still straddles 19/10 at L = 1024. That probe strengthens and never
 contradicts the statement: nothing here asserts E in {7,...,11},
 and the uniformity failure at E0 = 12 stands. No report, grade or
 verification record of that pass is retained in this repository, so
-it warrants no tier; the one record under `evidence/verify/` is the
-refutation review above, which asserts none, and the repaired claim
-stands as author-recorded until a review of it is filed there. No
-Lean declaration is planned for this claim; kernel status: none.
+it warrants no tier; the two records under `evidence/verify/` are the
+reviews above, neither asserting one, and the claim stands as
+author-recorded until a review of the statement as it now stands is
+filed there with a grade that warrants a tier. No Lean declaration is
+planned for this claim; kernel status: none.
 
 ## Roadmap
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12.
-- [ ] Tier 1: a fresh refutation-charge review of the repaired card, filed
-  under `evidence/verify/` with its subject revision and paths, the reviewer's
-  report and a grade by a grader distinct from author and reviewer — the
-  retained record reviewed the pre-repair statement and asserts no tier, and
-  the earlier review this card describes (exact arithmetic, ledger identity to
-  k = 1500, all sixteen certificate cells re-derived) left none.
-- [ ] Before tier 1, independently of the repair: L498 at tier at least 1
-  without a stale mark, or part (iii) restated as explicitly conditional on
-  L498(b) (the review's Finding 2); L497, the other rate input and the block
-  superset of (ii), reads tier 0 in the live ledger as well.
+- [ ] Tier 1: L47, L497 and L498 at tier 1 without a stale mark — every
+  premise the proof consumes (the block superset L497(i), the rate inputs
+  L497(iii) and L498(b), the Terras bridge L47(iii)) reads tier 0 in the live
+  ledger — and then a fresh refutation-charge review of the statement as it
+  now stands, filed under `evidence/verify/` with its subject revision and
+  paths, the reviewer's report and a grade by a grader distinct from author
+  and reviewer. The two retained records assert no tier: the first reviewed
+  the pre-repair statement, the second the statement at 609646933 before the
+  surface repairs made at this landing; the earlier pass this card describes
+  (exact arithmetic, ledger identity to k = 1500, all sixteen certificate
+  cells re-derived) left none.
 - [x] Evidence green in quick and full modes: truncation recounts in
   all four rigs, window certificates with threshold extremality, the
   J1 = 18409 integer crossing, both witnesses, mutation probes.

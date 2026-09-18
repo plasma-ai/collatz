@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:54:59Z
-updated: 2026-09-18T02:33:56Z
+updated: 2026-09-18T04:02:53Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments/evidence
@@ -22,12 +22,12 @@ updated: 2026-09-18T02:33:56Z
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/main.py|main.py]]: ...
 
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/_index|verify/]]: Independent verification records for L115: refutation_review_a9fa24a6a/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision a9fa24a6a -- the reviewer's report (verdict refuted-as-stated on
-clause (ii)'s upper implication over num/den > 2, all else surviving) with
-its runnable leg, and the separate grader's grade (PASS, no tier) with its
-spot-check -- the record the clause (ii) repair answers; no review of the
-repaired statement is retained.
+holds the fresh-context refutation-charge review at a9fa24a6a (verdict
+refuted-as-stated on clause (ii)'s upper implication over num/den > 2;
+grade PASS, no tier), which the clause (ii) repair answers;
+refutation_review_609646933/ holds the second review, of the repaired
+statement (verdict refutation-failed; grade WITHHELD on part (e) alone, no
+tier asserted), which the statement-surface repairs answer.
 
 ***
 
