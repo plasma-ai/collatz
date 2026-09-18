@@ -47,7 +47,7 @@ sandwich — the product formula on `x_j − x_i` is where the carry-built
 `S_N` enters); when the envelope at complexity index `p_w(K)` sits
 `−∞`-deep below `2^K` along a subsequence, the pigeonhole forces a
 collision, and distinctness of divergent-orbit values
-([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 0)
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 1)
 kills the realizer; the word-to-residue rigidity is
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) (tier 0).
 Necessity direction: for a realized word the sandwich makes the envelope
@@ -102,7 +102,7 @@ nothing more.
 
 1. Write the six-line proof of A4 (collision + necessity, exactly the
    mechanism above) at full rigor — every ingredient is held: L260(T1)
-   tier 0 (kernel-held), L29(i) tier 0, finitary pigeonhole. This leg is
+   tier 0 (kernel-held), L29(i) tier 1, finitary pigeonhole. This leg is
    KERNEL-FRIENDLY end to end.
 2. Prove the analytic envelope/complexity bounds that feed the four
    instances (the W★ argument with letters; the greedy/bracket corner

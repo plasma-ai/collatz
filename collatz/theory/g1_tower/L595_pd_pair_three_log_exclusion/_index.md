@@ -115,8 +115,8 @@ levels → increments.
 
 [_proof.md](_proof.md) assembles the chain — steps 1–10, each step's
 carrying row named. Consumed rows: [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] (the import row, interface C1),
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
-author-recorded; the u = 1 face),
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1; the
+u = 1 face),
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U +
 f-bracket (tier 0, author-recorded, fenced),
 [[theory/g1_tower/L381_u2_collar/_index|L381]] LEMMA LOCK's pair ledger (tier 0,
@@ -134,8 +134,8 @@ discipline, and nothing on convergent orbits reaches δ*(M).
 
 Proved, tier 0 — author-recorded, at rung Conditional: the `u ≠ 1` face is
 conditional on the archimedean three-log import (L591, interface C1/(I.1));
-the `u = 1` face runs on L328 (tier 0, author-recorded) and is import-free. An
-independent fresh-context adversarial pass, charged to refute and reading only
+the `u = 1` face runs on L328 (tier 1) and is import-free. An independent
+fresh-context adversarial pass, charged to refute and reading only
 bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, verified every
 C1/Matveev hypothesis under the actual instantiation, certified the δ*(M)
 crossing on a disjoint exact-rational route

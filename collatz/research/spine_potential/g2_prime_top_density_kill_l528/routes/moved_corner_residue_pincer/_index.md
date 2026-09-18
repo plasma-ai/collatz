@@ -58,7 +58,7 @@ c_{j+1} = 3^{d_{j+1}} c_j + 2^{N_j} (3^{d_{j+1}} - 2^{d_{j+1}}),
 
 each block depositing a 2-power-clocked S-unit `3^d - 2^d`. If a
 positive integer `n` follows the word for `j` blocks then, exactly
-(Terras vocabulary; L10(a')/L115(i), proved tier 0 read live),
+(Terras vocabulary; L10(a') tier 1 and L115(i) tier 0, proved, read live),
 
 ```
 (MASTER)   2^{N_j} x_{r_j} = 3^{D_j} n + c_j ,
@@ -111,7 +111,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to `P_inf`.
    Scope: plus lane only (no twin FLOOR). Buys: the pinch's upper jaw
    and the corner's own hypotheses as free inputs.
-3. HELD — L10(a')/L115(i) (proved, tier 0 read live): (MASTER) and
+3. HELD — L10(a') tier 1 and L115(i) tier 0 (proved, read live): (MASTER) and
    one-class-per-prefix disjointness. Buys: the identity both faces of
    the instrument reduce from.
 4. AUDITED (tier 0 throughout; candidate proofs awaiting adversarial audit,

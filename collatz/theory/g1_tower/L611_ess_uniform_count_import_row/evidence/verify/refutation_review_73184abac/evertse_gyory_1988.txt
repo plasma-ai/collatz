@@ -1,0 +1,1367 @@
+C OMPOSITIO M ATHEMATICA
+
+
+
+
+J. H. E VERTSE
+K. G YÖRY
+On the numbers of solutions of weighted unit equations
+Compositio Mathematica, tome 66, no 3 (1988), p. 329-354
+<http://www.numdam.org/item?id=CM_1988__66_3_329_0>
+
+
+
+
+   © Foundation Compositio Mathematica, 1988, tous droits réservés.
+   L’accès aux archives de la revue « Compositio Mathematica » (http:
+   //http://www.compositio.nl/) implique l’accord avec les conditions gé-
+   nérales d’utilisation (http://www.numdam.org/conditions). Toute utilisa-
+   tion commerciale ou impression systématique est constitutive d’une in-
+   fraction pénale. Toute copie ou impression de ce fichier doit conte-
+   nir la présente mention de copyright.
+
+
+
+
+                 Article numérisé dans le cadre du programme
+               Numérisation de documents anciens mathématiques
+                            http://www.numdam.org/
+Compositio Mathematica 66: 329-354 (1988)
+© Kluwer Academic Publishers, Dordrecht - Printed in the Netherlands                                  329
+
+
+
+On the numbers of solutions of weighted unit equations
+
+
+J.H. EVERTSE1 &#x26; K. GYÖRY2
+1 University of Leiden, Department of Mathematics, P.O. Box 9512, 2300 RA Leiden,
+The Netherland.s;’Kossuth Lajos University, Mathematical Institute, 4010 Debrecen,
+Hungary
+
+Received 6 October 1987; accepted in revised form 8 January 1988
+
+
+
+§0. Introduction
+Let K be a finitely generated extension field of Q, let r be a finitely generated
+subgroup of the multiplicative group K* of non-zero elements of K, and let
+0(j,... a,, E K*. Many problems of number theory lead to equations of the
+          ,
+
+
+
+types
+
+
+
+or more       generally
+
+
+where, in particular, 0393 is the unit group of a subring of K which is finitely
+generated over Z. Hence the above equations are called unit equations and
+weighted unit equations, respectively. For a general survey on these equations
+and their applications we refer to Evertse, Gyôry, Stewart and Tijdeman [7].
+   For n      =
+               2, several results are known about the number of solutions of ( 1 ).
+In 1985, Evertse and Gyôry [6] derived in case n - 2 an explicit upper bound
+for the number of solutions of (1) which is independent of a, and a2. Two
+tuples (03B11,    ...1 y,), (03B21,
+                        ,           ...  03B2n) with non-zero entries in K* are called
+                                          ,
+
+
+
+F-equivalent    if there   are   El’ ...   ,e, E F such that 03B2l    =
+                                                                        03B1l03B5l for i
+                                                                                      =
+                                                                                               1,
+                                                                                             ...,    n.
+
+Obviously,     the number      of   solutions   of ( 1 )  does  not change         when  (03B11,
+                                                                                            ...   03B1n)
+                                                                                                  ,
+
+
+is replaced by a r-equivalent tuple. In 1987, Evertse, Gyôry, Stewart and
+Tijdeman [8] proved that in case n              =
+                                                     2 ( 1 ) has at most two solutions for all
+but finitely many r-equivalence classes of pairs (03B11, e(2) e (K* )2.
+   In the present paper we shall partly generalize the results mentioned above
+to the case n &#x3E; 2. We shall prove (cf. Theorem 1 in §1) that the number of
+solutions of (1) with
+
+   03A3 03B1Jxj ~ 0 for each non-empty subset J of {1,
+   /e7
+                                                                      ...   ,   n)                    (2)
+330
+
+can   be bounded above by a number (not explicitly computable by our
+method) which does not depend on a, , ... ,1 ot,. This provides a refinement
+of a theorem of Evertse [2] and van der Poorten and Schlickewei [ 11] which
+says that (1) has only finitely many solutions with property (2). By using
+Theorem 1 we shall also extend our result on equation (1) to systems of
+weighted unit equations (cf. Theorem 2). Our Theorem 1 will be deduced in
+§4 from the following generalization (cf. Theorem 4 in §1) of the result of
+Evertse, Gyôry, Stewart and Tijdeman [8] mentioned above: apart from the
+tuples (a, ,    ... Lln) belonging to at most finitely many r-equivalence classes
+                      ,
+
+
+
+depending only on n and r, the set of solutions of (1) is contained in the
+union of fewer than 2(n+1)! proper linear subspaces of Kn. We shall derive this
+bound in §3, by combining a generalization of the method applied in [8] for
+the case n      =
+                 2 with the result of [2] and [11]quoted above. Finally, we shall
+give  an application of Theorem 4 to the case n       =
+                                                          3 (cf. Theorem 5 in §1).
+   We shall consider equation (1) also over function fields. Let K be a
+function field of transcendence degree 1 over an algebraically closed field Ik
+of characteristic 0, let r be the group of S-units in K where S is a finite set
+of valuations on K, and let a, , ... , an be non-zero elements of K. A solution
+(x, , ...   ,xn) of (1) is called degenerate if 03B11x1,
+                                                      ...,  03B1nxn belong to Ik. As
+an analogue of Theorem 4, we shall derive an explicit upper bound for the
+minimal number of proper linear subspaces of Kn in the union of which the
+set of non-degenerate solutions of ( 1 ) is contained (cf. Theorem 6 in §2). This
+bound is also independent of a, , ... , OCn - In deriving our bound we shall use
+an effective upper bound of Brownawell and Masser [1]for the heights of
+solutions of (1) and a "higher dimensional gap principle".
+   Applications of our results are given in the recent papers [13] and [5].
+
+
+§1. Weighted unit équations over finitely generated fields
+Let K be a            finitely generated extension field of Q, n ~ 1 an integer,
+a, , ... , an elements of K*, and r a finitely generated multiplicative sub-
+group of K*. A solution (x, , ... , xn) of the weighted unit equation
+
+
+
+
+is called non-degenerate if
+
+
+  L 03B1JxJ ~ 0 for each non-empty subset J of {1,
+  /e7
+                                                          ...   ,   n}
+                                                                                 331
+
+and degenerate otherwise. It is clear that if F is infinite and if (1) has a
+degenerate solution then (1) has infinitely many degenerate solutions. For
+non-degenerate solutions we have the following result.
+
+THEOREM 1. The number of non-degenerate solutions of (1) is at most
+Cj = C, (n, F), where CI is a nuinber depending only on n and r.
+
+  This is a refinement of a result of Evertse [2] and van der Poorten and
+Schlickewei [11](cf. Lemma 1 in §3 and the Remark made after the lemma)
+on the finiteness of the number of non-degenerate solutions of (1).
+  For n   =
+             1, Theorem 1 is trivial. For n     2, the solutions of (1) are all
+                                                    =
+
+
+
+
+non-degenerate. In the case n       2 an explicit expression for C, has been
+                                      =
+
+
+
+evaluated by Evertse and Gyôry [6]. As we mentioned above, for n &#x3E; 2 we
+are not able to make explicit the bound C, occurring in Theorem 1.
+
+  Let k ~ 1 be an integer. As a generalization of equation (1), consider the
+system of’ weighted unit equations
+
+
+
+
+where 03B1lJ E K for i=
+                          1,...   ,k and j = 0,         n, and at least one of the
+                                                        ...   ,
+
+
+
+a,o is different  from zero.  We shall say  that a solution. (xl, ..., x,,) of (3) is
+               if
+degenerate 03A3J~J 03B1lJxJ = 0 for i    1,
+                                          =
+                                              ...  k,and  for a proper non-empty
+subset J of {1,  ...,   nl, and non-degenerate otherwise. In §4 we shall deduce
+from Theorem 1 the following
+
+THEOREM 2. The number of non-degenerate solutions of’ (3) is at most
+C2 == C2(n, F), where C2 is a number depending only on n and r.
+
+   For k   =
+             1 Theorem 2 reduces to Theorem 1, hence Theorem 2 and
+Theorem 1 are equivalent.
+   In the remainder of this section it will be assumed that n ~ 2. In §4 we
+shall prove in an elementary way that Theorem 1 is equivalent also to the
+following theorem.
+
+THEOREM 3. All solutions of (1) are contained in the union of at most
+C3 - C3(n, r) (n - 1 )-dimensional linear subspaces of K’, where C3 is a
+number depending only on and F.
+332
+
+     The tuples (a, , ... ,1 Y,), (03B21,
+                                        ...   ,    03B2n) in (K*)" are called r-equivalent if
+03B2l 03B1l03B5l
+   =             for some e, E F for= i      1, ...  , n. It is obvious that the number of
+(non-degenerate)         solutions  of ( 1 ) as well    as the minimal number of (n - 1 )-
+
+dimensional subspaces of K’t containing all the solutions of (1) remain
+unchanged if (a, , ... , 03B1n) is replaced by a r-equivalent tuple. The main
+result of this section is as follows.
+
+THEOREM 4. For all but finitely many                F-equivalence classes of tuples
+(03B11,  03B1n)
+       ...   ,   E   (K*)n,the set of solutions of (1) is contained in the union of
+fewer than 2(n+1)! (n - 1 )-dimensional linear subspaces of Kn.
+  As we shall see in §4, Theorem 3 easily follows from Theorem 4 and
+Lemma 1 of §3.
+   It is possible to generalize Theorems 1 to 4 to the case that K is any
+subfield of C and r is any subgroup of finite rank of C*. For the proofs it
+sufHces to replace Lemma 1 of §3 on unit equations as we use it by a more
+general version due to Laurent [9] (cf. Remark 2 in §3).
+   For n - 2, Theorem 4 implies that apart from finitely many T-equivalence
+classes of pairs (03B11, OC2) E (K*)2,the equation
+
+
+
+has fewer than 26 solutions. We note that Evertse, Gyôry, Stewart and
+Tijdeman [8] proved a similar result with the upper bound 2 which is already
+best possible.
+   For n = 3, a result of similar type can be deduced from Theorem 4. To
+state this result we need some further notation. Let {z1,             Z, 1 be a
+                                                                           ...   ,
+
+
+transcendence basis of K over Q. Then K is a finite extension of degree d, say,
+of the field K0 = Q(z1, ..., zq). The polynomial ring O - Z[z1,z,]
+is a unique factorization domain in which the prime elements are the rational
+primes and the primitive irreducible non-constant polynomials in Cc. To
+every prime element of (Ç corresponds an (additive) valuation v03C0 on Ko with
+the property that v03C0(03C0) 1 and vn(alb) == 0 if a, b are elements of O not
+                              =
+
+
+
+divisible by n. Thus we have a set of pairwise inequivalent valuations on Ko
+with value group Z. Each of these valuations can be extended in at most d
+différent ways to K. Let mK denote the set of these extensions, and let S be
+a finite subset of mK of cardinality s. One can show that
+
+
+
+
+is a finitely generated multiplicative subgroup of K*. Moreover, every
+finitely generated multiplicative subgroup of K* can be embedded in some
+subgroup TS of K*.
+                                                                                     333
+
+THEOREM 5. For all but, finitely many is-equivalence classes ofa.   =
+                                                                        (LlI’ Ll2, 03B13) E
+(K*)3, the equation
+
+
+has fe»’er than 226 x 73d+2B non-degenerate solutions.
+
+   Theorem 4 implies that apart from finitely many Fs-equivalence classes of
+a E   (K*)3, the solutions of (6) are contained in the union of at most 24!
+proper linear subspaces of K3. However, the non-degenerate solutions
+(x, , X2’ x3) contained in such a subspace satisfy a weighted unit equation of
+the form
+
+
+
+
+for some distinct il, i2 ~ {1, 2, 3} and some 03B2l1, y2 E K*. Now Theorem 1 of
+Evertse and Gyôry [6] implies that the number of solutions of (7) is at most
+4 x 73d+2B and hence Theorem 5 follows.
+  We note that in view of an example given by Evertse, Gyôry, Stewart and
+Tijdeman (cf. [8], §§0,5) the bound occurring in Theorem 5 cannot be
+replaced by a bound which is polynomial in terms of s.
+   The above results suggest the following
+
+CONJECTURE. It is possible to give an explicit expression C(n), in terms of n
+only, such that for every a, , ... , 03B1n E K*, the number of non-degenerate
+solutions of the equation
+
+
+
+
+is at most C(n)"’.
+
+
+
+§2. Weighted unit equations over function fields
+Let K be a function field of transcendence degree 1 with algebraically closed
+constant field Ik of characteristic 0. Thus K is a finite extension of |k(t), where
+t is a transcendental element of K over Ik. The field K can be endowed with
+a set MK of additive valuations with value group Z for which
+
+
+
+
+holds. Let S be a finite subset of MK . An element a of K is called an S-unit
+if v(a) - 0 for all v in MKBS. The S-units form a multiplicative group which
+334
+
+is denoted by Us. The group Us contains Ik* as a subgroup and Us/lk* is
+finitely generated. We shall prove the following analogue of Theorem 4 for
+the function field case. As usual, e denotes the number 2.71828          ....
+
+
+
+
+THEOREM 6. Let K, Ik, S be as above. Let g be the genus of Kllk, s the
+cardinality of S, and n ~ 2 an integer. Then for every 03B11 , 1 Y, E K*, the
+                                                                ...,
+
+
+set of solutions of
+
+
+
+
+is contained in the union of at most
+
+
+
+
+(n - 1 )-dimensional l inear subspaces of ’ Kn .
+    Note that when oc,, ... , an are not all S-units, the condition that
+03B11x1, ... , anxn do not all belong to Ik holds for all S-units x1 , ... , x,,. If
+03B11, ... , an are all S-units, then the solutions of (9) with 03B11x1,
+                                                                   ...   an xn E Ik
+                                                                         ,
+
+
+are not contained in the union of finitely many (n - 1 )-dimensional linear
+
+subspaces of Kn.
+    For n =
+                 2, Theorem 6 gives the upper bound
+
+
+for the number of solutions of (9). We note that in case n        =
+                                                                       2 Evertse [4]
+established the upper bound 2 x 72s for the number of solutions, a bound
+which is better and independent of g.
+   Theorem 6 will be proved in §5. The proof will involve the following
+results: a "gap principle" by which one can estimate the minimal number of
+(n - 1 )-dimensional subspaces of Kn containing all solutions of (9) with
+bounded heights; and an explicit upper bound, due to Brownawell and
+Masser [1], for the heights of the non-degenerate solutions of (9). (We
+mention that, independently, J.F. Voloch [15], Thm. 4) derived the same
+upper bound for the heights of the solutions je,, ... , xn of (9), but subject
+to the slightly stronger condition that al xl ,
+                                              ..., 03B1nxn are linearly independent
+over  Ik. The bound   obtained  in [1]and [ 15] sharpens an earlier inequality of
+Mason [10].) We remark that by using the method of proof of Theorem 4
+instead of the gap principle just mentioned it is possible to get a bound
+similar to that of Theorem 6, but with a much worse dependence on the
+number of unknowns n.
+                                                                             335
+
+REMARK. The higher dimensional gap principle for weighted S-unit equations
+over function  fields has an analogue for number fields (cf. §5, Lemma 6)
+which gives an upper bound for the number of subspaces containing the
+solutions of (1) with small height if F is the group Us of S-units in some
+algebraic number field K. By combining this gap principle with a mean to
+deal with the large solutions, such as a quantitative version of Schlickewei’s
+p-adic subspace theorem over number fields, it would be possible to obtain
+an explicit upper bound, independent of the coefficients, for the number of
+
+subspaces containing all solutions (or for the number of non-degenerate
+solutions) of (1) with 0393 =
+                               Us. Just before this paper went to press, at
+the Conference on Diophantine Approximations in Oberwolfach (14-18
+March, 1988), Schlickewei announced that he succeeded in making his
+subspace theorem quantitative. He used this together with a gap principle
+that he obtained independently of us, to show that (1) has at most
+(C(n, d)s)s6 non-degenerate solutions, where r = Us as above, s is the
+cardinality of S, d - [K:Q] and C(n, d ) is some explicit function of n
+and d.
+
+
+
+
+§3. Proof of Theorem 4
+We shall use the same notation as in Section 1. Theorem 4 will be proved
+by an extension to the case n &#x3E; 2 of the method used in [8] for the case
+n =
+     2. The basic idea of our proof is as follows. Any n + 1 solutions
+xl = (x,, ,...,Xln), i 0,
+                        =
+                                ...  n, of (1) satisfy the equation
+                                      ,
+
+
+
+
+We shall show that if the set of solutions of (1) is not contained in the
+union of fewer than 2(n+1)! proper subspaces of K", then there are a
+subsum 1 = 10 + 03A31Xn-1 + ··· + LnXnn of the polynomial 0394, solutions
+x0, ... , Xn -of (1) with Î, = 03A3k(x0, ... , xn-1) ~ 0 (k = 0,      ..., n),
+and n linearly independent solutions yo,  ...  yn-1of(l) such that 1r.(yJ == 0,
+                                                ,
+
+
+l03A3’(yl) ~ 0 for each proper non-empty subsum Eof 03A3 for i 0,
+                                                            =
+                                                                  ...,  n - 1,
+336
+
+where IL =
+                i, + 1Xn1 + ··· + nXnn and l03A3’ is defined similarly. But
+l03A3(yl) is the sum of at most (n + 1)! elements from r, hence, applying
+Lemma 1 below with i        =
+                              0,..., n - 1 one can prove that the yij/y0j
+(i=
+         0,...,  n - 1;j
+                       =
+                            1,..., n) belong to a finite subset of K* depend-
+ing only on n and 0393. Since (yi1/y01,...,1 Y,nIYOn) for i 0,
+                                                       =
+                                                             ...,   n - 1 are
+
+linearly independent and, by (1),
+
+
+
+
+it will follow that the Y,yo, ( j
+                                =
+                                  1, ... , n) belong to a finite subset of K*
+which depends only on n and r. This will prove the assertion of Theorem 4.
+   We now turn to the detailed proof of Theorem 4. We shall need two
+lemmas.
+
+LEMMA 1. Let n ~ 1 be an integer. The equation
+
+
+
+
+has only finitely many non-degenerate solutions.
+
+REMARK 1. In case that r is contained in an algebraic number field (algebraic
+number field case), this lemma has been proved independently by Evertse [2]
+and van der Poorten and Schlickewei [11]. In their paper, van der Poorten
+and Schlickewei gave a rough sketch of a specialization argument by which
+this lemma in the general case can be deduced from Lemma 1 in the algebraic
+number field case. Up to now, no complete exposition of this specialization
+argument has been published. For the sake of completeness only, we shall
+show in the Appendix how to derive Lemma 1 in the general case from
+Lemma 1 in the algebraic number field case. However, our arguments will
+be différent from those of van der Poorten and Schlickewei. Instead of a
+specialization argument we shall use our Theorem 6 on S-unit equations
+over function fields.
+
+
+
+REMARK 2. Using the above version of Lemma 1, Laurent [9] generalized
+Lemma 1 to the case that K is any subfield of C and r is any subgroup of
+finite rank of C *.
+
+   To state Lemma 2 we need some further notation. Next let n ~ 2 be an
+integer. For every ce (OC’ ... ,an) E (K*)n, denote by l03B1 the linear
+                        =
+                                                                            337
+
+polynomial a, X, + ···+ 03B1nXn - 1 and by Hrx the (n - 1 )-dimensional
+linear subvariety (i.e., a hyperplane not necessarily containing 0) of K"
+which consists of y e K" with la ( y) - 0. For every subset Y of H03B1 we define
+M(Y, Ha) as the smallest number of hyperspaces (i.e. (n - 1)-dimensional
+linear subspaces) of Kn, the union of which contains Y. If k ~ 1 is an
+integer and
+
+
+with a finite, non-empty subset I of k-tuples of non-negative integers, then
+by a subsum of P we mean a polynomial
+
+
+where J is a non-empty subset of I.
+
+LEMMA 2. Let a E (K*)n and let Y be a subset of Ha with M(Y, H,,) ~
+2(n+1)!. Then for k = 1,     ...  n the following holds: there are xo -
+                                   ,
+
+
+
+(x01,..., x0n),...,xk-1 = (xk-1,1,..., Xk-1,n) E g such tha t all subsums
+of all (k x k) subdeterminants of the matrix
+
+
+
+
+are non-zero for Xol - X01, ..., Xk -Ln Xk -Ln’
+                                           =
+
+
+
+
+   Proof of Lemma 2. We shall proceed by induction on k. For k        1 the
+                                                                       =
+
+
+
+lemma is obvious. Suppose that the lemma holds for k         p - 1 where
+                                                               =
+
+
+
+
+p ~ 1 (induction hypothesis). We shall prove it for k p.   =
+
+
+
+   For convenience, we shall assume throughout this section that Xoo -
+X10 = ··· = Xno - 1 and x00 = ··· = xn0 = 1. By the induction hypo-
+thesis there are xo = (xo, , ... , x0n),  xp-2
+                                        ...   ,
+                                                   (Xp-2,1,..., xp-2,n) ~ Y
+                                                    =
+
+
+
+
+such that all subsums of all ( p - 1) x ( p - 1) subdeterminants of Ap-1,n
+are non-zero   at xo, ,... , xp-2,n. Let B be a subsum of some p      x   p sub-
+determinant of Apn,
+338
+
+say. Then B can be written as B,, Xp- 1,1l + ... + BtpXp-1,lp, where each B,,
+is either identically 0 or, up to sign, a subsum of some ( p - 1) x ( p - 1)
+subdeterminant of Ap-1,n. To the subsum B we associate the linear polynomial
+
+
+
+
+where Bl, is obtained from B,, by replacing Xoo,..., Xp-2,n by x00,..., Xp-2,fp
+respectively. At least one of the polynomials B,, is not identically 0, whence
+is, up to sign, a subsum of some ( p - 1) (p - 1) subdeterminant of
+Ap-1,n. Therefore, none of the polynomials lB is identically 0. Moreover, each
+polynomial 1, is linearly independent of l03B1, since each 1, has at most p ~ n
+non-zero terms, whereas l03B1 has n + 1 non-zero terms. There are at most
+
+(n+1p) p x p subdeterminants of Ap"P and each subdeteminant has less
+than 2p! subsums. This implies that there are at most (n+1p) 2P’ polynomials
+IB’ But (n+1p1)2P’ 2(n+1)’, hence, by the assumption M (!/, H03B1) ~ 2(n+1)!,
+there must be an xp-1 in Y with 1, (xp ~ 0 for each subsum B of each
+p x p subdeterminant of Ap,n.This implies at once that B(xo, ... , xp-1) ~ 0
+for each subsum B of each p x p subdeterminant of Ap,n.                    D
+
+   Proqf of Theorem 4. We have to prove that M(F" n H03B1, H03B1)      2(n+1)’ for
+all but finitely many T-equivalence classes of 03B1 E (K*)n. Suppose that
+M (r" n H03B1, H03B1) ~ 2(n+1)’ for some a E (K*)". We shall show that the set of
+oc having this property is contained in the union of at most finitely many
+
+r-equivalence classes.
+  Each subsum E of the determinant
+
+
+
+
+can    be written as 03A30Xn0 + LI Xnl + ··· + 03A3nXnn where Y-, is either
+identically 0 or, up to sign, a subsum of some n x n subdeterminant of
+An,n for i 0,
+          =
+               ...   , n. L is called full if none of the polynomials Lo,      Ln
+                                                                              ...   ,
+
+
+is identically 0. By Lemma 2 there are xo - (xo, ,      ...     x0n),
+                                                                ,   ...   xn-1 =
+                                                                          ,
+
+
+
+(Xn-1,1, ... , xn-1,n) in rn n H« such that each subsum of each n x n sub-
+determinant of An,n is different from zero in xo 1  ...,   xn-I,n’ To each subsum
+E of 0394 we associate the linear polynomial 1, =
+                                                      0X0 + 1X1 + - - - + nXn
+where i, is obtained     from  03A3l by substituting xoo,
+                                                      ...   , xn-,,n for Xoo,       ...   ,
+
+
+
+Xn-1,n, respectively. By our choice of x0,..., Xn -1’ none of the polynomials
+IL is identically 0. Further, for every y in 0393n n Ha there is a subsum E
+                                                                               339
+
+such that
+
+                               for each subsum               with
+
+
+
+This follows from the fact that A(xo, ... , Xn-1, y) = 0 for each y in
+0393n ~ H(1.’ Elements y of F" n Ha with property (10) are said to be E-
+associated.
+     The set of subsums of A is divided into three classes:
+        (I) the subsums which are not full;
+       (II) the full subsums Y- for which the set of E-associated y in hn n H« is
+             contained in a single hyperspace of K",
+     (III) the full subsums Y- for which rn ~ H03B1 contains n linearly independent
+             L-associated elements yo , ... ,yn-1.
+if Y- is not a full subsum of A, then obviously 1, is linearly independent of
+1(1.’ Further, A has fewer than 2(n+1)’ subsums. Hence the set of elements y in
+F" ~ H03B1 which are 03A3-associated for some £ in class 1 or II is contained in
+the union of fewer than 2(n+1)! hyperspaces of Kn. Therefore, class III is
+non-empty. We shall show that this implies that 03B1 must belong to one of at
+most finitely many r-equivalence classes depending on n and r only.
+      Let 03A3 be a subsum of A in class III. Then Y- can be written as
+
+
+
+
+where each Pk is a monomial, multiplied by 1 or - 1, and each index set J,
+is non-empty. Consider the equation
+
+
+
+
+                      for each tuple of subsets
+
+                                   respectively, for which
+     at least one L, is non-empty and at least one
+
+     L, is different from J,
+
+
+The number of terms in equation (11) is at most (n + 1)!. Hence, by
+Lemma 1, each quotient Z,k 1 Z/I must belong to a finite set f, c K* which
+340
+
+depends only on n and r. Let y = (y1,              yn) be a E-associated
+                                                        ...,
+
+
+element of rn n H03B1, and let yo - 1. Then zik         Pk(x0,  =
+                                                                     xn-1)yl...     ,
+
+
+(i 0,
+   =
+           n, k E
+             ..., Ji ) is a solution of (11). Hence for each i, k, j, 1,
+
+
+
+
+But this implies that for any two E-associated y = (y1,                  ...,   Yn)’ y’ =
+( y,,  ...yn ) in I-’n n Ha and all i, j in {0,
+             ,                                  1 nl we have
+                                                    ...   ,
+
+
+
+
+where yo - 1 and f, is a finite subset of K*, depending only on n
+and r, which is obtained by taking all quotients of the elements of A. Let
+now yo, ... , Yn-, be n linearly independent, E-associated elements of
+rn n H,,,. These exist, since by assumption, Y- belongs to class III. Let
+yi =
+     (yi1, ... , Yin) for i 0, =
+                                    n - 1, and put
+                                      ...,
+
+
+
+
+and
+
+
+
+
+Then 03B2 = (03B21, ... , 03B2n) is 0393-equivalent to 03B1. Further, w0, w1,
+                                                                          ...   ,   wn-1 are
+linearly independent in Kn, and, in view of y0 , ... , yn-1 ~ H03B1,
+
+
+
+
+By Cramer’s rule, 03B21, ... , 03B2n are uniquely determined by the wij. But, by
+(12), each Wij belongs to Y2. Hence the tuple 03B2 = (03B21, ... , 03B2n) belongs
+to a finite subset of (K*)n which depends only on n and F. Since ce is
+r-equivalent to fi, this implies that a belongs to one of at most finitely many
+r-equivalence classes depending only on n and r. This completes the proof
+of Theorem 4.                                                                             0
+                                                                                   341
+
+§4. Equivalence of Theorem 1 and Theorem 3. Proofs of Theorems 3 and 2
+In this section we shall first show that Theorems 1 and 3 are equivalent.
+Then we shall deduce Theorem 3 from Theorem 4, and Theorem 2 from
+Theorem 1.
+  We shall use the notation introduced in §1. In particular, K is a finitely
+generated extension field of Q, and r is a finitely generated multiplicative
+subgroup of K*. Our aim is to prove that the following two statements are
+equivalent:
+  (i) For n ~ 1, and for every (03B11, ... , 03B1n) E (K*)n,the equation
+
+
+
+has at most C1 (n, F) non-degenerate solutions, where CI (n, 0393) depends only
+on n and r;
+
+   (ii) For n ~ 2, and for every (al, Yn) E (K*)n, the set of solutions of
+equation (1) is contained in the union of at most C3(n, r) (n - 1 )-dimensional
+linear subspaces of Kn, where C3(n, r ) depends only on n and F.
+   Proof. First we shall prove the implication (i) ~ (ii). By (i), the set of
+non-degenerate solutions of (1) is contained in at most Cl (n, r ) (n - 1)-
+dimensional linear subspaces of Kn. Further, the set of degenerate solutions
+of ( 1 ) is contained in fewer than 2n (n - 1 )-dimensional linear subspaces of
+Kn. This proves (ii).
+   We shall now show that (ii) ~ (i). We shall prove (i) by induction on the
+number of unknowns n of (1). For n                   =
+                                                      1, (i) is trivially true with
+C1(1, F) =       1.  Let   p ?  2, and  suppose  that  (i) has been proved for all
+positive integers n p.          We  shall show that  this implies (i) for n p. =
+
+
+
+
+   By (ii), the set of non-degenerate solutions of ( 1 ) is contained in the union
+of at most C3( p, 0393) ( p - 1 )-dimensional linear subspaces of KP. Let V
+denote one of these subspaces, and consider the non-degenerate solutions
+(x1, ...   ,
+              xp) of ( 1 ) contained in V. There exist yi, ... , yp E K, not all zero,
+such that
+
+                                   identically on V.
+This implies that each solution (x, ,     ...   ,
+                                                    Xp) ~ V of (1) satisfies
+
+
+for some positive integer s with s    p, where 03B4i1,      03B4is are non-zero
+                                                                ...   ,
+
+
+elements of K. For every non-degenerate solution (xl , ... , xp ) of ( 1 ) which
+342
+
+satisfies (13) there is a non-empty subset J of {1,   ...   ,   sl such that
+                                    for each non-empty subset L of J.
+
+
+Now the induction hypothesis implies that the number of tuples (x,, : j E J )
+where (x1,      ...
+                     xp) is a solution of (1) with property (14) is at most
+                      ,
+
+
+C1(|J|, r ) (here 1 JI denotes the cardinality of J). But it follows again from
+the induction hypothesis that the number of non-degenerate solutions of ( 1 )
+with given values for xij( j E J ) is at most C, (p -|J|, 0393). The total number
+of non-degenerate solutions of (1) with property (14) is therefore bounded
+above by C1(|J|, 0393) · C1(p -|J|, 0393). Further, the number of tuples
+(Vt,  ...
+           03B3p) and (03B4i1,
+            ,             ...  ô,,) considered above is at most C3(p, F), and
+                                ,
+
+
+the number of subsets of {1, sl of cardinality j is at most (p). Hence it
+follows that the number of non-degenerate solutions of (1) is at most
+
+
+
+
+This completes the proof of (i).                                                0
+
+   Proof of Theorem 3. We may suppose without loss of generality that K is
+generated over Q by the elements of r. Indeed, if (1) has at most n - 1
+linearly independent solutions then all solutions of (1) are contained in a
+single (n - 1 )-dimensional linear subspace of Kn . Otherwise, if there are n
+linearly independent solutions of ( 1 ) then, by Cramer’s rule, the coefficients
+a, , ... , an of (1) are uniquely determined by the coordinates of these
+solutions and hence belong to the field Q(0393).
+   It follows from Theorem 4 that there exists a finite set Y of elements of
+Kn, depending only on n and r, with the following property: If the set of
+solutions of (1) is not contained in the union of fewer than 2(n+1)! (n - 1)-
+dimensional linear subspaces of Kn, then (LlI’ ... , Lln) is r-equivalent to one
+of the elements of î. Further, denoting by F, the multiplicative subgroup
+of K* generated by F and the coordinates of the elements of Y, we have
+a, , ... , an E FI- It is clear that the group rrf is finitely generated and
+depends only on n and F. For any solution (x1,..., Xn) of (1),
+(a 1 x, , ... , 03B1nxn) is a solution of the equation
+
+
+It follows now from Lemma 1 and the equivalence of Theorem 1 and
+Theorem 3 that the set of solutions of (15) is contained in the union of at
+
+                                                                      COMP 2715-14
+                                                                               343
+
+               (n - 1 )-dimensional linear subspaces of K" . This implies,
+most C4(n, 0393)
+however, that the set of solutions of (1) is also contained in the union of at
+most C4(n, r ) (n - 1 )-dimensional subspaces of K". This completes the
+proof of Theorem 3.                                                         D
+
+  Proof of Theorem 2. We shall proceed by induction on n. For n              1,=
+
+
+
+Theorem 2 is true with C2(1, 0393) = 1. Let 2 be an integer, and suppose
+that the assertion has been already proved for all positive integers n  p. As
+we shall see, this implies Theorem 2 for n - p.
+
+  We may suppose without loss of generality that 03B110 ~ 0 and hence that
+ajo = 1. For every non-degenerate solution (x, , ... , xp) of (3) there exists
+a non-empty subset J of {1, ... , p} such that
+
+
+                                    for each non-empty subset L of J.
+
+
+It follows from Theorem 1 that the number of tuples (xj : j ~ J ) where
+(x, , ... , xp) is a non-degenerate solution of (3) with property (16) is at
+most C1(|J|, F). Further, the induction hypothesis implies that (3) has at
+most C2(p -JJJ, F) non-degenerate solutions with given values for x,
+( j E J), where C2(0, r) = 1. Hence the number of non-degenerate solutions
+of (3) having property (16) is at most C1(|J|, 0393) x C2(p -|J|, 0393). Finally,
+taking into consideration all possible non-empty subsets J of {1,    ...  Pl, we
+                                                                           ,
+
+
+obtain that the number of non-degenerate solutions of (3) is bounded above
+by
+
+
+
+
+This proves Theorem 2.                                                             0
+
+
+§5. Proof of Theorem 6
+We use the notation introduced in §2. In particular, K is a finite extension
+of Ik(t), where Ik is an algebraically closed field of characteristic 0 and t is a
+transcendental element of K over Ik. Further, g denotes the genus of K/Ik,
+and MK the maximal set of additive valuations on K with value group Z.
+Then MK satisfies (8), as well as the Sum Formula:
+
+                      for every a in
+344
+
+Let S be a finite subset of MK of cardinality s. If S    0 (i.e. s 0) then
+                                                                    =           =
+
+
+
+
+(8) implies that the S-units in K are just the elements of lk*. In this case it
+follows from (9) that
+
+
+  03B1’xx1 + ··· + 03B1’nxn =          0 for all solutions of (9) in S-units x, ,   ...   ,   1 XI,,
+
+where 03B1’1, ... , 03B1’n, denote the derivatives of oc,,     Lln, respectively, with
+                                                              ...   ,
+
+
+respect to t. This shows that for S           0 all solutions of (9) are contained in
+                                                =
+
+
+
+
+a single proper subspace of Kn . Therefore, it sufïices to prove Theorem 6 for
+
+non-empty S.
+   By P" (K) we denote the n-dimensional projective space over K, that is the
+collection of lines of the vector space K"+through the origin; these lines in
+K"+’ will be called projective points. The projective point through
+x = (x1,        ...   xn) ~ 0 is denoted by x&#x3E; or (x0: ... : Xn), where
+                      ,
+
+
+
+xo,   ...   ,Xn  are   called the homogeneous coordinates of the projective point;
+they are determined up to a common factor. P"(1k) (n ~ 2) denotes the set
+of lines in K" +’1 through the points in Ikn+1 B{0}. Thus
+
+
+
+
+A projective subspace of Pn(K) is the collection of lines of a linear subspace
+of Kn+1.
+  For each x == (xo,...,xn) ~ Kn+1B{0} and v E MK we put
+
+
+  v(x) =          min (v(xo ),   ...   ,   v(xn)).
+
+Further, for each x&#x3E; E P"(K) we define the height H(x&#x3E;) by
+
+
+
+
+By the Sum Formula, H(x&#x3E;) is well-defined, that is independent of the
+choice of the projective coordinates of x&#x3E;. It is easy to check that
+
+
+
+
+and
+                                                                                345
+
+     Let X be the (n -          1 )-dimensional projective subspace of Pn(K) defined
+by
+
+
+
+For any v = (vo ,       vn) ~ (K*)n+1 and any finite’, non-empty subset S of
+                      ...   ,
+
+
+
+MK, let Y(v) be  the subset  of X defined by
+
+
+
+
+If 03B11 = -v1/v0,..., 03B1n = - vn/v0 then there is a one-to-one relationship
+between the elements of Y(v) and the solutions of the equation
+
+
+
+
+Namely, a solution (y1, ... , Yn) of (17) corresponds to the projective point
+(vo : v1y1 : ... : vnyn) in Y(v). In order to prove Theorem 6, it suffices to
+prove the following
+
+THEOREM 6’. Let K, Ik be as above, and let S be a finite, non-empty subset of
+MK of cardinality s. Thenfor every v E (K*)" + 1 , the set o, f projective points in
+Y(v) is contained in the union of at most
+
+
+
+(n - 2)-dimensional projective subspaces of ye.
+
+  In the proof of Theorem 6’ several lemmas will be needed. The first is a
+combinatorial lemma.
+
+
+
+LEMMA 3. Let B be a real number with 0      B     1, let q ~ 1 be an integer,
+and put R(B) = (1    B)-1BB/(B-1).
+                       -
+
+
+                                   Then there exists a set W of cardinality at
+most max (1, (2B)-1)R(B)q-1, consisting of tuples (rl ,
+                                                             Uq) with 0393j ~ 0
+                                                               ...,
+
+
+forj = 1,   ...q and Li =0393j
+                  ,             B, with the following property: .for every set
+                                       =
+346
+
+ofreal
+there exists a tuple (03931, ... , rq) E 11/ such that
+
+
+
+
+  Proof: Put 1;    =
+                       e-Gj6, ^   =
+                                      e-M. Then 0
+                                               Fj ~ 1 for j = 1,...,q and
+           A. Further, Gj ~ 0393jM for j == 1, ... , q if and only if Fj ~ Ar,
+for j = 1,..., q. Now Lemma 3 follows at once from Lemma 4 of [3].
+                                                                                 D
+
+  For each v   =
+                   (vo,   ...,   vn) E (K*)n +’ and each finite, non-empty subset S
+of MK,put
+
+
+
+The quotient As(v)IH(v) can be considered as some kind of S-defect for v,
+in the sense of Vojta’s conjectures (cf. [14], Chapter 3). As(v) measures, in
+some respect, how far v is away from a tuple of S-units. The quantity As(v)
+will play an important rôle in the proof of Theorem 6’. In the sequel, we fix
+a tuple v == (vo,  ...  vn ) E (K*)n+1 and a finite, non-empty subset S of MK
+                         ,
+
+
+of cardinality s. The next   lemma states that projective points in g(v) cannot
+have large heights.
+
+LEMMA 4. For every x&#x3E; = (x,: ... : xn) E Y(v) with non-vanishing subsums:
+
+  03A3 xj ~ 0 for each proper, non-empty subset J of {0, nl,                   (18)
+
+we have H((x)) x i-n(n 1) {2g + s + As(v)}.
+  Proof. If v(v0) = v(v1) = ··· = v(vn) for all v in MKBS then As(v) = 0
+and v(x0) = ··· = v(xn ) for all (xo : ... :xn ) E Y(v) and v in MKBS.
+Further, we have (x) = (1 : x, lx,: x,, Ixo) where the coordinates
+are  all S-units. Hence Lemma 4 follows at once from Theorem B of
+Brownawell and Masser [1]. Now suppose that there are v in MKBS for which
+v(v0), ... , v(vn) are not all equal, and let S’ be the set of these v. Let s’
+denote the cardinality of S’. For each v in S’ we have, noting that its value
+group is Z,
+                                                                              347
+
+Hence
+
+
+
+
+Now Lemma 4 follows by applying Theorem B of Brownawell and Masser
+[1]in the same way as above, with S ~ S’ instead of S.           D
+
+
+  The next lemma (a higher dimensional "gap principle") is our main tool
+to estimate the number of (n - 2)-dimensional projective subspaces of Jf
+containing the projective points of Y(v) with heights not exceeding some
+given bound.
+
+LEMMA 5. Let B be a real number with nl(n + 1)           B   1, and let P &#x3E; 0.
+Then the set of projective points x&#x3E; of Y(v) with
+
+
+
+
+is contained in the union of at most (n + 1)s{e/(1 - B)Ins-1 (n - 2)-dimen-
+sional projective subspaces of .Yf.
+
+Proof. Let x&#x3E; = (xo: x1: ... : Xn) E Y(v). First we shall show that
+
+
+
+
+Indeed, by the Sum Formula and the definition of the height we have
+
+
+
+
+Further, since x&#x3E; E g(v) we have v(x0/v0) = ··· = v(xnlvn). Thus
+
+
+
+
+Together with (21) and the definition of AS(v) this implies (20). For v E S,
+let iv E {0, ... , n} be a fixed element such that v(xi,) = v(x). Then (20) can
+348
+
+be rewritten as
+
+
+
+
+where i =1 iv is used as an abbreviation for i e {0,           ...n}B{iv}.
+                                                                     ,
+
+
+  We now apply Lemma 3 to (22). We infer that there is a set 1ro of tuples
+            of cardinality at most R(B)m-1 with 0393w ~ 0 for all v e S, i ~ iv
+and LVEs 03A3i~lv0393w == B, such that there is a tuple (0393w)v~S,i~lv e W0 with
+
+
+
+
+It is easy to check that R(B) ~ e/(1 - B) for all B with 0 B              1. Taking
+into consideration that there are at most (n + 1)s possibilities for the tuple
+(iv)v~S, we infer that each (x) = (xo : ... :xn) E Y(v) satisfies at least one
+of at most (n + 1)s(e/(1 - B))ns-1 systems of inequalities of type (23). Hence
+it sufïices to prove that the set of projective points x&#x3E; = (xo : ... :xn) in
+Y(v) satisfying both (19) and (23) for fixed tuples (iv)v~S, (0393w)v~S,i~lv is
+contained in a single (n - 2)-dimensional projective subspace ofjf.
+    Suppose that the projective points in Y(v) satisfying both (19) and (23) for
+some fixed tuples (iv)v~S,              are not contained in a single (n - 2)-
+dimensional projective subspace of X. Then there are x1&#x3E;,              xn&#x3E; in
+                                                                          ...   ,
+
+
+
+,-91(v) satisfying (19) and (23) such that the vectors x, , ... , xn   are  linearly
+independent over K. Suppose that xl = (x,o, ... , xm) for i              1,
+                                                                          -
+                                                                                     n,
+                                                                                    ...   ,
+
+
+and that H(x1&#x3E;) ~ H(x2&#x3E;) ~ ··· H(xn&#x3E;). For each v in MK, let
+
+
+
+
+where1 AIdenotes the determinant of matrix A, and 6 is some permutation
+of (0, ... , n). (6 also acts on 0). Since x1 &#x3E;, ... , xn&#x3E; E x,.1v is indepen-
+dent of a. Further, .1v is independent of the choice of the homogeneous
+coordinates of the projective points x1&#x3E;,       ...   ,xn &#x3E;, respectively. Since
+x1 , ... , xn are linearly independent over K, the determinant in the defini-
+tion of .1v is non-zero. Hence the Sum Formula implies that
+                                                                                 349
+
+We now estimate 0394v from below. First take v E S, and let a be a permutation
+of (0,  ... n) with cr(0) == iv . The determinant in the definition of Av has
+              ,
+
+
+n! terms, each being of the type
+
+
+
+
+where r is some permutation of (1,        ...   ,   n). For one of the permutations r
+we have
+
+
+
+
+But by (23) and H(x03C4(1)&#x3E;) ~ H(x1&#x3E;), we have
+
+
+
+
+Together with (25) this implies that for each v in S,
+
+
+
+
+Hence
+
+
+
+
+    Now take v E MKB S. Let 6 be a permutation of (0,              n) such that
+                                                                   ...   ,
+
+
+
+v(v03C3(0)) v(v) =
+         -
+                   min (v(vo ), ... , v(vn )). Again, there is permutation i of
+                                                              a
+
+(1,... , n) such that (25) holds:
+
+
+
+
+But since                                                           we have
+350
+
+and v(v03C3(0)) - v(v) = 0, so that
+
+
+
+
+This implies that
+
+
+
+
+By combining this inequality with (24) and (25) we infer that
+
+
+
+
+whence
+
+
+
+
+Since by assumption H(x1&#x3E;) ~ P, we obtain
+
+
+
+
+which contradicts the fact that xn&#x3E; satisfies (19). Thus our assumption that
+the projective points in Y(v) satisfying both (19) and (23) do not belong to
+a single (n - 2)-dimensional projective subspace of leads to a contra-
+diction. This completes the proof of Lemma 5.                                  D
+
+
+REMARK. Let K be an algebraic number field. Then it is possible to choose
+a set of multiplicative
+                        valuations {}v~MK on K which are normalized in the
+usual way and which satisfy the Product Formula IIvE MK locl,    -  1. For each
+v in MK, put v(03B1) = log loclv for a E K*, v(0) = oo. Let S be a finite subset
+of MK of cardinality s containing all archimedian valuations. Define the
+height H and the quantity As(v), the set Y(v), and the projective space Yf
+in the same way as for function fields. Then one can derive the following
+analogue of Lemma 5 for algebraic number fields, in essentially the same
+way as for function fields.
+                                                                               351
+
+LEMMA 6. Let B be a real number with nl(n + 1)           B    1, and let P &#x3E; 0.
+Then the set of projective points x&#x3E; of Y(v) with
+
+
+
+
+is contained in the union of at most (n +     1)s(e/( 1 - B))ns-1(n - 2)-dimen-
+sional projective subspaces of X.
+
+  In the algebraic number field case, two other "higher dimensional gap
+principles" have been established recently by J.H. Silverman ([12], Thm. 8)
+and W.M. Schmidt (announced at the Number Theory Conference in
+Budapest, 20-25 July, 1987).
+Proof of Theorein 6’. The projective points (xo: XI: ... : xn) in Y(v) for
+which 03A3j~J xj = 0 for some proper, non-empty subset J of {0,
+                                   1
+                                                                        n}...,
+
+
+
+obviously belong to at most 2n+        (n - 2)-dimensional projective subspaces
+of X. In the sequel we consider the remaining solutions, i.e. those with
+
+  L XI =1= 0 for each proper, non-empty subset J of {0,... , n}.
+  1 c- J
+                                                                               (18)
+
+Let B be a real with n/(n + 1)      B   1 which will be specified later. It
+follows by repeated application of Lemma 5 that for each integer k &#x3E; 0 and
+each Q with
+
+
+
+the set of projective points x&#x3E; of Y(v) with
+
+
+
+
+is contained in the union of at most
+
+
+
+
+(n - 2)-dimensional subspaces of e. Together with Lemma 4 and the fact
+that each x&#x3E; in Pn(K)BPn(Ik) has height ~ 1 we obtain the following:
+352
+
+Let
+
+
+
+
+and let k be the smallest integer such that
+
+
+
+
+Then the set of projective points of Y(v) is contained in the union of at most
+
+
+
+
+(n - 2)-dimensional projective subspaces of X. (Here we included also the
+solutions with certain vanishing subsums). We choose
+
+
+
+
+Then
+
+
+
+
+Further, since s ~ 1,
+                                                                            353
+
+In view of (27) and (29) this implies that
+
+
+
+
+Now a straightforward computation shows that the number in (28) is
+bounded above by
+
+
+
+
+This completes the proof of Theorem 6’.                                       0
+
+
+
+
+Appendix
+In this Appendix we shall prove Lemma 1 of §3 in the general case, suppos-
+ing that this Lemma is true in the algebraic number field case. Let F be a
+finitely generated multiplicative subgroup of the group of non-zero elements
+of a field of characteristic 0, and let K be the smallest subfield containing r.
+Then K is finitely generated over Q and has finite transcendence degree over
+Q, q say. By the equivalence of Theorem 1 and Theorem 3 shown in §4, it
+sufHces to prove that the set of solutions of the equation
+
+
+
+
+is contained in the union of at most finetely many (n - l)-dimensional
+linear subspaces of K" . We shall prove this assertion by induction on the
+transcendence degree q.
+   If q = 0, then our assertion follows from Lemma 1 in the algebraic
+number field case (cf. [2], [11]) and from the equivalence of Theorem 1 and
+Theorem 3. Suppose that our assertion holds for all q       p, where p ~ 1.
+Assume that K has transcendence degree p. There is a subfield K’ in K for
+which K/K’ has transcendence degree 1. Denote by Ik the algebraic closure
+354
+
+of K’, and by L the composite of the fields K and Ik (in a fixed algebraic
+closure of K). Then L is a function field with constant field Ik. By the
+induction hypothesis, the solutions (xl ,         x" ) of (A) with x1,
+                                                 ...   ,                    xn ~...   ,
+
+
+T n lk* are contained in only finitely many (n - 1)-dimensional linear
+subspaces of K". Further, by Theorem 6, noting that r can be contained in
+the group of S-units for some finite set of valuations S on L, the solutions
+(x, , ...  xn) of (A) for which at least one of x, , ... , xn does not belong to
+            ,
+
+
+r n lk* are contained in finitely many (n - 1 )-dimensional linear subspaces
+of L" . But this implies that the solutions in question belong to finitely many
+(n - 1 )-dimensional linear subspaces of Kn. Thus our assertion is proved
+for q - p.                                                                                0
+
+
+
+Acknowledgements
+J.H. Evertse was supported by the Netherlands Organization for the
+Advancement of Pure Research (Z.W.O.). K. Gyôry was supported in part
+by Grant 273 from the Hungarian National Foundation for Scientific
+Research. We thank the referee for his helpful suggestions and comments.
+
+
+References
+
+ 1. W.D. Brownawell and D.W. Masser: Vanishing sums in function fields. Proc. Cambridge
+    Philos. Soc. 100 (1986) 427-434.
+ 2. J.H. Evertse: On sums of S-units and linear recurrences, Comp. Math. 53 (1984) 225-244.
+ 3. J.H. Evertse: On equations in S-units and the Thue-Mahler equation. Invent. Math. 75
+    (1984) 561-584.
+ 4. J.H. Evertse: On equations in two S-units over function fields of characteristic 0. Acta
+    Arith. 47 (1986) 233-253.
+ 5. J.H. Evertse, I. Gaál and K. Györy: On the numbers of solutions of decomposable
+    polynomial equations, to appear.
+ 6. J.H. Evertse and K. Györy: On unit equations and decomposable form equations. J.
+    Reine Angew. Math. 358 (1985) 6-19.
+ 7. J.H. Evertse, K. Györy, C.L. Stewart and R. Tijdeman: S-unit equations and their ap-
+    plications. In: New Advances in Transcendence Theory. Cambridge, to appear.
+ 8. J.H. Evertse, K. Györy, C.L. Stewart and R. Tijdeman: On S-unit equations in two
+    unknowns. Invent. Math., to appear.
+ 9. M. Laurent: Equations diophantiennes exponentielles. Invent. Math. 78 (1984) 299-327.
+10. R.C. Mason: Norm form equations I. J. Number Theory 22 (1986) 190-207.
+11. J. van der Poorten and H.P. Schlickewei: The growth conditions for recurrence sequen-
+    ces. Macquarie Univ. Math. Rep. 82-0041, North Ryde, Australia, (1982).
+
+12. J.H. Silverman: Integral points on abelian surfaces are widely spaced, Comp. Math. 61
+   (1987) 253-266.
+13. R. Tijdeman and Lianxiang Wang: Simultaneous weighted sums of elements of finitely
+    generated multiplicative groups, to appear.
+14. P. Vojta: Diophantine Approximations and Value Distribution Theory. Lecture Notes in
+    Mathematics 1239, Springer Verlag, Berlin (1987).
+15. J.F. Voloch: Diagonal equations over function fields. Bol. Soc. Bras. 16 (1985) 29-39.
+

@@ -23,8 +23,8 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Tier 0 throughout. **Implication direction: equivalent.**
 **Bridge obligation:**
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 0, read
-live at writing) plus infinite Ramsey for pairs (the Podelski–Rybalchenko
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 1, read
+live) plus infinite Ramsey for pairs (the Podelski–Rybalchenko
 transition-invariant gluing, classical) — one short lemma if promoted.
 
 **The statement.** Let `NR(n)` be the first iterate exceeding `n`

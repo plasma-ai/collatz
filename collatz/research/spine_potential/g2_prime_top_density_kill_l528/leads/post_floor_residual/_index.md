@@ -258,7 +258,7 @@ distinct values and any nondecreasing envelope Phi with
 x_n + 1 <= Phi(n) satisfies 2^K + 2 <= Phi(p_w(K)) for every K >= 1;
 its contrapositive (that card's exclusion law) fires from SOME K.
 Applied directly to the residual's fixed enemy orbit (distinctness from
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 0;
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i), tier 1;
 the enemy's own running height maximum as Phi), it gives, with no
 intermediary and losslessly:
 

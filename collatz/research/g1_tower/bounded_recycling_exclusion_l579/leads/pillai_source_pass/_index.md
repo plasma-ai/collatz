@@ -111,7 +111,7 @@ ladder]].**
   [[library/yu_1989_linear_forms_padic_logarithms/theorem_1|Yu (1989), Theorem 1]];
   Yu 1989 removes the independence condition "with more or less the same
   constants"), Schinzel 1967 (Lemma 2.5), Waldschmidt 1980 (Lemma 2.4).
-  Rhin 1987 is already in-corpus as L328 (tier 0) — no import needed.
+  Rhin 1987 is already in-corpus as L328 (tier 1) — no import needed.
 
 ## Mapped onto the assembly (facts a consumer needs)
 

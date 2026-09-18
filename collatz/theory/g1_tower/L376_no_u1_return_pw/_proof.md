@@ -53,8 +53,8 @@ prefix quoted; `evidence/main.py`):
   (> 10^100). The fence is Q_57 := q_217 - 1.
 - The first partial quotient exceeding 55 is **a_218 = 100** (kappa
   degrades to 102 beyond q_217), then a_230 = 964 (966 beyond
-  q_229), then a_243 = 88; the 966 ladder step holds only to q_329
-  (a_330 = 2436).
+  q_229), then a_243 = 88, then a_267 = 75; the 966 ladder step
+  holds only to q_329 (a_330 = 2436).
 - **kappa = 57 is integer-optimal below the fence:** 56 fails at the
   binding site q_13 = 190537 — the slot-local constant there is
   c_13 = 56.394 (certified bracket), so

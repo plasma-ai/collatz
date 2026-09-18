@@ -6,7 +6,7 @@ factorization x_{r_j}+1 = (n+1)2^{rho_j}P_j with a finite even-step bank
 -- which L647 carries in its HYPOTHESES BANK as a *tier-0 composition*.
 This script checks a replacement chain that needs only proved ledger rows:
 
-    MASTER (L647 CONVENTIONS, Terras vocabulary, L10(a')/L115(i), tier 0):
+    MASTER (L647 CONVENTIONS, Terras vocabulary, L10(a') tier 1, L115(i) tier 0):
         2^{N_j} x_{r_j} = 3^{D_j} n + c_j
     deposit recursion (L647 CONVENTIONS, pure algebra):
         c_{j+1} = 3^{d_{j+1}} c_j + 2^{N_j}(3^{d_{j+1}} - 2^{d_{j+1}})

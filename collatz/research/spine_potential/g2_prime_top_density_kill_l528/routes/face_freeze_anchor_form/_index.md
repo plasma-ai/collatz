@@ -181,9 +181,9 @@ never empty. The two block conditions combine into the single congruence
 multiplier and exact 2-power division, so each block cuts exactly one nested
 refinement class; the realizing seed is `x_0 = 2^{delta_0} m_0 - 1`. This is
 the anchor-coordinate form of the parity-prefix realization the corpus already
-holds at tier 0 ([[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′);
+holds ([[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′), tier 1;
 the local Terras bijection of
-[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i)) — the
+[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i), tier 0) — the
 `(d,g)` prefix is the run-form parity word `1^{delta_0}0^{gamma_0}...`, and
 the moduli agree — transported to THEOREM U's coordinates; no novelty is
 claimed for the mechanism. Its consequence here is the fence: **every finite

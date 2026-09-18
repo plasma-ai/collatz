@@ -81,7 +81,7 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
    The single-seam component is landed stronger than posed:
    [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587]]
    (candidate proof awaiting audit, `depends_on: [L328, L372]` —
-   tier-0 inputs only) closes it at EVERY magnitude
+   L328 tier 1, L372 tier 0, read live) closes it at EVERY magnitude
    mu <= mu_max(j), not just mu = 2, with every mu >= 2 word
    letter-invalid — zero cycle-exclusion content above the unit
    case, and the shell's true difficulty index shown to be the seam

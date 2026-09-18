@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-09-18T04:50:52Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -449,7 +449,7 @@ Tier 0.
 liminf p_w(N)/N < kappa = 1/(log2(3)-1) forces the 2-adic seed
 nu(w) to have infinitely many nonzero binary digits -- TIF*'s
 obligation discharged on the sub-kappa stratum, H1 removed
-(carriers: L260(T1) tier 0, L29(i) tier 0). Grammar-side per
+(carriers: L260(T1) tier 0, L29(i) tier 1). Grammar-side per
 tail_fed_floor_instrument's steer. The rotation join extends the
 kill to two-boundary rotation words at every drift s in (0, 1/2),
 conditional on the escape-floor's audit debt. Tier 0.

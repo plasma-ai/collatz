@@ -93,13 +93,13 @@ statement shells; no tier rides any of them.
    freshness and the scoped LOCK clause of
    [[theory/g1_tower/L381_u2_collar/_index|L381]] to show that H1 forces
    re-anchorings at a rate incompatible with L305/L521's budget.  L378--L381
-   and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] are tier 0, but
-   their closing conclusions are cycle, mantissa-return, or conditional
-   statements; L379 says expressly that it proves nothing about divergent
-   orbits.  L428 is open and has had no whole-statement adversarial pass, so it
-   is not a held link.  First construction: write pd as the suffix-record
-   condition for \(B_k=3a_k-2k\) and thread records through odd runs.  The
-   calculation carried by the
+   are tier 0 and [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
+   is tier 1, but their closing conclusions are cycle, mantissa-return, or
+   conditional statements; L379 says expressly that it proves nothing about
+   divergent orbits.  L428 is open and has had no whole-statement adversarial
+   pass, so it is not a held link.  First construction: write pd as the
+   suffix-record condition for \(B_k=3a_k-2k\) and thread records through
+   odd runs.  The calculation carried by the
    [[research/spine_potential/g1_tower_kill_l527/routes/anchor_clearance_reduction/_index|anchor_clearance_reduction
    route]] pins the resulting currency:
    for a canonical anchor at time \(r\), depth \(d\), and first-even time

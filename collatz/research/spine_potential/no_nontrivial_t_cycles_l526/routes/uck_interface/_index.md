@@ -27,7 +27,8 @@ A reformulation route: the exact interface statement any g3 instrument
 must output for the composition to the kill to go through, posed as a
 statement in its own right. Implication direction: **equivalent** (to the
 claim above the corner frontier, given the held legs named below).
-Tier-0 throughout; tiers read live from `collatz/lemmas.md`.
+Tier-0 throughout except L328 (tier 1); tiers read live from
+`collatz/lemmas.md`.
 
 ## The interface statement
 
@@ -40,7 +41,7 @@ floor `X0`): no odd integer `n` with `X0 < n <= 0.49 K (3^K/Delta)` has
 schema whose validity at every live cell follows simultaneously from
 finitely many inequalities in the cell's convergent data, closed for all
 sufficiently large cells by the effective irrationality measure
-([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 0) and by
+([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1) and by
 finite exact checks below the crossover.
 
 ## The composition algebra (why m vanishes)
@@ -66,7 +67,7 @@ cells are the Ostrowski ladder
 [[theory/g0_cycles/L188_ostrowski_anchor_dichotomy/_index|L188]], tier 0, within
 their certified ranges -- scope qualification carried), with growth fenced
 to power-spaced corners by
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0).
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1).
 
 ## Bridge obligation (the route's standing rests on this, not just the reformulation)
 

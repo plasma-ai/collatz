@@ -22,8 +22,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L4 | [conditional cycle length floor](theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md) | g0_cycles | proved | 0 |  |
 | L5 | [real relaxation barrier](theory/g0_cycles/L5_real_relaxation_barrier/_index.md) | g0_cycles | proved | 0 |  |
 | L6 | [cycle algebra package](theory/g0_cycles/L6_cycle_algebra_package/_index.md) | g0_cycles | proved | 0 |  |
-| L9 | [bad set structure](theory/g2_divergence/b1/L9_bad_set_structure/_index.md) | g2_divergence | proved | 0 |  |
-| L10 | [parity words above floor](theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md) | g2_divergence | proved | 0 |  |
+| L9 | [bad set structure](theory/g2_divergence/b1/L9_bad_set_structure/_index.md) | g2_divergence | proved | 1 |  |
+| L10 | [parity words above floor](theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md) | g2_divergence | proved | 1 |  |
 | L11 | [divergent aperiodic parity](theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index.md) | g2_divergence | proved | 0 |  |
 | L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 0 |  |
 | L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 0 |  |
@@ -41,7 +41,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L26 | [schema v1 reduction](theory/spine_potential/L26_schema_v1_reduction/_index.md) | spine_potential | proved | 0 | `Collatz.L26.claim` |
 | L27 | [schema v1 impossibility](theory/spine_potential/L27_schema_v1_impossibility/_index.md) | spine_potential | proved | 0 |  |
 | L28 | [excursion obstruction 105](theory/spine_potential/L28_excursion_obstruction_105/_index.md) | spine_potential | proved | 0 |  |
-| L29 | [divergence dichotomy](theory/wall/foundations/L29_divergence_dichotomy/_index.md) | wall | proved | 0 |  |
+| L29 | [divergence dichotomy](theory/wall/foundations/L29_divergence_dichotomy/_index.md) | wall | proved | 1 |  |
 | L30 | [golden mean conjugacy](theory/wall/foundations/L30_golden_mean_conjugacy/_index.md) | wall | proved | 0 |  |
 | L31 | [divergent boundary conditions](theory/wall/foundations/L31_divergent_boundary_conditions/_index.md) | wall | proved | 0 |  |
 | L32 | [class a statistics](theory/g2_divergence/b2/L32_class_a_statistics/_index.md) | g2_divergence | proved | 0 |  |
@@ -320,7 +320,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L325 | [divclose equivalence package](theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md) | g2_divergence | proved | 0 | `Collatz.L325.claim` |
 | L326 | [mod3 sieved packing cap](theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md) | g2_divergence | proved | 0 |  |
 | L327 | [occupancy criterion capacity](theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index.md) | g2_divergence | proved | 0 |  |
-| L328 | [rhin87 effective measure](theory/g1_tower/L328_rhin87_effective_measure/_index.md) | g1_tower | proved | 0 |  |
+| L328 | [rhin87 effective measure](theory/g1_tower/L328_rhin87_effective_measure/_index.md) | g1_tower | proved | 1 |  |
 | L329 | [inblock dwell rigidity](theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md) | g2_divergence | proved | 0 |  |
 | L330 | [entry crossing run ledger](theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md) | g2_divergence | proved | 0 |  |
 | L331 | [prepayment ledger](theory/wall/wallb/connector/L331_prepayment_ledger/_index.md) | wall | open |  |  |
@@ -349,7 +349,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L372 | [area1 shell](theory/g0_cycles/L372_area1_shell/_index.md) | g0_cycles | proved | 0 |  |
 | L374 | [m92 free kills](theory/g0_cycles/L374_m92_free_kills/_index.md) | g0_cycles | proved | 0 |  |
 | L375 | [c1 kernel](theory/g0_cycles/L375_c1_kernel/_index.md) | g0_cycles | proved | 0 | `Collatz.L375.claim` |
-| L376 | [no u1 return pw](theory/g1_tower/L376_no_u1_return_pw/_index.md) | g1_tower | proved | 0 |  |
+| L376 | [no u1 return pw](theory/g1_tower/L376_no_u1_return_pw/_index.md) | g1_tower | proved | 1 |  |
 | L377 | [u1 residual collapse](theory/g1_tower/L377_u1_residual_collapse/_index.md) | g1_tower | proved | 0 |  |
 | L378 | [consecutive germ empty](theory/g1_tower/L378_consecutive_germ_empty/_index.md) | g1_tower | proved | 0 |  |
 | L379 | [break rewrite dissolved](theory/g1_tower/L379_break_rewrite_dissolved/_index.md) | g1_tower | proved | 0 |  |
@@ -461,7 +461,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L608 | [occupancy residue pincer](theory/spine_potential/L608_occupancy_residue_pincer/_index.md) | spine_potential | proved | 0 |  |
 | L609 | [lifetime occupancy density](theory/spine_potential/L609_lifetime_occupancy_density/_index.md) | spine_potential | proved | 0 |  |
 | L610 | [two run hop ceiling](theory/g1_tower/L610_two_run_hop_ceiling/_index.md) | g1_tower | proved | 0 |  |
-| L611 | [ess uniform count import row](theory/g1_tower/L611_ess_uniform_count_import_row/_index.md) | g1_tower | proved | 0 |  |
+| L611 | [ess uniform count import row](theory/g1_tower/L611_ess_uniform_count_import_row/_index.md) | g1_tower | proved | 1 |  |
 | L612 | [low low hop census](theory/g1_tower/L612_low_low_hop_census/_index.md) | g1_tower | proved | 0 |  |
 | L613 | [pair uniform census rate](theory/g1_tower/L613_pair_uniform_census_rate/_index.md) | g1_tower | proved | 0 |  |
 | L614 | [supply side positional saturation](theory/g1_tower/L614_supply_side_positional_saturation/_index.md) | g1_tower | proved | 0 |  |

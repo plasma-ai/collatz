@@ -47,7 +47,7 @@ statement: |
   PredTree(m) = {n in Z_{>=1} : the C-orbit of n passes through m}.
   [map: C, with the T and Syr bridges of part (0) in-statement]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -131,30 +131,59 @@ L9 as the foundation of its bad-set lane: the object B, its floor, and
 the orbit-minimum bridge every divergence claim in the area stands on]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green in quick and full modes,
-and recorded by its author (tier 0). This card describes a fresh-context
-refutation review -- statement audited clause-by-clause against the row
-of record, the proof re-derived hostilely part by part, the evidence
-mutation-tested for teeth, the honesty prose audited against the
-recorded attack history, and an original off-floor prefix attack (the
-map bridge exercised on fixed-step orbit prefixes not cut at 1, across
-random, small, and floor-boundary seeds) -- that failed to refute the
-claim. The review's two evidence-precision findings (a tautological
-cut-at-1 minima comparison; an over-broad cousin-cycle check
-description) are repaired in the evidence as it stands. No record of
-that review (revision, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+[_proof.md](_proof.md); machine evidence green in quick and full modes. Tier 1
+by the retained record
+[[theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]]:
+at revision a9fa24a6a the whole statement -- parts (0), (a), (b), (c), (d) with
+the in-statement convention -- and the proof survived an independent
+fresh-context refutation-charge review (reviewer: fresh-context session, Claude
+Fable 5.1; `report.md`), which returned **refutation-failed** after thirteen
+attacks: clause-by-clause re-derivation of every part, the map bridge and its
+dip agreement computed on fixed-step prefixes not cut at 1 across 307 seeds,
+300 random above 2^68 with floor-boundary and small values among them, the (d)
+equivalence and predecessor-tree union identity on the inhabited 3n-1 cousin,
+the evidence rerun in both modes, and ten planted mutants of `main.py`. A
+separately spawned fresh-context grader (Claude Fable 5.1; `grade.md`) graded
+the report **PASS** and asserted tier 1 for L9 at a9fa24a6a; this card records
+the tier citing that grade and asserts none of its own. The reviewed text is
+the current text: the statement, proof and `evidence/main.py` are unchanged
+since a9fa24a6a, and the filing changed on this card only the `tier:` field,
+this paragraph and the Roadmap (the evidence index gained the `verify/` row).
+The review's four findings are precision items, none load-bearing: the floor
+clause "every n <= 2^68 reaches 1 under C" is literally stronger than the
+source statement the Barina card records (strict endpoint, descent semantics;
+two elementary steps bridge them), "min B > V" needs a reading at B empty, and
+two evidence legs (the minima conjunct of the (0)(iii) leg; the cousin
+structure and closure sub-checks) have no failing input because (a), (c), (d)
+hold for every deterministic map. None of these repairs is made at the filing;
+any later edit is a post-review clarification dated by its revision here. Part
+(b), and hence the > V clauses of (c) and (d), stay conditional on the
+in-statement literature hypothesis that every n <= 2^68 reaches 1 under C
+(Barina 2020), which the review assumed and did not certify; the audit warrants
+the implication. Consumed rows: none (`depends_on: []`; L25 is a cross-filing,
+not a premise). Filing order: L10 (`depends_on: [L9]`) holds a graded
+acceptance at the same revision whose tier 1 takes effect only with L9 at tier
+at least 1 without a stale mark; L9 is promoted first by this record and L10
+second, and both cards record the order. An earlier fresh-context refutation
+review, described on this card before the filing (an off-floor prefix attack on
+the map bridge; two evidence-precision findings -- a tautological cut-at-1
+minima comparison and an over-broad cousin-cycle check description -- repaired
+in the evidence as it stands), left no retained record and confers nothing; the
+review of record is the one filed above.
 
 ## Roadmap
 
-The delivered structure theory and the described scrutiny are folded
-into Standing. The verification record and one mathematical gap
+The delivered structure theory and the review of record are folded into
+Standing. The review's optional precision repairs and one mathematical gap
 remain:
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [ ] Optional, named by the grade (conditions 4 and 5): write the strict
+  endpoint and descent semantics of the Barina source and the two steps that
+  bridge them to the floor clause (F1); give "min B > V" a reading at B empty
+  (F2); make the (0)(iii) evidence leg compare the C-prefix minimum with the
+  T-prefix minimum (F3) and label the cousin structure and closure legs as
+  demonstrations (F4). Any such edit is dated by its revision in Standing,
+  the reviewed text being a9fa24a6a.
 - [ ] Prove density(B) = 0 through the predecessor-tree decomposition of (d) --
   [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
   (re-aimed; the residue-class/scaled-cutoff format is closed inside it).

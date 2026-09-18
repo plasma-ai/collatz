@@ -50,7 +50,7 @@ status: proved
 tier: 0
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T04:30:00Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2
@@ -113,10 +113,11 @@ beyond it.
 ## Current standing
 
 Proved as repaired, author-recorded at tier 0, with a graded independent
-review on file whose tier-1 acceptance is not in force while two of its
-premises read tier 0. Two fresh-context reviews of the repaired statement at
-subject revision bfff36c3 are retained under this claim's
-`evidence/verify/`. The first,
+review on file whose tier-1 acceptance was written conditional on its
+premises' tiers, so the condition governs and the acceptance stays out of
+force while two of the named premises read tier 0. Two fresh-context reviews
+of the repaired statement at subject revision bfff36c3 are retained under
+this claim's `evidence/verify/`. The first,
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/_index|refutation_review_bfff36c3_cycle1/]],
 is a focused record carrying no tier: the reviewer (fresh-context session,
 Claude Fable 5.1) returned refutation-failed, and the grader (separately
@@ -142,10 +143,12 @@ read proved at tier 1 with no stale mark at filing. At filing L577 and L579
 so read, but L379 -- THEOREM U, load-bearing for both parts -- reads tier 0
 (lowered by 5155ab64 for want of a retained record of its own; at bfff36c3
 it read tier 1), and L579 now reads tier 0 as well (lowered for want of a
-retained record of its own; at a9fa24a6a it read tier 1), so the
-acceptance is not in force and the row stays author-recorded until L379
-and L579 return to tier at least 1 or a separate decision record rules;
-the filing page records the rows read. The reviewed text is the current
+retained record of its own; at a9fa24a6a it read tier 1). The grade was
+written conditional on those tiers, so the condition governs: the
+acceptance stays out of force while the named premises L379 and L579 read
+tier 0, and the row stays author-recorded until both return to tier at
+least 1 or a separate decision record rules; the filing page records the
+rows read. The reviewed text is the current
 text of the statement: the statement field is
 unchanged since bfff36c3 (the lowering commit 5155ab64 changed only
 standing prose and one tier gloss); `_proof.md` differs from the reviewed
@@ -213,11 +216,13 @@ sentence is pinned to its colon clause's narrow reading in the statement.
   record of standing (verdict refutation-failed; grade PASS asserting tier
   1, R-1 outright and R-2 as the explicit conditional on L579(iv)), with
   the reviewer's legs as runnable files.
-- [ ] Tier 1 in force: the grade's acceptance requires L379, L577 and L579
-  proved at tier 1 with no stale mark; L379 reads tier 0 in the live ledger,
-  as it did at filing, and L579 reads tier 0 since its own lowering (at
-  a9fa24a6a it read tier 1), so the row stays author-recorded until both
-  return to tier at least 1 (or a separate decision record rules).
+- [ ] Tier 1 in force: the grade was written conditional on L379, L577 and
+  L579 reading proved at tier 1 with no stale mark, so the condition
+  governs; L379 reads tier 0 in the live ledger, as it did at filing, and
+  L579 reads tier 0 since its own lowering (at a9fa24a6a it read tier 1), so
+  the acceptance stays out of force while they read tier 0 and the row stays
+  author-recorded until both return to tier at least 1 (or a separate
+  decision record rules).
 - [ ] Reconcile `depends_on`: L428 is attribution only (the proof
   re-derives the cofactor law from THEOREM U); drop it to bare-id prose or
   document a substantive consumption.

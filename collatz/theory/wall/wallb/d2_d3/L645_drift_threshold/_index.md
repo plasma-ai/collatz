@@ -311,9 +311,9 @@ rigidity) and L261 (tier 0, author-recorded, kernel declaration
 retained, the certified CF ladder) are the terrain the previous
 route needed and this one does not: T1-T6 consume no
 continued-fraction data and no irrationality measure, so
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
-author-recorded) is not consumed at all — the substantive content of
-the Case-A reduction.
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1)
+is not consumed at all — the substantive content of the Case-A
+reduction.
 [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]]
 (tier 0, author-recorded) prices the sign consumption: the +1 of
 3n+1 enters T1 as the +1 in the drift recurrence's numerator; on

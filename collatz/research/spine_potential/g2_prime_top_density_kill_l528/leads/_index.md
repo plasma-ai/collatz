@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-18T01:51:10Z
+updated: 2026-09-18T05:38:06Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -245,8 +245,8 @@ windowed band-count, gated by the profiles' dimension sum.
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving/]]: Lead: the per-window census upgrades the FORCED convergent ledger
 from exponent 1 to a power saving — sum (2^{N_j}/3^{D_j})^s <
 infinity for every s > 138/139 (sharp Chernoff exponent) on every
-divergent positive T-orbit. Carried by MASTER (tier 0 through
-L10/L115) and FLOOR (tier 2) only, no L647 bank consumed; no
+divergent positive T-orbit. Carried by MASTER (tier 0 through L115;
+L10 reads tier 1) and FLOOR (tier 2) only, no L647 bank consumed; no
 band-lock at any c < 139/138.
 Strongest consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely —
 L565's CONCLUSION with no L565 hypothesis, retiring its financing

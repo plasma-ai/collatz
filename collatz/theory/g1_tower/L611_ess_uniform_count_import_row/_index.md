@@ -44,10 +44,10 @@ statement: |
   an onset index, or the location of any exceptional solution.
   [map: none consumed -- pure Diophantine import row]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-18T04:20:00Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row
@@ -198,47 +198,74 @@ python3 \
   collatz/theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py
 ```
 
-The source theorems remain imported facts; an independent fresh-context
-reviewer must audit the transcription and every hypothesis before this row
-is consumed outside its authoring chain.
+The source theorems remain imported facts.  The independent fresh-context
+review of the transcription and every hypothesis is on file under
+`evidence/verify/refutation_review_73184abac/`, whose page gives the rerun
+lines of the reviewer's leg; see Current standing.
 
 ## Current standing
 
-Proved as repaired, author-recorded (tier 0) — the card above is the
-repaired card; the refuted verdict attaches to the pre-repair card only.
-The batch dependency-ordered verification pass of record (freeze pin
-837cce4d) adjudicated the pinned card refuted-as-stated, graded and
-accepted in the commissioning chain, not by the author, on exactly one
-defect, quoted: "On PDF page 2,
-equation (1.3) literally quantifies nonempty I ⊆ {1,…,r}, whereas ESS
-and L611 require I ⊆ {1,…,n}.  This is an evident source typo, not a
-counterexample to ESS, but silently repairing it makes the card's
-source-fidelity consequence false as written."  The repair executes
-exactly that shape: the "same nondegeneracy convention … no discrepancy
-remains" sentence is replaced by the exact convention-seam disclosure in
-the seam audit above.  The pass's verdict keeps the rest standing,
-quoted: "This verdict does not refute ESS Theorem 1.1, the
-Evertse--Győry precursor, the displayed B_W specialization, or the row's
-count-only scope; those survived the stated attacks."  The pass's keeper
-harness is adopted under `evidence/verify/` (structurally disjoint:
-prime-factor synthesis and a balanced product tree, fraction-free rank
-elimination, closed-form anchor generation; three named failing inputs);
-it is the only verification record retained on this card, and a
-refuted-as-stated record of the pre-repair card warrants no tier for the
-repaired row.  This card describes a batch post-repair re-verification
-of the repaired row at subject revision 73184abac (an isolated blind
-pass) that adjudicated the row REFUTATION-FAILED whole — the
-carrier-seam disclosure matches the authenticated sources, the ESS and
-Evertse–Győry transcriptions and specialization survived, all
-reproducibility notes reran as stated, and no load-bearing dependency
-was found.  No report, grade or acceptance record of that
-re-verification is retained under `evidence/verify/`, so it confers
-no tier: the row read tier 1 through a9fa24a6a on the strength of that
-re-verification and is author-recorded at tier 0 for want of a retained
-record.  The author's own statement-fidelity pass, recorded with the
-repair, traced every quantifier, hypothesis, and constant in the
-repaired statement to its source-transcription or evidence line, with no
-orphan claims.  The statement field is unchanged since 73184abac.
+Proved, tier 1 — the repaired card above survived an independent
+fresh-context adversarial verification charged to refute it, and the
+record is retained under
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/_index|evidence/verify/refutation_review_73184abac/]]:
+the batch dependency-ordered post-repair pass (L591, L610, L611, L612,
+L613; L611 third, with no batch-internal premise), an isolated
+fresh-context reviewer reading only bytes at pin
+`73184abac139bc17170eb233fae1fc499986b086`, adjudicated this row
+refutation-failed whole — "The repaired carrier-seam disclosure matches
+the authenticated sources, the ESS and Evertse--Győry transcriptions and
+specialization survived, all reproducibility notes reran as stated, and
+no load-bearing dependency was found" — and its report (`report.md`:
+Header, Independence, L611 (a)–(e) and Verdict) and structurally
+disjoint leg `verify_l611_repair.py` with its run sheet are filed there.
+The tier rests on the grade of that report by a separately spawned
+fresh-context grader (Claude Fable 5.1; `grade.md`), distinct from the
+author and the reviewer: PASS, asserting tier 1 after re-deriving the
+transcription, the carrier seam and the `B_W` substitution against the
+held sources and rerunning every leg, in force under five refiling
+conditions that this filing meets; the reviewer's model is not
+disclosed.  `depends_on` is empty, so no premise tier gates the
+acceptance and no filing order was needed.  The card asserts no tier of
+its own: the author's own earlier booking of tier 1 on the same report
+is void, and the root seat's countersign of that booking (the root seat
+is the parent of the author's node in the node tree; it did not author
+the claim, did not commission the reviewer, and did not write the
+report) is retained as the earlier non-author confirmation, filed as
+`countersign.md`; the row read tier 1 on that booking and its root
+countersign through a9fa24a6a, was lowered to tier 0 at d27d5376c for
+want of a retained record, and returns to tier 1 at this filing on the
+grade.  The reviewed text is the card at 73184abac, then under `math/`;
+the `statement:` field is byte-identical to it.  Card prose outside the
+statement changed after the review: the source pins became library-card
+links, `evidence/main.py` was reduced when its digest checks moved to
+the library cards' provenance lines (with `evidence/assets/SHA256SUMS`
+and the cached `results.json` removed), and this section records the
+pass; the reviewer's leg passes on the pinned card and on this one.
+
+History, kept for the record and not the warrant for the current text.
+The pre-repair card was adjudicated refuted-as-stated by the earlier
+batch pass at freeze pin 837cce4d, graded and accepted in the
+commissioning chain, not by the author, on exactly one defect, quoted:
+"On PDF page 2, equation (1.3) literally quantifies nonempty
+I ⊆ {1,…,r}, whereas ESS and L611 require I ⊆ {1,…,n}.  This is an
+evident source typo, not a counterexample to ESS, but silently repairing
+it makes the card's source-fidelity consequence false as written."  The
+repair executed exactly that shape: the "same nondegeneracy convention …
+no discrepancy remains" sentence was replaced by the exact
+convention-seam disclosure in the seam audit above.  That pass's verdict
+kept the rest standing, quoted: "This verdict does not refute ESS
+Theorem 1.1, the Evertse--Győry precursor, the displayed B_W
+specialization, or the row's count-only scope; those survived the stated
+attacks."  Its keeper harness is adopted as `evidence/verify/main.py`
+(structurally disjoint: prime-factor synthesis and a balanced product
+tree, fraction-free rank elimination, closed-form anchor generation;
+three named failing inputs); a refuted-as-stated record of the
+pre-repair card warrants no tier for the repaired row, and the keeper is
+not this row's record.  The author's own statement-fidelity pass,
+recorded with the repair, traced every quantifier, hypothesis, and
+constant in the repaired statement to its source-transcription or
+evidence line, with no orphan claims.
 
 The source bytes and finite specializations are checked; the published
 theorem is consumed as published and has not been independently proved
@@ -252,12 +279,19 @@ in this corpus.
   the carrier's eq (1.3) index-set seam disclosed in place of the false
   "no discrepancy remains" note; the pass's keeper harness adopted
   under evidence/verify/.
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review of the repaired row
-  naming its subject revision, paths and verdict, graded by a separate
-  grader (`depends_on` is empty, so no premise tier gates the filing).
-  The post-repair re-verification described in Standing has none here;
-  the retained harness is the pre-repair pass's leg, not a report.
+- [x] Independent fresh-context verification of the repaired row:
+  refutation-failed under the batch dependency-ordered post-repair pass
+  at pin `73184abac`, graded PASS with tier 1 asserted by a separately
+  spawned grader (`depends_on` is empty, so no premise tier gated the
+  filing); the report, the reviewer's leg with its run sheet and inputs,
+  the grade, and the root seat's countersign of the earlier booking are
+  retained under `evidence/verify/refutation_review_73184abac/`.
+- [ ] A further review cycle itemizes the four checklist patterns added
+  to `wiki/verification.md` after the pin (extremal claims in the
+  claim's own units, a composition inherits its unproved premises,
+  verifier quotations are claims, a cache-reading gate is defective),
+  which the grade checked itself and names as an observation, not a
+  condition.
 - [ ] Place the Evertse–Győry and Evertse 2004 frozen bytes on the
   library shelf if the parent elects to carry them.
 

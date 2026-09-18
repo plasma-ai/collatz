@@ -37,7 +37,7 @@ depends_on:
   - L9
   - L40
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T05:17:27Z
 ---
 
 # theory/g2_divergence/b1/L81_power_law_size_floor
@@ -163,9 +163,9 @@ standing prose. The verification record and the doors:
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
-  dependencies L9 and L40 reading tier at least 1 at filing (both read
-  tier 0 in the live ledger). The review described in Standing has none;
-  the retained harness is a leg, not a report.
+  dependencies L9 and L40 reading tier at least 1 at filing (L9 reads
+  tier 1 in the live ledger; L40 reads tier 0). The review described in
+  Standing has none; the retained harness is a leg, not a report.
 
 - [ ] Raise the floor exponent through the floor-agnostic bridge --
   [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|theta_ladder]]

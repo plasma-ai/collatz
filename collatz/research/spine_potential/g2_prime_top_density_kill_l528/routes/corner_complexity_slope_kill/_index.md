@@ -66,7 +66,7 @@ the eventually periodic slate, roughly a tenfold widening of the
    tier-0 candidate): `2^K + 2 ≤ Φ(p_w(K))` for every K — pigeonhole on
    p_w(K)+1 positions, schedule rigidity
    ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1), tier 0 —
-   ledger row), pairwise distinctness from divergence (L29(i), tier 0 —
+   ledger row), pairwise distinctness from divergence (L29(i), tier 1 —
    ledger row, as the
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
    lead already cites it).
@@ -97,7 +97,7 @@ each doing one job — the R-evaluation S_∞ bounds the envelope constant
 (Theorem H's R side made load-bearing: `z_0 2^{E_*} = z_0 + S_∞`
 exactly), the 2-adic side is the cylinder congruence inside the firing
 proof. Carriers: Theorem H (gap_a route), L260(T1) (tier 0), L29(i)
-(tier 0). Sign-site: the +1 enters at the corner carry — the envelope
+(tier 1). Sign-site: the +1 enters at the corner carry — the envelope
 constant E_* is built from x+1 blocks; dropping the +1 collapses E_*
 and the twin's flipped recurrence must survive (the registered
 mutation tooth). Position consumption: p_w forgets positions; they are

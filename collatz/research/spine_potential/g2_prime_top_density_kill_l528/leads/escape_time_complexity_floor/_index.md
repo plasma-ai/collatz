@@ -58,7 +58,7 @@ Both values are positive integers, so
 `τ(N)` gives `max(x_i+1, x_j+1) ≤ 2^N`. Chaining yields `2^N < 2^N`. ∎
 
 On a divergent positive orbit the distinctness hypothesis is
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 0), via the
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 1), via the
 orbit inclusion — every shortcut-`T` iterate is a charter-`C` iterate, so a
 divergent `T`-orbit sits inside a divergent `C`-orbit — and `τ(N)` is finite
 for every `N`.

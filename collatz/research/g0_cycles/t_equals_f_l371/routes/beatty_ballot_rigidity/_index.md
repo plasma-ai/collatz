@@ -125,7 +125,7 @@ teeth at word level.
 (i) **The certified evidence leg**: exact-integer CF-ladder check of
 the record inequality min_{j<E_n}{cj} > 2 delta_n(c-1) over all upper
 n <= 45 on the certified 530-term ladder of
-[[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (tier 0), every check
+[[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (tier 1), every check
 exit-determining. (ii) **Independent re-derivation** of the
 barrier-equality trichotomy. Then mint as the rigid substrate (id from
 the parent's block). What the substrate makes well-posed: the

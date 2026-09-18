@@ -95,7 +95,7 @@ form with the door's window at author grade, pending independent audit.
 
 ## The candidate theorem (audit owed)
 
-By [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 0
+By [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 1
 import row; ESS Ann. Math. 155 (2002) Thm 1.1), division by the fifth
 term gives a 4-variable unit equation in a fixed subgroup of
 (Q^*)^4 of rank six. Hence each fixed coefficient vector admits at
@@ -110,7 +110,7 @@ pair and its complementary triple are used jointly (the pair M1+M3 is
 realizable at every rung and closes only through its triple — see the
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/degenerate_tree_lemma|degenerate-tree lemma]]).
 The resulting explicit prefix is K≤max{7,2G(max{B,S})}, where
-G(C)=max{q≥1: 3^{10q}<(1440C)^{10}q^{143}}, consuming L328 (tier 0).
+G(C)=max{q≥1: 3^{10q}<(1440C)^{10}q^{143}}, consuming L328 (tier 1).
 Together with the conductor-monotonicity candidate and
 S=B(1+2^c), this gives the arithmetic finite-event consequence at
 author grade, hence the abstract full initial-anchor joint-window
@@ -289,7 +289,7 @@ the route the same way, per the anchor barrier.
    decomposition frame: the kill reduces to the face split.
 2. [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
    (tier 0) + [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]
-   (tier 0) — the reduction naming the windowed minimum, and the
+   (tier 1) — the reduction naming the windowed minimum, and the
    count import that prices it. The reformulation lemma (E) with its
    degenerate tree is drafted mint-ready on the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/degenerate_tree_lemma|degenerate-tree lemma]]

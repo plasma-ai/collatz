@@ -151,14 +151,14 @@ T-branches.  The unrefined bijection is
 author-recorded): the joint local system of a circuit pattern is exactly its
 parity-word cylinder, one class mod 2^(n(w)) and nothing more]], and the same
 realization clause on C-words is
-[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 0,
-author-recorded): each admissible finite C-prefix is realized by exactly one
-residue class mod 2^t]].  The navigation point: re-basing (d)/(e) on the
-in-tree bijection would replace this card's quoted, author-recorded link in the
-supply chain feeding L566's DEEP branch and L567's witness (i) with an in-tree
-filed one, and would import L199's class-forced-versus-sporadic vocabulary,
-exactly the fence a DEEP consumer needs when it prices sporadic realizers.
-Aliasing asserts navigation, never standing; nothing here lifts this claim above
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10(a') (tier 1):
+each admissible finite C-prefix is realized by exactly one residue class mod
+2^t]].  The navigation point: re-basing (d)/(e) on the in-tree bijection
+would replace this card's quoted, author-recorded link in the supply chain
+feeding L566's DEEP branch and L567's witness (i) with an in-tree filed one,
+and would import L199's class-forced-versus-sporadic vocabulary, exactly the
+fence a DEEP consumer needs when it prices sporadic realizers.  Aliasing
+asserts navigation, never standing; nothing here lifts this claim above
 tier 0.
 
 **Sign-site.** The \(+1\) enters at the pinch itself: depth is

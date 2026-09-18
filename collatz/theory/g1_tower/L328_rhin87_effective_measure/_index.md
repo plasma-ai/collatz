@@ -41,10 +41,10 @@ statement: |
   approximation; the consumption line is stated for the G1 u=1 lane,
   whose own provenance rides with the reduction, not with this claim]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T04:15:00Z
 ---
 
 # theory/g1_tower/L328_rhin87_effective_measure
@@ -156,16 +156,16 @@ H = p >= 2 hypothesis check (q = 1 is vacuously Case A: no integer
 lies in (79/50, 8/5)), the kappa bracket, and the strictness
 accounting. Then run `python3 evidence/main.py --quick` (~0.3 s) or
 in full mode (no flag, ~2 s; denser battery and large-q spots -- both
-modes certify exactly 14 continued-fraction terms). The
-evidence merges the strongest checks of the two independent harness
-designs this claim has survived: certified series brackets for
-ln 2 / ln 3 cross-pinned against a pure integer-monomial Gauss-map
-continued fraction of log2(3) (no series) and against the shared
-`tools` log2 enclosure (three independent certification routes must
-agree); the measure verified by exact 10th-power comparisons on every
-certified convergent, semiconvergent, and a dense rational battery;
-the two-sided kappa honesty bracket (8/5)^13.3 * ln 2 in (359, 360);
-two planted negative controls that isolate both failure paths (a fake
+modes certify exactly 14 continued-fraction terms). The evidence
+merges the strongest checks of the claim's two independent harness
+designs: certified series brackets for ln 2 / ln 3 cross-pinned
+against a pure integer-monomial Gauss-map continued fraction of
+log2(3) (no series) and against the shared `tools` log2 enclosure
+(three independent certification routes must agree); the measure
+verified by exact 10th-power comparisons on every certified
+convergent, semiconvergent, and a dense rational battery; the
+two-sided kappa honesty bracket (8/5)^13.3 * ln 2 in (359, 360); two
+planted negative controls that isolate both failure paths (a fake
 EIM(2, 3) first violated at the convergent 19/12 after passing the
 early convergents; a fake EIM(10, 1) violated exactly at q = 1); the
 consumption threshold certified by two unrelated routes (a
@@ -184,24 +184,46 @@ corpus; the consumption line's depth-reduction formula (including its
 provenance rides with the G1 u=1 reduction, not with this measure --
 what is certified here is the arithmetic OF the consumption: the
 threshold value, its interval, and the safe rounding direction
-53/100 > log2(1/ln 2). The claim is author-recorded at tier 0. An
-independent fresh-context adversarial verification charged to refute
-it is described here as having attacked the provenance chain (own
-transcription of the pinned page image; the H0 restriction attaches
-only to the asymptotic 7.616 companion, never to the H >= 2 bound; a
-web contradiction hunt came back empty), re-derived the weakest seams
-(the q0 = 1 / H >= 2 hypothesis seam, the kappa bracket two-sidedly,
-the window floors as raw bignum comparisons), and rebuilt the machine
-evidence from scratch before reading the original, with refutation
-failing on every surface and zero defects; its strongest checks are
-folded into `evidence/main.py`, which is now the author's evidence.
-No report, grade or verification record of that pass is retained in
-this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`.
-Promotion to tier 2 would run only through the kernel. The known
-sharpening (an asymptotic exponent 7.6155 with no printed validity
-threshold, expected kill gain to roughly 2^173 if a threshold were
-ever computed) is a bench note, not a defect:
+53/100 > log2(1/ln 2). Tier 1, citing the grade of the independent
+refutation-charge whole-claim review retained under
+[[theory/g1_tower/L328_rhin87_effective_measure/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]]:
+at subject revision a9fa24a6a the reviewer (fresh-context session,
+Claude Fable 5.1; `report.md`) attacked the transcription of Rhin's
+(7) against the held primary's p. 160 and the pinned Wu page, the
+H = p >= 2 hypothesis seam, the kappa bracket two-sidedly with its
+own bracket of ln 2, the window floors as exact integer comparisons,
+the CF control, the consumption arithmetic by a third route and the
+evidence program with six planted controls, and returned
+**refutation-failed** with seven low or informational findings, none
+load-bearing; the grader (separately spawned fresh-context session,
+Claude Fable 5.1; `grade.md`) re-derived every load-bearing step
+itself, ruled the reviewer's disclosed over-read of this card's body
+non-voiding, graded the report **PASS** and asserted tier 1 for the
+derivation from Rhin's published Proposition (7) to
+EIM(14.3, 360, 1), the CF-control form and the consumption arithmetic
+under its stated hypothesis. The tier does not certify Rhin's proof
+(library read status "claims checked; proof not verified") or the
+u=1 depth-reduction formula; both disclosures stand above. Per the
+record's Finding 1, the statement's "equivalent consumption
+interface" is read as the forward implication (measure to CF
+control, proved); the reverse holds with the same exponent but not
+provably the constant 360, as `_proof.md` section 5 concedes. The
+record's legs are its own (`indep_check.py`, `grader_check.py`);
+`evidence/main.py` merges the author's harness with legs from an
+earlier fresh-context harness design, a provenance fact that carries
+no standing. This card is filed first in the pair L328 then L376:
+[[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] consumes this
+measure in its clause (b), and its own graded acceptance (under
+`L376_no_u1_return_pw/evidence/verify/refutation_review_a9fa24a6a/`)
+takes effect once this claim stands at tier 1, with no new review of
+L376. The reviewed text is the current mathematical text: the
+statement field, `_proof.md`, `sources_and_sharpening.md` and
+`evidence/main.py` are unchanged since a9fa24a6a; this filing changed
+this card's body, `evidence/_index.md` and the `evidence/verify/`
+pages only. Promotion to tier 2 would run only through the kernel.
+The known sharpening (an asymptotic exponent 7.6155 with no printed
+validity threshold, expected kill gain to roughly 2^173 if a
+threshold were ever computed) is a bench note, not a defect:
 [sources_and_sharpening.md](sources_and_sharpening.md).
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
@@ -211,16 +233,29 @@ stack every return-side kill is priced against]].
 
 ## Roadmap
 
-- [x] Proved, author-recorded at tier 0: the derivation from Rhin's
-  Proposition to EIM(14.3, 360, 1) is exact and machine-certified end
-  to end -- triple-route L3 certification, both planted negative
-  controls, and the consumption threshold (294.03, 294.05) by two
-  unrelated routes.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; the verification this card describes left
-  none.
+- [x] Proved: the derivation from Rhin's Proposition to
+  EIM(14.3, 360, 1) is exact and machine-certified end to end --
+  triple-route L3 certification, both planted negative controls, and
+  the consumption threshold (294.03, 294.05) by two unrelated routes.
+- [x] Tier 1: the record under
+  `evidence/verify/refutation_review_a9fa24a6a/` -- subject revision
+  a9fa24a6a and paths, the fresh-context reviewer's report (verdict
+  refutation-failed) with its runnable check, and the separate
+  grader's grade (PASS, tier 1 asserted for the derivation from
+  Rhin's (7), the CF-control form and the consumption arithmetic
+  under its stated hypothesis) with its spot-check; filed before
+  L376, whose acceptance rides on this standing.
+- [ ] The grade's recommended, non-blocking wording repairs:
+  "equivalent consumption interface" to "equivalent up to the
+  constant" or "consequence form" (Finding 1), the "under the u=1
+  depth-reduction formula" qualifier restored in the `desc`
+  (Finding 2), and `L3` as notation avoided in the statement field
+  (Finding 6, a statement revision). Any such edit moves the text off
+  the reviewed subject, and the Standing must then say so.
+- [ ] `evidence/main.py` docstring: point its "two independent harness
+  designs the claim has survived" sentence at the retained record or
+  drop the survival wording (the grade's second condition;
+  `evidence/_index.md` and this card's Standing are reconciled).
 - [x] Provenance grade stated and load-bearing: the Proposition is
   consumed as published under the primary-plus-corroboration chain
   with two digit-level cross-checks; residual transcription risk

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T04:15:00Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy/_proof
@@ -96,8 +96,10 @@ for every j some odd orbit term is congruent to -1/3 mod 2^j, iff the
 odd orbit terms accumulate 2-adically at -1/3. When this holds, -1/3
 is an accumulation point of the orbit — and a fixed odd term u cannot
 be within 2^{-j} of -1/3 for every j (as -1/3 is not a positive
-integer), so the approach uses infinitely many distinct odd terms,
-whose indices are unbounded by (i)'s distinctness; hence
--1/3 in Lambda. Note -1/3 is odd (mod 2: -1/3 == (-1)(3^{-1}) == 1),
-so C(-1/3) = 3(-1/3) + 1 = 0, consistent with C(Lambda) = Lambda.
-QED (iv).
+integer), so the approach uses infinitely many distinct odd terms, and
+infinitely many distinct values occupy infinitely many distinct
+indices, so along a subsequence the index tends to infinity (no appeal
+to (i) is needed here; the orbit is then not eventually periodic, hence
+divergent by (i)); hence -1/3 in Lambda. Note -1/3 is odd (mod 2:
+-1/3 == (-1)(3^{-1}) == 1), so C(-1/3) = 3(-1/3) + 1 = 0, consistent
+with C(Lambda) = Lambda. QED (iv).

@@ -62,10 +62,11 @@ this kill as its first gap in chain order is accurate.
    live) over [[theory/g1_tower/L521_lock_pinch_package/_index|L521]],
    [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]],
    [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], and
-   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (all tier 0,
-   fences carried).** At pd anchors `Q <= 5d`; on every positive-clearance
-   witness window `Q <= 3(log2 x_e + 1) + 3η − 5E − c·O` (`c = 5 − 3·L3`,
-   certificate `2^5 > 3^3`); on a divergent tail the even-step budget
+   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (L29
+   tier 1; L521, L134 and L63 tier 0; fences carried).** At pd anchors
+   `Q <= 5d`; on every positive-clearance witness window
+   `Q <= 3(log2 x_e + 1) + 3η − 5E − c·O` (`c = 5 − 3·L3`, certificate
+   `2^5 > 3^3`); on a divergent tail the even-step budget
    `E < (3/5)(log2 x_e + 1)` (integer certificate `32^E < 8·x_e^3`) and the
    packing corrections. Negative knowledge the board carries (bar rationale
    on the rank-1 door): the record-drop currency is the clock (descent

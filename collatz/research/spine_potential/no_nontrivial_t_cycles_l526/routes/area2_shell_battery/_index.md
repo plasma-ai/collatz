@@ -44,7 +44,7 @@ The architecture is the area-1 shell proof
 ([[theory/g0_cycles/L372_area1_shell/_index|L372]], tier 0) lifted one
 dimension: a 2-D regime cover whose conditions are inequalities in the
 cell's convergent data, large levels closed by
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0), finite
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1), finite
 scans at failure levels.
 
 ## The design fence (runs FIRST)

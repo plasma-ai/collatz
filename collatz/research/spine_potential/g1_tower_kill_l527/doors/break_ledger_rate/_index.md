@@ -1689,10 +1689,12 @@ produce a resource contradiction, at any `N`.
   `m_{r_i} m_{r_i^+} ≥ 3`, so the envelope is
   `≥ (N − c_O) log2 3 = Ω(N)`.
 - **Demand (conditional on
-  [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] — tier 0;
-  refuted-as-stated at its independent verification on an undisclosed
-  carrier-typo card note; the ESS Thm 1.1 import itself audited
-  source-correct in the same verification pass).** `R_N ≥ log2 3 · max(1, (ln N/18^9 − 3)/2)`.
+  [[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] — tier 1,
+  read live; the pre-repair card refuted-as-stated at its independent
+  verification on an undisclosed carrier-typo card note, the ESS Thm 1.1
+  import itself audited source-correct in the same verification pass;
+  the repaired card survived the post-repair pass, whose report and
+  grade are retained under its `evidence/verify/`).** `R_N ≥ log2 3 · max(1, (ln N/18^9 − 3)/2)`.
 - **Slackness (proved).** `(ln N/18^9 − 3)/2 > N` has no solution
   `N ≥ 1`, and `demand/envelope ≤ (ln N/18^9)/(2(N − c_O)) → 0`. At
   `ln N = 10^{13}` the demand is 37.6 bits against an envelope of

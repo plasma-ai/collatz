@@ -126,15 +126,18 @@ Ineffective (Subspace/Evertse lineage): no bound on the finite prefix,
 no onset index, no location. (A)/(B) are conditional on the Evertse
 import quoted on L580's row (tier 0, read live; at a9fa24a6a it read
 tier 1). (C) is conditional on
-**[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]** (tier 0;
-at a9fa24a6a it read tier 1; an independent verification pass returned
-**refuted-as-stated** on a card-surface defect — the Evertse 2004
-carrier's printed `{1,…,r}`/`{1,…,n}` seam at its (1.3) undisclosed on
-the card — while **the ESS Theorem 1.1 import itself audited
-source-correct in the same pass**; the repairs landed and the row is
-author-recorded, with that pass's harness retained and no report or
-grade, so the conditionality rides the ineffective Evertse/ESS import
-itself, not an unrepaired row) and is **vacuous for every conceivable
+**[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]]** (tier 1,
+read live, on the graded post-repair review filed under its
+`evidence/verify/refutation_review_73184abac/`; at 0633fa431 it read
+tier 0 for want of a filed record, and at a9fa24a6a tier 1; an earlier
+independent verification pass returned **refuted-as-stated** on a
+card-surface defect — the Evertse 2004 carrier's printed
+`{1,…,r}`/`{1,…,n}` seam at its (1.3) undisclosed on the card — while
+**the ESS Theorem 1.1 import itself audited source-correct in the same
+pass**; the repairs landed and the post-repair pass adjudicated the
+repaired row refutation-failed, so the conditionality rides the
+ineffective Evertse/ESS import itself, not an unrepaired row) and is
+**vacuous for every conceivable
 `N`**: it yields `s_N ≥ 1` only for `ln N > 3·18^9 = 595077871104`.
 H2-OVERLAP: divergence is consumed only in L29(i) visit-once; no H1
 input anywhere, so both legs survive deleting the tower hypothesis —

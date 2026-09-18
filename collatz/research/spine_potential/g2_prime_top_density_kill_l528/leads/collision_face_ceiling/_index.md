@@ -62,7 +62,7 @@ carried on
 at that lead's candidate standing. Proposition C2 additionally consumes
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]'s
 Corollary B2 at that page's recorded tier-0 candidate standing, and
-[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 0) for
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) (tier 1) for
 pairwise distinctness through the orbit inclusion, exactly as B2's own page
 does. Nothing else.
 

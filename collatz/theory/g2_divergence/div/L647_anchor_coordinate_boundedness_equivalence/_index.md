@@ -84,7 +84,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T04:30:00Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -112,8 +112,9 @@ only; exit 0 = green.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author
 (tier 0), with a graded independent review on file whose tier-1 acceptance
-is not in force while four of its premises read tier 0. The record is
-retained under
+was written conditional on its premises' tiers, so the condition governs
+and the acceptance stays out of force while three of the named premises
+read tier 0. The record is retained under
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review_bfff36c3/_index|evidence/verify/refutation_review_bfff36c3/]]:
 at subject revision bfff36c3 the reviewer (fresh-context session, Claude
 Fable 5.1; `report.md`) attacked the whole statement and proof -- A1's
@@ -126,22 +127,26 @@ the commissioned attacks"); the grader (separately spawned fresh-context
 session, Claude Fable 5.1; `grade.md`) graded the report **PASS** and
 asserted tier 1 for L647 at that revision, holding "only while every row
 stands at tier at least 1 with no stale mark" for the six premises L10,
-L115, L325, L379, L577 and L683. At filing the live ledger reads L10, L115
+L115, L325, L379, L577 and L683. At filing the live ledger read L10, L115
 and L379 at tier 0 (lowered by 5155ab64 for want of retained records of
 their own; at bfff36c3 all six read tier at least 1), and the report
 consumes L10(a')/L115(i) for the prefix cylinders and L379's per-hop factor
-for the forced package, so the acceptance is not in force and the card
-stays author-recorded; the filing page records the six rows read. The
-statement text is unchanged since the reviewed revision (the lowering
-commit 5155ab64 changed only standing prose); `_proof.md` differs from the
-reviewed text only in its dependency paragraph's tier gloss on
-L10(a')/L115(i), which 5155ab64 changed. MASTER and the prefix cylinders
-consume
+for the forced package. The grade was written conditional on those tiers,
+so the condition governs: the acceptance stays out of force while the named
+premises read tier 0, and the card stays author-recorded; the filing page
+records the six rows read. L10 has since returned to tier 1 with its own
+record filed under its `evidence/verify/`; L115 and L379 still read tier 0
+in the live ledger. The statement text is unchanged since the reviewed
+revision (the lowering commit 5155ab64 changed only standing prose);
+`_proof.md` differs from the reviewed text only in its dependency
+paragraph's tier gloss on L10(a')/L115(i), which 5155ab64 changed. MASTER
+and the prefix cylinders consume
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]/[[theory/models_computation/L115_bounded_excess_fragments/_index|L115]]
 (the statement's glosses "tier 1 read live" on L10(a')/L115(i) and on L379
-record the standing at bfff36c3, the reviewed revision; L10, L115 and L379
-read tier 0 in the live ledger since 5155ab64 lowered them, and all three
-are consumed at the standing on their own cards); the finite-bank/anchor
+record the standing at bfff36c3, the reviewed revision; L115 and L379 read
+tier 0 in the live ledger since 5155ab64 lowered them, L10 read tier 0 from
+5155ab64 until its own record was filed, and all three are consumed at the
+standing on their own cards); the finite-bank/anchor
 package consumes
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]],
@@ -210,14 +215,16 @@ exact plus integrality at every hop.
   `evidence/verify/refutation_review_bfff36c3/` with the reviewer's two
   legs. The report at commit 6a6cf3af6 (verdict refutation-failed at
   subject revision 9b36b5b9) is history-only and ungraded.
-- [ ] Tier 1 in force: the grade's acceptance holds only while L10, L115,
-  L325, L379, L577 and L683 all stand at tier at least 1 with no stale
-  mark; L10, L115 and L379 read tier 0 in the live ledger at filing, and
-  L325 reads tier 0 since its own lowering (at 6c1c2eefb it read tier 1), so
-  the card stays author-recorded until those rows return to tier at least 1
-  (or a separate decision record rules). The open mathematical gap remains
-  repulsion/unboundedness of Phi on every corner word, not verification of
-  this equivalence.
+- [ ] Tier 1 in force: the grade was written conditional on L10, L115,
+  L325, L379, L577 and L683 all standing at tier at least 1 with no stale
+  mark, so the condition governs; L10, L115 and L379 read tier 0 in the live
+  ledger at filing (L10 has since returned to tier 1 with its own record
+  filed), and L325 reads tier 0 since its own lowering (at 6c1c2eefb it read
+  tier 1), so the acceptance stays out of force while L115, L325 and L379
+  read tier 0 and the card stays author-recorded until those rows return to
+  tier at least 1 (or a separate decision record rules). The open
+  mathematical gap remains repulsion/unboundedness of Phi on every corner
+  word, not verification of this equivalence.
 
 ## Research
 

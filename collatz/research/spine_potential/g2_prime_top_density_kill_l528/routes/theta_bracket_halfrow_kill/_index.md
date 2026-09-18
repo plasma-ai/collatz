@@ -80,7 +80,7 @@ Against `doors/stabilization_bridge`'s bar the supplier is a WORD-family
 kill, not an enemy-facing instrument: a complexity cap on realized
 residual words below the firing threshold is equivalent to the stratum
 kill itself (vacuous-or-exclusion through the filed firing condition,
-consuming L260(T1) tier 0 with distinctness from L29(i) tier 0), so no
+consuming L260(T1) tier 0 with distinctness from L29(i) tier 1), so no
 complexity upper-bound engine serves out (ii) below the kill's own
 strength — the complexity-coordinate twin of the door's anchored-engine
 brick. Whether the door records this brick is decided on the door page. The supplier's

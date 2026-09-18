@@ -168,7 +168,7 @@ which is where `mu_max(j)` comes from.
 
 ## Dependencies
 
-`L328` and `L372` only, both author-recorded (tier 0) live:
+`L328` (tier 1) and `L372` (author-recorded, tier 0) only, read live:
 
 - [[theory/g0_cycles/L372_area1_shell/_index|L372]] (4) (the one-step Wronskian)
   and `gcd(D_{j-1}, D_j) = 1`;

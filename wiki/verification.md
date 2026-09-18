@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T00:00:00Z
+updated: 2026-09-18T04:30:00Z
 ---
 
 # verification
@@ -279,7 +279,11 @@ If refutation fails and the contract is met, the grader may assert tier 1 under
 subject, report, independent legs, and grader's accepted judgment. Quote the
 verdict-bearing content needed to explain the standing; a temporary worker or
 branch name is not the citation. Reconcile standing prose and roadmap items in
-the same change. The author never makes their own promotion.
+the same change. The author never makes their own promotion. An accepted review
+is read at its filing. If a load-bearing premise later falls to tier 0 for want
+of a retained record rather than by refutation, the acceptance stays in force
+and the card discloses the premise's live standing; a grade written conditional
+on that premise's tier is governed by its condition.
 
 Distinguish a disproof of the frozen statement from a failure in its supplied
 proof. A missing hypothesis or unsupported inference defeats that argument; it

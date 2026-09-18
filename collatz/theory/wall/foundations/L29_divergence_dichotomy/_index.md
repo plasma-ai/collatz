@@ -40,10 +40,10 @@ statement: |
   with 3x + 1 = 0; in that case -1/3 itself lies in Lambda (and
   C(-1/3) = 0) [map: C on Z_2]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T04:15:00Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy
@@ -116,31 +116,57 @@ most-recent-odd valuation bookkeeping along thousands of orbits, and
 the funnel-point identities for -1/3 are all checked in exact integer
 arithmetic. The unbounded horn has no computational shadow (no
 divergent orbit is known); for (ii)-(iv) the warrant is the proof.
-Recorded by its author (tier 0). This card describes a fresh-context
-refutation review that re-derived all four clauses from scratch
-(including the reverse inclusion of (iii) and the index-escape step of
-(iv)), re-ran the evidence green with both evidence mutants caught, and
-pressed four attack legs without refutation — a CRT back-solver
-realizing arbitrary exact valuation schedules for the first t odd terms
-against (iv)'s bookkeeping and bridge on engineered orbits; a
-Lambda-exactness and full-invariance check (both inclusions, with
-isolation) across 6012 eventually periodic 2-adic orbits including
-negative seeds and the rational cycles through -1/3 and 1/5; the
-long-transient dichotomy and distinctness sweep to 2^200 + 3 with
-Mersenne climbs to k = 60; and the exhaustive branch-continuity audit to
-k = 14, where the even branch loses exactly one level of modulus,
-sharpness witnessed. No record of that review (revision, scope, verdict,
-grade) is retained under `evidence/verify/`, so it confers no tier.
+Tier 1: the whole statement at revision cf5c9132f survived an
+independent fresh-context refutation-charge review (reviewer:
+fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
+graded **PASS** with tier 1 asserted by a separately spawned
+fresh-context grader (Claude Fable 5.1); the record — report, grade,
+the reviewer's two runnable legs and the grader's spot-check — is
+retained under
+[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/_index|evidence/verify/refutation_review_cf5c9132f/]],
+and this card records the tier citing that grade, asserting none of its
+own. The review re-derived all four clauses (including the reverse
+inclusion of (iii) and the index-escape step of (iv)), reran the
+evidence green in both modes with seven of eight planted controls
+caught (the eighth a weakening, expected to pass), and pressed seven
+attack legs without refutation — pigeonhole and liminf; compactness and
+the continuity modulus of C with sharpness to k = 12; the derived-set
+identification and both inclusions of (iii), checked on 360 eventually
+periodic 2-adic orbits; the (iv) chain by the geometric-series bridge to
+j = 20 and the sup identity on 3006 orbits through 2^200 + 3; statement
+edge cases; the evidence rerun; the planted controls. Its three findings
+are presentational and not load-bearing. The statement field and
+`evidence/main.py` are unchanged since cf5c9132f; `_proof.md` differs
+from the reviewed text in one sentence: the closing paragraph of (iv)
+was expanded at this filing, after cf5c9132f, to note that infinitely
+many distinct odd values occupy infinitely many distinct indices, so
+the appeal to (i)'s distinctness is not needed (the report's Finding 1,
+confirmed by the grade). This filing also changed this card's `tier:`
+line and its body from **Standing** onward and `evidence/_index.md`
+(its `verify/` link row and `updated:` stamp only), and added the
+`evidence/verify/` pages; the tier attaches to the bytes at cf5c9132f.
+This standing rests on that graded review alone; no other record is
+retained under `evidence/verify/`.
 
 ## Roadmap
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: an independent fresh-context refutation-charge review of
+  the whole statement at cf5c9132f, graded PASS with tier 1 asserted by
+  a separate grader, is retained under
+  `evidence/verify/refutation_review_cf5c9132f/` with the report, the
+  grade, the reviewer's two runnable legs and the grader's spot-check.
 - [x] Machine evidence green in quick and full modes; the unbounded
   horn has no computational shadow (no divergent orbit is known) — for
   (ii)-(iv) the warrant is the proof.
+- [ ] The record's Finding 2 (presentational): evidence check 6, the
+  {-1, -2} cycle under the residue-branch formula, tests nothing in the
+  statement field — it shadows the -1 criterion of the Significance
+  paragraph. The report's first remedy would name the coverage in the
+  statement's convention; this card leaves the statement and its
+  convention as reviewed and substitutes the evidence index: either the
+  evidence index says so or the check moves to the page that names -1.
+  Any edit to `evidence/main.py` is a new revision that Standing must
+  disclose, since the tier attaches to the bytes at cf5c9132f.
 - [ ]
   [[research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|lambda_meets_z_plus]]
   (dormant): must the invariant core Lambda of a divergent orbit meet Z+ at all?

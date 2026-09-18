@@ -73,8 +73,8 @@ residual there and this map's gap g2 is one instrument menu for it.
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 0, L325(c)
    tier 0; the chart itself
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
-   with L10(a')/L115(i) tier 0 and L577 tier 1 cross-front).** On a residual
-   orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
+   with L10(a') tier 1, L115(i) tier 0 and L577 tier 1 cross-front).** On a
+   residual orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
    `Σ_j 2^{−ρ_j} < ∞`, convergent carry mass, and the exact identity
    `x_{r_j} + 1 = (x_{r_0} + 1)·2^{ρ_j}·P^ev_j`. What the link gives: anchor
    height IS the ledger exponent up to a convergent factor, at EVERY anchor
@@ -104,7 +104,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|band_escape_entropy_pinch]]
    (tier-0 candidate composition; consumed rows at live tiers:
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) tier 0,
-   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) tier 0;
+   [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i) tier 1;
    plus the tier-0 leads escape_time_complexity_floor and
    floor_forced_word_law), CONDITIONAL on gap g1.** The two jaws: distinct
    states (L29(i)) + the cylinder bijection (L260(T1)) force
@@ -252,7 +252,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    tenfold beyond the κ* floor on this grammar, and it consumes
    realization data (the seed series' R-evaluation), exactly what the
    face demands. Held rows consumed at live tiers: L260(T1) tier 0,
-   L29(i) tier 0; the shared-risk link is the firing-condition card
+   L29(i) tier 1; the shared-risk link is the firing-condition card
    (tier 0, under audit, not independently walked — the subclass kill
    stands on it and says so). The positive-entropy bulk is untouched by
    construction; the residual refinement below survives unchanged.
@@ -293,7 +293,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    removes band-locked D realizations at `1 < c < 139/138`, any grammar.)
    PARTIAL CLOSE, recorded: the SUB-ENTROPY half of D(b) is unrealizable
    by the fire mechanism alone — polynomial height with complexity below
-   the firing edge collides via L260(T1) (tier 0) + L29(i) (tier 0),
+   the firing edge collides via L260(T1) (tier 0) + L29(i) (tier 1),
    unconditional on gap g1 (the audit gates only the band-cap jaw, which
    this half does not consume) — so D(b)'s residual restates to
    POSITIVE-ENTROPY polynomial-height non-band words.

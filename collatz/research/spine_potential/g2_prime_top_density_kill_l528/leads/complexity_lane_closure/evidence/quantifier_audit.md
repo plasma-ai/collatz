@@ -135,11 +135,12 @@ unnecessary ambiguity; the direct inequality is safer.
 - **L260(T1), proved tier 0:** length-K parity words correspond bijectively
   to residues modulo `2^K`.  In the firing proof, two equal length-K factors
   at positions `i<j` therefore give `2^K | x_j-x_i`.
-- **L29(i), proved tier 0:** an unbounded positive charter-map orbit tends
-  to infinity and has pairwise distinct values.  On the divergent residual
-  class, the elementary charter-to-shortcut subsequence bridge transfers
-  distinctness to the shortcut orbit.  Outside that class, pairwise
-  distinctness must remain an explicit hypothesis of `R_Phi`.
+- **L29(i), proved, tier 0 as read by this audit:** an unbounded positive
+  charter-map orbit tends to infinity and has pairwise distinct values.  On
+  the divergent residual class, the elementary charter-to-shortcut
+  subsequence bridge transfers distinctness to the shortcut orbit.  Outside
+  that class, pairwise distinctness must remain an explicit hypothesis of
+  `R_Phi`.  The live tier is read at the card.
 
 No stronger clause of either row is used.  In particular, L260's periodic
 sign theorem and L29's omega-limit claims do not enter.

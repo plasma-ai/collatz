@@ -49,7 +49,7 @@ floor on this claim's card), and `A_n >= g_n + 1`. (3) `k_n < 2^{g_n} =
 `0 < A_n − d_n·L3 = −log2(1 − u) <= 2u/ln 2 < 3·2^{−d_{n+1}}` — the
 linear form is small to a degree governed by the LANDING depth, because
 the frozen bank contributes no height. (4)
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0;
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1;
 all integers `p`, all `q >= 1`) at `(p, q) = (A_n, d_n)` gives
 `1/(360·d_n^{14.3}) < 3·2^{−d_{n+1}}/d_n`, i.e. `2^{d_{n+1}} <
 1080·d_n^{13.3}` — exact tenth-power form `2^{10·d_{n+1}} <
@@ -131,7 +131,7 @@ independent fresh-context verification.
   bounded-mantissa tail exclusion is gap-free, and a non-increasing tail
   is bounded by its first term; per fixed `M` its isolation consequence
   even kills finite runs past an ineffective prefix. The marginal content
-  here is EFFECTIVITY and shape: elementary + L328 (tier 0) where L580 is
+  here is EFFECTIVITY and shape: elementary + L328 (tier 1) where L580 is
   Evertse-lineage ineffective; explicit `D0 = 99`, explicit value cap, no
   prefix; per-hop (NBT-F) and per-run (NBT-Q) displays L580 has nothing
   like. The same elementary+effective vs. ineffective trade the corpus

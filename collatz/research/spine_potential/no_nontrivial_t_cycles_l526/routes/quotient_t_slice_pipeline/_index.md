@@ -54,7 +54,7 @@ exactly one of three states:
    shape one rung up) fails only on a set of levels argued FINITE by the
    effective-irrationality-measure tail shape (the L576 dossier's EIM-tail
    argument transported onto
-   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 0, read
+   [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1, read
    live). The one failing level in surveyed range, `j = 8` at area 3, is
    orbit-real (enrichment-invariant, `tmax ~ 2^148`) and closes by exact
    scan: 3.9e8 tests; the analogous scans at `j = 5, 6` already ran
@@ -92,7 +92,7 @@ route only poses it.
 Prove the four-rung Cond3/SZ3 cover lemma against the measured tables
 (cover conditions as inequalities in consecutive convergent denominators,
 closed for large `j` by [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]],
-tier 0); witness-kill the `j = 5, 6` exceptional slices; run the `j = 8`
+tier 1); witness-kill the `j = 5, 6` exceptional slices; run the `j = 8`
 area-3 scan. The route's former weakest joint -- the 100% forcing
 resting on one implementation -- is discharged: an independent exact
 enumeration (`evidence/quotient_zero_rederivation/`, built from this

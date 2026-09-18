@@ -72,7 +72,7 @@ status: proved
 tier: 0
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T05:17:27Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -179,10 +179,11 @@ re-derivation and the re-run evidence here, not that history, and
 that warrant is author evidence — no report, grade or verification
 record of an independent review of this claim is retained in this
 repository, so no tier is warranted. The consumed measures L376 and
-L328 are author-recorded as well. The statement's scope discipline
-is deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are cycle
-or mantissa-return statements — no claim about divergent orbits
-rides this row.
+L328 read tier 1 in the live ledger, each on a graded review record
+filed under its own card's `evidence/verify/`. The statement's scope
+discipline is deliberate: S/K-dagger, the thresholds, and E1/E2/E3
+are cycle or mantissa-return statements — no claim about divergent
+orbits rides this row.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the depth side's identity theorem: what depth production is

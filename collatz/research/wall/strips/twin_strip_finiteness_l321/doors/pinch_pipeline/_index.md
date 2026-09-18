@@ -57,7 +57,7 @@ is named so the walled route's residue is not lost.
 
 **The needed measure, available in the corpus.** The named measure exists on this tree:
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 records exactly
-the asked-for object at tier 0 — EIM(14.3, 360, 1), the two-sided
+the asked-for object at tier 1 — EIM(14.3, 360, 1), the two-sided
 strict certified bound |L3 - m/o| > 1/(360 o^14.3) for every m and
 o >= 1, i.e. |o L3 - m| > 1/(360 o^13.3), no exceptional
 denominator, with the CF-denominator control

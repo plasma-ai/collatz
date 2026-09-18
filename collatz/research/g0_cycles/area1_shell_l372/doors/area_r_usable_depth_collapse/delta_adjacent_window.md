@@ -111,7 +111,7 @@ the notation of the candidate S1/S2 package:
 \]
 Assume:
 
-1. L328's live tier-0 denominator interface
+1. L328's live tier-1 denominator interface
    \[
    q_{n+1}<360q_n^{133/10};
    \]

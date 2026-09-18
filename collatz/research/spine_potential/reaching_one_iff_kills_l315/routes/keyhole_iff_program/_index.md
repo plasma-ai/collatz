@@ -180,7 +180,7 @@ object — a completion-reading score — and is not consumed: the integrality
 predicate here is `NatKR`/`EZ`. The CV1-gated discharge of (LC)/(S) on the
 transport spine
 ([[research/spine_potential/reaching_one_iff_kills_l315/leads/measure_discharges_lc_s/_index|measure_discharges_lc_s]],
-a tier-0 lead consuming the tier-0 instrument L328) is deliberately
+a tier-0 lead consuming the tier-1 instrument L328) is deliberately
 unconsumed: the pose survives either scoping ruling. The `{0,1}` collision
 is carried exactly, never waived.
 

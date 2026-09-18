@@ -4,8 +4,8 @@ desc: |
   Lead: the per-window census upgrades the FORCED convergent ledger
   from exponent 1 to a power saving — sum (2^{N_j}/3^{D_j})^s <
   infinity for every s > 138/139 (sharp Chernoff exponent) on every
-  divergent positive T-orbit. Carried by MASTER (tier 0 through
-  L10/L115) and FLOOR (tier 2) only, no L647 bank consumed; no
+  divergent positive T-orbit. Carried by MASTER (tier 0 through L115;
+  L10 reads tier 1) and FLOOR (tier 2) only, no L647 bank consumed; no
   band-lock at any c < 139/138.
   Strongest consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely —
   L565's CONCLUSION with no L565 hypothesis, retiring its financing
@@ -72,8 +72,8 @@ The chain consumes only proved ledger rows plus the dossier instantiation:
 - **MASTER**, `2^{N_j} x_{r_j} = 3^{D_j} n + c_j` — L647's CONVENTIONS, Terras
   vocabulary via
   [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]](a′) and
-  [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i), both
-  tier 0;
+  [[theory/models_computation/L115_bounded_excess_fragments/_index|L115]](i),
+  L10 tier 1 and L115 tier 0;
 - the **deposit recursion** `c_{j+1} = 3^{d_{j+1}}c_j + 2^{N_j}(3^{d_{j+1}}−2^{d_{j+1}})`
   — L647's CONVENTIONS, definitional;
 - **FLOOR** — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]], tier 2;
@@ -86,8 +86,10 @@ or the finite even-step bank. Those are the items L647 files inside its
 HYPOTHESES BANK as *tier-0 compositions*, and the earlier strip composition
 rested on them. Replacing them with MASTER moves the joint from those bank
 compositions, which have no ledger row of their own, onto proved ledger rows
-(L10(a′), L115(i)), which read tier 0 in the live ledger; they read tier 1
-until 5155ab64 lowered them.
+(L10(a′), L115(i)). Both read tier 1 until 5155ab64 lowered them; L10 reads
+tier 1 in the live ledger by the acceptance record under its card's
+`evidence/verify/refutation_review_a9fa24a6a/` (behind L9, promoted first)
+and L115 tier 0.
 
 ## The derivation
 

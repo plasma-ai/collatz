@@ -27,7 +27,7 @@ tier: 0
 depends_on:
   - L328
 created: 2026-09-07T12:56:34Z
-updated: 2026-09-07T12:59:53Z
+updated: 2026-09-18T05:17:27Z
 ---
 
 # theory/g0_cycles/L717_one_defect_uck_exclusion
@@ -67,7 +67,7 @@ integer. The statement is uniform in every parameter, with K unbounded.
 
 **Standing and dependencies.** Proved, tier 0 (author-recorded).
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 supplies the
-effective width bound]], consumed at tier 0 (author-recorded).
+effective width bound]], consumed at tier 1, read live.
 [[library/hercher_2023_no_mcycles_91/_index|Hercher's Theorem 23 supplies
 the exclusion with at most 91 local minima]], consumed as published at
 the library's claims-checked standing. Its computational floor, cited

@@ -149,7 +149,7 @@ finiteness is not a finite check).
 Proved, tier 0 — author-recorded, conditional on the cited Evertse import,
 exactly as stated. Author-recorded (tier 0): the warrant on this page is the
 proof in `_proof.md` and the exact-integer evidence under `evidence/`; the
-premises L379 (THEOREM U) and L29(i) read tier 0 in the live ledger, L577(D)
+premise L379 (THEOREM U) reads tier 0 in the live ledger, L29(i) and L577(D)
 tier 1. What `evidence/verify/` retains is the keeper harness of the first
 pre-repair pass (subject pinned at a5e5451d, the minting root its
 citation-carriage leg audits; report at 472e3ddaa), a reviewer leg whose
@@ -241,7 +241,7 @@ only, stated against those contacts; the sweep's report of record is
   an independent fresh-context refutation review of the current statement,
   naming its subject revision, paths and verdict, graded by a separate
   grader, with the premises L379 and L29 reading tier at least 1 at filing
-  (both read tier 0 in the live ledger). The harness retained there is the
+  (L379 reads tier 0 in the live ledger). The harness retained there is the
   first pre-repair pass's reviewer leg (subject a5e5451d) and asserts no
   tier.
 - [ ] The effective moving-threshold bridge-height extension: replace

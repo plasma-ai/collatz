@@ -240,8 +240,8 @@ a divergence-only claim.
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 dock respected: no canonical-word / band-narrow / near-Sturmian
 form is derived; (K) is a ledger inequality on (j, D_j, b).
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
-author-recorded): not consumed.
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1):
+not consumed.
 
 **What is explicitly NOT claimed.** No door closure: P+ is closed
 only on the e_k >= 1 side; the e_k <= 0 side and the whole

@@ -186,7 +186,7 @@ is closed as a family:
 [[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]] (author-recorded,
 tier 0) excludes every positive integral cycle quotient on one-defect circuit
 words, uniformly in the length and circuit parameters, from L328's width bound
-at tier 0, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
+at tier 1, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
 minima at claims-checked standing. It closes neither L526 nor the corner.
 
 The moving-conductor question is an **avoidance count**, not a multiplicity

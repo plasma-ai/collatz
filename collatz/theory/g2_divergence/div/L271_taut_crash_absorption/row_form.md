@@ -90,16 +90,16 @@ starting at a cycle-minimal block boundary (non-descending, since
 every later block start is at least the cycle minimum). A type-D
 orbit at c = +1 is unbounded, and -- consuming the corpus refinement
 that unbounded c = +1 orbits tend to infinity
-([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (i), tier 0,
-author-recorded, stated on the charter map C: unbounded iff
-n_k -> infinity; the bridge to T is one line -- a T-orbit's values are
-exactly the charter orbit's odd terms, so only finitely many T-values
-sit below any bound once the charter orbit tends to infinity) -- has a
-tail running-minimum block boundary from which every w-block window is
-non-descending and all-distinct. So every basin-avoiding orbit of
-either type possesses, for every w, a window whose occupation vector
-satisfies rows R1/R2/R6 (plus R7 for type D): case-LP infeasibility
-would kill the case outright.
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (i), tier 1,
+stated on the charter map C: unbounded iff n_k -> infinity; the
+bridge to T is one line -- a T-orbit's values are exactly the charter
+orbit's odd terms, so only finitely many T-values sit below any bound
+once the charter orbit tends to infinity) -- has a tail running-minimum
+block boundary from which every w-block window is non-descending and
+all-distinct. So every basin-avoiding orbit of either type possesses,
+for every w, a window whose occupation vector satisfies rows R1/R2/R6
+(plus R7 for type D): case-LP infeasibility would kill the case
+outright.
 
 (iii) **No all-climb escape at c = +1 (Lemma W).** K consecutive
 climb steps force the start into the class -c mod 2^{K+1} (the

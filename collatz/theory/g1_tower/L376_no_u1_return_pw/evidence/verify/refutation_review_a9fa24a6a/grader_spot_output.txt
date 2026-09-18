@@ -1,0 +1,20 @@
+enclosure width ~ 2^-2389
+CF agreed prefix index 681
+  [ok] q_13 = 190537, p_13 = 301994, q_14 = 10590737
+  [ok] exact integers: 2^301994 > 3^190537
+  [ok] a_1..a_217 max 55 exactly at {14, 46}
+  exceedances of 55 on indices 218..330: [(218, 100), (230, 964), (243, 88), (267, 75), (330, 2436)]
+  [ok] a_218 = 100, a_230 = 964, a_243 = 88, a_267 = 75, a_330 = 2436, a_528 = 3308
+  [ok] q_217 has 107 digits, > 10^100; Q_57 = q_217 - 1 has 107 digits
+  [ok] all c_k < 57 for k <= 216 (fence measure via convergents + Legendre)
+  [ok] c_13 in (56.3943, 56.3944) and 56 < c_13 < 57 (56 fails at q_13, 57 holds)
+  [ok] c_45 in (55.7533, 55.7534) and c_45 < c_13
+  [ok] sandwich a_{k+1} + q_{k-1}/q_k < c_k < a_{k+1} + 2 for k = 1..216
+  [ok] max_{k<=216} (a_{k+1} + 2) = 57
+  [ok] direct sweep q <= 200000: 57 q |q L3 - p| > 1 for all q
+  [ok] log2(1/ln2) = 0.528766 < 0.53
+  [ok] benchmark (a) = 46.226030 in (46.2259, 46.2261)
+  [ok] benchmark (b) = 294.0433 in (294.03, 294.05)
+  [ok] 2^-0.53 < ln2 (E-form region strictly wider)
+  [ok] LEMMA D walker: 4453 pairs, identity/E>=1/side/smallness/clause(a) all hold
+GRADER SPOT CHECK: ALL PASS

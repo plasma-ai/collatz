@@ -180,11 +180,11 @@ growth bound for L3: q_{k+1} < 360 q_k^{133/10} (hence a_{k+1} <
 360 q_k^{123/10}), by chaining the classical consecutive-convergent
 inequality |L3 - h_k/q_k| < 1/(q_k q_{k+1}) against the effective
 irrationality measure |L3 - h/q| > 1/(360 q^{143/10})
-([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 0,
-author-recorded, filed with exactly this bound as EIM(14.3, 360, 1); its
-provenance caveat -- the primary Rhin 1987 bytes ride three agreeing
-independent restatements -- is stated on its page and travels with
-any consumption). What the bound is
+([[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]], tier 1,
+filed with exactly this bound as EIM(14.3, 360, 1); its provenance
+grade -- primary-confirmed against the held Rhin 1987 Proposition
+(p. 160; claims checked, proof not verified) -- is stated on its page
+and travels with any consumption). What the bound is
 for: it tames monster partial quotients, keeping the log2(3q_k)
 correction in the availability arithmetic additively small at every
 sufficiently large k, so the conditional closure's rung search is

@@ -188,7 +188,7 @@ This proves Lemma F. \(\square\)
 
 *Candidate proof.* Since \(N_j\ge2j\to\infty\), eventually
 \(2^{N_j}>(n+1)P_\infty\). Then (F2) gives
-\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (tier 0 through L10/L115)
+\(0<x_{r_j}<3^{D_j}\). [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s MASTER identity (tier 0 through L115; L10 reads tier 1)
 gives \(x_{r_j}\equiv c_j2^{-N_j}\pmod{3^{D_j}}\), so the anchor itself is
 the least positive representative in (3). Dividing (F2) by \(R_j\) yields
 
@@ -249,11 +249,12 @@ CERT-E therefore give the author-recorded candidate proof
 \]
 
 The load-bearing proved rows are L315 and L683 (tier 2), L325 (tier 0), L260
-(tier 0), and L647's MASTER identity (tier 0 through L10/L115). The forced
-package and B1 composition are reproved in Section 3 at this page's own tier-0
-candidate standing rather than imported from L647's tier-0 bank. L379 and
-L577 are context but are not load-bearing. L419 is refuted as stated and is
-not used; no anchored Stewart/Yu/Bugeaud-type effective engine is imported.
+(tier 0), and L647's MASTER identity (tier 0 through L115; L10 reads tier 1).
+The forced package and B1 composition are reproved in Section 3 at this page's
+own tier-0 candidate standing rather than imported from L647's tier-0 bank.
+L379 and L577 are context but are not load-bearing. L419 is refuted as stated
+and is not used; no anchored Stewart/Yu/Bugeaud-type effective engine is
+imported.
 
 ## 5. Failed narrower certificate and the exact repair
 
@@ -430,13 +431,13 @@ induction \(x\mapsto(3x+1)/2\), \(x\mapsto x/2\) with \(c\mapsto3c+2^t\) at the
 odd step at elapsed time \(t\); it uses no positivity, so for **any** integer
 seed \(n\) whose parities follow the \(j\)-prefix,
 \(2^{N_j}x_{r_j}=3^{D_j}n+c_j\). L647 records this at tier 0 (through
-L10(a')/L115(i)) in its positive-seed form, and L260(T1) (tier 0) records both
-the affine composition shape \(A_w(x)=(3^{D}x+c)/2^{N}\) and the bijection of
-length-\(\ell\) words with residues mod \(2^\ell\). So the seeds following the
-\(j\)-prefix are one residue class mod \(2^{N_j}\), that class is contained in
-\(\{n:2^{N_j}\mid3^{D_j}n+c_j\}\), and the latter is also a single class mod
-\(2^{N_j}\); the two therefore coincide. Hence \(\nu_j\) follows \(W\)'s first
-\(j\) blocks, with terminal value \(A_w(\nu_j)=m_j\).
+L115(i); L10(a') reads tier 1) in its positive-seed form, and L260(T1) (tier 0)
+records both the affine composition shape \(A_w(x)=(3^{D}x+c)/2^{N}\) and the
+bijection of length-\(\ell\) words with residues mod \(2^\ell\). So the seeds
+following the \(j\)-prefix are one residue class mod \(2^{N_j}\), that class is
+contained in \(\{n:2^{N_j}\mid3^{D_j}n+c_j\}\), and the latter is also a single
+class mod \(2^{N_j}\); the two therefore coincide. Hence \(\nu_j\) follows
+\(W\)'s first \(j\) blocks, with terminal value \(A_w(\nu_j)=m_j\).
 
 *The integer part is positive.* \(T\) carries nonpositive integers to
 nonpositive integers (\(x\le-1\) odd gives \((3x+1)/2\le-1\); \(x\le0\) even

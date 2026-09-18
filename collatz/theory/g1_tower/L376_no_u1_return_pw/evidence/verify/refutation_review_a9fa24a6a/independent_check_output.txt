@@ -1,0 +1,27 @@
+  [ok] CF of log2(3) agreed to index 698 (need >= 530)
+  [ok] a_0..a_15 = 1,1,1,2,2,3,1,5,2,23,2,2,1,1,55,1
+  [ok] q_13 = 190537, q_14 = 10590737, p_13 = 301994
+  [ok] exact: 2^301994 > 3^190537 (p_13/q_13 lies above log2 3)
+  [ok] exact: 2^p_14 < 3^q_14 (p_14/q_14 lies below)
+  [ok] max a_1..a_217 = 55 at exactly {14, 46}
+  [ok] ladder a_218=100, a_230=964, a_243=88, a_330=2436, a_528=3308
+  [ok] q_217 has 107 digits and > 10^100; Q_57 = q_217 - 1 also 107 digits
+  [ok] every convergent k <= 216 has c_k < 57 (so 57 q^2|L3-p/q| > 1 for all q < q_217 by Legendre)
+  [ok] worst slot is k = 13 with c_13 in (56.3944, 56.3944); second k = 45 with c_45 in (55.7533, 55.7533)
+  [ok] 56 fails at q_13: c_13 > 56
+  [ok] slot-local constant a_{k+1}+2 bounds c_k for every k <= 216 (LEMMA PW mechanism)
+  [ok] c_k > a_{k+1} + q_{k-1}/q_k (lower side of the sandwich) for k <= 216
+  [ok] direct sweep q <= 300000: min 57 q^2|L3-p/q| = 1.01074 at q = 190537 (> 1, at 190537)
+  [ok] log2(1/ln2) = 0.528766 < 0.53 with margin 0.001234
+  [ok] benchmark: clause (a) threshold 46.226030 in (46.2259, 46.2261)
+  [ok] benchmark: clause (b) threshold 294.0433 in (294.03, 294.05)
+  [ok] minimal-N threshold at O = 10^12: 86.0892 in (86.08, 86.10)
+  [ok] coverage table: 18 boundary values reproduced (pass at O, fail at O+1)
+  [ok] E-form at 2^71 natural E: O = 7006096833 killed, O+1 not
+  [ok] E = 1 reach floor(2^71 ln2/57) = 28713114150630524990
+  [ok] scaling-free reach at 2^71 equals the N = O+1 column
+  [ok] kappa staircase at decades = [4, 7, 25, 25, 3, 57, 57, 5, 17, 11, 4, 9]
+  [ok] O=10^5,N=10^6: uniform 42.904 (kill 2^43), staircase 38.656 (kill 2^39)
+  [ok] collapse table N* = 2941/220/24 and 21482/1615/174 (boundary + 200 monotone spots)
+  [ok] 30425 u=1 anchor pairs (all equal-mantissa pairs, seeds < 20001, <= 1500 steps): identity exact, E >= 1, (X_f+1) ln2 < 57 O E on all; tightest ratio 0.0122 at (39, 0, 9, 5, 4, 19)
+ALL CHECKS PASS

@@ -66,7 +66,7 @@ Two lines follow (rearrangement: the k-th smallest of `‖nα‖` over
     Σ_{n≤N} F(D_n) ≥ ln2·N(N−1)/(8·q_{K+1}(L3)) ≥ ln2·N(N−1)/(8·(a_max+2)·X),
 
 `q_K ≤ X < q_{K+1}`, `a_max` the certified partial-quotient ceiling (the
-trichotomy route's certified-CF section; L328's harness, tier 0 behind
+trichotomy route's certified-CF section; L328's harness, tier 1 behind
 the ladder; above the horizon the floor degrades polynomially through
 L328's measure, never vanishing). Certification state: the raw-power
 harness certifies 14 terms (`a_max = 23` through `q = 190537`, so
@@ -75,13 +75,14 @@ the floor `F(D) ≥ ln2/(50·D)` is verified exactly, zero violations, on
 `13 ≤ D ≤ 3000` with the planted-quotient mutation firing (probe
 record). **The deep horizon is closed in substance — the
 certified-interval Lehmer route, executed.** The mechanism is the
-corpus's own, already consumed at tier-0 rows twice (L376's evidence
-certifies the CF of L3 through index 530 by dual-bracket agreement on
-`tools.core.exactlog`'s exact enclosure; L372's necklace harness to
-depth 2997); its correctness rests on the cylinder form of a held
-published lemma (Hercher 2023, Lemma 22: an enclosure strictly inside
-a CF cylinder certifies the whole quotient prefix; lineage Lehmer 1938,
-Brent 1977). Executed at the full published-table horizon: 229,484
+corpus's own, already consumed at claim rows twice (L376, tier 1,
+whose evidence certifies the CF of L3 through index 530 by
+dual-bracket agreement on `tools.core.exactlog`'s exact enclosure;
+L372, tier 0, whose necklace harness reaches depth 2997); its
+correctness rests on the cylinder form of a held published lemma
+(Hercher 2023, Lemma 22: an enclosure strictly inside a CF cylinder
+certifies the whole quotient prefix; lineage Lehmer 1938, Brent 1977).
+Executed at the full published-table horizon: 229,484
 certified partial quotients of L3 from a 786,432-bit enclosure computed
 by TWO independent certified sources (exact-rational atanh binary
 splitting with a three-line geometric tail lemma; MPFR directed

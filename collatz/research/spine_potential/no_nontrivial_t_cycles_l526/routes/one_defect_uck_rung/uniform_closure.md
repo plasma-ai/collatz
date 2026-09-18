@@ -16,7 +16,7 @@ updated: 2026-09-07T11:36:01Z
 This is the complete candidate closure argument for the
 [one-defect transfer sketch](wronskian_transfer.md). The argument is
 author-recorded, tier 0, and has not received independent verification.
-It consumes L328 at tier 0 and Hercher's published Theorem 23 at the
+It consumes L328 at tier 1 and Hercher's published Theorem 23 at the
 library's claims-checked standing. It proves the displayed family
 exclusion on those inputs; it does not prove L526 or exclude general cycles.
 
@@ -38,7 +38,7 @@ the positive/negative stratum to its sign threshold. This page uses those
 author-recorded arguments. Its external inputs are:
 
 - [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328's explicit
-  irrationality measure]], proved at tier 0: for all integers p and q >= 1,
+  irrationality measure]], proved at tier 1: for all integers p and q >= 1,
   `|log2(3) - p/q| > 1/(360 q^{143/10})`.
 - [[library/hercher_2023_no_mcycles_91/_index|Hercher's exclusion of
   nontrivial positive cycles with at most 91 local minima]], Theorem 23,

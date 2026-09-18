@@ -91,7 +91,7 @@ status: proved
 tier: 0
 depends_on: [L29, L63]
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T05:17:27Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package
@@ -180,8 +180,9 @@ statement (L29(1): unbounded = divergent; L63(ii): eta~_N = O(log N)
 on divergent orbits -- and the eps > eps_B route needs neither);
 clause (c) is a direct corollary of (b). Both consumed rows stand in
 the wall area ([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]]
-and [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], both
-author-recorded at tier 0), so the depends_on edges resolve in-tree;
+and [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]]; L29
+reads tier 1 in the live ledger, L63 author-recorded at tier 0), so
+the depends_on edges resolve in-tree;
 the consumption is also
 carried inline in the statement so clause (b) reads
 self-contained; the L29(1)
@@ -210,9 +211,9 @@ tower-shaped divergence scenario the ledger and forge confront]].
 ## Roadmap
 
 - [x] Proved, author-recorded at tier 0: clauses (a)/(d)/(e)
-  unconditional exact arithmetic; (b) consumes exactly L29(1) and
-  L63(ii), both author-recorded in-tree; the battery replays every
-  clause with frozen counts reproduced.
+  unconditional exact arithmetic; (b) consumes exactly L29(1) (tier 1,
+  read live) and L63(ii) (author-recorded), both in-tree; the battery
+  replays every clause with frozen counts reproduced.
 - [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
   revision and paths, an independent fresh-context reviewer's report with
   its restatement, attacks and verdict, and a grade by a grader distinct

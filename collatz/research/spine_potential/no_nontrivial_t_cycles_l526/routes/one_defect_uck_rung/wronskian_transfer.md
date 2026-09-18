@@ -338,7 +338,7 @@ Dirichlet approximation. The composition on the closure page supplies a
 complete candidate proof of the full family target, at author-recorded standing.
 
 The held inputs and their exact source qualifications are stated there:
-L328 is tier 0; Hercher's Theorem 23 is used as published at claims-checked
+L328 is tier 1; Hercher's Theorem 23 is used as published at claims-checked
 library standing; L587 is open and unused. The proof requires independent
 scrutiny before any higher standing is claimed. There is no new claim ID
 or theory page without a maintainer allocation.

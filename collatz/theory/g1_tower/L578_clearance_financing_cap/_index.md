@@ -171,12 +171,14 @@ verification law does not count as a grade, and a later booking-fidelity
 countersign of the L578/L579/L580 bookings (tracked `REPORT.md` at commit
 33c41b925) returned countersign-defect on this card and made no tier move.
 Independently of the record, the acceptance would not be in force today:
-the load-bearing premises L521, L134 and L29 read tier 0 in the live ledger
+the load-bearing premises L521 and L134 read tier 0 in the live ledger
 (lowered by 5155ab64 for want of retained records of their own; at the pin
 they read tier 1), so even a retained PASS grade would leave the row
-author-recorded until they return to tier at least 1. The card directory
-was byte-identical to that pin at booking; the statement field now differs
-from the pinned text by one spelling change only (the American spelling of
+author-recorded until they return to tier at least 1; L29, lowered with
+them, reads tier 1 again, its review record filed under its card at
+`evidence/verify/refutation_review_cf5c9132f/`. The card directory was
+byte-identical to that pin at booking; the statement field now differs from
+the pinned text by one spelling change only (the American spelling of
 "realizing").
 
 Earlier standing, kept for the record (written before the post-repair pass
@@ -240,7 +242,7 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   an independent fresh-context refutation review of the repaired statement
   naming its subject revision, paths and verdict, graded PASS by a separate
   grader, with the premises L577, L521, L134 and L29 reading tier at least
-  1 at filing (L521, L134 and L29 read tier 0 in the live ledger).
+  1 at filing (L521 and L134 read tier 0 in the live ledger).
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this

@@ -28,8 +28,7 @@ registers unbounded growth as blow-up of truncated minima.
 
 **Status: open.** Tier 0 throughout. **Implication direction: equivalent.**
 **Bridge obligation:** [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
-(tier 0, read live at writing) plus one short lemma, recorded here as lead
-prose.
+(tier 1, read live) plus one short lemma, recorded here as lead prose.
 
 **The statement.** L529 holds iff the max-plus Bellman (Poisson) equation
 

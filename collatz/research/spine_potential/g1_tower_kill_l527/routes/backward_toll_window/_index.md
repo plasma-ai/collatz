@@ -259,7 +259,7 @@ one line per hop from (U) summed (L579(vi)'s telescope, tier 0):
                   = Φ(i) − α·Φ(s) + G(i) + d_i − d_0 − log₂ m_0 − Σ_{j<i} ε_j,
 
 `ε_j = log₂(1 + (2^{g_j}−1)/(3^{d_j}m_j)) > 0`, with `Σ_{j<i} ε_j <
-log₂(i+1)` on distinct-value orbits (L29(i), tier 0: divergent orbits
+log₂(i+1)` on distinct-value orbits (L29(i), tier 1: divergent orbits
 qualify) and `Σ_j ε_j = C_orbit < ∞` on divergent orbits (L683 through
 L579(vi), ineffective constant). The pinch at window `(s, i]` fires
 exactly when the margin is positive; the whole coverage-law table above

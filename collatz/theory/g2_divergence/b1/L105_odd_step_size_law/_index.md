@@ -57,7 +57,7 @@ status: proved
 tier: 0
 depends_on: [L10]
 created: 2026-07-23T21:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T05:17:27Z
 ---
 
 # theory/g2_divergence/b1/L105_odd_step_size_law
@@ -197,7 +197,7 @@ and one editorial item stand:
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
   sole dependency L10 reading tier at least 1 at filing (it reads
-  tier 0 in the live ledger). The review described in Standing has
+  tier 1 in the live ledger). The review described in Standing has
   none; the retained harness is a leg, not a report.
 
 - [ ] Declared editorial narrowing stands: the SL(eps) packaging pins

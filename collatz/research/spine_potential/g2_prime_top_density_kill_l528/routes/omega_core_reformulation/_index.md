@@ -30,7 +30,7 @@ L528. Bridge obligation, both directions priced:
 - *Forward (G2'-omega ⟹ L528), mintable now.* pd is a countable
   intersection of clopen horizon conditions — closed in Z_2; depth <= V is
   clopen; Z_2 is compact; Lambda is
-  [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](iii)'s object (tier 0; stated on
+  [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](iii)'s object (tier 1; stated on
   the charter map — the T-side transport is part of the mint). Cofinally
   many depth-<=V pd times give a 2-adic accumulation point in
   P_V = {x pd, v2(x+1) <= V}. One page.

@@ -30,7 +30,7 @@ below the firing threshold is EQUIVALENT to the stratum kill**
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/band_to_digit_transfer/_index|band_to_digit_transfer]]'s
 demand-law flank. Consumes L260(T1) (proved, tier 0, `collatz/lemmas.md`
 — length-K parity words biject with residues mod 2^K, plus lane) and
-L29(i) (proved, tier 0 — pairwise-distinct values on the divergent
+L29(i) (proved, tier 1 — pairwise-distinct values on the divergent
 class, carried to the shortcut subsequence).
 
 ## The equivalence, quantified exactly

@@ -59,7 +59,7 @@ measured tractability shape:
   is the area-1 two-monomial object of
   [[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 0) times the unit 7:
   the H/T/W regimes, rotation/wrap closure, and the
-  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0) tail
+  [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) tail
   port verbatim with every constant bumped by at most `log3 7 = 1.78`;
   the cover-failing small levels are already scanned (`j = 3..7`
   exhaustive, zero valid hits). No new witness family, no new cover case.

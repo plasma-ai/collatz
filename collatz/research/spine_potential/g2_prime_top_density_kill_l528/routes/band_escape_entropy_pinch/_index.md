@@ -44,7 +44,7 @@ forms, and the retained verdict stands as recorded (see Present standing
 below). Consumed rows are read at their live tiers and never
 strengthened: [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0), [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
-(tier 0), and two tier-0 leads on this shelf —
+(tier 1), and two tier-0 leads on this shelf —
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 (the mantissa telescope, the growth band, the FLOOR summability
 obstruction, and the greedy band family itself) and
@@ -104,7 +104,7 @@ from this directory.
    exponent.
 2. HELD — [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
    (tier 0) + [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)
-   (tier 0): the escape-time factor floor, in the constant-free form
+   (tier 1): the escape-time factor floor, in the constant-free form
    carried on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]]
    (tier 0). On a divergent positive orbit all states are distinct

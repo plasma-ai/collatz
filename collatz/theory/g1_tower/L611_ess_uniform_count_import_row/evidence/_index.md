@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-18T04:50:52Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence
@@ -16,13 +16,14 @@ updated: 2026-09-17T09:33:17Z
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py|main.py]]: ...
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: The keeper harness of the batch independent review whose
-adversarial audit adjudicated the pre-repair card refuted-as-stated
--- the frozen Evertse 2004 carrier prints {1..r}, not
-{1..n}, in eq (1.3), so the card's "same nondegeneracy convention"
-note was false -- while the ESS Theorem 1.1 import, the
-Evertse-Gyory precursor, the B_W specialization, and the count-only
-scope survived; the repaired card consumed those findings.
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: L611's verification lane: refutation_review_73184abac/ holds the
+retained record of the independent post-repair pass on the repaired
+row (report with verdict refutation-failed, the reviewer's disjoint leg
+with its run sheet and text inputs, the separately spawned grader's
+grade PASS asserting tier 1, the root seat's countersign of the earlier
+booking); main.py is the keeper harness of the earlier pre-repair pass,
+whose verdict on the then-card was refuted-as-stated on the carrier-seam
+note, and not this row's record.
 
 ***
 

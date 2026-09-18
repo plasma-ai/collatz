@@ -34,10 +34,10 @@ statement: |
   N = O = 10^6: threshold in (46.2259, 46.2261) — kill at
   X_f >= 2^47, against 2^295 under clause (b) alone. [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T04:16:00Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw
@@ -115,28 +115,42 @@ bisection, and validates LEMMA D end-to-end on mantissa-return pairs
 harvested from real T-orbits. Exact integer and Fraction arithmetic
 throughout; negative controls with teeth.
 
-**Current standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), re-derived for this corpus and machine-checked
-at the bounds the evidence states; author-recorded at tier 0, since no
-report, grade or verification record of any independent review of this
-claim is retained in this repository. Clause (a) is elementary
-end-to-end; clause (b) consumes the depth law as recorded on L328,
-and any caveat riding that claim's source measure rides here too. In
-the earlier record the theorem survived repeated independent
-refutation-charged verification, with every load-bearing number
-reproduced exactly and q_217 reproduced across independent
-implementations, and carried four machine-backed correction items
-into its sources; the surviving mathematical content of those
-corrections — the two-worst-slots fact, the repaired refutation
-scope, the corrected fence-degradation ladder, and the scaling-free
-coverage refutation — is stated in [coverage.md](coverage.md) as
-standing fact. None of that history is load-bearing here: the
-warrant is the re-derivation and the evidence on this tree, which is
-author evidence and warrants no tier. Clause (b)'s depth law, L328, is
-likewise author-recorded.
-Statement hygiene inherited from the draft of
-record: the X_f >= N hypothesis of the earlier charter form is
-unnecessary and dropped; E >= 1 is a consequence, not a hypothesis.
+**Current standing.** Proved at tier 1. The whole statement survived
+an independent fresh-context refutation-charge review at revision
+`a9fa24a6a` (reviewer: fresh-context session, Claude Fable 5.1),
+graded **PASS** by a separately spawned fresh-context grader (Claude
+Fable 5.1); the record is retained under
+[[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]],
+whose filing page names the subject revision and paths, the reviewer
+and the grader by role and model, and the dependency rows read. The
+review re-derived LEMMA PW (with the k = 0 corner) and LEMMA D,
+confirmed the fenced measure on the entire fence q < q_217 by a
+convergents-plus-Legendre route sharing no primitive with
+`evidence/main.py`, searched 30,425 real mantissa-return pairs for a
+counterexample, and reproduced every quoted constant, bracket and
+table value; its verdict is **refutation-failed**. The grade made the
+acceptance the tier-1 warrant of the whole statement at the moment
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328, the depth
+law clause (b) consumes]] stands at tier at least 1 with no stale
+mark, promoted first: L328's own record was filed and its card set to
+tier 1 in the same landing as this one, in the order L328 then L376,
+recorded on both cards, so the acceptance is in force; this card
+cites the grade and asserts no tier of its own. Clause (a) is
+elementary end-to-end; clause (b) consumes exactly L328's statement
+field (the two-sided strict measure applied once at (N', O)), and any
+caveat riding that claim's source measure rides here too. The
+two-worst-slots fact, the repaired refutation scope, the corrected
+fence-degradation ladder, and the scaling-free coverage refutation
+are stated in [coverage.md](coverage.md) as standing fact. The
+reviewed text is the current text of the statement, of
+[coverage.md](coverage.md) and of the evidence; [_proof.md](_proof.md)
+differs from the reviewed text only in section 1's list of partial
+quotients exceeding 55, completed at this landing with a_267 = 75 as
+the grade's fifth condition directs (the review's Finding 2, not
+load-bearing; the ladder constants are unchanged). Statement hygiene
+inherited from the draft of record: the X_f >= N hypothesis of the
+earlier charter form is unnecessary and dropped; E >= 1 is a
+consequence, not a hypothesis.
 
 **A prospective consumer of the fence facts.** The exact
 continued-fraction inventory certified here below the fence -- max
@@ -166,15 +180,22 @@ residual collapse and the sqrt-height cost law]].
 
 ## Roadmap
 
-- [x] Proved, author-recorded at tier 0: clause (a) elementary
-  end-to-end below the fence (kappa = 57 integer-optimal; 56 fails at
-  q_13), clause (b) through the L328 depth law; evidence green at the
-  stated bounds.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; the earlier passes this card recounts as
-  history left none.
+- [x] Proved: clause (a) elementary end-to-end below the fence
+  (kappa = 57 integer-optimal; 56 fails at q_13), clause (b) through
+  the L328 depth law; evidence green at the stated bounds.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_a9fa24a6a/`
+  -- the subject revision and paths, the fresh-context reviewer's
+  report with its restatement, attacks and verdict refutation-failed,
+  the reviewer's leg with its recorded output, and the grade PASS by a
+  grader distinct from author and reviewer, whose acceptance took
+  effect when L328 was promoted first in the same landing.
+- [ ] The grade's fifth condition on the source pages: complete
+  [coverage.md](coverage.md) section 4's exceedance list with
+  a_267 = 75 (the review's Finding 2; the [_proof.md](_proof.md) half
+  is done) and repair section 3's "at natural E" wording, where
+  4,254,465,179 is the (N+2)-form return-natural slice, not the E-form
+  natural-E reach (Finding 4); neither alters the frozen statement or
+  the grade.
 - [x] Coverage honesty filed: the floor, not the fence, is binding —
   coverage grows as sqrt(2^F); the correction history stands as fact
   on [coverage.md](coverage.md).
@@ -183,7 +204,8 @@ residual collapse and the sqrt-height cost law]].
   [[theory/g1_tower/L377_u1_residual_collapse/_index|L377]]; the u >= 2 face
   and (t1) ride [[theory/g1_tower/L381_u2_collar/_index|L381]].
 
-Closed on the mathematics of this row; open only on standing, where
-no verification record is filed. Any caveat riding L328's source
-measure rides here too, and the successor work lives on L377's doors
-and L381's fiber-threading residual.
+Closed on the mathematics of this row; standing is settled by the
+filed record, with only the two [coverage.md](coverage.md) wording
+items above open. Any caveat riding L328's source measure rides here
+too, and the successor work lives on L377's doors and L381's
+fiber-threading residual.

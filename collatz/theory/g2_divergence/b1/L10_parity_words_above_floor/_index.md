@@ -68,10 +68,10 @@ statement: |
   log2/log6. [map: C; the T bridge is named in (a)/(a'); (a')
   consumes the Terras parity bijection (literature input)]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L9]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T04:13:00Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor
@@ -214,33 +214,65 @@ constraint builds on]].
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 The two statement repairs above are repairs of WORDING relative to an
 earlier form of the claim; the mathematics proved here is the corrected
-form, and nothing in this corpus consumes the refuted readings. Recorded
-by its author (tier 0). This card describes a fresh-context refutation
-review -- the statement audited clause-by-clause against the row of
-record with the two declared repairs given the hardest scrutiny, the
-proof re-derived hostilely part by part, the evidence mutation-tested
-for teeth, and original attacks pressed beyond the filed evidence (the
-finite-k window inequality instantiated on real orbit segments across
-three floors with exact-arithmetic near-violation checks; adversarially
-tight Cap-2 packings; realization stress past the evidence's word-length
-cap; the properness mechanism verified independently) -- that failed to
-refute the claim. The review's one precision finding, a prose-only
-reliance of the properness step on another claim's expanding-word
-analysis, is repaired: the proof now carries the two-line residue-class
-witness inline and consumes nothing beyond its declared dependencies. No
-record of that review (revision, scope, verdict, grade) is retained
-under `evidence/verify/`, so it confers no tier.
+form, and nothing in this corpus consumes the refuted readings. Tier 1 on
+the retained record
+[[theory/g2_divergence/b1/L10_parity_words_above_floor/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]]:
+an independent fresh-context refutation-charge review of the whole
+statement and proof at revision a9fa24a6a (reviewer: fresh-context
+session, Claude Fable 5.1) returned **refutation-failed** after seventeen
+independent attacks in exact arithmetic -- the one-class realization law
+(a') checked exhaustively with the sharpness of its modulus, Cap 2's
+integer pin against adversarial packings and the real-W falsifier
+family, the drift identity in Q, the finite-k window on 400017 (orbit
+segment, floor) pairs, the cyclic no-11 bound and the pinning constant
+-- and nine planted controls on the author evidence, with no finding
+against any clause. A separately spawned fresh-context grader (Claude
+Fable 5.1) graded the report **PASS** and asserted tier 1 conditional on
+the one premise, L9, standing at tier at least 1 without a stale mark at
+integration: the B-specific sentences of (c) and (d) consume L9(b) and
+L9(c), while (a), (a'), (b), the finite-k display of (c) and the
+conditional parts of (d) consume no premise. At a9fa24a6a L9 read tier 0,
+so the assertion was not then in effect. L9 now stands at tier 1 on its
+own record of the same subject revision
+(`collatz/theory/g2_divergence/b1/L9_bad_set_structure/evidence/verify/refutation_review_a9fa24a6a/`),
+promoted first at the landing that filed both records, and this
+acceptance took effect second, as the grade directs. The condition
+governs: the tier lapses if L9 is lowered or marked stale. This card
+cites the grade and asserts no tier of its own. The `statement:` field,
+[_proof.md](_proof.md) and `evidence/main.py` are the reviewed text,
+byte-identical to a9fa24a6a; this card and the evidence index differ
+from that revision only in the prose, fields and generated rows that
+record the filing. The grade's non-blocking author repairs (a citation
+label in the proof, a docstring in `evidence/main.py`, an optional domain
+restatement in (d)) are unmade and listed in the Roadmap. An earlier
+fresh-context refutation review, described on this card before the
+filing (the finite-k window instantiated on real orbit segments across
+three floors, adversarially tight Cap-2 packings, realization stress
+past the evidence's word-length cap; one precision finding -- a
+prose-only reliance of the properness step on another claim's
+expanding-word analysis -- repaired by the two-line residue-class
+witness the proof carries inline at a9fa24a6a), left no retained record
+and confers nothing; the review of record is the one filed above.
 
 ## Roadmap
 
 Nothing mathematical is open on this row: the delivered clause set, the two
-hardened statement repairs, the cousin calibration, and the described
-scrutiny are folded into the standing prose above. The excursion-pricing
-successor work lives on L9's
+hardened statement repairs, the cousin calibration, and the recorded review
+are folded into the standing prose above. The excursion-pricing successor
+work lives on L9's
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
-door, whose re-aimed invariant is stated in this claim's language. Open:
+door, whose re-aimed invariant is stated in this claim's language.
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1 on a retained record under `evidence/verify/`: the report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded PASS by a separate grader, filed as
+  `evidence/verify/refutation_review_a9fa24a6a/`, with the grade's condition
+  on L9's standing met by L9's own record, promoted first.
+- [ ] Non-blocking repairs the grade names, none needed for the tier: write
+  "L9(0)" for "L9(0)(i)" in [_proof.md](_proof.md), since L9's clause (0)
+  has no sub-item (i); soften `evidence/main.py`'s docstring item 3 to what
+  leg 3 computes (four members of the located class and one excluded
+  neighbor, not "nothing else"); optionally restate "on Z_{>=1}" inside
+  clause (d), a statement edit and so a new frozen statement. Each
+  post-dates the reviewed revision, and Standing must then say how the text
+  differs from it.

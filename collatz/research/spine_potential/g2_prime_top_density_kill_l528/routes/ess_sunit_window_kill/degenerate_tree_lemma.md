@@ -24,8 +24,8 @@ updated: 2026-07-31T05:30:00Z
 
 **Ladder label:** route-resident supporting lemma, tier-0 candidate proof
 awaiting adversarial audit.  It depends on
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0) and
-[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 0).
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1) and
+[[theory/g1_tower/L611_ess_uniform_count_import_row/_index|L611]] (tier 1).
 It proves the finite-degeneracy implication for any separately supplied
 uniform coefficient bounds.  It does not assert the route's refuted
 window-to-coefficient implication or the missing L568 inventory.
@@ -94,7 +94,7 @@ pair \((b,t)\).
 
 ### 1. Effective conductor prefix
 
-L328 (tier 0) states, for all \(A,K\geq1\),
+L328 (tier 1) states, for all \(A,K\geq1\),
 \[
  \left|\alpha-\frac AK\right|>
  \frac1{360K^{143/10}}.
@@ -392,8 +392,8 @@ Indeed (M1) of the companion lemma supplies
 and all degenerate events lie in the explicit finite prefix
 \(K\le g(B,B(1+2^c))\).  Thus the minimum canonical representative
 over the full initial-anchor joint window tends to infinity along the
-route spine.  This corollary is still author-grade, inherits L611's
-tier-0 import standing, and says nothing about which of these abstract
+route spine.  This corollary is still author-grade, rests on L611's
+import row (tier 1), and says nothing about which of these abstract
 windows are realized by a fixed divergent orbit; that is the item-5
 inventory wall.  Its scope bar is sharper still: the route page's
 anchor-barrier section records that at *translated* windows (anchor

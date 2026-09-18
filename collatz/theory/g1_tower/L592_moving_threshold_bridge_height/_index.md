@@ -181,7 +181,7 @@ status: proved
 tier: 0
 depends_on: [L591, L328, L379, L577, L578, L579, L580, L381, L29]
 created: 2026-07-30T02:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T05:17:27Z
 ---
 
 # theory/g1_tower/L592_moving_threshold_bridge_height
@@ -259,7 +259,7 @@ in `endpoint_law/output/`.
 Proved, tier 0 — author-recorded, at rung candidate proof,
 IMPORT-CONDITIONAL on the `u ≠ 1` face (L591's interface C1); the `u = 1`
 face runs on [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]
-(tier 0, author-recorded) alone and carries no astronomical constant. An
+(tier 1, read live) alone and carries no astronomical constant. An
 independent fresh-context adversarial pass, charged to refute and reading
 only bytes at pin `70354aa19b6aa4987e52373e1a79f5f6dce4df49`, re-derived the
 endpoint laws, the height recurrences, and both moving thresholds on

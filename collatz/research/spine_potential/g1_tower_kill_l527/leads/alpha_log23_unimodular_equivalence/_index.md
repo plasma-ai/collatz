@@ -32,12 +32,13 @@ decomposition; p* + alpha = 1. Seven named exit-determining checks.
 ***
 
 **Status: open; tier 0, author-recorded.** This page composes tier-0
-objects and says so; every consumed object is cited below at its
-recorded rung. No effective irrationality measure for `alpha` or for
-`log2(3)` is asserted or consumed anywhere on this page — the
-transducer arm's rider and the cycles front's out-of-reach fence are
-both carried verbatim. What this lead does is merge demand sites and
-transport infrastructure and fences: one rotation, three fronts.
+objects, L328 (tier 1, read live) excepted, and says so; every
+consumed object is cited below at its recorded rung. No effective
+irrationality measure for `alpha` or for `log2(3)` is asserted or
+consumed anywhere on this page — the transducer arm's rider and the
+cycles front's out-of-reach fence are both carried verbatim. What
+this lead does is merge demand sites and transport infrastructure
+and fences: one rotation, three fronts.
 
 ## The identity and the splice
 
@@ -85,7 +86,7 @@ the constant is shrunk below `min(alpha, 1 - alpha)`), and conversely
 any effective measure for `alpha` yields one for `lam` with constant
 `C/(2 - alpha)` — same exponent, both directions. The transport is
 classical continued-fraction theory. The corpus holds a measure for
-`lam`: [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
+`lam`: [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1,
 read live), `|log2(3) - p/q| > 1/(360 q^{14.3})` for all `q >= 1` — and
 by the displayed transport it yields an effective measure for `alpha`
 at the same exponent `14.3`. What this page does NOT assert is that
@@ -195,18 +196,18 @@ evidence leg reproduces exactly those ten by the same comparison kind.
 
 ## Rungs consumed (tier honesty)
 
-Every object composed here is tier 0, L261 included (at 6c1c2eefb it
-read tier 2; background cross-check only): N20/N20.1/N20.2/N20.3 are
-candidate proofs on the derivation page (conditional where labeled);
-L608 is tier 0 with its tier-1 gate open; the reuse law is a tier-0
-lemma proved in place on the resonance-runs lead; the keyhole (S) note
-and the digit-factory row are tier-0 lead and door prose (the latter an
-unprobed pose); `p*` is tier 0 as recorded above. The identity, splice,
-ladder, and continuant checks on this page are machine-verified exact
-arithmetic (`evidence/`, exit 0) and author-recorded — tier 0 until
-independently audited. An effective irrationality measure for
-`alpha`/`log2(3)` remains missing mathematics: named here as such,
-supplied nowhere.
+Every object composed here but L328 (tier 1, read live) is tier 0,
+L261 included (at 6c1c2eefb it read tier 2; background cross-check
+only): N20/N20.1/N20.2/N20.3 are candidate proofs on the derivation
+page (conditional where labeled); L608 is tier 0 with its tier-1 gate
+open; the reuse law is a tier-0 lemma proved in place on the
+resonance-runs lead; the keyhole (S) note and the digit-factory row are
+tier-0 lead and door prose (the latter an unprobed pose); `p*` is
+tier 0 as recorded above. The identity, splice, ladder, and continuant
+checks on this page are machine-verified exact arithmetic (`evidence/`,
+exit 0) and author-recorded — tier 0 until independently audited. An
+effective irrationality measure for `alpha`/`log2(3)` remains missing
+mathematics: named here as such, supplied nowhere.
 
 ## Evidence
 

@@ -35,7 +35,7 @@ audit, and additionally gated — on the consumption side — by the scoping
 ruling below. Nothing here kills a shell, spends the sign, or advances
 TIF\*/L527 by itself: the content is coordinate admissibility. Two
 ladder-side hypotheses and one explanatory citation, each held open on this
-claim's keyhole surface, are paid by one proved tier-0 instrument from the
+claim's keyhole surface, are paid by one proved tier-1 instrument from the
 g1_tower front.
 
 ## The two holes, as recorded
@@ -76,7 +76,7 @@ bare-spine composition on a transport-relevant spine instead of only
 
 ## The instrument
 
-[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 (proved, tier 0, read
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328 (proved, tier 1, read
 live): the effective irrationality measure EIM(14.3, 360, 1) for
 \(\log_23\)]] — \(\lvert\log_23-p/q\rvert>1/(360\,q^{14.3})\) for ALL
 integers \(p\) and ALL \(q\ge1\), two-sided, strict, no exceptional \(q\),
@@ -221,9 +221,9 @@ than assuming it:
   windowed minimum, no sign spend, no shell implication — the
   anchored-engine kill fence has nothing here to bind to.
 - **Unfenced consumption is precedented.**
-  [[theory/g0_cycles/L372_area1_shell/_index|L372]],
-  [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] and
-  [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] are proved tier-0
+  [[theory/g0_cycles/L372_area1_shell/_index|L372]] and
+  [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (proved, tier 0)
+  and [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (proved, tier 1) are
   rows consuming L328 (each declares the edge); and the same-area precedent
   is exact:
   [[research/spine_potential/g2_prime_top_density_kill_l528/routes/ess_sunit_window_kill/conductor_monotonicity_lemma|L528's
@@ -244,7 +244,7 @@ lands, nothing downstream consumes this page.
 
 ## Honest rung
 
-Every consumed object at its recorded rung: L328 proved tier 0 (read
+Every consumed object at its recorded rung: L328 proved tier 1 (read
 live); `keyhole_ladder_rigidity`, `keyhole_shell_rendering` and
 `bare_spine_composition` material tier 0; L693/L694 proved | 0 conditional
 rows; Mihailescu's theorem a named published input. The (S)/(LC) discharge
@@ -287,7 +287,7 @@ threshold \(q^*=1223\) with persistence and the six-pair prefix census; the
 Mediant/Stern–Brocot arithmetic, the convergent bracket
 \(\lvert q_i\alpha-p_i\rvert<1/q_{i+1}\), and the series lower bound for
 \(\ln2\) are classical; Mihailescu's theorem is a published input, named at
-its single use. Corpus inputs: L328 (tier 0, both interface forms — the
+its single use. Corpus inputs: L328 (tier 1, both interface forms — the
 measure and the CF-denominator control); the rung vocabulary and the
 (T)/(S)/(LC) definitions from `keyhole_ladder_rigidity`,
 `keyhole_shell_rendering` and `bare_spine_composition` (tier 0). Corpus
