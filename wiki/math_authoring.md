@@ -162,9 +162,16 @@ before exploring an idea. Shared provisional work and editable arguments follow
 - **Stray `__pycache__`.** Running evidence leaves `evidence/__pycache__/`
   behind; the math wiki's `.wiki/settings.json` exclude patterns cover
   `**/__pycache__` alongside `util/`, `output/`, and `assets/`, so `wiki update`
-  ignores it. Deleting the dirs
+  ignores it while the parent folder still holds pages. Deleting the dirs
   (`find collatz -name __pycache__ -exec rm -rf {} +`) keeps trees clean but is
-  hygiene, not a required pre-update step.
+  hygiene, not a required pre-update step. After a source folder is renamed or
+  deleted (`git mv` and `git rm` do not move ignored files), a cache left under
+  the old path keeps the retired folder on disk: the `**/__pycache__` exclusion
+  covers the cache and not the parent, so `wiki update` would mint an
+  `_index.md` for it and its `evidence/` plus a subject-index row, and a
+  generator that reads the folder tree refuses or miscounts it. In that case
+  delete the whole retired folder before `wiki update` or the gate; removing
+  only `__pycache__` leaves empty parents that fail the same way.
 - **Clear battery/driver residue BEFORE `wiki update`/`wiki lint`.** Update on
   residue ADOPTS untracked junk into tracked link rows. Legal `output/` homes
   are exclude-covered; illegally named output homes (e.g. `final_output/`) are
