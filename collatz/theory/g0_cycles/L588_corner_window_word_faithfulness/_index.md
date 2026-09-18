@@ -289,11 +289,11 @@ ascent while \(x_1=x\) contradicts item 1's strict conclusion.
 ## Context and dependencies
 
 The cycle/odd-map conventions agree with
-[[theory/g0_cycles/L1_cycle_bijection/_index|L1]] and
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (both
-author-recorded, tier 0, with retained kernel declarations); L2's minimum
-rotation is what makes the pre-descent frame automatic at a cycle minimum. The
-crossing-time identity is also part of
+[[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (author-recorded, tier 0)
+and [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 1),
+both with retained kernel declarations; L2's minimum rotation is what makes
+the pre-descent frame automatic at a cycle minimum. The crossing-time
+identity is also part of
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369]], and the corner-threshold
 formulas agree with [[theory/g0_cycles/L371_t_equals_f/_index|L371]] (both
 author-recorded, tier 0). The corner window's certified integer floor and its

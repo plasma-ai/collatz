@@ -16,11 +16,11 @@ statement: |
   (b) F^{m(n)}(n) != t and Phi(F^{m(n)}(n)) < Phi(n). Then for every
   n in S there is a k >= 0 with F^k(n) = t. [map: abstract]
 status: proved
-tier: 0
+tier: 1
 lean: Collatz.L24.claim
 depends_on: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/spine_potential/L24_windowed_descent_schema
@@ -72,39 +72,101 @@ falsifiable by mutation (weakened strictness and a
 non-well-founded value order must and do produce counterexamples), plus a
 converse-witness check that the interface is non-vacuous on the charter map.
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and author-recorded at tier 0. An independent
-fresh-context refutation review -- re-derivation of the proof, exhaustive
-finite-model searches beyond the evidence ranges including designs of its
-own, large randomized model sweeps, and mutation tests of the harness -- is
-described here as having failed to refute the claim; no report, grade or
-verification record of that review is retained in this repository, so it
-warrants no tier. The declaration named in the `lean:` field,
-`Collatz.L24.claim`, exists in the Lean corpus (statement in the claim
-folder's `Statement.lean` with named part defs, proof by the
-minimal-counterexample argument in `Proof.lean`, statement-fidelity pins in
-`Fidelity.lean`) and passes the axiom audit (propext, Classical.choice,
-Quot.sound; no sorry, no native_decide); it is written to render the whole
-statement, but no independent whole-statement fidelity audit of it is
-retained, so the kernel proof does not raise the tier. The claim stands as
-author-recorded until a review record or a fidelity-audit record and grade
-are filed under `evidence/verify/`.
+**Standing.** Proved at tier 1 by the self-contained argument in
+[_proof.md](_proof.md). The whole statement survived an independent
+fresh-context refutation-charge review of the statement field,
+[_proof.md](_proof.md) and `evidence/main.py` as they stood at revision
+`01e88d5a0` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+**refutation-failed**: the statement is true as filed and the supplied proof
+is complete, uses no more than the stated hypotheses, and survives the hand
+and machine counterexample searches), graded **PASS** by a separately
+spawned fresh-context grader (Claude Fable 5.1), distinct from author and
+reviewer, who asserted tier 1; the record is retained under
+[[theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency reading. The review
+re-derived every proof step and gave an independent direct proof by
+well-founded induction, attacked the definedness of Phi in (b), minimality
+against leastness, the case n = t, and hidden assumptions on F and m, ran
+hand counterexample constructions (cycles, mixed windows, infinite chains,
+orders with incomparable elements), audited the soundness and coverage of
+the finite-model search in `evidence/main.py` (complete up to relabeling for
+|S| <= 4), ran an independent finite-model leg on a structurally different
+route at ranges beyond the evidence's (retained as `independent_search.py`;
+0 counterexamples in every leg), and planted six controls on the harness,
+five caught; the grader re-derived both load-bearing steps, reran the
+author evidence, the independent leg and the planted controls, and
+confirmed the verdict. Four findings, none load-bearing: the finite-model
+legs cannot distinguish the claim from its false ascent-mutation, since on
+a finite carrier every strict partial order is well-founded in both
+directions (the retained P3b control passes all 11 checks), a coverage
+limit the evidence docstring never claims to exceed, the proof being the
+warrant; the "potential drops" half of the converse-witness leg is
+tautological once every start has a finite hitting time; Remark 4 of
+[_proof.md](_proof.md) requires every intermediate iterate to differ from t
+where only the descent iterate need do so, a correct but not weakest
+weakening; and `main.py` needs `typer` and `plasma-wiki` installed through
+the `tools` import chain, a packaging observation. The grade's PASS is the
+tier-1 acceptance: this card cites the grade (`grade.md`) and the report
+(`report.md`) and asserts no tier of its own. One read outside the
+reviewer's strict read set is disclosed in the report, a `grep` of
+`pyproject.toml` for two dependency names made to choose an interpreter;
+the grader ruled it immaterial by the content test (nothing in the report
+could only have come from it, and no attack direction followed from it),
+and the record's index page states the exposure and the ruling. The
+acceptance applies to the statement field, [_proof.md](_proof.md) and
+`evidence/main.py` as they stand at `01e88d5a0`, which are the current
+text: `git diff 01e88d5a0` on this folder shows only this card's tier line,
+`updated:` stamp and body, the `verify/` row and `updated:` stamp in
+`evidence/_index.md` and the added `evidence/verify/` record; the two
+non-blocking repairs the grade leaves to the author (the converse-witness
+leg's docstring and Remark 4's side condition) are open Roadmap items, each
+an edit to a reviewed byte disclosed here when made. `depends_on` is empty
+and the proof consumes no claim, so no premise's later standing can make
+this acceptance stale. This claim is promoted first in the order L24, L25:
+[[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] consumes
+this claim for its certificate-transfer corollary, its acceptance is
+conditioned on this claim standing at tier at least 1 with no stale mark, it
+is filed after this claim in the same landing, and its card records the second
+place. The declaration named in the `lean:` field, `Collatz.L24.claim`, exists
+in the Lean corpus (statement in the claim folder's `Statement.lean` with
+named part defs, proof by the minimal-counterexample argument in `Proof.lean`,
+statement-fidelity pins in `Fidelity.lean`) and passes the axiom audit
+(propext, Classical.choice, Quot.sound; no sorry, no native_decide); it is
+written to render the whole statement, but the review did not audit it (no
+Lean file was in the reviewer's read set) and no independent whole-statement
+fidelity audit of it is retained, so the grade declined tier 2 and the kernel
+proof does not raise the tier until such an audit is reviewed, graded and
+filed with the non-author clean-checkout Lean gate.
 
 ## Roadmap
 
 Closed on the mathematics -- a proof-checked interface equivalent to
 convergence, with no certificate-side content of its own to extend; open
-only on standing, where no verification record is filed.
+only on tier 2 and on two non-blocking wording repairs.
 
 - [x] Proved by the self-contained minimal-counterexample argument in
   [_proof.md](_proof.md); the kernel declaration `Collatz.L24.claim`
   passes the axiom audit.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, attacks and verdict refutation-failed, the reviewer's
+  independent leg and planted controls, and the grade PASS by a grader
+  distinct from author and reviewer, asserting tier 1; first in the order
+  L24, L25.
 - [ ] Tier 2: needs a record filed under `evidence/verify/` of an
   independent whole-statement fidelity audit of `Collatz.L24.claim`
   against the statement of record -- the subject revision and paths, the
   reviewer's report with its verdict, a separate grader's grade, and the
-  clean-checkout Lean gate run by a non-author at promotion. Until then
-  the card is author-recorded at tier 0.
+  clean-checkout Lean gate run by a non-author at promotion. The filed
+  review read no Lean file, and its grade declined tier 2 on that ground.
+- [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
+  be disclosed on the standing line when made: the tautological "potential
+  drops" half of the converse-witness leg in `evidence/main.py` and its
+  docstring (Finding 2); Remark 4 of [_proof.md](_proof.md) could require
+  only F^j(n) != t at the descent iterate (Finding 3). Finding 4 (the
+  `tools` import chain needs `typer` and `plasma-wiki`) is a packaging
+  observation for the maintainers.
 - [x] Evidence green: the exhaustive finite-model search, the two
   zero-cost weakenings, mutation falsifiability, and the converse
   non-vacuity witness.

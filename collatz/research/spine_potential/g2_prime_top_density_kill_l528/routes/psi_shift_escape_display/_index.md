@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T16:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:45:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/psi_shift_escape_display
@@ -39,7 +39,7 @@ The three ingredients live on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 (the DICT dictionary at its e4 evidence leg, the H2_V clause, D3) and
 compose here for the first time; the bounded-depth equivalence rides
-L647 (tier 0 — ledger row).
+L647 (tier 1 — ledger row).
 
 **The functional.** `Ψ2(w) := limsup_{j∈H} log2 Z_j`, firing
 certificate `t_j ≠ 0` at `j ∈ H` (the H2_V index skeleton); kill form

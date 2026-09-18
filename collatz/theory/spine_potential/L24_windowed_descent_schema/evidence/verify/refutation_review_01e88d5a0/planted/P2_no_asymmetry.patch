@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/main.py
++++ b/collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/main.py
+@@ -46,7 +46,7 @@
+     orders = []
+     for bits in product((0, 1), repeat=len(pairs)):
+         rel = frozenset(p for p, b in zip(pairs, bits) if b)
+-        if any((y, x) in rel for (x, y) in rel):
++        if False:
+             continue  # asymmetry
+         if any((x, z) not in rel
+                for (x, y) in rel for (y2, z) in rel

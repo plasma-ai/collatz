@@ -240,10 +240,10 @@ hypothesis clauses. It is here obtained with **no L565 hypothesis at all**.
 **Proof.**
 
 1. A `j`-run is a maximal set of consecutive odd points lying in `B_j`
-   ([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], tier 0 read
+   ([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], tier 1 read
    live). Distinct runs are therefore **disjoint and nonempty**, so
    `R_j <= V_j := #{p : x_p ∈ B_j}` — and on a divergent orbit the values are
-   pairwise distinct (L325(a), tier 0), so `V_j` counts distinct integers.
+   pairwise distinct (L325(a), tier 1), so `V_j` counts distinct integers.
    *Nothing more is needed: disjointness is free from maximality, so no
    exhaustive allocation, no scale alignment and no multiplicity bound is
    required.*

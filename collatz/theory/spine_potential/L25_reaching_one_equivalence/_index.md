@@ -19,11 +19,11 @@ statement: |
   (odd Z_{>=1}, Syr, 1), then every C-orbit on Z_{>=1} reaches 1.
   [map: C/T/Syr]
 status: proved
-tier: 0
+tier: 1
 lean: Collatz.L25.claim
 depends_on: [L24]
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/spine_potential/L25_reaching_one_equivalence
@@ -60,24 +60,58 @@ a three-way reach-1 witness with honest horizons.
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); the certificate-transfer corollary composes with
 [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]], whose schema it
-instantiates at (Z_{>=1}, T, 1) and (odd Z_{>=1}, Syr, 1). The claim is
-author-recorded at tier 0. An independent fresh-context refutation review
--- re-derivation of both inductions, identity fuzzing far beyond the
-evidence bounds, step-count bookkeeping laws, and a high-valuation corner
-family -- is described here as having failed to refute it and as having
-surfaced only precision repairs, absorbed into the proof page's case split
-and remark guard; no report, grade or verification record of that review
-is retained in this repository, so it warrants no tier. The declaration
-named in the `lean:` field, `Collatz.L25.claim`, exists in the Lean corpus
-(the statement is the conjunction of the named parts `equivalenceCT`,
+instantiates at (Z_{>=1}, T, 1) and (odd Z_{>=1}, Syr, 1). Tier 1 on a
+graded independent review whose acceptance, written conditional on L24's
+tier, is in force from this landing; the card cites the grade and asserts no
+tier of its own. The record is retained under
+[[theory/spine_potential/L25_reaching_one_equivalence/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]]:
+at subject revision 01e88d5a0 the reviewer (fresh-context session, Claude
+Fable 5.1; `report.md`), reading the statement field, [_proof.md](_proof.md),
+`evidence/_index.md` and `evidence/main.py` with L24's statement field and
+the two standing rows from a frozen extraction, re-derived the step-fusing
+identities, both strong inductions and the micro-claim v(n) <= k, attacked
+the corollary's two L24 instantiations and its quantifier, searched for a
+counterexample to 10^6 by a structurally different route
+(`independent_leg.py`: explicit orbit lists, the two inclusions, the index
+map and the step-count arithmetic) and planted six controls against the
+author evidence (`planted_controls.py`), and returned **refutation-failed**;
+the grader (separately spawned fresh-context session, Claude Fable 5.1;
+`grade.md`) re-derived the two load-bearing steps, reran the evidence and
+both legs with a spot-check of its own (`spot_check.py`), graded the report
+**PASS** and asserted tier 1 for the whole statement field of L25 at
+01e88d5a0, "in force only while L24 stands at tier >= 1 with no stale mark
+in the live ledger", L24's acceptance filed and its tier recorded first. That
+condition is met at this landing: L24 moves to tier 1 on its own graded
+refutation-charge review at the same subject revision, filed under its card
+at
+`collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/verify/refutation_review_01e88d5a0/`,
+and the two rows move in the order L24, then L25, recorded here and on the
+record. An accepted review is read at its filing, and a grade written
+conditional on a premise's tier is governed by its condition: should L24
+later read tier 0 or carry a stale mark for any reason, the same condition
+takes this acceptance out of force and this card says so; should L24 be
+refuted or return to open, this claim also becomes stale under the
+standing rules. L24 is load-bearing for the corollary alone -- the three
+equivalences cite no claim -- but the statement field is one claim and
+takes no partial tier. The reviewed text is the current text: the statement
+field, [_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
+are unchanged since 01e88d5a0 (a reader checks with
+`git diff 01e88d5a0 HEAD -- collatz/theory/spine_potential/L25_reaching_one_equivalence`);
+this filing changed the `tier:` line and the body from **Standing** onward
+and added the `evidence/verify/` pages, whose generated link row and
+`updated:` stamp are the only later change to `evidence/_index.md`. The
+review's findings, none a counterexample or an unproved load-bearing step,
+are recorded on the record page and not applied to the reviewed bytes; any
+later edit to them is a new revision disclosed here. The declaration named
+in the `lean:` field, `Collatz.L25.claim`, exists in the Lean corpus (the
+statement is the conjunction of the named parts `equivalenceCT`,
 `equivalenceTSyr`, `transferT`, `transferSyr` in the claim folder's
 `Statement.lean`, with the two transfer arms stated through L24's schema
 hypothesis at the two named instantiations) and passes the axiom audit
 (propext, Classical.choice, Quot.sound; no sorry, no native_decide); it is
 written to render the whole statement, but no independent whole-statement
 fidelity audit of it is retained, so the kernel proof does not raise the
-tier. The claim stands as author-recorded until a review record or a
-fidelity-audit record and grade are filed under `evidence/verify/`.
+tier beyond 1.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim in the interface stratum: the map bridges fixing
@@ -87,18 +121,23 @@ certificate takes to the charter statement]].
 ## Roadmap
 
 Closed on the mathematics -- elementary bridges proved in full, with no
-doors; open only on standing, where no verification record is filed.
+doors; open only on tier 2, which needs a fidelity audit of the kernel
+declaration.
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md);
   the certificate-transfer corollary composes with
   [[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] at its two
   named instantiations; the kernel declaration `Collatz.L25.claim` passes
   the axiom audit.
+- [x] Tier 1: the fresh-context refutation-charge review of the whole
+  statement at 01e88d5a0 (verdict refutation-failed) and its PASS grade
+  asserting tier 1 behind L24 are retained under
+  `evidence/verify/refutation_review_01e88d5a0/` with the reviewer's two
+  legs, their logs and the grader's spot-check; the grade's condition is
+  met with L24 at tier 1, promoted first.
 - [ ] Tier 2: needs a record filed under `evidence/verify/` of an
   independent whole-statement fidelity audit of `Collatz.L25.claim`
   against the statement of record -- the subject revision and paths, the
   reviewer's report with its verdict, a separate grader's grade, and the
   clean-checkout Lean gate run by a non-author at promotion. Until then
-  the card is author-recorded at tier 0.
-- [x] The review's precision repairs are disclosed and absorbed into
-  the proof page's case split and remark guard.
+  the card stands at tier 1 on the review record.

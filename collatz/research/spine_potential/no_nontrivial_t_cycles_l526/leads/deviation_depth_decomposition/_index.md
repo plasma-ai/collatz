@@ -35,7 +35,7 @@ explicitly parameterized obligation family.
 
 ## The identity
 
-Via L2 (tier 0, read live from `collatz/lemmas.md`) the containment
+Via L2 (tier 1, read live from `collatz/lemmas.md`) the containment
 demand at cell (K, A) concerns the carry spectrum near the targets
 t = x·|Delta|. Pull t back through the spectrum's parity peel along
 its own membership chain: after p levels with j odd branches the

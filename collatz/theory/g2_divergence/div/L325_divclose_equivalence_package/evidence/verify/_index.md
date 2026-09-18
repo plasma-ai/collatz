@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
 desc: |
-  Second-route check for L325 from the fresh-context adversarial
-  round: a certified log-bracket verification of the five-way
-  equivalence constants 3 ln P_p <= sum 1/x_j <= (18/5) ln P_p via
-  two-sided rational enclosures of e^q (Taylor + geometric tail) on
-  11 distinct real orbits x multiple prefixes and 6 adversarial
-  synthetic lists incl. the boundary x = 1, with a negative control
-  at constant 3.4 refuted. Exit 0 = all attacks survived.
+  Independent verification records for L325: refutation_review_01e88d5a0/
+  holds the fresh-context refutation-charge whole-claim review at subject
+  revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed)
+  with two legs and eight planted controls, and the separate grader's grade
+  (PASS; the tier-1 acceptance) with its spot-check -- the record the
+  card's tier 1 cites; beside it, the earlier log-bracket leg main.py and
+  the kernel_correspondence note, neither a tier record.
 tags: []
 sources: []
 created: 2026-07-24T04:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T12:01:23Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify
@@ -28,7 +28,32 @@ whole-statement audit is the open tier-2 gate.
 
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/main.py|main.py]]: ...
 
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_01e88d5a0/_index|refutation_review_01e88d5a0/]]: Independent refutation-charge whole-claim review of L325 at subject
+revision 01e88d5a0: the reviewer's report (verdict refutation-failed on
+the whole statement; six findings, none load-bearing) and the separate
+grader's grade (PASS; the tier-1 acceptance, tier 2 declined), both by
+fresh-context sessions identified by role and model, with the reviewer's
+two runnable legs, the eight planted controls as run and the grader's
+spot-check; the record L325's tier 1 cites.
+
 ***
+
+The verification lane for L325. `refutation_review_01e88d5a0/` is the
+record of the graded fresh-context review of the whole statement, proof and
+author evidence as they stand at `01e88d5a0`; its filing page names the
+subject revision and paths, quotes the verdict and the grade, identifies the
+reviewer and the grader by role and model, records the dependency rows as
+the report read them and as the live ledger reads them at filing, discloses
+the extraction's redactions, gives the rerun line of each leg with the exit
+codes observed, and says which reviewed text changed after the review and
+how. The grade's PASS is the tier-1 acceptance of the statement at
+`01e88d5a0`; the card records that tier citing the grade and asserts none of
+its own. The two files beside that record predate it and confer no tier:
+`main.py` is the retained harness of an earlier fresh-context review whose
+report and grade were not retained, and `kernel_correspondence.md` is the
+author-recorded note preparing the tier-2 fidelity audit of
+`Collatz.L325.claim`, which remains open. The paragraphs below describe
+`main.py`.
 
 **Provenance.** `main.py` was written by the fresh-context verifier of the div
 rows band during L325's adversarial verification round, delivered

@@ -129,11 +129,11 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], and
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], the reciprocal-sum
-   and run-mass frame (L325, L330 and L343 at tier 0; L343 read tier 1 at
-   a9fa24a6a; on distinct-values positive \(T\)-orbits), with the floor
-   itself held:
+   and run-mass frame (L325 at tier 1, L330 and L343 at tier 0; L343 read
+   tier 1 at a9fa24a6a; on distinct-values positive \(T\)-orbits), with the
+   floor itself held:
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) proves
-   it, and L325(e) (tier 0) carries it one way to the face.**  L325 gives the
+   it, and L325(e) (tier 1) carries it one way to the face.**  L325 gives the
    exact equivalent currencies for the reciprocal-sum floor, L330 converts the
    relevant currency to run mass, and L343 closes the hover residual by the
    suffix-composition dwell cap.  Every divergent orbit has distinct values, so
@@ -154,8 +154,8 @@ statement shells; no tier rides any of them.
    KS-mass composite re-scoped in place to a conditional cashing lemma
    (minimum tier 0; source provenance and every stated window/scope fence
    retained).**  L565 explicitly consumes the
-   L325/L330/L343 frame (entry 4: L325, L330 and L343 at tier 0) and the
-   live tier-0 corridor rows to propose
+   L325/L330/L343 frame (entry 4: L325 at tier 1, L330 and L343 at tier 0)
+   and the live tier-0 corridor rows to propose
    \[
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
    \]
@@ -176,12 +176,12 @@ statement shells; no tier rides any of them.
    unsplit \(\{Div\wedge H2\}=\emptyset\) (owner:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
    on L528's ladder; the L683-with-L325(e) composition still owes its own
-   claim card).**  L683 (tier 2) with L325(e) (tier 0) gives that every
+   claim card).**  L683 (tier 2) with L325(e) (tier 1) gives that every
    divergent orbit is never cofinally tame, so the cofinally-tame DIV face
    \(\{Div\wedge CT\wedge H2\}=\emptyset\) is closed and the floor is held.
    What remains open on this side is PF-H2-minus -- no \(n, V\) with Div,
    \(H2_V\), NT and reciprocal summability -- which is equivalent to L528
-   itself on the held ground (L683 at tier 2, L325(e) at tier 0), so closing
+   itself on the held ground (L683 at tier 2, L325(e) at tier 1), so closing
    it closes the horn; the residual page carries what any proof must do, and
    entries 7--9 prosecute the same remaining configuration on the CARRY face,
    since the floor puts every divergent orbit on the not-tame side.  The four
@@ -364,7 +364,7 @@ prices.  Entry 1 does not raise that minimum, and its warrant is stated in its
 own entry rather than assumed from L315's row: the link rests on a kernel-held
 auxiliary declaration, while the tier-2 row certifies L315's own three-kill
 statement.  The prefix warrants **nothing** about L527, L528, or L529.  The later
-held islands have minima tier 0 (entry 4, set by L325 and L330; entries 5 and
+held islands have minima tier 0 (entry 4, set by L330 and L343; entries 5 and
 7); gaps prevent any of them from extending the prefix.
 
 The route's adjacent held seams were walked rather than inferred:

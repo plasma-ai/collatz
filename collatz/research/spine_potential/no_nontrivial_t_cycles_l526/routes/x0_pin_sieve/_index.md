@@ -53,7 +53,7 @@ on the ladder, owned by no door.
 
 1. **The cycle-equation ground (held).** Any nontrivial T-cycle is a
    cell (K, A) hit D | rho(w') with positive staircase rho -- L2
-   (tier 0). Every object below speaks through this stratum.
+   (tier 1). Every object below speaks through this stratum.
 2. **The quotient-class law (exact, elementary).** For a word w' at
    cell (q_j, p_j) and any depth r with gcd(D_r, D_j) = 1: if
    D_j | rho(w'), then the transfer integer
@@ -135,7 +135,7 @@ A positive carry rho(w') then forces the actual moving quotient
 rho(w')/D_j NEGATIVE before any residue arithmetic, so membership of
 its pin class in the positive realized window 1 <= x_0 <= q_j q_{j+1}
 is not evidence about plus-side realized cycles — positive cycles
-force 2^n > 3^k (L2, tier 0, read live). The connected-family record
+force 2^n > 3^k (L2, tier 1, read live). The connected-family record
 above therefore stands as a mechanism demonstration (the modular
 arithmetic and the conductor-depth condition behave exactly as
 stated), but its 100% window-miss rate at D_5 carries no plus-side

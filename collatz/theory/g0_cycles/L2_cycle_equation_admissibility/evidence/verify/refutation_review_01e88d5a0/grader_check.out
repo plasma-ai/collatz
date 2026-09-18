@@ -1,0 +1,8 @@
+  [ok] cycle equation + (a) + (b) on all 47 periodic (x, n) pairs, n <= 12, |x| <= 3000, rho via matrix product and positional sum
+  [ok] (c): every admissible unit move of one position strictly raises rho (so all-first / all-last are the unique min / max) and both closed forms hold, n <= 11, k = 0..n
+  [ok] (d) on positive cycles with an element <= 1e5 ([1]): odd minimum, q_1 = 0, value formula, transported bounds
+  [ok] (d) scope: negative cycles with even minima exist ([-136, -10])
+  [ok] closing sentence witness: realizer of (1,1,0) is the integer -5, not in Z+
+  [ok] remark: every nonzero integral realizer (n <= 10) is T^n-periodic with true parities equal to the word
+  [ok] finding 1 premise: 2^n > 3^k with k >= 1 implies k < n (3^k >= 2^k)
+GRADER SPOT-CHECKS PASS

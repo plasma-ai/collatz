@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/main.py
++++ b/collatz/theory/spine_potential/L24_windowed_descent_schema/evidence/main.py
+@@ -111,7 +111,7 @@
+         if drop:
+             continue  # (b), anywhere in the window
+         # x = F^{m(n)}(n) != t here
+-        if (Phi[x], Phi[n]) in rel or (weak and Phi[x] == Phi[n]):
++        if (Phi[n], Phi[x]) in rel or (weak and Phi[x] == Phi[n]):
+             continue  # (b)
+         return False
+     return True

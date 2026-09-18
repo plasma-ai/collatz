@@ -104,8 +104,8 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (L379 tier 1 and L325 tier 0, read live; at 6c1c2eefb L325 read tier 1) and
-   L577(C)(D) (tier 1 read live): on every divergent
+   (L379 and L325 tier 1, read live; at 6c1c2eefb L325 read tier 1 and at
+   01e88d5a0 tier 0) and L577(C)(D) (tier 1 read live): on every divergent
    orbit the forced package holds — finite bank `P_inf < infinity`, NT,
    convergent ledger — and the exact anchor factorization
    `x_{r_j} + 1 = (n+1) 2^{rho_j} P_j`, `P_j` increasing to `P_inf`.
@@ -479,7 +479,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    bounded depth `Phi_j -> infinity` IFF `Z_j -> infinity`: this
    item's `Z`-obligation IS
    [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-   `Phi`-law (tier 0, candidate proof, read live) in other
+   `Phi`-law (tier 1, read live) in other
    coordinates — one lever, not two. The defect outside bounded
    depth is one-sided and exact: `Z_j <= B` gives only
    `n_min^+(j) < 2^{d_{j+1}} B`, which need not squeeze the plain
@@ -724,10 +724,10 @@ Mint, hold, and intake decisions on this page's audited material
   of item 4's consequence paragraph, free of lemma (iii) — is minted
   as
   [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]
-  (tier 0, candidate proof; the identity audit on this page is its cited
-  audit, and the claim carries its own machine gate and its verify
-  debt). Candidate B — H2's exact purchase (under the anchor bound
-  every H2_V index is an exact hop) together with the finite-alphabet
+  (minted at tier 0 as a candidate proof carrying its own machine gate and
+  its verify debt, with the identity audit on this page as its cited audit;
+  tier 1 read live). Candidate B — H2's exact purchase (under the anchor
+  bound every H2_V index is an exact hop) together with the finite-alphabet
   truth of lemma (iii) — is HELD from minting: two heterogeneous
   components without a single crisp statement; re-weigh after the
   RATE/SIGN-RIG levers settle which component the lane

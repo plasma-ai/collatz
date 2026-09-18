@@ -55,10 +55,10 @@ and a digit pin of the total. Stdlib only; exit 0 = green.
 **Tier 0; author-recorded.** Candidate row awaiting independent
 fresh-context adversarial verification. The counting rows are consumed
 at their live ledger tiers --
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]] (tier 0,
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]] (tier 1,
 the run convention and maximality),
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a)
-(tier 0, distinct values) -- and the per-window census is consumed from
+(tier 1, distinct values) -- and the per-window census is consumed from
 the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]
 lead on [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s

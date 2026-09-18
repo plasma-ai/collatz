@@ -46,8 +46,8 @@ finite exact checks below the crossover.
 
 ## The composition algebra (why m vanishes)
 
-[[theory/g0_cycles/L1_cycle_bijection/_index|L1]] and
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 0) frame the
+[[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 0) and
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 1) frame the
 target; the realization theorem inside
 [[theory/g0_cycles/L372_area1_shell/_index|L372]] (tier 0) makes "no word with
 `Delta | S` in the strip" equal "no cycle with minimum in the strip"; the

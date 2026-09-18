@@ -203,8 +203,9 @@ hypothesis is carried, not hidden. The one open item is [GAP-J2b],
 recorded as a door. Author-recorded (tier 0): no report, grade or
 verification record of an independent review of this claim is
 retained in this repository, so no tier is warranted; every declared
-premise (L433, L434, L436, L32, L33, L34, L49) is author-recorded as
-well. Described scrutiny, none of it with a retained record
+premise but L32 (L433, L434, L436, L33, L34, L49) is author-recorded
+as well; L32 reads tier 1 on the refutation review filed under its
+`evidence/verify/`. Described scrutiny, none of it with a retained record
 (revision, scope, verdict, grade): an independent fresh-context
 refutation review confirmed the filed verdict table faithful to the
 record row for row with the supersession history correctly reflected

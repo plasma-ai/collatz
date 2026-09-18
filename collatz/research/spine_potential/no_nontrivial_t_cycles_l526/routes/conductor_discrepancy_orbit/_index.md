@@ -219,7 +219,7 @@ needs the digit stream, exactly as above.
 Lens: joint -- the orbit identity is a finite-place object consumed
 ONLY together with the Archimedean realized window (carriers L371/L372,
 tier 0, read live); the identity alone is twin-neutral and spends no
-+1. Sign-site: rho > 0 and D_j > 0 (Delta > 0 cells; L2, tier 0) make
++1. Sign-site: rho > 0 and D_j > 0 (Delta > 0 cells; L2, tier 1) make
 the window comparison two-sided; the +1 enters through the window's
 carriers. Twin: measured, not argued -- the 3x-1 17-cycle stays
 inhabited at pin 17 through every divisor of every tested conductor.

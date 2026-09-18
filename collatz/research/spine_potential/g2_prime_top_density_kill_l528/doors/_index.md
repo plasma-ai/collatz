@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-18T01:51:10Z
+updated: 2026-09-18T12:01:23Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -35,7 +35,7 @@ increment advances three programs at once. The hardest and the
 highest-leverage single step on the front.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass/]]: Dormant door (DIV face): superseded by the recorded tame-face
-exclusion from L683 (tier 2) with L325(e) (tier 0). L565's
+exclusion from L683 (tier 2) with L325(e) (tier 1). L565's
 conditional KS-mass route retains separate non-ledger obligations;
 its L651-based financing retirement remains tier-0 working advice.
 
@@ -49,7 +49,7 @@ kill through period 14. The bar is fixed in advance.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
 theorem on divergent orbits composed from L683, tier 2, and L325(e),
-tier 0) from H2. The
+tier 1) from H2. The
 instrument space is narrowed by theorem to one datum — Archimedean
 stabilization of the least cylinder representatives — consumed
 through an orbit-level law; word data, local residues, mantissa

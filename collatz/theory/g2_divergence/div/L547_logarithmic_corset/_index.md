@@ -144,9 +144,10 @@ survived (the description below); the reviewer's report and a grade shown
 distinct from the author are not retained, so the description confers no
 tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
-inherited. L329, L330, L335, and L343 all read tier 0 in the live ledger
-(lowered for want of a retained record of their own; at 6c1c2eefb they read
-tier 1) and are consumed at the standing on their own cards.
+inherited. L329 reads tier 1 in the live ledger on the refutation review
+filed under its `evidence/verify/`; L330, L335, and L343 read tier 0
+(lowered for want of a retained record of their own; at 6c1c2eefb all four
+read tier 1); the four are consumed at the standing on their own cards.
 
 **Standing addendum (verification pass).**  The commissioning manager graded
 the contract-complete report of the isolated fresh-context verifier (label

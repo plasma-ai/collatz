@@ -41,7 +41,7 @@ If G_d = gcd(N, 2^d - 1, 3^d - 1) = 1 for every 1 <= d <= D, then:
 and every nonzero target has Gamma-orbit longer than D; (ii) for every
 fixed signed free equation over Gamma, the count F(t) is constant on
 Gamma-orbits and |Gamma| divides F(0); (iii) the L2 closure-word fiber
-at 0 (L2 tier 0, the cycle-equation carrier) is rotation-invariant,
+at 0 (L2 tier 1, the cycle-equation carrier) is rotation-invariant,
 and since gcd(K, A) = 1 every weight-K word has full period A, so A
 divides the admissible hit count. The elementary group-action proof is
 recorded in the formulation; the toys corroborate rather than prove.

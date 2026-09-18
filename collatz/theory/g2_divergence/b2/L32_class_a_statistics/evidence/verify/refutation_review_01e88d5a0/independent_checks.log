@@ -1,0 +1,24 @@
+  [ok] 3^200 < 2^317 via bit_length (bit_length == 317)
+  [ok] 3^200 > 2^316 (so the certificate is tight to one bit)
+  [ok] gamma*log2(3)_upper - 1 = -513/4000
+  [ok] -513/4000 < -1/8
+  [ok] (2m)! >= 2^m m! for m <= 60
+  [ok] t^2/2 - t/10 = -1/200 at t = 1/10
+  [ok] alternating-series lower bound L for e^(-1/200) is < 1 and > 199/200
+  [ok] #heavy(k) <= 2^k * L^k (hence <= 2^k e^(-k/200)) for 1 <= k <= 1200, Pascal route
+      max used fraction of cap over k <= 1200: 0.523014; first failure k = None
+  [ok] brute-force heavy enumeration agrees with Pascal route for k <= 20
+  [ok] first-term exponent gap 7/160 - 3/100 = 11/800 > 0
+  [ok] N1: 73 * 11 > 800 and 72 * 11 <= 800 (threshold located)
+  [ok] log2(3/2) upper 117/200
+  [ok] (7/20)(117/200) = 819/4000
+  [ok] theta/2 = 1940/4000
+  [ok] slack 1940/4000 - 819/4000 = 1121/4000
+  [ok] 4000/1121 < 4
+  [ok] N2(C1=1) = 2^24 (fails at j-1=23)
+  [ok] N2(C1=2) = 2^29 (fails at j-1=28)
+  [ok] N2(C1=10) = 2^38 (fails at j-1=37)
+  [ok] N2(C1=100) = 2^52 (fails at j-1=51)
+  [ok] N2(C1=1) located at j = 24 as the proof/evidence states
+  [ok] all four final exponents < 1; largest = 3993/4000
+  [ok] 0.15 * 7 >= 1 (k* <= (1/2) log2 N from N = 2^7)

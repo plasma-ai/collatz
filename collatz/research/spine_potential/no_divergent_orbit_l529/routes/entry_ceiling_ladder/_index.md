@@ -82,10 +82,10 @@ non-anchored lane is the 2-adic digit/coset geometry).
 
 1. **The sub-linear ghost calibration (the first cheap probe; decides
    the route's floor).** Build the L34(d)-style ghost ray at profile
-   p^{1/3} and decide its L32 class-A membership (tier 0 rows, read
-   live). Either verdict re-prices the band: membership means the
-   band's kill MUST consume an input the ghost lacks beyond the
-   axioms' slack (naming exactly which occupancy statements are
+   p^{1/3} and decide its L32 class-A membership (L34 tier 0 and L32
+   tier 1, read live). Either verdict re-prices the band: membership
+   means the band's kill MUST consume an input the ghost lacks beyond
+   the axioms' slack (naming exactly which occupancy statements are
    ghost-blind); non-membership locates the axiom the sub-linear
    profile already violates -- a free fence.
 2. **The epsilon-ceiling demonstration.** The weakest nontrivial rung

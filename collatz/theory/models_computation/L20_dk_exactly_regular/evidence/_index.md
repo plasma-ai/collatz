@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:28:46Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T12:01:23Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular/evidence
@@ -21,14 +21,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/models_computation/L20_dk_exactly_regular/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/_index|verify/]]: Second-route check for L20, preserved from the fresh-context
-adversarial verification round: a complete-DFA rebuild under a
-THIRD comparator semantics (boolean geq-flag against the page's
-relation-state and ceil-halving forms) with its own Moore
-minimization -- even-k minimal counts diffed exactly, the odd-k
-minimal table computed, DFA-vs-oracle exhaustion, the
-threshold-straddling sweep, and the M_c = 1 census extended to
-all k <= 18 including odd. Exit 0 = all six legs green.
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/_index|verify/]]: Verification lane for L20: refutation_review_01e88d5a0/, the record of
+the graded fresh-context refutation-charge review at 01e88d5a0 (verdict
+refutation-failed; grade PASS, tier 1 in force), which the claim's tier 1
+cites; and the second-route harness of an earlier fresh-context round
+whose report and grade are not retained (a DFA rebuild under a third
+comparator semantics with its own minimization, the odd-k minimal table,
+the M_c = 1 census to all k <= 18; run.py, exit 0 = all legs green).
 
 ***
 

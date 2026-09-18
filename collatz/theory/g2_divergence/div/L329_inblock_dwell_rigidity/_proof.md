@@ -199,14 +199,18 @@ individual hover run's dwell -- see (f). QED (e)
 Claim: for every j and every M there is an in-block letter word of
 length >= M whose REAL-interval realizer set is nonempty.
 
-*Greedy induction.* Let I be any nondegenerate subinterval of
-(2^j, 2^{j+1}) (real endpoints). At least one of
-I cap (2^j, b_j] and I cap (b_j, 2^{j+1}) contains a nondegenerate
+*Greedy induction.* Let c_j = (2^{j+2} - 1)/3, the real threshold
+at which (3x+1)/4 = 2^j and (3x+1)/2 = 2^{j+1} (c_j = b_j + 1 for
+even j and c_j = b_j + 1/3 for odd j). Let I be any nondegenerate
+subinterval of (2^j, 2^{j+1}) (real endpoints). At least one of
+I cap (2^j, c_j) and I cap (c_j, 2^{j+1}) contains a nondegenerate
 subinterval I'. The corresponding region-forced letter map (the
-affine y = (3x+1)/2 on the low region, y = (3x+1)/4 on the high
-region) is affine increasing and, by the real-interval content of
-(a) (the bracketing inequalities are strict on interiors), maps I'
-into (2^j, 2^{j+1}) as a nondegenerate interval. Iterating from
+affine f_1(x) = (3x+1)/2 on the low region, f_2(x) = (3x+1)/4 on
+the high region) is affine increasing and maps I' into
+(2^j, 2^{j+1}) as a nondegenerate interval, by the explicit real
+inequalities: f_1 maps [2^j, c_j) into [(3 2^j + 1)/2, 2^{j+1})
+and f_2 maps [c_j, 2^{j+1}) into [2^j, 3 2^{j-1} + 1/4), both
+inside [2^j, 2^{j+1}) for j >= 1. Iterating from
 I = (2^j, 2^{j+1}) produces, for every M, a forced word of length M
 with a nonempty realizer interval. In log2 coordinates
 t = log2 x - j both maps are t -> t + (log2 3 - 1) + o(1)

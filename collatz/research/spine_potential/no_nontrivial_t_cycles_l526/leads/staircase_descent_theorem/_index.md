@@ -35,7 +35,7 @@ mathematics in the anatomy contract's form, never asserts it exists.
 
 ## What must exist
 
-Via L2 (tier 0, read live from `collatz/lemmas.md`) the corner closure
+Via L2 (tier 1, read live from `collatz/lemmas.md`) the corner closure
 demand is exactly a char-0 vanishing-sum event: the signed
 2-3-monomial lift S(w) - x·2^A + x·3^K = 0, with the window rows
 (L371 tier 0; the corner caps at their stated tier and hypotheses)

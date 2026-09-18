@@ -1,0 +1,18 @@
+  [ok] orbit formula (formal): 500 seeded random words over random rational starts
+  [ok] orbit formula (true orbits): starts 1..1000, prefixes k in {1, 5, 20}
+  [ok] cycle equation on the cycle through 1: x_0 (2^2 - 3^1) = rho, both rho forms
+  [ok] consequences (a)+(b) on the cycle through 1: k >= 1 and the 2^n vs 3^k comparison matches the sign
+  [ok] cycle equation on the cycle through -1: x_0 (2^1 - 3^1) = rho, both rho forms
+  [ok] consequences (a)+(b) on the cycle through -1: k >= 1 and the 2^n vs 3^k comparison matches the sign
+  [ok] cycle equation on the cycle through -5: x_0 (2^3 - 3^2) = rho, both rho forms
+  [ok] consequences (a)+(b) on the cycle through -5: k >= 1 and the 2^n vs 3^k comparison matches the sign
+  [ok] cycle equation on the cycle through -17: x_0 (2^11 - 3^7) = rho, both rho forms
+  [ok] consequences (a)+(b) on the cycle through -17: k >= 1 and the 2^n vs 3^k comparison matches the sign
+  [ok] k = 0 degeneration: all-even words have realizer 0 (no cycle on the nonzero integers)
+  [ok] factorization identity sum_i 3^(k-i) 2^(i-1) = 3^k - 2^k for k <= 12
+  [FAIL] rho upper sharpness -- n=1 k=1 q=(0,)
+  [ok] minimum normalization on {1, 2}: odd minimum, q_1 = 0, value formula within the transported bounds
+  [ok] integrality forces parity match: all 51 nonzero integral realizers with word length <= 14 are parity-faithful
+  [ok] integral realizers exist in both signs (the sign gap is real)
+  [ok] mutation: rho + 1 breaks the cycle equation on every fixture
+FAILURES (1 of 17 checks): rho upper sharpness

@@ -29,7 +29,7 @@ and asks for a ONE-SIDED gap bound there.
 
 ## Mechanism
 
-Via L2 (tier 0, read live from `collatz/lemmas.md`) a cycle at cell
+Via L2 (tier 1, read live from `collatz/lemmas.md`) a cycle at cell
 (K, A) is exactly a word w with S(w) = x·Delta for an admissible x, so
 the containment demand is: no element of the spectrum equals any
 admissible target. Order the spectrum; for each target x·Delta define

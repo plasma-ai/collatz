@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:06:40Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/g2_divergence/c1/L12_preimage_characterization/evidence
@@ -16,6 +16,13 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|..]]
 
 [[theory/g2_divergence/c1/L12_preimage_characterization/evidence/main.py|main.py]]: ...
+
+[[theory/g2_divergence/c1/L12_preimage_characterization/evidence/verify/_index|verify/]]: Independent verification records for L12: refutation_review_01e88d5a0/
+holds the fresh-context refutation-charge whole-claim review at subject
+revision 01e88d5a0 -- the reviewer's report (verdict refutation-failed on
+the whole statement) with its two runnable legs and six planted controls,
+and the grade (PASS; the tier-1 acceptance in force from its filing) with
+the grader's check -- the record the card's tier 1 cites.
 
 ***
 

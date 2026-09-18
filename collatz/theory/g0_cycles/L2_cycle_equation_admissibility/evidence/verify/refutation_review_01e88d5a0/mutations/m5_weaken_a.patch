@@ -1,0 +1,11 @@
+--- a/collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py
++++ b/collatz/theory/g0_cycles/L2_cycle_equation_admissibility/evidence/main.py
+@@ -132,7 +132,7 @@
+         checker.check(
+             f'consequences (a)+(b) on the cycle through {x0}: k >= 1 '
+             f'and the 2^n vs 3^k comparison matches the sign',
+-            k >= 1 and ((2 ** n > 3 ** k) if x0 > 0 else
++            k >= 0 and ((2 ** n > 3 ** k) if x0 > 0 else
+                         (2 ** n < 3 ** k)))
+ 
+ 

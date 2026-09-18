@@ -31,7 +31,7 @@ sub-problem below), and until it is minted and audited nothing on this
 page supports anything.
 
 Setting, fixed by
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 0, read
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 1, read
 live): cell (K, A), Delta = 2^A - 3^K, word = carry exponents
 0 = c_0 < c_1 < ... < c_{K-1} <= A - 1, S(w) = sum_{j<K} 3^{K-1-j} 2^{c_j},
 demand Delta | S(w), x = S/Delta. Corner cell
@@ -202,7 +202,7 @@ tiers read live; the map asserts navigation, never standing):
    T-side frame: positive T-cycles are the object, the corner pair is
    the frontier's normal form. Sanctions every T-side statement below.
 2. HELD -- [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]
-   (tier 0). The cycle equation and x = S/Delta: every object on this
+   (tier 1). The cycle equation and x = S/Delta: every object on this
    route is arithmetic on this row. What the link yields: the kill
    reduces to word-level integrality, the demand Delta | S(w).
 3. HELD -- [[theory/g0_cycles/L119_hercher_ladder_stall/_index|L119]] /

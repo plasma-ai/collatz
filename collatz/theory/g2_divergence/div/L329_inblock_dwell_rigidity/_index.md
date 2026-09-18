@@ -74,11 +74,11 @@ statement: |
   [map: T; odd points in Syracuse form; runs, dwell, and internal
   words per the setting above]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L325
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/g2_divergence/div/L329_inblock_dwell_rigidity
@@ -189,48 +189,68 @@ the suppression and hover counts, and the loud realizability fence]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), with the two declared refinements (the prefix
 form of the pin, which implies the record's same-word form, and the
-kept-as-stated per-class count) named in the statement notes.
-Author-recorded (tier 0): this card describes a fresh-context
-refutation review -- the statement matched clause-for-clause (a)-(f)
-to the row of record including the L320 consumption guard and every
-constant (the W table, q = sqrt(2)/3, the delta certificates, the
-7/25 exponent, 2^79 < 3^50); every clause re-derived hostilely (the
-dichotomy bracketing at both parities, the no-11 and no-222
-cross-multiplications, the count bounds with the disjoint-window
-argument, the Lemma T induction, the three-state W machine with its
-Padovan recurrence, the (d) Abel summation, the exact delta
-certificates, the (e) chain, and the (f) greedy interval
-induction), with the consumption ledger verified honest (only
-L325(a); Lemma T self-contained; L320 nowhere); both evidence modes
-green with four mutation probes convicting red and fast and the
-census fence honestly framed as a from-below datum; all four doors
-verified against the old route records including the reopened
-multiblock door's certified H_ub(D) gate and the plain-text
-non-consumption of the later hover closure; and four original
-attacks (a broad in-vivo sweep over ~5000 orbits with the sharp pin
-verified CROSS-ORBIT -- entries of different orbits sharing a
-(j, word) class agree mod 2^{E(word)} exactly, over the 95
-multi-entry classes among 149 nonempty-word classes, zero
-violations; the seam dichotomy exact at j <= 400 where the filed
-evidence is exhaustive to j = 12; a constructive Lemma T inverse at
-N = 25 on 300 parity vectors; and the fence (f) mechanism run
-constructively for 300 letters at j = 12 and j = 20 with nonempty
-realizer intervals) -- that failed to refute the claim. No report of
-that review (subject revision, paths, scope, verdict, independence
-section) and no grade by a distinct grader is retained, so the
-description confers no tier. The review's harness is retained
-verbatim under
+kept-as-stated per-class count) named in the statement notes. Tier 1,
+citing the grade of the independent refutation-charge whole-claim
+review retained under
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]]:
+at subject revision 01e88d5a0 (the statement field, `_proof.md`,
+`evidence/_index.md` and `evidence/main.py`, with L325's statement
+field and the L325 and L329 standing rows) the reviewer
+(fresh-context session, Claude Fable 5.1; `report.md`) ran twelve
+attacks -- the complement identity at both parities, the (b)
+compositions and count bounds, W by a pair-state dynamic program
+against brute enumeration, the per-class count in its own units over
+every odd x in B_j for j <= 20, Lemma T by inverse construction to
+N = 14, the (d) algebra and constants as exact squared rationals, the
+(e) chain to j = 3000, the (f) induction, the orbit-level law on every
+odd seed below 2^13, the author evidence with six planted controls,
+the consumption of L325 and L320, and the statement's edge cases --
+and returned **refutation-failed** with six findings, none a
+disproof; the grader (separately spawned fresh-context session,
+Claude Fable 5.1; `grade.md`) verified the extraction against the
+frozen bytes, reran both evidence modes and the reviewer's legs,
+re-derived clauses (a) to (f) with its own third-route spot-check
+(`grader_spot.py`), graded the report **PASS** and asserted tier 1
+for L329 as frozen at 01e88d5a0. No excluded material reached the
+reviewer; the grade records no exposure. This card records that tier
+citing the grade and asserts none of its own. The strongest attack
+succeeded against the written proof, not the statement: the (f)
+greedy induction as reviewed split the real block at the integer
+threshold b_j, where the real threshold is c_j = (2^{j+2}-1)/3
+(c_j - b_j = 1 for even j, 1/3 for odd j), so every nondegenerate
+real interval inside (b_j, c_j) maps below 2^j (witness j = 2:
+(4, 5) -> (13/4, 4)); the report's Finding 1 specified the corrected
+argument (split at c_j; f_1[2^j, c_j) and f_2[c_j, 2^{j+1}) both land
+in [2^j, 2^{j+1})), verified it exactly (Legs E1-E5), and the grade
+re-derived it. Per the grade's first condition the current (f) text
+of `_proof.md` differs from the reviewed text at 01e88d5a0 by exactly
+this correction, and by nothing else; the statement field,
+`evidence/_index.md`, `evidence/main.py` and the rest of `_proof.md`
+are the reviewed bytes. The wording repairs the grade recommends but
+does not require (Lemma T's omitted injectivity case, Finding 2; the
+rotation-coding parenthetical as holding up to o(1) corrections,
+Finding 3; the literal first conjunct of the evidence leg
+"q/(1-q) < 1 via 8 < 9", Finding 5; the "exceptional prefix" wording,
+Finding 6) are not applied and stand as findings on the record page.
+L325 is not load-bearing (Finding 4 and the grade's section 4): the
+only orbit property any step uses is the pairwise-distinct-values
+hypothesis written into the statement, so `depends_on: [L325]` stays
+as ambient context and this tier does not depend on L325's standing.
+The earlier fresh-context harness retained under
 [[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg, not a report; the standing rests on the proof and
-evidence named here and on that leg.
+(`main.py`) is a leg without a report and confers no tier; the
+standing rests on the proof, the evidence, and the filed record.
 
 ## Roadmap
 
-- [ ] Tier 1: an independent fresh-context refutation review under the
-  verification contract, with its report (subject revision, paths, scope,
-  verdict, independence section, parts (a)-(e)) and a distinct grader's grade
-  retained under `evidence/verify/`; the retained reviewer harness there is a
-  leg, not a report.
+- [x] Tier 1: the independent fresh-context refutation-charge review at
+  subject revision 01e88d5a0, with its report (subject revision, paths,
+  scope, verdict, independence section, parts (a)-(e)) and the distinct
+  grader's grade (PASS, tier 1), is retained under
+  `evidence/verify/refutation_review_01e88d5a0/` with the reviewer's legs,
+  six planted controls and the grader's spot-check; the earlier reviewer
+  harness under `evidence/verify/` is a leg without a report. The (f) proof
+  text carries the one correction the grade's first condition names.
 - [ ]
   [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|multiblock_pinning]]
   (open, reopened from a scope-bounded kill): extend the single-block pin to

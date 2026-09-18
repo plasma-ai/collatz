@@ -181,7 +181,8 @@ first. Nothing on this page asserts anything about the genuine bad
 set; class and model statements only. Author-recorded (tier 0): no
 report, grade or verification record of an independent review of
 this claim is retained in this repository, so no tier is warranted;
-the consumed premises L433 and L32 are author-recorded as well.
+the consumed premise L433 is author-recorded as well, and L32 reads
+tier 1 on the refutation review filed under its `evidence/verify/`.
 Described scrutiny, none of it with a retained record (revision,
 scope, verdict, grade): an independent fresh-context refutation
 review confirmed T1-T4 faithful to the record row for row with the

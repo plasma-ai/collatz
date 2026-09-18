@@ -1,0 +1,2 @@
+independent leg: PASS for n <= 1000000
+python3 independent_leg.py 1000000  35.68s user 0.03s system 99% cpu 35.805 total

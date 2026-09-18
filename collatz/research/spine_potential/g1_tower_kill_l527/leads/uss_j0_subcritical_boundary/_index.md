@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-08-05T22:31:05Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:45:00Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads/uss_j0_subcritical_boundary
@@ -45,7 +45,7 @@ Nothing here closes L527 or L528.
 **Standings consumed (the rung, exactly).** The orbit-level horn partition is
 kernel-held (`Collatz.L527.h1_iff_not_h2`, orbit-indexed — see the scope note
 below). L260 T1 is tier 0, consumed only inside USS-J0's I.5-L527 sketch,
-which remains a candidate. L647's ledger row is tier 0, but the storage
+which remains a candidate. L647's ledger row reads tier 1, but the storage
 identity A1 is consumed at its **tier-0 candidate** standing — both g2p pages
 disclose this explicitly — and on the H1 stratum of `U` outside L647's corner
 class entirely (the fence below).

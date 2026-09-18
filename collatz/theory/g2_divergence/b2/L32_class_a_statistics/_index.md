@@ -34,10 +34,10 @@ statement: |
   T(n) = n/2 (n even), (3n+1)/2 (n odd); nothing here asserts
   anything about the charter map C]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/g2_divergence/b2/L32_class_a_statistics
@@ -127,44 +127,70 @@ computation).
 L32 as the engine half of its statistics no-go program: the class-A
 axioms every witness in the b2 lane poisons]].
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md). The strongest
-recorded attack -- allocating Ax3's full C2 N^(1/2) slack to every heavy
-word to inflate the heavy-itinerary mass -- fails structurally and is
-preserved as a walled door with the proof's depth-restriction analysis
-as the brick. The claim is recorded by its author (tier 0). This card
-describes a fresh-context refutation review -- the statement audited
-clause-by-clause against the row of record (axioms, exact rates, the
-derived-from-axioms-alone pin, and the fenced membership remark all
-faithful), every load-bearing proof step re-derived hostilely (the
-rational arithmetic, the elementary exponential-moment bound with its
-thin-but-real room above 1/200, the unroll, both covering and counting
-passes of part (i), and both thresholds of part (ii) including the
-no-ceiling-absorption pitfall), the evidence mutation-tested for teeth
-(three corruptions, all caught), and four original attacks (an
-independent heavy-word certification to depth 600 including all
-depth-multiple-of-20 boundary cases, a pointwise covering sweep on
-genuine T to 2 x 10^5 across depths up to 12, the part (i) counting
-display instantiated on genuine T at N = 10^6, and a corrupted-constant
-control producing 13625 counterexamples to confirm the sweeps would
-catch a real failure) -- that failed to refute the claim. The review
-upgraded one inheritance: the old record discharged the
-exponential-moment bound by citing Hoeffding 1963, while this page
-carries the self-contained discharge on-page, verified sound. No record
-of that review (revision, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+**Standing.** Proved at tier 1 by the self-contained argument in
+[_proof.md](_proof.md). The strongest recorded attack -- allocating Ax3's
+full C2 N^(1/2) slack to every heavy word to inflate the heavy-itinerary
+mass -- fails structurally and is preserved as a walled door with the
+proof's depth-restriction analysis as the brick. The whole statement
+survived an independent fresh-context refutation-charge review at revision
+`01e88d5a0` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+**refutation-failed**), graded **PASS** by a separately spawned
+fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
+the record is retained under
+[[theory/g2_divergence/b2/L32_class_a_statistics/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency row read. The review
+re-derived the heavy-word count bound as an exact combinatorial inequality
+valid for every k and confirmed it by a Pascal-row recursion against a
+rational lower bound on e^(-1/200) to k = 1200 and by brute force to
+k = 20, re-derived the covering claim of part (i) with its boundary case and
+the part (ii) exponents and thresholds (N1 = 2^73 the least power of two;
+N2(C1) located for four values of C1), checked both uses of Ax3 inside its
+depth range and the constants 1/200 and 0.97 independent of (C0, C1, C2),
+ran the slack-allocation attack behind the walled door and a thin-margin
+attack on 1/200 and found both fail, reran the author evidence in both
+modes, planted six controls on it, and probed the genuine shortcut map to
+N = 2^20; the grader re-derived the same steps by hand and by its own exact
+arithmetic, reran the evidence, the reviewer's checks and the planted
+controls, and ran the content test for independence. Three findings, none
+a defect in the statement or in a load-bearing step: the k <= 400
+heavy-count sweep of the evidence cannot separate the rate 1/200 from
+1/190 or 1/150, and its `--quick` range misses even 1/100, while the proof
+does not rely on the sweep (Finding 1); the statement leaves dbar's
+denominator (N or count(N)) implicit, which Ax1 makes immaterial
+(Finding 2); the genuine-T membership leg checks non-vacuity of class A,
+not the claim (Finding 3). The grade's PASS is the tier-1 acceptance: this
+card cites the grade (`grade.md`) and the report (`report.md`) and asserts
+no tier of its own. It applies to the statement field,
+[_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
+stand at `01e88d5a0`, which are the current text: `git diff 01e88d5a0` on
+this folder shows only this card's tier line, `updated:` stamp and body,
+the `verify/` row and `updated:` stamp in `evidence/_index.md` and the
+added `evidence/verify/` record; the evidence-index sentence Finding 1
+suggests is an open Roadmap item, an edit to a reviewed byte disclosed here
+when made. `depends_on` is empty and the proof cites no claim, so no
+premise's standing can make this acceptance stale. An earlier review
+described on this card through `01e88d5a0` left no retained record and
+conferred no tier; the on-page discharge of the exponential-moment bound it
+described is part of the text this record reviewed. No Lean declaration
+exists for this claim in this tree.
 
 ## Roadmap
 
-The delivered axiomatics, the described scrutiny, and the walling of the
+The delivered axiomatics, the filed review, and the walling of the
 strongest recorded attack
 ([[research/g2_divergence/b2/class_a_statistics_l32/doors/c2_slack_allocation/_index|c2_slack_allocation]])
-are folded into the standing prose. Open:
+are folded into the standing prose.
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, attacks and verdict refutation-failed, the reviewer's
+  programs and six planted controls with outputs captured at filing, and
+  the grade PASS by a grader distinct from author and reviewer.
+- [ ] The review's one non-blocking suggestion, an edit to a reviewed byte
+  to be disclosed on the standing line when made: a sentence on
+  `evidence/_index.md` saying the k <= 400 heavy-count sweep is not the
+  warrant for the rate 1/200, which Fact 2 proves for every k (Finding 1).
 
 Dormant:
 

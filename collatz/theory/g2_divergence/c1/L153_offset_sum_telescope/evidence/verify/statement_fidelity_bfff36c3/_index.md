@@ -120,7 +120,7 @@ render as a list item (whitespace only). Reviewer and grader are identified
 by role and model only.
 
 **Decision on the grade's fourth condition.** The grade asked that L25 still
-read proved at tier 2 in the live ledger; since `5155ab64` L25 reads tier 0,
+read proved at tier 2 in the live ledger; from `5155ab64` L25 read tier 0,
 for want of a retained record and not for any defect. The integrating
 session, a non-author distinct from the author, the reviewer and the grader,
 decides that the condition does not bind this record: the tier law's tier-2

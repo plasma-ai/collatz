@@ -212,11 +212,12 @@ member at all -- lives as the open door in doors/, stated exactly with
 both faces and with what each kill lemma fails to cover.
 Author-recorded (tier 0): no report, grade or verification record of
 an independent review of this claim is retained in this repository,
-so no tier is warranted; every declared premise (L433, L434, L435,
-L34, L35, L49, L32) is author-recorded as well, and the external Tao
-theorem consumed statement-grade in (alpha-3)/(alpha-4) is held as
-claims checked with proofs unverified, per the honesty section
-above. Described scrutiny, none of it with a retained record
+so no tier is warranted; every declared premise but L32 (L433, L434,
+L435, L34, L35, L49) is author-recorded as well, L32 reads tier 1 on
+the refutation review filed under its `evidence/verify/`, and the
+external Tao theorem consumed statement-grade in (alpha-3)/(alpha-4)
+is held as claims checked with proofs unverified, per the honesty
+section above. Described scrutiny, none of it with a retained record
 (revision, scope, verdict, grade): an independent fresh-context
 refutation review checked the row-less mint against its declared
 provenance clause by clause (all alpha and beta clauses, the

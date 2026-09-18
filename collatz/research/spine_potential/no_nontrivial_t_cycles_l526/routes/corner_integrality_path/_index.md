@@ -45,7 +45,7 @@ navigation, never standing.
    is the link that makes the map's target the charter conjecture's
    cycle front and not a map-local artifact.
 2. **Held -- [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
-   the cycle equation and admissibility (tier 0).** A T-cycle
+   the cycle equation and admissibility (tier 1).** A T-cycle
    traversal satisfies the exact equation
    x_0 (2^n - 3^k) = rho_n, positive cycles force 2^n > 3^k, and the
    admissible position sets are bracketed exactly. Every corner

@@ -1,0 +1,11 @@
+--- a/util/dk_dfa.py
++++ b/util/dk_dfa.py
+@@ -23,7 +23,7 @@
+     x = n
+     for _ in range(k):
+         x = t_step(x)
+-        if x < n:
++        if x <= n:
+             return True
+     return False
+ 

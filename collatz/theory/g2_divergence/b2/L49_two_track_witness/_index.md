@@ -209,10 +209,11 @@ and per the map convention it constrains nothing about the genuine
 (kind-2) bad set. Author-recorded (tier 0): no report, grade or
 verification record of an independent review of this claim is
 retained in this repository, so no tier is warranted; the consumed
-class definition L32 is author-recorded as well. Described scrutiny,
-none of it with a retained record (revision, scope, verdict, grade):
-an independent fresh-context refutation review confirmed statement
-fidelity to the row of record including the post-correction items
+class definition L32 reads tier 1 on the refutation review filed under
+its `evidence/verify/`. Described scrutiny, none of it with a retained
+record (revision, scope, verdict, grade): an independent fresh-context
+refutation review confirmed statement fidelity to the row of record
+including the post-correction items
 (the meta-corollary retyped via B_S with the degenerate-empty-fiber
 reading handled, part (e) at the tightened constant 1 - 1/(2m), whose
 declared strengthening was re-proved real: the S_W(m) construction

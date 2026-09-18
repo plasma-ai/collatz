@@ -5,7 +5,7 @@ desc: |
   cofinal-tameness clock. Post-FLOOR state: three held links
   (L315 tier 2; the freeze held at tier 0 with its clearance
   contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
-  L325(e) (tier 0), its WITHOUT-FLOOR program insurance only),
+  L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
   one gap: entry 4, the CARRY face, owned by this front, is the
   whole remaining obligation and equals the unsplit
   {Div and H2} = empty (the PF-H2-minus residual lead).
@@ -64,7 +64,7 @@ that datum or it is wall-blind.
    prosecution -- it buys only the vocabulary in which the closure of one
    side is stated. The live obligation is the **unsplit** {Div and H2} = empty.
 
-3. HELD (empty by citation -- L683 (tier 2) + L325(e) (tier 0); the literal
+3. HELD (empty by citation -- L683 (tier 2) + L325(e) (tier 1); the literal
    WITHOUT-FLOOR program survives as insurance only) -- the DIV face:
    {Div and CT and H2} = empty, historically posed WITHOUT FLOOR
    (owner: this program; the door program's bar object). What must
@@ -133,7 +133,7 @@ that datum or it is wall-blind.
    divergent positive T-orbit has convergent odd-point reciprocal sum -- the
    hypothesis of
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 0) is discharged verbatim, so every divergent orbit has, for every
+   (tier 1) is discharged verbatim, so every divergent orbit has, for every
    fixed W, only finitely many W-tame times from any fixed base. L581's tame
    clock T_W = {N >= 1 : 3^{O(N)} <= 2^{N+W}} and L325(e)'s W-tame set at
    s_0 = r are the **same set** -- same base, same width, same cleared

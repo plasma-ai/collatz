@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the band coordinate. Held prefix at
-  tier 0; the anchor-height dictionary partitions residual orbits
+  tier 1; the anchor-height dictionary partitions residual orbits
   into five cells of anchor words. Cell A dies on FLOOR; cell B on
   the entropy pinch (one audit gap), the (1, 139/138) census slice
   closed on B and band-locked D; C sits behind the
@@ -55,15 +55,15 @@ residual there and this map's gap g2 is one instrument menu for it.
 2. **HELD —
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 0 in the live ledger; it read tier 1 until a9fa24a6a lowered it),
-   normalized as PF-H2-minus on
+   (tier 1 in the live ledger; it read tier 1 until a9fa24a6a lowered it
+   and tier 0 at 01e88d5a0), normalized as PF-H2-minus on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].**
    L528 is equivalent to: no `n ≥ 1`, `V ≥ 0` with `Div(n)`, `H2_V(n)`,
    `NT(n)` and `(F)`. Every downstream link attacks a residual orbit
    carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
    filing rule on that page — the forced package stays OUT of the residual's
    statement; a link consuming it yields L528 modulo tier-0 composition and
-   says so. The composed warrant of the held prefix ends here at tier 0.
+   says so. The composed warrant of the held prefix ends here at tier 1.
 
 3. **HELD at card-recorded state — the anchor chart and the post-FLOOR
    height dictionary (tier-0 compositions; carriers:
@@ -71,7 +71,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]'s
    factorization, resting on L683 tier 2,
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L325(c)
-   tier 0; the chart itself
+   tier 1; the chart itself
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
    with L10(a') tier 1, L115(i) tier 1 and L577 tier 1 cross-front).** On a
    residual orbit: finite even bank `P^ev_∞ < ∞`, convergent ledger
@@ -356,7 +356,7 @@ residual there and this map's gap g2 is one instrument menu for it.
     `(d_j,g_j)=(2+epsilon_j,1)`: its rho increments are at least
     `log2(9/8)`, so its height coordinate is exponential, while its maximum
     depth is three.  On this full binary family the restricted kill is
-    exactly `forall epsilon, Phi_j(W_epsilon) -> infinity` at L647's tier-0
+    exactly `forall epsilon, Phi_j(W_epsilon) -> infinity` at L647's tier-1
     A1/mechanism-(a)/(b) standing.  The adaptive-congruence instrument
     space on this cell is resolved on both named branches on
     [[research/spine_potential/g2_prime_top_density_kill_l528/leads/steady_drift_return_residual/_index|steady_drift_return_residual]]
@@ -442,10 +442,10 @@ residual there and this map's gap g2 is one instrument menu for it.
     and no filed cap or floor reaches it; instruments aimed at
     cell E must say which side of that face they address.
 
-**Composed warrant.** Held prefix: links 1–2, tier 0 (minimum over L315
-tier 2, L683 tier 2, and L325(e) tier 0 in the live ledger; the prefix read
-tier 1 until a9fa24a6a lowered L325). Links 3–6 are tier-0
-compositions at their card-recorded states; link 6 additionally
+**Composed warrant.** Held prefix: links 1–2, tier 1 (minimum over L315
+tier 2, L683 tier 2, and L325(e) tier 1 in the live ledger; the prefix read
+tier 1 until a9fa24a6a lowered L325 and tier 0 at 01e88d5a0). Links 3–6
+are tier-0 compositions at their card-recorded states; link 6 additionally
 conditional on gap g1. The
 ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is
 the posed sub-problem of record — the cheapest link to move, gating two

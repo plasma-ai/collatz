@@ -16,8 +16,8 @@ updated: 2026-07-29T22:10:33Z
 **Candidate proof awaiting adversarial audit.** The argument is self-contained
 apart from its transparent finite exact-arithmetic leg, `evidence/main.py`. It
 consumes no other claim as a premise and assigns itself no tier. For
-orientation only, the map conventions match L1/L2 (both author-recorded,
-tier 0), the expansion below is the identity package also recorded by L369,
+orientation only, the map conventions match L1 (author-recorded, tier 0) and
+L2 (tier 1), the expansion below is the identity package also recorded by L369,
 and the corner formula is consistent with L371 (both author-recorded, tier 0).
 Every fact used is nevertheless derived here; these are contextual reads, so
 the card correctly declares

@@ -54,8 +54,8 @@ witnessed twice (a full verification pass and a second disjoint
 re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
-their pages) plus the DIV band it cites (L343, L325 and L330 tier 0; L343
-read tier 1 at a9fa24a6a); nothing in it leans on a refuted-as-stated
+their pages) plus the DIV band it cites (L325 tier 1, L343 and L330 tier 0;
+L343 read tier 1 at a9fa24a6a); nothing in it leans on a refuted-as-stated
 clause.
 
 An end-to-end map on the G2' kill (a proof sketch in the sense of
@@ -88,7 +88,7 @@ entry 1.
    module, the horn partition is `Collatz.L527.h1_iff_not_h2`, and anything
    emptying the divergent set kills L528 vacuously — the license under which
    the board's overshoot still reaches this target.
-2. **HELD — L325 (tier 0), the DIV-close equivalence package.** Scope:
+2. **HELD — L325 (tier 1), the DIV-close equivalence package.** Scope:
    distinct-values positive T-orbits (every divergent orbit qualifies). The
    W-tame vocabulary on the T-clock, the five-way equivalence with exact
    constants, and the DIV-CLOSE mechanism (e): FLOOR forces, per fixed W,

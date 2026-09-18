@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:55:42Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/g2_divergence/div/L325_divclose_equivalence_package/_proof
@@ -100,6 +100,17 @@ by blocks gives the two-sided bracket
 (the left inequality is strict once the orbit is nonempty since
 1/x_p > 2^{-(j+1)} strictly). Finiteness of either side forces the
 other. QED (c)
+
+**Gloss at filing, not part of the reviewed text.** The strictness
+remark above is proved for finite prefixes and for convergent
+series, where the positive termwise differences survive the sum;
+when sum_p 1/x_p = infinity both members of the display are
++infinity and the strict form fails, so for full series the bracket
+holds with <= on the left. Neither the equivalence (1) <=> (5) nor
+the contrapositive in (e) uses the strictness. This is Finding 1 of
+the refutation-charge review filed under
+`evidence/verify/refutation_review_01e88d5a0/`, confirmed by its
+grader; the statement's display is not edited.
 
 ## (e) DIV-CLOSE, self-contained form
 

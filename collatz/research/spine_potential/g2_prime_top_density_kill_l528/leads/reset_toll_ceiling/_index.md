@@ -240,7 +240,7 @@ none of the live three is re-deriving the ceiling:
    converges geometrically and the bank is bounded, including on the
    face-freeze route's own fence-witness stream. (iii) **Equivalence:** by
    even_bank_ledger_cap(e), `P_∞ = ∞ ⟺ Σ_j 2^{−R_j} = ∞ ⟺ Σ_j 1/x_{r_j} = ∞`
-   (mechanism kin at tier 0: L325(c)'s five-way dichotomy on the odd-point
+   (mechanism kin at tier 1: L325(c)'s five-way dichotomy on the odd-point
    clock) — the word decides the bank in both directions. The premise this
    item rested on is withdrawn. **The one live residue is an already-named cell,
    not a new lane:** the bank is unbounded iff `Σ_j 1/x_{r_j} = ∞`, which

@@ -1,0 +1,11 @@
+--- a/util/dk_dfa.py
++++ b/util/dk_dfa.py
+@@ -123,7 +123,7 @@
+             elif kind == "c":
+                 M, i, rel = key[1], key[2], key[3]
+                 L = M.bit_length()
+-                mu = (M >> i) & 1 if i < L else 0
++                mu = (M >> i) & 1 if i < L else 1
+                 rel2 = 2 if b > mu else (0 if b < mu else rel)
+                 nxt = ("c", M, min(i + 1, L), rel2, b)
+             else:

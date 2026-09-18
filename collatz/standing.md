@@ -17,7 +17,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | id | claim | area | status | tier | lean |
 | --- | --- | --- | --- | --- | --- |
 | L1 | [cycle bijection](theory/g0_cycles/L1_cycle_bijection/_index.md) | g0_cycles | proved | 0 | `Collatz.L1.claim` |
-| L2 | [cycle equation admissibility](theory/g0_cycles/L2_cycle_equation_admissibility/_index.md) | g0_cycles | proved | 0 | `Collatz.L2.claim` |
+| L2 | [cycle equation admissibility](theory/g0_cycles/L2_cycle_equation_admissibility/_index.md) | g0_cycles | proved | 1 | `Collatz.L2.claim` |
 | L3 | [cycle product identity](theory/g0_cycles/L3_cycle_product_identity/_index.md) | g0_cycles | proved | 2 | `Collatz.L3.claim` |
 | L4 | [conditional cycle length floor](theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md) | g0_cycles | proved | 0 |  |
 | L5 | [real relaxation barrier](theory/g0_cycles/L5_real_relaxation_barrier/_index.md) | g0_cycles | proved | 0 |  |
@@ -25,7 +25,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L9 | [bad set structure](theory/g2_divergence/b1/L9_bad_set_structure/_index.md) | g2_divergence | proved | 1 |  |
 | L10 | [parity words above floor](theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md) | g2_divergence | proved | 1 |  |
 | L11 | [divergent aperiodic parity](theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index.md) | g2_divergence | proved | 0 |  |
-| L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 0 |  |
+| L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 1 |  |
 | L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 0 |  |
 | L14 | [odd children rotation](theory/g2_divergence/c1/L14_odd_children_rotation/_index.md) | g2_divergence | proved | 0 |  |
 | L15 | [congruence counting class](theory/g2_divergence/c2/L15_congruence_counting_class/_index.md) | g2_divergence | proved | 0 |  |
@@ -33,18 +33,18 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L17 | [tag system equivalence](theory/models_computation/L17_tag_system_equivalence/_index.md) | models_computation | proved | 0 | `Collatz.L17.claim` |
 | L18 | [regular over approximation](theory/models_computation/L18_regular_over_approximation/_index.md) | models_computation | proved | 0 | `Collatz.L18.claim` |
 | L19 | [immortal tag configurations](theory/models_computation/L19_immortal_tag_configurations/_index.md) | models_computation | proved | 0 |  |
-| L20 | [dk exactly regular](theory/models_computation/L20_dk_exactly_regular/_index.md) | models_computation | proved | 0 |  |
+| L20 | [dk exactly regular](theory/models_computation/L20_dk_exactly_regular/_index.md) | models_computation | proved | 1 |  |
 | L21 | [fixed level obstruction](theory/models_computation/L21_fixed_level_obstruction/_index.md) | models_computation | proved | 0 |  |
 | L22 | [sigma chi agreement](theory/models_computation/L22_sigma_chi_agreement/_index.md) | models_computation | proved | 0 |  |
-| L24 | [windowed descent schema](theory/spine_potential/L24_windowed_descent_schema/_index.md) | spine_potential | proved | 0 | `Collatz.L24.claim` |
-| L25 | [reaching one equivalence](theory/spine_potential/L25_reaching_one_equivalence/_index.md) | spine_potential | proved | 0 | `Collatz.L25.claim` |
+| L24 | [windowed descent schema](theory/spine_potential/L24_windowed_descent_schema/_index.md) | spine_potential | proved | 1 | `Collatz.L24.claim` |
+| L25 | [reaching one equivalence](theory/spine_potential/L25_reaching_one_equivalence/_index.md) | spine_potential | proved | 1 | `Collatz.L25.claim` |
 | L26 | [schema v1 reduction](theory/spine_potential/L26_schema_v1_reduction/_index.md) | spine_potential | proved | 0 | `Collatz.L26.claim` |
 | L27 | [schema v1 impossibility](theory/spine_potential/L27_schema_v1_impossibility/_index.md) | spine_potential | proved | 0 |  |
 | L28 | [excursion obstruction 105](theory/spine_potential/L28_excursion_obstruction_105/_index.md) | spine_potential | proved | 0 |  |
 | L29 | [divergence dichotomy](theory/wall/foundations/L29_divergence_dichotomy/_index.md) | wall | proved | 1 |  |
 | L30 | [golden mean conjugacy](theory/wall/foundations/L30_golden_mean_conjugacy/_index.md) | wall | proved | 0 |  |
 | L31 | [divergent boundary conditions](theory/wall/foundations/L31_divergent_boundary_conditions/_index.md) | wall | proved | 0 |  |
-| L32 | [class a statistics](theory/g2_divergence/b2/L32_class_a_statistics/_index.md) | g2_divergence | proved | 0 |  |
+| L32 | [class a statistics](theory/g2_divergence/b2/L32_class_a_statistics/_index.md) | g2_divergence | proved | 1 |  |
 | L33 | [tminus cycle exclusion kill](theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md) | g2_divergence | proved | 0 |  |
 | L34 | [ghost ray divergence](theory/g2_divergence/b2/L34_ghost_ray_divergence/_index.md) | g2_divergence | proved | 0 |  |
 | L35 | [periodic itinerary rigidity](theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index.md) | g2_divergence | proved | 0 |  |
@@ -317,11 +317,11 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L322 | [reentry toll](theory/wall/wallb/d1/L322_reentry_toll/_index.md) | wall | proved | 0 |  |
 | L323 | [s5 bar verdict](theory/wall/wallb/connector/L323_s5_bar_verdict/_index.md) | wall | open |  |  |
 | L324 | [post break floor law](theory/wall/wallb/excursion/L324_post_break_floor_law/_index.md) | wall | proved | 0 |  |
-| L325 | [divclose equivalence package](theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md) | g2_divergence | proved | 0 | `Collatz.L325.claim` |
+| L325 | [divclose equivalence package](theory/g2_divergence/div/L325_divclose_equivalence_package/_index.md) | g2_divergence | proved | 1 | `Collatz.L325.claim` |
 | L326 | [mod3 sieved packing cap](theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index.md) | g2_divergence | proved | 0 |  |
 | L327 | [occupancy criterion capacity](theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index.md) | g2_divergence | proved | 0 |  |
 | L328 | [rhin87 effective measure](theory/g1_tower/L328_rhin87_effective_measure/_index.md) | g1_tower | proved | 1 |  |
-| L329 | [inblock dwell rigidity](theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md) | g2_divergence | proved | 0 |  |
+| L329 | [inblock dwell rigidity](theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index.md) | g2_divergence | proved | 1 |  |
 | L330 | [entry crossing run ledger](theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index.md) | g2_divergence | proved | 0 |  |
 | L331 | [prepayment ledger](theory/wall/wallb/connector/L331_prepayment_ledger/_index.md) | wall | open |  |  |
 | L332 | [theorem aw anchored depth law](theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index.md) | wall | proved | 0 |  |
@@ -472,7 +472,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L644 | [drift carry identity and p1](theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index.md) | wall | proved | 0 |  |
 | L645 | [drift threshold](theory/wall/wallb/d2_d3/L645_drift_threshold/_index.md) | wall | proved | 0 |  |
 | L646 | [spine window family](theory/wall/wallb/d2_d3/L646_spine_window_family/_index.md) | wall | proved | 0 |  |
-| L647 | [anchor coordinate boundedness equivalence](theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md) | g2_divergence | proved | 0 |  |
+| L647 | [anchor coordinate boundedness equivalence](theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index.md) | g2_divergence | proved | 1 |  |
 | L651 | [ks ledger power saving](theory/g2_divergence/div/L651_ks_ledger_power_saving/_index.md) | g2_divergence | proved | 0 |  |
 | L683 | [garcia tal floor](theory/spine_potential/L683_garcia_tal_floor/_index.md) | spine_potential | proved | 2 | `Collatz.L683.claim` |
 | L684 | [tape form cycle shell](theory/spine_potential/L684_tape_form_cycle_shell/_index.md) | spine_potential | proved | 0 |  |

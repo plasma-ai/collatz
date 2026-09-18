@@ -24,10 +24,10 @@ updated: 2026-08-01T01:59:00Z
 Notation as in the statement. **Standing: candidate proof awaiting
 adversarial audit, author-recorded.** The counting rows are consumed at
 their live ledger tiers --
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]] (tier 0)
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]] (tier 1)
 fixes the run convention and supplies maximality,
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](a)
-(tier 0) supplies distinct values -- and the census input is consumed
+(tier 1) supplies distinct values -- and the census input is consumed
 from the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving/_index|ledger_census_power_saving]]
 lead on [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]]'s

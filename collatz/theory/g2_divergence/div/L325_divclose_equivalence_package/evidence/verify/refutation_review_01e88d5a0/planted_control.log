@@ -1,0 +1,19 @@
+planted variant                         exit  failing legs
+P1_mod3_swapped_parity                      1  [FAIL] (b) x_j == (-1)^(v_(j-1)) mod 3, all odd x_0 <= 20000; [FAIL] (b) congruence at every position, four full orbits
+                                               expected: checks 1 and 2
+P2_I1_wrong_power_of_3                      1  [FAIL] (I1) 2^(e_p) x_p = 3^p x_0 P_p, exact, four orbits
+                                               expected: check 3 (I1)
+P3_I2_wrong_denominator                     1  [FAIL] (I2) y_p = x_0 + (1/3) sum 1/R_j, increasing
+                                               expected: check 3 (I2)
+P4_pointwise_constant_6_over_7              1  [FAIL] (c) t - t^2/2 >= (5/6)t on [0, 1/3], exact grid
+                                               expected: check 4 (fails at t near 1/3 where t - t^2/2 < 6t/7)
+P5_bracket_lower_bound_not_halved           1  [FAIL] (c)(5) V_j 2^-(j+1) < sum 1/x <= V_j 2^-j, exact
+                                               expected: check 5 (lower == upper, strict < fails)
+P6_ledger_wrong_power_of_2                  1  [FAIL] (e) ledger x_k 2^N = x_(s0) 3^(O_k) P_win, exact
+                                               expected: check 6 ledger
+P7_tame_bound_halved                        1  [FAIL] (e) W-tame k obeys x_k <= x_(s0) 2^W P_win (W=0,1,5)
+                                               expected: check 6 tame bound (if any sampled tame k sits in the top half)
+P8_tame_definition_loosened                 1  [FAIL] (e) W-tame k obeys x_k <= x_(s0) 2^W P_win (W=0,1,5)
+                                               expected: check 6 tame bound (non-tame k admitted)
+
+EVERY PLANT CAUGHT

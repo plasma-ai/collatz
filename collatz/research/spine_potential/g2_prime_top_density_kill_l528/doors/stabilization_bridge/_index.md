@@ -3,7 +3,7 @@ name: research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilizatio
 desc: |
   Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
   theorem on divergent orbits composed from L683, tier 2, and L325(e),
-  tier 0) from H2. The
+  tier 1) from H2. The
   instrument space is narrowed by theorem to one datum — Archimedean
   stabilization of the least cylinder representatives — consumed
   through an orbit-level law; word data, local residues, mantissa
@@ -35,7 +35,7 @@ out (ii) closes L528 by contradiction: NT — every fixed-width tame set
 finite, for every tail base — is a THEOREM on divergent orbits
 ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] +
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e),
-L683 at tier 2 and L325(e) at tier 0 in the live ledger), so any proof
+L683 at tier 2 and L325(e) at tier 1 in the live ledger), so any proof
 that Div ∧ H2_V forces cofinal tameness kills the residual outright. The
 old pd-clock-to-tame-clock coupling returns aimed the other way (the
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]]

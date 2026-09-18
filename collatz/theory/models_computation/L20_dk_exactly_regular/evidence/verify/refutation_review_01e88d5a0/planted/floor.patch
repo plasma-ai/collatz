@@ -1,0 +1,11 @@
+--- a/util/dk_dfa.py
++++ b/util/dk_dfa.py
+@@ -54,7 +54,7 @@
+                     best = n_min
+         if best is not None:
+             m = best - c
+-            out[c] = 0 if m <= 0 else (m + size - 1) >> k
++            out[c] = 0 if m <= 0 else m >> k
+     return out
+ 
+ 

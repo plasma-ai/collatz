@@ -185,10 +185,11 @@ unchanged (see the verification record).
 (tier 2) gives the reciprocal-sum floor on every divergent positive
 orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-(tier 0 in the live ledger; it read tier 1 until a9fa24a6a lowered it)
-empties the whole cofinally-tame side. Hence both the narrow cell
-reading of kill(DIV) used in (a) and the whole-side reading identified
-by (b) hold on that chain of one tier-2 row and one tier-0 row. L683
+(tier 1 in the live ledger on the refutation review filed under its
+`evidence/verify/`; it read tier 1 until a9fa24a6a lowered it) empties
+the whole cofinally-tame side. Hence both the narrow cell reading of
+kill(DIV) used in (a) and the whole-side reading identified by (b) hold
+on that chain of one tier-2 row and one tier-1 row. L683
 read through the factorization (a) also yields kill(FD): the
 (R_p -> infinity, divergent-sum) cell is empty. That reading rests on
 L683 (tier 2) and clause (a)'s fragment warrant (see the verification
@@ -241,7 +242,7 @@ awaits its non-author fidelity audit.
 
 **What this claim does NOT assert.** It does not close either kill: the
 factorization names the two cells, and their emptiness comes from the post-L683
-reading above (L683 at tier 2 with L325(e) at tier 0, and with (a)), not from
+reading above (L683 at tier 2 with L325(e) at tier 1, and with (a)), not from
 this row's own warrant. It does not assert the two-band
 closure (that is [[theory/g2_divergence/L565_ks_mass_closing_composite/_index|L565]]'s
 target), only the reduction TO it. The obstruction inventory for the two-band

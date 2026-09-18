@@ -256,7 +256,7 @@ with \(K_C\wedge K_A^{H1}\wedge K_A^{H2}\Longleftrightarrow
   progress on a truth cell.  Deciding \(K_A^{H1}\) is deciding L527; §10
   item 2 of the anchor card applies verbatim.
 * The anchor card Theorem's dependencies carry over unchanged:
-  **L325 (tier 0)** and **L647's MASTER (tier 0)** are load-bearing
+  **L325 (tier 1)** and **L647's MASTER (tier 1)** are load-bearing
   through Lemmas F and B1, so Theorem 5 stands at candidate standing
   dependent on those rows, never above it.  L315 and L683 (tier 2) are the
   tier-2 rows; L260 is tier 0.

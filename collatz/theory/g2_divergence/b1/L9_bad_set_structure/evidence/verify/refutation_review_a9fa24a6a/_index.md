@@ -101,9 +101,9 @@ reach-1 equivalence, is not consumed (the proof is self-contained); Terras
 1976 and Everett 1977 appear only as context in the proof's Remark 1; the
 Barina 2020 library card is the explicit hypothesis above, a source card with
 no tier. At `a9fa24a6a` the report read L9 itself as proved, tier 0, no Lean
-declaration. At this filing the live ledger reads L9 at tier 1 by this record;
-L25 reads proved, tier 0, with the Lean declaration `Collatz.L25.claim`, still
-not consumed.
+declaration. At this filing (`44a692135`) the live ledger reads L9 at tier 1
+by this record; L25 reads proved, tier 0, with the Lean declaration
+`Collatz.L25.claim`, still not consumed.
 
 **Filing order.** L10 (`depends_on: [L9]`) holds a graded acceptance at the
 same revision whose tier 1 takes effect only with L9 at tier at least 1

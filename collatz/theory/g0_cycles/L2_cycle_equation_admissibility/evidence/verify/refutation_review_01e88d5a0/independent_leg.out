@@ -1,0 +1,10 @@
+  [ok] integer enumeration |x| <= 100000 finds exactly the four known T-cycles (least elements [-136, -10, -1, 1])
+  [ok] cycle equation x_0 (2^n - 3^k) = rho_n, rho by positional sum and by affine composite from 0, on every rotation and 1x/2x/3x period of every cycle found; (a) k >= 1; (b) sign vs 2^n : 3^k
+  [ok] (c) by bitmask over all 2^n words, n <= 14, k = 0..n: min and max of rho equal the closed forms and the extremizer SETS are exactly {all-first} and {all-last} (uniqueness both ends)
+  [ok] factorization identity k <= 400 (3, 2) and polynomial form on other (a, b) pairs
+  [ok] (d) on every positive cycle found (1): x_min odd, q_1 = 0, x_min = rho/(2^n - 3^k), transported bounds hold, k < n and upper bound strict
+  [ok] (d) scoping: negative cycles with an EVEN least element exist ([-136, -10]), so the Z+ restriction in (d) is necessary
+  [ok] remark + theorem as set equality, n <= 12: nonzero integral realizers of length-n words == nonzero x with T^n(x) = x within the (c)-bound (47 realizer instances)
+  [ok] (a): every integer-enumerated cycle has k >= 1 (no pure-halving cycle)
+  [ok] k = 0 words: rho = 0 and the only solution of x (2^n - 1) = 0 is x = 0
+ALL INDEPENDENT CHECKS PASS

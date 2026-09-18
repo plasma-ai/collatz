@@ -30,11 +30,11 @@ statement: |
   an actual positive cycle is not claimed sufficient from
   integrality alone. [map: shortcut T]
 status: proved
-tier: 0
+tier: 1
 lean: Collatz.L2.claim
 depends_on: []
 created: 2026-07-23T16:35:50Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/g0_cycles/L2_cycle_equation_admissibility
@@ -105,15 +105,62 @@ realizer with word length <= 14 is parity-faithful). Runtime well under a
 second (`--quick` trims the exhaustive ranges).
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
-with green machine evidence. The declaration named in the `lean:` field,
-`Collatz.L2.claim`, exists in the Lean corpus and passes the axiom audit
-(propext, Classical.choice, Quot.sound; no sorry, no native_decide); its
-module's `Fidelity.lean` carries the author's restatement pins. No independent
-whole-statement fidelity audit is retained (no report, grade or decision record
-with subject revision, scope and verdict), and no other independent
-verification record is retained under `evidence/verify/`, so the card is
-author-recorded (tier 0). Chaining the kernel forms of L1 and L2 requires the
-cycle-encoding bridge noted on
+with green machine evidence. Tier 1 on a filed record: the whole statement,
+proof and evidence at revision `01e88d5a0` survived an independent
+fresh-context refutation-charge review (reviewer: fresh-context session,
+Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with tier 1
+asserted by a separately spawned fresh-context grader (Claude Fable 5.1),
+distinct from author and reviewer; the record -- report, grade, the
+reviewer's leg and seven planted controls, the grader's spot-check and the
+recorded outputs -- is retained under
+[[theory/g0_cycles/L2_cycle_equation_admissibility/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, and the dependency rows read; this card records
+the tier citing that grade (`grade.md`) and the report (`report.md`) and
+asserts none of its own. The review re-derived Lemma A and the cycle
+equation by hand and checked them by two routes sharing no code on every
+rotation and on the 1x, 2x and 3x traversal periods of the four T-cycles
+found by integer enumeration over 0 < |x| <= 100000; re-derived (c) with
+both equality characterizations and computed the extremizer sets of rho by
+bitmask enumeration of all words for n <= 14, finding them unique; showed
+the Z+ hypothesis of (d) load-bearing by the negative cycles' even least
+elements -10 and -136; checked the proof-page remark as a set equality of
+integral realizers and T^n-periodic points for n <= 12 and the closing
+sentence's witness (1, 1, 0) with realizer -5; reran the author evidence in
+both modes and planted seven one-line controls on it, six caught and the
+seventh (the fixture check `k >= 1` weakened to `k >= 0`) staying green;
+the grader re-derived the load-bearing steps by a third route (the affine
+composite as an integer matrix product, an exchange argument for (c)) and
+reran the author evidence, the reviewer's leg and three of the planted
+controls. Four findings, none a counterexample or an unproved load-bearing
+step, recorded on the record page and as Roadmap items here, none applied:
+the proof's (d) remark that the all-odd-steps-last extremizer is excluded by
+q_1 = 0 needs k < n, which (b) supplies but the proof does not state;
+"admissible position set" in the statement field is defined by its setup
+sentence, not by name; two evidence checks (the k = 0 degeneration and the
+fixture `k >= 1` test) cannot fail and are decoration with respect to (a),
+which the analytic proof carries; and the `main.py` link row of
+`evidence/_index.md` carries the generated placeholder description. No premise
+is consumed (`depends_on: []`); the proof's mentions of L3 (the instance
+checks) and L5 (where uniform exclusion must live) were classified by reviewer
+and grader as pointers, not premises, so the acceptance holds whatever their
+tiers (L3 proved, tier 2, and L5 proved, tier 0, in the live ledger at this
+filing, as at `01e88d5a0`). The acceptance covers the statement field,
+[_proof.md](_proof.md) and `evidence/main.py` as they stand at `01e88d5a0`,
+which are the current text: `git diff 01e88d5a0` on this folder shows only this
+card's `tier:` line, `updated:` stamp and body from Standing onward, the
+`verify/` row and `updated:` stamp in `evidence/_index.md` and the added
+`evidence/verify/` record; any edit to the statement field is a new subject
+needing its own review, and the non-statement repairs the review recommends are
+open Roadmap items, each an edit to a reviewed byte disclosed here when made.
+The declaration named in the `lean:` field, `Collatz.L2.claim`, exists in the
+Lean corpus and passes the axiom audit (propext, Classical.choice, Quot.sound;
+no sorry, no native_decide); its module's `Fidelity.lean` carries the author's
+restatement pins. Tier 2 remains open: the grade says nothing about Lean
+fidelity, and no independent whole-statement fidelity audit of
+`Collatz.L2.claim` is retained (no report, grade or decision record with
+subject revision, scope and verdict). Chaining the kernel forms of L1 and L2
+requires the cycle-encoding bridge noted on
 [[theory/g0_cycles/L1_cycle_bijection/_index|L1]].
 
 **Literature.** Consistency-only, as the fidelity notes state: the
@@ -132,15 +179,32 @@ argument of the area operates]].
 ## Roadmap
 
 The mathematics is closed; a kernel-held engine whose realizability caveat is
-part of the statement, not a gap. The open item is the fidelity-audit record.
+part of the statement, not a gap. Tier 1 is filed; the open item is the
+fidelity-audit record for tier 2.
 
 - [x] Proved; the declaration `Collatz.L2.claim` passes the axiom audit.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` -- the
+  subject revision and paths, the fresh-context reviewer's report with its
+  restatement, attacks and verdict refutation-failed, the reviewer's leg and
+  seven planted controls with recorded outputs, the grader's spot-check, and
+  the grade PASS with tier 1 asserted by a grader distinct from author and
+  reviewer.
 - [ ] Tier 2: the kernel declaration and its axiom audit are in place; what is
   missing is an independent whole-statement fidelity audit of `Collatz.L2.claim`
   under the verification contract, with its report (subject revision, paths,
   verdict), a distinct grader's accepted grade, the non-author clean gate and,
   where one applies, the promotion decision record retained under
-  `evidence/verify/`.
+  `evidence/verify/`. The tier-1 grade says nothing about Lean fidelity.
+- [ ] The review's non-blocking repairs, each an edit to a reviewed byte to be
+  disclosed on the standing line when made: a one-line note in `_proof.md` (d)
+  that (b)'s 2^n > 3^k forces k < n, so the all-odd-steps-last set has
+  q_1 = n - k >= 1 and is excluded by the forced q_1 = 0 (Finding 1); an
+  explicit definition of "admissible" in the statement field, which refreezes
+  the statement and needs its own review (Finding 2); a failing input or a
+  retired leg for the two evidence checks that cannot fail (Finding 3); the
+  `main.py` link row of `evidence/_index.md`, whose "..." is the generated
+  placeholder for a non-page file and has no `desc:` source to edit
+  (Finding 4). None affects the verdict.
 - [x] Evidence green: orbit formula, cycle equation on all four known
   cycles, rho bounds and sharpness exhaustive to n <= 12, the 2-adic
   integral-realizer scan.

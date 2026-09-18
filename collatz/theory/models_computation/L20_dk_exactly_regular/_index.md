@@ -35,10 +35,10 @@ statement: |
   no assertion for cousin step data, and no assertion about minimal
   sizes at odd k. [map: shortcut T]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T16:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T11:30:00Z
 ---
 
 # theory/models_computation/L20_dk_exactly_regular
@@ -125,37 +125,83 @@ every class at k = 16 and 18, Moore-minimizes, compares the exact
 counts to the table, and runs mutation-falsifiability probes. Exact
 integer arithmetic throughout.
 
-**Standing.** Proved (see [_proof.md](_proof.md)); the proof is self-contained
-(prefix algebra, threshold form, and exact union re-derived in-page; the
-Shallit-Wilson anchor is context, not a dependency). Machine evidence green in
-quick and full modes: prefix identity and Terras bijection legs, the descent
-threshold identity, DFA-vs-oracle agreement (exhaustive, adversarial per-class
-at threshold boundaries, and at deep high-part members of every class at k = 16,
-18 — together closing the large-n comparator regime where exhaustion alone stops
-at 2^18), exact minimal counts at all nine even k, the M_c in {0, 1} census, and
-mutation probes (a bumped class threshold and a flipped comparator acceptance
-are both caught). Author-recorded at tier 0. An independent fresh-context review
-is described here as having rebuilt the complete DFA with a third comparator
-semantics and its own Moore minimization (even-k minimal counts match exactly,
-uniqueness making the agreement strong), computed the odd-k minimal table
-k = 1..17 — never computed before — whose non-Beatty levels exactly repeat the
-k-1 size, corroborating
-[[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]'s dip-level law
-from the automaton side, verified DFA against a definitional oracle exhaustively
-per k, extended the M_c = 1 census to all k <= 18 including odd, and found the
-one regime thinner than the retired sampling (deep high-part members at
-k = 16/18), closing it with the all-classes deep-m grid that is now a permanent
-full-mode leg of this page's evidence. The reviewer's second-route harness (the
-DFA rebuild, its minimization, the odd-k table, the exhaustive oracle, the
-straddling sweep, the M_c census and the hand k = 2 machine) is retained
-runnable under
+**Standing.** Proved at tier 1 (see [_proof.md](_proof.md)); the proof is
+self-contained (prefix algebra, threshold form, and exact union re-derived
+in-page; the Shallit-Wilson anchor is context, not a dependency). Machine
+evidence green in quick and full modes: prefix identity and Terras bijection
+legs, the descent threshold identity, DFA-vs-oracle agreement (exhaustive,
+adversarial per-class at threshold boundaries, and at deep high-part members
+of every class at k = 16, 18 — together closing the large-n comparator regime
+where exhaustion alone stops at 2^18), exact minimal counts at all nine even
+k, the M_c in {0, 1} census, and mutation probes (a bumped class threshold and
+a flipped comparator acceptance are both caught). The whole statement
+survived an independent fresh-context refutation-charge review at revision
+`01e88d5a0` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+**refutation-failed**), graded **PASS** by a separately spawned fresh-context
+grader (Claude Fable 5.1), distinct from author and reviewer; the record is
+retained under
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/refutation_review_01e88d5a0/_index|evidence/verify/refutation_review_01e88d5a0/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, the legs with their rerun lines and the dependency
+reading. The review re-derived every proof step by hand (the Terras
+bijection, the threshold form, the exact union and the per-class collapse)
+and the k = 2 machine by a hand Myhill-Nerode computation, reran the author
+evidence in both modes (22 and 44 checks, exit 0), and rebuilt the claim by
+routes sharing no primitive with this page: its own thresholds and M_c
+census against a direct orbit scan at every even k <= 18; the collapse
+against the orbit oracle exhaustively to n <= 2^20 per k, at fixed high parts
+to 65537 and on 20000 pseudo-random n < 2^64 per k; a value-tracking DFA in
+place of the relation comparator; the nine minimal counts by Hopcroft's
+algorithm, its own Moore refinement, Brzozowski's double reversal (k <= 10)
+and an automaton-free Myhill-Nerode residual census; a product walk proving
+this page's machine and the reviewer's recognize the same language for all
+words; and seven planted controls on the author harness, each caught. The
+grader re-derived the threshold form, the collapse and the tail residuals by
+hand, recomputed the nine counts by its own machine and partition refinement
+with a pairwise distinguishability certificate, and reran the author
+evidence, the reviewer's legs and the retained harness. Eight findings, none
+a counterexample or an unproved load-bearing step: the proof's Step 0 Terras
+sentence says v_0 where v_j is meant and calls 3^a 2^j odd (F1); the Scope
+paragraph above places the threshold trichotomy in "step 2" where it is
+Step 1 of the proof (F2); the statement's "every class c, M_c is 0 or 1" is
+defined only for classes with a dip level, its forced reading, and "dip
+level" and N_c are defined only in the proof (F3); the class description
+admits n = 0 for c = 0, which M_0 = 1 excludes (F4); canonicity is checked
+by the evidence only through the count table and not at k = 2, and the two
+M_c = 1 thresholds only by the census leg (F5); the M_c = 1 classes are
+exactly c = 0 and c = 1 at every even k <= 18, data not claimed (F6); the
+sigma(1) check reads a step cap as "undefined" for a trivial fact (F7); and
+full-mode runtime measured 8.4 s against the docstring's "~13 s" (F8). The
+grade's PASS is the tier-1 acceptance: this card cites the grade
+(`grade.md`) and the report (`report.md`) and asserts no tier of its own. It
+covers the statement field, the Conventions and Scope paragraphs,
+[_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row,
+`evidence/main.py` and `evidence/util/dk_dfa.py` as they stand at
+`01e88d5a0`, which are the current text: `git diff 01e88d5a0` on this folder
+shows only this card's tier line, `updated:` stamp and body, the `verify/`
+pages' descriptions and rows, the `verify/` row of `evidence/_index.md`, and
+the added record; the wording repairs the review recommends
+(F1-F3) are an open Roadmap item, each an edit to a reviewed byte disclosed
+here when made. Dependency reading: `depends_on` is empty and the proof
+consumes no claim as a premise (L22 is a data remark and a convention
+cross-reference, L129 a scoping pointer, L21 and L69 convention
+cross-references), so no premise's later standing can make this acceptance
+stale. An earlier fresh-context round left its second-route harness (a
+complete-DFA rebuild with a third comparator semantics and its own Moore
+minimization, the odd-k minimal table k = 1..17 — whose non-Beatty levels
+exactly repeat the k-1 size, corroborating
+[[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]'s
+dip-level law from the automaton side — the exhaustive oracle, the
+straddling sweep, the M_c census extended to all k <= 18 including odd, and
+the hand k = 2 machine) retained runnable under
 [[theory/models_computation/L20_dk_exactly_regular/evidence/verify/_index|evidence/verify/]]
-as a reviewer leg; no report, grade or verification record of that review is
-retained in this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`. A refutation
-program against exactness — independent comparator semantics, independent
-minimization with a distinguishability certificate, boundary sweeps — is
-recorded walled at the
+as a reviewer leg, and closed the one regime thinner than the retired
+sampling (deep high-part members at k = 16/18) with the all-classes deep-m
+grid that is now a permanent full-mode leg of this page's evidence; no
+report or grade of that round is retained, so it warrants nothing by itself.
+A refutation program against exactness — independent comparator semantics,
+independent minimization with a distinguishability certificate, boundary
+sweeps — is recorded walled at the
 [[research/models_computation/dk_exactly_regular_l20/doors/refute_exact_regularity/_index|refute_exact_regularity]]
 door. No Lean declaration exists for this claim in this tree.
 
@@ -164,16 +210,23 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved by the self-contained argument on [_proof.md](_proof.md)
   (prefix algebra, exact threshold form, per-class collapse, and the
   trie-plus-shared-comparator DFA with exact minimal counts).
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the retained reviewer harness under `evidence/verify/` is a
-  leg, not a report.
-- [x] The described review rebuilt the DFA with a third comparator semantics
-  and its own minimization, retained as the reviewer harness under
+- [x] Tier 1: filed at `evidence/verify/refutation_review_01e88d5a0/` — the
+  subject revision and paths, the fresh-context reviewer's report with its
+  restatement, attacks and verdict refutation-failed, the reviewer's legs and
+  planted controls with recorded outputs, the grader's check, and the grade
+  PASS by a grader distinct from author and reviewer.
+- [ ] The review's recommended wording repairs, each an edit to a reviewed
+  byte to be disclosed on the standing line when made: the proof's Step 0
+  Terras sentence should read v_j for v_0 and say the quotient T^j(n) moves
+  by the odd 3^a (F1); the Scope paragraph's "step 2" should read Step 1
+  (F2); the statement's census sentence should say "every class with a dip
+  level" and define dip level and N_c, or point to the proof for them (F3).
+  None affects the verdict.
+- [x] An earlier fresh-context round rebuilt the DFA with a third comparator
+  semantics and its own minimization, retained as the reviewer harness under
   `evidence/verify/`, and closed the one thin regime (deep high-part members
-  at k = 16, 18), now a permanent full-mode evidence leg — without a retained
-  record.
+  at k = 16, 18), now a permanent full-mode evidence leg — its report and
+  grade are not retained.
 - [x] Machine evidence green in quick and full modes with mutation probes;
   refutation program walled at
   [[research/models_computation/dk_exactly_regular_l20/doors/refute_exact_regularity/_index|refute_exact_regularity]].

@@ -1,0 +1,214 @@
+Leg A: thresholds and the M_c census
+  [ok] k=2: Terras -- two representatives per class share the word
+  [ok] k=2: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=2: M_c census over dip classes is exactly {0, 1}
+        classes=4 dip=3 M=0:1 M=1:2 dead=1 (0.0s)
+  [ok] k=4: Terras -- two representatives per class share the word
+  [ok] k=4: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=4: M_c census over dip classes is exactly {0, 1}
+        classes=16 dip=13 M=0:11 M=1:2 dead=3 (0.0s)
+  [ok] k=6: Terras -- two representatives per class share the word
+  [ok] k=6: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=6: M_c census over dip classes is exactly {0, 1}
+        classes=64 dip=56 M=0:54 M=1:2 dead=8 (0.0s)
+  [ok] k=8: Terras -- two representatives per class share the word
+  [ok] k=8: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=8: M_c census over dip classes is exactly {0, 1}
+        classes=256 dip=237 M=0:235 M=1:2 dead=19 (0.0s)
+  [ok] k=10: Terras -- two representatives per class share the word
+  [ok] k=10: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=10: M_c census over dip classes is exactly {0, 1}
+        classes=1024 dip=960 M=0:958 M=1:2 dead=64 (0.0s)
+  [ok] k=12: Terras -- two representatives per class share the word
+  [ok] k=12: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=12: M_c census over dip classes is exactly {0, 1}
+        classes=4096 dip=3870 M=0:3868 M=1:2 dead=226 (0.0s)
+  [ok] k=14: Terras -- two representatives per class share the word
+  [ok] k=14: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=14: M_c census over dip classes is exactly {0, 1}
+        classes=16384 dip=15650 M=0:15648 M=1:2 dead=734 (0.1s)
+  [ok] k=16: Terras -- two representatives per class share the word
+  [ok] k=16: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=16: M_c census over dip classes is exactly {0, 1}
+        classes=65536 dip=63422 M=0:63420 M=1:2 dead=2114 (0.3s)
+  [ok] k=18: Terras -- two representatives per class share the word
+  [ok] k=18: M_c by formula == least member by oracle scan (every class; no-dip classes have no member m <= 12)
+  [ok] k=18: M_c census over dip classes is exactly {0, 1}
+        classes=262144 dip=254649 M=0:254647 M=1:2 dead=7495 (1.3s)
+Leg B: exactness of the collapse (formula vs oracle)
+  [ok] affine identity T^j(n) 2^j = 3^a n + rho, n <= 2^13, j <= 13
+  [ok] threshold form: T^j(n) < n <=> n d > rho <=> (d > 0 and n >= floor(rho/d)+1), n <= 2^13, j <= 13
+  [ok] sigma(1) undefined within 10^4 steps; 1 in no D_k (k <= 200)
+  [ok] k=2: formula == oracle, exhaustive n <= 2^20
+  [ok] k=2: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=2: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.2s)
+  [ok] k=4: formula == oracle, exhaustive n <= 2^20
+  [ok] k=4: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=4: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.2s)
+  [ok] k=6: formula == oracle, exhaustive n <= 2^20
+  [ok] k=6: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=6: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.3s)
+  [ok] k=8: formula == oracle, exhaustive n <= 2^20
+  [ok] k=8: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=8: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.3s)
+  [ok] k=10: formula == oracle, exhaustive n <= 2^20
+  [ok] k=10: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=10: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.3s)
+  [ok] k=12: formula == oracle, exhaustive n <= 2^20
+  [ok] k=12: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=12: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.3s)
+  [ok] k=14: formula == oracle, exhaustive n <= 2^20
+  [ok] k=14: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=14: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.4s)
+  [ok] k=16: formula == oracle, exhaustive n <= 2^20
+  [ok] k=16: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=16: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (0.8s)
+  [ok] k=18: formula == oracle, exhaustive n <= 2^20
+  [ok] k=18: formula == oracle, every class at high parts (0, 1, 2, 3, 4, 5)...(65535, 65536, 65537)
+  [ok] k=18: formula == oracle, 20000 LCG pseudo-random n < 2^64
+        (2.2s)
+Leg C: reviewer DFA vs oracle
+  [ok] k=2: reviewer DFA is complete (12 states, every transition defined)
+  [ok] k=2: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=2: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=2: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=2: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (0.9s)
+  [ok] k=4: reviewer DFA is complete (25 states, every transition defined)
+  [ok] k=4: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=4: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=4: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=4: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (0.9s)
+  [ok] k=6: reviewer DFA is complete (73 states, every transition defined)
+  [ok] k=6: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=6: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=6: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=6: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (1.0s)
+  [ok] k=8: reviewer DFA is complete (265 states, every transition defined)
+  [ok] k=8: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=8: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=8: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=8: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (1.0s)
+  [ok] k=10: reviewer DFA is complete (1033 states, every transition defined)
+  [ok] k=10: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=10: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=10: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=10: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (1.0s)
+  [ok] k=12: reviewer DFA is complete (4105 states, every transition defined)
+  [ok] k=12: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=12: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=12: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=12: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (1.2s)
+  [ok] k=14: reviewer DFA is complete (16393 states, every transition defined)
+  [ok] k=14: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=14: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=14: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=14: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (1.5s)
+  [ok] k=16: reviewer DFA is complete (65545 states, every transition defined)
+  [ok] k=16: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=16: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=16: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=16: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (2.9s)
+  [ok] k=18: reviewer DFA is complete (262153 states, every transition defined)
+  [ok] k=18: reviewer DFA == oracle, exhaustive n <= 2^20
+  [ok] k=18: reviewer DFA == oracle, every class at the high-part set
+  [ok] k=18: reviewer DFA == oracle, 20000 LCG pseudo-random n < 2^64
+  [ok] k=18: reviewer DFA rejects the empty word and every non-canonical word (n <= 2^12, 1-3 trailing zeros)
+        (9.1s)
+Leg D: minimal complete-DFA sizes by independent routes
+  [ok] k=2: Hopcroft on reviewer DFA == 5
+  [ok] k=2: reviewer Moore on reviewer DFA == 5
+  [ok] k=2: direct residual census (no automaton) == 5
+  [ok] k=2: Brzozowski double reversal == 5
+        states=12 hopcroft=5 moore=5 census=5 (trie 3 + tail 3 - overlap 1) (0.0s)
+  [ok] k=4: Hopcroft on reviewer DFA == 7
+  [ok] k=4: reviewer Moore on reviewer DFA == 7
+  [ok] k=4: direct residual census (no automaton) == 7
+  [ok] k=4: Brzozowski double reversal == 7
+        states=25 hopcroft=7 moore=7 census=7 (trie 7 + tail 3 - overlap 3) (0.0s)
+  [ok] k=6: Hopcroft on reviewer DFA == 10
+  [ok] k=6: reviewer Moore on reviewer DFA == 10
+  [ok] k=6: direct residual census (no automaton) == 10
+  [ok] k=6: Brzozowski double reversal == 10
+        states=73 hopcroft=10 moore=10 census=10 (trie 10 + tail 3 - overlap 3) (0.0s)
+  [ok] k=8: Hopcroft on reviewer DFA == 25
+  [ok] k=8: reviewer Moore on reviewer DFA == 25
+  [ok] k=8: direct residual census (no automaton) == 25
+  [ok] k=8: Brzozowski double reversal == 25
+        states=265 hopcroft=25 moore=25 census=25 (trie 25 + tail 3 - overlap 3) (0.0s)
+  [ok] k=10: Hopcroft on reviewer DFA == 38
+  [ok] k=10: reviewer Moore on reviewer DFA == 38
+  [ok] k=10: direct residual census (no automaton) == 38
+  [ok] k=10: Brzozowski double reversal == 38
+        states=1033 hopcroft=38 moore=38 census=38 (trie 38 + tail 3 - overlap 3) (0.0s)
+  [ok] k=12: Hopcroft on reviewer DFA == 75
+  [ok] k=12: reviewer Moore on reviewer DFA == 75
+  [ok] k=12: direct residual census (no automaton) == 75
+        states=4105 hopcroft=75 moore=75 census=75 (trie 75 + tail 3 - overlap 3) (0.0s)
+  [ok] k=14: Hopcroft on reviewer DFA == 118
+  [ok] k=14: reviewer Moore on reviewer DFA == 118
+  [ok] k=14: direct residual census (no automaton) == 118
+        states=16393 hopcroft=118 moore=118 census=118 (trie 118 + tail 3 - overlap 3) (0.1s)
+  [ok] k=16: Hopcroft on reviewer DFA == 352
+  [ok] k=16: reviewer Moore on reviewer DFA == 352
+  [ok] k=16: direct residual census (no automaton) == 352
+        states=65545 hopcroft=352 moore=352 census=352 (trie 352 + tail 3 - overlap 3) (0.3s)
+  [ok] k=18: Hopcroft on reviewer DFA == 645
+  [ok] k=18: reviewer Moore on reviewer DFA == 645
+  [ok] k=18: direct residual census (no automaton) == 645
+        states=262153 hopcroft=645 moore=645 census=645 (trie 645 + tail 3 - overlap 3) (1.4s)
+Leg E: language equivalence with the author DFA (for all words)
+  [ok] k=2: reviewer DFA and author DFA recognize the same language (product walk over 14 pairs)
+  [ok] k=2: author moore_minimize on reviewer DFA == 5
+  [ok] k=2: reviewer Hopcroft on author DFA == 5
+        (0.0s)
+  [ok] k=4: reviewer DFA and author DFA recognize the same language (product walk over 27 pairs)
+  [ok] k=4: author moore_minimize on reviewer DFA == 7
+  [ok] k=4: reviewer Hopcroft on author DFA == 7
+        (0.0s)
+  [ok] k=6: reviewer DFA and author DFA recognize the same language (product walk over 75 pairs)
+  [ok] k=6: author moore_minimize on reviewer DFA == 10
+  [ok] k=6: reviewer Hopcroft on author DFA == 10
+        (0.0s)
+  [ok] k=8: reviewer DFA and author DFA recognize the same language (product walk over 267 pairs)
+  [ok] k=8: author moore_minimize on reviewer DFA == 25
+  [ok] k=8: reviewer Hopcroft on author DFA == 25
+        (0.0s)
+  [ok] k=10: reviewer DFA and author DFA recognize the same language (product walk over 1035 pairs)
+  [ok] k=10: author moore_minimize on reviewer DFA == 38
+  [ok] k=10: reviewer Hopcroft on author DFA == 38
+        (0.0s)
+  [ok] k=12: reviewer DFA and author DFA recognize the same language (product walk over 4107 pairs)
+  [ok] k=12: author moore_minimize on reviewer DFA == 75
+  [ok] k=12: reviewer Hopcroft on author DFA == 75
+        (0.0s)
+  [ok] k=14: reviewer DFA and author DFA recognize the same language (product walk over 16395 pairs)
+  [ok] k=14: author moore_minimize on reviewer DFA == 118
+  [ok] k=14: reviewer Hopcroft on author DFA == 118
+        (0.1s)
+  [ok] k=16: reviewer DFA and author DFA recognize the same language (product walk over 65547 pairs)
+  [ok] k=16: author moore_minimize on reviewer DFA == 352
+  [ok] k=16: reviewer Hopcroft on author DFA == 352
+        (0.4s)
+  [ok] k=18: reviewer DFA and author DFA recognize the same language (product walk over 262155 pairs)
+  [ok] k=18: author moore_minimize on reviewer DFA == 645
+  [ok] k=18: reviewer Hopcroft on author DFA == 645
+        (1.7s)
+total 30.2s
+ALL REVIEWER CHECKS PASS
+exit=0

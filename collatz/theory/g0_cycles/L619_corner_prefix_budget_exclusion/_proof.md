@@ -236,8 +236,9 @@ not extrapolate the finite threshold maximum past horizon 25.
 
 ## Dependency and statement-strength audit
 
-- **[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 0,
-  author-recorded; its kernel declaration is retained):**
+- **[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]] (tier 1
+  on the refutation review filed under its `evidence/verify/`; its kernel
+  declaration is retained):**
   a cycle traversal satisfies the exact cycle equation; a cycle minimum
   cannot have a preceding strict descent.
 - **[[theory/g0_cycles/L230_w92_closing_price/_index|L230]] /

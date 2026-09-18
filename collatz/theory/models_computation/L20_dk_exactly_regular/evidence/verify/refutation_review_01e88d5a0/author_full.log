@@ -1,0 +1,47 @@
+  [ok] sigma(1) undefined: 1 belongs to no D_k (stopping_time returns None)
+  [ok] affine identity T^j(n) = (3^a n + rho)/2^j (exhaustive n <= 2^12 at j = 12, + 4 large-n probes)
+  [ok] Terras bijection: classes mod 2^j <-> length-j words, j <= 12
+  [ok] threshold form T^j(n) < n <=> n(2^j - 3^a) > rho (exhaustive n <= 4096, j <= 12)
+  [ok] k=2: DFA == oracle, exhaustive n <= 65536
+  [ok] k=2: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=2: minimal complete DFA has exactly 5 states
+  [ok] k=2: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=4: DFA == oracle, exhaustive n <= 65536
+  [ok] k=4: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=4: minimal complete DFA has exactly 7 states
+  [ok] k=4: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=6: DFA == oracle, exhaustive n <= 65536
+  [ok] k=6: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=6: minimal complete DFA has exactly 10 states
+  [ok] k=6: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=8: DFA == oracle, exhaustive n <= 65536
+  [ok] k=8: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=8: minimal complete DFA has exactly 25 states
+  [ok] k=8: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=10: DFA == oracle, exhaustive n <= 65536
+  [ok] k=10: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=10: minimal complete DFA has exactly 38 states
+  [ok] k=10: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=12: DFA == oracle, exhaustive n <= 65536
+  [ok] k=12: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=12: minimal complete DFA has exactly 75 states
+  [ok] k=12: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=14: DFA == oracle, exhaustive n <= 65536
+  [ok] k=14: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=14: minimal complete DFA has exactly 118 states
+  [ok] k=14: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=16: DFA == oracle, exhaustive n <= 262144
+  [ok] k=16: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=16: minimal complete DFA has exactly 352 states
+  [ok] k=16: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=18: DFA == oracle, exhaustive n <= 262144
+  [ok] k=18: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=18: minimal complete DFA has exactly 645 states
+  [ok] k=18: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=16: DFA == oracle, every class at deep members m in (3, 5, 17, 1000)
+  [ok] k=18: DFA == oracle, every class at deep members m in (3, 5, 17, 1000)
+  [ok] k=10: mutation (bumped class threshold 0 -> 1) is caught by the sweep
+  [ok] k=10: mutation (comparator demands strict >) is caught by the sweep
+ALL CHECKS PASS (44 checks)
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH= python3 main.py  8.36s user 0.03s system 99% cpu 8.437 total
+full exit=0

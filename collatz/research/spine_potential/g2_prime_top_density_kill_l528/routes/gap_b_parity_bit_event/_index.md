@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-09-17T09:33:17Z
+updated: 2026-09-18T11:45:00Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event
@@ -1154,7 +1154,7 @@ binary-depth gap-one word (realizer 1, NT and the ledger both false)
 composition on the bare word class.
 
 **(D3v) DEAD — "divergence forces `Phi_j -> infinity`" as an insertable
-lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 0)
+lemma.** The obstruction is a THEOREM, not prose judgment: L647 (tier 1)
 states outright that, on its package, bounded `Phi` is equivalent to one
 positive divergent realizer — so the proposed monotonicity lemma IS the
 corner nonexistence target in disguise, and (per BUD above) the budget

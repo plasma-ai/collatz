@@ -1,0 +1,14 @@
+  [ok] (b) congruence + no multiple of 3 at j>=1, odd seeds <= 3e5, 60 points
+  [ok] (b) seeds 3 mod 6: only index 0 divisible by 3, full orbits
+  [ok] (I1) 2^e x_p = 3^p x_0 P_p and y_p = x_0 P_p, exact, ten orbits
+  [ok] (I2) y_p = x_0 + (1/3) sum 1/R_j, strictly increasing, exact
+  [ok] (c) 3 ln P_p <= S_p <= (18/5) ln P_p via exact 3/4-term enclosures
+  [ok] (c)(5) prefix bracket sum V_j 2^-(j+1) < S_p <= sum V_j 2^-j, exact
+  info: observed S_p/ln P_p within [3.000000, 3.070878]; proof constants [3, 3.6]; sup over 0<t<=1/3 of 3t/ln(1+t) = 1/ln(4/3) = 3.476059
+  [ok] (c) polynomial identity t - t^2/2 - 5t/6 = t(1-3t)/6 at 3 points
+  [ok] (c) (5/6)t <= t - t^2/2 <= ln(1+t) <= t on 3000-point grid (Decimal)
+  [ok] (e) ledger x_k 2^N = x_s0 3^O P_win on all 50002 pairs, five orbits
+  [ok] (e) P_win <= P_(whole orbit) on every window
+  [ok] (e) W-tame => x_k <= x_s0 2^W P_win, 193463 tame instances, W in -3..5
+  [ok] (a) probe: every T-orbit below 5000 repeats a value (reaches the 1-2 cycle)
+ALL CHECKS PASS (12 of 12 pass)

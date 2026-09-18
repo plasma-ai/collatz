@@ -66,11 +66,18 @@ stale mark on any of them (the table's stale rows are L302 and L303). At
 L379 to tier 0 because no retained record warrants their earlier tier. The
 report's (e) table consumes L10(a') and L115(i) for the prefix cylinders
 and L379's per-hop factor for the forced package, so three load-bearing
-premises read tier 0 in the live ledger and the tier-1 acceptance is not in
-force: the card's `tier:` stays 0 and its Standing says so. Nothing in the
-record changes; the acceptance applies once those rows again stand at tier
-at least 1 without a stale mark, or a separate decision record rules
-otherwise.
+premises read tier 0 in the live ledger and the tier-1 acceptance was not
+in force at that filing: the card's `tier:` stayed 0 and its Standing said
+so. Nothing in the record changes; the acceptance applies once those rows
+again stand at tier at least 1 without a stale mark, or a separate decision
+record rules otherwise. L10, L115 and L379 returned to tier 1 on records
+filed under their own cards; L325, lowered to tier 0 by `a9fa24a6a` after
+this filing on the same ground, returned to tier 1 at the landing that
+filed its graded review at subject revision `01e88d5a0` under its card
+(`collatz/theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/refutation_review_01e88d5a0/`).
+That condition was met at that landing, every one of the six rows at tier
+at least 1 with no stale mark, and the card records tier 1 citing this
+grade, in the order L10, L115, L325, L379, L577, L683, then L647.
 
 **Reviewed bytes.** The statement field is byte-identical to the reviewed
 text. `_proof.md` differs from the reviewed text in one gloss: its

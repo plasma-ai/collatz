@@ -547,7 +547,7 @@ nonzero.  Stdlib only, exact integers.
 If the Collatz conjecture is true, then \(K_{\rm cmd}\) holds.
 
 *Candidate proof.*  Fix \(z\ge3\).  The hypothesis is the charter form
-\(\mathrm{CollatzConjectureC}\); L25 (proved, tier 0) transfers C-reaching-one
+\(\mathrm{CollatzConjectureC}\); L25 (proved, tier 1) transfers C-reaching-one
 to T-reaching-one, so \(z\)'s shortcut orbit reaches \(1\).  Follow its finite
 word until the endpoint is \(1\).  Append one or more copies of the two-letter
 word \(10\), which is the
@@ -579,7 +579,7 @@ Combining Lemmas S and C,
  \tag{14}
 \]
 
-The converse's load-bearing imported theorems are L25 (tier 0) and L315
+The converse's load-bearing imported theorems are L25 (tier 1) and L315
 (tier 2).
 
 This closes the strict weakening loop at the level of logical strength.  If a
@@ -726,7 +726,7 @@ tier law — one refutation pass, not independent fresh-context verification
    conductor-coset form of the descent target are the delta, the
    equivalence mechanism is not.  A reading of (14) as a new route to
    Collatz-equivalence overstates it.
-2. **The converse's imports are L25 (tier 0) and L315 (tier 2)** (named in §10).
+2. **The converse's imports are L25 (tier 1) and L315 (tier 2)** (named in §10).
 3. **\(K_B\) is dead universally, at a single seed:** by Lemma M coset
    minima are odd, and at \(z=3\) no odd integer lies strictly between
    \(1\) and \(3\).  The walling brick is Lemma M — an in-tree candidate

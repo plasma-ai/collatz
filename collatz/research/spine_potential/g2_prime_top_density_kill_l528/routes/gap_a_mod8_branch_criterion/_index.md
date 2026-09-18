@@ -2176,7 +2176,7 @@ a positive-integer realizer exists
 The exact shift `n_min^+(j)=n_min(j)+t_j2^N_j` remains part of the
 composition; no stepwise identification of `Phi_j` and `Z_j` is made.
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-strict monotonicity of `Phi_j` (tier 0, read live) removes the subsequence
+strict monotonicity of `Phi_j` (tier 1, read live) removes the subsequence
 slack.  Composing `(E-DICT)` with the already filed corner equivalence gives
 
 ```
@@ -2545,9 +2545,9 @@ state always consumes the full integer, so no fixed-modulus closure is
 asserted (F4 proves the opposite).  M1's admission census is not used.  The
 repunit, relaxed-automaton, 450/465, R4, and N7 bricks are not re-walked;
 the mod-`2^k` brick is confirmed at the return coordinate, not re-walked.
-DICT is cited at tier 0 and L647 at its live ledger tier (tier 0; it held
-tier 1 until 5155ab64 lowered it), neither promoted by this route.  Nothing
-is minted.
+DICT is cited at tier 0 and L647 at its live ledger tier (tier 1; it held
+tier 1 until 5155ab64 lowered it and tier 0 at 01e88d5a0), neither promoted
+by this route.  Nothing is minted.
 
 **The fixed-modulus face is exhausted at 8 (24 with the 3-adic
 constraint).**  F3 says one class of four continues; F4 says the rest of
@@ -2812,8 +2812,9 @@ stand unchanged.
 
 ## End-to-end chain and open gap
 
-1. **HELD — L683 + L325(e)** (L683 tier 2, L325 tier 0 read live — at
-   6c1c2eefb it read tier 1 — scope exactly as stated on those rows).
+1. **HELD — L683 + L325(e)** (L683 tier 2, L325 tier 1 read live — at
+   6c1c2eefb it read tier 1 and at 01e88d5a0 tier 0 — scope exactly as
+   stated on those rows).
    Divergence supplies `(F)` and `NT`; hence PF-H2-minus is equivalent to
    L528 on L683 and L325(e) alone.  This fixes the residual class and buys
    the subcritical exclusion in B3.
@@ -3535,7 +3536,7 @@ survey and the Bernstein-Lagarias 2-adic conjugacy.  No novelty is claimed for
 that core.  The corner laws are elementary 2-adic/3-adic valuation identities
 on a `{1,2}`-depth gap-one restriction of the shortcut map; C, D, F and G are
 elementary exact consequences of those laws; E is explicitly a composition of
-the moved-corner DICT dictionary (tier 0) and L647 (tier 0, read live).  No
+the moved-corner DICT dictionary (tier 0) and L647 (tier 1, read live).  No
 published theorem is load-bearing and none is claimed.  The filing's
 contribution is the explicit composition with the mod-8 branch criterion, the
 forced `u`-coordinate, the pullback-safe suffix form, the value-coordinate

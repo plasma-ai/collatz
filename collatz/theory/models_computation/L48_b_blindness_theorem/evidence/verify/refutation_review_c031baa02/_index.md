@@ -173,8 +173,8 @@ reviewer and the grader each re-derived; and, for the count sentence of (i),
 L47(iii)'s bridge (attack 11). L20 is terminology, not a consumed row: the
 statement names it as the home of the descent-threshold formulation, the
 proof's vacuity argument is self-contained, and L20's statement contributes
-no premise. At this filing L47 has moved to tier 1 on its own filed and
-graded record at
+no premise. At this filing (`ed04172cd`) L47 has moved to tier 1 on its own
+filed and graded record at
 `collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review_c031baa02/`
 (grade PASS with tier 1 asserted), promoted in this landing before L48; L20
 reads tier 0; no row carries a stale mark. The ledger regenerated at this
@@ -278,7 +278,7 @@ change: the review worktree and the extraction folder are named neutrally
 code-location item names this folder in place of the scratch code folder,
 the scratch mutant folder is dropped from the code-location item and from
 attack 12, and the independence section and the last limitation say "a
-scratch folder outside the repository" in place of the scratchpad folder
+scratch folder outside the repository" in place of the scratch folder
 the review wrote to. Inside the grade, the same worktree, extraction,
 main-checkout and scratch-folder paths change (the report-graded item, the
 subject line, the read-set item, the contract table's subject row, the

@@ -1,0 +1,7 @@
+PASS  baseline (unmodified copy in memory)  [expected PASS]
+FAIL  A syr under-reduces -> check_fusing  [expected FAIL; msg: fusing: parity of (3n+1)/2^1 wrong at 1]
+FAIL  B odd_part off by one -> check_fusing  [expected FAIL; msg: fusing: odd(n) != T^v2(n) at 2]
+FAIL  C 3n-1 model, honest horizon -> check_agreement  [expected FAIL; msg: reach-1 witness: 3361 UNKNOWN horizon cases -- inconclusive]
+PASS  D 3n-1 model, dishonest horizon -> check_agreement  [expected PASS (shows UNKNOWN is the leg's teeth); msg: reach-1 witness: all three maps reach 1 for n <= 5000 (UNKNOWN cases: 0)]
+FAIL  E micro-claim widened to i <= v -> leg  [expected FAIL; msg: micro-claim(wide): (3n+1)/2^2 = 1 at odd 1, i <= v]
+FAIL  F micro-claim widened, n != 1 -> leg  [expected FAIL; msg: micro-claim(wide,n!=1): (3n+1)/2^4 = 1 at odd 5, i <= v]

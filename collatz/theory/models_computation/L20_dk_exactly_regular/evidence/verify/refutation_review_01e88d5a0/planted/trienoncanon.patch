@@ -1,0 +1,11 @@
+--- a/util/dk_dfa.py
++++ b/util/dk_dfa.py
+@@ -95,7 +95,7 @@
+         kind = key[0]
+         if kind == "t":
+             _, i, c = key
+-            acc.append(i >= 1 and (c >> (i - 1)) & 1 == 1 and c >= 1
++            acc.append(i >= 1 and c >= 1
+                        and in_dk_memo(c))
+         elif kind == "c":
+             _, M, i, rel, last = key

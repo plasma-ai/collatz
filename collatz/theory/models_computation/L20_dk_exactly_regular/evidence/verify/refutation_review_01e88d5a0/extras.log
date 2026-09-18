@@ -1,0 +1,30 @@
+author constructed-state counts (proof table column "constructed"):
+  k=2: 14
+  k=4: 26
+  k=6: 74
+  k=8: 266
+  k=10: 1034
+  k=12: 4106
+  k=14: 16394
+  k=16: 65546
+  k=18: 262154
+classes with M_c = 1 at each even k:
+  k=2: [(0, 1), (1, 2)]  (c, N_c)
+  k=4: [(0, 1), (1, 2)]  (c, N_c)
+  k=6: [(0, 1), (1, 2)]  (c, N_c)
+  k=8: [(0, 1), (1, 2)]  (c, N_c)
+  k=10: [(0, 1), (1, 2)]  (c, N_c)
+  k=12: [(0, 1), (1, 2)]  (c, N_c)
+  k=14: [(0, 1), (1, 2)]  (c, N_c)
+  k=16: [(0, 1), (1, 2)]  (c, N_c)
+  k=18: [(0, 1), (1, 2)]  (c, N_c)
+aside (not claimed): odd k census and minimal sizes, k = 1..17
+  k=1: M_c values [1], minimal states hopcroft=4 census=4
+  k=3: M_c values [0, 1], minimal states hopcroft=5 census=5
+  k=5: M_c values [0, 1], minimal states hopcroft=10 census=10
+  k=7: M_c values [0, 1], minimal states hopcroft=15 census=15
+  k=9: M_c values [0, 1], minimal states hopcroft=25 census=25
+  k=11: M_c values [0, 1], minimal states hopcroft=38 census=38
+  k=13: M_c values [0, 1], minimal states hopcroft=118 census=118
+  k=15: M_c values [0, 1], minimal states hopcroft=237 census=237
+  k=17: M_c values [0, 1], minimal states hopcroft=352 census=352

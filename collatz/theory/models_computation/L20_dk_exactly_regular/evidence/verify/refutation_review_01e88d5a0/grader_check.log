@@ -1,0 +1,93 @@
+1. Step 1 threshold form
+  [ok] affine identity T^j(n) 2^j = 3^a n + rho, n <= 4096, j <= 12
+  [ok] threshold form T^j(n) < n <=> d > 0 and n >= rho//d + 1, n <= 4096, j <= 12
+2. Step 3 per-class collapse and M_c census
+  [ok] k=2: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=2: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=4: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=4: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=6: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=6: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=8: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=8: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=10: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=10: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=12: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=12: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=14: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=14: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=16: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=16: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] k=18: M_c by my recursion == least member by orbit scan, every class (dead classes: no member m <= 5)
+  [ok] k=18: census of M_c over dip classes == {0, 1}  -- M_c = 1 classes (c, N_c): [(0, 1), (1, 2)]
+  [ok] every even k <= 18: the M_c = 1 classes are exactly c = 0 (N_0 = 1) and c = 1 (N_1 = 2)  [reviewer F6, data]
+3. D_2 shape
+  [ok] D_2 = evens u {n = 1 mod 4, n >= 5}, n <= 100000
+4. Minimal counts, oracle agreement, certificates
+  [ok] k=2: my minimized complete DFA has 5 states  -- got 5 from 7 raw states
+  [ok] k=2: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=2: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=2: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=2: every pair of the 5 minimized states is distinguishable (certificate)  -- 10/10 pairs, longest witness 3
+  [ok] k=2: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=4: my minimized complete DFA has 7 states  -- got 7 from 19 raw states
+  [ok] k=4: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=4: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=4: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=4: every pair of the 7 minimized states is distinguishable (certificate)  -- 21/21 pairs, longest witness 2
+  [ok] k=4: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=6: my minimized complete DFA has 10 states  -- got 10 from 67 raw states
+  [ok] k=6: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=6: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=6: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=6: every pair of the 10 minimized states is distinguishable (certificate)  -- 45/45 pairs, longest witness 4
+  [ok] k=6: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=8: my minimized complete DFA has 25 states  -- got 25 from 259 raw states
+  [ok] k=8: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=8: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=8: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=8: every pair of the 25 minimized states is distinguishable (certificate)  -- 300/300 pairs, longest witness 4
+  [ok] k=8: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=10: my minimized complete DFA has 38 states  -- got 38 from 1027 raw states
+  [ok] k=10: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=10: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=10: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=10: every pair of the 38 minimized states is distinguishable (certificate)  -- 703/703 pairs, longest witness 4
+  [ok] k=10: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=12: my minimized complete DFA has 75 states  -- got 75 from 4099 raw states
+  [ok] k=12: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=12: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=12: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=12: every pair of the 75 minimized states is distinguishable (certificate)  -- 2775/2775 pairs, longest witness 5
+  [ok] k=12: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=14: my minimized complete DFA has 118 states  -- got 118 from 16387 raw states
+  [ok] k=14: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=14: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=14: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=14: every pair of the 118 minimized states is distinguishable (certificate)  -- 6903/6903 pairs, longest witness 5
+  [ok] k=14: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=16: my minimized complete DFA has 352 states  -- got 352 from 65539 raw states
+  [ok] k=16: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=16: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=16: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=16: every pair of the 352 minimized states is distinguishable (certificate)  -- 61776/61776 pairs, longest witness 6
+  [ok] k=16: exactly one dead state in the minimized machine
+        (0.1s)
+  [ok] k=18: my minimized complete DFA has 645 states  -- got 645 from 262147 raw states
+  [ok] k=18: minimized machine == orbit oracle, n <= 2^16
+  [ok] k=18: minimized machine == orbit oracle, 3000 seeded random n < 2^64
+  [ok] k=18: minimized machine rejects the empty word and non-canonical words (n < 2^10, 1-3 trailing zeros)
+  [ok] k=18: every pair of the 645 minimized states is distinguishable (certificate)  -- 207690/207690 pairs, longest witness 6
+  [ok] k=18: exactly one dead state in the minimized machine
+        (0.4s)
+5. k = 2 residual identification
+  [ok] k=2: the five residuals are L_2, B, 0B, A, dead (after eps, 0, 1, 01, 11)
+total 2.4s
+ALL GRADER CHECKS PASS

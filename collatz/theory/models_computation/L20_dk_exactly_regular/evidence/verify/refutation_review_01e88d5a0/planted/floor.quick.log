@@ -1,0 +1,23 @@
+  [ok] sigma(1) undefined: 1 belongs to no D_k (stopping_time returns None)
+  [ok] affine identity T^j(n) = (3^a n + rho)/2^j (exhaustive n <= 2^8 at j = 8, + 4 large-n probes)
+  [ok] Terras bijection: classes mod 2^j <-> length-j words, j <= 8
+  [ok] threshold form T^j(n) < n <=> n(2^j - 3^a) > rho (exhaustive n <= 1024, j <= 10)
+  [ok] k=2: DFA == oracle, exhaustive n <= 16384
+  [ok] k=2: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=2: minimal complete DFA has exactly 5 states
+  [FAIL] k=2: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=4: DFA == oracle, exhaustive n <= 16384
+  [ok] k=4: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=4: minimal complete DFA has exactly 7 states
+  [FAIL] k=4: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=6: DFA == oracle, exhaustive n <= 16384
+  [ok] k=6: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=6: minimal complete DFA has exactly 10 states
+  [FAIL] k=6: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=8: DFA == oracle, exhaustive n <= 16384
+  [ok] k=8: DFA == oracle, adversarial per-class threshold-straddling sweep
+  [ok] k=8: minimal complete DFA has exactly 25 states
+  [FAIL] k=8: effective thresholds M_c in {0, 1} (2 distinct, max 1)
+  [ok] k=6: mutation (bumped class threshold 0 -> 1) is caught by the sweep
+  [ok] k=6: mutation (comparator demands strict >) is caught by the sweep
+FAILURES (4 of 22 checks): k=2: effective thresholds M_c in {0, 1} (2 distinct, max 1), k=4: effective thresholds M_c in {0, 1} (2 distinct, max 1), k=6: effective thresholds M_c in {0, 1} (2 distinct, max 1), k=8: effective thresholds M_c in {0, 1} (2 distinct, max 1)

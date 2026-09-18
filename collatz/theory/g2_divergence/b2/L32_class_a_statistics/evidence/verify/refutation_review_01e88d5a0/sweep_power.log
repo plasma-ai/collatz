@@ -1,0 +1,8 @@
+planted rate 1/200 (claimed):   first failure k = None
+planted rate 1/199:              first failure k = None
+planted rate 1/190:              first failure k = None
+planted rate 1/150:              first failure k = 1320
+planted rate 1/100:              first failure k = 320
+planted gamma = 1/2 at rate 1/200: first failure k = 126
+planted gamma = 13/25 at rate 1/200: first failure k = 263
+planted gamma = 27/50 at rate 1/200: first failure k = 1074

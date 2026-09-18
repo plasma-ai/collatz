@@ -120,7 +120,7 @@ door and from L566, which record them at author-recorded standing; no proof of
 the universal occupancy theorem is filed in this repository.  The \(F_B\)
 convention, generating-function arithmetic, and depth-one corollary are
 independently pinned here, but no whole-statement adversarial pass has
-occurred.  L325 and L329 stand at tier 0.  The statement text was reworded to
+occurred.  L325 and L329 stand at tier 1.  The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.

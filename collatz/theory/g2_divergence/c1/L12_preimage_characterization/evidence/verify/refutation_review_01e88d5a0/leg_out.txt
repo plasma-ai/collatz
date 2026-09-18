@@ -1,0 +1,58 @@
+  [ok] leg1: backward inversion equals closed form for m <= 200000
+  [ok] leg1: brute-force filter equals closed form for m <= 3000
+  [ok] leg1: odd preimage odd, positive, distinct, < m, and C(n)=m (m <= 200000)
+  [ok] leg1: for m != 4 mod 6, integer (m-1)/3 is 0 or not a preimage (m <= 200000)
+  [ok] leg2: residue-class certificate: odd preimage exists iff m == 4 (mod 6), for all t >= 0
+  [ok] leg2: even branch pinned to n = 2m (2m even, >= 2)
+  [ok] leg2: mod-18 table {4->1, 10->3, 16->5} exact and complete over residues == 4 mod 6
+  [ok] leg2: table is a bijection {4,10,16} -> {1,3,5}
+  edge table m=1..40: m -> preimages (closed form) | brute
+      1 -> [2] | [2]
+      2 -> [4] | [4]
+      3 -> [6] | [6]
+      4 -> [1, 8] | [1, 8]  <-- branch
+      5 -> [10] | [10]
+      6 -> [12] | [12]
+      7 -> [14] | [14]
+      8 -> [16] | [16]
+      9 -> [18] | [18]
+     10 -> [3, 20] | [3, 20]  <-- branch
+     11 -> [22] | [22]
+     12 -> [24] | [24]
+     13 -> [26] | [26]
+     14 -> [28] | [28]
+     15 -> [30] | [30]
+     16 -> [5, 32] | [5, 32]  <-- branch
+     17 -> [34] | [34]
+     18 -> [36] | [36]
+     19 -> [38] | [38]
+     20 -> [40] | [40]
+     21 -> [42] | [42]
+     22 -> [7, 44] | [7, 44]  <-- branch
+     23 -> [46] | [46]
+     24 -> [48] | [48]
+     25 -> [50] | [50]
+     26 -> [52] | [52]
+     27 -> [54] | [54]
+     28 -> [9, 56] | [9, 56]  <-- branch
+     29 -> [58] | [58]
+     30 -> [60] | [60]
+     31 -> [62] | [62]
+     32 -> [64] | [64]
+     33 -> [66] | [66]
+     34 -> [11, 68] | [11, 68]  <-- branch
+     35 -> [70] | [70]
+     36 -> [72] | [72]
+     37 -> [74] | [74]
+     38 -> [76] | [76]
+     39 -> [78] | [78]
+     40 -> [13, 80] | [13, 80]  <-- branch
+  [ok] leg3: m=1 preimages == {2} (0 excluded)
+  [ok] leg3: m=4 preimages == {8, 1}
+  [ok] leg3: m=7 (== 1 mod 6): (7-1)/3 = 2 is NOT a preimage; set == {14}
+  [ok] leg3: consequence (A) on the inverted relation, m <= 200000
+  [ok] leg3: 4 mod 6 <=> (even and == 1 mod 3) over all residues
+  [ok] leg3: consequence (B) on the inverted relation, m <= 200000
+  [ok] leg3: m mod 6 alone does not determine n mod 6 (m=4 -> n=1, m=10 -> n=3)
+  [ok] leg3: cousin mirror (3n-1) closed form and table, m < 3000 (proof-page extra)
+ALL CHECKS PASS

@@ -142,11 +142,12 @@ is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  This filing does not spend that external warrant:
 [_proof.md](_proof.md) re-authors the deduction from in-tree claims and
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
-L325, L329, L330, and L335 read tier 0 in the live ledger (lowered for want
-of a retained record of their own; at 6c1c2eefb they read tier 1) and are
-consumed at the standing on their own cards; so does the directly consumed
-re-proof of the universal law in L343 (lowered with this row for want of a
-retained report and distinct grade; at 6c1c2eefb it read tier 1).
+L325 and L329 read tier 1 in the live ledger on the refutation reviews filed
+under their `evidence/verify/`; L330 and L335 read tier 0 (lowered for want
+of a retained record of their own; at 6c1c2eefb all four read tier 1); the
+four are consumed at the standing on their own cards; so does the directly
+consumed re-proof of the universal law in L343 (lowered with this row for
+want of a retained report and distinct grade; at 6c1c2eefb it read tier 1).
 
 **Standing addendum (verification pass).**  The commissioning manager graded
 the contract-complete report of the isolated fresh-context verifier (label

@@ -100,12 +100,12 @@ diversity only.
 
 ## End-to-end map (navigation only; lead language throughout)
 
-1. HELD — L1, L2 (tier 0, read live; scope: positive T-cycles and
-   their cycle-equation stratum). Any nontrivial cycle presents as an
-   admissible word with the exact closure demand; the per-rotation
-   grouped forms are algebraic rearrangements of that demand, one per
-   block start. The link supplies the object this route's kill test
-   evaluates.
+1. HELD — L1 (tier 0) and L2 (tier 1), read live (scope: positive
+   T-cycles and their cycle-equation stratum). Any nontrivial cycle
+   presents as an admissible word with the exact closure demand; the
+   per-rotation grouped forms are algebraic rearrangements of that
+   demand, one per block start. The link supplies the object this
+   route's kill test evaluates.
 2. HELD — L371 (tier 0, read live; scope: every cycle cell, both
    signs). The T = F identity pins each rotation's minimum to the
    floor data, which is what makes the all-positive grouped reading
