@@ -129,8 +129,9 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], and
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], the reciprocal-sum
-   and run-mass frame (L325 and L330 at tier 0, L343 at tier 1, on
-   distinct-values positive \(T\)-orbits), with the floor itself held:
+   and run-mass frame (L325, L330 and L343 at tier 0; L343 read tier 1 at
+   a9fa24a6a; on distinct-values positive \(T\)-orbits), with the floor
+   itself held:
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) proves
    it, and L325(e) (tier 0) carries it one way to the face.**  L325 gives the
    exact equivalent currencies for the reciprocal-sum floor, L330 converts the
@@ -153,8 +154,8 @@ statement shells; no tier rides any of them.
    KS-mass composite re-scoped in place to a conditional cashing lemma
    (minimum tier 0; source provenance and every stated window/scope fence
    retained).**  L565 explicitly consumes the
-   L325/L330/L343 frame (entry 4: L325 and L330 at tier 0, L343 at tier 1)
-   and the live tier-0 corridor rows to propose
+   L325/L330/L343 frame (entry 4: L325, L330 and L343 at tier 0) and the
+   live tier-0 corridor rows to propose
    \[
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
    \]
@@ -282,16 +283,17 @@ statement shells; no tier rides any of them.
    [[research/g2_divergence/carry_four_gap_reduction_l566/doors/coset_coherence_inequality/_index|L566's
    coset_coherence_inequality]]).**  The exact signed affine identities of
    [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] and
-   [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]] (tier 1)
-   stop at power-of-three conductors; L557 proves those conductors are
-   disjoint from the S-unit family except at \(3\).
-   [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]] (tier 1) gives
-   \(2^eM=1+3^nt\) on full periods, while
-   [[theory/g2_divergence/L562_saturated_stretch_survival/_index|L562]] (tier 1)
-   supplies a local saturated-word law; neither lower-bounds a proper
-   offset-window minimum or proves divergence impossible.  The missing bridge
-   must transport from \(3^{2k_1}\), or descend from
-   \(\langle8\rangle\) to \(\langle2\rangle\), into
+   [[theory/g2_divergence/L557_any_defect_pointwise_identity/_index|L557]] (each
+   tier 0; at a9fa24a6a they read tier 1) stop at power-of-three
+   conductors; L557 proves those conductors are disjoint from the S-unit
+   family except at \(3\).
+   [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]] (tier 0; at
+   a9fa24a6a it read tier 1) gives \(2^eM=1+3^nt\) on full periods, while
+   [[theory/g2_divergence/L562_saturated_stretch_survival/_index|L562]] (tier 0;
+   at a9fa24a6a it read tier 1) supplies a local saturated-word law; neither
+   lower-bounds a proper offset-window minimum or proves divergence
+   impossible.  The missing bridge must transport from \(3^{2k_1}\), or
+   descend from \(\langle8\rangle\) to \(\langle2\rangle\), into
    [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]'s S-unit
    conductors, and then prove the windowed lower bound with overlapping scope.
    This would close the DEEP residual; calling L567's present statement an
@@ -470,11 +472,12 @@ same program read from opposite ends: rank 1 states what re-anchoring must pay,
 rank 2 bounds what bounded recycling can pay.  Treating L426/L427 as held would
 therefore shorten the G1 branch only by assuming its open composition.
 
-The tier-1 corset rows
+The corset rows
 [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]],
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], and
-[[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547]] sharpen the DIV enemy
-and prove partial/logarithmic floors (the full floor is L683's, entry 4), but
+[[theory/g2_divergence/div/L547_logarithmic_corset/_index|L547]] (each tier 0;
+at a9fa24a6a they read tier 1) sharpen the DIV enemy and prove
+partial/logarithmic floors (the full floor is L683's, entry 4), but
 they do not bound entry counts or close L565's tail, so they are ammunition
 for the KS-mass program retained under entry 6 rather than an extra arrow.
 Likewise L548, L557, L561, and L562 are exact sign-bearing ammunition

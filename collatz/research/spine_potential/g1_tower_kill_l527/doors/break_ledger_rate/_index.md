@@ -192,9 +192,10 @@ ceiling]] for the per-hop class.
 
 Every statement in this section is tier 0 (candidate proof, own chain)
 except where a live tier is cited; consumed at live tiers:
-[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]],
-[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a),
-[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
+[[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1),
+[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) and
+[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 0; at
+a9fa24a6a both read tier 1),
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
 chain), [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0). Vocabulary is the
@@ -1679,10 +1680,12 @@ produce a resource contradiction, at any `N`.
   `J`-account.
 - **Floor on that envelope (proved from
   [[theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index|L580]](a) — tier
-  1, read live; the pre-repair card refuted-as-stated at its independent
-  verification on card-surface defects with the mathematics surviving,
-  the repaired card carrying those repairs and surviving the post-repair
-  pass — at `M = 1`).** All but finitely many attached hops have
+  0, read live (at a9fa24a6a it read tier 1); the pre-repair card
+  refuted-as-stated at its independent verification on card-surface
+  defects with the mathematics surviving, the repaired card carrying
+  those repairs and surviving the post-repair pass, no report or grade
+  of which is retained under its `evidence/verify/` — at `M = 1`).**
+  All but finitely many attached hops have
   `m_{r_i} m_{r_i^+} ≥ 3`, so the envelope is
   `≥ (N − c_O) log2 3 = Ω(N)`.
 - **Demand (conditional on

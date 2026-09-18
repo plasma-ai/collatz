@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map
 desc: |
   Open end-to-end map: L528 in the 2-adic digit coordinate — the
-  binary support of the fixed seed nu(w). Held prefix at tier 1;
+  binary support of the fixed seed nu(w). Held prefix at tier 0;
   the tape face makes the kill a digit statement, the stratum
   trichotomy prices the archimedean channel out of two strata, and
   the confinement ledger is the instrument shelf on the canonical
@@ -83,16 +83,17 @@ no importable engine below the kill's strength).
 
 2. **HELD — [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) +
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 1), normalized as PF-H2-minus on
+   (tier 0 read live; at 6c1c2eefb it read tier 1), normalized as
+   PF-H2-minus on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].**
    L528 is equivalent to: no `n ≥ 1`, `V ≥ 0` with `Div(n)`, `H2_V(n)`,
-   `NT(n)` and `(F)` — "PF-H2-minus is equivalent to L528 on tier-1 ground
-   alone" (that lead). Every downstream link attacks a residual enemy
-   carrying NT and (F) as free ammunition. Scope carried: the (PACKAGE)
-   filing rule — the forced package stays OUT of the statement; links
-   consuming it yield L528 modulo tier-0 composition and say so (links 4–6
-   do). **The composed warrant of the held prefix ends here at tier 1**
-   (minimum over L315 t2, L683 t2, L325(e) t1).
+   `NT(n)` and `(F)` — "PF-H2-minus is equivalent to L528 on L683 and
+   L325(e) alone" (that lead). Every downstream link attacks a residual
+   enemy carrying NT and (F) as free ammunition. Scope carried: the
+   (PACKAGE) filing rule — the forced package stays OUT of the statement;
+   links consuming it yield L528 modulo tier-0 composition and say so
+   (links 4–6 do). **The composed warrant of the held prefix ends here at
+   tier 0** (minimum over L315 t2, L683 t2, L325(e) t0).
 
 3. **HELD — [[theory/spine_potential/L686_tape_form_g2p_horn/_index|L686]], the
    tape face (tier 0; the equivalence itself is kernel-held,
@@ -112,7 +113,8 @@ no importable engine below the kill's strength).
 4. **HELD — the corner filter (tier-0 composition; carriers:
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
    and [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-   FORCED PACKAGE riding L683 tier 2, L325(c)(e) tier 1,
+   FORCED PACKAGE riding L683 tier 2, L325(c)(e) tier 0 (at 6c1c2eefb it
+   read tier 1),
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 0, L577(C)(D)
    tier 1; depth reading definitional,
    [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]] RL1 tier 0).** Every
@@ -122,7 +124,7 @@ no importable engine below the kill's strength).
    many ones, so `ν ≥ 1`; cylinder uniqueness makes `ν` realize `w`; DIV* is
    equivalent to divergence for every seed (L601, in-statement), so `ν`'s
    orbit diverges; post-FLOOR that orbit carries (F) (L683 t2) and NT
-   (L325(e) t1), whose word-level forms — NT (`ρ_j → ∞`) and the convergent
+   (L325(e) t0), whose word-level forms — NT (`ρ_j → ∞`) and the convergent
    ledger — are the tier-0 forced package; an all-ones tail is impossible
    for an integer realizer (`v2(x+1)` finite forces the next even step), so
    `w` is an honest block word; `d_k = v2(x_k+1)` reads the word
@@ -339,13 +341,13 @@ no importable engine below the kill's strength).
     repaired core, the stratum re-opens as a fifth gap with the same
     seed-support coordinate available (link 3 is audit-independent).
 
-**Composed warrant.** Held prefix: links 1–2 at tier 1 (minimum over L315
-tier 2, L683 tier 2, L325(e) tier 1). Links 3–6 are tier-0 links (link 3's
-equivalence kernel-held; links 4–6 compositions at their card-recorded
-states); link 5's stratum-(iii) clause additionally qualified by g4. The
-ordered gap list g1 < g2 < g3 < g4 is the posed sub-problem set; g1 is the
-posed sub-problem of record. A chain with open gaps warrants nothing about
-L528; this map entry is tier 0.
+**Composed warrant.** Held prefix: links 1–2 at tier 0 (minimum over L315
+tier 2, L683 tier 2, L325(e) tier 0; at 6c1c2eefb L325 read tier 1). Links
+3–6 are tier-0 links (link 3's equivalence kernel-held; links 4–6
+compositions at their card-recorded states); link 5's stratum-(iii) clause
+additionally qualified by g4. The ordered gap list g1 < g2 < g3 < g4 is the
+posed sub-problem set; g1 is the posed sub-problem of record. A chain with
+open gaps warrants nothing about L528; this map entry is tier 0.
 
 **Weakest joint and first cheap probe.** The weakest joint is the seam
 between link 4's corner filter and link 6's family exactness — that the

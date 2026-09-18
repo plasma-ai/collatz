@@ -78,7 +78,7 @@ statement: |
   signed S-unit terms and the parity nondegeneracy); the +1 of v_2(x+1)
   enters through the anchor coordinates themselves. [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L379, L577, L29]
 created: 2026-07-29T17:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -146,33 +146,66 @@ finiteness is not a finite check).
 
 ## Current standing
 
-Proved, tier 1 — conditional on the cited Evertse import, exactly as
-stated: the repaired pinned statement survived an independent fresh-context
-adversarial verification charged to refute it — the batch post-repair
-verification (L600, L601, L599, L428, then L578, L579, L580), an isolated
-fresh-context pass reading only bytes at pin
-`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
-refutation-failed: both repaired notes are accurate, the finite assembly
-reproduces, and the S-unit theorem's hypotheses are met. The card statement
-and proof are byte-identical to that pin at booking (the sole post-pin
-delta in the directory is a regenerated committed output JSON on a ladder
-lead's evidence, outside the statement; committed outputs carry no
-evidentiary weight). The tier is asserted on that independent pass,
-never by the author.
+Proved, tier 0 — author-recorded, conditional on the cited Evertse import,
+exactly as stated. Author-recorded (tier 0): the warrant on this page is the
+proof in `_proof.md` and the exact-integer evidence under `evidence/`; the
+premises L379 (THEOREM U) and L29(i) read tier 0 in the live ledger, L577(D)
+tier 1. What `evidence/verify/` retains is the keeper harness of the first
+pre-repair pass (subject pinned at a5e5451d, the minting root its
+citation-carriage leg audits; report at 472e3ddaa), a reviewer leg whose
+GREEN line still ends `FINDING promised frozen-source hash absent` and whose
+pass adjudicated the pre-repair statement refuted-as-stated — a record of an
+earlier statement's refutation, which asserts no tier for this one. The
+reports of both pre-repair passes, each with an L580 section returning
+refuted-as-stated, are filed as context into
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/_index|L577's
+record folder]] (`pre_repair_report.md` and `report.md`, reduced on filing
+to L577's sections, this card's sections cut to their headings and verdict
+words); they are filed for
+L577 and warrant nothing here. No report of the post-repair pass, and no
+grade or decision record of a tier for this claim, is retained in this
+repository.
 
-Earlier standing, kept for the record: author-recorded, conditional on
-the cited Evertse import; the assembly was independently re-derived twice
-same-chain
-(both nondegeneracy arguments, the place sets, the ratio recovery, the
-L29(i) step) and its checkable legs re-run from digest-verified copies
-with byte-identical outputs. The batch independent verification pass (this
-claim its fourth row) adjudicated the pre-repair card refuted-as-stated on
-two false card notes alone — a lead-arrival note and a batch-position
-note, both corrected — while the S-unit mathematics, the Evertse assembly
-and hypothesis audit, the ineffectivity fence, and the named-contact
-scopes survived primary-source, proof, evidence, mutation, and
-structurally disjoint attack. Tier stays 0 until the repaired card
-survives a fresh pass.
+History, kept for the record and not the warrant for the current text. The
+assembly was independently re-derived twice same-chain (both nondegeneracy
+arguments, the place sets, the ratio recovery, the L29(i) step) and its
+checkable legs re-run from digest-verified copies with byte-identical
+outputs. Two pre-repair passes preceded the post-repair verification, each a
+batch pass with this card as one row, each asserting no tier. The first, at
+the minting root a5e5451d (report at 472e3ddaa, filed reduced into L577's
+record folder as `pre_repair_report.md`), adjudicated the card
+refuted-as-stated on its false frozen-source claim — the promised SHA-256
+absent from `_proof.md` and no cited 1984 copy carried — and on its
+batch-internal L577 and L579 rows failing as whole rows in the same pass,
+while both S-unit reductions, both nondegeneracy arguments, both place sets,
+the exponent-word recovery and the visit-once step survived; the harness
+under `evidence/verify/` is that pass's reviewer leg. The second, at
+3b0c8dd0 with the frozen-source claim already repaired (report at c26b4d87c,
+filed reduced into the same folder as `report.md`; this card its fourth row),
+adjudicated the card refuted-as-stated on two false card notes alone — a
+lead-arrival note and a batch-position note, both since corrected — while
+the S-unit mathematics, the Evertse assembly and hypothesis audit, the
+ineffectivity fence, and the named-contact scopes survived primary-source,
+proof, evidence, mutation, and structurally disjoint attack. Both copies are
+filed for L577 and warrant nothing here. The batch post-repair verification
+(L600, L601, L599, L428, then L578, L579, L580), an isolated fresh-context
+pass reading only bytes at pin `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`,
+filed this row refutation-failed — both repaired notes accurate, the finite
+assembly reproducing, the S-unit theorem's hypotheses met — with its
+dependency check reading L379, L577 and L29 at tier 1. Its report survives
+only in git history at 33874eeba; its grade and the tier-1 booking were
+recorded within the chain that authored this card, not by a separate grader,
+so the grading law voids them; and the non-author countersign of the booking
+(its report only in git history at 33c41b925) returned `countersign-defect`
+for this card — the verification roadmap item left unchecked and a
+source-carriage wording conflict between the source line and the statement's
+IMPORTED THEOREM parenthetical — and was expressly not a tier move. The
+statement field was edited after the reviewed pin: at 6cf381a0f the
+parenthetical "source-carried, cited, never re-proved" became "cited by
+locator only, no frozen copy carried, never re-proved", so the statement on
+this card is not the text that pass read, and no review of the current
+statement is retained. At 6c1c2eefb the card read tier 1 on the description
+of that pass alone.
 
 **Novelty flag (DISCHARGED — both halves of the literature pass of record
 landed: fidelity licensed as printed on all five seams; the
@@ -198,11 +231,19 @@ only, stated against those contacts; the sweep's report of record is
 
 - [x] Legs (a)/(b) proved conditional on the cited import; evidence green;
   filed on the rank-1 door's fragment ledger as F-2.
-- [x] Independent fresh-context verification of the repaired card:
-  refutation-failed under the post-repair batch verification's isolated
-  blind pass at pin `751891a6` (the batch's fourth row; the pre-repair
-  card's pass had returned refuted-as-stated on the two corrected notes
-  only); tier 1 asserted on that pass.
+- [x] Independent fresh-context verification of the repaired card,
+  described in Standing: refutation-failed under the post-repair batch
+  verification's isolated blind pass at pin `751891a6` (the pre-repair
+  batch's fourth row at 3b0c8dd0 had returned refuted-as-stated on the two
+  corrected notes only); neither its report nor a lawful grade is retained,
+  and the statement field was edited after that pin.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review of the current statement,
+  naming its subject revision, paths and verdict, graded by a separate
+  grader, with the premises L379 and L29 reading tier at least 1 at filing
+  (both read tier 0 in the live ledger). The harness retained there is the
+  first pre-repair pass's reviewer leg (subject a5e5451d) and asserts no
+  tier.
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with
   the clearance — the named open lane toward

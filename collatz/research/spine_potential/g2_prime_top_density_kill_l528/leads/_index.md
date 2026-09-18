@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:53:10Z
-updated: 2026-09-17T20:20:05Z
+updated: 2026-09-18T01:51:10Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads
@@ -129,7 +129,7 @@ stratification.
 coset-minimum geometry of the center gate to the E-steady anchors
 dies at the one-coset collapse — the <2>-coset space mod 3^D is a
 SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
-for every k. Consistent with L557(c) (tier 1). Reopens only on a
+for every k. Consistent with L557(c) (tier 0). Reopens only on a
 genuinely different conductor family (a modulus at which <2> has
 index > 1 and the anchor stream actually cuts cosets).
 
@@ -181,7 +181,7 @@ divergent positive shortcut orbit has convergent odd-point
 reciprocal sum, via collision-free transversal embedding, the
 window-uniform bound GT(6), and exact dyadic summation. Survived a
 sealed independent six-rung verification (refutation-failed) and
-the commissioning grading. With L325(e) (tier 1) it empties the
+the commissioning grading. With L325(e) (tier 0) it empties the
 cofinally-tame side, no L393 clause consumed; through L393(a)
 (tier-1 fragment warrant, tier-0 row) it yields kill(FD).
 

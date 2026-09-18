@@ -48,8 +48,8 @@ the H2 hypothesis must enter through a non-budget channel.
 **The map.**
 
 1. HELD — [[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]
-   (tier 0): the spine iff; L528 is the top-density horn. Identical to
-   entry 1 of the
+   (tier 2 since 1e62188f): the spine iff; L528 is the top-density horn.
+   Identical to entry 1 of the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|map
    of record]].
 2. HELD (route level, tier 0) — the face split at the cofinal-tameness
@@ -64,8 +64,9 @@ the H2 hypothesis must enter through a non-budget channel.
    implied by the reciprocal-sum floor restricted to H2 germs.
 5. HELD — the floor program's reduction on distinct-value orbits:
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a) (tier 0) +
-   [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (tier 1)
-   firing [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)
+   [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (tier 0;
+   at a9fa24a6a it read tier 1) firing
+   [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)
    (tier 0): the hover channel is closed and the floor reduces to the
    SPRAY residual — capping block-entry counts R_j at
    O(2^j/(j^2 (log j)^{1+eps})).

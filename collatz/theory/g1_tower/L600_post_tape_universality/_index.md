@@ -224,8 +224,9 @@ L527's own definitions (`D3`, pd —
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
 setting, and
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]]
-(tier 1 — consumed by the COROLLARY's item (iii): the archimedean
-input class is pre-killed through it). Classical, statement-level,
+(tier 0 in the live ledger — it read tier 1 until a9fa24a6a lowered
+it; consumed by the COROLLARY's item (iii): the archimedean input
+class is pre-killed through it). Classical, statement-level,
 untranscribed: the parity-vector
 bijection (Terras/Everett; Lagarias's 2-adic conjugacy); lifting the
 exponent at 2. Nothing here consumes L305, L328, L378, L381 or L521.

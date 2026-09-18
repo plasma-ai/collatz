@@ -246,16 +246,17 @@ exhibit, the rational-sign sentences and the negation-conjugacy identity
 of the card statement are not conjuncts of the Lean statement: the whole
 statement is author-recorded. A future tier 2 needs those clauses packaged
 as conjuncts or the statement re-scoped, then a fresh fidelity audit at its
-own revision. The statement text is unchanged since the reviewed revision;
-the lowering commit 5155ab64 changed only standing prose. This page's own
-evidence is the fresh integer harness below. Four disclosed delivery
-nuances, all fidelity-preserving: (i) the packaged floor is the
-unreduced primary form 2^l <= (q^k - 2^p) x + c_w; the lowest-terms
-d x + a form is the swept companion `defect_floor_reduced` with explicit
-odd-gcd hypotheses (identical at the (1,1,0)^inf tight case); (ii)
-rigidity is packaged at s = 0, the eventual form being its instance at
-x_s; (iii) T1's 2-adic uniqueness is delivered in residue-tower form
-with NO Z_2-completion declaration — the tower is the inverse-limit
+own revision, graded by a separate grader, with the clean-checkout Lean
+gate run by a non-author at promotion. The statement text is unchanged
+since the reviewed revision; the lowering commit 5155ab64 changed only
+standing prose. This page's own evidence is the fresh integer harness
+below. Four disclosed delivery nuances, all fidelity-preserving: (i) the
+packaged floor is the unreduced primary form 2^l <= (q^k - 2^p) x + c_w;
+the lowest-terms d x + a form is the swept companion `defect_floor_reduced`
+with explicit odd-gcd hypotheses (identical at the (1,1,0)^inf tight case);
+(ii) rigidity is packaged at s = 0, the eventual form being its instance at
+x_s; (iii) T1's 2-adic uniqueness is delivered in residue-tower form with
+NO Z_2-completion declaration — the tower is the inverse-limit
 content; (iv) T2, the kill, and the floor are stated q-uniformly, a
 strengthening over the q = 3 committed domain, and the kernel tight
 family covers ALL l >= 3, strengthening the machine caps. Consumer note
@@ -314,9 +315,11 @@ below.
   tier asserted). Tier 2 needs the per-window corollary, the window
   exhibit, the rational-sign sentences and the negation-conjugacy
   identity packaged as conjuncts, or the statement re-scoped, then a
-  fresh fidelity audit at its own revision. Tier 1 needs a report of an
-  independent fresh-context refutation review and a grade; the retained
-  reviewer harness under `evidence/verify/` is a leg, not a report.
+  fresh fidelity audit at its own revision, graded by a separate grader,
+  with the clean-checkout Lean gate run by a non-author at promotion.
+  Tier 1 needs a report of an independent fresh-context refutation
+  review and a grade; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [x] The described scrutiny is deep: full-census verification, tandem
   census attack, fresh-context refutation review, a blind statement-only
   reproduction retained as the reviewer harness under

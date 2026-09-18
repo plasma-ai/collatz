@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:35:13Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T01:08:28Z
 ---
 
 # research/models_computation/congruence_covering_partition_l68/doors
@@ -23,14 +23,14 @@ a growth law would quantify survivor-automaton complexity and
 echo, at the class level, the event-automaton stalls recorded on
 the D_k side.
 
-[[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition/]]: Walled refutation program for L68: two independent attacks are on
-record. The first re-derived every count by fresh DP and brute
-force and felled only a novelty clause; the second (fresh-context,
-this tree) confirmed the P1-P4 mathematics under its own legs
-while refuting two statement wordings -- the lo quantification and
-the layer-1 identity -- both repaired at source, the two refuting
-legs now permanent evidence legs. The attack surface stays
-cataloged here.
+[[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition/]]: Walled refutation program for L68: two independent attacks,
+described as research narrative, not verification records. The
+first re-derived every count by fresh DP and brute force and
+felled only a novelty clause; the second (fresh-context) confirmed
+the P1-P4 mathematics under its own legs while refuting two
+statement wordings -- the lo quantification and the layer-1
+identity -- both repaired at source, the two refuting legs now
+permanent evidence legs. The attack surface is cataloged here.
 
 ***
 

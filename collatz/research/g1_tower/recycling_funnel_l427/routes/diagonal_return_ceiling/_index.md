@@ -25,8 +25,7 @@ updated: 2026-09-05T00:54:50Z
 [[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|the
 hop-ceiling route]]'s window display — strictly weaker in scope (exact
 mantissa returns only), strictly stronger in warrant (no L591 gate:
-consumes L579(vi) at tier 1 and L328 and L29(i) at tier 0, tiers read
-live).**
+consumes L579(vi), L328 and L29(i), all at tier 0, tiers read live).**
 
 ## The mechanism
 

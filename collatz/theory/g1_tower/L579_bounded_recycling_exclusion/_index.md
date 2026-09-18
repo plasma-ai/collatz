@@ -124,7 +124,7 @@ statement: |
   contrast with L426/L427's kappa = 57 horizon and q_217 is part of
   the point). [map: T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L379, L29, L683]
 created: 2026-07-29T14:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -202,15 +202,30 @@ gcd 3 not dividing 2^4 + 1 = 17.
 
 ## Current standing
 
-Proved, tier 1 — the repaired pinned statement survived an independent
-fresh-context adversarial verification charged to refute it: the batch
-post-repair verification (L600, L601, L599, L428, then L578, L579, L580),
-an isolated fresh-context pass reading only bytes at pin
-`751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
+Proved, author-recorded (tier 0): no report, grade or verification record
+of an independent review of the repaired statement is retained in this
+repository, so no tier above 0 is warranted. What is retained under
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/_index|evidence/verify/]]
+is the keeper harness, with its run sheet, of the batch pass that
+adjudicated the pre-repair statement refuted-as-stated; its green output
+still prints the refutation witness against that earlier statement's
+literal ~0.42 asymptotics, so it is a leg against a superseded text, not a
+record of this one. This card describes the later pass, none of it with a
+retained record: the batch post-repair verification (L600, L601, L599,
+L428, then L578, L579, L580), an isolated fresh-context pass reading only
+bytes at pin `751891a6a4575e086cbe9e7ea2bed24015b5cf2f`, filed this row
 refutation-failed — the N3 control, results path, and ceiling unit are
-repaired; the finite and asymptotic scopes survived the attack. The card
-directory is byte-identical to that pin at booking. The tier is asserted on
-that independent pass, never by the author.
+repaired; the finite and asymptotic scopes survived the attack. Its report
+survives only in git history (the pass's tracked `REPORT.md` at 33874eeba,
+removed with the other runtime records at c38df5acb); its only grade was
+the author's own, which the tier law does not count; and the later
+countersign of the booking (its report only in git history at 33c41b925)
+returned countersign-defect on the booking ceremony alone, and was
+expressly not a tier move. No record the tier law counts upholds the
+tier 1 this row read through a9fa24a6a. The statement field is unchanged
+since that pin. The consumed premises L379 (THEOREM U) and L29 read tier
+0 in the live ledger and L683 reads tier 2; the pass's dependency check
+read all three at tier 1, so even that check would not pass today.
 
 Earlier standing, kept for the record: author-recorded; the assembly was
 independently re-derived and its evidence freshly re-run under a same-chain
@@ -251,7 +266,15 @@ carries the Pillai-equation check alongside the standing flags on
   refutation-failed under the post-repair batch verification's isolated
   blind pass at pin `751891a6` (the pre-repair package's batch pass had
   returned refuted-as-stated on the surfaces above; clauses (i)–(vi)
-  survived its disjoint route); tier 1 asserted on that pass.
+  survived its disjoint route); neither its report nor a grade the tier
+  law counts is retained here, so it confers no tier.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review of the repaired statement
+  naming its subject revision, paths and verdict, graded by a separate
+  grader, with the premises L379 and L29 reading tier at least 1 at filing
+  (both read tier 0 in the live ledger; L683 reads tier 2). The retained
+  keeper harness there adjudicated the pre-repair statement and is a leg,
+  not a report.
 - [ ] The sparse-recurrence extension toward L427(b): between
   non-consecutive recurrences depth can reset, so the window's
   monotone-depth control is lost; LTE sparsity gives type-recurrence

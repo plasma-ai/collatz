@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:54:06Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-09-18T01:51:10Z
 ---
 
 # research/wall/wallk/anchored_census_transport_l273/doors
@@ -28,10 +28,11 @@ own exhibits and consumers is unbuilt.
 [[research/wall/wallk/anchored_census_transport_l273/doors/kernel_k_program/_index|kernel_k_program/]]: Dormant door recording the 3-adic kernel (K) results at their recorded
 standing: the mirror slack calculus (filed as L563), the exact aggregate
 (L545), the pointwise strata floors (refuted as worded; repaired narrowly
-as L548), and the census certificates (L564) -- L548 tier 1, the rest
-tier 0, importing no outside standing and supplying no windowed
-coset-minimum lower bound. SBC and NK's departure-chain semantics stay
-uncarded leads; the pointwise gap is the residual.
+as L548), and the census certificates (L564) -- all four at tier 0
+(L548 read tier 1 at a9fa24a6a), importing no outside standing and
+supplying no windowed coset-minimum lower bound. SBC and NK's
+departure-chain semantics stay uncarded leads; the pointwise gap is
+the residual.
 
 ***
 

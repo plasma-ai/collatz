@@ -1,14 +1,14 @@
 ---
 name: research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition
 desc: |
-  Walled refutation program for L68: two independent attacks are on
-  record. The first re-derived every count by fresh DP and brute
-  force and felled only a novelty clause; the second (fresh-context,
-  this tree) confirmed the P1-P4 mathematics under its own legs
-  while refuting two statement wordings -- the lo quantification and
-  the layer-1 identity -- both repaired at source, the two refuting
-  legs now permanent evidence legs. The attack surface stays
-  cataloged here.
+  Walled refutation program for L68: two independent attacks,
+  described as research narrative, not verification records. The
+  first re-derived every count by fresh DP and brute force and
+  felled only a novelty clause; the second (fresh-context) confirmed
+  the P1-P4 mathematics under its own legs while refuting two
+  statement wordings -- the lo quantification and the layer-1
+  identity -- both repaired at source, the two refuting legs now
+  permanent evidence legs. The attack surface is cataloged here.
 tags: []
 sources: []
 status: walled
@@ -25,8 +25,15 @@ updated: 2026-09-05T00:54:50Z
 **Walled (honest-judgment brick, not a theorem).** The
 strongest independent scrutiny this claim family has received ran
 the full refutation program and failed to break the mathematics.
-The attack designs, preserved as the surface a fresh attacker should
-re-probe:
+Both attacks are described here as research narrative, not as
+verification records: no report, grade or subject revision of either
+pass is retained, and
+[[theory/models_computation/L68_congruence_covering_partition/_index|L68]]
+reads tier 0 (author-recorded) on its live card; what the second
+attack left behind is its harness, kept as runnable legs under L68's
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|evidence/verify/]],
+a leg and not a report. The attack designs, preserved as the surface
+a fresh attacker should re-probe:
 
 - **Fresh counting**: an independent DP over (level, odd-step count)
   plus brute-force enumeration over residues to k = 14 on all three
@@ -52,11 +59,12 @@ downstream consumed the novelty clause. This page's statement
 carries the repair -- the values are stated as enumeration-grade and
 automaton-grade CONFIRMATIONS.
 
-**What fell (second attack, fresh-context, this tree).** The first
-attack's own closing advice -- that the folded threshold bound was
-the best remaining entry point -- proved exact. A fresh-context
-verification ran two legs the recorded program never had, and both
-drew blood at the statement level while the P1-P4 mathematics held
+**What fell (second attack, fresh-context).** The first attack's own
+closing advice -- that the folded threshold bound was the best
+remaining entry point -- proved exact. A fresh-context verification
+pass, described on L68's card and retained only as the harness named
+above, ran two legs the first attack never had, and both drew blood
+at the statement level while the P1-P4 mathematics held
 under its independent re-derivations (tree-vs-oracle on all
 residues k <= 10, full-level DP diff to k = 22/12, own Hopcroft
 minimization k <= 22, sign extension to k = 16):

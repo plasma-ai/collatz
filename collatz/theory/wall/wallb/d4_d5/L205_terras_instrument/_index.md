@@ -196,8 +196,8 @@ port, and it is a multiplier port, not a sign port. The door
 conclusion this row feeds: a measure statement that consumes the sign
 must put sign-variant content into the exceptional-set structure
 itself -- word-defined exceptional sets provably cannot carry it.
-That demanded shape now stands realized at tier 1 in the kernel
-strata lane:
+That demanded shape now stands realized in the kernel strata lane
+(L548, tier 0 in the live ledger; at a9fa24a6a it read tier 1):
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548's
 NPT/BTF floors are sign-blind after an absolute-value carry repair,
 with every sign-variant fact in the exceptional-set structure -- the

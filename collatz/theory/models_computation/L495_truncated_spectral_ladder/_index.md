@@ -51,7 +51,7 @@ statement: |
   direction, and no sup_E or limit identity is claimed.
   [map: T-form shortcut; b-blind]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L115, L494]
 created: 2026-07-23T17:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -176,21 +176,35 @@ per-rung assertion.
 **Standing.** Proved (see [_proof.md](_proof.md)); every assertion is
 a finite family of exact integer or rational comparisons, executed
 in full by the evidence in both modes. Machine evidence green in
-quick and full modes. Holding at tier 1: an independent
-fresh-context review re-derived the full grid — all 44 rungs —
-on its own frozen engine (Berkowitz characteristic polynomials,
-own Sturm isolation, primitivity exponent at every rung including
-the E = 1 cells, justifying the tightened primitivity clause),
-re-proved the strict envelope in a second form, re-checked rung
-monotonicity by interval separation at every consecutive pair and
-the per-rung gap at all 12 shared flagship rungs by the exact
+quick and full modes. Author-recorded (tier 0): that proof and the
+machine evidence under `evidence/` are the warrant on this page; the
+premise L115 reads tier 0 in the live ledger, and L494 is consumed
+at the standing on its own card. This card describes an independent
+fresh-context adversarial review that re-derived the full grid — all
+44 rungs — on its own frozen engine (Berkowitz characteristic
+polynomials, own Sturm isolation, primitivity exponent at every rung
+including the E = 1 cells, justifying the tightened primitivity
+clause), re-proved the strict envelope in a second form, re-checked
+rung monotonicity by interval separation at every consecutive pair
+and the per-rung gap at all 12 shared flagship rungs by the exact
 65th/7th-power comparison, re-placed all 7 bracket rows against its
 own intervals with a swap-guard control, and ran two original
 extensions (interpolating rungs E = 11..15 on both flagships and a
 53/84 spot ladder) on which every statement clause also holds. Its
 two precision notes (bracket data carried on the statement surface;
-the quick-mode smoke rung) are folded in. No Lean
-declaration exists for this claim in this tree.
+the quick-mode smoke rung) are folded in. The review's checker
+`l435.py` is preserved verbatim, with the engine `l434.py` it
+imports (its checks unedited; one comment banner reworded at
+e5da114b8), under
+[[theory/models_computation/L495_truncated_spectral_ladder/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg covering clauses (i)-(v) and the two extensions,
+with the disclosed defect in its mutation phase; the placement-row
+re-check of clause (vi) is described here only. The leg carries no
+report, grade or subject revision, so it confers no tier: no
+verification record of an independent review of this claim is
+retained in this repository. At a9fa24a6a the card read tier 1 on
+that description alone. No Lean declaration exists for this claim
+in this tree.
 
 ## Roadmap
 
@@ -198,12 +212,18 @@ declaration exists for this claim in this tree.
   strict envelope, strict rung monotonicity, and the per-rung m = 3 vs
   m = 5 per-step gap at all shared flagship rungs -- plus the exact
   placement rows against the certified true-word brackets.
-- [x] Tier 1: an independent review re-derived all 44 rungs on its own
-  frozen engine and ran two original extensions (rungs E = 11..15, a
-  53/84 spot ladder) on which every clause also holds; precision notes
+- [x] The described review re-derived all 44 rungs on its own frozen
+  engine and ran two original extensions (rungs E = 11..15, a 53/84
+  spot ladder) on which every clause also holds; precision notes
   folded in.
 - [x] Evidence green in quick and full modes; second route preserved
   runnable under evidence/verify.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  premises L115 and L494 reading tier at least 1 at filing (both read
+  tier 0 in the live ledger). The review described in Standing left
+  only its checker and engine there.
 - [ ] Identify sup_E r_E --
   [[research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|close_the_sup]]
   (dormant); the matrix-cocycles shelf holds [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as held inputs for that program, unconsumed here.

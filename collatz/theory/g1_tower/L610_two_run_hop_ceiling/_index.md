@@ -418,7 +418,10 @@ post-repair re-verification of this row is recorded on this card, and
 the batch pass over L610–L613 with L591's repaired clauses remains an
 open obligation. Statement-fidelity pass run: every quantifier,
 hypothesis, and constant in the repaired statement traced to its proof
-or evidence line; no orphan claims.
+or evidence line; no orphan claims. The statement's glosses "tier 1 —
+read live" on L328 in §2 and "L328, tier 1, read live" in §6 record
+the standing L328 held until 5155ab64 lowered it; L328 reads tier 0 in
+the live ledger.
 
 The paragraph below records the pre-pass verification state, kept for
 the record. The statement survived two same-chain fresh-context

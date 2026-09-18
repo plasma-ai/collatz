@@ -6,7 +6,7 @@ desc: |
   reciprocal sum, via collision-free transversal embedding, the
   window-uniform bound GT(6), and exact dyadic summation. Survived a
   sealed independent six-rung verification (refutation-failed) and
-  the commissioning grading. With L325(e) (tier 1) it empties the
+  the commissioning grading. With L325(e) (tier 0) it empties the
   cofinally-tame side, no L393 clause consumed; through L393(a)
   (tier-1 fragment warrant, tier-0 row) it yields kill(FD).
 tags: []
@@ -102,9 +102,10 @@ audit — and the tier is asserted there, as the ledger records it.
 - **Cofinally-tame side, no L393 clause consumed:**
   [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) with
   [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-  (tier 1) gives that no divergent positive orbit is cofinally tame, so the
-  whole cofinally-tame side of the divergent-orbit partition is empty on
-  tier-2 and tier-1 rows alone — the DIV face of
+  (tier 0 in the live ledger; it read tier 1 until a9fa24a6a lowered it)
+  gives that no divergent positive orbit is cofinally tame, so the whole
+  cofinally-tame side of the divergent-orbit partition is empty on those two
+  rows alone — the DIV face of
   [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]] closes
   there. That composition is recorded at
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
@@ -150,7 +151,8 @@ mean, not in GT(6).
 
 - **L325(e) discharges immediately, and it costs no L393 clause.** That
   clause is filed as a conditional whose hypothesis is this import's boxed
-  statement verbatim; discharging it gives, at this import's standing, that
+  statement verbatim; discharging it gives, at the live standing of the two
+  rows it composes (L683 tier 2, L325(e) tier 0), that
   **no divergent positive orbit is cofinally tame** — for every fixed `W`
   only finitely many `W`-tame times, equivalently `R_p -> infinity` on every
   divergent positive orbit. In the two-by-two classification this empties the

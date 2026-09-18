@@ -89,8 +89,8 @@ The only end-to-end path this survey sights that is not gravestoned:
 1. **HELD — L315 (tier 2).** The charter conjecture ⟺ the three
    kills; L528 is the top-density horn. Buys the frame: closing
    everything below lands one conjunct.
-2. **HELD — L683 (tier 2) + L325(e) (tier 1), normalized as
-   PF-H2-minus on
+2. **HELD — L683 (tier 2) + L325(e) (tier 0; at 6c1c2eefb it read
+   tier 1), normalized as PF-H2-minus on
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].**
    Every divergent orbit carries NT and (F); the residual is the
    unsplit `{Div ∧ H2} = ∅`.

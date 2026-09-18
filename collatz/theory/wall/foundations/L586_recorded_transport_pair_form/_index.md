@@ -126,6 +126,13 @@ refutation-failed), and the commissioning grader's non-author countersign
 warrants the tier-1 standing; the countersign record and the full-card
 fidelity walk executed at the row edit are held on `verification_record.md`.
 
+**Dependency standing.** The whole-statement report's dependency check
+(`evidence/verify/report.md`, part (e)) read the four consumed premises
+L16, L30, L146 and L147 at tier 1 with no stale mark at verdict filing.
+All four read tier 0 in the live ledger (L16 and L30 since 5155ab64
+lowered them, L146 and L147 since a9fa24a6a did), each for want of a
+retained record of its own; each stays `proved` with no stale mark.
+
 ## Roadmap
 
 - [x] Retain the sharp global sign bit and prove pair-form classification on

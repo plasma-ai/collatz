@@ -434,4 +434,7 @@ license any walling sentence.
   `verification_record.md`: `refutation-failed` for the five cyclic
   component claims and `refuted-as-stated` for the deletion-form assembly
   they were first packaged under.  Those verdicts make no tier move and do
-  not cover this whole statement; this assembly remains tier 0.
+  not cover this whole statement; the whole statement's own charged pass
+  and its non-author countersign are recorded there too, and the card's
+  Dependency standing paragraph reads the premise tiers glossed above
+  against that record.

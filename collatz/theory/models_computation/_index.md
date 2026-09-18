@@ -496,29 +496,35 @@ shows the searcher could have found something.
 
 **What stands.** Forty-two claims, every one carried by a statement of
 record with its exact class boundary, a self-contained proof page,
-and deterministic exact-arithmetic evidence that exits zero. Three
-read tier 1 in the live ledger
+and deterministic exact-arithmetic evidence that exits zero. All
+forty-two read tier 0 in the live ledger. Forty held tier 1 until
+5155ab64 lowered the cards whose retained evidence did not warrant
+it; eight more (L20, L68, L69, L114, L129, L137, L493 and L496) read
+tier 1 at 6c1c2eefb and were lowered at a9fa24a6a for want of a
+retained record of their own; the last three
 ([[theory/models_computation/L494_cf_spectral_family/_index|L494]],
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495]],
-[[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]);
-the other thirty-nine read tier 0. Forty held tier 1 until 5155ab64
-lowered the cards whose retained evidence did not warrant it; eight
-more (L20, L68, L69, L114, L129, L137, L493 and L496) read tier 1 at
-6c1c2eefb and are lowered for want of a retained record of their own.
-Two of the tier-0 rows
+[[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]])
+read tier 1 at a9fa24a6a and are lowered for want of a retained
+record of their own, each keeping its reviewer's checker under
+`evidence/verify/` as a leg without a report or grade. Two of the
+tier-0 rows
 ([[theory/models_computation/L50_cousin_rig_state_datum/_index|L50]],
 [[theory/models_computation/L275_per_r_decider_artifact/_index|L275]])
 are adoptions of source-registry rows of record, their in-tree
 clauses proved or corroborated by exact arithmetic and their adopted
 clauses carried at the source row's recorded standing. Of the forty,
-thirty-seven survived an independent
-fresh-context verification pass — coding frozen before any
-author surface was read, statement-fidelity boundary re-derivation,
-independent constructions diffed against the committed objects, and
-adversarial legs that in several reviews pushed past the committed
-horizons (deeper windows, wider rigs, composite multipliers). One
-refutation was found by such a review and repaired; the
-repaired claim's Standing carries that full ledger
+thirty-seven are described on their cards as having survived an
+independent fresh-context verification pass — coding frozen before
+any author surface was read, statement-fidelity boundary
+re-derivation, independent constructions diffed against the
+committed objects, and adversarial legs that in several reviews
+pushed past the committed horizons (deeper windows, wider rigs,
+composite multipliers) — descriptions that confer no tier, since no
+report or grade of any such pass is retained in this area. One
+refutation was found by such a review and repaired; the repaired
+claim's Standing describes that full ledger as card prose, not a
+retained record
 ([[theory/models_computation/L68_congruence_covering_partition/_index|L68]]).
 Eleven claims additionally preserve their verifier's independent
 machinery under `evidence/verify/` — maintained, never re-derived,

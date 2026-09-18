@@ -130,7 +130,7 @@ statement: |
   g=49152 falsify-tail computation is deliberately not asserted by
   this re-mint.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-26T00:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -209,14 +209,18 @@ its coupled read rather than surviving transport.  Navigation only: neither
 wall row is consumed by the proof, and this row's standing is unchanged by
 the placement.
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-statement survived the independent fresh-context adversarial pass recorded
-below.  The proposition repairs and re-authors a source-registry row whose
-prior audit is not carried into this corpus: that row's warrant lives
-OUTSIDE the tree, and neither this filing nor the tier-1 record spends it.
-The proof below derives the quantified algebra from the displayed map
-convention, and `evidence/main.py` is a fresh implementation of all finite
-checks.
+**Standing and provenance.** Proved by the self-contained argument in
+`_proof.md`, with fresh finite evidence under `evidence/`.  Author-recorded
+(tier 0): that proof and `evidence/main.py`, a fresh implementation of all
+finite checks, are the warrant on this page.  The independent fresh-context
+adversarial pass described below left in this tree only its adopted harness
+and the commissioning filing's disposition note under `evidence/verify/`;
+the reviewer's report and a grade by a separate grader are retained nowhere,
+so the pass confers no tier.  At a9fa24a6a the card read tier 1 on that
+description alone.  The proposition repairs and re-authors a source-registry
+row whose prior audit is not carried into this corpus: that row's warrant
+lives OUTSIDE the tree, and this filing does not spend it.  The proof below
+derives the quantified algebra from the displayed map convention.
 
 **Scope decisions.** The repaired pointwise package carries NPT, the
 both-sign any-alphabet exception theorem, the scoped finite census, BTF,
@@ -227,10 +231,12 @@ needed by NPT, BTF, K-TAIL, DIV, or F1.  The omission is explicit rather than a 
 loss.  F1 remains restricted to one defect block; the aperiodic diagonal and
 the coset-minimum lower bound remain open.
 
-**Tier 1.**  The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier (label `verify_l548`) against the entire
-NPT/BTF/K-TAIL/DIV/F1 row frozen at pin
-`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier was charged to
+**The described review.**  The commissioning manager graded the
+contract-complete report of an isolated fresh-context verifier against the
+entire NPT/BTF/K-TAIL/DIV/F1 row frozen at subject revision
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`, a revision outside this
+repository's history whose reviewed pages are preserved under
+`evidence/assets/frozen_subject_ad19553d/`.  The verifier was charged to
 refute the signed and any-alphabet quantifiers, exception classification,
 finite-census boundary, expanding-period scope, conductor fence, and every
 consequence sentence.  Its strongest attack exhibited a failure of the
@@ -238,20 +244,27 @@ neighboring unrepaired signed-floor formula and then swept the pinned
 absolute-value repair by disjoint end-first pullback, independent cycle
 census, pivot-multiplicity variation, exact integer DIV/F1 checks, and
 eight convicting mutants; the pinned row survived.  The dependency audit
-found no consumed premises, so this grade is applied before L557's, whose
+found no consumed premises, so that grade was applied before L557's, whose
 sole consumed premise is this row's Corollary DIV.  The commissioner's
-verdict is
-**refutation-failed / contract met**, so the whole claim holds at tier 1.
-The adopted independent harness is preserved at
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify/_index|evidence/verify]].
+verdict was **refutation-failed / contract met**.  What the tree retains of
+this pass is the adopted independent harness, with its `--falsify` mutation
+mode, and the disposition note beside it at
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/evidence/verify/_index|evidence/verify]];
+the verifier's report is not retained, and the grade is the commissioning
+filing's own rather than a separate fresh-context grader's, so the record
+the tier law counts is absent and the row stands author-recorded.
 
 ## Roadmap
 
 - [x] The two dropped scope qualifiers are restored in the statement.
 - [x] The signed floors, exception theorem, transport, DIV fence, and F1
   identity have a self-contained proof and fresh finite evidence.
-- [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived, and tier 1 is the standing this tree warrants.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader. The review described above
+  under **The described review**, which the whole row survived at subject
+  revision ad19553d, left only its adopted harness and the disposition note
+  under `evidence/verify/`.
 
 **Next:**
 
@@ -263,6 +276,7 @@ The adopted independent harness is preserved at
    corpus, so no consumer discharge rides this identity as it stands.
 3. Composition along the chain (L343 → L533 → L534, L547,
    this row → L557): killer design on the CARRY face should couple to the
-   realized-cycle exception inventory — where the sign already lives at
-   tier 1 — rather than re-attempt the word-defined budgets the wall has
-   priced dead (the wall-placement paragraph above carries both edges).
+   realized-cycle exception inventory — where the sign already lives on
+   this proved row (tier 0; at a9fa24a6a it read tier 1) — rather than
+   re-attempt the word-defined budgets the wall has priced dead (the
+   wall-placement paragraph above carries both edges).

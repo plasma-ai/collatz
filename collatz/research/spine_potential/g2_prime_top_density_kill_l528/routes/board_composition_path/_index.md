@@ -54,8 +54,9 @@ witnessed twice (a full verification pass and a second disjoint
 re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
-their pages) plus the DIV band it cites (L343 tier 1; L325 and L330
-tier 0); nothing in it leans on a refuted-as-stated clause.
+their pages) plus the DIV band it cites (L343, L325 and L330 tier 0; L343
+read tier 1 at a9fa24a6a); nothing in it leans on a refuted-as-stated
+clause.
 
 An end-to-end map on the G2' kill (a proof sketch in the sense of
 `wiki/anatomy.md`); the map asserts navigation, never standing, and its
@@ -125,11 +126,11 @@ entry 1.
    `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus `x_p → ∞` gives
    `R_p → ∞` — never cofinally tame in L393's own definition, on tier-0
    ground, with no second clock anywhere.
-5. **HELD — L343 (tier 1) + L330 (tier 0) + L341 (tier 0), the DIV
-   artillery.** Dwell caps on distinct-values orbits, the run-mass identity,
-   the single-residual reduction (FLOOR from Σ_j j·R_j·2^{-j} < ∞); L341's
-   census core proved, analytic clauses at the earlier record's standing —
-   scope carried.
+5. **HELD — L343 (tier 0; at a9fa24a6a it read tier 1) + L330 (tier 0) +
+   L341 (tier 0), the DIV artillery.** Dwell caps on distinct-values
+   orbits, the run-mass identity, the single-residual reduction (FLOOR from
+   Σ_j j·R_j·2^{-j} < ∞); L341's census core proved, analytic clauses at
+   the earlier record's standing — scope carried.
    L683 SUPERSESSION (entries 4–6, reconciled): FLOOR itself is minted and
    kernel-certified ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]],
    tier 2, `Collatz.L683.claim`) — the financing chain's payoff becomes
@@ -194,9 +195,10 @@ entry 1.
     exhaustive depth split (SAT: orbit depths ≤ D; DEEP: unbounded); the
     forced-structure legs ride recorded standing only.
 12. **HELD — L566 (tier 0), the four-gap reduction** composing L540–L545,
-    L402, L548 (tier 1, narrowed) — riders carried verbatim: L544(e)'s
-    margin quarantine, and L548's narrowed scope (the funnel weld citable
-    only as residual naming; see the `exchange_weld` route on
+    L402, L548 (tier 0, narrowed; at a9fa24a6a it read tier 1) — riders
+    carried verbatim: L544(e)'s margin quarantine, and L548's narrowed
+    scope (the funnel weld citable only as residual naming; see the
+    `exchange_weld` route on
     [[theory/g2_divergence/L567_deep_funnel_identification/_index|L567]] for the
     re-basing that discharges the naming debt on non-degenerate strata).
 13. **GAP g5 — Cesàro to positive density (owner: L566's

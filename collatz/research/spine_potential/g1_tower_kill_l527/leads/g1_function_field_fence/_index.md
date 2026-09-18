@@ -125,7 +125,7 @@ settled on this page.
 **Honest rung.** The fence is tier 0, route-local, with machine-verified
 exact GF(2)[T] evidence that re-runs; the bridge is tier 0,
 author-recorded throughout — THEOREM ND discharged route-locally, the
-route viable as posed — consuming L146(P3) (tier 0) and L611 (tier 1),
+route viable as posed — consuming L146(P3) (tier 0) and L611 (tier 0),
 read live. The transport is a proposed filter run with no claim which
 way it lands: it composes tier-0 objects and says so.
 

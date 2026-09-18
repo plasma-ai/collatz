@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-18T00:16:18Z
+updated: 2026-09-18T01:51:10Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -28,7 +28,7 @@ the envelope, so the route stands or falls on the clock-coupling/
 summability residual alone.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_coordinate_end_to_end_map/_index|band_coordinate_end_to_end_map/]]: Open end-to-end map: L528 in the band coordinate. Held prefix at
-tier 1; the anchor-height dictionary partitions residual orbits
+tier 0; the anchor-height dictionary partitions residual orbits
 into five cells of anchor words. Cell A dies on FLOOR; cell B on
 the entropy pinch (one audit gap), the (1, 139/138) census slice
 closed on B and band-locked D; C sits behind the
@@ -273,7 +273,7 @@ crash) or hands A^{1−o(1)} to a fresh odd mantissa at subpower
 endpoint gcd. Two open arms close the two channels.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/seed_support_end_to_end_map/_index|seed_support_end_to_end_map/]]: Open end-to-end map: L528 in the 2-adic digit coordinate — the
-binary support of the fixed seed nu(w). Held prefix at tier 1;
+binary support of the fixed seed nu(w). Held prefix at tier 0;
 the tape face makes the kill a digit statement, the stratum
 trichotomy prices the archimedean channel out of two strata, and
 the confinement ledger is the instrument shelf on the canonical

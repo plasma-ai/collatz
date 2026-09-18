@@ -133,8 +133,8 @@ the raw first attainer on every role including that face, with its own
 firing mutation control. Tier stays 0: the row consumes L577 at its
 live tier 1 (the batch dependency-ordered verify pass ran and booked
 it; this row's own tier assertion is a separate act). Row citations read
-live tiers: L577 and L578 tier 1, L305 tier 0 (author-recorded), L428 open
-(machinery citation).
+live tiers: L577 tier 1, L578 tier 0 (at a9fa24a6a it read tier 1), L305
+tier 0 (author-recorded), L428 open (machinery citation).
 
 ## Roadmap
 

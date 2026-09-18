@@ -140,8 +140,7 @@ factorial estimate at its recorded source-read standing.
 
 At $\beta=\log_3 2$, $N_\beta(k)$ is exactly
 [[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47's boundary-seeded survival count]].
-L497 keeps its inherited tier-1 standing; L47 and L492 are author-recorded
-(tier 0). The derivations
+L47, L492 and L497 are author-recorded (tier 0). The derivations
 here are **author-recorded**, without independent examination or Lean
 admission. No stronger standing transfers from those inputs. The exact
 source-to-weight dictionary is recorded in the

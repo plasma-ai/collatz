@@ -133,7 +133,7 @@ stratum by [[theory/wall/wallb/d4_d5/L205_terras_instrument/_index|L205, whose
 sigma-blind certificate family proves word-defined exceptional budgets
 carry no sign content -- a sign-consuming measure statement must put
 sign-variant content into the exceptional-set structure itself]]; and the
-discipline has a tier-1 keeper in the kernel strata lane:
+discipline has a keeper in the kernel strata lane:
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548's NPT/BTF
 floors are sign-blind after an absolute-value carry repair and declare
 their coupled read -- the sign enters only through the realized-cycle

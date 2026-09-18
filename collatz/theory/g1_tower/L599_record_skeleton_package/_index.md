@@ -165,7 +165,10 @@ ONLY fence; (2) the load-bearing imports — L577(A),(B),(D),(E),
 L578(a)–(d), L579(vi) — then stood below independent verification,
 so parts (b), (c) and (d) inherited provisional standing (the
 propagation rule, disclosed loud; promotion is not this card's to
-make); L577, L578 and L579 read tier 1 in the live ledger. The
+make); L577 reads tier 1 in the live ledger, while L578 and L579
+read tier 0 (author-recorded, each for want of a retained record of
+its own; at a9fa24a6a they read tier 1), so parts (c) and (d) still
+inherit provisional standing from them. The
 plus-lane package (a)–(h) itself — the `Q = 0` fence, the seed-27
 tie, the all-anchor predecessor convention, and the exact score/bank
 algebra included — survived the pass's attacks at full strength. The
@@ -199,9 +202,13 @@ promotes.
   pass's harness is adopted under `evidence/verify/`. The plus-lane
   package (a)–(h) survived whole.
 - [ ] Fresh-context re-verification of the repaired statement.
-- [x] The L577/L578/L579 foundations pass verification (the batch
-  pass) — all three read tier 1 in the live ledger, so parts (b), (c)
-  and (d) no longer inherit provisional standing from them.
+- [ ] The L577/L578/L579 foundations at independent verification: all
+  three went through the batch pass; L577 reads tier 1 in the live
+  ledger, so part (b) no longer inherits provisional standing from it,
+  while L578 and L579 read tier 0 (no report or grade of that pass is
+  retained under their `evidence/verify/`; at a9fa24a6a they read
+  tier 1), so parts (c) and (d) inherit provisional standing from them
+  until their records are retained.
 
 **Next:**
 

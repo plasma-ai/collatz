@@ -53,22 +53,23 @@ v_2(n + 5) = 1 at n = 2^50 + 1. Full mode adds the richer-inventory
 cousin sweep (all expanding 5x+1 cycle phases of period <= 6,
 including -1/3): exactly 6 depth records to 16.
 
-Two honest limits of this dataset, found by the independent
-verification and stated so no reader over-consumes the green run. The
-ceiling checks are SLACK-INSENSITIVE on the committed orbits:
-mutants of (iii)(b) with 3^{a(t)} in place of 3^{a(t) + 1}, and of
-the increment form without its factor 2, also pass every committed
-event — the constants are pinned by the proof's algebra, not by
-this dataset. And the lock checks at integer germs (q = 1) are
-definitional — there the lock restates v_2 — so their content is
-the event census (294) and the pinned witnesses; the
-non-definitional exercise of the lock and ceiling at q > 1 germs is
-the second route below.
+Two honest limits of this dataset, found by the fresh-context review
+the claim's card describes (no report or grade of it is retained) and
+stated so no reader over-consumes the green run. The ceiling checks
+are SLACK-INSENSITIVE on the committed orbits: mutants of (iii)(b)
+with 3^{a(t)} in place of 3^{a(t) + 1}, and of the increment form
+without its factor 2, also pass every committed event — the constants
+are pinned by the proof's algebra, not by this dataset. And the lock
+checks at integer germs (q = 1) are definitional — there the lock
+restates v_2 — so their content is the event census (294) and the
+pinned witnesses; the non-definitional exercise of the lock and
+ceiling at q > 1 germs is the second route below.
 
-`verify/main.py` is an independently authored recompute from
-the independent verification (adopted per the anatomy's second-route
-provision; same law: deterministic, exact arithmetic, exit 0 =
-green, `--quick` supported): a rational-germ sweep of 21020
-arrivals at denominators q > 1 checking the lock (i), floor (i)(b),
-and ceiling (iii)(b) where they are not definitional, plus the
-BP^k BM^k supersession family realizing v_2(x_k - 1) = 2k + 1.
+`verify/main.py` is that review's independently authored recompute
+(adopted per the anatomy's second-route provision as a reviewer leg
+without a report or grade, so it confers no tier; same law:
+deterministic, exact arithmetic, exit 0 = green, `--quick`
+supported): a rational-germ sweep of 21020 arrivals at denominators
+q > 1 checking the lock (i), floor (i)(b), and ceiling (iii)(b) where
+they are not definitional, plus the BP^k BM^k supersession family
+realizing v_2(x_k - 1) = 2k + 1.

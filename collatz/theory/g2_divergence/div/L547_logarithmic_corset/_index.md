@@ -48,7 +48,7 @@ statement: |
   [map: T; odd points in Syracuse form; blocks, runs, dwell, and the
   hover threshold as defined above]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L329
   - L330
@@ -138,18 +138,20 @@ quantifiers letting L_0 be chosen as a function of j]].
 universal run-mass identity converts finite run mass into the finite
 reciprocal sum of clause (c)]].
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-statement survived the independent fresh-context adversarial pass recorded
-below. Freshly
+**Standing and provenance.** Author-recorded (tier 0): this card describes
+an independent fresh-context adversarial pass that the whole statement
+survived (the description below); the reviewer's report and a grade shown
+distinct from the author are not retained, so the description confers no
+tier. Freshly
 derived here from in-tree claims only — no external warrant is spent or
-inherited. L343 stands at tier 1; L329, L330, and L335 read tier 0 in the live
-ledger (lowered for want of a retained record of their own; at 6c1c2eefb they
-read tier 1) and are consumed at the standing on their own cards; with its own
-row independently verified this claim stands at tier 1 on its own record.
+inherited. L329, L330, L335, and L343 all read tier 0 in the live ledger
+(lowered for want of a retained record of their own; at 6c1c2eefb they read
+tier 1) and are consumed at the standing on their own cards.
 
-**Tier 1.**  The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier (label `verify_l547`) against the whole
-displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
+**Standing addendum (verification pass).**  The commissioning manager graded
+the contract-complete report of the isolated fresh-context verifier (label
+`verify_l547`) against the whole displayed row frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
 The verifier was charged to refute convergence for \(c>2/3\), divergence
 of the defining majorant for \(c\le2/3\), the log-weighted floor and enemy
 form, and every non-uniformity fence.  Its strongest attack targeted the
@@ -158,22 +160,35 @@ exact-integer edge cases, then ran an exact-bracket scan through
 \(j=8192\) at three boundary-side \(c\)-values with a \(c=4/5\) control
 that convicts at \(j=33\); it found no counterexample and no proof gap.
 The report verdict is **refutation-failed**, and the commissioner grades
-the report **pass**.  The adopted independent harness is preserved at
-[[theory/g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|evidence/verify]].
-Clauses (c)--(e) consume L343(a)'s dwell cap and L343(b)'s hover ledger,
-and L329, L330 and L335 read tier 1 at that pin; every consumed premise
-stood at tier 1 at filing, L343 by the same filing's preceding grade.  L343
-is graded and promoted ahead of this row in the same filing, and that order
-is part of this record.  The whole row therefore holds at tier 1.
+the report **pass**.  Clauses (c)--(e) consume L343(a)'s dwell cap and
+L343(b)'s hover ledger, and L329, L330 and L335 read tier 1 at that pin;
+every consumed premise stood at tier 1 at filing, L343 by the same filing's
+preceding grade, and L343 was graded and promoted ahead of this row in the
+same filing, an order the disposition records.  What is retained of that
+pass is the disposition note and the adopted independent harness at
+[[theory/g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|evidence/verify]],
+with the four reviewed pages preserved as a frozen-subject snapshot under
+`evidence/assets/frozen_subject_ad19553d/`.  The reviewer's report itself
+is not retained, and the grader is named only by the commissioning role
+while the reviewed card reads "Recorded by the filing author", so no grade
+distinct from the author is shown; the description therefore confers no
+tier, and the row is author-recorded at tier 0.  L343 now reads tier 0 in
+the live ledger (at 6c1c2eefb it read tier 1) and is consumed at the
+standing on its own card.
 
 ## Roadmap
 
 - [x] Envelope, threshold, sharpness of the majorant, log-weighted floor,
   enemy form, and closing cap are present with fresh exact evidence.
-- [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the review recorded above.
-- [x] The consumed premises L343(a) and L343(b) stand at tier 1, so the
-  whole row is promoted; tier 1 is the standing this tree warrants.
+- [x] An independent fresh-context adversarial verification ran on the
+  whole row, which survived it; the paragraph above describes it, and
+  `evidence/verify/` holds its disposition note and adopted harness.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's
+  grade retained under `evidence/verify/`; the described pass left neither
+  its report nor a grade shown distinct from the author, and the consumed
+  premises L343(a) and L343(b) read tier 0 in the live ledger.
 
 **Next:**
 

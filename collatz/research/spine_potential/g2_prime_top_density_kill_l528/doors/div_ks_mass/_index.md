@@ -2,7 +2,7 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass
 desc: |
   Dormant door (DIV face): superseded by the recorded tame-face
-  exclusion from L683 (tier 2) with L325(e) (tier 1). L565's
+  exclusion from L683 (tier 2) with L325(e) (tier 0). L565's
   conditional KS-mass route retains separate non-ledger obligations;
   its L651-based financing retirement remains tier-0 working advice.
 tags: []
@@ -22,8 +22,9 @@ updated: 2026-09-05T00:54:50Z
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683's reciprocal-sum floor]]
 (tier 2) with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325(e)'s forward tame-face exclusion]]
-(tier 1) rules out divergent orbits with cofinally tame bounded-depth
-anchors. The composition is recorded on the author-recorded
+(tier 0 in the live ledger; the row read tier 1 until a9fa24a6a lowered
+it) rules out divergent orbits with cofinally tame bounded-depth anchors.
+The composition is recorded on the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
 lead; its PF-H2-minus target is equivalent to
 [[theory/spine_potential/L528_g2_prime_top_density_kill/_index|L528]], which

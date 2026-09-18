@@ -70,7 +70,7 @@ statement: |
   [map: none -- a finite statement about units modulo 3^n; the
   coset object is identified, not asserted, by L548 and L557]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -149,24 +149,27 @@ care alone: \(3^n\) is odd and \(0<t<2^e\), so \(2^e\) never divides
 \(3^nt\), and the quotient \(3^nt/2^e\) is not an integer at any admissible
 \(n\) and \(k\).
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-displayed row survived the independent fresh-context adversarial pass recorded
-below.  The universal quantifiers rest on the elementary proof; the evidence
-programs check bounded finite shadows and do not themselves promote the claim.
-The derivation is in-tree from the displayed unit-group conventions — the
+**Standing and provenance.** Author-recorded (tier 0): the universal
+quantifiers rest on the elementary proof in `_proof.md`; the evidence programs
+check bounded finite shadows and do not themselves promote the claim.  The
+derivation is in-tree from the displayed unit-group conventions — the
 primitive-root lift and the order-of-a-power formula are proved inline rather
 than cited, so `depends_on` is empty as a fact about the proof and not only as
-a frontmatter convention.
+a frontmatter convention.  The next paragraph describes an independent
+fresh-context adversarial pass on the whole row as frozen at a pin; neither
+that pass's report nor its grade is retained, so the description is a card
+sentence and confers no tier.
 
-**Tier 1.**  The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier (label `verify_l561`) against the whole
-five-clause row plus its fences, frozen at pin
+**Described verification pass.**  The commissioning manager graded the
+contract-complete report of the isolated fresh-context verifier against the
+whole five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  That pin is not in this
 repository's history; the row it froze is preserved as plain files under
-`evidence/assets/frozen_subject_55465184/`.  The verifier was charged to
-refute; it read only bytes extracted from that pin by `git archive`, was
-isolated from the author from first orientation to filing, and shared no code
-with the author leg.  Its verdict is **refutation-failed**:
+`evidence/assets/frozen_subject_55465184/`, each mapped to its original path
+by `provenance.json` there, and the card at that pin read tier 0.  The
+verifier was charged to refute; it read only bytes extracted from that pin by
+`git archive`, was isolated from the author from first orientation to filing,
+and shared no code with the author leg.  Its verdict was refutation-failed:
 no counterexample and no proof gap.  Its own strongest attack reversed the
 duality — reconstructing \(M\) from the dyadic side alone, by extended Euclid
 on \((3^n,2^e)\) with no reference to \(M\), at every position of every full
@@ -177,8 +180,21 @@ admissible position, so no version of clause (e) survives dropping the
 \(+1\).  The exactness of the mod-9 image was attacked separately and held:
 both residues are attained, so `onto exactly {4,5}` is an equality of images,
 not a containment.  The stronger full-fiber statement recorded under `leads/`
-was expressly **not** graded and carries no tier from this pass.  The adopted
-harness and the commissioner's corroboration leg are in `evidence/verify/`.
+was expressly **not** graded and carries no tier from this pass.  Neither the
+verifier's report nor the grade is retained: the verdict and the grade appear
+only in the disposition paragraph of
+[[theory/g2_divergence/L561_coset_segment_dichotomy/evidence/verify/_index|evidence/verify/]]
+and on this card, as card sentences and not a record, and there is no
+countersign.  What `evidence/verify/` retains is custody only and asserts
+no tier: the verifier's harness `main.py`, adopted byte-for-byte from its
+delivered `independent_check.py`, and `independent_nuclei.py`, the
+commissioner's own corroboration leg, byte-identical to the copy filed under
+L562.  The docstring's L562 paragraph speaks of "the SEAM IDENTITY that
+carries my proof", so by its own words the hand that wrote the leg — the
+commissioning manager who graded the pass described above — was that sibling
+row's proof author; a grader's own check is not an independent leg, whether
+or not the same hand wrote this row's proof.  A harness without its report and
+grade is a leg, not a record.
 
 **How to verify.** First check the valuation induction establishing that
 \(2\) has full order modulo \(3^n\).  Then check the image and kernel of the
@@ -198,12 +214,22 @@ declared finite grid passed; it does not prove the universal statement.
 
 - [x] The exact statement, elementary proof, sign-site, scope fences, and
   deterministic finite evidence are present.
-- [x] The whole row survived independent fresh-context adversarial
-  verification; tier 1 is warranted and asserted.
+- [x] Independent fresh-context adversarial pass on the whole row described
+  in Standing: verdict refutation-failed at the frozen pin, report graded
+  contract-complete by the commissioning manager; neither the report nor the
+  grade is retained.
+- [x] The verifier's harness and the commissioner's leg adopted under
+  `evidence/verify/`, and the reviewed pages at the pin preserved under
+  `evidence/assets/`; custody only, asserting no tier.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: the report of
+  an independent fresh-context refutation review naming its subject revision,
+  paths and verdict, with its grade by a separate grader.  The pass described
+  in Standing has none; the retained harness is a leg, not a report.
 
-**Next:** No obligation remains on this row.  A conductor-growing
-proper-segment floor is a separate claim and would have to make its segment
-quantifiers explicit; nothing here bounds it in either direction.
+**Next:** Retaining a verification record is the one open obligation on this
+row.  A conductor-growing proper-segment floor is a separate claim and would
+have to make its segment quantifiers explicit; nothing here bounds it in
+either direction.
 
 ## Research
 

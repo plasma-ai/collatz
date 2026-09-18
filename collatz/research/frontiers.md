@@ -97,7 +97,8 @@ supplies explicit constants and the all-length floor
 $N_3(k)\ge(193/100)^{k-23}$, with exact finite certificates for its
 upper bounds and a proved recurrence bootstrap.
 These conclusions retain author standing; the inherited L47/L492/L497
-certificates do not confer independent verification on them.
+certificates confer no independent verification on them, and those rows are
+themselves author-recorded at tier 0 (L497: at a9fa24a6a it read tier 1).
 
 The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine interface]]
@@ -236,9 +237,10 @@ distinction; none clears the band or the remaining corner window.
 
 ## G1: no tower-horn divergence
 
-L527 uses the *tending* H1 horn, not mere unboundedness. L577–L580 are tier 1:
-anchor-clearance equivalence, its financing cap, bounded-recycling exclusion,
-and bounded-bank S-unit exclusions. The anchor-clearance reduction supplies
+L527 uses the *tending* H1 horn, not mere unboundedness. L577, the
+anchor-clearance equivalence, is tier 1; L578–L580 (its financing cap,
+bounded-recycling exclusion, and bounded-bank S-unit exclusions) are tier 0;
+at a9fa24a6a they read tier 1. The anchor-clearance reduction supplies
 the common coordinate bridge for the approaches
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance rate]],
 [[research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape]],

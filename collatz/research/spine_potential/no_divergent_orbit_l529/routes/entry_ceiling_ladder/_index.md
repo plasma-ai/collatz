@@ -3,7 +3,7 @@ name: research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladd
 desc: |
   Route candidate: kill the sub-linear score band from the bottom up
   by an occupancy-ceiling ladder. Through the occupancy dictionary
-  (L327 tier 0; L343 and L547 tier 1) rung A kills every profile
+  (L327, L343 and L547 tier 0) rung A kills every profile
   beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
   X") is equivalent modulo the score dichotomy to "the band is
   seedless" — a strengthened Garcia-Tal with no published partial.
@@ -35,12 +35,12 @@ The band-D form of seedlessness reads on one rational series at two
 completions: for every n >= 1 and strictly increasing (k_p) with the
 named profile, n + Sigma_p 2^{k_p} 3^{-p} != 0 in Z_2 while the series
 converges in R. The R-side term profile is the grade. The occupancy
-dictionary (read live: L327 tier 0, L343 and L547 tier 1): L327
-(occupancy criterion and capacity), L343 (dwell cap), L547
-(logarithmic corset) convert the band's profile into cumulative dyadic
-occupancy Sigma_{j<=y} V_j of the blocks B_j = [2^j, 2^{j+1}): a band
-realizer at profile f(p) = p^beta forces return counts
-R_j >~ j^{1/beta - 2}.
+dictionary (read live: L327, L343 and L547 tier 0; L343 and L547 read
+tier 1 at a9fa24a6a): L327 (occupancy criterion and capacity), L343
+(dwell cap), L547 (logarithmic corset) convert the band's profile
+into cumulative dyadic occupancy Sigma_{j<=y} V_j of the blocks
+B_j = [2^j, 2^{j+1}): a band realizer at profile f(p) = p^beta forces
+return counts R_j >~ j^{1/beta - 2}.
 
 ## The ladder (each rung an increment with named prey)
 

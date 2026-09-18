@@ -92,14 +92,15 @@ rotation with its explicit B_j, and the area identity; L363's own
 theorem brackets do not pin the constant (they give a window of
 width about 2.5), but its deviation-block closed form makes the
 limit a short corollary of machinery the corpus already holds at
-tier 1. Second, and decisively, L261's open leg G2'-Z asks for
-(R-a) rung availability past the certified ladder and (R-b)
-uniform-intercept timing; neither is a statement about the size of
-one coefficient, and no rewrite of rho_j supplies supply or timing
-data. Two tempting sharpenings die on the ladder itself: the
-unphased comparison e(n) = max{j : 3^j <= 2^n} and a single
-autonomous substitution both fail first at j = 3, where the partial
-quotient becomes 2 (evidence/main.py keeps both failures checked).
+tier 0 (L363 read tier 1 until a9fa24a6a lowered it). Second, and
+decisively, L261's open leg G2'-Z asks for (R-a) rung availability
+past the certified ladder and (R-b) uniform-intercept timing;
+neither is a statement about the size of one coefficient, and no
+rewrite of rho_j supplies supply or timing data. Two tempting
+sharpenings die on the ladder itself: the unphased comparison
+e(n) = max{j : 3^j <= 2^n} and a single autonomous substitution
+both fail first at j = 3, where the partial quotient becomes 2
+(evidence/main.py keeps both failures checked).
 
 **Reopening condition.** Extract from a Mahler object a lower
 continued-fraction growth statement or an all-intercept

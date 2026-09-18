@@ -49,7 +49,7 @@ statement: |
   periodic r_E or envelope R(p,q) and the aperiodic growth rate is
   claimed in either direction. [map: T-form shortcut; b-blind]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L47, L48]
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -142,33 +142,49 @@ lemmas, not by the finite sweep; see [_proof.md](_proof.md).
 lemmas -- exact CF digit extraction, compression domination, the weighted-norm
 envelope identity, and Sturm-plus-Perron-Frobenius isolation -- with all
 arithmetic reduced to integer comparisons. Machine evidence green in quick and
-full modes. Holding at tier 1: an independent fresh-context review re-derived
-the CF digits by its own power-comparison state machine and the
-best-approximation re-characterization by exact multiplicative distance,
-recomputed every characteristic polynomial by Berkowitz (a third route against
-this page's two) with entrywise matrix diffs and its own Sturm chains and
-primitivity certificates at every statement cell, re-proved the envelope lemma
-on paper and spot-verified the all-heights mechanism at heights beyond the grid,
-ran both readings of the one textual ambiguity (the excess-0 shed convention)
-through every clause — the claim holds under both — extended all clauses to the
-next convergents 53/84 and 28/65, and certified chi squarefree at every cell,
-new data for the
+full modes. Author-recorded (tier 0): the retained evidence is the author's
+`evidence/main.py` and, under
+[[theory/models_computation/L494_cf_spectral_family/evidence/verify/_index|evidence/verify]],
+the checker of a fresh-context verification pass with its provenance page -- a
+reviewer leg without a report or grade, so it confers no tier. This card
+describes that pass, its checker written from the statement text alone and
+frozen before any author surface was opened: it re-derived the CF digits by its
+own power-comparison state machine and the best-approximation
+re-characterization by exact multiplicative distance, recomputed every
+characteristic polynomial by Berkowitz (a third route against this page's two)
+with entrywise matrix diffs and its own Sturm chains and primitivity
+certificates at every statement cell, re-proved the envelope lemma on paper and
+spot-verified the all-heights mechanism at heights beyond the grid, ran both
+readings of the one textual ambiguity (the excess-0 shed convention) through
+every clause — the claim holds under both — extended all clauses to the next
+convergents 53/84 and 28/65, and certified chi squarefree at every cell, new
+data for the
 [[research/models_computation/cf_spectral_family_l494/doors/factor_the_perron_polynomials/_index|factor_the_perron_polynomials]]
 door. Its one precision note (the L48 b-blindness citation missing from
-depends_on) is folded in. No Lean declaration exists for this claim in
-this tree.
+depends_on) is folded in. No record of that pass (subject revision, scope,
+verdict, grade) is retained, and both dependencies, L47 and L48, read tier 0 in
+the live ledger. At a9fa24a6a the card read tier 1 on that description alone.
+No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved: exact CF convergents, per-cell Perron data (monic integer
   chi, Sturm-isolated dominant root, certified primitivity), the exactly
   rational all-heights envelope R(p,q), and slope-only dependence.
-- [x] Tier 1: an independent review recomputed every characteristic
-  polynomial by a third route, extended all clauses to the next
-  convergents 53/84 and 28/65, and certified chi squarefree at every
-  statement cell; its precision note is folded in.
+- [x] A fresh-context verification pass, described in Standing,
+  recomputed every characteristic polynomial by a third route, extended
+  all clauses to the next convergents 53/84 and 28/65, and certified chi
+  squarefree at every statement cell; its precision note is folded in and
+  its checker is retained runnable under `evidence/verify/`, without a
+  report or grade.
 - [x] Evidence green in quick and full modes; second route preserved
   runnable under evidence/verify.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L47 and L48 reading tier at least 1 at filing (both read
+  tier 0 in the live ledger). The pass described above has none; the
+  retained checker is a leg, not a report.
 - [ ] Supply the missing periodic-vs-aperiodic comparison mechanism --
   [[research/models_computation/cf_spectral_family_l494/doors/pin_the_aperiodic_rate/_index|pin_the_aperiodic_rate]]
   (dormant); the [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|matrix-cocycles shelf

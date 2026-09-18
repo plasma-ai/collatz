@@ -35,7 +35,7 @@ cylinder dictionary and TIF*), [[theory/g1_tower/L577_anchor_clearance_reduction
 [[theory/g1_tower/L600_post_tape_universality/_index|L600]] (proved, tier 0),
 [[theory/models_computation/L114_carry_language_nonregular/_index|L114]] and
 [[theory/models_computation/L69_terras_coding_nonregular/_index|L69]] (tier read live),
-[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1),
+[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 0),
 the walls of
 [[research/spine_potential/g1_tower_kill_l527/leads/descriptive_axis_wall/_index|descriptive_axis_wall]].
 

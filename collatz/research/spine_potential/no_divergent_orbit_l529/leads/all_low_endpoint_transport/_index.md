@@ -34,8 +34,8 @@ reduction — four mutations firing.
 **Status: open; tier 0 throughout.** Nothing here asserts a tier the tree can
 warrant beyond author-recorded standing. No claim id is minted.
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](i)–(ii)
-(tier 2) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1) are
-cited at their filed tiers;
+(tier 2) and [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
+(tier 0) are cited at their filed tiers;
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] at tier 0 and
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D) at tier 1,
 read live.

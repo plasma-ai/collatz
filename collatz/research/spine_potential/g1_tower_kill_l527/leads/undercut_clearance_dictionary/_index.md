@@ -261,10 +261,12 @@ the fence and the eventually-always quantifier verbatim.
   independent verification pass, and each used clause is additionally
   re-derived from the run law inside the proof, so the tier-0 exposure
   is nominal.
-- L578, L579 (tier 1): their cards' independent verification pass returned
-  refuted-as-stated on evidence/card-surface defects, with the
-  underlying mathematics surviving its route. **This lead carries no
-  load-bearing L578/L579 dependency, and none may be re-introduced:**
+- L578, L579 (tier 0; at a9fa24a6a they read tier 1): their cards'
+  independent verification pass returned refuted-as-stated on
+  evidence/card-surface defects, with the underlying mathematics
+  surviving its route; no report or grade of a review of the repaired
+  cards is retained under their `evidence/verify/`. **This lead carries
+  no load-bearing L578/L579 dependency, and none may be re-introduced:**
   the one-hop bank identity used in (B) is DERIVED here from L379, not
   cited from L579(vi), and the attainment identity (ii) is re-derived
   from L577(A)(B)(C), with L578(b)/(e) cited as confirmation only.

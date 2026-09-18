@@ -30,8 +30,8 @@ the anchor stream must meet m_k = 3^{-d_k}(1 - 2^{v_k}) mod
 as prose only, the promise that the same coset-coherence object is priced
 from the 3-adic completion elsewhere in the corpus, the two-completion pin
 to be recorded where those results land. Those results are landed rows —
-L561, L557, and L548 stand at tier 1 on their own pages — and the pin
-exists unnamed.
+L561, L557, and L548 stand at tier 0 on their own pages (at a9fa24a6a they
+read tier 1) — and the pin exists unnamed.
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561's clause (e)
 supplies the exact dyadic-triadic carry identity 2^e M_n(k) = 1 + 3^n t
 with t = rep_{2^e}(-3^{-n})]] — an exact bijective converter between small

@@ -105,7 +105,7 @@ v_2(\textstyle\sum_i u_{t,i})\ge\eta H_w(t)\}<\infty.
 \]
 The finite exceptional set may depend on \(K,\eta,m,w\); neither its
 cardinality nor its last element need be effective.  What it may not do
-is fix \(n\) before \(t\) varies.  L611 (tier 1 read live) imports the
+is fix \(n\) before \(t\) varies.  L611 (tier 0 read live) imports the
 Evertse--Schlickewei--Schmidt bound
 \(\exp((6n)^{3n}(r+1))\) for each fixed \((n,r)\), uniformly in the
 coefficients, and states explicitly that it neither locates nor bounds

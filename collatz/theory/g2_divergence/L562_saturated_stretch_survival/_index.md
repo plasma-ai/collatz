@@ -60,7 +60,7 @@ statement: |
   [map: plus odd Syracuse map S; canonical binary words; v_2(3x+1);
   non-boundary means >1]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-27T00:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -127,18 +127,23 @@ density statement, or consequence for Collatz divergence.  The fixed point
 **Area frame.** [[theory/g2_divergence/_index|The g2_divergence chapter records this
 as a local binary-language survival law, not as a divergence mechanism]].
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-displayed row survived the independent fresh-context adversarial pass recorded
-below.  The universal argument is elementary and self-contained; the executable
-grids are finite corroboration and have not been substituted for proof.
+**Standing and provenance.** Author-recorded (tier 0): no report or grade of
+an independent verification is retained under `evidence/verify/`; what is
+retained there is the reviewer's harness, the commissioner's corroboration leg
+and the commissioner's disposition note, described below, with the reviewed
+pages preserved under `evidence/assets/frozen_subject_55465184/`.  The
+universal argument is elementary and self-contained; the executable grids are
+finite corroboration and have not been substituted for proof.
 
-**Tier 1.**  The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier (label `verify_l562`) against the whole
-five-clause row plus its fences, frozen at pin
+**The described review.**  This card describes a review whose report and grade
+are retained nowhere in this repository or its history: the commissioning
+manager graded the report of an isolated fresh-context verifier (label
+`verify_l562`) against the whole five-clause row plus its fences, frozen at pin
 `55465184a61da3df2b34fbb9dcf21524001ec3bf`.  The verifier was charged to
 refute; it read only bytes extracted from that pin by `git archive`, was
 isolated from the author throughout, and shared no primitive with the author
-leg.  Its verdict is **refutation-failed**.
+leg.  Its verdict was **refutation-failed**, and the grade recorded the report
+contract-complete.
 
 Clause (d) was adjudicated in its proved parse,
 \[
@@ -149,18 +154,37 @@ two flanking sentences, and by `_proof.md` §5.  The verifier's strongest attack
 was the alternate English parse that detaches the biconditional from the first
 conjunct; under that reading the row would be refuted at \(x=7=1^3\), since
 \(S(7)=11=1011_2\) is not saturated.  The attack was mounted in full and failed
-against the row as canonically read.  The verifier additionally flags, as a
+against the row as canonically read.  The verifier additionally flagged, as a
 wording nit rather than a defect, that inserting *both* would close the
-misreading; the graded bytes are the pinned bytes and the tier rides the parse
-above, so no statement byte was changed by this promotion.
+misreading; the graded bytes were the pinned bytes and the grade rode the parse
+above, so no statement byte was changed by that promotion.
 
 The \(a=1\) sign-site was re-derived from scratch by geometric sum —
 \(x=(4^{m+1}-1)/3\), hence \(3x+1=4^{m+1}=2^{2m+2}\) exactly — confirming the
 valuation \(2m+2\) and refuting the tempting unrestricted \(2m+1\), which would
 emit the even value \(2\).  Both displayed fences were recomputed arrow by
 arrow, including the long stretch from \(1819\), whose saturated members are
-exactly \(2047,127,29,13,5\) with maximum consecutive run two.  The adopted
-harness and the commissioner's corroboration leg are in `evidence/verify/`.
+exactly \(2047,127,29,13,5\) with maximum consecutive run two.
+
+**What is retained.**  Under
+[[theory/g2_divergence/L562_saturated_stretch_survival/evidence/verify/_index|evidence/verify/]]
+sit the verifier's harness `main.py`, adopted byte for byte, the commissioner's
+corroboration leg `independent_nuclei.py`, and the commissioner's disposition
+note (subject pin, verdict, grade outcome).  Both programs are legs, not a
+report; the disposition is the commissioner's paraphrase, not the report or a
+grade document, and its sentence that the filing promotes L562 to tier 1
+describes that filing, not present standing (at a9fa24a6a the row read
+tier 1); and the verifier's report itself — its subject block, independence
+section and parts (a)–(e) — is retained nowhere in the tree or its history,
+nor is any countersign.  The grading leg's docstring speaks of
+"the SEAM IDENTITY that carries my proof", so by its own words the grader was
+the proof's author, not a grader distinct from author and reviewer as the tier
+law requires.  The pin `55465184a61da3df2b34fbb9dcf21524001ec3bf` is not in
+this repository's history; the reviewed pages are preserved as plain files
+under `evidence/assets/frozen_subject_55465184/`, and the current statement is
+byte-identical to the frozen statement while `_proof.md` differs from its
+frozen copy only in its path prefix, so the subject text a future review would
+read is the text that was reviewed.
 
 ## Roadmap
 
@@ -168,6 +192,14 @@ harness and the commissioner's corroboration leg are in `evidence/verify/`.
 - [x] The \(a\ge2\) and exceptional \(a=1\) branches are separated exactly.
 - [x] Non-boundary re-entry, the consecutive bound, and every stated fence
   and boundary example are proved and have executable checks.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a grader distinct from author and reviewer.
+  The review described in Standing has none: the retained harness and
+  corroboration leg there are legs, not a report, the disposition note is
+  not a grade document, and the grader, by the grading leg's own words, was
+  the proof's author.
 
-**Next:** No obligation remains on this row: the statement is proved, the
-whole row is independently verified, and every fence has an executable check.
+**Next:** Nothing mathematical is open on this row: the statement is proved and
+every fence has an executable check.  The open item is the verification record
+above.

@@ -97,7 +97,7 @@ statement: |
   [map: plus odd Syracuse map; words are successive exact
   v_2(3x+1) valuations]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L548
 created: 2026-07-26T00:00:00Z
@@ -151,13 +151,19 @@ copy of this \(3/2\) injection propagated through the later blocks.  An
 argument that retained only the multiplicative slopes would erase the
 defects and be sign-blind.
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-statement survived the independent fresh-context adversarial pass recorded
-below.  This is a new in-tree derivation from the displayed map convention
-and L548's filed DIV inequality, not relocated registry prose and not an
-assertion of external warrant.  The proof supplies the quantified argument;
-`evidence/main.py` checks its finite shadows but does not itself promote the
-claim.
+**Standing and provenance.** Author-recorded (tier 0): the retained
+verification material is the commissioner's disposition under
+`evidence/verify/` (subject frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`, whole four-clause scope, verdict
+refutation-failed, grade contract met) and the adopted independent harness.
+The reviewer's report is retained nowhere and the grade is the commissioner's
+own disposition line, not a separate grader's record, so the pass described
+below confers no tier.  The sole premise, L548, reads tier 0 in the live
+ledger for want of a retained record of its own.  This is a new in-tree
+derivation from the displayed map convention and L548's filed DIV inequality,
+not relocated registry prose and not an assertion of external warrant.  The
+proof supplies the quantified argument; `evidence/main.py` checks its finite
+shadows but does not itself promote the claim.
 
 **How to verify.** Check the affine recurrence first, then the unique
 least-valuation term and the wrap exclusion in the proof.  For the conductor
@@ -176,9 +182,9 @@ high-precision redundant evaluation of the logarithmic constants.  Exit 0
 means every stated finite check passed; it does not prove the quantified
 clauses.
 
-**Tier 1.**  After promoting L548 first, the commissioning manager graded the
-contract-complete report of the isolated fresh-context verifier (label
-`verify_l557`) against the whole four-clause row frozen at pin
+**The described review.**  After grading L548 first in the same filing, the
+commissioning manager graded the contract-complete report of the isolated
+fresh-context verifier against the whole four-clause row frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  That pin is not in this
 repository's history; the row it froze is preserved as plain files under
 `evidence/assets/frozen_subject_ad19553d/`.  The verifier was charged to
@@ -188,19 +194,31 @@ sentence.  Its strongest attack hunted the only possible representative
 wrap (\(R_w=3\)); the exact final-unit residue excludes it, and a
 structurally disjoint orbit-recovered-carry harness found no counterexample
 while five planted defects were detected.  The sole consumed premise is
-L548's Corollary DIV, which already stands at tier 1 by the preceding grade
-in this same filing; the L548-before-L557 order is part of this record.
-The commissioner's verdict is **refutation-failed / contract met**, so the
-whole claim holds at tier 1.  The adopted independent harness is preserved
-at
-[[theory/g2_divergence/L557_any_defect_pointwise_identity/evidence/verify/_index|evidence/verify]].
+L548's Corollary DIV, which the same filing promoted to tier 1 on the
+preceding grade (at 6c1c2eefb it read tier 1; it reads tier 0 in the live
+ledger for want of a retained record of its own); the L548-before-L557
+order is part of this history.  The commissioner's verdict was
+**refutation-failed / contract met**, and the filing promoted L557 to tier
+1.  What
+[[theory/g2_divergence/L557_any_defect_pointwise_identity/evidence/verify/_index|evidence/verify]]
+retains is that disposition and the adopted independent harness, not the
+report it graded, so the tier this tree warrants today is 0.
 
 ## Roadmap
 
 - [x] The any-defect identity, conductor fence, uniform run-fraction formula,
   sign-site, proof, and fresh finite evidence are present.
-- [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived, and tier 1 is the standing this tree warrants.
+- [x] Proved, recorded by its author (tier 0): the card describes an
+  independent fresh-context adversarial pass at pin ad19553d whose whole
+  row survived; the retained material under `evidence/verify/` is the
+  commissioner's disposition and the adopted harness, without the
+  reviewer's report or a separate grader's record.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the sole
+  dependency L548 reading tier at least 1 at filing (it reads tier 0 in
+  the live ledger). The described review left none; the retained harness
+  is a leg, not a report.
 
 **Next:**
 

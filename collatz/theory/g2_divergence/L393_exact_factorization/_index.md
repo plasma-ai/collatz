@@ -185,9 +185,10 @@ unchanged (see the verification record).
 (tier 2) gives the reciprocal-sum floor on every divergent positive
 orbit. Combining that theorem with
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-(tier 1) empties the whole cofinally-tame side. Hence both the narrow
-cell reading of kill(DIV) used in (a) and the whole-side reading
-identified by (b) hold on that chain of tier-2 and tier-1 rows. L683
+(tier 0 in the live ledger; it read tier 1 until a9fa24a6a lowered it)
+empties the whole cofinally-tame side. Hence both the narrow cell
+reading of kill(DIV) used in (a) and the whole-side reading identified
+by (b) hold on that chain of one tier-2 row and one tier-0 row. L683
 read through the factorization (a) also yields kill(FD): the
 (R_p -> infinity, divergent-sum) cell is empty. That reading rests on
 L683 (tier 2) and clause (a)'s fragment warrant (see the verification

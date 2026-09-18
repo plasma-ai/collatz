@@ -36,11 +36,12 @@ tiers.
 
 ## The mechanism
 
-L548's F1 weld (tier 1, live row) identifies the end-class window's
-minimum through the `+5/−5` core. Composing with the published
-p-adic two-log lower bound — Bugeaud–Laurent 1996 Cor. 1
-instantiated at (3; 2, m), with Chim 2025's explicit constants
-claimed as the modern form (Chim, J. Number Theory 266 (2025),
+L548's F1 weld (tier 0 in the live ledger; at a9fa24a6a it read
+tier 1) identifies the end-class window's minimum through the
+`+5/−5` core. Composing with the published p-adic two-log lower
+bound — Bugeaud–Laurent 1996 Cor. 1 instantiated at (3; 2, m), with
+Chim 2025's explicit constants claimed as the modern form (Chim,
+J. Number Theory 266 (2025),
 [[library/chim_2025_jnt/_index|carded, unread]]; no consumer page
 cites a numbered statement) — yields, on the quoted source's word, the
 windowed floor

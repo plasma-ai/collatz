@@ -2545,8 +2545,9 @@ state always consumes the full integer, so no fixed-modulus closure is
 asserted (F4 proves the opposite).  M1's admission census is not used.  The
 repunit, relaxed-automaton, 450/465, R4, and N7 bricks are not re-walked;
 the mod-`2^k` brick is confirmed at the return coordinate, not re-walked.
-DICT is cited at tier 0 and L647 at its live ledger tier (tier 1 at this
-filing), neither promoted by this route.  Nothing is minted.
+DICT is cited at tier 0 and L647 at its live ledger tier (tier 0; it held
+tier 1 until 5155ab64 lowered it), neither promoted by this route.  Nothing
+is minted.
 
 **The fixed-modulus face is exhausted at 8 (24 with the 3-adic
 constraint).**  F3 says one class of four continues; F4 says the rest of
@@ -2811,10 +2812,11 @@ stand unchanged.
 
 ## End-to-end chain and open gap
 
-1. **HELD — L683 + L325(e)** (L683 tier 2, L325 tier 1, scope exactly as
-   stated on those rows).  Divergence supplies `(F)` and `NT`; hence
-   PF-H2-minus is equivalent to L528 on this verified ground.  This fixes the
-   residual class and buys the subcritical exclusion in B3.
+1. **HELD — L683 + L325(e)** (L683 tier 2, L325 tier 0 read live — at
+   6c1c2eefb it read tier 1 — scope exactly as stated on those rows).
+   Divergence supplies `(F)` and `NT`; hence PF-H2-minus is equivalent to
+   L528 on L683 and L325(e) alone.  This fixes the residual class and buys
+   the subcritical exclusion in B3.
 2. **HELD — band_to_digit_transfer (E)/(E3), parity_transfer_law, and the
    plus-lane core of shift_coordinate_constant2_kill §1** (in-area tier-0
    composition).  The audit of those pages left PT's one-hop law and the plus-lane

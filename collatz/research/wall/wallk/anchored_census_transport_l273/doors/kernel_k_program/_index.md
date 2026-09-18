@@ -4,10 +4,11 @@ desc: |
   Dormant door recording the 3-adic kernel (K) results at their recorded
   standing: the mirror slack calculus (filed as L563), the exact aggregate
   (L545), the pointwise strata floors (refuted as worded; repaired narrowly
-  as L548), and the census certificates (L564) -- L548 tier 1, the rest
-  tier 0, importing no outside standing and supplying no windowed
-  coset-minimum lower bound. SBC and NK's departure-chain semantics stay
-  uncarded leads; the pointwise gap is the residual.
+  as L548), and the census certificates (L564) -- all four at tier 0
+  (L548 read tier 1 at a9fa24a6a), importing no outside standing and
+  supplying no windowed coset-minimum lower bound. SBC and NK's
+  departure-chain semantics stay uncarded leads; the pointwise gap is
+  the residual.
 tags: []
 sources: []
 status: dormant
@@ -35,10 +36,10 @@ aggregate and the pointwise strata floors now have the qualified filings
 [[theory/g2_divergence/L545_kernel_exact_aggregate_and_pricing/_index|L545]]
 (tier 0) and narrow
 [[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]]
-(tier 1), respectively. None of these filings supplies the
-missing pointwise floor; this door keeps the rest of that record
-at its honest standing so nobody re-derives it blind or relies
-on it beyond that standing.
+(tier 0; it read tier 1 at a9fa24a6a), respectively. None of these
+filings supplies the missing pointwise floor; this door keeps the
+rest of that record at its honest standing so nobody re-derives it
+blind or relies on it beyond that standing.
 
 **The recorded results (author-recorded standing throughout; no outside
 verification transfers).** (1) THE MIRROR CALCULUS (its core reconstructed
@@ -96,7 +97,7 @@ polynomially; moment barrier; tail truth 2^{-T} against proved
 completion detours are QUANTITATIVELY CLOSED: the aggregate
 calculus cannot reach pointwise minima. (3) THE POINTWISE STRATA
 FLOORS (re-derived and narrowed as
-[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at tier 1):
+[[theory/g2_divergence/L548_pointwise_strata_floor_repair/_index|L548]] at tier 0):
 Theorems NPT/BTF (periodic-tail and
 block-tail minima floors, y >= (3^{pm} - c_P)/|D_P| off realized
 cycles, sign living entirely in the exception clause) are REFUTED

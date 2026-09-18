@@ -43,7 +43,7 @@ statement: |
   bound only on this row; the upper bound is L498's. No claim that
   lim N3(k)^(1/k) exists. [map: T-form shortcut; b-blind]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L47, L48, L498]
 created: 2026-07-23T17:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -116,13 +116,13 @@ claimed on either row of the pair.
 A separate
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|author argument identifies the entropy rate and sharp polynomial correction]].
 It also proves non-C-finiteness. Those asymptotic results have author
-standing; the finite, explicit inequalities on this row retain their
-existing tier-1 warrant and remain useful as effective certificates.
+standing; the finite, explicit inequalities on this row are likewise
+author-recorded (tier 0) and remain useful as effective certificates.
 The same research argument's
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/effective_bounds|effective refinement proves the all-length floor (193/100)^(k-23)]]
 at author standing. It also supplies explicit boundary-excess mass for
 the window method. These additions do not change this row's statement
-or inherited verification warrant.
+or standing.
 
 **Area frame.** [[theory/models_computation/_index|The models_computation
 chapter frames the survival-spectra lane this claim floors from
@@ -144,19 +144,31 @@ argument, not by the finite sweep; see [_proof.md](_proof.md).
 circle-partition argument plus an injective path-shifting lemma and
 a chaining step, with all arithmetic reduced to integer power
 comparisons. Machine evidence green in quick and full modes.
-Holding at tier 1: an independent fresh-context refutation review
-rebuilt the circle-partition machinery from the statement text with
-its own breakpoint comparator and wrap-aware arc membership (partition
-and interiority confirmed for m in {3, 5} across four window lengths
-to j <= 1500, plus spot checks at the certificate lengths with
-~550-bit exponent comparisons), verified colsum monotonicity and the
-saturation equivalence including the strict tightness direction
-against a naive path enumeration, recomputed both certificate
-constants B(3,512) and B(5,256) from scratch (144- and 77-digit
-integers, exact match with the page's machinery), confirmed the
-floors against its own DP counts to k <= 600/700 and the backward-only
-consumption of L498, and mutation-tested its own checkers -- nothing
-refuted. No Lean declaration exists for this claim in this tree.
+Author-recorded (tier 0): the retained evidence is the author's
+`evidence/main.py` and, under
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|evidence/verify]],
+the second-route checker of a fresh-context refutation review
+(`iv_l437.py`, its word-side DP `iv_survival.py` and the
+`N_counts.json` counts) with its provenance page -- a reviewer leg
+without a report or grade, so it confers no tier. This card describes
+that review, its checker written from the statement text alone and
+frozen before any author surface was opened: it rebuilt the
+circle-partition machinery with its own breakpoint comparator and
+wrap-aware arc membership (partition and interiority confirmed for
+m in {3, 5} across four window lengths to j <= 1500, plus spot checks
+at the certificate lengths with ~550-bit exponent comparisons),
+verified colsum monotonicity and the saturation equivalence including
+the strict tightness direction against a naive path enumeration,
+recomputed both certificate constants B(3,512) and B(5,256) from
+scratch (144- and 77-digit integers, exact match with the page's
+machinery), confirmed the floors against its own DP counts to
+k <= 600/700 and the backward-only consumption of L498, and
+mutation-tested its own checkers -- nothing refuted. No record of
+that review (subject revision, paths read, verdict, grade) is
+retained, and the depends_on rows L47, L48 and L498 read tier 0 in
+the live ledger; with L498 consumed outright by clause (iv), a tier-1
+acceptance would not be in force today even if one were filed. No
+Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -164,12 +176,19 @@ refuted. No Lean declaration exists for this claim in this tree.
   N5(k) >= (99/50)^(k-256), by the breakpoint partition, shift
   monotonicity, and one integer threshold inequality per rig; with L498
   the m = 3 survival growth is pinned to [19/10, r3].
-- [x] Tier 1: an independent review rebuilt the circle-partition
-  machinery from the statement text, recomputed both certificate
-  constants from scratch, and confirmed the floors against its own DP
-  counts -- nothing refuted.
-- [x] Evidence green in quick and full modes; second route preserved
-  runnable under evidence/verify.
+- [x] A fresh-context refutation review, described under Standing,
+  rebuilt the circle-partition machinery from the statement text,
+  recomputed both certificate constants from scratch, and confirmed the
+  floors against its own DP counts -- nothing refuted; its checker is
+  retained runnable under `evidence/verify/`, without a report or
+  grade.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L47, L48 and L498 reading tier at least 1 at filing (all
+  three read tier 0 in the live ledger). The review described above has
+  none; the retained checker is a leg, not a report.
+- [x] Evidence green in quick and full modes.
 - [x] The port of the m = 5 positive-fraction mechanism is refuted --
   [[research/models_computation/m3_survival_growth_floor_l497/doors/port_the_death_ledger/_index|port_the_death_ledger]]
   (walled; the brick is L498's theorem).

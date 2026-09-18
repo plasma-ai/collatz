@@ -148,9 +148,10 @@ load-bearing inversion of δ*(M) was never derived — so the statement now
 carries the surviving qualitative corollary only, with the inversion
 recorded as owed work below. Tier stays 0 on this row's own gate — the
 `u ≠ 1` face rides the L591 import at rung Conditional and no booking
-is asserted here; the consumed L577/L578/L579 rows are read live at
-tier 1 (the batch dependency-ordered verify pass ran and booked them).
-The statement records its rung honestly; nothing here promotes.
+is asserted here; of the consumed L577/L578/L579 rows only L577 reads
+tier 1 in the live ledger, while L578 and L579 read tier 0 for want of a
+retained record of their own (at a9fa24a6a they read tier 1). The
+statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
 

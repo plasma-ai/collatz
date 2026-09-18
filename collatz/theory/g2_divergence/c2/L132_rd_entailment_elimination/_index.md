@@ -128,11 +128,14 @@ narrowing the missing-ingredient hunt to the value/anchor channel]].
 [_proof.md](_proof.md): the entailment consumes only Definition R1's
 (E)/(O) text, and the corollary's proof inlines in full the two steps
 it shares with the transported bound's argument, so no external
-citation is load-bearing. The pre-O scoping sentence -- terminal
-E-runs are unconstrained, and everything this page asserts reads
-"pre-O E-run" -- entered under adversarial scrutiny of the original
-argument and is kept as part of the statement. Machine evidence green
-end to end.
+citation is load-bearing. The sole `depends_on` row, L88, reads tier 0
+in the live ledger (at 6c1c2eefb it read tier 1); this page consumes
+only its Definition R1 text, not its theorem, so the review finding
+below that no Tier-0 cite is load-bearing still holds. The pre-O
+scoping sentence -- terminal E-runs are unconstrained, and everything
+this page asserts reads "pre-O E-run" -- entered under adversarial
+scrutiny of the original argument and is kept as part of the
+statement. Machine evidence green end to end.
 
 Recorded by its author (tier 0). This card describes a fresh-context
 refutation review -- the filed statement matched to the row (the

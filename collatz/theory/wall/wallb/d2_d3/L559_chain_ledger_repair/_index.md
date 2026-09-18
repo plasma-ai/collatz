@@ -125,7 +125,7 @@ statement: |
   exact thresholds M'_r and furnish budgets, not an all-threshold
   refutation.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-27T12:57:21Z
 updated: 2026-09-05T00:54:50Z
@@ -186,23 +186,34 @@ checks use exact rational samples for the identities and inequalities.
 Quantitative conclusions are budgets conditional on the stated chains, never
 coefficient-necessity statements.
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-displayed row survived the independent fresh-context adversarial pass recorded
-below. The universal algebra rests on `_proof.md`; the finite constructor is
-reproduced in the author evidence, and the adopted verifier legs check the
-same inventory by structurally different routes.
+**Standing and provenance.** Proved (see `_proof.md`); machine evidence green
+in quick and full modes. Author-recorded (tier 0): the universal algebra rests
+on `_proof.md`, the finite constructor is reproduced in the author evidence,
+and the adopted verifier legs under
+[[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/evidence/verify/_index|evidence/verify/]]
+check the same inventory by structurally different routes. Those legs, the
+plain-file snapshot of the reviewed pages under
+`evidence/assets/frozen_subject_01b66969/`, and the disposition on the verify
+page are custody only and warrant no tier: the reviewer's report and a grade
+by a grader separate from the commissioning chain are retained neither in the
+tree nor in its history, and the reviewed pin is not in this repository's
+history.
 
-**Tier 1.** The commissioning grader graded the contract-complete report of
-the isolated verifier against the whole displayed statement frozen
-at pin `01b669694c250c06132d1b711d38ec3e5dae0a18`. The verifier was charged to
-refute and returned **refutation-failed**. Its strongest attack rebuilt the
-seven chains as raw data, rechecked every hop with a one-shot affine-fold
-engine, recomputed the validity-point minima without the constructor, and
-separately built non-fixture shallow chains with a verifier-owned DFS. It also
-attacked the endpoint/validity-point quantifier and the sign-oriented shallow
-cancellation. `depends_on` is empty, so clause (e) passes. The adopted keeper
-legs are in `evidence/verify/`; no standing from L246, L247, or L301 is
-inherited.
+**Standing addendum (verification pass).** This card describes a fresh-context
+refutation review of the whole displayed statement frozen at pin
+`01b669694c250c06132d1b711d38ec3e5dae0a18`. The isolated verifier was charged
+to refute, read committed bytes only, and returned **refutation-failed**; the
+commissioning grader graded the report contract complete. Its strongest attack
+rebuilt the seven chains as raw data, rechecked every hop with a one-shot
+affine-fold engine, recomputed the validity-point minima without the
+constructor, and separately built non-fixture shallow chains with a
+verifier-owned DFS. It also attacked the endpoint/validity-point quantifier and
+the sign-oriented shallow cancellation. `depends_on` is empty, so clause (e)
+passes. The disposition under `evidence/verify/` records the filing-time
+promotion to tier 1; that promotion is not in force, because the verdict and
+grade exist only in that disposition and in this paragraph, neither of which
+is a reviewer's report or a grade by a separate grader. No standing from L246,
+L247, or L301 is inherited.
 
 **Scope decisions.** The proposition includes exactly the general telescope,
 the ledger conditional on \(\alpha=0\), shallow cancellation, the conditional
@@ -219,9 +230,18 @@ records the recomputed finite gap; it is not an input to the proof of that gap.
 - [x] The seven committed chains are rebuilt and filed at the exact minima of
   their validity points.
 - [x] The finite untouched region and all map/sign/scope fences are explicit.
-- [x] The whole displayed row survived independent fresh-context adversarial
-  verification; the empty dependency set makes clause (e) clean and tier 1 is
-  warranted.
+- [x] Fresh-context refutation review described in Standing: verdict
+  refutation-failed at the frozen pin, report graded contract complete by the
+  commissioning grader; the empty dependency set makes clause (e) clean.
+  Neither the report nor a grade by a separate grader is retained.
+- [x] Verifier-owned keeper legs adopted under `evidence/verify/` with the
+  plain-file snapshot of the reviewed pages; adoption is custody only and
+  asserts no tier.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: an independent
+  fresh-context refutation review with its report (subject revision in this
+  repository's history, paths read, verdict) and a grade by a separate grader.
+  Until then the verdict described in Standing is a card sentence, not a
+  record, and the row reads tier 0.
 
 **Next:**
 
@@ -229,7 +249,8 @@ records the recomputed finite gap; it is not an input to the proof of that gap.
    backward-construction lane; it must supply suitable chains above every
    \(n_0\) at arbitrarily large requested lengths before any unconditional kill
    can cite this ledger.
-2. No verification obligation remains on this row's frozen statement.
+2. No mathematical repair is owed on this row's frozen statement; the open
+   verification obligation is the retained record named in the Roadmap.
 
 ## Research
 

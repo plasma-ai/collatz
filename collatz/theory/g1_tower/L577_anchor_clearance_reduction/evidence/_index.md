@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T00:36:14Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence
@@ -22,12 +22,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/pd_anchor_recurrence.py|pd_anchor_recurrence.py]]: ...
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: The keeper harness of the independent verification pass whose
-adversarial pass adjudicated the pre-repair statement
-refuted-as-stated -- seed 27 gives a hop satisfying reset and carry
-simultaneously -- while the anchor formulas, hop identity, and
-tending equivalence survived; the repaired statement on the card
-consumed those findings. Anchor-jump route, mutation-controlled.
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/_index|verify/]]: L577's verification lane: refutation_review_3b0c8dd0/ holds the
+retained record of the independent pass on the repaired statement
+(report with verdict refutation-failed, the reviewer's disjoint leg,
+the root seat's countersign as the non-author grade, the void
+author-node grade); main.py with its README is the keeper harness of
+the earlier pre-repair pass, whose verdict on the then-statement was
+refuted-as-stated, and not this row's record.
 
 ***
 

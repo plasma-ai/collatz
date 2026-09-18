@@ -58,7 +58,7 @@ this kill as its first gap in chain order is accurate.
    repair of record).
 
 3. **HELD — the price board:
-   [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]] (tier 1, read
+   [[theory/g1_tower/L578_clearance_financing_cap/_index|L578]] (tier 0, read
    live) over [[theory/g1_tower/L521_lock_pinch_package/_index|L521]],
    [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]],
    [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], and
@@ -376,11 +376,14 @@ law. Checked entry by entry at this pass: no other movement.
 
 The independent verification passes have landed and the repaired rows are
 on the ledger:
-L577, L578, L579, L580 hold at tier 1 (whole repaired statements,
-refutation-failed at isolated blind passes), L428's repaired
-equivalence survived at its row, and the load-bearing fragments this
-map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
-L579(i)–(iv)/(vi), L580's conditional reduction — are the repaired
-forms now on the ledger. The composed warrant through links 2–4 is
-the minimum over the held links; the held prefix warrants NAVIGATION
-ONLY. Tier is read live at every use; nothing here strengthens a row.
+L577 holds at tier 1 (whole repaired statement, refutation-failed at
+an isolated blind pass); L578, L579 and L580 read tier 0 (at
+a9fa24a6a they read tier 1 on the isolated blind passes their cards
+describe, but no report or grade of those passes is retained under
+their `evidence/verify/`); L428's repaired equivalence survived at its
+row, and the load-bearing fragments this map cites —
+L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e), L579(i)–(iv)/(vi),
+L580's conditional reduction — are the repaired forms now on the
+ledger. The composed warrant through links 2–4 is the minimum over the
+held links; the held prefix warrants NAVIGATION ONLY. Tier is read live
+at every use; nothing here strengthens a row.

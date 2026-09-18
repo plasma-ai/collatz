@@ -113,8 +113,8 @@ beyond it.
 ## Current standing
 
 Proved as repaired, author-recorded at tier 0, with a graded independent
-review on file whose tier-1 acceptance is not in force while one premise
-reads tier 0. Two fresh-context reviews of the repaired statement at
+review on file whose tier-1 acceptance is not in force while two of its
+premises read tier 0. Two fresh-context reviews of the repaired statement at
 subject revision bfff36c3 are retained under this claim's
 `evidence/verify/`. The first,
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/_index|refutation_review_bfff36c3_cycle1/]],
@@ -141,10 +141,12 @@ L579(iv) the statement carries", on the condition that L379, L577 and L579
 read proved at tier 1 with no stale mark at filing. At filing L577 and L579
 so read, but L379 -- THEOREM U, load-bearing for both parts -- reads tier 0
 (lowered by 5155ab64 for want of a retained record of its own; at bfff36c3
-it read tier 1), so the acceptance is not in force and the row stays
-author-recorded until L379 returns to tier at least 1 or a separate
-decision record rules; the filing page records the rows read. The reviewed
-text is the current text of the statement: the statement field is
+it read tier 1), and L579 now reads tier 0 as well (lowered for want of a
+retained record of its own; at a9fa24a6a it read tier 1), so the
+acceptance is not in force and the row stays author-recorded until L379
+and L579 return to tier at least 1 or a separate decision record rules;
+the filing page records the rows read. The reviewed text is the current
+text of the statement: the statement field is
 unchanged since bfff36c3 (the lowering commit 5155ab64 changed only
 standing prose and one tier gloss); `_proof.md` differs from the reviewed
 text only in the L379 tier gloss of its Setting line, which 5155ab64
@@ -155,8 +157,8 @@ the edge is attribution only, not a consumed premise (the grader's flag and
 the first cycle's finding 3). The statement's gloss "L379, tier 1" records
 the ledger as it stood when the statement was filed; L379 is consumed at
 the standing on its own card. Row citations read live tiers: L379
-author-recorded at tier 0 (fenced to hop identities), L577 and L579 tier
-1, L428 open (attribution).
+author-recorded at tier 0 (fenced to hop identities), L577 tier 1, L579
+tier 0 (at a9fa24a6a it read tier 1), L428 open (attribution).
 
 History, kept for the record and not the warrant for the current text.
 The pre-repair card was reviewed twice, both reports only in git history
@@ -187,8 +189,9 @@ wild-subcorpus census sentence is deleted, the statement keeping exactly
 the counts the committed evidence regenerates (the full-corpus identity
 census and the firing mutation control), labeled as such. L579's repaired
 card has since survived the post-repair verification's isolated blind pass
-refutation-failed and holds tier 1 (read live). The consequence sentence
-is pinned to its colon clause's narrow reading in the statement.
+refutation-failed; no report or grade of that pass is retained, so L579
+reads tier 0 (read live; at a9fa24a6a it read tier 1). The consequence
+sentence is pinned to its colon clause's narrow reading in the statement.
 
 ## Roadmap
 
@@ -211,9 +214,10 @@ is pinned to its colon clause's narrow reading in the statement.
   1, R-1 outright and R-2 as the explicit conditional on L579(iv)), with
   the reviewer's legs as runnable files.
 - [ ] Tier 1 in force: the grade's acceptance requires L379, L577 and L579
-  proved at tier 1 with no stale mark; L379 reads tier 0 in the live ledger
-  at filing, so the row stays author-recorded until it returns to tier at
-  least 1 (or a separate decision record rules).
+  proved at tier 1 with no stale mark; L379 reads tier 0 in the live ledger,
+  as it did at filing, and L579 reads tier 0 since its own lowering (at
+  a9fa24a6a it read tier 1), so the row stays author-recorded until both
+  return to tier at least 1 (or a separate decision record rules).
 - [ ] Reconcile `depends_on`: L428 is attribution only (the proof
   re-derives the cofactor law from THEOREM U); drop it to bare-id prose or
   document a substantive consumption.

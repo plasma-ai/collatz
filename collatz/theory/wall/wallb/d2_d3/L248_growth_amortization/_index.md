@@ -250,10 +250,12 @@ verifier against these statement bytes frozen at
 \(c<1\) and Reading B survive in their displayed scopes. Clause (e) is filed
 under both readings for L200 and L558; their current tier-0 readings fail and
 therefore warrant no tier promotion. L196 is explicitly classified as
-attributive and non-load-bearing on this row; L559 is clean at tier 1 and L247
-passes in-batch. The old L301/L246 invalidation has been replaced by live
-L558/L559 and the in-batch L247 edge. The commissioning grade removes the
-obsolete `standing: stale` marker and retains tier 0.
+attributive and non-load-bearing on this row; L559 read tier 1 at that grade
+and reads tier 0 on its live card (lowered for want of a retained record of
+its own; at a9fa24a6a it read tier 1), and L247 passes in-batch. The old
+L301/L246 invalidation has been replaced by live L558/L559 and the in-batch
+L247 edge. The commissioning grade removes the obsolete `standing: stale`
+marker and retains tier 0.
 
 ## Roadmap
 

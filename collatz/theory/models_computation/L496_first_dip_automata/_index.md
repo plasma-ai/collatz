@@ -178,8 +178,8 @@ precedent). No Lean formalization is planned for this claim.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
-  dependencies L21, L497 and L498 reading tier at least 1 at filing (L21
-  and L498 read tier 0 in the live ledger). The pass described above has
+  dependencies L21, L497 and L498 reading tier at least 1 at filing (all
+  three read tier 0 in the live ledger). The pass described above has
   none; the retained checker is a leg, not a report.
 - [x] The four-layer refutation surface has been run and failed --
   [[research/models_computation/first_dip_automata_l496/doors/refute_the_certification/_index|refute_the_certification]]

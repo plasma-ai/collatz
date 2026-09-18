@@ -230,7 +230,7 @@ to a per-rung statement at one explicit arc per rung:
    statement of Chim, and nothing of the print has been read) — a
    pointwise repulsion-direction floor at anchored windows,
    covering the f = 1 stratum of L557's factored representatives
-   verbatim (L557 tier 1 per the ledger), reaching exp(cn/log S) past
+   verbatim (L557 tier 0 per the ledger), reaching exp(cn/log S) past
    the Korobov equidistribution ceiling; one fresh two-term S-unit per
    rung through the step identity, so composition pays two-log costs
    per rung, never n-log per reset. The isolated remainder: the Λ = 0

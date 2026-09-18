@@ -150,8 +150,10 @@ itself refuted-as-stated (the consumed L579(iv) bounded-tail
 fragment survived the pass's independent rederivation; L579's
 evidence and consequence surfaces are repaired on L579's card, and
 L579's repaired card has since survived the post-repair verification's
-isolated blind pass refutation-failed and holds tier 1, so this
-row's provisional rider is discharged), and the card's two
+isolated blind pass refutation-failed, the event this row's provisional
+rider waited for, so the rider is discharged on a described pass
+alone: no report or grade of it is retained, and L579 reads tier 0, as
+it did under the rider; at a9fa24a6a it read tier 1), and the card's two
 batch-pass rosters disagreed about L580 (they now agree: L577,
 L578, L579, L580, this row). The gap is quantitative on
 the divergent side: the NAMED MISSING OBJECT is the demand rate law
@@ -181,18 +183,21 @@ may be read with H1 alone.
   is a shared G0/G1 object.
 - [x] First divergent-side fragment:
   [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] closes the
-  bounded-(g, m) corner fence-free (L579 tier 1, read live).
+  bounded-(g, m) corner fence-free (L579 tier 0, read live; at a9fa24a6a
+  it read tier 1).
 - [ ]
   [[research/g1_tower/shared_break_ledger_l428/doors/demand_rate_law/_index|demand_rate_law]]
   — the named missing object on the surviving face: unbounded bank or
   gaps, sparse recurrences (L427(b)), the g ≡ 1 coset demand.
 - [ ] An adversarial pass returning clean on this row's full package —
-  its L579 gate has cleared (L579's repaired card survived the
-  post-repair verification's isolated blind pass refutation-failed and holds
-  tier 1), leaving the clean full-package pass itself as the open act
-  (the batch pass's grounds here, the L579 batch dependency and a
-  batch-roster contradiction, are repaired; the equivalence as one
-  statement survived that pass).
+  its L579 gate, survival of a verification pass by L579's repaired
+  card, has cleared on a described pass alone (the post-repair
+  verification's isolated blind pass filed L579 refutation-failed; no
+  report or grade of that pass is retained, and L579 reads tier 0,
+  having read tier 1 at a9fa24a6a), leaving the clean full-package pass
+  itself as the open act (the batch pass's grounds here, the L579 batch
+  dependency and a batch-roster contradiction, are repaired; the
+  equivalence as one statement survived that pass).
 
 **Next:**
 

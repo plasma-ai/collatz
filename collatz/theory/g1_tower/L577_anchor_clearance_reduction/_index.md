@@ -78,7 +78,7 @@ status: proved
 tier: 1
 depends_on: [L527]
 created: 2026-07-29T14:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T00:36:14Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction
@@ -145,18 +145,36 @@ is what carries the claim for divergent orbits.
 ## Current standing
 
 Proved, tier 1 — the pinned statement survived an independent fresh-context
-adversarial verification charged to refute it: the batch dependency-ordered
-verification (L577, L578, L579, L580, the repaired L428), an isolated
-fresh-context pass reading only bytes at pin
+adversarial verification charged to refute it, and the record is retained
+under
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/_index|evidence/verify/refutation_review_3b0c8dd0/]]:
+the batch dependency-ordered verification (L577, L578, L579, L580, the
+repaired L428), an isolated fresh-context reviewer reading only bytes at pin
 `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6`, filed L577 refutation-failed —
 the only row of its five-row batch to pass whole — with no L577(C)/(D)
-tripwire fired. The card directory is byte-identical to
-that pin at booking (the sole post-pin edit is one consumer cross-note line
-in the roadmap, outside the statement). The tier is asserted on that
-independent pass, never by the author; the arguments originated on L527's
-ladder (the `anchor_clearance_reduction` route, now pointing here) and were
-walked whole on independent same-chain implementations before the pass. Further
-independent whole-statement verification remains an open obligation.
+tripwire fired; its report (verdict refutation-failed; "This verdict asserts
+no tier") and its structurally disjoint leg `l577_disjoint.py` are filed
+there. The tier rests on the root seat's countersign of that report as
+non-author grader (the root seat is the parent of the author's node in the
+node tree; it did not author the claim, did not commission the reviewer, and
+did not write the report) — ASSERTED, after re-running the leg with equal
+results and confirming the statement untouched against the pin — filed as
+`countersign.md`; the author's node's own grade is filed as void. The tier
+was never asserted by the author. The statement is byte-identical to the pin
+and `_proof.md` differs from the reviewed text only in three `theory/` path
+prefixes (the page name and two wiki links). The keeper
+`evidence/verify/main.py` is the earlier pre-repair pass's harness, whose
+verdict on the then-statement was refuted-as-stated (the seed-27 tie that the
+repaired clause (C) now states); it is not this row's record. `depends_on` is
+L527 alone, cited for its definitions and kernel-held facts; L379 is cited to
+identify (D)'s hop as THEOREM U, which the report re-derives directly, and
+reads tier 0 in the live ledger (at the pin it read tier 1) — the acceptance
+rides on the report's classification of that citation as identification, not
+consumption, and the record page states the alternative reading. The
+arguments originated on L527's ladder (the `anchor_clearance_reduction`
+route, now pointing here) and were walked whole on independent same-chain
+implementations before the pass. Further independent whole-statement
+verification remains an open obligation.
 
 **Literature question requiring a primary-source check.** The
 component run law is classical (Syracuse in x+1 coordinates; recorded as such
@@ -184,7 +202,10 @@ primary-source literature pass.
   lead.
 - [x] Independent fresh-context verification: refutation-failed under the
   batch dependency-ordered pass at pin `3b0c8dd0` (the batch's one
-  whole-row pass); tier 1 asserted on that pass.
+  whole-row pass); the report, the reviewer's leg, the root seat's
+  countersign (the non-author grade asserting tier 1) and the void
+  author-node grade are retained under
+  `evidence/verify/refutation_review_3b0c8dd0/`.
 - [ ] Literature flag discharged by the primary-source literature pass.
 
 **Next:**

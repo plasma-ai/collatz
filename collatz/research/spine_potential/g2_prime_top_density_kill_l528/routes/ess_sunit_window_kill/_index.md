@@ -88,10 +88,10 @@ window 3^b2^t≤2^cD would recover S=B+2^c but consumes the same D′≤D —
 the honest triangle bound is |s| ≤ yD′/D + 2^cB, so no window shape
 escapes the conductor-growth dependency. Beyond a fixed coefficient
 window no finiteness follows, which is exactly right:
-[[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](d) (tier 1) has
-the full-period minimum constant at the 3^n kernel family. The repaired
-coefficient cut aligns this normal form with the door's window at
-author grade, pending independent audit.
+[[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561]](d) (tier 0;
+at a9fa24a6a it read tier 1) has the full-period minimum constant at
+the 3^n kernel family. The repaired coefficient cut aligns this normal
+form with the door's window at author grade, pending independent audit.
 
 ## The candidate theorem (audit owed)
 

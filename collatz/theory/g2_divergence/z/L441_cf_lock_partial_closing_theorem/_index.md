@@ -250,10 +250,12 @@ evidence, a reviewer leg without a report or grade, so it confers no tier; the
 "first tracked at revision f58f5409" on that index names the harness file's
 adoption commit, not a reviewed subject revision. A graded report would also
 have to clear the dependency check on the wall-side pins: the chained defect
-floor is consumed from L261 (tier 2) and the sign law from L260 (tier 0), which
-the proof quotes as provenance only -- read as a load-bearing citation, that
-pin keeps a tier-1 acceptance out of force until L260 stands at tier 1 or
-above.
+floor is consumed from L261 (tier 0 in the live ledger; it read tier 2 until
+a9fa24a6a lowered it for want of a retained whole-statement fidelity audit
+beside its kernel proof) and the sign law from L260 (tier 0), which the proof
+quotes as provenance only -- the L261 consumption, and the L260 pin read as a
+load-bearing citation, keep a tier-1 acceptance out of force until those rows
+stand at tier 1 or above.
 
 ## Roadmap
 
@@ -269,9 +271,10 @@ above.
   verification contract, with its report (subject revision, paths, verdict)
   and a distinct grader's grade retained under `evidence/verify/`; the
   retained reviewer harness there is a leg, not a report, and the acceptance
-  is in force only once the L260 supplier (the sign law, tier 0), if a grader
-  reads it as a load-bearing citation rather than the provenance the proof
-  quotes it as, stands at tier 1 or above.
+  is in force only once the L261 supplier (the chained defect floor, tier 0
+  in the live ledger) and the L260 supplier (the sign law, tier 0), if a
+  grader reads the latter as a load-bearing citation rather than the
+  provenance the proof quotes it as, stand at tier 1 or above.
 
 **Next:**
 

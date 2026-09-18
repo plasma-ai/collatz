@@ -66,7 +66,7 @@ statement: |
   ({5, 7} in B_2). No spectral certificate of this machine class can
   bound dwell.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
   - L329
@@ -142,10 +142,12 @@ L343 as the claim that closed the hover channel of its DIV face: the
 linear dwell cap by suffix composition, reducing the floor program to
 the single spray question]].
 
-**Current standing.** Tier 1: an independent fresh-context
-adversarial verification ran on the whole displayed row and the row
-survived it, graded by the commissioning manager (the record
-below). The statement's
+**Current standing.** Author-recorded (tier 0): this card describes
+an independent fresh-context adversarial verification that ran on
+the whole displayed row, which survived it, and a pass grade by the
+commissioning manager (the description below); the reviewer's
+report and a grade shown distinct from the author are not retained,
+so the description confers no tier. The statement's
 (b)/(c) scope is exactly distinct-values orbits (every divergent
 orbit has pairwise distinct values, so the corollaries cover all
 divergent orbits); nothing here decides G0-shaped questions -- the
@@ -184,11 +186,12 @@ path-count/spectral certificates; it does not kill width-growing
 exact machines, and it says nothing about residue-vs-arc sharpening
 routes.
 
-**Tier 1.**  The commissioning manager graded the contract-complete
-report of the isolated fresh-context verifier (label `verify_l343`)
-against the whole displayed row -- the self-contained counting-law
-re-proof, clauses (a)--(d), every constant, fence, consequence
-sentence, and the reproducibility note -- frozen at pin
+**Standing addendum (verification pass).**  The commissioning
+manager graded the contract-complete report of the isolated
+fresh-context verifier (label `verify_l343`) against the whole
+displayed row -- the self-contained counting-law re-proof,
+clauses (a)--(d), every constant, fence, consequence sentence,
+and the reproducibility note -- frozen at pin
 `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.  The verifier's
 strongest attack went at the definition everything composes
 through, reading "before first leaving it" over the full T-orbit
@@ -204,12 +207,20 @@ code with this card's evidence.  The verdict is
 **refutation-failed**; the dependency audit passes, the consumed
 rows L325(a), L330(a) and L335(f) all standing at tier 1 at that pin
 with L329 supplying definitions only; and the commissioner grades
-the report **pass**.  The whole row therefore holds at tier 1 on its
-own record.  L325, L329, L330 and L335 read tier 0 in the live
-ledger (lowered for want of a retained record of their own; at
-6c1c2eefb they read tier 1) and are consumed at the standing on
-their own cards.  The adopted independent harness is preserved at
-[[theory/g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|evidence/verify]].
+the report **pass**.  What is retained of that pass is the
+disposition note and the adopted independent harness at
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|evidence/verify]],
+with the four reviewed pages preserved as a frozen-subject snapshot
+under `evidence/assets/frozen_subject_ad19553d/`.  The reviewer's
+report itself is not retained, and the grader is named only by the
+commissioning role while the reviewed card reads "Recorded by its
+author in this corpus" with no author role, so the grader's
+distinctness from the author is neither shown nor excluded; the
+description therefore confers no tier, and the row is
+author-recorded at tier 0.  L325, L329, L330 and L335 read tier 0
+in the live ledger (lowered for want of a retained record of their
+own; at 6c1c2eefb they read tier 1) and are consumed at the standing
+on their own cards.
 Two proof-page overstatements the verifier isolated are repaired in
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather
 than carried: the infinite-branch equivalence is stated in the
@@ -219,18 +230,27 @@ clause.
 
 ## Roadmap
 
-- [x] Tier 1: the independent fresh-context adversarial
-  verification ran on the whole row, which survived it.
+- [x] An independent fresh-context adversarial verification ran on
+  the whole row, which survived it; the paragraph above describes
+  it, and `evidence/verify/` holds its disposition note and adopted
+  harness.
+- [ ] Tier 1: an independent fresh-context refutation review under
+  the verification contract, with its report (subject revision,
+  paths, scope, verdict, independence section, parts (a)-(e)) and a
+  distinct grader's grade retained under `evidence/verify/`; the
+  described pass left neither its report nor a grade shown distinct
+  from the author.
 
 **Next:**
 
 1. Seven in-tree consumers stand proved at tier 0 -- L341, L393, L413,
    L535, L540, L565, L566 cite this row -- and each still carries its
-   own verification burden; this row's tier 1 clears their dependency
-   audits of it, nothing more. The remaining citing rows either hold
-   tier 1 on their own fresh-context verifications (L533, L534, L547,
-   the corset chain), with their dependency audits of this row cleared,
-   or are refuted (L416, L417) with no burden left to carry.
+   own verification burden; a dependency audit of this row in any of
+   them now reads it at tier 0 (at 6c1c2eefb it read tier 1). The
+   remaining citing rows either read tier 0 as well on described
+   fresh-context passes whose reports are not retained (L533, L534,
+   L547, the corset chain; at 6c1c2eefb they read tier 1), or are
+   refuted (L416, L417) with no burden left to carry.
 2. Attack the spray residual where it lives: the
    [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
    door on L325, consuming clause (c)'s reduction -- without assuming a

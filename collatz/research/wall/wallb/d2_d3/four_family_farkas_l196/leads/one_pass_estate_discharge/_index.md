@@ -30,8 +30,9 @@ claim and
 [[theory/wall/wallb/d2_d3/L200_beyond_horizon/_index|L200, the beyond-horizon
 vacuity verdict]] both stand at tier 0 (author-recorded), and every
 schedule-kill lift above
-[[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559, the tier-1
-chain-ledger repair]] consumes the pair —
+[[theory/wall/wallb/d2_d3/L559_chain_ledger_repair/_index|L559, the
+chain-ledger repair]] (tier 0, author-recorded; at 6c1c2eefb it read tier 1)
+consumes the pair —
 [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/_index|L198's coupled sweep]],
 [[theory/wall/wallb/d2_d3/L247_shallow_chain_kill/_index|L247's shallow-chain
 kill]], and

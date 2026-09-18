@@ -76,12 +76,12 @@ quoted from L566, which records the trilemma at author-recorded standing.  The
 constructive entropy witness and the pin-ceiling lemma are not present here, so
 no proof of clauses (a) and (b) is filed in this repository.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the face/map
-vocabulary; L343, at tier 1, is cited only as the object of the non-transfer
-fence.  No warrant is inferred from the fact that L566 already quotes the
-trilemma.  The statement text was reworded to remove predecessor
-identifiers and stale standing glosses; its mathematical content is unchanged;
-there is no verification record to update because the claim has had no
-independent verification.
+vocabulary; L343, at tier 0 in the live ledger (at 6c1c2eefb it read tier 1),
+is cited only as the object of the non-transfer fence.  No warrant is inferred
+from the fact that L566 already quotes the trilemma.  The statement text was
+reworded to remove predecessor identifiers and stale standing glosses; its
+mathematical content is unchanged; there is no verification record to update
+because the claim has had no independent verification.
 
 **How to verify.** Compare the three clauses and fence against L566's SAT
 parenthesis.  Run `python3 evidence/main.py --quick` for exact certificates

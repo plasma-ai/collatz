@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T10:00:00Z
-updated: 2026-09-18T00:16:18Z
+updated: 2026-09-18T01:08:28Z
 ---
 
 # research/spine_potential/no_divergent_orbit_l529/routes
@@ -38,7 +38,7 @@ reading and the lanes' scope debts remaining.
 
 [[research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladder/_index|entry_ceiling_ladder/]]: Route candidate: kill the sub-linear score band from the bottom up
 by an occupancy-ceiling ladder. Through the occupancy dictionary
-(L327 tier 0; L343 and L547 tier 1) rung A kills every profile
+(L327, L343 and L547 tier 0) rung A kills every profile
 beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
 X") is equivalent modulo the score dichotomy to "the band is
 seedless" — a strengthened Garcia-Tal with no published partial.

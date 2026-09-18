@@ -84,7 +84,10 @@ The chain consumes only proved ledger rows plus the dossier instantiation:
 It does **not** consume the anchor factorization `x_{r_j}+1 = (n+1)2^{ρ_j}P_j`
 or the finite even-step bank. Those are the items L647 files inside its
 HYPOTHESES BANK as *tier-0 compositions*, and the earlier strip composition
-rested on them. Replacing them with MASTER lifts the joint off tier-0 ground.
+rested on them. Replacing them with MASTER moves the joint from those bank
+compositions, which have no ledger row of their own, onto proved ledger rows
+(L10(a′), L115(i)), which read tier 0 in the live ledger; they read tier 1
+until 5155ab64 lowered them.
 
 ## The derivation
 

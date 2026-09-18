@@ -65,8 +65,8 @@ checked against the print; the log B claim rests on the published
 abstract.) Read on this ladder: uniform over adversarially cut families of
 anchored windows, it forces least representatives of the stage-end
 cylinder family — the f = 1 stratum of L557's factored normal form
-(L557 tier 1 per the ledger) verbatim — up to exp(cn/log S). Through the
-step identity carried by
+(L557 tier 0 per the ledger; at a9fa24a6a it read tier 1) verbatim — up to
+exp(cn/log S). Through the step identity carried by
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]],
 composition up the ladder pays one fresh two-term S-unit per rung
 (two-log prices per rung, never n-log per reset). The 2-power-conductor

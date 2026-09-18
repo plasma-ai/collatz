@@ -39,9 +39,10 @@ here.
 
 **The fence, carried on the entry's face.** These floors pay the kernel
 program — never the S-unit gate: among positive powers of 3 the only
-S-unit conductor is 3 (L557(c), tier 1 read live at writing), so nothing
-here transports onto the S-unit conductor family.
+S-unit conductor is 3 (L557(c), tier 0 read live; at a9fa24a6a it read
+tier 1), so nothing here transports onto the S-unit conductor family.
 
 **Lens.** In floor (b) the linear form's "−1" IS the carry identity's +1
-(the L561(e) duality, tier 1) — the sign enters through the carry term of
-the two-log form. Adoption and ranking are the owning program's.
+(the L561(e) duality, tier 0; at a9fa24a6a it read tier 1) — the sign
+enters through the carry term of the two-log form. Adoption and ranking
+are the owning program's.

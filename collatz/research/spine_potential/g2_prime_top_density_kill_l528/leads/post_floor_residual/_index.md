@@ -32,8 +32,11 @@ Alignment/separation only; proves nothing about divergent orbits.
 ***
 
 **Lead, tier 0 (author-recorded page).** The equivalence below is
-elementary logic over rows read live at tier 2 and tier 1; the statement itself is an OPEN
-obligation, not a result. This page is the DIV-face residual of record
+elementary logic over two rows read live — L683 at tier 2 and L325,
+which reads tier 0 in the live ledger (lowered for want of a retained
+record of its own; at 6c1c2eefb it read tier 1); the statement itself
+is an OPEN obligation, not a result. This page is the DIV-face
+residual of record
 for the map
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/div_face_direct_kill/_index|div_face_direct_kill]]
 (entry 4, post-FLOOR reading).
@@ -53,15 +56,17 @@ x_k = T^k(n), d_k = v_2(x_k + 1); pd_n(k) is
 > **PF-H2-minus.** There are no n >= 1 and V >= 0 with
 > Div(n) and H2_V(n) and NT(n) and (F).
 
-**PF-H2-minus is equivalent to L528 on tier >= 1 ground alone.** (⇐) L528
+**PF-H2-minus is equivalent to L528 on L683 and L325(e) alone.** (⇐) L528
 says no n, V has Div(n) and H2_V(n), a superset of this configuration,
 so it implies PF-H2-minus. (⇒) Conversely
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2, read live) gives
 Div ⟹ (F), and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-(tier 1), whose hypothesis is exactly L683's statement, gives Div ⟹ NT;
-so any counterexample to L528 already satisfies the two extra conjuncts.
-No tier-0 row is used in either direction.
+(tier 0 read live; lowered for want of a retained record of its own; at
+6c1c2eefb it read tier 1), whose hypothesis is exactly L683's statement,
+gives Div ⟹ NT; so any counterexample to L528 already satisfies the two
+extra conjuncts. The (⇐) direction consumes no row; the (⇒) direction
+rests on L683 and L325(e) at their live tiers.
 
 ## The (PACKAGE) filing rule
 
@@ -72,9 +77,10 @@ ledger formulas of
 configuration weakens the negation, so the with-(PACKAGE) form implies
 L528 only through that tier-0 composition. (PACKAGE) is a hypothesis a
 prover MAY assume while attacking PF-H2-minus (it is a consequence of
-divergence at tier 0), but the residual's own statement stays at tier-1
-warrant, and a proof consuming (PACKAGE) yields L528 only modulo that
-row and must say so. The conjunct also gains nothing against the word
+divergence at tier 0), but the residual's own equivalence to L528 rests
+on the two filed rows L683 and L325(e) alone, and a proof consuming
+(PACKAGE) yields L528 only modulo that composition on top of the two
+rows, and must say so. The conjunct also gains nothing against the word
 enemies: the
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_counting_fence/_index|post_floor_counting_fence]]
 witnesses satisfy (PACKAGE) as well.
@@ -156,8 +162,8 @@ the depth factor lies in [2^{−V}, 2^V]; (x+1)/x ∈ [1,2]; L325's ledger
 gives x_{k_1}/x_{k_0} = AP exactly, P ≥ 1). On a divergent orbit
 P ≤ P_∞ < ∞
 ([[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] tier 2 through
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c)
-tier 1), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](c),
+tier 0 read live), so AT ONE FIXED bounded-depth anchor k_0, with k_1 ranging,
 bounded mantissa ratios against k_0 and the clock agree up to the
 fixed factor 2^{V+1}P_∞: "infinitely many bounded-depth times with
 bounded mantissa ratio against a fixed anchor" and "infinitely many

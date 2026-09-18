@@ -5,7 +5,7 @@ desc: |
   coset-minimum geometry of the center gate to the E-steady anchors
   dies at the one-coset collapse — the <2>-coset space mod 3^D is a
   SINGLE coset with minimum 1, because 2 is a primitive root mod 3^k
-  for every k. Consistent with L557(c) (tier 1). Reopens only on a
+  for every k. Consistent with L557(c) (tier 0). Reopens only on a
   genuinely different conductor family (a modulus at which <2> has
   index > 1 and the anchor stream actually cuts cosets).
 tags: []
@@ -36,9 +36,9 @@ information — there is nothing to force large. The exhibit is the E3
 leg of
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/fifth_wall_kick_forcing/evidence/_index|fifth_wall_kick_forcing/evidence]]'s
 `verify_core.py` (exit 0 when recorded). Consistent with L557(c)
-(tier 1): the center gate's coset structure lives at composite
-conductors where `⟨2⟩` has genuine index, never at prime-power 3
-conductors.
+(tier 0 in the live ledger): the center gate's coset structure lives
+at composite conductors where `⟨2⟩` has genuine index, never at
+prime-power 3 conductors.
 
 **Reopen condition.** A genuinely different conductor family: a
 modulus family at which `⟨2⟩` has index > 1 AND the E-steady anchor

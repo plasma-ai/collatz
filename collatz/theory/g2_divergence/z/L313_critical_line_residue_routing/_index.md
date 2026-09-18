@@ -238,11 +238,11 @@ of this page. The review's harness is retained verbatim as
 evidence, a reviewer leg without a report or grade, so it confers no tier. A
 graded report alone could not put a tier-1 acceptance in force while a
 load-bearing wall supplier stands at tier 0: of the statement's plain-text
-pins, L261 stands at tier 2, while L260 (realizer rigidity, the aperiodicity
-step), L265 (the anchored kill and collar), L304 (the anchor) and L295 (the
-M = 2 corridor cell) stand at tier 0, and a grader decides under the
-dependency check which of these are load-bearing citations and which
-definitional material.
+pins, L261 (which read tier 2 until a9fa24a6a lowered it), L260 (realizer
+rigidity, the aperiodicity step), L265 (the anchored kill and collar), L304
+(the anchor) and L295 (the M = 2 corridor cell) all stand at tier 0 in the
+live ledger, and a grader decides under the dependency check which of these
+are load-bearing citations and which definitional material.
 
 ## Roadmap
 
@@ -263,11 +263,12 @@ definitional material.
   verification contract, with its report (subject revision, paths, verdict)
   and a distinct grader's grade retained under `evidence/verify/`; the
   retained reviewer harness there is a leg, not a report, and the acceptance
-  is in force only once the tier-0 wall suppliers the statement pins -- L260
-  (realizer rigidity, the aperiodicity step), L265 (the anchored kill and
-  collar), L304 (the anchor) and L295 (the M = 2 corridor cell) -- stand at
-  tier 1 or above wherever a grader reads them as load-bearing citations
-  rather than definitional material.
+  is in force only once the tier-0 wall suppliers the statement pins -- L261
+  (the face naming and the quasi-cycle scope line), L260 (realizer rigidity,
+  the aperiodicity step), L265 (the anchored kill and collar), L304 (the
+  anchor) and L295 (the M = 2 corridor cell) -- stand at tier 1 or above
+  wherever a grader reads them as load-bearing citations rather than
+  definitional material.
 
 **Next:**
 

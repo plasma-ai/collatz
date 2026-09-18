@@ -199,9 +199,11 @@ repository's history; the frozen pages are preserved as plain files under
 \(H_{\rm Fa}\Rightarrow\) "no s1 \(c=1\) member"; it does not prove
 \(H_{\rm Fa}\). Clause (e) is filed under both readings for L196, L200,
 and L558; their current tier-0 readings fail and therefore warrant no tier
-promotion. L559 is clean at tier 1. The old L301/L246 invalidation has been
-replaced by live L558/L559 edges, so the commissioning grade removes the
-obsolete `standing: stale` marker while retaining tier 0.
+promotion. L559 read tier 1 at that grade and reads tier 0 on its live card
+(lowered for want of a retained record of its own; at a9fa24a6a it read tier
+1). The old L301/L246 invalidation has been replaced by live L558/L559 edges,
+so the commissioning grade removes the obsolete `standing: stale` marker while
+retaining tier 0.
 
 **Verification-surface pricing.** A necessary-only numeric pre-gate armed
 for this door never received its input constants and never ran; because it

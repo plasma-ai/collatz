@@ -112,7 +112,7 @@ only; exit 0 = green.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); recorded by its author
 (tier 0), with a graded independent review on file whose tier-1 acceptance
-is not in force while three of its premises read tier 0. The record is
+is not in force while four of its premises read tier 0. The record is
 retained under
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/evidence/verify/refutation_review_bfff36c3/_index|evidence/verify/refutation_review_bfff36c3/]]:
 at subject revision bfff36c3 the reviewer (fresh-context session, Claude

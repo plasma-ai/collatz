@@ -202,8 +202,9 @@ with an exact occupancy-counter evidence leg (count R_j along sampled
 orbits and the filed realizer, checking each cited leg's ingredient in the
 composed inequality); it is the population theorem any repulsion statement
 at the L568 terrain must be shaped against. (2) The named verification task:
-a tier-1 pass on L393's (b)-(c) legs — the chain's only tier-0
-load-bearing link and its sign-site. (3) The pre-registered null-model probe is
+a tier-1 pass on L393's (b)-(c) legs — the chain's sign-site (its
+load-bearing links L393(b), L330(a), L343(c) and L547(c) all read tier 0
+in the live ledger). (3) The pre-registered null-model probe is
 EXECUTED, kill-first data delivered: the local model is capacity-shaped,
 not shave-shaped (the local-null obstruction above, with its evidence
 leg); local repulsion is unavailable. (4) Pose the bar at the L568

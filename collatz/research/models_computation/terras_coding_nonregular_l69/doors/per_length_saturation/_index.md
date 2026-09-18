@@ -24,15 +24,25 @@ updated: 2026-09-05T00:54:50Z
 live prefixes with all lengths taken together; the C2 construction
 uses base prefixes of unboundedly many lengths (m ranges over an
 arithmetic progression), so it says nothing about any single length.
-The machine data shows the caps 2, 8, 16, 64, 256, 1024 (j = 1..6)
-are attained by the states of length exactly 22 already, and the
-per-length counts are monotone in the observed range. An
-independent fresh-context verification re-verified attainment for
-j <= 6 by its own lookahead-graded BFS — the same counts at
-first-attainment lengths 2, 6, 8, 9, 13, 22 — and confirmed
-SINGLE-length saturation at those same lengths, so the observation
-this door records is machine-true from two independent codepaths;
-the length-uniform proof remains the open part.
+The retained machine data shows the caps 2, 8, 16, 64, 256, 1024
+(j = 1..6) attained cumulatively over lengths — first at
+l = 2, 6, 8, 9, 13, 22, pinned by
+[[theory/models_computation/L69_terras_coding_nonregular/_index|L69]]'s
+author evidence — by two retained codepaths, that evidence and the
+verifier harness kept under L69's
+[[theory/models_computation/L69_terras_coding_nonregular/evidence/verify/_index|evidence/verify/]]
+(`l69_core.py`, legs RS and RS-graded), both of which count the
+states of all prefixes of length <= l together. That the states of
+length exactly 22 already attain every cap, and that the per-length
+counts are monotone in the observed range, is a recorded observation
+that neither retained codepath re-checks. L69's card describes the
+fresh-context verification pass as having re-verified attainment for
+j <= 6 by its own lookahead-graded BFS and as having confirmed
+SINGLE-length saturation at those same lengths; of that pass, the
+lookahead-graded attainment check is what the RS-graded leg retains
+(cumulative counts), the single-length confirmation is described, not
+retained, and no report, grade or subject revision of the pass exists
+in the tree. The length-uniform proof remains the open part.
 
 **What a proof would add.** A length-uniform C2 (every target pair
 realized at every length l >= L(j), with explicit L(j)) would turn

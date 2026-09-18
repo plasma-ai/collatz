@@ -168,7 +168,8 @@ reworded to remove predecessor identifiers and stale standing glosses; its
 mathematical content is unchanged; there is no verification record to update
 because the claim has had no independent verification.
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] supplies the
-orbit/map vocabulary at tier 1.
+orbit/map vocabulary at tier 0 in the live ledger (it read tier 1 until
+a9fa24a6a lowered it).
 
 **How to verify.** Run `python3 evidence/main.py --quick` (the default run and
 `--quick` execute the same checks).  It checks the ledger for every odd

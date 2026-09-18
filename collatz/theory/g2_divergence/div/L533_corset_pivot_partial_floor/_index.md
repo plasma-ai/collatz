@@ -57,7 +57,7 @@ statement: |
   assertion is made. [map: T; odd points in Syracuse form; blocks,
   runs, dwell, and hover threshold as defined above]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
   - L329
@@ -132,9 +132,11 @@ series.  The result is pointwise in \(a\): the \(L_0=2\) plateau alone makes
 \(C(a)=\Theta(1/a)\) as \(a\downarrow0\).  In particular, no limit in \(a\)
 may be interchanged with the block sum.
 
-**Standing and provenance.** Tier 1, warranted inside this tree: the whole
-statement survived the independent fresh-context adversarial pass recorded
-below.  The
+**Standing and provenance.** Author-recorded (tier 0): this card describes
+an independent fresh-context adversarial pass that the whole statement
+survived (the description below); the reviewer's report and a grade shown
+distinct from the author are not retained, so the description confers no
+tier.  The
 proposition was extracted from a source-registry row whose independent audit
 is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  This filing does not spend that external warrant:
@@ -142,36 +144,50 @@ tree.  This filing does not spend that external warrant:
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
 L325, L329, L330, and L335 read tier 0 in the live ledger (lowered for want
 of a retained record of their own; at 6c1c2eefb they read tier 1) and are
-consumed at the standing on their own cards; the directly consumed re-proof
-of the universal law in L343 stands at tier 1; with the whole row
-independently verified, this claim stands at tier 1 on its own record.
+consumed at the standing on their own cards; so does the directly consumed
+re-proof of the universal law in L343 (lowered with this row for want of a
+retained report and distinct grade; at 6c1c2eefb it read tier 1).
 
-**Tier 1.**  The commissioning manager graded the contract-complete report of
-the isolated fresh-context verifier (label `verify_l533`) against the whole
-displayed row frozen at pin `ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
+**Standing addendum (verification pass).**  The commissioning manager graded
+the contract-complete report of the isolated fresh-context verifier (label
+`verify_l533`) against the whole displayed row frozen at pin
+`ad19553d879e3e6fa09c922a75dd2da959ef9a69`.
 The verifier was charged to refute clauses (a)--(c), every constant, the hover
 discharge, and every fixed-slope and uniformity fence.  Its strongest attack
 exhaustively tested every admissible band floor through block \(j=17\),
 recomputed the three \(C(a)\) caps by a disjoint exact-tail method, and
 attacked the \(a=3/4\) emptiness boundary; it found no counterexample and no
 proof gap.  The report verdict is **refutation-failed**, and the commissioner
-grades the report **pass**.  The adopted independent harness is preserved at
-[[theory/g2_divergence/div/L533_corset_pivot_partial_floor/evidence/verify/_index|evidence/verify]].
-Clause (c)'s hover discharge and equivalence sentence consume L343(a) and
-L343(c), and L343(b)'s exact constant was independently re-derived by the
-adopted leg; every consumed premise stood at tier 1 at filing, L343 by the
-same filing's preceding grade.  L343 is graded and promoted ahead of this row
-in the same filing, and that order is part of this record.  The whole row
-therefore holds at tier 1.
+grades the report **pass**.  Clause (c)'s hover discharge and equivalence
+sentence consume L343(a) and L343(c), and L343(b)'s exact constant was
+independently re-derived by the adopted leg; every consumed premise stood at
+tier 1 at filing, L343 by the same filing's preceding grade, and L343 was
+graded and promoted ahead of this row in the same filing, an order the
+disposition records.  What is retained of that pass is the disposition note
+and the adopted independent harness at
+[[theory/g2_divergence/div/L533_corset_pivot_partial_floor/evidence/verify/_index|evidence/verify]],
+with the four reviewed pages preserved as a frozen-subject snapshot under
+`evidence/assets/frozen_subject_ad19553d/`.  The reviewer's report itself is
+not retained, and the grader is named only by the commissioning role while
+the reviewed card reads "Recorded by the filing author", so no grade distinct
+from the author is shown; the description therefore confers no tier, and the
+row is author-recorded at tier 0.  L343 now reads tier 0 in the live ledger
+(at 6c1c2eefb it read tier 1) and is consumed at the standing on its own
+card.
 
 ## Roadmap
 
 - [x] Standalone statement, proof, sign-site, three channel fences, and fresh
   finite evidence are present.
-- [x] Independent fresh-context adversarial verification is complete: the
-  whole row survived the review recorded above.
-- [x] The consumed premises L343(a) and L343(c) stand at tier 1, so the
-  whole row is promoted; tier 1 is the standing this tree warrants.
+- [x] An independent fresh-context adversarial verification ran on the
+  whole row, which survived it; the paragraph above describes it, and
+  `evidence/verify/` holds its disposition note and adopted harness.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's
+  grade retained under `evidence/verify/`; the described pass left neither
+  its report nor a grade shown distinct from the author, and the consumed
+  premises L343(a) and L343(c) read tier 0 in the live ledger.
 
 **Next:**
 

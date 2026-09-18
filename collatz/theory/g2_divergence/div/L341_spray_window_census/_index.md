@@ -141,14 +141,16 @@ the statement rather than appended, per this corpus's
 timeless-prose law. The divergence-forcing reading of (viii) rests on
 [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/_index|L533]] and
 [[theory/g2_divergence/div/L534_corset_pivot_enemy_form/_index|L534]], claims of
-this corpus at tier 1; its finite-hover-mass antecedent is unconditionally
-satisfied on distinct-values orbits by
-[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b). The
-statement's gloss "at their tier-0 standing" on L533 and L534 records the
-standing at 9f9c5f8c; both read tier 1 since fb87dd6b and are consumed at
-the standing on their own cards. What the tree cannot warrant has narrowed
-to this claim's own analytic clauses (v)-(vii), which remain at their
-recorded standing.
+this corpus author-recorded at tier 0; its finite-hover-mass antecedent is
+unconditionally satisfied on distinct-values orbits by
+[[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]](a)-(b), also
+author-recorded at tier 0. The statement's gloss "at their tier-0 standing"
+on L533 and L534 records the standing at 9f9c5f8c; both read tier 1 from
+fb87dd6b through 6c1c2eefb, read tier 0 again in the live ledger (lowered,
+with L343, for want of a retained report and distinct grade), and are
+consumed at the standing on their own cards. What the tree cannot warrant
+has narrowed to this claim's own analytic clauses (v)-(vii), which remain
+at their recorded standing.
 
 **How to verify.** `evidence/main.py` runs the exhaustive
 orbit-free census at j = 10 and 12 (`--full` adds j = 14): for
@@ -218,9 +220,11 @@ splitting them off, are what a promotion of this row needs.
   source standing rather than re-derived in-tree.  Both are
   prerequisites for a promotion.
 - [x] The corset-pivot inputs of (viii) stand in-tree as L533/L534,
-  both at tier 1, and the finite-hover-mass antecedent is discharged
-  by L343(a)-(b), also tier 1; what remains open above is this
-  page's own argument, not location or dependency standing.
+  and the finite-hover-mass antecedent is discharged by L343(a)-(b);
+  all three read tier 0 in the live ledger (author-recorded; at
+  6c1c2eefb they read tier 1), so the reading of (viii) carries
+  their tier-0 standing, and what remains open above is this page's
+  own argument, not location.
 
 **Next:**
 1. Charge the fresh whole-row pass the grading record requires: the census

@@ -44,7 +44,7 @@ statement: |
   an onset index, or the location of any exceptional solution.
   [map: none consumed -- pure Diophantine import row]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-30T07:20:00Z
 updated: 2026-09-17T00:52:45Z
@@ -204,12 +204,12 @@ is consumed outside its authoring chain.
 
 ## Current standing
 
-Proved as repaired, tier 0 — the card above is the repaired card; the
-refuted verdict attaches to the pre-repair card only.  The batch
-dependency-ordered verification pass of record (freeze pin 837cce4d)
-adjudicated the pinned card refuted-as-stated, graded and accepted in
-the commissioning chain, not by the author, on exactly one defect,
-quoted: "On PDF page 2,
+Proved as repaired, author-recorded (tier 0) — the card above is the
+repaired card; the refuted verdict attaches to the pre-repair card only.
+The batch dependency-ordered verification pass of record (freeze pin
+837cce4d) adjudicated the pinned card refuted-as-stated, graded and
+accepted in the commissioning chain, not by the author, on exactly one
+defect, quoted: "On PDF page 2,
 equation (1.3) literally quantifies nonempty I ⊆ {1,…,r}, whereas ESS
 and L611 require I ⊆ {1,…,n}.  This is an evident source typo, not a
 counterexample to ESS, but silently repairing it makes the card's
@@ -222,17 +222,23 @@ Evertse--Győry precursor, the displayed B_W specialization, or the row's
 count-only scope; those survived the stated attacks."  The pass's keeper
 harness is adopted under `evidence/verify/` (structurally disjoint:
 prime-factor synthesis and a balanced product tree, fraction-free rank
-elimination, closed-form anchor generation; three named failing inputs).
-The named gate is now PASSED: the batch post-repair re-verification
-(an isolated blind pass at its recorded pin)
-adjudicated this repaired row REFUTATION-FAILED whole — the carrier-seam
-disclosure matches the authenticated sources, the ESS and
+elimination, closed-form anchor generation; three named failing inputs);
+it is the only verification record retained on this card, and a
+refuted-as-stated record of the pre-repair card warrants no tier for the
+repaired row.  This card describes a batch post-repair re-verification
+of the repaired row at subject revision 73184abac (an isolated blind
+pass) that adjudicated the row REFUTATION-FAILED whole — the
+carrier-seam disclosure matches the authenticated sources, the ESS and
 Evertse–Győry transcriptions and specialization survived, all
 reproducibility notes reran as stated, and no load-bearing dependency
-was found. The row is asserted tier 1 on that re-verification —
-never by the author.  Statement-fidelity pass run: every quantifier,
-hypothesis, and constant in the repaired statement traced to its
-source-transcription or evidence line; no orphan claims.
+was found.  No report, grade or acceptance record of that
+re-verification is retained under `evidence/verify/`, so it confers
+no tier: the row read tier 1 through a9fa24a6a on the strength of that
+re-verification and is author-recorded at tier 0 for want of a retained
+record.  The author's own statement-fidelity pass, recorded with the
+repair, traced every quantifier, hypothesis, and constant in the
+repaired statement to its source-transcription or evidence line, with no
+orphan claims.  The statement field is unchanged since 73184abac.
 
 The source bytes and finite specializations are checked; the published
 theorem is consumed as published and has not been independently proved
@@ -246,9 +252,12 @@ in this corpus.
   the carrier's eq (1.3) index-set seam disclosed in place of the false
   "no discrepancy remains" note; the pass's keeper harness adopted
   under evidence/verify/.
-- [ ] The batch post-repair re-verification of the repaired row (the
-  pre-repair card's pass returned refuted-as-stated on the
-  source-fidelity note alone).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review of the repaired row
+  naming its subject revision, paths and verdict, graded by a separate
+  grader (`depends_on` is empty, so no premise tier gates the filing).
+  The post-repair re-verification described in Standing has none here;
+  the retained harness is the pre-repair pass's leg, not a report.
 - [ ] Place the Evertse–Győry and Evertse 2004 frozen bytes on the
   library shelf if the parent elects to carry them.
 
