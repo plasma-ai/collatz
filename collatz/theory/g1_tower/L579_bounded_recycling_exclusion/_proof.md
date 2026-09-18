@@ -52,9 +52,14 @@ verbatim to the twin lane.
 `2^{d'+g}·m' = 3^d·m + 2^g − 1 >= 3^d + 1`, so
 `d' + g + log2 m' > d·L3`, i.e. `d' > L3·d − g − log2 m'`. If `2^g <= 3^d`
 then `2^{d'+g}·m' < 3^d·m + 3^d = 3^d(m+1)`, so
-`d' < L3·d + log2(m+1) − g <= L3·d + log2(m+1) − 1`. On a hop with `g <= G`
-and `m, m' <= M`, with `C = G + log2 M`: `d' > L3·d − C`, and `d > C/(L3−1)`
-gives `(L3−1)·d > C`, hence `d' > d`.
+`d' < L3·d + log2(m+1) − g <= L3·d + log2(m+1) − 1`. If instead `2^g > 3^d`
+then `2^{d'+g}·m' = 3^d·m + 2^g − 1 < 2^g·(m+1)`, so `2^{d'}·m' < m+1` and
+`d' < log2(m+1) < L3·d + log2(m+1) − 1` (as `L3·d >= L3 > 1`); so the
+statement's upper bound `d' < L3·d + log2(M+1) − 1` holds on every hop with
+`m <= M`, while (iii)–(vi) invoke the upper leg only at hops with
+`2^g <= 3^d`, where the sharper `− g` form is available. On a hop with
+`g <= G` and `m, m' <= M`, with `C = G + log2 M`: `d' > L3·d − C`, and
+`d > C/(L3−1)` gives `(L3−1)·d > C`, hence `d' > d`.
 
 **(iii) The windowed exclusion.** Let the `P + 1` consecutive hops
 `n = N, …, N+P` all have `g_n <= G` and `m_n, m_{n+1} <= M`, with
@@ -93,8 +98,15 @@ is exponential in `d_N`, the right side linear, so the display fails for all
 certificate `L3 < 8/5` — and no such window exists with `d_N > d*(G, M)`. ∎
 
 **(iv) Tail exclusion.** On a divergent orbit the values tend to infinity
-([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)); on a tail with
-`m_n <= M`, `x_{r_n} + 1 = 2^{d_n}·m_n <= 2^{d_n}·M` forces `d_n → ∞`.
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]](i)). L29 is stated
+on the charter map `C` and consumed here on `T`: the `T`-orbit's values are a
+subsequence of the `C`-orbit's values from the same start (each shortcut odd
+step `x → (3x+1)/2` is the `C`-step `x → 3x + 1` followed by one halving), so
+an unbounded `T`-orbit has an unbounded `C`-orbit, L29(i) makes that
+`C`-orbit's values tend to infinity and be pairwise distinct, and both
+properties pass to the subsequence — this is the transport (iv) and (vi) both
+use. On a tail with `m_n <= M`, `x_{r_n} + 1 = 2^{d_n}·m_n <= 2^{d_n}·M`
+forces `d_n → ∞`.
 Choose `N` on the tail with `d_N > max(D_0, G, d*)`; the next `P + 1` tail
 hops form a window contradicting (iii). ∎
 
@@ -103,7 +115,7 @@ both `g_n` and `m_n` were bounded on an infinite tail, (iv) fires — so
 `limsup max(g_n, m_n) = ∞`. Quantitatively: a gap-`<= G` stretch of length
 `> ceil(B/2)^2·G` with mantissas `<= B` forces its first depth
 `<= max(D_0(G,B), G, d*(G,B))`, and `d*(G,B)` grows as `α·P + o(P)` with
-`P = ceil(B/2)^2·G` and `α = log_3(log_2 3) ≈ 0.4195` at fixed `B` (the
+`P = ceil(B/2)^2·G` and `α = log_3(log_2 3) ≈ 0.4192` at fixed `B` (the
 threshold where the exponential passes the linear side; certified brackets
 from `3/2 < L3 < 8/5`). The threshold itself is `max(D_0, G, d*)`, and no
 inventory-free asymptotic holds for it (at `B = 1` the `D_0` term dominates

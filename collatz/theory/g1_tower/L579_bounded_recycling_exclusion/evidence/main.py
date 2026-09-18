@@ -7,13 +7,16 @@ Sections:
   S3  the recurrence-sparsity lemma (i), direct grid enumeration + bound
   S4  in-vivo same-type hop recurrences obey the separation bound
   S5  the depth pinch (ii) under the hop identity (integer certificates)
-  S6  bounded-(g, m) stretch scan: lengths, start depths, d*(G, M) report
+  S6  bounded-(g, m) stretch scan (illustrative on this battery) and the
+      certified d*(G, M) uppers pinned to the statement's displayed values
   S7  companion instruments on the saturation skeletons (2^N-1, 2^N-3,
       2^N-5) and the battery: the L578 certificates and even-step budget,
       the cofactor law, the pd cap; mutation controls
   S8  the bank telescope (vi) in exact integers
 The claim's own legs are S1-S6 and S8; S7 re-checks neighboring rows'
-finite content on the same machinery. No floats in any PASS/FAIL decision.
+finite content on the same machinery. The four mutation controls the card
+names (S1 carry, S2 LTE, S3 sparsity, S7 N3) are exit-determining: a control
+that does not fire fails the run. No floats in any PASS/FAIL decision.
 Exit 0 iff all checks pass. Expected runtime: seconds.
 """
 import json
@@ -127,9 +130,10 @@ check("S1_anchor_frame_from_definitions", anchor_frame_ok)
 check("S1_theorem_U_every_hop", theoremU_ok)
 results["counts"]["orbits"] = len(orbits)
 results["counts"]["hops"] = n_hops
-# mutation: reversed carry must break somewhere
+# mutation control: the reversed carry must FAIL on some hop (exit-determining)
 mut = any(mp * 2 ** (dp + g) != 3 ** d * m - (2 ** g - 1)
           for (_, _, d, m, g, dp, mp) in hops[:2000])
+check("S1_mutation_carry_reversed_fires", mut)
 results["mutations_fire"]["theorem_U_carry_reversed"] = bool(mut)
 
 # ------------------------------------------------------------------- S2
@@ -149,8 +153,10 @@ for b in range(1, 8):
     if t != 2 * 3 ** (b - 1):
         ord_ok = False
 check("S2_ord2_mod_3b", ord_ok)
-results["mutations_fire"]["lte_without_plus_one"] = any(
-    v3(2 ** t - 1) != v3(t) for t in range(2, 100, 2))
+# mutation control: LTE without the +1 must FAIL at some even t
+mut_lte = any(v3(2 ** t - 1) != v3(t) for t in range(2, 100, 2))
+check("S2_mutation_lte_without_plus_one_fires", mut_lte)
+results["mutations_fire"]["lte_without_plus_one"] = mut_lte
 
 # ------------------------------------------------------------------- S3
 # Pillai sparsity: all solutions of 2^a mu = 3^b mu' + c in the grid.
@@ -192,6 +198,8 @@ for (mu, mup, c), found in sols.items():
                 mut_no_offset_fails = True
             pairs_checked += 1
 check("S3_pillai_separation_grid", sep_ok)
+# mutation control: the bound one power of 3 stronger must FAIL on some pair
+check("S3_mutation_separation_one_power_stronger_fires", mut_no_offset_fails)
 results["counts"]["S3_types_with_solutions"] = len(sols)
 results["counts"]["S3_types_multi_solution"] = sum(1 for f in sols.values() if len(f) >= 2)
 results["counts"]["S3_pairs_checked"] = pairs_checked
@@ -239,8 +247,12 @@ check("S5_depth_growth_lower", low_ok)
 check("S5_depth_growth_upper", up_ok)
 
 # ------------------------------------------------------------------- S6
-# Bounded-(g, m) stretch scan + effective d*(G, M) report (report only).
+# Certified d*(G, M) uppers pinned to the statement's displayed values, and
+# the bounded-(g, m) stretch scan. The scan is illustrative on this battery:
+# no stretch reaches P + 1 hops, so its viol == 0 checks cannot fail here;
+# the exclusion is proved on the claim page, not tested by them.
 L3_UP = Fraction(8, 5)          # L3 < 8/5 (3^5 = 243 < 256 = 2^8)
+D_STAR_DISPLAYED = {(1, 9): 17, (2, 9): 28, (3, 27): 261}
 
 
 def d_star(G, M):
@@ -252,7 +264,7 @@ def d_star(G, M):
         rhs = M * (L3_UP ** (P + 1) * (D + lg) + G)
         if lhs > rhs:
             return D, P
-    return None, P
+    raise RuntimeError(f"d_star({G}, {M}): no D < 10000 violates the display")
 
 
 scan = {}
@@ -282,6 +294,8 @@ for (G, M) in ((1, 9), (2, 9), (3, 27)):
                           "longest_stretch": best_len,
                           "its_start_depth": best_depth_start,
                           "violating_windows": viol}
+    check(f"S6_d_star_certified_upper_G{G}_M{M}",
+          ds == D_STAR_DISPLAYED[(G, M)])
     check(f"S6_no_violating_window_G{G}_M{M}", viol == 0)
 results["notes"]["S6_scan"] = scan
 

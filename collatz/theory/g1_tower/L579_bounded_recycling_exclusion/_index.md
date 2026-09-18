@@ -48,7 +48,7 @@ statement: |
   d_N > d*(G, M). Computed values (with the 8/5 upper certificate):
   d*(1, 9) <= 17, d*(2, 9) <= 28, d*(3, 27) <= 261. Asymptotics,
   INVENTORY-SCOPED: with P = ceil(M/2)^2·G and α = log_3(log_2 3)
-  (≈ 0.4195, certified brackets from 3/2 < L3 < 8/5),
+  (≈ 0.4192, certified brackets from 3/2 < L3 < 8/5),
   d*(G, M) = α·P + o(P) as P → ∞ at fixed M; the THRESHOLD of
   (iii)/(v) is max(D_0, G, d*), and the d* term dominates it only on
   inventories where α·ceil(M/2)^2 > 1/(L3 − 1) — e.g. M >= 5 fixed,
@@ -188,17 +188,24 @@ checks every leg in exact integers: THEOREM U re-derived on 28,343 hops from
 raw orbits over a battery of 1,524 seeds including the 2^N − 1, 2^N − 3,
 2^N − 5 saturation skeletons to N = 200; the lifting-the-exponent facts to
 t = 2000 and the order law to b = 7; the sparsity bound on every solution
-pair of every type in the grid mu, mu' <= 33, g <= 6, a <= 64, b <= 40 (139
-inhabited types, 7 recurrent, all pairs green) and on every in-vivo same-type
-recurrence (4,359 types, exactly one distinct recurrence, bound satisfied);
-the depth-pinch certificates on every hop; the stretch scan (longest
+pair of every type in the grid odd mu, mu' <= 33, g <= 6, a <= 64, b <= 40
+(139 inhabited types, 7 recurrent, all pairs green) and on every in-vivo
+same-type recurrence (4,359 types, exactly one distinct recurrence, bound
+satisfied); the depth-pinch certificates on every hop; the certified d*
+uppers pinned to the displayed 17/28/261; the stretch scan (longest
 bounded-(g, m) stretch found: 3/3/9 hops at (G, M) = (1,9)/(2,9)/(3,27), all
-at start depth 1, against pigeonhole lengths 26/51/589 and d* <= 17/28/261);
-and the bank-telescope identity in exact integers. Mutation controls fire:
-reversed THEOREM-U carry, LTE without the +1, the sparsity bound one power of
-3 stronger, and the cofactor law's carry mutated to 2^g + 1 — exit-determining,
-with the named firing witness seed 23's first hop, (m, m', g) = (3, 3, 4),
-gcd 3 not dividing 2^4 + 1 = 17.
+at start depth 1, against pigeonhole lengths 26/51/589 — illustrative: no
+battery stretch reaches the pigeonhole length, so the scan cannot fail on
+this battery and the exclusion is proved, not tested); and the
+bank-telescope identity in exact integers. Mutation controls fire, each
+exit-determining (a control that does not fire fails the run): reversed
+THEOREM-U carry, LTE without the +1, the sparsity bound one power of 3
+stronger, and the cofactor law's carry mutated to 2^g + 1, with the named
+firing witness seed 23's first hop, (m, m', g) = (3, 3, 4), gcd 3 not
+dividing 2^4 + 1 = 17. The first three controls' checks and the d* pin are a
+newer leg than the rest of the program: earlier revisions recorded those
+three flags in the results without a check, with the N3 control alone
+determining the exit, and reported d* without comparing it to the display.
 
 ## Current standing
 
