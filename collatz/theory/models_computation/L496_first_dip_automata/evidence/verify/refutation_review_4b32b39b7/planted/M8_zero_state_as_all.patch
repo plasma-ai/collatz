@@ -1,0 +1,11 @@
+--- a/util/first_dip.py
++++ b/util/first_dip.py
+@@ -170,7 +170,7 @@
+         if lo == 1 and up is None:
+             return self.WAIT
+         if lo is None and up == 0:
+-            return self.Z1 if last else self.Z0
++            return hb.A1 if last else hb.A0
+         key = (lo, up, last)
+         s = self.memo.get(key)
+         if s is not None:

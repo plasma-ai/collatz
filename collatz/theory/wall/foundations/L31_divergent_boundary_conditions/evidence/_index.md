@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:26:55Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:10:00Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions/evidence
@@ -20,6 +20,14 @@ updated: 2026-09-05T00:54:50Z
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|..]]
 
 [[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/main.py|main.py]]: ...
+
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/_index|verify/]]: Independent verification records for L31: refutation_review_4b32b39b7/
+holds the fresh-context refutation-charge whole-claim review at subject
+revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
+the whole statement) with its runnable leg and eleven mutants of the
+author evidence, and the grade (PASS; tier 1 asserted under its premise
+condition on L29 and L30, the acceptance L31's tier 1 cites; tier 2 not in
+question) -- the record the card's tier 1 cites.
 
 ***
 

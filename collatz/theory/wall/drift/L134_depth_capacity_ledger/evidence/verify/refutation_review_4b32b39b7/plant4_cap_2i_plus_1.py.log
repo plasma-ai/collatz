@@ -1,0 +1,13 @@
+  [ok] (i) span identity exact on 2203 spans of the 27-ride
+  [ok] depth cap 2^{v_2(qn-r)} <= |qn-r| <= qn + |r| on the germ x value grid
+  [ok] (ii) ledger holds at all 11223 span-x-germ instances on the 27-ride
+  [ok] (iii) both funding caps exact on 378 pre-periodic spans (odd values verified distinct)
+  [ok] (iii) negative control: a cycle-containing span has repeated odd values and violates P_S <= C(k_S)
+  [FAIL] (iii) equality case: the ride of 3 (odd values 3, 5, 1) attains P_S = C(3) = 128/81 exactly -- the packing cap is sharp on a real span, not only slack
+  [ok] (iv)(a) drift certificate 3^8 < 2^13
+  [ok] (iv)(c) off-base pair 3*(10/9) < 4 and 6^4 > 2*5^4
+  [ok] (iv)(c) exact identity 3*(10/9)/4 = 5/6
+  [ok] (iv)(d) mirror certificate 5^16 > 2^35
+  [ok] (iv)(b) base balance: trivial-cycle span factor 3^{a} P / 2^{e} == 1 exactly (a=1, e=2, P=4/3 from the orbit)
+  [ok] (iv)(d) 5x+1 mirror identity 2^{e_S} m_{t2} = 5^{a_S} P5_S m_{t1} on sampled spans of the 7-ride
+FAILURES (1 of 12 checks): (iii) equality case: the ride of 3 (odd values 3, 5, 1) attains P_S = C(3) = 128/81 exactly -- the packing cap is sharp on a real span, not only slack

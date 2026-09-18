@@ -82,7 +82,7 @@ quoted from the
 [[research/g2_divergence/div/divclose_equivalence_package_l325/doors/spray_chain_pinning/_index|spray_chain_pinning]]
 door and from L565, which record the cap at author-recorded standing; no proof
 of the cap is filed in this repository, so the claim stands as an
-author-recorded premise.  L330 and L341 both stand at tier 0;
+author-recorded premise.  L330 stands at tier 1 and L341 at tier 0;
 provisional standing therefore propagates even before the missing proof is
 considered.  The statement text was reworded to remove predecessor
 identifiers and stale standing glosses; its mathematical content is unchanged;

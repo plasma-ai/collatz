@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -169,7 +169,7 @@
+             new_ids = {}
+             size = 1 << j
+             for c in alive[j]:
+-                sig = (ids.get(c, -1), ids.get(c + size, -1))
++                sig = (ids.get(c, 0), ids.get(c + size, 0))
+                 sid = sigs.get(sig)
+                 if sid is None:
+                     sid = len(sigs)

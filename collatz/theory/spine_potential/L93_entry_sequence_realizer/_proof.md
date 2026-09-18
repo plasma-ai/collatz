@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/_proof
@@ -41,9 +41,15 @@ Z_2 (in particular to x_W, an odd 2-adic unit).
 suppose the exact-u' class (u' = the first L-1 letters, e' = e(u')) is one
 nonempty class C mod 2^{e'+1}, and on C the (L-1)-th odd iterate is the
 single affine form n_{L-1} = (a^{L-1} n + rho)/2^{e'} with 2^{e'} dividing
-exactly (the affine forms of L26). The added condition v(n_{L-1}) = u_L
-reads a n_{L-1} + b = 2^{u_L} (mod 2^{u_L+1}): one condition on n_{L-1}
-mod 2^{u_L+1}. The affine map n -> n_{L-1} sends the subclasses of C mod
+exactly (the affine window form: on the exact-u' class the odd iterates
+are n_k = (a^k n + rho_k)/2^{e_k}, e_k = u_1 + ... + u_k, with rho_0 = 0
+and rho_{k+1} = a rho_k + b 2^{e_k} depending on u' alone -- by induction
+on k, a n_k + b = (a^{k+1} n + rho_{k+1})/2^{e_k}, and v(n_k) = u_{k+1}
+divides that by exactly 2^{u_{k+1}}; this is L26's (B2), stated and proved
+there for (a, b) = (3, 1), with a, b in place of 3, 1). The added condition
+v(n_{L-1}) = u_L reads a n_{L-1} + b = 2^{u_L} (mod 2^{u_L+1}): one
+condition on n_{L-1} mod 2^{u_L+1}. The affine map n -> n_{L-1} sends the
+subclasses of C mod
 2^{e'+u_L+1} onto the odd classes mod 2^{u_L+1} bijectively: it is
 injective because two distinct preimages differ by t 2^{e'+1+s} with t
 odd and 0 <= s <= u_L - 1, so their images differ by t a^{L-1} 2^{1+s},
@@ -71,8 +77,8 @@ For the shadow form take x = x_W, whose exact v-word is V repeated. QED.
 
 **Theorem (stage-1 realizer).** Let W be an expanding periodic word with
 v-labels V = (v_1, ..., v_P), sigma = sum v_i, periodic point x_W (an odd
-2-adic unit; negative exactly when b > 0, and nothing below reads the
-sign). Let d_1 < ... < d_N be any prescribed depths. Set
+2-adic unit; for a > 0 negative exactly when b > 0, and nothing below
+reads the sign). Let d_1 < ... < d_N be any prescribed depths. Set
 m_i = ceil(d_i/sigma), c = v_1 + 1, and
 
     U = V^{m_1} c V^{m_2} c ... c V^{m_N}
@@ -94,8 +100,8 @@ orbit, with p_i = (m_1 + ... + m_{i-1}) P + (i-1) and q_i = p_i + m_i P:
   d_{i+1}.
 - (EXPLICITNESS) n_0 may be taken as the least positive member of the
   class (n_0 < 2^{e(U)+1}); the class, all block indexes p_i, q_i, and
-  all depths are computed by exact integer arithmetic; every orbit value
-  is a positive integer.
+  all depths are computed by exact integer arithmetic; when a > 0 and
+  a + b > 0, every orbit value is a positive integer.
 
 **Proof.** The orbit of n_0 realizes U exactly, by definition of the
 class. ENTRY: the itinerary from block p_i begins with V^{m_i} (the
@@ -108,12 +114,14 @@ EXIT: at block q_i the orbit's next valuation is the connector letter
 c = v_1 + 1 while x_W's stream (phase 0) has v_1; (V3) with empty shared
 prefix gives v2(x_{q_i} - x_W) = min(v_1 + 1, v_1) = v_1. Ordering:
 p_i < q_i < p_{i+1} = q_i + 1. Positivity: n_0 is odd and positive, and
-Syr preserves positivity on positive odd integers. QED.
+for a > 0, a + b > 0 Syr preserves positivity on positive odd integers
+(a n + b >= a + b > 0 for odd n >= 1). QED.
 
-**Remark (dependency shape).** The only load-bearing external ingredient
-is the affine-form fact used in (V1)'s induction step (one affine form per
-exact class, denominator exactly divided), which is L26's. (V2)-(V4) and
-the realizer are self-contained one-block algebra over (V1). The exact
-one-class statement (V1) generalizes the landing classes of L37 (their
-L = 1 joint-(v, t) case) to arbitrary pure-v words by a different, simpler
-induction.
+**Remark (dependency shape).** The affine-form fact used in (V1)'s
+induction step (one affine form per exact class, denominator exactly
+divided) is derived inline there for general odd (a, b); it is L26's (B2)
+with a, b in place of 3, 1, and L26 is the declared dependency for it.
+(V2)-(V4) and the realizer are self-contained one-block algebra over (V1).
+The exact one-class statement (V1) generalizes the landing classes of L37
+(their L = 1 joint-(v, t) case) to arbitrary pure-v words by a different,
+simpler induction.

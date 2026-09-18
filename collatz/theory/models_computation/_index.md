@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-09-18T22:31:09Z
 ---
 
 # theory/models_computation
@@ -344,14 +344,13 @@ of the parity-prefix-algebra construction, with fresh integer
 oracles. Compose wall and exact |R_j| growth data included.
 Map: shortcut T_{m,b}, base-2 LSB-first canonical encodings.
 
-[[theory/models_computation/L68_congruence_covering_partition/_index|L68_congruence_covering_partition/]]: L68 (congruence-covering partition): residues mod 2^k partition
-exactly into first-dip classes at the Beatty levels plus the
-never-dipped set ND_k, machine-certified to k <= 22/12/12 on the
-rigs (3,+1), (3,-1), (5,+1), with lattice DP to k = 40; the sign
-of b enters the partition SETS (numerics alone are b-blind) and
-layer 2: full rays for b = +1 (first-dip slack <= 1), ray
-covering failing on 1,755 finite pieces for (3,-1). Map: shortcut
-T_{m,b}, LSB-first fixed-length residue words.
+[[theory/models_computation/L68_congruence_covering_partition/_index|L68_congruence_covering_partition/]]: L68 (congruence-covering partition): residues mod 2^k partition exactly
+into first-dip classes at the Beatty levels plus the never-dipped set
+ND_k, machine-certified to k <= 22/12/12 on the rigs (3,+1), (3,-1),
+(5,+1), with lattice DP to k = 40; the sign of b enters the partition
+sets: full rays for b = +1, finite pieces for (3,-1), whose 1,755-piece
+clause was refuted-as-stated at 4b32b39b7 (48 pieces have a dipping
+member; repair owed). Map: shortcut T_{m,b}, LSB-first residue words.
 
 [[theory/models_computation/L69_terras_coding_nonregular/_index|L69_terras_coding_nonregular/]]: L69 (Terras coding not synchronized-regular): the union
 R = union_k R_k of the level-k Terras coding relations of the

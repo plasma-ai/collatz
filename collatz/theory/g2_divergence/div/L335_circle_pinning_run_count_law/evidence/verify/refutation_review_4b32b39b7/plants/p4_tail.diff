@@ -1,0 +1,11 @@
+--- evidence/main.py@4b32b39b7
++++ plants/p4_tail.py
+@@ -371,7 +371,7 @@
+ # --- 7. suppression sharpening (e) --------------------------------
+ def tail_closed(l_0):
+     if l_0 % 2 == 0:
+-        return Fraction(12, 7) / 8 ** (l_0 // 2)
++        return Fraction(11, 7) / 8 ** (l_0 // 2)
+     return Fraction(5, 7) / 8 ** ((l_0 - 1) // 2)
+ 
+ 

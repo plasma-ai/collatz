@@ -1,0 +1,13 @@
+orbit of 3: [3, 5, 8, 4, 2, 1, 2, 1, 2]
+index 0: x=3 v=2 D3=6 3v=6 pd=True
+index 5: x=1 v=1 D3=3 3v=3 pd=True
+[d1] floor x_k^24 (x_k+1)^15 >= x_s^24 2^(15 v_s): False 32768 303256405652583481344
+log2 form: log2(x_k+1) = 1.0  (8/13) R_M(x_s) = 1.7445923081360961
+window funded? Phi(x_k) >= Phi(x_s): False
+orbit of 7: [7, 11, 17, 26, 13, 20, 10, 5, 8, 4, 2, 1, 2, 1]
+pd(7)? True D3(7)= 9 3v(7)= 9
+index of 1: 11 floor from anchor 7 to 1: False
+121->91 funded: True Delta log2 = -0.41106859707589827 >= -(5/13) C_s = -2.6611012451056135
+3^3 < 2^5: True ; 3^15 < 2^24: True
+14->7: v(14)= 0 v(7)= 3 3dv= 9 2N=2; (e) exact 2^(v7+1)*1 <= 2*14: True
+2^10, N=5 odd steps: 0

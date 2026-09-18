@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T22:10:39Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence
@@ -19,14 +19,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify/]]: Second-route check for L335 from the fresh-context adversarial
-round: an independent itinerary census by arc-endpoint + midpoint
-sampling in exact rationals (no reuse of the primary's arc
-logic) at j = 2..12, the law brute-forced on blocks outside the
-primary's scan (j = 13, 14) with hover linearization, the orbit
-form on a fresh 18-digit seed, and boundary probes (gamma dwell 1
-at every even j <= 18, in-block letter dichotomy, integer step
-equality). Exit 0 = all attacks survived.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify/]]: Independent verification records for L335: main.py, the harness of an
+earlier fresh-context adversarial review, kept as a leg without a
+report (it confers no tier), and refutation_review_4b32b39b7/, the
+graded refutation-charge whole-claim review at subject revision
+4b32b39b7 (verdict refuted-as-stated, narrowly, on the closing sentence
+of clause (f); grade PASS, no tier asserted); the (f) repair the grade
+specifies is made at filing and the card stays author-recorded.
 
 ***
 

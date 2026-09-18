@@ -1,18 +1,17 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify
 desc: |
-  Second-route check for L68, preserved from the fresh-context
-  adversarial verification round: three independent routes (tree
-  expansion of alive classes, definitional first-dip oracle, pure
-  lattice DP), the verifier's own Hopcroft minimal-DFA sizes, the
-  layer-2 threshold sweep, the sign-comparison legs whose witnesses
-  the repaired statement pins, and mutation probes. The wrapper
-  re-runs all four legs and diffs each JSON output against the
-  pinned verification record exactly. Exit 0 = green.
+  Independent verification material for L68: the earlier fresh-context
+  reviewer harness, a leg without a report that confers no tier, and
+  refutation_review_4b32b39b7/, the graded refutation-charge whole-claim
+  review at subject revision 4b32b39b7 with the reviewer's legs, nine
+  mutation probes and the grader's recount. The wrapper re-runs the four
+  harness legs and diffs each JSON output against the pinned record
+  exactly; exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T22:31:09Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence/verify
@@ -33,9 +32,38 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/l68d.py|l68d.py]]: ...
 
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_4b32b39b7/_index|refutation_review_4b32b39b7/]]: Independent refutation-charge whole-claim review of L68 at subject
+revision 4b32b39b7: the reviewer's report with its runnable legs, saved
+outputs and nine mutation probes filed as diffs, and the separate
+grader's grade (PASS, no tier asserted) with its recount and rerun
+transcript, both by fresh-context sessions identified by role and model;
+the reviewed text stands unrepaired and the card keeps tier 0.
+
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/run.py|run.py]]: ...
 
 ***
+
+**Standing of this folder.** `refutation_review_4b32b39b7/` is the record of
+the graded fresh-context refutation-charge review of the whole statement,
+proof and author evidence as they stood at `4b32b39b7`: the reviewer's report
+(verdict refuted-as-stated on the (3, -1) piece-inventory clause -- 1,755
+counts the (level, class) pairs with d < 0, rho_j < 0 and U >= 1, of which
+only 48 have a member of the class in [1, U]; exact witness level 3, class
+5 mod 8, U = 4 -- with every other clause surviving and seven findings), the
+separate grader's grade (PASS; no tier asserted, a PASS on a refutation
+conferring none), the reviewer's runnable legs with their saved outputs, nine
+mutation probes filed as diffs with the runner, and the grader's recount.
+Its filing page names the subject revision and paths, quotes the verdict and
+the grade, identifies the reviewer and the grader by role and model, records
+the dependency rows as read and as live, gives the rerun line and exit code
+of each leg, states that the reviewed statement and proof stand unrepaired
+(the grade's repair sketch is on the card's Roadmap), records the preparer's
+removals as independence facts, and lists the filing edits. The card stays
+author-recorded (tier 0), cites the record, and owes the repair and a fresh
+review of the repaired statement. The other files here are the harness of an
+earlier fresh-context adversarial review of L68 of which no report and no
+grade are retained: a leg without a report, which confers no tier; its
+layer-2 leg pins the same 1,755 figure under the same U >= 1 predicate.
 
 **Provenance.** `l68.py` (three independent routes: alive-class
 tree expansion carrying exact (a, rho, T^j(rep)); a definitional
@@ -61,7 +89,9 @@ staircase P3 on exact powers; N3(k) to k = 40 and N5 to k = 12 by
 the class-free lattice DP; minimal ND_k sizes to k = 22 by the
 verifier's own Hopcroft (vs the authors' suffix hash-consing); the
 layer-2 all-class threshold sweep (b = +1 rho >= 0, first-dip lo
-bound with max exactly 1, the (3,-1) piece inventory to j = 12);
+bound with max exactly 1, the (3,-1) piece inventory to j = 12 under
+the U >= 1 predicate -- 1,755 entries, the count whose gloss the graded
+review at `4b32b39b7` refuted, 1,707 of them having no dipping member);
 the sign-comparison legs with the pinned witnesses — numeric counts
 match while G_partition_map_equal and X_map_equal_k16 are FALSE
 exactly as the repaired statement records (the set-system

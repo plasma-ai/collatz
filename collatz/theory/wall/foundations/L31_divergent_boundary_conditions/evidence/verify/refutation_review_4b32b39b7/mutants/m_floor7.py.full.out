@@ -1,0 +1,8 @@
+  [ok] certificates: rigidity room 2^60 > 6^23 digit-exact with 23/60 - 1/3 = 1/20; 6 < 8, 24 > 20, 20/3 > 6; decimal truncations of log2/log6, log2/log3, log2/log10, log2/log(20/3) certified to 5 digits by integer powers
+  [ok] cycles: trivial (1,4,2) equation n0(2^e - 3^a) = rho_p = 1 with 6 < 8; 3n-1 cycles (5: p=5 a=2, 17: p=18 a=7) close with the reversed comparisons 6^2 > 2^5, 6^7 > 2^18; 5n+1 floor: 8 < 10
+  [ok] tightness: floor chain equality at n0 = 2^m (k = m <= 60), envelope equality at n0 = 1, k = 1, ceiling attained by 2^30 - 1 with itinerary (10)^30
+  [ok] convergent tail: |3 a(k) - k| bounded on the (1, 4, 2) tail (alpha_k -> 1/3 exactly), n0 <= 500 + records
+  [ok] (v)(a) 0-run/valuation identity: the itinerary 0-run at k has length exactly v_2(n_k); n0 <= 2000 + records, 400 steps
+  [ok] (iii)(e) recoding: k(m) = m + b(m), C^k(m) = T^m, a(k(m)) = b(m), alpha = beta/(1+beta) exact, interpolation gap <= 2/k; 3007 starters x 120 T-steps
+  [ok] (i)+(iii)(a)+(iii)(b) chain+envelope exact at every C-step, rho closed form at orbit end: n0 <= 20000 full orbits + path records [27, 703, 2463, 6171, 77671, 837799] + 50 deterministic 128-bit starters x 400 steps
+ALL CHECKS PASS (7 checks)

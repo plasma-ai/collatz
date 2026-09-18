@@ -179,7 +179,7 @@ first boundary where the join statement acquires a corner-word clause.
   P6). USS-J0 is twin-FALSE at its first periodic member; the aperiodic
   bulk inherits the sign-dependence through the ladder's positivity
   (`G_J > 0` needs positive deposits).
-- **Ghost (L34, tier 0 read live):** everything here is valuations and
+- **Ghost (L34, tier 1 read live):** everything here is valuations and
   residues of actual integers built from one concrete 2-adic seed; the
   mechanisms cannot be stated on the ghost. E-U additionally consumes an
   integer defect floor with no ghost analog.

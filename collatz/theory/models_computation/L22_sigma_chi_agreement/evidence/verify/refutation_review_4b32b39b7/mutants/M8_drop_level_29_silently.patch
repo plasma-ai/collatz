@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -92,7 +92,7 @@
+                 stack.append((j + 1, res2, a2, rho2))
+             elif bit == 0:
+                 level = j + 1
+-                if level == drop_level:
++                if level == drop_level or level == 29:
+                     continue
+                 counts[level] = counts.get(level, 0) + 1
+                 d = (two_j << 1) - pow3[a2]

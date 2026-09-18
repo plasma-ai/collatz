@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-17T18:00:24Z
+updated: 2026-09-18T22:10:39Z
 ---
 
 # theory/g0_cycles
@@ -355,14 +355,14 @@ continued-fraction convergent of log2(3) whenever k^2 <= x_min.
 The hinge every Diophantine cycle attack turns on; the sign flips
 on the negative cycles. Proved; map: shortcut T.
 
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411_theorem_tp_christoffel_exclusion/]]: L411 (Theorem TP, beyond-pair Christoffel exclusion): for every
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411_theorem_tp_christoffel_exclusion/]]: L411 (TP, beyond-pair Christoffel exclusion; open): for every
 same-sign Farey-adjacent pair of lower Christoffel words u, v with
 |D(u) D(v)| >= 2 and all m, n >= 1, gcd(rho(u^m v^n),
 D(u^m v^n)) <= |D|/2 -- no rotation of u^m v^n is an integer
-cycle word, both maps 3x +- 1, floor-free; known cycles escape
-exactly through the |D| = 1 Catalan fence. Adopted row of record;
-the gcd bound re-verified in-tree on a small-slope grid; two
-source caveats travel, recorded in the body. Map: T, both signs.
+cycle word, both maps 3x +- 1. Proof absent, statement unresolved:
+refuted-as-stated at 4b32b39b7 on its escape sentence (the T_{-1}
+17-cycle has |D| = 139), not disproved; the small-slope grid is
+base-case coverage. Map: T, both signs.
 
 [[theory/g0_cycles/L46_records_are_rungs/_index|L46_records_are_rungs/]]: L46 (records are rungs): the record set of the log2(3) near-miss
 margin delta(k) is exactly the above-side convergent/semiconvergent

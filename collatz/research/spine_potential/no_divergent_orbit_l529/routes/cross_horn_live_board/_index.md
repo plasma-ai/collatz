@@ -129,7 +129,7 @@ statement shells; no tier rides any of them.
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]],
    [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]], and
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]], the reciprocal-sum
-   and run-mass frame (L325 at tier 1, L330 and L343 at tier 0; L343 read
+   and run-mass frame (L325 and L330 at tier 1, L343 at tier 0; L343 read
    tier 1 at a9fa24a6a; on distinct-values positive \(T\)-orbits), with the
    floor itself held:
    [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) proves
@@ -154,7 +154,7 @@ statement shells; no tier rides any of them.
    KS-mass composite re-scoped in place to a conditional cashing lemma
    (minimum tier 0; source provenance and every stated window/scope fence
    retained).**  L565 explicitly consumes the
-   L325/L330/L343 frame (entry 4: L325 at tier 1, L330 and L343 at tier 0)
+   L325/L330/L343 frame (entry 4: L325 and L330 at tier 1, L343 at tier 0)
    and the live tier-0 corridor rows to propose
    \[
      \sum_j (g^*(j)+1)N^{bT}_j2^{-j}<\infty,
@@ -364,8 +364,8 @@ prices.  Entry 1 does not raise that minimum, and its warrant is stated in its
 own entry rather than assumed from L315's row: the link rests on a kernel-held
 auxiliary declaration, while the tier-2 row certifies L315's own three-kill
 statement.  The prefix warrants **nothing** about L527, L528, or L529.  The later
-held islands have minima tier 0 (entry 4, set by L330 and L343; entries 5 and
-7); gaps prevent any of them from extending the prefix.
+held islands have minima tier 0 (entry 4, set by L343; entries 5 and 7); gaps
+prevent any of them from extending the prefix.
 
 The route's adjacent held seams were walked rather than inferred:
 
@@ -446,7 +446,7 @@ explicitly leave the aperiodic bulk.  [[theory/wall/strips/L321_twin_strip_finit
 no gap above is posed as another fixed-profile, continued-fraction-only, or
 sign-blind strip argument.
 
-[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (tier 0) supplies the
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (tier 1) supplies the
 ghost answer.  Ax1--Ax3 admit an abstract divergent ray, so statistics,
 two-branch drift geometry, and itinerary equidistribution alone cannot close
 this map.  The held arithmetic and every designed gap here are required to

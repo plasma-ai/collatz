@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/_proof
@@ -73,10 +73,17 @@ value-repeat dichotomy, L29 terrain, consumed inside L63(ii)), so
 (i)-(iii) hold verbatim for any non-eventually-periodic positive
 orbit.
 
-Non-exclusion at the threshold: the floor (i) itself permits the
-profile D_p = -(log n_0 + 1/2 + (1/6) log p)/log 6, whose
+Non-exclusion within a bounded offset of the threshold: the floor
+(i) itself permits the profile
+D_p = -(log n_0 + 1/2 + (1/6) log p)/log 6, whose
 D_p/log p -> -1/(6 log 6), for every n_0. Since the constant term
 scales with log n_0, any fixed offset below the threshold line is
-absorbed by a large enough n_0, so no word-intrinsic contradiction
-arises at liminf exactly -1/(6 log 6) from this bound alone; and
-nothing above the threshold is claimed realizable. QED (iv).
+absorbed by a large enough n_0: if a word w has
+D_p(w) >= -(1/(6 log 6)) log p - K for every p >= 1, then for every
+n_0 with (log n_0 + 1/2)/log 6 >= K the right side of (i) is
+-(1/(6 log 6)) log p - (log n_0 + 1/2)/log 6 <= D_p(w) at every
+p >= 1, so D_p(w) satisfies (i) and no word-intrinsic contradiction
+arises for such a word from this bound alone. The argument says
+nothing about a threshold word whose offset below the line is
+unbounded, and nothing above the threshold is claimed realizable.
+QED (iv).

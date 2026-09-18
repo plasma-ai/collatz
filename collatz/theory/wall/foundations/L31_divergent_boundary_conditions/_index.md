@@ -96,10 +96,10 @@ statement: |
   with 7 odd values: 6^7 = 279936 > 262144 = 2^18) [map: C;
   shortcut T named in the (iii)(e) recoding]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L29, L30]
 created: 2026-07-23T21:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:10:00Z
 ---
 
 # theory/wall/foundations/L31_divergent_boundary_conditions
@@ -187,31 +187,136 @@ degenerate-point criterion, used in the (v)(b) caveat) and
 the block recoding in (iii)(e), pi a homeomorphism and mu_M in (iv)).
 Machine evidence green in quick and full modes: the exact algebra,
 golden-mean ceiling, de-logarithmed floor chain, and growth envelope
-at every C-step of exhaustive and large-starter sweeps; the rho closed
-form; the convergent 1/3 tail; the C/T recoding ledger with the
-interpolation gap; the 0-run/valuation identity; cycle facts and the
-reversed 3n-1 comparisons; and the full battery of integer power
-certificates behind every constant, including the rigidity room.
-Recorded by its author (tier 0). This card describes a fresh-context
-refutation review that re-derived (i)-(vi) against the proof (the
-constant collapses exact — 3 · 2 · (4/3) = 8 and 3 · 2 · (10/9) = 20/3 —
-and the upper-edge argument of (iv) sound, with the statement matching
-the proof's strength), re-ran the evidence green with both planted
-evidence mutants caught (a corrupted 6^23 digit and a weakened ceiling),
-and pressed three attack legs without refutation — a chain fuzzer
-checking the algebra, ceiling, floor chain, and envelope at every C-step
-exhaustively to 6000 plus the path records, twenty-five 128-bit giants
-run 600 steps, and extremal shapes; a certificate-and-cousins leg
-recomputing every power certificate digit-for-digit (including 2^60 >
-6^23) with four 10^5-denominator truncations and the 3n-1 cycles through
-1, 5, 17 under the reversed comparison 3^a > 2^e with rho_p < 0; and an
-original drought-orbit mutation leg building backward orbits that reach
-a 2^m window late with every prefix statement intact — vindicating the
-(v)(a) caveat that no per-window floor exists — while zero-slack
-mutations of the constants (8 to 7, k + 3 to k + 2, k + 1 to k) all
-break on explicit witnesses. No record of that review (revision, scope,
-verdict, grade) is retained under `evidence/verify/`, so it confers no
-tier.
+at every C-step strictly before arrival at 1 of exhaustive and
+large-starter sweeps (the arrival step itself is not checked; Finding 1
+below); the rho closed form; the convergent 1/3 tail; the C/T recoding
+ledger with the interpolation gap; the 0-run/valuation identity; cycle
+facts and the reversed 3n-1 comparisons; and the full battery of integer
+power certificates behind every constant, including the rigidity room.
+
+Tier 1 on a filed record: the whole statement (clauses (i) through (vi)
+with the Conventions and Scope paragraphs),
+[[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
+`evidence/_index.md` and `evidence/main.py` at revision `4b32b39b7`
+survived an independent fresh-context refutation-charge review (reviewer:
+fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
+graded **PASS** with tier 1 asserted by a separately spawned fresh-context
+grader (Claude Fable 5.1), distinct from author and reviewer; the record —
+report, grade, the reviewer's standard-library leg and eleven mutants of
+the author evidence, with the outputs captured at filing — is retained
+under
+[[theory/wall/foundations/L31_divergent_boundary_conditions/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, the dependency rows read, and the
+reviewer's one read-set exposure (twenty one-line fragments of
+`wiki/anatomy.md` outside its Tiers section, printed by a grep) with the
+grader's ruling that it is immaterial by the content test; this card
+records the tier citing that grade (`grade.md`) and the report
+(`report.md`) and asserts none of its own. The review re-derived by hand
+the ceiling from the absence of 11, the floor with the exact constant
+collapse 3 · 2 · (4/3) = 8 and the substitution direction, the graded
+refinement of (iii)(c) along a subsequence where (log n_k)/k converges,
+the cycle clauses with the 20/3 collapse, the equality analysis and the
+2^{-72} chain, the recoding with the exact interpolation gap
+(K - a(K))/(K(K + 1)), the weak-* compactness, support, upper edge
+mu[1] <= 1/2 and vanishing-step connectedness of (iv), the 0-run/valuation
+identity and each link of the (v)(b) chain, and the cousin displays; ran
+a standard-library leg in exact arithmetic (ten checks: the algebra with
+rho from the closed form at every step on every n_0 < 2^12 for 60 steps
+without stopping at 1 and on 40 seeded 64-bit starters for 300 steps, the
+floor chain at and three laps past arrival at 1 for every n_0 < 3000 with
+the sharp constant 8, the enumeration of every positive 3n-1 cycle with
+minimum element at most 2 x 10^5, the recoding by the substitution
+0 -> 0, 1 -> 10 on 609 starters, the 0-run identity, the certificates by
+the route 2^37 > 3^23, the ceiling witness 2^30 - 1 and the convergent
+tail); reran the author evidence in both modes (exit 0, 7 checks) and
+planted eleven mutants on it, eight caught and three surviving, two of
+them the witness of Finding 1 and the third consistent with the sharp gap
+bound; and planted two map defects on scratch copies of the shared
+package, one caught and one hanging the tail leg. The grader re-derived
+the floor and window from the log accounting, the empirical-measure
+packaging and the remaining clauses, reran the author evidence and the
+leg, and reproduced Findings 1 and 2 by its own instrumentation, sweep and
+enumeration (the 8-chain holds for every n_0 <= 5000 including arrival
+and six steps beyond; the 7-chain fails for 79 of them, first at
+n_0 = 1, k = 3). Five findings, none a counterexample or a defect in a
+load-bearing step, recorded on the record page and as a Roadmap item
+here, none applied. Finding 1 (medium; evidence contract): `sweep_orbit`
+in `evidence/main.py` breaks on arrival at 1 before evaluating that
+step's checks, so the floor chain n_0 8^{a(k)} >= 2^k is never checked
+where it is tight, the constant 8 can be replaced by 7 or by 6 with all 7
+checks passing in quick and full mode, and the separate floor-chain
+tightness leg reads no orbit; the "at every C-step" of `evidence/_index.md`
+holds for the steps strictly before arrival, and this paragraph says so
+above; the mathematics is unaffected, the reviewer's leg and the grader's
+sweep verifying the chain at and past arrival with the sharp constant.
+Finding 2 (low; wording): the descriptor "the two known positive 3n-1
+cycles" in statement (vi), in the matching sentence of
+[[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
+in the docstring of `evidence/main.py` and in `evidence/_index.md`, and
+the Scope paragraph's "both known positive cycles", miscount: three
+positive 3n-1 cycles are known (through 1, 5 and 17; the enumeration
+below 2 x 10^5 finds exactly these), the omitted trivial cycle (1, 2)
+also complies (p = 2, a = 1, 3 > 2, 6 > 4, delta = 1/2 > log2/log6), and
+the two named cycles satisfy the stated inequalities; the grader ruled
+this a descriptor error, not a false clause, and per its third condition
+the frozen text is left as it stands and the miscount is disclosed here,
+so the reviewed text is the current text; the repair ("the two known
+nontrivial positive 3n-1 cycles", or all three named) is a Roadmap item
+that refreezes the statement. Finding 3 (low): the graded refinement in
+(iii)(c) does not restate "for a divergent orbit", without which it is
+false on the trivial cycle (c = 0, alpha_k -> 1/3 < log2/log6); the clause
+context and the proof (through E_k = o(k)) carry the restriction.
+Finding 4 (low): the Conventions paragraph's "every logarithmic
+comparison ... reduces to an inequality between integer powers ... the
+proofs carry these exact forms inline" is overbroad: the 2^{-72} clause
+uses ln 6 > 1 (e < 6), and the "sharper" comparison log2/log(20/3) > 1/3
+has its integer form 24 > 20 in the evidence, not in the proof text.
+Finding 5 (low): `check_convergent_tail` iterates `while n != 1` with no
+step cap, so under a planted charter-map defect the program prints FAIL
+lines and hangs without an exit code. Dependency reading:
+`depends_on: [L29, L30]`; the proof consumes L29(i) in (ii), (iii)(c) and
+the setting, L29(ii) and (iii) as definitions, L29(iv) as the last link
+of (v)(b), L30(iii) in (iii)(a), (iii)(e) and (iv), and L30(v) for
+mu_M[1] = 1/3, and nothing else; L29 read proved, tier 1, no stale mark,
+and L30 proved, tier 1, no stale mark, in the frozen rows at `4b32b39b7`,
+in the live ledger at `13fd3be16` (the grade's reading), at `33f4df229`
+and in the ledger regenerated at this landing — the reading the grade's
+first condition requires. Neither premise consumes a claim, so there is
+no cycle; each was accepted before this claim on its own filed record
+(L29 on the review at subject revision `cf5c9132f`, L30 on the review at
+`c4f6a0b77`), and the order is L29, L30, then L31. A grade written
+conditional on a premise's tier is governed by its condition
+(`wiki/verification.md`): the condition is read at this filing and is met,
+so the acceptance is in force from this landing; should
+[[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] or
+[[theory/wall/foundations/L30_golden_mean_conjugacy/_index|L30]] later
+fall to tier 0 for want of a retained record rather than by refutation,
+this acceptance stays in force and this card discloses the premise's live
+standing; should either be refuted or return to open, this claim becomes
+stale under the standing rules, and this card says so. The acceptance
+covers the statement field with its Conventions and Scope paragraphs,
+[[theory/wall/foundations/L31_divergent_boundary_conditions/_proof|_proof]],
+`evidence/_index.md` and `evidence/main.py` as they stand at `4b32b39b7`,
+which are the current text: `git diff 4b32b39b7` on this folder shows
+only this card's `tier:` line, `updated:` stamp and body from Standing
+onward, the `verify/` row and `updated:` stamp in `evidence/_index.md`
+and the added `evidence/verify/` record; any edit to the statement field
+is a new subject needing its own review, and the repairs the review
+recommends are open Roadmap items, each an edit to a reviewed byte
+disclosed here when made. Tier 2 is not in question: no Lean declaration
+is involved.
+
+History by revision: this card was author-recorded (tier 0) through
+`33f4df229`, and its Standing at that revision described an earlier
+fresh-context refutation review of which no report, grade or leg was
+retained and which conferred no tier; the record above is the one that
+does. The reviewer of that record did not read this card; the grader's
+content test against the earlier description found the report's
+overlapping content (the three positive 3n-1 cycles; the 8-to-7 constant
+mutation) derived in the reviewer's own retained code, with a more
+specific result on the mutation (the author harness does not catch it;
+the reviewer's leg does).
 
 ## Roadmap
 
@@ -220,11 +325,31 @@ tier.
   2^60 > 6^23, the load-bearing caveats, and the discriminating
   cousin displays, every constant behind an exact integer
   certificate.
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
-- [x] Machine evidence green in quick and full modes.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` —
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, eleven attacks and verdict refutation-failed, the
+  reviewer's leg and eleven mutants of the author evidence with the
+  outputs captured at filing, and the grade PASS with tier 1 asserted by a
+  grader distinct from author and reviewer, conditional on L29 and L30
+  standing at tier at least 1 with no stale mark at filing (met).
+- [x] Machine evidence green in quick and full modes; the orbit sweep
+  checks every C-step strictly before arrival at 1 (Finding 1).
+- [ ] Items arising from the review's findings; an edit to a reviewed byte
+  is disclosed on the standing line when made. Recommended by the grade
+  and not conditions of the tier: the repair of `evidence/main.py`
+  (Finding 1: check the floor chain at and past arrival at 1, run the
+  orbit of 2^m in the tightness leg; Finding 5: cap `check_convergent_tail`
+  so a planted defect fails instead of hanging), after which the "at every
+  C-step" of `evidence/_index.md` is true as written; the descriptor
+  repair of Finding 2 ("the two known nontrivial positive 3n-1 cycles", or
+  all three cycles named) in statement (vi), the proof's matching
+  sentence, the Scope paragraph's "both known positive cycles", and the
+  evidence docstring and index, which refreezes the statement and needs
+  its own review; the restatement "for a divergent orbit" in the graded
+  refinement of (iii)(c) (Finding 3), a statement edit likewise; and the
+  tightening of the Conventions paragraph (Finding 4: ln 6 > 1 named as
+  the one comparison that is not between integer powers, and 24 > 20
+  written into the proof). None affects the verdict.
 
 Nothing mathematical is open; the boundary-condition package is
 complete, and the caveats (v) are fences on consumers, not gaps here.

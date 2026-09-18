@@ -1,0 +1,12 @@
+--- a/util/first_dip.py
++++ b/util/first_dip.py
+@@ -100,6 +100,9 @@
+                 d = two_next - pw[a_n]
+                 if d > 0:
+                     n_thr = rho_n // d + 1
++                    if j + 1 == 18 and self.minn[c] is None and not getattr(self, '_hit', False):
++                        self._hit = True
++                        n_thr += 1 << 18   # push the first fresh level-18 ray past one member
+                     nj2[cc] = n_thr
+                     prev = self.minn[c]
+                     minn2[cc] = n_thr if prev is None \

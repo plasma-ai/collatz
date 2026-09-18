@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:34:09Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T22:10:39Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger/evidence
@@ -19,6 +19,13 @@ updated: 2026-09-05T00:54:50Z
 [[theory/wall/drift/L134_depth_capacity_ledger/_index|..]]
 
 [[theory/wall/drift/L134_depth_capacity_ledger/evidence/main.py|main.py]]: ...
+
+[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/_index|verify/]]: Independent verification records for L134: refutation_review_4b32b39b7/
+holds the fresh-context refutation-charge whole-claim review at subject
+revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed on
+the whole statement) with its runnable legs and five planted controls,
+the grader's check, and the grade (PASS; the tier-1 acceptance) -- the
+record the card's tier 1 cites.
 
 ***
 

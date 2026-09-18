@@ -17,7 +17,7 @@ statement: |
   tower). Setting: q = 3 committed domain; windows [s, s+N] along a
   T-orbit of positive integers; O = number of odd steps in
   [s, s+N); eta~_N = sum over window odd steps of
-  log2(1 + 1/(3 x_j)) > 0; L3 = log2(3). Two exact primitives
+  log2(1 + 1/(3 x_j)) >= 0; L3 = log2(3). Two exact primitives
   compose -- nothing else: the LOCK (germ(-1) depth-value lock:
   2^{v(x)} divides x + 1, so 2^{v(x)} <= x + 1 with equality iff
   x = 2^{v} - 1) and the IDENTITY (exact integers:
@@ -30,7 +30,7 @@ statement: |
   B, with gap eps_B := 1/L3 - delta*_B > 0 and eps_B -> 0 as
   B -> infinity. (b) DIP FINITENESS ON DIVERGENT ORBITS: on a
   divergent integral T-orbit (unbounded = divergent, consumed:
-  L29(1)), for every rational eps > 0 and every fixed anchor s, the
+  L29(i)), for every rational eps > 0 and every fixed anchor s, the
   set of window lengths N with anchored density O/N <= 1/L3 - eps
   is FINITE, with explicit bound
   N <= (log2 x_s + eta~_N)/(eps L3) -- self-consistently finite
@@ -57,7 +57,8 @@ statement: |
   integers), so log2(x_{s+N} + 1) >= (8/13) R_M(x_s) with
   R_M = log2 x + (5/8) v, and the log-value drop across ANY funded
   window is bounded UNIFORMLY IN N: Delta log2 x >= -(5/13) C_s,
-  C_s := log2 x_s + 1 - v(x_s) >= 0. [d1] At a fixed anchor s*,
+  C_s := log2 x_s + 1 - v(x_s) >= 0. [d1] At a fixed anchor s*
+  that is a pd time of minimal Phi_pd among the orbit's pd times,
   every pd time k > s* satisfies the floor -- post-anchor
   checkpoint values are floored at the anchor's R_M, uniformly.
   [d2] A Phi-funded eps-deficit window from ANY start s has
@@ -72,7 +73,7 @@ statement: |
   prod_{odd j}(3 x_j + 1) (exact integers); log form
   Delta v <= C_s + (L3 - 1) N + eta~_N, so the per-step checkpoint
   depth-growth rate is <= L3 - 1 + o(1), and L3 - 1 < 2/3 by the
-  certificate 3^3 < 2^5 -- ADDITIVE to the unconditional
+  certificate 3^3 < 2^5 -- ADDITIVE to the pd-anchored
   3 Delta v <= 2N (weaker at short N via the C_s term, strictly
   tighter at scale). At density exactly delta:
   Delta v <= C_s + (delta L3 - 1) N + eta~_N -- LINEAR depth growth
@@ -91,7 +92,7 @@ status: proved
 tier: 0
 depends_on: [L29, L63]
 created: 2026-07-23T22:05:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-09-18T21:05:00Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package
@@ -134,10 +135,12 @@ is the carrier consequence: the anchored density-deficient tower is
 arithmetic-dead on divergent orbits, leaving DEEP-TOP -- depths
 diverging at liminf anchored density >= 1/L3 -- as the live face.
 Clause (d) prices what (b) leaves alive: any Phi-funded window
-drops log-value by at most (5/13) C_s uniformly in its length
-([d1]), so a funded density-deficient window must have pre-banked
+drops log-value by at most (5/13) C_s uniformly in its length, so
+a funded density-deficient window must have pre-banked
 ~ (13/5) eps L3 N bits at its own start ([d2]) -- the re-anchoring
-price of a moving-window tower. Clause (e) tightens the
+price of a moving-window tower -- and from a pd anchor of minimal
+Phi_pd among the orbit's pd times every later pd time is floored
+at the anchor's R_M ([d1]). Clause (e) tightens the
 depth-growth ceiling from the combinatorial 2/3 to L3 - 1 + o(1)
 in elapsed-step terms, and quantifies that linear depth growth at
 rate rho demands sustained density >= (1 + rho)/L3.
@@ -148,10 +151,11 @@ against this row; [[theory/g1_tower/L309_tower_forge/_index|L309]] scopes
 its wall classification with it; the atlas narrative of
 [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] uses the
 package as its pricing frame, and L305's killshapes-reopening door
-reads the [d2] price line. The map-generic/3x+1-specific split in
-the NOT-claimed block documents that the package kills nothing a
-5x+1 divergence would need (5x+1's typical density 1/2 exceeds its
-critical density, certificate 5 > 4): no proves-too-much exposure.
+reads the funded-window value floor of (d). The
+map-generic/3x+1-specific split in the NOT-claimed block documents
+that the package kills nothing a 5x+1 divergence would need (5x+1's
+typical density 1/2 exceeds its critical density, certificate
+5 > 4): no proves-too-much exposure.
 
 ## How to verify
 
@@ -171,32 +175,96 @@ saturated hop 61 -> 23, the 27-orbit depth-5 germ descent).
 
 ## Current standing
 
-Proved, author-recorded at tier 0: the battery below is the author's
-own machine evidence, and no report, grade or verification record of
-an independent review of this claim is retained in this repository.
-Clauses (a), (d), (e) are unconditional exact arithmetic;
-clause (b) consumes exactly two external facts, cited in the
-statement (L29(1): unbounded = divergent; L63(ii): eta~_N = O(log N)
-on divergent orbits -- and the eps > eps_B route needs neither);
-clause (c) is a direct corollary of (b). Both consumed rows stand in
-the wall area ([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]]
-and [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]]; both
-read tier 1 in the live ledger, L63 on the refutation review filed
-under its `evidence/verify/`), so
-the depends_on edges resolve in-tree;
-the consumption is also
-carried inline in the statement so clause (b) reads
-self-contained; the L29(1)
-reading is also the divergence dichotomy
-[[theory/g1_tower/L308_tower_ledger/_index|L308]] cites at its quantifier
-fence. The battery verifies every
-display in vivo and the necessity witness pins the hypothesis
-boundary: the first-recorded draft of this package quantified over
-ALL positive orbits and was refuted before circulation by its own
-machine leg (the trivial-cycle drag realizes permanent anchored
-dips on convergent orbits); the divergence-hypothesis form here is
-the repaired, verified statement, and the witness x_s = 2^20 - 1 is
-committed in the evidence so the repair stays load-bearing.
+Proved, author-recorded at tier 0. The statement as frozen at
+4b32b39b7 was reviewed under the refutation charge by a fresh-context
+reviewer (Claude Fable 5.1) and graded by a separately spawned
+fresh-context grader (Claude Fable 5.1), neither the author; the
+record is filed under
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]]
+(`report.md`, `grade.md`, the reviewer's two programs and three
+planted controls, the grader's check, the outputs captured at
+filing). The verdict is **refuted-as-stated** on clause [d1] alone:
+the frozen sentence "At a fixed anchor s*, every pd time k > s*
+satisfies the floor" defined s* nowhere and carried no hypothesis on
+it, and it is false -- on the T-orbit of 3 the indices 0 (x = 3) and
+5 (x = 1) are both pd times and the floor reads 2^15 >= 3^24 2^30.
+The proof proved the sentence only for s* of minimal Phi_pd among
+the pd times, and the evidence's anchored leg encodes that
+hypothesis, which is why the battery passes while the frozen
+sentence fails (the planted control `mut_lp5_firstpd.py`, anchoring
+at the first pd time instead, fails LP5). The grade is **PASS** with
+no tier asserted: a refuted-as-stated verdict warrants none, that
+PASS is not a tier-1 acceptance, and the claim remains
+author-recorded for its surviving clauses. Every other clause
+survived the commissioned attacks: the LOCK and IDENTITY, (a), (b)
+with both routes and the necessity witness, (c) in its auditable
+reading (liminf anchored density >= 1/L3 on a divergent orbit),
+(d)'s floor and uniform drop bound, [d2], and (e)'s exact display
+and log form; the LP5 triple 45,514 / 17,362 / 6,458 was reproduced
+by a structurally different forward pd computation.
+
+The repair the grade specifies is made here, so the current text
+differs from the reviewed text at 4b32b39b7 by exactly the following
+edits, each one the grade names. In the statement: [d1] carries the
+hypothesis that s* is a pd time of minimal Phi_pd among the orbit's
+pd times, under which it is an immediate corollary of (d) (finding
+1); the setting sentence's eta~_N > 0 reads >= 0, a window with no
+odd step having eta~_N = 0 (finding 8); (e)'s comparison cap
+"unconditional 3 Delta v <= 2N" reads "pd-anchored", the cap failing
+on 14 -> 7 and holding from pd anchors by the definition of pd
+(finding 4); and the consumed clause label L29(1) reads L29(i)
+(finding 9). In `_proof.md`: the [d1] hypothesis is stated in the
+statement's words; Route 2's transfer back to the original anchor is
+the eps shift -- a dip from s of length m + N' is an eps'-dip from
+the shifted anchor for any eps' < eps once N' is large, so the bound
+at eps' applies -- in place of the incorrect "finitely many windows
+crossing the shift" (finding 3); and the same two label repairs are
+made. The reviewed mathematics is otherwise unchanged. Under the
+frozen-statement rule (a repaired statement is a new frozen
+statement that the record of the reviewed text does not warrant at
+any tier), the tier stays 0 and the repaired statement owes its own
+fresh refutation-charge review and grade, the Roadmap's first open
+item; the reviewer's prospective reading that the repaired text
+would survive these attacks is advisory only. The reviewer's
+remaining findings stand as recorded on the record page and are not
+applied here: (e)'s forcing sentence holds as a liminf or
+sustained-density statement and not per window (finding 7; the
+Roadmap sketches the wording); the LP0 certificate
+372^24 < 2^39 123^24 in `evidence/main.py` certifies
+delta*_41 > 8/13, not delta*_41 < 1/L3 as its label says (finding
+11); D3 attainment is asserted in the map bracket without proof and
+was proved by the reviewer (finding 2); (c) uses terms the statement
+does not define (finding 10); LP4 is data, not verification, for (b)
+(finding 6); the `d3_profile` upper seed is valid for a reason the
+evidence does not state (finding 5).
+
+Clauses (a), (d), (e) are unconditional exact arithmetic; clause (b)
+consumes exactly two external facts, cited in the statement (L29(i):
+unbounded = divergent; L63(ii): eta~_N = O(log N) on divergent
+orbits -- and the eps > eps_B route needs neither); clause (c) is a
+direct corollary of (b). Both consumed rows stand in the wall area
+([[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] and
+[[theory/wall/drift/L63_quantified_drift_floor/_index|L63]]; both read
+tier 1 with no stale mark in the live ledger, as the record read them
+at 4b32b39b7, L63 on the refutation review filed under its
+`evidence/verify/`), so the depends_on edges resolve in-tree; the
+consumption is also carried inline in the statement so clause (b)
+reads self-contained; the L29(i) reading is also the divergence
+dichotomy [[theory/g1_tower/L308_tower_ledger/_index|L308]] cites at
+its quantifier fence. The battery verifies every display in vivo and
+the necessity witness pins the hypothesis boundary: the
+first-recorded draft of this package quantified over ALL positive
+orbits and was refuted before circulation by its own machine leg
+(the trivial-cycle drag realizes permanent anchored dips on
+convergent orbits); the divergence-hypothesis form here is the
+repaired, machine-checked statement, and the witness x_s = 2^20 - 1
+is committed in the evidence so that repair stays load-bearing.
+Consumers read the package by clause: as their pages state it, L308
+consumes (a), (b), (c), the [d2] fence price and the (e) ceiling,
+L309 reads the (e) ceiling, and L305's killshapes-reopening door
+reads the funded-window value floor of (d); none reads [d1], as the
+grade also found from this card's consumer paragraph at 4b32b39b7,
+so the refutation of the frozen [d1] touches no consumer's reading.
 
 The frozen record also cross-checked floor/ceiling verdicts against
 a separately-custodied window checker; that checker is not part of
@@ -211,15 +279,38 @@ tower-shaped divergence scenario the ledger and forge confront]].
 
 ## Roadmap
 
-- [x] Proved, author-recorded at tier 0: clauses (a)/(d)/(e)
-  unconditional exact arithmetic; (b) consumes exactly L29(1) and
-  L63(ii) (both tier 1, read live), both in-tree; the battery
-  replays every clause with frozen counts reproduced.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; no such review of this claim is described or
-  recorded here.
+- [x] The refutation-charge review of the statement frozen at
+  4b32b39b7 is filed under
+  `evidence/verify/refutation_review_4b32b39b7/` with its report,
+  grade, legs and planted controls; its refutation of the frozen
+  [d1] is repaired in the statement and proof and disclosed in
+  Standing.
+- [ ] Tier 1: a fresh blind refutation-charge review of the statement
+  as it now stands ([d1] carrying the minimality hypothesis, with
+  the three label repairs), under the verification contract, with
+  its report (subject revision, paths, scope, verdict, independence
+  section, parts (a)-(e)) and a distinct grader's grade retained
+  under `evidence/verify/`. The filed review (verdict
+  refuted-as-stated on [d1]; grade PASS, no tier asserted) covers
+  the reviewed text, not the repaired statement.
+- [ ] The (e) forcing sentence (finding 7): state "LINEAR depth
+  growth at rate rho > 0 forces sustained density >= (1 + rho)/L3"
+  explicitly as a liminf statement along the growth -- it is false
+  per window (14 -> 7 has rho = 3 at density 0) -- and say that the
+  o(1) in "rate <= L3 - 1 + o(1)" is (C_s + eta~_N)/N, o(1) on
+  divergent orbits by L63(ii) and moot on bounded ones; a statement
+  edit to be disclosed when made.
+- [ ] Evidence wording the review found (findings 5 and 11), edits to
+  reviewed bytes to be disclosed when made: relabel LP0's
+  certificate 372^24 < 2^39 123^24 as delta*_41 > 8/13 (it does not
+  certify delta*_41 < 1/L3, which is 124 > 123), and record why the
+  `d3_profile` upper seed 3 bit_length(x_L + 1) bounds D3(x_L)
+  (3 v(x_k) - 2k <= 3 log2(x_0 + 1) + (3 L3 - 5) k, 3 L3 - 5 < 0).
+- [ ] The map bracket asserts D3 attained without proof (finding 2);
+  the tail bound above proves it. Clause (c)'s "linear-rate tower"
+  and "density-deficient anchored subsequences" are undefined in the
+  statement (finding 10); its auditable content is (b) plus
+  liminf O/N >= 1/L3.
 - [x] The divergence hypothesis of (b) is pinned necessary by the
   committed witness x_s = 2^20 - 1; the repair stays load-bearing in
   the evidence.
@@ -233,7 +324,9 @@ tower-shaped divergence scenario the ledger and forge confront]].
 **Next:**
 
 1. Price the recurrence of re-anchored deficit windows -- the [d2]
-   start-value bill is the named instrument, and L305's
-   killshapes-reopening door already reads it.
+   start-value bill is the named instrument; L305's
+   killshapes-reopening door poses the recurrence question (its
+   shape (B)) and reads clause (d), whose drop bound the bill is
+   priced from.
 2. Work the deep-top face through (e)'s density trade: linear depth
    growth at rate rho forces sustained density >= (1 + rho)/L3.

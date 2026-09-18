@@ -58,10 +58,10 @@ statement: |
   analogy, not a consumption).
   [map: T-form shortcut]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L21, L497, L498]
 created: 2026-07-23T17:55:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:05:00Z
 ---
 
 # theory/models_computation/L496_first_dip_automata
@@ -133,27 +133,95 @@ staircase mechanism, the dip law behind the emptiness pattern of
 gives the construction and the reasons the checks certify the
 statement.
 
-**Scope and standing.** Author-recorded (tier 0): the retained evidence is the
-author's `evidence/main.py` and, under
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]],
-the second-route checker of a fresh-context verification pass with its
-provenance page -- a reviewer leg without a report or grade, so it confers no
-tier. This card describes that pass, its checker written from the statement and
-the _proof.md page alone and frozen before the author's evidence code or outputs
-were opened: it matched all 48 statement size rows exactly under three
-independent construction routes with its own Hopcroft and Moore minimizers,
-pushed the horizon past the statement boundary (j = 20 at m = 3, j = 14 at
-m = 5) with the staircase law, three-way isomorphism, and survivor identity all
-holding beyond the certified range, re-derived the C10c closure at full
-quantifier, certified minimality algorithm-independently by Myhill-Nerode
-certificates (per-state representative words plus distinguishing extensions
-verified pairwise against a pure orbit-simulation oracle: 567, 109, and 102
-states), ran C12 exhaustively to 2^16 plus 80-bit randoms, matched every pinned
-N3/N5 table entry by its own direct count with the C13 identity at every level,
-verified witness scoping (equal bit lengths, sigma-re-simulation), audited both
-dependency directions with zero spectral references corpus-wide, and caught all
-three planted mutations. No record of that pass (subject revision, scope,
-verdict, grade) is retained.
+**Scope and standing.** Tier 1: the whole statement survived an independent
+fresh-context refutation-charge review at revision `4b32b39b7` (reviewer:
+fresh-context session, Claude Fable 5.1; verdict **refutation-failed**), graded
+**PASS** by a separately spawned fresh-context grader (Claude Fable 5.1),
+distinct from author and reviewer, whose grade asserts tier 1 for L496 at that
+revision; the record is retained under
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, the legs with their rerun lines and exit codes, the
+planted controls with their reconstruction line, and the dependency reading.
+This card cites the grade (`grade.md`) and the report (`report.md`) and asserts
+no tier of its own. The review restated the claim with its rigs, horizons,
+encoding convention and per-j machine-fact framing, ran eleven attacks, reran
+`evidence/main.py` in both modes (25 and 26 checks, exit 0), recomputed N_3 and
+N_5 from L497's survival definition by two routes (agreeing with the evidence
+literals and with L21's N3(20) = 27,328), re-derived the dip algebra and the
+high-part comparator with an orbit-simulation audit of every threshold, rebuilt
+all 48 minimal automata by a structurally different route (class data from
+orbit simulation, thresholds on the full integer, bitwise three-way
+comparators, no threshold folding, Hopcroft minimization) that reproduced the
+three size tables exactly and is language-equal and isomorphic to both of this
+page's routes at every level, checked all 153 + 153 + 66 pairs disjoint, the
+emptiness pattern, g, h and the size-difference levels, and 242,850 boundary
+and large-integer probes plus exhaustive oracles below 2^16 (m = 3) and 2^12
+(m = 5) with no mismatch, measured the integer-level content of C11 beyond
+L21 (ii), and ran seven planted controls on copies of the evidence. The grader
+reran the evidence, the legs and the M10b and M1 controls, re-derived the
+threshold algebra and the C13 identity with its own code, computed N_m by its
+own DP from L497's definition, and pinned the size tables from below by
+Myhill-Nerode residual counts from orbit-simulation membership at 13, 13 and 10
+of the levels. Seven findings, all low severity, none load-bearing: the
+exhaustive oracle never reaches the suffix automata at j >= 17 for (3,+1) and
+j >= 15 for (3,-1), so a live single-class level-18 error (the M10b control)
+passes C9-C13 and is caught only by the size table produced by the same code,
+and the proof's sentence that the oracle "certifies the semantics of exactly
+the object whose state count the statement records" overstates C12 (F1); C13's
+N3/N5 values are evidence literals, not premise content, recomputed by the
+reviewer and the grader and correct (F2); the proof's C11 mechanism paragraph
+explains the class layer only, the integer-level emptiness at non-Beatty
+levels being the machine decision the statement labels it (F3); h's reading
+of a vacuous bound is implicit -- the evidence counts a piece as content only
+when U >= 1, the natural reading under the Conventions paragraph, under which
+"h ... is 1 at every level j <= 18 for (3,-1)" is true (F4); the C10c
+spot-pair description "i < j <= min(K, 10) and (j, K)" is imprecise, the code
+checking (i, K) for i in {1, ..., 10, K - 1} only, while disjointness follows
+by set algebra and all pairs were checked (F5); the third mutation leg is
+tautological and the second cannot fail once C13 has passed, so the evidence
+index's "three mutation-falsifiability legs" counts one real sensitivity check
+(F6); C9's two routes share the sweep, the level builder and the minimizer, so
+C9 cross-checks the fold algebra rather than "the whole pipeline" as the proof
+says, the isomorphism itself confirmed externally (F7). The repairs the review
+suggests -- boundary probes per class or an exhaustive bound above 2^K in C12,
+N_m computed inside the evidence from L497's definition, "a piece with U >= 1"
+in the h parenthetical, an exact C10c pair-set description, a mutation leg
+that can fail, and softer "whole pipeline" and "certify the semantics" wording
+in the proof -- are separate changes not made here; each is an edit to a
+reviewed byte to be disclosed on this line when made. The statement field,
+the Conventions paragraph, the scope sentences below in this paragraph,
+`_proof.md`, `evidence/_index.md` less its generated `verify/` row and
+`updated:` stamp, `evidence/main.py`, `evidence/util/dfa.py` and
+`evidence/util/first_dip.py` are the reviewed bytes, unchanged at this filing
+(`git diff 4b32b39b7 HEAD -- <this folder>` shows this card's tier line,
+`updated:` stamp and body, the `verify/` pages, the `verify/` row and
+`updated:` stamp of `evidence/_index.md`, and the added record). Dependency
+reading: `depends_on: [L21, L497, L498]`; all three read proved, tier 1, no
+stale mark at `4b32b39b7` and read the same in the live ledger at this filing,
+each having reached tier 1 on its own record before this filing (L497 and
+L498 at `refutation_review_c031baa02/`, L21 at
+`refutation_review_c4f6a0b77/`), so no acceptance filed together with this one
+is behind them; L21 is consumed as attribution of the class-level Beatty
+mechanism only, L497 and L498 as the definition of N_m, well-defined without
+their bounds. The grade's tier assertion was written conditional on that
+standing (its first condition) and is governed by it: should a premise later
+fall to tier 0 for want of a retained record rather than by refutation, the
+acceptance stays in force, this card discloses the premise's live standing,
+and the tier this card records follows the grade's condition. No excluded
+material reached the reviewer; the grade records no exposure. The second-route
+checker retained under
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]]
+(`aut.py`, `l436.py`, `run.py`, with its provenance page) is the leg of an
+earlier fresh-context pass without a report or grade, outside the graded
+subject, and confers no tier; written from the statement and the _proof.md
+page alone, it matched all 48 statement size rows under three construction
+routes with its own Hopcroft and Moore minimizers, pushed the horizon past the
+statement boundary (j = 20 at m = 3, j = 14 at m = 5) with the staircase law,
+three-way isomorphism and survivor identity holding beyond the certified
+range, and certified minimality algorithm-independently by Myhill-Nerode
+certificates (567, 109 and 102 states) -- data the record above does not rest
+on.
 The horizons (18/18/12) are the statement boundary -- no uniform-in-j claim is
 made, and every cross-j pattern is labeled finite data. The shortest-witness
 values recorded in the evidence are checked by bit length and by re-simulation
@@ -175,12 +243,21 @@ precedent). No Lean formalization is planned for this claim.
   certified minimality algorithm-independently by Myhill-Nerode
   certificates; its second route is retained runnable under
   `evidence/verify/`, without a report or grade.
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader, with the
-  dependencies L21, L497 and L498 reading tier at least 1 at filing
-  (all three read tier 1 in the live ledger). The pass described above
-  has none; the retained checker is a leg, not a report.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, eleven attacks and verdict refutation-failed, the
+  reviewer's five legs and seven planted controls with recorded outputs,
+  and the grade PASS by a grader distinct from author and reviewer, with
+  L21, L497 and L498 at tier 1 without a stale mark at filing.
+- [ ] The review's suggested repairs, each a separate change to a
+  reviewed byte to be disclosed on the standing line when made: boundary
+  probes per class or an exhaustive bound above 2^K in C12 (F1); N_m
+  computed inside the evidence from L497's definition (F2); the proof's
+  C11 paragraph saying the integer-level emptiness is decided by machine
+  (F3); "a piece with U >= 1" in the statement's h parenthetical (F4); an
+  exact description of the C10c pair set (F5); a mutation leg that can
+  fail (F6); softer "whole pipeline" and "certify the semantics" wording
+  in the proof (F7). None affects the verdict.
 - [x] The four-layer refutation surface has been run and failed --
   [[research/models_computation/first_dip_automata_l496/doors/refute_the_certification/_index|refute_the_certification]]
   (walled).

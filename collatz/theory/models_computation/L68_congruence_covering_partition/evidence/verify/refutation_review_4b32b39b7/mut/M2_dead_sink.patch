@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -177,7 +177,7 @@
+                 new_ids[c] = sid
+             total += len(sigs)
+             ids = new_ids
+-        sizes.append(total + 1)
++        sizes.append(total)
+     return sizes
+ 
+ 

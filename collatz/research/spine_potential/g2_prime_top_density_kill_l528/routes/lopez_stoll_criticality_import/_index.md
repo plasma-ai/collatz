@@ -128,7 +128,7 @@ number above).
 ## Wall pricing, sign-site, battery
 
 Divergence-only and rational-scoped: twin-safe by scope (says nothing
-about cycles). The ghost (L34, tier 0) does not inhabit this claim's
+about cycles). The ghost (L34, tier 1) does not inhabit this claim's
 domain — the statement consumes the genuine map's arithmetic through
 `Φ`'s series, where the `+1` enters as the sign-site (each parity-1
 step contributes the `+1` that `Φ`'s summands carry; the

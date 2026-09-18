@@ -477,7 +477,7 @@ periodic-word closure inside link 6's neighborhood flips sign exactly (the
 `5 → 7 → 10 → 5` witness realizes the twin rung the plus lane forbids). The
 map breaks on the twin at precisely its sign-consuming links.
 
-**Ghost answer.** The L34 ghost (tier 0) SATISFIES NT
+**Ghost answer.** The L34 ghost (tier 1) SATISFIES NT
 (post_floor_residual's standing fence), so link 2 does not separate it. It
 dies at links 3 and 6: no mantissa stream, so the anchor chart's cylinders,
 the exact dictionary, and the L260(T1) bijection all lack their input.

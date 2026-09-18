@@ -315,7 +315,7 @@ Sign-site: the \(+2^t\) monomial and deposit positivity in L146(P3),
 tier 0 read live.  Positivity makes the uncompressed carry all-positive;
 on the \(3n-1\) twin the deposits reverse sign and that non-degeneracy
 base is lost, so this instrument honestly cannot kill the twin's
-realized ray.  The ghost of L34 (tier 0) has no orbit-integral carry or
+realized ray.  The ghost of L34 (tier 1) has no orbit-integral carry or
 cylinder root, so it does not satisfy the hypotheses.  CV1-clean at the
 stated scope: G1 asks for an ineffective finite exceptional set only.
 

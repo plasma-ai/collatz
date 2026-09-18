@@ -55,7 +55,7 @@ return counts R_j >~ j^{1/beta - 2}.
   score dichotomy (tier 0, its held inputs at their ledger tiers -- see
   [[research/spine_potential/no_divergent_orbit_l529/leads/realized_score_dichotomy/_index|realized_score_dichotomy]]),
   to "E-SUB is seedless": the whole band in one orbit-side sentence,
-  and exactly the ghost's own count (L34, tier 0: the ray has O(log N)
+  and exactly the ghost's own count (L34, tier 1: the ray has O(log N)
   points below N).
 
 **The honest price.** FLOOR (L683, tier 2, read live) gives
@@ -82,8 +82,8 @@ non-anchored lane is the 2-adic digit/coset geometry).
 
 1. **The sub-linear ghost calibration (the first cheap probe; decides
    the route's floor).** Build the L34(d)-style ghost ray at profile
-   p^{1/3} and decide its L32 class-A membership (L34 tier 0 and L32
-   tier 1, read live). Either verdict re-prices the band: membership
+   p^{1/3} and decide its L32 class-A membership (L34 and L32 tier 1,
+   read live). Either verdict re-prices the band: membership
    means the band's kill MUST consume an input the ghost lacks beyond
    the axioms' slack (naming exactly which occupancy statements are
    ghost-blind); non-membership locates the axiom the sub-linear
@@ -148,7 +148,7 @@ return law's rho > 0, L146(P3) tier 0), and the fence arithmetic
 spends L683 (tier 2) and L147(c) (tier 0). Ghost: the ladder's
 statements count DISTINCT INTEGERS in dyadic blocks and consume the
 exact return identity -- block capacity over actual integers is the
-input the ghost ray's abstract points lack (L34, tier 0); the
+input the ghost ray's abstract points lack (L34, tier 1); the
 calibration probe makes this fence quantitative before the route
 spends on rungs. Twin: the occupancy dictionary transports (identity
 side), but FLOOR has no twin counterpart (L683's scope note) and the

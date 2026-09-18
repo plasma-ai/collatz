@@ -1,0 +1,22 @@
+  [ok] (A) ride 27 p=41: closed form, ledger sum 1/R_j == 3(y_p - x_0), dwell-count ledger V=0,1 -- distinct=True
+  [ok] (A) ride 703 p=62: closed form, ledger sum 1/R_j == 3(y_p - x_0), dwell-count ledger V=0,1 -- distinct=True
+  [ok] (A) ride 31 p=39: closed form, ledger sum 1/R_j == 3(y_p - x_0), dwell-count ledger V=0,1 -- distinct=True
+  [ok] (A) ride 7662477704 p=140: closed form, ledger sum 1/R_j == 3(y_p - x_0), dwell-count ledger V=0,1 -- distinct=True
+  [ok] (B) q_0 = 78007953752 via Decimal fifth root + exact fix-up -- q0=78007953752, 6q0=468047722512, p0=468047722515
+  [ok] (B) q_0 maximal exactly
+  [ok] (B) depths u_0, u_1, u_2 = 30, 33, 35 -- (30, 33, 35)
+  [ok] (B) one-ahead band: does NOT fire at M = 1, FIRES at M = 2 (hand-written two-stretch sum) -- M=1 ratio^6=0.3518; M=2 ratio^6=1.6491
+  [ok] (B) M = 2 still fires when both stretch endpoints are dropped (robust to endpoint convention)
+  [ok] (B) direction: 1.649^2 > e (2719201/10^6 > e), so exceeding the 1649/1000 budget exceeds the true budget
+  [ok] (B) two-ahead at M = 2 does not fire
+  [ok] (C) A = 9/10, j_0 = 1: first p with certified lower sum exceeding the 1649/1000 budget is 73 (exact Fractions) -- p*=73
+  [ok] (C) A = 1000/4947, j_0 = 1: p* = 2 -- p*=2
+  [ok] (C) A = 1000/4947, j_0 = 100: p* = 225 -- p*=225
+  [ok] (C) 6x identity and threshold: 2000*4947 == 6*1000*1649 and 2000/1649 < 2 e^{-1/2} (via e > 2718281/10^6)
+  [ok] (D) Finding 4: band_fire_marks loops range(1, len(depths) - ahead) (ahead=1 with 61 depths -> M <= 59)
+  [ok] (D) Finding 7: aggregate check is '75 + 56 + 41 + 31 + 23 < 245' and the sum is 226
+  [ok] (D) per-term 6^{-i/6} < (75,56,41,31,23)/100 strict (so 326/100 > g(6) is TRUE despite the weak aggregate)
+  [ok] (D) 6^{5/6} > 445/100 and 445/100 > 326/100
+  [ok] (D) g(6) > 3 via (74,55,40,30,22): per-term strict lower brackets, sum 221 > 200
+  [ok] (D) g(10) < 3 via (69,47,32,22,15): per-term strict upper brackets, sum 185 < 200
+FAILURES: none

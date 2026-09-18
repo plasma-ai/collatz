@@ -1,0 +1,142 @@
+# L411 review — run log (reviewer code filed beside this log, subject at 4b32b39b7)
+python: Python 3.13.12
+
+## author evidence rerun (quick)
+GREEN: TP gcd bound on 4176 cases (p <= 13, q <= 8, m,n <= 3)
+exit=0
+## author evidence rerun (full)
+GREEN: TP gcd bound on 20480 cases (p <= 21, q <= 13, m,n <= 4)
+exit=0
+
+## defs_check.py
+cycle equation vs simulation: mismatches = 0 (3000 random words x 2 signs)
+Christoffel formula (p,q<40): issues = 0
+Christoffel 3/5 = 00100101 (expected 00100101)
+Christoffel 7/4 = 01011011011
+trivial slopes under the formula: 0/1 -> (0,)  1/0 -> (1,)
+T+1 {1,2}: w=01 D=1 rho=2 x0=2 integer=True orbit=[2, 1]
+T-1 {1}: w=1 D=-1 rho=-1 x0=1 integer=True orbit=[1]
+T-1 {5,7,10}: w=011 D=-1 rho=-10 x0=10 integer=True orbit=[10, 5, 7]
+T-1 17-cycle: w=11110111000 D=-139 rho=-2363 x0=17 integer=True orbit=[17, 25, 37, 55, 82, 41, 61, 91, 136, 68, 34]
+T-1 17-cycle rot: w=01110001111 D=-139 rho=-11398 x0=82 integer=True orbit=[82, 41, 61, 91, 136, 68, 34, 17, 25, 37, 55]
+fixed point 0: w=0 D=1 rho=0 x0=0 integer=True orbit=[0]
+rotation invariance violations (all words n<=12): 0
+cases where (D | rho) and (gcd <= |D|/2) fail to be opposites: 0
+words with b>=1 and 3 | D: 0
+
+## route_a_mediant.py 60 40 8
+grid p<=60 q<=40 m,n<=8 (+ unbalanced up to 40, + trivial words 0 and 1)
+same-sign Farey-adjacent |DuDv|>=2 unordered pairs: 2924 (of which involving a trivial word: 97)
+concatenations tested: 467840 (trivial-word ones: 15520)
+sign-lemma violations: 0;  x not strictly between x_u,x_v: 0
+integer x(u^m v^n) found (TP counterexamples): 0
+largest gcd(rho, D) seen among m,n<=3 cases: 7
+
+## route_b_interval.py 120 80
+grid p<=120 q<=80 (+ trivial words 0 and 1): same-sign Farey-adjacent |DuDv|>=2 pairs = 11733
+integers strictly between x_u and x_v checked: 75769; iteration caps hit: 0
+widest interval: 17569 integers, pair (p1,q1,p2,q2,lo,hi) = (12, 7, 53, 31, -18189.26791452355, -620.2686984482035)
+largest |integer| examined: (18189, (12, 7, 53, 31))
+T_{+1}-periodic integers found in intervals: 196
+   periodic integer -136 with cycle word 00011110111 appears in 6 pair-intervals
+   periodic integer -91 with cycle word 10001111011 appears in 9 pair-intervals
+   periodic integer -82 with cycle word 01110001111 appears in 16 pair-intervals
+   periodic integer -68 with cycle word 00111101110 appears in 14 pair-intervals
+   periodic integer -61 with cycle word 11000111101 appears in 8 pair-intervals
+   periodic integer -55 with cycle word 10111000111 appears in 7 pair-intervals
+   periodic integer -41 with cycle word 11100011110 appears in 8 pair-intervals
+   periodic integer -37 with cycle word 11011100011 appears in 11 pair-intervals
+   periodic integer -34 with cycle word 01111011100 appears in 14 pair-intervals
+   periodic integer -25 with cycle word 11101110001 appears in 9 pair-intervals
+   periodic integer -17 with cycle word 11110111000 appears in 12 pair-intervals
+   periodic integer -7 with cycle word 101 appears in 17 pair-intervals
+   periodic integer -5 with cycle word 110 appears in 25 pair-intervals
+   periodic integer 1 with cycle word 10 appears in 40 pair-intervals
+
+## engine_probe.py 14
+words of length 2..14, all factorizations: 393220
+identity D_u D_v rho(uv) == Q X (mod D(uv)) failures: 0
+factorizations with gcd(rho(w), D(w)) > 1: 43672
+g | X (X = rho_u D_v - rho_v D_u): 393220/393220;  g | gcd(D_u,D_v) X: 393220/393220
+examples where g does NOT divide X:
+
+## known_cycle_factor.py
+T+1 {1,2} / T-1 mirror: word 01, D = 1: factorizations as u^m v^n = 2
+    ('01', '0', 1, '1', 1, 1, -1, ['opposite-sign D'])
+    ('10', '1', 1, '0', 1, -1, 1, ['opposite-sign D'])
+T-1 {1}: word 1, D = -1: factorizations as u^m v^n = 0
+T-1 {5,7,10}: word 011, D = -1: factorizations as u^m v^n = 4
+    ('011', '0', 1, '1', 2, 1, -1, ['opposite-sign D'])
+    ('011', '01', 1, '1', 1, 1, -1, ['opposite-sign D'])
+    ('110', '1', 2, '0', 1, -1, 1, ['opposite-sign D'])
+    ('101', '1', 1, '01', 1, -1, 1, ['opposite-sign D'])
+T-1 17-cycle: word 11110111000, D = -139: factorizations as u^m v^n = 0
+fixed point 0: word 0, D = 1: factorizations as u^m v^n = 0
+
+## known_cycle_powers.py
+01: factorizations of W^k (k<=6) as u^m v^n with Christoffel blocks: 72; IN FAMILY: 0 []
+1: factorizations of W^k (k<=6) as u^m v^n with Christoffel blocks: 70; IN FAMILY: 0 []
+011: factorizations of W^k (k<=6) as u^m v^n with Christoffel blocks: 74; IN FAMILY: 0 []
+W=11110111000: factorizations of W^k (k<=6) as u^m v^n with Christoffel blocks: 0; IN FAMILY: 0 []
+0: factorizations of W^k (k<=6) as u^m v^n with Christoffel blocks: 70; IN FAMILY: 0 []
+rotations of the 17-cycle word that are balanced: 0 of 11
+length-11 factors of W^3 all rotations of W: True
+
+## fence_and_grid.py
+=== (a) pairs excluded by |D(u)D(v)| >= 2 ===
+pair u=0 (0/1, D=1) v=01 (1/1, D=1): integer x(u^m v^n) for m,n<=40: 0; interval (0,2) periodic integers: [(1, '10')]
+pair u=1 (1/0, D=-1) v=011 (2/1, D=-1): integer x(u^m v^n) for m,n<=40: 0; interval (-10,-1) periodic integers: [(-7, '101'), (-5, '110')]
+=== (b) author's quick grid structure ===
+ordered pairs passing filters: 232 (unordered 116); |du dv|<2 branch fired: 0
+cases counted by program: 4176; distinct words: 1900; distinct rotation classes: 856
+=== (c) very unbalanced exponents ===
+pairs with widest |x_u - x_v| in the full grid: [(547.3334466496424, (7, 4, 12, 7)), (450.60608494218206, (12, 7, 19, 11)), (247.05139860725185, (5, 3, 17, 10)), (96.72736170746033, (7, 4, 19, 11)), (62.935251798561154, (2, 1, 7, 4))]
+unbalanced-exponent cases tested on the 12 widest pairs: 12240; integer x found: 0
+
+## planted_control.py
+author check on 01 c=+1: rho=2 d=1 fires=True
+author check on 01 c=-1: rho=-2 d=1 fires=True
+author check on 011 c=+1: rho=10 d=-1 fires=True
+author check on 011 c=-1: rho=-10 d=-1 fires=True
+author check on 11110111000 c=+1: rho=2363 d=-139 fires=True
+author check on 11110111000 c=-1: rho=-2363 d=-139 fires=True
+author check on 001 c=+1: rho=4 d=5 fires=False
+author check on 001 c=-1: rho=-4 d=5 fires=False
+author check on 01011 c=+1: rho=58 d=5 fires=False
+author check on 01011 c=-1: rho=-58 d=5 fires=False
+planted run exit code: 1
+FAIL C1: u=1/2 v=1/1 c=+1 m=1 n=1
+RED: TP gcd bound on 4176 cases (p <= 13, q <= 8, m,n <= 3)
+
+## interval_growth.py (first 12 lines of each block)
+same-side Farey-adjacent path pairs (p1/q1, p2/q2): |x_u - x_v|, integers inside, |D_u|, |D_v|
+  5/3, 17/10: width 247.1, integers 247, |D| = 13, 5077565; x range [64.77, 311.8]
+  7/4, 12/7: width 547.3, integers 548, |D| = 139, 7153; x range [-620.3, -72.94]
+  12/7, 53/31: width 1.757e+04, integers 17569, |D| = 7153, 40432553845953101497907; x range [-1.819e+04, -620.3]
+  17/10, 29/17: width 514.8, integers 515, |D| = 5077565, 1738366812781; x range [311.8, 826.6]
+  29/17, 41/24: width 1732, integers 1732, |D| = 1738366812781, 420491770248316829; x range [826.6, 2559]
+  41/24, 94/55: width 4648, integers 4648, |D| = 420491770248316829, 6658797337875234031939788887132653648015943; x range [2559, 7206]
+  53/31, 359/210: width 2.245e+05, integers 224531, |D| = 40432553845953101497907, 206069025839224884330447754027708281278883459415518061391702657202989192393811930037859326334037086455674629717344259
+  94/55, 147/86: width 7312, integers 7312, |D| = 6658797337875234031939788887132653648015943, 100215470057906355436149411528249268366177189165848154207107510496805; x range [7206, 1.452e+04]
+  147/86, 200/117: width 1.319e+04, integers 13186, |D| = 100215470057906355436149411528249268366177189165848154207107510496805, 13843906142389909605963912354143874961046126411871002688052392386849748
+  200/117, 253/148: width 3.089e+04, integers 30890, |D| = 1384390614238990960596391235414387496104612641187100268805239238684974821277885758485561823071, 160385570203085583881425369815310407253800742
+  253/148, 306/179: width 1.571e+05, integers 157091, |D| = 16038557020308558388142536981531040725380074231441914861140030487366628116406984037002960111771606508411323925165378029, 1020653764008253065
+  306/179, 971/568: width 4.998e+05, integers 499815, |D| = 10206537640082530653443739183893944440310645440808563978396414088089669983567300696944501053450480507985863868907427544328443955103291014267
+  359/210, 665/389: width 1.074e+07, integers 10740120, |D| = 206069025839224884330447754027708281278883459415518061391702657202989192393811930037859326334037086455674629717344259062357035629573874207
+  971/568, 1636/957: width 5.465e+05, integers 546491, |D| = 1886033537555983122219762115696030406503155357363627401024424714404014351370200803143823772217729789100077407251667873034453172097666956301
+  1636/957, 2301/1346: width 6e+05, integers 600023, |D| = 347820578866035629742713139524981101374107958298516300180416533215610691507507086250666537120440209907913385285999738738433261240183372334372
+  2301/1346, 2966/1735: width 6.618e+05, integers 661829, |D| = 6400490608033600920920153012855914561137529819552738689305048832054196281690444254315681719573065163409891006276121832059984297459337404
+  2966/1735, 3631/2124: width 7.337e+05, integers 733700, |D| = 1174973695516138092571006738085569906626908626585464282124612383546669341116369317423686603088941184972396179113496483640192707866568862
+  3631/2124, 4296/2513: width 8.18e+05, integers 817953, |D| = 21512434159853680010986024041590605772332271940140382845197139528290051919092204928407129806119208889952410446519765972403845210698169816
+  4296/2513, 4961/2902: width 9.176e+05, integers 917601, |D| = 3927069987707499748058890899570470946066041327675524145648599792638680427526263925685284468335121008466687539524677329038940433400731864
+  4961/2902, 5626/3291: width 1.037e+06, integers 1036640, |D| = 714518826697665624833959196355105783717115021915148201112994514818561903109315729273992225226469131689787075241403878949803842544118885
+
+pairs with p <= 30 whose interval traps -17 (mirror of the T_{-1} 17-cycle):
+  u = 011 (2/1, x_u = -10), v = 01011011011 (7/4, x_v = -72.94)
+  u = 011 (2/1, x_u = -10), v = 01011011011011 (9/5, x_v = -33.87)
+  u = 011 (2/1, x_u = -10), v = 01011011011011011 (11/6, x_v = -25.38)
+  u = 011 (2/1, x_u = -10), v = 01011011011011011011 (13/7, x_v = -21.69)
+  u = 011 (2/1, x_u = -10), v = 01011011011011011011011 (15/8, x_v = -19.63)
+  u = 011 (2/1, x_u = -10), v = 01011011011011011011011011 (17/9, x_v = -18.33)
+  u = 011 (2/1, x_u = -10), v = 01011011011011011011011011011 (19/10, x_v = -17.43)
+  u = 01011011011011011011011011011 (19/10, x_u = -17.43), v = 01011011011011011011011011011011 (21/11, x_v = -16.79)

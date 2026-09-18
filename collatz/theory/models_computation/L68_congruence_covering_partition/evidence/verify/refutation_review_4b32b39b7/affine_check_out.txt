@@ -1,0 +1,7 @@
+trials 20000 parity/a mismatches 0 affine identity mismatches 0 rho recurrence mismatches 0
+(3,-1) n=5: parities [1, 1, 0], a_3=2, T^3(n)=5, dips: False
+(3,-1) n=13: parities [1, 1, 0], a_3=2, T^3(n)=14, dips: False
+(3,-1) n=21: parities [1, 1, 0], a_3=2, T^3(n)=23, dips: False
+(3,-1) n=29: parities [1, 1, 0], a_3=2, T^3(n)=32, dips: False
+class 5 mod 8: rho_3 = -5 d = -1 U = ceil(rho/d) - 1 = 4
+T(2) under (3,-1) = 1 < 2: True ; class 0 mod 2: a_1 = 0, 2 > 3^0: drift-dipped at level 1

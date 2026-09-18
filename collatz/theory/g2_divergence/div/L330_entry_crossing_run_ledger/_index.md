@@ -62,12 +62,12 @@ statement: |
   [map: T; odd points in Syracuse form; runs, dwell, and hover runs
   per L329's setting]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L325
   - L329
 created: 2026-07-23T23:30:00Z
-updated: 2026-09-18T13:45:00Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger
@@ -175,77 +175,111 @@ program's obstruction]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with the three declared statement repairs (the crossing-count dichotomy; the
 landing-congruence sharpening; the (e) display in the proof's form) named in
-the statement notes. Author-recorded (tier 0). An independent
-refutation-charge whole-claim review of this claim is retained under
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]]:
-at subject revision c4f6a0b77 (the statement field, `_proof.md`,
-`evidence/_index.md` and `evidence/main.py`, with the statement fields of
-L325, L329 and the proof-cited L327 and the four standing rows) the reviewer
-(fresh-context session, Claude Fable 5.1; `report.md`) ran twelve attacks --
-the bracket regrouped by block counts on every prefix, the bracket's
-independence from distinct values, the up-entry lemma by landing-set
-construction to j = 22, the corollary's integer bracketing, the block capacity
-recounted, the crossing calculus by run detection on every odd seed below
-20000 at every threshold, the mod-3 congruence for all v <= 64, the exponent
-arithmetic in exact rationals and the (e) display's index range, the premise
-use, the consumption ledger, the author evidence with seven planted controls,
-and the checklist -- and returned **refutation-failed** with six findings,
-none a disproof, the one of substance a precision defect in the statement's
-(e) display, which summed over all j while the dwell cap is hypothesized only
-for j >= j_1; the grader (separately spawned fresh-context session,
-Claude Fable 5.1; `grade.md`) verified the extraction against the frozen
-bytes, reran both evidence modes, the reviewer's checks and the planted
-controls, re-derived the (b) corollary and the (c) crossing calculus, sized
-the (e) gap exactly with its own third-route spot-check (`grader_check.py`),
-graded the report **PASS**, and asserted tier 1 for L330 as frozen at
-c4f6a0b77 with the (e) display read in the reviewed proof's form, conditional
-on that display being repaired in place and disclosed. The repair is made at
-this landing: the statement field differs from the reviewed text at c4f6a0b77
-by exactly the (e) display repair (the hover mass of the blocks j >= j_1 is at
-most sum_{j >= j_1} 6 2^{(7/25)(j+1)} 2^{beta j} 2^{-j} < infinity, the
-finitely many blocks j < j_1 contribute finitely, so the total hover mass is
-finite), and `_proof.md` differs from the reviewed text by exactly the
-corrections the grade names -- the bottom band's count 2^{j-1} + 1 (Finding
-2), the block's coprime-3 odd capacity derived inline with the L327(b)
-citation dropped (Finding 4, the grade's condition 4), and the comparison
-sentence's normalization (Finding 3); the reviewed mathematics is unchanged,
-and `evidence/_index.md` and `evidence/main.py` are the reviewed bytes. Under
-the frozen-statement rule (a repaired statement is a new frozen statement that
-the record of the reviewed text does not warrant at any tier, as on L115's
-first record) this card stays author-recorded until a fresh blind
-refutation-charge review of the repaired statement is filed; the grade's
-tier-1 assertion is recorded on the record page and is not adopted here, and
-this card asserts no tier of its own. Findings 1 ((a)'s strict left inequality
-when both sums are infinite), 3 in its statement half ((b)'s comparison
-sentence's "of block odds" normalization, repaired in the proof only) and 5
-((c)'s "<" where "<=" holds at v = 1) are statement wording defects left as
-reviewed and stand as findings on the record page. The reviewer disclosed one
-exposure: after every attack had run, a diff of the extraction's
-`evidence/_index.md` against the frozen file showed the removed
-`evidence/verify/` paragraph describing the earlier retained harness; the
-grade ruled it immaterial by the content test (nothing in the report could
-only have come from it, and neither the direction of any attack nor the
-strength of the refutation charge followed it), and the record page states the
-exposure and the ruling. L325 and L329 are consumed as the record reads them
-(the mod-3 lemma in (b) and (d); the hover count cap in (e)) and read tier 1
-with no stale mark in the live ledger at this landing; L327 is not consumed.
-The earlier fresh-context harness retained under
+the statement notes. Tier 1 on a filed record: the whole statement as
+repaired, the proof and the evidence at revision `4b32b39b7` survived an
+independent fresh-context refutation-charge review (reviewer: fresh-context
+session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by
+a separately spawned fresh-context grader (Claude Fable 5.1), distinct from
+author and reviewer, whose grade states that this PASS is the tier-1
+acceptance of L330 as frozen at `4b32b39b7` (the statement field,
+`_proof.md`, `evidence/_index.md` and `evidence/main.py`); the record --
+report, grade, the reviewer's legs, six planted controls and two probes with
+the copies they ran, and the grader's third-route check -- is retained under
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, the grade's five conditions and the dependency rows
+as read and as live; this card records the tier citing that grade
+(`grade.md`) and the report (`report.md`) and asserts none of its own. The
+review ran fourteen attacks -- the run mass by block histogram and the
+bracket on 200 random seeds, the infinite-total edge of (a), the up-entry
+inequalities in closed form to j = 400 and on random x_0 to j = 200, the band
+count against the exact maximum, the gloss units, U_j on 67 orbits, the
+crossing calculus on synthetic divergent-shape sequences and on real orbits
+cut after their last upward crossing, never-skip strictness, the mod-3
+residue table for v <= 60, the exponent and tail certificates, premise
+fidelity, and the author evidence with six planted falsehoods (each caught)
+and two probes -- by a route structurally distinct from the author's; the
+grader reran the evidence, the legs and the planted controls and re-derived
+the (b) corollary, the (e) tail, the (c) crossing calculus, the (a) bracket
+and (d) by its own routes. Seven findings, none load-bearing, none applied,
+recorded on the record page and as a Roadmap item here. Findings 1 to 4 are
+statement wording and display defects, disclosed here as the grade's
+condition 1 requires: (a)'s strict "(1/2) M < S" fails for whole-orbit
+totals when both are infinite, as on every eventually periodic orbit (the
+non-strict bracket, the strict form for finite M and the "iff" hold); (b)'s
+gloss "1/6 of block odds" has the wrong unit (2^{j-1}/3 is about 1/6 of the
+block's 2^j integers and 1/3 of its odd integers; the bound and the "half"
+ratio are correct); (c)'s "< (3x+1)/2" should be "<=" (equality at v = 1;
+the conclusion x_1 < 2^{j+1} survives); and (c) leaves "crossing" undefined
+(the consecutive-odd-point reading is the one consistent reading) and
+misplaces "up to the initial position" (the correction relates #excursions
+and U_j to #downward crossings). Finding 5 is informational ((b)'s "+1 for a
+multiple of 3" is never needed, an entry-from-below being == 2 (mod 3)), and
+Findings 6 and 7 concern the evidence (two assertions that cannot fail; the
+`evidence/_index.md` rerun line assuming the repository environment). The
+acceptance covers the statement field, [_proof.md](_proof.md),
+`evidence/_index.md` and `evidence/main.py` as they stand at `4b32b39b7`,
+which are the current bytes: `git diff 4b32b39b7` on this folder shows only
+this card's `tier:` line, `updated:` stamp, Standing and Roadmap, the
+description and standing prose of `evidence/verify/_index.md`, the generated
+`verify/` row and `updated:` stamp of `evidence/_index.md`, and the added
+record; any edit to the statement field, the wording repairs above included,
+is a new subject needing its own review, disclosed here when made. The
+grade's condition 2: L325 and L329, consumed as the record reads them
+(L325(a) distinct values and L325(b) the mod-3 lemma in (b) and (d); L329's
+setting and its (e) hover count cap in (e), its (f) cited descriptively),
+read tier 1 with no stale mark in the live ledger at this landing, as at
+`4b32b39b7`; a grade written conditional on a premise's tier is governed by
+its condition, so the acceptance is in force from this landing in the order
+L325, L329, then L330; if either premise later falls to tier 0 for want of a
+retained record this acceptance stays in force and this card discloses the
+premise's live standing; if either is refuted or its proof fails, L330
+becomes stale. L343 is named in the proof as consumed nowhere and the review
+confirmed it; L327 is not cited in the proof. The reviewer disclosed one
+exposure: after every attack and finding was fixed, a diff of the extraction's
+`evidence/_index.md` against the frozen file printed the cut
+`evidence/verify/` paragraph, which recounts the earlier harness leg and the
+graded review at `c4f6a0b77` with its verdict and grade words and its tier
+remark; the grade ruled it immaterial by the content test (nothing in the
+report could only have come from those lines, and neither the direction of
+any attack nor the strength of the refutation charge followed them), and the
+record page states the exposure and the ruling. The earlier graded review of
+the text before the (e) display repair is retained under
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]]
+(subject revision `c4f6a0b77`; verdict refutation-failed; grade PASS with
+tier 1 asserted for the reviewed text conditional on the display repair,
+which was made at the `4b32b39b7` landing and is declared in the statement
+notes); under the frozen-statement rule that record left this card
+author-recorded until the repaired statement was reviewed afresh, which the
+record above is. The earlier fresh-context harness retained under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|evidence/verify/]]
-(`main.py`) is a leg without a report and confers no tier; the standing rests
-on the proof, the evidence, and the filed record.
+(`main.py`) is a leg without a report and confers no tier. No Lean
+declaration exists for this claim in this tree; tier 2 is not in question.
 
 ## Roadmap
 
-- [ ] Tier 1: a fresh blind refutation-charge review of the statement
-  as it now stands (the (e) display in the proof's form), under the
-  verification contract, with its report (subject revision, paths,
-  scope, verdict, independence section, parts (a)-(e)) and a distinct
-  grader's grade retained under `evidence/verify/`. The graded review
-  at c4f6a0b77 under `evidence/verify/refutation_review_c4f6a0b77/`
-  (verdict refutation-failed; grade PASS, tier 1 conditional on the
-  repair made at that filing) covers the reviewed text, not the
-  repaired statement; the retained reviewer harness under
-  `evidence/verify/` is a leg, not a report.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, fourteen attacks and verdict refutation-failed,
+  the reviewer's legs, six planted controls and two probes with the
+  copies they ran, the grader's third-route check, and the grade PASS by
+  a grader distinct from author and reviewer, the tier-1 acceptance of
+  the statement as repaired at `4b32b39b7`. The graded review at
+  `c4f6a0b77` under `evidence/verify/refutation_review_c4f6a0b77/`
+  covers the text before the (e) display repair; the retained reviewer
+  harness under `evidence/verify/` is a leg, not a report.
+- [ ] The review's wording findings, each an edit to a reviewed byte of
+  the statement field that refreezes the statement and needs its own
+  review, disclosed in Standing when made: state (a)'s bracket with "<="
+  on the whole-orbit totals or for every finite initial segment
+  (Finding 1); state (b)'s gloss in one unit (Finding 2); write "<=" for
+  "the next odd point is < (3x+1)/2" in (c) (Finding 3); define a
+  crossing as between consecutive odd points and attach "up to the
+  initial position" to the crossing-count dichotomy rather than to
+  U_j = #excursions (Finding 4). Finding 5's sharper supply (about
+  2^{j-1}/6) is unclaimed; Findings 6 and 7 (two evidence assertions that
+  cannot fail; the `evidence/_index.md` rerun line) are evidence notes.
+  None affects the verdict.
 - [ ] Mint both bands' entry caps: the walled LP door's positive
   residue is a harness that closes the moment BOTH are minted
   (either band alone leaves the LP unbounded).

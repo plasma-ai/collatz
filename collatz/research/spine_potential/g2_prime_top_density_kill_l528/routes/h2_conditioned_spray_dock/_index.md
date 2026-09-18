@@ -63,7 +63,7 @@ the H2 hypothesis must enter through a non-budget channel.
    deterministic evidence leg). With 3 it yields: the count cap is
    implied by the reciprocal-sum floor restricted to H2 germs.
 5. HELD — the floor program's reduction on distinct-value orbits:
-   [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a) (tier 0) +
+   [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]](a) (tier 1) +
    [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]] (tier 0;
    at a9fa24a6a it read tier 1) firing
    [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]](f)

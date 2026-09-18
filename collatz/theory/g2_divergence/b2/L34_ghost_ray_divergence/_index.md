@@ -44,12 +44,12 @@ statement: |
   the N-part is the genuine shortcut map T(n) = n/2 (n even),
   (3n+1)/2 (n odd); the ghost part is abstract, not arithmetic]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L32
   - L33
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:15:24Z
 ---
 
 # theory/g2_divergence/b2/L34_ghost_ray_divergence
@@ -158,58 +158,121 @@ L34 as the divergence-face witness of its statistics no-go: the
 ghost-ray member whose sparse divergent ray the class-A axioms cannot
 see]].
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md). Part (d) is
-asserted only in the repaired, u-dependent form; the original uniform
-form is refuted (walled door, counterexample preserved). The no-go of
-part (c) is scoped honestly: it kills proofs from Terras/Korec-grade
-statistics, not proofs consuming Tao-grade or backward-tree inputs --
-that boundary lives on the dormant door. The claim is recorded by its
-author (tier 0). This card describes a fresh-context refutation review
--- the filed statement audited clause-for-clause against the row of
-record (the repair declaration confirmed complete; d_0 = 4 an
-explicitization, not drift), every load-bearing constant re-derived by
-hand ((5/4)^9 and (9/8)^17 against e^2, the ghost-count and block-growth
-budgets, the (1, 1, 0) arithmetic to (60, 1, 60)), the depends_on edges
-(L32, L33) checked for circularity, the evidence's negative control
-confirmed firing on the exact 3,689-point count, and four original
-attacks (an independent recount of the counterexample ray by direct
-iteration; a boundary probe at the untested near-degenerate word u =
-0^31 1^53, ratio ~ 1.00209, which obeyed the repaired u-dependent bound
-while independently confirming non-uniformity on a fresh word; the (1,
-1, 0) instance pushed to N = 10^8, two decades beyond the evidence
-sweep; a load-bearing-condition probe confirming the non-expanding word
-(1, 0) stays bounded, so 3^a > 2^p is necessary) -- that failed to
-refute the claim. The review's two precision findings are folded in:
-part (d)'s general non-uniformity argument, which the filed proof had
-compressed to the upper-bound blow-up plus one breach, is now carried in
-full (the Theta_u(log N) lower bound via ceiling-drift control, and the
-explicit per-budget breach via the dips of zeros-first words, both
-machine-checked exactly on the counterexample word), and a slack
-constant in the (1, 1, 0) instance is tightened to the derived value (+3
-for +4, propagated through the evidence). A follow-up mutation pass
-confirmed the harness's teeth (an exact-count mutant fails red) and
-surfaced one more finding, also folded: a construction-corrupting mutant
-(ceil -> floor in the ray step) could hang the count loop rather than
-fail red, so the enumeration loops now fail fast on a non-increasing
-block start -- the signature of that corruption class. No record of that
-review (revision, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+**Standing.** Proved at tier 1 by the self-contained argument in
+[_proof.md](_proof.md). Part (d) is asserted only in the repaired,
+u-dependent form; the original uniform form is refuted (walled door,
+counterexample preserved). The no-go of part (c) is scoped honestly: it
+kills proofs from Terras/Korec-grade statistics, not proofs consuming
+Tao-grade or backward-tree inputs -- that boundary lives on the dormant
+door. The whole statement survived an independent fresh-context
+refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
+session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
+by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
+from author and reviewer; the record is retained under
+[[theory/g2_divergence/b2/L34_ghost_ray_divergence/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, the grade's three conditions, and the
+dependency rows as read and as live. The review ran eleven attacks: the
+part-(a) budgets re-derived by the certificate route ((5/4)^9 >= e^2
+against a different rational bound on e) and checked at every jump point
+of the ghost count to 10^40 (the supremum of count^2/N is 25/21 at
+N = 21); Ax3 split into the ghost part and the integer part, the latter
+confirmed without Lemma M by the Terras bijection to k = 12 and
+brute-forced from the integer orbits for every N <= 16,384 and every
+admissible word (worst deviation 1.200 sqrt N against 12); Ax2 exactly
+along the ray; the class definition's side conditions; parts (b) and (c)
+as written; part (d)'s divergence, Theta_u(log N) count and
+non-uniformity chain re-derived, the dip recurrence and drift checked
+exactly on five zeros-first words, and explicit breaches computed at the
+proof's own N on two words this card never used (0^31 1^53: 5,378 ghost
+points at N = 2,615 against 60 sqrt N ~ 3,068; 0^389 1^665: at least
+26,764 at N = 124,549 against 10 sqrt N ~ 3,529); the (1, 1, 0) instance
+at every jump point to 10^30 (count <= 5.72 sqrt N against 60); the
+0^7 1^12 recount by a fixed-horizon route (exactly 3,689, every cyclic
+phase breaching 1,000); the evidence program rerun in both modes with
+eight planted controls; and the premise fit against L32's and L33's
+statement fields. The grader re-derived the part-(a) budgets at every
+integer N <= 10^7 and the non-uniformity argument on a word neither
+author nor reviewer used (0^4 1^7), computed the exact 0^31 1^53 count at
+the proof's N (5,378, the reviewer's prefix bound being the full count),
+reproduced 3,689 by a third route, reran the evidence and the reviewer's
+leg, verified the eight planted-control diffs against the frozen
+`main.py` and reran P5, and found every contract part present and the
+independence record clean. Five findings, none load-bearing and none a
+defect in any clause of the statement or in the proof, recorded on the
+record page and not applied: the statement's connective "so no constants
+uniform in u are possible" in part (d) attaches a true, proved conclusion
+to the blow-up of an upper-bound constant, which does not by itself imply
+it -- the proof's lower-bound and breach argument does (Finding 1); the
+proof's intermediate block count in part (d) is negative when
+2^(p-a) N < 4, where the true count is 0, while the displayed final bound
+is correct for every N >= 1 (Finding 2); leg 3 of `evidence/main.py`
+checks the part-(a) ghost budget on a sweep that skips the supremum at
+N = 21, so a planted control lowering the budget from 9 sqrt N to
+1 sqrt N still passes, the constant 10 being carried by the analytic
+proof and by the reviewer's and grader's jump-point and all-N checks
+(Finding 3); the statement leaves the ghost parity assignment and the
+phase of u implicit, with proof, evidence and recount agreeing and no
+clause depending on it (Finding 4); the evidence index's runtime figures
+are optimistic on current hosts (Finding 5). The grade's PASS is the
+tier-1 acceptance: this card cites the grade (`grade.md`) and the report
+(`report.md`) and asserts no tier of its own. It applies to the statement
+field, [_proof.md](_proof.md), `evidence/_index.md` and
+`evidence/main.py` as they stand at `4b32b39b7`, and the current text is
+the reviewed text: `git diff 4b32b39b7` on this folder shows this card's
+`tier:` line, `updated:` stamp, Standing and Roadmap, the `verify/` row
+and `updated:` stamp in `evidence/_index.md`, and the added
+`evidence/verify/` record, nothing else. Any repair from the findings is
+an edit to a reviewed byte, disclosed here when made or reviewed on its
+own. The grade's first condition: the two premises L32 (the class
+definition and its derived statistics, consumed in part (c)) and L33
+(Lemma M's j = 1 form, load-bearing in the Ax3 budgets) were accepted at
+their own records (`evidence/verify/refutation_review_01e88d5a0/` on L32,
+`evidence/verify/refutation_review_c4f6a0b77/` on L33) before this
+acceptance, and stood at tier 1 with no stale mark in the live ledger at
+this filing; if either later falls to tier 0 for want of a retained
+record rather than by refutation, this acceptance stays in force and this
+card discloses the premise's live standing. L35 is cited only in the
+proof's Honesty notes, is not a dependency and carries no step of
+(a)-(d). An earlier review described on this card through `4b32b39b7`
+(the statement audited clause for clause against the row of record, every
+load-bearing constant re-derived by hand, the depends_on edges checked
+for circularity, the negative control confirmed on the exact 3,689-point
+count, four original attacks -- a recount of the counterexample ray by
+direct iteration, a boundary probe at u = 0^31 1^53, the (1, 1, 0)
+instance pushed to N = 10^8, and the non-expanding word (1, 0) shown
+bounded -- and two precision findings folded into the proof and evidence,
+with a mutation pass that made the enumeration loops fail fast on a
+non-increasing block start) left no retained record and conferred no
+tier; the text it described is part of what this record reviewed. No
+Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 Nothing mathematical is open on this claim itself: the repaired no-go, the
-described scrutiny, and both run-to-answer doors
+filed review, and both run-to-answer doors
 ([[research/g2_divergence/b2/ghost_ray_divergence_l34/doors/uniform_robustness/_index|uniform_robustness]]
 walled by exact counterexample;
 [[research/g2_divergence/b2/ghost_ray_divergence_l34/doors/ghost_under_stronger_axioms/_index|ghost_under_stronger_axioms]]
 dormant, resolved off-page in both directions) are folded into the standing
-prose. Open:
+prose.
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, eleven attacks and verdict refutation-failed,
+  the reviewer's program and eight planted controls with their outputs,
+  the grader's spot check, and the grade PASS by a grader distinct from
+  author and reviewer, its three conditions met at filing.
+- [ ] The review's recommendations, each an edit to a reviewed byte to be
+  disclosed on the standing line when made or reviewed on its own:
+  replace the "so" connective in statement (d) with wording that names
+  the mechanism, for example "and, by the dips of zeros-first words, no
+  constants uniform in u are possible" (Finding 1; a statement edit moves
+  the bytes off the reviewed subject); guard the intermediate block-count
+  sentence of the proof's part (d) for 2^(p-a) N < 4 (Finding 2); check
+  the part-(a) budgets in leg 3 of `evidence/main.py` at every ghost size
+  d_i rather than on a sweep (Finding 3); refresh the runtime figures in
+  `evidence/_index.md` (Finding 5). None affects the verdict.
 
 ## Research
 

@@ -35,7 +35,7 @@ live ledger read at writing time. The posed mint (the repaired F2
 restatement) remains to be made.
 Composition note: the three readings that share `1/(log2 3 − 1)` are not
 independent — they are one budget read three ways. The archimedean growth
-budget is exact and already held (L31(i)–(ii) log accounting, tier 0;
+budget is exact and already held (L31(i)–(ii) log accounting, tier 1;
 L521's IDENTITY, tier 0; L11's affine-block mechanism, tier 0), and each
 reading spends it against a different 2-adic demand: entry depth here,
 block divisibility on

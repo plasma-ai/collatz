@@ -1,0 +1,11 @@
+--- a/util/first_dip.py
++++ b/util/first_dip.py
+@@ -163,7 +163,7 @@
+         if lo is not None and lo <= 0:
+             lo = 0
+         if lo == 0 or (lo is not None and up is not None
+-                       and up >= lo - 1):
++                       and up >= lo - 2):
+             return hb.A1 if last else hb.A0
+         if lo is None and up is None:
+             return hb.DEAD

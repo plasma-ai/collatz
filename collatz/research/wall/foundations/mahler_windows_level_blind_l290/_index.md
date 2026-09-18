@@ -8,7 +8,7 @@ desc: |
   empirical-limit statistics V(s) -- together with positivity of the
   integer trace, which nu_7 shows measure-side hypotheses cannot
   supply. The other door seeks independent adversarial verification
-  of L290 with L289; both stand at tier 0 until then.
+  of L290 with L289 (tier 1); L290 is tier 0 until then.
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z

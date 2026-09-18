@@ -1,0 +1,26 @@
+--- M1 charter branch class 4->2: exit 1
+      [FAIL] [C] (b) odd preimage iff == 2 (mod 6)
+    FAILURES (1 of 14 checks): [C] (b) odd preimage iff == 2 (mod 6)
+--- M2 ray sum without +1: exit 1
+      [FAIL] [C] (c) ray-sum identity at 5 values of x
+      [FAIL] [Cm] (c) ray-sum identity at 5 values of x
+    FAILURES (2 of 14 checks): [C] (c) ray-sum identity at 5 values of x, [Cm] (c) ray-sum identity at 5 values of x
+M3 sed did not apply
+--- M3 cycles classified as members: exit 1
+      [FAIL] [Cm] mixed membership: nonmembers exist in range -- 0 nonmembers <= 4000
+    FAILURES (1 of 14 checks): [Cm] mixed membership: nonmembers exist in range
+--- M4 landing with wrong sign: exit 1
+      [FAIL] [C] (d) exit at step v2(n)+1, units forever after
+      [FAIL] [Cm] (d) exit at step v2(n)+1, units forever after
+    FAILURES (2 of 14 checks): [C] (d) exit at step v2(n)+1, units forever after, [Cm] (d) exit at step v2(n)+1, units forever after
+--- M5 (a) leg compares against a wrong odd number (teeth check on the cousin, where membership is mixed): exit 1
+      [FAIL] [Cm] (a) membership = membership of odd part
+    FAILURES (1 of 14 checks): [Cm] (a) membership = membership of odd part
+--- M6 cousin map replaced by 3n+1 (mixedness leg must fail): exit 1
+      [FAIL] [Cm] (b) odd preimage iff == 2 (mod 6)
+      [FAIL] [Cm] 5 and 17 are on cycles avoiding 1
+      [FAIL] [Cm] mixed membership: nonmembers exist in range -- 0 nonmembers <= 4000
+    FAILURES (3 of 14 checks): [Cm] (b) odd preimage iff == 2 (mod 6), [Cm] 5 and 17 are on cycles avoiding 1, [Cm] mixed membership: nonmembers exist in range
+--- M7 step cap 20 (must raise, not classify): exit 1
+        raise RuntimeError(f"orbit of {n} unresolved after {max_steps} steps")
+    RuntimeError: orbit of 27 unresolved after 20 steps

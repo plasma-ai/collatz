@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -277,7 +277,7 @@
+             d = two_j1 - m ** a2[cc]
+             rn = rho2[cc]
+             if d < 0 and rn < 0:
+-                U = -(rn // (-d)) - 1
++                U = -(rn // (-d))
+                 if U >= 1:
+                     pieces += 1
+                     if first_piece is None:

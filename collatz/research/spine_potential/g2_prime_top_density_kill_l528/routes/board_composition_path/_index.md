@@ -54,7 +54,7 @@ witnessed twice (a full verification pass and a second disjoint
 re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
-their pages) plus the DIV band it cites (L325 tier 1, L343 and L330 tier 0;
+their pages) plus the DIV band it cites (L325 and L330 tier 1, L343 tier 0;
 L343 read tier 1 at a9fa24a6a); nothing in it leans on a refuted-as-stated
 clause.
 
@@ -126,7 +126,7 @@ entry 1.
    `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus `x_p → ∞` gives
    `R_p → ∞` — never cofinally tame in L393's own definition, on tier-0
    ground, with no second clock anywhere.
-5. **HELD — L343 (tier 0; at a9fa24a6a it read tier 1) + L330 (tier 0) +
+5. **HELD — L343 (tier 0; at a9fa24a6a it read tier 1) + L330 (tier 1) +
    L341 (tier 0), the DIV artillery.** Dwell caps on distinct-values
    orbits, the run-mass identity, the single-residual reduction (FLOOR from
    Σ_j j·R_j·2^{-j} < ∞); L341's census core proved, analytic clauses at
@@ -277,7 +277,7 @@ defect in this map, never in the cited rows.
 The seam link (entry 4) is sign-free assembly. The DIV face is sign-light
 and ghost-answering:
 its mechanism consumes integer block occupancy and residue rigidity — input
-the ghost ray (L34, tier 0) lacks. The +1 enters the path exactly twice: the
+the ghost ray (L34, tier 1) lacks. The +1 enters the path exactly twice: the
 v2(x+1) toll distribution on the SAT branch (the twin runs on the v2(x−1)
 borrow ledger; L146/L147, tier 0, exhibit what consumption means), and the
 +1-carry provenance of b in the −b/D digit ledger on the DEEP branch (L568's

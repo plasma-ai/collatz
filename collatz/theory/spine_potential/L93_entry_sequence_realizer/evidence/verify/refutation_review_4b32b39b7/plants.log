@@ -1,0 +1,14 @@
+P1 connector default c=v_1             mode=--quick exit=1  CAUGHT  | AssertionError: ((1, 2), (10, 20), 0, 14)
+P1 connector default c=v_1             mode=full    exit=1  CAUGHT  | AssertionError: ((1, 2), (10, 20, 40), 0, 14)
+P2 floor instead of ceil for m_i       mode=--quick exit=1  CAUGHT  | AssertionError: ((1, 2), (10, 20), 0, 10)
+P2 floor instead of ceil for m_i       mode=full    exit=1  CAUGHT  | AssertionError: ((1, 2), (10, 20, 40), 0, 10)
+P3 wrong rho (extra factor 2)          mode=--quick exit=1  CAUGHT  | AssertionError
+P3 wrong rho (extra factor 2)          mode=full    exit=1  CAUGHT  | AssertionError
+P4 wrong class residue (+2^e)          mode=--quick exit=1  CAUGHT  | AssertionError: ([1], 3, 1)
+P4 wrong class residue (+2^e)          mode=full    exit=1  CAUGHT  | AssertionError: ([1], 3, 1)
+P5 depth sign error                    mode=--quick exit=1  CAUGHT  | AssertionError: ((1, 2), (10, 20), 0, 1)
+P5 depth sign error                    mode=full    exit=1  CAUGHT  | AssertionError: ((1, 2), (10, 20, 40), 0, 1)
+P6 exit compares q-1 instead of q      mode=--quick exit=1  CAUGHT  | AssertionError: broken connector not detected
+P6 exit compares q-1 instead of q      mode=full    exit=1  CAUGHT  | AssertionError: ((1, 2, 2, 1), (7, 15, 33, 60), 'exit', 4)
+P7 entry >= without +1                 mode=--quick exit=0  NOT CAUGHT  | L93 evidence: ALL CHECKS PASS
+P7 entry >= without +1                 mode=full    exit=0  NOT CAUGHT  | L93 evidence: ALL CHECKS PASS

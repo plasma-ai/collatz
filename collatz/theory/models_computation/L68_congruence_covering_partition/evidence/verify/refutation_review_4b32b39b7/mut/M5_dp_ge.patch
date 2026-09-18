@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -198,7 +198,7 @@
+         nxt = {}
+         for a, w in ways.items():
+             for a1 in (a, a + 1):
+-                if (1 << j) > m ** a1:
++                if (1 << j) >= m ** a1:
+                     g[j] += w
+                 else:
+                     nxt[a1] = nxt.get(a1, 0) + w

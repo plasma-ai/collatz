@@ -1,0 +1,21 @@
+  [ok] schedule base q_0 = 78007953752 exactly
+  [ok] e-enclosures certified: E_LO < e < E_UP = (1649/1000)^2, and 1648^2 = 2715904 < 2718281 (so EH_LO < e^{1/2} < EH_UP)
+  [ok] (i) [27] identity sum 1/R_j == 3 (y_p - x_0) at every p <= 41, y strictly increasing, values distinct
+  [ok] (i) [27] packing cap on data, lower enclosure: P_p^6 <= E_LO^3 p at every p
+  [ok] (i) [27] dwell-count ledger at V in {0, 1, 2}, every p
+  [ok] (i) [703] identity sum 1/R_j == 3 (y_p - x_0) at every p <= 62, y strictly increasing, values distinct
+  [ok] (i) [703] packing cap on data, lower enclosure: P_p^6 <= E_LO^3 p at every p
+  [ok] (i) [703] dwell-count ledger at V in {0, 1, 2}, every p
+  [ok] (ii) 6x identity 2000 * 4947 == 6 * 1000 * 1649
+  [ok] (ii) cover certificate 6^{5/6}/c < 9/10 as 6^5 1000^6 10^6 < 4947^6 9^6
+  [ok] (ii) kill A = 1000/4947, j_0 = 1 at explicit p* = 2
+  [ok] (ii) kill A = 9/10, j_0 = 1 at explicit p* = 73
+  [ok] (iii) one-mark-ahead band fires at M* = 2 exactly and at every M in [2, 60]
+  [ok] (iii) two-marks-ahead does NOT fire at any M <= 60, with certified asymptotic margin 6^{5/6} > 445/100 > 326/100 > g(6)
+  [ok] (iv) decade one-mark-ahead band ALSO fires, at K* = 2 exactly and every k in [2, 55] (stretch-resolved, not a spacing threshold)
+  [ok] (iv) decade two-marks-ahead does NOT fire at any k <= 54
+  [ok] (iv) certified overshoot brackets g(6) > 3 > g(10) (per-term 6th-power comparisons) and the geometric identity behind g
+  [ok] (v) value-band peak-dwell dies by counting at every mark: 10 q_m > 2^{u_m} + 1, all m <= 60
+  [ok] (v) odd-harmonic upper sum strictly below the packing shadow at p in [10, 100, 10000] (via 4944 = 3 * 1648)
+  [ok] (v) 703 exhibit: the R <= 1 dwell set has exactly 12 steps, all values distinct, spanning a factor > 100
+ALL CHECKS PASS (20 checks)

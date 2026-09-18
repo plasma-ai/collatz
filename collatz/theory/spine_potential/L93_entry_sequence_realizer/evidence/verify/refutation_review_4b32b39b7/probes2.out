@@ -1,0 +1,18 @@
+Probe 1: positive n_0 in the exact-U class with a non-positive orbit value INSIDE the window
+  (a,b)=(3,-5) V=(1,) d=(1,) x_W=5 n0=1 (class mod 4); window orbit = [1, -1]
+     entry depth at block 0 = 2 >= m_1*sigma+1 = 2 > d_1 = 1: True
+  (a,b)=(3,-7) V=(1,) d=(1, 2) x_W=7 n0=3 (class mod 64); window orbit = [3, 1, -1, -5, -11]
+     entry depth at block 0 = 2 >= m_1*sigma+1 = 2 > d_1 = 1: True
+  (a,b)=(3,-7) V=(1, 2) d=(1,) x_W=35 n0=3 (class mod 16); window orbit = [3, 1, -1]
+     entry depth at block 0 = 5 >= m_1*sigma+1 = 4 > d_1 = 1: True
+  (a,b)=(3,-7) V=(1, 2) d=(2,) x_W=35 n0=3 (class mod 16); window orbit = [3, 1, -1]
+     entry depth at block 0 = 5 >= m_1*sigma+1 = 4 > d_1 = 2: True
+  (a,b)=(3,-7) V=(1, 2) d=(3,) x_W=35 n0=3 (class mod 16); window orbit = [3, 1, -1]
+     entry depth at block 0 = 5 >= m_1*sigma+1 = 4 > d_1 = 3: True
+  (a,b)=(3,-11) V=(1,) d=(1,) x_W=11 n0=3 (class mod 4); window orbit = [3, -1]
+     entry depth at block 0 = 3 >= m_1*sigma+1 = 2 > d_1 = 1: True
+Probe 2: gap=(2,): entry1=7 (exact m1*sigma+min(g1,v1) = 7 if g1!=v1), exit depth at q1=1 (v_1=1), entry2=11 >= 10
+Probe 2: gap=(1, 1): entry1=8 (exact m1*sigma+min(g1,v1) = 7 if g1!=v1), exit depth at q1=2 (v_1=1), entry2=12 >= 10
+Probe 2: gap=(1, 2, 3): entry1=10 (exact m1*sigma+min(g1,v1) = 7 if g1!=v1), exit depth at q1=4 (v_1=1), entry2=11 >= 10
+Probe 2: gap=(3, 1): entry1=7 (exact m1*sigma+min(g1,v1) = 7 if g1!=v1), exit depth at q1=1 (v_1=1), entry2=12 >= 10
+Probe 2: gap=(2, 2): entry1=7 (exact m1*sigma+min(g1,v1) = 7 if g1!=v1), exit depth at q1=1 (v_1=1), entry2=11 >= 10

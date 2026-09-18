@@ -1,0 +1,11 @@
+--- evidence/main.py@4b32b39b7
++++ plants/p6_half.py
+@@ -295,7 +295,7 @@
+     top = max(dwells)
+     for length in range(2, top + 2):
+         count = sum(1 for d in dwells if d >= length)
+-        law_ok &= count <= Fraction(2**j, 2 ** e_min(length)) + length
++        law_ok &= count <= Fraction(2**(j-1), 2 ** e_min(length)) + length
+     star = l_star(j)
+     hover_count = sum(1 for d in dwells if d >= star)
+     hover_ok &= hover_count <= star

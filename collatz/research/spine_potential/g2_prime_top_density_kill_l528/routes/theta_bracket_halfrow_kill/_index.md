@@ -146,7 +146,7 @@ envelope. Sign-site: the envelope's positive Mersenne carry; firing
 consumes L260(T1) (tier 0) on the plus lane. Twin answered by
 composition: the θ-bracket class is aperiodic while the twin's standing
 countermodels are periodic — the twin-transportability pre-kill does
-not fire. Ghost (L34, tier 0): dies upstream at the exact hop law (no
+not fire. Ghost (L34, tier 1): dies upstream at the exact hop law (no
 cylinder structure, no L260(T1) input). Covariance: the deciding
 inequality is not scale-covariant (the +2 and the integer carry break
 scaling); the carry's orientation flips the seed on the twin.

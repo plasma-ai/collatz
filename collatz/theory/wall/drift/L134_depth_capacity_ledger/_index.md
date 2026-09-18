@@ -61,10 +61,10 @@ statement: |
   arrival schedule, and asserts nothing about which spans occur;
   the bound is germ-relative (strength varies with q, |r|)
 status: proved
-tier: 0
+tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/wall/drift/L134_depth_capacity_ledger
@@ -136,41 +136,105 @@ depth-capacity ledger as the drift family's accounting backbone:
 span-local pricing that forces nothing by itself — the occurrence
 law is the open door]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)). Machine evidence
-green in quick and full modes: the span identity on all sampled
-spans of long rides, the depth cap on a germ grid, the ledger at
-thousands of span-x-germ instances, the packing majorization on
-pre-periodic spans with the repeated-value negative control and the
-ride-of-3 equality case (P_S = C(3) = 128/81 attained exactly --
-the cap is sharp on a real span), every (iv) certificate as an
-exact integer or rational comparison including the base-balance
-identity computed from the orbit itself, and the 5x+1 mirror
-identity. Recorded by its author (tier 0). This card describes a
-fresh-context refutation review that re-derived clauses (i)-(v) from
-scratch with every (iv) certificate digit-exact, re-ran the evidence
-green with both risk-direction mutations caught, and pressed three
-attack legs without refutation: a transport grid of roughly 23000
-span-x-germ instances including a 128-bit giant and the 5x+1 mirror;
-scope controls confirming the base balance is exactly 1, that a
-repeated-value span VIOLATES the cap (16/9 > 40/27, so distinctness is
-load-bearing), that odd-rich evasion at every depth excludes no schedule
--- exactly as (v) says -- and that germ-uniformity readings are refused;
-and an original equality-seam leg showing the ledger display is attained
-with zero slack at EVERY span (an RHS-1 strengthening is refuted), the
-packing cap is attained exactly on the ride of 3, and the de-logged log
-shape holds float-free to k = 1500. One statement-vs-proof note stands:
-the stated log shape log P_S <= 1/2 + (1/6) log k_S is a benign
-weakening of the proof's sharper log(k_S - 1) form -- the statement is
-the committed claim and the slack direction is safe. No record of that
-review (revision, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+**Standing.** Proved at tier 1 (see [_proof.md](_proof.md)). Machine
+evidence green in quick and full modes: the span identity on all sampled
+spans of long rides, the depth cap on a germ grid, the ledger at thousands
+of span-x-germ instances, the packing majorization on pre-periodic spans
+with the repeated-value negative control and the ride-of-3 equality case
+(P_S = C(3) = 128/81 attained exactly -- the cap is sharp on a real span),
+every (iv) certificate as an exact integer or rational comparison including
+the base-balance identity computed from the orbit itself, and the 5x+1
+mirror identity. The whole statement survived an independent fresh-context
+refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
+session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS**
+by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
+from author and reviewer; the record is retained under
+[[theory/wall/drift/L134_depth_capacity_ledger/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency row read. The review
+re-derived all five clauses -- the span identity (i) by telescoping,
+checked integer-cleared on 8000 random spans of 400 random orbits; the
+ledger (ii) from the valuation bound and the triangle inequality on 2556
+random span x germ instances with r of either sign and r = 0, the 990
+equality instances of the author's grid located (all at n_{t2} = 1 with
+q - r = 2^{d2}); the packing majorization and both caps of (iii) with the
+equality case (ride of 3, P_S = C(3) = 128/81), both negative controls, a
+search over about 18000 random spans finding no distinct-odd span above the
+cap, and the harmonic chain exact to a = 399 with the display to k = 200000
+(minimum slack 0.2123, natural log); every (iv) certificate recomputed from
+the rates; and the 5x+1 mirror on 2000 random spans -- reran the author
+evidence in both modes and planted five controls on it, each caught; the
+grader re-derived the two load-bearing steps by hand and by its own program
+(exact arithmetic except the final log scans), confirmed the extraction
+against the frozen revision, reran the evidence, the reviewer's code and
+the planted controls, and ran the content test for independence. Seven
+findings, none load-bearing: the Scope sentence "a cycle-containing span
+has repeated odd values" is not literally true -- the span [109, 113) of
+the 27-orbit contains a traversal of the trivial cycle with the single odd
+value 1, and the cap holds there with equality -- while (iii) itself
+carries the correct distinctness hypothesis (Finding 1, minor); the proof's
+(iv)(c) cites (iii)'s conditional second bound where the unconditional
+one-line floor argument is meant (Finding 2, minor, presentation);
+"pre-periodic part" is defined in the proof, not the statement, and the
+evidence docstring's "before cycle entry" is imprecise for a leg that is
+conservative and checks distinctness explicitly (Finding 3, minor); a
+planted cap 2i + 1 is caught only by the equality-case leg, which pins the
+cap's exact form (Finding 4, observation); the extraction carried
+only L63's standing row, and L29 is cited as terrain and not consumed
+(Finding 5, disclosure);
+`from tools import Checker, evidence_parser` needs the third-party `typer`
+(Finding 6, environment); "log" in (iii) has no stated base, the
+Conventions paragraph fixing it as the natural log, the reading the chain
+proves (Finding 7, note). The grade's PASS is the tier-1 acceptance: this
+card cites the grade (`grade.md`) and the report (`report.md`) and asserts
+no tier of its own. It applies to the statement field with its Conventions
+and Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
+`evidence/main.py` as they stand at `4b32b39b7`, which are the current
+text: none of the findings' wording, docstring or harness suggestions is
+applied, and `git diff 4b32b39b7` on this folder shows only this card's
+tier line, `updated:` stamp and body (Standing and Roadmap), the `verify/`
+row and `updated:` stamp in `evidence/_index.md`, and the added
+`evidence/verify/` record; when any finding's repair is made, it is an edit
+to a reviewed byte disclosed here. The grade's first condition: L63, the
+one declared premise (its (ii) certificate chain carries the log shape of
+(iii); L29 is terrain whose one used direction the proof proves itself),
+stood proved at tier 1 with no stale mark in the live ledger at this
+filing, on its own retained record under
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review_c4f6a0b77/_index|its card's evidence/verify/refutation_review_c4f6a0b77/]];
+the acceptance is in force in that order, L63 first and then L134. If L63
+later falls to tier 0 for want of a retained record rather than by
+refutation, this acceptance stays in force and this card discloses L63's
+live standing; a grade written conditional on a premise's tier is governed
+by its condition; if L63 is refuted or its proof fails, L134 becomes stale.
+One statement-vs-proof note stands: the stated log shape
+log P_S <= 1/2 + (1/6) log k_S is a benign weakening of the proof's sharper
+log(k_S - 1) form -- the statement is the committed claim and the slack
+direction is safe. An earlier fresh-context review described on this card
+through `4b32b39b7` -- re-deriving the five clauses, re-running the
+evidence with two mutations caught, and pressing three attack legs
+including an equality-seam leg on the ledger display -- left no retained
+record and conferred no tier. No Lean declaration exists for this claim, so
+tier 2 is not in question.
 
 ## Roadmap
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, eleven attacks and verdict refutation-failed, the
+  reviewer's programs, transcript and five planted controls, with the
+  outputs captured at filing, the grader's check, and the grade PASS by a
+  grader distinct from author and reviewer.
+- [ ] The review's non-blocking suggestions, each an edit to a reviewed
+  byte to be disclosed on the standing line when made, the filed report
+  never edited to imply it reviewed the repair: in the Scope paragraph
+  write "a span that covers an odd cycle value twice has repeated odd
+  values" (Finding 1); write "natural log" once in (iii) (Finding 7); in
+  `_proof.md` (iv)(c), cite the one-line floor argument (each factor at
+  most 1 + 1/(3 V_S), no distinctness needed) rather than (iii)'s
+  conditional second bound (Finding 2); make the `main.py` docstring's
+  "before cycle entry" precise (cycle entry at index 109, the first
+  repeated value at index 112) (Finding 3); keep the equality-case leg on
+  the ride of 3, the leg that pins the cap's exact form (Finding 4).
 - [x] Machine evidence green in quick and full modes; the ledger
   display is attained with zero slack at every span, and the packing
   cap is attained exactly on the ride of 3.

@@ -593,7 +593,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    realizes an NT word with convergent ledger and bank
    `(8/9)^j < 1` (its periodic "seed" is the REALIZED positive
    integer 5, so nothing in Theorem P transports). The L34
-   constant-stride ghost (tier 0 read live) has no MASTER cylinder,
+   constant-stride ghost (tier 1 read live) has no MASTER cylinder,
    hence no 2-adic seed and no `t_j` — it exits before N1. Nothing
    here touches L260/L261's aperiodic bulk (proved; L260 tier 0, L261 tier 0,
    read live); Theorem P is periodic-only by construction, and N5 shows
@@ -831,7 +831,7 @@ Mint, hold, and intake decisions on this page's audited material
   and no Padé-transplant material is pursued until the
   re-pose's target metric is stated here.
 
-- **Ghost (L34, tier 0 read live)**: the ghost ray has no residues and
+- **Ghost (L34, tier 1 read live)**: the ghost ray has no residues and
   no FLOOR; the chain consumes exact plus integrality at every hop —
   the ghost fails exactly there, as it must (NT alone does not separate
   it).

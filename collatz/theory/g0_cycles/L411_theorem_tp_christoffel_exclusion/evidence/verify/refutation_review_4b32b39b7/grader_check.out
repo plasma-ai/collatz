@@ -1,0 +1,19 @@
+[0] balanced-Lyndon characterization vs floor formula: mismatches = 0
+[1] T_-1 orbit of 17 has word 11110111000 (length 11, 7 ones), D = -139, rho_-1 = -2363, rho/D = 17, affine fixed point = 17
+    |D| = 1?  False   (so this known cycle is NOT at the |D| = 1 fence)
+    T+1 {1,2}: word 10, D = 1; two-Christoffel-block factorizations of W^k (k<=3): 10; in TP's family: 0; excluding clauses seen: [' ', 'a', 'd', 'e', 'm', 'o', 'opposite-sign D', 'r', 's', 'w']
+    T-1 {1}: word 1, D = -1; two-Christoffel-block factorizations of W^k (k<=3): 8; in TP's family: 0; excluding clauses seen: [' ', 'a', 'd', 'e', 'm', 'o', 'r', 's', 'w']
+    T-1 {5,7,10}: word 110, D = -1; two-Christoffel-block factorizations of W^k (k<=3): 12; in TP's family: 0; excluding clauses seen: [' ', 'a', 'd', 'e', 'm', 'o', 'opposite-sign D', 'r', 's', 'w']
+    T-1 17-cycle: word 11110111000, D = -139; two-Christoffel-block factorizations of W^k (k<=3): 0; in TP's family: 0; excluding clauses seen: []
+    rotations of the 17-cycle word that are balanced: 0 of 11
+[2] solutions of 2^n - 3^b = +-1 with n < 80: [(1, 0), (1, 1), (2, 1), (3, 2)]
+    Christoffel words with |D| = 1: ['0', '1', '01', '011']; same-sign Farey-adjacent pairs among them: [('0', '01'), ('1', '011')]
+    pair (0, 01): integer periodic points among u^m v^n, m,n<=30: 0
+    pair (1, 011): integer periodic points among u^m v^n, m,n<=30: 0
+[3] mediant lemma on 11725 cases (p<=24, q<=16, m,n<=5): formula violations = 0, sign violations = 0, not-strictly-between = 0
+    u = 011 (2/1), v = 01011011011 (7/4): family? (True, ['IN FAMILY']); D(u) = -1, D(v) = -139; x_u = -10, x_v = -72.9353; -17 strictly inside? True
+    mirrored 17-cycle points inside that interval: [-17, -25, -37, -55, -41, -61, -68, -34]
+    T_+1 orbit of -17: 11110111000 (word), a genuine T_+1 cycle: True
+[4] all words n<=12: gcd rotation-invariance violations = 0; cases where 'gcd <= |D|/2' is not the exact negation of 'D | rho' (or rho_-1 != -rho_+1) = 0
+[5] independent search p<=30, q<=20, m,n<=5, both signs, trivial words admitted: pairs = 744, concatenations = 18600, integer periodic points = 0
+[6] trivial-word pairs (0, 0^q 1) q=2..12 and (1, 01^p) p=3..12, m,n<=10: integer periodic points = 0

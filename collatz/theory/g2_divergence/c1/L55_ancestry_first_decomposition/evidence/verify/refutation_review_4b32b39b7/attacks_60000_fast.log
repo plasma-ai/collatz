@@ -1,0 +1,42 @@
+== map C, X = 60000 ==
+  members <= X: 60000, nonmembers: 0
+  [survived] [C] (a) rays are membership-homogeneous -- []
+  [survived] [C] (a) edge: 1, and every power of two <= X, are members
+  [survived] [C] (b) brute-force preimage sets == {2x} + odd y iff x == 4 (mod 6) -- []
+  [survived] [C] (b) forward: ancestors <= X of every 3-multiple m <= X are exactly the rays -- []
+  [survived] [C] (b) forward: no 3-multiple <= X is periodic (orbit never returns to it)
+  [survived] [C] (c) identity at every x in [1, 300] (explicit ray enumeration) -- []
+  [survived] [C] (c) identity at every power-of-two crossing x = 2^j m, 2^j m - 1 (bit-length form) -- []
+  [survived] [C] (d) {i : C^i(n) == 0 mod 3} == [0, v2(n)] and landing == 1 (mod 3), all 3|n <= X -- []
+  [survived] [C] (d) unit closure pointwise on [1, X]
+  [survived] [C] (d) a = 0: odd 3-multiples land on a unit at step 1
+  [survived] [C] (e) n in Anc iff step(n) in Anc, every n <= X (step(n) decided by fresh orbit)
+  [survived] [C] (e) 3|n in Anc iff 3 oddpart(n) + 1 in Anc
+  [survived] [C] (e) residual <= X is a union of full rays (restricted to [1, X])
+  [survived] [C] (e) residual 3-part == {3|n : landing unit not in Anc} -- |unit part| = 0, |3-part| = 0
+  [survived] [C] (e) on [1, X]: (Units subset Anc) == (Anc == all) -- both True
+== map Cm, X = 60000 ==
+  members <= X: 19711, nonmembers: 40289, first nonmembers [5, 7, 9, 10, 13, 14, 17, 18]
+  [survived] [Cm] (a) rays are membership-homogeneous -- []
+  [survived] [Cm] (a) edge: 1, and every power of two <= X, are members
+  [survived] [Cm] (b) brute-force preimage sets == {2x} + odd y iff x == 2 (mod 6) -- []
+  [survived] [Cm] (b) forward: ancestors <= X of every 3-multiple m <= X are exactly the rays -- []
+  [survived] [Cm] (b) forward: no 3-multiple <= X is periodic (orbit never returns to it)
+  [survived] [Cm] (c) identity at every x in [1, 300] (explicit ray enumeration) -- []
+  [survived] [Cm] (c) identity at every power-of-two crossing x = 2^j m, 2^j m - 1 (bit-length form) -- []
+  [survived] [Cm] (d) {i : C^i(n) == 0 mod 3} == [0, v2(n)] and landing == 2 (mod 3), all 3|n <= X -- []
+  [survived] [Cm] (d) unit closure pointwise on [1, X]
+  [survived] [Cm] (d) a = 0: odd 3-multiples land on a unit at step 1
+  [survived] [Cm] (e) n in Anc iff step(n) in Anc, every n <= X (step(n) decided by fresh orbit)
+  [survived] [Cm] (e) 3|n in Anc iff 3 oddpart(n) - 1 in Anc
+  [survived] [Cm] (e) residual <= X is a union of full rays (restricted to [1, X])
+  [survived] [Cm] (e) residual 3-part == {3|n : landing unit not in Anc} -- |unit part| = 26802, |3-part| = 13487
+  [survived] [Cm] (e) on [1, X]: (Units subset Anc) == (Anc == all) -- both False
+  Cm cycle of 5: [5, 14, 7, 20, 10]
+  Cm cycle of 17: [17, 50, 25, 74, 37, 110, 55, 164, 82, 41, 122, 61, 182, 91, 272, 136, 68, 34] length 18
+  [survived] [Cm] 5-cycle is 5,14,7,20,10 and avoids 1
+  [survived] [Cm] 17-cycle avoids 1 and contains 17
+  [survived] [Cm] the three cycles {1,2}, 5-cycle, 17-cycle contain no 3-multiple
+  [survived] [C] the cycle {1,2,4} contains no 3-multiple
+
+ALL ATTACKS SURVIVED

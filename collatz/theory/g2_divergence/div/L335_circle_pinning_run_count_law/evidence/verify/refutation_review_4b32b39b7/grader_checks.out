@@ -1,0 +1,20 @@
+ok   L*(j) >= (2/3)(j+1)+1 for j <= 5000
+ok   L*(j) <= (2/3)(j+1)+3 for j <= 5000
+ok   sum_j L*(j)/j^1.5: partial sums grow (S(2e4)=190.022, S(8e4)=378.596)
+ok   sum_j L*(j)/j^2.0: partial sums grow (S(2e4)=7.537, S(8e4)=8.462)
+ok   sum_j L*(j)/j^2.5 stabilises (S(2e4)=1.69516, S(8e4)=1.69988)
+ok   law (c) #{dwell_j >= L} <= 2^{j-E_min(L)} + L, direct census j = 2..13, all L  tightest ratio 0.441 at (13, 3, 453, Fraction(1027, 1))
+ok   (b)->(c) pinning: common word => one class mod 2^{E_w}, E_w >= E_min(L), no 11; j <= 13
+ok   (d) H_j <= L*(j) on census j <= 13; gamma_j has dwell 1 at even j
+ok   (e) tail(L_0) closed forms vs direct sums, L_0 = 2..39
+ok   (e) delta'(5) = 5/56
+ok   (e) delta'(10) = 73/57344 < 13/10^4
+ok   (e) delta'(15) = 55/7340032 < 8/10^6
+ok   (e) delta'(20) = 143/1879048192 < 8/10^8
+ok   W(L-1) >= L+1 for 6 <= L <= 500
+ok   (c) new < old for all L >= 6, grid j <= 200, L <= 80
+ok   (c) old < new exactly at the seven named points on that grid  [(2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5), (5, 5)]
+ok   (c) reduction W(L-1) - L - 1/2 > 0 for 6 <= L <= 500
+ok   (f) Display 1: partial(2..300) + 1/301 <= 13/12  = 0.3562
+
+GRADER CHECKS: ALL PASS

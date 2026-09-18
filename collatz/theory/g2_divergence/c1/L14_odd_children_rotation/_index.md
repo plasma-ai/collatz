@@ -33,10 +33,10 @@ statement: |
   proved; minimality of the modulus in the 2*3^j scale is not
   claimed in general and is machine-witnessed for D <= 6. [map: C]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L12, L13]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:05:00Z
 ---
 
 # theory/g2_divergence/c1/L14_odd_children_rotation
@@ -155,45 +155,113 @@ downstream loses its exactness]].
 
 **Standing.** Proved by the self-contained arguments in
 [_proof.md](_proof.md), consuming
-[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] (branching law,
-level bookkeeping) and
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]](c) (ray
-absorption for the 3-divisible children). Recorded by its author (tier
-0). This card describes a fresh-context refutation review -- the
-statement audited against the row of record with the depth-D rigidity
-clause given separate scrutiny and the minimality caveat checked against
-its recorded scoping, the proof re-derived hostilely (the inline
-valuation identity verified in all residue cases; the rigidity
-induction's load-bearing non-adjacency of O-edges traced through the
-level bookkeeping), the evidence mutation-tested for teeth, and original
-attacks pressed past the filed ranges (child enumeration at 10^12 scale;
-equidistribution at h = 5, 6 on windows of 729 consecutive children;
-rigidity sufficiency at D = 9, 10 with minimality witnesses
-independently re-found at every D = 2..8; the parity factor shown
-genuinely necessary) -- that failed to refute the claim, with no
-precision findings. No record of that review (revision, scope, verdict,
-grade) is retained under `evidence/verify/`, so it confers no tier.
+[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] in the
+rigidity clause (R) only, at two sites (the O-edge admissibility rule in
+(R)'s statement and the "odd nodes never branch" step) for one rule (an
+O-preimage exists iff x == 4 (mod 6), is odd, and odd nodes never branch);
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]] is
+declared in `depends_on` and consumed by no statement sentence or proof
+step (its ray absorption is context in Significance above). Tier 1 on a
+filed record: the whole statement, proof and evidence at revision
+`4b32b39b7` survived an independent fresh-context refutation-charge
+review (reviewer: fresh-context session, Claude Fable 5.1; verdict
+**refutation-failed**), graded **PASS** with tier 1 asserted by a
+separately spawned fresh-context grader (Claude Fable 5.1), distinct from
+author and reviewer; the record -- report, grade, the reviewer's
+independent leg and cross-check with their outputs captured at filing,
+and twelve planted controls with the reviewer's transcripts -- is retained
+under
+[[theory/g2_divergence/c1/L14_odd_children_rotation/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency rows read; this card
+records the tier citing that grade (`grade.md`) and the report
+(`report.md`) and asserts none of its own. The review re-derived (0)-(4)
+from the defining equation (the mod-6 oddness of every parameterized
+child, the valuation identity in every residue case, the order argument in
+both directions) and (R)'s invariant with its O-count bound; reran the
+author evidence in both modes (15 checks, exit 0); reproduced every clause
+by structurally different routes (forward orbits of every odd v <= 10^6
+bucketed by parent, cycle tracing to h = 12 and the order test to h = 19,
+the valuation identity to N = 200000 by modular exponentiation, 200 random
+equidistribution windows to h = 6, backward trees built by inverting C
+directly for every m <= 30 * 2*3^J at D <= 9 and 20000 random m < 10^12
+at D <= 10, minimality witnesses at the coarser modulus for every
+D = 1..9, the factor 2 shown necessary); and planted twelve one-line
+controls on the author harness, ten caught and two passing for reasons the
+report proves (x -> 10x + 1 is also a single 3^h-cycle; no admissible k
+yields an even v). The grader re-derived the two load-bearing steps, reran
+the author evidence, both reviewer legs and six controls, and ran a
+spot-check program of its own. Four findings, none load-bearing, recorded
+on the record page and as a Roadmap item here, none applied: the
+statement's "machine-witnessed for D <= 6" is true of the retained
+evidence -- `main.py`'s own witness loop covers D = 2..6, as
+`evidence/_index.md` and the proof's caveat say, and the filed reviewer
+leg (`independent_leg.py`, check E2) witnesses D = 1 through D = 9, the
+D = 1 pair being m = 2 and m = 4 with depth-1 shapes {E} and {E, O} -- so
+the reviewed bytes are kept and the one-token repair the report offers is
+not made (Finding 1, reconciled by the grade's third condition, option
+(a)); L13 is declared but not consumed (Finding 2); for m in {1, 2, 4} the
+backward "tree" as a set of integers contains the cycle 4 -> 1 -> 2 -> 4,
+and the proof and evidence define the shape as the set of typed path
+words, a tree for every m (Finding 3); under a wrong J the author witness
+leg raises `TypeError` instead of printing FAIL, with a nonzero exit
+either way (Finding 4). The reviewer disclosed that the commissioning
+assignment listed attack surfaces, named the premises and stated the
+expected rerun outcome; the grader ruled the exposure immaterial by the
+content test, and the record's filing page states the ruling. Dependency
+reading: L12 proved, tier 1, no `standing: stale` mark, load-bearing for
+(R) only, in the frozen rows at `4b32b39b7` (the reviewer's reading), in
+the live ledger at `13fd3be16` (the grader's) and at this filing, the
+reading the grade's first condition requires; L12's tier rests on its
+record `evidence/verify/refutation_review_01e88d5a0/` and L13's on
+`evidence/verify/refutation_review_c4f6a0b77/`; L12 consumes nothing, so
+there is no cycle. Under the standing rules, if L12 later falls to tier 0
+for want of a retained record rather than by refutation, the acceptance
+stays in force and this card discloses L12's live standing, the grade
+being governed by its condition; a refutation of L12 would make L14
+stale. The acceptance covers the statement field, [_proof.md](_proof.md),
+`evidence/_index.md` and `evidence/main.py` as they stand at `4b32b39b7`,
+which are the current text: `git diff 4b32b39b7` on this folder shows only
+this card's `tier:` line, `updated:` stamp and body from Standing onward,
+the `verify/` row and `updated:` stamp in `evidence/_index.md`, and the
+added `evidence/verify/` record. Any edit to the statement field is a new
+subject needing its own review. An earlier review this paragraph described
+at `4b32b39b7` left no record and conferred no tier; the filed acceptance
+supersedes that description. No Lean declaration exists for L14; tier 2 is
+not asserted.
 
 ## Roadmap
 
 - [ ] Modulus minimality of (R) in the 2*3^j scale -- not claimed in
-  general; machine-witnessed for D <= 6 (and re-found by the
-  review through D = 8).
+  general; machine-witnessed for D <= 6 by `evidence/main.py` (D = 2..6)
+  and by the filed review's leg (D = 1..9).
 - [ ] The phase-as-coordinate exact system -- the open
   [[research/g2_divergence/c1/odd_children_rotation_l14/doors/phase_tower_exact_system/_index|phase_tower_exact_system]]
   door.
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, ten attacks and verdict refutation-failed, the
+  reviewer's independent leg and cross-check with outputs captured at
+  filing, twelve planted controls with transcripts, and the grade PASS
+  with tier 1 asserted by a grader distinct from author and reviewer.
+- [ ] Items arising from the review's findings, none applied; an edit to a
+  reviewed byte is disclosed on the standing line when made. The one-token
+  repair the report offers for Finding 1: "2 <= D <= 6" in the statement,
+  which refreezes the statement and needs its own review, or
+  `range(1, 7)` in `evidence/main.py`, disclosed in `evidence/_index.md`
+  when made. This card's own follow-ups to the informational findings:
+  dropping L13 from `depends_on` or saying why it is listed (Finding 2);
+  a gloss that the "rooted tree" of (R) is the unfolding of typed path
+  words (Finding 3); a FAIL line in place of the `TypeError` the witness
+  leg raises under a wrong J (Finding 4). None affects the verdict.
 
 **Next:**
 
 1. Push the substitution presentation recorded on the door -- kill
    test first (transition-stability at the next generation); the
    first g -> g+1 rung lives on the L133/L163 line.
-2. Settle modulus minimality of (R) in general -- the independently
-   re-found witnesses at every D = 2..8 supply the pattern to
+2. Settle modulus minimality of (R) in general -- the witnesses the filed
+   review's leg finds at every D = 1..9 supply the pattern to
    generalize.
 
 ## Research

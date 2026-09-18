@@ -1,0 +1,9 @@
+mutant M1 rig (3,+1) K=18
+LIVE: language differs at levels (j, witness n, size pristine, size mutant):
+   (2, 1, 5, 5)
+mutant M1 rig (3,-1) K=18
+DEAD in range: every F_j language identical to pristine
+mutant M1 rig (5,+1) K=12
+LIVE: language differs at levels (j, witness n, size pristine, size mutant):
+   (5, 1, 11, 11)
+   (7, 13, 20, 21)

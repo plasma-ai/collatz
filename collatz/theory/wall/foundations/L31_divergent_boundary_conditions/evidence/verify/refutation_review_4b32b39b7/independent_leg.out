@@ -1,0 +1,11 @@
+  [ok] (i),(ii) exact multiplicative form,(iii)(a) no-11 + ceil, (iii)(b) chain, envelope: all n0 < 2^12 x 60 steps, NOT stopping at 1, rho by closed form each step
+  [ok] same on 40 seeded 64-bit odd starters x 300 steps
+  [ok] floor chain sharp: equality at n0=2^m (k=m) and at n0=1 (k=3) where 7^a fails; holds 3 laps beyond arrival for n0 < 3000
+  [ok] 3n-1 positive cycles enumerated (min <= 2e5): {1: (2, 1, [1]), 5: (5, 2, [5, 7]), 17: (18, 7, [17, 25, 37, 41, 55, 61, 91])}; each has n0(2^e-3^a) = rho_p < 0, 3^a > 2^e, 6^a > 2^p
+  [ok] exactly THREE positive 3n-1 cycles found (through 1, 5, 17)
+  [ok] (iii)(e) via substitution psi on T-itinerary; k(m)=m+b(m), a(k(m))=b(m), alpha=beta/(1+beta); gap = (K-a)/(K(K+1)) exactly; max gap*k = 1 (= 1 attained when a(K)=0: sharp bound is 1/k; the proof's 2/k is valid, not sharp)
+  [ok] (v)(a) 0-run at k == v_2(n_k); finite (v)(b) link max-run == max-v_2
+  [ok] constants: 2^37 > 3^23 route, 6^23 digits, 1/20 room, collapses 8 and 20/3, x/(1+x) threshold identity, 2^-72 chain, mu_M stationarity, e < 3, 5n+1 algebra 2^e n = 5^a n0 + rho with no-11
+  [ok] ceiling witness 2^30 - 1 has itinerary (10)^30 0
+  [ok] orbits reaching 1: 3a(k) - k stays in a band of width 2 around its arrival value
+ALL PASS

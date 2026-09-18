@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -80,7 +80,7 @@
+         if j == jmax:
+             continue
+         value = pow3[a] * residue + rho
+-        parity = (value >> j) & 1
++        parity = 1 - ((value >> j) & 1)
+         two_j = 1 << j
+         for bit in (0, 1):
+             res2 = residue if parity == bit else residue + two_j

@@ -6,12 +6,13 @@ desc: |
   findings, none a disproof, one a precision defect in the (e) display)
   with its checks and seven planted controls, and the separate grader's
   grade (PASS; tier 1 for L330 as frozen, conditional on the display
-  repair) with its spot-check, both by fresh-context sessions; the repair
-  is made at filing and the repaired statement stays author-recorded.
+  repair, made at that filing) with its spot-check, both by fresh-context
+  sessions; the repaired statement's own review is
+  refutation_review_4b32b39b7/.
 tags: []
 sources: []
 created: 2026-09-18T13:45:00Z
-updated: 2026-09-18T14:25:30Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/refutation_review_c4f6a0b77

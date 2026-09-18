@@ -1,0 +1,37 @@
+JMAX = 30; enumeration nodes visited = 26708606; elapsed 9.3s
+Beatty levels <= 30: [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 18, 20, 21, 23, 24, 26, 27, 29] (19 levels)
+realized levels: [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 18, 20, 21, 23, 24, 26, 27, 29]
+levels match Beatty: True
+30 is a Beatty level: False; 31 is: True
+total first-dip classes: 1166059
+per-level counts equal word DP: True
+level  count  min_margin
+    1        1 2
+    2        1 4
+    4        1 16
+    5        2 32
+    7        3 256
+    8        7 256
+   10       12 83968
+   12       30 438272
+   13       85 303104
+   15      173 1638400
+   16      476 2228224
+   18      961 43253760
+   20     2652 122683392
+   21     8045 77594624
+   23    17637 2298478592
+   24    51033 654311424
+   26   108950 23756537856
+   27   312455 939524096
+   29   663535 24159191040
+violations at least member exceeding 1: 0 []
+tight points at literal least member: [(2, 1, 1, 1, 1)]
+orbit-confirmed classes: 1166059; extra members checked: 5900
+anomalies: 0 []
+total == 1166059: True
+unique tight point is (level 2, residue 1): True
+anchors: L1=2 L2=4 L18=43253760 L29=24159191040
+anchors match statement (2, 4, 43253760, 24159191040): True
+INDEPENDENT AUDIT PASS
+EXIT=0

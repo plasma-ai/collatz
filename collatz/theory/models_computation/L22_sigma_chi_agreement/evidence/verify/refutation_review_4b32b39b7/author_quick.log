@@ -1,0 +1,12 @@
+  [ok] per-level first-dip counts to 18 equal the DP prediction f_(j-1)(a_j) at every level
+  [ok] realized dip levels are exactly the Beatty levels in range (19 levels at jmax = 30; here 12)
+  [ok] every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations)
+  [ok] minimum margin at level 1 = 2
+  [ok] minimum margin at level 2 = 4
+  [ok] minimum margin at level 18 = 43253760
+  [ok] unique tight point: the literal least member fails the strict inequality exactly once — class 1 mod 4 at level 2 (n = 1)
+  [ok] whole-number scan: sigma(n) = chi(n) for every 1 < n <= 16384
+  [ok] mutation: auditing one member below the least member exceeding 1 produces a violation
+  [ok] mutation: an enumeration that drops dip level 2 breaks the per-level DP identity
+ALL CHECKS PASS (10 checks)
+EXIT=0

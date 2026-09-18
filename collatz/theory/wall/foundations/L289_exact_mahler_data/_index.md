@@ -59,10 +59,10 @@ statement: |
   [map: C on Z_2; the shared tools package fixes the map
   definitions]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L30]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:07:25Z
 ---
 
 # theory/wall/foundations/L289_exact_mahler_data
@@ -138,15 +138,108 @@ behind the brick: the slope dictionary and the row-finite band are
 what the level-blindness kill consumes, proved bookkeeping rather
 than an impossibility of its own]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); machine evidence
-green in quick and full modes -- the closed forms (1)-(2) against
-finite differences, the generating function and valuation bound of
-(3) for m <= 4 at every residue with the attainment counts, the band
-and the composition identity of (4) on parity and level-2 cylinder
-data, the two binomial transforms of (4d), and the window-growth
-formula of (4b). Recorded at tier 0 by its author. The one door is
-the undeveloped transfer-operator variant; the sharpness of (3) is
-deliberately not a door -- nothing anywhere needs it.
+**Standing.** Proved at tier 1 by the self-contained argument in
+[_proof.md](_proof.md); machine evidence green in quick and full
+modes -- the closed forms (1)-(2) against finite differences, the
+generating function and valuation bound of (3) for m <= 4 at every
+residue with the attainment counts, the band and the composition
+identity of (4) on parity and level-2 cylinder data, the two binomial
+transforms of (4d), and the window-growth formula of (4b). The whole
+statement survived an independent fresh-context refutation-charge
+review at revision `4b32b39b7` (reviewer: fresh-context session,
+Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
+separately spawned fresh-context grader (Claude Fable 5.1), distinct
+from author and reviewer; the record is retained under
+[[theory/wall/foundations/L289_exact_mahler_data/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer
+and the grader by role and model, the grade's five conditions, the
+readings under which the acceptance covers the consequence glosses,
+and the dependency row as read and as live. The review ran eleven
+attacks: (1) re-derived through u^x and through the direct
+finite-difference sum; (2)'s multiplication rule, series regrouping
+and hand values c_2 = -7, c_3 = 19, with the k = 1 edge; the (3)
+generating function re-derived and recomputed by polynomial powering
+modulo x^(2^m) - 1 with series-times-denominator verification for
+m <= 7; the (3) valuation-bound induction re-derived, its second case
+closed by the odd part being >= 3, and a counterexample search over
+m <= 6, every residue and k <= 600 (none found); the (3) consequence
+sentence; the sharpness parenthetical under both index conventions;
+(4)'s exchange of sums, band, iterates, columns and both transforms
+as polynomial identities at 60 rational points including negative and
+non-integer y; the (4b) gloss; the version of Mahler's theorem used;
+the premise use; and the author evidence rerun in both modes with
+eleven planted controls, ten caught with the failing check named and
+the eleventh (a loosened lower bound) passing as a lower-bound check
+must. The grader re-derived the generating function, the recurrence
+and the valuation-bound induction, spot-checked the other displays,
+recomputed by a third route (the recurrence seeded by direct values,
+m <= 5, k <= 300), reran the evidence, the reviewer's leg and the
+controls, and ruled on the findings. Six findings, none touching a
+displayed formula, closed form, valuation, generating function, lower
+bound, band, iterate formula, decay statement or binomial transform.
+F1 (minor, not load-bearing): the (3) sentence "no finite set of
+Mahler coefficients constrains it" is false read literally -- the
+prefix (c_0, c_1, c_2) = (0, 1, -1) is realized by the level-2
+function with values 0, 1, 1, 0 on 0..3 and by no level-1 function
+(every a + b pi_1 has c_2 = -2 c_1), so a finite prefix can bound the
+level from below, and the section's own m = 1 bound is that
+constraint in contrapositive; the acceptance covers the sentence
+under the grader's operative reading, that no finite set of
+coefficients determines the level or bounds it above, which is true
+by the reviewer's construction (f + 1_{(2^L - 1) + 2^L Z_2} shares
+c_0..c_K with f and has level L whenever 2^L - 1 > K and L exceeds
+the level of f), the tail-invariance half being true because two
+locally constant functions with equal tails differ by a constant. F2
+(minor, degenerate edge, not load-bearing): the (4b) gloss "no finite
+window is U-stable" has the counterexample K = 0 (U_{0,m} = [m = 0],
+so c_0(f o C) = c_0(f): every composition operator fixes constants);
+the acceptance covers it for windows K >= 1, where it is true by
+U_{k,3k+1} = 1 at odd k (or by U_{k,1} = c_k(C) != 0); the
+neighboring "triples the window" is approximate (3K + 2, not 3K + 3)
+and the displayed g^n(K) is exact. F3-F6 are cosmetic: the (2)
+valuation law and its odd-k sentence inherit k >= 2 from their
+antecedent (at k = 1 the law would read -2 while v_2(c_1) = 2), and
+the acceptance reads them for k >= 2; in (4d) f o h is defined on
+2Z_2, where the identity uses it, and the acceptance reads it there;
+the ">= 140 of the first 200 coefficients" count is taken by the
+evidence over 2^m <= k <= 200 and holds under both index conventions
+(199/148/145/140 and 199/149/148/148); "level" is undefined in the
+statement (the least m with f constant on classes mod 2^m is the
+reading used), and the Conventions sentence "everything else stated
+as proved is proved on _proof.md" is slightly too broad given F1 and
+F2. The reviewer's wording repairs ("determines" for "constrains"
+with the two-line construction; "no finite window with K >= 1 is
+U-stable" with the one-line witness; explicit k >= 2 and odd k >= 3;
+"with f o h read on 2Z_2"; a definition of level) are recorded, not
+applied: the statement field, the Conventions and Scope paragraphs,
+[_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py`
+are the reviewed bytes and are byte-identical to `4b32b39b7`, so the
+current text is the reviewed text; each repair is an edit to a
+reviewed byte and, when made, is a new frozen statement that this
+record does not warrant, handled under the corpus rules for changing
+a statement after acceptance and disclosed on this standing line. The
+grade's PASS is the tier-1 acceptance: this card cites the grade
+(`grade.md`) and the report (`report.md`) and asserts no tier of its
+own. The grade's fourth condition: L30, the one consumed premise, is
+used only for the continuity of C on Z_2, which L30's statement
+asserts and the proof re-derives inline; L30 stood at tier 1 with no
+stale mark at `4b32b39b7` and in the live ledger at this filing, its
+own acceptance filed first (at `4b32b39b7`, under
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review_c4f6a0b77/_index|its record]])
+and this one after it; if L30 later falls to tier 0 for want of a
+retained record, this acceptance stays in force and this card
+discloses L30's live standing. The record page discloses, in one
+sentence, a contract blemish the grader recorded without voiding the
+report (seven named checklist patterns without a line of their own
+in the report's part (b), the grader's own verdicts supplied in the
+grade), and the reviewer's read-set exposure (the assignment's scope
+summary and suggested attack surfaces) with the grader's immaterial
+ruling. The verification demand for the pair with L290 is discharged
+for L289 alone by this record; L290 remains its own subject, and its
+card's paraphrase of the (3) gloss is flagged for L290's own review.
+The one door is the undeveloped transfer-operator variant; the
+sharpness of (3) is deliberately not a door -- nothing anywhere needs
+it. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -156,10 +249,26 @@ deliberately not a door -- nothing anywhere needs it.
 - [x] Machine evidence green in quick and full modes; slope attainment
   machine-attested for m <= 4 and load-bearing nowhere -- consumers
   use only the valuation lower bound.
-- [ ] Independent adversarial verification of the pair (this page together
-  with its consumer L290) -- the standing demand recorded on L290's
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, eleven attacks and verdict refutation-failed,
+  the reviewer's leg and eleven planted controls with outputs captured
+  at filing, the grader's third-route check, and the grade PASS by a
+  grader distinct from author and reviewer, under five conditions met
+  at filing and disclosed in Standing. This discharges, for L289
+  alone, the demand for independent adversarial verification of the
+  pair (this page together with its consumer L290) recorded on L290's
   [[research/wall/foundations/mahler_windows_level_blind_l290/doors/estate_verification/_index|estate_verification]]
-  door.
+  door; L290 remains its own subject.
+- [ ] The review's wording repairs, each an edit to a reviewed byte
+  and together a new frozen statement needing its own review when
+  made, disclosed on the standing line: "determines" for "constrains"
+  in (3), with the two-line construction added to the proof (F1);
+  "no finite window with K >= 1 is U-stable" in (4b), with the witness
+  U_{k,3k+1} = 1 at odd k (F2); "for k >= 2" and "odd k >= 3" written
+  explicitly in (2) (F3); "with f o h read on 2Z_2" in (4d) (F4); a
+  definition of the level of a locally constant function (F6). None
+  affects the verdict.
 - [ ]
   [[research/wall/foundations/exact_mahler_data_l289/doors/transfer_operator_variant/_index|transfer_operator_variant]]
   (dormant): the predecessor-sum operator's exact Mahler matrix, undeveloped for
@@ -167,9 +276,12 @@ deliberately not a door -- nothing anywhere needs it.
 
 **Next:**
 
-1. Discharge the verification demand: a fresh-context refutation
-   pass over this page and L290 together warrants tier 1 for the pair.
-2. Open the transfer-operator variant only if a tail-functional
+1. L290's own review: the pair demand on its estate_verification door
+   stands for L290, whose card prose paraphrasing the (3) gloss is
+   flagged for that review.
+2. Make the wording repairs above as one statement edit and commission
+   the fresh review of the repaired statement.
+3. Open the transfer-operator variant only if a tail-functional
    consumer appears that genuinely needs backward (spectral) data.
 
 ## Research

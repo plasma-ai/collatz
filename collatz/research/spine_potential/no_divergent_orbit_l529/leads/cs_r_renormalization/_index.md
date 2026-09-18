@@ -182,7 +182,7 @@ exact fence separating the sign-symmetric-safe stratum from the
 E-interior where the twin's periodic realizers live; any extension
 beyond o(i) must re-spend the sign. Ghost: CS-R quantifies over words
 and consumes realization through B-a -- seed integrality, the input
-L34 (tier 0, read live) names as what genuine T has and the ray lacks
+L34 (tier 1, read live) names as what genuine T has and the ray lacks
 -- and B-b additionally consumes L683's reciprocals of actual orbit
 integers; the constant-itinerary ghost has no seed series and
 satisfies no clause. Creature/covariance: not a single-conductor

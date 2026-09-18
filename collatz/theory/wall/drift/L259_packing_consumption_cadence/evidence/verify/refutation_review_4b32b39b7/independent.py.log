@@ -1,0 +1,61 @@
+  [ok] q_0 = 78007953752 (Newton root route) -- q0=78007953752, p0=468047722515
+  [ok] q_0 maximal: (6 q_0)^5 <= (2^30 c)^6 < (6 (q_0+1))^5
+  [ok] u_0 = 30 follows from q_0's definition -- u_0=30
+   u_m for m=0..12: [30, 33, 35, 37, 39, 41, 43, 46, 48, 50, 52, 54, 56]
+  [ok] bit-rounding r_m in [1, 2) for all m <= 61 (r_m^6 in [1, 64)) -- min r^6=1.000000, max r^6=63.0069 -> r in [1.00000, 1.99479]
+   r_m (float) for m=0..12: [1.0, 1.7973, 1.6152, 1.4515, 1.3045, 1.1723, 1.0535, 1.8935, 1.7016, 1.5292, 1.3743, 1.235, 1.1099]
+   effective path-cap A on stretches (r_m 6^(5/6)/c): min 0.8997, max 1.7948; threshold 2000/1649 = 1.21286
+   stretches (m<=60) with A_eff > 2000/1649: 37 of 61
+  [ok] (iii) one-mark-ahead first fires at M* = 2 -- M*=2
+  [ok] (iii) one-mark-ahead fires at every M in [2, 60]
+   one-ahead (lb/3+1)/(1.649 q_M^{1/6}) at M=1..6: [0.8402, 1.087, 1.3223, 1.555, 1.7924, 2.0405] M=60: 2.3485
+  [ok] (iii) two-marks-ahead does NOT fire at any M <= 61 (incl. M = 60, 61 not scanned by author)
+   two-ahead ratio at M=2,10,30,59,60,61: [0.1983, 0.4757, 0.5012, 0.5276, 0.5026, 0.4966]
+  [ok] (iii) analytic two-ahead ratio bound < 1 for ALL M >= 1 (float, r >= 1 only used) -- bound=0.73024 = g(6)/6^(5/6) * (1+tiny)
+   decade v_k for k=0..8: [33, 36, 39, 42, 44, 47, 50, 53, 55]
+  [ok] (iv) decade one-ahead first fires at K* = 2 and every k in [2, 55] -- K*=2
+  [ok] (iv) decade two-ahead does not fire at any k <= 55 (author: <= 54)
+  [ok] (iv) decade bit-rounding r_k in [1, 2)
+  [ok] (ii) 6x identity 2000*4947 == 6*1000*1649
+  [ok] (ii) 2000/1649 == 6 * 1000/4947 as Fractions
+  [ok] (ii) cover certificate 6^5 1000^6 10^6 < 4947^6 9^6 (Fraction form: 6^5/c^6 < (9/10)^6) -- 6^(5/6)/c = 0.899741
+  [ok] (ii) certified threshold 2000/1649 below true threshold 2 e^{-1/2} (conservative direction) -- 2000/1649=1.212856, 2e^-1/2=1.213061
+  [ok] (ii) kill A=1000/4947, j0=1: floor-sum first fires at p*=2; ceil-sum did not fire at p*-1 -- got p*=2, ceil fires at p*-1: None
+   'true' first violation (real j^-5/6, real e^1/2, 60 digits, floor/ceil rounding): 2 / 2 (method p*=2; same)
+  [ok] (ii) kill A=9/10, j0=1: floor-sum first fires at p*=73; ceil-sum did not fire at p*-1 -- got p*=73, ceil fires at p*-1: False
+   'true' first violation (real j^-5/6, real e^1/2, 60 digits, floor/ceil rounding): 33 / 33 (method p*=73; DIFFERENT)
+  [ok] (ii) kill A=1000/4947, j0=100: floor-sum first fires at p*=225; ceil-sum did not fire at p*-1 -- got p*=225, ceil fires at p*-1: False
+   'true' first violation (real j^-5/6, real e^1/2, 60 digits, floor/ceil rounding): 224 / 224 (method p*=225; DIFFERENT)
+  [ok] (ii) kill A=9/10, j0=100: floor-sum first fires at p*=84372; ceil-sum did not fire at p*-1 -- got p*=84372, ceil fires at p*-1: False
+   'true' first violation (real j^-5/6, real e^1/2, 60 digits, floor/ceil rounding): 82464 / 82464 (method p*=84372; DIFFERENT)
+  [ok] (ii) hand check p*=2: (4947/1000 + 3)^6 > (4947/1000)^6 * 2, and at p=1 empty sum does not fire (3^6 > 4.947^6 false)
+  [ok] (iv) lower brackets 6^{-i/6} > (74,55,40,30,22)/100, sum 221 > 200 -> g(6) > 3.21 > 3 -- sum=221
+  [ok] (iii) upper brackets 6^{-i/6} < (75,56,41,31,23)/100, sum = 226 -> g(6) < 3.26 exactly as stated -- sum=226 (author's aggregate check uses < 245, i.e. certifies only g(6) < 3.45)
+  [ok] (iv) upper brackets 10^{-i/6} < (69,47,32,22,15)/100, sum 185 < 200 -> g(10) < 2.85 < 3 -- sum=185
+  [ok] (iv) g(10) > 2 needed for 'dies at BOTH cadences' via g/r > 1 with r < 2: 10^{-1/6} > 68/100 and 10^{-1/3} > 46/100 -- not among the statement's certified brackets; true
+  [ok] (iii) 6^{5/6} > 445/100 as 6^5 100^6 > 445^6 (tight) -- 6^5=7776, 4.45^6=7765.333
+  [ok] (iii) 6^{5/6} < 446/100 (so the bracket is within 0.01)
+   float g(6)=3.22793, g(10)=2.82390, 6^(5/6)=4.45102, g(6)/6^(5/6)=0.72521
+  [ok] (iv) geometric identity s^6-1 = (s-1)(s^5+...+1) as polynomial identity (coefficient check)
+  [ok] (iv) r=1 one-ahead asymptotic ratio (5/6)/(1-6^{-1/6}) equals g(6) (float) -- 3.227927
+   exact-vs-certified budget: c/(3 e^(1/2)) = 1.000169 (the (iv) factor is exact only against the certified 1649/1000 budget)
+  [ok] (v) 10 q_m > 2^{u_m} + 1 for all m <= 61
+  [ok] (v) analytic: 2^{u_m} < 2*6^{5/6} q_m^{5/6}/c < 1.8 q_m^{5/6} < 10 q_m - 1 for every m (q_m >= q_0)
+  [ok] (v) exact odd-harmonic H_odd(10) < 3(1648/1000 p^(1/6) - 1) -- H=2.13326, shadow_lo=4.2568
+  [ok] (v) exact odd-harmonic H_odd(100) < 3(1648/1000 p^(1/6) - 1) -- H=3.28434, shadow_lo=7.6515
+  [ok] (v) exact odd-harmonic H_odd(10000) < 3(1648/1000 p^(1/6) - 1) -- H=5.58693, shadow_lo=19.9480
+  [ok] (v) Decimal-ceiling odd-harmonic H_odd(10^6) < 3(1648/1000 10 - 1) = 46.44 -- H=7.889511
+  [ok] (v) packing shadow derivation: prod(1+a_j) >= 1 + sum a_j so sum 1/x_j <= 3(P_p - 1)  [checked on 703 ride below]
+  [ok] (i) ride 27.. p=41: y_(j+1) = y_j + 1/(3R_j), y_(j+1)/y_j = 1+1/(3x_j), P_p = L63 product, sum 1/x_j <= 3(P_p-1), P_p^6 <= E_LO^3 p, distinct
+  [ok] (i) ride 703.. p=62: y_(j+1) = y_j + 1/(3R_j), y_(j+1)/y_j = 1+1/(3x_j), P_p = L63 product, sum 1/x_j <= 3(P_p-1), P_p^6 <= E_LO^3 p, distinct
+  [ok] (v) 703 exhibit: R<=1 dwell set 12 steps, distinct, max/min > 100 -- indices=[0, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61], values=[703, 157, 59, 89, 67, 101, 19, 29, 11, 17, 13, 5], span=140.6
+   703 ride length to 1: 62 blocks (pmax cut 250 not binding: True)
+  [ok] (i) ride 7.. p=5: y_(j+1) = y_j + 1/(3R_j), y_(j+1)/y_j = 1+1/(3x_j), P_p = L63 product, sum 1/x_j <= 3(P_p-1), P_p^6 <= E_LO^3 p, distinct
+  [ok] (i) ride 766247770432.. p=140: y_(j+1) = y_j + 1/(3R_j), y_(j+1)/y_j = 1+1/(3x_j), P_p = L63 product, sum 1/x_j <= 3(P_p-1), P_p^6 <= E_LO^3 p, distinct
+  [ok] (i) ride 109951162777.. p=44: y_(j+1) = y_j + 1/(3R_j), y_(j+1)/y_j = 1+1/(3x_j), P_p = L63 product, sum 1/x_j <= 3(P_p-1), P_p^6 <= E_LO^3 p, distinct
+  [ok] (edge) statement's cap P_p <= e^{1/2} p^{1/6} at p = 0 reads 1 <= 0 (false); L63(ii) restricts to k_p >= 1 -- the L259 statement omits the p >= 1 qualifier
+  [ok] (conv) tail bound: sum_{i>=13} 1/i! < 14/(169*12!) < 1/(12*12!) since 168 < 169
+  [ok] (conv) E_LO < series_13 and series_13 + 1/(12*12!) < E_UP = 1.649^2; 1.648^2 < E_LO
+  [ok] (conv) c = 3 * 1649/1000 exactly
+
+FAILURES: none

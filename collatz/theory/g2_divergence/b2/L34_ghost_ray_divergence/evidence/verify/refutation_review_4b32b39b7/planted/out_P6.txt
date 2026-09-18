@@ -1,0 +1,13 @@
+  [ok] (5/4)^9 >= e^2 (so 1/ln(5/4) <= 4.5), e <= 2.71828183
+  [ok] (9/8)^17 >= e^2 (so 1/ln(9/8) <= 8.5)
+  [ok] 3^12 > 2^19 (the counterexample word expands)
+  [ok] recorded prefix 4, 6, 9, 14, 21, 32, 48, 72
+  [ok] strict growth d_(i+1) > d_i for 200 steps
+  [ok] rate d_m >= 4 (5/4)^m for m <= 200 (exact rationals)
+  [ok] Ax2 on the ray: |2 d_(i+1) - 3 d_i| <= 1 every step
+  [ok] ghost count <= 9 N^(1/2) and count + 3 <= 12 N^(1/2) for N in [1, 2, 3, 4, 10, 100, 10000]
+  [ok] (1,1,0) intermediates exceed block starts, 60 blocks
+  [ok] (1,1,0) block starts grow by >= 9/8 (exact)
+  [ok] (1,1,0) Ax2 per-step error <= 1/2 (|2e' - me| <= 1)
+  [ok] (1,1,0) counts within 51 N^(1/2) + 3 and the (60, 60) budgets for N in [4, 100, 10000]
+ray_count_le: block start failed to increase -- corrupted step rule

@@ -1,0 +1,11 @@
+--- a/util/first_dip.py
++++ b/util/first_dip.py
+@@ -178,7 +178,7 @@
+         acc = bool(last) and up is not None
+         children = []
+         for t in (0, 1):
+-            lo_t = None if lo is None else (lo - t + 1) // 2
++            lo_t = None if lo is None else (lo - t) // 2
+             up_t = None if up is None else (up - t) // 2
+             children.append(self.state(lo_t, up_t, t))
+         s = hb.node(acc, children[0], children[1])

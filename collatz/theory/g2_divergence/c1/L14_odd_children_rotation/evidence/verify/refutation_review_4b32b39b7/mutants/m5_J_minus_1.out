@@ -1,0 +1,19 @@
+  [ok] C (3n+1): child formula = brute force (odd u <= 999, k <= 20)
+  [ok] C (3n+1): 3-multiples have no odd children
+  [ok] C (3n+1): rotation v_(t+1) = 4 v_t + (1)
+  [ok] C (3n+1): sigma is a single 3^h-cycle mod 3^h (h <= 7)
+  [ok] valuation identity v3(4^N - 1) = 1 + v3(N), N <= 729
+  [ok] order of 4 mod 3^h is 3^(h-1) (h <= 12)
+  [ok] zero-error equidistribution over any 3^h consecutive children (h <= 4)
+  [FAIL] rigidity sufficiency: shape constant on classes mod 2*3^J(D), D <= 5, shifts x1 x2 x7 x61 x199
+Traceback (most recent call last):
+  File "<record folder>/mutants/m5_J_minus_1.py", line 220, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<record folder>/mutants/m5_J_minus_1.py", line 210, in main
+    check_rigidity(checker, 5 if quick else 8)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<record folder>/mutants/m5_J_minus_1.py", line 174, in check_rigidity
+    for m in range(1, 20 * coarse):
+             ~~~~~^^^^^^^^^^^^^^^^
+TypeError: 'float' object cannot be interpreted as an integer

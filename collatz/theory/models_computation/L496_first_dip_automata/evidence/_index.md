@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:55:59Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T22:10:39Z
 ---
 
 # theory/models_computation/L496_first_dip_automata/evidence
@@ -18,14 +18,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/models_computation/L496_first_dip_automata/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|verify/]]: Second-route check for L496, preserved from the fresh-context
-adversarial verification round: three independent construction
-routes for the fresh-dip family (direct class-row subtraction
-with no automaton products, dip-within difference, running-union
-event difference) with the verifier's own Hopcroft and Moore
-minimizers: full statement size tables, C10c closure, oracle
-bridge, survivor identity, horizon push, and Myhill-Nerode
-minimality certificates in full mode. Exit 0 = green.
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|verify/]]: Independent verification records for L496: refutation_review_4b32b39b7/,
+the record of the graded fresh-context refutation-charge review at
+4b32b39b7 (verdict refutation-failed; grade PASS, tier 1 in force),
+which the claim's tier 1 cites; and the second-route checker of an
+earlier fresh-context pass (aut.py, l436.py, run.py, with its provenance
+below), a leg without a report or grade, outside the graded subject,
+which confers no tier.
 
 ***
 

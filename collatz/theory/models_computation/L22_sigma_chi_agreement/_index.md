@@ -33,10 +33,10 @@ statement: |
   open; it would imply no nontrivial positive cycles and would not
   imply convergence). [map: shortcut T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L20, L21]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:05:00Z
 ---
 
 # theory/models_computation/L22_sigma_chi_agreement
@@ -116,8 +116,8 @@ this artifact: the load-bearing step is that the enumeration covers
 exactly the first-dip prefixes and each margin is the least member
 exceeding 1 times d_p minus rho_p.
 
-**Standing.** Proved (see [_proof.md](_proof.md)); the proof reduces to the
-threshold form of one descent event
+**Standing.** Proved at tier 1 (see [_proof.md](_proof.md)); the proof reduces
+to the threshold form of one descent event
 ([[theory/models_computation/L20_dk_exactly_regular/_index|L20]]), the dip-level
 structure ([[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]), and a
 finite exact audit re-run here from scratch. Machine evidence green in quick and
@@ -126,18 +126,70 @@ equal to the DP prediction), every margin positive with per-level minima
 matching (2 at j = 1, 4 at j = 2, 24,159,191,040 at j = 29), the unique tight
 point at n = 1, a whole-number scan sigma = chi to 2^20 (full), and mutation
 probes (a threshold shifted by one member and a dropped dip level are both
-caught). Author-recorded at tier 0. An independent fresh-context review is
-described here as having re-enumerated the first-dip classes to level 30 with
-its own exact affine state — exactly 1,166,059 classes over exactly the 19
-Beatty levels, level 30 itself dipless as the Beatty law demands — confirmed
-the unique tight point n = 1 and its uniqueness by a tight-point scan across
-all classes, doubled the whole-number sigma = chi scan record to 2^22 with
-zero mismatches (this page's permanent leg stays 2^20), and pressed both
-NOT-full-conjecture parentheticals mathematically, finding both correct as
-stated; no report, grade or verification record of that review is retained in
-this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`. The
-refutation program against the audit is recorded walled at the
+caught). The whole statement survived an independent fresh-context
+refutation-charge review at revision `4b32b39b7` (reviewer: fresh-context
+session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
+separately spawned fresh-context grader (Claude Fable 5.1), distinct from author
+and reviewer; the record is retained under
+[[theory/models_computation/L22_sigma_chi_agreement/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, the legs with their rerun lines and the dependency
+reading. The review restated the theorem with its quantifier and the four
+asserted facts, ran eight attacks, re-derived by hand sigma >= chi from the
+affine identity with rho >= 0 and the class-to-integer transfer, reran the
+author evidence in both modes (10 and 12 checks, exit 0), and rebuilt the claim
+by a route sharing no primitive with this page: enumeration over parity words
+with residues built through the inverse map and rho in closed form, every one
+of the 1,166,059 classes confirmed by iterating T at its audited member and at
+5,900 further members, the 19 levels, the per-level minima and the unique tight
+point reproduced exactly; an own-code scan to 2^24 with zero violations; every
+n <= 2^22 with chi(n) <= 30 landing in an enumerated class at level chi(n) and
+never below its audited member; the cycle half of the conjecture parenthetical
+proved; and nine planted controls on the author harness. The grader re-derived
+both load-bearing steps, reran the author evidence, the reviewer's legs and the
+controls, and confirmed every asserted integer by a third route of its own (a
+residue DFS carrying T^j(r) with no rho recurrence, `grader_audit.py`). Four
+findings, none a counterexample or an unproved load-bearing step: the proof
+cites L20's proof page for the affine identity with rho >= 0 and the descent
+inequality, and "the Terras bijection" for Step 4, facts the premise statement
+fields do not state but which are elementary and re-derived in the report, the
+theorem needing only that parity words are constant on classes (F1, minor);
+`check_scan` in `evidence/main.py` counts a double step-cap exhaustion as
+agreement, harmless in range (the maximum chi below 2^20 is 183 against a cap
+of 1000) but not failing loudly (F2, minor); the statement's parenthetical
+"would not imply convergence" is a flat non-implication that cannot be proved
+without a divergent-orbit model, the defensible wording being "is not known to
+imply convergence" or "does not by itself exclude divergent orbits", while the
+companion "would imply no nontrivial positive cycles" is correct under this
+card's convention, and the grade reads the parenthetical as a wording note
+about the open conjecture, outside the theorem (F3, note); and the proof's
+"minimum margin per level runs 2 at j = 1, 4 at j = 2, up to 24,159,191,040 at
+j = 29" is true at its endpoints while the per-level minima are not monotone in
+j (F4, note). The grade's PASS is the tier-1 acceptance: this card cites the
+grade (`grade.md`) and the report (`report.md`) and asserts no tier of its own.
+It covers the statement field, the Conventions and Scope paragraphs,
+[_proof.md](_proof.md), `evidence/_index.md` less its `verify/` row and
+`evidence/main.py` as they stand at `4b32b39b7`, which are the current text:
+`git diff 4b32b39b7` on this folder shows only this card's tier line,
+`updated:` stamp and body, the `verify/` row and `updated:` stamp of
+`evidence/_index.md`, and the added `verify/` pages and record. The repairs
+the review recommends (F1-F4) are an open Roadmap item, each an edit to a
+reviewed byte disclosed here when made. Dependency reading:
+`depends_on: [L20, L21]`; both read proved, tier 1, no stale mark at
+`4b32b39b7` and read the same in the live ledger at this filing; their own
+acceptances (L20's record at `01e88d5a0`, L21's at `c4f6a0b77`) precede this
+one, cited claims before the citing claim. The proof takes from L20 the affine
+identity with rho >= 0 and the descent inequality n d_p > rho_p, and from L21
+the Beatty dip levels (ii) and the n = 1 datum (iii), all re-derived in the
+report and by the grader. The grade's first condition is that L20 and L21
+stand at tier at least 1 with no stale mark at filing, which they do; should
+either later fall to tier 0 for want of a retained record rather than by
+refutation, the acceptance stays in force and this card discloses the
+premise's live standing; should either be refuted or its proof fail, the
+grade's (e) reading no longer holds and this claim becomes stale until
+re-verified as a whole. No excluded material reached the reviewer; the grade
+records no exposure. The refutation program against the audit is recorded
+walled at the
 [[research/models_computation/sigma_chi_agreement_l22/doors/refute_class_audit/_index|refute_class_audit]]
 door. No Lean declaration exists for this claim in this tree.
 
@@ -147,10 +199,20 @@ door. No Lean declaration exists for this claim in this tree.
   with strict-monotonicity propagation, enumeration completeness via
   the Terras bijection, and the finite exact audit of all 1,166,059
   classes with n = 1 the unique tight point.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the review this card describes left none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` — the
+  subject revision and paths, the fresh-context reviewer's report with its
+  restatement, attacks and verdict refutation-failed, the reviewer's legs and
+  planted controls with recorded outputs, the grader's check, and the grade
+  PASS by a grader distinct from author and reviewer.
+- [ ] The review's recommended repairs, each an edit to a reviewed byte to be
+  disclosed on the standing line when made: the proof page should cite L21's
+  statement (prefix data and (iii)) in place of L20's proof page and prove
+  rho >= 0 in one line (F1); `check_scan` in `evidence/main.py` should fail
+  loudly on step-cap exhaustion, testing `chi is not None and chi == sigma`
+  (F2); the statement's parenthetical should read "is not known to imply
+  convergence" or "does not by itself exclude divergent orbits" (F3); the
+  proof's per-level-minima sentence should not read as monotone growth (F4).
+  None affects the verdict.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at
   [[research/models_computation/sigma_chi_agreement_l22/doors/refute_class_audit/_index|refute_class_audit]].

@@ -116,7 +116,7 @@ nothing more.
 
 Sign-site: the `+1` enters at the collision pinch (the product formula
 on `x_j − x_i`) and through the carry-built `S_N` in the envelope
-identity. Ghost (L34, tier 0): the predicate consumes integer-valuedness
+identity. Ghost (L34, tier 1): the predicate consumes integer-valuedness
 and pairwise distinctness of realized orbit values — the constant-stride
 ghost has no integer values at the collision address; the classifier
 legs are ghost-admitting classification ammunition BY DESIGN, tagged as

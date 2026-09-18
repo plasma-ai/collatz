@@ -1,0 +1,41 @@
+work folder: <work folder>
+--- M1_literal_least_member (quick) exit=1: FAIL expected: n = 1 class gives margin 0
+     FAILURES (2 of 10 checks): every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations), minimum margin at level 2 = 4
+     [FAIL] every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations)
+     [FAIL] minimum margin at level 2 = 4
+--- M2_rho_recurrence_off (quick) exit=1: FAIL expected: anchors and tight point move
+     FAILURES (4 of 10 checks): every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations), minimum margin at level 2 = 4, minimum margin at level 18 = 43253760, unique tight point: the literal least member fails the strict inequality exactly once — class 1 mod 4 at level 2 (n = 1)
+     [FAIL] every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations)
+     [FAIL] minimum margin at level 2 = 4
+     [FAIL] minimum margin at level 18 = 43253760
+     [FAIL] unique tight point: the literal least member fails the strict inequality exactly once — class 1 mod 4 at level 2 (n = 1)
+--- M3_survival_ge (quick) exit=0: PASS expected: 3^a = 2^j impossible, so no behaviour change
+     ALL CHECKS PASS (10 checks)
+--- M4_total_off_by_one (full) exit=1: FAIL expected: total check
+     FAILURES (1 of 12 checks): total classes at 30 = 1166058
+     [FAIL] total classes at 30 = 1166058
+--- M5_parity_flipped (quick) exit=1: FAIL expected: wrong residues; DP identity alone would not catch it
+     FAILURES (4 of 10 checks): minimum margin at level 1 = 2, minimum margin at level 2 = 4, minimum margin at level 18 = 43253760, unique tight point: the literal least member fails the strict inequality exactly once — class 1 mod 4 at level 2 (n = 1)
+     [FAIL] minimum margin at level 1 = 2
+     [FAIL] minimum margin at level 2 = 4
+     [FAIL] minimum margin at level 18 = 43253760
+     [FAIL] unique tight point: the literal least member fails the strict inequality exactly once — class 1 mod 4 at level 2 (n = 1)
+--- M6_scan_includes_1 (quick) exit=1: FAIL expected: sigma(1) undefined vs chi(1) = 2
+     FAILURES (1 of 10 checks): whole-number scan: sigma(n) = chi(n) for every 1 < n <= 16384
+     [FAIL] whole-number scan: sigma(n) = chi(n) for every 1 < n <= 16384
+--- M7_audit_only_to_29 (full) exit=0: informational: 30 is dipless, so coverage is identical
+     ALL CHECKS PASS (11 checks)
+--- M8_drop_level_29_silently (full) exit=1: FAIL expected: DP identity and level-29 anchor
+     FAILURES (4 of 12 checks): per-level first-dip counts to 30 equal the DP prediction f_(j-1)(a_j) at every level, realized dip levels are exactly the Beatty levels in range (19 levels at jmax = 30; here 18), total classes at 30 = 1166059, minimum margin at level 29 = 24159191040
+     [FAIL] per-level first-dip counts to 30 equal the DP prediction f_(j-1)(a_j) at every level
+     [FAIL] realized dip levels are exactly the Beatty levels in range (19 levels at jmax = 30; here 18)
+     [FAIL] total classes at 30 = 1166059
+     [FAIL] minimum margin at level 29 = 24159191040
+--- M9_least_member_plus_one_class (quick) exit=1: FAIL expected: auditing one member below n_min
+     FAILURES (4 of 10 checks): every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations), minimum margin at level 1 = 2, minimum margin at level 2 = 4, minimum margin at level 18 = 43253760
+     [FAIL] every margin at the least member exceeding 1 is strictly positive (1752 classes, zero violations)
+     [FAIL] minimum margin at level 1 = 2
+     [FAIL] minimum margin at level 2 = 4
+     [FAIL] minimum margin at level 18 = 43253760
+MUTATION SUITE AS EXPECTED
+EXIT=0

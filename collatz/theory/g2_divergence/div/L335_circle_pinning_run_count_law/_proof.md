@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:20:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T21:05:00Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/_proof
@@ -155,14 +155,29 @@ R_j(L) <= 2^{j-E_min(L)} + L.
 
 **Comparison with L329(c).** The multiplicative law is
 W(L-1) max(1, 2^{j+1-E_min(L)}). Both bounds are exact arithmetic
-expressions; the comparison grid (evidence check 5, exact integers,
-j = 2..60, L = 2..40) confirms the new law is smaller for every
-L >= 6 at every j -- W(L-1) grows like (4/3)^{L-1} against the
-additive L -- while at exactly the seven small points
+expressions. Write t = 2^{j-E_min(L)} (a power of 2) and
+W = W(L-1), so the new law is t + L and the old is W max(1, 2t).
+If t >= 1/2 then old - new = t(2W - 1) - L >= W - L - 1/2; if
+t < 1/2 then old - new = W - t - L > W - L - 1/2. So the new law is
+smaller at every j as soon as W(L-1) >= L + 1, and this holds for
+every L >= 6: W(5) = 7, and for m >= 5 the recurrence
+W(k) = W(k-2) + W(k-3) (L329's setting) gives
+W(m+1) - W(m) = W(m-1) - W(m-3) = W(m-4) >= 2, so W(L-1) - L is
+nondecreasing from 1 at L = 6 -- W(L-1) grows like (4/3)^{L-1}
+against the additive L. For L <= 5 the old law is smaller iff
+W max(1, 2t) < t + L, decided case by case: L = 2 (W = 2,
+t = 2^{j-1} >= 2) never, since 4t < t + 2 needs t < 2/3; L = 3
+(W = 3, t = 2^{j-3}) only at j = 2; L = 4 (W = 4, t = 2^{j-4}) only
+at j = 2, 3; L = 5 (W = 5, t = 2^{j-6}) only at j = 2..5. For
+L = 3, 4, 5 the old law wins exactly while 2t <= 1, where
+old = W < t + L, and fails from t = 1 on, where 2tW < t + L would
+need t < L/(2W - 1) < 1. Hence the exactly seven small points
 (2,3), (2,4), (2,5), (3,4), (3,5), (4,5), (5,5), all in the hover
-regime E_min(L) >= j + 1, the multiplicative law's max(1, .) floor
-of W(L-1) copies beats 2^{j-E_min} + L. Both laws stand; a consumer
-cites the minimum. QED (c)
+regime E_min(L) >= j + 1, at which the multiplicative law's
+max(1, .) floor of W(L-1) copies beats 2^{j-E_min} + L. The
+comparison grid (evidence check 5, exact integers, j = 2..60,
+L = 2..40) confirms both statements on its range. Both laws stand;
+a consumer cites the minimum. QED (c)
 
 ## (d) Hover linearization
 
@@ -253,8 +268,8 @@ for every fixed beta < 1. This widens the criterion of
 (beta < 18/25, from the exponential hover count L329(e)) to the
 full range beta < 1: the count side is no longer the bottleneck.
 The trivial capacity-order cap (every dwell <= 2^j/3 + 3) gives
-sum_j L*(j)/3 -- linear divergence -- so what separates the hover
-channel from closure is exactly one factor of j^{1+eps}:
+sum_j L*(j)/3 -- terms growing linearly -- so what separates the
+hover channel from closure is exactly one factor of j^{2+eps}:
 D_j <= 2^j/j^{2+eps} suffices, since L*(j)/j^{2+eps} is summable.
 QED (f)
 

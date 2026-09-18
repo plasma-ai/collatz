@@ -91,7 +91,7 @@ orbit-layer machinery (H2 depth caps, tameness) cannot finance it.
 recursion `r(vw) = (2^v r(w) - 1)/3`; the twin analog is not fatal
 (census-layer divergence financing — the wall to check is the ghost, not the
 twin), and the ghost answer is that the instrument consumes the actual 2-adic
-digit law of the carry rationals, which L34's ghost class (tier 0) lacks.
+digit law of the carry rationals, which L34's ghost class (tier 1) lacks.
 
 **Probe verdicts (exact arithmetic; the record lives in `evidence/`).**
 

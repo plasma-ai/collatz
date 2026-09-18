@@ -49,7 +49,7 @@ drift-to-floor crossover and understate the asymptotic cost
 
 **Sign-site.** The tilt is taken around the drift `log2 3 - 1` of the genuine
 valuation cocycle under the uniform 2-adic digit law — input the
-constant-stride ghost (L34, tier 0) lacks; the twin analog is census-layer and not
+constant-stride ghost (L34, tier 1) lacks; the twin analog is census-layer and not
 fatal for a divergence-financing count.
 
 **First step.** One page plus one exact evidence harness: state the bound

@@ -1,0 +1,26 @@
+  [ok] (5/4)^9 >= e^2 (1/ln(5/4) <= 4.5) -- (5/4)^9 = 7.45058, e^2 <= 7.38906
+  [ok] (9/8)^17 >= e^2 (1/ln(9/8) <= 8.5) -- (9/8)^17 = 7.40616
+  [ok] 3^12 > 2^19
+  [ok] (E2) ln N <= 2 sqrt N - 2 on integers to 10^5 and powers of 10 to 10^30
+  [ok] main ray: 2 d_(i+1) - 3 d_i in {0,1} (Ax2 error <= 1/2), d_i >= 4, strictly increasing
+  [ok] S* Ax1 at every N in [1, 10000000]: ghosts(N) <= 10 sqrt N
+  [ok] S* Ax3 total at every N in [1, 10000000]: 3 + ghosts(N) <= 12 sqrt N
+      info: sup ghosts^2/N = 25/21 at N = 21 (reviewer: 25/21 at N = 21)
+  [ok] sup of ghosts^2/N on [1, 10^7] is 25/21 at N = 21, as the reviewer found
+  [ok] analytic chain: (i+1) <= 4.5 ln d_i + 1 at every ghost size d_i <= 10^7
+  [ok] Terras bijection V_k on residues mod 2^k, k <= 10 (so Lemma M j=1 bound 3 is safe)
+  [ok] 0^4 1^7: m_0 <= 4, recurrence m_(t+1) <= r(m_t+1)+1 and drift m_t <= (4+K_u) r^t, 400 blocks
+  [ok] 0^389 1^665: m_0 <= 4, recurrence m_(t+1) <= r(m_t+1)+1 and drift m_t <= (4+K_u) r^t, 60 blocks
+  [ok] 0^7 1^12: m_0 <= 4, recurrence m_(t+1) <= r(m_t+1)+1 and drift m_t <= (4+K_u) r^t, 1000 blocks
+      info: 0^31 1^53: r - 1 = 2.0903e-03, K_u = 957.8, N = 2615, exact ghost count <= N = 5378
+  [ok] 0^31 1^53 at the proof's N: exact ghost count > 60 sqrt N (breaches C0 = 60 and C0 = 10)
+  [ok] 0^31 1^53: N <= 10/(r - 1) and blocks with m_t <= N number > 1/(r - 1)
+  [ok] reviewer's prefix lower bound 5378 <= exact count
+  [ok] (a, p) = (665, 1054): 1 < r and r - 1 < 1/1000
+  [ok] 0^7 1^12: oversized fixed run of 3000 blocks gives exactly 3,689 points <= 10^4 -- got 3689
+  [ok] 0^7 1^12: blocks 1000..2999 contribute zero points <= 10^4 (tail is clear)
+  [ok] 0^7 1^12: 3,689 > 1,000 = 10 sqrt(10^4)
+  [ok] (1,1,0) at every N in [1, 1000000]: ghosts <= 51 sqrt N + 3, <= 60 sqrt N, ghosts + 3 <= 60 sqrt N
+  [ok] (1,1,0): e1, e2 > block start and next start >= 9/8 start, 500 blocks
+
+GRADER SPOT-CHECK: ALL PASS

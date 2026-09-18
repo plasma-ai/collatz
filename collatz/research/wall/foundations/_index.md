@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-18T22:10:39Z
 ---
 
 # research/wall/foundations
@@ -70,7 +70,7 @@ quantities the claim does not kill -- coefficient decay slopes
 empirical-limit statistics V(s) -- together with positivity of the
 integer trace, which nu_7 shows measure-side hypotheses cannot
 supply. The other door seeks independent adversarial verification
-of L290 with L289; both stand at tier 0 until then.
+of L290 with L289 (tier 1); L290 is tier 0 until then.
 
 [[research/wall/foundations/no_affine_linearization_l66/_index|no_affine_linearization_l66/]]: L66 shows the charter map has no affine linearization on Z_2 and that
 every abelian-algebraic compactification of both expansions kills the

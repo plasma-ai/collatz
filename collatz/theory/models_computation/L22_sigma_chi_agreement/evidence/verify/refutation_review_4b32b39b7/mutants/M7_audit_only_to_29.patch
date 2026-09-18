@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -180,7 +180,7 @@
+     checker = Checker()
+     quick = arguments.quick
+ 
+-    check_audit(checker, 18 if quick else 30)
++    check_audit(checker, 18 if quick else 29)
+     check_scan(checker, 1 << 14 if quick else 1 << 20)
+     check_mutations(checker, 10)
+ 

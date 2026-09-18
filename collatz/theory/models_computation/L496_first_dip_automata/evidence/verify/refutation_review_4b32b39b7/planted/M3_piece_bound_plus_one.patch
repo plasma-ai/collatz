@@ -1,0 +1,11 @@
+--- a/util/first_dip.py
++++ b/util/first_dip.py
+@@ -106,7 +106,7 @@
+                         else min(prev, n_thr)
+                 elif d < 0 and rho_n < 0:
+                     # ceil(rho/d) = -(rho // (-d)) for d < 0
+-                    u_thr = -(rho_n // (-d)) - 1
++                    u_thr = -(rho_n // (-d))
+                     if u_thr >= 1:
+                         uj2[cc] = u_thr
+                         prev = self.maxu[c]

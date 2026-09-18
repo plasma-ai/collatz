@@ -1,0 +1,8 @@
+n = 1: sigma = None (None = undefined within cap 5000), chi = 2
+scanned 1 < n <= 16777216 in 18.8s
+claim violations (chi <= 30, sigma != chi): 0 []
+n with chi > 30 in range (outside claim): 199643; of those with sigma != chi: 0 []
+max chi in range: 287 at n = 13421671
+cap hits: 0 []
+INDEPENDENT SCAN PASS
+EXIT=0

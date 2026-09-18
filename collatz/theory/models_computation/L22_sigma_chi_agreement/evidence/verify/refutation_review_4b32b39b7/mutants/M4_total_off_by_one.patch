@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -42,7 +42,7 @@
+ from tools import (Checker, coefficient_stopping_time, evidence_parser,
+                    stopping_time)
+ 
+-TOTAL_AT_30 = 1166059
++TOTAL_AT_30 = 1166058
+ MIN_MARGIN_ANCHORS = {1: 2, 2: 4, 18: 43253760, 29: 24159191040}
+ 
+ 

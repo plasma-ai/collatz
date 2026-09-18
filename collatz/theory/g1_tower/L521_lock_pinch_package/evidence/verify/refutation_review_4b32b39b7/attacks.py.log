@@ -1,0 +1,20 @@
+A1 necessity witness 2^20-1: O = 128 of N = 250, first 20 all odd: True min odd point: 1 eps=1/10 dip (exact): True O/N = 0.512 1/L3 - 1/10 = 0.5309297535714576
+   first index with x = 1: 117
+A2 tail-bound certificate 3^15 < 2^24: True (3 L3 - 5 = -0.24511249783653177 )
+A2 pd(3): True D3(3) = 6 3v(3) = 6
+A2 pd(1): True D3(1) = 3
+A2 pd(14): False D3(14) = 7 3v(14) = 0
+A3 orbit of 3, first 11 points: [3, 5, 8, 4, 2, 1, 2, 1, 2, 1, 2] pd times <= 10: [0, 1, 2, 3, 5, 7, 9]
+A3 [d1]-literal witness: s*=0 (x=3, pd), k=5 (x=1, pd): floor holds? False lhs = 32768 rhs = 303256405652583481344 ; window funded? False
+A4 window [14 -> 7]: v(14) = 0 v(7) = 3 3*Delta v = 9 2N = 2 cap holds? False
+A4 ceiling (e) on [14 -> 7] exact: True
+A5 forward-pd recount: pairs = 45514 (frozen 45514) funded = 17362 (frozen 17362) anchored = 6458 (frozen 6458); floor holds on all: True
+A5 [d1]-literal violations on battery (pd anchor, later pd time, floor fails): 331049 first: ('odd 3 N=50', 0, 3, 5, 1)
+A5 3 Delta v > 2N from a pd anchor (should be 0): 0
+A5 3 Delta v > 2N on arbitrary windows (first 20 battery orbits): 506 first: ('odd 3 N=50', 4, 2, 5, 1)
+A6 L63(ii) cap numerically (k <= 1e5): natural-log reading: True base-2 reading: True
+A6 eta~ constant 1/(2 ln 2) = 0.7213475204444817
+A7 random windows: identity True floor (a) True ceiling (e) True Route-1 bound on 2117 dips: True
+A8 window from 2^10, N=5: odd steps = 0 -> eta~_N = 0, not > 0
+A9 funded windows (any endpoints, first 50 orbits): 30871 floor holds: True
+A10 tail bound a_k <= 3 log2(x0+1) - k/5 on the three climbers: True

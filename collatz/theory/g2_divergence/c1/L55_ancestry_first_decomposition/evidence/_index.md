@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:13:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence
@@ -20,12 +20,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/_index|verify/]]: Second-route check for L55, preserved from the fresh-context
-adversarial verification round: clause (c) verified at every x in
-[1, 5000] and at the ray boundaries x = 2^k m -+ 1, never-returns
-checked via cycle scans and unit closure to 10^6, (a)+(e) pushed to
-500000 on the cousin, and criterion (b) rebuilt by forward
-inversion. Exit 0 = all checks green.
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/_index|verify/]]: Independent verification records for L55: refutation_review_4b32b39b7/
+holds the fresh-context refutation-charge whole-claim review at subject
+revision 4b32b39b7 -- the reviewer's report (verdict refutation-failed)
+with its attack leg and seven planted controls, and the grade (PASS; the
+tier-1 acceptance) with the grader's spot-check -- the record the card's
+tier 1 cites; beside it, the earlier second-route leg main.py, retained
+without a report or grade and conferring no tier.
 
 ***
 

@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-17T16:43:23Z
+updated: 2026-09-18T22:31:09Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence
@@ -21,14 +21,13 @@ updated: 2026-09-17T16:43:23Z
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|verify/]]: Second-route check for L68, preserved from the fresh-context
-adversarial verification round: three independent routes (tree
-expansion of alive classes, definitional first-dip oracle, pure
-lattice DP), the verifier's own Hopcroft minimal-DFA sizes, the
-layer-2 threshold sweep, the sign-comparison legs whose witnesses
-the repaired statement pins, and mutation probes. The wrapper
-re-runs all four legs and diffs each JSON output against the
-pinned verification record exactly. Exit 0 = green.
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|verify/]]: Independent verification material for L68: the earlier fresh-context
+reviewer harness, a leg without a report that confers no tier, and
+refutation_review_4b32b39b7/, the graded refutation-charge whole-claim
+review at subject revision 4b32b39b7 with the reviewer's legs, nine
+mutation probes and the grader's recount. The wrapper re-runs the four
+harness legs and diffs each JSON output against the pinned record
+exactly; exit 0 = green.
 
 ***
 

@@ -47,9 +47,9 @@ door-side composition (bar clause 3).  No claim id is requested for
 this route.
 
 The standing rows are read at their live tiers: L577, L328, L29, L379,
-and L579 are tier 1; L578 and L580 are tier 0 (at a9fa24a6a they read
-tier 1); L381, L521, and L134 are tier 0.  Everything new on this page
-is author-recorded only.
+L579, and L134 are tier 1; L578 and L580 are tier 0 (at a9fa24a6a they
+read tier 1); L381 and L521 are tier 0.  Everything new on this page is
+author-recorded only.
 
 ## 1. The W-uniform endpoint law
 

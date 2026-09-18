@@ -1,0 +1,8 @@
+entries with U >= 1: 1755
+entries with a dipping member (U >= c): 48
+entries with U >= 1 but no member in [1, U] (U < c): 1707
+entries in classes alive through j: 495 ; of those with a dipping member: 0
+alive-class entries with a dipping member (level, class, U): []
+entries with a dipping member per level: {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}
+alive-class entries per level: {3: 1, 4: 2, 5: 3, 6: 7, 7: 12, 8: 18, 9: 37, 10: 63, 11: 127, 12: 225}
+examples U < c: [(3, 5, 4, 0), (3, 7, 6, 2), (4, 5, 2, 0), (4, 7, 2, 2), (4, 9, 1, 0)]

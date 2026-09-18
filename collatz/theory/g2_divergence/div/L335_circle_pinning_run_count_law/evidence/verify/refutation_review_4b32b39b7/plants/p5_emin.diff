@@ -1,0 +1,11 @@
+--- evidence/main.py@4b32b39b7
++++ plants/p5_emin.py
+@@ -91,7 +91,7 @@
+ 
+ def e_min(length):
+     m = length - 1
+-    return m + m // 2
++    return m + (m + 1) // 2
+ 
+ 
+ def l_star(j):

@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:55:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T22:10:39Z
 ---
 
 # theory/wall/drift
@@ -22,8 +22,9 @@ for every p >= 1, hence liminf D_p/log p >= -1/(6 log 6); any
 golden-mean word with liminf D_p(w)/log p strictly below that
 threshold is the itinerary of NO divergent positive orbit --
 every super-logarithmic decay profile dies, not only linear.
-The threshold itself is out of reach: no exclusion at equality,
-no realizability claim above. Proved; map: C.
+The threshold itself is out of reach: no exclusion within a
+bounded offset of it, no realizability claim above. Proved;
+map: C.
 
 [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134_depth_capacity_ledger/]]: L134 (span depth-capacity ledger): the exact span transport
 identity 2^{e_S} n_{t2} = 3^{a_S} P_S n_{t1} prices any germ's

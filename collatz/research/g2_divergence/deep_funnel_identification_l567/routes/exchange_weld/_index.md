@@ -95,4 +95,4 @@ conductor degeneration; the word grammar (run lengths >= 0) excises the
 conductor-free minimizer 4 from every window. The identity itself is
 family-covariant — it prices and cannot kill; the kill lives in the
 windowed bound. Ghost: the exchange consumes y's integrality (the
-g-lattice), which the ghost ray (L34, tier 0) lacks.
+g-lattice), which the ghost ray (L34, tier 1) lacks.

@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -124,7 +124,7 @@
+         else:
+             n >>= 1
+         if (1 << j) > m ** a:
+-            return j
++            return j + 1 if j < k else j
+     return 0
+ 
+ 

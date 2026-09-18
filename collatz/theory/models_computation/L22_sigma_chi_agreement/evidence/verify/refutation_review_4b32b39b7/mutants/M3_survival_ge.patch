@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -88,7 +88,7 @@
+                 a2, rho2 = a, rho
+             else:
+                 a2, rho2 = a + 1, 3 * rho + two_j
+-            if pow3[a2] > (two_j << 1):
++            if pow3[a2] >= (two_j << 1):
+                 stack.append((j + 1, res2, a2, rho2))
+             elif bit == 0:
+                 level = j + 1

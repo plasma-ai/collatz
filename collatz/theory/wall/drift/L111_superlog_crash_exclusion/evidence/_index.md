@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:15:02Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence
@@ -19,6 +19,14 @@ updated: 2026-09-05T00:54:50Z
 [[theory/wall/drift/L111_superlog_crash_exclusion/_index|..]]
 
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/main.py|main.py]]: ...
+
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/_index|verify/]]: Independent verification records for L111: refutation_review_4b32b39b7/
+holds the fresh-context refutation-charge whole-claim review at 4b32b39b7
+-- the reviewer's report (verdict refutation-failed; six findings, none a
+disproof, one a precision defect in the (iv) fence sentence) with its
+checks and five planted controls, and the separate grader's grade (PASS;
+tier 1 for the reviewed text, conditional on the fence repair) with its
+spot-check; the repaired statement is author-recorded.
 
 ***
 

@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -251,7 +251,7 @@
+                 yy = (yc + ma) % mod_cur if hi else yc
+                 if yy & 1:
+                     an = ac + 1
+-                    rn = m * rc + b * size
++                    rn = m * rc - b * size
+                     yn = ((m * yy + b) >> 1) % mod_next
+                 else:
+                     an = ac

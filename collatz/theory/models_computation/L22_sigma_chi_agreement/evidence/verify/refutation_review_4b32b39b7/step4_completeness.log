@@ -1,0 +1,7 @@
+enumerated classes: 1166059
+scanned 2..4194304: n with chi<=30 outside every enumerated class: 0 []
+classes with n_min <= 4194304: 55800; realized by scan: 55800; unrealized: 0 []
+classes realized but with n_min > NMAX (impossible): 0
+max chi for n <= 2^20: 183; max chi for n <= 4194304: 224
+STEP4 COMPLETENESS PASS
+EXIT=0

@@ -1,0 +1,6 @@
+mutant M10 rig (3,+1) K=18
+DEAD in range: every F_j language identical to pristine
+mutant M10 rig (3,-1) K=18
+DEAD in range: every F_j language identical to pristine
+mutant M10 rig (5,+1) K=12
+DEAD in range: every F_j language identical to pristine

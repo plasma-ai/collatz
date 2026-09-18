@@ -1,0 +1,27 @@
+  [ok] (3,+1) |B_18|min = 645 (F strictly simpler at the top)
+  [ok] (3,+1) C9: two-route isomorphism at every j <= 18
+  [ok] (3,+1) C10: chain containment, running-union partition, spot disjointness
+  [ok] (3,+1) C11: emptiness exactly off the Beatty staircase; witnesses canonical, sigma-checked, minimal-length
+  [ok] (3,+1) C12: oracle agreement (exhaustive to 65536, 2000 random 63-bit per level) + canonicity rejections
+  [ok] (3,+1) C13: N(k) = 2^k - sum g(j) 2^(k-j) matches published N3 for k <= 18
+  [ok] (3,+1) sizes: |F_j|min equals the claim table for j <= 18
+  [ok] (3,-1) C9: two-route isomorphism at every j <= 18
+  [ok] (3,-1) C10: chain containment, running-union partition, spot disjointness
+  [ok] (3,-1) C11: emptiness exactly off the Beatty staircase; witnesses canonical, sigma-checked, minimal-length
+  [ok] (3,-1) C12: oracle agreement (exhaustive to 16384, 2000 random 63-bit per level) + canonicity rejections
+  [ok] (3,-1) C13: N(k) = 2^k - sum g(j) 2^(k-j) matches published N3 for k <= 18
+  [ok] (3,-1) sizes: |F_j|min equals the claim table for j <= 18
+  [ok] (5,+1) C9: two-route isomorphism at every j <= 12
+  [ok] (5,+1) C10: chain containment, running-union partition, spot disjointness
+  [ok] (5,+1) C11: emptiness exactly off the Beatty staircase; witnesses canonical, sigma-checked, minimal-length
+  [ok] (5,+1) C12: oracle agreement (exhaustive to 16384, 2000 random 63-bit per level) + canonicity rejections
+  [ok] (5,+1) C13: N(k) = 2^k - sum g(j) 2^(k-j) matches published N5 for k <= 12
+  [ok] (5,+1) sizes: |F_j|min equals the claim table for j <= 12
+  [ok] DC1: g vectors identical for (3,+1) and (3,-1)
+  [ok] DC1: h == g for b = +1 (rays only, no pieces)
+  [ok] DC1: h(j) = 1 at every level for (3,-1) (one fresh-content class per level)
+  [ok] DC1: |F_j|min moves with the sign at exactly the recorded levels (7, 10, 12, 13, 16, 18)
+  [ok] mutation: nulling one fresh ray class at the deepest Beatty level breaks the two-route isomorphism
+  [ok] mutation: perturbing g at one level breaks the C13 survivor identity
+  [ok] mutation: a toggled staircase disagrees with the machine emptiness pattern
+ALL CHECKS PASS (26 checks)

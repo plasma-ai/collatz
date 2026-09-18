@@ -1,0 +1,3 @@
+x_s = 2^10 * 27, s' = 10 (x=27), eps = 1/10:
+  windows that are dips from s but not from s': 72 first (N', O) = (1, 1)
+  dips from both: 0 ; dips from s' only: 0

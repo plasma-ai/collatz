@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -98,7 +98,7 @@
+                     if rho < 0:
+                         rho_neg = True
+                     d = two_j1 - m ** a1
+-                    nthr = rho // d + 1
++                    nthr = rho // d
+                     lo = max(0, -((cc - nthr) // two_j1))
+                     if lo > max_lo:
+                         max_lo = lo

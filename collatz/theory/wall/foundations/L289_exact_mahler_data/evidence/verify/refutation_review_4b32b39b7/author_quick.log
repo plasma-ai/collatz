@@ -1,0 +1,19 @@
+  [ok] parity closed form c_k = (-1)^(k-1) 2^(k-1) matches finite differences, k <= 60
+  [ok] parity valuation exact: v_2(c_k) = k - 1 at every k >= 1
+  [ok] C-step closed form c_1 = 4, c_k = (-1)^(k-1) 2^(k-3) (5k+4) matches finite differences, k <= 60
+  [ok] C-step valuation v_2(c_k) = k - 3 + v_2(5k+4) at every k >= 2
+  [ok] C-step slope exactly 1: v_2(c_k) = k - 3 at every odd k >= 3
+  [ok] cylinder generating function = finite differences, m = 1, all r, k <= 200
+  [ok] cylinder valuation bound v_2(c_k) >= ceil((k - 2^m + 1)/2^(m-1)), m = 1
+  [ok] slope attainment r = 0, m = 1: equality at 199 >= 140 of the first 200 coefficients (exact count 199)
+  [ok] cylinder generating function = finite differences, m = 2, all r, k <= 200
+  [ok] cylinder valuation bound v_2(c_k) >= ceil((k - 2^m + 1)/2^(m-1)), m = 2
+  [ok] slope attainment r = 0, m = 2: equality at 148 >= 140 of the first 200 coefficients (exact count 148)
+  [ok] anchor: m = 1, r = 1 generating function reproduces the parity coefficients
+  [ok] band: U_(k,m) = 0 for 3k+1 < m <= 3k+20, k <= 20
+  [ok] operator identity c(parity o C) = U c(parity), k <= 20
+  [ok] operator identity c(1_(r mod 4) o C) = U c(1_(r mod 4)), all r, k <= 20
+  [ok] binom(2y, m) transform identity, y <= 40, m <= 12
+  [ok] binom(3y+1, m) transform identity, y <= 40, m <= 12
+  [ok] window growth g^n(K) = 3^n K + (3^n - 1)/2, K <= 8, n <= 12
+ALL CHECKS PASS (18 checks)

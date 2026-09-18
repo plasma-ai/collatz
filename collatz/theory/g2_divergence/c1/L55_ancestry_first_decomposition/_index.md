@@ -46,10 +46,10 @@ statement: |
   3 oddpart(n) - 1 == 2 (mod 3) (odd Cm-preimages require == 2
   (mod 6); units are Cm-closed). [map: C; 3n-1 mirror in-statement]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L12, L13]
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T21:00:00Z
 ---
 
 # theory/g2_divergence/c1/L55_ancestry_first_decomposition
@@ -136,37 +136,100 @@ The dependency edges
 follow the proof's actual citations and deliberately diverge from the
 old registry row's dependency note, which named L14's window machinery:
 the counting identity here is elementary ray arithmetic and consumes no
-L14 content. Recorded by its author (tier 0). This card describes a
-fresh-context refutation review -- the filed clauses (a)-(e) diffed
-against both the row of record and the author's full statement
-(faithful, the residual-rays clause carried, the mirror clause verbatim
-with the 2 (mod 6) landing), all five clauses plus the mirror re-derived
-by hand (the == 4 / == 2 (mod 6) preimage criteria with y-oddness
-forced, unit closure under both maps, the exit-step arithmetic, the
-ray-count identity's integer-floor step, the odd-m one-step equivalence
-with the m = 1 edges, and the cousin 5-cycle arithmetic), both evidence
-modes green with all five mutation probes convicting fast, and an
-original attack (an exhaustive (c)-identity sweep at every x in [1,
-5000] on both maps where the shipped evidence samples five x-values,
-ray-boundary probes x = 2^k m -+ 1 for all odd 3-multiple anchors m <=
-99, the cousin cross-check extended to 5 * 10^5 with 335,807 nonmembers
-confirming genuine mixedness, unit closure exhaustive to 10^6, and the
-(b) criterion re-derived by forward inversion with odd-preimage
-uniqueness) -- that failed to refute the claim with zero discrepancies.
-The review's robustness note is folded in: the evidence's two remaining
-unbounded walk loops now carry the same raise-on-exhaustion step bound
-as the membership table. The review's second-route harness is retained
-verbatim under
+L14 content. Tier 1 on a filed record: the whole statement, proof and
+evidence at revision `4b32b39b7` survived an independent fresh-context
+refutation-charge review (reviewer: fresh-context session, Claude Fable
+5.1; verdict **refutation-failed**), graded **PASS** with tier 1 asserted
+by a separately spawned fresh-context grader (Claude Fable 5.1), distinct
+from author and reviewer; the record -- report, grade, the reviewer's
+attack leg with its two recorded logs, the seven planted controls with
+their driver and recorded log, and the grader's spot-check with its
+output -- is retained under
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency rows read; this card
+records the tier citing that grade (`grade.md`) and the report
+(`report.md`) and asserts none of its own. The review restated all five
+clauses, the meta clause and the 3n - 1 mirror; re-derived by hand the
+per-ray count behind (c) (the floor step), the one-step equivalence and
+residual description in (e) and the never-returns half of (d), and found
+that (c) at every x is exactly (a) restricted to 3-multiples in counting
+form; by machine, with membership decided per orbit by Brent cycle
+detection and no shared table, tested ray homogeneity, the forward
+ancestry of every 3-multiple against its ray, the exit-step set identity
+and the residual structure to 60000 on both maps, the (c) identity at
+every integer x in [1, 5000] by explicit ray enumeration and at every
+power-of-two crossing to 60000, and the preimage sets by brute force to
+2500; reran the author evidence in both modes and planted seven controls
+on it, each caught (exit 1, the seventh by the raise on cap exhaustion).
+The grader re-derived (a)-(e) and the mirror, diffed the extraction
+against the frozen bytes, ran a third route (`spotcheck.py`: color-walk
+membership, halving floor-log, (c) at every x <= 3000, (e) as an exact
+set equality), reran the evidence and the attack leg, and diffed the M3
+control against the frozen `main.py`. Four findings, none load-bearing,
+recorded on the record page, none applied: the docstring of
+`evidence/main.py` names in its item 5 a check of the equivalence's two
+sides that the program does not contain (the evidence index makes no
+such claim; the reviewer's own leg confirms the equivalence on both
+maps); the charter-map legs (a), (c) and (e) cannot fail within the
+checked range, every n <= 200000 being a member, so their teeth come
+from the cousin leg and its mixedness check (observation); `is_cm_cycle`
+has no step cap, so on a divergent input it would hang rather than
+misclassify, its two inputs being fixed and terminating (cosmetic); and
+"verbatim" in the mirror clause means after the substitutions the
+parenthetical itself names (wording). The reviewer disclosed, outside
+the extraction and the law pages, the four `tools` modules the evidence
+imports, three git identity commands whose only content output was one
+commit subject line, and five recent commit subjects seen in its
+starting context, none concerning L55; the grader read the four modules
+(shared utilities, no L55 content), ruled the read set exactly disclosed
+and the git output immaterial, and ruled that the overlap of one attack
+(the (c) sweep at every x in [1, 5000]) with the earlier retained leg
+below indicates no exposure (a natural cap for a quadratic leg; no
+figure, parameter or phrase shared); the record's filing page states
+these rulings. The acceptance applies to the statement field,
+[_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as
+they stand at `4b32b39b7`, which are the current text:
+`git diff 4b32b39b7` on this folder shows only this card's tier line,
+`updated:` stamp and body, the `verify/` row and `updated:` stamp in
+`evidence/_index.md`, the record's row, lane paragraph, `desc:` field
+and `updated:` stamp in `evidence/verify/_index.md`, and the added
+record. Dependency reading: L12 and L13 proved, tier 1, no
+`standing: stale` mark in the live ledger at `4b32b39b7` and at this
+filing, the reading the grade's first condition requires, each on its
+own filed record (L12 at `refutation_review_01e88d5a0/`, L13 at
+`refutation_review_c4f6a0b77/` under their cards' `evidence/verify/`);
+L13 consumes L12 and L12 consumes nothing, so there is no cycle; neither
+is load-bearing, the proof re-deriving the preimage facts and the ray
+identity inline. Under the standing rules, if either premise later falls
+to tier 0 for want of a retained record the acceptance stays in force
+and this card discloses the premise's live standing; a refutation of
+either would make L55 stale. An earlier fresh-context review's
+robustness note is folded into the evidence: its two walk loops carry
+the same raise-on-exhaustion step bound as the membership table
+(`is_cm_cycle`, on its two fixed inputs, carries none: the third
+finding above). That earlier review's second-route harness is
+retained verbatim under
 [[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
 Nothing mathematical is open; a zero-loss reduction frame of identities
-and equivalences, with the review's one robustness note folded in. Open:
+and equivalences, with an earlier review's one robustness note folded
+in. Open:
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none; the reviewer harness retained there is
-  a leg, not a report.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_4b32b39b7/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, attacks and verdict refutation-failed, the
+  reviewer's attack leg and seven planted controls with their recorded
+  logs, the grader's spot-check with its output, and the grade PASS by a
+  grader distinct from author and reviewer.
+- [ ] The review's non-blocking evidence repairs, each an edit to a
+  reviewed byte to be disclosed on the standing line and in
+  `evidence/_index.md` when made, as the grade's fourth condition says:
+  remove or implement item 5 of the `evidence/main.py` docstring, which
+  names a check of the equivalence's two sides the program does not
+  contain (Finding 1), and cap `is_cm_cycle` so that a divergent input
+  fails instead of hanging (Finding 3). Not required for the tier; the
+  statement and proof are unchanged either way.

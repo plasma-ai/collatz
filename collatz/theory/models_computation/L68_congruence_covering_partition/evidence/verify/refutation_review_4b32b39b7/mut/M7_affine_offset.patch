@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -44,7 +44,7 @@
+             ma = m ** a
+             for hi in (0, 1):
+                 cc = c + (hi << j)
+-                v0 = val + ma if hi else val
++                v0 = val + 2 * ma if hi else val
+                 if hi and 1 <= cc <= spot_limit:
+                     spot.append((cc, j, v0))
+                 v1, odd = step(v0, m, b)

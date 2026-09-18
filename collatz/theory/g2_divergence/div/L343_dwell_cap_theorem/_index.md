@@ -217,11 +217,11 @@ commissioning role while the reviewed card reads "Recorded by its
 author in this corpus" with no author role, so the grader's
 distinctness from the author is neither shown nor excluded; the
 description therefore confers no tier, and the row is
-author-recorded at tier 0.  L325 and L329 read tier 1 in the live
-ledger on the refutation reviews filed under their `evidence/verify/`;
-L330 and L335 read tier 0 (lowered for want of a retained record of
-their own; at 6c1c2eefb all four read tier 1); the four are consumed
-at the standing on their own cards.
+author-recorded at tier 0.  L325, L329 and L330 read tier 1 in the
+live ledger on the refutation reviews filed under their
+`evidence/verify/`; L335 reads tier 0 (lowered for want of a retained
+record of its own; at 6c1c2eefb all four read tier 1); the four are
+consumed at the standing on their own cards.
 Two proof-page overstatements the verifier isolated are repaired in
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather
 than carried: the infinite-branch equivalence is stated in the

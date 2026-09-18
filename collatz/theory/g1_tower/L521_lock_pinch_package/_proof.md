@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:05:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T21:05:00Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package/_proof
@@ -83,7 +83,7 @@ forces N = O(log N): the dip set is finite. QED.
 
 **Route 2 (from (a) alone; no eta~ input).** Given eps, choose B
 with eps_B < eps (possible since eps_B -> 0). A divergent orbit is
-unbounded, and unbounded T-orbits diverge (consumed: L29(1)); in
+unbounded, and unbounded T-orbits diverge (consumed: L29(i)); in
 particular only finitely many orbit points are odd and < B. Re-take
 the anchor past the last of them, so every window odd point is
 >= B. A dip then satisfies, by (a),
@@ -95,9 +95,18 @@ eps > eps_B makes the right side strictly less than 1,
 
 N <= (log2 x_s) / (1 - (1/L3 - eps) log2((3B+1)/B)).
 
-Finitely many dips from the shifted anchor, hence (adding the
-finitely many windows crossing the shift) finitely many from the
-original. QED (b).
+Finitely many dips from the shifted anchor s' = s + m. The
+transfer back to the original anchor is an eps shift, not a count
+of the windows crossing the shift (every window from s longer than
+m crosses it): choose eps' with eps_B < eps' < eps. A dip from s
+of length m + N' has at most (1/L3 - eps)(m + N') odd steps, so
+its tail [s', s' + N'] has
+O'/N' <= 1/L3 - eps + (1/L3 - eps) m/N' <= 1/L3 - eps' once
+N' >= (1/L3 - eps) m/(eps - eps'): every long enough dip from s is
+an eps'-dip from s', and the display above at eps' in place of
+eps (valid since eps' > eps_B, with x_{s'} for the anchor value)
+allows finitely many of those; the shorter dips from s are
+finitely many outright. QED (b).
 
 **Necessity of the divergence hypothesis.** On a convergent orbit
 the tail is the trivial cycle 1 -> 2 -> 1 at odd density 1/2, so
@@ -137,8 +146,8 @@ v_k <= log2 x_k + 1, i.e. Delta v <= Delta + C_s. If Delta < 0 then
 -15 C_s and Delta >= -(5/13) C_s (and if Delta >= 0 the bound is
 trivial). Uniform in N. QED (d).
 
-**[d1].** At a fixed anchor s* chosen with Phi_pd minimal among the
-pd times of the inventory, every later pd time k has
+**[d1].** At a fixed anchor s* that is a pd time of minimal Phi_pd
+among the orbit's pd times, every later pd time k has
 Phi_pd(x_k) >= Phi_pd(x_{s*}) by minimality, so [s*, k] is funded
 and the floor applies at every k. QED [d1].
 
@@ -175,6 +184,6 @@ reads Delta v <= C_s + (delta L3 - 1) N + eta~_N. L3 - 1 < 2/3 is
 the certificate 3 L3 < 5, i.e. 3^3 < 2^5. Linear depth growth
 Delta v >= rho N at rate rho > 0 forces delta L3 - 1 >= rho - o(1),
 i.e. sustained density >= (1 + rho)/L3. The ceiling is additive to
-the unconditional combinatorial cap 3 Delta v <= 2N: at short N the
+the pd-anchored combinatorial cap 3 Delta v <= 2N: at short N the
 C_s term makes this leg weaker; at scale L3 - 1 ~ 0.585 is strictly
 tighter than 2/3 ~ 0.667 (display decimals). QED (e).

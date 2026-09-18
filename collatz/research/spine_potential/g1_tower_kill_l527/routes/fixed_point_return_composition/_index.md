@@ -100,7 +100,7 @@ pd depths → ∞ is exactly scheduled 2-adic accumulation of the orbit at −1.
 
 The only non-positional input consumed is integrality/bit-support of ν(w) —
 the realization layer, the terminal form's one live distinguisher. Ghost
-([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 0 read
+([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]], tier 1 read
 live): every object here (ν, forecast bits, v2(x+1), the alignment
 congruence) is cylinder-computed; ghost sizes are decreed, so the map does
 not parse on the ghost — and a retreat of link 4 to sizes alone would die

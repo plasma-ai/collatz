@@ -1,0 +1,29 @@
+=== (3,+1) first-dip lo sweep, k <= 18 ===
+first-dip classes swept: 1752
+rho_j < 0 among first-dip classes: 0
+max lo: 1
+attainers (level, class): [(1, 0), (2, 1)]
+T^j fixed-point reps among first-dip classes: [(1, 0), (2, 1)]
+attainers == fixed points: True
+ray semantics mismatches (t=0..3): 0
+rho_j < 0 over ALL classes, j <= 14: 0
+=== (5,+1) first-dip lo sweep, k <= 12 ===
+first-dip classes swept: 79
+rho_j < 0 among first-dip classes: 0
+max lo: 1
+attainers (level, class): [(1, 0), (5, 1), (7, 13), (7, 17)]
+T^j fixed-point reps among first-dip classes: [(1, 0), (5, 1), (7, 13), (7, 17)]
+attainers == fixed points: True
+ray semantics mismatches (t=0..3): 0
+rho_j < 0 over ALL classes, j <= 12: 0
+m=5 class 80 mod 128 at level 7: a=3 T^7(80)=83 rho=624 d=3 nthr=209 lo=2; T^7(208)=208
+=== (3,-1) pieces j <= 12 ===
+piece entries (level, class) count: 1755
+entries at j <= 10: 401
+first entry (level, class, U, firstdip): (3, 2, 9, 1)
+entries whose class already first-dipped at an earlier level: 1260
+entries whose level-(j-1) parent is not an entry: 288
+entries per level: {3: 3, 4: 4, 5: 5, 6: 21, 7: 28, 8: 36, 9: 129, 10: 175, 11: 561, 12: 793}
+piece semantics (positive members dip iff n <= U), first 400 entries: members checked 1222 mismatches 0
+witness class 2 mod 8: parities [0, 1, 1] a_3 = 2 T^3(2) = 1 rho_3 = -10 d = -1 U = 9 | T^3(10) = 10
+negative member c - 2^j dips (T^j(n) < n) in first 50 entries: 50 of 50

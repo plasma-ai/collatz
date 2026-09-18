@@ -1,0 +1,29 @@
+  ok   m=1: recurrence (*) seeded by c_0..c_(M-1) reproduces finite differences, all r, k<=300
+  ok   m=1: bound v_2(c_k) >= ceil((k-2^m+1)/2^(m-1)) all r, k<=300
+  ok   m=2: recurrence (*) seeded by c_0..c_(M-1) reproduces finite differences, all r, k<=300
+  ok   m=2: bound v_2(c_k) >= ceil((k-2^m+1)/2^(m-1)) all r, k<=300
+  ok   m=3: recurrence (*) seeded by c_0..c_(M-1) reproduces finite differences, all r, k<=300
+  ok   m=3: bound v_2(c_k) >= ceil((k-2^m+1)/2^(m-1)) all r, k<=300
+  ok   m=4: recurrence (*) seeded by c_0..c_(M-1) reproduces finite differences, all r, k<=300
+  ok   m=4: bound v_2(c_k) >= ceil((k-2^m+1)/2^(m-1)) all r, k<=300
+  ok   m=5: recurrence (*) seeded by c_0..c_(M-1) reproduces finite differences, all r, k<=300
+  ok   m=5: bound v_2(c_k) >= ceil((k-2^m+1)/2^(m-1)) all r, k<=300
+  ok   GF: series*D == T^r(1+T)^(M-r-1) at m=3,r=5, k<=120
+  ok   induction step m - v_2(i) >= ceil(i/2^(m-1)) for 0<i<2^m, m<=16
+  ok   Kummer v_2(binom(2^m,i)) = m - v_2(i), m<=12
+  ok   c_2(C)=-7, c_3(C)=19
+  ok   c_k(C) closed form k<=80
+  ok   v_2(c_k(C)) = k-3 at odd k, 3<=k<=79
+  ok   parity c_k = (-1)^(k-1)2^(k-1), k<=80
+  ok   band U_{k,m}=0 for 3k+1<m<=3k+30, k<=40
+  ok   F2 witness: U_{0,m} = [m=0] for m<=40 (window {c_0} is U-stable)
+  ok   F2 K>=1: some U_{k,m}!=0 with k<=K<m for 1<=K<=40
+  ok   F1 witness: level-2 f=(0,1,1,0) has (c_0,c_1,c_2)=(0,1,-1)
+  ok   F1: every level-1 f=a+b*pi_1 has c_2 = -2 c_1 (so (0,1,-1) is impossible)
+  ok   binom(2y,m) transform at rational y, m<=15
+  ok   binom(3y+1,m) transform at rational y, m<=15
+  attainment m=1: 199
+  attainment m=2: 148
+  attainment m=3: 145
+  attainment m=4: 140
+GRADER CHECKS: ALL PASS

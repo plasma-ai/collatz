@@ -99,7 +99,7 @@ the firing condition's positive Mersenne carry (the carried record on
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/theta_bracket_halfrow_kill/_index|theta_bracket_halfrow_kill]],
 whose supplier this brick prices). Twin: the pricing transports only
 where the firing condition does; no twin countermodel is engaged at
-this level. Ghost (L34, tier 0): nothing here is divergence-only —
+this level. Ghost (L34, tier 1): nothing here is divergence-only —
 the equivalence is a statement about word classes and their
 realizability, and the ghost has no realized residual word class to
 offer.

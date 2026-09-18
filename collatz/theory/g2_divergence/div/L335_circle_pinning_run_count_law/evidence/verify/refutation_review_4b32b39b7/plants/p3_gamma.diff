@@ -1,0 +1,11 @@
+--- evidence/main.py@4b32b39b7
++++ plants/p3_gamma.py
+@@ -86,7 +86,7 @@
+ 
+ 
+ def gamma_of(j):
+-    return Fraction(2 ** (j + 2) - 1, 3)
++    return Fraction(2 ** (j + 2) + 1, 3)
+ 
+ 
+ def e_min(length):

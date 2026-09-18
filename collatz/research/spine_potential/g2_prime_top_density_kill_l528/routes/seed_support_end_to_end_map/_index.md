@@ -379,7 +379,7 @@ one (L647's SCOPE exhibit), so links 4–6 all break on the twin exactly at
 their sign-consuming steps; L683 has no twin counterpart (its card,
 in-statement), so link 2 does not transport.
 
-**Ghost answer (L34, tier 0).** The ledger is seed-anchored — the digits of
+**Ghost answer (L34, tier 1).** The ledger is seed-anchored — the digits of
 one concrete 2-adic object. The ghost has no MASTER cylinder, no integral
 carry, no seed, and no deposit stream: it exits before link 3's coordinates
 exist (it fails the exact odd-step relation at its first transition,

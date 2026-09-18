@@ -1,0 +1,62 @@
+== M1_rho_sign: exit 1; FAILURES (3 of 39 checks): (3,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 18, (3,-1): layer 2 ray covering fails -- 1755 piece entries at k <= 12, first at level 3, class 2 mod 8, U = 9, (5,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 12
+      [FAIL] (3,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 18 -- rho_neg=True pieces=71102 lo=1
+      [FAIL] (3,-1): layer 2 ray covering fails -- 1755 piece entries at k <= 12, first at level 3, class 2 mod 8, U = 9 -- pieces=0 first=None
+      [FAIL] (5,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 12 -- rho_neg=True pieces=2501 lo=1
+== M2_dead_sink: exit 1; FAILURES (5 of 39 checks): (3,+1): |ND_k|min sequence matches recorded, k <= 22, (3,+1): Moore minimization = hash-consed size at k = 6, (3,-1): |ND_k|min sequence matches recorded, k <= 12, (3,-1): Moore minimization = hash-consed size at k = 6, (5,+1): Moore minimization = hash-consed size at k = 6
+      [FAIL] (3,+1): |ND_k|min sequence matches recorded, k <= 22 -- [2, 3, 4, 6, 9, 10, 14, 23, 24, 38, 39, 73, 110, 111, 219, 321, 322, 581, 582, 1116, 1580, 1581
+      [FAIL] (3,+1): Moore minimization = hash-consed size at k = 6 -- 11 != 10
+      [FAIL] (3,-1): |ND_k|min sequence matches recorded, k <= 12 -- [2, 3, 4, 6, 9, 10, 14, 23, 24, 38, 39, 73] != (3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74)
+      [FAIL] (3,-1): Moore minimization = hash-consed size at k = 6 -- 11 != 10
+      [FAIL] (5,+1): Moore minimization = hash-consed size at k = 6 -- 12 != 11
+== M3_step_sign: exit 1; FAILURES (9 of 39 checks): (3,+1): affine sibling identity = direct orbit, 875 instances, rep <= 16384, (3,+1): alive_k = definitional drift oracle on all 2^10 residues, (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18, (3,-1): affine sibling identity = direct orbit, 282 instances, rep <= 16384, (3,-1): alive_k = definitional drift oracle on all 2^10 residues, (5,+1): affine sibling identity = direct orbit, 1086 instances, rep <= 16384, (5,+1): alive_k = definitional drift oracle on all 2^10 residues, (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12, DC2: ND_2 languages differ -- alive_2 = {3} vs {1} (words '11' vs '10')
+      [FAIL] (3,+1): affine sibling identity = direct orbit, 875 instances, rep <= 16384 -- 874 mismatches
+      [FAIL] (3,+1): alive_k = definitional drift oracle on all 2^10 residues -- 128 mismatches
+      [FAIL] (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18 -- lo=1 attainers=[(1, 0
+      [FAIL] (3,-1): affine sibling identity = direct orbit, 282 instances, rep <= 16384 -- 281 mismatches
+      [FAIL] (3,-1): alive_k = definitional drift oracle on all 2^10 residues -- 128 mismatches
+      [FAIL] (5,+1): affine sibling identity = direct orbit, 1086 instances, rep <= 16384 -- 1085 mismatches
+      [FAIL] (5,+1): alive_k = definitional drift oracle on all 2^10 residues -- 356 mismatches
+      [FAIL] (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12 -- lo=
+      [FAIL] DC2: ND_2 languages differ -- alive_2 = {3} vs {1} (words '11' vs '10') -- {1: [1], -1: [3]}
+== M4_lo_offbyone: exit 1; FAILURES (2 of 39 checks): (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18, (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12
+      [FAIL] (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18 -- lo=0 attainers=[(1, 0
+      [FAIL] (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12 -- lo=
+== M5_dp_ge: exit 0; ALL CHECKS PASS (39 checks)
+== M6_hashcons_default: exit 1; FAILURES (5 of 39 checks): (3,+1): |ND_k|min sequence matches recorded, k <= 22, (3,+1): Moore minimization = hash-consed size at k = 6, (3,-1): |ND_k|min sequence matches recorded, k <= 12, (3,-1): Moore minimization = hash-consed size at k = 6, (5,+1): Moore minimization = hash-consed size at k = 6
+      [FAIL] (3,+1): |ND_k|min sequence matches recorded, k <= 22 -- [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24] != (3, 4, 5, 
+      [FAIL] (3,+1): Moore minimization = hash-consed size at k = 6 -- 11 != 8
+      [FAIL] (3,-1): |ND_k|min sequence matches recorded, k <= 12 -- [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] != (3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74)
+      [FAIL] (3,-1): Moore minimization = hash-consed size at k = 6 -- 11 != 8
+      [FAIL] (5,+1): Moore minimization = hash-consed size at k = 6 -- 12 != 8
+== M7_affine_offset: exit 1; ^^^^^^^
+  File "<work folder>/M7_affine_offset/main.py", line 233, in check_mutations
+    del corrupt[max(corrupt)]
+                ~~~^^^^^^^^^
+ValueError: max() iterable argument is empty
+
+      [FAIL] (3,+1): affine sibling identity = direct orbit, 1 instances, rep <= 16384 -- 1 mismatches
+      [FAIL] (3,+1): survivor counts N(k) match recorded, k <= 22 -- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] != (1, 1, 2, 3, 4, 8, 13, 19
+      [FAIL] (3,+1): first-dip levels = Beatty staircase, k <= 22 -- [1] != [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 18, 20, 21]
+      [FAIL] (3,+1): |ND_k|min sequence matches recorded, k <= 22 -- [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] != (3, 4, 5, 7, 10, 11, 15, 
+      [FAIL] (3,+1): alive_k = definitional drift oracle on all 2^10 residues -- 64 mismatches
+      [FAIL] (3,+1): Moore minimization = hash-consed size at k = 6 -- 1 != 3
+      [FAIL] (3,+1): lattice DP N(k), g(j) = enumeration, k <= 22 -- independent DP disagrees with enumeration
+      [FAIL] (3,+1): first-dip sweep count = sum g(j), j <= 18 -- 1752 != 2
+      [FAIL] (3,-1): affine sibling identity = direct orbit, 1 instances, rep <= 16384 -- 1 mismatches
+      [FAIL] (3,-1): survivor counts N(k) match recorded, k <= 12 -- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] != (1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226)
+      [FAIL] (3,-1): first-dip levels = Beatty staircase, k <= 12 -- [1] != [1, 2, 4, 5, 7, 8, 10, 12]
+      [FAIL] (3,-1): |ND_k|min sequence matches recorded, k <= 12 -- [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] != (3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74)
+      [FAIL] (3,-1): alive_k = definitional drift oracle on all 2^10 residues -- 64 mismatches
+      [FAIL] (3,-1): Moore minimization = hash-consed size at k = 6 -- 1 != 3
+      [FAIL] (3,-1): lattice DP N(k), g(j) = enumeration, k <= 12 -- independent DP disagrees with enumeration
+      [FAIL] (5,+1): affine sibling identity = direct orbit, 1 instances, rep <= 16384 -- 1 mismatches
+      [FAIL] (5,+1): survivor counts N(k) match recorded, k <= 12 -- [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] != (1, 2, 3, 6, 10, 20, 35, 70, 140, 266, 532, 1008)
+      [FAIL] (5,+1): first-dip levels = Beatty staircase, k <= 12 -- [1] != [1, 3, 5, 7, 10, 12]
+      [FAIL] (5,+1): alive_k = definitional drift oracle on all 2^10 residues -- 266 mismatches
+      [FAIL] (5,+1): Moore minimization = hash-consed size at k = 6 -- 1 != 3
+      [FAIL] (5,+1): lattice DP N(k), g(j) = enumeration, k <= 12 -- independent DP disagrees with enumeration
+      [FAIL] (5,+1): first-dip sweep count = sum g(j), j <= 12 -- 79 != 2
+      [FAIL] DC2: ND_2 languages differ -- alive_2 = {3} vs {1} (words '11' vs '10') -- {1: [], -1: []}
+== M8_piece_U: exit 1; FAILURES (1 of 39 checks): (3,-1): layer 2 ray covering fails -- 1755 piece entries at k <= 12, first at level 3, class 2 mod 8, U = 9
+      [FAIL] (3,-1): layer 2 ray covering fails -- 1755 piece entries at k <= 12, first at level 3, class 2 mod 8, U = 9 -- pieces=1767 first=(1, 1, 1)
+== M9_classify_rep: exit 0; ALL CHECKS PASS (39 checks)

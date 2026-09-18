@@ -1,0 +1,6 @@
+j=2: chain dies at level 1 (point 19/3 has no preimage; in gap 25/4<= p <13/2: True); |S_m| = 3 for m >= 2
+j=3: chain dies at level 49 (point 8867178761272961752023745/717897987691852588770249 has no preimage; in gap 49/4<= p <25/2: True); |S_m| = 51 for m >= 50
+j=5: chain dies at level 45 (point 427967318748240408023089/8862938119652501095929 has no preimage; in gap 193/4<= p <97/2: True); |S_m| = 47 for m >= 46
+j=4: chain dies at level 92 (point 1909008739047016027265160195979399784824414697/78551672112789411833022577315290546060373041 has no preimage; in gap 97/4<= p <49/2: True); |S_m| = 94 for m >= 93
+j=6: chain dies at level 81 (point 4743920768657098195508218495533445092371/49269609804781974438694403402127765867 has no preimage; in gap 385/4<= p <193/2: True); |S_m| = 83 for m >= 82
+j=7: chain alive past level 200

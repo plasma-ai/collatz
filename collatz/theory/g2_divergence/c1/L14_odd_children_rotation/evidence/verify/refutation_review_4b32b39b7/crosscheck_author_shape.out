@@ -1,0 +1,6 @@
+[ ok ] author tree_shape == direct C-inversion shape as word sets, m <= 3000, D <= 8
+[ ok ] 20000 random m < 10^12, D <= 10: shape(m) == shape(m mod 2*3^J)
+[ ok ] admissible k <= 20 are exactly eps, eps+2, ..., and the count formula matches
+[ ok ] author witness search at 2*3^(J-1) finds a pair for each D = 2..6
+  author witness loop range: [2, 3, 4, 5, 6] -- D = 1 not covered by the author program
+  D = 1 hand witness: shape(2,1) = ['E']  shape(4,1) = ['E', 'O']  (2 == 4 mod 2*3^0)

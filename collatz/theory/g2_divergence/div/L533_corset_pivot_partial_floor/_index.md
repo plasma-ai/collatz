@@ -142,10 +142,10 @@ is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  This filing does not spend that external warrant:
 [_proof.md](_proof.md) re-authors the deduction from in-tree claims and
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
-L325 and L329 read tier 1 in the live ledger on the refutation reviews filed
-under their `evidence/verify/`; L330 and L335 read tier 0 (lowered for want
-of a retained record of their own; at 6c1c2eefb all four read tier 1); the
-four are consumed at the standing on their own cards; so does the directly
+L325, L329 and L330 read tier 1 in the live ledger on the refutation reviews
+filed under their `evidence/verify/`; L335 reads tier 0 (lowered for want of
+a retained record of its own; at 6c1c2eefb all four read tier 1); the four
+are consumed at the standing on their own cards; so does the directly
 consumed re-proof of the universal law in L343 (lowered with this row for
 want of a retained report and distinct grade; at 6c1c2eefb it read tier 1).
 

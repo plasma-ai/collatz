@@ -237,7 +237,7 @@ Completion pair R × Z₂ with Z₃ at the conductor dock. Sign-site: the
 set of b + 1 (no positive-integer root) and the twin rail the zero set
 of b − 1 (root realized); the spend is machine-witnessed (deleting the
 +1 moves the fixed points across 0). Conclusion type divergence-class:
-the twin lane holds no countermodel; the ghost (L34, tier 0) dies at
+the twin lane holds no countermodel; the ghost (L34, tier 1) dies at
 the integer-seed consumption (no carry recurrence, no c, no phase); the
 almost-all/all gap is earned, if anywhere, at the bulk-extinction
 statement — a finite zero-count per (K, n₀), no measure,

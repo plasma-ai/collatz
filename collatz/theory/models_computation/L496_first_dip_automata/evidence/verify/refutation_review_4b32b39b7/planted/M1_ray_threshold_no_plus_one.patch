@@ -1,0 +1,11 @@
+--- a/util/first_dip.py
++++ b/util/first_dip.py
+@@ -99,7 +99,7 @@
+                 maxu2[cc] = self.maxu[c]
+                 d = two_next - pw[a_n]
+                 if d > 0:
+-                    n_thr = rho_n // d + 1
++                    n_thr = rho_n // d
+                     nj2[cc] = n_thr
+                     prev = self.minn[c]
+                     minn2[cc] = n_thr if prev is None \

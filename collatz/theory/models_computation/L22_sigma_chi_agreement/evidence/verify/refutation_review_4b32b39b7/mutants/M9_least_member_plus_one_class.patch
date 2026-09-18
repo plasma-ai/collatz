@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -96,7 +96,7 @@
+                     continue
+                 counts[level] = counts.get(level, 0) + 1
+                 d = (two_j << 1) - pow3[a2]
+-                least = res2 if res2 > 1 else res2 + (two_j << 1)
++                least = (res2 if res2 > 1 else res2 + (two_j << 1)) - (two_j << 1)
+                 margin = least * d - rho2
+                 if margin <= 0:
+                     violations += 1

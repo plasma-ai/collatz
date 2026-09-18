@@ -74,4 +74,4 @@ the window seam is the weakest joint).
 2^v <= x + 1 on the periodic stratum, and eta~ in the horizon cap. Twin
 scoping: divergence-only; the twin transports with its cycles as the
 exception inhabitants. Ghost: the mechanism consumes the words-to-residues
-bijection and realizer arithmetic, which the ghost ray (L34, tier 0) lacks.
+bijection and realizer arithmetic, which the ghost ray (L34, tier 1) lacks.

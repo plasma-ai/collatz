@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -19,7 +19,7 @@
+ def step(val, m, b):
+     """One T-step on an exact integer value; returns (T(val), parity)."""
+     if val & 1:
+-        return (m * val + b) >> 1, 1
++        return (m * val - b) >> 1, 1
+     return val >> 1, 0
+ 
+ 
