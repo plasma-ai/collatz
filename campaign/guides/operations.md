@@ -47,12 +47,16 @@ enlarge that permission.
    receipt covers the prospective `lean/` inputs, so do not duplicate it
    immediately beforehand. Use the station's `test.sh` when validation is needed
    without a commit. Inspect the hook result and any rewrites; resolve failures
-   and rerun checks affected by subsequent changes. A no-op creates no new
-   revision. An authority denial requires a permitted partial handoff, never a
-   different commit tool or bypass flag. An authorized gate failure calls for
-   repair within scope. Follow [[runtime]] before adoption into a public
-   contribution. An isolated surveyor can instead complete its commissioned
-   private handoff; the parent handles corpus integration and its gates.
+   and rerun checks affected by subsequent changes. `.pre-commit-config.yaml`
+   excludes `.fractal/` from the formatting hooks, so a hook never rewrites a
+   node's seed files (`NODE.md`, steps, `memory/`); a rewrite there is a
+   configuration defect for the operator to repair, not a change for the node to
+   accept or decline. A no-op creates no new revision. An authority denial
+   requires a permitted partial handoff, never a different commit tool or bypass
+   flag. An authorized gate failure calls for repair within scope. Follow
+   [[runtime]] before adoption into a public contribution. An isolated surveyor
+   can instead complete its commissioned private handoff; the parent handles
+   corpus integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
    observed progress, and resources justify it. Self-finish follows the checked
    deliverable and necessary child disposition. Ordinary iterations may retain
@@ -81,26 +85,46 @@ fractal node list NODE --all --json
 fractal node list NODE --all --live --json
 ```
 
-`list` excludes the target row; `--all` includes retired nodes. Compare the
-recorded and live views: `--live` can relabel crashed nodes and omit worktrees
-that are gone. Include completed work and exit reasons in a census. State any
-sampling, filters, truncation, or unread population. A failed read is not an
-empty result.
+`list` excludes the target row; `--all` includes retired nodes. Run numbers are
+tree-wide, and a node's row shows the spend of its latest run, not of the node's
+lifetime; take each run's recorded end total into the campaign ledger when the
+run ends. Compare the recorded and live views: `--live` can relabel crashed
+nodes and omit worktrees that are gone. Include completed work and exit reasons
+in a census. State any sampling, filters, truncation, or unread population. A
+failed read is not an empty result.
 
 At each observation, check scope, remaining time and money, pending returns,
 process health, and directives. Before more work, retain enough resources for
 the active commitments and their closeout. Continue from the authorized campaign
-remainder, not a fresh-looking per-run balance. Ask the operator to change scope
-or allocation only when the existing mandate does not cover it.
+remainder, not a fresh-looking per-run balance. Fractal enforces per-run caps
+only, so the parent keeps a private campaign ledger of every armed cap (initial
+and each continuation), every availability and startup probe, and every recorded
+actual: armed caps plus probe costs never exceed the campaign cap; before each
+launch, compute the remainder and size the new cap inside it; when a run ends,
+replace its armed cap with the recorded actual; and arm no new run once recorded
+spend passes the launch-stop threshold set below the campaign cap. Ask the
+operator to change scope or allocation only when the existing mandate does not
+cover it.
 
 A quiet long step within its timeout is not necessarily stalled; spend can land
-late. Inspect the loop's recorded process identity, actual artifacts, and error
-output. Compare a Codex node's deployed configuration with its accepted
-pre-start configuration under the
+late. Fractal prices a Codex step when it ends and checks the cap between steps
+and at iteration boundaries, so the cost readings are stale while a Codex step
+runs, a run that crosses its cap ends only after the step that crossed it, and
+the overshoot is bounded by that step's cost. Inspect the loop's recorded
+process identity, actual artifacts, and error output. Classify a process by its
+executable and its recorded process group, never by a bare `pgrep -f` count: the
+pattern matches the checking shell's own command line and any other session
+whose arguments contain the word. Compare a Codex node's deployed configuration
+with its accepted pre-start configuration under the
 [stations README's project-trust rule](../stations/README.md), and investigate
-any other drift under the commissioned operating boundary. A failed step may be
-retrying or its loop may be starting another iteration. Confirm that the loop
-ended before using `start --continue`. Configured and served models are
+any other drift under the commissioned operating boundary. On every Codex node
+observed so far, Codex appended the project-trust stanza keyed to the clone root
+rather than the node's linked worktree; the comparison still accounts for it
+only when observed. A node whose reads are not fenced can open the installed
+Fractal source, for example to learn how its steps are priced or what its commit
+stages; a commission that wants reads kept inside the worktree says so. A failed
+step may be retrying or its loop may be starting another iteration. Confirm that
+the loop ended before using `start --continue`. Configured and served models are
 different facts: inspect available session attribution before claiming which
 model did the work, and disclose uncertainty.
 
@@ -144,7 +168,11 @@ delivery in the recipient's view, then verify the requested behavior at its next
 intake boundary. A send result proves neither delivery nor compliance. Refresh
 the inbox before depending on current directives; reconcile a resumed plan
 against messages received while it was paused. A correction cannot retroactively
-change a completed step. Use lifecycle controls when a boundary must hold now.
+change a completed step. Use lifecycle controls when a boundary must hold now. A
+node's own clarification request travels the same route to the parent's inbox: a
+question put to an interactive tool is answered by nothing in a headless run,
+and the loop's iteration-end automatic commit sweeps the unfinished candidate on
+without hooks.
 
 For an ordinary node, these commands list all inbox metadata and read selected
 messages; use the commissioned channels rather than assuming other feeds are
@@ -201,13 +229,20 @@ merge alone does not compose mathematical interfaces.
 A retained INTEGRATE provides an in-iteration intake window at `work_timeout`.
 At its start, select only returns already settled and committed; never wait for
 children or re-arm them to obtain a return. If none is eligible, write one
-private checkpoint line and end. Compose the selected mathematical and product
+private checkpoint line and end. A probe can outrun the parent's WORK, so
+same-iteration intake needs the child's whole run, including its commit hook, to
+settle before the INTEGRATE boundary; a return that settles later is taken in at
+the next INTEGRATE boundary or a continuation's PREPARE, and the operator holds
+it explicitly until then. Compose the selected mathematical and product
 interfaces, reconcile assumptions and scope, and rerun affected checks or
 invalidated production execution. A difficult unfinished composition remains
 work to deliver, not an accepted merge. PREPARE may take in already-settled
-committed returns under the same procedure; WORK consumes their consequences.
-Returns that arrive after the final owner seat need a named parent or operator
-for subsequent intake and validation.
+committed returns under the same procedure; WORK consumes their consequences. An
+ordinary Git merge of a child's branch imports its `.fractal/<child>/` seed into
+the parent branch unless the merge removes it from the index; on a private node
+branch this is expected and the intake receipt records it, and the public squash
+under [[runtime]] strips it. Returns that arrive after the final owner seat need
+a named parent or operator for subsequent intake and validation.
 
 For public adoption from an independent campaign repository, use [[runtime]]'s
 procedure for the current corpus destination, including a descriptive public
@@ -234,10 +269,14 @@ freeze of an agent process.
 
 Resume retains the run budget and iteration count; it credits the paused span to
 run and iteration deadlines. Continuation arms a new run and its cap. A
-budget-ended run requires an explicit continuation cap. Reconcile accrued
-campaign spend, useful partial files, pending directives, and input changes
-before either operation. `--clean` on continuation discards uncommitted project
-files; it is not a routine recovery flag.
+budget-ended run requires an explicit continuation cap. `--continue --max-cost`
+also retunes the reserve: a reserve at the default tenth of the old cap becomes
+a tenth of the new cap, any other reserve carries over unchanged, and the launch
+commits the configuration change on the node branch either way; check the
+effective reserve after a continuation. Reconcile accrued campaign spend, useful
+partial files, pending directives, and input changes before either operation.
+`--clean` on continuation discards uncommitted project files; it is not a
+routine recovery flag.
 
 Repair a broken environment before widening a restart. Verify real advancing
 work on a small authorized assignment and watch the first complete iteration. Do

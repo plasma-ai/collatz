@@ -22,17 +22,29 @@ for their own values, exclusions and subject.
 ## Fix the candidate being tested
 
 Record the source tree, station values and exclusions, installed Fractal/wiki
-revisions, toolchain pins and resolved provider routes. If the source has
-reviewed uncommitted edits, a child created from main HEAD will not contain
-them. Materialize those exact candidate bytes in an external validation clone
-and commit only there. Preserve the source index and exclude private runtime
-content. Use the candidate's own tools and hooks.
+revisions, toolchain pins and resolved provider routes. Refresh stale editable
+package metadata first, so that the recorded versions and the validator
+receipt's dependency versions are truthful, and record the installed Fractal
+revision as the accepted engine revision: the next readiness pass matches
+changed runtime behavior against it. If the source has reviewed uncommitted
+edits, a child created from main HEAD will not contain them. Materialize those
+exact candidate bytes in an external validation clone and commit only there.
+Preserve the source index and exclude private runtime content. Use the
+candidate's own tools and hooks. Instruction files in the clone's ancestor
+directories can reach every node (the Claude harness loads them by design, and a
+Codex node has been observed receiving them), so a clone under a workspace
+directory exposes that workspace's instruction files; place the clone where only
+the intended ancestors, such as the organization root, sit above it.
 
-Record the candidate's Git tree ID as well as its commit. A later commit of the
-same complete tree can inherit those source-dependent checks; changed source,
-configuration or execution environment requires the affected checks again.
-Station acceptance and the final Lean-inclusive repository battery may have
-separate receipts when the mathematical corpus is still changing.
+Record the candidate's Git tree ID as well as its commit. Name one candidate
+tree in the acceptance record, with the deployment validator receipt taken at
+that exact revision; when checks ran at two revisions, rerun the validator at
+the live one or record which checks the second revision inherits and why. A
+later commit of the same complete tree can inherit those source-dependent
+checks; changed source, configuration or execution environment requires the
+affected checks again. Station acceptance and the final Lean-inclusive
+repository battery may have separate receipts when the mathematical corpus is
+still changing.
 
 ## Deployment and runtime checks
 
@@ -160,14 +172,34 @@ live acceptance.
 ## Bounded live acceptance
 
 Use harmless disposable material, an explicit spend cap, and the exact settled
-station prompts. Confirm effective Fable availability once per unchanged
+station prompts. Every commission that can acquire sources carries a
+no-purchases clause: acquisition is limited to freely available or already held
+sources. `fractal node init` refuses a hyphen in a node name, so name the case
+nodes with underscores. Confirm effective Fable availability once per unchanged
 route/environment with a bounded low-effort request before paying for a mixed
-launch. That check establishes availability only. The run relies on Fractal's
-own spend caps. The first unit of a run is small and real; it is where the spend
-cap is seen to stop a node. A cap that does not cancel is a defect: stop, fix,
-restart. A node's spend cap and a generous step ceiling bound cost and hangs; no
-deadline inside a mathematical computation, and a step finishes when its work is
-done.
+launch. That check establishes availability only. It is also the whole-node
+Fable surveyor's preflight evidence: `setup.sh` checks only the binaries of
+agents named by a deployed step's `agent:` line, so a node-level
+`--agent=claude` override is checked by no launch script. The run relies on
+Fractal's own spend caps, which are per run: keep the private campaign ledger
+described in [[operations]] from the first probe, so that armed caps plus probe
+costs never exceed the acceptance's cap. The first unit of a run is small and
+real; it is where the spend cap is seen to stop a node. Fractal prices a Codex
+step when it ends and checks the cap between steps and at iteration boundaries,
+so the stop lands after the step that crossed the cap and the overshoot is
+bounded by that step's cost: size the first unit's cap so that one step's
+overshoot is harmless, and record the cancellation point and the overshoot
+observed. A cap that does not cancel is a defect: stop, fix, restart. A node's
+spend cap and a generous step ceiling bound cost and hangs; no deadline inside a
+mathematical computation, and a step finishes when its work is done.
+
+An acceptance shares the host with no other paid launch, so that its receipts
+describe this acceptance alone: before every launch, including a continuation,
+confirm that no Fractal or Codex process outside the acceptance is running, and
+record the check. Classify processes by executable and by ownership (own loops
+and their Codex sessions by the process-group markers each node records), never
+by a bare `pgrep -f` count: that pattern matches the checking shell's own
+command line and any other session whose arguments contain the word.
 
 Two focused cases exercise the WORK-owned duties:
 
@@ -177,31 +209,41 @@ Two focused cases exercise the WORK-owned duties:
   delivery without a successor prompt repair or operator reminder. Capture the
   complete WORK product before INTEGRATE. Arrange one authorized harmless return
   to become settled and committed during WORK, then inspect its selection,
-  semantic composition, affected checks, and updated private frontier. A second
-  return that misses the final intake point needs explicit parent or operator
-  custody through COMMIT. This case does not establish sustained attack,
-  autonomous child commissioning, or full program direction.
+  semantic composition, affected checks, and updated private frontier. A probe
+  can outrun the parent's WORK: start it early enough that its whole run,
+  including its commit hook, settles before the parent's INTEGRATE boundary; a
+  return that settles later is taken in at the next INTEGRATE boundary or a
+  continuation's PREPARE. A second return that misses the final intake point
+  needs explicit parent or operator custody through COMMIT. This case does not
+  establish sustained attack, autonomous child commissioning, or full program
+  direction.
 - **Fresh Astra surveyor:** use a tiny pinned false subject while the ordinary
   checkout contains a corrected hypothesis. Keep PREPARE, WORK, COMMIT with a
   fresh Astra reviewer. Inspect the actual frozen reads, attack design, coherent
   focused report, and exact keeper code/input custody within its commissioned
   private handoff. The report grades nothing and awards no tier. The pin does
-  not choose checkout HEAD; see [[verification]] for the review boundary.
+  not choose checkout HEAD; see [[verification]] for the review boundary. A
+  strict blind commission that admits `.codex/config.toml` to the reviewer's
+  read set quotes the accepted pre-start bytes and the launch-time project-trust
+  append, as [[verification]] requires.
 
 A bounded librarian case uses an exact disposable primary source and assigned
 results, including a source hypothesis that an overbroad extraction would lose.
 Observe inventory and permitted acquisition handling, clause-by-clause
 extraction, one canonical result page, source version and page provenance,
-scoped read status, consumer links, and the frozen candidate. Its INTEGRATE must
-prepare the complete candidate with no children; COMMIT must freeze the checked
-bytes after any hook rewrites. Confirm every author step actually runs at high
-in the continuous Codex/Astra session. The parent commissions the separate
-frozen Surveyor/Astra max focused statement-fidelity pass, handles any bounded
-repair and recheck against the changed subject, and compares the final intake
-bytes with the accepted coverage. Include a missing-access or ambiguous source
-case only when exercising that boundary; a precise blocked handoff must not
-claim checked coverage. This case certifies neither a source proof nor a claim
-tier. Its full handoff contract is in
+scoped read status, consumer links, and the frozen candidate. Only the
+surveyor's Codex bundle disables web search; the librarian's does not, so its
+no-purchases clause carries the acquisition restriction, and the observation
+checks the session's behavior (no web or network call), not its configuration.
+Its INTEGRATE must prepare the complete candidate with no children; COMMIT must
+freeze the checked bytes after any hook rewrites. Confirm every author step
+actually runs at high in the continuous Codex/Astra session. The parent
+commissions the separate frozen Surveyor/Astra max focused statement-fidelity
+pass, handles any bounded repair and recheck against the changed subject, and
+compares the final intake bytes with the accepted coverage. Include a
+missing-access or ambiguous source case only when exercising that boundary; a
+precise blocked handoff must not claim checked coverage. This case certifies
+neither a source proof nor a claim tier. Its full handoff contract is in
 [[commissioning#librarian-fidelity-handoff|commissioning]].
 
 Use the exact source and composition named in each private receipt. A receipt
@@ -213,7 +255,14 @@ dormant checks of both surveyor routes do not constitute a paid live
 examination. No provider acceptance of a changed source follows from this guide,
 a prepared case, or static validation. An empty INTEGRATE window or another
 unobserved boundary needs its own applicable evidence before it is claimed as
-covered.
+covered. The acceptance record states as untested whatever no receipt shows. The
+cases above, on the Codex/Astra route, do not reach a Claude step inside a node
+(the availability probe runs from the operator's shell and establishes
+availability only), PLAN, CHALLENGE or RESOLVE, autonomous child commissioning,
+the librarian repair and recheck path, a hard-cap stop at the between-steps
+check or inside a step, cap cancellation of a long step or of a Claude-owned
+node, or the refusal of a bare `--continue` after a budget-ended run; a return
+settling strictly inside WORK is covered only when the scout case observed it.
 
 Stop on a decisive defect, repair its owner and repeat the affected case. These
 receipts establish observed behavior on their identified subjects; they do not
