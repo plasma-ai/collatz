@@ -37,7 +37,7 @@ status: proved
 tier: 1
 depends_on: [L328]
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-18T04:16:00Z
+updated: 2026-09-18T08:17:00Z
 ---
 
 # theory/g1_tower/L376_no_u1_return_pw
@@ -123,7 +123,18 @@ Fable 5.1); the record is retained under
 [[theory/g1_tower/L376_no_u1_return_pw/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]],
 whose filing page names the subject revision and paths, the reviewer
 and the grader by role and model, and the dependency rows read. The
-review re-derived LEMMA PW (with the k = 0 corner) and LEMMA D,
+reviewer disclosed that displaying the card whole exposed its body
+beyond the statement (the grader's ruling names the Current standing
+prose, which then recounted earlier unretained passes; the printed
+file also carried the Roadmap's tier-1 item, the Significance and the
+How to verify paragraphs); the grader ruled the exposure "**not a
+contamination.** The claim card is the claim's canonical page and is
+inside the exact subject; its standing prose is committed corpus text,
+not the author's private plans, memory, motivating narrative, or a
+sibling verdict. It contains no mathematical content beyond
+`_proof.md` and `coverage.md`, no attack, and no verdict detail that
+could steer a review", and the record's filing page states the ruling.
+The review re-derived LEMMA PW (with the k = 0 corner) and LEMMA D,
 confirmed the fenced measure on the entire fence q < q_217 by a
 convergents-plus-Legendre route sharing no primitive with
 `evidence/main.py`, searched 30,425 real mantissa-return pairs for a

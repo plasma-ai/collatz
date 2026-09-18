@@ -2,18 +2,16 @@
 name: theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac
 desc: |
   The retained record of L611's independent post-repair verification at
-  subject revision 73184abac, copied from git history: the reviewer's
-  report on the five-row batch (L611 third; verdict refutation-failed)
-  with its structurally disjoint L611 leg, run sheet and regenerated text
-  inputs, and the separately spawned grader's grade (PASS, tier 1
-  asserted under five refiling conditions, met here); the author's node's
-  own earlier booking of tier 1 on the same report is recorded as void,
-  and the root seat's countersign of that booking is retained as the
-  earlier non-author confirmation.
+  73184abac, from git history: the reviewer's report on the five-row batch
+  (L611 third; verdict refutation-failed) with its disjoint L611 leg, run
+  sheet and regenerated inputs, and the separately spawned grader's grade
+  (PASS, tier 1 under five refiling conditions, met here); the author's
+  node's earlier booking recorded as void, the root seat's countersign
+  retained; a fresh grader ruled the read-set exposure immaterial.
 tags: []
 sources: []
 created: 2026-09-18T04:20:00Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-09-18T08:59:55Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac
@@ -47,6 +45,14 @@ on filing: the rerun of the filed L611 leg from this folder, the flags of the
 other legs, why each route shares no primitive with the author's, and the
 named failing inputs of every mutation. Only the L611 leg is filed beside
 it. Node name replaced by a role.
+
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/read_set_ruling|read_set_ruling]]: Materiality ruling by a separately spawned fresh-context grader (Claude
+Fable 5.1) on the read-set exposure in the filed L611 review at
+73184abac: the commission named the whole card and evidence tree under
+the contract then in force, so the reviewer received the card's tier-0
+booking, its Current standing with the pre-repair verdict and the
+author's fidelity attestation, Roadmap, How to verify and a sibling
+verdict; content test part by part; ruling IMMATERIAL.
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/report|report]]: The reviewer's report on the five-row post-repair batch pinned at
 73184abac (L591, L610, L611, L612, L613; L611 third), copied from git
@@ -144,6 +150,50 @@ exception the contract allows) and the three published PDFs. The source
 identifies the reviewer by a vehicle label; the filed copies replace it by
 the role. The grader read the repository read-only at `a9fa24a6a` and the
 review materials from git history, and edited nothing.
+
+**Read-set exposure.** The commission named the whole card at `73184abac` and
+its complete `evidence/` tree as the subject, under the contract in force at
+the pin (`73184abac:wiki/nodes/verify.md`), which made the claim page itself
+the artifact and had the card's own Current standing and Roadmap carry its
+standing; so the reviewer received, beyond the `statement:` field and the
+body notes the report treats as claim surfaces, the card's front-matter
+`tier: 0`, its Current standing (the pre-repair refuted-as-stated verdict at
+freeze pin `837cce4d` with its one quoted defect and its quoted "those
+survived the stated attacks" sentence, the note that the refutation was
+graded and accepted in the commissioning chain, the adoption of that pass's
+keeper harness, "the row stays proved, tier 0, as repaired", the pooled
+post-repair re-verification named as the next gate, and the author's own
+attestation "Statement-fidelity pass run: every quantifier, hypothesis, and
+constant in the repaired statement traced to its source-transcription or
+evidence line; no orphan claims"), its Roadmap naming this pass as the open
+item, its How-to-verify sentence that "a fresh-context steward must audit the
+transcription and every hypothesis", and, under Source pins and provenance,
+the sibling verdict that L591's "non-author audit adjudicated that row
+refuted as stated"; the pinned `evidence/_index.md` and
+`evidence/verify/_index.md` carry the same survival narrative. The report
+discloses the whole-card read in its Header, but its Independence section
+does not name this text, and `grade.md` places the read set inside the
+commission without ruling on it. A separately spawned fresh-context grader
+(Claude Fable 5.1) made the content test on the retained L611 sections and
+ruled the exposure immaterial to this acceptance: every report fact that also
+appears in the exposed text has an allowed source -- the pre-repair report
+the assignment named as the second-cycle exception (which carries both quoted
+sentences verbatim and the pre-repair card's "same nondegeneracy convention"
+sentence), the subject's own `evidence/` pages, the body sections that are
+claim surfaces, or the reviewer's own L591 verdict filed earlier in the same
+report; the attack routes (the replayed refutation, the "source identity"
+scope sentence, the leg's checks and mutations) trace to the assignment, that
+report and the seam audit, not to the Standing or Roadmap; the author's
+fidelity attestation, the tier-0 booking and the acceptance-of-refutation
+sentence, which have no alternate source, point toward scrutiny rather than
+away from it and left no trace in a report whose strongest attack is its own
+fidelity audit from independently retrieved and extracted sources; and the
+review was adversarial in substance (three planted mutations with named
+failing inputs, independent arithmetic and source extraction, four sibling
+rows refuted-as-stated in the same report), with the grader re-deriving the
+very steps the exposed text said had survived. The acceptance stands; the
+exposure is recorded here as an independence fact. The ruling is filed as
+`read_set_ruling.md` beside this page.
 
 **Dependency rows at filing.** `depends_on` is `[]` at the pin and today.
 The report's part (e): the three theorems are published sources, not ledger

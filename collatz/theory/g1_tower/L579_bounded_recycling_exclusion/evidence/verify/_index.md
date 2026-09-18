@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-18T06:10:00Z
+updated: 2026-09-18T08:43:14Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify
@@ -27,14 +27,13 @@ asymptotic.
 
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/main.py|main.py]]: ...
 
-[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/_index|refutation_review_0633fa431/]]: Independent refutation-charge whole-claim review of L579 at revision
-0633fa431 from a frozen extraction: the reviewer's report (verdict
-refutation-failed) with five exact-arithmetic attack scripts, and the
-separate grader's grade (WITHHELD on part (e) alone, with the conversion
-condition under which the same report is the tier-1 acceptance), both by
-fresh-context sessions named by role and model; the condition met at
-this landing in the order L29, L379, L579; the record L579's tier 1
-cites.
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/_index|refutation_review_0633fa431/]]: Independent refutation-charge whole-claim review of L579 at 0633fa431 from
+a frozen extraction: the reviewer's report (refutation-failed) with five
+exact-arithmetic attack scripts and the separate grader's grade (WITHHELD
+on part (e) alone, with a conversion condition to tier 1), by
+fresh-context sessions named by role and model, and a second grader's
+ruling that the read-set exposure was immaterial; the condition met at
+this landing in the order L29, L379, L579; the record L579's tier 1 cites.
 
 ***
 

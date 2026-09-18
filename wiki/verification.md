@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-18T04:30:00Z
+updated: 2026-09-18T08:15:36Z
 ---
 
 # verification
@@ -104,9 +104,19 @@ For a review seeking tier 1, the assignment contains:
    reviewer must disclose and the grader must resolve.
 3. The exact subject: immutable source revision and repository-relative paths
    for the claim, proof, code, and required inputs. Read a frozen extraction,
-   not an author's changing working tree. A preserved snapshot may replace a
-   historical revision that is no longer available, provided its exact contents
-   and relation to the original reviewed subject remain explicit.
+   not an author's changing working tree. For a claim card the extraction
+   carries the `statement:` field with its Conventions and Scope paragraphs, the
+   proof, the evidence excluding `evidence/verify/` and any evidence-index
+   sentence recounting an earlier review, the premise statement fields and the
+   premises' standing rows, and nothing else; the card's own Standing, Status,
+   History and Roadmap text and its front-matter tier are outside the reviewer's
+   subject. The same cut applies when the subject is a problem page or a source
+   card: its statement, formulation and mathematical sections (proof and result
+   pages, evidence excluding `evidence/verify/`) travel; its status field,
+   Current assessment, standing, acceptance and review-report sentences do not.
+   A preserved snapshot may replace a historical revision that is no longer
+   available, provided its exact contents and relation to the original reviewed
+   subject remain explicit.
 4. The complete audit checklist and report contract on this page, without a
    shortened substitute.
 5. The claim's durable verification home, normally `evidence/verify/`, and
@@ -134,7 +144,16 @@ into a blind review before its verdict. A stop directive or a ruling resolving
 an isolation boundary may be conveyed without introducing mathematical content.
 An isolation breach must be disclosed immediately and resolved before a verdict
 is accepted. If excluded content reached the reviewer's context, use a fresh
-reviewer; merely closing the channel afterward does not restore independence.
+reviewer unless the grader's filed materiality ruling finds the exposure
+immaterial; merely closing the channel afterward does not restore independence.
+When excluded text nonetheless reached the reviewer, the report discloses what
+was received, the grader rules on its materiality by a content test (whether
+anything in the report could only have come from it, or whether the direction of
+an attack or the strength of the refutation charge followed it) and records the
+ruling, and the filed record's index page and the card's Standing paragraph
+state the exposure and the ruling; an acceptance whose record carries an
+exposure with no ruling is not relied on until a grader distinct from author and
+reviewer has ruled.
 
 ## Exact subjects and durable evidence
 
@@ -392,7 +411,9 @@ Named patterns checked explicitly, each an instance of a canonical mode above:
 - **Verifier quotations are claims**: a card sentence characterizing a
   verifier's ruling is checked against the frozen report and independent legs at
   the pinned commit; an absent or reversed ruling is refuted exactly like a
-  mathematical statement; see [[approach_vetting]] for source fidelity.
+  mathematical statement; see [[approach_vetting]] for source fidelity. The
+  grader or integrator, who are not blind, make this check; the reviewer's
+  subject excludes the card's standing text.
 - **Verdict words spelled in full**: refutation-failed (the claim survived
   attack) and refuted-as-stated (the pinned statement fell) compress to the same
   abbreviation and are opposites — write the verdict words in full, every time,

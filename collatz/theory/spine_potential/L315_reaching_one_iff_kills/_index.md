@@ -24,7 +24,7 @@ tier: 2
 lean: Collatz.L315.claim
 depends_on: [L526, L527, L528, L529, L25]
 created: 2026-07-23T20:35:00Z
-updated: 2026-09-17T21:21:26Z
+updated: 2026-09-18T08:23:00Z
 ---
 
 # theory/spine_potential/L315_reaching_one_iff_kills
@@ -89,11 +89,22 @@ under the `[map: C/T]` and `[map: T]` conventions with the corpus's C and
 T"; the grader (separately spawned fresh-context session, Claude Fable 5.1;
 `grade.md`) graded the report **PASS** and asserted tier 2 for L315 at
 that revision. The audit covered declaration types only; proof bodies rest
-on the kernel and the axiom audit. The non-author clean-checkout Lean gate
-ran at filing (`bash scripts/gate.sh --clean 5155ab64`, exit 0, `lean/`
-subtree identical to bfff36c3's). The statement text is unchanged since the
-reviewed revision; the lowering commit 5155ab64 changed only standing
-prose. Dependency reading at filing: L25, consumed only through its kernel
+on the kernel and the axiom audit. The reviewer read this card's front
+matter (then `tier: 2`) and the L315 ledger rows as commissioned, not the
+card body, and disclosed two read-set expansions — the L529 `statement:`
+field, and one-line grep fragments of card bodies, one of them the opener
+of this Standing paragraph as it then read, "Proved, holding at tier 2: the
+declaration named in the", the other a half-sentence of the L527 body; the
+grader weighed both as "Not a contamination": the L529 text "also appears
+in the L529 ledger row already in the set, so it added nothing", the
+Standing opener names "tier 2, which the front matter and ledger already
+state", and "Neither fragment carries a verdict, a review, or content the
+report relies on"; the record's filing page states the ruling. The
+non-author clean-checkout Lean gate ran at filing
+(`bash scripts/gate.sh --clean 5155ab64`, exit 0, `lean/` subtree identical
+to bfff36c3's). The statement text is unchanged since the reviewed
+revision; the lowering commit 5155ab64 changed only standing prose.
+Dependency reading at filing: L25, consumed only through its kernel
 declaration `Collatz.L25.claim` in the proof, reads proved, tier 0 in the
 live ledger (lowered at 5155ab64 for want of its own retained fidelity
 record); the same gate kernel-checks that declaration, and the tier-2 tree

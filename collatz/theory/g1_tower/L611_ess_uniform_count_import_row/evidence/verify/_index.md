@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T19:22:50Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-09-18T08:59:55Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify
@@ -22,14 +22,12 @@ updated: 2026-09-18T04:50:52Z
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/main.py|main.py]]: ...
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/_index|refutation_review_73184abac/]]: The retained record of L611's independent post-repair verification at
-subject revision 73184abac, copied from git history: the reviewer's
-report on the five-row batch (L611 third; verdict refutation-failed)
-with its structurally disjoint L611 leg, run sheet and regenerated text
-inputs, and the separately spawned grader's grade (PASS, tier 1
-asserted under five refiling conditions, met here); the author's node's
-own earlier booking of tier 1 on the same report is recorded as void,
-and the root seat's countersign of that booking is retained as the
-earlier non-author confirmation.
+73184abac, from git history: the reviewer's report on the five-row batch
+(L611 third; verdict refutation-failed) with its disjoint L611 leg, run
+sheet and regenerated inputs, and the separately spawned grader's grade
+(PASS, tier 1 under five refiling conditions, met here); the author's
+node's earlier booking recorded as void, the root seat's countersign
+retained; a fresh grader ruled the read-set exposure immaterial.
 
 ***
 

@@ -71,7 +71,7 @@ status: proved
 tier: 1
 depends_on: [L9]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-18T04:13:00Z
+updated: 2026-09-18T08:15:52Z
 ---
 
 # theory/g2_divergence/b1/L10_parity_words_above_floor
@@ -252,7 +252,20 @@ past the evidence's word-length cap; one precision finding -- a
 prose-only reliance of the properness step on another claim's
 expanding-word analysis -- repaired by the two-line residue-class
 witness the proof carries inline at a9fa24a6a), left no retained record
-and confers nothing; the review of record is the one filed above.
+and confers nothing; the review of record is the one filed above. The
+reviewer of record disclosed that printing the card whole put its body
+sections in view, among them this Standing paragraph as it then read,
+with that earlier description, and the Roadmap, which the assignment
+excluded; the grader resolved the exposure as non-contaminating -- "the
+exposed text is committed content of the frozen claim card, not private
+advocacy; it carries no mathematical content beyond the statement and
+proof, no retained verdict and no grade (it says so itself); the attack
+areas it names in one sentence are the obvious ones from the statement;
+and the report's attacks (sharpness of t, exact packing ratios,
+cyclic-versus-linear enumeration, nine mutants, a 400017-pair window
+sweep) go far beyond that sentence. No part of the report could only have
+come from excluded material" -- and the record's filing page states the
+ruling.
 
 ## Roadmap
 

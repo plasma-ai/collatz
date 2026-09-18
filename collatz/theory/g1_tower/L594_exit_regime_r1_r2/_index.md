@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
-updated: 2026-09-18T06:03:08Z
+updated: 2026-09-18T08:31:34Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2
@@ -137,16 +137,27 @@ grader (separately spawned fresh-context session, Claude Fable 5.1;
 `grade.md`) graded the report **PASS** and asserted tier 1 for L594 at
 bfff36c3, "both parts, R-1 outright and R-2 as the explicit conditional on
 L579(iv) the statement carries", on the condition that L379, L577 and L579
-read proved at tier 1 with no stale mark at filing. At filing L577 and L579
-so read, but L379 -- THEOREM U, load-bearing for both parts -- read tier 0
-(lowered by 5155ab64 for want of a retained record of its own; at bfff36c3
-it read tier 1), and d27d5376c then lowered L579 to tier 0 on the same
-ground (at a9fa24a6a it read tier 1). The grade was written conditional on
-those tiers, so the condition governed: the acceptance stayed out of force
-and the row author-recorded through 44a692135; the filing page records the
-rows read. The condition is met at this landing. L379 reads tier 1 on the
-regrade of its refutation-charge review at subject a9fa24a6a, filed under
-its card at
+read proved at tier 1 with no stale mark at filing. On that tightened read
+set the second-cycle reviewer disclosed one incidental exposure — a `grep`
+for front-matter keys on the card returned its key lines (`status: proved`,
+`tier: 1`, `depends_on: [L379, L577, L579, L428]`, `created`, `updated`) and
+three truncated body lines (card lines 67, 121 and 134 at bfff36c3,
+fragments of the evidence link description and of this Current standing
+section as it then read, recounting the pre-repair refutation) — which the
+grader checked against the frozen card and ruled "immaterial; independence
+stands", the fragments carrying "no mathematics beyond what the statement
+says (R-2 is conditional on L579(iv)) and no verdict content beyond the
+fact, already implicit in a 'second cycle' assignment, that a prior pass
+existed"; the record's filing page states the ruling.
+At filing L577 and L579 so read, but L379 -- THEOREM U, load-bearing for
+both parts -- read tier 0 (lowered by 5155ab64 for want of a retained record
+of its own; at bfff36c3 it read tier 1), and d27d5376c then lowered L579 to
+tier 0 on the same ground (at a9fa24a6a it read tier 1). The grade was
+written conditional on those tiers, so the condition governed: the
+acceptance stayed out of force and the row author-recorded through
+44a692135; the filing page records the rows read. The condition is met at
+this landing. L379 reads tier 1 on the regrade of its refutation-charge
+review at subject a9fa24a6a, filed under its card at
 `collatz/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review_a9fa24a6a/`
 (promoted in the order L328, L376, L379); L579 reads tier 1 on the blind
 re-review at subject 0633fa431 (verdict refutation-failed), filed under its

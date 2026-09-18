@@ -2,16 +2,16 @@
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0
 desc: |
   The retained record of L577's independent verification at subject
-  revision 3b0c8dd0, copied from git history: the reviewer's report on
-  the five-row batch (L577 first; verdict refutation-failed, asserting
-  no tier) with its structurally disjoint L577 leg and run sheet, the
-  root seat's countersign as the non-author grade (ASSERTED), the
-  author's node's own grade recorded as void, and the pre-repair report
-  as context for the keeper harness beside it.
+  revision 3b0c8dd0, from git history: the reviewer's report on the
+  five-row batch (L577 first; verdict refutation-failed, no tier asserted)
+  with its disjoint L577 leg and run sheet, the root seat's countersign as
+  the non-author grade (ASSERTED), the author's node's own grade recorded
+  as void, the pre-repair report beside the keeper harness, and a
+  fresh-context grader's ruling that the read-set exposure was immaterial.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
-updated: 2026-09-18T01:51:10Z
+updated: 2026-09-18T08:43:14Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0
@@ -49,6 +49,15 @@ refuted-as-stated (seed 27, anchor 18: a hop that resets and carries
 at once), the anchor formulas, hop identity and tending equivalence
 survived, and the repaired statement consumed those findings. Warrants
 nothing for the current row. Node names replaced by roles.
+
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/read_set_ruling|read_set_ruling]]: Materiality ruling by a separately spawned fresh-context grader (Claude
+Fable 5.1) on the read-set exposure in the filed L577 review at
+3b0c8dd0: the reviewer received the whole card and card tree and the
+four sibling cards under the whole-card batch commission then in force;
+the content test made part by part against the exposed standing,
+roadmap and evidence-page text; ruling IMMATERIAL, the acceptance
+standing on the record with the exposure recorded as an independence
+fact.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/report|report]]: The reviewer's report on the five-row batch pinned at 3b0c8dd0
 (L577 first, then L578, L579, L580, L428), copied from git history and
@@ -109,6 +118,49 @@ surface. The report discloses no model. The author's node supplied the
 assignment -- the rows of the commissioned batch in dependency order, the
 freeze pin, the L577(C)/(D) tripwire -- and nothing else that the report
 records reading.
+
+**Read-set exposure, ruled.** The reviewer received more than the statement
+field: the report's Header roots the whole card `_index.md`, `_proof.md`,
+`evidence/` "and the linked card tree", the four sibling batch cards whole,
+the cited ledger rows, L527's statement and Lean modules and the cited card
+pages, all from the `git archive` extraction. The card at the pin carried,
+beyond the statement, `tier: 0`, a Current standing paragraph ("Proved, tier 0
+— author-recorded; ... walked whole and re-verified on independent
+implementations within this front; no independent fresh-context pass yet. The
+pooled verify docket ... is staged"), a Literature flag, a Roadmap and a
+Significance paragraph; the evidence pages inside the received tree described
+the keeper harness beside this folder as that "of the independent verification
+wave whose adversarial pass adjudicated the pre-repair statement
+refuted-as-stated -- seed 27 gives a hop satisfying reset and carry
+simultaneously -- while the anchor formulas, hop identity, and tending
+equivalence survived; the repaired statement on the card consumed those
+findings"; the sibling cards read L577 as "tier read live" with "no
+independent fresh-context pass yet". The cause is plain: the commission was a
+whole-card batch under the verifier law then in force, which made the claim
+page itself the artifact and filed the earlier pass's keeper leg on the card,
+before the corpus excluded standing prose and prior verdicts from the read
+set. The reviewer disclosed the read set at path level and reported no
+exposure; the non-author grader (Claude Fable 5, by its stamp) checked the
+isolation record and the statement's byte-stability but did not name the extra
+material or test the report's content against it. A separately spawned
+fresh-context grader (Claude Fable 5.1) made that test and ruled the exposure
+IMMATERIAL: every attack, witness, re-derivation and dependency classification
+in the report traces to the statement field (which itself states the seed-27
+tie and that no clause asserts "exactly one occurs"), to `_proof.md`, to the
+evidence programs the checklist required rerunning, to the cited L379 and L527
+pages and to the live ledger; the only traces of the exposed text are the
+words "pre-repair" and "repaired", which carry no mathematics beyond the
+statement; the clauses the earlier verdict's account called sound were
+attacked anyway (the strict-record mutation on (A), the 6,912 abstract ledgers
+against (B) and (C)) and the clause it did not cover, (F), was re-derived with
+its own control; the standing text read tier 0 and no independent pass,
+offering no narrative to soften a refutation charge; and the review was
+adversarial in substance, refuting the four other rows of its batch as stated.
+The acceptance stands on this record with the exposure recorded as an
+independence fact. The Subject paragraph above, which describes `_index.md` as
+read for its statement field, is read with this one: the report's Header is
+the record of what was read. The ruling is filed as `read_set_ruling.md`
+beside this page.
 
 **Dependency rows at filing** (the report's part (e), read from the author
 branch's `math/lemmas.md` at `4baa7f02`). `depends_on` is `[L527]`. L527 is

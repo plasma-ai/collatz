@@ -50,7 +50,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:05:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T08:15:52Z
 ---
 
 # theory/g2_divergence/b1/L9_bad_set_structure
@@ -169,7 +169,18 @@ review, described on this card before the filing (an off-floor prefix attack on
 the map bridge; two evidence-precision findings -- a tautological cut-at-1
 minima comparison and an over-broad cousin-cycle check description -- repaired
 in the evidence as it stands), left no retained record and confers nothing; the
-review of record is the one filed above.
+review of record is the one filed above. The reviewer of record disclosed that
+printing the card whole exposed its Significance, Honesty, How to verify, Area
+frame, Standing and Roadmap prose beyond the commissioned statement and
+Conventions, the Standing paragraph then carrying that earlier description; the
+grader judged the exposure "**not disqualifying**" -- "Every attack and finding
+traces to allowed material", the off-floor prefix attack "extends the
+evidence's own `prefix_dip_bridge` leg and its seed list", and "The exposed
+verdict belongs to an unretained review that the card itself says confers no
+tier; as encouragement it adds nothing beyond the card's own `status: proved`"
+-- while recording that "A stricter reading would treat any description of
+prior attacks as excluded unless deliberately supplied for a second cycle and
+require a fresh reviewer"; the record's filing page states the ruling.
 
 ## Roadmap
 

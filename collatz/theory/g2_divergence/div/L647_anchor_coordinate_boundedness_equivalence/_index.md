@@ -84,7 +84,7 @@ depends_on:
   - L577
   - L683
 created: 2026-07-31T09:11:32Z
-updated: 2026-09-18T07:13:53Z
+updated: 2026-09-18T08:15:52Z
 ---
 
 # theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence
@@ -181,7 +181,18 @@ c38df5acb), no grade was filed, and it is history, not the warrant for any
 standing. Its verdict section read: “refutation-failed — A1's wrap
 condition, the nesting/stabilization limit, strict Phi monotonicity, both
 implications, the plus-lane scope, the five-leg gate, and every load-bearing
-dependency survived the attacks.”
+dependency survived the attacks.” The reviewer of the bfff36c3 record
+disclosed reading this whole card, including the standing prose that then
+named that earlier cycle's attack surfaces and quoted its ruling, the
+significance paragraph and the roadmap; the grader weighed the exposure as
+immaterial -- "this does not defeat independence": the standing prose "is
+what checklist item 'Verifier quotations are claims' requires the reviewer
+to check, and the reviewer did check it (finding 6)"; "The fact that L647
+already stood at tier 1 was in allowed material regardless: the frontmatter
+`desc` ('Independently survived; tier 1'), `tier: 1`, `status: proved`, and
+the allowed `standing.md` row"; and "Nothing in the report could only have
+come from excluded material" -- and the record's filing page states the
+ruling.
 
 **Significance.** The corner kill becomes a computable word law with
 no orbit quantifier remaining: boundedness of one word-computable

@@ -72,7 +72,7 @@ status: proved
 tier: 1
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-18T06:10:00Z
+updated: 2026-09-18T08:17:00Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -180,7 +180,20 @@ tier 1 on filed records; the record is retained under
 [[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]],
 whose filing page names the subject revision and paths, the
 reviewer and both graders by role and model, and the dependency
-rows read. The review re-derived THEOREM U with its window and
+rows read. The reviewer disclosed that printing the card whole exposed
+its body beyond the statement field — the report and both grades name
+the Significance, Doors, Current standing and Roadmap prose as it then
+read, recounting earlier unretained passes; the printed file also
+carried the Pages, How to verify, Area frame, Next and Research
+paragraphs and the `desc` field; the first grader resolved the
+exposure "as no breach" and the regrade ruled it "**not a
+contamination.** The card is the claim's own committed page and part
+of the exact subject; ... the exposed text recounts earlier unretained
+passes and records that no report or grade is retained, and
+carries no mathematics beyond the statement, no attack and no
+verdict detail", adding that "Nothing in the report could only have
+come from excluded material"; the record's filing page states
+both rulings. The review re-derived THEOREM U with its window and
 equality case, the five dagger promotions and each consequence
 sentence, recounted the all-deep first returns below 2*10^6 by an
 uncapped raw-map census, recomputed the threshold minima and the

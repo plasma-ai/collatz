@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-18T00:36:14Z
+updated: 2026-09-18T08:59:18Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify
@@ -27,12 +27,12 @@ per-leg mutation and quantifier controls with their failing inputs.
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/main.py|main.py]]: ...
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/_index|refutation_review_3b0c8dd0/]]: The retained record of L577's independent verification at subject
-revision 3b0c8dd0, copied from git history: the reviewer's report on
-the five-row batch (L577 first; verdict refutation-failed, asserting
-no tier) with its structurally disjoint L577 leg and run sheet, the
-root seat's countersign as the non-author grade (ASSERTED), the
-author's node's own grade recorded as void, and the pre-repair report
-as context for the keeper harness beside it.
+revision 3b0c8dd0, from git history: the reviewer's report on the
+five-row batch (L577 first; verdict refutation-failed, no tier asserted)
+with its disjoint L577 leg and run sheet, the root seat's countersign as
+the non-author grade (ASSERTED), the author's node's own grade recorded
+as void, the pre-repair report beside the keeper harness, and a
+fresh-context grader's ruling that the read-set exposure was immaterial.
 
 ***
 

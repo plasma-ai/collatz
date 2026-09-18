@@ -103,7 +103,7 @@ depends_on:
   - L497
   - L498
 created: 2026-07-23T19:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T08:23:36Z
 ---
 
 # theory/models_computation/L115_bounded_excess_fragments
@@ -190,6 +190,19 @@ fresh-context session, Claude Fable 5.1), graded **PASS** with no tier
 asserted by a separately spawned fresh-context grader (Claude
 Fable 5.1); the record is retained under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]].
+That reviewer disclosed that printing the card displayed its then Significance,
+How-to-verify, Standing and Roadmap prose beyond the statement and convention
+block, the Standing paragraph then describing an earlier unretained pass; the
+grader found no independence breach — the prose "is committed subject material
+(the card is the claim, and 'verifier quotations are claims' makes that prose an
+audit surface), not private advocacy under the exclusion list. The reviewer
+disclosed the exposure and did not use that prose in any attack"; the one
+overlap, a factor-scan route the described pass also used, was weighed ("Factor
+scanning is the natural structurally distinct route for a Sturmian block family,
+the reviewer ran its own computation, and nothing else in the report (no
+L = 1024 probe, no k = 1500/j = 200000 horizons) tracks that prose"); "Nothing
+in the report could only have come from excluded material" — and the record's
+filing page states the ruling.
 The exact witness is m = 3, L = 512, E = 2, num/den = 3, k = 1: the
 hypothesis maxcol_2 den^512 < num^512 holds (every column sum of a
 512-step product is at most 2^512), while S_2(1) = 1 > 3 (2/3)^512;
@@ -213,6 +226,19 @@ session, Claude Fable 5.1), verdict **refutation-failed**: every clause
 survived, with six findings, none a counterexample or an unsupported
 load-bearing step; the record is retained under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_609646933/_index|evidence/verify/refutation_review_609646933/]].
+That reviewer disclosed that the card was read as one file, so its then Standing
+and Roadmap prose (card lines 181-297 at 609646933, carrying the first review's
+verdict and witness and the account of an earlier unretained pass) entered
+context although the assignment excluded it, as did the one-sentence `verify/`
+link line of `evidence/_index.md`; the record's grader ruled the exposure
+"**non-contaminating**" — "the prior-cycle content it carries (the clause (ii)
+witness num/den = 3, k = 1) was, by the report's account, already in the
+assignment, which is the explicit prior-cycle exception"; "nothing in the report
+could only have come from that prose"; "the report's outcome runs against the
+author's interest on standing ((e) failed, five defects filed), showing no
+steering toward agreement" — while recording that "A later grader who reads the
+exclusion more strictly would need a fresh reviewer"; the record's filing page
+states the ruling.
 The separately spawned fresh-context grader (Claude Fable 5.1) graded it
 **WITHHELD** on contract part (e) alone, because the premises the proof
 consumes — L47, L497 and L498 — read tier 0, and required three

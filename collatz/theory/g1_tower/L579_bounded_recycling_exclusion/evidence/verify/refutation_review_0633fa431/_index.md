@@ -1,18 +1,17 @@
 ---
 name: theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431
 desc: |
-  Independent refutation-charge whole-claim review of L579 at revision
-  0633fa431 from a frozen extraction: the reviewer's report (verdict
-  refutation-failed) with five exact-arithmetic attack scripts, and the
-  separate grader's grade (WITHHELD on part (e) alone, with the conversion
-  condition under which the same report is the tier-1 acceptance), both by
-  fresh-context sessions named by role and model; the condition met at
-  this landing in the order L29, L379, L579; the record L579's tier 1
-  cites.
+  Independent refutation-charge whole-claim review of L579 at 0633fa431 from
+  a frozen extraction: the reviewer's report (refutation-failed) with five
+  exact-arithmetic attack scripts and the separate grader's grade (WITHHELD
+  on part (e) alone, with a conversion condition to tier 1), by
+  fresh-context sessions named by role and model, and a second grader's
+  ruling that the read-set exposure was immaterial; the condition met at
+  this landing in the order L29, L379, L579; the record L579's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T06:10:00Z
-updated: 2026-09-18T06:44:29Z
+updated: 2026-09-18T08:43:14Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431
@@ -38,6 +37,14 @@ sparsity, reruns of the author evidence and the reviewer's scripts, the
 verdict refutation-failed found warranted; grade WITHHELD on part (e)
 alone (L379 and L29 read tier 0 at grading), no tier asserted, with the
 conversion condition under which the same report warrants PASS.
+
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/read_set_ruling|read_set_ruling]]: Materiality ruling by a second, separately spawned fresh-context grader
+(Claude Fable 5.1) on the read-set exposure in the filed L579 review at
+0633fa431: the frozen extraction carried the evidence index's link-row
+account of the pre-repair pass and the claim's own tier 0; the content
+test made attack by attack and finding by finding; ruling IMMATERIAL,
+the acceptance standing on the record with the exposure recorded as an
+independence fact.
 
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/report|report]]: Refutation-charge whole-claim review of L579 at revision 0633fa431 by a
 fresh-context session (Claude Fable 5.1): THEOREM U, the f-bracket, the
@@ -186,6 +193,44 @@ so the display was verified by proof, which is what the claim and its
 evidence index assert. The review's wording repairs (Findings 1, 2, 3, 6
 and 8) are recorded for a later revision and were not applied; any such
 edit moves the bytes off this reviewed subject.
+
+**Read-set exposure, ruled.** The extraction carried two pieces of
+standing-bearing text beyond the statement, proof and code: the link-row
+description of `verify/` in the subject file `evidence/_index.md` at
+`0633fa431` (lines 22-28), which recounts the earlier pass — the pre-repair
+statement adjudicated refuted-as-stated on its literal ~0.42 asymptotics
+and the counterinventory B = 1, G → ∞, "while sparsity, depth pinch, window
+exclusion, bounded-tail exclusion, and the exact telescope survived; the
+repaired card consumed those findings" — and the claim's own tier at that
+revision (the `statement.md` header "status proved, tier 0" and the L579
+row of `collatz/standing.md`, beside the three premise rows part (e)
+needs). No card-body text traveled; the card at `0633fa431` had no
+Conventions or Scope paragraph. The reviewer disclosed both (`report.md`:
+the subject block's "Not read" item, Limitation 3, the "verifier quotations
+are claims" item marked not checked; the header and rows in the subject
+block); the grader content-tested the report against the excluded card body
+and the unopened `verify/` folder and found nothing from either, treated
+the index as allowed subject material, and recorded no ruling on the
+sentence. A second, separately spawned fresh-context grader (Claude Fable
+5.1) ruled the exposure **IMMATERIAL**: nothing in the report could only
+have come from the sentence or the tier (the counterinventory and the α
+display it names are in the frozen statement field; the report's asymptotic
+numbers, the exact d* = 17/27/256 and every count are its own scripts';
+"prior pass" appears only in the three disclosures); the attacks ran
+against the sentence's direction rather than with it (the strongest attack,
+part (d), and Findings 1, 2 and 4 fall on clauses the sentence called
+survived, and Finding 3 on clause (v), which it did not list); the
+report carries no "survived" or "tier 1" narrative for the frozen
+statement, and its part (e) applied the strict tier-0 reading against the
+claim; and the review was adversarial in substance (seventeen attacks, five
+exact scripts, thirteen planted controls, a counter-witness, an unwritten
+load-bearing step). The acceptance stands on this record; the exposure is
+an independence fact, not a defect. Cause: the frozen extraction included,
+as the contract requires, the subject's evidence index for its
+reproducibility sentences, and that index's link row for the retained
+keeper harness recounts the earlier pass's verdict; the extraction's header
+and standing rows carried the claim's own tier with the premises'. The
+ruling is filed as `read_set_ruling.md` beside this page.
 
 **Filing edits.** `report.md` and `grade.md` are the reviewer's and the
 grader's texts with wiki front matter prepended. Inside the report, the

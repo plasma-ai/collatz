@@ -69,7 +69,7 @@ status: proved
 tier: 0
 depends_on: [L2, L369]
 created: 2026-07-31T23:24:34Z
-updated: 2026-09-17T08:16:47Z
+updated: 2026-09-18T08:37:48Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density
@@ -242,15 +242,24 @@ outer `sigma_3` interval with the depth-3 kill lower bound, and the
 band-population and census-growth laws all surviving by name. The
 statement above is the repaired form executing that verdict (threshold
 event retained in (D), certified brackets, safe width); the repair is
-author-executed and the row remains tier 0. Parts (A)–(D) as repaired
-are proved at candidate rung; the asymptotic decay rate `0.2113` bits
-per crossing and the `4.39` bits per crossing description cost are
-**not** part of the statement — they are Monte-Carlo measurements
-recorded on the door, not claims here. `sigma_3` is asserted as the
-stated one-sided bracket (exact tail allowance `5/2^51`, displayed
-width `3e-15`), computed by the direct six-fold sum and cross-validated
-three ways: against the same engine's same-caps `sigma_2` by-product, against
-strict monotonicity `sigma_3 < sigma_2 < sigma_1`, and against the depth-3
+author-executed and the row remains tier 0. The focused L620(B)
+assessment at `ff6c9f2d` was commissioned from the whole claim folder,
+so its reviewer (a fresh-context session, Claude Fable 5.1) received
+this Standing paragraph, the Roadmap and `verification_record.md` with
+their account of the batch verification and of (B) surviving by name; a
+separately spawned fresh-context grader (Claude Fable 5.1) weighed that
+exposure and ruled it IMMATERIAL — every attack, witness and finding
+traces to the frozen statement, proof, author code and the reviewer's
+own derivations — and the record stays what it was, a no-tier focused
+assessment on which no standing rests. Parts (A)–(D) as repaired are
+proved at candidate rung; the asymptotic decay rate `0.2113` bits per
+crossing and the `4.39` bits per crossing description cost are **not**
+part of the statement — they are Monte-Carlo measurements recorded on
+the door, not claims here. `sigma_3` is asserted as the stated one-sided
+bracket (exact tail allowance `5/2^51`, displayed width `3e-15`),
+computed by the direct six-fold sum and cross-validated three ways:
+against the same engine's same-caps `sigma_2` by-product, against strict
+monotonicity `sigma_3 < sigma_2 < sigma_1`, and against the depth-3
 figure `0.066215276111` that Lemma E's bucketing reported (exact minus
 figure `= 5.141e-6 > 0`). That comparison corroborates the inequality
 `sigma_3 >= 0.066215276111`; it does not reproduce the DP that produced

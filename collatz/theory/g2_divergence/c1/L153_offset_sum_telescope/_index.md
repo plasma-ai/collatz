@@ -62,7 +62,7 @@ tier: 2
 lean: Collatz.L153.claim
 depends_on: [L152, L133, L25]
 created: 2026-07-23T21:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T08:15:52Z
 ---
 
 # theory/g2_divergence/c1/L153_offset_sum_telescope
@@ -215,6 +215,18 @@ failed to refute the claim -- left only its harness, retained verbatim
 under
 [[theory/g2_divergence/c1/L153_offset_sum_telescope/evidence/verify/_index|evidence/verify/]]
 as a reviewer leg without a report or grade; it confers no tier. The
+fidelity reviewer disclosed that printing the card showed its body sections
+(Significance, Conventions, Honesty, How to verify, Area frame, Standing,
+Roadmap) beyond the `statement:` field, the front matter then reading
+`tier: 2` and this Standing paragraph then asserting that the declaration
+"renders the whole statement faithfully" on an unretained audit; the grader
+ruled the overrun non-contaminating -- "this is the committed body of the
+frozen subject page, not material on the contract's exclusion list", the
+Standing assertion "is verification content about the subject; the report
+shows no deference to it: findings 1-3 record exactly the sentences the
+named declaration omits, which the Standing prose denies exist. Nothing in
+the mapping table, ProbeB, or the findings could only have come from the
+body sections" -- and the record's filing page states the ruling. The
 search box in the evidence is machine evidence, not part of the packaged
 claim.
 

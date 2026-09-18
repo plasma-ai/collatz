@@ -127,7 +127,7 @@ status: proved
 tier: 1
 depends_on: [L379, L29, L683]
 created: 2026-07-29T14:55:00Z
-updated: 2026-09-18T06:10:00Z
+updated: 2026-09-18T08:31:34Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion
@@ -218,7 +218,8 @@ frozen statement refuted, no load-bearing step unsupported; seventeen
 attacks, nine findings, none a counterexample or an unproved load-bearing
 step), graded by a separately spawned fresh-context grader (Claude Fable
 5.1); the record — report, grade, the reviewer's five runnable attack
-scripts and the author run's results file — is retained under
+scripts, the author run's results file and the read-set ruling — is
+retained under
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/_index|evidence/verify/refutation_review_0633fa431/]],
 whose filing page names the subject revision and paths, the reviewer and
 the grader by role and model, and the dependency rows read. The grade was
@@ -245,7 +246,17 @@ L328, L376, L379;
 none carries a stale mark; and `git diff 0633fa431` over the four subject
 paths is empty. The order is L29, L379, then L579, recorded here and on
 the record's filing page; this card cites the grade and asserts no tier of
-its own.
+its own. The reviewer's frozen extraction also carried, inside the subject
+file `evidence/_index.md`, the link-row sentence recounting the pre-repair
+pass (refuted-as-stated on the literal ~0.42 asymptotics; sparsity, depth
+pinch, window exclusion, bounded-tail exclusion and the exact telescope
+survived) and, in its statement header and standing rows, this claim's then
+tier 0; the reviewer disclosed both, and a second, separately spawned
+fresh-context grader (Claude Fable 5.1) ruled the exposure **IMMATERIAL** on
+the record's filing page — nothing in the report could only have come from
+that text, its strongest attack and Findings 1, 2 and 4 fell on clauses the
+sentence called survived and Finding 3 on clause (v), which it did not list,
+and the acceptance stands on the record.
 
 The reviewed text is the current text: the `statement:` field,
 `_proof.md`, `evidence/_index.md` and `evidence/main.py` are byte-identical
@@ -344,12 +355,13 @@ carries the Pillai-equation check alongside the standing flags on
 - [x] Tier 1: filed at `evidence/verify/refutation_review_0633fa431/` —
   the subject revision and paths, the fresh-context reviewer's report with
   its restatement, seventeen attacks and verdict refutation-failed, the
-  five runnable attack scripts, and the grade by a grader distinct from
-  author and reviewer, WITHHELD on part (e) alone with a conversion
-  condition met at this landing (L29 and L379 at tier 1 on filed records,
-  the subject files unchanged), in the order L29, L379, L579. The retained
-  keeper harness there adjudicated the pre-repair statement and is a leg,
-  not a report.
+  five runnable attack scripts, the grade by a grader distinct from author
+  and reviewer, WITHHELD on part (e) alone with a conversion condition met
+  at this landing (L29 and L379 at tier 1 on filed records, the subject
+  files unchanged), in the order L29, L379, L579, and the second grader's
+  ruling that the read-set exposure was immaterial. The retained keeper
+  harness there adjudicated the pre-repair statement and is a leg, not a
+  report.
 - [ ] The review's wording repairs for a later revision (Findings 1, 2, 3,
   6 and 8: the (vi) scope sentence's hypothesis, the proof's
   monotone-violation line, (v)'s "all anchor mantissas the stretch

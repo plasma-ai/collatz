@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-12T03:11:47Z
-updated: 2026-09-17T00:52:45Z
+updated: 2026-09-18T08:43:14Z
 ---
 
 # theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate
@@ -20,6 +20,14 @@ mathematics and checker, disclosed communication-instruction departure,
 portable frozen-subject reproduction, and wiki metadata.
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/l620b_independent_check.py|l620b_independent_check.py]]: ...
+
+[[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/read_set_ruling|read_set_ruling]]: Materiality ruling by a separately spawned fresh-context grader (Claude
+Fable 5.1) on the read-set exposure in the focused no-tier L620(B)
+assessment at ff6c9f2d: the commission froze the whole claim folder, so
+the reviewer received the card's Standing, Roadmap and Next and the
+whole verification_record.md with the batch verification's verdict and
+(B) surviving by name; the content test made leg by leg; ruling
+IMMATERIAL, the record keeping its stated no-tier scope.
 
 [[theory/g0_cycles/L620_corner_crossing_survival_density/evidence/verify/conditional_certificate/report|report]]: Focused assessment of L620(B) at revision ff6c9f2d: refutation-failed
 under the stated L2 and L369 assumptions. Exact independent checks,
@@ -56,3 +64,30 @@ frozen subject is the committed content at revision
 `ff6c9f2dc4fef9b086b544c458139bb2a8865095` at the paths the report names;
 the operating pages the reviewer read are recorded there as independence
 facts and are not part of the mathematical subject.
+
+**Read-set exposure.** The commission froze the whole claim folder at
+revision `ff6c9f2d` rather than a redacted subject, so the reviewer (a
+fresh-context session, Claude Fable 5.1) received, beyond the statement,
+proof and evidence, the card's Standing, Roadmap and Next paragraphs and
+the whole `verification_record.md`; those pages carried the account of the
+earlier batch verification at `d4dcc55e` — refuted-as-stated on three
+grounds, with its exact depth-one witness, and "the displacement identity
+and conditional certificate of (B)" surviving by name — and the statement
+that the repair had had no non-author audit. The report discloses the read
+set, names the prior report and its keeper leg as not read, and records
+that the card's "surviving by name" quotation was not checked. A separately
+spawned fresh-context grader (Claude Fable 5.1) later weighed the exposure
+and ruled it IMMATERIAL: every attack, leg and finding traces to the frozen
+statement, proof page, author code, L2 and L369 and the reviewer's own
+derivations; the witnesses (cell `(3,6)`, `x = 1`, depth two, and the
+firing and silent instances at cells `(15601, 24727)`, `(41,65)`, `(3,5)`
+and `(306,485)`) appear on none of the exposed pages; the direction of
+finding F2 and of the `threshold` mutation follows the proof page's own
+Lemma B retraction as much as the exposed account, and produced a
+load-bearing-hypothesis control, not a softening; and the refutation-failed
+disposition rests on routes W and O and the five planted mutations. The
+ruling changes nothing about the record's scope: it remains a no-tier
+focused assessment of (B) on which no tier or standing rests, and any tier
+assertion on (B) still needs a fresh whole-statement review under the
+report contract from a subject whose card body carries no prior verdict.
+The ruling is filed as `read_set_ruling.md` beside this page.
