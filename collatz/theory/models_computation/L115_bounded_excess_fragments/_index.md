@@ -41,8 +41,9 @@ statement: |
   W_E(w) the truncated window product of a block w, mincol_E and
   maxcol_E the min/max column sums over w in B and e in 0..E: for
   every k >= 1 and rational num/den > 1, mincol_E den^L > num^L
-  implies S_E(k) >= (num/den)^(k-L), and maxcol_E den^L < num^L
-  implies S_E(k) <= (2 den/num)^L (num/den)^k. Certified instances
+  implies S_E(k) >= (num/den)^(k-L), and, for 1 < num/den <= 2,
+  maxcol_E den^L < num^L implies S_E(k) <= (2 den/num)^L (num/den)^k.
+  Certified instances
   (m = 3, L = 512; largest passing lower, smallest passing upper):
   E = 2, 4, 5, 6, 7, 8, 12, 16, 24, 32, 48 with lower 5/3, 9/5,
   28/15, 15/8, 15/8, 17/9, 19/10, 19/10, 19/10, 19/10, 19/10 and
@@ -87,7 +88,7 @@ statement: |
   dips — fragment coverage of survivors fails absolutely.
   (v) b-blindness: b enters no defining object; every statement
   holds verbatim for b = -1 (semantically re-verified from raw
-  orbits at k <= 16 for (3,+1), (3,-1), (5,+1) and k <= 12 for
+  orbits at k <= 14 for (3,+1), (3,-1) and k <= 12 for (5,+1),
   (5,-1)). All parts are coefficient-layer structure facts about
   the survival DP, not convergence mechanisms. [map: shortcut T;
   cousin rigs b-blind with semantic re-verification as stated]
@@ -177,7 +178,31 @@ recomputes at every threshold-claiming height with threshold
 extremality (the recorded rationals are the extreme passing ones),
 k <= 40 table extension, and the k = 40 full death ledger.
 
-**Standing.** Proved (see [_proof.md](_proof.md)): the truncation
+**Standing.** At revision a9fa24a6a the statement's clause (ii) was
+**refuted-as-stated** on its upper implication over num/den > 2 by an
+independent fresh-context refutation-charge review (reviewer:
+fresh-context session, Claude Fable 5.1), graded **PASS** with no tier
+asserted by a separately spawned fresh-context grader (Claude
+Fable 5.1); the record is retained under
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]].
+The exact witness is m = 3, L = 512, E = 2, num/den = 3, k = 1: the
+hypothesis maxcol_2 den^512 < num^512 holds (every column sum of a
+512-step product is at most 2^512), while S_2(1) = 1 > 3 (2/3)^512;
+the proof's chaining step silently needed 2 den/num >= 1. The clause
+is repaired here to quantify the upper implication over
+1 < num/den <= 2, which every certified cell satisfies (the vacuous
+m = 5, E = 32 cell sits at exactly 2), and the proof's chaining step
+states that hypothesis; clause (v)'s re-verification horizons now
+read what the evidence runs (k <= 14 for m = 3, k <= 12 for m = 5).
+Every other clause and every certified cell survived the review:
+(i) in full; (ii) for 1 < num/den <= 2 with all sixteen cells; (iii)
+as an argument from its two inputs, the crossing J1 = 18409 and the
+E0 = 12 incompatibility confirmed; (iv) and (v) in full. The repaired
+statement is a new frozen statement that the record does not warrant
+at any tier: it is author-recorded (tier 0), and a fresh
+refutation-charge review of the repaired card is owed.
+
+Proved (see [_proof.md](_proof.md)): the truncation
 implements exactly the allowed excess moves, the ledger is
 conservation of doubling, the window brackets chain from block
 column sums over the L497 superset, the anti-coverage chain
@@ -200,6 +225,11 @@ subsequence) and does not cover E >= 7. The m = 5 death series
 does not exhaust (the ledger keeps positive survivor mass in the
 limit), so no forcing of late death terms exists there and no
 anti-coverage statement is claimed — a subcritical phenomenon.
+Part (iii) is conditional on its two rate inputs at the standings on
+their own cards: L497's floor and L498's decay bound both read tier 0
+in the live ledger (L498 did when the review read it — its Finding 2,
+a tier-0 load-bearing citation for (iii); L497 read tier 1 then and
+was lowered at d27d5376c), and part (ii)'s block superset is L497(i).
 Author-recorded at tier 0. An independent fresh-context
 verification pass (exact arithmetic throughout) is described here
 as having reproduced the fragment ladder from the statement text
@@ -211,8 +241,8 @@ certificate cells as single integer inequalities, verified the
 anti-coverage chain's endpoints P(18409)/P(18408) and the k = 40
 death ledger directly, confirmed both witness families (the
 balanced ray to j = 200,000, realized by exactly one residue class
-mod 2^k in all four rigs), checked b-blindness at the statement's
-exact horizons, and probed the undecided zone at window lengths
+mod 2^k in all four rigs), checked b-blindness at the horizons the
+statement then stated, and probed the undecided zone at window lengths
 beyond the shipped L = 512: at L = 1024 the E = 8 LOWER certificate
 passes the 19/10 frontier exactly, so by the certified-set nesting
 the window mechanism can never place any E >= 8 below 19/10 — the
@@ -221,19 +251,25 @@ still straddles 19/10 at L = 1024. That probe strengthens and never
 contradicts the statement: nothing here asserts E in {7,...,11},
 and the uniformity failure at E0 = 12 stands. No report, grade or
 verification record of that pass is retained in this repository, so
-it warrants no tier, and the claim stands as author-recorded until a
-record is filed under `evidence/verify/`. No Lean declaration is
-planned for this claim; kernel status: none.
+it warrants no tier; the one record under `evidence/verify/` is the
+refutation review above, which asserts none, and the repaired claim
+stands as author-recorded until a review of it is filed there. No
+Lean declaration is planned for this claim; kernel status: none.
 
 ## Roadmap
 
 - [x] Proved with the corrected anti-coverage form (iii) and the
   witnessed uniformity failure at E0 = 12.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the review this card describes (exact arithmetic, ledger
-  identity to k = 1500, all sixteen certificate cells re-derived) left none.
+- [ ] Tier 1: a fresh refutation-charge review of the repaired card, filed
+  under `evidence/verify/` with its subject revision and paths, the reviewer's
+  report and a grade by a grader distinct from author and reviewer — the
+  retained record reviewed the pre-repair statement and asserts no tier, and
+  the earlier review this card describes (exact arithmetic, ledger identity to
+  k = 1500, all sixteen certificate cells re-derived) left none.
+- [ ] Before tier 1, independently of the repair: L498 at tier at least 1
+  without a stale mark, or part (iii) restated as explicitly conditional on
+  L498(b) (the review's Finding 2); L497, the other rate input and the block
+  superset of (ii), reads tier 0 in the live ledger as well.
 - [x] Evidence green in quick and full modes: truncation recounts in
   all four rigs, window certificates with threshold extremality, the
   J1 = 18409 integer crossing, both witnesses, mutation probes.

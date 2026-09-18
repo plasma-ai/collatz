@@ -90,12 +90,14 @@ Lower: if mincol_E den^L > num^L then mincol_E > (num/den)^L, so
 S_E(k) >= mincol_E^t >= (num/den)^(tL) >= (num/den)^(k-L); for
 k <= L the bound (num/den)^(k-L) <= 1 is carried by S_E(k) >= 1
 (the balanced ray of (iv) is confined at every E, so S_E(k) >= 1
-for all k). Upper: if maxcol_E den^L < num^L then S_E(k) <=
-maxcol_E^t * S_E(1 + r) <= (num/den)^(tL) 2^r <=
-(num/den)^k (2 den/num)^L, using S_E(1 + r) <= 2^r (doubling) and
-r < L. Each certified instance is the single integer inequality
-mincol_E den^L > num^L (resp. maxcol_E den^L < num^L) on the
-recorded column sums, re-verified independently in the evidence
+for all k). Upper, for 1 < num/den <= 2: if maxcol_E den^L < num^L
+then S_E(k) <= maxcol_E^t * S_E(1 + r) <= (num/den)^(tL) 2^r <=
+(num/den)^k (2 den/num)^L, using S_E(1 + r) <= 2^r (doubling), r < L
+and 2 den/num >= 1 in the last step (without it the step can fail:
+for num/den = 3 at k = 1 the bound would read S_E(1) <= 3 (2/3)^L < 1
+while S_E(1) = 1). Each certified instance is the single integer
+inequality mincol_E den^L > num^L (resp. maxcol_E den^L < num^L) on
+the recorded column sums, re-verified independently in the evidence
 together with extremality (the next tighter rational in the
 producer's threshold list genuinely fails).
 
@@ -192,8 +194,8 @@ b enters no defining object: the driving word comes from integer
 comparisons of m-powers with 2-powers, the matrices are fixed, and
 the ceiling constrains excess only. Every statement above holds
 verbatim for b = -1; the evidence re-verifies semantically from raw
-orbits (all residues mod 2^k) at k <= 16 for (3,+1), (3,-1), (5,+1)
-and k <= 12 for (5,-1). All parts are coefficient-layer structure
+orbits (all residues mod 2^k) at k <= 14 for (3,+1), (3,-1) and
+k <= 12 for (5,+1), (5,-1). All parts are coefficient-layer structure
 facts: they hold for the 3n-1 map with its positive cycle, hence
 are bounded away from deciding convergence by themselves; the
 sign-consuming layer is outside this construction.

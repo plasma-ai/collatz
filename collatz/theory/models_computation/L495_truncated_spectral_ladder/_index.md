@@ -179,7 +179,15 @@ in full by the evidence in both modes. Machine evidence green in
 quick and full modes. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page; the
 premise L115 reads tier 0 in the live ledger, and L494 is consumed
-at the standing on its own card. This card describes an independent
+at the standing on its own card. L115's statement changed at this
+landing -- clause (ii)'s upper implication, refuted-as-stated over
+num/den > 2 by the review recorded under
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_a9fa24a6a/_index|L115's
+evidence/verify/refutation_review_a9fa24a6a/]], is narrowed to
+1 < num/den <= 2 -- and the certified bracket rows this card carries
+all have upper rates at most 2, inside the surviving range, so this
+card's reading of L115 never relied on the refuted quantifier range
+and carries no stale mark. This card describes an independent
 fresh-context adversarial review that re-derived the full grid — all
 44 rungs — on its own frozen engine (Berkowitz characteristic
 polynomials, own Sturm isolation, primitivity exponent at every rung
