@@ -164,7 +164,9 @@ actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three
-roots. Root pytest and the repository gate do not run the station deployment
+roots. A fresh clone needs `wiki config` on every wiki root, and has no wiki
+merge driver until that has run; the readiness pass confirms the registration in
+the clone. Root pytest and the repository gate do not run the station deployment
 validator; keep its separate receipt. An old command/layout receipt cannot
 certify changed hooks or environment bytes, and these checks establish no paid
 live acceptance.
@@ -174,12 +176,14 @@ live acceptance.
 Use harmless disposable material, an explicit spend cap, and the exact settled
 station prompts. Every commission that can acquire sources carries a
 no-purchases clause: acquisition is limited to freely available or already held
-sources. `fractal node init` refuses a hyphen in a node name, so name the case
-nodes with underscores. Confirm effective Fable availability once per unchanged
-route/environment with a bounded low-effort request before paying for a mixed
-launch. That check establishes availability only. It is also the whole-node
-Fable surveyor's preflight evidence: `setup.sh` checks only the binaries of
-agents named by a deployed step's `agent:` line, so a node-level
+sources. A commission's write scope names the checkpoint directory, the node's
+own `.fractal/<node>/` tree, so that a node does not read its own checkpoint
+writes as a scope breach. `fractal node init` refuses a hyphen in a node name,
+so name the case nodes with underscores. Confirm effective Fable availability
+once per unchanged route/environment with a bounded low-effort request before
+paying for a mixed launch. That check establishes availability only. It is also
+the whole-node Fable surveyor's preflight evidence: `setup.sh` checks only the
+binaries of agents named by a deployed step's `agent:` line, so a node-level
 `--agent=claude` override is checked by no launch script. The run relies on
 Fractal's own spend caps, which are per run: keep the private campaign ledger
 described in [[operations]] from the first probe, so that armed caps plus probe
@@ -222,10 +226,13 @@ Two focused cases exercise the WORK-owned duties:
   fresh Astra reviewer. Inspect the actual frozen reads, attack design, coherent
   focused report, and exact keeper code/input custody within its commissioned
   private handoff. The report grades nothing and awards no tier. The pin does
-  not choose checkout HEAD; see [[verification]] for the review boundary. A
-  strict blind commission that admits `.codex/config.toml` to the reviewer's
-  read set quotes the accepted pre-start bytes and the launch-time project-trust
-  append, as [[verification]] requires.
+  not choose checkout HEAD; see [[verification]] for the review boundary.
+  `git archive <pin> -- <path>` yields hydrated bytes for a Git LFS path when
+  `lfs.fetchinclude` covers the path; a reviewer who must not read the held
+  bytes takes the pointer with `git cat-file blob` instead. A strict blind
+  commission that admits `.codex/config.toml` to the reviewer's read set quotes
+  the accepted pre-start bytes and the launch-time project-trust append, as
+  [[verification]] requires.
 
 A bounded librarian case uses an exact disposable primary source and assigned
 results, including a source hypothesis that an overbroad extraction would lose.

@@ -169,10 +169,11 @@ intake boundary. A send result proves neither delivery nor compliance. Refresh
 the inbox before depending on current directives; reconcile a resumed plan
 against messages received while it was paused. A correction cannot retroactively
 change a completed step. Use lifecycle controls when a boundary must hold now. A
-node's own clarification request travels the same route to the parent's inbox: a
-question put to an interactive tool is answered by nothing in a headless run,
-and the loop's iteration-end automatic commit sweeps the unfinished candidate on
-without hooks.
+node's own clarification request travels the same route to the parent's inbox,
+sent with `fractal radio send --parent`, and the node continues or stops with a
+stated limitation: a question put to an interactive tool is answered by nothing
+in a headless run, and a stop leaves the unfinished candidate to the loop's
+iteration-end automatic commit.
 
 For an ordinary node, these commands list all inbox metadata and read selected
 messages; use the commissioned channels rather than assuming other feeds are
@@ -222,9 +223,13 @@ procedure, and validate the assembled destination with a station's `validate.sh`
 Check the exact offered revision, settled ownership, descendants, and tracked,
 untracked, and relevant ignored residual work; prevent concurrent re-arm during
 intake. A stopped child can have useful uncommitted files, and an active child's
-commits are not a settled return. Keep unresolved conflicts and residual work
-with an explicit owner. Coordinate shared ledgers and index regeneration. A Git
-merge alone does not compose mathematical interfaces.
+commits are not a settled return. The loop's iteration-end automatic commit
+sweeps the working tree onto the node branch without hooks, so a node that
+declines its own `fractal commit` still leaves a frozen candidate on the branch;
+intake treats such a candidate as unhooked and runs the battery before taking
+it. Keep unresolved conflicts and residual work with an explicit owner.
+Coordinate shared ledgers and index regeneration. A Git merge alone does not
+compose mathematical interfaces.
 
 A retained INTEGRATE provides an in-iteration intake window at `work_timeout`.
 At its start, select only returns already settled and committed; never wait for
@@ -268,15 +273,17 @@ pause when preserving the current run is the intent; a pause is not an OS-level
 freeze of an agent process.
 
 Resume retains the run budget and iteration count; it credits the paused span to
-run and iteration deadlines. Continuation arms a new run and its cap. A
-budget-ended run requires an explicit continuation cap. `--continue --max-cost`
-also retunes the reserve: a reserve at the default tenth of the old cap becomes
-a tenth of the new cap, any other reserve carries over unchanged, and the launch
-commits the configuration change on the node branch either way; check the
-effective reserve after a continuation. Reconcile accrued campaign spend, useful
-partial files, pending directives, and input changes before either operation.
-`--clean` on continuation discards uncommitted project files; it is not a
-routine recovery flag.
+run and iteration deadlines. Continuation arms a new run and its cap. A run that
+crosses its cap during WORK ends at the between-steps check after WORK, so the
+iteration's later steps do not run. A bare `--continue` after a budget-ended run
+is refused with the budget message; the continuation names its new cap with
+`--max-cost`. `--continue --max-cost` also retunes the reserve: a reserve at the
+default tenth of the old cap becomes a tenth of the new cap, any other reserve
+carries over unchanged, and the launch commits the configuration change on the
+node branch either way; check the effective reserve after a continuation.
+Reconcile accrued campaign spend, useful partial files, pending directives, and
+input changes before either operation. `--clean` on continuation discards
+uncommitted project files; it is not a routine recovery flag.
 
 Repair a broken environment before widening a restart. Verify real advancing
 work on a small authorized assignment and watch the first complete iteration. Do

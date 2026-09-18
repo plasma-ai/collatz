@@ -28,10 +28,12 @@ shares a result, closes a gap, or completes an iteration.
 Each station requires one string named `commission`. Supply it as a top-level
 key in a private TOML values file, without a `[values]` header. It states the
 actual target, context and input paths, write scope, resources, delegation and
-commit authority, and useful completion condition. A review commission also
-specifies its exact frozen subject, allowed reads, private output path, review
-scope, and independence exclusions. See the
-[verification contract](../../wiki/verification.md).
+commit authority, and useful completion condition. A node that needs a scope
+clarification writes it to the parent's inbox with `fractal radio send --parent`
+and continues or stops with a stated limitation; no user-input tool is answered
+in a headless run. A review commission also specifies its exact frozen subject,
+allowed reads, private output path, review scope, and independence exclusions.
+See the [verification contract](../../wiki/verification.md).
 
 Use a multiline literal string for prose:
 
