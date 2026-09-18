@@ -45,10 +45,10 @@ statement: |
   word); g_j is supported on 0 <= e <= j - nu_m(j). [map: shortcut
   cousin family T_{m,b}]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L21]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T07:10:00Z
 ---
 
 # theory/models_computation/L47_survival_sturmian_cocycle
@@ -129,30 +129,70 @@ the census table of
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21, the
 obstruction ledger whose survivor DP counts the same classes]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); the proof is elementary and
-self-contained (unique factorization, induction on prefixes, one case analysis).
-Machine evidence green in quick and full modes. Coverage honesty: the semantic
-class sweep exhausts levels k <= 18 in full mode (k <= 12 quick); higher levels
-rest on the proved recursion plus the exact agreement of two structurally
-different DPs through k = 40. Author-recorded at tier 0. An independent
-fresh-context refutation review is described here as having reproduced N3(k)
-and N5(k) exactly at k = 21..40 with a from-scratch DP, cross-checked three
-independent semantics (threshold DP, raw 2^k enumeration with the literal
-bigint predicate, and the claimed M0/M1 recursion) across six multipliers,
-scanned the clause (i) jump dichotomy to j <= 3000, exercised the all-odd-b
-class bridge on a grid of five multipliers times eight signed b values
-including negative and shifted representatives, and mutation-tested its own
-checkers -- and found nothing; no report, grade or verification record of
-that review is retained in this repository, so it warrants no tier, and the
-claim stands as author-recorded until a record is filed under
-`evidence/verify/`. A preserved checker under L497's `evidence/verify/`
-re-derives clauses (i), (ii) and (iv) as inputs to that claim's second-route
-leg; it names L497 as its subject, covers no part of clause (iii), and is
-not a record for this claim. The
+**Standing.** Proved at tier 1 (see [_proof.md](_proof.md)); the proof is
+elementary and self-contained (unique factorization, induction on prefixes,
+one case analysis). Machine evidence green in quick and full modes. Coverage
+honesty: the semantic class sweep exhausts levels k <= 18 in full mode
+(k <= 12 quick); higher levels rest on the proved recursion plus the exact
+agreement of two structurally different DPs through k = 40. The whole
+statement survived an independent fresh-context refutation-charge review at
+revision `c031baa02` (reviewer: fresh-context session, Claude Fable 5.1;
+verdict **refutation-failed**), graded **PASS** by a separately spawned
+fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
+the record is retained under
+[[theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency rows read. The review
+re-derived the exact-remainder lift, the level-by-level injectivity and the
+jump characterization by hand, recomputed nu_m and the driving word for
+every odd m <= 101 to j <= 200, recomputed the cocycle by a deficit-state DP
+and a no-nu DP to k = 40 and by raw enumeration of all 2^j words to j = 18
+for m in {3, 5, 7}, swept every class mod 2^18 in the four rigs from its own
+map on Z with negative and shifted representatives (and twelve rigs at
+k = 13 with five lifts each), reran the author evidence in both modes and
+planted twelve controls on it; the grader re-derived the M_0/M_1 case
+analysis and the encoding bridge, reran every leg and added
+from-definitions checks of its own, among them the lift identity on random
+n of either sign and clause (iii) in four further rigs. Six findings, none
+a counterexample or an unproved load-bearing step: the Sturmian designation
+in (i) consumes the irrationality of log_m 2, which holds, although the
+proof's closing Remark says irrationality is unused; leg D of the evidence
+certifies the census, not the bijection of (iii); `evidence/_index.md`
+lists the legs in an order the program does not run them in; the
+`depends_on` declaration over-declares (below); Step 4's induction
+hypothesis is implicit; the statement does not say which word a class
+carries. The grade's PASS is the tier-1 acceptance: this card cites the
+grade (`grade.md`) and the report (`report.md`) and asserts no tier of its
+own. It applies to the statement field, [_proof.md](_proof.md) and
+`evidence/main.py` as they stand at `c031baa02`, which are the current
+text: `git diff c031baa02` on this folder shows only this card's tier line,
+`updated:` stamp and body, the `verify/` row and `updated:` stamp in
+`evidence/_index.md` and the added `evidence/verify/` record; the wording
+repairs the review recommends are open Roadmap items, each an edit to a
+reviewed byte disclosed here when made. This claim is promoted first in the
+order L47, L48, L498, L497, L115: the acceptances of the four claims that
+consume it are conditioned on this claim standing at tier 1, are filed after
+it in the same landing, and each of their cards records its place. Dependency
+reading: `depends_on: [L21]` is kept as a lineage declaration; the proof
+cites L21 once, in Step 4, as the source of the term never-dipped, which the
+statement defines inline, and the grader ruled L21 terminology and
+definitional material, not a load-bearing premise, so the acceptance holds
+whatever L21's tier; L21 reads proved, tier 0, no stale mark, in the live
+ledger at this filing, as it did at `c031baa02`. A preserved checker under
+L497's `evidence/verify/` re-derives clauses (i), (ii) and (iv) as inputs to
+that claim's second-route leg; it names L497 as its subject, covers no part
+of clause (iii), and is not a record for this claim. The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/semantic_depth/_index|semantic_depth]]
-door holds the deeper verification designs that remain unexecuted. Aperiodicity
-of the driving word (irrationality of log_m 2) is used nowhere in the claim;
-growth-rate and spectral consequences that need it live behind the
+door holds the deeper verification designs; the filed review ran its
+third-implementation design (a no-nu DP to k = 40), its off-by-one hunt (nu_m
+by binary search and the jump set against first differences of
+floor(j log_m 2), for every odd m <= 101 to j <= 200) and its (5, -1)-corner
+sweep from an own map on Z at k <= 18; the two designs it did not reach
+(raw-map sweeps above k = 18; per-level g_j(0) pinned directly from sweeps)
+remain open. Aperiodicity of the driving word (irrationality of log_m 2) is
+used nowhere in the counting content of (ii)-(iv); the Sturmian designation
+in (i) does consume it, as the review's first finding records, and growth-rate
+and spectral consequences that need it live behind the
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]]
 door and in the claims cited above; the
 matrix-cocycles shelf holds [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as held inputs for that door, not grounding consumed by this proof. No Lean declaration exists
@@ -163,30 +203,46 @@ for this claim in this tree.
 - [x] Proved on [_proof.md](_proof.md): the driving-word dichotomy,
   the M_0/M_1 recursion, the encoding bridge over Z (all odd b), and
   the exact per-level corollaries.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; the review this card describes left none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, attacks and verdict refutation-failed, the reviewer's
+  legs and planted-control harness with recorded outputs, and the grade
+  PASS by a grader distinct from author and reviewer; first in the order
+  L47, L48, L498, L497, L115.
+- [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
+  be disclosed on the standing line when made: Step 1 should state that
+  m^a = 2^j only at (0, 0) makes log_m 2 irrational, so the word is
+  Sturmian, and the closing Remark should be narrowed to (ii)-(iv)
+  (Finding 1); leg D of `evidence/main.py` could assert distinctness of the
+  2^KSEM words, and "against the actual maps" in `evidence/_index.md` and
+  the docstring overstates what it discriminates (Finding 2);
+  `evidence/_index.md` lists the legs in an order the program does not run
+  them in, and the docstring names Python 3.13 (Finding 3); Step 4's
+  "per L21" should read "as defined in the statement" (Finding 4) and its
+  induction hypothesis should be stated (Finding 5); the statement could
+  name the word a class carries (Finding 6). None affects the verdict.
 - [x] Machine evidence green in both modes; coverage honesty stated
   (semantic sweep exhausts k <= 18 full; higher levels rest on the
   proved recursion plus cross-DP agreement through k = 40).
-- [ ] The deeper semantic-coverage verification designs, unexecuted:
+- [ ] The semantic-coverage verification designs the filed review did not
+  reach (raw-map sweeps above k = 18; per-level g_j(0) pinned directly from
+  sweeps):
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/semantic_depth/_index|semantic_depth]].
 - [x] A separate author argument derives
   $N_3(k)=\Theta(k^{-3/2}2^{kH(\log_3 2)})$, its phase profile, and
   non-C-finiteness:
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/_index|sharp_survival]].
-  These conclusions carry author standing, as this claim now does.
+  These conclusions carry author standing; this claim's tier 1 does not
+  extend to them.
 - [ ] Any finite-dimensional or periodic approximation method still owes
   its boundary-seed and operator comparison:
   [[research/models_computation/survival_sturmian_cocycle_l47/doors/exact_rate/_index|exact_rate]].
 - [ ] No Lean declaration exists for this claim in this tree.
 
 **Next:**
-1. Execute the semantic_depth designs -- third from-definitions
-   implementation, raw-map sweeps at higher k, the (5, -1) corner,
-   per-level g_j(0) pinning -- the ready-made program for any further
-   verification pass.
+1. Execute the semantic_depth designs the filed review did not reach --
+   raw-map sweeps above k = 18 and per-level g_j(0) pinned directly from
+   sweeps -- the ready-made program for any further verification pass.
 2. Complete source and claim integration of the sharp-survival argument,
    retaining its author standing. Further operator methods must supply
    the explicit comparison described in exact_rate.

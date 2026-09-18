@@ -1,0 +1,12 @@
+--- a/util/fragments.py
++++ b/util/fragments.py
+@@ -107,6 +107,9 @@
+             esc, shed = 0, g[0]
+             g = [g[e] + (g[e + 1] if e + 1 <= E else 0)
+                  for e in range(E + 1)]
++            if E >= 5:
++                shed += g[E]
++                g[E] = 0
+         n_after = sum(g)
+         assert n_after == 2 * n_before - shed - esc
+         assert n_after >= n_before

@@ -1,0 +1,39 @@
+  [ok] m = 3: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1)
+  [ok] m = 3: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+  [FAIL] m = 5: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1)
+  [FAIL] m = 5: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+  [ok] monotonicity driver 19 * 500^2 > 20 * 483^2
+  [ok] L498 constant: 65^65 / (24^24 41^41) < (1932/1000)^65, so N_3(k)/2^k <= (483/500)^k
+  [ok] exact crossing: P(18409) holds and P(18408) fails
+  [ok] certified set {2, 4, 5, 6}: recorded upper certificates below 19/10 there and only there (share base 10 num / (19 den) < 1)
+  [ok] crossing E0 = 12: first recorded lower certificate reaching the full-family rate 19/10
+  [ok] m = 3: balanced ray rides at excess 0 through k = 40 and S_0(k) = 1 at every level
+  [ok] (3, +1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] (3, -1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] m = 5: balanced ray rides at excess 0 through k = 40 and S_0(k) = 1 at every level
+  [ok] (5, +1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] (5, -1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] all-ones divergence certificates 3^12 > 2^19 and 5^7 > 2^16
+  [ok] all-ones escape level per E (least j with j - nu_m(j) > E) exists and is monotone in E, both multipliers
+  [ok] mutation probe — corrupted S-table entry is caught by the brute-force cross-check
+  [ok] mutation probe — a truncation that sheds at non-jump levels diverges from the brute-force truth
+  [ok] mutation probe — flipped balanced-ray letter breaks the excess-0 ride
+  [ok] (3, +1): semantic class recounts match the DP at k <= 14, E in (0, 1, 2, 3, 4, 6, 8, 12)
+  [ok] m = 3: semantic class recounts from raw T-orbits match the DP at k <= 14 in both rigs, and b = +1 / b = -1 agree (b-blindness)
+  [FAIL] (5, +1): semantic class recounts match the DP at k <= 12, E in (0, 1, 2, 3, 4, 6, 8, 12)
+  [FAIL] m = 5: semantic class recounts from raw T-orbits match the DP at k <= 12 in both rigs, and b = +1 / b = -1 agree (b-blindness)
+  [ok] m = 3: window partition has exactly 513 distinct interval blocks
+  [ok] m = 3, L = 512: recorded lower/upper window certificates re-derived at every height E in (2, 4, 5, 6, 7, 8, 12, 16, 24, 32, 48)
+  [ok] m = 3, L = 512: threshold extremality — the recorded rationals are the extreme passing entries of the ladder
+  [ok] m = 5: window partition has exactly 257 distinct interval blocks
+  [ok] m = 5, L = 256: recorded lower/upper window certificates re-derived at every height E in (2, 4, 8, 16, 32)
+  [ok] m = 5, L = 256: threshold extremality — the recorded rationals are the extreme passing entries of the ladder
+  [ok] certified set and crossing recomputed from scratch: (2, 4, 5, 6) and E0 = 12
+  [ok] m = 3: fragment ladder E in (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 16, 20, 24, 32, 48) nested below N_m at every k <= 40
+  [FAIL] m = 3: binding threshold at k = 40 — S_E = N_m at E = 14, strictly below at E = 13
+  [ok] m = 3: death ledger at k = 40 — 1/2 + jump sheds + survivor mass = 1 exactly
+  [ok] m = 5: fragment ladder E in (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 16, 20, 24, 32, 48) nested below N_m at every k <= 40
+  [FAIL] m = 5: binding threshold at k = 40 — S_E = N_m at E = 22, strictly below at E = 21
+  [ok] m = 5: death ledger at k = 40 — 1/2 + jump sheds + survivor mass = 1 exactly
+FAILURES (6 of 37 checks): m = 5: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1), m = 5: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12, (5, +1): semantic class recounts match the DP at k <= 12, E in (0, 1, 2, 3, 4, 6, 8, 12), m = 5: semantic class recounts from raw T-orbits match the DP at k <= 12 in both rigs, and b = +1 / b = -1 agree (b-blindness), m = 3: binding threshold at k = 40 — S_E = N_m at E = 14, strictly below at E = 13, m = 5: binding threshold at k = 40 — S_E = N_m at E = 22, strictly below at E = 21
+EXIT=1

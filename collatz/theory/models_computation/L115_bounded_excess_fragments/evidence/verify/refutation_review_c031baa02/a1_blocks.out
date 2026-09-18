@@ -1,0 +1,6 @@
+m=3 L=512: mine distinct L+1: True; set-equal to evidence blocks: True; order-equal: False  (0.1s)
+   actual windows j<= 300000: not-in-family = 0; blocks hit = 513 of 513
+   ones-counts among blocks: [323, 324]
+m=5 L=256: mine distinct L+1: True; set-equal to evidence blocks: True; order-equal: False  (0.0s)
+   actual windows j<= 300000: not-in-family = 0; blocks hit = 257 of 257
+   ones-counts among blocks: [110, 111]

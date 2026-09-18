@@ -39,10 +39,10 @@ statement: |
   asserts no lower bound on N3(k) and no existence of
   lim N3(k)^(1/k). [map: T-form shortcut; b-blind]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L47, L48]
 created: 2026-07-23T16:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T07:05:00Z
 ---
 
 # theory/models_computation/L498_m3_survival_upper_bound
@@ -119,33 +119,105 @@ by the finite sweep; see [_proof.md](_proof.md).
 **Standing.** Proved (see [_proof.md](_proof.md)); the proof is
 five steps of explicit rational arithmetic around the two integer
 inequalities. Machine evidence green in quick and full modes.
-Author-recorded at tier 0. An independent fresh-context refutation
-review is described here as having re-derived the whole chain from the
-statement text before reading the proof (endpoint relaxation, an exact
-Chernoff-tilt instance at
-x = 41/24, and the 65th-power reduction to the hinge 3^41 < 2^65 --
-an analytic derivation covering all k >= 1, confirming the for-every-k
-quantifier is uniform rather than finite verification in disguise),
-checked the endpoint relaxation and the bound itself by exact bigint
-through k = 600 against its own DP counts (12.5x the page's own
-range), re-verified all three 65th-power certificates by independent
-cross-multiplication, and found the scope clause honest -- nothing
-refuted; no report, grade or verification record of that review is
-retained in this repository, so it warrants no tier, and the claim
-stands as author-recorded until a record is filed under
-`evidence/verify/`. No Lean declaration exists for this claim in this
-tree.
+Proved at tier 1. The whole statement at revision `c031baa02` survived an
+independent fresh-context refutation-charge review (reviewer: fresh-context
+session, Claude Fable 5.1; verdict **refutation-failed** -- every
+load-bearing step of the five-step proof re-derived from the statement text
+and surviving, the three 65th-power certificates and the tilt identity
+confirmed by two structurally different primitives, the all-k quantifier
+carried analytically by Steps 1-3, a structurally different survivor count
+agreeing with the author's and satisfying the chain exactly to k = 600, the
+floor equality at k = 19 and k = 84 and the upper endpoint's margin holding
+exactly; twelve attacks, six findings, none touching a statement clause or
+a proof step), graded **PASS** by a separately spawned fresh-context grader
+(Claude Fable 5.1), who re-derived the Beatty floor, the assembly's
+strictness and the certificates by its own routes and asserted tier 1
+effective once
+[[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]]
+stands at tier at least 1 with no stale mark, L47 promoted first and the
+order recorded on both cards. The record -- report, grade, the reviewer's
+runnable leg with its transcript, and the six planted controls as diffs
+with their transcript -- is retained under
+[[theory/models_computation/L498_m3_survival_upper_bound/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, the dependency rows read, and the
+reconstruction of the controls. Through a defect in the commissioning
+extraction, since repaired (the extraction now ends at the Conventions
+paragraph), the reviewer's frozen extraction also carried this card's
+Scope, Area frame, How to verify, Standing, Roadmap and Research text as it
+stood at `c031baa02`, including the then-Standing paragraph's account of an
+earlier, unretained review; the grader ruled that exposure not a breach on
+a content test recorded in the grade, and the acceptance stands. The
+condition is met at this landing: L47 stands at tier 1 on its own filed
+record of the same subject revision
+(`collatz/theory/models_computation/L47_survival_sturmian_cocycle/evidence/verify/refutation_review_c031baa02/`,
+grade PASS, tier 1 accepted), promoted first;
+[[theory/models_computation/L48_b_blindness_theorem/_index|L48]], declared
+in `depends_on` and cited in the statement's parenthetical, stands at tier 1
+on its record
+(`collatz/theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review_c031baa02/`,
+grade PASS, tier 1 under the ordering rule behind L47), and the grader
+ruled its citation here not load-bearing -- a scope remark, every object in
+the statement being defined without reference to b and the b-independence
+of the class count being a clause of L47 (iii) -- so its tier does not gate
+this claim; neither carries a stale mark. The order at this landing is L47,
+L48, L498, then
+[[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]
+(whose clause (iv) consumes this bound), recorded here and on the record's
+filing page; this card cites the grade and asserts no tier of its own. The
+tier lapses if L47 is refuted, returns to open or is marked stale; should
+L47 later fall to tier 0 only for want of a retained record, the acceptance
+stays in force and this card discloses the premise's live standing.
+
+The reviewed text is the current text except for one paragraph: the
+`statement:` field and `evidence/main.py` are byte-identical to
+`c031baa02`, `evidence/_index.md` differs only by the generated link row
+for `verify/` and its `updated:` stamp, and [_proof.md](_proof.md) differs
+only by the gloss appended at this filing after "Where the slack lives",
+which the grade's fourth condition asks for: the review showed (Finding 1)
+that the commentary sentence "any strict improvement of the rate bound must
+re-consume prefix structure" is false as literally written -- the same five
+steps with the finer convergent 306/485 of log_3 2 give
+N3(k)^485 <= R'^k for every k >= 1 with R'^(1/485) < r3 -- while the
+Roadmap's entropy-floor sentence is the correct version; Steps 1-5 and the
+statement are unchanged. This filing changed this card's `tier:` line, its
+`updated:` stamp and its body, and added the record under
+`evidence/verify/`. The grade's flagged items, not required for the tier,
+are unmade: two evidence checks have no failing input (Finding 2: the
+density-ratio check compares 966/1000 with itself, and F3 repeats the
+lower-endpoint predicate), and leg E's rebuilt survivor count is anchored
+only by its 14-term prefix, so a planted factor-2 miscount past k = 14
+passes all 13 checks (Finding 3); each repair would move `evidence/main.py`
+off the reviewed subject, and the record keeps `c031baa02` as the reviewed
+revision if they are made later. No Lean declaration exists for this claim
+in this tree.
+
+History, kept for the record and not the warrant. This row read tier 1
+through `bfff36c3b` on an earlier fresh-context review (an analytic
+re-derivation of the chain from the statement text and an exact check of
+the bound through k = 600) that left no report, grade or record in this
+repository; it was lowered to tier 0 at `5155ab64f` for that reason and
+read tier 0 through `f75ee811c`. That review confers nothing; the review
+of record is the one filed above.
 
 ## Roadmap
 
 - [x] Proved: N3(k)^65 <= R^k for every k >= 1, with r3 = R^(1/65)
   isolated in (19319/10000, 1932/1000); the never-dip class density
   decays geometrically at an exact rational ratio bound.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; the review this card describes left none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` -- the
+  subject revision and paths, the fresh-context reviewer's report with its
+  restatement, twelve attacks and verdict refutation-failed, the runnable
+  leg with its transcript and the six planted controls as diffs, and the
+  grade by a grader distinct from author and reviewer, PASS with tier 1
+  asserted on L47's standing, met at this landing in the order L47, L48,
+  L498, L497.
 - [x] Evidence green in quick and full modes.
+- [ ] The grade's flagged evidence items, none needed for the tier: give the
+  density-ratio check and F3 a failing input (Finding 2) and anchor leg E's
+  rebuilt count beyond its 14-term prefix (Finding 3); each moves
+  `evidence/main.py` off the reviewed revision, and Standing must then say
+  so.
 - [ ] A strictly better certified upper rate --
   [[research/models_computation/m3_survival_upper_bound_l498/doors/tighten_the_relaxation/_index|tighten_the_relaxation]]
   (dormant; the endpoint mechanism saturates at the entropy floor 2^{H(log_3

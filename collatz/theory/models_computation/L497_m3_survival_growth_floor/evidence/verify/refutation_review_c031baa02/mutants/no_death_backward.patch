@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/no_death_backward.py
+@@ -162,7 +162,7 @@
+             u = [u[e] + (u[e + 1] if e + 1 <= L else 0)
+                  for e in range(L + 1)]
+         else:
+-            u = [u[e] + (u[e - 1] if e >= 1 else 0)
++            u = [u[e] + (u[e - 1] if e >= 1 else u[0])
+                  for e in range(L + 1)]
+     return u[:sum(block) + 1]
+ 

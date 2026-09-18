@@ -1,0 +1,11 @@
+--- a/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py
++++ b/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py
+@@ -68,7 +68,7 @@
+             if n % 2 == 1:
+                 mpow *= m
+             n = t_step_z(n, m, b)
+-            if mpow <= (1 << j):
++            if mpow > (1 << j):
+                 alive = False
+                 break
+         if alive:

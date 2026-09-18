@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/backward_unreversed.py
+@@ -157,7 +157,7 @@
+     exact for e <= |w|: such paths go up at most L - |w| times."""
+     L = len(block)
+     u = [1] * (L + 1)
+-    for ch in reversed(block):
++    for ch in block:
+         if ch == 0:
+             u = [u[e] + (u[e + 1] if e + 1 <= L else 0)
+                  for e in range(L + 1)]

@@ -1,0 +1,7 @@
+m=3: reviewer DP == reviewer brute force at k<=16, E<=10 (sheds j>=2; word-reading Shed(1)=1): True
+m=5: reviewer DP == reviewer brute force at k<=16, E<=10 (sheds j>=2; word-reading Shed(1)=1): True
+m=3: reviewer tables == evidence tables at k<=400 on the ladder; ledger/monotone/gate-iff every row; death ledger at k=400 sums to 1: True
+m=5: reviewer tables == evidence tables at k<=400 on the ladder; ledger/monotone/gate-iff every row; death ledger at k=400 sums to 1: True
+level-1: 2*1 - 1 - 0 == S(1) == 1 under word reading: True ; under convention Shed(1)=0 it would give 2
+s_2(m=3) = 1  s_2(m=5) = 0
+ALL OK

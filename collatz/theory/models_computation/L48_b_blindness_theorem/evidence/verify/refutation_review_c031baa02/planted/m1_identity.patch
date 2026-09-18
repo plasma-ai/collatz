@@ -1,0 +1,11 @@
+--- a/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py
++++ b/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py
+@@ -112,7 +112,7 @@
+     p, q = sets[(m, 1)], sets[(m, -1)]
+     checker.check(f'B: m={m}: S_({m},-1)({KSET}) is the exact mod-2^'
+                   f'{KSET} negation of S_({m},+1)({KSET})',
+-                  q == {(two_k - s) % two_k for s in p})
++                  q == {s for s in p})
+     checker.check(f'B: m={m}: counts equal (|S| = {len(p)})',
+                   len(p) == len(q))
+ 

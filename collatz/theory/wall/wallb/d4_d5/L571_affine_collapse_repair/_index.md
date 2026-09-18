@@ -175,9 +175,11 @@ and its prefix-relation involution, author-recorded at tier 0: residues
 negated by `neg_l` with moduli and counts unchanged, the mechanism clause
 (iv)'s layer transport instantiates on the AP layers]].
 [[theory/models_computation/L48_b_blindness_theorem/_index|L48's clause (ii),
-author-recorded at tier 0, is the set-level precedent for the narrowed wording:
-the `(m, -b)` never-dip set is the exact mod-`2^k` negation of the `(m, b)`
-set — counts equal while the sets are disjoint at `m = 3`, `k >= 2`]]. And
+at tier 1 on the refutation review filed under its
+`evidence/verify/refutation_review_c031baa02/`, is the set-level precedent for
+the narrowed wording: the `(m, -b)` never-dip set is the exact
+mod-`2^k` negation of the `(m, b)` set — counts equal while the sets are
+disjoint at `m = 3`, `k >= 2`]]. And
 [[theory/models_computation/L70_negation_pairing_law/_index|L70's deviation law,
 author-recorded at tier 0, is the recorded boundary theory for how per-rig maps
 differ while counts agree: the sign of `b` localized to the one exceptional

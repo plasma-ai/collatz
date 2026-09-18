@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/floor_negative.py
+@@ -79,7 +79,7 @@
+     if d == 0:
+         return 0
+     if d < 0:
+-        return -floor_theta(m, -d, cache) - 1
++        return -floor_theta(m, -d, cache)
+     if d in cache:
+         return cache[d]
+     target = 1 << d

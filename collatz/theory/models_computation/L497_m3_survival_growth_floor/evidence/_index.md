@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:47:33Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T07:48:21Z
 ---
 
 # theory/models_computation/L497_m3_survival_growth_floor/evidence
@@ -21,14 +21,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/models_computation/L497_m3_survival_growth_floor/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|verify/]]: Second-route check for L497, preserved from the fresh-context
-adversarial verification round: an independent rebuild of the
-circle-partition machinery (own breakpoint comparator, wrap-aware
-arc membership, collapse-optimized colsum DP) that recomputes both
-certificate constants B(3,512) and B(5,256) from scratch -- 144-
-and 77-digit integers matching the page's machinery exactly -- and
-checks the final floors against the verifier's own DP counts.
-Exit 0 = all legs pass, ~5 s.
+[[theory/models_computation/L497_m3_survival_growth_floor/evidence/verify/_index|verify/]]: Independent verification records for L497: refutation_review_c031baa02/
+holds the graded fresh-context refutation-charge review of the whole
+claim at c031baa02 (verdict refutation-failed; grade PASS, tier 1 in
+force in the order L47, L48, L498, L497), the record L497's tier 1
+cites; beside it, the earlier second-route checker iv_l437.py with
+iv_survival.py and N_counts.json, a leg without a report or grade
+(run.py; exit 0 = all legs pass, ~5 s).
 
 ***
 

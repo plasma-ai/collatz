@@ -1,0 +1,43 @@
+  [ok] m = 3: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1)
+  [ok] m = 3: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+  [ok] m = 5: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1)
+  [ok] m = 5: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+  [ok] monotonicity driver 19 * 500^2 > 20 * 483^2
+  [ok] L498 constant: 65^65 / (24^24 41^41) < (1932/1000)^65, so N_3(k)/2^k <= (483/500)^k
+  [ok] exact crossing: P(18409) holds and P(18408) fails
+  [ok] certified set {2, 4, 5, 6}: recorded upper certificates below 19/10 there and only there (share base 10 num / (19 den) < 1)
+  [ok] crossing E0 = 12: first recorded lower certificate reaching the full-family rate 19/10
+  [ok] m = 3: balanced ray rides at excess 0 through k = 40 and S_0(k) = 1 at every level
+  [ok] (3, +1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] (3, -1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] m = 5: balanced ray rides at excess 0 through k = 40 and S_0(k) = 1 at every level
+  [ok] (5, +1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] (5, -1): unique realizing class mod 2^40 by bit lifting, 2-adic tower consistent
+  [ok] all-ones divergence certificates 3^12 > 2^19 and 5^7 > 2^16
+  [ok] all-ones escape level per E (least j with j - nu_m(j) > E) exists and is monotone in E, both multipliers
+  [ok] mutation probe — corrupted S-table entry is caught by the brute-force cross-check
+  [ok] mutation probe — a truncation that sheds at non-jump levels diverges from the brute-force truth
+  [ok] mutation probe — flipped balanced-ray letter breaks the excess-0 ride
+  [ok] (3, +1): semantic class recounts match the DP at k <= 14, E in (0, 1, 2, 3, 4, 6, 8, 12)
+  [ok] m = 3: semantic class recounts from raw T-orbits match the DP at k <= 14 in both rigs, and b = +1 / b = -1 agree (b-blindness)
+  [ok] (5, +1): semantic class recounts match the DP at k <= 12, E in (0, 1, 2, 3, 4, 6, 8, 12)
+  [ok] m = 5: semantic class recounts from raw T-orbits match the DP at k <= 12 in both rigs, and b = +1 / b = -1 agree (b-blindness)
+  [ok] m = 3: window partition has exactly 513 distinct interval blocks
+  [FAIL] m = 3, L = 512: recorded lower/upper window certificates re-derived at every height E in (2, 4, 5, 6, 7, 8, 12, 16, 24, 32, 48)
+  [FAIL] m = 3, L = 512: threshold extremality — the recorded rationals are the extreme passing entries of the ladder
+  [ok] m = 5: window partition has exactly 257 distinct interval blocks
+  [FAIL] m = 5, L = 256: recorded lower/upper window certificates re-derived at every height E in (2, 4, 8, 16, 32)
+  [FAIL] m = 5, L = 256: threshold extremality — the recorded rationals are the extreme passing entries of the ladder
+Traceback (most recent call last):
+  File "planted/p7_ladder/main.py", line 369, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "planted/p7_ladder/main.py", line 363, in main
+    check_windows(checker)
+    ~~~~~~~~~~~~~^^^^^^^^^
+  File "planted/p7_ladder/main.py", line 306, in check_windows
+    crossing = min(E for (m, E), (lo, _) in recomputed.items()
+                   if m == 3 and lo is not None
+                   and 10 * lo[0] >= 19 * lo[1])
+ValueError: min() iterable argument is empty
+EXIT=1

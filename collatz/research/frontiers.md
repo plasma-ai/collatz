@@ -97,8 +97,10 @@ supplies explicit constants and the all-length floor
 $N_3(k)\ge(193/100)^{k-23}$, with exact finite certificates for its
 upper bounds and a proved recurrence bootstrap.
 These conclusions retain author standing; the inherited L47/L492/L497
-certificates confer no independent verification on them, and those rows are
-themselves author-recorded at tier 0 (L497: at a9fa24a6a it read tier 1).
+certificates confer no independent verification on them. L47 and L497 read
+tier 1 by the acceptance records under their cards'
+`evidence/verify/refutation_review_c031baa02/` (L497 also read tier 1 at
+a9fa24a6a); L492 is author-recorded at tier 0.
 
 The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/sharp_survival/arithmetic|affine interface]]

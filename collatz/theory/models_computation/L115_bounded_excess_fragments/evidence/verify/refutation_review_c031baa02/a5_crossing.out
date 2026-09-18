@@ -1,0 +1,10 @@
+integer form agrees with the rational form at sampled J: True
+float estimate of the zero of log-ratio: J* ~ 18408.60
+first J with P(J) by upward scan from 18378: 18409
+P(J1-1) false, P(J1) true, P(J1+1) true: (True, True, True)
+19*500^2 = 4750000  20*483^2 = 4665780  ratio>1: True
+R < (1932/1000)^65: True ; R > (19319/10000)^65: True
+vhat = 483/500 == 966/1000 == (1932/1000)/2: True
+c u^J == (19/10)^(J-512) / 2^J at J=777: True
+share algebra: equality at j-1 = J, strict below for j-1 > J, base < 1, all four certified cells: True
+E0 logic: lower (19/10)^(k-512) exceeds upper (2den/num)^512 (243/128)^k first at k = 431883 (float estimate 431882); so both all-k bounds cannot hold

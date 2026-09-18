@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/sweep_word_inverted.py
+@@ -179,7 +179,7 @@
+             a += 1
+             pow_m *= m
+             stepped = 1
+-        letters.append(stepped)
++        letters.append(1 - stepped)
+     return letters
+ 
+ 

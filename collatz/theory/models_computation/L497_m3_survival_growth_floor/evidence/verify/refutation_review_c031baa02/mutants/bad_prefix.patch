@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/bad_prefix.py
+@@ -57,7 +57,7 @@
+ 
+ # Known prefix of the never-dip survivor counts N3(1..14), the
+ # published-table anchor for the local rebuild (leg E).
+-N3_KNOWN_PREFIX = (1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734)
++N3_KNOWN_PREFIX = (1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 735)
+ 
+ # Per-rig parameters: m, L, certified threshold, mutated threshold
+ # (must fail), containment sweep bound J.

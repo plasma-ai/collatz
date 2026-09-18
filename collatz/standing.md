@@ -59,8 +59,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L44 | [obstruction stratification](theory/wall/foundations/L44_obstruction_stratification/_index.md) | wall | proved | 0 |  |
 | L45 | [depth2 reentry forcing](theory/wall/foundations/L45_depth2_reentry_forcing/_index.md) | wall | proved | 0 |  |
 | L46 | [records are rungs](theory/g0_cycles/L46_records_are_rungs/_index.md) | g0_cycles | proved | 0 |  |
-| L47 | [survival sturmian cocycle](theory/models_computation/L47_survival_sturmian_cocycle/_index.md) | models_computation | proved | 0 |  |
-| L48 | [b blindness theorem](theory/models_computation/L48_b_blindness_theorem/_index.md) | models_computation | proved | 0 |  |
+| L47 | [survival sturmian cocycle](theory/models_computation/L47_survival_sturmian_cocycle/_index.md) | models_computation | proved | 1 |  |
+| L48 | [b blindness theorem](theory/models_computation/L48_b_blindness_theorem/_index.md) | models_computation | proved | 1 |  |
 | L49 | [two track witness](theory/g2_divergence/b2/L49_two_track_witness/_index.md) | g2_divergence | proved | 0 |  |
 | L50 | [cousin rig state datum](theory/models_computation/L50_cousin_rig_state_datum/_index.md) | models_computation | proved | 0 |  |
 | L51 | [per residue affine impossibility](theory/models_computation/L51_per_residue_affine_impossibility/_index.md) | models_computation | proved | 0 |  |
@@ -124,7 +124,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L112 | [germ channel lockin](theory/spine_potential/L112_germ_channel_lockin/_index.md) | spine_potential | proved | 0 |  |
 | L113 | [level3 density barrier](theory/g2_divergence/realization/L113_level3_density_barrier/_index.md) | g2_divergence | proved | 0 |  |
 | L114 | [carry language nonregular](theory/models_computation/L114_carry_language_nonregular/_index.md) | models_computation | proved | 0 |  |
-| L115 | [bounded excess fragments](theory/models_computation/L115_bounded_excess_fragments/_index.md) | models_computation | proved | 0 |  |
+| L115 | [bounded excess fragments](theory/models_computation/L115_bounded_excess_fragments/_index.md) | models_computation | proved | 1 |  |
 | L116 | [sdw ceiling anatomy](theory/g0_cycles/L116_sdw_ceiling_anatomy/_index.md) | g0_cycles | proved | 0 |  |
 | L117 | [rotation identity catalog](theory/g0_cycles/L117_rotation_identity_catalog/_index.md) | g0_cycles | proved | 0 |  |
 | L118 | [joint local blindness](theory/g0_cycles/L118_joint_local_blindness/_index.md) | g0_cycles | proved | 0 |  |
@@ -386,8 +386,8 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L494 | [cf spectral family](theory/models_computation/L494_cf_spectral_family/_index.md) | models_computation | proved | 0 |  |
 | L495 | [truncated spectral ladder](theory/models_computation/L495_truncated_spectral_ladder/_index.md) | models_computation | proved | 0 |  |
 | L496 | [first dip automata](theory/models_computation/L496_first_dip_automata/_index.md) | models_computation | proved | 0 |  |
-| L497 | [m3 survival growth floor](theory/models_computation/L497_m3_survival_growth_floor/_index.md) | models_computation | proved | 0 |  |
-| L498 | [m3 survival upper bound](theory/models_computation/L498_m3_survival_upper_bound/_index.md) | models_computation | proved | 0 |  |
+| L497 | [m3 survival growth floor](theory/models_computation/L497_m3_survival_growth_floor/_index.md) | models_computation | proved | 1 |  |
+| L498 | [m3 survival upper bound](theory/models_computation/L498_m3_survival_upper_bound/_index.md) | models_computation | proved | 1 |  |
 | L521 | [lock pinch package](theory/g1_tower/L521_lock_pinch_package/_index.md) | g1_tower | proved | 0 |  |
 | L526 | [no nontrivial t cycles](theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md) | spine_potential | open |  | `Collatz.L526.statement` |
 | L527 | [g1 tower kill](theory/spine_potential/L527_g1_tower_kill/_index.md) | spine_potential | open |  | `Collatz.L527.statement` |

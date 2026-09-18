@@ -1,0 +1,120 @@
+=== mutants/m1_I1_42.py ===
+103c103
+<     checker.check('A: I1 3^41 < 2^65', 3**41 < 2**65)
+---
+>     checker.check('A: I1 3^41 < 2^65', 3**42 < 2**65)
+  [FAIL] A: I1 3^41 < 2^65
+  [ok] B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+  [ok] C: (1 + t)^65 / t^41 == R at t = 41/24
+  [ok] D: I2 65^65 < 2^65 24^24 41^41
+  [ok] D: lower endpoint (19319/10000)^65 < R
+  [ok] D: upper endpoint R < (1932/1000)^65
+  [ok] D: density ratio r3/2 < 966/1000 (via upper endpoint)
+  [ok] E: rebuilt N3 matches the known prefix
+  [ok] E: N3(k) <= tail(k) for k <= 48
+  [ok] E: N3(k)^65 <= R^k for k <= 48
+  [ok] F1: floor with 42 in place of 41 fails at some k <= 3000
+  [ok] F2: relaxation strict at some k (chain not a tautology)
+  [ok] F3: interval cannot shift down (R > lower endpoint is strict)
+FAILURES (1 of 13 checks): A: I1 3^41 < 2^65
+exit=1
+=== mutants/m2_dp_doubled_past_prefix.py ===
+86c86
+<     return counts
+---
+>     return [c if i < 14 else 2 * c for i, c in enumerate(counts)]
+  [ok] A: I1 3^41 < 2^65
+  [ok] B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+  [ok] C: (1 + t)^65 / t^41 == R at t = 41/24
+  [ok] D: I2 65^65 < 2^65 24^24 41^41
+  [ok] D: lower endpoint (19319/10000)^65 < R
+  [ok] D: upper endpoint R < (1932/1000)^65
+  [ok] D: density ratio r3/2 < 966/1000 (via upper endpoint)
+  [ok] E: rebuilt N3 matches the known prefix
+  [ok] E: N3(k) <= tail(k) for k <= 48
+  [ok] E: N3(k)^65 <= R^k for k <= 48
+  [ok] F1: floor with 42 in place of 41 fails at some k <= 3000
+  [ok] F2: relaxation strict at some k (chain not a tautology)
+  [ok] F3: interval cannot shift down (R > lower endpoint is strict)
+ALL CHECKS PASS (13 checks)
+exit=0
+=== mutants/m3_R_24pow23.py ===
+47c47
+< R = Fraction(65**65, 24**24 * 41**41)
+---
+> R = Fraction(65**65, 24**23 * 41**41)
+  [ok] A: I1 3^41 < 2^65
+  [ok] B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+  [FAIL] C: (1 + t)^65 / t^41 == R at t = 41/24
+  [ok] D: I2 65^65 < 2^65 24^24 41^41
+  [ok] D: lower endpoint (19319/10000)^65 < R
+  [FAIL] D: upper endpoint R < (1932/1000)^65
+  [ok] D: density ratio r3/2 < 966/1000 (via upper endpoint)
+  [ok] E: rebuilt N3 matches the known prefix
+  [ok] E: N3(k) <= tail(k) for k <= 48
+  [ok] E: N3(k)^65 <= R^k for k <= 48
+  [ok] F1: floor with 42 in place of 41 fails at some k <= 3000
+  [ok] F2: relaxation strict at some k (chain not a tautology)
+  [ok] F3: interval cannot shift down (R > lower endpoint is strict)
+FAILURES (2 of 13 checks): C: (1 + t)^65 / t^41 == R at t = 41/24, D: upper endpoint R < (1932/1000)^65
+exit=1
+=== mutants/m4_upper_1931.py ===
+122c122
+<                   R < Fraction(1932, 1000)**65)
+---
+>                   R < Fraction(1931, 1000)**65)
+  [ok] A: I1 3^41 < 2^65
+  [ok] B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+  [ok] C: (1 + t)^65 / t^41 == R at t = 41/24
+  [ok] D: I2 65^65 < 2^65 24^24 41^41
+  [ok] D: lower endpoint (19319/10000)^65 < R
+  [FAIL] D: upper endpoint R < (1932/1000)^65
+  [ok] D: density ratio r3/2 < 966/1000 (via upper endpoint)
+  [ok] E: rebuilt N3 matches the known prefix
+  [ok] E: N3(k) <= tail(k) for k <= 48
+  [ok] E: N3(k)^65 <= R^k for k <= 48
+  [ok] F1: floor with 42 in place of 41 fails at some k <= 3000
+  [ok] F2: relaxation strict at some k (chain not a tautology)
+  [ok] F3: interval cannot shift down (R > lower endpoint is strict)
+FAILURES (1 of 13 checks): D: upper endpoint R < (1932/1000)^65
+exit=1
+=== mutants/m5_floor_plus2.py ===
+109c109
+<         all(65 * nu[k - 1] >= 41 * k + 1 for k in range(1, sweep_k + 1)))
+---
+>         all(65 * nu[k - 1] >= 41 * k + 2 for k in range(1, sweep_k + 1)))
+  [ok] A: I1 3^41 < 2^65
+  [FAIL] B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+  [ok] C: (1 + t)^65 / t^41 == R at t = 41/24
+  [ok] D: I2 65^65 < 2^65 24^24 41^41
+  [ok] D: lower endpoint (19319/10000)^65 < R
+  [ok] D: upper endpoint R < (1932/1000)^65
+  [ok] D: density ratio r3/2 < 966/1000 (via upper endpoint)
+  [ok] E: rebuilt N3 matches the known prefix
+  [ok] E: N3(k) <= tail(k) for k <= 48
+  [ok] E: N3(k)^65 <= R^k for k <= 48
+  [ok] F1: floor with 42 in place of 41 fails at some k <= 3000
+  [ok] F2: relaxation strict at some k (chain not a tautology)
+  [ok] F3: interval cannot shift down (R > lower endpoint is strict)
+FAILURES (1 of 13 checks): B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+exit=1
+=== mutants/m6_lower_19320.py ===
+120c120
+<                   Fraction(19319, 10000)**65 < R)
+---
+>                   Fraction(19320, 10000)**65 < R)
+  [ok] A: I1 3^41 < 2^65
+  [ok] B: 65 nu3(k) >= 41 k + 1 for k <= 3000
+  [ok] C: (1 + t)^65 / t^41 == R at t = 41/24
+  [ok] D: I2 65^65 < 2^65 24^24 41^41
+  [FAIL] D: lower endpoint (19319/10000)^65 < R
+  [ok] D: upper endpoint R < (1932/1000)^65
+  [ok] D: density ratio r3/2 < 966/1000 (via upper endpoint)
+  [ok] E: rebuilt N3 matches the known prefix
+  [ok] E: N3(k) <= tail(k) for k <= 48
+  [ok] E: N3(k)^65 <= R^k for k <= 48
+  [ok] F1: floor with 42 in place of 41 fails at some k <= 3000
+  [ok] F2: relaxation strict at some k (chain not a tautology)
+  [ok] F3: interval cannot shift down (R > lower endpoint is strict)
+FAILURES (1 of 13 checks): D: lower endpoint (19319/10000)^65 < R
+exit=1

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:08:23Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-09-18T07:48:21Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy/evidence
@@ -22,9 +22,10 @@ updated: 2026-09-18T04:50:52Z
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/_index|verify/]]: Independent verification records for L29: refutation_review_cf5c9132f/
 holds the fresh-context refutation-charge whole-claim review at subject
 revision cf5c9132f -- the reviewer's report (verdict refutation-failed
-on all four clauses) with its two runnable legs, and the separate
-grader's grade (PASS, tier 1 asserted) with its spot-check -- the
-record of L29's tier-1 standing.
+on all four clauses) with its two runnable legs, the separate grader's
+grade (PASS, tier 1 asserted) with its spot-check, and a further
+fresh-context grader's ruling that the read-set exposure was
+immaterial -- the record of L29's tier-1 standing.
 
 ***
 

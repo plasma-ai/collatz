@@ -1,0 +1,28 @@
+driving word to 36818: 0.0s
+  level 4000: len 1477, 0s
+  level 8000: len 2953, 1s
+  level 12000: len 4429, 5s
+  level 16000: len 5906, 10s
+  level 20000: len 7382, 19s
+  level 24000: len 8858, 33s
+  level 28000: len 10334, 52s
+  level 32000: len 11811, 77s
+  level 36000: len 13287, 108s
+cocycle to 36818: 116s
+ledger-propagated N agrees with summed N at all stored levels: True
+J=18409: #jumps in (J,2J] = 11615 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 18411 (log10 margin ~ 273)
+  E=2 (num/den=7/4): S_E(j*-1) <= (2den/num)^512 (num/den)^(j*-1): True; share Shed_E(j*)/g_(j*-1)(0) ~ 10^-805 <= bound ~ 10^-481: True
+  E=4 (num/den=28/15): S_E(j*-1) <= (2den/num)^512 (num/den)^(j*-1): True; share Shed_E(j*)/g_(j*-1)(0) ~ 10^-312 <= bound ~ 10^21: True
+  E=5 (num/den=17/9): S_E(j*-1) <= (2den/num)^512 (num/den)^(j*-1): True; share Shed_E(j*)/g_(j*-1)(0) ~ 10^-221 <= bound ~ 10^113: True
+  E=6 (num/den=243/128): S_E(j*-1) <= (2den/num)^512 (num/den)^(j*-1): True; share Shed_E(j*)/g_(j*-1)(0) ~ 10^-164 <= bound ~ 10^152: True
+J=600: #jumps in (J,2J] = 379 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 601 (log10 margin ~ 146)
+J=2000: #jumps in (J,2J] = 1262 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 2002 (log10 margin ~ 156)
+J=5000: #jumps in (J,2J] = 3155 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 5004 (log10 margin ~ 177)
+J=9000: #jumps in (J,2J] = 5678 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 9003 (log10 margin ~ 206)
+J=12000: #jumps in (J,2J] = 7571 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 12003 (log10 margin ~ 227)
+J=15000: #jumps in (J,2J] = 9464 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 15002 (log10 margin ~ 249)
+J=18000: #jumps in (J,2J] = 11357 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 18004 (log10 margin ~ 271)
+J=18408: #jumps in (J,2J] = 11614 (1<=#<=J: True); telescoping exact: True; L497 floor at k=J: True; L498(b) at k=2J: True; N(2J)/2^2J <= vhat^2J: True; sum >= (c/2)u^J: True; max term >= (c/2)u^J/J: True at j* = 18411 (log10 margin ~ 274)
+L497 floor N(k) >= (19/10)^(k-512) holds at every 512 <= k <= 36818: True
+L498(b) N(k)^65 <= R^k holds at sampled k (step 97) <= 36818: True
+ALL OK

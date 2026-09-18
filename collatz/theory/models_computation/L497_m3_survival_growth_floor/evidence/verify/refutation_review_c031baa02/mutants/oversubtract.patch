@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/oversubtract.py
+@@ -196,7 +196,7 @@
+                  + (g[e - 1] if e >= 1 else 0)
+                  for e in range(len(g) + 1)]
+         else:
+-            g = [(g[e + 1] if e + 1 < len(g) else 0) + g[e]
++            g = [(g[e + 1] if e + 1 < len(g) else 0)
+                  for e in range(len(g))]
+         counts.append(sum(g))
+     return counts

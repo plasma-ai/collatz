@@ -1,0 +1,14 @@
+  [ok] (1) lift identity T^j(n+2^j t) = T^j(n) + m^a_j t on Z, 3000 random (m,b,j,n,t)
+  [ok] (2) m=3: brute census == M_0/M_1 recursion, top entry, support, sum identity, j <= 13
+  [ok] (2) m=5: brute census == M_0/M_1 recursion, top entry, support, sum identity, j <= 13
+  [ok] (2) m=7: brute census == M_0/M_1 recursion, top entry, support, sum identity, j <= 13
+  [ok] (2) m=9: brute census == M_0/M_1 recursion, top entry, support, sum identity, j <= 13
+  [ok] (2) m=11: brute census == M_0/M_1 recursion, top entry, support, sum identity, j <= 13
+  [ok] (2) m=13: brute census == M_0/M_1 recursion, top entry, support, sum identity, j <= 13
+  [ok] (3) rig (7,-5) k=12: class function over Z (reps s-7*2^k, s+2^k) [True], bijection [True], census == #length-k words with surviving length-j prefix [True]; N_7(12) = 1322
+  [ok] (3) rig (13,+1) k=12: class function over Z (reps s-7*2^k, s+2^k) [True], bijection [True], census == #length-k words with surviving length-j prefix [True]; N_13(12) = 1729
+  [ok] (3) rig (3,+5) k=12: class function over Z (reps s-7*2^k, s+2^k) [True], bijection [True], census == #length-k words with surviving length-j prefix [True]; N_3(12) = 226
+  [ok] (3) rig (15,-7) k=12: class function over Z (reps s-7*2^k, s+2^k) [True], bijection [True], census == #length-k words with surviving length-j prefix [True]; N_15(12) = 1729
+  [ok] (4) m=3: (i) steps, unique power, nu = floor(j log_m 2) + 1, no collision, j <= 400
+  [ok] (4) m=1001: (i) steps, unique power, nu = floor(j log_m 2) + 1, no collision, j <= 400
+GRADER CHECKS ALL OK

@@ -108,8 +108,10 @@ statement-driven checker `iv_l433.py`, committed verbatim, with its gate
 wrapper `run.py` and a provenance note -- kept under
 [[theory/models_computation/L493_m5_survival_lower_bound/evidence/verify/_index|evidence/verify/]]
 as a runnable second-route leg without a report, grade or subject revision, so
-it confers no tier; the consumed premises L47 and L48 are author-recorded as
-well. This card describes the fresh-context refutation review that produced it:
+it confers no tier; the consumed premises L47 and L48 read tier 1 in the live
+ledger, each on the refutation review filed under its own
+`evidence/verify/refutation_review_c031baa02/` (both read tier 0 at f75ee811c).
+This card describes the fresh-context refutation review that produced it:
 the review re-implemented the survival machinery from the statement text alone
 (frozen before any author surface was opened), re-derived the drop identity
 f(j+1) = f(j) - [s_{j+1} = 1] g_j(0)/2^{j+1} exactly to k <= 3000 with its own

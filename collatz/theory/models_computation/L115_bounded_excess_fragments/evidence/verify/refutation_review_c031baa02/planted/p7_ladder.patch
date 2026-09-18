@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -81,7 +81,7 @@
+ # threshold ladder num/den, descending; lower certificates are the
+ # largest passing entry, upper certificates the smallest passing one
+ THRESHOLDS = ((2, 1), (511, 256), (255, 128), (127, 64), (63, 32),
+-              (39, 20), (19, 10), (243, 128), (17, 9), (15, 8),
++              (39, 20), (243, 128), (19, 10), (17, 9), (15, 8),
+               (28, 15), (9, 5), (7, 4), (5, 3), (8, 5), (3, 2), (1, 1))
+ # recorded window certificates (claim page part ii): E -> (lower,
+ # upper) as (num, den) pairs; m = 3 at L = 512, m = 5 at L = 256

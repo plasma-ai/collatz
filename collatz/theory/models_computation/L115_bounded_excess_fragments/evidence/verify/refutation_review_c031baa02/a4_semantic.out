@@ -1,0 +1,7 @@
+(3,+1) k<=22: bijection(2^k distinct words)=True; confined censuses == reviewer DP at every k<=22, E in (0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 16); never-dipped == N_m; first-dips == Shed_E (j>=2) and == g_(j-1)(0) at jumps; balanced ray realized once with excess 0: True  (1.6s)
+(3,-1) k<=22: bijection(2^k distinct words)=True; confined censuses == reviewer DP at every k<=22, E in (0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 16); never-dipped == N_m; first-dips == Shed_E (j>=2) and == g_(j-1)(0) at jumps; balanced ray realized once with excess 0: True  (1.6s)
+m=3: b=+1 and b=-1 censuses identical (all k, all E): True
+(5,+1) k<=20: bijection(2^k distinct words)=True; confined censuses == reviewer DP at every k<=20, E in (0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 16); never-dipped == N_m; first-dips == Shed_E (j>=2) and == g_(j-1)(0) at jumps; balanced ray realized once with excess 0: True  (0.3s)
+(5,-1) k<=20: bijection(2^k distinct words)=True; confined censuses == reviewer DP at every k<=20, E in (0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 16); never-dipped == N_m; first-dips == Shed_E (j>=2) and == g_(j-1)(0) at jumps; balanced ray realized once with excess 0: True  (0.3s)
+m=5: b=+1 and b=-1 censuses identical (all k, all E): True
+ALL OK

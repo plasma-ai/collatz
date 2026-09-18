@@ -1,0 +1,18 @@
+  [ok] 1: T_{m,-b}(-n) = -T_{m,b}(n), m in {3,5,7,9}, b in {+-1,+-3,5}, |n|<=3000
+  [ok] 2: parity word is a class function mod 2^k over Z and class->word is bijective, k<=7
+  [ok] 3: S(m,-b)(k) == negation of S(m,b)(k), counts equal; m in {3,5,7,9}, b in {1,3,5}, k<=11
+  [ok] 4: m=3, k=2..12: (3,+1) survivors == 3 mod 4, (3,-1) == 1 mod 4, disjoint
+  [ok] 4: k=1: S(3,+-1)(1) = {1}, S(5,+-1)(1) = {1}
+  [ok] 4: nu_3(1) = 1, nu_3(2) = 2, nu_5(2) = 1
+  [ok] 5: m=5 survivor sets intersect at every k = 2..13; equal {1,3} at k = 2
+  [ok] 5: nesting S(k) mod 2^j subset S(j), j < k <= 13, four rigs
+  [ok] 6: orbit of 5 under T_{3,-1} is 5, 7, 10, 5
+  [ok] 6: word (1,1,0)^inf, a_j = j - floor(j/3), 3^{a_j} > 2^j for j <= 2000
+  [ok] 6: 9^t > 8^t, 3*9^t > 2*8^t, 9^{t+1} > 4*8^t for t <= 1500
+  [ok] 7: T^j(n) 2^j = m^{a_j} n + rho_j exactly, |n|<=200, j<=10, m in {3,5,7}, b in {+-1,+-3}
+  [ok] 7: rho_L <= 0 for b = -1 on all words of length <= 14, m in {3,5,7}
+  [ok] 7: m=3, b=-1: first coefficient dip forces T^j(n) < n for every 1 <= n <= 30000
+  [ok] 7 (Finding 5): for n <= 0 the descent sentence fails (n = 0 and n = -1 are witnesses)
+  [ok] 8: nu_m(j+1) - nu_m(j) in {0,1} for m in 3..21 odd, j <= 200
+  [ok] 9: L47 recursion N_m(k) == |S_{m,b}(k)| for m in {3,5,7}, b in {1,-1,3}, k <= 12
+ALL GRADER CHECKS PASS

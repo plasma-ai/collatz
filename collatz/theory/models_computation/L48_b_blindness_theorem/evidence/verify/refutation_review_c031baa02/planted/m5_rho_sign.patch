@@ -1,0 +1,11 @@
+--- a/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py
++++ b/collatz/theory/models_computation/L48_b_blindness_theorem/evidence/main.py
+@@ -156,7 +156,7 @@
+             rho_minus, rho_plus = 0, 0
+             for i in range(L):
+                 v = (bits >> i) & 1
+-                rho_minus = (m ** v) * rho_minus + v * (-1) * (1 << i)
++                rho_minus = (m ** v) * rho_minus + v * (+1) * (1 << i)
+                 rho_plus = (m ** v) * rho_plus + v * (+1) * (1 << i)
+             if rho_minus > 0:
+                 all_neg = False

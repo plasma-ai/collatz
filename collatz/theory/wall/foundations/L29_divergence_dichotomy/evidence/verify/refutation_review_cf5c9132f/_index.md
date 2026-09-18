@@ -5,12 +5,14 @@ desc: |
   revision cf5c9132f: the reviewer's report (verdict refutation-failed on
   all four clauses, three presentational findings) and the separate
   grader's grade (PASS, tier 1 asserted), both by fresh-context sessions
-  identified by role and model, with the reviewer's two runnable legs
-  and the grader's spot-check; the record of L29's tier-1 standing.
+  identified by role and model, with the reviewer's two runnable legs,
+  the grader's spot-check and a further fresh-context grader's ruling
+  that the read-set exposure was immaterial; the record of L29's tier-1
+  standing.
 tags: []
 sources: []
 created: 2026-09-18T04:15:00Z
-updated: 2026-09-18T04:15:00Z
+updated: 2026-09-18T07:05:00Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f
@@ -31,6 +33,14 @@ the card's tier line, the Finding 3 trim, disclosure if Findings 1 or
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/independent.py|independent.py]]: ...
 
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/mutants.py|mutants.py]]: ...
+
+[[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/read_set_ruling|read_set_ruling]]: Materiality ruling on the read-set exposure of the L29 refutation-charge
+review by a separately spawned fresh-context grader (Claude Fable 5.1):
+the exposure pinned by a diff of the frozen extraction against the card
+at cf5c9132f (Area frame, Standing, Roadmap and Research text carried
+through a defect in the commissioning extraction), a content test of
+every attack leg, re-derivation and finding against that text, and an
+independence check; ruling IMMATERIAL, the acceptance stands.
 
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/report|report]]: Refutation-charge whole-claim review of L29 at revision cf5c9132f by a
 fresh-context session (Claude Fable 5.1): all four clauses re-derived,
@@ -90,6 +100,31 @@ grader's own spot-check (the sup identity on 4005 orbits through
 2^300 + 27, the bridge exhaustive to j <= 16, 600 eventually periodic
 2-adic orbits) all exit 0; Finding 1 confirmed as a one-sentence gap.
 
+**Independence fact: read-set exposure.** Through a defect in the
+commissioning extraction, the frozen `statement.md` the reviewer received
+carried, beyond the statement field and the Conventions and Scope
+paragraphs, the card body's Area frame, Standing, Roadmap and Research text
+as it stood at `cf5c9132f`, including the Standing paragraph's account of an
+earlier, unretained review of this claim and the Roadmap's notes on the
+`lambda_meets_z_plus` door. The reviewer disclosed reading the Standing
+paragraph (report part (b) "Verifier quotations are claims", Finding 3 and
+Limitations) without naming it as excluded material; the grade compared the
+extraction to the card and applied a content test without naming the
+exposure. A separately spawned fresh-context grader (Claude Fable 5.1), given
+only the law pages, the extraction, the card at `cf5c9132f`, the report and
+the grade, ruled the exposure immaterial: no verdict-bearing content of the
+report could only have come from the exposed text; the three attack legs
+whose routes overlap the earlier review's described legs (the
+branch-continuity audit in A2, the Lambda-exactness check on eventually
+periodic orbits in A3, the congruence-engineered realizability and one seed
+in A4) are finite shadows of steps the reviewer re-derived analytically and
+are derivable from the statement and proof alone; the exposed "without
+refutation" account did not soften the charge, since the review found a
+proof gap (Finding 1) at a step that account said was cleanly re-derived;
+and the grade independently re-derived the load-bearing steps. The
+acceptance stands; the ruling is filed with this record as
+`read_set_ruling.md`.
+
 **Dependency rows.** `depends_on: []`; the proof cites no corpus claim, so
 part (e) is satisfied vacuously. The report read the L29 row of
 `collatz/standing.md` at `cf5c9132f` as proved, tier 0, no stale mark (the
@@ -107,7 +142,11 @@ and `updated:` stamp, added at this filing together with the
 `evidence/verify/` pages; its body is unchanged. The card's paragraphs
 from **Conventions** to **Area frame** are unchanged; its `tier:` line and
 its body from **Standing** onward are rewritten at this filing (the
-grade's second and third conditions). `_proof.md` differs from the
+grade's second and third conditions), and at the later filing of
+`read_set_ruling.md` its Standing and Roadmap changed only to disclose
+the read-set exposure and name the ruling, while `evidence/_index.md`
+still differs from the reviewed text only in that generated link row and
+stamp and no other reviewed path changed. `_proof.md` differs from the
 reviewed text in one sentence: at this filing the closing paragraph of
 (iv) states that infinitely many distinct odd values occupy infinitely
 many distinct indices, so the appeal to (i)'s distinctness is not needed,
@@ -115,8 +154,9 @@ the repair the report's Finding 1 and the grade's part (3) name; the tier
 attaches to the bytes at `cf5c9132f` (the grade's fourth condition) and
 the card's Standing says so. The narrative Finding 3 names is removed from
 the card at this filing (the grade's third condition); the tier-1 standing
-rests on this graded review alone. Finding 2 is not applied:
-`evidence/main.py` is unchanged and the item sits in the card's Roadmap.
+rests on this graded review and the read-set ruling filed with it.
+Finding 2 is not applied: `evidence/main.py` is unchanged and the item
+sits in the card's Roadmap.
 
 **Legs.** `independent.py` is the reviewer's independent implementation
 (own primitives, exact integer and `Fraction` arithmetic, no `tools`
@@ -199,4 +239,7 @@ extraction copy of `main.py` and the review worktree root placed on
 `PYTHONPATH`) are resolved from the file's own location with `pathlib` and
 point at the committed `evidence/main.py` and the repository root; its
 substitutions and expected outcomes are unchanged. `independent.py` needed
-no edit. Reviewer and grader are identified by role and model only.
+no edit. `read_set_ruling.md` is the ruling grader's text with wiki front
+matter prepended; it names no path outside the repository and needed no
+other edit. Reviewer, grader and ruling grader are identified by role and
+model only.

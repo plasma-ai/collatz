@@ -1,0 +1,7 @@
+  [ok] raw enumeration m=3: excess histogram == cocycle at every j <= 18
+  [ok] no-nu literal DP m=3: full vector == cocycle at every j <= 40
+  [ok] raw enumeration m=5: excess histogram == cocycle at every j <= 18
+  [ok] no-nu literal DP m=5: full vector == cocycle at every j <= 40
+  [ok] raw enumeration m=7: excess histogram == cocycle at every j <= 18
+  [ok] no-nu literal DP m=7: full vector == cocycle at every j <= 40
+ALL OK

@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/drop_breakpoint.py
+@@ -119,7 +119,7 @@
+     the breakpoint with index -c has letters w_i = 1 iff the index
+     y = i - 1 - c satisfies y = -1 or {y theta'} > {-theta'}."""
+     cache = {}
+-    idx = sorted(range(-L, 1),
++    idx = sorted(range(-L + 1, 1),
+                  key=cmp_to_key(lambda x, y: cmp_points(m, x, y, cache)))
+     blocks = []
+     for c_neg in idx:

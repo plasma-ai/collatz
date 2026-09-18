@@ -1,0 +1,44 @@
+M1 REAL BUG: M_1 drops the x=1 contribution g(e) (cocycle s==1 branch)
+    exit=1  FAILURES (11 of 20 checks): B: m=3: sum identity N(j+1) = 2N(j) - [s=1] g_j(0), B: m=3: top entry 1 and support width j - nu(j) + 1, C: m=3: ones-count DP == cocycle (full vector, every j <= 40), E2: m=3: index-shifted nu mutation is detected, B: m=5: sum identity N(j+1) = 2N(j) - [s=1] g_j(0), B: m=5: top entry 1 and support width j - nu(j) + 1, C: m=5: ones-count DP == cocycle (full vector, every j <= 40), D: rig (3,+1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (3,-1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (5,+1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12, D: rig (5,-1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12
+       [FAIL] B: m=3: sum identity N(j+1) = 2N(j) - [s=1] g_j(0)
+       [FAIL] B: m=3: top entry 1 and support width j - nu(j) + 1
+       [FAIL] C: m=3: ones-count DP == cocycle (full vector, every j <= 40)
+       [FAIL] E2: m=3: index-shifted nu mutation is detected
+M2 REAL BUG: M_0 applied with M_1 shape (drop g(e-1) term)
+    exit=1  FAILURES (12 of 20 checks): B: m=3: sum identity N(j+1) = 2N(j) - [s=1] g_j(0), B: m=3: top entry 1 and support width j - nu(j) + 1, C: m=3: ones-count DP == cocycle (full vector, every j <= 40), E2: m=3: index-shifted nu mutation is detected, B: m=5: sum identity N(j+1) = 2N(j) - [s=1] g_j(0), B: m=5: top entry 1 and support width j - nu(j) + 1, C: m=5: ones-count DP == cocycle (full vector, every j <= 40), E2: m=5: index-shifted nu mutation is detected, D: rig (3,+1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (3,-1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (5,+1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12, D: rig (5,-1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12
+       [FAIL] B: m=3: sum identity N(j+1) = 2N(j) - [s=1] g_j(0)
+       [FAIL] B: m=3: top entry 1 and support width j - nu(j) + 1
+       [FAIL] C: m=3: ones-count DP == cocycle (full vector, every j <= 40)
+       [FAIL] E2: m=3: index-shifted nu mutation is detected
+M3 REAL BUG: ones-count DP tests a+x >= nu(j) instead of nu(j+1)
+    exit=1  FAILURES (2 of 20 checks): C: m=3: ones-count DP == cocycle (full vector, every j <= 40), C: m=5: ones-count DP == cocycle (full vector, every j <= 40)
+       [FAIL] C: m=3: ones-count DP == cocycle (full vector, every j <= 40)
+       [FAIL] C: m=5: ones-count DP == cocycle (full vector, every j <= 40)
+M4 REAL BUG: semantic survival test against 2^(j-1) instead of 2^j
+    exit=1  FAILURES (4 of 20 checks): D: rig (3,+1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (3,-1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (5,+1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12, D: rig (5,-1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12
+       [FAIL] D: rig (3,+1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12
+       [FAIL] D: rig (3,-1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12
+       [FAIL] D: rig (5,+1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12
+       [FAIL] D: rig (5,-1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12
+M5 REAL BUG: semantic sweep multiplies mpow on EVEN steps
+    exit=0  ALL CHECKS PASS (20 checks)
+M6 REAL BUG: base vector g_1 = (1, 0) (explicit zero pad -> support width)
+    exit=1  FAILURES (2 of 20 checks): B: m=3: top entry 1 and support width j - nu(j) + 1, B: m=5: top entry 1 and support width j - nu(j) + 1
+       [FAIL] B: m=3: top entry 1 and support width j - nu(j) + 1
+       [FAIL] B: m=5: top entry 1 and support width j - nu(j) + 1
+M7 REAL BUG: nu_table off by one level (m^a > 2^(j+1))
+    exit=1  FAILURES (12 of 20 checks): A: m=3: two-sided nu certificate at every j <= 40, A: m=3: s_j in {0,1}; s_j = 1 iff a unique power of m lies in (2^(j-1), 2^j), A: m=3: boundary never collides (>= and > give the same nu at every j <= 40), B: m=3: top entry 1 and support width j - nu(j) + 1, C: m=3: ones-count DP == cocycle (full vector, every j <= 40), A: m=5: two-sided nu certificate at every j <= 40, A: m=5: s_j in {0,1}; s_j = 1 iff a unique power of m lies in (2^(j-1), 2^j), A: m=5: boundary never collides (>= and > give the same nu at every j <= 40), D: rig (3,+1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (3,-1): raw-map never-dip class counts equal N_3(j) * 2^(12-j) at every j <= 12, D: rig (5,+1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12, D: rig (5,-1): raw-map never-dip class counts equal N_5(j) * 2^(12-j) at every j <= 12
+       [FAIL] A: m=3: two-sided nu certificate at every j <= 40
+       [FAIL] A: m=3: s_j in {0,1}; s_j = 1 iff a unique power of m lies in (2^(j-1), 2^j)
+       [FAIL] A: m=3: boundary never collides (>= and > give the same nu at every j <= 40)
+       [FAIL] B: m=3: top entry 1 and support width j - nu(j) + 1
+M8 NO-OP (provable): nu_table uses >= (m^a >= 2^j)
+    exit=0  ALL CHECKS PASS (20 checks)
+M9 BENIGN: semantic representative s + 5*2^k instead of s + 2^k
+    exit=0  ALL CHECKS PASS (20 checks)
+M10 BENIGN by the claim itself: semantic sweep ignores b (always b=+1)
+    exit=0  ALL CHECKS PASS (20 checks)
+M11 REAL BUG: semantic sweep uses the wrong multiplier (m+2) in the map
+    exit=0  ALL CHECKS PASS (20 checks)
+M12 REAL BUG: semantic sweep tests survival with m^a > 2^j replaced by m^a > 2^j - 1... i.e. >=
+    exit=0  ALL CHECKS PASS (20 checks)

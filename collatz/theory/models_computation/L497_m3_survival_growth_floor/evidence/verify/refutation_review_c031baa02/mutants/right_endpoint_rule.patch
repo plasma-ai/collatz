@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/right_endpoint_rule.py
+@@ -124,7 +124,7 @@
+     blocks = []
+     for c_neg in idx:
+         w = tuple(
+-            1 if (i - 1 + c_neg == -1
++            1 if (i - 1 + c_neg == 0
+                   or cmp_points(m, i - 1 + c_neg, -1, cache) > 0) else 0
+             for i in range(1, L + 1))
+         blocks.append(w)

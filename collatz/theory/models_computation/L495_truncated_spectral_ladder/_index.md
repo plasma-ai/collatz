@@ -178,10 +178,12 @@ a finite family of exact integer or rational comparisons, executed
 in full by the evidence in both modes. Machine evidence green in
 quick and full modes. Author-recorded (tier 0): that proof and the
 machine evidence under `evidence/` are the warrant on this page; the
-premise L115 reads tier 0 in the live ledger, and L494 is consumed
-at the standing on its own card. L115's statement changed at this
-landing -- clause (ii)'s upper implication, refuted-as-stated over
-num/den > 2 by the review recorded under
+premise L115 reads tier 1 in the live ledger on the refutation review
+filed under its `evidence/verify/refutation_review_c031baa02/` (it
+read tier 0 at f75ee811c), and L494 is consumed at the standing on
+its own card. L115's statement changed at 609646933 -- clause (ii)'s
+upper implication, refuted-as-stated over num/den > 2 by the review
+recorded under
 [[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_a9fa24a6a/_index|L115's
 evidence/verify/refutation_review_a9fa24a6a/]], is narrowed to
 1 < num/den <= 2 -- and the certified bracket rows this card carries
@@ -229,9 +231,9 @@ in this tree.
 - [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
-  premises L115 and L494 reading tier at least 1 at filing (both read
-  tier 0 in the live ledger). The review described in Standing left
-  only its checker and engine there.
+  premises L115 and L494 reading tier at least 1 at filing (L115 reads
+  tier 1 and L494 tier 0 in the live ledger). The review described in
+  Standing left only its checker and engine there.
 - [ ] Identify sup_E r_E --
   [[research/models_computation/truncated_spectral_ladder_l495/doors/close_the_sup/_index|close_the_sup]]
   (dormant); the matrix-cocycles shelf holds [[library/hare_morris_sidorov_theys_2011_finiteness_counterexample/_index|the JSR finiteness counterexample]] and [[library/morris_2011_mather_sets_jsr/_index|the Mather-set structure theory]] as held inputs for that program, unconsumed here.

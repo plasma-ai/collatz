@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/no_death_forward.py
+@@ -143,7 +143,7 @@
+             g = [g[0]] + [g[e] + g[e - 1] for e in range(1, len(g))] \
+                 + [g[-1]]
+         else:
+-            g = [g[e] + g[e + 1] for e in range(len(g) - 1)] + [g[-1]]
++            g = [g[0]] + [g[e] + g[e + 1] for e in range(len(g) - 1)] + [g[-1]]
+     return sum(g)
+ 
+ 

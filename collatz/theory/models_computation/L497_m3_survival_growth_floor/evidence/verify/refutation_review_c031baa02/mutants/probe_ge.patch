@@ -1,0 +1,14 @@
+--- evidence/main.py
++++ mutants/probe_ge.py
+@@ -212,9 +212,9 @@
+         advanced = []
+         for ones, pm, p2 in live:
+             p2 *= 2
+-            if pm > p2:                      # extend by 0
++            if pm >= p2:                      # extend by 0
+                 advanced.append((ones, pm, p2))
+-            if pm * m > p2:                  # extend by 1
++            if pm * m >= p2:                  # extend by 1
+                 advanced.append((ones + 1, pm * m, p2))
+         live = advanced
+         counts.append(len(live))

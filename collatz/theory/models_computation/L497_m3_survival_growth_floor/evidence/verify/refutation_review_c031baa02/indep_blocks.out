@@ -1,0 +1,100 @@
+m=3 L=512 J=6000
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 6000
+  info: max first-visit index = 1054
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+m=5 L=256 J=6000
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 6000
+  info: max first-visit index = 339
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+m=3 L=64 J=3000
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 3000
+  info: max first-visit index = 65
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=5 L=64 J=3000
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 3000
+  info: max first-visit index = 65
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=3 L=7 J=500
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 500
+  info: max first-visit index = 8
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=5 L=7 J=500
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 500
+  info: max first-visit index = 65
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=3 L=1 J=50
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 50
+  info: max first-visit index = 2
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=3 L=2 J=50
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 50
+  info: max first-visit index = 3
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=5 L=1 J=50
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 50
+  info: max first-visit index = 2
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+m=5 L=2 J=50
+  [ok] interiority (P(j) never a breakpoint)
+  [ok] all cells visited by j <= 50
+  info: max first-visit index = 7
+  [ok] visiting-index blocks == author blocks (cell by cell)
+  [ok] visiting-index blocks == author blocks (as sets)
+  [ok] window at j=0 (s_1..s_L) is a block
+  [ok] window at j=0 is the block of cell 0 (left endpoint P(0))
+  [ok] ones-counts in {f(L), f(L)+1}
+  [ok] distinct factors of long prefix == blocks (small L)
+ALL OK
+exit=0

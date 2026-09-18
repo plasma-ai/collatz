@@ -242,8 +242,8 @@ author-recorded, and nothing here promotes it.
   tier-0 row beyond what the anchor card's own chain already consumes.
 - **Proved substrate, read live through the cited cards' chains, never
   strengthened here:** L683 (tier 2) and L325 (tier 0) through the anchor
-  card's Lemma F; L647's MASTER (tier 0 through L115; L10 reads tier 1)
-  through its Lemma B1 and the realizer split; L260(T1) (tier 0) where that
+  card's Lemma F; L647's MASTER (L10 and L115 both read tier 1) through its
+  Lemma B1 and the realizer split; L260(T1) (tier 0) where that
   card cites it; L577 (tier 1, schedule statement only) on the bridge's
   window schedule.
 - **Open and conjectured inputs, named:** \(K_A\) itself is undecided;

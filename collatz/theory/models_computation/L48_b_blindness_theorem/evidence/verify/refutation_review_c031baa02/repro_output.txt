@@ -1,0 +1,215 @@
+leg 1: class -> word is a class function and a bijection (Z-scope)
+  [ok] 1: m=3 b=+1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=-1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=+3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=-3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=+5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=-5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=+7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=3 b=-7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=+1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=-1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=+3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=-3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=+5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=-5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=+7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=5 b=-7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=+1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=-1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=+3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=-3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=+5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=-5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=+7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=7 b=-7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=+1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=-1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=+3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=-3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=+5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=-5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=+7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=9 b=-7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=+1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=-1: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=+3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=-3: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=+5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=-5: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=+7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+  [ok] 1: m=11 b=-7: word is a class function over Z, class->word bijective, inverse solver exact, k<=8
+leg 2: conjugation identity T_{m,-b}(-n) = -T_{m,b}(n), grid, sweep
+  [ok] 2: m=3 b=1: conjugation on |n| <= 5000
+  [ok] 2: m=3 b=3: conjugation on |n| <= 5000
+  [ok] 2: m=3 b=5: conjugation on |n| <= 5000
+  [ok] 2: m=3 b=7: conjugation on |n| <= 5000
+  [ok] 2: m=5 b=1: conjugation on |n| <= 5000
+  [ok] 2: m=5 b=3: conjugation on |n| <= 5000
+  [ok] 2: m=5 b=5: conjugation on |n| <= 5000
+  [ok] 2: m=5 b=7: conjugation on |n| <= 5000
+  [ok] 2: m=7 b=1: conjugation on |n| <= 5000
+  [ok] 2: m=7 b=3: conjugation on |n| <= 5000
+  [ok] 2: m=7 b=5: conjugation on |n| <= 5000
+  [ok] 2: m=7 b=7: conjugation on |n| <= 5000
+  [ok] 2: m=9 b=1: conjugation on |n| <= 5000
+  [ok] 2: m=9 b=3: conjugation on |n| <= 5000
+  [ok] 2: m=9 b=5: conjugation on |n| <= 5000
+  [ok] 2: m=9 b=7: conjugation on |n| <= 5000
+  [ok] 2: m=11 b=1: conjugation on |n| <= 5000
+  [ok] 2: m=11 b=3: conjugation on |n| <= 5000
+  [ok] 2: m=11 b=5: conjugation on |n| <= 5000
+  [ok] 2: m=11 b=7: conjugation on |n| <= 5000
+leg 3: survivor sets, four rigs, k <= 13, word-first vs forward, negation identity
+  [ok] 3: (3,+1) k=1: word-first set == forward (negative reps) set, |S|=1
+  [ok] 3: (3,+1) k=2: word-first set == forward (negative reps) set, |S|=1
+  [ok] 3: (3,+1) k=3: word-first set == forward (negative reps) set, |S|=2
+  [ok] 3: (3,+1) k=4: word-first set == forward (negative reps) set, |S|=3
+  [ok] 3: (3,+1) k=5: word-first set == forward (negative reps) set, |S|=4
+  [ok] 3: (3,+1) k=6: word-first set == forward (negative reps) set, |S|=8
+  [ok] 3: (3,+1) k=7: word-first set == forward (negative reps) set, |S|=13
+  [ok] 3: (3,+1) k=8: word-first set == forward (negative reps) set, |S|=19
+  [ok] 3: (3,+1) k=9: word-first set == forward (negative reps) set, |S|=38
+  [ok] 3: (3,+1) k=10: word-first set == forward (negative reps) set, |S|=64
+  [ok] 3: (3,+1) k=11: word-first set == forward (negative reps) set, |S|=128
+  [ok] 3: (3,+1) k=12: word-first set == forward (negative reps) set, |S|=226
+  [ok] 3: (3,+1) k=13: word-first set == forward (negative reps) set, |S|=367
+  [ok] 3: (3,-1) k=1: word-first set == forward (negative reps) set, |S|=1
+  [ok] 3: (3,-1) k=2: word-first set == forward (negative reps) set, |S|=1
+  [ok] 3: (3,-1) k=3: word-first set == forward (negative reps) set, |S|=2
+  [ok] 3: (3,-1) k=4: word-first set == forward (negative reps) set, |S|=3
+  [ok] 3: (3,-1) k=5: word-first set == forward (negative reps) set, |S|=4
+  [ok] 3: (3,-1) k=6: word-first set == forward (negative reps) set, |S|=8
+  [ok] 3: (3,-1) k=7: word-first set == forward (negative reps) set, |S|=13
+  [ok] 3: (3,-1) k=8: word-first set == forward (negative reps) set, |S|=19
+  [ok] 3: (3,-1) k=9: word-first set == forward (negative reps) set, |S|=38
+  [ok] 3: (3,-1) k=10: word-first set == forward (negative reps) set, |S|=64
+  [ok] 3: (3,-1) k=11: word-first set == forward (negative reps) set, |S|=128
+  [ok] 3: (3,-1) k=12: word-first set == forward (negative reps) set, |S|=226
+  [ok] 3: (3,-1) k=13: word-first set == forward (negative reps) set, |S|=367
+  [ok] 3: (5,+1) k=1: word-first set == forward (negative reps) set, |S|=1
+  [ok] 3: (5,+1) k=2: word-first set == forward (negative reps) set, |S|=2
+  [ok] 3: (5,+1) k=3: word-first set == forward (negative reps) set, |S|=3
+  [ok] 3: (5,+1) k=4: word-first set == forward (negative reps) set, |S|=6
+  [ok] 3: (5,+1) k=5: word-first set == forward (negative reps) set, |S|=10
+  [ok] 3: (5,+1) k=6: word-first set == forward (negative reps) set, |S|=20
+  [ok] 3: (5,+1) k=7: word-first set == forward (negative reps) set, |S|=35
+  [ok] 3: (5,+1) k=8: word-first set == forward (negative reps) set, |S|=70
+  [ok] 3: (5,+1) k=9: word-first set == forward (negative reps) set, |S|=140
+  [ok] 3: (5,+1) k=10: word-first set == forward (negative reps) set, |S|=266
+  [ok] 3: (5,+1) k=11: word-first set == forward (negative reps) set, |S|=532
+  [ok] 3: (5,+1) k=12: word-first set == forward (negative reps) set, |S|=1008
+  [ok] 3: (5,+1) k=13: word-first set == forward (negative reps) set, |S|=2016
+  [ok] 3: (5,-1) k=1: word-first set == forward (negative reps) set, |S|=1
+  [ok] 3: (5,-1) k=2: word-first set == forward (negative reps) set, |S|=2
+  [ok] 3: (5,-1) k=3: word-first set == forward (negative reps) set, |S|=3
+  [ok] 3: (5,-1) k=4: word-first set == forward (negative reps) set, |S|=6
+  [ok] 3: (5,-1) k=5: word-first set == forward (negative reps) set, |S|=10
+  [ok] 3: (5,-1) k=6: word-first set == forward (negative reps) set, |S|=20
+  [ok] 3: (5,-1) k=7: word-first set == forward (negative reps) set, |S|=35
+  [ok] 3: (5,-1) k=8: word-first set == forward (negative reps) set, |S|=70
+  [ok] 3: (5,-1) k=9: word-first set == forward (negative reps) set, |S|=140
+  [ok] 3: (5,-1) k=10: word-first set == forward (negative reps) set, |S|=266
+  [ok] 3: (5,-1) k=11: word-first set == forward (negative reps) set, |S|=532
+  [ok] 3: (5,-1) k=12: word-first set == forward (negative reps) set, |S|=1008
+  [ok] 3: (5,-1) k=13: word-first set == forward (negative reps) set, |S|=2016
+  [ok] 3: m=3 k=1: S(m,-1) == negation of S(m,+1), counts 1=1
+  [ok] 3: m=3 k=2: S(m,-1) == negation of S(m,+1), counts 1=1
+  [ok] 3: m=3 k=3: S(m,-1) == negation of S(m,+1), counts 2=2
+  [ok] 3: m=3 k=4: S(m,-1) == negation of S(m,+1), counts 3=3
+  [ok] 3: m=3 k=5: S(m,-1) == negation of S(m,+1), counts 4=4
+  [ok] 3: m=3 k=6: S(m,-1) == negation of S(m,+1), counts 8=8
+  [ok] 3: m=3 k=7: S(m,-1) == negation of S(m,+1), counts 13=13
+  [ok] 3: m=3 k=8: S(m,-1) == negation of S(m,+1), counts 19=19
+  [ok] 3: m=3 k=9: S(m,-1) == negation of S(m,+1), counts 38=38
+  [ok] 3: m=3 k=10: S(m,-1) == negation of S(m,+1), counts 64=64
+  [ok] 3: m=3 k=11: S(m,-1) == negation of S(m,+1), counts 128=128
+  [ok] 3: m=3 k=12: S(m,-1) == negation of S(m,+1), counts 226=226
+  [ok] 3: m=3 k=13: S(m,-1) == negation of S(m,+1), counts 367=367
+  [ok] 3: m=5 k=1: S(m,-1) == negation of S(m,+1), counts 1=1
+  [ok] 3: m=5 k=2: S(m,-1) == negation of S(m,+1), counts 2=2
+  [ok] 3: m=5 k=3: S(m,-1) == negation of S(m,+1), counts 3=3
+  [ok] 3: m=5 k=4: S(m,-1) == negation of S(m,+1), counts 6=6
+  [ok] 3: m=5 k=5: S(m,-1) == negation of S(m,+1), counts 10=10
+  [ok] 3: m=5 k=6: S(m,-1) == negation of S(m,+1), counts 20=20
+  [ok] 3: m=5 k=7: S(m,-1) == negation of S(m,+1), counts 35=35
+  [ok] 3: m=5 k=8: S(m,-1) == negation of S(m,+1), counts 70=70
+  [ok] 3: m=5 k=9: S(m,-1) == negation of S(m,+1), counts 140=140
+  [ok] 3: m=5 k=10: S(m,-1) == negation of S(m,+1), counts 266=266
+  [ok] 3: m=5 k=11: S(m,-1) == negation of S(m,+1), counts 532=532
+  [ok] 3: m=5 k=12: S(m,-1) == negation of S(m,+1), counts 1008=1008
+  [ok] 3: m=5 k=13: S(m,-1) == negation of S(m,+1), counts 2016=2016
+  [ok] 3: nesting: S(k) mod 2^j subset of S(j) for all j < k <= 13, four rigs (so an intersection at 16 implies one at every k <= 16)
+leg 4: |b| > 1 involution on grid m in {3,5,7,9,11}, b in {1,3,5,7}
+  [ok] 4: m=3 b=1: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=3 b=3: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=3 b=5: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=3 b=7: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=5 b=1: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=5 b=3: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=5 b=5: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=5 b=7: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=7 b=1: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=7 b=3: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=7 b=5: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=7 b=7: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=9 b=1: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=9 b=3: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=9 b=5: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=9 b=7: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=11 b=1: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=11 b=3: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=11 b=5: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+  [ok] 4: m=11 b=7: S(m,-b)(k) == negation of S(m,b)(k) and |S| independent of b, k <= 11
+leg 5: m = 3 disjointness for every k = 2..13 via mod 4; k = 1 both {1}
+  [ok] 5: k=2: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=3: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=4: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=5: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=6: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=7: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=8: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=9: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=10: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=11: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=12: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k=13: (3,+1) survivors all == 3 mod 4, (3,-1) all == 1 mod 4, disjoint
+  [ok] 5: k = 1: S(3,+1)(1) == S(3,-1)(1) == {1}
+  [ok] 5: k = 1: S(5,+1)(1) == S(5,-1)(1) == {1}
+  [ok] 5: m = 3, every odd b in 1..11, k in 2..8: 3s + b == 2 mod 4 forces a single class mod 4 and S(3,b), S(3,-b) are disjoint
+leg 6: m = 5 intersection at EVERY level k = 2..13, one witness each
+  [ok] 6: k=2: |S(5,+1) & S(5,-1)| = 2 > 0 (witness class 1); sets equal? True
+  [ok] 6: k=3: |S(5,+1) & S(5,-1)| = 2 > 0 (witness class 1); sets equal? False
+  [ok] 6: k=4: |S(5,+1) & S(5,-1)| = 4 > 0 (witness class 1); sets equal? False
+  [ok] 6: k=5: |S(5,+1) & S(5,-1)| = 4 > 0 (witness class 7); sets equal? False
+  [ok] 6: k=6: |S(5,+1) & S(5,-1)| = 8 > 0 (witness class 7); sets equal? False
+  [ok] 6: k=7: |S(5,+1) & S(5,-1)| = 12 > 0 (witness class 7); sets equal? False
+  [ok] 6: k=8: |S(5,+1) & S(5,-1)| = 24 > 0 (witness class 7); sets equal? False
+  [ok] 6: k=9: |S(5,+1) & S(5,-1)| = 48 > 0 (witness class 7); sets equal? False
+  [ok] 6: k=10: |S(5,+1) & S(5,-1)| = 88 > 0 (witness class 9); sets equal? False
+  [ok] 6: k=11: |S(5,+1) & S(5,-1)| = 176 > 0 (witness class 9); sets equal? False
+  [ok] 6: k=12: |S(5,+1) & S(5,-1)| = 320 > 0 (witness class 9); sets equal? False
+  [ok] 6: k=13: |S(5,+1) & S(5,-1)| = 640 > 0 (witness class 9); sets equal? False
+leg 7: the T_{3,-1} cycle 5 -> 7 -> 10 -> 5 and its never-dip word
+  [ok] 7: orbit of 5 under T_{3,-1} is 5, 7, 10, 5
+  [ok] 7: a_j = j - floor(j/3) and 3^{a_j} > 2^j for j <= 3000 (exact)
+  [ok] 7: the three residue-class inequalities behind the closed form (j = 3t, t >= 1; j = 3t+1, 3t+2, t >= 0), t <= 2000
+  [ok] 7: class 5 mod 2^k lies in S(3,-1)(k) for every k <= 13
+  [ok] 7: class -5 mod 2^k lies in S(3,+1)(k) for every k <= 13 (the negative-start cycle of 3n+1)
+leg 8: prefix identity, rho <= 0 for b < 0, dip => descent for b = -1
+  [ok] 8: T^j(n) = (m^{a_j} n + rho_j) / 2^j exactly, |n| <= 300, j <= 12, m in {3,5,7}, b in {+-1,+-3}
+  [ok] 8: rho_L <= 0 for b = -1 on ALL words of length <= 16, m in {3,5,7}
+  [ok] 8: b = -1: the first coefficient dip forces T^j(n) < n for every n <= 20000 (m = 3)
+  [ok] 8: b = +1 control: some n <= 20000 dips in coefficient without descending (threshold not vacuous)
+leg 9: attack the involution with the WRONG maps: identity and shift
+  [ok] 9: k=8: identity map does NOT carry S(3,+1) to S(3,-1)
+  [ok] 9: k=8: shifted map s -> 2^k - s + 2 does NOT carry S(3,+1) to S(3,-1)
+  [ok] 9: k=8: m=5: identity map does NOT carry S(5,+1) to S(5,-1) (sets differ)
+  [ok] 9: k=11: identity map does NOT carry S(3,+1) to S(3,-1)
+  [ok] 9: k=11: shifted map s -> 2^k - s + 2 does NOT carry S(3,+1) to S(3,-1)
+  [ok] 9: k=11: m=5: identity map does NOT carry S(5,+1) to S(5,-1) (sets differ)
+  [ok] 9: k=13: identity map does NOT carry S(3,+1) to S(3,-1)
+  [ok] 9: k=13: shifted map s -> 2^k - s + 2 does NOT carry S(3,+1) to S(3,-1)
+  [ok] 9: k=13: m=5: identity map does NOT carry S(5,+1) to S(5,-1) (sets differ)
+ALL LEGS PASS
+python3 repro.py  1.45s user 0.01s system 96% cpu 1.520 total

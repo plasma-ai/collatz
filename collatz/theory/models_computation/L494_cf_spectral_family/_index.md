@@ -162,9 +162,11 @@ data for the
 [[research/models_computation/cf_spectral_family_l494/doors/factor_the_perron_polynomials/_index|factor_the_perron_polynomials]]
 door. Its one precision note (the L48 b-blindness citation missing from
 depends_on) is folded in. No record of that pass (subject revision, scope,
-verdict, grade) is retained, and both dependencies, L47 and L48, read tier 0 in
-the live ledger. At a9fa24a6a the card read tier 1 on that description alone.
-No Lean declaration exists for this claim in this tree.
+verdict, grade) is retained; both dependencies, L47 and L48, read tier 1 in the
+live ledger, each on the refutation review filed under its own
+`evidence/verify/refutation_review_c031baa02/` (both read tier 0 at f75ee811c).
+At a9fa24a6a the card read tier 1 on that description alone. No Lean
+declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -183,7 +185,7 @@ No Lean declaration exists for this claim in this tree.
   of an independent fresh-context refutation review naming its subject
   revision, paths and verdict, graded by a separate grader, with the
   dependencies L47 and L48 reading tier at least 1 at filing (both read
-  tier 0 in the live ledger). The pass described above has none; the
+  tier 1 in the live ledger). The pass described above has none; the
   retained checker is a leg, not a report.
 - [ ] Supply the missing periodic-vs-aperiodic comparison mechanism --
   [[research/models_computation/cf_spectral_family_l494/doors/pin_the_aperiodic_rate/_index|pin_the_aperiodic_rate]]

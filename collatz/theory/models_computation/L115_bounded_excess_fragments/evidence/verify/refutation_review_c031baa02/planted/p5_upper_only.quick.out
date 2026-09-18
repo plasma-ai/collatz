@@ -1,0 +1,22 @@
+  [ok] m = 3: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1)
+  [ok] m = 3: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+  [FAIL] m = 5: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1)
+  [FAIL] m = 5: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+  [ok] monotonicity driver 19 * 500^2 > 20 * 483^2
+  [ok] L498 constant: 65^65 / (24^24 41^41) < (1932/1000)^65, so N_3(k)/2^k <= (483/500)^k
+  [ok] exact crossing: P(18409) holds and P(18408) fails
+  [ok] certified set {2, 4, 5, 6}: recorded upper certificates below 19/10 there and only there (share base 10 num / (19 den) < 1)
+  [ok] crossing E0 = 12: first recorded lower certificate reaching the full-family rate 19/10
+  [ok] m = 3: balanced ray rides at excess 0 through k = 12 and S_0(k) = 1 at every level
+  [ok] (3, +1): unique realizing class mod 2^12 by bit lifting, 2-adic tower consistent
+  [ok] (3, -1): unique realizing class mod 2^12 by bit lifting, 2-adic tower consistent
+  [ok] m = 5: balanced ray rides at excess 0 through k = 12 and S_0(k) = 1 at every level
+  [ok] (5, +1): unique realizing class mod 2^12 by bit lifting, 2-adic tower consistent
+  [ok] (5, -1): unique realizing class mod 2^12 by bit lifting, 2-adic tower consistent
+  [ok] all-ones divergence certificates 3^12 > 2^19 and 5^7 > 2^16
+  [ok] all-ones escape level per E (least j with j - nu_m(j) > E) exists and is monotone in E, both multipliers
+  [ok] mutation probe — corrupted S-table entry is caught by the brute-force cross-check
+  [ok] mutation probe — a truncation that sheds at non-jump levels diverges from the brute-force truth
+  [ok] mutation probe — flipped balanced-ray letter breaks the excess-0 ride
+FAILURES (2 of 20 checks): m = 5: DP tables S/Shed/Esc match brute-force word enumeration at k <= 12, E <= 8 (sheds from j >= 2; ledger-base convention at j = 1), m = 5: nesting S_E <= S_(E+1) <= N_m and the exact binding threshold E >= k - nu_m(k) at every (E, k), k <= 12
+EXIT=1

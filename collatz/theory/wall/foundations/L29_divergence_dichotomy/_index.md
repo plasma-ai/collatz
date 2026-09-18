@@ -43,7 +43,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-18T04:15:00Z
+updated: 2026-09-18T07:05:00Z
 ---
 
 # theory/wall/foundations/L29_divergence_dichotomy
@@ -121,12 +121,19 @@ independent fresh-context refutation-charge review (reviewer:
 fresh-context session, Claude Fable 5.1; verdict **refutation-failed**),
 graded **PASS** with tier 1 asserted by a separately spawned
 fresh-context grader (Claude Fable 5.1); the record — report, grade,
-the reviewer's two runnable legs and the grader's spot-check — is
-retained under
+the reviewer's two runnable legs, the grader's spot-check and the
+materiality ruling on the read-set exposure — is retained under
 [[theory/wall/foundations/L29_divergence_dichotomy/evidence/verify/refutation_review_cf5c9132f/_index|evidence/verify/refutation_review_cf5c9132f/]],
 and this card records the tier citing that grade, asserting none of its
-own. The review re-derived all four clauses (including the reverse
-inclusion of (iii) and the index-escape step of (iv)), reran the
+own. Through a defect in the commissioning extraction, since repaired
+(the extraction now ends at the Conventions paragraph), the reviewer's
+frozen extraction also carried this card's Area frame, Standing, Roadmap
+and Research text as it stood at cf5c9132f, including the then-Standing
+paragraph's account of an earlier, unretained review; a separately
+spawned fresh-context grader (Claude Fable 5.1) ruled that exposure
+immaterial on a content test filed with the review record, and the
+acceptance stands. The review re-derived all four clauses (including the
+reverse inclusion of (iii) and the index-escape step of (iv)), reran the
 evidence green in both modes with seven of eight planted controls
 caught (the eighth a weakening, expected to pass), and pressed seven
 attack legs without refutation — pigeonhole and liminf; compactness and
@@ -145,8 +152,8 @@ confirmed by the grade). This filing also changed this card's `tier:`
 line and its body from **Standing** onward and `evidence/_index.md`
 (its `verify/` link row and `updated:` stamp only), and added the
 `evidence/verify/` pages; the tier attaches to the bytes at cf5c9132f.
-This standing rests on that graded review alone; no other record is
-retained under `evidence/verify/`.
+This standing rests on that graded review and the materiality ruling
+filed with it; no other record is retained under `evidence/verify/`.
 
 ## Roadmap
 
@@ -154,7 +161,8 @@ retained under `evidence/verify/`.
   the whole statement at cf5c9132f, graded PASS with tier 1 asserted by
   a separate grader, is retained under
   `evidence/verify/refutation_review_cf5c9132f/` with the report, the
-  grade, the reviewer's two runnable legs and the grader's spot-check.
+  grade, the reviewer's two runnable legs, the grader's spot-check and
+  the materiality ruling on the read-set exposure.
 - [x] Machine evidence green in quick and full modes; the unbounded
   horn has no computational shadow (no divergent orbit is known) — for
   (ii)-(iv) the warrant is the proof.

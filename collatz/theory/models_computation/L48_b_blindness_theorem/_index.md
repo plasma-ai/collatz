@@ -50,10 +50,10 @@ statement: |
   descent -- the threshold layer, not the survival layer, is where
   +1 vs -1 lives. [map: shortcut cousin family T_{m,b}]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L47]
 created: 2026-07-23T17:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T07:10:00Z
 ---
 
 # theory/models_computation/L48_b_blindness_theorem
@@ -143,21 +143,52 @@ the class descent; (iii) is a direct computation plus the b = -1
 threshold vacuity. Machine evidence green in quick and full modes.
 The consequence clause of (iii) is a meta-statement about what
 survival-derived proofs can establish, not an orbit statement; it is
-stated as such. Author-recorded at tier 0. An independent
-fresh-context refutation review is described here as having
-machine-checked the clause (ii) involution on a grid well beyond the
-page's own legs (m in {3, 5, 7, 9, 11} times b in {1, 3, 5, 7},
-k in {1, 2, 3, 6, 10, 12} -- the |b| > 1 involution had never been
-machine-run), confirmed the m = 3 mod-4 split and disjointness
-through k = 13, re-derived the T_{3,-1} cycle and its never-dip
-prefix to k = 999 with an independent implementation plus the exact
-periodic argument, audited the conjugation identity on both
-branches, and confirmed the k = 999 evidence leg is a genuine
-runtime re-derivation (no stored artifacts) -- and found nothing; no
-report, grade or verification record of that review is retained in
-this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`.
-No Lean declaration exists for this claim in this tree.
+stated as such. Tier 1 on a filed record: the whole statement, proof
+and evidence at revision c031baa02 were reviewed by an independent
+fresh-context refutation-charge review (reviewer: fresh-context
+session, Claude Fable 5.1), verdict **refutation-failed** -- every
+mathematical sentence of (i), (ii) and (iii) survived re-derivation
+and counterexample search: the clause (ii) involution on a grid the
+page's own legs do not cover (m in {3, 5, 7, 9, 11} times b in
+{1, 3, 5, 7} against -b, k <= 11) by a word-first reproduction
+structurally disjoint from the evidence's forward walk, the m = 3
+mod-4 split and disjointness at each k = 2..13, the never-dipping
+cycle by its closed-form word and exact inequalities, the b = -1
+vacuity, the author evidence rerun in both modes and five planted
+controls each caught -- with six findings, none a counterexample or
+an unproved load-bearing step; graded **PASS** by a separately spawned
+fresh-context grader (Claude Fable 5.1), whose own re-derivations and
+third-route spot-check confirmed the verdict. The record is retained
+under
+[[theory/models_computation/L48_b_blindness_theorem/evidence/verify/refutation_review_c031baa02/_index|evidence/verify/refutation_review_c031baa02/]].
+The grade asserts tier 1 under the accepted-together ordering rule,
+because the one load-bearing premise,
+[[theory/models_computation/L47_survival_sturmian_cocycle/_index|L47]],
+read tier 0 at grading: the acceptance took effect once L47 stood at
+tier 1 on its own filed record, which this landing met in the order
+L47, L48 (L498, L497 and L115 follow); the L47 card records the first
+place and this card the second. This card cites the grade
+(`grade.md`) and the report (`report.md`) and asserts no tier of its
+own. Should L47 be refuted or return to open, this claim becomes
+stale; should it later fall to tier 0 only for want of a retained
+record, the acceptance stays in force and this card discloses the
+premise's live standing. Two qualifications the grade requires next
+to the tier record, the frozen statement bytes kept: the consequence
+sentence of (iii) has as its exact verified content that every
+function of the L47 survival data is b-independent and T_{3,-1} has
+a positive never-dipping cycle that misses 1, so no property of that
+data can imply "every positive orbit of T_{3,+1} reaches 1" by an
+inference valid for all odd b -- "decide" is to be read as
+"establish", a survival-only disproof not being excluded by this
+argument; and "a first coefficient dip forces descent" holds for
+n >= 1, the threshold layer's domain and what the proof states, with
+n = 0 and n = -1 the boundary witnesses on Z. The statement's
+"machine-checked, k = 2..13" for the m = 5 overlap names a per-level
+check that `evidence/main.py` does not perform (its leg C tests
+k = KSET only, 16 in full mode and 11 in quick mode, which implies
+the lower levels by nesting of the survivor sets); the filed
+`repro.py` leg 6 is the per-level machine check at exactly
+k = 2..13. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
@@ -165,10 +196,19 @@ No Lean declaration exists for this claim in this tree.
   by inspection, the class-level negation involution with the m = 3
   disjointness, and the honest-consequence fence with the
   threshold-layer vacuity argument.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; the review this card describes left none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c031baa02/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, attacks and verdict refutation-failed, the
+  reviewer's legs and planted controls with recorded outputs, the
+  grader's spot-check, and the grade PASS by a grader distinct from
+  author and reviewer, whose acceptance took effect once L47 stood at
+  tier 1, in the order L47, L48.
+- [ ] The review's wording repairs, each an edit to a reviewed byte
+  that refreezes the statement and is to be disclosed on the standing
+  line when made: the exact content of (iii)'s consequence sentence
+  (Finding 1), "machine-checked, k = 2..13" for the m = 5 overlap
+  (Finding 2), and the n >= 1 hypothesis of the descent sentence
+  (Finding 5); the qualifications stand in Standing meanwhile.
 - [x] Machine evidence green in both modes; label discipline for the
   "b-blind" reading stated and binding on the cluster.
 - [ ] The scope boundary against the spine-side certificate-level kill (L143)

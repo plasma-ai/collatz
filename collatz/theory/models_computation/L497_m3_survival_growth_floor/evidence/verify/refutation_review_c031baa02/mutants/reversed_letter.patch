@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/reversed_letter.py
+@@ -125,7 +125,7 @@
+     for c_neg in idx:
+         w = tuple(
+             1 if (i - 1 + c_neg == -1
+-                  or cmp_points(m, i - 1 + c_neg, -1, cache) > 0) else 0
++                  or cmp_points(m, i - 1 + c_neg, -1, cache) < 0) else 0
+             for i in range(1, L + 1))
+         blocks.append(w)
+     return blocks

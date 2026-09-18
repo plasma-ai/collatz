@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ mutants/backward_swapped.py
+@@ -158,7 +158,7 @@
+     L = len(block)
+     u = [1] * (L + 1)
+     for ch in reversed(block):
+-        if ch == 0:
++        if ch == 1:
+             u = [u[e] + (u[e + 1] if e + 1 <= L else 0)
+                  for e in range(L + 1)]
+         else:

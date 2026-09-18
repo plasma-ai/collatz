@@ -1,0 +1,58 @@
+== Route 1: N3(k) by state DP vs raw enumeration (k <= 20) ==
+  [ok] state DP == raw enumeration for k = 1..20 -- dp=[1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734] brute=[1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734]
+  N3(1..14) = [1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734]
+  N3(600)   has 169 decimal digits
+== Route 2: nu3 by log+correction; Beatty floor ==
+  [ok] 65 nu3(k) >= 41 k + 1 for k <= 100000 -- min slack 1 at k=[19, 84]
+  min of 65 nu3(k) - 41 k over k <= 100000: 1 at k = [19, 84] (nu3(19) = 12)
+  [ok] floor attained with equality at k = 19 (nu3(19) = 12)
+  [ok] control: 42 in place of 41 FAILS -- first failing k = [11, 14, 19]
+  first k with 65 nu3(k) < 42 k + 1: [11, 14, 19, 22, 25]
+== Route 3: the integer inequalities, two primitives ==
+  [ok] I1 3^41 < 2^65 (big int)
+  [ok] I2 65^65 < 2^65 24^24 41^41 (big int)
+  [ok] (19319/10000)^65 < R (big int)
+  [ok] R < (1932/1000)^65 (big int)
+  [ok] control: 3^42 < 2^65 is FALSE
+  [ok] control: 3^41 < 2^64 is FALSE
+  [ok] control: (19320/10000)^65 < R is FALSE (interval is 4-digit sharp above)
+  [ok] control: R < (19319/10000)^65 is FALSE
+  [ok] I1 by decimal logs: 65 ln2 - 41 ln3 > margin -- 1.146290100395e-2
+  [ok] I2 by decimal logs: 65 ln2 - lnR > margin -- 2.249140856407e+0
+  [ok] lower endpoint by decimal logs -- 2.667529924965e-3
+  [ok] upper endpoint by decimal logs -- 6.969463821092e-4
+  r3 = R^(1/65) ~ 1.9319792847201307337801992729
+  r3/2 ~ 0.9659896423600653668900996364   (966/1000 - r3/2 ~ 0.000010357639)
+  log_3 2 - 41/65 ~ 0.000160522802
+  [ok] r3 == 2^H(41/65) (decimal, 1e-100)
+  entropy floor 2^H(log_3 2) ~ 1.931813106466875447 < r3 ~ 1.931979284720130733
+== Route 4: tilt identity, minimizer, direction control ==
+  [ok] (1+t)^65 / t^41 == R exactly
+  [ok] 41/24 == theta/(1-theta) for theta = 41/65
+  [ok] f(41/24) below f at +-1% (minimizer sanity)
+  [ok] tilt bound at t = 41/24, k = 19, A = 12
+  [ok] (1+t)^k >= t^nu3(k) * tail(k) for k <= 600 at t = 41/24
+  [ok] f(t) > 2 on t in {0.5, 0.9, 0.99} (t < 1 bound is weaker than 2^k)
+== Route 5: the chain for k <= 600, exactly ==
+  [ok] (a) N3(k) <= tail(k) for k <= 600
+  [ok] (b) N3(k)^65 <= R^k for k <= 600
+  [ok] (b) is strict for every k <= 600
+  [ok] consequence N3(k)/2^k < (966/1000)^k for k <= 600
+  [ok] tail(k)^65 < R^k for k <= 600 (Steps 2-4 output)
+  k with N3(k) == tail(k): [1, 2]
+  k=   1: log10(R^k/N3^65) = 18.5901602,  N3(k)^(1/k) ~ 1,  tail(k)^(1/k) ~ 1
+  k=  19: log10(R^k/N3^65) = 81.7859387,  N3(k)^(1/k) ~ 1.65874273,  tail(k)^(1/k) ~ 1.82720918
+  k=  65: log10(R^k/N3^65) = 123.514384,  N3(k)^(1/k) ~ 1.80621020,  tail(k)^(1/k) ~ 1.86939573
+  k= 100: log10(R^k/N3^65) = 137.763214,  N3(k)^(1/k) ~ 1.83995891,  tail(k)^(1/k) ~ 1.88903277
+  k= 300: log10(R^k/N3^65) = 179.010981,  N3(k)^(1/k) ~ 1.89156998,  tail(k)^(1/k) ~ 1.91515606
+  k= 600: log10(R^k/N3^65) = 206.324740,  N3(k)^(1/k) ~ 1.90858755,  tail(k)^(1/k) ~ 1.92292050
+== Route 6: probe of the commentary sentence (improvement w/o prefix structure) ==
+  [ok] 3^306 < 2^485 (I1-analog for the finer convergent)
+  [ok] 485 nu3(k) >= 306 k + 1 for k <= 100000 -- min slack 1
+  [ok] r' = R'^(1/485) < r3 (strict improvement by the same mechanism) -- r'=1.93181509375674 r3=1.93197928472013
+  r' ~ 1.93181509375674  r3 ~ 1.93197928472013  floor ~ 1.93181310646687
+  [ok] N3(k)^485 <= R'^k for k < 200 (consistency)
+
+ALL REVIEWER CHECKS PASS
+python3 independent.py  68.13s user 0.34s system 96% cpu 1:10.66 total
+exit=0

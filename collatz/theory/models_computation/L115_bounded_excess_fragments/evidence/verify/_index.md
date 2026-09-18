@@ -2,12 +2,13 @@
 name: theory/models_computation/L115_bounded_excess_fragments/evidence/verify
 desc: |
   Independent verification records for L115: refutation_review_a9fa24a6a/
-  holds the fresh-context refutation-charge review at a9fa24a6a (verdict
-  refuted-as-stated on clause (ii)'s upper implication over num/den > 2;
-  grade PASS, no tier), which the clause (ii) repair answers;
-  refutation_review_609646933/ holds the second review, of the repaired
-  statement (verdict refutation-failed; grade WITHHELD on part (e) alone, no
-  tier asserted), which the statement-surface repairs answer.
+  (verdict refuted-as-stated on clause (ii); grade PASS, no tier), answered
+  by the clause (ii) repair;
+  refutation_review_609646933/ (the repaired statement; verdict
+  refutation-failed; grade WITHHELD on part (e) alone, no tier), answered
+  by the statement-surface repairs; refutation_review_c031baa02/ (the
+  statement as it now stands; verdict refutation-failed; grade PASS, tier 1
+  in force), which the claim's tier 1 cites.
 tags: []
 sources: []
 created: 2026-09-18T02:00:00Z
@@ -34,6 +35,14 @@ by role and model, with the reviewer's independent leg, the grader's
 spot-check and both recorded outputs; the record the clause (ii) repair
 answers.
 
+[[theory/models_computation/L115_bounded_excess_fragments/evidence/verify/refutation_review_c031baa02/_index|refutation_review_c031baa02/]]: Third refutation-charge whole-claim review of L115 at c031baa02: the
+reviewer's report (verdict refutation-failed; seven findings, none a
+counterexample or an unsupported load-bearing step) with eight runnable
+legs and eight planted controls, and the separate grader's grade (PASS;
+tier 1 once L47, L497 and L498 stand at tier 1, promoted before L115),
+both by fresh-context sessions; the condition met at this landing in the
+order L47, L48, L498, L497, L115; the record L115's tier 1 cites.
+
 ***
 
 The verification lane for L115. `refutation_review_a9fa24a6a/` is the
@@ -47,7 +56,16 @@ changed. `refutation_review_609646933/` is the record of the second graded
 fresh-context review, of the repaired statement as it stood at `609646933`:
 verdict refutation-failed, grade WITHHELD on contract part (e) alone because
 L47, L497 and L498 read tier 0, no tier asserted; its filing page records the
-statement-surface repairs it prompted, made at its filing, so the statement
-as it now stands is again unreviewed. Neither record asserts a tier: the
-claim is author-recorded until a review of the statement as it now stands is
-filed here with a grade that warrants one.
+statement-surface repairs it prompted, made at its filing.
+`refutation_review_c031baa02/` is the record of the third graded
+fresh-context review, of the statement as it now stands, at `c031baa02`:
+verdict refutation-failed, grade PASS with tier 1 asserted effective once
+L47, L497 and L498 stood at tier 1 with no stale mark, each promoted before
+L115; its filing page records that condition met at its landing in the order
+L47, L48, L498, L497, L115, the extraction's exposure of card-body sections
+and the grader's ruling that it was immaterial, the dependency rows as read
+and as live, the reviewer's eight legs with their rerun lines, and the eight
+planted controls filed as patches with their reconstruction. The first two
+records assert no tier; the third is the acceptance the claim's tier 1
+cites, and the reviewed text is the current text of the statement field, the
+Conventions paragraph, the proof and the evidence.
