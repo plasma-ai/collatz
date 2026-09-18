@@ -109,7 +109,7 @@ change the formula.
 If every lift bit from `r` through the next run's exit is zero, then
 `α_r+1 = 2^d m`, `α_{r'}+1 = 2^{d'}m'` with `m, m'` odd and
 `m'2^{d'+g} = 3^d m + (2^g − 1)` — THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, via
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, via
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](D)) for the
 truncated endpoint. This is the exact all-zero face; it is NOT an
 exclusion.
@@ -175,7 +175,7 @@ three legs beside it, each writing into `evidence/output/`:
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](C)/(E) and
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]/THEOREM U are
-consumed at ledger tier 0. The transport/digit identities on
+consumed at ledger tier 1. The transport/digit identities on
 [[research/spine_potential/no_divergent_orbit_l529/leads/all_low_endpoint_transport/_index|all_low_endpoint_transport]]
 (tier 0, outside this authoring subtree) and on
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (tier 0) INFORM only

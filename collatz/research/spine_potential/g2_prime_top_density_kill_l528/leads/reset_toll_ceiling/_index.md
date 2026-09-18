@@ -227,7 +227,7 @@ none of the live three is re-deriving the ceiling:
    conjecture is posed, not proved, on that lead.
 2. **~~A lower bound on the even-bank product `P`~~ — CLOSED: the bank is
    ledger-decided.** The lower side is now claimed (the reset-toll floor term
-   `u_j ≥ (1/2)·2^{g_j}/A_j` is L379's filed f-bracket — tier 0, carried in
+   `u_j ≥ (1/2)·2^{g_j}/A_j` is L379's filed f-bracket — tier 1, carried in
    L379's own row — in these coordinates, sharper at `g = 1`), and it gains
    nothing here for three independent reasons. (i) **Sign:** the bank enters
    this page's ceiling as positive slack — `1 < 2^{ΣQ − S1}·P^3` with

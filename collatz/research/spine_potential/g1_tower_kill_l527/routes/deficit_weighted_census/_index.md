@@ -46,7 +46,7 @@ L527-specific consumer composes with the terrain fence
 
 Vocabulary: L601's cylinder machinery (`R_N`, `ν(w) = lim R_N`), the
 word/residue bijection on L30(ii) (tier 0), THEOREM U on
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0, hop
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, hop
 identity), the deficit `δ_2(w, N) = N − bitlen(R_N)`.
 
 ## The chain

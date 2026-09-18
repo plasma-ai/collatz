@@ -62,7 +62,7 @@ python3 sweep.py --smoke    # small box smoke test (seconds)
 
 ## Consumption (tiers read live)
 
-L379 THEOREM U (tier 0, identity re-verified per hop), L591 (A.4)/(C.2)
+L379 THEOREM U (tier 1, identity re-verified per hop), L591 (A.4)/(C.2)
 constants as filed (tier 0, consumed as printed, never sampled), L328
 EIM(14.3, 360, 1) (tier 1, consumed through the safe rational chain),
 L580(b) bridge identity shape (tier 0, re-verified exactly per window),

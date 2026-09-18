@@ -47,10 +47,10 @@ statement: |
   exits infinitely often; arbitrarily long finite near-critical stretches
   remain possible on divergent orbits.) [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L379, L577, L579, L428]
 created: 2026-07-30T02:55:00Z
-updated: 2026-09-18T04:30:00Z
+updated: 2026-09-18T06:03:08Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2
@@ -99,25 +99,23 @@ Exit density is not claimed and remains the open supply side.
 
 [_proof.md](_proof.md) is short: R-1 is one substitution plus the cofactor
 law's one-line derivation from THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0,
-author-recorded, fenced); R-2 is the witness bracket, a non-increasing
-positive-integer tail, and L579(iv). `evidence/main.py` runs the two probes
-carried from the door — `bar_currency_witness.py` (the witness family's exact
-bracket and pd flags, exact-integer certificates printed per row) and
-`exit_price_probe.py` at its default census bounds — and requires R-1's
-full-corpus census counts to reproduce exactly (1,888,645 anchor hops, zero
-violations, the exit classification, a firing wrong-divisor mutation). The
-statement's census clause asserts exactly what this run regenerates and nothing
-beyond it.
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1,
+fenced); R-2 is the witness bracket, a non-increasing positive-integer tail,
+and L579(iv). `evidence/main.py` runs the two probes carried from the door —
+`bar_currency_witness.py` (the witness family's exact bracket and pd flags,
+exact-integer certificates printed per row) and `exit_price_probe.py` at its
+default census bounds — and requires R-1's full-corpus census counts to
+reproduce exactly (1,888,645 anchor hops, zero violations, the exit
+classification, a firing wrong-divisor mutation). The statement's census
+clause asserts exactly what this run regenerates and nothing beyond it.
 
 ## Current standing
 
-Proved as repaired, author-recorded at tier 0, with a graded independent
-review on file whose tier-1 acceptance was written conditional on its
-premises' tiers, so the condition governs and the acceptance stays out of
-force while two of the named premises read tier 0. Two fresh-context reviews
-of the repaired statement at subject revision bfff36c3 are retained under
-this claim's `evidence/verify/`. The first,
+Proved as repaired, tier 1 on a graded independent review whose acceptance,
+written conditional on its premises' tiers, is in force from this landing;
+the card cites the grade and asserts no tier of its own. Two fresh-context
+reviews of the repaired statement at subject revision bfff36c3 are retained
+under this claim's `evidence/verify/`. The first,
 [[theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle1/_index|refutation_review_bfff36c3_cycle1/]],
 is a focused record carrying no tier: the reviewer (fresh-context session,
 Claude Fable 5.1) returned refutation-failed, and the grader (separately
@@ -140,28 +138,40 @@ grader (separately spawned fresh-context session, Claude Fable 5.1;
 bfff36c3, "both parts, R-1 outright and R-2 as the explicit conditional on
 L579(iv) the statement carries", on the condition that L379, L577 and L579
 read proved at tier 1 with no stale mark at filing. At filing L577 and L579
-so read, but L379 -- THEOREM U, load-bearing for both parts -- reads tier 0
+so read, but L379 -- THEOREM U, load-bearing for both parts -- read tier 0
 (lowered by 5155ab64 for want of a retained record of its own; at bfff36c3
-it read tier 1), and L579 now reads tier 0 as well (lowered for want of a
-retained record of its own; at a9fa24a6a it read tier 1). The grade was
-written conditional on those tiers, so the condition governs: the
-acceptance stays out of force while the named premises L379 and L579 read
-tier 0, and the row stays author-recorded until both return to tier at
-least 1 or a separate decision record rules; the filing page records the
-rows read. The reviewed text is the current
-text of the statement: the statement field is
+it read tier 1), and d27d5376c then lowered L579 to tier 0 on the same
+ground (at a9fa24a6a it read tier 1). The grade was written conditional on
+those tiers, so the condition governed: the acceptance stayed out of force
+and the row author-recorded through 44a692135; the filing page records the
+rows read. The condition is met at this landing. L379 reads tier 1 on the
+regrade of its refutation-charge review at subject a9fa24a6a, filed under
+its card at
+`collatz/theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review_a9fa24a6a/`
+(promoted in the order L328, L376, L379); L579 reads tier 1 on the blind
+re-review at subject 0633fa431 (verdict refutation-failed), filed under its
+card at
+`collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/`
+with its grade's conversion condition met in the same landing, in the order
+L29, L379, L579; L577 reads tier 1 on its own record. So the acceptance is
+in force in the order L577, L579, then L594, recorded here and on the
+cycle-2 filing page, and this row stands at tier 1 citing `grade.md`. The
+reviewed text is the current text of the statement: the statement field is
 unchanged since bfff36c3 (the lowering commit 5155ab64 changed only
 standing prose and one tier gloss); `_proof.md` differs from the reviewed
 text only in the L379 tier gloss of its Setting line, which 5155ab64
-changed. The reviewer's Findings 2-4 (wording repairs) are not applied; any
-such edit is a new revision. Flagged, not changed: `depends_on` lists L428
-although the proof re-derives the cofactor law it cites from THEOREM U, so
-the edge is attribution only, not a consumed premise (the grader's flag and
-the first cycle's finding 3). The statement's gloss "L379, tier 1" records
-the ledger as it stood when the statement was filed; L379 is consumed at
-the standing on its own card. Row citations read live tiers: L379
-author-recorded at tier 0 (fenced to hop identities), L577 tier 1, L579
-tier 0 (at a9fa24a6a it read tier 1), L428 open (attribution).
+changed to read L379 as author-recorded -- the gloss records the ledger as
+5155ab64 read it and is left as written, L379 being consumed at the
+standing on its own card. The reviewer's Findings 2-4 (wording repairs) are
+not applied; any such edit is a new revision. Flagged, not changed:
+`depends_on` lists L428 although the proof re-derives the cofactor law it
+cites from THEOREM U, so the edge is attribution only, not a consumed
+premise (the grader's flag and the first cycle's finding 3). The
+statement's gloss "L379, tier 1" records the ledger as it stood when the
+statement was filed and reads so again. Row citations read live tiers:
+L379 tier 1 (fenced to hop identities; tier 0 from 5155ab64 through
+44a692135), L577 tier 1, L579 tier 1 (tier 0 from d27d5376c through
+44a692135; at a9fa24a6a it read tier 1), L428 open (attribution).
 
 History, kept for the record and not the warrant for the current text.
 The pre-repair card was reviewed twice, both reports only in git history
@@ -193,8 +203,10 @@ the counts the committed evidence regenerates (the full-corpus identity
 census and the firing mutation control), labeled as such. L579's repaired
 card has since survived the post-repair verification's isolated blind pass
 refutation-failed; no report or grade of that pass is retained, so L579
-reads tier 0 (read live; at a9fa24a6a it read tier 1). The consequence
-sentence is pinned to its colon clause's narrow reading in the statement.
+read tier 0 from d27d5376c through 44a692135 (at a9fa24a6a it read tier
+1); it reads tier 1 on the blind re-review at subject 0633fa431 filed under
+its own card. The consequence sentence is pinned to its colon clause's
+narrow reading in the statement.
 
 ## Roadmap
 
@@ -216,13 +228,12 @@ sentence is pinned to its colon clause's narrow reading in the statement.
   record of standing (verdict refutation-failed; grade PASS asserting tier
   1, R-1 outright and R-2 as the explicit conditional on L579(iv)), with
   the reviewer's legs as runnable files.
-- [ ] Tier 1 in force: the grade was written conditional on L379, L577 and
+- [x] Tier 1 in force: the grade was written conditional on L379, L577 and
   L579 reading proved at tier 1 with no stale mark, so the condition
-  governs; L379 reads tier 0 in the live ledger, as it did at filing, and
-  L579 reads tier 0 since its own lowering (at a9fa24a6a it read tier 1), so
-  the acceptance stays out of force while they read tier 0 and the row stays
-  author-recorded until both return to tier at least 1 (or a separate
-  decision record rules).
+  governs; all three read so on retained records (L379's regrade and L579's
+  re-review filed under their own cards in the landing that set this row to
+  tier 1), and the row stands at tier 1 citing the cycle-2 grade, in the
+  order L577, L579, then L594.
 - [ ] Reconcile `depends_on`: L428 is attribution only (the proof
   re-derives the cofactor law from THEOREM U); drop it to bare-id prose or
   document a substantive consumption.

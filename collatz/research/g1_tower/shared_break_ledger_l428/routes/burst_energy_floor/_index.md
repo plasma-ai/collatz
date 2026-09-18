@@ -35,7 +35,7 @@ is closed with the TENDING quantifier consumed there.**
 
 Lens: R (certified `dist(D·L3, Z)` floors from the continued fraction of
 `L3 = log2 3`) vs Z_2 (the block depth word); transfer identity the block
-telescope of L579(vi) composed through THEOREM U (L379, tier 0, fenced to
+telescope of L579(vi) composed through THEOREM U (L379, tier 1, fenced to
 the hop identity); sign-site: accumulated carry positivity `ε_C > 0`
 one-sides every per-block display (each block cost `B + W/X ≥ F(D)`,
 `F(D) = ln2·dist(D·L3, Z)`, is a genuine cost, not an absolute value,

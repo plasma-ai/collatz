@@ -142,7 +142,7 @@ verbatim, never restated),
 bracket, cited), [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]
 (the `D3`/pd definitions), and
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U
-(tier 0, author-recorded, fenced to the hop identity). L29(i) enters (d)'s
+(tier 1, fenced to the hop identity). L29(i) enters (d)'s
 divergent-orbit qualification as a bare-id read. `evidence/main.py` is
 an independent implementation checking (a)–(g) in exact integers with
 four mutation controls, every `Q_i = 0` anchor included — plus-lane
@@ -165,10 +165,12 @@ ONLY fence; (2) the load-bearing imports — L577(A),(B),(D),(E),
 L578(a)–(d), L579(vi) — then stood below independent verification,
 so parts (b), (c) and (d) inherited provisional standing (the
 propagation rule, disclosed loud; promotion is not this card's to
-make); L577 reads tier 1 in the live ledger, while L578 and L579
-read tier 0 (author-recorded, each for want of a retained record of
-its own; at a9fa24a6a they read tier 1), so parts (c) and (d) still
-inherit provisional standing from them. The
+make); L577 reads tier 1 in the live ledger, and L579 has since
+returned to tier 1 on the record filed under its
+`evidence/verify/refutation_review_0633fa431/`, while L578 reads
+tier 0 (author-recorded, for want of a retained record of its own;
+at a9fa24a6a it read tier 1), so part (c) still inherits provisional
+standing from it. The
 plus-lane package (a)–(h) itself — the `Q = 0` fence, the seed-27
 tie, the all-anchor predecessor convention, and the exact score/bank
 algebra included — survived the pass's attacks at full strength. The
@@ -205,10 +207,12 @@ promotes.
 - [ ] The L577/L578/L579 foundations at independent verification: all
   three went through the batch pass; L577 reads tier 1 in the live
   ledger, so part (b) no longer inherits provisional standing from it,
-  while L578 and L579 read tier 0 (no report or grade of that pass is
-  retained under their `evidence/verify/`; at a9fa24a6a they read
-  tier 1), so parts (c) and (d) inherit provisional standing from them
-  until their records are retained.
+  and L579 reads tier 1 on the record filed under its
+  `evidence/verify/refutation_review_0633fa431/`, so part (d) no longer
+  inherits provisional standing from it either, while L578 reads tier 0
+  (no report or grade of that pass is retained under its
+  `evidence/verify/`; at a9fa24a6a it read tier 1), so part (c)
+  inherits provisional standing from it until its record is retained.
 
 **Next:**
 

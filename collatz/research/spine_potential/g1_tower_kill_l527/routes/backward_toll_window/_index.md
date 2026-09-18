@@ -253,7 +253,7 @@ law, any quantifier — key nothing: the κ-family satisfies healthy
 quadratic depth-sum floors while its pinch fails, because the coverage
 consumption is the MARGIN, in which the bank is irreducible (over the
 structural laws the bank scale is a free parameter). The exact identity,
-one line per hop from (U) summed (L579(vi)'s telescope, tier 0):
+one line per hop from (U) summed (L579(vi)'s telescope, tier 1):
 
     margin(i, s) := α·(Φ(i) − Φ(s)) − log₂ m_i
                   = Φ(i) − α·Φ(s) + G(i) + d_i − d_0 − log₂ m_0 − Σ_{j<i} ε_j,

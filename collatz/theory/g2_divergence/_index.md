@@ -680,8 +680,8 @@ L547, L548, L557, L561 and L562, whose cards describe an independent review
 of which no report, and no grade by a grader shown distinct from the
 author, is retained, until a record is filed; and L647, whose graded
 fresh-context review is retained under its `evidence/verify/` but whose
-tier-1 acceptance is not in force while three of its premises (L115, L325
-and L379) read tier 0. Eight of the one hundred one — L343, L533,
+tier-1 acceptance is not in force while two of its premises (L115 and
+L325) read tier 0. Eight of the one hundred one — L343, L533,
 L534, L547, L548, L557, L561 and L562 — read tier 1 at a9fa24a6a and are
 lowered for want of such a record.
 What stands, taken together: exact structure theory of the bad set

@@ -104,8 +104,8 @@ obstruction record leans on the narrow wall: CGN's death on
 [[research/spine_potential/g1_tower_kill_l527/doors/break_ledger_rate/_index|the
 break_ledger_rate door]] cites this family as the algebraic core of its
 refutation. The construction consumes
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 0,
-author-recorded, fenced) and the cofactor law machinery of
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U (tier 1,
+fenced) and the cofactor law machinery of
 [[theory/g1_tower/L428_shared_break_ledger/_index|L428]], plus the certificate
 `2^5 > 3^3`; the scope fence is part of the claim — a LOCAL family, no
 global pd, no divergence, no chaining.

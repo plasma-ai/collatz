@@ -352,7 +352,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L376 | [no u1 return pw](theory/g1_tower/L376_no_u1_return_pw/_index.md) | g1_tower | proved | 1 |  |
 | L377 | [u1 residual collapse](theory/g1_tower/L377_u1_residual_collapse/_index.md) | g1_tower | proved | 0 |  |
 | L378 | [consecutive germ empty](theory/g1_tower/L378_consecutive_germ_empty/_index.md) | g1_tower | proved | 0 |  |
-| L379 | [break rewrite dissolved](theory/g1_tower/L379_break_rewrite_dissolved/_index.md) | g1_tower | proved | 0 |  |
+| L379 | [break rewrite dissolved](theory/g1_tower/L379_break_rewrite_dissolved/_index.md) | g1_tower | proved | 1 |  |
 | L380 | [theorem nd](theory/g1_tower/L380_theorem_nd/_index.md) | g1_tower | proved | 0 |  |
 | L381 | [u2 collar](theory/g1_tower/L381_u2_collar/_index.md) | g1_tower | proved | 0 |  |
 | L393 | [exact factorization](theory/g2_divergence/L393_exact_factorization/_index.md) | g2_divergence | proved | 0 |  |
@@ -431,7 +431,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L576 | [uniform area2 exclusion](theory/g0_cycles/L576_uniform_area2_exclusion/_index.md) | g0_cycles | open |  |  |
 | L577 | [anchor clearance reduction](theory/g1_tower/L577_anchor_clearance_reduction/_index.md) | g1_tower | proved | 1 |  |
 | L578 | [clearance financing cap](theory/g1_tower/L578_clearance_financing_cap/_index.md) | g1_tower | proved | 0 |  |
-| L579 | [bounded recycling exclusion](theory/g1_tower/L579_bounded_recycling_exclusion/_index.md) | g1_tower | proved | 0 |  |
+| L579 | [bounded recycling exclusion](theory/g1_tower/L579_bounded_recycling_exclusion/_index.md) | g1_tower | proved | 1 |  |
 | L580 | [bounded bank sunit exclusion](theory/g1_tower/L580_bounded_bank_sunit_exclusion/_index.md) | g1_tower | proved | 0 |  |
 | L581 | [supercritical count escape](theory/g2_divergence/div/L581_supercritical_count_escape/_index.md) | g2_divergence | proved | 0 |  |
 | L582 | [finite word convergent completion](theory/g2_divergence/div/L582_finite_word_convergent_completion/_index.md) | g2_divergence | proved | 2 | `Collatz.L582.claim` |
@@ -444,7 +444,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L591 | [linear forms import row](theory/g1_tower/L591_linear_forms_import_row/_index.md) | g1_tower | proved | 0 |  |
 | L592 | [moving threshold bridge height](theory/g1_tower/L592_moving_threshold_bridge_height/_index.md) | g1_tower | proved | 0 |  |
 | L593 | [first attainer financing law](theory/g1_tower/L593_first_attainer_financing_law/_index.md) | g1_tower | proved | 0 |  |
-| L594 | [exit regime r1 r2](theory/g1_tower/L594_exit_regime_r1_r2/_index.md) | g1_tower | proved | 0 |  |
+| L594 | [exit regime r1 r2](theory/g1_tower/L594_exit_regime_r1_r2/_index.md) | g1_tower | proved | 1 |  |
 | L595 | [pd pair three log exclusion](theory/g1_tower/L595_pd_pair_three_log_exclusion/_index.md) | g1_tower | proved | 0 |  |
 | L596 | [coset minimum duality lemma](theory/g1_tower/L596_coset_minimum_duality_lemma/_index.md) | g1_tower | proved | 0 |  |
 | L597 | [saturated flat family](theory/g1_tower/L597_saturated_flat_family/_index.md) | g1_tower | proved | 0 |  |

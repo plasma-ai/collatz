@@ -222,7 +222,7 @@ than assuming it:
   anchored-engine kill fence has nothing here to bind to.
 - **Unfenced consumption is precedented.**
   [[theory/g0_cycles/L372_area1_shell/_index|L372]] and
-  [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (proved, tier 0)
+  [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (proved, tier 1)
   and [[theory/g1_tower/L376_no_u1_return_pw/_index|L376]] (proved, tier 1) are
   rows consuming L328 (each declares the edge); and the same-area precedent
   is exact:

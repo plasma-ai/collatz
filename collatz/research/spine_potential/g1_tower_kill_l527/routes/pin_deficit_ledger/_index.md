@@ -49,12 +49,12 @@ Vocabulary: the pd-block chain dictionary
 ([[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary]],
 tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
 `ν(w) = lim R_N`), THEOREM U and the run law on
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0).
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1).
 
 ## The chain
 
 1. **HELD —
-   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0, read
+   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, read
    live).** THEOREM U's per-hop identity and the run law: the hop
    arithmetic behind the pin and the drift; the parity word is a complete
    coordinate on Z₂ (L30(ii), tier 0), so a schedule of block depths and

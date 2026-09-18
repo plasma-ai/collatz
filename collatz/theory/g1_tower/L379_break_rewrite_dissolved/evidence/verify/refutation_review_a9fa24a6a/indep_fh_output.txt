@@ -1,0 +1,14 @@
+L3 bracket width 5e-06  L3 > 1.58496
+g(84/53) = 1/186 ; g increasing (derivative 42/(6L-6)^2 > 0)
+g(L3lo) > 1/186: True  1/g(L3) in 179.2538304392237 179.80327868852459
+L3 > 84/53 via 3^53 > 2^84: True  => g(L3) > g(84/53) = 1/186 exactly by monotonicity
+3528/2226 = 84/53
+a_0..a_25: [1, 1, 1, 2, 2, 3, 1, 5, 2, 23, 2, 2, 1, 1, 55, 1, 4, 3, 1, 1, 15, 1, 9, 2, 5, 7]
+q_13 = 190537 a_14 = 55 q_217 digits = 107 q_217 > 10^100: True
+convergents 1..13 consistent with exact power comparisons: True
+max_k<217 c_k = 56.394390643 at k = 13  q_k = 190537  a_{k+1} = 55  margin 57/c = 1.010738
+max partial quotient a_1..a_217 = 55  positions of 55: [14, 46]
+kappa = 57 suffices, 56 fails: True True
+direct: |L3 - p_13/q_13| * 56 * q_13^2 = 0.99300656 (< 1 means 56 fails)
+direct: |L3 - p_13/q_13| * 57 * q_13^2 = 1.01073882 (> 1 means 57 holds there)
+indep_fh exit=0

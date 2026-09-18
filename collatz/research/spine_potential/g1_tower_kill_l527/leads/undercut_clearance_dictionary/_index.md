@@ -252,7 +252,7 @@ the fence and the eventually-always quantifier verbatim.
 - L334 (tier 0): (DL-0) `L ≥ d+1`, (DL-1) escalation, (DL-2) the exact
   step laws, (DL-4) headroom contraction, (DL-6) the infinite undercut
   forcing.
-- L379 (tier 0): THEOREM U's per-hop identity `m_{u+1}2^{D_{u+1}+g_u} =
+- L379 (tier 1): THEOREM U's per-hop identity `m_{u+1}2^{D_{u+1}+g_u} =
   3^{D_u}m_u + (2^{g_u}−1)` and the run law `v_2(T(x)+1) = v_2(x+1) − 1`.
 - L683 (tier 2): full actual-orbit reciprocal-sum convergence on
   divergent orbits. Used only in (C) and in the telescope (v)'s
@@ -261,11 +261,13 @@ the fence and the eventually-always quantifier verbatim.
   independent verification pass, and each used clause is additionally
   re-derived from the run law inside the proof, so the tier-0 exposure
   is nominal.
-- L578, L579 (tier 0; at a9fa24a6a they read tier 1): their cards'
-  independent verification pass returned refuted-as-stated on
-  evidence/card-surface defects, with the underlying mathematics
-  surviving its route; no report or grade of a review of the repaired
-  cards is retained under their `evidence/verify/`. **This lead carries
+- L578 (tier 0; at a9fa24a6a it read tier 1), L579 (tier 1; at 44a692135
+  it read tier 0): their cards' earlier independent verification pass
+  returned refuted-as-stated on evidence/card-surface defects, with the
+  underlying mathematics surviving its route; no report or grade of a
+  review of the repaired L578 card is retained under its
+  `evidence/verify/`, while the repaired L579 card carries a graded
+  review at 0633fa431 under its `evidence/verify/`. **This lead carries
   no load-bearing L578/L579 dependency, and none may be re-introduced:**
   the one-hop bank identity used in (B) is DERIVED here from L379, not
   cited from L579(vi), and the attainment identity (ii) is re-derived

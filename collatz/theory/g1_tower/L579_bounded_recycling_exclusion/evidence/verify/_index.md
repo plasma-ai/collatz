@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T23:30:00Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-18T06:10:00Z
 ---
 
 # theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify
@@ -27,9 +27,32 @@ asymptotic.
 
 [[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/main.py|main.py]]: ...
 
+[[theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/refutation_review_0633fa431/_index|refutation_review_0633fa431/]]: Independent refutation-charge whole-claim review of L579 at revision
+0633fa431 from a frozen extraction: the reviewer's report (verdict
+refutation-failed) with five exact-arithmetic attack scripts, and the
+separate grader's grade (WITHHELD on part (e) alone, with the conversion
+condition under which the same report is the tier-1 acceptance), both by
+fresh-context sessions named by role and model; the condition met at
+this landing in the order L29, L379, L579; the record L579's tier 1
+cites.
+
 ***
 
-Exact rerun from the repository root:
+Two things are retained here. `refutation_review_0633fa431/` is the record
+of standing: the graded fresh-context refutation-charge review of the whole
+statement, proof and evidence as they stood at `0633fa431` (verdict
+refutation-failed; grade WITHHELD on part (e) alone, with a conversion
+condition met at this landing in the order L29, L379, L579), whose filing
+page names the subject revision and paths, quotes the verdict and the
+grade, identifies the reviewer and the grader by role and model, records
+the dependency rows as read at review, at grading and at filing, gives the
+rerun line of each of the five scripts, and discloses the filing edits; the
+card records tier 1 citing the grade and asserts none of its own. `main.py`
+with its run sheet [README](README.md) is the keeper harness of the earlier
+pass that adjudicated the pre-repair statement refuted-as-stated; it is a
+leg against a superseded text, not a record of the current one, kept
+because the repaired card consumed its findings. Exact rerun of the harness
+from the repository root:
 
 ```sh
 python3 collatz/theory/g1_tower/L579_bounded_recycling_exclusion/evidence/verify/main.py \

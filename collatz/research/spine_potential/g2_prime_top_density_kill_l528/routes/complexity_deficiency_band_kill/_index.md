@@ -241,7 +241,7 @@ sawtooth's word-level `(RES)` countermodel role.
   sign-symmetric, but the VALUE PIN is plus-lane — on `3x - 1` the bank
   factors are `1 - u_j` and no twin FLOOR is filed; the argument
   breaks, as it must, exactly at the bank pin. Positivity consumed
-  through L379's plus-lane bracket (tier 0 read live) and FLOOR.
+  through L379's plus-lane bracket (tier 1 read live) and FLOOR.
 - **Ghost (L34, tier 0 read live)**: consumed input the ghost lacks —
   genuine integer values (words-to-residues bijection and value
   distinctness); the ghost ray has no residue structure.

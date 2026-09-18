@@ -118,7 +118,7 @@ carrying row named. Consumed rows: [[theory/g1_tower/L591_linear_forms_import_ro
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 1; the
 u = 1 face),
 [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U +
-f-bracket (tier 0, author-recorded, fenced),
+f-bracket (tier 1, fenced),
 [[theory/g1_tower/L381_u2_collar/_index|L381]] LEMMA LOCK's pair ledger (tier 0,
 author-recorded),
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](B)(E) (tier 1,
@@ -148,10 +148,11 @@ load-bearing inversion of δ*(M) was never derived — so the statement now
 carries the surviving qualitative corollary only, with the inversion
 recorded as owed work below. Tier stays 0 on this row's own gate — the
 `u ≠ 1` face rides the L591 import at rung Conditional and no booking
-is asserted here; of the consumed L577/L578/L579 rows only L577 reads
-tier 1 in the live ledger, while L578 and L579 read tier 0 for want of a
-retained record of their own (at a9fa24a6a they read tier 1). The
-statement records its rung honestly; nothing here promotes.
+is asserted here; of the consumed L577/L578/L579 rows L577 and L579 read
+tier 1 in the live ledger (L579 on the retained review of its card at
+subject 0633fa431; at 44a692135 it read tier 0), while L578 reads tier 0
+for want of a retained record of its own (at a9fa24a6a it read tier 1).
+The statement records its rung honestly; nothing here promotes.
 
 ## Priority: UNCHECKED, and blocking
 

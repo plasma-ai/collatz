@@ -22,8 +22,8 @@ updated: 2026-07-30T05:50:00Z
 Setting and notation as on the statement page; L577's parts (A), (B),
 (D), (E) are cited by letter
 ([[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]), THEOREM U
-per [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0,
-author-recorded, fenced to the hop identity).
+per [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1,
+fenced to the hop identity).
 
 **(a)** `a_t ≤ log2(x_t+1)`; per step `x+1` grows by factor `≤ 3/2` on
 both branches (odd: exactly `3/2`; even: `(x+2)/2 ≤ (3/2)(x+1)`), so

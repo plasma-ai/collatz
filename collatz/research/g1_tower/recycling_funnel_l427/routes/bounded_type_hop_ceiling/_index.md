@@ -38,7 +38,7 @@ complement is named below.**
 ## The mechanism, two independent legs
 
 Notation per [[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]]
-(tier 0, read live): hop type `(mu, mu', c) = (m', m, 2^g − 1)`, solution
+(tier 1, read live): hop type `(mu, mu', c) = (m', m, 2^g − 1)`, solution
 coordinates `(a, b) = (d' + g, d)`; `m̃, m̃'` the mantissa pair divided by
 `gcd(m, m')` (which divides the carry — the cofactor law,
 [[research/g1_tower/shared_break_ledger_l428/leads/cofactor_divides_carry/_index|L428's
@@ -353,9 +353,10 @@ rode the posed display.
 
 1. HELD — L379 THEOREM U + L577(D) (tiers read live): the hop identity
    and the anchor clock; everything below is stated in its coordinates.
-2. HELD — L579(i),(vi) (tier 0; at a9fa24a6a it read tier 1): type
-   rigidity (LTE ladder) and the exact bank telescope; yields the window
-   form `Λ_W` and type-recurrence sparsity on any distinct-value orbit.
+2. HELD — L579(i),(vi) (tier 1; tier 0 from d27d5376c through 44a692135;
+   at a9fa24a6a it read tier 1): type rigidity (LTE ladder) and the exact
+   bank telescope; yields the window form `Λ_W` and type-recurrence
+   sparsity on any distinct-value orbit.
 3. HELD — L580(a),(b) + the Evertse pass (tier 0; at a9fa24a6a it read
    tier 1; ineffective, divergence consumed at L29(i) only): finitely
    many low–low hops and low–low pairs per fixed distance; with the

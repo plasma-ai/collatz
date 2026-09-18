@@ -39,7 +39,7 @@ Vocabulary: the pd-block chain dictionary
 ([[research/spine_potential/g1_tower_kill_l527/leads/undercut_clearance_dictionary/_index|undercut_clearance_dictionary]],
 tier 0; terrain fence and eventually-always quantifier verbatim), THEOREM
 U and the run law on [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]
-(tier 0).
+(tier 1).
 
 ## The exact coset dictionary for over-depth
 

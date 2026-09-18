@@ -1,0 +1,7 @@
+enclosure width ~ 1e346
+certified common CF prefix length: 260 (need > 218)
+q_13 = 190537  a_14 = 55  q_217 > 10^100: True  digits: 107
+max_k c_k upper bound = 56.3943906430229 at k = 13 q_k = 190537
+EXACT: kappa = 57 valid for all 1 <= q <= q_217 - 1: True  ; 56 fails at q_13: True
+max partial quotient a_1..a_217: 55
+cf_exact exit=0

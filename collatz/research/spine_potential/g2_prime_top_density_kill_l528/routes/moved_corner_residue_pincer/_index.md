@@ -104,7 +104,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]](a),
    riding L379's f-bracket and
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]
-   (L379 and L325 tier 0, read live; at 6c1c2eefb L325 read tier 1) and
+   (L379 tier 1 and L325 tier 0, read live; at 6c1c2eefb L325 read tier 1) and
    L577(C)(D) (tier 1 read live): on every divergent
    orbit the forced package holds — finite bank `P_inf < infinity`, NT,
    convergent ledger — and the exact anchor factorization

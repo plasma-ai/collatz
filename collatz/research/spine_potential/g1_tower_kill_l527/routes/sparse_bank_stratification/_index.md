@@ -50,7 +50,7 @@ nonvanishing.
 
 ## The digit split of the hop integer (elementary; probed exactly)
 
-At every anchor hop THEOREM U (L379, tier 0, fenced to the hop identity)
+At every anchor hop THEOREM U (L379, tier 1, fenced to the hop identity)
 gives `B := 3^d·m + (2^g − 1) = 2^{d'+g}·m'`, and on the separated face
 `2^g − 1 < 3^d`:
 

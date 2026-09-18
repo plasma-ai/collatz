@@ -31,7 +31,7 @@ not the mantissa by the depths.**
 ## The dictionary and the ruler
 
 At a THEOREM U hop `(d, m) → (g, d', m')`
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0;
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1;
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] coordinates, tier
 0 read live), put `K = d' + g`. For `K >= 3`:
 

@@ -149,13 +149,13 @@ finiteness is not a finite check).
 Proved, tier 0 — author-recorded, conditional on the cited Evertse import,
 exactly as stated. Author-recorded (tier 0): the warrant on this page is the
 proof in `_proof.md` and the exact-integer evidence under `evidence/`; the
-premise L379 (THEOREM U) reads tier 0 in the live ledger, L29(i) and L577(D)
-tier 1. What `evidence/verify/` retains is the keeper harness of the first
-pre-repair pass (subject pinned at a5e5451d, the minting root its
-citation-carriage leg audits; report at 472e3ddaa), a reviewer leg whose
-GREEN line still ends `FINDING promised frozen-source hash absent` and whose
-pass adjudicated the pre-repair statement refuted-as-stated — a record of an
-earlier statement's refutation, which asserts no tier for this one. The
+premises L379 (THEOREM U), L29(i) and L577(D) read tier 1 in the live ledger
+(L379 read tier 0 at 44a692135). What `evidence/verify/` retains is the keeper
+harness of the first pre-repair pass (subject pinned at a5e5451d, the minting
+root its citation-carriage leg audits; report at 472e3ddaa), a reviewer leg
+whose GREEN line still ends `FINDING promised frozen-source hash absent` and
+whose pass adjudicated the pre-repair statement refuted-as-stated — a record
+of an earlier statement's refutation, which asserts no tier for this one. The
 reports of both pre-repair passes, each with an L580 section returning
 refuted-as-stated, are filed as context into
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/_index|L577's
@@ -241,9 +241,9 @@ only, stated against those contacts; the sweep's report of record is
   an independent fresh-context refutation review of the current statement,
   naming its subject revision, paths and verdict, graded by a separate
   grader, with the premises L379 and L29 reading tier at least 1 at filing
-  (L379 reads tier 0 in the live ledger). The harness retained there is the
-  first pre-repair pass's reviewer leg (subject a5e5451d) and asserts no
-  tier.
+  (both read tier 1 in the live ledger; L379 read tier 0 at 44a692135). The
+  harness retained there is the first pre-repair pass's reviewer leg
+  (subject a5e5451d) and asserts no tier.
 - [ ] The effective moving-threshold bridge-height extension: replace
   fixed-(M, K) finiteness by a bound uniform at a threshold moving with
   the clearance — the named open lane toward

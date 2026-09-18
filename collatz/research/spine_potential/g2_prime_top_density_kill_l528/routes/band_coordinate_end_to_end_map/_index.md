@@ -70,7 +70,7 @@ residual there and this map's gap g2 is one instrument menu for it.
    floor_forced_word_law's forced package and
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/even_bank_ledger_cap/_index|even_bank_ledger_cap]]'s
    factorization, resting on L683 tier 2,
-   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 0, L325(c)
+   [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] tier 1, L325(c)
    tier 0; the chart itself
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/face_freeze_anchor_form/_index|face_freeze_anchor_form]]
    with L10(a') tier 1, L115(i) tier 0 and L577 tier 1 cross-front).** On a
@@ -93,7 +93,7 @@ residual there and this map's gap g2 is one instrument menu for it.
 
 5. **HELD at card-recorded state — cell A dies, grammar-universal (tier-0
    composition on floor_forced_word_law, resting on L683 tier 2 + L379
-   tier 0 through link 3).** A divergent positive realization forces the
+   tier 1 through link 3).** A divergent positive realization forces the
    ledger series to converge, so every ledger-divergent word is the tail
    word of no divergent positive orbit: FLOOR takes `c ≤ 1`, with NO grammar
    restriction and NO band lock. Scope carried: the sieve is sharp — the

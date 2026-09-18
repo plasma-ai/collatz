@@ -28,7 +28,7 @@ Minted as L598 — see collatz/theory/g1_tower/L598_nonincreasing_bank_trio/.
 Setting: L577's anchor vocabulary verbatim — positive shortcut-T orbit,
 anchors are maximal-odd-run starts, `x_r + 1 = 2^d·m` with `m` odd,
 `d = v_2(x_r + 1) >= 1`; consecutive anchors hop by THEOREM U
-([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, fenced):
+([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced):
 `m'·2^{d'+g} = 3^d·m + (2^g − 1)`, `g = v_2(3^d·m − 1) >= 1`, `d' >= 1`
 (L577(D)). A hop is FROZEN iff `m' = m`, STRICT iff `m' < m`; a
 NON-INCREASING RUN of length `N` is `N` consecutive hops with

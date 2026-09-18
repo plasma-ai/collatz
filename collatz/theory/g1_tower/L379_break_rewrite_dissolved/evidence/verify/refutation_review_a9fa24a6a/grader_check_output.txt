@@ -1,0 +1,34 @@
+  [ok] ln2 enclosure consistent with 2^79 < 3^50 < 2^80 through L3 window
+  [ok] ln2 enclosure inside (0.6931, 0.6932)
+  [ok] THEOREM U identity, exact valuations, window and equality case by step-by-step u-coordinate simulation: grid d<25, m<400 and 400 random large (d, m), both lanes
+  [ok] twin pole hits below 2000 (Finding 5 witnesses) start [3, 11, 29, 43, 171, 683]
+  [ok] d*_gen criterion-exact: pass at d*, fail at d*-1 on all five fences
+  [ok] tight thresholds 51 at 10^12 and 418 at 10^100 criterion-exact
+    margin at (10^12, 80): 1.1760891556098263
+    margin at (10^100, 662): 1.5405142656211566
+  [ok] E1b: 9*511*ln2 > 360 (exact lower end)
+  [ok] E3 : 6*729*ln2 > 3000 > 360
+  [ok] E1a: 512t - 1 >= 511t for t >= 1 is t >= 1 (algebra)
+  [ok] E1 kill at the minimal hypothesis depth on 12 grid points incl. 7^20, 2*10^6+1 (10th-power exact)
+  [ok] D = 1 case: delta >= 9 and 9*511*ln2 > 360 already kills
+  [ok] CF common prefix of both enclosure ends covers a_0..a_397 (>= 219 needed)
+  [ok] CF prefix identical at 480-digit precision
+  [ok] a_0..a_14 = 1,1,1,2,2,3,1,5,2,23,2,2,1,1,55
+  [ok] q_13 = 190537, p_13 = 301994
+  [ok] max a_1..a_217 = 55 at exactly {14, 46}; a_218 = 100
+  [ok] q_217 has 107 digits and exceeds 10^100
+  [ok] every c_k = 1/(q_k |q_k L3 - p_k|) < 57 for k <= 216 (upper ends)
+  [ok] c_13 in (56.39, 56.40): 56 fails at q_13, 57 holds
+  [ok] the fenced measure via LEMMA PW: kappa = 2 + max a_j (j<=217) = 57
+  [ok] direct sweep: 57 q |q L3 - p| > 1 for all 1 <= q <= 10^6
+  [ok] all-deep first returns below 2*10^6 are exactly x0 in {3, 23, 39, 5631}
+  [ok] their (W, D, X, spike) are (1,2,2,-1), (1,3,3,-2), (2,5,2,-1), (8,29,14,-5)
+  [ok] longest all-deep run from any start in range is 17 hops (<= 200)
+  [ok] every witness pays (d_W - d_0) + X > D(L3 - 3/2) against the upper L3 end
+  [ok] K-dagger inequality needs W <= D/2: holds for every witness
+  [ok] 3^50 > 2^79 gives 2L3 - 3 > 4/25; 3^12 > 2^19 gives 1/(L3-1) < 12/7
+  [ok] Finding 3: g(84/53) = 1/186 exactly and 3528/2226 = 84/53
+  [ok] 1/g(L3) in (179.4, 179.6) (1/g decreasing in L3): the proof remark "W/187" is the wrong side, W/186 is what 3^53 > 2^84 gives
+  [ok] trivial cycle: A = 2, P = 4/3 = 1 + 1/(2*1+1), tight equality case
+  [ok] L-dagger: 25 random words each realized by exactly one odd class of m_W mod 2*3^D, forward u-map run has the exact word
+GRADER REGRADE CHECK: ALL PASS

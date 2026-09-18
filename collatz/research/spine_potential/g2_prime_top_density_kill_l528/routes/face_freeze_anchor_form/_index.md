@@ -260,7 +260,7 @@ lead's evidence.
 
 **Fence 3 progress — injection 2 (the even-bank floor): CLOSED, in
 both directions at the ledger level.** The floor law is true and its lower
-comparison is L379's f-bracket, already filed (tier 0, L379's own row;
+comparison is L379's f-bracket, already filed (tier 1, L379's own row;
 L579(vi) carries it) and sharper at `g = 1`; the bank it bounds is
 ledger-capped, `Σ_j u_j ≤ (2/(x_{r_0}+1))·Σ_j 2^{−R_j}`, converging
 geometrically whenever the slope excess is linear — **on this route's own

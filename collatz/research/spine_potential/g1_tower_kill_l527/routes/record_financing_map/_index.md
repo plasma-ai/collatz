@@ -45,7 +45,7 @@ is a gap.
    open route, equivalence argued in place): H1 is equivalent to the
    clearance Q tending to infinity along pd anchors, a rate demand written
    in THEOREM U's own anchor coordinates
-   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, fenced to
+   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, fenced to
    hop identities — its dagger set and E1 are cycle statements).
 
 3. **HELD at tier 0 (minted as
@@ -79,7 +79,7 @@ is a gap.
 
 4. **HELD — the exact hop telescope** (
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] THEOREM U and LEMMA
-   A-dagger, tier 0): the induced hop's telescope is exact and
+   A-dagger, tier 1): the induced hop's telescope is exact and
    form-invariant under pd grouping; the depth-side quantifier transfers to
    the coset side verbatim (quantifier-free per hop).
 

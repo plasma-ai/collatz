@@ -35,7 +35,7 @@ increments `≤ D_i/2`), word `w[(D_i)] = ∏_i 1^{D_i} 0 (100)^{m_i}` with
 anchor vocabulary per
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1), hop
 identity per [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]]
-THEOREM U (tier 0).
+THEOREM U (tier 1).
 
 ## The greedy law is a rotation
 

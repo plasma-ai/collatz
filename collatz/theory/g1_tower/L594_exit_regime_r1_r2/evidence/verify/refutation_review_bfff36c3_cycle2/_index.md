@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-17T20:45:00Z
-updated: 2026-09-17T20:45:00Z
+updated: 2026-09-18T06:03:08Z
 ---
 
 # theory/g1_tower/L594_exit_regime_r1_r2/evidence/verify/refutation_review_bfff36c3_cycle2
@@ -69,11 +69,14 @@ proved, tier 0 (named only as where L579(iv) consumes divergence). No stale
 mark on any of them (the table's stale rows are L302 and L303). At
 `bfff36c3` L379 read tier 1; `5155ab64` lowered it to tier 0 because no
 retained record warrants that tier. THEOREM U is L379's and load-bearing for
-both parts, so one load-bearing premise reads tier 0 in the live ledger and
-the tier-1 acceptance is not in force: the card's `tier:` stays 0 and its
-Standing says so. Nothing in the record changes; the acceptance applies
-once L379 again stands at tier at least 1 without a stale mark, or a
-separate decision record rules otherwise.
+both parts, so one load-bearing premise read tier 0 in the live ledger and
+the tier-1 acceptance was not in force at that filing: the card's `tier:`
+stayed 0 and its Standing said so. Nothing in the record changes; the
+acceptance applies once L379 again stands at tier at least 1 without a
+stale mark, or a separate decision record rules otherwise. That condition
+was met at the landing that filed L379's regrade and L579's re-review under
+their own cards, and the card records tier 1 citing this grade, in the order
+L577, L579, then L594.
 
 **Reviewed bytes.** The statement field is byte-identical to the reviewed
 text. `_proof.md` differs from the reviewed text in one gloss: its Setting

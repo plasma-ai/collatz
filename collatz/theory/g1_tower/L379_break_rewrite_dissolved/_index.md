@@ -69,10 +69,10 @@ statement: |
   + 6). All statements are cycle or mantissa-return statements;
   nothing here claims anything about divergent orbits. [map: T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L376, L328]
 created: 2026-07-23T21:10:00Z
-updated: 2026-09-18T05:17:27Z
+updated: 2026-09-18T06:10:00Z
 ---
 
 # theory/g1_tower/L379_break_rewrite_dissolved
@@ -168,22 +168,57 @@ realization constructor with prescribed deficits run forward on the
 raw map; the mantissa-1 fiber notes; and a planted-defect negative
 control. Exact integer and Fraction arithmetic throughout.
 
-**Current standing.** Proved, author-recorded at tier 0: every
-displayed inequality and identity above is re-derived in _proof.md
-and machine-checked by `evidence/main.py` (exit 0). Verification
-history, recorded honestly: in the earlier record the row survived
-multiple refutation-charged adversarial passes, then an additional
-independent pass at full re-derivation depth with fresh
-implementations on disjoint routes; the load-bearing warrant is the
-re-derivation and the re-run evidence here, not that history, and
-that warrant is author evidence — no report, grade or verification
-record of an independent review of this claim is retained in this
-repository, so no tier is warranted. The consumed measures L376 and
-L328 read tier 1 in the live ledger, each on a graded review record
-filed under its own card's `evidence/verify/`. The statement's scope
-discipline is deliberate: S/K-dagger, the thresholds, and E1/E2/E3
-are cycle or mantissa-return statements — no claim about divergent
-orbits rides this row.
+**Current standing.** Proved at tier 1. The whole statement survived
+an independent fresh-context refutation-charge review at revision
+`a9fa24a6a` (reviewer: fresh-context session, Claude Fable 5.1),
+first graded **WITHHELD** on dependency standing alone by a
+separately spawned fresh-context grader (Claude Fable 5.1) while
+L376 and L328 read tier 0, then graded **PASS** by a second
+separately spawned fresh-context grader (Claude Fable 5.1), distinct
+from author, reviewer and first grader, once both premises stood at
+tier 1 on filed records; the record is retained under
+[[theory/g1_tower/L379_break_rewrite_dissolved/evidence/verify/refutation_review_a9fa24a6a/_index|evidence/verify/refutation_review_a9fa24a6a/]],
+whose filing page names the subject revision and paths, the
+reviewer and both graders by role and model, and the dependency
+rows read. The review re-derived THEOREM U with its window and
+equality case, the five dagger promotions and each consequence
+sentence, recounted the all-deep first returns below 2*10^6 by an
+uncapped raw-map census, recomputed the threshold minima and the
+E1/E3 constants exactly, and proved the consumed fenced measure by
+an exact continued-fraction certificate; its verdict is
+**refutation-failed**, with seven findings, none a counterexample or
+an unproved load-bearing step. The regrade's PASS is the tier-1
+acceptance, in the order L328, L376, L379: the L328 and L376 cards
+record the pair L328 then L376, and this card records the third
+place; this card cites the regrade (`grade.md`) and the report
+(`report.md`) and asserts no tier of its own. The consumed clauses
+and their inherited scope: the fenced thresholds 80/662, C-dagger
+and E2 consume
+[[theory/g1_tower/L376_no_u1_return_pw/_index|L376]]'s fenced
+measure as LEMMA PW of its `_proof.md` section 1 (kappa = 57 on
+1 <= q <= q_217 - 1); the proof's section 0 cites L376's card for
+that clause, which L376's statement field does not state — the
+review's Finding 1, resolved as citation precision, the clause being
+proved in L376's proof, by the record's own `cf_exact.py` and by the
+regrader's third route. E1 and E3 consume
+[[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]'s
+measure EIM(14.3, 360, 1) and inherit exactly L328's tier-1 scope
+(Rhin's Proposition consumed as published; Rhin's proof not
+certified). THEOREM U, A-dagger, S-dagger, K-dagger with its census,
+L-dagger and R-dagger consume nothing beyond elementary arithmetic.
+The reviewed text is the current text of the statement field, of
+[_proof.md](_proof.md), of [break_ledger.md](break_ledger.md) and of
+the evidence: `git diff a9fa24a6a` on this folder shows only this
+card's tier line and body, the `verify/` index row in
+`evidence/_index.md`, and the added `evidence/verify/` record
+changed. Earlier passes on this row left no retained record and
+carry no standing. The review's non-blocking repairs
+(Findings 3 to 7) and the citation repair of the proof's section 0
+are open Roadmap items; each is an edit to a reviewed byte and is
+disclosed here when made. The statement's scope discipline is
+deliberate: S/K-dagger, the thresholds, and E1/E2/E3 are cycle or
+mantissa-return statements — no claim about divergent orbits rides
+this row.
 
 **Area frame.** [[theory/g1_tower/_index|The g1_tower chapter frames this
 claim as the depth side's identity theorem: what depth production is
@@ -193,14 +228,29 @@ depth law]].
 
 ## Roadmap
 
-- [x] Proved, author-recorded at tier 0: THEOREM U with the factor
-  window and equality characterization, the five dagger promotions, the
-  certified thresholds 80/662, and the EIM splices E1/E2/E3 (the first
+- [x] Proved: THEOREM U with the factor window and equality
+  characterization, the five dagger promotions, the certified
+  thresholds 80/662, and the EIM splices E1/E2/E3 (the first
   cycles-side consumption of L328); evidence green.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the earlier passes this card recounts as history left none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_a9fa24a6a/`
+  — the subject revision and paths, the fresh-context reviewer's
+  report with its restatement, attacks and verdict refutation-failed,
+  the reviewer's legs and planted controls with recorded outputs, the
+  first grade WITHHELD on dependency standing alone, and the regrade
+  PASS by a grader distinct from author, reviewer and first grader,
+  whose acceptance took effect once L328 and L376 stood at tier 1, in
+  the order L328, L376, L379.
+- [ ] The review's non-blocking repairs, each an edit to a reviewed
+  byte to be disclosed on the standing line when made: the proof's
+  section 3(d) remark "W/187" should read W/186 and evidence check 4's
+  label "via 3^2226 > 2^3528" overstates (Finding 3); the census leg
+  should assert that its 200-hop cap was never reached (Finding 4);
+  the twin-lane pole x' = 1 is excluded in the proof but not on the
+  statement surface (Finding 5); "C > 0 over any W-hop chain" needs
+  W >= 1 (Finding 6); the E1a leg is decoration (Finding 7); and the
+  proof's section 0 cites L376's card for the fenced measure that
+  L376's `_proof.md` section 1 (LEMMA PW) states (the regrade's fifth
+  condition). None affects the verdict.
 - [x] The break-rewrite obstruction is dissolved, with the
   hop-boundary convention stated explicitly; the predecessor pass
   record and the certified 41/24 twin repair are folded on

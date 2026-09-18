@@ -269,13 +269,14 @@ repaired here — the proof page's threshold-onset note carries the exact
 `K_3(200 C_3) = 2` certificate with the evidence's lower surrogate named,
 and the evidence's `H_0^M` search helper fails loudly on cap exhaustion
 instead of returning the cap. Tier stays 0: the batch dependency-ordered
-pass over the consumed rows has run, but of those rows only L577 holds
-tier 1 (read live); L578, L579 and L580 read tier 0 for want of a retained
-record of their own (at a9fa24a6a they read tier 1), and this row's own
-tier gate — the roadmap's tier-assertion item: the consumed-row leg plus
-the L591 interface — is not adjudicated for this card, and the `u ≠ 1`
-face stays import-conditional (L591's interface C1). No novelty assertion
-of any kind (L580's external-novelty flag remains blocking).
+pass over the consumed rows has run, but of those rows only L577 and L579
+hold tier 1 (read live; L579 on the retained review of its card at subject
+0633fa431, having read tier 0 at 44a692135); L578 and L580 read tier 0 for
+want of a retained record of their own (at a9fa24a6a they read tier 1), and
+this row's own tier gate — the roadmap's tier-assertion item: the
+consumed-row leg plus the L591 interface — is not adjudicated for this card,
+and the `u ≠ 1` face stays import-conditional (L591's interface C1). No
+novelty assertion of any kind (L580's external-novelty flag remains blocking).
 
 ## Roadmap
 

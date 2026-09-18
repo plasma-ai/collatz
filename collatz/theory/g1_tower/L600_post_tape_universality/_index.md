@@ -217,8 +217,8 @@ keeps the obstruction class as the door consumes it.
 LTE-at-2 isometry of `q ↦ (9^q − 1)/8` composed with the
 parity-cylinder bijection and the explicit Mersenne prefix; LEMMAS
 A–C; THEOREM 2; the COROLLARY's contradiction shape. Consumed rows:
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0,
-author-recorded, fenced — THEOREM U hop identity only, consumed by LEMMA A),
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1,
+fenced — THEOREM U hop identity only, consumed by LEMMA A),
 L527's own definitions (`D3`, pd —
 [[theory/spine_potential/L527_g1_tower_kill/_index|L527]]),
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]'s anchor
@@ -277,7 +277,8 @@ parity-vector bijection Terras/Everett with Lagarias's 2-adic
 conjugacy, lifting the exponent at 2 — and the inverse-cylinder
 construction is published in substance). The statement's SETTING
 gloss "L379, tier 1" records the standing L379 held until 5155ab64
-lowered it; L379 reads tier 0 in the live ledger.
+lowered it; L379 has since returned to tier 1 on the record filed
+under its `evidence/verify/refutation_review_a9fa24a6a/`.
 
 ## Known consumers
 

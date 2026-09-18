@@ -102,8 +102,8 @@ consumes to build its toll-selected families.
 
 The one-hop case `v = 0^g` (where `K_0(0^g) = 2^g − 1`) coincides
 with THEOREM U on
-[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 0,
-author-recorded, read live) — an identification, cited and never consumed:
+[[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1,
+read live) — an identification, cited and never consumed:
 the proof below is self-contained, and the toll congruence and the
 positive-term hit recurrence are the SAME identity, not two independent
 constraints.

@@ -370,7 +370,7 @@ reason
 m_j = (x_{r_j}+1)/2^{d_j} >= (x_{r_j}+1)/4 -> infinity.
 ```
 
-Thus no clause of L579 (tier 0) is a premise of this section. (L579 records a
+Thus no clause of L579 (tier 1) is a premise of this section. (L579 records a
 stronger general bounded-recycling law at its live standing.) The two
 statements are compatible: when `g_j=1`,
 

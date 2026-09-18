@@ -193,9 +193,10 @@ ceiling]] for the per-hop class.
 Every statement in this section is tier 0 (candidate proof, own chain)
 except where a live tier is cited; consumed at live tiers:
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] (tier 1),
-[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) and
-[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 0; at
-a9fa24a6a both read tier 1),
+[[theory/g1_tower/L578_clearance_financing_cap/_index|L578]](a) (tier 0; at
+a9fa24a6a it read tier 1) and
+[[theory/g1_tower/L579_bounded_recycling_exclusion/_index|L579]] (tier 1; at
+44a692135 it read tier 0),
 [[theory/g1_tower/L601_tape_infinitude_form/_index|L601]] (proved, tier 0, own
 chain), [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]](T1)
 (tier 0). Vocabulary is the

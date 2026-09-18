@@ -50,7 +50,7 @@ this kill as its first gap in chain order is accurate.
    `Q_r → ∞` along pd anchors (TENDING); pd is positional on the anchor
    stream; the clearance obeys the one-block carry/reset recursion; the
    stream is THEOREM U's
-   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 0, behind
+   ([[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]], tier 1, behind
    it). Every later link speaks this vocabulary. Initial-segment fence
    carried. Consumers selecting "the next pd anchor" cite L577's clause
    (F) — pd-anchor recurrence, unconditional — never the kernel fact
@@ -378,13 +378,17 @@ law. Checked entry by entry at this pass: no other movement.
 The independent verification passes have landed and the repaired rows are
 on the ledger:
 L577 holds at tier 1 (whole repaired statement, refutation-failed at
-an isolated blind pass); L578, L579 and L580 read tier 0 (at
-a9fa24a6a they read tier 1 on the isolated blind passes their cards
-describe, but no report or grade of those passes is retained under
-their `evidence/verify/`); L428's repaired equivalence survived at its
-row, and the load-bearing fragments this map cites —
-L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e), L579(i)–(iv)/(vi),
-L580's conditional reduction — are the repaired forms now on the
-ledger. The composed warrant through links 2–4 is the minimum over the
-held links; the held prefix warrants NAVIGATION ONLY. Tier is read live
-at every use; nothing here strengthens a row.
+an isolated blind pass); L579 holds at tier 1 (whole statement,
+refutation-failed at a blind re-review of 0633fa431 whose report,
+grade and attack scripts are retained under its
+`evidence/verify/refutation_review_0633fa431/`; at 44a692135 it read
+tier 0 for want of a retained record, and at a9fa24a6a tier 1); L578
+and L580 read tier 0 (at a9fa24a6a they read tier 1 on the isolated
+blind passes their cards describe, but no report or grade of those
+passes is retained under their `evidence/verify/`); L428's repaired
+equivalence survived at its row, and the load-bearing fragments this
+map cites — L577(B)/(C)-inclusive/(D)/(E), L578(b)/(c)/(e),
+L579(i)–(iv)/(vi), L580's conditional reduction — are the repaired
+forms now on the ledger. The composed warrant through links 2–4 is
+the minimum over the held links; the held prefix warrants NAVIGATION
+ONLY. Tier is read live at every use; nothing here strengthens a row.

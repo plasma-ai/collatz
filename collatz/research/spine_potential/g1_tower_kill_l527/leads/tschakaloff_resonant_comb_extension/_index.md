@@ -46,7 +46,7 @@ u_i = w_i + G_i:
 The regrouping half of any collapse never breaks; the whole question is
 whether the node sequence is a q-ladder. The +1 sites are the ramp card's
 own: the telescope boundary -1 and one Mersenne carry 2^{g_i} - 1 per
-zero-run (the same carry object as THEOREM U's hop term; L379, tier 0
+zero-run (the same carry object as THEOREM U's hop term; L379, tier 1
 read live, fenced to the hop identity). Published footprint of (N):
 Rozier's one-term-per-anchor-exit series -- citation ground, no novelty.
 
