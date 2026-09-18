@@ -176,7 +176,10 @@ corpus uses, authored surfaces, and completion condition. Follow the
 part of INVENTORY and stays within that authority. Missing or inaccessible
 primary text is a named limitation; a catalog entry alone does not establish
 held full text. Holding a copy, including a private or purchased copy, adds no
-statement or proof verification credit.
+statement or proof verification credit. A Git LFS pointer is not held primary
+text: inventory its object identity and missing bytes, and hydrate only the
+commissioned objects under actual acquisition and network authority. The
+librarian setup checks local LFS availability but fetches no source object.
 
 The five core steps produce one reviewable extraction candidate. Preserve exact
 source identity, edition or version, provenance and source bytes under the
@@ -259,17 +262,19 @@ worktrees. Station `setup.sh` checks host `uv`, `git`, `lake`, and every agent
 named by a deployed step, then runs that sync. A retained Fable module requires
 `claude` on `PATH`. Lint and validation consume the prepared environment with
 `uv run --no-sync`; they never install dependencies or fall back to a global
-`tools` command. The Python package remains `tools`, and its console command is
-`collatz`.
+`tools` command. The Python package remains `tools`, distribution
+`collatz-tools`, and its console command is `collatz`. Station lint and
+validation also check `campaign/guides/` with wiki update check mode and lint.
 
 Invoke the scripts from the actual target worktree. They resolve that Git root,
 clear `VIRTUAL_ENV`, `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,
 and `UV_NO_PROJECT`, and set `PYTHONPATH` to exactly the root before invoking
-uv. This removes inherited project selection and legacy `tools/` entries that
-could shadow stdlib `typing`. Authentication and native runtime variables remain
-unchanged. Native launchers can restore a common repository's environment after
-an operator sanitizes it, so setup, lint, and validation each enforce this at
-their own uv boundary; `test.sh` delegates to lint.
+uv. This removes inherited project selection and inherited `PYTHONPATH` entries
+that could shadow the `tools` package or a standard-library module such as
+`typing`. Authentication and native runtime variables remain unchanged. Native
+launchers can restore a common repository's environment after an operator
+sanitizes it, so setup, lint, and validation each enforce this at their own uv
+boundary; `test.sh` delegates to lint.
 
 Apply the same target-root selection to manual and model-issued project
 commands. Do not pass `--active` or flags selecting another project, directory,
@@ -353,14 +358,19 @@ children:
 fractal init --agent codex
 fractal node config set local=true clone_dirs=lean/.lake
 fractal node config get local
+fractal track
+fractal commit "initialize campaign setup" --init
 ```
 
-Inspect an existing setup before changing it. Local mode keeps node commits
-private and is inherited by children; [[runtime]] explains the publication
-boundary. Then render the assignment without starting it. The exclusions below
-compose a core-steps crew for a bounded repair whose next move is clear, with no
-children and no named inference to test; a different commission keeps different
-modules, and the `--set` and `--effort` lines go when the defaults fit:
+Inspect an existing setup before changing it. During authorized Fractal work,
+commit the inspected setup, seed, configuration, and generated scaffold under
+[[runtime]] before children fork; retain its narrow runtime exclusions. Local
+mode keeps node commits private and is inherited by children. This baseline
+commit is not publication authority. Then render the assignment without starting
+it. The exclusions below compose a core-steps crew for a bounded repair whose
+next move is clear, with no children and no named inference to test; a different
+commission keeps different modules, and the `--set` and `--effort` lines go when
+the defaults fit:
 
 ```sh
 fractal node init TASK \

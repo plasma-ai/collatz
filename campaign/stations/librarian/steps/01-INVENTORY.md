@@ -13,6 +13,17 @@ Identify one canonical home for each result and distinguish actual consumers
 from prospective applications. Record gaps and priorities by mathematical use,
 not by a target count of PDFs or pages.
 
+Inspect each selected local artifact before treating it as held primary text. A
+Git LFS pointer starts with `version https://git-lfs.github.com/spec/v1`; its
+object ID and size describe a missing object, not a readable PDF. Record that
+pointer identity and the missing-text limitation. Neither a tracked `.pdf` path
+nor setup success establishes that its content is present. Do not pass pointer
+text to extraction or claim source-reading coverage from it. Hydrate only the
+commissioned objects when acquisition and network access are authorized; do not
+run an unrestricted `git lfs pull` or fetch merely to clear a setup warning.
+After authorized acquisition, verify the object identity and inspect the actual
+source bytes before relying on them.
+
 Within the commissioned acquisition authority, inspect the held primary text
 first and obtain missing text through permitted publisher, repository, or
 author sources. Confirm the downloaded object is the intended complete source,
@@ -23,14 +34,14 @@ addenda, and alternate versions explicitly rather than combining their claims.
 For a new tracked full text, preserve the source bytes and record attribution
 and edition or version under the library holding policy.
 
-When access is unavailable, record the reachable bibliographic reference,
-what was actually inspected, the access limitation, and the affected extraction
-or consumer obligation. Do not bypass access restrictions or imply paid access
-from the task. A personal copy may inform an authorized reading and may be
-retained in this private corpus. Keep committed records readable without
-machine-local acquisition logs, and pass the exact inspected inputs to
-commissioned reviewers within their scope. Preserve source bytes and any
-pre-existing custody boundaries.
+When access is unavailable, record the reachable bibliographic reference, what
+was actually inspected, the access limitation, and the affected extraction or
+consumer obligation. Do not bypass access restrictions or imply paid access from
+the task. A personal copy may inform an authorized reading; retain or
+redistribute it only within the actual permission for that source. Keep
+committed records readable without machine-local acquisition logs, and pass the
+exact inspected inputs to commissioned reviewers within their scope. Preserve
+source bytes and any pre-existing custody boundaries.
 
 For each item, identify the statements to extract, relevant definitions and
 dependencies, exact source locations, current read depth, and needed consumer

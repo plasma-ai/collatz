@@ -34,9 +34,9 @@ reading. Each fresh context then reads, from this worktree, `README.md`,
 `wiki/anatomy.md`, `wiki/verification.md`, `campaign/guides/verification.md`,
 and `campaign/AGENTS.md`; root `AGENTS.md` is already loaded by the harness.
 Allowed operating context, opened when the examination requires it:
-`wiki/approach_vetting.md` for the checklist's two neighboring disciplines
-and source fidelity, and `lean/README.md` with the statement-fidelity section
-of `wiki/lean_authoring.md` for kernel fidelity examinations. These pages are
+`wiki/approach_vetting.md` for scoped obstructions and `wiki/evidence.md` for
+source fidelity, and `lean/README.md` with the statement-fidelity section of
+`wiki/lean_authoring.md` for kernel fidelity examinations. These pages are
 operating rules; they do not widen the commissioned mathematical read set, and
 their links into research pages are not followed.
 

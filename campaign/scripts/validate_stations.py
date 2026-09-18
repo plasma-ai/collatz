@@ -5,6 +5,10 @@ Requires an installed Fractal development environment. Invoke with --repo and
 --output, both explicit; --output must be outside the source repository. Every
 run creates a new directory there, never overwriting an earlier receipt.
 
+The bounded --check-source mode needs Jinja2 and the target's declared Python
+dependencies, but never initializes Fractal or writes Git state. An optional
+--receipt saves its full results to a new external JSON file.
+
 This exercises real template rendering, Node.init, step discovery and dispatch
 up to the provider process boundary. It does not establish model availability,
 instruction compliance, mathematical correctness, or the semantics of arbitrary
@@ -31,6 +35,7 @@ import sys
 import tempfile
 import tomllib
 import traceback
+from types import SimpleNamespace
 from unittest.mock import patch
 
 
@@ -479,8 +484,10 @@ record = {'command': command, 'argv': arguments, 'cwd': os.getcwd(),
           'python_executable': sys.executable, 'sys_prefix': sys.prefix}
 try:
     if command == 'git':
-        assert arguments == ['rev-parse', '--show-toplevel'], arguments
-        print(worktree)
+        if arguments == ['rev-parse', '--show-toplevel']:
+            print(worktree)
+        else:
+            assert arguments == ['lfs', 'version'], arguments
     elif command == 'uv':
         # Inspect the fresh search path even if site startup already imported typing.
         typing_spec = importlib.machinery.PathFinder.find_spec('typing', sys.path)
@@ -499,7 +506,13 @@ try:
 finally:
     with open(os.environ['VALIDATOR_COMMAND_RECORD'], 'a') as stream:
         stream.write(json.dumps(record) + '\\n')
-sys.exit(int(os.environ.get('VALIDATOR_' + command.upper() + '_STATUS', '0')))
+status = int(os.environ.get('VALIDATOR_' + command.upper() + '_STATUS', '0'))
+if command == 'git' and arguments == ['lfs', 'version']:
+    status = int(os.environ.get('VALIDATOR_LFS_STATUS', '0'))
+target = os.environ.get('VALIDATOR_UV_FAIL_TARGET')
+if command == 'uv' and target and target not in arguments:
+    status = 0
+sys.exit(status)
 ''')
     for command in commands:
         executable = binary / command
@@ -557,26 +570,44 @@ def assert_hook_commands(node, output):
     env = {**os.environ, 'VALIDATOR_COMMAND_RECORD': str(log),
            'VALIDATOR_WORKTREE': str(node.worktree),
            'PATH': str(binary)}
+    guidance = [
+        ['run', '--no-sync', 'wiki', 'update', '--check', '--path', 'campaign/guides'],
+        ['run', '--no-sync', 'wiki', 'lint', '--path', 'campaign/guides'],
+    ]
+    gate = ['run', '--no-sync', 'collatz', 'gate', '--path', '.']
     expected = {
-        'lint.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean-if-changed', '--strict'],
-        'validate.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean', '--strict'],
-        'test.sh': ['run', '--no-sync', 'collatz', 'gate', '--lean-if-changed', '--strict'],
+        'lint.sh': [*guidance, [*gate, '--lean-if-changed', '--strict']],
+        'validate.sh': [*guidance, [*gate, '--lean', '--strict']],
+        'test.sh': [*guidance, [*gate, '--lean-if-changed', '--strict']],
     }
     records = []
-    for label, inherited, status in (('clean_environment', None, 0), ('poisoned_environment', sentinel, 0),
-                                      ('uv_failure', sentinel, 29)):
-        case_env = script_test_environment({**env, 'VALIDATOR_UV_STATUS': str(status)}, inherited)
-        for hook, argv in expected.items():
-            result = run(['bash', str(node.node_dir / 'scripts' / hook)],
+    cases = (
+        ('clean_environment', None, 0, ''),
+        ('poisoned_environment', sentinel, 0, ''),
+        ('update_failure', sentinel, 29, 'update'),
+        ('lint_failure', sentinel, 29, 'lint'),
+        ('gate_failure', sentinel, 29, 'gate'),
+        ('scoped_selection', sentinel, 0, ''),
+    )
+    for label, inherited, status, target in cases:
+        case_env = script_test_environment({**env, 'VALIDATOR_UV_STATUS': str(status),
+                                            'VALIDATOR_UV_FAIL_TARGET': target}, inherited)
+        for hook, commands in expected.items():
+            extra = ['--no-precommit'] if label == 'scoped_selection' else []
+            selected = [*commands[:-1], [*commands[-1], *extra]]
+            result = run(['bash', str(node.node_dir / 'scripts' / hook), *extra],
                          cwd=node.worktree / 'tools/core', env=case_env, check=False)
             assert result.returncode == status, (label, hook, result)
             calls = [json.loads(line) for line in log.read_text().splitlines()]
-            assert len(calls) == len(records) + 1, (label, hook, calls)
-            record = calls[-1]
-            assert record['command'] == 'uv' and record['argv'] == argv, (hook, record)
-            assert record['cwd'] == str(node.worktree), record
-            assert_recorded_environment(record, node.worktree)
-            records.append({**record, 'case': label, 'hook': hook, 'exit_code': result.returncode})
+            count = next(index + 1 for index, argv in enumerate(selected) if target in argv) if status else len(selected)
+            expected_calls = selected[:count]
+            new_calls = calls[len(records):]
+            assert len(new_calls) == len(expected_calls), (label, hook, calls)
+            for record, argv in zip(new_calls, expected_calls):
+                assert record['command'] == 'uv' and record['argv'] == argv, (hook, record)
+                assert record['cwd'] == str(node.worktree), record
+                assert_recorded_environment(record, node.worktree)
+                records.append({**record, 'case': label, 'hook': hook, 'exit_code': result.returncode})
     return records
 
 
@@ -597,6 +628,8 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
         variants.append(('sync_failure', 'source_only', True, 0, 31, True))
         if fetches:
             variants.append(('fetch_failure', 'source_only', True, 23, 0, True))
+        if station == 'librarian':
+            variants.append(('lfs_unavailable', 'modern', True, 0, 0, True))
     records = []
     for label, cache, claude_available, lake_status, sync_status, poison_environment in variants:
         case = root / label
@@ -632,7 +665,8 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
             marker.write_text('Fixture marker; not a compiled Lean artifact.\n')
         env = {**os.environ, 'PATH': str(binary), 'VALIDATOR_COMMAND_RECORD': str(log),
                'VALIDATOR_WORKTREE': str(worktree), 'VALIDATOR_UV_STATUS': str(sync_status),
-               'VALIDATOR_LAKE_STATUS': str(lake_status)}
+               'VALIDATOR_LAKE_STATUS': str(lake_status),
+               'VALIDATOR_LFS_STATUS': str(int(label == 'lfs_unavailable'))}
         env = script_test_environment(env, sentinel)
         result = run([shell, str(node.node_dir / 'scripts/setup.sh')],
                      cwd=worktree / 'tools/core', env=env, check=False)
@@ -644,9 +678,14 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
         git_calls = [call for call in calls if call['command'] == 'git']
         uv_calls = [call for call in calls if call['command'] == 'uv']
         lake_calls = [call for call in calls if call['command'] == 'lake']
-        assert len(git_calls) == 1, (station, label, calls)
+        assert len(git_calls) == (2 if station == 'librarian' else 1), (station, label, calls)
         assert git_calls[0]['argv'] == ['rev-parse', '--show-toplevel'], git_calls
         assert git_calls[0]['cwd'] == str(worktree / 'tools/core'), git_calls
+        if station == 'librarian':
+            assert git_calls[1]['argv'] == ['lfs', 'version'], git_calls
+            assert git_calls[1]['cwd'] == str(worktree), git_calls
+            assert_recorded_environment(git_calls[1], worktree)
+            assert ('Git LFS unavailable' in result.stderr) == (label == 'lfs_unavailable'), result
         if missing_claude:
             assert result.returncode != 0 and 'Missing step agent: claude' in result.stderr, (station, label, result)
             assert not uv_calls and not lake_calls, (station, label, calls)
@@ -665,7 +704,7 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
                     assert call['argv'] == ['exe', 'cache', 'get'] and call['cwd'] == str(worktree / 'lean'), call
                     assert_recorded_environment(call, worktree)
                 assert ('cold' in result.stderr) == cold, (station, label, result.stderr)
-        expected_order = ['git'] + ([] if missing_claude else ['uv']) + ['lake'] * len(lake_calls)
+        expected_order = ['git'] * len(git_calls) + ([] if missing_claude else ['uv']) + ['lake'] * len(lake_calls)
         assert [call['command'] for call in calls] == expected_order, (station, label, calls)
         entry = {'case': label, 'cache_layout': cache, 'claude_available': claude_available,
                  'explicit_step_agents': explicit_agents, 'exit_code': result.returncode,
@@ -677,17 +716,143 @@ def assert_setup_commands(node, station, output, steps, *, cache_matrix=False):
     return records
 
 
+def check_source(source, receipt=None):
+    """Check source rendering, recipes, and inert hooks without Git writes or models."""
+    from jinja2 import Environment, StrictUndefined, UndefinedError
+
+    environment = Environment(undefined=StrictUndefined, keep_trailing_newline=True)
+    before = source_inventory(source)
+    before_index = index_digest(source)
+    stations = source / 'campaign/stations'
+    assert sorted(path.name for path in stations.iterdir() if path.is_dir()) == sorted(CHAINS)
+    checks = {'shared': assert_shared_station_inputs(stations), 'stations': []}
+    with tempfile.TemporaryDirectory(prefix='collatz-station-source-check-') as temporary:
+        output = Path(temporary).resolve()
+        for station in sorted(CHAINS):
+            directory = stations / station
+            assert sorted(path.name for path in (directory / 'steps').glob('*.md')) == filenames(station)
+            assert json.loads((directory / 'config.json').read_text()) == NODE_CONFIG
+            codex = {**CODEX_CONFIG}
+            claude = {**CLAUDE_CONFIG}
+            if station == 'surveyor':
+                codex['tools'] = {'web_search': False}
+                claude['permissions'] = {**CLAUDE_CONFIG['permissions'], 'deny': SURVEYOR_CLAUDE_DENY}
+            assert tomllib.loads((directory / 'agents/codex/config.toml').read_text()) == codex
+            assert json.loads((directory / 'agents/claude/settings.json').read_text()) == claude
+            assert tomllib.loads((directory / '_template.toml').read_text()) == {'values': {'work_timeout': '6h'}}
+            readme = (directory / 'README.md').read_text()
+            if station == 'librarian':
+                assert_librarian_readme(readme)
+            charter = (directory / 'NODE.md').read_text()
+            for relative in reading_paths(charter):
+                assert (source / relative).is_file(), (station, relative)
+            values = {'commission': COMMISSION, 'work_timeout': '20m'}
+            if station == 'surveyor':
+                values['pin'] = '1' * 40
+            rendered = environment.from_string(charter).render(**values)
+            assert COMMISSION in re.sub(r'^> ?', '', rendered, flags=re.M)
+            for missing in ('commission', 'pin') if station == 'surveyor' else ('commission',):
+                try:
+                    environment.from_string(charter).render(**{key: value for key, value in values.items()
+                                                              if key != missing})
+                except UndefinedError:
+                    pass
+                else:
+                    raise AssertionError((station, 'Missing input rendered', missing))
+            cases = cases_for(station, readme)
+            steps = []
+            for filename in filenames(station):
+                text = (directory / 'steps' / filename).read_text()
+                step_name = names([filename])[0]
+                assert_frontmatter_text(text, expected_frontmatter(
+                    station, step_name, Case('source', work_timeout='{{ work_timeout }}')), filename)
+                for case in cases:
+                    if 'steps/' + filename not in case.excludes:
+                        result = environment.from_string(text).render(work_timeout=case.work_timeout)
+                        assert_frontmatter_text(result, expected_frontmatter(station, step_name, case), filename)
+                steps.append(SimpleNamespace(agent='claude' if '\nagent: claude\n' in text else None))
+            refused = []
+            invalid = [(filename,) for filename in ('steps/99-UNKNOWN.md',)]
+            invalid.extend(exclusions_for(station, set(CHAINS[station].split()) - {step})
+                           for step in sorted(CORE[station]))
+            if 'CHALLENGE' in CHAINS[station].split():
+                invalid.extend(exclusions_for(station, set(CHAINS[station].split()) - {step})
+                               for step in ('CHALLENGE', 'RESOLVE'))
+            for excludes in invalid:
+                try:
+                    validate_selection(station, excludes)
+                except ValueError:
+                    refused.append(excludes)
+                else:
+                    raise AssertionError((station, 'Invalid selection accepted', excludes))
+            for path in (directory / 'scripts').glob('*.sh'):
+                run(['bash', '-n', str(path)], cwd=source)
+                assert path.stat().st_mode & 0o111, ('Script not executable', path)
+            node = SimpleNamespace(worktree=source, node_dir=directory)
+            station_output = output / station
+            station_output.mkdir()
+            hooks = assert_hook_commands(node, station_output)
+            setup = assert_setup_commands(node, station, station_output, steps, cache_matrix=True)
+            checks['stations'].append({'station': station, 'recipe_and_route_cases': len(cases),
+                                       'negative_selections': refused, 'hooks': hooks, 'setup': setup})
+    assert source_inventory(source) == before, 'Source changed during bounded checks.'
+    assert index_digest(source) == before_index, 'Source index changed during bounded checks.'
+    checks.update(status='passed', scope='Bounded source rendering and inert hook fixtures',
+                  source_inventory=before, index_sha256=before_index,
+                  limits=['No Fractal initialization or dispatch; no Git writes.',
+                          'No provider, live task, mathematical job, native gate, or Lean execution.'])
+    if receipt:
+        with receipt.open('x') as stream:
+            json.dump(checks, stream, indent=2)
+            stream.write('\n')
+    summary = {
+        'status': checks['status'], 'scope': checks['scope'],
+        'source_inventory_sha256': json_digest(before), 'index_sha256': before_index,
+        'stations': [
+            {'station': entry['station'], 'recipe_and_route_cases': entry['recipe_and_route_cases'],
+             'negative_selections': len(entry['negative_selections']),
+             'hook_calls': len(entry['hooks']), 'setup_cases': len(entry['setup'])}
+            for entry in checks['stations']
+        ],
+        'receipt': str(receipt) if receipt else None, 'limits': checks['limits'],
+    }
+    print(json.dumps(summary, indent=2))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo', type=Path, required=True, help='Source checkout; never modified.')
-    parser.add_argument('--output', type=Path, required=True, help='External parent for retained runs.')
+    parser.add_argument('--output', type=Path, help='External parent for retained runs.')
     parser.add_argument('--runtime-root', type=Path,
                         help='External parent for disposable runtime; defaults to the system temp directory.')
     parser.add_argument('--fractal-source', type=Path,
                         help='Optional explicit Fractal source checkout; otherwise use installed Fractal.')
+    parser.add_argument('--check-source', action='store_true',
+                        help='Bounded source/render/hook checks only; no Git writes or Fractal calls.')
+    parser.add_argument('--receipt', type=Path,
+                        help='New external JSON file for --check-source results; never overwritten.')
     args = parser.parse_args()
     isolate_environment()
     source = args.repo.resolve()
+    if sys.flags.optimize:
+        parser.error('Run without -O: validation assertions must remain enabled.')
+    if args.check_source:
+        if args.output or args.runtime_root or args.fractal_source:
+            parser.error('--check-source takes only --repo')
+        receipt = args.receipt.absolute() if args.receipt else None
+        if receipt:
+            if receipt.exists() or receipt.is_symlink():
+                parser.error('--receipt must be a new file')
+            if receipt.resolve().is_relative_to(source):
+                parser.error('--receipt must be outside --repo')
+            if not receipt.parent.is_dir():
+                parser.error('--receipt parent must already exist')
+        check_source(source, receipt)
+        return
+    if args.receipt:
+        parser.error('--receipt is only supported with --check-source')
+    if args.output is None:
+        parser.error('--output is required for full dormant deployment checks')
     output = args.output.resolve()
     if output == source or output.is_relative_to(source):
         parser.error('--output must be outside --repo')

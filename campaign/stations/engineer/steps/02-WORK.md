@@ -21,8 +21,10 @@ a sufficient supplied contract and validate its tool directly.
 
 Construct or repair the tool, enumerator, certificate and checker, or evidence
 harness as needed. Invent useful algorithms, representations, and exact
-reductions; reuse shared map and arithmetic APIs in `tools/` and test their
-actual callers when changing them. Follow the evidence layout for helpers,
+reductions. Use `tools.Checker` and `tools.evidence_parser` for shared evidence
+reporting; mathematical algorithms belong with their owner unless an actual
+shared API serves several consumers. Test existing callers when changing a
+shared interface. Follow the evidence layout for helpers,
 assets, independent legs, and disposable output. Justify the
 soundness obligations behind pruning, coverage, certificates, and inference.
 Compose returned interfaces and consumer assumptions with their

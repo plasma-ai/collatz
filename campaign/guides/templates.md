@@ -339,7 +339,8 @@ regenerate and lint all affected wiki roots, and run the repository gates. A
 dormant rendering fixture needs no paid launch: clone the repository into
 scratch, copy the edited `campaign/` tree in, commit there, run
 `fractal init --agent codex` and `fractal node config set local=true`, then
-`fractal node init` one node per station with an inert
+track and commit the inspected setup baseline under [[runtime]] before
+`fractal node init` creates one node per station with an inert
 `--set 'commission="..."'` and each recipe's exclusion list (the surveyor with
 `--pin`, `--blind`, and `--sealed`), and inspect the rendered charter, steps,
 and `fractal node diff` without ever starting a node. Sequence these checks with

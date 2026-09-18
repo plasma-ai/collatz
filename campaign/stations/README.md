@@ -122,9 +122,8 @@ acquisition, EXTRACT owns source-faithful canonical result pages, and INTEGRATE
 owns source digests, read status, links, and the checked candidate even when
 there are no child returns. COMMIT freezes the final checked bytes. The parent
 then commissions a separate Surveyor/Astra max focused statement-fidelity pass,
-handles bounded repair and
-recheck, and performs intake under
-[the librarian handoff contract](../guides/commissioning.md#librarian-fidelity-handoff).
+handles bounded repair and recheck, and performs intake under the
+[handoff contract](../guides/commissioning.md#librarian-fidelity-handoff).
 This checks extraction fidelity, confers no tier or full-proof verification,
 and creates no audit trigger for ordinary reuse. For librarian work, Fable is
 available only through a parent commission on a concrete unresolved dispute.
@@ -167,8 +166,9 @@ must remain an intact prefix, and the only new parsed leaf must be
 `projects."<inspected project root>".trust_level = "trusted"`. Match the literal
 inspected project key; do not substitute a worktree path or symlink spelling.
 Every other parsed value must match. Verify effective routing, effort, features,
-approval policy and caps against the accepted launch, since
-[project trust can enable project-local settings](https://learn.chatgpt.com/docs/config-file/config-reference).
+approval policy and caps against the accepted launch: project trust can enable
+project-local settings, as described in the
+[reference](https://learn.chatgpt.com/docs/config-file/config-reference).
 
 Keep the before/after hashes and observed difference privately. Do not assume
 this append occurs or attribute its writer or time without a trace. This
@@ -189,21 +189,28 @@ accepted Fractal environment and the target-local Python/import checks.
 The scripts enter the target worktree, clear `VIRTUAL_ENV`, `UV_PROJECT`,
 `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`, and `UV_NO_PROJECT`, and set
 `PYTHONPATH` to exactly its root with `export PYTHONPATH="$WORKTREE_DIR"`.
-This removes inherited project selection and legacy `tools/` entries before
-invoking uv, preventing flat `tools/typing.py` from shadowing stdlib `typing`.
+This removes inherited project selection and inherited `PYTHONPATH` entries
+before invoking uv, so `tools` resolves to this worktree's package and no
+inherited entry shadows a standard-library module such as `typing`.
 The Python import remains `tools`; the CLI is `collatz`.
 
-`lint.sh` runs `uv run --no-sync collatz gate --lean-if-changed --strict`,
-adding the Lean legs unless a valid receipt covers the prospective `lean/`
-inputs, and failing on any leg skipped for a missing tool. `test.sh` delegates
-to that lint hook without a commit. `validate.sh` runs
-`uv run --no-sync collatz gate --lean --strict`, the full battery, for the
-parent's `merge --validate` and manual upstream intake; the seven copies are
-identical. These gates never synchronize the Python environment or fetch a
+`lint.sh` checks the campaign wiki and runs
+`uv run --no-sync collatz gate --path . --lean-if-changed --strict`, adding the
+Lean leg unless a valid receipt covers the prospective `lean/` inputs, and
+failing on any leg skipped for a missing tool. `test.sh` delegates to that lint
+hook without a commit; both forward extra arguments to the gate. `validate.sh`
+runs `uv run --no-sync collatz gate --path . --lean --strict`, the full battery,
+for the parent's `merge --validate` and manual upstream intake; the seven copies
+are identical. These gates never synchronize the Python environment or fetch a
 missing cache in place. Their Lean leg checks the full build, axiom audit, and
-refusal self-test stamp freshness. Regenerate affected views with the target's
-`uv run --no-sync wiki` and run relevant claim evidence before an authorized
-commit; the hook does not run claim evidence.
+self-test stamp freshness. The validated-tree receipt is a gate
+convenience and never an acceptance record; a tier-2 warrant stays bound to its
+checked commit until a fresh non-author clean gate. Regenerate affected views
+with the target's `uv run --no-sync wiki` and run relevant claim evidence
+before an authorized commit; the hook does not run claim evidence.
 
 The pre-commit formatter excludes this template tree to preserve deployed
-prompt formatting. Parent inspection and the repository gate remain required.
+prompt formatting, and it excludes a node's deployed seed surfaces under
+`.fractal/` for the same reason: a node commits its charter, steps, memory
+and skills as deployed and never rewrites them, so the hooks must not either.
+Parent inspection and the repository gate remain required.

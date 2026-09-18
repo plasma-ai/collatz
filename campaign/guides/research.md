@@ -11,8 +11,10 @@ updated: 2026-09-05T00:00:00Z
 
 # research
 
-Read [corpus anatomy](../../wiki/anatomy.md) for proof sketches, provisional
-premises, evidence, and mathematical standing, and
+Read [research arguments](../../wiki/research.md) for proof sketches and
+provisional premises, [evidence](../../wiki/evidence.md) for the evidence
+contract, [verification](../../wiki/verification.md) for mathematical standing,
+[corpus anatomy](../../wiki/anatomy.md) for layout and status vocabulary, and
 [approach vetting](../../wiki/approach_vetting.md) for research method. Those
 rules apply with any harness. This guide explains their use in station work;
 [[principles]] explains the judgment behind that workflow.

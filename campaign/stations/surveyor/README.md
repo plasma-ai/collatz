@@ -86,10 +86,11 @@ fractal node config set local=true
 fractal node config get local
 ```
 
-Render without starting. Replace `TASK`, `REF`, `COMMIT`, and the resource
-placeholders with the authorized name, committed template revision, full frozen
-subject commit sha, and limits. The private values file states that same subject
-revision and its exact read and write boundaries.
+Commit the inspected setup baseline under [runtime](../../guides/runtime.md)
+before children fork. Render without starting. Replace `TASK`, `REF`, `COMMIT`,
+and the resource placeholders with the authorized name, committed template
+revision, full frozen subject commit sha, and limits. The private values file
+states that same subject revision and its exact read and write boundaries.
 
 ```sh
 fractal node init TASK \

@@ -26,14 +26,17 @@ resources with `fractal node time remaining` and `fractal node cost remaining`.
 ## Reading
 
 Each fresh context first reads, from this worktree, `README.md`,
-`wiki/anatomy.md`, `wiki/approach_vetting.md`, `campaign/AGENTS.md`, and
-`campaign/guides/research.md`; root `AGENTS.md` is already loaded by the
-harness. Open `wiki/math_authoring.md` and `wiki/weaving.md` before writing
-corpus pages; `campaign/guides/operations.md` and `campaign/guides/runtime.md`
-before intake, merges, commits, or closeout; and `wiki/verification.md` with
-`campaign/guides/verification.md`, in full, before commissioning or grading
-independent review. Open `campaign/guides/commissioning.md` and
-`campaign/guides/stations.md` before composing or launching a child.
+`wiki/anatomy.md`, `wiki/research.md`, `wiki/approach_vetting.md`,
+`campaign/AGENTS.md`, and `campaign/guides/research.md`; root `AGENTS.md` is
+already loaded by the harness. Open `wiki/math_authoring.md` and
+`wiki/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
+and `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
+and `wiki/verification.md` with `campaign/guides/verification.md`, in full,
+before commissioning or grading independent review. Open
+`campaign/guides/commissioning.md` and `campaign/guides/stations.md` before
+composing or launching a child.
+
+Before implementing or running mathematical evidence, read `wiki/evidence.md`.
 
 ## Instructions
 

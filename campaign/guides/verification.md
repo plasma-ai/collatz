@@ -97,7 +97,7 @@ pass too; a changing guide must not silently change its terms.
 Include the operating inputs needed to obey the commission: the rendered
 surveyor charter and steps, effective node configuration, accepted effective
 agent settings, installed native operating skill documents, and command help.
-Record their deployed identities in the launch packet separately from the
+Record their revisions and paths in the launch packet separately from the
 mathematical subject pin, so the reviewer can check operating files before
 reading them. A closed mathematical read set must not accidentally exclude the
 documentation needed for its required subscription check or own stop command.
@@ -149,13 +149,15 @@ a channel after exposure does not restore a contaminated context.
 
 ## Read dependency standing narrowly
 
-The neutral report contract requires the applicable committed dependency
-standing at verdict filing. Explicitly allow that narrow read in the commission:
-identify the commissioning branch, resolve its current revision, and read only
-the ledger at that revision, for example
-`git show LEDGER_REV:collatz/lemmas.md`. Record the resolved revision and
-dependency finding in the mathematical report. Do not use the old fork's ledger
-as though it were current or merge the whole parent to obtain a few tiers.
+The neutral report contract requires the actual dependency standing when a
+verdict is accepted. Explicitly allow that narrow read in the commission:
+identify the commissioning branch, resolve its current revision, and read the
+relevant claim metadata, statements, proof interfaces, and generated ledger at
+that revision, for example `git show LEDGER_REV:collatz/lemmas.md`. Record the
+resolved revision and dependency finding in the mathematical report. The ledger
+is a view, not the complete premise interface; name the exact supporting paths
+in the commission. Do not use the old fork's ledger as though it were current or
+merge the whole parent to obtain a few tiers.
 
 If a necessary dependency's grade is pending, hold the verdict or record the
 current and prospective readings for the grader to resolve under the neutral
@@ -167,17 +169,19 @@ audit can continue with its qualifications.
 
 ## Deliver, grade, and reconcile
 
-Freeze the completed report and any independent keeper code at the commissioned
-delivery surface. Retain exact inputs and rerun instructions for computational
-checks; a purely mathematical examination retains its derivation and attacks.
-The default is a private handoff that the parent can copy unchanged into the
-claim's durable verification home, normally `evidence/verify/`. The reviewer
-need not expand its read set to run repository-wide gates or perform public
-filing. The report records the subject, independent reasoning, actual exposure
-and isolation facts, attacks, dependencies, and verdict. Raw inbox output,
-launches, spend, and chronological diagnostics remain private.
+Deliver the completed report and any independent keeper code at the commissioned
+delivery surface, naming the subject revision and paths. Retain exact inputs and
+rerun instructions for computational checks; a purely mathematical examination
+retains its derivation and attacks. The default is a private handoff that the
+parent files in the claim's durable verification home, normally
+`evidence/verify/`; once filed, the record is maintained under
+[verification](../../wiki/verification.md) (assessment kept, names removed). The
+reviewer need not expand its read set to run repository-wide gates or perform
+public filing. The report records the subject, independent reasoning, actual
+exposure and isolation facts, attacks, dependencies, and verdict. Raw inbox
+output, launches, spend, and chronological diagnostics remain private.
 
-The completed frozen handoff can satisfy the surveyor's assignment before corpus
+The completed handoff can satisfy the surveyor's assignment before corpus
 integration or grading. A commit, saved report fragment, or private finish
 fingerprint is not a verdict. Use the full words **refutation-failed** and
 **refuted-as-stated**, which mean opposite things. A failed proof without a

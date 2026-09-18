@@ -39,6 +39,8 @@ merges, commits, or closeout; `campaign/guides/commissioning.md` and
 commissioning or grading independent review. The fresh CHALLENGE context reads
 only the list in its own step.
 
+Before implementing or running mathematical evidence, read `wiki/evidence.md`.
+
 ## Instructions
 
 Build the commissioned tool, exact search or finite census, certificate and

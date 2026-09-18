@@ -38,6 +38,8 @@ before commissioning or grading independent review. Open
 composing or launching a child. The fresh CHALLENGE context reads only the list
 in its own step.
 
+Before implementing or running mathematical evidence, read `wiki/evidence.md`.
+
 ## Instructions
 
 Dedicated formalization follows independent examination of the argument you

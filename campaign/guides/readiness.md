@@ -48,6 +48,23 @@ still changing.
 
 ## Deployment and runtime checks
 
+For a bounded source and hook check before full deployment validation, use the
+accepted Fractal Python with Jinja2 and the target's declared dependencies:
+
+```sh
+/path/to/accepted-fractal-python -B campaign/scripts/validate_stations.py \
+  --repo /path/to/candidate --check-source \
+  --receipt /path/to/private/new-source-check.json
+```
+
+This checks single-pass Jinja rendering, required template inputs, the seven
+step inventories and documented recipes, route metadata, invalid selections,
+named reading paths, and inert hook/setup fixtures. It writes no Git state,
+calls no Fractal API or model, and runs no native gate, Lean, or mathematical
+job. The optional receipt path must be a new file outside the repository. This
+check does not establish real Fractal initialization or dispatch; retain the
+full deployment checks below as a separate obligation.
+
 Run the standalone deployment helper with the Python interpreter belonging to
 the accepted Fractal CLI environment and its required dependencies, including
 `tomli_w`. Substitute that interpreter below and retain explicit external
@@ -151,16 +168,16 @@ bash campaign/stations/crew/scripts/validate.sh
 
 The wrapper runs `uv run --no-sync collatz gate --lean --strict` with exactly
 the target root on `PYTHONPATH` and cleared project selectors under
-[[commissioning]]. It checks the full Lean build, axiom audit and refusal
-self-test stamp freshness. Verify real uv invocation and failure propagation; a
-recorder receipt does not cover these checks. Then a prose-only conditional node
-gate should visibly skip unchanged, previously validated Lean inputs while
-running the other checks. Missing, invalid or mismatched receipts must not grant
-that skip. Input changes during Lean validation must fail and leave no new
-receipt. The validated-tree receipt is a gate convenience and never an
-acceptance record; a tier-2 warrant stays bound to its checked commit until a
-fresh non-author clean gate. Parent merge validation remains full; check the
-actual final bytes after hooks.
+[[commissioning]]. It checks the full Lean build, axiom audit and self-test
+stamp freshness. Verify real uv invocation and failure propagation; a recorder
+receipt does not cover these checks. Then a prose-only conditional node gate
+should visibly skip unchanged, previously validated Lean inputs while running
+the other checks. Missing, invalid or mismatched receipts must not grant that
+skip. Input changes during Lean validation must fail and leave no new receipt.
+The validated-tree receipt is a gate convenience and never an acceptance record;
+a tier-2 warrant stays bound to its checked commit until a fresh non-author
+clean gate. Parent merge validation remains full; check the actual final bytes
+after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three

@@ -43,20 +43,20 @@ enlarge that permission.
    mathematical evidence after the last changes. Invoke the authorized local
    `fractal commit "short lowercase summary"`; its lint hook runs
    `uv run --no-sync collatz gate --lean-if-changed --strict` in the prepared
-   target environment. This commit battery adds the Lean legs unless a valid
-   receipt covers the prospective `lean/` inputs, so do not duplicate it
-   immediately beforehand. Use the station's `test.sh` when validation is needed
-   without a commit. Inspect the hook result and any rewrites; resolve failures
-   and rerun checks affected by subsequent changes. `.pre-commit-config.yaml`
-   excludes `.fractal/` from the formatting hooks, so a hook never rewrites a
-   node's seed files (`NODE.md`, steps, `memory/`); a rewrite there is a
-   configuration defect for the operator to repair, not a change for the node to
-   accept or decline. A no-op creates no new revision. An authority denial
-   requires a permitted partial handoff, never a different commit tool or bypass
-   flag. An authorized gate failure calls for repair within scope. Follow
-   [[runtime]] before adoption into a public contribution. An isolated surveyor
-   can instead complete its commissioned private handoff; the parent handles
-   corpus integration and its gates.
+   target environment, after checking the campaign wiki. This commit battery
+   adds the Lean legs unless a valid receipt covers the prospective `lean/`
+   inputs, so do not duplicate it immediately beforehand. Use the station's
+   `test.sh` when validation is needed without a commit. Inspect the hook result
+   and any rewrites; resolve failures and rerun checks affected by subsequent
+   changes. `.pre-commit-config.yaml` excludes `.fractal/` from the formatting
+   hooks, so a hook never rewrites a node's seed files (`NODE.md`, steps,
+   `memory/`); a rewrite there is a configuration defect for the operator to
+   repair, not a change for the node to accept or decline. A no-op creates no
+   new revision. An authority denial requires a permitted partial handoff, never
+   a different commit tool or bypass flag. An authorized gate failure calls for
+   repair within scope. Follow [[runtime]] before adoption into a public
+   contribution. An isolated surveyor can instead complete its commissioned
+   private handoff; the parent handles corpus integration and its gates.
 5. **Continue or finish deliberately.** Renew only when the remaining question,
    observed progress, and resources justify it. Self-finish follows the checked
    deliverable and necessary child disposition. Ordinary iterations may retain

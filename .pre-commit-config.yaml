@@ -38,7 +38,6 @@ repos:
     rev: v3.13.1-1
     hooks:
       - id: shfmt
-        files: ^lean/scripts/(audit_selftest|gate|selftest_digest)\.sh$
         args:
           - -w
           - -i=4
@@ -48,7 +47,6 @@ repos:
     rev: v0.11.0.1
     hooks:
       - id: shellcheck
-        files: ^lean/scripts/(audit_selftest|gate|selftest_digest)\.sh$
   - repo: https://github.com/hukkin/mdformat
     rev: 1.0.0
     hooks:

@@ -5,8 +5,8 @@ detached: true
 
 ## Challenge
 
-This is a fresh thread. Read only this step, the charter, the Evidence and
-Tiers sections of `wiki/anatomy.md`, and the statement-fidelity section of
+This is a fresh thread. Read only this step, the charter, `wiki/evidence.md`,
+the Tiers section of `wiki/anatomy.md`, and the statement-fidelity section of
 `wiki/lean_authoring.md`; then the commission, correspondence, and formal
 sources with their consumed definitions and data.
 

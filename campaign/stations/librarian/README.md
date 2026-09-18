@@ -51,8 +51,8 @@ set `effort: high` and share the same Codex session within an iteration.
 Their step effort overrides the node's `max` preset and any node `--effort`
 flag. Retain this Astra author route; there are no Fable steps, detached author
 challenges, or independent reviewers in the chain. A stronger independent
-statement-fidelity examination runs in a separate Astra/max Surveyor commissioned
-by the parent.
+statement-fidelity examination runs in a separate Astra/max Surveyor
+commissioned by the parent.
 
 Both agent configurations are retained to prevent accidental inheritance of a
 parent's instruction overrides. `agents/codex/config.toml` keeps the native
@@ -109,7 +109,9 @@ fractal node config set local=true clone_dirs=lean/.lake
 fractal node config get local
 ```
 
-Render without starting. Replace `TASK`, `REF`, and resource placeholders with
+Commit the inspected setup baseline under
+[runtime](../../guides/runtime.md) before children fork. Render without
+starting. Replace `TASK`, `REF`, and resource placeholders with
 the authorized name, committed template revision, and actual limits. The private
 values file contains the full authorized assignment:
 
@@ -133,10 +135,17 @@ launch belongs inside this station.
 
 The setup and check scripts use the real repository environment. `setup.sh`
 syncs `.venv/` with the test, lint, and type groups and checks launch tools and
-Lean-cache readiness. `lint.sh` runs `collatz gate --lean-if-changed --strict`
-and `test.sh` invokes it. `validate.sh` runs the full
-`collatz gate --lean --strict` for parent integration. Mechanical success
-does not establish statement fidelity or verify a source proof; author
-comparisons must apply to the final bytes after any hook rewrites.
+Lean-cache readiness. It checks local Git LFS availability without installing or
+hydrating objects. INVENTORY distinguishes LFS pointers from readable source
+bytes and requests only authorized, scoped acquisition. `lint.sh` checks
+`campaign/guides/` with wiki update in check mode and wiki lint, then runs
+`uv run --no-sync collatz gate --path . --lean-if-changed --strict`, forwarding
+extra arguments to the gate. `test.sh` delegates to that lint hook without a
+commit. `validate.sh` runs
+`uv run --no-sync collatz gate --path . --lean --strict`, the full battery, for
+parent integration. Mechanical success does not establish statement fidelity or
+verify a source proof; author comparisons must apply to the final bytes after
+any hook rewrites.
 
-The parent follows the [librarian fidelity handoff](../../guides/commissioning.md#librarian-fidelity-handoff).
+The parent follows the
+[fidelity handoff](../../guides/commissioning.md#librarian-fidelity-handoff).

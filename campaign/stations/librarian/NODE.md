@@ -26,8 +26,9 @@ resources with `fractal node time remaining` and `fractal node cost remaining`.
 ## Reading
 
 Each fresh context first reads, from this worktree, `README.md`,
-`wiki/anatomy.md`, `campaign/AGENTS.md`, and the source holding and extraction
-policy below the separator in `collatz/library/_index.md`; root `AGENTS.md`
+`wiki/anatomy.md`, `campaign/AGENTS.md`, `wiki/evidence.md` for source fidelity
+and evidence, and the source holding and extraction policy below the separator
+in `collatz/library/_index.md`; root `AGENTS.md`
 is already loaded by the harness. Read `wiki/math_authoring.md` and
 `wiki/weaving.md` before writing corpus pages; `campaign/guides/operations.md`
 and `campaign/guides/runtime.md` before synchronization, commits, or closeout;

@@ -114,11 +114,11 @@ uv environment under [[commissioning]] before merge validation, using
 `uv sync --group test --group lint --group type` from that root; do not copy
 another worktree's `.venv`. Prepare the matching compiled Lean cache separately.
 Recover any interrupted Git operation first. Preserve owned dirty work by an
-authorized checked commit or a recoverable private copy/stash; verify its
-contents and restore it deliberately. Never discard another author's changes.
-Resolve the source ref to an immutable commit and inspect it before beginning.
-Check relevant ignored files too: ordinary status output omits them, and
-incoming tracked paths can overwrite them.
+authorized checked commit or a recoverable private copy; verify its contents and
+restore it deliberately. Never discard another author's changes. Resolve the
+source ref to an immutable commit and inspect it before beginning. Check
+relevant ignored files too: ordinary status output omits them, and incoming
+tracked paths can overwrite them.
 
 ```sh
 git rev-parse --verify 'INCOMING_REF^{commit}'
