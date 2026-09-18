@@ -5,10 +5,10 @@ desc: |
   zero-window, demand, and membership lemmas the canonical-core
   closure still assumes. Verification debt, not open mathematics --
   the proofs are filed at sibling claim L441 (the lock's partial
-  closing theorem), whose recorded tier-1 warrant meets the door's
-  verified-grade condition; uncashed -- the canonical-core composed
-  closure still owes its statement of record before it sheds its
-  last hypothesis.
+  closing theorem), author-recorded at tier 0, so the door's
+  verified-grade condition is not yet met; the canonical-core
+  composed closure still owes that grade and its statement of record
+  before it sheds its last hypothesis.
 tags: []
 sources: []
 status: open
@@ -43,17 +43,19 @@ reproduction legs. What the door names is verified grade on that
 claim, not a derivation: this door's content has contracted to that
 dependency edge.
 
-**Where the grade stands.** The condition this door names is
-recorded in-corpus:
-[[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441's
-standing carries a tier-1 warrant -- an independent fresh-context
-refutation attempt re-derived Lemma S (the zero window), Lemma D
-(the demand), and Theorem L, including the exact per-scale sweep of
-all 23683 scales, and failed to refute the claim]]. Nothing has
-cashed it: the composed canonical-core closure this door conditions
-remains unminted, and the cash-out reads as a statement of record,
-not new mathematics -- though a freshly minted composed row would
-still owe its own grade.
+**Where the grade stands.** The condition this door names is not
+met in-corpus:
+[[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441
+is author-recorded (tier 0) -- its card describes an independent
+fresh-context refutation attempt that re-derived Lemma S (the zero
+window), Lemma D (the demand), and Theorem L, including the exact
+per-scale sweep of all 23683 scales, and failed to refute the claim,
+but only the reviewer's harness is retained, with no report or
+grade]]. The door therefore owes a graded independent review of
+L441 first; once that record exists, the cash-out reads as a
+statement of record, not new mathematics -- the composed
+canonical-core closure this door conditions remains unminted, and a
+freshly minted composed row would still owe its own grade.
 
 **What consumption yields.** With M1 landed at verified grade, the composed
 per-scale closure of the canonical core -- no integral orbit with window

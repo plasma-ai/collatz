@@ -55,10 +55,11 @@ The two clocks are dual presentations of the oriented `+1`: it banks on the odd
 steps in the `x` clock and on the even steps in the `(x+1)` clock.
 
 **Why it might be worth acting on.** (b) is load-bearing wherever the DIV face
-is cashed out, and it currently sits at tier 0. A two-line derivation off a
-tier-1 row (L325) plus one identity is a cheaper verification target than the
-dip-cost bound, and a plausible kernel-lift candidate. This lead records
-the shorter route; its independent verification remains open.
+is cashed out, and it currently sits at tier 0. A two-line derivation off one
+row (L325, tier 0; at 6c1c2eefb it read tier 1) plus one identity is a cheaper
+verification target than the dip-cost bound, and a plausible kernel-lift
+candidate. This lead records the shorter route; its independent verification
+remains open.
 
 **Sign-site.** Both forms are `+1`-exclusive: erase the `+1` and `P == 1` and
 `Q == 1`, the banks vanish, and the contradiction with divergence evaporates.

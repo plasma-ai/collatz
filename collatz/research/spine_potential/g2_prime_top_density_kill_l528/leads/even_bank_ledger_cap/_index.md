@@ -56,8 +56,8 @@ into a permanent kill of the injection (see **The surviving corner**);
 nothing else moves it.
 
 **Tier honesty, stated first.** Every clause here is author-recorded (tier 0)
-and composes on L577/L579/L325 (tier 1) and L379 (tier 0), cited never
-re-proved. Nothing on this page claims a verification tier. The page's
+and composes on L577/L579 (tier 1), L325 (tier 0) and L379 (tier 0), cited
+never re-proved. Nothing on this page claims a verification tier. The page's
 content is filed formulas composed in a few lines; its value is the closure
 and the identification, not the algebra.
 
@@ -413,7 +413,7 @@ proof and not an orbit construction.
 - **Not a finite-depth mantissa-residue argument.** No residue, no depth
   horizon; `R_j` is unbounded-precision by construction.
 - **No linear corridor.** No hypothesis of the `x_N − κN` shape appears, so the
-  L326 (tier 1) / L259 packing pre-kill does not apply.
+  L326 (tier 0) / L259 packing pre-kill does not apply.
 - **Freshness is not claimed**; L378 is not read as a freshness law on the anchor
   stream.
 - **Every eventual statement is read past the first anchor** (L577's

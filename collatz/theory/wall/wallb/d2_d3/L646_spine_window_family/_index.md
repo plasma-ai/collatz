@@ -131,19 +131,20 @@ a fresh whole-row cycle remains owed.
 **Wall-custody pricing.**
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,
 author-recorded, kernel declaration retained) /
-[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2): the window
-law removes the archimedean route entirely — in-window-ness is a
-word condition, not a CF-ladder decision; the CF terrain prices what
+[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 0,
+author-recorded, kernel declaration retained): the window law
+removes the archimedean route entirely — in-window-ness is a word
+condition, not a CF-ladder decision; the CF terrain prices what
 remains of L645's Case B (gap-rich words).
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]] (tier 0,
 author-recorded): not consumed — and now load-bearing in absence: the family
 shows no irrationality-measure strengthening could have proved the refuted
 avoidance statement.
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1):
-sign consumption exhibited by run — the twin spine differs in every
-compared row; the family constant +5 is a composed +1-carry. The
-constant-stride ghost (L34, bare id) has no steered-backstep states
-and no spine.
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0,
+author-recorded): sign consumption exhibited by run — the twin spine
+differs in every compared row; the family constant +5 is a composed
++1-carry. The constant-stride ghost (L34, bare id) has no
+steered-backstep states and no spine.
 
 **What is explicitly NOT claimed.** No door closure: blocking
 (both-l in-window at one head) is neither proved impossible nor

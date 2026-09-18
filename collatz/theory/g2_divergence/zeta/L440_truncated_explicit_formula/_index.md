@@ -45,7 +45,7 @@ statement: |
   theorem is claimed -- survivor counts there are measured data
   only. [map: shortcut T_d on Z_2; branch words are parity words]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L438
   - L268
@@ -161,31 +161,43 @@ the census pins]].
 
 **Standing.** Proved for all parameters under the stated hypotheses by the
 self-contained argument in [_proof.md](_proof.md) (atom lists census-certified
-to A <= 26); machine-checked at the stated depths. Holding at tier 1: an
-independent fresh-context refutation review -- fidelity to the source's Z1-EF
-section verified display for display, including the carried F-1 hypothesis
-repair with its (11, 7) refutation witness recomputed (survivor count
-11 = 1 + 10, the 136 element exiting the 128-window), the twin-balance
+to A <= 26); machine-checked at the stated depths. Author-recorded (tier 0):
+that proof and the machine evidence under `evidence/` are the warrant on this
+page; the premises L438 and L268 read tier 0 in the live ledger. This card
+describes a fresh-context refutation review that verified fidelity to the
+source's Z1-EF section display for display, including the carried F-1
+hypothesis repair with its (11, 7) refutation witness recomputed (survivor
+count 11 = 1 + 10, the 136 element exiting the 128-window), the twin-balance
 localization, the +1-mirror equivalence, the schedule caveat, the measured-only
-middle-range fence, and the middle-range data points reproduced exactly; the
-proof re-derived (the first-difference partition with its bucket count, the
+middle-range fence, and the middle-range data points reproduced exactly;
+re-derived the proof (the first-difference partition with its bucket count, the
 residue-class count with disjointness from j >= A, the size chain consuming
 A <= L, and the census-depth covering argument), with deps verified on their
-home pages (L438 engine; L268 census pins); both evidence modes green with the
-census-constant mutant convicting red and fast; the one open door matched to the
-old priced gap; and an original four-leg attack -- per-y identity closed over
-ALL residues at three cap choices including the boundary, blind-range counts at
-small windows including the L = A edge, the deep range checked against an
-independent orbit-closure cycle finder consuming no census list, and an A > L
-corner survey outside the claimed hypothesis on which the set equality held at
-every surveyed corner -- failed to refute the claim. The review's band-wide
-finding (no on-page minting declaration) is folded above as the
-fidelity-and-provenance paragraph, and its harness is preserved verbatim as
-[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/evidence/verify/_index|verify]]
-evidence.
+home pages (L438 engine; L268 census pins); found both evidence modes green with
+the census-constant mutant convicting red and fast; matched the one open door to
+the old priced gap; and mounted an original four-leg attack -- per-y identity
+closed over ALL residues at three cap choices including the boundary,
+blind-range counts at small windows including the L = A edge, the deep range
+checked against an independent orbit-closure cycle finder consuming no census
+list, and an A > L corner survey outside the claimed hypothesis on which the set
+equality held at every surveyed corner -- that failed to refute the claim. The
+review's band-wide finding (no on-page minting declaration) is folded above as
+the fidelity-and-provenance paragraph, so the reviewed text differs from the
+current page and no record fixes the revision it read; its harness is preserved
+verbatim under
+[[theory/g2_divergence/zeta/L440_truncated_explicit_formula/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so it confers
+no tier: no verification record of an independent review of this claim is
+retained in this repository. At 6c1c2eefb the card read tier 1 on that
+description alone.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader, with the premises L438 and
+  L268 reading tier at least 1 at filing (both read tier 0 in the live
+  ledger). The review described in Standing left only its harness there.
 - [ ] Middle-range decay theorem for L < j < j*(A, L) -- the transient collapse
   is measured data only:
   [[research/g2_divergence/zeta/truncated_explicit_formula_l440/doors/middle_range_decay/_index|middle_range_decay]].

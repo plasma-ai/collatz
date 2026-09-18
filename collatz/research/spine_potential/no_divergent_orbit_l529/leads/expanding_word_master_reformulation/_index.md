@@ -33,11 +33,11 @@ the explicit greedy-rule/band/cylinder fragments recorded on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
 (tier 0, not the page as a held edge),
 [[theory/g2_divergence/L568_coset_minimum_reduction/_index|L568]]
-(tier 0), L268(a)/L440(c) (tier 1), and — the consistency anchor —
+(tier 0), L268(a)/L440(c) (tier 0), and — the consistency anchor —
 [[research/spine_potential/no_divergent_orbit_l529/leads/dual_completion_demand_law/_index|dual_completion_demand_law]]
-(tier 0). Only the tier-1 rows are held proof edges; every tier-0 input is an
-explicit bridge debt, conditional fragment, or context pointer as stated
-below.
+(tier 0). Only the L268(a)/L440(c) rows are held proof edges, at
+author-recorded standing; every other tier-0 input is an explicit bridge
+debt, conditional fragment, or context pointer as stated below.
 
 ## The object
 

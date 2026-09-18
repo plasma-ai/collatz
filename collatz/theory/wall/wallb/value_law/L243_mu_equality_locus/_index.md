@@ -91,7 +91,7 @@ statement: |
   q in {3, 5, 7, 9}; INTO-1 anchoring (INTO-u where named);
   ORBIT-order words, walk order named where used]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L253]
 created: 2026-07-23T23:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -191,17 +191,32 @@ witness, every pinned equality count, beater census, and
 winning-letter set, the underbid-without-winning exhibit, the
 periodicity agreements, the (5, +1) cycle face with its block law,
 and the general-q dichotomy -- all in exact integer arithmetic.
-Tier 1: survived the independent verification pass charged to refute it,
-its promotion recorded with the verdicts and folds executed.
+Author-recorded (tier 0): this card describes an independent adversarial
+adjudication charged to refute the claim that returned NOT REFUTED,
+delivered the owed legs B/C and dispositioned three menu concerns whose
+fixes were folded into the page; the reviewer's legs A/B/C are retained
+runnable under
+[[theory/wall/wallb/value_law/L243_mu_equality_locus/evidence/verify/_index|evidence/verify/]]
+as reviewer legs. No report of that adjudication (subject revision,
+paths, scope, verdict, independence section) and no grade by a separate
+grader is retained, so the description confers no tier. The consumed
+premise L253 reads tier 0 in the live ledger (at 6c1c2eefb it read
+tier 1).
 
 ## Roadmap
 
 - [x] Proved: LS, LS-REC (with the R = 1 boundary witness), EQ-CHAR,
   and the (5, +1) period-2 block law, all on [_proof.md](_proof.md).
-- [x] Tier 1: survived the independent adversarial adjudication
-  (NOT REFUTED), with second-route legs A/B/C committed runnable
+- [x] Adversarial adjudication described in Standing returned
+  NOT REFUTED, with second-route legs A/B/C retained runnable
   under `evidence/verify/` and the three menu concerns
-  dispositioned.
+  dispositioned; no report or grade is retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader, with the dependency L253 reading tier at least 1 at
+  filing (it reads tier 0 in the live ledger). The adjudication
+  described in Standing left only its legs there.
 - [x] Evidence green quick and full: the partition identity with the
   per-cell bijection, LS-REC against fresh INTO-u censuses, every
   pinned count and beater census at the E <= 30 fence, the r = 1

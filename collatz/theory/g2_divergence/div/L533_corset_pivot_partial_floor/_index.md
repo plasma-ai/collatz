@@ -140,9 +140,11 @@ is not carried here: the claim's source-recorded warrant lives OUTSIDE the
 tree.  This filing does not spend that external warrant:
 [_proof.md](_proof.md) re-authors the deduction from in-tree claims and
 `evidence/main.py` recomputes the finite certificates from exact arithmetic.
-L325, L329, L330, and L335 stand at tier 1, and so does the directly consumed
-re-proof of the universal law in L343; with the whole row independently
-verified, this claim stands at tier 1.
+L325, L329, L330, and L335 read tier 0 in the live ledger (lowered for want
+of a retained record of their own; at 6c1c2eefb they read tier 1) and are
+consumed at the standing on their own cards; the directly consumed re-proof
+of the universal law in L343 stands at tier 1; with the whole row
+independently verified, this claim stands at tier 1 on its own record.
 
 **Tier 1.**  The commissioning manager graded the contract-complete report of
 the isolated fresh-context verifier (label `verify_l533`) against the whole
@@ -157,9 +159,10 @@ grades the report **pass**.  The adopted independent harness is preserved at
 [[theory/g2_divergence/div/L533_corset_pivot_partial_floor/evidence/verify/_index|evidence/verify]].
 Clause (c)'s hover discharge and equivalence sentence consume L343(a) and
 L343(c), and L343(b)'s exact constant was independently re-derived by the
-adopted leg; every consumed premise now stands at tier 1.  L343 is graded and
-promoted ahead of this row in the same filing, and that order is part of this
-record.  The whole row therefore holds at tier 1.
+adopted leg; every consumed premise stood at tier 1 at filing, L343 by the
+same filing's preceding grade.  L343 is graded and promoted ahead of this row
+in the same filing, and that order is part of this record.  The whole row
+therefore holds at tier 1.
 
 ## Roadmap
 

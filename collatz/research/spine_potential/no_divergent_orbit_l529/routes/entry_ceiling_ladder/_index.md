@@ -3,7 +3,7 @@ name: research/spine_potential/no_divergent_orbit_l529/routes/entry_ceiling_ladd
 desc: |
   Route candidate: kill the sub-linear score band from the bottom up
   by an occupancy-ceiling ladder. Through the occupancy dictionary
-  (L327/L343/L547, tier 1) rung A kills every profile
+  (L327 tier 0; L343 and L547 tier 1) rung A kills every profile
   beta < 1/(A+2), and the full ceiling ("O(log X) odd points below
   X") is equivalent modulo the score dichotomy to "the band is
   seedless" — a strengthened Garcia-Tal with no published partial.
@@ -35,11 +35,12 @@ The band-D form of seedlessness reads on one rational series at two
 completions: for every n >= 1 and strictly increasing (k_p) with the
 named profile, n + Sigma_p 2^{k_p} 3^{-p} != 0 in Z_2 while the series
 converges in R. The R-side term profile is the grade. The occupancy
-dictionary (all tier 1, read live): L327 (occupancy criterion and
-capacity), L343 (dwell cap), L547 (logarithmic corset) convert the
-band's profile into cumulative dyadic occupancy Sigma_{j<=y} V_j of
-the blocks B_j = [2^j, 2^{j+1}): a band realizer at profile
-f(p) = p^beta forces return counts R_j >~ j^{1/beta - 2}.
+dictionary (read live: L327 tier 0, L343 and L547 tier 1): L327
+(occupancy criterion and capacity), L343 (dwell cap), L547
+(logarithmic corset) convert the band's profile into cumulative dyadic
+occupancy Sigma_{j<=y} V_j of the blocks B_j = [2^j, 2^{j+1}): a band
+realizer at profile f(p) = p^beta forces return counts
+R_j >~ j^{1/beta - 2}.
 
 ## The ladder (each rung an increment with named prey)
 
@@ -61,7 +62,7 @@ f(p) = p^beta forces return counts R_j >~ j^{1/beta - 2}.
 Sigma V_j 2^{-j} < infinity; the ceiling demands an EXPONENTIAL
 strengthening of the only global occupancy theorem the corpus holds.
 This is not an estimate to sharpen but a mechanism to find, and L327's
-structural-localization fence (tier 1) prices the mechanism class: any
+structural-localization fence (tier 0) prices the mechanism class: any
 fixed-modulus sieve caps per-block density at a constant and can never
 deliver even summability -- the closer must couple occupancy across
 scales.
@@ -71,7 +72,7 @@ bootstrap: apply the FLOOR/dichotomy argument to the first-return
 system on B_j -- the return orbit is again a deterministic integer
 sequence; the posed question is the induced map's deposit product.
 (2) The return law: consecutive in-block values satisfy
-2^e x' = 3^a x + rho exactly (L146(P3), tier 1) with e ~ a log2 3 on
+2^e x' = 3^a x + rho exactly (L146(P3), tier 0) with e ~ a log2 3 on
 near-critical excursions, so R_j large means many near-solutions of
 2^e x' - 3^a x = rho with x, x' in B_j -- a per-scale rigidity
 question to be posed WITHOUT anchored linear-forms input (the
@@ -101,7 +102,7 @@ non-anchored lane is the 2-adic digit/coset geometry).
    three-kill decomposition.
 2. HELD -- L683 (tier 2, read live): FLOOR on every divergent positive
    T-orbit.
-3. HELD -- L146(P3)/L147(c) (tier 1, read live): the affine channel and
+3. HELD -- L146(P3)/L147(c) (tier 0, read live): the affine channel and
    the side law.
 4. GAP (small) -- mint the
    realized score dichotomy as a claim of record: L529 iff no E-word is
@@ -130,7 +131,7 @@ does not shorten the war, it names where the war is in one coordinate
 ## Fences
 
 Fixed-modulus sieves are dead for the closer (L327's localization
-fence, tier 1) -- do not re-walk. No anchored effective engine: no
+fence, tier 0) -- do not re-walk. No anchored effective engine: no
 linear-forms lower bounds on |2^e - 3^a| anywhere in the route; the
 rigidity question of coupling candidate (2) must be posed in the
 2-adic digit/coset lane. The band is not the integer slice of any
@@ -143,8 +144,8 @@ statement level.
 Completion pair: one rational series read at two completions -- the
 band-D form's Z_2 sum against its R-side convergence, the grade being
 the R-side profile. Sign-site: rho-positivity orients the returns (the
-return law's rho > 0, L146(P3) tier 1), and the fence arithmetic
-spends L683 (tier 2) and L147(c) (tier 1). Ghost: the ladder's
+return law's rho > 0, L146(P3) tier 0), and the fence arithmetic
+spends L683 (tier 2) and L147(c) (tier 0). Ghost: the ladder's
 statements count DISTINCT INTEGERS in dyadic blocks and consume the
 exact return identity -- block capacity over actual integers is the
 input the ghost ray's abstract points lack (L34, tier 0); the

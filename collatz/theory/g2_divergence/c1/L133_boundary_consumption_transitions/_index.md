@@ -76,7 +76,7 @@ statement: |
   of every additive term (cuts p 2^i u <= 3^b N - c 2^j), and no
   mirror derivation or run was performed -- scope note.]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L14, L36, L55]
 created: 2026-07-23T20:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -188,25 +188,27 @@ backward generation is exactly determined by a finite affine state,
 and the obstruction is the strictly growing filtration]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md).
-The claim holds at tier 1: an independent fresh-context refutation review --
-the filed statement matched to the registry row verbatim in every figure and
-clause grade (the child-data-signature pin confirmed a genuine clarification,
-not a repair), every load-bearing step re-derived by hand (membership, the
-two-value scale bracket, the (*sel) selector, both B_1 pullbacks, class
-propagation mod 27 -> mod 9 with rotation, the determination theorem coordinate
-by coordinate, and the filtration pullback), both evidence modes green with the
-reconstruction provably using sigma_1 components only and all three mutation
-probes convicting fast, and an original attack (a forward-built census with its
-own keys and scales that reproduces the entire ladder independently -- 1,167,024
-nodes, 36/36, the exact ten straggler groups, T6 pinned at 257/288, zero sigma_1
-collisions, plus a per-node kappa-identity check -- and the old-convention
-recount that settles the T6 provenance recorded in Honesty above) -- failed to
-refute the claim. Two findings were folded in: the (a3) display in
-_proof.md now shows the correct halved shape-form (the affine claim was never at
-risk; the evidence checks the 6N form, which is a correct equivalence), and the
-census harness's straggler-group constant was renamed to say what it is. The
-review's forward census is preserved as the second-route harness under
-[[theory/g2_divergence/c1/L133_boundary_consumption_transitions/evidence/_index|evidence]].
+Recorded by its author (tier 0). This card describes a fresh-context refutation
+review -- the filed statement matched to the registry row verbatim in every
+figure and clause grade (the child-data-signature pin confirmed a genuine
+clarification, not a repair), every load-bearing step re-derived by hand
+(membership, the two-value scale bracket, the (*sel) selector, both B_1
+pullbacks, class propagation mod 27 -> mod 9 with rotation, the determination
+theorem coordinate by coordinate, and the filtration pullback), both evidence
+modes green with the reconstruction provably using sigma_1 components only and
+all three mutation probes convicting fast, and an original attack (a
+forward-built census with its own keys and scales that reproduces the entire
+ladder independently -- 1,167,024 nodes, 36/36, the exact ten straggler groups,
+T6 pinned at 257/288, zero sigma_1 collisions, plus a per-node kappa-identity
+check -- and the old-convention recount that settles the T6 provenance recorded
+in Honesty above) -- that failed to refute the claim. Two findings were folded
+in: the (a3) display in _proof.md now shows the correct halved shape-form (the
+affine claim was never at risk; the evidence checks the 6N form, which is a
+correct equivalence), and the census harness's straggler-group constant was
+renamed to say what it is. The review's forward census is retained verbatim as
+the second-route harness under
+[[theory/g2_divergence/c1/L133_boundary_consumption_transitions/evidence/verify/_index|evidence/verify/]],
+a reviewer leg without a report or grade, so it confers no tier.
 
 ## Roadmap
 
@@ -220,6 +222,11 @@ review's forward census is preserved as the second-route harness under
 - [ ] The h >= 2 graded family -- the dormant
   [[research/g2_divergence/c1/boundary_consumption_transitions_l133/doors/higher_window_levels/_index|higher_window_levels]]
   door.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the reviewer harness retained there is
+  a leg, not a report.
 
 **Next:**
 

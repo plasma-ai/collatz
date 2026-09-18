@@ -58,7 +58,7 @@ statement: |
   analogy, not a consumption).
   [map: T-form shortcut]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L21, L497, L498]
 created: 2026-07-23T17:55:59Z
 updated: 2026-09-05T00:54:50Z
@@ -133,22 +133,27 @@ staircase mechanism, the dip law behind the emptiness pattern of
 gives the construction and the reasons the checks certify the
 statement.
 
-**Scope and standing.** Holding at tier 1: an independent fresh-context
-verification pass, its checker frozen before any author surface was read,
-matched all 48 statement size rows exactly under three independent construction
-routes with its own Hopcroft and Moore minimizers, pushed the horizon past the
-statement boundary (j = 20 at m = 3, j = 14 at m = 5) with the staircase law,
-three-way isomorphism, and survivor identity all holding beyond the certified
-range, re-derived the C10c closure at full quantifier, certified minimality
-algorithm-independently by Myhill-Nerode certificates (per-state representative
-words plus distinguishing extensions verified pairwise against a pure
-orbit-simulation oracle: 567, 109, and 102 states), ran C12 exhaustively to 2^16
-plus 80-bit randoms, matched every pinned N3/N5 table entry by its own direct
-count with the C13 identity at every level, verified witness scoping (equal bit
-lengths, sigma-re-simulation), audited both dependency directions with zero
-spectral references corpus-wide, and caught all three planted mutations. Its
-second route is preserved under
-[[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]].
+**Scope and standing.** Author-recorded (tier 0): the retained evidence is the
+author's `evidence/main.py` and, under
+[[theory/models_computation/L496_first_dip_automata/evidence/verify/_index|evidence/verify]],
+the second-route checker of a fresh-context verification pass with its
+provenance page -- a reviewer leg without a report or grade, so it confers no
+tier. This card describes that pass, its checker written from the statement and
+the _proof.md page alone and frozen before the author's evidence code or outputs
+were opened: it matched all 48 statement size rows exactly under three
+independent construction routes with its own Hopcroft and Moore minimizers,
+pushed the horizon past the statement boundary (j = 20 at m = 3, j = 14 at
+m = 5) with the staircase law, three-way isomorphism, and survivor identity all
+holding beyond the certified range, re-derived the C10c closure at full
+quantifier, certified minimality algorithm-independently by Myhill-Nerode
+certificates (per-state representative words plus distinguishing extensions
+verified pairwise against a pure orbit-simulation oracle: 567, 109, and 102
+states), ran C12 exhaustively to 2^16 plus 80-bit randoms, matched every pinned
+N3/N5 table entry by its own direct count with the C13 identity at every level,
+verified witness scoping (equal bit lengths, sigma-re-simulation), audited both
+dependency directions with zero spectral references corpus-wide, and caught all
+three planted mutations. No record of that pass (subject revision, scope,
+verdict, grade) is retained.
 The horizons (18/18/12) are the statement boundary -- no uniform-in-j claim is
 made, and every cross-j pattern is labeled finite data. The shortest-witness
 values recorded in the evidence are checked by bit length and by re-simulation
@@ -164,10 +169,18 @@ precedent). No Lean formalization is planned for this claim.
 - [x] Proved at the stated horizons (18/18/12): the certified minimal
   DFA family with checks C9-C13, the two-layer sign split, and the
   exact minimal size tables.
-- [x] Tier 1: a fresh-context review matched all 48 size rows under
-  three construction routes, pushed past the horizon (j = 20 at m = 3,
-  j = 14 at m = 5), and certified minimality algorithm-independently by
-  Myhill-Nerode certificates; its second route is preserved runnable.
+- [x] A fresh-context verification pass, described under Scope and
+  standing, matched all 48 size rows under three construction routes,
+  pushed past the horizon (j = 20 at m = 3, j = 14 at m = 5), and
+  certified minimality algorithm-independently by Myhill-Nerode
+  certificates; its second route is retained runnable under
+  `evidence/verify/`, without a report or grade.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L21, L497 and L498 reading tier at least 1 at filing (L21
+  and L498 read tier 0 in the live ledger). The pass described above has
+  none; the retained checker is a leg, not a report.
 - [x] The four-layer refutation surface has been run and failed --
   [[research/models_computation/first_dip_automata_l496/doors/refute_the_certification/_index|refute_the_certification]]
   (walled).

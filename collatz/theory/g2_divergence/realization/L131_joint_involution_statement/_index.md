@@ -69,7 +69,7 @@ statement: |
   no orbit, cycle, or density content. [map: shortcut Terras
   T_eps, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L16, L106]
 created: 2026-07-23T21:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -138,26 +138,27 @@ the column-opening trichotomy of
 dictionary into forward sign predictions — the m = 5 first-cell
 flip is derived, not observed.
 
-Holding at tier 1: an independent fresh-context refutation review — the filed
-statement matched to the registry row in every load-bearing clause (the mixed
-congruence, the three formalisms, the boundary law, the window-congruence cells,
-the support thresholds, the 12 pinned cells, the count prefix, and the repaired
-m = 5 prediction form with the audit repair of record carried verbatim), the
-declared dependency narrowing verified accurate and flagged on-page, everything
-re-derived hostilely (the chain-constant recursion, the telescoping congruence
-equivalence, Lemma 1 in all three parts including the 2-adic fixed-point
-uniqueness, the boundary-law double count both signs, the window form, the m = 3
-and m = 5 openings in closed form; no circularity through L106 or L16), both
-evidence modes green with four red-fast mutation probes, and an original
-fourth-route attack — direct orbit iteration over all 2^l classes both signs, a
-formalism-free route none of the three filed formalisms take — reproducing the
-full l <= 22, j <= 8 table by brute force and pushing m = 5 beyond the evidence
-range to l = 12 (flip, silence, and the general-m support law all hold) — failed
-to refute the claim. The review's one hardening finding is applied
-(the level sweep now asserts shift integrality, matching solve_state), and its
-orbit-iteration harness is preserved verbatim as
-[[theory/g2_divergence/realization/L131_joint_involution_statement/evidence/verify/_index|verify]]
-evidence.
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review — the filed statement matched to the registry
+row in every load-bearing clause (the mixed congruence, the three formalisms,
+the boundary law, the window-congruence cells, the support thresholds, the 12
+pinned cells, the count prefix, and the repaired m = 5 prediction form with the
+earlier audit's repair carried verbatim), the declared dependency narrowing
+verified accurate and flagged on-page, everything re-derived hostilely (the
+chain-constant recursion, the telescoping congruence equivalence, Lemma 1 in all
+three parts including the 2-adic fixed-point uniqueness, the boundary-law double
+count both signs, the window form, the m = 3 and m = 5 openings in closed form;
+no circularity through L106 or L16), both evidence modes green with four
+red-fast mutation probes, and an original fourth-route attack — direct orbit
+iteration over all 2^l classes both signs, a formalism-free route none of the
+three filed formalisms take — reproducing the full l <= 22, j <= 8 table by
+brute force and pushing m = 5 beyond the evidence range to l = 12 (flip,
+silence, and the general-m support law all hold) — that failed to refute the
+claim. The review's one hardening finding is applied (the level sweep now
+asserts shift integrality, matching solve_state), and its orbit-iteration
+harness is retained verbatim under
+[[theory/g2_divergence/realization/L131_joint_involution_statement/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Honesty
 
@@ -179,6 +180,10 @@ evidence.
   [[research/g2_divergence/realization/joint_involution_statement_l131/doors/general_m_instance_tables/_index|general_m_instance_tables]]
   — derived deviation-cell tables at general odd m, matched across formalisms,
   beyond the m = 5 first-column facts.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`; the reviewer
+  harness retained there is a leg, not a report.
 
 **Next:**
 

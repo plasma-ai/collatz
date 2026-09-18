@@ -78,7 +78,7 @@ statement: |
   convention stated in-statement; the word-level clauses are exact
   integer combinatorics of the CF ladder of log2 3]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-24T01:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -206,9 +206,11 @@ both in hand the canonical-core composed closure is conditional on
 registry-grade verification of exactly this claim's lemma package -- see
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|L363's
 m1_general_pair_debt door]] for the consumption shape. The verified grade that
-door names is recorded on this page -- the tier-1 warrant below, whose review
-re-derived Lemma S, Lemma D, and Theorem L in full -- so what the composed
-closure still lacks is its own statement of record. The
+door names is not on record: this page is author-recorded (tier 0), and the
+review described below, which re-derived Lemma S, Lemma D, and Theorem L in
+full, left only its harness in the tree -- so the composed closure still lacks
+a graded verification of this package as well as its own statement of record.
+The
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_a_canonical_availability/_index|r_a_canonical_availability]]
 door carries the availability residual (including the earlier
 irrationality-measure overclaim and its correction), and the
@@ -216,33 +218,42 @@ irrationality-measure overclaim and its correction), and the
 door carries the timing residual with its engineered intercept battery; together
 they are the exact price of closing the face in full.
 
-The claim holds at tier 1: an independent fresh-context refutation review --
-the minting declaration verified honest against the old lock record (inline
-content with no registry row of its own, load-bearing for the splice program's
-M1 leg, justifying the mint over a fold), the statement matched to the old
-row in every clause, and all three declared repairs scrutinized hardest and
-found genuine (the c_mid -> c_max kill criterion confirmed conservative against
-the pinned supplier's any-phase form, with all rows and the sweep surviving
-under BOTH constants; the L(23684) boundary corrected to 24726 by independent
-re-derivation with the exit conclusion unchanged; the recorded monotonicity
-shortcut replaced by the exact per-scale sweep of all 23683 scales); every
-load-bearing step re-derived hostilely (the mismatch criterion on the
-half-integer-shifted lattice, both branches of the zero-window inequality chain,
-the quadratic bound's residue-family counting, Lemma D's chord/tangent split,
-Theorem L's composition), with the Diophantine spine self-derived from
-determinant and straddle and the dependency direction confirmed acyclic (nothing
-consumed from L313/ L362/L363; wall-side pins only); both evidence modes green
-with three mutation probes convicting red and fast; the doors matched to the
-record's dated correction blocks exactly; and original attacks the filed
-evidence never runs -- both zero windows re-verified by an independent word
-engine to the full (1054,665) window, c_max recomputed by affine composition
-over all rotations at both kill rungs, the anti-aligned control realizing 357
-defects against the aligned 1 (alignment decisively load-bearing), and a direct
-orbit hunt walking all 8192 odd starts below 2^14 without the 92-letter kill
-window appearing anywhere -- failed to refute the claim. The review's harness
-is preserved verbatim as
+Author-recorded (tier 0): no independent verification record (subject revision,
+paths, verdict, grade) is retained under `evidence/verify/`. This card describes
+an independent fresh-context refutation review -- the minting declaration
+verified honest against the old lock record (inline content with no registry
+row of its own, load-bearing for the splice program's M1 leg, justifying the
+mint over a fold), the statement matched to the old row in every clause, and
+all three declared repairs scrutinized hardest and found genuine (the c_mid ->
+c_max kill criterion confirmed conservative against the pinned supplier's
+any-phase form, with all rows and the sweep surviving under BOTH constants; the
+L(23684) boundary corrected to 24726 by independent re-derivation with the exit
+conclusion unchanged; the recorded monotonicity shortcut replaced by the exact
+per-scale sweep of all 23683 scales); every load-bearing step re-derived
+hostilely (the mismatch criterion on the half-integer-shifted lattice, both
+branches of the zero-window inequality chain, the quadratic bound's
+residue-family counting, Lemma D's chord/tangent split, Theorem L's
+composition), with the Diophantine spine self-derived from determinant and
+straddle and the dependency direction confirmed acyclic (nothing consumed from
+L313/ L362/L363; wall-side pins only); both evidence modes green with three
+mutation probes convicting red and fast; the doors matched to the record's
+dated correction blocks exactly; and original attacks the filed evidence never
+runs -- both zero windows re-verified by an independent word engine to the full
+(1054,665) window, c_max recomputed by affine composition over all rotations at
+both kill rungs, the anti-aligned control realizing 357 defects against the
+aligned 1 (alignment decisively load-bearing), and a direct orbit hunt walking
+all 8192 odd starts below 2^14 without the 92-letter kill window appearing
+anywhere -- as having failed to refute the claim. The review's harness is
+retained verbatim as
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/evidence/verify/_index|verify]]
-evidence.
+evidence, a reviewer leg without a report or grade, so it confers no tier; the
+"first tracked at revision f58f5409" on that index names the harness file's
+adoption commit, not a reviewed subject revision. A graded report would also
+have to clear the dependency check on the wall-side pins: the chained defect
+floor is consumed from L261 (tier 2) and the sign law from L260 (tier 0), which
+the proof quotes as provenance only -- read as a load-bearing citation, that
+pin keeps a tier-1 acceptance out of force until L260 stands at tier 1 or
+above.
 
 ## Roadmap
 
@@ -254,6 +265,13 @@ evidence.
   [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/doors/r_b_uniform_intercept_timing/_index|r_b_uniform_intercept_timing]]
   -- the uniform-intercept timing lemma with absolute F0; the full-family
   supply.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict)
+  and a distinct grader's grade retained under `evidence/verify/`; the
+  retained reviewer harness there is a leg, not a report, and the acceptance
+  is in force only once the L260 supplier (the sign law, tier 0), if a grader
+  reads it as a load-bearing citation rather than the provenance the proof
+  quotes it as, stands at tier 1 or above.
 
 **Next:**
 

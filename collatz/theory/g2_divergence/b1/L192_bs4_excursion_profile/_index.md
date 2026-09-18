@@ -31,7 +31,7 @@ statement: |
   (a, b) block map, so satisfying the demand admits nothing.
   [map: Syr]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L189
 created: 2026-07-23T21:41:19Z
@@ -154,31 +154,40 @@ meet]].
 
 **Standing.** Proved by extraction in [_proof.md](_proof.md): the bar
 is L189(2) verbatim with the quantifier read as an instrument;
-nothing new is proved. The claim holds at tier 1: an independent
-fresh-context refutation review matched the filed page to the
-alias row (the demand inequality, the cadence content, the
-necessary-only scope lifted into the statement, and the demand table
-cell-for-cell against the page of record); verified the two-line
-extraction against L189 -- itself verified in depth by the same
-review -- with no circularity; confirmed both evidence modes green
-with mutation probes convicting red and fast; and mounted an
-original attack recomputing ALL 27 table cells by a different
-method, including the 18 D-demand display cells the primary evidence
-does not certify, plus the cadence and log_6 display constants and
-the on-page slack claim (decided true at 1.691e-4) -- zero
-discrepancies. One rider-fidelity finding is folded in: the
-verbatim-mandated honesty rider's closing clause (the all-ones
-anchor bar as the admission test) is restored above, with the
-filing author's abstraction kept as a declared elaboration. The
-verification's display-audit harness is preserved verbatim as
-[[theory/g2_divergence/b1/L192_bs4_excursion_profile/evidence/verify/_index|verify]]
-evidence.
+nothing new is proved. Author-recorded (tier 0): no independent
+verification record (subject revision, paths, verdict, grade) is
+retained under `evidence/verify/`; what is retained there is the
+reviewer's display-audit harness, described below. This card
+describes a fresh-context refutation review that matched the filed
+page to the alias row (the demand inequality, the cadence content,
+the necessary-only scope lifted into the statement, and the demand
+table cell-for-cell against the page of record); verified the
+two-line extraction against L189 -- whose review from the same round
+is likewise described on its card without a retained record, so that
+premise reads tier 0 too -- with no circularity; confirmed both
+evidence modes green with mutation probes convicting red and fast;
+and mounted an original attack recomputing ALL 27 table cells by a
+different method, including the 18 D-demand display cells the
+primary evidence does not certify, plus the cadence and log_6
+display constants and the on-page slack claim (decided true at
+1.691e-4) -- zero discrepancies. One rider-fidelity finding is
+folded in: the verbatim-mandated honesty rider's closing clause (the
+all-ones anchor bar as the admission test) is restored above, with
+the filing author's abstraction kept as a declared elaboration. The
+review's display-audit harness is retained verbatim under
+[[theory/g2_divergence/b1/L192_bs4_excursion_profile/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
-The delivered bar, its certified table, and the tier-1 scrutiny are
-folded into the standing prose. Open:
+The delivered bar, its certified table, and the described scrutiny
+are folded into the standing prose. Open:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the retained reviewer harness there is
+  a leg, not a report.
 - [ ] The admission side has no rebuilt page: the all-ones anchor
   bar -- the admission test the rider names -- stands plain-text at
   recorded standing.

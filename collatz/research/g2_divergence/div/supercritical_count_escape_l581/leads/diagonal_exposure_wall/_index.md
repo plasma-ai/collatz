@@ -107,8 +107,8 @@ scope defect touches no consequence below.
 
 No divergence kill; no progress on PF-H2-minus or L528; the separators
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0), L261
-(tier 2) and
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1) are
+(tier 0) and
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0) are
 untouched and remain the obstacle to be met. Prior art: the y = x + 1 coordinate and
 the per-odd-step depth decrement are L334 DL-2 / L265 RL1 / L310 /
 L338 F2 on this tree; new here is only the count identity

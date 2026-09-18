@@ -137,7 +137,9 @@ something sharper than "two limits of one series":
 > This derivation consumes **only** L683 and L601's definitional cylinder
 > identity; it does not route through
 > [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]'s
-> L325(c) composition, and so carries one fewer tier-0 link than that route.
+> L325(c) composition, and so carries fewer tier-0 links than that route (the
+> composition is itself tier 0, and L325 reads tier 0; at 6c1c2eefb it read
+> tier 1).
 
 **Sign site.** The `+1` enters at exactly one place, the imported FLOOR itself.
 Everything downstream is sign-covariant: for the `3n−1` twin the cylinder carry

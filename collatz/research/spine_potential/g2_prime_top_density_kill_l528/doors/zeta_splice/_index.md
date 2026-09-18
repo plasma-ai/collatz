@@ -41,13 +41,14 @@ splice's M1 package, itemized at
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|L363's
 m1_general_pair_debt door]] and carried at
 [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441,
-whose page records a tier-1 warrant: an independent fresh-context
-verification re-derived Lemma S, Lemma D, and Theorem L in full]]. The
-canonical-core composed closure therefore owes a statement of
-record rather than verification of its parts -- and minted, that
-composed row would still owe its own independent verification, the
-caveat rank 4 carries below. The full mechanical family stays behind the
-open full-family leg.
+author-recorded at tier 0: its page describes an independent
+fresh-context verification that re-derived Lemma S, Lemma D, and
+Theorem L in full, but retains only the reviewer's harness, no
+report or grade]]. The canonical-core composed closure therefore
+owes a graded verification of that package as well as a statement
+of record -- and minted, that composed row would still owe its own
+independent verification, the caveat rank 4 carries below. The full
+mechanical family stays behind the open full-family leg.
 
 **Why rank 4.** The lane is self-contained and cheap to verify
 forward, but its closure advances only this front -- unlike the

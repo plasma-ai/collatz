@@ -338,7 +338,7 @@ Their owning pages distinguish complete chains from gaps and hypotheses.
 
 The DIV face is closed by the recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor composition]]:
-L683 (tier 2) with L325(e) (tier 1) gives that every divergent orbit is
+L683 (tier 2) with L325(e) (tier 0) gives that every divergent orbit is
 never-cofinally-tame. This composition still lacks its own claim card. Its
 mathematics supersedes the KS-mass approach as a way to close that face while
 preserving the latter's results. L393(a)+(b) already carry a tier-1 fragment
@@ -520,7 +520,7 @@ excluded merely by the word "effective". Non-anchored counting, character
 sums, equidistribution, and positional counting remain distinct possibilities,
 with no theorem imported by genre alone.
 
-**Formalization shapes.** L325 is tier 1 despite its Lean claim declaration;
+**Formalization shapes.** L325 is tier 0 despite its Lean claim declaration;
 whole-statement fidelity remains unverified. L581-PI has no separate claim row;
 its enclosing L581 remains tier 0. L326's global-cap premise is discharged in
 the kernel package, making the L581-PI fragment unconditional at its stated

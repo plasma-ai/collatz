@@ -34,7 +34,7 @@ statement: |
   taken together (per-length saturation is observed, not asserted).
   [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -132,39 +132,54 @@ lifting-the-exponent input is classical and verified exactly for the instances
 used). The prefix identity is stated and proved for every integer shift t,
 closing a quantifier gap in an earlier record of this material, which stated it
 unquantified while consuming it only at t in {0, 1}. Machine evidence green in
-quick and full modes. Holding at tier 1: an independent fresh-context review
-built a third min-DFA table by its own construction (a trie over live residues)
-and alphabet-generic Moore refinement (all 16 rows identical, and the Theorem-2
-class-count formula recomputed independently agrees at every k), re-derived the
-saturation identity exhaustively to j = 64 with the LTE ladder checked to
-t = 40, verified attainment for j <= 6 by an original lookahead-graded BFS
-reproducing this page's counts and first-attainment lengths exactly (its
-single-length bonus check is recorded at the
+quick and full modes. Author-recorded (tier 0): the retained verification
+material is a reviewer harness — the core checker `l69_core.py` (legs WD, ORD,
+RS, NER, TIGHT), the third-construction table script `l69_table.py`, the gate
+wrapper `run.py` and a provenance note — kept verbatim under
+[[theory/models_computation/L69_terras_coding_nonregular/evidence/verify/_index|evidence/verify/]]
+as a runnable leg without a report, grade or subject revision, so it confers no
+tier. This card describes the fresh-context verification pass that produced it:
+the pass built a third min-DFA table by its own construction (a trie over live
+residues) and alphabet-generic Moore refinement (all 16 rows identical, and the
+Theorem-2 class-count formula recomputed independently agrees at every k),
+re-derived the saturation identity exhaustively to j = 64 with the LTE ladder
+checked to t = 40, verified attainment for j <= 6 by an original
+lookahead-graded BFS reproducing this page's counts and first-attainment lengths
+exactly (its single-length bonus check is described at the
 [[research/models_computation/terras_coding_nonregular_l69/doors/per_length_saturation/_index|per_length_saturation]]
 door), re-ran the Nerode legs with tight witnesses at exactly j, and hunted the
 proof line-by-line — the sharpened <= j bound is genuinely proved, with zero
-precision notes. A refutation program against the exact characterization —
+precision notes. No record of that pass (revision, scope, verdict, grade) is
+retained. A refutation program against the exact characterization —
 constructive falsification of the C2 assembly at every target, independent
 recomputation of every published number, and an exhaustive tightness search on
-Lemmas A and B — is recorded walled at the
+Lemmas A and B — is walled at the
 [[research/models_computation/terras_coding_nonregular_l69/doors/refute_the_characterization/_index|refute_the_characterization]]
-door. No Lean declaration exists for this claim in this tree.
+door (research narrative, not a verification record). No Lean declaration
+exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved: R is not synchronized-regular, and the depth-j Nerode
   resolution of live prefixes is exactly ord_{2^j}(3) * 2^j — both by
   self-contained exact 2-adic arguments.
-- [x] Tier 1: an independent review built a third min-DFA table,
-  re-derived the saturation identity exhaustively to j = 64, and hunted
-  the proof line-by-line with zero precision notes.
+- [x] Author-recorded (tier 0): the described fresh-context pass's third
+  min-DFA table and core legs (saturation identity to j = 64, Nerode
+  partitions, tight witnesses) are retained as verify evidence (a leg,
+  not a record).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The pass
+  described in Standing has none; the retained checkers and gate wrapper
+  are a leg, not a report.
 - [x] The refutation program (C2 falsification, recomputation of every published
   number, the Lemma A/B tightness hunt) is walled —
   [[research/models_computation/terras_coding_nonregular_l69/doors/refute_the_characterization/_index|refute_the_characterization]].
 - [ ] Per-length saturation —
   [[research/models_computation/terras_coding_nonregular_l69/doors/per_length_saturation/_index|per_length_saturation]]
-  (dormant; machine-true from two independent codepaths, the length-uniform
-  proof open).
+  (dormant; attainment cumulatively over lengths is machine-checked by both
+  retained codepaths, the described single-length confirmation is not
+  retained, the length-uniform proof open).
 - [ ] The route around the wall —
   [[research/models_computation/terras_coding_nonregular_l69/doors/bounded_carry_route/_index|bounded_carry_route]]
   (dormant here; the program is owned by the carry-language pages L114/L115).

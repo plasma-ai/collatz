@@ -36,7 +36,7 @@ s (1/3) 2^(-delta_j) (the lens's transfer identity carried natively);
 and the finite boundary fixed point b_k/(1 - a_k) = s c_k/(2^k - 3^(O_k))
 is the periodic-core realizer of the walls
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/
-[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (L260 tier 0, L261 tier 2;
+[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (L260 tier 0, L261 tier 0;
 cited) -- the
 realizer is the walk's boundary datum, its axis the geodesic to infinity.
 

@@ -108,7 +108,7 @@ weak, but the only repulsion-shaped statistical residue on record; a
 candidate mechanism is a gap principle: two planted values cannot both
 be small unless CF-rung-separated, with the spacing supplied by
 [[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s certified rungs
-(tier 2), and cross-rung coincidences gapped by effective S-unit gap
+(tier 0), and cross-rung coincidences gapped by effective S-unit gap
 theorems (Tijdeman-class) whose per-prime transfer must be stated
 honestly (the joint <2,3> counting lane is L545's, whose aggregate
 calculus bounds no pointwise minimum).
@@ -157,7 +157,7 @@ exponents far below the conductor scale. The named obligations:
   inspection: the strict inequality is log2(3) - 1/2 < Δa <
   log2(3) + 1/2, so the unique integer is Δa = 2, and 2/1 is a
   convergent. Within the certified range the possible rungs are
-  checked against L261's ten exact convergents (tier 2), never
+  checked against L261's ten exact convergents (tier 0), never
   re-derived, and the statement exposes the finite ceiling
   |Δb| <= 15601: beyond 24727/15601, L261 supplies no certified
   rung. Finally, every allowed rung difference is either the same

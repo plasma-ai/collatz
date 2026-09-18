@@ -31,7 +31,7 @@ statement: |
   u is v_t = (2^(eps(u)+2t) u - 1)/3 with eps(u) = 2 for u == 1
   (mod 3), 1 for u == 2 (mod 3)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L12, L13, L14, L36, L55, L56]
 created: 2026-07-23T22:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -108,24 +108,25 @@ witness and steering-rigidity consequence live on
 (a), so level-2 certificates do not bind W_h and the sub-density
 bracket here contradicts nothing there.
 
-The claim holds at tier 1: an independent fresh-context refutation review
-matched the filed statement to the registry row (two faithful glosses verified
-against source, the corrected depends_on enumeration exact); re-derived the
-construction hostilely (the odd-children family and eps classes from scratch,
-the 4x+1 cycle by lifting-the-exponent, the six-type fertile-branch table row by
-row, all six upper-window inequalities cross-checked with the minimum slack
-matching the exhibited delta, both inductions including well-foundedness and the
-base-range calibration); confirmed all 32 evidence checks green both modes with
-five mutation probes convicting red and fast; and mounted original attacks (an
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review that matched the filed statement to the
+registry row (two faithful glosses verified against source, the corrected
+depends_on enumeration exact); re-derived the construction hostilely (the
+odd-children family and eps classes from scratch, the 4x+1 cycle by
+lifting-the-exponent, the six-type fertile-branch table row by row, all six
+upper-window inequalities cross-checked with the minimum slack matching the
+exhibited delta, both inductions including well-foundedness and the base-range
+calibration); confirmed all 32 evidence checks green both modes with five
+mutation probes convicting red and fast; and mounted original attacks (an
 independent bottom-up membership predicate agreeing exactly with the evidence's
 top-down BFS at two scales, the final bracket inequality checked in pure
 integers at every count-jump point to 2e6 -- a region the primary evidence never
 exercises -- and closure of the untested h = 3 / level-2 quantifiers) that
 failed to refute the claim. One display repair is folded in
 [_proof.md](_proof.md) (the lower-half base-range chain carried a spurious
-factor 2); the review's harness is preserved verbatim as
-[[theory/g2_divergence/realization/L87_full_window_subtree/evidence/verify/_index|verify]]
-evidence.
+factor 2). The review's harness is retained verbatim under
+[[theory/g2_divergence/realization/L87_full_window_subtree/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Honesty
 
@@ -153,6 +154,10 @@ evidence.
   [[research/g2_divergence/realization/full_window_subtree_l87/doors/higher_h_brackets/_index|higher_h_brackets]]
   — certified brackets theta(W_h) for h >= 2; does theta(W_h) stay boundedly
   below 1 as the window deepens?
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`; the reviewer
+  harness retained there is a leg, not a report.
 
 **Next:**
 

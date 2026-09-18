@@ -99,7 +99,7 @@ strict-certificate rung ladder over that engine]], each tier 1
 from its own independent verification, plus
 [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348(c)'s
 window-uniform left-special uniqueness p_W(m) <= m + 1, integer
-Sturmian complexity at its recorded tier 1]] -- the weld filed as
+Sturmian complexity at its recorded tier 0]] -- the weld filed as
 [[research/g2_divergence/div/corridor_entrance_band_package_l536/leads/bracket_engine_weld/_index|L536's
 bracket-engine-weld lead, whose one check is that n + 1 counts the
 Sturmian driving skeleton, not confined words]]. L536 finances

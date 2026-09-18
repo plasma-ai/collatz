@@ -3,7 +3,7 @@ name: research/wall/wallb/d1/cf_ladder_l261/doors/g2z_all_scale
 desc: |
   G2'-Z, re-scoped to the values form: the tail-level SENTENCE (no
   integral orbit tail realizes any slope-1/L3 mechanical word) is
-  proved at tier 1 by L362; the door's live content was the
+  proved at tier 0 by L362; the door's live content was the
   finite-window values form with effective per-rung ceilings, and
   L583 now carries it at every scale and every intercept -- (R-a)
   and (R-b) both dissolved, not proved. What remains open here is
@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Scope repair (this door's headline was stale at the sentence
 level).** The ALL-SCALE tail-level sentence — no integral T-orbit tail
-realizes any slope-1/L3 mechanical word — is proved at tier 1 by
+realizes any slope-1/L3 mechanical word — is proved at tier 0 by
 [[theory/g2_divergence/z/L362_zk_fence_sentence/_index|L362]] (CLAIM ZK+−, for
 every intercept, sign-blind); it was never this door's live content.
 The live content is the **values form**: finite windows, effective
@@ -32,10 +32,13 @@ per-rung ceilings, value-scale quantifiers — exactly what L362's scope
 note disclaims ("no per-scale values-form kills, no finite windows, no
 effective floors"). The same stale sentence-level fence sits verbatim
 in L261's own Theorem Z fence text and in L441's (R-b) gloss ("all
-intercepts, hence all orbit tails"); both rows are tier-protected
-(L261 tier 2, L441 tier 1), so the repair is recorded HERE and the
-rows' fence texts carry it by this cross-reference until their next
-re-verification cycle can absorb the edit.
+intercepts, hence all orbit tails"); both rows were tier-protected when
+the repair was recorded (at 6c1c2eefb L261 read tier 2 and L441 tier 1;
+both read tier 0 on their live cards, lowered for want of a retained
+record of their own), so the repair is recorded HERE; and since the
+fence sits inside both rows' `statement:` fields, which editorial passes
+do not touch, the rows' fence texts carry it by this cross-reference
+until their next re-verification cycle can absorb the edit.
 
 **The values form is now carried by
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]

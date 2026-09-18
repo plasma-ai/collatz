@@ -34,7 +34,7 @@ this claim's digit recurrence -- states are the coset b<2> mod D, the
 output stream is the 2-adic expansion of -b_0/D, and zero-runs are quiet
 stretches (no carry) of length v_2(b_t) per the EXACTNESS clause; (ii) B_D
 is exactly the member T_(1,+D) of the map family of
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1 per the
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0 per the
 live ledger row) at q = 1, s = +D, restricted to its invariant finite
 section (0, D) -- the "1x+D machine"; (iii) the windowed coset-minimum
 lower bound (this claim's MISSING object) is EQUIVALENT to a quiet-window

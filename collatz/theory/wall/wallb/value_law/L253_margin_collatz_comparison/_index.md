@@ -86,7 +86,7 @@ statement: |
   forces alone [map: M_{q,c} general odd q in (i); q = 3 both
   signs in (ii)-(iii); INTO-1 chains, ORBIT-order words]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L214, L233, L245]
 created: 2026-07-23T23:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -183,9 +183,18 @@ composite-member and repair witnesses, the walked append law with
 margin fixed points and the q = 3-only Collatz-step identification,
 the corner-family walk with the pairing-depth identities, the
 last-letter invariance sweep behind (iii), and the 41/21 vs 34/9
-ladder census -- all in exact integer arithmetic. Tier 1: survived
-the independent adversarial adjudication (NOT REFUTED); the
-second-route legs A/B are committed runnable under `evidence/verify/`.
+ladder census -- all in exact integer arithmetic. Author-recorded
+(tier 0): this card describes an independent adversarial adjudication
+charged to refute the claim that returned NOT REFUTED and sharpened the
+append-law wording concern into a defect whose repair is folded into
+the statement; the reviewer's second-route legs A/B are retained
+runnable under
+[[theory/wall/wallb/value_law/L253_margin_collatz_comparison/evidence/verify/_index|evidence/verify/]]
+as reviewer legs. No report of that adjudication (subject revision,
+paths, scope, verdict, independence section) and no grade by a separate
+grader is retained, and the statement was repaired after the described
+pass, so the description confers no tier. The consumed premises L214,
+L233 and L245 read tier 0 in the live ledger.
 
 ## Roadmap
 
@@ -194,10 +203,17 @@ second-route legs A/B are committed runnable under `evidence/verify/`.
   q = 3-only Collatz-step identification, the depth identification
   (ii), and ends-complementarity (iii), all on
   [_proof.md](_proof.md).
-- [x] Tier 1: survived the independent adversarial adjudication
-  (NOT REFUTED), second-route legs A/B committed runnable under
+- [x] Adversarial adjudication described in Standing returned
+  NOT REFUTED; second-route legs A/B retained runnable under
   `evidence/verify/` (loop-iff to q <= 201, appends walked on
-  104 chains, corner family t = 1..16).
+  104 chains, corner family t = 1..16); no report or grade is
+  retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader, with the dependencies L214, L233 and L245 reading tier at
+  least 1 at filing (all three read tier 0 in the live ledger). The
+  adjudication described in Standing left only its legs there.
 - [x] Two false earlier display forms repaired and disclosed
   (composite member 15; multiplier q, not 3), both exercised by the
   machine evidence.

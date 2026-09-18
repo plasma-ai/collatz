@@ -25,7 +25,7 @@ statement: |
   independent of y and of d. [map: shortcut T_d on Z_2; branch
   words are parity words]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T22:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -114,28 +114,41 @@ two lemmas the anticollision and explicit-formula siblings consume]].
 
 **Standing.** Proved for all (d, y, A, j) by the self-contained
 argument in [_proof.md](_proof.md); machine-checked exhaustively at
-the stated depths. Holding at tier 1: an independent fresh-context
-refutation review --
-display-fidelity to the earlier record checked quantifier for
-quantifier; the proof re-derived in full (the Lemma 0 composite-law
-induction with both branch cases, Lemma I's exact valuation drop,
-Lemma P2' with the rotation conjugation making the fixed point
-rotate, and the prefix count); both evidence modes green over the
+the stated depths. Author-recorded (tier 0): that proof and the
+machine evidence under `evidence/` are the warrant on this page.
+This card describes a fresh-context refutation review that checked
+display-fidelity to the earlier record quantifier for quantifier;
+re-derived the proof in full (the Lemma 0 composite-law induction
+with both branch cases, Lemma I's exact valuation drop, Lemma P2'
+with the rotation conjugation making the fixed point rotate, and
+the prefix count); found both evidence modes green over the
 28-value y-panel including all twin-cycle elements, with
 sigma-convention and dropped-cycle-element mutants convicting red
-and fast; and an original attack closing the y-quantifier at
-machine depth -- the count depends on y only through y mod 2^A, and
-an exhaustive sweep of ALL residues y mod 2^A for A <= 11, both
+and fast; and mounted an original attack closing the y-quantifier
+at machine depth -- the count depends on y only through y mod 2^A,
+and an exhaustive sweep of ALL residues y mod 2^A for A <= 11, both
 signs, every j <= A, by raw valuation counting (no halo law) found
 count = 2^(A-j) everywhere, with the j = A + 1 boundary varying in
-y exactly as the sharp fence predicts -- failed to refute the
+y exactly as the sharp fence predicts -- that failed to refute the
 claim. The review's band-wide finding (no on-page minting
 declaration) is folded above as the fidelity-and-provenance
-paragraph, and its harness is preserved verbatim as
-[[theory/g2_divergence/zeta/L438_blind_main_term/evidence/verify/_index|verify]]
-evidence.
+paragraph, so the reviewed text differs from the current page and
+no record fixes the revision it read; its harness is preserved
+verbatim under
+[[theory/g2_divergence/zeta/L438_blind_main_term/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so
+it confers no tier: no verification record of an independent
+review of this claim is retained in this repository. At 6c1c2eefb
+the card read tier 1 on that description alone.
 
 ## Roadmap
 
-Closed -- nothing open; a fully quantified identity, proved for all
-(d, y, A, j), with no doors and no disclosed gaps.
+The mathematics is closed -- a fully quantified identity, proved for
+all (d, y, A, j), with no doors and no disclosed gaps. Open on the
+record side:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader. The review described in Standing left only its harness
+  there.

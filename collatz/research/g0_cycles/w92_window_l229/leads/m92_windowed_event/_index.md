@@ -103,9 +103,10 @@ endgame instance -- the m = 92 target itself is in the class.
 
 **Fences.** Four, each load-bearing. First, standing: L568 is a
 tier-0 composition (adversarial pass owed, windowed table
-author-recorded only), L337 stands at its author's tier 0, and the
-m92_residue door is a target, never citable as a result -- only
-L239's reduction is tier-1, and this lead asserts navigation, never
+author-recorded only), L337 stands at its author's tier 0, L239's
+reduction reads tier 0 as well (its reviewer harness is retained
+without a report or grade), and the m92_residue door is a target,
+never citable as a result -- this lead asserts navigation, never
 standing. Second, scope: L568's certified rungs stop at
 D ~ 6.7e42, astronomically short of the corner conductor
 (|Delta| ~ 2^{3.2592e20}), and whether the family's generation rule

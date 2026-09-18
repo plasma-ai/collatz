@@ -85,7 +85,7 @@ statement: |
   family M_{q,c} at q = 3; the shared tools package fixes the
   definitions]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L146
 created: 2026-07-23T20:45:00Z
@@ -232,27 +232,31 @@ mod-8 dichotomy, both LTE legs with the product-split identity, the S_att flip
 with explicit growth witnesses, per-instance A0 spot checks, and Lemma 4 on both
 strata with the failure-set characterization and sigma-parity forcing); the
 committed least-instance checks verify instance-ness, with minimality below the
-filed instances re-derived by the second route's bounded scans. Holding at tier
-1: an adversarial review failed to refute after a genuine attempt. One leg
-re-proved both LTE legs shortcut-free (3^N as a full bigint on the verdict path,
-N <= 3000, with the product-split identity on every even N and the growth leg
-along N = 2^k to k = 14, the mod-8 dichotomy recovered as a corollary of the
-direct values), swept Lemma 4 on both strata and both signs (odd parents to
-x <= 10000, fence grids to v <= 999, sigma <= 12; failure set exactly {odd
-x == c (mod 6), x >= 3 + c}; affine-cut mutants 3 + c -> 1 and 3 + c -> 3 - c
-and the negated congruence cut each rejected or certified semantically
-coincident on the class), and ran the sign-swap twin with the minus side
-defeated at EVERY B <= 14 by N = 2^B -- preserved runnable as
-[evidence/verify/main.py](evidence/verify/main.py). The other leg certified the
-sharp line from below by a finite countermodel: a two-element cycle carrying
-h = 7 satisfies the A0 base facts plus the bare periodicity axiom yet falsifies
+filed instances re-derived by the second route's bounded scans. Recorded by its
+author (tier 0); its sole dependency L146 also reads tier 0 in the live ledger.
+This card describes an adversarial review that failed to refute after a genuine
+attempt. One leg re-proved both LTE legs shortcut-free (3^N as a full bigint on
+the verdict path, N <= 3000, with the product-split identity on every even N
+and the growth leg along N = 2^k to k = 14, the mod-8 dichotomy recovered as a
+corollary of the direct values), swept Lemma 4 on both strata and both signs
+(odd parents to x <= 10000, fence grids to v <= 999, sigma <= 12; failure set
+exactly {odd x == c (mod 6), x >= 3 + c}; affine-cut mutants 3 + c -> 1 and
+3 + c -> 3 - c and the negated congruence cut each rejected or certified
+semantically coincident on the class), and ran the sign-swap twin with the
+minus side defeated at EVERY B <= 14 by N = 2^B -- preserved runnable as
+[evidence/verify/main.py](evidence/verify/main.py), a reviewer harness without
+a report or grade, so it confers no tier. The other leg certified the sharp
+line from below by a finite countermodel: a two-element cycle carrying h = 7
+satisfies the A0 base facts plus the bare periodicity axiom yet falsifies
 universal R1 and the A1 induction instance, so the below-A1 fragment provably
 cannot close the universal quantifier; the same leg reconstructed the minus-side
 v2(N)-induction as strong N-induction inside pure exponent-inventory induction
-with an empty port ledger, so the verdict pair (A1, d* = 0) attribution stands.
-Statement precision folded where it bites: the sigma-parity forcing clause
-carries the proof's 3 not | v proviso, and the least off-fence instance is filed
-per sign with the global minimum (5, 0, -1). Cross-check with
+with an empty port ledger, so the verdict pair (A1, d* = 0) attribution stands;
+that leg survives only in this description. Statement precision folded where it
+bites: the sigma-parity forcing clause carries the proof's 3 not | v proviso,
+and the least off-fence instance is filed per sign with the global minimum
+(5, 0, -1). No record of that review (revision, scope, verdict, grade) is
+retained. Cross-check with
 [[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] clause (III): Theorem 1
 delivers exactly the sign-blind-provability direction that clause consumes, the
 A0 row stays conditional on Proposition 3, and the claim boundary with
@@ -269,10 +273,18 @@ both open.
   (A1, d* = 0), the per-instance A0 floor, and the fenced two-cut
   generation lemma with the exact off-fence failure set and the
   sigma-parity forcing law.
-- [x] Holding at tier 1: the review re-proved both LTE legs
+- [x] Described scrutiny: the review re-proved both LTE legs
   shortcut-free, certified the sharp line from below by a finite
   countermodel, and folded statement precision where it bites, with
-  one leg preserved runnable as a second route.
+  one leg preserved runnable as the reviewer harness under
+  `evidence/verify/` and the countermodel leg surviving only in this
+  card's description; no record of it is retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader,
+  with the sole dependency L146 reading tier at least 1 at filing (it
+  reads tier 0 in the live ledger). The review described in Standing
+  has none; the retained harness is a leg, not a report.
 - [x] Machine evidence green in quick and full modes.
 - [ ]
   [[research/wall/sign_datum/sign_datum_fragment_entailment_l159/doors/prop3_below_induction/_index|prop3_below_induction]]

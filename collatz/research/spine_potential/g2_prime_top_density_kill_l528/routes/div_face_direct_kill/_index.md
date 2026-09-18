@@ -5,7 +5,7 @@ desc: |
   cofinal-tameness clock. Post-FLOOR state: three held links
   (L315 tier 2; the freeze held at tier 0 with its clearance
   contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
-  L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
+  L325(e) (tier 0), its WITHOUT-FLOOR program insurance only),
   one gap: entry 4, the CARRY face, owned by this front, is the
   whole remaining obligation and equals the unsplit
   {Div and H2} = empty (the PF-H2-minus residual lead).
@@ -64,7 +64,7 @@ that datum or it is wall-blind.
    prosecution -- it buys only the vocabulary in which the closure of one
    side is stated. The live obligation is the **unsplit** {Div and H2} = empty.
 
-3. HELD (empty by citation -- L683 (tier 2) + L325(e) (tier 1); the literal
+3. HELD (empty by citation -- L683 (tier 2) + L325(e) (tier 0); the literal
    WITHOUT-FLOOR program survives as insurance only) -- the DIV face:
    {Div and CT and H2} = empty, historically posed WITHOUT FLOOR
    (owner: this program; the door program's bar object). What must
@@ -82,8 +82,8 @@ that datum or it is wall-blind.
    center dictionary]] lead), so Psi must read the aperiodic supercritical
    bulk -- exactly what
    [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0), L261
-   (tier 2) and
-   [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1) price;
+   (tier 0) and
+   [[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0) price;
    finitary candidates are dead in advance (the
    [[research/spine_potential/g2_prime_top_density_kill_l528/routes/forced_window_reduction/_index|forced_window_reduction]]
    obstructions: scale, anchor coincidence, realizability), the anchor
@@ -133,7 +133,7 @@ that datum or it is wall-blind.
    divergent positive T-orbit has convergent odd-point reciprocal sum -- the
    hypothesis of
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (tier 1) is discharged verbatim, so every divergent orbit has, for every
+   (tier 0) is discharged verbatim, so every divergent orbit has, for every
    fixed W, only finitely many W-tame times from any fixed base. L581's tame
    clock T_W = {N >= 1 : 3^{O(N)} <= 2^{N+W}} and L325(e)'s W-tame set at
    s_0 = r are the **same set** -- same base, same width, same cleared
@@ -148,7 +148,7 @@ that datum or it is wall-blind.
 4. GAP -- **THE gap: the CARRY face is the whole remaining obligation**
    for this map's L528 target. The freeze route's design-law questions
    remain separate. Post-FLOOR the face
-   equals the unsplit {Div and H2} = empty, stated at tier-1 warrant as
+   equals the unsplit {Div and H2} = empty, stated at tier-0 warrant as
    PF-H2-minus on the
    [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]]
    lead: no n >= 1, V >= 0 with Div(n) and H2_V(n) and NT(n) and (F) --

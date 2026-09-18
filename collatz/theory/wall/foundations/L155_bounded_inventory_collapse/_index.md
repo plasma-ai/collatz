@@ -134,7 +134,7 @@ land, not how deep]].
 - [ ] Independent fresh-context adversarial verification -- recorded at
   tier 0 by its author, while
   [[theory/wall/foundations/L110_deep_arrival_dictionary/_index|L110]] (tier
-  1) already defers its clause (iv) here.
+  0 as well, read live) already defers its clause (iv) here.
 
 **Next:**
 

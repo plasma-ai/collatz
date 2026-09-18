@@ -91,7 +91,7 @@ statement: |
   single face's filtration. [map: charter-form family M_{q,c} at
   q = 3; the shared tools package fixes the definitions]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L176.claim
 depends_on:
   - L159
@@ -222,16 +222,22 @@ dormant); the converse inclusion is L159's open door. Machine evidence green in
 quick and full modes (exact arithmetic: the identity at every node of both-sign
 trees, the rho identification, the pullback equivalence on a cut grid, all named
 witnesses realized and checked, the N = 11 least-witness sweep, and the
-degeneracy remark). Holding at tier 1: an adversarial review failed to refute
-after a genuine attempt. One leg reimplemented the whole rig blind from the
-statement -- tree, closed-sum channel, channel recursion, tower identity,
-pullback equivalence, and the face discrepancy A = 2^{i0+E} N - 2^{i0} 3^r v_r
-recomputed raw from chain values -- and swept 990,551 nodes at both signs,
+degeneracy remark). Recorded by its author (tier 0), with a kernel proof: the
+declaration named in the `lean:` field, `Collatz.L176.claim`, exists in the
+Lean corpus and passes the axiom audit (Kernel surface below), and the
+independent whole-statement fidelity audit that would lift the tier has not
+run; the sole dependency L159 also reads tier 0 in the live ledger. This card
+describes an adversarial review that failed to refute after a genuine attempt.
+One leg reimplemented the whole rig blind from the statement -- tree, closed-sum
+channel, channel recursion, tower identity, pullback equivalence, and the face
+discrepancy A = 2^{i0+E} N - 2^{i0} 3^r v_r recomputed raw from chain values --
+and swept 990,551 nodes at both signs,
 in-fence (odd roots < 200, depth 5, letters \<= 12) and deliberately past the
 statement's fences (roots {11, 13, 121, 331, 999}, depth 7, letters \<= 14,
 wider cut grids), with zero failures -- preserved runnable as
-[evidence/verify/main.py](evidence/verify/main.py). A second leg reproduced the
-N = 121 exhibit digit-for-digit including both cut ladders, ran a reversed-word
+[evidence/verify/main.py](evidence/verify/main.py), a reviewer harness without
+a report or grade, so it confers no tier. A second leg reproduced the N = 121
+exhibit digit-for-digit including both cut ladders, ran a reversed-word
 control, confirmed N = 11 as the least both-nonvacuous root under the stated
 fences (words (1, 2)/(7, 2), chains (7, 9) and (469, 625), R = 7 = 7),
 reproduced the N = 13 and both c = -1 mirror witnesses, rejected five planted
@@ -239,15 +245,17 @@ mutants at first opportunity (channel recursion bent to 3^{j-2} and 3^j,
 identity sign flip, pullback tower inflation 2^{i0+1}, exhibit R = 7, ladder
 corruption), and ran its own cross-root transport control (the
 identity-extracted channel is root-independent across 128 (c, word) classes, the
-additive term exactly linear in 2^{i0} to i0 = 40). Fence sensitivity confirmed
-the filing: one notch past the stated b \<= 4 fence a witness pair appears
-already at N = 1, so the least-witness sentence's fence is load-bearing exactly
-as written. Text audits closed the review: the open converse stays routed to
-L159's door and is consumed nowhere; faces (iii)/(iv) stay conjectured and
-unconsumed; the mirror leg's double fence holds (the c = -1 material never
-borrows the c = +1 transition machinery). The main suite's mutation coverage is
-witness-only -- see the detectability disclosure on the evidence page; the
-adopted second route's grid sweep is what covers the tower-inflation mutant.
+additive term exactly linear in 2^{i0} to i0 = 40); that leg survives only in
+this description. Fence sensitivity confirmed the filing: one notch past the
+stated b \<= 4 fence a witness pair appears already at N = 1, so the
+least-witness sentence's fence is load-bearing exactly as written. Text audits
+closed the review: the open converse stays routed to L159's door and is
+consumed nowhere; faces (iii)/(iv) stay conjectured and unconsumed; the mirror
+leg's double fence holds (the c = -1 material never borrows the c = +1
+transition machinery). No record of that review (revision, scope, verdict,
+grade) is retained. The main suite's mutation coverage is witness-only -- see
+the detectability disclosure on the evidence page; the retained reviewer
+harness's grid sweep is what covers the tower-inflation mutant.
 Door:
 [[research/wall/sign_datum/tower_identity_l176/doors/face_identifications/_index|face_identifications]]
 (dormant); the converse inclusion is L159's open door.
@@ -280,15 +288,24 @@ the units variant; the one-firing-side convention at the units variant is the
 proof page's). The open converse, faces (iii)/(iv), the mirror caveat, and the
 READING paragraph are carried by the statement's own markings as unasserted and
 have no kernel rendering. The non-author whole-statement fidelity audit that a
-tier-2 assertion requires has not run; the tier above is the verification
-pass's.
+tier-2 assertion requires has not run; without it, and without a graded report
+of the review described in Standing, the claim is author-recorded (tier 0).
 
 ## Roadmap
 
-- [x] Proved and holding at tier 1: the tower identity, the pullback clause, and
-  the channel-determines-cuts refutation with its full witness ledger (exhibit N
+- [x] Proved: the tower identity, the pullback clause, and the
+  channel-determines-cuts refutation with its full witness ledger (exhibit N
   = 121, robust N = 13, least both-nonvacuous N = 11, the c = -1 mirror with its
-  scope caveat); review legs preserved runnable as a second route.
+  scope caveat); the described review's blind-reimplementation leg preserved
+  runnable as the reviewer harness under `evidence/verify/`, its second leg
+  surviving only in this card's description.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader, with the sole dependency L159
+  reading tier at least 1 at filing (it reads tier 0 in the live ledger). The
+  review described in Standing has none; the retained harness is a leg, not a
+  report. Tier 2 needs the independent whole-statement fidelity audit of
+  `Collatz.L176.claim` under the verification contract at its own revision.
 - [x] Machine evidence green in quick and full modes, the identity checked at
   every node of both-sign trees with the rho identification.
 - [x] Kernel surface: `Collatz.L176.statement` / `Collatz.L176.claim` render the

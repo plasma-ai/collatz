@@ -56,7 +56,7 @@ statement: |
   T_minus, S_W as model members; nothing here asserts anything about
   the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L96, L97]
 created: 2026-07-23T21:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -177,29 +177,34 @@ additionally consume
 families as cycle certificates), and
 [[theory/g2_divergence/kl/L99_sw_full_package/_index|L99]] (S_W compliance),
 each cited inline at its point of use; consequence-grade consumption
-stays out of the dependency block by the row's own convention. The
-claim holds at tier 1: an independent fresh-context refutation
-review matched the filed statement clause-for-clause; re-derived
-the proof by hand (Lemma R ray-root uniqueness, Lemma B absorption
-and grid step, the stopped-forest tilted-weight induction with one
-grid unit genuinely spent, small-x window closure, the ceiling
-max-ratio argument); confirmed both evidence modes green with four
-mutation probes convicting red and fast; and mounted original attacks
--- an own-code value-iteration bracket putting the format threshold
-inside the claimed bracket both gauges, an exact adversarial DP
-minimizing the frontier count over ALL per-node lift policies
-(meeting the theorem's demand at all 18 root classes through
-h_x = 20000), and boundary probes reproducing the detached-audit
-record -- that failed to refute the claim. The review's harness is
-preserved verbatim as
-[[theory/g2_divergence/bx/L130_windowed_level3_engine/evidence/verify/_index|verify]]
-evidence.
+stays out of the dependency block by the row's own convention.
+Author-recorded (tier 0): the retained verification material is a
+reviewer harness, kept verbatim under
+[[theory/g2_divergence/bx/L130_windowed_level3_engine/evidence/verify/_index|evidence/verify/]]
+as a leg without a report, grade or subject revision, so it confers
+no tier. This card describes the fresh-context refutation review
+that produced it: the review matched the filed statement
+clause-for-clause; re-derived the proof by hand (Lemma R ray-root
+uniqueness, Lemma B absorption and grid step, the stopped-forest
+tilted-weight induction with one grid unit genuinely spent, small-x
+window closure, the ceiling max-ratio argument); confirmed both
+evidence modes green with four mutation probes convicting red and
+fast; and mounted original attacks -- an own-code value-iteration
+bracket putting the format threshold inside the claimed bracket both
+gauges, an exact adversarial DP minimizing the frontier count over
+ALL per-node lift policies (meeting the theorem's demand at all 18
+root classes through h_x = 20000), and boundary probes reproducing
+the detached-audit correction -- that failed to refute the claim.
 
 ## Roadmap
 
-The delivered floor/ceiling bracket and its tier-1 scrutiny are
+The delivered floor/ceiling bracket and the described scrutiny are
 folded into the standing prose. Open:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  reviewer harness there is a leg, not a report.
 - [ ] Threshold-rung successor (T >= 6; float-scouted rates ~0.495 to ~0.598,
   exact-(2/3) limit ~0.6055) -- needs genuine boundary machinery; spec recorded
   as the open

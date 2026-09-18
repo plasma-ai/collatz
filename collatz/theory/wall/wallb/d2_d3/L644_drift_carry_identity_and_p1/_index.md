@@ -222,19 +222,21 @@ as drafted and is replaced by the per-arm bounds displayed.
 **Wall-custody pricing.**
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,
 author-recorded, kernel declaration retained) /
-[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2): (K) is a
+[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 0,
+author-recorded, kernel declaration retained): (K) is a
 word-and-ledger condition, not a CF-ladder decision — it prices the
 supercritical corridor these separators govern and claims nothing
 about the ladder itself.
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1):
-the sign enters at the carry c_{i+1} = 2^(a_i+1) c_i + 3^i and the
-backstep numerator -1; (I) and P1 are stated at the plus sign; the
-identity's form is sign-generic (a fence lemma whose sign
-consumption is carried upstream by the backward-window datum), and
-the executed twin family (9^(k+2)-1)/8 shows the offset floor is
-NOT sign-generic — said plainly, not hidden. The constant-stride
-ghost (L34, bare id) has no steered-backstep state, hence no a_i,
-c_j, e_j, d_j; nothing here is a divergence-only claim.
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0,
+author-recorded): the sign enters at the carry
+c_{i+1} = 2^(a_i+1) c_i + 3^i and the backstep numerator -1; (I) and
+P1 are stated at the plus sign; the identity's form is sign-generic
+(a fence lemma whose sign consumption is carried upstream by the
+backward-window datum), and the executed twin family (9^(k+2)-1)/8
+shows the offset floor is NOT sign-generic — said plainly, not
+hidden. The constant-stride ghost (L34, bare id) has no
+steered-backstep state, hence no a_i, c_j, e_j, d_j; nothing here is
+a divergence-only claim.
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]]
 dock respected: no canonical-word / band-narrow / near-Sturmian
 form is derived; (K) is a ledger inequality on (j, D_j, b).

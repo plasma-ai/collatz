@@ -308,7 +308,7 @@ into-1 odd chains as the scope rider states) and
 L224's assembly clause states the consumed law verbatim — C2'b at
 q = 3 on every realized class with r <= 6, both directions,
 uncapped). The census (C4) rides
-[[theory/g2_divergence/cyc/L237_exact_firing_map/_index|L237]] (tier 1) and
+[[theory/g2_divergence/cyc/L237_exact_firing_map/_index|L237]] (tier 0) and
 [[theory/g0_cycles/L238_wedge_census_pin/_index|L238]] (tier 0; the 20,665-cell
 list for m = 92..105 is the filed statement, conditional on the
 wedge's graded inputs consumed as printed — the rider travels).

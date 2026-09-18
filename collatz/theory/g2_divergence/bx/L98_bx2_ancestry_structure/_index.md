@@ -51,7 +51,7 @@ statement: |
   leg's N-part is the genuine shortcut map T(n) = n/2 (n even),
   (3n+1)/2 (n odd)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L96, L97, L34, L32]
 created: 2026-07-23T21:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -159,33 +159,45 @@ branch of (i) is its engine floor verbatim),
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] (the S*
 witness and its ghost-set facts for (iv)'s satisfiability leg), and
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
-interface and Ax2, the only forward axiom consumed). The claim
-holds at tier 1: an independent fresh-context refutation review --
-the filed statement matched to the row including the declared D27
-x-range repair and the constructive x1 form of the corollary, all
-four proof parts re-derived by hand (the zero-branch ray equality by
-BX-transport induction, the count with the ray-empty-below-s(u)
-subderivation this page proves outright, the Ax2-only even-tail
-contraction, and both (iv) legs) with the dependency graph confirmed
-acyclic, both evidence modes green including the genuine negative
-control (the pre-repair inequality must fail and does) with two
-mutation probes convicting fast and no hang class, and an original
-attack (the zero-branch count bound on a PERTURBED gauge
-s(n) = n + (n mod 7) with C1 = 16, exercised at 1347 tight cells
-including x = s(u), where a denominator error in s~ would die;
-T_minus ray exactness by forward classification at four roots, which
-the primary evidence checks for genuine T only; and a unit-label
-periodic fence probe at T_minus u = 1 confirming the label
-hypothesis is load-bearing and the fence honest) -- failed to refute
-the claim. The review's harness is preserved as the second-route
-check under
-[[theory/g2_divergence/bx/L98_bx2_ancestry_structure/evidence/_index|evidence]].
+interface and Ax2, the only forward axiom consumed). Author-recorded
+(tier 0): the retained evidence is the proof, the primary harness,
+and the reviewer's harness under
+[[theory/g2_divergence/bx/L98_bx2_ancestry_structure/evidence/verify/_index|evidence/verify/]]
+-- a leg, not a report. This card describes a fresh-context
+refutation review -- the filed statement matched to the row including
+the declared D27 x-range repair and the constructive x1 form of the
+corollary, all four proof parts re-derived by hand (the zero-branch
+ray equality by BX-transport induction, the count with the
+ray-empty-below-s(u) subderivation this page proves outright, the
+Ax2-only even-tail contraction, and both (iv) legs) with the
+dependency graph confirmed acyclic, both evidence modes green
+including the genuine negative control (the pre-repair inequality
+must fail and does) with two mutation probes convicting fast and no
+hang class, and an original attack (the zero-branch count bound on a
+PERTURBED gauge s(n) = n + (n mod 7) with C1 = 16, exercised at 1347
+tight cells including x = s(u), where a denominator error in s~ would
+die; T_minus ray exactness by forward classification at four roots,
+which the primary evidence checks for genuine T only; and a
+unit-label periodic fence probe at T_minus u = 1 confirming the label
+hypothesis is load-bearing and the fence honest) -- that failed to
+refute the claim. The review's harness is preserved as the
+second-route check under
+[[theory/g2_divergence/bx/L98_bx2_ancestry_structure/evidence/_index|evidence]];
+no record of the review itself (revision, scope, verdict, grade) is
+retained, so it confers no tier.
 
 ## Roadmap
 
-The delivered dichotomy and its tier-1 scrutiny are folded into the
-standing prose. The door:
+The delivered dichotomy and the described scrutiny are folded into the
+standing prose. The verification record and the door:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  premises L96, L97, L34 and L32 reading tier at least 1 at filing
+  (all four read tier 0 in the live ledger). The review described in
+  Standing has none; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ] Whether any class-A member with BX(eps, infinity) has a divergent point
   (open in both directions) -- the
   [[research/g2_divergence/bx/bx2_ancestry_structure_l98/doors/ghost_forest_repair/_index|ghost_forest_repair]]

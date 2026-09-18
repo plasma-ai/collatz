@@ -70,7 +70,7 @@ statement: |
   at layer 2. [map: shortcut T_{m,b}; fixed-length LSB-first
   residue words, leading zeros included]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L20, L21]
 created: 2026-07-23T17:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -170,34 +170,47 @@ recorded N3/N5 survivor tables it pins are the data of L21.
 finite levels: what this page warrants is exactly what its evidence
 re-establishes on every run -- the partition, the counts, the staircase, the
 minimal automaton sizes, the DP agreement, and the layer-2 threshold dichotomy,
-at the stated horizons. An independent fresh-context verification in this tree
-REFUTED an earlier wording of this statement on two clauses while confirming the
-load-bearing P1-P4 mathematics under its own legs: the layer-2 lo bound had been
-quantified over every drift-dipped class (false for m = 5 -- the class 80 mod
-128 has per-level lo = 2; its member 208 is a T^7 fixed point on the 5x+1
-cycle), and layer 1 had been called IDENTICAL across the b signs outright (false
-as a set system -- 1 mod 4 separates them). This page carries the repairs -- the
-lo bound is per first-dip class, the layer-1 identity is stated at the numeric
-level with the set-system difference pinned -- and the two legs that found the
-defects are now permanent evidence legs. An earlier recorded attack had found
-the mathematics sound while refuting an ancillary novelty clause (the
-N3(19)/N3(21)/N3(22) values were confirmations of an already-recorded table, not
-new computations -- this page states them as such); both records live on the
+at the stated horizons. Author-recorded (tier 0): the retained verification
+material is a reviewer harness -- the verifier's legs `l68.py` and `l68d.py`,
+its automata toolkit `aut.py`, the gate wrapper `run.py`, its pinned
+`expected_*.json` outputs and a provenance note -- kept verbatim under
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|evidence/verify/]]
+as runnable legs without a report, grade or subject revision, so it confers no
+tier. This card describes the fresh-context verification pass that produced it:
+the pass REFUTED an earlier wording of this statement on two clauses while
+confirming the load-bearing P1-P4 mathematics under its own legs: the layer-2
+lo bound had been quantified over every drift-dipped class (false for m = 5 --
+the class 80 mod 128 has per-level lo = 2; its member 208 is a T^7 fixed point
+on the 5x+1 cycle), and layer 1 had been called IDENTICAL across the b signs
+outright (false as a set system -- 1 mod 4 separates them). This page carries
+the repairs -- the lo bound is per first-dip class, the layer-1 identity is
+stated at the numeric level with the set-system difference pinned -- and the
+two legs that found the defects are now permanent evidence legs. An earlier
+attack had found the mathematics sound while refuting an ancillary novelty
+clause (the N3(19)/N3(21)/N3(22) values were confirmations of an
+already-recorded table, not new computations -- this page states them as such).
+Both attacks are described on the
 [[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition]]
-door. Holding at tier 1: the repaired statement was re-verdicted NOT REFUTED by
-the same independent review — its frozen-machinery attainer sweep matches the
-pinned attainer sets exactly ({(1,0), (2,1)} for m = 3, k <= 22; {(1,0), (5,1),
-(7,17), (7,13)} for m = 5, k <= 12, legitimized by the statement's
-canonical-residue encoding under which T(0) = 0), the numerics-scoped layer-1
-clause matches its witnesses (the 1 mod 4 separator; ND_2 {'11'} vs {'10'};
-set-system differences 2/4/2048 at k = 2/3/12), the refinement counterexample
-(class 80 mod 128, member 208 on the 5x+1 cycle with 3*208 = rho_7 = 624) is
-recorded verbatim on _proof.md, and no unqualified identity clause remains on
-any surface. The ledger for this claim reads: refuted at first landing,
-repaired, repair not refuted. The proof of the partition identity itself is
-elementary given the affine step identity (see [_proof.md](_proof.md)); the
-per-k automaton and threshold content is finite machine data, not a theorem
-quantified over k. No closed form is known for the
+door as research narrative, not as verification records. The repaired statement
+is described as re-verdicted NOT REFUTED by the same pass -- its
+frozen-machinery attainer sweep matched the pinned attainer sets exactly
+({(1,0), (2,1)} for m = 3, k <= 22; {(1,0), (5,1), (7,17), (7,13)} for m = 5,
+k <= 12, legitimized by the statement's canonical-residue encoding under which
+T(0) = 0), the numerics-scoped layer-1 clause matched its witnesses (the 1 mod
+4 separator; ND_2 {'11'} vs {'10'}; set-system differences 2/4/2048 at
+k = 2/3/12), the refinement counterexample (class 80 mod 128, member 208 on the
+5x+1 cycle with 3*208 = rho_7 = 624) is recorded verbatim on _proof.md, and no
+unqualified identity clause remains on any surface -- but no record of that
+pass or its re-verdict (subject revision, scope, verdict, grade) is retained.
+That attainer sweep is not among the retained legs: the layer-2 leg under
+`evidence/verify/` is the all-class sweep whose pinned output records
+lo_max = 2 for (5, +1), the result that refuted the earlier quantification;
+the per-first-dip attainer check is author evidence, in `evidence/main.py`.
+The ledger this card describes -- refuted at first landing, repaired, repair
+not refuted -- is card and door prose, not a retained record. The proof of the
+partition identity itself is elementary given the affine step identity (see
+[_proof.md](_proof.md)); the per-k automaton and threshold content is finite
+machine data, not a theorem quantified over k. No closed form is known for the
 |ND_k|min growth (see the
 [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|ndk_growth_law]]
 door); the symbolic shelf holds the Ostrowski-automata line — [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|the Hieronymi-Terry adder]] and [[library/hieronymi_2021_decidability_sturmian_words/_index|the Sturmian decidability layer]] — as held inputs for that door, not grounding consumed by
@@ -208,12 +221,20 @@ this page. No Lean declaration exists for this claim in this tree.
 - [x] Machine-certified at the stated horizons (k <= 22/12/12, lattice
   DP to k = 40): the exact partition P1-P4, the layer-2 ray/piece
   dichotomy, and the numeric-vs-set-system sign split.
-- [x] Tier 1 with a real adversarial ledger: refuted at first landing on
-  two statement wordings, repaired, repair re-verdicted NOT
-  REFUTED; the two refuting legs are permanent evidence legs and the
-  second route is preserved runnable.
-- [x] The recorded attack surface is cataloged and walled --
-  [[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition]].
+- [x] Author-recorded (tier 0) with a described adversarial ledger:
+  refuted at first landing on two statement wordings, repaired, repair
+  described as re-verdicted NOT REFUTED; the two refuting legs are
+  permanent evidence legs and the second route is preserved runnable
+  (a leg, not a record).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review of the repaired
+  statement naming its subject revision, paths and verdict, graded by
+  a separate grader. The pass described in Standing has none; the
+  retained verifier legs and gate wrapper are a leg, not a report.
+- [x] The attack surface of both described attacks is cataloged and
+  walled --
+  [[research/models_computation/congruence_covering_partition_l68/doors/refute_the_partition/_index|refute_the_partition]]
+  (research narrative, not a verification record).
 - [ ] A growth law for the minimal ND_k automaton sizes --
   [[research/models_computation/congruence_covering_partition_l68/doors/ndk_growth_law/_index|ndk_growth_law]]
   (open; no closed form or asymptotic law is known).

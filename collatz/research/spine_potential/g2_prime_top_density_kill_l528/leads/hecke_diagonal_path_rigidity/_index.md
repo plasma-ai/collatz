@@ -185,7 +185,7 @@ set, not of the base point. The precise repaired interface is
 ## The failed boarding
 
 The attempted boarding started from the orbit-affine presentation
-([[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] P3, tier 1,
+([[theory/wall/sign_datum/L146_additive_sign_datum/_index|L146]] P3, tier 0,
 read live). Nonabelianity does not save the proposed diagonal point: the
 left quotient contains every R-integral unipotent entry and every S-unit
 diagonal entry of g_k, so it quotients away the whole prefix matrix.

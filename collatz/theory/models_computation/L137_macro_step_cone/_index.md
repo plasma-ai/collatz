@@ -49,7 +49,7 @@ statement: |
   even-branch loop T2/T5 on D', each with a hand-checkable
   infeasibility chain. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L17, L18, L138, L139]
 created: 2026-07-23T17:52:00Z
 updated: 2026-09-05T00:54:50Z
@@ -157,22 +157,28 @@ rule; the run and its wall time are recorded in
 self-contained.
 
 **Standing.** Proved (see [_proof.md](_proof.md)): the exactness claim is prose,
-the grid decision is machine-checked with committed certificates. Holding at
-tier 1: an independent fresh-context refutation review re-ran the full 32-cell
-grid with its own encoder, exact Fraction simplex, and Farkas checker (all
-frozen before author contact) — every cell UNSAT with self-verified duals,
-including direct LP duals for both j%16 cells; cross-validated the encoders (row
-multisets identical up to positive scaling on all thirty committed cells),
-verified all thirty on-disk author duals under its independent checker,
-re-derived the hand cores exactly, extracted the state tables by raw simulation
-on a 40x40 box, pressed the exactness and normalization clauses with planted-SAT
-and corrupted-dual controls in both directions, and ran an original 18-cell
-off-grid parameter extension (moduli coprime to the seeded set, both systems) —
-all UNSAT with verified duals. That review's j%16 duals and engine are
-preserved verbatim under `evidence/verify/` as a frozen verify leg, re-run at
-the ceremonies that touch this claim (see the
+the grid decision is machine-checked with committed certificates.
+Author-recorded (tier 0): the retained verification material is a reviewer
+harness, kept verbatim under `evidence/verify/` as a frozen verify leg — the
+reviewer's own MS-Aff encoder, its exact Fraction simplex with Farkas checker,
+and direct LP duals for both j%16 cells, driven by the wrapper `run.py` — with
+a provenance note but no report, grade or subject revision, so it confers no
+tier. This card describes the fresh-context refutation review that produced
+it: the review re-ran the full 32-cell grid with its own encoder, exact
+Fraction simplex, and Farkas checker (all frozen before author contact) — every
+cell UNSAT with self-verified duals, including direct LP duals for both j%16
+cells; cross-validated the encoders (row multisets identical up to positive
+scaling on all thirty committed cells), verified all thirty on-disk author
+duals under its independent checker, re-derived the hand cores exactly,
+extracted the state tables by raw simulation on a 40x40 box, pressed the
+exactness and normalization clauses with planted-SAT and corrupted-dual
+controls in both directions, and ran an original 18-cell off-grid parameter
+extension (moduli coprime to the seeded set, both systems) — all UNSAT with
+verified duals. Of that review only the j%16 duals and engine are retained, as
+the leg re-run at the ceremonies that touch this claim (see the
 [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]]
-door for what remains open there). The registry dependency record for this claim
+door for what remains open there); no record of the review (revision, scope,
+verdict, grade) is retained. The registry dependency record for this claim
 named L17 and L18 only; the statement of record here additionally carries L138
 and L139 in `depends_on` because the j%16 pair of grid cells is decided through
 L139 Corollary S via L138's localization — the thirty LP-decided cells stand on
@@ -191,9 +197,10 @@ door. No Lean declaration exists for this claim in this tree.
 
 - [x] Proved: exactness of the cone capture, and every seeded grid
   cell empty — 30 cells by on-disk Farkas dual, the j%16 pair by
-  theorem (L139 Corollary S via L138); holding at tier 1
-  (independent fresh-context review, own encoder and exact
-  simplex, all 32 cells UNSAT plus an 18-cell off-grid extension).
+  theorem (L139 Corollary S via L138); author-recorded at tier 0
+  (the fresh-context review described in Standing — own encoder
+  and exact simplex, all 32 cells UNSAT plus an 18-cell off-grid
+  extension — left no retained report or grade).
 - [x] Evidence green in both modes; the verifying j%16 duals and the
   review engine preserved under `evidence/verify/` as a frozen
   verify leg (re-run at the ceremonies that touch this claim).
@@ -202,6 +209,12 @@ door. No Lean declaration exists for this claim in this tree.
   (the inventory check enforces the count).
 - [x] Refutation surface recorded at
   [[research/models_computation/macro_step_cone_l137/doors/refute_the_cone/_index|refute_the_cone]].
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader, with the dependencies L17,
+  L18, L138 and L139 reading tier at least 1 at filing (all four read tier 0
+  in the live ledger). The reviewer harness retained there is a leg, not a
+  report.
 - [ ] The statement-level recount of the grid as 32 certificate-backed cells —
   the pair's decision of record stays by-theorem until a fresh verdict:
   [[research/models_computation/macro_step_cone_l137/doors/jmod16_direct_duals/_index|jmod16_direct_duals]].

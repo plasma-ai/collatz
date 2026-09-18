@@ -55,7 +55,7 @@ statement: |
   dwell M_j satisfies M_j >= log_3(2) (j - log2 j) - O(1) --
   integer realizability cannot cap dwell below ~0.63 j.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L329
   - L335
@@ -105,8 +105,10 @@ the two-sided calculus the title names.
 
 ## Standing
 
-Proved, tier 1 -- survived the area verification pass charged to
-refute it, recorded at the area's landing:
+Proved; author-recorded (tier 0). The verification pass charged
+to refute it is described in the standing addendum below; it
+left only its reviewer harness (under evidence/verify/), not a
+report or grade.
 [[theory/g2_divergence/div/L338_two_sided_cylinder_calculus/_proof|_proof]]
 re-derives all three
 parts self-contained -- Theorem F by induction on the even-step
@@ -200,8 +202,8 @@ L338 as the critical-scale calculus of its floor lane: the return-gap
 pin that kills same-word repetition a linear gap early, and the
 realization lemma proving dwell cannot be capped below ~0.63 j]].
 
-**Standing addendum (verification pass).** The claim holds at tier 1: an
-independent fresh-context refutation review -- the statement matched to the
+**Standing addendum (verification pass).** Author-recorded (tier 0): this card
+describes a fresh-context refutation review -- the statement matched to the
 row of record including both named repairs (the M closed-form alignment; the
 unrecoverable "4/9" figure replaced by the exact envelope display), with the
 known-false source fence wording confirmed absent from the filed pages by sweep;
@@ -216,16 +218,25 @@ slip region including adversarial 2^a d - 1 forms and random 60-bit odds, Lemma
 R re-run at mechanism level (the proof's own arc construction at j = 10..22,
 sharper than the filed census), the Lemma T congruence on every non-trivial
 same-word group, and the j = 46 first-exceedance witness independently confirmed
--- failed to refute the claim. The review's two findings are folded as they
+-- that failed to refute the claim. The review's two findings are folded as they
 stand: the Theorem F Case-2 display chain in [_proof.md](_proof.md) now carries
 the exponent a M s throughout (the filed equality had dropped the M s factor;
 the induction closes identically), and the absorbed waypoint's origin is named
-in the Standing prose above. The review's harness is preserved verbatim as
-[[theory/g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/verify/_index|verify]]
-evidence.
+in the Standing prose above. No report of that review (subject revision, paths,
+scope, verdict, independence section) and no grade by a distinct grader is
+retained, and no record names the revision it read, so the description confers
+no tier. The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L338_two_sided_cylinder_calculus/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, not a report; the standing rests on the proof and evidence
+named here and on that leg.
 
 ## Roadmap
 
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's grade
+  retained under `evidence/verify/`; the retained reviewer harness there is a
+  leg, not a report.
 - [ ]
   [[research/g2_divergence/div/two_sided_cylinder_calculus_l338/doors/kernel_port/_index|kernel_port]]
   (open): relocate the recorded Theorem F Lean artifact into this repository's

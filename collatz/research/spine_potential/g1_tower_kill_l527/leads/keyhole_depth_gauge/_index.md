@@ -53,7 +53,7 @@ Q = 1; the keyhole congruence 2^A === 3^K (mod D).
   value taken by the small integers [0,Q] and the universal collision
   pair {0,1}: twin depth events are keyhole-indistinguishable from
   smallness. Negation swaps the two interval fibers. The event
-  coordinate x+1 (the oriented datum of L146, tier 1) selects the TOP
+  coordinate x+1 (the oriented datum of L146, tier 0) selects the TOP
   end of the fiber-run pair; one sign spend covers the depth face, the
   smallness face, and the numerator orientation.
 

@@ -36,7 +36,7 @@ statement: |
   naming C; the displayed statement is sign-free -- C(V) does not
   involve d]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L438
 created: 2026-07-23T22:55:00Z
@@ -123,26 +123,40 @@ conductor moduli per stratum, with the cross-stratum failure fenced]].
 
 **Standing.** Proved for all (A, k) by the self-contained argument in
 [_proof.md](_proof.md); machine-checked exhaustively at the stated depths.
-Holding at tier 1: an independent fresh-context refutation review -- fidelity
-to the source's anti-collision section verified including the declared F-4 scope
-repair with the A = 2 witness recomputed by hand; the proof re-derived (the
+Author-recorded (tier 0): that proof and the machine evidence under `evidence/`
+are the warrant on this page; the premise L438 reads tier 0 in the live ledger.
+This card describes a fresh-context refutation review that verified fidelity to
+the source's anti-collision section including the declared F-4 scope repair with
+the A = 2 witness recomputed by hand; re-derived the proof (the
 halo-law-at-x_d(W) evaluation trick with the sign-free cancellation, the
 weight-cap argument, the P|01 vs P|10 attainment, and the degenerate-strata
-parenthetical), with the consumed facts verified at L438's _proof.md; both
+parenthetical), with the consumed facts verified at L438's _proof.md; found both
 evidence modes green (exhaustive pairwise over all strata at the filed depth)
-with a corruption mutant dying loudly; and an original two-leg attack -- an
-independent hash-route (bucket counting, linear not quadratic) pushed to
+with a corruption mutant dying loudly; and mounted an original two-leg attack --
+an independent hash-route (bucket counting, linear not quadratic) pushed to
 A <= 18, six levels past the filed depth, confirming injectivity mod 2^(A-1) and
 collision mod 2^(A-2) in every nondegenerate stratum, plus exhaustive pairwise
 equality at A = 13 middle strata (~5.9M pairs, v2 equal to the first-differ
-index everywhere, per-stratum max exactly A - 2) -- failed to refute the claim.
-The review's band-wide finding (no on-page minting declaration) is folded
-above as the fidelity-and-provenance paragraph, and its harness is preserved
-verbatim as
-[[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/verify/_index|verify]]
-evidence.
+index everywhere, per-stratum max exactly A - 2) -- that failed to refute the
+claim. The review's band-wide finding (no on-page minting declaration) is folded
+above as the fidelity-and-provenance paragraph, so the reviewed text differs
+from the current page and no record fixes the revision it read; its harness is
+preserved verbatim under
+[[theory/g2_divergence/zeta/L439_stratum_anticollision_conductor/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so it confers
+no tier: no verification record of an independent review of this claim is
+retained in this repository. At 6c1c2eefb the card read tier 1 on that
+description alone.
 
 ## Roadmap
 
-Closed -- nothing open; exact 2-adic bookkeeping proved in full
-generality, with the cross-stratum fence stated.
+The mathematics is closed -- exact 2-adic bookkeeping proved in full
+generality, with the cross-stratum fence stated. Open on the record
+side:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader, with the premise L438 reading tier at least 1 at filing
+  (it reads tier 0 in the live ledger). The review described in
+  Standing left only its harness there.

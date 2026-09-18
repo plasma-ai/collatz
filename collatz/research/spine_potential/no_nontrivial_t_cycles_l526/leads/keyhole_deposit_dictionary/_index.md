@@ -27,7 +27,7 @@ front.** Exact laws, machine-verified (16,354 oriented-deposit
 instances over all 8,177 words of lengths 2-12 at both signs, with an
 independent realization cross-check; exhaustive integral-cycle criterion
 both directions on the same box; deterministic mutation controls fail
-closed). Held inputs at live standing: L146(P3)/L147(c) (tier 1);
+closed). Held inputs at live standing: L146(P3)/L147(c) (tier 0);
 keyhole fiber laws (tier 0, cited as leads).
 
 ## The dictionary
@@ -96,7 +96,7 @@ c-free, L146 P3), den = 2^E - 3^r, eps = sgn(den), D = |den|.
 
 ## Rendering map (navigation only)
 
-1. L147(c) (tier 1) -- the side law: the cycle conductor is a keyhole
+1. L147(c) (tier 0) -- the side law: the cycle conductor is a keyhole
    conductor, D | rho, x_0 = rho/D.
 2. The matched-conductor collapse above (tier 0) -- tower = deposit
    stream; per-height ladder = LOCK verbatim (fence above).

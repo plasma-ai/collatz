@@ -202,10 +202,13 @@ j = 2..19 with no finite dwell above 2 L*(j) - 1, and re-derived
 1385/98 and 787/98 exactly by a period-3 residue split sharing no
 code with this card's evidence.  The verdict is
 **refutation-failed**; the dependency audit passes, the consumed
-rows L325(a), L330(a) and L335(f) all standing at tier 1 with L329
-supplying definitions only; and the commissioner grades the report
-**pass**.  The whole row therefore holds at tier 1.  The adopted
-independent harness is preserved at
+rows L325(a), L330(a) and L335(f) all standing at tier 1 at that pin
+with L329 supplying definitions only; and the commissioner grades
+the report **pass**.  The whole row therefore holds at tier 1 on its
+own record.  L325, L329, L330 and L335 read tier 0 in the live
+ledger (lowered for want of a retained record of their own; at
+6c1c2eefb they read tier 1) and are consumed at the standing on
+their own cards.  The adopted independent harness is preserved at
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/evidence/verify/_index|evidence/verify]].
 Two proof-page overstatements the verifier isolated are repaired in
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_proof|_proof]] rather

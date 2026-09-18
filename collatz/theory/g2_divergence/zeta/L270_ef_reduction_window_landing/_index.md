@@ -50,7 +50,7 @@ statement: |
   relative to L): those two bounds are open. [map: shortcut T_d on
   Z_2; branch words are parity words]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L438
   - L440
@@ -178,30 +178,41 @@ window-landing content -- including its j >= A display repair and
 the corrected collapse data -- and this sentence declares that
 fold.
 
-The claim holds at tier 1: an independent fresh-context refutation review --
-part (a) matched exactly to the row of record and part (b) audited as a faithful
-fold including both declared repairs (the j >= A display repair with its (11, 7)
-refutation, and the collapse-data repair pinning the (-1, 6) straggler at
-A + L + 2 with the witness -179*46865 + 227 = -2^23 re-verified by hand); the
-proof re-derived line by line (the dictionary, the partition, the hand witness,
-the window-atom/cycle identification, the near cutoff 3|Delta|2^L, the C(V)
-geometric bound, and the far-support cell derivation, with the consumed lemmas
-P2'/Lemma I verified at their source in L438's _proof.md); both evidence modes
-green with two mutation probes convicting red and fast; both open doors matched
-to the record's two named open bounds; and an original attack the filed evidence
-never runs -- a deep-corner sweep in the A > L regime with activated
-near-critical cells (14 (d, L, A) triples with genuine far words, 13 slots with
-real far landings), on which the full statement holds non-vacuously -- failed to
+Author-recorded (tier 0): the warrant on this page is the self-contained proof
+in [_proof.md](_proof.md) and the machine evidence under `evidence/`; the
+premises L438, L440 and L268 read tier 0 in the live ledger. This card describes
+a fresh-context refutation review that matched part (a) exactly to the row of
+record and audited part (b) as a faithful fold including both declared repairs
+(the j >= A display repair with its (11, 7) refutation, and the collapse-data
+repair pinning the (-1, 6) straggler at A + L + 2 with the witness
+-179*46865 + 227 = -2^23 re-verified by hand); re-derived the proof line by line
+(the dictionary, the partition, the hand witness, the window-atom/cycle
+identification, the near cutoff 3|Delta|2^L, the C(V) geometric bound, and the
+far-support cell derivation, with the consumed lemmas P2'/Lemma I verified at
+their source in L438's _proof.md); found both evidence modes green with two
+mutation probes convicting red and fast; matched both open doors to the record's
+two named open bounds; and mounted an original attack the filed evidence never
+runs -- a deep-corner sweep in the A > L regime with activated near-critical
+cells (14 (d, L, A) triples with genuine far words, 13 slots with real far
+landings), on which the full statement holds non-vacuously -- that failed to
 refute the claim. The review's boundary finding is recorded honestly: at every
 (A, L) the filed sweeps reach, the far-classification branch is dead code (a
 near/far boundary mutant stays green), so the far branch is exercised only by
 the deep-corner regime above -- and that regime is preserved runnable: the
-review's harness is filed verbatim as
-[[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/_index|verify]]
-evidence, closing the coverage gap.
+review's harness is filed verbatim under
+[[theory/g2_divergence/zeta/L270_ef_reduction_window_landing/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, closing the coverage gap. It carries no report, grade or
+subject revision, so it confers no tier: no verification record of an
+independent review of this claim is retained in this repository. At 6c1c2eefb
+the card read tier 1 on that description alone.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader, with the premises L438, L440
+  and L268 reading tier at least 1 at filing (all three read tier 0 in the
+  live ledger). The review described in Standing left only its harness there.
 - [ ]
   [[research/g2_divergence/zeta/ef_reduction_window_landing_l270/doors/sharp_g_collapse/_index|sharp_g_collapse]]
   -- the measured collapse at j ~ A + L vs the proved cutoff j ~ L + A log2 3:

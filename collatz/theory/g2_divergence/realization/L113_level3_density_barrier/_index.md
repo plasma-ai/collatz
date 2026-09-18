@@ -66,7 +66,7 @@ statement: |
   level determines and cannot reproduce the previous winner; NO
   for-all-k claim. [map: T_eps shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16, L88, L89]
 created: 2026-07-23T22:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -183,26 +183,27 @@ strict-rise door]]. The level-2 instance of the construction is
 and floor are [[theory/g2_divergence/c2/L15_congruence_counting_class/_index|L15]]; the
 transport machinery is
 [[theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index|L16]]. The claim
-holds at tier 1: an independent fresh-context refutation review -- the
-declared statement repair scrutinized hardest -- confirmed the repair real,
-complete, and honestly declared (the draft +1 native cap's refutation re-derived
-by hand AND by independent simulation, deficits (1/3) 2^m doubling under even
-steps; the corrected constant arithmetic consistent; the repaired L16-transport
-route sound with the +1 sweep honestly downgraded to corroboration); matched
-every row clause; re-derived the proof by hand (Lemma 1, ord(2) mod 27 = 18, the
-cap ceiling arithmetic with 350477 failing, no-pure-odd-divergence, the barrier
-decimals exact, Lemma P clause by clause); confirmed the evidence green both
-modes with four mutation probes convicting red and fast; and mounted original
-attacks (a full independent 19683x2 sweep both signs, the converged cap vector
-reproduced exactly, a Lemma-P concrete instance, and the odd-edge chain-length
-pin) that failed to refute the claim. The review discovered the sweep minimum
-is an exact 9-WAY TIE per sign with the tie sets mirror-equivariant under
-sigma_+(a) = -sigma_-(-a) -- a stronger end-to-end L16 corroboration than
-optimum-to-optimum, now recorded in [_proof.md](_proof.md) and checked tie-aware
-in the evidence (the statement is unaffected: it claims existence and the
-minimum value). The review's harness is preserved verbatim as
-[[theory/g2_divergence/realization/L113_level3_density_barrier/evidence/verify/_index|verify]]
-evidence.
+is recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the declared statement repair scrutinized hardest -- that
+confirmed the repair real, complete, and honestly declared (the draft +1 native
+cap's refutation re-derived by hand AND by independent simulation, deficits
+(1/3) 2^m doubling under even steps; the corrected constant arithmetic
+consistent; the repaired L16-transport route sound with the +1 sweep honestly
+downgraded to corroboration); matched every row clause; re-derived the proof by
+hand (Lemma 1, ord(2) mod 27 = 18, the cap ceiling arithmetic with 350477
+failing, no-pure-odd-divergence, the barrier decimals exact, Lemma P clause by
+clause); confirmed the evidence green both modes with four mutation probes
+convicting red and fast; and mounted original attacks (a full independent
+19683x2 sweep both signs, the converged cap vector reproduced exactly, a Lemma-P
+concrete instance, and the odd-edge chain-length pin) that failed to refute the
+claim. The review discovered the sweep minimum is an exact 9-WAY TIE per sign
+with the tie sets mirror-equivariant under sigma_+(a) = -sigma_-(-a) -- a
+stronger end-to-end L16 corroboration than optimum-to-optimum, now recorded in
+[_proof.md](_proof.md) and checked tie-aware in the evidence (the statement is
+unaffected: it claims existence and the minimum value). The review's harness is
+retained verbatim under
+[[theory/g2_divergence/realization/L113_level3_density_barrier/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
@@ -216,6 +217,10 @@ evidence.
   transport to a second independent proof.
 - [ ] M*_3(-1) unchecked against the enrichment axiom (viii); the
   (viii)-enriched level-3 question is open, as at levels 1 and 2.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`; the reviewer
+  harness retained there is a leg, not a report.
 
 **Next:**
 

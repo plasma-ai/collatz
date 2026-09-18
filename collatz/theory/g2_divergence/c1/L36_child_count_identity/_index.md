@@ -50,7 +50,7 @@ statement: |
   identity is sign-blind. [map: C (odd predecessors); sign mirror
   to 3n-1 stated in (V)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L12, L14]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -148,25 +148,28 @@ obstruction that forces the phase to be carried as a coordinate]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), consuming
-[[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]] (parameterization,
-rotation, single cycle) and, through it,
-[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]]. The claim
-holds at tier 1: an independent
-fresh-context refutation review -- the filed clauses (I)-(V) diffed
-against the registry row of record (faithful expansion, both prior
-wording repairs retained, the (IV)(a) every-K quantifier warranted by
-the uniform size mechanism), every load-bearing step re-derived by
-hand (the exact integer equivalence, the cycle walk with order
-exactly 3^h from L14(3), the level-up division of the congruence by
-3, the uniform witness valuation exactly h - 1, all (IV)(a) partners
-and (IV)(b) parent/child and cousin scales recomputed exactly), both
-evidence modes green with all five mutation probes convicting fast,
-and an original attack from the statement alone (an independent
+[[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]]
+(parameterization, rotation, single cycle) and, through it,
+[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]].
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the filed clauses (I)-(V) diffed against the
+registry row of record (faithful expansion, both prior wording repairs
+retained, the (IV)(a) every-K quantifier warranted by the uniform size
+mechanism), every load-bearing step re-derived by hand (the exact
+integer equivalence, the cycle walk with order exactly 3^h from
+L14(3), the level-up division of the congruence by 3, the uniform
+witness valuation exactly h - 1, all (IV)(a) partners and (IV)(b)
+parent/child and cousin scales recomputed exactly), both evidence
+modes green with all five mutation probes convicting fast, and an
+original attack from the statement alone (an independent
 reimplementation with a different distance method, engineered r-edge
 cutoffs r in {0, 1, 3^h - 1} at h <= 6 for u up to 10^50 both signs,
-deterministic pseudo-random u to 10^12, degenerate probes, and
-(IV)(a) partners at K = 5..8 beyond the filed K <= 4) -- failed to
-refute the claim, with zero discrepancies and no precision findings.
+deterministic pseudo-random u to 10^12, degenerate probes, and (IV)(a)
+partners at K = 5..8 beyond the filed K <= 4) -- that failed to refute
+the claim, with zero discrepancies and no precision findings. The
+review's second-route harness is retained verbatim under
+[[theory/g2_divergence/c1/L36_child_count_identity/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
@@ -177,6 +180,11 @@ refute the claim, with zero discrepancies and no precision findings.
   [[research/g2_divergence/c1/child_count_identity_l36/doors/full_window_waypoints/_index|full_window_waypoints]]
   -- the exact-cover endgame on the r = 0 skeleton, boundary as first-class
   state.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the reviewer harness retained there is
+  a leg, not a report.
 
 **Next:**
 1. Decide the bounded_summary_obstruction kill-or-confirm: prove the

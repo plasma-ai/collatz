@@ -54,8 +54,8 @@ witnessed twice (a full verification pass and a second disjoint
 re-implementation by a separate verifier). Its hypothesis normal form
 IS this spine's dependency list: the composite stands exactly on the
 re-scoped warranted clause sets of L565/L566/L567/L568 (as repaired on
-their pages) plus the tier-1 band it cites; nothing in it leans on a
-refuted-as-stated clause.
+their pages) plus the DIV band it cites (L343 tier 1; L325 and L330
+tier 0); nothing in it leans on a refuted-as-stated clause.
 
 An end-to-end map on the G2' kill (a proof sketch in the sense of
 `wiki/anatomy.md`); the map asserts navigation, never standing, and its
@@ -87,7 +87,7 @@ entry 1.
    module, the horn partition is `Collatz.L527.h1_iff_not_h2`, and anything
    emptying the divergent set kills L528 vacuously — the license under which
    the board's overshoot still reaches this target.
-2. **HELD — L325 (tier 1), the DIV-close equivalence package.** Scope:
+2. **HELD — L325 (tier 0), the DIV-close equivalence package.** Scope:
    distinct-values positive T-orbits (every divergent orbit qualifies). The
    W-tame vocabulary on the T-clock, the five-way equivalence with exact
    constants, and the DIV-CLOSE mechanism (e): FLOOR forces, per fixed W,
@@ -123,9 +123,9 @@ entry 1.
    clock seam this entry used to name as its weakest joint is discharged
    and is in any case off this path: with L325(c)'s `y_p = x_0 P_p`,
    `R_p = x_p/(x_0 P_p)`, so FLOOR's finite `P_∞` plus `x_p → ∞` gives
-   `R_p → ∞` — never cofinally tame in L393's own definition, on tier-1
+   `R_p → ∞` — never cofinally tame in L393's own definition, on tier-0
    ground, with no second clock anywhere.
-5. **HELD — L343 (tier 1) + L330 (tier 1) + L341 (tier 0), the DIV
+5. **HELD — L343 (tier 1) + L330 (tier 0) + L341 (tier 0), the DIV
    artillery.** Dwell caps on distinct-values orbits, the run-mass identity,
    the single-residual reduction (FLOOR from Σ_j j·R_j·2^{-j} < ∞); L341's
    census core proved, analytic clauses at the earlier record's standing —
@@ -277,7 +277,7 @@ and ghost-answering:
 its mechanism consumes integer block occupancy and residue rigidity — input
 the ghost ray (L34, tier 0) lacks. The +1 enters the path exactly twice: the
 v2(x+1) toll distribution on the SAT branch (the twin runs on the v2(x−1)
-borrow ledger; L146/L147, tier 1, exhibit what consumption means), and the
+borrow ledger; L146/L147, tier 0, exhibit what consumption means), and the
 +1-carry provenance of b in the −b/D digit ledger on the DEEP branch (L568's
 zero-run dictionary), where the windowed coset-minimum bound is the one
 sign-consuming inequality on the map. The trivial cycle sits inside every

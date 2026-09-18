@@ -52,7 +52,7 @@ statement: |
   condition some H_T satisfies => rational". [map: parity-driven
   affine systems (ax+k)/2^sigma, both normalizations]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L172]
 created: 2026-07-23T22:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -156,40 +156,50 @@ reformulation frame, removable from every proof -- that is the
 package's point: the analytic route's doors are proven locked, not
 merely unopened.
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- all four row theorems verified present and
-proved, with Lemma R's k = +-1 adelic qualifier confirmed original
-to the old proof page (the registry desc was truncated; no silent
-repair), the declared W'(iii) correction verified genuinely proved
-in its generalized every-nonzero-window form (the window algebra
-re-derived), and the RULED proved-tier-0 status deviation checked
-complete on-page; every proof re-derived hostilely (Lemma R's
-halving descent with the honest p | k exclusion, Prop W's
-F_2-companion determinism including the L = 0 edge, Prop W'(ii)'s
-full chain -- the mod-p^s elimination landing on 2^g == 1 (mod p^s)
-for both normalizations, the LTE bound, and the linear gap-growth
-contradiction -- and family C's irrationality leg), with Remark I's
-Polya-Carlson application checked and its open dichotomy honestly
-routed; both evidence modes green with armed mutation controls;
-both open doors matched to the old bench records including the
-5x+1 kill-test duty; and an original two-leg attack -- a gap-law
-stress over 202,439 consecutive odd-step pairs across 60 systems at
-every odd prime p <= 97 plus the special-prime branch, zero
-violations, and a Prop-W all-windows stress (all 624 nonzero
-width-<=4 windows with entries in {-2..2} on six verified-aperiodic
-orbits of systems the filed evidence never touches, every window
-stream recurrently returning to v_2 = nu) -- failed to refute the
-claim. The review's dep-semantics flag is settled by ruling:
-depends_on keeps [L172] as shared-content attribution -- Sub-lemma
-P is L172's onset corollary restated self-contained here, so the
-edge records genuine shared content, unlike the analogy-only edges
-the L433 precedent drops. The review's harness is preserved
-verbatim as
-[[theory/g2_divergence/gf/L180_pinning_package/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0): the warrant on this page is the
+self-contained proofs above and the machine evidence under
+`evidence/`. This card describes a fresh-context refutation
+review that verified all four row theorems present and proved,
+with Lemma R's k = +-1 adelic qualifier confirmed original to the
+old proof page (the claim's earlier description was truncated; no
+silent repair), the declared W'(iii) correction verified genuinely
+proved in its generalized every-nonzero-window form (the window
+algebra re-derived), and the proved-tier-0 status deviation,
+settled by ruling, checked complete on-page; re-derived every
+proof hostilely (Lemma R's halving descent with the honest p | k
+exclusion, Prop W's F_2-companion determinism including the L = 0
+edge, Prop W'(ii)'s full chain -- the mod-p^s elimination landing
+on 2^g == 1 (mod p^s) for both normalizations, the LTE bound, and
+the linear gap-growth contradiction -- and family C's
+irrationality leg), with Remark I's Polya-Carlson application
+checked and its open dichotomy honestly routed; found both
+evidence modes green with armed mutation
+controls; matched both open doors to their earlier records
+including the 5x+1 kill-test duty; and mounted an original two-leg
+attack -- a gap-law stress over 202,439 consecutive odd-step pairs
+across 60 systems at every odd prime p <= 97 plus the
+special-prime branch, zero violations, and a Prop-W all-windows
+stress (all 624 nonzero width-<=4 windows with entries in {-2..2}
+on six verified-aperiodic orbits of systems the filed evidence
+never touches, every window stream recurrently returning to
+v_2 = nu) -- that failed to refute the claim. The review's
+dep-semantics flag is settled by ruling: depends_on keeps [L172]
+as shared-content attribution -- Sub-lemma P is L172's onset
+corollary restated self-contained here, so the edge records
+genuine shared content, unlike the analogy-only edges the L433
+precedent drops. The review's harness is preserved verbatim under
+[[theory/g2_divergence/gf/L180_pinning_package/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so
+it confers no tier: no verification record of an independent
+review of this claim is retained in this repository. At 6c1c2eefb
+the card read tier 1 on that description alone.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a record filed under `evidence/verify/` -- the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the retained reviewer harness there is a leg, not a report.
 - [ ]
   [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|mt1_below_radius_one_criterion]]
   -- the named theorem target the package fences, with its five proven

@@ -59,7 +59,7 @@ statement: |
   zero-window and demand package). [map: word-level exact integer
   combinatorics of the CF ladder of log2 3; c_w convention as stated]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L328]
 created: 2026-07-24T00:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -158,8 +158,9 @@ exact integers up to 16.4-million-bit operands at the mega rung.
 Four independent fresh-context adversarial passes re-derived every
 clause by hand and re-certified on disjoint implementations, zero
 mathematical defects; that history is recorded here as provenance
-only and warrants nothing -- the row's tier is carried by the
-independent review recorded below.
+only and warrants nothing, as does the later review described under
+Standing, of which only the harness is retained -- the row is
+author-recorded.
 
 **Fences.** Nothing here touches M1 (the general-pair zero-window and demand
 package remains a named hypothesis of the composed closure -- see the
@@ -215,51 +216,60 @@ complementary (this one carries the effective/quantitative face). The
 door records why the once-hoped effective-side overlap ("~2^295 floor below the
 computed b0 = 1000 ceiling") is arithmetic without composition.
 
-The claim holds at tier 1: an independent fresh-context refutation
-review -- the statement matched to the registry row with both
-declared repairs scrutinized hardest and found genuine (the
-canonical-core scoping restores the earlier record's own Part-III
-fencing; the equidistribution correction verified by hand and
-machine via the (7,2) counterexample, where (h-1)/q = 3 > 2); the
-full proof re-derived by hand (Lemma A telescoping, Lemma B's
-never-integer trap and residue bijection, the exponent split against
-0 < L3 - h/q < 1/(qq'), Prop P's 2^{1/q}-scaling against the
-2^{-1/q'} drift with the (1,1) edge, P1's convexity step, Prop L's
-limits); both evidence modes green with three mutation probes
-convicting red and fast; the doors matched to the earlier record in
-every particular; and original attacks the filed evidence never runs
--- the CF ladder certified from scratch on the power oracle, disjoint
-Lemma A/B and margin implementations exhaustive through (84,53) and
-sampled at (1054,665), 60 random coprime pairs at 20x the primary's
-h-cap, the sharpness census, P1 at every rotation through (1054,665)
--- failed to refute the claim; twice the verifier's own harness
-asserted a defect and the page's mathematics corrected the harness
-(a determinant parity slip; the contrary r* expectation at (84,53),
-where r* = 65 = the previous convergent numerator, exactly as
-stated). The review's harness is preserved verbatim as
+Author-recorded (tier 0): no independent verification record (subject
+revision, paths, verdict, grade) is retained under `evidence/verify/`.
+This card describes an independent fresh-context refutation review --
+the statement matched to the registry row with both declared repairs
+scrutinized hardest and found genuine (the canonical-core scoping
+restores the earlier record's own Part-III fencing; the
+equidistribution correction verified by hand and machine via the (7,2)
+counterexample, where (h-1)/q = 3 > 2); the full proof re-derived by
+hand (Lemma A telescoping, Lemma B's never-integer trap and residue
+bijection, the exponent split against 0 < L3 - h/q < 1/(qq'), Prop P's
+2^{1/q}-scaling against the 2^{-1/q'} drift with the (1,1) edge, P1's
+convexity step, Prop L's limits); both evidence modes green with three
+mutation probes convicting red and fast; the doors matched to the
+earlier record in every particular; and original attacks the filed
+evidence never runs -- the CF ladder certified from scratch on the
+power oracle, disjoint Lemma A/B and margin implementations exhaustive
+through (84,53) and sampled at (1054,665), 60 random coprime pairs at
+20x the primary's h-cap, the sharpness census, P1 at every rotation
+through (1054,665) -- as having failed to refute the claim; twice the
+verifier's own harness asserted a defect and the page's mathematics
+corrected the harness (a determinant parity slip; the contrary r*
+expectation at (84,53), where r* = 65 = the previous convergent
+numerator, exactly as stated). The review's harness is retained
+verbatim as
 [[theory/g2_divergence/z/L363_rotation_constant_budget/evidence/verify/_index|verify]]
-evidence.
+evidence, a reviewer leg without a report or grade, so it confers no
+tier.
 
 ## Roadmap
 
 - [ ]
   [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
-  -- verification debt, not open mathematics: the proofs are filed at L441;
-  verified grade there sheds the canonical core's last hypothesis.
+  -- verification debt, not open mathematics: the proofs are filed at L441
+  (author-recorded, tier 0); a verified grade there, not yet on record, sheds
+  the canonical core's last hypothesis.
 - [ ]
   [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family]]
   -- extend the per-scale kill to the full mechanical family (branches M3-a and
   M3-b; quadratic supply certified infeasible).
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict)
+  and a distinct grader's grade retained under `evidence/verify/`; the
+  retained reviewer harness there is a leg, not a report.
 
 **Next:**
 
 1. [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
-   -- the verification pass the door owes is recorded:
-   [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 stands
-   at tier 1, its refutation review re-deriving Lemma S, Lemma D, and
-   Theorem L with the exact per-scale sweep]]; the remaining cost of the
-   canonical-core composed closure is cashing that grade into a statement of
-   record.
+   -- the verification pass the door owes is not on record:
+   [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 is
+   author-recorded (tier 0); its card describes a refutation review
+   re-deriving Lemma S, Lemma D, and Theorem L with the exact per-scale
+   sweep, of which only the reviewer's harness is retained]]; the remaining
+   cost of the canonical-core composed closure is a graded verification of
+   that package and a statement of record.
 2. [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family]]
    -- start with M3-b's unmeasured longest-run probe (the cheaper branch; M3-a's
    CF-growth clause is open Diophantine terrain).

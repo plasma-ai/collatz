@@ -48,7 +48,7 @@ statement: |
   terms) are not addressed; all of this is the +1 system.
   [map: C backward tree; frac normal form]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L133, L14, L36, L55]
 created: 2026-07-23T21:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -140,33 +140,39 @@ partition expresses the inverse map's additive -1]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), machine-re-executed per depth by the evidence.
-The claim holds at tier 1: an independent fresh-context refutation
-review -- with the declared K(b) presentational repair scrutinized
-hardest and found genuine (a fixed K = 120 serves only bounded b;
-the window-width argument forces K ~ 1.585b and nothing mathematical
-changes) -- matched the filed statement to the row clause-for-clause;
-re-derived the proof by hand (the frac normal form with its
-child-scale identity and B_1 pullback, Lemma A coprimality, the 1/40
-separation with tail bands, Lemma B, the assembly, the multiset
-cancellation); confirmed all checks green both modes with a 4/4
-mutation battery convicting red in under 0.15 s; and mounted
-original attacks (the no-dedup threshold multiplicity census, deep-b
-reconstruction at b = 100/200 in the opposite realization
+Author-recorded (tier 0): no report, grade or decision record of an
+independent review names this claim as its subject. This card
+describes a fresh-context refutation review that -- with the declared
+K(b) presentational repair scrutinized hardest and found genuine (a
+fixed K = 120 serves only bounded b; the window-width argument forces
+K ~ 1.585b and nothing mathematical changes) -- matched the filed
+statement to the row clause-for-clause; re-derived the proof by hand
+(the frac normal form with its child-scale identity and B_1 pullback,
+Lemma A coprimality, the 1/40 separation with tail bands, Lemma B, the
+assembly, the multiset cancellation); confirmed all checks green both
+modes with a 4/4 mutation battery convicting red in under 0.15 s; and
+mounted original attacks (the no-dedup threshold multiplicity census,
+deep-b reconstruction at b = 100/200 in the opposite realization
 convention, and the exhaustive same-stratum completeness probe over
-5,972 nodes) that failed to refute the claim. Two review findings
-are folded in: the Selector paragraph's exclusion display in
-[_proof.md](_proof.md) is repaired (its inflated chain read 10u < 8u;
-the un-inflated route closes), and the tautological-after-dedup
-distinctness checks are closed by the review's census, preserved
-verbatim as
-[[theory/g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/_index|verify]]
-evidence.
+5,972 nodes) that failed to refute the claim. The review's harness is
+retained verbatim under
+[[theory/g2_divergence/c1/L152_straggler_nonemptiness/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
+Two review findings are folded in: the Selector paragraph's exclusion
+display in [_proof.md](_proof.md) is repaired (its inflated chain read
+10u < 8u; the un-inflated route closes), and the
+tautological-after-dedup distinctness checks are closed by the census
+that harness runs.
 
 ## Roadmap
 
 - [ ] The affine half of the coarsening question -- the
   [[research/g2_divergence/c1/straggler_nonemptiness_l152/doors/affine_refinement_case/_index|affine_refinement_case]]
   door, reduced there to a separation statement between filtration generations.
+- [ ] Tier 1 needs a retained record under `evidence/verify/` of an
+  independent fresh-context refutation review -- a report naming its subject
+  revision and paths with its verdict, and a grade by a separate grader; the
+  retained reviewer harness under `evidence/verify/` is a leg, not a report.
 
 **Next:**
 

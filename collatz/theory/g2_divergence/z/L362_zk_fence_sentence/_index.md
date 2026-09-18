@@ -43,7 +43,7 @@ statement: |
   floors are delivered. [map: shortcut Collatz map T as stated;
   lower/upper mechanical coding conventions as stated]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L320, L346]
 created: 2026-07-24T01:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -203,33 +203,37 @@ core). M3-a's growth clause is BYPASSED by this composition, not solved -- the
 [[research/g2_divergence/z/zk_fence_sentence_l362/doors/m3_bypass_receipt/_index|m3_bypass_receipt]]
 door records exactly what was bypassed and where its open legs live.
 
-The claim holds at tier 1: an independent fresh-context refutation
-review -- the statement matched clause-for-clause to the registry
-row (the filed cap z_n < 3z verified as a strict, provable sharpening
-of the row's z_n <= 3z_0), both supplier pins verified faithful
-against the rows of record (J5(c) at drift 0 IS angle beta exactly;
-BK-2's bounded clause quoted verbatim; L320(c)'s width-L3 stratum
-sign-blind), both declared repairs verified as corrected at
-source and carried faithfully; every load-bearing step re-derived
-hostilely (P0-P2, both plus-side routes, the complete minus side
-including the B(u) >= 0 induction with exact c-linearity and the
-equality-impossible prefix inequality, D1's single-integer-hit
-argument and the shift-past-discrepancy wiring); both evidence modes
-green with three mutation probes convicting red and fast (the
-tightened-cap probe proving the cap check genuinely sees the 2.96
-extremal realizer); and original attacks the filed evidence never
-runs -- a 2-adic lifting engine hunting a cap violation at seven
+Author-recorded (tier 0): no independent verification record (subject
+revision, paths, verdict, grade) is retained under `evidence/verify/`.
+This card describes an independent fresh-context refutation review --
+the statement matched clause-for-clause to the registry row (the filed
+cap z_n < 3z verified as a strict, provable sharpening of the row's
+z_n <= 3z_0), both supplier pins verified faithful against the rows of
+record (J5(c) at drift 0 IS angle beta exactly; BK-2's bounded clause
+quoted verbatim; L320(c)'s width-L3 stratum sign-blind), both declared
+repairs verified as corrected at source and carried faithfully; every
+load-bearing step re-derived hostilely (P0-P2, both plus-side routes,
+the complete minus side including the B(u) >= 0 induction with exact
+c-linearity and the equality-impossible prefix inequality, D1's
+single-integer-hit argument and the shift-past-discrepancy wiring);
+both evidence modes green with three mutation probes convicting red
+and fast (the tightened-cap probe proving the cap check genuinely sees
+the 2.96 extremal realizer); and original attacks the filed evidence
+never runs -- a 2-adic lifting engine hunting a cap violation at seven
 evidence intercepts to length 800 plus 40 fresh intercepts, the sign
 datum swept over all 2^14 length-14 words, the D1 pattern at exact
-irrational intercepts -- failed to refute the claim. The review's
-harness is preserved verbatim as
+irrational intercepts -- as having failed to refute the claim. The
+review's harness is retained verbatim as
 [[theory/g2_divergence/z/L362_zk_fence_sentence/evidence/verify/_index|verify]]
-evidence. One inheritance is on record rather than on this page's
-ledger: the plus side rests on the
+evidence, a reviewer leg without a report or grade, so it confers no
+tier. A graded report alone could not put a tier-1 acceptance in force
+while the plus side rests on the
 [[theory/g2_divergence/z/L346_balanced_word_kill/_index|L346]]
 supplier (filed in this lane at tier 0, awaiting independent
-verification), so the sentence's plus-side assurance is only as
-deep as that claim's verification tier.
+verification) -- the sentence's plus-side assurance is only as deep as
+that claim's verification tier -- and a grader would read the
+corollary's class name, pinned to L320(c) (tier 0), under the same
+dependency check.
 
 ## Roadmap
 
@@ -244,6 +248,12 @@ deep as that claim's verification tier.
 - [ ] Tier inheritance: the plus side rides supplier L346 at tier 0
   -- the sentence's plus-side assurance deepens only when that
   claim is independently verified.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths,
+  verdict) and a distinct grader's grade retained under
+  `evidence/verify/`; the retained reviewer harness there is a leg, not
+  a report, and the acceptance is in force only once the L346 premise
+  (and L320(c), if read as a citation) stands at tier 1 or above.
 
 **Next:**
 
@@ -252,11 +262,12 @@ deep as that claim's verification tier.
    tier.
 2. [[research/g2_divergence/z/zk_fence_sentence_l362/doors/effective_face/_index|effective_face]]
    -- cash M1 (the single named hypothesis for the canonical core): its lemma
-   package is verified at
-   [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441 (tier 1
-   on its page)]], so the route carried on
-   [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]] owes a
-   statement of record, not new mathematics.
+   package is proved at
+   [[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441
+   (author-recorded, tier 0)]], so the route carried on
+   [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363]] owes
+   verified grade on that package and a statement of record, not new
+   mathematics.
 3. [[research/g2_divergence/z/zk_fence_sentence_l362/doors/m3_bypass_receipt/_index|m3_bypass_receipt]]
    -- press the full-family legs on L363's M3 door if the effective face is to
    cover every intercept.

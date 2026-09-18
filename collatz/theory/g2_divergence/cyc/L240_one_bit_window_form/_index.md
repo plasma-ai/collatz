@@ -52,7 +52,7 @@ statement: |
   removed; NOT transcendence-free (C7 is Rhin-based -- the
   transcendence-free claim is L239 only). [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L239
 created: 2026-07-23T23:40:00Z
@@ -148,28 +148,30 @@ strength proved: localization quoted from the named external window
 theorem, reduction and trichotomy derived self-contained on top of
 L239, conditionality and collapse behavior stated in full.
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- fidelity verified against the row of record
-with the conditionality ledger, collapse clause, errata note,
-wsum-obligation fence, the NOT-transcendence-free distinction, and
-the twin-gate discipline all matched; the proof re-derived; both
-evidence modes green with six mutation probes convicting red and
-fast and the one stay-green (a trailing-digit X* corruption)
-verified to be exactly the DECLARED exposure -- X*'s exactness
-rests on the quoted two-codebase agreement, as _proof.md and the
-recertify door both state, with the empirical detection threshold
-matching the record-bracket width; and four self-designed attacks
--- every load-bearing constant re-certified via the classic atanh
-route the evidence deliberately avoids, the displayed 106-digit
-product and 111-digit Lambda prefixes verified digit-for-digit
-against an independent enclosure, an ORIGINAL window-framed
-trichotomy schema test at a toy cell with real +1/-1 drift
-witnesses each killed by the next letter (the middle branch proved
-non-vacuous as a quantified statement), and the twin gate re-walked
-independently -- failed to refute the claim, with zero precision
-findings. The review's harness is preserved verbatim as
-[[theory/g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0). This card describes a fresh-context refutation
+review -- fidelity verified against the row of record with the
+conditionality ledger, collapse clause, errata note, wsum-obligation
+fence, the NOT-transcendence-free distinction, and the twin-gate
+discipline all matched; the proof re-derived; both evidence modes green
+with six mutation probes convicting red and fast and the one stay-green
+(a trailing-digit X* corruption) verified to be exactly the DECLARED
+exposure -- X*'s exactness rests on the quoted two-codebase agreement,
+as _proof.md and the recertify door both state, with the empirical
+detection threshold matching the record-bracket width; and four
+self-designed attacks -- every load-bearing constant re-certified via
+the classic atanh route the evidence deliberately avoids, the displayed
+106-digit product and 111-digit Lambda prefixes verified digit-for-digit
+against an independent enclosure, an ORIGINAL window-framed trichotomy
+schema test at a toy cell with real +1/-1 drift witnesses each killed by
+the next letter (the middle branch proved non-vacuous as a quantified
+statement), and the twin gate re-walked independently -- that failed to
+refute the claim, with zero precision findings. The review's harness is
+retained verbatim under
+[[theory/g2_divergence/cyc/L240_one_bit_window_form/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade (no subject revision,
+verdict or grader is retained), so it confers no tier.
+[[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239]],
+its one dependency, reads tier 0 on the same ground.
 
 ## Roadmap
 
@@ -184,6 +186,12 @@ evidence.
   [[theory/g0_cycles/L183_hercher_thm21_repair/_index|L183]] but not yet
   wired as a dependency of this card. The conditionality stack rests
   on both.
+- [ ] Tier 1 needs a retained report under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) with a grade by a separate grader, reading L239 and the
+  conditionality stack of the item above under part (e) of the contract;
+  the retained reviewer harness under `evidence/verify/` is a leg, not a
+  report.
 
 **Next:**
 1. Feed the one-bit form into the corner's remaining open question

@@ -143,7 +143,7 @@ statement: |
   stated loud). (6) "Eventually" inherits FR2's exception
   horizon; q = 3 committed domain [map: T, q = 3]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L307
   - L298
@@ -257,12 +257,31 @@ pre-image's +7 read to be pinned at 1; the machine REFUTED that on
 first contact, and the honest form -- the full recursion identity
 with the read spectrum {2} reported as data -- is itself the
 registration's sharpest datum: the second germ surfaces exactly
-where the germ(-1) coordinates jump.
+where the germ(-1) coordinates jump. Author-recorded (tier 0): this
+card describes an independent adversarial adjudication charged to
+refute the claim that returned NOT REFUTED, with two handoff concerns
+confirmed as fidelity defects (the depends_on omission of L260/L261;
+a door desc caveat) and folded into the page afterwards; the
+reviewer's legs A/B are retained runnable under
+[[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|evidence/verify/]]
+as reviewer legs. No report of that adjudication (subject revision,
+paths, scope, verdict, independence section) and no grade by a
+separate grader is retained, and the page was repaired after the
+described pass, so the description confers no tier. The consumed
+premises L307, L298, L260 and L261 all read tier 0 in the live
+ledger (at 6c1c2eefb L261 read tier 2).
 
 ## Roadmap
 
-- [x] Proved, tier 1 -- survived independent fresh-context adversarial
-  verification.
+- [x] Proved; the adversarial adjudication described in Standing returned
+  NOT REFUTED with the reviewer's legs A/B retained under
+  `evidence/verify/`; no report or grade is retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L307, L298, L260 and L261 reading tier at least 1 at
+  filing (all four read tier 0 in the live ledger). The adjudication
+  described in Standing left only its legs there.
 - [x] Delivered: TL0's closed form c_u = 28 * 3^O - 10 * 2^N; TL1's
   periodic-schedule kill (all 48 realized-corridor cores negative and
   non-integral); TL2's consecutive re-entry toll (floor deepening by

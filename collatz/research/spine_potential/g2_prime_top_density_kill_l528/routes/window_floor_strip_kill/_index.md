@@ -177,7 +177,7 @@ Sign-site: the +1 enters through the deposit channel — MASTER's `c_j`
 (equivalently `Γ_j = c_j/3^{D_j}`, strictly increasing by the deposit
 recursion) is the accumulated +1 mass, and the composition consumes the
 genuine-T deposit law plus the realized height law, exactly what the ghost
-lacks. L146 (tier 1) is the sign-datum attribution. Twin: no twin floor is
+lacks. L146 (tier 0) is the sign-datum attribution. Twin: no twin floor is
 filed; the composition is +1-lane only and honestly un-taxed there.
 
 ## What would sharpen it

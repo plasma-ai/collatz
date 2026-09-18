@@ -36,7 +36,7 @@ statement: |
   eps = +1 searched, eps = -1 transport-witnessed). [map: T_eps
   shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -262,11 +262,11 @@ raise the falsifier barrier without escaping any level-k theorem]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 the windowed-exponent table attaches as verified data per the row's history
-ruling, with per-row caps honesty above. The claim holds at tier 1: an
-independent fresh-context refutation review -- the statement tracked
-clause-for-clause to the verbatim row of record, all nine table rows' constants,
-window tops, depth caps, completeness qualifiers and sign-provenance notes
-matched row-for-row, the statement refresh and the honest L16 dependency
+ruling, with per-row caps honesty above. The claim is recorded by its author
+(tier 0). This card describes a fresh-context refutation review -- the statement
+tracked clause-for-clause to the verbatim row of record, all nine table rows'
+constants, window tops, depth caps, completeness qualifiers and sign-provenance
+notes matched row-for-row, the statement refresh and the honest L16 dependency
 verified; every load-bearing proof step re-derived hostilely (Lemma A's two
 injections with parity disjointness and the a'(d) congruence/availability, all
 three parts of Lemma B with the eps = -1 exact equality, Lemma C's master
@@ -282,14 +282,16 @@ exact r both signs, r^2500 >= Bhi^917, truncation exactly 3668/10000, N-related
 weight vectors), finding zero Lemma C violations on the fresh bases tree_+1(7)
 and tree_+1(11) to 2e5, and extending the k = 1 emptiness frontier to an
 exhaustive D = 5 sweep (1,048,575 subsets x both signs, 64x the filed frontier,
-best ratio exactly 1) -- failed to refute the claim. The review's one
+best ratio exactly 1) -- that failed to refute the claim. The review's one
 prominent finding (the k = 5..9 table rows had no in-tree verification path --
 the old witness certificates were not carried over, so the headline 6887/10000
 rested on out-of-tree warrant) is folded in [evidence/](evidence/) as it stands:
 the full witness set is filed under `assets/` and re-verified from scratch by
-leg 9. The review's harness is preserved verbatim as
-[[theory/g2_divergence/c2/L58_window_schedule_certificates/evidence/verify/_index|verify]]
-evidence (with a documented committer quick gate).
+leg 9. The review's harness is retained under
+[[theory/g2_divergence/c2/L58_window_schedule_certificates/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg (verbatim except two declared committer edits: the path shim
+dropped and a documented quick gate); no report, grade or other record of the
+review (revision, scope, verdict) is retained there, so it confers no tier.
 
 ## Roadmap
 
@@ -301,6 +303,10 @@ evidence (with a documented committer quick gate).
   [[research/g2_divergence/c2/window_schedule_certificates_l58/doors/partial_retirement_policies/_index|partial_retirement_policies]]
   -- Definition G1's per-class rho, strictly broader than anything yet
   exercised.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing
+  left only its harness there.
 
 **Next:**
 1. Complete the sweeps where the caps bind: wider odd ranges at

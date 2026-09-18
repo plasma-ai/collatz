@@ -46,7 +46,7 @@ statement: |
   3 oddpart(n) - 1 == 2 (mod 3) (odd Cm-preimages require == 2
   (mod 6); units are Cm-closed). [map: C; 3n-1 mirror in-statement]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L12, L13]
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -132,34 +132,41 @@ of value-pinned anchor facts]].
 [_proof.md](_proof.md); machine evidence green in quick and full modes.
 The dependency edges
 [[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] and
-[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]] follow the
-proof's actual citations and deliberately diverge from the old
-registry row's dependency note, which named L14's window machinery:
-the counting identity here is elementary ray arithmetic and consumes
-no L14 content. The claim holds at tier 1: an independent
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]]
+follow the proof's actual citations and deliberately diverge from the
+old registry row's dependency note, which named L14's window machinery:
+the counting identity here is elementary ray arithmetic and consumes no
+L14 content. Recorded by its author (tier 0). This card describes a
 fresh-context refutation review -- the filed clauses (a)-(e) diffed
 against both the row of record and the author's full statement
-(faithful, the residual-rays clause carried, the mirror clause
-verbatim with the 2 (mod 6) landing), all five clauses plus the mirror
-re-derived by hand (the == 4 / == 2 (mod 6) preimage criteria with
-y-oddness forced, unit closure under both maps, the exit-step
-arithmetic, the ray-count identity's integer-floor step, the odd-m
-one-step equivalence with the m = 1 edges, and the cousin 5-cycle
-arithmetic), both evidence modes green with all five mutation probes
-convicting fast, and an original attack (an exhaustive (c)-identity
-sweep at every x in [1, 5000] on both maps where the shipped evidence
-samples five x-values, ray-boundary probes x = 2^k m -+ 1 for all odd
-3-multiple anchors m <= 99, the cousin cross-check extended to
-5 * 10^5 with 335,807 nonmembers confirming genuine mixedness, unit
-closure exhaustive to 10^6, and the (b) criterion re-derived by
-forward inversion with odd-preimage uniqueness) -- failed to refute
-the claim with zero discrepancies. The review's robustness note is
-folded in: the evidence's two remaining unbounded walk loops
-now carry the same raise-on-exhaustion step bound as the membership
-table.
+(faithful, the residual-rays clause carried, the mirror clause verbatim
+with the 2 (mod 6) landing), all five clauses plus the mirror re-derived
+by hand (the == 4 / == 2 (mod 6) preimage criteria with y-oddness
+forced, unit closure under both maps, the exit-step arithmetic, the
+ray-count identity's integer-floor step, the odd-m one-step equivalence
+with the m = 1 edges, and the cousin 5-cycle arithmetic), both evidence
+modes green with all five mutation probes convicting fast, and an
+original attack (an exhaustive (c)-identity sweep at every x in [1,
+5000] on both maps where the shipped evidence samples five x-values,
+ray-boundary probes x = 2^k m -+ 1 for all odd 3-multiple anchors m <=
+99, the cousin cross-check extended to 5 * 10^5 with 335,807 nonmembers
+confirming genuine mixedness, unit closure exhaustive to 10^6, and the
+(b) criterion re-derived by forward inversion with odd-preimage
+uniqueness) -- that failed to refute the claim with zero discrepancies.
+The review's robustness note is folded in: the evidence's two remaining
+unbounded walk loops now carry the same raise-on-exhaustion step bound
+as the membership table. The review's second-route harness is retained
+verbatim under
+[[theory/g2_divergence/c1/L55_ancestry_first_decomposition/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open; a zero-loss reduction frame of identities and
-equivalences, proved at tier 1 with the review's one robustness note
-folded in.
+Nothing mathematical is open; a zero-loss reduction frame of identities
+and equivalences, with the review's one robustness note folded in. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the reviewer harness retained there is
+  a leg, not a report.

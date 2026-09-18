@@ -57,7 +57,7 @@ statement: |
   from the LAW by (c); the sweep instrument's candidate enumeration
   still consumes L335(b) (law vs instrument).
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L335
 created: 2026-07-24T01:10:00Z
@@ -206,32 +206,41 @@ L3(j) = L**(j) checked exactly, the supersession comparison at
 grid points, and the b134 witness re-verified exactly. The Lean
 artifact is provenance, not evidence, and is not consumed here.
 
-**Standing addendum (verification pass).** The claim holds at
-tier 1: an independent fresh-context refutation review -- the
-statement verified against the row of record; every step re-derived
-(the c-1 threshold algebra with the parity exclusion, the v >= 3
-exit, the Lemma T induction, the balance pinch, the integer
+**Standing addendum (verification pass).** Author-recorded
+(tier 0): this card describes a fresh-context refutation review --
+the statement verified against the row of record; every step
+re-derived (the c-1 threshold algebra with the parity exclusion, the
+v >= 3 exit, the Lemma T induction, the balance pinch, the integer
 rounding of the count bound, the word-convexity closure making the
 threshold set the realizer set, the left-special uniqueness, the
 p_W recursion, and the L3 = L** identification), with no gaps;
 both evidence modes green (the law brute-forced on every window
 P = 4..2000 including non-dyadic) with three mutation probes
 convicting red and fast; the kernel provenance handled per the
-L338 discipline (Lean stack as provenance prose, tier earned by
-the filed _proof.md and evidence alone), the refuted cut-point
+L338 discipline (Lean stack as provenance prose, standing to rest
+on the filed _proof.md and evidence alone), the refuted cut-point
 congruence honestly recorded, and the hover fence's conditionality
 stated; and an original attack brute-forcing every clause on six
 random non-dyadic windows to P < 60000, the adversarial
 P = 3^10, degenerate windows covering all cut classes, and
 near-threshold windows bracketing the linear-cap activation --
-zero witnesses everywhere the dyadic evidence never went -- failed
-to refute the claim, with zero precision findings. The review's
-harness is preserved verbatim as
-[[theory/g2_divergence/div/L348_run_count_law_kernel/evidence/verify/_index|verify]]
-evidence.
+zero witnesses everywhere the dyadic evidence never went -- that
+failed to refute the claim, with zero precision findings. No report
+of that review (subject revision, paths, scope, verdict,
+independence section) and no grade by a distinct grader is
+retained, so the description confers no tier. The review's harness
+is retained verbatim under
+[[theory/g2_divergence/div/L348_run_count_law_kernel/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, not a report; the standing rests on the proof
+and evidence named here and on that leg.
 
 ## Roadmap
 
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's grade
+  retained under `evidence/verify/`; the retained reviewer harness there is a
+  leg, not a report.
 - [ ]
   [[research/g2_divergence/div/run_count_law_kernel_l348/doors/kernel_port/_index|kernel_port]]
   -- the recorded RunCount.lean stack is provenance prose until it lands in this

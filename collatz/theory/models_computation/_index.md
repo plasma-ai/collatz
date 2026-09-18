@@ -496,14 +496,22 @@ shows the searcher could have found something.
 
 **What stands.** Forty-two claims, every one carried by a statement of
 record with its exact class boundary, a self-contained proof page,
-and deterministic exact-arithmetic evidence that exits zero.
-Forty hold at tier 1; the other two
+and deterministic exact-arithmetic evidence that exits zero. Three
+read tier 1 in the live ledger
+([[theory/models_computation/L494_cf_spectral_family/_index|L494]],
+[[theory/models_computation/L495_truncated_spectral_ladder/_index|L495]],
+[[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]]);
+the other thirty-nine read tier 0. Forty held tier 1 until 5155ab64
+lowered the cards whose retained evidence did not warrant it; eight
+more (L20, L68, L69, L114, L129, L137, L493 and L496) read tier 1 at
+6c1c2eefb and are lowered for want of a retained record of their own.
+Two of the tier-0 rows
 ([[theory/models_computation/L50_cousin_rig_state_datum/_index|L50]],
-[[theory/models_computation/L275_per_r_decider_artifact/_index|L275]]) hold
-at tier 0 — adoptions of source-registry rows of record, their
-in-tree clauses proved or corroborated by exact arithmetic and their
-adopted clauses carried at the source row's recorded standing. Of the
-forty, thirty-seven survived an independent
+[[theory/models_computation/L275_per_r_decider_artifact/_index|L275]])
+are adoptions of source-registry rows of record, their in-tree
+clauses proved or corroborated by exact arithmetic and their adopted
+clauses carried at the source row's recorded standing. Of the forty,
+thirty-seven survived an independent
 fresh-context verification pass — coding frozen before any
 author surface was read, statement-fidelity boundary re-derivation,
 independent constructions diffed against the committed objects, and
@@ -514,10 +522,11 @@ repaired claim's Standing carries that full ledger
 ([[theory/models_computation/L68_congruence_covering_partition/_index|L68]]).
 Eleven claims additionally preserve their verifier's independent
 machinery under `evidence/verify/` — maintained, never re-derived,
-per the corpus law — frozen verification records, re-run at the
-ceremonies that touch their claim. The remaining three hold on a
-residue-verifier warrant — charged to refute, each review returned
-not refuted with zero findings:
+per the corpus law — frozen harnesses, re-run at the ceremonies that
+touch their claim; a harness alone confers no tier. The other three
+of the forty were reviewed under a residue-verifier charge to refute
+— each review returned not refuted with zero findings — and read
+tier 0 since 5155ab64:
 [[theory/models_computation/L42_cousin_kill_rig/_index|L42]],
 [[theory/models_computation/L90_polynomial_trajectory_impossibility/_index|L90]],
 and

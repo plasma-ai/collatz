@@ -59,7 +59,7 @@ any assessment of it must include the bridges).**
   Remaining work: one mintable row, one page of held-input assembly.
 - **B-b (the E-narrowing; divergence -> the class).** Every divergent
   orbit's word lies in E; every realized E-word's realizer diverges.
-  Held inputs: L683 (tier 2, read live) + L146(P3)/L147(c) (tier 1) +
+  Held inputs: L683 (tier 2, read live) + L146(P3)/L147(c) (tier 0) +
   the elementary product identity; the composition is
   [[research/spine_potential/no_divergent_orbit_l529/leads/realized_score_dichotomy/_index|realized_score_dichotomy]]
   (tier 0), whose own map names this mint as its gap. Remaining
@@ -132,7 +132,7 @@ before it is relied on.
 ## Map (the critical-stratum kill)
 
 1. HELD -- L683 + L146(P3) + L147(c) + L260(T1) (tiers read live: 2,
-   1, 1, 0; scopes as the rows state them). The entire held substrate
+   0, 0, 0; scopes as the rows state them). The entire held substrate
    of the two bridges: FLOOR forces the summable deficit on divergent
    orbits; the deposit identity makes theta/S_N exact; the side law
    forces HOME on eventually-periodic words; per-hop unique lift gives

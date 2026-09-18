@@ -81,7 +81,7 @@ statement: |
   and (c)'s side selection -- does not. [map: charter-form family
   M_{q,c}; the shared tools package fixes the definitions]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L146
 created: 2026-07-23T20:30:00Z
@@ -237,8 +237,9 @@ modes (exact arithmetic; window sweep with even roots and sigma_0 = 0
 included, family witness for all odd q <= 201, odd-root
 distinct-violation searches, cycle scans with the side law and rho
 identity on every cycle found, swap-flip certification, exact pad
-checks). Tier 1. Holding at tier 1: an independent fresh-context
-refutation review pressed two attack legs without refutation. A
+checks). Recorded by its author (tier 0); its sole dependency L146 also
+reads tier 0 in the live ledger. This card describes a fresh-context
+refutation review that pressed two attack legs without refutation. A
 menu-driven leg rebuilt the cycle inventories from orbit scans
 rather than pinned lists (M_{3,+1} minima {1}; M_{3,-1} minima
 {1, 5, 17}; M_{5,+1} minima {1, 13, 17} -- an inventory this page
@@ -266,7 +267,9 @@ coefficient arithmetic. The review's clause-by-clause fidelity audit of
 the statement: the proof delivers E >= r on every integral cycle, not merely
 E >= 1, and the statement now files it. Review legs preserved runnable as
 [evidence/verify/main.py](evidence/verify/main.py) (rotation sweep, by-tops
-window sweep, root-extraction invariance). Doors:
+window sweep, root-extraction invariance), a reviewer harness without a report
+or grade, so they confer no tier. No record of that review (revision, scope,
+verdict, grade) is retained. Doors:
 [[research/wall/sign_datum/sign_consumption_witnesses_l147/doors/odd_root_refinement/_index|odd_root_refinement]]
 and
 [[research/wall/sign_datum/sign_consumption_witnesses_l147/doors/q7_cycle_existence/_index|q7_cycle_existence]],
@@ -278,10 +281,17 @@ both open.
   the minus-side failure chain at every odd q (b), the cycle side
   law with E >= r (c), the consumption corollaries (d), and the
   padded footprint bounds (e).
-- [x] Holding at tier 1: an adversarial review rebuilt the cycle
+- [x] Described scrutiny: an adversarial review rebuilt the cycle
   inventories from orbit scans, swept the window by tops, re-derived
   the pad lemma symbolically, and rejected the mutation battery,
-  with its legs preserved runnable as a second route.
+  with its legs preserved runnable as the reviewer harness under
+  `evidence/verify/`; no record of it is retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader,
+  with the sole dependency L146 reading tier at least 1 at filing (it
+  reads tier 0 in the live ledger). The review described in Standing
+  has none; the retained harness is a leg, not a report.
 - [x] Machine evidence green in quick and full modes.
 - [ ]
   [[research/wall/sign_datum/sign_consumption_witnesses_l147/doors/odd_root_refinement/_index|odd_root_refinement]]

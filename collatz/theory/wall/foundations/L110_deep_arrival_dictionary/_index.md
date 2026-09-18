@@ -85,7 +85,7 @@ statement: |
   stated as [[theory/wall/foundations/L155_bounded_inventory_collapse/_index|L155]],
   which supersedes this clause. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L65, L94]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -187,16 +187,17 @@ budget — depleting on 3x+1, gaining on 5x+1 — that any mechanism
 pressing the lane's open gap must pay, structure and pricing rather
 than a brick]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); tier 1. Holding at tier 1: an
-independent fresh-context refutation review pressed three attack legs without
-refutation — a blind double-entry of the lock and transport datasets (all 294
-arrival events, 171 prefixes, 41 deep segments, with an all-pairs segment
-battery beyond the committed set), an original rational-germ sweep of 21020
-arrivals at denominators q > 1 (the first machine check of the ceiling (iii)(b)
-off the integer germs), and a mutation battery plus a blind recompute of the
-cousin records (record values 3, 9, 12, 16 and the richer-inventory 6-record
-sweep reproduce exactly). The review also realized the supersession family
-behind (iv): words BP^k BM^k whose germ points satisfy
+**Standing.** Proved (see [_proof.md](_proof.md)). Recorded by its author
+(tier 0); both premises, L65 and L94, read tier 0 in the live ledger. This card
+describes a fresh-context refutation review that pressed three attack legs
+without refutation — a blind double-entry of the lock and transport datasets
+(all 294 arrival events, 171 prefixes, 41 deep segments, with an all-pairs
+segment battery beyond the committed set), an original rational-germ sweep of
+21020 arrivals at denominators q > 1 (the first machine check of the ceiling
+(iii)(b) off the integer germs), and a mutation battery plus a blind recompute
+of the cousin records (record values 3, 9, 12, 16 and the richer-inventory
+6-record sweep reproduce exactly). The review also realized the supersession
+family behind (iv): words BP^k BM^k whose germ points satisfy
 v_2(x_k - 1) = 2k + 1 -> infinity, confirming that the deferral of the
 sequence-level clause to
 [[theory/wall/foundations/L155_bounded_inventory_collapse/_index|L155]] is forced, not
@@ -204,17 +205,26 @@ stylistic. Review precision notes are folded where they bite: the
 transport-bound attainment in _proof.md is scoped to formal words, and the
 evidence page states which of its checks are definitional and which constants
 the dataset does not pin. The review's germ-sweep leg is preserved runnable as
-[evidence/verify/main.py](evidence/verify/main.py). No doors are filed: the
+[evidence/verify/main.py](evidence/verify/main.py), a reviewer leg without a
+report or grade, so it confers no tier; no record of that review (subject
+revision, reviewed paths, verdict, grade) is retained. No doors are filed: the
 page's live questions are owned elsewhere — the entry-tracking gap is
 [[research/wall/foundations/shadow_episode_structure_l65/doors/entry_tracking/_index|L65's
 door]], and the sequence-level collapse is L155's terrain.
 
 ## Roadmap
 
-- [x] Proved, tier 1: an independent fresh-context refutation review
-  pressed three attack legs without refutation; the germ-sweep leg is
-  preserved runnable as
-  [evidence/verify/main.py](evidence/verify/main.py).
+- [x] Proved, recorded by its author (tier 0): the card describes a
+  fresh-context refutation review that pressed three attack legs
+  without refutation; the germ-sweep leg is preserved runnable as
+  [evidence/verify/main.py](evidence/verify/main.py), a leg without a
+  report or grade.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L65 and L94 reading tier at least 1 at filing (both read
+  tier 0 in the live ledger). The review described in Standing has none;
+  the retained harness is a leg, not a report.
 - [x] Machine evidence green: the lock at all 294 arrival events, exact
   transport on 171 prefixes and 41 deep segments, the wedge-price
   certificates, and the 5x+1 cousin contrast.
@@ -223,7 +233,8 @@ door]], and the sequence-level collapse is L155's terrain.
   the review realized the supersession family, confirming the
   deferral is forced, not stylistic.
 
-Closed -- nothing open here; no doors are filed, and the page's live questions
-are owned elsewhere (the entry-tracking gap is
+Nothing mathematical is open here; no doors are filed, and the page's live
+questions are owned elsewhere (the entry-tracking gap is
 [[research/wall/foundations/shadow_episode_structure_l65/doors/entry_tracking/_index|L65's
-door]], the sequence-level collapse is L155's terrain).
+door]], the sequence-level collapse is L155's terrain). The one open item is
+the verification record above.

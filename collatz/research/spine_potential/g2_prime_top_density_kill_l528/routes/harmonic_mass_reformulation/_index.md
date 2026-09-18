@@ -89,7 +89,7 @@ foreign counting tools fire on the shell).
 
 1. HELD —
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (proved, tier 1 read live): on every divergent orbit the selected odd
+   (proved, tier 0 read live): on every divergent orbit the selected odd
    tail points are pairwise distinct with divergent reciprocal sum. This
    is the input carrying real content in the bridge; the evidence's
    all-odd mutation control convicts any attempt to drop it (growth and
@@ -117,7 +117,7 @@ foreign counting tools fire on the shell).
    the posed sub-problem of record). Measured honestly against the
    literature:
    [[theory/g2_divergence/b2/L434_tao_consumption_map/_index|L434]] T3
-   (proved, tier 1 read live) shows Tao 2019 proves LOG-DENSITY ZERO
+   (proved, tier 0 read live) shows Tao 2019 proves LOG-DENSITY ZERO
    for the relevant exceptional sets where MASS-TaoCC needs
    octave-summability — the distance is ONE named exponent
    (exceptional densities summable over octaves rather than merely

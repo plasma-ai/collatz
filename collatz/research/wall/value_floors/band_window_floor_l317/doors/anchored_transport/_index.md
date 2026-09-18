@@ -8,7 +8,7 @@ desc: |
   depths dominate window lengths cofinally. Open -- twin pole
   consumption, anchor proxy, and zero-premium split are the live
   obligations; the orientation-surrogate leg is discharged by the
-  filed anchored depth law (L332, tier 1).
+  filed anchored depth law (L332, tier 0).
 tags: []
 sources: []
 status: open

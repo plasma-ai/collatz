@@ -201,7 +201,10 @@ reads proved, tier 0 in the live ledger (lowered at 5155ab64 for want of
 its own retained fidelity record, where the grade's recheck condition
 expected tier 2); the same gate kernel-checks that declaration, and the
 tier-2 tree rests on the kernel proof and the fidelity audit, not on L25's
-card tier. L133 and L152 read proved, tier 1, and scope the reading only.
+card tier. L133 and L152 read proved, tier 1, at filing and scope the
+reading only; both read tier 0 in the live ledger (lowered for want of a
+retained record of their own; at 6c1c2eefb they read tier 1), consumed at
+the standing on their own cards and outside the Lean statement and closure.
 The earlier fresh-context refutation review this card described -- the
 clause-for-clause match with the historical trap (the refuted naive
 "on-lattice iff closed") carried and all three counterexample tails

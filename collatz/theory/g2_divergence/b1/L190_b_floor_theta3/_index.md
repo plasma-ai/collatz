@@ -34,7 +34,7 @@ statement: |
   absolute; no averaging, no density input, no exceptional set.
   [map: C; sigma_T enters only through the definition of S_V]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L9
   - L81
@@ -150,31 +150,41 @@ theta_3 bad-set floor]].
 **Standing.** Proved by the composition in [_proof.md](_proof.md): the
 bridge is consumed verbatim from L81, the counting rung from L148 at
 its stated interface, and the join is the same two-line Step 4' that
-L104's Remark 1 pre-authorizes for every new rung. The claim holds
-at tier 1: an independent fresh-context refutation review matched
-the filed statement to the registry row clause-for-clause (c_3
-digit-exact, the L102 Corollary-2 wall rider verified VERBATIM
-against the filed L102 text with the exponent-complete-calibration
-conclusion carried); hostile-read both interfaces (L81's bridge
-re-derived, L148's quantifiers covering the even bridge root
-explicitly); confirmed both evidence modes green with the provenance
-identity re-derived from L148's Step F and mutation probes
-convicting boundary-exact (a 1-ulp c_3 bump goes red); and mounted
-original attacks (an independent c_3 tightness enclosure with
-relative gap 1.94e-17, exact crossover points inside the claimed
-brackets, the vacuity boundary, and a 50-root sparse battery) that
-failed to refute the claim. The floor battery's never-binds note:
-the primary battery verifies arrival mechanics and even-root
-coverage below the floor's bite threshold (demand < 1 until
-x/m' ~ 5.6e7 -- the bite lives with L148); the review's harness,
-preserved verbatim as
-[[theory/g2_divergence/b1/L190_b_floor_theta3/evidence/verify/_index|verify]]
-evidence, certifies that threshold two-sided. The L105 Cap-2
-non-impact of record is carried in [_proof.md](_proof.md) Remark 3.
+L104's Remark 1 pre-authorizes for every new rung. The claim is
+recorded by its author (tier 0). This card describes a fresh-context
+refutation review that matched the filed statement to the registry
+row clause-for-clause (c_3 digit-exact, the L102 Corollary-2 wall
+rider verified VERBATIM against the filed L102 text with the
+exponent-complete-calibration conclusion carried); hostile-read both
+interfaces (L81's bridge re-derived, L148's quantifiers covering the
+even bridge root explicitly); confirmed both evidence modes green
+with the provenance identity re-derived from L148's Step F and
+mutation probes convicting boundary-exact (a 1-ulp c_3 bump goes
+red); and mounted original attacks (an independent c_3 tightness
+enclosure with relative gap 1.94e-17, exact crossover points inside
+the claimed brackets, the vacuity boundary, and a 50-root sparse
+battery) that failed to refute the claim. The floor battery's
+never-binds note: the primary battery verifies arrival mechanics and
+even-root coverage below the floor's bite threshold (demand < 1
+until x/m' ~ 5.6e7 -- the bite lives with L148); the review's
+harness, retained (verbatim except for one declared `--quick` gate)
+under
+[[theory/g2_divergence/b1/L190_b_floor_theta3/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, certifies that threshold two-sided. That harness
+carries no report or grade; no record of the review (subject
+revision, paths read, verdict, grade) is retained, so it confers no
+tier. The L105 Cap-2 non-impact of record is carried in
+[_proof.md](_proof.md) Remark 3.
 
 ## Roadmap
 
-Closed -- nothing open: the two-line Step 4' composition is complete
-at its rung with its tier-1 scrutiny and the L102 wall rider folded
-into the standing prose, and L104's Remark 1 pre-authorizes the same
-move for any future rung.
+Nothing mathematical is open: the two-line Step 4' composition is
+complete at its rung with the described scrutiny and the L102 wall
+rider folded into the standing prose, and L104's Remark 1
+pre-authorizes the same move for any future rung. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader.
+  The review described in Standing has none; its retained harness is
+  a leg, not a report.

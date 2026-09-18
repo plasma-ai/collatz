@@ -98,7 +98,7 @@ profile's periodic extension at a phase, cell fire test
    CF agreement length. The recorded O(L²/(p_k p_{k+1})) supply bound is
    loose on the plateau by an unbounded factor.
 3. **The shifted-window certificate** — *proved statement* resting on
-   L261 THEOREM A (tier 2, cited) + exact arithmetic: W[1:1+L] is
+   L261 THEOREM A (tier 0, cited) + exact arithmetic: W[1:1+L] is
    defect-free at phase 570 for every L <= 25779; Theorem A's run lemma
    (valid for boundary-truncated runs, any window of any integral
    orbit) gives at d = 0 the certificate
@@ -161,7 +161,7 @@ by exactly one at the two D = 1 rungs — the exact side condition is
 item 4's (L583's corrected form); the ceilings asserted here are the
 exact integer comparisons, which are unaffected. The conditional
 frontier sentence carries its rider verbatim: the exclusion rides L261
-Theorem A (tier 2, cited) and this lead's stage-2 pad conversion,
+Theorem A (tier 0, cited) and this lead's stage-2 pad conversion,
 which is author-recorded prose not audited by the cell's chain.
 
 **Consequence for the route map** (prose judgment): the F3 all-scale
@@ -186,7 +186,8 @@ refinement closes the face — are recorded on
 [[research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_div/_index|h2_cap_div]].
 
 **Honest limits.** Per-rung, per-window-family computation plus cited
-tier-2 rows; none of it touches (R-a) itself. The exclusion binds the
+rows read at their live ledger tiers (L261 tier 0; at 6c1c2eefb it read
+tier 2); none of it touches (R-a) itself. The exclusion binds the
 slow witness family (pads = prefixes/shifts of the canonical word at
 intercept 0). Nothing here advances SC_HIRC itself; it maps the
 countermodel space.

@@ -617,7 +617,7 @@ window reaches t = 199999.
 **Fences.** Offset-windowed, per-prime, index-carrying,
 chain-compatible by construction; no Fourier object, no
 ride-termination Baker, no fixed-profile re-walk;
-[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2) consumed only
+[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 0) consumed only
 for the certified convergents.
 
 **What would kill or cap it.** The window cap is real (the inequality

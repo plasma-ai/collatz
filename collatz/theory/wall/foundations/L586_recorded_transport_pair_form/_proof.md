@@ -425,8 +425,8 @@ license any walling sentence.
   \(\mathbb Z_2\); restricted set-theoretically in Lemma 3.  The
   self-contained \(\nu_2\) route makes the claim independent of L30, but the
   citation is cheaper and honest.
-- L146 and L147 (tier 1): orbit-affine sign datum and cycle-side law; used
-  in the cyclic engine.
+- L146 and L147 (tier 0, author-recorded): orbit-affine sign datum and
+  cycle-side law; used in the cyclic engine.
 - L11(1) (tier 0, author-recorded): the eventual-periodicity dictionary for
   the charter map on \(\mathbb Z_{\ge1}\); kinship recorded at Lemma 4, not
   consumed.

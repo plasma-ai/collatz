@@ -54,7 +54,7 @@ statement: |
   the C-specific content is alpha's value and the correction sign.
   [map: C; cousins named in (iv)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L10]
 created: 2026-07-23T21:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -164,34 +164,41 @@ a +1-specific invariant candidate]].
 [_proof.md](_proof.md), with the Cap-2 face in repaired integer-W form
 (the refuted real-W frozen form is recorded above and never citable);
 machine evidence green in quick and full modes. One editorial
-narrowing, declared: the SL(eps) packaging pins eps to rationals
-where the row leaves it unrestricted -- the mechanism
-(r/(3W) <= eps/3) is rationality-free, so the restriction is
-checkability-only. The claim holds at tier 1: an independent
-fresh-context refutation review -- with the declared Cap-2 repair
-given the hardest scrutiny -- matched the filed statement to the row
-across all four parts with the repair declared in-statement exactly
-as required and the standing honesty complete against the old
-record; re-derived every face by hand (the chain identity, the upper
-face, Cap-1 via Bernoulli, the window, the cousin sign flips, and
-the repaired Cap-2's occupancy argument where integer W is exactly
-load-bearing); confirmed the evidence green both modes with three
-mutation probes convicting red and fast; and mounted original
-attacks -- a kill-shot integer-W hunt in a 9x extended box (22,766
-chains, zero integer-W violations, 285 real-W control violations
-persisting), the record reproduced by an independent enumerator, the
-boundary W* derived from the equality case, and all 85 violating
-chains individually verified to have integer-free failure windows --
-that failed to refute the claim. The review's harness is preserved
-verbatim as
-[[theory/g2_divergence/b1/L105_odd_step_size_law/evidence/verify/_index|verify]]
-evidence.
+narrowing, declared: the SL(eps) packaging pins eps to rationals where
+the row leaves it unrestricted -- the mechanism (r/(3W) <= eps/3) is
+rationality-free, so the restriction is checkability-only. Recorded by
+its author (tier 0). This card describes a fresh-context refutation
+review -- with the declared Cap-2 repair given the hardest scrutiny --
+which matched the filed statement to the row across all four parts with
+the repair declared in-statement exactly as required and the standing
+honesty complete against the old record; re-derived every face by hand
+(the chain identity, the upper face, Cap-1 via Bernoulli, the window,
+the cousin sign flips, and the repaired Cap-2's occupancy argument
+where integer W is exactly load-bearing); confirmed the evidence green
+both modes with three mutation probes convicting red and fast; and
+mounted original attacks -- a kill-shot integer-W hunt in a 9x extended
+box (22,766 chains, zero integer-W violations, 285 real-W control
+violations persisting), the record reproduced by an independent
+enumerator, the boundary W* derived from the equality case, and all 85
+violating chains individually verified to have integer-free failure
+windows -- that failed to refute the claim. The review's harness is
+retained verbatim under
+[[theory/g2_divergence/b1/L105_odd_step_size_law/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. No
+record of that review (revision, scope, verdict, grade) is retained.
 
 ## Roadmap
 
-The four delivered parts, the Cap-2 repair record, and the tier-1
-scrutiny are folded into the standing prose. One editorial item
-stands:
+The four delivered parts, the Cap-2 repair record, and the described
+scrutiny are folded into the standing prose. The verification record
+and one editorial item stand:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  sole dependency L10 reading tier at least 1 at filing (it reads
+  tier 0 in the live ledger). The review described in Standing has
+  none; the retained harness is a leg, not a report.
 
 - [ ] Declared editorial narrowing stands: the SL(eps) packaging pins
   eps to rationals where the row leaves it unrestricted

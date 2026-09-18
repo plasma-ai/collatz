@@ -90,7 +90,7 @@ statement: |
   divergence is claimed. [map: T, q = 3 committed domain, both signs
   as stated]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L265
 created: 2026-07-23T22:25:58Z
@@ -189,10 +189,20 @@ is forced onto exactly two horns — the deep ladder with its 2/3
 escalation law, or the shallow premium horn whose rate is the
 dichotomy's one honestly unpriced half]].
 
-**Standing.** Proved, tier 1: survived the independent verification pass
-charged to refute it, its promotion recorded with the verdicts and folds
-executed; the argument is rewritten in full on
+**Standing.** Proved; the argument is rewritten in full on
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_proof|_proof]].
+Author-recorded (tier 0): this card describes an independent adversarial
+adjudication charged to refute the claim that returned NOT REFUTED with three
+concerns confirmed and dispositioned (cofinality sourcing, met by adding L265 to
+`depends_on`; two lane terms defined; the clause (iv) sharpening filed), the
+fixes folded into the page afterwards; the reviewer's legs A/B are retained
+runnable under
+[[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/evidence/verify/_index|evidence/verify/]]
+as reviewer legs. No report of that adjudication (subject revision, paths,
+scope, verdict, independence section), no grade by a separate grader and no
+promotion record is retained, and the statement was repaired after the
+described pass, so the description confers no tier. The one consumed premise,
+L265, reads tier 0 in the live ledger.
 Machine evidence re-derives the climb mechanics exhaustively below 2^16 on both
 signs and on grid members to ~2^180, certifies the descent certificates and the
 exact plus-side exception list {3, 7, 11}, checks the AW-3 criterion as a
@@ -216,7 +226,13 @@ door.
   [[theory/wall/wallb/d1/L265_run_ledger/_index|L265]], the consumed
   dependency row; the two lane terms defined; the clause (iv)
   sharpening filed); the reviewer's legs are preserved runnable under
-  evidence/verify/.
+  evidence/verify/; no report or grade is retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependency L265 reading tier at least 1 at filing (it reads tier 0 in
+  the live ledger). The adjudication described in Standing left only its
+  legs there.
 - [x] Machine evidence green (exhaustive AW-1/AW-2 sweeps on both
   signs with the exact exception census {3, 7, 11}, the four
   clauses at realized K-local anchors).

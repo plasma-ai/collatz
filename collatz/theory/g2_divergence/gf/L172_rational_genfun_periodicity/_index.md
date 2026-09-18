@@ -42,7 +42,7 @@ statement: |
   Arith. 170 (2015), no. 2, sec. 7. [map: parity-driven affine
   systems (ax+k)/2^sigma, both normalizations]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L172.claim
 depends_on: []
 created: 2026-07-23T22:30:00Z
@@ -154,29 +154,37 @@ The sign-detection probe-design space is closed and recorded on the walled
 [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/sign_detection_channels/_index|sign_detection_channels]]
 door.
 
-The claim holds at tier 1: an independent fresh-context refutation review --
-fidelity to the frozen row confirmed ("no repairs needed" verified; the
-sign-transport amendment correctly subsumed by the uniform 2-adic escape; no
-prior tier-2 standing inherited — no frozen artifact in this tree carries an
-L172 declaration, and the kernel surface below warrants no tier by itself);
-every proof step re-derived hostilely (the Fatou normalization, the companion
-mod-2 pigeonhole with its eventual-only caveat, the composite-affine integrality
-induction, the e >= 1 trichotomy including the airtight sigma = 0 all-odd case,
-the valuation-escape contradiction correct in Q with no completion needed, the
-determinism assembly, C1 pole simplicity, and the divergence dichotomy), with
-the realization table and the SML second spine recomputed by hand; both evidence
-modes green with mutation probes convicting loudly; both doors verified faithful
-to the old Rubel/MT2 pinning and the un-re-verified Lagarias-1990 citation's
-honest tracking; and an original exotic-system sweep -- the claim is uniform in
-(a, k, sigma) but all filed evidence lives on 6 systems, so the review swept
-100 systems (a in {3,5,7,9,11}, odd k in [-9, 9], both norms, seeds |n| <= 200;
-14,708 closed orbits), verifying on each the Step-5 by-products a false proof
-would break, with zero failures -- failed to refute the claim. The review's
-one low finding (C3's display names k = +-1 where the resolved Bell-Lagarias
-family is odd k == +-1 (mod 6)) is folded above as the display-scope note. The
-review's harness is preserved verbatim as
-[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0): the warrant on this page is the self-contained proof
+above, the machine evidence under `evidence/`, and the kernel proof
+`Collatz.L172.claim` described in the Kernel surface paragraph below, which
+passes the axiom audit but has had no independent whole-statement fidelity
+audit and so lifts no tier by itself. This card describes a fresh-context
+refutation review that confirmed fidelity to the frozen row ("no repairs
+needed" verified; the sign-transport amendment correctly subsumed by the
+uniform 2-adic escape; no prior tier-2 standing inherited -- no frozen artifact
+in this tree carried an L172 declaration, and the kernel surface below warrants
+no tier by itself); re-derived every proof step hostilely (the Fatou
+normalization, the companion mod-2 pigeonhole with its eventual-only caveat,
+the composite-affine integrality induction, the e >= 1 trichotomy including the
+airtight sigma = 0 all-odd case, the valuation-escape contradiction correct in Q
+with no completion needed, the determinism assembly, C1 pole simplicity, and
+the divergence dichotomy), with the realization table and the SML second spine
+recomputed by hand; found both evidence modes green with mutation probes
+convicting loudly; verified both doors faithful to the old Rubel/MT2 pinning
+and the un-re-verified Lagarias-1990 citation's honest tracking; and mounted an
+original exotic-system sweep -- the claim is uniform in (a, k, sigma) but all
+filed evidence lives on 6 systems, so the review swept 100 systems (a in
+{3,5,7,9,11}, odd k in [-9, 9], both norms, seeds |n| <= 200; 14,708 closed
+orbits), verifying on each the Step-5 by-products a false proof would break,
+with zero failures -- that failed to refute the claim. The review's one low
+finding (C3's display names k = +-1 where the resolved Bell-Lagarias family is
+odd k == +-1 (mod 6)) is folded above as the display-scope note. The review's
+harness is preserved verbatim under
+[[theory/g2_divergence/gf/L172_rational_genfun_periodicity/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so it confers
+no tier: no verification record of an independent review of this claim is
+retained in this repository. At 6c1c2eefb the card read tier 1 on that
+description alone.
 
 **Kernel surface.** The Lean triple `Collatz.L172.statement` /
 `Collatz.L172.claim` (module
@@ -201,11 +209,18 @@ mod 2 first, yielding directly the monic-head parity-word recurrence
 Step 3 consumes — and Steps 4-6 run in cleared integer form, the
 Step-5 valuation escape transcribed to plain-Z divisibility. The
 non-author whole-statement fidelity audit that a tier-2 assertion
-requires has not run; the tier above is the verification
-pass's.
+requires has not run; the kernel proof is retained as author
+evidence and lifts no tier, so the row stays author-recorded.
 
 ## Roadmap
 
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L172.claim`, a retained
+  record under `evidence/verify/` of an independent whole-statement fidelity
+  audit (subject revision, paths, verdict) graded by a separate grader, with
+  the clean-checkout Lean gate run by a non-author at promotion. Tier 1 needs
+  a report of an independent fresh-context refutation review with the same
+  identity and a grade by a grader distinct from author and reviewer; the
+  retained reviewer harness under `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/gf/rational_genfun_periodicity_l172/doors/prior_art_positioning/_index|prior_art_positioning]]
   -- verify the reported Lagarias 1990 Cor. 2.1b citation for the proof's back

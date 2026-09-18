@@ -73,7 +73,7 @@ structures, `w^*` first, never the G0 fence's cells.
 
 And one clause invisible over the integers must become explicit: over
 `Z`, `sum_i u_(t,i) != 0` is free — the uncompressed carry is
-all-positive by L146(P3), tier 1 read live, and the fixed positive
+all-positive by L146(P3), tier 0 read live, and the fixed positive
 coefficient with the `+2^t` monomial keeps the form positive — but over
 `F_2[T]` the transcribed form can vanish identically, making
 `ord_T = infinity` and meeting any valuation demand trivially. Faithful
@@ -125,9 +125,9 @@ settled on this page.
 **Honest rung.** The fence is tier 0, route-local, with machine-verified
 exact GF(2)[T] evidence that re-runs; the bridge is tier 0,
 author-recorded throughout — THEOREM ND discharged route-locally, the
-route viable as posed — consuming L146(P3) and L611 at tier 1 read
-live. The transport is a proposed filter run with no claim which way it
-lands: it composes tier-0 objects and says so.
+route viable as posed — consuming L146(P3) (tier 0) and L611 (tier 1),
+read live. The transport is a proposed filter run with no claim which
+way it lands: it composes tier-0 objects and says so.
 
 **Lens.** A negative-space instrument — no measure currency, no
 exclusion claimed. The sign-site is the explicit nonvanishing clause:

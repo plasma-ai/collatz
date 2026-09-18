@@ -25,7 +25,7 @@ statement: |
   quantifiers as L40: cycle members and even roots included, no
   exceptional roots, no averaging, no convergence input. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L40]
 created: 2026-07-23T20:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -142,17 +142,17 @@ that L104 transports to bad-set size and whose template L148/L149
 instantiate deeper]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
-machine evidence green in quick and full modes. Holding at tier 1: an
-independent fresh-context refutation review -- the filed statement matched
-digit-for-digit to the registry row (the exact rational c_*, theta = 27/64,
-K = 1, quantifiers unweakened), the depends_on [L40] edge confirmed non-circular
-(proof-level consumption of L40's lemmas, never its theorem), every lemma
-re-derived hostilely (Lemma F's injection/disjointness via the forced even
-descent, Lemma G's term tables by hand for two classes with the truncation
-direction checked, Lemma H's real-y induction with the DECLARED base repair
-scrutinized hardest and found genuinely proved and structurally necessary, step
-A's at-most-one-cycle-child argument including the m = 1 corner, and the full
-exponent arithmetic of steps B-F), both evidence modes green with
+machine evidence green in quick and full modes. Recorded by its author (tier 0).
+This card describes a fresh-context refutation review -- the filed statement
+matched digit-for-digit to the registry row (the exact rational c_*,
+theta = 27/64, K = 1, quantifiers unweakened), the depends_on [L40] edge
+confirmed non-circular (proof-level consumption of L40's lemmas, never its
+theorem), every lemma re-derived hostilely (Lemma F's injection/disjointness via
+the forced even descent, Lemma G's term tables by hand for two classes with the
+truncation direction checked, Lemma H's real-y induction with the DECLARED base
+repair scrutinized hardest and found genuinely proved and structurally
+necessary, step A's at-most-one-cycle-child argument including the m = 1 corner,
+and the full exponent arithmetic of steps B-F), both evidence modes green with
 mutation-confirmed teeth (corrupted gamma and corrupted class vector both
 convict; the c_* certification is tight to about a part per billion), and four
 original attacks (two-sided TRUE-SUP margin enclosures at precision 2^-192
@@ -160,18 +160,26 @@ showing 27/64 feasibility is genuine and BOTH frontier failures -- 273/640 and
 28/64 -- are genuine at sup weights rather than weight-slack artifacts; a
 ground-truth lift-structure check on 7,167 fresh roots; the Lemma F recursion on
 747 fresh pairs to depth 13; end-to-end real-x floors at six fresh roots to
-2^20) -- failed to refute the claim. The review's one precision finding is
+2^20) -- that failed to refute the claim. The review's one precision finding is
 recorded honestly: the main harness certifies the frontier infeasibilities with
 lower-bound weights (one-sided for that purpose); the review's sup-weight
 enclosures confirm both failures are genuine regardless, and that enclosure
-harness is preserved verbatim as
-[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/verify/_index|verify]]
-evidence.
+harness is retained verbatim under
+[[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. No record
+of that review (revision, scope, verdict, grade) is retained.
 
 ## Roadmap
 
-The delivered floor, its disclosed base repair, and the tier-1
-scrutiny are folded into the standing prose. The doors:
+The delivered floor, its disclosed base repair, and the described scrutiny are
+folded into the standing prose. The verification record and the doors:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader, with the dependency L40 reading tier
+  at least 1 at filing (it reads tier 0 in the live ledger). The review
+  described in Standing has none; the retained enclosure harness is a leg, not a
+  report.
 
 - [ ]
   [[research/g2_divergence/b1/predecessor_floor_sharpened_l52/doors/finer_class_systems/_index|finer_class_systems]]

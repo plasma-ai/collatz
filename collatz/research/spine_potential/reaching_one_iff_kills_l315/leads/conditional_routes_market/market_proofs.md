@@ -41,7 +41,7 @@ product identity.  Those same integer pairs obey every true lower bound on
 constraint system plus any such true bound remains consistent infinitely
 often.  A contradiction must additionally consume integrality/divisibility,
 orbit realizability, or the positions in \(\rho\), exactly the alternatives
-in L5.  The \(+1\) lives in the additive \(\rho\)-channel (L146 P3, tier 1);
+in L5.  The \(+1\) lives in the additive \(\rho\)-channel (L146 P3, tier 0);
 the delivered Archimedean inequality never sees it. ∎
 
 This verdict is scoped.  Simons--de Weger's published argument combines

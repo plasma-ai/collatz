@@ -1,14 +1,12 @@
 ---
 name: theory/wall/wallb/d2_d3/L201_threshold_table
 desc: |
-  TIER 1 — independent fresh-context verification; refutation
-  failed and the whole-statement contract was met. L201 (door-3
-  anchor-family threshold table): every polynomial-in-log rate
-  delta(x) = c/t(x)^p still contradicts MARF schedule-validity on
-  the anchor (CLIMB) family alone; the exact survival boundary of
-  the anchor face is the correction scale Theta(1/x) — a necessary
-  ceiling with an achievable witness, not a sufficient class.
-  Map: T, q = 3.
+  L201 (door-3 anchor-family threshold table): every
+  polynomial-in-log rate delta(x) = c/t(x)^p still contradicts MARF
+  schedule-validity on the anchor (CLIMB) family alone; the exact
+  survival boundary of the anchor face is the correction scale
+  Theta(1/x) — a necessary ceiling with an achievable witness, not a
+  sufficient class. Map: T, q = 3.
 tags: []
 sources: []
 id: L201
@@ -85,7 +83,7 @@ statement: |
   The full-system kill at every remaining rate, including the
   anchor-surviving ones, is L202.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-24T03:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -230,32 +228,51 @@ boundary — every polynomial-in-log rate dies on the anchor family alone
 while the surviving Theta(1/x) scale forces nothing — so the scissors
 close with no gap and the sliver is walled where it stands]].
 
-**Holding at tier 1:** the commissioning grader graded the contract-complete
-report of the isolated second verifier against the frozen statement at
-pin `c4f63274ec2969223b6bda01b5f6321a74d6e370`.
-The verifier was charged to refute the row, mapped every statement clause,
-re-ran the frozen author evidence, and preserved structurally disjoint exact
-arithmetic attacks at the mathematical sign-site: the `x+1` anchor read and
-the endpoint correction `c_K = 3^K - 2^K`.  The attacks found no substantive
-failure.  The only load-bearing external premise, L167's MARF template and
-block genericity proviso, stood at tier 1 at verdict filing.  The
-commissioner's verdict is `refutation-failed / contract met`.
+**Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
+quick and full modes. Author-recorded (tier 0): this card describes a second
+independent verification pass whose contract-complete report the
+commissioning grader graded against the frozen statement at pin
+`c4f63274ec2969223b6bda01b5f6321a74d6e370`, with the verdict
+`refutation-failed / contract met`. The verifier was charged to refute the
+row, mapped every statement clause, re-ran the frozen author evidence, and
+preserved structurally disjoint exact arithmetic attacks at the mathematical
+sign-site: the `x+1` anchor read and the endpoint correction
+`c_K = 3^K - 2^K`. The attacks found no substantive failure. The only
+load-bearing external premise, L167's MARF template and block genericity
+proviso, stood at tier 1 at verdict filing (L167 reads tier 0 in the live
+ledger since 5155ab64 lowered it). Neither that report nor its grade is
+retained: the report commit and the claim pin are not in this repository's
+history, and the verification home says so, so the verdict and grade exist
+only in this paragraph, which is not a record. What is retained under
+[[theory/wall/wallb/d2_d3/L201_threshold_table/evidence/verify/_index|evidence/verify/]]
+is custody only and asserts no tier and no refutation: the second pass's
+keeper legs `l201_anchor_leg.py` and `exactlog2.py`, the first pass's
+`leg_a_disjoint.py` (its report was graded void on a reporting-ceremony
+omission), and the plain-file snapshot of the reviewed pages at the pin
+under `evidence/assets/frozen_subject_c4f63274/`.
 
 **Later-refutation trigger.** If L201 is later refuted, re-audit every other
 pass by the same second verifier.  That batch verification supplied no
-other promoted pass: L301, L246, and L249 were refuted as stated during the
+other surviving pass: L301, L246, and L249 were refuted as stated during the
 same grade.
 
 ## Roadmap
 
 - [x] The polynomial-in-log contradiction and the two-sided
   `Theta(1/x)` anchor-face boundary remain the proved content.
-- [x] Independent fresh-context re-grade complete: holding at tier 1 by the
-  grade of the second independent verifier's report at the frozen
-  pin.
+- [x] Second independent verification pass described in Standing: verdict
+  `refutation-failed / contract met` at the frozen pin, graded by the
+  commissioning grader; neither the report nor the grade is retained.
 - [x] Verifier-owned keeper legs adopted under `evidence/verify/`; adoption
-  is custody only, while the tier assertion rests on the graded report.
-- [x] Later-refutation re-audit trigger booked beside the promotion.
+  is custody only and asserts no tier, and the graded report they came
+  from is not retained.
+- [x] Later-refutation re-audit trigger booked beside the described pass.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: the second
+  verifier's report (subject pin, paths, verdict) with its grade by a
+  separate grader, or a disposition record in the verification home
+  carrying that verdict and grade, with L167 reading tier at least 1 at
+  filing (it reads tier 0 in the live ledger). Until then the grade
+  described in Standing is a card sentence, not a record.
 - [ ] The corrected G2 endpoint note (largest grid member
   2^247 + 2^186 - 1) is stated in prose but ungated; a one-line max
   assertion in the G2 leg is a separately scoped decision:

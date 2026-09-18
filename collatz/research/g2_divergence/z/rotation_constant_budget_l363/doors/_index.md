@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:38:53Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T00:16:18Z
 ---
 
 # research/g2_divergence/z/rotation_constant_budget_l363/doors
@@ -28,10 +28,10 @@ a genuinely new bridging lemma.
 zero-window, demand, and membership lemmas the canonical-core
 closure still assumes. Verification debt, not open mathematics --
 the proofs are filed at sibling claim L441 (the lock's partial
-closing theorem), whose recorded tier-1 warrant meets the door's
-verified-grade condition; uncashed -- the canonical-core composed
-closure still owes its statement of record before it sheds its
-last hypothesis.
+closing theorem), author-recorded at tier 0, so the door's
+verified-grade condition is not yet met; the canonical-core
+composed closure still owes that grade and its statement of record
+before it sheds its last hypothesis.
 
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family/]]: The M3 leg: extending the per-scale kill from the canonical word
 to the full slope-1/L3 mechanical family. Two exact branches --

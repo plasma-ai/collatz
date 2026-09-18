@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T13:00:00Z
-updated: 2026-09-17T21:21:26Z
+updated: 2026-09-18T00:16:18Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes
@@ -87,7 +87,7 @@ firing-condition card.
 cofinal-tameness clock. Post-FLOOR state: three held links
 (L315 tier 2; the freeze held at tier 0 with its clearance
 contingency named; entry 3 EMPTY BY CITATION on L683 (tier 2) +
-L325(e) (tier 1), its WITHOUT-FLOOR program insurance only),
+L325(e) (tier 0), its WITHOUT-FLOOR program insurance only),
 one gap: entry 4, the CARRY face, owned by this front, is the
 whole remaining obligation and equals the unsplit
 {Div and H2} = empty (the PF-H2-minus residual lead).

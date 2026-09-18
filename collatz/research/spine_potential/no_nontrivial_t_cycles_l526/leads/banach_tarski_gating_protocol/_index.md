@@ -48,7 +48,7 @@ stable, range-sensitive quantity of the truncated pair
 atom-count reference lead, which identifies the answer key both
 posers of that truncation probe were missing]]:
 [[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/_index|L269 --
-proved, held at tier 1 on its live card -- whose part (d) makes
+proved, held at tier 0 on its live card -- whose part (d) makes
 det(I - B_c) of the census automaton equal the truncated realized
 zeta^{-1} exactly, with the twin split depth-certified to r <= 26:
 three atoms on 3n - 1 against one on 3n + 1]]. L269's own
@@ -172,7 +172,7 @@ than dug at from here.
 
 **(6) Nothing earns belief before the battery.**
 [[theory/wall/wallb/excursion/L333_consumption_battery/_index|L333 -- proved,
-held at tier 1 on its live card -- makes CONSUMING-versus-BLIND
+held at tier 0 on its live card -- makes CONSUMING-versus-BLIND
 machine-decidable through a flip harness and an invariance harness
 with planted cross-fed controls, and its roadmap carries the standing
 directive that any proposed sign-read run both before it earns theory
@@ -201,11 +201,10 @@ tested against the same three cycles -- with two per-carrier controls
 already fixed beside them, the sign-blind M_5 on the Schreier side and
 the at-least-3 count on the operator side.
 
-**What it rests on.** Standing as the live cards print it: L269 proved
-at tier 1, L153 proved at tier 2, L333 proved at tier 1; L66, L211 and
-L337 proved at tier 0. Everything else composed here is ladder
-material -- leads and dormant doors, author-recorded, tier-0 by
-construction, including
+**What it rests on.** Standing as the live cards print it: L153 proved
+at tier 2; L269, L333, L66, L211 and L337 proved at tier 0.
+Everything else composed here is ladder material -- leads and dormant
+doors, author-recorded, tier-0 by construction, including
 [[research/spine_potential/no_nontrivial_t_cycles_l526/leads/ggt_symbolic_instrument_graves/_index|the
 GGT instrument graves whose leg (b) reopening condition is the
 infinite-tail fence link (3) threads]] -- and the literature named

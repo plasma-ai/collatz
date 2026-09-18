@@ -42,11 +42,12 @@ on M1 alone -- see
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt]]
 for exactly what M1 states and where its proofs already live. That package's
 carrier,
-[[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441, records a
-tier-1 warrant covering the M1 lemmas -- Lemma S and Lemma D, re-derived along
-with Theorem L by an independent fresh-context verification]], so what the
-canonical core still lacks is the composed statement of record, not
-verification of the package. The full family
+[[theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_index|L441, is
+author-recorded (tier 0): its card describes an independent fresh-context
+verification that re-derived the M1 lemmas -- Lemma S and Lemma D -- along with
+Theorem L, but retains only the reviewer's harness, no report or grade]], so
+the canonical core still lacks verified grade on the package as well as the
+composed statement of record. The full family
 additionally needs M3 (growth clause or run form) -- see
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m3_full_family/_index|m3_full_family]]
 for both branches and the certified-dead quadratic-supply sub-route.

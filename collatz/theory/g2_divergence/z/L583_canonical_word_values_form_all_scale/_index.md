@@ -237,7 +237,16 @@ premise; the published initial-powers theorem is cited as prior art
 for the word side; the all-phase endpoint exactness is scoped to the
 machine-swept rungs, and novelty is claimed ONLY for the swept-rung
 phase/defect endpoints and the +1-sensitive composition with
-L261/L363/L346's occurrence input).
+L261/L363/L346's occurrence input). The statement's glosses "L261
+THEOREM A ... (tier 2, cited)", "L363's all-rotation budget ... (tier 1,
+cited)" and "L362 (tier 1)" record the standing those rows held at
+6c1c2eefb; L261, L362 and L363 read tier 0 in the live ledger (L261
+lowered for want of a retained whole-statement fidelity audit beside its
+kernel proof, L362 and L363 for want of a retained record of their own)
+and are consumed at the standing on their own cards. The retained
+report's dependency clause (e) read L261 at tier 2 and L362, L363 and
+L441 at tier 1 in the ledger it names; the report is kept as filed, and
+all four rows read tier 0 in the live ledger.
 
 Consumers and consequences of record:
 

@@ -44,7 +44,7 @@ statement: |
   genuine T, T_minus, S_W as model members; nothing here asserts
   anything about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L96, L97, L100]
 created: 2026-07-23T21:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -140,23 +140,26 @@ the registry-pinned form, unchanged (both halves -- floor AND ceiling --
 are the claim; neither is detachable). The one recorded attack shape
 against the ceiling's sharpness -- exhibit a member saturating Lemma S's
 2-Lipschitz bound at odd steps -- is walled: the saturation is
-Ax2-infeasible (see the door). The claim holds at tier 1: an
-independent fresh-context refutation review -- the filed statement
-matched to the row of record with every constant and certificate an exact
-restatement, the mod-27 system re-derived by hand (the 18-cycle, all
-nine O-enabled classes, the live set with its children, the lift-set
-partition, the negation intertwining including child-class negation
-consistency, the c0_3 arithmetic, and the max-ratio ceiling argument
-confirmed as a sound Collatz-Wielandt bound), both evidence modes
-green with the built-in negative control and three mutation probes
-convicting fast, and an original attack (independent rho*_3
-recomputation by power iteration with Collatz-Wielandt ratio bounds
-from u = 1 and no pinned data; an adaptive-adversary count recursion
-strictly stronger than the static booking, holding to depth 48 in
-both gauges with worst margin 1.4704; an end-to-end genuine-T
-integration at level 3 to depth 34; and exact placement checks both
-sides) -- failed to refute the claim. Two findings were folded at
-source: `depends_on` declares
+Ax2-infeasible (see the door). Author-recorded (tier 0): the
+retained evidence is the proof, the primary harness, and the
+reviewer's harness under
+[[theory/g2_divergence/bx/L103_level3_phase_engine/evidence/verify/_index|evidence/verify/]]
+-- a leg, not a report. This card describes a fresh-context
+refutation review -- the filed statement matched to the row of record
+with every constant and certificate an exact restatement, the mod-27
+system re-derived by hand (the 18-cycle, all nine O-enabled classes,
+the live set with its children, the lift-set partition, the negation
+intertwining including child-class negation consistency, the c0_3
+arithmetic, and the max-ratio ceiling argument confirmed as a sound
+Collatz-Wielandt bound), both evidence modes green with the built-in
+negative control and three mutation probes convicting fast, and an
+original attack (independent rho*_3 recomputation by power iteration
+with Collatz-Wielandt ratio bounds from u = 1 and no pinned data; an
+adaptive-adversary count recursion strictly stronger than the static
+booking, holding to depth 48 in both gauges with worst margin 1.4704;
+an end-to-end genuine-T integration at level 3 to depth 34; and exact
+placement checks both sides) -- that failed to refute the claim. Two
+findings were folded at source: `depends_on` declares
 [[theory/g2_divergence/kl/L100_kl_count_interlock/_index|L100]] (the
 KL-Count corollary
 consumes its grade-transfer pipeline; the row of record lists
@@ -168,17 +171,29 @@ parenthetical in _proof.md and the evidence docstring now names the
 binding constant c0_3 < 1 (both constants are below 1; the binding
 one is c0_3). The review's harness is preserved as the second-route
 check under
-[[theory/g2_divergence/bx/L103_level3_phase_engine/evidence/_index|evidence]].
+[[theory/g2_divergence/bx/L103_level3_phase_engine/evidence/_index|evidence]];
+no record of the review itself (revision, scope, verdict, grade) is
+retained, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open on this claim itself: the matched floor/ceiling pair, its
-tier-1 scrutiny, and the walling of the one recorded sharpness attack
+Nothing mathematical is open on this claim itself: the matched floor/ceiling
+pair, the described scrutiny, and the walling of the one recorded sharpness
+attack
 ([[research/g2_divergence/bx/level3_phase_engine_l103/doors/lemma_s_saturating_witness/_index|lemma_s_saturating_witness]])
 are folded into the standing prose; the format question is answered positively
 by [[theory/g2_divergence/bx/L130_windowed_level3_engine/_index|L130]], and the
 surviving witness shape is carried at
-[[theory/g2_divergence/bx/L156_wsat_engine_witness/_index|L156]].
+[[theory/g2_divergence/bx/L156_wsat_engine_witness/_index|L156]]. The
+verification record remains:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  premises L96, L97 and L100 reading tier at least 1 at filing (all
+  three read tier 0 in the live ledger). The review described in
+  Standing has none; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 
 ## Research
 

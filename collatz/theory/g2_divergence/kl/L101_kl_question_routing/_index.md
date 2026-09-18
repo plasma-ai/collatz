@@ -65,7 +65,7 @@ statement: |
   content): R(infinity) decides exponent-1 growth for alpha-forced
   forests. [map: class-A members + S_W (shortcut-form kit)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L49, L96, L97, L99, L100]
 created: 2026-07-23T21:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -104,10 +104,9 @@ The literal existence question is answered separately by
 an author-recorded corollary consuming Mazur's L715 counting bound. The existing
 S_W witness has planted basin 5R, where R is the genuine reaching-1 set,
 and hence lower s-density at least c/5. That new consequence does not change
-this claim's precise statement, dependencies, or tier-1 warrant. Its
-structural lemmas and routing reduction remain the established results
-recorded here; the stronger all-live and quantitative exponent questions
-remain separate.
+this claim's precise statement, dependencies, or standing. Its structural
+lemmas and routing reduction remain the established results recorded here;
+the stronger all-live and quantitative exponent questions remain separate.
 
 **Statement repair carried (Lemma F hypothesis).** Lemma F as first
 recorded quantified over ALL x with an odd preimage and is FALSE at cycle
@@ -132,8 +131,8 @@ constraints at cycle steps.
 - In S_W, basin({5,10}) is 5 times the genuine reaching-1 set. The
   additional density bound is recorded in
   [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]]
-  at tier 0, using L715. The tier-1 assertion on this page covers its original statement
-  and proof, not that added consequence.
+  at tier 0, using L715. The standing recorded on this page covers its
+  original statement and proof, not that added consequence.
 - The reduction, Lemma F, the Ray-Pattern Lemma, and both corollaries are
   theorems. The hardness marker (R(infinity) decides exponent-1 for
   alpha-forced forests) is a statement-level remark with NO theorem
@@ -164,28 +163,31 @@ the KL routing equivalence and structural lemmas beside the other model
 obstructions. The literal existence consequence belongs to L716.
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
-quick and full modes. The claim holds at tier 1: an independent
-fresh-context refutation review -- with the declared Lemma-F repair
-scrutinized hardest -- confirmed the repair complete and faithful (the
-corrigendum content carried in full, the non-periodicity hypothesis
-genuinely load-bearing, the necessity counterexamples machine-checked
-including the by-conjugacy S_W cycle assertion the evidence skips);
-matched the filed statement to the row of record; re-derived the proof in
-full (reduction both directions, Lemma-F local consistency, the
-induction bookkeeping, Ray-Pattern via the mod-9 doubling cycle, the
-theta = 1 ansatz algebra, K = 1 freedom); confirmed both evidence modes
-green with three mutation probes convicting red and fast; and mounted
-original attacks (the fixed-member lift-extension probe that grounded
-the statement's scope sentence, Ray-Pattern on S_W both tracks,
-planted-cycle necessity, K = 7, 8 enumeration) that failed to refute
-the claim.
-The review's three precision findings are folded in (the
-Lemma-F scope sentence in the statement and _proof.md, the stale L99 part
-numbering here and in L99's significance prose, and an F/G track swap in
-one _proof.md sentence); its harness is preserved verbatim as
-[[theory/g2_divergence/kl/L101_kl_question_routing/evidence/verify/_index|verify]]
-evidence. Every lemma was re-derived
-for this page and the machine legs re-implemented fresh. Consumes
+quick and full modes. Author-recorded (tier 0): the retained verification
+evidence is the reviewer harness under `evidence/verify/`, a leg without a
+report or grade. This card describes a fresh-context refutation review --
+with the declared Lemma-F repair scrutinized hardest -- that confirmed the
+repair complete and faithful (the corrigendum content carried in full, the
+non-periodicity hypothesis genuinely load-bearing, the necessity
+counterexamples machine-checked including the by-conjugacy S_W cycle
+assertion the evidence skips); matched the filed statement to the row of
+record; re-derived the proof in full (reduction both directions, Lemma-F
+local consistency, the induction bookkeeping, Ray-Pattern via the mod-9
+doubling cycle, the theta = 1 ansatz algebra, K = 1 freedom); confirmed
+both evidence modes green with three mutation probes convicting red and
+fast; and mounted original attacks (the fixed-member lift-extension probe
+that grounded the statement's scope sentence, Ray-Pattern on S_W both
+tracks, planted-cycle necessity, K = 7, 8 enumeration) that failed to
+refute the claim; no report, grade or verdict of that review naming its
+subject revision is retained in this repository. The review's three
+precision findings are folded in (the Lemma-F scope sentence in the
+statement and _proof.md, the stale L99 part numbering here and in L99's
+significance prose, and an F/G track swap in one _proof.md sentence); its
+harness is retained verbatim under
+[[theory/g2_divergence/kl/L101_kl_question_routing/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. Every
+lemma was re-derived for this page and the machine legs re-implemented
+fresh. Consumes
 [[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]]
 (package, Lemmas A/B/G),
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]] (engine floor,
@@ -211,6 +213,11 @@ claim historically cited for it is not a dependency.
   -- an explicit matrix and rational certificate quantifying the forced
   pattern and improving L97's engine floor. Positive-density
   existence no longer waits on this certificate.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  reviewer harness there is a leg, not a report; the review described in
+  Standing left none.
 
 The
 [[research/g2_divergence/kl/kl_question_routing_l101/doors/routing_problem_rk/_index|routing page records the structural constraints and the supplied witness]].

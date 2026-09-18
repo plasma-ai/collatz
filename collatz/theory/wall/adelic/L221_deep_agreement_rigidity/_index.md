@@ -245,11 +245,12 @@ at v2(q') = 5; and the R2 drift-count bound checked on wedge cells.
    tier ladder requires; the certified-arithmetic legs replay from
    scratch, and
    [[theory/g2_divergence/cyc/L239_corner_reduction_theorem/_index|L239's
-   tier-1 refutation review has already re-derived the d = +1
-   rigidity and Part-II drift mechanics by hand, with empirical
-   sub-threshold drift forced to zero at the ceiling]] — ready-made
-   material, never a substitute for the fresh-context pass this page
-   needs.
+   described fresh-context refutation review (its harness retained
+   without a report or grade, so L239 reads tier 0) has already
+   re-derived the d = +1 rigidity and Part-II drift mechanics by hand,
+   with empirical sub-threshold drift forced to zero at the ceiling]] —
+   ready-made material, never a substitute for the fresh-context pass
+   this page needs.
 3. Wake the corner-slack door only if a consumer of the sharper
    threshold appears; the certified-arithmetic re-derivation of the
    refined window row already stands on

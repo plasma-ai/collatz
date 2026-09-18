@@ -39,7 +39,7 @@ statement: |
   abstract members per L33, shortcut normalization; nothing here
   asserts anything about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L433
   - L33
@@ -128,36 +128,52 @@ admissibility settled by finite certificate]].
 [_proof.md](_proof.md). The residual
 classification question lives as the open door
 [GAP-J2a'] (see doors/), stated exactly: conjecturally no mixed
-instance complies, and the missing pieces are named. The claim
-holds at tier 1: an independent fresh-context refutation review --
-the filed statement checked against the declared provenance clause by
-clause (the soundness lemma with its unit denominator and the nonzero
-guard for the legal q = 0 case, both certificates verbatim, sweep
-statistics correctly fenced as observations), both certificates
-re-derived end to end by hand (the cycle word forcing q(1) = 1, the
-even chains, the genuine edges, kill valuations 0 in both cases so
-theta lands outside Z_3 for EVERY unit beta) with the acyclicity of
-the L435 -> L436 edge confirmed, both evidence modes green with the
-BFS reproducing first contradictions in BFS order and all three
-mutation probes convicting fast, and an original attack (independent
-BFS re-decision of both instances with exact fractions and no code
-reuse; POSITIVE CONTROLS the filed evidence lacks -- three compliant
-constant-menu systems including the (7,7) case with fractional forced
-phases, all contradiction-free to depth 18, where a false kill would
-have refuted the soundness lemma; and an extra mixed instance (1,11)
-killed exactly as the deviation mechanism predicts) -- failed to
-refute the claim. This review also discharged the conditional
-linkage flagged in L435's verification: both certificates stand, so
-L435(d) is safe. The one precision finding (no positive control in
-the filed evidence) is supplied by the review's harness, preserved
-as the second-route check under
-[[theory/g2_divergence/b2/L436_forced_phase_procedure/evidence/_index|evidence]].
+instance complies, and the missing pieces are named. Author-recorded
+(tier 0): no report, grade or verification record of an independent
+review of this claim is retained in this repository, so no tier is
+warranted; the consumed premises L433 and L33 are author-recorded as
+well. Both `evidence/main.py` (author-recorded evidence) and the
+retained reviewer harness below (a reviewer leg) re-run the two
+exact finite certificates; neither is an independent record.
+Described scrutiny, none of it with a retained record (revision,
+scope, verdict, grade): an independent fresh-context refutation
+review checked the filed statement against the declared provenance
+clause by clause (the soundness lemma with its unit denominator and
+the nonzero guard for the legal q = 0 case, both certificates
+verbatim, sweep statistics correctly fenced as observations),
+re-derived both certificates end to end by hand (the cycle word
+forcing q(1) = 1, the even chains, the genuine edges, kill valuations
+0 in both cases so theta lands outside Z_3 for EVERY unit beta) with
+the acyclicity of the L435 -> L436 edge confirmed, ran both evidence
+modes green with the BFS reproducing first contradictions in BFS
+order and all three mutation probes convicting fast, and mounted an
+original attack (independent BFS re-decision of both instances with
+exact fractions and no code reuse; POSITIVE CONTROLS the filed
+evidence lacks -- three compliant constant-menu systems including the
+(7,7) case with fractional forced phases, all contradiction-free to
+depth 18, where a false kill would have refuted the soundness lemma;
+and an extra mixed instance (1,11) killed exactly as the deviation
+mechanism predicts) that failed to refute the claim. That review
+also reported both certificates standing, the linkage L435's standing
+prose records for its verdict (d); with no record retained, L435(d)
+rests on this card's author-recorded certificates. The one precision
+finding (no positive control in the filed evidence) is supplied by
+the review's harness, retained verbatim under
+[[theory/g2_divergence/b2/L436_forced_phase_procedure/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg without a report or grade; it confers no tier.
 
 ## Roadmap
 
-The delivered procedure, both finite certificates, and the tier-1
-scrutiny are folded into the standing prose. The door:
+The delivered procedure, both finite certificates, and the described
+scrutiny are folded into the standing prose. The record still owed,
+then the door:
 
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
+  subject revision and paths, an independent fresh-context reviewer's
+  report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer; the review this card
+  recounts as history left only its harness there, a leg, not a
+  report.
 - [ ] Classify which mixed-offset Level-M systems admit any Ax4 phase
   ([GAP-J2a']; conjecturally none) --
   [[research/g2_divergence/b2/forced_phase_procedure_l436/doors/mixed_offset_classification/_index|mixed_offset_classification]].

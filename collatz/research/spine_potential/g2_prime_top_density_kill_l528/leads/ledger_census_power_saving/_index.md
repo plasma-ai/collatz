@@ -170,9 +170,9 @@ The instrument sees exactly the **non-summable** ledger words at some
   filed. The twin gap is recorded, not closed.
 - The wall separators enter by citation only
   ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] tier 0,
-  L261 tier 2, L321 tier 1): this lead consumes none of their exclusion content
-  because it
-  excludes no divergent orbit outright — it constrains every divergent orbit's ledger.
+  L261 tier 0, L321 tier 0): this lead consumes none of their exclusion
+  content because it excludes no divergent orbit outright — it constrains
+  every divergent orbit's ledger.
 - The ghost calibration is unchanged: a constant-stride ghost satisfies FLOOR
   and the census. What this lead adds is a *forced law on realized integer
   orbits* through MASTER, which is exactly the datum the ghost lacks.
@@ -233,10 +233,10 @@ hypothesis clauses. It is here obtained with **no L565 hypothesis at all**.
 **Proof.**
 
 1. A `j`-run is a maximal set of consecutive odd points lying in `B_j`
-   ([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], tier 1 read
+   ([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]], tier 0 read
    live). Distinct runs are therefore **disjoint and nonempty**, so
    `R_j <= V_j := #{p : x_p ∈ B_j}` — and on a divergent orbit the values are
-   pairwise distinct (L325(a), tier 1), so `V_j` counts distinct integers.
+   pairwise distinct (L325(a), tier 0), so `V_j` counts distinct integers.
    *Nothing more is needed: disjointness is free from maximality, so no
    exhaustive allocation, no scale alignment and no multiplicity bound is
    required.*

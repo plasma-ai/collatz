@@ -239,17 +239,17 @@ the fence and the eventually-always quantifier verbatim.
 | `⌈Q/5⌉` = z-depth | L577(E) minimum-pd-depth clause, `Q > 0` |
 | attainment `Q = 3D' − 2τ` | (ii)'s proof: L577(A)(B)(C) + positional pd; `Q > 0` keeps the max unclipped |
 | `τ ≥ 1` | exit is even, next anchor strictly later |
-| exact `3/2` and `(1/2)(1+1/y)` step laws | DL-2 (L334, tier 1) / THEOREM U's sign-site `y = x+1` |
+| exact `3/2` and `(1/2)(1+1/y)` step laws | DL-2 (L334, tier 0) / THEOREM U's sign-site `y = x+1` |
 | `s ∈ [0,4]`, `J ≥ 0` | ceiling arithmetic + pd at `r` (`5D ≥ Q`) |
 | `Σκ < ∞` on divergent orbits | L683 (tier 2) via `κ ≤ (1/ln2)Σ1/y ≤ (1/ln2)Σ1/x`, gaps disjoint |
 | eventually-always reading | L577's initial-segment fence + TENDING quantifier discipline (L577 fence 2) |
 
 ## Dependencies and exposure honesty
 
-- L332 (tier 1): (i) climb pd-free, (ii) tight-future window, (AW-2) the
+- L332 (tier 0): (i) climb pd-free, (ii) tight-future window, (AW-2) the
   `x ≥ 13` climb certificate `(3x+1)/x ≤ 40/13`, `C_p`, `K`-local
   anchors.
-- L334 (tier 1): (DL-0) `L ≥ d+1`, (DL-1) escalation, (DL-2) the exact
+- L334 (tier 0): (DL-0) `L ≥ d+1`, (DL-1) escalation, (DL-2) the exact
   step laws, (DL-4) headroom contraction, (DL-6) the infinite undercut
   forcing.
 - L379 (tier 0): THEOREM U's per-hop identity `m_{u+1}2^{D_{u+1}+g_u} =

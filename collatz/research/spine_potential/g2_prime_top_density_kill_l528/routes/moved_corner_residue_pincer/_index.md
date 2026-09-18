@@ -595,7 +595,7 @@ corner a fortiori (L577(C)/the freeze's transfer).
    integer 5, so nothing in Theorem P transports). The L34
    constant-stride ghost (tier 0 read live) has no MASTER cylinder,
    hence no 2-adic seed and no `t_j` — it exits before N1. Nothing
-   here touches L260/L261's aperiodic bulk (proved; L260 tier 0, L261 tier 2,
+   here touches L260/L261's aperiodic bulk (proved; L260 tier 0, L261 tier 0,
    read live); Theorem P is periodic-only by construction, and N5 shows
    the purely digital route cannot reach that bulk.
 

@@ -48,7 +48,7 @@ statement: |
   class members; the L40 grade is a charter-map calibration,
   deliberately not translated]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L96, L97, L99]
 created: 2026-07-23T21:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -139,35 +139,38 @@ pipeline making KL-Count satisfiable at every unit root, hypothetical
 cycles covered]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
-quick and full modes. Holding
-at tier 1: an independent fresh-context refutation review -- the filed
-statement matched to the registry row of record with the schema quantifiers
-exact (every unit-label root, all real x >= s(u), absolute constants),
-every step re-derived by hand (Lemma GT's two windows with the
+quick and full modes. Author-recorded (tier 0): the retained verification
+evidence is the reviewer harness under `evidence/verify/`, a leg without a
+report or grade. This card describes a fresh-context refutation review -- the
+filed statement matched to the registry row of record with the schema
+quantifiers exact (every unit-label root, all real x >= s(u), absolute
+constants), every step re-derived by hand (Lemma GT's two windows with the
 16^(1/4) = 2 split and the window-2 constant 1/4; the self-witness
 reduction 2 C1 <= 15 s with C1 <= 7 confirmed conservative; the cycle case
 via the odd-minimum witness 3m + 1 -- off-cycle since the unique on-cycle
 preimage of u* is m -- with both certificates cleared to integer form,
 F-cert 13 <= 65m and G-cert 105 <= 65m with the m = 1 corner explicit; the
 Theorem' witness 3m + eps cross-checked against L97(iii)'s T_minus roots;
-the dependency chain confirmed acyclic and terminating at tier-1 rows),
-both evidence modes green with three mutation probes convicting red and
+the dependency chain confirmed acyclic and terminating at rows that then read
+tier 1), both evidence modes green with three mutation probes convicting red and
 fast, and three original attacks (a root-universal floor sweep at every
-unit-label root u <= 400 of S_W, every integer x in [u, 10^5], attacking
-the no-exceptional-roots clause; backward-tree floor sweeps of genuine T
-and T_minus at every unit root u <= 200 including all three T_minus
-attractors; exact certificate probes at ten times the evidence range) --
-failed to refute the claim, as had two refutation passes in the old
-record. The review's two evidence-precision findings (endpoint-only
-floors; Theorem' never floor-tested against actual backward trees) are
-closed by the review's own harness, preserved verbatim as
-[[theory/g2_divergence/kl/L100_kl_count_interlock/evidence/verify/_index|verify]]
-evidence. Lemma GT, the witness
-construction, and every certificate were re-derived for this page, and the
-computations re-implemented fresh. Consumes
+unit-label root u <= 400 of S_W, every integer x in [u, 10^5], attacking the
+no-exceptional-roots clause; backward-tree floor sweeps of genuine T and T_minus
+at every unit root u <= 200 including all three T_minus attractors; exact
+certificate probes at ten times the evidence range) -- that failed to refute the
+claim, as had two earlier refutation passes; no report, grade or verdict of any
+of these passes naming its subject revision is retained in this repository. The
+review's two evidence-precision findings (endpoint-only floors; Theorem'
+never floor-tested against actual backward trees) are closed by the
+review's own harness, retained verbatim under
+[[theory/g2_divergence/kl/L100_kl_count_interlock/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. Lemma
+GT, the witness construction, and every certificate were re-derived for
+this page, and the computations re-implemented fresh. Consumes
 [[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]] (package),
 [[theory/g2_divergence/bx/L97_backward_tree_floor/_index|L97]] (engine
-floor), and L99 (S_W compliance and labels); references L40 for grade
+floor), and L99 (S_W compliance and labels), each of which now reads
+author-recorded at tier 0 on its own card; references L40 for grade
 calibration only.
 
 ## Roadmap
@@ -177,6 +180,11 @@ calibration only.
   -- is the L40-grade floor jointly satisfiable with bad-set density arbitrarily
   close to 1? S_W(m)'s C1 = 11m breaks the C1 <= 7 self-witness bound, so the
   m-variants carry BX only.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  reviewer harness there is a leg, not a report; the passes described in
+  Standing left none.
 
 **Next:**
 

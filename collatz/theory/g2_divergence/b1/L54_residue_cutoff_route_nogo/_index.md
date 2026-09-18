@@ -55,7 +55,7 @@ statement: |
   figures are the corrected measurements of the correction record
   in the standing prose; scope is the class-system model as stated.
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L36
 created: 2026-07-23T21:50:00Z
@@ -201,30 +201,40 @@ re-aims the closing inequality at excursion control]].
 **Standing.** Proved (as modeled) by the self-contained argument in
 [_proof.md](_proof.md). Dependency L36 is filed in this corpus and
 load-bears for channels (b)-(c); channels (a) and (d) are
-self-contained. The claim holds at tier 1: an independent
-fresh-context refutation review matched the filed statement
+self-contained. Recorded by its author (tier 0). This card describes a
+fresh-context refutation review that matched the filed statement
 clause-for-clause to the row of record including every corrected
 figure and the AUDIT-CORRECTED history (the withdrawn depth-cap
-artifact figures and the double-counted mirror nodes recorded
-exactly as the old record demands); read the model hostilely and
-found the as-modeled scope honestly fenced with channel grades
-separated (exact theorem vs finite-x measurement); confirmed the
-evidence green both modes with three mutation probes convicting red
-and fast; and recomputed every exact anchor with fresh code -- the
-27-witness odd chain (max exactly 3077), Memb_5(3000) = 1411 and
-Within_5(3000) = 515 by independent sweeps, the 3n-1 calibration
-counts reproduced exactly by an independent 500k-orbit
-classification, and the S1 degeneracy channel reimplemented from
-_proof.md's prose alone (the fatal channel reproduces from the text,
-N_up/x up to ~1.6e11) -- all failing to refute the claim. No
-precision findings; the review's harness is preserved verbatim as
-[[theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/verify/_index|verify]]
-evidence.
+artifact figures and the double-counted mirror nodes recorded exactly
+as the old record demands); read the model hostilely and found the
+as-modeled scope honestly fenced with channel grades separated (exact
+theorem vs finite-x measurement); confirmed the evidence green both
+modes with three mutation probes convicting red and fast; and
+recomputed every exact anchor with fresh code -- the 27-witness odd
+chain (max exactly 3077), Memb_5(3000) = 1411 and Within_5(3000) = 515
+by independent sweeps, the 3n-1 calibration counts reproduced exactly
+by an independent 500k-orbit classification, and the S1 degeneracy
+channel reimplemented from _proof.md's prose alone (the fatal channel
+reproduces from the text, N_up/x up to ~1.6e11) -- all failing to
+refute the claim. No precision findings; the review's harness is
+retained verbatim under
+[[theory/g2_divergence/b1/L54_residue_cutoff_route_nogo/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
+No record of that review (revision, scope, verdict, grade) is
+retained.
 
 ## Roadmap
 
-The four delivered channels, the correction record, and the tier-1
-scrutiny are folded into the standing prose. The surviving route:
+The four delivered channels, the correction record, and the described
+scrutiny are folded into the standing prose. The verification record
+and the surviving route:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader,
+  with the dependency L36 reading tier at least 1 at filing (it reads
+  tier 0 in the live ledger). The review described in Standing has
+  none; the retained attack harness is a leg, not a report.
 
 - [ ]
   [[research/g2_divergence/b1/residue_cutoff_route_nogo_l54/doors/excursion_control_reformulation/_index|excursion_control_reformulation]]

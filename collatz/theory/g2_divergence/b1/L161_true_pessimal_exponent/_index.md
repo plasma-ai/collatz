@@ -37,7 +37,7 @@ statement: |
   is not the faces-only technology and the true pessimal
   (any-placement floor) crossing is (407/1024, 51/128). [map: C]
 status: refuted
-tier: 1
+tier: 0
 depends_on: [L150, L40]
 created: 2026-07-23T21:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -110,33 +110,37 @@ crossing -- is carried by
 successor claim; this page keeps only the refuted reading and the
 surviving certificates.
 
-The refuted-as-stated filing
-holds at tier 1 in exactly that standing: an independent
-fresh-context refutation review, honesty scrutinized hardest --
-the filed statement restates the original claim (i)-(iv) faithfully
-against the row of record with every atlas endpoint identity
-re-verified by hand and REFUTED AS STATED embedded in-statement,
-nothing refuted reading as proved anywhere on the page; the
-refutation re-derived (the 13 -> 17 shift-2 witness, the gap
-identity verified as a polynomial identity in Q[z] rather than
+The refuted-as-stated filing is recorded by its author (tier 0) in
+exactly that standing; the refutation certificate
+([_refutation.md](_refutation.md) and the evidence) is the author's
+own. This card describes a fresh-context refutation review, honesty
+scrutinized hardest -- the filed statement restates the original
+claim (i)-(iv) faithfully against the row of record with every atlas
+endpoint identity re-verified by hand and REFUTED AS STATED embedded
+in-statement, nothing refuted reading as proved anywhere on the
+page; the refutation re-derived (the 13 -> 17 shift-2 witness, the
+gap identity verified as a polynomial identity in Q[z] rather than
 pointwise, the disjointness inequality) alongside the surviving
 certificate layer (the grouping-agnostic sandwich applied to both
 groupings, the six mass certificates); the Standing checked against
-the erratum and verdict record in every particular, including the
-channels 1-2 fall / channel 3 relabeled-survival split and the
-successor routing to L173; both evidence modes green with red
-mutation teeth; and five original attacks (all six mass facts
-re-certified with an independent bracket engine; the gap identity
-lifted to an exact coefficient identity; an exhaustive placement
-sandwich over all 3^9 placements of the first nine triples -- one
-deeper than the evidence -- both groupings and both endpoints;
-theta*_min independently pinned to width 2^-13 inside the claimed
-sub-inventory bracket; the strict ordering of the two pinned
-crossings reconfirmed from independent pins) -- failed to overturn
-either the refutation or the surviving layer. The review's
-harness (sibling to L150's, shared engine) is preserved verbatim as
-[[theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence/verify/_index|verify]]
-evidence.
+the erratum and the then-filed verdict record (neither retained
+here) in every particular, including the channels 1-2 fall / channel
+3 relabeled-survival split and the successor routing to L173; both
+evidence modes green with red mutation teeth; and five original
+attacks (all six mass facts re-certified with an independent bracket
+engine; the gap identity lifted to an exact coefficient identity; an
+exhaustive placement sandwich over all 3^9 placements of the first
+nine triples -- one deeper than the evidence -- both groupings and
+both endpoints; theta*_min independently pinned to width 2^-13
+inside the claimed sub-inventory bracket; the strict ordering of the
+two pinned crossings reconfirmed from independent pins) -- that
+failed to overturn either the refutation or the surviving layer. The
+review's harness (sibling to L150's, shared engine) is retained
+verbatim under
+[[theory/g2_divergence/b1/L161_true_pessimal_exponent/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade; no record of the
+review (subject revision, paths read, verdict, grade) is retained,
+so it confers no tier.
 
 Dependencies:
 [[theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/_index|L150]] supplies
@@ -152,7 +156,15 @@ sub-inventory crossing kept beside its successor fence L173]].
 
 ## Roadmap
 
-Closed -- nothing open: the refutation, the surviving certificate
-layer, and the tier-1 refuted-as-stated scrutiny are folded into
-Standing, and every successor-grade fact is
+Nothing mathematical is open: the refutation, the surviving
+certificate layer, and the described refuted-as-stated scrutiny are
+folded into Standing, and every successor-grade fact is
 carried by [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]].
+Open:
+
+- [ ] Tier 1 for the refuted-as-stated filing needs a retained
+  record under `evidence/verify/`: a report of an independent
+  fresh-context review of the refutation and its surviving
+  certificate layer, naming its subject revision, paths and verdict,
+  graded by a separate grader. The review described in Standing has
+  none; its retained harness is a leg, not a report.

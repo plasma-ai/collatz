@@ -26,7 +26,7 @@ statement: |
   quantifiers as L40/L52: cycle members and even roots included, no
   exceptional roots, no averaging, no convergence input. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L52, L40]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -166,39 +166,47 @@ L148 as the ladder's third rung: the mod-27 class system certifying
 149/256 and pricing the truncation as the whole effectivity cost]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green in quick and full
-modes. The claim holds at tier 1: an independent fresh-context
-refutation review -- the filed statement matched to the row of
-record exactly (c_3 digit for digit,
-theta_3 = 149/256, K = 1, quantifiers unweakened, the [L52, L40]
-dependency reading confirmed with the at-most-one-cycle-child
-argument restated inline), every load-bearing step re-derived by hand
-(Lemma D3(i)-(iv) including the mod-81 lift exactness, three full
-term-table rows against powers of 2 mod 27, the truncation integer
-pair and the general delta-rule, Lemma H3's base/step bookkeeping,
-the six lift-group minima, and Step F's exponent arithmetic with an
-independent reproduction of c_3), both evidence modes green with
+[_proof.md](_proof.md); machine evidence green in quick and full modes.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the filed statement matched to the row of record
+exactly (c_3 digit for digit, theta_3 = 149/256, K = 1, quantifiers
+unweakened, the [L52, L40] dependency reading confirmed with the
+at-most-one-cycle-child argument restated inline), every load-bearing
+step re-derived by hand (Lemma D3(i)-(iv) including the mod-81 lift
+exactness, three full term-table rows against powers of 2 mod 27, the
+truncation integer pair and the general delta-rule, Lemma H3's base/step
+bookkeeping, the six lift-group minima, and Step F's exponent arithmetic
+with an independent reproduction of c_3), both evidence modes green with
 teeth verified on corrupted copies, and an original attack (a fully
 independent enclosure harness on a disjoint code path: term tables
-derived from actual ray integers, two-sided rational weight
-enclosures at width 2^-48, certificate margins bounded on BOTH sides
-with no hidden near-refutation inside the enclosure width, and Step F
-tightness bracketed at ~5e-15 relative slack) -- failed to refute the
-claim. One precision finding was closed by the same review: the
-primary evidence's frontier must-fail checks use sound (lower-bound)
-weights only, so a failure there does not by itself certify
-infeasibility of the higher exponent -- the review's rigorous
-SUP-weight enclosures certify that 150/256 fails all 18 classes and
-933/1600 fails 8 of 18, making both filed frontier claims two-sided;
-that harness is preserved as the second-route check under
-[[theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/_index|evidence]],
-as done for L52.
+derived from actual ray integers, two-sided rational weight enclosures
+at width 2^-48, certificate margins bounded on BOTH sides with no hidden
+near-refutation inside the enclosure width, and Step F tightness
+bracketed at ~5e-15 relative slack) -- that failed to refute the claim.
+One precision finding was closed by the same review: the primary
+evidence's frontier must-fail checks use sound (lower-bound) weights
+only, so a failure there does not by itself certify infeasibility of the
+higher exponent -- the review's rigorous SUP-weight enclosures certify
+that 150/256 fails all 18 classes and 933/1600 fails 8 of 18, making
+both filed frontier claims two-sided; that harness is retained as the
+second-route check under
+[[theory/g2_divergence/b1/L148_kl_ladder_rung3/evidence/verify/_index|evidence/verify/]]
+(as done for L52), a reviewer leg without a report or grade, so it
+confers no tier. No record of that review (revision, scope, verdict,
+grade) is retained.
 
 ## Roadmap
 
-The delivered rung and its tier-1 scrutiny (the two-sided frontier
-enclosures preserved as verify evidence) are folded into the standing
-prose. The doors:
+The delivered rung and the described scrutiny (the two-sided frontier
+enclosures retained as verify evidence) are folded into the standing
+prose. The verification record and the doors:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L52 and L40 reading tier at least 1 at filing (both read
+  tier 0 in the live ledger). The review described in Standing has none;
+  the retained enclosure harness is a leg, not a report.
 
 - [ ]
   [[research/g2_divergence/b1/kl_ladder_rung3_l148/doors/deeper_residue/_index|deeper_residue]]

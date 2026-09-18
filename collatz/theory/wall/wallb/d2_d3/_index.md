@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T02:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T00:16:18Z
 ---
 
 # theory/wall/wallb/d2_d3
@@ -68,14 +68,12 @@ symbolic responses along sporadic families are not excluded.
 Schedules with k(x) - log2 x -> +infinity inherit only the
 excess-step budget law. Proved; map: T, q = 3.
 
-[[theory/wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: TIER 1 — independent fresh-context verification; refutation
-failed and the whole-statement contract was met. L201 (door-3
-anchor-family threshold table): every polynomial-in-log rate
-delta(x) = c/t(x)^p still contradicts MARF schedule-validity on
-the anchor (CLIMB) family alone; the exact survival boundary of
-the anchor face is the correction scale Theta(1/x) — a necessary
-ceiling with an achievable witness, not a sufficient class.
-Map: T, q = 3.
+[[theory/wall/wallb/d2_d3/L201_threshold_table/_index|L201_threshold_table/]]: L201 (door-3 anchor-family threshold table): every
+polynomial-in-log rate delta(x) = c/t(x)^p still contradicts MARF
+schedule-validity on the anchor (CLIMB) family alone; the exact
+survival boundary of the anchor face is the correction scale
+Theta(1/x) — a necessary ceiling with an achievable witness, not a
+sufficient class. Map: T, q = 3.
 
 [[theory/wall/wallb/d2_d3/L202_schedule_uniform_kill/_index|L202_schedule_uniform_kill/]]: L202 (D3-UK, the schedule-uniform kill): for every MARF template
 (K, m, U) with K >= 2 and U containing {x, x+1}, every n0, and

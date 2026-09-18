@@ -32,7 +32,7 @@ statement: |
   m); no averaging, no density input, no exceptional set. [map: C;
   sigma_T enters only through the definition of S_V]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L9
   - L40
@@ -131,34 +131,41 @@ the unconditional power-law floor a nonempty B must carry]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md). The statement is faithful to what the argument
-proves: every quantifier is as written, and the dependency chain
-(L9, L40) is filed in this corpus. The claim holds at tier 1: an
-independent fresh-context refutation review matched the filed
-statement to the registry row of record (the two derived clauses "m
-is necessarily > V" and "m' > 3V" are editorial additions — immediate
+proves: every quantifier is as written, and the dependency chain (L9,
+L40) is filed in this corpus. Recorded by its author (tier 0). This card
+describes a fresh-context refutation review that matched the filed
+statement to the registry row of record (the two derived clauses "m is
+necessarily > V" and "m' > 3V" are editorial additions — immediate
 consequences of S_V's definition, proved in Step 2, content-equivalent
 to the row); re-derived all four proof steps hostilely (the oddness
 forcing, the congruence-plus-membership bridge via L9(a)/(d), the
 exhaustive two-case Pred-closure split against the trivial cycle, and
 the L40 interface with no quantifier weakening, its Cert-1/Cert-2
-reduction verified on its home page); confirmed both evidence modes green
-with three mutation probes convicting red and fast; and mounted
-original attacks — a sterile-root negative control (Pred(y) is
-exactly the bare ray for 3 | y, and the floor shape genuinely fails
-there at t = 2^40), a 201-root bridge battery, fertility swept to
-10^7, and random-point equivalence probes on the 40th-power integer
-encoding — all of which failed to refute the claim. The review's
-one substantive finding (the primary evidence has no negative
-control and its X = 2^18 sweep cannot discriminate a power floor
-from a sterile ray count) is closed by the review's harness,
-preserved verbatim as
-[[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|verify]]
-evidence.
+reduction verified on its home page); confirmed both evidence modes
+green with three mutation probes convicting red and fast; and mounted
+original attacks — a sterile-root negative control (Pred(y) is exactly
+the bare ray for 3 | y, and the floor shape genuinely fails there at
+t = 2^40), a 201-root bridge battery, fertility swept to 10^7, and
+random-point equivalence probes on the 40th-power integer encoding — all
+of which failed to refute the claim. The review's one substantive
+finding (the primary evidence has no negative control and its X = 2^18
+sweep cannot discriminate a power floor from a sterile ray count) is
+closed by the review's harness, retained verbatim under
+[[theory/g2_divergence/b1/L81_power_law_size_floor/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. No
+record of that review (revision, scope, verdict, grade) is retained.
 
 ## Roadmap
 
-The delivered bridge and its tier-1 scrutiny are folded into the
-standing prose. The doors:
+The delivered bridge and the described scrutiny are folded into the
+standing prose. The verification record and the doors:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L9 and L40 reading tier at least 1 at filing (both read
+  tier 0 in the live ledger). The review described in Standing has none;
+  the retained harness is a leg, not a report.
 
 - [ ] Raise the floor exponent through the floor-agnostic bridge --
   [[research/g2_divergence/b1/power_law_size_floor_l81/doors/theta_ladder/_index|theta_ladder]]

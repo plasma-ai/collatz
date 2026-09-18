@@ -1398,8 +1398,9 @@ observable.
 
 **Scope caution for the filer.** The readings of UC-1(b) and DL-2 are
 citations of rows outside this front's area, at the tiers the live
-ledger carries — L336 at tier 0, L334 at tier 1 — so the UC-1(b) reading
-is a tier-0 row read; if either row's scope narrows, this addendum's
+ledger carries — L336 at tier 0, and L334 at tier 0 (lowered for want
+of a retained record; at 6c1c2eefb it read tier 1) — so both readings
+are tier-0 row reads; if either row's scope narrows, this addendum's
 scope narrows with it.
 
 Runnable checks: `evidence/menu_resolution_check.py` (the trichotomy,

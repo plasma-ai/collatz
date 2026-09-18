@@ -40,7 +40,7 @@ statement: |
   near-cycles. [map: Syracuse-form T_c on odd integers; words are
   tuples of per-step 2-adic valuations]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -147,27 +147,38 @@ record: the row carries the chi-completeness content (part (a));
 part (b) folds in the old truncation-exactness companion content
 of the same lane, and this sentence declares that fold.
 
-Holding at tier 1: an independent fresh-context refutation review -- part (a)
-matched clause-by-clause to the row of record and part (b) audited as a faithful
-fold of the old truncation-exactness content including the quarantined
-conditional margin, every load-bearing step re-derived hostilely (the
-rotation-identity reindexing, the gcd arguments, the forward construction's
-chain of integrality, oddness, positivity, and exact valuations, the converse
-via the unrolled cycle equation, the sector windows, and the 7-cycle trajectory
-by hand), both evidence modes green at documented runtimes with criterion-only
-enumeration re-verified by exact orbit simulation, a real negative control, and
-red mutation probes, and an original fresh-c attack -- the filed claim
-quantifies over ALL odd c but the evidence exercises only three moduli, so the
-review attacked eleven fresh moduli (composite and 3-divisible c included) at
-depths scaled to the widening window, covering 59 hit-rotations on
-gcd(|c|, |d|) > 1 cells, with forward realization, necklace closure, a
-criterion-free converse sweep, and a sweep-miss leg -- failed to refute the
-claim. The fresh-c harness is preserved verbatim as
-[[theory/g2_divergence/zeta/L268_chi_completeness_rotation/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0): the warrant on this page is the self-contained proof
+in [_proof.md](_proof.md) and the machine evidence under `evidence/`. This card
+describes a fresh-context refutation review that matched part (a)
+clause-by-clause to the row of record and audited part (b) as a faithful fold
+of the old truncation-exactness content including the quarantined conditional
+margin; re-derived every load-bearing step hostilely (the rotation-identity
+reindexing, the gcd arguments, the forward construction's chain of integrality,
+oddness, positivity, and exact valuations, the converse via the unrolled cycle
+equation, the sector windows, and the 7-cycle trajectory by hand); found both
+evidence modes green at documented runtimes with criterion-only enumeration
+re-verified by exact orbit simulation, a real negative control, and red mutation
+probes; and mounted an original fresh-c attack -- the filed claim quantifies
+over ALL odd c but the evidence exercises only three moduli, so the review
+attacked eleven fresh moduli (composite and 3-divisible c included) at depths
+scaled to the widening window, covering 59 hit-rotations on gcd(|c|, |d|) > 1
+cells, with forward realization, necklace closure, a criterion-free converse
+sweep, and a sweep-miss leg -- that failed to refute the claim. The fresh-c
+harness is preserved verbatim under
+[[theory/g2_divergence/zeta/L268_chi_completeness_rotation/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so it confers
+no tier: no verification record of an independent review of this claim is
+retained in this repository. At 6c1c2eefb the card read tier 1 on that
+description alone.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader, and stating how it treats part (b)(ii), which rides the
+  unfiled external input P1. The review described in Standing left
+  only its harness there.
 - [ ] Part (b)(ii) rides the quoted external input P1
   (author-recorded, not filed in this corpus) and is quarantined --
   no sibling claim consumes it.

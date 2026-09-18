@@ -157,7 +157,7 @@ filed to navigate.
 ## Lens
 
 Sign-site -- three named entries, all deposit-stream presentations of
-L146(P3)'s rho (tier 1, read live): (a) the telescope's boundary 1 and
+L146(P3)'s rho (tier 0, read live): (a) the telescope's boundary 1 and
 the Mersenne weights 2^{g_i} - 1 are the normalized deposits; (b) the
 q-inhomogeneity constant 1 of T_Q(z) = 1 + z T_Q(z/Q), which seeds
 every approximant construction and every partial-sum/tail split the

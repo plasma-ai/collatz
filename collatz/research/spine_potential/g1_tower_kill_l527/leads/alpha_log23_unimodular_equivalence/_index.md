@@ -189,23 +189,24 @@ constant-explicit two-way measure transport, the verbatim fence
 transport, and `p* + alpha = 1`. Serret's theorem and unimodular
 measure transport are classical; no novelty is claimed for them — the
 marginal content is corpus assembly. In the background,
-[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2) certifies
+[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 0) certifies
 `log2(3)`'s first ten convergents by integer power comparisons; the
 evidence leg reproduces exactly those ten by the same comparison kind.
 
 ## Rungs consumed (tier honesty)
 
-Every object composed here is tier 0 except L261 (tier 2, background
-cross-check only): N20/N20.1/N20.2/N20.3 are candidate proofs on the
-derivation page (conditional where labeled); L608 is tier 0 with its
-tier-1 gate open; the reuse law is a tier-0 lemma proved in place on
-the resonance-runs lead; the keyhole (S) note and the digit-factory
-row are tier-0 lead and door prose (the latter an unprobed pose); `p*`
-is tier 0 as recorded above. The identity, splice, ladder, and
-continuant checks on this page are machine-verified exact arithmetic
-(`evidence/`, exit 0) and author-recorded — tier 0 until independently
-audited. An effective irrationality measure for `alpha`/`log2(3)`
-remains missing mathematics: named here as such, supplied nowhere.
+Every object composed here is tier 0, L261 included (at 6c1c2eefb it
+read tier 2; background cross-check only): N20/N20.1/N20.2/N20.3 are
+candidate proofs on the derivation page (conditional where labeled);
+L608 is tier 0 with its tier-1 gate open; the reuse law is a tier-0
+lemma proved in place on the resonance-runs lead; the keyhole (S) note
+and the digit-factory row are tier-0 lead and door prose (the latter an
+unprobed pose); `p*` is tier 0 as recorded above. The identity, splice,
+ladder, and continuant checks on this page are machine-verified exact
+arithmetic (`evidence/`, exit 0) and author-recorded — tier 0 until
+independently audited. An effective irrationality measure for
+`alpha`/`log2(3)` remains missing mathematics: named here as such,
+supplied nowhere.
 
 ## Evidence
 

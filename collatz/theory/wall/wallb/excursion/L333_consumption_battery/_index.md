@@ -136,7 +136,7 @@ statement: |
   cited claims' statements as stated on their pages; it does not
   re-prove, extend, or move them.
 status: proved
-tier: 1
+tier: 0
 depends_on: [L314, L324]
 created: 2026-07-24T01:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -239,23 +239,28 @@ consume with exact named witnesses, the predicted-blind structures are
 confirmed blind, and the cleaning-shift table proves the sign datum
 cannot be normalized away]].
 
-**Standing.** Proved at the stated windows; the evidence suite is a fresh
-implementation of both harnesses, all six instances, the planted cross-fed
-controls, and the cleaning-shift algebra. Two repairs from the adversarial
-adjudication are folded in honestly: (1) as originally committed, P1's detector
-tested the loop identity before its BFS, so the swapped-slope diagonal
-comparison was dead code — the statement's "under the true read only" rested on
-the identity alone; the repaired detector runs the diagonals at both reads, and
-the swapped slope fails at every r <= 8, both signs, so the CONSUMING verdict
-survives the stronger detector unchanged. (2) The transport-guardrail's
-break-at-22 constant was imported from L324's tables without an in-corpus check;
-the evidence now computes it in place (first diagonal break exactly at r = 22,
-43 < 44). Both repairs are re-derived independently in evidence/verify/. The
-uniqueness legs are grid-solves of the exact residuals computed from the maps
-themselves ((c - b(q - 2))/2 on the odd branch, b/2 on the even branch), so the
-even-branch conclusion is carried by a check that can fail, not by a
-restatement. The open face -- whether a differently-shaped flip detector could
-reach a different verdict on some instance -- is recorded at
+**Standing.** Proved at the stated windows; author-recorded (tier 0). The
+evidence suite is a fresh implementation of both harnesses, all six instances,
+the planted cross-fed controls, and the cleaning-shift algebra. This card
+describes an adversarial adjudication charged to refute the claim (verdict
+quoted as NOT REFUTED); its two reviewer legs are retained under
+[[theory/wall/wallb/excursion/L333_consumption_battery/evidence/verify/_index|evidence/verify/]]
+as a harness without a report, grade or subject revision, so they confer no
+tier. Two repairs from that adjudication are folded in honestly: (1) as
+originally committed, P1's detector tested the loop identity before its BFS, so
+the swapped-slope diagonal comparison was dead code — the statement's "under the
+true read only" rested on the identity alone; the repaired detector runs the
+diagonals at both reads, and the swapped slope fails at every r <= 8, both
+signs, so the CONSUMING verdict survives the stronger detector unchanged. (2)
+The transport-guardrail's break-at-22 constant was imported from L324's tables
+without an in-corpus check; the evidence now computes it in place (first
+diagonal break exactly at r = 22, 43 < 44). Both repairs are re-derived in the
+retained reviewer legs. The uniqueness legs are grid-solves of the exact
+residuals computed from the maps themselves ((c - b(q - 2))/2 on the odd branch,
+b/2 on the even branch), so the even-branch conclusion is carried by a check
+that can fail, not by a restatement. The open face -- whether a
+differently-shaped flip detector could reach a different verdict on some
+instance -- is recorded at
 [[research/wall/wallb/excursion/consumption_battery_l333/doors/flip_detector_shape/_index|doors/flip_detector_shape]].
 
 ## Roadmap
@@ -264,10 +269,18 @@ reach a different verdict on some instance -- is recorded at
   the four CONSUMING verdicts with exact named witnesses, the two
   BLIND verdicts, the cleaning-shift table with its uniqueness and
   no-common-shift corollaries, and the transport-status guardrail.
-- [x] Tier 1: survived independent fresh-context adversarial
-  adjudication; both repairs (P1's dead-code detector strengthened,
-  the break-at-22 constant computed in-corpus) are folded in and
-  re-derived independently in evidence/verify/.
+- [x] An adversarial adjudication charged to refute the claim is
+  described in Standing (verdict quoted as NOT REFUTED); both repairs
+  (P1's dead-code detector strengthened, the break-at-22 constant
+  computed in-corpus) are folded in and re-derived in the reviewer
+  legs retained under evidence/verify/.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader, with the dependencies L314 and L324 reading tier at least
+  1 at filing (both read tier 0 in the live ledger). The adjudication
+  described in Standing has none; the retained legs are a harness,
+  not a report.
 - [x] Evidence green: 26 checks, both detectors as single function
   objects shared with the planted cross-fed controls.
 - [ ]

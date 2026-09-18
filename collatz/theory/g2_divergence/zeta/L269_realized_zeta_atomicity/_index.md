@@ -48,7 +48,7 @@ statement: |
   det(I - B_c) as formal power series. [map: Syracuse-form T_c on
   odd integers; words are tuples of per-step 2-adic valuations]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L268
 created: 2026-07-23T23:10:00Z
@@ -145,29 +145,40 @@ zeta, the trace formula, and the exp-log identity) folds in the old
 determinant-lane companion content, and this sentence declares that
 fold.
 
-Holding at tier 1: an independent fresh-context refutation review -- parts
-(a)-(c) matched clause-by-clause to the row of record and part (d) audited as a
-faithful fold (the Mobius-display statement repair declared on-page and verified
-genuine both ways by hand at the pinned first-failure cell), every step
-re-derived hostilely (the geometric-sum identity, the r0-per-atom ray count, the
-log-zeta coefficient, the transported Mobius inversion, part (c) both
-directions, part (d) by cycle-block Leibniz with the sign checked, the trace
-formula, and the finite Bowen-Lanford regrouping), both evidence modes green
-with per-cell exact rationals over every window cell, three independent
-determinant routes, negative controls, and red mutation probes, and two original
-attacks (fresh-c atomicity bookkeeping at five moduli the evidence never
-touches, including a fresh multiplicity-2 shape; and a FOURTH determinant route,
-algebraically independent of all three filed ones -- exact-fraction Gaussian
-elimination at a rational grid exceeding the degree bounds, a polynomial
-identity by interpolation) -- failed to refute the claim. The review's two low
-findings are folded into the operator_fredholm_promotion door (the
-Berg-Meinardus closure line; the dormant-not-walled justification aligned with
-the corpus law), and its harness is preserved verbatim as
-[[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0): the warrant on this page is the self-contained proof
+in [_proof.md](_proof.md) and the machine evidence under `evidence/`; the
+premise L268 reads tier 0 in the live ledger. This card describes a
+fresh-context refutation review that matched parts (a)-(c) clause-by-clause to
+the row of record and audited part (d) as a faithful fold (the Mobius-display
+statement repair declared on-page and verified genuine both ways by hand at the
+pinned first-failure cell); re-derived every step hostilely (the geometric-sum
+identity, the r0-per-atom ray count, the log-zeta coefficient, the transported
+Mobius inversion, part (c) both directions, part (d) by cycle-block Leibniz with
+the sign checked, the trace formula, and the finite Bowen-Lanford regrouping);
+found both evidence modes green with per-cell exact rationals over every window
+cell, three independent determinant routes, negative controls, and red mutation
+probes; and mounted two original attacks (fresh-c atomicity bookkeeping at five
+moduli the evidence never touches, including a fresh multiplicity-2 shape; and a
+FOURTH determinant route, algebraically independent of all three filed ones --
+exact-fraction Gaussian elimination at a rational grid exceeding the degree
+bounds, a polynomial identity by interpolation) -- that failed to refute the
+claim. The review's two low findings are folded into the
+operator_fredholm_promotion door (the Berg-Meinardus closure line; the
+dormant-not-walled justification aligned with the corpus law), and its harness
+is preserved verbatim under
+[[theory/g2_divergence/zeta/L269_realized_zeta_atomicity/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report, grade or subject revision, so it confers
+no tier: no verification record of an independent review of this claim is
+retained in this repository. At 6c1c2eefb the card read tier 1 on that
+description alone.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader, with the premise L268
+  reading tier at least 1 at filing (it reads tier 0 in the live ledger). The
+  review described in Standing left only its harness there.
 - [ ]
   [[research/g2_divergence/zeta/realized_zeta_atomicity_l269/doors/operator_fredholm_promotion/_index|operator_fredholm_promotion]]
   (dormant) -- the analytic promotion of the finite determinant packaging,

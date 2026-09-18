@@ -27,7 +27,7 @@ door-weighting on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/general_orbit_cardinality_criterion/_index|general_orbit_cardinality_criterion]],
 where the corrected corollary re-pricing is folded in place (the
 decisive strata evidence lives there). Periodic-face material only;
-the wall prices every import (L260 tier 0, L261 tier 2, L321 tier 1).
+the wall prices every import (L260 tier 0, L261 tier 0, L321 tier 0).
 
 **What stands.** Lemma P1 verifies at theorem level (proof complete for
 all ℓ including ℓ = 2; Kummer degree ℓ^{e−1}(ℓ−1)·ℓ^e exact for base 3

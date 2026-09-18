@@ -129,16 +129,18 @@ repair, not a tier move; the fresh whole-row cycle remains owed.
 **Wall-custody pricing.**
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0,
 author-recorded, kernel declaration retained) /
-[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 2): G2 confines
-the pre-gate word to the margin's orbit word — the CF-ladder
-terrain prices only the post-gate layer now; no archimedean input
-is consumed.
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1):
-the sign is consumed at G3 through the orbit-sign preservation AND
-the +1 carry recursion (C_{k+1} = 3 C_k + 2^(Q_k) enters N with +);
-the twin variant of G3 is NOT derived here — no twin transport is
-claimed, and the inherited twin data (the d = 3 family
-(9^(k+2)-1)/8 on [[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644]])
+[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]] (tier 0,
+author-recorded, kernel declaration retained): G2 confines the
+pre-gate word to the margin's orbit word — the CF-ladder terrain
+prices only the post-gate layer now; no archimedean input is
+consumed.
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0,
+author-recorded): the sign is consumed at G3 through the orbit-sign
+preservation AND the +1 carry recursion (C_{k+1} = 3 C_k + 2^(Q_k)
+enters N with +); the twin variant of G3 is NOT derived here — no
+twin transport is claimed, and the inherited twin data (the d = 3
+family (9^(k+2)-1)/8 on
+[[theory/wall/wallb/d2_d3/L644_drift_carry_identity_and_p1/_index|L644]])
 already shows the offset floor is sign-specific.
 [[theory/g1_tower/L328_rhin87_effective_measure/_index|L328]]: not
 consumed. The constant-stride ghost (L34, bare id): no

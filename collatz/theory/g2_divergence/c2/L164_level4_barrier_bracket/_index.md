@@ -42,7 +42,7 @@ statement: |
   window search (stage-best); neither endpoint is asserted optimal.
   [map: T_eps (3n+-1) shortcut, both signs; witness at eps = -1]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L58, L89, L432]
 created: 2026-07-23T22:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -149,39 +149,40 @@ untried) and [extending the floor](../../../../research/g2_divergence/c2/level4_
 (the window search's own growth data and an unexplored certificate
 family).
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement matched to the pageless
-certificate row of record (floor, grid-tight ceiling, the strict
-rise as a two-point comparison with no monotonicity claim, the
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the statement matched to the
+pageless certificate row of record (floor, grid-tight ceiling, the
+strict rise as a two-point comparison with no monotonicity claim, the
 search-best scope in-statement), with the record's alias-collision
 hygiene note verified resolved exactly as demanded and the k = 2
-comparison value verified correctly re-routed to its true owner;
-every reduction re-derived by hand (all four exact-integer
-one-shots, the S^T v entrywise law with its steered odd edges, the
-27-class availability partition, and the barrier consequences from
-modelhood, with floor soundness riding L58's schema per the
-consumption audit); both evidence modes green, recomputing
-everything from the four pinned assets with four asset mutants
-convicting red and fast; both doors matched to the certificates'
-own search metadata including the declared transport-not-native +1
-leg; and an original full second-route implementation from the
-_proof.md semantics (own flow DP, own Perron/acyclicity/cap checks, own
-mirror and bigint one-shots, all green) adding three tightness pins
-the evidence never checks -- the floor r exactly min T_a/c_a with
-zero slack, the raw Perron ratio exactly equal to the pinned
-lam_raw, and the cap tight to sub-integer margin -- failed to
-refute the claim. The review's two findings are folded as they
-stand: the stale "Remark R-c" citation in [_proof.md](_proof.md) now
-points at the filed L58's consumption audit with the old name
-attributed, and the dependency question is settled by ruling (the
-frontmatter keeps the row's [L58, L89, L432]; the statement's
-direct invocations of L15's axioms, Definition R1, and the L16
-transport are reachable through those listed dependencies, and this
-sentence records the direct consumption). The review's harness is
-preserved as
-[[theory/g2_divergence/c2/L164_level4_barrier_bracket/evidence/verify/_index|verify]]
-evidence (one declared committer edit: the pinned-asset path
-re-anchored to the script's location).
+comparison value verified correctly re-routed to its true owner; every
+reduction re-derived by hand (all four exact-integer one-shots, the S^T
+v entrywise law with its steered odd edges, the 27-class availability
+partition, and the barrier consequences from modelhood, with floor
+soundness riding L58's schema per the consumption audit); both evidence
+modes green, recomputing everything from the four pinned assets with
+four asset mutants convicting red and fast; both doors matched to the
+certificates' own search metadata including the declared
+transport-not-native +1 leg; and an original full second-route
+implementation from the _proof.md semantics (own flow DP, own
+Perron/acyclicity/cap checks, own mirror and bigint one-shots, all
+green) adding three tightness pins the evidence never checks -- the
+floor r exactly min T_a/c_a with zero slack, the raw Perron ratio
+exactly equal to the pinned lam_raw, and the cap tight to sub-integer
+margin -- that failed to refute the claim. The review's two findings
+are folded as they stand: the stale "Remark R-c" citation in
+[_proof.md](_proof.md) now points at the filed L58's consumption audit
+with the old name attributed, and the dependency question was settled
+by a ruling of which no record is retained (the frontmatter keeps the
+row's [L58, L89, L432]; the statement's direct invocations of L15's
+axioms, Definition R1, and the L16 transport are reachable through
+those listed dependencies, and this sentence records the direct
+consumption). The review's harness is retained under
+[[theory/g2_divergence/c2/L164_level4_barrier_bracket/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg (one declared committer edit: the pinned-asset path
+re-anchored to the script's location); no report, grade or other record
+of the review (revision, scope, verdict) is retained there, so it
+confers no tier.
 
 ## Roadmap
 
@@ -191,6 +192,10 @@ re-anchored to the script's location).
 - [ ]
   [[research/g2_divergence/c2/level4_barrier_bracket_l164/doors/tighten_the_ceiling/_index|tighten_the_ceiling]]
   -- single- and pair-move local search exhausted; richer move classes untried.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing
+  left only its harness there.
 
 **Next:**
 1. Push the odd-depth window ladder past o = 18 with the same

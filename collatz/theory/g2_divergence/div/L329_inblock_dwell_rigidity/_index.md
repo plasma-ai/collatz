@@ -74,7 +74,7 @@ statement: |
   [map: T; odd points in Syracuse form; runs, dwell, and internal
   words per the setting above]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:30:00Z
@@ -189,10 +189,10 @@ the suppression and hover counts, and the loud realizability fence]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), with the two declared refinements (the prefix
 form of the pin, which implies the record's same-word form, and the
-kept-as-stated per-class count) named in the statement notes. The
-claim holds at tier 1: an independent fresh-context refutation
-review -- the statement matched clause-for-clause (a)-(f) to the
-row of record including the L320 consumption guard and every
+kept-as-stated per-class count) named in the statement notes.
+Author-recorded (tier 0): this card describes a fresh-context
+refutation review -- the statement matched clause-for-clause (a)-(f)
+to the row of record including the L320 consumption guard and every
 constant (the W table, q = sqrt(2)/3, the delta certificates, the
 7/25 exponent, 2^79 < 3^50); every clause re-derived hostilely (the
 dichotomy bracketing at both parities, the no-11 and no-222
@@ -215,13 +215,22 @@ violations; the seam dichotomy exact at j <= 400 where the filed
 evidence is exhaustive to j = 12; a constructive Lemma T inverse at
 N = 25 on 300 parity vectors; and the fence (f) mechanism run
 constructively for 300 letters at j = 12 and j = 20 with nonempty
-realizer intervals) -- failed to refute the claim. The review's
-harness is preserved verbatim as
-[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|verify]]
-evidence.
+realizer intervals) -- that failed to refute the claim. No report of
+that review (subject revision, paths, scope, verdict, independence
+section) and no grade by a distinct grader is retained, so the
+description confers no tier. The review's harness is retained
+verbatim under
+[[theory/g2_divergence/div/L329_inblock_dwell_rigidity/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, not a report; the standing rests on the proof and
+evidence named here and on that leg.
 
 ## Roadmap
 
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's grade
+  retained under `evidence/verify/`; the retained reviewer harness there is a
+  leg, not a report.
 - [ ]
   [[research/g2_divergence/div/inblock_dwell_rigidity_l329/doors/multiblock_pinning/_index|multiblock_pinning]]
   (open, reopened from a scope-bounded kill): extend the single-block pin to

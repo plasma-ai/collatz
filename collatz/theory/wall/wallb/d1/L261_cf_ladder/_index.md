@@ -145,7 +145,7 @@ statement: |
   those (rung, L, b0) triples, nothing more. [map: T; q = 3
   committed domain]
 status: proved
-tier: 2
+tier: 0
 depends_on:
   - L260
 created: 2026-07-24T02:00:00Z
@@ -257,17 +257,18 @@ floor reads, and the subcritical face the floor cannot see — where the
 twin-tolerant pinch lives — is graded honestly as the surviving residue, one
 door per face]].
 
-**Standing.** Proved (see [_proof.md](_proof.md)); kernel-checked and holding at
-tier 2. The declaration named in the `lean:` field exists in the Lean corpus:
-the packaged 17-conjunct claim delivered under
+**Standing.** Proved (see [_proof.md](_proof.md)); kernel-checked and recorded
+by its author (tier 0). The declaration named in the `lean:` field exists in
+the Lean corpus: the packaged 17-conjunct claim delivered under
 lean/Collatz/Wall/L261_CfLadderFloors/ (statement in `Statement.lean` with named
 part defs, fidelity pins in `Fidelity.lean`), passing the axiom audit (propext,
-Classical.choice, Quot.sound; no sorry, no native_decide) and rendering the
-whole statement faithfully, confirmed by a non-author statement audit. No record
-of that statement audit (revision, scope, verdict) is retained in this
-repository; the tier rests on this card's assertion until a record is filed
-under `evidence/verify/` or the tier is revised. This page's own evidence is the
-fresh integer harness below. Disclosed delivery
+Classical.choice, Quot.sound; no sorry, no native_decide). This card describes
+a non-author statement audit that found the declaration to render the whole
+statement faithfully; no record of that audit (revision, scope, verdict, grade)
+is retained in this repository, so the kernel proof does not lift the card
+above author-recorded (at 6c1c2eefb the card read tier 2 on its own
+assertion). This page's own evidence is the fresh integer harness below.
+Disclosed delivery
 scope, fidelity-preserving: the Lean Theorem-Z leg is the FULL 14-CELL kill
 table, conjoined as named defs in `theoremZ` with per-cell proof provenance
 (kernel-certified vs derived by the cell statement's two monotonicities)
@@ -279,24 +280,36 @@ archived corpus's retired amortization shell, consumed in PROOFS only (no shell
 declaration is referenced by any statement); in-file witnesses include the (8,5)
 subcritical descent pair (242 across one block, 5106 across two) and the
 mechanical word to 4200 letters verified against an independent recomputation.
-Verification record: an independent verification (23 checks, own machinery)
-returned refutation failed with profile-uniformity PROVED rather than sampled
-and the near-critical scoping verified load-bearing; the L260 citation was
-disclosed-not-used in that verification, so this claim's dependency on L260
-rests on this page's own consumption (T1 rigidity in Theorem B's proof), not on
-inherited verdicts. The open faces F1, F2, and the refined G2'-Z are the doors
-below.
+Described scrutiny, none of it with a retained record (revision, paths, scope,
+verdict, grade), so none of it confers a tier: an independent verification (23
+checks, own machinery) returned refutation failed with profile-uniformity
+PROVED rather than sampled and the near-critical scoping verified load-bearing;
+the L260 citation was disclosed-not-used in that verification, so this claim's
+dependency on L260 rests on this page's own consumption (T1 rigidity in Theorem
+B's proof), not on inherited verdicts. An adversarial adjudication that
+returned NOT REFUTED with three display and fidelity concerns confirmed and
+folded in left its legs A/B retained runnable under
+[[theory/wall/wallb/d1/L261_cf_ladder/evidence/verify/_index|evidence/verify/]]
+as reviewer legs, without a report or grade. The consumed premise L260 reads
+tier 0 in the live ledger. The open faces F1, F2, and the refined G2'-Z are the
+doors below.
 
 ## Roadmap
 
-- [x] Proved and kernel-checked at tier 2: the packaged 17-conjunct Lean claim
-  (full 14-cell Theorem-Z kill table included) passes the axiom audit and
-  renders the whole statement faithfully by non-author statement audit;
-  independent verification (23 checks) returned refutation failed with
-  profile-uniformity proved rather than sampled. No record of that statement
-  audit (revision, scope, verdict) is retained in this repository; the tier
-  rests on this card's assertion until a record is filed under
-  `evidence/verify/` or the tier is revised.
+- [x] Proved and kernel-checked: the packaged 17-conjunct Lean claim (full
+  14-cell Theorem-Z kill table included) passes the axiom audit. The described
+  scrutiny -- a non-author statement audit, an independent verification (23
+  checks) that returned refutation failed with profile-uniformity proved rather
+  than sampled, and an adversarial adjudication whose legs A/B are retained
+  under `evidence/verify/` -- left no retained record.
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L261.claim`, a retained
+  record under `evidence/verify/` of an independent whole-statement fidelity
+  audit (subject revision, paths, verdict) graded by a separate grader, with
+  the clean-checkout Lean gate run by a non-author at promotion. Tier 1 needs
+  a report of an independent fresh-context refutation review with the same
+  identity and a grade, with L260 reading tier at least 1 at filing (it reads
+  tier 0 in the live ledger); the retained reviewer legs are legs, not a
+  report.
 - [x] The incompressibility/Kraft ledger route is walled pre-spawn by three
   pre-registered legs
   ([[research/wall/wallb/d1/cf_ladder_l261/doors/incompressibility_ledger/_index|incompressibility_ledger]]).

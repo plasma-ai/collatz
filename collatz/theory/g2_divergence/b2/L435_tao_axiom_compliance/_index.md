@@ -60,7 +60,7 @@ statement: |
   the Level-M family and T_minus per L33, S* per L34, S_W per L49;
   nothing here asserts anything about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L433
   - L434
@@ -200,16 +200,21 @@ the two mixed instances. The Ax5 tight proofs consume Lemma M Step 3
 ([[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]]), which
 requires (Nd) for j >= 2 (automatic for j = 1) -- the
 hypothesis is carried, not hidden. The one open item is [GAP-J2b],
-recorded as a door. The claim holds at tier 1: an independent
-fresh-context refutation review -- the filed verdict table
-confirmed faithful to the record row for row with the supersession
-history correctly reflected and the fiat-vs-theorem tags explicit,
-every constant re-derived by hand (the CRT count with its declared
-safety margin, the T_3 propagation genuinely covering all phases, the
-ghost identity giving v3 = i exactly, the envelope induction, the
-200/117-to-17/10 floor arithmetic, C4 = 13 exact at its N = 1 corner,
-and the S_W two-population split), both evidence modes green with all
-three mutation probes convicting fast, and an original attack (an
+recorded as a door. Author-recorded (tier 0): no report, grade or
+verification record of an independent review of this claim is
+retained in this repository, so no tier is warranted; every declared
+premise (L433, L434, L436, L32, L33, L34, L49) is author-recorded as
+well. Described scrutiny, none of it with a retained record
+(revision, scope, verdict, grade): an independent fresh-context
+refutation review confirmed the filed verdict table faithful to the
+record row for row with the supersession history correctly reflected
+and the fiat-vs-theorem tags explicit, re-derived every constant by
+hand (the CRT count with its declared safety margin, the T_3
+propagation genuinely covering all phases, the ghost identity giving
+v3 = i exactly, the envelope induction, the 200/117-to-17/10 floor
+arithmetic, C4 = 13 exact at its N = 1 corner, and the S_W
+two-population split), ran both evidence modes green with all three
+mutation probes convicting fast, and mounted an original attack (an
 all-N extremal sweep computing exact deviation extremes over every
 N <= 20000 at three (k, m) pairs for genuine T, T_minus, and S_W by
 the occurrence-walk method -- worst deviations 0.9999 and 1.9993,
@@ -218,17 +223,29 @@ so the stated constants 3 and 7 hold with the declared headroom at
 every single N; ghost certificates recomputed via exact rationals
 through i = 59 and counts to 10^6 with certified log brackets; and
 the Ax4^M algebra probed directly on the mixed (1, 7) menu over 400
-orbits) -- failed to refute the claim, with no substantive precision
-findings. One linkage is recorded honestly: verdict (d)'s
-unconditional no-phase kills for the two mixed menus rest on
+orbits) that failed to refute the claim, with no substantive
+precision findings. That review left only its sweep harness,
+retained verbatim under
+[[theory/g2_divergence/b2/L435_tao_axiom_compliance/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg without a report or grade; it confers no tier. One
+linkage is recorded honestly: verdict (d)'s unconditional no-phase
+kills for the two mixed menus rest on
 [[theory/g2_divergence/b2/L436_forced_phase_procedure/_index|L436]]'s finite
-certificates, so L436's standing carries them.
+certificates, so L436's standing -- author-recorded (tier 0), its
+certificates exact and re-run by its evidence and its retained
+reviewer harness -- carries them.
 
 ## Roadmap
 
-The six delivered verdicts and their tier-1 scrutiny are folded into
-the standing prose. The door:
+The six delivered verdicts and the described scrutiny are folded into
+the standing prose. The record still owed, then the door:
 
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
+  subject revision and paths, an independent fresh-context reviewer's
+  report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer; the review this card
+  recounts as history left only its harness there, a leg, not a
+  report.
 - [ ] Prove character-sum decay for the inhomogeneous offset-word functionals of
   the Ax4^M relaxation ([GAP-J2b]) --
   [[research/g2_divergence/b2/tao_axiom_compliance_l435/doors/inhomogeneous_character_decay/_index|inhomogeneous_character_decay]].

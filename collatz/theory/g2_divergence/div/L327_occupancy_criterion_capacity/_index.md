@@ -42,7 +42,7 @@ statement: |
   [map: T; odd points in Syracuse form; V_j counts distinct values
   automatically under the ambient distinct-values hypothesis]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:40:00Z
@@ -130,33 +130,42 @@ constants-only -- the closer must couple scales]].
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md);
 the two on-page elaborations beyond the compressed row (the explicit criterion
 bound in (a), the sharper away-from-first-block capacity split V_j <= 2^j/3 + 2
-in (b)) are derived there. The claim holds at tier 1: an independent
-fresh-context refutation review -- statement matched to the row of record on
-all three clauses with both elaborations re-proved, the resolved
-"always"-capacity reading and the non-filed route census checked against the
-record; every proof step re-derived hostilely (the bracket, the
+in (b)) are derived there. The claim is recorded by its author (tier 0). This
+card describes a fresh-context refutation review that matched the statement to
+the row of record on all three clauses with both elaborations re-proved, and
+checked the resolved "always"-capacity reading and the non-filed route census
+against the record; re-derived every proof step hostilely (the bracket, the
 six-consecutive-integers count with the mod-3 lemma, and the localization
 meta-argument with its exact quantification over value-multiset sieves and its
-dwell-coupling fence); both evidence modes green with four mutation probes
-convicting red and fast; both walled doors verified against the old dead-route
-records including the reopen verdict's surviving material routed to L325's spray
-door; and three original attacks (capacity constants by closed form for all
-j <= 2000 at every alignment, the localization density floor by closed form to
-q <= 500, and an in-vivo sweep of 19,999 full orbits -- every block obeying the
-capacity bound, every non-first block the filed +2 strengthening, no non-first
-odd point divisible by 3) -- failed to refute the claim. The review's one
-finding is recorded here for the record: the criterion-(a) machine leg is a
-self-declared tautological instance (honest but weightless -- clause (a)
-quantifies over infinite orbits, which no machine check reaches). The review's
-harness is preserved verbatim as
-[[theory/g2_divergence/div/L327_occupancy_criterion_capacity/evidence/verify/_index|verify]]
-evidence.
+dwell-coupling fence); found both evidence modes green with four mutation
+probes convicting red and fast; verified both walled doors against the old
+dead-route records including the reopen verdict's surviving material routed to
+L325's spray door; and mounted three original attacks (capacity constants by
+closed form for all j <= 2000 at every alignment, the localization density
+floor by closed form to q <= 500, and an in-vivo sweep of 19,999 full orbits --
+every block obeying the capacity bound, every non-first block the filed +2
+strengthening, no non-first odd point divisible by 3) -- that failed to refute
+the claim. The review's one finding is recorded here for the record: the
+criterion-(a) machine leg is a self-declared tautological instance (honest but
+weightless -- clause (a) quantifies over infinite orbits, which no machine
+check reaches). The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L327_occupancy_criterion_capacity/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. The
+premise
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]] is
+consumed at the standing on its own card: it reads tier 0 (lowered for want of
+a retained record of its own; at 6c1c2eefb it read tier 1).
 
 ## Roadmap
 
-Nothing open on this card itself: the surviving frontier
+Nothing mathematical is open on this card itself: the surviving frontier
 (cross-scale coupling; the per-gap pins consumed non-countingly) is
-carried on L325's program doors, not here.
+carried on L325's program doors, not here. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) graded by a separate grader; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 
 **Next:**
 1. Route any new occupancy bound through clause (a): a

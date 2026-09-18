@@ -52,7 +52,7 @@ statement: |
   constructed (the optimum-to-optimum sweep mirror stands as
   corroboration only). [map: T_eps shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -178,25 +178,26 @@ enriched-witness door]] and
 stationary-value-equality door]] respectively; the level-3 extension is
 [[theory/g2_divergence/realization/L113_level3_density_barrier/_index|L113]] (same
 construction one level up, with the model projection that makes the ladder
-monotone). The claim holds at tier 1: an independent fresh-context refutation
-review matched every row clause including the correction-of-record on the
-census semantics; re-derived the proof hostilely (the lift tables with the
-all-dead forced class, the full weight argument with its log-factor split,
-descent safety, the drop witness fully from scratch); confirmed the evidence
-green both modes with five mutation probes convicting red and fast; and mounted
-original attacks (a two-sided Collatz-Wielandt bracket on the live-block
-restriction pinning the Perron root, exact trace certificates separating the 24
-non-minimal schedules, an independent cap-constant recomputation, and census
-margin-stability probes) that failed to refute the claim. The review
-discovered the certified minimum is an exact 3-WAY TIE -- {1->4, 4->b, 7->2} for
-b in {0, 3, 6} have byte-identical live blocks, dead-block routing cannot move
-the Perron root, and the statement is unaffected (it never claims uniqueness) --
-now recorded in [_proof.md](_proof.md) and checked tie-aware in the evidence
-(the old first-hit sweep passed only by enumeration order); the mirror
-corroboration is upgraded to tie-set-to-tie-set. A tautological fragment check
-was also replaced. The review's harness is preserved verbatim as
-[[theory/g2_divergence/realization/L89_level2_density_barrier/evidence/verify/_index|verify]]
-evidence.
+monotone). The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review that matched every row clause including the
+correction-of-record on the census semantics; re-derived the proof hostilely
+(the lift tables with the all-dead forced class, the full weight argument with
+its log-factor split, descent safety, the drop witness fully from scratch);
+confirmed the evidence green both modes with five mutation probes convicting red
+and fast; and mounted original attacks (a two-sided Collatz-Wielandt bracket on
+the live-block restriction pinning the Perron root, exact trace certificates
+separating the 24 non-minimal schedules, an independent cap-constant
+recomputation, and census margin-stability probes) that failed to refute the
+claim. The review discovered the certified minimum is an exact 3-WAY TIE --
+{1->4, 4->b, 7->2} for b in {0, 3, 6} have byte-identical live blocks,
+dead-block routing cannot move the Perron root, and the statement is unaffected
+(it never claims uniqueness) -- now recorded in [_proof.md](_proof.md) and
+checked tie-aware in the evidence (the old first-hit sweep passed only by
+enumeration order); the mirror corroboration is upgraded to tie-set-to-tie-set.
+A tautological fragment check was also replaced. The review's harness is
+retained verbatim, with its census-legs companion, under
+[[theory/g2_divergence/realization/L89_level2_density_barrier/evidence/verify/_index|evidence/verify/]]
+as reviewer legs, without a report or grade, so they confer no tier.
 
 ## Roadmap
 
@@ -207,6 +208,10 @@ evidence.
 - [ ] Value equality gamma-model_2 = gamma*_2 -- open behind
   [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/stationary_value_equality/_index|L88's
   stationary-value-equality door]].
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`; the reviewer
+  harness retained there is a leg, not a report.
 
 **Next:**
 

@@ -45,7 +45,7 @@ statement: |
   fence, so theta* is the pessimal -- kill-smallest, any-placement
   FLOOR -- critical exponent of the faces-only baseline. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L40]
 created: 2026-07-23T21:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -145,36 +145,44 @@ refuted as stated under this page's restored reading, and its surviving
 certificate layer and canonical successor fence carry the claim ids
 L161 and L173 in this area.
 
-Holding at tier 1: an independent fresh-context refutation review -- the filed
-statement matched clause-for-clause to the restored row of record (fence
-ingredients with the realization lemma, f as the termwise minimum of the three
-placements, the bracket, the two NOs via the pessimal-instance route with the
-promotion record's quantifier-subtlety closure, the any-placement floor as a
-proved lemma), everything re-derived hostilely (Lemmas 1-3, the mass algebra,
-monotonicity, the q-th-powering bracket method, the Chernoff geometric-sum
-barrier, the pointwise-domination floor), the walled placement_relabel door
-checked against the record in every particular (all three refutation bricks, the
-f_min malformation, the correction-of-the-correction told honestly), both
-evidence modes green with position-sensitive mutation teeth, and four original
-attacks (independent certification of all eleven mass facts with a
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the filed statement matched
+clause-for-clause to the restored row of record (fence ingredients with the
+realization lemma, f as the termwise minimum of the three placements, the
+bracket, the two NOs via the pessimal-instance route with the
+quantifier-subtlety closure of the promotion record (not retained here), the
+any-placement floor as a proved lemma), everything re-derived hostilely (Lemmas
+1-3, the mass algebra, monotonicity, the q-th-powering bracket method, the
+Chernoff geometric-sum barrier, the pointwise-domination floor), the walled
+placement_relabel door checked against the record in every particular (all three
+refutation bricks, the f_min malformation, the correction-of-the-correction told
+honestly), both evidence modes green with position-sensitive mutation teeth, and
+four original attacks (independent certification of all eleven mass facts with a
 different-architecture bracket engine; theta* independently tightened to width
 2^-13 strictly inside the claimed bracket; a geometric-sum stress test by
 exhaustive word enumeration at x = 2^30; a realization and phase census deeper
-than the filed evidence, including an off-parity-shift refutation scan) --
+than the filed evidence, including an off-parity-shift refutation scan) -- that
 failed to refute the claim. The review's independent bracket engine and census
-are preserved verbatim as
-[[theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/evidence/verify/_index|verify]]
-evidence.
+are retained verbatim under
+[[theory/g2_divergence/b1/L150_faces_only_pessimal_exponent/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade; no record of the review (subject
+revision, paths read, verdict, grade) is retained, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open: the inventory-pricing theorem, the walling of its one
-approach door
+Nothing mathematical is open: the inventory-pricing theorem, the walling of
+its one approach door
 ([[research/g2_divergence/b1/faces_only_pessimal_exponent_l150/doors/placement_relabel/_index|placement_relabel]],
-three independent refutation bricks), and the tier-1 scrutiny are folded into
-the standing prose; the successor claims are
+three independent refutation bricks), and the described scrutiny are folded
+into the standing prose; the successor claims are
 [[theory/g2_divergence/b1/L161_true_pessimal_exponent/_index|L161]] and
-[[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]].
+[[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; its retained harness is a leg, not a
+  report.
 
 ## Research
 

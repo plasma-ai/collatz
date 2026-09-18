@@ -46,7 +46,7 @@ statement: |
   Definition R1 is consumed as a specification, never as a
   theorem. [map: R1 element models; E/O word calculus]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L56, L88]
 created: 2026-07-23T21:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -146,34 +146,35 @@ so bounded-depth constructions die a priori]].
 [_proof.md](_proof.md), the accounting machine-certified on concrete
 devices by the evidence.
 
-Holding at tier 1: an
-independent fresh-context refutation review -- the filed
-(a)/(b)/(c) matched exactly to the old statement of record with the
-superseded parity-rigidity framing correctly folded and the
-withdrawn candidate-axiom offer verified absent, the in-statement R1
-restatement checked verbatim against L88's Definition R1 (the
-carried-but-unused laws genuinely never enter the proof), all three
-parts re-derived hostilely (the trajectory inequality, the E-run
-tuple encoding and surjection, stars-and-bars, the ray-multiplicity
-two-case log split), the charged dependency declarations verified
-accurate (L56 reading-scope only with the proof genuinely
-self-contained; L88's R1 consumed as a definition with zero tier
-load), both evidence modes green with live mutation teeth (the
-size-law violation detector convicts under strong corruption; the
-three surviving greens traced by exact accounting to genuine
-mathematical slack), and three original attacks (a genuine k = 2 R1
-element model with adversarial rotating lift choices -- a class
-member no filed device touches -- exhaustively enumerated with
-size-only pruning both signs; an independent sharper elementary
-ceiling from the size codomain alone; an independent DP recount of
-the weak-compositions identity) -- failed to refute the claim. The
-review's one precision finding is recorded on the
-r1_internal_tightness door (the 2d constant is structurally slack
-for eps = +1 by a mechanism cheaper than the parity entailment),
-and its k = 2 adversarial-lift harness -- the only leg anywhere
-exercising k >= 2 and schedule choice -- is preserved verbatim as
-[[theory/g2_divergence/c1/L107_word_bound_transport/evidence/verify/_index|verify]]
-evidence.
+Recorded by its author (tier 0). This card describes a fresh-context
+refutation review -- the filed (a)/(b)/(c) matched exactly to the
+old statement of record with the superseded parity-rigidity framing
+correctly folded and the withdrawn candidate-axiom offer verified
+absent, the in-statement R1 restatement checked verbatim against
+L88's Definition R1 (the carried-but-unused laws genuinely never
+enter the proof), all three parts re-derived hostilely (the
+trajectory inequality, the E-run tuple encoding and surjection,
+stars-and-bars, the ray-multiplicity two-case log split), the
+charged dependency declarations verified accurate (L56 reading-scope
+only with the proof genuinely self-contained; L88's R1 consumed as a
+definition with zero tier load), both evidence modes green with live
+mutation teeth (the size-law violation detector convicts under
+strong corruption; the three surviving greens traced by exact
+accounting to genuine mathematical slack), and three original
+attacks (a genuine k = 2 R1 element model with adversarial rotating
+lift choices -- a class member no filed device touches --
+exhaustively enumerated with size-only pruning both signs; an
+independent sharper elementary ceiling from the size codomain alone;
+an independent DP recount of the weak-compositions identity) -- that
+failed to refute the claim. The review's one precision finding is
+recorded on the r1_internal_tightness door (the 2d constant is
+structurally slack for eps = +1 by a mechanism cheaper than the
+parity entailment), and its k = 2 adversarial-lift harness -- the
+only leg anywhere exercising k >= 2 and schedule choice -- is
+retained under
+[[theory/g2_divergence/c1/L107_word_bound_transport/evidence/verify/_index|evidence/verify/]]
+with one declared repair to its leg [3], as a reviewer leg without a
+report or grade, so it confers no tier.
 
 ## Roadmap
 
@@ -182,6 +183,11 @@ evidence.
   [[research/g2_divergence/c1/word_bound_transport_l107/doors/r1_internal_tightness/_index|r1_internal_tightness]]
   door, which also carries the review's precision finding (the 2d constant
   structurally slack for eps = +1).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the reviewer harness retained there is
+  a leg, not a report.
 
 **Next:**
 

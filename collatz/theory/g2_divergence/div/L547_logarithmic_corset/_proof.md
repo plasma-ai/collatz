@@ -27,7 +27,7 @@ exactly,
  \frac1{2^j}\!\!\sum_{\substack{x\ {\rm odd}\ \in B_j\\ L_0\le{\rm dwell}_j(x)<L^*(j)}}\!\!
  {\rm dwell}_j(x)\;\le\;\delta'(L_0)+Q_j(L_0)2^{-j}.                 \tag{1}
 \]
-This is cited, not re-derived: L335 stands at tier 1. The two quantifiers in
+This is cited, not re-derived: L335 stands at tier 0. The two quantifiers in
 (1) are independent — it holds for *every* admissible pair \((j,L_0)\) — so
 \(L_0\) may be chosen as any function of \(j\), which is the whole leverage
 used below. On an orbit with pairwise distinct values the entries of distinct

@@ -33,7 +33,7 @@ decide, never exit codes alone.
 
 **Standing: everything below is tier 0.** No tier is asserted for any statement
 authored here. Consumed at their ledger tiers: L1/L2/L375 (tier 0);
-L371/L369/L229/L230/L370/L372/L45/L5/L118/L167 (tier 0) and **L240** (tier 1);
+L371/L369/L229/L230/L370/L372/L45/L5/L118/L167 (tier 0) and **L240** (tier 0);
 L573/L574/L575/L618/L619 (proved|0, this chain's own tier-0 ground) and
 L221 (proved|0). The corner window
 rides its stated stack verbatim — conditional on C2 (verified floor
@@ -123,7 +123,7 @@ and in that case `x = x_+(V)` is an exact corner cycle element.
 
 *Proof.* (<=) Closure gives L619's identity `b_A = (x+1) Delta`, and
 `p | Delta`. (=>) By §2.1, `p | b_A` iff `p | nu`. The hypotheses are exactly
-those of **L240(3)** (tier 1, `theory/g2_divergence/cyc/L240_one_bit_window_form`,
+those of **L240(3)** (tier 0, `theory/g2_divergence/cyc/L240_one_bit_window_form`,
 part (3), the near-return trichotomy at this same corner cell): `x` in `W*`,
 `V` in `V*`, and agreement at least `p'` — which holds trivially, since `x`
 realizes its own word for A letters. L240(3) therefore gives `|nu| <= 1`. As
@@ -143,15 +143,15 @@ target is therefore not more tractable than the original problem; it is the
 original problem at this cell, and it must be reported as an equivalent
 formulation rather than a reduction.
 
-**Corollary N1b — the p-overshoot branch is closed, at tier 1.** §2.1 leaves two
+**Corollary N1b — the p-overshoot branch is closed, at tier 0.** §2.1 leaves two
 branches, `nu = 0` (closure) and `nu in p Z_{>0}` (a positive `p`-overshoot
 pseudo-return). The second is vacuous on this frame: `|nu| <= 1 < p`. So the
 only surviving obligation is `nu = 0`, the kill.
 
 **What N1 adds, scoped honestly.** The collapse conclusion is not new: it is
 reachable from the narrow-window sharpening of §2.3 alone, which is elementary.
-N1's contribution is standing and reach — the conclusion rides **published
-tier-1 ground** (L240(3)) plus §2.1, instead of a tier-0 lemma authored
+N1's contribution is provenance and reach — the conclusion rides **a filed
+claim** (L240(3), at its ledger tier 0) plus §2.1, instead of a lemma authored
 alongside it, and L240's `W*` strictly contains `(T, X*]`, so words whose fixed
 point lies in `(X_0*, T]` are covered too. The ladder label in N1a is the other
 addition: "equivalent formulation" rather than "reduction" is a grading that
@@ -186,7 +186,7 @@ restricted admissible class loses no cycle.
 Both inequalities are exact integer comparisons. The floor `T` is licensed by
 L371(iii)/(iv) (tier 0): no cycle element lies in `[F, T + H*]` at the corner.
 **Novelty, honestly assessed:** the mechanism is L221's rigidity (proved|0) and
-the arithmetic is L240's (tier 1); the increment is only the floor substitution,
+the arithmetic is L240's (tier 0); the increment is only the floor substitution,
 and it is elementary. It is recorded because the `p' + 0` threshold is not on
 L240's page, its one (dormant) door, or `collatz/theory/g2_divergence/cyc/_index.md` —
 the recorded state of the art is `p' + 7` improved to `p' + 1`.

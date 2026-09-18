@@ -47,7 +47,7 @@ statement: |
   [map: the odd-step map n -> (q n + d)/2^{v_2(q n + d)} on odd
   positive integers, q = p an odd prime, d = +-1, as in L169]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L169
 created: 2026-07-24T01:45:00Z
@@ -160,27 +160,35 @@ force records maximally non-Haar above the wedge line, making the
 5x+1 column a theorem-grade negative control for rigidity
 mechanisms]].
 
-**Standing addendum (verification pass).** The claim holds at tier 1: an
-independent fresh-context refutation review -- the statement verified against
-the row of record; all three parts re-derived by hand (the reduction identity,
-the support count with its injective coset map and the TV/Haar bridge, and the
-constant chase with the parity-strict edge), with depends_on [L169] only and no
-circularity; both evidence modes green with the demo TV floor verified EXACTLY
-attained (a sharp check) and three mutation probes convicting red and fast
-including the tighter-than-true floor control; the realizability door's
-sign-carrying honesty and the bench constant's two consumption riders
-reproduced; and an original attack computing exact full-distribution TV with
-independent code on random windows of all three drivers at the parity-strict
-minimal depth and beyond, pointwise identity and support membership checked
-arithmetically at B up to ~4e17, degenerate B = 1 windows, a fresh 3n-1 wedge
-window, and the 5x+1 transport with its L169 excluded-atom tie-in -- failed to
-refute the claim, with zero precision findings. The review's harness is
-preserved verbatim as
-[[theory/g2_divergence/div/L170_size_forced_concentration/evidence/verify/_index|verify]]
-evidence.
+**Standing addendum (verification pass).** The claim is recorded by its author
+(tier 0). This card describes a fresh-context refutation review that verified
+the statement against the row of record; re-derived all three parts by hand
+(the reduction identity, the support count with its injective coset map and
+the TV/Haar bridge, and the constant chase with the parity-strict edge), with
+depends_on [L169] only and no circularity; found both evidence modes green
+with the demo TV floor verified EXACTLY attained (a sharp check) and three
+mutation probes convicting red and fast including the tighter-than-true floor
+control; reproduced the realizability door's sign-carrying honesty and the
+bench constant's two consumption riders; and mounted an original attack
+computing exact full-distribution TV with independent code on random windows
+of all three drivers at the parity-strict minimal depth and beyond, pointwise
+identity and support membership checked arithmetically at B up to ~4e17,
+degenerate B = 1 windows, a fresh 3n-1 wedge window, and the 5x+1 transport
+with its L169 excluded-atom tie-in -- that failed to refute the claim, with
+zero precision findings. The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L170_size_forced_concentration/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. The
+premise
+[[theory/g2_divergence/div/L169_index_fixed_record_identity/_index|L169]] is
+consumed at the standing on its own card: it reads tier 0 (lowered for want of
+a retained record of its own; at 6c1c2eefb it read tier 1).
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) graded by a separate grader; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/div/size_forced_concentration_l170/doors/realizability_direction/_index|realizability_direction]]
   (open): the sign-carrying half of the record dialectic -- which letter words

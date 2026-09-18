@@ -48,7 +48,7 @@ statement: |
   [map: class-A (2,3) parity systems in shortcut normalization;
   genuine T and T_minus in shortcut form as in L96]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L96, L32, L33]
 created: 2026-07-23T21:05:00Z
 updated: 2026-09-05T00:54:50Z
@@ -142,32 +142,46 @@ package),
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
 interface), and L33 (T_minus membership
 constants and its three cycles), the latter two consumed by the
-applications in (iii). The claim holds at tier 1: an independent
-fresh-context refutation review -- the filed statement confirmed a
-faithful precise expansion of the row (the engine floor, the axiom
-subset, gamma = 1/4 from the mod-9 doubling 6-cycle at worst steering
-distance 3, the four application constants s~ = 10/4/16/52 with roots
-one step into their attractors, and the eps-uniform no-go), both
-steering tables rebuilt by hand with Step 0's closure, Step 2's
-disjointness contradiction, the four tree invariants, and Step 4's
-floor arithmetic including the x = s~(u0) boundary all verified, both
+applications in (iii). Author-recorded (tier 0): the retained
+evidence is the proof, the primary harness, and the reviewer's
+harness under
+[[theory/g2_divergence/bx/L97_backward_tree_floor/evidence/verify/_index|evidence/verify/]]
+-- a leg, not a report. This card describes a fresh-context
+refutation review -- the filed statement confirmed a faithful precise
+expansion of the row (the engine floor, the axiom subset, gamma = 1/4
+from the mod-9 doubling 6-cycle at worst steering distance 3, the
+four application constants s~ = 10/4/16/52 with roots one step into
+their attractors, and the eps-uniform no-go), both steering tables
+rebuilt by hand with Step 0's closure, Step 2's disjointness
+contradiction, the four tree invariants, and Step 4's floor
+arithmetic including the x = s~(u0) boundary all verified, both
 evidence modes green, and two original attacks (a root sweep over ALL
 144 unit-label off-cycle roots u0 <= 120 -- the theorem quantifies
 over every non-periodic unit-label root where the shipped evidence
 tests four -- with the floor checked at every integer x in [s~, 6000]
 by exact integers on independently computed ancestor sets, zero
 kills; and the derived tree rebuilt to depth 14, beyond the
-evidence's 12, both signs) -- failed to refute the claim. The
+evidence's 12, both signs) -- that failed to refute the claim. The
 review's one robustness finding is folded in: the evidence's
 two steered-walk loops now carry a doubling cap, converting the
 hang-class corruptions the review found (a sign-flipped odd child;
-a 3-divisible root label) into fast red failures.
+a 3-divisible root label) into fast red failures. The two attacks
+are preserved as the second-route check under `evidence/verify/`; no
+record of the review itself (revision, scope, verdict, grade) is
+retained, so it confers no tier.
 
 ## Roadmap
 
-The delivered floor and its tier-1 scrutiny are folded into the
-standing prose. The door:
+The delivered floor and the described scrutiny are folded into the
+standing prose. The verification record and the door:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  premises L96, L32 and L33 reading tier at least 1 at filing (all
+  three read tier 0 in the live ledger). The review described in
+  Standing has none; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ] The exponent-sharpening program -- the open
   [[research/g2_divergence/bx/backward_tree_floor_l97/doors/level2_phase_average/_index|level2_phase_average]]
   door, whose first rungs are realized as L95, L103, and

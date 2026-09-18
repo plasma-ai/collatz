@@ -148,9 +148,11 @@ package consumes
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]] and
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] at the
 standings recorded in the live ledger; the statement's gloss "L683 FLOOR,
-tier 1" is stale (L683 holds tier 2) and is not edited. A1 and B1 are local
-mechanisms re-derived in the filed report rather than unverified external
-premises.
+tier 1" is stale (L683 holds tier 2) and is not edited, and so is its gloss
+"L325, both tier 1 read live": L325 reads tier 0 (lowered for want of a
+retained record of its own; at 6c1c2eefb it read tier 1), so the acceptance
+condition fails on L325 as well. A1 and B1 are local mechanisms re-derived in
+the filed report rather than unverified external premises.
 
 An earlier fresh-context verification of this claim at subject revision
 9b36b5b9 attacked A1's wrap condition, the nested-cylinder stabilization
@@ -210,9 +212,10 @@ exact plus integrality at every hop.
   subject revision 9b36b5b9) is history-only and ungraded.
 - [ ] Tier 1 in force: the grade's acceptance holds only while L10, L115,
   L325, L379, L577 and L683 all stand at tier at least 1 with no stale
-  mark; L10, L115 and L379 read tier 0 in the live ledger at filing, so the
-  card stays author-recorded until those rows return to tier at least 1 (or
-  a separate decision record rules). The open mathematical gap remains
+  mark; L10, L115 and L379 read tier 0 in the live ledger at filing, and
+  L325 reads tier 0 since its own lowering (at 6c1c2eefb it read tier 1), so
+  the card stays author-recorded until those rows return to tier at least 1
+  (or a separate decision record rules). The open mathematical gap remains
   repulsion/unboundedness of Phi on every corner word, not verification of
   this equivalence.
 

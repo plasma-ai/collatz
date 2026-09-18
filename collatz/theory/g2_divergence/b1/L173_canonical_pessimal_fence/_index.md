@@ -40,7 +40,7 @@ statement: |
   per-period gap z^4 (1 - z^4)/(1 - z^6) > 0, and z^6 + z^8 is not
   a fence placement. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L40, L148, L150]
 created: 2026-07-23T21:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -95,23 +95,26 @@ as "0.99924335" is a truncation, not a safe upper bound (the mass
 exceeds it by about 2.4e-9); the evidence harness certifies the
 bounds as stated here by exact rational arithmetic.
 
-The claim holds at tier 1: an independent fresh-context refutation
-review matched all four legs to the successor row of record with
-the relabeling honesty carried exactly; scrutinized the declared
-statement repair hardest and certified it SHARP with its own 2^-120
-dyadic enclosure machinery (M(51/128) - 0.99924335 = +2.35e-9 -- the
-old display was genuinely unsafe, the repair necessary, the repaired
-bound safe); re-derived all four legs by hand; confirmed the
-evidence green both modes with two mutation probes convicting red
-and fast (reverting the repaired bound to the old truncation makes
-the evidence fail -- the repair is load-bearing in the harness, not
-cosmetic); and mounted original attacks (independent enclosures of
-all four mass endpoints, a q = 2048 midpoint probe localizing theta*
-to the bracket's upper half, and a 500-placement random extension of
-the termwise domination) that failed to refute the claim. The
-review's harness is preserved verbatim as
-[[theory/g2_divergence/b1/L173_canonical_pessimal_fence/evidence/verify/_index|verify]]
-evidence.
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review that matched all four legs to the
+successor row of record with the relabeling honesty carried
+exactly; scrutinized the declared statement repair hardest and
+certified it SHARP with its own 2^-120 dyadic enclosure machinery
+(M(51/128) - 0.99924335 = +2.35e-9 -- the old display was genuinely
+unsafe, the repair necessary, the repaired bound safe); re-derived
+all four legs by hand; confirmed the evidence green both modes with
+two mutation probes convicting red and fast (reverting the repaired
+bound to the old truncation makes the evidence fail -- the repair is
+load-bearing in the harness, not cosmetic); and mounted original
+attacks (independent enclosures of all four mass endpoints, a q =
+2048 midpoint probe localizing theta* to the bracket's upper half,
+and a 500-placement random extension of the termwise domination)
+that failed to refute the claim. The review's harness is retained
+verbatim under
+[[theory/g2_divergence/b1/L173_canonical_pessimal_fence/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade; no record of the
+review (subject revision, paths read, verdict, grade) is retained,
+so it confers no tier.
 
 Dependencies:
 [[theory/g2_divergence/b1/L40_root_uniform_predecessor_pressure/_index|L40]]
@@ -130,6 +133,12 @@ margin that survives L161's refutation, re-fenced and citable]].
 
 ## Roadmap
 
-Closed -- nothing open: a thin successor packaging whose four legs,
-declared statement repair, and tier-1 scrutiny are folded into
-Standing.
+Nothing mathematical is open: a thin successor packaging whose four
+legs, declared statement repair, and described scrutiny are folded
+into Standing. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader. The review described in Standing has none; its retained
+  harness is a leg, not a report.

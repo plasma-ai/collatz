@@ -29,7 +29,7 @@ statement: |
   statement about classes mod 2^k and neither asserts nor implies
   that any orbit diverges. [map: shortcut cousin family T_{5,b}]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L47, L48]
 created: 2026-07-23T17:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -102,34 +102,48 @@ statement's base point is not negotiable) and reduces only auxiliary sweep
 ranges. The constant c5 is nowhere near sharp (the true limiting fraction at
 m = 5, if it exists, is not pinned by this page); sharpening lives behind the
 [[research/models_computation/m5_survival_lower_bound_l493/doors/c5_sharpness/_index|c5_sharpness]]
-door and is not needed by any consumer in this tree. Holding at tier 1: an
-independent fresh-context refutation review re-implemented the survival
-machinery from the statement text alone (frozen before any author surface was
-opened), re-derived the drop identity f(j+1) = f(j) - [s_{j+1} = 1]
-g_j(0)/2^{j+1} exactly to k <= 3000 with its own g-recursion, computed f(600)
-exactly and independently, and closed the every-k quantifier without the proof's
-own constant D: the census hinge 2^30 < 5^13, a cap of 13 jumps per 30-window
-(proved from floor((j+30) theta') - floor(j theta') <= ceil(30 theta') = 13),
-and its own reciprocal-weight potential with the exact window contraction
-30^30 < 2^30 13^13 17^17 bound the total tail beyond k = 3000 by 2.1e-12, giving
-f(k) >= c5 + 2.834e-3 there, while exact arithmetic pins f(k) >= c5 at every
-k <= 3000. The statement-fidelity delta (the m = 3 mechanism remark demoted from
-statement to proof) was re-judged and loses no strength any consumer relies on;
-the author evidence ran green in both modes and the b-blind label was confirmed
-within [[theory/models_computation/L48_b_blindness_theorem/_index|L48's clause-(i)
+door and is not needed by any consumer in this tree. Author-recorded (tier 0):
+the retained verification material is a reviewer harness -- the
+statement-driven checker `iv_l433.py`, committed verbatim, with its gate
+wrapper `run.py` and a provenance note -- kept under
+[[theory/models_computation/L493_m5_survival_lower_bound/evidence/verify/_index|evidence/verify/]]
+as a runnable second-route leg without a report, grade or subject revision, so
+it confers no tier; the consumed premises L47 and L48 are author-recorded as
+well. This card describes the fresh-context refutation review that produced it:
+the review re-implemented the survival machinery from the statement text alone
+(frozen before any author surface was opened), re-derived the drop identity
+f(j+1) = f(j) - [s_{j+1} = 1] g_j(0)/2^{j+1} exactly to k <= 3000 with its own
+g-recursion, computed f(600) exactly and independently, and closed the every-k
+quantifier without the proof's own constant D: the census hinge 2^30 < 5^13, a
+cap of 13 jumps per 30-window (proved from floor((j+30) theta') -
+floor(j theta') <= ceil(30 theta') = 13), and its own reciprocal-weight
+potential with the exact window contraction 30^30 < 2^30 13^13 17^17 bound the
+total tail beyond k = 3000 by 2.1e-12, giving f(k) >= c5 + 2.834e-3 there, while
+exact arithmetic pins f(k) >= c5 at every k <= 3000. The statement-fidelity
+delta (the m = 3 mechanism remark demoted from statement to proof) was re-judged
+and loses no strength any consumer relies on; the author evidence ran green in
+both modes and the b-blind label was confirmed within
+[[theory/models_computation/L48_b_blindness_theorem/_index|L48's clause-(i)
 scope, the theorem that lets the statement name both signs of b at once]] --
-nothing refuted. No Lean declaration exists for this claim in this tree.
+nothing refuted. No record of that review (revision, scope, verdict, grade) is
+retained. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
 - [x] Proved: f is non-increasing and f(k) >= c5 > 0 for every k >= 1,
   with c5 an explicit positive rational (display ~0.17319); b-blind per
-  L48.
-- [x] Tier 1: an independent fresh-context review re-derived the
-  survival machinery from the frozen statement and closed the every-k
-  quantifier with its own reciprocal-weight potential.
+  L48; author-recorded (tier 0).
+- [x] The described fresh-context review re-derived the survival
+  machinery from the frozen statement and closed the every-k quantifier
+  with its own reciprocal-weight potential; no record of that review is
+  retained.
 - [x] Evidence green in quick and full modes; the independent second
-  route is preserved runnable under evidence/verify.
+  route is preserved runnable under evidence/verify (a leg, not a
+  record).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  checker and gate wrapper there are a leg, not a report.
 - [ ] Sharpen c5 toward the limiting fraction (the verifier's deep-k estimates
   place the limit near 0.176026) --
   [[research/models_computation/m5_survival_lower_bound_l493/doors/c5_sharpness/_index|c5_sharpness]]

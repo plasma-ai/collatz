@@ -24,7 +24,7 @@ updated: 2026-09-05T00:54:50Z
 
 **Status: open.** Reformulation route on the strip
 face, built on the twin-side treatment of the sign separator
-[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 1 per the live
+[[theory/wall/strips/L321_twin_strip_finiteness/_index|L321]] (tier 0 per the live
 ledger row).
 
 **Pre-probe copy.** This copy predates the route's first probe: the probed

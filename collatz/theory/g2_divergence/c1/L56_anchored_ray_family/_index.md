@@ -74,7 +74,7 @@ statement: |
   Cm-periodic (5 -> 14 -> 7 -> 20 -> 10 -> 5). [map: C; 3n-1 mirror
   in-statement]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L13, L14, L55]
 created: 2026-07-23T20:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -167,26 +167,29 @@ priced exactly, positive density forced to depth log x / log log x, and
 the missing depth-uniform anchor control stated as the gap]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md); machine evidence green in quick and full modes.
-The claim holds at tier 1: an independent fresh-context refutation
-review -- the filed
-clauses (a)-(f) matched to the row of record with exact constant
-agreement everywhere (the word-bound base, #F_1 = floor(L/6), the
-forcing constant, the frame-grade marking carried in-statement), the
-whole proof re-derived by hand (the chain construction with the
-j >= 2 first-hit argument, the binomial congruence u_j == j (mod 3),
-both closed-form counts, the child depth increment, the one-in-three
-law, the leaf-recursion summand, the climb bound, word injectivity,
-and the D <= L + 8 / D > L case split), both evidence modes green
-with all five mutation probes convicting fast (the undersized-BFS-cap
-mutant confirming the set-equality check catches completeness bugs),
-and an original attack (a raw forward-simulation depth oracle against
-BFS, set-exact at depths 1..5 -- one beyond the shipped evidence --
-at X = 20001; closed forms probed exactly at anchor boundaries
-x = u_j -+ 1 up to j = 30; the leaf recursion pushed to F_4; per-node
-tightness control; and a mirror-anchor BFS whose every member reaches
-1 by raw simulation while 5 is never generated) -- failed to refute
-the claim with zero discrepancies and no precision findings.
+[_proof.md](_proof.md); machine evidence green in quick and full
+modes. Recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the filed clauses (a)-(f) matched
+to the row of record with exact constant agreement everywhere (the
+word-bound base, #F_1 = floor(L/6), the forcing constant, the
+frame-grade marking carried in-statement), the whole proof re-derived
+by hand (the chain construction with the j >= 2 first-hit argument,
+the binomial congruence u_j == j (mod 3), both closed-form counts, the
+child depth increment, the one-in-three law, the leaf-recursion
+summand, the climb bound, word injectivity, and the D <= L + 8 / D > L
+case split), both evidence modes green with all five mutation probes
+convicting fast (the undersized-BFS-cap mutant confirming the
+set-equality check catches completeness bugs), and an original attack
+(a raw forward-simulation depth oracle against BFS, set-exact at
+depths 1..5 -- one beyond the shipped evidence -- at X = 20001; closed
+forms probed exactly at anchor boundaries x = u_j -+ 1 up to j = 30;
+the leaf recursion pushed to F_4; per-node tightness control; and a
+mirror-anchor BFS whose every member reaches 1 by raw simulation while
+5 is never generated) -- that failed to refute the claim with zero
+discrepancies and no precision findings. The review's second-route
+harness is retained verbatim under
+[[theory/g2_divergence/c1/L56_anchored_ray_family/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
@@ -197,6 +200,11 @@ the claim with zero discrepancies and no precision findings.
 - [ ]
   [[research/g2_divergence/c1/anchored_ray_family_l56/doors/sharp_per_depth_asymptotics/_index|sharp_per_depth_asymptotics]]
   -- dormant refinement of the word bound, awaiting a consumer.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the reviewer harness retained there is
+  a leg, not a report.
 
 **Next:**
 1. Push depth_uniform_anchor_control -- the exchange of the exactness

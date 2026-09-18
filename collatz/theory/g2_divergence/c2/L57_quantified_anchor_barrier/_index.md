@@ -47,7 +47,7 @@ statement: |
   A in [2, 3^k - 1) and synthetic below-floor models at k >= 2 are
   open. [map: T_eps shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T20:35:00Z
 updated: 2026-09-05T00:54:50Z
@@ -154,42 +154,48 @@ of the class of 1 transports into counter-models exactly down to
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), with the k = 1 below-floor scope repair
 declared above and faithful to the dated retraction of record. The
-claim holds at tier 1: an independent fresh-context refutation
-review -- the statement matched clause-for-clause to the row of
-record including (d) dilation rigidity, the scope repair verified
-point-for-point (root-size-8 witness scope, the eps = -1 rescale
-impossibility, the unproved eps = +1 band, the re-opened k = 1
-question) and the superseded "k >= 2 phenomenon" blanket confirmed
-correctly dropped; every load-bearing step re-derived hostilely
-(the Lemma 1 case split, Theorem 2's unit/congruence/
-pullback-anchor facts, the k = 3 sharpness orbit, Lemma 5's
-order-16 argument -- ord(3 mod 17) = 16 forces 4 | k forces
-5 | 3^k - 1 -- with its legitimate absorption of the all-k
-ray-clearance strengthening, Theorem 6's union witness with the
-8/26 orbit disjointness, both cases of Lemma 8 with the x < 2
-window, and the companion u = 2*3^(k-1) - 1); both evidence modes
-green with four mutation probes convicting red and fast; the doors
-audited against the old posed-attack record; and three original
-attacks the filed evidence never runs (a mass audit of the
-counter-model core on [1, 50000] -- 780x beyond the filed x = 64 --
-with exact pairwise tree disjointness and the Theorem-2
-completeness-failure inequality holding at four scales on a thin
-real margin, a Lemma 8 ingredient battery on eight fresh bases
-including the first honest m_1 < b case, and an honest computation
-of the base-1 pullback's true class-1 minimum at k = 3, which is
-53 > 26, confirming the sharp-instance failure) -- failed to refute
-the claim. The review's one precision finding (the sharpness
-paragraph leaned on the ray-entailed 512 where the honest minimum
-is 53) is folded in [_proof.md](_proof.md) as it stands. The
-review's harness is preserved verbatim as
-[[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|verify]]
-evidence.
+claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the statement matched
+clause-for-clause to the row of record including (d) dilation
+rigidity, the scope repair verified point-for-point (root-size-8
+witness scope, the eps = -1 rescale impossibility, the unproved
+eps = +1 band, the re-opened k = 1 question) and the superseded
+"k >= 2 phenomenon" blanket confirmed correctly dropped; every
+load-bearing step re-derived hostilely (the Lemma 1 case split,
+Theorem 2's unit/congruence/pullback-anchor facts, the k = 3
+sharpness orbit, Lemma 5's order-16 argument -- ord(3 mod 17) = 16
+forces 4 | k forces 5 | 3^k - 1 -- with its legitimate absorption
+of the all-k ray-clearance strengthening, Theorem 6's union witness
+with the 8/26 orbit disjointness, both cases of Lemma 8 with
+the x < 2 window, and the companion u = 2*3^(k-1) - 1); both
+evidence modes green with four mutation probes convicting red and
+fast; the doors audited against the old posed-attack record; and
+three original attacks the filed evidence never runs (a mass audit
+of the counter-model core on [1, 50000] -- 780x beyond the
+filed x = 64 -- with exact pairwise tree disjointness and the
+Theorem-2 completeness-failure inequality holding at four scales on
+a thin real margin, a Lemma 8 ingredient battery on eight fresh
+bases including the first honest m_1 < b case, and an honest
+computation of the base-1 pullback's true class-1 minimum at k = 3,
+which is 53 > 26, confirming the sharp-instance failure) -- that
+failed to refute the claim. The review's one precision finding (the
+sharpness paragraph leaned on the ray-entailed 512 where the honest
+minimum is 53) is folded in [_proof.md](_proof.md) as it stands.
+The review's harness is retained verbatim under
+[[theory/g2_divergence/c2/L57_quantified_anchor_barrier/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg; no report, grade or other record of the review
+(revision, scope, verdict) is retained there, so it confers no
+tier.
 
 ## Roadmap
 
 - [ ]
   [[research/g2_divergence/c2/quantified_anchor_barrier_l57/doors/below_floor_boundary/_index|below_floor_boundary]]
   -- derivability below 3^k - 1 open at every level, on three fronts.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing
+  left only its harness there.
 
 **Next:**
 1. Front 1: build (or refute) a synthetic below-floor model at some

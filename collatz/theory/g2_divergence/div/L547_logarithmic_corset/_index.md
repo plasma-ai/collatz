@@ -142,8 +142,10 @@ reciprocal sum of clause (c)]].
 statement survived the independent fresh-context adversarial pass recorded
 below. Freshly
 derived here from in-tree claims only — no external warrant is spent or
-inherited. L329, L330, L335, and L343 all stand at tier 1, and with its own row
-independently verified this claim stands at tier 1 too.
+inherited. L343 stands at tier 1; L329, L330, and L335 read tier 0 in the live
+ledger (lowered for want of a retained record of their own; at 6c1c2eefb they
+read tier 1) and are consumed at the standing on their own cards; with its own
+row independently verified this claim stands at tier 1 on its own record.
 
 **Tier 1.**  The commissioning manager graded the contract-complete report of
 the isolated fresh-context verifier (label `verify_l547`) against the whole
@@ -159,10 +161,10 @@ The report verdict is **refutation-failed**, and the commissioner grades
 the report **pass**.  The adopted independent harness is preserved at
 [[theory/g2_divergence/div/L547_logarithmic_corset/evidence/verify/_index|evidence/verify]].
 Clauses (c)--(e) consume L343(a)'s dwell cap and L343(b)'s hover ledger,
-and L329, L330 and L335 were already at tier 1; every consumed premise now
-stands at tier 1.  L343 is graded and promoted ahead of this row in the
-same filing, and that order is part of this record.  The whole row
-therefore holds at tier 1.
+and L329, L330 and L335 read tier 1 at that pin; every consumed premise
+stood at tier 1 at filing, L343 by the same filing's preceding grade.  L343
+is graded and promoted ahead of this row in the same filing, and that order
+is part of this record.  The whole row therefore holds at tier 1.
 
 ## Roadmap
 

@@ -108,7 +108,7 @@ statement: |
   (realized counterexamples exist; the claim page explains).
   [map: T, q = 3 committed domain; twin transport off-pole verbatim]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L332
 created: 2026-07-23T23:05:00Z
@@ -246,9 +246,15 @@ family is expelled from deep anchor structure at depth >= 17 —
 cascades terminate, so the deep horn's whole residue is one undercut
 event, handed to the ledger that prices it]].
 
-**Standing.** Proved, tier 1: survived the independent verification pass
-charged to refute it, its promotion recorded with the verdicts and
-folds executed; the argument
+**Standing.** Proved as repaired (DL-7's former parenthetical deleted);
+author-recorded (tier 0). This card describes an adversarial
+adjudication charged to refute the claim (verdict quoted as NOT
+REFUTED, with the DL-7 "equivalently" parenthetical proved false as
+worded); its two reviewer legs are retained under
+[[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/evidence/verify/_index|evidence/verify/]]
+as a harness without a report, grade or subject revision, so they
+confer no tier, and no promotion record is retained. The statement as
+repaired has not been the subject of a retained report. The argument
 is rewritten in full on
 [[theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_proof|_proof]].
 Machine evidence verifies the certificates and coefficient
@@ -293,6 +299,14 @@ are reconciled there.
   ledger
   [[theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index|L336]],
   which consumes only DL-0 through DL-5.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review of the
+  statement as repaired, naming its subject revision, paths and
+  verdict, graded by a separate grader, with the dependency L332
+  reading tier at least 1 at filing (it reads tier 0 in the live
+  ledger). The adjudication described in Standing has none; the
+  retained legs pin the DL-7 witnesses but are a harness, not a
+  report.
 - [ ] Engineered deep-anchor terrain, read at the ladder laws:
   [[research/wall/wallb/connector/theorem_dl_deep_horn_ladder_l334/doors/deep_anchor_terrain/_index|deep_anchor_terrain]].
 

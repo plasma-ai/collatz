@@ -46,7 +46,7 @@ statement: |
   empty of divergent orbits. [map: Syr for (1)-(2b); C for (3), via
   the bridge Lemma S of _proof.md]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L92
   - L29
@@ -164,31 +164,37 @@ positive orbit is Regime I, the crash stratum empty]].
 **Standing.** Proved by the self-contained composition in
 [_proof.md](_proof.md): the ingredient claims are consumed at their stated
 interfaces, the joins are re-derived in full, and the machine leg is green. The
-claim holds at tier 1: an independent fresh-context refutation review matched
-the filed statement to the registry row on every constant and clause (part (2b)
-verified as verbatim page-of-record content, not silent strengthening);
-re-derived every load-bearing step (both L92 identities by induction, the exact
-e-certificate chain, the Lemma-S anchored interleaving, the Step-5 trichotomy
-discharge); confirmed both evidence modes green with mutation probes convicting
-red and fast on the e-constant, identity-replay, p*, and band constants; and
-mounted original attacks (a 3.2-million-certificate fresh-region corridor sweep,
-a new band-persistence attack shape with worst run/p* = 0.0385, eight record
-climbers, and a p* second route by pure bisection) that failed to refute the
-claim. One evidence-tightness note stands: the corridor EXPONENT's teeth live in
-evidence leg 6's packing-range certification, not in the orbit-ride leg (any
-orbit reaching 1 has p far below the corridor scale, so a
-strictly-stronger-exponent mutant of leg 2 stays green by structural data slack;
-leg 6's constant is mutation-convicted). The review's harness is preserved
-verbatim as
-[[theory/g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/_index|verify]]
-evidence.
+claim is recorded by its author (tier 0). This card describes a fresh-context
+refutation review that matched the filed statement to the registry row on every
+constant and clause (part (2b) verified as verbatim page-of-record content, not
+silent strengthening); re-derived every load-bearing step (both L92 identities
+by induction, the exact e-certificate chain, the Lemma-S anchored interleaving,
+the Step-5 trichotomy discharge); confirmed both evidence modes green with
+mutation probes convicting red and fast on the e-constant, identity-replay, p*,
+and band constants; and mounted original attacks (a 3.2-million-certificate
+fresh-region corridor sweep, a new band-persistence attack shape with worst
+run/p* = 0.0385, eight record climbers, and a p* second route by pure bisection)
+that failed to refute the claim. One evidence-tightness note stands: the
+corridor EXPONENT's teeth live in evidence leg 6's packing-range certification,
+not in the orbit-ride leg (any orbit reaching 1 has p far below the corridor
+scale, so a strictly-stronger-exponent mutant of leg 2 stays green by structural
+data slack; leg 6's constant is mutation-convicted). The review's harness is
+retained verbatim under
+[[theory/g2_divergence/b1/L189_regime1_window_discrepancy/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade; no record of the review (subject
+revision, paths read, verdict, grade) is retained, so it confers no tier.
 
 ## Roadmap
 
 The delivered band kill, the corridor, the Regime-I consequence, the
-tier-1 scrutiny, and the L192 instrument extraction are folded into
-the standing prose. One note stands:
+described scrutiny, and the L192 instrument extraction are folded
+into the standing prose. The verification record and one note stand:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader. The review described in Standing has none; its retained
+  harness is a leg, not a report.
 - [ ] Evidence-tightness note stands: the corridor EXPONENT's
   mutation teeth live in evidence leg 6's packing-range
   certification, not in the orbit-ride leg (structural data slack).

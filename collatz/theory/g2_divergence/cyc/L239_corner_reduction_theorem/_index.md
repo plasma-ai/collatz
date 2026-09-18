@@ -49,7 +49,7 @@ statement: |
   92 < 2^7. REDUCTION ONLY: no wedge point is removed; the corner
   remains open as the word-realization statement. [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L235
 created: 2026-07-23T23:20:00Z
@@ -116,9 +116,11 @@ its scope corollary the same k-uniform bound 2^ell <= |D| that W5
 derives]]. The citation swap this paragraph fences is therefore
 available: the section-2 lemmas can be swapped for citations without
 touching the theorem. The swap is not yet an upgrade -- the wall rows
-stand author-recorded (tier 0) while section 2 survived this claim's
-tier-1 refutation review, so the self-contained derivation currently
-carries the stronger warrant.
+stand author-recorded (tier 0), and so does this claim: section 2
+survived the fresh-context refutation review described under Standing,
+but that review left no retained report or grade, so neither side
+carries a warrant beyond its author's, and the self-contained
+derivation stays as the text the described review re-derived by hand.
 
 **Honesty: reduction only, and depth-blind.** Nothing here excludes
 any wedge point -- the theorem proves nothing about whether the
@@ -168,26 +170,30 @@ exclusion. The 1-bit conditional sharpening at the wedge-hybrid window
 is [[theory/g2_divergence/cyc/L240_one_bit_window_form/_index|L240]] (one-bit
 window form), which cites this claim as its base.
 
-The claim holds at tier 1: an independent fresh-context refutation review --
-fidelity verified against the row of record; every load-bearing step re-derived
-by hand (the W1-W6 engine lemmas including the v_0 = 1 rotation arithmetic, the
-C5 climb-product ceiling, all four Part-I equivalences with the (c)-form
-uniqueness pin and the in-window hypothesis carried through V_92 membership per
-the repaired-rigidity discipline, the Part-II drift bound, and the
-fundamental-period gcd argument), with depends_on [L235] only and no cycle; both
-evidence modes green with conservative interval snaps verified and five mutation
-probes convicting red and fast; the reduction-only and depth-blindness honesty,
-the not-consumed provenance fence, and the m <= 107 fence arithmetic all matched
-to the old record with the banned-token grep re-run clean; and five
+Author-recorded (tier 0). This card describes a fresh-context refutation review
+-- fidelity verified against the row of record; every load-bearing step
+re-derived by hand (the W1-W6 engine lemmas including the v_0 = 1 rotation
+arithmetic, the C5 climb-product ceiling, all four Part-I equivalences with the
+(c)-form uniqueness pin and the in-window hypothesis carried through V_92
+membership per the repaired-rigidity discipline, the Part-II drift bound, and
+the fundamental-period gcd argument), with depends_on [L235] only and no cycle;
+both evidence modes green with conservative interval snaps verified and five
+mutation probes convicting red and fast; the reduction-only and depth-blindness
+honesty, the not-consumed provenance fence, and the m <= 107 fence arithmetic
+all matched to the old record with the banned-token grep re-run clean; and five
 self-designed attacks -- every headline constant re-certified via the classic
 atanh route the evidence deliberately avoids, an own 186-quotient CF chain, an
 ORIGINAL end-to-end set-equality test of the Theorem E* iff chain at toy cells
 (which no filed leg runs), empirical Part-II threshold forcing with real
 sub-threshold drift observed and forced to zero at the ceiling, and an own twin
-walker with the exhaustive 3n-1 minima sweep -- failed to refute the claim, with
-zero precision findings. The review's harness is preserved verbatim as
-[[theory/g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/_index|verify]]
-evidence.
+walker with the exhaustive 3n-1 minima sweep -- that failed to refute the
+claim, with zero precision findings. The review's harness is retained verbatim
+under
+[[theory/g2_divergence/cyc/L239_corner_reduction_theorem/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade (no subject revision, verdict or
+grader is retained), so it confers no tier. Its one dependency,
+[[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]], reads
+tier 0 on the same ground.
 
 ## Roadmap
 
@@ -195,6 +201,11 @@ evidence.
   [[research/g2_divergence/cyc/corner_reduction_theorem_l239/doors/attack_general_m_fence/_index|attack_general_m_fence]]
   (dormant): the form-(c) bit-80 fence is sharp at m = 107 -- any general-m
   consumer or per-m family must respect the boundary.
+- [ ] Tier 1 needs a retained report under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) with a grade by a separate grader, reading L235 under part (e) of
+  the contract; the retained reviewer harness under `evidence/verify/` is a
+  leg, not a report.
 
 **Next:**
 1. The word engine now stands filed as
@@ -206,8 +217,9 @@ evidence.
    untouched. Sequence it with the wall rows' tier ladder: both list
    their verification passes as open, and this page's section-2
    re-derivation plus the 510-word exact battery are ready replay
-   material for those passes -- do not trade a tier-1-audited
-   derivation for tier-0 citations before the rows catch up.
+   material for those passes -- do not trade a derivation the described
+   review re-derived by hand for citations whose own passes are still
+   owed; all three rows read tier 0 until records are filed.
 2. Before any general-m family of these reductions is minted, walk
    [[research/g2_divergence/cyc/corner_reduction_theorem_l239/doors/attack_general_m_fence/_index|attack_general_m_fence]]:
    the fence boundary and the ceil(log2 m) threshold jump at powers of two

@@ -39,7 +39,7 @@ statement: |
   T, T_minus, S_W as model members; nothing here asserts anything
   about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L96, L97, L100, L49]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -142,36 +142,51 @@ in _proof.md: for the uniform-depth generation count the within-generation
 distinctness follows from injectivity of E and O alone, so the
 non-periodicity hypothesis is consumed only through the engine lineage's
 tree structure (and is what the KL-Count conversion is priced on); the
-hypothesis is retained exactly as pinned. The claim holds at tier 1:
-an independent fresh-context refutation review -- the filed
-statement matched to the row of record with every constant identical (rate
-certificates, c0 arithmetic, the ceiling chain, the rho* bracket and
-gap certificate, all application points) and the converted-constant
-caveat carried with an explicit not-claimed line, every load-bearing
-step re-derived by hand (the mod-9 doubling 6-cycle, O-birth tables in
-both gauges, all six +1 transfer inequalities' integer arithmetic, the
-gauge pullback intertwining, the generation/potential recursion,
-Step-3 floor chaining, and the KL-Count conversion including the
-small-x window closure), both evidence modes green with four mutation
-probes convicting in under a second, and an original attack
-(independent rho* isolation by exact-fraction bisection to 60
-halvings; an ADAPTIVE-adversary count recursion re-optimizing per
-vertex per depth, strictly stronger than the proof's static booking,
-holding at all depths to 64 in both gauges with worst margin 1.2513;
-and an end-to-end genuine-T integration of the real backward tree of
-u0 = 8 to depth 40, where transport, enablement, live-set predictions
-and s~ windows all match actual arithmetic) -- failed to refute the
+hypothesis is retained exactly as pinned. Author-recorded (tier 0):
+the retained evidence is the proof, the primary harness, and the
+reviewer's harness under
+[[theory/g2_divergence/bx/L95_level2_phase_engine/evidence/verify/_index|evidence/verify/]]
+-- a leg, not a report. This card describes a fresh-context
+refutation review -- the filed statement matched to the row of record
+with every constant identical (rate certificates, c0 arithmetic, the
+ceiling chain, the rho* bracket and gap certificate, all application
+points) and the converted-constant caveat carried with an explicit
+not-claimed line, every load-bearing step re-derived by hand (the
+mod-9 doubling 6-cycle, O-birth tables in both gauges, all six +1
+transfer inequalities' integer arithmetic, the gauge pullback
+intertwining, the generation/potential recursion, Step-3 floor
+chaining, and the KL-Count conversion including the small-x window
+closure), both evidence modes green with four mutation probes
+convicting in under a second, and an original attack (independent
+rho* isolation by exact-fraction bisection to 60 halvings; an
+ADAPTIVE-adversary count recursion re-optimizing per vertex per
+depth, strictly stronger than the proof's static booking, holding at
+all depths to 64 in both gauges with worst margin 1.2513; and an
+end-to-end genuine-T integration of the real backward tree of u0 = 8
+to depth 40, where transport, enablement, live-set predictions and
+s~ windows all match actual arithmetic) -- that failed to refute the
 claim. One cosmetic finding was folded in: the evidence's
 transfer-check labels now print the rate constants from the variables
 the comparison actually uses. The review's harness is preserved as
 the second-route check under
-[[theory/g2_divergence/bx/L95_level2_phase_engine/evidence/_index|evidence]].
+[[theory/g2_divergence/bx/L95_level2_phase_engine/evidence/_index|evidence]];
+no record of the review itself (revision, scope, verdict, grade) is
+retained, so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open: the delivered floor (within 0.001 of the
-proven level-2 ceiling) and its tier-1 scrutiny are folded into the
-standing prose; every further lift lives on the
+Nothing mathematical is open: the delivered floor (within 0.001 of
+the proven level-2 ceiling) and the described scrutiny are folded
+into the standing prose; every further lift lives on the
 deeper-level engines
 ([[theory/g2_divergence/bx/L103_level3_phase_engine/_index|L103]] and
 [[theory/g2_divergence/bx/L130_windowed_level3_engine/_index|L130]]).
+The verification record remains:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  premises L96, L97, L100 and L49 reading tier at least 1 at filing
+  (all four read tier 0 in the live ledger). The review described in
+  Standing has none; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.

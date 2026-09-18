@@ -42,7 +42,7 @@ statement: |
   verified floor X_0 (Barina lineage), SdW 2005 Lemma 4 +
   Corollary 5, SdW 2005 Theorem 3(d) band ceiling. [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -176,44 +176,50 @@ floor; their exact prices are the firing table of
 [[theory/g2_divergence/cyc/L237_exact_firing_map/_index|L237]] (first rung
 X_fire(93) = 3682196883689853745429 ~ 1.56 X_0).
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement matched to the row of record
-in every load-bearing element (parametric floor, C7 band, rung
-inequality, the headline (92, 2^71 - 1) with q_37 and the K_ceil(92)
-bracket, the m = 93 non-firing ratio), both declared repairs (the
-strong best-approximation theorem proved on-page as Theorem BA, the
-degenerate CF-head convention) verified in the page's own prose, and
-the on-page pair-sum bound (Lemma CF1) recognized as a declared
-strengthening that retires an external pin; every load-bearing step
-re-derived hostilely (Lemma CF1's residue identity, the
-denominator-product induction, and pair-sum bracket; all four sign cases of
-Theorem BA, the opposite-sign case genuinely consuming residue
-alternation; the six-step chaining including the ceil-vs-nearest
-step and the min-to-min block shape); both evidence modes green
-with loud-fail interval design, real negative controls, and three
-mutation probes convicting red and fast; the doors and the
-word-class-exclusion-only scope audited against the old kill-test record; and
-an original second route sharing no series or code with the filed
-evidence (ln 2 by Mercator, own CF extraction and interval logic)
-reproducing the certified quotient ladder, the headline firing, the
-m = 93 non-firing, and the fire set {91, 92} on m = 91..140, plus
-two regions the filed evidence never exercises -- the
-floor-dimension bracket (Fire(2^69, 92) false, Fire(2^70, 92) true) and a
-Theorem BA battery at depth n = 9..13 with zero violations --
-failed to refute the claim. The review's one precision finding
-(the C7/C4 pins cited the 2005 printing where the consumed band
-figures are the v1.44 (2010) text's) is folded on this page and in
-[_proof.md](_proof.md) as they stand. The review's harness is
-preserved verbatim as
-[[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0). This card describes a fresh-context refutation
+review -- the statement matched to the row of record in every
+load-bearing element (parametric floor, C7 band, rung inequality, the
+headline (92, 2^71 - 1) with q_37 and the K_ceil(92) bracket, the m = 93
+non-firing ratio), both declared repairs (the strong best-approximation
+theorem proved on-page as Theorem BA, the degenerate CF-head convention)
+verified in the page's own prose, and the on-page pair-sum bound
+(Lemma CF1) recognized as a declared strengthening that retires an
+external pin; every load-bearing step re-derived hostilely (Lemma CF1's
+residue identity, the denominator-product induction, and pair-sum
+bracket; all four sign cases of Theorem BA, the opposite-sign case
+genuinely consuming residue alternation; the six-step chaining
+including the ceil-vs-nearest step and the min-to-min block shape);
+both evidence modes green with loud-fail interval design, real
+negative controls, and three mutation probes convicting red and fast;
+the doors and the word-class-exclusion-only scope audited against the
+old kill-test record; and an original second route sharing no series
+or code with the filed evidence (ln 2 by Mercator, own CF extraction
+and interval logic) reproducing the certified quotient ladder, the
+headline firing, the m = 93 non-firing, and the fire set {91, 92} on
+m = 91..140, plus two regions the filed evidence never exercises --
+the floor-dimension bracket (Fire(2^69, 92) false, Fire(2^70, 92)
+true) and a Theorem BA battery at depth n = 9..13 with zero
+violations -- that failed to refute the claim. The review's one
+precision finding (the C7/C4 pins cited the 2005 printing where the
+consumed band figures are the v1.44 (2010) text's) is folded on this
+page and in [_proof.md](_proof.md) as they stand. The review's
+harness is retained verbatim under
+[[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade (no subject revision,
+verdict or grader is retained), so it confers no tier.
 
 ## Roadmap
 
-Closed -- nothing open on this page; the mechanism delivers exactly
-the stated word-class exclusion, and its successor questions live on
-their own claims (the per-m firing prices are
+Nothing mathematical is open on this page; the mechanism delivers
+exactly the stated word-class exclusion, and its successor questions
+live on their own claims (the per-m firing prices are
 [[theory/g2_divergence/cyc/L237_exact_firing_map/_index|L237]]'s firing map).
+Open:
+
+- [ ] Tier 1 needs a retained report under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) with a grade by a separate grader; the retained reviewer
+  harness under `evidence/verify/` is a leg, not a report.
 
 ## Research
 

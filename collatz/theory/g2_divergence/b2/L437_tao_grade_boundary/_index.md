@@ -76,7 +76,7 @@ statement: |
   (arXiv 1909.03562) consumed in (alpha-3)/(alpha-4); nothing here
   asserts anything about the charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L433
   - L434
@@ -209,42 +209,59 @@ at o(log N)]].
 [_proof.md](_proof.md). The residual
 question -- whether the O(1)-slack tight class admits any divergent
 member at all -- lives as the open door in doors/, stated exactly with
-both faces and with what each kill lemma fails to cover. The claim
-holds at tier 1: an independent fresh-context refutation review --
-the row-less mint checked against its declared provenance clause by
-clause (all alpha and beta clauses, the Tight(h, K) definition, every
-constant including the absorption constants and the
-(17/10) log2 N - 9 floor), every load-bearing step re-derived by hand
-(the envelope, Ax4 forward-recursion well-definedness on rays, the
-monotone-f reduction, all three convention-bridge cases, the F/G-track
-transfers with positivity caps, the m-variant closed forms, the
-epsilon-corollary quantifier arithmetic, and all three beta legs
-including the level-index strict-increase argument and the budget
-clash) with both historical audit repairs confirmed folded in, both
-evidence modes green with four construction-corruption mutants
-convicting fast (the near-tautological index-conjugacy check confirmed
-backstopped by the bridge/CRT/kill checks), and an original attack
-(an independent enumeration-route construction of S_W(m) at the
-untested m in {4, 7, 12} -- the first even m ever exercised -- against
-the closed forms; the S* deviation floor at FULL depth
+both faces and with what each kill lemma fails to cover.
+Author-recorded (tier 0): no report, grade or verification record of
+an independent review of this claim is retained in this repository,
+so no tier is warranted; every declared premise (L433, L434, L435,
+L34, L35, L49, L32) is author-recorded as well, and the external Tao
+theorem consumed statement-grade in (alpha-3)/(alpha-4) is held as
+claims checked with proofs unverified, per the honesty section
+above. Described scrutiny, none of it with a retained record
+(revision, scope, verdict, grade): an independent fresh-context
+refutation review checked the row-less mint against its declared
+provenance clause by clause (all alpha and beta clauses, the
+Tight(h, K) definition, every constant including the absorption
+constants and the (17/10) log2 N - 9 floor), re-derived every
+load-bearing step by hand (the envelope, Ax4 forward-recursion
+well-definedness on rays, the monotone-f reduction, all three
+convention-bridge cases, the F/G-track transfers with positivity
+caps, the m-variant closed forms, the epsilon-corollary quantifier
+arithmetic, and all three beta legs including the level-index
+strict-increase argument and the budget clash) with both historical
+audit repairs confirmed folded in, ran both evidence modes green with
+four construction-corruption mutants convicting fast (the
+near-tautological index-conjugacy check confirmed backstopped by the
+bridge/CRT/kill checks), and mounted an original attack (an
+independent enumeration-route construction of S_W(m) at the untested
+m in {4, 7, 12} -- the first even m ever exercised -- against the
+closed forms; the S* deviation floor at FULL depth
 k = ceil(log2 N) = 20 at N = 10^6 where the filed evidence caps at
 k = 9; the beta-2 kill for the nontrivial word (1,1,0) with the
 proof's explicit constants; and the convention bridge exhaustive to
-n <= 20000, ten times the evidence's horizon) -- failed to refute the
-claim. One finding was folded in: `depends_on` now records
-consumption, not motivation -- L32 added (the statement's setting; the
-sibling pages all list it), L33 and L436 removed (respectively never
-consumed, and consumed only as the design-note analogy the prose above
-still names in place). The filed evidence carries no in-file negative
-controls; the review's four external mutants proved its teeth, and
-its harness is preserved as the second-route check under
-[[theory/g2_divergence/b2/L437_tao_grade_boundary/evidence/_index|evidence]].
+n <= 20000, ten times the evidence's horizon) that failed to refute
+the claim. One finding of that review was folded in: `depends_on`
+records consumption, not motivation -- L32 added (the statement's
+setting; the sibling pages all list it), L33 and L436 removed
+(respectively never consumed, and consumed only as the design-note
+analogy the prose above still names in place); the edit has no
+retained ruling record and stands author-recorded with the rest of
+the card. The filed evidence carries no in-file negative controls;
+the review's four external mutants proved its teeth, and its harness
+is retained (with a three-line quick gate added on filing) under
+[[theory/g2_divergence/b2/L437_tao_grade_boundary/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg without a report or grade; it confers no tier.
 
 ## Roadmap
 
-The delivered two-direction boundary and its tier-1 scrutiny are
-folded into the standing prose. The door:
+The delivered two-direction boundary and the described scrutiny are
+folded into the standing prose. The record still owed, then the door:
 
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
+  subject revision and paths, an independent fresh-context reviewer's
+  report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer; the review this card
+  recounts as history left only its harness there, a leg, not a
+  report.
 - [ ] Does the O(1)-slack tight class admit ANY divergent member? Two faces
   neither kill lemma covers --
   [[research/g2_divergence/b2/tao_grade_boundary_l437/doors/tight_class_remainder/_index|tight_class_remainder]].

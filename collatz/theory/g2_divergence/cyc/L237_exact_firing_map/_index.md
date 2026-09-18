@@ -51,7 +51,7 @@ statement: |
   per m in floor currency and removes no wedge cell at any floor.
   [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L235
 created: 2026-07-23T22:50:00Z
@@ -152,35 +152,36 @@ the pinned band form -- the strategic reading (floor currency, cascade
 procurement) adds no mathematical content beyond the table and the
 step-function structure.
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement matched to the row of record
-(the closed form, strict monotonicity, the certified 50-row table,
-the fire sets at X_0 and the cascade X*, the ratio and bracket
-figures, and the ladder integer settled as the convergent q_39),
-with the old display-constant fix verified carried; the proof
-re-derived hostilely (both directions of the closed-form
-equivalence via strict pair-sum increase and n_req minimality, the
-never-a-tie irrationality argument, and the declared monotonicity
-repair -- the ceil-gap argument -- confirmed genuinely needed and
-genuinely working), plus an internal-consistency spot proof
-recovering the L235 headline integer through the a_37 = 1
-coincidence exactly where it must resurface; both evidence modes
-green with three mutation probes convicting red and fast; the doors
-and conservative-pricing honesty checked against the old record
-with the filed table identical row-for-row on all sampled anchors;
-and an original attack with its own series, CF, and mechanism --
-recomputing the entire 50-row table independently, an
-own-both-sides battery on all 50 rows, an untested-region extension
-to m = 141..160 confirming the structure is no tabulation artifact,
-the plateau increment law verified exactly, and X_fire(92)
-bracketed in (2^69, 2^70) -- failed to refute the claim. The
-review's one precision finding (a _proof.md display slip: the
-monotonicity bound cited s_1 = 2 where s_1 = 3 and it is s_0 that
-equals 2; the chain holds a fortiori) is folded in
-[_proof.md](_proof.md) as it stands. The review's harness is
-preserved verbatim as
-[[theory/g2_divergence/cyc/L237_exact_firing_map/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0). This card describes a fresh-context refutation
+review -- the statement matched to the row of record (the closed form,
+strict monotonicity, the certified 50-row table, the fire sets at X_0
+and the cascade X*, the ratio and bracket figures, and the ladder
+integer settled as the convergent q_39), with the old display-constant
+fix verified carried; the proof re-derived hostilely (both directions of
+the closed-form equivalence via strict pair-sum increase and n_req
+minimality, the never-a-tie irrationality argument, and the declared
+monotonicity repair -- the ceil-gap argument -- confirmed genuinely
+needed and genuinely working), plus an internal-consistency spot proof
+recovering the L235 headline integer through the a_37 = 1 coincidence
+exactly where it must resurface; both evidence modes green with three
+mutation probes convicting red and fast; the doors and
+conservative-pricing honesty checked against the old record with the
+filed table identical row-for-row on all sampled anchors; and an
+original attack with its own series, CF, and mechanism -- recomputing
+the entire 50-row table independently, an own-both-sides battery on all
+50 rows, an untested-region extension to m = 141..160 confirming the
+structure is no tabulation artifact, the plateau increment law verified
+exactly, and X_fire(92) bracketed in (2^69, 2^70) -- that failed to
+refute the claim. The review's one precision finding (a _proof.md
+display slip: the monotonicity bound cited s_1 = 2 where s_1 = 3 and it
+is s_0 that equals 2; the chain holds a fortiori) is folded in
+[_proof.md](_proof.md) as it stands. The review's harness is retained
+verbatim under
+[[theory/g2_divergence/cyc/L237_exact_firing_map/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade (no subject revision,
+verdict or grader is retained), so it confers no tier.
+[[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]],
+its one dependency, reads tier 0 on the same ground.
 
 ## Roadmap
 
@@ -192,6 +193,11 @@ evidence.
   [[research/g2_divergence/cyc/exact_firing_map_l237/doors/closed_form_direct_equivalence/_index|closed_form_direct_equivalence]]
   (dormant): the recorded audit angle on the double equivalence, instance-closed
   on all 50 rows by two independent code paths.
+- [ ] Tier 1 needs a retained report under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) with a grade by a separate grader, reading L235 under part (e) of
+  the contract; the retained reviewer harness under `evidence/verify/` is a
+  leg, not a report.
 
 **Next:**
 1. Push

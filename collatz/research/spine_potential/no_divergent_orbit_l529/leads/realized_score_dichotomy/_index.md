@@ -26,7 +26,7 @@ updated: 2026-09-05T00:54:50Z
 **Lead, tier 0 (author-recorded). The composition has been
 independently re-derived and machine-checked (600,000 fresh exact orbit
 clocks; mutation controls firing) — probe evidence, never a tier.** Held inputs cited at live standing:
-L683 (FLOOR, tier 2), L146(P3)/L147(c) (tier 1), L601/L685 tape frames
+L683 (FLOOR, tier 2), L146(P3)/L147(c) (tier 0), L601/L685 tape frames
 (tier 0, cited as leads). The score/summability CORE of this page is not
 novel on this tree: it already lives in
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/floor_forced_word_law/_index|floor_forced_word_law]]
@@ -44,7 +44,7 @@ identity m_N := x_N 2^N 3^(-O_N) = n + S_N = n Prod_{odd k<N}
 (1 + 1/(3 x_k)): every positive integer seed satisfies exactly one of
 
 - (HOME) theta_N -> -infinity linearly; the orbit is eventually
-  periodic; the side is forced by L147(c) (tier 1) -- 2^p > 3^r on any
+  periodic; the side is forced by L147(c) (tier 0) -- 2^p > 3^r on any
   plus cycle -- and independently by deposit positivity read on the
   self-reading law's diagonal;
 - (ESC) theta_N -> +infinity AND Sigma_{odd k} 2^(-theta_k) < infinity;

@@ -45,7 +45,7 @@ statement: |
   the witnesses S_W(m) are the two-track members of L49; nothing
   is asserted about the genuine map or the genuine bad set]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L49, L32]
 created: 2026-07-23T21:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -143,33 +143,47 @@ construction and its machine verification; this claim rises only
 with it) and
 [[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]] (the class-A
 interface, Ax1-Ax3, and the derived Terras/Korec-type statistics
-named in (iii)). The claim holds at tier 1: an independent
-fresh-context refutation review -- statement fidelity against the
-row (constants, uniform C2 = 2, quantifier order, the per-member
-constants discipline in (iii)), the two-line uniformity
-contradiction and the Abel-summation reduction (lower log density
-from lower natural density) re-derived exactly, the
-no-evidence-by-design structure checked against the corpus law with
-the cited L49 subtree green as it stands, and an original attack
-(an end-to-end RE-IMPLEMENTATION of S_W(m) from this page's filed
-construction prose alone, not L49's code, at m = 3, 4 on [1, 40000]:
-exact track partition and phi inverses, literal Ax-P, planted cycle
-verified, bad set by direct orbit simulation, C2 = 2 discrepancy
-checked at block-unaligned offsets with worst deviation 1.625) --
-failed to refute the claim. The review also discharged the flagged
+named in (iii)). Author-recorded (tier 0): the retained evidence is
+the inference layer in [_proof.md](_proof.md), the cited L49
+subtree, and the reviewer's re-implementation harness under
+[[theory/g2_divergence/bx/L71_counting_grade_nogo/evidence/verify/_index|evidence/verify/]]
+-- a leg, not a report. This card describes a fresh-context
+refutation review -- statement fidelity against the row (constants,
+uniform C2 = 2, quantifier order, the per-member constants
+discipline in (iii)), the two-line uniformity contradiction and the
+Abel-summation reduction (lower log density from lower natural
+density) re-derived exactly, the no-evidence-by-design structure
+checked against the corpus law with the cited L49 subtree green as
+it stands, and an original attack (an end-to-end RE-IMPLEMENTATION
+of S_W(m) from this page's filed construction prose alone, not
+L49's code, at m = 3, 4 on [1, 40000]: exact track partition and
+phi inverses, literal Ax-P, planted cycle verified, bad set by
+direct orbit simulation, C2 = 2 discrepancy checked at
+block-unaligned offsets with worst deviation 1.625) -- that failed
+to refute the claim. The review also discharged the flagged
 L71<->L49 constants-reconciliation duty: the interface HOLDS as
 filed, with the row-level 1 - 1/m (here) vs 1 - 1/(2m) (L49) floor
 difference a genuine a-fortiori weakening declared on both pages,
 C1 = 11m untouched, and measured bad densities landing exactly on
-the 1 - 1/(2m) floor. The re-implementation is preserved as the
-second-route check under
+the 1 - 1/(2m) floor. No record of that review (revision, scope,
+verdict, grade) is retained, so it confers no tier. The
+re-implementation is preserved as the second-route check under
 [[theory/g2_divergence/bx/L71_counting_grade_nogo/evidence/_index|evidence]] --
 it would catch any silent constant or construction drift between the
 two pages.
 
 ## Roadmap
 
-Closed -- nothing open: a retype whose mathematical load is L49's
-(further work lands there), with the delivered inference layer, the
-tier-1 scrutiny, and the reconciled L71<->L49 constants interface
-folded into the standing prose.
+Nothing mathematical is open: a retype whose mathematical load is
+L49's (further work lands there), with the delivered inference
+layer, the described scrutiny, and the reconciled L71<->L49
+constants interface folded into the standing prose. The
+verification record remains:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming
+  its subject revision, paths and verdict, graded by a separate
+  grader, with the premises L49 and L32 reading tier at least 1 at
+  filing (both read tier 0 in the live ledger). The review
+  described in Standing has none; the retained reviewer harness
+  under `evidence/verify/` is a leg, not a report.

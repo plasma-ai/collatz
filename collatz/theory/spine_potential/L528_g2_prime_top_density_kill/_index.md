@@ -99,7 +99,7 @@ corpus it names]].
 - [ ]
   [[research/spine_potential/g2_prime_top_density_kill_l528/doors/div_ks_mass/_index|div_ks_mass]]
   (DIV face): superseded -- the DIV face closes on the composition of L683
-  (tier 2) with L325(e) (tier 1), recorded at
+  (tier 2) with L325(e) (tier 0), recorded at
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]],
   whose statement still owes a claim card; the KS-mass composite is no longer
   needed for this face, and its mathematics stays recorded on the door.
@@ -145,7 +145,7 @@ has independent verification at tier 1.
 **Next:**
 
 1. The live DIV-side obligation is the unsplit {Div∧H2}=∅, equivalently
-   PF-H2-minus (item 2): L683 (tier 2) with L325(e) (tier 1) gives that
+   PF-H2-minus (item 2): L683 (tier 2) with L325(e) (tier 0) gives that
    every divergent orbit is never cofinally tame, so the cofinally-tame DIV
    face {Div∧CT∧H2}=∅ is closed and the floor is held. The H2 cap
    SC_HIRC(V, W+1) is therefore no longer an obligation of this face --

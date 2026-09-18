@@ -67,7 +67,7 @@ statement: |
   consequences ride the negation transport (L16).
   [map: T_eps (3n+-1) shortcut; witness native at eps = -1]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15, L16, L88]
 created: 2026-07-23T22:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -179,33 +179,35 @@ re-verification of every hypothesis (section 4), and the mirror by
 the negation conjugation (section 5). All load-bearing computations
 are re-verified end to end by `evidence/main.py`.
 
-Holding at tier 1: an
-independent fresh-context refutation review -- the minted-id leg
-checked first (the on-page minting declaration names the bare-slug
-record honestly, both declared presentational repairs verified
-genuine, the old barrier clause verifiably absent and routed to
-L164 with no double-count), every load-bearing number matched to
-the statement of record with the two pinned witness JSONs
-byte-identical to the old committed certificates both signs, the
-whole proof re-derived hostilely (availability, lift spacing,
-partition, integer realization, the pushforward identity, all four
-steps of the steered-witness lemma, the R1 clauses including the
-primitive-root anchor, acyclicity via the Collatz-Wielandt
-direction valid on reducible nonnegative matrices, the mirror
-conjugation, and the +1 obstruction fencing modelhood to eps = -1;
-deps [L15, L16, L88] real and acyclic), both evidence modes green
-with five red-fast mutation probes, and an original from-scratch
-verifier sharing zero code with the evidence plus three probes (the
-integer-power decimal-bound certificate shown exactly tight -- the
-one-bit-weaker version fails; 0 of 54 admissible single-coordinate
-schedule swaps still certify lam with the pinned v, excluding any
-vacuous-check scenario; depth-14 unfolding beyond the evidence's
-12) -- failed to refute the claim. The review's one
-label-precision finding is applied (the prefix check's label
-now states its non-tautological content), and its from-scratch
-verifier is preserved verbatim as
-[[theory/g2_divergence/c2/L432_level4_steered_witness/evidence/verify/_index|verify]]
-evidence.
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review -- the minted-id leg checked first
+(the on-page minting declaration names the bare-slug record
+honestly, both declared presentational repairs verified genuine,
+the old barrier clause verifiably absent and routed to L164 with no
+double-count), every load-bearing number matched to the statement
+of record with the two pinned witness JSONs byte-identical to the
+old committed certificates both signs, the whole proof re-derived
+hostilely (availability, lift spacing, partition, integer
+realization, the pushforward identity, all four steps of the
+steered-witness lemma, the R1 clauses including the primitive-root
+anchor, acyclicity via the Collatz-Wielandt direction valid on
+reducible nonnegative matrices, the mirror conjugation, and the +1
+obstruction fencing modelhood to eps = -1; deps [L15, L16, L88]
+real and acyclic), both evidence modes green with five red-fast
+mutation probes, and an original from-scratch verifier sharing zero
+code with the evidence plus three probes (the integer-power
+decimal-bound certificate shown exactly tight -- the one-bit-weaker
+version fails; 0 of 54 admissible single-coordinate schedule swaps
+still certify lam with the pinned v, excluding any vacuous-check
+scenario; depth-14 unfolding beyond the evidence's 12) -- that
+failed to refute the claim. The review's one label-precision
+finding is applied (the prefix check's label now states its
+non-tautological content), and its from-scratch verifier is
+retained verbatim under
+[[theory/g2_divergence/c2/L432_level4_steered_witness/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg; no report, grade or other record of the review
+(revision, scope, verdict) is retained there, so it confers no
+tier.
 
 ## Roadmap
 
@@ -217,6 +219,10 @@ evidence.
   [[research/g2_divergence/c2/level4_steered_witness_l432/doors/plus_native_modelhood/_index|plus_native_modelhood]]
   -- dormant: the +1 size law breaks the size-floor induction, and the L16
   transport already carries every stated consequence.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision, paths
+  and verdict, graded by a separate grader. The review described in Standing
+  left only its harness there.
 
 **Next:**
 1. Attack the non_synthetic_witness route -- a true-system density

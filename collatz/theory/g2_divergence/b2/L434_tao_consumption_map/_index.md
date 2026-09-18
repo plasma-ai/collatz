@@ -59,7 +59,7 @@ statement: |
   normalization per L32; nothing here asserts anything about the
   charter map C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L433
   - L32
@@ -178,36 +178,50 @@ open doors ([GAP-FP] in first_passage_restart/, [IMPORT-CS] in
 character_sum_import/), each stated exactly, and any future attack on
 [GAP-FP] should re-pin [IMPORT-CS]'s quantifiers from the paper
 first. Nothing on this page asserts anything about the genuine bad
-set; class and model statements only. The claim holds at tier 1:
-an independent fresh-context refutation review -- T1-T4 confirmed
-faithful to the record row for row with the prior audit repairs baked
-in (the corrected T3 direction labels, the full-range Step-2
-dichotomy, the beta != 1 transfer rider on the import) and TaoCC
-asserted nowhere, the proof re-derived hostilely (T2's mod-3
-evaluation and pushforward, T3 both directions with the diagonal
-construction, T1 Step 1's gap-reversal identity verified term by
-term, Step 2's R-dichotomy, Step 3's Hoeffding constant and Bin/Geom
-duality, and Step 4's assembly -- whose filed constants are in fact
-tighter than the record's), both evidence modes green with all four
-mutation probes convicting fast, and an original attack (the one
-load-bearing bridge the shipped evidence did not machine-check --
-T1 Step 1's identity theta_m(T^k x) = F_m^beta(g_m..g_1) -- verified
-exhaustively over all anchored words k <= 14, m <= 5, beta in {1, 5}
-with zero exceptions; an exact full-law computation of
-TV(F_2^1, U) = 29/63 by an independent period-6 residue-class route,
-confirming the truncated table and certifying the 1/3 floor with
-zero truncation error; exact Bin/Geom duality to k <= 20; and
-rotation invariance across beta) -- failed to refute the claim. The
-review's two precision findings are folded in: the exact
-29/63 value is now pinned in the evidence beside the truncated
-table, and the review's Step-1 identity harness is preserved as
-second-route evidence.
+set; class and model statements only. Author-recorded (tier 0): no
+report, grade or verification record of an independent review of
+this claim is retained in this repository, so no tier is warranted;
+the consumed premises L433 and L32 are author-recorded as well.
+Described scrutiny, none of it with a retained record (revision,
+scope, verdict, grade): an independent fresh-context refutation
+review confirmed T1-T4 faithful to the record row for row with the
+prior audit repairs baked in (the corrected T3 direction labels, the
+full-range Step-2 dichotomy, the beta != 1 transfer rider on the
+import) and TaoCC asserted nowhere, re-derived the proof hostilely
+(T2's mod-3 evaluation and pushforward, T3 both directions with the
+diagonal construction, T1 Step 1's gap-reversal identity verified
+term by term, Step 2's R-dichotomy, Step 3's Hoeffding constant and
+Bin/Geom duality, and Step 4's assembly -- whose filed constants are
+in fact tighter than the record's), ran both evidence modes green
+with all four mutation probes convicting fast, and mounted an
+original attack (the one load-bearing bridge the shipped evidence did
+not machine-check -- T1 Step 1's identity
+theta_m(T^k x) = F_m^beta(g_m..g_1) -- verified exhaustively over all
+anchored words k <= 14, m <= 5, beta in {1, 5} with zero exceptions;
+an exact full-law computation of TV(F_2^1, U) = 29/63 by an
+independent period-6 residue-class route, confirming the truncated
+table and certifying the 1/3 floor with zero truncation error; exact
+Bin/Geom duality to k <= 20; and rotation invariance across beta)
+that failed to refute the claim. That review left only its Step-1
+identity harness, retained verbatim under
+[[theory/g2_divergence/b2/L434_tao_consumption_map/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg without a report or grade; it confers no tier. The
+review's two precision findings are folded in: the exact 29/63 value
+is now pinned in the evidence beside the truncated table, and the
+harness stands as second-route evidence.
 
 ## Roadmap
 
-The delivered T1-T4 and their tier-1 scrutiny are folded into the
-standing prose. The two named gaps, each a door:
+The delivered T1-T4 and the described scrutiny are folded into the
+standing prose. The record still owed, then the two named gaps, each
+a door:
 
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
+  subject revision and paths, an independent fresh-context reviewer's
+  report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer; the review this card
+  recounts as history left only its harness there, a leg, not a
+  report.
 - [ ] Prove the first-passage/restart implication at class level ([GAP-FP]) --
   [[research/g2_divergence/b2/tao_consumption_map_l434/doors/first_passage_restart/_index|first_passage_restart]].
 - [ ] Pin the character-sum decay import's quantifiers from Tao 2022 and settle

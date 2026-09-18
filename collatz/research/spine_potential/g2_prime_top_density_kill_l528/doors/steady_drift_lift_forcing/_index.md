@@ -224,4 +224,4 @@ on the plus lane by
 (tier 0), and no periodic-core answer extrapolates to the adaptive
 aperiodic bulk
 ([[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]]/[[theory/wall/wallb/d1/L261_cf_ladder/_index|L261]]'s
-honesty clauses; L260 tier 0, L261 tier 2).
+honesty clauses; L260 tier 0, L261 tier 0).

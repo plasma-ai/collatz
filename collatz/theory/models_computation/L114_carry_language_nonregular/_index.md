@@ -31,7 +31,7 @@ statement: |
   terminating construction — finite certificate chains are
   corroboration, not the proof. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T17:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -125,27 +125,32 @@ are dense in (0, 1], and the Myhill-Nerode assembly. Machine evidence green in
 quick and full modes: certified fooling chains at the six (m, C) cells (m in {3,
 5}; C in {1, 2, 4}), each with a complete pairwise separation matrix verified by
 independent integer walks at both b = +1 and b = -1 — all twelve (rig, C)
-combinations, including (5, -1). Holding at tier 1: an independent fresh-context
-verification pass, its code frozen before any author surface was read,
-certified live Nerode-class floors far beyond the shipped horizon by its own
-survival-interval calculus (backward recursion I(cs) = f_c^{-1}(I(s) cap [-C,
-C])) — at least 27/720/974 classes at (3, +-1) for C = 1/2/4 and 25/214/738 at
-(5, +-1), every certificate re-verified by a raw integer walker sharing no code
-with the builder, four planted mutations all caught — instantiated the proof
-mechanism at n = 60 with 1711/1711 separations per cell across all six (m, C)
-cells at both signs, rebuilt and re-verified the committed fooling families
+combinations, including (5, -1). Author-recorded (tier 0): the retained
+verification material is a reviewer harness — the verifier's survival-interval
+calculus `carry.py` and `l114_sweep.py`, kept verbatim, with the committer's
+gate wrapper `run.py` and a provenance note — under
+[[theory/models_computation/L114_carry_language_nonregular/evidence/verify/_index|evidence/verify/]]
+as a runnable leg without a report, grade or subject revision, so it confers no
+tier. This card describes the fresh-context verification pass whose calculus
+the leg preserves: the pass, its code frozen before any author surface was
+read, certified live Nerode-class floors far beyond the shipped horizon by that
+calculus (backward recursion I(cs) = f_c^{-1}(I(s) cap [-C, C])) — at least
+27/720/974 classes at (3, +-1) for C = 1/2/4 and 25/214/738 at (5, +-1), every
+certificate re-verified by a raw integer walker sharing no code with the
+builder, four planted mutations all caught — instantiated the proof mechanism
+at n = 60 with 1711/1711 separations per cell across all six (m, C) cells at
+both signs, rebuilt and re-verified the committed fooling families
 object-by-object without a break, re-derived every _proof.md lemma, probed
 strict-versus-nonstrict acceptance (zero equality events among 789,882 live
 prefixes to length 18), checked the Terras bridge semantically (exhaustive
 k <= 8, all four rigs), and re-derived the class boundary from the statement
-text; its interval-calculus machinery is preserved under
-[[theory/models_computation/L114_carry_language_nonregular/evidence/verify/_index|evidence/verify]].
-A fresh-context refutation program against the proof — lemma-by-lemma
+text. No record of that pass (revision, scope, verdict, grade) is retained. A
+fresh-context refutation program against the proof — lemma-by-lemma
 re-derivation, an independent third implementation, and extension of the
-mechanism beyond the shipped horizon — is recorded walled at the
+mechanism beyond the shipped horizon — is walled at the
 [[research/models_computation/carry_language_nonregular_l114/doors/refute_nonregularity/_index|refute_nonregularity]]
-door; the surviving open direction (beyond-regular exact tools for coverage at
-growing C) is the
+door (research narrative, not a verification record); the surviving open
+direction (beyond-regular exact tools for coverage at growing C) is the
 [[research/models_computation/carry_language_nonregular_l114/doors/nonregular_exact_tools/_index|nonregular_exact_tools]]
 door. No Lean declaration exists for this claim in this tree.
 
@@ -153,15 +158,19 @@ door. No Lean declaration exists for this claim in this tree.
 
 - [x] Proved for every rig (m in {3, 5}, b = +-1) and every fixed
   C >= 1 by the self-contained argument in [_proof.md](_proof.md);
-  holding at tier 1 (independent fresh-context review, code frozen
-  before any author surface was read, interval-calculus machinery
-  preserved as verify evidence).
+  author-recorded (tier 0), with the described fresh-context pass's
+  interval-calculus machinery preserved as verify evidence.
 - [x] Evidence green in quick and full modes: certified fooling
   chains at all twelve (rig, C) combinations with full pairwise
   separation matrices and mutation-falsifiability probes.
 - [x] Refutation program walled at
   [[research/models_computation/carry_language_nonregular_l114/doors/refute_nonregularity/_index|refute_nonregularity]]:
   every prong terminated in a re-derivation.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of an
+  independent fresh-context refutation review naming its subject revision,
+  paths and verdict, graded by a separate grader. The pass described in
+  Standing has none; the retained calculus and gate wrapper are a leg, not a
+  report.
 - [ ] Beyond-regular exact tools for coverage laws at carry budgets growing with
   depth — a program, not a result:
   [[research/models_computation/carry_language_nonregular_l114/doors/nonregular_exact_tools/_index|nonregular_exact_tools]].

@@ -96,7 +96,7 @@ eventually-always-hitting hits the countable-exception brick.
 **Sign-site (three named consumptions).** `t_j` is defined through
 `x_j^min + 1` — the −1-core commitment congruence at the augmented
 minimum; the display's positive terms `Γ_j > 0`, `+2^{−ρ_j}` are the
-plus deposit stream (L146 P3's oriented atom, tier 1); the cap side
+plus deposit stream (L146 P3's oriented atom, tier 0); the cap side
 consumes the bank `P_j ≥ 1`. The L34 ghost is answered by the cylinder
 itself: exactness plus integrality yields one residue class per
 prefix, hence the 2-adic seed and the (Φ, Z, t) stream — the ghost has

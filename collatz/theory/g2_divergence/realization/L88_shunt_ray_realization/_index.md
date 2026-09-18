@@ -34,7 +34,7 @@ statement: |
   enrichment-robust; synthetic ones are not.
   [map: T_eps shortcut, both signs]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L15]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -180,26 +180,28 @@ open enrichment question lives behind
 [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/rd_enriched_realization/_index|the
 R-d enrichment door]]. The value-equality half of the k >= 2 program is behind
 [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/stationary_value_equality/_index|the
-stationary-value-equality door]]. The claim holds at tier 1: an independent
-fresh-context refutation review matched the filed statement to the row (the
-explicit two-sided bounds inherited verbatim from the old proof page's theorem,
-the scope clause its recorded audit added carried in full); re-derived the model
-hostilely (Lemma 1 degeneration, the R3 size and class laws, the cap chain, the
-exact maxima both signs by hand, the lower-bound domination argument with its
-t >= 28 threshold, the (viii)-collision identity and both witnesses, and the
-load-bearing Remark-R2 bridge audited at its L15 source); confirmed both
-evidence modes green with five mutation probes, four convicting red and fast;
-and mounted original attacks (a fully independent census to 2^45 with the
-closed-form n(x) cross-checked at every event, count-bound stress, and an
-exhaustive class-0 gap sweep characterizing every sub-3 gap as a dyadic multiple
-of a forced collision) that failed to refute the claim. Two evidence findings
-are folded in: the tautological D_(i,2)-identity check is replaced by a
-two-E-step construction checked against the census, and the census event count
-is now pinned per mode (the review showed a halved census passed every
-quick-mode check; the quick pin at 2^24 closes it, with the independent census
-of the review's harness -- preserved as
-[[theory/g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/_index|verify]]
-evidence -- as the standing second route).
+stationary-value-equality door]]. The claim is recorded by its author (tier 0).
+This card describes a fresh-context refutation review that matched the filed
+statement to the row (the explicit two-sided bounds inherited verbatim from the
+old proof page's theorem, the scope clause an earlier audit added carried in
+full); re-derived the model hostilely (Lemma 1 degeneration, the R3 size and
+class laws, the cap chain, the exact maxima both signs by hand, the lower-bound
+domination argument with its t >= 28 threshold, the (viii)-collision identity
+and both witnesses, and the load-bearing Remark-R2 bridge audited at its L15
+source); confirmed both evidence modes green with five mutation probes, four
+convicting red and fast; and mounted original attacks (a fully independent
+census to 2^45 with the closed-form n(x) cross-checked at every event,
+count-bound stress, and an exhaustive class-0 gap sweep characterizing every
+sub-3 gap as a dyadic multiple of a forced collision) that failed to refute the
+claim. Two evidence findings are folded in: the tautological D_(i,2)-identity
+check is replaced by a two-E-step construction checked against the census, and
+the census event count is now pinned per mode (the review showed a halved census
+passed every quick-mode check; the quick pin at 2^24 closes it, with the
+independent census of the review's harness as the standing second route). That
+harness is retained under
+[[theory/g2_divergence/realization/L88_shunt_ray_realization/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg (one declared repair made on filing, everything else
+verbatim), without a report or grade, so it confers no tier.
 
 ## Roadmap
 
@@ -211,6 +213,10 @@ evidence -- as the standing second route).
   [[research/g2_divergence/realization/shunt_ray_realization_l88/doors/stationary_value_equality/_index|stationary_value_equality]]
   (gap R-b) -- gamma-model_k = gamma*_k for k >= 2; only the weak route is
   delivered.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict) and
+  a distinct grader's grade retained under `evidence/verify/`; the reviewer
+  harness retained there is a leg, not a report.
 
 **Next:**
 

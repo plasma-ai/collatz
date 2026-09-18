@@ -81,7 +81,7 @@ statement: |
   orbits priced through parity words; all certificates are exact
   integer compares]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-24T01:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -210,30 +210,39 @@ door carries the folded interface theorem's consequence -- escaping corridor
 walks must switch tight-cell words cofinally, making the census multiplicity
 data load-bearing for the corridor endgame.
 
-**Standing addendum (verification pass).** The claim holds at tier 1: an
-independent fresh-context refutation review -- the statement and both
-provenance-ridered appendices verified against the rows of record; every
-load-bearing step re-derived by hand (all E-certs, the killed-complement defect
-arithmetic in both directions, the literal-negation trichotomy, the aperiodicity
-syllogism with its pinned supplier, all five slack identities with the margin
-identity, and the appendix off-by-one and fixed-point integrality logic), with
-the full residue characterization honestly pinned rather than over-derived; both
-evidence modes green with negative controls on every E-cert and four mutation
-probes convicting red and fast; all four doors matched to the source face-audit
-record with the unexecuted (19, 30) rotation scan honestly declared; and four
-original attacks -- an independent e-oracle over all five rows, all 27 rotation
-constants of the (17, 27) floor word recomputed by affine-map composition (a
-different method than the closed-form sum), the rung profile rebuilt as a
-Christoffel word with an independent engine, and a firing-phase analysis showing
-the b0 = 60 kill fires at exactly the min-defect phase (so the replay is sound
-under the strictest per-alignment reading) -- failed to refute the claim. The
+**Standing addendum (verification pass).** Author-recorded (tier 0): no
+independent verification record (subject revision, paths, verdict, grade) is
+retained under `evidence/verify/`. This card describes an independent
+fresh-context refutation review -- the statement and both provenance-ridered
+appendices verified against the rows of record; every load-bearing step
+re-derived by hand (all E-certs, the killed-complement defect arithmetic in both
+directions, the literal-negation trichotomy, the aperiodicity syllogism with its
+pinned supplier, all five slack identities with the margin identity, and the
+appendix off-by-one and fixed-point integrality logic), with the full residue
+characterization honestly pinned rather than over-derived; both evidence modes
+green with negative controls on every E-cert and four mutation probes convicting
+red and fast; all four doors matched to the source face-audit record with the
+unexecuted (19, 30) rotation scan honestly declared; and four original attacks
+-- an independent e-oracle over all five rows, all 27 rotation constants of the
+(17, 27) floor word recomputed by affine-map composition (a different method
+than the closed-form sum), the rung profile rebuilt as a Christoffel word with
+an independent engine, and a firing-phase analysis showing the b0 = 60 kill
+fires at exactly the min-defect phase (so the replay is sound under the
+strictest per-alignment reading) -- as having failed to refute the claim. The
 review's two findings need no page change: the W2 flip controls are
 demonstrative but covered in practice through W1 (the verifier's own
 word-generator mutant convicts), and the empty depends_on across the z lane is
 the corpus-wide plain-text-pin convention for the wall suppliers, not a defect
-of this page. The review's harness is preserved verbatim as
+of this page. The review's harness is retained verbatim as
 [[theory/g2_divergence/z/L313_critical_line_residue_routing/evidence/verify/_index|verify]]
-evidence.
+evidence, a reviewer leg without a report or grade, so it confers no tier. A
+graded report alone could not put a tier-1 acceptance in force while a
+load-bearing wall supplier stands at tier 0: of the statement's plain-text
+pins, L261 stands at tier 2, while L260 (realizer rigidity, the aperiodicity
+step), L265 (the anchored kill and collar), L304 (the anchor) and L295 (the
+M = 2 corridor cell) stand at tier 0, and a grader decides under the
+dependency check which of these are load-bearing citations and which
+definitional material.
 
 ## Roadmap
 
@@ -250,6 +259,15 @@ evidence.
 - [ ]
   [[research/g2_divergence/z/critical_line_residue_routing_l313/doors/schedule_switching/_index|schedule_switching]]
   -- the dwell bound and the unexecuted (19, 30) rotation scan.
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, verdict)
+  and a distinct grader's grade retained under `evidence/verify/`; the
+  retained reviewer harness there is a leg, not a report, and the acceptance
+  is in force only once the tier-0 wall suppliers the statement pins -- L260
+  (realizer rigidity, the aperiodicity step), L265 (the anchored kill and
+  collar), L304 (the anchor) and L295 (the M = 2 corridor cell) -- stand at
+  tier 1 or above wherever a grader reads them as load-bearing citations
+  rather than definitional material.
 
 **Next:**
 

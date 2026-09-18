@@ -110,7 +110,7 @@ same `⌈3d/2⌉` ray, read as abstract sizes rather than anchor depths — dies
 class-wide at the backward-tree grade. The recorded mechanism is specific:
 the ghost doors page records "S\* fails the first backward-tree axiom at
 every ghost (**no ghost has preimages in the required geometry**)", and
-[[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]] (tier 1,
+[[theory/g2_divergence/bx/L96_backward_package_bx/_index|L96]] (tier 0,
 Krasikov–Lagarias) records "the ghost-ray member S\* fails BX1".
 
 **Proved, trivially, and it matters:** that mechanism cannot transfer.
@@ -154,7 +154,7 @@ proposed route; no affordability or existence statement follows.
 ## Standing disclosures
 
 Tier 0 throughout; no promotion of own work. Consumes L577, L578, L600,
-L601 (tier 0), L96 (tier 1) and L379/L30/L34 (tier 0, cited at their filed
+L601 (tier 0), L96 (tier 0) and L379/L30/L34 (tier 0, cited at their filed
 standing, L379 fenced to the hop identity). Does **not** consume NBT-Q, any L610
 numerical bound, or any L591 face. **No novelty is claimed:** L600/L601
 already own the obstruction class and its integrality address, the ray is

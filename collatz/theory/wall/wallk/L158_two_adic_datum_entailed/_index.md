@@ -193,7 +193,7 @@ doors are open; neither kill route has been exhibited.
   in N -- itself exponent arithmetic. The awaited fact stands
   recorded in-tree:
   [[theory/models_computation/L69_terras_coding_nonregular/_index|L69
-  (tier 1) records the exact order ord_{2^j}(3) = 2^{j-2} for
+  (tier 0) records the exact order ord_{2^j}(3) = 2^{j-2} for
   j >= 3 (LTE lift-sweep, re-derived exhaustively to j = 64 in its
   verification), so 3^N mod 2^k is purely periodic in N, with
   period 2^{k-2} for k >= 3 (periods 1 and 2 at k = 1, 2)]]; the

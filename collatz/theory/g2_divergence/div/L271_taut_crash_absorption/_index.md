@@ -39,7 +39,7 @@ statement: |
   {5, 7} is a T_{-1}-cycle, so 5 never reaches 1 -- while V_- = 3 is
   a certified basin bound at c = -1 and is maximal.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T22:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -190,33 +190,34 @@ statement is parametric in V throughout -- nothing is claimed past
 the certified watermarks quoted above, and the c = -1 parameter
 V_- = 3 keeps the statement sign-honest.
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- a clause-by-clause silent-drift hunt over
-all four parts that came up empty, the E4 rider and the
-V-certificate provenance verified faithfully carried with the
-honest no-sweep-rerun disclosure, and the LP-program disposition
-matched to the old record; the proof re-derived in full by hand
-(the 2-adic inversion with automatic oddness, the kappa in {1, 5}
-forcing, the mod-3 closed form at both signs, the one-step
-pullback and tail closure, the (5, 7) witness chain, and both
-corollaries' exact arithmetic); both evidence modes green with
-two mutation probes convicting red, fast, and precisely; all four
-door statuses verified against the record including run_cap's
-honest prose-judgment label; and an original five-leg attack --
-crash tables by brute enumeration (no inversion formula) over all
-odd n <= 2^22 at D <= 20 both signs, a c = -1 descent census to
-2^20 with failures exactly {5, 17}, both sweep-peak fingerprints
-recomputed independently, a fresh V = 2^20 descent certificate
-with absorption verified on 178 constructed large-n cases plus the
-never-tested prime V = 977, and the Corollary B cycle identity
-cross-checked against L172's realization table -- failed to refute
-the claim, with zero precision findings. The review's harness is
-preserved verbatim as
-[[theory/g2_divergence/div/L271_taut_crash_absorption/evidence/verify/_index|verify]]
-evidence.
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review that ran a clause-by-clause silent-drift hunt
+over all four parts, which came up empty, verified the E4 rider and the
+V-certificate provenance faithfully carried with the honest no-sweep-rerun
+disclosure, and matched the LP-program disposition to the old record;
+re-derived the proof in full by hand (the 2-adic inversion with automatic
+oddness, the kappa in {1, 5} forcing, the mod-3 closed form at both signs, the
+one-step pullback and tail closure, the (5, 7) witness chain, and both
+corollaries' exact arithmetic); found both evidence modes green with two
+mutation probes convicting red, fast, and precisely; verified all four door
+statuses against the record including run_cap's honest prose-judgment label;
+and mounted an original five-leg attack -- crash tables by brute enumeration
+(no inversion formula) over all odd n <= 2^22 at D <= 20 both signs, a c = -1
+descent census to 2^20 with failures exactly {5, 17}, both sweep-peak
+fingerprints recomputed independently, a fresh V = 2^20 descent certificate
+with absorption verified on 178 constructed large-n cases plus the never-tested
+prime V = 977, and the Corollary B cycle identity cross-checked against L172's
+realization table -- that failed to refute the claim, with zero precision
+findings. The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L271_taut_crash_absorption/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) graded by a separate grader; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/div/taut_crash_absorption_l271/doors/corridor_anchoring/_index|corridor_anchoring]]
   (open): the one recorded row shape that can kill, since it consumes

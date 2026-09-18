@@ -39,7 +39,7 @@ statement: |
   [map: the odd-step map n -> (q n + d)/2^{v_2(q n + d)} on odd
   positive integers, q = p an odd prime, d = +-1]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-24T01:45:00Z
 updated: 2026-09-05T00:54:50Z
@@ -136,28 +136,33 @@ L169 as the kernel identity of its record calculus: the exact window
 dependence that turns per-position residue measurements into a cocycle
 over the letter process, p-generically across three drivers]].
 
-**Standing addendum (verification pass).** The claim holds at tier 1: an
-independent fresh-context refutation review -- the statement verified against
-the row of record; the proof re-derived by hand BEFORE reading the filed pages
-(the telescoped identity induction, the mod-p^j truncation, the unit division,
-the recursion as reduced defining relation, the washout as homogeneous solution,
-and the excluded atom by exact p-valuation), finding the filed _proof.md to be
-that derivation exactly, with depends_on honestly empty; both evidence modes
-green with sharp can-fail legs (washout non-convergence before index j, in-group
-a_k variation, 1-letter insufficiency, the excluded atom hit by a negative
-control) and three mutation probes convicting red and fast; the thin door set
-consistent with the row and the measured-context block scrupulously fenced; and
-an original fresh-implementation attack sharing no code with the evidence --
-200-bit random seeds across all three drivers, engineered giant letters with v_2
-up to 40 stressing the 2^{-gap} inverses far beyond natural sizes, and abstract
-letter words with no integers behind them confirming the clause-(c)
-well-definedness reading -- failed to refute the claim, with zero precision
-findings. The review's harness is preserved verbatim as
-[[theory/g2_divergence/div/L169_index_fixed_record_identity/evidence/verify/_index|verify]]
-evidence.
+**Standing addendum (verification pass).** The claim is recorded by its author
+(tier 0). This card describes a fresh-context refutation review that verified
+the statement against the row of record; re-derived the proof by hand BEFORE
+reading the filed pages (the telescoped identity induction, the mod-p^j
+truncation, the unit division, the recursion as reduced defining relation, the
+washout as homogeneous solution, and the excluded atom by exact p-valuation),
+finding the filed _proof.md to be that derivation exactly, with depends_on
+honestly empty; found both evidence modes green with sharp can-fail legs
+(washout non-convergence before index j, in-group a_k variation, 1-letter
+insufficiency, the excluded atom hit by a negative control) and three mutation
+probes convicting red and fast; found the thin door set consistent with the row
+and the measured-context block scrupulously fenced; and mounted an original
+fresh-implementation attack sharing no code with the evidence -- 200-bit random
+seeds across all three drivers, engineered giant letters with v_2 up to 40
+stressing the 2^{-gap} inverses far beyond natural sizes, and abstract letter
+words with no integers behind them confirming the clause-(c) well-definedness
+reading -- that failed to refute the claim, with zero precision findings. The
+review's harness is retained verbatim under
+[[theory/g2_divergence/div/L169_index_fixed_record_identity/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) graded by a separate grader; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port]]
   (open): mechanical ZMod (p^j) induction; one scaffolding covers L170 too.
@@ -171,7 +176,8 @@ evidence.
 1. Walk
    [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/lean_port/_index|lean_port]]:
    assessed straightforwardly mechanical, and the same scaffolding buys L170's
-   kernel leg -- the cheapest tier upgrade the card names.
+   kernel leg -- the cheapest kernel step the card names; a tier follows only
+   with the independent whole-statement fidelity audit.
 2. [[research/g2_divergence/div/index_fixed_record_identity_l169/doors/tail_kappa2_refinement/_index|tail_kappa2_refinement]]:
    the (pair-collision x window-sum) matrix that would test the
    block-length >= 2 correlation mechanism behind the recorded ~0.30 conditional

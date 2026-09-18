@@ -113,7 +113,7 @@ statement: |
   shortcut-form sign family T_eps; the shared tools package fixes
   the definitions]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T21:10:00Z
 updated: 2026-09-05T00:54:50Z
@@ -259,22 +259,24 @@ arithmetic throughout: the covariance and closure sign law on the full
 small-cycle inventory both signs, the margin identity, the conservativity and
 separator facts of the congruence leg, the integrality-floor crossover
 enclosures and flat-crossing vacuity, the floor-tracking verification on the
-pinned window data, and the calibration brackets). Holding at tier 1: an
-adversarial review failed to refute after a genuine attempt. One leg
-enumerated every T_eps cycle independently with LOUD cap semantics (an
-unresolved start aborts the sweep rather than being silently skipped), both eps
-and both signs to |x0| <= 400000 -- twice the evidence bound -- pinning the
-inventory {1} / {1, 5, 17} / {-1, -5, -17} / {-1} with the closure law, sign
-law, margin identity, and step-by-step covariance exact on every cycle, the
-mirror transport x -> -x cycle-by-cycle with identical (n, k, odd positions)
-hence identical words, and two planted mutants (the eps flip in the margin
-product; the rho-recursion flip at eps = -1) each detected -- preserved runnable
-as [evidence/verify/main.py](evidence/verify/main.py). A second leg rebuilt
-every W4 constant from the committed CSV bytes alone: exactly 42 MITM optima
-with the pinned group counts, both denominators recomputed as 2^n - 3^k (bit
-lengths 1530 and 24712), the exact-hit stratum empty, and the ratio-to-floor
-band endpoints inside the pinned brackets (0.0019, 0.0021) and (1.15, 1.17). A
-third leg -- the review's own design -- ran the page's reusable kill-test
+pinned window data, and the calibration brackets). Recorded by its author
+(tier 0). This card describes an adversarial review that failed to refute after
+a genuine attempt. One leg enumerated every T_eps cycle independently with LOUD
+cap semantics (an unresolved start aborts the sweep rather than being silently
+skipped), both eps and both signs to |x0| <= 400000 -- twice the evidence
+bound -- pinning the inventory {1} / {1, 5, 17} / {-1, -5, -17} / {-1} with the
+closure law, sign law, margin identity, and step-by-step covariance exact on
+every cycle, the mirror transport x -> -x cycle-by-cycle with identical (n, k,
+odd positions) hence identical words, and two planted mutants (the eps flip in
+the margin product; the rho-recursion flip at eps = -1) each detected --
+preserved runnable as [evidence/verify/main.py](evidence/verify/main.py), a
+reviewer harness without a report or grade, so it confers no tier. A second leg
+rebuilt every W4 constant from the committed CSV bytes alone: exactly 42 MITM
+optima with the pinned group counts, both denominators recomputed as 2^n - 3^k
+(bit lengths 1530 and 24712), the exact-hit stratum empty, and the
+ratio-to-floor band endpoints inside the pinned brackets (0.0019, 0.0021) and
+(1.15, 1.17). A third leg -- the review's own design -- ran the page's reusable
+kill-test
 against the page itself on the inventory to 200000: the absorption identity
 PROD(1 + eps/(3 y_i)) = 2^n/3^k exact on every cycle both eps, the face sandwich
 exact on positive cycles, closure-locality machine-witnessed (two partial
@@ -288,10 +290,14 @@ every K = k >= 1 (weaker-not-wrong; the proof's fence stands as filed). Review
 scope disclosed: the crossover/calibration integer-power certificates and the
 congruence-leg separator facts were exercised through this page's own 32 checks
 re-run green in both modes, not independently reimplemented; the three legs
-above plus full statement-and-proof re-derivation ground the verdict. The
-statement text was reworded to remove predecessor identifiers and stale
-standing glosses; its mathematical content is unchanged (see the
-verification record). Door:
+above plus full statement-and-proof re-derivation ground the review's verdict.
+No record of that review (revision, scope, verdict, grade) is retained; the
+second and third legs survive only in this description, and the harness page
+names no audited revision. The statement text was reworded to remove
+predecessor identifiers and stale standing glosses; its mathematical content
+is unchanged (see the rewording note on the
+[[theory/wall/sign_datum/L154_signed_term_stress_test/evidence/verify/_index|evidence/verify/]]
+page). Door:
 [[research/wall/sign_datum/signed_term_stress_test_l154/doors/open_input_families/_index|open_input_families]]
 (open).
 
@@ -302,11 +308,16 @@ verification record). Door:
   channel by channel), the three sub-closure unreadability
   survivals, the selector residual, and the certified calibration
   with both baselines reconciled.
-- [x] Holding at tier 1: the review's three legs (independent
+- [x] Described scrutiny: the review's three legs (independent
   cycle enumeration to twice the evidence bound, W4 constants
   rebuilt from the committed bytes, the page's own kill-test run
-  against itself) all green, one preserved runnable as a second
-  route.
+  against itself) all green, one preserved runnable as the reviewer
+  harness under `evidence/verify/`; no record of it is retained.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader.
+  The review described in Standing has none; the retained harness is
+  a leg, not a report.
 - [x] Machine evidence green in quick and full modes, exact
   arithmetic throughout.
 - [ ]

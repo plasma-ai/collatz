@@ -3,7 +3,7 @@ name: research/g2_divergence/div/supercritical_count_escape_l581/doors/h2_cap_di
 desc: |
   Door RETIRED TO INSURANCE post-FLOOR: SC_HIRC's object family
   (escaping germs with cofinal W-tameness) is EMPTY on divergent
-  orbits by L683 (tier 2) + L325(e) (tier 1), so the WITHOUT-FLOOR
+  orbits by L683 (tier 2) + L325(e) (tier 0), so the WITHOUT-FLOOR
   program survives only as insurance against L683's loss. The
   door's L581/SC_HIRC structure and dead-list bricks are
   FLOOR-independent (audited row by row); reopening condition:
@@ -29,7 +29,7 @@ this door with its brick, never re-walked.**
 **Post-FLOOR status (the retirement, with its bricks).** With
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] (tier 2) and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-(tier 1), every divergent orbit has, for every tail base and fixed
+(tier 0), every divergent orbit has, for every tail base and fixed
 width, only finitely many W-tame times — so this door's object family
 (escaping germs with CT_W) is EMPTY, and clause by clause: the SC_HIRC
 object is VACUOUS on divergent orbits; bar 1's eventual count cap holds
@@ -41,7 +41,7 @@ endpoint set is eventually empty; it was dropped, not constructively
 solved, and it must NOT reappear on the successor face under a new name
 (though it returns AIMED THE OTHER WAY as the residual's out (ii):
 forcing cofinal tameness on a divergent orbit would now contradict a
-tier-1 theorem); (RES)'s "escaping, cofinally W-tame" antecedent is
+tier-0 theorem); (RES)'s "escaping, cofinally W-tame" antecedent is
 empty. The windowed_minimum_bound program record's clause (ii) is
 vacuous and clause (iii) closes ONLY in the instantiated SC_HIRC scope
 — the detached all-pd-times reading stays open and lives on the
@@ -94,8 +94,8 @@ is carried by proof and the mechanism space is charted below.
    convergent-realizer battery (L582's completions), the creature
    (pure-coasting) witness, the twin one-liner (forcing fails
    vacuously at c = -1), the geometric-tower realizer; and the wall
-   separators are named at their standing (L260 tier 0, L261 tier 2, L321
-   tier 1).
+   separators are named at their standing (L260 tier 0, L261 tier 0, L321
+   tier 0).
 
 **The enemy space, charted (what a countermodel must survive).**
 Seed/gap-only excursion charges are dead as a family (the

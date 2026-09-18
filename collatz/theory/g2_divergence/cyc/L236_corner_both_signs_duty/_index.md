@@ -33,7 +33,7 @@ statement: |
   [1.28410754226e-22, 1.28410754227e-22], compared against
   1/(q_42 + q_43) with margin ratio ~ 23.35). [map: shortcut C]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L235
 created: 2026-07-23T22:40:00Z
@@ -130,43 +130,52 @@ unconditional-at-the-cell character is the
 content: this is the one place where the Diophantine corner analysis
 consumes nothing but continued-fraction arithmetic.
 
-The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement matched to the row of record
-(corner pair, both-signs-no-zeros duty, the eps43 hypothesis with
-its 23.35x margin, the m >= 2 fence sharpness via the twin mirror
-cells, and the a-fortiori-safe l_b >= 0 composition domain the
-record blessed), the depends_on = [L235] reading verified with the
-old L221 mention correctly classified as context; the three-step
-proof re-derived hostilely (positive-term forcing via CF1(i),
-no-zero forms by irrationality, and the all-upper contradiction
-through Theorem BA at n = 42 with the pair-sum bound) together with
-the ladder's internal consistency (a_43 = 1, q_44, the
-semiconvergent sum, and eps43's bracket placed between
-1/(q_43 + q_44) and 1/q_44 exactly as CF1 requires); both evidence
-modes green with corner-constant mutants convicting red and fast;
-the corrigendum-corrected values and sharpness section verified
+Author-recorded (tier 0). This card describes a fresh-context refutation
+review -- the statement matched to the row of record (corner pair,
+both-signs-no-zeros duty, the eps43 hypothesis with its 23.35x margin,
+the m >= 2 fence sharpness via the twin mirror cells, and the
+a-fortiori-safe l_b >= 0 composition domain the record blessed), the
+depends_on = [L235] reading verified with the old L221 mention correctly
+classified as context; the three-step proof re-derived hostilely
+(positive-term forcing via CF1(i), no-zero forms by irrationality, and
+the all-upper contradiction through Theorem BA at n = 42 with the
+pair-sum bound) together with the ladder's internal consistency
+(a_43 = 1, q_44, the semiconvergent sum, and eps43's bracket placed
+between 1/(q_43 + q_44) and 1/q_44 exactly as CF1 requires); both
+evidence modes green with corner-constant mutants convicting red and
+fast; the corrigendum-corrected values and sharpness section verified
 against the old kill-test record; and an original independent route
 (own series, own CF engine, own enumeration) reproducing the corner
-constants, brackets, chain, and margin, re-enumerating the toy
-battery with the count pinned at exactly 191, scanning 1635
-structured all-upper candidates below q_43 (none within eps43, with
-the BA floor covering all k < q_43), verifying the twin mirror
-cells by exact integer powers, and supplying the negative controls
-the evidence lacked -- explicit all-upper m = 2 witnesses at a
-generic cell and at the doubled corner, showing the duty genuinely
-fails off-corner, so the exact sum = q_43 is load-bearing -- failed
-to refute the claim. The review's one precision finding (the toy
-battery asserted count > 100 where a dropped stratum -- e.g. the
-sharpest m = 2 stratum -- would stay green) is folded in
-[evidence/](evidence/) as it stands: the count is pinned at exactly
-191. The review's harness is preserved verbatim as
-[[theory/g2_divergence/cyc/L236_corner_both_signs_duty/evidence/verify/_index|verify]]
-evidence.
+constants, brackets, chain, and margin, re-enumerating the toy battery
+with the count pinned at exactly 191, scanning 1635 structured
+all-upper candidates below q_43 (none within eps43, with the BA floor
+covering all k < q_43), verifying the twin mirror cells by exact
+integer powers, and supplying the negative controls the evidence
+lacked -- explicit all-upper m = 2 witnesses at a generic cell and at
+the doubled corner, showing the duty genuinely fails off-corner, so
+the exact sum = q_43 is load-bearing -- that failed to refute the
+claim. The review's one precision finding (the toy battery asserted
+count > 100 where a dropped stratum -- e.g. the sharpest m = 2
+stratum -- would stay green) is folded in [evidence/](evidence/) as it
+stands: the count is pinned at exactly 191. The review's harness is
+retained verbatim under
+[[theory/g2_divergence/cyc/L236_corner_both_signs_duty/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade (no subject revision,
+verdict or grader is retained), so it confers no tier.
+[[theory/g2_divergence/cyc/L235_theorem_ba_repaired_pin/_index|L235]],
+its one dependency, reads tier 0 on the same ground.
 
 ## Roadmap
 
-Closed -- nothing open; unconditional at its single cell by certified
-continued-fraction arithmetic, with the fence placement proved sharp.
+Nothing mathematical is open; unconditional at its single cell by
+certified continued-fraction arithmetic, with the fence placement proved
+sharp. Open:
+
+- [ ] Tier 1 needs a retained report under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) with a grade by a separate grader, reading L235 under part
+  (e) of the contract; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 
 ## Research
 

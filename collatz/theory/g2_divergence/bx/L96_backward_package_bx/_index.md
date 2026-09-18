@@ -57,7 +57,7 @@ statement: |
   systems T_b of L33; genuine T is (j, b) = (1, +1), T_minus is
   (1, -1), both in shortcut form]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L32, L33, L34]
 created: 2026-07-23T20:55:00Z
 updated: 2026-09-05T00:54:50Z
@@ -167,10 +167,13 @@ source treatment. The dependency edges
 [[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]], and
 [[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]] likewise
 enrich the old row's bare dependency note: all three are load-bearing
-in the statement as filed, and the edges record that honestly. The
-claim holds at tier 1: an independent fresh-context refutation
-review -- the filed statement matched clause by clause to the
-post-restoration row of record, the proof re-derived hostilely
+in the statement as filed, and the edges record that honestly.
+Author-recorded (tier 0): the retained evidence is the proof, the
+primary harness, and the reviewer's harness under
+[[theory/g2_divergence/bx/L96_backward_package_bx/evidence/verify/_index|evidence/verify/]]
+-- a leg, not a report. This card describes a fresh-context
+refutation review -- the filed statement matched clause by clause to
+the post-restoration row of record, the proof re-derived hostilely
 (Lemmas A/B/G/S, Theorem D's three injections including the window
 arithmetic and the enabled-class bijection count, the M+ threshold
 calibration with least enabled elements exactly (b + 3)/2, Lemma C's
@@ -182,14 +185,24 @@ stops at k = 2, both signs; the class-level C1-window form -- whose
 window arithmetic no shipped evidence exercised -- tested on a
 perturbed-size member at both the stated 2C1 and the tighter (4/3)C1
 windows, k <= 3; and a fresh unmixed j = 2 member with both offsets
-1 mod 3, where the threshold-converse holds exactly) -- failed to
-refute the claim.
+1 mod 3, where the threshold-converse holds exactly) -- that failed
+to refute the claim. The three attacks are preserved as the
+second-route check under `evidence/verify/`; no record of the review
+itself (revision, scope, verdict, grade) is retained, so it confers
+no tier.
 
 ## Roadmap
 
-The delivered package and its tier-1 scrutiny are folded into the
-standing prose. The door:
+The delivered package and the described scrutiny are folded into the
+standing prose. The verification record and the door:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  premises L32, L33 and L34 reading tier at least 1 at filing (all
+  three read tier 0 in the live ledger). The review described in
+  Standing has none; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ] The threshold-form package BX_R0 and the other half of the offset-class
   mixing question -- the dormant
   [[research/g2_divergence/bx/backward_package_bx_l96/doors/threshold_package/_index|threshold_package]]

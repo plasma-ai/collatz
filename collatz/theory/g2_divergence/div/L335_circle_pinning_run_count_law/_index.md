@@ -123,7 +123,7 @@ statement: |
   range. [map: T; odd points in Syracuse form; runs, dwell, and
   internal words per L329's setting]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
   - L329
@@ -248,33 +248,41 @@ widens the hover-kill criterion to any beta < 1]].
 is re-derived here in full; the statement matches the registry row
 of record for L335 with its riders kept.
 
-The claim holds at tier 1: an independent fresh-context refutation review --
-the statement compared clause-for-clause against the row AND the canonical
-source section (all display constants exact: the gap, the seven exception
-points, the tail closed forms, all four delta' values, the 13/12 certificate,
-the L*(j) bound), with all three row riders kept and the later-motion prose
-verified plain-text and consumed nowhere; every load-bearing step re-derived by
-hand (branch endpoints and the 1/4 gap, the unique seam preimage, gamma
-integrality with its v_2 = j+2 successor, the S_m collapse, the Lemma-T
-assembly, the exact Abel layer sum, the delta' recomputations, and the threshold
-at j + 1 >= 9), with no circularity (deps upstream; (f) supersedes L330(e) by
-improvement without consuming it); both evidence modes green with the census
-provenance honest and three mutation probes convicting red and fast; both doors
-honestly labeled (the EIM door a judgment kill with its reopen condition, not an
-overstated wall); and an original attack recounting by different methods -- an
-independent arc-endpoint itinerary census in exact rationals at j = 2..12, the
-law brute-forced on blocks outside the filed scan (j = 13, 14), a fresh
-18-digit-seed orbit form, and boundary probes at every even j <= 18 -- with zero
-true witnesses (the attack's lone probe failure was the verifier's own
-unconditional misreading of the in-block dichotomy fence, corrected on its side
-and recorded as confirmation that the fence is load-bearing) -- failed to refute
-the claim, with zero precision findings. The review's harness is preserved
-verbatim as
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify]]
-evidence.
+Author-recorded (tier 0): this card describes a fresh-context refutation
+review -- the statement compared clause-for-clause against the row AND the
+canonical source section (all display constants exact: the gap, the seven
+exception points, the tail closed forms, all four delta' values, the 13/12
+certificate, the L*(j) bound), with all three row riders kept and the
+later-motion prose verified plain-text and consumed nowhere; every load-bearing
+step re-derived by hand (branch endpoints and the 1/4 gap, the unique seam
+preimage, gamma integrality with its v_2 = j+2 successor, the S_m collapse, the
+Lemma-T assembly, the exact Abel layer sum, the delta' recomputations, and the
+threshold at j + 1 >= 9), with no circularity (deps upstream; (f) supersedes
+L330(e) by improvement without consuming it); both evidence modes green with
+the census provenance honest and three mutation probes convicting red and fast;
+both doors honestly labeled (the EIM door a judgment kill with its reopen
+condition, not an overstated wall); and an original attack recounting by
+different methods -- an independent arc-endpoint itinerary census in exact
+rationals at j = 2..12, the law brute-forced on blocks outside the filed scan
+(j = 13, 14), a fresh 18-digit-seed orbit form, and boundary probes at every
+even j <= 18 -- with zero true witnesses (the attack's lone probe failure was
+the verifier's own unconditional misreading of the in-block dichotomy fence,
+corrected on its side and recorded as confirmation that the fence is
+load-bearing) -- that failed to refute the claim, with zero precision findings.
+No report of that review (subject revision, paths, scope, verdict, independence
+section) and no grade by a distinct grader is retained, so the description
+confers no tier. The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, not a report; the standing rests on the proof and evidence
+named here and on that leg.
 
 ## Roadmap
 
+- [ ] Tier 1: an independent fresh-context refutation review under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's grade
+  retained under `evidence/verify/`; the retained reviewer harness there is a
+  leg, not a report.
 - [ ]
   [[research/g2_divergence/div/circle_pinning_run_count_law_l335/doors/saturation_occupancy_route/_index|saturation_occupancy_route]]
   (open): close the hover/occupancy channel from the depth dial; two named gaps

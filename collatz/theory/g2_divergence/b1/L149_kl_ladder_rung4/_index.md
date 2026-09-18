@@ -27,7 +27,7 @@ statement: |
   included, no exceptional roots, no averaging, no convergence
   input. [map: C]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L52, L40]
 created: 2026-07-23T21:50:00Z
 updated: 2026-09-05T00:54:50Z
@@ -214,11 +214,11 @@ L149 as the ladder's deepest built rung: the mod-81 system certifying
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md); machine evidence green in quick and full
-modes. Holding at tier 1: an independent fresh-context refutation
-review -- the filed statement matched digit-exact to the registry
-row of record
-with the depends_on repair (L52 joins L40, since the proof consumes
-L52's Lemma F verbatim) confirmed honest; every load-bearing step
+modes. The claim is recorded by its author (tier 0). This card
+describes a fresh-context refutation review -- the filed statement
+matched digit-exact to the registry row of record with the
+depends_on repair (L52 joins L40, since the proof consumes L52's
+Lemma F verbatim) confirmed honest; every load-bearing step
 re-derived hostilely (the D4 orbit structure with ord_81(4) = 27
 forcing the full index-2 subgroup, the G4 min-over-lifts semantics
 with all three mod-81 lifts checked fertile, the H4 base-and-seam
@@ -233,23 +233,32 @@ mutation probes convicting red and fast (a 1-ulp c_4 bump breaks the
 Step F arm); and an original independent recomputation -- every
 pinned constant parsed from the proof text, all 54 term tables
 re-derived from scratch, all margins recomputed exactly, and
-sup-weight frontier certification -- failed to refute the claim. The
-review's two precision findings are closed: the pinned-weight
-tightness remark in [_proof.md](_proof.md) now attributes its check to
-the review's harness, which verifies the pinned weights directly
-and certifies both frontier failures genuine at certified
-upper-bound weights (the primary harness's frontier controls are
-lower-bound one-sided, the same finding class recorded on L52); that
-harness is preserved verbatim as
-[[theory/g2_divergence/b1/L149_kl_ladder_rung4/evidence/verify/_index|verify]]
-evidence.
+sup-weight frontier certification -- that failed to refute the
+claim. The review's two precision findings are closed: the
+pinned-weight tightness remark in [_proof.md](_proof.md) now
+attributes its check to the review's harness, which verifies the
+pinned weights directly and certifies both frontier failures genuine
+at certified upper-bound weights (the primary harness's frontier
+controls are lower-bound one-sided, the same finding class recorded
+on L52). That harness is retained (verbatim except for three
+adjustments its page declares) under
+[[theory/g2_divergence/b1/L149_kl_ladder_rung4/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade; no record of the
+review (subject revision, paths read, verdict, grade) is retained,
+so it confers no tier.
 
 ## Roadmap
 
-The delivered rung and its tier-1 scrutiny (every pinned constant
-independently recomputed; the harness preserved as verify evidence)
-are folded into the standing prose. The doors:
+The delivered rung and the described scrutiny (every pinned constant
+independently recomputed; the harness retained as verify evidence)
+are folded into the standing prose. The verification record and the
+doors:
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader.
+  The review described in Standing has none; its retained harness is
+  a leg, not a report.
 - [ ]
   [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence/_index|rung_five_and_the_fence]]
   dormant: the k = 5 system is mechanical from this template but fenced by the

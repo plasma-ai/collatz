@@ -63,7 +63,7 @@ statement: |
   is convention-independent, so the chain-constant identification
   applies verbatim to the charter map's odd tree]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L14, L56]
 created: 2026-07-23T20:25:00Z
 updated: 2026-09-05T00:54:50Z
@@ -147,36 +147,44 @@ window dictionary that re-derives the signed-rig 12-cell table from
 the chain-constant machinery of the anchored-ray family]].
 
 **Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md). The claim holds at tier 1: an independent
-fresh-context refutation review --
-the filed statement diffed against the registry row of record (every
-row element carried, including the audit-sourced silent-zero case at
-m = 5, j = 2 and the named open item), every load-bearing step
-re-derived by hand (both branch constant recursions of the (a)
-induction, Lemma A in four steps with the negation transport
-identities and the involution set arithmetic, the (b) window
-equivalence with its uniqueness remark, the closed forms including all
-six m = 3 opening cells and the m = 5 flip, and the trichotomy logic),
-the insulation from the defective-as-stated deviation-table record
-confirmed genuine, both evidence modes green with the mutation probes
-convicting fast (the one probe that stays green -- the window's strict
-lower edge -- was investigated and graded semantically inert: no word
-constant sits on the window edge for any m <= 13, l <= 14), and an
-original attack (raw two-rig direct simulation at l = 15..20 beyond
-the filed direct leg, and a fresh-m sweep at m in {7, 9, 11, 13} where
-the shipped evidence exercises only m = 3, 5) -- failed to refute the
-claim. One precision finding was folded here: statement (d)'s
-full-claimed-range direct re-verification is discharged jointly by the primary
+[_proof.md](_proof.md). Recorded by its author (tier 0). This card
+describes a fresh-context refutation review -- the filed statement
+diffed against the registry row of record (every row element carried,
+including the audit-sourced silent-zero case at m = 5, j = 2 and the
+named open item), every load-bearing step re-derived by hand (both
+branch constant recursions of the (a) induction, Lemma A in four steps
+with the negation transport identities and the involution set
+arithmetic, the (b) window equivalence with its uniqueness remark, the
+closed forms including all six m = 3 opening cells and the m = 5 flip,
+and the trichotomy logic), the insulation from the defective-as-stated
+deviation-table record confirmed genuine, both evidence modes green
+with the mutation probes convicting fast (the one probe that stays
+green -- the window's strict lower edge -- was investigated and graded
+semantically inert: no word constant sits on the window edge for any m
+<= 13, l <= 14), and an original attack (raw two-rig direct simulation
+at l = 15..20 beyond the filed direct leg, and a fresh-m sweep at m in
+{7, 9, 11, 13} where the shipped evidence exercises only m = 3, 5) --
+that failed to refute the claim. One precision finding was folded
+here: statement (d)'s full-claimed-range direct re-verification is
+discharged jointly by the primary
 [[theory/g2_divergence/c1/L106_deviation_cell_derivation/evidence/_index|evidence]]
 (direct leg at l <= 14, honestly documented there) and the
-second-route harness preserved from the review (the full-range
-direct leg at l = 15..20 plus the fresh-m sweep).
+second-route harness preserved from the review (the full-range direct
+leg at l = 15..20 plus the fresh-m sweep), retained under
+[[theory/g2_divergence/c1/L106_deviation_cell_derivation/evidence/verify/_index|evidence/verify/]]
+with a one-line quick gate. That harness is a reviewer leg without a
+report or grade, so it confers no tier.
 
 ## Roadmap
 
 - [ ] The general column-closing law -- the claim's named open item, the
   [[research/g2_divergence/c1/deviation_cell_derivation_l106/doors/column_closing_law/_index|column_closing_law]]
   door.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the reviewer harness retained there is
+  a leg, not a report.
 
 **Next:**
 

@@ -66,7 +66,7 @@ run before any interpretation search is attempted; size-only covering
 families die on the constant-stride ghost outright (its record pairs are
 all consecutive sizes). The tropical limitedness toolbox does not import:
 value-function recognizability over a regular language fails at the
-integer-realizable carry language's non-regularity (L114/L69, tier 1).
+integer-realizable carry language's non-regularity (L114/L69, tier 0).
 
 **Sign-site.** Records exist only through the odd step's +1 carry;
 `W_depth` is the depth-descent identity verbatim (erase the +1 and the

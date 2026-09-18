@@ -76,7 +76,7 @@ statement: |
   Its exit at k = 120 is word-exit (the strip test fails on the
   upper side while the value is alive), not value death.
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-24T03:20:00Z
 updated: 2026-09-05T00:54:50Z
@@ -188,20 +188,37 @@ identity on random 40-bit orbits at q in {3, 5, 9} on both signs, both squeeze
 legs at every in-strip prefix time, the exhaustive and windowed twin cap scans
 with their pinned maxima and zero violations, the plus-side witness and its
 twin-side absence, the cycle drift and word-exit mechanics, width monotonicity,
-and a negative control on a poisoned survival claim. The
+and a negative control on a poisoned survival claim. Author-recorded (tier 0).
+The two second-route legs retained under
+[[theory/wall/strips/L321_twin_strip_finiteness/evidence/verify/_index|evidence/verify/]]
+(the uncapped scans that re-prove every pinned survival maximum as a true
+maximum, and the literal reading of the rational strip test that convicted a
+base-3 hardwiring defect at q = 5, since repaired in the statement) were written
+during an adversarial adjudication of an earlier text of this statement, which
+that page describes as returning NOT REFUTED with those two findings; no report,
+subject revision or grade of that adjudication is retained, and the repaired
+statement was never the subject of a retained report, so the legs confer no
+tier. The
 [[research/wall/strips/twin_strip_finiteness_l321/doors/pinch_pipeline/_index|pinch_pipeline]]
 door records the walled route through periodic-core structure; the missing_floor
 door carries the face's open problem.
 
 ## Roadmap
 
-- [x] Proved at tier 1: the Lambda ledger, the twin cap with the
+- [x] Proved, author-recorded: the Lambda ledger, the twin cap with the
   certified chain 3^306 < 2^485, the general-q form (certified
   display constants at q in {3, 5, 9}), the +1 vacuity witness, and
   twin-cycle compliance, on [_proof.md](_proof.md).
 - [x] Machine evidence green in quick and full modes; the pinned
   survival maxima re-proved by the uncapped second-route scan
   (evidence/verify/).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review of the current
+  statement naming its subject revision, paths and verdict, graded by a
+  separate grader. The adjudication described there returned NOT REFUTED
+  on an earlier text of the statement and left no report, subject
+  revision or grade; its two legs are retained second-route checks, not
+  a report.
 - [x] The periodic-core pipeline is walled — the pinch class contains no
   periodic cores:
   [[research/wall/strips/twin_strip_finiteness_l321/doors/pinch_pipeline/_index|pinch_pipeline]].

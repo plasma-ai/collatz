@@ -35,7 +35,7 @@ statement: |
   no assertion for cousin step data, and no assertion about minimal
   sizes at odd k. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T16:30:00Z
 updated: 2026-09-05T00:54:50Z
@@ -134,19 +134,28 @@ at threshold boundaries, and at deep high-part members of every class at k = 16,
 18 — together closing the large-n comparator regime where exhaustion alone stops
 at 2^18), exact minimal counts at all nine even k, the M_c in {0, 1} census, and
 mutation probes (a bumped class threshold and a flipped comparator acceptance
-are both caught). Holding at tier 1: an independent fresh-context review
-rebuilt the complete DFA with a third comparator semantics and its own Moore
-minimization (even-k minimal counts match exactly, uniqueness making the
-agreement strong), computed the odd-k minimal table k = 1..17 — never computed
-before — whose non-Beatty levels exactly repeat the k-1 size, corroborating
+are both caught). Author-recorded at tier 0. An independent fresh-context review
+is described here as having rebuilt the complete DFA with a third comparator
+semantics and its own Moore minimization (even-k minimal counts match exactly,
+uniqueness making the agreement strong), computed the odd-k minimal table
+k = 1..17 — never computed before — whose non-Beatty levels exactly repeat the
+k-1 size, corroborating
 [[theory/models_computation/L21_fixed_level_obstruction/_index|L21]]'s dip-level law
 from the automaton side, verified DFA against a definitional oracle exhaustively
 per k, extended the M_c = 1 census to all k <= 18 including odd, and found the
 one regime thinner than the retired sampling (deep high-part members at
 k = 16/18), closing it with the all-classes deep-m grid that is now a permanent
-full-mode leg of this page's evidence. A refutation program against exactness —
-independent comparator semantics, independent minimization with a
-distinguishability certificate, boundary sweeps — is recorded walled at the
+full-mode leg of this page's evidence. The reviewer's second-route harness (the
+DFA rebuild, its minimization, the odd-k table, the exhaustive oracle, the
+straddling sweep, the M_c census and the hand k = 2 machine) is retained
+runnable under
+[[theory/models_computation/L20_dk_exactly_regular/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg; no report, grade or verification record of that review is
+retained in this repository, so it warrants no tier, and the claim stands as
+author-recorded until a record is filed under `evidence/verify/`. A refutation
+program against exactness — independent comparator semantics, independent
+minimization with a distinguishability certificate, boundary sweeps — is
+recorded walled at the
 [[research/models_computation/dk_exactly_regular_l20/doors/refute_exact_regularity/_index|refute_exact_regularity]]
 door. No Lean declaration exists for this claim in this tree.
 
@@ -155,10 +164,16 @@ door. No Lean declaration exists for this claim in this tree.
 - [x] Proved by the self-contained argument on [_proof.md](_proof.md)
   (prefix algebra, exact threshold form, per-class collapse, and the
   trie-plus-shared-comparator DFA with exact minimal counts).
-- [x] Tier 1: an independent fresh-context review rebuilt the DFA
-  with a third comparator semantics and its own minimization, and
-  closed the one thin regime (deep high-part members at k = 16, 18),
-  now a permanent full-mode evidence leg.
+- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
+  revision and paths, an independent fresh-context reviewer's report with its
+  restatement, attacks and verdict, and a grade by a grader distinct from author
+  and reviewer; the retained reviewer harness under `evidence/verify/` is a
+  leg, not a report.
+- [x] The described review rebuilt the DFA with a third comparator semantics
+  and its own minimization, retained as the reviewer harness under
+  `evidence/verify/`, and closed the one thin regime (deep high-part members
+  at k = 16, 18), now a permanent full-mode evidence leg — without a retained
+  record.
 - [x] Machine evidence green in quick and full modes with mutation probes;
   refutation program walled at
   [[research/models_computation/dk_exactly_regular_l20/doors/refute_exact_regularity/_index|refute_exact_regularity]].

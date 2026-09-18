@@ -48,7 +48,7 @@ statement: |
   final cap is load-bearing -- small-odd packings double far
   cheaper]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
 created: 2026-07-23T23:20:00Z
@@ -147,34 +147,35 @@ windows ninth-power expensive]].
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), with the doubling-price scope repair and the
 in-vivo corollary's relocation to evidence declared in the statement
-notes above. The claim holds at tier 1: an independent fresh-context
-refutation review -- the statement matched to the row of record
-including the repaired ">= 41" window scope, the free-packing/
-orbit-realizable separation, and the relocated sixth corollary;
-every load-bearing step re-derived hostilely (the m_i/m'_i closed
-forms, the sieve step through the k-1 -> k extension and the
-no-3-multiple case, both integral brackets, the alternating-series
-ln(10/9) bound, the banking constant 1919/1215 < 1.581, the count
-bound O <= (M-32)/3, the e-bracket fraction verified equal to the
-factorial sum plus tail, and the cube and 40th-power
-cross-multiplications down to 40 (135/136)^9/1.078 >= 34.7); both
-evidence modes green with a designed-teeth leg and four mutation
-probes convicting red and fast; the doors and the carried audit
-history checked against the old fence; and three original attacks
-(a fresh greedy recomputation of all extremal minima, a
-SHARPER-than-filed cap verification against certified lower
-brackets closing the ~1.1e-4 relative slack where a violation could
-have hidden, and a real-orbit window hunt -- all 14,681 maximal
-all->=41 windows over odd seeds below 60000 obey the ninth-power
-window cap, none violating the at-most-one-3-multiple hypothesis in
-vivo) -- failed to refute the claim. The review's
-evidence-tightness finding is folded in [evidence/](evidence/) as it stands:
-the cap legs now verify against the certified lower brackets
-(e_lo and 5389/5000 <= e^{3/40}), so the filed inequalities hold
-with genuine margin rather than up to bracket slack. The review's
-harness is preserved verbatim as
-[[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|verify]]
-evidence.
+notes above. The claim is recorded by its author (tier 0). This card
+describes a fresh-context refutation review that matched the statement to the
+row of record including the repaired ">= 41" window scope, the free-packing/
+orbit-realizable separation, and the relocated sixth corollary; re-derived
+every load-bearing step hostilely (the m_i/m'_i closed forms, the sieve step
+through the k-1 -> k extension and the no-3-multiple case, both integral
+brackets, the alternating-series ln(10/9) bound, the banking constant
+1919/1215 < 1.581, the count bound O <= (M-32)/3, the e-bracket fraction
+verified equal to the factorial sum plus tail, and the cube and 40th-power
+cross-multiplications down to 40 (135/136)^9/1.078 >= 34.7); found both
+evidence modes green with a designed-teeth leg and four mutation probes
+convicting red and fast; checked the doors and the carried audit history
+against the old fence; and mounted three original attacks (a fresh greedy
+recomputation of all extremal minima, a SHARPER-than-filed cap verification
+against certified lower brackets closing the ~1.1e-4 relative slack where a
+violation could have hidden, and a real-orbit window hunt -- all 14,681
+maximal all->=41 windows over odd seeds below 60000 obey the ninth-power
+window cap, none violating the at-most-one-3-multiple hypothesis in vivo) --
+that failed to refute the claim. The review's evidence-tightness finding is
+folded in [evidence/](evidence/) as it stands: the cap legs now verify against
+the certified lower brackets (e_lo and 5389/5000 <= e^{3/40}), so the filed
+inequalities hold with genuine margin rather than up to bracket slack. The
+review's harness is retained verbatim under
+[[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. The
+premise
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](b)
+is consumed at the standing on its own card: it reads tier 0 (lowered for want
+of a retained record of its own; at 6c1c2eefb it read tier 1).
 
 **Sharp-constant note (tier 0, kernel-anchored).** The filed GLOBAL CAP
 constant (10/9) e^{1/3} = 1.550680... is provably not sharp: the sharper
@@ -190,6 +191,10 @@ certification.
 
 ## Roadmap
 
+- [ ] Tier 1 needs a retained record under `evidence/verify/` of an
+  independent fresh-context refutation review (subject revision, paths,
+  verdict) graded by a separate grader; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 - [ ]
   [[research/g2_divergence/div/mod3_sieved_packing_cap_l326/doors/mod9_27_successor_sieve/_index|mod9_27_successor_sieve]]
   (dormant): successor-pair constraints at mod 9/27, never explored beyond the

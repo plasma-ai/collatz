@@ -55,7 +55,7 @@ statement: |
   T0; every bad set named here is model-internal (kind 3) -- the only
   statements about the genuine map are meta-statements about proofs]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L32
 created: 2026-07-23T20:50:00Z
@@ -206,36 +206,51 @@ of where G-orbits go). The no-go is scoped honestly: it kills proofs
 from Terras/Korec-grade statistics (+ Ax-P), not proofs consuming
 Tao-grade or backward-tree inputs (carried by the extension suites),
 and per the map convention it constrains nothing about the genuine
-(kind-2) bad set. The claim holds at tier 1: an independent
-fresh-context refutation review -- statement fidelity to the row of
-record confirmed including the post-correction items (the meta-corollary
-retyped via B_S with the degenerate-empty-fiber reading handled, part
-(e) at the tightened constant 1 - 1/(2m), whose declared strengthening
-was re-proved real: the S_W(m) construction delivers
-d(U_F) = (4m - 2)/4m exactly), every construction re-derived hostilely
-(Lemma T's induction, the displacement table g = (5n - r)/4, all four
-S_W Ax2 chains, all 16 h-offsets, the S_W(m) chains with
+(kind-2) bad set. Author-recorded (tier 0): no report, grade or
+verification record of an independent review of this claim is
+retained in this repository, so no tier is warranted; the consumed
+class definition L32 is author-recorded as well. Described scrutiny,
+none of it with a retained record (revision, scope, verdict, grade):
+an independent fresh-context refutation review confirmed statement
+fidelity to the row of record including the post-correction items
+(the meta-corollary retyped via B_S with the degenerate-empty-fiber
+reading handled, part (e) at the tightened constant 1 - 1/(2m), whose
+declared strengthening was re-proved real: the S_W(m) construction
+delivers d(U_F) = (4m - 2)/4m exactly), re-derived every construction
+hostilely (Lemma T's induction, the displacement table g = (5n - r)/4,
+all four S_W Ax2 chains, all 16 h-offsets, the S_W(m) chains with
 lambda(4m - 2) = 4m, the exact-initial-intervals Ax3 cancellation
 floor(N/5) + M(N) = N, the S_W' sandwich, and the meta-corollary's
-quantifier order), both evidence modes green with all four
-construction-corruption mutants convicting fast, and an original attack
-(an exhaustive all-N extremal sweep over every N <= 30000 at k <= 13
-for S_W, S_W', and S_W(m) with m in {3, 4, 13} -- suprema 4095/2048,
-16379/8192, 16381/8192, all just under the proof's strict-two-deltas
-ceiling, so the bound is sharp and holds; an analytic residue-formula
-recount with zero orbit simulation matching direct simulation at all
-k <= 10; small-N boundaries; the integer Ax2 form to 10^6) -- failed to
-refute the claim. The review's two precision findings are folded at
-source: the conservative m >= 3 fence is declared above, and the
-evidence's rational lower bound for e is now certified by the truncated
+quantifier order), ran both evidence modes green with all four
+construction-corruption mutants convicting fast, and mounted an
+original attack (an exhaustive all-N extremal sweep over every
+N <= 30000 at k <= 13 for S_W, S_W', and S_W(m) with m in {3, 4, 13}
+-- suprema 4095/2048, 16379/8192, 16381/8192, all just under the
+proof's strict-two-deltas ceiling, so the bound is sharp and holds; an
+analytic residue-formula recount with zero orbit simulation matching
+direct simulation at all k <= 10; small-N boundaries; the integer Ax2
+form to 10^6) that failed to refute the claim. That review left only
+its harness, retained (with one declared docstring edit) under
+[[theory/g2_divergence/b2/L49_two_track_witness/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg without a report or grade; it confers no tier. The
+review's two precision findings are folded at source: the
+conservative m >= 3 fence is declared above, and the evidence's
+rational lower bound for e is now certified by the truncated
 factorial series rather than hand-pinned.
 
 ## Roadmap
 
-The delivered construction, the meta-corollary, the tier-1 scrutiny,
-and the extension-suite robustness (Tao grade, BX grade -- claims
-outside this folder) are folded into the standing prose. The door:
+The delivered construction, the meta-corollary, the described
+scrutiny, and the extension-suite robustness (Tao grade, BX grade --
+claims outside this folder) are folded into the standing prose. The
+record still owed, then the door:
 
+- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the
+  subject revision and paths, an independent fresh-context reviewer's
+  report with its restatement, attacks and verdict, and a grade by a
+  grader distinct from author and reviewer; the review this card
+  recounts as history left only its harness there, a leg, not a
+  report.
 - [ ] Does the uniform-O(1) discrepancy subclass admit an aperiodic-itinerary
   divergent member? --
   [[research/g2_divergence/b2/two_track_witness_l49/doors/q2_aperiodic_o1_divergence/_index|q2_aperiodic_o1_divergence]].

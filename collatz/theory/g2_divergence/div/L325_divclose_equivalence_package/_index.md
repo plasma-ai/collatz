@@ -45,7 +45,7 @@ statement: |
   clause labels (a)-(e) skip (d) by convention of the source
   statement, whose (d) was cited context, not claim content]
 status: proved
-tier: 1
+tier: 0
 lean: Collatz.L325.claim
 depends_on: []
 created: 2026-07-23T22:55:00Z
@@ -94,7 +94,7 @@ L330(d).
 hypothesis, so the forward composition gives the tame-face exclusion;
 the author-recorded
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-FLOOR residual]]
-spells out this use of L683 (tier 2) and L325(e) (tier 1).
+spells out this use of L683 (tier 2) and L325(e) (tier 0).
 The CONVERSE remains unproved by this claim: the recorded dip-profile
 caveat concerns an infinite reciprocal sum through dips of size
 ~ p log p at odd-step time p while never being W-tame. That hypothetical
@@ -189,26 +189,39 @@ of an actual orbit is the same as unboundedness, the filed word of clause (a))
 and `OddPointFullOrbit.lean` (the full-orbit reciprocal mass reduces to the
 odd-point mass).
 
-The claim holds at tier 1: an independent fresh-context refutation review --
-statement matched clause-for-clause to the row of record (the deliberate (d)
-skip verified against the record's cited-context (d), the dyadic bracket's right
-side checked against the canonical section); every load-bearing step re-derived
-hostilely (the pigeonhole dichotomy, the mod-3 congruence via 2^{-1} == -1 (mod
-3), the telescoping identities (I1)/(I2), the pointwise inequality
-t(1-3t)/6 >= 0 on (0, 1/3], the block bracket, and the W-tame window ledger,
-with the quantifier order of (e) checked per-orbit); both evidence modes green
-with four external mutation probes convicting red and fast; the doors and the
-unminted-waypoint consumption rider audited against the source lane (the three
+The claim is recorded by its author (tier 0). This card describes a
+fresh-context refutation review that matched the statement clause-for-clause
+to the row of record (the deliberate (d) skip verified against the record's
+cited-context (d), the dyadic bracket's right side checked against the
+canonical section); re-derived every load-bearing step hostilely (the
+pigeonhole dichotomy, the mod-3 congruence via 2^{-1} == -1 (mod 3), the
+telescoping identities (I1)/(I2), the pointwise inequality t(1-3t)/6 >= 0 on
+(0, 1/3], the block bracket, and the W-tame window ledger, with the quantifier
+order of (e) checked per-orbit); found both evidence modes green with four
+external mutation probes convicting red and fast; audited the doors and the
+unminted-waypoint consumption rider against the source lane (the three
 waypoints named one-for-one, the old seam-audit flag on the L29(1) frame
-discharged by the self-contained proof of (a)); and an original attack the filed
-evidence never runs -- a certified log-bracket verification of the (c)(1)<=>(2)
-constants, exact Fraction arithmetic with two-sided rational enclosures of e^q
-on eleven distinct real orbits and six adversarial synthetic lists including the
-boundary x = 1, with a negative control at constant 3.4 (below the true per-term
-supremum 1/ln(4/3)) correctly refuted -- failed to refute the claim. The
-review's harness is preserved verbatim as
-[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|verify]]
-evidence.
+discharged by the self-contained proof of (a)); and mounted an original attack
+the filed evidence never runs -- a certified log-bracket verification of the
+(c)(1)<=>(2) constants, exact Fraction arithmetic with two-sided rational
+enclosures of e^q on eleven distinct real orbits and six adversarial synthetic
+lists including the boundary x = 1, with a negative control at constant 3.4
+(below the true per-term supremum 1/ln(4/3)) correctly refuted -- that failed
+to refute the claim. The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. The
+declaration named in the `lean:` field, `Collatz.L325.claim`, exists in the
+Lean corpus as the conjunction of four parts named for clauses (a), (b), (c)
+and (e), and passes the axiom audit (propext, Classical.choice, Quot.sound; no
+sorry, no native_decide); the author-recorded statement-correspondence note
+[[theory/g2_divergence/div/L325_divclose_equivalence_package/evidence/verify/kernel_correspondence|kernel_correspondence]]
+prepares the whole-statement fidelity audit and asserts no tier (its remark
+that the ledger row stays `proved | 1 | Collatz.L325.claim` records the row as
+it stood when the note was filed; at 6c1c2eefb the row read tier 1, and its
+`math/lemmas.md` path is the ledger's former location, now
+`collatz/lemmas.md`). No independent whole-statement fidelity audit of that
+rendering is retained, so the kernel proof does not lift the card above
+author-recorded.
 
 ## Roadmap
 
@@ -231,6 +244,12 @@ refinements; they are not needed to establish the floor or tame-face result.
   [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post_floor_residual]].
   L325 itself still supplies only the forward implication, with no converse
   proof here.
+- [ ] Tier 2 needs, beside the kernel proof `Collatz.L325.claim`, a retained
+  record under `evidence/verify/` of an independent whole-statement fidelity
+  audit (subject revision, paths, verdict) graded by a separate grader. Tier 1
+  needs a report of an independent fresh-context refutation review with the
+  same identity and a grade; the retained reviewer harness under
+  `evidence/verify/` is a leg, not a report.
 
 **Possible continuations within the earlier approach:**
 1. Attack the contraction question on

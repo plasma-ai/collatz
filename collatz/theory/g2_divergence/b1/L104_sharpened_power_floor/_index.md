@@ -36,7 +36,7 @@ statement: |
   no density input, no exceptional set. [map: C; sigma_T enters
   only through the definition of S_V]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L9
   - L81
@@ -146,34 +146,43 @@ consumed through L81's floor-agnostic bridge]].
 **Standing.** Proved by the argument in [_proof.md](_proof.md),
 conditional in standing on the consumed sharpened floor
 ([[theory/g2_divergence/b1/L52_predecessor_floor_sharpened/_index|L52]])
-exactly as stated -- every dependency here is a filed corpus claim.
-The claim holds at tier 1: an independent fresh-context refutation
-review matched the filed statement to the registry row (c_*
-verified digit-exact across this statement, this _proof.md, and L52's
-statement; the same two editorial derived clauses as L81); confirmed
-the thin composition sound (L81's Steps 1-3 genuinely floor-agnostic,
-the even bridge root covered explicitly by L52's filed quantifiers,
-the crossover t* = 1869983658 recomputed by a different algorithm
-with a strict flip at t* - 1); found both evidence modes green with
-four mutation probes, three convicting red and fast; and mounted
-original attacks (deep-bite box-closure counts at the sparse bridge
-root m' = 2986 to t = 2^22 -- the first non-vacuous exercise of this
-floor's growth anywhere in the corpus -- plus sterile-ray violations
-at t = 2^40 and 2^80 and a 201-root battery echo) that failed to
-refute the claim. Two review findings are closed by the review's
-harness, preserved verbatim as
-[[theory/g2_divergence/b1/L104_sharpened_power_floor/evidence/verify/_index|verify]]
-evidence: the primary evidence's local c_* transcription had no
-exact-provenance pin (a 1-ulp mutation stayed green; the second
-route pins the constant digit-exact across all three pages), and its
-end-to-end floor leg never reaches the floor's bite threshold
-(t ~ 5.7e5; the deep-bite leg exercises the floor where it demands
-up to 3 predecessors).
+exactly as stated -- every dependency here is a filed corpus claim, and
+L52 itself reads tier 0 in the live ledger. Recorded by its author
+(tier 0). This card describes a fresh-context refutation review that
+matched the filed statement to the registry row (c_* verified
+digit-exact across this statement, this _proof.md, and L52's statement;
+the same two editorial derived clauses as L81); confirmed the thin
+composition sound (L81's Steps 1-3 genuinely floor-agnostic, the even
+bridge root covered explicitly by L52's filed quantifiers, the crossover
+t* = 1869983658 recomputed by a different algorithm with a strict flip
+at t* - 1); found both evidence modes green with four mutation probes,
+three convicting red and fast; and mounted original attacks (deep-bite
+box-closure counts at the sparse bridge root m' = 2986 to t = 2^22 --
+the first non-vacuous exercise of this floor's growth anywhere in the
+corpus -- plus sterile-ray violations at t = 2^40 and 2^80 and a
+201-root battery echo) that failed to refute the claim. Two review
+findings are closed by the review's harness, retained verbatim under
+[[theory/g2_divergence/b1/L104_sharpened_power_floor/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg (without a report or grade, so it confers no tier):
+the primary evidence's local c_* transcription had no exact-provenance
+pin (a 1-ulp mutation stayed green; the second route pins the constant
+digit-exact across all three pages), and its end-to-end floor leg never
+reaches the floor's bite threshold (t ~ 5.7e5; the deep-bite leg
+exercises the floor where it demands up to 3 predecessors). No record of
+that review (revision, scope, verdict, grade) is retained.
 
 ## Roadmap
 
-The delivered consumption, the certified crossover, and the tier-1
-scrutiny are folded into the standing prose. The door:
+The delivered consumption, the certified crossover, and the described
+scrutiny are folded into the standing prose. The verification record and
+the door:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader, with the
+  dependencies L9, L81 and L52 reading tier at least 1 at filing (all
+  three read tier 0 in the live ledger). The review described in
+  Standing has none; the retained harness is a leg, not a report.
 
 - [ ]
   [[research/g2_divergence/b1/sharpened_power_floor_l104/doors/next_rung/_index|next_rung]]

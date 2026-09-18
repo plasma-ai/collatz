@@ -50,7 +50,7 @@ statement: |
   arithmetic. [map: model member S_W over the genuine shortcut map
   T0; everything shortcut-form]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L49, L96, L97]
 created: 2026-07-23T21:00:00Z
 updated: 2026-09-05T00:54:50Z
@@ -119,7 +119,7 @@ member whose raw values are rearranged.
   adds its positive lower-density
   conclusion from Mazur's L715 input, with its own author-recorded
   standing. That corollary answers L101's literal routing question;
-  it is not part of this claim's original tier-1 proof.
+  it is not part of this claim's original statement or proof.
 - The engine floors in (ii) are counting floors (at least
   (1/2)(x/s~)^(1/4) ancestors below x), not density statements.
 - The S_W(m) compliance in (iii) is BX compliance only: the KL-Count GRADE
@@ -145,14 +145,15 @@ witness upgraded to full BX compliance at every level, both attractors
 floored by the engine]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green in
-quick and full modes. Holding
-at tier 1: an independent fresh-context refutation review -- the filed
-statement matched clause-for-clause to the registry row of record (including
-the restored-in-full form: BX(+1, K) at every level including infinity, the
-index-mod-3^k labels, the E/O formulas, roots 20 and 4 with the floor
-constants 28 and 12 re-derived from s~ = s + 2 C1, and the S_W'/S_W(m)
-variants with C1 = 11m), every proof step re-derived by hand (the T0
-preimage structure, E doubling the index, the integer identity
+quick and full modes. Author-recorded (tier 0): the retained verification
+evidence is the reviewer harness under `evidence/verify/`, a leg without a
+report or grade. This card describes a fresh-context refutation review -- the
+filed statement matched clause-for-clause to the registry row of record
+(including the restored-in-full form: BX(+1, K) at every level including
+infinity, the index-mod-3^k labels, the E/O formulas, roots 20 and 4 with
+the floor constants 28 and 12 re-derived from s~ = s + 2 C1, and the
+S_W'/S_W(m) variants with C1 = 11m), every proof step re-derived by hand
+(the T0 preimage structure, E doubling the index, the integer identity
 2 T0(n) = 3n + 1 delivering BX2 at every level, the BX3 iff at index
 2 mod 3, the engine-hypothesis discharge at both roots, the S_W(m) track
 formulas including the planted cycle, and the model-existence no-go), both
@@ -160,25 +161,34 @@ evidence modes green with five mutation probes convicting red and fast, and
 four original attacks (a full-floor sweep of statement (ii) at every integer
 x in [s~, 10^6] for both roots; fresh end-to-end compliance of the untested
 variants S_W(5) and S_W(7); deep-level BX2 transport at k = 9 on 30k
-points; a gauge probe at eps = 5) -- failed to refute the claim, as had two
-refutation passes in the old record. The verification's one proof-precision
-finding -- the Lemma-G gauge congruence must pin the unit mod 3^K, not
-merely mod 3 -- is folded into [_proof.md](_proof.md); its two
-evidence-precision findings (endpoint-only floor checks, the untested
-variant region) are closed by the verification's own harness, preserved
-verbatim as
-[[theory/g2_divergence/kl/L99_sw_full_package/evidence/verify/_index|verify]]
-evidence. The argument was re-derived in
-full for this page from the witness construction and the package statements,
-and the supporting computations were re-implemented fresh. The claim consumes
-L49 (construction, Ax1-Ax3 compliance, bad-set density), L96 (package
-definition and gauge), and L97 (engine floor) at their filed statements;
-its own contribution is the label family, the per-axiom BX compliance at all
-levels, the two floored roots, and the joint-consistency consequence (iv).
+points; a gauge probe at eps = 5) -- that failed to refute the claim, as had
+two earlier refutation passes; no report, grade or verdict of any of these
+passes naming its subject revision is retained in this repository. The
+verification's one proof-precision finding -- the Lemma-G gauge congruence
+must pin the unit mod 3^K, not merely mod 3 -- is folded into
+[_proof.md](_proof.md); its two evidence-precision findings (endpoint-only
+floor checks, the untested variant region) are closed by the verification's
+own harness, retained verbatim under
+[[theory/g2_divergence/kl/L99_sw_full_package/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier. The
+argument was re-derived in full for this page from the witness construction
+and the package statements, and the supporting computations were
+re-implemented fresh. The claim consumes L49 (construction, Ax1-Ax3
+compliance, bad-set density), L96 (package definition and gauge), and L97
+(engine floor) at their filed statements; its own contribution is the label
+family, the per-axiom BX compliance at all levels, the two floored roots,
+and the joint-consistency consequence (iv).
 
 ## Roadmap
 
-Closed -- nothing open on this card. The large-C1 grade remains on L100's
-doors. L716 answers L101's literal routing question at author-recorded
-standing under its L715 premise; the stronger all-live realization and
-Perron/exponent questions remain on L101's research pages.
+Nothing mathematical is open on this card. The large-C1 grade remains on
+L100's doors. L716 answers L101's literal routing question at
+author-recorded standing under its L715 premise; the stronger all-live
+realization and Perron/exponent questions remain on L101's research pages.
+Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report of
+  an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  reviewer harness there is a leg, not a report; the passes described in
+  Standing left none.

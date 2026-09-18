@@ -98,7 +98,7 @@ This is the explicit \(+1\)-bearing pinch that kills uniform depth one.
 
 **In-tree assembly route.** The universal occupancy proof this claim still
 owes (the roadmap's first move) has both assembly halves already filed at
-tier 1: [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348]] supplies
+tier 0: [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348]] supplies
 Lemma T's choice-free pinning — two odd points sharing a length-\(m\) letter
 word of letter sum \(E\) are congruent mod \(2^E\) — with the per-word
 arithmetic-progression cover \(\lfloor 2P/3^m\rfloor+1\), and the letter
@@ -120,7 +120,7 @@ door and from L566, which record them at author-recorded standing; no proof of
 the universal occupancy theorem is filed in this repository.  The \(F_B\)
 convention, generating-function arithmetic, and depth-one corollary are
 independently pinned here, but no whole-statement adversarial pass has
-occurred.  L325 and L329 stand at tier 1.  The statement text was reworded to
+occurred.  L325 and L329 stand at tier 0.  The statement text was reworded to
 remove predecessor identifiers and stale standing glosses; its mathematical
 content is unchanged; there is no verification record to update because the
 claim has had no independent verification.
@@ -156,7 +156,7 @@ stratum, and its mass is not priced here.
 
 1. Reconstruct the residue-pinning proof of the universal occupancy cap and
    audit the distinct-values and block-boundary quantifiers, assembling from
-   [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348's tier-1,
+   [[theory/g2_divergence/div/L348_run_count_law_kernel/_index|L348's tier-0,
    window-uniform Lemma T pinning, per-word cover, and cut dichotomy]].
 2. Use the resulting exact thin-side theorem only as one arm of L566's split;
    attack the DRS arm separately rather than treating it as already priced.

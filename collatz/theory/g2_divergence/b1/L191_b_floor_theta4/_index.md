@@ -37,7 +37,7 @@ statement: |
   exceptional set. [map: C; sigma_T enters only through the
   definition of S_V]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L9
   - L81
@@ -160,10 +160,13 @@ theta_4 bad-set floor -- the area's top certified exponent]].
 bridge is consumed verbatim from L81, the counting rung from
 [[theory/g2_divergence/b1/L149_kl_ladder_rung4/_index|L149]] at its stated
 interface, and the join is the same two-line Step 4' that L104's
-Remark 1 pre-authorizes for every new rung. The claim holds at
-tier 1: an independent fresh-context refutation review matched the
-filed statement to the registry row clause-for-clause (c_4
-digit-exact, the full crossover-honesty ladder carried exactly, the
+Remark 1 pre-authorizes for every new rung. Author-recorded
+(tier 0): no independent verification record (subject revision,
+paths, verdict, grade) is retained under `evidence/verify/`; what is
+retained there is the reviewer's harness, described below. This card
+describes a fresh-context refutation review that matched the filed
+statement to the registry row clause-for-clause (c_4 digit-exact,
+the full crossover-honesty ladder carried exactly, the
 exponent-grade-vs-pointwise budget phrasing untraded, the L102
 Corollary-2 wall rider verified verbatim); hostile-read both
 interfaces (L149's filed statement covering exactly what Step 4'
@@ -175,9 +178,11 @@ tightness enclosure with relative gap ~6.5e-14, exact crossover
 points t* = 2.397e127 and 2.298e27 inside the claimed brackets, and
 the vacuity boundary t ~ 4.9e18) that failed to refute the claim.
 Same never-binds note as L190 (the floor's bite lives with L149);
-the review's harness is preserved verbatim as
-[[theory/g2_divergence/b1/L191_b_floor_theta4/evidence/verify/_index|verify]]
-evidence. The L105 Cap-2 non-impact of record is carried in
+the review's harness is retained (verbatim except for one declared
+`--quick` gate) under
+[[theory/g2_divergence/b1/L191_b_floor_theta4/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier.
+The L105 Cap-2 non-impact of record is carried in
 [_proof.md](_proof.md) Remark 3. Provenance note, recorded here per
 the old record: the pre-mint re-grep found nothing through L186
 stating a B-floor above 27/64 -- these mints are the first
@@ -185,15 +190,21 @@ above-27/64 B-floors in the corpus line.
 
 ## Roadmap
 
-Closed -- nothing open: the strongest certified in-corpus B-floor at exponent
-grade, its tier-1 scrutiny and L102 wall rider folded into the standing prose;
-any rung above 41/64 would lift it by the same pre-authorized Step 4' -- the
-counting ladder's k >= 5 tail is fenced at
+Nothing mathematical is open: the strongest certified in-corpus B-floor at
+exponent grade, the described scrutiny and the L102 wall rider are folded into
+the standing prose; any rung above 41/64 would lift it by the same
+pre-authorized Step 4' -- the counting ladder's k >= 5 tail is fenced at
 [[research/g2_divergence/b1/kl_ladder_rung4_l149/doors/rung_five_and_the_fence/_index|L149's
 rung_five_and_the_fence door]] in its truncated congruence-cover format, and
 [[research/g2_divergence/b1/b_floor_theta4_l191/leads/tree_search_fence_bypass/_index|the
 tree_search_fence_bypass lead]] records the one candidate rung mechanism
-outside that format.
+outside that format. Open:
+
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The review
+  described in Standing has none; the retained reviewer harness there is
+  a leg, not a report.
 
 ## Research
 

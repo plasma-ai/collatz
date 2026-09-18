@@ -42,7 +42,7 @@ statement: |
   class-intersected piece {2}). Every part is stated PER FIXED k:
   nothing here quantifies over all k. [map: shortcut T]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L20
 created: 2026-07-23T17:40:00Z
@@ -147,22 +147,25 @@ for (3, -1), {2, 4, 6, 8, 9, 11} for (5, +1) — finite-data observations per k,
 matching each multiplier's non-Beatty levels in range, with no uniform claim;
 every effective high-part ray bound is 1; cousin minimal sizes track (3, +1)
 closely but not identically (40 vs 38 at k = 10, 77 vs 75 at k = 12; (5, +1)
-reaches 109 at k = 12). Holding at tier 1: an independent fresh-context
-verification pass built a THIRD minimal-DFA construction
-(residual-descriptor consing: per-class trichotomy folded to a two-integer tail
-descriptor, a Moore-minimized descriptor tail system, bottom-up consing of
-prefix layers, a final cross-system Moore pass) and matched all 42 recorded
-(rig, k) minimal complete sizes exactly — including the nine even-k DP values 5
-through 645 — ran a semantic oracle (its DFA against direct sigma(n) <= k
-simulation) exhaustively to 2^{k+2} per cell with zero mismatches, verified the
+reaches 109 at k = 12). Author-recorded (tier 0): the retained verification
+material is a reviewer harness, kept verbatim under
+[[theory/models_computation/L129_dk_machine_rederivation/evidence/verify/_index|evidence/verify/]]
+as a leg without a report, grade or subject revision, so it confers no tier.
+This card describes the fresh-context verification pass that produced it: the
+pass built a THIRD minimal-DFA construction (residual-descriptor consing:
+per-class trichotomy folded to a two-integer tail descriptor, a Moore-minimized
+descriptor tail system, bottom-up consing of prefix layers, a final
+cross-system Moore pass) and matched all 42 recorded (rig, k) minimal complete
+sizes exactly — including the nine even-k DP values 5 through 645 — ran a
+semantic oracle (its DFA against direct sigma(n) <= k simulation) exhaustively
+to 2^{k+2} per cell (2^{k+1} at k > 14) with zero mismatches, verified the
 trichotomy identity exhaustively at m in {3, 5, 7} for both signs (n < 2^13,
 j <= 10, beyond the rig set), reproduced the b = -1 piece census exactly (1,755
 interval-nonempty class-level cases, first witness as stated; its census adds
 that exactly 48 of those pieces contain a member of their own class, each
-exactly one), caught a sabotaged ray threshold via the oracle sweep, and audited
-the L20 consumption as backward-only within L20's declared scope; its third
-construction is preserved under
-[[theory/models_computation/L129_dk_machine_rederivation/evidence/verify/_index|evidence/verify]].
+exactly one), caught a sabotaged ray threshold via the oracle sweep, and
+audited the L20 consumption as backward-only within L20's declared scope. No
+record of that pass (revision, scope, verdict, grade) is retained.
 A fresh-context refutation program against the artifacts is recorded walled at
 the
 [[research/models_computation/dk_machine_rederivation_l129/doors/refute_the_rederivation/_index|refute_the_rederivation]]
@@ -173,10 +176,14 @@ door. No Lean declaration exists for this claim in this tree.
 ## Roadmap
 
 - [x] Proved per fixed k, with the trichotomy (iii) exact for all
-  odd m >= 3 and b = +-1; holding at tier 1 (independent
+  odd m >= 3 and b = +-1; author-recorded (tier 0). The described
   fresh-context review built a third minimal-DFA construction
-  matching all 42 recorded (rig, k) sizes, preserved as
-  verify evidence).
+  matching all 42 recorded (rig, k) sizes, retained as verify
+  evidence (a leg, not a record).
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  reviewer harness there is a leg, not a report.
 - [x] Evidence green in both modes: both constructions
   language-equivalent per k, all nine even-k DP-table sizes matched,
   the b = -1 finite-piece inventory with semantic witness, mutation

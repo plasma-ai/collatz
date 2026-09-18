@@ -104,7 +104,7 @@ statement: |
   charter-form family M_{q,c}; the shared tools package fixes the
   definitions]
 status: proved
-tier: 1
+tier: 0
 depends_on: []
 created: 2026-07-23T20:15:00Z
 updated: 2026-09-05T00:54:50Z
@@ -332,9 +332,9 @@ consumption in exactly this claim's truth-flip sense]].
 **Standing.** Proved (see [_proof.md](_proof.md)); all proofs are self-contained
 elementary integer arithmetic; no in-tree claim is load-bearing (the q = 3
 shortcut specialization of P3 is the orbit-affine form long used by the cycle
-program, L2, cited for orientation only). Tier 1. Holding at tier 1: an
-independent fresh-context refutation review pressed two attack legs without
-refutation — a symbolic re-derivation treating the chain root as an
+program, L2, cited for orientation only). Recorded by its author (tier 0). This
+card describes a fresh-context refutation review that pressed two attack legs
+without refutation — a symbolic re-derivation treating the chain root as an
 indeterminate, under which the P3 display and the P2 cleared law vanish
 identically in Q(t) for every exponent word in the boxes r <= 4 with sigma <= 8
 and r <= 6 with sigma <= 3 (all four instance maps) with the retrace rho equal
@@ -353,7 +353,9 @@ precision folded where it bites: the evidence page states the exact stratum its
 enumerator generates, and the review's full-scope P2 box — both root parities
 and sigma_0 = 0, the page's own coverage gap — is preserved runnable as
 [evidence/verify/main.py](evidence/verify/main.py) together with the
-matched-pair and three-channel legs. The (III) clause's sign-blind-provability
+matched-pair and three-channel legs, a reviewer harness without a report or
+grade, so it confers no tier. No record of that review (revision, scope,
+verdict, grade) is retained. The (III) clause's sign-blind-provability
 direction rests on L159's fragment-entailment theorem, recorded there. Doors:
 the
 [[research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation/_index|port_depth_separation]]
@@ -363,14 +365,20 @@ risk, both open.
 
 ## Roadmap
 
-- [x] Proved and holding at tier 1: the three presentations proved
-  one exact object (Proposition 1), the consumption criterion,
-  Lemma D with the interpreted-c fence, and the atom-classified
-  attribution; a fresh-context review pressed two attack legs
-  without refutation and audited kernel fidelity clause by clause.
+- [x] Proved: the three presentations proved one exact object
+  (Proposition 1), the consumption criterion, Lemma D with the
+  interpreted-c fence, and the atom-classified attribution; the card
+  describes a fresh-context review that pressed two attack legs
+  without refutation and audited kernel fidelity clause by clause,
+  with no retained record.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a
+  report of an independent fresh-context refutation review naming its
+  subject revision, paths and verdict, graded by a separate grader.
+  The review described in Standing has none; the retained harness is
+  a leg, not a report.
 - [x] Machine evidence green in quick and full modes, with the
   review's full-scope P2 box and matched-pair/three-channel legs
-  preserved runnable as a second route.
+  preserved runnable as the reviewer harness under `evidence/verify/`.
 - [ ]
   [[research/wall/sign_datum/additive_sign_datum_l146/doors/port_depth_separation/_index|port_depth_separation]]
   -- the universal window schema's three linked placements in the grade

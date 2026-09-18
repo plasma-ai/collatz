@@ -55,7 +55,7 @@ statement: |
   solely L52's truth; the transport is unconditional. [map: C and T
   (form-generic transport)]
 status: proved
-tier: 1
+tier: 0
 depends_on: [L49, L99]
 created: 2026-07-23T21:40:00Z
 updated: 2026-09-05T00:54:50Z
@@ -164,8 +164,10 @@ transport at the same exponent, so raising theta never separates the
 witness from the genuine system]].
 
 **Standing.** Proved (see [_proof.md](_proof.md)); machine evidence green
-in quick and full modes. The claim holds at tier 1: an independent
-fresh-context refutation review matched the filed statement to the row
+in quick and full modes. Author-recorded (tier 0): the retained
+verification evidence is the reviewer harness under `evidence/verify/`,
+a leg without a report or grade. This card describes a fresh-context
+refutation review that matched the filed statement to the row
 clause-for-clause (c_* digit-exact against L52 across both files; the
 (0,1] pin on c verified load-bearing for the gap-range absorption -- an
 honest sharpening of the silent row); re-derived the proof in full
@@ -177,15 +179,17 @@ and fast; and mounted original attacks (end-to-end transported floors on
 both tracks at m in {3, 5, 8} in exact 64th-power arithmetic, the
 c <= 1 necessity demo, independent Corollary-3 brackets, and Part 1
 verified inside the witness C-presentation by BFS) that failed to refute
-the claim. The review's two findings are closed: the
-near-tautological transport instance check is superseded by the
-end-to-end sweeps of the review harness, preserved verbatim as
-[[theory/g2_divergence/kl/L102_kl_profile_transport/evidence/verify/_index|verify]]
-evidence, and the primary evidence now pins its c_* transcription
-digit-exact against L52's filed statement (a 1-ulp corruption convicts).
-The theorem and every
-bound were re-derived for this page and the machine legs re-implemented
-fresh. The theorem rises and falls with the witness construction of
+the claim; no report, grade or verdict of that review naming its subject
+revision is retained in this repository. The review's two findings are
+closed: the near-tautological transport instance check is superseded by
+the end-to-end sweeps of the review harness, retained verbatim under
+[[theory/g2_divergence/kl/L102_kl_profile_transport/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, without a report or grade, so it confers no tier, and
+the primary evidence now pins its c_* transcription digit-exact against
+L52's filed statement (a 1-ulp corruption convicts). The theorem and
+every bound were re-derived for this page and the machine legs
+re-implemented fresh. The theorem rises and falls with the witness
+construction of
 [[theory/g2_divergence/b2/L49_two_track_witness/_index|L49]]
 and with nothing else; L99 enters only through the scope note's
 identification of the structural unit sets. Corollary 3 is conditional
@@ -199,6 +203,11 @@ its standing, never consumed unconditionally.
   [[research/g2_divergence/kl/kl_profile_transport_l102/doors/covariance_breaking_inputs/_index|covariance_breaking_inputs]]
   -- what input CAN separate: the recorded candidate families and the
   constant-value-sensitive loophole of the scope clause.
+- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
+  of an independent fresh-context refutation review naming its subject
+  revision, paths and verdict, graded by a separate grader. The retained
+  reviewer harness there is a leg, not a report; the review described in
+  Standing left none.
 
 **Next:**
 

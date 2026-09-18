@@ -142,7 +142,7 @@ past the last run the form's valuation is frozen —
 \(F_{t+\ell}=3^{\ell}F_t\) inside a run, a fixed integer plus \(2^t\) beyond
 it — while the height grows, so the consumer's fixed-\(\eta\) comparison
 already contradicts realization there.)  No unstated third gap appears: the
-uncompressed carry is all-positive by L146(P3), tier 1 read live, so the only
+uncompressed carry is all-positive by L146(P3), tier 0 read live, so the only
 degeneracies at issue are those the signed run compression could introduce,
 and those are exactly what THEOREM ND excludes.
 
@@ -312,7 +312,7 @@ fixed-\(n\) theorem with its constants renamed does not touch it.
 ## Lens
 
 Sign-site: the \(+2^t\) monomial and deposit positivity in L146(P3),
-tier 1 read live.  Positivity makes the uncompressed carry all-positive;
+tier 0 read live.  Positivity makes the uncompressed carry all-positive;
 on the \(3n-1\) twin the deposits reverse sign and that non-degeneracy
 base is lost, so this instrument honestly cannot kill the twin's
 realized ray.  The ghost of L34 (tier 0) has no orbit-integral carry or

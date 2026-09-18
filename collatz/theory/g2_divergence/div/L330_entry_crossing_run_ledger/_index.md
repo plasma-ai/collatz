@@ -59,7 +59,7 @@ statement: |
   [map: T; odd points in Syracuse form; runs, dwell, and hover runs
   per L329's setting]
 status: proved
-tier: 1
+tier: 0
 depends_on:
   - L325
   - L329
@@ -164,27 +164,36 @@ program's obstruction]].
 
 **Standing.** Proved by the self-contained argument in [_proof.md](_proof.md),
 with the two declared statement repairs (the crossing-count dichotomy; the
-landing-congruence sharpening) named in the statement notes. The claim holds at
-tier 1: an independent fresh-context refutation review -- the statement
-matched clause-for-clause to the row of record with both declared repairs
-verified as honesty strengthenings, not content changes; every load-bearing step
-re-derived (the v >= 2 bar, the source/landing band algebra with its 5/6 slack,
-the mod-3 congruences with exact v_2 bookkeeping, and the hover-kill geometric
-sum with the 2*79^50 > 80^50 certificate), with the consumption ledger verified
-(L325 and L329 only; the dwell-cap theorem cited in standing prose and consumed
-nowhere); both evidence modes green with four mutation probes convicting red and
-fast; the doors verified faithful including the load-bearing either-to-both
-correction on the LP door (matching the source's dual-verification ruling and
-tribunal uphold) and the framing-grade must-mint-first riders; and an original
-attack recounting the ledger at orbit level by a different method (run detection
-vs crossing loop) on 60 random seeds to 2^44 with zero witnesses, plus an
-exhaustive band-boundary probe to j <= 22 -- failed to refute the claim, with
-zero precision findings. The review's harness is preserved verbatim as
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify]]
-evidence.
+landing-congruence sharpening) named in the statement notes. Author-recorded
+(tier 0): this card describes a fresh-context refutation review -- the
+statement matched clause-for-clause to the row of record with both declared
+repairs verified as honesty strengthenings, not content changes; every
+load-bearing step re-derived (the v >= 2 bar, the source/landing band algebra
+with its 5/6 slack, the mod-3 congruences with exact v_2 bookkeeping, and the
+hover-kill geometric sum with the 2*79^50 > 80^50 certificate), with the
+consumption ledger verified (L325 and L329 only; the dwell-cap theorem cited in
+standing prose and consumed nowhere); both evidence modes green with four
+mutation probes convicting red and fast; the doors verified faithful including
+the load-bearing either-to-both correction on the LP door (matching the
+source's dual-verification ruling and tribunal uphold) and the framing-grade
+must-mint-first riders; and an original attack recounting the ledger at orbit
+level by a different method (run detection vs crossing loop) on 60 random seeds
+to 2^44 with zero witnesses, plus an exhaustive band-boundary probe to j <= 22
+-- that failed to refute the claim, with zero precision findings. No report of
+that review (subject revision, paths, scope, verdict, independence section) and
+no grade by a distinct grader is retained, so the description confers no tier.
+The review's harness is retained verbatim under
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|evidence/verify/]]
+as a reviewer leg, not a report; the standing rests on the proof and evidence
+named here and on that leg.
 
 ## Roadmap
 
+- [ ] Tier 1: an independent fresh-context refutation review under
+  the verification contract, with its report (subject revision,
+  paths, scope, verdict, independence section, parts (a)-(e)) and a
+  distinct grader's grade retained under `evidence/verify/`; the
+  retained reviewer harness there is a leg, not a report.
 - [ ] Mint both bands' entry caps: the walled LP door's positive
   residue is a harness that closes the moment BOTH are minted
   (either band alone leaves the LP unbounded).
