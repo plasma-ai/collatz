@@ -1,0 +1,11 @@
+--- evidence/main.py@c4f6a0b77
++++ planted/p1_source_band.py
+@@ -98,7 +98,7 @@
+         if v >= 2:
+             up_entry_ok &= not crosses
+         if crosses:
+-            up_entry_ok &= v == 1 and x0 >= lower
++            up_entry_ok &= v == 1 and x0 >= lower + 4
+             up_entry_ok &= 2 * y < 3 * 2**j + 1  # bottom band
+ checker.check(
+     f"up-entry lemma exhaustive: forced v=1, source and landing "

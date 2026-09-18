@@ -57,7 +57,7 @@ tier 0), L601's cylinder machinery (`2^N x_N = 3^{O_N} n + C_N`,
    [[theory/g1_tower/L379_break_rewrite_dissolved/_index|L379]] (tier 1, read
    live).** THEOREM U's per-hop identity and the run law: the hop
    arithmetic behind the pin and the drift; the parity word is a complete
-   coordinate on Z₂ (L30(ii), tier 0), so a schedule of block depths and
+   coordinate on Z₂ (L30(ii), tier 1), so a schedule of block depths and
    gaps IS a word and every word is realized by a unique 2-adic seed.
 
 2. **HELD — L601's cylinder identity and the tape-infinitude form

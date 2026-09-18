@@ -129,9 +129,11 @@ fidelity walk executed at the row edit are held on `verification_record.md`.
 **Dependency standing.** The whole-statement report's dependency check
 (`evidence/verify/report.md`, part (e)) read the four consumed premises
 L16, L30, L146 and L147 at tier 1 with no stale mark at verdict filing.
-All four read tier 0 in the live ledger (L16 and L30 since 5155ab64
-lowered them, L146 and L147 since a9fa24a6a did), each for want of a
-retained record of its own; each stays `proved` with no stale mark.
+L16, L146 and L147 read tier 0 in the live ledger (L16 since 5155ab64
+lowered it, L146 and L147 since a9fa24a6a did), each for want of a
+retained record of its own; each stays `proved` with no stale mark.  L30,
+lowered by 5155ab64 for the same want, has since returned to tier 1 on the
+refutation review filed under its `evidence/verify/`.
 
 ## Roadmap
 

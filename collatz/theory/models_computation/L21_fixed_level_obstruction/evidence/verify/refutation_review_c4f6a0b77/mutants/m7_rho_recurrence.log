@@ -1,0 +1,25 @@
+  [ok] N3(20) = 27328
+  [ok] N3(20) 8-digit truncation exact = 0.02606201
+  [ok] N3(40) = 6402835000
+  [ok] N3(40) 8-digit truncation exact = 0.00582334
+  [ok] nonemptiness: N3(k) >= 1 for every k <= 40
+  [ok] all-ones witness: 3^j > 2^j for every j <= 40
+  [ok] dip law: appending 1 to a survivor never dips (zero exceptions to k = 40)
+  [ok] realized first-dip levels to 40 are exactly the Beatty levels bit_length(3^a)
+  [ok] the dipping ones-count a is unique per level
+  [ok] N5(20) = 232912 with exact truncation 0.22212219
+  [ok] N5(40) = 215787786144 with exact truncation 0.19625784
+Traceback (most recent call last):
+  File "<work folder>/m7_rho_recurrence/main.py", line 250, in <module>
+    main()
+    ~~~~^^
+  File "<work folder>/m7_rho_recurrence/main.py", line 242, in main
+    check_first_dip_census(checker, tables, 10 if quick else 16)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work folder>/m7_rho_recurrence/main.py", line 169, in check_first_dip_census
+    for j, _, _, _ in first_dip_classes(jmax):
+                      ~~~~~~~~~~~~~~~~~^^^^^^
+  File "<work folder>/m7_rho_recurrence/main.py", line 110, in first_dip_classes
+    assert value % (2 ** j) == 0
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

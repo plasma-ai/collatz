@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
++++ b/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
+@@ -324,7 +324,7 @@
+     # a band above it.
+     for spread in (Fraction(10 ** 6), Fraction(10 ** 9, 7)):
+         gmin, gmax = Fraction(1, 3), Fraction(1, 3) * spread
+-        guard = gmax // gmin + 1
++        guard = gmax // gmin
+         for n in range(int(guard), int(guard) + 40, 2):
+             if n * gmin <= gmax:
+                 print(f"stall guard FAIL: Phi({n}) <= gmax at spread "

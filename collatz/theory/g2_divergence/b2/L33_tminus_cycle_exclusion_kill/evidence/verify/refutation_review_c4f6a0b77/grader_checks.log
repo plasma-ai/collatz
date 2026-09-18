@@ -1,0 +1,15 @@
+  ok   j=2 exhaustive sweep over odd offsets in [-9,9] (27 (Nd), 27 non-(Nd)): uniform 2^j count at k<=5 iff (Nd)
+   j=4 table found: {1: 27, 3: -7, 5: -7, 7: -15, 9: -11, 11: -21, 13: 19, 15: -25}
+  ok   j=4 hand table: (WD) and (Nd) hold
+  ok   j=4: odd branch of tau_m injective for m = j..j+3 (Step 2)
+  ok   j=4: every depth-k word (k<=5) has exactly 2^j realizers per period (Step 3)
+  ok   j=4: |count(w,N) - N/2^k| < 2^j at non-multiples of 2^(k+j), all words (Step 4)
+  ok   T_minus: 1 fixed
+  ok   T_minus: 5,7,10 cycle
+  ok   T_minus: 11-cycle exact, minimal period 11
+  ok   cycles disjoint
+  ok   {5 2^m} never reaches 1 (m <= 120)
+   sigma: {1: None, 5: None, 7: 2, 10: 1, 17: None, 25: 10, 37: 8, 55: 2, 82: 1, 41: 5, 61: 4, 91: 2, 136: 1, 68: 1, 34: 1}
+  ok   Finding 1 confirmed: sigma(5) = sigma(17) = sigma(1) = infinity (cycle minima)
+  ok   Finding 1: sigma(10) = 1 is true as an example
+FAILS: 0

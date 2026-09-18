@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -113,7 +113,7 @@
+                     break
+             if res2 is None:
+                 continue
+-            if 3 ** a2 > 2 ** (j + 1):
++            if 3 ** a2 > 2 ** j:
+                 stack.append((j + 1, res2, a2, rho2))
+             elif bit == 0:
+                 yield (j + 1, res2, a2, rho2)

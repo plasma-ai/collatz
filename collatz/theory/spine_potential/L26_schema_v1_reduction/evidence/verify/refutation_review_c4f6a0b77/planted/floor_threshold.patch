@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
++++ b/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
+@@ -126,7 +126,7 @@
+     if coeff <= 0:
+         return False, "leading coefficient non-positive", None
+     bound = Fraction(rho) * g_end / coeff
+-    threshold = max(1, ceil_div(bound.numerator, bound.denominator))
++    threshold = max(1, bound.numerator // bound.denominator)
+     return True, "ok", threshold
+ 
+ 

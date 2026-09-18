@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-07-23T23:41:07Z
+updated: 2026-09-18T13:45:00Z
 ---
 
 # Proof of L330 (entry/crossing ledger and the run reformulation)
@@ -57,7 +57,7 @@ log2(3/2) = 0.585 of the block. QED (lemma)
 
 **Corollary (supply cap U_j).** Distinct runs have distinct entries
 (pairwise distinct values), and every entry-from-below lands in the
-bottom band, an interval of (2^j + 1)/2 integers. Its odd members
+bottom band, an interval of 2^{j-1} + 1 integers. Its odd members
 not divisible by 3 number at most (2^j + 1)/6 + 2 (two per six
 consecutive integers, plus boundary), and by the mod-3 lemma
 (L325(b)) at most ONE odd point of the whole orbit is divisible by
@@ -65,10 +65,12 @@ consecutive integers, plus boundary), and by the mod-3 lemma
 
     U_j <= (2^j + 1)/6 + 2 + 1 <= 2^{j-1}/3 + 4.
 
-Against the block's coprime-3 odd capacity ~2^j/3 (see
-[[theory/g2_divergence/div/L327_occupancy_criterion_capacity/_index|L327]](b))
-this is density ~1/6 of block odds versus capacity ~1/3: up-entries
-can carry at most about HALF of a full block. QED (b)
+The block's coprime-3 odd capacity is elementary: B_j has 2^{j-1}
+odd integers, every third of them a multiple of 3, so its odd
+integers coprime to 3 number within 2/3 of 2^j/3. Against that
+capacity this is density ~1/6 of the block's 2^j integers versus
+capacity ~1/3 of them: up-entries can carry at most about HALF of a
+full block. QED (b)
 
 ## (c) Crossing calculus
 

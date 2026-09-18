@@ -1,0 +1,21 @@
+  [ok] constructed (WD)+(Nd) tables at j = 2..5 (6 each, verified by nd_holds)
+  [ok] found random (WD) tables failing (Nd) at j = 2..5
+  [ok] Step 2: odd branch of tau_m injective, m in [j, j+4], all (Nd) tables
+  [ok] control: without (Nd) the odd branch of tau_j fails injectivity
+  [ok] Step 3 (direct integer route): every depth-k word has exactly 2^j realizers in one full period, all (Nd) tables
+  [ok] control: without (Nd) the uniform count breaks (k <= 4)
+  [ok] tight Ax3 on non-power-of-2 ranges: |count(w,N) - N/2^k| < 2^j, all (Nd) tables, all k, many N
+  [ok] Ax1 (count(N) = N exactly), Ax2 with C1 = (1 + max|b|)/2, (WD), n < 5000
+  [ok] C1 >= 1 and C2 >= 1 for all tables
+  [ok] T_minus(1) = 1
+  [ok] 5 -> 7 -> 10 -> 5
+  [ok] 11-cycle through 17 exact and minimal period 11
+  [ok] cycles pairwise disjoint
+  [ok] (WD) for T_minus: (3n - 1)/2 >= 1 for odd n >= 1 (n = 1 gives 1)
+  [ok] {5 * 2^m : m <= 299} halves to 5 then locks into {5,7,10}; never 1
+   sigma on cycle elements: {1: None, 5: None, 7: 2, 10: 1, 17: None, 25: 10, 37: 8, 55: 2, 82: 1, 41: 5, 61: 4, 91: 2, 136: 1, 68: 1, 34: 1}
+  [ok] sigma(10) = 1 (the example in the scope paragraph)
+  [ok] cycle minima have sigma = infinity: sigma(1), sigma(5), sigma(17)
+  [ok] every non-minimal cycle element has finite sigma
+  [FAIL] SCOPE SENTENCE TEST: all of {5,7,10} and the 11-cycle have finite sigma
+FAILURES (1): SCOPE SENTENCE TEST: all of {5,7,10} and the 11-cycle have finite sigma

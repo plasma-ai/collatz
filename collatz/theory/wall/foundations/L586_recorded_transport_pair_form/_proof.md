@@ -421,10 +421,10 @@ license any walling sentence.
 
 - L16 (tier 0, author-recorded): negation-transfer dictionary; its integer
   conjugacy instance is used in Lemma 3 and clause (iv).
-- L30(ii) (tier 0, author-recorded): the parity-itinerary homeomorphism on
-  \(\mathbb Z_2\); restricted set-theoretically in Lemma 3.  The
-  self-contained \(\nu_2\) route makes the claim independent of L30, but the
-  citation is cheaper and honest.
+- L30(ii) (tier 1): the parity-itinerary homeomorphism on \(\mathbb Z_2\);
+  restricted set-theoretically in Lemma 3.  The self-contained \(\nu_2\)
+  route makes the claim independent of L30, but the citation is cheaper and
+  honest.
 - L146 and L147 (tier 0, author-recorded): orbit-affine sign datum and
   cycle-side law; used in the cyclic engine.
 - L11(1) (tier 0, author-recorded): the eventual-periodicity dictionary for

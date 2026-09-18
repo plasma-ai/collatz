@@ -40,8 +40,8 @@ corpus already carries twice.
 [[theory/wall/wallb/d2_d3/L199_depth_budget_law/_index|L199's lemma is
 its windowed form, x mod 2^(k+d) <-> (length-k parity word,
 endpoint mod 2^d), whose anchor class C_n = {x == 2^n - 1 mod 2^n}
-is exactly the all-ones instance]] -- L30 at tier 0 and L199 at tier 1 on
-their live cards. On the literature side,
+is exactly the all-ones instance]] -- L30 and L199 at tier 1 on their live
+cards. On the literature side,
 [[library/terras_1976_stopping_time_problem/theorem_1_2|Terras Theorem 1.2
 and Corollary 1.3]] now pin the finite-word coding statement to printed
 pp. 242-243 of the

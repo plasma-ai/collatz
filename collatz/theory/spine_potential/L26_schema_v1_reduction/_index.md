@@ -28,11 +28,11 @@ statement: |
   schema-v1 certificate exists, then for every n >= 1 the C-orbit
   of n reaches 1. [map: Syr -> C]
 status: proved
-tier: 0
+tier: 1
 lean: Collatz.L26.claim
 depends_on: [L24, L25]
 created: 2026-07-23T12:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:40:00Z
 ---
 
 # theory/spine_potential/L26_schema_v1_reduction
@@ -98,17 +98,79 @@ arithmetic
 claims), verifies threshold exactness in both directions, exercises the
 stall guard, and proves the harness falsifiable by mutation.
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md), and author-recorded at tier 0. An independent
-fresh-context refutation review -- re-derivation of the proof against the
-L24/L25 interfaces, block-algebra attacks on (B1)/(B2) including negative
-lifts and dense exact-divisibility grids, forged certificates each
-violating exactly one condition, exact-tie threshold and discretization
-boundary probes, a stall-guard boundary check, and mutation tests of the
-harness -- is described here as having failed to refute the claim; no
-report, grade or verification record of that review is retained in this
-repository, so it warrants no tier, and the claim stands as author-recorded
-until a record is filed under `evidence/verify/`.
+**Standing.** Proved at tier 1 by the self-contained argument in
+[_proof.md](_proof.md); the conclusion is conditional on a schema-v1
+certificate, and none exists (below). The whole statement field survived an
+independent fresh-context refutation-charge review of the statement field,
+[_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
+stood at revision `c4f6a0b77` (reviewer: fresh-context session, Claude
+Fable 5.1; verdict **refutation-failed**: the statement is a conditional
+whose shape it exposes, the proof of the implication is correct at every
+load-bearing step, and the author evidence reruns green in both modes),
+graded **PASS** by a separately spawned fresh-context grader (Claude Fable
+5.1), distinct from author and reviewer, who asserted tier 1 for the whole
+statement field; the record is retained under
+[[theory/spine_potential/L26_schema_v1_reduction/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency reading. The reviewer
+read the frozen extraction (the statement field, [_proof.md](_proof.md),
+`evidence/_index.md`, `evidence/main.py`, the statement fields of L24 and
+L25 and the three standing rows), `wiki/verification.md` and the Tiers
+section of `wiki/anatomy.md`, and nothing else. The review re-derived
+(B1)/(B2), proved the statement's "class-determined" and the proof's
+"iterating (B1) determines" equivalent, re-derived the two-way (C4)
+threshold, the discretized descent with its stall guard and the L24 and
+L25 instantiations, searched for a real certificate, reran the evidence
+and planted seven controls on the harness (retained as
+`independent_checks.py` and `planted_controls.sh`, the controls as diffs
+under `planted/`); the grader re-derived both load-bearing steps and
+Finding 1, reran the evidence, the reviewer's leg and the controls, and
+added exact-arithmetic checks of its own (`grader_checks.py`). Five
+findings, none load-bearing. Finding 1: the antecedent is unsatisfiable by
+(C1) and (C2) alone -- with d_max the largest class depth, the odd residue
+-3^{-1} mod 2^{d_max} lies in some class (r_c, d_c) by (C1), so
+v2(3 r_c + 1) >= d_c and the members r_c and r_c + 2^{d_c} have different
+first valuations, so that class's first block is not class-determined,
+against (C2) with L_c >= 1; hence no schema-v1 certificate exists and the
+theorem holds vacuously, by an argument that uses only that 3 and 1 are
+odd and so applies to the maps 3n-1 and 5n+1 as well. This sharpens the
+emptiness disclosure above, which credits the emptiness to
+[[theory/spine_potential/L27_schema_v1_impossibility/_index|L27]] and the
+potential class: (C1)+(C2) force it before gamma, q or any threshold is
+read. Findings 2-5, recorded on the record page and not applied: rho_c is
+used in the statement field's N_c but defined only by (B2) on
+[_proof.md](_proof.md) and identically by `affine_data` in
+`evidence/main.py` (the proof page is part of the reviewed subject, so the
+claim is well-defined as reviewed); `evidence/main.py` never exercises the
+accepted path of `check_certificate`, where N** is assembled, and a
+planted mutation dropping its +1 passes the harness (by Finding 1 that
+path is unreachable for any certificate on any of the three maps); Remark
+4's exhaustive probe is not shipped in `evidence/main.py`, and its "max
+slack 0" is true as max_c (s_c - (d_c - 1)) = 0 and false as "every class
+has zero slack"; and the docstring's mode line misdescribes `--quick`,
+`class_window` having no depth guard beyond its `v >= d` test. The grade's
+PASS is the tier-1 acceptance under `wiki/verification.md`: this card
+cites the grade (`grade.md`) and the report (`report.md`) and asserts no
+tier of its own. The acceptance is in force only while
+[[theory/spine_potential/L24_windowed_descent_schema/_index|L24]] and
+[[theory/spine_potential/L25_reaching_one_equivalence/_index|L25]] stand at
+tier at least 1 with no stale mark in the live ledger; both do at
+`c4f6a0b77` and at this filing (L25's own acceptance is conditioned on
+L24). Should either later read tier 0 or carry a stale mark for any
+reason, the same condition takes this acceptance out of force and this
+card says so; should either be refuted or return to open, this claim also
+becomes stale under the standing rules. No read-set exposure is disclosed
+in the report or found by the grader's content test, so no materiality
+ruling was needed. The acceptance applies to the statement field,
+[_proof.md](_proof.md), `evidence/_index.md` and `evidence/main.py` as they
+stand at `c4f6a0b77`, which are the current text:
+`git diff c4f6a0b77 HEAD -- collatz/theory/spine_potential/L26_schema_v1_reduction`
+shows only this card's `tier:` line, `updated:` stamp and body, the
+`verify/` row and `updated:` stamp in `evidence/_index.md` and the added
+`evidence/verify/` pages; the four non-blocking repairs the grade leaves
+to the author (Findings 2-5) are open Roadmap items, each an edit to a
+reviewed byte disclosed here when made, Finding 2's inline definition of
+rho_c to reproduce (B2)'s exactly.
 
 **Kernel surface.** The Lean triple `Collatz.L26.statement` /
 `Collatz.L26.claim` (module `Collatz.SpinePotential.L26_SchemaV1Reduction`)
@@ -137,9 +199,11 @@ discretized potential with its descent-transfer and positivity halves, the
 instantiation on the odd positives discharged through the Syracuse-side
 certificate-transfer component of `Collatz.L25.claim` -- exactly the
 prose's "Instantiating L24 ... L25 then gives the charter conclusion". The
-kernel proof passes the axiom audit, but no independent whole-statement
-fidelity audit of it is retained, so it does not raise the tier; the card
-is author-recorded.
+kernel proof passes the axiom audit, but the review read no Lean file and
+no independent whole-statement fidelity audit of it is retained, so the
+grade declined tier 2 and the kernel proof does not raise the tier beyond
+1 until such an audit is reviewed, graded and filed with the non-author
+clean-checkout Lean gate.
 
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the certificate stratum's framework theorem: the
@@ -150,16 +214,31 @@ emptiness theorems consume]].
 
 Both doors walled, the card's standing value (the block algebra, the
 reduction template, the precise schema definition) is delivered to its
-consumers, and the kernel surface is landed; open only on standing, where
-no verification record is filed.
+consumers, and the kernel surface is landed; open only on tier 2 and on
+the review's four non-blocking repairs.
 
 - [x] Proved by the self-contained argument in [_proof.md](_proof.md).
-- [ ] Tier 1: needs a record filed under `evidence/verify/` -- the subject
-  revision and paths, an independent fresh-context reviewer's report with
-  its restatement, attacks and verdict, and a grade by a grader distinct
-  from author and reviewer; the review this card describes left none.
-  Tier 2 would further need an independent whole-statement fidelity audit
-  of `Collatz.L26.claim` with its own record and grade.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, attacks and verdict refutation-failed, the reviewer's
+  independent leg and planted controls, the grader's own checks, and the
+  grade PASS by a grader distinct from author and reviewer, asserting tier
+  1 in force while L24 and L25 stand at tier at least 1 with no stale
+  mark.
+- [ ] Tier 2: needs a record filed under `evidence/verify/` of an
+  independent whole-statement fidelity audit of `Collatz.L26.claim`
+  against the statement of record -- the subject revision and paths, the
+  reviewer's report with its verdict, a separate grader's grade, and the
+  clean-checkout Lean gate run by a non-author at promotion. The filed
+  review read no Lean file, and its grade declined tier 2 on that ground.
+- [ ] The review's non-blocking repairs, each an edit to a reviewed byte to
+  be disclosed on the standing line when made: rho_c named inline in the
+  statement field, reproducing (B2)'s definition exactly (Finding 2); the
+  accepted path of `check_certificate` in `evidence/main.py`, which no leg
+  exercises and which Remark 1 of [_proof.md](_proof.md) describes as
+  live (Finding 3); Remark 4's unshipped probe and its "max slack 0"
+  summary, true as max_c (s_c - (d_c - 1)) = 0 (Finding 4); the
+  docstring's `--quick` mode line (Finding 5).
 - [x] Evidence green: the block algebra over three maps, the standalone
   exact-arithmetic certificate checker, threshold exactness in both
   directions, the stall guard, and mutation falsifiability.

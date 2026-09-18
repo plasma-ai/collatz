@@ -16,7 +16,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 
 | id | claim | area | status | tier | lean |
 | --- | --- | --- | --- | --- | --- |
-| L1 | [cycle bijection](theory/g0_cycles/L1_cycle_bijection/_index.md) | g0_cycles | proved | 0 | `Collatz.L1.claim` |
+| L1 | [cycle bijection](theory/g0_cycles/L1_cycle_bijection/_index.md) | g0_cycles | proved | 1 | `Collatz.L1.claim` |
 | L2 | [cycle equation admissibility](theory/g0_cycles/L2_cycle_equation_admissibility/_index.md) | g0_cycles | proved | 1 | `Collatz.L2.claim` |
 | L3 | [cycle product identity](theory/g0_cycles/L3_cycle_product_identity/_index.md) | g0_cycles | proved | 2 | `Collatz.L3.claim` |
 | L4 | [conditional cycle length floor](theory/g0_cycles/L4_conditional_cycle_length_floor/_index.md) | g0_cycles | proved | 0 |  |
@@ -26,7 +26,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L10 | [parity words above floor](theory/g2_divergence/b1/L10_parity_words_above_floor/_index.md) | g2_divergence | proved | 1 |  |
 | L11 | [divergent aperiodic parity](theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index.md) | g2_divergence | proved | 0 |  |
 | L12 | [preimage characterization](theory/g2_divergence/c1/L12_preimage_characterization/_index.md) | g2_divergence | proved | 1 |  |
-| L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 0 |  |
+| L13 | [ancestry graph structure](theory/g2_divergence/c1/L13_ancestry_graph_structure/_index.md) | g2_divergence | proved | 1 |  |
 | L14 | [odd children rotation](theory/g2_divergence/c1/L14_odd_children_rotation/_index.md) | g2_divergence | proved | 0 |  |
 | L15 | [congruence counting class](theory/g2_divergence/c2/L15_congruence_counting_class/_index.md) | g2_divergence | proved | 0 |  |
 | L16 | [negation transfer isomorphism](theory/g2_divergence/c2/L16_negation_transfer_isomorphism/_index.md) | g2_divergence | proved | 0 |  |
@@ -34,18 +34,18 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L18 | [regular over approximation](theory/models_computation/L18_regular_over_approximation/_index.md) | models_computation | proved | 0 | `Collatz.L18.claim` |
 | L19 | [immortal tag configurations](theory/models_computation/L19_immortal_tag_configurations/_index.md) | models_computation | proved | 0 |  |
 | L20 | [dk exactly regular](theory/models_computation/L20_dk_exactly_regular/_index.md) | models_computation | proved | 1 |  |
-| L21 | [fixed level obstruction](theory/models_computation/L21_fixed_level_obstruction/_index.md) | models_computation | proved | 0 |  |
+| L21 | [fixed level obstruction](theory/models_computation/L21_fixed_level_obstruction/_index.md) | models_computation | proved | 1 |  |
 | L22 | [sigma chi agreement](theory/models_computation/L22_sigma_chi_agreement/_index.md) | models_computation | proved | 0 |  |
 | L24 | [windowed descent schema](theory/spine_potential/L24_windowed_descent_schema/_index.md) | spine_potential | proved | 1 | `Collatz.L24.claim` |
 | L25 | [reaching one equivalence](theory/spine_potential/L25_reaching_one_equivalence/_index.md) | spine_potential | proved | 1 | `Collatz.L25.claim` |
-| L26 | [schema v1 reduction](theory/spine_potential/L26_schema_v1_reduction/_index.md) | spine_potential | proved | 0 | `Collatz.L26.claim` |
+| L26 | [schema v1 reduction](theory/spine_potential/L26_schema_v1_reduction/_index.md) | spine_potential | proved | 1 | `Collatz.L26.claim` |
 | L27 | [schema v1 impossibility](theory/spine_potential/L27_schema_v1_impossibility/_index.md) | spine_potential | proved | 0 |  |
 | L28 | [excursion obstruction 105](theory/spine_potential/L28_excursion_obstruction_105/_index.md) | spine_potential | proved | 0 |  |
 | L29 | [divergence dichotomy](theory/wall/foundations/L29_divergence_dichotomy/_index.md) | wall | proved | 1 |  |
-| L30 | [golden mean conjugacy](theory/wall/foundations/L30_golden_mean_conjugacy/_index.md) | wall | proved | 0 |  |
+| L30 | [golden mean conjugacy](theory/wall/foundations/L30_golden_mean_conjugacy/_index.md) | wall | proved | 1 |  |
 | L31 | [divergent boundary conditions](theory/wall/foundations/L31_divergent_boundary_conditions/_index.md) | wall | proved | 0 |  |
 | L32 | [class a statistics](theory/g2_divergence/b2/L32_class_a_statistics/_index.md) | g2_divergence | proved | 1 |  |
-| L33 | [tminus cycle exclusion kill](theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md) | g2_divergence | proved | 0 |  |
+| L33 | [tminus cycle exclusion kill](theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index.md) | g2_divergence | proved | 1 |  |
 | L34 | [ghost ray divergence](theory/g2_divergence/b2/L34_ghost_ray_divergence/_index.md) | g2_divergence | proved | 0 |  |
 | L35 | [periodic itinerary rigidity](theory/g2_divergence/b2/L35_periodic_itinerary_rigidity/_index.md) | g2_divergence | proved | 0 |  |
 | L36 | [child count identity](theory/g2_divergence/c1/L36_child_count_identity/_index.md) | g2_divergence | proved | 0 |  |
@@ -73,7 +73,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L58 | [window schedule certificates](theory/g2_divergence/c2/L58_window_schedule_certificates/_index.md) | g2_divergence | proved | 0 |  |
 | L59 | [unipotent transfer matrix identity](theory/g0_cycles/L59_unipotent_transfer_matrix_identity/_index.md) | g0_cycles | proved | 0 |  |
 | L62 | [t gauge capstone](theory/spine_potential/L62_t_gauge_capstone/_index.md) | spine_potential | proved | 0 |  |
-| L63 | [quantified drift floor](theory/wall/drift/L63_quantified_drift_floor/_index.md) | wall | proved | 0 |  |
+| L63 | [quantified drift floor](theory/wall/drift/L63_quantified_drift_floor/_index.md) | wall | proved | 1 |  |
 | L64 | [zero state carry defect](theory/wall/drift/L64_zero_state_carry_defect/_index.md) | wall | proved | 0 |  |
 | L65 | [shadow episode structure](theory/wall/foundations/L65_shadow_episode_structure/_index.md) | wall | proved | 0 |  |
 | L66 | [no affine linearization](theory/wall/foundations/L66_no_affine_linearization/_index.md) | wall | proved | 0 |  |

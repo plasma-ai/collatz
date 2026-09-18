@@ -1,0 +1,11 @@
+--- evidence/main.py@c4f6a0b77
++++ planted/p7_bracket.py
+@@ -82,7 +82,7 @@
+     points = odd_points(seed)
+     recip = sum(Fraction(1, x) for x in points)
+     mass = sum(Fraction(dwell, 2**j) for j, dwell in runs_of(points))
+-    bracket_ok &= Fraction(1, 2) * mass < recip <= mass
++    bracket_ok &= Fraction(1, 2) * mass < recip <= Fraction(3, 4) * mass
+ checker.check(
+     "run-mass bracket (1/2) M < Sigma <= M on the reference orbits",
+     bracket_ok,

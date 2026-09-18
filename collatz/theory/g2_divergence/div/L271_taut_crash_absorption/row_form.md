@@ -131,9 +131,9 @@ consumes the window-relative renormalized-increase identity
 tier 0, author-recorded, at (a, b) = (3, 1) with x_0 = x_start -- the
 factors 1 + 1/(3 x_j) exceed 1, so the y_j increase), the
 distinct-odd-value packing bound
-([[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii), tier 0,
-author-recorded: E_p <= 1/2 + (1/6) log k_p on pairwise-distinct odd
-values -- the all-distinct window supplies the hypothesis), and the
+([[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii), tier 1:
+E_p <= 1/2 + (1/6) log k_p on pairwise-distinct odd values -- the
+all-distinct window supplies the hypothesis), and the
 certified enclosure e^{1/2} < 1649/1000 (one integer comparison,
 e < 2.719201; the corridor lineage this row replays is filed at
 [[theory/g2_divergence/b1/L189_regime1_window_discrepancy/_index|L189]] and

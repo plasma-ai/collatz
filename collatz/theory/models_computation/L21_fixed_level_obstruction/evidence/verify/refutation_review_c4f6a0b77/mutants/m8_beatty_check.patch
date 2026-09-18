@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -142,7 +142,7 @@
+                   all(3 ** j > 2 ** j for j in range(1, kmax + 1)))
+     checker.check('dip law: appending 1 to a survivor never dips '
+                   f'(zero exceptions to k = {kmax})', append1 == 0)
+-    beatty = {(3 ** a).bit_length() for a in range(kmax + 1)}
++    beatty = {(3 ** a).bit_length() + 1 for a in range(kmax + 1)}
+     checker.check(f'realized first-dip levels to {kmax} are exactly '
+                   'the Beatty levels bit_length(3^a)',
+                   realized == {j for j in beatty if j <= kmax})

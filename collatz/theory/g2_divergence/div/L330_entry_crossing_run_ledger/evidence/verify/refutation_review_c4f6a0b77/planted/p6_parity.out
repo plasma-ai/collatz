@@ -1,0 +1,10 @@
+  [ok] run-mass bracket (1/2) M < Sigma <= M on the reference orbits
+  [ok] up-entry lemma exhaustive: forced v=1, source and landing bands, j = 2..8
+  [ok] supply cap: band coprime-3 odds + 1 <= 2^{j-1}/3 + 4, j = 2..16
+  [ok] crossing calculus: up = down + [start below], never-skip, excursion identity
+  [FAIL] landing parity arithmetic: 3 | 2^v x_1 - 1 iff (-1)^v x_1 == 1 (mod 3), exhaustive j = 2..8, v = 2..10
+  [ok] landing parity realized on every reference-orbit drop
+  [ok] 7/25 + 7/10 = 49/50 < 1
+  [ok] boundary: 7/25 + 18/25 = 1
+  [ok] geometric ratio certificate: 2 79^50 > 80^50 (tail constant 80 for beta = 7/10)
+FAILURES (1 of 9 checks): landing parity arithmetic: 3 | 2^v x_1 - 1 iff (-1)^v x_1 == 1 (mod 3), exhaustive j = 2..8, v = 2..10

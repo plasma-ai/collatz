@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:10:24Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:40:00Z
 ---
 
 # theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence
@@ -17,6 +17,13 @@ updated: 2026-09-05T00:54:50Z
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|..]]
 
 [[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/main.py|main.py]]: ...
+
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/_index|verify/]]: Independent verification records for L13: refutation_review_c4f6a0b77/
+holds the fresh-context refutation-charge whole-claim review at subject
+revision c4f6a0b77 -- the reviewer's report (verdict refutation-failed on
+the whole statement) with its forward-orbit leg and five planted controls,
+and the grade (PASS; the tier-1 acceptance in force from its filing) with
+the grader's third route -- the record the card's tier 1 cites.
 
 ***
 

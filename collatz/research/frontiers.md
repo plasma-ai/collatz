@@ -152,8 +152,8 @@ the ledger links each to its card and records its tier.
 
 ## G0: no nontrivial cycles
 
-L1, L2, and L375 form the kernel-proved base; L1 and L375 are author-recorded
-at tier 0 and L2 reads tier 1, each pending an independent fidelity audit. The
+L1, L2, and L375 form the kernel-proved base; L1 and L2 read tier 1 and L375
+is author-recorded at tier 0, each pending an independent fidelity audit. The
 corner program isolates the `m = 92` frontier and records the limits of a
 complete census. Its phase-blind, local `p`-adic, and normalized-kernel
 families meet explicit walls. The

@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
++++ b/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
+@@ -84,7 +84,7 @@
+     L = len(vs)
+     s_partial, rho = 0, 0
+     for i, v in enumerate(vs):
+-        rho += a ** (L - 1 - i) * b * 2 ** s_partial
++        rho += a ** (L - 1 - i) * b * 2 ** (s_partial + v)
+         s_partial += v
+     return a ** L, s_partial, rho
+ 

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T20:40:00Z
-updated: 2026-07-23T20:36:25Z
+updated: 2026-09-18T13:38:46Z
 ---
 
 # Proof of L33 (T-minus cycle-exclusion kill)
@@ -139,8 +139,12 @@ QED (c).
 
 **Consistency remark (not needed for the proof).** L32 applies to
 T_minus, so the 3n-1 system has density-1 finite stopping time -- the
-Terras-type counting never uses the sign of the offset. The nontrivial
-cycles live inside the finite-stopping-time set (e.g. sigma(10) = 1:
-one step from 10 dips to 5 < 10). Finite stopping time constrains size
-dips, not attractor membership: that is the precise sense in which
-stopping-time statistics are blind to the cycle component of B.
+Terras-type counting never uses the sign of the offset. Every element
+of the nontrivial cycles except the cycle minimum has finite stopping
+time (e.g. sigma(10) = 1: one step from 10 dips to 5 < 10); the cycle
+minima 1, 5 and 17 have sigma = infinity, since a cycle's minimum never
+drops below itself, and the infinite family {5 * 2^m : m >= 1} has
+sigma = 1. The minima are a finite set, so the density-1 statement is
+unaffected. Finite stopping time constrains size dips, not attractor
+membership: that is the precise sense in which stopping-time statistics
+are blind to the cycle component of B.

@@ -1,0 +1,18 @@
+  [ok] N3(20) = 27328
+  [ok] N3(20) 8-digit truncation exact = 0.02606201
+  [ok] N3(40) = 6402835000
+  [ok] N3(40) 8-digit truncation exact = 0.00582334
+  [ok] nonemptiness: N3(k) >= 1 for every k <= 40
+  [ok] all-ones witness: 3^j > 2^j for every j <= 40
+  [ok] dip law: appending 1 to a survivor never dips (zero exceptions to k = 40)
+  [ok] realized first-dip levels to 40 are exactly the Beatty levels bit_length(3^a)
+  [ok] the dipping ones-count a is unique per level
+  [ok] N5(20) = 232912 with exact truncation 0.22212219
+  [ok] N5(40) = 215787786144 with exact truncation 0.19625784
+  [ok] first-dip census: DFS per-level counts equal the DP prediction f_(j-1)(a_j) for every j <= 16
+  [ok] threshold form on every first-dip class to j = 16 (791 classes): d_p > 0 and the members straddling N_p behave exactly
+  [ok] n = 1 realization: class 1 mod 4, j = 2, a = 1, rho = 1, d = 1, n d = rho exactly
+  [ok] chi(1) = 2 and sigma(1) undefined
+  [ok] mutation: parent-level survival test (3^a > 2^(j-1)) desynchronizes the N3(20) anchor
+  [ok] mutation: shifted dip law bit_length(3^a) - 1 disagrees with the realized dip levels
+ALL CHECKS PASS (17 checks)

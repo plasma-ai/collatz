@@ -1,0 +1,42 @@
+  [ok] (i) identity at every cut, n0=27
+  [ok] sampled prefix of 27 has distinct odd values
+  [ok] (ii) packing cap P_p <= C(k_p) at every cut, n0=27
+  [ok] (ii) headline shape P_p^6 <= e^3 k_p on data, n0=27
+  [ok] (iii) density-edge certificate at every cut, n0=27
+  [ok] (i) identity at every cut, n0=703
+  [ok] sampled prefix of 703 has distinct odd values
+  [ok] (ii) packing cap P_p <= C(k_p) at every cut, n0=703
+  [ok] (ii) headline shape P_p^6 <= e^3 k_p on data, n0=703
+  [ok] (iii) density-edge certificate at every cut, n0=703
+  [ok] (i) identity at every cut, n0=871
+  [ok] sampled prefix of 871 has distinct odd values
+  [ok] (ii) packing cap P_p <= C(k_p) at every cut, n0=871
+  [ok] (ii) headline shape P_p^6 <= e^3 k_p on data, n0=871
+  [ok] (iii) density-edge certificate at every cut, n0=871
+  [ok] (i) identity at every cut, n0=63728127
+  [ok] sampled prefix of 63728127 has distinct odd values
+  [ok] (ii) packing cap P_p <= C(k_p) at every cut, n0=63728127
+  [ok] (ii) headline shape P_p^6 <= e^3 k_p on data, n0=63728127
+  [ok] (iii) density-edge certificate at every cut, n0=63728127
+  [FAIL] (ii) tightness: orbit of 3 attains P = C(3) = 128/81 exactly -- P=128/81, odd values (3, 5, 1)
+  [ok] (ii) odd-harmonic reduction S_a <= 1 + H_(a-1)/2, a <= 10000
+  [ok] (iv) linear-decay certificate 2^3 = 8 > 6
+  [ok] (iv) trivial realizer: 1 rides (100)^inf, P = (4/3)^m offsets M
+  [ok] (iv) nontrivial realizer 33554433 = 2^25 + 1 rides (100)^12
+  [ok] (iv) realizer window: distinct odds, cap applies, floor holds
+  [ok] (i)+(ii) engineered deep-germ seed 401659: identity at every cut, cap on the distinct prefix
+  [ok] (v) mirror identity at every cut, 3n-1 orbit of 5
+  [ok] (v) P^- <= 1 always, < 1 iff k_p >= 1, orbit of 5
+  [ok] (v) mirror floor n_0 M_p P^- >= 1 at every cut, orbit of 5
+  [ok] (v) mirror identity at every cut, 3n-1 orbit of 7
+  [ok] (v) P^- <= 1 always, < 1 iff k_p >= 1, orbit of 7
+  [ok] (v) mirror floor n_0 M_p P^- >= 1 at every cut, orbit of 7
+  [ok] (v) mirror identity at every cut, 3n-1 orbit of 17
+  [ok] (v) P^- <= 1 always, < 1 iff k_p >= 1, orbit of 17
+  [ok] (v) mirror floor n_0 M_p P^- >= 1 at every cut, orbit of 17
+  [ok] (v) mirror identity at every cut, 3n-1 orbit of 8
+  [ok] (v) P^- <= 1 always, < 1 iff k_p >= 1, orbit of 8
+  [ok] (v) mirror floor n_0 M_p P^- >= 1 at every cut, orbit of 8
+  [ok] (v) boundary attained: 3n-1 orbit of 8 has M_3 = 1/8 = 1/n_0
+  [ok] corrupted-data probe: identity rejects an extra halving
+FAILURES (1 of 41 checks): (ii) tightness: orbit of 3 attains P = C(3) = 128/81 exactly

@@ -1,0 +1,175 @@
+  [ok] (3x+1): every census member is a set-level cycle
+  [ok] (3x+1): Phi(C-census) == T-census (|C|=4)
+  [ok] (3x+1): Psi(T-census) == C-census (|T|=4)
+  [ok] (3x+1): Psi o Phi = id on C-census
+  [ok] (3x+1): Phi o Psi = id on T-census
+  [ok] (3x+1): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+1): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+1): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+1): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+1): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+1): no C-cycle has two consecutive odd elements
+  [ok] (3x+1): every cycle has at least one odd element
+      info (3x+1): T-cycles with consecutive odd pairs: 7 pairs; cycle sizes C=[2, 3, 5, 18] T=[1, 2, 3, 11]
+  [ok] 3x+1: trivial cycles correspond: Phi({1,4,2}) = {1,2}, Psi({1,2}) = {1,4,2}
+  [ok] 3x+1: {1,4,2} and {1,2} are set-level cycles of C and T
+  [ok] 3x+1 on Z+: positive census is exactly the trivial cycles
+  [ok] 3x+1: nontrivial <-> nontrivial (negative side, both directions)
+  [ok] (3x-1): every census member is a set-level cycle
+  [ok] (3x-1): Phi(C-census) == T-census (|C|=4)
+  [ok] (3x-1): Psi(T-census) == C-census (|T|=4)
+  [ok] (3x-1): Psi o Phi = id on C-census
+  [ok] (3x-1): Phi o Psi = id on T-census
+  [ok] (3x-1): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x-1): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x-1): same odd elements and |Phi(S)| = p - w
+  [ok] (3x-1): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x-1): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x-1): no C-cycle has two consecutive odd elements
+  [ok] (3x-1): every cycle has at least one odd element
+      info (3x-1): T-cycles with consecutive odd pairs: 7 pairs; cycle sizes C=[2, 3, 5, 18] T=[1, 2, 3, 11]
+  [ok] (5x+1): every census member is a set-level cycle
+  [ok] (5x+1): Phi(C-census) == T-census (|C|=4)
+  [ok] (5x+1): Psi(T-census) == C-census (|T|=4)
+  [ok] (5x+1): Psi o Phi = id on C-census
+  [ok] (5x+1): Phi o Psi = id on T-census
+  [ok] (5x+1): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (5x+1): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (5x+1): same odd elements and |Phi(S)| = p - w
+  [ok] (5x+1): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (5x+1): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (5x+1): no C-cycle has two consecutive odd elements
+  [ok] (5x+1): every cycle has at least one odd element
+      info (5x+1): T-cycles with consecutive odd pairs: 4 pairs; cycle sizes C=[3, 7, 10, 10] T=[2, 5, 7, 7]
+  [ok] (3x+5): every census member is a set-level cycle
+  [ok] (3x+5): Phi(C-census) == T-census (|C|=9)
+  [ok] (3x+5): Psi(T-census) == C-census (|T|=9)
+  [ok] (3x+5): Psi o Phi = id on C-census
+  [ok] (3x+5): Phi o Psi = id on T-census
+  [ok] (3x+5): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+5): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+5): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+5): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+5): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+5): no C-cycle has two consecutive odd elements
+  [ok] (3x+5): every cycle has at least one odd element
+      info (3x+5): T-cycles with consecutive odd pairs: 31 pairs; cycle sizes C=[2, 3, 4, 5, 8, 8, 18, 44, 44] T=[1, 2, 3, 3, 5, 5, 11, 27, 27]
+  [ok] (3x+7): every census member is a set-level cycle
+  [ok] (3x+7): Phi(C-census) == T-census (|C|=5)
+  [ok] (3x+7): Psi(T-census) == C-census (|T|=5)
+  [ok] (3x+7): Psi o Phi = id on C-census
+  [ok] (3x+7): Phi o Psi = id on T-census
+  [ok] (3x+7): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+7): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+7): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+7): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+7): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+7): no C-cycle has two consecutive odd elements
+  [ok] (3x+7): every cycle has at least one odd element
+      info (3x+7): T-cycles with consecutive odd pairs: 8 pairs; cycle sizes C=[2, 3, 5, 6, 18] T=[1, 2, 3, 4, 11]
+  [ok] (7x+1): every census member is a set-level cycle
+  [ok] (7x+1): Phi(C-census) == T-census (|C|=1)
+  [ok] (7x+1): Psi(T-census) == C-census (|T|=1)
+  [ok] (7x+1): Psi o Phi = id on C-census
+  [ok] (7x+1): Phi o Psi = id on T-census
+  [ok] (7x+1): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (7x+1): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (7x+1): same odd elements and |Phi(S)| = p - w
+  [ok] (7x+1): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (7x+1): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (7x+1): no C-cycle has two consecutive odd elements
+  [ok] (7x+1): every cycle has at least one odd element
+      info (7x+1): T-cycles with consecutive odd pairs: 0 pairs; cycle sizes C=[4] T=[3]
+  [ok] (3x+11): every census member is a set-level cycle
+  [ok] (3x+11): Phi(C-census) == T-census (|C|=7)
+  [ok] (3x+11): Psi(T-census) == C-census (|T|=7)
+  [ok] (3x+11): Psi o Phi = id on C-census
+  [ok] (3x+11): Phi o Psi = id on T-census
+  [ok] (3x+11): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+11): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+11): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+11): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+11): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+11): no C-cycle has two consecutive odd elements
+  [ok] (3x+11): every cycle has at least one odd element
+      info (3x+11): T-cycles with consecutive odd pairs: 14 pairs; cycle sizes C=[2, 3, 5, 7, 8, 18, 22] T=[1, 2, 3, 4, 6, 11, 14]
+  [ok] (3x+13): every census member is a set-level cycle
+  [ok] (3x+13): Phi(C-census) == T-census (|C|=13)
+  [ok] (3x+13): Psi(T-census) == C-census (|T|=13)
+  [ok] (3x+13): Psi o Phi = id on C-census
+  [ok] (3x+13): Phi o Psi = id on T-census
+  [ok] (3x+13): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+13): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+13): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+13): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+13): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+13): no C-cycle has two consecutive odd elements
+  [ok] (3x+13): every cycle has at least one odd element
+      info (3x+13): T-cycles with consecutive odd pairs: 37 pairs; cycle sizes C=[2, 3, 5, 5, 13, 13, 13, 13, 13, 13, 13, 18, 39] T=[1, 2, 3, 4, 8, 8, 8, 8, 8, 8, 8, 11, 24]
+  [ok] (3x-5): every census member is a set-level cycle
+  [ok] (3x-5): Phi(C-census) == T-census (|C|=9)
+  [ok] (3x-5): Psi(T-census) == C-census (|T|=9)
+  [ok] (3x-5): Psi o Phi = id on C-census
+  [ok] (3x-5): Phi o Psi = id on T-census
+  [ok] (3x-5): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x-5): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x-5): same odd elements and |Phi(S)| = p - w
+  [ok] (3x-5): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x-5): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x-5): no C-cycle has two consecutive odd elements
+  [ok] (3x-5): every cycle has at least one odd element
+      info (3x-5): T-cycles with consecutive odd pairs: 31 pairs; cycle sizes C=[2, 3, 4, 5, 8, 8, 18, 44, 44] T=[1, 2, 3, 3, 5, 5, 11, 27, 27]
+  [ok] (3x-7): every census member is a set-level cycle
+  [ok] (3x-7): Phi(C-census) == T-census (|C|=5)
+  [ok] (3x-7): Psi(T-census) == C-census (|T|=5)
+  [ok] (3x-7): Psi o Phi = id on C-census
+  [ok] (3x-7): Phi o Psi = id on T-census
+  [ok] (3x-7): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x-7): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x-7): same odd elements and |Phi(S)| = p - w
+  [ok] (3x-7): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x-7): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x-7): no C-cycle has two consecutive odd elements
+  [ok] (3x-7): every cycle has at least one odd element
+      info (3x-7): T-cycles with consecutive odd pairs: 8 pairs; cycle sizes C=[2, 3, 5, 6, 18] T=[1, 2, 3, 4, 11]
+  [ok] (5x-1): every census member is a set-level cycle
+  [ok] (5x-1): Phi(C-census) == T-census (|C|=4)
+  [ok] (5x-1): Psi(T-census) == C-census (|T|=4)
+  [ok] (5x-1): Psi o Phi = id on C-census
+  [ok] (5x-1): Phi o Psi = id on T-census
+  [ok] (5x-1): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (5x-1): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (5x-1): same odd elements and |Phi(S)| = p - w
+  [ok] (5x-1): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (5x-1): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (5x-1): no C-cycle has two consecutive odd elements
+  [ok] (5x-1): every cycle has at least one odd element
+      info (5x-1): T-cycles with consecutive odd pairs: 4 pairs; cycle sizes C=[3, 7, 10, 10] T=[2, 5, 7, 7]
+  [ok] (3x+17): every census member is a set-level cycle
+  [ok] (3x+17): Phi(C-census) == T-census (|C|=8)
+  [ok] (3x+17): Psi(T-census) == C-census (|T|=8)
+  [ok] (3x+17): Psi o Phi = id on C-census
+  [ok] (3x+17): Phi o Psi = id on T-census
+  [ok] (3x+17): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+17): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+17): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+17): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+17): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+17): no C-cycle has two consecutive odd elements
+  [ok] (3x+17): every cycle has at least one odd element
+      info (3x+17): T-cycles with consecutive odd pairs: 21 pairs; cycle sizes C=[2, 3, 5, 9, 10, 10, 18, 49] T=[1, 2, 3, 6, 6, 7, 11, 31]
+  [ok] (3x+19): every census member is a set-level cycle
+  [ok] (3x+19): Phi(C-census) == T-census (|C|=6)
+  [ok] (3x+19): Psi(T-census) == C-census (|T|=6)
+  [ok] (3x+19): Psi o Phi = id on C-census
+  [ok] (3x+19): Phi o Psi = id on T-census
+  [ok] (3x+19): Phi(S) is a T-cycle for every C-cycle S
+  [ok] (3x+19): Psi(S) is a C-cycle for every T-cycle S
+  [ok] (3x+19): same odd elements and |Phi(S)| = p - w
+  [ok] (3x+19): D = {mu+b : u odd} subset of the C-cycle, |D| = w
+  [ok] (3x+19): E = {mu+b : u odd} disjoint from the T-cycle, |E| = w
+  [ok] (3x+19): no C-cycle has two consecutive odd elements
+  [ok] (3x+19): every cycle has at least one odd element
+      info (3x+19): T-cycles with consecutive odd pairs: 16 pairs; cycle sizes C=[2, 3, 5, 16, 18, 28] T=[1, 2, 3, 11, 11, 17]
+  [ok] 5x+1 / 3x-1 / 3x+5 / 3x+7 on Z+: min of each positive C-cycle is odd, min preserved by Phi
+ALL PASS

@@ -1,0 +1,11 @@
+--- evidence/main.py@c4f6a0b77
++++ planted/p6_parity.py
+@@ -160,7 +160,7 @@
+         for v in range(2, 11):
+             divisible = (2**v * x1 - 1) % 3 == 0
+             sign = 1 if v % 2 == 0 else -1
+-            parity_ok &= divisible == ((sign * x1) % 3 == 1)
++            parity_ok &= divisible == ((sign * x1) % 3 == 2)
+             if x1 % 3 == 0:
+                 parity_ok &= not divisible
+ checker.check(

@@ -177,11 +177,13 @@ reading: `depends_on: [L21]` is kept as a lineage declaration; the proof
 cites L21 once, in Step 4, as the source of the term never-dipped, which the
 statement defines inline, and the grader ruled L21 terminology and
 definitional material, not a load-bearing premise, so the acceptance holds
-whatever L21's tier; L21 reads proved, tier 0, no stale mark, in the live
-ledger at this filing, as it did at `c031baa02`. A preserved checker under
-L497's `evidence/verify/` re-derives clauses (i), (ii) and (iv) as inputs to
-that claim's second-route leg; it names L497 as its subject, covers no part
-of clause (iii), and is not a record for this claim. The
+whatever L21's tier; L21 read proved, tier 0, no stale mark, in the live
+ledger at `c031baa02` and at `ed04172cd`, where the record was filed, and
+reads tier 1 on the refutation review filed under its `evidence/verify/`. A
+preserved checker under L497's `evidence/verify/` re-derives clauses (i),
+(ii) and (iv) as inputs to that claim's second-route leg; it names L497 as
+its subject, covers no part of clause (iii), and is not a record for this
+claim. The
 [[research/models_computation/survival_sturmian_cocycle_l47/doors/semantic_depth/_index|semantic_depth]]
 door holds the deeper verification designs; the filed review ran its
 third-implementation design (a no-nu DP to k = 40), its off-by-one hunt (nu_m

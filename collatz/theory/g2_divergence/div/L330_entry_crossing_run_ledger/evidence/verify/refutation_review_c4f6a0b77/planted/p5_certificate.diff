@@ -1,0 +1,11 @@
+--- evidence/main.py@c4f6a0b77
++++ planted/p5_certificate.py
+@@ -194,7 +194,7 @@
+ checker.check(
+     "geometric ratio certificate: 2 79^50 > 80^50 "
+     "(tail constant 80 for beta = 7/10)",
+-    2 * 79**50 > 80**50,
++    2 * 78**50 > 80**50,
+ )
+ 
+ sys.exit(checker.finish())

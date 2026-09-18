@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:49:26Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T14:16:56Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction/evidence
@@ -19,6 +19,12 @@ updated: 2026-09-05T00:54:50Z
 [[theory/models_computation/L21_fixed_level_obstruction/_index|..]]
 
 [[theory/models_computation/L21_fixed_level_obstruction/evidence/main.py|main.py]]: ...
+
+[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/_index|verify/]]: Verification lane for L21: refutation_review_c4f6a0b77/, the record of
+the graded fresh-context refutation-charge review at c4f6a0b77 (verdict
+refutation-failed; grade PASS, tier 1 in force, with the realization
+witness added to the proof page as the grade's first condition), which
+the claim's tier 1 cites.
 
 ***
 

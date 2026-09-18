@@ -1,0 +1,155 @@
+== plant_A_phi_half.py (--quick): exit 1
+  [ok] {1, 2} is a T-cycle (tools map)
+  [ok] {1, 4, 2} is a C-cycle (tools map)
+  [ok] negative T-cycle through -1 closes with length 1
+  [ok] negative T-cycle through -5 closes with length 3
+  [ok] negative T-cycle through -17 closes with length 11
+  [ok] Psi({1, 2}) = {1, 4, 2}
+  [ok] Phi({1, 4, 2}) = {1, 2}
+  [ok] bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] sweep [-2000, 2000]: exactly the four known T-cycles
+  [ok] bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] C-sweep [-2000, 2000]: exactly the four known C-cycles
+  [FAIL] C-sweep cycle (min -272): Phi lands on a T-census cycle -- Phi min -182
+  [FAIL] C-sweep cycle (min -20): Phi lands on a T-census cycle -- Phi min -14
+  [FAIL] C-sweep cycle (min -2): Phi lands on a T-census cycle -- Phi min -2
+  [ok] C-sweep cycle (min 1): Phi lands on a T-census cycle
+  [FAIL] Phi bijects the C-census onto the T-census (both signs)
+  [ok] mutation: corrupted insertion 3u - 1 fails the C-cycle check
+FAILURES (4 of 23 checks): C-sweep cycle (min -272): Phi lands on a T-census cycle, C-sweep cycle (min -20): Phi lands on a T-census cycle, C-sweep cycle (min -2): Phi lands on a T-census cycle, Phi bijects the C-census onto the T-census (both signs)
+
+== plant_B_psi_before.py (--quick): exit 1
+  [ok] {1, 2} is a T-cycle (tools map)
+  [ok] {1, 4, 2} is a C-cycle (tools map)
+  [ok] negative T-cycle through -1 closes with length 1
+  [ok] negative T-cycle through -5 closes with length 3
+  [ok] negative T-cycle through -17 closes with length 11
+  [ok] Psi({1, 2}) = {1, 4, 2}
+  [ok] Phi({1, 4, 2}) = {1, 2}
+  [FAIL] bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=2 w=1
+  [ok] bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [FAIL] bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=3 w=2
+  [FAIL] bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=11 w=7
+  [ok] sweep [-2000, 2000]: exactly the four known T-cycles
+  [FAIL] bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=11 w=7
+  [FAIL] bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=3 w=2
+  [ok] bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [FAIL] bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=2 w=1
+  [ok] C-sweep [-2000, 2000]: exactly the four known C-cycles
+  [ok] C-sweep cycle (min -272): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -20): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -2): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min 1): Phi lands on a T-census cycle
+  [ok] Phi bijects the C-census onto the T-census (both signs)
+  [ok] mutation: corrupted insertion 3u - 1 fails the C-cycle check
+FAILURES (6 of 23 checks): bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+
+== plant_D_psi_every.py (--quick): exit 1
+  [ok] {1, 2} is a T-cycle (tools map)
+  [ok] {1, 4, 2} is a C-cycle (tools map)
+  [ok] negative T-cycle through -1 closes with length 1
+  [ok] negative T-cycle through -5 closes with length 3
+  [ok] negative T-cycle through -17 closes with length 11
+  [FAIL] Psi({1, 2}) = {1, 4, 2}
+  [ok] Phi({1, 4, 2}) = {1, 2}
+  [FAIL] bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=2 w=1
+  [ok] bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [FAIL] bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=3 w=2
+  [FAIL] bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=11 w=7
+  [ok] sweep [-2000, 2000]: exactly the four known T-cycles
+  [FAIL] bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=11 w=7
+  [FAIL] bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=3 w=2
+  [ok] bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [FAIL] bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=2 w=1
+  [ok] C-sweep [-2000, 2000]: exactly the four known C-cycles
+  [ok] C-sweep cycle (min -272): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -20): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -2): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min 1): Phi lands on a T-census cycle
+  [ok] Phi bijects the C-census onto the T-census (both signs)
+  [ok] mutation: corrupted insertion 3u - 1 fails the C-cycle check
+FAILURES (7 of 23 checks): Psi({1, 2}) = {1, 4, 2}, bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+
+== plant_G_phi_evens.py (--quick): exit 1
+  [ok] {1, 2} is a T-cycle (tools map)
+  [ok] {1, 4, 2} is a C-cycle (tools map)
+  [ok] negative T-cycle through -1 closes with length 1
+  [ok] negative T-cycle through -5 closes with length 3
+  [ok] negative T-cycle through -17 closes with length 11
+  [ok] Psi({1, 2}) = {1, 4, 2}
+  [ok] Phi({1, 4, 2}) = {1, 2}
+  [ok] bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] sweep [-2000, 2000]: exactly the four known T-cycles
+  [ok] bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] C-sweep [-2000, 2000]: exactly the four known C-cycles
+  [FAIL] C-sweep cycle (min -272): Phi lands on a T-census cycle -- Phi min -91
+  [FAIL] C-sweep cycle (min -20): Phi lands on a T-census cycle -- Phi min -7
+  [ok] C-sweep cycle (min -2): Phi lands on a T-census cycle
+  [FAIL] C-sweep cycle (min 1): Phi lands on a T-census cycle -- Phi min 1
+  [FAIL] Phi bijects the C-census onto the T-census (both signs)
+  [ok] mutation: corrupted insertion 3u - 1 fails the C-cycle check
+FAILURES (4 of 23 checks): C-sweep cycle (min -272): Phi lands on a T-census cycle, C-sweep cycle (min -20): Phi lands on a T-census cycle, C-sweep cycle (min 1): Phi lands on a T-census cycle, Phi bijects the C-census onto the T-census (both signs)
+
+== plant_H_len.py (--quick): exit 1
+  [ok] {1, 2} is a T-cycle (tools map)
+  [ok] {1, 4, 2} is a C-cycle (tools map)
+  [ok] negative T-cycle through -1 closes with length 1
+  [ok] negative T-cycle through -5 closes with length 3
+  [ok] negative T-cycle through -17 closes with length 11
+  [ok] Psi({1, 2}) = {1, 4, 2}
+  [ok] Phi({1, 4, 2}) = {1, 2}
+  [FAIL] bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=2 w=1
+  [FAIL] bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=1 w=1
+  [FAIL] bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=3 w=2
+  [FAIL] bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=11 w=7
+  [ok] sweep [-2000, 2000]: exactly the four known T-cycles
+  [FAIL] bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=11 w=7
+  [FAIL] bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=3 w=2
+  [FAIL] bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=1 w=1
+  [FAIL] bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it -- p=2 w=1
+  [ok] C-sweep [-2000, 2000]: exactly the four known C-cycles
+  [ok] C-sweep cycle (min -272): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -20): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -2): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min 1): Phi lands on a T-census cycle
+  [ok] Phi bijects the C-census onto the T-census (both signs)
+  [ok] mutation: corrupted insertion 3u - 1 fails the C-cycle check
+FAILURES (8 of 23 checks): bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it, bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+
+== plant_I_census.py (--quick): exit 1
+  [ok] {1, 2} is a T-cycle (tools map)
+  [ok] {1, 4, 2} is a C-cycle (tools map)
+  [ok] negative T-cycle through -1 closes with length 1
+  [ok] negative T-cycle through -5 closes with length 3
+  [ok] negative T-cycle through -17 closes with length 11
+  [ok] Psi({1, 2}) = {1, 4, 2}
+  [ok] Phi({1, 4, 2}) = {1, 2}
+  [ok] bridge on T-cycle through 1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -1: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -5: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on T-cycle through -17: Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [FAIL] sweep [-2000, 2000]: exactly the four known T-cycles -- minima found: [-136, -10, -1, 1]
+  [ok] bridge on sweep cycle (min -136): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min -10): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min -1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] bridge on sweep cycle (min 1): Psi gives a C-cycle, length p + w, same odds, Phi returns it
+  [ok] C-sweep [-2000, 2000]: exactly the four known C-cycles
+  [ok] C-sweep cycle (min -272): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -20): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min -2): Phi lands on a T-census cycle
+  [ok] C-sweep cycle (min 1): Phi lands on a T-census cycle
+  [ok] Phi bijects the C-census onto the T-census (both signs)
+  [ok] mutation: corrupted insertion 3u - 1 fails the C-cycle check
+FAILURES (1 of 23 checks): sweep [-2000, 2000]: exactly the four known T-cycles

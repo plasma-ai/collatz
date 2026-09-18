@@ -1,0 +1,35 @@
+  [ok] (i) additive integer form == n_p 2^e and == 3^k n_0 P_p, all n_0 <= 3000, 150 steps
+  [ok] (i) additive form on the 63728127 ride, 400 cuts -- None
+  [ok] (ii) exact P_p <= C(k_p) at every distinct-window cut, all n_0 <= 20000 -- max P/C = 1
+  [ok] (ii) headline ln P_p <= 1/2 + (1/6) ln k_p on the same sweep -- min margin = 0.2123
+  [ok] (iii) density-edge display k_p >= alpha p - (...)/ln 6 on the same sweep -- min slack = 0.1185
+  [ok] (iv) k_p = 0 floor D_p >= -ln n_0/ln 6 on the same sweep -- min slack = 0.0000
+   equality P_p = C(k_p) instances (n0, p, k): [(1, 1, 1), (1, 2, 1), (1, 3, 1), (2, 2, 1), (2, 3, 1), (2, 4, 1), (3, 8, 3), (3, 9, 3), (3, 10, 3), (4, 3, 1), (4, 4, 1), (4, 5, 1), (6, 9, 3), (6, 10, 3), (6, 11, 3), (8, 4, 1), (8, 5, 1), (8, 6, 1), (12, 10, 3), (12, 11, 3)] ... count 84
+  [ok] (ii) equality set: only k in {1, 3} appear for n_0 <= N_EXACT (odd values {1} or {1,3,5}) -- ks = [1, 3]
+  [ok] (ii)/(iii) float margins stay positive for 20000 < n_0 <= 200000 -- min head margin 0.2123, min edge slack 0.1185
+  [ok] (ii) exact C(k)^6 <= LB(e^3) k for 1 <= k <= 1500
+  [ok] (ii) ln C(k) <= 1/2 + ln k/6 for k <= 10^6 (float) -- min margin 0.21232 at k=1
+  [ok] (ii) S-chain (1/3) S_k <= 1/2 + ln k/6 for k <= 10^6 (float), min = 1/6 at k=1 -- min 0.16667
+   asymptotic constant ln C(k) - ln k/6 at k=10^6: 0.26921 (bound 0.5)
+  [ok] classical H_m <= 1 + ln m for m <= 10^6 (float; equality at m=1) -- min slack 0.00e+00
+  [ok] H_1 = 1 <= 1 + ln 1 and H_2 = 3/2 <= 1 + ln 2
+  [ok] (ii) k=1: C(1) = 4/3 and C^6 <= LB(e^3) k exactly
+  [ok] (ii) k=2: C(2) = 40/27 and C^6 <= LB(e^3) k exactly
+  [ok] (ii) k=3: C(3) = 128/81 and C^6 <= LB(e^3) k exactly
+  [ok] (iv) 1 - 3 alpha < 0 iff 8 > 6
+  [ok] (iv) 2^{2m+1} + 1 rides (100)^m EXACTLY (m rounds, not m+1) for m = 1..40
+  [ok] (iv) n_0 = 2^25 + 1 rides (100)^12 exactly
+  [FAIL] (iv) n rides (100)^m iff n = 1 (mod 2^{2m+1}), m <= 6 sampled
+  [ok] (iv) orbit of 1: P_{3m} = (4/3)^m, D_{3m} = m(1 - 3 alpha) < 0, m <= 29
+  [ok] (iv) for n_0 = 2^25 + 1 the log floor exceeds the (100)^inf line from some p on -- first p = 196
+  [ok] (iv) 2^25+1 window p=36: k=12, e=24, odds distinct, P <= C(12), n_36 = 3^12*2+1
+  [ok] (v) P^- <= 1 at every cut, all 3n-1 orbits n_0 <= 10000, 300 steps
+  [ok] (v) P^- < 1 iff k_p >= 1
+  [ok] (v) mirror identity and M_p >= 1/n_0 at every cut
+  [ok] (v) M_p > 1/n_0 and 1/(n_0 P^-) > 1/n_0 whenever k_p >= 1
+  [ok] (v) equality M_p = 1/n_0 exactly at (2^a, a), a <= 13 -- [(1, 0), (2, 1), (4, 2), (8, 3), (16, 4), (32, 5)]...
+  [ok] (v) orbit of 8 under 3n-1: 8->4->2->1, M_3 = 1/8
+  [ok] (v)-gloss witness: orbit of 1 at p=6 has M_6 = 9/16 < 1/(n_0 C(2)) = 27/40 (cap needs distinctness)
+  [ok] M_p = 6^{D_p} identity (float, k,e < 50)
+
+REVIEWER CHECKS: FAILURES: ['(iv) n rides (100)^m iff n = 1 (mod 2^{2m+1}), m <= 6 sampled']

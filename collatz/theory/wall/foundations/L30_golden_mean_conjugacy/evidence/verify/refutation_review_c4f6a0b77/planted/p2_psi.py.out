@@ -1,0 +1,8 @@
+  [ok] Terras core: residues mod 2^k <-> first k T-parities bijective, exhaustive k <= 10; prefix determined by n mod 2^k (offsets through 2^100)
+  [FAIL] psi round trip: injective with parse(psi(t)) == t over all t, lengths <= 10 (2046 inputs)
+  [FAIL] GM parsing: every golden-mean word of length <= 16 parses uniquely (psi(decoded) + partial == word), counts match Fibonacci (6762 words)
+  [FAIL] pi = psi o Q: C-itinerary == psi(T-parities), no factor 11, n <= 1000 exhaustive + large starters (32 T-steps each)
+  [ok] preimage counts: evens get an odd preimage (y-1)/3, odds get none; 2y always; exhaustive mod 2^k, k <= 8
+  [ok] Markov measure: stationary, total mass 1, shift-invariant, mu[1] = 1/3, mu[11] = 0, mu[w] <= (1/2)^floor(m/2), all admissible cylinders of length <= 12, exact Fractions
+  [ok] Haar defect: C-preimage share is 3/2 on every even ball and 1/2 on every odd ball mod 2^4 (counted exhaustively mod 2^8)
+FAILURES (3 of 7 checks): psi round trip: injective with parse(psi(t)) == t over all t, lengths <= 10 (2046 inputs), GM parsing: every golden-mean word of length <= 16 parses uniquely (psi(decoded) + partial == word), counts match Fibonacci (6762 words), pi = psi o Q: C-itinerary == psi(T-parities), no factor 11, n <= 1000 exhaustive + large starters (32 T-steps each)

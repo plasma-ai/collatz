@@ -54,10 +54,10 @@ statement: |
   (ii); the -1 system cannot dip at all: the decay budget's
   direction consumes the sign of the additive constant
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T20:10:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:45:00Z
 ---
 
 # theory/wall/drift/L63_quantified_drift_floor
@@ -159,43 +159,83 @@ exactly) -- the corrected boundary is the honest one, and the ledger sentence
 as the drift family's quantitative anchor: the packing brick under
 every crash-stratum exclusion the family grades]].
 
-**Standing.** Proved (see
-[_proof.md](_proof.md)). Machine evidence green in quick and full
-modes: the exact identity at every cut of long rides, the packing
-cap with its tightness witness, the certified headline cap shape in
-exact rational form, the odd-harmonic rational reduction, the crash
-certificates with the nontrivial realizer, and the mirror floor with
-its attained boundary. The one classical input, the
-harmonic-integral bound H_m <= 1 + log m, is cited, not
-machine-checked; everything else in the certificate chain is checked
-exactly. Recorded by its author (tier 0). This card describes a
-fresh-context refutation review that re-derived all five clauses from
-scratch (including the telescoping identity, the sorted-values packing
-argument with its equality case, the log chain, and the mirror boundary
-carve-out), re-ran the evidence green with both planted evidence mutants
-caught (a shifted packing bound and a lost halving count), and pressed
-four attack legs without refutation -- the identity in both forms at
-every cut of fourteen engineered seeds including cuts inside 18-, 34-,
-and 60-step halving runs, with the exact (iii)/(iv) display certificate
-decided two-sidedly by rational enclosures of e^3; a packing-cap sweep
-over every distinct-prefix cut to n_0 <= 30000 with the equality census
-and the headline shape certified for ALL k <= 5000; a crash-stratum
-squeeze on the valuation-spike family with a minimum-slack sweep and the
-full 3n-1 mirror including the orbit-of-8 boundary; and an original
-2-adic germ-class realizer solver that computes, with no floor input,
-the minimal realizers of arbitrary golden-mean words -- including
-linear-decay families and the page's own (100)^12 witness 2^25 + 1,
-reproduced independently -- and confirms the floor and cap survive on
-every lifted realizer. No record of that review (revision, scope,
-verdict, grade) is retained under `evidence/verify/`, so it confers no
-tier.
+**Standing.** Proved at tier 1 (see [_proof.md](_proof.md)). Machine
+evidence green in quick and full modes: the exact identity at every cut of
+long rides, the packing cap with its tightness witness, the certified
+headline cap shape in exact rational form, the odd-harmonic rational
+reduction, the crash certificates with the nontrivial realizer, and the
+mirror floor with its attained boundary. The one classical input, the
+harmonic-integral bound H_m <= 1 + log m, is cited, not machine-checked;
+everything else in the certificate chain is checked exactly. The whole
+statement survived an independent fresh-context refutation-charge review at
+revision `c4f6a0b77` (reviewer: fresh-context session, Claude Fable 5.1;
+verdict **refutation-failed**), graded **PASS** by a separately spawned
+fresh-context grader (Claude Fable 5.1), distinct from author and reviewer;
+the record is retained under
+[[theory/wall/drift/L63_quantified_drift_floor/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency row read. The review
+re-derived all five clauses -- the identity (i) by the additive integer
+form on every start n_0 <= 3000 and on the 63728127 ride; the packing
+majorization with its equality case and the headline constant in its own
+units (C(k)^6 <= LB(e^3) k exactly to k = 1500, the margin at least 0.21
+for k <= 10^6, the S-chain margin exactly 1/6 at k = 1); the (iii) and (iv)
+displays over every distinct-window cut of every start n_0 <= 200000 (exact
+to n_0 <= 20000, floats above) with the equality census of the cap over
+n_0 <= 20000 (k in {1, 3} only); the (100)^inf realizer sentences, the log
+floor crossing the linear line for n_0 = 2^25 + 1 from p = 196 on; and the
+3n-1 mirror on every orbit n_0 <= 10000 with the boundary's full equality
+set {(2^a, a)} -- reran the author evidence in both modes and planted two
+controls on it; the grader re-derived the cap and the log chain by hand and
+by its own exact-arithmetic program, confirmed the extraction against the
+frozen revision, reran the evidence, the reviewer's code and the planted
+controls, and ran the content test for independence. Four findings, none
+load-bearing: the last sentence of (v) carries (ii)'s distinctness
+hypothesis only through the words "of (ii)" and fails read free-standing on
+the orbit of 1 (Finding 1, low); the headline-shape and density-edge
+evidence legs run only on rides with large odd values and pass a planted
+constant 1/4, so they do not test the constant 1/2, which the proof
+warrants (Finding 2, low); the Conventions sentence on certificate forms
+overreaches for H_m <= 1 + log m, and "exact integer certificate" names a
+display containing e^3 decided by a rational lower bound (Finding 3, low,
+wording); the o(1) in the (iv) slope constant of the proof is not needed
+(Finding 4, trivial). The grade's PASS is the tier-1 acceptance: this card
+cites the grade (`grade.md`) and the report (`report.md`) and asserts no
+tier of its own. It applies to the statement field with its Conventions and
+Scope paragraphs, [_proof.md](_proof.md), `evidence/_index.md` and
+`evidence/main.py` as they stand at `c4f6a0b77`, which are the current
+text: none of the findings' wording or harness suggestions is applied, and
+`git diff c4f6a0b77` on this folder shows only this card's tier line,
+`updated:` stamp and body (Standing and Roadmap), the `verify/` row and
+`updated:` stamp in `evidence/_index.md`, and the added `evidence/verify/`
+record; when any finding's repair is made, it is an edit to a reviewed byte
+disclosed here. `depends_on` is empty and the proof consumes no ledger row
+as a premise (L44, L29, L31 and L10 are terminology, a re-derived aside, a
+derivation target and an informative pointer), so no premise's standing can
+make this acceptance stale. An earlier fresh-context review described on
+this card through `c4f6a0b77` -- re-deriving the five clauses, re-running
+the evidence with two planted mutants caught, and pressing four attack legs
+including a 2-adic germ-class realizer solver -- left no retained record
+and conferred no tier; its structural findings are kept in the Adversarial
+standing paragraph. No Lean declaration exists for this claim, so tier 2 is
+not in question.
 
 ## Roadmap
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, ten attacks and verdict refutation-failed, the
+  reviewer's programs and two planted controls with their transcripts, the
+  grader's spot-check, and the grade PASS by a grader distinct from author
+  and reviewer.
+- [ ] The review's non-blocking suggestions, each an edit to a reviewed
+  byte to be disclosed on the standing line when made: add "on windows
+  with distinct odd values" to the last sentence of (v) (Finding 1); give
+  the evidence an exact leg C(k)^6 <= LB(e^3) k over 1 <= k <= 10^4 so the
+  headline constant has a failing input (Finding 2); narrow the
+  Conventions sentence on certificate forms and the "exact integer
+  certificate" wording in `evidence/_index.md` and `main.py` (Finding 3);
+  drop the o(1) from the (iv) slope constant in `_proof.md` (Finding 4).
 - [x] Machine evidence green in quick and full modes; the cap (ii) is
   tight (the orbit of 3 attains C(3) = 128/81 exactly), and the mirror
   boundary (v) stands in its corrected form.

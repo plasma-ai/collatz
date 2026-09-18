@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T23:41:07Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T14:16:56Z
 ---
 
 # theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence
@@ -18,14 +18,13 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]: Second-route check for L330 from the fresh-context adversarial
-round: the ledger recounted at orbit level by a different method
-(run detection instead of the primary's crossing loop) on 60
-random seeds up to 2^44 -- bracket, crossing identity, excursion
-identity, never-skip, the U_j cap, up-entry v/band properties,
-and drop parity -- plus an exhaustive band-boundary probe to
-j <= 22 (no odd x0 below the band floor ever crosses up).
-Exit 0 = all attacks survived.
+[[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|verify/]]: Independent verification records for L330: main.py, the harness of an
+earlier fresh-context adversarial review, kept as a leg without a
+report (it confers no tier), and refutation_review_c4f6a0b77/, the
+graded refutation-charge whole-claim review at subject revision
+c4f6a0b77 (verdict refutation-failed; grade PASS, tier 1 for the
+reviewed text conditional on the (e) display repair made at filing);
+the repaired statement stays author-recorded.
 
 ***
 

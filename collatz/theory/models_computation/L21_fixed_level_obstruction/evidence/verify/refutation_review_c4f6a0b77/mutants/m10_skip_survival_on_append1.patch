@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -74,7 +74,7 @@
+             for bit in (0, 1):
+                 a2 = a + bit
+                 survives = multiplier ** a2 > 2 ** (j - level_shift)
+-                if survives:
++                if survives or bit == 1:
+                     nxt[a2] = nxt.get(a2, 0) + count
+                 elif bit == 1:
+                     append1_dips += count

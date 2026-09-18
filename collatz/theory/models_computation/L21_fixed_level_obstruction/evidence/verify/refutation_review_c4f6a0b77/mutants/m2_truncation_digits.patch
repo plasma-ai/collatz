@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -49,7 +49,7 @@
+ 
+ # Anchors: (count, exact 8-digit truncated fraction numerator), i.e.
+ # count * 10^8 // 2^k.
+-N3_ANCHORS = {20: (27328, 2606201), 40: (6402835000, 582334)}
++N3_ANCHORS = {20: (27328, 2606201), 40: (6402835000, 582335)}
+ N5_ANCHORS = {20: (232912, 22212219), 40: (215787786144, 19625784)}
+ 
+ 

@@ -41,10 +41,10 @@ statement: |
   (Terras 1976), cited as context, not asserted here. [map:
   shortcut T]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L20]
 created: 2026-07-23T16:45:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:45:00Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction
@@ -122,28 +122,80 @@ threshold form on every first-dip class in range against the exact
 orbit value, and runs mutation-falsifiability probes. Exact integer
 arithmetic throughout.
 
-**Standing.** Proved (see [_proof.md](_proof.md)); the proof is self-contained
-given the threshold form of one descent event, which is
+**Standing.** Proved at tier 1 (see [_proof.md](_proof.md)); the proof is
+self-contained given the threshold form of one descent event, which is
 [[theory/models_computation/L20_dk_exactly_regular/_index|L20]]'s machine-verified
 step. Machine evidence green in quick and full modes: DP anchors and fractions,
 nonemptiness at every k <= 40, append-1-never-dips with zero exceptions across
 all survivor states, realized dip levels exactly the Beatty set, per-class
 threshold audit against exact orbit values, the n = 1 tight-point data, and
 mutation probes (a parent-level survival test and a shifted Beatty law are both
-caught). Author-recorded at tier 0. An independent fresh-context review is
-described here as having counted with two semantics of its own — a parity-word
-DP and materialized class enumeration via independent affine tracking, whose
-agreement at every k <= 24 re-proves the Terras bijection on the range —
-recomputed the full k = 1..40 obstruction table and diffed it row-by-row
-against the retired evidence (all 40 rows identical, so this page's
-anchors-only compression lost nothing), re-run the Beatty window in exact
-integers to k <= 24 with the equality case pinned at exactly (0, 1) for
-a <= 200, and audited the threshold clause per first-dip class against exact
-orbits; no report, grade or verification record of that review is retained in
-this repository, so it warrants no tier, and the claim stands as
-author-recorded until a record is filed under `evidence/verify/`. A
-refutation program against the dip law and the count table is recorded
-walled at the
+caught). The whole statement survived an independent fresh-context
+refutation-charge review at revision `c4f6a0b77` (reviewer: fresh-context
+session, Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** by a
+separately spawned fresh-context grader (Claude Fable 5.1), distinct from
+author and reviewer; the record is retained under
+[[theory/models_computation/L21_fixed_level_obstruction/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, the legs with their rerun lines and the dependency
+reading. The review restated all three clauses with their quantifiers, ran
+thirteen attacks, re-derived by hand the dip law with its b = 1 and equality
+cases, the threshold form and the realization of every Beatty level, reran
+the author evidence in both modes (14 and 17 checks, exit 0), and rebuilt the
+claim by routes sharing no primitive with this page: N3(k) for every k <= 20
+by orbit enumeration under the actual map T with no parity-word DP, N3(k) to
+k = 40 by a backward memoized recursion on the `bit_length` primitive, and
+the partition identity 2^k = N3(k) + sum_j FD(j) 2^{k-j} to k = 40, all
+agreeing on 27,328 and 6,402,835,000 and on both exact truncations; the dip
+law exhaustive over states to j = 400 and the general realization witness to
+a = 3000; the threshold form on every first-dip class to j = 14 (142 classes)
+with T^j(n) computed by iterating the map, n = 1 the only tight member found;
+the Terras bijection at k = 20 under (3, +1) and at k = 16 under (3, -1); the
+(3, +1) and (3, -1) never-dipped counts at k = 16, which coincide (2114) while
+no residue mod 2^16 is never-dipped under both; and ten planted controls on the
+author harness. The grader reran the author evidence, the reviewer's legs and
+the planted controls, and checked the claim by its own pure-Python script
+iterating T: a brute-force census over all 2^k classes for every k <= 14 against
+the recursion, the dip law to j = 300, the witness to a = 1500 and the threshold
+form on all 57 first-dip classes to j = 12. Six findings, none a counterexample
+or an unproved load-bearing step: the never-dipped definition "for every j <= k"
+literally admits j = 0, where 1 > 1 fails, while the statement's own gloss
+chi(n) > k, the proof's Step 1 and the evidence's DP all fix the reading
+1 <= j <= k, under which every clause holds (F1, wording); the proof page argued
+the realization direction of "exactly" in (ii) only "in the computed range" (F2,
+closed by the general witness now on the page); the evidence's straddle leg
+fixes N_p only to within the class spacing 2^j, a +1 shift of the threshold
+passing all 791 classes to j = 16 because N_p is never itself a member, the
+exact formula resting on the re-derived algebra (F3); two harness legs are
+arithmetic identities no DP state can falsify (F4); L20 is the one consumed
+premise, definitional plus a one-line algebraic consequence, both re-derived,
+and L22, L492 and L493 are context only (F5); and the evidence index's `main.py`
+row carries no description (F6). The grade's PASS is the tier-1 acceptance: this
+card cites the grade (`grade.md`) and the report (`report.md`) and asserts no
+tier of its own. Per the grade's first condition the current text of
+[_proof.md](_proof.md) differs from the reviewed text at `c4f6a0b77` by exactly
+one addition: the parenthesis closing Step 2 ("the dipping a exists and the
+survivor count f_{j-1}(a) at that a is positive in the computed range") is
+replaced by the general realization witness 1^a 0^{j-1-a} with
+j = bit_length(3^a), valid for every a >= 0, which the report supplied and the
+grade re-derived; the statement field, the Conventions and Scope paragraphs,
+`evidence/_index.md` less its generated `verify/` row and `updated:` stamp, and
+`evidence/main.py` are the reviewed bytes
+(`git diff c4f6a0b77 HEAD -- <this folder>` shows that addition and the
+`updated:` stamp of `_proof.md`, this card's tier line, `updated:` stamp and
+body, the `verify/` row and `updated:` stamp of `evidence/_index.md`, and the
+added `verify/` pages and record). The wording repair the review recommends for
+F1 ("for every 1 <= j <= k" in the statement field and at the proof's opening
+definition) and the F6 description are not made here; each is an edit to a
+reviewed byte to be disclosed on this line when made. Dependency reading:
+`depends_on: [L20]`; L20 read proved, tier 1, no stale mark at `c4f6a0b77` and
+reads the same in the live ledger at this filing; the proof takes from L20 the
+Terras bijection (definitional) and the threshold form n d_p > rho_p (a one-line
+consequence of the affine identity), both re-derived in the report and by the
+grader, so the acceptance holds under either classification of that citation. No
+excluded material reached the reviewer; the grade records no exposure. A
+refutation program against the dip law and the count table is recorded walled at
+the
 [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]]
 door. The [[library/dynamics_symbolic|symbolic shelf's Ostrowski-automata
 holdings name this page's Beatty dip law as the substrate they would ground]] —
@@ -158,10 +210,16 @@ proof. No Lean declaration exists for this claim in this tree.
   DP for the exact counts to k = 40, the two-line exact-integer dip
   law pinning first dips to the Beatty levels, and the threshold form
   with n = 1 as the realized obstruction.
-- [ ] Tier 1: needs a record filed under `evidence/verify/` — the subject
-  revision and paths, an independent fresh-context reviewer's report with its
-  restatement, attacks and verdict, and a grade by a grader distinct from author
-  and reviewer; the review this card describes left none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` — the
+  subject revision and paths, the fresh-context reviewer's report with its
+  restatement, attacks and verdict refutation-failed, the reviewer's legs and
+  planted controls with recorded outputs, the grader's check, and the grade
+  PASS by a grader distinct from author and reviewer.
+- [ ] The review's recommended wording repairs, each an edit to a reviewed
+  byte to be disclosed on the standing line when made: the never-dipped
+  definition should read "for every 1 <= j <= k" in the statement field and
+  at the proof's opening definition (F1); the evidence index's `main.py` row
+  should carry a description (F6). Neither affects the verdict.
 - [x] Machine evidence green in both modes with mutation probes; refutation
   program walled at
   [[research/models_computation/fixed_level_obstruction_l21/doors/refute_beatty_dip_law/_index|refute_beatty_dip_law]].

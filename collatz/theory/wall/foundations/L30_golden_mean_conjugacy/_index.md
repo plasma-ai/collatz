@@ -48,10 +48,10 @@ statement: |
   integers follows from (v), by design [map: C on Z_2; shortcut T
   named in the conjugacy factorization]
 status: proved
-tier: 0
+tier: 1
 depends_on: []
 created: 2026-07-23T20:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:39:38Z
 ---
 
 # theory/wall/foundations/L30_golden_mean_conjugacy
@@ -140,28 +140,85 @@ pi = psi o Q on exhaustive and large starters, the preimage-count
 shadow mod 2^k, the exact Markov-measure ledger (stationarity, total
 mass, shift invariance, odd mass 1/3, the nonatomicity bound), and
 the Haar defect counts, all in exact integer and Fraction arithmetic.
-Recorded by its author (tier 0). This card describes a fresh-context
-refutation review that re-ran the evidence green with both evidence
-mutants caught and pressed five attack legs without refutation — an
-independent implementation of the Terras bijection to depth 20; brute
-preimage counts mod 2^17 against the three-evens/one-odd shadow; the
-itinerary identity pi = psi o Q extended beyond the page's scope to
-negative integers and rational 2-adics in exact Fraction arithmetic; a
-full measure-ledger audit with the sharp maximal cylinder mass
-(2/3)(1/2)^floor(m/2) and the Haar defect verified on every ball class
-(including 2 mod 4) by two independent methods; and an original
-determinacy-modulus attack establishing c_k = k + #odd(T) sharp at every
-residue depth k <= 14, with every admissible word of length <= 18
-pulling back to exactly one 2-adic ball. No record of that review
-(revision, scope, verdict, grade) is retained under `evidence/verify/`,
-so it confers no tier.
+
+The whole statement survived an independent fresh-context refutation-charge
+review at revision `c4f6a0b77` (reviewer: fresh-context session, Claude
+Fable 5.1; verdict **refutation-failed**), graded **PASS** by a separately
+spawned fresh-context grader (Claude Fable 5.1), distinct from author and
+reviewer; the record is retained under
+[[theory/wall/foundations/L30_golden_mean_conjugacy/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+whose filing page names the subject revision and paths (the statement field
+with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
+`evidence/_index.md`, `evidence/main.py`, this claim's row of
+`collatz/standing.md` and `tools/` at that revision), the reviewer and the
+grader by role and model, the dependency rows read, and the reviewer's
+read-set exposure with the grader's ruling. The review re-derived the three
+weakest steps by hand (the passage from the level-k Terras bijections to the
+homeomorphism Q, the C-time gluing pi = psi o Q, and the exact Markov
+arithmetic of (v) with both cylinder bounds), pressed ten attacks with a
+standard-library leg in exact arithmetic -- the inverse Terras map by
+backward recursion for every word of length <= 16, backward preimage
+enumeration of C mod 2^(k+1) for k <= 12 with the explicit 2-adic points
+-1/3 and 1/3, golden-mean counts by transfer matrix for L <= 40, the
+itinerary identity on every residue class mod 2^k for k <= 14 (negative and
+non-integer 2-adic points included) and on n in [-3000, -1], a closed form
+nu(r + 2^k Z_2) = (4/3)2^-k on even classes and (2/3)2^-k on odd classes
+checked against the Markov ledger with C-invariance on every class for
+k <= 10, the cylinder maxima for m <= 24, the Haar defect on every ball
+j <= 10 with T-invariance of Haar, and a periodic-point census
+#Fix(C^n) = Lucas(n) for n <= 12 -- reran the author evidence in both modes
+(exit 0, 7 checks) and planted seven controls on it, every one caught; the
+grader re-derived the C-time gluing and the closed form of (v) by hand,
+checked them by a third route on exact rational 2-adic points, reran the
+author evidence and the reviewer's leg, inspected every mutant diff and
+reran two. Four findings, none a counterexample or an unproved load-bearing
+step: the word "natural" in (v)'s last consequence sentence is interpretive,
+the provable content being nu(odds) = 1/3, and the pointwise reading is
+forbidden by the next sentence and the Scope paragraph (Finding 1, minor, a
+wording note under the 2-adic conjugacy item, not a leak); the statement
+asserts Haar T-invariant while the proof page derives only the C-defect,
+the deduction following in one line from (ii) or from
+T^-1(B) = 2B union (2B - 1)/3 (Finding 2, minor); the author evidence checks
+a nonatomicity bound weaker than the proof's pairing bound and sharp
+maximum, both of which the reviewer's leg checks exactly and finds true
+(Finding 3, note); the author evidence touches only positive integers, the
+`tools` maps raising on n <= 0, while the proofs are algebraic over Z_2 and
+the reviewer's leg covers every residue class (Finding 4, note). The
+reviewer read, beyond the commissioned "Tiers" section of
+`wiki/anatomy.md`, that page's "Collatz-specific" section and heading list,
+law text and not claim content, and disclosed it; the grader ruled the
+exposure immaterial by the content test (nothing in the report could only
+have come from those sections, and neither the direction of any attack nor
+the strength of the refutation charge followed them), and the record's
+filing page states the ruling. The grade's PASS is the tier-1 acceptance:
+this card cites the grade (`grade.md`) and the report (`report.md`) and
+asserts no tier of its own. It applies to the statement field with its
+Conventions and Scope paragraphs, [_proof.md](_proof.md),
+`evidence/_index.md` and `evidence/main.py` as they stand at `c4f6a0b77`,
+and the current text is the reviewed text: the statement field,
+[_proof.md](_proof.md) and `evidence/main.py` are byte-identical to
+`c4f6a0b77`, and every reviewed sentence of `evidence/_index.md` is
+unchanged (its `evidence/verify/` link row is new). The one-line
+T-invariance deduction (Finding 2) and the tightening of the "natural"
+wording (Finding 1) are not made; when either is, this line discloses it.
+The proof consumes no claim as a premise (`depends_on: []`, confirmed by the
+review's dependency reading), so no premise's later standing can make this
+acceptance stale.
+
+History by revision: the row read tier 1 at 44fe37a57 and was lowered to
+tier 0 at 5155ab64f for want of a retained report or grade; it returns to
+tier 1 on the record above. An earlier fresh-context refutation review,
+described here before that record was filed, left no retained report, grade
+or leg and conferred no tier; the record that does is the one above.
 
 ## Roadmap
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+  the subject revision and paths, the fresh-context reviewer's report with
+  its restatement, ten attacks and verdict refutation-failed, the reviewer's
+  leg and seven planted controls with their outputs, and the grade PASS by
+  a grader distinct from author and reviewer, with its immaterial ruling on
+  the reviewer's read-set exposure; the claim consumes no premise.
 - [x] Machine evidence green in quick and full modes, exact integer and
   Fraction arithmetic throughout; self-contained — the classical
   full-shift input is proved on-page.

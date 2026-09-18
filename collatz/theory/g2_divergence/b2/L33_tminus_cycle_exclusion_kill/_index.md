@@ -39,11 +39,11 @@ statement: |
   [map: Level-M mixed-offset systems in shortcut normalization;
   genuine T (j = 1, b = +1) and T_minus (j = 1, b = -1) are members]
 status: proved
-tier: 0
+tier: 1
 depends_on:
   - L32
 created: 2026-07-23T20:40:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:38:46Z
 ---
 
 # theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill
@@ -98,10 +98,14 @@ speaks to it -- the class boundary itself encodes (2,3) vs (2,5). The
 witness's exceptional set here is the cycle component of B; the
 divergence component is the separate witness on L34 (ghost-ray
 divergence). And the statistics are consistent throughout: L32 applies
-to T_minus, whose nontrivial cycles live inside the finite-stopping-time
-set (sigma(10) = 1 -- one step from 10 dips to 5). Finite stopping time
-constrains size dips, not attractor membership; that is the precise
-sense in which stopping-time statistics are blind to cycles.
+to T_minus, and every element of its nontrivial cycles except the cycle
+minimum has finite stopping time (sigma(10) = 1 -- one step from 10 dips
+to 5), while the cycle minima 1, 5 and 17 have sigma = infinity (a
+cycle's minimum never drops below itself) and the infinite family
+{5 2^m : m >= 1} has sigma = 1; the minima are a finite set, so L32(i)'s
+density-1 statement is untouched. Finite stopping time constrains size
+dips, not attractor membership; that is the precise sense in which
+stopping-time statistics are blind to cycles.
 
 **How to verify.** [_proof.md](_proof.md) proves Lemma M by three
 finite-level steps (level maps tau_m, per-parity bijectivity, the 2^j
@@ -118,46 +122,112 @@ the {5 2^m} family, and the direct-count form of Ax3 on integer ranges.
 L33 as the cycle-face witness of its statistics no-go: the honest 3n-1
 member that makes class-A mechanisms provably sign-blind]].
 
-**Standing.** Proved by the self-contained argument in
-[_proof.md](_proof.md). The strongest
-recorded attack -- hunting a Lemma-M break at depths and levels beyond
-the machine-checked range -- is preserved as a walled door: the
-induction is uniform in k and j, and the degenerate control shows the
-(Nd) hypothesis is exactly where the theorem would break if it could.
-The claim is recorded by its author (tier 0). This card describes a
-fresh-context refutation review -- the statement audited
-clause-by-clause against the row of record (the tight all-depths Ax3
-confirmed as inherited, not silently strengthened; the depends_on [L32]
-edge matched exactly), every proof step re-derived hostilely (level-map
-well-definedness, both injectivity cases including the automatic j = 1
-instance of (Nd), the word-count induction, the axiom bookkeeping, the
-cycle arithmetic by hand, and the one-directional L32 consumption
-checked for circularity), the evidence mutation-tested for teeth
-(corrupted cycle element, degenerate table swap, and a shifted-offset
-variant all caught; one surviving probe traced and shown a provable
-semantic no-op), and four original attacks (exhaustive T_minus orbit
-classification to 10^6 with stray-cycle detection, Lemma M at untested
-mixed j = 3 and j = 4 systems by an independent full-period counting
-method, a degenerate j = 3 teeth control, and L32's finite-N counting
-display instantiated on T_minus at 10^6) -- that failed to refute the
-claim. The review's one precision finding (machine coverage of mixed
-systems stopped at j = 2) is repaired in the evidence as it stands: the
-leg-1 sweep now includes a genuinely mixed j = 3 system. No record of
-that review (revision, scope, verdict, grade) is retained under
-`evidence/verify/`, so it confers no tier.
+**Standing.** Proved at tier 1 by the self-contained argument in
+[_proof.md](_proof.md). The strongest recorded attack -- hunting a
+Lemma-M break at depths and levels beyond the machine-checked range --
+is preserved as a walled door: the induction is uniform in k and j, and
+the degenerate control shows the (Nd) hypothesis is exactly where the
+theorem would break if it could. The whole statement survived an
+independent fresh-context refutation-charge review at revision
+`c4f6a0b77` (reviewer: fresh-context session, Claude Fable 5.1; verdict
+**refutation-failed**), graded **PASS** by a separately spawned
+fresh-context grader (Claude Fable 5.1), distinct from author and
+reviewer; the record is retained under
+[[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+whose filing page names the subject revision and paths, the reviewer
+and the grader by role and model, the grade's four conditions, and the
+dependency row as read and as live. The review ran fourteen attacks:
+Step 1's level-map identity and both injectivity cases of Step 2
+re-derived (the (Nd) case through the clause the proof compresses, that
+the tau_m-image of r reduced mod 2^j is the (Nd)-image of
+r mod 2^(j+1)) and checked by brute force on 28 (Nd) tables at j = 1..5
+with 12 non-(Nd) controls; the Step 3 induction re-derived uniformly in
+k and j and confirmed by direct integer iteration over full periods,
+the controls breaking uniformity by k <= 4; the strong Ax3 at
+non-multiples of 2^(k+j) (error strictly below 2^j); the constants and
+the class-A tuple requirements against L32's exact axioms; the cycles,
+their disjointness, (WD) and the {5 2^m} family by exact arithmetic;
+(c) as an entailment over the model class with no escaping Q; the "in
+particular" sentence; the statement's edge cases; the one-way
+consumption of L32; and the author evidence rerun in both modes with
+four planted controls, all caught. The grader re-derived Steps 1-4, (b)
+and (c), reran the evidence, the reviewer's checks and the controls,
+and ran its own integer-route checks on tables the reviewer did not use
+(an exhaustive j = 2 sweep of all 54 (WD) offset tables with odd
+offsets in [-9, 9]; a searched (Nd) table at j = 4 with at least five
+distinct offsets, seven in the table found). Five findings, none
+touching clauses (a)-(c), the constants or the map convention. Finding 1
+(medium, not load-bearing) found a false sentence in this card's Honesty
+and scope paragraph and in the proof's consistency remark: the
+nontrivial cycles do not "live inside the finite-stopping-time set",
+since every cycle minimum has sigma = infinity (sigma(1) = sigma(5) =
+sigma(17) = infinity); only the non-minimal cycle elements have finite
+sigma, and the infinite family {5 2^m : m >= 1} has sigma = 1. Per the
+grade's second condition both sentences are corrected in place in this
+filing, so the current text differs from the reviewed text at
+`c4f6a0b77` by exactly those two corrections -- this card's Honesty and
+scope paragraph (card body, not the statement field) and the consistency
+remark closing [_proof.md](_proof.md) (marked not needed for the proof)
+-- and by nothing else: `git diff c4f6a0b77` on this folder shows those
+two edits, this card's `tier:` line, `updated:` stamp, Standing and
+Roadmap, the `updated:` stamp of `_proof.md`, the `verify/` row and
+`updated:` stamp in `evidence/_index.md`, and the added
+`evidence/verify/` record. The grade's PASS is the tier-1 acceptance:
+this card cites the grade (`grade.md`) and the report (`report.md`) and
+asserts no tier of its own. It applies to the statement field with its
+scope paragraph, `_proof.md`, `evidence/_index.md` and
+`evidence/main.py` as they stand at `c4f6a0b77`; the statement field,
+the prose of `evidence/_index.md` and `evidence/main.py` are the
+reviewed bytes, and `_proof.md` is the reviewed text except for the
+disclosed remark. Findings 2-4 (low, not load-bearing, recommended and
+not applied: write T_b : Z_{>=1} -> Z_{>=1}; separate "B(T_minus) is
+infinite" from "three disjoint cycles" in (c); add one N not divisible
+by 2^(k+j) to evidence leg 4) and Finding 5 (nit: Step 2's "self-map"
+is a map between two sets of equal size) stand as findings on the
+record page and as open Roadmap items; each is an edit to a reviewed
+byte, disclosed here when made. The grade's first condition: L32, the
+only cited premise, is load-bearing only for the "in particular"
+sentence of (c) and stood at tier 1 with no stale mark in the live
+ledger at this filing; if L32 later falls to tier 0 for want of a
+retained record this acceptance stays in force and this card discloses
+L32's live standing; if L32 is refuted or its proof fails, L33 becomes
+stale. An earlier review described on this card through `c4f6a0b77`
+(the statement audited clause by clause against the row of record,
+every proof step re-derived, the evidence mutation-tested, and four
+original attacks: exhaustive T_minus orbit classification to 10^6 with
+stray-cycle detection, Lemma M at mixed j = 3 and j = 4 systems by a
+full-period counting method, a degenerate j = 3 control, and L32's
+finite-N counting display on T_minus at 10^6; its one precision
+finding, machine coverage of mixed systems stopping at j = 2, repaired
+in the evidence by the j = 3 sweep) left no retained record and
+conferred no tier; the text it described is part of what this record
+reviewed. No Lean declaration exists for this claim in this tree.
 
 ## Roadmap
 
-Nothing mathematical is open: the no-go, the described scrutiny, and the
+Nothing mathematical is open: the no-go, the filed review, and the
 walling of its lone recorded attack
 ([[research/g2_divergence/b2/tminus_cycle_exclusion_kill_l33/doors/untested_level_break/_index|untested_level_break]],
 (Nd) shown sharp by the degenerate control) are folded into the standing prose.
-Open:
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, fourteen attacks and verdict refutation-failed,
+  the reviewer's program and four planted controls with outputs captured
+  at filing, and the grade PASS by a grader distinct from author and
+  reviewer, with the two in-place corrections its second condition
+  required made and disclosed in Standing.
+- [ ] The review's non-blocking repairs, each an edit to a reviewed byte
+  to be disclosed on the standing line when made: write
+  T_b : Z_{>=1} -> Z_{>=1} in the statement, which (WD) and the Ax1 step
+  already force (Finding 2); separate "B(T_minus) is infinite" from
+  "three disjoint cycles" in (c), since {1} is not in B (Finding 3); add
+  one N not divisible by 2^(k+j) to evidence leg 4, whose N = 2^12 and
+  2^16 make the rounding term identically 0 (Finding 4); call Step 2's
+  odd branch a map between two sets of equal size, not a self-map
+  (Finding 5); and drop the parenthetical of the leg-5 line in the
+  `evidence/main.py` docstring, which repeats the corrected sentence.
+  None affects the verdict.
 
 ## Research
 

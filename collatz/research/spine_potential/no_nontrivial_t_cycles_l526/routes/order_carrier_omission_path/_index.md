@@ -198,7 +198,7 @@ no residue sweep, no floor raise -- the kill lives in one algebraic
 omission statement in a fixed order. The chain, in map grammar (held
 tiers read live; the map asserts navigation, never standing):
 
-1. HELD -- [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 0). The
+1. HELD -- [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 1). The
    T-side frame: positive T-cycles are the object, the corner pair is
    the frontier's normal form. Sanctions every T-side statement below.
 2. HELD -- [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]

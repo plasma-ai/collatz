@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
++++ b/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
+@@ -115,7 +115,7 @@
+     aL, s, rho = affine_data(vs, ab)
+     if d < tau:
+         return False, "start residue shallower than gauge depth", None
+-    if d - s < tau:
++    if False:
+         return False, "endpoint residue shallower than gauge depth", None
+     g_start = gamma[r % 2 ** tau] if tau > 0 else Fraction(1)
+     end_r = ((aL * r + rho) >> s) % 2 ** tau if tau > 0 else 1

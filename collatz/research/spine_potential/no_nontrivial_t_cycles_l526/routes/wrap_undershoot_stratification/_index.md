@@ -100,7 +100,7 @@ diversity only.
 
 ## End-to-end map (navigation only; lead language throughout)
 
-1. HELD — L1 (tier 0) and L2 (tier 1), read live (scope: positive
+1. HELD — L1 and L2 (both tier 1), read live (scope: positive
    T-cycles and their cycle-equation stratum). Any nontrivial cycle
    presents as an admissible word with the exact closure demand; the
    per-rotation grouped forms are algebraic rearrangements of that

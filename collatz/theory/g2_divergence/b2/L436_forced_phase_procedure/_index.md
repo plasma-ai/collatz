@@ -131,9 +131,10 @@ classification question lives as the open door
 instance complies, and the missing pieces are named. Author-recorded
 (tier 0): no report, grade or verification record of an independent
 review of this claim is retained in this repository, so no tier is
-warranted; the consumed premises L433 and L33 are author-recorded as
-well. Both `evidence/main.py` (author-recorded evidence) and the
-retained reviewer harness below (a reviewer leg) re-run the two
+warranted; the consumed premise L433 is author-recorded as well, and
+L33 reads tier 1 on the refutation review filed under its
+`evidence/verify/`. Both `evidence/main.py` (author-recorded evidence)
+and the retained reviewer harness below (a reviewer leg) re-run the two
 exact finite certificates; neither is an independent record.
 Described scrutiny, none of it with a retained record (revision,
 scope, verdict, grade): an independent fresh-context refutation

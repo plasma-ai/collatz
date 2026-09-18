@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:45:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-18T13:45:00Z
 ---
 
 # theory/models_computation/L21_fixed_level_obstruction/_proof
@@ -81,8 +81,14 @@ consecutive powers of 3 cannot share a dyadic octave (ratio
 3 > 2). Hence first descents occur exactly at the Beatty levels
 {floor(a log2 3) + 1 : a >= 0} = {1, 2, 4, 5, 7, 8, 10, 12, 13,
 15, 16, 18, 20, 21, 23, 24, 26, 27, 29, ...}, and every such level
-is realized (the dipping a exists and the survivor count f_{j-1}(a)
-at that a is positive in the computed range).
+is realized, for every a >= 0: put j = bit_length(3^a), so
+2^{j-1} <= 3^a < 2^j and j - 1 >= a, and take the word
+1^a 0^{j-1-a}. Its prefix of length i has a_i = min(i, a) ones;
+for i <= a the level-i test reads 3^i > 2^i, and for
+a < i <= j - 1 it reads 3^a >= 2^{j-1} >= 2^i, strict because
+3^a = 2^i has no solution with i >= 1. So the word survives every
+level 1..j-1, and appending 0 gives 3^a < 2^j at level j: a first
+dip at j.
 
 ## Step 3: thresholds (iii)
 

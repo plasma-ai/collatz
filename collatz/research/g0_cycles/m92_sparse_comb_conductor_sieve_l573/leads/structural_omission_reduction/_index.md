@@ -32,7 +32,7 @@ decide, never exit codes alone.
 ***
 
 **Standing: everything below is tier 0.** No tier is asserted for any statement
-authored here. Consumed at their ledger tiers: L1/L375 (tier 0), L2 (tier 1);
+authored here. Consumed at their ledger tiers: L1/L2 (tier 1), L375 (tier 0);
 L371/L369/L229/L230/L370/L372/L45/L5/L118/L167 (tier 0) and **L240** (tier 0);
 L573/L574/L575/L618/L619 (proved|0, this chain's own tier-0 ground) and
 L221 (proved|0). The corner window

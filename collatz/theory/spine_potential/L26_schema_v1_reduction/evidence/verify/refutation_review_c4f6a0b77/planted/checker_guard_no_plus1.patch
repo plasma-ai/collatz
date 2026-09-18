@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
++++ b/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
+@@ -171,7 +171,7 @@
+         gmax, gmin = max(gamma.values()), min(gamma.values())
+     else:
+         gmax = gmin = Fraction(1)
+-    stall_guard = gmax // gmin + 1
++    stall_guard = gmax // gmin
+     return True, {"base_case_bound": max(max(thresholds), stall_guard)}
+ 
+ 

@@ -1,0 +1,168 @@
+== plant1_cycle.py (full): exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [ok] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 9
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 9
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 9
+  [ok] Lemma M count = 2^j for j = 3 mixed, all k <= 9
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [ok] fixed point: T_minus(1) = 1
+  [ok] 3-cycle 5 -> 7 -> 10 -> 5
+  [FAIL] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 200 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [ok] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [ok] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (1 of 18 checks): 11-cycle at 17 exact
+
+== plant1_cycle.py --quick: exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [ok] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 6
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 6
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 6
+  [ok] Lemma M count = 2^j for j = 3 mixed, all k <= 6
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [ok] fixed point: T_minus(1) = 1
+  [ok] 3-cycle 5 -> 7 -> 10 -> 5
+  [FAIL] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 50 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [ok] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [ok] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (1 of 18 checks): 11-cycle at 17 exact
+
+== plant2_nd.py (full): exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [FAIL] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 9
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 9
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 9
+  [FAIL] Lemma M count = 2^j for j = 3 mixed, all k <= 9
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [ok] fixed point: T_minus(1) = 1
+  [ok] 3-cycle 5 -> 7 -> 10 -> 5
+  [ok] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 200 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [ok] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [ok] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (2 of 18 checks): (Nd) holds for the mixed j = 3 system (images distinct), Lemma M count = 2^j for j = 3 mixed, all k <= 9
+
+== plant2_nd.py --quick: exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [FAIL] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 6
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 6
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 6
+  [FAIL] Lemma M count = 2^j for j = 3 mixed, all k <= 6
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [ok] fixed point: T_minus(1) = 1
+  [ok] 3-cycle 5 -> 7 -> 10 -> 5
+  [ok] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 50 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [ok] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [ok] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (2 of 18 checks): (Nd) holds for the mixed j = 3 system (images distinct), Lemma M count = 2^j for j = 3 mixed, all k <= 6
+
+== plant3_offset.py (full): exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [ok] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 9
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 9
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 9
+  [ok] Lemma M count = 2^j for j = 3 mixed, all k <= 9
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [FAIL] fixed point: T_minus(1) = 1
+  [FAIL] 3-cycle 5 -> 7 -> 10 -> 5
+  [FAIL] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 200 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [ok] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [ok] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (3 of 18 checks): fixed point: T_minus(1) = 1, 3-cycle 5 -> 7 -> 10 -> 5, 11-cycle at 17 exact
+
+== plant3_offset.py --quick: exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [ok] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 6
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 6
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 6
+  [ok] Lemma M count = 2^j for j = 3 mixed, all k <= 6
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [FAIL] fixed point: T_minus(1) = 1
+  [FAIL] 3-cycle 5 -> 7 -> 10 -> 5
+  [FAIL] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 50 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [ok] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [ok] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (3 of 18 checks): fixed point: T_minus(1) = 1, 3-cycle 5 -> 7 -> 10 -> 5, 11-cycle at 17 exact
+
+== plant4_level.py (full): exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [ok] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 9
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 9
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 9
+  [ok] Lemma M count = 2^j for j = 3 mixed, all k <= 9
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [ok] fixed point: T_minus(1) = 1
+  [ok] 3-cycle 5 -> 7 -> 10 -> 5
+  [ok] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 200 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [FAIL] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 8, N = 65536
+  [FAIL] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (2 of 18 checks): realizers match the level-map prediction for T (+1), realizers match the level-map prediction for T_minus (-1)
+
+== plant4_level.py --quick: exit 1
+  [ok] (Nd) holds for the mixed j = 2 system (images distinct)
+  [ok] (Nd) holds for the mixed j = 3 system (images distinct)
+  [ok] Lemma M count = 2^j for T (+1), all k <= 6
+  [ok] Lemma M count = 2^j for T_minus (-1), all k <= 6
+  [ok] Lemma M count = 2^j for j = 2 mixed, all k <= 6
+  [ok] Lemma M count = 2^j for j = 3 mixed, all k <= 6
+  [ok] degenerate j = 2 table collides mod 4 ((Nd) fails)
+  [ok] degenerate control: uniform count BREAKS without (Nd)
+  [ok] fixed point: T_minus(1) = 1
+  [ok] 3-cycle 5 -> 7 -> 10 -> 5
+  [ok] 11-cycle at 17 exact
+  [ok] the three cycles are pairwise disjoint
+  [ok] {5 * 2^m} in B(T_minus) for m <= 50 (halves to 5, locks into the 5-cycle, never 1)
+  [ok] tight Ax3 for T (+1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [FAIL] realizers match the level-map prediction for T (+1)
+  [ok] tight Ax3 for T_minus (-1): |count(w, N) - N 2^-k| <= 2^j at k = 6, N = 4096
+  [FAIL] realizers match the level-map prediction for T_minus (-1)
+  [ok] sigma(10) = 1 under T_minus (10 -> 5 dips immediately)
+FAILURES (2 of 18 checks): realizers match the level-map prediction for T (+1), realizers match the level-map prediction for T_minus (-1)
+

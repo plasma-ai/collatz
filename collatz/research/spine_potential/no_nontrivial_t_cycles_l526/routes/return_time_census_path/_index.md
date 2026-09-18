@@ -42,7 +42,7 @@ stack is the pinning stack — and diverge at every gap.
 
 ## The chain
 
-1. **HELD — [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 0).** T-cycles
+1. **HELD — [[theory/g0_cycles/L1_cycle_bijection/_index|L1]] (tier 1).** T-cycles
    and charter cycles determine each other with odd elements preserved, so
    a return-time frame built on the Syracuse odd map speaks for the charter
    target.

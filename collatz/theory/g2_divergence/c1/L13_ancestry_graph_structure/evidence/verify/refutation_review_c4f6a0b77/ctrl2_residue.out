@@ -1,0 +1,13 @@
+  [ok] (a) orbit of 1 is the 3-cycle 1 -> 4 -> 2 -> 1
+  [ok] (a) exact period 3 (no earlier return)
+  [FAIL] (b) pred(1) = {2}, pred(2) = {4}, pred(4) = {8, 1}
+  [ok] (b) every convergent n <= 200 outside the cycle passes through 8
+  [FAIL] C (3n+1): backward tree above 3-multiples = doubling ray (m < 100, ceiling 10000)
+  [ok] C (3n+1): ancestor count = floor(log2(x/m)) + 1 exactly
+  [ok] (d) orbit of 3 is 3, 10, 5, 16, 8, 4, 2, 1
+  [FAIL] Cm (3n-1) cousin: backward tree above 3-multiples = doubling ray (m < 100, ceiling 10000)
+  [ok] Cm (3n-1) cousin: ancestor count = floor(log2(x/m)) + 1 exactly
+  [ok] cousin cycle through 1 has exact period 2
+  [ok] cousin cycle through 5 has exact period 5
+  [ok] cousin cycle through 17 has exact period 18
+FAILURES (3 of 12 checks): (b) pred(1) = {2}, pred(2) = {4}, pred(4) = {8, 1}, C (3n+1): backward tree above 3-multiples = doubling ray (m < 100, ceiling 10000), Cm (3n-1) cousin: backward tree above 3-multiples = doubling ray (m < 100, ceiling 10000)

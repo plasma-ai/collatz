@@ -1,0 +1,6 @@
+A1 cycles found among n <= 100000 : {(1, 2, 4)}
+A2 (pred, cycle node) entry pairs: {(8, 4)} bad: []
+A3 forward ancestor ray + count identity (m <= 300 , X = 20000 ): True
+A4 L12 closed form brute force (m <= 30000 ): True
+A5 floor(log2(x//m)) == floor(log2(x/m)) for integer x >= m: True
+INDEPENDENT ATTACKS ALL PASS

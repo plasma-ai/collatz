@@ -161,10 +161,11 @@ statement defines inline and which the reviewer confirmed is L21's own
 definition specialized to (3, +1); no theorem clause of L21 is consumed, the
 nonemptiness, all-ones and first-dip facts being re-proved inside L47 for
 general m. The grader ruled L21 terminology and definitional material, not a
-part (e) citation, so part (e) passes whatever L21's tier. At this filing the
-live ledger reads L21 proved, tier 0, no stale mark, its card unchanged since
-`c031baa02`; the `depends_on: [L21]` declaration is kept as a lineage
-declaration, and the card's Standing says L21 is cited as terminology only.
+part (e) citation, so part (e) passes whatever L21's tier. At this filing
+(`ed04172cd`) the live ledger read L21 proved, tier 0, no stale mark, its
+card unchanged since `c031baa02`; the `depends_on: [L21]` declaration is kept
+as a lineage declaration, and the card's Standing says L21 is cited as
+terminology only.
 This filing sets L47's row to tier 1 on this record.
 
 **Standing.** The grade's acceptance is in force from this landing: L47

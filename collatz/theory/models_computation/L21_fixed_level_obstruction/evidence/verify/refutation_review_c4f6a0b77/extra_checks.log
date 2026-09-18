@@ -1,0 +1,10 @@
+  A: 791 first-dip classes to j = 16; N_p is itself a class member in 0 of them: []
+  A: min gap (first member >= N_p) - N_p over classes = 1; a threshold formula off by +c is invisible to the straddle leg for c <= min gap
+  [ok] B: (3,+1) and (3,-1) never-dipped counts at k = 16 coincide (2114 vs 2114)
+  [ok] B: class-word bijection under (3,-1) at k = 16
+  [ok] B: N3(16) = 2114 under both
+  B: number of residues never-dipped under both maps simultaneously: 0 (classes differ; counts coincide)
+  [ok] C: every tested member of every never-dipped class mod 2^14 (734 classes, 3 members each) has T^j(n) > n for all 1 <= j <= 14
+  [ok] D: #{n in [2^14, 2^15) : chi(n) > 14} = 734 equals the strict-form count 734
+  [ok] D: literal reading with j = 0 included leaves 0 never-dipped classes (unsatisfiable)
+ALL PASS

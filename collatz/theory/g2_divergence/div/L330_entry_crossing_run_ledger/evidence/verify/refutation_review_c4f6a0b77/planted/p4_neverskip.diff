@@ -1,0 +1,11 @@
+--- evidence/main.py@c4f6a0b77
++++ planted/p4_neverskip.py
+@@ -139,7 +139,7 @@
+         for prev, nxt in zip(points, points[1:]):
+             if prev < threshold <= nxt:
+                 ups += 1
+-                crossing_ok &= nxt < 2 ** (j + 1)  # never-skip
++                crossing_ok &= nxt < 2**j + 2**(j-2)  # PLANTED false stronger bound
+             elif nxt < threshold <= prev:
+                 downs += 1
+                 excursions += 1

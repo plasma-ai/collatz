@@ -1,0 +1,22 @@
+Route A: max orbit value 6973568801 (int64 safe: True)
+  [ok] Route A: Terras bijection at k = 20: 1048576 distinct words of 2^20
+  [ok] Route A: N3(20) = 27328
+  Route A N3(k), k = 1..20: [1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734, 1295, 2114, 4228, 7495, 14990, 27328]
+  [ok] Route B: N3(20) = 27328
+  [ok] Route B: N3(40) = 6402835000
+  [ok] Route A == Route B for every k <= 20
+  [ok] Route B tables agree with backward recursion at k = 20, 40
+  [ok] nonemptiness N3(k) >= 1 for all 1 <= k <= 40
+  [ok] all-ones class survives: f_k(k) == 1 for all 1 <= k <= 40
+  [ok] Route C: 2^k = N3(k) + sum FD(j) 2^(k-j) for all k <= 40
+  FD(j) for j = 1..30: [1, 1, 0, 1, 2, 0, 3, 7, 0, 12, 0, 30, 85, 0, 173, 476, 0, 961, 0, 2652, 8045, 0, 17637, 51033, 0, 108950, 312455, 0, 663535, 0]
+  [ok] FD(j) > 0 exactly at Beatty levels j <= 40
+  27328/2^20 = 427/16384 = exact decimal 0.02606201171875
+  [ok] truncation of N3(20)/2^20 to 8 digits is 0.02606201
+  [ok] exact decimal of 27328/2^20 is 0.02606201171875
+  6402835000/2^40 = 800354375/137438953472; 10^12 * fr40 floor = 5823344508
+  [ok] truncation of N3(40)/2^40 to 8 digits is 0.00582334
+  [ok] N3(40) ends in exactly three zeros
+  [ok] Beatty list matches bit_length(3^a), a = 0..18
+  [ok] floor(a log2 3) + 1 (float) agrees with bit_length(3^a) for a <= 2000
+ALL PASS

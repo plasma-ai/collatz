@@ -1,0 +1,11 @@
+--- a/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
++++ b/collatz/theory/spine_potential/L26_schema_v1_reduction/evidence/main.py
+@@ -122,7 +122,7 @@
+     g_end = gamma[end_r] if tau > 0 else Fraction(1)
+     # Obligation: (aL*n + rho)/2^s * g_end <= q * n * g_start, i.e.
+     #   n * (q * g_start * 2^s - aL * g_end) >= rho * g_end.
+-    coeff = q * g_start * 2 ** s - aL * g_end
++    coeff = q * g_start * 2 ** s + aL * g_end
+     if coeff <= 0:
+         return False, "leading coefficient non-positive", None
+     bound = Fraction(rho) * g_end / coeff

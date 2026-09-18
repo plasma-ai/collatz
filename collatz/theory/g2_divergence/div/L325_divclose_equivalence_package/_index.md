@@ -115,9 +115,9 @@ agreement, not a dependency -- the proof here is self-contained).
 The growth-cap context this statement deliberately omits (the old
 clause (d)): an unconditional cap ln P_p <= 1/2 + (1/6) ln p on
 divergent orbits is known separately -- the quantified drift floor
-[[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii) (tier 0,
-author-recorded; the filed form is sharper, 1/2 + (1/6) ln k_p in the odd
-count k_p <= p, on pairwise-distinct odd values as divergence supplies) --
+[[theory/wall/drift/L63_quantified_drift_floor/_index|L63]] (ii) (tier 1;
+the filed form is sharper, 1/2 + (1/6) ln k_p in the odd count k_p <= p, on
+pairwise-distinct odd values as divergence supplies) --
 so reciprocal sums grow at most logarithmically and the floor asks
 bounded, not just log;
 [[theory/g2_divergence/div/L326_mod3_sieved_packing_cap/_index|L326]] cuts
@@ -242,18 +242,20 @@ tier-1 acceptance: this card cites the grade (`grade.md`) and the report
 (`report.md`) and asserts no tier of its own. It applies to the statement
 field with its Conventions and Scope paragraphs, [_proof.md](_proof.md),
 `evidence/_index.md` and `evidence/main.py` as they stand at `01e88d5a0`. The
-current text differs from the reviewed text in two places, neither
-mathematical: the Scope paragraph's tier remark on L325(e), one of the three
-tier remarks the commissioning extraction redacted from the reviewer's
-subject, now reads tier 1, and [_proof.md](_proof.md) carries the gloss just
-described, appended at this filing; the statement field and
-`evidence/main.py` are byte-identical to `01e88d5a0`, and every reviewed
-sentence of `evidence/_index.md` is unchanged (its `evidence/verify/` link
-row, which the extraction omitted, is regenerated). The proof consumes no
-claim as a premise (`depends_on: []`, confirmed by the review's dependency
-reading, which classified the mentions of L92, L326, L683 and L63 as none of
-them load-bearing), so no premise's later standing can make this acceptance
-stale. The filed acceptance of
+current text differs from the reviewed text in three places, none
+mathematical: the Scope paragraph's tier remark on L325(e) and the
+Conventions paragraph's tier remark on L63, two of the three tier remarks
+the commissioning extraction redacted from the reviewer's subject, now read
+tier 1 (the L63 remark since L63's own acceptance was filed under its
+`evidence/verify/`), and [_proof.md](_proof.md) carries the gloss just
+described, appended at `c4f6a0b77`, the commit that filed this record; the
+statement field and `evidence/main.py` are byte-identical to `01e88d5a0`,
+and every reviewed sentence of `evidence/_index.md` is unchanged (its
+`evidence/verify/` link row, which the extraction omitted, is regenerated).
+The proof consumes no claim as a premise (`depends_on: []`, confirmed by the
+review's dependency reading, which classified the mentions of L92, L326,
+L683 and L63 as none of them load-bearing), so no premise's later standing
+can make this acceptance stale. The filed acceptance of
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]],
 written conditional on six premises standing at tier at least 1, names this
 claim among them and reads this record; the order is L325, then L647,

@@ -1,0 +1,6 @@
+G3 pred(1),pred(2),pred(4) from scanned relation: {2} {4} {8, 1} True
+G1 scanned-relation backward BFS == ray for 3|m<= 600 X= 200000 : True
+G2 exact-rational count identity at boundaries and grid: True
+G4 every n<= 200000 outside cycle reaches 1 via 8; entry pairs {(8, 4)} : True
+G5 orbit of 3: [3, 10, 5, 16, 8, 4, 2, 1] True
+GRADER ROUTE ALL PASS

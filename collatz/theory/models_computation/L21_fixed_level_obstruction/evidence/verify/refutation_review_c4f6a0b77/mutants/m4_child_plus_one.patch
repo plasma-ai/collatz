@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -73,7 +73,7 @@
+         for a, count in tables[j - 1].items():
+             for bit in (0, 1):
+                 a2 = a + bit
+-                survives = multiplier ** a2 > 2 ** (j - level_shift)
++                survives = multiplier ** a2 > 2 ** (j + 1 - level_shift)
+                 if survives:
+                     nxt[a2] = nxt.get(a2, 0) + count
+                 elif bit == 1:

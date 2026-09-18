@@ -1,0 +1,15 @@
+  [ok] never-dipped residues mod 2^14: 734
+  first-dip classes per level: {1: 1, 2: 1, 4: 1, 5: 2, 7: 3, 8: 7, 10: 12, 12: 30, 13: 85}
+  [ok] first-dip levels <= 14 are exactly bit_length(3^a)
+  [ok] partition of residues: never_dipped + sum_j FD(j) 2^(J-j) = 2^J
+  [ok] d_p > 0 for all 142 first-dip classes, j <= 14
+  [ok] threshold form T^j(n) < n iff n >= floor(rho/d)+1 on 7 members per class and the straddle pair
+  [ok] no earlier descent: T^i(n) > n for i < j on every tested member
+  [ok] affine identity T^j(n) = (3^a n + rho)/2^j exact on every tested member
+  tight members (T^j(n) = n): [(2, 1, 1, 1, 1, 1)]
+  [ok] the only tight member found is n = 1 in class (j=2, s=1, a=1, rho=1, d=1)
+  [ok] n = 1: word (1, 0), T^2(1) = 1
+  [ok] n = 1 class (2, 1) has (a, rho) = (1, 1), d = 1, N = 2
+  [ok] orbit of 1 never drops below 1 (sigma(1) undefined)
+  [ok] chi(1) = 2 by hand
+ALL PASS

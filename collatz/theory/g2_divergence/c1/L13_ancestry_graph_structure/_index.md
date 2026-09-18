@@ -27,10 +27,10 @@ statement: |
   equality; log_2 is the integer floor-log). (d) 3 in Anc(1).
   [map: C]
 status: proved
-tier: 0
+tier: 1
 depends_on: [L12]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-18T13:40:00Z
 ---
 
 # theory/g2_divergence/c1/L13_ancestry_graph_structure
@@ -102,21 +102,64 @@ template the exact-cover program hunts positive-density analogs of]].
 
 **Standing.** Proved by the self-contained argument in
 [_proof.md](_proof.md), consuming
-[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] for every
-preimage computation. Recorded by its author (tier 0). This card
-describes a fresh-context refutation review -- the statement audited
-against the row of record including the cycles-plus-trees repair carried
-inline, the proof re-derived hostilely (attachment analysis at the
-cycle, the ray residue argument, the exact count identity including the
-silent floor-of-log integer identity the evidence relies on), the
-evidence mutation-tested for teeth, and original attacks pressed
-independently of the filed methods (entry-through-8 exhaustive to 10^6;
-ray equality re-derived by forward orbit scan, a method independent of
-the backward BFS, with branching negative controls confirming the
-method's sensitivity; count boundaries at exact powers; an independent
-recount of the cousin 17-cycle) -- that failed to refute the claim. No
-record of that review (revision, scope, verdict, grade) is retained
-under `evidence/verify/`, so it confers no tier.
+[[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]] for
+every preimage computation. Tier 1 on a filed record: the whole statement,
+proof and evidence at revision `c4f6a0b77` survived an independent
+fresh-context refutation-charge review (reviewer: fresh-context session,
+Claude Fable 5.1; verdict **refutation-failed**), graded **PASS** with
+tier 1 asserted by a separately spawned fresh-context grader (Claude Fable
+5.1), distinct from author and reviewer; the record -- report, grade, the
+reviewer's leg and five planted controls with their recorded outputs, and
+the grader's third route with its output -- is retained under
+[[theory/g2_divergence/c1/L13_ancestry_graph_structure/evidence/verify/refutation_review_c4f6a0b77/_index|evidence/verify/refutation_review_c4f6a0b77/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, and the dependency row read; this card
+records the tier citing that grade (`grade.md`) and the report
+(`report.md`) and asserts none of its own. The review re-derived (a) from
+the definition of Anc(1), (b)'s tree decomposition in the infinite
+functional graph (supplying the lemma that an undirected cycle in an
+out-degree-1 graph is directed) with the attachment analysis at 1, 2, 4,
+(c)'s residue argument as an induction on the finite backward depth of an
+ancestor with the count identity at its boundaries, and (d); checked by
+machine that the only cycle reached from n <= 10^5 is {1, 2, 4} and that
+every such n outside it enters the cycle through 8 at 4; recomputed the
+ancestors of every 3-multiple m <= 300 among n <= 20000 by running the
+forward map, never the L12 closed form -- a route that cannot share a bug
+with the evidence's backward BFS -- and found the doubling ray and the
+count identity at every probe; re-derived L12's first sentence by hand and
+by brute force to m <= 30000; reran the author evidence in both modes and
+planted five controls on it, four caught (exit 1) and the fifth hanging;
+the grader re-derived the load-bearing steps, ran a third route (backward
+BFS on the preimage relation rebuilt by scanning the map itself to 2*10^5,
+exact-rational count probes, entry analysis to 2*10^5) and reran every leg
+and every plant. Six findings, none a defect of the statement or the
+proof, recorded on the record page, none applied: the (d) leg of
+`evidence/main.py` iterates without a cap, so a false (d) would hang the
+harness rather than fail it (low; the cap is an open Roadmap item); the
+four (c) legs derive preimages from the L12 closed form and never apply
+the map, the reviewer's forward-orbit leg covering the gap
+(informational); the count leg counts the constructed ray, sound jointly
+with the ray leg, and the ceiling-cut BFS certifies the finite instance of
+the proof's key lemma (informational); the stated "~2 s" full runtime is
+an over-estimate (trivial); "C-ancestor" and "passes through" must be read
+reflexively, as the statement's Anc(1) definition and the "+1" in the
+count fix (clarity); and "disjoint trees" is plural for one nontrivial
+tree and two trivial ones (clarity). The reviewer disclosed a name listing
+of `tools/`, `git rev-parse HEAD` and `git status` outside the extraction;
+the grader ruled them immaterial by the content test, and ruled that the
+overlap in kind between the reviewer's attack routes and those of the
+earlier, unretained review this paragraph described at `c4f6a0b77`
+indicates no exposure (natural attacks, different ranges, no shared
+phrase); the record's filing page states both rulings. The acceptance
+applies to the statement field, [_proof.md](_proof.md),
+`evidence/_index.md` and `evidence/main.py` as they stand at `c4f6a0b77`,
+which are the current text: `git diff c4f6a0b77` on this folder shows only
+this card's tier line, `updated:` stamp and body, the `verify/` row and
+`updated:` stamp in `evidence/_index.md` and the added `evidence/verify/`
+record. Dependency reading: L12 proved, tier 1, no `standing: stale` mark
+in the live ledger at `c4f6a0b77` and at this filing, the reading the
+grade's second condition requires; L12 consumes nothing, so there is no
+cycle.
 
 ## Roadmap
 
@@ -125,7 +168,16 @@ template are already their own claims
 ([[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]] and
 [[theory/g2_divergence/c1/L36_child_count_identity/_index|L36]]). Open:
 
-- [ ] Tier 1 needs a retained record under `evidence/verify/`: a report
-  of an independent fresh-context refutation review naming its subject
-  revision, paths and verdict, graded by a separate grader. The review
-  described in Standing has none.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_c4f6a0b77/` --
+  the subject revision and paths, the fresh-context reviewer's report
+  with its restatement, attacks and verdict refutation-failed, the
+  reviewer's leg and five planted controls with their recorded outputs,
+  the grader's third route with its output, and the grade PASS by a
+  grader distinct from author and reviewer.
+- [ ] The review's non-blocking evidence repair, an edit to a reviewed
+  byte to be disclosed on the standing line and in `evidence/_index.md`
+  when made: cap the (d) loop of `evidence/main.py`
+  (`check_membership_of_three`) via `orbit_until` with exhaustion counted
+  as failure, as the sweep leg already does, so that a false (d) fails
+  instead of hanging (Finding 1). Not required for the tier; the
+  statement and proof are unchanged either way.
