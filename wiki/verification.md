@@ -179,6 +179,12 @@ seats, sessions and tool harnesses; the owning page's standing line says whether
 the current text is the reviewed text; when the reviewed bytes were never
 committed, a snapshot under `evidence/assets` is named by path.
 
+A record cites the root `AGENTS.md` by a section heading in quotes or by a
+binding convention's number with its short name (`AGENTS.md` section "Checks";
+convention 9 (Git identity, not byte hashes)), never by line. Convention numbers
+are immutable and never reused: a new convention appends, and a retired one
+keeps its number as a pointer to the page that carries its rule.
+
 A report remains about the subject it actually assessed. A later correction can
 be supported by a new assessment; editing an old report to imply that it
 reviewed the correction is not allowed. Mechanical path maintenance may make a
