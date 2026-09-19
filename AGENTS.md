@@ -120,7 +120,7 @@ skipping it. The gate never runs mathematical evidence and awards no
 verification tier. Corpus checks require no Fractal installation. Run expensive
 claim evidence separately when the change affects it; passing the repository
 battery does not certify every mathematical computation. `wiki/tools.md` "Gate
-battery contract" states each leg.
+battery contract" states the battery's rules.
 
 ## Binding conventions
 
