@@ -14,6 +14,13 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 
+# Use shasum where it exists (macOS) and sha256sum elsewhere (coreutils).
+if command -v shasum >/dev/null 2>&1; then
+    SHA256=(shasum -a 256)
+else
+    SHA256=(sha256sum)
+fi
+
 cd "$LEAN_DIR"
 {
     find Audit -name '*.lean' -type f
@@ -22,4 +29,4 @@ cd "$LEAN_DIR"
     echo lake-manifest.json
     echo scripts/audit_selftest.sh
     find scripts/selftest -name '*.lean' -type f
-} | LC_ALL=C sort | xargs shasum -a 256 | shasum -a 256 | cut -d' ' -f1
+} | LC_ALL=C sort | xargs "${SHA256[@]}" | "${SHA256[@]}" | cut -d' ' -f1

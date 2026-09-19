@@ -109,7 +109,8 @@ pytest or the repository gate.
 
 Verification tiers describe the scrutiny the retained record supports:
 
-- **2:** a Lean kernel proof and independent audit of whole-statement fidelity.
+- **2:** a Lean proof passing the axiom audit, with any compiler assumption
+  recorded on the card, and independent audit of whole-statement fidelity.
 - **1:** independent, fresh-context adversarial verification.
 - **0:** author-recorded work.
 

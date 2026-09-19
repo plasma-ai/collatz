@@ -18,6 +18,7 @@ __all__ = [
     'test_selftest_preserves_existing_probe_paths',
     'test_cold_selftest_creates_no_probe_or_stamp',
     'test_selftest_rejects_missing_expect',
+    'test_selftest_admit_fixture_needs_pass_and_report',
     'test_digest_is_independent_of_locale',
     'test_digest_tracks_only_refusal_inputs',
 ]
@@ -46,7 +47,14 @@ def shell_environment(tmp_path: pathlib.Path) -> dict[str, str]:
         '  build) ;;\n'
         '  "exe audit"|"exe audit --check")\n'
         '    if [ -f Collatz/AuditSelfTestProbe.lean ]; then\n'
-        '      echo "unrelated audit diagnostic"; exit 1\n'
+        '      if grep -q "^-- MODE: admit$" Collatz/AuditSelfTestProbe.lean; then\n'
+        '        if [ "$LEAN_TEST_ADMIT" != silent ]; then\n'
+        '          echo "NOTE fixture admitted"\n'
+        '        fi\n'
+        '        if [ "$LEAN_TEST_ADMIT" = refuse ]; then exit 1; fi\n'
+        '      else\n'
+        '        echo "FAIL fixture refusal"; exit 1\n'
+        '      fi\n'
         '    fi ;;\n'
         '  *) echo "unexpected lake command: $*" >&2; exit 2 ;;\n'
         'esac\n',
@@ -63,6 +71,7 @@ def shell_environment(tmp_path: pathlib.Path) -> dict[str, str]:
         'GIT_TERMINAL_PROMPT': '0',
         'LEAN_TEST_CALLS': str(tmp_path / 'lake-calls.log'),
         'LEAN_TEST_FETCH': 'warm',
+        'LEAN_TEST_ADMIT': 'report',
     }
 
 
@@ -324,6 +333,56 @@ def test_selftest_rejects_missing_expect(
     ]
     assert not (lean_project / 'Collatz/AuditSelfTestProbe.lean').exists()
     assert stamp.read_bytes() == original_stamp
+
+
+@pytest.mark.parametrize(
+    argnames=('audit', 'diagnostic'),
+    argvalues=[
+        ('report', None),
+        ('refuse', 'audit refused an admitted corpus'),
+        ('silent', "audit passed without expected report 'fixture admitted'"),
+    ],
+    ids=['admitted', 'refused', 'unreported'],
+)
+def test_selftest_admit_fixture_needs_pass_and_report(
+    lean_project: pathlib.Path,
+    shell_environment: dict[str, str],
+    audit: str,
+    diagnostic: str | None,
+) -> None:
+    """Pass an admit fixture only when the audit exits zero and prints its report."""
+    _write(
+        lean_project / '.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean',
+        'object\n',
+    )
+    _write(
+        lean_project / 'scripts/selftest/admit.lean',
+        '-- EXPECT: fixture admitted\n-- MODE: admit\n',
+    )
+    shell_environment['LEAN_TEST_ADMIT'] = audit
+    stamp = lean_project / 'scripts/selftest.stamp'
+    original_stamp = stamp.read_bytes()
+    result = _run(lean_project, shell_environment, script='audit_selftest.sh')
+    if diagnostic is None:
+        assert result.returncode == 0, result.stdout + result.stderr
+        assert 'selftest ok   admit' in result.stdout
+        assert 'selftest ok   refusal' in result.stdout
+        assert 'SELFTEST PASS (stamp written)' in result.stdout
+        assert stamp.read_bytes() != original_stamp
+    else:
+        assert result.returncode != 0, result.stdout + result.stderr
+        assert f'selftest FAIL admit: {diagnostic}' in result.stdout
+        assert 'SELFTEST PASS' not in result.stdout
+        assert stamp.read_bytes() == original_stamp
+    assert [line.split('|')[0] for line in _calls(shell_environment)] == [
+        'build',
+        'exe audit',
+        'build',
+        'exe audit',
+        'build',
+        'exe audit --check',
+    ]
+    assert not (lean_project / 'Collatz/AuditSelfTestProbe.lean').exists()
 
 
 def test_digest_is_independent_of_locale(

@@ -207,8 +207,15 @@ larger inventories tractable. If a leg remains intractable, assess another
 encoding, a sharper reduction, or a different use of the available effort. The
 cost belongs to this evaluator and formulation, not to the mathematics itself;
 the accumulator twin below illustrates a useful replacement. `native_decide` is
-not permitted in the accepted closure. A proof that needs compiled evaluation
-lives outside it as a compiler-trusting intermediate under [[compiler_trust]].
+permitted in the accepted closure. Prefer kernel evaluation; use `native_decide`
+where, in the author's judgment, it saves substantial time or effort — a
+preference the card discloses, not a condition a grader applies. The universal
+audit admits the axioms it mints as compiler axioms after re-evaluating each one
+and records them in the manifest, and the claim card records `assumes: compiler`
+with a clause naming what the evaluations decide and any kernel route set aside:
+the proof is accepted with the compiler as a stated assumption, and the pass
+that removes `native_decide` is owed only when a full problem is closed on it,
+under [[compiler_trust]].
 
 - **`decide +kernel` is the flag for big-data decides**: plain `by decide`
   pre-evaluates the Decidable instance in the ELABORATOR (maxRecDepth 512,
@@ -347,9 +354,10 @@ governs here.
 - **Module names.** Claim modules are `Collatz.<Area>.<Claim>.<Leaf>`, so a
   targeted build reads `lake build Collatz.<Area>.<Claim>.<Leaf>`. The reference
   linter is `collatz reflint`.
-- **Accepted closure.** Kernel evaluation is permissible under the axiom policy;
-  the accepted closure is `lean/Collatz/`, and a compiler-trusting intermediate
-  lives in `lean/CompilerTrust/` under [[compiler_trust]].
+- **Accepted closure.** Kernel evaluation and compiled evaluation are both
+  permissible under the axiom policy; the accepted closure is `lean/Collatz/`,
+  and a proof that uses `native_decide` records `assumes: compiler` on its card
+  under [[compiler_trust]].
 - **Accumulator twin, in-tree shape.**
   `Collatz/Wall/L261_CfLadderFloors/Cells.lean` holds `wordCP`, `wordCP_spec`,
   and `chkRot1054`.

@@ -92,6 +92,19 @@ independent re-verification of the dependent whole does. The claim's body states
 its significance, how to verify it, current standing, and roadmap. A refuted
 statement remains precise, with its reason visible.
 
+The optional `assumes` key takes exactly one sanctioned value, `compiler`: the
+claim's own Lean proof uses `native_decide`, so the axiom audit admits compiler
+axioms for it under [[compiler_trust]] after re-evaluating each one, lists them
+in the claim's row of `lean/Manifest.json`, and the card says so. It requires
+`lean` to name the claim's own `claim` or `refutation` declaration
+(`Collatz.L<n>.claim` or `Collatz.L<n>.refutation`), sits directly before
+`lean`, and is independent of `tier` and of `status`; status-to-role coherence
+stays the reference linter's job. It is dropped in the change that lands a
+kernel-only proof of the same declaration. The reference linter fails a card
+whose manifest row lists compiler axioms without the key, and a card with the
+key whose row lists none; the card's standing paragraph carries the compiler
+sentence under [[compiler_trust]].
+
 `depends_on` declares substantive consumption, neither more nor less: a row owes
 a declared edge exactly when its statement or proof consumes the cited row's
 result — never for prose context, and never in the reverse direction, where the
@@ -282,16 +295,18 @@ successful exit code alone does not establish agreement.
 Tier is the kind of scrutiny a claim has survived, warranted by this tree alone:
 
 - **2:** the named Lean declaration exists here, passes the axiom audit
-  (`propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`),
-  and faithfully renders the claim's whole statement, confirmed by an
-  independent whole-statement fidelity audit under
-  [[verification|the verification contract]]: a fresh-context review graded by a
-  separate fresh-context grader, each given only its assignment, with the
-  clean-checkout Lean gate run by a non-author at promotion. The grader asserts
-  the tier; where a separate decision record applies the grader's accepted
-  judgment, that record asserts it — its decider is a non-author distinct from
-  author, reviewer and grader, it cites the grade and the clean gate, and
-  whoever files it supplies no tier assertion.
+  (`propext`, `Classical.choice`, `Quot.sound`, and the compiler axioms
+  `native_decide` mints, each re-evaluated by the audit and recorded on the card
+  as `assumes: compiler`; no `sorry`, no custom axiom), and faithfully renders
+  the claim's whole statement, confirmed by an independent whole-statement
+  fidelity audit under [[verification|the verification contract]]: a
+  fresh-context review graded by a separate fresh-context grader, each given
+  only its assignment, with the clean-checkout Lean gate run by a non-author at
+  promotion, its report of any compiler axioms cited in the acceptance. The
+  grader asserts the tier; where a separate decision record applies the grader's
+  accepted judgment, that record asserts it — its decider is a non-author
+  distinct from author, reviewer and grader, it cites the grade and the clean
+  gate, and whoever files it supplies no tier assertion.
 - **1:** the claim survived independent, fresh-context adversarial verification
   charged to refute it.
 - **0:** the claim is recorded by its author.
@@ -314,11 +329,13 @@ work keeps its explicit dependencies and inherited qualifications without
 creating an audit requirement. Dedicated formalization follows independent
 mathematical verification; Lean may be used earlier when it helps discovery. A
 proof or disproof of the target problem must receive whole-conclusion
-independent scrutiny before it is presented as an accepted solution.
-Intermediate complete arguments may be retained as author-recorded proofs
-without automatically commissioning review. The
-[[verification|independent verification contract]] distinguishes focused reviews
-for research decisions from whole-statement audits that warrant a tier.
+independent scrutiny before it is presented as an accepted solution, and a
+solution resting on a compiler-assumed proof says so where it is presented and
+owes the kernel-only pass under [[compiler_trust]]. Intermediate complete
+arguments may be retained as author-recorded proofs without automatically
+commissioning review. The [[verification|independent verification contract]]
+distinguishes focused reviews for research decisions from whole-statement audits
+that warrant a tier.
 
 ## Generated views
 
@@ -334,9 +351,12 @@ and emits `lean/Manifest.json`, committed and freshness-checked. Each manifest
 claim row records `depends` — the kernel dependency check: the ids of the other
 claims whose namespace constants the claim triple's proof closure reaches — and
 the reference linter gates every recorded id against the claim page's
-`depends_on`, so a page always discloses what its kernel proof rides on. A
-claim's `lean:` field names a fully qualified declaration in that claim's own
-namespace (`Collatz.L<id>.*`) — the cell certifies the claim's own
+`depends_on`, so a page always discloses what its kernel proof rides on — and
+`compiler`: the compiler axioms `native_decide` minted in the triple's closure,
+each with its minting declaration and module, which the reference linter joins
+to the card's `assumes: compiler` in both directions. A claim's `lean:` field
+names a fully qualified declaration in that claim's own namespace
+(`Collatz.L<id>.*`) — the cell certifies the claim's own
 statement/claim/refutation triple and never points into another claim's
 namespace or at a declaration outside every claim namespace; a card whose
 statement is kernel-held only by an interior theorem of another claim, or only

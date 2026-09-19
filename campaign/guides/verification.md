@@ -231,7 +231,11 @@ gives, over the adopted committed tree. It complements the independently graded
 whole-statement fidelity report; a successful build supplies neither that report
 nor whole-statement coverage. Retain exact subjects, independent reports,
 inputs, and keeper code under the corpus
-[evidence contract](../../wiki/anatomy.md#evidence).
+[evidence contract](../../wiki/anatomy.md#evidence). A compiler-assumed proof
+passes the same gate: the audit re-evaluates its compiler axioms on every run,
+the card carries `assumes: compiler` under
+[compiler trust](../../wiki/compiler_trust.md), and the acceptance cites the
+gate's compiler-axiom report.
 
 ### File a warranted fidelity audit
 

@@ -118,8 +118,9 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
 ## Completion Requirements
 
 Deliver the commissioned scope faithful to its prose: complete claim surfaces,
-a passing build and axiom audit, disclosed dependencies, and exact rerunnable
-inputs.
+a passing build and axiom audit, `assumes: compiler` on every card whose proof
+the audit reports compiler axioms for, disclosed dependencies, and exact
+rerunnable inputs.
 
 Read final signatures and consumed definition bodies: compilation and
 fingerprints alone do not certify fidelity, and tier 2 needs an independent

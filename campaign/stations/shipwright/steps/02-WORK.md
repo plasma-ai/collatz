@@ -26,10 +26,11 @@ retained literals, certificates, prechecks, and evaluator optimization needed by
 the kernel product. Invent better encodings and prove their specifications where
 that makes checking tractable. Generated inputs retain reproducible provenance
 and the properties the proof consumes. Follow `wiki/lean_authoring.md` for the
-pinned build loop and accepted imports: no `sorry`, `native_decide`, or custom
-axiom in accepted sources, and no change to frozen Core or the toolchain.
-Reusable unfinished sketches stay outside the accepted import closure with
-assumptions and holes explicit.
+pinned build loop and accepted imports: no `sorry` or custom axiom in accepted
+sources, and no change to frozen Core or the toolchain. A proof that uses
+`native_decide` carries `assumes: compiler` and the compiler sentence on its
+card under `wiki/compiler_trust.md`. Reusable unfinished sketches stay outside
+the accepted import closure with assumptions and holes explicit.
 
 If the commission requires a named concern tested before expensive
 construction, prepare its reviewable correspondence and useful bounded
@@ -42,9 +43,10 @@ definition body, shared definitions included. Check non-vacuity, consequence
 wording, dependency consumption, claim surfaces, and whole versus fragment
 coverage. Run relevant evidence and, from `lean/`, full `lake build`,
 `lake exe audit --emit`, and `lake exe audit --check`; align `depends_on`,
-own-namespace `lean:` pins, and standing prose with what is proved. These final
-author checks belong to the core path and confer no independent tier; later
-intake or repair repeats every affected check before delivery.
+own-namespace `lean:` pins, `assumes: compiler`, and standing prose with what is
+proved and what the audit reports. These final author checks belong to the core
+path and confer no independent tier; later intake or repair repeats every
+affected check before delivery.
 
 Retain reusable failed approaches and precise obstructions in their corpus
 homes. Keep the checkpoint current with achieved coverage, the exact remaining

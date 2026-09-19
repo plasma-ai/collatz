@@ -26,6 +26,8 @@ __all__ = [
     'test_lean_manifest_and_tier_two_claims_name_each_other',
     'test_manifest_kernel_dependencies_must_be_disclosed',
     'test_manifest_surface_joins_coherently_with_claim_status',
+    'test_manifest_compiler_axioms_and_the_card_key_require_each_other',
+    'test_compiler_assumption_is_independent_of_tier_and_status',
     'test_machine_local_references_are_findings_in_tracked_files',
     'test_unstaged_moves_and_new_pages_are_checked',
     'test_machine_local_sweep_exempts_estates_but_sweeps_guides',
@@ -74,6 +76,30 @@ def write_entry(
     lines.extend(['---', '', f'# {slug}'])
     # write the entry index
     return write_page(parent / rung / slug / '_index.md', *lines)
+
+
+def compiler_axiom(claim_id: int, role: str) -> dict[str, str]:
+    """Build the manifest record of one compiler axiom ``native_decide`` mints."""
+    # the axiom is named after the declaration it was minted in
+    declaration = f'Collatz.L{claim_id}.{role}'
+    return {
+        'axiom': f'{declaration}._native.native_decide.ax_1',
+        'declaration': declaration,
+        'module': f'Collatz.Wall.L{claim_id}',
+    }
+
+
+def write_manifest(
+    root: pathlib.Path,
+    declared: list[str],
+    *rows: dict[str, object],
+) -> pathlib.Path:
+    """Write an object-form manifest declaring ``declared`` with claim ``rows``."""
+    # the lean corpus exists once its directory does
+    return write_page(
+        root / 'lean' / 'Manifest.json',
+        json.dumps({'declarations': declared, 'compiler': [], 'claims': list(rows)}),
+    )
 
 
 def test_clean_repository_lints_clean_with_skip_notes(repo: pathlib.Path) -> None:
@@ -529,6 +555,142 @@ def test_manifest_surface_joins_coherently_with_claim_status(
         assert report.clean is True, report.issues
     else:
         assert any(issue in found for found in report.issues), report.issues
+    if note is None:
+        assert [n for n in report.notes if 'machine-local' not in n] == []
+    else:
+        assert any(note in found for found in report.notes), report.notes
+
+
+@pytest.mark.parametrize(
+    ('assumes', 'row', 'issue'),
+    [
+        # a compiler-assumed proof and its row's compiler axioms lint clean
+        ('compiler', {'compiler': [compiler_axiom(1, 'claim')]}, None),
+        # the row's compiler axioms require the card's key
+        (
+            None,
+            {'compiler': [compiler_axiom(1, 'claim')]},
+            'manifest records compiler axioms for L1 but the card lacks assumes:'
+            ' compiler',
+        ),
+        # the key requires the row's compiler axioms: an empty list, an
+        # absent field, and an absent row are the same finding
+        (
+            'compiler',
+            {'compiler': []},
+            'assumes: compiler but lean/Manifest.json records no compiler axiom for L1',
+        ),
+        (
+            'compiler',
+            {},
+            'assumes: compiler but lean/Manifest.json records no compiler axiom for L1',
+        ),
+        (
+            'compiler',
+            None,
+            'assumes: compiler but lean/Manifest.json records no compiler axiom for L1',
+        ),
+        # a kernel-only corpus lints clean with an empty list or no field
+        (None, {'compiler': []}, None),
+        (None, {}, None),
+        # a present value of another shape is a manifest finding, whatever
+        # the card says
+        (
+            'compiler',
+            {'compiler': [compiler_axiom(1, 'claim')['axiom']]},
+            'lean/Manifest.json:1: claim row L1: compiler must be a list of axiom'
+            ' records',
+        ),
+        (
+            None,
+            {'compiler': None},
+            'lean/Manifest.json:1: claim row L1: compiler must be a list of axiom'
+            ' records',
+        ),
+    ],
+    ids=[
+        'compiler-row-with-assumes',
+        'compiler-row-without-assumes',
+        'assumes-with-empty-list',
+        'assumes-without-compiler-field',
+        'assumes-without-manifest-row',
+        'empty-list-without-assumes',
+        'missing-field-without-assumes',
+        'malformed-compiler-list',
+        'null-compiler-list',
+    ],
+)
+def test_manifest_compiler_axioms_and_the_card_key_require_each_other(
+    tmp_path: pathlib.Path,
+    assumes: str | None,
+    row: dict[str, object] | None,
+    issue: str | None,
+) -> None:
+    """Test the two-way join between a row's compiler list and assumes: compiler."""
+    # one proved tier-2 claim pinned to its manifested claim declaration
+    write_claim(
+        tmp_path / 'collatz',
+        'wall',
+        1,
+        'first',
+        status='proved',
+        tier=2,
+        assumes=assumes,
+        lean='Collatz.L1.claim',
+    )
+    write_views(tmp_path / 'collatz')
+    rows = [] if row is None else [{'id': 'L1', **row}]
+    write_manifest(tmp_path, ['Collatz.L1.statement', 'Collatz.L1.claim'], *rows)
+    # the card and the row agree, or one finding names the card or the row
+    report = lint_references(tmp_path)
+    if issue is None:
+        assert report.clean is True, report.issues
+    elif issue.startswith('lean/'):
+        assert report.issues == (issue,)
+    else:
+        assert report.issues == (f'collatz/theory/wall/L1_first/_index.md:1: {issue}',)
+
+
+@pytest.mark.parametrize(
+    ('status', 'tier', 'role', 'note'),
+    [
+        # the sanctioned Lean-ahead intermediate carries the key with its note
+        ('open', None, 'claim', 'proven in Lean while status is open'),
+        # author-recorded and audited compiler proofs carry the same key
+        ('proved', 0, 'claim', None),
+        ('proved', 2, 'claim', None),
+        ('refuted', 0, 'refutation', None),
+        ('refuted', 2, 'refutation', None),
+    ],
+)
+def test_compiler_assumption_is_independent_of_tier_and_status(
+    tmp_path: pathlib.Path,
+    status: str,
+    tier: int | None,
+    role: str,
+    note: str | None,
+) -> None:
+    """Test that a keyed card and its compiler axiom lint clean at every tier."""
+    # one claim pinned to its own proof declaration, whose row lists the axiom
+    write_claim(
+        tmp_path / 'collatz',
+        'wall',
+        1,
+        'first',
+        status=status,
+        tier=tier,
+        assumes='compiler',
+        lean=f'Collatz.L1.{role}',
+    )
+    write_views(tmp_path / 'collatz')
+    write_manifest(
+        tmp_path,
+        ['Collatz.L1.statement', f'Collatz.L1.{role}'],
+        {'id': 'L1', 'compiler': [compiler_axiom(1, role)]},
+    )
+    # clean at every tier; only the Lean-ahead intermediate adds its note
+    report = lint_references(tmp_path)
+    assert report.clean is True, report.issues
     if note is None:
         assert [n for n in report.notes if 'machine-local' not in n] == []
     else:

@@ -1,18 +1,22 @@
 #!/usr/bin/env bash
-# audit_selftest.sh -- prove the audit still rejects what it must.
+# audit_selftest.sh -- prove the audit still rejects what it must and
+# admits only what it re-evaluates.
 #
-# The audit's value is its refusals: sorried proofs, native_decide
-# artifacts, custom axioms, unsafe constants, foreign-code attributes,
-# malformed claim surfaces, and a stale manifest must all fail it.
-# This harness re-proves each refusal against the live toolchain: for
-# every fixture in scripts/selftest/ (one violation class per file),
-# it copies the fixture to Collatz/AuditSelfTestProbe.lean, builds,
-# runs the audit, and requires a nonzero exit whose output contains
-# the fixture's `-- EXPECT:` fragment. A fixture with `-- MODE: check`
-# runs `audit --check` instead of the bare audit. A final control run
-# on the unmodified corpus must pass. The probe is removed on every
-# exit path. Only a complete pass rewrites the stamp; ignored build state
-# may change on any run.
+# The audit's value is its refusals: sorried proofs, custom axioms,
+# compiler-shaped axioms that evaluate to false or do not compile,
+# @[csimp], unsafe constants, foreign-code attributes, malformed claim
+# surfaces, and a stale manifest must all fail it; a native_decide
+# proof must pass it with its NOTE line. This harness re-proves each
+# verdict against the live toolchain: for every fixture in
+# scripts/selftest/ (one class per file), it copies the fixture to
+# Collatz/AuditSelfTestProbe.lean, builds, runs the audit, and requires
+# a nonzero exit whose output contains the fixture's `-- EXPECT:`
+# fragment. A fixture with `-- MODE: check` runs `audit --check`
+# instead of the bare audit. A fixture with `-- MODE: admit` must
+# instead pass: exit zero with the fragment (the audit's NOTE line) in
+# its output. A final control run on the unmodified corpus must pass.
+# The probe is removed on every exit path. Only a complete pass
+# rewrites the stamp; ignored build state may change on any run.
 #
 # Run on demand after editing Audit/ or bumping the toolchain -- it
 # rebuilds and re-imports the corpus once per fixture, so it takes
@@ -61,7 +65,17 @@ for fixture in "$SCRIPT_DIR"/selftest/*.lean; do
     else
         output="$(nice -n 15 lake exe audit 2>&1)" || status=$?
     fi
-    if [[ "$status" -eq 0 ]]; then
+    if [[ "$mode" == "admit" ]]; then
+        if [[ "$status" -ne 0 ]]; then
+            echo "selftest FAIL $name: audit refused an admitted corpus"
+            failed=1
+        elif ! grep -qF "$expect" <<<"$output"; then
+            echo "selftest FAIL $name: audit passed without expected report '$expect'"
+            failed=1
+        else
+            echo "selftest ok   $name"
+        fi
+    elif [[ "$status" -eq 0 ]]; then
         echo "selftest FAIL $name: audit passed on a violating corpus"
         failed=1
     elif ! grep -qF "$expect" <<<"$output"; then

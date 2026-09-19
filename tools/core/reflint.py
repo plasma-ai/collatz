@@ -8,9 +8,10 @@ views (the ledger and the standing table) regenerate to an empty diff,
 every ``depends_on`` id names an existing claim, the claim surface and
 ``lean/Manifest.json`` join coherently when ``lean/`` exists (tier-2
 claims name manifest declarations, manifest claim-surface declarations
-belong to pinned claims whose status matches what was declared, and
-every kernel dependency the manifest records for a claim is disclosed
-in that claim's ``depends_on`` frontmatter), and every non-ignored
+belong to pinned claims whose status matches what was declared, every
+kernel dependency the manifest records for a claim is disclosed in that
+claim's ``depends_on`` frontmatter, and a row's compiler axioms and the
+card's ``assumes: compiler`` require each other), and every non-ignored
 working-tree text file is free of machine-local references
 (absolute home paths, the private temp root, paths into another
 checkout's ``.fractal/`` or ``.worktrees/`` tree) -- the convention-8
@@ -57,6 +58,9 @@ _SCHEME_PATTERN = re.compile(r'^[a-z][a-z0-9+.-]*:')
 
 #: claim-surface Lean declaration (``Collatz.L<id>.<leaf>``)
 _SURFACE_PATTERN = re.compile(r'^Collatz\.L(\d+)\.(statement|claim|refutation)$')
+
+#: the string fields of one manifest compiler-axiom record
+_AXIOM_RECORD_KEYS = ('axiom', 'declaration', 'module')
 
 #: generated views at the math root, each with the noun its findings name
 _GENERATED_VIEWS = ((LEDGER_FILE, 'ledger'), (STANDING_FILE, 'standing view'))
@@ -274,7 +278,15 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
     namespace constants the claim triple's proof closure reaches,
     recorded by ``lake exe audit``) must appear in that claim page's
     ``depends_on`` frontmatter -- the page discloses what the kernel
-    proof actually rides on. While ``lean/`` is absent the check is
+    proof actually rides on. The compiler assumption: for a surfaced
+    claim with a proof role (``claim`` or ``refutation`` declared), a
+    nonempty ``compiler`` list in its manifest row (the compiler axioms
+    ``native_decide`` minted in the proof, re-evaluated by the audit)
+    requires ``assumes: compiler`` on the card, and every card carrying
+    the key requires a nonempty list in its row -- a keyed card with no
+    row is the same finding. A row without ``compiler`` reads as empty,
+    as a row without ``depends`` does; a present value of another shape
+    is a manifest finding. While ``lean/`` is absent the check is
     skipped with a note -- the linter degrades gracefully on trees
     without a lean project.
     """
@@ -288,18 +300,22 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
         return [
             f'{LEAN_MANIFEST}:1: missing manifest (run `lake exe audit --emit`)'
         ], []
-    # read the declared names
+    # read the declared names and each row's compiler axioms
     try:
         declarations = _manifest_declarations(manifest_path)
     except ValueError as e:
         return [f'{LEAN_MANIFEST}:1: {e}'], []
+    compiler, malformed = _manifest_compiler(manifest_path)
+    if malformed:
+        return malformed, []
     # scan the claims (scan failures already surface via the ledger check)
     math_root = root / MATH_DIR
     try:
         claims = tools.core.ledger.scan_claims(math_root)
     except (ValueError, FileNotFoundError):
         return [], []
-    # forward: every tier-2 claim's declaration appears in the manifest
+    # forward: every tier-2 claim's declaration appears in the manifest, and
+    # every compiler assumption has compiler axioms in its row
     issues = []
     notes = []
     by_id = {claim.id: claim for claim in claims}
@@ -308,6 +324,11 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
             issues.append(
                 f'{MATH_DIR}/{claim.path}/{CLAIM_INDEX}:1: lean declaration'
                 f' {claim.lean!r} not in {LEAN_MANIFEST}'
+            )
+        if claim.assumes is not None and not compiler.get(claim.id):
+            issues.append(
+                f'{MATH_DIR}/{claim.path}/{CLAIM_INDEX}:1: assumes: compiler but'
+                f' {LEAN_MANIFEST} records no compiler axiom for L{claim.id}'
             )
     # group the manifest's claim-surface declarations by claim id
     surfaced = {}
@@ -368,6 +389,17 @@ def _lint_lean_manifest(root: pathlib.Path) -> tuple[list[str], list[str]]:
         if claim.status == 'proved' and 'claim' not in leaves:
             issues.append(
                 f'{where}: status proved but no claim declaration in {LEAN_MANIFEST}'
+            )
+        # the compiler assumption: a proof role whose row lists compiler
+        # axioms needs the card's key
+        if (
+            compiler.get(claim_id)
+            and leaves & {'claim', 'refutation'}
+            and claim.assumes is None
+        ):
+            issues.append(
+                f'{where}: manifest records compiler axioms for L{claim_id} but the'
+                f' card lacks assumes: compiler'
             )
         if 'claim' in leaves and claim.status == 'open':
             notes.append(
@@ -483,6 +515,52 @@ def _lint_machine_local(root: pathlib.Path) -> tuple[list[str], list[str]]:
         ' (private runtime state)'
     )
     return issues, notes
+
+
+def _manifest_compiler(
+    path: pathlib.Path,
+) -> tuple[dict[int, tuple[str, ...]], list[str]]:
+    """Read per-claim compiler axioms from ``lean/Manifest.json``.
+
+    Returns a map from claim id to the axiom names in the row's
+    ``compiler`` list (one record per admitted axiom, with string
+    ``axiom``, ``declaration``, and ``module`` fields) and the findings
+    for rows whose ``compiler`` value has another shape. Manifests
+    without per-claim rows (the plain declaration array) and rows
+    without a ``compiler`` field read as empty, as ``depends`` does --
+    the caller checks only what the manifest records -- while a present
+    value that is not a list of axiom records is a finding, never a
+    silently empty list.
+    """
+    # parse the JSON (the declarations reader has already vetted it)
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(data, dict):
+        return {}, []
+    # collect each claim row's compiler axioms, flagging malformed lists
+    result = {}
+    issues = []
+    for entry in data.get('claims') or []:
+        if not isinstance(entry, dict):
+            continue
+        claim_id = entry.get('id')
+        if not (isinstance(claim_id, str) and re.fullmatch(r'L\d+', claim_id)):
+            continue
+        records = entry.get('compiler', [])
+        if not (
+            isinstance(records, list)
+            and all(
+                isinstance(record, dict)
+                and all(isinstance(record.get(key), str) for key in _AXIOM_RECORD_KEYS)
+                for record in records
+            )
+        ):
+            issues.append(
+                f'{LEAN_MANIFEST}:1: claim row {claim_id}: compiler must be a'
+                f' list of axiom records'
+            )
+            continue
+        result[int(claim_id[1:])] = tuple(record['axiom'] for record in records)
+    return result, issues
 
 
 def _manifest_declarations(path: pathlib.Path) -> set[str]:

@@ -121,13 +121,13 @@ def reflint(app: typer.Typer) -> typer.Typer:
         to an empty diff (the ledger scan's claim-frontmatter findings
         surface here); every `depends_on` id names an existing claim;
         the claim surface and the Lean manifest name each other
-        exactly (skipped with a note while lean/ is absent); and every
-        tracked or non-ignored untracked text file is free of
-        machine-local references (home paths, the private temp root,
-        paths into another checkout's `.fractal/` or `.worktrees/`
-        tree; those two trees are themselves exempt and noted). Scripts
-        should branch on the exit code rather than parse the findings
-        (0 clean, 1 findings).
+        exactly and agree on the compiler assumption (skipped with a
+        note while lean/ is absent); and every tracked or non-ignored
+        untracked text file is free of machine-local references (home
+        paths, the private temp root, paths into another checkout's
+        `.fractal/` or `.worktrees/` tree; those two trees are
+        themselves exempt and noted). Scripts should branch on the
+        exit code rather than parse the findings (0 clean, 1 findings).
         """
         # resolve the repository root
         if path:

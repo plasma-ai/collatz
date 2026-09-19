@@ -211,8 +211,10 @@ originally generated them.
 ## Report contract — void if any part is missing
 
 This complete contract applies to a report used to warrant tier 1. Focused
-reviews retain their stated scope and carry no tier. Tier 2 requires a kernel
-proof and independent whole-statement fidelity audit under the tier law.
+reviews retain their stated scope and carry no tier. Tier 2 requires a Lean
+proof that passes the tier law's axiom audit and an independent whole-statement
+fidelity audit; a compiler-assumed proof records `assumes: compiler` under
+[[compiler_trust]].
 
 A report opens with a **subject** block containing the reviewer's role and
 independence facts, the frozen subject as the commit reviewed and its

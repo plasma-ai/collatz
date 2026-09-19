@@ -19,6 +19,7 @@ from typing import Optional
 from wiki.core import format
 
 from tools.constants import (
+    ASSUMPTIONS,
     CLAIM_DIR_PATTERN,
     CLAIM_INDEX,
     LADDER_DIRS,
@@ -102,6 +103,8 @@ class Claim:
     standing: Optional[str]
     # scrutiny tier, absent while open
     tier: Optional[int]
+    # recorded proof assumption (compiler), absent for a kernel-only proof
+    assumes: Optional[str]
     # fully qualified Lean declaration, when formalized
     lean: Optional[str]
     # claim folder path relative to the math root (posix)
@@ -129,7 +132,8 @@ def scan_claims(root: PathLike) -> list[Claim]:
     Raises:
         ValueError: If any claim frontmatter is malformed (missing or
             mismatched id, missing statement, invalid status, standing,
-            or tier, tier 2 without a lean declaration, duplicate ids),
+            tier, or assumes, tier 2 without a lean declaration, assumes
+            without the claim's own proof declaration, duplicate ids),
             any claim-shaped folder sits outside a legal claim home, or
             any claim-shaped folder lacks its ``_index.md``; the message
             carries one ``path: problem`` line per issue.
@@ -385,6 +389,19 @@ def _read_claim(
     lean = format.read_frontmatter_field(frontmatter, 'lean')
     if (tier == 2) and not lean:
         problems.append(f'{where}: tier 2 requires a lean declaration')
+    # the compiler assumption rides the claim's own proof declaration
+    assumes = format.read_frontmatter_field(frontmatter, 'assumes')
+    proofs = (f'Collatz.L{folder_id}.claim', f'Collatz.L{folder_id}.refutation')
+    if (assumes is not None) and (assumes not in ASSUMPTIONS):
+        options = ' | '.join(ASSUMPTIONS)
+        problems.append(
+            f'{where}: invalid assumes {assumes!r} (expected {options} or absent)'
+        )
+    elif (assumes is not None) and (lean not in proofs):
+        problems.append(
+            f"{where}: assumes: compiler requires lean to name the claim's own"
+            ' proof declaration'
+        )
     depends_value = format.read_frontmatter_field(frontmatter, 'depends_on')
     depends_on = tuple(re.findall(r'L\d+', depends_value or ''))
     # theory is the first component; the area is its direct child
@@ -400,6 +417,7 @@ def _read_claim(
         status=status or '',
         standing=standing,
         tier=tier,
+        assumes=assumes,
         lean=lean,
         path=relative,
         depends_on=depends_on,
@@ -429,13 +447,16 @@ def _standing_cells(claim: Claim) -> tuple[str, str, str]:
 
     A stale standing marks the status cell (``proved (stale)``), the
     tier cell is empty while open, and the lean cell is the backticked
-    declaration or empty.
+    declaration or empty, with a recorded assumption marked after the
+    declaration (``(compiler)``).
     """
     status = (
         claim.status if claim.standing is None else f'{claim.status} ({claim.standing})'
     )
     tier = '' if claim.tier is None else f'{claim.tier}'
     lean = '' if claim.lean is None else f'`{claim.lean}`'
+    if claim.assumes is not None:
+        lean = f'{lean} ({claim.assumes})'
     return status, tier, lean
 
 

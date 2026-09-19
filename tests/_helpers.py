@@ -38,6 +38,7 @@ def write_claim(
     status: str = 'open',
     standing: Optional[str] = None,
     tier: Optional[int] = None,
+    assumes: Optional[str] = None,
     lean: Optional[str] = None,
     depends_on: Optional[list[str]] = None,
     folder_id: Optional[int] = None,
@@ -64,6 +65,8 @@ def write_claim(
         lines.append(f'standing: {standing}')
     if tier is not None:
         lines.append(f'tier: {tier}')
+    if assumes is not None:
+        lines.append(f'assumes: {assumes}')
     if lean is not None:
         lines.append(f'lean: {lean}')
     if depends_on is not None:

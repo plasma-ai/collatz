@@ -132,11 +132,12 @@ evidence" states the numbering and citation guarantee.
    `wiki/verification.md` defines independent verification. Research is
    free-form, but its established results, conjectures, and limitations must be
    distinguishable. Precise open and refuted claims belong in theory too.
-2. **Tier honesty.** Tiers are warranted by this tree: 2 = Lean kernel proof
-   plus independent whole-statement fidelity audit; 1 = independent,
-   fresh-context adversarial verification; 0 = author-recorded. The complete
-   warrant for each tier is stated in `wiki/anatomy.md` "Tiers". Never promote
-   your own work or claim a tier the retained evidence cannot support.
+2. **Tier honesty.** Tiers are warranted by this tree: 2 = Lean proof passing
+   the axiom audit, any compiler axioms recorded on the card as
+   `assumes: compiler`, plus independent whole-statement fidelity audit; 1 =
+   independent, fresh-context adversarial verification; 0 = author-recorded. The
+   complete warrant for each tier is stated in `wiki/anatomy.md` "Tiers". Never
+   promote your own work or claim a tier the retained evidence cannot support.
 3. **Timelessness.** Retained pages explain the mathematics and reusable
    procedures. Run logs, active assignments, budgets, queues, and session notes
    belong in ignored `tmp/`, local runtime storage, or outside the repository. A

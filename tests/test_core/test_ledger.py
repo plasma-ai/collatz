@@ -16,11 +16,13 @@ __all__ = [
     'test_ledger_rows_render_claims_sorted_by_id',
     'test_standing_rows_render_names_links_and_shared_cells',
     'test_standing_marks_the_status_cell',
+    'test_assumes_marks_the_lean_cell_at_every_tier_and_status',
     'test_generation_preserves_existing_frontmatter',
     'test_stale_views_names_each_missing_or_stale_view',
     'test_scan_prunes_evidence_and_library_subtrees',
     'test_scan_rejects_claims_outside_legal_homes',
     'test_scan_aggregates_every_frontmatter_problem',
+    'test_assumes_requires_one_value_and_the_own_proof_pin',
 ]
 
 
@@ -174,6 +176,70 @@ def test_standing_marks_the_status_cell(
         assert cells in row, row
 
 
+@pytest.mark.parametrize(
+    argnames=('status', 'tier', 'role', 'assumes', 'cells'),
+    argvalues=[
+        # an absent assumption renders the plain lean cell
+        ('proved', 2, 'claim', None, '| proved | 2 | `Collatz.L1.claim` |'),
+        # the compiler mark rides the lean cell at every tier and status
+        (
+            'proved',
+            2,
+            'claim',
+            'compiler',
+            '| proved | 2 | `Collatz.L1.claim` (compiler) |',
+        ),
+        (
+            'proved',
+            0,
+            'claim',
+            'compiler',
+            '| proved | 0 | `Collatz.L1.claim` (compiler) |',
+        ),
+        (
+            'open',
+            None,
+            'claim',
+            'compiler',
+            '| open |  | `Collatz.L1.claim` (compiler) |',
+        ),
+        (
+            'refuted',
+            0,
+            'refutation',
+            'compiler',
+            '| refuted | 0 | `Collatz.L1.refutation` (compiler) |',
+        ),
+    ],
+)
+def test_assumes_marks_the_lean_cell_at_every_tier_and_status(
+    tmp_path: pathlib.Path,
+    status: str,
+    tier: Optional[int],
+    role: str,
+    assumes: Optional[str],
+    cells: str,
+) -> None:
+    """Test that a compiler assumption marks the lean cell in both views."""
+    # build one claim pinned to its own proof declaration with the assumption
+    math_root = tmp_path / 'collatz'
+    write_claim(
+        math_root,
+        'wall',
+        1,
+        'marked',
+        status=status,
+        tier=tier,
+        assumes=assumes,
+        lean=f'Collatz.L1.{role}',
+    )
+    # each view's lean cell carries exactly the expected marking
+    views = generate_views(math_root)
+    for content in views.values():
+        row = next(line for line in content.split('\n') if line.startswith('| L1 |'))
+        assert cells in row, row
+
+
 @pytest.mark.parametrize('view', ['lemmas.md', 'standing.md'])
 def test_generation_preserves_existing_frontmatter(
     tmp_path: pathlib.Path, view: str
@@ -307,3 +373,54 @@ def test_scan_aggregates_every_frontmatter_problem(tmp_path: pathlib.Path) -> No
     assert 'wall/L9_missing_index: claim folder is missing _index.md' in message
     problem_count = len(message.split('\n'))
     assert problem_count == 8, message
+
+
+@pytest.mark.parametrize(
+    argnames=('assumes', 'lean', 'problem'),
+    argvalues=[
+        # the key takes exactly one sanctioned value
+        (
+            'kernel',
+            'Collatz.L1.claim',
+            "invalid assumes 'kernel' (expected compiler or absent)",
+        ),
+        # and rides the claim's own proof declaration: never a statement,
+        # foreign, or absent pin
+        (
+            'compiler',
+            'Collatz.L1.statement',
+            "assumes: compiler requires lean to name the claim's own proof declaration",
+        ),
+        (
+            'compiler',
+            'Collatz.L2.claim',
+            "assumes: compiler requires lean to name the claim's own proof declaration",
+        ),
+        (
+            'compiler',
+            None,
+            "assumes: compiler requires lean to name the claim's own proof declaration",
+        ),
+    ],
+    ids=['unsanctioned-value', 'statement-pin', 'foreign-pin', 'missing-pin'],
+)
+def test_assumes_requires_one_value_and_the_own_proof_pin(
+    tmp_path: pathlib.Path, assumes: str, lean: Optional[str], problem: str
+) -> None:
+    """Test that a malformed or unpinned compiler assumption fails the scan by name."""
+    # build one proved claim carrying the assumption under test
+    math_root = tmp_path / 'collatz'
+    write_claim(
+        math_root,
+        'wall',
+        1,
+        'assumed',
+        status='proved',
+        tier=0,
+        assumes=assumes,
+        lean=lean,
+    )
+    # the scan raises once, naming the one problem
+    with pytest.raises(ValueError) as error:
+        scan_claims(math_root)
+    assert f'{error.value}' == f'theory/wall/L1_assumed/_index.md: {problem}'

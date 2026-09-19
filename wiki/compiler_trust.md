@@ -1,9 +1,9 @@
 ---
 name: compiler_trust
 desc: |
-  Label, house, audit, record, replay, and display Lean results that rely on
-  compiled evaluation, outside the accepted kernel closure and without tier-2
-  credit.
+  Record a Lean proof that uses `native_decide` as an accepted proof with the
+  compiler as a stated assumption: the audit rule, the manifest fields, the
+  claim card, the views, and the pass owed at problem closure.
 tags: []
 sources: []
 created: 2026-09-18T23:36:34Z
@@ -12,47 +12,60 @@ updated: 2026-09-18T23:36:34Z
 
 # compiler_trust
 
-## The label and its assumptions
+## The policy
 
-A **labeled compiler-trusting intermediate** is a Lean result whose dependency
-closure reaches a compiler-trust axiom, defined under the labeled audit below.
-Under the pinned toolchain, `native_decide` compiles the decision procedure of a
-closed proposition, runs it, and on `true` adds one ordinary axiom per call. The
-axiom is named after the declaration with the infix `_native.native_decide.ax`
-and a counter, its type is `e = true` for the evaluated `Bool` term `e`, and the
-proof term applies `of_decide_eq_true` to it; `decide +native` mints the same
-shape under a `_native.decide.ax` infix. The older `Lean.ofReduceBool` and
-`Lean.trustCompiler` are deprecated in this toolchain and appear in no minted
-proof. The contract does not depend on these names, on how many axioms a proof
-mints, or on which command minted them; another toolchain may change all three.
+The owner ruled: "Proofs using the compiler are fine. Only if we close a full
+problem will we try to make it bullet-proof and get rid of native_decide." A
+Lean proof in the accepted closure `lean/Collatz/` that uses `native_decide` is
+an accepted proof, and the compiler it relies on is recorded as an assumption in
+the three places a reader looks: the claim's row of `lean/Manifest.json`, the
+claim card, and both generated views. The pass that removes `native_decide` is
+owed only when a full problem is closed on such a proof; until then it is a
+recorded obligation, not a gate.
 
-Such a result is not a kernel proof. The kernel checked only that each axiom is
-well typed and that the rest of the proof follows from it; the equality itself
-was established by the compiler, the interpreter, and the runtime that evaluated
-`e`. The result earns no tier-2 credit, does not belong in the accepted closure
-`lean/Collatz/`, and changes no claim status or tier by itself. The universal
-audit continues to reject every such artifact in the accepted closure, and its
-refusal fixture stays a refusal.
+Prefer kernel evaluation; use `native_decide` where, in the author's judgment,
+it saves substantial time or effort. That preference is the author's judgment,
+disclosed on the card in the clause that follows the compiler sentence (section
+6), not a condition a grader applies: no leg of the tier contract grades it, and
+the card states no kernel-route cost and no threshold.
 
-The owner ruled that `native_decide` may be used when it saves substantial time
-or effort, provided the assumptions are explicit. Prefer kernel evaluation
-unless compiled evaluation saves substantial time or effort; the accepted
-closure already carries kernel-evaluated finite checks at scale. Before writing
-a compiler-trusting module, state on the owner page which kernel route was
-considered and what it would cost in time and effort. A substantial saving
-justifies the label; a preference does not.
+Where the law says "kernel proof" of an accepted claim it names the Lean proof
+in the accepted closure; a compiler-assumed proof is one whose card carries
+`assumes: compiler`, and the kernel checked every step of it except the
+equalities its compiler axioms assert.
 
-No Collatz claim currently uses a compiler-trusting intermediate, and
-`lean/CompilerTrust/` does not exist until the first one creates it. The first
-consumer follows this page's procedure with one local limit: `collatz reflint`
-fails a `status: proved` card whose surface has no `claim` declaration under
-[[lean_authoring]], so the `status: proved` option under display and citation
-below is unavailable here. Until the linter accepts a statement pin backed by a
-filed record, such a claim stays `status: open` at tier 0 with the label in its
-standing line. The kernel-route cost statement above belongs on its owner page,
-not here.
+## What `native_decide` mints
 
-Beyond the kernel, a compiler-trusting result trusts:
+Facts of the pinned toolchain, recorded as observations and never as criteria:
+
+- `native_decide` compiles the decision procedure of a closed proposition, runs
+  it, and on `true` adds one ordinary axiom per call (`Lean/Meta/Native.lean`,
+  `nativeEqTrue`): inside `withoutModifyingEnv` an auxiliary definition holding
+  the `Bool` term `e` is added with `addAndCompile` and run with `evalConst`;
+  the axiom has type `e = true`, is not unsafe, and carries the universe
+  parameters collected from `e` and optionally a declaration range. The proof
+  term applies `of_decide_eq_true` to the axiom.
+- The axiom is named after the declaration with the infix
+  `_native.native_decide.ax` and a counter
+  (`<decl>._native.native_decide.ax_<n>` as observed); `decide +native` mints
+  the same shape under a `_native.decide.ax` infix. One axiom is minted per
+  call.
+- An axiom constant carries its name, universe parameters, type, and unsafe flag
+  only; there is no origin field, and declaration ranges are a public API. A
+  hand-written `axiom` command can therefore reproduce the name, the range, and
+  the shape of a minted axiom, so none of them shows that compiled evaluation
+  ever ran.
+- The deprecated `Lean.ofReduceBool` and `Lean.trustCompiler` originate in Init
+  and appear in no minted proof.
+- `@[csimp]` theorems change what compiled code computes without appearing in
+  the logical dependency graph. A corpus `@[csimp]` theorem proved with a
+  compiler axiom would make that axiom's re-evaluation circular, so the audit
+  refuses `@[csimp]` on corpus constants (section 4). Imported `csimp` theorems
+  are trusted with the rest of the compiler, not audited.
+
+## What is trusted
+
+Beyond the kernel, a compiler-assumed proof trusts:
 
 - the Lean compiler that turned `e` and everything it calls into executable
   code, including `csimp` rewrites and `implemented_by` and `extern`
@@ -66,295 +79,175 @@ Beyond the kernel, a compiler-trusting result trusts:
   returned `true`, as compiled rather than as kernel-reduced terms;
 - the host that ran the replay.
 
-A committed revision identifies what a record describes; it does not show that a
-run occurred. Someone able to replace both a record and its review can forge it;
-the repository does not defend against that, as for every filed report. No
-hermetic run and no immunity to future Lean changes is claimed. The strategy is
-pinned versions, explicit computational assumptions, revision-bound evidence,
-and revalidation after every upgrade.
+## The audit rule
 
-## Library and imports
+The universal audit admits compiler axioms by one rule:
 
-Compiler-trusting modules live in `lean/CompilerTrust/`, a separate library of
-the same Lake project, so one toolchain, one dependency pin set, and one Mathlib
-cache serve both libraries while the accepted closure keeps its rules and the
-universal audit gains the one refusal below. Declare it in `lean/lakefile.toml`
-beside the accepted library, with its own audit executable, and leave
-`defaultTargets` unchanged:
+> An axiom is admitted iff it originates in a corpus module, its type is
+> `@Eq Bool e Bool.true` for a `Bool` term `e`, and the audit's own compiled
+> evaluation of `e` returns `true`. Every other axiom fails: `sorryAx`, an axiom
+> of any other type, an axiom of this shape whose `e` fails to compile or
+> evaluates to `false`, and every axiom declared outside the corpus modules
+> other than `propext`, `Classical.choice` and `Quot.sound`.
 
-```toml
-[[lean_lib]]
-name = "CollatzCompilerTrust"
-globs = ["CompilerTrust.+"]
+`e` is closed automatically: an axiom's type has no free variables and no
+enclosing binder. Universe parameters on `e` are carried into the evaluation as
+`nativeEqTrue` carries them. A hand-written axiom of the shape is admitted
+exactly when it asserts an evaluation the audit observed;
+`axiom foo : decide False = true` fails. The deprecated `Lean.ofReduceBool` and
+`Lean.trustCompiler` originate in Init, so the existing forbidden-axiom check
+refuses them. Admission is by shape plus the audit's own re-evaluation, never by
+name or declaration range: the pinned Lean records no origin on a minted axiom,
+and a name or range rule would admit `axiom spoof : decide False = true` and
+prove anything. The audit also refuses `@[csimp]` on any corpus constant.
 
-[[lean_lib]]
-name = "CollatzCompilerTrustAudit"
-globs = ["CompilerTrustAudit.+"]
+The audit reports one NOTE line per declaration whose proof uses admitted
+axioms,
+`NOTE <declaration> (<module>): <k> compiler axiom(s) evaluated true in <t>s`,
+where `<k>` counts the axioms and `<t>` is the wall-clock time of that
+declaration's evaluations; an axiom is evaluated once however many declarations
+reach it. Its refusal lines are
+`FAIL <axiom> (<module>): compiler axiom evaluates to false`,
+`FAIL <axiom> (<module>): compiler axiom does not compile: <message>`, and
+`FAIL <const> (<module>): has @[csimp]`. The summary line counts the admitted
+axioms:
+`audited N constants in M modules, K claims, C compiler axioms: AUDIT PASS|FAIL`.
+`AUDIT PASS` with a nonzero compiler-axiom count is a pass with a recorded
+assumption. Everything the audit refuses today it keeps refusing: `sorryAx`,
+custom axioms, unsafe, opaque and partial constants, `implemented_by`, `extern`,
+metaprogramming, and claim-shape defects.
 
-[[lean_exe]]
-name = "compiler_trust_audit"
-root = "CompilerTrustAudit.Main"
-supportInterpreter = true
+The refusal suite under `lean/scripts/selftest/` carries the admit fixture
+`native_decide_admitted.lean` (`-- MODE: admit`), which must pass with its
+expected NOTE line, `... 1 compiler axiom evaluated true`, and fails the suite
+if the audit ever refuses a `native_decide` proof again; the refusal fixtures
+`compiler_axiom_false.lean`, `compiler_axiom_noncomputable.lean` and
+`csimp_attr.lean`, which must fail with their expected diagnostics; and
+`custom_axiom.lean`, whose hand-written axiom of another type keeps its
+`is an axiom` refusal.
+
+The audit re-evaluates every compiler axiom on each run: the gate's `--check`,
+`--emit`, and every audit run of the refusal suite (one per fixture plus the
+control). A proof whose compiled evaluation takes minutes adds that time to each
+of those runs; weigh it against the kernel route before choosing
+`native_decide`.
+
+## The manifest
+
+Each claim row of `lean/Manifest.json` carries a `compiler` list, rendered
+between `decls` and `axioms`, with one record per admitted axiom the row's
+declarations reach:
+
+```json
+"compiler": [
+  {"axiom": "Collatz.L20.claim._native.native_decide.ax_1",
+   "declaration": "Collatz.L20.claim",
+   "module": "Collatz.L20"}
+]
 ```
 
-A plain `lake build`, `lean/scripts/gate.sh`, `collatz gate --lean`,
-`lake exe audit`, and `lean/Manifest.json` never build or audit a library
-module; a green gate certifies nothing about it. Create the library with its
-first consumer. Adding it changes `lakefile.toml`, the universal audit and its
-fixtures, all inputs to the refusal-suite digest, so run
-`lean/scripts/audit_selftest.sh` before the next gate and extend the
-[Lean README](../lean/README.md) in the same change. Build outputs stay in the
-ignored `lean/.lake/`.
+The top-level `compiler` array, rendered between `declarations` and `claims`,
+lists every admitted axiom in the corpus in the same shape, so a source-owned
+result that uses `native_decide` without a claim row is still visible. The row's
+`axioms` field stays the complete transitive set, minted names included, so a
+reader of that field alone sees the compiler axioms. A kernel-only corpus writes
+`"compiler": []` in both places.
 
-The import direction is fixed. Library modules may import accepted modules and
-Mathlib. No module under `Collatz/` imports a library module, or a plain
-`lake build` would replay compiled evaluations in every ordinary build. Extend
-the universal audit to fail when, after importing every module under `Collatz/`,
-the environment contains a module whose name begins with `CompilerTrust`, and
-add to `lean/scripts/selftest/` a refusal fixture that imports a small library
-module that builds quickly. Keep everything provable without compiled evaluation
-in the accepted closure; the library holds the computational obligations and the
-theorems that assemble them. Generators of literal data and their exact inputs
-live with the mathematical owner under `evidence/` as [[evidence]] requires; the
-library holds the generated sources.
+## The claim card and the views
 
-Every intermediate proves a statement declared in the accepted closure. For a
-claim, `def Collatz.L<n>.statement : Prop` lives in `lean/Collatz/` as
-statement-only coverage under [[lean_authoring]], and the library proves
+The card's frontmatter key `assumes` is a scalar with exactly one sanctioned
+value, `compiler`, defined in [[anatomy]] Claims beside `standing`. It requires
+`lean` to name the claim's own proof declaration (`Collatz.L<n>.claim` or
+`Collatz.L<n>.refutation`), sits directly before `lean` in the frontmatter, and
+is independent of `tier` and of `status`: an author-recorded compiler proof is
+tier 0 with `assumes: compiler`, after the fidelity audit it is tier 2 with the
+same key, and an open card whose `claim` declaration has landed carries the key
+when its row lists compiler axioms. The key is dropped in the change that lands
+a kernel-only proof of the same declaration.
 
-```text
-theorem CompilerTrust.L<n>.claim : Collatz.L<n>.statement
-theorem CompilerTrust.L<n>.refutation : ¬ Collatz.L<n>.statement
-```
+The ledger (`collatz/lemmas.md`) and the standing table (`collatz/standing.md`)
+add no column: the mark renders inside the lean cell,
+`` `Collatz.L20.claim` (compiler) ``. The status cell keeps `(stale)` and the
+tier cell stays an integer.
 
-with the type syntactically the statement constant, as the universal audit
-requires of accepted proofs. The claim page pins `lean: Collatz.L<n>.statement`;
-the `lean` field never names a library theorem. A source-owned result states
-`def Collatz.Library.<Source>.<result> : Prop` in its source-local accepted
-module and proves `theorem CompilerTrust.Library.<Source>.<result>` of that
-type; the labeled audit pairs the two by suffix.
+The card's standing paragraph (the `**Standing.**` paragraph here; the
+`## Current standing` section in the sibling repository) carries the compiler
+sentence:
 
-## The labeled audit
+> This proof assumes the compiler: its `native_decide` evaluations are admitted
+> as compiler axioms by the universal audit, which re-evaluates them on every
+> run, and are listed in the claim's row of `lean/Manifest.json`; the pass that
+> removes them is owed when a full problem is closed on this claim.
 
-`lake exe compiler_trust_audit`, run from `lean/` after building the library, is
-the library's own audit. It awards nothing and writes no manifest. It enumerates
-every `.lean` file under `CompilerTrust/` and `Collatz/` from the filesystem and
-imports every module; a missing or broken module fails. It:
+followed by one card-specific clause naming what the evaluations decide and any
+kernel route set aside, or that none was tried. That clause is the disclosure
+the later kernel-only pass reads; it states no cost and no threshold.
 
-- collects the transitive axioms of every constant originating in the library.
-  Each must be `propext`, `Classical.choice`, `Quot.sound`, or a
-  **compiler-trust axiom**: an axiom constant originating in a `CompilerTrust.*`
-  module whose type is `e = true` for a closed `Bool` term `e`. Every other
-  axiom fails, including `sorryAx` and any axiom declared outside the library;
-  the deprecated `Lean.ofReduceBool` and `Lean.trustCompiler` fail by this shape
-  rule, not by name;
-- re-evaluates every compiler-trust axiom: it compiles and runs `e` under the
-  pinned toolchain and fails unless the result is `true`, so each admitted axiom
-  asserts exactly an evaluation the audit itself observed. An axiom whose `e`
-  fails to compile, evaluates to `false`, or is not a closed `Bool` term fails.
-  A hand-written `axiom` command can declare the same shape, so the shape alone
-  does not show that compiled evaluation ever ran; the re-evaluation does;
-- applies the universal audit's remaining refusals: no `unsafe`, `opaque`, or
-  `partial` constants, no `implemented_by` or `extern`, no non-exempt `Lean.*`
-  references;
-- repeats the import check: fails if the accepted modules' import closure
-  contains a library module;
-- checks that every `CompilerTrust.L<n>.claim` or `.refutation` has the
-  syntactic type above and that `Collatz.L<n>.statement` exists, and fails if
-  `Collatz.L<n>.claim` or `.refutation` exists beside it, since a superseded
-  intermediate is removed;
-- pairs every `CompilerTrust.Library.*` theorem with the accepted constant of
-  the same suffix, fails unless the theorem's type is syntactically that
-  constant, and reports theorems without a counterpart, which no record cites as
-  a result;
-- reports, for each `CompilerTrust.L<n>` namespace, the other claim namespaces
-  its closure reaches, for the owner's `depends_on` disclosure; the reference
-  check does not read this report;
-- reports every **computational obligation**, a constant whose own proof term
-  references a compiler-trust axiom directly, with its parent declaration when
-  it is an auxiliary constant, and its module. Each row also carries the
-  obligation's type pretty-printed under the pinned options recorded in the
-  report and the axioms it references. The audit reports the axioms every other
-  constant inherits, and reports without failing the constants that reach none,
-  which the author moves to the accepted closure.
+`collatz reflint` joins the card and the manifest: for a manifested claim with a
+proof role, a nonempty row `compiler` requires `assumes: compiler`
+(`<card>:1: manifest records compiler axioms for L<n> but the card lacks assumes: compiler`),
+and `assumes: compiler` requires a nonempty row `compiler`
+(`<card>:1: assumes: compiler but lean/Manifest.json records no compiler axiom for L<n>`);
+the key-side check runs over every card carrying the key, so a keyed card with
+no manifest row is the second finding. A present `compiler` value that is not a
+list of axiom records is malformed
+(`lean/Manifest.json:1: claim row L<n>: compiler must be a list of axiom records`);
+a row without `compiler` reads as empty, as a row without `depends` does.
 
-Classification is structural and, for each axiom, semantic. Names, declaration
-ranges, and counts are observations recorded to join the report to the record,
-never criteria. A constant that reaches a compiler-trust axiom through any path
-inherits the label, including through private helpers and source-owned results;
-an unused theorem in the same namespace taints nothing.
+Consumers inherit automatically in Lean: a claim whose proof consumes a
+compiler-assumed claim reaches the same axioms, its row lists them, and the join
+requires the key on its card too. An informal consumer records the premise in
+its Premises section as for any premise; the closure walk of section 7 finds it
+through `depends_on`.
 
-The audit's source under `lean/CompilerTrustAudit/` is outside the universal
-refusal-tested digest. Create its own refusal fixtures under
-`lean/scripts/compiler_trust_selftest/` and its stamp beside them as
-`lean/scripts/compiler_trust_selftest.stamp`, mirroring the universal suite,
-with the library, covering each refusal above; rerun that suite when the audit
-source, a pin, the self-test harness, or a fixture changes, as the universal
-suite requires. A replay fails on a missing or stale stamp, and each record
-names the committed revision, which fixes the audit source and its stamp, so a
-reviewer knows which checker ran and which refusals it was shown to make.
+## Problem closure and the pass
 
-## The verification record
+A problem is closed on a claim when a proof or disproof of it flips a status
+resting on that claim. The pass is owed for every claim reached from the closing
+claim through `depends_on` that carries `assumes: compiler`. It is a proof-only
+change: the statement declaration and the card's `statement:` field stay
+byte-identical, so the fidelity acceptance carries over, and a fresh non-author
+clean gate at the new checked commit re-binds the tier-2 warrant; the change
+drops `assumes: compiler` and the compiler sentence. Until it lands, the page
+that presents the solution — a problem page where the repository has one,
+otherwise the closing claim's standing paragraph — carries the disclosure
+sentence: "The accepted proof assumes the compiler under
+`wiki/compiler_trust.md`; the kernel-only pass is owed for this closure."
 
-Each computational obligation has one row in exactly one verification record. A
-record may cover every obligation of one owner that shares the same replay. It
-lives with the mathematical owner as `evidence/verify/<record_name>/_index.md`
-with linked attachments, one folder per record, indexed by
-`evidence/verify/_index.md` and shaped like the existing native records under
-[[evidence]] and [[math_authoring]]. A record is filed when every part below is
-present, including the review. It records:
+Here a full problem is the target problem, the conjecture itself, closed when a
+claim stating it flips to proved or refuted; a named sub-problem's closure is
+disclosed on its card and owes no pass. This repository has no problem page, so
+the disclosure sentence goes in the closing claim's `**Standing.**` paragraph,
+and the owed pass is recorded in `collatz/research/verification_obligations.md`
+under its own heading, naming each claim it covers. The pass replaces each
+`native_decide` by a kernel route (`decide +kernel`, accumulator twins, chunked
+declarations, under [[lean_authoring]] Kernel-scale decide) until the claim's
+row lists no compiler axiom. The carry-over holds because the fidelity reviewer
+here reads `Collatz/Core.lean`, the claim's `Statement.lean`, its
+`Fidelity.lean` pins and the manifest pretty-print, never a proof file (the
+[Lean README](../lean/README.md)), so the pass changes nothing the record
+reviewed; a record whose frozen subject names proof modules takes a fresh review
+under its own rule.
 
-- **The claim.** The owner page, the L-number or source result label, the exact
-  statement constant, whose text the committed revision fixes, the library
-  theorem's full name and module, and the audit's confirmation that its type is
-  that constant.
-- **The code.** The committed revision, which fixes every library module and
-  generator together with `lean/lakefile.toml`, `lean/lean-toolchain`, and
-  `lean/lake-manifest.json`; and the generator parameters.
-- **The toolchain.** The Lean version and Mathlib revision that the committed
-  pins name.
-- **The inputs.** Every finite input and certificate the obligations consume,
-  with role, provenance, and path at the committed revision under
-  `evidence/assets/` or its canonical source home. A hash appears only for an
-  input whose owner page declares it gold (never to be changed) and says why,
-  such as the finite input pair each L369 symbolic certificate binds by hash,
-  listed among the gold pins of [[verification]] with its reason, and for bytes
-  the repository does not own.
-- **The native components executed.** The labeled assumption that the toolchain
-  binaries and the Mathlib cache are trusted as distributed. The record does not
-  establish that they were built from their sources or enumerate the primitives
-  that ran; where source-to-binary provenance is unknown, it says so.
-- **The audit report.** The labeled audit's output, which records whether the
-  refusal stamp was current; the committed revision fixes the audit source. Each
-  obligation row names the obligation, its module, its type pretty-printed under
-  the audit's pinned options, the compiler-trust axioms it references, and the
-  inputs it consumes. Axiom names and counts are observations, not the
-  interface.
-- **The replay receipt.** The exact commands, working directory, revision,
-  observed exit codes and summary lines, wall time, the runner's role, and where
-  the complete build log is kept and its size; the log stays in working storage
-  under [[tools]].
-- **The review.** An independent report by a reviewer distinct from the author,
-  stating the statement fidelity checked, the sources, generators, and inputs
-  read, the receipt and any transcript inspected, an independent `#print axioms`
-  of every library `claim` or `refutation` theorem compared with the audit
-  report, the assumptions above, the reason the kernel route was not taken, the
-  verdict, and its limitations.
+## Toolchain changes and removal
 
-A record copies and hashes nothing the committed revision fixes: it names the
-statement constant, modules, generators, and inputs by path at that revision.
-The owner ruled that a live open-source repository should not byte-hash files
-unless they are gold, never to be changed; a record names the commit it reviewed
-and the paths, with line ranges and reading depth where it has them, under
-[[verification]]. A downloaded paper or upstream archive keeps one fingerprint
-line in its `_index.md` digest; generated files keep whatever the tooling
-writes; anything else that stays pinned must say on its page why it is gold (a
-major result, or a stated need), and today only the gold pins of
-[[verification]] do. The refusal stamp is such a generated file. The review is a
-focused assessment under [[verification]]: it certifies the intermediate's
-fidelity to its statement and the identity of what was replayed, not the
-compiler and not an informal argument that consumes the result. Identify the
-runner and reviewer by role; a record names no person, session, or agent
-harness. Every attachment resolves from an ordinary clone. A record is a living
-page, not frozen by pinning its bytes: a new replay updates it in place with the
-new revision and results, a hygiene edit may correct it, and git history keeps
-the earlier state. An assessment is never rewritten to describe a run or review
-that did not happen. The owner page's standing line says whether the current
-sources are the replayed revision's.
+A toolchain or Mathlib pin change re-mints the axioms, whose names and counts
+may change; the audit re-evaluates them and `--emit` rewrites the rows. The pin
+files are under `lean/`, so a tier-2 warrant bound to an earlier checked commit
+takes a fresh non-author clean gate at the new one, as for any Lean change. No
+replay record, receipt, invalidation rule or `standing: stale` semantics
+attaches to a compiler-assumed proof: the gate is the replay, and a false
+evaluation fails it. A kernel-only proof of the same declaration removes the
+assumption by dropping the key and the compiler sentence in the commit that
+lands it.
 
-## Display and citation
+## A candidate consumer
 
-Tiers, statuses, `standing`, `lean`, `depends_on`, `lean/Manifest.json`, and the
-ledger are unchanged. No field names the intermediate; the label is prose. The
-owner page's current standing carries one line that says **labeled
-compiler-trusting intermediate**, names the library theorem, links the record,
-and says whether the current sources are the replayed revision's. Until a record
-is filed, the theorem is unreplayed library source: the standing line says so,
-carries no label, and nothing cites the theorem as an intermediate.
-
-The tier stays what the recorded evidence warrants. An author may record
-`status: proved` at tier 0 once the record is filed and the intermediate,
-together with the accepted statement, is a complete author-recorded argument;
-the standing line carries the label. Tier 1 requires the whole-claim report of
-[[verification]], including its structurally different reproduction for
-computational batches; the report may cite the record as its computation
-evidence but is not replaced by it. Tier 2 requires a kernel-only proof in the
-accepted closure; no record, replay, or review substitutes for it.
-`collatz reflint` sees only the statement pin.
-
-A research page may mention the intermediate as qualified local formal evidence,
-linking the owner page. It must not present it as a kernel proof, an accepted
-project solution, or a source-backed bound, and must not change the page's
-`status`. Later work cites the owner page and the record. A Lean consumer lives
-in the library and inherits the label. An informal consumer lists the
-intermediate as an explicit premise, carries the label in its own standing, and
-treats it as an established tier-1 premise only when the intermediate itself
-holds tier 1 under [[verification]]. `depends_on` records L-to-L consumption as
-before, including the namespaces the labeled audit reports.
-
-## Replay admission and invalidation
-
-Producing or refreshing a record requires a replay by a non-author on the
-committed revision under the pinned toolchain. Archive the committed `lean/`
-subtree of that revision, as `lean/scripts/gate.sh --clean` does, and fetch the
-Mathlib cache. Run `lean/scripts/compiler_trust_selftest_digest.sh`, compare its
-digest with the stamp, and record the comparison in the receipt; a stale stamp
-yields no record. This mirrors the universal gate's stamp check: the stamp is a
-generated file the tooling writes, and refusing on a stale one guards the
-refusal tests, not a pinned page. Before the build, regenerate every generated
-module from the retained inputs and parameters and record that the bytes match
-the committed sources; a mismatch yields no record. Then build the accepted
-modules the audit imports, build the library, and run the labeled audit:
-
-```bash
-lake exe cache get
-lake build
-lake build CollatzCompilerTrust
-lake exe compiler_trust_audit
-```
-
-File the replay receipt with the record; the full build log stays in working
-storage, and the receipt says where and how large it is. A replay observes one
-build of the library on that host; it is evidence about that run only. A failed
-build, a false evaluation, a timeout, a crash, a regeneration mismatch, or a
-stale stamp yields no record. A working-tree build, a cached success, or an
-author's run does not admit one.
-
-A record is valid for the committed revision it names. A change between that
-revision and the current one to `lean/lean-toolchain` or
-`lean/lake-manifest.json`, or to the `[leanOptions]`, `[[require]]`, or library
-`[[lean_lib]]` entries of `lean/lakefile.toml`, invalidates every record until a
-new replay under the new pins refreshes it; an edit elsewhere in the lakefile is
-reconciled as a mechanical change under [[verification]]. A change to a named
-library module, generator, input, statement constant, or accepted module the
-library imports invalidates the records of the affected obligations.
-`git diff <revision> HEAD -- <paths>` over the paths a record names shows
-whether anything changed; a person reads it, and no program refuses to run
-because a hash recorded on a page changed. The minted axioms may change with the
-toolchain, so the labeled audit is rerun and its report re-reviewed. The
-fidelity comparison may be carried forward only when the statement, module
-sources, and inputs are unchanged since the reviewed revision, the Mathlib
-definitions the statement and checkers use are unchanged in meaning, and the new
-review says so. Mark affected standing lines as pending replay; never leave an
-old success in place. Do not lower the pinned Lean version to reduce the number
-of minted axioms. Replays are expensive and stay outside a plain `lake build`,
-the gate, and every ordinary check; run them only under an explicit commission.
-
-Invalidation changes records, not tiers. A claim whose complete argument is the
-intermediate carries `standing: stale` from invalidation until a new replay
-refreshes the record. A tier-1 verdict stands on its report's own reviewed
-revision and structurally different reproduction; a tier-2 promotion needs the
-kernel proof regardless.
-
-## Supersession by a kernel proof
-
-A kernel-only proof of the same statement constant belongs in `lean/Collatz/` as
-`Collatz.L<n>.claim` or `.refutation` under [[lean_authoring]]: universal audit,
-manifest, non-author clean gate, and the independently graded fidelity audit for
-tier 2. It supersedes the intermediate. Remove the superseded modules from the
-library, move the `lean` pin to the proof, and update the owner page's standing
-line to name the kernel proof; the labeled audit fails while both proofs exist.
-The record stays with a superseding standing line; its assessment still
-describes the replay that happened and is not rewritten. Consumers drop the
-label only when no compiler-trusting premise remains. A kernel proof of a
-different statement supersedes nothing.
+The first candidate consumer is L369's certified census of 1,042,488,102
+candidates
+([L369](../collatz/theory/g0_cycles/L369_corner_slice_2e58/_index.md), proved at
+tier 0 without a `lean` pin): a `native_decide` rendering of the census
+predicate in `lean/Collatz/`, chunked per declaration as [[lean_authoring]]
+Kernel-scale decide describes, would land as `Collatz.L369.claim` with
+`assumes: compiler` and the compiler sentence on its card. The `(compiler)` mark
+in `collatz/standing.md` lists the claims that carry the assumption.

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:29:42Z
-updated: 2026-09-19T00:02:44Z
+updated: 2026-09-19T06:12:40Z
 ---
 
 # collatz
@@ -21,9 +21,10 @@ editable arguments, shared provisional work, and targeted checks. Scope
 countermodels and cost bounds to their actual hypotheses; use the corpus and
 literature without treating existing decompositions as the research boundary.
 
-[[compiler_trust|compiler_trust]]: Label, house, audit, record, replay, and
-display Lean results that rely on compiled evaluation, outside the accepted
-kernel closure and without tier-2 credit.
+[[compiler_trust|compiler_trust]]: Record a Lean proof that uses `native_decide`
+as an accepted proof with the compiler as a stated assumption: the audit rule,
+the manifest fields, the claim card, the views, and the pass owed at problem
+closure.
 
 [[evidence|evidence]]: Distinguish source claims, complete proofs, sketches,
 independent review, formal verification, and unpublished research when recording

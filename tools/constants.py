@@ -4,6 +4,8 @@
 STATUSES = ('open', 'proved', 'refuted')
 #: exceptional claim standings (the key is absent for normal standing)
 STANDINGS = ('stale',)
+#: recorded proof assumptions (the key is absent for a kernel-only proof)
+ASSUMPTIONS = ('compiler',)
 #: scrutiny tiers a claim can survive
 TIERS = (0, 1, 2)
 #: optional research organizing folders, never claim homes in theory

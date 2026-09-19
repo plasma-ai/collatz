@@ -48,19 +48,21 @@ columns id | claim | area | status | tier | lean, where the claim cell links the
 claim's readable name — the folder slug with its id dropped and its underscores
 spaced — to its `_index.md`. Both views render the shared cells identically: a
 `standing: stale` mark renders inside the status cell (`proved (stale)`), the
-tier cell stays empty while open, and the lean cell is the backticked
-declaration or empty. The ledger carries the exact statements; look one row up
-with `grep '^| L<id> |' collatz/lemmas.md`. A claim is any `L<id>_<slug>` folder
-holding an `_index.md` under `collatz/theory/` (research, library, and evidence
-subtrees are not claim homes); an empty corpus yields valid empty views.
-Generation preserves each existing file's frontmatter byte-for-byte (the wiki
-sweep owns its stamps) and rewrites only the body, so the gate is
-regenerate-and-diff-empty. Malformed claim frontmatter (missing id or statement,
-id/folder mismatch, invalid status, standing, or tier, tier on an open claim,
-tier 2 without `lean:`, duplicate ids), a claim-shaped folder outside a legal
-claim home (under a `leads/`, `routes/`, or `doors/` folder or inside another
-claim), or a claim-shaped folder at a legal home without an `_index.md` fails
-the run, naming every offending folder.
+tier cell stays empty while open, the lean cell is the backticked declaration or
+empty, and an `assumes: compiler` mark renders inside the lean cell
+(`` `Collatz.L20.claim` (compiler) ``). The ledger carries the exact statements;
+look one row up with `grep '^| L<id> |' collatz/lemmas.md`. A claim is any
+`L<id>_<slug>` folder holding an `_index.md` under `collatz/theory/` (research,
+library, and evidence subtrees are not claim homes); an empty corpus yields
+valid empty views. Generation preserves each existing file's frontmatter
+byte-for-byte (the wiki sweep owns its stamps) and rewrites only the body, so
+the gate is regenerate-and-diff-empty. Malformed claim frontmatter (missing id
+or statement, id/folder mismatch, invalid status, standing, or tier, tier on an
+open claim, tier 2 without `lean:`, `assumes` without the claim's own proof pin,
+duplicate ids), a claim-shaped folder outside a legal claim home (under a
+`leads/`, `routes/`, or `doors/` folder or inside another claim), or a
+claim-shaped folder at a legal home without an `_index.md` fails the run, naming
+every offending folder.
 
 Regeneration is explicit, never a side effect of a wiki sweep: `collatz ledger`
 rewrites each stale view and names it (`Wrote standing.md.`),
@@ -210,7 +212,10 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    Kernel-dependency disclosure: every id in a manifest claim row's `depends`
    list (the other claims whose namespace constants the proof closure reaches)
    must appear in that claim page's `depends_on` — a kernel proof never rides an
-   undisclosed input. Backward: every claim-surface declaration there
+   undisclosed input. Compiler assumption: a manifest claim row whose `compiler`
+   list is nonempty requires `assumes: compiler` on the card, and the key
+   requires a nonempty list; a row without `compiler` reads as empty, as a row
+   without `depends` does. Backward: every claim-surface declaration there
    (`Collatz.L<id>.statement|claim|refutation`) belongs to an existing claim
    whose `lean:` pin names one of its own surfaced declarations, and the surface
    must match the claim's status -- the `statement` declaration anchors every
@@ -253,9 +258,12 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
 a JSON array of fully qualified declaration-name strings, or an object whose
 `declarations` array holds strings or objects carrying a `name` field. Anything
 else is a finding. Claim rows ride the object form's `claims` array (`id`: an
-`L<n>` string, `depends`: a list of `L<n>` strings); the kernel-dependency check
-reads only what the manifest records, so a manifest emitted without claim rows
-silently skips it.
+`L<n>` string, `depends`: a list of `L<n>` strings, `compiler`: a list of
+objects with string fields `axiom`, `declaration`, `module`); a present
+`compiler` value of another shape is the finding
+`compiler must be a list of axiom records`. The kernel-dependency and
+compiler-assumption checks read only what the manifest records, so a manifest
+emitted without claim rows silently skips them.
 
 ### Display gate contract
 
@@ -284,7 +292,9 @@ excluded whole and `lean/` apart from the shell scripts under `lean/scripts/`
 shellcheck). Mutating hook coverage uses Git's file list and fails on Git
 errors, excluding symlinks and paths below symlinked directories. It does not
 use the explicit non-Git fallback available to read-only reference/display
-inspection.
+inspection. The native gate covers the accepted native closure, compiler-assumed
+proofs included: the audit re-evaluates every compiler axiom on each run under
+[[compiler_trust]].
 
 The three wiki roots validate page names by the same rules, `ascii` and
 `identifier` in each root's `.wiki/settings.json` naming block. The mathematics

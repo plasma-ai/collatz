@@ -8,14 +8,27 @@ silence), imports them into a fresh environment, and checks:
 
 1. Universal axiom hygiene: EVERY constant originating in a
    `Collatz.*` module reaches the kernel through at most
-   {propext, Classical.choice, Quot.sound}. `sorryAx`, native_decide
-   artifacts (`Lean.ofReduceBool`, `Lean.trustCompiler`), and custom
-   axioms fail anywhere. No roster, no opt-out, no silence.
-2. No foreign primitives: no `axiom` declarations, no `unsafe`
-   constants, no `opaque` constants, no `partial def`s, no
-   `@[implemented_by]` / `@[extern]` attributes in our modules -- an
-   opaque or partial constant is a hole the kernel never fills, so a
-   statement riding one is unfalsifiable while green. And no
+   {propext, Classical.choice, Quot.sound} plus the compiler axioms
+   this audit admits. An axiom is admitted iff it originates in a
+   corpus module, its type is `@Eq Bool e Bool.true` for a `Bool`
+   term `e`, and the audit's own compiled evaluation of `e` returns
+   `true` -- the shape `native_decide` mints (see
+   `wiki/compiler_trust.md`), re-evaluated on every run and reported
+   as one NOTE line per declaration whose proof term uses one. Every
+   other axiom fails anywhere: `sorryAx`, an axiom of any other
+   type, an axiom of this shape whose `e` fails to compile or
+   evaluates to `false`, and every axiom declared outside our
+   modules other than the three above. No roster, no opt-out, no
+   silence.
+2. No foreign primitives: no `axiom` declarations beyond the
+   admitted compiler axioms, no `unsafe` constants, no `opaque`
+   constants, no `partial def`s, no `@[implemented_by]` /
+   `@[extern]` / `@[csimp]` attributes in our modules -- an opaque
+   or partial constant is a hole the kernel never fills, so a
+   statement riding one is unfalsifiable while green, and a
+   `@[csimp]` theorem changes what compiled code computes without
+   appearing in the kernel's dependency graph, so it could make a
+   compiler axiom's re-evaluation circular. And no
    metaprogramming: no constant in `Collatz/` may reference the
    `Lean.*` compiler API in its signature or body (the math library
    contains zero metaprogramming; the README's law, enforced here).
@@ -38,7 +51,12 @@ silence), imports them into a fresh environment, and checks:
    helper lemma, or statement vocabulary -- because the kernel does
    not distinguish riding on a definition from riding on a theorem.
    `collatz reflint` gates each row's `depends` against the claim
-   page's `depends_on` disclosure.
+   page's `depends_on` disclosure. Each row also records `compiler`:
+   the admitted axioms its triple's axiom closure reaches, each with
+   the declaration whose proof term uses it and that declaration's
+   module; the top-level `compiler` array lists every admitted axiom
+   in the corpus the same way, so a result without a claim row is
+   still visible.
 
 Exit status: 0 iff every check passes.
 -/
@@ -49,8 +67,8 @@ namespace Audit
 
 open Lean
 
-/-- The axioms of classical mathlib -- the only axioms any constant in
-the corpus may reach. -/
+/-- The axioms of classical mathlib -- the only axioms declared outside
+the corpus that any constant in the corpus may reach. -/
 def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.sound]
 
 /-- Proof-term support under `Lean.*` that is proved lemmas and data,
@@ -155,12 +173,62 @@ def collectClaimDeps (env : Environment) (ourConsts : NameSet)
           stack := stack ++ cinfo.getUsedConstantsAsSet.toArray
   return deps.qsort (· < ·)
 
+/-! ## Compiler axioms -/
+
+/-- The compiler options `native_decide` fixes around its own
+compilation of `e` (`Lean.Meta.nativeEqTrue`): synchronous
+elaboration, no postponed compilation, relaxed `meta` checks. -/
+def compilerOptions (opts : Options) : Options :=
+  Option.set (Option.set (Option.set opts Elab.async false)
+    Compiler.compiler.postponeCompile false) Compiler.compiler.relaxedMetaCheck true
+
+/-- `<seconds>.<millis>s` for a millisecond count: `0.004s`. -/
+def secondsOfMillis (millis : Nat) : String :=
+  let fraction := toString (millis % 1000)
+  let padding := "".pushn '0' (3 - fraction.length)
+  s!"{millis / 1000}.{padding}{fraction}s"
+
+/-- The `Bool` term a corpus axiom of the shape `native_decide` mints
+asserts, with the axiom's universe parameters: `some (levelParams, e)`
+when `c` originates in our modules and is a safe axiom of type
+`@Eq Bool e Bool.true`. The shape alone admits nothing; admission
+needs the evaluation below. -/
+def compilerAxiomTerm? (env : Environment) (ourConsts : NameSet) (c : Name) :
+    Option (List Name × Expr) := do
+  guard (ourConsts.contains c)
+  let some (.axiomInfo v) := env.find? c | none
+  guard (!v.isUnsafe && v.type.isAppOfArity ``Eq 3)
+  let e := v.type.getArg! 1
+  guard (v.type == mkApp3 (mkConst ``Eq [Level.one]) (mkConst ``Bool) e (mkConst ``Bool.true))
+  return (v.levelParams, e)
+
+/-- The audit's own compiled evaluation of an axiom's `e`, the step
+`native_decide` ran when it minted the axiom: inside
+`withoutModifyingEnv`, a safe opaque `Bool` definition `Audit._eval.<k>`
+carrying the axiom's universe parameters is added, tagged `meta` as the
+tactic tags its own, compiled under the tactic's compiler options, and
+evaluated. A compile error is returned as its message. -/
+unsafe def evaluateCompilerAxiom (k : Nat) (levels : List Name) (e : Expr) :
+    CoreM (Except String Bool) :=
+  withoutModifyingEnv do
+    let name := Name.mkNum `Audit._eval k
+    let decl := Declaration.defnDecl {
+      name, levelParams := levels, type := mkConst ``Bool, value := e
+      hints := .opaque, safety := .safe }
+    modifyEnv (markMeta · name)
+    try
+      withOptions compilerOptions (addAndCompile decl)
+      return .ok (← evalConst Bool name)
+    catch ex =>
+      return .error (← ex.toMessageData.toString)
+
 /-! ## The audit -/
 
 structure ClaimEntry where
   id : Nat
   module : Name
   decls : Array (Name × Role)
+  compiler : Array (Name × Name × Name)
   axioms : Array Name
   depends : Array Nat
   statementPretty : String
@@ -169,14 +237,18 @@ structure ClaimEntry where
 
 structure AuditResult where
   failures : Array String
+  notes : Array String
   constantCount : Nat
+  compilerAxiomCount : Nat
+  compiler : Array (Name × Name × Name)
   claims : Array ClaimEntry
 
 /-- Run every check over the given modules' constants; collect
-failures and the manifest's claim entries. -/
-def runAudit (ourModules : Array Name) : CoreM AuditResult := do
+failures, the compiler-axiom notes and the manifest's claim entries. -/
+unsafe def runAudit (ourModules : Array Name) : CoreM AuditResult := do
   let env ← getEnv
   let mut failures : Array String := #[]
+  let mut notes : Array String := #[]
   -- gather (constant, module) for every constant originating in our modules
   let mut ours : Array (Name × Name) := #[]
   for modName in ourModules do
@@ -189,10 +261,51 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
   let mut oursSet : NameSet := {}
   for (constName, _) in ours do
     oursSet := oursSet.insert constName
+  -- compiler axioms, before check 1: every corpus axiom of the shape
+  -- `native_decide` mints is re-evaluated by the audit's own
+  -- compilation of its `e`; `true` admits it, `false` or a compile
+  -- error refuses it. `admitted` maps each admitted axiom to its
+  -- evaluation's wall-clock milliseconds
+  let mut admitted : Std.HashMap Name Nat := {}
+  let mut evaluated := 0
+  for (constName, modName) in ours do
+    let some (levels, e) := compilerAxiomTerm? env oursSet constName | continue
+    let start ← IO.monoMsNow
+    let verdict ← evaluateCompilerAxiom evaluated levels e
+    let millis := (← IO.monoMsNow) - start
+    evaluated := evaluated + 1
+    match verdict with
+    | .ok true => admitted := admitted.insert constName millis
+    | .ok false =>
+      failures := failures.push
+        s!"{constName} ({modName}): compiler axiom evaluates to false"
+    | .error message =>
+      failures := failures.push
+        s!"{constName} ({modName}): compiler axiom does not compile: {message}"
+  -- the (axiom, declaration, module) records, one per admitted axiom
+  -- and corpus constant whose proof term uses it, and one NOTE line per
+  -- such declaration with the time of its axioms' evaluations (an
+  -- axiom is evaluated once however many declarations use it)
+  let mut compilerAxioms : Array (Name × Name × Name) := #[]
+  for (constName, modName) in ours do
+    let some cinfo := env.find? constName | continue
+    let used := cinfo.getUsedConstantsAsSet.toArray.filter admitted.contains
+    if used.isEmpty then
+      continue
+    let mut millis := 0
+    for ax in used do
+      compilerAxioms := compilerAxioms.push (ax, constName, modName)
+      millis := millis + admitted.getD ax 0
+    let plural := if used.size == 1 then "" else "s"
+    notes := notes.push
+      s!"{constName} ({modName}): {used.size} compiler axiom{plural} evaluated true \
+        in {secondsOfMillis millis}"
+  compilerAxioms := compilerAxioms.qsort fun (ax₁, decl₁, _) (ax₂, decl₂, _) =>
+    Name.lt ax₁ ax₂ || (ax₁ == ax₂ && Name.lt decl₁ decl₂)
   -- checks 1 and 2, universally
   for (constName, modName) in ours do
     let axs ← collectAxioms constName
-    let bad := axs.filter (fun ax => !allowedAxioms.contains ax)
+    let bad := axs.filter (fun ax => !allowedAxioms.contains ax && !admitted.contains ax)
     unless bad.isEmpty do
       failures := failures.push
         s!"{constName} ({modName}): forbidden axioms {bad.toList}"
@@ -200,7 +313,8 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
       | failures := failures.push s!"{constName} ({modName}): not in environment"
         continue
     if cinfo matches .axiomInfo _ then
-      failures := failures.push s!"{constName} ({modName}): is an axiom"
+      unless admitted.contains constName do
+        failures := failures.push s!"{constName} ({modName}): is an axiom"
     if cinfo.isUnsafe then
       failures := failures.push s!"{constName} ({modName}): unsafe constant"
     -- a `partial def f` presents as an opaque `f` plus a
@@ -229,6 +343,11 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
       failures := failures.push s!"{constName} ({modName}): has @[implemented_by]"
     if (getExternAttrData? env constName).isSome then
       failures := failures.push s!"{constName} ({modName}): has @[extern]"
+    -- a `@[csimp]` theorem changes what compiled code computes without
+    -- appearing in the kernel's dependency graph, so it could make a
+    -- compiler axiom's re-evaluation circular
+    if Compiler.hasCSimpAttribute env constName then
+      failures := failures.push s!"{constName} ({modName}): has @[csimp]"
     -- no metaprogramming in the math library: a constant whose
     -- signature or body reaches the `Lean.*` compiler API is a
     -- syntax/elaboration extension, never mathematics. Tactic-support
@@ -296,14 +415,27 @@ def runAudit (ourModules : Array Name) : CoreM AuditResult := do
     let module := (members.find? (fun (n, _) => n == stmtName)).map (·.2) |>.getD .anonymous
     claims := claims.push {
       id, module, decls, depends
+      compiler := compilerAxioms.filter fun (ax, _, _) => axiomSet.contains ax
       axioms := axiomSet.toArray.qsort Name.lt
       statementPretty := pretty
       statementSha := Sha256.hex pretty
       statementShaUnfolded := Sha256.hex unfoldedPretty
     }
-  return { failures, constantCount := ours.size, claims }
+  return {
+    failures, notes, claims
+    constantCount := ours.size
+    compilerAxiomCount := admitted.size
+    compiler := compilerAxioms }
 
 /-! ## The manifest -/
+
+/-- One compiler-axiom record: the admitted axiom, a declaration whose
+proof term uses it, and that declaration's module. -/
+def compilerJson : Name × Name × Name → Json
+  | (ax, decl, module) => Json.mkObj [
+    ("axiom", Json.str ax.toString),
+    ("declaration", Json.str decl.toString),
+    ("module", Json.str module.toString)]
 
 /-- Render the manifest. The `declarations` array is the `collatz
 reflint` contract surface: exactly the claim-triple declarations
@@ -316,6 +448,7 @@ def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=
     ("module", Json.str c.module.toString),
     ("decls", Json.arr (c.decls.map fun (n, r) =>
       Json.mkObj [("name", Json.str n.toString), ("role", Json.str r.name)])),
+    ("compiler", Json.arr (c.compiler.map compilerJson)),
     ("axioms", Json.arr (c.axioms.map (Json.str ·.toString))),
     ("depends", Json.arr (c.depends.map fun m => Json.str s!"L{m}")),
     ("statement", Json.mkObj [
@@ -324,6 +457,7 @@ def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=
       ("sha256Unfolded", Json.str c.statementShaUnfolded)])]
   Json.mkObj [
     ("declarations", Json.arr declarations),
+    ("compiler", Json.arr (result.compiler.map compilerJson)),
     ("claims", Json.arr claims),
     ("modules", Json.arr (ourModules.map (Json.str ·.toString))),
     ("ppOptions", Json.mkObj (ppOptionsList.map fun (n, v) => (n.toString, Json.bool v))),
@@ -397,6 +531,8 @@ unsafe def main (args : List String) : IO UInt32 := do
   let coreCtx : Core.Context := {
     fileName := "<audit>", fileMap := default, options := pinnedOptions }
   let (result, _) ← (runAudit ourModules).toIO coreCtx { env }
+  for note in result.notes do
+    IO.println s!"NOTE {note}"
   for failure in result.failures do
     IO.println s!"FAIL {failure}"
   -- manifest emit / check
@@ -418,5 +554,6 @@ unsafe def main (args : List String) : IO UInt32 := do
   -- verdict
   let failed := !result.failures.isEmpty || manifestFailure
   IO.println s!"audited {result.constantCount} constants in {ourModules.size} modules, \
-    {result.claims.size} claims: {if failed then "AUDIT FAIL" else "AUDIT PASS"}"
+    {result.claims.size} claims, {result.compilerAxiomCount} compiler axioms: \
+    {if failed then "AUDIT FAIL" else "AUDIT PASS"}"
   return if failed then 1 else 0
