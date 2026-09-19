@@ -2,17 +2,17 @@
 name: theory/models_computation/L68_congruence_covering_partition/evidence
 desc: |
   Machine evidence for L68: alive-class enumeration with exact
-  orbit data, recorded survivor tables and exact |ND_k|min,
-  staircase and partition arithmetic, definitional oracle to
-  k = 10, lattice DP to k = 40, layer-2 dichotomy (per-first-dip
-  lo sweep with T^j-fixed-point attainers, coverage sweep, 1,755
-  pieces), the set-level partition diff between the b signs
-  (2/4/2048 residues at k = 2/3/12), and mutation probes. Exact
-  integer arithmetic; quick ~0.1 s, full ~0.4 s.
+  orbit data, survivor tables and exact |ND_k|min, staircase and
+  partition arithmetic, definitional oracle to k = 10, lattice DP
+  to k = 40, layer-2 dichotomy (first-dip lo sweep with its
+  attainers, coverage sweep, the 48 (3, -1) piece entries with the
+  1,755 / 1,767 comparison counts, member-side sweep to n < 2^16),
+  the set-system diff between the b signs (2/4/2048 at k = 2/3/12),
+  and mutation probes; quick ~0.1 s, full ~0.6 s.
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-09-19T00:42:46Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence
@@ -35,5 +35,6 @@ Entry point: `main.py` (see the claim page for what each leg checks
 and measured runtimes); `util/ndk.py` holds the claim-local
 machinery (expansion, hash-consed minimality, definitional oracle
 and per-residue classifier, lattice DP, the all-class coverage
-sweep and the per-first-dip-class lo sweep), `util/dfa.py` the
-generic automaton operations used by the cross-checks.
+sweep with the (3, -1) piece inventory, the member-side piece sweep
+and the per-first-dip-class lo sweep), `util/dfa.py` the generic
+automaton operations used by the cross-checks.

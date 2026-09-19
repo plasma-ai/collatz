@@ -6,7 +6,8 @@ desc: |
   outputs and nine mutation probes filed as diffs, and the separate
   grader's grade (PASS, no tier asserted) with its recount and rerun
   transcript, both by fresh-context sessions identified by role and model;
-  the reviewed text stands unrepaired and the card keeps tier 0.
+  the reviewed text is this record's subject; the clause was repaired
+  after this review, as the card's Standing records, at tier 0.
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
@@ -170,6 +171,11 @@ reviewed statement and proof therefore stand as the current text, the card's
 Standing carries the refutation in full words, and the card's Roadmap
 carries the repair sketch and the fresh review a repaired statement will
 need.
+
+**Standing since this filing.** The repair the grade sketched was made after
+this filing, as the card's Standing records: a new frozen statement,
+author-recorded at tier 0, owing its own fresh review. This record's subject
+remains the text at `4b32b39b7`, and nothing above changes.
 
 **Findings.** Seven, as the report numbers them. (1) Major, load-bearing for
 the (3, -1) layer-2 clause and the proof sentence quoted above: 1,755 counts

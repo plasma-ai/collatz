@@ -15,8 +15,9 @@ What this checks
    (3,+1) per k <= 12 (DC1), while the partitions DIFFER as set
    systems (DC2): the definitional first-dip-level classification
    disagrees on exactly 2 / 4 / 2048 residues at k = 2 / 3 / 12
-   (witness 1 mod 4: first-dips at level 2 under (3,+1), never dips
-   under (3,-1)), and ND_2 = {'11'} vs {'10'} already as languages.
+   (witness: the residue 1 first-dips at level 2 under (3,+1) and
+   never dips through k = 12 under (3,-1)), and ND_2 = {'11'} vs
+   {'10'} already as languages.
 3. Beatty staircase (P3): the levels j <= k with a nonempty first-dip
    set are exactly {j : exists a >= 0 with 2^(j-1) <= m^a < 2^j}.
 4. Partition arithmetic (P2): sum_j g(j) 2^(k-j) + N(k) = 2^k exactly,
@@ -45,9 +46,18 @@ What this checks
    T^j fixed point ((1, 0) and (2, 1) for m = 3; (1, 0), (5, 1) and
    the two 5x+1-cycle classes (7, 17), (7, 13) for m = 5), and the
    sweep's class count equals sum g(j). For (3,-1) to k <= 12
-   (quick 10) ray covering fails on finite pieces: exactly 1,755
-   level-(j <= 12) piece entries (401 at j <= 10), the first at
-   level 3, class 2 mod 8, U = 9.
+   (quick 10) ray covering fails on finite pieces, on positive
+   members: a piece entry is a (level, class) pair with d < 0,
+   rho_j < 0 and a member of the class in [1, U]; exactly 48
+   level-(j <= 12) piece entries (22 at j <= 10; per level 3:1,
+   4:1, 5:1, 6:3, 7:3, 8:3, 9:5, 10:5, 11:18, 12:8), the first at
+   level 3, class 2 mod 8, U = 9, beside 1,755 (401) pairs with
+   U >= 1 and 1,767 (411) with the bare sign conditions; none of
+   the entries lies in a class never-dipped through its level; a
+   member-side sweep by direct orbit simulation of every n < 2^16
+   (quick 2^14), which uses no affine data, finds exactly the same
+   (level, class) pairs, and every such member is ray-covered at
+   some drift-dip level <= 12.
 8. Mutation falsifiability: (a) corrupting the drift condition to
    2^j > 2 m^{a_j} MUST break the survivor-count table; (b) deleting
    one alive leaf class MUST be caught by the exhaustive language
@@ -57,7 +67,7 @@ Exact integer arithmetic only. Deterministic (no sampling). Built on
 the shared ``tools`` harness; claim-local machinery in util/ndk.py,
 generic automata in util/dfa.py. Exit 0 iff all checks pass.
 
-Runtime: ~0.1 s (--quick), ~0.4 s (default = full).
+Runtime: ~0.1 s (--quick), ~0.6 s (default = full).
 """
 
 import sys
@@ -69,7 +79,7 @@ from tools import Checker, evidence_parser, t_step
 from util import dfa as dfa_module
 from util.ndk import (class_dips, classify_residue, count_words, expand,
                       explicit_dfa, firstdip_lo, lattice_dp, layer2_sweep,
-                      minimal_sizes)
+                      minimal_sizes, piece_members)
 
 RIGS = ((3, 1), (3, -1), (5, 1))
 N3_RECORDED = (1, 1, 2, 3, 4, 8, 13, 19, 38, 64, 128, 226, 367, 734,
@@ -80,7 +90,13 @@ ND3_MIN = (3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74, 111, 112, 220,
            322, 323, 582, 583, 1117, 1581, 1582)
 STAIRCASE = {3: {1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 18, 20, 21},
              5: {1, 3, 5, 7, 10, 12}}
-PIECES_3M1 = {10: 401, 12: 1755}
+# (3,-1) piece inventory at k <= K: piece entries (pairs with d < 0,
+# rho < 0 and a member of the class in [1, U]), pairs with U >= 1 (a
+# nonempty interval that need not meet the class), pairs with the bare
+# sign conditions d < 0, rho < 0
+PIECES_3M1 = {10: (22, 401, 411), 12: (48, 1755, 1767)}
+PIECES_PER_LEVEL_3M1 = {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5,
+                        11: 18, 12: 8}
 FIRST_PIECE_3M1 = (3, 2, 9)
 # lo = 1 attainers of the per-level first-dip sweep: exactly the
 # first-dip classes whose representative is a T^j fixed point
@@ -189,15 +205,18 @@ def check_rig(checker, m, b, K, spot_limit, oracle_k):
     return alive, g, counts, sizes
 
 
-def check_layer2(checker, m, b, K):
+def check_layer2(checker, m, b, K, member_limit):
     tag = rig_tag(m, b)
-    max_lo, pieces, first_piece, rho_neg = layer2_sweep(m, b, K)
+    max_lo, entries, interval, bare, alive_entries, rho_neg = layer2_sweep(
+        m, b, K)
     if b > 0:
         checker.check(f'{tag}: layer 2 rays only -- rho >= 0, zero '
                       f'pieces, max folded COVERAGE threshold = 1, '
                       f'k <= {K}',
-                      (not rho_neg) and pieces == 0 and max_lo == 1,
-                      f'rho_neg={rho_neg} pieces={pieces} lo={max_lo}')
+                      (not rho_neg) and not entries and bare == 0
+                      and max_lo == 1,
+                      f'rho_neg={rho_neg} entries={len(entries)} '
+                      f'bare={bare} lo={max_lo}')
         fd_lo, attainers, total, fd_rho_neg = firstdip_lo(m, b, K)
         expected = tuple(x for x in LO_ATTAINERS[m] if x[0] <= K)
         checker.check(f'{tag}: per-level first-dip lo(c) <= 1, max '
@@ -209,13 +228,42 @@ def check_layer2(checker, m, b, K):
                       f'rho_neg={fd_rho_neg}')
         return total
     else:
-        expected = PIECES_3M1.get(K)
-        checker.check(f'{tag}: layer 2 ray covering fails -- '
-                      f'{expected} piece entries at k <= {K}, first '
-                      f'at level 3, class 2 mod 8, U = 9',
-                      pieces == expected
-                      and first_piece == FIRST_PIECE_3M1,
-                      f'pieces={pieces} first={first_piece}')
+        n_entries, n_interval, n_bare = PIECES_3M1[K]
+        per_level = {}
+        for (j, _, _) in entries:
+            per_level[j] = per_level.get(j, 0) + 1
+        expected_levels = {j: n for j, n in PIECES_PER_LEVEL_3M1.items()
+                           if j <= K}
+        checker.check(f'{tag}: layer 2 ray covering fails on exactly '
+                      f'{n_entries} piece entries at k <= {K} (d < 0, '
+                      f'rho < 0, a member of the class in [1, U]), per '
+                      f'level {expected_levels}, first at level 3, '
+                      f'class 2 mod 8, U = 9',
+                      len(entries) == n_entries
+                      and per_level == expected_levels
+                      and entries[:1] == [FIRST_PIECE_3M1],
+                      f'entries={len(entries)} per_level={per_level} '
+                      f'first={entries[:1]}')
+        checker.check(f'{tag}: comparison counts -- {n_interval} pairs '
+                      f'with U >= 1 and {n_bare} with the bare sign '
+                      f'conditions d < 0, rho < 0, k <= {K}',
+                      interval == n_interval and bare == n_bare,
+                      f'interval={interval} bare={bare}')
+        checker.check(f'{tag}: no piece entry lies in a class '
+                      f'never-dipped through its level, k <= {K}',
+                      alive_entries == 0,
+                      f'{alive_entries} entries in never-dipped classes')
+        bits = member_limit.bit_length() - 1
+        pairs, uncovered, members = piece_members(m, b, K, member_limit)
+        checker.check(f'{tag}: member-side sweep of every n < 2^{bits} '
+                      f'by direct orbit finds exactly the piece entries '
+                      f'as off-ray dipping (level, class) pairs',
+                      pairs == {(j, c) for (j, c, _) in entries},
+                      f'{len(pairs)} pairs vs {len(entries)} entries')
+        checker.check(f'{tag}: every off-ray dipping member n < 2^{bits} '
+                      f'is ray-covered at some drift-dip level <= {K}',
+                      members > 0 and uncovered == 0,
+                      f'members={members} uncovered={uncovered}')
 
 
 def check_mutations(checker, m, b, alive, oracle_k):
@@ -252,12 +300,14 @@ def main():
                        (5, 1): 10 if quick else 12}
     spot_limit = 1 << 10 if quick else 1 << 14
     oracle_k = 8 if quick else 10
+    member_limit = 1 << 14 if quick else 1 << 16
 
     results = {}
     for (m, b) in RIGS:
         results[(m, b)] = check_rig(checker, m, b, horizons[(m, b)],
                                     spot_limit, oracle_k)
-        total = check_layer2(checker, m, b, layer2_horizons[(m, b)])
+        total = check_layer2(checker, m, b, layer2_horizons[(m, b)],
+                             member_limit)
         if b > 0:
             K2 = layer2_horizons[(m, b)]
             g = results[(m, b)][1]
@@ -282,11 +332,13 @@ def main():
             if classify_residue(c, k, 3, 1) != classify_residue(c, k, 3, -1))
     checker.check('DC2: (3,+1)/(3,-1) partitions DIFFER as set systems '
                   '-- definitional first-dip-level diff counts '
-                  f'{PARTITION_DIFF} at k = 2/3/12, witness 1 mod 4 '
-                  '(level 2 vs never-dipped)',
+                  f'{PARTITION_DIFF} at k = 2/3/12, witness the residue 1 '
+                  '(level 2 under (3,+1) vs never-dipped through k = 12 '
+                  'under (3,-1))',
                   diff_counts == PARTITION_DIFF
                   and classify_residue(1, 2, 3, 1) == 2
-                  and classify_residue(1, 2, 3, -1) == 0,
+                  and classify_residue(1, 2, 3, -1) == 0
+                  and classify_residue(1, 12, 3, -1) == 0,
                   f'{diff_counts}')
     alive2 = {b: sorted(expand(3, b, 2, 0)[0][2]) for b in (1, -1)}
     checker.check('DC2: ND_2 languages differ -- alive_2 = {3} vs {1} '

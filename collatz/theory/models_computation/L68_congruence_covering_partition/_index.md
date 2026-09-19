@@ -5,9 +5,10 @@ desc: |
   into first-dip classes at the Beatty levels plus the never-dipped set
   ND_k, machine-certified to k <= 22/12/12 on the rigs (3,+1), (3,-1),
   (5,+1), with lattice DP to k = 40; the sign of b enters the partition
-  sets: full rays for b = +1, finite pieces for (3,-1), whose 1,755-piece
-  clause was refuted-as-stated at 4b32b39b7 (48 pieces have a dipping
-  member; repair owed). Map: shortcut T_{m,b}, LSB-first residue words.
+  sets: full rays for b = +1; for (3,-1) ray covering fails on exactly 48
+  finite pieces with a dipping member, j <= 12 (repaired after the
+  refutation at 4b32b39b7). Map: shortcut T_{m,b}, LSB-first residue
+  words.
 tags: []
 sources: []
 id: L68
@@ -51,15 +52,21 @@ statement: |
   lo(c) <= 1 with max exactly 1 (m = 3 to k <= 18, m = 5 to
   k <= 12; the max is attained exactly by the classes whose
   representative is a T^j fixed point). For (3, -1) ray covering
-  FAILS on finite pieces (levels j with 2^j < m^{a_j} and
-  rho_j < 0, where exactly the members 1 <= n <= U dip): the
-  inventory is exactly 1,755 level-(j <= 12) piece entries, first
-  witness at level 3, class 2 mod 8, U = 9. Layer 1 is identical
+  FAILS on finite pieces: at a level j with d = 2^j - m^{a_j} < 0
+  and rho_j < 0, among the POSITIVE members of the class exactly
+  those with 1 <= n <= U dip, U = ceil(rho_j / d) - 1 (every
+  negative member dips); a PIECE ENTRY is a (level, class) pair
+  with d < 0, rho_j < 0 and a member of the class in [1, U]. The
+  inventory is exactly 48 level-(j <= 12) piece entries, first
+  witness at level 3, class 2 mod 8, U = 9; for comparison, 1,755
+  pairs at j <= 12 have d < 0, rho_j < 0 and U >= 1 (a nonempty
+  interval that need not meet the class) and 1,767 the bare sign
+  conditions d < 0 and rho_j < 0. Layer 1 is identical
   for (3, +1) and (3, -1) per k <= 12 in its NUMERICS -- counts
   g(j) and N(k), staircase occupancy, and minimal automaton sizes
   -- but NOT as a set system: the partitions themselves differ from
-  k = 2 on (residue 1 mod 4 first-dips at level 2 under (3, +1)
-  and never dips through k = 12 under (3, -1); ND_2 already
+  k = 2 on (the residue 1 first-dips at level 2 under (3, +1) and
+  never dips through k = 12 under (3, -1); ND_2 already
   differs as a language, {'11'} vs {'10'}; the definitional
   classification disagrees on exactly 2 / 4 / 2048 residues at
   k = 2 / 3 / 12). The numeric invariance is a parity-word
@@ -72,7 +79,7 @@ status: proved
 tier: 0
 depends_on: [L20, L21]
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-19T01:07:47Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition
@@ -87,13 +94,13 @@ the reduction of the per-k automaton and count content to the
 machine checks the evidence re-establishes on every run.
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/_index|evidence/]]: Machine evidence for L68: alive-class enumeration with exact
-orbit data, recorded survivor tables and exact |ND_k|min,
-staircase and partition arithmetic, definitional oracle to
-k = 10, lattice DP to k = 40, layer-2 dichotomy (per-first-dip
-lo sweep with T^j-fixed-point attainers, coverage sweep, 1,755
-pieces), the set-level partition diff between the b signs
-(2/4/2048 residues at k = 2/3/12), and mutation probes. Exact
-integer arithmetic; quick ~0.1 s, full ~0.4 s.
+orbit data, survivor tables and exact |ND_k|min, staircase and
+partition arithmetic, definitional oracle to k = 10, lattice DP
+to k = 40, layer-2 dichotomy (first-dip lo sweep with its
+attainers, coverage sweep, the 48 (3, -1) piece entries with the
+1,755 / 1,767 comparison counts, member-side sweep to n < 2^16),
+the set-system diff between the b signs (2/4/2048 at k = 2/3/12),
+and mutation probes; quick ~0.1 s, full ~0.6 s.
 
 ***
 
@@ -115,8 +122,9 @@ differ as set systems from k = 2 on (1 mod 4 separates the signs;
 the evidence pins the exact diff counts). An argument consuming the
 partition SETS can therefore see the sign; one consuming only the
 counts cannot, and must consume the layer-2 member thresholds
-(rho_j >= 0 for b = +1 gives full rays; rho_j < 0 instances for
-b = -1 produce the finite-piece failures) or it proves too much.
+(rho_j >= 0 for b = +1 gives full rays; for b = -1 the rho_j < 0
+instances whose class meets [1, U] are the finite-piece failures)
+or it proves too much.
 Second, the survivor counts
 tie the automaton presentation to the independently derived
 obstruction ledger: the counts here cross-validate the survivor data
@@ -147,7 +155,7 @@ the partition layer whose sign split the area's coverage arguments
 must respect]].
 
 **How to verify.** Run `evidence/main.py` (`--quick` ~0.1 s;
-default = full ~0.4 s measured). It expands alive classes
+default = full ~0.6 s measured). It expands alive classes
 level-by-level carrying exact orbit values (asserting the affine
 sibling identity against direct T-orbit simulation on every instance
 with representative <= 2^14), rebuilds ND_k and its minimal sizes by
@@ -157,28 +165,35 @@ arithmetic and the Beatty staircase at every level, compares
 membership against a definitional per-class drift oracle on all 2^k
 residues (k <= 10), runs the independent lattice DP (m = 3 to
 k = 40), sweeps ALL classes with exact (a_j, rho_j) for the layer-2
-ray/piece dichotomy, sweeps every FIRST-DIP class at its first-dip
-level for the statement's lo(c) <= 1 predicate (pinning the
-T^j-fixed-point attainers and reconciling the sweep count with
-sum g(j)), diffs the (3, +1)/(3, -1) partitions as set systems by a
-definitional per-residue classifier (pinning the 2/4/2048 counts and
-the 1 mod 4 witness), and runs two mutation-falsifiability legs. The
-recorded N3/N5 survivor tables it pins are the data of L21.
+ray/piece dichotomy -- for (3, -1) testing whether [1, U] meets the
+class, so pinning the 48 piece entries at j <= 12 with their
+per-level split beside the 1,755 pairs with U >= 1 and the 1,767
+with the bare sign conditions, and that none lies in a class
+never-dipped through its level -- re-derives the 48 pairs member-side
+by direct orbit simulation of every n < 2^16 and checks that each
+such member is ray-covered at some drift-dip level <= 12, sweeps
+every FIRST-DIP class at its first-dip level for the statement's
+lo(c) <= 1 predicate (pinning the T^j-fixed-point attainers and
+reconciling the sweep count with sum g(j)), diffs the
+(3, +1)/(3, -1) partitions as set systems by a definitional
+per-residue classifier (pinning the 2/4/2048 counts and the
+residue-1 witness at k = 2 and k = 12), and runs two
+mutation-falsifiability legs. The recorded N3/N5 survivor tables it
+pins are the data of L21.
 
 **Standing.** At revision 4b32b39b7 the statement was **refuted-as-stated** on
 its (3, -1) piece-inventory clause by an independent fresh-context
-refutation-charge whole-claim review (reviewer: fresh-context session, Claude
-Fable 5.1; `report.md`), graded **PASS** with no tier asserted by a separately
-spawned fresh-context grader (Claude Fable 5.1; `grade.md`); the record is
-retained under
+refutation-charge whole-claim review (`report.md`), graded **PASS** with no
+tier asserted by a separately spawned fresh-context grader (`grade.md`); the
+record is retained under
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]].
-The refuted clause reads "For (3, -1) ray covering FAILS on finite pieces
+The refuted clause read "For (3, -1) ray covering FAILS on finite pieces
 (levels j with 2^j < m^{a_j} and rho_j < 0, where exactly the members
 1 <= n <= U dip): the inventory is exactly 1,755 level-(j <= 12) piece
 entries", and the proof sentence "Nonempty pieces (U >= 1) are exactly the
-ray-covering failures" falls with it: 1,755 counts the (level, class) pairs
+ray-covering failures" fell with it: 1,755 counts the (level, class) pairs
 with d = 2^j - m^{a_j} < 0, rho_j < 0 and U = ceil(rho_j/d) - 1 >= 1, a
-predicate the statement does not state; only 48 of them have a member of the
+predicate the statement did not state; only 48 of them have a member of the
 class in [1, U], so at the other 1,707 no member dips and ray covering does
 not fail; under the literal parenthetical without the U qualifier the count
 is 1,767. Exact witness: level 3, class 5 mod 8 (parity word 1, 1, 0,
@@ -198,45 +213,66 @@ the fixed-point classes), the first witness, the 401 / 1,755 counts under the
 U >= 1 predicate, the DC1 numeric identity (in fact to k = 22 and, by
 T_{3,-1}(n) = -T_{3,+1}(-n), for all k), the ND_2 languages and the
 2 / 4 / 2048 diff counts (in fact 2^{k-1} for every k) -- and that survival
-confers no tier on the frozen statement. The evidence leg that pins 1,755
-(`layer2_sweep` in `evidence/util/ndk.py`) counts the U >= 1 predicate and
-never asks whether [1, U] meets the class, so `evidence/main.py`
-re-establishes the number but not the clause's gloss; the earlier retained
-harness under `evidence/verify/` pins the same figure under the same
-predicate (the folder at 4b32b39b7 contains neither 48 nor 1,767). The
-current statement and proof are the reviewed text at 4b32b39b7: the grade's
-repair is a sketch (define a piece entry as a pair with d < 0, rho_j < 0 and
-a member of the class in [1, U] and report 48, optionally with 1,755 for
-U >= 1 and 1,767 for the bare sign conditions; record that none of the 48
-lies in a never-dipped class and that every dipping member is ray-covered at
-some level <= 12, verified for n < 2^16; fix the wording of Findings 2, 3
-and 7; change this card's desc with it) whose wording and whose evidence
-change are author judgment beyond the grade's words, so no repair is made at
-this landing and the sketch stands on the Roadmap; a repaired statement will
-be a new frozen statement owing its own fresh review. Author-recorded
-(tier 0). Four minor findings stand as reviewed on the record page: the
-proof's "the members {2} dip while the class survives layer 1" (class 2 mod 8
-is even and first-dips at level 1; what is true is that at level 3 the class
-is not drift-dipped while T^3(2) < 2); the statement's "residue 1 mod 4 ...
-never dips through k = 12 under (3, -1)" (true for the residue 1 itself, a
-fixed point of T_{3,-1}; 798 of the 1,024 residues congruent to 1 mod 4 mod
-4096 first-dip at a level <= 12); the attribution of the (3, -1)
+confers no tier on the frozen statement. After that refutation the clause was
+repaired, exactly as the grade sketched and as the record's own recounts had
+computed it, and the current text differs from the reviewed text at 4b32b39b7
+in these places and, beyond the `updated:` stamps, no others. The statement's
+piece clause now defines a piece entry as a (level, class) pair with d < 0,
+rho_j < 0 and a member of the class in [1, U], reports 48 level-(j <= 12)
+piece entries with the first witness unchanged, names 1,755 as the count of
+pairs with U >= 1 and 1,767 as the count under the bare sign conditions, and
+states the positive domain of the piece sentence (Finding 7); the statement's
+1 mod 4 parenthetical now names the residue 1 (Finding 3); no other clause
+changed -- the horizons, P1-P4, the b = +1 layer 2, the layer-1 sign split and
+every number outside the piece clause read as at 4b32b39b7. The proof's
+section 4 piece bullet argues the new definition, records the class 5 mod 8
+counterexample to the U >= 1 gloss, rewords the first-witness sentence (the
+class 2 mod 8 is even and first-dips at level 1 inside 0 mod 2; at level 3 it
+is not drift-dipped while T^3(2) = 1 < 2; Finding 2), and records two computed
+facts pinned by the evidence: none of the 48 lies in a class never-dipped
+through its level, and every dipping member of a piece entry is ray-covered at
+some drift-dip level <= 12, verified for members n < 2^16; the proof's sign
+paragraph names the residue 1 likewise. `layer2_sweep` in
+`evidence/util/ndk.py`, which at 4b32b39b7 counted the U >= 1 predicate and
+never asked whether [1, U] meets the class, now tests that membership and
+returns the piece entries with the two comparison counts and the never-dipped
+count; a new `piece_members` sweep there re-derives the entries member-side by
+direct orbit simulation of every n < 2^16, with no affine data, and tests ray
+covering; `evidence/main.py` pins 48 (22 at j <= 10) with its per-level split,
+1,755 (401) and 1,767 (411), the never-dipped fact, the member-side agreement
+and the covering fact in five checks, names the residue 1 in its DC2 leg and
+pins it at k = 12 as well as k = 2, and reports the new runtimes. This card's
+`desc` changed with the clause, as did the `desc` and the `util/ndk.py`
+sentence of `evidence/_index.md` (its `verify/` link row, a generated view,
+lay outside the reviewed text). The repaired statement is a new frozen
+subject: the record at 4b32b39b7 examined the reviewed text and warrants no
+tier for this one, and the reviewer's closing assessment that a statement so
+repaired "would in my assessment survive this review" is an opinion inside the
+record, not a review of the repaired text. This card therefore stays
+author-recorded (tier 0) and takes a tier only from a fresh blind review of
+the repaired statement, filed under `evidence/verify/` with its own report and
+grade. The earlier retained harness under `evidence/verify/` still pins 1,755
+under the U >= 1 predicate as a leg (the folder at 4b32b39b7 contains neither
+48 nor 1,767); the 48 was first computed inside the record (`recount.py`,
+`pieces_members.py`, `pieces_bruteforce_members.py`), and the evidence's
+re-establishing it on every run is author evidence, not a review. One minor
+finding stands as reviewed on the record page: the attribution of the (3, -1)
 class/parity-word bijection to L21, whose statement is scoped to (3, +1)
 (section 1 of [_proof.md](_proof.md) supplies it for every odd (m, b) via an
-unwritten two-line injectivity step); and the unstated positive domain of the
-piece sentence (every negative member of a piece class dips). L20 and L21
-read tier 1 with no stale mark as the record read them at 4b32b39b7 and in
-the live ledger at this landing; L21 is consumed for the bijection sentence
-and as the source of the pinned survivor tables, L20 as context only. The
-reviewer disclosed no exposure and the grader's content test found none
-(nothing in the report could only have come from excluded material).
+unwritten two-line injectivity step). L20 and L21 read tier 1 with no stale
+mark as the record read them at 4b32b39b7 and in the live ledger at this
+landing; L21 is consumed for the bijection sentence and as the source of the
+pinned survivor tables, L20 as context only. The reviewer disclosed no
+exposure and the grader's content test found none (nothing in the report could
+only have come from excluded material).
 
 The mathematical content is machine-certified structure at fixed finite
 levels: what this page warrants is exactly what its evidence re-establishes
 on every run -- the partition, the counts, the staircase, the minimal
 automaton sizes, the DP agreement, and the layer-2 threshold data (the
-b = +1 lo bound and the (3, -1) count under the U >= 1 predicate) -- at the
-stated horizons. Beside the record, the retained material under
+b = +1 lo bound and the (3, -1) piece inventory of 48 with its comparison
+counts, never-dipped fact and member-side covering fact for n < 2^16) -- at
+the stated horizons. Beside the record, the retained material under
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|evidence/verify/]]
 is a reviewer harness -- the verifier's legs `l68.py` and `l68d.py`, its
 automata toolkit `aut.py`, the gate wrapper `run.py`, its pinned
@@ -276,8 +312,9 @@ lo_max = 2 for (5, +1), the result that refuted the earlier quantification;
 the per-first-dip attainer check is author evidence, in `evidence/main.py`.
 The ledger this card describes -- refuted at first landing, repaired, repair
 not refuted -- is card and door prose, not a retained record; the graded
-refutation of the repaired wording's piece clause at 4b32b39b7 is the
-retained record above. The proof of the partition identity itself is
+refutation at 4b32b39b7 of that repaired wording's piece clause is the
+retained record above, and the present repair of the clause is author work
+that no review has examined. The proof of the partition identity itself is
 elementary given the affine step identity (see [_proof.md](_proof.md)); the
 per-k automaton and threshold content is finite machine data, not a theorem
 quantified over k. No closed form is known for the |ND_k|min growth (see the
@@ -289,7 +326,8 @@ this page. No Lean declaration exists for this claim in this tree.
 
 - [x] Machine-certified at the stated horizons (k <= 22/12/12, lattice
   DP to k = 40): the exact partition P1-P4, the layer-2 ray/piece
-  dichotomy (the (3, -1) inventory as the U >= 1 count), and the
+  dichotomy (the (3, -1) inventory of 48 piece entries with a dipping
+  member, beside the 1,755 and 1,767 comparison counts), and the
   numeric-vs-set-system sign split.
 - [x] Author-recorded (tier 0) with a described adversarial ledger:
   refuted at first landing on two statement wordings, repaired, repair
@@ -303,21 +341,20 @@ this page. No Lean declaration exists for this claim in this tree.
   a dipping member), every other clause surviving; grade PASS with no
   tier asserted; the reviewer's legs and saved outputs, nine mutation
   probes as diffs and the grader's recount retained.
-- [ ] Repair the refuted clause as the grade sketches -- a new frozen
-  statement, author judgment beyond the grade's words: define a piece
-  entry as a (level, class) pair with d < 0, rho_j < 0 and a member of
-  the class in [1, U], and report 48 (optionally 1,755 for U >= 1 and
-  1,767 for the bare sign conditions); record that none of the 48 lies
-  in a class never-dipped through its level and that every dipping
-  member is ray-covered at some drift-dip level <= 12 (verified for
-  n < 2^16); state the positive domain of the piece sentence (Finding
-  7); reword the proof's first-witness sentence (Finding 2: the class
-  2 mod 8 first-dips at level 1; at level 3 it is not drift-dipped
-  while T^3(2) < 2) and the statement's 1 mod 4 parenthetical to the
-  residue 1 (Finding 3); make `layer2_sweep` in `evidence/util/ndk.py`
-  test membership of [1, U] so that `evidence/main.py` pins the
-  repaired count; and change this card's desc with it. Until then the
-  reviewed text stands and this card carries the refutation.
+- [x] The refuted clause repaired as the grade sketched -- a new frozen
+  statement, author-recorded at tier 0: a piece entry is a (level,
+  class) pair with d < 0, rho_j < 0 and a member of the class in
+  [1, U]; the statement reports 48 (with 1,755 for U >= 1 and 1,767
+  for the bare sign conditions) and states the positive domain of the
+  piece sentence (Finding 7); the proof rewords the first-witness
+  sentence (Finding 2) and records that none of the 48 lies in a class
+  never-dipped through its level and that every dipping member is
+  ray-covered at some drift-dip level <= 12 (verified for n < 2^16);
+  the statement's 1 mod 4 parenthetical names the residue 1 (Finding
+  3); `layer2_sweep` in `evidence/util/ndk.py` tests membership of
+  [1, U] and `evidence/main.py` pins the repaired count, with a
+  member-side sweep; this card's desc changed with it. The Standing
+  paragraph lists every difference from the reviewed text.
 - [ ] Tier 1: a fresh blind refutation-charge review of the repaired
   statement under the verification contract, with its report (subject
   revision, paths, scope, verdict, independence section, parts

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-07-24T21:55:27Z
+updated: 2026-09-19T00:42:46Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/_proof
@@ -106,25 +106,49 @@ T^j(n) < n iff m^{a_j} n + rho_j < 2^j n iff n d > rho_j.
   3 * 208 = rho_7 = 624) -- and it is finite machine data at the
   stated horizons, not a proved theorem in k.
 - If d < 0 and rho_j < 0 (possible only for b = -1: b = +1 forces
-  rho_j >= 0), the inequality n d > rho_j holds exactly for
-  1 <= n <= U with U = ceil(rho_j / d) - 1: a FINITE PIECE of the
-  class dips even though the class does not drift-dip. Nonempty
-  pieces (U >= 1) are exactly the ray-covering failures; the
-  inventory at levels j <= 12 for (3, -1) is exactly 1,755 piece
-  entries, first witness at level 3, class 2 mod 8 (a_3 = 2,
-  rho_3 = -10, d = -1, U = 9: the members {2} dip while the class
-  survives layer 1). Worked instance: T(2) = 1, T(1) = 1 under
-  (3, -1), so 2 falls below itself in 3 steps while 10, 18, 26, ...
-  do not.
+  rho_j >= 0), the inequality n d > rho_j holds for a positive n
+  exactly when 1 <= n <= U with U = ceil(rho_j / d) - 1, and for
+  every negative n (n d > 0 > rho_j): among the positive members a
+  FINITE PIECE of the class dips even though the class does not
+  drift-dip. A nonempty interval (U >= 1) does not by itself put a
+  member of c mod 2^j in [1, U]: the least positive member is c
+  itself (c >= 1 at every such pair, since the class of 0 has
+  a_j = 0 and d > 0), and it exceeds U at most of these pairs -- at
+  level 3, class 5 mod 8 (parity word 1, 1, 0, a_3 = 2, d = -1,
+  rho_3 = -5, U = 4) the members 5, 13, 21, 29, ... have
+  T^3 = 5, 14, 23, 32, ..., none below itself, so no member dips
+  and ray covering does not fail there. A PIECE ENTRY is a
+  (level, class) pair with d < 0, rho_j < 0 and a member of the
+  class in [1, U], that is, with c <= U; the piece entries are
+  exactly the ray-covering failures at their level. For (3, -1)
+  the inventory at levels j <= 12 is exactly 48 piece entries (per
+  level 3:1, 4:1, 5:1, 6:3, 7:3, 8:3, 9:5, 10:5, 11:18, 12:8),
+  against 1,755 pairs with d < 0, rho_j < 0 and U >= 1 and 1,767
+  with the bare sign conditions d < 0, rho_j < 0; first witness at
+  level 3, class 2 mod 8 (a_3 = 2, rho_3 = -10, d = -1, U = 9).
+  The class 2 mod 8 is even, so it first-dips at level 1 inside
+  the family 0 mod 2 and does not survive layer 1; at level 3 it
+  is not drift-dipped (d = -1) while its member 2 dips, T^3(2) = 1.
+  Worked instance: T(2) = 1, T(1) = 1 under (3, -1), so 2 falls
+  below itself in 3 steps while 10, 18, 26, ... do not. Two
+  computed facts, pinned by the evidence on every run: none of the
+  48 piece entries lies in a class never-dipped through its level,
+  and every dipping member of a piece entry is ray-covered -- it
+  dips at some drift-dip level i <= 12 of its class chain, inside
+  that level's ray -- verified for members n < 2^16 by direct orbit
+  simulation, which also re-derives the 48 pairs with no affine
+  data (the count is complete, a piece entry's least member c being
+  < 2^12). Through k = 12 the (3, -1) rays thus cover every dipping
+  member; the failure is per level only.
 - If d < 0 and rho_j >= 0, no member dips at level j.
 
 The dichotomy shows where the sign of b enters quantitatively: the
 member thresholds read rho_j, whose sign b controls. The drift
 condition itself reads only a_j -- but a_j depends on b through the
 orbit parities, so this does NOT make layer 1 b-blind at the residue
-level: the partitions differ as set systems from k = 2 on (1 mod 4
-first-dips at level 2 under (3, +1) and is T's fixed point under
-(3, -1)). What is b-blind is the count data: in parity-word
+level: the partitions differ as set systems from k = 2 on (the
+residue 1 first-dips at level 2 under (3, +1) and is T's fixed point
+under (3, -1)). What is b-blind is the count data: in parity-word
 coordinates the drift condition is sign-free, and parity words
 biject with residue classes per level (the L21 bijection), so g(j),
 N(k), and the staircase occupancy agree between the signs while the

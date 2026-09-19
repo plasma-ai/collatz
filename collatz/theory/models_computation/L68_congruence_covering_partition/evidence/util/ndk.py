@@ -3,9 +3,10 @@
 Level-by-level alive-class expansion carrying exact orbit data, the
 minimal-DFA size of the fixed-length never-dipped language by
 suffix-language hash-consing, the definitional per-class dip oracle,
-the sign-consuming layer-2 threshold sweep over ALL classes, and the
-independent lattice DP over (level, odd-step count). Exact integer
-arithmetic only; no floats, no randomness.
+the sign-consuming layer-2 threshold sweep over ALL classes (with the
+(3, -1) piece inventory), the member-side piece sweep by direct orbit
+simulation, and the independent lattice DP over (level, odd-step
+count). Exact integer arithmetic only; no floats, no randomness.
 
 Conventions (shortcut map T = T_{m,b}: x -> x/2 for even x,
 (m x + b)/2 for odd x): a residue class c mod 2^j has well-defined
@@ -220,19 +221,29 @@ def layer2_sweep(m, b, K):
     threshold (min'd across dip levels -- a class is covered by SOME
     level's ray from lo periods up; the statement's per-level lo at
     the first-dip level is the separate firstdip_lo sweep). If d < 0
-    and rho < 0 the dip inequality n d > rho
-    holds exactly for 1 <= n <= U = ceil(rho/d) - 1: a FINITE PIECE
-    (possible only for b < 0; b > 0 forces rho >= 0). Returns
-    (max_lo, pieces, first_piece, rho_negative_seen) where pieces
-    counts per-level piece entries and first_piece is
-    (level, class, U) of the first one in sweep order."""
+    and rho < 0 the dip inequality n d > rho holds for a positive n
+    exactly when 1 <= n <= U = ceil(rho/d) - 1: a FINITE PIECE
+    (possible only for b < 0; b > 0 forces rho >= 0). A PIECE ENTRY
+    is a (level, class) pair with d < 0, rho < 0 and a member of the
+    class in [1, U], i.e. whose least positive member (c, or 2^j for
+    c = 0) is <= U; a nonempty interval (U >= 1) alone does not make
+    one. Returns (max_lo, entries, interval, bare, alive_entries,
+    rho_negative_seen): the maximum folded coverage threshold; the
+    piece entries as (level, class, U) triples in sweep order; the
+    count of pairs with d < 0, rho < 0 and U >= 1; the count of pairs
+    with the bare sign conditions d < 0, rho < 0; the number of piece
+    entries whose class is never-dipped through its level (no
+    drift-dip level i <= j, i.e. minn still None); and whether any
+    rho < 0 occurred."""
     a = [0]
     rho = [0]
     y = [0]
     minn = [None]
     max_lo = 0
-    pieces = 0
-    first_piece = None
+    entries = []
+    interval = 0
+    bare = 0
+    alive_entries = 0
     rho_negative_seen = False
     for j in range(K):
         size = 1 << j
@@ -277,13 +288,55 @@ def layer2_sweep(m, b, K):
             d = two_j1 - m ** a2[cc]
             rn = rho2[cc]
             if d < 0 and rn < 0:
+                bare += 1
                 U = -(rn // (-d)) - 1
                 if U >= 1:
-                    pieces += 1
-                    if first_piece is None:
-                        first_piece = (j + 1, cc, U)
+                    interval += 1
+                least = cc if cc >= 1 else two_j1
+                if least <= U:
+                    entries.append((j + 1, cc, U))
+                    if mn is None:
+                        alive_entries += 1
         a, rho, y, minn = a2, rho2, y2, minn2
-    return max_lo, pieces, first_piece, rho_negative_seen
+    return max_lo, entries, interval, bare, alive_entries, rho_negative_seen
+
+
+def piece_members(m, b, K, limit):
+    """Member-side piece sweep by direct orbit simulation.
+
+    For every positive n < limit and level j <= K, n dips OFF-RAY at
+    level j iff T^j(n) < n while its class mod 2^j is not
+    drift-dipped (2^j < m^{a_j}); then n d > rho forces rho < 0 and
+    n <= U, so n is a member of the class in [1, U] and the distinct
+    (level, n mod 2^j) pairs are exactly the piece entries of
+    layer2_sweep whose least positive member is < limit -- all of
+    them once limit >= 2^K, since that member is < 2^j. Uses no
+    affine data. Returns (pairs, uncovered, members): the set of
+    off-ray dipping (level, class) pairs, the number of off-ray
+    dipping n that dip at NO drift-dip level i <= K (a ray-covering
+    failure member-side), and the number of off-ray dipping n."""
+    pairs = set()
+    uncovered = 0
+    members = 0
+    for n in range(1, limit):
+        v = n
+        a = 0
+        off_ray = False
+        covered = False
+        for j in range(1, K + 1):
+            v, odd = step(v, m, b)
+            a += odd
+            if v < n:
+                if (1 << j) > m ** a:
+                    covered = True
+                else:
+                    pairs.add((j, n % (1 << j)))
+                    off_ray = True
+        if off_ray:
+            members += 1
+            if not covered:
+                uncovered += 1
+    return pairs, uncovered, members
 
 
 def explicit_dfa(alive, k, dfa_module):

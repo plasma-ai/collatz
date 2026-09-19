@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:12:20Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-09-19T01:07:47Z
 ---
 
 # theory/models_computation
@@ -348,9 +348,10 @@ Map: shortcut T_{m,b}, base-2 LSB-first canonical encodings.
 into first-dip classes at the Beatty levels plus the never-dipped set
 ND_k, machine-certified to k <= 22/12/12 on the rigs (3,+1), (3,-1),
 (5,+1), with lattice DP to k = 40; the sign of b enters the partition
-sets: full rays for b = +1, finite pieces for (3,-1), whose 1,755-piece
-clause was refuted-as-stated at 4b32b39b7 (48 pieces have a dipping
-member; repair owed). Map: shortcut T_{m,b}, LSB-first residue words.
+sets: full rays for b = +1; for (3,-1) ray covering fails on exactly 48
+finite pieces with a dipping member, j <= 12 (repaired after the
+refutation at 4b32b39b7). Map: shortcut T_{m,b}, LSB-first residue
+words.
 
 [[theory/models_computation/L69_terras_coding_nonregular/_index|L69_terras_coding_nonregular/]]: L69 (Terras coding not synchronized-regular): the union
 R = union_k R_k of the level-k Terras coding relations of the

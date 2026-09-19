@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-09-19T01:15:27Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence/verify
@@ -37,7 +37,8 @@ revision 4b32b39b7: the reviewer's report with its runnable legs, saved
 outputs and nine mutation probes filed as diffs, and the separate
 grader's grade (PASS, no tier asserted) with its recount and rerun
 transcript, both by fresh-context sessions identified by role and model;
-the reviewed text stands unrepaired and the card keeps tier 0.
+the reviewed text is this record's subject; the clause was repaired
+after this review, as the card's Standing records, at tier 0.
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/run.py|run.py]]: ...
 
@@ -56,11 +57,12 @@ mutation probes filed as diffs with the runner, and the grader's recount.
 Its filing page names the subject revision and paths, quotes the verdict and
 the grade, identifies the reviewer and the grader by role and model, records
 the dependency rows as read and as live, gives the rerun line and exit code
-of each leg, states that the reviewed statement and proof stand unrepaired
-(the grade's repair sketch is on the card's Roadmap), records the preparer's
+of each leg, states that the reviewed statement and proof stood unrepaired
+at that filing (the grade's repair sketch, since made as the card's Standing
+records), records the preparer's
 removals as independence facts, and lists the filing edits. The card stays
-author-recorded (tier 0), cites the record, and owes the repair and a fresh
-review of the repaired statement. The other files here are the harness of an
+author-recorded (tier 0), cites the record, has made the repair as a new frozen
+statement, and owes a fresh review of the repaired text. The other files here are the harness of an
 earlier fresh-context adversarial review of L68 of which no report and no
 grade are retained: a leg without a report, which confers no tier; its
 layer-2 leg pins the same 1,755 figure under the same U >= 1 predicate.
