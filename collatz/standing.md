@@ -102,7 +102,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L90 | [polynomial trajectory impossibility](theory/models_computation/L90_polynomial_trajectory_impossibility/_index.md) | models_computation | proved | 0 |  |
 | L91 | [certificate validity decidable](theory/models_computation/L91_certificate_validity_decidable/_index.md) | models_computation | proved | 0 |  |
 | L92 | [renormalized value identity](theory/spine_potential/L92_renormalized_value_identity/_index.md) | spine_potential | proved | 0 | `Collatz.L92.claim` |
-| L93 | [entry sequence realizer](theory/spine_potential/L93_entry_sequence_realizer/_index.md) | spine_potential | proved | 0 |  |
+| L93 | [entry sequence realizer](theory/spine_potential/L93_entry_sequence_realizer/_index.md) | spine_potential | proved | 1 |  |
 | L94 | [entry chaining rigidity](theory/wall/foundations/L94_entry_chaining_rigidity/_index.md) | wall | proved | 0 |  |
 | L95 | [level2 phase engine](theory/g2_divergence/bx/L95_level2_phase_engine/_index.md) | g2_divergence | proved | 0 |  |
 | L96 | [backward package bx](theory/g2_divergence/bx/L96_backward_package_bx/_index.md) | g2_divergence | proved | 0 |  |

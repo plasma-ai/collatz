@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-19T01:30:00Z
-updated: 2026-09-19T01:30:00Z
+updated: 2026-09-19T04:30:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_715492558
@@ -309,18 +309,21 @@ battery stand on the record as an independent confirmation of the surviving
 clauses. Condition 3: the repair is made at this filing as a new revision of the
 card, the proof page and the evidence, not as an edit of the reviewed bytes
 (Reviewed bytes below); status proved, tier 0. Condition 4: no tier is asserted;
-the card owes a fresh blind refutation-charge review of the repaired frozen
+the card owed a fresh blind refutation-charge review of the repaired frozen
 bytes under the full contract with a separate grade (its Roadmap's tier-1 item),
 an outcome this grade "does not pre-accept ..., although the record supports
-it". Condition 5: consumers re-confirmed at this filing from the statement and
-proof sites as well as `depends_on`: L112 (`depends_on: [L92, L93]`) consumes
-Lemma V (V1)-(V3) and the grounding fact that x_W is an odd 2-adic unit with
-exact v-word V repeated (its Conventions paragraph and its proof's part (i)),
-both surviving; L329 cites Lemma V's nonemptiness and the dual contract in its
-fence (f) and L335 Lemma V's nonemptiness in its scope paragraph, each as
-context (L329: "L93 too is context, not an input; nothing here consumes it"); no
-consumer reads the explicitness clause; no consumer sentence states L93 at a
-tier other than 0, so no consumer text changes; no stale mark is warranted.
+it"; that review was filed beside this folder at `refutation_review_149450573/`
+(verdict refutation-failed; grade PASS with tier 1 asserted), the acceptance the
+card's tier cites. Condition 5: consumers re-confirmed at this filing from the
+statement and proof sites as well as `depends_on`: L112
+(`depends_on: [L92, L93]`) consumes Lemma V (V1)-(V3) and the grounding fact
+that x_W is an odd 2-adic unit with exact v-word V repeated (its Conventions
+paragraph and its proof's part (i)), both surviving; L329 cites Lemma V's
+nonemptiness and the dual contract in its fence (f) and L335 Lemma V's
+nonemptiness in its scope paragraph, each as context (L329: "L93 too is context,
+not an input; nothing here consumes it"); no consumer reads the explicitness
+clause; no consumer sentence states L93 at a tier other than 0, so no consumer
+text changes; no stale mark is warranted.
 Condition 6: L26's rows above; `depends_on` unchanged. Condition 7: Findings 2
 to 8 stand above and fold into the card's Roadmap findings item; none affects
 standing. The record is filed by an integrator distinct from the author, the

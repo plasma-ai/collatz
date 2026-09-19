@@ -1,0 +1,12 @@
+V1 class battery: PASS (43 (3,1)-words + cousin words)
+V2/V3 transport + exact divergence: PASS
+Traceback (most recent call last):
+  File "<work folder>/mutant_rho_wrong_power.py", line 388, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<work folder>/mutant_rho_wrong_power.py", line 377, in main
+    leg_grounding()
+  File "<work folder>/mutant_rho_wrong_power.py", line 310, in leg_grounding
+    assert num % 2 == 1 and den % 2 == 1  # odd unit
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

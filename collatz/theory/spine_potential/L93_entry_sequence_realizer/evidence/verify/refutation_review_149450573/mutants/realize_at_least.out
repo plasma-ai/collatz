@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<work folder>/mutant_realize_at_least.py", line 388, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<work folder>/mutant_realize_at_least.py", line 373, in main
+    n_words = leg_v1(quick)
+              ^^^^^^^^^^^^^
+  File "<work folder>/mutant_realize_at_least.py", line 262, in leg_v1
+    r = v1_by_enumeration(w, COLLATZ)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work folder>/mutant_realize_at_least.py", line 133, in v1_by_enumeration
+    assert len({n % mod for n in hits}) == 1, (word, "two classes")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ([1], 'two classes')

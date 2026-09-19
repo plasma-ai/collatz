@@ -1,0 +1,7 @@
+original: exit 0: L93 evidence: ALL CHECKS PASS
+connector_c_eq_v1: exit 1: AssertionError: ((1, 2), (10, 20, 40), 0, 14)
+realize_at_least: exit 1: AssertionError: ([1], 'two classes')
+rho_wrong_power: exit 1: AssertionError
+interior_plus_one: exit 1: AssertionError: ((1, 2), (10, 20, 40), 0, 13)
+depth_sign: exit 1: AssertionError: ((1, 2), (10, 20, 40), 0, 1)
+realizer_on_3_minus_1: exit 1: AssertionError: [13, 22, 49]

@@ -1,0 +1,13 @@
+V1 class battery: PASS (43 (3,1)-words + cousin words)
+V2/V3 transport + exact divergence: PASS
+grounding (odd units, periodic v-words, P=1 collapse): PASS
+Traceback (most recent call last):
+  File "<work folder>/mutant_realizer_on_3_minus_1.py", line 388, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<work folder>/mutant_realizer_on_3_minus_1.py", line 379, in main
+    leg_realizer(quick)
+  File "<work folder>/mutant_realizer_on_3_minus_1.py", line 332, in leg_realizer
+    assert rep["entries"] == expect, rep["entries"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [13, 22, 49]

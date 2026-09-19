@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -186,7 +186,7 @@
+ def build_schedule_word(V, depths, connector=None):
+     """U = V^{m_1} c V^{m_2} c ... c V^{m_N} and the m_i."""
+     sigma = sum(V)
+-    c = (V[0] + 1) if connector is None else connector
++    c = V[0] if connector is None else connector
+     ms = [-(-d // sigma) for d in depths]  # ceil
+     U = []
+     for i, m in enumerate(ms):

@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -242,7 +242,7 @@
+     for i, (d, m, ent) in enumerate(zip(depths, rep["ms"], rep["entries"])):
+         assert ent >= m * sigma + 1 > d, (V, depths, i, ent)
+         if i < N - 1:
+-            assert ent == m * sigma + v1, (V, depths, i, ent)  # interior exact
++            assert ent == m * sigma + v1 + 1, (V, depths, i, ent)  # interior exact
+         elif rep["post_letter"] != v1:
+             assert ent == m * sigma + min(rep["post_letter"], v1)
+     for x in rep["exits"]:

@@ -6,9 +6,10 @@ What this checks
 1. Lemma V (V1) by raw enumeration: for a battery of finite
    valuation words -- every word of length <= 3 over letters
    {1, 2, 3}, plus lopsided/longer words, for the Syracuse map
-   (3, 1) and -- map-genericity -- the cousin maps (3, -1) and
-   (5, 1) -- the odd integers realizing the word exactly form
-   EXACTLY ONE nonempty residue class mod 2^{e(u)+1}.
+   (3, 1), and -- map-genericity -- six short words (three under
+   --quick) for each cousin map (3, -1) and (5, 1) -- the odd
+   integers realizing the word exactly form EXACTLY ONE nonempty
+   residue class mod 2^{e(u)+1}.
 2. Lemma V (V2)/(V3) on engineered pairs: representatives of
    classes sharing an exact j-block prefix (e evens) and then
    differing with valuations A != B satisfy the transport identity

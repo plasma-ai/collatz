@@ -1,0 +1,13 @@
+(V1) closed-form vs brute-force: 810 (map, word) pairs OK
+(V2)/(V3) random pairs incl. infinite B: 516 OK
+(V4) forcing incl. shadow form: 668 OK
+periodic point / unit / word / rotation / sign: 1845 OK
+realizer clauses over maps/words/schedules/members: 21642 items OK
+  g_1 < v_1 probe on (3,1) V=(2,1) m=(2,3) gap (1): entry 7 (exact clause would say 8), exit 1 (exact clause would say 2)
+gap-word clauses (I1)/(I2): 1734 items OK
+nested classes with moduli -> infinity: OK
+landing case x_(p_N) = x_W realized 13 times; follows W forever: OK
+(C7) on (3,1) every odd class up to mod 2^11 hosts an expanding periodic point: OK; |a| = 1 has no expanding words
+  intra-run profile (3,1) V=(2,1) d=(7, 13): U=[2, 1, 2, 1, 2, 1, 3, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1]
+  depths by block: [11, 1, 8, 1, 5, 1, 2, 17, 1, 14, 1, 11, 1, 8, 1, 5, 1]
+independent checks: ALL PASS

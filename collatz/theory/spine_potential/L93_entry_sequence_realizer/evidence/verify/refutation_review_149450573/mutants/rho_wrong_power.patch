@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -145,7 +145,7 @@
+     assert a ** P > 2 ** sigma, "word not expanding"
+     e, rho = 0, 0
+     for j in range(P):
+-        rho += b * a ** (P - 1 - j) * 2 ** e
++        rho += b * a ** (P - 1 - j) * 2 ** (e + 1)
+         e += V[j]
+     num, den = rho, 2 ** sigma - a ** P
+     if den < 0:

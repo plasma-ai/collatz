@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -177,7 +177,7 @@
+ def depth(n, xw):
+     """Entry depth v2(n - x_W) = v2(n den - num) for odd integer n."""
+     num, den = xw
+-    return v2(n * den - num)
++    return v2(n * den + num)
+ 
+ 
+ # ------------------------------------------------------- the realizer

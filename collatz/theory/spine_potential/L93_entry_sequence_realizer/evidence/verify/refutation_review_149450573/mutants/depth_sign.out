@@ -1,0 +1,16 @@
+V1 class battery: PASS (43 (3,1)-words + cousin words)
+V2/V3 transport + exact divergence: PASS
+grounding (odd units, periodic v-words, P=1 collapse): PASS
+Traceback (most recent call last):
+  File "<work folder>/mutant_depth_sign.py", line 388, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<work folder>/mutant_depth_sign.py", line 379, in main
+    leg_realizer(quick)
+  File "<work folder>/mutant_depth_sign.py", line 330, in leg_realizer
+    rep = check_realizer(DEMO_WORDS["minus5"], (10, 20) if quick else (10, 20, 40))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<work folder>/mutant_depth_sign.py", line 243, in check_realizer
+    assert ent >= m * sigma + 1 > d, (V, depths, i, ent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ((1, 2), (10, 20, 40), 0, 1)

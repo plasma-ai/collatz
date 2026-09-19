@@ -1,0 +1,10 @@
+(V1) complete residue sweeps: 528 (map, word) pairs, exactly one class each
+x_W rational vs 2-adic class limit, unit, word, sign: 72 pairs OK
+(V2)/(V3) direct class pairs incl. infinite B: 459 OK
+realizer clauses on 10 maps: 6555 (member, entry) items OK
+  card gap example (3,1) V=(1,2) m=(2,3) gap (1,1): entry 8, exit 2 (card says 8, 2)
+  report finding 2 (3,1) V=(2,1) m=(2,3) gap (1): entry 7, exit 1 (report says 7, 1)
+  landing probe (3, -3) V=[2, 1] d=(2, 3): n0=53 class 53 mod 1024, x_W=21, x_pN=21, landed=True, orbit [53, 39, 57, 21, 15, 21]
+  landing probe (3, -1) V=[1] d=(3,): n0=1 class 1 mod 16, x_W=1, x_pN=1, landed=True, orbit [1, 1, 1, 1]
+  (C7): no expanding word for |a| = 1; padded construction places an expanding x_W in every odd class mod 2^k, k <= 8, on (5,1), (-3,1), (3,-1)
+grader spot-check: ALL PASS

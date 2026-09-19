@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -234,7 +234,7 @@
+     }
+ 
+ 
+-def check_realizer(V, depths, ab=COLLATZ):
++def check_realizer(V, depths, ab=COUSIN_3N_MINUS_1):
+     """Assert the theorem's exact formulas on a construction."""
+     rep = run_realizer(V, depths, ab)
+     sigma, v1 = rep["sigma"], rep["v1"]

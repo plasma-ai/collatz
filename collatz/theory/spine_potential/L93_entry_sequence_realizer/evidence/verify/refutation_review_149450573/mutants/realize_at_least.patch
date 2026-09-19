@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -80,7 +80,7 @@
+     a, b = ab
+     for u in word:
+         v = v2(a * n + b)
+-        if v != u:
++        if v < u:
+             return False
+         n = (a * n + b) >> v
+     return True
