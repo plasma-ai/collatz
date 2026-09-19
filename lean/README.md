@@ -23,13 +23,16 @@ file records the warrant model and the operating instructions.
    - `Quot.sound` (quotient soundness)
 
    `sorryAx` (an unfinished proof), native_decide artifacts, and any
-   custom `axiom` fail the gate anywhere in the corpus. The audit
-   also rejects foreign primitives in our modules — `axiom`
-   declarations themselves, `unsafe` constants, `opaque` constants,
-   `partial def`s, `@[implemented_by]`, `@[extern]`, and any
-   reference to the `Lean.*` compiler API (metaprogramming) — and
-   checks the claim surface (below), and verifies the committed
-   `Manifest.json` is fresh.
+   custom `axiom` fail the gate anywhere in the accepted closure
+   `Collatz/`; a proof that needs compiled evaluation lives outside
+   it as a compiler-trusting intermediate under
+   `wiki/compiler_trust.md`. The audit also rejects foreign
+   primitives in our modules — `axiom` declarations themselves,
+   `unsafe` constants, `opaque` constants, `partial def`s,
+   `@[implemented_by]`, `@[extern]`, and any reference to the
+   `Lean.*` compiler API (metaprogramming) — and checks the claim
+   surface (below), and verifies the committed `Manifest.json` is
+   fresh.
 3. The self-test stamp matches the audit source, toolchain and dependency pins,
    self-test harness, and refusal fixtures. A changed bound input
    requires the full refusal suite again.

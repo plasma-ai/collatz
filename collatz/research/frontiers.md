@@ -537,11 +537,12 @@ L328's uniform-tail route uses Rhin 1987 and supports the L371/L372 uniform
 tails. Whether that exact input exists in pinned mathlib must be checked when
 formalizing it; the record does not establish absence. The honest conditional
 shape is `RhinProposition -> L328statement`, with the elementary
-certified-window half available as a genuine partial result. L369's
-`1.04e9` census exceeds the recorded practical kernel scale; `native_decide`
-is disallowed. A named census predicate plus a proved reduction, or explicitly
-small-scale clauses, preserves the distinction between finite computation and
-kernel certification.
+certified-window half available as a genuine partial result. L369's `1.04e9`
+census exceeds the recorded practical kernel scale; `native_decide` is not
+permitted in the accepted closure, and a compiler-trusting intermediate under
+`wiki/compiler_trust.md` is the route for compiled evaluation. A named census
+predicate plus a proved reduction, or explicitly small-scale clauses, preserves
+the distinction between finite computation and kernel certification.
 
 Claim-local unfolded fingerprints do not cover shared bare-namespace
 dependencies. The proposed per-claim `sharedDeps` digest is a tooling gap

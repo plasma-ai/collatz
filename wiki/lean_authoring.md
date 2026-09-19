@@ -207,7 +207,8 @@ larger inventories tractable. If a leg remains intractable, assess another
 encoding, a sharper reduction, or a different use of the available effort. The
 cost belongs to this evaluator and formulation, not to the mathematics itself;
 the accumulator twin below illustrates a useful replacement. `native_decide` is
-forbidden corpus-wide regardless of scale.
+not permitted in the accepted closure. A proof that needs compiled evaluation
+lives outside it as a compiler-trusting intermediate under [[compiler_trust]].
 
 - **`decide +kernel` is the flag for big-data decides**: plain `by decide`
   pre-evaluates the Decidable instance in the ELABORATOR (maxRecDepth 512,
@@ -346,6 +347,9 @@ governs here.
 - **Module names.** Claim modules are `Collatz.<Area>.<Claim>.<Leaf>`, so a
   targeted build reads `lake build Collatz.<Area>.<Claim>.<Leaf>`. The reference
   linter is `collatz reflint`.
+- **Accepted closure.** Kernel evaluation is permissible under the axiom policy;
+  the accepted closure is `lean/Collatz/`, and a compiler-trusting intermediate
+  lives in `lean/CompilerTrust/` under [[compiler_trust]].
 - **Accumulator twin, in-tree shape.**
   `Collatz/Wall/L261_CfLadderFloors/Cells.lean` holds `wordCP`, `wordCP_spec`,
   and `chkRot1054`.

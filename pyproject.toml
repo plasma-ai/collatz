@@ -218,7 +218,7 @@ include = ["tools", "tests"]
 
 [tool.pytest.ini_options]
 # https://docs.pytest.org/en/stable/customize.html
-addopts = "--doctest-modules -n auto"
+addopts = "--doctest-modules -n 4"
 testpaths = ["tests", "tools"]
 
 [tool.coverage.run]
