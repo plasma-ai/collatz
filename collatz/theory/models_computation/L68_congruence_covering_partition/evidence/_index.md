@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T17:30:00Z
-updated: 2026-09-19T00:42:46Z
+updated: 2026-09-19T03:31:31Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence
@@ -21,12 +21,13 @@ updated: 2026-09-19T00:42:46Z
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/main.py|main.py]]: ...
 
-[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|verify/]]: Independent verification material for L68: the earlier fresh-context
-reviewer harness, a leg without a report that confers no tier, and
-refutation_review_4b32b39b7/, the graded refutation-charge whole-claim
-review at subject revision 4b32b39b7 with the reviewer's legs, nine
-mutation probes and the grader's recount. The wrapper re-runs the four
-harness legs and diffs each JSON output against the pinned record
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|verify/]]: Verification material for L68: the earlier fresh-context reviewer
+harness (a leg without a report, no tier); the graded review at
+4b32b39b7 that refuted the piece clause as stated (PASS, no tier); and
+the fresh blind review of the repaired statement at 5d7790ed9
+(refutation-failed; PASS, tier 1 asserted), each with the reviewer's
+legs, its probes or controls as diffs and the grader's recount. The
+wrapper re-runs the four harness legs against the pinned record
 exactly; exit 0 = green.
 
 ***

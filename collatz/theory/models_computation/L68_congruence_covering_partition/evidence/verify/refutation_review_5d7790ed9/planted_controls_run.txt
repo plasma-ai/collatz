@@ -1,0 +1,38 @@
+--- recorded_N3_19_off_by_one [full]: exit=1
+    FAILURES (1 of 43 checks): (3,+1): survivor counts N(k) match recorded, k <= 22
+    FAIL: (3,+1): survivor counts N(k) match recorded, k <= 22
+--- minimal_sizes_drop_dead_sink [quick]: exit=1
+    FAILURES (5 of 42 checks): (3,+1): |ND_k|min sequence matches recorded, k <= 12, (3,+1): Moore minimization = hash-consed size at k = 6, (3,-1): |ND_k|min sequence matches recorded, k <= 10, (3,-1): Moore minimization = hash-consed size at k = 6, (5,+1): Moore minimization = hash-consed size at k = 6
+    FAIL: (3,+1): |ND_k|min sequence matches recorded, k <= 12
+    FAIL: (3,+1): Moore minimization = hash-consed size at k = 6
+    FAIL: (3,-1): |ND_k|min sequence matches recorded, k <= 10
+    FAIL: (3,-1): Moore minimization = hash-consed size at k = 6
+    FAIL: (5,+1): Moore minimization = hash-consed size at k = 6
+--- piece_U_off_by_one [full]: exit=1
+    FAILURES (4 of 43 checks): (3,-1): layer 2 ray covering fails on exactly 48 piece entries at k <= 12 (d < 0, rho < 0, a member of the class in [1, U]), per level {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}, first at level 3, class 2 mod 8, U = 9, (3,-1): comparison counts -- 1755 pairs with U >= 1 and 1767 with the bare sign conditions d < 0, rho < 0, k <= 12, (3,-1): no piece entry lies in a class never-dipped through its level, k <= 12, (3,-1): member-side sweep of every n < 2^16 by direct orbit finds exactly the piece entries as off-ray dipping (level, class) pairs
+    FAIL: (3,-1): layer 2 ray covering fails on exactly 48 piece entries at k <= 12 (d < 0, rho < 0, a member of the class in [1, U]), per level {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}, first at level 3, class 2 mod 8, U = 9
+    FAIL: (3,-1): comparison counts
+    FAIL: (3,-1): no piece entry lies in a class never-dipped through its level, k <= 12
+    FAIL: (3,-1): member-side sweep of every n < 2^16 by direct orbit finds exactly the piece entries as off-ray dipping (level, class) pairs
+--- drift_ge_instead_of_gt_expand [full]: exit=0
+    ALL CHECKS PASS (43 checks)
+--- firstdip_lo_floor_instead_of_ceil [full]: exit=1
+    FAILURES (2 of 43 checks): (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18, (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12
+    FAIL: (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18
+    FAIL: (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12
+--- rho_recurrence_sign_flip [full]: exit=1
+    FAILURES (5 of 43 checks): (3,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 18, (3,-1): layer 2 ray covering fails on exactly 48 piece entries at k <= 12 (d < 0, rho < 0, a member of the class in [1, U]), per level {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}, first at level 3, class 2 mod 8, U = 9, (3,-1): comparison counts -- 1755 pairs with U >= 1 and 1767 with the bare sign conditions d < 0, rho < 0, k <= 12, (3,-1): member-side sweep of every n < 2^16 by direct orbit finds exactly the piece entries as off-ray dipping (level, class) pairs, (5,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 12
+    FAIL: (3,+1): layer 2 rays only
+    FAIL: (3,-1): layer 2 ray covering fails on exactly 48 piece entries at k <= 12 (d < 0, rho < 0, a member of the class in [1, U]), per level {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}, first at level 3, class 2 mod 8, U = 9
+    FAIL: (3,-1): comparison counts
+    FAIL: (3,-1): member-side sweep of every n < 2^16 by direct orbit finds exactly the piece entries as off-ray dipping (level, class) pairs
+    FAIL: (5,+1): layer 2 rays only
+--- partition_diff_2047 [quick]: exit=1
+    FAILURES (1 of 42 checks): DC2: (3,+1)/(3,-1) partitions DIFFER as set systems -- definitional first-dip-level diff counts {2: 2, 3: 4, 12: 2047} at k = 2/3/12, witness the residue 1 (level 2 under (3,+1) vs never-dipped through k = 12 under (3,-1))
+    FAIL: DC2: (3,+1)/(3,-1) partitions DIFFER as set systems
+--- dp_alive_rule_ge [quick]: exit=0
+    ALL CHECKS PASS (42 checks)
+--- piece_members_rep_positive_only_least [full]: exit=0
+    ALL CHECKS PASS (43 checks)
+--- classify_residue_zero_rep_as_zero [quick]: exit=0
+    ALL CHECKS PASS (42 checks)

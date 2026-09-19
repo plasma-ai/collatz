@@ -1,0 +1,7 @@
+--- minimal_sizes_drop_dead_sink [quick]: exit=1
+    FAILURES (5 of 42 checks): (3,+1): |ND_k|min sequence matches recorded, k <= 12, (3,+1): Moore minimization = hash-consed size at k = 6, (3,-1): |ND_k|min sequence matches recorded, k <= 10, (3,-1): Moore minimization = hash-consed size at k = 6, (5,+1): Moore minimization = hash-consed size at k = 6
+    FAIL: (3,+1): |ND_k|min sequence matches recorded, k <= 12
+    FAIL: (3,+1): Moore minimization = hash-consed size at k = 6
+    FAIL: (3,-1): |ND_k|min sequence matches recorded, k <= 10
+    FAIL: (3,-1): Moore minimization = hash-consed size at k = 6
+    FAIL: (5,+1): Moore minimization = hash-consed size at k = 6

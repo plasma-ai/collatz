@@ -23,14 +23,18 @@ updated: 2026-09-05T00:54:50Z
 ***
 
 **Walled (honest-judgment brick, not a theorem).** The
-strongest independent scrutiny this claim family has received ran
-the full refutation program and failed to break the mathematics.
-Both attacks are described here as research narrative, not as
-verification records: no report, grade or subject revision of either
-pass is retained, and
+strongest independent scrutiny this claim family received before
+its graded reviews ran the full refutation program and failed to
+break the mathematics. Both attacks are described here as research
+narrative, not as verification records: no report, grade or subject
+revision of either pass is retained, and
 [[theory/models_computation/L68_congruence_covering_partition/_index|L68]]
-reads tier 0 (author-recorded) on its live card; what the second
-attack left behind is its harness, kept as runnable legs under L68's
+reads tier 1 on its live card by the filed record
+`evidence/verify/refutation_review_5d7790ed9/` -- the fresh blind
+refutation-charge review of its repaired statement at 5d7790ed9,
+verdict refutation-failed, grade PASS with tier 1 asserted -- not by
+either attack; what the second attack left behind is its harness,
+kept as runnable legs under L68's
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/_index|evidence/verify/]],
 a leg and not a report. The attack designs, preserved as the surface
 a fresh attacker should re-probe:

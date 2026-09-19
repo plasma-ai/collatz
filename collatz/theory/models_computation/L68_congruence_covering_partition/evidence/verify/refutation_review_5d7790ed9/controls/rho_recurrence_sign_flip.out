@@ -1,0 +1,7 @@
+--- rho_recurrence_sign_flip [full]: exit=1
+    FAILURES (5 of 43 checks): (3,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 18, (3,-1): layer 2 ray covering fails on exactly 48 piece entries at k <= 12 (d < 0, rho < 0, a member of the class in [1, U]), per level {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}, first at level 3, class 2 mod 8, U = 9, (3,-1): comparison counts -- 1755 pairs with U >= 1 and 1767 with the bare sign conditions d < 0, rho < 0, k <= 12, (3,-1): member-side sweep of every n < 2^16 by direct orbit finds exactly the piece entries as off-ray dipping (level, class) pairs, (5,+1): layer 2 rays only -- rho >= 0, zero pieces, max folded COVERAGE threshold = 1, k <= 12
+    FAIL: (3,+1): layer 2 rays only
+    FAIL: (3,-1): layer 2 ray covering fails on exactly 48 piece entries at k <= 12 (d < 0, rho < 0, a member of the class in [1, U]), per level {3: 1, 4: 1, 5: 1, 6: 3, 7: 3, 8: 3, 9: 5, 10: 5, 11: 18, 12: 8}, first at level 3, class 2 mod 8, U = 9
+    FAIL: (3,-1): comparison counts
+    FAIL: (3,-1): member-side sweep of every n < 2^16 by direct orbit finds exactly the piece entries as off-ray dipping (level, class) pairs
+    FAIL: (5,+1): layer 2 rays only

@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -292,7 +292,7 @@
+                 U = -(rn // (-d)) - 1
+                 if U >= 1:
+                     interval += 1
+-                least = cc if cc >= 1 else two_j1
++                least = cc
+                 if least <= U:
+                     entries.append((j + 1, cc, U))
+                     if mn is None:

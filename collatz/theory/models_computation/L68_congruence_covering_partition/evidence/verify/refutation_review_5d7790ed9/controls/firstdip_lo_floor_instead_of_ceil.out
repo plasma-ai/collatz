@@ -1,0 +1,4 @@
+--- firstdip_lo_floor_instead_of_ceil [full]: exit=1
+    FAILURES (2 of 43 checks): (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18, (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12
+    FAIL: (3,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (2, 1)), rho >= 0, k <= 18
+    FAIL: (5,+1): per-level first-dip lo(c) <= 1, max exactly 1, attainers = T^j fixed-point classes ((1, 0), (5, 1), (7, 17), (7, 13)), rho >= 0, k <= 12

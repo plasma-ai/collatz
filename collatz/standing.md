@@ -78,7 +78,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L65 | [shadow episode structure](theory/wall/foundations/L65_shadow_episode_structure/_index.md) | wall | proved | 0 |  |
 | L66 | [no affine linearization](theory/wall/foundations/L66_no_affine_linearization/_index.md) | wall | proved | 0 |  |
 | L67 | [transducer dk rederivation](theory/models_computation/L67_transducer_dk_rederivation/_index.md) | models_computation | proved | 0 |  |
-| L68 | [congruence covering partition](theory/models_computation/L68_congruence_covering_partition/_index.md) | models_computation | proved | 0 |  |
+| L68 | [congruence covering partition](theory/models_computation/L68_congruence_covering_partition/_index.md) | models_computation | proved | 1 |  |
 | L69 | [terras coding nonregular](theory/models_computation/L69_terras_coding_nonregular/_index.md) | models_computation | proved | 0 |  |
 | L70 | [negation pairing law](theory/models_computation/L70_negation_pairing_law/_index.md) | models_computation | proved | 0 |  |
 | L71 | [counting grade nogo](theory/g2_divergence/bx/L71_counting_grade_nogo/_index.md) | g2_divergence | proved | 0 |  |

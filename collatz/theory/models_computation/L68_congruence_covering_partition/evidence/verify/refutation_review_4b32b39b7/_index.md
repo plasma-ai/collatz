@@ -7,7 +7,8 @@ desc: |
   grader's grade (PASS, no tier asserted) with its recount and rerun
   transcript, both by fresh-context sessions identified by role and model;
   the reviewed text is this record's subject; the clause was repaired
-  after this review, as the card's Standing records, at tier 0.
+  after this review and reviewed afresh at refutation_review_5d7790ed9/
+  (tier 1).
 tags: []
 sources: []
 created: 2026-09-18T21:10:00Z
@@ -173,8 +174,10 @@ carries the repair sketch and the fresh review a repaired statement will
 need.
 
 **Standing since this filing.** The repair the grade sketched was made after
-this filing, as the card's Standing records: a new frozen statement,
-author-recorded at tier 0, owing its own fresh review. This record's subject
+this filing at `5d7790ed9`, as the card's Standing records: a new frozen
+statement, author-recorded at tier 0 until its own fresh review, which is
+filed beside this folder at `refutation_review_5d7790ed9/` (verdict
+refutation-failed; grade PASS with tier 1 asserted). This record's subject
 remains the text at `4b32b39b7`, and nothing above changes.
 
 **Findings.** Seven, as the report numbers them. (1) Major, load-bearing for

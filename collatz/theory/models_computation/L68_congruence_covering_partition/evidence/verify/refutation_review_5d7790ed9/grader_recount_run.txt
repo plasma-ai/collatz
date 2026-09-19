@@ -1,0 +1,68 @@
+  [ok] (3,+1): brute-force never-dipped set at k=10 == grown set
+  [ok] (3,+1): brute-force never-dipped set at k=14 == grown set
+  [ok] (3,+1): brute-force never-dipped set at k=18 == grown set
+  [ok] (3,+1): parity words of the 2^12 classes are pairwise distinct
+  [ok] (3,+1): P2  sum g(j) 2^(k-j) + N(k) = 2^k, k <= 22
+  [ok] (3,+1): P3  levels with g(j) > 0 == staircase, k <= 22
+  [ok] (3,+1): P4  N(k) == statement table, k <= 22
+  [ok] (3,+1): P4  N(k), g(j) == parity-word DP, k <= 22
+  [ok] (3,+1): P4  minimal complete-DFA sizes by residual sets == statement sequence, k <= 22
+      (3,+1) layer 1 done at 7.3s
+  [ok] (3,-1): brute-force never-dipped set at k=8 == grown set
+  [ok] (3,-1): brute-force never-dipped set at k=12 == grown set
+  [ok] (3,-1): parity words of the 2^12 classes are pairwise distinct
+  [ok] (3,-1): P2  sum g(j) 2^(k-j) + N(k) = 2^k, k <= 12
+  [ok] (3,-1): P3  levels with g(j) > 0 == staircase, k <= 12
+  [ok] (3,-1): P4  N(k) == statement table, k <= 12
+  [ok] (3,-1): P4  N(k), g(j) == parity-word DP, k <= 12
+  [ok] (3,-1): P4  minimal complete-DFA sizes by residual sets == statement sequence, k <= 12
+      (3,-1) layer 1 done at 7.4s
+  [ok] (5,+1): brute-force never-dipped set at k=8 == grown set
+  [ok] (5,+1): brute-force never-dipped set at k=12 == grown set
+  [ok] (5,+1): parity words of the 2^12 classes are pairwise distinct
+  [ok] (5,+1): P2  sum g(j) 2^(k-j) + N(k) = 2^k, k <= 12
+  [ok] (5,+1): P3  levels with g(j) > 0 == staircase, k <= 12
+  [ok] (5,+1): P4  N(k), g(j) == parity-word DP, k <= 12
+      (5,+1) sizes (not claimed): [3, 4, 6, 7, 11, 12, 22, 23, 24, 54, 55, 112]
+      (5,+1) layer 1 done at 7.4s
+  [ok] P4  DP N3(40) == 6,402,835,000
+  [ok] P4  k = 40 identity 2^40 - sum g(j) 2^(40-j) == N3(40)
+  [ok] P4  DP N3(19..22) == 14990, 27328, 46611, 93222
+      N3(40)/2^40 = 0.00582334
+  [ok] (3,+1): Q1  rho_j >= 0 for every class, j <= 18
+  [ok] (3,+1): Q2  first-dip lo <= 1 with max exactly 1, j <= 18
+  [ok] (3,+1): Q2  every attainer representative is a T^j fixed point; attainers [(1, 0), (2, 1)]
+  [ok] (3,+1): Q2  no first-dip class has T^j(c) > c strictly (so fixed points are exactly the attainers)
+  [ok] (3,+1): Q2  first-dip classes swept == sum g(j)
+      (3,+1) layer 2 done at 10.5s
+  [ok] (5,+1): Q1  rho_j >= 0 for every class, j <= 12
+  [ok] (5,+1): Q2  first-dip lo <= 1 with max exactly 1, j <= 12
+  [ok] (5,+1): Q2  every attainer representative is a T^j fixed point; attainers [(1, 0), (5, 1), (7, 13), (7, 17)]
+  [ok] (5,+1): Q2  no first-dip class has T^j(c) > c strictly (so fixed points are exactly the attainers)
+  [ok] (5,+1): Q2  first-dip classes swept == sum g(j)
+      (5,+1) layer 2 done at 10.5s
+  [ok] Q2  attainers (3,+1) == [(1,0),(2,1)]
+  [ok] Q2  (3,+1) attainer set == [(1,0),(2,1)]
+  [ok] Q2  (5,+1) attainer set == [(1,0),(5,1),(7,13),(7,17)]
+  [ok] (3,-1): bare sign pairs d < 0, rho < 0 at j <= 12 == 1,767
+  [ok] (3,-1): pairs with U >= 1 == 1,755
+  [ok] (3,-1): pairs with U = 0 == 12
+  [ok] (3,-1): piece entries (a member in [1, U]) == 48
+  [ok] (3,-1): per-level split 3:1,4:1,5:1,6:3,7:3,8:3,9:5,10:5,11:18,12:8
+  [ok] (3,-1): first witness level 3, class 2 mod 8, U = 9 (unique at level 3)
+  [ok] (3,-1): at every non-entry pair the least positive member does not dip
+  [ok] (3,-1): no entry lies in a class never-dipped through its level (proof text)
+  [ok] (3,-1): every member in [1, U] of each entry dips, the first member above U does not, negative members dip
+  [ok] (3,-1): member-side off-ray dipping (level, class) pairs for n < 2^16 == the 48 entries
+  [ok] (3,-1): every off-ray dipping n < 2^16 is ray-covered at some drift-dip level <= 12
+      (3,-1): off-ray dipping members 18, largest 92
+  [ok] DC2: classification differs on exactly 2 residues at k = 2
+  [ok] DC2: classification differs on exactly 4 residues at k = 3
+  [ok] DC2: classification differs on exactly 2048 residues at k = 12
+  [ok] DC2: residue 1 first-dips at 2 under (3,+1), never dips through 12 under (3,-1)
+  [ok] DC2: ND_2 = {'11'} under (3,+1) and {'10'} under (3,-1)
+  [ok] DC1: g, N, minimal sizes identical between the signs, k <= 12
+  [ok] Finding 1 witness: (3,+1) class 3 mod 4, a_2 = 2, d = -5, rho_2 = 5 >= 0, yet n = -5 (= 3 mod 4) has T^2(-5) = -10 < -5
+  [ok] proof remark: (5,+1) class 80 mod 128 at level 7: d > 0, rho_7 = 624, ray from 209, lo = 2, 208 a T^7 fixed point
+
+ALL GRADER CHECKS PASS (14.1s)

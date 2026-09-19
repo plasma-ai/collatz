@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -289,7 +289,7 @@
+             rn = rho2[cc]
+             if d < 0 and rn < 0:
+                 bare += 1
+-                U = -(rn // (-d)) - 1
++                U = -(rn // (-d))
+                 if U >= 1:
+                     interval += 1
+                 least = cc if cc >= 1 else two_j1

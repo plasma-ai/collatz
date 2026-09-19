@@ -1,0 +1,107 @@
+== A. int64 headroom
+  [ok] int64 headroom for m=3, k<=22
+  [ok] int64 headroom for m=3, k<=12
+  [ok] int64 headroom for m=5, k<=12
+== B. Layer 1 by direct orbit classification; class invariance
+  [ok] (3,+1): first-dip level and a_k invariant across reps c, c+2^k, c-2^k (negative), all residues, k <= 16
+  [ok] (3,+1): direct N(k) == recorded table, k <= 22
+  [ok] (3,+1): P2 identity with g(j) at modulus 2^j and N(k) at 2^k
+  [ok] (3,+1): level-j residue counts at horizon k equal g(j) 2^(k-j)
+  [ok] (3,+1): first-dip levels == staircase, k <= 22: [1, 2, 4, 5, 7, 8, 10, 12, 13, 15, 16, 18, 20, 21]
+  [ok] (3,+1): author alive_k SET == direct never-dipped set, every k <= 22
+  [ok] (3,+1): author g == direct g
+  [ok] (3,+1): author (T^k(c), a_k) on alive classes == direct orbit
+  [ok] (3,-1): first-dip level and a_k invariant across reps c, c+2^k, c-2^k (negative), all residues, k <= 12
+  [ok] (3,-1): direct N(k) == recorded table, k <= 12
+  [ok] (3,-1): P2 identity with g(j) at modulus 2^j and N(k) at 2^k
+  [ok] (3,-1): level-j residue counts at horizon k equal g(j) 2^(k-j)
+  [ok] (3,-1): first-dip levels == staircase, k <= 12: [1, 2, 4, 5, 7, 8, 10, 12]
+  [ok] (3,-1): author alive_k SET == direct never-dipped set, every k <= 12
+  [ok] (3,-1): author g == direct g
+  [ok] (3,-1): author (T^k(c), a_k) on alive classes == direct orbit
+  [ok] (5,+1): first-dip level and a_k invariant across reps c, c+2^k, c-2^k (negative), all residues, k <= 12
+  [ok] (5,+1): direct N(k) == recorded table, k <= 12
+  [ok] (5,+1): P2 identity with g(j) at modulus 2^j and N(k) at 2^k
+  [ok] (5,+1): level-j residue counts at horizon k equal g(j) 2^(k-j)
+  [ok] (5,+1): first-dip levels == staircase, k <= 12: [1, 3, 5, 7, 10, 12]
+  [ok] (5,+1): author alive_k SET == direct never-dipped set, every k <= 12
+  [ok] (5,+1): author g == direct g
+  [ok] (5,+1): author (T^k(c), a_k) on alive classes == direct orbit
+== C. Minimal automaton sizes (own routes)
+  [ok] (3,+1): global-refinement sizes == residual-set sizes, k <= 14
+  [ok] (3,+1): own minimal sizes == statement sequence, k <= 22
+  [ok] (3,+1): author minimal_sizes == own sizes, k <= 22
+      (3,+1) sizes: [3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74, 111, 112, 220, 322, 323, 582, 583, 1117, 1581, 1582]
+  [ok] (3,-1): global-refinement sizes == residual-set sizes, k <= 12
+  [ok] (3,-1): own minimal sizes == statement sequence, k <= 12
+  [ok] (3,-1): author minimal_sizes == own sizes, k <= 12
+      (3,-1) sizes: [3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74]
+  [ok] (5,+1): global-refinement sizes == residual-set sizes, k <= 12
+  [ok] (5,+1): author minimal_sizes == own sizes, k <= 12
+      (5,+1) sizes: [3, 4, 6, 7, 11, 12, 22, 23, 24, 54, 55, 112]
+== D. DP routes (backward memo, brute-force words) and N3(40)
+  [ok] m=3: backward DP N(k) == recorded, k <= 22
+  [ok] m=3: brute-force parity words N(k) == recorded, k <= 22
+  [ok] m=3: backward DP g(j) == direct g(j), j <= 22
+  [ok] m=5: backward DP N(k) == recorded, k <= 12
+  [ok] m=5: brute-force parity words N(k) == recorded, k <= 12
+  [ok] m=5: backward DP g(j) == direct g(j), j <= 12
+  [ok] m=3: backward DP N3(40) == 6,402,835,000
+  [ok] m=3: k=40 identity 2^40 - sum g(j) 2^(40-j) == N3(40)
+  [ok] m=3: brute-force words N(23), N(24) == backward DP
+      N3(23..26) = [168807, 286581, 573162, 1037374]; L21 fraction N3(40)/2^40 = 0.00582334
+== E. Layer 2, b = +1 (direct orbit)
+  [ok] (3,+1): rho_j >= 0 for ALL classes, j <= 18
+  [ok] (3,+1): per-first-dip-class max lo == 1, j <= 18
+  [ok] (3,+1): lo = 1 attainers == [(1, 0), (2, 1)]
+  [ok] (3,+1): no first-dip class has T^j(c) > c strictly at its first-dip level
+  [ok] (3,+1): every attainer representative is a T^j fixed point
+  [ok] (3,+1): first-dip classes swept == sum g(j), j <= 18
+  [ok] (5,+1): rho_j >= 0 for ALL classes, j <= 12
+  [ok] (5,+1): per-first-dip-class max lo == 1, j <= 12
+  [ok] (5,+1): lo = 1 attainers == [(1, 0), (5, 1), (7, 13), (7, 17)]
+  [ok] (5,+1): no first-dip class has T^j(c) > c strictly at its first-dip level
+  [ok] (5,+1): every attainer representative is a T^j fixed point
+  [ok] (5,+1): first-dip classes swept == sum g(j), j <= 12
+  [ok] 5x+1 cycles: 1->3->8->4->2->1
+  [ok] 5x+1 cycles: 17->43->108->54->27->68->34->17
+  [ok] 5x+1 cycles: 13->33->83->208->104->52->26->13
+  [ok] proof remark: 80 mod 128 (m=5) drift-dips at 7 with lo = 2, rho_7 = 624, ray from 208+
+== F. Layer 2, (3,-1) pieces by direct orbit
+  [ok] (3,-1): bare sign-condition pairs == 1,767, j <= 12
+  [ok] (3,-1): U >= 1 pairs == 1,755, j <= 12
+  [ok] (3,-1): U = 0 pairs == 12 (d <= rho < 0)
+  [ok] (3,-1): affine-route piece entries == 48
+  [ok] (3,-1): member-side off-ray dip pairs (n < 2^17) == affine entries as sets
+  [ok] (3,-1): per-level split 3:1,4:1,5:1,6:3,7:3,8:3,9:5,10:5,11:18,12:8
+  [ok] (3,-1): first (lowest level) entry is (3, 2, U=9), unique at level 3
+  [ok] (3,-1): no off-ray dipping n < 2^17 is uncovered by every drift-dip level <= 12
+  [ok] (3,-1): every member in [1, U] of each entry dips at its level; the first member above U does not
+      largest piece member = 92; members >= 2^16: 0
+  [ok] (3,-1): ALL members of all 48 entries (incl. 0 members >= 2^16) are ray-covered at some drift-dip level <= 12
+  [ok] (3,-1): no entry lies in a class never-dipped through its level
+  [ok] (3,-1): negative members of entries dip at their level (direct orbit, 5 per entry)
+  [ok] (3,-1) witness: 2 -> 1 -> 1 -> 1, a_3 = 2, rho_3 = -10, d = -1, U = 9; 10,18,26 do not dip
+== G. Sign comparison (3,+1) vs (3,-1)
+  [ok] identity T_{3,-1}(n) = -T_{3,+1}(-n), |n| <= 10^5
+  [ok] k=2: level_-(c) == level_+(-c mod 2^k) for all c
+  [ok] k=2: classification diff count == {2:2,3:4,12:2048}[k]
+  [ok] k=3: level_-(c) == level_+(-c mod 2^k) for all c
+  [ok] k=3: classification diff count == {2:2,3:4,12:2048}[k]
+  [ok] k=12: level_-(c) == level_+(-c mod 2^k) for all c
+  [ok] k=12: classification diff count == {2:2,3:4,12:2048}[k]
+  [ok] k=16: level_-(c) == level_+(-c mod 2^k) for all c
+      k=16: diff count 32768 (not claimed)
+  [ok] ND_2: alive_2 = {3} under (3,+1) and {1} under (3,-1)
+  [ok] residue 1: first-dips at 2 under (3,+1); never dips through 12 under (3,-1)
+  [ok] R1: g, N identical between signs, k <= 12
+  [ok] R1: minimal sizes identical between signs, k <= 12
+      (3,-1) sizes k<=22 (not claimed): [3, 4, 5, 7, 10, 11, 15, 24, 25, 39, 40, 74, 111, 112, 220, 322, 323, 582, 583, 1117, 1581, 1582]; equal to (3,+1): True
+== H. Proof-text probes
+  [ok] proof s.4 bullet 3 counterexample: (3,+1) class 3 mod 4, d=-5, rho=5, member n=-5 has T^2(-5) = -10 < -5
+  [ok] s.2: alive class always has an alive odd child (2^{j+1} <= 2 m^a < m^{a+1}), j <= 40, m in {3,5}
+  [ok] P3 boundary: 2^{j-1} = m^a only at (a,j) = (0,1), m in {3,5}, j <= 60
+      (3,-1) per-first-dip-class max lo = 1, attainers [(1, 0)] (not claimed by the statement)
+
+ALL REVIEWER CHECKS PASS (63.6 s)
+exit=0

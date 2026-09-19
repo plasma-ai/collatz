@@ -1,17 +1,18 @@
 ---
 name: theory/models_computation/L68_congruence_covering_partition/evidence/verify
 desc: |
-  Independent verification material for L68: the earlier fresh-context
-  reviewer harness, a leg without a report that confers no tier, and
-  refutation_review_4b32b39b7/, the graded refutation-charge whole-claim
-  review at subject revision 4b32b39b7 with the reviewer's legs, nine
-  mutation probes and the grader's recount. The wrapper re-runs the four
-  harness legs and diffs each JSON output against the pinned record
+  Verification material for L68: the earlier fresh-context reviewer
+  harness (a leg without a report, no tier); the graded review at
+  4b32b39b7 that refuted the piece clause as stated (PASS, no tier); and
+  the fresh blind review of the repaired statement at 5d7790ed9
+  (refutation-failed; PASS, tier 1 asserted), each with the reviewer's
+  legs, its probes or controls as diffs and the grader's recount. The
+  wrapper re-runs the four harness legs against the pinned record
   exactly; exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-23T21:05:00Z
-updated: 2026-09-19T01:15:27Z
+updated: 2026-09-19T03:31:31Z
 ---
 
 # theory/models_computation/L68_congruence_covering_partition/evidence/verify
@@ -38,7 +39,17 @@ outputs and nine mutation probes filed as diffs, and the separate
 grader's grade (PASS, no tier asserted) with its recount and rerun
 transcript, both by fresh-context sessions identified by role and model;
 the reviewed text is this record's subject; the clause was repaired
-after this review, as the card's Standing records, at tier 0.
+after this review and reviewed afresh at refutation_review_5d7790ed9/
+(tier 1).
+
+[[theory/models_computation/L68_congruence_covering_partition/evidence/verify/refutation_review_5d7790ed9/_index|refutation_review_5d7790ed9/]]: Independent refutation-charge whole-claim review of L68 at subject
+revision 5d7790ed9, the statement as repaired after 4b32b39b7: the
+reviewer's report (verdict refutation-failed; seven findings, none
+load-bearing) with its leg and ten planted controls filed as diffs, and
+the separate grader's grade (PASS; tier 1 asserted, the acceptance L68's
+tier 1 cites; no tier 2) with its recount; both by fresh-context
+sessions named by role and model; one disclosed exposure ruled
+immaterial.
 
 [[theory/models_computation/L68_congruence_covering_partition/evidence/verify/run.py|run.py]]: ...
 
@@ -59,12 +70,25 @@ the grade, identifies the reviewer and the grader by role and model, records
 the dependency rows as read and as live, gives the rerun line and exit code
 of each leg, states that the reviewed statement and proof stood unrepaired
 at that filing (the grade's repair sketch, since made as the card's Standing
-records), records the preparer's
-removals as independence facts, and lists the filing edits. The card stays
-author-recorded (tier 0), cites the record, has made the repair as a new frozen
-statement, and owes a fresh review of the repaired text. The other files here are the harness of an
-earlier fresh-context adversarial review of L68 of which no report and no
-grade are retained: a leg without a report, which confers no tier; its
+records), records the preparer's removals as independence facts, and lists
+the filing edits. `refutation_review_5d7790ed9/` is the record of the fresh
+blind refutation-charge review of the repaired statement, proof and author
+evidence at `5d7790ed9`: the reviewer's report (verdict refutation-failed;
+thirteen attacks; seven findings, none load-bearing, Findings 1 and 2
+standing as reviewed), the separate grader's grade (PASS; tier 1 asserted,
+the acceptance the card's tier 1 cites), the reviewer's leg and
+planted-controls runner with their transcripts, the ten controls as diffs
+beside the reviewer's recorded outcomes, and the grader's recount with its
+transcripts. Its filing page names the subject revision and paths, quotes
+the verdict and the grade, identifies the reviewer and the grader by role
+and model, records the dependency rows as read and as live, the disclosed
+exposure with the grader's materiality ruling (immaterial, by the content
+test), the grade's six conditions and how each is met, the rerun line,
+interpreter and exit code of each leg, and the filing edits. The card
+records tier 1 citing that grade and report and asserts none of its own; the
+repaired statement is the current text. The other files here are the harness
+of an earlier fresh-context adversarial review of L68 of which no report and
+no grade are retained: a leg without a report, which confers no tier; its
 layer-2 leg pins the same 1,755 figure under the same U >= 1 predicate.
 
 **Provenance.** `l68.py` (three independent routes: alive-class

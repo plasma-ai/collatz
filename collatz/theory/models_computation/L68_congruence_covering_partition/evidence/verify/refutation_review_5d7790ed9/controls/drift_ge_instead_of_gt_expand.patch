@@ -1,0 +1,11 @@
+--- a/util/ndk.py
++++ b/util/ndk.py
+@@ -53,7 +53,7 @@
+                 threshold = m ** a1
+                 if mutate_dip:
+                     threshold *= 2
+-                if (1 << (j + 1)) > threshold:
++                if (1 << (j + 1)) >= threshold:
+                     g[j + 1] += 1
+                 else:
+                     nxt[cc] = (v1, a1)
