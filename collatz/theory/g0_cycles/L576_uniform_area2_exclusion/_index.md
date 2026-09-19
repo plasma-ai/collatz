@@ -1,15 +1,14 @@
 ---
 name: theory/g0_cycles/L576_uniform_area2_exclusion
 desc: |
-  L576 (the uniform area-2 exclusion, open; repaired dossier is a
+  L576 (the uniform area-2 exclusion, open; the repaired dossier is a
   candidate proof, one audit filed, ungraded): for every convergent
   level j >= 4, no rotation of the standard necklace with two distinct
-  signed unit defects has D_j | rho — letter-valid or not. The
-  predecessor dossier was refuted as stated by audit (Lemma SZ
-  underived); the repair derives the bridge from the same imports with
-  exact integer predicates 49 q_{j+1} / 16 q_{j+1}. One independent
-  audit of the repaired whole is filed pre-adjudication; its grading
-  is the open act.
+  signed unit defects has D_j | rho — letter-valid or not. The earlier
+  dossier was refuted as stated (Lemma SZ underived); the repair
+  derives the bridge from the same imports with exact integer
+  predicates 49 q_{j+1} / 16 q_{j+1}; grading the filed audit is the
+  open act.
 tags: []
 sources: []
 id: L576

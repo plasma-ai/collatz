@@ -161,27 +161,27 @@ verifier law then in force allowed; a separately spawned fresh-context grader
 (Claude Fable 5.1) tested the report's content against that text and ruled the
 exposure IMMATERIAL, every attack, witness and classification tracing to the
 statement, the proof, the evidence programs and the cited pages, as the record
-page records. The tier rests on the root seat's countersign of that report as
-non-author grader (the root seat is the parent of the author's node in the
-node tree; it did not author the claim, did not commission the reviewer, and
-did not write the report) — ASSERTED, after re-running the leg with equal
-results and confirming the statement untouched against the pin — filed as
-`countersign.md`; the author's node's own grade is filed as void. The tier was
-never asserted by the author. The statement is byte-identical to the pin and
-`_proof.md` differs from the reviewed text only in three `theory/` path
-prefixes (the page name and two wiki links). The keeper
-`evidence/verify/main.py` is the earlier pre-repair pass's harness, whose
-verdict on the then-statement was refuted-as-stated (the seed-27 tie that the
-repaired clause (C) now states); it is not this row's record. `depends_on` is
-L527 alone, cited for its definitions and kernel-held facts; L379 is cited to
-identify (D)'s hop as THEOREM U, which the report re-derives directly, and
-reads tier 0 in the live ledger (at the pin it read tier 1) — the acceptance
-rides on the report's classification of that citation as identification, not
-consumption, and the record page states the alternative reading. The arguments
-originated on L527's ladder (the `anchor_clearance_reduction` route, now
-pointing here) and were walked whole on independent same-chain implementations
-before the pass. Further independent whole-statement verification remains an
-open obligation.
+page records. The tier rests on the countersign of that report by the parent
+node's non-author grader (Claude Fable 5, `claude-fable-5`, as the countersign
+records; that grader is the parent of the author's node; it did not author the
+claim, did not commission the reviewer, and did not write the report) —
+ASSERTED, after re-running the leg with equal results and confirming the
+statement untouched against the pin — filed as `countersign.md`; the author's
+node's own grade is filed as void. The tier was never asserted by the author.
+The statement is byte-identical to the pin and `_proof.md` differs from the
+reviewed text only in three `theory/` path prefixes (the page name and two
+wiki links). The keeper `evidence/verify/main.py` is the earlier pre-repair
+pass's harness, whose verdict on the then-statement was refuted-as-stated (the
+seed-27 tie that the repaired clause (C) now states); it is not this row's
+record. `depends_on` is L527 alone, cited for its definitions and kernel-held
+facts; L379 is cited to identify (D)'s hop as THEOREM U, which the report
+re-derives directly, and reads tier 0 in the live ledger (at the pin it read
+tier 1) — the acceptance rides on the report's classification of that citation
+as identification, not consumption, and the record page states the alternative
+reading. The arguments originated on L527's ladder (the
+`anchor_clearance_reduction` route, now pointing here) and were walked whole
+on independent same-chain implementations before the pass. Further independent
+whole-statement verification remains an open obligation.
 
 **Literature question requiring a primary-source check.** The
 component run law is classical (Syracuse in x+1 coordinates; recorded as such
@@ -209,8 +209,8 @@ primary-source literature pass.
   lead.
 - [x] Independent fresh-context verification: refutation-failed under the
   batch dependency-ordered pass at pin `3b0c8dd0` (the batch's one
-  whole-row pass); the report, the reviewer's leg, the root seat's
-  countersign (the non-author grade asserting tier 1) and the void
+  whole-row pass); the report, the reviewer's leg, the parent node's
+  non-author grader's countersign (the grade asserting tier 1) and the void
   author-node grade are retained under
   `evidence/verify/refutation_review_3b0c8dd0/`.
 - [ ] Literature flag discharged by the primary-source literature pass.

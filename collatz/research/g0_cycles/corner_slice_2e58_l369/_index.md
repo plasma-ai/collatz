@@ -163,8 +163,8 @@ rotation, or minimality of n is needed. At `n=0` it extends to the empty
 product identity; an actual cycle traversal still has positive length.
 
 The corresponding additive expansion is
-[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's tier-0 cycle
-equation]],
+[[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2's cycle
+equation (tier 1)]],
 
     x_0 (2^n-3^k) = rho_n,
     rho_n = sum_(i=1)^k 3^(k-i) 2^q_i,

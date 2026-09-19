@@ -4,26 +4,27 @@ desc: |
   The retained record of L611's independent post-repair verification at
   73184abac, from git history: the reviewer's report on the five-row batch
   (L611 third; verdict refutation-failed) with its disjoint L611 leg, run
-  sheet and regenerated inputs, and the separately spawned grader's grade
-  (PASS, tier 1 under five refiling conditions, met here); the author's
-  node's earlier booking recorded as void, the root seat's countersign
+  sheet and inputs, and the separately spawned grader's grade (PASS, tier
+  1 under five refiling conditions, met here); the author's node's earlier
+  booking recorded as void, the parent node's non-author countersign
   retained; a fresh grader ruled the read-set exposure immaterial.
 tags: []
 sources: []
 created: 2026-09-18T04:20:00Z
-updated: 2026-09-18T08:59:55Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|..]]
 
-[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/countersign|countersign]]: The root seat's countersign of the author's node's L611 booking (proved,
-tier 1 on the post-repair report), an excerpt copied from git history:
-COUNTERSIGNED, tier-1 booking upheld, after walking the ESS transcription,
-the Evertse-Gyory reading and the B_W arithmetic against the published
-sources. Retained as the earlier non-author confirmation of the booking;
-grade.md is the operative grade of the record. Names replaced by roles.
+[[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/countersign|countersign]]: The countersign of the author's node's L611 booking (proved, tier 1 on
+the post-repair report) by the parent node's non-author grader, an
+excerpt copied from git history: COUNTERSIGNED, tier-1 booking upheld,
+after walking the ESS transcription, the Evertse-Gyory reading and the
+B_W arithmetic against the published sources. Retained as the earlier
+non-author confirmation of the booking; grade.md is the operative grade
+of the record. Names replaced by roles.
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/refutation_review_73184abac/ess_2002.txt|ess_2002.txt]]: ...
 
@@ -120,15 +121,15 @@ exist. The author's node graded it itself and booked the row `proved`,
 tier 1 (`879fe71bb:.fractal/<the author's node>/memory/verify_docket_7.md`,
 its L611 line; the page is not copied here); the node that wrote that page
 authored L611 and commissioned the reviewer, so it is neither a distinct
-grader nor a non-author, and that grade is **void**. The root seat, the
-parent of the author's node in the node tree, countersigned that booking
-(`3feb4bdb5:.fractal/<the root seat>/memory/audits.md`, lines 1700-1711,
-filed as `countersign.md`): **COUNTERSIGNED, tier-1 booking upheld**, after
-walking the ESS transcription, the Evertse--Győry reading and the `B_W`
-arithmetic against the published sources; the root seat did not author
-L611, did not commission the reviewer and did not write the report, so the
-countersign is a non-author confirmation of the booking, and it is retained
-as the earlier one. The row read tier 1 on that booking and its root
+grader nor a non-author, and that grade is **void**. The parent node's
+non-author grader, the parent of the author's node, countersigned that
+booking (`3feb4bdb5:.fractal/<the parent node>/memory/audits.md`, lines
+1700-1711, filed as `countersign.md`): **COUNTERSIGNED, tier-1 booking
+upheld**, after walking the ESS transcription, the Evertse--Győry reading
+and the `B_W` arithmetic against the published sources; that grader did not
+author L611, did not commission the reviewer and did not write the report,
+so the countersign is a non-author confirmation of the booking, and it is
+retained as the earlier one. The row read tier 1 on that booking and that
 countersign through `a9fa24a6a`, was lowered to tier 0 at `d27d5376c` for
 want of a retained record, and returns to tier 1 at this filing on
 `grade.md`, the operative grade of this record. The card records the tier
@@ -273,8 +274,9 @@ audit or clean gate is in question. The report is a batch document; the
 four other rows' sections are reduced to their headings and verdict words
 and warrant nothing here. The pre-repair pass's verdict on the earlier card
 warrants nothing for the current row; the author's node's grade is void,
-and the root seat's countersign of that booking (`countersign.md`) is a
-grading act, not a review cycle. No second independent cycle exists.
+and the parent node's non-author grader's countersign of that booking
+(`countersign.md`) is a grading act, not a review cycle. No second
+independent cycle exists.
 
 **Filing edits.** `report.md` and `harness_readme.md` are `git show` copies
 of their sources at `c5073f17c` with wiki front matter and a provenance
@@ -290,8 +292,8 @@ facts are unchanged. `grade.md` is the grader's text with front matter
 prepended and, inside the text, the node directory names under `.fractal/`
 in its six commit-and-path citations bracketed as the same roles, which the
 reference lint requires; nothing else changed. `countersign.md` is the
-excerpt its provenance names (lines 1700-1711 of the root seat's audit page
-at `3feb4bdb5`) with front matter and a provenance block, the author's
+excerpt its provenance names (lines 1700-1711 of the parent node's audit
+page at `3feb4bdb5`) with front matter and a provenance block, the author's
 node's name replaced by its role, a time-of-work phrase and the closing
 sentence deferring L594's countersign removed. In the leg, only the
 provenance block and the default input paths changed. Each provenance block

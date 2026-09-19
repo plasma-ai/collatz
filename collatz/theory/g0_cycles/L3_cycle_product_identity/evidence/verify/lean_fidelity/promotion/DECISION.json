@@ -117,8 +117,8 @@
   },
   "prong_2_whole_statement_fidelity_audit": {
     "examiner": {
-      "name": "the independent Codex examiner",
-      "description": "independent Codex examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
+      "name": "the independent examiner",
+      "description": "independent examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
       "report_json_exact_graded": {
         "repository_path": "collatz/theory/g0_cycles/L3_cycle_product_identity/evidence/verify/lean_fidelity/assets/examiner/REPORT.json"
       },
@@ -187,7 +187,7 @@
         "no Lean check executed on the canonical tree",
         "grading only; no second examination, no proof verification, no tier assertion, no metadata edits"
       ],
-      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author by role in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original."
+      "edition_note": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author by role in two limit sentences, later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell, and afterwards removed the harness word for the examiner from the grader bullet and the reviewer cell; RETENTION.json enumerates every change. GRADING.json is an exact original."
     },
     "target": "Collatz.L3.claim : Collatz.L3.statement",
     "examined_subject": {
@@ -223,7 +223,7 @@
     {
       "condition": "name reviewer and grader on the claim card; file report, keeper and grading under evidence/verify/",
       "status": "MET",
-      "evidence": "The reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
+      "evidence": "The reviewer, the independent examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f."
     }
   ],
   "subject_continuity_verified_by_fable": {
@@ -307,7 +307,7 @@
     "required_citations": [
       "the non-author clean gate at dcf6bc8f (its receipt retained as promotion/CLEAN_GATE_SUMMARY.md and promotion/CLEAN_GATE_RECORD.json)",
       "this decision record (retained as promotion/DECISION.json with its edition ledger PROJECTION.json)",
-      "the reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1), already named on the claim page"
+      "the reviewer, the independent examiner, and the grader (Claude Fable 5.1), already named on the claim page"
     ],
     "caution_retained_asset_set": "Retain the gate summary and this decision outside assets/ (evidence/verify/lean_fidelity/promotion/). The evidence entrypoint binds the defining and environment files by revision, stages the keeper from FILING.json and does not read this directory.",
     "gates": "collatz ledger; wiki update/lint on all three roots; collatz gate --lean; the filing commit must leave lean/ unchanged.",

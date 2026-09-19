@@ -46,10 +46,10 @@ The obligations that keep this open:
    instead. The anchored depth law deriving exactly this surrogate
    is filed:
    [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332]]
-   (tier 1) THEOREM AW gives, at a K-local or free anchor of depth
-   d >= 2 (plus side x >= 13; twin threshold x >= 3), the pd-free
-   climb, the tight-future window 3d - 5 < C_p <= 3d, and the
-   pinned repay attainment -- a deep free anchor forcing a
+   (tier 0 in the live ledger) THEOREM AW gives, at a K-local or free
+   anchor of depth d >= 2 (plus side x >= 13; twin threshold x >= 3),
+   the pd-free climb, the tight-future window 3d - 5 < C_p <= 3d, and
+   the pinned repay attainment -- a deep free anchor forcing a
    tight-future window and a repay point, for exactly the anchor
    classes AW covers. Anchors outside those classes (depth 1, or
    plus-side x in {3, 7, 11}) remain uncovered and belong to the

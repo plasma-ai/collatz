@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T12:10:00Z
-updated: 2026-09-18T12:01:23Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/doors
@@ -48,14 +48,13 @@ budget theorems, the constant-2 kill, and the periodic-pattern
 kill through period 14. The bar is fixed in advance.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge/_index|stabilization_bridge/]]: Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
-theorem on divergent orbits composed from L683, tier 2, and L325(e),
-tier 1) from H2. The
-instrument space is narrowed by theorem to one datum — Archimedean
-stabilization of the least cylinder representatives — consumed
-through an orbit-level law; word data, local residues, mantissa
-and absolute-value bounds, the depth-1 carry-correction product,
-and consecutive-repetition arithmetic are fence-crossed with
-bricks. The bar is fixed in advance.
+theorem on divergent orbits from L683, tier 2, and L325(e), tier 1)
+from H2. Theorems narrow the instrument space to one datum,
+Archimedean stabilization of the least cylinder representatives,
+consumed through an orbit-level law; word data, local residues,
+mantissa and absolute-value bounds, the depth-1 carry-correction
+product and consecutive-repetition arithmetic are fence-crossed
+(bricks). Bar fixed in advance.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing/]]: Open door: prove P5 — no positive integer realizes any infinite
 steady-drift germ (depths in {2,3} forever), i.e. every

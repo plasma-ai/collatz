@@ -2,15 +2,14 @@
 name: library/vaananen_wallisser_1989_tschakaloff_independence/satz
 title: "SATZ: the p-adic and Archimedean linear independence measure"
 desc: |
-  The SATZ (pages 200-201): for q = r/s with |r| > 1 and points alpha_i
+  The SATZ (pages 200-201): for q = r/s, |r| > 1, and points alpha_i
   with no ratio a power of q, a p-adic or Archimedean linear
   independence measure under the window
-  gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). The hypothesis
-  clauses are read on page 200; the conclusion on page 201 was not
-  reached: the consumers record it at sigma = 0 for f(0) and the
-  f(alpha_i), and its extension to the derivatives f^{(s)}(alpha_i),
-  s <= sigma, is this card's unverified reading of the abstract and
-  Skolem's statement.
+  gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
+  read on page 200; the page-201 conclusion was not reached: consumers
+  record it at sigma = 0 for f(0) and the f(alpha_i); its extension to
+  the derivatives f^{(s)}(alpha_i), s <= sigma, is this card's
+  unverified reading of the abstract and Skolem's statement.
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z

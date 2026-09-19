@@ -210,7 +210,7 @@
     {
       "file": "REPORT.md",
       "old_description": "The reviewer sentence of the previous edition.",
-      "new": "Reviewer: the independent Codex examiner.",
+      "new_description": "The reviewer sentence naming the examiner by role and harness word; replaced below.",
       "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
     },
     {
@@ -248,6 +248,12 @@
       "old": "## Canonical checklist and neighbouring disciplines",
       "new": "## Canonical checklist and neighboring disciplines",
       "classification": "role-citation edition: the examiner, the author and the examiner's operating inputs are described by role, and one heading takes American spelling (binding convention 9); no mathematical argument or verdict changed"
+    },
+    {
+      "file": "REPORT.md",
+      "old_description": "The reviewer sentence of the previous edition, carrying a harness word.",
+      "new": "Reviewer: the independent examiner.",
+      "classification": "role-citation edition: the harness word is removed under the verification standard's role-only rule; no mathematical argument or verdict changed"
     }
   ],
   "read_inventory_transformation": "Exactly 31 observed rows retained in order with every original path and purpose. Machine prefix removed; namespaces, availability, package revision and existing subject-copy pointers made explicit. Observed digests and the pin-match flags were dropped in the revision-citation edition (see revision_citation_edition). Environment bodies are not copied. In a later edition the seven environment-record rows name the examiner's operating files by role (charter, configuration, three step pages, installed operating skill, provenance copy) in place of their file names, with their purposes reworded in the same terms, and one operating-page purpose names the loading environment plainly; namespaces, availability and row order are unchanged. The rows' examined revision is an isolated worktree commit that is not in this repository's history; its exact subject files are preserved as plain files under keeper/subject/, and their statement field and declaration bodies were extracted from canonical origin a92459adfe86c2201a19b0412a57610affb600c9, which is in the history.",
@@ -304,7 +310,7 @@
   },
   "role_citation_edition": {
     "convention": "Filed records name reviewers by role and model (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
-    "REPORT.md": "Eight further transformations appended above: the reviewer sentence names the examiner by role; the independence paragraph describes the examiner, the author and the check of the incoming-message table by role and fact; the operating-input sentence names the examiner's charter and skill by role; and one heading takes American spelling.",
+    "REPORT.md": "Nine further transformations appended above: the reviewer sentence names the examiner by role, and a later transformation removes the harness word from it; the independence paragraph describes the examiner, the author and the check of the incoming-message table by role and fact; the operating-input sentence names the examiner's charter and skill by role; and one heading takes American spelling.",
     "RETENTION.json": "The historical examiner role layout names the role and its runtime root.",
     "unchanged": "All ten keeper files and REPORT.json are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62; REPORT_ORIGINAL.md keeps its sealed bytes."
   }

@@ -98,7 +98,7 @@ clauses each received candidate `refutation-failed` verdicts. The
 deletion-form assembly did not: it deleted the separately admitted global
 bit \(c\), and received `refuted-as-stated`. The pair-form classification
 is [[theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
-(tier 0): on all of \(\mathbb Z\) the marked recorded interface is
+(tier 1): on all of \(\mathbb Z\) the marked recorded interface is
 classified by the pair (realized tail-class partition, \(c\)); the bit is
 sharp across twins and constant across components at fixed sign; the
 acyclic escape hatch is thereby closed *inside* the interface, since

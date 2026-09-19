@@ -74,7 +74,7 @@ one program; the demands themselves live where their carriers live.
 **Vetting the sign-sites.** Each demand carries its sign-site as a
 clause, and a sign-site clause is an operational consumption claim:
 the built instrument's conclusion must change when the sign datum at
-that site is swapped. That test stands at tier 1 --
+that site is swapped. That test stands at tier 0 in the live ledger --
 [[theory/wall/wallb/excursion/L333_consumption_battery/_index|L333's
 consumption battery]] makes CONSUMING-vs-BLIND machine-decidable
 through a flip harness and an invariance harness with planted
@@ -133,7 +133,7 @@ nothing on the other three.
   the interface's admitted global bit \(I=c\) separates the marked
   twins. The pair-form classification, filed as
   [[theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]]
-  at tier 0, retains that bit and proves on all of \(\mathbb Z\) that
+  at tier 1, retains that bit and proves on all of \(\mathbb Z\) that
   every interface-factoring invariant is a function of (realized
   tail-class partition, \(c\)) — on cycle-bearing components, of the
   primitive component-word partition and \(c\). At interpreted fixed

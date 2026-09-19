@@ -8,19 +8,19 @@ desc: |
 tags: []
 sources: []
 created: 2026-08-05T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/_index|..]]
 
-[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/_index|m2_kill_adjacent_rescope/]]: The batch verifier's preserved Subject 4 harness, adopted runnable at the lead's
-verification home: reruns all three author engines from the frozen
-pin, audits this lead's largest-start sentence (what is maximal is
-the VALUATION 72, uniquely at odd cofactor 3), and audits the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/doors/corner_window/leads/full_modulus_exponential_congruence/evidence/verify/m2_kill_adjacent_rescope/_index|m2_kill_adjacent_rescope/]]: The batch verifier's preserved Subject 4 harness, adopted runnable
+at the lead's verification home: reruns all three author engines
+from the frozen pin, audits this lead's largest-start sentence (the
+maximum is the VALUATION 72, uniquely at odd cofactor 3) and the
 adjacent_cluster_transport page's spliced wider-witness row and
-residual arbitrary-width transport prose. Verdict surface:
+residual arbitrary-width transport prose. Verdict:
 refuted-as-stated; the m=2 and width-three mathematical cores
 survived. Six planted controls must flip.
 

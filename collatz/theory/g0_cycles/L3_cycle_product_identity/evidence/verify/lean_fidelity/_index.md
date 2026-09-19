@@ -23,7 +23,7 @@ editions.
 
 ***
 
-The independent Codex examiner, fresh-context, blind and sealed, returned
+The independent examiner, fresh-context, blind and sealed, returned
 **refutation-failed** for the complete semantic correspondence between L3's
 frozen prose and `Collatz.L3.statement`. The distinct grader, Claude Fable 5.1
 in a fresh, blind and sealed context, accepted that finding for the

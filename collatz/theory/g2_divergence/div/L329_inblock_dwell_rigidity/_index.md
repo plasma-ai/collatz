@@ -127,7 +127,7 @@ by the subadditive Sturmian-complexity law of
 both stand, and a consumer cites the minimum; at seven small (j, L) points the
 W-form here stays sharper).
 
-**Standing in the lane.** The hover channel this
+**Later claims touching this one.** The hover channel this
 claim's (e) counts is CLOSED on distinct-values
 orbits by the dwell-cap theorem
 [[theory/g2_divergence/div/L343_dwell_cap_theorem/_index|L343]]

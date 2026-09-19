@@ -2,14 +2,13 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/doors/stabilization_bridge
 desc: |
   Open door, out (ii) of the PF-H2-minus residual: contradict NT (a
-  theorem on divergent orbits composed from L683, tier 2, and L325(e),
-  tier 1) from H2. The
-  instrument space is narrowed by theorem to one datum — Archimedean
-  stabilization of the least cylinder representatives — consumed
-  through an orbit-level law; word data, local residues, mantissa
-  and absolute-value bounds, the depth-1 carry-correction product,
-  and consecutive-repetition arithmetic are fence-crossed with
-  bricks. The bar is fixed in advance.
+  theorem on divergent orbits from L683, tier 2, and L325(e), tier 1)
+  from H2. Theorems narrow the instrument space to one datum,
+  Archimedean stabilization of the least cylinder representatives,
+  consumed through an orbit-level law; word data, local residues,
+  mantissa and absolute-value bounds, the depth-1 carry-correction
+  product and consecutive-repetition arithmetic are fence-crossed
+  (bricks). Bar fixed in advance.
 tags: []
 sources: []
 status: open

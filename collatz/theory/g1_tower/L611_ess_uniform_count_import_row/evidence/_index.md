@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-30T07:20:00Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/g1_tower/L611_ess_uniform_count_import_row/evidence
@@ -17,13 +17,13 @@ updated: 2026-09-18T04:50:52Z
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/main.py|main.py]]: ...
 
 [[theory/g1_tower/L611_ess_uniform_count_import_row/evidence/verify/_index|verify/]]: L611's verification lane: refutation_review_73184abac/ holds the
-retained record of the independent post-repair pass on the repaired
-row (report with verdict refutation-failed, the reviewer's disjoint leg
-with its run sheet and text inputs, the separately spawned grader's
-grade PASS asserting tier 1, the root seat's countersign of the earlier
-booking); main.py is the keeper harness of the earlier pre-repair pass,
-whose verdict on the then-card was refuted-as-stated on the carrier-seam
-note, and not this row's record.
+retained record of the independent pass on the repaired row (report with
+verdict refutation-failed, the reviewer's disjoint leg, the separately
+spawned grader's grade PASS asserting tier 1, the author-node booking
+recorded as void and the parent node's non-author grader's countersign
+of it); main.py is the keeper harness of the pre-repair pass, whose
+verdict on the then-card was refuted-as-stated, and not this row's
+record.
 
 ***
 

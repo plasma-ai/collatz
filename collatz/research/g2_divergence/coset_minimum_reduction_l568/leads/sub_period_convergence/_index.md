@@ -64,7 +64,7 @@ windowed minima at the Poisson D/W scale, the missing repulsion
 at generic offsets]]. The kernel-pointwise leg of the same funnel
 is the <8>-coset object at 3-power conductors that
 [[theory/g2_divergence/L561_coset_segment_dichotomy/_index|L561 (proved,
-tier 1) pins: the full-period layer is toothless -- full-period
+tier 0) pins: the full-period layer is toothless -- full-period
 coset minimum the constant 4, unique minimizer -- and each
 canonical representative satisfies the exact carry duality
 2^e M_n(k) = 1 + 3^n t]], with proper/short-segment minimum bounds

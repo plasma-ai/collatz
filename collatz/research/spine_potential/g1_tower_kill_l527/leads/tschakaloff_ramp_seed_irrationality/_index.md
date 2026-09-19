@@ -141,7 +141,7 @@ sector consumes
    (evidence/verify/); the first construction step is now recording the
    claim of record itself (no tier is moved by the records alone).
 3. HELD — [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]]
-   (proved, tier 0 read live; scope: the anchor-only record criterion
+   (proved, tier 1 read live; scope: the anchor-only record criterion
    and clearance form). The derivation's §4 computes the anchor score
    `B_i = -2ai^2 + (8a-2b-2g)i + 3b` and clearance
    `Q_i -> infinity`, placing every ramp word inside DIV\*-and-H1 —

@@ -60,7 +60,7 @@ status: proved
 tier: 1
 depends_on: []
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/g2_divergence/L585_regular_variation_capacity_package
@@ -75,7 +75,8 @@ resolvent checks for L585.
 
 [[theory/g2_divergence/L585_regular_variation_capacity_package/verification_record|verification_record]]: Adopted candidate verification record for the four Theorem R clauses,
 including the N9 evidence defect and its filing-time repair, and the
-root's non-author countersign that warrants the tier-1 assertion.
+commissioning parent's non-author countersign that warrants the tier-1
+assertion.
 
 ***
 
@@ -109,10 +110,21 @@ identity:
 python collatz/theory/g2_divergence/L585_regular_variation_capacity_package/evidence/main.py
 ```
 
-The independent verifier's structurally disjoint checker is preserved
-under `evidence/verify/`.  Its verification record is held on
-`verification_record.md`; any assertion above tier 0 is the commissioning
-parent's act, not this filing's.
+**Standing.**  Proved by the self-contained argument in
+[_proof.md](_proof.md), with green machine evidence.  Tier 1 on a filed
+record: the four clauses 2a--2d frozen at commit
+`000f274e3b86af8167b2a0700c6a80094d9da96b` survived an independent
+fresh-context refutation-charge review (reviewer: an isolated fresh-context
+session; verdict **refutation-failed** on each clause), whose report passed
+the contract grade filed as `evidence/verify/grading_record.md`; the tier-1
+assertion is the countersign of a non-author grader (the commissioning
+parent, distinct from the author and the reviewer), recorded on
+[verification_record.md](verification_record.md) with the re-run legs it
+rests on.  The record -- `evidence/verify/report.md`, the grading record,
+and the reviewer's structurally disjoint checker
+`evidence/verify/disjoint_verifier.py` -- is retained under
+`evidence/verify/`.  The card asserts no tier of its own; the author never
+made a promotion.
 
 ## Roadmap
 

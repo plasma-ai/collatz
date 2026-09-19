@@ -33,7 +33,7 @@ preserved primary-source audit rides as a recorded asset.
 **Status: open.  Tier 0 (author-recorded).**  A candidate witness kill
 on
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-ladder (row read live at tier 0).  Everything below is a candidate
+ladder (row read live at tier 1).  Everything below is a candidate
 chain with exact finite evidence and one published import; nothing has
 a non-author audit.
 

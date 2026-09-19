@@ -382,13 +382,13 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/name",
         "operation": "replace",
-        "retained_value": "the independent Codex examiner",
+        "retained_value_description": "The examiner named by role and harness word; the later transformation below replaces it, so the text is not re-quoted here.",
         "reason": "Name the examiner by role alone (convention 9). No revision, tier or independence fact changed."
       },
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
         "operation": "replace",
-        "retained_value": "independent Codex examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
+        "retained_value_description": "The examiner described by role and harness word with its independence facts and its commissioning separately from the registration author and that author's collaborators; the later transformation below replaces it, so the text is not re-quoted here.",
         "reason": "Describe the examiner and the registration author by role and independence facts (convention 9). No revision, tier or independence fact changed."
       },
       {
@@ -406,7 +406,7 @@
       {
         "json_pointer": "/grader_filing_conditions_status/2/evidence",
         "operation": "replace",
-        "retained_value": "The reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f.",
+        "retained_value_description": "The condition-3 evidence sentence naming the reviewer by role and harness word and the grader by role and model, with the citing pages and the filing revision; the later transformation below replaces it, so the text is not re-quoted here.",
         "reason": "Name the grader by role and model (convention 9); the condition, its status and the filing revision are unchanged."
       },
       {
@@ -424,7 +424,7 @@
       {
         "json_pointer": "/root_filing/required_citations/2",
         "operation": "replace",
-        "retained_value": "the reviewer, the independent Codex examiner, and the grader (Claude Fable 5.1), already named on the claim page",
+        "retained_value_description": "The third required citation naming the reviewer by role and harness word and the grader by role and model; the later transformation below replaces it, so the text is not re-quoted here.",
         "reason": "Name the grader by role and model (convention 9); the citation requirement is unchanged."
       },
       {
@@ -528,7 +528,7 @@
       {
         "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
         "operation": "replace",
-        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author by role in two limit sentences, and later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "retained_value_description": "The grader edition note after the limit-sentence edits; the later transformation below restates it, so the text is not re-quoted here.",
         "reason": "Describe the limit-sentence edits by role (convention 9); the edition note's substance is unchanged."
       },
       {
@@ -546,6 +546,36 @@
           "historical_tense": "Current-tier and outstanding-filing descriptions in the original decision describe its issuance. This corpus filing implements the authorized decision and citations."
         },
         "reason": "Describe the edition by role (convention 9); the record is identified by its path and PROJECTION.json."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/name",
+        "operation": "replace",
+        "retained_value": "the independent examiner",
+        "reason": "Name the examiner by role alone (verification standard, role-only rule). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/examiner/description",
+        "operation": "replace",
+        "retained_value": "independent examiner, fresh-context, blind and sealed, commissioned separately from the author that registered L3 and from that author's collaborators",
+        "reason": "Name the examiner by role alone (verification standard, role-only rule). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/grader_filing_conditions_status/2/evidence",
+        "operation": "replace",
+        "retained_value": "The reviewer, the independent examiner, and the grader (Claude Fable 5.1) are named in the claim page Lean coverage paragraph, in BINDINGS.json and in GRADING.json; report, keeper and grading are filed under evidence/verify/lean_fidelity/assets/ at dcf6bc8f.",
+        "reason": "Name the examiner by role alone (verification standard, role-only rule). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/root_filing/required_citations/2",
+        "operation": "replace",
+        "retained_value": "the reviewer, the independent examiner, and the grader (Claude Fable 5.1), already named on the claim page",
+        "reason": "Name the examiner by role alone (verification standard, role-only rule). No revision, tier or independence fact changed."
+      },
+      {
+        "json_pointer": "/prong_2_whole_statement_fidelity_audit/grader/edition_note",
+        "operation": "replace",
+        "retained_value": "The retained GRADING.md is a disclosed edition of the grader's returned grade: an integrator added an edition notice, edited two eligibility-table cells, describing the examiner by role and stating a file comparison without a digest, later described the grader and the examiner by role in the grader bullet and the reviewer cell and the examiner's separation from the author by role in two limit sentences, later still stated the grader's isolation facts in plain words in the grader bullet and the isolation cell, and afterwards removed the harness word for the examiner from the grader bullet and the reviewer cell; RETENTION.json enumerates every change. GRADING.json is an exact original.",
+        "reason": "Keep the edition note accurate after the harness word was removed from GRADING.md under the verification standard's role-only rule, which its RETENTION.json lists."
       }
     ]
   },

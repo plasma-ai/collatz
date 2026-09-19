@@ -72,8 +72,8 @@ seed_at_gm frontier door asks for routes into]].
 
 **What it chains toward.** The spine certificate program: any
 monovariant discharge routes through
-[[theory/spine_potential/L24_windowed_descent_schema/_index|L24's tier-0
-kernel interface, which converts format-agnostic (W, Phi, m)
+[[theory/spine_potential/L24_windowed_descent_schema/_index|L24's kernel
+interface (tier 1), which converts format-agnostic (W, Phi, m)
 certificate data into global convergence]] and
 [[theory/spine_potential/L38_schema_v2_reduction/_index|L38's schema-v2
 reduction, which localizes all unbounded arithmetic of a

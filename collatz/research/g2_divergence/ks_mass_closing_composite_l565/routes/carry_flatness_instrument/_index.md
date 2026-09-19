@@ -13,7 +13,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T18:40:17Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument
@@ -21,15 +21,13 @@ updated: 2026-09-17T13:24:44Z
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/_index|..]]
 
 [[research/g2_divergence/ks_mass_closing_composite_l565/routes/carry_flatness_instrument/evidence/_index|evidence/]]: The route's probe record and audits. Exact enumerations refute the
-uniform (F-2adic) depth-flatness input (DP-exact through g=200);
-the prefix-code/Hamming-tail obstruction memo survives an
-independent four-leg adversarial audit. The LTE-only
-reconstruction and the literal (-1)^v twist are refuted exactly.
-The fixed-weight lemma and weight-divergence factorization isolate
-the exact repair fork. main.py regenerates all five verdicts in a
-temp copy and checks each against its expected fields; the retained
-records are prefix_dp_verdict.json, q1_verdict.json and
-global_verdict.json.
+uniform (F-2adic) depth-flatness input (DP-exact through g=200); the
+prefix-code/Hamming-tail obstruction memo survives an independent
+four-leg adversarial audit; the LTE-only reconstruction and the
+literal (-1)^v twist are refuted exactly; the fixed-weight lemma and
+weight-divergence factorization isolate the repair fork. main.py
+regenerates all five verdicts in a temp copy and checks their
+expected fields.
 
 ***
 

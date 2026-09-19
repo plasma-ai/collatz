@@ -149,10 +149,10 @@ normal no-op, and does not create a merge commit. For a pending merge:
    ordinary Git will not enforce the node's scope for you. Stage reviewed
    resolutions with `git add -- RESOLVED_PATHS`. Regenerate the affected views,
    run relevant mathematical evidence, and run the station's `validate.sh`
-   (`uv run --no-sync collatz gate --lean --strict`, the full battery) before
-   the merge commit, following [AGENTS](../../AGENTS.md). This special
-   merge-completion operation pays its required checks at PREPARE or INTEGRATE,
-   before later steps resume.
+   (`uv run --no-sync collatz gate --path . --lean --strict` after the two
+   campaign-wiki checks, the full battery) before the merge commit, following
+   [AGENTS](../../AGENTS.md). This special merge-completion operation pays its
+   required checks at PREPARE or INTEGRATE, before later steps resume.
 3. Complete it with `git commit --no-edit`, preserving the prepared merge
    message. Inspect hook output and rewrites, rerun affected checks, and verify
    `git status`, `git log -1`, and the actual merged content and parents. Leave
@@ -164,11 +164,11 @@ This ordinary Git completion also handles an ancestry-only merge: the current
 `fractal commit` can report no staged change while such a merge remains pending.
 It is not a substitute for the terminal station's authorized normal
 `fractal commit "short lowercase summary"`, whose lint hook runs the commit
-battery once for that commit, with the Lean legs added only when `lean/`
-changed. Do not bypass a scope or authority denial with ordinary Git,
-`--ignore-scope`, or `--force`. Inspect what actually arrived against the
-recorded pre-merge revision and compose its mathematical interfaces; Git
-ancestry does not establish a proof.
+battery once for that commit, with the Lean legs added unless a valid receipt
+covers the prospective `lean/` tree. Do not bypass a scope or authority denial
+with ordinary Git, `--ignore-scope`, or `--force`. Inspect what actually arrived
+against the recorded pre-merge revision and compose its mathematical interfaces;
+Git ancestry does not establish a proof.
 
 ## Integrate a durable contribution
 
@@ -196,17 +196,18 @@ it does not remove files.
    ```
 
    Prepare the actual destination's own uv environment and compiled Lean cache
-   under [[commissioning]] before this operation. The script runs
-   `uv run --no-sync collatz gate --lean --strict` with exactly the target root
-   on `PYTHONPATH` and cleared project selectors under [[commissioning]],
-   consuming its prepared `.venv` without syncing or fetching a missing cache in
-   place. The seven stations' `validate.sh` files are identical, so any copy
-   validates any child, and the node commit hook `lint.sh` is not the merge
-   validator. The harness invokes the script after restoring runtime paths and
-   refreshing its wiki views, before committing the actual assembled
-   destination. Verify this installed interface before use; a plain squash runs
-   no station script. The validator must pass without changing the staged tree
-   or leaving tracked unstaged changes. Run relevant claim evidence separately.
+   under [[commissioning]] before this operation. The script checks the campaign
+   wiki and then runs `uv run --no-sync collatz gate --path . --lean --strict`
+   with exactly the target root on `PYTHONPATH` and cleared project selectors
+   under [[commissioning]], consuming its prepared `.venv` without syncing or
+   fetching a missing cache in place. The seven stations' `validate.sh` files
+   are identical, so any copy validates any child, and the node commit hook
+   `lint.sh` is not the merge validator. The harness invokes the script after
+   restoring runtime paths and refreshing its wiki views, before committing the
+   actual assembled destination. Verify this installed interface before use; a
+   plain squash runs no station script. The validator must pass without changing
+   the staged tree or leaving tracked unstaged changes. Run relevant claim
+   evidence separately.
 
 4. Inspect the actual result, including runtime restoration, scope, deletions,
    and required evidence. If a conflict or failed validation requires repair,
@@ -227,11 +228,11 @@ it does not remove files.
 
 5. Before any authorized publication, inspect the public branch's effective
    diff, history, and commit messages for private run material. Describe the
-   durable change in the public commit message. The current harness uses a
-   generic `merge NODE` summary. An authorized operator supplies a descriptive
-   summary when creating the corpus intake commit, or amends an owned,
-   unpublished tip after confirming its tree is unchanged. Preserve the original
-   and final revision pins privately; do not rewrite published history.
+   durable change in the public commit message. The harness uses a generic
+   `merge NODE` summary. An authorized operator supplies a descriptive summary
+   when creating the corpus intake commit, or amends an owned, unpublished tip
+   after confirming its tree is unchanged. Preserve the original and final
+   revision pins privately; do not rewrite published history.
 
 The normal Fractal merge squashes a contribution and restores target `.fractal/`
 content; it leaves private node history off the target's ancestry. Verify the

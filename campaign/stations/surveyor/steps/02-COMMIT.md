@@ -22,6 +22,6 @@ outbound channel.
 
 Rewrite `$MEMORY_DIR/frontier.md`, then finish with
 `fractal node finish --reason="<examination delivered>"` once the package is
-complete and checked; for missing inputs, contamination, or exhausted
-authority, preserve partial work, disclose the limitation, and stop with
+complete and checked; for missing inputs or exhausted authority, preserve
+partial work, disclose the limitation, and stop with
 `fractal node stop --reason="<limitation>"`.

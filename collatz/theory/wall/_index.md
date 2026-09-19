@@ -402,13 +402,12 @@ accounting
 ([[theory/wall/drift/L259_packing_consumption_cadence/_index|L259]],
 [[theory/wall/wallb/d1/L322_reentry_toll/_index|L322]]). Any revived
 coast-pricing route re-derives the identities against the rebuilt
-conventions with its own warrant. The Blind_F ownership and
-unified-killer results have their own dispositions here -- the
-ownership is filed as
-[[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] and the
-Christoffel exclusion as
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]]
-(with the U4-C flank recorded in L411's fidelity notes).
+conventions with its own warrant. The Blind_F ownership is filed as
+[[theory/wall/sign_datum/L415_blind_f_ownership/_index|L415]] with its
+own disposition here; the Christoffel inequality TP is
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]],
+an open claim with no proof recorded (the U4-C flank is recorded in
+L411's fidelity notes).
 
 **Unminted instruments.** Three tribunal-cleared statement banks
 targeting this area's lanes were never minted; their statements

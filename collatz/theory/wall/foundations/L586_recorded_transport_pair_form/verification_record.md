@@ -3,8 +3,8 @@ name: theory/wall/foundations/L586_recorded_transport_pair_form/verification_rec
 desc: |
   Adopted candidate verification record for the five component lemmas, the
   explicit boundary between those verdicts and the repaired assembly, the
-  charged full-statement pass, and the root's non-author countersign that
-  warrants the tier-1 assertion.
+  charged full-statement pass, and the commissioning parent's non-author
+  countersign that warrants the tier-1 assertion.
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
@@ -55,8 +55,8 @@ below.
 
 ## Full-statement second reviewer's disposition
 
-The charged fresh-context vehicle `verify_capacity_l586` audited the frozen
-L586 bytes at commit `a5b4ddfd544f175e325795dcfcf16897d5141646`.
+A charged fresh-context reviewer audited the frozen L586 bytes at commit
+`a5b4ddfd544f175e325795dcfcf16897d5141646`.
 Its report is
 adopted at `evidence/verify/report.md`, with its independent harness at
 `evidence/verify/harness/`.

@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T03:04:37Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/wall/wallb/d1/L322_reentry_toll/evidence
@@ -22,14 +22,14 @@ updated: 2026-09-05T00:54:50Z
 
 [[theory/wall/wallb/d1/L322_reentry_toll/evidence/main.py|main.py]]: ...
 
-[[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|verify/]]: Second-route checks for L322 from the independent reviewer's adversarial
-adjudication, sharing no code with the primary: leg A reproduces
-all five acts with fresh machinery (TL0 widened to odd O = 3..45,
-TL1 sign law with rotation controls, TL2 ladder with the ride
-letters-audited, TL3 certificates, SG exclusion); leg B (original
+[[theory/wall/wallb/d1/L322_reentry_toll/evidence/verify/_index|verify/]]: Second-route checks for L322 from the independent reviewer's
+adversarial adjudication, sharing no code with the primary: leg A
+reproduces all five acts (TL0 widened to odd O = 3..45, TL1 sign
+law with rotation controls, TL2 ladder with the ride
+letter-audited, TL3 certificates, SG exclusion); leg B (original
 design) derives TL2's prefix-rigidity pin WITHOUT consuming L261
-via a bit-lift cylinder solver (two-route agreement m = 1..4,
-deep rungs letter-audited). Exit 0 = green.
+via a bit-lift cylinder solver (two-route agreement m = 1..4, deep
+rungs letter-audited). Exit 0 = green.
 
 ***
 

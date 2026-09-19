@@ -77,13 +77,13 @@ per returned beyond-threshold non-dipping window under a
 pre-registered attachment convention (the plain reading charges the
 window's own in-block return dwell; the share reading charges the
 chain total and is NOT decidable by this probe), against
-`g*(j) + 1 = 7.64/8.97/10.30` and the tier-1 ceiling
-`2L*(j) − 1 = 17/19/21` (L343(a) — ledger row). One window dwelling in
-`(g*(j)+1, 2L*(j)−1]` kills the plain-reading mint at small j; zero
-violations mints a stated, small-j-verified ST candidate whose proof
-obligation — not an import — becomes the residual. Either outcome is a
-useful sharpening; neither touches any tier or asserts anything about
-any orbit.
+`g*(j) + 1 = 7.64/8.97/10.30` and the ceiling
+`2L*(j) − 1 = 17/19/21` (L343(a), tier 0 in the live ledger). One window
+dwelling in `(g*(j)+1, 2L*(j)−1]` kills the plain-reading mint at small
+j; zero violations mints a stated, small-j-verified ST candidate whose
+proof obligation — not an import — becomes the residual. Either outcome
+is a useful sharpening; neither touches any tier or asserts anything
+about any orbit.
 
 **Consequence.** The fallback financing is load-bearing
 exactly as the retyped door says, and its own first probe has already

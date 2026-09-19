@@ -32,7 +32,7 @@ realizing the word at +5.
 
 **Status: open.  Tier 0 (author-recorded).**  A mintable kill on
 [[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]]'s
-ladder (row read live at tier 0), riding the sign law of
+ladder (row read live at tier 1), riding the sign law of
 [[theory/wall/wallb/d1/L260_schedule_rigidity/_index|L260]] (tier 0, read
 live).  The statement below is a candidate with an assembly-level
 proof sketch and exact finite evidence; nothing has a non-author

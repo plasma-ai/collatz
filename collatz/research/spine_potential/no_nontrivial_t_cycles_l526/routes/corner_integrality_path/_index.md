@@ -39,7 +39,7 @@ navigation, never standing.
 ## The chain
 
 1. **Held -- [[theory/g0_cycles/L1_cycle_bijection/_index|L1]], the cycle
-   bijection (tier 0).** Charter-map cycles and T-cycles determine
+   bijection (tier 1).** Charter-map cycles and T-cycles determine
    each other, odd elements preserved, so the kill statement's T-side
    frame is the sanctioned one and every later link speaks it. This
    is the link that makes the map's target the charter conjecture's

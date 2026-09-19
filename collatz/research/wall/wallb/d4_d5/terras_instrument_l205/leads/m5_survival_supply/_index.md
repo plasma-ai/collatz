@@ -46,7 +46,7 @@ the Sturmian word of slope log_m 2, classes mod 2^k biject with
 length-k parity words, and the never-dip decay is exactly the
 boundary mass g_j(0) shed at jump levels]].
 [[theory/models_computation/L493_m5_survival_lower_bound/_index|L493 holds
-the floor, at tier 1 on its live page: f(k) = N_5(k)/2^k is
+the floor, at tier 0 on its live page: f(k) = N_5(k)/2^k is
 non-increasing and >= c5, an explicit positive rational (display
 ~0.17319), for every k >= 1 -- so the limit exists and is >= c5;
 its verifier's deep-k estimates place the limit near 0.176026]].

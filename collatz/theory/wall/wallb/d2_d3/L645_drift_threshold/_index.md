@@ -224,7 +224,7 @@ status: proved
 tier: 0
 depends_on: []
 created: 2026-07-30T11:30:29Z
-updated: 2026-09-17T13:24:44Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/wall/wallb/d2_d3/L645_drift_threshold
@@ -240,14 +240,14 @@ identities, the pair structure P3-P6 with the event cost, the
 alternation theorem (M1 + P3), the exact persistence criterion,
 and the corrected head-free recurrence.
 
-[[theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/_index|evidence/]]: Machine evidence for L645, three legs: main.py (the pre-event legs:
+[[theory/wall/wallb/d2_d3/L645_drift_threshold/evidence/_index|evidence/]]: L645's machine evidence, three legs: main.py (pre-event legs:
 T1-T3 on agreed rows, 243 events, gap-0 evaluation, crossing sups);
-event_law_driver.py (the repaired law: (GT) + drop ledger +
-repaired T4, the forward-from-event-state sweep, the batch
-verification's counterexample and head-free collision, a drop-term
-mutation that must exit 1); event_pair_main.py (T7-T9, T5's exact
-scope, T8'(ii) on all 963 mismatch rows, the quarter-cut leg,
-L644(I)'s scope). Exact int/Fraction only; exit 0 = green.
+event_law_driver.py (the repaired law: (GT), drop ledger, repaired
+T4, the forward-from-event-state sweep, the batch verification's
+counterexample and head-free collision, a drop-term mutation (must
+exit 1)); event_pair_main.py (T7-T9, T5's exact scope, T8'(ii) on
+all 963 mismatch rows, the quarter-cut leg, L644(I)'s scope). Exact
+int/Fraction; exit 0 = green.
 
 ***
 

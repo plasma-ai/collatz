@@ -124,7 +124,7 @@ collision argument, so that lead is not a proof edge. This page supplies the
 third reading. **The common object is the archimedean growth budget, not a new
 identity**: the affine bookkeeping through which all three are read is held —
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)–(ii)
-(exact orbit algebra and log accounting, tier 0),
+(exact orbit algebra and log accounting, tier 1),
 [[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 0), and
 [[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]]'s affine-block
 mechanism (tier 0).
@@ -204,7 +204,7 @@ to within `√(2j+1)`; on a divergent orbit
 `G = limsup_j (O_j·log₂3 − j)/j` **exactly** — the growth rate is a word
 statistic. The lower half is the shortcut-pole analog of
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)'s
-`n_k ≥ 3^{a(k)}n_0/2^{e(k)}` (tier 0). Theorem B's `o(j)` step is closed:
+`n_k ≥ 3^{a(k)}n_0/2^{e(k)}` (tier 1). Theorem B's `o(j)` step is closed:
 `log₂Q_j ≤ ½log₂(2j+1)`, no Cesàro averaging, no divergence hypothesis.
 
 > **Finite floor criterion (word-intrinsic).** On a distinct-value prefix

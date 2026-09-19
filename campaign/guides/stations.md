@@ -154,8 +154,7 @@ test above does not apply to librarian. INVENTORY includes permitted
 acquisition, and all three substantive steps use `work_timeout`.
 
 A retained module still costs an invocation even when its useful answer is
-brief. A node that needs a scope clarification writes it to the parent's inbox
-with `fractal radio send --parent` and continues or stops with a stated
-limitation; no user-input tool is answered in a headless run. [[templates]]
-explains the one-home rule and context handoffs; [[commissioning]] and
-[[operations]] carry the assignment through actual delivery.
+brief. A node's scope question travels the clarification route in its charter's
+Rules block; [[operations]] describes the parent's side. [[templates]] explains
+the one-home rule and context handoffs; [[commissioning]] and [[operations]]
+carry the assignment through actual delivery.

@@ -496,8 +496,10 @@ shows the searcher could have found something.
 
 **What stands.** Forty-two claims, every one carried by a statement of
 record with its exact class boundary, a self-contained proof page,
-and deterministic exact-arithmetic evidence that exits zero. All
-forty-two read tier 0 in the live ledger. Forty held tier 1 until
+and deterministic exact-arithmetic evidence that exits zero. Nine
+read tier 1 in the live ledger on refutation reviews filed under
+their `evidence/verify/` (L20, L21, L22, L47, L48, L115, L496, L497
+and L498) and thirty-three read tier 0. Forty held tier 1 until
 5155ab64 lowered the cards whose retained evidence did not warrant
 it; eight more (L20, L68, L69, L114, L129, L137, L493 and L496) read
 tier 1 at 6c1c2eefb and were lowered at a9fa24a6a for want of a
@@ -505,9 +507,10 @@ retained record of their own; the last three
 ([[theory/models_computation/L494_cf_spectral_family/_index|L494]],
 [[theory/models_computation/L495_truncated_spectral_ladder/_index|L495]],
 [[theory/models_computation/L497_m3_survival_growth_floor/_index|L497]])
-read tier 1 at a9fa24a6a and are lowered for want of a retained
+read tier 1 at a9fa24a6a and were lowered for want of a retained
 record of their own, each keeping its reviewer's checker under
-`evidence/verify/` as a leg without a report or grade. Two of the
+`evidence/verify/` as a leg without a report or grade; L20, L496
+and L497 have since returned to tier 1 on filed reviews. Two of the
 tier-0 rows
 ([[theory/models_computation/L50_cousin_rig_state_datum/_index|L50]],
 [[theory/models_computation/L275_per_r_decider_artifact/_index|L275]])
@@ -521,8 +524,9 @@ re-derivation, independent constructions diffed against the
 committed objects, and adversarial legs that in several reviews
 pushed past the committed horizons (deeper windows, wider rigs,
 composite multipliers) — descriptions that confer no tier, since no
-report or grade of any such pass is retained in this area. One
-refutation was found by such a review and repaired; the repaired
+report or grade of any of those passes is retained in this area (the
+nine tier-1 rows stand on the later refutation reviews named above).
+One refutation was found by such a review and repaired; the repaired
 claim's Standing describes that full ledger as card prose, not a
 retained record
 ([[theory/models_computation/L68_congruence_covering_partition/_index|L68]]).

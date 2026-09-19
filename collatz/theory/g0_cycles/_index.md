@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T16:15:44Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/g0_cycles
@@ -61,13 +61,13 @@ rung's achievable rho-set is fully parametrized. Proved; map: T
 (cycle-equation side).
 
 [[theory/g0_cycles/L125_delta_lattice_hunt/_index|L125_delta_lattice_hunt/]]: L125 (the many-move delta-lattice hunt, honest negative): at the
-three named rungs of the 2^n - 3^k lattice (k = 971, 15601,
-190537) the window optima track the information floor D/3^|T| and
-the hunt found no box-shaped rows and no feasible nodes (calibrated
-negative; all 37 windows reproduced window-exactly on the recorded
-rerun). The rung-lattice floor D(k) is this row's object, read
-sign-blind by the wall's batteries. Hunt clauses author-recorded;
-rung arithmetic verified in-tree. Map: cycle-equation side.
+three named rungs of the 2^n - 3^k lattice (k = 971, 15601, 190537)
+the window optima track the information floor D/3^|T| and the hunt
+found no box-shaped rows and no feasible nodes; all 37 windows
+reproduced on the recorded rerun. The rung-lattice floor D(k) is
+this row's object, read sign-blind by the wall's batteries. Hunt
+clauses author-recorded; rung arithmetic verified in-tree. Map:
+cycle-equation side.
 
 [[theory/g0_cycles/L135_difference_lattice_autocorrelation/_index|L135_difference_lattice_autocorrelation/]]: L135 (difference lattice autocorrelation): the 2-adic difference
 lattice of a T-cycle IS the parity-word rotation autocorrelation;
@@ -414,15 +414,14 @@ n+1 < 2^74 < 2^A. The resulting caps are s_1 <= 72,
 s_2 <= 114 when s_1 <= 26, s_2 <= 186 in general, and h <= 138
 for the sparse-comb candidate range. Map: shortcut T.
 
-[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; repaired dossier is a
+[[theory/g0_cycles/L576_uniform_area2_exclusion/_index|L576_uniform_area2_exclusion/]]: L576 (the uniform area-2 exclusion, open; the repaired dossier is a
 candidate proof, one audit filed, ungraded): for every convergent
 level j >= 4, no rotation of the standard necklace with two distinct
-signed unit defects has D_j | rho — letter-valid or not. The
-predecessor dossier was refuted as stated by audit (Lemma SZ
-underived); the repair derives the bridge from the same imports with
-exact integer predicates 49 q_{j+1} / 16 q_{j+1}. One independent
-audit of the repaired whole is filed pre-adjudication; its grading
-is the open act.
+signed unit defects has D_j | rho — letter-valid or not. The earlier
+dossier was refuted as stated (Lemma SZ underived); the repair
+derives the bridge from the same imports with exact integer
+predicates 49 q_{j+1} / 16 q_{j+1}; grading the filed audit is the
+open act.
 
 [[theory/g0_cycles/L587_single_seam_shell_all_magnitudes/_index|L587_single_seam_shell_all_magnitudes/]]: Open claim (candidate proof awaiting adversarial audit): at every
 convergent level satisfying L372's master condition Cond+(j), no
@@ -884,9 +883,10 @@ the cycle bijection and cycle equation
 ([[theory/g0_cycles/L1_cycle_bijection/_index|L1]],
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]) and the C1
 packages ([[theory/g0_cycles/L375_c1_kernel/_index|L375]]) — pass the
-axiom audit in the corpus's Lean tree; their cards are
-author-recorded (tier 0) until an independent whole-statement
-fidelity audit of each is retained.
+axiom audit in the corpus's Lean tree; L1 and L2 stand at tier 1 on
+the refutation reviews filed under their `evidence/verify/` and L375
+is author-recorded (tier 0); tier 2 stays open for all three until an
+independent whole-statement fidelity audit of each is retained.
 
 **Results carried without a claim folder of their own.** Several
 author-recorded results that once framed this area have no claim

@@ -2,13 +2,13 @@
 name: theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/countersign
 title: Root countersign of the L577 booking
 desc: |
-  The root seat's countersign of the L577 booking (proved, tier 0 to
-  tier 1), an excerpt copied from git history: verdict ASSERTED after
-  identifying the commissioned batch from the reports, checking the
-  isolation record, re-running the reviewer's keeper leg with equal
-  results.json, confirming the statement untouched against the pin, and
-  naming the non-author cure. The operative grade of the record. Names
-  replaced by roles.
+  The countersign of the L577 booking (proved, tier 0 to tier 1) by the
+  parent node's non-author grader, an excerpt copied from git history:
+  verdict ASSERTED after identifying the commissioned batch from the
+  reports, checking the isolation record, re-running the reviewer's keeper
+  leg with equal results.json, confirming the statement untouched against
+  the pin, and naming the non-author cure. The operative grade of the
+  record. Names replaced by roles.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
@@ -18,16 +18,16 @@ updated: 2026-09-18T00:36:14Z
 # Root countersign of the L577 booking
 
 **Provenance.** Lines 1473-1512 of
-`3feb4bdb5:.fractal/<the root seat>/memory/audits.md` (the root seat's audit
-page; the excerpt is the addendum headed "the L577 countersign", ending at its
-"What it licenses" paragraph; the page's fingerprint and command lines that
-follow are not part of the countersign and are not copied). What the file is:
-the countersign of the L577 booking by the root seat as non-author grader -- the
-root seat did not author L577, did not commission the reviewer, and did not
-write the report; it is the parent of the author's node in the node tree. The
-model is the one the record stamps. The countersign judged the reviewer's report
-at subject revision `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` and asserted the
-tier the card now carries; it is the operative grade of this record, and the
+`3feb4bdb5:.fractal/<the parent node>/memory/audits.md` (the parent node's
+audit page; the excerpt is the addendum headed "the L577 countersign", ending
+at its "What it licenses" paragraph; the page's fingerprint and command lines
+that follow are not part of the countersign and are not copied). What the file
+is: the countersign of the L577 booking by the parent node's non-author grader
+-- that grader did not author L577, did not commission the reviewer, and did
+not write the report; it is the parent of the author's node. The model is the
+one the record stamps. The countersign judged the reviewer's report at subject
+revision `3b0c8dd015a468cb76a32bcfa4713e108c2b27e6` and asserted the tier the
+card now carries; it is the operative grade of this record, and the
 author's node's own grade (`author_node_grade.md`) is void. Names of nodes are
 replaced by roles: "the author's node" for the node that authored L577 and
 commissioned the review, "the reviewer's node" for the node whose report is
@@ -41,11 +41,11 @@ unchanged.
 
 ### Addendum — the L577 countersign (at the author's node's request)
 
-Model stamp: Claude Fable 5 (`claude-fable-5`), the root seat as non-author grader.
+Model stamp: Claude Fable 5 (`claude-fable-5`), the parent node's non-author grader.
 Timestamp: 2026-07-31T01:07:28Z.
 
 **Countersign verdict on the author's node's booking (L577 proved|0 → proved|1): ASSERTED.**
-The grading chain stands as recorded. Legs, each executed by the root seat:
+The grading chain stands as recorded. Legs, each executed by that grader:
 
 1. The commissioned batch identified from the reports themselves, not from
    the commissioning message: the author's node's commissioned batch was
@@ -61,7 +61,7 @@ The grading chain stands as recorded. Legs, each executed by the root seat:
 2. Isolation record clean, read from the report: no merge, pin =
    merge-base = HEAD, frozen bytes via `git archive`, sealed inbox
    discipline printed.
-3. Keeper leg re-run fresh by the root seat (`l577_disjoint.py`, exact
+3. Keeper leg re-run fresh by that grader (`l577_disjoint.py`, exact
    recorded flags): printed output equal to the reviewer's recorded stdout
    (sole diff: the runner's appended `exit_status=0` wrapper line);
    `results.json` EXACTLY equal by JSON comparison. Exit 0, PASS line read.

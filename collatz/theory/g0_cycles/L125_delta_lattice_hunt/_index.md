@@ -2,13 +2,13 @@
 name: theory/g0_cycles/L125_delta_lattice_hunt
 desc: |
   L125 (the many-move delta-lattice hunt, honest negative): at the
-  three named rungs of the 2^n - 3^k lattice (k = 971, 15601,
-  190537) the window optima track the information floor D/3^|T| and
-  the hunt found no box-shaped rows and no feasible nodes (calibrated
-  negative; all 37 windows reproduced window-exactly on the recorded
-  rerun). The rung-lattice floor D(k) is this row's object, read
-  sign-blind by the wall's batteries. Hunt clauses author-recorded;
-  rung arithmetic verified in-tree. Map: cycle-equation side.
+  three named rungs of the 2^n - 3^k lattice (k = 971, 15601, 190537)
+  the window optima track the information floor D/3^|T| and the hunt
+  found no box-shaped rows and no feasible nodes; all 37 windows
+  reproduced on the recorded rerun. The rung-lattice floor D(k) is
+  this row's object, read sign-blind by the wall's batteries. Hunt
+  clauses author-recorded; rung arithmetic verified in-tree. Map:
+  cycle-equation side.
 tags: []
 sources: []
 id: L125

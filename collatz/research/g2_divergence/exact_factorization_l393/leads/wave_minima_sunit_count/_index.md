@@ -266,7 +266,7 @@ depth-zero pd positions: at an offset `L+s` in the one-run,
 `j>=1` is defeated by `3r-2(L-j)>0`.  The interval has exactly `r` odd steps.
 
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]]
-(tier 1) completes every such word to a convergent positive-integer orbit while
+(tier 2) completes every such word to a convergent positive-integer orbit while
 preserving the displayed pd certificates.  Explicitly, its carry is
 `c_r=2^L(3^r-2^r)`, and the primitive-root congruence in L582 gives a completion
 exponent

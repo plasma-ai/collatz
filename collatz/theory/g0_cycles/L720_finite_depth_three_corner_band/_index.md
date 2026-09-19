@@ -73,8 +73,8 @@ all candidates individually.
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
-necessary cycle equation for the actual orbit word, at tier 0
-(author-recorded, kernel declaration retained)]].
+necessary cycle equation for the actual orbit word, at tier 1 on its filed
+refutation review (kernel declaration retained; tier 2 open)]].
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 supplies the fixed
 cell, tie-audited band edges, first-order candidate form and nonnegative
 crossing expansion, at tier 0 (author-recorded)]]. Its larger-slice

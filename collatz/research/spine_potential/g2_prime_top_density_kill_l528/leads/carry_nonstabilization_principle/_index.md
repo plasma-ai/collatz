@@ -14,21 +14,21 @@ tags: []
 sources: []
 status: open
 created: 2026-08-01T02:17:08Z
-updated: 2026-09-17T10:05:17Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/_index|evidence/]]: Machine evidence for the carry non-stabilization principle: the
-`resolve_battery.py` battery (397,513 exact checks: THEOREM U's seed
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/carry_nonstabilization_principle/evidence/_index|evidence/]]: Evidence for the carry non-stabilization principle:
+`resolve_battery.py` (397,513 exact checks: THEOREM U's seed
 identity, injectivity, U2's peel, W's paperfolding invariants, LEMMA
-M's transport, truncation table, TM square kill); two shared-nothing
+M's transport, truncation table, TM-square kill); two shared-nothing
 attack drivers (deposit/product identities, Pade order/doubled
 valuation, finite-prefix transport); and the convergence battery
 (seed three ways, Pade data without rationality, shift transport,
-TM-square counter-finding). All drivers exit 0.
+TM-square counter-finding). All exit 0.
 
 ***
 

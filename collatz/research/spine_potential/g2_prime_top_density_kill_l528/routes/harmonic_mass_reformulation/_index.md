@@ -89,7 +89,7 @@ foreign counting tools fire on the shell).
 
 1. HELD —
    [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e)
-   (proved, tier 0 read live): on every divergent orbit the selected odd
+   (proved, tier 1 read live): on every divergent orbit the selected odd
    tail points are pairwise distinct with divergent reciprocal sum. This
    is the input carrying real content in the bridge; the evidence's
    all-odd mutation control convicts any attempt to drop it (growth and

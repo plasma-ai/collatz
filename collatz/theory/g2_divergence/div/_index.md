@@ -251,7 +251,7 @@ door. It is no longer an obstruction to obtaining the reciprocal-sum floor:
 [[theory/spine_potential/L683_garcia_tal_floor/_index|L683]] supplies that floor
 at tier 2, and
 [[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]](e),
-at tier 0, gives the finite-tame-set consequence NT. The
+at tier 1 on its filed record, gives the finite-tame-set consequence NT. The
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/post_floor_residual/_index|post-floor residual]]
 records their composition: PF-H2-minus remains open and is equivalent to
 L528. The floor and NT alone do not exclude every divergent orbit.

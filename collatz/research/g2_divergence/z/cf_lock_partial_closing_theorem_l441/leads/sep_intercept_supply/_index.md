@@ -64,7 +64,8 @@ convergent-difference witnesses across the certified ladder]], and
 which pins three-distance necessity of first entrances on the record family
 and the CF-parity split of approach directions]]. None of this is wired: no
 g2_divergence or wall page outside this claim's lead folder cites L381, and
-this claim's tier-1 verification records its pins as wall-side only.
+this claim's earlier verification (the row reads tier 0 in the live ledger)
+records its pins as wall-side only.
 
 **Where it points.** Closing (R-b) at an absolute F0 kills every W_gamma at
 every scale served by availability — the door's own closing clause — which is

@@ -81,13 +81,19 @@ is pending, hold the verdict or report both readings for the grader.
   read, write, and deliver; this template and the ceilings grant nothing.
   Generic preparation, child intake, and delivery procedures do not expand
   the frozen read set or authorize messages, children, or repository-wide gates.
+- **Clarification.** A boundary or scope question goes to the parent through
+  the permitted outbound channel (`fractal radio send --parent`); continue
+  within the frozen read set, or stop with a stated limitation. No interactive
+  prompt is answered in a headless run, so never wait on one.
 - **Isolation.** `--blind` and `--sealed` remove channels; they are not
   filesystem sandboxes. Read only the frozen extraction and the allowed
   operating context, through every tool: no broad searches, web search, other
   worktrees, message channels, or sibling verdicts. Exposure to excluded
-  material stops the examination: disclose it through the permitted outbound
-  channel and run `fractal node stop`; a contaminated reviewer is replaced,
-  never repaired. Diagnose a hung or failed job only through its own handle,
+  material does not stop the examination: disclose it at once through the
+  permitted outbound channel and in the report at the point it occurred, what
+  was seen and how, and continue; the grader rules its materiality by the
+  content test in `wiki/verification.md`, and a material exposure requires a
+  fresh reviewer. Diagnose a hung or failed job only through its own handle,
   log, or job record, or ask the operator externally; never list, search, or
   kill processes by name or pattern.
 - **Subject.** Keep the frozen subject fixed: no upstream merges, no repairs
@@ -114,7 +120,7 @@ instructions let a reader rebuild the assessed subject from an ordinary clone. A
 refutation, a defective proof, or a void grading completes the assignment; a
 favorable verdict is never the condition.
 
-Missing inputs, unfinished coverage, or contaminated context leave the
+Missing inputs, unfinished coverage, or an undisclosed exposure leave the
 examination incomplete. State exactly what was and was not examined, and never
 present the report as covering bytes written after the frozen subject.
 

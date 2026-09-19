@@ -4,14 +4,15 @@ desc: |
   The retained record of L577's independent verification at subject
   revision 3b0c8dd0, from git history: the reviewer's report on the
   five-row batch (L577 first; verdict refutation-failed, no tier asserted)
-  with its disjoint L577 leg and run sheet, the root seat's countersign as
-  the non-author grade (ASSERTED), the author's node's own grade recorded
-  as void, the pre-repair report beside the keeper harness, and a
-  fresh-context grader's ruling that the read-set exposure was immaterial.
+  with its disjoint L577 leg and run sheet, the parent node's non-author
+  grader's countersign as the grade (ASSERTED), the author's node's own
+  grade recorded as void, the pre-repair report beside the keeper harness,
+  and a fresh-context grader's ruling that the read-set exposure was
+  immaterial.
 tags: []
 sources: []
 created: 2026-09-18T00:36:14Z
-updated: 2026-09-18T08:43:14Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0
@@ -25,13 +26,13 @@ reviewer, so its "L577 PASSED" is not a distinct grade. Kept because it
 records the rows of the commissioned batch, the freeze pin and the
 tripwire the reviewer was given. Names replaced by roles.
 
-[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/countersign|countersign]]: The root seat's countersign of the L577 booking (proved, tier 0 to
-tier 1), an excerpt copied from git history: verdict ASSERTED after
-identifying the commissioned batch from the reports, checking the
-isolation record, re-running the reviewer's keeper leg with equal
-results.json, confirming the statement untouched against the pin, and
-naming the non-author cure. The operative grade of the record. Names
-replaced by roles.
+[[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/countersign|countersign]]: The countersign of the L577 booking (proved, tier 0 to tier 1) by the
+parent node's non-author grader, an excerpt copied from git history:
+verdict ASSERTED after identifying the commissioned batch from the
+reports, checking the isolation record, re-running the reviewer's keeper
+leg with equal results.json, confirming the statement untouched against
+the pin, and naming the non-author cure. The operative grade of the
+record. Names replaced by roles.
 
 [[theory/g1_tower/L577_anchor_clearance_reduction/evidence/verify/refutation_review_3b0c8dd0/harness_readme|harness_readme]]: The reviewer's run sheet for the five structurally disjoint legs of the
 batch pinned at 3b0c8dd0, copied from git history and reduced on filing:
@@ -92,8 +93,8 @@ mathematics surviving, and were repaired afterward on their own cards. Two
 grades exist. The author's node -- which authored L577 and commissioned the
 reviewer -- recorded "L577 PASSED" on its commissioning page
 (`author_node_grade.md`); that grade is **void**, since a grader is distinct
-from both the author and the reviewer. The root seat, as non-author grader
-(Claude Fable 5 by its own stamp), countersigned the booking
+from both the author and the reviewer. The parent node's non-author grader
+(Claude Fable 5 by its own stamp) countersigned the booking
 (`countersign.md`): **ASSERTED**, "The grading chain stands as recorded",
 after (1) identifying the commissioned batch from the reports themselves,
 (2) reading the isolation record clean -- no merge, pin equal to merge-base
@@ -103,9 +104,9 @@ keeper leg `l577_disjoint.py` with the recorded flags and finding its
 against the pin, and (5) naming the non-author cure: "this root countersign
 is the non-author confirmation that closes it." The countersign is the tier-1
 acceptance the
-card cites; the card asserts no tier of its own. The root seat is the parent
-of the author's node in the node tree; it did not author the claim, did not
-commission the reviewer, and did not write the report.
+card cites; the card asserts no tier of its own. That grader is the parent of
+the author's node; it did not author the claim, did not commission the
+reviewer, and did not write the report.
 
 **Independence.** The reviewer's node was commissioned by the author's node
 (recorded on `author_node_grade.md`). From the report's own independence

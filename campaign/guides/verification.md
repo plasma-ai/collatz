@@ -34,12 +34,12 @@ separate grading assignment. No permanent grading role is needed.
 Run author checks and freeze the actual claim-bearing subject before the audit.
 The commission names the exact statement and map convention, full source
 revision or preserved snapshot, claim and proof paths, required code and inputs,
-allowed supporting reads, and commissioned delivery surface. For a tier audit,
-also name the eventual durable verification home. Derive dependencies from the
-frozen bytes, including consequence sentences. If a statement is a section of a
-shared page, freeze the entire page and identify that section. The frozen
-revision is the subject's identity: list paths at that revision and no per-file
-hashes.
+the prepared extraction and its path, allowed supporting reads, and commissioned
+delivery surface. For a tier audit, also name the eventual durable verification
+home. Derive dependencies from the frozen bytes, including consequence
+sentences. If a statement is a section of a shared page, freeze the entire page
+and identify that section. The frozen revision is the subject's identity: list
+paths at that revision and no per-file hashes.
 
 Charge the reviewer to find a real defect, counterexample, unproved step, or
 canonical failure mode. For a tier audit, link the complete neutral checklist
@@ -58,8 +58,9 @@ revision as `--pin=COMMIT` at init. The surveyor charter carries a column-zero
 pin that does not resolve to a commit, or a charter pin that disagrees with
 `--pin`, so no comparison by hand is needed. The pin fixes the commissioned
 subject's identity, not the worktree: the child checks out its ordinary base
-(the parent's HEAD, or a configured `base` branch), and PREPARE's `git archive`
-at the pinned revision is what fixes the subject bytes. Do not pass a commit as
+(the parent's HEAD, or a configured `base` branch), and the commission's
+extraction, built at the pinned revision to the cut the neutral standard sets
+(assignment item 3), is what fixes the subject bytes. Do not pass a commit as
 `--base` to start the worktree at the subject; `--base` names a checked-out
 branch that is also the squash destination. The required isolation flags on the
 normal commissioning recipe are:
@@ -88,11 +89,16 @@ model is not itself independence: isolation and the frozen subject are.
 
 ## Maintain isolation
 
-The reviewer reads a frozen extraction, such as a selected-path
-`git archive COMMIT`, rather than the author's changing working tree. The
-commission identifies every path the instrument needs and the exact allowed
-supporting material. Pin the instruction and environment sources needed for the
-pass too; a changing guide must not silently change its terms.
+The reviewer reads the frozen extraction the commission supplies, built by the
+commissioner or by a preparer distinct from the reviewer to the cut in the
+[neutral standard](../../wiki/verification.md) (assignment item 3), rather than
+the author's changing working tree; confirm its stated revision against the
+charter's pin line and its paths against the commission. A selected-path
+`git archive` of a card path is not that extraction, since a card file carries
+its own standing and tier. The commission identifies every path the instrument
+needs and the exact allowed supporting material. Pin the instruction and
+environment sources needed for the pass too; a changing guide must not silently
+change its terms.
 
 Include the operating inputs needed to obey the commission: the rendered
 surveyor charter and steps, effective node configuration, accepted effective
@@ -121,7 +127,10 @@ remain a boundary defect.
   the verifier's subscriptions; the parent may still observe its outbox. If
   unexpected wiring appears, remove it and establish whether any excluded
   content was consumed. Caught wiring without exposure can be documented;
-  consumed contamination requires a fresh reviewer.
+  consumed contamination is disclosed in the report at the point it occurred,
+  stating what was seen and how, and the examination continues. The grader rules
+  on the exposure's materiality by the content test under the neutral standard,
+  and a material exposure requires a fresh reviewer.
 - **Inbox.** Use `--sealed`; the reviewing seat must not unseal itself. The
   commissioner sends no mathematical steering, reconciliation, encouragement, or
   sibling verdicts during the blind. Enforce stops through lifecycle controls. A

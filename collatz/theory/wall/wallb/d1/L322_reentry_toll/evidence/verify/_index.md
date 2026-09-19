@@ -1,14 +1,14 @@
 ---
 name: theory/wall/wallb/d1/L322_reentry_toll/evidence/verify
 desc: |
-  Second-route checks for L322 from the independent reviewer's adversarial
-  adjudication, sharing no code with the primary: leg A reproduces
-  all five acts with fresh machinery (TL0 widened to odd O = 3..45,
-  TL1 sign law with rotation controls, TL2 ladder with the ride
-  letters-audited, TL3 certificates, SG exclusion); leg B (original
+  Second-route checks for L322 from the independent reviewer's
+  adversarial adjudication, sharing no code with the primary: leg A
+  reproduces all five acts (TL0 widened to odd O = 3..45, TL1 sign
+  law with rotation controls, TL2 ladder with the ride
+  letter-audited, TL3 certificates, SG exclusion); leg B (original
   design) derives TL2's prefix-rigidity pin WITHOUT consuming L261
-  via a bit-lift cylinder solver (two-route agreement m = 1..4,
-  deep rungs letter-audited). Exit 0 = green.
+  via a bit-lift cylinder solver (two-route agreement m = 1..4, deep
+  rungs letter-audited). Exit 0 = green.
 tags: []
 sources: []
 created: 2026-07-24T07:19:39Z

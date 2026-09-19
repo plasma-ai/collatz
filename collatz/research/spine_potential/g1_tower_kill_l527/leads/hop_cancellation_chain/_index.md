@@ -66,7 +66,7 @@ Tape termination is an infinite chain of exact binary block matches of
 length `g_j + d_{j+1}` between the pure two-prime block
 `(2^{g_j}-1) 3^{-O_{r_{j+1}}}` and the evolving carry state. Under H1 in
 [[theory/g1_tower/L577_anchor_clearance_reduction/_index|L577]](E)'s form
-(proved, tier 0 read live: clearance tends to infinity along pd
+(proved, tier 1 read live: clearance tends to infinity along pd
 anchors), the demanded match lengths are unbounded. **TIF\* restated on
 the anchor stream: no DIV\*-and-H1 word sustains the infinite exact
 block-matching chain.**

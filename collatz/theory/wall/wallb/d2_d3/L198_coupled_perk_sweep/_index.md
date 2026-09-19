@@ -150,12 +150,14 @@ scratch, re-checked cone satisfiability with the unconstrained
 beta_{x+3} free, and located the F-D2-1 ruling matching the adopted
 duty reading verbatim. The row's strongest scrutiny is the
 whole-row fresh-context verification charged to refute it at frozen
-pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d`: verdict
-refutation-failed on the mathematics, five real findings (F-1..F-5:
-provenance, narrative, a proof-page erratum, the refuted-row
-"(L301)" descriptor, a notation collision), all textual and none
-felling; the verifier's keeper harness and graded report are
-adopted at
+pin `9c3fef71fe7d43a7af769ad3548a15c6e2575d9d` (a revision outside
+this repository's history; the reviewed pages are preserved as plain
+files under `evidence/assets/frozen_subject/` and the record states
+what was read): verdict refutation-failed on the mathematics, five
+real findings (F-1..F-5: provenance, narrative, a proof-page erratum,
+the refuted-row "(L301)" descriptor, a notation collision), all
+textual and none felling; the verifier's keeper harness and graded
+report are adopted at
 [[theory/wall/wallb/d2_d3/L198_coupled_perk_sweep/evidence/verify/_index|evidence/verify]],
 and its audit files the c = 1/2 consumption of L196 (tier 0) as the
 edge on which the row's (e) audit does not pass at the current

@@ -105,10 +105,12 @@ non-author clean-checkout Lean gate ran at filing
 to bfff36c3's). The statement text is unchanged since the reviewed
 revision; the lowering commit 5155ab64 changed only standing prose.
 Dependency reading at filing: L25, consumed only through its kernel
-declaration `Collatz.L25.claim` in the proof, reads proved, tier 0 in the
-live ledger (lowered at 5155ab64 for want of its own retained fidelity
-record); the same gate kernel-checks that declaration, and the tier-2 tree
-rests on the kernel proof and the fidelity audit, not on L25's card tier.
+declaration `Collatz.L25.claim` in the proof, read proved, tier 0 at
+filing (lowered at 5155ab64 for want of its own retained fidelity record)
+and reads proved, tier 1 in the live ledger on its filed refutation
+review, its own fidelity record still owed; the same gate kernel-checks
+that declaration, and the tier-2 tree rests on the kernel proof and the
+fidelity audit, not on L25's card tier.
 The four component targets it relates -- the charter conjecture and the
 three kills -- all remain open; the tier is the equivalence's, never
 theirs.

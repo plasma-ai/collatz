@@ -95,8 +95,8 @@ closure of `m = 92`.
 
 **Dependency roles.**
 [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2 supplies the
-cycle equation required of a cycle at the cell, at tier 0 (author-recorded,
-kernel declaration retained)]].
+cycle equation required of a cycle at the cell, at tier 1 on its filed
+refutation review (kernel declaration retained; tier 2 open)]].
 [[theory/g0_cycles/L369_corner_slice_2e58/_index|L369 supplies the
 tie-audited edges, first-order band form and nonnegative crossing
 expansion, at tier 0 (author-recorded)]]; only those ingredients are

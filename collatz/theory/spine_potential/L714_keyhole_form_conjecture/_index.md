@@ -7,7 +7,7 @@ desc: |
   place 2 -- (G0-K), (G1-K), (G2P-K), with (DIV-K) their horn partition.
   The conjunction is the keyhole form of the conjecture; this row's
   proposition is the equivalence -- L315 re-coordinated, direction
-  equivalent, the bridge an open obligation. Open, tier 0; no conjunct
+  equivalent, the bridge an open obligation. Open, no tier; no conjunct
   asserted. Map: C/T.
 tags: []
 sources: []
@@ -72,7 +72,7 @@ updated: 2026-09-05T00:54:50Z
 
 ***
 
-**Status: open; tier 0 (author-recorded).** The unified statement of the
+**Status: open (author-recorded; no tier).** The unified statement of the
 program's three fronts, minted as the claim of record from the program
 statement
 [[research/spine_potential/reaching_one_iff_kills_l315/routes/keyhole_iff_program/_index|keyhole_iff_program]]
@@ -394,16 +394,16 @@ from `lean/`). Neither verifies this claim; both bear on the bridge.
 
 ## Current standing
 
-Open. Author-recorded (tier 0) as a pose: the statement carries the
+Open. Author-recorded (no tier) as a pose: the statement carries the
 program page's iff (b) clause for clause, with its conventions, the
 spread ladder and its distinguished subsequence a hypothesis-carrying
 parameter. No Lean declaration of this row's own exists -- the target is
 `Collatz.Keyhole.claim` with the componentwise iffs as sibling
 declarations, the bridge's undelivered deliverable -- so the ledger row's
-lean cell is empty. Nothing on this card stands above tier 0 except the
-cited rows, read at their own recorded tiers and never strengthened. The
-card ranks nothing and arms nothing: kill lanes in keyhole coordinates
-are the post-pose fight, outside the bridge.
+lean cell is empty. Nothing on this card carries a tier except the cited
+rows, read at their own recorded tiers and never strengthened. The card
+ranks nothing and arms nothing: kill lanes in keyhole coordinates are
+the post-pose fight, outside the bridge.
 
 ## Roadmap
 

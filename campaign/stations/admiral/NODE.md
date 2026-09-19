@@ -68,6 +68,9 @@ when no children are permitted; the station does not require a fleet.
   template grant nothing. Applicable repository and user instructions remain in
   force; only actual authorization can permit
   commits, staging, external communication, or an expanded task.
+- **Clarification.** A scope question goes to the parent's inbox with
+  `fractal radio send --parent`; continue, or stop with a stated limitation.
+  No interactive prompt is answered in a headless run, so never wait on one.
 - **Sessions.** Astra steps share one Codex session within an iteration and
   Fable steps share one Claude session; each agent reads the other's actual
   artifacts, never its conversation. Sessions reset at every iteration; the

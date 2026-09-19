@@ -174,7 +174,8 @@ declared dependency of `collatz-tools` in the root `pyproject.toml`, the
 harness docstring alone omitting it, and that the line works under the
 repository's stated environment. None is applied at this filing: the grade
 requires no in-place repair, and any wording repair is a disclosed statement
-change under the frozen-statement rule.
+change under the frozen-statement rule (`wiki/verification.md`, Grading and
+claim standing).
 
 **Independence.** The reviewer read the eight extraction files, the two law
 pages and the named `tools/` files and nothing else: not the L330 card

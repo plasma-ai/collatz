@@ -18,7 +18,7 @@ promotes nothing.
 
 - Grader: Claude Fable 5.1 in a fresh, blind and sealed context; no
   incoming-message subscriptions at preparation. Distinct from the registration
-  author, from the examiner (the independent Codex examiner), and from the
+  author, from the examiner (the independent examiner), and from the
   operator. I did not author or collaborate on the subject or the report and
   did not build on either.
 - Pin: HEAD `baba5b5a57909ed2b4cba0b308158349af3b3eeb`, tree
@@ -39,7 +39,7 @@ promotes nothing.
 
 | Disclosure | Finding | Witness |
 | --- | --- | --- |
-| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
+| Reviewer is the independent examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators; no tier asserted; grader not identified to it | pass, as disclosed | REPORT.md "Independence, actual reads, and integrity"; REPORT.json `tier_asserted: null`, `grading: Reserved for a later distinct grader` |
 | Blind and sealed configuration, disabled sync and agents, zero ceilings, no incoming-message subscriptions | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, incoming-message table); the commission grades independence as disclosed |
 | Read set: 31 distinct external files, 19 operating/environment/provenance and 12 generic Mathlib sources; no excluded exposure | pass | Examiner `ACTUAL_READS.json` has exactly 31 entries, all under the examiner worktree; 12 under `lean/.lake/packages/mathlib/`, none in another package; the 12 operating/environment files present in my worktree equal the files at the pin; the `SUBJECT_PROVENANCE.json` copy equals the committed file |
 | Operating pages compared to the pin before reading; full `wiki/lean_authoring.md` displayed with truncation, fidelity section fully read | pass; disclosed over-read of an allowed operating page, not contamination | Examiner `ACTUAL_READS.json` `matches_pin: true` on nine pages; the page is in the commission's allowed list |

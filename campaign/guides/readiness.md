@@ -32,9 +32,9 @@ exact candidate bytes in an external validation clone and commit only there.
 Preserve the source index and exclude private runtime content. Use the
 candidate's own tools and hooks. Instruction files in the clone's ancestor
 directories can reach every node (the Claude harness loads them by design, and a
-Codex node has been observed receiving them), so a clone under a workspace
-directory exposes that workspace's instruction files; place the clone where only
-the intended ancestors, such as the organization root, sit above it.
+Codex node can receive them as well), so a clone under a workspace directory
+exposes that workspace's instruction files; place the clone where only the
+intended ancestors, such as the organization root, sit above it.
 
 Record the candidate's Git tree ID as well as its commit. Name one candidate
 tree in the acceptance record, with the deployment validator receipt taken at
@@ -166,27 +166,31 @@ wrapper:
 bash campaign/stations/crew/scripts/validate.sh
 ```
 
-The wrapper runs `uv run --no-sync collatz gate --lean --strict` with exactly
-the target root on `PYTHONPATH` and cleared project selectors under
-[[commissioning]]. It checks the full Lean build, axiom audit and self-test
-stamp freshness. Verify real uv invocation and failure propagation; a recorder
-receipt does not cover these checks. Then a prose-only conditional node gate
-should visibly skip unchanged, previously validated Lean inputs while running
-the other checks. Missing, invalid or mismatched receipts must not grant that
-skip. Input changes during Lean validation must fail and leave no new receipt.
-The validated-tree receipt is a gate convenience and never an acceptance record;
-a tier-2 warrant stays bound to its checked commit until a fresh non-author
-clean gate. Parent merge validation remains full; check the actual final bytes
-after hooks.
+The wrapper checks the campaign wiki (`wiki update --check` and `wiki lint` on
+`campaign/guides`) and then runs
+`uv run --no-sync collatz gate --path . --lean --strict` with exactly the target
+root on `PYTHONPATH` and cleared project selectors under [[commissioning]]. The
+gate checks the full Lean build, axiom audit and self-test stamp freshness.
+Verify real uv invocation and failure propagation; a recorder receipt does not
+cover these checks. Then a prose-only conditional node gate should visibly skip
+unchanged, previously validated Lean inputs while running the other checks.
+Missing, invalid or mismatched receipts must not grant that skip. Input changes
+during Lean validation must fail and leave no new receipt. The validated-tree
+receipt is a gate convenience and never an acceptance record; a tier-2 warrant
+stays bound to its checked commit until a fresh non-author clean gate. Parent
+merge validation remains full; check the actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three
 roots. A fresh clone needs `wiki config` on every wiki root, and has no wiki
 merge driver until that has run; the readiness pass confirms the registration in
-the clone. Root pytest and the repository gate do not run the station deployment
-validator; keep its separate receipt. An old command/layout receipt cannot
-certify changed hooks or environment bytes, and these checks establish no paid
-live acceptance.
+the clone. The driver it registers runs `wiki` from `PATH`: confirm that
+`command -v wiki` resolves in the shell that will merge and record the
+`wiki --version` it reports; otherwise a merge touching an `_index.md` fails the
+driver and leaves the file conflicted without markers. Root pytest and the
+repository gate do not run the station deployment validator; keep its separate
+receipt. An old command/layout receipt cannot certify changed hooks or
+environment bytes, and these checks establish no paid live acceptance.
 
 ## Bounded live acceptance
 
@@ -205,22 +209,21 @@ binaries of agents named by a deployed step's `agent:` line, so a node-level
 Fractal's own spend caps, which are per run: keep the private campaign ledger
 described in [[operations]] from the first probe, so that armed caps plus probe
 costs never exceed the acceptance's cap. The first unit of a run is small and
-real; it is where the spend cap is seen to stop a node. Fractal prices a Codex
-step when it ends and checks the cap between steps and at iteration boundaries,
-so the stop lands after the step that crossed the cap and the overshoot is
-bounded by that step's cost: size the first unit's cap so that one step's
-overshoot is harmless, and record the cancellation point and the overshoot
-observed. A cap that does not cancel is a defect: stop, fix, restart. A node's
-spend cap and a generous step ceiling bound cost and hangs; no deadline inside a
-mathematical computation, and a step finishes when its work is done.
+real; it is where the spend cap is seen to stop a node. Because a run that
+crosses its cap ends only after the step that crossed it ([[operations]] gives
+the pricing rule), size the first unit's cap so that one step's overshoot is
+harmless, and record the cancellation point and the overshoot observed. A cap
+that does not cancel is a defect: stop, fix, restart. A node's spend cap and a
+generous step ceiling bound cost and hangs; no deadline inside a mathematical
+computation, and a step finishes when its work is done.
 
 An acceptance shares the host with no other paid launch, so that its receipts
 describe this acceptance alone: before every launch, including a continuation,
 confirm that no Fractal or Codex process outside the acceptance is running, and
-record the check. Classify processes by executable and by ownership (own loops
-and their Codex sessions by the process-group markers each node records), never
-by a bare `pgrep -f` count: that pattern matches the checking shell's own
-command line and any other session whose arguments contain the word.
+record the check. Classify processes as [[operations]] requires (by executable
+and recorded process group, never by a bare `pgrep -f` count), and by ownership:
+own loops and their Codex sessions by the process-group markers each node
+records.
 
 Two focused cases exercise the WORK-owned duties:
 
@@ -245,8 +248,9 @@ Two focused cases exercise the WORK-owned duties:
   private handoff. The report grades nothing and awards no tier. The pin does
   not choose checkout HEAD; see [[verification]] for the review boundary.
   `git archive <pin> -- <path>` yields hydrated bytes for a Git LFS path when
-  `lfs.fetchinclude` covers the path; a reviewer who must not read the held
-  bytes takes the pointer with `git cat-file blob` instead. A strict blind
+  `lfs.fetchinclude` covers the path, and `git show <pin>:<path>` yields the
+  pointer; the preparer who builds the extraction copies the pointer when the
+  commission keeps the held bytes out of the reviewer's read set. A strict blind
   commission that admits `.codex/config.toml` to the reviewer's read set quotes
   the accepted pre-start bytes and the launch-time project-trust append, as
   [[verification]] requires.

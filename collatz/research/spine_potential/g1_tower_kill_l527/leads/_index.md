@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-29T14:30:41Z
-updated: 2026-09-18T04:50:52Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/spine_potential/g1_tower_kill_l527/leads
@@ -168,13 +168,13 @@ floor. Reopens only for bounded-gap multi-zero shapes, which are a
 different idea. Tier 0.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/growing_depth_offset_window/_index|growing_depth_offset_window/]]: The G2-prime steady-drift conserved-offset machinery (that lead's
-Lemmas S/T/T-prime, Theorem W) is schedule-general on unit-gap
-words with all depths >= 2. On the ceil-3d/2 ray the tail factor
-2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into
-confinement to a shrinking 2-power window: near-integrality in the
-survivor's own Mahler-3/2 register. One effective external statement
-would settle the L528 program's effective-avoidance question and this
-ray together. Tier 0; 20-block exact driver green.
+Lemmas S/T/T-prime, Theorem W) extends, as a proposed derivation, to
+unit-gap words with all depths >= 2. On the ceil-3d/2 ray the tail
+factor 2^{d+1}/3^d -> 0 turns the fixed [0,8/11]-mod-4 window into a
+shrinking 2-power window: near-integrality in the survivor's
+Mahler-3/2 register. One effective external statement would settle the
+L528 program's effective-avoidance question and this ray. Tier 0;
+20-block exact driver green.
 
 [[research/spine_potential/g1_tower_kill_l527/leads/guarded_three_lift_system/_index|guarded_three_lift_system/]]: A finite pass-density lower operator for guarded reverse Collatz
 trees rooted at a residue class mod 3^k: three lifts keep the

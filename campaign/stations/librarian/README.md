@@ -12,10 +12,9 @@ Supply one literal `commission` string through a private TOML values file (see
 [commissioning](../../guides/commissioning.md)). Name the source list or bounded
 search, permitted acquisition and any public-release scope, consumer and write
 scope, expected coverage, parent contact and delivery surface, commit authority,
-and actual resources. A node that needs a scope clarification writes it to the
-parent's inbox with `fractal radio send --parent` and continues or stops with a
-stated limitation; no user-input tool is answered in a headless run. The
-template's only default is `work_timeout = "6h"`. Holdings follow the policy in
+and actual resources. Scope questions travel the clarification route in the
+charter's Rules block. The template's only default is `work_timeout = "6h"`.
+Holdings follow the policy in
 [the library index](../../../collatz/library/_index.md).
 
 ## Steps

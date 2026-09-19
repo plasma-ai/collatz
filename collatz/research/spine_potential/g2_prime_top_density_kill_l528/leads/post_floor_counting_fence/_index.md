@@ -67,7 +67,7 @@ local x+1 residue at every displayed cell + compatible exact
 finite-cylinder realizers", because the residues are functions of the
 word (the realizer arithmetic is
 [[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]](iii)–(iv),
-tier 1, already one of the barrier's three sides below). Executable
+tier 2, already one of the barrier's three sides below). Executable
 bar: any candidate bridge to the residual using only words and the
 residues x ≡ 2^d − 1 (mod 2^{d+1}) is rejected by this page without
 further argument.

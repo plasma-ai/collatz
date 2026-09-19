@@ -104,10 +104,10 @@ proving optimal estimates for the length of a positive cycle in terms
 of its minimum via a sharpened counting-function argument; derives an
 improved version of Eliahou's criterion and a lower bound of
 102 225 496 on the length of any nontrivial integer cycle from the
-then-verified range. Held because
-[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411's
-roadmap names the owed Lemma-9 literature pass]] as binding before
-any mint-grade consumption of Theorem TP.
+then-verified range. Held because the Christoffel inequality TP,
+[[theory/g0_cycles/L411_theorem_tp_christoffel_exclusion/_index|L411]], is
+open with no proof recorded, and its roadmap names the owed Lemma-9
+literature pass as binding before any mint-grade consumption of TP.
 
 The Lemma-9 leg of L411's literature pass remains unread. The existing catalog
 also records L46's Eliahou-style neighborhood as consistency-only with no source

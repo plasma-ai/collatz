@@ -237,18 +237,20 @@ the assignment named, in the subject's own evidence pages or in the
 reviewer's own work, and the record page states the ruling.  `depends_on`
 is empty, so no premise tier gates the acceptance and no filing order was
 needed.  The card asserts no tier of its own: the author's own earlier
-booking of tier 1 on the same report is void, and the root seat's
-countersign of that booking (the root seat is the parent of the author's
-node in the node tree; it did not author the claim, did not commission
-the reviewer, and did not write the report) is retained as the earlier
-non-author confirmation, filed as `countersign.md`; the row read tier 1
-on that booking and its root countersign through a9fa24a6a, was lowered
-to tier 0 at d27d5376c for want of a retained record, and returns to tier
-1 at this filing on the grade.  The reviewed text is the card at
-73184abac, then under `math/`; the `statement:` field is byte-identical
-to it.  Card prose outside the statement changed after the review: the
-source pins became library-card links, `evidence/main.py` was reduced
-when its digest checks moved to the library cards' provenance lines (with
+booking of tier 1 on the same report is void, and the countersign of
+that booking by the parent node's non-author grader (Claude Fable 5,
+`claude-fable-5`, the stamp on the section the countersign was appended
+to, as its filing records; that grader is the parent of the author's
+node; it did not author the claim, did not commission the reviewer, and
+did not write the report) is retained as the earlier non-author
+confirmation, filed as `countersign.md`; the row read tier 1 on that
+booking and that countersign through a9fa24a6a, was lowered to tier 0 at
+d27d5376c for want of a retained record, and returns to tier 1 at this
+filing on the grade.  The reviewed text is the card at 73184abac, then
+under `math/`; the `statement:` field is byte-identical to it.  Card
+prose outside the statement changed after the review: the source pins
+became library-card links, `evidence/main.py` was reduced when its
+digest checks moved to the library cards' provenance lines (with
 `evidence/assets/SHA256SUMS` and the cached `results.json` removed), and
 this section records the pass; the reviewer's leg passes on the pinned
 card and on this one.
@@ -294,8 +296,9 @@ in this corpus.
   at pin `73184abac`, graded PASS with tier 1 asserted by a separately
   spawned grader (`depends_on` is empty, so no premise tier gated the
   filing); the report, the reviewer's leg with its run sheet and inputs,
-  the grade, and the root seat's countersign of the earlier booking are
-  retained under `evidence/verify/refutation_review_73184abac/`.
+  the grade, and the parent node's non-author grader's countersign of the
+  earlier booking are retained under
+  `evidence/verify/refutation_review_73184abac/`.
 - [ ] A further review cycle itemizes the four checklist patterns added
   to `wiki/verification.md` after the pin (extremal claims in the
   claim's own units, a composition inherits its unproved premises,

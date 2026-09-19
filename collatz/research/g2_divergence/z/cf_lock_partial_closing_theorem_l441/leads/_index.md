@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T10:21:52Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads
@@ -69,9 +69,9 @@ proves a two-value special case; Slater 1967 is held nowhere.
 
 [[research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratum_closure_chain/_index|stratum_closure_chain/]]: Open lead: four links in strict cost order close the width-L3
 zero-entropy stratum at both wall doors pricing it. Link 1, zero
-cost: L363's m1 door owes verified grade on this claim, and the
-recorded tier-1 warrant meets it -- the composed canonical-core
-closure is statement work only. Link 2, compute: (R-a)'s
+cost: L363's m1 door owes verified grade on this claim, which
+reads tier 0 in the live ledger, so the debt stands; once paid,
+the closure is statement work only. Link 2, compute: (R-a)'s
 sufficient form re-run over L188's 202-term ladder. Link 3,
 mathematics: (R-b) at absolute F0 from L381's SEP plus Slater
 timing. Link 4: L328 meets pinch_pipeline's reopening ask.

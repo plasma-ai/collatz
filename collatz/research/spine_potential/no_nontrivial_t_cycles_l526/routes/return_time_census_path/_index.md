@@ -47,7 +47,7 @@ stack is the pinning stack — and diverge at every gap.
    a return-time frame built on the Syracuse odd map speaks for the charter
    target.
 2. **HELD — [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]
-   (tier 0).** The orbit formula and minimum rotation (odd minimum,
+   (tier 1).** The orbit formula and minimum rotation (odd minimum,
    q_1 = 0, rho > 0) make cycles exactly the descent-threshold equality
    points — the reformulation this map rides.
 3. **HELD — [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]]'s

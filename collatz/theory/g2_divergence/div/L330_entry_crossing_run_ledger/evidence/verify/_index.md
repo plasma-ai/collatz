@@ -60,11 +60,11 @@ separate grader's grade (PASS; tier 1 asserted for the reviewed text with
 the (e) display read in the proof's form, conditional on the display's
 repair), the reviewer's runnable checks, seven planted controls filed as
 diffs with their outputs, and the grader's spot-check; the repair was made at
-that filing, so under the frozen-statement rule that record warranted no
-tier for the repaired statement, which the record above reviews. `main.py`
-is the harness of an earlier fresh-context adversarial review of L330 of
-which no report and no grade are retained: a leg without a report, which
-confers no tier.
+that filing, so under the frozen-statement rule (`wiki/verification.md`,
+Grading and claim standing) that record warranted no tier for the repaired
+statement, which the record above reviews. `main.py` is the harness of an
+earlier fresh-context adversarial review of L330 of which no report and no
+grade are retained: a leg without a report, which confers no tier.
 
 **Provenance.** `main.py` was written by the fresh-context verifier of that
 earlier review, delivered as a complete self-contained script and committed

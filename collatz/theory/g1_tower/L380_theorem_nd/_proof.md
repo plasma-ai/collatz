@@ -92,11 +92,11 @@ The upper companion C_s <= 3 d is definitional (the pd property at
 s bounds every term by 3 v(x_s)). The lower bound is the wall
 band's climb theorem, consumed exactly as stated and discharged by
 [[theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index|L332]]
-(tier 1): THEOREM AW clause (ii) gives 3 d - 5 < C_p <= 3 d at a
-K-local anchor of depth d >= 2 with x_p >= 13, and C_s is an
-attained sup of integers, so the strict form is C_s >= 3 d - 4.
-`evidence/main.py` computes C_s and k* at every harvested
-anchor pair with Dd >= 1 and checks the bound.
+(tier 0 in the live ledger): THEOREM AW clause (ii) gives
+3 d - 5 < C_p <= 3 d at a K-local anchor of depth d >= 2 with
+x_p >= 13, and C_s is an attained sup of integers, so the strict
+form is C_s >= 3 d - 4. `evidence/main.py` computes C_s and k* at
+every harvested anchor pair with Dd >= 1 and checks the bound.
 
 ## 3. LEMMA ND-A (repay crossing)
 

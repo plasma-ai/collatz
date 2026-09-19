@@ -52,7 +52,7 @@ depends_on:
   - L146
   - L147
 created: 2026-07-29T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/wall/foundations/L586_recorded_transport_pair_form
@@ -71,8 +71,8 @@ equivalence, and mark-law checks on the whole line.
 
 [[theory/wall/foundations/L586_recorded_transport_pair_form/verification_record|verification_record]]: Adopted candidate verification record for the five component lemmas, the
 explicit boundary between those verdicts and the repaired assembly, the
-charged full-statement pass, and the root's non-author countersign that
-warrants the tier-1 assertion.
+charged full-statement pass, and the commissioning parent's non-author
+countersign that warrants the tier-1 assertion.
 
 ***
 

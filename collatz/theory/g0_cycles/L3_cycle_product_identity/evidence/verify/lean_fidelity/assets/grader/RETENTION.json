@@ -1,6 +1,6 @@
 {
   "kind": "accepted_grading_retention_with_portable_read_inventory",
-  "reviewer": "the independent Codex examiner (fresh-context, blind and sealed)",
+  "reviewer": "the independent examiner (fresh-context, blind and sealed)",
   "grader": "the distinct grader (Claude Fable 5.1, fresh-context, blind and sealed)",
   "subject_pin": "baba5b5a57909ed2b4cba0b308158349af3b3eeb",
   "subject_tree": "3727c5903f32f27abdf9aab4504dcba3b5d9c391",
@@ -257,13 +257,13 @@
     {
       "file": "GRADING.md",
       "old_description": "The grader bullet as filed, naming the grader, the examiner and the preparation step by identifiers rather than by role.",
-      "new": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; subscription\n  table empty at preparation. Distinct from the registration author, from the\n  examiner (the independent Codex examiner), and from the operator. I did not\n  author or collaborate on the subject or the report and did not build on\n  either.",
+      "new_description": "The grader bullet naming the grader by role, model and independence facts and the examiner by role and harness word, with the subscription-table wording of this edition; replaced below.",
       "classification": "role-citation edition: the grader is described by role, model and independence facts and the examiner by role (binding convention 9); the independence facts, the distinctness statements and the grader's non-authorship sentence are unchanged"
     },
     {
       "file": "GRADING.md",
       "old_description": "The reviewer disclosure cell of the revision-citation edition, which still carried identifier words for the examiner and the registration author.",
-      "new": "| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`) and its collaborators;",
+      "new_description": "The reviewer disclosure cell naming the examiner by role and harness word and the registration author by its commit; replaced below.",
       "classification": "role-citation edition: the examiner and the registration author are described by role (binding convention 9); the disclosure, finding and witness cells are otherwise unchanged"
     },
     {
@@ -280,8 +280,8 @@
     },
     {
       "file": "GRADING.md",
-      "old": "| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`) and its collaborators;",
-      "new": "| Reviewer is the independent Codex examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators;",
+      "old_description": "The reviewer disclosure cell of the role-citation edition, described in the entry above.",
+      "new_description": "The same cell with the registration commit placed outside this repository's history, still carrying the harness word; replaced below.",
       "classification": "revision-citation edition: the registration commit is placed outside this repository's history, as the examiner report and the other filed records already state; the disclosure, finding and witness cells are otherwise unchanged"
     },
     {
@@ -292,8 +292,8 @@
     },
     {
       "file": "GRADING.md",
-      "old": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; subscription\n  table empty at preparation. Distinct from the registration author, from the\n  examiner (the independent Codex examiner), and from the operator. I did not\n  author or collaborate on the subject or the report and did not build on\n  either.\n",
-      "new": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; no\n  incoming-message subscriptions at preparation. Distinct from the registration\n  author, from the examiner (the independent Codex examiner), and from the\n  operator. I did not author or collaborate on the subject or the report and\n  did not build on either.\n",
+      "old_description": "The grader bullet of the role-citation edition, described in the entry above.",
+      "new_description": "The grader bullet with the isolation fact stated as no incoming-message subscriptions at preparation, still carrying the harness word for the examiner; replaced below.",
       "classification": "plain-terms edition: the grader's isolation fact is stated as no incoming-message subscriptions at preparation (binding convention 9); the independence facts, the distinctness statements and the grader's non-authorship sentence are unchanged"
     },
     {
@@ -301,6 +301,18 @@
       "old_description": "The isolation disclosure cell and its witness as filed, in harness terms.",
       "new": "| Blind and sealed configuration, disabled sync and agents, zero ceilings, no incoming-message subscriptions | pass, as disclosed | REPORT.json `subscription_table_empty_at_prepare: true`. My inputs contain no primary isolation evidence (examiner config, incoming-message table); the commission grades independence as disclosed |",
       "classification": "plain-terms edition: the isolation disclosure cell and its witness describe the incoming-message table in plain words (binding convention 9); the REPORT.json member name is quoted as written, and the finding is unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The grader bullet of the previous edition, carrying a harness word for the examiner.",
+      "new": "- Grader: Claude Fable 5.1 in a fresh, blind and sealed context; no\n  incoming-message subscriptions at preparation. Distinct from the registration\n  author, from the examiner (the independent examiner), and from the\n  operator. I did not author or collaborate on the subject or the report and\n  did not build on either.\n",
+      "classification": "role-citation edition: the harness word is removed under the verification standard's role-only rule; the independence facts, the distinctness statements and the grader's non-authorship sentence are unchanged"
+    },
+    {
+      "file": "GRADING.md",
+      "old_description": "The reviewer disclosure cell of the previous edition, carrying a harness word for the examiner.",
+      "new": "| Reviewer is the independent examiner, separate from the registration author (commit `88b4d390`, not in this repository's history) and its collaborators;",
+      "classification": "role-citation edition: the harness word is removed under the verification standard's role-only rule; the disclosure, finding and witness cells are otherwise unchanged"
     }
   ],
   "graded_scientific_inputs": {
@@ -383,9 +395,9 @@
   },
   "role_citation_edition": {
     "convention": "Filed records name reviewers by role and model (binding convention 9); the verdict, subject revision, paths and dates are unchanged.",
-    "GRADING.md": "Five further changes listed in grade_changes: the edition notice counts the grader bullet and the two limit sentences, the grader bullet describes the grader by role, model and independence facts and the examiner by role, the reviewer disclosure cell describes the examiner and the registration author by role, and the two limit sentences describe the examiner's separation from the author by role. The verdict and every finding, witness and reason are otherwise unchanged.",
+    "GRADING.md": "Seven further changes listed in grade_changes: the edition notice counts the grader bullet and the two limit sentences, the grader bullet describes the grader by role, model and independence facts and the examiner by role, the reviewer disclosure cell describes the examiner and the registration author by role, and the two limit sentences describe the examiner's separation from the author by role; two later changes, listed after the plain-terms entries, remove the harness word from the grader bullet and the reviewer disclosure cell. The verdict and every finding, witness and reason are otherwise unchanged.",
     "ACTUAL_READS.json": "The node member names the grader by role and model; inventory_changes.node records the change. Every read row is unchanged.",
-    "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models; limits[2] describes the uncopied configuration bodies in plain words.",
+    "RETENTION.json": "The reviewer and grader members and the historical grader workspace name the roles and models, and a later change names the reviewer member's examiner by role alone; limits[2] describes the uncopied configuration bodies in plain words.",
     "unchanged": "GRADING.json and the nine static grading inputs are byte-identical to the filing at dcf6bc8f01071fde76845f9088e3c036245c3a62."
   },
   "plain_terms_edition": {

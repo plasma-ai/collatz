@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T11:43:30Z
-updated: 2026-09-17T21:21:26Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # theory/spine_potential
@@ -252,7 +252,7 @@ every spread ladder, to three open conjuncts in the keyhole coordinate
 place 2 -- (G0-K), (G1-K), (G2P-K), with (DIV-K) their horn partition.
 The conjunction is the keyhole form of the conjecture; this row's
 proposition is the equivalence -- L315 re-coordinated, direction
-equivalent, the bridge an open obligation. Open, tier 0; no conjunct
+equivalent, the bridge an open obligation. Open, no tier; no conjunct
 asserted. Map: C/T.
 
 [[theory/spine_potential/L92_renormalized_value_identity/_index|L92_renormalized_value_identity/]]: L92 (renormalized value identity): along any Syracuse orbit the
@@ -308,10 +308,11 @@ leave live: a mechanism tracking the orbit's actual entry sequence within an
 explicit budget.
 
 **What stands.** The interface stratum is complete: L24 and L25 are proved by
-self-contained arguments with green machine evidence and are author-recorded
-(tier 0) -- the declarations named in their `lean:` fields exist in the Lean
-corpus and pass the axiom audit, and no independent whole-statement fidelity
-audit of either is retained. The three-front decomposition
+self-contained arguments with green machine evidence and stand at tier 1 on
+the refutation reviews filed under their `evidence/verify/` -- the
+declarations named in their `lean:` fields exist in the Lean corpus and pass
+the axiom audit, and tier 2 stays open because no independent whole-statement
+fidelity audit of either is retained. The three-front decomposition
 ([[theory/spine_potential/L315_reaching_one_iff_kills/_index|L315]]) is
 kernel-proved (`Collatz.L315.claim`) and holds at tier 2, its whole-statement
 fidelity audit and grade retained under its `evidence/verify/`, relating the

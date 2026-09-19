@@ -82,6 +82,27 @@ from `--pin`. Include specialized terms, such as an independent
 engine controls such as `--pin`, isolation flags, and resource caps through
 their actual CLI or configuration fields as well.
 
+### Prepare the review extraction
+
+The commissioner, or a preparer distinct from the reviewer, builds the
+extraction the reviewer will read, at the pinned revision, to the cut the
+neutral standard sets ([assignment item 3](../../wiki/verification.md)). Read
+each subject file with `git show COMMIT:PATH` and copy into the extraction: the
+`statement:` field with its Conventions and Scope paragraphs; the proof page;
+the evidence tree without `evidence/verify/` and without any evidence-index
+sentence that recounts an earlier review; each premise's `statement:` field and
+its row from `collatz/standing.md` at the pin. Leave out the card's Standing,
+Status, History and Roadmap text, its front-matter `status:` and `tier:`, and
+every other page. For a second cycle add the prior cycle's attack routes, which
+assignment item 7 names, and nothing else from the prior report. Mark every
+omission with one uniform marker (for example `[cut]`) that names neither the
+removed words nor their subject; a marker that names what it removed is a leak.
+Record the pin, the paths and the marker in a manifest beside the extraction.
+The reviewer's prompt names only the extraction and the allowed sources; it
+never names a rulings file, the card or the page. Have a second context check
+the extraction against the cut before launch; the checker reads the manifest,
+not the card.
+
 ## Compose the chain
 
 Every station keeps its core steps; each optional module has a keep-when test
@@ -294,9 +315,10 @@ Python, not the Collatz project's `uv run`; [[readiness]] specifies the checks.
 
 Before a new campaign, run the baseline full battery with
 `bash campaign/stations/STATION/scripts/validate.sh` for any station
-(`uv run --no-sync collatz gate --lean --strict`; the seven copies are
-identical). Inspect failures instead of sending each child to rediscover them. A
-gate that did no required work is not a successful baseline.
+(`uv run --no-sync collatz gate --path . --lean --strict` after the two
+campaign-wiki checks; the seven copies are identical). Inspect failures instead
+of sending each child to rediscover them. A gate that did no required work is
+not a successful baseline.
 
 Lean cache preparation is separate from Python setup. Any validation requiring
 Lean, including an initial commit without a matching validated-tree receipt,

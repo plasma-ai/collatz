@@ -42,16 +42,16 @@ enlarge that permission.
    standing and explanatory prose, regenerate affected views, and run relevant
    mathematical evidence after the last changes. Invoke the authorized local
    `fractal commit "short lowercase summary"`; its lint hook runs
-   `uv run --no-sync collatz gate --lean-if-changed --strict` in the prepared
-   target environment, after checking the campaign wiki. This commit battery
-   adds the Lean legs unless a valid receipt covers the prospective `lean/`
-   inputs, so do not duplicate it immediately beforehand. Use the station's
-   `test.sh` when validation is needed without a commit. Inspect the hook result
-   and any rewrites; resolve failures and rerun checks affected by subsequent
-   changes. `.pre-commit-config.yaml` excludes `.fractal/` from the formatting
-   hooks, so a hook never rewrites a node's seed files (`NODE.md`, steps,
-   `memory/`); a rewrite there is a configuration defect for the operator to
-   repair, not a change for the node to accept or decline. A no-op creates no
+   `uv run --no-sync collatz gate --path . --lean-if-changed --strict` in the
+   prepared target environment, after checking the campaign wiki. This commit
+   battery adds the Lean legs unless a valid receipt covers the prospective
+   `lean/` inputs, so do not duplicate it immediately beforehand. Use the
+   station's `test.sh` when validation is needed without a commit. Inspect the
+   hook result and any rewrites; resolve failures and rerun checks affected by
+   subsequent changes. `.pre-commit-config.yaml` excludes `.fractal/` from the
+   formatting hooks, so a hook never rewrites a node's seed files (`NODE.md`,
+   steps, `memory/`); a rewrite there is a configuration defect for the operator
+   to repair, not a change for the node to accept or decline. A no-op creates no
    new revision. An authority denial requires a permitted partial handoff, never
    a different commit tool or bypass flag. An authorized gate failure calls for
    repair within scope. Follow [[runtime]] before adoption into a public
@@ -117,16 +117,17 @@ pattern matches the checking shell's own command line and any other session
 whose arguments contain the word. Compare a Codex node's deployed configuration
 with its accepted pre-start configuration under the
 [stations README's project-trust rule](../stations/README.md), and investigate
-any other drift under the commissioned operating boundary. On every Codex node
-observed so far, Codex appended the project-trust stanza keyed to the clone root
-rather than the node's linked worktree; the comparison still accounts for it
-only when observed. A node whose reads are not fenced can open the installed
-Fractal source, for example to learn how its steps are priced or what its commit
-stages; a commission that wants reads kept inside the worktree says so. A failed
-step may be retrying or its loop may be starting another iteration. Confirm that
-the loop ended before using `start --continue`. Configured and served models are
-different facts: inspect available session attribution before claiming which
-model did the work, and disclose uncertainty.
+any other drift under the commissioned operating boundary. A Codex node may
+append the project-trust stanza keyed to the clone root (the Git main worktree
+that owns the node's linked worktree) rather than to the worktree itself; the
+comparison accounts for a clone-root key only when it is present. A node whose
+reads are not fenced can open the installed Fractal source, for example to learn
+how its steps are priced or what its commit stages; a commission that wants
+reads kept inside the worktree says so. A failed step may be retrying or its
+loop may be starting another iteration. Confirm that the loop ended before using
+`start --continue`. Configured and served models are different facts: inspect
+available session attribution before claiming which model did the work, and
+disclose uncertainty.
 
 ## Step failure and recovery
 
@@ -255,7 +256,7 @@ commit summary and checks on any transferred squash.
 
 ## Pause, stop, resume, and continue
 
-The current Fractal interface distinguishes these operations:
+Fractal distinguishes these operations:
 
 | Command                                             | Effect                                                                         |
 | --------------------------------------------------- | ------------------------------------------------------------------------------ |

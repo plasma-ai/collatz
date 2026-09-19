@@ -108,15 +108,19 @@ For a review seeking tier 1, the assignment contains:
    carries the `statement:` field with its Conventions and Scope paragraphs, the
    proof, the evidence excluding `evidence/verify/` and any evidence-index
    sentence recounting an earlier review, the premise statement fields and the
-   premises' standing rows, and nothing else; the card's own Standing, Status,
-   History and Roadmap text and its front-matter tier are outside the reviewer's
-   subject. The same cut applies when the subject is a problem page or a source
-   card: its statement, formulation and mathematical sections (proof and result
-   pages, evidence excluding `evidence/verify/`) travel; its status field,
-   Current assessment, standing, acceptance and review-report sentences do not.
-   A preserved snapshot may replace a historical revision that is no longer
-   available, provided its exact contents and relation to the original reviewed
-   subject remain explicit.
+   premises' standing rows, and nothing else beyond the second-cycle material
+   item 7 names; the card's own Standing, Status, History and Roadmap text and
+   its front-matter tier are outside the reviewer's subject. The commissioner,
+   or a preparer distinct from the reviewer, builds the extraction to this cut
+   and names its path in the assignment; the reviewer reads the supplied
+   extraction and does not archive card paths itself, since a card file carries
+   its own standing and tier. The same cut applies when the subject is a problem
+   page or a source card: its statement, formulation and mathematical sections
+   (proof and result pages, evidence excluding `evidence/verify/`) travel; its
+   status field, Current assessment, standing, acceptance and review-report
+   sentences do not. A preserved snapshot may replace a historical revision that
+   is no longer available, provided its exact contents and relation to the
+   original reviewed subject remain explicit.
 4. The complete audit checklist and report contract on this page, without a
    shortened substitute.
 5. The claim's durable verification home, normally `evidence/verify/`, and
@@ -309,6 +313,15 @@ is read at its filing. If a load-bearing premise later falls to tier 0 for want
 of a retained record rather than by refutation, the acceptance stays in force
 and the card discloses the premise's live standing; a grade written conditional
 on that premise's tier is governed by its condition.
+
+A grade whose condition names a change to the frozen bytes is read against what
+changed. A correction confined to reviewed bytes outside the `statement:` field,
+made exactly as the grade specifies and disclosed on the card as the place where
+the current text differs from the reviewed text, leaves the acceptance in force.
+Any change to the `statement:` field makes the repaired statement a new frozen
+subject: the record warrants no tier for it, the card stays author-recorded,
+discloses the repair and the grade's condition, and takes a tier only from a
+fresh blind review of the repaired statement.
 
 Distinguish a disproof of the frozen statement from a failure in its supplied
 proof. A missing hypothesis or unsupported inference defeats that argument; it

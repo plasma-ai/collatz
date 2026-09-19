@@ -27,8 +27,9 @@ The reviewed pages at it are preserved as plain files under
 path in `provenance.json` there.
 
 **Disposition.** The verifier verdict is refutation-failed and the report
-passed; the consumed premises L343(a)/(b) stand at tier 1 by the same
-filing's preceding grade, so the whole row holds at tier 1.
+passed; the consumed premises L343(a)/(b) stood at tier 1 at that filing by
+the same filing's preceding grade, so the whole row held at tier 1 then;
+L343, L533 and L547 read tier 0 in the live ledger.
 
 **Running it.** From this directory run `python main.py --quick` and
 `python main.py`.  The script uses exact integer or rational arithmetic on

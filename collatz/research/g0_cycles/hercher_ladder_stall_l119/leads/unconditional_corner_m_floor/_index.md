@@ -44,7 +44,7 @@ The point of the statement is not the number —
 [[theory/g0_cycles/L4_conditional_cycle_length_floor/_index|L4]] already carry
 \(m \ge 92\) at tier 0 — but its hypothesis list. This derivation consumes
 **only** [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]]'s cycle
-equation (tier 0), the \(+1\) run law, and \(\Theta\) computed at the cell.
+equation (tier 1), the \(+1\) run law, and \(\Theta\) computed at the cell.
 It does not consume:
 
 - the verification floor \(X_0 = 2^{71} - 1\) (C2);

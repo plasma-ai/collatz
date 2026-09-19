@@ -631,22 +631,35 @@ kept with its refutation and its remint
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]];
 L161's mathematical successor is
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]).
-Eight of them hold at tier 1 — an independent fresh-context verification
+Fourteen of them hold at tier 1 — an independent fresh-context verification
 standing — the bad-set structure and parity-word rows
 ([[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] and
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]), the
-regular-variation capacity package
-([[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]]),
-the preimage characterization
-([[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]]), the
+ancestry-graph structure and the odd-children rotation
+([[theory/g2_divergence/c1/L13_ancestry_graph_structure/_index|L13]] and
+[[theory/g2_divergence/c1/L14_odd_children_rotation/_index|L14]]), the
+preimage characterization
+([[theory/g2_divergence/c1/L12_preimage_characterization/_index|L12]]) and
+the ancestry-first decomposition
+([[theory/g2_divergence/c1/L55_ancestry_first_decomposition/_index|L55]]), the
 class-A statistics
 ([[theory/g2_divergence/b2/L32_class_a_statistics/_index|L32]]), the
+T-minus cycle-exclusion kill
+([[theory/g2_divergence/b2/L33_tminus_cycle_exclusion_kill/_index|L33]]) and
+the ghost-ray divergence
+([[theory/g2_divergence/b2/L34_ghost_ray_divergence/_index|L34]]), the
 DIV-CLOSE equivalence package
-([[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]])
-and the in-block dwell rigidity
-([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]]), these
-four on the refutation reviews filed under their `evidence/verify/`, and the
-anchor-coordinate boundedness equivalence
+([[theory/g2_divergence/div/L325_divclose_equivalence_package/_index|L325]]),
+the in-block dwell rigidity
+([[theory/g2_divergence/div/L329_inblock_dwell_rigidity/_index|L329]]) and
+the entry/crossing run ledger
+([[theory/g2_divergence/div/L330_entry_crossing_run_ledger/_index|L330]]),
+these twelve on the refutation reviews filed under their `evidence/verify/`,
+the regular-variation capacity package
+([[theory/g2_divergence/L585_regular_variation_capacity_package/_index|L585]])
+on its adopted verification record, whose fresh-context report and grading
+record are retained under its `evidence/verify/`, and the anchor-coordinate
+boundedness equivalence
 ([[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]];
 its graded fresh-context review is retained under its `evidence/verify/`,
 and its conditional acceptance is in force now that L325, the last of its
@@ -658,9 +671,9 @@ finite-word convergent completion
 ([[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]])
 and the explicit positive-density log-time theorem
 ([[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]),
-while one hundred thirty rows hold at tier 0: the six refuted rows
-L161, L416--L419 and L584 named above, and one hundred twenty-four
-author-recorded filings. Twenty-eight of the one hundred twenty-four have
+while one hundred twenty-four rows hold at tier 0: the six refuted rows
+L161, L416--L419 and L584 named above, and one hundred eighteen
+author-recorded filings. Twenty-eight of the one hundred eighteen have
 not been through the verification ceremony — the earlier filings
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],
@@ -685,14 +698,14 @@ the later filings
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] and
 [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]].
-The other ninety-six are proved rows that stand author-recorded:
-L11, L13--L16, L33--L36, L40, L49, L52--L58, L71, L81, L83, L87--L89,
-L95--L107, L113, L130--L133, L148--L152, L156, L162--L164, L169, L170,
-L172, L173, L180, L189--L192, L235--L237, L239, L240, L268--L271, L313,
-L326, L327, L330, L335, L338, L343, L348, L362, L363, L432--L441, L533,
+The other ninety are proved rows that stand author-recorded:
+L11, L15, L16, L35, L36, L40, L49, L52--L54, L56--L58, L71, L81, L83,
+L87--L89, L95--L107, L113, L130--L133, L148--L152, L156, L162--L164, L169,
+L170, L172, L173, L180, L189--L192, L235--L237, L239, L240, L268--L271,
+L313, L326, L327, L335, L338, L343, L348, L362, L363, L432--L441, L533,
 L534, L547, L548, L557, L561 and L562, whose cards describe an independent
 review of which no report, and no grade by a grader shown distinct from the
-author, is retained, until a record is filed. Eight of the ninety-six —
+author, is retained, until a record is filed. Eight of the ninety —
 L343, L533, L534, L547, L548, L557, L561 and L562 — read tier 1 at
 a9fa24a6a and are lowered for want of such a record.
 What stands, taken together: exact structure theory of the bad set

@@ -233,7 +233,7 @@ external computation cannot be the sign-consuming step.
 The condition on interface-fed class constructions is the pair-form
 theorem
 [[theory/wall/foundations/L586_recorded_transport_pair_form/_index|L586]] (tier
-0). On cycle-bearing components the recorded interface carries precisely
+1). On cycle-bearing components the recorded interface carries precisely
 the primitive component-word partition and the single global bit c;
 moreover (E, k, rho_w) reconstructs the full parity word. Conditional
 on L586, every **component-local** interface-fed class construction, and

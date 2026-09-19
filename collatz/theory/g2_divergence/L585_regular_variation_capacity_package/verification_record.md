@@ -3,7 +3,8 @@ name: theory/g2_divergence/L585_regular_variation_capacity_package/verification_
 desc: |
   Adopted candidate verification record for the four Theorem R clauses,
   including the N9 evidence defect and its filing-time repair, and the
-  root's non-author countersign that warrants the tier-1 assertion.
+  commissioning parent's non-author countersign that warrants the tier-1
+  assertion.
 tags: []
 sources: []
 created: 2026-07-29T00:00:00Z
@@ -41,8 +42,8 @@ vocabulary of its docstring edited under convention 9);
 `evidence/verify/main.py` is the mechanically specialized shared harness
 driver and does not change the frozen checks.
 
-The author and commissioning manager lie in the same chain, so any
-assertion above tier 0 belongs to the commissioning parent's countersign.
+The author's own chain commissioned and graded the review, so any assertion
+above tier 0 belongs to the commissioning parent's countersign.
 
 ## Commissioning parent's countersign (the tier-1 warrant)
 
@@ -57,11 +58,11 @@ record); the independence and seed-exclusion checks re-derived from the
 committed report (git-archive extraction at the frozen pin, no working-tree
 reads, structurally disjoint routes, cause-probed merge-base move, and no
 author communications); and a card-fidelity spot-check of clause 2a against the audited
-restatement. The countersign cures the author-equals-commissioning-manager
-defect, so the tree warrants tier 1 on clauses 2a–2d as stated, subject to
-the full card-to-report fidelity walk at the row edit — executed at that
-edit: all four clause statements on the card agree with the audited
-restatements in the commissioned report (2a spot-checked by the root; 2b's
-first-order coefficient and oscillatory-delta fence, 2c's resolvent
-identity and 2a-exclusion, 2d's two-clause gauge iff antichain-packing
-criterion walked at the edit).
+restatement. The countersign cures the defect that the author's own chain
+commissioned and graded the review, so the tree warrants tier 1 on clauses
+2a–2d as stated, subject to the full card-to-report fidelity walk at the row
+edit — executed at that edit: all four clause statements on the card agree
+with the audited restatements in the commissioned report (2a spot-checked by
+that non-author grader; 2b's first-order coefficient and oscillatory-delta
+fence, 2c's resolvent identity and 2a-exclusion, 2d's two-clause gauge iff
+antichain-packing criterion walked at the edit).

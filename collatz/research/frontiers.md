@@ -241,9 +241,10 @@ distinction; none clears the band or the remaining corner window.
 ## G1: no tower-horn divergence
 
 L527 uses the *tending* H1 horn, not mere unboundedness. L577, the
-anchor-clearance equivalence, is tier 1; L578–L580 (its financing cap,
-bounded-recycling exclusion, and bounded-bank S-unit exclusions) are tier 0;
-at a9fa24a6a they read tier 1. The anchor-clearance reduction supplies
+anchor-clearance equivalence, is tier 1; of L578–L580 (its financing cap,
+bounded-recycling exclusion, and bounded-bank S-unit exclusions), L579 is
+tier 1 on its filed review while L578 and L580 are tier 0; at a9fa24a6a all
+three read tier 1. The anchor-clearance reduction supplies
 the common coordinate bridge for the approaches
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_rate_path/_index|clearance rate]],
 [[research/spine_potential/g1_tower_kill_l527/routes/tape_path_map/_index|tape]],

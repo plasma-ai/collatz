@@ -39,9 +39,10 @@ calling `summary()` alone neither prints nor enforces a process verdict.
 ## Ledger contract
 
 `collatz ledger [--path <corpus root>] [--check]` regenerates the two generated
-views at the math root from claim `_index.md` frontmatter in one scan.
-`collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
-statement | area | status | tier | lean | link, sorted by id.
+views at the math root from claim `_index.md` frontmatter in one scan. `--path`
+takes the corpus root (`collatz/`), not the repository root the other commands
+take. `collatz/lemmas.md`, the ledger, carries one row per claim with columns id
+| statement | area | status | tier | lean | link, sorted by id.
 `collatz/standing.md`, the compact standing table, carries the same rows with
 columns id | claim | area | status | tier | lean, where the claim cell links the
 claim's readable name — the folder slug with its id dropped and its underscores

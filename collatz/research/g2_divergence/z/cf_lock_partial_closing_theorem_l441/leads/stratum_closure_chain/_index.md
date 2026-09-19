@@ -3,9 +3,9 @@ name: research/g2_divergence/z/cf_lock_partial_closing_theorem_l441/leads/stratu
 desc: |
   Open lead: four links in strict cost order close the width-L3
   zero-entropy stratum at both wall doors pricing it. Link 1, zero
-  cost: L363's m1 door owes verified grade on this claim, and the
-  recorded tier-1 warrant meets it -- the composed canonical-core
-  closure is statement work only. Link 2, compute: (R-a)'s
+  cost: L363's m1 door owes verified grade on this claim, which
+  reads tier 0 in the live ledger, so the debt stands; once paid,
+  the closure is statement work only. Link 2, compute: (R-a)'s
   sufficient form re-run over L188's 202-term ladder. Link 3,
   mathematics: (R-b) at absolute F0 from L381's SEP plus Slater
   timing. Link 4: L328 meets pinch_pipeline's reopening ask.
@@ -29,18 +29,20 @@ pricing this face moved by one chain.
 
 **The observation.** Four links, ordered by what each costs.
 
-*Link 1 — zero cost, an uncashed door condition.* The
+*Link 1 — zero cost, a door condition not yet met.* The
 [[research/g2_divergence/z/rotation_constant_budget_l363/doors/m1_general_pair_debt/_index|m1_general_pair_debt
 door of L363 prices the composed canonical-core closure as verification debt —
 "what is owed is verified grade on that claim, not a derivation" — and itself
-records the grade as standing and uncashed]]: this claim's standing prose
-carries the tier-1 warrant (an independent fresh-context refutation attempt
-re-derived Lemma S, Lemma D, and Theorem L in full, exact per-scale sweep
-included, and failed to refute), which is exactly the condition the door
-names. The composed per-scale canonical-core closure — no integral T-orbit
-with window values <= 2^b0 walks the canonical word's shifted window, every
-b0, at rungs the A = 3 additive availability serves — is therefore mintable
-with zero new mathematics:
+records that grade as still owed]]: this claim's standing prose carried a
+tier-1 warrant until a9fa24a6a (2026-09-17) lowered it and reads tier 0 in
+the live ledger (an independent fresh-context refutation attempt re-derived
+Lemma S, Lemma D, and Theorem L in full, exact per-scale sweep included, and
+failed to refute, but left only its harness in the tree and no graded
+report), so the condition the door names is not yet met. The composed
+per-scale canonical-core closure — no integral T-orbit with window values
+<= 2^b0 walks the canonical word's shifted window, every b0, at rungs the
+A = 3 additive availability serves — is mintable with zero new mathematics
+once that grade is on record:
 [[theory/g2_divergence/z/L363_rotation_constant_budget/_index|L363 supplies the
 constants side, the rotation-constant budget at A = 3 strict]], this claim
 supplies the lemma package ([_proof.md](../../../../../../theory/g2_divergence/z/L441_cf_lock_partial_closing_theorem/_proof.md)), and
@@ -146,15 +148,15 @@ acyclicity this claim's verification recorded, and L363 already consumes L328
 as the budget's effectivity companion — no edge flows back.
 
 **What would upgrade it.** Four recorded upgrades, one per link, in the cost
-order: (1) mint the composed canonical-core closure as its own claim citing
-this claim's recorded warrant — statement work only, and the minted row owes
-its own grade; (2) run the (R-a) exact-integer ladder sweep over L188's 202
-rungs and record the served scales; (3) derive the SEP-based absolute-F0
-defect bound at general gamma and test it against the 12-cell battery; (4)
-file the re-pricing note on L321's pinch_pipeline door recording that its
-named remaining cost is discharged by the chain. Any single link landing
-files as its own claim or note and sharpens this lead; link 3 landing
-promotes the chain from possibility to closure.
+order: (1) once this claim's verified grade is on record, mint the composed
+canonical-core closure as its own claim citing it — statement work only, and
+the minted row owes its own grade; (2) run the (R-a) exact-integer ladder
+sweep over L188's 202 rungs and record the served scales; (3) derive the
+SEP-based absolute-F0 defect bound at general gamma and test it against the
+12-cell battery; (4) file the re-pricing note on L321's pinch_pipeline door
+recording that its named remaining cost is discharged by the chain. Any
+single link landing files as its own claim or note and sharpens this lead;
+link 3 landing promotes the chain from possibility to closure.
 
 **Fence.** Navigation and possibility only: nothing here moves standing,
 asserts a tier beyond what the cited pages record, mints the closure, or

@@ -219,13 +219,13 @@ gap a surviving candidate must occupy.
 Property 1 has a ready harness. "Conclusion changes under the twin
 flip" is, in the wall's coordinates, the c-swap consumption test
 [[theory/wall/wallb/excursion/L333_consumption_battery/_index|L333]] holds
-at tier 1 as a machine-decidable property -- a flip detector and an
-invariance detector with planted cross-fed controls, plus the
-cleaning-shift table showing the sign datum cannot be normalized
-away -- and that battery's roadmap asks for exactly this candidate
-stream: any proposed sign-read runs both harnesses before it earns
-theory investment. A candidate here files its twin-oddness through
-the battery before it is believed.
+at tier 0 in the live ledger as a machine-decidable property -- a flip
+detector and an invariance detector with planted cross-fed controls,
+plus the cleaning-shift table showing the sign datum cannot be
+normalized away -- and that battery's roadmap asks for exactly this
+candidate stream: any proposed sign-read runs both harnesses before it
+earns theory investment. A candidate here files its twin-oddness
+through the battery before it is believed.
 
 **Relation to the dead route.** The
 [[research/g0_cycles/necklace_gcd_package_l337/routes/critical_hecke_mahler_cocycle/_index|critical_hecke_mahler_cocycle]]

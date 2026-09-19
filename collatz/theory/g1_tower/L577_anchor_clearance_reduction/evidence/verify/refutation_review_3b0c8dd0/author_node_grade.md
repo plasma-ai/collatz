@@ -24,17 +24,17 @@ for the review at subject revision
 node's grade of the reviewer's report -- "L577 PASSED/refutation-failed" --
 recorded here as **void**: the node that wrote it authored L577 and commissioned
 the reviewer, so it is neither a distinct grader nor a non-author, and it grades
-nothing. The operative grade is the root seat's countersign (`countersign.md`).
-The page is kept because it fixes what the reviewer was given: the five rows of
-the commissioned batch in dependency order, the freeze pin, the tripwire on
-L577(C)/(D), and the freeze procedure. The reviewer's node is named by role and
-the model harness by role; the source path above brackets the author's node's
-name as its role. Reduced on filing per wiki/verification.md: bookkeeping,
-message identifiers, launch commands and run logs removed; the reviewed
-subject, attacks, findings, verdict and independence facts are unchanged. The
-page's original front matter and its budget, launch and configuration lines
-were the author's node's operational notes; they warranted nothing and are not
-copied.
+nothing. The operative grade is the parent node's non-author grader's
+countersign (`countersign.md`). The page is kept because it fixes what the
+reviewer was given: the five rows of the commissioned batch in dependency order,
+the freeze pin, the tripwire on L577(C)/(D), and the freeze procedure. The
+reviewer's node is named by role and the model harness by role; the source path
+above brackets the author's node's name as its role. Reduced on filing per
+wiki/verification.md: bookkeeping, message identifiers, launch commands and run
+logs removed; the reviewed subject, attacks, findings, verdict and independence
+facts are unchanged. The page's original front matter and its budget, launch and
+configuration lines were the author's node's operational notes; they warranted
+nothing and are not copied.
 
 ***
 

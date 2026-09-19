@@ -4,11 +4,11 @@ desc: |
   L583's verification lane: report.md retains subject 2 of the batch
   cycle at pin bfee10d3 (refuted-as-stated on the pre-remint L584
   statement, core surviving); the sealed six-claim cycle at pin
-  a2bc488a supplies the subject-(a) verdict record and its
-  two legs — independent_exact.py, the disjoint Stern-Brocot
-  recomputation that reproduces the entering points 67/490/24737, and
-  mutation_gate.py, the executed mutation showing the page's exact
-  entering-point evidence is printed but not exit-determining.
+  a2bc488a supplies the subject-(a) verdict record and its two legs:
+  independent_exact.py, the disjoint Stern-Brocot recomputation
+  reproducing the entering points 67/490/24737, and mutation_gate.py,
+  the mutation showing the page's entering-point evidence is printed
+  but not exit-determining.
 tags: []
 sources: []
 created: 2026-08-05T05:52:10Z

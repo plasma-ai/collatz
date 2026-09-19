@@ -44,14 +44,14 @@ Bohm-Sontacchi divisibility toward a global moving-target gcd bound.
 ## The chain
 
 1. **Held — [[theory/g0_cycles/L1_cycle_bijection/_index|L1]], the cycle
-   bijection (tier 0).** Positive charter-map cycles and shortcut-T
+   bijection (tier 1).** Positive charter-map cycles and shortcut-T
    cycles determine each other with odd elements preserved and the
    trivial cycle corresponding, so excluding every nontrivial shortcut
    cycle proves exactly L526 and, through L315, supplies the G0
    conjunct. No stepwise orbit identity across the two maps is
    inferred.
 2. **Held — [[theory/g0_cycles/L2_cycle_equation_admissibility/_index|L2]],
-   the exact cycle equation (tier 0).** Every positive T-cycle supplies
+   the exact cycle equation (tier 1).** Every positive T-cycle supplies
    positive integers A, K, an admissible word w, and
    x_0 (2^A - 3^K) = rho(w) with 2^A - 3^K > 0. A global proof that
    gcd(rho(w), 2^A - 3^K) < 2^A - 3^K for every nontrivial cycle-shaped

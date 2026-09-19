@@ -2,14 +2,13 @@
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads/ledger_census_power_saving
 desc: |
   Lead: the per-window census upgrades the FORCED convergent ledger
-  from exponent 1 to a power saving — sum (2^{N_j}/3^{D_j})^s <
-  infinity for every s > 138/139 (sharp Chernoff exponent) on every
-  divergent positive T-orbit. Carried by MASTER (L10 and L115 both read
-  tier 1) and FLOOR (tier 2) only, no L647 bank consumed; no band-lock at
-  any c < 139/138.
-  Strongest consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely —
-  L565's CONCLUSION with no L565 hypothesis, retiring its financing
-  schema. Tier 0; c = 2 survives, no kill language.
+  from exponent 1 to a power saving, sum (2^{N_j}/3^{D_j})^s < infinity
+  for every s > 138/139 (sharp Chernoff exponent) on every divergent
+  positive T-orbit, carried by MASTER (L10 and L115, tier 1) and FLOOR
+  (tier 2) only, no L647 bank consumed; no band-lock at any
+  c < 139/138. Consequence: sum_j j R_j 2^{-j} <= 3.43e8 absolutely,
+  L565's CONCLUSION with no L565 hypothesis. Tier 0; c = 2 survives,
+  no kill language.
 tags: []
 sources: []
 status: open

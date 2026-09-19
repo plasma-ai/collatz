@@ -249,9 +249,10 @@ the text before the (e) display repair is retained under
 (subject revision `c4f6a0b77`; verdict refutation-failed; grade PASS with
 tier 1 asserted for the reviewed text conditional on the display repair,
 which was made at the `4b32b39b7` landing and is declared in the statement
-notes); under the frozen-statement rule that record left this card
-author-recorded until the repaired statement was reviewed afresh, which the
-record above is. The earlier fresh-context harness retained under
+notes); under the frozen-statement rule (`wiki/verification.md`, Grading
+and claim standing) that record left this card author-recorded until the
+repaired statement was reviewed afresh, which the record above is. The
+earlier fresh-context harness retained under
 [[theory/g2_divergence/div/L330_entry_crossing_run_ledger/evidence/verify/_index|evidence/verify/]]
 (`main.py`) is a leg without a report and confers no tier. No Lean
 declaration exists for this claim in this tree; tier 2 is not in question.

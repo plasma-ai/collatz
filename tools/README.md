@@ -233,6 +233,9 @@ Run the suite from the repository root:
 uv run --no-sync python -m pytest
 ```
 
+The suite drives the generated pre-push hook through real pushes, so it needs
+`git-lfs` on `PATH`, as a clone does.
+
 The root `tests/` mirrors the shared package and holds repository-wide tests.
 Root pytest discovery is limited to `tests/` and `tools/`, including package
 doctests. Mathematical evidence and campaign scripts are not collected. The

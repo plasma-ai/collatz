@@ -11,7 +11,7 @@ tags: []
 sources: []
 status: open
 created: 2026-07-23T18:05:00Z
-updated: 2026-09-12T00:50:34Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/g0_cycles/corner_slice_2e58_l369/doors/full_window
@@ -24,13 +24,12 @@ integer counts rather than Haar densities.
 
 [[research/g0_cycles/corner_slice_2e58_l369/doors/full_window/two_crossing_band_kill|two_crossing_band_kill]]: Lead (worked instance, tier 0): explicit forty-cylinder family in
 every corner-cell band, excluded whole by one closed-form
-exact-integer certificate consuming the second crossing, zero members
-scanned. Demonstrated at r = 20 (heights inside (2^60, 2^62) above
-the cell floor): forty periodic classes kill
-171,492,287,507 / 537,027,836,109 first-order candidates, periodic
-density 327/1024. L718's complete finite depth-two event shows this
-family is 37.89% of all firing candidates and 77.09% of the additional
-candidates caught beyond depth one.
+exact-integer certificate consuming the second crossing, no member
+scanned. At r = 20 (heights in (2^60, 2^62) above the cell floor)
+the forty classes kill 171,492,287,507 of 537,027,836,109
+first-order candidates, periodic density 327/1024; by L718's finite
+depth-two count they are 37.89% of all firing candidates and 77.09%
+of those caught beyond depth one.
 
 ***
 

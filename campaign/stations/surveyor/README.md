@@ -82,7 +82,7 @@ changing it:
 
 ```sh
 fractal init --agent codex
-fractal node config set local=true
+fractal node config set local=true clone_dirs=lean/.lake
 fractal node config get local
 ```
 
@@ -123,10 +123,10 @@ preflight, authorized limits, and supervised start.
 column-zero `pin:` line, which Fractal validates at init: the value must be a
 commit sha that resolves, and init fails without it because the template gives
 `pin` no default. The pin does not choose the worktree's checkout: the child
-starts at its ordinary base, and PREPARE extracts only the pinned allowed paths
-with `git archive`. Check the commissioned instruction and environment sources
-as well as the subject; template selection does not select the child's
-repository guidance revision.
+starts at its ordinary base, and PREPARE reads the commission's prepared
+extraction, whose stated revision must match the pin. Check the commissioned
+instruction and environment sources as well as the subject; template selection
+does not select the child's repository guidance revision.
 
 The preset already sets `sync: false` and zero child caps, so `--no-sync` only
 makes the isolation explicit in the launch record. `--blind` and `--sealed`

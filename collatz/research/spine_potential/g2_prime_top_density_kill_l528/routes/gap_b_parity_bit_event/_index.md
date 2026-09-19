@@ -13,14 +13,14 @@ tags: []
 sources: []
 status: open
 created: 2026-07-31T15:25:00Z
-updated: 2026-09-18T11:45:00Z
+updated: 2026-09-19T01:07:53Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/_index|..]]
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the route's green gate. util/ carries the primary exact probes for (T3b)–(T16), including T16's deposit-ledger and post-verification repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five discriminating witnesses. Every driver takes an explicit scratch output destination; committed outputs carry no evidentiary weight.
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/gap_b_parity_bit_event/evidence/_index|evidence/]]: main.py is the green gate. util/ carries the primary exact probes for (T3b)-(T16), including T16's deposit-ledger and post-verification repair drivers with five mutation teeth, beside the corner-reduction bank's 14-tooth run_mutations battery for (T11)-(T13). verify/t16_salvage/ is the shared-nothing exact cylinder/carry/forecast and reduced-value audit with five discriminating witnesses. Every driver takes a scratch output destination; committed outputs carry no evidentiary weight.
 
 ***
 

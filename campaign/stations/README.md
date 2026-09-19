@@ -28,10 +28,9 @@ shares a result, closes a gap, or completes an iteration.
 Each station requires one string named `commission`. Supply it as a top-level
 key in a private TOML values file, without a `[values]` header. It states the
 actual target, context and input paths, write scope, resources, delegation and
-commit authority, and useful completion condition. A node that needs a scope
-clarification writes it to the parent's inbox with `fractal radio send --parent`
-and continues or stops with a stated limitation; no user-input tool is answered
-in a headless run. A review commission also specifies its exact frozen subject,
+commit authority, and useful completion condition. Scope questions travel the
+clarification route in the charter's Rules block; the commission names the
+parent contact. A review commission also specifies its exact frozen subject,
 allowed reads, private output path, review scope, and independence exclusions.
 See the [verification contract](../../wiki/verification.md).
 
@@ -165,9 +164,11 @@ accounted for when observed: both files must parse as TOML, the original bytes
 must remain an intact prefix, and the only new parsed leaf must be
 `projects."<inspected project root>".trust_level = "trusted"`. Match the literal
 inspected project key; do not substitute a worktree path or symlink spelling.
-Every other parsed value must match. Verify effective routing, effort, features,
-approval policy and caps against the accepted launch: project trust can enable
-project-local settings, as described in the
+`<inspected project root>` is the clone root, the Git main worktree that owns
+the node's linked worktree; an append keyed to any other path is drift to
+investigate. Every other parsed value must match. Verify effective routing,
+effort, features, approval policy and caps against the accepted launch: project
+trust can enable project-local settings, as described in the
 [reference](https://learn.chatgpt.com/docs/config-file/config-reference).
 
 Keep the before/after hashes and observed difference privately. Do not assume

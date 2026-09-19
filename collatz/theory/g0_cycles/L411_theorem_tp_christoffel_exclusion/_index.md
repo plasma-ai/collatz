@@ -274,7 +274,7 @@ the two-block Christoffel concatenations]].
   settle the "floor-free" clause, which no argument supports; use
   one letter for the word length and one for the exponent; and
   reconsider the label THEOREM on an open statement.
-- [ ] The grade's condition 4 on the consumer pages:
+- [x] The grade's condition 4 on the consumer pages:
   `theory/wall/_index.md` and the Halbeisen-Hungerbuhler 1997
   library card describe TP as open, not as a theorem or a result
   with a disposition; the chapter index row follows this card's

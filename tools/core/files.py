@@ -102,11 +102,11 @@ def readable_files(root: pathlib.Path) -> list[pathlib.Path]:
 def reaches_precommit(name: str) -> bool:
     """Return whether a root-relative path can reach the pre-commit hooks.
 
-    Mirrors the top-level exclude of ``.pre-commit-config.yaml`` so a
-    mutating leg hands every covered working file to ``pre-commit run
-    --files`` and nothing the configuration drops whole: the mathematics
-    wiki is excluded entirely, and under ``lean/`` only the shell scripts
-    in ``lean/scripts/`` are checked (shfmt and shellcheck). The
+    Mirrors the ``collatz/`` and ``lean/`` parts of the top-level exclude
+    of ``.pre-commit-config.yaml`` so a mutating leg hands every covered
+    working file to ``pre-commit run --files``: the mathematics wiki is
+    excluded entirely, and under ``lean/`` only the shell scripts in
+    ``lean/scripts/`` are checked (shfmt and shellcheck). The
     configuration applies its own per-hook filters to what is handed over.
     """
     # the mathematics wiki never reaches a hook
