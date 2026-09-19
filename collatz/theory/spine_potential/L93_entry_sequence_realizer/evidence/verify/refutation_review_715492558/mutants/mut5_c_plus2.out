@@ -1,0 +1,6 @@
+V1 class battery: PASS (43 (3,1)-words + cousin words)
+V2/V3 transport + exact divergence: PASS
+grounding (odd units, periodic v-words, P=1 collapse): PASS
+realizer demos (exact entries/exits, edge case): PASS
+mutation falsifiability: PASS
+L93 evidence: ALL CHECKS PASS

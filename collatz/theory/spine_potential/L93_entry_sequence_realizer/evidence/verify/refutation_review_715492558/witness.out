@@ -1,0 +1,35 @@
+INF-depth cases under the statement's hypotheses (expanding, n_0 > 0): 20
+   (3, -1, (1,), (3,), 0, 1, Fraction(1, 1))
+   (3, -1, (1, 2), (3,), 0, 5, Fraction(5, 1))
+   (3, -1, (2, 1), (3,), 0, 7, Fraction(7, 1))
+   (3, -1, (1, 1, 1, 2, 1, 1, 4), (3,), 0, 17, Fraction(17, 1))
+   (5, -3, (1,), (3,), 0, 1, Fraction(1, 1))
+   (5, -3, (2,), (3,), 0, 3, Fraction(3, 1))
+   (5, -3, (2, 2), (3,), 0, 3, Fraction(3, 1))
+   (-3, 1, (1, 2), (3,), 0, 1, Fraction(1, 1))
+   (-3, -1, (2, 1), (3,), 0, 1, Fraction(1, 1))
+   (3, -5, (1,), (3,), 0, 5, Fraction(5, 1))
+   (3, -5, (1, 2), (3,), 1, 25, Fraction(25, 1))
+   (3, -5, (2, 1), (3,), 2, 35, Fraction(35, 1))
+   (3, -5, (1, 1, 1, 2, 1, 1, 4), (3,), 0, 85, Fraction(85, 1))
+   (-5, 3, (1, 3), (3,), 0, 1, Fraction(1, 1))
+   (3, -3, (1,), (3,), 0, 3, Fraction(3, 1))
+   (3, -3, (1, 2), (3,), 0, 15, Fraction(15, 1))
+   (3, -3, (2, 1), (3,), 1, 21, Fraction(21, 1))
+   (3, -3, (2, 1), (2, 3), 0, 53, Fraction(21, 1))
+   (3, -3, (1, 1, 1, 2, 1, 1, 4), (3,), 0, 51, Fraction(51, 1))
+   (9, -7, (1,), (3,), 0, 1, Fraction(1, 1))
+
+witness: Syr_{3,-1}, V=(1), sigma=1, expanding 3>2; d=(3,) -> m= [3] U= [1, 1, 1]
+  exact-U class: 1 mod 16 ; least positive member n_0 = 1
+  x_W = b/(2^{v_1}-a) = 1 ; Syr(1) = (1, Fraction(1, 1))
+  brute-force realizers of U among odd n < 2*mod: [1, 17]
+  x_{p_1} - x_W = 0 -> v2 is INF/undefined
+  next member n_0 = 17: depth 4 >= m sigma + 1 = 4
+
+N=2, (3,-1), V=(1,2), d=(5,9): members with x_{p_2} = x_W among k in [-2000,2000): []
+  2-adic/rational preimage n_inf of x_W along prefix [1, 2, 1, 2, 2] = 533/81 (integer? False )
+
+d=(0,4) on (3,1), V=(1,2): m = [0, 2] U = [2, 1, 2, 1, 2] p = [0, 1] q = [0, 5] -> p_1 == q_1: True
+  entries: [1, 7] exits: [1] (entry_1 exact m_1 sigma + v_1 = 1; exit_1 = v_1 = 1; both at block 0)
+  ceil(-5/3) = -1 -> V^{negative} is undefined; 'depths' must be read as non-negative integers

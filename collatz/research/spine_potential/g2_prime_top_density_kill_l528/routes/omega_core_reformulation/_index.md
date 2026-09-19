@@ -38,7 +38,9 @@ L528. Bridge obligation, both directions priced:
   depth for ~(3/5)m steps (each T-step consumes one digit); a pd point of
   depth <= V forces v2(T^k x + 1) <= V + (2/3)k; with
   [[theory/g1_tower/L521_lock_pinch_package/_index|L521]](e)'s depth-rate ceiling
-  (tier 0), an integer y approaching a shallow pd point beyond scale
+  (tier 1, on the acceptance record under its card's
+  `evidence/verify/refutation_review_715492558/`), an integer y
+  approaching a shallow pd point beyond scale
   m ≈ V + 2 + 20.4(log2 y + 1 + eta~) is itself pd or its orbit spikes to
   depth > V + (2/5)(m − V − 2) within ≈ 12.24(log2 y + 1 + eta~) steps —
   ramp structure, L396's CARRY terrain. The margin 5/3 − L3 > 0 is

@@ -43,10 +43,10 @@ statement: |
   offset); and no realizability claim is made for words above the
   threshold
 status: proved
-tier: 0
+tier: 1
 depends_on: [L63]
 created: 2026-07-23T20:20:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-09-19T01:35:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion
@@ -129,9 +129,78 @@ falsifiable on manufactured data in both the k_p = 0 and k_p >= 1
 branches. The limits in (ii)-(iii) are calculus with no
 computational content to certify; the evidence page says exactly
 what is and is not machine-checked.
-Author-recorded (tier 0); this card asserts no tier of its own. An
-independent refutation-charge whole-claim review of this claim is retained
-under
+Tier 1 on a filed record: the statement field in its bounded-offset fence
+form, the body's Conventions and Fence paragraphs, `_proof.md`,
+`evidence/_index.md` and `evidence/main.py` at revision `715492558`
+survived an independent fresh-context refutation-charge whole-claim review
+(reviewer: fresh-context session, Claude Fable 5.1; `report.md`; verdict
+**refutation-failed**; fifteen attacks, eight findings, none load-bearing),
+graded **PASS** by a separately spawned fresh-context grader (Claude Fable
+5.1; `grade.md`), distinct from author and reviewer, whose grade states:
+"This grade is that acceptance for the frozen statement of L111 at
+715492558: the `statement:` field in its bounded-offset fence form, the
+Conventions and Fence paragraphs, `_proof.md`, `evidence/_index.md` and
+`evidence/main.py` as read. The card records tier 1 citing this grade and
+the report, names the reviewer and grader by role and model, and asserts no
+tier of its own." The record -- report, grade, the reviewer's two legs and
+planted-control driver with their outputs, seven planted controls filed as
+diffs beside the reviewer's outputs, and the grader's third-route check --
+is retained under
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_715492558/_index|evidence/verify/refutation_review_715492558/]],
+whose filing page names the subject revision and paths, the reviewer and
+the grader by role and model, the grade's four conditions and the
+dependency rows as read and as live; this card records the tier citing that
+grade and the report, asserts no tier of its own, and the filing supplies
+none. The review ran fifteen attacks -- (i) re-derived on both branches and
+reproduced on data by a structurally different exact-rational chain
+(identity, packing bound, C(k)^6 <= 20 k), a counterexample search over
+every n_0 <= 20000 at every cut to the first repeated value (1,834,637
+distinct-value cuts, no failure; the display failing on every orbit once a
+value repeats), the liminf step and the rational pivot of (ii), the
+golden-mean identification, the (iii) examples, the (iv) extension and the
+fence arithmetic, an unbounded-offset threshold word excluded by (i) for
+every n_0 and a bounded-offset word spared exactly at the statement's n_0
+threshold, the evidence rerun, seven planted controls (each caught) and
+the edge cases -- and the grader re-derived (i)-(iv) and the fence against
+L63's statement, reran the evidence, the legs and the controls, checked
+display (i) itself in the log domain at all 215,066 distinct-value cuts of
+every n_0 <= 3000 by a third route (minimum slack exactly 1/2 nat, on the
+k_p = 0 branch), and confirmed the witness named below. The eight findings,
+none load-bearing and none applied, are recorded on the record page and as
+a Roadmap item here: evidence leg 3 (k_p <= p) has no failing input from
+its own data (Finding 1); (iii)'s example parameters admit vacuous
+instances, the logarithm base is unspecified (natural log, shared with L63,
+is the reading the subject supports, and no standard base makes a sentence
+false) and the fence's one-sided formula also admits words above the line
+(Findings 2, 4, 7, each a statement edit if made); (iv)'s extension is a
+restatement (Finding 5); the rides cannot discriminate the constants 1/2
+and 1/6 (Finding 6); the evidence's `tools` import needs `typer`
+(Finding 8). The current statement field, Conventions and Fence paragraphs,
+`_proof.md`, `evidence/_index.md` (outside its `verify/` row) and
+`evidence/main.py` are the reviewed text at `715492558`, byte-identical:
+`git diff 715492558` on this folder shows only this card's `tier:` line,
+`updated:` stamp, Standing and Roadmap; the description, standing prose,
+two record link rows and `updated:` stamp of `evidence/verify/_index.md`;
+the `verify/` row and `updated:` stamp of `evidence/_index.md`; the
+description, one citation, one pointer sentence and `updated:` stamp of the
+earlier record's page; and the added record; any edit to those bytes, the
+wording repairs above included, is a new frozen statement that record does
+not warrant, disclosed here when made (the grade's condition 3). The
+acceptance rests on L63, consumed as the record reads it (clauses (i),
+(ii) with its distinctness parenthetical, and (iv)), at tier 1 with no
+stale mark in the live ledger at this landing (the ledger at `800657389`,
+the tip this filing builds on, regenerated at this landing), as at
+`715492558`; the grade is written conditional on that tier (its
+condition 1), and under `wiki/verification.md` "Grading and claim standing"
+a grade written conditional on a premise's tier is governed by its
+condition: if L63 later falls to tier 0 for want of a retained record
+rather than by refutation, the acceptance stays in force and this card
+discloses L63's live standing; a refutation of L63 would make L111 stale.
+L29 is cited in the proof's (iv) as terrain and consumed by no step;
+`depends_on: [L63]` is accurate (the grade's ruling). The reviewer
+disclosed no exposure; the grade rules "independence holds; no exposure to
+rule on". The earlier graded review of the text before the (iv) fence
+repair is retained under
 [[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_4b32b39b7/_index|evidence/verify/refutation_review_4b32b39b7/]]:
 at subject revision 4b32b39b7 (the statement field with the body's
 Conventions paragraph, `_proof.md`, `evidence/_index.md` and
@@ -153,56 +222,61 @@ evidence modes, the reviewer's checks and the five planted controls, graded
 the report **PASS**, and asserted tier 1 for the reviewed text, to be
 recorded on the card only under its condition 1: the fence sentence
 repaired to its bounded-offset form at filing and the difference disclosed
-here. The repair is made at this landing. The statement field differs from
-the reviewed text at 4b32b39b7 by exactly the (iv) fence sentence, which
+here. The repair was made at that filing. The statement field differs from
+the text reviewed at 4b32b39b7 by exactly the (iv) fence sentence, which
 read "a word with liminf exactly -1/(6 log 6) is NOT excluded (the
-n_0-dependent constant absorbs any fixed offset)" and now states that a
-word whose discrepancy stays within a bounded offset of the threshold line,
-D_p(w) >= -(1/(6 log 6)) log p - K for some constant K, is not excluded,
-since for every n_0 with (log n_0 + 1/2)/log 6 >= K the floor (i) is
-satisfied by D_p(w) at every p >= 1; `_proof.md` differs from the reviewed
+n_0-dependent constant absorbs any fixed offset)" and since that filing
+states that a word whose discrepancy stays within a bounded offset of the
+threshold line, D_p(w) >= -(1/(6 log 6)) log p - K for some constant K, is
+not excluded, since for every n_0 with (log n_0 + 1/2)/log 6 >= K the floor
+(i) is satisfied by D_p(w) at every p >= 1; `_proof.md` differs from that
 text by exactly the matching repair of its (iv) fence paragraph, whose
 conclusion "no word-intrinsic contradiction arises at liminf exactly
--1/(6 log 6) from this bound alone" now carries the same bounded-offset
-scope, with (i)-(iii) and the (iv) extension as reviewed. The universal
-reading of the reviewed sentence is false: the golden-mean word with
-k_p = floor(alpha p - T log(p + 10) - sqrt(log(p + 10)) + 2),
+-1/(6 log 6) from this bound alone" carries the same bounded-offset scope,
+with (i)-(iii) and the (iv) extension as reviewed there. The universal
+reading of the sentence reviewed at 4b32b39b7 is false: the golden-mean
+word with k_p = floor(alpha p - T log(p + 10) - sqrt(log(p + 10)) + 2),
 T = 1/(6 log 6), has liminf D_p(w)/log p exactly -T, yet
 D_p(w) + T log p <= 2 - sqrt(log(p + 10)) -> -inf, so (i) excludes it for
-every n_0 (the report's Finding 1, confirmed by the grade's independent
-derivation; exact failing cuts n_0 = 4 at p = 1000 and n_0 = 20 at
-p = 10^7). Under the frozen-statement rule (a repaired statement is a new
-frozen statement that the record of the reviewed text does not warrant at
-any tier, as on L330's record at c4f6a0b77) this card stays author-recorded
-until a fresh blind refutation-charge review of the repaired statement is
-filed; the grade's tier-1 assertion is recorded on the record page and is
-not adopted here. Findings 2-6 (the (iv) extension vacuous as an
-enlargement; L29 cited as terrain and not consumed, `depends_on: [L63]`
-accurate; (iii)'s "every word" and the c > 0 of the -c p example; the data
-legs not exercising the log p term, which the teeth probes do; the `tools`
-import chain's `typer` requirement) are observations recorded on the record
-page, none applied. L63 is consumed as the record reads it (clauses (i),
-(ii) with its distinctness parenthetical, and (iv)) and reads proved, tier
-1 with no stale mark in the live ledger at this landing, meeting the
-grade's condition 4. An earlier fresh-context refutation review of this
-card -- its attack legs were Beatty word families with gamma < alpha,
-at-threshold floor-rider absorption, and 2-adic minimal-realizer lifting to
-depth 2048, where the cycle word (001)^m realizes its minimum at n_0 = 4
-with the floor violated there, witnessing that the distinct-values
-hypothesis of (iv) is load-bearing -- is not this record: no record of it
-(revision, scope, verdict, grade) is retained, and it confers no tier.
+every n_0 (that report's Finding 1, confirmed by that grade's independent
+derivation and again by the grader at 715492558; exact failing cuts n_0 = 4
+at p = 1000 and n_0 = 20 at p = 10^7). Under the frozen-statement rule
+(`wiki/verification.md`, Grading and claim standing) that record warranted
+no tier for the repaired statement: its tier-1 assertion was recorded on
+that record page and not adopted, and the card stayed author-recorded until
+the fresh blind review at 715492558 of the repaired statement, which now
+supplies the tier. That review's Findings 2-6 (the (iv) extension vacuous
+as an enlargement; L29 cited as terrain and not consumed,
+`depends_on: [L63]` accurate; (iii)'s "every word" and the c > 0 of the
+-c p example; the data legs not exercising the log p term, which the teeth
+probes do; the `tools` import chain's `typer` requirement) are observations
+recorded on that record page, none applied.
 
 ## Roadmap
 
-- [ ] Tier 1: a fresh blind refutation-charge review of the statement as
-  it now stands (the (iv) fence sentence in its bounded-offset form),
-  under the verification contract, with its report (subject revision,
-  paths, scope, verdict, independence section, parts (a)-(e)) and a
-  distinct grader's grade retained under `evidence/verify/`. The graded
-  review at 4b32b39b7 under `evidence/verify/refutation_review_4b32b39b7/`
-  (verdict refutation-failed; grade PASS, tier 1 conditional on the
-  repair made at that filing) covers the reviewed text, not the repaired
-  statement.
+- [x] Tier 1: filed at `evidence/verify/refutation_review_715492558/` --
+  the fresh blind refutation-charge review of the statement in its
+  bounded-offset fence form: the subject revision and paths, the
+  fresh-context reviewer's report with its restatement, fifteen attacks
+  and verdict refutation-failed, two legs, the planted-control driver and
+  seven planted controls filed as diffs with their outputs, the grader's
+  third-route check, and the grade PASS by a grader distinct from author
+  and reviewer, the tier-1 acceptance of the statement as repaired. The
+  graded review at 4b32b39b7 under
+  `evidence/verify/refutation_review_4b32b39b7/` (verdict
+  refutation-failed; grade PASS, tier 1 conditional on the repair made at
+  that filing) covers the text before the repair.
+- [ ] The review's findings at 715492558, recorded and not applied:
+  Findings 2, 4 and 7 are statement wording (the example parameters
+  0 < c <= alpha and 0 < eps < 1 in (iii); the logarithm base; the
+  one-sided fence formula against "stays within a bounded offset"), each
+  an edit to the statement field that refreezes the statement and needs
+  its own review, disclosed in Standing when made; Findings 1 and 8 are
+  evidence edits (a failing input for leg 3, or dropping it; naming
+  `typer` on the evidence page), each a disclosed post-review difference
+  if made; Findings 3, 5 and 6 are observations (the ambiguity of "cannot
+  be sharpened to equality"; the (iv) extension a restatement; the rides'
+  slack of about 50 against the constants). None affects the acceptance.
 - [x] Machine evidence green in quick and full modes; the evidence page
   says exactly what is and is not machine-checked.
 

@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ planted/planted_lp6.py
+@@ -349,7 +349,7 @@
+                 p31 *= 3 * x + 1
+             vend = v(xs[N_ + 1])
+             ok = ok and ((1 << (vend + N_ + 1)) * p3
+-                         <= 2 * xs[0] * 3 ** O * p31)
++                         <= xs[0] * 3 ** O * p31)
+             n += 1
+     checker.check(
+         f"LP6 clause (e) ceiling 2^(v_end + N) prod(3x_j) <= "

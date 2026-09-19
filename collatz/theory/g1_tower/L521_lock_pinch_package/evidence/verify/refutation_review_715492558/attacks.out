@@ -1,0 +1,42 @@
+A0: LP0 certificates, exact, with what each certifies
+  [ok] 3^3 < 2^5  <=>  L3 - 1 < 2/3
+  [ok] 10^4 < 3^4 2^7  <=>  delta*_3 > 4/7
+    372^24 < 2^39 123^24 is True; 372/123 = 124/41 exactly: True
+    delta*_41 = 0.626314; 8/13 = 0.615385; 1/L3 = 0.630930
+    the certificate is EQUIVALENT to delta*_41 > 8/13 (an upper bound on log2(124/41)); it does not certify delta*_41 < 1/L3, which is 124 > 123.
+  [ok] 372^24 < 2^39 123^24 certifies delta*_41 > 8/13 (label says < 1/L3)
+  [ok] upper bound 372^24 < 2^m 123^24 can never certify delta*_41 < 1/L3
+A1: LOCK and C_s >= 0 with equality case, x in 1..2^17
+  [ok] LOCK + C_s >= 0 on 1..2^17
+  [ok] LOCK equality set is exactly {2^t - 1}
+  [ok] C_s = 0 iff x_s = 1 (2x = 2^v iff x = 1)
+A2: IDENTITY, (a), (e) on random windows incl. even starts, N in {0,1}, cycle
+  [ok] IDENTITY exact on 10300 random windows
+  [ok] (a) floor at B = min odd and smaller B
+  [ok] (e) integer ceiling display
+  [ok] (e) log form
+  [ok] (a) control: B = min odd + 2 breaks the floor on some window
+A3: (d) funded ==> 39-pinch, drop bound; unfunded pairs exist
+  [ok] (d) 39-pinch on 7142 funded random windows (9338 unfunded skipped)
+  [ok] (d) exact drop bound b^13 2^5 >= a^8 2^{5 v(a)} on funded windows
+    min slack of Delta + (5/13) C_s over funded windows: 0.000000 (>= 0)
+    a = 2^5-1: C_s = 0.9542; smallest funded b gives Delta = 3.1280 vs bound -(5/13) C_s = -0.3670  (Delta >= 0 here: funding a deep start needs a value climb, drop bound is not the binding side)
+    a = 2^10-1: C_s = 0.9986; smallest funded b gives Delta = 6.2500 vs bound -(5/13) C_s = -0.3841  (Delta >= 0 here: funding a deep start needs a value climb, drop bound is not the binding side)
+    a = 2^20-1: C_s = 1.0000; smallest funded b gives Delta = 12.5000 vs bound -(5/13) C_s = -0.3846  (Delta >= 0 here: funding a deep start needs a value climb, drop bound is not the binding side)
+A4: D3 attained; forward-search D3 with certified stop vs backward bracket
+  [ok] forward D3 == backward certified D3 on 1972 orbit points
+  [ok] pd(1) and not pd(2): D3(1) = 3 = 3v(1); D3(2) = 1 != 0
+  [ok] pd anchor ==> 3 Delta v <= 2N (definition unpacked)
+A5: necessity witness 2^20 - 1, 250 T-steps
+    O = 128, N = 250, O/N = 0.5120, 1/L3 - 1/10 = 0.5309, min odd = 1, first index of 1 = 117, eta~ = 28.125
+  [ok] 2^20-1: 250-step prefix is an eps=1/10 dip with min odd point 1
+    density at N = 20000: 0.50015 (-> 1/2); permanent-dip range eps < 0.1309
+  [ok] first 20 prefixes have density 1 (not dips): only the full prefix is claimed
+A6: (e) 'strictly tighter at scale' and 'rate <= L3 - 1 + o(1)' on the trivial cycle
+    from x_s = 1, N = 4000: (e) bound / N = 0.7925; pd cap 2/3 = 0.6667; eta~/N = 0.2075; actual Delta v / N = 0.00000
+  [ok] (e) bound is NOT tighter than 2N/3 at scale on the trivial cycle (gloss needs eta~ = o(N))
+    x_s = 2 -> 1: Delta v = 1, N = 1, rho = 1, density = 0, (1 + rho)/L3 = 1.262; per-window reading of the forcing sentence fails; display: Delta v <= C_s + (0 - 1) + 0 = 1 holds with equality
+A7: eta~_N vs the L63(ii) packing bound (1/2 + (1/6) ln O)/ln 2 on windows with distinct odd points
+  [ok] packing bound holds on repeat-free windows (exact rational + log form)
+
+no reviewer check failed []

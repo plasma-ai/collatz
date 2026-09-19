@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -59,7 +59,7 @@
+             n, e = n // 2, e + 1
+         else:
+             odds.append(n)
+-            n, k = 3 * n + 1, k + 1
++            n, k = (3 * n + 1) // 2, k + 1
+     return out
+ 
+ 

@@ -1,0 +1,15 @@
+1. 20 < e^3 < 21 exactly: True
+2. (i) in the log domain, n0 <= 3000: 215066 distinct-value cuts, min slack = 0.500000 nats at (n0,p,k,e)=(2, 1, 0, 1)  [sixth-power ratio e^(6*slack) = 20.086]
+   after a value repeat the display fails within 5000 steps for every n0 <= 300: True []
+3. Standing witness golden-mean to p = 2*10^5: True ; k_0 = 0
+   p=10^1: D_p=  -0.8685  D_p/ln p= -0.3772  offset below line= 0.6543  (sqrt(ln(p+10))-2=-0.2692)
+   p=10^2: D_p=  -0.6853  D_p/ln p= -0.1488  offset below line= 0.2569  (sqrt(ln(p+10))-2= 0.1681)
+   p=10^3: D_p=  -1.8528  D_p/ln p= -0.2682  offset below line= 1.2103  (sqrt(ln(p+10))-2= 0.6302)
+   p=10^4: D_p=  -2.5281  D_p/ln p= -0.2745  offset below line= 1.6713  (sqrt(ln(p+10))-2= 1.0350)
+   p=10^5: D_p=  -3.2807  D_p/ln p= -0.2850  offset below line= 2.2098  (sqrt(ln(p+10))-2= 1.3931)
+   p=10^6: D_p=  -3.8072  D_p/ln p= -0.2756  offset below line= 2.5221  (sqrt(ln(p+10))-2= 1.7169)
+   p=10^7: D_p=  -4.0723  D_p/ln p= -0.2527  offset below line= 2.5731  (sqrt(ln(p+10))-2= 2.0147)
+   (i) at n0=4, p=1000: D_p=-1.8528 vs bound -1.6953: VIOLATED (as the card states)
+   (i) at n0=20, p=10000000: D_p=-4.0723 vs bound -3.4503: VIOLATED (as the card states)
+4. C(k)^6 <= (4/3)^6 k exactly for k <= 2000 (max at k=1): True []
+FAILS: none

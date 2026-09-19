@@ -1,0 +1,30 @@
+w_thr golden-mean: True
+  p=      10 D_p=  -1.8685 D_p/ln p= -0.8115 offset below line =  1.6543 (target sqrt(ln p)=1.5174)
+  p=     100 D_p=  -2.6853 D_p/ln p= -0.5831 offset below line =  2.2569 (target sqrt(ln p)=2.1460)
+  p=    1000 D_p=  -3.8528 D_p/ln p= -0.5578 offset below line =  3.2103 (target sqrt(ln p)=2.6283)
+  p=   10000 D_p=  -4.5281 D_p/ln p= -0.4916 offset below line =  3.6713 (target sqrt(ln p)=3.0349)
+  p=  100000 D_p=  -5.2807 D_p/ln p= -0.4587 offset below line =  4.2098 (target sqrt(ln p)=3.3931)
+  p= 1000000 D_p=  -5.8072 D_p/ln p= -0.4203 offset below line =  4.5221 (target sqrt(ln p)=3.7169)
+  p= 2000000 D_p=  -5.6145 D_p/ln p= -0.3870 offset below line =  4.2649 (target sqrt(ln p)=3.8090)
+  -T = -0.0930184377585412
+  (i) with n0=1: first failing p = 1
+  (i) with n0=10^6: first failing p = None
+  (i) with n0=10^50: first failing p = None
+  (i) with n0=10^300: first failing p = None
+w_bdd golden-mean; max offset below line over p<=PMAX: K=1.0000 (bounded)
+  fence n0 condition: ln n0 >= K ln6 - 1/2 = 1.2918 -> n0 >= 3.639
+  (i) with n0=1: first failing p = 1
+  (i) with n0=2: first failing p = 2
+  (i) with n0=3: first failing p = 8
+  (i) with n0=5: first failing p = None
+  (i) with n0=8: first failing p = None
+  (i) with n0=20: first failing p = None
+  (i) with n0=100: first failing p = None
+every golden-mean word of length <= 12 is a charter itinerary prefix of a positive integer: True
+  w_thr[:40] realized by n0=131235904: True
+  w_bdd[:40] realized by n0=24536708: True
+  -c p (c=0.1): ratio at p=10^3, 10^6, 10^9 = [-14.476, -7238.241, -4825494.243]
+  -p/ln p: ratio at p=10^3, 10^6, 10^9 = [-20.957, -5239.214, -2328539.469]
+  -p^0.1: ratio at p=10^3, 10^6, 10^9 = [-0.289, -0.288, -0.383]
+  -(ln p)^2: ratio at p=10^3, 10^6, 10^9 = [-6.908, -13.816, -20.723]
+  D_p >= -alpha p always (k_p >= 0); alpha = 0.3868528072345416 so -c p needs 0 < c <= alpha and -p^eps needs eps < 1 to be a word profile

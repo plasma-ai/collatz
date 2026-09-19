@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -100,7 +100,7 @@
+             all(floor_in_p_certified(n0, c) for c in data if c[0] >= 1))
+         checker.check(
+             f"insertion step k_p <= p at every cut, n0={n0}",
+-            all(c[1] <= c[0] for c in data))
++            all(c[1] <= c[0] - 1 for c in data))
+ 
+     # leg 4: teeth probes on manufactured non-orbit data, one per branch
+     checker.check(

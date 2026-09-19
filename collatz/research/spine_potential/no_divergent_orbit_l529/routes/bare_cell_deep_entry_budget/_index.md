@@ -36,9 +36,10 @@ restatement) remains to be made.
 Composition note: the three readings that share `1/(log2 3 − 1)` are not
 independent — they are one budget read three ways. The archimedean growth
 budget is exact and already held (L31(i)–(ii) log accounting, tier 1;
-L521's IDENTITY, tier 0; L11's affine-block mechanism, tier 0), and each
-reading spends it against a different 2-adic demand: entry depth here,
-block divisibility on
+L521's IDENTITY, tier 1 on the acceptance record under its card's
+`evidence/verify/refutation_review_715492558/`; L11's affine-block
+mechanism, tier 0), and each reading spends it against a different
+2-adic demand: entry depth here, block divisibility on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/repetition_length_rigidity/_index|repetition_length_rigidity]],
 factor coincidence on
 [[research/spine_potential/g2_prime_top_density_kill_l528/leads/escape_time_complexity_floor/_index|escape_time_complexity_floor]].
@@ -59,7 +60,7 @@ debt is statement recovery. Every reading consistent with the recorded
 descriptors is payable on the bare divergent set:
 
 - **(R1) Height floor.** `2^{a_k} <= T^k(n)+1`, equality iff Mersenne — the
-  LOCK, carried at tier 0 on
+  LOCK, carried at tier 1 on
   [[theory/g1_tower/L521_lock_pinch_package/_index|L521]] with the entry reading
   in its (d2) clause. Hypotheses: positivity + integrality only.
 - **(R2) Entry time bound.** From D3-totality (L194), `3·a_k <= 2k + D3(x_0)`

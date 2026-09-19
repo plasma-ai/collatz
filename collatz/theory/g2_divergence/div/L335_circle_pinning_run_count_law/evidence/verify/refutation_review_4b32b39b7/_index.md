@@ -1,17 +1,17 @@
 ---
 name: theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4b32b39b7
 desc: |
-  Independent refutation-charge whole-claim review of L335 at subject
-  revision 4b32b39b7: the reviewer's report (verdict refuted-as-stated,
-  narrowly, on the closing sentence of clause (f), whose exponent j^{1+eps}
-  is false as worded; seven findings) with its checks and seven planted
-  controls, and the separate grader's grade (PASS; no tier asserted) with
-  its spot-check, both by fresh-context sessions; the (f) repair the grade
-  specifies is made at filing and the card stays author-recorded.
+  Independent refutation-charge whole-claim review of L335 at 4b32b39b7:
+  the reviewer's report (verdict refuted-as-stated, narrowly, on the
+  closing sentence of clause (f), whose exponent j^{1+eps} is false as
+  worded; seven findings) with its checks and seven planted controls, and
+  the separate grader's grade (PASS; no tier asserted) with its spot-check,
+  both by fresh-context sessions; after the (f) repair at that filing the
+  card stayed author-recorded until the review at 715492558.
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-09-19T01:30:00Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_4b32b39b7
@@ -133,13 +133,17 @@ which now reads "the capacity-order trivial cap gives terms growing linearly
 the uniform-in-j comparison argument inserted in (c) (Finding 2), both as
 condition 2 specifies (Reviewed bytes and the repairs, below). The card stays
 author-recorded (tier 0): the verdict on the reviewed text warrants none, and
-under the frozen-statement rule a repaired statement is a new frozen statement
-that this record does not warrant at any tier. The card cites this record,
-asserts no tier and owes a fresh whole-statement refutation-charge review of
-the repaired statement, graded by a distinct grader, which may include this
-report's attacks as the explicit second-cycle exception and should require
-structurally different ones (the grade's condition 3); that review is its
-Roadmap's first item.
+under the frozen-statement rule (`wiki/verification.md`, Grading and claim
+standing) a repaired statement is a new frozen statement that this record does
+not warrant at any tier. The card cites this record, asserts no tier and owes
+a fresh whole-statement refutation-charge review of the repaired statement,
+graded by a distinct grader, which may include this report's attacks as the
+explicit second-cycle exception and should require structurally different
+ones (the grade's condition 3); that review is its Roadmap's first item. That
+review is filed beside this folder under
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/refutation_review_715492558/_index|refutation_review_715492558/]]
+(subject revision `715492558`; verdict refutation-failed; grade PASS, tier 1
+asserted), the record the card's tier 1 cites.
 
 **Findings.** Seven, as the report numbers them. (1) Medium; a disproof of
 one statement sentence, load-bearing for itself only, not for the criterion or

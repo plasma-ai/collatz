@@ -1,0 +1,11 @@
+--- a/collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
++++ b/collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
+@@ -86,7 +86,7 @@
+ 
+ 
+ def gamma_of(j):
+-    return Fraction(2 ** (j + 2) - 1, 3)
++    return Fraction(2 ** (j + 2) - 2, 3)
+ 
+ 
+ def e_min(length):

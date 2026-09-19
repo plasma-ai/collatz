@@ -631,7 +631,7 @@ kept with its refutation and its remint
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]];
 L161's mathematical successor is
 [[theory/g2_divergence/b1/L173_canonical_pessimal_fence/_index|L173]]).
-Fourteen of them hold at tier 1 — an independent fresh-context verification
+Fifteen of them hold at tier 1 — an independent fresh-context verification
 standing — the bad-set structure and parity-word rows
 ([[theory/g2_divergence/b1/L9_bad_set_structure/_index|L9]] and
 [[theory/g2_divergence/b1/L10_parity_words_above_floor/_index|L10]]), the
@@ -663,7 +663,11 @@ boundedness equivalence
 ([[theory/g2_divergence/div/L647_anchor_coordinate_boundedness_equivalence/_index|L647]];
 its graded fresh-context review is retained under its `evidence/verify/`,
 and its conditional acceptance is in force now that L325, the last of its
-premises to read tier 0, stands at tier 1),
+premises to read tier 0, stands at tier 1), and the circle-pinning run-count law
+([[theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index|L335]];
+its graded fresh-context review of the statement repaired after its first
+review is retained under its `evidence/verify/` as
+`refutation_review_715492558/`),
 and three hold at tier 2 — a kernel proof with an independent
 whole-statement fidelity audit — the offset-sum telescope
 ([[theory/g2_divergence/c1/L153_offset_sum_telescope/_index|L153]]), the
@@ -671,9 +675,9 @@ finite-word convergent completion
 ([[theory/g2_divergence/div/L582_finite_word_convergent_completion/_index|L582]])
 and the explicit positive-density log-time theorem
 ([[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715]]),
-while one hundred twenty-four rows hold at tier 0: the six refuted rows
-L161, L416--L419 and L584 named above, and one hundred eighteen
-author-recorded filings. Twenty-eight of the one hundred eighteen have
+while one hundred twenty-three rows hold at tier 0: the six refuted rows
+L161, L416--L419 and L584 named above, and one hundred seventeen
+author-recorded filings. Twenty-eight of the one hundred seventeen have
 not been through the verification ceremony — the earlier filings
 [[theory/g2_divergence/b1/L82_sharpened_cycle_window/_index|L82]],
 [[theory/g2_divergence/gf/L174_hankel_first_order_cap/_index|L174]],
@@ -698,14 +702,14 @@ the later filings
 [[theory/g2_divergence/z/L583_canonical_word_values_form_all_scale/_index|L583]],
 [[theory/g2_divergence/div/L651_ks_ledger_power_saving/_index|L651]] and
 [[theory/g2_divergence/kl/L716_sw_positive_density_second_basin/_index|L716]].
-The other ninety are proved rows that stand author-recorded:
+The other eighty-nine are proved rows that stand author-recorded:
 L11, L15, L16, L35, L36, L40, L49, L52--L54, L56--L58, L71, L81, L83,
 L87--L89, L95--L107, L113, L130--L133, L148--L152, L156, L162--L164, L169,
 L170, L172, L173, L180, L189--L192, L235--L237, L239, L240, L268--L271,
-L313, L326, L327, L335, L338, L343, L348, L362, L363, L432--L441, L533,
+L313, L326, L327, L338, L343, L348, L362, L363, L432--L441, L533,
 L534, L547, L548, L557, L561 and L562, whose cards describe an independent
 review of which no report, and no grade by a grader shown distinct from the
-author, is retained, until a record is filed. Eight of the ninety —
+author, is retained, until a record is filed. Eight of the eighty-nine —
 L343, L533, L534, L547, L548, L557, L561 and L562 — read tier 1 at
 a9fa24a6a and are lowered for want of such a record.
 What stands, taken together: exact structure theory of the bad set

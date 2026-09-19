@@ -3,15 +3,15 @@ name: theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation
 desc: |
   Independent refutation-charge whole-claim review of L111 at 4b32b39b7:
   the reviewer's report (verdict refutation-failed; six findings, none a
-  disproof, one a precision defect in the (iv) fence sentence, with an
-  explicit witness word) with its checks and five planted controls, and the
-  separate grader's grade (PASS; tier 1 for the reviewed text, conditional
-  on the fence repair) with its spot-check, both by fresh-context sessions;
-  the repair is made at filing and the card stays author-recorded.
+  disproof, one a precision defect in the (iv) fence sentence) with its
+  checks and five planted controls, and the separate grader's grade (PASS;
+  tier 1 for the reviewed text, conditional on the fence repair) with its
+  spot-check, both by fresh-context sessions; after the repair at that
+  filing the card stayed author-recorded until the review at 715492558.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-18T22:31:09Z
+updated: 2026-09-19T01:35:00Z
 ---
 
 # theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_4b32b39b7
@@ -121,16 +121,19 @@ not in question: L111 has no Lean declaration.
 statement field and the proof's matching paragraph is repaired to the same
 scope, exactly as the grade's condition 1 specifies, the branch of that
 condition the grade puts first. The card nevertheless stays author-recorded
-(tier 0): under the frozen-statement rule (applied on L330's record at
-`c4f6a0b77`), a repaired statement is a new frozen statement that the record
-of the reviewed text does not by itself warrant at any tier, and the
+(tier 0): under the frozen-statement rule (`wiki/verification.md`, Grading
+and claim standing), a repaired statement is a new frozen statement that the
+record of the reviewed text does not by itself warrant at any tier, and the
 statement field now differs from the reviewed bytes. This record is the
 graded review of the reviewed text; the grade's tier-1 assertion is recorded
 here and is not adopted by the card, which asserts no tier and owes a fresh
 blind refutation-charge review of the repaired statement, its Roadmap's first
 item. The grade's condition 4 is met in fact: the live `collatz/standing.md`
 at this filing reads L63 proved, tier 1, with no stale mark, as at
-`4b32b39b7`.
+`4b32b39b7`. The fresh blind review of the repaired statement is filed under
+[[theory/wall/drift/L111_superlog_crash_exclusion/evidence/verify/refutation_review_715492558/_index|refutation_review_715492558/]]
+(subject revision `715492558`; verdict refutation-failed; grade PASS, tier 1
+asserted), the record the card's tier 1 cites.
 
 **Findings.** Six, as the report numbers them. (1) Medium, statement
 precision, not load-bearing, error in the safe direction: the (iv) fence

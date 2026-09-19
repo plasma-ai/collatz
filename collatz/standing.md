@@ -120,7 +120,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L108 | [denominator realization](theory/models_computation/L108_denominator_realization/_index.md) | models_computation | proved | 0 |  |
 | L109 | [all degrees annotation kill](theory/models_computation/L109_all_degrees_annotation_kill/_index.md) | models_computation | proved | 0 |  |
 | L110 | [deep arrival dictionary](theory/wall/foundations/L110_deep_arrival_dictionary/_index.md) | wall | proved | 0 |  |
-| L111 | [superlog crash exclusion](theory/wall/drift/L111_superlog_crash_exclusion/_index.md) | wall | proved | 0 |  |
+| L111 | [superlog crash exclusion](theory/wall/drift/L111_superlog_crash_exclusion/_index.md) | wall | proved | 1 |  |
 | L112 | [germ channel lockin](theory/spine_potential/L112_germ_channel_lockin/_index.md) | spine_potential | proved | 0 |  |
 | L113 | [level3 density barrier](theory/g2_divergence/realization/L113_level3_density_barrier/_index.md) | g2_divergence | proved | 0 |  |
 | L114 | [carry language nonregular](theory/models_computation/L114_carry_language_nonregular/_index.md) | models_computation | proved | 0 |  |
@@ -327,7 +327,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L332 | [theorem aw anchored depth law](theory/wall/wallb/connector/L332_theorem_aw_anchored_depth_law/_index.md) | wall | proved | 0 |  |
 | L333 | [consumption battery](theory/wall/wallb/excursion/L333_consumption_battery/_index.md) | wall | proved | 0 |  |
 | L334 | [theorem dl deep horn ladder](theory/wall/wallb/connector/L334_theorem_dl_deep_horn_ladder/_index.md) | wall | proved | 0 |  |
-| L335 | [circle pinning run count law](theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md) | g2_divergence | proved | 0 |  |
+| L335 | [circle pinning run count law](theory/g2_divergence/div/L335_circle_pinning_run_count_law/_index.md) | g2_divergence | proved | 1 |  |
 | L336 | [theorem uc undercut ledger](theory/wall/wallb/connector/L336_theorem_uc_undercut_ledger/_index.md) | wall | proved | 0 |  |
 | L337 | [necklace gcd package](theory/g0_cycles/L337_necklace_gcd_package/_index.md) | g0_cycles | proved | 0 |  |
 | L338 | [two sided cylinder calculus](theory/g2_divergence/div/L338_two_sided_cylinder_calculus/_index.md) | g2_divergence | proved | 0 |  |
@@ -388,7 +388,7 @@ One row per claim, generated from claim `_index.md` frontmatter. The ledger `lem
 | L496 | [first dip automata](theory/models_computation/L496_first_dip_automata/_index.md) | models_computation | proved | 1 |  |
 | L497 | [m3 survival growth floor](theory/models_computation/L497_m3_survival_growth_floor/_index.md) | models_computation | proved | 1 |  |
 | L498 | [m3 survival upper bound](theory/models_computation/L498_m3_survival_upper_bound/_index.md) | models_computation | proved | 1 |  |
-| L521 | [lock pinch package](theory/g1_tower/L521_lock_pinch_package/_index.md) | g1_tower | proved | 0 |  |
+| L521 | [lock pinch package](theory/g1_tower/L521_lock_pinch_package/_index.md) | g1_tower | proved | 1 |  |
 | L526 | [no nontrivial t cycles](theory/spine_potential/L526_no_nontrivial_t_cycles/_index.md) | spine_potential | open |  | `Collatz.L526.statement` |
 | L527 | [g1 tower kill](theory/spine_potential/L527_g1_tower_kill/_index.md) | spine_potential | open |  | `Collatz.L527.statement` |
 | L528 | [g2 prime top density kill](theory/spine_potential/L528_g2_prime_top_density_kill/_index.md) | spine_potential | open |  | `Collatz.L528.statement` |

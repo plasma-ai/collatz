@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-24T00:17:02Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-09-19T02:29:57Z
 ---
 
 # theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence
@@ -19,13 +19,14 @@ updated: 2026-09-18T22:10:39Z
 
 [[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py|main.py]]: ...
 
-[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify/]]: Independent verification records for L335: main.py, the harness of an
-earlier fresh-context adversarial review, kept as a leg without a
-report (it confers no tier), and refutation_review_4b32b39b7/, the
-graded refutation-charge whole-claim review at subject revision
-4b32b39b7 (verdict refuted-as-stated, narrowly, on the closing sentence
-of clause (f); grade PASS, no tier asserted); the (f) repair the grade
-specifies is made at filing and the card stays author-recorded.
+[[theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/verify/_index|verify/]]: Independent verification records for L335: refutation_review_715492558/,
+the graded review of the repaired statement (verdict refutation-failed;
+grade PASS, the tier-1 acceptance the card cites; clause (g)
+uncertified); refutation_review_4b32b39b7/, the earlier graded review
+before the (f) repair (verdict refuted-as-stated on the (f) closing
+sentence; grade PASS, no tier; the repair made at its filing); and
+main.py, an earlier review's harness kept as a leg without a report (no
+tier).
 
 ***
 

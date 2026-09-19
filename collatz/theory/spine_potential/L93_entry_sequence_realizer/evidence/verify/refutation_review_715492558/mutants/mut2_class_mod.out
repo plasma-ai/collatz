@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<work folder>/mut2_class_mod.py", line 386, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<work folder>/mut2_class_mod.py", line 371, in main
+    n_words = leg_v1(quick)
+  File "<work folder>/mut2_class_mod.py", line 262, in leg_v1
+    assert r == rc, (w, r, rc)
+           ^^^^^^^
+AssertionError: ([1], 3, 1)

@@ -170,14 +170,17 @@ PASS grade was recorded inside the author's own working context, which the
 verification law does not count as a grade, and a later booking-fidelity
 countersign of the L578/L579/L580 bookings (tracked `REPORT.md` at commit
 33c41b925) returned countersign-defect on this card and made no tier move.
-Independently of the record, the acceptance would not be in force today:
-the load-bearing premise L521 reads tier 0 in the live ledger (lowered by
+Independently of the record, the four declared premises L577, L521, L134
+and L29 read tier 1 in the live ledger: the load-bearing premise L521 reads
+tier 1 again on the refutation review filed under its card at
+`evidence/verify/refutation_review_715492558/` (lowered to tier 0 by
 5155ab64 for want of a retained record of its own; at the pin it read
-tier 1), so even a retained PASS grade would leave the row author-recorded
-until it returns to tier at least 1; L134 and L29, lowered with it, read
-tier 1 again, their review records filed under their cards at
+tier 1), and L134 and L29, lowered with it, read tier 1 again, their review
+records filed under their cards at
 `evidence/verify/refutation_review_4b32b39b7/` and
-`evidence/verify/refutation_review_cf5c9132f/`. The card directory was
+`evidence/verify/refutation_review_cf5c9132f/`; what keeps this row
+author-recorded is the absence of a retained record of its own, not a
+premise's standing. The card directory was
 byte-identical to that pin at booking; the statement field now differs from
 the pinned text by one spelling change only (the American spelling of
 "realizing").
@@ -243,7 +246,9 @@ second bound. Both facts live as bar rationale on the rank-1 door.
   an independent fresh-context refutation review of the repaired statement
   naming its subject revision, paths and verdict, graded PASS by a separate
   grader, with the premises L577, L521, L134 and L29 reading tier at least
-  1 at filing (L521 reads tier 0 in the live ledger).
+  1 at filing (L521 read tier 0 in the live ledger from 5155ab64 until the
+  refutation review at 715492558 was filed under its card; all four read
+  tier 1 in the live ledger).
 - [ ] Spend the budget against the surviving face: the density-adequate
   g ≡ 1 regime, where E_n = 1 meets the budget with room and the residual
   obstruction is the coset demand (L428's object) — the door's gap, not this

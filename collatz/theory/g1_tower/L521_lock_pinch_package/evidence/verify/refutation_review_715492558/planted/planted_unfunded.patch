@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ planted/planted_unfunded.py
+@@ -311,7 +311,7 @@
+             for a, b in zip(pds, pds[stride:]):
+                 s_, k_ = xs[a], xs[b]
+                 n_pairs += 1
+-                if phi_pd_ge(k_, s_):
++                if True:
+                     n_funded += 1
+                     ok = ok and (k_ ** 24 * (k_ + 1) ** 15
+                                  >= s_ ** 24 * (1 << (15 * v(s_))))

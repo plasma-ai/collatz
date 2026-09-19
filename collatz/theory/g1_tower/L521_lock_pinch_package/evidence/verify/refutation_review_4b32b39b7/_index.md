@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:05:00Z
-updated: 2026-09-18T21:05:00Z
+updated: 2026-09-19T01:30:00Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_4b32b39b7
@@ -148,10 +148,14 @@ Roadmap's first open item. The (e) forcing sentence (finding 7) and the LP0
 certificate label in `evidence/main.py` (finding 11) are as reviewed: the
 first needs the author's choice of liminf wording beyond the grade's words,
 and the second is an edit to the evidence program; both stand on the
-Roadmap with the grade's sketch. The grade's sixth condition is met in
-fact: the live `collatz/standing.md` at this filing reads L29 proved, tier
-1, and L63 proved, tier 1, neither with a stale mark, as at `4b32b39b7` and
-as the grader read them at `13fd3be16`.
+Roadmap with the grade's sketch. The grade's sixth condition is met in fact:
+the live `collatz/standing.md` at this filing reads L29 proved, tier 1, and
+L63 proved, tier 1, neither with a stale mark, as at `4b32b39b7` and as the
+grader read them at `13fd3be16`. The fresh refutation-charge review of the
+repaired statement is filed beside this folder under
+[[theory/g1_tower/L521_lock_pinch_package/evidence/verify/refutation_review_715492558/_index|refutation_review_715492558/]]
+(subject revision `715492558`; verdict refutation-failed; grade PASS, tier 1
+asserted), the record the card's tier 1 cites.
 
 **Findings.** Eleven, as the report numbers them. (1) Major for the clause,
 load-bearing for the frozen text of [d1] only: the missing hypothesis

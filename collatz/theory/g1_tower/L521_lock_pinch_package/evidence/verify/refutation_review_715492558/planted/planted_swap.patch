@@ -1,0 +1,20 @@
+--- evidence/main.py
++++ planted/planted_swap.py
+@@ -313,7 +313,7 @@
+                 n_pairs += 1
+                 if phi_pd_ge(k_, s_):
+                     n_funded += 1
+-                    ok = ok and (k_ ** 24 * (k_ + 1) ** 15
++                    ok = ok and (k_ ** 15 * (k_ + 1) ** 24
+                                  >= s_ ** 24 * (1 << (15 * v(s_))))
+         if pds:
+             s_star = min(pds, key=lambda i: (xs[i] ** 24) << (15 * v(xs[i])))
+@@ -323,7 +323,7 @@
+                     k_ = xs[i]
+                     n_anch += 1
+                     ok = ok and phi_pd_ge(k_, s_val)
+-                    ok = ok and (k_ ** 24 * (k_ + 1) ** 15
++                    ok = ok and (k_ ** 15 * (k_ + 1) ** 24
+                                  >= s_val ** 24 * (1 << (15 * v(s_val))))
+     counts = (quick
+               or (n_funded == PINS["LP5_funded"]

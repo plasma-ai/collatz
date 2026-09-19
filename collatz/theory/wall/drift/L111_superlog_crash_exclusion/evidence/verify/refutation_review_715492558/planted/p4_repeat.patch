@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -86,7 +86,7 @@
+ 
+     # legs 1 + 3: the certified display and the insertion step
+     # 64 exercises the k_p = 0 branch (six pure-halving cuts)
+-    rides = [(27, 111), (703, 170), (64, 6)]
++    rides = [(27, 400), (703, 170), (64, 6)]
+     if not args.quick:
+         rides += [(871, 178), (63728127, 300)]
+     for n0, steps in rides:

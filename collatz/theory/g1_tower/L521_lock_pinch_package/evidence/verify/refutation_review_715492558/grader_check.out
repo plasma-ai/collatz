@@ -1,0 +1,22 @@
+G1: C-to-T transfer
+  [ok] C^(N+O)(x_s) = x_{s+N}; odd C-steps = odd T-points in order; e_p = N; L63(i) = IDENTITY
+G2: Route 1 display exact on every dip prefix
+  [ok] eps L3 N <= log2 x_s + eta~_N holds exactly on 3311 dip prefixes
+G3: clause (d) chain link by link
+  [ok] LOCK at endpoint on 10018 funded pairs
+  [ok] 39-pinch b^24 (b+1)^15 >= a^24 2^(15 v_a)
+  [ok] R_M floor (b+1)^39 >= a^24 2^(15 v_a)
+  [ok] Delta v <= Delta + C_s  (2^v_b <= 2b)
+  [ok] drop bound b^39 2^15 >= a^24 2^(15 v_a)  (Delta >= -(5/13) C_s)
+  [ok] drop bound equality at a = b = 1 only (C_1 = 0)
+G4: Finding 2 -- which exponent swaps are failing inputs
+  [ok] LHS-swap inequality holds on all 10018 funded pairs (not a failing input)
+  [ok] both-sides-swap inequality holds on all funded pairs (not a failing input)
+  [ok] RHS-swap fails at s = k = 2^t - 1, t = 1..39
+G5: necessity witness through the C-orbit
+  [ok] 2^20-1: O = 128 odd steps in 250 T-steps, min odd point 1, eps=1/10 dip certificate
+G6: Route 2 display on the orbit of 27, >= 3 prefix, eps = 1/10, B = 3
+    prefix length 69, longest eps=1/10 dip N = 0, Route 2 bound = 61.12
+  [ok] every dip in the >= 3 prefix obeys Route 2's bound
+
+no grader check failed []

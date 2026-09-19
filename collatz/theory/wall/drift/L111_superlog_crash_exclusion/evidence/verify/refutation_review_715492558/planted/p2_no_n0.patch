@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -67,7 +67,7 @@
+     """Certified sufficient form of display (i) at one cut."""
+     p, k, e, _n, _odds = cut
+     if k >= 1:
+-        return 3 ** (6 * k) * LB_E3 * p * n0 ** 6 >= 2 ** (6 * e)
++        return 3 ** (6 * k) * LB_E3 * p >= 2 ** (6 * e)
+     return n0 >= 2 ** e  # the k_p = 0 branch, stronger and p-free
+ 
+ 

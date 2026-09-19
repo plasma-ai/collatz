@@ -1,0 +1,22 @@
+--- evidence/main.py
++++ planted/planted_lp7.py
+@@ -368,14 +368,14 @@
+         for N_, x in enumerate(xs[:-1]):
+             if x & 1:
+                 O += 1
+-                p5 *= 5 * x
+-                p51 *= 5 * x + 1
++                p5 *= 3 * x
++                p51 *= 3 * x + 1
+                 B = x if B is None else min(B, x)
+             vend = v(xs[N_ + 1])
+-            okk = xs[N_ + 1] * (1 << (N_ + 1)) * p5 == xs[0] * 5 ** O * p51
++            okk = xs[N_ + 1] * (1 << (N_ + 1)) * p5 == xs[0] * 3 ** O * p51
+             if B is not None:
+-                okk = okk and B ** O * (1 << (N_ + 1)) <= xs[0] * (5 * B + 1) ** O
+-            okk = okk and (1 << (vend + N_ + 1)) * p5 <= 2 * xs[0] * 5 ** O * p51
++                okk = okk and B ** O * (1 << (N_ + 1)) <= xs[0] * (3 * B + 1) ** O
++            okk = okk and (1 << (vend + N_ + 1)) * p5 <= 2 * xs[0] * 3 ** O * p51
+             ok = ok and okk
+             n += 1
+     checker.check(

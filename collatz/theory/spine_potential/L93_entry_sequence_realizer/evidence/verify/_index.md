@@ -1,17 +1,18 @@
 ---
 name: theory/spine_potential/L93_entry_sequence_realizer/evidence/verify
 desc: |
-  Independent verification records for L93: refutation_review_4b32b39b7/
-  holds the fresh-context refutation-charge whole-claim review at subject
-  revision 4b32b39b7 -- the reviewer's report (verdict refuted-as-stated on
-  two side clauses, the x_W sign remark for a < 0 and orbit positivity
-  unless a > 0 and a + b > 0; Lemma V and every depth clause surviving)
-  with its legs, and the grade (PASS; no tier asserted) with the grader's
-  check; the repairs made at filing leave the card author-recorded.
+  Independent verification records for L93: refutation_review_4b32b39b7/,
+  the refutation-charge review at 4b32b39b7 (verdict refuted-as-stated on
+  two side clauses; grade PASS, no tier), and
+  refutation_review_715492558/, the fresh review of the text repaired
+  after it (verdict as written refutation-failed, Finding 1 deferred to
+  the grader; grade FAIL on the verdict category only, the explicitness
+  side clause refuted-as-stated; no tier); each filing's repairs leave the
+  card author-recorded.
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-09-19T01:30:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify
@@ -26,23 +27,48 @@ with its legs, and the separate grader's grade (PASS; no tier asserted)
 with its check, both by fresh-context sessions named by role and model;
 the repairs made at filing are disclosed on the card.
 
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_715492558/_index|refutation_review_715492558/]]: Refutation-charge whole-claim review of L93 at 715492558, the text
+repaired after 4b32b39b7: the reviewer's report (verdict as written
+refutation-failed, Finding 1 -- the last-entry depth can be v2(0) --
+deferred to the grader) with its leg, witnesses and five planted
+controls as diffs, and the separate grader's grade (FAIL on the verdict
+category only; the explicitness side clause refuted-as-stated; no tier
+asserted) with its check; both by fresh-context sessions named by role
+and model.
+
 ***
 
-One record is retained here. `refutation_review_4b32b39b7/` is the record
-of the graded fresh-context refutation-charge review of the whole statement,
-proof and author evidence as they stood at `4b32b39b7`: the reviewer's
-report (verdict refuted-as-stated, confined to two side clauses -- the
-statement's "negative exactly when b > 0", false for a < 0, and the proof
-page's "every orbit value is a positive integer", false unless a > 0 and
-a + b > 0 -- with Lemma V and every depth clause of the realizer surviving),
-the separate grader's grade (PASS; no tier asserted, the verdict not being a
-tier-1 acceptance), the reviewer's runnable attacks, probes and planted
-controls, and the grader's check, with the outputs captured at filing. Its
-filing page names the subject revision and paths, quotes the verdict and the
-grade with its conditions, identifies the reviewer and the grader by role and
-model, records the dependency rows as read and as live, gives the rerun line
-and exit code of each leg, states the statement and proof repairs made at
-filing, the consumer check, and the filing edits. The repairs make the
-statement a new frozen text the record does not warrant at any tier: the card
-stays author-recorded (tier 0), cites the record, and owes a fresh blind
-review of the repaired statement.
+Two records are retained here, one per review cycle, each the record of a graded
+fresh-context refutation-charge review of the whole statement, proof and author
+evidence as they stood at its subject revision. `refutation_review_4b32b39b7/`
+is the record of the first cycle: the reviewer's report (verdict
+refuted-as-stated, confined to two side clauses -- the statement's "negative
+exactly when b > 0", false for a < 0, and the proof page's "every orbit value is
+a positive integer", false unless a > 0 and a + b > 0 -- with Lemma V and every
+depth clause of the realizer surviving), the separate grader's grade (PASS; no
+tier asserted, the verdict not being a tier-1 acceptance), the reviewer's
+runnable attacks, probes and planted controls, and the grader's check, with the
+outputs captured at filing; the repairs made at that filing made the statement a
+new frozen text that record does not warrant at any tier.
+`refutation_review_715492558/` is the record of the second cycle, the fresh
+blind review of that repaired text: the reviewer's report (verdict as written
+refutation-failed, with Finding 1 -- under the statement's own hypotheses the
+last-entry depth v2(x_{p_N} - x_W) can be v2(0), so the explicitness clause's
+"the depths -- explicit integers" fails in exhibited instances -- filed as a
+real minor defect and its reading deferred to the grader) with its leg, two
+witness scripts and five planted controls filed as diffs against the frozen
+evidence, and the separate grader's grade (FAIL on the verdict category only,
+the report not void; the explicitness side clause ruled refuted-as-stated by the
+witnesses Syr_{3,-1}, V = (1), d = (3,), n_0 = 1 and Syr_{3,-3}, V = (2, 1), d =
+(2, 3), n_0 = 53; Lemma V and every load-bearing realizer clause surviving; no
+tier asserted) with its check, and the outputs captured at filing. Each filing
+page names the subject revision and paths, quotes the verdict and the grade with
+its conditions, identifies the reviewer and the grader by role and model,
+records the dependency rows as read and as live, gives the rerun line and exit
+code of each leg and planted control, states the statement, proof and evidence
+repairs made at filing, the consumer check, and the filing edits. The second
+cycle's condition 3 repairs, made at its filing, again make the statement a new
+frozen text: under the frozen-statement rule (`wiki/verification.md`, Grading
+and claim standing) neither record warrants a tier for the current statement;
+the card stays author-recorded (tier 0), cites both records, and owes a fresh
+blind review of the repaired statement.

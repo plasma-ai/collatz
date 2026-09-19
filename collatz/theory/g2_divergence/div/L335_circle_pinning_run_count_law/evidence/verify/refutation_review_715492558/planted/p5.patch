@@ -1,0 +1,11 @@
+--- a/collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
++++ b/collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
+@@ -371,7 +371,7 @@
+ # --- 7. suppression sharpening (e) --------------------------------
+ def tail_closed(l_0):
+     if l_0 % 2 == 0:
+-        return Fraction(12, 7) / 8 ** (l_0 // 2)
++        return Fraction(12, 7) / 8 ** (l_0 // 2) * 2
+     return Fraction(5, 7) / 8 ** ((l_0 - 1) // 2)
+ 
+ 

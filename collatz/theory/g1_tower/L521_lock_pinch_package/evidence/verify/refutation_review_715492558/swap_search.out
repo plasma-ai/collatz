@@ -1,0 +1,5 @@
+rhs-swap fails at s, k = 1 1 v_s 1 v_k 1
+rhs-swap fails at s, k = 3 3 v_s 2 v_k 2
+rhs-swap fails at s, k = 7 7 v_s 3 v_k 3
+funded pairs searched: 4498500 | both-swap fails: 0 | rhs-swap fails: 11 | lhs-swap fails: 0
+unfunded pairs (s,k < 300) violating the pinch: 8571

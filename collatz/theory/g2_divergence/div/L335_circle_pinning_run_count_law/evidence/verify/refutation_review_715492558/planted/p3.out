@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<scratch>/p3.py", line 177, in <module>
+    circle_ok &= syr_step(g) == (1, j + 2)
+                 ~~~~~~~~^^^
+  File "tools/core/maps.py", line 143, in syr_step
+    raise ValueError(f'Syracuse domain is positive odd integers, got {n!r}.')
+ValueError: Syracuse domain is positive odd integers, got 4.

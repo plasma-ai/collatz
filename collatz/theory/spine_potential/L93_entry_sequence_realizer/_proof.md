@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-09-19T01:30:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/_proof
@@ -100,8 +100,12 @@ orbit, with p_i = (m_1 + ... + m_{i-1}) P + (i-1) and q_i = p_i + m_i P:
   d_{i+1}.
 - (EXPLICITNESS) n_0 may be taken as the least positive member of the
   class (n_0 < 2^{e(U)+1}); the class, all block indexes p_i, q_i, and
-  all depths are computed by exact integer arithmetic; when a > 0 and
-  a + b > 0, every orbit value is a positive integer.
+  the certified depth values (m_i sigma + v_1 at interior entries, v_1
+  at exits, the bound m_N sigma + 1 at the last entry) are computed by
+  exact integer arithmetic; the measured last-entry depth
+  v2(x_{p_N} - x_W) is finite unless x_{p_N} = x_W, in which case the
+  orbit has landed on the periodic point and follows W forever; when
+  a > 0 and a + b > 0, every orbit value is a positive integer.
 
 **Proof.** The orbit of n_0 realizes U exactly, by definition of the
 class. ENTRY: the itinerary from block p_i begins with V^{m_i} (the

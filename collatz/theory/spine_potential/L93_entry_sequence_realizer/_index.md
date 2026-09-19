@@ -35,8 +35,12 @@ statement: |
   of depth exactly v_1 between entries -- consecutive re-entries
   at any finite schedule, genuine (the exit depth below every
   threshold) when d_1 > v_1; all data -- the class by its residue
-  and modulus, n_0, the block indexes and the depths -- explicit
-  integers computed exactly, n_0 positive, and for a > 0,
+  and modulus, n_0, the block indexes and the certified depth
+  values (m_i sigma + v_1 at interior entries, v_1 at exits, the
+  bound m_N sigma + 1 at the last entry) -- explicit integers
+  computed exactly; the measured last-entry depth is finite unless
+  x_{p_N} = x_W, in which case the orbit has landed on the periodic
+  point and follows W forever; n_0 positive, and for a > 0,
   a + b > 0 every orbit value a positive integer. Dual contract:
   finite symbolic chaining is
   UNOBSTRUCTED (no impossibility claim may bar it; a sound
@@ -49,7 +53,7 @@ status: proved
 tier: 0
 depends_on: [L26]
 created: 2026-07-23T12:30:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-09-19T01:30:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer
@@ -112,12 +116,12 @@ negative and b does not fix the sign (Syr_{-3,1} with V = (1, 2),
 expanding since 9 > 8, gives x_W = +1 with b > 0). Only the unit property
 is load-bearing: for odd n the entry depth
 v2(n - x_W) := v2(n den(x_W) - num(x_W)) is well-defined and sign-blind.
-x_W's own exact v-word is V repeated: its first block valuation is exactly
-v_1 since a x_W + b = b 2^{v_1} u/(2^sigma - a^P) with u odd, and shift
-invariance of the periodic point handles every later block. "n's orbit
-realizes u exactly" means v(x_j) = u_{j+1} for the first |u| blocks.
-Expanding words exist inside every residue class (supplied by L62's word
-constructions; existence context only, not load-bearing here).
+Here v2(0) = +infinity. x_W's own exact v-word is V repeated: its first
+block valuation is exactly v_1 since a x_W + b = b 2^{v_1} u/(2^sigma - a^P)
+with u odd, and shift invariance of the periodic point handles every later
+block. "n's orbit realizes u exactly" means v(x_j) = u_{j+1} for the first
+|u| blocks. Expanding words exist inside every residue class (supplied by
+L62's word constructions; existence context only, not load-bearing here).
 
 **The infinite boundary, stated exactly.** Between consecutive V-runs the
 connector may be ANY finite valuation gap word, not just the single letter
@@ -222,15 +226,15 @@ step derived inline for general odd (a, b) with
 [[theory/spine_potential/L26_schema_v1_reduction/_index|L26]]'s (B2) cited
 as its (3, 1) instance (Finding 5: L26's statement field states no affine
 form, and its (B2) is written for 3^L n + rho), and the closing Remark
-reconciled; `evidence/_index.md` and `evidence/main.py` are the reviewed
-bytes. Under the frozen-statement rule (a repaired statement is a new
-frozen statement that the record of the reviewed text does not warrant
-at any tier) this card stays author-recorded until a fresh blind
-refutation-charge review of the repaired statement is filed, its Roadmap's
-tier-1 item; the reviewer's closing sentence that such a statement "would be
-refutation-failed" is on the record and, as the grade says, not
-pre-accepted; this card asserts no tier of its own. Findings 6 to 8
-(informational: "expanding" is idle for Lemma V and the realizer; the
+reconciled; `evidence/_index.md` and `evidence/main.py` were the reviewed
+bytes at that filing. Under the frozen-statement rule
+(`wiki/verification.md`, Grading and claim standing) this card stayed
+author-recorded pending a fresh blind refutation-charge review of the
+repaired statement, its Roadmap's tier-1 item, now the `715492558` review
+below, which left it author-recorded; the reviewer's closing sentence that
+such a statement "would be refutation-failed" is on the record and, as the
+grade says, not pre-accepted; this card asserts no tier of its own. Findings
+6 to 8 (informational: "expanding" is idle for Lemma V and the realizer; the
 dual-contract glosses have no precise negation, and a stronger reading of
 "one-directionally linked to divergence" would be false on admitted maps,
 x_W = 35 on Syr_{3,-7} with V = (1, 2) being a positive-integer 2-cycle of
@@ -260,6 +264,102 @@ failure. No kernel formalization is named for this claim; no Lean
 declaration for it exists in this tree, and no tier is asserted on any
 such account.
 
+The statement as it stood at revision `715492558` -- the text repaired after
+`4b32b39b7`, unchanged between the two revisions apart from that repair -- was
+reviewed afresh by an independent fresh-context refutation-charge whole-claim
+review (reviewer: fresh-context session, Claude Fable 5.1; `report.md`) whose
+verdict as written is **refutation-failed**, with Finding 1 filed as a real
+minor defect and its reading deferred to the grader; the review was graded
+**FAIL** on the verdict category only (the report is not void) by a separately
+spawned fresh-context grader (Claude Fable 5.1; `grade.md`), distinct from
+author and reviewer, who ruled the explicitness side clause -- the statement's
+"all data -- the class by its residue and modulus, n_0, the block indexes and
+the depths -- explicit integers computed exactly" -- **refuted-as-stated** by
+the witnesses Syr_{3,-1}, V = (1), d = (3,), n_0 = 1 (n_0 = x_W; the exact-U
+class 1 mod 16; a + b = 2 > 0, inside the positivity regime; x_{p_1} - x_W = 0)
+and Syr_{3,-3}, V = (2, 1), d = (2, 3), n_0 = 53 (class 53 mod 1024; orbit 53,
+39, 57, 21, 15 with valuations 2, 1, 3, 2, 1; interior entry depth 5 = m_1
+sigma + v_1 and exit depth 2 = v_1, both exact as claimed; x_{p_2} = 21 = x_W,
+the last entry of depth v2(0)): under the statement's own hypotheses the
+last-entry depth v2(x_{p_N} - x_W) can be v2(0), which the corpus treats as
+infinite and not an integer; no tier asserted. Survived, in the grade's words:
+Lemma V, the class structure, every entry bound, interior exactness, exit
+exactness, the ordering, positivity for a > 0, a + b > 0 and the dual-contract
+sentences; the review's closed-form class a^{-L}(2^e - rho_L) mod 2^{e+1} and
+its 5280-run all-members realizer battery (11 maps; 1840 runs with non-expanding
+V, 1440 with a < 0) are on the record as an independent confirmation of the
+surviving clauses, and the Conventions' "the entry depth ... is well-defined and
+sign-blind" was ruled not disproved (it claims well-definedness, not finiteness;
+v2(0) = +infinity is the standard value). The record -- report, grade, the
+reviewer's leg and two witness scripts, the five planted controls as diffs
+against the frozen `evidence/main.py` with the reviewer's logs, the grader's
+check, and the outputs captured at filing -- is retained under
+[[theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_715492558/_index|evidence/verify/refutation_review_715492558/]],
+whose filing page names the subject revision and paths, the reviewer and the
+grader by role and model, and the dependency rows as read and as live. The
+grade's condition 3 repairs are made at this landing as a new revision, not as
+an edit of the reviewed bytes, each exactly as the condition specifies; the
+current text differs from the reviewed text at `715492558` in these four places,
+in one disclosure sentence added to `evidence/_index.md` beside its rerun line,
+and -- beyond the `updated:` stamps and this Standing, the Roadmap and the
+`evidence/verify/` pages, none of which the extraction conveyed -- nowhere else.
+The statement field differs by exactly one edit, its explicitness clause:
+before, "all data -- the class by its residue and modulus, n_0, the block
+indexes and the depths -- explicit integers computed exactly, n_0 positive, and
+for a > 0, a + b > 0 every orbit value a positive integer"; after, "all data --
+the class by its residue and modulus, n_0, the block indexes and the certified
+depth values (m_i sigma + v_1 at interior entries, v_1 at exits, the bound m_N
+sigma + 1 at the last entry) -- explicit integers computed exactly; the measured
+last-entry depth is finite unless x_{p_N} = x_W, in which case the orbit has
+landed on the periodic point and follows W forever; n_0 positive, and for a > 0,
+a + b > 0 every orbit value a positive integer" (the grade's words; m_i, m_N,
+sigma, v_1, x_{p_N}, x_W and W are the statement's own symbols).
+[_proof.md](_proof.md) differs by exactly the theorem's (EXPLICITNESS) clause:
+"the class, all block indexes p_i, q_i, and all depths are computed by exact
+integer arithmetic" reads "the class, all block indexes p_i, q_i, and the
+certified depth values (m_i sigma + v_1 at interior entries, v_1 at exits, the
+bound m_N sigma + 1 at the last entry) are computed by exact integer arithmetic;
+the measured last-entry depth v2(x_{p_N} - x_W) is finite unless x_{p_N} = x_W,
+in which case the orbit has landed on the periodic point and follows W forever".
+The Conventions paragraph differs by the added sentence "Here v2(0) =
++infinity." after its depth definition (the sentences after it re-wrapped, words
+unchanged). `evidence/main.py` differs by exactly the zero guard on `v2`: after
+its docstring, `if n == 0:` raising `ValueError('v2(0) is undefined (the
+valuation is infinite).')`, the words of `tools/core/dyadic.py`, in place of
+looping forever on a zero argument (disclosed also in `evidence/_index.md`);
+both modes rerun at this landing exit 0 with the last line `L93 evidence: ALL
+CHECKS PASS`, printing what the frozen file printed. Under the frozen-statement
+rule (`wiki/verification.md`, Grading and claim standing) the repaired statement
+is a new frozen subject that this record does not warrant at any tier; this card
+stays author-recorded at tier 0, status proved (Lemma V and every load-bearing
+realizer clause survived), until a fresh blind refutation-charge review of the
+repaired statement is filed, its Roadmap's tier-1 item; the grade "does not
+pre-accept that outcome, although the record supports it"; this card asserts no
+tier of its own. Findings 2 to 8 (informational or low, none load-bearing: L26
+attribution only; L37 and L62 undeclared and unconsumed; "expanding" idle for
+the depth clauses; the gap-word paragraph silent on a first letter below v_1;
+the depth range not pinned to non-negative integers; evidence coverage limited
+to (3, 1), the least member and a > 0; the dual-contract glosses without a
+precise negation) stand on the record page and fold into the Roadmap's findings
+item; its sub-item to guard the evidence's `v2` against a zero argument is
+discharged by the repair. L26, the one declared premise, stood at proved, tier
+1, no stale mark at `715492558`, in the live ledger the grader read at
+`0a8196263`, and at this landing; the review consumed it only for a fact the
+proof derives inline (attribution; `depends_on` is unchanged here, the grade's
+condition 6 leaving the drop to the open Roadmap item). L37 and L62 are context,
+cited without declaration and consumed by no step. Consumers were re-confirmed
+at this landing from the statement and proof sites as well as `depends_on`
+(condition 5): [[theory/spine_potential/L112_germ_channel_lockin/_index|L112]]
+(the one `depends_on` dependent) consumes Lemma V (V1)-(V3) and the grounding
+fact that x_W is an odd 2-adic unit with exact v-word V repeated, both
+surviving; L329 cites Lemma V's nonemptiness and the dual contract, and L335
+Lemma V's nonemptiness, each as context; no consumer reads the explicitness
+clause, no consumer states this claim at a tier other than 0, and no stale mark
+is warranted. The reviewer disclosed that L37's and L62's statement fields
+reached it as assignment text marked undeclared; the grader ruled that the
+contract allows the assignment to carry claim statements and that independence
+is met.
+
 **Area frame.** [[theory/spine_potential/_index|The spine_potential chapter
 frames this claim as the family line's falsifier rig: the stage-1
 realizer fixing what an impossibility mechanism against repeated
@@ -270,31 +370,51 @@ shadow entries is allowed to claim]].
 - [x] Stage 1 (fixed word) proved by the self-contained argument in
   [_proof.md](_proof.md); the machine legs are green and both checkers
   mutation-falsifiable.
-- [ ] Tier 1: a fresh blind refutation-charge review of the statement as
-  it now stands (the sign remark restricted to a > 0, the d_1 > v_1
-  qualifier on genuine re-entries, the explicitness sentence with orbit
-  positivity for a > 0 and a + b > 0), under the verification contract,
-  with its report (subject revision, paths, scope, verdict, independence
-  section, parts (a)-(e)) and a distinct grader's grade retained under
-  `evidence/verify/`. The graded review at `4b32b39b7` under
-  `evidence/verify/refutation_review_4b32b39b7/` (verdict
-  refuted-as-stated on two side clauses; grade PASS, no tier asserted)
-  covers the reviewed text, not the repaired statement.
-- [ ] Items arising from the review's findings, not applied; an edit to a
-  reviewed byte is disclosed in Standing when made: whether to drop
-  "expanding" from the realizer's hypotheses, which Lemma V, ENTRY, EXIT
-  and the class structure never use (the theorem holds on Syr_{3,1} with
-  V = (2, 2), d = (5, 9): entries [10, 15], exit [2]) and which enters only
-  the sign remark and the divergence gloss (Finding 6); whether to give the
-  dual contract's glosses a precise negation or state them as the
-  tautology the infinite-boundary paragraph already carries (Finding 7);
-  whether to state the partiality of Syr at n = -b/a on maps with
-  a + b = 0 and similar, and to guard the evidence's `v2` against a zero
-  argument (Finding 8); whether to drop L26 from `depends_on` now that the
-  affine window form is derived inline (Finding 5); and the author
-  evidence's coverage limits the review names (three maps, all with a > 0
-  and b in {1, -1}; the least positive member only; a near-tautological
-  mutation leg). None affects the verdict.
+- [ ] Tier 1: a fresh blind refutation-charge review of the statement as it now
+  stands (the explicitness clause restricted to the certified depth values, with
+  the measured last-entry depth finite unless x_{p_N} = x_W, and the
+  Conventions' v2(0) = +infinity, from the repair at this landing; the sign
+  remark restricted to a > 0, the d_1 > v_1 qualifier on genuine re-entries and
+  orbit positivity for a > 0 and a + b > 0, from the earlier repair), under the
+  verification contract, with its report (subject revision, paths, scope,
+  verdict, independence section, parts (a)-(e)) and a distinct grader's grade
+  retained under `evidence/verify/`. The graded review at `715492558` under
+  `evidence/verify/refutation_review_715492558/` (verdict as written
+  refutation-failed, Finding 1 deferred to the grader; grade FAIL on the verdict
+  category only, the explicitness side clause ruled refuted-as-stated; no tier
+  asserted) covers the text repaired after `4b32b39b7`, not the current text,
+  and its grade "does not pre-accept that outcome, although the record supports
+  it"; the earlier graded review at `4b32b39b7` under
+  `evidence/verify/refutation_review_4b32b39b7/` (verdict refuted-as-stated on
+  two side clauses; grade PASS, no tier asserted) covers the text before that
+  repair.
+- [ ] Items arising from the reviews' findings, not applied; an edit to a
+  reviewed byte is disclosed in Standing when made: whether to drop "expanding"
+  from the realizer's hypotheses, which Lemma V, ENTRY, EXIT and the class
+  structure never use (the theorem holds on Syr_{3,1} with V = (2, 2), d = (5,
+  9): entries [10, 15], exit [2]; 1840 non-expanding battery runs held at
+  `715492558`) and which enters only the sign remark and the divergence gloss
+  (Finding 6 at `4b32b39b7`, Finding 4 at `715492558`); whether to give the dual
+  contract's glosses a precise negation or state them as the tautology the
+  infinite-boundary paragraph already carries (Finding 7 at `4b32b39b7`, Finding
+  8 at `715492558`); whether to state the partiality of Syr at n = -b/a on maps
+  with a + b = 0 and similar (Finding 8 at `4b32b39b7`; its sub-item to guard
+  the evidence's `v2` against a zero argument was discharged by the `715492558`
+  grade's condition 3 repair); whether to drop L26 from `depends_on` now that
+  the affine window form is derived inline (Finding 5 at `4b32b39b7`, Finding 2
+  at `715492558`; the `715492558` grade's condition 6 permits either); whether
+  to declare L37 and L62 or leave them as undeclared context (Finding 3 at
+  `715492558`); whether to state in the infinite-boundary paragraph that a gap
+  word whose first letter g_1 is below v_1 also breaks the exactness clauses,
+  the entry depth being m_i sigma + g_1 and the exit depth g_1 (Finding 5 at
+  `715492558`); whether to pin the depths d_i to non-negative integers, d_1 = 0
+  giving m_1 = 0 and p_1 = q_1 (Finding 6 at `715492558`); and the author
+  evidence's coverage limits the reviews name (three maps, all with a > 0 and b
+  in {1, -1}; the least positive member only; (V2)/(V3) and the realizer demos
+  on (3, 1) only; no leg for a < 0 or the sign remark; the docstring's item 1
+  reading as if the full word battery ran on the cousin maps; a
+  near-tautological mutation leg; Finding 7 at `715492558`). None affects the
+  verdict.
 - [x] The stage-1 refutation route is walled -- the brick is a theorem
   ([[research/spine_potential/entry_sequence_realizer_l93/doors/refute_stage_one_exactness/_index|refute_stage_one_exactness]]).
 - [ ] Stage 2, mixed word sequences: cross-word phase compatibility at handoff

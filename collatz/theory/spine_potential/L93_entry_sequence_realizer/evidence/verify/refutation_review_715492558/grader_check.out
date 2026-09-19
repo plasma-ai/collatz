@@ -1,0 +1,17 @@
+(V1) brute force: 312 (map, word) pairs, 0 failures
+demo (3,1) V=(1,2) d=(10,20,40): n0 313852023993624148828155 entries [13, 22, 43] exits [1, 1] expected entries [13,22,43] exits [1,1]
+(3,1) V=[1, 2] d=(10, 20, 40) member k=3: n0=3940629482837511672946683 entries=[13, 22, 45] exits=[1, 1] OK
+(-3,1) V=[1, 2] d=(5, 9) member k=1: n0=501633 entries=[7, 10] exits=[1] OK
+(5,-3) V=[2, 1] d=(4, 5, 6) member k=2: n0=68572779 entries=[8, 8, 8] exits=[2, 2] OK
+--- Finding 1 witness A: Syr_{3,-1}, V=(1), d=(3,)
+  expanding 3 > 2: True ; x_W = 1 ; Syr(1) = (1, Fraction(1, 1))
+  exact-(1,1,1) class mod 16 : [1] ; realizers below 32: [1, 17]
+  n0 = 1 ; x_{p_1} - x_W = 0 ; depth v2 = None (None = v2(0))
+  a + b = 2 > 0, orbit values: [1, 1, 1, 1, 1]
+  next member n0 = 17 depth 4 >= m sigma + 1 = 4
+--- Finding 1 witness B: Syr_{3,-3}, V=(2,1), d=(2,3)
+  expanding 9 > 8: True ; x_W = 21 ; cycle: [(2, Fraction(15, 1)), (1, Fraction(21, 1))]
+  U = [2, 1, 3, 2, 1] m = [1, 1] p = [0, 3] q = [2, 5] ; class 53 mod 1024
+  orbit: [53, 39, 57, 21, 15, 21, 15] valuations: [2, 1, 3, 2, 1, 2]
+  entries [5, None] (expected [5, None]); exits [2] (expected [2])
+GRADER CHECK: ALL ASSERTIONS PASS

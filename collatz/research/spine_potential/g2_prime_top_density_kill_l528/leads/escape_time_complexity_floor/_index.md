@@ -125,7 +125,9 @@ third reading. **The common object is the archimedean growth budget, not a new
 identity**: the affine bookkeeping through which all three are read is held —
 [[theory/wall/foundations/L31_divergent_boundary_conditions/_index|L31]](i)–(ii)
 (exact orbit algebra and log accounting, tier 1),
-[[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 0), and
+[[theory/g1_tower/L521_lock_pinch_package/_index|L521]]'s IDENTITY (tier 1, on
+the acceptance record under its card's
+`evidence/verify/refutation_review_715492558/`), and
 [[theory/g2_divergence/b1/L11_divergent_aperiodic_parity/_index|L11]]'s affine-block
 mechanism (tier 0).
 

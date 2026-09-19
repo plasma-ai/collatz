@@ -1,0 +1,11 @@
+--- evidence/main.py
++++ planted/planted_lp3b.py
+@@ -236,7 +236,7 @@
+         O, _p3, _p31, B = window_stats(xs)
+         N = len(xs) - 1
+         if B is not None:
+-            ok = ok and B ** O * (1 << N) <= xs[0] * (3 * B + 1) ** O
++            ok = ok and (B + 2) ** O * (1 << N) <= xs[0] * (3 * (B + 2) + 1) ** O
+             n += 1
+         O, minodd = 0, None
+         for N_, x in enumerate(xs[:-1]):

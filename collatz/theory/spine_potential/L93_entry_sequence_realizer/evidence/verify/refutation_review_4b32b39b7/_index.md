@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-18T21:00:00Z
-updated: 2026-09-18T21:00:00Z
+updated: 2026-09-19T01:30:00Z
 ---
 
 # theory/spine_potential/L93_entry_sequence_realizer/evidence/verify/refutation_review_4b32b39b7
@@ -260,18 +260,17 @@ sentence restricted to a > 0, a + b > 0, with the one-line reason a n + b >=
 a + b > 0; (V1)'s induction step deriving the affine window form inline for
 general odd (a, b), with L26's (B2) cited as its (3, 1) instance (Finding 5);
 and the closing Remark reconciled to say so. `evidence/_index.md` and
-`evidence/main.py` are the reviewed bytes. Under the frozen-statement rule (a
-repaired statement is a new frozen statement that the record of the reviewed
-text does not warrant at any tier) the card stays author-recorded until a fresh
-blind refutation-charge review of the repaired statement is filed, its
-Roadmap's tier-1 item; the reviewer's closing sentence that such a statement
-"would be refutation-failed" is on this record and, per the grade, not
-pre-accepted; the card asserts no tier of its own. Condition 5, the consumer
-check, is made at this filing from the statement and proof sites as well as
-`depends_on`: L112 (the one `depends_on` dependent) consumes Lemma V (V1)-(V3)
-and the grounding fact that x_W is an odd 2-adic unit whose exact v-word is V
-repeated, both surviving; L329 cites Lemma V's nonemptiness and the dual
-contract, and L335 Lemma V's nonemptiness, each as context, and neither
+`evidence/main.py` are the reviewed bytes. Under the frozen-statement rule
+(`wiki/verification.md`, Grading and claim standing) the card stays
+author-recorded until a fresh blind refutation-charge review of the repaired
+statement is filed, its Roadmap's tier-1 item; the reviewer's closing sentence
+that such a statement "would be refutation-failed" is on this record and, per
+the grade, not pre-accepted; the card asserts no tier of its own. Condition 5,
+the consumer check, is made at this filing from the statement and proof sites as
+well as `depends_on`: L112 (the one `depends_on` dependent) consumes Lemma V
+(V1)-(V3) and the grounding fact that x_W is an odd 2-adic unit whose exact
+v-word is V repeated, both surviving; L329 cites Lemma V's nonemptiness and the
+dual contract, and L335 Lemma V's nonemptiness, each as context, and neither
 consumes anything; the research pages of L93 and L112 cite (V1); no consumer
 reads the sign remark or the orbit-positivity clause, and no stale mark is
 warranted.

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T22:04:34Z
-updated: 2026-09-18T22:10:39Z
+updated: 2026-09-19T02:29:57Z
 ---
 
 # theory/g1_tower/L521_lock_pinch_package/evidence
@@ -20,12 +20,13 @@ updated: 2026-09-18T22:10:39Z
 [[theory/g1_tower/L521_lock_pinch_package/evidence/main.py|main.py]]: ...
 
 [[theory/g1_tower/L521_lock_pinch_package/evidence/verify/_index|verify/]]: Independent verification records for L521: refutation_review_4b32b39b7/
-holds the fresh-context refutation-charge whole-claim review at subject
-revision 4b32b39b7 -- the reviewer's report (verdict refuted-as-stated on
-clause [d1] alone; every other clause survived) with its runnable legs and
-three planted controls, the grader's check, and the grade (PASS; no tier
-asserted) -- the record the card's Standing cites for the refutation of
-the frozen [d1] and the repair made at its filing.
+holds the review of the statement frozen at 4b32b39b7 (verdict
+refuted-as-stated on clause [d1] alone; grade PASS, no tier asserted),
+whose specified repair is the current statement;
+refutation_review_715492558/ holds the review of that repaired statement
+(verdict refutation-failed; grade PASS, tier 1 asserted) -- the record
+the card's tier 1 cites. Both by fresh-context sessions named by role
+and model.
 
 ***
 

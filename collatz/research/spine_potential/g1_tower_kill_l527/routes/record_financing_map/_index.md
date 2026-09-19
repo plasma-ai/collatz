@@ -85,7 +85,9 @@ is a gap.
 
 5. **HELD, with its consequence a GAP — linear record decay and the forced
    payment.** The record staircase decays linearly
-   ([[theory/g1_tower/L521_lock_pinch_package/_index|L521]], tier 0, the ceiling
+   ([[theory/g1_tower/L521_lock_pinch_package/_index|L521]], tier 1 on the
+   acceptance record under its card's
+   `evidence/verify/refutation_review_715492558/`, the ceiling
    `L3 − 1 < 2/3` in window form): the exact-line enemy is dead, and H1
    therefore owes a forced payment per induced hop — the demand law's LOWER
    branch, already in the shape L428's demand-rate ground states. OWNER:
@@ -140,7 +142,7 @@ is a gap.
    (iv) **the free-zone window** — on a fixed orbit the ceiling
    `2^{d_r+O_r} ≤ 3^{O_r}(M+1)`
    ([[research/spine_potential/g1_tower_kill_l527/leads/anchor_free_zone/_index|anchor_free_zone]];
-   walling brick L308(TL3) + L521's LOCK, both tier 0) empties every
+   walling brick L308(TL3) at tier 0 + L521's LOCK at tier 1) empties every
    upward-closed depth-demand region with a finite window once the
    odd-step count clears `O(log M)` — an upper-law candidate whose
    demand region has a finite free-zone window is subsumed outright

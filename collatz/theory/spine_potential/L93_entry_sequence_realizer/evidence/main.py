@@ -55,6 +55,8 @@ COUSIN_5N_PLUS_1 = (5, 1)
 
 def v2(n):
     """2-adic valuation of a nonzero integer."""
+    if n == 0:
+        raise ValueError('v2(0) is undefined (the valuation is infinite).')
     v = 0
     while n % 2 == 0:
         n //= 2

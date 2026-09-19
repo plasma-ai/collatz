@@ -1,0 +1,7 @@
+Route B chain on rides: no failures
+C(k)^6 <= 20k exact for k<=3000: holds
+  C(3000)^6/3000 ~ 5.029475923657874  (e^3 ~ 20.0855)
+Search n0<=20000: distinct-value cuts checked=1834637; orbits whose display failed after a value repeat=20000
+  tightest distinct-cut slack LHS/RHS = 50.513882618397474 at (n0,p,k,e)= (3, 7, 2, 5)
+  => a constant c >= 0.3959 would already pass all these cuts (e^3 needed only via L63's proof)
+FAILS: none

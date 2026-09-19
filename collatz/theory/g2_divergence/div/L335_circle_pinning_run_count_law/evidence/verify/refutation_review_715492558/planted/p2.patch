@@ -1,0 +1,11 @@
+--- a/collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
++++ b/collatz/theory/g2_divergence/div/L335_circle_pinning_run_count_law/evidence/main.py
+@@ -222,7 +222,7 @@
+     for m in range(1, arc_m_max + 1):
+         size, arcs, words = arc_census(j, m)
+         distinct = set(words)
+-        arc_ok &= size <= m + 1
++        arc_ok &= size <= m
+         arc_ok &= len(distinct) <= m + 1
+         sharp_ok &= len(distinct) == m + 1
+         legal_ok &= all(word_legal(word) for word in distinct)

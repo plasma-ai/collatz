@@ -1,0 +1,10 @@
+no-11 pointwise ((3 2^j+1)/2 >= gamma_j), j=2..200: True
+(c) mechanism arc-by-arc (letters, no-11, residue pinning, per-arc count, assembly), j=2..14: OK
+    tightest N_j(L)/(2^(j-Emin)+L): 0.4431984397854705
+(b) sampled itineraries (denominator 64), j=2..12, m<=14: count <= m+1: OK ; sample attains m+1 at 142/154 (j,m)
+(d) L*(j) <= (2/3)(j+1)+2 for j<=20000: True
+(e) tail recurrence tail(L0) = 2^-Emin(L0+1) + tail(L0+1), L0=2..80: True
+(e) displays: True True True True True True True
+(e) mass bound, every 2<=L0<L*(j), j<=J=14: OK
+(f) 13/12 certificate: True 0.3562142078255051
+(c) comparison: old wins exactly at [(2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5), (5, 5)] ; new < old for all L>=6 (j,L<=120): True

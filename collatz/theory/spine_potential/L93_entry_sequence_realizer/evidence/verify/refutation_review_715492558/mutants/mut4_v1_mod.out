@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<work folder>/mut4_v1_mod.py", line 386, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<work folder>/mut4_v1_mod.py", line 371, in main
+    n_words = leg_v1(quick)
+  File "<work folder>/mut4_v1_mod.py", line 260, in leg_v1
+    r = v1_by_enumeration(w, COLLATZ)
+  File "<work folder>/mut4_v1_mod.py", line 132, in v1_by_enumeration
+    assert len(hits) == 2, (word, "wrong count in range")
+           ^^^^^^^^^^^^^^
+AssertionError: ([1], 'wrong count in range')

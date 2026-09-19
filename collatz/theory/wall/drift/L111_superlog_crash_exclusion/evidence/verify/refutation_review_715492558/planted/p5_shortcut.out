@@ -1,0 +1,19 @@
+  [ok] certificate LB = 20 < e^3 (exact series cube)
+  [FAIL] sampled prefix of 27 has distinct odd values
+  [ok] (i) certified floor in p at every cut, n0=27
+  [ok] insertion step k_p <= p at every cut, n0=27
+  [FAIL] sampled prefix of 703 has distinct odd values
+  [ok] (i) certified floor in p at every cut, n0=703
+  [ok] insertion step k_p <= p at every cut, n0=703
+  [ok] sampled prefix of 64 has distinct odd values
+  [ok] (i) certified floor in p at every cut, n0=64
+  [ok] insertion step k_p <= p at every cut, n0=64
+  [FAIL] sampled prefix of 871 has distinct odd values
+  [ok] (i) certified floor in p at every cut, n0=871
+  [ok] insertion step k_p <= p at every cut, n0=871
+  [ok] sampled prefix of 63728127 has distinct odd values
+  [ok] (i) certified floor in p at every cut, n0=63728127
+  [ok] insertion step k_p <= p at every cut, n0=63728127
+  [ok] teeth probe: manufactured (k=0, e=18, n0=1, p=3) violates the certified display
+  [ok] teeth probe: manufactured (k=1, e=3, n0=1, p=1) violates the certified display on the k >= 1 branch
+FAILURES (3 of 18 checks): sampled prefix of 27 has distinct odd values, sampled prefix of 703 has distinct odd values, sampled prefix of 871 has distinct odd values

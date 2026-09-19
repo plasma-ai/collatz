@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -45,7 +45,7 @@
+ 
+ from tools import Checker, evidence_parser
+ 
+-LB_E3 = 20  # certified below: 20 < e^3
++LB_E3 = 21
+ 
+ 
+ def ride(n0, steps):

@@ -1,0 +1,11 @@
+--- a/main.py
++++ b/main.py
+@@ -105,7 +105,7 @@
+             if realizes_exactly(r + k * 2 ** (e + 1), _prefix_for(word, e_new), ab)
+         ]
+         assert len(survivors) == 1, (word, v, survivors)
+-        r, e = survivors[0] % 2 ** (e_new + 1), e_new
++        r, e = survivors[0] % 2 ** e_new, e_new
+     return r, 2 ** (e + 1)
+ 
+ 

@@ -63,7 +63,9 @@ this kill as its first gap in chain order is accurate.
    [[theory/wall/drift/L134_depth_capacity_ledger/_index|L134]],
    [[theory/wall/drift/L63_quantified_drift_floor/_index|L63]], and
    [[theory/wall/foundations/L29_divergence_dichotomy/_index|L29]] (L29,
-   L63, and L134 tier 1; L521 tier 0; fences carried).** At pd anchors
+   L63, L134, and L521 tier 1, L521's on the acceptance record under its
+   card's `evidence/verify/refutation_review_715492558/`; fences
+   carried).** At pd anchors
    `Q <= 5d`; on every positive-clearance witness window
    `Q <= 3(log2 x_e + 1) + 3η − 5E − c·O` (`c = 5 − 3·L3`, certificate
    `2^5 > 3^3`); on a divergent tail the even-step budget
@@ -86,7 +88,7 @@ this kill as its first gap in chain order is accurate.
    irrationality measure for `log₂3` is silent at every late anchor
    (the anchor ratio `d_r/O_r` is bounded away from `log₂3` with margin
    tending to 1 — the free zone's dead-route certificate; walling brick
-   L308(TL3) + L521's LOCK, both tier 0).
+   L308(TL3) at tier 0 + L521's LOCK at tier 1).
 
 4. **HELD — the demand fragments (tier 0, read live).** Freshness has
    a cost, never free: `gcd(m, m') | 2^g − 1` per hop

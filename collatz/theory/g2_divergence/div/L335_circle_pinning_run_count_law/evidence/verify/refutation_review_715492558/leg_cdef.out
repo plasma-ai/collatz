@@ -1,0 +1,25 @@
+W brute == recurrence, m<=16: True [1, 2, 3, 4, 5, 7, 9, 12, 16]
+W(m+1)-W(m) == W(m-4) for m=5..60: True
+W(L-1) >= L+1 for L=6..200: True
+(c) law N_j(L) <= 2^(j-Emin)+L, exhaustive j=2..20: OK
+    tightest N/bound: 0.4444249475491131 (20, 3, 58253, Fraction(131075, 1))
+(d) H_j <= L*(j), j=2..20: OK
+    (H_j, L*(j), max dwell) per j: {2: (0, 3, 1), 3: (0, 4, 1), 4: (0, 5, 3), 5: (0, 5, 2), 6: (0, 6, 3), 7: (0, 7, 4), 8: (0, 7, 5), 9: (0, 8, 7), 10: (0, 9, 6), 11: (0, 9, 6), 12: (0, 10, 8), 13: (0, 11, 8), 14: (0, 11, 9), 15: (0, 12, 10), 16: (0, 13, 11), 17: (0, 13, 10), 18: (0, 14, 10), 19: (0, 15, 13), 20: (0, 15, 14)}
+(d) L*(j) <= (2/3)(j+1)+3 for j<=1e5: OK ; sharper +2: OK
+    L*(j) for j=2..20: [3, 4, 5, 5, 6, 7, 7, 8, 9, 9, 10, 11, 11, 12, 13, 13, 14, 15, 15]
+    max of L*(j) - (2/3)(j+1) over j<=1e5: 5/3
+(e) tail closed forms bracket brute partial sums, L0=2..40: OK
+(e) display values exact: True ; decimal bounds: True True True
+    E_min(5,10,15,20) = [6, 13, 21, 28]
+(e) census-mass bound for every 2<=L0<L*(j), j=2..20: OK ; tightest ratio: 0.41869866702966707 (20, 3, 0.19443893432617188, 0.4643887111118862)
+(e) sum_{j=2}^{2000} (L*(j)^2/2) 2^-j converges (partial sum, float): 4.01530612244898
+(c) grid j,L <= 400: new < old for all L>=6, no ties: OK
+    old wins exactly at: [(2, 3), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5), (5, 5)] ; all in hover regime: True
+(f) 13/12 certificate: partial(2..300) = 0.3528919486892925 ; + 1/301 = 0.3562142078255051 <= 13/12: True
+    term lemma (2/3)/n^2 + 3/n^3 <= 1/n^2 iff n>=9: True
+    L*(j)/(j+1)^3 <= 1/(j+1)^2 for all 8 <= j <= 5000: True
+    trivial-cap terms at j=10,100,1000: [3.0263671875, 23.0, 223.0]
+    sum L*(j)/j^2.1 to 2e5: 5.4745321336777755 ; sum L*(j)/j^2 to 2e5 (should diverge like (2/3) ln j): 9.072486144970586 vs (2/3)ln(2e5)= 8.137381763686783
+    beta=0.99: terms L*(j) 2^{-0.01 j} at j=1e4, 1e5: 5.260913376918928e-27 6.22197521819911e-297
+orbit corollary on 6 convergent orbits: OK
+python3 -u leg_cdef.py 20  2.97s user 0.06s system 72% cpu 4.209 total

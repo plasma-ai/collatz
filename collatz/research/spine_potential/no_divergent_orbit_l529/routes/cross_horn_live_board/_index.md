@@ -64,9 +64,11 @@ statement shells; no tier rides any of them.
 
 2. **HELD -- [[theory/g1_tower/L305_arrival_depth_atlas_ii/_index|L305]] and
    [[theory/g1_tower/L521_lock_pinch_package/_index|L521]], the pd manufacture and
-   window-price instruments (tier 0, with L305 fenced to its stated finite
-   censuses/engineered prefixes and L521's divergent clauses fenced to anchored
-   windows).**  Both rows use the same shortcut map, depth
+   window-price instruments (L305 at tier 0 and L521 at tier 1 on the
+   acceptance record under its card's
+   `evidence/verify/refutation_review_715492558/`, with L305 fenced to its
+   stated finite censuses/engineered prefixes and L521's divergent clauses
+   fenced to anchored windows).**  Both rows use the same shortcut map, depth
    \(a_k=v_2(T^k(n)+1)\), attained \(D_3\), and pd predicate as L527.  L305
    supplies the exact strict-interior identity
    \(3a_b=2(b-a-1)+\operatorname{prof}(a+1)\) between consecutive pd times,
@@ -358,8 +360,8 @@ than FaceDIV needs, at FLOOR's price, a price L683 (tier 2) has now paid.
 ## Composed warrant and adjacent-seam audit
 
 The contiguous held prefix ends immediately before entry 3.  Its minimum live
-tier is 0, set by L305/L521 at tier 0, with all qualifications from
-entry 2: it warrants only the exact horn assembly and the listed local H1
+tier is 0, set by L305 at tier 0 (L521 reads tier 1), with all qualifications
+from entry 2: it warrants only the exact horn assembly and the listed local H1
 prices.  Entry 1 does not raise that minimum, and its warrant is stated in its
 own entry rather than assumed from L315's row: the link rests on a kernel-held
 auxiliary declaration, while the tier-2 row certifies L315's own three-kill
