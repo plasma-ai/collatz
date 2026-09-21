@@ -68,12 +68,12 @@ links to its target claims. Operational logs, assignments, and live budgets
 belong in ignored local storage. A fresh clone contains the knowledge needed to
 continue the research without cleaning up a previous run.
 
-PDF attachments use Git LFS. Install Git LFS and run `git lfs install` before
-cloning; in an existing clone whose PDF files contain LFS pointer text instead
-of PDF bytes, run `git lfs install` inside the clone, then `git lfs pull`. Run
-`collatz install-hooks` afterwards: it replaces Git LFS's own pre-push hook with
-the repository's, which performs the LFS upload itself (see
-[AGENTS.md](AGENTS.md)).
+PDF attachments and data assets over 1 MB use Git LFS. Install Git LFS and run
+`git lfs install` before cloning; in an existing clone whose PDF files contain
+LFS pointer text instead of PDF bytes, run `git lfs install` inside the clone,
+then `git lfs pull`. Run `collatz install-hooks` afterwards: it replaces Git
+LFS's own pre-push hook with the repository's, which performs the LFS upload
+itself (see [AGENTS.md](AGENTS.md)).
 
 ## Verification
 
