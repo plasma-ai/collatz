@@ -98,8 +98,10 @@ corpus it names]].
    from the candidate set.
 2. Open the next stratum of new arithmetic: the two-defect corner/straddle
    four-term S-unit word family above the closed area-1 shell, whose
-   exclusion would be the first uniform-in-m result on a primitive word
-   family.
+   exclusion would be a further uniform-in-m result on a primitive word
+   family after
+   [[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717's one-defect
+   circuit-word exclusion]] (author-recorded, tier 0).
 3. Run one dormant lead's stated first test; a mechanism that survives its
    wall answer becomes a route.
 

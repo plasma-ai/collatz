@@ -566,7 +566,35 @@ source. CM supplies a general height bound; it does not have the necessary
 asymptotic size. EF disproves one proposed explanation of short vectors,
 but supplies no theorem classifying every large successive minimum by
 end defects. Such a structural classification and a level-selection
-argument would each require a proof.
+argument would each require a proof. A candidate height law is tested
+against the retained end-defect witnesses (`g_0 = 27, 234, 6208` at
+`r = 9, 12, 16`), the interior-defect witnesses (`r = 14, 18`, spanning
+height at most `2`) and EF28 before it is recorded here: each witness is
+either outside the law's stated scope for a stated reason, or the law is
+wrong.
+
+**Next link at jump levels (unchecked).** At a jump level `r` of Lemma J the
+window `a_1, ..., a_(3r)` is full and untrapped and the difference sequence
+`g_n = a_n - a_(n-1)` has the linear-complexity jump that defines `r`. The
+proposed next link relates the low-height vectors of `Lambda_r` to the
+minimal recurrence polynomials of the window's prefix and their `z`-shifts:
+a recurrence `a_m = -sum_(i=1)^L c_i a_(m-i)` of order `L <= 2r` valid on the
+whole window, with recurrence polynomial `Q_c = 1 + c_1 z + ... + c_L z^L`,
+should give the `2r - L + 1` shifts `z^s Q_c`, `0 <= s <= 2r - L`, as kernel
+vectors, of height equal to the recurrence's after clearing denominators,
+or its integer lift's. This has not been checked, and nothing on this page
+depends on it. If it holds it becomes the next link of the decomposition in
+the sketch above: the height hypothesis of Theorem SM(b) becomes a bound on
+`lambda_(r+1)` by an explicit spanning set whose integer height is accounted
+exactly against the `2^(c r)` budget in the peel-window coordinates of
+section 6, where every budgeted kernel vector is orthogonal to the reversed
+peel window `(u_(2r+1), ..., u_1)`.
+
+An exact experiment that would discriminate between candidate height laws
+is a table of `lambda_(r+1)(Lambda_r)` at every jump level `r* <= 40` of the
+five source families of section 9. The driver checks those 268 levels for
+fullness and trap and computes LLL spanning certificates only at
+`r = 4, 8, 16, 24`; the table would decide nothing infinite.
 
 Automatic sources provide a calibration problem. In the driver's
 paperfolding convention, `F(z)=F(z^2)+z/(1+z^2)` and

@@ -190,7 +190,13 @@ is closed as a family:
 tier 0) excludes every positive integral cycle quotient on one-defect circuit
 words, uniformly in the length and circuit parameters, from L328's width bound
 at tier 1, an exact 2-adic depth, and Hercher's Theorem 23 for at most 91 local
-minima at claims-checked standing. It closes neither L526 nor the corner.
+minima at claims-checked standing. It closes neither L526 nor the corner. Its
+named successor is the
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two-defect
+circuit words route]] (open, tier 0): the words `C' C^s C'' C^t` with two
+circuits distinct from the repeated one, where the composite-block Wronskian
+transfer is the foothold and a separation-uniform statement about
+`W(C, C' C^s C'')` is the missing input.
 
 The moving-conductor question is an **avoidance count**, not a multiplicity
 bound. In the notation of the

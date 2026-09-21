@@ -355,8 +355,12 @@ navigation, never standing.
    obstruction recorded on the door's
    demand_set_published_frontier lead) -- and the
    non-adjacent three-unit stratum; the Delta-consumption side's
-   first uniform-in-m probe (one_defect_uck_rung) is open as a
-   second probe cell. The surviving frontier re-aims at the
+   first uniform-in-m probe (one_defect_uck_rung) is closed as a
+   family by [[theory/g0_cycles/L717_one_defect_uck_exclusion/_index|L717]]
+   (author-recorded, tier 0), which closes neither L526 nor the
+   corner; its named successor is the
+   [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two-defect
+   circuit words route]]. The surviving frontier re-aims at the
    area-3 NON-adjacent three-unit stratum, the ladder-growth
    residue,
    and the

@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T14:00:00Z
-updated: 2026-09-07T11:39:29Z
+updated: 2026-09-21T18:23:12Z
 ---
 
 # research/spine_potential/no_nontrivial_t_cycles_l526/routes
@@ -156,6 +156,13 @@ the normalization identity: F_s(0) = 1 forces Q(t) >= N(t)
 identically, so a Q < 1 certificate can never beat a direct
 emptiness proof — the mechanism survives only as the census-free
 emptiness proof, never as an independent decider.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/two_defect_circuit_words/_index|two_defect_circuit_words/]]: Open route: extend L717's one-defect exclusion to circuit words with
+two circuits distinct from the repeated one, w = C' C^s C'' C^t. The
+composite-block Wronskian transfer is the foothold; the missing input
+is a separation-uniform statement about W(C, C' C^s C'') strong enough
+for L328 width control at m >= 92. Author-recorded throughout, tier 0;
+no claim ID.
 
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/uck_interface/_index|uck_interface/]]: Open reformulation route: the uniform cell kill interface -- UCK(43),
 cell-emptiness at every live cell above the corner denominator, is
