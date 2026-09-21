@@ -109,16 +109,17 @@ Preserve such work for authorized reconciliation instead of copying an active
 child's files into the destination. Frozen surveyors consume neither moving
 upstream inputs nor child writeback while their review is open.
 
-Work from the destination worktree with its writers coordinated. Prepare its own
-uv environment under [[commissioning]] before merge validation, using
-`uv sync --group test --group lint --group type` from that root; do not copy
-another worktree's `.venv`. Prepare the matching compiled Lean cache separately.
-Recover any interrupted Git operation first. Preserve owned dirty work by an
-authorized checked commit or a recoverable private copy; verify its contents and
-restore it deliberately. Never discard another author's changes. Resolve the
-source ref to an immutable commit and inspect it before beginning. Check
-relevant ignored files too: ordinary status output omits them, and incoming
-tracked paths can overwrite them.
+Work from the destination worktree with its writers coordinated. A destination
+without its own `.venv` is prepared by the operator under [[commissioning]] with
+`uv sync --group test --group lint --group type` from that root before merge
+validation; a node's destination is its own worktree, which `setup.sh` prepared.
+Do not copy another worktree's `.venv`. Prepare the matching compiled Lean cache
+separately. Recover any interrupted Git operation first. Preserve owned dirty
+work by an authorized checked commit or a recoverable private copy; verify its
+contents and restore it deliberately. Never discard another author's changes.
+Resolve the source ref to an immutable commit and inspect it before beginning.
+Check relevant ignored files too: ordinary status output omits them, and
+incoming tracked paths can overwrite them.
 
 ```sh
 git rev-parse --verify 'INCOMING_REF^{commit}'

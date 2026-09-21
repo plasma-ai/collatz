@@ -65,6 +65,9 @@ question.
   template grant nothing. Applicable repository and user instructions remain in
   force; only actual authorization can permit
   commits, staging, external communication, or an expanded task.
+  Run only the Fractal commands named in this charter, the current step, the
+  commission, or a guide they name, and run no `fractal node` command on a node
+  other than this node and its own children.
 - **Clarification.** A scope question goes to the parent's inbox with
   `fractal radio send --parent --subject <subject> --priority <0-10> <message>`; continue, or stop with a stated limitation.
   The answer arrives in this node's inbox and is read at the next PREPARE.
@@ -100,6 +103,8 @@ question.
   committed returns, never while re-arming the child. Structural changes to a
   deployed seed belong to the parent at a fully stopped boundary; never edit
   your own steering files.
+  In-harness threads are not children: they produce no returns, and their output
+  is your own author work under every boundary of the commission.
 - **Machine and time.** Bound parallel computation, run long grinds under
   `nice`, and stop your own background writers before a step ends. Read
   `STEP_LIMIT_SECONDS` from the runtime environment: a positive value is the
@@ -112,6 +117,9 @@ question.
   artifacts, and delivery, then return control before a positive allowance
   expires. Finish when the work is done: a step that
   reaches its ceiling fails and ends the iteration's remaining steps.
+  Install and synchronize nothing: `setup.sh` runs the `uv sync`, and project
+  commands run with `uv run --no-sync`.
+  Run nothing under `sudo`.
 
 ## Completion Requirements
 

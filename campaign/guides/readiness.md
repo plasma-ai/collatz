@@ -197,14 +197,12 @@ environment bytes, and these checks establish no paid live acceptance.
 Use harmless disposable material, an explicit spend cap, and the exact settled
 station prompts. Every commission that can acquire sources carries a
 no-purchases clause: acquisition is limited to freely available or already held
-sources. A commission's write scope names the checkpoint directory, the node's
-own `.fractal/<node>/` tree, so that a node does not read its own checkpoint
-writes as a scope breach. `fractal node init` refuses a hyphen in a node name,
-so name the case nodes with underscores. Confirm effective Fable availability
-once per unchanged route/environment with a bounded low-effort request before
-paying for a mixed launch. That check establishes availability only. It is also
-the whole-node Fable surveyor's preflight evidence: `setup.sh` checks only the
-binaries of agents named by a deployed step's `agent:` line, so a node-level
+sources. `fractal node init` refuses a hyphen in a node name, so name the case
+nodes with underscores. Confirm effective Fable availability once per unchanged
+route/environment with a bounded low-effort request before paying for a mixed
+launch. That check establishes availability only. It is also the whole-node
+Fable surveyor's preflight evidence: `setup.sh` checks only the binaries of
+agents named by a deployed step's `agent:` line, so a node-level
 `--agent=claude` override is checked by no launch script. The run relies on
 Fractal's own spend caps, which are per run: keep the private campaign ledger
 described in [[operations]] from the first probe, so that armed caps plus probe

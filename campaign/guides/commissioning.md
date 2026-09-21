@@ -35,19 +35,34 @@ Use concise prose that a cold worker can act on. Include:
 - **Problem and value.** State the target, why the requested work matters, and
   the starting mathematical record. A sustained attack has an editable proof
   route; a scout may be seeking the first route. State whether each proposed
-  implication is held, conditional, or open. Read [[research]] for the working
-  method.
+  implication is held, conditional, or open. Cite corpus pages by path and
+  heading instead of restating their mathematics, so that the worker reads the
+  page and the commission cannot drift from it. Read [[research]] for the
+  working method.
 - **Authority and boundaries.** Supply the applicable user instruction and
-  delegated discretion, the authored surfaces, and any prohibited actions.
-  Separate source edit sites from generated views that must be checked. Name in
-  the write scope every generated row the authored edits produce, by path or by
-  the writer that regenerates it, including the `_index.md` link rows that
-  `wiki update` rewrites under each root the edits touch and the ledger rows of
-  `collatz/lemmas.md` and `collatz/standing.md` that `collatz ledger`
+  delegated discretion, the authored surfaces, and any prohibited actions. The
+  write scope names the node's own `.fractal/<node>/` tree, its checkpoint
+  directory, so that a node does not read its own checkpoint writes as a scope
+  breach. Separate source edit sites from generated views that must be checked.
+  Name in the write scope every generated row the authored edits produce, by
+  path or by the writer that regenerates it, including the `_index.md` link rows
+  that `wiki update` rewrites under each root the edits touch and the ledger
+  rows of `collatz/lemmas.md` and `collatz/standing.md` that `collatz ledger`
   regenerates when a claim card changes. A node reads an unnamed regenerated row
-  as a scope breach and stops at it to ask. Publication and external
-  communication require their applicable authority; a template is not a grant.
-  Existing authorization remains valid for its task.
+  as a scope breach and stops at it to ask. When the authored edits can land a
+  data asset over 1 MB, name in the write scope the `.gitattributes` path line
+  that the Git LFS rule in [AGENTS](../../AGENTS.md) requires, and nothing else
+  in that file. A node allocates no claim ID beyond those its commission grants;
+  for another it requests one through the clarification route with the exact
+  statement, its area, and its dependencies and their standing, and files the
+  card only after the allocation reaches its inbox. The granted claim directory
+  then enters the write scope; until then the result stays on its research page.
+  State the node's web and network authority: only the surveyor's bundle and
+  charter disable web search, as the [station contracts](../stations/README.md)
+  record, so on every other station a ban binds through the commission text
+  alone. Publication and external communication require their applicable
+  authority; a template is not a grant. Existing authorization remains valid for
+  its task.
 - **Inputs and product.** Name reachable files, exact subjects when frozen, the
   expected output, its consumer, and a checkable completion condition. Include
   necessary data and environment requirements. A path in the parent's private
