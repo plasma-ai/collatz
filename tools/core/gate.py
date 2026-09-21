@@ -1,29 +1,22 @@
-"""Implements the convention-6 gate battery as one runnable.
+"""Functions for the repository's non-mathematical gate battery.
 
-One command runs the binding pre-commit gates with a per-leg summary
-and a single exit code: the generated views current, `wiki update`
-pending-free and `wiki lint` clean on every wiki root present, the
-reference linter clean, the display gate clean, the tools test suite
-green, and pre-commit clean on every working file its configuration
-covers (``collatz/`` is excluded whole, and ``lean/`` apart from the
-shell scripts under ``lean/scripts/``). The Lean legs (build, axiom
-audit, and self-test stamp freshness) are too heavy to run by
-default and are never silently certified: they run under ``--lean``,
-run under ``--lean-if-changed`` unless the validated-tree receipt
-(``lean/.lake/validated.json``) already names the prospective ``lean/``
-tree, and otherwise report SKIPPED, visibly; a requested Lean leg fails
-when ``lake`` is missing. Under ``--strict`` a wiki or pre-commit leg
-whose tool is unavailable fails instead of skipping.
+The battery checks generated repository structure, every wiki root, repository
+tests and package doctests, and working files. Mathematical evidence is never
+discovered or executed. Native Lean validation is expensive and therefore opt-in,
+with an explicit visible skip otherwise: ``--lean`` runs it, ``--lean-if-changed``
+runs it unless the validated-tree receipt (``lean/.lake/validated.json``) already
+names the prospective ``lean/`` tree, and ``--strict`` fails a leg whose required
+tool is unavailable instead of skipping it.
 """
 
 from __future__ import annotations
 
 import dataclasses
 import json
+import pathlib
 import shutil
 import subprocess
 import sys
-from pathlib import Path
 from typing import Optional
 
 import tools.core.display_extinction
@@ -37,27 +30,15 @@ __all__ = [
     'run_gate',
 ]
 
-#: wiki roots the battery lints, when present
-_WIKI_ROOTS = WIKI_ROOTS
-
-#: keep subprocess argument lists bounded without skipping covered files
+# bound each hook invocation as the repository's file list grows
 _PRECOMMIT_BATCH_SIZE = 200
-
-#: validated-tree receipt the conditional Lean legs honor (root-relative)
+# keep each failed command's diagnostic tail within the gate summary
+_OUTPUT_TAIL_LIMIT = 400
+# validated-tree receipt the conditional Lean leg honors, relative to the root
 _LEAN_RECEIPT = 'lean/.lake/validated.json'
-
-#: schema version the receipt carries
+# schema version the receipt carries
 _LEAN_RECEIPT_VERSION = 2
-
-#: compiled mathlib root objects, one of which marks a warm lean/.lake cache
-#: (the current Lake layout first, the older one second); a source-only
-#: dependency checkout is not a cache
-_LEAN_MATHLIB_OBJECTS = (
-    'lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean',
-    'lean/.lake/packages/mathlib/.lake/build/lib/Mathlib.olean',
-)
-
-#: runtime content kept out of the lean/ fingerprint
+# runtime content kept out of the lean/ fingerprint
 _LEAN_RUNTIME = ('lean/.lake',)
 
 
@@ -66,10 +47,10 @@ class LegResult:
     """Outcome of one gate leg."""
 
     name: str
-    state: str  # PASS | FAIL | SKIPPED
+    state: str
     detail: str = ''
-    # a SKIPPED leg whose required tool is missing, as opposed to a
-    # deliberate skip (strict mode fails it)
+    # the outcome came from a missing required tool or script; strict mode fails
+    # a SKIPPED leg carrying this mark and leaves deliberate skips alone
     unavailable: bool = False
 
     @property
@@ -79,249 +60,236 @@ class LegResult:
 
 
 def run_gate(
-    root: Path,
+    root: pathlib.Path,
     *,
     lean: bool = False,
     lean_if_changed: bool = False,
     precommit: bool = True,
     strict: bool = False,
 ) -> list[LegResult]:
-    """Run the convention-6 battery at ``root``; return per-leg results.
+    """Run the repository battery at ``root`` and return per-leg outcomes.
 
-    ``lean`` runs the Lean legs unconditionally and refreshes their
-    receipt; ``lean_if_changed`` runs them only when the prospective
-    ``lean/`` tree differs from the receipt's; ``strict`` fails a leg
-    whose required tool is unavailable instead of skipping it.
+    ``lean`` runs the Lean leg unconditionally and refreshes its validated-tree
+    receipt; ``lean_if_changed`` runs it only when the prospective ``lean/``
+    tree differs from the receipt's; ``strict`` fails a leg whose required tool
+    is unavailable instead of skipping it.
     """
-    legs: list[LegResult] = []
+    # check generated corpus structure
+    root = root.resolve()
+    legs = [_ledger_leg(root)]
 
-    # generated views current
-    math_root = root / MATH_DIR
-    if math_root.is_dir():
-        try:
-            stale = tools.core.ledger.stale_views(math_root)
-            names = ', '.join(stale)
-            legs.append(
-                LegResult('ledger --check', 'PASS')
-                if not stale
-                else LegResult(
-                    'ledger --check', 'FAIL', f'stale: {names} (run `collatz ledger`)'
-                )
-            )
-        except ValueError as e:
-            legs.append(LegResult('ledger --check', 'FAIL', f'{e}'))
-    else:
-        legs.append(LegResult('ledger --check', 'SKIPPED', f'no {MATH_DIR}/ root'))
+    # check navigation and lint for each wiki root
+    for wiki_root in WIKI_ROOTS:
+        legs.append(_wiki_leg(root, wiki_root))
 
-    # wiki update pending-free + lint clean, per root present
-    for name in _WIKI_ROOTS:
-        if not (root / name).is_dir():
-            legs.append(LegResult(f'wiki {name}', 'SKIPPED', f'no {name}/ root'))
-            continue
-        update = _run_binary('wiki', 'update', '--path', name, '--check', cwd=root)
-        if update.returncode == 127:
-            legs.append(
-                LegResult(
-                    f'wiki {name}', 'SKIPPED', 'wiki unavailable', unavailable=True
-                )
-            )
-            continue
-        if update.returncode:
-            legs.append(
-                LegResult(
-                    f'wiki {name}',
-                    'FAIL',
-                    f'update pending: {_tail(update)}',
-                )
-            )
-            continue
-        lint = _run_binary('wiki', 'lint', '--path', name, cwd=root)
-        legs.append(
-            LegResult(f'wiki {name}', 'PASS')
-            if lint.returncode == 0
-            else LegResult(f'wiki {name}', 'FAIL', f'lint: {_lint_detail(lint)}')
-        )
+    # check the reference and display surfaces
+    legs.append(_reflint_leg(root))
+    legs.append(_display_gate_leg(root))
 
-    # reference linter
-    report = tools.core.reflint.lint_references(root)
-    legs.append(
-        LegResult('reflint', 'PASS')
-        if report.clean
-        else LegResult(
-            'reflint', 'FAIL', f'{len(report.issues)} finding(s): {report.issues[0]}'
-        )
-    )
-
-    # display gate
-    display = tools.core.display_extinction.audit_display_extinction(root)
-    legs.append(
-        LegResult('display-gate', 'PASS')
-        if display.clean
-        else LegResult(
-            'display-gate',
-            'FAIL',
-            f'{len(display.offending)} offending display(s),'
-            f' {len(display.issues)} issue(s)',
-        )
-    )
-
-    # repository tests and package doctests, bounded by the root configuration
-    if not (root / 'tests').is_dir() or not (root / 'tools').is_dir():
-        legs.append(LegResult('pytest tools', 'SKIPPED', 'no tests/ or tools/ tree'))
-    elif not (root / 'pyproject.toml').is_file():
-        legs.append(LegResult('pytest tools', 'FAIL', 'missing pyproject.toml'))
+    # run tests and the remaining repository checks
+    if not (root / 'pyproject.toml').is_file():
+        legs.append(LegResult('pytest', 'FAIL', 'missing pyproject.toml'))
     else:
         pytest = _run_binary(
-            'python', '-m', 'pytest', '-c', str(root / 'pyproject.toml'), '-q', cwd=root
+            'python',
+            '-m',
+            'pytest',
+            '-c',
+            'pyproject.toml',
+            '-q',
+            cwd=root,
         )
-        legs.append(
-            LegResult('pytest tools', 'PASS')
-            if pytest.returncode == 0
-            else LegResult('pytest tools', 'FAIL', _tail(pytest))
-        )
-
-    # Cover existing tracked and untracked files so an unstaged migration
-    # receives the same checks as its eventual committed tree; only the
-    # paths the configuration excludes whole are dropped here.
-    if precommit and (root / '.pre-commit-config.yaml').is_file():
-        try:
-            covered = [
-                name
-                for name in (
-                    path.relative_to(root).as_posix()
-                    for path in tools.core.files.repository_files(root)
-                )
-                if tools.core.files.reaches_precommit(name)
-            ]
-        except RuntimeError as e:
-            legs.append(LegResult('pre-commit', 'FAIL', str(e)))
-        else:
-            failures = []
-            unavailable = False
-            for start in range(0, len(covered), _PRECOMMIT_BATCH_SIZE):
-                pc = _run_binary(
-                    'pre-commit',
-                    'run',
-                    '--files',
-                    *covered[start : start + _PRECOMMIT_BATCH_SIZE],
-                    cwd=root,
-                )
-                if pc.returncode == 127:
-                    unavailable = True
-                    break
-                if pc.returncode:
-                    failures.append(_tail(pc))
-            if unavailable:
-                legs.append(
-                    LegResult(
-                        'pre-commit',
-                        'SKIPPED',
-                        'pre-commit unavailable',
-                        unavailable=True,
-                    )
-                )
-            elif failures:
-                legs.append(LegResult('pre-commit', 'FAIL', '; '.join(failures)))
-            else:
-                legs.append(LegResult('pre-commit', 'PASS', f'{len(covered)} file(s)'))
-    else:
-        legs.append(
-            LegResult(
-                'pre-commit',
-                'SKIPPED',
-                'disabled' if not precommit else 'no config',
-            )
-        )
-
-    # lean build + audit: opt-in, never silently certified
-    if not (root / 'lean').is_dir():
-        legs.append(LegResult('lean build+audit+stamp', 'SKIPPED', 'no lean/ project'))
-    elif not (lean or lean_if_changed):
-        legs.append(
-            LegResult(
-                'lean build+audit+stamp',
-                'SKIPPED',
-                'heavy leg; run with --lean or --lean-if-changed'
-                ' (skipped is never certified)',
-            )
-        )
-    else:
-        legs.append(_lean_leg(root, conditional=lean_if_changed and not lean))
-
-    # strict mode: a missing required tool fails its leg instead of skipping
+        legs.append(_command_leg('pytest', pytest))
+    legs.append(_precommit_leg(root, enabled=precommit))
+    legs.append(_lean_leg(root, lean=lean, lean_if_changed=lean_if_changed))
+    # fail, instead of skipping, any leg whose required tool was missing
     if strict:
         legs = [_strict(leg) for leg in legs]
-
     return legs
 
 
 # ------ helper functions
 
 
-def _lean_leg(root: Path, *, conditional: bool) -> LegResult:
-    """Run the Lean legs at ``root/lean``, keeping the validated-tree receipt.
+def _ledger_leg(root: pathlib.Path) -> LegResult:
+    """Check the generated claim views at the mathematics root without rewriting."""
+    # require the mathematics root
+    if not (root / MATH_DIR).is_dir():
+        return LegResult('ledger --check', 'FAIL', f'missing required {MATH_DIR}/ root')
+    # compare each generated view with its regeneration
+    try:
+        stale = tools.core.ledger.stale_views(root / MATH_DIR)
+    except ValueError as e:
+        return LegResult('ledger --check', 'FAIL', f'{e}')
+    if stale:
+        names = ', '.join(stale)
+        return LegResult(
+            'ledger --check', 'FAIL', f'stale: {names} (run `collatz ledger`)'
+        )
+    return LegResult('ledger --check', 'PASS')
 
-    The prospective ``lean/`` tree is fingerprinted first; when there
-    is none (no Git checkout, or Git cannot produce the tree) the legs
-    simply run and the detail says why. When ``conditional`` and the
-    receipt already names that tree, the leg skips. A cold
-    ``lean/.lake`` cache (no compiled mathlib objects) fails before any
-    build starts. The shell gate checks the build, audit, and self-test
-    stamp freshness. After it passes, the receipt is written only when
-    the fingerprint recomputed afterwards still matches -- inputs that
-    changed during validation fail the leg, since the validated bytes are
-    not the bytes a commit would record, and leave no receipt behind.
+
+def _reflint_leg(root: pathlib.Path) -> LegResult:
+    """Lint every reference surface of the repository."""
+    report = tools.core.reflint.lint_references(root)
+    if report.clean:
+        return LegResult('reflint', 'PASS')
+    return LegResult(
+        'reflint', 'FAIL', f'{len(report.issues)} finding(s): {report.issues[0]}'
+    )
+
+
+def _display_gate_leg(root: pathlib.Path) -> LegResult:
+    """Audit the rational and registered irrational decimal displays."""
+    display = tools.core.display_extinction.audit_display_extinction(root)
+    if display.clean:
+        return LegResult('display-gate', 'PASS')
+    return LegResult(
+        'display-gate',
+        'FAIL',
+        f'{len(display.offending)} offending display(s),'
+        f' {len(display.issues)} issue(s)',
+    )
+
+
+def _wiki_leg(root: pathlib.Path, wiki_root: str) -> LegResult:
+    """Check generated navigation and lint one required wiki root."""
+    # require the wiki root
+    name = f'wiki {wiki_root}'
+    if not (root / wiki_root).is_dir():
+        return LegResult(name, 'FAIL', f'missing required {wiki_root}/ root')
+    # check generated navigation, skipping visibly when the tool is missing
+    update = _run_binary('wiki', 'update', '--path', wiki_root, '--check', cwd=root)
+    if update.returncode == 127:
+        return LegResult(name, 'SKIPPED', 'wiki unavailable', unavailable=True)
+    if update.returncode:
+        return LegResult(name, 'FAIL', f'update: {_tail(update)}')
+    # lint authored wiki content
+    lint = _run_binary('wiki', 'lint', '--path', wiki_root, cwd=root)
+    if lint.returncode:
+        return LegResult(name, 'FAIL', f'lint: {_lint_detail(lint)}')
+    return LegResult(name, 'PASS')
+
+
+def _precommit_leg(root: pathlib.Path, *, enabled: bool) -> LegResult:
+    """Run pre-commit on every existing working file in bounded batches."""
+    # check whether the leg can run
+    if not enabled:
+        return LegResult('pre-commit', 'SKIPPED', 'disabled by --no-precommit')
+    if not (root / '.pre-commit-config.yaml').is_file():
+        return LegResult('pre-commit', 'FAIL', 'missing .pre-commit-config.yaml')
+    # enumerate authoritative working-file coverage
+    try:
+        covered = [
+            name
+            for name in (
+                path.relative_to(root).as_posix()
+                for path in tools.core.files.repository_files(root)
+            )
+            # the paths the configuration excludes whole never reach a hook
+            if tools.core.files.reaches_precommit(name)
+        ]
+    except RuntimeError as e:
+        return LegResult('pre-commit', 'FAIL', f'working-file enumeration: {e}')
+
+    # run hooks in bounded batches and collect failures
+    failures = []
+    for start in range(0, len(covered), _PRECOMMIT_BATCH_SIZE):
+        result = _run_binary(
+            'pre-commit',
+            'run',
+            '--files',
+            *covered[start : start + _PRECOMMIT_BATCH_SIZE],
+            cwd=root,
+        )
+        if result.returncode == 127:
+            return LegResult(
+                'pre-commit', 'SKIPPED', 'pre-commit unavailable', unavailable=True
+            )
+        if result.returncode:
+            failures.append(_tail(result))
+    if failures:
+        return LegResult('pre-commit', 'FAIL', '; '.join(failures))
+    return LegResult('pre-commit', 'PASS', f'{len(covered)} file(s)')
+
+
+def _lean_leg(
+    root: pathlib.Path,
+    *,
+    lean: bool,
+    lean_if_changed: bool,
+) -> LegResult:
+    """Run the opt-in Lean launcher, keeping the validated-tree receipt.
+
+    The launcher owns the build, audit, and stamp checks. The prospective
+    ``lean/`` tree is fingerprinted first; when there is none (no Git checkout,
+    or Git cannot produce the tree) the launcher simply runs and the detail says
+    why. When only ``lean_if_changed`` is requested and the receipt already
+    names that tree, the leg skips. After the launcher passes, the receipt is
+    written only when the fingerprint recomputed afterwards still matches:
+    inputs that changed during validation fail the leg, since the validated
+    bytes are not the bytes a commit would record, and leave no receipt behind.
     """
+    # disclose the opt-in boundary
     name = 'lean build+audit+stamp'
+    if not (lean or lean_if_changed):
+        return LegResult(
+            name=name,
+            state='SKIPPED',
+            detail=(
+                'heavy leg; run with --lean or --lean-if-changed'
+                ' (skipped is never certified)'
+            ),
+        )
     # fingerprint the prospective lean/ tree, runtime content excluded
     before, reason = _fingerprint(root)
     # honor a receipt naming exactly this tree
-    if conditional and (before is not None) and (before == _read_receipt(root)):
+    conditional = lean_if_changed and not lean
+    if conditional and before is not None and before == _read_receipt(root):
         return LegResult(
-            name,
-            'SKIPPED',
-            f'unchanged inputs previously validated (receipt {_LEAN_RECEIPT})',
+            name=name,
+            state='SKIPPED',
+            detail=f'unchanged inputs previously validated (receipt {_LEAN_RECEIPT})',
         )
-    # a cold cache (a source-only mathlib checkout included) never starts a
-    # from-scratch build
-    if not any((root / path).is_file() for path in _LEAN_MATHLIB_OBJECTS):
+
+    # run the authoritative Lean launcher
+    launcher = root / 'lean' / 'scripts' / 'gate.sh'
+    if not launcher.is_file():
+        return LegResult(name, 'FAIL', 'missing lean/scripts/gate.sh')
+    result = _run_binary('bash', 'scripts/gate.sh', cwd=root / 'lean')
+    if result.returncode:
         return LegResult(
-            name,
-            'FAIL',
-            "lean/.lake is cold: run 'lake exe cache get' in lean/ or provide"
-            ' a matching compiled cache before rerunning',
+            name=name,
+            state='FAIL',
+            detail=_tail(result),
+            unavailable=result.returncode == 127,
         )
-    # a requested Lean leg without lake cannot do what was asked: a failure
-    # of the request, never a skip (--strict governs the always-on legs)
-    if shutil.which('lake') is None:
-        return LegResult(name, 'FAIL', 'lake unavailable')
-    # run the authoritative build, audit, and self-test freshness checks
-    gate = _run_binary('bash', 'lean/scripts/gate.sh', cwd=root)
-    if gate.returncode:
-        return LegResult(name, 'FAIL', _tail(gate))
     checked = 'build, audit, and refusal-test stamp checked'
+
     # record the validated tree only when there is one and the inputs held still
     if before is None:
         return LegResult(name, 'PASS', f'{checked}; {reason}; no receipt written')
     after, _ = _fingerprint(root)
     if after != before:
         return LegResult(
-            name,
-            'FAIL',
-            'inputs under lean/ changed during validation; rerun the gate'
-            ' (no receipt written)',
+            name=name,
+            state='FAIL',
+            detail=(
+                'inputs under lean/ changed during validation; rerun the gate'
+                ' (no receipt written)'
+            ),
         )
     _write_receipt(root, before)
     return LegResult(name, 'PASS', f'{checked}; receipt written ({_LEAN_RECEIPT})')
 
 
-def _fingerprint(root: Path) -> tuple[Optional[str], str]:
+def _fingerprint(root: pathlib.Path) -> tuple[Optional[str], str]:
     """Return the prospective ``lean/`` tree id and, when there is none, why.
 
-    Outside a Git checkout the reason is fixed; when Git cannot produce
-    the tree inside one (a ``lean/`` holding no trackable content, an
-    index Git refuses to read) the reason carries Git's message, so the
-    leg never mislabels a checkout as absent.
+    Outside a Git checkout the reason is fixed; when Git cannot produce the tree
+    inside one (a ``lean/`` holding no trackable content, an index Git refuses
+    to read) the reason carries Git's message, so the leg never mislabels a
+    checkout as absent.
     """
     # fingerprint the prospective lean/ tree, runtime content excluded
     try:
@@ -334,11 +302,11 @@ def _fingerprint(root: Path) -> tuple[Optional[str], str]:
     return tree, ''
 
 
-def _read_receipt(root: Path) -> Optional[str]:
+def _read_receipt(root: pathlib.Path) -> Optional[str]:
     """Return the tree id the validated-tree receipt names, else ``None``.
 
-    A missing, unreadable, malformed, or older-schema receipt reads as
-    ``None``, so the full shell gate runs again before its result is trusted.
+    A missing, unreadable, malformed, or other-version receipt reads as
+    ``None``, so the full launcher runs again before its result is trusted.
     """
     # a missing receipt certifies nothing
     path = root / _LEAN_RECEIPT
@@ -359,9 +327,9 @@ def _read_receipt(root: Path) -> Optional[str]:
     return tree
 
 
-def _write_receipt(root: Path, tree: str) -> None:
+def _write_receipt(root: pathlib.Path, tree: str) -> None:
     """Record ``tree`` as the validated ``lean/`` tree in the receipt file."""
-    # write the record under the (ignored) lake cache directory
+    # write the record under the ignored Lake cache directory
     path = root / _LEAN_RECEIPT
     path.parent.mkdir(parents=True, exist_ok=True)
     data = {'version': _LEAN_RECEIPT_VERSION, 'tree': tree}
@@ -377,18 +345,44 @@ def _strict(leg: LegResult) -> LegResult:
     return leg
 
 
-def _run_binary(name: str, *args: str, cwd: Path) -> subprocess.CompletedProcess:
-    """Run a console script (venv-first, then PATH); 127 when unavailable."""
+def _run_binary(
+    name: str,
+    *arguments: str,
+    cwd: pathlib.Path,
+) -> subprocess.CompletedProcess:
+    """Run a console script venv-first, then on ``PATH``; return 127 if absent."""
+    # resolve the binary from the invoking environment first
     if name == 'python':
         binary = sys.executable
     else:
-        executable = Path(sys.executable)
+        executable = pathlib.Path(sys.executable)
         binary = shutil.which(name, path=f'{executable.parent}') or shutil.which(name)
+    # report missing dependencies without silently skipping their legs
     if binary is None:
         return subprocess.CompletedProcess(
-            args=(name, *args), returncode=127, stdout=f'{name} unavailable', stderr=''
+            args=(name, *arguments),
+            returncode=127,
+            stdout=f'{name} unavailable',
+            stderr='',
         )
-    return subprocess.run([binary, *args], cwd=cwd, capture_output=True, text=True)
+    return subprocess.run(
+        [binary, *arguments],
+        cwd=cwd,
+        capture_output=True,
+        text=True,
+    )
+
+
+def _command_leg(name: str, result: subprocess.CompletedProcess) -> LegResult:
+    """Convert one subprocess result to a blocking gate outcome."""
+    if result.returncode == 0:
+        return LegResult(name, 'PASS')
+    return LegResult(
+        name=name,
+        state='FAIL',
+        detail=_tail(result),
+        unavailable=result.returncode == 127,
+    )
 
 
 def _lint_detail(result: subprocess.CompletedProcess, limit: int = 500) -> str:
@@ -401,7 +395,10 @@ def _lint_detail(result: subprocess.CompletedProcess, limit: int = 500) -> str:
     return text[:limit] + (' ...' if len(text) > limit else '')
 
 
-def _tail(result: subprocess.CompletedProcess, limit: int = 200) -> str:
-    """Return the run's last output characters, one line."""
+def _tail(
+    result: subprocess.CompletedProcess,
+    limit: int = _OUTPUT_TAIL_LIMIT,
+) -> str:
+    """Return a subprocess's final output characters folded to one line."""
     text = (result.stdout + result.stderr).strip()
-    return ' '.join(text[-limit:].split())
+    return ' '.join(text[-limit:].split()) or f'exit {result.returncode}'

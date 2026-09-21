@@ -10,8 +10,9 @@ import typer
 from typer.testing import CliRunner
 
 import tools
+import tools.core.gate
 import tools.core.screen
-from tools.cli.cmd.tools import screen
+from tools.cli.cmd.tools import gate, screen
 
 from .._helpers import run_git, write_claim, write_page, write_registered_displays
 from .conftest import run_collatz
@@ -19,9 +20,12 @@ from .conftest import run_collatz
 __all__ = [
     'test_version_flag_reports_the_package_version',
     'test_ledger_command_writes_checks_and_converges',
-    'test_ledger_command_fails_cleanly_off_a_math_root',
+    'test_ledger_command_fails_cleanly_off_a_repository',
     'test_gate_rejects_lean_with_lean_if_changed',
     'test_gate_reports_missing_pytest_configuration_without_a_traceback',
+    'test_gate_reports_missing_repository_as_command_error',
+    'test_gate_forwards_the_receipt_and_strict_flags',
+    'test_gate_splits_findings_and_disclosures_between_streams',
     'test_reflint_command_reports_findings_with_exit_codes',
     'test_display_gate_command_reports_hits_and_findings_with_exit_codes',
     'test_screen_exclusions_are_optional_and_repeatable',
@@ -44,7 +48,7 @@ def test_version_flag_reports_the_package_version(tmp_path: pathlib.Path) -> Non
 
 def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> None:
     """Test the ledger command's write, check, and convergence over both views."""
-    # generate over an empty corpus, defaulting to collatz/ under the cwd
+    # generate over an empty corpus at the repository root, the cwd by default
     (tmp_path / 'collatz').mkdir()
     result = run_collatz(tmp_path, 'ledger')
     assert result.returncode == 0, result.stderr
@@ -64,9 +68,9 @@ def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> N
         'standing.md is stale (run `collatz ledger` to apply).\n'
     )
     # regenerating converges: write, then a no-op write
-    result = run_collatz(tmp_path, 'ledger', '--path', 'collatz')
+    result = run_collatz(tmp_path, 'ledger', '--path', '.')
     assert result.stdout == 'Wrote lemmas.md.\nWrote standing.md.\n'
-    result = run_collatz(tmp_path, 'ledger', '--path', 'collatz')
+    result = run_collatz(tmp_path, 'ledger', '--path', '.')
     assert result.stdout == 'lemmas.md and standing.md are up to date.\n'
     content = (tmp_path / 'collatz' / 'lemmas.md').read_text(encoding='utf-8')
     assert '| L1 |' in content
@@ -87,13 +91,13 @@ def test_ledger_command_writes_checks_and_converges(tmp_path: pathlib.Path) -> N
     )
 
 
-def test_ledger_command_fails_cleanly_off_a_math_root(
+def test_ledger_command_fails_cleanly_off_a_repository(
     tmp_path: pathlib.Path,
 ) -> None:
-    """Test that a missing math root is a runtime error, not a traceback."""
+    """Test that a missing repository root is a command error, not a traceback."""
     result = run_collatz(tmp_path, 'ledger', '--path', 'nowhere')
     assert result.returncode == 2, result.stdout
-    assert result.stderr.startswith('Error: No math root at:')
+    assert result.stderr.startswith('Error: No repository at ')
     assert 'Traceback' not in result.stderr
 
 
@@ -113,9 +117,98 @@ def test_gate_reports_missing_pytest_configuration_without_a_traceback(
     (tmp_path / 'tools').mkdir()
     result = run_collatz(tmp_path, 'gate', '--no-precommit')
     assert result.returncode == 1, (result.stdout, result.stderr)
-    assert '[FAIL] pytest tools  missing pyproject.toml\n' in result.stdout
+    assert '[FAIL] pytest  missing pyproject.toml\n' in result.stdout
     assert 'Traceback' not in result.stdout + result.stderr
     assert 'FileNotFoundError' not in result.stdout + result.stderr
+
+
+def test_gate_reports_missing_repository_as_command_error(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test that command errors use stderr and exit 2, not failed-check exit 1."""
+    result = run_collatz(tmp_path, 'gate', '--path', str(tmp_path / 'missing'))
+    assert result.returncode == 2
+    assert result.stdout == ''
+    assert 'Error: No repository at ' in result.stderr
+    assert 'Traceback' not in result.stderr
+
+
+def test_gate_forwards_the_receipt_and_strict_flags(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Test that the conditional Lean and strict flags reach the battery unchanged."""
+    received: dict[str, object] = {}
+
+    def run_gate(
+        root: pathlib.Path, **kwargs: object
+    ) -> list[tools.core.gate.LegResult]:
+        received.update(root=root, **kwargs)
+        return []
+
+    # stub only the result boundary; core tests own the gate decisions
+    monkeypatch.setattr(tools.core.gate, 'run_gate', run_gate)
+    app = gate(typer.Typer())
+    arguments = ['--path', str(tmp_path), '--lean-if-changed', '--strict']
+    result = CliRunner().invoke(app, arguments)
+    assert result.exit_code == 0, result.output
+    assert received == {
+        'root': tmp_path.resolve(),
+        'lean': False,
+        'lean_if_changed': True,
+        'precommit': True,
+        'strict': True,
+    }
+
+
+@pytest.mark.parametrize(
+    argnames=('state', 'exit_code', 'stdout', 'stderr'),
+    argvalues=[
+        (
+            'PASS',
+            0,
+            'Gate battery passed.\n',
+            '[PASS] reflint\n'
+            '[PASS] pytest  fixture result\n'
+            '[SKIPPED] lean build+audit+stamp  opt-in\n'
+            'gate: 3 legs, 0 failed\n',
+        ),
+        (
+            'FAIL',
+            1,
+            '[FAIL] pytest  fixture result\ngate: 3 legs, 1 failed\n',
+            '[PASS] reflint\n[SKIPPED] lean build+audit+stamp  opt-in\n',
+        ),
+    ],
+    ids=['passed', 'failed'],
+)
+def test_gate_splits_findings_and_disclosures_between_streams(
+    tmp_path: pathlib.Path,
+    monkeypatch: pytest.MonkeyPatch,
+    state: str,
+    exit_code: int,
+    stdout: str,
+    stderr: str,
+) -> None:
+    """Test findings and final success use stdout while disclosures use stderr."""
+    legs = [
+        tools.core.gate.LegResult('reflint', 'PASS'),
+        tools.core.gate.LegResult('pytest', state, 'fixture result'),
+        tools.core.gate.LegResult('lean build+audit+stamp', 'SKIPPED', 'opt-in'),
+    ]
+
+    def run_gate(
+        root: pathlib.Path, **kwargs: object
+    ) -> list[tools.core.gate.LegResult]:
+        return legs
+
+    # stub only the result boundary; core tests own the gate decisions
+    monkeypatch.setattr(tools.core.gate, 'run_gate', run_gate)
+    app = gate(typer.Typer())
+    result = CliRunner().invoke(app, ['--path', str(tmp_path)])
+    assert result.exit_code == exit_code, result.output
+    assert result.stdout == stdout
+    assert result.stderr == stderr
 
 
 def test_reflint_command_reports_findings_with_exit_codes(
@@ -276,7 +369,7 @@ def test_screen_rejects_malformed_options_before_repository_access(
     assert 'Usage:' in result.stderr
     assert 'Invalid value:' in result.stderr
     assert option in result.stderr
-    assert 'No repository at:' not in result.stderr
+    assert 'No repository at ' not in result.stderr
     assert 'Traceback' not in result.stderr
 
 

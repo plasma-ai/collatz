@@ -1,8 +1,7 @@
-"""Implements `collatz` commands."""
+"""Implements ``collatz`` commands."""
 
 from __future__ import annotations
 
-import pathlib
 from typing import Optional
 
 import typer
@@ -16,7 +15,7 @@ import tools.core.reflint
 import tools.core.screen
 from tools.constants import LEDGER_FILE, MATH_DIR, STANDING_FILE
 
-from ..utils import command
+from ..utils import command, resolve_root
 
 __all__ = [
     'version',
@@ -50,15 +49,15 @@ def version(app: typer.Typer) -> typer.Typer:
 
     @app.callback()
     def _main(version: Optional[bool] = version) -> None:
-        """Command-line interface for the Collatz corpus."""
+        """Shared tools for the Collatz corpus."""
 
     return app
 
 
 def ledger(app: typer.Typer) -> typer.Typer:
     """Register the ``ledger`` command."""
-    # math root option
-    path_help = 'Corpus root holding theory/ claims (default: collatz/ under the cwd).'
+    # repository root option
+    path_help = 'Repository root (default: the cwd).'
     path = typer.Option(None, '--path', help=path_help)
     # check flag
     check_help = 'Report staleness without writing (exit 1 when either view is stale).'
@@ -69,7 +68,7 @@ def ledger(app: typer.Typer) -> typer.Typer:
         path: Optional[str] = path,
         check: bool = check,
     ) -> None:
-        """Regenerate the claim ledger and standing view from claim frontmatter.
+        """Regenerate the claim ledger and standing view from claim metadata.
 
         Scans the corpus's theory/ tree for claim folders once and
         rewrites both generated views -- `lemmas.md` (one row per claim
@@ -82,11 +81,11 @@ def ledger(app: typer.Typer) -> typer.Typer:
         each stale view without writing; scripts should branch on the
         exit code (0 current, 1 stale).
         """
-        # resolve the math root
-        root = _resolve_math_root(path)
+        # resolve the repository root
+        root = resolve_root(path)
         # check mode: report staleness without writing
         if check:
-            stale = tools.core.ledger.stale_views(root)
+            stale = tools.core.ledger.stale_views(root / MATH_DIR)
             if stale:
                 for name in stale:
                     typer.echo(f'{name} is stale (run `collatz ledger` to apply).')
@@ -94,7 +93,7 @@ def ledger(app: typer.Typer) -> typer.Typer:
             typer.echo(f'{LEDGER_FILE} and {STANDING_FILE} are up to date.')
             return
         # regenerate the views, naming each one rewritten
-        written = tools.core.ledger.write_views(root)
+        written = tools.core.ledger.write_views(root / MATH_DIR)
         for name in written:
             typer.echo(f'Wrote {name}.')
         if not written:
@@ -130,12 +129,7 @@ def reflint(app: typer.Typer) -> typer.Typer:
         exit code rather than parse the findings (0 clean, 1 findings).
         """
         # resolve the repository root
-        if path:
-            root = pathlib.Path(path).expanduser().resolve()
-        else:
-            root = pathlib.Path.cwd()
-        if not root.is_dir():
-            raise NotADirectoryError(f'No repository at: {root}')
+        root = resolve_root(path)
         # lint the reference surfaces
         report = tools.core.reflint.lint_references(root)
         # disclose advisory notes on stderr
@@ -171,10 +165,7 @@ def display_gate(app: typer.Typer) -> typer.Typer:
         unregistered irrational displays are outside this coverage.
         """
         # resolve the repository root
-        if path:
-            root = pathlib.Path(path).expanduser().resolve()
-        else:
-            root = pathlib.Path.cwd()
+        root = resolve_root(path)
         # run the complete audit; issues go to stdout, notes to stderr —
         # the one stream convention every collatz command shares
         report = tools.core.display_extinction.audit_display_extinction(root)
@@ -208,21 +199,28 @@ def gate(app: typer.Typer) -> typer.Typer:
     path = typer.Option(None, '--path', help=path_help)
     # lean flag
     lean_help = (
-        'Run the heavy Lean legs (build + audit + self-test stamp) and refresh their'
-        ' validated-tree receipt (mutex with --lean-if-changed).'
+        'Run lean/scripts/gate.sh (build, audit, and refusal stamp) and refresh'
+        ' its validated-tree receipt (mutually exclusive with --lean-if-changed).'
     )
     lean = typer.Option(False, '--lean', help=lean_help)
     # lean-if-changed flag
     lean_if_changed_help = (
-        'Run the Lean legs only when the prospective lean/ tree differs from the'
-        ' validated-tree receipt lean/.lake/validated.json (mutex with --lean).'
+        'Run lean/scripts/gate.sh only when the prospective lean/ tree differs'
+        ' from the validated-tree receipt lean/.lake/validated.json (mutually'
+        ' exclusive with --lean).'
     )
     lean_if_changed = typer.Option(
-        False, '--lean-if-changed', help=lean_if_changed_help
+        False,
+        '--lean-if-changed',
+        help=lean_if_changed_help,
     )
-    # pre-commit flag
-    precommit_help = 'Run the pre-commit leg (on by default).'
-    precommit = typer.Option(True, '--precommit/--no-precommit', help=precommit_help)
+    # precommit flag
+    precommit_help = 'Run pre-commit on working files (on by default).'
+    precommit = typer.Option(
+        True,
+        '--precommit/--no-precommit',
+        help=precommit_help,
+    )
     # strict flag
     strict_help = (
         'Fail a leg whose required tool (wiki, pre-commit) is unavailable'
@@ -238,35 +236,27 @@ def gate(app: typer.Typer) -> typer.Typer:
         precommit: bool = precommit,
         strict: bool = strict,
     ) -> None:
-        """Run the whole convention-6 gate battery as one command.
+        """Run the repository's non-mathematical gate battery.
 
-        Runs every binding pre-commit gate with a per-leg summary and
-        one exit code: generated-view freshness, `wiki update`/`wiki
-        lint` per wiki root, the reference linter, the display gate,
-        the tools test suite, and pre-commit. The Lean legs are opt-in:
-        --lean always runs them and refreshes the validated-tree
-        receipt (lean/.lake/validated.json); --lean-if-changed skips
-        them while the receipt names the prospective lean/ tree and
-        runs them otherwise; without either they report SKIPPED -- a
-        skipped leg is visible, never silently certified. A cold
-        lean/.lake cache or a missing lake fails a requested Lean leg
-        instead of building from scratch or skipping. With --strict, a
-        leg whose required tool (wiki, pre-commit) is unavailable fails
-        instead of skipping.
+        Mathematical evidence is not run. Lean validation is opt-in and a skip
+        is reported visibly: ``--lean`` always runs it and refreshes the
+        validated-tree receipt (lean/.lake/validated.json); ``--lean-if-changed``
+        skips it while the receipt names the prospective lean/ tree and runs it
+        otherwise. The receipt is a gate convenience, never an acceptance
+        record. With ``--strict``, a leg whose required tool (wiki, pre-commit)
+        is unavailable fails instead of skipping.
+
+        Scripts should branch on the exit code rather than parse the findings
+        (0 all requested legs passed, 1 failed legs, 2 command or usage error).
         """
-        # validate arguments
+        # validate arguments before running any gate leg
         if lean and lean_if_changed:
             raise typer.BadParameter(
                 '--lean and --lean-if-changed are mutually exclusive.'
             )
         # resolve the repository root
-        if path:
-            root = pathlib.Path(path).expanduser().resolve()
-        else:
-            root = pathlib.Path.cwd()
-        if not root.is_dir():
-            raise NotADirectoryError(f'No repository at: {root}')
-        # run the battery and print the per-leg summary
+        root = resolve_root(path)
+        # run the selected gate legs
         legs = tools.core.gate.run_gate(
             root,
             lean=lean,
@@ -274,14 +264,14 @@ def gate(app: typer.Typer) -> typer.Typer:
             precommit=precommit,
             strict=strict,
         )
+        # report findings and gate the exit code
         failed = [leg for leg in legs if leg.failed]
         for leg in legs:
             detail = f'  {leg.detail}' if leg.detail else ''
             typer.echo(f'[{leg.state}] {leg.name}{detail}', err=not leg.failed)
-        typer.echo(
-            f'gate: {len(legs)} leg(s), {len(failed)} failed',
-            err=not failed,
-        )
+        count = len(legs)
+        s = 's' if count != 1 else ''
+        typer.echo(f'gate: {count} leg{s}, {len(failed)} failed', err=not failed)
         if failed:
             raise SystemExit(1)
         typer.echo('Gate battery passed.')
@@ -379,12 +369,7 @@ def screen(app: typer.Typer) -> typer.Typer:
                 tools.core.screen.Admission(check=check, path=admitted, warrant=text)
             )
         # resolve the repository root
-        if path:
-            root = pathlib.Path(path).expanduser().resolve()
-        else:
-            root = pathlib.Path.cwd()
-        if not root.is_dir():
-            raise NotADirectoryError(f'No repository at: {root}')
+        root = resolve_root(path)
         # run the screen and print its record
         result = tools.core.screen.run_screen(
             root,
@@ -438,12 +423,7 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
         `git lfs install`.
         """
         # resolve the repository root
-        if path:
-            root = pathlib.Path(path).expanduser().resolve()
-        else:
-            root = pathlib.Path.cwd()
-        if not root.is_dir():
-            raise NotADirectoryError(f'No repository at: {root}')
+        root = resolve_root(path)
         # install the pre-push backstop, naming the hook where it landed
         hook, changed = tools.core.hooks.install_pre_push(root)
         if changed:
@@ -452,28 +432,3 @@ def install_hooks(app: typer.Typer) -> typer.Typer:
             typer.echo(f'{hook} is up to date.')
 
     return app
-
-
-# ------ helper functions
-
-
-def _resolve_math_root(path: Optional[str]) -> pathlib.Path:
-    """Resolve the math root from ``--path`` or the cwd default.
-
-    An explicit ``path`` must name an existing directory; the default
-    is ``collatz/`` under the current working directory.
-
-    Raises:
-        NotADirectoryError: If the resolved root does not exist.
-
-    """
-    # resolve an explicit path as given
-    if path:
-        result = pathlib.Path(path).expanduser().resolve()
-    else:
-        result = pathlib.Path.cwd() / MATH_DIR
-    # validate the boundary
-    if not result.is_dir():
-        raise NotADirectoryError(f'No math root at: {result}')
-    # return the resolved root
-    return result

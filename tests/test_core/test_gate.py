@@ -23,7 +23,8 @@ __all__ = [
     'test_wiki_lint_advisory_notes_do_not_fail_the_gate',
     'test_gate_fails_on_a_stale_ledger_leg',
     'test_gate_collects_root_tests_and_package_doctests_only',
-    'test_missing_pytest_configuration_requires_a_present_test_scope',
+    'test_missing_pytest_configuration_fails_without_starting_pytest',
+    'test_missing_required_roots_fail_their_legs_by_name',
     'test_lean_legs_skip_by_default_and_never_silently_certify',
     'test_untrackable_lean_tree_runs_the_legs_and_states_why',
     'test_precommit_covers_all_existing_working_files',
@@ -35,8 +36,6 @@ __all__ = [
     'test_lean_changes_invalidate_the_receipt',
     'test_receipt_ignores_lake_runtime_and_travels_between_worktrees',
     'test_lean_failures_and_shifting_inputs_write_no_receipt',
-    'test_cold_lake_cache_fails_before_any_build',
-    'test_source_only_mathlib_checkout_is_a_cold_cache',
     'test_strict_fails_unavailable_tools_and_keeps_deliberate_skips',
 ]
 
@@ -46,12 +45,6 @@ _LEAN_LEG = 'lean build+audit+stamp'
 #: the receipt-match detail, lifted verbatim from wiki/tools.md
 _RECEIPT_SKIP = (
     'unchanged inputs previously validated (receipt lean/.lake/validated.json)'
-)
-
-#: the cold-cache detail, lifted verbatim from wiki/tools.md
-_COLD_CACHE = (
-    "lean/.lake is cold: run 'lake exe cache get' in lean/ or provide"
-    ' a matching compiled cache before rerunning'
 )
 
 #: the changed-inputs detail, lifted verbatim from wiki/tools.md
@@ -98,6 +91,18 @@ def _lean_project(root: pathlib.Path) -> None:
         digest.stdout, encoding='utf-8'
     )
     _warm_cache(root)
+
+
+def _repository(root: pathlib.Path) -> None:
+    """Create the required surfaces for a synthetic gate repository."""
+    write_claim(root / 'collatz', 'wall', 1, 'first')
+    write_views(root / 'collatz')
+    write_page(root / 'wiki' / '_index.md', '# wiki')
+    write_page(root / 'campaign' / 'guides' / '_index.md', '# guides')
+    write_page(root / 'tests' / 'test_root.py', 'def test_root():', '    assert True')
+    write_page(root / 'tools' / '__init__.py', '"""A fixture package."""')
+    write_page(root / 'pyproject.toml', '[tool.pytest.ini_options]')
+    write_page(root / '.pre-commit-config.yaml', 'repos: []')
 
 
 @pytest.fixture
@@ -186,24 +191,25 @@ def lean_repo(tmp_path: pathlib.Path) -> pathlib.Path:
 def test_gate_passes_a_healthy_tree_with_visible_skips(
     tmp_path: pathlib.Path, stub_binaries: dict[str, int]
 ) -> None:
-    """Test that a healthy tree passes, skipped legs reported visibly."""
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_page(tmp_path / 'wiki' / 'anatomy.md', '# anatomy')
-    write_views(tmp_path / 'collatz')
+    """Test that a healthy tree passes, the unrequested Lean leg reported visibly."""
+    _repository(tmp_path)
+    run_git(tmp_path, 'init', '-q', '-b', 'main')
+    run_git(tmp_path, 'add', '-A')
+    run_git(tmp_path, 'commit', '-qm', 'seed')
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
     assert by_name['ledger --check'].state == 'PASS'
     assert by_name['wiki collatz'].state == 'PASS'
     assert by_name['wiki wiki'].state == 'PASS'
-    assert by_name['wiki campaign/guides'].state == 'SKIPPED'
+    assert by_name['wiki campaign/guides'].state == 'PASS'
     assert by_name['reflint'].state == 'PASS'
     assert by_name['display-gate'].state == 'PASS'
-    assert by_name['pytest tools'].state == 'SKIPPED'
-    assert by_name['pre-commit'].state == 'SKIPPED'
+    assert by_name['pytest'].state == 'PASS'
+    assert by_name['pre-commit'].state == 'PASS'
     assert by_name['lean build+audit+stamp'].state == 'SKIPPED'
     assert not any(leg.failed for leg in legs)
-    # the wiki legs ran update --check then lint, per root present
-    assert stub_binaries['wiki'] == 4
+    # the wiki legs ran update --check then lint, per root
+    assert stub_binaries['wiki'] == 6
 
 
 def test_wiki_lint_failure_reports_issues_before_advisory_notes(
@@ -337,12 +343,12 @@ def test_gate_collects_root_tests_and_package_doctests_only(
     )
     # both intended roots are collected and unrelated programs stay untouched
     legs = run_gate(tmp_path, precommit=False)
-    leg = next(leg for leg in legs if leg.name == 'pytest tools')
+    leg = next(leg for leg in legs if leg.name == 'pytest')
     assert leg.state == 'PASS', leg
     # a failure confined to the relocated tests still blocks the battery
     write_page(test, 'def test_probe():', '    assert False')
     legs = run_gate(tmp_path, precommit=False)
-    leg = next(leg for leg in legs if leg.name == 'pytest tools')
+    leg = next(leg for leg in legs if leg.name == 'pytest')
     assert leg.state == 'FAIL', leg
     assert 'failed' in leg.detail, leg
     # a package doctest failure independently blocks the same leg
@@ -356,30 +362,47 @@ def test_gate_collects_root_tests_and_package_doctests_only(
         '"""',
     )
     legs = run_gate(tmp_path, precommit=False)
-    leg = next(leg for leg in legs if leg.name == 'pytest tools')
+    leg = next(leg for leg in legs if leg.name == 'pytest')
     assert leg.state == 'FAIL', leg
     assert 'failed' in leg.detail, leg
 
 
-@pytest.mark.parametrize('scope', ['both', 'tests', 'tools', 'neither'])
-def test_missing_pytest_configuration_requires_a_present_test_scope(
-    tmp_path: pathlib.Path, stub_binaries: dict[str, int], scope: str
+def test_missing_pytest_configuration_fails_without_starting_pytest(
+    tmp_path: pathlib.Path, stub_binaries: dict[str, int]
 ) -> None:
-    """Test missing config fails a present test scope and keeps absent-scope skips."""
-    if scope in ('both', 'tests'):
-        (tmp_path / 'tests').mkdir()
-    if scope in ('both', 'tools'):
-        (tmp_path / 'tools').mkdir()
-    legs = run_gate(tmp_path, precommit=False)
-    leg = next(leg for leg in legs if leg.name == 'pytest tools')
-    if scope == 'both':
-        assert leg.state == 'FAIL'
-        assert leg.detail == 'missing pyproject.toml'
-    else:
-        assert leg.state == 'SKIPPED'
-        assert leg.detail == 'no tests/ or tools/ tree'
-    assert leg.unavailable is False
+    """Test that missing pytest configuration is a named required-leg failure."""
+    _repository(tmp_path)
+    (tmp_path / 'pyproject.toml').unlink()
+    by_name = {leg.name: leg for leg in run_gate(tmp_path, precommit=False)}
+    assert by_name['pytest'].state == 'FAIL'
+    assert by_name['pytest'].detail == 'missing pyproject.toml'
+    assert by_name['pytest'].unavailable is False
     assert 'python' not in stub_binaries
+
+
+@pytest.mark.parametrize('strict', [False, True])
+def test_missing_required_roots_fail_their_legs_by_name(
+    tmp_path: pathlib.Path, stub_binaries: dict[str, int], strict: bool
+) -> None:
+    """Test that an absent corpus or wiki root fails its leg instead of skipping."""
+    _repository(tmp_path)
+    shutil.rmtree(tmp_path / 'collatz')
+    shutil.rmtree(tmp_path / 'campaign')
+    legs = run_gate(tmp_path, precommit=False, strict=strict)
+    by_name = {leg.name: leg for leg in legs}
+    assert by_name['ledger --check'].state == 'FAIL'
+    assert by_name['ledger --check'].detail == 'missing required collatz/ root'
+    assert by_name['wiki collatz'].state == 'FAIL'
+    assert by_name['wiki collatz'].detail == 'missing required collatz/ root'
+    assert by_name['wiki campaign/guides'].state == 'FAIL'
+    assert by_name['wiki campaign/guides'].detail == (
+        'missing required campaign/guides/ root'
+    )
+    assert by_name['wiki wiki'].state == 'PASS'
+    # a missing input is a failure of the request, never an unavailable tool
+    assert not any(leg.unavailable for leg in legs)
+    # only the present root reached the wiki tool
+    assert stub_binaries['wiki'] == 2
 
 
 def test_lean_legs_skip_by_default_and_never_silently_certify(
@@ -387,11 +410,18 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
 ) -> None:
     """Test that lean legs run only under a flag, else report SKIPPED.
 
-    Off a git checkout there is no prospective tree to record, so both
-    flags run the legs and neither writes a receipt.
+    A requested leg without the launcher fails by name. Off a git checkout
+    there is no prospective tree to record, so both flags run the legs and
+    neither writes a receipt.
     """
     write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
     write_views(tmp_path / 'collatz')
+    # a requested leg without the launcher fails by name and runs nothing
+    legs = run_gate(tmp_path, lean=True)
+    by_name = {leg.name: leg for leg in legs}
+    assert by_name['lean build+audit+stamp'].state == 'FAIL'
+    assert by_name['lean build+audit+stamp'].detail == 'missing lean/scripts/gate.sh'
+    assert not fake_lake.exists()
     _lean_project(tmp_path)
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
@@ -810,7 +840,12 @@ def test_receipt_ignores_lake_runtime_and_travels_between_worktrees(
 
 @pytest.mark.parametrize(
     argnames='scenario',
-    argvalues=['build fails', 'audit fails', 'inputs change during validation'],
+    argvalues=[
+        'build fails',
+        'audit fails',
+        'launcher unavailable',
+        'inputs change during validation',
+    ],
 )
 def test_lean_failures_and_shifting_inputs_write_no_receipt(
     lean_repo: pathlib.Path,
@@ -820,58 +855,42 @@ def test_lean_failures_and_shifting_inputs_write_no_receipt(
 ) -> None:
     """Test that only a clean pass over unchanged inputs records a receipt.
 
-    A build or audit failure fails the leg; inputs that shift while the
+    A build or audit failure fails the leg, a launcher that cannot run fails
+    it whether or not the gate is strict, and inputs that shift while the
     legs run fail it too, since the validated bytes are not the bytes a
-    commit would record. Neither case writes a receipt.
+    commit would record. No case writes a receipt.
     """
     monkeypatch.setenv('LEAN_TEST_SCENARIO', scenario)
-    legs = run_gate(lean_repo, lean_if_changed=True)
-    leg = _lean(legs)
-    assert leg.state == 'FAIL'
-    if scenario == 'inputs change during validation':
-        assert leg.detail == _CHANGED_INPUTS
-    else:
-        assert leg.detail == 'lake said no'
-    assert fake_lake.read_text(encoding='utf-8').splitlines() == (
-        ['build'] if scenario == 'build fails' else ['build', 'exe audit --check']
-    )
-    assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
+    if scenario == 'launcher unavailable':
+        runner = tools.core.gate._run_binary
 
+        def unavailable(
+            name: str, *args: str, cwd: pathlib.Path
+        ) -> subprocess.CompletedProcess:
+            if name != 'bash':
+                return runner(name, *args, cwd=cwd)
+            return subprocess.CompletedProcess(
+                args=(name, *args), returncode=127, stdout='bash unavailable', stderr=''
+            )
 
-@pytest.mark.parametrize('flag', ['lean', 'lean_if_changed'])
-def test_cold_lake_cache_fails_before_any_build(
-    tmp_path: pathlib.Path, fake_lake: pathlib.Path, flag: str
-) -> None:
-    """Test that due Lean legs fail on a cold lean/.lake cache instead of building."""
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_views(tmp_path / 'collatz')
-    write_page(tmp_path / 'lean' / 'lakefile.toml', 'name = "collatz"')
-    legs = run_gate(
-        tmp_path, lean=flag == 'lean', lean_if_changed=flag == 'lean_if_changed'
-    )
-    leg = _lean(legs)
-    assert leg.state == 'FAIL'
-    assert leg.detail == _COLD_CACHE
-    assert not fake_lake.exists()
-
-
-def test_source_only_mathlib_checkout_is_a_cold_cache(
-    tmp_path: pathlib.Path, fake_lake: pathlib.Path
-) -> None:
-    """Test that a mathlib checkout without compiled objects still reads as cold."""
-    write_claim(tmp_path / 'collatz', 'wall', 1, 'first')
-    write_views(tmp_path / 'collatz')
-    write_page(tmp_path / 'lean' / 'lakefile.toml', 'name = "collatz"')
-    # lake fetched the dependency sources but built nothing
-    write_page(
-        tmp_path / 'lean' / '.lake' / 'packages' / 'mathlib' / 'Mathlib.lean',
-        'import Mathlib',
-    )
-    legs = run_gate(tmp_path, lean=True)
-    leg = _lean(legs)
-    assert leg.state == 'FAIL'
-    assert leg.detail == _COLD_CACHE
-    assert not fake_lake.exists()
+        monkeypatch.setattr(tools.core.gate, '_run_binary', unavailable)
+    for strict in (False, True):
+        legs = run_gate(lean_repo, lean_if_changed=True, strict=strict)
+        leg = _lean(legs)
+        assert leg.state == 'FAIL'
+        if scenario == 'inputs change during validation':
+            assert leg.detail == _CHANGED_INPUTS
+        elif scenario == 'launcher unavailable':
+            assert leg.detail == 'bash unavailable'
+            assert leg.unavailable is True
+        else:
+            assert leg.detail == 'lake said no'
+        assert not (lean_repo / tools.core.gate._LEAN_RECEIPT).exists()
+    # the launcher ran twice, or never when it could not run
+    calls = {'build fails': ['build'], 'launcher unavailable': []}
+    assert (
+        fake_lake.read_text(encoding='utf-8').splitlines() if fake_lake.exists() else []
+    ) == calls.get(scenario, ['build', 'exe audit --check']) * 2
 
 
 def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
@@ -879,9 +898,10 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
     fake_lake: pathlib.Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    """Test that missing wiki/pre-commit skip until --strict while a missing lake always fails."""
+    """Test that missing wiki and pre-commit skip visibly until --strict fails them."""
     green = tools.core.gate._run_binary
-    which = shutil.which
+    write_page(lean_repo / 'wiki' / '_index.md', '# wiki')
+    write_page(lean_repo / 'campaign' / 'guides' / '_index.md', '# guides')
     write_page(lean_repo / '.pre-commit-config.yaml', 'repos: []')
 
     def missing(
@@ -890,49 +910,29 @@ def test_strict_fails_unavailable_tools_and_keeps_deliberate_skips(
         if name not in ('wiki', 'pre-commit'):
             return green(name, *args, cwd=cwd)
         return subprocess.CompletedProcess(
-            args=(name, *args), returncode=127, stdout='', stderr=''
+            args=(name, *args),
+            returncode=127,
+            stdout=f'{name} unavailable',
+            stderr='',
         )
 
     monkeypatch.setattr(tools.core.gate, '_run_binary', missing)
-    # hide only the external toolchain; Git and unrelated launchers remain real
-    monkeypatch.setattr(
-        shutil,
-        'which',
-        lambda name, **kwargs: None if name == 'lake' else which(name, **kwargs),
-    )
-    # without --strict the missing wiki and pre-commit skip, marked
-    # unavailable; a requested Lean leg without lake fails outright, whether
-    # requested outright or due under --lean-if-changed with no receipt
-    for flags in ({'lean': True}, {'lean_if_changed': True}):
-        legs = run_gate(lean_repo, **flags)
-        by_name = {leg.name: leg for leg in legs}
-        for name in ('wiki collatz', 'pre-commit'):
-            assert by_name[name].state == 'SKIPPED', by_name[name]
-            assert by_name[name].unavailable is True
-        for name in ('wiki wiki', 'wiki campaign/guides', 'pytest tools'):
-            assert by_name[name].state == 'SKIPPED', by_name[name]
-            assert by_name[name].unavailable is False
-        assert by_name[_LEAN_LEG].state == 'FAIL', by_name[_LEAN_LEG]
-        assert by_name[_LEAN_LEG].detail == 'lake unavailable'
-    # --strict turns exactly those skips into failures; the Lean failure
-    # reads the same
-    legs = run_gate(lean_repo, lean=True, strict=True)
-    by_name = {leg.name: leg for leg in legs}
-    for name in ('wiki collatz', 'pre-commit'):
-        assert by_name[name].state == 'FAIL', by_name[name]
-        assert by_name[name].detail.endswith('unavailable (required under --strict)')
-    for name in ('wiki wiki', 'wiki campaign/guides', 'pytest tools'):
-        assert by_name[name].state == 'SKIPPED', by_name[name]
-    assert by_name[_LEAN_LEG].state == 'FAIL', by_name[_LEAN_LEG]
-    assert by_name[_LEAN_LEG].detail == 'lake unavailable'
-    # a Lean leg left unrequested stays a deliberate skip under --strict
-    legs = run_gate(lean_repo, strict=True)
-    assert _lean(legs).state == 'SKIPPED'
-    assert 'never certified' in _lean(legs).detail
+    # a missing tool is never a silent pass: a marked skip, or a failure
+    for strict in (False, True):
+        by_name = {leg.name: leg for leg in run_gate(lean_repo, strict=strict)}
+        for name in ('wiki collatz', 'wiki wiki', 'wiki campaign/guides', 'pre-commit'):
+            leg = by_name[name]
+            assert leg.state == ('FAIL' if strict else 'SKIPPED'), leg
+            assert leg.unavailable is True
+            assert leg.detail.endswith(
+                'unavailable (required under --strict)' if strict else 'unavailable'
+            )
+        # a Lean leg left unrequested stays a deliberate skip
+        assert by_name[_LEAN_LEG].state == 'SKIPPED'
+        assert 'never certified' in by_name[_LEAN_LEG].detail
     assert not fake_lake.exists()
     # so does a receipt match
     monkeypatch.setattr(tools.core.gate, '_run_binary', green)
-    monkeypatch.setattr(shutil, 'which', which)
     run_gate(lean_repo, lean_if_changed=True)
     legs = run_gate(lean_repo, lean_if_changed=True, strict=True)
     assert _lean(legs).state == 'SKIPPED'

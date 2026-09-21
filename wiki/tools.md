@@ -38,11 +38,10 @@ calling `summary()` alone neither prints nor enforces a process verdict.
 
 ## Ledger contract
 
-`collatz ledger [--path <corpus root>] [--check]` regenerates the two generated
-views at the math root from claim `_index.md` frontmatter in one scan. `--path`
-takes the corpus root (`collatz/`), not the repository root the other commands
-take. `collatz/lemmas.md`, the ledger, carries one row per claim with columns id
-| statement | area | status | tier | lean | link, sorted by id.
+`collatz ledger [--path <repo root>] [--check]` regenerates the two generated
+views at the math root from claim `_index.md` frontmatter in one scan.
+`collatz/lemmas.md`, the ledger, carries one row per claim with columns id |
+statement | area | status | tier | lean | link, sorted by id.
 `collatz/standing.md`, the compact standing table, carries the same rows with
 columns id | claim | area | status | tier | lean, where the claim cell links the
 claim's readable name — the folder slug with its id dropped and its underscores
@@ -121,16 +120,13 @@ gate executes it.
   failure, that writes nothing. A commit made without running the gate still
   invalidates: the receipt names content, not a commit. A receipt whose
   `version` is not 2 reads as absent.
-- Cold cache: when the legs are due and the compiled mathlib root object is
-  missing (`lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean`, or
-  the older `lib/Mathlib.olean` layout; a source-only dependency checkout is not
-  a cache), the leg fails immediately with
-  `lean/.lake is cold: run 'lake exe cache get' in lean/ or provide a matching compiled cache before rerunning`
-  and never attempts a from-scratch build. A missing `lake` binary fails a
-  requested leg outright: the request cannot be met, so it is never a skip.
-- `--strict` turns a SKIPPED leg whose required tool is unavailable (wiki,
-  pre-commit) into FAIL; deliberate skips (no Lean flag, an absent wiki root, no
-  `tools/` package, no `lean/` project, a receipt match) stay SKIPPED.
+- The launcher refuses a cold `lean/.lake` cache before any build (see
+  `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
+  shell's command-not-found exit (127), also before any build. Either way a
+  requested leg fails outright, never a skip.
+- `--strict` turns a `SKIPPED` leg whose required tool is unavailable (`wiki`,
+  `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`, a
+  receipt match) stay `SKIPPED`.
 
 ## Collatz-specific
 
@@ -289,10 +285,10 @@ justification.
 `collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
 runs the whole binding convention-6 battery as one command, printing and exiting
 under the gate output contract above: both generated views current,
-`wiki update --check` + `wiki lint` clean per wiki root present, the reference
-linter clean, the display gate clean, the root Python test suite green, and
-pre-commit clean on every working file the configuration covers: `collatz/` is
-excluded whole and `lean/` apart from the shell scripts under `lean/scripts/`
+`wiki update --check` + `wiki lint` clean per wiki root, the reference linter
+clean, the display gate clean, the root Python test suite green, and pre-commit
+clean on every working file the configuration covers: `collatz/` is excluded
+whole and `lean/` apart from the shell scripts under `lean/scripts/`
 (`audit_selftest.sh`, `gate.sh`, `selftest_digest.sh`, checked by shfmt and
 shellcheck). Mutating hook coverage uses Git's file list and fails on Git
 errors, excluding symlinks and paths below symlinked directories. It does not

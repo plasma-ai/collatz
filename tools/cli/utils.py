@@ -4,13 +4,14 @@ from __future__ import annotations
 
 import functools
 import os
+import pathlib
 import sys
 from collections.abc import Callable
-from typing import Any
+from typing import Any, Optional
 
 import typer
 
-__all__ = ['command']
+__all__ = ['command', 'resolve_root']
 
 
 def command(
@@ -54,3 +55,11 @@ def command(
         return app.command(name, **kwargs)(wrapper)
 
     return decorator
+
+
+def resolve_root(path: Optional[str]) -> pathlib.Path:
+    """Resolve a repository command's explicit path or current directory."""
+    root = pathlib.Path(path).expanduser().resolve() if path else pathlib.Path.cwd()
+    if not root.is_dir():
+        raise NotADirectoryError(f'No repository at {str(root)!r}.')
+    return root

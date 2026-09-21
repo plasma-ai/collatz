@@ -63,8 +63,8 @@ rows with a readable name in place of the statement). Library and research pages
 never mint claim rows; research has no mandatory lead/route/door taxonomy:
 
 ```shell
-uv run --no-sync collatz ledger --path collatz
-uv run --no-sync collatz ledger --path collatz --check   # exit 1 when stale
+uv run --no-sync collatz ledger --path .
+uv run --no-sync collatz ledger --path . --check   # exit 1 when stale
 ```
 
 The views are regenerated explicitly, never as a side effect of a wiki sweep:
