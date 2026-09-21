@@ -110,12 +110,17 @@ A quiet long step within its timeout is not necessarily stalled; spend can land
 late. Fractal prices a Codex step when it ends and checks the cap between steps
 and at iteration boundaries, so the cost readings are stale while a Codex step
 runs, a run that crosses its cap ends only after the step that crossed it, and
-the overshoot is bounded by that step's cost. Inspect the loop's recorded
-process identity, actual artifacts, and error output. Classify a process by its
-executable and its recorded process group, never by a bare `pgrep -f` count: the
-pattern matches the checking shell's own command line and any other session
-whose arguments contain the word. Compare a Codex node's deployed configuration
-with its accepted pre-start configuration under the
+the overshoot is bounded by that step's cost. A Codex step that hits a transient
+stream error inside its active turn, the `Reconnecting...` retry Codex writes on
+the JSON stream, and then completes the turn and exits 0 is recovered and priced
+normally, not booked as a failure; a `turn.failed` frame, an error outside the
+active turn, a turn that never completes, or a non-zero exit still fails the
+step unpriced. Inspect the loop's recorded process identity, actual artifacts,
+and error output. Classify a process by its executable and its recorded process
+group, never by a bare `pgrep -f` count: the pattern matches the checking
+shell's own command line and any other session whose arguments contain the word.
+Compare a Codex node's deployed configuration with its accepted pre-start
+configuration under the
 [stations README's project-trust rule](../stations/README.md), and investigate
 any other drift under the commissioned operating boundary. A Codex node may
 append the project-trust stanza keyed to the clone root (the Git main worktree
@@ -132,13 +137,18 @@ disclose uncertainty.
 ## Step failure and recovery
 
 A step fails when it reaches its ceiling, when its launch attempts are
-exhausted, or when the served model does not match its pin. The substantive
-steps carry the template's `work_timeout` ceiling and the other steps the node
-`--step-timeout`; the run and iteration deadlines cap every step. Only a failed
-launch retries, per `--step-retries` (default 1); a timeout is never retried.
-After a failure the iteration's remaining steps do not run and are booked as not
-run, and the loop force-saves the worktree with the failure reason and the
-missed steps in the commit body. The next iteration starts from the checkpoint,
+exhausted, or when the served model does not match its pin. The recorded failure
+reason names the fault: a step whose agent names an error on its own stream and
+then exits non-zero reads `agent error (exit N)` with the stream detail and the
+stderr tail behind it; a fractal-side stream-consumer failure reads
+`stream error`; the two are attributed separately so the operator reads the real
+fault, not a generic label. The substantive steps carry the template's
+`work_timeout` ceiling and the other steps the node `--step-timeout`; the run
+and iteration deadlines cap every step. Only a failed launch retries, per
+`--step-retries` (default 1); a timeout is never retried. After a failure the
+iteration's remaining steps do not run and are booked as not run, and the loop
+force-saves the worktree with the failure reason and the missed steps in the
+commit body. The next iteration starts from the checkpoint,
 `$MEMORY_DIR/frontier.md`, and the notes left on disk. An exhausted Fable step
 has no same-iteration Astra fallback; the next iteration runs the same chain
 again unless the parent changes it.
@@ -175,7 +185,9 @@ sent with
 `fractal radio send --parent --subject <subject> --priority <0-10> <message>`,
 and the node continues or stops with a stated limitation: a question put to an
 interactive tool is answered by nothing in a headless run, and a stop leaves the
-unfinished candidate to the loop's iteration-end automatic commit.
+unfinished candidate to the loop's iteration-end automatic commit. The answer
+reaches the node's inbox and is read at its next PREPARE; a directive that must
+act sooner uses a lifecycle control.
 
 For an ordinary node, these commands list all inbox metadata and read selected
 messages; use the commissioned channels rather than assuming other feeds are
