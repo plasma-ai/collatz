@@ -1,15 +1,9 @@
 #!/usr/bin/env bash
-# selftest_digest.sh -- print the digest of the audited surface.
-#
-# The audit self-test proves the audit's refusals against the live
-# toolchain; its verdict is only as fresh as the surface it ran over.
-# This helper digests exactly that surface -- the audit's own source,
-# the toolchain and mathlib pins, the self-test harness, and its
-# fixtures. The gate and this digest helper are not refusal inputs.
-# The stamp the self-test writes can be checked mechanically by the
-# gate: a digest mismatch means something the self-test vouches for
-# has moved since it last passed.
 set -euo pipefail
+
+# Print the digest of the audit self-test surface
+# -----------------------------------------------
+# Usage: scripts/selftest_digest.sh
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
@@ -21,6 +15,8 @@ else
     SHA256=(sha256sum)
 fi
 
+# The stamp binds the audit, pins, self-test harness, and every fixture.
+# The gate and this digest helper are not refusal inputs.
 cd "$LEAN_DIR"
 {
     find Audit -name '*.lean' -type f

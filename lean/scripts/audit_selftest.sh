@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
-# audit_selftest.sh -- prove the audit still rejects what it must and
-# admits only what it re-evaluates.
+set -euo pipefail
+
+# Prove the audit still rejects what it must and admits only what it re-evaluates
+# -------------------------------------------------------------------------------
+# Usage: scripts/audit_selftest.sh
 #
 # The audit's value is its refusals: sorried proofs, custom axioms,
 # compiler-shaped axioms that evaluate to false or do not compile,
@@ -21,7 +24,6 @@
 # Run on demand after editing Audit/ or bumping the toolchain -- it
 # rebuilds and re-imports the corpus once per fixture, so it takes
 # minutes, not seconds.
-set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
@@ -55,17 +57,20 @@ for fixture in "$SCRIPT_DIR"/selftest/*.lean; do
         continue
     fi
     cp "$fixture" "$PROBE"
+
     if ! nice -n 15 lake build >/dev/null 2>&1; then
         echo "selftest FAIL $name: fixture does not build"
         failed=1
         continue
     fi
+
     status=0
     if [[ "$mode" == "check" ]]; then
         output="$(nice -n 15 lake exe audit --check 2>&1)" || status=$?
     else
         output="$(nice -n 15 lake exe audit 2>&1)" || status=$?
     fi
+
     if [[ "$mode" == "admit" ]]; then
         if [[ "$status" -ne 0 ]]; then
             echo "selftest FAIL $name: audit refused an admitted corpus"
