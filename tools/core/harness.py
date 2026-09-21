@@ -1,10 +1,9 @@
-"""Implements the ``Checker`` evidence harness.
+"""Implements the shared ``Checker`` evidence harness.
 
-Every claim's ``evidence/main.py`` states what it checks, prints one
-line per check, and exits nonzero on any failure. ``Checker`` is that
-protocol: named checks accumulate, the summary line says ``ALL CHECKS
-PASS`` or names the failures, and ``finish()`` hands back the exit
-code for ``sys.exit``.
+Every computational owner's ``evidence/main.py`` states what it checks,
+prints one line per check, and exits nonzero on any failure. ``Checker`` is
+that protocol: named checks accumulate, the summary says ``ALL CHECKS PASS``
+or names the failures, and ``finish()`` returns the process exit code.
 """
 
 from __future__ import annotations
@@ -33,19 +32,18 @@ class Checker:
         """Initialize the checker.
 
         Args:
-            quiet: Suppress the per-check transcript lines (the
-                summary still prints via ``finish``).
+            quiet: Suppress per-check transcript lines. The summary still
+                prints through ``finish``.
 
         """
-        # bind output mode
+        # bind output mode and initialize check state
         self._quiet = quiet
-        # initialize check counters
         self._count = 0
         self._failures: list[str] = []
 
     @property
     def failures(self: Checker) -> list[str]:
-        """Return the names of the failed checks, in check order."""
+        """Return failed check names in check order."""
         return list(self._failures)
 
     @property
@@ -54,20 +52,16 @@ class Checker:
         return (self._count > 0) and not self._failures
 
     def check(self: Checker, name: str, ok: bool, detail: str = '') -> bool:
-        """Record one named check, echoing ``[ok]`` or ``[FAIL]`` with detail.
-
-        Returns ``ok`` unchanged so call sites can branch on it.
-        """
+        """Record one named check and return ``ok`` unchanged."""
         # record the outcome
         self._count += 1
         if not ok:
             self._failures.append(name)
-        # echo the transcript line (detail rides only on failures)
+        # print the transcript line with detail only for failures
         if not self._quiet:
             tag = 'ok' if ok else 'FAIL'
             suffix = f' -- {detail}' if detail and not ok else ''
             print(f'  [{tag}] {name}{suffix}')
-        # return the outcome for call-site branching
         return ok
 
     def summary(self: Checker) -> str:
@@ -75,38 +69,34 @@ class Checker:
         # reject an empty run
         if self._count == 0:
             return 'NO CHECKS RUN (0 checks)'
-        # pluralize the check count
-        s = 's' if self._count != 1 else ''
-        # render the verdict
+        # render the passing or failing verdict
+        suffix = 's' if self._count != 1 else ''
         if self.passed:
-            return f'ALL CHECKS PASS ({self._count} check{s})'
+            return f'ALL CHECKS PASS ({self._count} check{suffix})'
         names = ', '.join(self._failures)
-        return f'FAILURES ({len(self._failures)} of {self._count} check{s}): {names}'
+        return (
+            f'FAILURES ({len(self._failures)} of {self._count} check{suffix}): {names}'
+        )
 
     def finish(self: Checker) -> int:
-        """Print the summary and return the process exit code (0 pass, 1 fail)."""
-        # print the verdict
-        summary = self.summary()
-        print(summary)
-        # return the exit code
+        """Print the summary and return zero on pass, one on failure."""
+        print(self.summary())
         return 0 if self.passed else 1
 
 
 def evidence_parser(description: str, *, quick: bool = True) -> argparse.ArgumentParser:
     """Return the standard ``evidence/main.py`` argument parser.
 
-    Ships the ``--quick`` flag (reduced ranges for a fast pass; the
-    default run is the full check) when ``quick`` is set, so evidence
-    entry points expose one uniform surface.
+    When ``quick`` is true, the parser exposes a reduced-range ``--quick``
+    flag. The default invocation remains the full declared computation.
     """
-    # construct the parser
+    # construct the shared parser
     parser = argparse.ArgumentParser(description=description)
-    # register the quick flag
+    # register the optional reduced-range flag
     if quick:
         parser.add_argument(
             '--quick',
             action='store_true',
             help='run reduced ranges (the default run is the full check)',
         )
-    # return the parser
     return parser

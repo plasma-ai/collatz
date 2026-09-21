@@ -618,6 +618,7 @@ def test_precommit_fails_closed_on_unenumerable_working_files(
     legs = run_gate(tmp_path, strict=strict)
     leg = next(leg for leg in legs if leg.name == 'pre-commit')
     assert leg.state == 'FAIL'
+    assert leg.detail.startswith('working-file enumeration: ')
     assert reason in leg.detail
     assert 'pre-commit' not in stub_binaries
 
@@ -682,7 +683,9 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
     assert run_git(lean_repo, 'ls-files', '-s').stdout == index
 
 
-@pytest.mark.parametrize('receipt_kind', ['older schema', 'malformed', 'wrong tree'])
+@pytest.mark.parametrize(
+    'receipt_kind', ['older schema', 'malformed', 'not a record', 'wrong tree']
+)
 def test_lean_if_changed_revalidates_untrusted_receipts(
     lean_repo: pathlib.Path, fake_lake: pathlib.Path, receipt_kind: str
 ) -> None:
@@ -694,9 +697,13 @@ def test_lean_if_changed_revalidates_untrusted_receipts(
     elif receipt_kind == 'wrong tree':
         data['tree'] = '0000'
     receipt = lean_repo / tools.core.gate._LEAN_RECEIPT
-    receipt.write_text(
-        '{' if receipt_kind == 'malformed' else json.dumps(data), encoding='utf-8'
-    )
+    if receipt_kind == 'malformed':
+        text = '{'
+    elif receipt_kind == 'not a record':
+        text = json.dumps([committed])
+    else:
+        text = json.dumps(data)
+    receipt.write_text(text, encoding='utf-8')
     legs = run_gate(lean_repo, lean_if_changed=True)
     assert _lean(legs).state == 'PASS', _lean(legs)
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
