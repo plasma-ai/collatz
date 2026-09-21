@@ -17,6 +17,11 @@ consequential child artifacts to distinguish a difficult live attack from
 failure; silence and a completion label establish neither the result nor its
 mathematics.
 
+On a continuing iteration, before re-reading the commission, list the inbox
+with `fractal radio messages --all --json` and read the parent's answer to any
+scope question this node sent with `fractal radio read MESSAGE_UUID`; the
+answer is binding for this iteration.
+
 Read permitted messages, including unanswered artifact-reading requests, and
 reconcile stop directives and changed premises. Read deltas since the
 checkpoint rather than the whole corpus, then refresh it with the inputs,

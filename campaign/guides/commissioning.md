@@ -39,9 +39,15 @@ Use concise prose that a cold worker can act on. Include:
   method.
 - **Authority and boundaries.** Supply the applicable user instruction and
   delegated discretion, the authored surfaces, and any prohibited actions.
-  Separate source edit sites from generated views that must be checked.
-  Publication and external communication require their applicable authority; a
-  template is not a grant. Existing authorization remains valid for its task.
+  Separate source edit sites from generated views that must be checked. Name in
+  the write scope every generated row the authored edits produce, by path or by
+  the writer that regenerates it, including the `_index.md` link rows that
+  `wiki update` rewrites under each root the edits touch and the ledger rows of
+  `collatz/lemmas.md` and `collatz/standing.md` that `collatz ledger`
+  regenerates when a claim card changes. A node reads an unnamed regenerated row
+  as a scope breach and stops at it to ask. Publication and external
+  communication require their applicable authority; a template is not a grant.
+  Existing authorization remains valid for its task.
 - **Inputs and product.** Name reachable files, exact subjects when frozen, the
   expected output, its consumer, and a checkable completion condition. Include
   necessary data and environment requirements. A path in the parent's private

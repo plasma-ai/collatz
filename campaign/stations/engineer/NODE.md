@@ -62,6 +62,7 @@ finite result supports a broader conclusion only through a justified reduction.
   commits, staging, external communication, or an expanded task.
 - **Clarification.** A scope question goes to the parent's inbox with
   `fractal radio send --parent --subject <subject> --priority <0-10> <message>`; continue, or stop with a stated limitation.
+  The answer arrives in this node's inbox and is read at the next PREPARE.
   No interactive prompt is answered in a headless run, so never wait on one.
 - **Sessions.** Astra steps share one Codex session within an iteration and
   Fable steps share one Claude session; each agent reads the other's actual

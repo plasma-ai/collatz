@@ -11,6 +11,11 @@ intended scope, and whether the promised kernel scope is a whole statement or a
 fragment. Report a mismatch precisely; it does not stop unaffected authorized
 work.
 
+On a continuing iteration, before re-reading the commission, list the inbox
+with `fractal radio messages --all --json` and read the parent's answer to any
+scope question this node sent with `fractal radio read MESSAGE_UUID`; the
+answer is binding for this iteration.
+
 Inspect the Git state and any recovery residue before writing; preserve owned
 dirty work and other authors' changes, and settle real conflicts first. Bring
 in inspected authorized upstream commits and already-settled committed child
