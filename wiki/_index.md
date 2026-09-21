@@ -90,11 +90,11 @@ how-to.
 This wiki extends the root `AGENTS.md` with repository-specific conventions and
 context. It is independent of any execution harness. [[anatomy]],
 [[verification]], [[evidence]], [[research]], [[approach_vetting]],
-[[math_authoring]], [[lean_authoring]], [[tools]] and [[weaving]] carry a text
-shared with a sibling research corpus, and each ends in a section of rules
-specific to this repository. Start with [[anatomy]] for corpus structure and
-[[verification]] for what claim tiers warrant; use [[math_authoring]] and
-[[lean_authoring]] while writing the respective layers.
+[[math_authoring]], [[lean_authoring]], [[tools]], [[weaving]] and
+[[compiler_trust]] carry a text shared with a sibling research corpus, and each
+ends in a section of rules specific to this repository. Start with [[anatomy]]
+for corpus structure and [[verification]] for what claim tiers warrant; use
+[[math_authoring]] and [[lean_authoring]] while writing the respective layers.
 
 [[approach_vetting]] explains mathematical tests for research proposals,
 [[weaving]] explains honest connections between results and sources, and

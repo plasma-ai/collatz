@@ -83,6 +83,12 @@ axiom audit, and self-test stamp validation to `lean/scripts/gate.sh`. It is
 heavy and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never
 silently certified.
 
+Each leg prints one `[PASS]`, `[FAIL]`, or `[SKIPPED]` line: passing and skipped
+legs and a passing count summary go to stderr, failed legs and a failing count
+summary go to stdout, the final success line goes to stdout, and the exit code
+is 0 when no leg failed, 1 when any leg failed, and 2 on a command or usage
+error.
+
 Root pytest discovery is limited to `tests/` and `tools/`, including package
 doctests; it does not collect mathematical evidence or campaign scripts. The
 station deployment validator, `campaign/scripts/validate_stations.py`, runs
@@ -281,9 +287,8 @@ justification.
 ### Gate battery command
 
 `collatz gate [--path <repo root>] [--lean | --lean-if-changed] [--strict] [--precommit/--no-precommit]`
-runs the whole binding convention-6 battery as one command with a per-leg
-summary line (`[PASS]`/`[FAIL]`/`[SKIPPED]`, failures on stdout, the rest on
-stderr) and a single exit code: both generated views current,
+runs the whole binding convention-6 battery as one command, printing and exiting
+under the gate output contract above: both generated views current,
 `wiki update --check` + `wiki lint` clean per wiki root present, the reference
 linter clean, the display gate clean, the root Python test suite green, and
 pre-commit clean on every working file the configuration covers: `collatz/` is
