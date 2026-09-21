@@ -19,7 +19,7 @@
 # iff any fails.
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 
 if [[ "$#" -gt 0 ]]; then
@@ -61,4 +61,4 @@ if [[ "$ACTUAL_DIGEST" != "$EXPECTED_DIGEST" ]]; then
         "fixtures moved) -- run scripts/audit_selftest.sh"
     exit 1
 fi
-echo "self-test stamp fresh"
+echo "Lean gate passed."

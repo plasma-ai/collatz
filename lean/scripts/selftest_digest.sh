@@ -11,7 +11,7 @@
 # has moved since it last passed.
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 
 # Use shasum where it exists (macOS) and sha256sum elsewhere (coreutils).

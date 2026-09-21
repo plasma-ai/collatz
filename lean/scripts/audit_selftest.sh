@@ -23,7 +23,7 @@
 # minutes, not seconds.
 set -euo pipefail
 
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 PROBE="$LEAN_DIR/Collatz/AuditSelfTestProbe.lean"
 
@@ -42,6 +42,7 @@ if [[ ! -f "$LEAN_DIR/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean"
 fi
 trap 'rm -f "$PROBE"' EXIT
 
+# Lake and the audit resolve this project from lean/.
 cd "$LEAN_DIR"
 failed=0
 for fixture in "$SCRIPT_DIR"/selftest/*.lean; do
@@ -87,7 +88,7 @@ for fixture in "$SCRIPT_DIR"/selftest/*.lean; do
 done
 rm -f "$PROBE"
 
-# control: the unmodified corpus must still pass the full gate checks
+# The unmodified corpus must pass the full build and audit checks.
 if nice -n 15 lake build >/dev/null 2>&1 \
     && nice -n 15 lake exe audit --check >/dev/null 2>&1; then
     echo "selftest ok   control (clean corpus passes)"

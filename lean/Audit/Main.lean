@@ -50,13 +50,13 @@ silence), imports them into a fresh environment, and checks:
    any use of another claim's namespace -- its proved `claim`, a
    helper lemma, or statement vocabulary -- because the kernel does
    not distinguish riding on a definition from riding on a theorem.
-   `collatz reflint` gates each row's `depends` against the claim
-   page's `depends_on` disclosure. Each row also records `compiler`:
-   the admitted axioms its triple's axiom closure reaches, each with
-   the declaration whose proof term uses it and that declaration's
-   module; the top-level `compiler` array lists every admitted axiom
-   in the corpus the same way, so a result without a claim row is
-   still visible.
+   The corpus reference check (`collatz reflint`) joins each row's
+   `depends` against the claim page's dependency disclosure. Each row
+   also records `compiler`: the admitted axioms its triple's axiom
+   closure reaches, each with the declaration whose proof term uses
+   it and that declaration's module; the top-level `compiler` array
+   lists every admitted axiom in the corpus the same way, so a result
+   without a claim row is still visible.
 
 Exit status: 0 iff every check passes.
 -/
@@ -437,9 +437,9 @@ def compilerJson : Name × Name × Name → Json
     ("declaration", Json.str decl.toString),
     ("module", Json.str module.toString)]
 
-/-- Render the manifest. The `declarations` array is the `collatz
-reflint` contract surface: exactly the claim-triple declarations
-present in the corpus. -/
+/-- Render the manifest. The `declarations` array is the contract
+surface of the corpus reference check (`collatz reflint`): exactly
+the claim-triple declarations present in the corpus. -/
 def manifestJson (ourModules : Array Name) (result : AuditResult) : Json :=
   let declarations := result.claims.flatMap fun c =>
     c.decls.map fun (n, _) => Json.str n.toString

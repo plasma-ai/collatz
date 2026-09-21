@@ -243,7 +243,7 @@ def test_gate_rejects_failed_digest_with_empty_stamp(
     _write(lean_project / 'scripts/selftest_digest.sh', '#!/bin/sh\nexit 1\n')
     result = _run(lean_project, shell_environment)
     assert result.returncode != 0, result.stdout + result.stderr
-    assert 'self-test stamp fresh' not in result.stdout
+    assert 'Lean gate passed.' not in result.stdout
     assert stamp.read_bytes() == b''
 
 
