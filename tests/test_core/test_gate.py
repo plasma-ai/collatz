@@ -41,7 +41,7 @@ __all__ = [
 ]
 
 #: the Lean leg's name in the battery summary
-_LEAN_LEG = 'lean build+audit'
+_LEAN_LEG = 'lean build+audit+stamp'
 
 #: the receipt-match detail, lifted verbatim from wiki/tools.md
 _RECEIPT_SKIP = (
@@ -200,7 +200,7 @@ def test_gate_passes_a_healthy_tree_with_visible_skips(
     assert by_name['display-gate'].state == 'PASS'
     assert by_name['pytest tools'].state == 'SKIPPED'
     assert by_name['pre-commit'].state == 'SKIPPED'
-    assert by_name['lean build+audit'].state == 'SKIPPED'
+    assert by_name['lean build+audit+stamp'].state == 'SKIPPED'
     assert not any(leg.failed for leg in legs)
     # the wiki legs ran update --check then lint, per root present
     assert stub_binaries['wiki'] == 4
@@ -395,16 +395,17 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     _lean_project(tmp_path)
     legs = run_gate(tmp_path)
     by_name = {leg.name: leg for leg in legs}
-    assert by_name['lean build+audit'].state == 'SKIPPED'
-    assert 'never certified' in by_name['lean build+audit'].detail
-    assert by_name['lean build+audit'].unavailable is False
+    assert by_name['lean build+audit+stamp'].state == 'SKIPPED'
+    assert 'never certified' in by_name['lean build+audit+stamp'].detail
+    assert by_name['lean build+audit+stamp'].unavailable is False
     assert not fake_lake.exists()
     # --lean runs both legs; off a git checkout no receipt can be recorded
     legs = run_gate(tmp_path, lean=True)
     by_name = {leg.name: leg for leg in legs}
-    assert by_name['lean build+audit'].state == 'PASS'
-    assert by_name['lean build+audit'].detail == (
-        'not a git checkout; no receipt written'
+    assert by_name['lean build+audit+stamp'].state == 'PASS'
+    assert by_name['lean build+audit+stamp'].detail == (
+        'build, audit, and refusal-test stamp checked;'
+        ' not a git checkout; no receipt written'
     )
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
         'build',
@@ -413,9 +414,10 @@ def test_lean_legs_skip_by_default_and_never_silently_certify(
     # --lean-if-changed falls back to running the legs, saying why
     legs = run_gate(tmp_path, lean_if_changed=True)
     by_name = {leg.name: leg for leg in legs}
-    assert by_name['lean build+audit'].state == 'PASS'
-    assert by_name['lean build+audit'].detail == (
-        'not a git checkout; no receipt written'
+    assert by_name['lean build+audit+stamp'].state == 'PASS'
+    assert by_name['lean build+audit+stamp'].detail == (
+        'build, audit, and refusal-test stamp checked;'
+        ' not a git checkout; no receipt written'
     )
     assert (
         fake_lake.read_text(encoding='utf-8').splitlines()
@@ -451,7 +453,9 @@ def test_untrackable_lean_tree_runs_the_legs_and_states_why(
     legs = run_gate(root, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
-    assert leg.detail.startswith('no prospective lean/ tree (')
+    assert leg.detail.startswith(
+        'build, audit, and refusal-test stamp checked; no prospective lean/ tree ('
+    )
     assert leg.detail.endswith('); no receipt written')
     assert 'prefix lean/ not found' in leg.detail
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
@@ -607,7 +611,10 @@ def test_lean_if_changed_writes_a_receipt_then_skips_unchanged_inputs(
     legs = run_gate(lean_repo, lean_if_changed=True)
     leg = _lean(legs)
     assert leg.state == 'PASS', leg
-    assert leg.detail == 'receipt written (lean/.lake/validated.json)'
+    assert leg.detail == (
+        'build, audit, and refusal-test stamp checked;'
+        ' receipt written (lean/.lake/validated.json)'
+    )
     assert fake_lake.read_text(encoding='utf-8').splitlines() == [
         'build',
         'exe audit --check',

@@ -78,10 +78,10 @@ completed checks with failing findings exit 1.
 
 ## Gate battery contract
 
-The Lean leg, labeled `lean build+audit` in the summary, delegates build, axiom
-audit, and self-test stamp validation to `lean/scripts/gate.sh`. It is heavy and
-opt-in; skipped legs print SKIPPED visibly — a skipped leg is never silently
-certified.
+The Lean leg, labeled `lean build+audit+stamp` in the summary, delegates build,
+axiom audit, and self-test stamp validation to `lean/scripts/gate.sh`. It is
+heavy and opt-in; skipped legs print SKIPPED visibly — a skipped leg is never
+silently certified.
 
 Root pytest discovery is limited to `tests/` and `tools/`, including package
 doctests; it does not collect mathematical evidence or campaign scripts. The

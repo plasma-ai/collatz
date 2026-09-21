@@ -235,11 +235,11 @@ def run_gate(
 
     # lean build + audit: opt-in, never silently certified
     if not (root / 'lean').is_dir():
-        legs.append(LegResult('lean build+audit', 'SKIPPED', 'no lean/ project'))
+        legs.append(LegResult('lean build+audit+stamp', 'SKIPPED', 'no lean/ project'))
     elif not (lean or lean_if_changed):
         legs.append(
             LegResult(
-                'lean build+audit',
+                'lean build+audit+stamp',
                 'SKIPPED',
                 'heavy leg; run with --lean or --lean-if-changed'
                 ' (skipped is never certified)',
@@ -272,7 +272,7 @@ def _lean_leg(root: Path, *, conditional: bool) -> LegResult:
     changed during validation fail the leg, since the validated bytes are
     not the bytes a commit would record, and leave no receipt behind.
     """
-    name = 'lean build+audit'
+    name = 'lean build+audit+stamp'
     # fingerprint the prospective lean/ tree, runtime content excluded
     before, reason = _fingerprint(root)
     # honor a receipt naming exactly this tree
@@ -299,9 +299,10 @@ def _lean_leg(root: Path, *, conditional: bool) -> LegResult:
     gate = _run_binary('bash', 'lean/scripts/gate.sh', cwd=root)
     if gate.returncode:
         return LegResult(name, 'FAIL', _tail(gate))
+    checked = 'build, audit, and refusal-test stamp checked'
     # record the validated tree only when there is one and the inputs held still
     if before is None:
-        return LegResult(name, 'PASS', f'{reason}; no receipt written')
+        return LegResult(name, 'PASS', f'{checked}; {reason}; no receipt written')
     after, _ = _fingerprint(root)
     if after != before:
         return LegResult(
@@ -311,7 +312,7 @@ def _lean_leg(root: Path, *, conditional: bool) -> LegResult:
             ' (no receipt written)',
         )
     _write_receipt(root, before)
-    return LegResult(name, 'PASS', f'receipt written ({_LEAN_RECEIPT})')
+    return LegResult(name, 'PASS', f'{checked}; receipt written ({_LEAN_RECEIPT})')
 
 
 def _fingerprint(root: Path) -> tuple[Optional[str], str]:

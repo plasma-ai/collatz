@@ -19,7 +19,7 @@ STANDING_FILE = 'standing.md'
 MATH_DIR = 'collatz'
 #: precise claims live in this child of the mathematics wiki
 THEORY_DIR = 'theory'
-#: wiki roots, including the optional Fractal reference manual
+#: wiki roots checked by the repository gate, the campaign guidance included
 WIKI_ROOTS = (MATH_DIR, 'wiki', 'campaign/guides')
 #: lean corpus manifest path, relative to the repository root
 LEAN_MANIFEST = 'lean/Manifest.json'
