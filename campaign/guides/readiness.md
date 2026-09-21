@@ -156,8 +156,9 @@ Match the Lean toolchain and dependency lock before cloning `lean/.lake` from a
 validated checkout. Exercise `clone_dirs=lean/.lake` into a child; inspect the
 actual compiled cache and private validated-tree receipt independently of the
 Python environment. A source-only mathlib checkout is not a compiled cache. An
-in-place cold-cache gate must refuse before building, with the cache-get or
-clone remedy; it must not fetch in place or compile mathlib from source.
+in-place cold-cache gate must refuse before building, with the
+`lake exe cache get` remedy `lean/scripts/gate.sh` prints; it must not fetch in
+place or compile mathlib from source.
 
 From the prepared candidate root, run the real full battery through a station's
 wrapper:

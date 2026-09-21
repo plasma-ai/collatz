@@ -133,5 +133,6 @@ crew; this assignment owns the program's integrated result.
 A fresh node worktree has no `lean/.lake`. `scripts/setup.sh` fetches the
 mathlib cache when no compiled root object is present, which can take a long
 time before the first step; set `clone_dirs=lean/.lake` on the root node so
-children start with the cache in place. The commit hook fails fast on a cold
-cache rather than compiling mathlib.
+children start with the cache in place. The commit hook's Lean leg fails fast on
+a cold cache: `lean/scripts/gate.sh` refuses before any build rather than
+compiling mathlib.

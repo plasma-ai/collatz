@@ -127,8 +127,9 @@ Every keep test then holds, and the full superset's default ceiling sum is
 
 The commit hook runs the Lean legs unless a valid validated-tree receipt covers
 the prospective `lean/` tree, so a fresh worktree with no receipt runs them on
-its first commit even when `lean/` is untouched; on a cold cache it fails fast
-with the cache remedy before any build and never compiles mathlib.
+its first commit even when `lean/` is untouched; on a cold cache
+`lean/scripts/gate.sh` refuses before any build with the `lake exe cache get`
+remedy and never compiles mathlib.
 `scripts/setup.sh` fetches the mathlib cache when no compiled root object is
 present; setting `clone_dirs=lean/.lake` on the root node clones the launch
 checkout's cache at node creation instead, which is faster and needs no

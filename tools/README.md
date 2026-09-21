@@ -188,11 +188,11 @@ Lean's build, universal audit, and self-test stamp validation run through
 marked skipped. `collatz gate --lean-if-changed` runs them only when the
 prospective `lean/` tree differs from the validated-tree receipt
 (`lean/.lake/validated.json`, written after a passing run whose inputs held
-still), inputs that change while the legs run fail the leg, a cold `lean/.lake`
-cache (no compiled mathlib objects) fails it instead of building from scratch,
-and a missing `lake` fails a requested Lean leg. `collatz gate --strict` fails
-any leg whose required tool (wiki, pre-commit) is unavailable instead of
-skipping it.
+still), inputs that change while the legs run fail the leg, and a requested Lean
+leg fails when `lean/scripts/gate.sh` refuses a cold `lean/.lake` cache (no
+compiled mathlib objects) before any build or finds no `lake` at `lake build`.
+`collatz gate --strict` fails any leg whose required tool (wiki, pre-commit) is
+unavailable instead of skipping it.
 
 `collatz screen` rehearses a candidate merge using ordinary Git and the corpus
 checks. It checks the entire contribution by default. An integration that
