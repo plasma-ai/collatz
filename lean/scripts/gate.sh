@@ -30,13 +30,14 @@ if [[ "$#" -gt 0 ]]; then
     REV="$(git -C "$LEAN_DIR" rev-parse --verify --end-of-options "${2:-HEAD}^{commit}")"
     GATE_TEMP_DIR="$(mktemp -d)"
     trap 'rm -rf -- "$GATE_TEMP_DIR"' EXIT
-    # run from lean/, so the archive is the lean/ subtree itself
+    # Archive from lean/ so the extracted project has no extra path prefix.
     git -C "$LEAN_DIR" archive "$REV" | tar -x -C "$GATE_TEMP_DIR"
     LEAN_DIR="$GATE_TEMP_DIR"
-    # a clean archive has no compiled dependencies: fetch them before building
+    # A clean archive has no compiled dependencies: fetch them before building.
     (cd "$LEAN_DIR" && lake exe cache get)
 fi
 
+# Lake resolves this project and its generated manifest from lean/.
 cd "$LEAN_DIR"
 # A source-only dependency checkout must never trigger a Mathlib source build.
 if [[ ! -f .lake/packages/mathlib/.lake/build/lib/lean/Mathlib.olean &&
@@ -51,14 +52,13 @@ lake exe audit --check
 # self-test freshness: the stamp must match the audited surface
 STAMP="$LEAN_DIR/scripts/selftest.stamp"
 if [[ ! -f "$STAMP" ]]; then
-    echo "gate FAIL: no self-test stamp -- run scripts/audit_selftest.sh"
+    echo "Error: no audit self-test stamp; run scripts/audit_selftest.sh." >&2
     exit 1
 fi
 EXPECTED_DIGEST="$(<"$STAMP")"
 ACTUAL_DIGEST="$("$LEAN_DIR/scripts/selftest_digest.sh")"
 if [[ "$ACTUAL_DIGEST" != "$EXPECTED_DIGEST" ]]; then
-    echo "gate FAIL: self-test stamp is stale (Audit/, the pins, harness, or" \
-        "fixtures moved) -- run scripts/audit_selftest.sh"
+    echo "Error: audit self-test stamp is stale; run scripts/audit_selftest.sh." >&2
     exit 1
 fi
 echo "Lean gate passed."

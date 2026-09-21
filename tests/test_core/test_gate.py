@@ -704,9 +704,9 @@ def test_lean_gate_requires_a_fresh_selftest_stamp(
         assert receipt.is_file()
     else:
         assert leg.state == 'FAIL', leg
-        assert ('no self-test stamp' if stamp == 'missing' else 'stamp is stale') in (
-            leg.detail
-        )
+        assert (
+            'no audit self-test stamp' if stamp == 'missing' else 'stamp is stale'
+        ) in leg.detail
         assert not receipt.exists()
 
 
