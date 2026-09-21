@@ -41,12 +41,12 @@ After construction or repair, check the final artifact clause by clause against
 the prose and examined argument, reading actual signatures and every consumed
 definition body, shared definitions included. Check non-vacuity, consequence
 wording, dependency consumption, claim surfaces, and whole versus fragment
-coverage. Run relevant evidence and, from `lean/`, full `lake build`,
-`lake exe audit --emit`, and `lake exe audit --check`; align `depends_on`,
-own-namespace `lean:` pins, `assumes: compiler`, and standing prose with what is
-proved and what the audit reports. These final author checks belong to the core
-path and confer no independent tier; later intake or repair repeats every
-affected check before delivery.
+coverage. Run relevant evidence and, from `lean/`, with `LEAN_NUM_THREADS=4`,
+full `lake build`, `lake exe audit --emit`, and `lake exe audit --check`; align
+`depends_on`, own-namespace `lean:` pins, `assumes: compiler`, and standing
+prose with what is proved and what the audit reports. These final author checks
+belong to the core path and confer no independent tier; later intake or repair
+repeats every affected check before delivery.
 
 Retain reusable failed approaches and precise obstructions in their corpus
 homes. Keep the checkpoint current with achieved coverage, the exact remaining

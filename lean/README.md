@@ -186,9 +186,22 @@ directions.
 ```sh
 cd lean
 lake exe cache get   # fetch mathlib binaries -- never build mathlib from source
-lake build
-lake exe audit --check
+LEAN_NUM_THREADS=4 lake build
+LEAN_NUM_THREADS=4 lake exe audit --check
 ```
+
+Lake compiles one module per worker thread of its Lean runtime, and
+`LEAN_NUM_THREADS` sizes that pool. At the default of one thread per CPU a full
+build takes most of a shared host's memory (about 75 GiB at 18 threads on a
+128 GiB host; 15 GiB at 4). `scripts/gate.sh` and `scripts/audit_selftest.sh`
+export the variable with default 4 before any Lake command; a manual build sets
+it the same way. Before any Lean build, read the host and stop if a reading
+fails: at least 40 GiB free (`vm_stat`, the free pages times the page size), no
+swap in use (`sysctl vm.swapusage`), no `lean` or `lake` process
+(`pgrep -x lean`, `pgrep -x lake`; `pgrep -x` matches the executable name, and
+this `pgrep` has no `-c`, so count with `wc -l`), and fewer than 1,000 processes
+in all (`ps -e | wc -l`). Two Lean builds never run at once on the host, and no
+Lean build outside a paid node starts while that node runs.
 
 `scripts/gate.sh` runs the build and audit in place and additionally checks that
 the audit self-test stamp matches the audited surface. The root
@@ -229,7 +242,10 @@ These timings give scale, not a universal bound: hardware, parallelism and
 cache state affect the total. Incremental builds reuse unaffected modules,
 so ordinary edits rarely pay for the whole corpus. Fetch mathlib binaries
 before building, and use a warm copy of the complete `lean/.lake` tree for
-new worktrees when available, with matching toolchain and dependency pins.
+new worktrees when available, with matching toolchain and dependency pins. The
+thread cap trades wall-clock for memory: an incremental gate compiles nothing
+and is unaffected (about 80 s on record), while a fresh full build at 4 threads
+takes roughly two to four times the 18-thread figure of about 7 minutes.
 
 ## The audit self-test
 

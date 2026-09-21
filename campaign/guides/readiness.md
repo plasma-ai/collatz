@@ -220,10 +220,11 @@ computation, and a step finishes when its work is done.
 An acceptance shares the host with no other paid launch, so that its receipts
 describe this acceptance alone: before every launch, including a continuation,
 confirm that no Fractal or Codex process outside the acceptance is running, and
-record the check. Classify processes as [[operations]] requires (by executable
-and recorded process group, never by a bare `pgrep -f` count), and by ownership:
-own loops and their Codex sessions by the process-group markers each node
-records.
+record the check. The pre-launch host reading in [[commissioning]] applies to
+every launch of the acceptance and is recorded with it. Classify processes as
+[[operations]] requires (by executable and recorded process group, never by a
+bare `pgrep -f` count), and by ownership: own loops and their Codex sessions by
+the process-group markers each node records.
 
 Two focused cases exercise the WORK-owned duties:
 

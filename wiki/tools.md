@@ -124,6 +124,9 @@ gate executes it.
   `lean/README.md`); a missing `lake` binary fails it at `lake build` with the
   shell's command-not-found exit (127), also before any build. Either way a
   requested leg fails outright, never a skip.
+- The launcher and the self-test harness export `LEAN_NUM_THREADS` (default 4)
+  before any Lake command, capping the concurrent compiles; `lean/README.md`
+  "Building" states the reasoning and the host reading that precedes a build.
 - `--strict` turns a `SKIPPED` leg whose required tool is unavailable (`wiki`,
   `pre-commit`) into `FAIL`; deliberate skips (no Lean flag, `--no-precommit`, a
   receipt match) stay `SKIPPED`.

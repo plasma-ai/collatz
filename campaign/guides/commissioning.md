@@ -473,6 +473,16 @@ conflicts, omitted inputs, an unavailable required skill, or gates that silently
 skip commissioned work. A full check is not implemented as `quick || full`: a
 successful quick run would skip the full one.
 
+Before every paid launch, including a continuation, read the host and record the
+reading: at least 64 GiB free (`vm_stat`, the free pages times the page size),
+no swap in use (`sysctl vm.swapusage`), no `lean` or `lake` process
+(`pgrep -x lean`, `pgrep -x lake`, counted with `wc -l`; this `pgrep` has no
+`-c`), fewer than 1,000 processes in all (`ps -e | wc -l`), and fewer than 50
+Python interpreters (`pgrep -x 'python3(\.[0-9]+)?'`). A reading past any
+threshold refuses the launch until its cause is found. While a paid node runs,
+no Lean build outside the node starts anywhere on the host, in any checkout or
+clone; the node's own commit hooks run the capped gate (`lean/README.md`).
+
 With supervision ready, start and observe the node:
 
 ```sh

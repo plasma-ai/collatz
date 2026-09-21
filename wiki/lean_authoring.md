@@ -37,8 +37,9 @@ does not establish its premises or close the final target.
   once mathlib is cached.
 - Regenerate `lean/Manifest.json` with `lake exe audit --emit` after landing;
   `--check` must be green at every commit. `--emit` needs a FULL `lake build`
-  first (it imports every glob module's `.olean`) — a targeted build of your own
-  claim is not enough.
+  (with `LEAN_NUM_THREADS=4`, as `lean/README.md` states) first (it imports
+  every glob module's `.olean`) — a targeted build of your own claim is not
+  enough.
 - The module docstring `/-! -/` comes AFTER the import block, never before it.
 - Instance names must be unique library-wide: the audit imports every glob
   module into one environment, so duplicate instance names across files collide

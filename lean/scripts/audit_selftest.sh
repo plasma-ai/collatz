@@ -4,6 +4,7 @@ set -euo pipefail
 # Prove the audit still rejects what it must and admits only what it re-evaluates
 # -------------------------------------------------------------------------------
 # Usage: scripts/audit_selftest.sh
+# Environment: LEAN_NUM_THREADS caps Lake's parallel compiles (default 4).
 #
 # The audit's value is its refusals: sorried proofs, custom axioms,
 # compiler-shaped axioms that evaluate to false or do not compile,
@@ -28,6 +29,11 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 LEAN_DIR="$(dirname "$SCRIPT_DIR")"
 PROBE="$LEAN_DIR/Collatz/AuditSelfTestProbe.lean"
+
+# Lake compiles one module per worker thread of its Lean runtime, sized by
+# this variable; at one thread per CPU a full build takes most of a shared
+# host's memory.
+export LEAN_NUM_THREADS="${LEAN_NUM_THREADS:-4}"
 
 # Never overwrite or unlink a source path that the caller already owns.
 if [[ -e "$PROBE" || -L "$PROBE" ]]; then
