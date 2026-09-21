@@ -12,7 +12,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-21T05:28:23Z
 ---
 
 # research/spine_potential/g2_prime_top_density_kill_l528
@@ -28,7 +28,7 @@ remaining obligations, and the parity and stabilization programs
 on the corner class; beside them two dormant backlogs of
 unexplored approaches and one walled door.
 
-[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: forty-six on the shelf -- forty-two open, four
+[[research/spine_potential/g2_prime_top_density_kill_l528/leads/_index|leads/]]: Leads of L528: forty-eight on the shelf -- forty-four open, four
 dead on record (the E-steady coset-minimum transposition, the H2
 flat/spike split, the Hecke diagonal-path rigidity, the refill
 supply census). The open ground spans coordinate frames and

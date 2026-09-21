@@ -1,7 +1,7 @@
 ---
 name: research/spine_potential/g2_prime_top_density_kill_l528/leads
 desc: |
-  Leads of L528: forty-six on the shelf -- forty-two open, four
+  Leads of L528: forty-eight on the shelf -- forty-four open, four
   dead on record (the E-steady coset-minimum transposition, the H2
   flat/spike split, the Hecke diagonal-path rigidity, the refill
   supply census). The open ground spans coordinate frames and
@@ -425,7 +425,7 @@ complement census with owners. Tier 0.
 
 ***
 
-Forty-six leads stand on this kill: forty-two open and four dead on
+Forty-eight leads stand on this kill: forty-four open and four dead on
 record (the E-steady coset-minimum transposition, the H2 flat/spike
 split, the Hecke diagonal-path rigidity, and the refill supply
 census). The open rows span the coordinate frames and dictionaries
