@@ -284,8 +284,9 @@ named by a deployed step, then runs that sync. A retained Fable module requires
 `claude` on `PATH`. Lint and validation consume the prepared environment with
 `uv run --no-sync`; they never install dependencies or fall back to a global
 `tools` command. The Python package remains `tools`, distribution
-`collatz-tools`, and its console command is `collatz`. Station lint and
-validation also check `campaign/guides/` with wiki update check mode and lint.
+`collatz-tools`, and its console command is `collatz`. The native gate checks
+`collatz/`, `wiki/`, and `campaign/guides/`; station lint and validation run it
+without separate campaign guide checks.
 
 Invoke the scripts from the actual target worktree. They resolve that Git root,
 clear `VIRTUAL_ENV`, `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,

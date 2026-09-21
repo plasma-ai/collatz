@@ -196,12 +196,12 @@ it does not remove files.
    ```
 
    Prepare the actual destination's own uv environment and compiled Lean cache
-   under [[commissioning]] before this operation. The script checks the campaign
-   wiki and then runs `uv run --no-sync collatz gate --path . --lean --strict`
-   with exactly the target root on `PYTHONPATH` and cleared project selectors
-   under [[commissioning]], consuming its prepared `.venv` without syncing or
-   fetching a missing cache in place. The seven stations' `validate.sh` files
-   are identical, so any copy validates any child, and the node commit hook
+   under [[commissioning]] before this operation. The script runs
+   `uv run --no-sync collatz gate --path . --lean --strict` with exactly the
+   target root on `PYTHONPATH` and cleared project selectors under
+   [[commissioning]], consuming its prepared `.venv` without syncing or fetching
+   a missing cache in place. The seven stations' `validate.sh` files are
+   identical, so any copy validates any child, and the node commit hook
    `lint.sh` is not the merge validator. The harness invokes the script after
    restoring runtime paths and refreshing its wiki views, before committing the
    actual assembled destination. Verify this installed interface before use; a

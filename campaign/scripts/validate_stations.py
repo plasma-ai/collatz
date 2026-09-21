@@ -570,22 +570,16 @@ def assert_hook_commands(node, output):
     env = {**os.environ, 'VALIDATOR_COMMAND_RECORD': str(log),
            'VALIDATOR_WORKTREE': str(node.worktree),
            'PATH': str(binary)}
-    guidance = [
-        ['run', '--no-sync', 'wiki', 'update', '--check', '--path', 'campaign/guides'],
-        ['run', '--no-sync', 'wiki', 'lint', '--path', 'campaign/guides'],
-    ]
     gate = ['run', '--no-sync', 'collatz', 'gate', '--path', '.']
     expected = {
-        'lint.sh': [*guidance, [*gate, '--lean-if-changed', '--strict']],
-        'validate.sh': [*guidance, [*gate, '--lean', '--strict']],
-        'test.sh': [*guidance, [*gate, '--lean-if-changed', '--strict']],
+        'lint.sh': [[*gate, '--lean-if-changed', '--strict']],
+        'validate.sh': [[*gate, '--lean', '--strict']],
+        'test.sh': [[*gate, '--lean-if-changed', '--strict']],
     }
     records = []
     cases = (
         ('clean_environment', None, 0, ''),
         ('poisoned_environment', sentinel, 0, ''),
-        ('update_failure', sentinel, 29, 'update'),
-        ('lint_failure', sentinel, 29, 'lint'),
         ('gate_failure', sentinel, 29, 'gate'),
         ('scoped_selection', sentinel, 0, ''),
     )

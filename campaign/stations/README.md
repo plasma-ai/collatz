@@ -195,7 +195,7 @@ before invoking uv, so `tools` resolves to this worktree's package and no
 inherited entry shadows a standard-library module such as `typing`.
 The Python import remains `tools`; the CLI is `collatz`.
 
-`lint.sh` checks the campaign wiki and runs
+`lint.sh` runs
 `uv run --no-sync collatz gate --path . --lean-if-changed --strict`, adding the
 Lean leg unless a valid receipt covers the prospective `lean/` inputs, and
 failing on any leg skipped for a missing tool. `test.sh` delegates to that lint

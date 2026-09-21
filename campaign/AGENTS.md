@@ -60,12 +60,12 @@ grading an independent audit.
 7. **Finish the integration.** Screen the actual candidate and target, using
    `--exclude-prefix .fractal/` only with a procedure that restores that runtime
    path. Inspect the resulting content and history, validate the assembled
-   destination with a station's `validate.sh` (the full native battery plus
-   campaign guidance; node commit hooks skip the Lean legs only when a valid
-   receipt covers the prospective `lean/` tree), and observe actual completion.
-   The validated-tree receipt is a gate convenience and never an acceptance
-   record; a tier-2 warrant stays bound to its checked commit until a fresh
-   non-author clean gate. The parent/operator checks late returns and remaining
-   obligations after the loop exits; a runtime status or force-save does not
-   prove checked delivery. Preserve useful partial work at its honest standing;
-   a fresh contributor must not inherit run cleanup.
+   destination with a station's `validate.sh` (the full native battery; node
+   commit hooks skip the Lean legs only when a valid receipt covers the
+   prospective `lean/` tree), and observe actual completion. The validated-tree
+   receipt is a gate convenience and never an acceptance record; a tier-2
+   warrant stays bound to its checked commit until a fresh non-author clean
+   gate. The parent/operator checks late returns and remaining obligations after
+   the loop exits; a runtime status or force-save does not prove checked
+   delivery. Preserve useful partial work at its honest standing; a fresh
+   contributor must not inherit run cleanup.

@@ -166,19 +166,18 @@ wrapper:
 bash campaign/stations/crew/scripts/validate.sh
 ```
 
-The wrapper checks the campaign wiki (`wiki update --check` and `wiki lint` on
-`campaign/guides`) and then runs
-`uv run --no-sync collatz gate --path . --lean --strict` with exactly the target
-root on `PYTHONPATH` and cleared project selectors under [[commissioning]]. The
-gate checks the full Lean build, axiom audit and self-test stamp freshness.
-Verify real uv invocation and failure propagation; a recorder receipt does not
-cover these checks. Then a prose-only conditional node gate should visibly skip
-unchanged, previously validated Lean inputs while running the other checks.
-Missing, invalid or mismatched receipts must not grant that skip. Input changes
-during Lean validation must fail and leave no new receipt. The validated-tree
-receipt is a gate convenience and never an acceptance record; a tier-2 warrant
-stays bound to its checked commit until a fresh non-author clean gate. Parent
-merge validation remains full; check the actual final bytes after hooks.
+The wrapper runs `uv run --no-sync collatz gate --path . --lean --strict` with
+exactly the target root on `PYTHONPATH` and cleared project selectors under
+[[commissioning]]. The gate checks the full Lean build, axiom audit and
+self-test stamp freshness. Verify real uv invocation and failure propagation; a
+recorder receipt does not cover these checks. Then a prose-only conditional node
+gate should visibly skip unchanged, previously validated Lean inputs while
+running the other checks. Missing, invalid or mismatched receipts must not grant
+that skip. Input changes during Lean validation must fail and leave no new
+receipt. The validated-tree receipt is a gate convenience and never an
+acceptance record; a tier-2 warrant stays bound to its checked commit until a
+fresh non-author clean gate. Parent merge validation remains full; check the
+actual final bytes after hooks.
 
 Run corpus wiki configuration, update and lint from the target project with
 `uv run --no-sync wiki`, following [AGENTS](../../AGENTS.md) for all three

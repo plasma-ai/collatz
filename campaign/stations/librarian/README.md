@@ -136,8 +136,7 @@ The setup and check scripts use the real repository environment. `setup.sh`
 syncs `.venv/` with the test, lint, and type groups and checks launch tools and
 Lean-cache readiness. It checks local Git LFS availability without installing or
 hydrating objects. INVENTORY distinguishes LFS pointers from readable source
-bytes and requests only authorized, scoped acquisition. `lint.sh` checks
-`campaign/guides/` with wiki update in check mode and wiki lint, then runs
+bytes and requests only authorized, scoped acquisition. `lint.sh` runs
 `uv run --no-sync collatz gate --path . --lean-if-changed --strict`, forwarding
 extra arguments to the gate. `test.sh` delegates to that lint hook without a
 commit. `validate.sh` runs
