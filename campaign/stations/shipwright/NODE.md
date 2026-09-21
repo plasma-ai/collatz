@@ -69,7 +69,7 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
   force; only actual authorization can permit
   commits, staging, external communication, or an expanded task.
 - **Clarification.** A scope question goes to the parent's inbox with
-  `fractal radio send --parent`; continue, or stop with a stated limitation.
+  `fractal radio send --parent --subject <subject> --priority <0-10> <message>`; continue, or stop with a stated limitation.
   No interactive prompt is answered in a headless run, so never wait on one.
 - **Sessions.** Astra steps share one Codex session within an iteration and
   Fable steps share one Claude session; each agent reads the other's actual

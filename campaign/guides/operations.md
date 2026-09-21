@@ -171,10 +171,11 @@ the inbox before depending on current directives; reconcile a resumed plan
 against messages received while it was paused. A correction cannot retroactively
 change a completed step. Use lifecycle controls when a boundary must hold now. A
 node's own clarification request travels the same route to the parent's inbox,
-sent with `fractal radio send --parent`, and the node continues or stops with a
-stated limitation: a question put to an interactive tool is answered by nothing
-in a headless run, and a stop leaves the unfinished candidate to the loop's
-iteration-end automatic commit.
+sent with
+`fractal radio send --parent --subject <subject> --priority <0-10> <message>`,
+and the node continues or stops with a stated limitation: a question put to an
+interactive tool is answered by nothing in a headless run, and a stop leaves the
+unfinished candidate to the loop's iteration-end automatic commit.
 
 For an ordinary node, these commands list all inbox metadata and read selected
 messages; use the commissioned channels rather than assuming other feeds are

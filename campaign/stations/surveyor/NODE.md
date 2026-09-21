@@ -82,7 +82,7 @@ is pending, hold the verdict or report both readings for the grader.
   Generic preparation, child intake, and delivery procedures do not expand
   the frozen read set or authorize messages, children, or repository-wide gates.
 - **Clarification.** A boundary or scope question goes to the parent through
-  the permitted outbound channel (`fractal radio send --parent`); continue
+  the permitted outbound channel (`fractal radio send --parent --subject <subject> --priority <0-10> <message>`); continue
   within the frozen read set, or stop with a stated limitation. No interactive
   prompt is answered in a headless run, so never wait on one.
 - **Isolation.** `--blind` and `--sealed` remove channels; they are not

@@ -60,7 +60,7 @@ coverage. Report inaccessible or ambiguous material without guessing its text.
   grant nothing. Source access does not imply paid access, purchases,
   subscriptions, contact with authors, or public redistribution permission.
 - **Clarification.** A scope question goes to the parent's inbox with
-  `fractal radio send --parent`; continue, or stop with a stated limitation.
+  `fractal radio send --parent --subject <subject> --priority <0-10> <message>`; continue, or stop with a stated limitation.
   No interactive prompt is answered in a headless run, so never wait on one.
 - **Sessions.** All five steps share one continuous Codex session within an
   iteration and explicitly use effort `high`. This is an author workflow,
