@@ -218,6 +218,7 @@ include = ["tools", "tests"]
 
 [tool.pytest.ini_options]
 # https://docs.pytest.org/en/stable/customize.html
+# Keep the local and repository-gate default bounded to four workers.
 addopts = "--doctest-modules -n 4"
 testpaths = ["tests", "tools"]
 
