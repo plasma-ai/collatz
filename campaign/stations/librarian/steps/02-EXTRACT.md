@@ -19,9 +19,13 @@ the source's result label in filename and heading. State the full conclusion,
 quantifiers, domains, map and arithmetic conventions, constants and parameter
 ranges, boundary cases, hypotheses, definitions, and substantive dependencies.
 Give the proof location and any relevant version or erratum qualifications.
-Separate the primary statement from explanatory notation translations, corpus
-specializations, and conjectural applications; expose any missing implication.
-Do not create a duplicate theorem page or an L-number for a literature import.
+Write the statement and its proof discussion in the corpus's own words under the
+library-card rule of `wiki/anatomy.md`: a short attributed quotation only where
+the exact wording matters, never a transcribed proof; the source's text lives
+only in the held file and a transcription beside it. Separate the primary
+statement from explanatory notation translations, corpus specializations, and
+conjectural applications; expose any missing implication. Do not create a
+duplicate theorem page or an L-number for a literature import.
 
 Record exact reading coverage on the result and source cards: which statement
 labels, pages, definitions, and dependencies were inspected and which remain

@@ -103,6 +103,13 @@ before exploring an idea. Shared provisional work and editable arguments follow
   not present the repaired statement as already independently reviewed. Routine
   corrections can proceed without a new independent commission, and qualified
   work can continue while mathematical uncertainty remains visible.
+- - **Library exposition is written here, not copied.** Restate a source's
+    statement with its hypotheses, quantifiers and ranges preserved, and write
+    the proof sketch here rather than transcribing the source's proof. Quote at
+    most a short attributed phrase where the exact wording matters, and mark it
+    as a quotation. Digests and hook sentences follow the same rule; the held
+    PDF and a transcription beside it are the only files that carry the source's
+    text.
 - **Evidence homes in practice.** Two facts to know when checking the anatomy's
   evidence layout (main.py, util/, assets/, output/) mechanically: `wiki update`
   generates a legal `_index.md` inside each `evidence/` directory (it is a wiki

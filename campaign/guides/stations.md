@@ -49,11 +49,13 @@ Use Librarian when the product is a maintained holding, digest, or canonical
 source extraction. Scout still owns open-ended literature discovery and research
 choices. Librarian inventories the assigned sources and existing records,
 acquires material within the commission's authority, extracts statements with
-their exact hypotheses and locations, and integrates their corpus links and
-scoped read status. It preserves source identity, version, original result
-labels, and one canonical result page. Proposed Collatz applications remain
-distinct from the source statements. Its all-core workflow has no delegated
-work; the parent owns the separate focused fidelity handoff described in
+their exact hypotheses and locations, restates them in the corpus's own words (a
+short attributed quotation only where the exact wording matters, never a
+transcribed proof), and integrates their corpus links and scoped read status. It
+preserves source identity, version, original result labels, and one canonical
+result page. Proposed Collatz applications remain distinct from the source
+statements. Its all-core workflow has no delegated work; the parent owns the
+separate focused fidelity handoff described in
 [[commissioning#librarian-fidelity-handoff|commissioning]].
 
 Use Shipwright when faithful formal construction is the product. Its readiness

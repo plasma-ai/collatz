@@ -386,6 +386,16 @@ pin a source needs, and result pages and consumers link the source card instead
 of repeating that line. A bibliography entry or a held PDF does not imply that
 all of its results have been extracted or verified.
 
+Authored library pages are the corpus's own exposition of a source, never a copy
+of it. A result page states the result in the corpus's own words, keeping the
+source's hypotheses, quantifiers and parameter ranges, and gives a proof pointer
+or a sketch written here; it does not transcribe the source's proof. A quotation
+is short, marked as one, attributed to its page, and used only where the exact
+wording matters: a definition, a conjecture as posed, a phrase whose reading is
+disputed. Digests and hook sentences follow the same rule. The held PDF, and a
+transcription kept beside it as a reading aid, are the only files that carry the
+source's text.
+
 Each source digest in `collatz/library/` carries a **read status** identifying
 which statements the corpus consumes and at what depth: **unread** means the
 consumed statements have not been checked against the primary text; **claims

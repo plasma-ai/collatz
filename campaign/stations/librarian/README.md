@@ -30,9 +30,10 @@ Holdings follow the policy in
 All five steps always run; there are no optional modules or exclusion flags.
 INVENTORY includes authorized source acquisition and explicit provenance;
 EXTRACT owns full hypotheses, definitions, dependencies, source locations, and
-read coverage. INTEGRATE composes library pages and consumer links, so it
-remains core for this leaf. COMMIT checks and freezes an author candidate; a
-private handoff can complete without a project commit when so commissioned.
+read coverage, written in the corpus's own words. INTEGRATE composes library
+pages and consumer links, so it remains core for this leaf. COMMIT checks and
+freezes an author candidate; a private handoff can complete without a project
+commit when so commissioned.
 
 The node ceiling is the preset `step_timeout = "2h"` or its actual
 `--step-timeout` override; it applies to PREPARE and COMMIT. INVENTORY,
