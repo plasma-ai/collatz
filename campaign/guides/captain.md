@@ -18,9 +18,13 @@ around the clock until the campaign's cap or its question is spent. This guide
 carries the general procedure, so a captain finds everything in the clone. The
 campaign's strategy is not here: the targets, the cap, the node counts and the
 child grants are named to the captain at launch by the maintainer who authorizes
-the campaign, and nothing is armed before that. [[commissioning]] launches one
-node, [[operations]] supervises it and [[runtime]] lands its work; this page
-cites them and repeats nothing they say. The scripts it names live under
+the campaign, and nothing is armed before that. The target list holds only
+claims whose cards are open: a claim already settled, whether by the literature
+or by a kernel-checked proof an external body accepted, is brought to the best
+current record of what is known and then serves as reference material for the
+attacks on others; no node spends on it. [[commissioning]] launches one node,
+[[operations]] supervises it and [[runtime]] lands its work; this page cites
+them and repeats nothing they say. The scripts it names live under
 `campaign/scripts/ops/` and are described in their `README.md`.
 
 Every figure the captain writes about spend is the engine's or the harness's
