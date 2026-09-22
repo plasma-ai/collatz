@@ -3,12 +3,13 @@ name: library/chim_2025_jnt
 title: "Chim (2025): lower bounds for linear forms in two p-adic logarithms"
 desc: |
   Kwok Chi Chim (2025), J. Number Theory 266: explicit lower bounds for
-  linear forms in two p-adic logarithms, read by one open lead, from the
-  abstract, as a per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) at
-  every wild prime, and named by three routes and a second lead as the
-  log B sharpening of Bugeaud–Laurent's constants. The publisher's
-  open-access PDF is held, read only at its first pages to identify the
-  file and locate Theorem 2.1; no numbered statement is consumed.
+  linear forms in two p-adic logarithms, read by one open lead as a
+  per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) and named by three
+  routes and a lead as the log B sharpening of Bugeaud–Laurent's
+  constants. Theorem 2.1 (pages 298–299), behind those readings, is
+  claims checked with its setup: the exponents enter through one
+  logarithm, matching the lead's shape and not the mixed_exponent
+  route's log A log K. Proofs unread.
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
@@ -53,71 +54,173 @@ BY-NC-ND license". Held as [chim_2025_jnt.pdf](chim_2025_jnt.pdf):
 
 ## Digest and reading status
 
-Of the print, the first page, the closing paragraph of the introduction
-(page 297) and the opening of Section 2 (pages 297–298) were read when
-the file was filed, to identify it and locate its main statement; what
-follows is first that reading and then what the corpus attributes to the
-paper, at the standing each page gives it. The abstract (page 295)
-states explicit lower bounds for the p-adic distance
+The paper proves explicit lower bounds for the p-adic distance
 |Λ|_p = |α_1^{b_1} − α_2^{b_2}|_p between two integral powers of
-algebraic numbers, with corresponding explicit upper bounds for v_p(Λ),
-an explicit constant of "reasonable size", and a dependence on B (a
-quantity depending on b_1 and b_2) that is log B instead of the (log B)²
-of Bugeaud and Laurent (1996), as a p-adic analogue of Gouillon's
-explicit bounds in the complex case; the introduction (page 297) calls
-it the first explicit result for linear forms in two p-adic logarithms
-with a dependence on log B by the method of interpolation determinants;
-Section 2 (pages 297–298) sets up the notation and states the main
-result, Theorem 2.1 (page 298), for multiplicatively independent α_1 and
-α_2, whose bound and hypotheses were not read; Section 10 (page 345)
-gives variants of it in a Table 1. The one page built on it,
-[[research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's
-chim_wild_prime_cap lead]] (open, tier-0 lead material), records that
-the paper "bounds exactly the object these windows name:
-v_p(alpha1^{b1} - alpha2^{b2}) for fixed algebraic alpha1, alpha2, with
-explicit constants of 'reasonable size' and -- per the published
-abstract -- dependence log B on the exponent height in place of the
-(log B)^2" of the held
+algebraic numbers, stated as explicit upper bounds for v_p(Λ), for
+α_1, α_2 algebraic over Q regarded in an algebraic closure of Q_p and
+b_1, b_2 positive rational integers (abstract, page 295; setting, page
+297). It is the p-adic counterpart of Gouillon's 2006 complex two-log
+bounds by interpolation determinants, and its point against
 [[library/bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent
-1996]], reads it at the pair (2, 3) as "an effective per-prime cap
-v_p(2^A - 3^K) <= C(p) log max(A, K) for every wild prime p >= 5", noted
-when written that "No copy is held: the linear-forms shelf has no Chim
-card", and sets as its upgrade the extraction of the (2, 3)-specialized
-constants and their test against the corpus's witnesses "before any door
-consumes it".
-Three routes and one lead name the paper for its constants without a
-theorem number:
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
-quotes Bugeaud–Laurent's Corollary 1 at (p; α_1, α_2) = (3; 2, m) "with
-the log B sharpening of Chim (J. Number Theory 266 (2025))";
-[[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor]]
-composes the same corollary "with Chim 2025's explicit constants claimed
-as the modern form" and records that "the claimed 2025 Chim sharpening"
-was not walked and stays "owed and named";
-[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier]]
-names "the Chim 2025 refinement line" among two-variable p-adic caps of
-the shape C(p) · log A · log K and poses a constants audit; and
-[[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
-writes that the paper "sharpens B² toward log B". The directory pages of
-L219's adelic wall, of the L526 and L528 route indexes and of the L568
-leads repeat these summaries. The consumers do not agree on the shape of
-the cap (the lead's C(p) log max(A, K) against the mixed_exponent
-route's C(p) log A log K), and none of them names a theorem, so no
-numbered statement is consumed; the lead's reading rests on the
-published abstract; f1_endclass_two_log_floor marks the sharpening as
-claimed and owed and mixed_exponent_prime_frontier poses its constants
-audit, while center_gate_descent_transfer (Mechanism C, "theorem-level
-source") and prime_power_conductor_frontier ("the one repulsion species
-at theorem level") state it flatly. This card verifies none of these
-readings.
+1996]] is the dependence on the exponents: a single logarithm of the
+exponent quantity where Bugeaud–Laurent have its square. The
+introduction (page 297) identifies the abstract's log B with the
+quantity H of the main theorem. The main statement is Theorem 2.1
+(pages 298–299), derived in Sections 8–9 (pages 333–345) from a Main
+Proposition (pages 300–301) whose parameter choices also yield the
+variants of Section 10 (pages 345–348). The PDF page is the printed
+page less 294.
 
-**Read status: unread.** The first page, the end of the introduction and
-the opening of Section 2 were read when the file was filed, to identify
-it and locate Theorem 2.1; no statement was checked clause by clause, no
-result is extracted, and the readings attributed above are the
-consumers'.
+**Setting (pages 297–298).** p is a prime; v_p is the valuation on an
+algebraic closure of Q_p normalized by v_p(p) = 1, and
+|x|_p = p^{−v_p(x)}; h is the absolute logarithmic height. K_v =
+Q_p(α_1, α_2) has ramification index e and residue degree f over Q_p;
+κ ≥ 0 is the integer with p^{κ−1} ≤ 2e/(p − 1) < p^κ (display (2.1));
+D = [Q(α_1, α_2) : Q]/f. The standing hypothesis (2.2), assumed for the
+rest of the paper, is v_p(α_1) = v_p(α_2) = 0, so both are units of K_v;
+g is the least positive integer with α_1^g and α_2^g both principal
+units (2.3), and it divides p^f − 1. A_1, A_2 > 1 are real numbers with
+log A_i ≥ max{h(α_i), log p / D}, and
+b' = b_1/(D log A_2) + b_2/(D log A_1). These are Bugeaud–Laurent's
+conventions as the sibling card transcribes them.
+
+**Theorem 2.1 (statement page 298, displays (2.4)–(2.7) page 299).**
+Under the setting above, if α_1 and α_2 are multiplicatively
+independent, then (2.4)
+
+    v_p(Λ) < C · (p/(p − 1)) · g D^4 / (log p)^3
+             · (Z_1 log p / (2D) + 4.85 + log D) · H · log A_1 log A_2,
+
+with the strict inequality of the print, where by (2.5) the pair
+(C, Z_1) is (4250, 4) for p = 2; (4650, 3) for p = 3, and for p = 5
+with e ≥ 2; (5500 (p − 2)/p, 3/2) for p ≥ 5 with e = 1; and (20650, 1)
+for p ≥ 7 with e ≥ 2; and by (2.6)
+
+    H = max{ log b' + log log p, 1000 log p / D,
+             180 · (Z_1 log p / (2D) + 4.85 + log D) · log p }.
+
+Display (2.7) lets the four rows of (2.5) be indexed instead by κ ≥ 2;
+κ = 1; κ = 0 with e = 1; κ = 0 with e ≥ 2, the print saying the two
+classifications name the same scenarios. The remarks on page 299 add
+that g ≤ p^f − 1, that the floors 1000 and 180 in H trade against C
+(with 500 and 90 the four values of C become 4690, 4970,
+5650 (p − 2)/p and 21250), and the author's own comparison with
+Bugeaud–Laurent's Théorème 3: their constant is much smaller and their
+dependence on log p slightly better, the gain here being H in place of
+H², which the print calls "the best possible" (page 299). The
+exponents b_1, b_2 enter (2.4) only through H, and within H only
+through its first term log b' + log log p; the other two terms depend
+on p, D and Z_1 alone. The one product of two logarithms in (2.4),
+log A_1 log A_2, is in the height parameters of α_1 and α_2, not in the
+exponents.
+
+**Main Proposition and variants.** The Main Proposition (page 301,
+with its parameters and conditions (2.9)–(2.15) on pages 300–301)
+gives |Λ|_p > p^{−(V + u)} under a parameter inequality (2.16); it was
+read as framing only, is consumed by no page, and is not restated
+here. Section 10 (pages 345–348) states a template of Theorem 2.1 in
+which (x_1, x_2, x_3) replace (1000, 180, 4.85) in H and a constant C_2
+replaces C in the bound (pages 347–348), and Table 1 (pages 346–347)
+lists (x_1, x_2, x_3, C_0, C_1, C_2) rows in the same four case blocks
+(with C_2 = ((p − 2)/p) C'_2 in the p ≥ 5, e = 1 block). The template
+was read on the page image; the table's entries were not checked and
+no page consumes them.
+
+**Consumers and the print.** No consumer names a numbered statement;
+each reads the paper for its exponent dependence or its constants, and
+Theorem 2.1 is the statement behind every such reading. The card
+records each reading against the print without changing the consumer.
+
+[[research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's
+chim_wild_prime_cap lead]] (open, tier-0 lead material) reads the
+paper at the pair (2, 3), from the abstract, as an effective per-prime
+cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) for every wild prime p ≥ 5,
+and sets as its upgrade the extraction of the (2, 3)-specialized
+constants and their test against the corpus's witnesses before any
+door consumes it. Against the print: with α_1 = 2 and α_2 = 3 the
+standing hypothesis (2.2) is exactly p ∉ {2, 3}, the lead's "wild
+prime p ≥ 5"; 2 and 3 are multiplicatively independent; K_v = Q_p, so
+e = f = 1 and D = 1, and (2.1) gives κ = 0, placing the pair in the row
+C = 5500 (p − 2)/p, Z_1 = 3/2 (the row (2.7) labels κ = 0, e = 1). The
+exponents enter only through the single logarithm log b' in H, so the
+print's dependence on the exponents has the lead's single-logarithm
+shape once log b' + log log p is the largest term of H; below that
+threshold H is one of two terms depending on p alone, a floor the
+lead's shape does not show. The numerical C(p) and the witness test
+are the lead's owed upgrade and are not carried out here.
+
+[[research/spine_potential/no_nontrivial_t_cycles_l526/routes/mixed_exponent_prime_frontier/_index|mixed_exponent_prime_frontier]]
+names "the Chim 2025 refinement line" beside Bugeaud–Laurent among
+two-variable p-adic caps of the shape C(p) · log A · log K and poses a
+constants audit. Against the print: Theorem 2.1 has no product of two
+logarithms of the exponents; its only such product, log A_1 log A_2,
+is in the heights of α_1 and α_2, and the exponents enter through the
+single logarithm in H. The route's product shape is not the shape of
+Theorem 2.1. This is recorded as a difference between the route's
+record and the print; what the route attributes jointly to
+Bugeaud–Laurent is a matter for that card.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
+states Bugeaud–Laurent's Corollary 1 at (p; α_1, α_2) = (3; 2, m) as a
+bound on ν_3(m · 2^s ∓ 1) with a factor B², B = max{log(s/h′(m)) +
+0.5, 10.99}, "with the log B sharpening of Chim", stated flatly.
+Against the print: p = 3 is within Theorem 2.1 (the row C = 4650,
+Z_1 = 3; κ = 1 by (2.1) at e = 1), under (2.2), which requires 3 ∤ m,
+and under multiplicative independence of 2 and m, which excludes m a
+power of 2 (a line
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
+handles separately by lifting the exponent). The print's sharpening is
+H in place of H²: a single logarithm of the exponent quantity in place
+of its square. A notation caution about two records: the abstract's B
+is "a quantity depending on b_1 and b_2" (page 295), of the exponents'
+size, and the sharpening is (log B)² to log B in that B; the
+consumer's displayed B is already a logarithm of the exponent, so in
+the consumer's own notation the print's improvement reads B² to a
+quantity of the size of B, not to log B. prime_power_conductor_frontier's
+sentence that the paper "sharpens B² toward log B", written beside the
+same display, carries the same caution: read with the abstract's B it
+matches the print, read with the display's B it does not.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor]]
+composes the same corollary "with Chim 2025's explicit constants
+claimed as the modern form", records that the sharpening was not
+walked and stays owed, and displays a floor whose exponent carries the
+squared logarithm (log 3K)². Against the print: the constants are
+explicit, (2.4)–(2.6) with the Table 1 variants; "modern form" is
+right about the exponent dependence and is not a claim the print makes
+about the size of its constant, which the print's own comparison
+(page 299) calls much larger than Bugeaud–Laurent's; the route's
+squared-logarithm display is the older shape, consistent with its
+statement that the sharpening is owed.
+
+The directory pages of L219's adelic wall, of the L526 and L528 route
+indexes and of the L568 leads, and the research leads index, repeat
+these summaries. On the shelves,
+[[library/korobov_1972_sbornik/_index|Korobov (1972)]] names this
+paper as the sharpening of Bugeaud–Laurent, consistent with the
+H-for-H² claim; the linear-forms shelf row carries this card's status.
+The "Chim thesis (TU Graz)" named by the dlog_linear_forms_trichotomy
+route and by the Yu (2007) and Pink–Ziegler cards is a different
+document, not held, and none of those pages consumes this paper.
+
+**Read status: claims checked** for Theorem 2.1 (statement page 298,
+displays (2.4)–(2.7) and the remarks of page 299) together with the
+Section 2 setting it depends on (pages 297–298: Λ, h, e, f, κ and
+(2.1), D, (2.2), g and (2.3), A_1, A_2 and b'), read clause by clause
+on the page images of printed pages 298–299 (PDF pages 4–5) and the
+text layer of pages 295 and 297 (PDF pages 1 and 3), with the abstract
+and the introduction's closing paragraph read on the text layer. The
+Main Proposition (pages 300–301) and Section 10's template and Table 1
+block headings (pages 345–348) were read on the page images of 301,
+347 and 348 and the text layer of 300, 345 and 346 as framing; no page
+consumes them and they take no grade. **Unread:** the proofs
+(Sections 3–9, pages 302–345), the Main Proposition's proof, and the
+entries of Table 1. No proof grade is claimed; the (2, 3) constants
+and the consumers' specializations are not checked here.
 
 ## Extracted result
 
-None: Theorem 2.1 (page 298) was located, not read, and the consumers
-cite no numbered statement.
+None as a result page: Theorem 2.1 (pages 298–299) is restated in the
+digest above at claims-checked standing, the consumers cite no
+numbered statement, and no page consumes the theorem at a strength
+that needs a canonical result page.

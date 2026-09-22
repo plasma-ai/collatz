@@ -2,14 +2,14 @@
 name: library/yu_2007_padic_logarithmic_forms_iii
 title: "Yu (2007): p-adic logarithmic forms and group varieties III"
 desc: |
-  Kunrui Yu (2007), Forum Math. 19: the third paper of the p-adic
-  logarithmic forms and group varieties series, named on three research
-  routes; only dlog_linear_forms_trichotomy records a Main Theorem in
-  rational form taken from Palojärvi–Seppälä's Theorem A.2 and a Chim
-  thesis Theorem 1.15, with no Kummer condition and prefactor 1.5315e11
-  at (n, d, p) = (2, 1, 2); the other two name only the unconditional
-  bound and the series. Publisher's PDF held, its Main Theorem located
-  on page 190; unread.
+  Kunrui Yu (2007), Forum Math. 19, part III of the p-adic logarithmic
+  forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of
+  α_1^{b_1} ⋯ α_n^{b_n} − 1 by C(n, d, 𝔭) h_0(α_1) ⋯ h_0(α_n) h(Ξ) under
+  the field condition (1.5); its first consequence drops that condition
+  and reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
+  (n, d, p) = (2, 1, 2), one route's figure. Named on three routes.
+  Publisher's PDF held; claims checked for Section 1 and Theorems I–II;
+  proofs unread.
 tags: []
 sources: []
 created: 2026-09-09T20:24:11Z
@@ -60,101 +60,209 @@ varieties I*, J. reine angew. Math. **502** (1998), 29–92, DOI
 337–378, DOI 10.4064/aa-89-4-337-378 (Crossref); both are carded and
 held, at [[library/yu_1998_padic_logarithmic_forms_i/_index|Yu (1998)]]
 and [[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]],
-unread there; Yu's Acta Math. 211 (2013) paper is not carded. The 1989
-Acta Arith. paper behind de Weger's Lemma 2.6 is carded at
+each card carrying its own read status; Yu's Acta Math. 211 (2013) paper
+is not carded. The 1989 Acta Arith. paper behind de Weger's Lemma 2.6 is
+carded at
 [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]].
 
 ## Digest and reading status
 
-The abstract, Section 1 ("Introduction": 1.1 "Main theorem", pages
-187–192; 1.2 "Variants for applications", pages 192–194; 1.3 "Numerical
-values", pages 194–196), the section headings and the statements named
-below were read in the text layer and on the page image of page 187 when
-the file was filed, to identify the paper and locate its results;
-nothing else was read. The abstract: for non-zero algebraic numbers α_1,
-…, α_n in a number field K and a prime ideal p of the ring of integers
-of K, completely explicit upper bounds for ord_p(Ξ − 1), Ξ = α_1^{b_1} ⋯
-α_n^{b_n} with rational integers b_j and Ξ ≠ 1, with "the cost
-n!/2^{n−1} of the classical Kummer descent" removed from the previous
-best bounds. Page 187 says the paper continues Yu [27], [28] (parts I
-and II of the series) and is stimulated by Matveev [14]; page 188 sets
-the Kummer prime q = 2 for p > 2 and q = 3 for p = 2 (1.3), the root of
-unity α_0 (1.4) and the hypothesis (1.5) on K (ord_q(p^{f_p} − 1) = 1 or
-ζ_4 ∈ K if q = 2; ζ_3 ∈ K if q = 3), and says the proof branches into
-Part I ("Basic Theory", no condition on n and N(p) = p^{f_p}) and Part
-II ("Refinement", n/log N(p) > e_p Q + 0.6); page 189 defines C_1(n, d,
-p) (1.6), C_2(n, d, p) (1.7), G_1 and G_2 (1.8)–(1.9), the absolute
-logarithmic Weil height h_0, h^{(i)} (1.10), B = min |b_j| over the
-non-zero b_j (1.11) and ω(d) (1.12); page 190 defines C(n, d, p) = min_i
-C_i(n, d, p) (1.13) and h(Ξ) (1.14) and states the **Main Theorem**
-(page 190): for n ≥ 2 under (1.5), α_1, …, α_n multiplicatively
-independent and b_1, …, b_n in Z not all zero with ord_p α_j = 0 (1.15)
-and ord_p b_n ≤ ord_p b_j (1.16), ord_p(Ξ − 1) < C(n, d, p) h_0(α_1) ⋯
-h_0(α_n) h(Ξ) (1.17). Pages 190–191 give two consequences without (1.5),
-(1.15) or multiplicative independence: with h_j = max(h_0(α_j),
-1/(16e²d²)) and C_0(n, d, p) = (16ed)^{2(n+1)} n^{3/2} log(2nd) log(2d)
-· e_p^n p^{f_p}/(f_p log p)², the bound ord_p(Ξ − 1) < n C_0(n, d, p)
-h_1 ⋯ h_n log B for B ≥ max(|b_1|, …, |b_n|, 3) (1.18), and a p-adic
-analogue of Baker's Sharpening II under (1.16) with B and B_n as in
-(1.19). Section 1.2 states Theorems 1 and 2 (page 193), with C_1^*(n, d,
-p) = (n + 1) C_1(n, d, p) (1.23), and Theorems 3 and 4 (page 194), with
-C_2^*(n, d, p) = (n + 1) C_2(n, d, p) (1.32), and remarks that Theorems
-3 and 4 imply the two consequences; Section 1.3 separates the seven
-cases I–VII of (1.35) for the numerical values (p = 2 is case VII). Part
-I (Theorem I, page 196; Sections 2–12, pages 196–260) and Part II
-(Theorem II, page 260; Sections 13–19, pages 260–279) prove the Main
-Theorem in two halves, the print stating on page 260 that Theorems I and
-II imply it; the references (pages 279–280) are 29 items. Which
-statement of the print the routes' "Main Theorem in rational form" with
-prefactor 1.5315·10^{11} at (n, d, p) = (2, 1, 2) transcribes — the Main
-Theorem (1.17), the first consequence, or one of Theorems 1–4 — was not
-decided here, and no constant was computed from (1.6)–(1.14). These
-statements were located and read at statement level, not checked clause
-by clause against any consumer; no proof was read, and no result page is
-extracted.
+Setting and conventions (pages 187–188). α_1, …, α_n are non-zero
+algebraic numbers in a number field K with d = [K : Q]; 𝔭 is a prime
+ideal of O_K above the rational prime p, with ramification index e_𝔭,
+residue class degree f_𝔭 and N(𝔭) = p^{f_𝔭}; ord_𝔭 α is the exponent of
+𝔭 in the principal fractional ideal (α), ord_𝔭 0 = +∞, and ord_𝔭 γ = e_𝔭
+ord_p γ on the completion K_𝔭, so over K = Q the order ord_𝔭 is v_p.
+Throughout, Ξ = α_1^{b_1} ⋯ α_n^{b_n} (1.1) with rational integers b_j
+and Ξ ≠ 1. κ is the integer with p^{κ−1}(p − 1) ≤ 2e_𝔭 < p^κ(p − 1)
+(1.2), so κ = 2 at p = 2, e_𝔭 = 1; the Kummer prime is q = 2 for p > 2
+and q = 3 for p = 2 (1.3); q^u is the order of the q-primary component
+of the roots of unity in K, generated by α_0 = ζ_{q^u} (1.4); and the
+field hypothesis (1.5) is ord_q(p^{f_𝔭} − 1) = 1 or ζ_4 ∈ K when q = 2,
+and ζ_3 ∈ K when q = 3, so it fails for K = Q at p = 2, where the print
+notes that a quadratic extension of K is then necessary. The proof of
+the Main Theorem branches: Part I (Basic Theory) puts no condition on n
+and N(𝔭); Part II (Refinement) requires n/log N(𝔭) > e_𝔭 ϑ + 0.6, where
+ϑ is the convergence-radius parameter introduced in (4.1) (not read).
 
-The corpus names the paper on three research pages, always at theorem
-level and through transcription carriers, never through this copy.
+Constants and heights (pages 189–190). C_1(n, d, 𝔭) (1.6) is c^{(1)}
+a^{(1)n} · n^n (n + 1)^{n+1}/n! · p^{f_𝔭}/q^u · (d/(f_𝔭 log p))^{n+2} ·
+log max(d, e) · max(log(e^4 (n + 1) d), e_𝔭, f_𝔭 log p), and C_2(n, d,
+𝔭) (1.7) is (c^{(2)}/p^κ)(a^{(2)} e p^κ)^n · (n + 1)^{n+1}/(n − 1)! ·
+p^{f_𝔭}/q^u · d^{n+2}/(f_𝔭 log p)^3 times the same two logarithmic
+factors; G_1(n, d, 𝔭) (1.8) is (n + 1){a_0^{(1)} n + a_1^{(1)} +
+log(a_0^{(1)} n + a_2^{(1)}) + log d} + 2 f_𝔭 log p and G_2(n, d, 𝔭)
+(1.9) is (n + 1){a_0^{(2)} n + a_1^{(2)} + log(a_0^{(2)} n +
+a_2^{(2)}) + log(n + 1) + log d + f_𝔭 log p}, with the numerical values
+of a^{(i)}, c^{(i)}, a_0^{(i)}, a_1^{(i)}, a_2^{(i)} given in Section
+1.3. h_0(α) is the absolute logarithmic Weil height, (1/δ)(log a_0 + Σ_j
+log max(1, |α^{(j)}|)) over the minimal polynomial a_0 ∏_j (x − α^{(j)})
+∈ Z[x], a_0 > 0, of degree δ. For α_j that are not roots of unity,
+h^{(i)} (1.10) is max{log(ω(d) max_{1≤j<n} (|b_n|/h_0(α_j) +
+|b_j|/h_0(α_n))), log B°, G_i}, where B° is the least |b_j| over the
+non-zero b_j (1.11) and ω(d) is 1/(d log^3(3d)) for d > 1 and (log 2 ·
+log 3)/log 6 for d = 1 (1.12). C(n, d, 𝔭) is min(C_1, C_2) (1.13) and
+h(Ξ) is min_i (C_i(n, d, 𝔭)/C(n, d, 𝔭)) h^{(i)} (1.14).
+
+Main Theorem (page 190). For n ≥ 2 under (1.5), with α_1, …, α_n
+multiplicatively independent, b_1, …, b_n ∈ Z not all zero, ord_𝔭 α_j =
+0 for every j (1.15) and ord_p b_n ≤ ord_p b_j for every j (1.16, the
+p-adic order of rational integers): ord_𝔭(Ξ − 1) < C(n, d, 𝔭) h_0(α_1) ⋯
+h_0(α_n) h(Ξ) (1.17). Part I proves it with h(Ξ) replaced by (C_1/C)
+h^{(1)}: Theorem I (page 196) states ord_𝔭(Ξ − 1) < C_1(n, d, 𝔭)
+h_0(α_1) ⋯ h_0(α_n) h^{(1)} under the Main Theorem's hypotheses; Part II
+proves it with (C_2/C) h^{(2)}: Theorem II (page 260) is the same with
+C_2 and h^{(2)}; page 260 says the two together give the Main Theorem,
+and its Lemma 13.1 says Theorem I implies Theorem II when n/(f_𝔭 log p)
+< e_𝔭 ϑ + 0.6.
+
+The two consequences (pages 190–191). The print gives them "for the
+purpose of illustration" (page 190), without (1.5), without (1.15) and
+without any multiplicative independence hypothesis, roots of unity
+allowed, for α_1, …, α_n in K and the b_j as in (1.1). With the modified
+height h_j = max(h_0(α_j), 1/(16e²d²)) for j = 1, …, n and C_0(n, d, 𝔭)
+= (16ed)^{2(n+1)} n^{3/2} log(2nd) log(2d) · e_𝔭^n p^{f_𝔭}/(f_𝔭 log p)²,
+the first consequence is ord_𝔭(Ξ − 1) < n C_0(n, d, 𝔭) h_1 ⋯ h_n log B
+for any real B ≥ max(|b_1|, …, |b_n|, 3) (1.18), with no
+coefficient-order hypothesis. The second, a 𝔭-adic form of Baker's
+Sharpening II, assumes (1.16), takes reals B ≥ max(|b_1|, …, |b_n|) and
+B ≥ B_n ≥ |b_n| (1.19) and any real δ with 0 < δ ≤ 1/2, and gives
+ord_𝔭(Ξ − 1) < C_0(n, d, 𝔭) max(h_1 ⋯ h_n log Q, δB/(B_n c_0(n, d)))
+with Q = (B_n/δ) c_1(n, d) p^{(n+1) f_𝔭} h_1 ⋯ h_{n−1}, c_0(n, d) =
+(2d)^{2n+1} log(2d) log^3(3d) and c_1(n, d) = 2 e^{(n+1)(6n+5)} d^{3n}
+log(2d); for p > 2 the factor (16ed)^{2(n+1)} of C_0 may be replaced by
+(10ed)^{2(n+1)}. The print states no range of n for the consequences;
+the Main Theorem has n ≥ 2, while Theorem 3, which page 194 says implies
+the first consequence, has n ≥ 1. Page 194 says Theorems 3 and 4 imply
+the two consequences respectively, by a deduction that follows the proof
+of Theorem 1′ in Yu's Compositio papers [25] and [26]: "We omit the
+details here." (page 194). The two consequences are therefore stated,
+and not proved, in this print.
+
+Theorems 1–4 (pages 192–194) are the application variants, all under
+(1.5) and (1.15) with Ξ ≠ 1. With Γ the group generated by α_1, …, α_n,
+r its rank (1.20), 𝔟 a multiplicatively independent subset of the α_j of
+size r, Ω the least value over 𝔟 of ∏_{α ∈ 𝔟} h_0(α) ∏_{α ∉ 𝔟}
+h^{(n)}(α) (1.22): Theorem 1 (n ≥ 1), for B as in (1.18), gives ord_𝔭(Ξ
+− 1) < C_1^*(n, d, 𝔭) Ω log B (1.24) with C_1^* = (n + 1) C_1 (1.23) and
+h^{(n)}(α) = max(h_0(α), f_𝔭 log p/(κ_1 (n + 4) d)) (1.21), and Theorem
+3 (n ≥ 1), also for B as in (1.18), gives the same with C_2^* = (n + 1)
+C_2 (1.32) and h^{(n)}(α) = max(h_0(α), 1/(κ_2 p^κ d)) (1.31). Theorems
+2 and 4 (n ≥ 2, with (1.16), for B, B_n as in (1.19) and any real δ with
+0 < δ ≤ 1/2, stated for d ≥ 2 with a d = 1 replacement) are the
+Sharpening II forms (1.30) and (1.34): ord_𝔭(Ξ − 1) is less than C_1(n,
+d, 𝔭), respectively C_2(n, d, 𝔭), times max(Ω′ h′(α_n) h̃, δB/(B_n
+d^{n+1} (log d) log^3(3d))), where Ω′ is the largest value of the
+analogous product over multiplicatively independent subsets of size s of
+α_1, …, α_{n−1}, s being the rank of the group they generate
+(1.25)–(1.27), h′(α_n) is h_0(α_n) if r > s and h^{(n)}(α_n) if r = s
+(1.28), h̃ is (11/10) log Q, respectively (12/11) log Q, with Q =
+(B_n/δ) 2 d^n (log d) e^{G_i} Ω′ (1.29), (1.33), and for d = 1 the
+expression d^n log d in Q is replaced by 1 and d^{n+1} (log d) log^3(3d)
+by log 6/(log 2 · log 3). Section 1.3 (pages 194–195) fixes the
+numerical constants by the seven cases (1.35) of p and e_𝔭; case VII is
+p = 2, where (1.36)–(1.38) give a^{(1)} = 32, κ_1 = 40, a_0^{(1)} = 2 +
+log 32, a^{(2)} = 16, κ_2 = 8e², a_0^{(2)} = 1 + log 64, c^{(1)} = 160,
+c^{(2)} = 276, a_1^{(1)} = −1.19 for n = 2 and −1.84 for n ≥ 3,
+a_2^{(1)} = 1.7 for n = 2 and 0.85 for n ≥ 3, a_1^{(2)} = 0.77 and
+a_2^{(2)} = 4.93. Sections 2–12 (pages 196–260) and 13–19 (pages
+260–279) hold the proofs; page 279 closes with the remark that Theorems
+3 and 4 follow from Theorem II by the patterns of Sections 11 and 12,
+details omitted. The 29 references (pages 279–280) include [12]
+Loher–Masser, Acta Arith. 113 (2004), [14] Matveev's Izvestiya 64 (2000)
+paper, [24]–[26] Yu's Acta Arith. 53 (1989) and Compositio 74 (1990) and
+91 (1994) papers, and [27]–[28] parts I and II of this series.
+
+The corpus names the paper on three research pages, at theorem level; no
+theory page cites it, and
+[[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
+the Kummer-conditioned 1989 theorem through de Weger's tract with
+Palojärvi–Seppälä listed only as "the modern Yu-line bench", never
+substituted.
 [[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]]
 reports, as "tier 0; retrieval, not verification", "Yu's 2007 Main
-Theorem (Forum Math. 19, 187–280; unread card, publisher's PDF held) in
-rational form via two independently published transcriptions that agree
-exactly where they overlap — Palojärvi–Seppälä, Int. J. Number Theory 19
-(2023), 261–291 (arXiv:2107.00971), Theorem A.2, and the Chim thesis (TU
-Graz) Theorem 1.15 — joint prefactor 1.5315·10^{11} at (n, d, p) = (2,
-1, 2), no Kummer condition, p = 2 admissible, cap shape
-n·C(n,d,p)·h₁h₂·log B (κ = 1)". The transcriptions, the label "Main
-Theorem", the prefactor and the cap shape are that route's, taken from
-the two carriers it names; this card does not verify that the two
-carriers agree, does not assert how much of either carrier the route's
-author read, and records nothing about the Chim thesis's status.
+Theorem" in rational form through two carriers it names,
+Palojärvi–Seppälä's Theorem A.2 and a Chim thesis Theorem 1.15, with
+"joint prefactor 1.5315·10^{11} at (n, d, p) = (2, 1, 2), no Kummer
+condition, p = 2 admissible, cap shape n·C(n,d,p)·h₁h₂·log B (κ = 1)".
+Against the print: the statement with this shape is the first
+consequence on page 190, and at K = Q (d = 1, e_𝔭 = f_𝔭 = 1, ord_𝔭 =
+v_2), p = 2, n = 2 its prefactor n C_0(2, 1, 2) = 2 (16e)^6 2^{3/2} log
+4 · log 2 · 2/(log 2)² evaluates, from the print's formula, to
+1.531517·10^{11}, the route's figure; the print imposes none of (1.5),
+(1.15), (1.16) or independence on it, so "no Kummer condition" and "p =
+2 admissible" agree with the print, whereas the Main Theorem (1.17)
+itself does not apply over Q at p = 2, where (1.5) needs ζ_3 ∈ K. Four
+differences of record, none a disagreement in the bound: (i) the route's
+C(n, d, p) is the print's C_0(n, d, 𝔭); the print's C(n, d, 𝔭) of (1.13)
+is the Main Theorem's min(C_1, C_2), a different quantity; (ii) the
+route's label "Main Theorem" names the theorem the display is derived
+from; the print calls the route's statement the first consequence of the
+Main Theorem, states it without proof and refers its deduction to
+Theorem 3; (iii) in the print's first consequence h_1, h_2 are the
+modified heights max(h_0(α_j), 1/(16e²)) at d = 1 and B satisfies B ≥
+max(|b_1|, |b_2|, 3) (1.18); the route defines neither its h₁, h₂ nor
+its B; (iv) the route's "κ = 1" is its own label for the exponent of log
+B and not the print's κ of (1.2), which is 2 at p = 2, e_𝔭 = 1. The
+print itself carries the statement, so the route's cap rests on page 190
+independently of either carrier. Whether the carriers transcribe that
+display was not established here: the appendix Theorem A.2 of
+[[library/palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä 2022]],
+glanced at in that file's text layer only, restates for rational x_i/y_i
+the second consequence, the Sharpening II form with a δB/B_m branch and
+log T in place of log B, whose prefactor at m = 2, p = 2 equals the same
+1.5315·10^{11} because (log 4)² = 2 log 4 · log 2; its card's read
+status is unread and is not changed here. The Chim thesis is not held
+and is a different document from
+[[library/chim_2025_jnt/_index|Chim (2025)]].
+
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization]]
 writes that for two-block words "the form has three bounded-height
 multiplicands and Yu's Forum Math. 19 (2007) bound is unconditional",
-and
+recording no display, constant or B-convention. Against the print: the
+two consequences are the unconditional statements, free of (1.5), (1.15)
+and independence, while the Main Theorem and Theorems 1–4 all carry
+(1.5) and (1.15); at K = Q, p = 2, n = 3 the first consequence reads
+v_2(Ξ − 1) < 3 C_0(3, 1, 2) h_1 h_2 h_3 log B with 3 C_0(3, 1, 2) =
+1.0318·10^{15} (computed here from the print's formula), B ≥ max(|b_1|,
+|b_2|, |b_3|, 3).
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|moved_corner_residue_pincer]]
 lists the series "Yu I: J. reine angew. Math. 502 (1998), II: Acta
 Arith. 89 (1999), III: Forum Math. 19 (2007)" beside Yu's Acta Math. 211
-(2013) constant "~(38n)^n" in a theorem-level comparison of constants.
-The first carrier is held and carded at
-[[library/palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä
-2022]], whose own read status is unread; the second, the Chim thesis, is
-not held and is a different document from Chim's J. Number Theory paper
-carded at [[library/chim_2025_jnt/_index|Chim (2025)]], whose
-publisher's PDF is held there, unread. No theory page cites this paper:
-[[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
-the Kummer-conditioned 1989 theorem through de Weger's tract and lists
-Palojärvi–Seppälä only as "the modern Yu-line bench", never substituted.
+(2013) constant "~(38n)^n" in a theorem-level comparison of constants
+and consumes nothing of this print; for the record, the print's C_0
+grows like (16ed)^{2n} n^{3/2} log(2nd) in n while C_1 and C_2 carry n^n
+(n + 1)^{n+1}/n! and (n + 1)^{n+1}/(n − 1)!, and the 2013 paper is not
+carded. The sibling cards
+[[library/yu_1998_padic_logarithmic_forms_i/_index|Yu (1998)]],
+[[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]] and
+[[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]], the
+[[library/gyory_yu_2006_s_unit_decomposable_form_bounds/_index|Győry–Yu
+(2006)]] and [[library/chim_2025_jnt/_index|Chim (2025)]] cards and the
+linear-forms shelf name this card as a series member or a related
+record; where they describe it as unread, the read status below
+supersedes that description, and those pages are not edited here.
 
-**Read status: unread.** The first page, Sections 1.1–1.3 and the
-section and theorem headings were read to identify the file and locate
-its results; the Main Theorem (page 190) and Theorems 1–4 (pages
-193–194) are located, not checked clause by clause against the routes'
-transcription; no proof was read, and this card extracts no result.
+**Read status: claims checked.** Pages 187–196, 260 and 279–280 were
+read on the page images. Read clause by clause: the conventions
+(1.1)–(1.5) (pages 187–188); the definitions (1.6)–(1.14) (pages
+189–190); the Main Theorem with (1.15)–(1.17) (page 190); the two
+consequences with h_j, C_0, (1.18), (1.19), Q, c_0, c_1 and the p > 2
+remark (pages 190–191); Theorems 1–4 with (1.20)–(1.34) (pages 192–194);
+the case list (1.35) and the numerical values (1.36)–(1.38) (pages
+194–195); Theorem I (page 196); Theorem II and the statement of Lemma
+13.1 (page 260); and the references (pages 279–280). The first
+consequence was compared with the dlog trichotomy route's rational form
+as recorded above, and the print agrees with it. Unread: Sections 2–19
+apart from the statements named (pages 196–279), including every proof,
+the definition (4.1) of ϑ, Proposition 2.1 and Corollary 2.1 (page 196),
+and the omitted deduction of the two consequences from Theorems 3 and 4.
+No proof is verified, and this card extracts no result page.
 
 ## Extracted result
 
-None: the Main Theorem (page 190) and Theorems 1–4 (pages 193–194) are
-located on the print, not extracted. The rational form of the Main
-Theorem that the routes use is recorded in the digest as their
-transcription.
+None: the Main Theorem, its two consequences and Theorems 1–4 (pages
+190–194) are read clause by clause on this card and not extracted as
+result pages; the digest above records the first consequence, the
+statement the dlog trichotomy route carries in rational form, with its
+hypotheses and constants.

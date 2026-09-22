@@ -105,17 +105,18 @@ checked, proofs not verified.
 a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
 Shallit; PDF dated 30 July 2020) on the project published as
 Baranwal–Schaeffer–Shallit (2021) and as Baranwal's MMath thesis of the
-same title, held and carded separately; the paper is not held. Author's
-file held; unread.
+same title, held and carded separately; the paper is not held. States
+the nine-state Ostrowski adder and three word-combinatorics applications.
+Author's file held; claims checked, proofs not verified.
 
 [[library/baranwal_2020_ostrowski_decision_algorithms_thesis/_index|baranwal_2020_ostrowski_decision_algorithms_thesis/]]: Aseem Raj Baranwal, *Decision Algorithms for Ostrowski-Automatic
-Sequences*, MMath thesis, University of Waterloo, 2020:
-Ostrowski-automatic sequences, an automaton recognizing addition in a
-generalized Ostrowski numeration system (Theorems 2.1 and 2.2), a
-Walnut implementation for quadratic irrationals, and applications to
+Sequences*, MMath thesis, University of Waterloo, 2020: a
+canonical-representation recognizer (Theorem 2.1) and an adder reading
+the continued fraction in parallel (Theorem 2.2), a Walnut
+implementation for quadratic irrationals, and applications to
 repetition thresholds, rich words, antisquares and Lucas words; the
-deposited thesis on the project of the held slide deck and the 2021
-paper. UWSpace PDF held; unread.
+thesis behind the held slide deck and the 2021 paper. UWSpace PDF held;
+Theorem 1.3 and Chapter 2 claims checked.
 
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
 sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
@@ -296,12 +297,13 @@ unique quasi-stationary distribution in total variation, with the bound
 PTRF print is not held.
 
 [[library/chim_2025_jnt/_index|chim_2025_jnt/]]: Kwok Chi Chim (2025), J. Number Theory 266: explicit lower bounds for
-linear forms in two p-adic logarithms, read by one open lead, from the
-abstract, as a per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) at
-every wild prime, and named by three routes and a second lead as the
-log B sharpening of Bugeaud–Laurent's constants. The publisher's
-open-access PDF is held, read only at its first pages to identify the
-file and locate Theorem 2.1; no numbered statement is consumed.
+linear forms in two p-adic logarithms, read by one open lead as a
+per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) and named by three
+routes and a lead as the log B sharpening of Bugeaud–Laurent's
+constants. Theorem 2.1 (pages 298–299), behind those readings, is
+claims checked with its setup: the exponents enter through one
+logarithm, matching the lead's shape and not the mixed_exponent
+route's log A log K. Proofs unread.
 
 [[library/collatz|collatz]]: Source interfaces for the 3x+1 problem: map conventions, established
 conclusions, arithmetic bridge questions, and guides to thematic reading.
@@ -381,7 +383,8 @@ and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
 integers composed of fixed primes, from Gelfond–Baker bounds reduced by
 the L³ lattice basis reduction algorithm; the paper in which the held
 1989 tract says its Chapter 5 results were published. Publisher's
-open-archive PDF held; unread.
+PDF held; claims checked for the six theorems and Lemmas 2.1–2.3, no
+proof read.
 
 [[library/de_weger_1989_algorithms_diophantine_equations/_index|de_weger_1989_algorithms_diophantine_equations/]]: de Weger (1989), CWI Tract 65: Yu's p-adic linear-forms lemma with its
 explicit constant table (Lemma 2.6, the 2-adic carrier of L591), and the
@@ -566,13 +569,13 @@ Read in both arXiv versions; the journal version is not held.
 d-torus -- parallelepiped constructions and the equidecomposability
 characterization.
 
-[[library/gyory_yu_2006_s_unit_decomposable_form_bounds/_index|gyory_yu_2006_s_unit_decomposable_form_bounds/]]: Győry–Yu (2006), Acta Arith. 123: completely explicit effective upper
-bounds for the heights of the solutions of S-unit equations and
-decomposable form equations, by Baker's method with Matveev's and Yu's
-linear-forms estimates, as the paper's first page states its purpose.
-Named as background by L315's conditional_routes_market lead and L526's
-four_currency_exhaustion lead; no theorem consumed. Publisher PDF held
-(CC-BY download); unread.
+[[library/gyory_yu_2006_s_unit_decomposable_form_bounds/_index|gyory_yu_2006_s_unit_decomposable_form_bounds/]]: Győry–Yu (2006), Acta Arith. 123: completely explicit effective height
+bounds for the solutions of S-unit equations in two unknowns (Theorems
+1–2, Corollaries 1–2, one of abc type) and of decomposable form and Thue
+equations (Theorem 3, Corollaries 3–5), by Baker's method with Matveev's
+and Yu's estimates. Background for L315's conditional_routes_market and
+L526's four_currency_exhaustion leads; no theorem consumed. Publisher
+PDF held; main statements claims checked, proofs unread.
 
 [[library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/]]: Halbeisen-Hungerbuhler (1997): optimal estimates for the length of a
 rational Collatz cycle in terms of its minimum.
@@ -737,11 +740,11 @@ applications remain unchecked.
 
 [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups/]]: Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
 algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
-10.1007/s00222-018-0831-z). Publisher's PDF held, unread: the paper was
-never posted to arXiv, and the author's Michigan State page links a
-read-only Springer SharedIt copy (rdcu.be/8ANE). Note the title: it is
-"blowups of algebraic tori", not "of projective space". Proves gcd
-inequalities for multivariable polynomials evaluated...
+10.1007/s00222-018-0831-z). Log gcd of two fixed coprime polynomials in n
+variables at points of a finitely generated subgroup of G_m^n is below ε
+times the height off finitely many translates of proper subgroups;
+unconditional cases of Vojta's conjecture for toric blowups; large gcds of
+terms of two simple recurrences classified. PDF held; claims checked.
 
 [[library/levin_peres_wilmer_2009_markov_chains_mixing_times/_index|levin_peres_wilmer_2009_markov_chains_mixing_times/]]: Levin, Peres, and Wilmer: finite Markov chains, coupling, and mixing; first-edition source.
 
@@ -784,7 +787,13 @@ unverified.
 
 [[library/matthews_watts_1984_generalized_syracuse/_index|matthews_watts_1984_generalized_syracuse/]]: Residue-affine maps and Haar-typical residue frequencies on the d-adic completion.
 
-[[library/matveev_2000_linear_forms/_index|matveev_2000_linear_forms/]]: Original explicit logarithmic-form bounds; constants and hypotheses remain unread.
+[[library/matveev_2000_linear_forms/_index|matveev_2000_linear_forms/]]: Matveev (2000), Izv. Math. 64: explicit lower bound for
+Λ = b_1 ln α_1 + ⋯ + b_n ln α_n over a number field of degree D, exponential
+in n. Theorems 2.1–2.2 and Corollary 2.3 (ln|Λ| > −C_1(n) D² Ω ln(eD) ln(eB),
+C_1(n, 1) = min{(e/2) 30^{n+3} n^{4.5}, 2^{6n+20}}) with their conventions
+and the height definition claims checked against the print; the corpus
+carrier's multiplicative form, constant 1.4 and "positive integers" wording
+are the carrier's, not the print's; proofs unread.
 
 [[library/maynard_2016_primes_restricted_digits/_index|maynard_2016_primes_restricted_digits/]]: Maynard (2016): infinitely many primes omit any fixed decimal digit —
 circle-method counting inside a digit-constrained set of density x^c with
@@ -1129,11 +1138,12 @@ from a simplified W. Theorem 2 and its Corollary are not consumed.
 
 [[library/yu_1998_padic_logarithmic_forms_i/_index|yu_1998_padic_logarithmic_forms_i/]]: Kunrui Yu (1998), J. Reine Angew. Math. 502, 29–92: the first paper of
 the p-adic logarithmic forms and group varieties series; Theorem 1
-(page 31) bounds ord_p Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1 ≠ 0, by C(n,
-d, p) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10), and
-Theorem 2 (pages 31–32) is the δ-form with B_n and Ψ; named only as a
-member of the series, by two cards and one L528 route. Publisher's PDF
-held; unread.
+(page 31) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1 ≠ 0, by C(n,
+d, 𝔭) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10) under
+(1.2) and (1.9), and Theorem 2 (pages 31–32) is the δ-form with B_n
+and Ψ; named only as a series member, by four cards, the linear-forms
+shelf and one L528 route. Publisher's PDF held; claims checked, no
+proof read.
 
 [[library/yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89: the second paper of the p-adic
 logarithmic forms and group varieties series, refining the 1998 part I;
@@ -1143,14 +1153,14 @@ f_p, p, the h_j and log B. Named only as a member of the series, by the
 Yu (2007) card and one L528 route. Journal PDF held (free download);
 unread.
 
-[[library/yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19: the third paper of the p-adic
-logarithmic forms and group varieties series, named on three research
-routes; only dlog_linear_forms_trichotomy records a Main Theorem in
-rational form taken from Palojärvi–Seppälä's Theorem A.2 and a Chim
-thesis Theorem 1.15, with no Kummer condition and prefactor 1.5315e11
-at (n, d, p) = (2, 1, 2); the other two name only the unconditional
-bound and the series. Publisher's PDF held, its Main Theorem located
-on page 190; unread.
+[[library/yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19, part III of the p-adic logarithmic
+forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of
+α_1^{b_1} ⋯ α_n^{b_n} − 1 by C(n, d, 𝔭) h_0(α_1) ⋯ h_0(α_n) h(Ξ) under
+the field condition (1.5); its first consequence drops that condition
+and reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
+(n, d, p) = (2, 1, 2), one route's figure. Named on three routes.
+Publisher's PDF held; claims checked for Section 1 and Theorems I–II;
+proofs unread.
 
 [[library/yu_han_2021_tams_arxiv/_index|yu_han_2021_tams_arxiv/]]: Han Yu (2021): for closed ×2- and ×3-invariant A_2, A_3 ⊂ [0, 1] with
 dim_H A_2 + dim_H A_3 = s < 1/2, the distance set of l = A_2 ∩ (uA_3 + v),

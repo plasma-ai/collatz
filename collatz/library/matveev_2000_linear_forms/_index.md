@@ -1,11 +1,17 @@
 ---
 name: library/matveev_2000_linear_forms
 desc: |
-  Original explicit logarithmic-form bounds; constants and hypotheses remain unread.
+  Matveev (2000), Izv. Math. 64: explicit lower bound for
+  Λ = b_1 ln α_1 + ⋯ + b_n ln α_n over a number field of degree D, exponential
+  in n. Theorems 2.1–2.2 and Corollary 2.3 (ln|Λ| > −C_1(n) D² Ω ln(eD) ln(eB),
+  C_1(n, 1) = min{(e/2) 30^{n+3} n^{4.5}, 2^{6n+20}}) with their conventions
+  and the height definition claims checked against the print; the corpus
+  carrier's multiplicative form, constant 1.4 and "positive integers" wording
+  are the carrier's, not the print's; proofs unread.
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-22T05:58:46Z
+updated: 2026-09-22T21:55:14Z
 ---
 
 # library/matveev_2000_linear_forms
@@ -15,6 +21,8 @@ updated: 2026-09-22T05:58:46Z
 [[library/matveev_2000_linear_forms/matveev_2000_linear_forms.pdf|matveev_2000_linear_forms.pdf]]: ...
 
 ***
+
+## Source and access
 
 E. M. Matveev, *An explicit lower bound for a homogeneous rational linear form
 in the logarithms of algebraic numbers. II*, Izvestiya Mathematics **64**(6)
@@ -29,15 +37,211 @@ translation, with a text layer, the first page also giving the Russian
 original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
 [matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302
 bytes, SHA-256
-`e395e4698837950b683362558441e1e75298ad28cb0cc8cf260a556c93093574`. The
-held print has not been read for this card.
+`e395e4698837950b683362558441e1e75298ad28cb0cc8cf260a556c93093574`.
 
-Read status: **unread**. Bibliographic metadata and the publisher abstract were
-checked; the actual lower-bound theorem, numerical constants, and normalization
-conventions have not been read clause by clause. No theorem is extracted and
-no proof is verified. The abstract describes an explicit modulus estimate with
-exponential dependence on the number of summands; it does not provide a usable
-numerical specification by itself.
+## Digest and reading status
+
+The paper is the second part of Matveev's explicit lower bound for a
+homogeneous rational linear form in logarithms,
+Λ = b_1 ln α_1 + ⋯ + b_n ln α_n (display (1.1), page 1217), with
+b_1, …, b_n ∈ Z and α_1, …, α_n non-zero elements of an algebraic number
+field K ⊆ C, each ln α_j an arbitrary fixed non-zero value of the logarithm.
+Section 1 (pages 1217–1218) states what is new against part I: the estimate
+carries no factor n^n in any case, and once that factor is gone the main
+term in n is the exponential C^n; it carries no factor ln(A_1 ⋯ A_{n−1});
+as in part I it imposes no individual lower bound on the A_j, and it now
+drops part I's lower bound on their product Ω; and the parameter B of (1.3)
+is kept in the general case. Section 2 (pages 1219–1220) states the results.
+Sections 3–19 (pages 1220–1258) build the machinery, in this order: vector
+conventions, lattices, heights, Liouville inequalities, the inductive
+assumption, generalized binomial polynomials, auxiliary functions,
+multipowers, arithmetic-analytic continuation, the choice of parameters,
+Siegel's lemma, the discriminant, the initial auxiliary function, an
+interpolation formula, extrapolation of zeros, division of the argument and
+the zero estimate. Section 20 (pages 1259–1262) proves the main theorem,
+Section 21 (pages 1263–1266) the corollaries, Section 22 (pages 1266–1268) is
+a geometric appendix, and the bibliography fills pages 1268–1269. The held
+PDF carries the printed pages 1217–1269 on 53 pages, so printed page p is
+PDF page p − 1216.
+
+**Conventions (pages 1217–1219).** K has degree D over Q; κ = 1 when K ⊆ R
+and κ = 2 otherwise. h is the absolute logarithmic height of Section 5
+(below). Each A_j is a real number with A_j ≥ max{D h(α_j), |ln α_j|}
+(display (2.1)); α_j = 1 is allowed, with h(α_j) = 0 and a non-zero value
+of its logarithm. Ω = A_1 ⋯ A_n. Two coefficient parameters: B (display
+(1.3), page 1218) is max{1, max_j |b_j| A_j / A_n}, and B* (display (1.4))
+is max_j |b_j|. Display (2.2) sets
+C(n) = C(n, κ) = (16 / (n! κ)) e^n (2n + 1 + 2κ)(n + 2)(4(n + 1))^{n+1} (en/2)^κ,
+C_0 = ln(e^{4.4n+7} n^{5.5} D² ln(eD)) and W_0 = ln(1.5 e B D ln(eD)).
+Strong independence (display (1.2), page 1217) means
+[K(√α_1, …, √α_n) : K] = 2^n; the introduction names it as the case the
+earlier estimates reduced to, and no result of Section 2 assumes it.
+Remark 2.1 (page 1219) explains that the factor D is folded into the A_j on
+purpose.
+
+**Theorem 2.1, the main theorem (page 1219).** The theorem takes the n
+logarithms ln α_1, …, ln α_n linearly independent over Z, b_n non-zero and
+the A_j as in (2.1), and gives ln|Λ| > −C(n) C_0 W_0 D² Ω (display (2.3)).
+
+**Theorem 2.2 (page 1219).** The theorem assumes Z-linear independence of
+the first r logarithms ln α_1, …, ln α_r for some r with 1 ≤ r ≤ n, with
+(2.1) for j ≤ r and, for j > r, the floor
+A_j ≥ max{D h(α_j), |ln α_j|, 0.16} (display (2.4)), which is also required
+for j = n when b_n = 0. For Λ ≠ 0 it gives
+ln|Λ| > −C(n) max{1, n/6} C_0 W_0 D² Ω (display (2.5)). Remark 2.2
+(pages 1219–1220) says the floor 0.16 is met by every known algebraic
+number except roots of unity, that some floor is needed when nothing is
+known about the independence of the logarithms, and that adjoining a root
+of unity of large degree, when the field contains one that is not among
+the α_j, with coefficient 0 can improve the estimate.
+
+**Corollary 2.3 (page 1219).** If Λ ≠ 0, every A_j satisfies (2.4), and B is
+given by (1.3), then ln|Λ| > −C_1(n) D² Ω ln(eD) ln(eB), with
+C_1(n) = C_1(n, κ) = min{(1/κ)(en/2)^κ 30^{n+3} n^{3.5}, 2^{6n+20}}
+(display (2.6)), and B may be replaced by B*. In the real case κ = 1 the
+first branch is (e/2) 30^{n+3} n^{4.5} with e/2 ≈ 1.359; by a comparison
+made here, not printed, it is the minimum for n = 2, 3, 4
+(C_1(2, 1) ≈ 7.47·10^8, C_1(3, 1) ≈ 1.39·10^11) and for every n ≥ 8, and
+the second branch 2^{6n+20} is the smaller one only for n = 5, 6, 7. The
+coefficient bound enters only through ln(eB) = 1 + ln B, to the first
+power. Remark 2.3 (page 1220) says the corollary is stated for rough
+applications and for comparison with earlier papers, and that substantially
+better estimates are known for n = 2. Section 21 (pages 1263–1266, read for
+structure in the text layer only) reduces Theorem 2.2 to Theorem 2.1 by
+eliminating the dependent logarithms, derives (2.6) from (2.5) through the
+numerical inequality (21.7), and obtains the B* form by ordering the α_j so
+that A_n is the largest A_j, which makes B ≤ B*; none of this is verified
+here.
+
+**Heights (pages 1225–1226).** Section 5 opens on page 1225 by enumerating
+the D complex embeddings of K as Archimedean valuations |α|_σ = |α^{(σ)}|,
+conjugate pairs counted separately, and the prime ideals as
+|α|_σ = (Norm p)^{−ord_p α}, with the product formula ∏_σ |α|_σ = 1 for
+α ≠ 0. Page 1226 defines the absolute logarithmic height
+h(α) = (1/D) Σ_σ max{0, ln|α|_σ} = (1/(2D)) Σ_σ |ln|α|_σ|,
+the second equality by the product formula, and states that it is
+independent of the field containing α and that h(α) = ln|α| for a non-zero
+rational integer. For coprime integers p, q the definition gives
+h(p/q) = ln max{|p|, |q|}, a consequence read off the definition here and
+not printed. The carrier card's minimal-polynomial expression
+(1/d)(ln|a_0| + Σ ln max{|η^{(i)}|, 1}) is the other standard form of the
+same height; the identity between the two forms is standard and is not
+proved in either source.
+
+**Hooks.** Three kinds of corpus pages name this paper.
+
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/_index|L528's band_escape_entropy_pinch route]]
+is the one consumer that cites the print by label: link 2 of its chain (II)
+takes from Corollary 2.3 that |A ln 2 + B ln 3| ≥ C_0 max(|A|, |B|)^{−κ} for
+some C_0, κ > 0 and all integers A, B not both zero. The print supports
+this: with K = Q, D = 1, the print's κ = 1, A_1 = ln 2 and A_2 = ln 3 (each
+meets (2.4)) and B* = max(|A|, |B|), Corollary 2.3 gives
+|Λ| > (e max(|A|, |B|))^{−C_1(2, 1) ln 2 ln 3}, so the route's exponent may
+be taken as C_1(2, 1) ln 2 ln 3 ≈ 5.7·10^8, and the corollary needs only
+Λ ≠ 0, which the route supplies by unique factorization. The route's letter
+κ is a Diophantine exponent, not the print's real/complex flag. Its
+[[research/spine_potential/g2_prime_top_density_kill_l528/routes/band_escape_entropy_pinch/evidence/verify/_index|retained verification record]]
+reports the Matveev quotation checked faithful against the primary source;
+this reading agrees.
+
+The second kind consumes the bound in the form printed by the carrier
+[[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]]:
+[[theory/g1_tower/L591_linear_forms_import_row/_index|L591's import row]]
+(its archimedean statement (A.1) and corollaries (A.2)–(A.4)), its research
+copy
+[[research/g1_tower/shared_break_ledger_l428/routes/linear_forms_import_row/_index|linear_forms_import_row]],
+[[theory/g1_tower/L595_pd_pair_three_log_exclusion/_index|L595]] and its
+copy
+[[research/g1_tower/shared_break_ledger_l428/routes/pd_pair_three_log_exclusion/_index|pd_pair_three_log_exclusion]]
+(the n = 3, D = 1 shape through L591's interface C1),
+[[research/g1_tower/shared_break_ledger_l428/routes/dlog_linear_forms_trichotomy/_index|dlog_linear_forms_trichotomy]],
+[[research/g1_tower/recycling_funnel_l427/routes/bounded_type_hop_ceiling/_index|bounded_type_hop_ceiling]],
+[[research/g1_tower/recycling_funnel_l427/routes/moving_threshold_bridge_height/_index|moving_threshold_bridge_height]]
+and
+[[research/g1_tower/bounded_recycling_exclusion_l579/leads/pillai_source_pass/_index|pillai_source_pass]].
+The carrier's Theorem 2 differs from the print in these respects, each a
+fact about two records:
+
+- The print's Λ is the additive form (1.1); the carrier's Λ is the
+  multiplicative ∏ η_i^{d_i} − 1. Section 2 states no multiplicative
+  result; |e^Λ − 1| appears only inside the proof (Lemma 6.1, page 1230).
+  For real Λ the passage between the two forms is the elementary inequality
+  |e^Λ − 1| ≥ |Λ|/e when |Λ| < 1; neither source carries it out.
+- The print's real-case constant is
+  C_1(n, 1) = min{(e/2) 30^{n+3} n^{4.5}, 2^{6n+20}}; the carrier's
+  1.4·30^{l+3} l^{4.5} rounds e/2 up to 1.4 and drops the second branch, so
+  it exceeds C_1(n, 1) by the factor 2.8/e ≈ 1.03 at n = 2 and n = 3. L591's
+  K_2 and K_3 are the carrier's constants at d_L = 1.
+- The print's factor ln(eD) ln(eB) is (1 + ln D)(1 + ln B) with B from (1.3)
+  or B* = max|b_j|; the carrier's (1 + log d_L)(1 + log D) uses
+  D = max{|d_1|, …, |d_l|, 3}. The floor 3 is not in the print; it can only
+  enlarge the coefficient factor.
+- The print's A_j are real numbers bounded below by (2.1) or (2.4); no
+  display of Section 2 asks them to be integers. The "positive integers"
+  wording is the carrier's alone. L591's integer choices A_1 = 2, A_2 = 1 and
+  A_3 = ⌈log max(a, b)⌉ are permitted by the print but not required by it;
+  the print admits A_1 = ln 3, A_2 = ln 2 and A_3 = max{ln max(a, b), 0.16}
+  directly, which is the shape L595 and the pd_pair route transcribe.
+- The print allows α_j = 1, with a non-zero value of its logarithm; the
+  carrier excludes η = 1. The print covers any K ⊆ C, with κ = 2 and a
+  different constant off the real line; the carrier's L ⊂ R is the κ = 1
+  case.
+- Because the print is already additive with ln(eB*) to the first power,
+  L591's additive corollary (A.2), which pays a factor 4 to leave the
+  carrier's multiplicative form, is a step the print does not need.
+
+The carrier's statement is therefore a weakened multiplicative restatement
+of the real case of Corollary 2.3, not the print's wording, and nothing read
+in the print contradicts it. None of these consumers is changed here; each
+still cites the carrier and describes Matveev's primary as unread, and those
+sentences are now historical.
+
+The third kind names the paper as a genre or a shelf neighbour and consumes
+no statement.
+[[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's source ledger]]
+excludes two-logarithm bounds of the Baker genre, naming
+Laurent–Mignotte–Nesterenko and Matveev, as having the shape
+exp(−C (log B)²);
+[[research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|the two_log_second_measure lead]]
+repeats that description. Against the print, Corollary 2.3 depends on the
+coefficient bound through ln(eB) to the first power, so for A ln 2 + B ln 3
+it is a polynomial lower bound, (e max(|A|, |B|))^{−κ} with κ ≈ 5.7·10^8;
+the exp-quadratic shape belongs to the two-logarithm bounds named in the
+same sentence. L328's exclusion of this print thus rests on the size of the
+exponent, not on its shape; the consumer is not changed. Genre mentions with
+nothing to compare: L136's proof, L239's provenance fence, L381, its
+collar map and its fiber_condition_is_the_telescope_error lead (which
+names a Matveev-class three-log table), L527's break_ledger_rate door and
+band_return_seed_floors route, L372's demand_set_published_frontier lead,
+L119's margin_route_uniformity door, L427's diagonal_return_ceiling route,
+and L528's complexity_deficiency_band_kill route and routes index. On the shelf,
+[[library/gyory_yu_2006_s_unit_decomposable_form_bounds/_index|Győry–Yu (2006)]]
+derives its Proposition 4 from this paper's Corollary 2.3,
+[[library/gouillon_2006_two_logarithms/_index|Gouillon (2006)]] compares its
+constants with Matveev's,
+[[library/pink_ziegler_2018_monatsh/_index|Pink–Ziegler (2018)]] restates
+Matveev's theorem as its unread Theorem 3,
+[[library/yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]] cites the
+paper as its reference [14],
+[[library/mignotte_voutier_2022_three_logs_kit/_index|Mignotte–Voutier (2022)]]
+points to a general estimate of Matveev, and the
+[[library/diophantine_linear_forms|linear-forms subject guide]] lists the
+card; the guide's sentence that the card is unread at theorem-consumption
+depth predates this digest.
+
+**Read status: claims checked** for the linear form (1.1) and strong
+independence (1.2) (page 1217), the parameters B (1.3) and B* (1.4)
+(page 1218), the conventions of Section 2 with displays (2.1) and (2.2),
+Theorem 2.1 with (2.3), Theorem 2.2 with (2.4) and (2.5), Corollary 2.3 with
+(2.6) and its B* clause, and Remarks 2.1–2.3 (pages 1219–1220), and the
+valuations and product formula (page 1225) and the absolute logarithmic
+height (page 1226) of Section 5; each was read clause by clause on the page
+images of the held print, with the text layer as a check. **Unread**:
+everything else. No proof grade is claimed: Sections 3–20 were not read
+beyond their headings and the statement of Lemma 6.1 in the text layer;
+Section 21 was read in the text layer for its structure only, to locate
+where the corollaries are derived, and its inequalities were not checked;
+the appendix and the bibliography were not read.
 
 This is a primary-source anchor for effective linear-forms methods relevant to
 cycle equations. Such an application would need an exact nonzero logarithmic
