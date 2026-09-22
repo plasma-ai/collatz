@@ -20,8 +20,8 @@ One claim's row is `grep '^| L527 |' collatz/lemmas.md`; pinned to a revision,
 `git show REV:collatz/lemmas.md | grep '^| L527 |'`.
 [[research/verification_obligations|Verification obligations]] separates
 unverified mathematics and incomplete statement audits from established results.
-[[research/leads|The leads index]] lists every leads shelf of the
-spine_potential collections, grouped by kill and by the shell or door folder
+[[research/leads|The leads index]] lists every leads shelf of the research
+collections, grouped by area, by collection, and by the shell or door folder
 that holds it.
 
 ## Positive-density convergence and the remaining starts
