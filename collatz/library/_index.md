@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T20:21:41Z
+updated: 2026-09-22T21:30:44Z
 ---
 
 # library
@@ -659,10 +659,12 @@ predict from what they prove.
 [[library/korec_1994_density_estimate/_index|korec_1994_density_estimate/]]: Korec (1994): the set of n whose trajectory dips below n^theta has density
 1, for every theta > log 3 / log 4.
 
-[[library/korec_znam_1987_note_3x1/_index|korec_znam_1987_note_3x1/]]: Korec–Znám (1987): sufficient residue classes a mod p^n of density p^{-n}
-under a primitive-root hypothesis reported in two differing forms (on 2
-mod p by Lagarias's bibliography; on a mod p^2 by Chamberland's survey);
-primary text unread, formulations unresolved.
+[[library/korec_znam_1987_note_3x1/_index|korec_znam_1987_note_3x1/]]: Korec–Znám (1987): for an odd prime p with 2 a primitive root modulo p^2,
+every residue class a mod p^n with p not dividing a and n >= 1 is a
+sufficient set (every orbit meets an orbit from the class), of density
+p^{-n}; the closing remark announces 1 mod 4 and a density-zero set
+without proof. JSTOR's PDF held, claims checked; the consumers' "a a
+primitive root" and Lagarias's "modulo p" differ from the print.
 
 [[library/korobov_1972_sbornik/_index|korobov_1972_sbornik/]]: Korobov (1972): the count of a digit block in the first P positions of
 the base-q period of a/m equals the count of x < P with a q^x in a

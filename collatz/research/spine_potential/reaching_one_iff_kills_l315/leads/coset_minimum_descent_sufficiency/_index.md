@@ -472,7 +472,7 @@ implication engine.
 Primary sources checked for this comparison:
 
 - [[library/korec_znam_1987_note_3x1/_index|Ivan Korec and Štefan Znám, *A Note on the 3x + 1 Problem*,
-  American Mathematical Monthly 94 (1987) (card unread)]], DOI
+  American Mathematical Monthly 94 (1987) (card claims checked)]], DOI
   `10.1080/00029890.1987.12000716`;
 - [[library/monks_2006_ap_sufficiency/_index|Kenneth M. Monks, *The Sufficiency of Arithmetic Progressions for
   the 3x + 1 Conjecture*, Proc. Amer. Math. Soc. 134 (2006), 2861--2872

@@ -64,9 +64,10 @@ these estimates or reaches the favorable set. Corpus obstructions in
 not every possible strengthening of probabilistic methods.
 
 **Sufficient sets.**
-[[library/korec_znam_1987_note_3x1/_index|Korec–Znám]] are reported by
-their corpus consumers to prove that certain residue classes are
-sufficient (card unread);
+[[library/korec_znam_1987_note_3x1/_index|Korec–Znám]] prove that the
+residue class a mod p^n is sufficient for every odd prime p with 2 a
+primitive root modulo p^2, every a not divisible by p and every n >= 1
+(card claims checked);
 [[library/monks_2006_ap_sufficiency/_index|Monks]] proves that every
 nonconstant arithmetic progression (printed with A, B nonnegative integers
 and B nonzero; the card records the zero-start caveat) is sufficient, with

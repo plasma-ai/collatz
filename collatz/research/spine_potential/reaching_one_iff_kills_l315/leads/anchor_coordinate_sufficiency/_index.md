@@ -343,7 +343,7 @@ so the coordinates above change the vocabulary of attack, not its difficulty.
 
 The strongest sufficient-set results in the surveyed families retain an orbit
 premise. [[library/korec_znam_1987_note_3x1/_index|Korec--Znám, *A Note on the 3x+1 Problem*, Amer. Math.
-Monthly 94 (1987), 771--772 (card unread)]],
+Monthly 94 (1987), 771--772 (card claims checked)]],
 prove sufficiency for certain classes
 \(a\pmod{p^n}\) with \(a\) a primitive root modulo \(p^2\), giving arbitrarily
 small positive density. [[library/monks_2006_ap_sufficiency/_index|K. M. Monks, *The Sufficiency of

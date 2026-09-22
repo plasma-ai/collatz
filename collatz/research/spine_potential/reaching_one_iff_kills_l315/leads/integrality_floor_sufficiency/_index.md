@@ -864,7 +864,7 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
 
 1. **Korec--Znám sufficient residue classes.** [[library/korec_znam_1987_note_3x1/_index|Korec and Znám,
    *A Note on the 3x+1 Problem*, Amer. Math. Monthly 94 (1987), 771--772
-   (card unread)]],
+   (card claims checked)]],
    prove sufficiency of classes \(a\pmod{p^n}\) when \(p\) is an odd prime
    and \(a\) is a primitive root modulo \(p^2\); these have density \(p^{-n}\),
    arbitrarily small. A later survey records an announced density-zero set
