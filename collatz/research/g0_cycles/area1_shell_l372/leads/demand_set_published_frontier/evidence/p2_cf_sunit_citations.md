@@ -87,9 +87,16 @@ reported as bounded-search results, never as proofs that no paper exists.
 
 - T. N. Shorey, *On the greatest prime factor of
   \(ax^m+by^n\)*, Acta Arith. 36 (1980), 21–25,
-  DOI 10.4064/AA-36-1-21-25.  The primary is cited by DOI; no scan is
-  held.
-  Its effective corollary fixes \(n\); the constants depend on \(a,b,n\).
+  DOI 10.4064/AA-36-1-21-25.  The primary is held in-tree at
+  `library/shorey_1980_greatest_prime_factor/shorey_1980_greatest_prime_factor.pdf` on
+  [[library/shorey_1980_greatest_prime_factor/_index|the Shorey (1980)
+  card]] (a journal scan with no text layer, read for this audit only at
+  the Corollary).  Its effective corollary fixes \(n\); the constants
+  depend on \(a,b,n\).  As read on the page image, the Corollary
+  (page 22) gives, for \(|x|>1\), \((ax,by)=1\) and \(m>e^e\),
+  \(P(ax^m+by^n)\gg_{a,b,n}((\log m)(\log\log m))^{1/2}\) with an
+  effectively computable implied constant depending only on \(a,b,n\);
+  Bugeaud's note below improves the power to \(\log m\).
 - Y. Bugeaud, *Sur le plus grand facteur premier de
   \(ax^m+by^n\)*, C. R. Acad. Sci. Paris 326 (1998), 661–665,
   DOI 10.1016/S0764-4442(98)80026-8,

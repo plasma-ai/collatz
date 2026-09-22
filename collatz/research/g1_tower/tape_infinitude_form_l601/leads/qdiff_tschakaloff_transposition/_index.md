@@ -126,18 +126,33 @@ L34 ghost, and no direct horn use is possible or asserted.
   provenance sentences tying the approximants to Tschakaloff 1919 and
   Bundschuh 1974 Satz 2.
 - **T2 (carried via T1's attribution):** Tschakaloff, Math. Ann. 80
-  (1919) 62–74; Bundschuh, Portugal. Math. 33 (1974) 1–17 — primary
-  texts not fetched (debt D1, low priority: T1 re-proves them with the
-  same construction).
+  (1919) 62–74 — held as the Göttingen scan on
+  [[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|the
+  Tschakaloff (1919) card]] (page images, no text layer; unread for
+  this lead, which uses T1's re-proof); Bundschuh, Portugal. Math. 33
+  (1974) 1–17 — primary text not fetched (debt D1, now Bundschuh only;
+  low priority: T1 re-proves both with the same construction).
 - **T3:** Leinonen, arXiv 1312.3819 — Baker-type measures for
   generalized Heine series; windows `Γ(1,1) ≈ 0.0486` (`ω < ≈1.05`),
   far below the corridor; archimedean only.
 - **T4:** Zudilin, arXiv 1601.02688 (generalized q-logarithm — the
   linear-exponent class): integer base only (`γ = 0`); no
   rational-base window in print for that class.
-- **T5 (debt D2, unread — paywalled):** Amou–Matala-aho–Väänänen,
-  Acta Arith. 127 (2007) 309–335 — secondary snippets attribute
-  archimedean AND p-adic linear-independence measures; UNVERIFIED.
+- **T5 (debt D2, held, unread here; attribution checked on the
+  print):** Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335 —
+  publisher PDF (CC-BY) held on
+  [[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|the
+  Amou–Matala-aho–Väänänen (2007) card]]. Theorem 5.1 (pages 319–320)
+  states its linear-independence measure for values in `K_v` at any
+  place `v` of the algebraic number field `K` with `‖q‖_v < 1`, finite
+  or infinite (Section 5, page 318; the worked cases on page 320
+  include the infinite place and `K = Q, v = p`), so the secondary
+  snippets' archimedean AND p-adic attribution is confirmed at the
+  statement level; hypotheses and window unchecked here —
+  [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's
+  qdifference_window_correction lead]] records opening the print and
+  computing the window (a retrieval update offered to this lead, not
+  applied here).
 - **T6 (debt D3, unread):** Matala-aho, Proc. Roy. Soc. Edinburgh A
   132 (2002) 639–659 — the found candidate for v-adic
   place-generality.

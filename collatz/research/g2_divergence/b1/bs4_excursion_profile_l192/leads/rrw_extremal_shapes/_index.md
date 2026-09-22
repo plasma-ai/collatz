@@ -99,7 +99,8 @@ paper's ascent and descent slopes — and file which profile strata die
 at the bar at which p and which land in the corridor band's
 density-depth regime, recording the census on L225's corridor-band
 door: that turns the open face's profiles-to-test from empty to a
-censused table. Acquire Lagarias-Weiss (1992) as a stochastic_models
-shelf row (only the Kontorovich-Lagarias survey is held); Sinai (2003)
-likewise if the Wiener-scale calibration is consumed beyond a single
-constant.
+censused table.
+[[library/lagarias_weiss_1992_stochastic_models/_index|Lagarias-Weiss
+(1992) is on the stochastic_models shelf beside the Kontorovich-Lagarias
+survey, its scan held and unread for this lead]]; acquire Sinai (2003)
+if the Wiener-scale calibration is consumed beyond a single constant.

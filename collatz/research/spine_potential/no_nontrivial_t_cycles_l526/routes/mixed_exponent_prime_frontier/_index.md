@@ -102,6 +102,16 @@ residue kill.
 | P(u_n) > n exp(log n / (104 log log n)) | Stewart 2013 (Lucas/Lehmer) | proved | asymptotically effective in a fixed recurrence | fits 3^n - 2^n | mixed near-critical A != K pairs are not terms of one fixed Lucas/Lehmer recurrence |
 | five-term S-unit equations over {inf, 2, 3} | Bajpai-Bennett (2024; current preprint line) | proved under fixed coefficients and nondegeneracy | YES, computable height bounds | each separately fixed bounded quotient slice | the corridor's quotient moves; without a prior uniform quotient reduction the fixed-coefficient hypothesis is not met |
 
+The Shorey row's primary is held:
+[[library/shorey_1980_greatest_prime_factor/_index|the Shorey (1980)
+card holds the journal scan (no text layer), unread for this route
+beyond its Corollary]]. As read on the page image, the Corollary
+(page 22) bounds P(a x^m + b y^n) below by an effectively computable
+constant depending only on a, b, n times sqrt((log m) log log m), for
+|x| > 1, (ax, by) = 1 and m > e^e; the row's log m power is the
+Bugeaud 1998 improvement, recorded from the note's abstract on the
+citation audit named above, and that note is not held.
+
 `NO PUBLISHED FIT — nearest miss: Bugeaud's fixed-n
 greatest-prime-factor theorem — gap: its effective constant depends on
 n=K, whereas the Collatz corridor requires one bound uniform as A and

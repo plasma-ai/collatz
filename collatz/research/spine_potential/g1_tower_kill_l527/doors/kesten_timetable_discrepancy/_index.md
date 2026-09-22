@@ -27,11 +27,14 @@ discrepancy machinery against the deep-horn timetable: if the
 tower's forced visit schedule to deep bands were incompatible
 with the discrepancy budget of the rotation coordinate, the
 tower kill would follow from equidistribution technology alone.
-The Kesten half of the played machinery is held:
+Both halves of the played machinery are held:
 [[library/kesten_1966_bounded_remainder/_index|the symbolic shelf's Kesten
 1966 card carries the bounded-remainder characterization this
-route invokes]] (Dupain-Sos is not held); the route is walled, so
-no proof path consumes it here.
+route invokes]], and
+[[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|the
+Dupain-Sos (1980) card holds the one-sided-discrepancy paper as a
+journal scan, unread for this door]]; the route is walled, so no
+proof path consumes it here.
 
 **The wall.** Cofinality-vs-rate mismatch, categorical rather
 than a constants gap: the tower hypothesis forces only O(1)

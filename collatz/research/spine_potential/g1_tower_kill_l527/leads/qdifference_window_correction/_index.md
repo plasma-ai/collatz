@@ -51,11 +51,16 @@ certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
   (`Γ(1,1) ≈ 0.0486`, i.e. `ω < ≈1.051`).
 - **Linear-exponent class (Zudilin, arXiv 1601.02688):** integer base
   only (γ = 0); no rational-base window in that line.
-- **Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335:**
-  PAYWALLED — not transcribed; no fetched source contains the "directly
-  relevant 2-adic q-difference theorem" the fence's phrasing suggests.
-  Named debts: D2 (AMV) and D3 (Matala-aho, Proc. Roy. Soc. Edinburgh A
-  132 (2002) — the found candidate for v-adic place-generality).
+- **Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335:** held
+  (publisher PDF, CC-BY) on
+  [[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|the
+  Amou–Matala-aho–Väänänen (2007) card]], unread there; paywalled and
+  untranscribed when this shelf was written, opened for the retrieval
+  update below (D2 retired negative there); no fetched source contains
+  the "directly relevant 2-adic q-difference theorem" the fence's
+  phrasing suggests. Named debts: D2 (AMV) and D3 (Matala-aho, Proc.
+  Roy. Soc. Edinburgh A 132 (2002) — the found candidate for v-adic
+  place-generality).
 
 ## The arithmetic that decides
 
@@ -99,7 +104,9 @@ lane an instrument).
 
 **D2 is RETIRED, negative.** The AMV primary (Amou–Matala-aho–Väänänen,
 Acta Arith. 127 (2007), 309–335, DOI 10.4064/aa127-4-2) is opened
-(CC-BY) and Theorem 5.1's window computed over its own free parameter:
+(CC-BY; the publisher's PDF is now the held file of the card named on
+the shelf above) and Theorem 5.1's window computed over its own free
+parameter:
 `sup_δ B(ρ₀)/A(ρ₀) = 1.0725` at the Tschakaloff parameters
 `(m, s) = (1, 1)`, shrinking monotonically in `m` — the window can
 never contain `ω₂ = L3 = 1.58496` at any `m`. Settled twice
