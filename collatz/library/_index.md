@@ -75,13 +75,12 @@ Table 4.1's numerical values through congruence level 9.
 [[library/applegate_lagarias_2006_semigroup/_index|applegate_lagarias_2006_semigroup/]]: Exact rational semigroup characterization; a proved weakening of the orbit problem.
 
 [[library/avron_seiler_simon_1994_index_pair_projections/_index|avron_seiler_simon_1994_index_pair_projections/]]: J. Avron, R. Seiler and B. Simon (1994), J. Funct. Anal. 120, 220–237:
-the Kato dual B = 1 − P − Q of A = P − Q, with A² + B² = 1 and
+the Kato dual B = 1 − P − Q of A = P − Q with A² + B² = 1 and
 AB + BA = 0 (Theorem 2.1); the index of a Fredholm pair of projections
-(Section 3, Proposition 3.1, Theorem 3.3); and tr((P − Q)^{2n+1}) =
-index(P, Q), an integer, for P − Q in the trace ideal I_{2n+1}
-(Theorem 4.1, page 227), the "ASS relative index" L66's
-aadic_duality_orbit_transport lead names. Open-archive PDF held, a
-scan without a text layer; unread.
+(Section 3); and tr((P − Q)^{2n+1}) = index(P, Q), an integer, for
+P − Q in the trace ideal I_{2n+1} (Theorem 4.1), the "ASS relative
+index" L66's aadic_duality_orbit_transport lead names. Scan held, no
+text layer; pair index and Theorem 4.1 claims checked, proofs not read.
 
 [[library/baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/_index|baccelli_cohen_olsder_quadrat_1992_synchronization_linearity/]]: Baccelli–Cohen–Olsder–Quadrat (1992), Chapter 3 only: the max-plus
 cyclicity theorem, Theorem 3.112 (web edition page 150) with Theorems
@@ -94,12 +93,13 @@ within-component normal form. Nothing else in the book is carded.
 [[library/bajpai_bennett_2024_effective_sunit_equations/_index|bajpai_bennett_2024_effective_sunit_equations/]]: Effective projective height bounds for nondegenerate five-term S-unit equations with at most three places.
 
 [[library/banerji_1996_some_properties_3n1_function/_index|banerji_1996_some_properties_3n1_function/]]: Ranan B. Banerji (1996), Cybernetics and Systems 27, 473–486: the 3n+1
-function read on binary and ternary representations; the odd-to-odd
-map g and its inverse g^{-1}(3k+1) = 4k+1 (k even), g^{-1}(3k+2) =
-2k+1 (page 480), Propositions 1–3 (page 479; Proposition 2 a stated
-conjecture), the ternary automaton for g^{-1} (Figure 3, page 482) and
-Theorem 1 on terminating ternary sequences (page 483); the published
-backward walk L564's walk leads cite. Publisher's PDF held; unread.
+function on binary and ternary representations; the odd-to-odd map g
+and its inverse g^{-1}(3k+1) = 4k+1 (k even), g^{-1}(3k+2) = 2k+1 (k
+odd; page 480), Propositions 1–3 (page 479; 1 misprinted, 2 a
+conjecture), the ternary automaton for g^{-1} (Figure 3), the
+conjecture that g^{-1}-chains end in a multiple of 3, and Theorem 1
+(page 483); the backward walk L564's leads cite. PDF held; claims
+checked, proofs not verified.
 
 [[library/baranwal_2020_ostrowski_decision_algorithms_slides/_index|baranwal_2020_ostrowski_decision_algorithms_slides/]]: Aseem Baranwal, *Decision Algorithms for Ostrowski-Automatic Sequences*,
 a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
@@ -474,7 +474,7 @@ for ((g − 1)g, m) = 1 and m < exp(c_1 (log N)^{1/2}) (Theorem 1,
 page 102), meet every class modulo some large prime (Theorem 2) and
 can miss a class modulo a small m (Theorem 3); the foundational
 missing-digit result L568's digit_fiber_count_estimate lead names.
-Open-archive PDF held; unread.
+PDF held; Theorems 1–5 claims checked.
 
 [[library/erdos_stewart_tijdeman_1988_many_solutions/_index|erdos_stewart_tijdeman_1988_many_solutions/]]: Erdős–Stewart–Tijdeman (1988): S-unit and Thue–Mahler equations with
 many solutions. Theorem 4: for s > s_0(ε) there is a set S of s primes
@@ -845,13 +845,14 @@ complexity theorem is cited to the 1938 paper, not printed here.
 cycles and divergent trajectories as fixed-point classes, with an index
 bound on the number of cycles.
 
-[[library/nishioka_1996_algebraic_independence_mahler_values/_index|nishioka_1996_algebraic_independence_mahler_values/]]: Kumiko Nishioka (1996), Tohoku Math. J. 48, 51–70: general theorems on
-the algebraic independence of Mahler functions in several variables,
-solutions of a functional equation under a monomial transformation
-z ↦ Ωz, and of their values at algebraic points; the paper L696's
-literature audit lists as a general Archimedean reference and consumes
-nothing from. Publisher's PDF held (Project Euclid, served without
-charge); unread.
+[[library/nishioka_1996_algebraic_independence_mahler_values/_index|nishioka_1996_algebraic_independence_mahler_values/]]: Kumiko Nishioka (1996), Tohoku Math. J. 48, 51–70: algebraic
+independence of Mahler functions in several variables, solutions of
+f(z) = A f(Ωz) + b(z) under a monomial map z ↦ Ωz (Theorems 3–5),
+and of their values at algebraic points α with Ω, α satisfying
+(I)–(IV) (Theorems 1, 2, 6; examples 7, 8); the paper L696's
+literature audit lists as a general Archimedean reference and
+consumes nothing from. Publisher's PDF held (Project Euclid, served
+without charge); claims checked, no proof read.
 
 [[library/nishioka_1996_lnm1631/_index|nishioka_1996_lnm1631/]]: Kumiko Nishioka, Mahler Functions and Transcendence, Lecture Notes in
 Mathematics 1631, Springer 1996: the monograph behind L699's Mahler
@@ -873,12 +874,12 @@ and Kowalski's expository proof of the Bourgain-Glibichuk-Konyagin bounds
 over very small subgroups (the BGK original is reference-only).
 
 [[library/ostrowski_1922_hamburg/_index|ostrowski_1922_hamburg/]]: Ostrowski, Bemerkungen zur Theorie der Diophantischen Approximationen,
-Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the original source of the
-Ostrowski numeration system L187 (tier 0) consumes -- every non-negative
-integer is uniquely sum b_i q_i over the convergent denominators of an
-irrational alpha, with 0 <= b_0 < a_1, 0 <= b_i <= a_{i+1} and
-b_i = a_{i+1} forcing b_{i-1} = 0 -- read here only as Allouche-Shallit's
-Theorem 3.9.1. Publisher's PDF held, its display (1) on page 78; unread.
+Abh. Math. Sem. Univ. Hamburg 1 (1922) 77-98: the source of the
+Ostrowski numeration L187 (tier 0) consumes. The paper expands a positive
+integer greedily in the convergent denominators of a positive irrational
+(display (1), page 78), each digit at most a_{i+1} (page 80); uniqueness
+and the carry rule are stated only in the carrier, Allouche-Shallit's
+Theorem 3.9.1. PDF held; expansion and digit bound claims checked.
 
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit p-adic Baker-type lower bound for a
 linear form in logarithms -- the tool for 2-adic and 3-adic divisibility
@@ -949,12 +950,12 @@ super-approximation theorem for square-free moduli.
 
 [[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|sankilampi_vaananen_2007_heine_series_algebraic_points/]]: O. Sankilampi and K. Väänänen (2007), Results Math. 50, 141–153: for a
 number field K, a place v with |q|_v < 1 and the Heine series f (1)
-with P(x) = x^d, the values 1, f^<u>(α_t q^p) of f and its
-ϑ-derivatives at algebraic points are linearly independent over K,
-with a measure (8) of exponent θ = (s/s_v) M/(M − γ(M − 1)), under the
-window γ < M/(M − 1) (5) with M from (6)–(7) (Theorem 1, page 142);
-the SV 2007 print of L527's vw_measure_dividend route. Publisher's PDF
-held; unread.
+with P(x) = x^d, the values 1, f^<u>(α_t q^p) of the ϑ-derivatives
+at algebraic α_t are linearly independent over K, with a measure (8)
+of exponent θ = (s/s_v) M/(M − γ(M − 1)) under the window
+γ < M/(M − 1) (5), M from (6)–(7) (Theorem 1, page 142); the SV 2007
+print of L527's vw_measure_dividend route. PDF held; Theorem 1 claims
+checked, proof unread.
 
 [[library/schinzel_1967_two_theorems_gelfond/_index|schinzel_1967_two_theorems_gelfond/]]: Schinzel: explicit archimedean and p-adic logarithm estimates and applications.
 
@@ -1032,12 +1033,13 @@ variables mod 3^n.
 [[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 
 [[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|tschakaloff_1919_arithmetic_properties_theta_series/]]: Tschakaloff (1919), Math. Ann. 80, 62–74: irrationality of the values
-of Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's Tschakaloff series
-T_a(x), at nonzero rational x for rational a = s/r with
-|s| > |r|^{(3+√5)/2} (Satz I, page 63), by a Hermite-type method; the
-primary text behind the construction Zudilin (2005) re-proves and the
-L601 and L527 q-difference leads transpose. Göttingen digitization
-scan held (page images, no text layer); unread.
+of Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's T_a(x), at nonzero
+rational x for rational a = s/r with |s| > |r|^{(3+√5)/2} (Satz I,
+page 63), by a Hermite-type method whose optimized window (13)–(14),
+page 71, is the golden window γ < (3−√5)/2 the L601 and L527
+q-difference leads cite via Zudilin (2005). Göttingen scan held (page
+images); claims checked for Satz I, Satz II and the window; proof
+read, not verified.
 
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|vaananen_2009_arithmetic_properties_qseries/]]: Väänänen (2009): a thirteen-page survey of irrationality, linear
 independence and transcendence results for values of q-series
@@ -1084,13 +1086,13 @@ degree conditions -- the source Bugeaud-Yao cite for their transcendence
 step (first-order equations meet the conditions outright).
 
 [[library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|wirsching_1996_predecessor_sets_combinatorial_structure/]]: Günther Wirsching (1996), Discrete Math. 148, 265–286: 3n + 1
-predecessor sets represented by admissible finite integer sequences
-(Section 1), the small sequences with a money-changing lower bound for
-predecessor counts (Section 2, Theorem 2.4 on page 276), and an
-averaging heuristics on small sequences with a limiting density on the
-unit interval (Section 3, Theorem 3.5); the Wirsching DM148 check
-L564's walk_prior_art_docket lead owes. Publisher's open-archive PDF
-held; unread.
+predecessor sets of a noncyclic integer represented by admissible
+finite sequences (Section 1), the small sequences with a
+money-changing lower bound for predecessor counts (Section 2, Theorem
+2.4 on page 276), and an averaging heuristics with a limiting density
+on the unit interval (Section 3, Theorem 3.5); the Wirsching DM148
+check L564's walk_prior_art_docket lead owes. Publisher's open-archive
+PDF held; claims checked.
 
 [[library/wu_2000_linear_independence_thesis/_index|wu_2000_linear_independence_thesis/]]: Wu (2000): doctoral thesis (dir. Rhin) with the complete formal statement of
 Rhin's proposition (p. 82, Prop. III-1.1) -- the primary printed source for

@@ -4,12 +4,12 @@ title: "Sankilampi–Väänänen (2007): values of Heine series at algebraic poi
 desc: |
   O. Sankilampi and K. Väänänen (2007), Results Math. 50, 141–153: for a
   number field K, a place v with |q|_v < 1 and the Heine series f (1)
-  with P(x) = x^d, the values 1, f^<u>(α_t q^p) of f and its
-  ϑ-derivatives at algebraic points are linearly independent over K,
-  with a measure (8) of exponent θ = (s/s_v) M/(M − γ(M − 1)), under the
-  window γ < M/(M − 1) (5) with M from (6)–(7) (Theorem 1, page 142);
-  the SV 2007 print of L527's vw_measure_dividend route. Publisher's PDF
-  held; unread.
+  with P(x) = x^d, the values 1, f^<u>(α_t q^p) of the ϑ-derivatives
+  at algebraic α_t are linearly independent over K, with a measure (8)
+  of exponent θ = (s/s_v) M/(M − γ(M − 1)) under the window
+  γ < M/(M − 1) (5), M from (6)–(7) (Theorem 1, page 142); the SV 2007
+  print of L527's vw_measure_dividend route. PDF held; Theorem 1 claims
+  checked, proof unread.
 tags: []
 sources: []
 created: 2026-09-22T19:22:22Z
@@ -65,74 +65,177 @@ whose introduction cites this paper as its reference [4], and
 
 ## Digest and reading status
 
-The abstract, Section 1, "Introduction and main results" (pages
-141–143), the section headings and the statements named below were read
-in the text layer and on the page images of pages 141–142 when the file
-was filed, to identify the paper and locate its results; nothing else
-was read. The abstract: linear independence measures of the values of
-certain q-hypergeometric series and their derivatives at algebraic
-points, in the archimedean and p-adic cases. Section 1 (page 141) takes
-an algebraic number field K, natural numbers N ≤ n < d, and q and b_j
-(j = N + 1, ..., n) in K with b_j ≠ q^k for k = 0, −1, −2, ..., defines
-the Heine series f(z) = Σ_{k≥0} (Π_{j<k} P(q^j) / Π_{j<k} Q(q^j)) z^k
-(1) with P(x) = x^d and Q(x) = (1 − q^{β_1} x) ⋯ (1 − q^{β_N} x)
-(1 − b_{N+1} x) ⋯ (1 − b_n x) (2), β_1, ..., β_N nonzero natural
-numbers, and the absolute heights h(α) over the places w of K with
-s = [K : Q], s_w = [K_w : Q_w]; page 142 fixes a place v of K with
-|q|_v < 1, where f and its derivatives converge in K_v and satisfy the
-q-difference equation (3) of order d, defines
-γ = γ(q, v) := (s log h(1/q)) / (s_v log |1/q|_v) (4) and
-f^<u> = ϑ_z^u f with ϑ_z = z d/dz, and states Theorem 1 (page 142): for
-nonzero α_1, ..., α_D in K with α_i/α_j not in q^Z for i ≠ j and a
-natural number U ≥ 1, if γ < M/(M − 1) (5), where
-M := (d / (2(d − n)²)) {(1 + 2dDU)(d − n) + n² DU − N + √M̃} (6) with
+The paper proves one theorem, Theorem 1 on page 142, whose setup fills
+page 141; both were read clause by clause on the page images. Let K be
+an algebraic number field and d, n, N natural numbers with N ≤ n < d.
+The print writes N\{0} where it excludes zero (for the β_j and for U),
+so its natural numbers include 0 and n = N = 0 is admitted; page 143
+reads the same way, presenting the case Q(x) ≡ 1 as a special case of
+the theorem. Let q and b_j (j = N + 1, ..., n) lie in K with b_j ≠ q^k
+for every k = 0, −1, −2, ... (the ≠ is lost in the text layer), and let
+f(z) = Σ_{k≥0} (Π_{j=0}^{k−1} P(q^j) / Π_{j=0}^{k−1} Q(q^j)) z^k (1)
+with P(x) = x^d and
+Q(x) = (1 − q^{β_1} x) ⋯ (1 − q^{β_N} x)(1 − b_{N+1} x) ⋯ (1 − b_n x)
+(2), β_1, ..., β_N nonzero natural numbers. Heights are absolute:
+h(α) = Π_w max{1, |α|_w^{s_w/s}} over the places w of K, with
+s = [K : Q], s_w = [K_w : Q_w] and the valuations normalized in the
+usual way, and for a vector α in K^k the same product with
+|α|_w = max_i |α_i|_w (page 141). Fix a place v of K with |q|_v < 1;
+then f and its derivatives converge in K_v and satisfy a q-difference
+equation (3) of order d in the shift J_z f(z) = f(qz), and the paper
+sets γ = γ(q, v) := (s log h(1/q)) / (s_v log |1/q|_v) (4),
+ϑ_z = z d/dz and f^<u> = ϑ_z^u f (page 142). Theorem 1: for nonzero
+α_1, ..., α_D in K with α_i/α_j ∉ q^Z for all i ≠ j and a positive
+integer U, if γ < M/(M − 1) (5), where
+M := (d / (2(d − n)²)) {(1 + 2dDU)(d − n) + n² DU − N + √M̃} (6) and
 M̃ := (n + n² DU − N − d)² + 4(d − n)(1 + dDU)(n² DU − N) +
-4d² D² U² (d − n)² (7), then the numbers 1 and f^<u>(α_t q^p) for
-p = 0, ..., d − 1, t = 1, ..., D and u = 0, ..., U − 1, in K_v, are
-linearly independent over K, and for ε > 0 there is a positive
-H_0 = H_0(v, q, α, d, D, U, f, ε) such that every nonzero
-V = (A, B^{(0,1,0)}, ..., B^{(d−1,D,U−1)}) in K^{dDU+1} satisfies
-|A + Σ_{p,t,u} B^{(p,t,u)} f^<u>(α_t q^p)|_v > H^{−θ−ε} max{1, |V|_v}
-(8) with H = max{h(V), H_0} and θ = (s/s_v) · M/(M − γ(M − 1)). The
-remarks after it (pages 142–143) place the theorem as a generalization
-of Katsurada [6] and Stihl [10] (K = Q or imaginary quadratic, the
-archimedean metric; for q = r_1/s_1 in Q the γ of (4) at the infinite
-place is log|s_1| / (log|s_1| − log|r_1|)) and of Theorem 1 of [7] (the
-Tschakaloff case Q ≡ 1, archimedean and p-adic), note that the
-hypothesis n < d excludes the q-exponential case P(x) = x, Q(x) = 1 − qx,
-compare the dependence θ = c(d) D on D with [11] and [13], and record
-that γ ≥ 1 always, with γ = 1 for K = Q or imaginary quadratic, v
-infinite and q^{−1} an integer of K, for K = Q, v = p and q = p^l, and
-for K = Q(q) with q^{−1} a PV-number, so that (5) holds in these cases.
-Section 2, "Padé approximations" (pages 143–148), states Lemmas 1–4 from
-Katsurada's second-kind Padé construction; Section 3, "Proof of Theorem
-1" (pages 148–152), closes "Since Γ satisfies (40), we immediately get
-the bound of Theorem 1"; the references (pages 152–153) are thirteen
-items. The consumers' γ, M and θ conventions were not compared with the
-print's (4)–(8) here. These statements were located and read at
-statement level, not checked clause by clause against any consumer; no
-result page is extracted, and no proof was read.
+4d² D² U² (d − n)² (7), then the dDU + 1 numbers 1 and f^<u>(α_t q^p)
+(p = 0, ..., d − 1; t = 1, ..., D; u = 0, ..., U − 1), elements of K_v,
+are linearly independent over K; and for every ε > 0 there is a
+positive constant H_0 = H_0(v, q, α, d, D, U, f, ε) such that every
+nonzero V = (A, B^{(0,1,0)}, ..., B^{(d−1,D,U−1)}) in K^{dDU+1}
+satisfies |A + Σ_{p,t,u} B^{(p,t,u)} f^<u>(α_t q^p)|_v >
+H^{−θ−ε} · max{1, |V|_v} (8), with H = max{h(V), H_0} and
+θ = (s/s_v) · M/(M − γ(M − 1)). Here h(V) and |V|_v are the vector
+height and vector absolute value of page 141. The exponent is one
+formula at every place; the place enters through s_v, through γ(q, v)
+and through the factor max{1, |V|_v}. The abstract (page 141)
+announces the results "both in the archimedean and p-adic case".
 
-**Hooks.**
+The remarks of pages 142–143 that the consumers lean on: the theorem
+generalizes Katsurada [6] and Stihl [10], who worked over K = Q or an
+imaginary quadratic field with the archimedean metric; for
+q = r_1/s_1 in Q at the infinite place,
+γ = log|s_1| / (log|s_1| − log|r_1|) = 1/(1 − γ_1) with
+γ_1 := log|r_1| / log|s_1|, and in that special case (q rational, v the
+infinite place) the print says its measure and Katsurada's [6] bound
+coincide; the theorem also generalizes Theorem 1 of [7]
+(Koivula–Sankilampi–Väänänen 2006), the Tschakaloff case Q(x) ≡ 1 at
+archimedean and p-adic places; n < d excludes the q-exponential case
+P(x) = x, Q(x) = 1 − qx; γ ≥ 1 always, and γ = 1 when K = Q or
+imaginary quadratic, v is infinite and q^{−1} is an integer of K, when
+K = Q, v = p and q = p^l, and when K = Q(q) with q^{−1} a PV-number, so
+(5) holds in those cases; at γ = 1 the exponent grows like c(d) D,
+against c_1(d) D³ in [11] and c_2(d) D² in [13]; and since ϑ_z^u is an
+integer combination of the z^k (d/dz)^k with leading coefficient 1, the
+theorem holds with the ordinary derivatives f^{(u)}(α_t q^p) in place of
+the ϑ-derivatives. The proof generalizes [7]: Section 2, "Padé
+approximations" (pages 143–148), builds on the second-kind Padé
+approximations of Katsurada [6] and states four lemmas (Lemma 1,
+page 143; Lemma 2, page 144; Lemmas 3–4, page 147), taking Lemma 1
+and Lemma 4 from [6], proving Lemma 2 itself (pages 145–146), and for
+Lemma 3 citing [6] at the infinite place and arguing along [7] and
+[12] at a finite place; Section 3, "Proof of Theorem 1"
+(pages 148–152), uses absolute heights along [4] and [11]; its last
+display (page 152) bounds (s_v/s) log|L|_v below by
+−((1 − γ(1 − Γ))^{−1} + c_16 ε) log H + (s_v/s) log_+ |V|_v for a
+parameter Γ constrained by (40) on page 151, which is where the shape
+of θ comes from. The references (page 152) are thirteen items; [12] is
+the paper carded at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]].
+
+**The specialization the consumers cite, checked against (6)–(7).** At
+d = 1, n = N = 0 (Q ≡ 1, so f is the Tschakaloff series
+Σ_{k≥0} q^{k(k−1)/2} z^k) and U = 1, the print gives M̃ = 1 + 4D² and
+M = (1 + 2D + √(1 + 4D²))/2. At D = 1 this is M = φ² = (3 + √5)/2
+≈ 2.618 with window M/(M − 1) = φ ≈ 1.618; at D = 2 it is M̃ = 17,
+M = (5 + √17)/2 ≈ 4.562 and M/(M − 1) = (√17 + 1)/4 ≈ 1.2808. With
+Γ(D, 0) = (2D + 1 − √(1 + 4D²))/(2D), the window the
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]]
+card records, M = 1/Γ(D, 0) exactly. That d = 1 is admitted rests on
+the reading of the print's natural numbers above.
+
+**The exponent in the consumers' variable.** Put g := 1 − 1/γ. For
+K = Q this is 1 + log|q|_v / log H(q), H(q) = max{|r_1|, |s_1|} for
+q = r_1/s_1 in lowest terms (the absolute height of page 141 over Q):
+at v = ∞ it is the print's γ_1, and at a finite place it is the γ of
+the Väänänen–Wallisser (1991) card. In g the window (5) reads
+g < 1/M, and at s = s_v the exponent reads
+θ = M(1 − g)/(1 − Mg) = 1 + (M − 1)/(1 − Mg). For a nonzero integer
+coefficient vector V over K = Q, h(V) = max_i |V_i|, so
+H = max_i |V_i| once that exceeds H_0; the factor max{1, |V|_v} is 1 at
+a finite place and max_i |V_i| = H at the infinite place. Read against
+max_i |V_i|, the printed bound (8) therefore has exponent
+θ = 1 + (M − 1)/(1 − Mg) at a finite place and θ − 1 = (M − 1)/(1 − Mg)
+at the infinite place. At d = 1, n = N = 0, U = 1 the finite-place
+exponent is 1 + (2D − 1 + √(1 + 4D²)) / (2 − g(2D + 1 + √(1 + 4D²))),
+the θ(γ, D) the Väänänen–Wallisser (1991) card records from its print.
+These are this card's readings of the printed display (8) and of the
+page-141 definitions, not the print's wording, and no consumer was
+changed on their account.
+
+**Hooks.** No theory page consumes a statement of this paper; the
+research pages below use it at their own standing, and this reading
+changed none of them.
 [[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|L527's vw_measure_dividend route]]
 pins the paper as "SV 2007", the print that states general K and
-general place with the measure included, names it as its one-read
-confirmation target for the surcharge question, and anchors its
-triangulation on the zbMATH review's M-formula; the print's (5)–(8)
-were not compared with that triangulation here.
+general place with the measure included — as printed (K any algebraic
+number field, v any place with |q|_v < 1, the measure (8)); names it as
+its one-read confirmation target for its surcharge question, whether
+the finite-place exponent is one more than the archimedean one; and
+anchors its triangulation on the zbMATH review's M-formula,
+M = 1/Γ(D, 0) with the minimal case M = φ² and window φ, and M̃ = 17
+with M/(M − 1) = (√17 + 1)/4, all of which (6)–(7) reproduce at d = 1,
+n = N = 0, U = 1 as computed above. Its lane identity
+θ = (M − 1)/(1 − Mγ) is Rochev's (1.4), carded at
+[[library/rochev_2010_q_hypergeometric_measures/_index|Rochev (2010)]],
+not this print's; in the variable g the printed exponent at s = s_v is
+that expression plus one, and the printed display (8) puts the plus one
+at the finite places and not at the infinite place for integer
+coefficient vectors, the shape the route's own derivation-audit answer
+(μ = 1 + θ at finite places) asserts. Whether the route's γ at its
+corridor flagship is this g, and its numerical enclosures, were not
+checked here; the route's paragraph still describes this card as
+unread.
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]
-lists the paper among its primary trails and its shelf's windows, with
-the window γ < M/(M − 1) and M unpinned, and with
-[[research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic_hankel_2adic_window route]]
-reads a specialization with M̃ = 17 as terminating on its strip's lower
-boundary, readings of the review not checked against (6)–(7) here.
+lists the paper among its primary trails as held and unread; cites the
+window constant M̃ = 17 with threshold (√17 + 1)/4, the D = 2
+specialization above, whose value 1.28077640… lies in the lead's
+enclosure (1.280776250, 1.280776500); and in its shelf list places
+Theorem 1 with its window (5) on page 142 (as printed), gives the
+window γ < M/(M − 1) (as printed) and says the window covers log₂3
+"iff M = 2 in the minimal case" with M unpinned: the print pins the
+minimal case (d = D = U = 1, n = N = 0) at M = φ², whose window
+φ ≈ 1.618 exceeds log₂3 ≈ 1.585, and (5) admits γ = log₂3 for every
+M < log₂3/(log₂3 − 1) ≈ 2.71, so the lead's condition is the one for
+the window to equal 2, not the one for it to cover log₂3. Its
+"window ladder-only" description of the shelf matches the print's
+points α_t q^p.
+[[research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|The cyclotomic_hankel_2adic_window route]]
+lists the paper in its three-print wall with the same D = 2
+specialization (M̃ = 17, threshold (√17 + 1)/4) as terminating on the
+strip's lower boundary — the ramp lead names that boundary
+Γ(2, 0) = (5 − √17)/4, which is 1/M at D = 2 by the computation above,
+so in this card's variable the window there reads g < 1/M — and files
+the paper on the archimedean side of its survey; Theorem 1 is stated
+at every place v of K with |q|_v < 1, the p-adic places included, with
+the same window (5), so the print itself is not archimedean-only — a
+fact about the two records, the route's survey line not changed here.
 [[library/rochev_2010_q_hypergeometric_measures/_index|Rochev (2010)]]
-records the paper as its introduction's reference [4];
+and its
+[[library/rochev_2010_q_hypergeometric_measures/theorem_1|Theorem 1 page]]
+relay Rochev's introduction, which cites this paper as its [4] beside
+Katsurada's larger M for non-monomial P, a bibliographic remark; this
+print keeps P(x) = x^d.
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]]
-names the 2006 Koivula–Sankilampi–Väänänen paper, a different work.
-Prospective: no page consumes any statement of this paper.
+and the ramp lead's literature audit name the 2006
+Koivula–Sankilampi–Väänänen paper, a different work.
 
-**Read status: unread.** The abstract, the introduction and the section
-and theorem headings were read to identify the file and locate its
-results; no statement was checked clause by clause, no proof was read,
-and this card extracts no result.
+**Read status: claims checked** for Theorem 1 (page 142) with its
+hypotheses (5)–(7), its measure (8) and θ; for the setup of page 141
+(the series (1), the polynomials (2), the condition on the b_j, the
+height conventions and s, s_w); for the definitions (3)–(4) and f^<u>
+on page 142; and for the remarks of pages 142–143 (the rational-q
+identity for γ, the generalization and exclusion remarks, γ ≥ 1 and the
+γ = 1 cases, the ϑ-to-ordinary-derivative remark), all read clause by
+clause on the page images of pages 141–143. The reference list and the
+closing display were read on the page image of page 152 to locate the
+proof's end; the lemma headings of pages 144–147, the sentences that
+attribute Lemmas 1, 3 and 4 to their sources and the end of Lemma 2's
+proof on page 146 were read on those page images; the section start on
+page 148 and the label (40) on page 151 were located in the text layer
+only. Unread: the proof, Sections 2–3 (pages 143–152) beyond those
+headings and attributions — the statements of Lemmas 1–4 and the
+parameters (9)–(40) are unchecked, so the theorem is consumed as a
+published statement and no proof grade is claimed; no result page is
+extracted.

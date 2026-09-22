@@ -2,12 +2,14 @@
 name: library/ostrowski_1922_hamburg/ostrowski_numeration
 title: "Ostrowski numeration (carrier form: Allouche-Shallit Theorem 3.9.1)"
 desc: |
-  Ostrowski's numeration system, unread in the paper and recorded in its
-  carrier form, Theorem 3.9.1 of Allouche-Shallit (page 106): for an
-  irrational alpha with convergent denominators q_n, every non-negative
-  integer N is uniquely N = sum_{0 <= i <= j} b_i q_i with 0 <= b_0 < a_1,
-  0 <= b_i <= a_{i+1} for i >= 1, and b_i = a_{i+1} forcing b_{i-1} = 0;
-  equivalently b_0 q_0 + ... + b_i q_i < q_{i+1} for every i.
+  Ostrowski's numeration in its carrier form, Theorem 3.9.1 of
+  Allouche-Shallit (page 106): for an irrational alpha with convergent
+  denominators q_n, every non-negative integer N is uniquely
+  N = sum_{0 <= i <= j} b_i q_i with 0 <= b_0 < a_1, 0 <= b_i <= a_{i+1}
+  for i >= 1, and b_i = a_{i+1} forcing b_{i-1} = 0; equivalently
+  b_0 q_0 + ... + b_i q_i < q_{i+1} for every i. The paper prints the
+  expansion (1) and the digit bound, claims checked, but neither
+  uniqueness nor the carry rule.
 tags: []
 sources: []
 created: 2026-09-09T20:48:36Z
@@ -20,16 +22,20 @@ updated: 2026-09-09T20:48:36Z
 
 ## Statement
 
-Not read in the source: the paper is held on the source card, where
-its greedy expansion of an integer in the convergent denominators is
-located as the unlabeled display (1) on page 78, with the digit bound
-b^{(e)} <= a_{i_e+1} on page 80, neither checked clause by clause
-against the carrier statement below; the paper's own statement of
-uniqueness and of the carry condition was not located. The statement
-below is Theorem 3.9.1 of the held
+In the source: the paper never labels the system as a theorem. Its
+greedy expansion of a positive integer in the convergent denominators of
+a positive irrational is the unlabeled display (1) on page 78, with
+positive digits at strictly decreasing indices and each remainder below
+the next denominator, and the digit bound b^{(e)} <= a_{i_e+1} is
+asserted on page 80; both were read clause by clause on the page images
+and agree with conditions (1) and (2) below, as the
+[[library/ostrowski_1922_hamburg/_index|source digest]] records. The
+paper states neither the uniqueness of the expansion nor the carry
+condition (3); those two clauses are read only in the carrier. The
+statement below is Theorem 3.9.1 of the held
 [[library/allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
-(2003)]], page 106, whose notes on page 126 say "Theorem 3.9.1 is due to
-Ostrowski [1922]".
+(2003)]], page 106, whose notes on page 126 attribute the theorem to
+this paper.
 
 Setting (page 106). Every irrational real number alpha has a unique
 infinite simple continued fraction alpha = [a_0, a_1, a_2, ...]; with
@@ -37,18 +43,17 @@ p_{-2} = 0, p_{-1} = 1, q_{-2} = 1, q_{-1} = 0 and
 p_n = a_n p_{n-1} + p_{n-2}, q_n = a_n q_{n-1} + q_{n-2} for n >= 0,
 p_n/q_n = [a_0, a_1, ..., a_n].
 
-THEOREM 3.9.1. Let alpha be an irrational real number, and let
-(q_n)_{n >= 0} be the sequence of the denominators of the convergents to
-the continued fraction for alpha. Then every non-negative integer N can
-be represented uniquely in the form
+Theorem 3.9.1 (page 106), restated in this card's words. For an
+irrational real alpha with convergent denominators (q_n)_{n >= 0} as in
+the setting above, each integer N >= 0 has exactly one expansion
 
-    N = sum_{0 <= i <= j} b_i q_i,
+    N = sum_{0 <= i <= j} b_i q_i
 
-where the b_i are integers satisfying the following three conditions:
+with integer digits b_i subject to three conditions:
 
-1. 0 <= b_0 < a_1.
-2. 0 <= b_i <= a_{i+1} for i >= 1.
-3. For i >= 1, if b_i = a_{i+1} then b_{i-1} = 0.
+1. 0 <= b_0 < a_1;
+2. 0 <= b_i <= a_{i+1} for every i >= 1;
+3. for i >= 1, a digit b_i = a_{i+1} forces b_{i-1} = 0.
 
 The proof (pages 106–107) invokes the book's Theorem 3.1.1 and shows
 that the three conditions are equivalent to the inequality
@@ -63,12 +68,13 @@ uses below.
 
 ## Proof and use
 
-**Read status: unread in the source.** The paper's own statement and
-proof were not read; its display (1) on page 78 is located on the source
-card, not checked here. The carrier statement was read clause by clause on
-the page image of page 106 of the held Allouche–Shallit PDF, and its
-proof with (3.33) on the text layer of pages 106–107; that proof is not
-verified here.
+**Read status: claims checked** for the paper's expansion (1) (page
+78) and digit bound (page 80), read clause by clause on the page images,
+and for the carrier statement, Theorem 3.9.1, read clause by clause on
+the page image of page 106 of the held Allouche–Shallit PDF with its
+proof and (3.33) on the text layer of pages 106–107. Uniqueness and the
+carry condition are checked in the carrier only, since the paper does not
+state them; no proof in either source is verified here.
 
 [[theory/g0_cycles/L187_rung_sum_completeness/_proof|L187's proof]]
 (tier 0) consumes the system for theta = log_2 3 as "every integer

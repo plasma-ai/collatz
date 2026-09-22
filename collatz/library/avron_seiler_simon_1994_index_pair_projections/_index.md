@@ -3,13 +3,12 @@ name: library/avron_seiler_simon_1994_index_pair_projections
 title: "Avron–Seiler–Simon (1994): the index of a pair of projections"
 desc: |
   J. Avron, R. Seiler and B. Simon (1994), J. Funct. Anal. 120, 220–237:
-  the Kato dual B = 1 − P − Q of A = P − Q, with A² + B² = 1 and
+  the Kato dual B = 1 − P − Q of A = P − Q with A² + B² = 1 and
   AB + BA = 0 (Theorem 2.1); the index of a Fredholm pair of projections
-  (Section 3, Proposition 3.1, Theorem 3.3); and tr((P − Q)^{2n+1}) =
-  index(P, Q), an integer, for P − Q in the trace ideal I_{2n+1}
-  (Theorem 4.1, page 227), the "ASS relative index" L66's
-  aadic_duality_orbit_transport lead names. Open-archive PDF held, a
-  scan without a text layer; unread.
+  (Section 3); and tr((P − Q)^{2n+1}) = index(P, Q), an integer, for
+  P − Q in the trace ideal I_{2n+1} (Theorem 4.1), the "ASS relative
+  index" L66's aadic_duality_orbit_transport lead names. Scan held, no
+  text layer; pair index and Theorem 4.1 claims checked, proofs not read.
 tags: []
 sources: []
 created: 2026-09-22T11:41:29Z
@@ -51,80 +50,143 @@ any form reserved." and no license notice. Held as
 
 ## Digest and reading status
 
-The abstract, the introduction (pages 220–221), the section headings
-and the statements named below were read on the page images when the
-file was filed, to identify it and locate its results; nothing else was
-read. The abstract: the paper discusses pairs of self-adjoint
-projections P, Q with P − Q in the trace ideal I_{2n+1} and proves that
-for m ≥ n, tr((P − Q)^{2m+1}) = tr((P − Q)^{2n+1}) =
-dim(Ker Q ∩ Ran P) − dim(Ker P ∩ Ran Q) is an integer, and that a
-unitary V interchanging P and Q exists if and only if this integer is
-0. The introduction recalls that A² commutes with P and Q for
-A = P − Q (Dixmier, Kadison, Mackey), Kato's second operator
-B = 1 − P − Q with A² + B² = 1 (1.1), and the relation AB + BA = 0
-(1.2), found in the analysis of the quantum Hall effect and read as a
-signature of supersymmetry; it lays out the paper: Section 2 the
-algebra of (1.1)–(1.2) and a unitary V with VPV⁻¹ = Q, VQV⁻¹ = P when
-‖P − Q‖ < 1 (1.3); Section 3 the index of a pair of projections
-relative to the index of a Fredholm operator; Section 4 its relation to
-tr((P − Q)^{2n+1}), with relations to work of Connes; Section 5 pairs
-with Q = UPU⁻¹ and the formulas of Hörmander and Fedosov; Section 6 a
-non-self-adjoint result; an appendix on Fredholm operators. The typical
-example (page 221): on ℓ²(−∞, ∞), with P and Q the projections onto the
-sequences supported on n ≤ −1 and on n ≤ 0, tr(P − Q) = 1 and
-Q = UPU⁻¹ with U the left shift. As located on the page images:
-Theorem 2.1 (page 222): A² + B² = 1 and {A, B} ≡ AB + BA = 0;
-Corollary 2.2: (P − Q)² commutes with P and Q; Theorem 2.3 (page 223):
-for orthogonal projections with ‖P − Q‖ < 1 there is a unitary V with
-VPV⁻¹ = Q and VQV⁻¹ = P (2.7), namely V = sgn(B). Section 3 (page 224)
-calls the pair (P, Q) Fredholm when C ≡ QP, viewed as a map from Ran P
-to Ran Q, is Fredholm, and defines index(P, Q) as the index of C;
-Proposition 3.1 (page 224): (P, Q) is Fredholm if and only if 1 and −1
-are isolated points of spec(P − Q) and Ker(P − Q ∓ 1) are both finite
-dimensional, and then index(P, Q) = dim Ker(P − Q − 1) −
-dim Ker(P − Q + 1) (3.1); Proposition 3.2 (page 225): Fredholm if and
-only if P − Q = F + D with F, D self-adjoint, ‖D‖ < 1 and F of finite
-rank; Theorem 3.3 (page 226): a Fredholm pair admits a unitary V with
-VPV⁻¹ = Q, VQV⁻¹ = P if and only if index(P, Q) = 0; Theorem 3.4 (page
-226): index(Q, P) = −index(P, Q), invariance under a common unitary
-conjugation, and index(P, R) = index(P, Q) + index(Q, R) when (P, Q)
-and (Q, R) are Fredholm and Q − R or P − Q is compact, with an example
-(page 227) showing the compactness requirement is not superfluous.
-Theorem 4.1 (page 227): if P − Q ∈ I_{2n+1} then tr((P − Q)^{2n+1}) is
-an integer and equals index(P, Q), and tr((P − Q)^{2n+1}) =
-tr((P − Q)^{2m+1}) for m ≥ n (4.1); Theorem 4.2: the multiplicities
-m_λ = dim Ker(P − Q − λ) satisfy m_λ = m_{−λ} for λ ≠ ±1.
-Section 5 (page 228) defines index(P; U) = index(P, UPU⁻¹) for a
-projection P and a unitary U, states Proposition 5.1 (page 229),
-including index(P; Uⁿ) = n · index(P; U), and Theorem 5.2 (page 229):
-(P, U) is Fredholm if and only if PUP, as a map from PH to PH, is
-Fredholm, and index(P; U) = −index(PUP | PH → PH). The rest of Section
-5, Section 6 and the appendix were not read beyond their headings; the
-note added in proof (page 237) records that Kato had the
-anti-commutation relation of Theorem 2.1(2) in an unpublished 1971
-manuscript and names C. Davis's paper on the separation of two linear
-subspaces (Acta Sci. Math. Szeged 19 (1958)); the references (page 237)
-include Avron–Seiler–Simon on charge deficiency, Connes, Deift, Effros,
-Fedosov, Hörmander, Kato and Simon's *Trace Ideals*. These statements
-were located and read at statement level on the page images, not
-checked clause by clause against any consumer; no result page is
-extracted, and no proof was read.
+The paper studies two orthogonal projections P and Q on a Hilbert space
+through the difference A = P − Q and the operator B = 1 − P − Q, which it
+names the Kato dual of A. Its printed pages 220–237 are PDF pages 1–18
+(printed page = PDF page + 219). For this digest the abstract and
+introduction (pages 220–221) and the statements of Sections 2–6 and the
+appendix (pages 222–236) were read on the page images, and the statements
+the two consumers named below rest on were read clause by clause: the
+Section 3 definition of a Fredholm pair and Proposition 3.1 (page 224),
+the kernel and cokernel identifications (3.2a)–(3.2b) (page 225),
+Proposition 3.2 (page 225), Theorem 4.1 (page 227), the appendix's
+definition of a Fredholm operator (page 233) and the shift example
+(page 221).
+
+**What the paper proves.** Section 2 (pages 222–224): Theorem 2.1 gives
+A² + B² = 1, which the paper attributes to Kato, and the anticommutation
+AB + BA = 0, which it presents as new; Corollary 2.2 has (P − Q)²
+commuting with P and Q; Theorem 2.3 says that when ‖P − Q‖ < 1 the
+operator V = sgn(B) is a unitary with VPV⁻¹ = Q and VQV⁻¹ = P (2.7),
+sharpening Kato's unitary U with UQU⁻¹ = P. Section 3 (pages 224–227)
+defines the index of a pair: for orthogonal projections P, Q on a
+separable Hilbert space, the pair (P, Q) is Fredholm when QP, restricted
+to Ran P and regarded as a map into Ran Q, is a Fredholm operator, and
+the index of that operator is, in the paper's words, "the index of the
+pair, written index (P, Q)" (page 224). Proposition 3.1 characterizes
+Fredholm pairs: 1 and −1 are isolated in spec(P − Q), and the eigenspaces
+Ker(P − Q − 1) and Ker(P − Q + 1) are finite dimensional; then
+index(P, Q) = dim Ker(P − Q − 1) − dim Ker(P − Q + 1) (3.1). Its proof
+identifies the kernel of the restricted QP with Ran P ∩ Ker Q =
+Ker(P − Q − 1) (3.2a) and the orthogonal complement of its range inside
+Ran Q with Ran Q ∩ Ker P = Ker(P − Q + 1) (3.2b), the form of the index
+the abstract states. Proposition 3.2: the pair is Fredholm exactly when
+P − Q = F + D with F and D self-adjoint, F of finite rank and ‖D‖ < 1.
+Theorem 3.3 (page 226) extends Theorem 2.3: a Fredholm pair is
+interchanged by some unitary if and only if its index is 0. Theorem 3.4:
+index(Q, P) = −index(P, Q), invariance under conjugating both
+projections by one unitary, and additivity index(P, R) = index(P, Q) +
+index(Q, R) for Fredholm pairs (P, Q) and (Q, R) when P − Q or Q − R is
+compact; the two-by-two example on page 227 shows that the compactness
+hypothesis cannot be dropped. Section 4 (pages 227–228): Theorem 4.1
+takes self-adjoint projections with P − Q lying in some trace ideal
+I_{2n+1} and concludes that tr((P − Q)^{2n+1}) is an integer equal to
+index(P, Q), with tr((P − Q)^{2n+1}) = tr((P − Q)^{2m+1}) for every
+m ≥ n (4.1); Theorem 4.2 has the eigenvalue multiplicities of P − Q
+symmetric, m_λ = m_{−λ} for λ ≠ ±1. Page 228 gives two proofs of
+Theorem 4.1, one through Lidskii's theorem and the symmetry of Theorem
+4.2, one through a commutator identity (4.2) that makes the odd traces
+stabilize; neither was checked here. Section 5 (pages 228–231) sets
+Q = UPU⁻¹ for a unitary U and writes index(P; U) for index(P, UPU⁻¹);
+Proposition 5.1 (page 229) gives additivity in U, conjugation invariance
+and index(P; Uⁿ) = n · index(P; U); Theorem 5.2 (page 229) has (P, U)
+Fredholm exactly when the compression PUP is Fredholm on Ran P, with
+index(P; U) = −index(PUP on Ran P) = index(PU⁻¹P on Ran P); Theorem 5.3
+(page 230) expresses index(P; U) as tr((P − UPU⁻¹)^{2n+1}) and as
+tr(([P, U]U*)^{2n+1}) when the commutator [P, U] lies in I_{2n+1}, and
+as a difference of two traces of compressions under I_n hypotheses, which
+a remark on page 231 ties to formulas of Hörmander and Fedosov and to a
+special case proved by Connes. Section 6 (pages 231–232), Theorem 6.1,
+drops self-adjointness: for arbitrary projections on a separable Hilbert
+space with P − Q ∈ I_{2n+1}, the pair is Fredholm and the stabilized odd
+trace is again index(P, Q). The appendix (pages 232–236) collects the
+Fredholm theory used, from the definition on page 233 (a closed operator
+with closed range and finite-dimensional kernel and range complement,
+index(T) = dim Ker T − dim (Ran T)^⊥) through Theorem A.4, Corollary A.5,
+Theorem A.6 with its algebraic-multiplicity index formula (A.1)–(A.2),
+Theorem A.7 (index of a product, (A.3)) and Lemmas A.8–A.9. Page 237
+carries the acknowledgments, a note added in proof recording that Kato
+had the anticommutation relation of Theorem 2.1(2) in an unpublished
+1971 manuscript and pointing to C. Davis's 1958 paper on the separation
+of two subspaces, and ten references, among them Effros's integrality of
+tr(P − Q) for trace-class P − Q, Kato's 1955 report and 1966 book, and
+Simon's *Trace Ideals*.
+
+**Conventions that matter to the consumers.** Projections are orthogonal
+(self-adjoint) throughout Sections 2–5, and the Section 3 definition asks
+for a separable Hilbert space. Every trace in the paper is the ordinary
+trace of a trace-class operator, and I_p is the trace ideal of the
+paper's reference [10]; the print never says Schatten class. The index is
+signed so that vectors of Ran P annihilated by Q count positively and
+vectors of Ran Q annihilated by P count negatively. The introduction's
+example (page 221) fixes this sign on ℓ²(Z): with Ran P the sequences
+vanishing at every n ≤ −1 and Ran Q the sequences vanishing at every
+n ≤ 0, P − Q is the projection onto the n = 0 coordinate, tr(P − Q) = 1,
+and Q = UPU⁻¹ for the left shift U. When P and Q commute, P − Q is
+diagonal in a common eigenbasis with entries 1, 0 and −1, so by
+Proposition 3.1 the pair is Fredholm exactly when both eigenspaces at ±1
+are finite dimensional, and when it is not, Theorem 4.1 is unavailable
+as well: an operator with infinitely many eigenvalues of modulus one is
+not compact and so lies in no I_{2n+1}.
 
 **Hooks.**
 [[research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|L66's aadic_duality_orbit_transport lead]]
-lists the paper's DOI among its sources and names the "ASS relative
-index" of the positivity projection P_+ against a projection in the
-profinite C*-diagonal, which its own tier-0 argument finds undefined
-because the pair is not Fredholm; the L586 verification record
-re-derives that step. Neither cites a numbered statement of the paper,
-and no page consumes one. No subject guide covers operator theory; on
-the shelves the card sits with the lead's other operator-algebra
-sources, [[library/mori_2025_collatz_operators/_index|Mori (2025)]] and
+lists the paper's DOI among its sources and uses the pair index twice in
+its own tier-0 argument, both times by the notion rather than by a
+numbered statement. In its centrality paragraph it says that a
+Fredholm-pair index of the positivity projection P_+ against a projection
+commuting with it, when defined at all, is a bare difference of two
+diagonal counts: that is (3.1) read for commuting projections, whose two
+eigenspaces at ±1 are spanned by basis vectors. In its paragraph on the
+four failed receptions it says that the "ASS relative index" of P_+
+against a projection Q of the profinite C*-diagonal is undefined, because
+such a Q is periodic on the integer basis and the kernel or cokernel of
+the pair is therefore infinite, and that P_+ − Q has infinitely many
+diagonal entries of modulus one, so no Schatten-ideal regularization
+exists either: the first clause is the Section 3 definition with
+(3.2a)–(3.2b), the second is the failure of Theorem 4.1's hypothesis
+P − Q ∈ I_{2n+1}. Both uses agree with the print.
+[[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|The L586 verification record]]
+re-derives the second step under its Subject A claim A4 (a
+profinite-diagonal Q has periodic support, so the pair is not Fredholm
+and P_+ − Q is not compact) and restates the first under claim A1 (a
+defined relative index against a commuting projection has only
+block-dimension content); both agree with the print. Two differences of
+wording are recorded here as facts about the records, and neither
+consumer is changed: the paper calls the invariant the index of the pair,
+index(P, Q), and never "relative index", the consumers' term; and the
+paper says trace ideal I_{2n+1} where the lead says Schatten ideal. One
+sign to keep in view when the lead is read beside the paper: the lead
+computes indices of compressions P_+ w P_+ directly, and Theorem 5.2
+relates such a compression index to the pair index with a sign change,
+index(P; U) = −index(PUP on Ran P); the lead does not cite the theorem,
+and no comparison arises. No claim consumes a statement of this paper;
+the two uses above frame a research argument and its review. No subject
+guide covers operator theory; on the shelves the card sits with the
+lead's other operator-algebra sources,
+[[library/mori_2025_collatz_operators/_index|Mori (2025)]] and
 [[library/juschenko_monod_2013_cantor_systems_amenable/_index|Juschenko–Monod (2013)]],
-which have no guide row either. Prospective: no page consumes any
-statement of this paper.
+which have no guide row either.
 
-**Read status: unread.** The abstract, the introduction and the section
-and theorem headings were read on the page images to identify the file
-and locate its results; no statement was checked clause by clause, no
-proof was read, and this card extracts no result.
+**Read status: claims checked** for the Section 3 definition of a
+Fredholm pair and Proposition 3.1 with (3.1) (page 224), the
+identifications (3.2a)–(3.2b) (page 225), Proposition 3.2 (page 225),
+Theorem 4.1 (page 227), the appendix's definition of a Fredholm operator
+(page 233) and the shift example (page 221), each read clause by clause
+on the page images and compared with the two consumers named above,
+which agree with the print. Theorems 2.1, 2.3, 3.3, 3.4, 4.2, 5.1–5.3
+and 6.1 and the appendix's other statements were read at statement level
+to frame these and are consumed nowhere, so they carry no grade. No
+proof was verified: pages 222–236 print the proofs, and none was
+compared with its statement, so no proof grade applies. This card
+extracts no result page.
