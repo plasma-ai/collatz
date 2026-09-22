@@ -296,3 +296,6 @@ receipts establish observed behavior on their identified subjects; they do not
 grant mathematical tiers or certify every possible research judgment. Broaden
 coverage when a concrete unresolved concern calls for it, rather than running
 every station, model and failure combination.
+
+A campaign launched after this acceptance follows [[captain]], which repeats the
+applicable checks at the launch tip before its first paid node.

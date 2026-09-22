@@ -302,6 +302,9 @@ Reconcile accrued campaign spend, useful partial files, pending directives, and
 input changes before either operation. `--clean` on continuation discards
 uncommitted project files; it is not a routine recovery flag.
 
+[[captain]] applies these controls to an unattended campaign: the budget-landing
+forms, the explicit cap on every continuation, and the stop and kill rules.
+
 Repair a broken environment before widening a restart. Verify real advancing
 work on a small authorized assignment and watch the first complete iteration. Do
 not bypass a paused ancestor's launch latch to stage a canary. For template

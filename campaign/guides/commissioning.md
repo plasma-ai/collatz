@@ -496,7 +496,8 @@ no swap in use (`sysctl vm.swapusage`), no `lean` or `lake` process
 Python interpreters (`pgrep -x 'python3(\.[0-9]+)?'`). A reading past any
 threshold refuses the launch until its cause is found. While a paid node runs,
 no Lean build outside the node starts anywhere on the host, in any checkout or
-clone; the node's own commit hooks run the capped gate (`lean/README.md`).
+clone, except a merge validation under the one-compile rule of [[captain]] "Lean
+and memory"; the node's own commit hooks run the capped gate (`lean/README.md`).
 
 With supervision ready, start and observe the node:
 

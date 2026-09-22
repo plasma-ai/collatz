@@ -201,7 +201,9 @@ swap in use (`sysctl vm.swapusage`), no `lean` or `lake` process
 (`pgrep -x lean`, `pgrep -x lake`; `pgrep -x` matches the executable name, and
 this `pgrep` has no `-c`, so count with `wc -l`), and fewer than 1,000 processes
 in all (`ps -e | wc -l`). Two Lean builds never run at once on the host, and no
-Lean build outside a paid node starts while that node runs.
+Lean build outside a paid node starts while that node runs, except a merge
+validation under the one-compile rule of `campaign/guides/captain.md` "Lean and
+memory".
 
 `scripts/gate.sh` runs the build and audit in place and additionally checks that
 the audit self-test stamp matches the audited surface. The root

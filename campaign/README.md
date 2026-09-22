@@ -37,6 +37,7 @@ to integrate a useful result.
 | Change station behavior or a deployed node               | [Templates](guides/templates.md).                                            |
 | Validate a settled configuration before substantial work | [Readiness](guides/readiness.md).                                            |
 | Commission or grade a warranted independent audit        | [Verification](guides/verification.md).                                      |
+| Operate an unattended campaign from a fresh clone        | [Captain](guides/captain.md).                                                |
 
 The [guides](guides/_index.md) are a reference wiki; the station sources own
 deployed behavior. Shared research guidance lives in root [AGENTS](../AGENTS.md)

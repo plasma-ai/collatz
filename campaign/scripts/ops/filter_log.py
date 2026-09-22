@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""Rewrite machine paths, the committer address and the account name in a
+captured log in place (campaign/guides/captain.md "Records and closeout",
+hygiene).
+
+Tool-written JSON receipts are kept as the tool wrote them; only hand-captured
+logs and stdout/stderr captures pass through here. The path rules run first,
+the longest path first, so that a plan folder under the clone becomes `<plan>`
+before the clone rule reaches it and the clone becomes `<clone>` before the
+home directory becomes `~`; the other-worktree rule follows the path rules,
+and the home, committer and account rules come last.
+
+Nothing machine-specific is written into this file: every pattern is derived
+from the arguments and the environment. The home directory comes from
+`os.path.expanduser`; the login account token is the home directory's last
+component; the committer address is read from the clone's git config; the
+clone, plan folder and working checkout come from `--clone`, `--plan` and
+`--repo` or the environment variables `RUN_CLONE`, `RUN_PLAN` and `RUN_REPO`.
+An empty value means the rule does not apply: without a clone path no clone
+or committer rule applies, without a plan path no plan rule applies, and the
+working checkout is optional.
+
+Any other directory beside the clone (another checkout under the clone's
+parent directory, such as a process-table row of another campaign's node
+would carry) becomes `<other worktree>`: the pattern is the clone's parent
+directory followed by one path component, derived from the clone path given,
+never written here. The rule is skipped when the clone sits directly under
+the home directory, whose other children are the account's own folders and
+not checkouts.
+
+Usage: filter_log.py [--clone <path>] [--plan <path>] [--repo <path>] <file> [<file>...]
+"""
+import os
+import re
+import subprocess
+import sys
+
+HOME = os.path.expanduser('~')
+ACCOUNT = os.path.basename(HOME)
+
+args = sys.argv[1:]
+clone = os.environ.get('RUN_CLONE', '')
+plan = os.environ.get('RUN_PLAN', '')
+repo = os.environ.get('RUN_REPO', '')
+while args[:1] in (['--clone'], ['--plan'], ['--repo']):
+    if args[0] == '--clone':
+        clone = args[1]
+    elif args[0] == '--plan':
+        plan = args[1]
+    else:
+        repo = args[1]
+    args = args[2:]
+
+PATHS = []
+committer = ''
+other_worktree = None
+if clone:
+    clone = os.path.abspath(clone.rstrip('/'))
+    PATHS.append((clone, '<clone>'))
+    committer = subprocess.run(['git', '-C', clone, 'config', 'user.email'],
+                               capture_output=True, text=True).stdout.strip()
+    # Any other checkout beside the clone: the pattern is derived from the
+    # clone's parent directory; the clone itself is replaced by the path rules
+    # first. Skipped for a clone directly under the home directory.
+    if os.path.dirname(clone) != HOME:
+        other_worktree = re.compile(re.escape(os.path.dirname(clone) + '/') + r'[^/\s"\']+')
+if plan:
+    PATHS.append((os.path.abspath(plan.rstrip('/')), '<plan>'))
+if repo:
+    PATHS.append((os.path.abspath(repo.rstrip('/')), '<repo>'))
+# The longest path first, so a folder nested under another is named before
+# the enclosing rule reaches it.
+PATHS.sort(key=lambda sub: len(sub[0]), reverse=True)
+TAIL = [(HOME, '~')]
+if committer:
+    TAIL.append((committer, '<committer address>'))
+# `ls -la` and `ps` captures carry the login account name bare; after the
+# path rules above, any occurrence left is that token.
+TAIL.append((ACCOUNT, '<account>'))
+
+for path in args:
+    # A caller may pass an optional product or an unmatched glob; skip it.
+    if not os.path.isfile(path):
+        print(f"{path.rsplit('/', 1)[-1]}: not a file, skipped")
+        continue
+    with open(path, 'rb') as fh:
+        data = fh.read()
+    text = data.decode('utf-8', errors='surrogateescape')
+    hits = {}
+    for old, new in PATHS:
+        n = text.count(old)
+        if n:
+            hits[new] = n
+            text = text.replace(old, new)
+    if other_worktree is not None:
+        text, n = other_worktree.subn('<other worktree>', text)
+        if n:
+            hits['<other worktree>'] = n
+    for old, new in TAIL:
+        n = text.count(old)
+        if n:
+            hits[new] = n
+            text = text.replace(old, new)
+    with open(path, 'wb') as fh:
+        fh.write(text.encode('utf-8', errors='surrogateescape'))
+    print(f"{path.rsplit('/', 1)[-1]}: {hits if hits else 'no machine path found'}")

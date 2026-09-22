@@ -4,7 +4,8 @@ These instructions apply to operating or maintaining this repository's optional
 Fractal integration. Read root [AGENTS](../AGENTS.md) and
 [corpus anatomy](../wiki/anatomy.md) for the shared rules. For a launch, read
 [commissioning](guides/commissioning.md), [operations](guides/operations.md),
-and [runtime](guides/runtime.md). Read [templates](guides/templates.md) when
+and [runtime](guides/runtime.md); for an unattended campaign,
+[captain](guides/captain.md). Read [templates](guides/templates.md) when
 changing a station; read the full
 [verification standard](../wiki/verification.md) and its
 [Fractal adapter](guides/verification.md) when commissioning, conducting, or
