@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T07:01:17Z
+updated: 2026-09-22T07:35:38Z
 ---
 
 # library
@@ -88,8 +88,17 @@ within-component normal form. Nothing else in the book is carded.
 a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
 Shallit; PDF dated 30 July 2020) on the project published as
 Baranwal–Schaeffer–Shallit (2021) and as Baranwal's MMath thesis of the
-same title; neither the paper nor the thesis is held. Author's file held;
-unread.
+same title, held and carded separately; the paper is not held. Author's
+file held; unread.
+
+[[library/baranwal_2020_ostrowski_decision_algorithms_thesis/_index|baranwal_2020_ostrowski_decision_algorithms_thesis/]]: Aseem Raj Baranwal, *Decision Algorithms for Ostrowski-Automatic
+Sequences*, MMath thesis, University of Waterloo, 2020:
+Ostrowski-automatic sequences, an automaton recognizing addition in a
+generalized Ostrowski numeration system (Theorems 2.1 and 2.2), a
+Walnut implementation for quadratic irrationals, and applications to
+repetition thresholds, rich words, antisquares and Lucas words; the
+deposited thesis on the project of the held slide deck and the 2021
+paper. UWSpace PDF held; unread.
 
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
 sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142

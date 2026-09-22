@@ -23,10 +23,12 @@ updated: 2026-09-05T00:54:50Z
 ## Source
 
 No source file is held. The citation and access limitations are recorded below.
-The first author's slide deck of the same title as his thesis is held and
-carded at
+The first author's MMath thesis, *Decision Algorithms for
+Ostrowski-Automatic Sequences* (Waterloo, 2020), is held and carded at
+[[library/baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
+and his slide deck of the same title at
 [[library/baranwal_2020_ostrowski_decision_algorithms_slides/_index|Baranwal (2020, slides)]];
-it is neither the paper nor the thesis, and neither of those is held.
+neither is the paper, which is not held.
 
 ## Digest and reading status
 
@@ -43,8 +45,9 @@ for the quadratic adder, hieronymi_2021 for the Sturmian decidability
 layer); its hooks are the bundle's, prospective -- the same
 corner-word regularity and survivor-automaton growth-law doors the
 two held cards above link, with no page consuming any member.
-Baranwal's openly hosted MMath thesis *Decision algorithms
-for Ostrowski-automatic sequences* (Waterloo, 2020) covers the same
-material and is the open surrogate should a held copy be needed.
+Baranwal's MMath thesis *Decision Algorithms for
+Ostrowski-Automatic Sequences* (Waterloo, 2020), held and carded at
+[[library/baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
+covers the same material and is the open surrogate.
 
 Read status: unread — no file held (Elsevier paywall, no arXiv version) and no consumer; the Ostrowski-automatic sequence definitions, generalized adder and decision procedures are bundle hooks for the same L229 and L68 doors as the two held Ostrowski cards, consumed by no page; nothing has been read against any text.
