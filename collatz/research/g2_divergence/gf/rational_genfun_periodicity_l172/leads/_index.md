@@ -12,7 +12,7 @@ desc: |-
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-09-22T18:42:35Z
 ---
 
 # research/g2_divergence/gf/rational_genfun_periodicity_l172/leads
@@ -53,7 +53,7 @@ rational (van der Poorten-Shparlinski 1996, quoted as Thm 1.2 in
 Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
 door's iff chain gains a holonomic leg with no new gate, radius
 exactly 1, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
-the D2 stratum. All four sources held nowhere.
+the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
 
 ***
 

@@ -4,12 +4,12 @@ title: "SATZ: the p-adic and Archimedean linear independence measure"
 desc: |
   The SATZ (pages 200-201): for q = r/s, |r| > 1, and points alpha_i
   with no ratio a power of q, a p-adic or Archimedean linear
-  independence measure under the window
+  independence measure |L|_p > Lambda H^(-delta(p)-theta-epsilon) for
+  integer linear forms L in f(0) and the derivatives f^(tau)(alpha_j),
+  tau <= sigma, under the window
   gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-  read on page 200; the page-201 conclusion is held, not checked here:
-  consumers record it at sigma = 0 for f(0) and the f(alpha_i); its
-  extension to the derivatives f^{(s)}(alpha_i), s <= sigma, is this
-  card's unverified reading of the abstract and Skolem's statement.
+  read on page 200 and the conclusion on page 201 of the held scan,
+  clause by clause; proof not read.
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
@@ -37,21 +37,34 @@ p = ∞ and
             = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
 The statement continues on page 201 (PDF page 4 of the held scan),
-located there when the file was filed and not checked clause by clause
-here. By the consumers' record
+read there clause by clause on the page image (translated):
+
+    with δ(∞) = 0 and δ(p) = 1 for p prime. Let
+
+    (3)  L = h_0 f(0) + Σ_{τ=0}^{σ} Σ_{j=1}^{l} h_{τ,j} f^{(τ)}(α_j)
+
+    be a linear form in the values f(0), f^{(τ)}(α_j) with rational
+    integer coefficients h_0, h_{τ,j}, not all zero. Then: for every
+    ε > 0 there is an effectively computable positive constant
+    Λ = Λ(q, p, α_1, …, α_l, l, σ, ε) such that, with
+
+    θ = θ(l, σ, γ) = (2l(σ + 1) − 1 + √(1 + 4l²(σ + 1)²)) /
+                     (2 − γ(2l(σ + 1) + 1 + √(1 + 4l²(σ + 1)²)))
+
+    and H = max{|h_0|, |h_{τ,j}|},
+
+    |L|_p > Λ H^{−δ(p) − θ − ε}.
+
+A Bemerkung on page 201 notes that (2) gives |q|_p > 1, so f (display
+(1)) converges in Q_p. The consumers' record
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]], page-image check at σ = 0;
-[[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]):
-δ(p) = 1 for p prime, and the conclusion is a linear independence
-measure |L|_p > Λ · H^{−δ(p) − θ − ε} for integer linear forms L in
-the values — recorded at σ = 0 for f(0) = 1 and the f(α_i) — with
-θ = θ(l, σ, γ) = (2l(σ + 1) − 1 + √(1 + 4l²(σ + 1)²)) /
-(2 − γ(2l(σ + 1) + 1 + √(1 + 4l²(σ + 1)²))) and an effective Λ. That
-the values at general σ are f(0) and f^{(s)}(α_i), i ≤ l, s ≤ σ, in
-Q_p (or R for p = ∞), is this card's reading of the abstract ("values
-of f and its derivatives … both in the archimedian and p-adic case"),
-Skolem's statement on page 199 and the parameter σ, not a consumer's
-record. None of these clauses is checked on this card.
+[[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]])
+— δ(p) = 1 for p prime, the measure |L|_p > Λ · H^{−δ(p) − θ − ε} at
+σ = 0 for f(0) = 1 and the f(α_i), and the exponent θ(l, σ, γ) as
+displayed — agrees with the print clause by clause. That the values at
+general σ are f(0) and f^{(τ)}(α_j), j ≤ l, τ ≤ σ, in Q_p (or R for
+p = ∞), is read from (3) itself.
 
 Values of the window evaluated from (2): Γ(1, 0) = (3 − √5)/2 and
 Γ(2, 0) = (5 − √17)/4, the two instances the corpus uses. The formula
@@ -63,9 +76,11 @@ uses.
 
 ## Proof and use
 
-**Read status: unread (hypotheses checked on page 200 only); proof not
-read.** The proof occupies pages 201–212 of the held scan; nothing
-past page 200 was checked here.
+**Read status: claims checked; proof not read.** The hypotheses were
+checked on the page image of page 200 and the conclusion, with δ(p),
+(3), Λ, θ and H, on the page image of page 201 (PDF page 4 of the held
+scan). The proof occupies pages 201–212 of the held scan and was not
+read.
 
 The corpus uses the SATZ at σ = 0 (values only) and p = 2 with
 q = 3^c/2^{c+h} on the divergence corridor 3^c > 2^{c+h}, so h(q) = 3^c,

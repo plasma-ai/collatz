@@ -73,6 +73,7 @@ in Proposition 2.1.11 (page 46), and the balanced non-mechanical word
 [[library/morse_hedlund_1940_sturmian_trajectories/theorem_3_3|the 1940 card]]).
 Cautions: Lothaire's "Sturmian" is the modern aperiodic sense, whereas
 Morse–Hedlund's "Sturmian" is balanced; the theorem is for one-sided
-infinite words; the direction (ii) ⇒ (i) rests on the unheld Theorem
-1.3.13, the complexity theorem whose primary form is Theorem 7.4 on
+infinite words; the direction (ii) ⇒ (i) rests on Theorem 1.3.13, held
+in the chapter 1 file and unread, the complexity theorem whose primary
+form is Theorem 7.4 on
 [[library/morse_hedlund_1938_symbolic_dynamics/theorem_7_4|the 1938 card]].

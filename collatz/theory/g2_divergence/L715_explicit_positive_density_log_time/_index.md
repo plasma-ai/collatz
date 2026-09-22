@@ -107,6 +107,13 @@ two constant-equality hypotheses explicit. The assessment and its exact inputs
 are retained, together with the record of the non-author clean-checkout gate
 run on the repository revision that landed the native fidelity files.
 
+The paper's version 2.1 (September 6, 2026), now the file held on the source
+card, was read against every statement this card and the fidelity record
+attribute to version 2, and
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison|the retained comparison]]
+finds each of them unchanged in 2.1, an author reading that changes no
+standing.
+
 **Verification.** From the repository's `lean/` directory, run `lake build`
 and `lake exe audit --check`; `collatz gate --lean` runs the complete repository
 battery from its root. Inspect the source-defined `Collatz.L715.statement`

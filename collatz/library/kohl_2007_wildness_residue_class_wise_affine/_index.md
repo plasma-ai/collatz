@@ -96,18 +96,17 @@ gives μ_img ≤ 1, surjective μ_img ≥ 1, bijective μ_img = 1); Lemmas
 2.7–2.8 (pages 325–326) on non-injective mappings and the growth of
 μ_img under composition; and Theorem 2.9 (page 326): if a
 residue-class-wise affine mapping f is surjective but not injective,
-then f is wild, proved by contradiction from the image density. Table
-1 (page 327) gives, for the combinations not injective and not
-surjective, injective and not surjective, and bijective, a tame and a
-wild example each (the bijective wild example is Collatz's original
-permutation 2n/3, (4n − 1)/3, (4n + 1)/3 on the classes mod 3), and
-records that a tame not-injective, surjective mapping does not exist
-by Theorem 2.9; the references (pages 327–328) include Furstenberg,
-Keller, Lagarias (1985 and the annotated bibliography), Levy,
-Venturini and Wirsching's 1996 Habilitationsschrift. These statements
-were located and read at statement level, not checked clause by clause
-against any consumer; no result page is extracted, and no proof was
-read.
+then f is wild. Table 1 (page 327) gives, for the combinations not
+injective and not surjective, injective and not surjective, and
+bijective, a tame and a wild example each (the bijective wild example
+is Collatz's original permutation 2n/3, (4n − 1)/3, (4n + 1)/3 on the
+classes mod 3), and records that a tame not-injective, surjective
+mapping does not exist by Theorem 2.9; the references (pages 327–328)
+include Furstenberg, Keller, Lagarias (1985 and the annotated
+bibliography), Levy, Venturini and Wirsching's 1996
+Habilitationsschrift. These statements were located and read at
+statement level, not checked clause by clause against any consumer;
+no result page is extracted, and no proof was read.
 
 **Hooks.**
 [[research/models_computation/threshold_boundary_resolved_l141/leads/tame_wild_dichotomy/_index|L141's tame_wild_dichotomy lead]]

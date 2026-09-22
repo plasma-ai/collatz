@@ -74,7 +74,8 @@ and no result page is extracted.
 **Hooks.**
 [[research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
 lists the paper as its item T2, carried through Zudilin's attribution,
-with the primary text unfetched as its debt D1 (low priority, because the
+held on this card as the Göttingen scan and unread for that lead, whose
+debt D1 now names Bundschuh 1974 alone (low priority, because the
 re-proof uses the same construction);
 [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
 records Zudilin's construction as credited to Tschakaloff 1919 and

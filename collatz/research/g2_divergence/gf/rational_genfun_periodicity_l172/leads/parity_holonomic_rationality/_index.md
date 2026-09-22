@@ -8,7 +8,7 @@ desc: |-
   Bell-Chen 2017); pi_n has {0,1} coefficients, so the probe
   door's iff chain gains a holonomic leg with no new gate, radius
   exactly 1, no D2 split. Carlson 1921 scopes mt2's Rubel gate to
-  the D2 stratum. All four sources held nowhere.
+  the D2 stratum. Only van der Poorten-Shparlinski 1996 is held.
 tags: []
 sources: []
 status: open
@@ -103,11 +103,11 @@ cap, which locates its dead adelic route against the mt1 target
 named as a Polya-Carlson/Szego analog below radius 1]], and L180
 with [[research/g2_divergence/gf/pinning_package_l180/doors/mt1_below_radius_one_criterion/_index|its
 mt1 door, whose named theorem target carries the same analog
-below radius 1]] -- with no citation held: none of Szego 1922, van
-der Poorten-Shparlinski 1996, Bell-Chen 2017, or Carlson 1921 is
-recorded anywhere on the shelves. van der Poorten-Shparlinski 1996 is
-now held ([[library/vdp_shparlinski_1996_glasgow/_index|card]]); the
-other three remain unheld. The closest holding is
+below radius 1]] -- with one citation held: van der
+Poorten-Shparlinski 1996 is held
+([[library/vdp_shparlinski_1996_glasgow/_index|card]]), and none of
+Szego 1922, Bell-Chen 2017, or Carlson 1921 is recorded anywhere on
+the shelves. The closest holding is
 [[library/bell_miles_ward_2013_polya_carlson_dichotomy/_index|the analytic shelf's
 Bell-Miles-Ward card, the shelf's specimen of pushing the
 Polya-Carlson dichotomy beyond its classical home, hooked
@@ -127,7 +127,8 @@ the mt2 door's recorded gate, partial result, and D2 fence; the
 claim's Lemma A and growth-free steps
 ([_proof.md](../../../../../../theory/g2_divergence/gf/L172_rational_genfun_periodicity/_proof.md)); L180's wall theorems at their
 recorded standing. The four literature sources are tier-0 context --
-cited in prose above, held nowhere, consumed by nothing.
+cited in prose above, consumed by nothing; van der Poorten-Shparlinski
+1996 is held on its card, the other three are held nowhere.
 
 **What would upgrade it.** Mint the parity-series iff-chain row --
 the probe door's named first increment -- with the holonomic leg

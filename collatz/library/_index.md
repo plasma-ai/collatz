@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T12:12:11Z
+updated: 2026-09-22T18:08:10Z
 ---
 
 # library
@@ -934,12 +934,12 @@ super-approximation theorem for square-free moduli.
 [[library/serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
 
 [[library/shorey_1980_greatest_prime_factor/_index|shorey_1980_greatest_prime_factor/]]: Shorey (1980), Acta Arith. 36, 21–25: an effective Theorem (page 21) on
-the equation w z^m = f(x, y) for a binary form f with two distinct roots,
-and its Corollary (page 22), a lower bound on the greatest prime factor
-of ax^m + by^n that grows with m for fixed a, b, n, by Gelfond–Baker
-theory; cited by L372's P2 citation audit and L526's mixed-exponent
-quantifier wall for exactly that fixed-n dependence. Journal scan held
-(three landscape pages of two printed pages each, no text layer); unread.
+w z^m = f(x, y) for a binary form f with two distinct roots, and its
+Corollary (page 22), P[ax^m + by^n] ≫_{a,b,n} ((log m)(log log m))^{1/2}
+for |x| > 1, (ax, by) = 1 and m > e^e, by Gelfond–Baker theory; cited by
+L372's P2 citation audit and L526's mixed-exponent quantifier wall for
+its fixed-n dependence. Journal scan held (no text layer); Corollary
+claims checked, proof not read.
 
 [[library/shparlinski_2014_exponential_functions_prime_power/_index|shparlinski_2014_exponential_functions_prime_power/]]: I. E. Shparlinski (2014), J. Number Theory 143, 224–231: for fixed p
 and g coprime to p, upper bounds on the number of m in an

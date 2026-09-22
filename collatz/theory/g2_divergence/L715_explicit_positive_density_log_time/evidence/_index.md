@@ -4,12 +4,19 @@ desc: |
   Exact source inputs, independent statement checks and graded
   whole-statement fidelity evidence for L715.
 created: 2026-09-07T16:39:50Z
-updated: 2026-09-07T16:39:50Z
+updated: 2026-09-22T18:08:10Z
 ---
 
 # theory/g2_divergence/L715_explicit_positive_density_log_time/evidence
 
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|..]]
+
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison|mazur_v2_1_comparison]]: Author-recorded comparison of the held version 2.1 (September 6,
+2026) of Mazur's positive-density paper with every statement the
+source card, its result pages, the L715 claim card and the fidelity
+record attribute to version 2: theorem numbers, constants,
+hypotheses and pages. Every recorded statement holds in 2.1 at the
+recorded page; no standing changes.
 
 [[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/verify/_index|verify/]]: Independent whole-statement fidelity report and grading for L715,
 preserving the frozen subject and exact limits of the kernel checks.

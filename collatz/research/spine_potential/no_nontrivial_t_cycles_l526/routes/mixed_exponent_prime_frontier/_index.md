@@ -98,19 +98,23 @@ residue kill.
 
 | statement | source | status | effective? | fit | gap |
 | --- | --- | --- | --- | --- | --- |
-| P(a x^m + b y^n) >> log m at fixed a, b, n | Shorey 1980; Bugeaud 1998 improvement | proved | YES, constants depend on the FIXED a, b, n | fixed-K ray only | on 2^A - 3^K the exponent K grows with A; the constant's dependence on n = K destroys the uniform threshold |
+| P(a x^m + b y^n) >> ((log m)(log log m))^(1/2) at fixed a, b, n (Shorey 1980, Corollary); >> log m (Bugeaud 1998) | Shorey 1980, Corollary p. 22 (held scan, read); Bugeaud 1998 for the log m power (abstract only, not held) | proved (Shorey; statement read on the print, proof not read); Bugeaud's power stated in the abstract, unchecked | YES, constants depend on the FIXED a, b, n | fixed-K ray only | on 2^A - 3^K the exponent K grows with A; the constant's dependence on n = K destroys the uniform threshold |
 | P(u_n) > n exp(log n / (104 log log n)) | Stewart 2013 (Lucas/Lehmer) | proved | asymptotically effective in a fixed recurrence | fits 3^n - 2^n | mixed near-critical A != K pairs are not terms of one fixed Lucas/Lehmer recurrence |
 | five-term S-unit equations over {inf, 2, 3} | Bajpai-Bennett (2024; current preprint line) | proved under fixed coefficients and nondegeneracy | YES, computable height bounds | each separately fixed bounded quotient slice | the corridor's quotient moves; without a prior uniform quotient reduction the fixed-coefficient hypothesis is not met |
 
 The Shorey row's primary is held:
 [[library/shorey_1980_greatest_prime_factor/_index|the Shorey (1980)
-card holds the journal scan (no text layer), unread for this route
-beyond its Corollary]]. As read on the page image, the Corollary
+card holds the journal scan (no text layer), its Corollary claims
+checked against this row]]. As read on the page image, the Corollary
 (page 22) bounds P(a x^m + b y^n) below by an effectively computable
 constant depending only on a, b, n times sqrt((log m) log log m), for
-|x| > 1, (ax, by) = 1 and m > e^e; the row's log m power is the
-Bugeaud 1998 improvement, recorded from the note's abstract on the
-citation audit named above, and that note is not held.
+n > 1, a, b nonzero and all nonzero x, y, m with |x| > 1,
+(ax, by) = 1 and m > e^e; the paper prints no stronger power. The
+log m power is Bugeaud 1998's, recorded from the note's abstract on
+the citation audit named above; that note is not held and its
+statement is not checked. The row's fit and gap columns hold for
+either power: both bounds are stated with an effective constant
+depending on the fixed n (Bugeaud's per its abstract).
 
 `NO PUBLISHED FIT — nearest miss: Bugeaud's fixed-n
 greatest-prime-factor theorem — gap: its effective constant depends on

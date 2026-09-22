@@ -64,8 +64,9 @@ a later revision, whose first page prints "Date: September 6, 2026; version
 [mazur_2026_positive_density_log_time_v2_1.pdf](mazur_2026_positive_density_log_time_v2_1.pdf):
 186,494 bytes, SHA-256
 `a7e8a0ad049bc1de16d67be5cb5c3b5890f85ee231bb079f4289c657753fb64a`. The
-version 2 bytes that were read are not held, and the extracted statements
-below have not been re-read against version 2.1. The accompanying
+version 2 bytes that were read are not held; the extracted statements below
+were re-read against version 2.1 on 2026-09-22 (the "Version 2.1 read"
+paragraph below). The accompanying
 [formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
 and [version 2 artifact page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
 identify the formal source and its supplied evidence: the public source is
@@ -91,6 +92,36 @@ records Theorem 1.1 and its same-constant 10.48 consequence under the corpus's
 ordinary map. Its tier belongs to that adaptation; the library's read status
 does not become an independent proof verification merely because Lean code is
 available.
+
+**Version 2.1 read (2026-09-22).** The held version 2.1 file was read in full
+against every statement this card, its result pages, the native
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/_index|L715 claim]]
+and its fidelity record attribute to version 2; the statement-by-statement
+table is retained as
+[[theory/g2_divergence/L715_explicit_positive_density_log_time/evidence/mazur_v2_1_comparison|the version 2.1 comparison page]]
+beside that record, an author reading that changes no standing. Unchanged:
+Theorem 1.1 (page 1: the ordinary map (1.1), τ(n) with τ(1) = 0, the natural
+logarithm, and at least cX starts 1 ≤ n < X with τ(n) ≤ (523/50) log n for
+every integer X ≥ X0, with c and X0 from Section 8); Corollary 1.2 (page 1:
+262/25 = 10.48 with the same c and X0, from log n ≥ 0 and 523/50 < 262/25);
+Proposition 4.2 (page 5: b_0 ≥ 32^5, an odd M ≥ 16^{b_0} with 3 ∤ M,
+S(M) = 1 and z(M) > 0); Proposition 5.3 (page 7: display (5.4) with the
+factor (8/9) 3^m and the error 44 P C_2/m², and η = 9a/(16 · 3^m) in (5.5));
+Lemma 6.1 (page 8, display (6.1): X U_{n,X} ≤ P #S_{n,X} with
+S_{n,X} ⊂ [X, 32X)); Lemma 7.3 (pages 8–10: τ(x) ≤ (523/50) log x, with
+b_0 = 512^5, κ = 34881/10000 in (7.7) and κ(L + h) + 1 ≤ (523/50) L in
+(7.9)); every constant of the Section 8 recipe (pages 10–11, displays
+(8.1)–(8.6), Lemma 8.1's 2C/(3m^6), the caps K_j = 16 + ⌊j/100⌋ and the
+height recurrence E(j + 1) = E(j) + 17 + ⌊j/100⌋ + t(β(j))); the mass
+175/256 ≥ 2/3 of (8.8), the height bound (8.9), U_{n,X} ≥ 3/(8 · 2^m) in
+(8.10), and the proof of Theorem 1.1 assembled on page 13. Moved: nothing
+the records locate by page sits on another page in 2.1 (Lemma 6.1 is on
+page 8; the range 7–8 above covers the U_{n,X} definition on page 7).
+Changed: no recorded statement, constant, hypothesis or page differs. The
+first page prints the date line "September 6, 2026; version 2.1" and a
+generative-AI disclosure paragraph; the version 2 text is not held, so
+differences between the two versions outside the recorded statements cannot
+be listed. No discrepancy for review.
 
 ## Result and limits
 

@@ -22,9 +22,8 @@ reported as bounded-search results, never as proofs that no paper exists.
 
 - G. Rhin, *Approximants de Padé et mesures effectives
   d'irrationalité*, Séminaire de Théorie des Nombres, Paris 1985–86,
-  Progress in Mathematics 71 (1987), 155–164, Proposition p. 160.  The primary
-  is held in-tree at
-  `library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf`;
+  Progress in Mathematics 71 (1987), 155–164, Proposition p. 160.  The primary is held
+  in-tree at `library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf`;
   L328's live ledger statement derives the explicit all-\(q\) measure
   \[
   |\log_2 3-p/q|>1/(360q^{14.3})

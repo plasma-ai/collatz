@@ -93,8 +93,7 @@ and (Q, R) are Fredholm and Q − R or P − Q is compact, with an example
 Theorem 4.1 (page 227): if P − Q ∈ I_{2n+1} then tr((P − Q)^{2n+1}) is
 an integer and equals index(P, Q), and tr((P − Q)^{2n+1}) =
 tr((P − Q)^{2m+1}) for m ≥ n (4.1); Theorem 4.2: the multiplicities
-m_λ = dim Ker(P − Q − λ) satisfy m_λ = m_{−λ} for λ ≠ ±1; two proofs on
-page 228, the first through Lidskii's theorem and the Kato dual.
+m_λ = dim Ker(P − Q − λ) satisfy m_λ = m_{−λ} for λ ≠ ±1.
 Section 5 (page 228) defines index(P; U) = index(P, UPU⁻¹) for a
 projection P and a unitary U, states Proposition 5.1 (page 229),
 including index(P; Uⁿ) = n · index(P; U), and Theorem 5.2 (page 229):

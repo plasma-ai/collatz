@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-09-22T06:41:13Z
+updated: 2026-09-22T18:08:10Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -17,12 +17,12 @@ updated: 2026-09-22T06:41:13Z
 
 [[library/vaananen_wallisser_1989_tschakaloff_independence/satz|satz]]: The SATZ (pages 200-201): for q = r/s, |r| > 1, and points alpha_i
 with no ratio a power of q, a p-adic or Archimedean linear
-independence measure under the window
+independence measure |L|_p > Lambda H^(-delta(p)-theta-epsilon) for
+integer linear forms L in f(0) and the derivatives f^(tau)(alpha_j),
+tau <= sigma, under the window
 gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-read on page 200; the page-201 conclusion is held, not checked here:
-consumers record it at sigma = 0 for f(0) and the f(alpha_i); its
-extension to the derivatives f^{(s)}(alpha_i), s <= sigma, is this
-card's unverified reading of the abstract and Skolem's statement.
+read on page 200 and the conclusion on page 201 of the held scan,
+clause by clause; proof not read.
 
 [[library/vaananen_wallisser_1989_tschakaloff_independence/vaananen_wallisser_1989_tschakaloff_independence.pdf|vaananen_wallisser_1989_tschakaloff_independence.pdf]]: ...
 
@@ -62,12 +62,12 @@ read pages 200–201 of a scan with this SHA-256, so the held file is that
 scan. Springer's free first-page preview
 (`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`) carries
 article pages 199–200 as page images with an OCR layer that garbles the
-mathematics; the reading below is from its images. Held as
+mathematics; the reading of pages 199–200 below is from its images, and
+the reading of page 201 from the full scan's page image. Held as
 [vaananen_wallisser_1989_tschakaloff_independence_preview.pdf](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf):
 94,149 bytes, SHA-256
 `11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`.
-Springer's own article PDF is subscription content and is not held. The
-card remains unread.
+Springer's own article PDF is subscription content and is not held.
 
 ## Digest and reading status
 
@@ -97,15 +97,19 @@ or p = ∞; and condition (2),
        = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
 Its conclusion and the definition of δ(p) follow on page 201 (PDF page
-4 of the held scan), located there when the file was filed and not
-checked clause by clause here: the consumers record δ(p) = 1 for p
-prime, the conclusion as a linear independence measure
-|L|_p > Λ · H^{−δ(p)−θ−ε} (at σ = 0, for f(0) and the f(α_i)), and
-the exponent θ = θ(l, σ, γ) as transcribed on
-[[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]];
-that the measured values at general σ are f(0) and f^{(s)}(α_i),
-s ≤ σ, is read here from the abstract and Skolem's statement on
-page 199, not from a consumer.
+4 of the held scan), read there clause by clause on the page image
+against the consumers' record and transcribed on
+[[library/vaananen_wallisser_1989_tschakaloff_independence/satz|the SATZ page]]:
+δ(∞) = 0 and δ(p) = 1 for p prime; for the linear form (3)
+L = h_0 f(0) + Σ_{τ≤σ} Σ_{j≤l} h_{τ,j} f^{(τ)}(α_j) with rational
+integer coefficients not all zero and H = max{|h_0|, |h_{τ,j}|}, every
+ε > 0 has an effectively computable Λ = Λ(q, p, α_1, …, α_l, l, σ, ε)
+with |L|_p > Λ H^{−δ(p)−θ−ε}, where θ = θ(l, σ, γ) is the exponent
+[[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]
+transcribes. The consumers' record at σ = 0 (δ(p) = 1 for p prime, the
+same θ and the same measure for f(0) and the f(α_i)) agrees with the
+print, and that the measured values at general σ are f(0) and
+f^{(τ)}(α_j), τ ≤ σ, is read from (3) itself.
 For the corpus's parameters the window is Γ(1, 0) = (3 − √5)/2 and
 Γ(2, 0) = (5 − √17)/4, as the consumers compute; and with q = r/s,
 r = 3^c, s = 2^{c+h}, p = 2 and 3^c > 2^{c+h}, condition (2) reads
@@ -150,15 +154,16 @@ ramp lead's standing. The 1991 companion (J. Number Theory 39,
 that card is unread and carries the ramp lead's D = 1 transcription and
 the zbMATH review's statement.
 
-**Read status: unread.** The SATZ was not read whole: its hypothesis
-clauses through condition (2) were read clause by clause on the page
-image of page 200, and the title, abstract, display (1), the functional
-equation and Skolem's statement on page 199; the conclusion clause,
-the definition of δ(p) and the exponent θ on page 201 were located on
-the page image of the held scan when the file was filed but not checked
-clause by clause, and the proof on pages 201–212 was not read. Consumers
-of the conclusion rely on the ramp lead's page-image check, not on this
-card.
+**Read status: claims checked.** The SATZ was read whole on the page
+images: its hypothesis clauses through condition (2) on page 200, and
+the definition of δ(p), the linear form (3), the constant Λ, the
+exponent θ, the height H and the measure |L|_p > Λ H^{−δ(p)−θ−ε} on
+page 201 (PDF page 4 of the held scan), each clause compared with the
+consumers' record on
+[[library/vaananen_wallisser_1989_tschakaloff_independence/satz|the SATZ page]];
+the title, abstract, display (1), the functional equation and Skolem's
+statement were read on page 199. The proof on pages 201–212 was not
+read, and no proof of a consumed statement is verified here.
 
 ## Extracted result
 

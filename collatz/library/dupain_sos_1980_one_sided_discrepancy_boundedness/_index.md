@@ -66,9 +66,10 @@ read clause by clause, and no result page is extracted.
 **Hooks.**
 [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's walled kesten_timetable_discrepancy door]]
 names "Kesten/Dupain-Sos bounded-remainder discrepancy machinery" as the
-route it priced against the deep-horn timetable, records that this paper
-was not held when the door was written, and is walled, so no proof path
-consumes it. The Kesten half of that machinery is
+route it priced against the deep-horn timetable, cites this card as
+holding the paper as a journal scan, unread for that door, and is
+walled, so no proof path consumes it. The Kesten half of that
+machinery is
 [[library/kesten_1966_bounded_remainder/_index|Kesten (1966)]], the
 paper's reference [8], whose Theorem 4 is the characterization page 363
 recalls; the paper's reference [13] is the Ostrowski paper carded at

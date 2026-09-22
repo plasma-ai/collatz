@@ -109,13 +109,14 @@ and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
 bit is settleable without the then-unobtainable text (the 1991 print
 is now held; see the caution closing this paragraph): a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or one
-interlibrary scan (J. Number Theory 39 (1991) 225–236 / Result.
-Math. 50 (2007) 141–153). Import-target repoint, same school,
-superseding: SV 2007 states general K AND general place with the
-measure included, so the fetch obligation points there rather than
-at VW 1991 (a Springer wall in place of the Elsevier wall, which has
-since come down; see the caution closing this paragraph); the bridge
-is one fetch plus a hypothesis-fidelity check, zero new mathematics.
+interlibrary scan (Result. Math. 50 (2007) 141–153; the J. Number
+Theory 39 (1991) 225–236 scan is superseded by the held print).
+Import-target repoint, same school, superseding: SV 2007 states
+general K AND general place with the measure included, so the fetch
+obligation points there rather than at VW 1991 (a Springer wall in
+place of the Elsevier wall, which has since come down; see the
+caution closing this paragraph); the bridge is one fetch plus a
+hypothesis-fidelity check, zero new mathematics.
 Fetch status — PARTIALLY MET, review-level: SV 2007 is pinned exactly
 (O. Sankilampi, K. Väänänen, "On the values of Heine series at
 algebraic points", Result. Math. 50 (2007), 141–153, DOI

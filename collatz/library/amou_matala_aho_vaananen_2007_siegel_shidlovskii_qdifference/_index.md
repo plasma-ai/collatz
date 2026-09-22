@@ -52,14 +52,17 @@ type, and consumes no statement of it in any claim.
 
 **Hooks.**
 [[research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
-lists the paper as its item T5 and debt D2, unread and paywalled when the
-lead was written, the candidate whose secondary snippets attribute Archimedean
-and p-adic linear-independence measures.
+lists the paper as its item T5 and debt D2, held on this card and unread
+for that lead, with the secondary snippets' Archimedean and p-adic
+attribution of its linear-independence measure confirmed at statement level
+on the print (Theorem 5.1, pages 319–320), hypotheses and window unchecked
+there.
 [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's qdifference_window_correction lead]]
-first records it as paywalled and untranscribed, then retires debt D2 as
-negative: its retrieval update reports opening the primary and computing the
-window of Theorem 5.1 at the Tschakaloff parameters as too narrow to contain
-the exponent the lead needs. The
+records it as held on this card, unread there, paywalled and untranscribed
+when its shelf was written, and retires debt D2 as negative: its retrieval
+update reports opening the primary and computing the window of Theorem 5.1
+at the Tschakaloff parameters as too narrow to contain the exponent the lead
+needs. The
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|tschakaloff_ramp_seed_irrationality lead]]
 records the same computation as a retrieval delta, and its
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature page]]
