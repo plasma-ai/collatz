@@ -177,10 +177,11 @@ shelf,
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä
 2022]] the modern Yu-line bench that L591 does not substitute for this
 theorem; the series *p-adic logarithmic forms and group varieties*
-I–III, of which part III is carded at
-[[library/yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]], and
-Yu's Acta Math. 211 (2013) paper are later works. The author is not the
-Han Yu of arXiv:1811.11073, carded at
+I–III, carded at [[library/yu_1998_padic_logarithmic_forms_i/_index|Yu
+(1998)]], [[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu
+(1999)]] and [[library/yu_2007_padic_logarithmic_forms_iii/_index|Yu
+(2007)]], and Yu's Acta Math. 211 (2013) paper are later works. The
+author is not the Han Yu of arXiv:1811.11073, carded at
 [[library/yu_han_2021_tams_arxiv/_index|Han Yu (2021)]].
 
 **Read status: claims checked.** The contents page, pages 107–113

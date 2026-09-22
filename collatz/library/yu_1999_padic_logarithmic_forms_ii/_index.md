@@ -62,11 +62,12 @@ routes cite at theorem level, and
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/moved_corner_residue_pincer/_index|L528's moved_corner_residue_pincer route]]
 lists the series I–III beside Yu's 2013 Acta Math. constant in a
 theorem-level comparison of published constants, consuming nothing. Part I,
-J. reine angew. Math. 502 (1998), is not held. The 1989 Acta Arith. paper the
-corpus consumes through de Weger's tract is carded at
-[[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]];
-[[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes that
-theorem and nothing of this paper.
+J. reine angew. Math. 502 (1998), is carded and held at
+[[library/yu_1998_padic_logarithmic_forms_i/_index|Yu (1998)]], unread
+there. The 1989 Acta Arith. paper the corpus consumes through de Weger's
+tract is carded at [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu
+(1989)]]; [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]]
+consumes that theorem and nothing of this paper.
 
 **Read status: unread.** Only the first page was read, for the citation and
 the displayed consequence of Theorem 1; the theorem and its hypotheses were

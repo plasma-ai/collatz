@@ -381,7 +381,7 @@ composition, no anchor clock, no demand-rate frame).
 reconciled against L591's carriers).** The p-adic cap family this
 route consumes now has direct-source citable statements, located and
 cross-checked: (i) Yu's 2007 Main Theorem
-([[library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; unread card, no copy held]])
+([[library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; unread card, publisher's PDF held]])
 in rational form via two independently published
 transcriptions that agree exactly where they overlap —
 Palojärvi–Seppälä, Int. J. Number Theory 19 (2023), 261–291

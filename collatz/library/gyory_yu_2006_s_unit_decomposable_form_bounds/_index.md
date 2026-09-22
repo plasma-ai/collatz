@@ -69,7 +69,8 @@ held cards are
 and [[library/bajpai_bennett_2024_effective_sunit_equations/_index|Bajpai–Bennett (2024)]];
 the linear-forms shelf holds
 [[library/matveev_2000_linear_forms/_index|Matveev (2000)]] and Yu's p-adic
-series ([[library/yu_1999_padic_logarithmic_forms_ii/_index|part II]],
+series ([[library/yu_1998_padic_logarithmic_forms_i/_index|part I]],
+[[library/yu_1999_padic_logarithmic_forms_ii/_index|part II]],
 [[library/yu_2007_padic_logarithmic_forms_iii/_index|part III]]), and which
 of their results the introduction's references denote was not checked.
 

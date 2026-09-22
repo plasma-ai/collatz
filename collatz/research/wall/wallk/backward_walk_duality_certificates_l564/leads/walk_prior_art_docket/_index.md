@@ -89,9 +89,11 @@ hedge). The walk-death question is therefore prior art AS A QUESTION;
 the correction is folded into the neighboring
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_survival_reformulation/_index|walk_survival_reformulation]]
 lead, whose survival-census identity, basin framing, and equivalence
-packaging remain unfound in print. Banerji's primary text is
-UNVERIFIED-AT-SOURCE (paywalled): nothing here asserts what the paper
-PROVES, and any use beyond conjecture priority needs the paper itself.
+packaging remain unfound in print. Banerji's primary text is held on
+[[library/banerji_1996_some_properties_3n1_function/_index|its card]],
+unread there, and stays UNVERIFIED-AT-SOURCE: nothing here asserts what
+the paper PROVES, and any use beyond conjecture priority needs a read of
+the paper itself.
 
 **Citation obligations minted.** Any future filing that touches (i) the
 walk system cites Banerji 1996; (ii) the minima growth law cites
@@ -108,8 +110,9 @@ Bernstein–Lagarias sentence that their results "are not related to the
 3x+1 Conjecture in any immediate way" is a quotable fence for
 weighing conjugacy-flavored attacks.
 
-**What would sharpen it.** The Banerji primary (interlibrary/T&F); the
-Wirsching DM148 check on the held copy (the one completeness-neighbor
-check still owed above); and source confirmation of the far-side
-attribution details carried at hedge (Crandall 1978's endpoint-1
-display — cite no theorem number until read at source).
+**What would sharpen it.** A read of the Banerji primary, held on its
+card and unread there; the Wirsching DM148 check on the held copy (the
+one completeness-neighbor check still owed above); and source
+confirmation of the far-side attribution details carried at hedge
+(Crandall 1978's endpoint-1 display — cite no theorem number until read
+at source).

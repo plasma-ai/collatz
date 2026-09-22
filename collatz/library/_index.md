@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T19:23:01Z
+updated: 2026-09-22T20:21:41Z
 ---
 
 # library
@@ -92,6 +92,14 @@ graph, and exactly periodic under the printed connectedness hypotheses
 within-component normal form. Nothing else in the book is carded.
 
 [[library/bajpai_bennett_2024_effective_sunit_equations/_index|bajpai_bennett_2024_effective_sunit_equations/]]: Effective projective height bounds for nondegenerate five-term S-unit equations with at most three places.
+
+[[library/banerji_1996_some_properties_3n1_function/_index|banerji_1996_some_properties_3n1_function/]]: Ranan B. Banerji (1996), Cybernetics and Systems 27, 473–486: the 3n+1
+function read on binary and ternary representations; the odd-to-odd
+map g and its inverse g^{-1}(3k+1) = 4k+1 (k even), g^{-1}(3k+2) =
+2k+1 (page 480), Propositions 1–3 (page 479; Proposition 2 a stated
+conjecture), the ternary automaton for g^{-1} (Figure 3, page 482) and
+Theorem 1 on terminating ternary sequences (page 483); the published
+backward walk L564's walk leads cite. Publisher's PDF held; unread.
 
 [[library/baranwal_2020_ostrowski_decision_algorithms_slides/_index|baranwal_2020_ostrowski_decision_algorithms_slides/]]: Aseem Baranwal, *Decision Algorithms for Ostrowski-Automatic Sequences*,
 a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
@@ -1105,6 +1113,14 @@ C_1(p, n); the print of the Bonn report MPI/87-20 that de Weger's
 Lemma 2.6 quotes, whose statement and constants agree with it apart
 from a simplified W. Theorem 2 and its Corollary are not consumed.
 
+[[library/yu_1998_padic_logarithmic_forms_i/_index|yu_1998_padic_logarithmic_forms_i/]]: Kunrui Yu (1998), J. Reine Angew. Math. 502, 29–92: the first paper of
+the p-adic logarithmic forms and group varieties series; Theorem 1
+(page 31) bounds ord_p Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1 ≠ 0, by C(n,
+d, p) h′(α_1) ⋯ h′(α_n) log B with the explicit constant (1.10), and
+Theorem 2 (pages 31–32) is the δ-form with B_n and Ψ; named only as a
+member of the series, by two cards and one L528 route. Publisher's PDF
+held; unread.
+
 [[library/yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89: the second paper of the p-adic
 logarithmic forms and group varieties series, refining the 1998 part I;
 its first page displays, as a consequence of Theorem 1, an explicit upper
@@ -1119,8 +1135,8 @@ routes; only dlog_linear_forms_trichotomy records a Main Theorem in
 rational form taken from Palojärvi–Seppälä's Theorem A.2 and a Chim
 thesis Theorem 1.15, with no Kummer condition and prefactor 1.5315e11
 at (n, d, p) = (2, 1, 2); the other two name only the unconditional
-bound and the series. No copy is held and nothing was read from the
-print.
+bound and the series. Publisher's PDF held, its Main Theorem located
+on page 190; unread.
 
 [[library/yu_han_2021_tams_arxiv/_index|yu_han_2021_tams_arxiv/]]: Han Yu (2021): for closed ×2- and ×3-invariant A_2, A_3 ⊂ [0, 1] with
 dim_H A_2 + dim_H A_3 = s < 1/2, the distance set of l = A_2 ∩ (uA_3 + v),

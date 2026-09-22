@@ -134,9 +134,10 @@ equivalence), asserts a ternary-automaton computability (carried at the
 bibliography's own hedge), and is annotated with the Mahler Z-number analogy
 (Mahler 1968, on the corpus's diophantine shelf) — the published name for
 the one-prescribed-orbit wall this lead already records. The Banerji primary
-is UNVERIFIED-AT-SOURCE (paywalled); any use beyond conjecture priority
-needs the paper. Any filing that poses the walk-death question must cite
-Banerji. What the theorem-level prior-art reading (see
+is held on [[library/banerji_1996_some_properties_3n1_function/_index|its card]],
+unread there, and stays UNVERIFIED-AT-SOURCE; any use beyond conjecture
+priority needs a read of the paper. Any filing that poses the walk-death
+question must cite Banerji. What the theorem-level prior-art reading (see
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|walk_prior_art_docket]])
 still did NOT find anywhere: the identity between the walk's survival
 records and a census minimum (basin-of-fixed-point framing, one-sentence
