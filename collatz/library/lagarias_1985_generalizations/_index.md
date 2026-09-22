@@ -6,12 +6,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-22T05:58:46Z
 ---
 
 # The 3x+1 Problem and Its Generalizations
 
 [[library/_index|..]]
+
+[[library/lagarias_1985_generalizations/lagarias_1985_generalizations.pdf|lagarias_1985_generalizations.pdf]]: ...
 
 ***
 
@@ -23,7 +25,16 @@ The public [CECM full text](https://www.cecm.sfu.ca/organics/papers/lagarias/pap
 is dated January 16, 1996. Its revision is not interchangeable with the original
 journal pagination or historical cutoff. The [author's bibliography](https://websites.umich.edu/~lagarias/3x%2B1.html)
 identifies the later reprint in CMS Conference Proceedings **20** (1997), 305–331.
-No PDF is bundled: an explicit redistribution grant has not been established.
+The journal print is held as JSTOR's PDF of the article (stable URL
+`https://www.jstor.org/stable/2322189`), downloaded on 2026-09-22 (UTC)
+under an individual JPASS subscription: the file opens with JSTOR's cover
+page, which carries its terms-of-use notice and the download stamp, followed
+by 21 PDF pages carrying the printed pages 3–23, with a text layer. The
+subscription confers no redistribution right. Held as
+[lagarias_1985_generalizations.pdf](lagarias_1985_generalizations.pdf):
+1,008,519 bytes, SHA-256
+`6b5ebf4f6a2cdbe0054cf699a3ec397524c3f3ff16339781bf5569d473136995`. The
+held print has not been read for this card.
 
 **Read status: unread for theorem consumption.** The revised HTML contents,
 introduction, and discussion of coefficient stopping versus actual stopping

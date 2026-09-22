@@ -35,9 +35,10 @@ p. 187-280") and of the corpus's own citation. No copy is held here.
 Parts I and II of the series are *P-adic logarithmic forms and group
 varieties I*, J. reine angew. Math. **502** (1998), 29–92, DOI
 10.1515/crll.1998.090, and *II*, Acta Arith. **89** (1999), no. 4,
-337–378, DOI 10.4064/aa-89-4-337-378 (Crossref); neither is carded, nor
-is Yu's Acta Math. 211 (2013) paper. The 1989 Acta Arith. paper behind
-de Weger's Lemma 2.6 is carded at
+337–378, DOI 10.4064/aa-89-4-337-378 (Crossref); part II is carded and
+held at [[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]],
+part I is not carded, nor is Yu's Acta Math. 211 (2013) paper. The 1989
+Acta Arith. paper behind de Weger's Lemma 2.6 is carded at
 [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]].
 
 ## Digest and reading status

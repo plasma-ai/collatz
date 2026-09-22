@@ -5,12 +5,14 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-05T08:30:44Z
+updated: 2026-09-22T05:58:46Z
 ---
 
 # library/matveev_2000_linear_forms
 
 [[library/_index|..]]
+
+[[library/matveev_2000_linear_forms/matveev_2000_linear_forms.pdf|matveev_2000_linear_forms.pdf]]: ...
 
 ***
 
@@ -20,7 +22,15 @@ in the logarithms of algebraic numbers. II*, Izvestiya Mathematics **64**(6)
 The [Math-Net primary record](https://www.mathnet.ru/eng/im314) identifies the
 English translation and links its [full text](https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=314&what=fullteng).
 The original language is Russian. No arXiv identifier or explicit
-redistribution license was established, and no PDF is bundled.
+redistribution license was established. The English translation's PDF,
+which Math-Net.Ru serves without charge at that full-text link, is held:
+fetched 2026-09-21; 53 PDF pages carrying the printed pages 1217–1269 of the
+translation, with a text layer, the first page also giving the Russian
+original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as
+[matveev_2000_linear_forms.pdf](matveev_2000_linear_forms.pdf): 526,302
+bytes, SHA-256
+`e395e4698837950b683362558441e1e75298ad28cb0cc8cf260a556c93093574`. The
+held print has not been read for this card.
 
 Read status: **unread**. Bibliographic metadata and the publisher abstract were
 checked; the actual lower-bound theorem, numerical constants, and normalization

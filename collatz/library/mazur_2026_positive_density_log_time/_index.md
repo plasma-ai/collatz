@@ -10,7 +10,7 @@ sources:
 - Lech Mazur, Explicit Positive-Density Collatz Convergence in Logarithmic Time,
   version 2, September 5, 2026, ProofAtlas, 13 pages.
 created: 2026-09-06T22:00:00Z
-updated: 2026-09-07T07:15:55Z
+updated: 2026-09-22T05:58:46Z
 ---
 
 # Mazur (2026): positive-density convergence in logarithmic time
@@ -32,6 +32,8 @@ multiplicity and per-source charge have been controlled.
 and all divisions by two, including the final seed-to-1 step, total at most
 (523/50) log x ordinary steps.
 
+[[library/mazur_2026_positive_density_log_time/mazur_2026_positive_density_log_time_v2_1.pdf|mazur_2026_positive_density_log_time_v2_1.pdf]]: ...
+
 [[library/mazur_2026_positive_density_log_time/proposition_4_2|proposition_4_2]]: A seed-uniform variation bound and finite ternary averaging select one
 positive odd unit M with S(M) = 1 and positive limiting central-history
 mark. The seed is fixed before the counting cutoff varies.
@@ -52,10 +54,18 @@ Version 2 statement checked; the native L715 claim records adaptation standing.
 
 Lech Mazur, *Explicit Positive-Density Collatz Convergence in Logarithmic Time*,
 version 2, September 5, 2026, 13 pages. The canonical inspected text is the
-[version 2 PDF](https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf),
-linked rather than bundled. Inspected edition (not bundled): SHA-256
+[version 2 PDF](https://www.proofatlas.ai/papers/positive-density-log-time-collatz/Mazur_Explicit_Positive_Density_Collatz_Convergence_in_Logarithmic_Time_v2.pdf).
+Inspected edition: SHA-256
 `662016da90b3f611b3a796a478818e835406213ed1a47606d99a822ecd617532`, the
-only identity of the edition read. The accompanying
+only identity of the edition read. The file that URL served on 2026-09-21 is
+a later revision, whose first page prints "Date: September 6, 2026; version
+2.1": the same title and author, 13 pages, and an abstract stating the same
+523/50 time constant. It is held as
+[mazur_2026_positive_density_log_time_v2_1.pdf](mazur_2026_positive_density_log_time_v2_1.pdf):
+186,494 bytes, SHA-256
+`a7e8a0ad049bc1de16d67be5cb5c3b5890f85ee231bb079f4289c657753fb64a`. The
+version 2 bytes that were read are not held, and the extracted statements
+below have not been re-read against version 2.1. The accompanying
 [formalization page](https://www.proofatlas.ai/formalizations/positive-density-log-time-collatz/)
 and [version 2 artifact page](https://www.proofatlas.ai/proofs/artifact.collatz.positive_density_log_time.lean-package.v002.html)
 identify the formal source and its supplied evidence: the public source is

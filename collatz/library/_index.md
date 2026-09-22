@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-17T20:07:56Z
+updated: 2026-09-22T05:59:25Z
 ---
 
 # library
@@ -48,6 +48,13 @@ combinatorics-on-words generalizations.
 k-automatic and k-regular sequences, morphic words, and their closure and
 decidability theory.
 
+[[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/]]: Amou–Matala-aho–Väänänen (2007), Acta Arith. 127: Siegel–Shidlovskii
+theory for q-difference equations, whose Theorem 5.1 the L527 and L601
+q-difference leads name as the located candidate for a p-adic
+linear-independence window on Tschakaloff values and record, from their
+own opening of the print, as too narrow for the window they need.
+Publisher PDF held (CC-BY download); unread for this card.
+
 [[library/anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic/]]: Anashin (2006): explicit criteria for measure preservation and ergodicity of
 1-Lipschitz transformations of Z_p, in Mahler and van der Put coordinates.
 
@@ -76,6 +83,13 @@ graph, and exactly periodic under the printed connectedness hypotheses
 within-component normal form. Nothing else in the book is carded.
 
 [[library/bajpai_bennett_2024_effective_sunit_equations/_index|bajpai_bennett_2024_effective_sunit_equations/]]: Effective projective height bounds for nondegenerate five-term S-unit equations with at most three places.
+
+[[library/baranwal_2020_ostrowski_decision_algorithms_slides/_index|baranwal_2020_ostrowski_decision_algorithms_slides/]]: Aseem Baranwal, *Decision Algorithms for Ostrowski-Automatic Sequences*,
+a 47-frame slide deck (University of Waterloo, supervised by Jeffrey
+Shallit; PDF dated 30 July 2020) on the project published as
+Baranwal–Schaeffer–Shallit (2021) and as Baranwal's MMath thesis of the
+same title; neither the paper nor the thesis is held. Author's file held;
+unread.
 
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
 sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
@@ -492,6 +506,14 @@ Read in both arXiv versions; the journal version is not held.
 d-torus -- parallelepiped constructions and the equidecomposability
 characterization.
 
+[[library/gyory_yu_2006_s_unit_decomposable_form_bounds/_index|gyory_yu_2006_s_unit_decomposable_form_bounds/]]: Győry–Yu (2006), Acta Arith. 123: completely explicit effective upper
+bounds for the heights of the solutions of S-unit equations and
+decomposable form equations, by Baker's method with Matveev's and Yu's
+linear-forms estimates, as the paper's first page states its purpose.
+Named as background by L315's conditional_routes_market lead and L526's
+four_currency_exhaustion lead; no theorem consumed. Publisher PDF held
+(CC-BY download); unread.
+
 [[library/halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/_index|halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds/]]: Halbeisen-Hungerbuhler (1997): optimal estimates for the length of a
 rational Collatz cycle in terms of its minimum.
 
@@ -596,16 +618,22 @@ multiplicative subgroups of prime fields.
 [[library/kraft_monks_2010_shift_endomorphisms/_index|kraft_monks_2010_shift_endomorphisms/]]: Continuous block maps classify quotient systems conjugate to the shortcut Collatz map.
 
 [[library/krasikov_1989_how_many_numbers/_index|krasikov_1989_how_many_numbers/]]: Ilia Krasikov, *How many numbers satisfy the 3x+1 conjecture?*, Internat. J.
-Math. Math. Sci. 12 (1989) 791-796 (doi 10.1155/S0161171289000979). No file
-held: the journal is nominally open access, but neither the Wiley-hosted
-copy nor the EMIS mirror is openly fetchable and no author or repository
-scan could be located. Source of the difference inequalities (theta(x) > c
-x^{3/7}) that Applegate-Lagarias II turns into certified exponents and
-krasikov_lagarias_2003 sharpens to x^0.84. Hook...
+Math. Math. Sci. 12 (1989) 791-796 (doi 10.1155/S0161171289000979). The
+publisher's open-access PDF is held, unread. Source of the difference
+inequalities (theta(x) > c x^{3/7}) that Applegate-Lagarias II turns into
+certified exponents and krasikov_lagarias_2003 sharpens to x^0.84. Hook...
 
 [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|krasikov_lagarias_2003_bounds_difference_inequalities/]]: Krasikov-Lagarias: the held 2002 preprint of the 2003 paper, with
 Theorems 6.1 and 2.2, Table 2 numerical data, and explicit reading
 limits for the printed LP definitions and consumer translations.
+
+[[library/kurtz_simon_2007_generalized_collatz_undecidability/_index|kurtz_simon_2007_generalized_collatz_undecidability/]]: Kurtz–Simon (2007), TAMC 2007, LNCS 4484: building on Conway, a natural
+generalization of the Collatz problem is recursively undecidable, as the
+abstract states; the L19 leads and door and the L566, L417 and L527 leads
+cite it, with Conway 1972, as the problem-side hardness fence of the
+generalized family, with its exact branch-form hypotheses still to be
+pinned against the primary. Author's copy held (dated 26 December 2006,
+six pages, not the LNCS print); unread.
 
 [[library/lagarias_1985_generalizations/_index|lagarias_1985_generalizations/]]: Lagarias survey; original 1985 publication distinguished from the revised 1996 HTML text.
 
@@ -662,8 +690,8 @@ chapter file paginated 40-97: balanced words, Theorem 2.1.5 (Sturmian
 iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
 iff balanced aperiodic iff irrational mechanical) with Lemmas
 2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
-complexity theorem is chapter 1's Theorem 1.3.13, not held; no
-recurrence function here.
+complexity theorem is chapter 1's Theorem 1.3.13, held beside it, unread;
+no recurrence function here.
 
 [[library/lyons_peres_2016_probability_trees_networks/_index|lyons_peres_2016_probability_trees_networks/]]: Lyons and Peres: branching, cutsets, electrical networks, and random walks on trees.
 
@@ -835,6 +863,14 @@ super-approximation theorem for square-free moduli.
 
 [[library/serre_1979_local_fields/_index|serre_1979_local_fields/]]: Serre (1979): discrete valuations, completion, local measure, and ramification background.
 
+[[library/shorey_1980_greatest_prime_factor/_index|shorey_1980_greatest_prime_factor/]]: Shorey (1980), Acta Arith. 36, 21–25: an effective Theorem (page 21) on
+the equation w z^m = f(x, y) for a binary form f with two distinct roots,
+and its Corollary (page 22), a lower bound on the greatest prime factor
+of ax^m + by^n that grows with m for fixed a, b, n, by Gelfond–Baker
+theory; cited by L372's P2 citation audit and L526's mixed-exponent
+quantifier wall for exactly that fixed-n dependence. Journal scan held
+(three landscape pages of two printed pages each, no text layer); unread.
+
 [[library/simons_2005_no_two_cycles/_index|simons_2005_no_two_cycles/]]: Historical two-cycle exclusion preceding the general m-cycle literature.
 
 [[library/simons_de_weger_2010_mcycles_bounds/_index|simons_de_weger_2010_mcycles_bounds/]]: Simons-de Weger (2010, v1.44): bounds for m-cycles of the 3n+1 problem --
@@ -961,6 +997,14 @@ ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under the Kummer condition
 C_1(p, n); the print of the Bonn report MPI/87-20 that de Weger's
 Lemma 2.6 quotes, whose statement and constants agree with it apart
 from a simplified W. Theorem 2 and its Corollary are not consumed.
+
+[[library/yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89: the second paper of the p-adic
+logarithmic forms and group varieties series, refining the 1998 part I;
+its first page displays, as a consequence of Theorem 1, an explicit upper
+bound for ord_p of alpha_1^b_1 ... alpha_n^b_n - 1 in terms of the h_j,
+log B and the field degree. Named only as a member of the series, by the
+Yu (2007) card and one L528 route. Journal PDF held (free download);
+unread.
 
 [[library/yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19: the third paper of the p-adic
 logarithmic forms and group varieties series, named on three research

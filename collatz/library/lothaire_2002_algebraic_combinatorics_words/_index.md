@@ -8,12 +8,12 @@ desc: |
   iff balanced aperiodic), mechanical words, Theorem 2.1.13 (Sturmian
   iff balanced aperiodic iff irrational mechanical) with Lemmas
   2.1.14-2.1.15, Proposition 2.1.18 (one factor set per slope). The
-  complexity theorem is chapter 1's Theorem 1.3.13, not held; no
-  recurrence function here.
+  complexity theorem is chapter 1's Theorem 1.3.13, held beside it, unread;
+  no recurrence function here.
 tags: []
 sources: []
 created: 2026-09-09T20:49:41Z
-updated: 2026-09-09T20:49:41Z
+updated: 2026-09-22T05:58:46Z
 ---
 
 # Lothaire (2002), chapter 2: Sturmian words
@@ -28,6 +28,8 @@ mechanical word of irrational slope is Sturmian at every intercept".
 
 [[library/lothaire_2002_algebraic_combinatorics_words/lothaire_2002_algebraic_combinatorics_words.pdf|lothaire_2002_algebraic_combinatorics_words.pdf]]: ...
 
+[[library/lothaire_2002_algebraic_combinatorics_words/lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf|lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf]]: ...
+
 [[library/lothaire_2002_algebraic_combinatorics_words/theorem_2_1_13|theorem_2_1_13]]: Theorem 2.1.13 (chapter file page 51): for an infinite word s over
 {0, 1}, (i) s is Sturmian, (ii) s is balanced and aperiodic, (iii) s is
 irrational mechanical are equivalent; proved from Theorem 2.1.5 and
@@ -38,7 +40,7 @@ and Hedlund (1940).
 is Sturmian (P(x, n) = n + 1 for all n) if and only if it is balanced
 and aperiodic; read as a dichotomy, a balanced infinite word is
 Sturmian or eventually periodic. Uses chapter 1's Theorem 1.3.13,
-which is not held.
+held in the chapter 1 file, unread.
 
 ***
 
@@ -72,9 +74,24 @@ file, and the printed CUP edition's page numbers for chapter 2 were not
 verified, so every locator below is a *chapter file page*. The theorem numbers
 are the book's chapter-section-item numbers. The PDF text layer drops the letter
 "c" from many words; the statements below were read on the page images. No
-printed usage notice appears in the chapter file. No other chapter of the book
-is held; in particular chapter 1, whose Theorem 1.3.13 chapter 2 relies on, is
-not.
+printed usage notice appears in the chapter file.
+
+Chapter 1, "Finite and Infinite Words", whose Theorem 1.3.13 chapter 2 relies
+on, is held beside it in the same form: the chapter file
+`http://www-igm.univ-mlv.fr/~berstel/Lothaire/ChapitresACW/C1.ps` from the
+same page, fetched 2026-09-21 and converted to PDF with Ghostscript 10.07.1;
+the PostScript container is not held. Held as
+[lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf](lothaire_2002_algebraic_combinatorics_words_chapter_1.pdf):
+345,051 bytes, SHA-256
+`5602f46d75d51f4b4c2d731eb25fadf5502c76db285463e6c0d5c560bfe4c782`. The PDF
+has 39 pages, paginated 1–39, with the same defective text layer as the
+chapter 2 file (the letter "c" and the fi and fl ligatures are dropped, the
+fonts being dvips bitmaps), so it must be read on the page images. Theorem
+1.3.13 and Proposition 1.3.14 sit on chapter file page 19, and the notes on
+page 38 attribute Theorem 1.3.13 to Coven and Hedlund (1973); these locators
+were found in the text layer when the file was filed, and nothing of the
+chapter has been read: chapter 1 is unread. No other chapter of the book is
+held.
 
 ## Digest and reading status
 

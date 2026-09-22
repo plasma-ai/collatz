@@ -23,6 +23,10 @@ updated: 2026-09-05T00:54:50Z
 ## Source
 
 No source file is held. The citation and access limitations are recorded below.
+The first author's slide deck of the same title as his thesis, fetched from
+his page in place of the thesis, is held and carded at
+[[library/baranwal_2020_ostrowski_decision_algorithms_slides/_index|Baranwal (2020, slides)]];
+neither the paper nor the thesis is held.
 
 ## Digest and reading status
 
