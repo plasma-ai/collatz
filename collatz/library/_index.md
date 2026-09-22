@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T05:59:25Z
+updated: 2026-09-22T07:01:17Z
 ---
 
 # library
@@ -376,6 +376,14 @@ with foundational reading and growing-parameter transfer questions.
 and asymptotics of automatic sequences, held as the author's 2017 third
 edition for the structure theorem (Théorème 31) that Bell–Coons–Rowland
 restate as their Theorem 3. Unread.
+
+[[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|dupain_sos_1980_one_sided_discrepancy_boundedness/]]: Dupain–Sós (1980), Acta Arith. 37, 363–374: when the discrepancy
+function Δ_N([a, b); α) of the sequence {nα}, bounded in N only for
+b − a = {kα} with k a nonzero integer by Hecke and Kesten, is
+nevertheless bounded from one side; Theorems A and B (page 364) treat
+Δ_N([0, β); α). The second half of the Kesten/Dupain–Sós machinery
+L527's walled Kesten-timetable door names. Journal scan held (landscape
+pages, no text layer); unread.
 
 [[library/dynamics|dynamics]]: General dynamics inputs beyond the Collatz specifics: iteration theory
 (fractional iterates, iterative roots, embeddings into flows), matrix
@@ -763,6 +771,14 @@ complexity theorem is cited to the 1938 paper, not printed here.
 cycles and divergent trajectories as fixed-point classes, with an index
 bound on the number of cycles.
 
+[[library/nishioka_1996_algebraic_independence_mahler_values/_index|nishioka_1996_algebraic_independence_mahler_values/]]: Kumiko Nishioka (1996), Tohoku Math. J. 48, 51–70: general theorems on
+the algebraic independence of Mahler functions in several variables,
+solutions of a functional equation under a monomial transformation
+z ↦ Ωz, and of their values at algebraic points; the paper L696's
+literature audit lists as a general Archimedean reference and consumes
+nothing from. Publisher's PDF held (Project Euclid, served without
+charge); unread.
+
 [[library/nishioka_1996_lnm1631/_index|nishioka_1996_lnm1631/]]: Kumiko Nishioka, Mahler Functions and Transcendence, Lecture Notes in
 Mathematics 1631, Springer 1996: the monograph behind L699's Mahler
 bridge, Theorem 5.1.7 (the rational/transcendental dichotomy for Mahler
@@ -923,6 +939,14 @@ variables mod 3^n.
 
 [[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 
+[[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|tschakaloff_1919_arithmetic_properties_theta_series/]]: Tschakaloff (1919), Math. Ann. 80, 62–74: irrationality of the values
+of Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's Tschakaloff series
+T_a(x), at nonzero rational x for rational a = s/r with
+|s| > |r|^{(3+√5)/2} (Satz I, page 63), by a Hermite-type method; the
+primary text behind the construction Zudilin (2005) re-proves and the
+L601 and L527 q-difference leads transpose. Göttingen digitization
+scan held (page images, no text layer); unread.
+
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|vaananen_2009_arithmetic_properties_qseries/]]: Väänänen (2009): a thirteen-page survey of irrationality, linear
 independence and transcendence results for values of q-series
 (Tschakaloff function, Siegel-method and Bézivin-method results, other
@@ -1001,8 +1025,8 @@ from a simplified W. Theorem 2 and its Corollary are not consumed.
 [[library/yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89: the second paper of the p-adic
 logarithmic forms and group varieties series, refining the 1998 part I;
 its first page displays, as a consequence of Theorem 1, an explicit upper
-bound for ord_p of alpha_1^b_1 ... alpha_n^b_n - 1 in terms of the h_j,
-log B and the field degree. Named only as a member of the series, by the
+bound for ord_p of alpha_1^b_1 ... alpha_n^b_n - 1 in terms of n, d, e_p,
+f_p, p, the h_j and log B. Named only as a member of the series, by the
 Yu (2007) card and one L528 route. Journal PDF held (free download);
 unread.
 

@@ -6,10 +6,10 @@ desc: |
   with no ratio a power of q, a p-adic or Archimedean linear
   independence measure under the window
   gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-  read on page 200; the page-201 conclusion was not reached: consumers
-  record it at sigma = 0 for f(0) and the f(alpha_i); its extension to
-  the derivatives f^{(s)}(alpha_i), s <= sigma, is this card's
-  unverified reading of the abstract and Skolem's statement.
+  read on page 200; the page-201 conclusion is held, not checked here:
+  consumers record it at sigma = 0 for f(0) and the f(alpha_i); its
+  extension to the derivatives f^{(s)}(alpha_i), s <= sigma, is this
+  card's unverified reading of the abstract and Skolem's statement.
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
@@ -36,8 +36,9 @@ p = ∞ and
     (2)  γ := δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
             = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
-The statement continues on page 201, which was not reached. By the
-consumers' record
+The statement continues on page 201 (PDF page 4 of the held scan),
+located there when the file was filed and not checked clause by clause
+here. By the consumers' record
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]], page-image check at σ = 0;
 [[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]]):
@@ -63,8 +64,8 @@ uses.
 ## Proof and use
 
 **Read status: unread (hypotheses checked on page 200 only); proof not
-read.** The proof occupies pages 201–212 per the consumers; nothing
-past page 200 was inspected.
+read.** The proof occupies pages 201–212 of the held scan; nothing
+past page 200 was checked here.
 
 The corpus uses the SATZ at σ = 0 (values only) and p = 2 with
 q = 3^c/2^{c+h} on the divergence corridor 3^c > 2^{c+h}, so h(q) = 3^c,

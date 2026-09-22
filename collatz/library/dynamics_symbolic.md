@@ -41,6 +41,7 @@ Sources in this subject are cataloged individually:
 - [[library/slater_1967_pcps/_index|Slater (1967): gaps and steps for nθ mod 1; the three-gap return-time theorem recorded as the held Alessandri–Berthé survey states it, with that carrier's hypotheses]] (unread; no copy held).
 - [[library/grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation]]
 - [[library/kesten_1966_bounded_remainder/_index|kesten_1966_bounded_remainder]]
+- [[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós (1980): one-sided boundedness of the discrepancy function Δ_N([a, b); α) of {nα}, the second half of the Kesten/Dupain–Sós machinery L527's walled Kesten-timetable door names; Theorems A and B (page 364) treat Δ_N([0, β); α)]] (unread; journal scan held, no text layer).
 - [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|hieronymi_terry_2014_ostrowski_addition_automata]]
 - [[library/hieronymi_2021_decidability_sturmian_words/_index|hieronymi_2021_decidability_sturmian_words]]
 - [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic]]
@@ -51,6 +52,7 @@ Sources in this subject are cataloged individually:
 - [[library/greenfeld_moreira_zelmanov_2024/_index|Greenfeld–Moreira–Zelmanov (2024): every non-decreasing f with f(n) ≥ n + 1 and f(2n) ≤ f(n)² is asymptotically equivalent to the complexity of a recurrent word (Theorem 1.1), with minimal-subshift realizations (Proposition 1.2)]] (claims checked in both arXiv versions; journal version not held; proofs not verified).
 - [[library/stephan_2026_steering_word_complexity/_index|Stephan (2026): superlinear complexity of the (3/2)^n steering word]] (unrefereed arXiv v2; claims checked; proofs and Lean development unverified here).
 - [[library/nishioka_1996_lnm1631/_index|Nishioka (1996): Mahler Functions and Transcendence]] (unread for the consumed Theorem 5.1.7; its statement is recorded only through two carded carriers).
+- [[library/nishioka_1996_algebraic_independence_mahler_values/_index|Nishioka (1996), Tohoku Math. J. 48: algebraic independence of Mahler functions in several variables and of their values at algebraic points, the paper L696's literature audit lists as a general reference]] (unread; publisher's PDF held).
 
 ## Discrepancy across time indices
 

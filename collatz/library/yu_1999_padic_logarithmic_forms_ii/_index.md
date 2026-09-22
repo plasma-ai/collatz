@@ -5,8 +5,8 @@ desc: |
   Kunrui Yu (1999), Acta Arith. 89: the second paper of the p-adic
   logarithmic forms and group varieties series, refining the 1998 part I;
   its first page displays, as a consequence of Theorem 1, an explicit upper
-  bound for ord_p of alpha_1^b_1 ... alpha_n^b_n - 1 in terms of the h_j,
-  log B and the field degree. Named only as a member of the series, by the
+  bound for ord_p of alpha_1^b_1 ... alpha_n^b_n - 1 in terms of n, d, e_p,
+  f_p, p, the h_j and log B. Named only as a member of the series, by the
   Yu (2007) card and one L528 route. Journal PDF held (free download);
   unread.
 tags: []
@@ -50,7 +50,7 @@ up α_1, …, α_n in a number field K of degree d, a prime ideal p above p with
 ramification index e_p and residue class degree f_p, and Ξ = α_1^{b_1} ⋯
 α_n^{b_n} − 1 ≠ 0, and displays, as a consequence of Theorem 1, an upper
 bound for ord_p Ξ that is a product of an explicit constant in n and d, the
-quotient p^{f_p} of the residue field size by the prime, a logarithmic factor,
+factor e_p^{n−1} p^{f_p}/(f_p log p)^2, the logarithmic factor log(e^5 nd),
 h_1 ⋯ h_n with h_j = max(h_0(α_j), log p), and log B. The definitions of h_0
 and B, Theorem 1 itself and everything after page 337 were not read, and no
 result is extracted.

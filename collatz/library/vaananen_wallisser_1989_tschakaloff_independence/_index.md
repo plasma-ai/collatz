@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:29:19Z
-updated: 2026-09-19T01:07:53Z
+updated: 2026-09-22T06:41:13Z
 ---
 
 # Väänänen–Wallisser (1989): Skolem's theorem for theta series
@@ -19,10 +19,12 @@ updated: 2026-09-19T01:07:53Z
 with no ratio a power of q, a p-adic or Archimedean linear
 independence measure under the window
 gamma = delta(p) + log|s|_p / log h < Gamma(l, sigma). Hypotheses
-read on page 200; the page-201 conclusion was not reached: consumers
-record it at sigma = 0 for f(0) and the f(alpha_i); its extension to
-the derivatives f^{(s)}(alpha_i), s <= sigma, is this card's
-unverified reading of the abstract and Skolem's statement.
+read on page 200; the page-201 conclusion is held, not checked here:
+consumers record it at sigma = 0 for f(0) and the f(alpha_i); its
+extension to the derivatives f^{(s)}(alpha_i), s <= sigma, is this
+card's unverified reading of the abstract and Skolem's statement.
+
+[[library/vaananen_wallisser_1989_tschakaloff_independence/vaananen_wallisser_1989_tschakaloff_independence.pdf|vaananen_wallisser_1989_tschakaloff_independence.pdf]]: ...
 
 [[library/vaananen_wallisser_1989_tschakaloff_independence/vaananen_wallisser_1989_tschakaloff_independence_preview.pdf|vaananen_wallisser_1989_tschakaloff_independence_preview.pdf]]: ...
 
@@ -39,27 +41,33 @@ issue dated June 1989). The running head reads "manuscripta math. 65,
 work was done while the first author held an Alexander von Humboldt
 fellowship.
 
-No full copy is held. Springer's article page and its
-`content/pdf/10.1007/BF01168299.pdf` both answer a plain HTTP client
-with a JavaScript "Client Challenge" shell (3,038 bytes), so the full
-text was not reached. Springer's free first-page preview
-(`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`)
-carries article pages 199–200 as page images with an OCR layer that
-garbles the mathematics; the reading below is from the images. Held as
+Two files are held. The full article is held as the Göttingen
+digitization centre's scan of the volume,
+`https://gdz.sub.uni-goettingen.de/download/pdf/PPN365956996_0065/LOG_0016.pdf`
+(the DigiZeitschriften record `365956996_0065|log16` names the same
+digitization), fetched 2026-09-22: 15 PDF pages, of which page 1 is the
+centre's cover sheet (the work's record and its terms of use: access for
+noncommercial educational, research and private purposes, publication
+and reproduction reserved to the library's written permission) and pages
+2–15 carry the printed pages 199–212, one per PDF page, as page images
+with no text layer; page 212 prints "(Eingegangen am 24. April 1989)".
+Held as
+[vaananen_wallisser_1989_tschakaloff_independence.pdf](vaananen_wallisser_1989_tschakaloff_independence.pdf):
+922,554 bytes, SHA-256
+`420703b1071ffaa20a260e9dc566bc0f08856a8230104e2cd4b4a10c2dd6c116`. The
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
+and its
+[[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verification]]
+read pages 200–201 of a scan with this SHA-256, so the held file is that
+scan. Springer's free first-page preview
+(`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`) carries
+article pages 199–200 as page images with an OCR layer that garbles the
+mathematics; the reading below is from its images. Held as
 [vaananen_wallisser_1989_tschakaloff_independence_preview.pdf](vaananen_wallisser_1989_tschakaloff_independence_preview.pdf):
 94,149 bytes, SHA-256
-`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`. The
-DigiZeitschriften digitization of Manuscripta Mathematica holds the
-article as `https://www.digizeitschriften.de/id/365956996_0065|log16`
-(its full-text search returns the title with hits on pages 201, 205 and
-210), but its viewer and image routes do not serve the page images to a
-non-browser client, so pages 201–212 were not inspected; a browser
-session or institutional access may reach them.
-The ramp lead and its verification read a scan of pages 200–201 that is
-not committed and was not available here. Inspected edition (not bundled):
-SHA-256 `420703b1071ffaa20a260e9dc566bc0f08856a8230104e2cd4b4a10c2dd6c116`,
-the only identity of that scan.
-Only the two-page preview is bundled; the card remains unread.
+`11b470ed9cf9a9e9ef6acb034476376360bb23c1bb39997557cc7a52b869071e`.
+Springer's own article PDF is subscription content and is not held. The
+card remains unread.
 
 ## Digest and reading status
 
@@ -88,9 +96,10 @@ or p = ∞; and condition (2),
     γ := δ(p) + (log |s|_p)/(log h) < Γ = Γ(l, σ)
        = (2l(σ + 1) + 1 − √(1 + 4l²(σ + 1)²)) / (2l(σ + 1)).
 
-Its conclusion and the definition of δ(p) follow on page 201, which
-was not reached: the consumers record δ(p) = 1 for p prime, the
-conclusion as a linear independence measure
+Its conclusion and the definition of δ(p) follow on page 201 (PDF page
+4 of the held scan), located there when the file was filed and not
+checked clause by clause here: the consumers record δ(p) = 1 for p
+prime, the conclusion as a linear independence measure
 |L|_p > Λ · H^{−δ(p)−θ−ε} (at σ = 0, for f(0) and the f(α_i)), and
 the exponent θ = θ(l, σ, γ) as transcribed on
 [[research/spine_potential/g1_tower_kill_l527/routes/vw_measure_dividend/_index|vw_measure_dividend]];
@@ -145,9 +154,11 @@ the zbMATH review's statement.
 clauses through condition (2) were read clause by clause on the page
 image of page 200, and the title, abstract, display (1), the functional
 equation and Skolem's statement on page 199; the conclusion clause,
-the definition of δ(p) and the exponent θ on page 201, and the proof
-on pages 201–212, were not reached. Consumers of the conclusion rely
-on the ramp lead's page-image check, not on this card.
+the definition of δ(p) and the exponent θ on page 201 were located on
+the page image of the held scan when the file was filed but not checked
+clause by clause, and the proof on pages 201–212 was not read. Consumers
+of the conclusion rely on the ramp lead's page-image check, not on this
+card.
 
 ## Extracted result
 

@@ -30,7 +30,7 @@ Arithmetica **36** (1980), no. 1, 21–25. DOI
 [10.4064/aa-36-1-21-25](https://doi.org/10.4064/aa-36-1-21-25). The running
 head reads "ACTA ARITHMETICA XXXVI (1980)"; the author's affiliation is the
 Tata Institute of Fundamental Research, Bombay, and the last page records
-"Received on 11.10.1976 and in revised form on 24.5.1977". The held file is
+"Received on 14. 12. 1976 and in revised form on 24. 5. 1977". The held file is
 the scan in the Polish digital mathematics library,
 `https://matwbn.icm.edu.pl/ksiazki/aa/aa36/aa3613.pdf`, fetched 2026-09-21;
 the publisher's article page for the DOI labels the download free under a
@@ -47,12 +47,16 @@ on the page images. Held as
 
 The page images were checked when the file was filed against the pages the
 corpus cites, which are the whole article: the Theorem is on page 21 and its
-Corollary on page 22. As read on the images, the Theorem takes a binary form
-f over Q of degree n with f(1, 0) ≠ 0 and at least two distinct roots, with
-coefficient heights bounded by an explicit A, and asserts effectively
-computable constants c, c_1 depending only on n and d such that
-w z^m = f(x, y) in integers, with w and y composed of primes below an
-explicit B, (x, y) = d and |z| > 1, forces m < c_1; the Corollary derives,
+Corollary on page 22. As read on the images, section 2 fixes a real number
+c between 0 and 1 and an integer m greater than 1 and sets
+A = max(2, exp(c((log m)(log log m))^{1/2})) and
+B = max(2, c((log m)(log log m))^{1/2}); the Theorem takes a binary form
+f over Q of degree n with f(1, 0) ≠ 0, with f(x, 1) having at least two
+distinct roots and the heights of the coefficients of f at most A, and
+asserts effectively computable positive constants c, c_1 depending only on
+n and d such that w z^m = f(x, y) in integers m, w, x, y, z, with w and y
+composed of primes not exceeding B, (x, y) = d and |z| > 1, implies
+m < c_1; the Corollary derives,
 for fixed non-zero integers a, b and n > 1, an effective lower bound on the
 greatest prime factor of ax^m + by^n for coprime ax, by with |x| > 1 and m
 large, growing with m, its constant depending only on a, b and n. Section 1

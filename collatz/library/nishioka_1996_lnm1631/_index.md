@@ -115,6 +115,10 @@ and
 (2006)]] are those routes' alternatives, and
 [[library/adamczewski_faverjon_2023_nishioka/_index|Adamczewski-Faverjon
 (2023)]] is a separate paper about Nishioka's theorems, not this book.
+Nishioka's own paper of the same year, *Algebraic independence of Mahler
+functions and their values*, Tohoku Math. J. 48 (1996), whose title
+chapter 3 shares, is a separate source, carded and held at
+[[library/nishioka_1996_algebraic_independence_mahler_values/_index|Nishioka (1996, Tohoku)]].
 
 **Read status: unread.** Theorem 5.1.7 was not read; its statement is
 known here only in the two carriers' forms, and its consumer L699 relies

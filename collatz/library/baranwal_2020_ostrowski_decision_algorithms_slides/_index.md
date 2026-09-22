@@ -33,8 +33,7 @@ Sequences, Aseem Baranwal, Supervised by Jeffrey Shallit, School of Computer
 Science, University of Waterloo", and the PDF's creation date is 30 July
 2020. It is not Baranwal's MMath thesis of the same title (University of
 Waterloo, 2020, deposited on UWSpace) and not the Theoretical Computer
-Science paper: the file was shelved as the thesis and identified as slides
-when it was filed. No license notice is printed. Held as
+Science paper. No license notice is printed. Held as
 [baranwal_2020_ostrowski_decision_algorithms_slides.pdf](baranwal_2020_ostrowski_decision_algorithms_slides.pdf):
 915,781 bytes, SHA-256
 `cd95b40a706153c5a108d85e1cea8c2f14cd8b6ed098c4e93e9e3d189a03c38c`.

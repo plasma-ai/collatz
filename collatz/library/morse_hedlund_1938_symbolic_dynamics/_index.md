@@ -151,7 +151,7 @@ and Greenfeld–Moreira–Zelmanov cite it as their [20] for "either
 bounded or at least linear (p(n) ≥ n + 1)" on
 [[library/greenfeld_moreira_zelmanov_2024/_index|their card]]. The
 textbook form for one-sided words is Theorem 1.3.13 of Lothaire's
-chapter 1, cited but not held on
+chapter 1, cited and held, unread, on
 [[library/lothaire_2002_algebraic_combinatorics_words/_index|the Lothaire card]].
 
 **Read status: claims checked.** The definitions of § 2 (page 817), the
