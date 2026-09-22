@@ -11,7 +11,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-04T00:00:00Z
-updated: 2026-09-07T06:00:46Z
+updated: 2026-09-22T04:11:56Z
 ---
 
 # research
@@ -47,6 +47,12 @@ face of B (cyc), the DIV-close program (div), the generating-function,
 continued-fraction, and zeta lines (gf, z, zeta), and the KL counting
 interlock (kl). Other collections work the DIV/CARRY split of the G2'
 kill.
+
+[[research/leads|leads]]: A hand-kept index of every leads/ shelf under the spine_potential
+research collections, grouped by kill and by the shell or door
+folder that holds it, one line per shelf quoted from the shelf's
+own description, with the find command that checks the page
+against the tree.
 
 [[research/models_computation/_index|models_computation/]]: Approaches through machine models of the iteration: De Mol's tag
 system and transducer rederivations, exact regularity of the level-k
