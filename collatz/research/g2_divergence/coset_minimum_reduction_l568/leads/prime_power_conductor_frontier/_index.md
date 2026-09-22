@@ -2,8 +2,9 @@
 name: research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier
 desc: |
   Source-level frontier at prime-power conductors, corrected at
-  inventory level: no Shparlinski 2014 prime-power paper exists; the
-  1999 Konyagin-Shparlinski book carries no pointwise short-window
+  inventory level: the Shparlinski 2014 prime-power paper exists and
+  is held on its card, unread; the 1999 Konyagin-Shparlinski book
+  carries no pointwise short-window
   prime-power statement; the p = 3, k growing, full-index regime is
   Korobov's, all equidistribution (enemy direction). The one pointwise
   repulsion species at theorem level is the p-adic two-log floor
@@ -27,13 +28,24 @@ the direction vocabulary of the center gate (repulsion = least
 representatives forced large over cut families; equidistribution/counting
 = enemy direction, forcing small representatives to exist).**
 
-**Corrected inventory (negative results, so the ground is not re-walked).**
+**Corrected inventory (negative results, so the ground is not re-walked;
+the first entry since corrected the other way).**
 
-- A "Shparlinski 2014 paper on exponential sums over subgroups of
-  (Z/p^k)^*" does not exist: the 2013–2015 arXiv output (51 items) and
-  the author's own publication list contain no such paper. The genuine
-  Shparlinski prime-power items are the 1996 J. Number Theory paper
-  (m = 2^k, complete sums only) and material in the 1999 book.
+- A Shparlinski 2014 prime-power paper does exist: "Distribution of
+  exponential functions modulo a prime power", J. Number Theory 143
+  (2014) 224–231, held on
+  [[library/shparlinski_2014_exponential_functions_prime_power/_index|its card]]
+  (publisher's open-archive PDF, unread there); when this inventory was
+  made, the 2013–2015 arXiv output (51 items) and the author's own
+  publication list showed no such paper, and no preprint of it was
+  found (the L528 korobov_repetend_reformulation route's rider). Its
+  Theorems 1 and 2 (pages 226–227) are upper bounds on the number of m
+  in an interval with a g^m in an interval modulo p^α, built on
+  Korobov's bounds — located on the card, not read for this ladder,
+  and whether they touch the repulsion question below was not
+  examined. The other Shparlinski prime-power items are the 1996 J.
+  Number Theory paper (m = 2^k, complete sums only) and material in the
+  1999 book.
 - The 1999 Konyagin–Shparlinski book (Character Sums with Exponential
   Functions and their Applications) carries NO pointwise short-window
   statement at fixed prime-power conductors: its inventory is prime

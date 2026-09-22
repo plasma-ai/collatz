@@ -8,7 +8,8 @@ desc: |
   divergent F_q[x] trajectories whose regular behavior violates
   the expected uniformity) -- a theorem-grade falsifier of
   a.e.-to-pointwise transfer, sharper than the conjectural 5x+1
-  display. The papers are absent and want acquisition rows.
+  display. Both papers are held on their cards (Matthews-Leigh
+  unread).
 tags: []
 sources: []
 status: open
@@ -84,17 +85,24 @@ that freedom needs, transplanted from F_q[x]. Navigation only: the
 setting differs, the door stays dormant under its own law, and
 nothing here answers its question.
 
-**Library state.** The corpus library holds only Matthews-Watts
-ergodicity, cataloged as an obstruction
-([[library/collatz|the Collatz catalog]]), and the annotated
-bibliography that pins the entries above; the divergent-example
-papers themselves are absent and want acquisition rows.
+**Library state.** The corpus library holds Matthews-Watts
+ergodicity on
+[[library/matthews_watts_1984_generalized_syracuse/_index|its card]]
+(claims checked for Theorem 3), cataloged as an obstruction
+([[library/collatz|the Collatz catalog]]), the annotated
+bibliography that pins the entries above, and the Matthews-Leigh
+paper on
+[[library/matthews_leigh_1987_generalized_syracuse_fqx/_index|its
+card]] (publisher's open-archive PDF, unread there; the divergent
+trajectories are its Examples 1 and 2, pages 275-278); Leigh's Acta
+Arithmetica 46 (1986) paper is not held.
 
 **Upgrade condition.** Verify the two Matthews sources at corpus
 grade -- the pinned citations locate them but do not meet this bar:
-acquire the PDFs, read the divergent-trajectory constructions. Then
-file with a falsifier table -- each in-corpus a.e.-grade instrument
-against whether it distinguishes the cousins -- and add the library
-acquisition rows. Kill condition: if the cousins' non-generic
+both PDFs are held on their cards; read the divergent-trajectory
+constructions (Matthews-Leigh, Examples 1 and 2, pages 275-278).
+Then file with a falsifier table -- each in-corpus a.e.-grade
+instrument against whether it distinguishes the cousins. Kill
+condition: if the cousins' non-generic
 distribution depends on features the charter map provably lacks,
 record that instead.

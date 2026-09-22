@@ -9,7 +9,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-27T00:00:00Z
-updated: 2026-09-05T00:54:50Z
+updated: 2026-09-22T11:44:28Z
 ---
 
 # research/wall/foundations/golden_mean_conjugacy_l30/leads
@@ -23,7 +23,8 @@ mod d) and Matthews-Leigh 1987 (J. Number Theory 25: provably
 divergent F_q[x] trajectories whose regular behavior violates
 the expected uniformity) -- a theorem-grade falsifier of
 a.e.-to-pointwise transfer, sharper than the conjectural 5x+1
-display. The papers are absent and want acquisition rows.
+display. Both papers are held on their cards (Matthews-Leigh
+unread).
 
 ***
 

@@ -195,9 +195,14 @@ The alignment-bookkeeping lemma minted claim-grade (the h′-term
 accounting). The first-hit probe has run at its registered domains
 (the calibrator record above). Rider RESOLVED: Shparlinski, J. Number
 Theory 143 (2014) 224–231 (DOI 10.1016/j.jnt.2014.04.010) — full text
-closed after a genuine multi-channel sweep (no preprint exists);
-reconstructed at quantifier level with every clause marked
-reconstructed-vs-sourced: the sourced statement is the anchor-uniform
+closed when this rider was written, after a genuine multi-channel
+sweep (no preprint exists), and since filed on
+[[library/shparlinski_2014_exponential_functions_prime_power/_index|its
+card]] (publisher's open-archive PDF, unread there; its Theorems 1 and
+2 are on pages 226–227), against which the reconstruction that follows
+was not redone; reconstructed at quantifier level with every clause
+marked reconstructed-vs-sourced: the sourced statement is the
+anchor-uniform
 windowed coset count T(b,N;ν) ~ c(p,g)·N at p^ν for windows
 N > p^{θν}, θ > 1/2 fixed — equidistribution and concentration-count
 species only, NO repulsion clause, sourced or reconstructed. The

@@ -148,9 +148,12 @@ statement is self-contained and independent of every Collatz fence.
 
 **The literature home.** Identification by titles and abstracts only
 — none of the papers below is consumed, and none is held except the
-Maynard entry: Erdos–Mauduit–Sarkozy, *On arithmetic properties of
-integers with missing digits I: distribution in residue classes*
-(1998) — the foundational missing-digit equidistribution result;
+Maynard entry and, since its filing, the Erdos–Mauduit–Sarkozy paper:
+Erdos–Mauduit–Sarkozy, *On arithmetic properties of integers with
+missing digits I: distribution in residue classes* (1998), held on
+[[library/erdos_mauduit_sarkozy_1998_missing_digits_residue_classes/_index|its
+card]] (publisher's open-archive PDF, unread there; Theorem 1 on page
+102) — the foundational missing-digit equidistribution result;
 *Arithmetic progressions with restricted digits* (arXiv:1809.02430);
 *Distribution of integers with digit restrictions via Markov chains*
 (arXiv:2411.07418) — Markov-chain rather than Fourier conditions,
