@@ -36,7 +36,11 @@ ISBN 90 6196 375 3. The tract publishes the author's Leiden research of
 being joint work with A. Pethő and Chapter 8 with N. Tzanakis; "the
 results of this chapter have been published in de Weger [1987]" opens
 Chapter 5 (page 102). No DOI is recorded, and a Crossref bibliographic
-query returned nothing usable.
+query returned nothing usable. The paper of de Weger [1987], J. Number
+Theory 26 (1987) 325–367, is held and carded at
+[[library/de_weger_1987_exponential_diophantine_lattice_reduction/_index|de Weger (1987)]],
+unread; which of its theorems the tract's Theorem 5.2 corresponds to was
+not checked there.
 
 The inspected copy is the CWI repository scan reached from the
 [record](https://ir.cwi.nl/pub/13190) through its PDF link

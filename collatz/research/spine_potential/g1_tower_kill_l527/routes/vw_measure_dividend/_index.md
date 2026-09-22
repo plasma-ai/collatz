@@ -106,13 +106,15 @@ If YES, μ ≈ 5.714 at the corridor flagship (θ enclosure (4.7143,
 4.7144), the certified row above) and the 0.825K ceiling stands —
 the review-level reading closes confirmatory. If NO, μ = θ ≈ 4.7143
 and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
-bit is settleable without the unobtainable text: a day-sized
+bit is settleable without the then-unobtainable text (the 1991 print
+is now held; see the caution closing this paragraph): a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or one
 interlibrary scan (J. Number Theory 39 (1991) 225–236 / Result.
 Math. 50 (2007) 141–153). Import-target repoint, same school,
 superseding: SV 2007 states general K AND general place with the
 measure included, so the fetch obligation points there rather than
-at VW 1991 (a Springer wall replaces an Elsevier wall); the bridge
+at VW 1991 (a Springer wall in place of the Elsevier wall, which has
+since come down; see the caution closing this paragraph); the bridge
 is one fetch plus a hypothesis-fidelity check, zero new mathematics.
 Fetch status — PARTIALLY MET, review-level: SV 2007 is pinned exactly
 (O. Sankilampi, K. Väänänen, "On the values of Heine series at
@@ -134,7 +136,12 @@ at `D = 1` (as
 [[library/vaananen_wallisser_1991_jnt/theorem_1|the card records it]]),
 and that transcription's exponent `θ = 1 + (1+√5)/(2 − γ(3+√5))`
 already contains the "+1" the surcharge question asks about — a
-comparison of records, not a reading of the print.
+comparison of records, not a reading of the print. The Elsevier wall
+this paragraph names is down: the 1991 paper's open-archive PDF is held
+on [[library/vaananen_wallisser_1991_jnt/_index|its card]], unread
+there, with Theorem 1 located on page 226 and the printed exponent
+`θ(γ, D)` recorded in the card's digest; this paragraph's YES/NO
+reading was not redone against it.
 
 The fiber-currency path this route carries, end to end: the tape
 form fixes ν(w)-integrality as the single non-positional input

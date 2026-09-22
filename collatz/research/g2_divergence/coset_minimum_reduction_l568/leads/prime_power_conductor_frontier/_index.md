@@ -57,16 +57,19 @@ B = max{log(s/h′(m)) + 0.5, 10.99}, the degenerate m = 2^j line handled
 by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349;
 [[library/chim_2025_jnt/_index|carded, unread]]) sharpens B² toward
 log B, extending the floor's reach past the Korobov ceiling. (Caution:
-the Chim sharpening is stated here flatly, but no copy is held, no page
-cites a numbered statement of it, and the consumers disagree on the
-cap's shape — C(p) log max(A, K) on L219's chim_wild_prime_cap lead
+the Chim sharpening is stated here flatly; the copy is held on the card
+(the publisher's open-access PDF, unread there beyond its first pages),
+no page cites a numbered statement of it, and the consumers disagree on
+the cap's shape — C(p) log max(A, K) on L219's chim_wild_prime_cap lead
 against C(p) log A log K on mixed_exponent_prime_frontier — neither
-checked against the print; the log B claim rests on the published
-abstract.) Read on this ladder: uniform over adversarially cut families of
-anchored windows, it forces least representatives of the stage-end
-cylinder family — the f = 1 stratum of L557's factored normal form
-(L557 tier 0 per the ledger; at a9fa24a6a it read tier 1) verbatim — up to
-exp(cn/log S). Through the step identity carried by
+checked against the print, whose main statement is Theorem 2.1 (page
+298); the log B claim is what the abstract (page 295) and the
+introduction (page 297) state.) Read on this ladder: uniform over
+adversarially cut families of anchored windows, it forces least
+representatives of the stage-end cylinder family — the f = 1 stratum of
+L557's factored normal form (L557 tier 0 per the ledger; at a9fa24a6a it
+read tier 1) verbatim — up to exp(cn/log S). Through the step identity
+carried by
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/ladder_step_closure/_index|ladder_step_closure]],
 composition up the ladder pays one fresh two-term S-unit per rung
 (two-log prices per rung, never n-log per reset). The 2-power-conductor

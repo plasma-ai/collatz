@@ -8,7 +8,8 @@ desc: |-
   wild p >= 5 -- the terrain where L219's O2 door holds no law,
   L221's Form C(i) names a factorization black box, and L75's
   smoothness cap names Bugeaud-Laurent's quadratic bound beside
-  Yu's C(p) log B linear one. No shelf copy. Tier-0 lead material.
+  Yu's C(p) log B linear one. Held on the Chim card, unread.
+  Tier-0 lead material.
 tags: []
 sources: []
 status: open
@@ -48,7 +49,7 @@ the archimedean window]].
 
 **The published instrument.** Kwok Chi Chim, *Lower bounds for
 linear forms in two p-adic logarithms*
-([[library/chim_2025_jnt/_index|carded, unread; no copy held]]), Journal
+([[library/chim_2025_jnt/_index|carded, its open-access PDF held, unread]]), Journal
 of Number Theory 266 (2025), 295-349, doi 10.1016/j.jnt.2024.07.012,
 bounds exactly the object these windows name: v_p(alpha1^{b1} - alpha2^{b2})
 for fixed algebraic alpha1, alpha2, with explicit constants of
@@ -76,9 +77,15 @@ quadratic bound and Yu's C(p) log B linear bound, both effective at
 the pair (2, 3), as its smoothness-cap exit]] -- Chim is a
 constants-grade sharpening in the specialized two-logarithm genre,
 Bugeaud-Laurent's, reaching the log B dependence Yu's general bound
-already prints. No copy is held: the linear-forms shelf's Chim card
-exists but is unread, with no copy behind it. Tier-0 context: a
-published cap calibrates and prices these windows, it verifies nothing.
+already prints. The copy is held:
+[[library/chim_2025_jnt/_index|the linear-forms shelf's Chim card holds
+the publisher's open-access PDF, unread beyond its first pages]]; its
+abstract (page 295) and introduction (page 297) state the log B
+dependence in place of the (log B)^2 of Bugeaud-Laurent, and its main
+statement is Theorem 2.1 (page 298), located there and not read for
+this lead, so the cap shape above stays this lead's reading of the
+abstract. Tier-0 context: a published cap calibrates and prices these
+windows, it verifies nothing.
 
 **What a cap is not.** The O2 door's refutations are untouched by
 this instrument: the door asks whether v_p is COMPUTED from word
@@ -102,12 +109,13 @@ Yu genre already carries -- it bounds how much of Delta any single
 wild prime can carry at corner scale Delta = 2^{p'} - 3^{q'}, the
 exact quantity the black box hides.
 
-**Upgrade.** Acquire the paper onto the linear-forms shelf beside
-the Bugeaud-Laurent 1996 card; extract the (2, 3)-specialized
-constants C(p) per wild prime, benchmarking them against the held
-Yu-line tool already on that shelf (palojarvi_seppala_2022); then
-test the cap in exact arithmetic against the in-corpus witnesses --
-the O2 sweep's fifteen wild primes p <= 59 with their same-cell
-pairs, and the corner Delta's parameters -- before any door
-consumes it. Until a door consumes the extracted constants, the
-paper is tier-0 context and this entry is its only corpus record.
+**Upgrade.** The paper is on the linear-forms shelf beside the
+Bugeaud-Laurent 1996 card; extract the (2, 3)-specialized
+constants C(p) per wild prime from its Theorem 2.1, benchmarking
+them against the held Yu-line tool already on that shelf
+(palojarvi_seppala_2022); then test the cap in exact arithmetic
+against the in-corpus witnesses -- the O2 sweep's fifteen wild
+primes p <= 59 with their same-cell pairs, and the corner Delta's
+parameters -- before any door consumes it. Until a door consumes
+the extracted constants, the paper is tier-0 context and this
+entry is its only corpus record.

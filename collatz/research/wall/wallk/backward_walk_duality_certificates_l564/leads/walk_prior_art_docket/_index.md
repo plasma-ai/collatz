@@ -69,8 +69,13 @@ contains the back-tracing uniqueness/trichotomy rows (Theorems
 — adjacent back-walk species, no pruning-completeness or minima
 monotonicity. The one still-owed check is **Wirsching DM148**
 ("small sequences", the fiber counts, the feasible-vector residue
-lemma; paywalled — only its abstract and the bibliography-1
-annotation of the 1998 book are read).
+lemma): the paper is now held on
+[[library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|the
+Wirsching (1996) card]] (publisher's open-archive PDF, unread there;
+its small-sequences section is Section 2, pages 272–277, with Theorem
+2.4 on page 276), paywalled when this docket was written, with only
+its abstract and the bibliography-1 annotation of the 1998 book read;
+the check itself is still owed.
 
 **The one direct hit: the walk map is published.** Banerji, "Some
 properties of the 3n+1 function", Cybernetics and Systems 27 (1996)
@@ -104,7 +109,7 @@ Bernstein–Lagarias sentence that their results "are not related to the
 weighing conjugacy-flavored attacks.
 
 **What would sharpen it.** The Banerji primary (interlibrary/T&F); the
-Wirsching DM148 primary (the one completeness-neighbor check still
-owed above); and source confirmation of the far-side attribution
-details carried at hedge (Crandall 1978's endpoint-1 display — cite
-no theorem number until read at source).
+Wirsching DM148 check on the held copy (the one completeness-neighbor
+check still owed above); and source confirmation of the far-side
+attribution details carried at hedge (Crandall 1978's endpoint-1
+display — cite no theorem number until read at source).

@@ -62,14 +62,17 @@ index, but its full text was not available.
 
 The 1991 paper is carded at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen--Wallisser (1991)]],
-unread there: no copy was opened for the card, and its
+unread there: the publisher's open-archive PDF is held on the card and
+Theorem 1 located on its page 226, but its
 [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page carries
-the ramp lead's D = 1 transcription and the zbMATH review's statement.
+the ramp lead's D = 1 transcription and the zbMATH review's statement,
+not a clause-by-clause reading of the print.
 Cautions carried from the card: the spelling "Walliser" above is the
 card's "Wallisser"; and the statement under Standing below that neither
-the 1991 nor the 2006 primary was fetched is stale -- the ramp lead's
-main page records the 1991 paper as primary-read in full, a reading the
-card does not check.
+the 1991 nor the 2006 primary was hypothesis-checked stands beside the
+ramp lead's main page, which records the 1991 paper as primary-read in
+full, a reading the card does not check; the card holds the publisher's
+PDF, unread there.
 
 The official primary
 
@@ -99,6 +102,7 @@ into the candidate proof.
 The search confirms that p-adic Tschakaloff values are an established
 literature, but it does not resolve whether the precise denominator-heavy
 range proved in `derivation.md` is already known.  In particular, neither
-the 1991 nor the 2006 primary was fetched and hypothesis-checked.  Novelty
-is unresolved.
+the 1991 nor the 2006 primary was hypothesis-checked (the 1991 print is
+now held on its card, unread there; the 2006 primary is not held).
+Novelty is unresolved.
 

@@ -221,8 +221,9 @@ is the transfer gap (link 4): non-AP H1 schedules whose regrouping
 still collapses to one Tschakaloff-type value.
 Novelty is unresolved
 ([[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/literature|literature]]):
-the located p-adic Tschakaloff primaries were not fetched and
-hypothesis-checked, and the argument is written self-contained so that
+the located p-adic Tschakaloff primaries were not hypothesis-checked
+(the 1991 print is now held on its card, unread there; the 2006 primary
+is not held), and the argument is written self-contained so that
 validity does not rest on novelty.
 
 ## Assessment
@@ -579,8 +580,8 @@ census of record.**
   is the one substantive reason to fetch the full text). The strip is
   an instance of the field's own named open problem — AMV Remark 3:
   removing "`q` nearly an integer". Unobtained primary trails standing:
-  AK I/II, VW 1991 full text, KSV 2006, SV 2007, Rochev's Izvestiya
-  paper.
+  AK I/II, VW 1991 full text (now held on its card, unread there),
+  KSV 2006, SV 2007, Rochev's Izvestiya paper.
 - **The school's own frontier marks the corridor regime conjectural.**
   The Finnish school's print says of the corridor's demand exactly what
   the wall shows: "nearly an integer … should not be needed" (AMV
@@ -661,15 +662,18 @@ print: `Γ(2) = (5−√17)/4 = 0.2192 < γ` — no `D ≥ 2` form at this pair.
 
 The paper is carded unread at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]]:
-no copy was opened for the card, and its
+the publisher's open-archive PDF is held there and Theorem 1 located on
+its page 226, but its
 [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page carries
 this lead's `D = 1` transcription above and the zbMATH review's
-general-`D` window, so the theorem numbering, pages and constants above
-rest on this lead's copy, not on the card. Cautions carried from the
+general-`D` window, not a clause-by-clause reading of the print, so the
+constants above rest on this lead's copy. Cautions carried from the
 card: the `H` in the measure `H^{−θ−ε}` is undefined in the
-transcription above; and the "Unobtained primary trails standing" list
-above names "VW 1991 full text" while this section says primary-read in
-full.
+transcription above, and the card now records the print's definition,
+the maximum of the `|H_j|` (page 226); and the "Unobtained primary
+trails standing" list above now marks "VW 1991 full text" as held on
+its card, unread there, while this section says primary-read in full,
+a reading the card does not check.
 
 Retrieval deltas on the surrounding shelf, same sweep, transcription
 level: (i) the Amou–Matala-aho–Väänänen primary (Acta Arith. 127

@@ -69,8 +69,9 @@ constant "~(38n)^n" in a theorem-level comparison of constants. The
 first carrier is held and carded at
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|Palojärvi–Seppälä
 2022]], whose own read status is unread; the second, the Chim thesis, is
-a different document from Chim's J. Number Theory paper carded at
-[[library/chim_2025_jnt/_index|Chim (2025)]] and is not held. No theory
+not held and is a different document from Chim's J. Number Theory paper
+carded at [[library/chim_2025_jnt/_index|Chim (2025)]], whose
+publisher's PDF is held there, unread. No theory
 page cites this paper:
 [[theory/g1_tower/L591_linear_forms_import_row/_index|L591]] consumes
 the Kummer-conditioned 1989 theorem through de Weger's tract and lists

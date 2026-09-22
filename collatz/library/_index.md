@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T07:35:38Z
+updated: 2026-09-22T09:31:57Z
 ---
 
 # library
@@ -279,9 +279,9 @@ PTRF print is not held.
 linear forms in two p-adic logarithms, read by one open lead, from the
 abstract, as a per-prime cap v_p(2^A − 3^K) ≤ C(p) log max(A, K) at
 every wild prime, and named by three routes and a second lead as the
-log B sharpening of Bugeaud–Laurent's constants. No copy is held,
-nothing was read from the print, and no numbered statement is
-consumed.
+log B sharpening of Bugeaud–Laurent's constants. The publisher's
+open-access PDF is held, read only at its first pages to identify the
+file and locate Theorem 2.1; no numbered statement is consumed.
 
 [[library/collatz|collatz]]: Source interfaces for the 3x+1 problem: map conventions, established
 conclusions, arithmetic bridge questions, and guides to thematic reading.
@@ -354,6 +354,14 @@ focused source comparison retained, source proofs unverified.
 
 [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|de_mol_2009_solvability_boundaries_tag_systems/]]: De Mol (2009): survey of the boundaries of solvability and unsolvability in
 tag systems, with computer-experimental results on very small tag systems.
+
+[[library/de_weger_1987_exponential_diophantine_lattice_reduction/_index|de_weger_1987_exponential_diophantine_lattice_reduction/]]: B. M. M. de Weger (1987), J. Number Theory 26, 325–367: algorithms
+finding all solutions of 0 < x − y < y^δ (Section 4: Theorems 4.1, 4.3
+and 4.6) and of x + y = z (Section 5: Theorems 5.1, 5.3 and 5.4) in
+integers composed of fixed primes, from Gelfond–Baker bounds reduced by
+the L³ lattice basis reduction algorithm; the paper in which the held
+1989 tract says its Chapter 5 results were published. Publisher's
+open-archive PDF held; unread.
 
 [[library/de_weger_1989_algorithms_diophantine_equations/_index|de_weger_1989_algorithms_diophantine_equations/]]: de Weger (1989), CWI Tract 65: Yu's p-adic linear-forms lemma with its
 explicit constant table (Lemma 2.6, the 2-adic carrier of L591), and the
@@ -446,7 +454,8 @@ lower bound that L611 records through ESS's page 3 and that the
 est_uniform_count_check lead read in print; no statement here is
 imported into a claim.
 
-[[library/everett_1977_iteration/_index|everett_1977_iteration/]]: Everett 1977 density-of-descent paper; abstract inspected, full-text statements unread.
+[[library/everett_1977_iteration/_index|everett_1977_iteration/]]: Everett 1977 density-of-descent paper; the publisher's open-archive PDF
+is held, its Theorem 2 (page 45) located, the statements unread.
 
 [[library/evertse_1984_sums_of_s_units/_index|evertse_1984_sums_of_s_units/]]: Evertse (1984): only finitely many nondegenerate projective S-unit
 solutions of x_0 + ... + x_n = 0 over a number field (Theorem 1,
@@ -969,9 +978,10 @@ f(qx) = xf(x) + 1 at rational points; the SATZ on pages 200-201.
 [[library/vaananen_wallisser_1991_jnt/_index|vaananen_wallisser_1991_jnt/]]: Väänänen–Wallisser (1991): a linear independence measure over Q for the
 values f(gamma_1), ..., f(gamma_D) of the p-adic series
 f(z) = sum q^{n(n-1)/2} z^n at rational q with |q|_p < 1, under the
-window 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D); no
-copy opened, so the card is unread and carries the ramp lead's D = 1
-transcription and the zbMATH review's statement.
+window 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D); the
+publisher's open-archive PDF is held and Theorem 1 located on page 226,
+but the card is unread and carries the ramp lead's D = 1 transcription
+and the zbMATH review's statement.
 
 [[library/varju_2016_bernoulli_convolutions/_index|varju_2016_bernoulli_convolutions/]]: Varju (2016): survey of recent progress on the regularity of Bernoulli convolutions.
 
@@ -997,6 +1007,15 @@ measures for the first-order rational case.
 with 0 < |alpha|_p < 1, when f satisfies P(z, f(z), f(z^d)) = 0 under two
 degree conditions -- the source Bugeaud-Yao cite for their transcendence
 step (first-order equations meet the conditions outright).
+
+[[library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|wirsching_1996_predecessor_sets_combinatorial_structure/]]: Günther Wirsching (1996), Discrete Math. 148, 265–286: 3n + 1
+predecessor sets represented by admissible finite integer sequences
+(Section 1), the small sequences with a money-changing lower bound for
+predecessor counts (Section 2, Theorem 2.4 on page 276), and an
+averaging heuristics on small sequences with a limiting density on the
+unit interval (Section 3, Theorem 3.5); the Wirsching DM148 check
+L564's walk_prior_art_docket lead owes. Publisher's open-archive PDF
+held; unread.
 
 [[library/wu_2000_linear_independence_thesis/_index|wu_2000_linear_independence_thesis/]]: Wu (2000): doctoral thesis (dir. Rhin) with the complete formal statement of
 Rhin's proposition (p. 82, Prop. III-1.1) -- the primary printed source for

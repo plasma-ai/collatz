@@ -2,7 +2,8 @@
 name: library/vaananen_wallisser_1991_jnt/theorem_1
 title: "Theorem 1: the D-point p-adic measure, as the records carry it"
 desc: |
-  Theorem 1 as the corpus records it (unread here): for rational q with
+  Theorem 1 as the corpus records it (the print is held on the card and
+  Theorem 1 located on its page 226; unread here): for rational q with
   |q|_p < 1 and points gamma_1, ..., gamma_D in Q* with no ratio a power
   of q, a linear independence measure over Q for f(gamma_1), ...,
   f(gamma_D) under 1 + log|q|_p / log H(q) < (2D + 1 - sqrt(1 + 4D^2))/(2D);
@@ -20,8 +21,10 @@ updated: 2026-09-09T18:08:31Z
 
 ## Statement
 
-Not read from the print. Two records carry it, and this page keeps them
-apart.
+Not read from the print for this page: the print is held on the source
+card, which locates Theorem 1 on page 226 and records what is printed
+there; this page keeps the two records below apart and does not check
+them against it.
 
 The zbMATH review (Zbl 0747.11030, Patrice Philippon), for general D:
 f(z) = Σ_{n≥0} q^{n(n−1)/2} z^n with q ∈ Q and |q|_p < 1; for

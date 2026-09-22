@@ -129,11 +129,12 @@ full: measure strength `θ ≈ 48.93` at `(2/3, 2, D = 1)`, window
 (the `n = 0` rung); ladder-exactness is met exactly on the ray. The
 1991 paper is carded unread at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]]:
-no copy was opened for the card, and its
+the publisher's open-archive PDF is held there and Theorem 1 located on
+its page 226, but its
 [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page carries
 the ramp lead's `D = 1` transcription and the zbMATH review's general
-statement, so the `θ ≈ 48.93` instance rests on the ramp lead's copy,
-not on a print read for the card. The
+statement, not a clause-by-clause reading of the print, so the
+`θ ≈ 48.93` instance rests on the ramp lead's copy. The
 lane's fence terms are hereby ANSWERED for the exactly-linear ray
 family — the fence's remaining force is entirely off-ray (general
 words), where R3 stands unchanged. Also of record: a published

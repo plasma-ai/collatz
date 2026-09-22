@@ -45,6 +45,7 @@ Sources in this subject are cataloged individually:
 - [[library/applegate_lagarias_1995_density_bounds_1/_index|applegate_lagarias_1995_density_bounds_1]]
 - [[library/applegate_lagarias_1995_density_bounds_2/_index|applegate_lagarias_1995_density_bounds_2]]
 - [[library/krasikov_1989_how_many_numbers/_index|krasikov_1989_how_many_numbers]]
+- [[library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|Wirsching (1996): the combinatorial structure of 3n + 1 predecessor sets through admissible and small sequences, with a money-changing lower bound for predecessor counts (Theorem 2.4) and an averaging heuristics; the Discrete Math. 148 check L564's walk_prior_art_docket lead owes]] (unread; publisher's PDF held).
 
 ## Analytic foundations
 
