@@ -111,8 +111,9 @@ hypotheses hold for f(n) = ⌈2^{√n}⌉, which is non-decreasing, unbounded
 and submultiplicative (√(n + m) ≤ √n + √m and ⌈x⌉⌈y⌉ ≥ ⌈xy⌉ for
 x, y ≥ 1). Cassaigne's paper, the page's primary citation, is carded at
 [[library/cassaigne_2002_intermediate_complexity/_index|Cassaigne (2002)]],
-an unread bibliographic card with no held copy, whose statements of
-Theorem 3 are the route's record. The Morse–Hedlund theorem the paper
+whose publisher's PDF is held and unread, with Theorem 3 (page 178)
+located on the print and the route's statements of it not checked
+there. The Morse–Hedlund theorem the paper
 cites as [20] is carded at
 [[library/morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938)]].
 

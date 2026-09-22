@@ -36,7 +36,7 @@ conclusion. See [[library/reading_routes|the series reading route]].
 Sources in this subject are cataloged individually:
 
 - [[library/allouche_shallit_2003_automatic_sequences/_index|allouche_shallit_2003_automatic_sequences]]
-- [[library/ostrowski_1922_hamburg/_index|Ostrowski (1922): the original source of the Ostrowski numeration system L187 consumes, read here only as Allouche–Shallit's Theorem 3.9.1]] (unread; no copy held).
+- [[library/ostrowski_1922_hamburg/_index|Ostrowski (1922): the original source of the Ostrowski numeration system L187 consumes, read here only as Allouche–Shallit's Theorem 3.9.1]] (unread; publisher's PDF held).
 - [[library/alessandri_berthe_1998_three_distance_theorems/_index|alessandri_berthe_1998_three_distance_theorems]]
 - [[library/slater_1967_pcps/_index|Slater (1967): gaps and steps for nθ mod 1; the three-gap return-time theorem recorded as the held Alessandri–Berthé survey states it, with that carrier's hypotheses]] (unread; no copy held).
 - [[library/grepstad_lev_2014_bounded_discrepancy_rotation/_index|grepstad_lev_2014_bounded_discrepancy_rotation]]

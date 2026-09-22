@@ -20,8 +20,12 @@ updated: 2026-09-09T20:48:36Z
 
 ## Statement
 
-Not read in the source: the paper is not held, and the label and page
-under which it states the representation are unknown here. The statement
+Not read in the source: the paper is held on the source card, where
+its greedy expansion of an integer in the convergent denominators is
+located as the unlabeled display (1) on page 78, with the digit bound
+b^{(e)} <= a_{i_e+1} on page 80, neither checked clause by clause
+against the carrier statement below; the paper's own statement of
+uniqueness and of the carry condition was not located. The statement
 below is Theorem 3.9.1 of the held
 [[library/allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 (2003)]], page 106, whose notes on page 126 say "Theorem 3.9.1 is due to
@@ -60,7 +64,8 @@ uses below.
 ## Proof and use
 
 **Read status: unread in the source.** The paper's own statement and
-proof were not read. The carrier statement was read clause by clause on
+proof were not read; its display (1) on page 78 is located on the source
+card, not checked here. The carrier statement was read clause by clause on
 the page image of page 106 of the held Allouche–Shallit PDF, and its
 proof with (3.33) on the text layer of pages 106–107; that proof is not
 verified here.

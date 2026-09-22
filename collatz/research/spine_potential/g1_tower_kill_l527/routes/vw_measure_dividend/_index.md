@@ -108,19 +108,23 @@ the review-level reading closes confirmatory. If NO, μ = θ ≈ 4.7143
 and the ceiling SHARPENS to `δ₂ ≤ 0.7879K + O(1)` — 3.7 points. The
 bit is settleable without the then-unobtainable text (the 1991 print
 is now held; see the caution closing this paragraph): a day-sized
-refutation-charged derivation audit of Rochev 2010 at w = 2, or one
-interlibrary scan (Result. Math. 50 (2007) 141–153; the J. Number
-Theory 39 (1991) 225–236 scan is superseded by the held print).
+refutation-charged derivation audit of Rochev 2010 at w = 2, or a
+page read of the Result. Math. 50 (2007) 141–153 print, held on
+[[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]]
+and unread there (the J. Number Theory 39 (1991) 225–236 scan is
+superseded by the held print).
 Import-target repoint, same school, superseding: SV 2007 states
-general K AND general place with the measure included, so the fetch
-obligation points there rather than at VW 1991 (a Springer wall in
-place of the Elsevier wall, which has since come down; see the
-caution closing this paragraph); the bridge is one fetch plus a
-hypothesis-fidelity check, zero new mathematics.
-Fetch status — PARTIALLY MET, review-level: SV 2007 is pinned exactly
-(O. Sankilampi, K. Väänänen, "On the values of Heine series at
-algebraic points", Result. Math. 50 (2007), 141–153, DOI
-10.1007/s00025-006-0240-2; full text paywalled, no OA location), and
+general K AND general place with the measure included, so the
+obligation points there rather than at VW 1991 (both prints are now
+held on their cards; the Springer wall and the Elsevier wall this
+paragraph once named are down; see the caution closing this
+paragraph); the bridge is a hypothesis-fidelity check against the
+held print, zero new mathematics.
+Fetch status — MET at holding level, the reading still review-level:
+SV 2007 is pinned exactly (O. Sankilampi, K. Väänänen, "On the values
+of Heine series at algebraic points", Result. Math. 50 (2007),
+141–153, DOI 10.1007/s00025-006-0240-2; the publisher's PDF is held
+on its card, unread there, with Theorem 1 located on page 142), and
 the zbMATH review's transcribed M-formula anchors the triangulation:
 `M = 1/Γ(D,0)` exactly (minimal case `M = φ² = 2.618…`, window
 `φ = 1.618…` covering `ω₂ = L3` — the golden window; two-point/
@@ -128,10 +132,10 @@ derivative/`d = 2`/`n = 1` cases all drop below `L3`, with `M̃ = 17`
 and `M/(M−1) = (√17+1)/4` reproducing the strip-infimum row to the
 digit, and `θ = (M−1)/(1−Mγ)` reproducing the corridor-flagship and
 constant-gap enclosures). The publisher abstract confirms archimedean
-AND p-adic cases with a measure given. Still walled: the printed
+AND p-adic cases with a measure given. Still unread: the printed
 measure EXPONENT — the surcharge bit stays on the derivation-audit
-YES; the interlibrary scan of Result. Math. 50, 141–153 remains the
-one-fetch confirmation target. Caution from the card: this paragraph
+YES; the held Result. Math. 50, 141–153 print, unread on its card,
+is the one-read confirmation target. Caution from the card: this paragraph
 treats the paper as walled, though the ramp lead transcribed Theorem 1
 at `D = 1` (as
 [[library/vaananen_wallisser_1991_jnt/theorem_1|the card records it]]),
@@ -178,9 +182,10 @@ question closes in the confirmatory direction; the sharpening branch
 archimedean height, against the product formula. Scope: a
 derivation-audit verdict on the method family (VW 1991's Stihl–Padé
 proof is one member), not a
-page-image of the Satz — the one-fetch confirmation target stays
-SV 2007. Companion mechanism law, machine-checked at the flagship
-modulus (exact 2-adic Hankel valuations `3n²(n+1)/2`; ultrametric
+page-image of the Satz — the one-read confirmation target stays
+SV 2007, held on its card and unread there. Companion mechanism
+law, machine-checked at the flagship modulus (exact 2-adic Hankel
+valuations `3n²(n+1)/2`; ultrametric
 dividend cashing `|Φ_l(q)|₂ = |q|₂^{φ(l)}`): for two-place-big
 rational q the transposed 2-adic window and exponent are the exact
 γ → 1−γ mirror of the printed archimedean ones — verified

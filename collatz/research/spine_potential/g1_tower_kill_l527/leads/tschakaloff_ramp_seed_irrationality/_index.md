@@ -581,7 +581,9 @@ census of record.**
   an instance of the field's own named open problem — AMV Remark 3:
   removing "`q` nearly an integer". Unobtained primary trails standing:
   AK I/II, VW 1991 full text (now held on its card, unread there),
-  KSV 2006, SV 2007, Rochev's Izvestiya paper.
+  KSV 2006, SV 2007 (now held on
+  [[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
+  unread there), Rochev's Izvestiya paper.
 - **The school's own frontier marks the corridor regime conjectural.**
   The Finnish school's print says of the corridor's demand exactly what
   the wall shows: "nearly an integer … should not be needed" (AMV
@@ -700,8 +702,11 @@ place-count reading (the printed "one place to consider" vs the
 proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
 carries a flagged reading debt. Unopened windows remaining on the
 shelf, named with their deciding quantities: Sankilampi–Väänänen,
-Results Math. 50 (2007), 141–153 (window `γ < M/(M−1)`; covers
-`log₂3` iff `M = 2` in the minimal case; `M` unpinned);
+Results Math. 50 (2007), 141–153 (now held on
+[[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
+unread there, Theorem 1 with its window (5) located on page 142;
+window `γ < M/(M−1)`; covers `log₂3` iff `M = 2` in the minimal case;
+`M` unpinned here);
 Bundschuh–Väänänen, Int. J. Number Theory 7 (2011), 431–447 (p-adic
 Nesterenko dimension route at rational `q`, bound unread — dimension
 `≥ 2` at `(3,2)` would be a qualitative second citation);

@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T18:08:10Z
+updated: 2026-09-22T19:23:01Z
 ---
 
 # library
@@ -147,7 +147,8 @@ and real shift gamma, via the three distance theorem; Corollary 1 gives
 8N(log q_K + 1) + 4q_{K+1}(log(N/q_K) + 2) for q_K <= N < q_{K+1}.
 
 [[library/berg_meinardus_1994_functional_equations/_index|berg_meinardus_1994_functional_equations/]]: Berg–Meinardus (1994): forward-orbit generating functions and the linear
-functional equations equivalent to the Collatz conjecture.
+functional equations equivalent to the Collatz conjecture. Publisher's
+PDF held; unread.
 
 [[library/bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic/]]: Bernstein (1994): the 3N+1 conjecture restated non-iteratively as Z^+
 contained in Phi((1/3)Z), via the 2-adic permutation Phi.
@@ -251,12 +252,12 @@ with the strict event, normal-domain hypothesis and translated-lattice
 statement checked. Its boundary error is compared with the stronger
 uniform endpoint estimate proved in the survival toolkit.
 
-[[library/cassaigne_2002_intermediate_complexity/_index|cassaigne_2002_intermediate_complexity/]]: Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: unread, no free
-copy located. The strip_zero_entropy_closure route records its Theorem 3
+[[library/cassaigne_2002_intermediate_complexity/_index|cassaigne_2002_intermediate_complexity/]]: Cassaigne (2002), DLT 2002, LNCS 2450, pages 173–184: publisher's PDF
+held; unread. The strip_zero_entropy_closure route records its Theorem 3
 with the worked phi(n) = sqrt(n) example as giving a uniformly recurrent
-binary word with log_2 p(n) ~ sqrt(n), in exponent form only. Every
-statement here is the route's record, not a reading of the print, and
-no claim consumes the paper.
+binary word with log_2 p(n) ~ sqrt(n), in exponent form only; Theorem 3
+(page 178) and the example (page 183) are located on the print, not
+checked against the route's record, and no claim consumes the paper.
 
 [[library/ceccherini_grigorchuk_delaharpe_1999_amenability/_index|ceccherini_grigorchuk_delaharpe_1999_amenability/]]: Ceccherini-Silberstein–Grigorchuk–de la Harpe (1999): amenability of
 set-theoretical pseudogroups of partial bijections. Theorem 7, the Tarski
@@ -717,11 +718,11 @@ applications remain unchecked.
 
 [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups/]]: Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
 algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
-10.1007/s00222-018-0831-z). No file held: the paper was never posted to
-arXiv, the journal version is Springer-paywalled, and the author's Michigan
-State page links only a read-only Springer SharedIt copy (rdcu.be/8ANE).
-Note the title: it is "blowups of algebraic tori", not "of projective
-space". Proves gcd inequalities for multivariable polynomials evaluated...
+10.1007/s00222-018-0831-z). Publisher's PDF held, unread: the paper was
+never posted to arXiv, and the author's Michigan State page links a
+read-only Springer SharedIt copy (rdcu.be/8ANE). Note the title: it is
+"blowups of algebraic tori", not "of projective space". Proves gcd
+inequalities for multivariable polynomials evaluated...
 
 [[library/levin_peres_wilmer_2009_markov_chains_mixing_times/_index|levin_peres_wilmer_2009_markov_chains_mixing_times/]]: Levin, Peres, and Wilmer: finite Markov chains, coupling, and mixing; first-edition source.
 
@@ -858,7 +859,7 @@ Ostrowski numeration system L187 (tier 0) consumes -- every non-negative
 integer is uniquely sum b_i q_i over the convergent denominators of an
 irrational alpha, with 0 <= b_0 < a_1, 0 <= b_i <= a_{i+1} and
 b_i = a_{i+1} forcing b_{i-1} = 0 -- read here only as Allouche-Shallit's
-Theorem 3.9.1. No copy of the paper is held; unread.
+Theorem 3.9.1. Publisher's PDF held, its display (1) on page 78; unread.
 
 [[library/palojarvi_seppala_2022_padic_linear_form/_index|palojarvi_seppala_2022_padic_linear_form/]]: Palojarvi-Seppala (2022): explicit p-adic Baker-type lower bound for a
 linear form in logarithms -- the tool for 2-adic and 3-adic divisibility
@@ -926,6 +927,15 @@ generator forces Lebesgue measure.
 
 [[library/salehi_golsefidy_varju_2012_expansion_perfect_groups/_index|salehi_golsefidy_varju_2012_expansion_perfect_groups/]]: Salehi Golsefidy-Varju (2012): expansion in perfect groups -- the general
 super-approximation theorem for square-free moduli.
+
+[[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|sankilampi_vaananen_2007_heine_series_algebraic_points/]]: O. Sankilampi and K. Väänänen (2007), Results Math. 50, 141–153: for a
+number field K, a place v with |q|_v < 1 and the Heine series f (1)
+with P(x) = x^d, the values 1, f^<u>(α_t q^p) of f and its
+ϑ-derivatives at algebraic points are linearly independent over K,
+with a measure (8) of exponent θ = (s/s_v) M/(M − γ(M − 1)), under the
+window γ < M/(M − 1) (5) with M from (6)–(7) (Theorem 1, page 142);
+the SV 2007 print of L527's vw_measure_dividend route. Publisher's PDF
+held; unread.
 
 [[library/schinzel_1967_two_theorems_gelfond/_index|schinzel_1967_two_theorems_gelfond/]]: Schinzel: explicit archimedean and p-adic logarithm estimates and applications.
 
