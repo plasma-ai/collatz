@@ -22,8 +22,9 @@ Arming: never arm when  S + M + E + R_close > C, where
 Launch stop: nothing is armed once S passes 0.80 x C.
 Reserve: reserve_budget >= r x D (D the parent's estimate in minutes of the
 node's longest substantive step) and >= the largest single Codex step the
-ledger has recorded on any station (--largest-step; the starting estimate the
-maintainer names at launch until one is recorded).
+ledger has recorded for the node's retained step kinds at its work_timeout
+(--largest-step; the starting estimate the maintainer names at launch until
+one is recorded).
 
 Every figure is an estimate. Exit 0 when the arming passes, 1 when it fails,
 2 on bad arguments.
@@ -47,7 +48,7 @@ p.add_argument("--concurrent", type=int, default=1,
 p.add_argument("--closeout-share", type=float, default=0.10)
 p.add_argument("--stop-share", type=float, default=0.80)
 p.add_argument("--largest-step", type=float, default=0.0,
-               help="the largest single Codex step the ledger has recorded on any station")
+               help="the largest single Codex step the ledger has recorded for the node's retained step kinds at its work_timeout")
 p.add_argument("--expected-min", type=float, default=None)
 a = p.parse_args()
 if a.cap <= 0 or a.concurrent < 1 or a.rate <= 0:

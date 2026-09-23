@@ -1,0 +1,15 @@
+{
+  "agent": "codex",
+  "model": "gpt-6-astra",
+  "effort": "high",
+  "sync": false,
+  "detached": false,
+  "step_timeout": "2h",
+  "max_depth": 0,
+  "max_children": 0,
+  "max_descendants": 0,
+  "local": true,
+  "max_iters": 1,
+  "max_cost": 10.0,
+  "reserve_budget": 1.0
+}

@@ -77,7 +77,7 @@ CODEX_CONFIG = {
     'features': {
         'fast_mode': False, 'memories': False,
         'context_management': {'experimental_mode': True},
-        'multi_agent_v2': {'enabled': True, 'max_concurrent_threads_per_session': 8},
+        'multi_agent_v2': {'enabled': False},
     },
     'analytics': {'enabled': False},
 }
@@ -128,6 +128,7 @@ class Case:
     node_options: tuple[tuple[str, object], ...] = ()
     documented_argv: tuple[str, ...] = ()
     fixture_substitutions: tuple[tuple[str, str], ...] = ()
+    documented_paragraph: str = ''
 
 
 def run(argv, *, cwd, env=None, check=True):
@@ -221,6 +222,8 @@ def documented_recipes(station, readme):
     pattern = r'^[ \t]*```(?:sh|shell|bash|zsh)?[ \t]*\n(.*?)^[ \t]*```'
     for fence in re.finditer(pattern, readme, re.M | re.S):
         block = fence.group(1).replace('\\\n', ' ')
+        # The recipe's prose is the paragraph immediately before its fence.
+        paragraph = readme[:fence.start()].rstrip().rsplit('\n\n', 1)[-1]
         for line in block.splitlines():
             words = shlex.split(line, comments=True)
             if not words:
@@ -295,7 +298,7 @@ def documented_recipes(station, readme):
             recipes.append(Case(f'recipe_{len(recipes) + 1}', tuple(cut), **route,
                                 work_timeout=values.get('work_timeout', '6h'),
                                 node_options=tuple(options.items()), documented_argv=tuple(words),
-                                fixture_substitutions=tuple(substitutions)))
+                                fixture_substitutions=tuple(substitutions), documented_paragraph=paragraph))
     return recipes
 
 
@@ -332,9 +335,24 @@ def validate_selection(station, excludes, node_options=()):
     return kept
 
 
+def literal_one_iteration(recipe):
+    """Whether the documented recipe carries a literal `--max-iters=1`, not the ITERATIONS placeholder."""
+    return (dict(recipe.node_options).get('max_iters') == 1
+            and '--max-iters=ITERATIONS' not in dict(recipe.fixture_substitutions))
+
+
 def assert_recipe_composition(station, recipe):
-    """A documented recipe keeps MANAGE or INTEGRATE only under a child grant."""
+    """A documented recipe keeps MANAGE or INTEGRATE only under a child grant.
+
+    A recipe with a literal `--max-iters=1` is an exploration child: it keeps
+    only the station's core steps and carries no child grant.
+    """
     kept = set(names({'steps/' + f for f in filenames(station)} - set(recipe.excludes)))
+    if literal_one_iteration(recipe):
+        if kept != CORE[station]:
+            raise ValueError(f'{station}: one-iteration recipe keeps more than the core: {recipe.documented_argv}')
+        if child_grant(recipe.node_options):
+            raise ValueError(f'{station}: one-iteration recipe carries a child grant: {recipe.documented_argv}')
     if 'MANAGE' not in CHAINS[station].split() or child_grant(recipe.node_options):
         return
     if optional_manage(station) and 'MANAGE' in kept:
@@ -343,11 +361,87 @@ def assert_recipe_composition(station, recipe):
         raise ValueError(f'{station}: recipe keeps INTEGRATE without a child grant: {recipe.documented_argv}')
 
 
+DEFAULT_CEILINGS = {'work_timeout': '6h', 'step_timeout': '2h'}
+
+
+def recipe_ceiling(station, recipe):
+    """A recipe's printed ceiling sum, the bold `**<N>h**` of its paragraph, equals its retained steps' sum.
+
+    The sum is recomputed at the README defaults, or at a recipe's own ceiling
+    flags when its paragraph states their values; a recipe that prints no sum,
+    or changes a ceiling its paragraph does not state, is skipped and recorded.
+    """
+    record = {'recipe': recipe.label, 'documented_argv': list(recipe.documented_argv)}
+    printed = re.findall(r'\*\*(\d+)h\*\*', recipe.documented_paragraph)
+    assert len(printed) <= 1, (station, 'Several printed ceiling sums', recipe.documented_argv)
+    if not printed:
+        return {**record, 'skipped': 'the recipe paragraph prints no bold ceiling sum'}
+    ceilings = {'work_timeout': recipe.work_timeout,
+                'step_timeout': dict(recipe.node_options).get('step_timeout', DEFAULT_CEILINGS['step_timeout'])}
+    changed = {key: value for key, value in ceilings.items() if value != DEFAULT_CEILINGS[key]}
+    if any(value not in recipe.documented_paragraph for value in changed.values()):
+        return {**record, 'skipped': f'the recipe changes a ceiling its paragraph does not state: {changed}'}
+    hours = {}
+    for key, value in ceilings.items():
+        match = re.fullmatch(r'(\d+)h', value)
+        if match is None:
+            return {**record, 'skipped': f'{key} {value} is not a whole number of hours'}
+        hours[key] = int(match.group(1))
+    kept = names({'steps/' + f for f in filenames(station)} - set(recipe.excludes))
+    computed = sum(hours['work_timeout'] if step in WORK_STEPS[station] else hours['step_timeout'] for step in kept)
+    if computed != int(printed[0]):
+        raise ValueError(f'{station}: recipe prints {printed[0]}h but its retained steps sum to {computed}h: '
+                         f'{recipe.documented_argv}')
+    return {**record, 'printed_hours': int(printed[0]), 'computed_hours': computed, 'ceilings': ceilings}
+
+
+def invalid_recipes(station):
+    """Documented recipes the validator must refuse, each with the substring its error names."""
+    core = exclusions_for(station, CORE[station])
+    grant = (('max_depth', 1), ('max_children', 1), ('max_descendants', 1))
+    optional = [step for step in CHAINS[station].split() if step not in CORE[station]]
+    invalid = [
+        ('one_iteration_with_grant',
+         Case('one_iteration_with_grant', core, node_options=(('max_iters', 1), *grant),
+              documented_argv=('--max-iters=1', *core)),
+         'carries a child grant'),
+        ('printed_sum_differs',
+         Case('printed_sum_differs', core, work_timeout=DEFAULT_CEILINGS['work_timeout'], documented_argv=core,
+              documented_paragraph='Core steps; default ceiling sum **99h**.'),
+         'retained steps sum to'),
+    ]
+    if optional:
+        invalid.append(('one_iteration_beyond_core',
+                        Case('one_iteration_beyond_core', exclusions_for(station, CORE[station] | {optional[0]}),
+                             node_options=(('max_iters', 1),), documented_argv=('--max-iters=1',)),
+                        'keeps more than the core'))
+    if 'MANAGE' in CHAINS[station].split():
+        invalid.append(('dead_weight', Case('dead_weight', documented_argv=('--max-iters=3',)), 'without a child grant'))
+    return invalid
+
+
+def assert_recipes_refused(station):
+    """Every invalid recipe raises the named ValueError; an acceptance is a defect."""
+    refused = []
+    for label, recipe, message in invalid_recipes(station):
+        try:
+            assert_recipe_composition(station, recipe)
+            recipe_ceiling(station, recipe)
+        except ValueError as error:
+            assert message in str(error), (station, label, str(error))
+            refused.append({'case': f'{station}_{label}', 'exclude': list(recipe.excludes),
+                            'node_options': dict(recipe.node_options), 'validator_rejected': str(error)})
+        else:
+            raise AssertionError((station, 'Invalid recipe accepted', label, recipe))
+    return refused
+
+
 def cases_for(station, readme):
     documented = documented_recipes(station, readme)
     assert documented, f'{station}: no literal documented init recipe or flag fragment'
     for recipe in documented:
         assert_recipe_composition(station, recipe)
+        recipe_ceiling(station, recipe)
     cases = [Case('full'), Case('core', exclusions_for(station, CORE[station])), *documented]
     cases.append(Case('lower_astra_effort', effort='high'))
     # Capture untouched defaults separately from the 20m acceptance override.
@@ -880,14 +974,10 @@ def check_source(source, receipt=None):
                         assert_frontmatter_text(result, expected_frontmatter(station, step_name, case), filename)
                 steps.append(SimpleNamespace(agent='claude' if '\nagent: claude\n' in text else None))
             refused = assert_refused(station, invalid_selections(station))
+            refused.extend(assert_recipes_refused(station))
+            ceilings = [recipe_ceiling(station, case) for case in cases if case.label.startswith('recipe_')]
             guidance = None
             if 'MANAGE' in CHAINS[station].split():
-                try:
-                    assert_recipe_composition(station, Case('dead_weight', documented_argv=('--max-iters=3',)))
-                except ValueError as error:
-                    assert 'without a child grant' in str(error), (station, str(error))
-                else:
-                    raise AssertionError((station, 'Dead-weight recipe accepted'))
                 guidance = assert_step_guidance(station, readme, commissioning)
             for path in (directory / 'scripts').glob('*.sh'):
                 run(['bash', '-n', str(path)], cwd=source)
@@ -898,8 +988,8 @@ def check_source(source, receipt=None):
             hooks = assert_hook_commands(node, station_output)
             setup = assert_setup_commands(node, station, station_output, steps, cache_matrix=True)
             checks['stations'].append({'station': station, 'recipe_and_route_cases': len(cases),
-                                       'negative_selections': refused, 'step_guidance': guidance,
-                                       'hooks': hooks, 'setup': setup})
+                                       'negative_selections': refused, 'recipe_ceilings': ceilings,
+                                       'step_guidance': guidance, 'hooks': hooks, 'setup': setup})
     assert source_inventory(source) == before, 'Source changed during bounded checks.'
     assert index_digest(source) == before_index, 'Source index changed during bounded checks.'
     checks.update(status='passed', scope='Bounded source rendering and inert hook fixtures',
@@ -1034,7 +1124,7 @@ def main():
             'Setup checks explicit step agents; whole-node Fable Surveyor binary availability belongs to owner preflight.',
             'Documented recipes and named extra interactions are tested, not arbitrary subsets.',
             'Literal recipe flags reach dormant init; named task/input/resource placeholders are recorded substitutions.',
-            'CHALLENGE/RESOLVE pairing and the MANAGE/INTEGRATE child-grant rules are station-validator preflight checks, not Fractal runtime restrictions.',
+            'CHALLENGE/RESOLVE pairing, the MANAGE/INTEGRATE child-grant rules, the one-iteration recipe rule and the printed ceiling-sum check are station-validator preflight checks, not Fractal runtime restrictions.',
             'Librarian high-effort pins and separate max Surveyor dispatch are checked; source-fidelity commissioning and independence require human review.',
             'Step timeout replacement is dispatched; run/iteration deadlines and monetary enforcement need real-loop tests.',
             'Reading input bytes are available; reading compliance and pruning duties need review.',
@@ -1187,6 +1277,9 @@ def main():
                     assert_frontmatter_text((source_dir / 'steps' / filename).read_text(), front,
                                             f'{station}/steps/{filename}')
                 receipt['checks'].extend(assert_refused(station, invalid_selections(station)))
+                receipt['checks'].extend(assert_recipes_refused(station))
+                receipt['checks'].append({'station': station, 'recipe_ceilings': [
+                    recipe_ceiling(station, case) for case in documented_recipes(station, readme)]})
                 assert json.loads((source_dir / 'config.json').read_text()) == NODE_CONFIG
                 expected_codex = {**CODEX_CONFIG}
                 if station == 'surveyor':

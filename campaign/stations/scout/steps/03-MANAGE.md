@@ -10,7 +10,8 @@ and sketches. For each child the launch grant permits, compose it by
 the step set, the flags, and the cap, with the commission written by
 `campaign/guides/commissioning.md`. Record in the checkpoint, per child, its
 return sentence, station, kept optional steps with the commission sentence
-that keeps each one, iterations, and cap. Inspect `fractal node diff <child>`
+that keeps each one, iterations, and cap. Run the chain check
+(`campaign/scripts/ops/chain_check.py`) and inspect `fractal node diff <child>`
 before launch, and launch within the ceilings.
 
 To explore several ideas at once, launch one child per idea the checkpoint

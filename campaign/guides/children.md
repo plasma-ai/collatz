@@ -35,8 +35,8 @@ sentence when it names a child; MANAGE composes the child from it.
 
 A child costs at least three paid steps, the parent's MANAGE and INTEGRATE time,
 and a reserved share of the cap. Ask first whether WORK can return X in its next
-interval, or an in-harness thread can. Commission a child when X needs its own
-worktree, cap, or iterations, or when several X must run at once.
+interval. Commission a child when X needs its own worktree, cap, or iterations,
+or when several X must run at once.
 
 ## Two shapes
 

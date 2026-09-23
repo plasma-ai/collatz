@@ -1,0 +1,6 @@
+---
+requires_approval: false
+agent: claude
+model: claude-opus-5-5
+effort: max
+---

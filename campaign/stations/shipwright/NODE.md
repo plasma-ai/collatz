@@ -107,15 +107,17 @@ composed proof. This applies to early and late intake as well as INTEGRATE.
   children the work needs; MANAGE commissions, launches, censuses, supervises,
   and writes their dispositions; INTEGRATE takes in only settled, committed
   returns, never while re-arming the child. One-iteration children, one idea
-  each, are the normal way to explore several ideas at once, like sub-agent
-  tasks; their acceptance test is a short written account of what the idea
-  gives, its evidence, and the next discriminating question, and they end by
-  design. A stop of a running child is within your authority but discouraged;
-  record its reason and the spend discarded. Structural changes to a deployed
-  seed belong to the parent at a fully stopped boundary; never edit your own
-  steering files.
-  In-harness threads are not children: they produce no returns, and their output
-  is your own author work under every boundary of the commission.
+  each, are the normal way to explore several ideas at once; their acceptance
+  test is a short written account of what the idea gives, its evidence, and
+  the next discriminating question, and they end by design. A stop of a
+  running child is within your authority but discouraged; record its reason
+  and the spend discarded. Structural changes to a deployed seed belong to the
+  parent at a fully stopped boundary; never edit your own steering files.
+  Codex steps run no in-harness threads: the engine turns them off at every
+  Codex launch, and only a node started with `--allow-untracked-subagents`,
+  which a capped node cannot be, gets them back; a pinned Claude step's
+  sub-agents are its own author work under the step's leash, produce no
+  returns, and are not children.
 - **Machine and time.** Bound parallel computation, run long grinds under
   `nice`, and stop your own background writers before a step ends. Read
   `STEP_LIMIT_SECONDS` from the runtime environment: a positive value is the

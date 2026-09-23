@@ -7,7 +7,9 @@
 # classifier. With --blind it adds the blind sealed surveyor's checks: the
 # column-zero pin line, the subscriptions table and the pinned folder
 # (campaign/guides/verification.md "Maintain isolation"). Writes the log and
-# the copies into the receipt folder and filters the log.
+# the copies into the receipt folder and filters the log. After the
+# `_template.toml` dump it runs `chain_check.py` on the node dir, and a refused
+# chain exits 7 once the log is written.
 #
 # The receipt assertion (captain.md "Lean and memory", the stale-receipt
 # fork): the node worktree's inherited `lean/.lake/validated.json` must be a
@@ -57,6 +59,10 @@ cd "$CLONE" || exit 2
     echo "\$ cat $ND/_template.toml"
     cat "$ND/_template.toml"
     echo
+    echo "\$ python3 $OPS/chain_check.py $ND"
+    python3 "$OPS/chain_check.py" "$ND"
+    CHAIN_OK=$?
+    echo "chain check exit $CHAIN_OK"
     echo "\$ fractal node diff $NODE"
     fractal node diff "$NODE"
     echo "exit $?"
@@ -118,4 +124,8 @@ cat "$OUT/inspection.log"
 if [ "$RECEIPT_OK" != "0" ]; then
     echo "inspect_node: Lean receipt mismatch in the node worktree; launch refused (exit 6)"
     exit 6
+fi
+if [ "$CHAIN_OK" != "0" ]; then
+    echo "inspect_node: the chain check refused the composition; launch refused (exit 7)"
+    exit 7
 fi

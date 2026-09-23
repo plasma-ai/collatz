@@ -243,35 +243,41 @@ each in the node's receipt folder.
    single Codex step expected on the node: the largest WORK rate the ledger has
    recorded for the station times the parent's estimate of the node's longest
    substantive step in minutes, and never below the largest single Codex step
-   the ledger has recorded on any station. Until the ledger records a rate, the
-   maintainer names the starting rate and the largest step with the cap at
-   launch, taken from the readiness acceptance's records ([[readiness]] "Bounded
-   live acceptance"), and they enter the ledger as starting estimates; the first
-   run end row replaces them. The exposure of a node is that rate times the
-   substantive step ceiling; it is booked in the arming rule, not avoided by
-   shortening the ceiling, because no deadline sits inside a mathematical
-   computation. Every init passes `--local`, which the preset cannot set
-   (`campaign/stations/README.md` "One commission"). The recipe in
-   [[commissioning]] "Render and launch one leaf" passes `--timeout` and sizes
-   `--max-step-cost` and `--max-iter-cost`; a campaign passes none of the three,
-   and no `--iter-timeout`, because no deadline sits inside a mathematical
-   computation and the per-step and per-iteration cost caps bound a Claude step
-   but only warn on a Codex step. `--max-iters` is passed, so the cap and the
-   iteration count bound the run and the preset ceilings stay as the hang bounds
-   unless a bounded commission lowers `work_timeout` with `--set`.
+   the ledger has recorded for the node's retained step kinds at its
+   `work_timeout`. Until the ledger records a rate, the maintainer names the
+   starting rate and the largest step with the cap at launch, taken from the
+   readiness acceptance's records ([[readiness]] "Bounded live acceptance"), and
+   they enter the ledger as starting estimates; the first run end row replaces
+   them. The exposure of a node is that rate times the substantive step ceiling;
+   it is booked in the arming rule, not avoided by shortening the ceiling,
+   because no deadline sits inside a mathematical computation. Every init passes
+   `--local`, which the preset cannot set (`campaign/stations/README.md` "One
+   commission"). The recipe in [[commissioning]] "Render and launch one leaf"
+   passes `--timeout` and sizes `--max-step-cost` and `--max-iter-cost`; a
+   campaign passes none of the three, and no `--iter-timeout`, because no
+   deadline sits inside a mathematical computation and the per-step and
+   per-iteration cost caps bound a Claude step but only warn on a Codex step.
+   `--max-iters` is passed, so the cap and the iteration count bound the run and
+   the preset ceilings stay as the hang bounds unless a bounded commission
+   lowers `work_timeout` with `--set`.
 4. **Init and pre-start inspection.** Run `fractal node init` through
    `record_cmd.sh`, so the exact command with every flag is logged, then
    `inspect_node.sh`: the deployed `steps/` inventory against the composition,
    each step's frontmatter, `config.json`, `NODE.md` against the commission,
    `_template.toml`, `fractal node diff`, the fork commit, the inherited Lean
    receipt against `HEAD:lean`, `Mathlib.olean`, the LFS pointer count and a
-   copy of `.codex/config.toml` as the accepted pre-start configuration. A
-   receipt mismatch refuses the launch (exit 6), because the node's first hooked
-   commit would then run a full Lean build it was never commissioned to run;
-   re-mint the clone's receipt with `validate.sh` and initialize the node again.
-   Nothing launches with an unresolved scope conflict, an omitted input or a
-   gate that would silently skip commissioned work ([[commissioning]] "Render
-   and launch one leaf").
+   copy of `.codex/config.toml` as the accepted pre-start configuration. The
+   inspection runs the chain check (`chain_check.py`) on the deployed chain,
+   which prints each retained step's route and ceiling for the disposition and
+   the ledger row and refuses the launch (exit 7) when the composition breaks a
+   station rule: a missing core step, an unpaired CHALLENGE or RESOLVE, MANAGE
+   or INTEGRATE on a zero grant or absent under a grant, a one-iteration node
+   with a grant, or `sync` on. A receipt mismatch refuses the launch (exit 6),
+   because the node's first hooked commit would then run a full Lean build it
+   was never commissioned to run; re-mint the clone's receipt with `validate.sh`
+   and initialize the node again. Nothing launches with an unresolved scope
+   conflict, an omitted input or a gate that would silently skip commissioned
+   work ([[commissioning]] "Render and launch one leaf").
 5. **Launch through the clean-environment wrapper.** Run
    `fractal node start <node> --headless` (a continuation adds
    `--continue --max-cost=<cap>`) through `record_cmd.sh`, which strips any
@@ -381,7 +387,9 @@ started.
 - **Unpriced steps.** An unpriced-step warning at init or launch stops the run
   before spend; one seen during a run is a decisive defect for the accounting,
   because its cost is outside the balance and the cap guard ([[commissioning]]
-  "Render and launch one leaf").
+  "Render and launch one leaf"). The engine turns sub-agent threads off at every
+  Codex launch; `--allow-untracked-subagents`, which restores them, is refused
+  together with a cap, so no campaign node carries one.
 - **Estimates alone.** The ledger, the checkpoint reports and the closeout carry
   the engine's and the harness's figures, every one marked an estimate. The
   captain takes no provider billing reading during the run or after it, and the
@@ -697,6 +705,7 @@ the campaign's tooling.
 | `launch_clean.sh`        | Run a command with the `Malloc*` variables removed from its environment.                     |
 | `record_cmd.sh`          | Run one Fractal command from the clone through the wrapper and log it with every flag.       |
 | `inspect_node.sh`        | The pre-start inspection; exit 6 refuses a launch on a Lean receipt mismatch.                |
+| `chain_check.py`         | The pre-start chain check; exit 7 refuses a launch that breaks a station rule.               |
 | `liveness.sh`            | One liveness block for a root and its subtree.                                               |
 | `liveness_loop.sh`       | The liveness loop until the root and its subtree have ended.                                 |
 | `watch_work_end.sh`      | Poll the activity rows and run `work_capture.sh` once when WORK ends.                        |

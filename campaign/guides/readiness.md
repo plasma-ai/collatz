@@ -98,19 +98,23 @@ an unused values-file input overridden by `--set`, and both surveyor owner
 routes. It refuses a child grant on a one-iteration node, a documented recipe
 that keeps MANAGE or INTEGRATE without a child grant, and a mixed README whose
 Step guidance is missing an entry, mislabels one, or whose Keep when line
-differs from its table cell or from the module table in [[commissioning]].
-Surveyor's three-core chain and librarian's five-core chain have no exclusion
-list. Librarian checks include its complete ordered INVENTORY/EXTRACT/INTEGRATE
-core, refusal of core exclusions, explicit high effort on all five steps,
-continuous Codex/Astra routing, and three work ceilings for a 22h default sum.
-Max and high node-effort cases must both dispatch librarian steps at high; the
-separate default Astra Surveyor stays at max. It creates a fresh receipt
-directory and refuses optimized Python execution, which would disable its
-assertions. No model is called. Cost-capped Codex recipes need model rates in
-Fractal's global pricing cache; the receipt records the cache it read. Hook and
-setup cases use controlled uv recorders, not real dependency installation or
-corpus gates. Their argv, path-selection, and failure-propagation checks do not
-establish that the real target environment is ready.
+differs from its table cell or from the module table in [[commissioning]]. It
+also refuses a documented recipe whose literal `--max-iters=1` keeps more than
+the station's core steps or carries a child grant, and a recipe whose bold
+printed ceiling sum differs from the sum of its retained steps at the README
+defaults. Surveyor's three-core chain and librarian's five-core chain have no
+exclusion list. Librarian checks include its complete ordered
+INVENTORY/EXTRACT/INTEGRATE core, refusal of core exclusions, explicit high
+effort on all five steps, continuous Codex/Astra routing, and three work
+ceilings for a 22h default sum. Max and high node-effort cases must both
+dispatch librarian steps at high; the separate default Astra Surveyor stays at
+max. It creates a fresh receipt directory and refuses optimized Python
+execution, which would disable its assertions. No model is called. Cost-capped
+Codex recipes need model rates in Fractal's global pricing cache; the receipt
+records the cache it read. Hook and setup cases use controlled uv recorders, not
+real dependency installation or corpus gates. Their argv, path-selection, and
+failure-propagation checks do not establish that the real target environment is
+ready.
 
 The expected chains, core duties and routing rules are an independent test of
 the intended design, not values inferred from the templates under test. A

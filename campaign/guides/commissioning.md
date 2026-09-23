@@ -528,7 +528,11 @@ command error. Diff does not judge mission meaning, unexpected extra files, or
 changes to referenced repository guidance. Do not launch with unresolved scope
 conflicts, omitted inputs, an unavailable required skill, or gates that silently
 skip commissioned work. A full check is not implemented as `quick || full`: a
-successful quick run would skip the full one.
+successful quick run would skip the full one. Before `fractal node start`, the
+parent runs the chain check on the rendered node,
+`python3 campaign/scripts/ops/chain_check.py .worktrees/<node>/.fractal/<node>`,
+which prints the retained chain with each step's route and ceiling and refuses
+(exit 7) a composition that breaks a station rule.
 
 Before every paid launch, including a continuation, read the host and record the
 reading: at least 64 GiB free (`vm_stat`, the free pages times the page size),
