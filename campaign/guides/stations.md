@@ -131,38 +131,38 @@ result to a model.
 Steps are a superset, not a spending target. Each optional module has a
 keep-when test answered from the commission alone:
 
-- **PLAN** is kept unless the next useful move is already clear; that clarity is
-  a sufficient reason to drop it.
+- **PLAN** is kept when the next useful move is not already clear and the
+  commission names the question the advice must answer; a stated move drops it,
+  and several candidate moves are cheaper as one exploration child each.
 - **ATTACK** is dropped unless an Opus 5.5 construction or derivation could open
   the route. A kept ATTACK runs every iteration, may improve or replace the
   decomposition within the commission, and shows the mathematics it added in its
   handoff. It can stand without PLAN or RESOLVE; WORK owns adoption or repair.
 - **CHALLENGE and RESOLVE** are kept together only when the commission names a
-  consequential concern worth another perspective, or both are excluded.
-  CHALLENGE tests that concern; RESOLVE adjudicates it and performs the affected
-  work and checks. The pair is bought for a named consequential concern on a
-  load-bearing result, one about to be built upon or contested, never routinely
-  on every partial result; until then the node keeps its standing truthful and
-  keeps attacking. Ordinary author checks, construction, fidelity, execution,
-  interpretation, and reporting remain in WORK when the pair is absent.
+  consequential concern on a load-bearing result worth another perspective, or
+  both are excluded. CHALLENGE tests that concern; RESOLVE adjudicates it and
+  performs the affected work and checks. The pair is bought for a named
+  consequential concern on a load-bearing result, one about to be built upon or
+  contested, never routinely on every partial result; until then the node keeps
+  its standing truthful and keeps attacking. Ordinary author checks,
+  construction, fidelity, execution, interpretation, and reporting remain in
+  WORK when the pair is absent.
 - **MANAGE** follows WORK at the node ceiling and is kept while children exist,
   are permitted by the launch grant, or returns are pending; on admiral it is
   core and always kept. It owns the children's commissions, launch, census,
-  supervision, and dispositions, in the node's own Astra session. Form meets
-  function: the parent chooses each child's step set for the child's function,
-  so a node commissioned only to attack never carries MANAGE or INTEGRATE, and
-  an admiral always carries MANAGE. Where MANAGE is optional, MANAGE kept
-  requires INTEGRATE kept, and a positive child grant with MANAGE excluded is an
-  error. To explore several ideas at once, the parent names one idea per child
-  and MANAGE launches one child per idea for a single iteration
-  (`--max-iters=1`), under a small cap and with disjoint products, accepted on a
-  short written account of what the idea gives, its evidence, and the next
-  discriminating question rather than a landing; such children end by design and
-  are never re-armed, and INTEGRATE takes their accounts so the parent can
-  choose the route. Stopping a running child is within the parent's authority
-  but discouraged: the child's cap and step timeout already bound it, and a
-  mid-flight stop returns nothing; a stop is recorded with its reason and the
-  discarded spend.
+  supervision, and dispositions, in the node's own Astra session. [[children]]
+  owns how the parent composes each child, form meeting function. Where MANAGE
+  is optional, MANAGE kept requires INTEGRATE kept, and a positive child grant
+  with MANAGE excluded is an error. To explore several ideas at once, the parent
+  names one idea per child and MANAGE launches one child per idea for a single
+  iteration (`--max-iters=1`), under a small cap and with disjoint products,
+  accepted on a short written account of what the idea gives, its evidence, and
+  the next discriminating question rather than a landing; such children end by
+  design and are never re-armed, and INTEGRATE takes their accounts so the
+  parent can choose the route. Stopping a running child is within the parent's
+  authority but discouraged: the child's cap and step timeout already bound it,
+  and a mid-flight stop returns nothing; a stop is recorded with its reason and
+  the discarded spend.
 - **INTEGRATE** follows MANAGE at `work_timeout` and is kept while children
   exist, are permitted, or returns are pending. It owns composition and affected
   checks of eligible returns under [[operations]]; PREPARE may take in
@@ -182,7 +182,8 @@ test above does not apply to librarian. INVENTORY includes permitted
 acquisition, and all three substantive steps use `work_timeout`.
 
 A retained module still costs an invocation even when its useful answer is
-brief. A node's scope question travels the clarification route in its charter's
-Rules block; [[operations]] describes the parent's side. [[templates]] explains
-the one-home rule and context handoffs; [[commissioning]] and [[operations]]
-carry the assignment through actual delivery.
+brief. The default for every optional module is out; [[children]] states the
+parent's procedure. A node's scope question travels the clarification route in
+its charter's Rules block; [[operations]] describes the parent's side.
+[[templates]] explains the one-home rule and context handoffs; [[commissioning]]
+and [[operations]] carry the assignment through actual delivery.

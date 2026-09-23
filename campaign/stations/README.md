@@ -101,11 +101,13 @@ deployed step names, and successful Astra startup proves nothing about Claude.
 The five mixed stations are supersets whose optional modules are selected for
 the commission. Surveyor and librarian retain their complete cores. Each README
 lists its steps with their route, ceiling, module status, keep-when test, and
-exact exclusion flag, followed by worked recipes named for the commission shape.
-The selection procedure and the module table across all seven stations live in
-[commissioning](../guides/commissioning.md): keep the core steps, answer each
-optional module's keep-when test from the commission, and append
-`--exclude=steps/NN-NAME.md` for every module dropped.
+exact exclusion flag, then per-step guidance (what the step buys, when to keep
+it, when it is dead weight, and its price), then worked recipes named for the
+commission shape. A parent reads [children](../guides/children.md) before
+composing a child. The selection procedure and the module table across all
+seven stations live in [commissioning](../guides/commissioning.md): keep the
+core steps, answer each optional module's keep-when test from the commission,
+and append `--exclude=steps/NN-NAME.md` for every module dropped.
 
 Exclusions are exact template-relative paths, such as crew's
 `--exclude=steps/06-CHALLENGE.md`, never globs. Do not exclude the whole steps

@@ -50,10 +50,10 @@ the retained CHALLENGE; RESOLVE owns the deferred authorized execution. For an
 output-dependent concern, execute first so CHALLENGE has the resulting
 inference to examine.
 
-When the product needs children the launch grant permits, name each child's
-task, product, and interface in the checkpoint and leave a sketch of its
-contract there for MANAGE to commission; do not compose, launch, or supervise
-children in this step.
+When the product needs children the launch grant permits, name each child in
+the checkpoint by its return sentence under `campaign/guides/children.md` and
+its interface and leave a sketch of its contract there for MANAGE to
+commission; do not compose, launch, or supervise children in this step.
 
 Repair defects and rerun affected tests, evidence, consumer checks, pilots,
 and invalidated production. Reconcile counts, constants, coverage, and

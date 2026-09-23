@@ -32,12 +32,12 @@ Each fresh context first reads, from this worktree, `README.md`,
 commission asks you to choose or attack a route; `wiki/math_authoring.md` and
 `wiki/weaving.md` before writing corpus pages; `wiki/lean_authoring.md` before
 touching `lean/`; `campaign/guides/operations.md` and
-`campaign/guides/runtime.md` before intake,
-merges, commits, or closeout; `campaign/guides/commissioning.md` and
-`campaign/guides/stations.md` before composing or launching a child; and
-`wiki/verification.md` with `campaign/guides/verification.md`, in full, before
-commissioning or grading independent review. The fresh CHALLENGE context reads
-only the list in its own step.
+`campaign/guides/runtime.md` before intake, merges, commits, or closeout;
+`campaign/guides/children.md` before naming, composing, or launching a child,
+then the child station's README and `campaign/guides/commissioning.md` before
+launching it; and `wiki/verification.md` with `campaign/guides/verification.md`,
+in full, before commissioning or grading independent review. The fresh
+CHALLENGE context reads only the list in its own step.
 
 Before implementing or running mathematical evidence, read `wiki/evidence.md`.
 

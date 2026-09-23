@@ -28,10 +28,11 @@ from a checked proof, and disclose unverified source dependence. Develop the
 connection far enough to show its mathematical effect and choose the probe that
 best resolves the consequential uncertainty.
 
-When the program needs children the launch grant permits, name each child's
-task, mathematical product, and exact interface in the checkpoint and leave an
-editable sketch for its sustained attack there for MANAGE to commission; do not
-compose, launch, or supervise children in this step.
+When the program needs children the launch grant permits, name each child in
+the checkpoint by its return sentence under `campaign/guides/children.md` and
+its exact interface and leave an editable sketch for its sustained attack there
+for MANAGE to commission; do not compose, launch, or supervise children in this
+step.
 
 Interpret the result in the research question's terms and write a coherent
 account of what the integrated work establishes, its evidence, and the remaining

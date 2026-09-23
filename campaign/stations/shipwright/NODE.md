@@ -34,9 +34,9 @@ commission asks you to choose or attack a route; `wiki/math_authoring.md` and
 and `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
 and `wiki/verification.md` with `campaign/guides/verification.md`, in full,
 before commissioning or grading independent review. Open
-`campaign/guides/commissioning.md` and `campaign/guides/stations.md` before
-composing or launching a child. The fresh CHALLENGE context reads only the list
-in its own step.
+`campaign/guides/children.md` before naming, composing, or launching a child,
+then the child station's README and `campaign/guides/commissioning.md` before
+launching it. The fresh CHALLENGE context reads only the list in its own step.
 
 Before implementing or running mathematical evidence, read `wiki/evidence.md`.
 

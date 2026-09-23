@@ -327,12 +327,27 @@ def validate_selection(station, excludes, node_options=()):
             raise ValueError(f'{station}: child grant without MANAGE')
         if 'INTEGRATE' not in kept:
             raise ValueError(f'{station}: child grant without intake')
+    if child_grant(node_options) and dict(node_options).get('max_iters') == 1:
+        raise ValueError(f'{station}: a one-iteration node cannot take a child grant')
     return kept
+
+
+def assert_recipe_composition(station, recipe):
+    """A documented recipe keeps MANAGE or INTEGRATE only under a child grant."""
+    kept = set(names({'steps/' + f for f in filenames(station)} - set(recipe.excludes)))
+    if 'MANAGE' not in CHAINS[station].split() or child_grant(recipe.node_options):
+        return
+    if optional_manage(station) and 'MANAGE' in kept:
+        raise ValueError(f'{station}: recipe keeps MANAGE without a child grant: {recipe.documented_argv}')
+    if 'INTEGRATE' in kept:
+        raise ValueError(f'{station}: recipe keeps INTEGRATE without a child grant: {recipe.documented_argv}')
 
 
 def cases_for(station, readme):
     documented = documented_recipes(station, readme)
     assert documented, f'{station}: no literal documented init recipe or flag fragment'
+    for recipe in documented:
+        assert_recipe_composition(station, recipe)
     cases = [Case('full'), Case('core', exclusions_for(station, CORE[station])), *documented]
     cases.append(Case('lower_astra_effort', effort='high'))
     # Capture untouched defaults separately from the 20m acceptance override.
@@ -386,6 +401,9 @@ def invalid_selections(station):
         # Admiral's core MANAGE is already covered by its core-exclusion case.
         invalid.append(('child_grant_without_intake', exclusions_for(station, chain - {'INTEGRATE'}), grant,
                         'child grant without intake'))
+    if 'MANAGE' in chain:
+        invalid.append(('one_iteration_with_grant', (), (*grant, ('max_iters', 1)),
+                        'one-iteration node cannot take a child grant'))
     return invalid
 
 
@@ -445,6 +463,47 @@ def assert_librarian_readme(readme):
     for heading in ('Steps', 'Routing', 'Recipes'):
         assert readme.count(f'\n## {heading}\n') == 1, ('librarian', 'Missing or repeated README section', heading)
     return {'station': 'librarian', 'readme_step_rows': rows[2:]}
+
+
+GUIDANCE_LABELS = ('Buys', 'Keep when', 'Drop when', 'Price')
+
+
+def keep_when_cells(readme, station):
+    rows = [[cell.strip() for cell in line.strip().strip('|').split('|')]
+            for line in readme.splitlines() if line.startswith('| `steps/')]
+    cells = {row[0].strip('`'): row[4] for row in rows}
+    assert list(cells) == ['steps/' + f for f in filenames(station)], (station, 'README step table rows', list(cells))
+    return cells
+
+
+def assert_step_guidance(station, readme, commissioning):
+    """One entry per step in chain order; an optional step's Keep when equals its table cell."""
+    assert readme.count('\n## Step guidance\n') == 1, (station, 'Missing or repeated Step guidance')
+    section = re.search(r'^## Step guidance[ \t]*\n(.*?)(?=^## |\Z)', readme, re.M | re.S).group(1)
+    parts = re.split(r'^\*\*`(steps/\d{2}-[A-Z_]+\.md)`\*\*[ \t]*\n', section, flags=re.M)
+    entries = dict(zip(parts[1::2], parts[2::2]))
+    assert list(entries) == ['steps/' + f for f in filenames(station)], (station, 'Step guidance entries', list(entries))
+    cells = keep_when_cells(readme, station)
+    table = {(row[0], row[1]): row[3] for row in (
+        [cell.strip() for cell in line.strip().strip('|').split('|')]
+        for line in commissioning.splitlines() if line.startswith('| '))
+        if len(row) == 5 and row[1] == station}
+    for path, body in entries.items():
+        step_name = names([Path(path).name])[0]
+        if step_name in CORE[station]:
+            assert body.lstrip().startswith('Core'), (station, path, 'Core entry must begin with Core')
+            continue
+        lines = [line for line in body.splitlines() if line.startswith('- **')]
+        labels = [re.match(r'- \*\*([^*]+):\*\*', line).group(1) for line in lines]
+        assert tuple(labels) == GUIDANCE_LABELS, (station, path, labels)
+        keep = re.sub(r'^- \*\*Keep when:\*\*\s*', '', lines[1])
+        continued = body.split(lines[1], 1)[1].split('\n- **', 1)[0]
+        keep = ' '.join((keep + ' ' + continued).split())
+        assert keep == cells[path], (station, path, 'Keep when differs from table cell', keep, cells[path])
+        assert table.get((step_name, station)) == cells[path], (
+            station, path, 'commissioning module table differs from README cell', table.get((step_name, station)))
+        assert len(body.split()) <= 70, (station, path, 'Step guidance entry over seventy words')
+    return {'station': station, 'step_guidance_entries': list(entries)}
 
 
 def reject_agent_call(*args, **kwargs):
@@ -774,6 +833,7 @@ def check_source(source, receipt=None):
     stations = source / 'campaign/stations'
     assert sorted(path.name for path in stations.iterdir() if path.is_dir()) == sorted(CHAINS)
     checks = {'shared': assert_shared_station_inputs(stations), 'stations': []}
+    commissioning = (source / 'campaign/guides/commissioning.md').read_text()
     with tempfile.TemporaryDirectory(prefix='collatz-station-source-check-') as temporary:
         output = Path(temporary).resolve()
         for station in sorted(CHAINS):
@@ -820,6 +880,15 @@ def check_source(source, receipt=None):
                         assert_frontmatter_text(result, expected_frontmatter(station, step_name, case), filename)
                 steps.append(SimpleNamespace(agent='claude' if '\nagent: claude\n' in text else None))
             refused = assert_refused(station, invalid_selections(station))
+            guidance = None
+            if 'MANAGE' in CHAINS[station].split():
+                try:
+                    assert_recipe_composition(station, Case('dead_weight', documented_argv=('--max-iters=3',)))
+                except ValueError as error:
+                    assert 'without a child grant' in str(error), (station, str(error))
+                else:
+                    raise AssertionError((station, 'Dead-weight recipe accepted'))
+                guidance = assert_step_guidance(station, readme, commissioning)
             for path in (directory / 'scripts').glob('*.sh'):
                 run(['bash', '-n', str(path)], cwd=source)
                 assert path.stat().st_mode & 0o111, ('Script not executable', path)
@@ -829,7 +898,8 @@ def check_source(source, receipt=None):
             hooks = assert_hook_commands(node, station_output)
             setup = assert_setup_commands(node, station, station_output, steps, cache_matrix=True)
             checks['stations'].append({'station': station, 'recipe_and_route_cases': len(cases),
-                                       'negative_selections': refused, 'hooks': hooks, 'setup': setup})
+                                       'negative_selections': refused, 'step_guidance': guidance,
+                                       'hooks': hooks, 'setup': setup})
     assert source_inventory(source) == before, 'Source changed during bounded checks.'
     assert index_digest(source) == before_index, 'Source index changed during bounded checks.'
     checks.update(status='passed', scope='Bounded source rendering and inert hook fixtures',
@@ -1108,6 +1178,9 @@ def main():
                 readme = (source_dir / 'README.md').read_text()
                 if station == 'librarian':
                     receipt['checks'].append(assert_librarian_readme(readme))
+                if 'MANAGE' in CHAINS[station].split():
+                    receipt['checks'].append(assert_step_guidance(
+                        station, readme, (fixture / 'campaign/guides/commissioning.md').read_text()))
                 for filename in full:
                     step_name = names([filename])[0]
                     front = expected_frontmatter(station, step_name, Case('source', work_timeout='{{ work_timeout }}'))

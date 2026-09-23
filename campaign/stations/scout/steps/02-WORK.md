@@ -41,8 +41,9 @@ hypotheses, conventions, scope, dependency standing, and inherited gaps; repair
 failed interfaces and run affected evidence.
 
 When the investigation needs children the launch grant permits, name each
-child's task, product, and interface in the checkpoint and leave a sketch for
-its sustained attack there for MANAGE to commission; do not compose, launch, or
+child in the checkpoint by its return sentence under
+`campaign/guides/children.md` and its interface and leave a sketch for its
+sustained attack there for MANAGE to commission; do not compose, launch, or
 supervise children in this step.
 
 Write the coherent account of what the sources, derivations, probes, and

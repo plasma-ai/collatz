@@ -34,8 +34,9 @@ already loaded by the harness. Open `wiki/math_authoring.md` and
 and `campaign/guides/runtime.md` before intake, merges, commits, or closeout;
 and `wiki/verification.md` with `campaign/guides/verification.md`, in full,
 before commissioning or grading independent review. Open
-`campaign/guides/commissioning.md` and `campaign/guides/stations.md` before
-composing or launching a child.
+`campaign/guides/children.md` before naming, composing, or launching a child,
+then the child station's README and `campaign/guides/commissioning.md` before
+launching it.
 
 Before implementing or running mathematical evidence, read `wiki/evidence.md`.
 

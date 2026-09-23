@@ -35,10 +35,10 @@ statement from a checked proof, and disclose unverified source dependence.
 Develop a connection far enough to show its mathematical effect, and choose a
 probe for the uncertainty most useful to the research decision.
 
-When the attack needs children the launch grant permits, name each child's
-task, product, and interface in the checkpoint and leave a sketch for its
-sustained attack there for MANAGE to commission; do not compose, launch, or
-supervise children in this step.
+When the attack needs children the launch grant permits, name each child in
+the checkpoint by its return sentence under `campaign/guides/children.md` and
+its interface and leave a sketch for its sustained attack there for MANAGE to
+commission; do not compose, launch, or supervise children in this step.
 
 Interpret the result in the research question's units and terms, and write a
 coherent account of what it establishes, its evidence, and the remaining gap

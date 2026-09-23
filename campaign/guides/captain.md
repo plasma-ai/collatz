@@ -180,23 +180,23 @@ checkpoint reports and the closeout. The captain commissions and launches the
 top admiral and nothing else.
 
 **Commissions are written during the run.** No child commission is drafted
-before the run. Each admiral writes its children's commissions during its MANAGE
-from the general instructions in `campaign/` and the problem-specific leads on
-the research pages; the mathematics of a route lives on its lead page, never in
-`campaign/`. The captain writes one commission, the top admiral's, in the form
-[[commissioning]] "Write the commission" gives, in a private TOML under
-`<plan folder>/commissions/` passed by absolute path to `--values`. Beyond the
-guide's contents it states the four things the top admiral owns across the
-branches, the Lean bar below, the claim-ID range granted, the rule that each
-child's clarification ask is worded so a continuation does not repeat it, and
-the rule that a private-only child's scope names the gate's cache writes so its
-`test.sh` stays inside scope; it tells the top admiral to carry both rules down
-to the commissions its children write. It also carries, in one paragraph, the
-roots the node may write under and the tools it may run, and the form each shell
-command takes so the harness runs it without a prompt, because an unattended
-node cannot answer one. Stations come from the charters ([[stations]] "Choose by
-the work"): MANAGE and INTEGRATE are kept on every admiral and excluded on
-leaves.
+before the run. Each admiral composes each child by [[children]] during its
+MANAGE and writes its commission from the general instructions in `campaign/`
+and the problem-specific leads on the research pages; the mathematics of a route
+lives on its lead page, never in `campaign/`. The captain writes one commission,
+the top admiral's, in the form [[commissioning]] "Write the commission" gives,
+in a private TOML under `<plan folder>/commissions/` passed by absolute path to
+`--values`. Beyond the guide's contents it states the four things the top
+admiral owns across the branches, the Lean bar below, the claim-ID range
+granted, the rule that each child's clarification ask is worded so a
+continuation does not repeat it, and the rule that a private-only child's scope
+names the gate's cache writes so its `test.sh` stays inside scope; it tells the
+top admiral to carry both rules down to the commissions its children write. It
+also carries, in one paragraph, the roots the node may write under and the tools
+it may run, and the form each shell command takes so the harness runs it without
+a prompt, because an unattended node cannot answer one. Stations come from the
+charters ([[stations]] "Choose by the work"): MANAGE and INTEGRATE are kept on
+every admiral and excluded on leaves.
 
 **Claim-ID coordination.** Before the first launch, read the highest allocated
 ID from the generated ledger and grant the top admiral one open range above it.
@@ -332,6 +332,11 @@ started.
   at the head of the ledger, before any run row, with the spend already booked
   against the same authorization. Every rule below is arithmetic in that cap.
   Until it is named nothing is armed.
+- **Every step is bought.** A child's cap is sized for the steps it keeps at the
+  station's recorded rate, and a parent keeps a step only for what it returns
+  that no retained step returns ([[children]]). Spend on verification, the
+  CHALLENGE and RESOLVE pair, a Surveyor or a shipwright, follows a named need
+  on a load-bearing result, never a quota.
 - **The private ledger from the first probe.** `<plan folder>/ledger/LEDGER.md`
   and `ledger.jsonl` beside it, one row per probe and per run, written by
   `ledger_row.py` before the paid command and completed afterwards
@@ -362,9 +367,6 @@ started.
 - **Launch stop.** Arm no new run once recorded spend passes 80 percent of the
   cap; the remainder drains or kills what is active ([[operations]] "Observation
   and resources").
-- **Verification spend.** Spend on verification, the CHALLENGE and RESOLVE pair,
-  a Surveyor or a shipwright, follows a named need on a load-bearing result,
-  never a quota.
 - **Where spend is read.** From the run end rows of
   `fractal node activity <node> --json` and from
   `fractal node cost spent <node>` (the named node's current run) or

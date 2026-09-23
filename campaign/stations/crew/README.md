@@ -26,7 +26,7 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/04-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/04-MANAGE.md` |
 | `steps/05-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/05-INTEGRATE.md` |
 | `steps/06-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/06-CHALLENGE.md` |
-| `steps/07-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that load-bearing concern | `--exclude=steps/07-RESOLVE.md` |
+| `steps/07-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/07-RESOLVE.md` |
 | `steps/08-COMMIT.md` | Astra, node session | node | core | always | |
 
 The core chain is PREPARE, WORK, COMMIT. Answer each optional module's test from
@@ -48,6 +48,88 @@ allowances to consume; run and iteration limits still apply. A step reaching
 its ceiling ends the iteration's remaining steps; see
 [operations](../../guides/operations.md).
 
+## Step guidance
+
+The default for every optional step is out. Keep one only when its Keep when
+is answered yes by a sentence of the commission, and copy that sentence into
+the commission's Composition bullet; otherwise append its flag. Each entry
+says what the step buys that no other step returns, when to keep it, the sign
+that it is dead weight and who does the duty instead, and its price at the
+6h work and 2h node defaults. Read `campaign/guides/children.md` first.
+
+**`steps/00-PREPARE.md`**
+
+Core, no flag. Price: one Astra step at the node ceiling every iteration. It
+reads the checkpoint and takes early settled returns; its only lever is
+`--step-timeout`.
+
+**`steps/01-PLAN.md`**
+
+- **Buys:** Fable's advice on the next link when the commission cannot state it.
+- **Keep when:** the next useful move is not already clear
+- **Drop when:** the commission states the move; a kept PLAN restates it at one
+  paid turn. Several candidate moves are cheaper as one exploration child each.
+- **Price:** one Fable max step at the node ceiling every iteration.
+
+**`steps/02-ATTACK.md`**
+
+- **Buys:** Opus 5.5's construction or derivation at the frontier, before WORK.
+- **Keep when:** an Opus 5.5 construction or derivation could open the route
+- **Drop when:** a repair, diagnostic, or reading with a clear method; WORK owns
+  it, and a kept ATTACK reworks one sketch every iteration.
+- **Price:** an Opus 5.5 max step at the work ceiling every iteration; the most
+  expensive module.
+
+**`steps/03-WORK.md`**
+
+Core, no flag. Price: one Astra step at the work ceiling every iteration.
+Levers: `--set 'work_timeout="..."'` and `--effort=high` for a bounded child.
+
+**`steps/04-MANAGE.md`**
+
+- **Buys:** the children's commissions, launch, census, and dispositions outside
+  WORK's ceiling.
+- **Keep when:** children exist, are permitted by the launch grant, or returns
+  are pending
+- **Drop when:** no child is granted; a kept MANAGE then censuses nothing at one
+  paid step.
+- **Price:** one Astra step at the node ceiling every iteration; kept only with
+  INTEGRATE, and the cap reserves the children's spend.
+
+**`steps/05-INTEGRATE.md`**
+
+- **Buys:** composition of settled child returns with this node's argument and
+  the affected checks.
+- **Keep when:** children exist, are permitted, or returns are pending
+- **Drop when:** no child is granted and no return pending; a kept INTEGRATE
+  ends at once yet costs its start. PREPARE takes settled returns without it.
+- **Price:** one Astra step at the work ceiling every iteration; paired with
+  MANAGE.
+
+**`steps/06-CHALLENGE.md`**
+
+- **Buys:** Opus 5.5's test of a named inference before anything builds on it.
+- **Keep when:** the commission names a consequential concern on a load-bearing
+  result worth another perspective
+- **Drop when:** nothing builds on the result yet; keep attacking,
+  author-recorded, and buy the pair when dependence arrives.
+- **Price:** an Opus 5.5 max step at the node ceiling plus RESOLVE each
+  iteration.
+
+**`steps/07-RESOLVE.md`**
+
+- **Buys:** adjudication of CHALLENGE's findings and the repair they call for.
+- **Keep when:** CHALLENGE is kept for that concern
+- **Drop when:** CHALLENGE is dropped; WORK owns the repairs and checks. PLAN
+  advice, an ATTACK result, or intake alone never needs it.
+- **Price:** one Astra step at the work ceiling every iteration; paired with
+  CHALLENGE.
+
+**`steps/08-COMMIT.md`**
+
+Core, no flag. Price: one Astra step at the node ceiling every iteration. It
+freezes the checked candidate and, when authorized, commits.
+
 ## Routing
 
 The node preset is Codex, `gpt-6-astra`, `max`, continuous, with `sync: false`
@@ -67,9 +149,27 @@ Size step and total allowances under the cost guidance in
 ## Recipes
 
 Each recipe names a commission shape, retained steps, and exact flags appended
-to the authorized `fractal node init` command. Unless a child grant is stated,
-these are leaves with no children permitted or pending returns. Ceiling sums
-use the 6h work and 2h node defaults; recalculate when either ceiling changes.
+to the authorized `fractal node init` command. Each recipe's prose names every
+kept optional step and the fact that keeps it. Unless a child grant is stated,
+these are leaves with no children permitted or pending returns. Ceiling sums use
+the 6h work and 2h node defaults; recalculate when either ceiling changes.
+
+**Exploration child.** The parent explores several ideas at once and this
+child owns one. It returns a short written account of what the idea gives, its
+evidence, and the next discriminating question, in one iteration, with a small
+cap the parent sizes and no children. No Fable turn, no Opus 5.5 construction,
+no named concern. PREPARE, WORK, COMMIT: **10h** ceiling sum, bounded by
+`--max-iters=1` and the cap.
+
+```sh
+--max-iters=1 \
+--exclude=steps/01-PLAN.md \
+--exclude=steps/02-ATTACK.md \
+--exclude=steps/04-MANAGE.md \
+--exclude=steps/05-INTEGRATE.md \
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
+```
 
 **Bounded repair.** A specified task with a clear next move, no Opus 5.5 turn,
 and no named concern. WORK repairs and checks the argument or deliverable

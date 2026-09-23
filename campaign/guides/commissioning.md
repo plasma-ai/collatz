@@ -73,14 +73,15 @@ Use concise prose that a cold worker can act on. Include:
   of delegated work. No node must infer a spending grant from an available slot.
   The reporting route is also where a worker sends a review-trigger notice;
   [[operations]] explains how the parent handles one.
-- **Composition.** Name a kept or dropped module when the reason is not plain
-  from the commission itself, and name the consequential concern when CHALLENGE
-  and RESOLVE are kept. The pair stays excluded unless the commission names such
-  a concern on a load-bearing result, one about to be built upon or contested; a
-  Surveyor or Lean commission likewise follows a named need, never a quota. The
-  core already owns the ordinary product duties, so do not paste a replacement
-  workflow into the commission. The parent composes before launch or changes a
-  deployed chain at a fully stopped boundary, under [[templates]].
+- **Composition.** Name every kept optional module with the commission sentence
+  that keeps it ([[children]]); a dropped module needs no reason. Name the
+  consequential concern when CHALLENGE and RESOLVE are kept. The pair stays
+  excluded unless the commission names such a concern on a load-bearing result,
+  one about to be built upon or contested; a Surveyor or Lean commission
+  likewise follows a named need, never a quota. The core already owns the
+  ordinary product duties, so do not paste a replacement workflow into the
+  commission. The parent composes before launch or changes a deployed chain at a
+  fully stopped boundary, under [[templates]].
 
 An acceptance condition tests the mathematical question or usable artifact; it
 does not reward a count of pages, claims, or audits. A bounded experiment can
@@ -129,7 +130,9 @@ not the card.
 ## Compose the chain
 
 Every station keeps its core steps; each optional module has a keep-when test
-answered from the commission alone and an exact exclusion flag. The procedure:
+answered from the commission alone and an exact exclusion flag. A parent
+composing a child reads [[children]] first; this section owns the procedure and
+the flags. The procedure:
 
 1. Choose the station by its product with [[stations]].
 2. Start from PREPARE, WORK, COMMIT in admiral, scout, crew, surveyor,
@@ -140,11 +143,14 @@ answered from the commission alone and an exact exclusion flag. The procedure:
    no optional modules; librarian also has no delegation.
 3. For each optional module of that station in the table below, answer its
    keep-when test. Append the module's `--exclude=` flag for every module
-   dropped; a kept module needs no flag. Keep CHALLENGE and RESOLVE together or
-   exclude both; no other module alone requires RESOLVE. MANAGE is kept when
-   children exist, are permitted by the launch grant, or returns are pending;
-   where MANAGE is optional, MANAGE kept requires INTEGRATE kept, and a positive
-   child grant with MANAGE excluded is an error on every mixed station.
+   dropped; a kept module needs no flag. The default for every optional module
+   is out; a module is kept only when its test is answered yes by a sentence of
+   the commission, recorded in the Composition bullet. Keep CHALLENGE and
+   RESOLVE together or exclude both; no other module alone requires RESOLVE.
+   MANAGE is kept when children exist, are permitted by the launch grant, or
+   returns are pending; where MANAGE is optional, MANAGE kept requires INTEGRATE
+   kept, and a positive child grant with MANAGE excluded is an error on every
+   mixed station.
 4. Set `--set 'work_timeout="..."'` when the 6h default ceiling on WORK,
    INTEGRATE, RESOLVE, crew's ATTACK, and librarian's INVENTORY and EXTRACT is
    wrong for the commission. The node `step_timeout` defaults to 2h; the actual
@@ -159,63 +165,64 @@ answered from the commission alone and an exact exclusion flag. The procedure:
 6. Render without starting, then check the deployed `steps/` inventory against
    the composition and run `fractal node diff`.
 
-| Module    | Station    | Step file               | Keep when                                                                 | Exclude                           |
-| --------- | ---------- | ----------------------- | ------------------------------------------------------------------------- | --------------------------------- |
-| PLAN      | admiral    | `steps/01-PLAN.md`      | the next useful move is not already clear                                 | `--exclude=steps/01-PLAN.md`      |
-| MANAGE    | admiral    | `steps/03-MANAGE.md`    | always (core)                                                             | (none)                            |
-| INTEGRATE | admiral    | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                     | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | admiral    | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective    | `--exclude=steps/05-CHALLENGE.md` |
-| RESOLVE   | admiral    | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                    | `--exclude=steps/06-RESOLVE.md`   |
-| PLAN      | scout      | `steps/01-PLAN.md`      | the next useful move is not already clear                                 | `--exclude=steps/01-PLAN.md`      |
-| MANAGE    | scout      | `steps/03-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md`    |
-| INTEGRATE | scout      | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                     | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | scout      | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective    | `--exclude=steps/05-CHALLENGE.md` |
-| RESOLVE   | scout      | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                    | `--exclude=steps/06-RESOLVE.md`   |
-| PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                                 | `--exclude=steps/01-PLAN.md`      |
-| ATTACK    | crew       | `steps/02-ATTACK.md`    | an Opus 5.5 construction or derivation could open the route               | `--exclude=steps/02-ATTACK.md`    |
-| MANAGE    | crew       | `steps/04-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/04-MANAGE.md`    |
-| INTEGRATE | crew       | `steps/05-INTEGRATE.md` | children exist, are permitted, or returns are pending                     | `--exclude=steps/05-INTEGRATE.md` |
-| CHALLENGE | crew       | `steps/06-CHALLENGE.md` | the commission names a consequential concern worth another perspective    | `--exclude=steps/06-CHALLENGE.md` |
-| RESOLVE   | crew       | `steps/07-RESOLVE.md`   | CHALLENGE is retained for that concern                                    | `--exclude=steps/07-RESOLVE.md`   |
-| PLAN      | shipwright | `steps/01-PLAN.md`      | the next useful move is not already clear                                 | `--exclude=steps/01-PLAN.md`      |
-| MANAGE    | shipwright | `steps/03-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md`    |
-| INTEGRATE | shipwright | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                     | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | shipwright | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective    | `--exclude=steps/05-CHALLENGE.md` |
-| RESOLVE   | shipwright | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                    | `--exclude=steps/06-RESOLVE.md`   |
-| PLAN      | engineer   | `steps/01-PLAN.md`      | the next useful move is not already clear                                 | `--exclude=steps/01-PLAN.md`      |
-| MANAGE    | engineer   | `steps/03-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md`    |
-| INTEGRATE | engineer   | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                     | `--exclude=steps/04-INTEGRATE.md` |
-| CHALLENGE | engineer   | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective    | `--exclude=steps/05-CHALLENGE.md` |
-| RESOLVE   | engineer   | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                    | `--exclude=steps/06-RESOLVE.md`   |
+| Module    | Station    | Step file               | Keep when                                                                                       | Exclude                           |
+| --------- | ---------- | ----------------------- | ----------------------------------------------------------------------------------------------- | --------------------------------- |
+| PLAN      | admiral    | `steps/01-PLAN.md`      | the next useful move is not already clear                                                       | `--exclude=steps/01-PLAN.md`      |
+| MANAGE    | admiral    | `steps/03-MANAGE.md`    | always (core)                                                                                   | (none)                            |
+| INTEGRATE | admiral    | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                                           | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | admiral    | `steps/05-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| RESOLVE   | admiral    | `steps/06-RESOLVE.md`   | CHALLENGE is kept for that concern                                                              | `--exclude=steps/06-RESOLVE.md`   |
+| PLAN      | scout      | `steps/01-PLAN.md`      | the next useful move is not already clear                                                       | `--exclude=steps/01-PLAN.md`      |
+| MANAGE    | scout      | `steps/03-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending                       | `--exclude=steps/03-MANAGE.md`    |
+| INTEGRATE | scout      | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                                           | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | scout      | `steps/05-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| RESOLVE   | scout      | `steps/06-RESOLVE.md`   | CHALLENGE is kept for that concern                                                              | `--exclude=steps/06-RESOLVE.md`   |
+| PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                                                       | `--exclude=steps/01-PLAN.md`      |
+| ATTACK    | crew       | `steps/02-ATTACK.md`    | an Opus 5.5 construction or derivation could open the route                                     | `--exclude=steps/02-ATTACK.md`    |
+| MANAGE    | crew       | `steps/04-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending                       | `--exclude=steps/04-MANAGE.md`    |
+| INTEGRATE | crew       | `steps/05-INTEGRATE.md` | children exist, are permitted, or returns are pending                                           | `--exclude=steps/05-INTEGRATE.md` |
+| CHALLENGE | crew       | `steps/06-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/06-CHALLENGE.md` |
+| RESOLVE   | crew       | `steps/07-RESOLVE.md`   | CHALLENGE is kept for that concern                                                              | `--exclude=steps/07-RESOLVE.md`   |
+| PLAN      | shipwright | `steps/01-PLAN.md`      | the next useful move is not already clear                                                       | `--exclude=steps/01-PLAN.md`      |
+| MANAGE    | shipwright | `steps/03-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending                       | `--exclude=steps/03-MANAGE.md`    |
+| INTEGRATE | shipwright | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                                           | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | shipwright | `steps/05-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| RESOLVE   | shipwright | `steps/06-RESOLVE.md`   | CHALLENGE is kept for that concern                                                              | `--exclude=steps/06-RESOLVE.md`   |
+| PLAN      | engineer   | `steps/01-PLAN.md`      | the next useful move is not already clear                                                       | `--exclude=steps/01-PLAN.md`      |
+| MANAGE    | engineer   | `steps/03-MANAGE.md`    | children exist, are permitted by the launch grant, or returns are pending                       | `--exclude=steps/03-MANAGE.md`    |
+| INTEGRATE | engineer   | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                                           | `--exclude=steps/04-INTEGRATE.md` |
+| CHALLENGE | engineer   | `steps/05-CHALLENGE.md` | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| RESOLVE   | engineer   | `steps/06-RESOLVE.md`   | CHALLENGE is kept for that concern                                                              | `--exclude=steps/06-RESOLVE.md`   |
 
-The postures behind the tests are in [[stations]]. PLAN is kept unless the next
-useful move is already clear. Crew's ATTACK needs its own construction reason
-and may stand without PLAN or RESOLVE. CHALLENGE and RESOLVE form a pair for a
-named consequential concern on a load-bearing result, bought when that result is
-about to be built upon or contested and excluded otherwise, so a node attacks
-first and keeps its standing truthful in the meantime; WORK consumes PLAN's
-advice and any ATTACK result and performs all mandatory product duties when the
-pair is absent. Engineer's WORK normally performs the promised execution. For a
-preproduction concern, WORK supplies a reviewable instrument and bounded checks,
-and RESOLVE owns the deferred full authorized execution once warranted; for an
-output-dependent concern, WORK executes first.
+The postures behind the tests are in [[stations]]. PLAN is kept when the
+commission leaves the next useful move open and names the question the advice
+must answer; a commission that states the move drops it. Crew's ATTACK needs its
+own construction reason and may stand without PLAN or RESOLVE. CHALLENGE and
+RESOLVE form a pair for a named consequential concern on a load-bearing result,
+bought when that result is about to be built upon or contested and excluded
+otherwise, so a node attacks first and keeps its standing truthful in the
+meantime; WORK consumes PLAN's advice and any ATTACK result and performs all
+mandatory product duties when the pair is absent. Engineer's WORK normally
+performs the promised execution. For a preproduction concern, WORK supplies a
+reviewable instrument and bounded checks, and RESOLVE owns the deferred full
+authorized execution once warranted; for an output-dependent concern, WORK
+executes first.
 
-The parent chooses each child's step set by the child's function. A node
-commissioned only to attack never carries MANAGE or INTEGRATE; a node that may
-itself have children carries both; an admiral always carries MANAGE; and on the
-other stations a zero child grant with a retained MANAGE is inconsistent. To
-explore several ideas at once, the parent names one idea per child: the inputs
-are the idea and its reachable record, the product is a short written account of
-what the idea gives, its evidence, and the next discriminating question, and
-that account is the acceptance test, not a landing. MANAGE launches one child
-per idea for a single iteration (`--max-iters=1`) with a small `--max-cost`,
-disjoint products, and a small cap on their number; each such leaf keeps only
-PREPARE, WORK, and COMMIT and ends by design, so MANAGE's disposition for it is
-ended by design, account taken, never a re-arm; INTEGRATE takes the accounts and
-the parent chooses the route. Stopping a running child is discouraged: the
-child's cap and step timeout already bound it, and a mid-flight stop returns
-nothing. When a parent stops a child within its authority, it records the reason
-and the discarded spend.
+[[children]] owns how a parent composes each child's step set for its function.
+The station validator refuses a documented recipe that keeps MANAGE or INTEGRATE
+without a child grant, and any selection that grants children to a one-iteration
+node. To explore several ideas at once, the parent names one idea per child: the
+inputs are the idea and its reachable record, the product is a short written
+account of what the idea gives, its evidence, and the next discriminating
+question, and that account is the acceptance test, not a landing. MANAGE
+launches one child per idea for a single iteration (`--max-iters=1`) with a
+small `--max-cost`, disjoint products, and a small cap on their number; each
+such leaf keeps only PREPARE, WORK, and COMMIT and ends by design, so MANAGE's
+disposition for it is ended by design, account taken, never a re-arm; INTEGRATE
+takes the accounts and the parent chooses the route. Stopping a running child is
+discouraged: the child's cap and step timeout already bound it, and a mid-flight
+stop returns nothing. When a parent stops a child within its authority, it
+records the reason and the discarded spend.
 
 In the mixed stations, MANAGE follows WORK at the node ceiling and owns the
 children's commissions, launch, census, supervision, and dispositions, and
@@ -575,11 +582,13 @@ The default leaf has no descendant allowance. Librarian remains a leaf with no
 delegation; its parent commissions and supervises the separate fidelity pass.
 For the other author stations, a parent may explicitly grant bounded autonomous
 probes, with their questions, allowances, output homes, and intake owner; the
-parent then keeps MANAGE and INTEGRATE. Reserve enough capacity to read and
-integrate returns before launching the next wave. A child that supplies an
-artifact its parent never reads has not completed useful delegation. Scout scope
-can end after a useful survey; every manager need not maintain a permanent
-scout.
+parent then keeps MANAGE and INTEGRATE. Compose each child by [[children]]: the
+return sentence first, no optional module without its keeping sentence, and the
+exploration child as the normal way to run several ideas at once. Reserve enough
+capacity to read and integrate returns before launching the next wave. A child
+that supplies an artifact its parent never reads has not completed useful
+delegation. Scout scope can end after a useful survey; every manager need not
+maintain a permanent scout.
 
 Coordinate new claim IDs with maintainers before parallel allocation. Generated
 ledgers and wiki navigation are regenerated from merged sources. A frozen

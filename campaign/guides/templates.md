@@ -110,16 +110,17 @@ Agent-facing rules (authority, sessions, the checkpoint, notes, standing, homes,
 children, machine and time) live once in each charter as a Rules block that is
 byte-identical across admiral, scout, crew, shipwright, and engineer; surveyor
 and librarian each have their own block. Operator-facing rules (failure
-handling, composition, commit mechanics, intake) live once in these guides. A
-rule restated in a second place is a defect: fix the home and link to it. The
-Context block is byte-identical across the five mixed author stations and
-librarian; surveyor adds its frozen subject pin. The closing trailer is shared
-by all seven. Every charter reaches every step, so a step never restates these.
-Admiral, scout, and crew also share byte-identical Reading and Rules blocks and
-the complete PREPARE, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, and COMMIT files;
-the deployment gate checks that equality. Their short role Instructions,
-Completion Requirements, WORK, and PLAN express different product defaults
-without granting different runtime authority. Put conditional
+handling, child composition, chain flags, commit mechanics, intake) live once in
+these guides: [[children]] owns child composition and [[commissioning]] the
+flags. A rule restated in a second place is a defect: fix the home and link to
+it. The Context block is byte-identical across the five mixed author stations
+and librarian; surveyor adds its frozen subject pin. The closing trailer is
+shared by all seven. Every charter reaches every step, so a step never restates
+these. Admiral, scout, and crew also share byte-identical Reading and Rules
+blocks and the complete PREPARE, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, and
+COMMIT files; the deployment gate checks that equality. Their short role
+Instructions, Completion Requirements, WORK, and PLAN express different product
+defaults without granting different runtime authority. Put conditional
 child-commissioning reading in Reading, where the gate inspects its named
 inputs.
 
@@ -133,11 +134,14 @@ so the steps need no case analysis of their own.
 ## Core steps and optional modules
 
 Each station is a superset. Its README carries one table with the columns Step,
-Runs as, Ceiling, Module, Keep when, and Exclude, then a Routing paragraph,
-Recipes named for the commission shape with exact `--exclude=` lists, and Launch
-notes only where the station needs them. The vocabulary is fixed: Runs as is
-"Astra, node session", "Astra high, node session", "Fable max, Claude session",
-"Opus 5.5 max, Claude session", or "Astra, fresh thread"; Ceiling is "node" or
+Runs as, Ceiling, Module, Keep when, and Exclude, then a Step guidance section
+with one entry per step in chain order (an optional step carries the lines Buys,
+Keep when, Drop when, and Price, its Keep when equal to its table cell; a core
+step carries one line beginning Core), then a Routing paragraph, Recipes named
+for the commission shape with exact `--exclude=` lists, and Launch notes only
+where the station needs them. The vocabulary is fixed: Runs as is "Astra, node
+session", "Astra high, node session", "Fable max, Claude session", "Opus 5.5
+max, Claude session", or "Astra, fresh thread"; Ceiling is "node" or
 "work_timeout"; Module is "core" or "optional". The selection procedure and the
 module table across all seven stations live in [[commissioning]]; the postures
 behind the tests live in [[stations]]. Supported recipes supply values and

@@ -25,9 +25,12 @@ grading an independent audit.
    optional module has a keep-when test on the commission and an exact
    `--exclude=` flag, listed in [commissioning](guides/commissioning.md) and,
    with worked recipes, in each station README. Surviving steps already own the
-   necessary duties. Parents compose before launch or at a fully stopped
-   boundary; nodes do not rewrite their steering files. Bounded child probes
-   require delegated resources, supervision, and retained MANAGE and INTEGRATE.
+   necessary duties. A parent composes each child by
+   [children](guides/children.md): the return sentence first, every optional
+   module out unless a commission sentence keeps it, form meeting function.
+   Parents compose before launch or at a fully stopped boundary; nodes do not
+   rewrite their steering files. Bounded child probes require delegated
+   resources, supervision, and retained MANAGE and INTEGRATE.
 4. **Keep scientific standing honest.** Author checks and a station's internal
    challenge are internal review. Commission independent verification when a
    pivotal uncertainty on a credible route plainly merits scrutiny to avoid

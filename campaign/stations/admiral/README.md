@@ -26,7 +26,7 @@ inputs, actual authority and resources, and completion condition.
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/03-MANAGE.md` | Astra, node session | node | core | always | |
 | `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
-| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
 | `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/06-RESOLVE.md` |
 | `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
@@ -45,6 +45,75 @@ At the defaults, the core sums to 2 + 6 + 2 + 2 = **12h** and the full superset
 to 2 + 2 + 6 + 2 + 6 + 2 + 6 + 2 = **28h**. These are possible ceiling sums, not
 expected runtimes; run and iteration limits still cap them. Size the actual
 commission for its retained steps, resources, and delivery work.
+
+## Step guidance
+
+The default for every optional step is out. Keep one only when its Keep when
+is answered yes by a sentence of the commission, and copy that sentence into
+the commission's Composition bullet; otherwise append its flag. Each entry
+says what the step buys that no other step returns, when to keep it, the sign
+that it is dead weight and who does the duty instead, and its price at the
+6h work and 2h node defaults. Read `campaign/guides/children.md` first.
+
+**`steps/00-PREPARE.md`**
+
+Core, no flag. Price: one Astra step at the node ceiling every iteration. It
+reads the checkpoint and takes early settled returns; its only lever is
+`--step-timeout`.
+
+**`steps/01-PLAN.md`**
+
+- **Buys:** Fable's advice on allocating work across the program's interfaces
+  when the commission cannot state it.
+- **Keep when:** the next useful move is not already clear
+- **Drop when:** the commission states the move; a kept PLAN restates it at one
+  paid turn. Several candidate moves are cheaper as one exploration child each.
+- **Price:** one Fable max step at the node ceiling every iteration.
+
+**`steps/02-WORK.md`**
+
+Core, no flag. Price: one Astra step at the work ceiling every iteration.
+Levers: `--set 'work_timeout="..."'` and `--effort=high` for a bounded child.
+
+**`steps/03-MANAGE.md`**
+
+Core, no flag: an admiral always manages. Price: one Astra step at the node
+ceiling every iteration. With a zero grant it answers contributors' questions
+and censuses nothing; the grant, not the step, is the lever.
+
+**`steps/04-INTEGRATE.md`**
+
+- **Buys:** composition of settled child returns with this node's argument and
+  the affected checks.
+- **Keep when:** children exist, are permitted, or returns are pending
+- **Drop when:** no child is granted and no return pending; a kept INTEGRATE
+  ends at once yet costs its start. PREPARE takes settled returns without it.
+- **Price:** one Astra step at the work ceiling every iteration.
+
+**`steps/05-CHALLENGE.md`**
+
+- **Buys:** Opus 5.5's test of a named interface or shared premise before the
+  program builds on it.
+- **Keep when:** the commission names a consequential concern on a load-bearing
+  result worth another perspective
+- **Drop when:** nothing builds on the result yet; keep attacking,
+  author-recorded, and buy the pair when dependence arrives.
+- **Price:** an Opus 5.5 max step at the node ceiling plus RESOLVE each
+  iteration.
+
+**`steps/06-RESOLVE.md`**
+
+- **Buys:** adjudication of CHALLENGE's findings and the repair they call for.
+- **Keep when:** CHALLENGE is kept for that concern
+- **Drop when:** CHALLENGE is dropped; WORK owns the repairs and checks. PLAN
+  advice or intake alone never needs it.
+- **Price:** one Astra step at the work ceiling every iteration; paired with
+  CHALLENGE.
+
+**`steps/07-COMMIT.md`**
+
+Core, no flag. Price: one Astra step at the node ceiling every iteration. It
+freezes the checked candidate and, when authorized, commits.
 
 ## Routing
 
@@ -67,7 +136,8 @@ Size step and total allowances under the cost guidance in
 ## Recipes
 
 Each recipe names a commission shape and lists the exact flags appended to the
-authorized `fractal node init` command. Child grants below permit at most two
+authorized `fractal node init` command. Each recipe's prose names every kept
+optional step and the fact that keeps it. Child grants below permit at most two
 direct leaf children, with disjoint products and resources for supervision,
 intake, and delivery explicitly supplied by the commission.
 

@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-22T04:59:33Z
+updated: 2026-09-23T04:43:05Z
 ---
 
 # guides
@@ -14,6 +14,10 @@ updated: 2026-09-22T04:59:33Z
 [[captain|captain]]: Operate an unattended campaign from a fresh clone: prepare
 the host and the clone, launch and watch one connected tree of nodes, spend
 inside a cap, stop and continue safely, keep records, and land validated work.
+
+[[children|children]]: Compose the smallest child that does the job: write its
+return first, decide child or not, choose its shape, station, steps, flags, and
+cap; every kept step pays for itself.
 
 [[commissioning|commissioning]]: Start one useful assignment: choose a station,
 supply reachable inputs and authority, compose the chain, set limits, inspect

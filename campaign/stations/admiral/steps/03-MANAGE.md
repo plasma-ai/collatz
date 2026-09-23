@@ -5,13 +5,13 @@ requires_approval: false
 ## Manage
 
 Read the children WORK named in the checkpoint, with their tasks, products,
-and sketches. For each child the launch grant permits, compose its commission
-by the selection procedure in `campaign/guides/commissioning.md`: inputs,
-product, interface, allowed writes, acceptance test, resources, and intake
-owner. Choose its step set for its function: a child commissioned only to
-attack keeps neither MANAGE nor INTEGRATE, a child that may itself have
-children keeps both, and an admiral child always keeps MANAGE. Inspect
-`fractal node diff <child>` before launch, and launch within the ceilings.
+and sketches. For each child the launch grant permits, compose it by
+`campaign/guides/children.md`: the return sentence first, then the station,
+the step set, the flags, and the cap, with the commission written by
+`campaign/guides/commissioning.md`. Record in the checkpoint, per child, its
+return sentence, station, kept optional steps with the commission sentence
+that keeps each one, iterations, and cap. Inspect `fractal node diff <child>`
+before launch, and launch within the ceilings.
 
 To explore several ideas at once, launch one child per idea the checkpoint
 names, each for a single iteration with `--max-iters=1` and a small

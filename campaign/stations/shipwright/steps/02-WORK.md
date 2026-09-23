@@ -49,9 +49,10 @@ belong to the core path and confer no independent tier; later intake or repair
 repeats every affected check before delivery.
 
 When the construction needs children the launch grant permits, name each
-child's task, product, and interface in the checkpoint and leave a sketch of
-its lemma and formal surface there for MANAGE to commission; do not compose,
-launch, or supervise children in this step.
+child in the checkpoint by its return sentence under
+`campaign/guides/children.md` and its interface and leave a sketch of its lemma
+and formal surface there for MANAGE to commission; do not compose, launch, or
+supervise children in this step.
 
 Retain reusable failed approaches and precise obstructions in their corpus
 homes. Keep the checkpoint current with achieved coverage, the exact remaining
