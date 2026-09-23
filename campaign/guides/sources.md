@@ -11,10 +11,8 @@ updated: 2026-09-23T00:00:00Z
 
 # sources
 
-***
-
 The library PDF is the canonical source of a paper, and the corpus cites it by
-page and theorem number as [corpus anatomy](../../wiki/anatomy.md#library)
+page and theorem number as [corpus anatomy](../../wiki/anatomy.md#library-cards)
 prescribes. Beside every PDF the converter keeps a Markdown reading copy, so a
 node can search and read the paper's own words without opening the PDF for every
 sentence. This page says what that copy is, how to read it during a run, which
