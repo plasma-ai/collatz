@@ -48,8 +48,11 @@ missing uniformity from two effective inputs that ARE on the shelf:
    product C(p) log A log K, differs from the single log
    C(p) log max(A, K) read on
    [[research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's chim_wild_prime_cap lead]];
-   neither is checked against the print, and no consumer page cites a
-   numbered statement of Chim.
+   neither is checked against the print, and no consumer page consumes
+   a numbered statement of Chim; the print's Theorem 2.1 ((2.4)-(2.6),
+   page 299) carries H log A_1 log A_2 with the exponents entering only
+   through log b' inside H — a single logarithm of the exponents, not
+   the product read here.
 2. **The uniform size floor.** L328 (tier 1, read live) floors
    log |2^A - 3^K| linearly in A on the near-critical corridor, so
    the total valuation budget sum_p v_p(Delta) * log p grows linearly

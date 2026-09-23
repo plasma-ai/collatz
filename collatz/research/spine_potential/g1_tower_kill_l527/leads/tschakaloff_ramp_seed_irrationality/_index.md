@@ -577,17 +577,22 @@ census of record.**
   (integer `q`, archimedean place, coefficient class; the
   `o(n)`-versus-`O(n)` seam in the review transcription of AK II Thm 2
   is the one substantive reason to fetch the full text). The strip is
-  an instance of the field's own named open problem — AMV Remark 3:
-  removing "`q` nearly an integer". Unobtained primary trails standing:
+  an instance of the field's own named open problem — removing "`q`
+  nearly an integer" (the words are from
+  [[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
+  page 49, in the letter `Q`, not from an AMV remark; the held AMV
+  print has no Remark 3). Unobtained primary trails standing:
   AK I/II, VW 1991 full text (held on its card, claims checked there
   for Theorem 1, proof unread), KSV 2006, SV 2007 (held on
   [[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
   claims checked there for Theorem 1, proof unread), Rochev's
   Izvestiya paper.
 - **The school's own frontier marks the corridor regime conjectural.**
-  The Finnish school's print says of the corridor's demand exactly what
-  the wall shows: "nearly an integer … should not be needed" (AMV
-  Remark 3 — the school's named open problem IS the corridor's demand).
+  The Finnish school's survey says of the corridor's demand exactly
+  what the wall shows: "nearly an integer … should not be needed"
+  (Väänänen (2009), page 49; the held AMV print has no Remark 3 and
+  none of these words — the school's named open problem IS the
+  corridor's demand).
   `T_q` transcendence is OPEN even at the archimedean place off the
   theta diagonal; multi-modulus prints exist only at integer base (VZ3)
   or with M-place conclusions (AV3/André — a conclusion type provably

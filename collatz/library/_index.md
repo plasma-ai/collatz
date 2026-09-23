@@ -1197,30 +1197,83 @@ of powers of 3/2 to integers, used as a historical published specimen.
 Start with the [[library/reading_routes|reading routes]] to find sources for a
 particular mathematical question, or use the subject guides below. Each
 `author_year_slug/` folder contains a source digest with its citation, edition
-or version, relationship to the corpus, and reading status. A source without a
-bundled PDF gives its public bibliographic or full-text reference explicitly;
-access to a catalog record does not imply access to the complete text.
+or version, relationship to the corpus, and reading status. This page owns the
+source holding and extraction policy; the law it applies is
+[`wiki/anatomy.md` "Library cards"](../../wiki/anatomy.md#library-cards).
+
+## Holding policy
+
+Each source has one folder, `author_year_slug/`, and its `_index.md` is the
+source card: a "Source" or "Source and access" section records the citation, the
+copy inspected and the file held, and a digest and a read status follow. The
+source is the PDF under the folder's name when one is held. A folder that holds
+several editions (a journal print beside an arXiv version, an original beside
+its translation, a paper beside its addendum) suffixes the folder name with the
+edition (`_journal`, `_arxiv_v2`, `_english`); its card says which file its page
+numbers refer to and where the editions differ in the statements consumed. A
+file filed under another name says so on its card. Where a PDF is held it is
+canonical: result pages, digests and hook sentences cite it by page and theorem
+number, provenance-grade locations (page, display, equation number) are read on
+its page images, and a text layer never overrules it. A markdown transcription
+may sit beside the PDF as `author_year_slug.md` as a reading aid; when the two
+disagree, the PDF wins, and a folder is complete without one. When no PDF is
+held (a book consulted but not held, a preprint served only through a
+publication record) the card gives the public bibliographic or full-text
+reference explicitly, with the URL, version and date it saw; a web source that
+exists in no PDF form may be held as that markdown file, which is then the
+source itself and records its URL and capture date. Access to a catalog record
+does not imply access to the complete text.
 
 The library may hold available source PDFs, including purchased copies.
 Clearance for public redistribution is not a prerequisite for holding a
-research copy. Each card records where its copy came from and what access or
-license terms were observed, and it claims no redistribution right the record
-does not establish.
+research copy. Held files live in Git LFS: PDFs by the `*.pdf` pattern in
+`.gitattributes`, and any other holding over 1 MB (an upstream archive, a data
+asset) by its own exact path line under "Data assets over 1 MB", added by the
+change that lands the file. Source files retain their exact bytes; text and
+page-image conversions are regenerated from the canonical PDF. The card's
+provenance line says what the held file is (a publisher PDF, an author
+preprint, a scan, an archive), with the URL it was fetched from, the retrieval
+date, its size in bytes and its SHA-256; that line is the one byte pin a
+holding carries, and result pages and consumers link the card rather than
+repeat it. When the held edition differs from the one a claim card or a
+research page cites, the card says so and result pages cite the held edition's
+pages. Each card records the access or license terms it observed (the usage
+notice the file prints, quoted as printed, or the license the publisher's
+record states), infers nothing beyond them, and claims no redistribution right
+the record does not establish. Acquisition logs stay outside the tracked
+corpus, and digests and extracted results remain readable without those
+private records: a card records what its file is, where it was fetched from
+and what terms it carries, not who obtained it or what it cost; prices,
+accounts and order identifiers stay out.
 
-Bundled PDFs preserve the source bytes and the edition distinctions recorded
-by their cards. Each card records source identity and actual reading coverage;
-holding a copy does not add reading or verification credit. Acquisition
-logs stay outside the tracked corpus, and digests and extracted results remain
-readable without those private records. Source files retain their exact
-bytes; text conversions can be regenerated from the canonical PDF.
+## Extraction policy
 
 An extracted result gets its own page under the source folder, named for the
 source's label (`theorem_1`, `lemma_2_3`, or a descriptive name for an
-unnumbered result). Each page identifies the statement, its source location,
-proof pointer, dependencies, and the claims or approaches it bears on. A
-source page does not inherit a Collatz specialization's verification tier.
-Reading and extraction coverage remain explicit; an index entry does not imply
-a clause-by-clause read or a verified proof.
+unnumbered result). Each page identifies the statement, its source location by
+page and label, proof pointer, dependencies, and the claims or approaches it
+bears on, the last as hook sentences that say why the target matters
+([`wiki/weaving.md` "Library hooks"](../../wiki/weaving.md#library-hooks))
+rather than bare `L<n>` ids. A result has one canonical page, linked from its
+consumers rather than duplicated. A source page does not inherit a Collatz
+specialization's verification tier.
+
+Result pages, digests and hook sentences are written in the corpus's own
+words: the statement restated with its hypotheses, quantifiers and parameter
+ranges intact, the proof pointed to or sketched here rather than transcribed,
+and a quotation kept short, marked as one, attributed to its page and used
+only where the exact wording matters (a definition, a conjecture as posed, a
+printed notice, a phrase whose reading is disputed). The source's text lives
+only in the held PDF and in a transcription beside it.
+
+Each digest carries a read status in the anatomy's grades (unread, claims
+checked, proof partially verified, proof verified), naming the statements the
+corpus consumes and the depth to which each was read against the print.
+Holding a copy adds no reading or verification credit; an index entry does not
+imply a clause-by-clause read or a verified proof; a consumer of a merely
+claims-checked result discloses that limitation where it uses it. A result
+page can refine its digest's coverage and never implies more coverage of the
+source than the record establishes.
 
 Use a source's hypotheses to design an attack: identify the object to which its
 result would apply and the missing bridge needed to reach that object. A

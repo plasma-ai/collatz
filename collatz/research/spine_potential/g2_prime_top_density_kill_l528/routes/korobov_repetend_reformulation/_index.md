@@ -204,8 +204,11 @@ which the reconstruction that follows was not redone; reconstructed at quantifie
 marked reconstructed-vs-sourced: the sourced statement is the
 anchor-uniform
 windowed coset count T(b,N;ν) ~ c(p,g)·N at p^ν for windows
-N > p^{θν}, θ > 1/2 fixed — equidistribution and concentration-count
-species only, NO repulsion clause, sourced or reconstructed. The
+N > p^{θν}, θ > 1/2 fixed (the recalled Korobov asymptotic, display
+(2) on page 225, with c(p,g) from the page-225 order bound — not a
+theorem of the paper, whose Theorems 1 and 2 are one-sided upper
+bounds) — equidistribution and concentration-count species only, NO
+repulsion clause, sourced or reconstructed. The
 paper's statement SHAPE (anchor-uniform, pinned windows) is the door
 object's shape in print, on the enemy side, at the wrong scale.
 

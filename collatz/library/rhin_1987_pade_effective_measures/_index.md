@@ -38,8 +38,11 @@ Held as
 Georges Rhin, *Approximants de Padé et mesures effectives
 d'irrationalité*, in Séminaire de Théorie des Nombres, Paris 1985-86
 (C. Goldstein, ed.), Progr. Math. 71, Birkhäuser, Boston, 1987,
-155-164. The held copy is sponsor-purchased (the chapter is paywalled,
-doi 10.1007/978-1-4757-4267-1_11; no open copy exists). The primary
+155-164. The held copy is a scan of the printed chapter, 10 PDF pages
+carrying the printed pages 155-164 with an OCR text layer (the chapter
+is not open access, doi 10.1007/978-1-4757-4267-1_11; no open copy
+exists; no license notice is printed, and this card claims no
+redistribution right). The primary
 printed source of the Proposition (p. 160): for integers u0, u1, u2
 with H = max(|u1|, |u2|) >= 2, inequality (7)
 |u0 + u1 log 2 + u2 log 3| >= H^(-13.3) with no threshold, the

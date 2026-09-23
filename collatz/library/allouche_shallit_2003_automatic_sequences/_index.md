@@ -31,7 +31,11 @@ Held as
 
 Jean-Paul Allouche and Jeffrey Shallit, *Automatic Sequences: Theory,
 Applications, Generalizations*, Cambridge University Press, 2003
-(587 pp.). The held copy is sponsor-purchased. Chapter 3 (numeration
+(587 pp.). The held copy is the book's eBook file, 587 PDF pages whose
+copyright page prints the hardback ISBN 978-0-521-82332-6 and the
+NetLibrary eBook ISBN 978-0-511-06208-7 (the book is not open access;
+no license notice is printed beyond the copyright page's reservation,
+and this card claims no redistribution right). Chapter 3 (numeration
 systems) is the citation base for Ostrowski numeration as
 [[theory/g0_cycles/L187_rung_sum_completeness/_index|L187 consumes it: the
 unique-digit-expansion and carry rules its rung-sum enumeration

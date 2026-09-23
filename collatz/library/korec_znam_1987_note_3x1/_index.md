@@ -33,8 +33,7 @@ running heads print the year and the page numbers, and page 772's the
 authors' names. JSTOR's cover sheet dates the issue October 1987; the DOI
 is printed nowhere in the file.
 
-The held file is JSTOR's download through the sponsor's JPASS
-subscription, fetched 2026-09-22 from
+The held file is JSTOR's download, fetched 2026-09-22 from
 `https://www.jstor.org/stable/2323419` (the paper is not open access; the
 cover sheet prints JSTOR's terms notice, and this card claims no
 redistribution right). It has 3 PDF pages: JSTOR's cover sheet (the

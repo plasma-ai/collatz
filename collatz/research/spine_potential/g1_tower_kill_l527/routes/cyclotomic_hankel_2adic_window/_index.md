@@ -77,9 +77,12 @@ cyclotomic-Hankel theorem.** Its `M` is every valuation of `K`; its
 abstract states the results hold "in both the Archimedean and p-adic
 cases"; its proof's size bookkeeping carries `|·|_w` and `H_w`
 uniformly. A survey line recording "no located print covers the
-strip" is therefore **false on the 2-adic side**; the
-Archimedean-side survey (SV 2007 terminating on the strip's lower
-boundary, AMV Remark 3 naming the open problem) stands.
+strip" is therefore **false on the 2-adic side**; the survey's
+archimedean-place line (SV 2007, a print stated at every place `v`
+with `|q|_v < 1`, terminating on the strip's lower boundary; the open
+problem named on page 49 of
+[[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
+not in an AMV remark — the held AMV print has no Remark 3) stands.
 
 At `P(y) = y`, `Q(x) = 1`, `w = 2`, `m = 2`, `s_1 = s_2 = 1` the
 theorem's constants are exactly
@@ -191,8 +194,10 @@ is P6 on
   strip's |λ| infimum precisely (exact-rational certification, no
   floats in the decisive comparisons). On the **Archimedean** side no
   print covers any sub-region of the strip; the strip instantiates
-  the field's own named open problem (AMV Remark 3: removing "q
-  nearly an integer"). On the **2-adic** side the m-point instrument
+  the field's own named open problem (removing "q nearly an integer":
+  Väänänen (2009), page 49, in the letter Q, not an AMV remark; the
+  held AMV print has no Remark 3). On the **2-adic** side the m-point
+  instrument
   is a LOCATED PRINT — Rochev 2011 Theorem 1.1 — so novelty language
   about a "transposition" is forbidden on this flank; the corpus-new
   content is the application to R1's identity plus the perimeter

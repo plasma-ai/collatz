@@ -43,7 +43,7 @@ of infinite words whose complexity function grows faster than any
 polynomial and slower than any exponential, the first simple but not
 uniformly recurrent, the second uniformly recurrent with the growth of
 the complexity function chosen in a large family. The held file is the
-publisher's PDF, Springer's per-chapter download, sponsor-purchased
+publisher's PDF, Springer's per-chapter download, fetched
 2026-09-22 through `https://doi.org/10.1007/3-540-45005-X_15` (the
 chapter is not open access; the file prints no license notice, and this
 card claims no redistribution right). It has 12 PDF pages carrying the
