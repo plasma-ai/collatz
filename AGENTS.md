@@ -33,8 +33,10 @@ Aim at solving meaningful mathematical problems. Sustained attacks own editable
 proof sketches and may replace their decomposition or the existing strategy.
 Scouting can precede a sketch. Collaborators may build on explicit provisional
 premises; sharing or reusing a result does not trigger an independent audit.
-Commission review when pivotal uncertainty threatens substantial wasted effort,
-and preserve the exact standing of every retained result. `wiki/research.md`
+Attack first; spend on verification only when a result becomes load-bearing, is
+about to be built on or contested, or is claimed as a solution. Commission
+review when pivotal uncertainty threatens substantial wasted effort, and
+preserve the exact standing of every retained result. `wiki/research.md`
 explains the method; `wiki/anatomy.md` "Tiers" states when review is
 commissioned.
 
