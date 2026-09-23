@@ -387,9 +387,10 @@ started.
 - **Unpriced steps.** An unpriced-step warning at init or launch stops the run
   before spend; one seen during a run is a decisive defect for the accounting,
   because its cost is outside the balance and the cap guard ([[commissioning]]
-  "Render and launch one leaf"). The engine turns sub-agent threads off at every
-  Codex launch; `--allow-untracked-subagents`, which restores them, is refused
-  together with a cap, so no campaign node carries one.
+  "Render and launch one leaf"). Sub-agents are not enabled for Codex nodes: the
+  presets keep both multi-agent features off and a parent explores through
+  children; the engine prices any spawned thread into the step or refuses the
+  step.
 - **Estimates alone.** The ledger, the checkpoint reports and the closeout carry
   the engine's and the harness's figures, every one marked an estimate. The
   captain takes no provider billing reading during the run or after it, and the

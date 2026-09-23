@@ -161,10 +161,11 @@ These templates assume project `.`.
 
 Codex presets disable approval prompts, memories, and sub-agent threads and
 enable experimental context management; the surveyor's also disables web search.
-The engine turns sub-agent threads off at every Codex launch in any case and
-restores them only for a node started with `--allow-untracked-subagents`, which
-is refused together with a cap, so every Codex turn stays priced. This harness
-setting is separate from Fractal child caps and commission resources.
+Sub-agents are not enabled for Codex nodes: the presets keep both multi-agent
+features off and a parent explores through children; the engine prices any
+spawned thread into the step or refuses the step, so every Codex turn stays
+priced or stopped. This harness setting is separate from Fractal child caps and
+commission resources.
 `agents/claude/settings.json` carries fast mode, thinking, memory, permissions,
 and environment for the pinned Claude steps and no model or effort: the
 frontmatter pin is the only route; the surveyor's adds deny rules for the listed
