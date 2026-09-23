@@ -1,0 +1,40 @@
+{
+  "authors": [
+    "Jason Bell",
+    "Yann Bugeaud",
+    "Michael Coons"
+  ],
+  "category": "math.NT",
+  "date": "2015-03-19",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1602297,
+    "files": 1,
+    "sha256": "ae03faa333917db9d4b4c4e65b8fc8c989ad5e9204249c9243cf85da572d1972",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1307.4123v2"
+  },
+  "id": "1307.4123",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 534982,
+    "previous": [],
+    "sha256": "36eae2509aa231a93d90457c13a21ac20f047ba07f641b61b28e8e6cac8f46e5",
+    "url": "https://arxiv.org/pdf/1307.4123v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1307.4123v2 [math.NT] 19 Mar 2015",
+  "tex": {
+    "archive": {
+      "bytes": 40787,
+      "name": "arXiv-1307.4123v2.gz",
+      "sha256": "c49f622a12425eeca8b1313c379194fe1c659cce00edfe52b9f191f4c1080822"
+    },
+    "bytes": 149283,
+    "files": 1,
+    "sha256": "cb6d609d359678439eaf6b605c44f931ce74da30f568208b74477d32c360bfce",
+    "url": "https://arxiv.org/src/1307.4123v2"
+  },
+  "title": "Diophantine approximation of Mahler numbers",
+  "version": 2
+}

@@ -1,0 +1,40 @@
+{
+  "authors": [
+    "Be'eri Greenfeld",
+    "Carlos Gustavo Moreira",
+    "Efim Zelmanov"
+  ],
+  "category": "math.DS",
+  "date": "2024-08-06",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 455303,
+    "files": 1,
+    "sha256": "7c8044d72832f7bb61b03c5ab8adb99a87972c4758b2361bc8015fd031008143",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2408.03403v1"
+  },
+  "id": "2408.03403",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 260535,
+    "previous": [],
+    "sha256": "4b285e9e5b15345d8d6047ad29b8435cdb65235bcc1ddbcf8c59922e48c4108e",
+    "url": "https://arxiv.org/pdf/2408.03403v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2408.03403v1 [math.DS] 6 Aug 2024",
+  "tex": {
+    "archive": {
+      "bytes": 23172,
+      "name": "arXiv-2408.03403v1.gz",
+      "sha256": "e0014e121537d63c74623556560c7c43eb8ac3208d34bd434fd5d337b30dba4d"
+    },
+    "bytes": 79243,
+    "files": 1,
+    "sha256": "54d54413fd56f0be7dfe9ca1c3372129a9b3fda45b4ca7ed6eef6fbebe8367ad",
+    "url": "https://arxiv.org/src/2408.03403v1"
+  },
+  "title": "On the complexity of subshifts and infinite words",
+  "version": 1
+}

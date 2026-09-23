@@ -1,0 +1,41 @@
+{
+  "authors": [
+    "Kevin G. Hare",
+    "Ian D. Morris",
+    "Nikita Sidorov",
+    "Jacques Theys"
+  ],
+  "category": "math.OC",
+  "date": "2010-11-11",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1051964,
+    "files": 3,
+    "sha256": "415c53219fc54c5c19d4010b8647da68da9c396490b9276dcab7b2765e0b67ea",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1006.2117v2"
+  },
+  "id": "1006.2117",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 426018,
+    "previous": [],
+    "sha256": "882516616182669c64234d5f09d8558384b9c61d4c9642b6151905d491d49b2d",
+    "url": "https://arxiv.org/pdf/1006.2117v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1006.2117v2 [math.OC] 11 Nov 2010",
+  "tex": {
+    "archive": {
+      "bytes": 58031,
+      "name": "arXiv-1006.2117v2.tar.gz",
+      "sha256": "1c132da46560fd0d96b050d9ecb0b54d26bc2fb51e49b6397df97894c827ba47"
+    },
+    "bytes": 222863,
+    "files": 6,
+    "sha256": "a1bc7a597077c7a84c48d53fa5fd4c716b6a5714be646b351855512b5db50114",
+    "url": "https://arxiv.org/src/1006.2117v2"
+  },
+  "title": "An explicit counterexample to the Lagarias-Wang finiteness conjecture",
+  "version": 2
+}

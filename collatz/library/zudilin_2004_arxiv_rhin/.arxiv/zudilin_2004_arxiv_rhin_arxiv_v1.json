@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Wadim Zudilin (Moscow)"
+  ],
+  "category": "math.NT",
+  "date": "2004-04-29",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 333790,
+    "files": 1,
+    "sha256": "974ca8686e8d139d248a4fed06ec6b878c00e8bf18383965ee06e2d8f863918e",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0404523v1"
+  },
+  "id": "math/0404523",
+  "license": "",
+  "pdf": {
+    "bytes": 173735,
+    "previous": [],
+    "sha256": "10649942e92a37a86331e5e96938fb0551fbf21445e797bf22e9eb8453bc1f11",
+    "url": "https://arxiv.org/pdf/math/0404523v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0404523v1 [math.NT] 29 Apr 2004",
+  "tex": {
+    "archive": {
+      "bytes": 11609,
+      "name": "arXiv-math0404523v1.gz",
+      "sha256": "1a734349b48ff6817090eb7f0251f7d949ee3840cfff7419cf85be01561a80dc"
+    },
+    "bytes": 32236,
+    "files": 1,
+    "sha256": "ab7ffc83b2eae5d12d864889c4c9d0ea8343ce0ca1f975b1ee4f4ebe23880084",
+    "url": "https://arxiv.org/src/math/0404523v1"
+  },
+  "title": "An essay on irrationality measures of pi and other logarithms",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Emmanuel Kowalski"
+  ],
+  "category": "math.NT",
+  "date": "2024-01-29",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 519220,
+    "files": 1,
+    "sha256": "0abbd335697933d26e7c8385d635c201eae93d09fef67b820948b9b4217549f2",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2401.04756v2"
+  },
+  "id": "2401.04756",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 245142,
+    "previous": [],
+    "sha256": "11ebd387fb00d6b4946d1cd04df59baa3a356497734d686ea3c5a3290a7e5c4e",
+    "url": "https://arxiv.org/pdf/2401.04756v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2401.04756v2 [math.NT] 29 Jan 2024",
+  "tex": {
+    "archive": {
+      "bytes": 25099,
+      "name": "arXiv-2401.04756v2.gz",
+      "sha256": "4c456f9950c0c1e3b7d9cc6ed6f28f88bdd75a7e3bc456c113a9f5a07a214263"
+    },
+    "bytes": 81485,
+    "files": 1,
+    "sha256": "3b70cb058cc7151bc7d84659c918392c311a4b936f56ec80b088e331e9f588bd",
+    "url": "https://arxiv.org/src/2401.04756v2"
+  },
+  "title": "Exponential sums over small subgroups, revisited",
+  "version": 2
+}

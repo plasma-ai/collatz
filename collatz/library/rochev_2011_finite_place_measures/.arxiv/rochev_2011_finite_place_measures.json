@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Igor Rochev"
+  ],
+  "category": "math.NT",
+  "date": "2011-02-10",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 275626,
+    "files": 1,
+    "sha256": "fd47d27f66ac3c50e8a8ee12927a4f3a760ab26f1a480d7e69e46b570d6832b6",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1102.2014v1"
+  },
+  "id": "1102.2014",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 154040,
+    "previous": [],
+    "sha256": "32ec29e0d0261e2fd89c122ceb60a3a42fed6e01c96c4e67acb81a031c633a4f",
+    "url": "https://arxiv.org/pdf/1102.2014v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1102.2014v1 [math.NT] 10 Feb 2011",
+  "tex": {
+    "archive": {
+      "bytes": 8125,
+      "name": "arXiv-1102.2014v1.gz",
+      "sha256": "6fed3cae1471b22fd4b5b3cc2fb8791703556e8e5b65d2cc45b5e4754a373214"
+    },
+    "bytes": 26349,
+    "files": 1,
+    "sha256": "d9fbe5cdb1f472c6f98803f44f47e19fbf546ec3bb1160aa610f2431c0201bf7",
+    "url": "https://arxiv.org/src/1102.2014v1"
+  },
+  "title": "Linear independence measures for values of certain q-series",
+  "version": 1
+}

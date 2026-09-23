@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Boris Adamczewski",
+    "Colin Faverjon"
+  ],
+  "category": "math.NT",
+  "date": "2020-12-15",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1581336,
+    "files": 1,
+    "sha256": "cff7cc25eaa076c4012d0ea82729f4292bc91db393e9675f839e31a5a1ae669e",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2012.08283v1"
+  },
+  "id": "2012.08283",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 658301,
+    "previous": [],
+    "sha256": "36fba9a84a085be9d86f7f3409bf4665d5be27f2b22ffffbbf5c7aaa36a2400e",
+    "url": "https://arxiv.org/pdf/2012.08283v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2012.08283v1 [math.NT] 15 Dec 2020",
+  "tex": {
+    "archive": {
+      "bytes": 52118,
+      "name": "arXiv-2012.08283v1.gz",
+      "sha256": "5db69b39a678604d8f5fb454dde4359f1baa4d2d82888a74ab52eec91815638f"
+    },
+    "bytes": 188599,
+    "files": 1,
+    "sha256": "bf6908030a9ad0b7d03124bb3470083f8df3d379b37cce46674ee06a3c86d2f2",
+    "url": "https://arxiv.org/src/2012.08283v1"
+  },
+  "title": "Mahler's method in several variables and finite automata",
+  "version": 1
+}

@@ -1,0 +1,40 @@
+{
+  "authors": [
+    "Frank Calegari",
+    "Vesselin Dimitrov",
+    "Yunqing Tang"
+  ],
+  "category": "math.NT",
+  "date": "2025-10-05",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 775388,
+    "files": 1,
+    "sha256": "b7467282e2198b5e2c880845fb00b7e35a16083187ca0c4b9dcd60bb88bd3f63",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2510.04156v1"
+  },
+  "id": "2510.04156",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 751610,
+    "previous": [],
+    "sha256": "5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1",
+    "url": "https://arxiv.org/pdf/2510.04156v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2510.04156v1 [math.NT] 5 Oct 2025",
+  "tex": {
+    "archive": {
+      "bytes": 55697,
+      "name": "arXiv-2510.04156v1.tar.gz",
+      "sha256": "60d4af91f9c72044ff9660ded0b4cf544c601b99e4b1a732b81cb40bc6c736a6"
+    },
+    "bytes": 165711,
+    "files": 5,
+    "sha256": "37fd5ae609fac14d7e71cfb7702eff10c480f633d0acbfe44c669cc7fdb8ddf4",
+    "url": "https://arxiv.org/src/2510.04156v1"
+  },
+  "title": "Arithmetic holonomy bounds and effective Diophantine approximation",
+  "version": 1
+}

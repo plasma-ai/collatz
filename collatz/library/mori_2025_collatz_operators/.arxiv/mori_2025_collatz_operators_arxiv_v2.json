@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Takehiko Mori"
+  ],
+  "category": "math.OA",
+  "date": "2025-02-03",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 758595,
+    "files": 1,
+    "sha256": "eb5cf8754fd91bef4764eb520ee59ea8c259c2577a76910a07223c87ae20b775",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2411.08084v2"
+  },
+  "id": "2411.08084",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 255773,
+    "previous": [],
+    "sha256": "e852509294f8698923aa31aa827cbdc0353b861fc24441b73558946b2874c92b",
+    "url": "https://arxiv.org/pdf/2411.08084v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2411.08084v2 [math.OA] 3 Feb 2025",
+  "tex": {
+    "archive": {
+      "bytes": 17406,
+      "name": "arXiv-2411.08084v2.tar.gz",
+      "sha256": "cdcece33cb131fb77be007076cb992ceefa12b0e86b6f338a44b22376817964d"
+    },
+    "bytes": 74836,
+    "files": 2,
+    "sha256": "6636d2b46efcc6b11578b069838ab71450849db1617584f77e7da3d5206d6fc8",
+    "url": "https://arxiv.org/src/2411.08084v2"
+  },
+  "title": "Application of Operator Theory for the Collatz Conjecture",
+  "version": 2
+}

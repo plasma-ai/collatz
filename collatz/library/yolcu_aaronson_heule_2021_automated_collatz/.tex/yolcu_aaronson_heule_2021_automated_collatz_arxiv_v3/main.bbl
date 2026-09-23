@@ -1,0 +1,361 @@
+\newcommand{\etalchar}[1]{$^{#1}$}
+ \newcommand{\Proc}[1]{Proceedings of the \nth{#1}}
+  \newcommand{\STOC}[1]{\Proc{#1} Symposium on Theory of Computing (STOC)}
+  \newcommand{\FOCS}[1]{\Proc{#1} Symposium on Foundations of Computer Science
+  (FOCS)} \newcommand{\SODA}[1]{\Proc{#1} Symposium on Discrete Algorithms
+  (SODA)} \newcommand{\CCC}[1]{\Proc{#1} Computational Complexity Conference
+  (CCC)} \newcommand{\ITCS}[1]{\Proc{#1} Innovations in Theoretical Computer
+  Science (ITCS)} \newcommand{\ICS}[1]{\Proc{#1} Innovations in Computer
+  Science (ICS)} \newcommand{\ICALP}[1]{\Proc{#1} International Colloquium on
+  Automata, Languages, and Programming (ICALP)}
+  \newcommand{\STACS}[1]{\Proc{#1} Symposium on Theoretical Aspects of Computer
+  Science (STACS)} \newcommand{\LICS}[1]{\Proc{#1} Symposium on Logic in
+  Computer Science (LICS)} \newcommand{\CSLw}[1]{\Proc{#1} International
+  Workshop on Computer Science Logic (CSL)} \newcommand{\CSL}[1]{\Proc{#1}
+  Conference on Computer Science Logic (CSL)} \newcommand{\IJCAR}[1]{\Proc{#1}
+  International Joint Conference on Automated Reasoning (IJCAR)}
+  \newcommand{\CADE}[1]{\Proc{#1} Conference on Automated Deduction (CADE)}
+  \newcommand{\SAT}[1]{\Proc{#1} International Conference on Theory and
+  Applications of Satisfiability Testing (SAT)} \newcommand{\RTA}[1]{\Proc{#1}
+  International Conference on Rewriting Techniques and Applications (RTA)}
+  \newcommand{\MFCS}[1]{\Proc{#1} International Symposium on Mathematical
+  Foundations of Computer Science (MFCS)} \newcommand{\TAMC}[1]{\Proc{#1}
+  International Conference on Theory and Applications of Models of Computation
+  (TAMC)} \newcommand{\DLT}[1]{\Proc{#1} International Conference on
+  Developments in Language Theory (DLT)} \newcommand{\TABLEAUX}[1]{\Proc{#1}
+  International Conference on Automated Reasoning with Analytic Tableaux and
+  Related Methods (TABLEAUX)} \newcommand{\TACAS}[1]{\Proc{#1} International
+  Conference on Tools and Algorithms for the Construction and Analysis of
+  Systems (TACAS)} \newcommand{\LPAR}[1]{\Proc{#1} International Conference on
+  Logic for Programming, Artificial Intelligence and Reasoning (LPAR)}
+  \newcommand{\HVC}[1]{\Proc{#1} Haifa Verification Conference (HVC)}
+  \newcommand{\DAC}[1]{\Proc{#1} Design Automation Conference (DAC)}
+  \newcommand{\DATE}{Proceedings of the Design, Automation and Test in Europe
+  (DATE)} \newcommand{\ISAIM}[1]{\Proc{#1} International Symposium on
+  Artificial Intelligence and Mathematics (ISAIM)}
+  \newcommand{\SOFSEM}[1]{\Proc{#1} International Conference on Current Trends
+  in Theory and Practice of Computer Science (SOFSEM)}
+  \newcommand{\AAAI}[1]{\Proc{#1} AAAI Conference on Artificial Intelligence
+  (AAAI)} \newcommand{\ICML}[1]{\Proc{#1} International Conference on Machine
+  Learning (ICML)} \newcommand{\NeurIPS}[1]{\Proc{#1} Conference on Neural
+  Information Processing Systems (NeurIPS)}
+\begin{thebibliography}{MMZ{\etalchar{+}}01}
+
+\bibitem[AG00]{AG00}
+Thomas Arts and J{\"u}rgen Giesl.
+\newblock Termination of term rewriting using dependency pairs.
+\newblock {\em Theoretical Computer Science}, 236(1):133--178, 2000.
+
+\bibitem[AL03]{AL03}
+David Applegate and Jeffrey~C. Lagarias.
+\newblock Lower bounds for the total stopping time of {$3x+1$} iterates.
+\newblock {\em Mathematics of Computation}, 72(242):1035--1049, 2003.
+
+\bibitem[Bar21]{Bar21}
+David Barina.
+\newblock Convergence verification of the {Collatz} problem.
+\newblock {\em The Journal of Supercomputing}, 77(3):2681--2688, 2021.
+
+\bibitem[Bie19]{Bie19}
+Armin Biere.
+\newblock {CaDiCaL} at the {SAT} {Race} 2019.
+\newblock In {\em Proceedings of the SAT Race 2019: Solver and Benchmark
+  Descriptions}, number B-2019-1 in Department of Computer Science Series of
+  Publications B, pages 8--9. University of Helsinki, 2019.
+
+\bibitem[BM90]{BM90}
+Robert~N. Buttsworth and Keith~R. Matthews.
+\newblock On some {Markov} matrices arising from the generalized {Collatz}
+  mapping.
+\newblock {\em Acta Arithmetica}, 55(1):43--57, 1990.
+
+\bibitem[BN98]{BN98}
+Franz Baader and Tobias Nipkow.
+\newblock {\em Term Rewriting and All That}.
+\newblock Cambridge University Press, 1998.
+
+\bibitem[BO93]{BO93}
+Ronald~V. Book and Friedrich Otto.
+\newblock {\em String-Rewriting Systems}.
+\newblock Springer, 1993.
+
+\bibitem[BTW87]{BTW87}
+Per Bak, Chao Tang, and Kurt Wiesenfeld.
+\newblock Self-organized criticality: An explanation of the {$1/f$} noise.
+\newblock {\em Physical Review Letters}, 59(4):381--384, 1987.
+
+\bibitem[Can69]{Can69}
+Georg Cantor.
+\newblock {\"U}ber einfache zahlensysteme.
+\newblock {\em Zeitschrift f\"ur Mathematik und Physik}, 14:121--128, 1869.
+
+\bibitem[CGP10]{CGP10}
+Pierre Courtieu, Gladys Gbedo, and Olivier Pons.
+\newblock Improved matrix interpretation.
+\newblock In {\em \SOFSEM{36}}, number 5901 in Lecture Notes in Computer
+  Science, pages 283--295. Springer, 2010.
+
+\bibitem[Con72]{Con72}
+John~H. Conway.
+\newblock Unpredictable iterations.
+\newblock In {\em Proceedings of the Number Theory Conference (University of
+  Colorado, Boulder, Colorado)}, pages 49--52, 1972.
+
+\bibitem[Den18]{Den18}
+Matthew Denend.
+\newblock Challenging variants of the {Collatz} conjecture.
+\newblock Master's thesis, University of Texas at Austin, 2018.
+
+\bibitem[DLL62]{DLL62}
+Martin Davis, George Logemann, and Donald Loveland.
+\newblock A machine program for theorem-proving.
+\newblock {\em Communications of the ACM}, 5(7):394--397, 1962.
+
+\bibitem[DM08]{De08}
+Liesbeth De~Mol.
+\newblock Tag systems and {Collatz}-like functions.
+\newblock {\em Theoretical Computer Science}, 390(1):92--101, 2008.
+
+\bibitem[DP60]{DP60}
+Martin Davis and Hilary Putnam.
+\newblock A computing procedure for quantification theory.
+\newblock {\em Journal of the ACM}, 7(3):201--215, 1960.
+
+\bibitem[Erd79]{Erd79}
+Paul Erd{\H o}s.
+\newblock Some unconventional problems in number theory.
+\newblock {\em Mathematics Magazine}, 52(2):67--70, 1979.
+
+\bibitem[ES04]{ES04}
+Niklas E{\'e}n and Niklas S{\"o}rensson.
+\newblock An extensible {SAT}-solver.
+\newblock In {\em \SAT{6}}, number 2919 in Lecture Notes in Computer Science,
+  pages 502--518. Springer, 2004.
+
+\bibitem[EWZ08]{EWZ08}
+J{\"o}rg Endrullis, Johannes Waldmann, and Hans Zantema.
+\newblock Matrix interpretations for proving termination of term rewriting.
+\newblock {\em Journal of Automated Reasoning}, 40(2):195--220, 2008.
+
+\bibitem[Far05]{Far05}
+Hershel~M. Farkas.
+\newblock Variants of the {$3N+1$} conjecture and multiplicative semigroups.
+\newblock In {\em Geometry, Spectral Theory, Groups, and Dynamics}, number 387
+  in Contemporary Mathematics, pages 121--127. American Mathematical Society,
+  2005.
+
+\bibitem[GAB{\etalchar{+}}17]{GAB+17}
+J{\"u}rgen Giesl, Cornelius Aschermann, Marc Brockschmidt, Fabian Emmes,
+  Florian Frohn, Carsten Fuhs, Jera Hensel, Carsten Otto, Martin Pl{\"u}cker,
+  Peter {Schneider-Kamp}, Thomas Str{\"o}der, Stephanie Swiderski, and Ren{\'e}
+  Thiemann.
+\newblock Analyzing program termination and complexity automatically with
+  {AProVE}.
+\newblock {\em Journal of Automated Reasoning}, 58(1):3--31, 2017.
+
+\bibitem[GSCK00]{GSCK00}
+Carla~P. Gomes, Bart Selman, Nuno Crato, and Henry Kautz.
+\newblock Heavy-tailed phenomena in satisfiability and constraint satisfaction
+  problems.
+\newblock {\em Journal of Automated Reasoning}, 24(1):67--100, 2000.
+
+\bibitem[GTSF06]{GTSF06}
+J{\"u}rgen Giesl, Ren{\'e} Thiemann, Peter {Schneider-Kamp}, and Stephan Falke.
+\newblock Mechanizing and improving dependency pairs.
+\newblock {\em Journal of Automated Reasoning}, 37(3):155--203, 2006.
+
+\bibitem[HL89]{HL89}
+Dieter Hofbauer and Clemens Lautemann.
+\newblock Termination proofs and the length of derivations.
+\newblock In {\em \RTA{3}}, number 355 in Lecture Notes in Computer Science,
+  pages 167--177. Springer, 1989.
+
+\bibitem[HW06]{HW06}
+Dieter Hofbauer and Johannes Waldmann.
+\newblock Termination of string rewriting with matrix interpretations.
+\newblock In {\em \RTA{17}}, number 4098 in Lecture Notes in Computer Science,
+  pages 328--342. Springer, 2006.
+
+\bibitem[Kar12]{Kar12}
+Jarkko Kari.
+\newblock Cellular automata, the {Collatz} conjecture and powers of 3/2.
+\newblock In {\em \DLT{16}}, number 7410 in Lecture Notes in Computer Science,
+  pages 40--49. Springer, 2012.
+
+\bibitem[Ka{\v s}92]{Kas92}
+Franti{\v s}ek Ka{\v s}{\v c}{\'a}k.
+\newblock Small universal one-state linear operator algorithm.
+\newblock In {\em \MFCS{17}}, number 629 in Lecture Notes in Computer Science,
+  pages 327--335. Springer, 1992.
+
+\bibitem[Kau95]{Kau95}
+Louis~H. Kauffman.
+\newblock Arithmetic in the form.
+\newblock {\em Cybernetics and Systems}, 26(1):1--57, 1995.
+
+\bibitem[Koh07]{Koh07}
+Stefan Kohl.
+\newblock Wildness of iteration of certain residue-class-wise affine mappings.
+\newblock {\em Advances in Applied Mathematics}, 39(3):322--328, 2007.
+
+\bibitem[KS07]{KS07}
+Stuart~A. Kurtz and Janos Simon.
+\newblock The undecidability of the generalized {Collatz} problem.
+\newblock In {\em \TAMC{4}}, number 4484 in Lecture Notes in Computer Science,
+  pages 542--553. Springer, 2007.
+
+\bibitem[KSZM09]{KSZM09}
+Martin Korp, Christian Sternagel, Harald Zankl, and Aart Middeldorp.
+\newblock {Tyrolean Termination Tool 2}.
+\newblock In {\em \RTA{20}}, number 5595 in Lecture Notes in Computer Science,
+  pages 295--304. Springer, 2009.
+
+\bibitem[KW09]{KW09}
+Adam Koprowski and Johannes Waldmann.
+\newblock Max/plus tree automata for termination of term rewriting.
+\newblock {\em Acta Cybernetica}, 19(2):357--392, 2009.
+
+\bibitem[Lag85]{Lag85}
+Jeffrey~C. Lagarias.
+\newblock The {$3x+1$} problem and its generalizations.
+\newblock {\em The American Mathematical Monthly}, 92(1):3--23, 1985.
+
+\bibitem[Lag10]{Lag10}
+Jeffrey~C. Lagarias.
+\newblock {\em The Ultimate Challenge: The {$3x+1$} Problem}.
+\newblock American Mathematical Society, 2010.
+
+\bibitem[Lag11]{Lag11}
+Jeffrey~C. Lagarias.
+\newblock The {$3x+1$} problem: An annotated bibliography (1963--1999), 2011.
+\newblock arXiv:math/0309224.
+
+\bibitem[Lag12]{Lag12}
+Jeffrey~C. Lagarias.
+\newblock The {$3x+1$} problem: An annotated bibliography, {II} (2000--2009),
+  2012.
+\newblock arXiv:math/0608208.
+
+\bibitem[Mah68]{Mah68}
+Kurt Mahler.
+\newblock An unsolved problem on the powers of {$3/2$}.
+\newblock {\em Journal of the Australian Mathematical Society}, 8(2):313--321,
+  1968.
+
+\bibitem[Mic15]{Mic15}
+Pascal Michel.
+\newblock Problems in number theory from busy beaver competition.
+\newblock {\em Logical Methods in Computer Science}, 11(4:10), 2015.
+
+\bibitem[MMZ{\etalchar{+}}01]{MMZ+01}
+Matthew~W. Moskewicz, Conor~F. Madigan, Ying Zhao, Lintao Zhang, and Sharad
+  Malik.
+\newblock {Chaff}: Engineering an efficient {SAT} solver.
+\newblock In {\em \DAC{38}}, pages 530--535. Association for Computing
+  Machinery, 2001.
+
+\bibitem[MS99]{MS99}
+Jo{\~a}o~P. {Marques-Silva} and Karem~A. Sakallah.
+\newblock {GRASP}: A search algorithm for propositional satisfiability.
+\newblock {\em IEEE Transactions on Computers}, 48(5):506--521, 1999.
+
+\bibitem[NM11]{NM11}
+Friedrich Neurauter and Aart Middeldorp.
+\newblock Revisiting matrix interpretations for proving termination of term
+  rewriting.
+\newblock In {\em \RTA{22}}, number~10 in Leibniz International Proceedings in
+  Informatics, pages 251--266. Schloss Dagstuhl, 2011.
+
+\bibitem[PD07]{PD07}
+Knot Pipatsrisawat and Adnan Darwiche.
+\newblock A lightweight component caching scheme for satisfiability solvers.
+\newblock In {\em \SAT{10}}, number 4501 in Lecture Notes in Computer Science,
+  pages 294--299. Springer, 2007.
+
+\bibitem[PJ11]{PJ11}
+Justyna Petke and Peter Jeavons.
+\newblock The order encoding: From tractable {CSP} to tractable {SAT}.
+\newblock In {\em \SAT{14}}, number 6695 in Lecture Notes in Computer Science,
+  pages 371--372. Springer, 2011.
+
+\bibitem[Pos43]{Pos43}
+Emil~L. Post.
+\newblock Formal reductions of the general combinatorial decision problem.
+\newblock {\em American Journal of Mathematics}, 65(2):197--215, 1943.
+
+\bibitem[Rad62]{Rad62}
+Tibor Rad{\'o}.
+\newblock On non-computable functions.
+\newblock {\em The Bell System Technical Journal}, 41(3):877--884, 1962.
+
+\bibitem[Raw85]{Raw85}
+Daniel~A. Rawsthorne.
+\newblock Imitation of an iteration.
+\newblock {\em Mathematics Magazine}, 58(3):172--176, 1985.
+
+\bibitem[RB10]{RB10}
+Christophe Reutenauer and Jean Berstel.
+\newblock {\em Noncommutative Rational Series with Applications}.
+\newblock Cambridge University Press, 2010.
+
+\bibitem[Sco05]{Sco05}
+Giuseppe Scollo.
+\newblock {$\omega$}-rewriting the {Collatz} problem.
+\newblock {\em Fundamenta Informaticae}, 64(1--4):405--416, 2005.
+
+\bibitem[Soi76]{Soi76}
+Matti Soittola.
+\newblock Positive rational sequences.
+\newblock {\em Theoretical Computer Science}, 2(3):317--322, 1976.
+
+\bibitem[ST14]{ST14}
+Christian Sternagel and Ren{\'e} Thiemann.
+\newblock Formalizing monotone algebras for certification of termination and
+  complexity proofs.
+\newblock In {\em \RTA{25}}, number 8560 in Lecture Notes in Computer Science,
+  pages 441--455. Springer, 2014.
+
+\bibitem[SZ17]{SZ17}
+David Sabel and Hans Zantema.
+\newblock Termination of cycle rewriting by transformation and matrix
+  interpretation.
+\newblock {\em Logical Methods in Computer Science}, 13(1:11), 2017.
+
+\bibitem[Tao20]{Tao20}
+Terence Tao.
+\newblock Almost all orbits of the {Collatz} map attain almost bounded values,
+  2020.
+\newblock arXiv:1909.03562.
+
+\bibitem[TTKB09]{TTKB09}
+Naoyuki Tamura, Akiko Taga, Satoshi Kitagawa, and Mutsunori Banbara.
+\newblock Compiling finite linear {CSP} into {SAT}.
+\newblock {\em Constraints}, 14(2):254--272, 2009.
+
+\bibitem[Wag85]{Wag85}
+Stan Wagon.
+\newblock The {Collatz} problem.
+\newblock {\em The Mathematical Intelligencer}, 7(1):72--76, 1985.
+
+\bibitem[Wal04]{Wal04}
+Johannes Waldmann.
+\newblock {Matchbox}: A tool for match-bounded string rewriting.
+\newblock In {\em \RTA{15}}, number 3091 in Lecture Notes in Computer Science,
+  pages 85--94. Springer, 2004.
+
+\bibitem[WdE10]{WdE10}
+Johannes Waldmann, Roel {de Vrijer}, and J{\"o}rg Endrullis.
+\newblock Local termination: Theory and practice.
+\newblock {\em Logical Methods in Computer Science}, 6(3:20), 2010.
+
+\bibitem[Zan94]{Zan94}
+Hans Zantema.
+\newblock Termination of term rewriting: Interpretation and type elimination.
+\newblock {\em Journal of Symbolic Computation}, 17(1):23--50, 1994.
+
+\bibitem[Zan05]{Zan05}
+Hans Zantema.
+\newblock Termination of string rewriting proved automatically.
+\newblock {\em Journal of Automated Reasoning}, 34(2):105--139, 2005.
+
+\end{thebibliography}

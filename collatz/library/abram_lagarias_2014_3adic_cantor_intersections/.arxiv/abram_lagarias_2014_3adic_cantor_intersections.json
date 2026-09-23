@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "William Abram",
+    "Jeffrey C. Lagarias"
+  ],
+  "category": "math.NT",
+  "date": "2013-08-14",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 765869,
+    "files": 1,
+    "sha256": "92285e2e4e6d63292049fbc7288f8ef6ebc0eff45c9ff0223d330b4c0ca07d7a",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1308.3133v1"
+  },
+  "id": "1308.3133",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 372071,
+    "previous": [],
+    "sha256": "9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a",
+    "url": "https://arxiv.org/pdf/1308.3133v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1308.3133v1 [math.NT] 14 Aug 2013",
+  "tex": {
+    "archive": {
+      "bytes": 32314,
+      "name": "arXiv-1308.3133v1.gz",
+      "sha256": "6f848cd5f6e6b0362eb3e2fac285db031e7b231c98175e0e4c32dbdce70191b1"
+    },
+    "bytes": 109931,
+    "files": 1,
+    "sha256": "8f6d15b07cc520040ef9072384b9ad263301c0f4428f2b8dc89240b6c412f260",
+    "url": "https://arxiv.org/src/1308.3133v1"
+  },
+  "title": "Intersections of multiplicative translates of 3-adic Cantor sets",
+  "version": 1
+}

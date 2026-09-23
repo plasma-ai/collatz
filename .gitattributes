@@ -32,6 +32,24 @@
 # Git LFS
 *.pdf filter=lfs diff=lfs merge=lfs -text
 
+# Mdconvert sidecars: pulled source bytes, never normalized
+**/.tex/** -text
+**/.html/** -text
+**/.arxiv/** -text
+# Sidecar members that are rendered pages or images: pulled bytes, in LFS
+**/.html/**/*.html filter=lfs diff=lfs merge=lfs -text
+**/.html/**/*.png filter=lfs diff=lfs merge=lfs -text
+**/.html/**/*.svg filter=lfs diff=lfs merge=lfs -text
+**/.tex/**/*.png filter=lfs diff=lfs merge=lfs -text
+**/.tex/**/*.svg filter=lfs diff=lfs merge=lfs -text
+**/.tex/**/*.eps filter=lfs diff=lfs merge=lfs -text
+**/.arxiv/**/*.png filter=lfs diff=lfs merge=lfs -text
+**/.arxiv/**/*.svg filter=lfs diff=lfs merge=lfs -text
+**/.arxiv/**/*.eps filter=lfs diff=lfs merge=lfs -text
+**/.html/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+**/.tex/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+**/.arxiv/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+
 # Data assets over 1 MB
 collatz/library/mazur_2026_natural_density_log_time/proofatlas_checked_source_ca3dd0d63920.tar.gz filter=lfs diff=lfs merge=lfs -text
 collatz/research/g0_cycles/corner_slice_2e58_l369/doors/full_window/leads/finite_band_depth3/evidence/assets/band20_depth3.json.gz filter=lfs diff=lfs merge=lfs -text

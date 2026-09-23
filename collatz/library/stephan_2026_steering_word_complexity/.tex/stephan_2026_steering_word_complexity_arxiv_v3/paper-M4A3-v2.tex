@@ -1,0 +1,1592 @@
+\documentclass[11pt]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dnorm}[1]{\lVert #1\rVert}          % distance to nearest integer
+\newcommand{\hgt}{\mathrm{H}}                     % absolute Weil height
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Qbar}{\overline{\Q}}
+\newcommand{\Grp}{\Gamma}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\pT}{p_{T}}
+\DeclareMathOperator{\round}{round}
+\DeclareMathOperator{\Tr}{Tr}
+
+\begin{document}
+
+\title[Superlinear complexity of the $(3/2)^n$ steering word]{Superlinear
+complexity of the $(3/2)^n$ steering word}
+
+\author{Ralf Stephan}
+\thanks{Institute for Globally Distributed Open Research and Education (IGDORE)
+%\footnotesize Address correspondence to: Ralf Stephan, Institute for Globally Distributed Open Research and Education (IGDORE), https://igdore.org. E-mail: ralf.stephan@igdore.org
+}
+
+\begin{abstract}
+Write $(3/2)^n = m_n + \eps_n$ with $m_n$ the nearest integer and
+$\eps_n\in[-\tfrac12,\tfrac12)$, and let $T=(t_n)$, $t_n=2m_{n+1}-3m_n$, be the
+resulting \emph{steering word}: the step-by-step record of the map
+$x\mapsto\tfrac32 x$ on the orbit of 1, coded by nearest-integer rounding.
+Using results by Corvaja--Zannier and Nair--Kumar--Rout we prove that the
+subword complexity $\pT(k)$ of $T$ is superlinear, $\pT(k)/k\to\infty$. The
+argument is completely formalized in Lean~4 and rests on a single external
+input, the Evertse--Schlickewei $S$-arithmetic subspace theorem, from which both
+cited results are themselves derived within the formalization. 
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+For a real number $x$ we write $\dnorm{x}=\min_{n\in\Z}|x-n|$ for its distance to
+the nearest integer. The distribution of the sequence $\big(\dnorm{\alpha^n}\big)$
+for a fixed real $\alpha>1$ is poorly understood; already for $\alpha=3/2$ it is
+open whether $\dnorm{(3/2)^n}\to 0$ can fail to hold densely. Mahler
+\cite{Mah57} proved that for rational $\alpha>1$ that is not an integer, and any
+$0<\ell<1$, the fractional part of $\alpha^n$ exceeds $\ell^n$ for all but
+finitely many $n$; Corvaja and Zannier \cite{CZ04} recast and extended this
+through the Schmidt subspace theorem, and it is their Main Theorem that we shall
+use below.
+
+This paper concerns not the sizes $\dnorm{(3/2)^n}$ themselves but the
+\emph{symbolic dynamics} they generate. Writing $(3/2)^n=m_n+\eps_n$ with
+$m_n\in\Z$ and $\eps_n\in[-\tfrac12,\tfrac12)$, the increments
+\[
+   t_n \;:=\; 2m_{n+1}-3m_n \;\in\;\{-2,-1,0,1,2\}
+\]
+record, at each step, which integer translate the multiplication-by-$3/2$ map
+selects. The word $T=(t_n)_{n\ge0}$ is the full itinerary of that autonomous
+dynamics; we call it the \emph{steering word}. It is the round-to-nearest
+analogue of the itineraries of the $\tfrac32$-dynamics studied through rational
+base number systems \cite{AFS08}. Its \emph{subword complexity}
+$\pT(k)$ is the number of distinct length-$k$ factors it contains. Our main
+result is the following.
+
+\begin{theorem}[Main theorem]\label{thm:intro-main}
+The subword complexity of the steering word $T$ is superlinear:
+for every $C$ there is a $K$ with $\pT(k)>C\,k$ for all $k\ge K$; equivalently
+$\pT(k)/k\to\infty$.
+\end{theorem}
+
+The proof has the shape of a transfer of the Adamczewski--Bugeaud method
+\cite{AB07} for complexity lower bounds of algebraic numbers to the present
+dynamical word, and
+it simplifies in one respect: because the $\tfrac32$-dynamics is
+autonomous, the bookkeeping is position-uniform, and every repeated factor of
+$T$ compresses into a single clean Diophantine inequality, with no
+prefix-anchoring. Concretely the argument runs in three stages.
+
+\emph{Stage~0} (Section~\ref{sec:stage0}) is an exact identity: a length-$k$
+factor of $T$ occurring at two positions $a<c$ forces
+$3^k(\eps_c-\eps_a)=2^k(\eps_{c+k}-\eps_{a+k})$ and the divisibility
+$2^k\mid m_c-m_a$. This already gives two unconditional theorems --- $T$ is not
+eventually periodic (Theorem~\ref{thm:aperiodic}), and
+$\pT(k)\ge (41/24)\,k-3$ (Theorem~\ref{thm:t01}), strictly above the universal
+Morse--Hedlund floor $k+1$.
+
+\emph{Stage~1} (Section~\ref{sec:stage1}) reduces
+Theorem~\ref{thm:intro-main} by pigeonhole to a single statement:
+\begin{quote}
+   (K)\quad for every $\theta<1$, the inequality
+   $\dnorm{(3/2)^c-(3/2)^a}\le\theta^{\,c}$ has only finitely many solutions
+   $2\le a<c$.
+\end{quote}
+This is \emph{exponential pair repulsion} for the orbit --- an improvement of the
+trivial repulsion floor $\dnorm{(3/2)^c-(3/2)^a}\ge 2^{-c}$ from an exponential
+base $2^{-1}$ to an arbitrary base $\theta<1$.
+
+\emph{Stage~2} (Sections~\ref{sec:stage2b} and \ref{sec:stage2c}) establishes
+(K). Two one-parameter slices --- bounded gap $c-a$, and the huge-gap band
+$a\le\eps' c$ --- fall to the Main Theorem of Corvaja--Zannier. What remains, the
+middle band, is closed by a gap dichotomy: either a slice has bounded gaps
+(handled by Corvaja--Zannier), or one may extract one violator per gap and apply
+a repaired form of the $S$-unit pair theorem of Nair--Kumar--Rout, whose
+integrality conclusion is absurd for $(3/2)^c$.
+
+\medskip
+The elementary
+consequences of Stage~0 and the Stage~1 reduction are unconditional. The two
+kernel slices and the middle-band-conditional form of the main theorem
+(Theorem~\ref{thm:capstone}) rest on the theorem of Corvaja--Zannier
+\cite{CZ04}. The unconditional main theorem (Theorem~\ref{thm:intro-main},
+proved as Theorem~\ref{thm:M4}) additionally uses an $S$-unit pair theorem in
+the spirit of Nair--Kumar--Rout \cite{NKR25} (Theorem~\ref{thm:NKR}). Neither
+input is an axiom of the formalization: both are derived, in the
+$\Q$-specialized forms used here, from the Evertse--Schlickewei $S$-arithmetic
+subspace theorem \cite{Sch91,BG06} in two and three variables respectively,
+which is the single external input of the whole development. The derivation of
+the second input uncovered that Theorem~1.3(i) of \cite{NKR25} is \emph{false as
+printed}: an explicit infinite family satisfies every hypothesis and violates
+the conclusion (Remark~\ref{rem:NKR}). We prove and use a repaired statement,
+obtained by restoring to inequality~(1) of \cite{NKR25} the strict-positivity
+hypothesis it omits. The authors, on being shown the counterexample, have
+confirmed the defect and propose a repair of a different kind, weakening the
+conclusion rather than strengthening the hypotheses; it is recorded in
+Remark~\ref{rem:NKRfix} and would serve here equally well. An appendix lists
+each result together with its formal name and its precise dependency.
+
+\subsection{Relation to the complexity landscape}\label{sec:landscape}
+
+The conclusion $\pT(k)/k\to\infty$ is precisely the shape of the
+Adamczewski--Bugeaud theorem \cite{AB07} for the $b$-ary expansions of irrational
+algebraic numbers, and the analogy extends to the gap that theorem leaves open:
+there Borel's conjecture predicts normality, that is $p(k)=b^{\,k}$, so
+superlinearity is the unconditional shadow of an expected exponential truth. The
+same is the case here, and it can be made precise.
+
+Superlinearity already places $T$ outside every classical low-complexity family.
+Automatic sequences satisfy $p(k)=O(k)$ \cite{Cob72,AS03}, as do linearly
+recurrent words \cite{DHS99}, Sturmian words and the codings of rotations and of
+interval exchanges, and fixed points of primitive substitutions;
+Theorem~\ref{thm:intro-main} excludes $T$ from all of them. For the general theory of the factor complexity function we refer to
+\cite{CN10}, and to \cite{Fer99,Puz25} for surveys.
+
+What superlinearity does \emph{not} decide is whether $T$ is morphic, and here a
+rigidity theorem of Pansiot \cite{Pan84} enters: the complexity of a pure morphic
+word is one of $\Theta(1)$, $\Theta(k)$, $\Theta(k\log\log k)$, $\Theta(k\log k)$
+and $\Theta(k^{2})$ --- in particular it is polynomially bounded. Hilion and
+Levitt \cite{HL25} have recently proved the analogous four-class theorem for
+right-infinite words representing attracting fixed points of an automorphism of a
+finitely generated free group. The following two statements turn this rigidity
+into a dichotomy for the steering word; both are consequences of
+Lemma~\ref{lem:contraction}, read backwards.
+
+\begin{proposition}[Packing bound]\label{prop:packing}
+Let $k\in\N$ and let $A\subset\N$ be a finite set of positions whose orbit points
+are pairwise more than $(2/3)^k$ apart, that is $|\eps_c-\eps_a|>(2/3)^k$ for all
+$a\ne c$ in $A$. Then $\pT(k)\ge |A|$. Equivalently
+$\pT(k)\ge N\big((2/3)^k\big)$, where $N(\delta)$ is the largest cardinality of a
+$\delta$-separated subset of $\{\eps_n\}$.
+\end{proposition}
+
+\begin{proof}[Proof]
+By Lemma~\ref{lem:contraction}, two positions carrying the same length-$k$ factor
+satisfy $|\eps_c-\eps_a|\le(2/3)^k$. Hence the length-$k$ factors at the
+positions of $A$ are pairwise distinct.
+\end{proof}
+
+\begin{corollary}[Density forces exponential complexity]\label{cor:dense}
+If $\big((3/2)^n\big)_{n\ge0}$ is dense modulo one, then
+$\pT(k)\ge\lceil(3/2)^k\rceil-1$ for every $k$.
+\end{corollary}
+
+\begin{proof}[Proof]
+Fix $k$ and a positive integer $M<(3/2)^k$, so that $(2/3)^k<1/M$. The $M$ points
+$-\tfrac12+j/M$, $0\le j<M$, lie in $[-\tfrac12,\tfrac12)$ and are $1/M$-separated.
+Approximating each of them within $\delta=\tfrac13\big(1/M-(2/3)^k\big)>0$ by a
+point of the orbit produces $M$ positions whose $\eps$-values are pairwise more
+than $1/M-2\delta=\tfrac13\cdot\tfrac1M+\tfrac23(2/3)^k>(2/3)^k$ apart, so
+$\pT(k)\ge M$ by Proposition~\ref{prop:packing}. Since
+$\lceil(3/2)^k\rceil-1<(3/2)^k$, the claim follows.
+\end{proof}
+
+Two readings of Corollary~\ref{cor:dense} place the main theorem. First, it
+identifies Theorem~\ref{thm:intro-main} as the weakest nontrivial instance of what
+the density conjecture predicts: the expected truth is exponential, and the
+difficulty of the subject lies in the gap between $k\cdot\omega(1)$ and
+$(3/2)^k$. Second, read contrapositively, \emph{any} subexponential upper bound
+$\pT(k)=o\big((3/2)^k\big)$ would refute density of $\big((3/2)^n\big)$ modulo
+one. This is why no upper bound of that strength is offered here: beyond the
+trivial alphabet ceiling $\pT(k)\le5^k$, the sharp known environment is Kopra's
+trace subshift \cite{Kop21}, which gives $\pT(k)\le 4\cdot3^k-3\cdot2^k$ --- of
+base $3$ rather than $3/2$.
+
+Combining Corollary~\ref{cor:dense} with Pansiot's theorem: if
+$\big((3/2)^n\big)$ is dense modulo one, then $T$ is not morphic, and by
+\cite{HL25} it does not represent an attracting fixed point of a free group
+automorphism either; equivalently, exhibiting a morphism that generates $T$ would
+refute the density conjecture. It is Theorem~\ref{thm:intro-main} that makes the
+dichotomy non-vacuous, by eliminating the classes $\Theta(1)$ and $\Theta(k)$
+outright.
+
+The implication runs one way only. Proposition~\ref{prop:packing} bounds the
+complexity below by a packing number, not conversely: the letter $t_n$ is a
+function of $(\eps_n,m_n\bmod 2)$, but $m_{n+1}\bmod 2$ already requires
+$m_n\bmod 4$, so a length-$k$ window is governed by $(\eps_a,m_a\bmod 2^k)$ and
+distinct factors need not arise from separated orbit points. We claim no converse
+to Lemma~\ref{lem:contraction}, and Theorem~\ref{thm:intro-main} accordingly
+transfers nothing back to the density question. The complementary unconditional
+information is due to Flatto, Lagarias and Pollington \cite{FLP95}, whose theorem
+gives the set of limit points of $\{\xi(3/2)^n\}$ a diameter of at least $1/3$:
+the orbit closure is known to be spread out, but is not known to have positive box
+dimension --- which by Proposition~\ref{prop:packing} would already force
+$\pT(k)\ge c^{\,k}$ for some $c>1$.
+
+Finally, on the shape of $\pT$ as a function of $k$. The region bracketed by the
+bounds above is genuinely populated: Cassaigne \cite{Cas03} constructs words whose
+complexity grows faster than every polynomial and slower than every exponential;
+and in the linear regime the pairs $(\alpha,\beta)$ realizable as
+$\alpha=\liminf_k \pT(k)/k$ and $\beta=\limsup_k \pT(k)/k$ constitute the Heinis
+spectrum, recently shown by Erazo and Moreira \cite{EM25} to have non-empty
+interior.
+
+\subsection*{Setup and notation}
+Throughout, $\dnorm{\cdot}$ is the distance to the nearest integer, computed
+exactly in $\Q$ for all the rationals that occur. For $u\in\Q^\times$ written in
+lowest terms $u=p/q$ we write $\hgt(u)=\max(|p|,|q|)$ for its absolute Weil
+height; in particular $\hgt\big((3/2)^a\big)=3^a$. We abbreviate
+$\Grp=\langle 2,3\rangle\le\Q^\times$, the multiplicative group generated by $2$
+and $3$.
+
+\begin{definition}[The orbit decomposition and the steering word]\label{def:objects}
+For $n\in\N$ put
+\[
+   m_n:=\round\big((3/2)^n\big),\qquad
+   \eps_n:=(3/2)^n-m_n\in[-\tfrac12,\tfrac12),\qquad
+   R_n:=3^n-2^n m_n,
+\]
+so that $\eps_n=R_n/2^n$; here $\round$ rounds half-integers up, placing
+$\eps_n$ in the half-open window $[-\tfrac12,\tfrac12)$. The \emph{steering
+letter} is $t_n:=2m_{n+1}-3m_n$, the \emph{steering word} is $T=(t_n)_{n\ge0}$,
+and the \emph{parity word} is $b=(b_n)$, $b_n:=m_n\bmod 2$.
+\end{definition}
+
+Elementary manipulations show
+$t_n=3\eps_n-2\eps_{n+1}$, whence $|t_n|\le 2$ (a five-letter alphabet) and
+$t_n\equiv m_n\pmod 2$, so that $b$ is the letter-to-letter reduction of $T$
+modulo $2$. Moreover $R_n$ is odd for $n\ge1$; this parity is the source of the
+trivial repulsion floor. The sequence begins
+$m=1,2,2,3,5,8,\dots$ and $t=1,-2,0,1,1,\dots$. All objects live in $\Z$ or $\Q$;
+no real analysis enters before Section~\ref{sec:stage2b}.
+
+\begin{definition}[Circuit sum]\label{def:circuit}
+For $a,k\in\N$ put
+\[
+   W(a,k)\;:=\;\sum_{i<k} 3^{\,k-1-i}\,2^{\,i}\,t_{a+i}\ \in\ \Z .
+\]
+\end{definition}
+
+\section{The repetition identity}\label{sec:stage0}
+
+The whole analysis rests on one exact cancellation. Iterating the step relation
+$2m_{n+1}=3m_n+t_n$ over a window telescopes the circuit sum into a closed form.
+
+\begin{lemma}[Closed form of the circuit sum]\label{lem:closed}
+For all $a,k\in\N$,
+\[
+   W(a,k)\;=\;3^k\eps_a-2^k\eps_{a+k},
+   \qquad\text{equivalently}\qquad
+   2^k m_{a+k}=3^k m_a+W(a,k).
+\]
+\end{lemma}
+
+\begin{proof}[Proof]
+Induction on $k$, using the recurrence $W(a,k+1)=3\,W(a,k)+2^k t_{a+k}$ and
+$t_n=3\eps_n-2\eps_{n+1}$; the main terms of the orbit cancel exactly.
+\end{proof}
+
+\begin{definition}[Repetition]\label{def:rep}
+A \emph{repetition} of length $k$ at positions $a<c$ is an equality of factors,
+$t_{a+i}=t_{c+i}$ for all $i<k$. (Occurrences may overlap; nothing anchors them to
+a prefix.)
+\end{definition}
+
+Equal factors accumulate equal circuit sums, so subtracting two instances of the
+closed form gives the central identity.
+
+\begin{theorem}[The repetition identity]\label{thm:lemmaR}
+If there is a repetition of length $k$ at $a<c$, then
+\[
+   3^k(\eps_c-\eps_a)=2^k(\eps_{c+k}-\eps_{a+k}),
+   \qquad
+   3^k(m_c-m_a)=2^k(m_{c+k}-m_{a+k}).
+\]
+\end{theorem}
+
+\begin{proof}[Proof]
+By Definition~\ref{def:rep} the circuit sums agree, $W(a,k)=W(c,k)$. Substituting
+the two forms of Lemma~\ref{lem:closed} and cancelling yields both identities
+(the fractional form from the $\eps$-closed form, the integer form from its
+integer companion).
+\end{proof}
+
+\begin{corollary}[Divisibilities]\label{cor:dvd}
+Under the hypothesis of Theorem~\ref{thm:lemmaR},
+\[
+2^k\mid m_c-m_a\qquad \text{and} \qquad3^k\mid m_{c+k}-m_{a+k}.
+\]
+\end{corollary}
+
+\begin{proof}[Proof]
+$2^k$ divides $3^k(m_c-m_a)$ by the integer identity, and $\gcd(2^k,3^k)=1$;
+symmetrically for $3^k$.
+\end{proof}
+
+The divisibility upgrades to size once $m$ is strictly increasing, which it is
+from index $2$ on. This is the mechanism that forbids long repetitions late in
+the word.
+
+\begin{proposition}[Growth ceiling]\label{prop:ceiling}
+If there is a repetition of length $k$ at $2\le a<c$, then
+\[
+   2^{\,k+c+1}\le 3^{\,c+1},
+\]
+that is, $k\le (c+1)\log_2(3/2)\approx 0.585\,(c+1)$.
+\end{proposition}
+
+\begin{proof}[Proof]
+Corollary~\ref{cor:dvd} gives $2^k\mid m_c-m_a$, and $m_a<m_c$ (strict
+monotonicity of $m$ for indices $\ge2$), so $2^k\le m_c-m_a\le m_c$. Combined
+with the a~priori bound $2\,(2^c m_c)\le 2\cdot 3^c+2^c$ --- itself a restatement
+of $\eps_c\ge-\tfrac12$ --- this yields $2^{k+c+1}\le 3^{c+1}$ as an inequality
+of integers.
+\end{proof}
+
+\begin{remark}
+The same computation bounds a $(j{+}1)$-fold repetition of a length-$p$ block
+starting at $a\ge2$ by $2^{\,jp+(a+p)+1}\le 3^{\,a+p+1}$: long periodic windows
+cannot occur late in the word.
+\end{remark}
+
+The identity has two further quantitative shadows, the interface to the
+Diophantine kernel of Section~\ref{sec:stage1}.
+
+\begin{lemma}[Contraction]\label{lem:contraction}
+A repetition of length $k$ at $a<c$ forces $|\eps_c-\eps_a|\le (2/3)^k$.
+\end{lemma}
+
+\begin{proof}[Proof]
+Rewrite the fractional identity of Theorem~\ref{thm:lemmaR} as
+\[
+\eps_c-\eps_a=(2/3)^k(\eps_{c+k}-\eps_{a+k})
+\]
+and bound the difference of two
+centered fractional parts by $1$.
+\end{proof}
+
+\begin{lemma}[Trivial repulsion floor]\label{lem:floor}
+For $1\le a<c$,
+\[
+2^c\,\dnorm{(3/2)^c-(3/2)^a}\ge 1.
+\]
+\end{lemma}
+
+\begin{proof}[Proof]
+The orbit difference is
+\[
+3^a(3^{\,c-a}-2^{\,c-a})/2^c,
+\]
+a fraction with odd
+numerator over $2^c$; hence its distance to the nearest integer is at least
+$2^{-c}$. (Equivalently $2^c(\eps_c-\eps_a)$ is an odd integer.)
+\end{proof}
+
+Lemma~\ref{lem:floor} is the estimate the kernel (K) will improve: from the
+exponential base $2^{-1}$ to an arbitrary base $\theta<1$. Two unconditional
+theorems already drop out of Stage~0.
+
+\begin{theorem}[Aperiodicity]\label{thm:aperiodic}
+The steering word $T$ is not eventually periodic.
+\end{theorem}
+
+\begin{proof}[Proof]
+If $t_{n+p}=t_n$ for all $n\ge N$ with $p\ge1$, then at $a=\max(N,2)$ and
+$c=a+p$ there is a repetition of \emph{every} length $k$. Taking $k=3^{\,c+1}$
+contradicts the growth ceiling $2^{\,k+c+1}\le 3^{\,c+1}$ of
+Proposition~\ref{prop:ceiling}, since $3^{\,c+1}<2^{\,3^{c+1}}$. (Aperiodicity of
+this family is also a special case of \cite[Lemma~1]{DN05}.)
+\end{proof}
+
+\begin{theorem}[Complexity floor]\label{thm:t01}
+For all $k$,
+\[
+   41\,k\;\le\;24\,\pT(k)+72,
+   \qquad\text{i.e.}\qquad
+   \pT(k)\ \ge\ \tfrac{41}{24}\,k-3\ \approx\ 1.708\,k.
+\]
+\end{theorem}
+
+\begin{proof}[Proof]
+By Proposition~\ref{prop:ceiling} and the certified estimate $3^{41}\le 2^{65}$
+(which encodes $\log_2 3\le 65/41$), a repetition of length $k$ at $2\le a<c$
+forces $41k\le 24c+24$. Hence the windows starting at
+$2,3,\dots,C$ with $C=\lfloor(41k-25)/24\rfloor$ are pairwise distinct as
+factors, giving at least $C-1$ distinct length-$k$ factors; comparing with the
+total count $\pT(k)$ and simplifying yields the stated inequality.
+\end{proof}
+
+\begin{remark}
+The constant intrinsic to the method is $1/\log_2(3/2)\approx 1.7095$; the
+rational slope $41/24\approx1.7083$ formalized here is the certified rounding of
+it obtained from the integer certificate $3^{41}\le 2^{65}$. In either form the
+bound lies strictly above the Morse--Hedlund floor $k+1$ valid for every
+aperiodic word \cite{MH38}. A lower bound of exactly this shape, with the
+constant $1/\log_2(3/2)$, is due to Dubickas \cite{Dub09} for the digit words of
+$\lceil(p/q)^n\rceil$; the present statement is its transfer to the
+nearest-integer steering word of the orbit of $1$.
+\end{remark}
+
+\subsection*{The parity word}
+The primary target is the five-letter word $T$, not its binary reduction $b$.
+Since $b$ is a letter-to-letter image of $T$ we have $\pT(k)\ge p_b(k)$, so
+Theorem~\ref{thm:t01} says nothing about $p_b$. What survives is a dichotomy.
+
+\begin{proposition}[Parity dichotomy]\label{prop:parity}
+A length-$k$ repetition of the parity word $b$ at positions $a,c$ either lifts to
+a repetition of $T$ (so Theorem~\ref{thm:t01} applies), or the two windows first
+disagree at some step $j<k$ at which the steering letters differ by a nonzero even
+amount.
+\end{proposition}
+
+\begin{proof}[Proof]
+If the $T$-windows agree, we are in the first case. Otherwise let $j$ be the
+least index of disagreement; there $b_{a+j}=b_{c+j}$ forces
+$t_{c+j}-t_{a+j}$ even, and it is nonzero by choice of $j$.
+\end{proof}
+
+\begin{remark}
+While the two orbit windows remain $T$-synchronized their $\eps$-difference
+expands by exactly $3/2$ per step,
+\[
+\eps_{c+j}-\eps_{a+j}=(3/2)^j(\eps_c-\eps_a).
+\]
+Consequently a \emph{maximal} desynchronization $|t_{c+j}-t_{a+j}|=4$ after $j$
+synchronized steps certifies $|\eps_c-\eps_a|\ge (2/3)^{j+1}$, whereas a minimal
+one $|t_{c+j}-t_{a+j}|=2$ carries no such constraint. This is the precise sense in
+which superlinearity for $b$ is harder; we claim no unconditional linear bound for
+$p_b$.
+\end{remark}
+
+\section{Reduction to a Diophantine kernel}\label{sec:stage1}
+
+\begin{definition}[The kernel]\label{def:kernel}
+For a rational scale $\theta\in(0,1)$ let
+\[
+   V(\theta)\;:=\;\big\{(a,c):\,2\le a<c,\ \dnorm{(3/2)^c-(3/2)^a}\le\theta^{\,c}\big\}.
+\]
+We say \emph{pair repulsion} holds at $\theta$ if $V(\theta)$ is finite, and we
+call the assertion
+\[
+   \text{(K)}\qquad V(\theta)\ \text{is finite for every rational}\ \theta\in(0,1)
+\]
+the \emph{Diophantine kernel}. The target property is that $\pT$ be
+\emph{superlinear}: for every $C$ there is a $K$ with $\pT(k)>C\,k$ for all
+$k\ge K$.
+\end{definition}
+
+Restricting $\theta$ to the rationals loses nothing: $V(\theta)$ is monotone in
+$\theta$ and $\Q$ is dense, so the rational and real formulations of (K) are
+equivalent. This keeps the reduction inside $\Q$.
+
+\begin{theorem}[Reduction]\label{thm:reduction}
+The kernel {\rm(K)} implies that $\pT$ is superlinear.
+\end{theorem}
+
+\begin{proof}[Proof]
+Fix $C$ and suppose $\pT(k)\le C\,k$ for some large $k$. Among the $Ck+1$ windows
+starting at positions $2,\dots,Ck+2$, pigeonhole produces two equal factors,
+i.e.\ a repetition of length $k$ at some $2\le a<c\le (C+2)k$. Choose once and for
+all a rational scale $\theta<1$ with $\theta^{\,C+2}\ge 2/3$ (a Bernoulli
+estimate provides one). By Lemma~\ref{lem:contraction},
+\[
+   \dnorm{(3/2)^c-(3/2)^a}\le |\eps_c-\eps_a|\le (2/3)^k\le \theta^{\,(C+2)k}\le\theta^{\,c},
+\]
+so $(a,c)\in V(\theta)$. As $k$ grows, the growth ceiling
+(Proposition~\ref{prop:ceiling}, in the form $41k\le 24c+24$) forces $c\to\infty$,
+contradicting the finiteness of $V(\theta)$ granted by (K). Hence no such $C$
+bounds $\pT(k)/k$.
+\end{proof}
+
+The kernel is thus the sole remaining obstacle, and it is unconditional as a
+\emph{reduction}: (K) enters Theorem~\ref{thm:reduction} only as a hypothesis.
+The rest of the paper establishes it.
+
+\section{Two unconditional slices via Corvaja--Zannier}\label{sec:stage2b}
+
+The kernel (K) is a two-parameter statement (in $a$ and the gap $s=c-a$); its
+one-parameter slices are governed by the following theorem.
+
+Both that theorem and its three-variable companion in
+Section~\ref{sec:stage2c} descend from the subspace theorem, and it is worth
+saying informally what that theorem does before the formulas begin. Its ancestor
+is Roth's theorem: an algebraic irrational admits no rational approximations
+appreciably better than the trivial ones. Schmidt's subspace theorem is the
+higher-dimensional form of the same phenomenon. If several linear forms take
+simultaneously much smaller values at an integer point than the size of that
+point warrants, then the point is not free to lie anywhere: all such points fall
+into finitely many proper subspaces, that is, they satisfy one of finitely many
+fixed linear relations with fixed integer coefficients. Unusually good
+approximation remains possible, but only along degenerate families. This bites
+here because the quantities we must control, $(3/2)^a$ and $(3/2)^c$, are
+$S$-units for $S=\{\infty,2,3\}$: huge numbers, of height growing exponentially
+in the exponent, and yet built from the two primes $2$ and $3$ alone and hence
+described by very few integer parameters. To say that a small integer
+combination of such numbers lies unexpectedly close to an integer is precisely
+to say that a linear form is unexpectedly small at a large integer point. The
+$S$-arithmetic version of the theorem, in which smallness is measured at the
+primes $2$ and $3$ as well as at the real place, is what makes this sparse
+multiplicative structure visible to the machinery, and its verdict is rigidity:
+an infinite family of such near-misses must satisfy one fixed linear relation.
+Such a relation in turn pins down the ratio of the $S$-units involved, or the
+integer they approximate, and elementary arithmetic --- usually nothing more
+than the oddness of $3^c$ --- then contradicts it.
+
+Recall
+\cite[\S2]{CZ04} that a real algebraic number $\alpha$ is
+\emph{pseudo-Pisot} if $|\alpha|>1$, all its conjugates have absolute value
+strictly below $1$, and its trace $\Tr_{\Q(\alpha)/\Q}(\alpha)$ is a rational
+integer.
+
+\begin{theorem}[Corvaja--Zannier Main Theorem \cite{CZ04}]\label{thm:CZ}
+Let $\Grp\subset\Qbar^{\times}$ be a finitely generated multiplicative group of
+algebraic numbers, let $\delta\in\Qbar^{\times}$ be fixed, and let $\epsilon>0$.
+Then there are only finitely many pairs $(q,u)\in\Z\times\Grp$, with
+$d=[\Q(u):\Q]$, such that $|\delta q u|>1$, $\delta q u$ is not pseudo-Pisot, and
+\[
+   0\;<\;\dnorm{\delta q u}\;<\;\hgt(u)^{-\epsilon}\,|q|^{-d-\epsilon}.
+\]
+\end{theorem}
+
+This is the Main Theorem of \cite[p.~2]{CZ04}, a consequence of the Schmidt
+subspace theorem (their Lemma~3, over $\Q$ a single two-variable application).
+It does not enter the formal development as an axiom: the specialization of
+Remark~\ref{rem:CZspec} is proved there from the Evertse--Schlickewei subspace
+theorem (see Remark~\ref{rem:status}).
+
+\begin{remark}[The specialization used]\label{rem:CZspec}
+We invoke Theorem~\ref{thm:CZ} only for $\Grp=\langle 2,3\rangle$ (so
+$u=2^x3^y$, encoded by the exponent pair, and $d=1$), with positive integer
+multipliers $q\ge1$. Over $\Q$ the pseudo-Pisot exclusion, given $|\delta qu|>1$,
+is exactly ``$\delta qu\notin\Z$'', which is automatic once
+$\dnorm{\delta qu}>0$. Each of these is a restriction of the source statement,
+hence harmless.
+\end{remark}
+
+\begin{theorem}[Bounded-gap slice]\label{thm:2b}
+For every fixed gap $s_0\ge1$ and every rational $\theta\in(0,1)$, only finitely
+many $a\ge2$ satisfy
+\[
+\dnorm{(3/2)^{a+s_0}-(3/2)^{a}}\le\theta^{\,a+s_0}.
+\]
+\end{theorem}
+
+\begin{proof}[Proof]
+Apply Theorem~\ref{thm:CZ} with the data
+\[
+   \delta=(3/2)^{s_0}-1,\qquad q=1,\qquad u=(3/2)^{a}\in\Grp,
+\]
+so that
+\[
+   \delta q u=(3/2)^{a+s_0}-(3/2)^{a},\qquad d=[\Q(u):\Q]=1,\qquad \hgt(u)=3^{a}.
+\]
+Here $\delta$ is a fixed nonzero rational; since $s_0\ge1$ it satisfies
+$\delta\ge\tfrac12$.
+
+\emph{The side hypotheses.} For $a\ge2$ we have $(3/2)^a\ge\tfrac94$, hence
+\[
+   |\delta qu|=\big((3/2)^{s_0}-1\big)(3/2)^{a}\;\ge\;\tfrac12\cdot\tfrac94
+   \;=\;\tfrac98\;>\;1 .
+\]
+Lemma~\ref{lem:floor} gives $\dnorm{\delta qu}\ge2^{-(a+s_0)}>0$, and over $\Q$
+that positivity is exactly the statement that $\delta qu$ is not an integer,
+which by Remark~\ref{rem:CZspec} discharges the pseudo-Pisot exclusion.
+
+\emph{The threshold.} Put $L:=\log\theta^{-1}>0$ and choose
+\[
+   \epsilon\;:=\;\frac{L}{2\log 3}\;>\;0 .
+\]
+Because $0<\theta<1$ and $s_0\ge1$ we have $\theta^{\,a+s_0}\le\theta^{a}$, so it
+is enough to compare $\theta^{a}$ with $(3^{a})^{-\epsilon}$. Both are positive,
+and taking logarithms,
+\[
+   \log\big((3^{a})^{-\epsilon}\big)\;=\;-\epsilon\,a\log 3\;=\;-\frac{aL}{2}
+   \;>\;-aL\;=\;a\log\theta\;=\;\log\big(\theta^{a}\big),
+\]
+the strict inequality holding because $aL>0$ for $a\ge1$. Therefore
+\[
+   \dnorm{\delta qu}\;\le\;\theta^{\,a+s_0}\;\le\;\theta^{a}
+   \;<\;(3^{a})^{-\epsilon}\;=\;\hgt(u)^{-\epsilon}|q|^{-d-\epsilon},
+\]
+the final equality because $q=1$ and $d=1$.
+
+\emph{Transfer of finiteness.} Theorem~\ref{thm:CZ} thus admits only finitely
+many pairs $(q,u)=\big(1,(3/2)^a\big)$, and $a\mapsto(3/2)^{a}$ is injective, so
+only finitely many $a$ occur.
+\end{proof}
+
+\begin{corollary}[Gap-bounded slice]\label{cor:gapbounded}
+For every $S$ and every rational $\theta\in(0,1)$, the set of $(a,c)\in V(\theta)$
+with $c\le a+S$ is finite.
+\end{corollary}
+
+\begin{proof}[Proof]
+It is the union over $1\le s_0\le S$ of the finite slices of
+Theorem~\ref{thm:2b}, under $(a,c)\mapsto (a,a+s_0)$.
+\end{proof}
+
+The second slice uses the theorem's uniformity in the \emph{integer} multiplier
+slot $q$, and is the observation that makes the huge-gap band fall.
+
+\begin{theorem}[Huge-gap band]\label{thm:2bprime}
+For every rational $\theta\in(0,1)$ there is a rational $\eps'>0$ such that only
+finitely many pairs $(a,c)\in V(\theta)$ lie in the band $a\le\eps'\,c$.
+\end{theorem}
+
+\begin{proof}[Proof]
+Abbreviate
+\[
+   L:=\log\theta^{-1}>0,\qquad D:=\log 2+2\log 3>0,
+\]
+and fix once and for all the two parameters
+\[
+   \epsilon\;:=\;\min\Big\{1,\ \frac{L}{4\log 3}\Big\}\;>\;0,
+   \qquad
+   \eps'\in\Q\ \text{ with }\ 0<\eps'<\frac{3L}{4D};
+\]
+such a rational $\eps'$ exists because the right-hand bound is a positive real.
+We show that this $\eps'$ has the asserted property. Let $(a,c)\in V(\theta)$
+with $a\le\eps'c$, and write $s:=c-a\ge1$; recall $a\ge2$ from
+Definition~\ref{def:kernel}.
+
+\emph{Step 1: moving the $2$-part into the integer slot.} Multiplying the orbit
+difference by $2^a$ clears its denominator down to $2^s$,
+\[
+   2^{a}\big((3/2)^{c}-(3/2)^{a}\big)
+   \;=\;3^{a}(3/2)^{s}-3^{a},
+\]
+so the two sides differ by the integer $3^a$ and have the same distance to $\Z$.
+With $\dnorm{Nx}\le N\dnorm{x}$ for a positive integer $N$ this gives
+\[
+   \dnorm{3^{a}(3/2)^{s}}
+   \;=\;\dnorm{2^{a}\big((3/2)^{c}-(3/2)^{a}\big)}
+   \;\le\;2^{a}\,\dnorm{(3/2)^{c}-(3/2)^{a}}
+   \;\le\;2^{a}\theta^{c},
+\]
+the last step by $(a,c)\in V(\theta)$.
+
+\emph{Step 2: the Corvaja--Zannier data.} Apply Theorem~\ref{thm:CZ} with
+\[
+   \delta=1,\qquad q=3^{a}\in\Z_{>0},\qquad u=(3/2)^{s}\in\Grp,
+\]
+so that $d=1$ and $\hgt(u)=3^{s}$. Since $a\ge2$ and $s\ge1$,
+\[
+   |\delta qu|=3^{a}(3/2)^{s}\;\ge\;9\cdot\tfrac32\;>\;1 .
+\]
+Moreover $3^{a}(3/2)^{s}=3^{a+s}/2^{s}$ has odd numerator and $s\ge1$, so it is
+not an integer and in fact $\dnorm{qu}\ge2^{-s}>0$; over $\Q$ this simultaneously
+discharges the pseudo-Pisot exclusion (Remark~\ref{rem:CZspec}).
+
+\emph{Step 3: the threshold, in full.} The inequality demanded by
+Theorem~\ref{thm:CZ} is
+\[
+   \dnorm{qu}\;<\;\hgt(u)^{-\epsilon}|q|^{-d-\epsilon}
+   \;=\;(3^{s})^{-\epsilon}(3^{a})^{-1-\epsilon},
+\]
+so by Step~1 it suffices to prove
+$2^{a}\theta^{c}<(3^{s})^{-\epsilon}(3^{a})^{-1-\epsilon}$. Both sides are
+positive; taking logarithms and using $\log\theta=-L$, this is
+\[
+   a\log 2-cL\;<\;-\epsilon\,s\log 3-(1+\epsilon)\,a\log 3,
+\]
+that is, after moving all terms to the left,
+\begin{equation}\tag{$\ast$}\label{eq:window}
+   a\log 2+(1+\epsilon)\,a\log 3+\epsilon\,s\log 3\;<\;c\,L .
+\end{equation}
+We bound the left-hand side of \eqref{eq:window} in two pieces. For the first
+two terms, $\epsilon\le1$ gives $(1+\epsilon)\log3\le2\log3$, and then
+$a\le\eps'c$ together with $\eps'D<\tfrac34L$ gives
+\[
+   a\log 2+(1+\epsilon)\,a\log 3\;\le\;a\,(\log2+2\log3)\;=\;a\,D
+   \;\le\;\eps'\,c\,D\;<\;\tfrac34\,c\,L .
+\]
+For the third term, $\epsilon\le L/(4\log3)$ and $s\le c$ give
+\[
+   \epsilon\,s\log 3\;\le\;\frac{L}{4\log 3}\,s\log 3\;=\;\frac{s\,L}{4}
+   \;\le\;\frac{c\,L}{4}.
+\]
+Adding the two estimates,
+\[
+   a\log 2+(1+\epsilon)\,a\log 3+\epsilon\,s\log 3
+   \;<\;\tfrac34\,c\,L+\tfrac14\,c\,L\;=\;c\,L,
+\]
+which is \eqref{eq:window}. Note where each parameter was used: the truncation
+$\epsilon\le1$ converts the unknown exponent $1+\epsilon$ into the fixed
+constant $D$; the second branch $\epsilon\le L/(4\log3)$ pays for the
+$\hgt(u)^{-\epsilon}$ factor out of one quarter of the budget $cL$; and $\eps'$
+pays for the $|q|^{-1-\epsilon}$ factor out of the remaining three quarters.
+
+\emph{Step 4: transfer of finiteness.} Theorem~\ref{thm:CZ} therefore admits
+only finitely many pairs $(q,u)=\big(3^{a},(3/2)^{s}\big)$ arising this way. The
+maps $a\mapsto3^{a}$ and $s\mapsto(3/2)^{s}$ are injective, so only finitely many
+$(a,s)$ occur, hence only finitely many $(a,c)=(a,a+s)$ in the band
+$a\le\eps'c$.
+\end{proof}
+
+\begin{remark}
+The same input yields, as a corollary of Theorem~\ref{thm:2b}, that fixed-gap
+repetitions are short in a strong sense: for each $s_0\ge1$ and each certified
+rational slope $\mu>0$, only finitely many pairs $(a,k)$ satisfy $k\ge\mu\,a$
+together with a repetition of length $k$ at $(a,a+s_0)$.
+\end{remark}
+
+After these two slices, what remains open of (K) is exactly the middle band
+$\eps' c\le a$ with gap $s=c-a\to\infty$.
+
+\section{The gap dichotomy and superlinear complexity}\label{sec:stage2c}
+
+\begin{definition}[Middle band]\label{def:middle}
+For a rational scale $\theta$, a parameter $\eps'>0$ and a threshold $S$, the
+\emph{middle band} is
+\[
+   M(\theta,\eps',S)\;:=\;\big\{(a,c)\in V(\theta):\ \eps'\,c\le a\ \text{and}\ a+S\le c\big\}.
+\]
+\end{definition}
+
+Corollary~\ref{cor:gapbounded} and Theorem~\ref{thm:2bprime} reduce (K) to the
+finiteness of the middle band, and this reduction is already enough for a
+conditional form of the main theorem --- the statement of record that depends
+only on the refereed theorem of Corvaja--Zannier.
+
+\begin{theorem}[Conditional main theorem]\label{thm:capstone}
+Suppose that for every rational $\theta\in(0,1)$ and every rational $\eps'>0$
+there is a threshold $S$ making the middle band $M(\theta,\eps',S)$ finite. Then
+$\pT$ is superlinear.
+\end{theorem}
+
+\begin{proof}[Proof]
+Fix $\theta$. By Theorem~\ref{thm:2bprime} choose $\eps'>0$ with the huge-gap
+band $a\le\eps' c$ finite, and by hypothesis choose $S$ with $M(\theta,\eps',S)$
+finite. Every violator $(a,c)\in V(\theta)$ falls into one of three finite sets
+--- $a\le\eps' c$, or $c\le a+S$ (Corollary~\ref{cor:gapbounded}), or the middle
+band --- so $V(\theta)$ is finite. Thus (K) holds, and
+Theorem~\ref{thm:reduction} applies.
+\end{proof}
+
+The middle band is closed by a dichotomy on the gap. Its infinite branch uses the
+following theorem, a repaired form of a recent result of Nair--Kumar--Rout (see
+Remarks~\ref{rem:NKR} and \ref{rem:NKRfix}).
+
+The theorem is the three-variable counterpart of Theorem~\ref{thm:CZ}, and the
+informal picture drawn at the start of Section~\ref{sec:stage2b} applies
+verbatim. There a single $S$-unit, scaled by an integer, was required to lie
+close to an integer; here two independent $S$-units $u_1$ and $u_2$ are
+combined, and the integer they nearly hit is carried along as a third
+coordinate. The subspace theorem is applied to the resulting point and returns
+the same verdict of rigidity: an infinite supply of pairs whose combination hugs
+an integer far more closely than their size permits cannot really be a
+two-parameter family, and infinitely many of its members must obey one fixed
+linear relation among the two $S$-units and the nearby integer. Every way this
+can happen is then arithmetically impossible. A relation not involving the
+integer would freeze the ratio $u_1/u_2$, which the hypothesis of pairwise
+distinct ratios forbids; a relation involving it turns the distance to $\Z$ into
+an explicit rational combination of $u_1$ and $u_2$, which either has a positive
+floor --- bounding the heights, hence the family --- or drives $u_1/u_2$ towards
+a fixed rational limit, which Theorem~\ref{thm:CZ} forbids. One hypothesis is
+indispensable to all of this: the combination must not already be an integer.
+The subspace theorem quantifies how small a nonzero quantity is, so when that
+quantity vanishes it has nothing to say. This hypothesis is absent from the
+statement as printed in \cite{NKR25}, and the counterexample of
+Remark~\ref{rem:NKR} exploits its absence.
+
+\begin{theorem}[$S$-unit pairs near integers; repair of {\cite[Thm.~1.3(i)]{NKR25}}]\label{thm:NKR}
+Let $\alpha_1,\alpha_2\in\Q^{\times}$ and $\epsilon_1>0$. Let $\mathcal N$ be an
+infinite family of pairs $(u_1,u_2)\in\Grp^2$ with $|u_i|\ge1$ and
+$u_1\ne-u_2$, whose ratios are pairwise distinct across the family (in both
+orders: distinct members have $u_1/u_2\ne u_1'/u_2'$ and $u_2/u_1\ne
+u_2'/u_1'$), and suppose every member satisfies
+\[
+   0\;<\;\big\lVert\alpha_1u_1+\alpha_2u_2\big\rVert\;<\;\big(\hgt(u_1)\,\hgt(u_2)\big)^{-\epsilon_1}.
+\]
+Then some pair in $\mathcal N$ has both entries in $\Z$.
+\end{theorem}
+
+\begin{proof}[Proof sketch]
+One shows that the hypotheses are in fact contradictory --- such a family is
+necessarily finite (compare Proposition~3.1 and Remark~3.2 of \cite{NKR25}) ---
+and the stated form follows. To each pair attach the point $x=(p_0,u_1,u_2)$
+with $p_0$ the integer nearest to $\alpha_1u_1+\alpha_2u_2$, and apply the
+Evertse--Schlickewei subspace theorem in three variables with
+$S=\{\infty,2,3\}$, the forms $\alpha_1X_1+\alpha_2X_2-X_0$, $X_1$, $X_2$ at the
+infinite place and the coordinate forms at $2$ and $3$. Evaluated on the coprime
+integer representative of $x$, the double product collapses by exact $p$-adic
+cancellation to a multiple of $\dnorm{\alpha_1u_1+\alpha_2u_2}$, and the height
+of the representative lies between $\hgt(u_1/u_2)$ and
+$\big(\hgt(u_1)\hgt(u_2)\big)^2$; hence every member with $\hgt(u_1/u_2)$ above
+a fixed threshold satisfies the subspace inequality with exponent
+$-3-\epsilon_1/4$. By pigeonhole, infinitely many members then lie in a single
+proper rational subspace, i.e.\ satisfy one fixed relation
+$a_0p_0+a_1u_1+a_2u_2=0$. If $a_0=0$, the ratio $u_1/u_2$ is constant along that
+subfamily, contradicting distinctness. Otherwise the relation determines $p_0$,
+so that $\dnorm{\alpha_1u_1+\alpha_2u_2}=|\beta_1u_1+\beta_2u_2|$ for fixed
+rationals $\beta_i$, and every sign pattern of $(\beta_1,\beta_2)$ is
+impossible: $\beta_1=\beta_2=0$ contradicts strict positivity; equal signs, or a
+single nonzero $\beta_i$, give the distance a positive floor, which bounds the
+heights; and opposite signs force $u_1/u_2$ to accumulate at $-\beta_2/\beta_1$,
+which the theorem of Corvaja--Zannier (Theorem~\ref{thm:CZ}) forbids along a
+ratio-injective family.
+\end{proof}
+
+\begin{remark}[Relation to \cite{NKR25}: a counterexample to the printed statement]\label{rem:NKR}
+Theorem~1.3(i) of \cite{NKR25} asserts the conclusion above for general number
+fields, $m$-tuples and finitely generated $\Grp$, but \emph{without} the
+strict-positivity hypothesis $\dnorm{\sum_i\alpha_iu_i}>0$ (the positivity does
+appear in their Theorem~1.1(iv)). In that form the statement is false: for
+$(\alpha_1,\alpha_2)=(1,1)$ and the family
+$(u_1,u_2)=\big(3^m/2,\,3^{2m}/2\big)$, $m\ge1$, the sum $(3^m+3^{2m})/2$ is an
+integer by parity, so its distance to $\Z$ is $0$ and every hypothesis of the
+printed statement holds (the ratios $3^{-m}$ are pairwise distinct), yet no
+entry $3^m/2$, $3^{2m}/2$ is ever an integer. The refutation of the printed
+statement is machine-checked in the formal development. The gap in the proof of
+\cite[\S4.1]{NKR25} is that the exponent produced there depends on the tuple,
+while their Lemma~2.2 requires a fixed one. Theorem~\ref{thm:NKR} as stated ---
+with the positivity hypothesis, over $\Q$, for pairs in $\Grp=\langle2,3\rangle$
+--- is the only form used here, and it is proved in the formalization as
+sketched above. In this setting property {\rm(P1)} of \cite{NKR25} is vacuous,
+property {\rm(P2)} is the hypothesis $u_1\ne-u_2$, and ``algebraic integer''
+means ``integer''.
+\end{remark}
+
+\begin{remark}[The authors' correction]\label{rem:NKRfix}
+On being shown the counterexample the authors of \cite{NKR25} confirmed the
+defect, and repair it in a different way (private communication; the preprint is
+unrevised at the time of writing). The hypotheses of their Theorem~1.3 are left
+untouched; conclusion~(i) is weakened from integrality to a uniform bound on
+denominators, to the effect that some constant $C>1$ satisfies
+$\max\{|u_1|_v,\dots,|u_m|_v\}<C$ at every non-archimedean place $v$, along the
+infinite family $\mathcal N_1'$ of that theorem.
+Since ``$u$ is an algebraic integer'' says exactly that $|u|_v\le1$ at every
+non-archimedean $v$, the printed conclusion is the limiting case $C=1$ with
+non-strict inequality, and the correction is a genuine weakening --- one that
+the counterexample above
+respects: there $|u_i|_2=2$ and $|u_i|_p\le1$ for every other prime, so any
+$C>2$ serves.
+
+The two repairs are logically independent: ours restricts the hypotheses and
+keeps the strong conclusion, theirs keeps the hypotheses and weakens the
+conclusion. Either closes the application made here. Indeed the pair of
+Lemma~\ref{lem:NKRbranch} has
+\[
+   \big|u_1\big|_2=\big|(3/2)^{c}\big|_2=2^{c},
+\]
+which is unbounded along an infinite family of violators, so the corrected
+conclusion is contradicted just as directly as the printed one --- and without
+appeal to strict positivity, which the corrected form no longer needs. (It is
+immaterial for this use whether the bound is read as holding along all of
+$\mathcal N_1'$ or only along the infinite subset the theorem produces.) We
+formalize our own repair rather than theirs because the integrality conclusion
+is what the proof from the subspace theorem sketched above delivers; on the
+status of either repair in the announced generality see the discussion
+following Problem~\ref{prob:pq}.
+\end{remark}
+
+\begin{lemma}[The Nair--Kumar--Rout branch]\label{lem:NKRbranch}
+Fix a rational $\theta\in(0,1)$. Let $\Grp_0\subseteq V(\theta)$ be a family of
+violators on which the gap map $(a,c)\mapsto c-a$ is injective. Then $\Grp_0$ is
+finite.
+\end{lemma}
+
+\begin{proof}[Proof]
+Suppose $\Grp_0$ is infinite. To each $(a,c)\in\Grp_0$ associate the pair
+\[
+   (u_1,u_2):=\big((3/2)^{c},(3/2)^{a}\big)\in\Grp^{2},
+   \qquad
+   (\alpha_1,\alpha_2):=(1,-1),
+\]
+so that $\alpha_1u_1+\alpha_2u_2=(3/2)^{c}-(3/2)^{a}$.
+
+\emph{The tuple hypotheses.} Both $|u_i|\ge1$ and $u_1\ne-u_2$ are immediate
+from $u_1,u_2>0$. The ratios are pairwise distinct across the family: the gap
+map is injective on $\Grp_0$ and
+\[
+   \frac{u_1}{u_2}=(3/2)^{\,c-a}
+\]
+is strictly increasing in the gap $c-a$, so distinct members of $\Grp_0$ give
+distinct ratios --- in both orders, since $x\mapsto x^{-1}$ is injective.
+
+\emph{The threshold.} As $\hgt\big((3/2)^{n}\big)=3^{n}$, the height product is
+\[
+   \hgt(u_1)\,\hgt(u_2)=3^{c}\cdot 3^{a}=3^{\,c+a}.
+\]
+Put $L:=\log\theta^{-1}>0$ and choose
+\[
+   \epsilon_1\;:=\;\frac{L}{2\log 3}\;>\;0 .
+\]
+Since $a<c$ we have $c+a<2c$, whence
+\[
+   \log\Big(\big(3^{\,c+a}\big)^{-\epsilon_1}\Big)
+   \;=\;-\epsilon_1(c+a)\log 3
+   \;=\;-\frac{(c+a)L}{2}
+   \;>\;-cL
+   \;=\;\log\big(\theta^{c}\big),
+\]
+and therefore, using $(a,c)\in V(\theta)$,
+\[
+   \dnorm{\alpha_1u_1+\alpha_2u_2}=\dnorm{(3/2)^{c}-(3/2)^{a}}
+   \;\le\;\theta^{c}
+   \;<\;\big(\hgt(u_1)\hgt(u_2)\big)^{-\epsilon_1},
+\]
+which is the required upper bound.
+
+\emph{Strict positivity.} The distance is also nonzero. Were
+$(3/2)^{c}-(3/2)^{a}=n$ for some $n\in\Z$, multiplication by $2^{c}$ would give
+\[
+   3^{c}-2^{\,c-a}3^{a}=2^{c}n,
+\]
+whose left-hand side is odd (because $c-a\ge1$) and whose right-hand side is
+even (because $c\ge1$) --- a contradiction.
+
+\emph{Conclusion.} Every hypothesis of Theorem~\ref{thm:NKR} is met by the
+infinite family, so some member has both entries in $\Z$; in particular
+$(3/2)^{c}\in\Z$ for some $c\ge2$. This is impossible, since
+$2^{c}(3/2)^{c}=3^{c}$ is odd. Hence $\Grp_0$ is finite.
+\end{proof}
+
+\begin{theorem}[The gap dichotomy: {\rm(K)} holds]\label{thm:dichotomy}
+For every rational $\theta\in(0,1)$ the set $V(\theta)$ is finite; that is, the
+kernel {\rm(K)} holds.
+\end{theorem}
+
+\begin{proof}[Proof]
+Suppose $V(\theta)$ were infinite and consider the image of $V(\theta)$ under the
+gap map $(a,c)\mapsto c-a$.
+If that image is finite, then all violators have gap $\le S$ for some $S$, and
+$V(\theta)$ is a gap-bounded slice, finite by Corollary~\ref{cor:gapbounded} ---
+contradiction.
+If the image is infinite, choose one violator per attained gap; this is an
+infinite subfamily of $V(\theta)$ on which the gap map is injective, finite by
+Lemma~\ref{lem:NKRbranch} --- contradiction.
+Hence $V(\theta)$ is finite.
+\end{proof}
+
+\begin{theorem}[Main theorem]\label{thm:M4}
+The subword complexity of the steering word is superlinear, $\pT(k)/k\to\infty$.
+\end{theorem}
+
+\begin{proof}[Proof]
+Immediate from the gap dichotomy (Theorem~\ref{thm:dichotomy}), which supplies
+the kernel (K), and the Stage-1 reduction (Theorem~\ref{thm:reduction}).
+\end{proof}
+
+\begin{corollary}\label{cor:middlefinite}
+For every rational $\theta\in(0,1)$, every $\eps'>0$ and every $S$, the middle
+band $M(\theta,\eps',S)$ is finite.
+\end{corollary}
+
+\begin{proof}[Proof]
+It is a subset of $V(\theta)$, finite by Theorem~\ref{thm:dichotomy}. In
+particular the hypothesis of Theorem~\ref{thm:capstone} is discharged.
+\end{proof}
+
+\begin{remark}[Dependencies]\label{rem:status}
+The results of Sections~\ref{sec:stage0} and \ref{sec:stage1} are
+unconditional. Every remaining result --- the two slices, the gap dichotomy, and
+the conditional and unconditional main theorems --- depends, beyond the ambient
+logical framework, on exactly one external input: the Evertse--Schlickewei
+$S$-arithmetic subspace theorem (\cite{Sch91}; see \cite[Ch.~7]{BG06} for the
+form used), recorded once in the formal development. The theorems of
+Corvaja--Zannier (Theorem~\ref{thm:CZ}) and of Nair--Kumar--Rout in repaired
+form (Theorem~\ref{thm:NKR}) are derived from it inside the formalization, in
+two and three variables respectively, and contribute no independent assumptions.
+Every dependency is ineffective; no bound on the exceptional sets is obtained.
+\end{remark}
+
+\section{Implications and further directions}\label{sec:outlook}
+
+The results above sit at the junction of three programmes and leave a different
+residue in each.
+
+\subsection{Diophantine approximation}
+
+Detached from its dynamical origin, the kernel of Theorem~\ref{thm:dichotomy}
+reads
+\[
+   \#\big\{(a,c):2\le a<c,\ \dnorm{(3/2)^{c}-(3/2)^{a}}\le\theta^{\,c}\big\}
+   \;<\;\infty
+   \qquad\text{for every }\theta<1 .
+\]
+Mahler's theorem, in the form used by Zudilin \cite{Zud07}, says that
+$\dnorm{(3/2)^{k}}\le\theta^{\,k}$ has finitely many solutions for every
+$\theta<1$; the kernel is exactly its two-parameter companion. The orbit of $1$
+under $x\mapsto\tfrac32x$ does not merely repel the integers: its points repel
+\emph{each other} modulo one at every exponential rate. Only the base
+$\theta=\tfrac12$ of that statement is elementary (Lemma~\ref{lem:floor});
+everything above it is Subspace.
+
+\emph{Effectivity.} Every result from Section~\ref{sec:stage2b} onwards is
+ineffective, so no explicit $K$ can be extracted in
+Theorem~\ref{thm:intro-main}. For the one-parameter problem the effective
+theory is in better shape, though it barely clears the trivial base: after Baker
+and Coates, and Beukers, Zudilin \cite{Zud07} proved
+$\dnorm{(3/2)^{k}}>0.5803^{\,k}$ for all $k$ beyond an effectively computable
+bound, against the trivial $2^{-k}$. Nothing comparable is known for pairs. The
+reduction of Theorem~\ref{thm:reduction} converts any effective slice of the
+kernel directly into an effective complexity bound, and the exchange rate is
+explicit.
+
+\begin{problem}\label{prob:eff}
+Exhibit a $\theta\in(0,1)$ and an effectively computable $A(\theta)$ such that
+every pair $(a,c)\in V(\theta)$ satisfies $c\le A(\theta)$.
+\end{problem}
+
+Such a $\theta$ yields, by the proof of Theorem~\ref{thm:reduction}, the
+effective bound $\pT(k)>C\,k$ for all explicitly large $k$, with
+$C=\log(2/3)/\log\theta-2$. The threshold to beat is therefore
+$\theta=(2/3)^{24/89}\approx0.896$: below it the certified slope $41/24$ of
+Theorem~\ref{thm:t01} is already better, and at $\theta$ near Zudilin's
+$0.5803$ the exchange rate returns nothing at all. The whole difficulty of
+Problem~\ref{prob:eff} lies in that gap.
+
+\emph{From qualitative to quantitative.} The unconditional bound
+$p(n)/n\to\infty$ of \cite{AB07} was later sharpened by Bugeaud and Evertse
+\cite{BE08}, who replaced the Subspace Theorem by its quantitative form and
+obtained $p(n,\xi,b)\ge n(\log n)^{0.09}$ for infinitely many $n$. The
+corresponding upgrade here is not automatic, and the obstruction can be named.
+A quantitative Subspace Theorem bounds the number of \emph{subspaces} carrying
+the solutions, not the number of solutions in each; in the proof of
+Theorem~\ref{thm:NKR} every subspace is disposed of by an appeal to
+Theorem~\ref{thm:CZ}, which is itself qualitative.
+
+\begin{problem}\label{prob:quant}
+Quantify Theorem~\ref{thm:CZ} sufficiently to count, subspace by subspace, the
+pairs surviving in Theorem~\ref{thm:NKR}, and deduce a bound of the shape
+$\pT(k)\ge k(\log k)^{\delta}$ for infinitely many $k$.
+\end{problem}
+
+\emph{Generality.} Only two features of $3/2$ were used: that
+$\Grp=\langle2,3\rangle$ is finitely generated, and that the numerator of
+$(3/2)^{n}$ is odd --- the source of every positivity step (Lemma~\ref{lem:floor},
+Step~2 of Theorem~\ref{thm:2bprime}, Lemma~\ref{lem:NKRbranch}). Both survive
+verbatim for coprime $p>q\ge2$ with $\Grp=\langle q,p\rangle$, and the
+$\delta$-slot of Theorem~\ref{thm:CZ} accommodates a fixed rational multiplier.
+
+\begin{problem}\label{prob:pq}
+Prove superlinearity of the steering word of $\xi\,(p/q)^{n}$ for every
+$\xi\in\Q^{\times}$ and all coprime $p>q\ge2$. The growth ceiling becomes
+$k\le(c+1)\log_{q}(p/q)$, so the analogue of Theorem~\ref{thm:t01} carries the
+constant $\log q/\log(p/q)$.
+\end{problem}
+
+Finally, Theorem~\ref{thm:NKR} is proved here only in the shape it is used:
+over $\Q$, for pairs, with $\Grp=\langle2,3\rangle$. Whether the repaired
+statement --- with the strict-positivity hypothesis restored --- holds in the
+generality announced in \cite{NKR25}, over number fields and for $m$-tuples,
+is open; the endgame of the proof sketch is specific to pairs. The authors'
+correction (Remark~\ref{rem:NKRfix}) is asserted in that full generality, but
+with the weaker, denominator-bounding conclusion; we have neither verified nor
+formalized it. Which of the two repairs the argument of \cite[\S4]{NKR25}
+actually supports, and whether the stronger one survives at all beyond pairs
+over $\Q$, is the natural question left by the episode. An $m$-tuple
+version would supply higher-order repulsion, but exploiting it would also
+require a combinatorial step the present argument lacks: the pigeonhole of
+Theorem~\ref{thm:reduction} extracts coincidences two at a time.
+
+\subsection{Symbolic dynamics}
+
+The sharpest consequence for this field is the dichotomy of
+Section~\ref{sec:landscape}: if $\big((3/2)^n\big)$ is dense modulo one then
+$T$ is not morphic, so a morphism generating $T$ would refute the density
+conjecture. Theorem~\ref{thm:intro-main} is what makes this non-vacuous, having
+removed the classes $\Theta(1)$ and $\Theta(k)$ from Pansiot's list; the
+remaining candidates are $\Theta(k\log\log k)$, $\Theta(k\log k)$ and
+$\Theta(k^{2})$. A systematic search for a morphism generating the observed
+prefix of $T$ is therefore a well-posed experiment with an asymmetric payoff:
+a hit would settle a hard number-theoretic conjecture in the negative, while
+failure accumulates evidence for density.
+
+The asymptotics are best phrased through the topological entropy of the
+subshift generated by $T$,
+\[
+   h(T)\;=\;\lim_{k\to\infty}\frac{\log \pT(k)}{k},
+\]
+which exists by subadditivity. Our results say nothing about it:
+superlinearity is compatible with $h(T)=0$. What is known is the bracket
+$h(T)\le\log3$ from Kopra's trace subshift \cite{Kop21}, while
+Corollary~\ref{cor:dense} gives $h(T)\ge\log(3/2)$ under density. Contrapositively,
+\emph{a proof that the steering subshift has zero entropy would refute the density of
+$\big((3/2)^n\big)$ modulo one} --- a purely symbolic-dynamical route into the
+problem, and one on which the trivial ceiling $\pT(k)\le5^{k}$ is silent.
+
+\begin{problem}\label{prob:entropy}
+Decide whether $h(T)>0$. More modestly, close the gap between the base $3$ of
+Kopra's ceiling and the base $3/2$ that density would demand.
+\end{problem}
+
+Two structural obstacles are worth recording for anyone who takes this up.
+First, Proposition~\ref{prop:packing} is one-way: a length-$k$ factor is
+governed not by $\eps_a$ alone but by the pair $(\eps_a,m_a\bmod 2^{k})$, so the
+natural phase space is $[-\tfrac12,\tfrac12)\times\Z_2$ rather than the
+interval, and it is there that a converse --- factors corresponding to separated
+points --- would have to be sought. Establishing one would make the transfer
+between complexity and equidistribution two-way, which it currently is not.
+Second, the parity word $b$ resists the method for a reason isolated in the
+remark after Proposition~\ref{prop:parity}: a minimal desynchronization
+$|t_{c+j}-t_{a+j}|=2$ carries no constraint on $|\eps_c-\eps_a|$, so
+Lemma~\ref{lem:contraction} has no $b$-analogue. Any unconditional superlinear
+bound for $p_b$ needs a substitute --- plausibly a statistical bound on how often
+minimal desynchronization can occur along a window.
+
+\subsection{Formal verification of number theory}
+
+That the formalization refuted a printed theorem is the outcome most worth
+generalizing. The defect in \cite[Thm.~1.3(i)]{NKR25} is a uniformity slip: the
+exponent produced in the proof depends on the tuple, whereas the lemma it feeds
+requires a fixed one, so the printed statement claims more than its argument
+delivers. There is accordingly more than one way to repair it --- restore the
+missing hypothesis, as in Theorem~\ref{thm:NKR}, or weaken the conclusion, as
+the authors do in the correction they supplied on being shown the
+counterexample (Remark~\ref{rem:NKRfix}) --- and the episode is worth recording
+in full for that reason: refutation identifies the false statement, not the
+intended one, and only the authors can say which repair their proof was
+reaching for. Errors of this shape are what human refereeing handles least well
+and what formalization catches automatically, because the proof assistant will
+not let a quantifier order remain implicit. Deep Diophantine machinery is
+almost always applied through interfaces bristling with such side conditions ---
+fixed versus varying exponents, height normalizations, strict versus non-strict
+positivity --- which suggests that formalizing the \emph{statements} of the major
+theorems, with their hypotheses, may repay the effort faster than formalizing
+their proofs.
+
+The same episode carries a warning about the practice of recording literature
+results as axioms. An earlier state of this development axiomatized
+\cite[Thm.~1.3(i)]{NKR25} verbatim; since that statement is false, the
+development was inconsistent while the axiom stood, and every theorem depending
+on it was vacuous. Faithful transcription is no protection --- it is precisely
+what propagates the error. The discipline we ended with is the one we would
+recommend: reduce to a small number of canonical inputs and \emph{derive} the
+rest, so that the trust boundary is a single statement (here
+\texttt{Subspace.evertseSchlickewei}) that \texttt{\#print axioms} exhibits
+mechanically; and attempt to refute anything that must nonetheless be
+axiomatized, since a successful refutation --- as here --- is far more
+informative than a failed one.
+
+What this required, and could not obtain, was library support. Mathlib
+currently offers Liouville's theorem, Dirichlet's approximation theorem,
+continued fractions and, recently, a theory of heights with the Northcott
+property; it contains neither Roth's theorem nor any form of the Subspace
+Theorem. The chain Roth $\to$ Schmidt $\to$ Evertse--Schlickewei is thus the
+missing infrastructure, and the present work is one measure of the demand for
+it: two theorems from the literature and one research paper all rest on a
+single unformalized input. Problem~\ref{prob:quant} would additionally require
+the quantitative versions.
+
+\begin{problem}\label{prob:roth}
+Formalize Roth's theorem, and beyond it the Schmidt Subspace Theorem and its
+$S$-arithmetic form, so that developments of this kind can discharge their last
+axiom.
+\end{problem}
+
+One limitation deserves emphasis, since it is easily mistaken for a defect of
+the formalization rather than of the mathematics. The formal statements are
+finiteness assertions (\texttt{Set.Finite}), from which no witness can be
+extracted; the development therefore neither adds effectivity nor conceals its
+absence, and it faithfully reproduces the ineffectivity of its input. In
+particular Problem~\ref{prob:eff} lies outside the reach of the present
+formalization not because of how it was written, but because the Subspace
+Theorem does not answer it.
+
+\section{Acknowledgements}
+The author thanks P.~S.~Nair, V.~Kumar and S.~S.~Rout for their prompt response
+to the counterexample of Remark~\ref{rem:NKR} and for the corrected statement
+recorded in Remark~\ref{rem:NKRfix}.
+
+The author utilized Claude Code as an AI coding assistant to aid in the Lean 4 formalization of the proofs presented in this paper. The author directed and reviewed all generated code and takes full responsibility for the mathematical integrity and final content of the work.
+
+\appendix
+\section{Formal provenance}\label{app:lean}
+\sloppy
+
+Each numbered environment corresponds to a Lean~4 declaration in the accompanying
+repository (see \texttt{https://github.com/rwst/Superlinear-Complexity}).
+The table lists the formal name and the dependency beyond the
+ambient framework (\texttt{std3} denotes the standard logical axioms
+\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}). ``S'' denotes
+the single cited axiom of the development, \texttt{Subspace.evertseSchlickewei}:
+the Evertse--Schlickewei $S$-arithmetic subspace theorem \cite{Sch91,BG06}.
+Theorems~\ref{thm:CZ} and \ref{thm:NKR} are \emph{derived} inside the
+development, in the $\Q$-specialized forms used here:
+\texttt{CZ.pseudoPisot\_approx\_of\_subspace} from S in two variables, and
+\texttt{NKR.sUnit\_pair\_integrality\_of\_subspace} (via the finiteness statement
+\texttt{NKR.pair\_finite}) from S in three variables. The machine-checked
+refutation of Theorem~1.3(i) as printed in \cite{NKR25}
+(Remark~\ref{rem:NKR}) is \texttt{NKR.thm13i\_unrepaired\_false}, pure
+\texttt{std3}; the authors' correction (Remark~\ref{rem:NKRfix}) is not
+formalized.
+
+\begin{center}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lll}
+\hline
+Env. & Lean name & Status \\
+\hline
+Prop.~\ref{prop:packing}  & \texttt{TH.card\_le\_complexity\_of\_separated} & proved (std3) \\
+---                       & \texttt{TH.OrbitDense} & definition \\
+Cor.~\ref{cor:dense}      & \texttt{TH.complexity\_ge\_ceil\_of\_orbitDense} & proved (std3) \\
+Def.~\ref{def:objects}    & \texttt{TH.m},\ \texttt{TH.eps},\ \texttt{TH.R},\ \texttt{TH.t},\ \texttt{TH.b} & definition \\
+Def.~\ref{def:circuit}    & \texttt{TH.W} & definition \\
+Lem.~\ref{lem:closed}     & \texttt{TH.W\_closed},\ \texttt{TH.circuit\_sum} & proved (std3) \\
+Def.~\ref{def:rep}        & \texttt{TH.IsRepetition} & definition \\
+Thm.~\ref{thm:lemmaR}     & \texttt{TH.lemmaR\_eps},\ \texttt{TH.lemmaR\_int} & proved (std3) \\
+Cor.~\ref{cor:dvd}        & \texttt{TH.two\_pow\_dvd\_of\_repetition} & proved (std3) \\
+                          & \texttt{TH.three\_pow\_dvd\_of\_repetition} & proved (std3) \\
+Prop.~\ref{prop:ceiling}  & \texttt{TH.repetition\_pow\_le} & proved (std3) \\
+Lem.~\ref{lem:contraction}& \texttt{TH.abs\_eps\_sub\_le\_of\_repetition} & proved (std3) \\
+Lem.~\ref{lem:floor}      & \texttt{TH.one\_le\_two\_pow\_mul\_distToNearestInt\_orbit} & proved (std3) \\
+Thm.~\ref{thm:aperiodic}  & \texttt{TH.not\_eventually\_periodic} & proved (std3) \\
+Thm.~\ref{thm:t01}        & \texttt{TH.factor\_complexity\_lower} & proved (std3) \\
+Prop.~\ref{prop:parity}   & \texttt{TH.b\_repetition\_dichotomy} & proved (std3) \\
+Def.~\ref{def:kernel}     & \texttt{TH.kernelViolators},\ \texttt{TH.Kernel},\ \texttt{TH.Superlinear} & definition \\
+Thm.~\ref{thm:reduction}  & \texttt{TH.superlinear\_of\_kernel} & proved (std3) \\
+---                       & \texttt{Subspace.evertseSchlickewei} & cited axiom (S) \\
+Thm.~\ref{thm:CZ}         & \texttt{CZ.pseudoPisot\_approx\_of\_subspace} & proved, std3 + S \\
+Rem.~\ref{rem:CZspec}     & (\texttt{CZ.height23},\ \texttt{CZ.sval}) & definition \\
+Thm.~\ref{thm:2b}         & \texttt{TH.boundedGap\_slice\_finite} & proved, std3 + S \\
+Cor.~\ref{cor:gapbounded} & \texttt{TH.gapBounded\_slice\_finite} & proved, std3 + S \\
+Thm.~\ref{thm:2bprime}    & \texttt{TH.hugeGap\_slice\_finite} & proved, std3 + S \\
+Def.~\ref{def:middle}     & \texttt{TH.middleBandViolators} & definition \\
+Thm.~\ref{thm:capstone}   & \texttt{TH.superlinear\_of\_middleBand} & proved, std3 + S \\
+Thm.~\ref{thm:NKR}        & \texttt{NKR.sUnit\_pair\_integrality\_of\_subspace} & proved, std3 + S \\
+Lem.~\ref{lem:NKRbranch}  & \texttt{TH.finite\_of\_gap\_injOn} & proved, std3 + S \\
+Thm.~\ref{thm:dichotomy}  & \texttt{TH.pairRepulsion\_all},\ \texttt{TH.kernel\_holds} & proved, std3 + S \\
+Thm.~\ref{thm:M4}         & \texttt{TH.complexity\_superlinear} & proved, std3 + S \\
+Cor.~\ref{cor:middlefinite}& \texttt{TH.middleBandViolators\_finite} & proved, std3 + S \\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip\noindent
+The remark after Theorem~\ref{thm:2bprime} corresponds to
+\texttt{TH.boundedGap\_repetition\_short} (proved, std3 + S); the remarks around
+Theorem~\ref{thm:t01} and Proposition~\ref{prop:parity} to
+\texttt{TH.power\_repetition\_bound}, \texttt{TH.eps\_sub\_of\_sync} and
+\texttt{TH.desync\_eps\_lower} (all proved, std3). The material of
+Section~\ref{sec:landscape} lives in \texttt{TH/OrbitPacking.lean}: besides the
+two entries above it contains the intermediate form
+\texttt{TH.complexity\_ge\_of\_orbitDense} ($M\le\pT(k)$ for every integer
+$M<(3/2)^k$) and the trivial alphabet ceiling
+\texttt{TH.complexity\_le\_five\_pow} ($\pT(k)\le5^k$), both proved and pure
+\texttt{std3}. The derivations of
+Theorems~\ref{thm:CZ} and \ref{thm:NKR} from S live in
+\texttt{CITED/CorvajaZannierProof.lean}, \texttt{CITED/NairKumarRoutLemmas.lean}
+and \texttt{CITED/NairKumarRoutProof.lean}; their supporting lemmas are
+documented there and not itemized here.
+
+% omitted: arithmetic/plumbing lemmas folded into the prose or suppressed --
+% TH.neg_half_le_eps, TH.eps_lt_half, TH.abs_eps_le_half, TH.abs_eps_sub_lt_one,
+% TH.eps_eq, TH.two_pow_mul_eps, TH.R_emod_two, TH.neg_two_pow_le_two_mul_R,
+% TH.two_mul_R_lt_two_pow, TH.two_mul_m_succ, TH.t_eq_eps, TH.eps_succ,
+% TH.t_abs_le, TH.t_emod_two, TH.b_eq_t_emod_two, TH.m_pos, TH.two_pow_mul_m_le,
+% TH.three_le_m, TH.m_lt_m_succ, TH.m_strictMono, TH.W_zero, TH.W_succ,
+% TH.repetition_linear_bound, TH.pow_cert, TH.factor, TH.complexity,
+% TH.factor_eq_iff, TH.factorSet_finite, TH.W_eq_of_repetition, TH.two_pow_le_sub,
+% TH.repetition_pow_le_nat, TH.PairRepulsion, TH.IsBRepetition,
+% TH.isBRepetition_of_isRepetition, TH.one_le_two_pow_mul_abs_eps_sub,
+% TH.distToNearestInt_orbit_le, TH.distToNearestInt_orbit_pos, TH.exists_pow_ge,
+% TH.mem_kernelViolators_of_repetition, TH.pairRepulsion_of_middleBand,
+% CZ.not_intCast_of_distToNearestInt_pos, CZ.height23_neg_natCast,
+% NKR.uval, NKR.uval_neg_natCast, TH.enc (+helpers), TH.three_halves_pow_injective,
+% TH.three_halves_div_pow, TH.three_halves_pow_not_int, TH.theta_pow_lt_height_rpow;
+% sanity/test lemmas TH.m_zero..m_five, TH.t_sanity, TH.eps_zero, TH.R_zero.
+
+\section{Numerical exploration}\label{app:data}
+
+The steering word is exactly computable, and it repays a look. Everything in
+this appendix was produced from the division-free integer recurrence
+\[
+   m_{n+1}=\frac{3m_n+t_n}{2},\qquad
+   R_{n+1}=3R_n-2^{\,n}t_n,\qquad
+   \eps_n=\frac{R_n}{2^{\,n}},
+\]
+in which $t_n$ is the unique integer with $\eps_{n+1}\in[-\tfrac12,\tfrac12)$ and
+$t_n\equiv m_n\pmod 2$; no floating-point arithmetic enters the generation of
+$T$. We use the first $N=10^{6}$ letters. Write $\pT^{(N)}(k)$ for the number of
+distinct length-$k$ factors of the prefix $t_0t_1\cdots t_{N-1}$. Two properties
+of this statistic govern how it may be read: it is a \emph{lower} bound for
+$\pT(k)$, every factor of a prefix being a factor of $T$; and it can never
+exceed $N-k+1$, so it stops being informative as soon as $\pT(k)$ approaches
+$N$. Nothing in this appendix belongs to the formal development, and
+Conjecture~\ref{conj:exact} is a conjecture, not a theorem.
+
+\subsection*{Letters and pairs}
+
+Suppose $\eps_n$ equidistributes in $[-\tfrac12,\tfrac12)$ and the parity
+$m_n\bmod2$ behaves like an independent fair coin. Since $t_n$ is one of the two
+integers in $(3\eps_n-1,3\eps_n+1]$, selected between them by the parity
+constraint, the model predicts the letter $0$ with probability $\tfrac13$, the
+letters $\pm1$ with probability $\tfrac14$ and the letters $\pm2$ with
+probability $\tfrac1{12}$. Measured over $10^{6}$ letters:
+
+\begin{center}\footnotesize
+\begin{tabular}{lccccc}
+\hline
+letter & $-2$ & $-1$ & $0$ & $1$ & $2$\\
+\hline
+measured & $0.08302$ & $0.25017$ & $0.33362$ & $0.25028$ & $0.08292$\\
+model    & $1/12$    & $1/4$     & $1/3$     & $1/4$     & $1/12$\\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent
+Each cell agrees to within $5\cdot10^{-4}$. The equidistribution the model
+assumes is visible directly in the orbit: a $50$-bin histogram of $\eps_n$,
+$n<10^{6}$, has occupancies between $19\,732$ and $20\,305$ against an expected
+$20\,000$. Pairs of letters, by contrast, are constrained outright.
+
+\begin{proposition}\label{prop:pairsum}
+For every $n$, $|t_n+t_{n+1}|\le2$. Consequently the six pairs
+$(\pm2,\pm2)$, $(\pm2,\pm1)$, $(\pm1,\pm2)$ with equal signs never occur, and
+$\pT(2)=19$.
+\end{proposition}
+
+\begin{proof}[Proof]
+Applying $t_n=3\eps_n-2\eps_{n+1}$ twice,
+\[
+   t_n+t_{n+1}=3\eps_n+\eps_{n+1}-2\eps_{n+2}.
+\]
+Since $-\tfrac12\le\eps_j<\tfrac12$ for every $j$, the right-hand side is
+strictly below $\tfrac32+\tfrac12+1=3$ and strictly above
+$-\tfrac32-\tfrac12-1=-3$; being an integer, it lies in $[-2,2]$. The excluded
+pairs are exactly the six elements of $\{-2,\dots,2\}^{2}$ with
+$|t_n+t_{n+1}|\ge3$, and $25-6=19$ is the measured value.
+\end{proof}
+
+The rule is not the whole story. The subshift of finite type it defines has
+$75$ words of length $3$, whereas $\pT(3)=65$, so constraints of range~$3$ are
+present as well; and it yields no better ceiling than
+Section~\ref{sec:landscape} already has, its entropy being $\log3.935\ldots$
+against Kopra's $\log3$.
+
+\subsection*{The complexity profile}
+
+\begin{figure}[htb]
+\includegraphics[width=\linewidth]{fig-complexity}
+\caption{Measured $\pT^{(N)}(k)$ at $N=10^{6}$ against the proven and
+conjectural environment. The data follow the curve $3^{k+1}-2^{k+1}$ for as long
+as $10^{6}$ letters suffice to exhibit every factor, fall away from it as
+sampling fails, and finally saturate at the prefix ceiling $N-k+1$; both effects
+are artefacts of the finite sample. Note the distance to the certified floor of
+Theorem~\ref{thm:t01} and to the bound $(3/2)^k$ that density would force.}
+\label{fig:complexity}
+\end{figure}
+
+The measured profile is, for $k\le9$,
+
+\begin{center}\footnotesize
+\begin{tabular}{lrrrrrrrrr}
+\hline
+$k$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\
+\hline
+$\pT^{(N)}(k)$      & 5 & 19 & 65 & 211 & 665 & 2059 & 6304 & 19138 & 57447\\
+$3^{k+1}-2^{k+1}$   & 5 & 19 & 65 & 211 & 665 & 2059 & 6305 & 19171 & 58025\\
+\hline
+\end{tabular}
+\end{center}
+
+\begin{conjecture}\label{conj:exact}
+$\pT(k)=3^{\,k+1}-2^{\,k+1}$ for every $k\ge1$.
+\end{conjecture}
+
+Agreement is exact for $1\le k\le6$. At $k=7$ and $k=8$ the prefix falls short
+by $1$ and by $33$, which is the expected effect of rarity rather than evidence
+against the formula: the letter frequencies are far from uniform, so a factor
+built from extreme letters has probability about $12^{-k}$ per position --- at
+$k=7$, some three hundredths of an occurrence in $10^{6}$ positions.
+Figure~\ref{fig:ratio} exhibits the effect: for each $N$ the ratio
+$\pT^{(N)}(k)/(3^{k+1}-2^{k+1})$ sits at exactly $1$ up to a threshold that
+moves right as $N$ grows, and collapses beyond it.
+
+\begin{figure}[htb]
+\includegraphics[width=\linewidth]{fig-ratio}
+\caption{$\pT^{(N)}(k)$ normalized by the conjectured value, for four prefix
+lengths. The plateau at $1$ lengthens with $N$; the collapse to its right is
+under-sampling, not a failure of the formula.}
+\label{fig:ratio}
+\end{figure}
+
+Three things would follow from Conjecture~\ref{conj:exact}. The topological
+entropy of the steering subshift would be exactly $\log3$, so the base of
+Kopra's ceiling is sharp and only its constant ($4$ against $3$) is not; this
+would settle Problem~\ref{prob:entropy} in both its parts, with
+$h(T)=\log3>0$. The complexity would exceed by the exponential factor $2^{k}$ the
+bound $\lceil(3/2)^{k}\rceil-1$ that density forces through
+Corollary~\ref{cor:dense}; the $(3/2)^{k}$ there counts the $\eps$-coordinate
+alone, and the missing $2^{k}$ is exactly the parity coordinate $m_a\bmod2^{k}$,
+their product $3^{k}$ being one more reason to regard
+$[-\tfrac12,\tfrac12)\times\Z_2$ as the right phase space
+(Section~\ref{sec:outlook}). And the distance to what is proved is stark: at
+$k=8$ the certified floor of Theorem~\ref{thm:t01} reads $10.7$ against a
+measured $19\,138$.
+
+\subsection*{Repetitions}
+
+\begin{figure}[htb]
+\includegraphics[width=\linewidth]{fig-repeat}
+\caption{Longest repeated factor in a prefix of length $N$, against the ceiling
+certified by Proposition~\ref{prop:ceiling} and against the birthday prediction
+of Conjecture~\ref{conj:exact}. The certified ceiling is linear in $N$; the
+repetitions actually present die out logarithmically.}
+\label{fig:repeat}
+\end{figure}
+
+Proposition~\ref{prop:ceiling} bounds repetition lengths linearly in the
+position: inside a prefix of length $N$ it permits repeated factors of length up
+to $0.585\,(N+1)$, that is $585\,000$ at $N=10^{6}$. The longest repeated factor
+actually present there has length $24$. What the measurements track instead is
+\[
+   2\log_3N-\log_32-1,
+\]
+the length at which, for a word of complexity $3^{k+1}$, the expected number of
+coinciding pairs among $N$ windows falls below one; the fit is within one letter
+over three decades. This tests Conjecture~\ref{conj:exact} at $k\approx24$, far
+outside the range in which $\pT(k)$ can be counted directly --- though it tests
+the exponential base only, since replacing $3^{k+1}$ by Kopra's $4\cdot3^{k}$
+would move the prediction by $\log_3(4/3)\approx0.26$, well below the resolution
+of the data.
+
+The four orders of magnitude between the two curves of
+Figure~\ref{fig:repeat} are the visual form of the gap that
+Sections~\ref{sec:stage1}--\ref{sec:stage2c} do not close. The mechanism of
+Section~\ref{sec:stage0} forbids only very long repetitions, whereas in the word
+itself repetitions die out logarithmically; an argument that saw the true decay
+rate would deliver an exponential complexity bound, and the Diophantine input
+used here sees only the linear ceiling.
+
+\begin{thebibliography}{NKR25}
+
+\bibitem[AB07]{AB07}
+B.~Adamczewski and Y.~Bugeaud,
+\emph{On the complexity of algebraic numbers~I. Expansions in integer bases},
+Ann. of Math. (2) \textbf{165} (2007), no.~2, 547--565.
+
+\bibitem[AS03]{AS03}
+J.-P.~Allouche and J.~Shallit,
+\emph{Automatic sequences: theory, applications, generalizations},
+Cambridge University Press, Cambridge, 2003.
+
+\bibitem[BE08]{BE08}
+Y.~Bugeaud and J.-H.~Evertse,
+\emph{On two notions of complexity of algebraic numbers},
+Acta Arith. \textbf{133} (2008), no.~3, 221--250.
+
+\bibitem[BG06]{BG06}
+E.~Bombieri and W.~Gubler,
+\emph{Heights in Diophantine geometry},
+New Mathematical Monographs \textbf{4}, Cambridge University Press, Cambridge,
+2006.
+
+\bibitem[Cas03]{Cas03}
+J.~Cassaigne,
+\emph{Constructing infinite words of intermediate complexity},
+Developments in Language Theory (DLT 2002), Lecture Notes in Comput. Sci.
+\textbf{2450}, Springer, Berlin, 2003, 173--184.
+
+\bibitem[CN10]{CN10}
+J.~Cassaigne and F.~Nicolas,
+\emph{Factor complexity},
+in: V.~Berth\'e and M.~Rigo (eds.), Combinatorics, automata and number theory,
+Encyclopedia Math. Appl. \textbf{135}, Cambridge University Press, Cambridge,
+2010, 163--247.
+
+\bibitem[Cob72]{Cob72}
+A.~Cobham,
+\emph{Uniform tag sequences},
+Math. Systems Theory \textbf{6} (1972), 164--192.
+
+\bibitem[CZ04]{CZ04}
+P.~Corvaja and U.~Zannier,
+\emph{On the rational approximations to the powers of an algebraic number:
+solution of two problems of Mahler and Mend\`es France},
+Acta Math. \textbf{193} (2004), no.~2, 175--191. arXiv:math/0403522.
+
+\bibitem[Dub09]{Dub09}
+A.~Dubickas,
+\emph{On integer sequences generated by linear maps},
+Glasg. Math. J. \textbf{51} (2009), no.~2, 243--252.
+
+\bibitem[DN05]{DN05}
+A.~Dubickas and A.~Novikas,
+\emph{Integer parts of powers of rational numbers},
+Math. Z. \textbf{251} (2005), no.~3, 635--648.
+
+\bibitem[AFS08]{AFS08}
+S.~Akiyama, C.~Frougny, and J.~Sakarovitch,
+\emph{Powers of rationals modulo $1$ and rational base number systems},
+Israel J. Math. \textbf{168} (2008), 53--91.
+
+\bibitem[DHS99]{DHS99}
+F.~Durand, B.~Host, and C.~Skau,
+\emph{Substitution dynamical systems, Bratteli diagrams and dimension groups},
+Ergodic Theory Dynam. Systems \textbf{19} (1999), no.~4, 953--993.
+
+\bibitem[EM25]{EM25}
+H.~Erazo and C.~G.~Moreira,
+\emph{The Heinis spectrum has non-empty interior},
+Combinatorics on Words (WORDS 2025), Lecture Notes in Comput. Sci., vol 15729. Springer,
+Cham, 2025.
+
+\bibitem[Fer99]{Fer99}
+S.~Ferenczi,
+\emph{Complexity of sequences and dynamical systems},
+Discrete Math. \textbf{206} (1999), no.~1--3, 145--154.
+
+\bibitem[FLP95]{FLP95}
+L.~Flatto, J.~C.~Lagarias, and A.~D.~Pollington,
+\emph{On the range of fractional parts $\{\xi(p/q)^n\}$},
+Acta Arith. \textbf{70} (1995), no.~2, 125--147.
+
+\bibitem[HL25]{HL25}
+A.~Hilion and G.~Levitt,
+\emph{A Pansiot-type subword complexity theorem for automorphisms of free
+groups},
+Israel J. Math. 270, 59–93 (2025). arXiv:2208.00676.
+
+\bibitem[Kop21]{Kop21}
+J.~Kopra,
+\emph{On the trace subshifts of fractional multiplication automata},
+Theoret. Comput. Sci. \textbf{851} (2021), 92--110.
+
+\bibitem[Mah57]{Mah57}
+K.~Mahler,
+\emph{On the fractional parts of the powers of a rational number~II},
+Mathematika \textbf{4} (1957), 122--124.
+
+\bibitem[MH38]{MH38}
+M.~Morse and G.~A.~Hedlund,
+\emph{Symbolic dynamics},
+Amer. J. Math. \textbf{60} (1938), no.~4, 815--866.
+
+\bibitem[Pan84]{Pan84}
+J.-J.~Pansiot,
+\emph{Complexit\'e des facteurs des mots infinis engendr\'es par morphismes
+it\'er\'es},
+Automata, Languages and Programming (ICALP 1984), Lecture Notes in Comput. Sci.
+\textbf{172}, Springer, Berlin, 1984, 380--389.
+
+\bibitem[Puz25]{Puz25}
+S.~Puzynina,
+\emph{Complexity of infinite words},
+Machines, Computations, and Universality (MCU 2024), Lecture Notes in Comput.
+Sci. \textbf{15270}, Springer, Cham, 2025, 1--16.
+
+\bibitem[NKR25]{NKR25}
+P.~S.~Nair, V.~Kumar, and S.~S.~Rout,
+\emph{Algebraic approximations to linear combinations of $S$-units},
+arXiv:2506.02898 (v3, 18 Nov 2025).
+
+\bibitem[Sch91]{Sch91}
+Schmidt, Wolfgang M.,
+\emph{Diophantine approximations and Diophantine equations.}
+Springer, 2006.
+
+\bibitem[Zud07]{Zud07}
+W.~Zudilin,
+\emph{A new lower bound for $\lVert(3/2)^k\rVert$},
+J. Th\'eor. Nombres Bordeaux \textbf{19} (2007), no.~1, 311--323.
+
+\end{thebibliography}
+
+\end{document}

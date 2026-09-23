@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Pavlos B. Konstadinidis"
+  ],
+  "category": "math.DS",
+  "date": "2004-10-26",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 263942,
+    "files": 1,
+    "sha256": "775300b6189d487f87082f0c26dcced8cb372adfb7aa891fdfb22e27bc2cba15",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0410481v3"
+  },
+  "id": "math/0410481",
+  "license": "",
+  "pdf": {
+    "bytes": 156058,
+    "previous": [],
+    "sha256": "9b46f0e1661b89014094e1652040ecd19a63fcd098e092ac6975d50816974ee1",
+    "url": "https://arxiv.org/pdf/math/0410481v3"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0410481v3 [math.DS] 26 Oct 2004",
+  "tex": {
+    "archive": {
+      "bytes": 10228,
+      "name": "arXiv-math0410481v3.gz",
+      "sha256": "bb9cdb90503c219cd8955be40f52d83409bb3173bd3ac0f70518ec3df0cc9114"
+    },
+    "bytes": 31588,
+    "files": 1,
+    "sha256": "ad2babb53ed0841b9a990b693268f96d5e31762b5b14ab2e8fef37d803c1f689",
+    "url": "https://arxiv.org/src/math/0410481v3"
+  },
+  "title": "The Real 3x+1 Problem",
+  "version": 3
+}

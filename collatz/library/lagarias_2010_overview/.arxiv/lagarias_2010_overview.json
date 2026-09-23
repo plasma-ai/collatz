@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Jeffrey C. Lagarias"
+  ],
+  "category": "math.NT",
+  "date": "2021-11-04",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 745334,
+    "files": 4,
+    "sha256": "130a0d1250469147d5fef12646b2ef8f0831cb889081817668be948b530816c1",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2111.02635v1"
+  },
+  "id": "2111.02635",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 548762,
+    "previous": [],
+    "sha256": "e8afbab2fe4e904391d189bbb112d904851b24ca7881e7341f3043fd82d4995b",
+    "url": "https://arxiv.org/pdf/2111.02635v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2111.02635v1 [math.NT] 4 Nov 2021",
+  "tex": {
+    "archive": {
+      "bytes": 126708,
+      "name": "arXiv-2111.02635v1.tar.gz",
+      "sha256": "454afa0759e72a4b1174e368775357e2780af582fdc0389e0d8ace71d6dc87fe"
+    },
+    "bytes": 199179,
+    "files": 4,
+    "sha256": "9df9d0fab7a79663839a0d936a2b0e973b9b695a6efc04b4a1b150b431ae298c",
+    "url": "https://arxiv.org/src/2111.02635v1"
+  },
+  "title": "The 3x+1 Problem: An Overview",
+  "version": 1
+}

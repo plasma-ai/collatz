@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "David Applegate",
+    "Jeffrey C. Lagarias"
+  ],
+  "category": "math.NT",
+  "date": "2001-03-08",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 410371,
+    "files": 1,
+    "sha256": "57a4a51f26899d6dc55f97da270fdff082d2f137242789e60f5b869c2fcafa6a",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0103054v1"
+  },
+  "id": "math/0103054",
+  "license": "",
+  "pdf": {
+    "bytes": 214665,
+    "previous": [],
+    "sha256": "ae21894767381d64405719666f4abb617ef241a731da3723a8696fe2ff8a4407",
+    "url": "https://arxiv.org/pdf/math/0103054v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0103054v1 [math.NT] 8 Mar 2001",
+  "tex": {
+    "archive": {
+      "bytes": 21938,
+      "name": "arXiv-math0103054v1.tar.gz",
+      "sha256": "75211cdf745f51f26a8151384676e2f058e6d2348e5bd4435eeddc120efc3a2b"
+    },
+    "bytes": 78334,
+    "files": 4,
+    "sha256": "2e664b136d6797a955b82a84802da02eb6944a69fd28b3d9f7eb3a7745b6079d",
+    "url": "https://arxiv.org/src/math/0103054v1"
+  },
+  "title": "Lower bounds for the total stopping time of 3X+1 iterates",
+  "version": 1
+}

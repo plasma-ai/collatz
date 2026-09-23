@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Josefina L\\'opez",
+    "Peter Stoll"
+  ],
+  "category": "math.NT",
+  "date": "2021-01-29",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1678326,
+    "files": 1,
+    "sha256": "1e0b0992206560b178c29b5ca4e693da897b67c57e6347396e8cbebbeba8448e",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2101.12747v1"
+  },
+  "id": "2101.12747",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 3711557,
+    "previous": [],
+    "sha256": "e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a",
+    "url": "https://arxiv.org/pdf/2101.12747v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2101.12747v1 [math.NT] 29 Jan 2021",
+  "tex": {
+    "archive": {
+      "bytes": 1462885,
+      "name": "arXiv-2101.12747v1.tar.gz",
+      "sha256": "1673312b4911aac9cbe2908bb8bdb13fa7a6000770139a38983064ec2df56771"
+    },
+    "bytes": 25413393,
+    "files": 19,
+    "sha256": "bd4867440c408adf61db1648daae562c5cf4b793f88b23f4218e4adb35669c07",
+    "url": "https://arxiv.org/src/2101.12747v1"
+  },
+  "title": "The 3x+1 Periodicity Conjeture in $\\mathbb{R}$",
+  "version": 1
+}

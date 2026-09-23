@@ -1,0 +1,39 @@
+\begin{picture}(0,0)%
+\includegraphics{kafgA1.pstex}%
+\end{picture}%
+\setlength{\unitlength}{2960sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(4875,7446)(10351,-9194)
+\put(12226,-1936){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$\phi_2^8 (y) \equiv (8,0)$}%
+}}}
+\put(15226,-4336){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(8,\alpha -1)$}%
+}}}
+\put(15226,-9136){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(8, 3\alpha -5)$}%
+}}}
+\put(15226,-6736){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(8, 2\alpha -3)$}%
+}}}
+\put(13651,-9136){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(5, 3\alpha -5)$}%
+}}}
+\put(10351,-7936){\makebox(0,0)[rb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(8, 2\alpha -5)$}%
+}}}
+\put(11851,-9136){\makebox(0,0)[rb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(2,3\alpha -5)$}%
+}}}
+\put(11851,-6736){\makebox(0,0)[rb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(2, 2\alpha -3)$}%
+}}}
+\put(13651,-6736){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(5, 2\alpha -3)$}%
+}}}
+\put(13651,-4336){\makebox(0,0)[lb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(5, \alpha-1)$}%
+}}}
+\put(10351,-3136){\makebox(0,0)[rb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(5,-2)$}%
+}}}
+\put(11851,-4336){\makebox(0,0)[rb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(2, \alpha -1 )$}%
+}}}
+\put(10351,-5536){\makebox(0,0)[rb]{\smash{\SetFigFont{9}{10.8}{\rmdefault}{\mddefault}{\updefault}{$(8, \alpha -3)$}%
+}}}
+\end{picture}

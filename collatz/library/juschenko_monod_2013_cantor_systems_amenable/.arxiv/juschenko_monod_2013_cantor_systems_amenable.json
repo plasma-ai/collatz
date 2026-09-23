@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Kate Juschenko",
+    "Nicolas Monod"
+  ],
+  "category": "math.GR",
+  "date": "2012-04-29",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 282680,
+    "files": 1,
+    "sha256": "249e39b95cbb1eef3a29acda3f3f86ca47f64442cccc7aaf66bb281b53e7aa19",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1204.2132v3"
+  },
+  "id": "1204.2132",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 171803,
+    "previous": [],
+    "sha256": "031fb3d1fa32a9dc07f55a88ee3f472dafa2547298ccfa30e7b6924519ae572e",
+    "url": "https://arxiv.org/pdf/1204.2132v3"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1204.2132v3 [math.GR] 29 Apr 2012",
+  "tex": {
+    "archive": {
+      "bytes": 10628,
+      "name": "arXiv-1204.2132v3.tar.gz",
+      "sha256": "d15dbc4dcb8e4540673df6afdb5fa768465d0b5b924e08b2bd3eb66875565d86"
+    },
+    "bytes": 32497,
+    "files": 2,
+    "sha256": "ad28e210541637fad64f3445cd735942a38decb44a18fadf4763d9fa35145898",
+    "url": "https://arxiv.org/src/1204.2132v3"
+  },
+  "title": "Cantor systems, piecewise translations and simple amenable groups",
+  "version": 3
+}

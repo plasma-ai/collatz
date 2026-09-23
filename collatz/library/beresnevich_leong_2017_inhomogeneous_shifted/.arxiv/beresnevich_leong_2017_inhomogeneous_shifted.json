@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Victor Beresnevich",
+    "Nicol Leong"
+  ],
+  "category": "math.NT",
+  "date": "2017-12-11",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 390623,
+    "files": 1,
+    "sha256": "b6f1105c6484ebc2693231d0c406e4d9ca539572e77cad147de68b635dccdbbb",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1712.03758v1"
+  },
+  "id": "1712.03758",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 192982,
+    "previous": [],
+    "sha256": "471c16d7c38811d85b1d88a33617be014b17c0a79c47ff7c43a88721db04ffa8",
+    "url": "https://arxiv.org/pdf/1712.03758v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1712.03758v1 [math.NT] 11 Dec 2017",
+  "tex": {
+    "archive": {
+      "bytes": 12863,
+      "name": "arXiv-1712.03758v1.gz",
+      "sha256": "6e210657e88dece2cb9dbd7fda835f9899f69199f84e443cef5456ce5365a12a"
+    },
+    "bytes": 41676,
+    "files": 1,
+    "sha256": "749bf7de1e02c248b4da7380d4941152eb255e0cfcee270422e76fa80254d1c8",
+    "url": "https://arxiv.org/src/1712.03758v1"
+  },
+  "title": "Sums of reciprocals and the three distance theorem",
+  "version": 1
+}

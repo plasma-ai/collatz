@@ -1,0 +1,50 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+\usepackage{custom}
+\usepackage{macros}
+
+\allowdisplaybreaks[1]
+
+\title{An Automated Approach to the Collatz Conjecture \\[1ex]
+  \large (Explorations with Rewriting Systems, Matrix Interpretations, and SAT)}
+\author{
+  Emre Yolcu\thanks{\texttt{eyolcu@cs.cmu.edu}, \texttt{marijn@cmu.edu}. Computer Science Department, Carnegie Mellon University.} \and
+  Scott Aaronson\thanks{\texttt{scott@scottaaronson.com}. Department of Computer Science, University of Texas at Austin.} \and
+  Marijn J.\,H. Heule\footnotemark[1]}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\input{abstract}
+
+\hspace{0pt}
+\vfill
+\begin{figure}
+  \includegraphics[width=\textwidth,center]{diagram}
+  \caption*{Diagrammatic view of the Collatz trajectory of 27. Each row in the cascade is a mixed binary--ternary representation of an iterate, with each box corresponding to a digit. Rewrite rules are shown at the top right corner. The zoomed-in slice at the bottom left corner highlights the intermediate rewrite steps performed to change the least significant digit into binary while preserving the numeric value of the representation.}
+\end{figure}
+\vfill
+\hspace{0pt}
+
+\newpage
+\tableofcontents
+
+\newpage
+\input{content}
+
+\section*{Acknowledgments}
+\input{acks}
+
+\input{main.bbl}
+
+\appendix
+\input{appendix}
+
+\end{document}
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: t
+%%% End:

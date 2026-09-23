@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Yuval Peres",
+    "Wilhelm Schlag"
+  ],
+  "category": "math.CO",
+  "date": "2007-06-01",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 179555,
+    "files": 1,
+    "sha256": "6a0395b6b69d7e16db7c120b36fe3f73f9fb01865651ecdd2354080d5fc8ba98",
+    "skipped": [],
+    "url": "https://arxiv.org/html/0706.0223v1"
+  },
+  "id": "0706.0223",
+  "license": "",
+  "pdf": {
+    "bytes": 159080,
+    "previous": [],
+    "sha256": "f0c0870c3c678bb3362b50f2895ac92b3fab5872354561c7786dcec9fdb8f6fc",
+    "url": "https://arxiv.org/pdf/0706.0223v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:0706.0223v1 [math.CO] 1 Jun 2007",
+  "tex": {
+    "archive": {
+      "bytes": 8712,
+      "name": "arXiv-0706.0223v1.gz",
+      "sha256": "101393a76b815c3164d8ba341855c1a5481142ee6e8ef3ee93a25fc139f190b7"
+    },
+    "bytes": 21604,
+    "files": 1,
+    "sha256": "1fef25c2b666279eee67f32ccc3aa6db32d4e9363c85825f3ac2f0d570c05097",
+    "url": "https://arxiv.org/src/0706.0223v1"
+  },
+  "title": "Two Erdos problems on lacunary sequences: Chromatic number and Diophantine approximation",
+  "version": 1
+}

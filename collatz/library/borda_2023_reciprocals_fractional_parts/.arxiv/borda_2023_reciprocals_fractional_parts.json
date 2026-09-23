@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Bence Borda"
+  ],
+  "category": "math.NT",
+  "date": "2023-05-12",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 368285,
+    "files": 1,
+    "sha256": "363b9418f6050cbc0862f96df5698c71780bc839d1f205fe319c8b2175a34fbe",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2305.07394v1"
+  },
+  "id": "2305.07394",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 193288,
+    "previous": [],
+    "sha256": "b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455",
+    "url": "https://arxiv.org/pdf/2305.07394v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2305.07394v1 [math.NT] 12 May 2023",
+  "tex": {
+    "archive": {
+      "bytes": 11041,
+      "name": "arXiv-2305.07394v1.gz",
+      "sha256": "c9ce60c67908ce5eb8a7ec7f5e7cfbbfcea7da2a1a16b7cb1257dac2c7ef037c"
+    },
+    "bytes": 41036,
+    "files": 1,
+    "sha256": "76f4648025fad05615164c6760c2ae7b3c0f721c93749b1fb1fdbd3c19d13a07",
+    "url": "https://arxiv.org/src/2305.07394v1"
+  },
+  "title": "Remarks on sums of reciprocals of fractional parts",
+  "version": 1
+}

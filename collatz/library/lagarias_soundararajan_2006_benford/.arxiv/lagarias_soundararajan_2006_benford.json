@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Jeffrey C. Lagarias",
+    "K. Soundararajan"
+  ],
+  "category": "math.NT",
+  "date": "2006-08-09",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 394763,
+    "files": 1,
+    "sha256": "0bc6884ae669199fa4ee21708f248c02887f6dfe69d2c53ff6ae586f85c155f8",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0509175v2"
+  },
+  "id": "math/0509175",
+  "license": "",
+  "pdf": {
+    "bytes": 198492,
+    "previous": [],
+    "sha256": "e8f9669ef2ec220221c780ef9f80babbee387e9f6797ddc14108c0aba5a998e7",
+    "url": "https://arxiv.org/pdf/math/0509175v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0509175v2 [math.NT] 9 Aug 2006",
+  "tex": {
+    "archive": {
+      "bytes": 18694,
+      "name": "arXiv-math0509175v2.gz",
+      "sha256": "5ff7e63fb44414f05af4bc8bcebf4e80370b928c1d4a11542a11b00d3e7d8d5d"
+    },
+    "bytes": 55203,
+    "files": 1,
+    "sha256": "9ac6e1e96aa9be8cd7db8cbe984d60aede303bae859285455646ef710a9552df",
+    "url": "https://arxiv.org/src/math/0509175v2"
+  },
+  "title": "Benford's law for the $3x+1$ function",
+  "version": 2
+}

@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Mikhail Neklyudov"
+  ],
+  "category": "math.FA",
+  "date": "2022-06-01",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 385346,
+    "files": 1,
+    "sha256": "53fac02d00c8f050fbd8f670ffea1401e8ea993d7d5fbc902112320f04b2501d",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2106.11859v9"
+  },
+  "id": "2106.11859",
+  "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "pdf": {
+    "bytes": 224601,
+    "previous": [],
+    "sha256": "c07846a19777718a89a68408bc150d5c2ff83a9cb3abfb8a0909b72a26088ce3",
+    "url": "https://arxiv.org/pdf/2106.11859v9"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2106.11859v9 [math.FA] 1 Jun 2022",
+  "tex": {
+    "archive": {
+      "bytes": 16318,
+      "name": "arXiv-2106.11859v9.gz",
+      "sha256": "6d036b6f6d17f6a04ded364eabb20b54a97b5316986e8f075fe67b749faf468a"
+    },
+    "bytes": 59486,
+    "files": 1,
+    "sha256": "bed8491e21111b0b762215bbe3051471f058b335eed2ec228abff4a8ffa32989",
+    "url": "https://arxiv.org/src/2106.11859v9"
+  },
+  "title": "Functional analysis approach to the Collatz conjecture",
+  "version": 9
+}

@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Olivier Rozier",
+    "Claude Terracol"
+  ],
+  "category": "math.GM",
+  "date": "2026-05-17",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 434576,
+    "files": 2,
+    "sha256": "b531b1e3e20c546ac3affc494ced3dbe505cd0de63dd9099f448ac9dd8d1e138",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2502.00948v5"
+  },
+  "id": "2502.00948",
+  "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "pdf": {
+    "bytes": 411893,
+    "previous": [],
+    "sha256": "cd1bbb1b6fd659ff36c105cb3a0fb7de727a22c2a7e6c61f864c7e7bb2a21883",
+    "url": "https://arxiv.org/pdf/2502.00948v5"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2502.00948v5 [math.GM] 17 May 2026",
+  "tex": {
+    "archive": {
+      "bytes": 31245,
+      "name": "arXiv-2502.00948v5.tar.gz",
+      "sha256": "9951c89da83b3e226e277585642b8bfc28d3410e9964904c51abdbd384663ab6"
+    },
+    "bytes": 73992,
+    "files": 3,
+    "sha256": "8d724418d2bd4b13f2f63d496a92a292af251485491270134f6d37944cf4e4fe",
+    "url": "https://arxiv.org/src/2502.00948v5"
+  },
+  "title": "Paradoxical behavior in Collatz sequences",
+  "version": 5
+}

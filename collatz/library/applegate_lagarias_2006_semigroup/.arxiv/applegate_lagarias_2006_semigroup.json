@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "David Applegate",
+    "Jeffrey C. Lagarias"
+  ],
+  "category": "math.NT",
+  "date": "2005-05-04",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 377751,
+    "files": 1,
+    "sha256": "78fd833180a3bbca05923cf7f4909f303f7b3cf52ca629bd20cf4f0dbd883653",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0411140v2"
+  },
+  "id": "math/0411140",
+  "license": "",
+  "pdf": {
+    "bytes": 183248,
+    "previous": [],
+    "sha256": "284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3",
+    "url": "https://arxiv.org/pdf/math/0411140v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0411140v2 [math.NT] 4 May 2005",
+  "tex": {
+    "archive": {
+      "bytes": 14176,
+      "name": "arXiv-math0411140v2.gz",
+      "sha256": "19d074a943ce9d3e20a8e3c8bc2036d5255c34d38f9f82b60e8271096e905f0a"
+    },
+    "bytes": 43762,
+    "files": 1,
+    "sha256": "44c0dd1ea8f5fcbc45b87c101ec897fd5f866b4e71fd6e589f0fcfac1eb764fb",
+    "url": "https://arxiv.org/src/math/0411140v2"
+  },
+  "title": "The 3x+1 Semigroup",
+  "version": 2
+}

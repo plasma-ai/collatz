@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Tomohiro Yamada"
+  ],
+  "category": "math.NT",
+  "date": "2025-06-02",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 266437,
+    "files": 1,
+    "sha256": "0814afec206e70f2756e481c1b8efc7cb43e9cc6b20ac6814e9e592ff861b89e",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1906.00419v5"
+  },
+  "id": "1906.00419",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 321452,
+    "previous": [],
+    "sha256": "3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9",
+    "url": "https://arxiv.org/pdf/1906.00419v5"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1906.00419v5 [math.NT] 2 Jun 2025",
+  "tex": {
+    "archive": {
+      "bytes": 8936,
+      "name": "arXiv-1906.00419v5.tar.gz",
+      "sha256": "dc2ec166e53a9bfef5b1ac67f95aeee304612e838826cc50320e0aa4b6e19e1a"
+    },
+    "bytes": 26141,
+    "files": 2,
+    "sha256": "7bae8c6e8026df21b18efcadb61f32151b86c18541f5233292135a041c020438",
+    "url": "https://arxiv.org/src/1906.00419v5"
+  },
+  "title": "A note on linear forms in two logarithms: the argument of an algebraic power",
+  "version": 5
+}

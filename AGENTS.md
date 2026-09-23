@@ -48,11 +48,14 @@ are listed under `## Collatz-specific`.
 PDFs are stored in Git LFS. Data assets over 1 MB are stored in Git LFS as well,
 each by an exact path line in `.gitattributes` under "Data assets over 1 MB", so
 small JSON and TSV files stay plain text; a change that lands such a file adds
-its line. History is not rewritten: the file is re-added as a pointer. Install
-Git LFS and run `git lfs install` once before cloning, so the clone fetches the
-PDFs. In a clone whose PDFs are still pointer text, run `git lfs install` inside
-the clone and then `git lfs pull`; `git lfs pull` alone leaves the PDFs as
-pointer text until the clone has the LFS filters.
+its line. The rendered pages and the images inside the conversion sidecars
+(`.tex/`, `.html/` and `.arxiv/` beside a library PDF) are covered by the
+pattern lines under "Sidecar members" instead of exact path lines. History is
+not rewritten: the file is re-added as a pointer. Install Git LFS and run
+`git lfs install` once before cloning, so the clone fetches the PDFs. In a clone
+whose PDFs are still pointer text, run `git lfs install` inside the clone and
+then `git lfs pull`; `git lfs pull` alone leaves the PDFs as pointer text until
+the clone has the LFS filters.
 
 ### Python tooling
 

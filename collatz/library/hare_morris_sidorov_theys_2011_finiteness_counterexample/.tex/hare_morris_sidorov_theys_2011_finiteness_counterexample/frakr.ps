@@ -1,0 +1,304 @@
+%!PS-Adobe-3.0 EPSF-2.0
+%%Title: Maple plot
+%%Creator: Maple 
+%%Pages:  1
+%%BoundingBox: 72 72 540 719 
+%%DocumentNeededResources: font Helvetica
+%%EndComments
+20 dict begin
+gsave
+/drawborder true def
+/m {moveto} def
+/l {lineto} def
+/C {setrgbcolor} def
+/Y /setcmykcolor where { %%ifelse Use built-in operator
+       /setcmykcolor get
+   }{ %%ifelse Emulate setcmykcolor with setrgbcolor
+       { %%def
+           1 sub 3 { %%repeat
+               3 index add neg dup 0 lt { pop 0 } if 3 1 roll
+           } repeat setrgbcolor
+       } bind
+   } ifelse def
+/G {setgray} def
+/S {stroke} def
+/NP {newpath} def
+%%%%This draws a filled polygon and avoids bugs/features
+%%%%   of some postscript interpreters
+%%%%GHOSTSCRIPT: has a bug in reversepath - removing
+%%%%the call to reversepath is a sufficient work around
+/P {gsave fill grestore reversepath stroke} def
+%%%%This function is needed for drawing text.  It takes two arguments: a
+%%%%string and a rotation. It outputs width and height.
+/stringbbox {
+    gsave NP 0 0 m    % Set origin for easy calculations.
+    dup rotate exch   % Set orientation, and put string on top.
+    false charpath flattenpath
+    0 exch sub rotate % Undo rotation.
+    pathbbox 4 2 roll pop pop  % Get dimens. of our string.
+    1.1 mul cvi exch 1.1 mul cvi exch % Pad some.
+    grestore} def
+/thin 3 def
+/medium 7 def
+/thick 16 def
+/boundarythick 20 def % thichess of bounding box
+%%IncludeResource: font Helvetica
+540.000000 72.000000 translate
+90 rotate
+/defaultTitleFont {/Helvetica findfont 219 scalefont setfont} def
+/defaultFont {/Helvetica findfont 133 scalefont setfont} def
+0.0936 0.0936 scale
+1 setlinejoin
+1 setlinecap
+0.0 setgray
+/inch {72 mul} def
+/fheight 0.35 inch neg def
+    0 G
+medium setlinewidth
+[] 0 setdash defaultFont
+NP 1368 1099 m 1366 1004 l
+S
+NP 1272 1004 m 1271 926 l
+S
+NP 924 683 m 965 683 l
+S
+NP 3951 3811 m 3990 3811 l
+S
+NP 3739 3353 m 3760 3353 l
+S
+NP 1191 926 m 1190 861 l
+S
+NP 1123 861 m 1122 806 l
+S
+NP 888 652 m 924 652 l
+S
+NP 2865 2590 m 2861 2285 l
+S
+NP 2865 2590 m 2923 2590 l
+S
+NP 3760 3567 m 3950 3567 l
+S
+NP 2923 2712 m 2929 2712 l
+S
+NP 2367 2048 m 2392 2048 l
+S
+NP 1063 806 m 1062 759 l
+S
+NP 1011 759 m 1011 719 l
+S
+NP 855 624 m 888 624 l
+S
+NP 2393 2285 m 2392 2048 l
+S
+NP 2367 2048 m 2366 1858 l
+S
+NP 2038 1703 m 2051 1703 l
+S
+NP 965 719 m 965 683 l
+S
+NP 798 576 m 825 576 l
+S
+NP 924 683 m 924 652 l
+S
+NP 1802 1464 m 1809 1464 l
+S
+NP 2051 1858 m 2051 1703 l
+S
+NP 2038 1703 m 2038 1573 l
+S
+NP 825 599 m 855 599 l
+S
+NP 888 652 m 888 624 l
+S
+NP 855 624 m 855 599 l
+S
+NP 1809 1573 m 1809 1464 l
+S
+NP 1802 1464 m 1802 1370 l
+S
+NP 825 599 m 825 576 l
+S
+NP 2930 2997 m 3737 2997 l
+S
+NP 3999 4421 m 6122 4421 l
+S
+NP 1627 1370 m 1622 1217 l
+S
+NP 2051 1858 m 2366 1858 l
+S
+NP 1809 1573 m 2038 1573 l
+S
+NP 1484 1217 m 1481 1099 l
+S
+NP 1627 1370 m 1802 1370 l
+S
+NP 1484 1217 m 1622 1217 l
+S
+NP 2393 2285 m 2861 2285 l
+S
+NP 1368 1099 m 1481 1099 l
+S
+NP 1272 1004 m 1366 1004 l
+S
+NP 1191 926 m 1271 926 l
+S
+NP 1123 861 m 1190 861 l
+S
+NP 3999 4421 m 3990 3811 l
+S
+NP 3951 3811 m 3950 3567 l
+S
+NP 1063 806 m 1122 806 l
+S
+NP 3760 3567 m 3760 3353 l
+S
+NP 3739 3353 m 3737 2997 l
+S
+NP 1011 759 m 1062 759 l
+S
+NP 965 719 m 1011 719 l
+S
+NP 2930 2997 m 2929 2712 l
+S
+NP 2923 2712 m 2923 2590 l
+S
+medium setlinewidth
+NP 692 500 m 692 4499 l
+S
+thin setlinewidth
+NP 670 662 m 692 662 l
+S
+NP 670 833 m 692 833 l
+S
+NP 648 1004 m 692 1004 l
+S
+NP 670 1174 m 692 1174 l
+S
+NP 670 1345 m 692 1345 l
+S
+NP 670 1516 m 692 1516 l
+S
+NP 670 1687 m 692 1687 l
+S
+NP 648 1858 m 692 1858 l
+S
+NP 670 2029 m 692 2029 l
+S
+NP 670 2200 m 692 2200 l
+S
+NP 670 2371 m 692 2371 l
+S
+NP 670 2541 m 692 2541 l
+S
+NP 648 2712 m 692 2712 l
+S
+NP 670 2883 m 692 2883 l
+S
+NP 670 3054 m 692 3054 l
+S
+NP 670 3225 m 692 3225 l
+S
+NP 670 3396 m 692 3396 l
+S
+NP 648 3567 m 692 3567 l
+S
+NP 670 3738 m 692 3738 l
+S
+NP 670 3908 m 692 3908 l
+S
+NP 670 4079 m 692 4079 l
+S
+NP 670 4250 m 692 4250 l
+S
+NP 648 4421 m 692 4421 l
+S
+medium setlinewidth
+NP 692 500 m 6230 500 l
+S
+thin setlinewidth
+NP 791 483 m 791 500 l
+S
+NP 980 483 m 980 500 l
+S
+NP 1168 466 m 1168 500 l
+S
+NP 1357 483 m 1357 500 l
+S
+NP 1546 483 m 1546 500 l
+S
+NP 1735 483 m 1735 500 l
+S
+NP 1923 483 m 1923 500 l
+S
+NP 2112 466 m 2112 500 l
+S
+NP 2301 483 m 2301 500 l
+S
+NP 2489 483 m 2489 500 l
+S
+NP 2678 483 m 2678 500 l
+S
+NP 2867 483 m 2867 500 l
+S
+NP 3055 466 m 3055 500 l
+S
+NP 3244 483 m 3244 500 l
+S
+NP 3433 483 m 3433 500 l
+S
+NP 3621 483 m 3621 500 l
+S
+NP 3810 483 m 3810 500 l
+S
+NP 3999 466 m 3999 500 l
+S
+NP 4188 483 m 4188 500 l
+S
+NP 4376 483 m 4376 500 l
+S
+NP 4565 483 m 4565 500 l
+S
+NP 4754 483 m 4754 500 l
+S
+NP 4942 466 m 4942 500 l
+S
+NP 5131 483 m 5131 500 l
+S
+NP 5320 483 m 5320 500 l
+S
+NP 5508 483 m 5508 500 l
+S
+NP 5697 483 m 5697 500 l
+S
+NP 5886 466 m 5886 500 l
+S
+NP 6074 483 m 6074 500 l
+S
+medium setlinewidth
+(0.1) dup 0 stringbbox 2 idiv 1004 exch sub exch 629 exch sub exch m show
+(0.2) dup 0 stringbbox 2 idiv 1858 exch sub exch 629 exch sub exch m show
+(0.3) dup 0 stringbbox 2 idiv 2712 exch sub exch 629 exch sub exch m show
+(0.4) dup 0 stringbbox 2 idiv 3567 exch sub exch 629 exch sub exch m show
+(0.5) dup 0 stringbbox 2 idiv 4421 exch sub exch 629 exch sub exch m show
+(0.2) dup 0 stringbbox 452 exch sub exch 2 idiv 1168 exch sub exch m show
+(0.4) dup 0 stringbbox 452 exch sub exch 2 idiv 2112 exch sub exch m show
+(0.6) dup 0 stringbbox 452 exch sub exch 2 idiv 3055 exch sub exch m show
+(0.8) dup 0 stringbbox 452 exch sub exch 2 idiv 3999 exch sub exch m show
+(1) dup 0 stringbbox 452 exch sub exch 2 idiv 4942 exch sub exch m show
+(1.2) dup 0 stringbbox 452 exch sub exch 2 idiv 5886 exch sub exch m show
+boundarythick setlinewidth
+% The following draws a box around the plot,
+% if the variable drawborder is true
+drawborder { 
+/bd boundarythick 2 idiv def
+[] 0 setdash 
+NP bd bd m bd 5000 bd sub l 
+6923 bd sub 5000 bd sub l 
+6923 bd sub bd l 
+bd bd l S
+} if % end of if to draw the border
+
+showpage
+grestore
+end
+%%EOF

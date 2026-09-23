@@ -1,0 +1,107 @@
+\begin{thebibliography}{10}
+
+\bibitem{1}
+William~D. Banks, Alessandro Conflitti, and Igor~E. Shparlinski.
+\newblock Character sums over integers with restricted {$g$}-ary digits.
+\newblock {\em Illinois J. Math.}, 46(3):819--836, 2002.
+
+\bibitem{2}
+William~D. Banks and Igor~E. Shparlinski.
+\newblock Arithmetic properties of numbers with restricted digits.
+\newblock {\em Acta Arith.}, 112(4):313--332, 2004.
+
+\bibitem{Bourgain}
+Jean Bourgain.
+\newblock Prescribing the binary digits of primes, {II}.
+\newblock {\em Israel J. Math.}, 206(1):165--182, 2015.
+
+\bibitem{3}
+Sylvain Col.
+\newblock Diviseurs des nombres ellips\'ephiques.
+\newblock {\em Period. Math. Hungar.}, 58(1):1--23, 2009.
+
+\bibitem{4}
+Jean Coquet.
+\newblock On the uniform distribution modulo one of some subsequences of
+  polynomial sequences.
+\newblock {\em J. Number Theory}, 10(3):291--296, 1978.
+
+\bibitem{5}
+Jean Coquet.
+\newblock On the uniform distribution modulo one of subsequences of polynomial
+  sequences. {II}.
+\newblock {\em J. Number Theory}, 12(2):244--250, 1980.
+
+\bibitem{Almost1}
+C{\'e}cile Dartyge and Christian Mauduit.
+\newblock Nombres presque premiers dont l'\'ecriture en base {$r$} ne comporte
+  pas certains chiffres.
+\newblock {\em J. Number Theory}, 81(2):270--291, 2000.
+
+\bibitem{Almost2}
+C{\'e}cile Dartyge and Christian Mauduit.
+\newblock Ensembles de densit\'e nulle contenant des entiers poss\'edant au
+  plus deux facteurs premiers.
+\newblock {\em J. Number Theory}, 91(2):230--255, 2001.
+
+\bibitem{DavenportGeom}
+Harold Davenport.
+\newblock Indefinite quadratic forms in many variables. {II}.
+\newblock {\em Proc. London Math. Soc. (3)}, 8:109--126, 1958.
+
+\bibitem{Davenport}
+Harold Davenport.
+\newblock {\em Multiplicative number theory}, volume~74 of {\em Graduate Texts
+  in Mathematics}.
+\newblock Springer-Verlag, New York, third edition, 2000.
+\newblock Revised and with a preface by Hugh L. Montgomery.
+
+\bibitem{6}
+Michael Drmota and Christian Mauduit.
+\newblock Weyl sums over integers with affine digit restrictions.
+\newblock {\em J. Number Theory}, 130(11):2404--2427, 2010.
+
+\bibitem{Level1}
+Paul Erd{\H{o}}s, Christian Mauduit, and Andr{\'a}s S{\'a}rk{\"o}zy.
+\newblock On arithmetic properties of integers with missing digits. {I}.
+  {D}istribution in residue classes.
+\newblock {\em J. Number Theory}, 70(2):99--120, 1998.
+
+\bibitem{7}
+Paul Erd{\H{o}}s, Christian Mauduit, and Andr{\'a}s S{\'a}rk{\"o}zy.
+\newblock On arithmetic properties of integers with missing digits. {II}.
+  {P}rime factors.
+\newblock {\em Discrete Math.}, 200(1-3):149--164, 1999.
+\newblock Paul Erd{\H{o}}s memorial collection.
+
+\bibitem{FriedlanderIwaniec}
+John Friedlander and Henryk Iwaniec.
+\newblock {\em Opera de cribro}, volume~57 of {\em American Mathematical
+  Society Colloquium Publications}.
+\newblock American Mathematical Society, Providence, RI, 2010.
+
+\bibitem{HarmanBook}
+Glyn Harman.
+\newblock {\em Prime-detecting sieves}, volume~33 of {\em London Mathematical
+  Society Monographs Series}.
+\newblock Princeton University Press, Princeton, NJ, 2007.
+
+\bibitem{Level2}
+Sergei Konyagin.
+\newblock Arithmetic properties of integers with missing digits: distribution
+  in residue classes.
+\newblock {\em Period. Math. Hungar.}, 42(1-2):145--162, 2001.
+
+\bibitem{MauduitRivat}
+Christian Mauduit and Jo{\"e}l Rivat.
+\newblock Sur un probl\`eme de {G}elfond: la somme des chiffres des nombres
+  premiers.
+\newblock {\em Ann. of Math. (2)}, 171(3):1591--1646, 2010.
+
+\bibitem{MontgomeryVaughan}
+Hugh~L. Montgomery and Robert~C. Vaughan.
+\newblock {\em Multiplicative number theory. {I}. {C}lassical theory},
+  volume~97 of {\em Cambridge Studies in Advanced Mathematics}.
+\newblock Cambridge University Press, Cambridge, 2007.
+
+\end{thebibliography}

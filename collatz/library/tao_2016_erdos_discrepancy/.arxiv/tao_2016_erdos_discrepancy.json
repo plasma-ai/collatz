@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Terence Tao"
+  ],
+  "category": "math.CO",
+  "date": "2017-01-13",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 585833,
+    "files": 1,
+    "sha256": "fe3246c5c6bb534ed01a8dc5ff2da5b1477853f17c9f1d9f7f7ad6fd23478b1b",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1509.05363v6"
+  },
+  "id": "1509.05363",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 436359,
+    "previous": [],
+    "sha256": "9c13d7a396da3354bf30bc719464230cf91ddf16ef0666612c9530b07e1d68a2",
+    "url": "https://arxiv.org/pdf/1509.05363v6"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1509.05363v6 [math.CO] 13 Jan 2017",
+  "tex": {
+    "archive": {
+      "bytes": 53779,
+      "name": "arXiv-1509.05363v6.tar.gz",
+      "sha256": "bb30ef9e86e0d8d6ffeb2073fa4ad2fff1d945554cb2c1d8ccaa09570e64e1c1"
+    },
+    "bytes": 136028,
+    "files": 6,
+    "sha256": "bf859d91128648e8e26c4abc296c9444ef8190018cf14b9ebf05799d064c7386",
+    "url": "https://arxiv.org/src/1509.05363v6"
+  },
+  "title": "The Erdos discrepancy problem",
+  "version": 6
+}

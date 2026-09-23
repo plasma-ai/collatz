@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Olivier Rozier (IPGP",
+    "UPCit\\'e)"
+  ],
+  "category": "math.NT",
+  "date": "2025-10-21",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 912308,
+    "files": 3,
+    "sha256": "385c8217830fe6942f18b38bc73a8da1cd92d731233f2144322828f75db7d22c",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2306.15284v2"
+  },
+  "id": "2306.15284",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 637508,
+    "previous": [],
+    "sha256": "2fc40fbb1cc86d092d97fe8087a3564d0897f1f66ca72e6ea1aef6ba135aaca2",
+    "url": "https://arxiv.org/pdf/2306.15284v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2306.15284v2 [math.NT] 21 Oct 2025",
+  "tex": {
+    "archive": {
+      "bytes": 255618,
+      "name": "arXiv-2306.15284v2.tar.gz",
+      "sha256": "046ecf146ff603396a4544e49154448fa64ae795a98334a361dc10c0689cbb8a"
+    },
+    "bytes": 286670,
+    "files": 3,
+    "sha256": "fac6f5382b1158c7877bd9583869603e8ede399590dc35abef711ee31b223aa6",
+    "url": "https://arxiv.org/src/2306.15284v2"
+  },
+  "title": "Are the Collatz and abc conjectures related?",
+  "version": 2
+}

@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Maurice Mignotte",
+    "Paul Voutier (with an appendix by Michel Laurent)"
+  ],
+  "category": "math.NT",
+  "date": "2023-09-29",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1439131,
+    "files": 1,
+    "sha256": "81b46e8faae22491cd7eb7758441c58f3bdef052a9114c0fa4f243ac7b4ca9a7",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2205.08899v3"
+  },
+  "id": "2205.08899",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 530726,
+    "previous": [],
+    "sha256": "b33893efa658c0e2f6ca967b0e188d27ab37eae04f140a402570009ba1e5321c",
+    "url": "https://arxiv.org/pdf/2205.08899v3"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2205.08899v3 [math.NT] 29 Sep 2023",
+  "tex": {
+    "archive": {
+      "bytes": 47120,
+      "name": "arXiv-2205.08899v3.gz",
+      "sha256": "d3db17988a0927ffcf8592cf1d261b8a57589c3c89f06b7ee78b2e426e743622"
+    },
+    "bytes": 171836,
+    "files": 1,
+    "sha256": "afbead8a9501b668337082f070588fa87dee14cea387e930b5296c5824da17e8",
+    "url": "https://arxiv.org/src/2205.08899v3"
+  },
+  "title": "A kit for linear forms in three logarithms",
+  "version": 3
+}

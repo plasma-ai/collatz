@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Ian D. Morris"
+  ],
+  "category": "math.DS",
+  "date": "2011-09-21",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 983573,
+    "files": 1,
+    "sha256": "440986b4334207f599ba1aa136f40e7cdf6311203cf33c61fc624e3df18c1bca",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1109.4615v1"
+  },
+  "id": "1109.4615",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 432947,
+    "previous": [],
+    "sha256": "a419195fb0f988aa195bd60015026b384be426ecf529b62c5c01a572458e02c5",
+    "url": "https://arxiv.org/pdf/1109.4615v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1109.4615v1 [math.DS] 21 Sep 2011",
+  "tex": {
+    "archive": {
+      "bytes": 35636,
+      "name": "arXiv-1109.4615v1.tar.gz",
+      "sha256": "0d019f7bcaf82600ec95259e434e5b198c08b0e7b73b8ebedf68037139ee719b"
+    },
+    "bytes": 134214,
+    "files": 2,
+    "sha256": "efe285504fed29dd1fc9280eca3164c2dc603b55ec98d115ee9320495f84e5bd",
+    "url": "https://arxiv.org/src/1109.4615v1"
+  },
+  "title": "Mather sets for sequences of matrices and applications to the study of joint spectral radii",
+  "version": 1
+}

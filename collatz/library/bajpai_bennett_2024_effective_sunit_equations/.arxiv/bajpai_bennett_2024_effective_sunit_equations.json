@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Prajeet Bajpai",
+    "Michael A. Bennett"
+  ],
+  "category": "math.NT",
+  "date": "2023-08-09",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 926393,
+    "files": 1,
+    "sha256": "be6cea82f9b5fc09fc3b647fb593d3cedf8cb0e3bcf4de1976f9ee5a4378728d",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2308.05162v1"
+  },
+  "id": "2308.05162",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 374531,
+    "previous": [],
+    "sha256": "be15d92f9e0edd914b2525f4c9c888e3d83859028a03ccba3596b8feba9b91be",
+    "url": "https://arxiv.org/pdf/2308.05162v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2308.05162v1 [math.NT] 9 Aug 2023",
+  "tex": {
+    "archive": {
+      "bytes": 42995,
+      "name": "arXiv-2308.05162v1.gz",
+      "sha256": "7b15e9eea0c0ed5c8ca293a668eafce17d272ff8f1dc602e51c9a5f307089012"
+    },
+    "bytes": 146808,
+    "files": 1,
+    "sha256": "b553479c29e8b3f63ccdcb1af9541a072c651a5155e8d9ef3bf4db7e30f1e8b3",
+    "url": "https://arxiv.org/src/2308.05162v1"
+  },
+  "title": "Effective $S$-unit Equations Beyond 3 Terms : Newman's Conjecture",
+  "version": 1
+}

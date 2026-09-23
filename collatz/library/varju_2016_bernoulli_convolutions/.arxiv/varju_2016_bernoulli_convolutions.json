@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "P\\'eter P. Varj\\'u"
+  ],
+  "category": "math.CA",
+  "date": "2016-08-15",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 378269,
+    "files": 1,
+    "sha256": "314ee70ff7520ea04da03bc6eed6bfb68352d8c9dfb9bba3c0da7605b4520cd3",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1608.04210v1"
+  },
+  "id": "1608.04210",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 274980,
+    "previous": [],
+    "sha256": "26eabdc37e59b44804d9b679acfeb95a7ba25625657f6c066770f76b9d292977",
+    "url": "https://arxiv.org/pdf/1608.04210v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1608.04210v1 [math.CA] 15 Aug 2016",
+  "tex": {
+    "archive": {
+      "bytes": 28280,
+      "name": "arXiv-1608.04210v1.tar.gz",
+      "sha256": "f53b4d32670cd4899093b18491281b1462a9f015a4acf45c15302e0bbc196143"
+    },
+    "bytes": 100129,
+    "files": 2,
+    "sha256": "028c6da61099102689afc43057e91d0ba088076981541d9783b223f66d3cd5a8",
+    "url": "https://arxiv.org/src/1608.04210v1"
+  },
+  "title": "Recent progress on Bernoulli convolutions",
+  "version": 1
+}

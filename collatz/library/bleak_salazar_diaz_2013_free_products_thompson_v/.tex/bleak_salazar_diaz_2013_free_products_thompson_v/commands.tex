@@ -1,0 +1,126 @@
+%This file contains my Latex shorthand.
+
+\usepackage{latexsym}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{mathrsfs}
+\usepackage[all]{xy}
+\usepackage{texdraw}
+\usepackage{graphicx}
+\usepackage{psfrag}
+\usepackage{makeidx}
+
+%Theory
+\newtheorem{Theory}{Theory}[section] %Counter for all types of Theorems
+\newtheorem{theorem}[Theory]{Theorem}
+\newtheorem{lemma}[Theory]{Lemma}
+\newtheorem{technicalLemma}[Theory]{Technical Lemma}
+\newtheorem{corollary}[Theory]{Corollary}
+\newtheorem{proposition}[Theory]{Proposition}
+\newtheorem{fact}{Fact}  %level of Exercise
+\newtheorem{remark}[Theory]{Remark} %trivial but worth noticing
+\newtheorem{question}{Question} %Open Question in my mind or in Theory
+\newtheorem{conjecture}[question]{Conjecture}%Statement of suspicion
+
+
+%Notation and Definitions
+\newtheorem{Ntn}{Description} %Counter for all types of Notation/Definition
+\newtheorem{Dn}[Ntn]{Definition}
+\newtheorem{Nn}[Ntn]{Notation}
+\newtheorem{RA}[Ntn]{Running Assumption}
+
+%my shorthand
+\newcommand{\be}{\begin{enumerate}}
+\newcommand{\ee}{\end{enumerate}}
+\newcommand{\bq}{\begin{question}}
+\newcommand{\eq}{\end{question}}
+\newcommand{\bcj}{\begin{conjecture}}
+\newcommand{\ecj}{\end{conjecture}}
+\newcommand{\bc}{\begin{corollary}}
+\newcommand{\ec}{\end{corollary}}
+\newcommand{\bl}{\begin{lemma}}
+\newcommand{\el}{\end{lemma}}
+\newcommand{\btl}{\begin{technicalLemma}}
+\newcommand{\etl}{\end{technicalLemma}}
+\newcommand{\bt}{\begin{theorem}}
+\newcommand{\et}{\end{theorem}}
+\newcommand{\bp}{\begin{proposition}}
+\newcommand{\ep}{\end{proposition}}
+\newcommand{\bft}{\begin{fact}}
+\newcommand{\eft}{\end{fact}}
+\newcommand{\brk}{\begin{remark}}
+\newcommand{\erk}{\end{remark}}
+\newcommand{\bd}{\begin{Dn}}
+\newcommand{\ed}{\end{Dn}}
+
+% I use a lot of greek letters...
+\newcommand{\ga}{\alpha}
+\newcommand{\gb}{\beta}
+\renewcommand{\gg}{\gamma}
+\newcommand{\gt}{\theta}
+\newcommand{\gp}{\phi}
+\newcommand{\gps}{\psi}
+\newcommand{\go}{\omega}
+\newcommand{\gA}{\Alpha}
+\newcommand{\gB}{\Beta}
+\newcommand{\gG}{\Gamma}
+\newcommand{\gT}{\Theta}
+\newcommand{\gP}{\Phi}
+\newcommand{\gPs}{\Psi}
+\newcommand{\gO}{\Omega}
+
+% I use overline greek letters for inverse of greek group elements...
+\newcommand{\oa}{\overline{\alpha}}
+\newcommand{\ob}{\overline{\beta}}
+\newcommand{\og}{\overline{\gamma}}
+
+%some shorthand symbols
+\newcommand{\ploi}{PL_o(I) } 
+\newcommand{\ploim}{$PL_o(I)$ }
+\newcommand{\Fm}{$F$ }
+\newcommand{\F}{$F$ } 
+\newcommand{\Z}{ \mathbf Z }
+\newcommand{\Zm}{$\Z$ } 
+\newcommand{\N}{\mathbf N }
+\newcommand{\Nm}{$\N$ } 
+\newcommand{\R}{\mathbf R }
+\newcommand{\Rm}{ ${\mathbf R}$ }
+\renewcommand{\O}{\mathbb{O}}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\W}{\mathbf W}
+\newcommand{\mm}{\mathscr{M}}
+\newcommand{\ws}{\mathscr{R}}
+
+\newcommand{\cg}{\mathscr{G}}
+\newcommand{\bsc}{\mathcal{B}}
+\newcommand{\wc}{\mathcal{W}}
+\renewcommand{\sc}{\mathcal{S}}
+\newcommand{\pc}{\mathcal{P}}
+
+\newcommand{\rtr}{ \R\times\R }
+\newcommand{\ztz}{ \Z\times\Z }
+\newcommand{\rtrm}{$\R\times\R$ }
+\newcommand{\ztzm}{$\Z\times\Z$ }
+
+%{1_2}_{2=3}^4 and the same with parenthesies
+\newcommand{\pls}[1]{PL(S^{#1})}
+\newcommand{\pli}[1]{PL(I^{#1})}
+\newcommand{\Rot}[1]{\mathop{\textrm{Rot}}(#1)}
+\newcommand{\fix}[1]{\mathop{\textrm{fix}}(#1)}
+\newcommand{\brkp}[1]{\mathop{\mathscr{B}}(#1)}
+\newcommand{\bSeq}[4]{\left\{#1_{#2}\right\}_{#2=#3}^{#4}}
+\newcommand{\pSeq}[4]{(#1_{#2})_{#2=#3}^{#4}}
+\newcommand{\bSeqm}[4]{$\left\{#1_{#2}\right\}_{#2=#3}^{#4}$ }
+\newcommand{\pSeqm}[4]{$(#1_{#2})_{#2=#3}^{#4}$ }
+\newcommand{\finSet}[4]{\left\{#1_{#2}\,|\,#2\in\Z\textrm{, } #3 \leq
+#2 \leq #4\right\}}
+\newcommand{\numSet}[1]{\left\{1,\,\ldots\,,#1\right\}}
+\newcommand{\ol}[1]{\overline{#1}}
+\newcommand{\entry}[1]{{\bf #1}}
+
+%writes power set of argument
+\newcommand{\pow}[1]{\mathscr{P}(#1)}
+
+\author{Collin Bleak}

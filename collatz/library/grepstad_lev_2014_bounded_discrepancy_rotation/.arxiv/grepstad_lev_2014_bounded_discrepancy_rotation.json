@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Sigrid Grepstad",
+    "Nir Lev"
+  ],
+  "category": "math.DS",
+  "date": "2014-10-22",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1052226,
+    "files": 1,
+    "sha256": "035b1a27729b9890bf597683d3c3e888f3c61920c337d1624ca87344796d38cc",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1404.0165v2"
+  },
+  "id": "1404.0165",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 499575,
+    "previous": [],
+    "sha256": "1b2ea78d254742ebb8b56eeded78fecc09f75308882881b9af98f6a9fac632c4",
+    "url": "https://arxiv.org/pdf/1404.0165v2"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1404.0165v2 [math.DS] 22 Oct 2014",
+  "tex": {
+    "archive": {
+      "bytes": 38663,
+      "name": "arXiv-1404.0165v2.gz",
+      "sha256": "dba406b49fd1f94514587eba88d1476f3ef92b9c4ef4279398d80e49202d23b9"
+    },
+    "bytes": 139039,
+    "files": 1,
+    "sha256": "2519f13a7e2eabcd5912b2e9315a0b08a19a853ead65c567f9d7f766389ac144",
+    "url": "https://arxiv.org/src/1404.0165v2"
+  },
+  "title": "Sets of bounded discrepancy for multi-dimensional irrational rotation",
+  "version": 2
+}

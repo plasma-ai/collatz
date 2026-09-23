@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Shalom Eliahou",
+    "Jean-Louis Verger-Gaugry"
+  ],
+  "category": "math.NT",
+  "date": "2025-04-18",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 214804,
+    "files": 1,
+    "sha256": "26520bec519f262fea95632b98e2016af05afc72c3b11aa2de6bb64d81080ed7",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2504.13716v1"
+  },
+  "id": "2504.13716",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 170744,
+    "previous": [],
+    "sha256": "578449b0619900cbb2f2cac97191811da848024f104f938ae258fff9ebc40a84",
+    "url": "https://arxiv.org/pdf/2504.13716v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2504.13716v1 [math.NT] 18 Apr 2025",
+  "tex": {
+    "archive": {
+      "bytes": 8239,
+      "name": "arXiv-2504.13716v1.tar.gz",
+      "sha256": "59ff35a4e1d5709e328f6e6fc058bc74eaf48a10715b803e438581b9944bcfd1"
+    },
+    "bytes": 23764,
+    "files": 2,
+    "sha256": "5366b01e26738e3a9072dfaf4f8d939e1b2dad672450e59092f15780187d00d1",
+    "url": "https://arxiv.org/src/2504.13716v1"
+  },
+  "title": "The number system in rational base $3/2$ and the $3x+1$ problem",
+  "version": 1
+}

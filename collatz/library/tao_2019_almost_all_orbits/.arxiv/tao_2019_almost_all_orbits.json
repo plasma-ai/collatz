@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Terence Tao"
+  ],
+  "category": "math.PR",
+  "date": "2026-07-16",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 3224252,
+    "files": 5,
+    "sha256": "b1cc79e6641c1e8df8e53d279a7c2eea619ca5894cd5f95562a24812a572ce78",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1909.03562v7"
+  },
+  "id": "1909.03562",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 1774306,
+    "previous": [],
+    "sha256": "62cf49d4d8e8e681c7a4738ebaf56f3dbb7b67de95f37ccbac6e428ef3fc394e",
+    "url": "https://arxiv.org/pdf/1909.03562v7"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1909.03562v7 [math.PR] 16 Jul 2026",
+  "tex": {
+    "archive": {
+      "bytes": 1226861,
+      "name": "arXiv-1909.03562v7.tar.gz",
+      "sha256": "ba81acd6254838251f1ee585256a6f9f223cdc9c73bed0a3c4fd25782d0124ad"
+    },
+    "bytes": 1824490,
+    "files": 6,
+    "sha256": "865f51499fb2ef0063e7ef4846f7e2dccbcf120fe0367a62978455d929971acb",
+    "url": "https://arxiv.org/src/1909.03562v7"
+  },
+  "title": "Almost all orbits of the Collatz map attain almost bounded values",
+  "version": 7
+}

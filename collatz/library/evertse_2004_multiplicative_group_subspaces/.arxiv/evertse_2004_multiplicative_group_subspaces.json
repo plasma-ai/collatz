@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Jan-Hendrik Evertse"
+  ],
+  "category": "math.NT",
+  "date": "2003-12-11",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 248603,
+    "files": 1,
+    "sha256": "5d421a732e2a23a6c62874048aec725a35f72e3e1fbefc6284c92c4ee77ce061",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0312235v1"
+  },
+  "id": "math/0312235",
+  "license": "",
+  "pdf": {
+    "bytes": 172344,
+    "previous": [],
+    "sha256": "faff4f8864c9a045a5abb3048818c6d282276564e5430f2fb62c703de061b827",
+    "url": "https://arxiv.org/pdf/math/0312235v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0312235v1 [math.NT] 11 Dec 2003",
+  "tex": {
+    "archive": {
+      "bytes": 9111,
+      "name": "arXiv-math0312235v1.gz",
+      "sha256": "554cffc9e86129ff0384eef4bad6a15159c0d6e6f8ff39b3de6c075862edf781"
+    },
+    "bytes": 29193,
+    "files": 1,
+    "sha256": "b05cdae9bfc299cbfb467adfd0d19cfffd66f41f23c825cc181cb9c0c4f65506",
+    "url": "https://arxiv.org/src/math/0312235v1"
+  },
+  "title": "Linear equations with unknowns from a multiplicative group whose solutions lie in a small number of subspaces",
+  "version": 1
+}

@@ -1,0 +1,72 @@
+\begin{thebibliography}{10}
+
+\bibitem{boshernitzan2009continued}
+M.~Boshernitzan and D.~Ralston.
+\newblock Continued fractions and heavy sequences.
+\newblock {\em Proceedings of the American Mathematical Society},
+  137(10):3177--3185, 2009.
+
+\bibitem{dupain1977intervalles}
+Y.~Dupain.
+\newblock Intervalles a restes major{\'e}s pour la suite.
+\newblock {\em Acta Mathematica Academiae Scientiarum Hungaricae},
+  29(3-4):289--303, 1977.
+
+\bibitem{dupain1980one}
+Y.~Dupain and V.~T~S{\'o}s.
+\newblock On the one-sided boundedness of discrepancy-function of the sequence
+  \{n$\alpha$\}.
+\newblock {\em Acta Arithmetica}, 37:363--374, 1980.
+
+\bibitem{furstenberg1973prime}
+H.~Furstenberg, H.~Keynes, and L.~Shapiro.
+\newblock Prime flows in topological dynamics.
+\newblock {\em Israel Journal of Mathematics}, 14(1):26--38, 1973.
+
+\bibitem{good1941fractional}
+I.~J. Good.
+\newblock The fractional dimensional theory of continued fractions.
+\newblock In {\em Mathematical Proceedings of the Cambridge Philosophical
+  Society}, volume~37, pages 199--228. Cambridge University Press, 1941.
+
+\bibitem{halasz1976remarks}
+G.~Hal{\'a}sz.
+\newblock Remarks on the remainder in {B}irkhoff's ergodic theorem.
+\newblock {\em Acta Mathematica Academiae Scientiarum Hungarica},
+  28(3-4):389--395, 1976.
+
+\bibitem{hecke1922analytische}
+E.~Hecke.
+\newblock {\"U}ber analytische {F}unktionen und die {V}erteilung von {Z}ahlen
+  mod. eins.
+\newblock In {\em Abhandlungen aus dem Mathematischen Seminar der
+  Universit{\"a}t Hamburg}, volume~1, pages 54--76. Springer, 1922.
+
+\bibitem{kesten1966conjecture}
+H.~Kesten.
+\newblock On a conjecture of {E}rd{\"o}s and {S}z{\"u}sz related to uniform
+  distribution mod 1.
+\newblock {\em Acta Arithmetica}, 12:193--212, 1966.
+
+\bibitem{khinchin1963continued}
+A.~I. Khinchin.
+\newblock {\em Continued fractions}, volume 525.
+\newblock P. Noordhoff, 1963.
+
+\bibitem{ostrowski1922bemerkungen}
+A.~Ostrowski.
+\newblock Bemerkungen zur {T}heorie der diophantischen {A}pproximationen.
+\newblock In {\em Abhandlungen aus dem Mathematischen Seminar der
+  Universit{\"a}t Hamburg}, volume~1, pages 77--98. Springer, 1922.
+
+\bibitem{roccadas2011local}
+L.~Ro{\c{c}}adas and J.~Schoi{\ss}engeier.
+\newblock On the local discrepancy of (n$\alpha$)-sequences.
+\newblock {\em Journal of Number Theory}, 131(8):1492--1497, 2011.
+
+\bibitem{sosvera1976}
+V.~T~S{\'o}s.
+\newblock On the discrepancy of the sequence \{n$\alpha$\}.
+\newblock {\em Coll. Math. Soc. J. Bolyai}, 13:359--367, 01 1976.
+
+\end{thebibliography}

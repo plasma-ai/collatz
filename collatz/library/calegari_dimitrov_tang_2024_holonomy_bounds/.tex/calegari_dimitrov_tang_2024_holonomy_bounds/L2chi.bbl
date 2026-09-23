@@ -1,0 +1,967 @@
+\renewcommand{\MR}[1]{}
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{BGMN05}
+
+\bibitem[AB95]{AbbesBouche}
+Ahmad Abbes and Thierry Bouche, \emph{Th\'{e}or\`eme de {H}ilbert-{S}amuel
+  ``arithm\'{e}tique''}, Ann. Inst. Fourier (Grenoble) \textbf{45} (1995),
+  no.~2, 375--401. \MR{1343555}
+
+\bibitem[AB97]{AndreBaldassari}
+Yves Andr\'e and Francesco Baldassarri, \emph{Geometric theory of
+  {$G$}-functions}, Arithmetic geometry ({C}ortona, 1994), Sympos. Math., vol.
+  XXXVII, Cambridge Univ. Press, Cambridge, 1997, pp.~1--22. \MR{1472489}
+
+\bibitem[Ada87]{Adams}
+Colin~C. Adams, \emph{The noncompact hyperbolic {$3$}-manifold of minimal
+  volume}, Proc. Amer. Math. Soc. \textbf{100} (1987), no.~4, 601--606.
+  \MR{894423}
+
+\bibitem[Ami75]{Amice}
+Yvette Amice, \emph{Les nombres {$p$}-adiques}, Collection SUP: ``Le
+  Math\'{e}maticien'', vol.~14, Presses Universitaires de France, Paris, 1975,
+  Pr\'{e}face de Ch. Pisot. \MR{0447195}
+
+\bibitem[And89]{AndreG}
+Yves Andr\'{e}, \emph{{$G$}-{F}unctions and {G}eometry}, Aspects of
+  Mathematics, no. E13, Friedr. Vieweg Sohn, Braunschweig, 1989. \MR{0990016}
+
+\bibitem[And96]{AndreGtranscendence}
+\bysame, \emph{{$G$}-fonctions et transcendance}, J. Reine Angew. Math.
+  \textbf{476} (1996), 95--125. \MR{1401697}
+
+\bibitem[And00a]{AndreGevreyI}
+\bysame, \emph{S\'{e}ries {G}evrey de type arithm\'{e}tique. {I}.
+  {T}h\'{e}or\`emes de puret\'{e} et de dualit\'{e}}, Ann. of Math. (2)
+  \textbf{151} (2000), no.~2, 705--740. \MR{1765707}
+
+\bibitem[And00b]{AndreGevreyII}
+\bysame, \emph{S\'{e}ries {G}evrey de type arithm\'{e}tique. {II}.
+  {T}ranscendance sans transcendance}, Ann. of Math. (2) \textbf{151} (2000),
+  no.~2, 741--756. \MR{1765708}
+
+\bibitem[And04]{Andre}
+\bysame, \emph{Sur la conjecture des {$p$}-courbures de {G}rothendieck--{K}atz
+  et un probl\`eme de {D}work}, Geometric Aspects of Dwork Theory, vol. I, de
+  Gruyter, Berlin, 2004, pp.~55--112. \MR{2023288}
+
+\bibitem[Ang19]{Angelesco}
+Aurel Angelesco, \emph{Sur deux extensions des fractions continues
+  alg\'ebriques}, {Comptes Rendues Hebdomadaires des S\'eances de l'Acad\'emie
+  des Sciences} \textbf{18} (1919), 262--263.
+
+\bibitem[Ape79]{AperyHistoric}
+Roger Apery, \emph{Irrationalit\'e de $\zeta 2$ et $\zeta 3$}, Ast\'{e}risque
+  (1979), no.~61, 11--13, Luminy Conference on Arithmetic. \MR{3363457}
+
+\bibitem[AR79]{AlladiRobinsonTwo}
+Krishna Alladi and Michael~L. Robinson, \emph{On certain irrational values of
+  the logarithm}, Number theory, {C}arbondale 1979 ({P}roc. {S}outhern
+  {I}llinois {C}onf., {S}outhern {I}llinois {U}niv., {C}arbondale, {I}ll.,
+  1979), Lecture Notes in Math., vol. 751, Springer, Berlin, 1979, pp.~1--9.
+  \MR{564919}
+
+\bibitem[AR80]{AlladiRobinson}
+\bysame, \emph{Legendre polynomials and irrationality}, J. Reine Angew. Math.
+  \textbf{318} (1980), 137--155. \MR{579389}
+
+\bibitem[AZ90]{AZ}
+Gert Almkvist and Doron Zeilberger, \emph{The method of differentiating under
+  the integral sign}, J. Symbolic Comput. \textbf{10} (1990), no.~6, 571--591.
+  \MR{1087980}
+
+\bibitem[Bak64]{BakerCube}
+Alan Baker, \emph{Rational approximations to {$\root 3\of 2$} and other
+  algebraic numbers}, Quart. J. Math. Oxford Ser. (2) \textbf{15} (1964),
+  375--383. \MR{171750}
+
+\bibitem[Bak22]{Baker}
+\bysame, \emph{Transcendental number theory}, Cambridge Mathematical Library,
+  Cambridge University Press, Cambridge, 2022, With an introduction by David
+  Masser, Reprint of the 1975 original. \MR{4404726}
+
+\bibitem[BB85]{BertrandBeukers}
+Daniel Bertrand and Frits Beukers, \emph{\'{E}quations diff\'{e}rentielles
+  lin\'{e}aires et majorations de multiplicit\'{e}s}, Ann. Sci. \'{E}cole Norm.
+  Sup. (4) \textbf{18} (1985), no.~1, 181--192. \MR{803199}
+
+\bibitem[BB98]{BorweinPiAGM}
+Jonathan~M. Borwein and Peter~B. Borwein, \emph{Pi and the {AGM}}, Canadian
+  Mathematical Society Series of Monographs and Advanced Texts, vol.~4, John
+  Wiley \& Sons, Inc., New York, 1998, A study in analytic number theory and
+  computational complexity, Reprint of the 1987 original, A Wiley-Interscience
+  Publication. \MR{1641658}
+
+\bibitem[BBR90]{BezivinRobbaAMM}
+Frits Beukers, Jean-Paul B\'{e}zivin, and Philippe Robba, \emph{An alternative
+  proof of the {L}indemann-{W}eierstrass theorem}, Amer. Math. Monthly
+  \textbf{97} (1990), no.~3, 193--197. \MR{1048429}
+
+\bibitem[BC97a]{BombieriCohenGm}
+Enrico Bombieri and Paula~B. Cohen, \emph{Effective {D}iophantine approximation
+  on {$\bold{G}_m$}. {II}}, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4)
+  \textbf{24} (1997), no.~2, 205--225. \MR{1487954}
+
+\bibitem[BC97b]{BombieriCohenPade}
+\bysame, \emph{Siegel's lemma, {P}ad\'{e} approximations and {J}acobians}, Ann.
+  Scuola Norm. Sup. Pisa Cl. Sci. (4) \textbf{25} (1997), no.~1-2, 155--178,
+  With an appendix by Umberto Zannier, Dedicated to Ennio De Giorgi.
+  \MR{1655513}
+
+\bibitem[BC22]{BostCharles}
+Jean-Beno\^{i}t Bost and Fran\c{c}ois Charles, \emph{Projective and
+  formal-analytic arithmetic surfaces}, 2022,
+  \url{https://arxiv.org/abs/2206.14242v2}.
+
+\bibitem[BCY04]{BertrandChirskiiYebbou}
+Daniel Bertrand, Vladimir Chirskii, and Johan Yebbou, \emph{Effective estimates
+  for global relations on {E}uler-type series}, Ann. Fac. Sci. Toulouse Math.
+  (6) \textbf{13} (2004), no.~2, 241--260. \MR{2126743}
+
+\bibitem[Ber99]{BertrandExpAndre}
+Daniel Bertrand, \emph{On {A}ndr\'{e}'s proof of the {S}iegel--{S}hidlovsky
+  theorem}, Colloque {F}ranco-{J}aponais: {T}h\'{e}orie des {N}ombres
+  {T}ranscendants ({T}okyo, 1998), Sem. Math. Sci., vol.~27, Keio Univ.,
+  Yokohama, 1999, pp.~51--63. \MR{1726524}
+
+\bibitem[Ber12]{Bertrand}
+\bysame, \emph{Le th\'{e}or\`eme de {S}iegel--{S}hidlovsky revisit\'{e}},
+  Number theory, analysis and geometry, Springer, New York, 2012, pp.~51--67.
+  \MR{2867911}
+
+\bibitem[Beu79]{BeukersIntegral}
+Frits Beukers, \emph{A note on the irrationality of {$\zeta (2)$} and {$\zeta
+  (3)$}}, Bull. London Math. Soc. \textbf{11} (1979), no.~3, 268--272.
+  \MR{554391}
+
+\bibitem[Beu81]{BeukersPade}
+\bysame, \emph{Pad\'e-approximations in number theory}, Pad\'e{} approximation
+  and its applications, {A}msterdam 1980 ({A}msterdam, 1980), Lecture Notes in
+  Math., vol. 888, Springer, Berlin-New York, 1981, pp.~90--99. \MR{649087}
+
+\bibitem[Beu84]{BeukersPolylogs}
+\bysame, \emph{The values of polylogarithms}, Topics in classical number
+  theory, {V}ol. {I}, {II} ({B}udapest, 1981), Colloq. Math. Soc. J\'anos
+  Bolyai, vol.~34, North-Holland, Amsterdam, 1984, pp.~219--228. \MR{781140}
+
+\bibitem[Beu87]{Beukers}
+\bysame, \emph{Irrationality proofs using modular forms}, Ast\'{e}risque
+  (1987), no.~147-148, 271--283, 345, Journ\'{e}es arithm\'{e}tiques de
+  Besan\c{c}on (Besan\c{c}on, 1985). \MR{891433}
+
+\bibitem[Beu06]{BeukersFreeness}
+\bysame, \emph{A refined version of the {S}iegel--{S}hidlovskii theorem}, Ann.
+  of Math. (2) \textbf{163} (2006), no.~1, 369--379. \MR{2195138}
+
+\bibitem[BG06]{BombieriGubler}
+Enrico Bombieri and Walter Gubler, \emph{Heights in {D}iophantine {G}eometry},
+  Cambridge New Mathematical Monographs, no.~4, Cambridge University Press,
+  2006. \MR{2216774}
+
+\bibitem[BGMN05]{StochasticLp}
+Franck Barthe, Olivier Gu\'{e}don, Shahar Mendelson, and Assaf Naor, \emph{A
+  probabilistic approach to the geometry of the {$l^n_p$}-ball}, Ann. Probab.
+  \textbf{33} (2005), no.~2, 480--513. \MR{2123199}
+
+\bibitem[BGS94]{BostGilletSoule}
+Jean-Beno\^{\i}t Bost, Henri Gillet, and Christophe Soul\'{e}, \emph{Heights of
+  projective varieties and positive {G}reen forms}, J. Amer. Math. Soc.
+  \textbf{7} (1994), no.~4, 903--1027. \MR{1260106}
+
+\bibitem[Bin16]{Binyamini}
+Gal Binyamini, \emph{Multiplicity estimates: a {M}orse-theoretic approach},
+  Duke Math. J. \textbf{165} (2016), no.~1, 95--128. \MR{3450743}
+
+\bibitem[BLM13]{BoucheronLugosiMassart}
+St\'{e}phane Boucheron, G\'{a}bor Lugosi, and Pascal Massart,
+  \emph{Concentration inequalities}, Oxford University Press, Oxford, 2013, A
+  nonasymptotic theory of independence, With a foreword by Michel Ledoux.
+  \MR{3185193}
+
+\bibitem[BM80]{BrownawellMasser}
+W.~Dale Brownawell and David~W. Masser, \emph{Multiplicity estimates for
+  analytic functions. {II}}, Duke Math. J. \textbf{47} (1980), no.~2, 273--295.
+  \MR{575898}
+
+\bibitem[BM83]{BombieriMueller}
+Enrico Bombieri and Julia Mueller, \emph{On effective measures of irrationality
+  for {$\root r\of{a/b}$} and related numbers}, J. Reine Angew. Math.
+  \textbf{342} (1983), 173--196. \MR{703487}
+
+\bibitem[Bom81]{BombieriG}
+Enrico Bombieri, \emph{On {$G$}-functions}, Recent progress in analytic number
+  theory, {V}ol. 2 ({D}urham, 1979), Academic Press, London-New York, 1981,
+  pp.~1--67. \MR{637359}
+
+\bibitem[Bom82]{BombieriDyson}
+\bysame, \emph{On the {T}hue--{S}iegel--{D}yson theorem}, Acta Math.
+  \textbf{148} (1982), 255--296. \MR{666113}
+
+\bibitem[Bom83]{BombieriWeildec}
+\bysame, \emph{On {W}eil's ``th\'eor\`eme de d\'ecomposition''}, Amer. J. Math.
+  \textbf{105} (1983), no.~2, 295--308. \MR{701562}
+
+\bibitem[Bom93]{BombieriGm}
+\bysame, \emph{Effective {D}iophantine approximation on {${\bf G}_m$}}, Ann.
+  Scuola Norm. Sup. Pisa Cl. Sci. (4) \textbf{20} (1993), no.~1, 61--89.
+  \MR{1215999}
+
+\bibitem[Bor14]{Borel}
+\'Emile Borel, \emph{Introduction g\'eom\'etrique \`a quelques th\'eories
+  physiques}, 1914.
+
+\bibitem[Bos99]{BostL21}
+Jean-Beno\^{\i}t Bost, \emph{Potential theory and {L}efschetz theorems for
+  arithmetic surfaces}, Ann. Sci. \'{E}cole Norm. Sup. (4) \textbf{32} (1999),
+  no.~2, 241--312. \MR{1681810}
+
+\bibitem[Bos01]{BostFoliations}
+\bysame, \emph{Algebraic leaves of algebraic foliations over number fields},
+  Publ. Math. Inst. Hautes \'{E}tudes Sci. (2001), no.~93, 161--221.
+  \MR{1863738}
+
+\bibitem[Bos04]{BostGerms}
+\bysame, \emph{Germs of analytic varieties in algebraic varieties: canonical
+  metrics and arithmetic algebraization theorems}, Geometric aspects of {D}work
+  theory. {V}ol. {I}, Walter de Gruyter, Berlin, 2004, pp.~371--418.
+  \MR{2023294}
+
+\bibitem[Bos20]{BostBook}
+\bysame, \emph{Theta invariants of {E}uclidean lattices and
+  infinite-dimensional {H}ermitian vector bundles over arithmetic curves},
+  Progress in Mathematics, vol. 334, Birkh\"{a}user/Springer, 2020.
+  \MR{4180991}
+
+\bibitem[Boy98]{BoydMahlerSurvey}
+David~W. Boyd, \emph{Mahler's measure and special values of {$L$}-functions},
+  Experiment. Math. \textbf{7} (1998), no.~1, 37--82. \MR{1618282}
+
+\bibitem[BR89]{BR}
+Jean-Paul B\'ezivin and Philippe Robba, \emph{A new {$p$}-adic method for
+  proving irrationality and transcendence results}, Ann. of Math. (2)
+  \textbf{129} (1989), no.~1, 151--160. \MR{979603}
+
+\bibitem[BR01]{BallRivoal}
+Keith Ball and Tanguy Rivoal, \emph{Irrationalit\'{e} d'une infinit\'{e} de
+  valeurs de la fonction z\^{e}ta aux entiers impairs}, Invent. Math.
+  \textbf{146} (2001), no.~1, 193--207. \MR{1859021}
+
+\bibitem[BV89]{BismutVasserot}
+Jean-Michel Bismut and \'{E}ric Vasserot, \emph{The asymptotics of the
+  {R}ay--{S}inger analytic torsion associated with high powers of a positive
+  line bundle}, Comm. Math. Phys. \textbf{125} (1989), no.~2, 355--367.
+  \MR{1016875}
+
+\bibitem[BZ19]{magnetic}
+David Broadhurst and Wadim Zudilin, \emph{A magnetic double integral}, J. Aust.
+  Math. Soc. \textbf{107} (2019), no.~1, 9--25. \MR{3978030}
+
+\bibitem[BZ20]{BrunaultZudilin}
+Fran\c{c}ois Brunault and Wadim Zudilin, \emph{Many variations of {M}ahler
+  measures---a lasting symphony}, Australian Mathematical Society Lecture
+  Series, vol.~28, Cambridge University Press, Cambridge, 2020. \MR{4382435}
+
+\bibitem[BZ22]{BrownZudilin}
+Francis Brown and Wadim Zudilin, \emph{On cellular rational approximations to
+  $\zeta(5)$}, 2022, \url{https://arxiv.org/abs/2210.03391v2}.
+
+\bibitem[Car54]{Caratheodory}
+Constantin Carath\'eodory, \emph{Theory of {F}unctions of a {C}omplex
+  {V}ariable. {V}ol. 2}, Chelsea Publishing Co., New York, 1954, Translated by
+  F. Steinhardt. \MR{0064861}
+
+\bibitem[Cat82]{Catalan}
+Eug\`ene~Charles Catalan, \emph{Recherches sur la constante~{$G$}, et sur les
+  int\'egrales eul\'eriennes}, M\'emoires de l'Acad\'emie Imp\'eriale des
+  Sciences de St. P\'etersbourg \textbf{Tome XXXI} (1882), 55 p.
+
+\bibitem[CC83]{Chudnovsky4}
+David~V. Chudnovsky and Gregory~V. Chudnovsky, \emph{Rational approximations to
+  solutions of linear differential equations}, Proc. Nat. Acad. Sci. U.S.A.
+  \textbf{80} (1983), no.~16, 5158--5162. \MR{714302}
+
+\bibitem[CC85a]{ChudnovskyG}
+\bysame, \emph{Applications of {P}ad\'{e} approximations to {D}iophantine
+  inequalities in values of {$G$}-functions}, Number theory ({N}ew {Y}ork,
+  1983--84), Lecture Notes in Math., vol. 1135, Springer, Berlin, 1985,
+  pp.~9--51. \MR{803349}
+
+\bibitem[CC85b]{ChudnovskyAlg}
+\bysame, \emph{Applications of {P}ad{\'e} approximations to the {G}rothendieck
+  conjecture on linear differential equations}, Number theory ({N}ew {Y}ork,
+  1983--84), Lecture Notes in Math., vol. 1135, Springer, Berlin, 1985,
+  pp.~52--100. \MR{803350}
+
+\bibitem[CC85c]{ChudnovskyIso}
+\bysame, \emph{Pad{\'e} approximations and {D}iophantine geometry}, Proc. Nat.
+  Acad. Sci. U.S.A. \textbf{82} (1985), no.~8, 2212--2216. \MR{788857}
+
+\bibitem[CDT21]{UDC}
+Frank Calegari, Vesselin Dimitrov, and Yunqing Tang, \emph{The unbounded
+  denominators conjecture}, 2021, \url{https://arxiv.org/abs/2109.09040}.
+
+\bibitem[CDT24]{zeta5}
+\bysame, \emph{Arithmetic holonomy bounds and the irrationality of the $2$-adic
+  $\zeta(5)$}, 2024.
+
+\bibitem[Che09]{Chen}
+Huayi Chen, \emph{Maximal slope of tensor product of {H}ermitian vector
+  bundles}, J. Algebraic Geom. \textbf{18} (2009), no.~3, 575--603.
+  \MR{2496458}
+
+\bibitem[Chu79]{ChudnovskyHermite}
+Gregory~V. Chudnovsky, \emph{Formules d'{H}ermite pour les approximants de
+  {P}ad\'{e} de logarithmes et de fonctions bin\^{o}mes, et mesures
+  d'irrationalit\'{e}}, C. R. Acad. Sci. Paris S\'{e}r. A-B \textbf{288}
+  (1979), no.~21, A965--A967. \MR{540368}
+
+\bibitem[Chu80]{ChudnovskyShidlovsky}
+\bysame, \emph{Rational and {P}ad\'{e} approximations to solutions of linear
+  differential equations and the monodromy theory}, Complex analysis,
+  microlocal calculus and relativistic quantum theory ({P}roc. {I}nternat.
+  {C}olloq., {C}entre {P}hys., {L}es {H}ouches, 1979), Lecture Notes in Phys.,
+  vol. 126, Springer, Berlin-New York, 1980, pp.~136--169. \MR{579747}
+
+\bibitem[Chu83a]{ChudnovskyExt}
+\bysame, \emph{Number theoretic applications of polynomials with rational
+  coefficients defined by extremality conditions}, Arithmetic and geometry,
+  {V}ol. {I}, Progr. Math., vol.~35, Birkh\"{a}user Boston, Boston, MA, 1983,
+  pp.~61--105. \MR{717590}
+
+\bibitem[Chu83b]{ChudnovskyThueSiegel}
+\bysame, \emph{On the method of {T}hue--{S}iegel}, Ann. of Math. (2)
+  \textbf{117} (1983), no.~2, 325--382. \MR{690849}
+
+\bibitem[Chu05]{Chu}
+Wenchang Chu, \emph{Harmonic number identities and {H}ermite--{P}ad\'{e}
+  approximations to the logarithm function}, J. Approx. Theory \textbf{137}
+  (2005), no.~1, 42--56. \MR{2179622}
+
+\bibitem[Coh78]{CohenApery}
+Henri Cohen, \emph{D\'emonstration de l'irrationalit\'e de~$\zeta(3)$
+  (d'apr\`es {R}. {A}p\'ery)}, S\'eminaire de th\'eorie des nombres de Grenoble
+  \textbf{6} (1977--78), VI.1--9.
+
+\bibitem[Coo12]{Cooper}
+Shaun Cooper, \emph{Sporadic sequences, modular forms and new series for
+  {$1/\pi$}}, Ramanujan J. \textbf{29} (2012), no.~1-3, 163--183. \MR{2994096}
+
+\bibitem[D{\`e}b85]{DebesBombieri}
+Pierre D{\`e}bes, \emph{Quelques remarques sur un article de {B}ombieri
+  concernant le th\'eor\`eme de d\'ecomposition de {W}eil}, Amer. J. Math.
+  \textbf{107} (1985), no.~1, 39--44. \MR{778088}
+
+\bibitem[D{\`e}b86]{DebesG}
+\bysame, \emph{{$G$}-fonctions et th\'{e}or\`eme d'irreductibilit\'{e} de
+  {H}ilbert}, Acta Arith. \textbf{47} (1986), no.~4, 371--402. \MR{884733}
+
+\bibitem[Den50]{Deny}
+Jacques Deny, \emph{Les potentiels d'\'{e}nergie finie}, Acta Math. \textbf{82}
+  (1950), 107--183. \MR{36371}
+
+\bibitem[DF87]{DiaconisFreedman}
+Persi Diaconis and David Freedman, \emph{A dozen de {F}inetti-style results in
+  search of a theory}, Ann. Inst. H. Poincar\'{e} Probab. Statist. \textbf{23}
+  (1987), no.~2, 397--423. \MR{898502}
+
+\bibitem[DGS94]{Dwork}
+Bernard Dwork, Giovanni Gerotto, and Francis~J. Sullivan, \emph{An introduction
+  to {$G$}-functions}, Annals of Mathematics Studies, vol. 133, Princeton
+  University Press, Princeton, NJ, 1994. \MR{1274045}
+
+\bibitem[DHKK22]{DavidHirataKohnoKawashima}
+Sinnou David, Noriko Hirata-Kohno, and Makoto Kawashima, \emph{Linear forms in
+  polylogarithms}, Ann. Sc. Norm. Super. Pisa Cl. Sci. \textbf{XXIII} (2022),
+  no.~5, 1447--1490.
+
+\bibitem[Dir37]{Dirichlet}
+Peter Gustav~Lejeune Dirichlet, \emph{Beweis des {S}atzes, dass jede
+  unbegrenzte arithmetische {P}rogression, deren erstes {G}lied und {D}ifferenz
+  ganze {Z}ahlen ohne gemeinschaftlichen {F}actor sind, unendlich viele
+  {P}rimzahlen enth\"{a}lt}, 1837.
+
+\bibitem[dlVP49]{dVP}
+Charles-Jean de~la Vall\'ee-Poussin, \emph{Le potentiel logarithmique ---
+  balayage et repr\'esentation conforme}, 1949.
+
+\bibitem[DT97]{DrmotaTichy}
+Michael Drmota and Robert~F. Tichy, \emph{Sequences, discrepancies and
+  applications}, Lecture Notes in Mathematics, vol. 1651, Springer-Verlag,
+  Berlin, 1997. \MR{0470456}
+
+\bibitem[DV01]{diVizio}
+Lucia Di~Vizio, \emph{Sur la th\'eorie g\'eom\'etrique des {$G$}-fonctions.
+  {L}e th\'eor\`eme de {C}hudnovsky \`a{} plusieurs variables}, Math. Ann.
+  \textbf{319} (2001), no.~1, 181--213. \MR{1812823}
+
+\bibitem[Dwo99]{DworkDiff}
+Bernard~M. Dwork, \emph{On the size of differential modules}, Duke Math. J.
+  \textbf{96} (1999), no.~2, 225--239. \MR{1666546}
+
+\bibitem[Dys47]{Dyson}
+Freeman~John Dyson, \emph{The approximation to algebraic numbers by rationals},
+  Acta Math. \textbf{79} (1947), 225--240. \MR{23854}
+
+\bibitem[DZ14]{DaugetZudilin}
+Simon Dauguet and Wadim Zudilin, \emph{On simultaneous diophantine
+  approximations to {$\zeta(2)$} and {$\zeta(3)$}}, J. Number Theory
+  \textbf{145} (2014), 362--387. \MR{3253310}
+
+\bibitem[Ell06]{Ellis}
+Richard~S. Ellis, \emph{Entropy, large deviations, and statistical mechanics},
+  Classics in Mathematics, Springer-Verlag, Berlin, 2006, Reprint of the 1985
+  original. \MR{2189669}
+
+\bibitem[Eul35]{Euler}
+Leonhard Euler, \emph{De summis serierum reciprocarum}, 1735.
+
+\bibitem[Fis04]{FischlerApery}
+St{\'e}phane Fischler, \emph{Irrationalit\'e{} de valeurs de z\^eta (d'apr\`es
+  {A}p\'ery, {R}ivoal, {$\dots$})}, Ast\'erisque (2004), no.~294, vii, 27--62.
+  \MR{2111638}
+
+\bibitem[FPLL11a]{PrietoLagomasino}
+Ulises Fidalgo~Prieto and Guillermo~Tom\'as L\'{o}pez-Lagomasino,
+  \emph{Nikishin systems are perfect}, Constructive Approximation \textbf{34}
+  (2011), no.~3, 297--356. \MR{2852293}
+
+\bibitem[FPLL11b]{PrietoLagomasino2}
+\bysame, \emph{Nikishin systems are perfect. {T}he case of unbounded and
+  touching supports}, J. Approx. Theory \textbf{163} (2011), no.~6, 779--811.
+  \MR{2832123}
+
+\bibitem[FR03]{FischlerRivoalPade}
+St{\'e}phane Fischler and Tanguy Rivoal, \emph{Approximants de {P}ad\'{e} et
+  s\'{e}ries hyperg\'{e}om\'{e}triques \'{e}quilibr\'{e}es}, J. Math. Pures
+  Appl. (9) \textbf{82} (2003), no.~10, 1369--1394. \MR{2020926}
+
+\bibitem[FR17]{FischlerRivoal}
+\bysame, \emph{On the denominators of the {T}aylor coefficients of
+  {$G$}-functions}, Kyushu J. Math. \textbf{71} (2017), no.~2, 287--298.
+  \MR{3727222}
+
+\bibitem[FR18]{FischlerRivoalIneq}
+\bysame, \emph{Rational approximation to values of {$G$}-functions, and their
+  expansions in integer bases}, Manuscripta Math. \textbf{155} (2018), no.~3-4,
+  579--595. \MR{3763419}
+
+\bibitem[FR21]{FischlerRivoalO}
+\bysame, \emph{Linear independence of values of {$G$}-functions, {II}: outside
+  the disk of convergence}, Ann. Math. Qu\'e. \textbf{45} (2021), no.~1,
+  53--93. \MR{4229177}
+
+\bibitem[Fug60]{Fuglede}
+Bent Fuglede, \emph{The logarithmic potential in higher dimensions}, Mat.-Fys.
+  Medd. Danske Vid. Selsk. \textbf{33} (1960), no.~1, 14. \MR{125248}
+
+\bibitem[FW94]{FaltingsWustholz}
+Gerd Faltings and Gisbert W\"{u}stholz, \emph{Diophantine approximations on
+  projective spaces}, Invent. Math. \textbf{116} (1994), no.~1-3, 109--138.
+  \MR{1253191}
+
+\bibitem[FW08]{SelbergIntegral}
+Peter~J. Forrester and S.~Ole Warnaar, \emph{The importance of the {S}elberg
+  integral}, Bull. Amer. Math. Soc. (N.S.) \textbf{45} (2008), no.~4, 489--534.
+  \MR{2434345}
+
+\bibitem[Gal74]{Galochkin3}
+Alexander~Ivanovich Galo\v{c}kin, \emph{Lower bounds of polynomials in the
+  values of a certain class of analytic functions}, Mat. Sb. (N.S.)
+  \textbf{95(137)} (1974), 396--417, 471. \MR{357338}
+
+\bibitem[Gal75]{Galochkin1}
+\bysame, \emph{Lower bounds of linear forms of the values of certain
+  {$G$}-functions}, Mat. Zametki \textbf{18} (1975), no.~4, 541--552.
+  \MR{414499}
+
+\bibitem[Gal96]{Galochkin2}
+\bysame, \emph{Lower bounds for linear forms of values of {$G$}-functions},
+  Vestnik Moskov. Univ. Ser. I Mat. Mekh. (1996), no.~3, 23--29, 91, in
+  Russian. \MR{1445270}
+
+\bibitem[Gol69]{Goluzin}
+Gennady~Mikhailovich Goluzin, \emph{Geometric {T}heory of {F}unctions of a
+  {C}omplex {V}ariable}, Translations of Mathematical Monographs, Vol. 26,
+  American Mathematical Society, Providence, R.I., 1969. \MR{0247039}
+
+\bibitem[Gro07]{Gromov}
+Misha Gromov, \emph{Metric structures for {R}iemannian and non-{R}iemannian
+  spaces}, {E}nglish ed., Modern Birkh\"{a}user Classics, Birkh\"{a}user
+  Boston, Inc., Boston, MA, 2007, Based on the 1981 French original, With
+  appendices by M. Katz, P. Pansu and S. Semmes, Translated from the French by
+  Sean Michael Bates. \MR{2307192}
+
+\bibitem[GS92]{GilletSoule}
+Henri Gillet and Christophe Soul\'{e}, \emph{An arithmetic {R}iemann-{R}och
+  theorem}, Invent. Math. \textbf{110} (1992), no.~3, 473--543. \MR{1189489}
+
+\bibitem[Had99]{HadamardProd}
+Jacques Hadamard, \emph{Th\'eor\`eme sur les s\'eries enti\`eres}, Acta Math.
+  \textbf{22} (1899), no.~1, 55--63. \MR{1554900}
+
+\bibitem[Hat93]{HataDilog}
+Masayoshi Hata, \emph{Rational approximations to the dilogarithm}, Trans. Amer.
+  Math. Soc. \textbf{336} (1993), no.~1, 363--387. \MR{1147401}
+
+\bibitem[Hat98]{HataLogsOpp}
+\bysame, \emph{The irrationality of {$\log(1+1/q)\log(1-1/q)$}}, Trans. Amer.
+  Math. Soc. \textbf{350} (1998), no.~6, 2311--2327. \MR{1390038}
+
+\bibitem[Her74]{Hermite}
+Charles Hermite, \emph{Sur la fonction exponentielle}, 1874.
+
+\bibitem[Her93]{Hermite2}
+\bysame, \emph{Sur la g\'en\'eralisation des fractions continues
+  alg\'ebriques}, Annali di Matematica, $2^{\textrm{e}}$ s\'erie, \textbf{XXI}
+  (1893), 289--308, Extrait d'une lettre \`a M. Pincherle.
+
+\bibitem[Her17]{HermiteOeuvres}
+\bysame, \emph{Oeuvres}, 1917.
+
+\bibitem[Hil62]{Hille}
+Einar Hille, \emph{Analytic function theory. {V}ol. {II}}, Introductions to
+  Higher Mathematics, Ginn and Company, Boston, Mass.-New York-Toronto, 1962.
+  \MR{201608}
+
+\bibitem[Hoe63]{Hoeffding}
+Wassily Hoeffding, \emph{Probability inequalities for sums of bounded random
+  variables}, J. Amer. Statist. Assoc. \textbf{58} (1963), 13--30. \MR{144363}
+
+\bibitem[HPHP11]{MR2900448}
+Khodabakhsh\ Hessami~Pilehrood and Tatiana Hessami~Pilehrood, \emph{Bivariate
+  identities for values of the {H}urwitz zeta function and supercongruences},
+  Electron. J. Combin. \textbf{18} (2011), no.~2, Paper 35, 30. \MR{2900448}
+
+\bibitem[Jac59]{Jacobi}
+Carl Gustav~Jacob Jacobi, \emph{Untersuchungen \"{u}ber die
+  {D}ifferentialgleichung der hypergeometrischen {R}eihe}, J. Reine Angew.
+  Math. \textbf{56} (1859), 149--165. \MR{1579090}
+
+\bibitem[Jag64]{Jager}
+Hendrik Jager, \emph{A multidimensional generalization of the {P}ad\'{e} table.
+  {I}--{VI}}, Indag. Math. \textbf{26} (1964), 193--249, Nederl. Akad.
+  Wetensch. Proc. Ser. A {\bf 67}.
+
+\bibitem[Kat72]{katzpcurvature}
+Nicholas~M. Katz, \emph{Algebraic solutions of differential equations
+  ({$p$}-curvature and the {H}odge filtration)}, Invent. Math. \textbf{18}
+  (1972), 1--118. \MR{337959}
+
+\bibitem[Kol59]{Kolchin}
+Ellis~R. Kolchin, \emph{Rational approximation to solutions of algebraic
+  differential equations}, Proc. Amer. Math. Soc. \textbf{10} (1959), 238--244.
+  \MR{107641}
+
+\bibitem[KZ01]{KontsevichZagier}
+Maxim Kontsevich and Don Zagier, \emph{Periods}, Mathematics unlimited---2001
+  and beyond, Springer, Berlin, 2001, pp.~771--808. \MR{1852188}
+
+\bibitem[Lan66]{Lang}
+Serge Lang, \emph{Introduction to transcendental numbers}, Addison-Wesley
+  Publishing Co., Reading, Mass.-London-Don Mills, Ont., 1966. \MR{214547}
+
+\bibitem[Lan72]{Landkof}
+Naum~S. Landkof, \emph{Foundations of modern potential theory}, Die Grundlehren
+  der mathematischen Wissenschaften, vol. Band 180, Springer-Verlag, New
+  York-Heidelberg, 1972, Translated from the Russian by A. P. Doohovskoy.
+  \MR{350027}
+
+\bibitem[Led01]{Ledoux}
+Michel Ledoux, \emph{The concentration of measure phenomenon}, Mathematical
+  Surveys and Monographs, vol.~89, American Mathematical Society, Providence,
+  RI, 2001. \MR{1849347}
+
+\bibitem[Leg94]{Legendre}
+Adrien-Marie Legendre, \emph{{E}l\'{e}ments de {G}\'{e}om\'{e}trie}, 1794.
+
+\bibitem[Lin82]{Lindemann}
+Ferdinand~von Lindemann, \emph{\"{U}ber die {Z}ahl {$\pi$}}, Math. Ann.
+  \textbf{20} (1882), no.~2, 213--225. \MR{1510165}
+
+\bibitem[Lys18]{Lysov}
+Vladimir~Genrikhovich Lysov, \emph{On {D}iophantine approximants for the
+  product of logarithms}, 2018,
+  \url{https://keldysh.ru/papers/2018/prep2018_158.pdf} (in Russian),
+  pp.~1--20.
+
+\bibitem[Mah53]{MahlerPi}
+Kurt Mahler, \emph{On the approximation of {$\pi$}}, Indag. Math. \textbf{15}
+  (1953), 30--42, Nederl. Akad. Wetensch. Proc. Ser. A {\bf 56}. \MR{54660}
+
+\bibitem[Mah68]{MahlerPerfect}
+\bysame, \emph{Perfect systems}, Compositio Math. \textbf{19} (1968), 95--166.
+  \MR{239099}
+
+\bibitem[Mah76]{MahlerBook}
+\bysame, \emph{Lectures on transcendental numbers}, Lecture Notes in
+  Mathematics, vol. Vol. 546, Springer-Verlag, Berlin-New York, 1976.
+  \MR{491533}
+
+\bibitem[Mah19a]{MahlerLindemann}
+\bysame, \emph{Ein {B}eweis der {T}ranszendenz der {$P$}-adischen
+  {E}xponentialfunktion}, Doc. Math. (2019), 325--331, Reprint of the
+  original~1933 paper. \MR{4605009}
+
+\bibitem[Mah19b]{MahlerLog}
+\bysame, \emph{On the approximation of logarithms of algebraic numbers}, Doc.
+  Math. (2019), 527--555, Reprint of the original~1953 paper. \MR{4605020}
+
+\bibitem[Mai06]{Maillet}
+\'Edmond Maillet, \emph{Introduction \`a la th\'eorie des nombres transcendants
+  et des propri\'et\'es arithm\'etiques des fonctions}, 1906.
+
+\bibitem[Mai27]{WMaier}
+Wilhelm Maier, \emph{Potenzreihen irrationalen {G}renzwertes}, J. Reine Angew.
+  Math. \textbf{156} (1927), 93--148. \MR{1581091}
+
+\bibitem[Mas16]{MasserBook}
+David~W. Masser, \emph{Auxiliary polynomials in number theory}, Cambridge
+  Tracts in Mathematics, vol. 207, Cambridge University Press, Cambridge, 2016.
+  \MR{3497545}
+
+\bibitem[Mat97]{Mattner}
+Lutz Mattner, \emph{Strict definiteness of integrals via complete monotonicity
+  of derivatives}, Trans. Amer. Math. Soc. \textbf{349} (1997), no.~8,
+  3321--3342. \MR{1422615}
+
+\bibitem[Mil82]{Milnor2}
+John Milnor, \emph{Hyperbolic geometry: the first 150 years}, Bull. Amer. Math.
+  Soc. (N.S.) \textbf{6} (1982), no.~1, 9--24. \MR{634431}
+
+\bibitem[Mil83]{Milnor1}
+\bysame, \emph{On polylogarithms, {H}urwitz zeta functions, and the {K}ubert
+  identities}, Enseign. Math. (2) \textbf{29} (1983), no.~3-4, 281--322.
+  \MR{719313}
+
+\bibitem[Mil92]{MilmanDvoretzky}
+Vitali Milman, \emph{Dvoretzky's theorem---thirty years later}, Geom. Funct.
+  Anal. \textbf{2} (1992), no.~4, 455--479. \MR{1191569}
+
+\bibitem[MS86]{MilmanSchechtman}
+Vitali Milman and Gideon Schechtman, \emph{Asymptotic theory of
+  finite-dimensional normed spaces}, Lecture Notes in Mathematics, vol. 1200,
+  Springer-Verlag, Berlin, 1986, With an appendix by M. Gromov. \MR{856576}
+
+\bibitem[Nag97]{Nagata2d}
+Makoto Nagata, \emph{Regular singularities in {$G$}-function theory}, Analytic
+  number theory ({K}yoto, 1996), London Math. Soc. Lecture Note Ser., vol. 247,
+  Cambridge Univ. Press, Cambridge, 1997, pp.~321--336. \MR{1694999}
+
+\bibitem[Nai82]{Nair}
+Mohan Nair, \emph{A new method in elementary prime number theory}, J. London
+  Math. Soc. (2) \textbf{25} (1982), no.~3, 385--391. \MR{657495}
+
+\bibitem[Nes88]{Nesterenko2}
+Yuri~V. Nesterenko, \emph{Estimates for the number of zeros of certain
+  functions}, New advances in transcendence theory ({D}urham, 1986), Cambridge
+  Univ. Press, Cambridge, 1988, pp.~263--269. \MR{972005}
+
+\bibitem[Nes96]{NesterenkoThm}
+\bysame, \emph{Modular functions and transcendence questions}, Mat. Sb.
+  \textbf{187} (1996), no.~9, 65--96. \MR{1422383}
+
+\bibitem[Nes08]{NesterenkoPadic}
+\bysame, \emph{Algebraic independence of {$p$}-adic numbers}, Izv. Ross. Akad.
+  Nauk Ser. Mat. \textbf{72} (2008), no.~3, 159--174. \MR{2432756}
+
+\bibitem[Nes16]{Nesterenko}
+\bysame, \emph{On {C}atalan's constant}, Trudy Mat. Inst. Steklova \textbf{292}
+  (2016), no.~Algebra, Geometriya i Teoriya Chisel, 159--176. \MR{3628459}
+
+\bibitem[Nes19]{NesterenkoMahler}
+\bysame, \emph{Mahler and transcendence: {E}ffective constructions in
+  transcendental number theory}, Doc. Math. (2019), 123--148. \MR{4604999}
+
+\bibitem[Nev70]{Nevanlinna}
+Rolf Nevanlinna, \emph{Analytic {F}unctions}, Die Grundlehren der
+  mathematischen Wissenschaften, Springer-Verlag, New York-Berlin, 1970.
+  \MR{0164038}
+
+\bibitem[Nie09]{Nielsen}
+Niels Nielsen, \emph{Der eulersche dilogarithmus und seine verallgemeinerungen:
+  Eine monographie}, Nova Acta Leop. \textbf{90} (1909), 121--212.
+
+\bibitem[Nik80]{Nikishin}
+Evgeny~Mikhailovich Niki\v{s}in, \emph{Simultaneous {P}ad\'{e} approximants},
+  Mat. Sb. (N.S.) \textbf{113(155)} (1980), no.~4(12), 499--519, 637.
+  \MR{602272}
+
+\bibitem[NP01]{NesterenkoPhilippon}
+Yuri~V. Nesterenko and Patrice Philippon (eds.), \emph{Introduction to
+  algebraic independence theory}, Lecture Notes in Mathematics, vol. 1752,
+  Springer-Verlag, Berlin, 2001, With contributions from F. Amoroso, D.
+  Bertrand, W. D. Brownawell, G. Diaz, M. Laurent, Yuri V. Nesterenko, K.
+  Nishioka, Patrice Philippon, G. R\'{e}mond, D. Roy and M. Waldschmidt.
+  \MR{1837822}
+
+\bibitem[NS91]{NikishinSorokin}
+Evgeny~Mikhailovich Niki\v{s}in and Vladimir~Nikolaevich Sorokin,
+  \emph{Rational approximations and orthogonality}, Translations of
+  Mathematical Monographs, vol.~92, American Mathematical Society, Providence,
+  RI, 1991, Translated from the Russian by Ralph P. Boas. \MR{1130396}
+
+\bibitem[Osg85]{Osgood4}
+Charles~F. Osgood, \emph{Sometimes effective
+  {T}hue--{S}iegel-{R}oth--{S}chmidt--{N}evanlinna bounds, or better}, J.
+  Number Theory \textbf{21} (1985), no.~3, 347--389. \MR{814011}
+
+\bibitem[Phi91]{Philippon}
+Patrice Philippon, \emph{Sur des hauteurs alternatives. {I}}, Math. Ann.
+  \textbf{289} (1991), no.~2, 255--283. \MR{1092175}
+
+\bibitem[P{\'o}l23]{PolyaOriginal}
+George P{\'o}lya, \emph{Sur les s\'eries enti\`eres a coefficients enti\`ers},
+  Proc. London Math. Soc. (2) \textbf{21} (1923), 22--38. \MR{1575353}
+
+\bibitem[P{\'o}l28]{PolyaDet}
+\bysame, \emph{\"{U}ber gewisse notwendige {D}eterminantenkriterien f\"{u}r die
+  {F}ortsetzbarkeit einer {P}otenzreihe}, Math. Ann. \textbf{99} (1928), no.~1,
+  687--706. \MR{1512473}
+
+\bibitem[Pom69]{PommerenkeDet}
+Christian Pommerenke, \emph{Hankel determinants and meromorphic functions},
+  Mathematika \textbf{16} (1969), 158--166. \MR{257327}
+
+\bibitem[PR21]{PrevostRivoalD}
+Marc Pr{\'e}vost and Tanguy Rivoal, \emph{Diagonal convergence of the remainder
+  {P}ad{\'e} approximants for the {H}urwitz zeta function}, J. Number Theory
+  \textbf{222} (2021), 346--361. \MR{4215819}
+
+\bibitem[Pr{\'e}96]{Prevost}
+Marc Pr{\'e}vost, \emph{A new proof of the irrationality of {$\zeta(2)$} and
+  {$\zeta(3)$} using {P}ad\'{e} approximants}, J. Comput. Appl. Math.
+  \textbf{67} (1996), no.~2, 219--235. \MR{1390181}
+
+\bibitem[PS98]{FeldmanNesterenko}
+A.~N. Parshin and I.~R. Shafarevich, \emph{Number theory. {IV}}, Encyclopaedia
+  of Mathematical Sciences, vol.~44, Springer-Verlag, Berlin, 1998,
+  Transcendental Numbers, {\it by Naum I. Fel'dman and Yuri V. Nesterenko}, A
+  translation of {\it Number theory. 4 (Russian)}, Ross. Akad. Nauk, Vseross.
+  Inst. Nauchn. i Tekhn. Inform., Moscow, Translation by N. Koblitz.
+  \MR{1603604}
+
+\bibitem[PZ84]{PerelliZannier}
+Alberto Perelli and Umberto Zannier, \emph{On recurrent mod {$p$} sequences},
+  J. Reine Angew. Math. \textbf{348} (1984), 135--146. \MR{733927}
+
+\bibitem[Rie38]{Riesz}
+Marcel Riesz, \emph{Int\'egrales de {R}iemann--{L}iouville et potentiels}, Acta
+  sci. math. Szeged \textbf{9} (1938), 1--42.
+
+\bibitem[Riv00]{Rivoal1}
+Tanguy Rivoal, \emph{La fonction z\^{e}ta de {R}iemann prend une infinit\'{e}
+  de valeurs irrationnelles aux entiers impairs}, C. R. Acad. Sci. Paris
+  S\'{e}r. I Math. \textbf{331} (2000), no.~4, 267--270. \MR{1787183}
+
+\bibitem[Riv06]{RivoalCatalan}
+\bysame, \emph{Nombres d'{E}uler, approximants de {P}ad\'{e} et constante de
+  {C}atalan}, Ramanujan J. \textbf{11} (2006), no.~2, 199--214. \MR{2267674}
+
+\bibitem[Riv19]{RivoalSur}
+\bysame, \emph{Les {$E$}-fonctions et {$G$}-fonctions de {S}iegel}, 2019,
+  p.~77.
+
+\bibitem[Rob68]{robinson}
+Raphael~M. Robinson, \emph{An extension of {P}\'{o}lya's theorem on power
+  series with integer coefficients}, Trans. Amer. Math. Soc. \textbf{130}
+  (1968), 532--543. \MR{219706}
+
+\bibitem[Rot55]{Roth}
+Klaus~F. Roth, \emph{Rational approximations to algebraic numbers}, Mathematika
+  \textbf{2} (1955), 1--20; corrigendum, 168. \MR{72182}
+
+\bibitem[Roy90]{MR1081274}
+Ranjan Roy, \emph{The discovery of the series formula for {$\pi$} by {L}eibniz,
+  {G}regory and {N}ilakantha}, Math. Mag. \textbf{63} (1990), no.~5, 291--306.
+  \MR{1081274}
+
+\bibitem[RR91]{ApproximateIndependence}
+Svetlozar Rachev and Ludgar R\"{u}schendorf, \emph{Approximate independence of
+  distributions on spheres and their stability properties}, Ann. Probab.
+  \textbf{19} (1991), no.~3, 1311--1337. \MR{1112418}
+
+\bibitem[RT86]{RhinToffin}
+Georges Rhin and Philippe Toffin, \emph{Approximants de {P}ad\'{e}
+  simultan\'{e}s de logarithmes}, J. Number Theory \textbf{24} (1986), no.~3,
+  284--297. \MR{866974}
+
+\bibitem[RV96]{RhinViolaZeta2}
+Georges Rhin and Carlo Viola, \emph{On a permutation group related to
+  {$\zeta(2)$}}, Acta Arith. \textbf{77} (1996), no.~1, 23--56. \MR{1404975}
+
+\bibitem[RV05]{RhinViolaDilog1}
+\bysame, \emph{The permutation group method for the dilogarithm}, Ann. Sc.
+  Norm. Super. Pisa Cl. Sci. (5) \textbf{4} (2005), no.~3, 389--437.
+  \MR{2185863}
+
+\bibitem[RV19]{RhinViolaDilog2}
+\bysame, \emph{Linear independence of 1, {$\rm Li_1$} and {$\rm Li_2$}}, Mosc.
+  J. Comb. Number Theory \textbf{8} (2019), no.~1, 81--96. \MR{3864310}
+
+\bibitem[Sal07]{Salikhovlog3}
+Vladislav~Kh. Salikhov, \emph{On the irrationality measure of {$\ln3$}}, Dokl.
+  Akad. Nauk \textbf{417} (2007), no.~6, 753--755. \MR{2462856}
+
+\bibitem[SB85]{Stienstra}
+Jan Stienstra and Frits Beukers, \emph{On the {P}icard--{F}uchs equation and
+  the formal {B}rauer group of certain elliptic {$K3$}-surfaces}, Math. Ann.
+  \textbf{271} (1985), no.~2, 269--304. \MR{783555}
+
+\bibitem[Sch36]{Schneider}
+Theodor Schneider, \emph{\"{U}ber die {A}pproximation algebraischer {Z}ahlen},
+  J. Reine Angew. Math. \textbf{175} (1936), 182--192. \MR{1581507}
+
+\bibitem[Sch66]{Schwartz}
+Laurent Schwartz, \emph{Th\'{e}orie des distributions}, Publications de
+  l'Institut de Math\'{e}matique de l'Universit\'{e} de Strasbourg, vol. IX-X,
+  Hermann, Paris, 1966, Nouvelle \'{e}dition, enti\'{e}rement corrig\'{e}e,
+  refondue et augment\'{e}e. \MR{209834}
+
+\bibitem[Shi59]{Shidlovsky1959}
+Andrei~Borisovich Shidlovskii, \emph{A criterion for algebraic independence of
+  the values of a class of entire functions}, Izv. Akad. Nauk SSSR Ser. Mat.
+  \textbf{23} (1959), 35--66. \MR{102503}
+
+\bibitem[Shi89]{Shidlovsky}
+\bysame, \emph{Transcendental numbers}, De Gruyter Studies in Mathematics,
+  vol.~12, Walter de Gruyter \& Co., Berlin, 1989, Translated from the Russian
+  by Neal Koblitz, With a foreword by W. Dale Brownawell. \MR{1033015}
+
+\bibitem[Sie21]{SiegelZeitschrift}
+Carl~Ludwig Siegel, \emph{Approximation algebraischer {Z}ahlen}, Math. Z.
+  \textbf{10} (1921), no.~3-4, 173--213. \MR{1544471}
+
+\bibitem[Sie37]{SiegelThue}
+\bysame, \emph{Die {G}leichung {$ax^n$}--{$by^n=c$}}, Math. Ann. \textbf{114}
+  (1937), no.~1, 57--68. \MR{1513124}
+
+\bibitem[Sie49]{SiegelBook}
+\bysame, \emph{Transcendental {N}umbers}, Annals of Mathematics Studies, vol.
+  No. 16, Princeton University Press, Princeton, NJ, 1949. \MR{32684}
+
+\bibitem[Sor96]{SorokinN}
+Vladimir~Nikolaevich Sorokin, \emph{On the measure of transcendency of the
+  number {$\pi^2$}}, Mat. Sb. \textbf{187} (1996), no.~12, 87--120.
+  \MR{1442212}
+
+\bibitem[Sor16]{Sorokin}
+\bysame, \emph{On {S}alikhov's integral}, Trans. Moscow Math. Soc. (2016),
+  107--126. \MR{3643967}
+
+\bibitem[Sta23]{Pascal}
+\emph{In {P}ascal's triangle without the $1$s, what is the sum of squares of
+  reciprocals?}, Mathematics Stack Exchange, 2023,
+  \url{https://math.stackexchange.com/q/4828596} (version: 2023-12-17).
+
+\bibitem[Sto74]{Stolarsky}
+Kenneth Stolarsky, \emph{Algebraic numbers and {D}iophantine approximation},
+  Pure and Applied Mathematics, vol. No. 26, Marcel Dekker, Inc., New York,
+  1974. \MR{374041}
+
+\bibitem[SZ90]{SchechtmanZinn}
+Gideon Schechtman and Joel Zinn, \emph{On the volume of the intersection of two
+  {$L^n_p$} balls}, Proc. Amer. Math. Soc. \textbf{110} (1990), no.~1,
+  217--224. \MR{1015684}
+
+\bibitem[Thu77]{ThueSelected}
+Axel Thue, \emph{Selected mathematical papers of {A}xel {T}hue},
+  Universitetsforlaget, Oslo--Bergen--Troms\o, 1977, with an introduction by
+  Carl Ludwig Siegel.
+
+\bibitem[Thu82]{Thurston}
+William~P. Thurston, \emph{Three-dimensional manifolds, {K}leinian groups and
+  hyperbolic geometry}, Bull. Amer. Math. Soc. (N.S.) \textbf{6} (1982), no.~3,
+  357--381. \MR{648524}
+
+\bibitem[Thu97]{ThurstonBook}
+\bysame, \emph{Three-dimensional geometry and topology. {V}ol. 1}, Princeton
+  Mathematical Series, vol.~35, Princeton University Press, Princeton, NJ,
+  1997, Edited by Silvio Levy. \MR{1435975}
+
+\bibitem[vdP80]{vdP2}
+Alfred van~der Poorten, \emph{Some wonderful formulae {$\ldots \ $}footnotes to
+  {A}p\'{e}ry's proof of the irrationality of {$\zeta (3)$}}, S\'{e}minaire
+  {D}elange-{P}isot-{P}oitou, 20e ann\'{e}e: 1978/1979. {T}h\'{e}orie des
+  nombres, {F}asc. 2 ({F}rench), Secr\'{e}tariat Math., Paris, 1980, pp.~Exp.
+  No. 29, 7. \MR{582435}
+
+\bibitem[vdP79]{Apery}
+\bysame, \emph{A proof that {E}uler missed{$\ldots $}{A}p\'{e}ry's proof of the
+  irrationality of {$\zeta (3)$}}, Math. Intelligencer \textbf{1} (1978/79),
+  no.~4, 195--203, An informal report. \MR{547748}
+
+\bibitem[Vio04]{ViolaEulerIntegrals}
+Carlo Viola, \emph{The arithmetic of {E}uler's integrals}, Riv. Mat. Univ.
+  Parma (7) \textbf{3*} (2004), 119--149. \MR{2128843}
+
+\bibitem[Wan04]{JulieWang}
+Julie Tzu-Yueh Wang, \emph{An effective {S}chmidt's subspace theorem over
+  function fields}, Math. Z. \textbf{246} (2004), no.~4, 811--844. \MR{2045840}
+
+\bibitem[Wei85]{Weierstrass}
+Karl Weierstrass, \emph{Zu {L}indemann's {A}bhandlung: `\"{U}ber die
+  {L}udolph'sche {Z}ahl".}, Sitzungsberichte der Königlich Preussischen
+  Akademie der Wissen-schaften zu Berlin \textbf{5} (1885), no.~2, 1067--1085.
+
+\bibitem[Wei77]{WeilHeckeLemma}
+Andr\'{e} Weil, \emph{Remarks on {H}ecke's lemma and its use}, Algebraic number
+  theory ({K}yoto {I}nternat. {S}ympos., {R}es. {I}nst. {M}ath. {S}ci., {U}niv.
+  {K}yoto, {K}yoto, 1976), Japan Soc. Promotion Sci., Tokyo, 1977,
+  pp.~267--274. \MR{480540}
+
+\bibitem[Wir71]{Wirsing}
+Eduard Wirsing, \emph{On approximations of algebraic numbers by algebraic
+  numbers of bounded degree}, 1969 {N}umber {T}heory {I}nstitute ({P}roc.
+  {S}ympos. {P}ure {M}ath., {V}ol. {XX}, {S}tate {U}niv. {N}ew {Y}ork, {S}tony
+  {B}rook, {N}.{Y}., 1969), Proc. Sympos. Pure Math., vol. Vol. XX, Amer. Math.
+  Soc., Providence, RI, 1971, pp.~213--247. \MR{319929}
+
+\bibitem[Zag09]{Zagier}
+Don Zagier, \emph{Integral solutions of {A}p\'{e}ry-like recurrence equations},
+  Groups and symmetries, CRM Proc. Lecture Notes, vol.~47, Amer. Math. Soc.,
+  Providence, RI, 2009, pp.~349--366. \MR{2500571}
+
+\bibitem[Zan09]{ZannierLectureNotes}
+Umberto Zannier, \emph{Lecture notes on {D}iophantine analysis}, Appunti.
+  Scuola Normale Superiore di Pisa (Nuova Serie) [Lecture Notes. Scuola Normale
+  Superiore di Pisa (New Series)], vol.~8, Edizioni della Normale, Pisa, 2009,
+  With an appendix by Francesco Amoroso. \MR{2517762}
+
+\bibitem[Zan14]{Siegel1929SNS}
+Umberto Zannier (ed.), \emph{On some applications of {D}iophantine
+  approximations}, Quaderni/Monographs, vol.~2, Edizioni della Normale, Pisa,
+  2014, A translation of Carl Ludwig Siegel's ``\"{U}ber einige Anwendungen
+  diophantischer Approximationen'' by Clemens Fuchs, With a commentary and the
+  article ``Integral points on curves: Siegel's theorem after Siegel's proof''
+  by Fuchs and Umberto Zannier. \MR{3309332}
+
+\bibitem[Zha95]{Zhang}
+Shouwu Zhang, \emph{Positive line bundles on arithmetic varieties}, J. Amer.
+  Math. Soc. \textbf{8} (1995), no.~1, 187--221. \MR{1254133}
+
+\bibitem[Zud01]{Zudilin57911}
+Wadim Zudilin, \emph{One of the numbers {$\zeta(5)$}, {$\zeta(7)$},
+  {$\zeta(9)$}, {$\zeta(11)$} is irrational}, Uspekhi Mat. Nauk \textbf{56}
+  (2001), no.~4(340), 149--150. \MR{1861452}
+
+\bibitem[Zud03]{ZudilinCatalan}
+\bysame, \emph{An {A}p\'{e}ry-like difference equation for {C}atalan's
+  constant}, Electron. J. Combin. \textbf{10} (2003), Research Paper 14, 10.
+  \MR{1975764}
+
+\bibitem[Zud14]{ZudilinHypergeometricTales}
+\bysame, \emph{Two hypergeometric tales and a new irrationality measure of
+  {$\zeta(2)$}}, Ann. Math. Qu\'e. \textbf{38} (2014), no.~1, 101--117.
+  \MR{3249415}
+
+\bibitem[Zud17]{ZudilinDet}
+\bysame, \emph{A determinantal approach to irrationality}, Constr. Approx.
+  \textbf{45} (2017), no.~2, 301--310. \MR{3619445}
+
+\end{thebibliography}

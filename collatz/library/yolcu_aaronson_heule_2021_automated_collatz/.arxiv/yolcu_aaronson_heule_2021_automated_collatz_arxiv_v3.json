@@ -1,0 +1,40 @@
+{
+  "authors": [
+    "Emre Yolcu",
+    "Scott Aaronson",
+    "Marijn J.H. Heule"
+  ],
+  "category": "cs.LO",
+  "date": "2022-12-31",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1672267,
+    "files": 2,
+    "sha256": "7c84d968178d377072aac2e112a6af151ec764cbc8ae7a8b326c16593d98e527",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2105.14697v3"
+  },
+  "id": "2105.14697",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "bytes": 997800,
+    "previous": [],
+    "sha256": "93448d7a6f3818383d4c6c6000f683cbd43773a0164812701a48cc68b9a5e39f",
+    "url": "https://arxiv.org/pdf/2105.14697v3"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2105.14697v3 [cs.LO] 31 Dec 2022",
+  "tex": {
+    "archive": {
+      "bytes": 93080,
+      "name": "arXiv-2105.14697v3.tar.gz",
+      "sha256": "c0d60fc353f9770c774774922149ff0602b839847a76010bcb0ed9aefc538a24"
+    },
+    "bytes": 237029,
+    "files": 9,
+    "sha256": "2eb9b4929d935a9ef4689ceba81a5e50fba8f31ab001218574fca8c442c1695c",
+    "url": "https://arxiv.org/src/2105.14697v3"
+  },
+  "title": "An Automated Approach to the Collatz Conjecture",
+  "version": 3
+}

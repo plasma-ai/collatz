@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Istv\\'an Pink",
+    "Volker Ziegler"
+  ],
+  "category": "math.NT",
+  "date": "2016-04-16",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 653705,
+    "files": 1,
+    "sha256": "56c59a3b5e4f925757623e423aed3ebeca6f329cddca8366c9ba01b64c8a33b8",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1604.04720v1"
+  },
+  "id": "1604.04720",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 327074,
+    "previous": [],
+    "sha256": "ade0c2affe646fc278b9ec7f202d69e4c59ecab5fadf1ea018704d7fe2e4d723",
+    "url": "https://arxiv.org/pdf/1604.04720v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1604.04720v1 [math.NT] 16 Apr 2016",
+  "tex": {
+    "archive": {
+      "bytes": 22510,
+      "name": "arXiv-1604.04720v1.gz",
+      "sha256": "817fe0acca7e87c67ba487a648cd3e2febae77b51360a811ac7ddbae896545c7"
+    },
+    "bytes": 73418,
+    "files": 1,
+    "sha256": "db33f3aef70f4fbc6234801e7e3fd9286a27da9aee2a888b5b5208f2338a1076",
+    "url": "https://arxiv.org/src/1604.04720v1"
+  },
+  "title": "Effective Resolution of Diophantine equations of the form $u_n+u_m=w p_1^{z_1} \\cdots p_s^{z_s}$",
+  "version": 1
+}

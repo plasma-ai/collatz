@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "David Damanik",
+    "Daniel Lenz"
+  ],
+  "category": "math.DS",
+  "date": "2004-03-11",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 969003,
+    "files": 1,
+    "sha256": "49e62dfbdfd662e341dbf94db94645d1b3363c2490313b4d70f14370fb7deecb",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0403190v1"
+  },
+  "id": "math/0403190",
+  "license": "",
+  "pdf": {
+    "bytes": 453541,
+    "previous": [],
+    "sha256": "907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289",
+    "url": "https://arxiv.org/pdf/math/0403190v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0403190v1 [math.DS] 11 Mar 2004",
+  "tex": {
+    "archive": {
+      "bytes": 38248,
+      "name": "arXiv-math0403190v1.gz",
+      "sha256": "3be447af8bdc83e782050d98675e86f6c8733de195228a3b71ec8dacaf1a2b9a"
+    },
+    "bytes": 123696,
+    "files": 1,
+    "sha256": "eac69f45f48a958b6704c3a257af4d7315a37dc535ba80cd89bd3002b0e431a0",
+    "url": "https://arxiv.org/src/math/0403190v1"
+  },
+  "title": "A Condition of Boshernitzan and Uniform Convergence in the Multiplicative Ergodic Theorem",
+  "version": 1
+}

@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Vladimir Anashin"
+  ],
+  "category": "cs.FL",
+  "date": "2011-12-21",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 317256,
+    "files": 1,
+    "sha256": "632e7ff88555c8505d6b86828b5056c7fee481ba94d755c5ff6216a841eb63a0",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1112.5089v1"
+  },
+  "id": "1112.5089",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 192921,
+    "previous": [],
+    "sha256": "5df4f5b6c726799b746e5e039fc64f5945ed2c93c0f7d2445a02a12ab90f6219",
+    "url": "https://arxiv.org/pdf/1112.5089v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1112.5089v1 [cs.FL] 21 Dec 2011",
+  "tex": {
+    "archive": {
+      "bytes": 14154,
+      "name": "arXiv-1112.5089v1.gz",
+      "sha256": "5016ea7153b46d33ae5120b386444488a73664ef6ab9d1e71b10cba98c1bc563"
+    },
+    "bytes": 45345,
+    "files": 1,
+    "sha256": "011f5da928a3292c0d672b533bddb0ec0db5ef4b2833b07a793e4cd28936b540",
+    "url": "https://arxiv.org/src/1112.5089v1"
+  },
+  "title": "Automata finiteness criterion in terms of van der Put series of automata functions",
+  "version": 1
+}

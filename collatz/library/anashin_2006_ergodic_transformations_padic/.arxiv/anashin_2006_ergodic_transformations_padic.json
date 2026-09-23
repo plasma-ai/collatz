@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Vladimir Anashin"
+  ],
+  "category": "math.DS",
+  "date": "2006-02-05",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 630727,
+    "files": 1,
+    "sha256": "4daf6150ea0d1edd9f617b613c041601814cc9234a66cfc49a08808d72af7534",
+    "skipped": [],
+    "url": "https://arxiv.org/html/math/0602083v1"
+  },
+  "id": "math/0602083",
+  "license": "",
+  "pdf": {
+    "bytes": 309941,
+    "previous": [],
+    "sha256": "df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4",
+    "url": "https://arxiv.org/pdf/math/0602083v1"
+  },
+  "schema": 1,
+  "stamp": "arXiv:math/0602083v1 [math.DS] 5 Feb 2006",
+  "tex": {
+    "archive": {
+      "bytes": 31565,
+      "name": "arXiv-math0602083v1.tar.gz",
+      "sha256": "6638aa9483cb5a0da079e621198932f863d9727f576e4cf962cbc00e9aebcd8b"
+    },
+    "bytes": 107271,
+    "files": 2,
+    "sha256": "5c71805000f4ed5c41f086815155dd2f409f4926e2924ffb8c5bc3b057297213",
+    "url": "https://arxiv.org/src/math/0602083v1"
+  },
+  "title": "Ergodic Transformations of the Space of $p$-adic Integers",
+  "version": 1
+}

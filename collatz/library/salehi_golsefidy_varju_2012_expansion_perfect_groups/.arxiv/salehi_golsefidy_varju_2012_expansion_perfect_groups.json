@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "Alireza Salehi Golsefidy",
+    "P\\'eter P. Varj\\'u"
+  ],
+  "category": "math.GR",
+  "date": "2012-08-20",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 1671661,
+    "files": 1,
+    "sha256": "c6146c0741dda478dbbcc43c8573393905dc0067d98b2845a6ba0f714a0494f7",
+    "skipped": [],
+    "url": "https://arxiv.org/html/1108.4900v3"
+  },
+  "id": "1108.4900",
+  "license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "pdf": {
+    "bytes": 654686,
+    "previous": [],
+    "sha256": "3d64af888a107edb190dcd713b3f82584d2b55426bca7e93bd5dfa5058179d68",
+    "url": "https://arxiv.org/pdf/1108.4900v3"
+  },
+  "schema": 1,
+  "stamp": "arXiv:1108.4900v3 [math.GR] 20 Aug 2012",
+  "tex": {
+    "archive": {
+      "bytes": 56809,
+      "name": "arXiv-1108.4900v3.gz",
+      "sha256": "4c59f1b5260fcf6f394945b5f51934076d9ef521a5de8178ed6d0b2cb8ca2126"
+    },
+    "bytes": 193814,
+    "files": 1,
+    "sha256": "ae97bf661281737cc6bf956e40d2acb4dcf8965b422206c047e90c1b9f5cd705",
+    "url": "https://arxiv.org/src/1108.4900v3"
+  },
+  "title": "Expansion in perfect groups",
+  "version": 3
+}

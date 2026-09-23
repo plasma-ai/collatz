@@ -1,0 +1,38 @@
+{
+  "authors": [
+    "Ralf Stephan"
+  ],
+  "category": "math.NT",
+  "date": "2026-08-03",
+  "fetched": "2026-09-23",
+  "html": {
+    "bytes": 726848,
+    "files": 4,
+    "sha256": "7cc90ae6e90ed26e49aa9e4281883726f9abc302b83faa6290d62f9a6351b4bd",
+    "skipped": [],
+    "url": "https://arxiv.org/html/2607.11648v3"
+  },
+  "id": "2607.11648",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "pdf": {
+    "bytes": 439410,
+    "previous": [],
+    "sha256": "8ed933403a1843d864a269482d0a505050704c7de72a2448b3224b42b09734ee",
+    "url": "https://arxiv.org/pdf/2607.11648v3"
+  },
+  "schema": 1,
+  "stamp": "arXiv:2607.11648v3 [math.NT] 3 Aug 2026",
+  "tex": {
+    "archive": {
+      "bytes": 54317,
+      "name": "arXiv-2607.11648v3.tar.gz",
+      "sha256": "5daaf1b52555c06da5e2e71e5db1974f9dd5c700ffcfb751ea7e3c1b1c68e959"
+    },
+    "bytes": 130253,
+    "files": 5,
+    "sha256": "0a2d2a1a5c42af0ae7e699ac2ea95d02aa89a55726c7207f01e84c259016c7b2",
+    "url": "https://arxiv.org/src/2607.11648v3"
+  },
+  "title": "Superlinear complexity of the $(3/2)^n$ steering word",
+  "version": 3
+}
