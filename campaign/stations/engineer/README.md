@@ -20,19 +20,23 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
-| `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
-| `steps/04-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/04-CHALLENGE.md` |
-| `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/05-RESOLVE.md` |
-| `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/03-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md` |
+| `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/06-RESOLVE.md` |
+| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
 Select CHALLENGE and RESOLVE together or exclude both. PLAN or intake alone
-does not require RESOLVE: WORK consumes advice and early intake, and INTEGRATE
-owns its selected returns and affected checks. Ordinary product checks and
-promised execution remain in the core.
+does not require RESOLVE: WORK consumes advice and early intake, MANAGE follows
+WORK at the node ceiling and owns the children's commissions, launch, census,
+supervision, and dispositions, and INTEGRATE owns its selected returns and
+affected checks. MANAGE kept requires INTEGRATE kept, and a positive child
+grant with MANAGE excluded is an error. Ordinary product checks and promised
+execution remain in the core.
 
 The node ceiling is the preset `step_timeout = "2h"` or its actual
 `--step-timeout` override. The default core sums to 10h (one work ceiling and
-two node ceilings); the full superset sums to 26h (three work and four node
+two node ceilings); the full superset sums to 28h (three work and five node
 ceilings). These are possible ceiling sums, not expected runtimes or
 allowances to consume; run and iteration limits still apply. A step reaching
 its ceiling ends the iteration's remaining steps; see
@@ -66,9 +70,10 @@ WORK, COMMIT: 10h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **New computational instrument.** The next useful algorithm or representation
@@ -77,9 +82,10 @@ checks, and performs the promised execution; the commission names no separate
 review concern. PREPARE, PLAN, WORK, COMMIT: 12h.
 
 ```sh
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Production with a named preproduction concern.** The next useful coverage
@@ -90,7 +96,8 @@ and owns the deferred full authorized execution when its conditions are met.
 PREPARE, PLAN, WORK, CHALLENGE, RESOLVE, COMMIT: 20h.
 
 ```sh
---exclude=steps/03-INTEGRATE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md
 ```
 
 **Production with a named output-dependent concern.** The next useful
@@ -100,7 +107,8 @@ and RESOLVE adjudicates it and reruns any invalidated execution. PREPARE,
 PLAN, WORK, CHALLENGE, RESOLVE, COMMIT: 20h.
 
 ```sh
---exclude=steps/03-INTEGRATE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md
 ```
 
 **Certificate replay on retained witnesses.** The supplied contract and
@@ -110,7 +118,8 @@ or repeated discovery search is required. PREPARE, WORK, COMMIT: 10h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```

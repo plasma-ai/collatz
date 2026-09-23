@@ -231,22 +231,25 @@ a premise actually changed, its owner updates the sketch or claim under the
 corpus rules.
 
 A parent's child ownership includes launch preflight, a complete census,
-supervision, reading the result, and integration or an explicit disposition.
-Check that a delegated probe actually ran. Fund synthesis as part of a survey;
-raw fan-out output is not a reviewed recommendation. Integrate coherent,
-committed returns at the next safe boundary using [[runtime]]'s private intake
-procedure, and validate the assembled destination with a station's `validate.sh`
-(the full battery) before completing a manual upstream intake or a child merge.
-Check the exact offered revision, settled ownership, descendants, and tracked,
-untracked, and relevant ignored residual work; prevent concurrent re-arm during
-intake. A stopped child can have useful uncommitted files, and an active child's
-commits are not a settled return. The loop's iteration-end automatic commit
-sweeps the working tree onto the node branch without hooks, so a node that
-declines its own `fractal commit` still leaves a frozen candidate on the branch;
-intake treats such a candidate as unhooked and runs the battery before taking
-it. Keep unresolved conflicts and residual work with an explicit owner.
-Coordinate shared ledgers and index regeneration. A Git merge alone does not
-compose mathematical interfaces.
+supervision, reading the result, and integration or an explicit disposition. A
+parent may stop a running child within its authority, but this is discouraged:
+the child's cap and step timeout already bound it, and a mid-flight stop returns
+nothing; a stop is recorded with its reason and the discarded spend. Check that
+a delegated probe actually ran. Fund synthesis as part of a survey; raw fan-out
+output is not a reviewed recommendation. Integrate coherent, committed returns
+at the next safe boundary using [[runtime]]'s private intake procedure, and
+validate the assembled destination with a station's `validate.sh` (the full
+battery) before completing a manual upstream intake or a child merge. Check the
+exact offered revision, settled ownership, descendants, and tracked, untracked,
+and relevant ignored residual work; prevent concurrent re-arm during intake. A
+stopped child can have useful uncommitted files, and an active child's commits
+are not a settled return. The loop's iteration-end automatic commit sweeps the
+working tree onto the node branch without hooks, so a node that declines its own
+`fractal commit` still leaves a frozen candidate on the branch; intake treats
+such a candidate as unhooked and runs the battery before taking it. Keep
+unresolved conflicts and residual work with an explicit owner. Coordinate shared
+ledgers and index regeneration. A Git merge alone does not compose mathematical
+interfaces.
 
 A retained INTEGRATE provides an in-iteration intake window at `work_timeout`.
 At its start, select only returns already settled and committed; never wait for

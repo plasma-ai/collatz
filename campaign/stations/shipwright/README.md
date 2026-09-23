@@ -24,13 +24,17 @@ completion condition; readiness is examination of the actual argument, not a
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
-| `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
-| `steps/04-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
-| `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/05-RESOLVE.md` |
-| `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/03-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md` |
+| `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/06-RESOLVE.md` |
+| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
 Keep CHALLENGE and RESOLVE together or exclude both. PLAN's advice belongs to
 WORK and accepted child returns to INTEGRATE, so neither alone needs RESOLVE.
+MANAGE follows WORK at the node ceiling and owns the children's commissions,
+launch, census, supervision, and dispositions; MANAGE kept requires INTEGRATE
+kept, and a positive child grant with MANAGE excluded is an error.
 WORK validates or establishes correspondence and performs the final author
 fidelity, dependency, standing, evidence, build, and axiom checks on every path.
 INTEGRATE admits only returns settled and committed at its start; a later
@@ -39,7 +43,7 @@ arrival has no guaranteed seat and needs an explicit next owner.
 The node ceiling is the preset `step_timeout = "2h"` or its launch override
 `--step-timeout`; substantive step frontmatter uses `work_timeout` instead.
 At the defaults, the core sums to 2 + 6 + 2 = **10h** and the full superset to
-2 + 2 + 6 + 6 + 2 + 6 + 2 = **26h**. These are possible ceiling sums, not
+2 + 2 + 6 + 2 + 6 + 2 + 6 + 2 = **28h**. These are possible ceiling sums, not
 expected runtimes; the run and iteration limits still cap them. Size the actual
 commission for its retained steps, resources, and delivery work.
 
@@ -69,9 +73,10 @@ default ceiling sum **10h** (2 + 6 + 2).
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Examined argument with open correspondence.** Its formal interfaces are still
@@ -82,9 +87,10 @@ COMMIT; default ceiling sum **12h** (2 + 2 + 6 + 2). If the next move is already
 clear, also append `--exclude=steps/01-PLAN.md` and use the 10h core.
 
 ```sh
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Generator and kernel construction with a named fidelity concern.** One owner
@@ -98,7 +104,8 @@ work once warranted. No children are permitted. PREPARE, PLAN, WORK, CHALLENGE,
 RESOLVE, COMMIT; default ceiling sum **20h** (2 + 2 + 6 + 2 + 6 + 2).
 
 ```sh
---exclude=steps/03-INTEGRATE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md
 ```
 
 **Kernel construction with separable child lemmas.** The next construction move
@@ -106,22 +113,23 @@ is clear, bounded children have disjoint lemma ownership and authorized
 resources, and no consequential concern calls for CHALLENGE. Supply supervision
 and intake resources under [commissioning](../../guides/commissioning.md);
 raise the preset's zero child ceilings to match the actual grant before launch.
-WORK composes PREPARE's early returns, and INTEGRATE composes eligible later
-returns and checks the resulting kernel product. PREPARE, WORK, INTEGRATE,
-COMMIT; default ceiling sum **16h** (2 + 6 + 6 + 2).
+WORK names the children and composes PREPARE's early returns, MANAGE
+commissions and supervises them, and INTEGRATE composes eligible later returns
+and checks the resulting kernel product. PREPARE, WORK, MANAGE, INTEGRATE,
+COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2).
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/01-PLAN.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 If the mixed generator/kernel commission also warrants those children, keep
-INTEGRATE as well as its advice and named challenge: keep the authorized child
-ceilings above and append no exclusion flags.
+MANAGE and INTEGRATE as well as its advice and named challenge: keep the
+authorized child ceilings above and append no exclusion flags.
 Every keep test then holds, and the full superset's default ceiling sum is
-**26h** (2 + 2 + 6 + 6 + 2 + 6 + 2).
+**28h** (2 + 2 + 6 + 2 + 6 + 2 + 6 + 2).
 
 ## Launch notes
 

@@ -24,22 +24,25 @@ inputs, actual authority and resources, and completion condition.
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
-| `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
-| `steps/04-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
-| `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/05-RESOLVE.md` |
-| `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/03-MANAGE.md` | Astra, node session | node | core | always | |
+| `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is kept for that concern | `--exclude=steps/06-RESOLVE.md` |
+| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
-PREPARE, WORK, and COMMIT are core. Keep CHALLENGE and RESOLVE together or
-exclude both. WORK owns PLAN's advice, early intake, the mathematical work and
-its interpretation; INTEGRATE owns eligible later returns, so advice or intake
-alone does not require RESOLVE. INTEGRATE selects only returns settled and
-committed at its start and ends promptly when none is eligible. Unfinished
-composition and later arrivals need an explicit next owner.
+PREPARE, WORK, MANAGE, and COMMIT are core. Keep CHALLENGE and RESOLVE together
+or exclude both. WORK owns PLAN's advice, early intake, the mathematical work
+and its interpretation; MANAGE follows WORK at the node ceiling and owns the
+children's commissions, launch, census, supervision, and dispositions, and
+answers contributors' questions; INTEGRATE owns eligible later returns, so
+advice or intake alone does not require RESOLVE. INTEGRATE selects only returns
+settled and committed at its start and ends promptly when none is eligible.
+Unfinished composition and later arrivals need an explicit next owner.
 
 The node ceiling is the preset `step_timeout = "2h"` or its launch override
 `--step-timeout`; substantive step frontmatter uses `work_timeout` instead.
-At the defaults, the core sums to 2 + 6 + 2 = **10h** and the full superset to
-2 + 2 + 6 + 6 + 2 + 6 + 2 = **26h**. These are possible ceiling sums, not
+At the defaults, the core sums to 2 + 6 + 2 + 2 = **12h** and the full superset
+to 2 + 2 + 6 + 2 + 6 + 2 + 6 + 2 = **28h**. These are possible ceiling sums, not
 expected runtimes; run and iteration limits still cap them. Size the actual
 commission for its retained steps, resources, and delivery work.
 
@@ -73,8 +76,9 @@ two children are authorized, and the commission names a consequential concern:
 whether the proposed implication joining their products reaches the combined
 target under compatible hypotheses. PLAN advises on the next work; CHALLENGE
 tests that interface and RESOLVE acts on its findings. Every keep test holds;
-there are no exclusion flags. PREPARE, PLAN, WORK, INTEGRATE, CHALLENGE,
-RESOLVE, COMMIT; default ceiling sum **26h** (2 + 2 + 6 + 6 + 2 + 6 + 2).
+there are no exclusion flags. PREPARE, PLAN, WORK, MANAGE, INTEGRATE,
+CHALLENGE, RESOLVE, COMMIT; default ceiling sum **28h**
+(2 + 2 + 6 + 2 + 6 + 2 + 6 + 2).
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2
@@ -83,25 +87,26 @@ RESOLVE, COMMIT; default ceiling sum **26h** (2 + 2 + 6 + 6 + 2 + 6 + 2).
 **Fleet with open strategy and no named concern.** Two children are authorized,
 but the next useful allocation of work across the program's interfaces is
 unclear, so PLAN advises. No consequential concern calls for CHALLENGE.
-PREPARE, PLAN, WORK, INTEGRATE, COMMIT; default ceiling sum **18h**
-(2 + 2 + 6 + 6 + 2).
+PREPARE, PLAN, WORK, MANAGE, INTEGRATE, COMMIT; default ceiling sum **20h**
+(2 + 2 + 6 + 2 + 6 + 2).
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Fleet with a settled route.** Two children are authorized, the next useful
 move is clear, and no consequential concern is named. WORK owns the program's
-mathematics and early intake; INTEGRATE composes eligible later returns.
-PREPARE, WORK, INTEGRATE, COMMIT; default ceiling sum **16h** (2 + 6 + 6 + 2).
+mathematics and early intake; MANAGE commissions and supervises the children;
+INTEGRATE composes eligible later returns. PREPARE, WORK, MANAGE, INTEGRATE,
+COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2).
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/01-PLAN.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Childless strategic decision.** The commission assigns the program's combined
@@ -110,25 +115,27 @@ and has no pending returns. Which decomposition preserves the combined target
 remains open, so PLAN advises. The named consequential concern is whether a
 proposed shared premise supports both contributions without changing their
 hypotheses. CHALLENGE tests that composition and RESOLVE follows through.
-PREPARE, PLAN, WORK, CHALLENGE, RESOLVE, COMMIT; default ceiling sum **20h**
-(2 + 2 + 6 + 2 + 6 + 2). Program responsibility is the reason for admiral here.
+MANAGE stays as core and answers contributors' questions. PREPARE, PLAN, WORK,
+MANAGE, CHALLENGE, RESOLVE, COMMIT; default ceiling sum **22h**
+(2 + 2 + 6 + 2 + 2 + 6 + 2). Program responsibility is the reason for admiral
+here.
 
 ```sh
---exclude=steps/03-INTEGRATE.md
+--exclude=steps/04-INTEGRATE.md
 ```
 
 **Childless interface repair.** The commission assigns repair of the interface
 between supplied program contributions and reconciliation of the combined
 argument and contributor obligations. The next move is clear; there are no
-children, pending returns, or named concern. PREPARE, WORK, COMMIT; default
-ceiling sum **10h** (2 + 6 + 2). An ordinary bounded lemma repair belongs with
-crew; this assignment owns the program's integrated result.
+children, pending returns, or named concern. PREPARE, WORK, MANAGE, COMMIT;
+default ceiling sum **12h** (2 + 6 + 2 + 2). An ordinary bounded lemma repair
+belongs with crew; this assignment owns the program's integrated result.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 ## Launch notes

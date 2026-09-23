@@ -40,13 +40,10 @@ justifies it. Compose early returns with the argument, reconciling definitions,
 hypotheses, conventions, scope, dependency standing, and inherited gaps; repair
 failed interfaces and run affected evidence.
 
-When coordinating authorized children, follow the commissioning procedure to
-select their actual inputs and complete commissions, and inspect their rendered
-inventory, routing, and template diff before launch. Supply or establish a
-sketch for a child's sustained attack. Supervise their work and interfaces; act
-on review-trigger notices within authority by commissioning a focused review,
-redirecting, or declining with reasons, and reply through the same permitted
-channel. Keep the combined argument and every pending obligation current.
+When the investigation needs children the launch grant permits, name each
+child's task, product, and interface in the checkpoint and leave a sketch for
+its sustained attack there for MANAGE to commission; do not compose, launch, or
+supervise children in this step.
 
 Write the coherent account of what the sources, derivations, probes, and
 integrated returns establish, why it matters for the target, and what remains

@@ -21,20 +21,24 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
-| `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
-| `steps/04-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/04-CHALLENGE.md` |
-| `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/05-RESOLVE.md` |
-| `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/03-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md` |
+| `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
+| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/06-RESOLVE.md` |
+| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
 The core chain is PREPARE, WORK, COMMIT. Select CHALLENGE and RESOLVE together
-or exclude both. WORK consumes advice and early intake; INTEGRATE owns its
-selected returns and affected checks. PLAN or intake alone does not require
-RESOLVE. Investigation, probing, interpretation, and a coherent result remain
-duties of WORK in every composition.
+or exclude both. WORK consumes advice and early intake; MANAGE follows WORK at
+the node ceiling and owns the children's commissions, launch, census,
+supervision, and dispositions; INTEGRATE owns its selected returns and affected
+checks. MANAGE kept requires INTEGRATE kept, and a positive child grant with
+MANAGE excluded is an error. PLAN or intake alone does not require RESOLVE.
+Investigation, probing, interpretation, and a coherent result remain duties of
+WORK in every composition.
 
 The node ceiling is the preset `step_timeout = "2h"` or its actual
 `--step-timeout` override. The default core sums to 10h (one work and two node
-ceilings); the full superset sums to 26h (three work and four node ceilings).
+ceilings); the full superset sums to 28h (three work and five node ceilings).
 These are possible ceiling sums, not expected runtimes or allowances to consume;
 run and iteration limits still apply. A step reaching its ceiling ends the
 iteration's remaining steps; see [operations](../../guides/operations.md).
@@ -71,9 +75,10 @@ PREPARE, WORK, COMMIT: 10h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Prescribed diagnostic.** The supplied inputs and check make the next move
@@ -83,9 +88,10 @@ PREPARE, WORK, COMMIT: 10h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Open route comparison.** The commission asks which candidate mechanism offers
@@ -94,9 +100,10 @@ PLAN advises and WORK develops and tests the candidates; no separate review
 concern is named. PREPARE, PLAN, WORK, COMMIT: 12h.
 
 ```sh
---exclude=steps/03-INTEGRATE.md \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```
 
 **Route kill.** The commission asks whether a named route escapes a recorded
@@ -108,18 +115,20 @@ PREPARE, WORK, CHALLENGE, RESOLVE, COMMIT: 18h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/03-INTEGRATE.md
+--exclude=steps/03-MANAGE.md \
+--exclude=steps/04-INTEGRATE.md
 ```
 
 **Open discovery with delegated probes.** The commission asks for routes into an
 open target, leaves the first useful move unclear, and explicitly grants up
 to two child probes, depth one and two descendants, with their resources and
-supervision. PLAN advises, WORK investigates and supervises, and INTEGRATE
-composes settled returns; no separate review concern is named. PREPARE, PLAN,
-WORK, INTEGRATE, COMMIT: 18h.
+supervision. PLAN advises, WORK investigates and names the probes, MANAGE
+commissions and supervises them, and INTEGRATE composes settled returns; no
+separate review concern is named. PREPARE, PLAN, WORK, MANAGE, INTEGRATE,
+COMMIT: 20h.
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
---exclude=steps/04-CHALLENGE.md \
---exclude=steps/05-RESOLVE.md
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
 ```

@@ -35,14 +35,10 @@ statement from a checked proof, and disclose unverified source dependence.
 Develop a connection far enough to show its mathematical effect, and choose a
 probe for the uncertainty most useful to the research decision.
 
-When coordinating authorized children, follow the commissioning procedure to
-select their actual inputs and complete commissions, and inspect their
-rendered inventory, routing, and template diff before launch. Supply or
-establish a sketch for a child's sustained attack. Supervise their work and
-interfaces; act on review-trigger notices within authority by commissioning a
-focused review, redirecting, or declining with reasons, and reply through the
-same permitted channel. Keep the combined argument and every pending
-obligation current.
+When the attack needs children the launch grant permits, name each child's
+task, product, and interface in the checkpoint and leave a sketch for its
+sustained attack there for MANAGE to commission; do not compose, launch, or
+supervise children in this step.
 
 Interpret the result in the research question's units and terms, and write a
 coherent account of what it establishes, its evidence, and the remaining gap

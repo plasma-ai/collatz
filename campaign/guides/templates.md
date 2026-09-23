@@ -116,11 +116,12 @@ Context block is byte-identical across the five mixed author stations and
 librarian; surveyor adds its frozen subject pin. The closing trailer is shared
 by all seven. Every charter reaches every step, so a step never restates these.
 Admiral, scout, and crew also share byte-identical Reading and Rules blocks and
-the complete PREPARE, INTEGRATE, CHALLENGE, RESOLVE, and COMMIT files; the
-deployment gate checks that equality. Their short role Instructions, Completion
-Requirements, WORK, and PLAN express different product defaults without granting
-different runtime authority. Put conditional child-commissioning reading in
-Reading, where the gate inspects its named inputs.
+the complete PREPARE, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, and COMMIT files;
+the deployment gate checks that equality. Their short role Instructions,
+Completion Requirements, WORK, and PLAN express different product defaults
+without granting different runtime authority. Put conditional
+child-commissioning reading in Reading, where the gate inspects its named
+inputs.
 
 Every consumer of a note says only that it reads `$NODE_DIR/tmp/plan.md`,
 `$NODE_DIR/tmp/challenge.md`, or `$NODE_DIR/tmp/attack.md` against its header
@@ -155,29 +156,30 @@ sufficient retained certificate is checked without repeating its discovery
 search.
 
 The four stations admiral, scout, engineer, and shipwright have the consecutive
-superset `00-PREPARE`, `01-PLAN`, `02-WORK`, `03-INTEGRATE`, `04-CHALLENGE`,
-`05-RESOLVE`, `06-COMMIT`. Crew inserts `02-ATTACK` and numbers the rest through
-`07-COMMIT`; surveyor has `00-PREPARE`, `01-WORK`, `02-COMMIT`. Librarian has
-the all-core chain `00-PREPARE`, `01-INVENTORY`, `02-EXTRACT`, `03-INTEGRATE`,
-`04-COMMIT`, with no exclusions or delegation. INVENTORY includes permitted
-acquisition, EXTRACT owns canonical source results, and INTEGRATE reconciles
-their source records and consumers and prepares the checked extraction
-candidate. COMMIT freezes it after final checks and any hook rewrites. Each
-basename has the `.md` extension. Keep CHALLENGE and RESOLVE together for a
-named consequential concern, or exclude both. PLAN advice and intake alone do
-not need RESOLVE; crew's ATTACK may stand without either PLAN or RESOLVE. WORK
-consumes its construction, and INTEGRATE owns the semantic composition and
-affected checks of its selected returns. Bounded probes do not change a
-station's product default or authorize independent review.
+superset `00-PREPARE`, `01-PLAN`, `02-WORK`, `03-MANAGE`, `04-INTEGRATE`,
+`05-CHALLENGE`, `06-RESOLVE`, `07-COMMIT`. Crew inserts `02-ATTACK` and numbers
+the rest through `08-COMMIT`; surveyor has `00-PREPARE`, `01-WORK`, `02-COMMIT`.
+Librarian has the all-core chain `00-PREPARE`, `01-INVENTORY`, `02-EXTRACT`,
+`03-INTEGRATE`, `04-COMMIT`, with no exclusions or delegation. INVENTORY
+includes permitted acquisition, EXTRACT owns canonical source results, and
+INTEGRATE reconciles their source records and consumers and prepares the checked
+extraction candidate. COMMIT freezes it after final checks and any hook
+rewrites. Each basename has the `.md` extension. Keep CHALLENGE and RESOLVE
+together for a named consequential concern, or exclude both. PLAN advice and
+intake alone do not need RESOLVE; crew's ATTACK may stand without either PLAN or
+RESOLVE. WORK consumes its construction, and INTEGRATE owns the semantic
+composition and affected checks of its selected returns. Bounded probes do not
+change a station's product default or authorize independent review.
 
-In the five mixed stations, INTEGRATE remains whenever children exist, are
-permitted, or returns are pending; [[operations]] owns its selection,
-composition, and final-owner procedure. Engineer commissions distinguish a
-preproduction concern, whose full authorized execution belongs to RESOLVE once
-warranted, from an output-dependent concern, which WORK executes first. The
-station's [recipes](../stations/engineer/README.md) and [[commissioning]]
-describe that selection; accepted changes repeat affected checks and invalidated
-execution.
+In the five mixed stations, MANAGE and INTEGRATE remain whenever children exist,
+are permitted, or returns are pending, and admiral keeps MANAGE as core; MANAGE
+owns the children's commissions, launch, census, supervision, and dispositions
+at the node ceiling, and [[operations]] owns INTEGRATE's selection, composition,
+and final-owner procedure. Engineer commissions distinguish a preproduction
+concern, whose full authorized execution belongs to RESOLVE once warranted, from
+an output-dependent concern, which WORK executes first. The station's
+[recipes](../stations/engineer/README.md) and [[commissioning]] describe that
+selection; accepted changes repeat affected checks and invalidated execution.
 
 Librarian's INTEGRATE is mandatory source-product work even without child
 returns. Its separate Surveyor/Astra max focused fidelity pass, bounded repairs
@@ -210,12 +212,13 @@ INVENTORY and EXTRACT add `timeout: {{ work_timeout }}`.
 
 A step's `timeout:` replaces the node `--step-timeout` for that step; the run
 and iteration deadlines still cap it. The other steps keep the node ceiling. At
-the 6h work and 2h node defaults, each PREPARE/WORK/COMMIT core sums to 10h; the
-full four standard chains sum to 26h, crew to 32h, and surveyor to 10h.
-Librarian's three substantive steps and two node-ceiling steps sum to 22h. These
-are possible ceiling sums, not expected runtimes or resource grants;
-[[commissioning]] owns the cost guidance. A ceiling bounds hangs: a step that
-reaches it fails; [[operations]] owns failure and recovery.
+the 6h work and 2h node defaults, each PREPARE/WORK/COMMIT core sums to 10h and
+admiral's core with MANAGE to 12h; the full four standard chains sum to 28h,
+crew to 34h, and surveyor to 10h. Librarian's three substantive steps and two
+node-ceiling steps sum to 22h. These are possible ceiling sums, not expected
+runtimes or resource grants; [[commissioning]] owns the cost guidance. A ceiling
+bounds hangs: a step that reaches it fails; [[operations]] owns failure and
+recovery.
 
 Continuous steps share a session per agent within an iteration. Retained pinned
 Claude steps share the Claude session even when Astra steps run between them

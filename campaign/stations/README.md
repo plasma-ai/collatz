@@ -8,12 +8,12 @@ needs. See [role selection](../guides/stations.md) and
 
 | Station | Purpose | Core steps | Optional modules |
 | --- | --- | --- | --- |
-| [admiral](admiral/README.md) | Own a combined research decision and its interfaces. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
-| [scout](scout/README.md) | Establish a supported research choice, source finding, or precise obstruction. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
-| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, WORK, COMMIT | PLAN, ATTACK, INTEGRATE, CHALLENGE, RESOLVE |
+| [admiral](admiral/README.md) | Own a combined research decision and its interfaces. | PREPARE, WORK, MANAGE, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [scout](scout/README.md) | Establish a supported research choice, source finding, or precise obstruction. | PREPARE, WORK, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
+| [crew](crew/README.md) | Sustain an argument and improve its editable sketch. | PREPARE, WORK, COMMIT | PLAN, ATTACK, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
 | [surveyor](surveyor/README.md) | Independently examine a subject or grade a separate report. | PREPARE, WORK, COMMIT | None |
-| [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
-| [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, WORK, COMMIT | PLAN, INTEGRATE, CHALLENGE, RESOLVE |
+| [shipwright](shipwright/README.md) | Construct a faithful Lean implementation. | PREPARE, WORK, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
+| [engineer](engineer/README.md) | Build computational instruments or execute exact checks. | PREPARE, WORK, COMMIT | PLAN, MANAGE, INTEGRATE, CHALLENGE, RESOLVE |
 | [librarian](librarian/README.md) | Maintain source holdings and canonical extractions with exact provenance and scoped read status. | PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT | None |
 
 Dedicated formalization is a Shipwright assignment after independent examination
@@ -56,9 +56,10 @@ ceiling on WORK, INTEGRATE, RESOLVE, crew's ATTACK, and librarian's INVENTORY
 and EXTRACT. Adjust it under the commission with, for example,
 `--set 'work_timeout="4h"'`. The other steps use the preset node
 `step_timeout = "2h"` or the actual `--step-timeout` override.
-At those defaults, the six PREPARE/WORK/COMMIT cores sum to 10h; the full
-admiral, scout, engineer, and shipwright chains sum to 26h, crew to 32h, and
-surveyor to 10h. Librarian's five-step core sums to 22h: three substantive
+At those defaults, the six PREPARE/WORK/COMMIT cores sum to 10h, and admiral's
+core with MANAGE to 12h; the full admiral, scout, engineer, and shipwright
+chains sum to 28h, crew to 34h, and surveyor to 10h. Librarian's five-step
+core sums to 22h: three substantive
 steps at 6h and PREPARE and COMMIT at 2h. These are possible ceiling sums, not
 expected runtimes or spending allowances; run and iteration limits still cap
 every step. Size actual allowances under the
@@ -107,15 +108,19 @@ optional module's keep-when test from the commission, and append
 `--exclude=steps/NN-NAME.md` for every module dropped.
 
 Exclusions are exact template-relative paths, such as crew's
-`--exclude=steps/05-CHALLENGE.md`, never globs. Do not exclude the whole steps
+`--exclude=steps/06-CHALLENGE.md`, never globs. Do not exclude the whole steps
 directory: the package fallback steps may then seed. WORK owns the complete
 ordinary product, including its construction, interpretation, checks, and
 reporting; it consumes applicable advice and early intake. Keep CHALLENGE and
 RESOLVE together for a named consequential concern, or exclude both. Crew's
-ATTACK can stand without PLAN or RESOLVE. INTEGRATE owns the semantic
-composition and affected checks of its selected returns. An unresolved finding
-from an earlier iteration survives removal of the step that raised it. Compose
-before launch or at a fully stopped boundary; see
+ATTACK can stand without PLAN or RESOLVE. MANAGE follows WORK at the node
+ceiling and owns the children's commissions, launch, census, supervision, and
+dispositions; it is core on admiral and optional elsewhere; where optional,
+MANAGE kept requires INTEGRATE kept, and a positive child grant with MANAGE
+excluded is an error. INTEGRATE owns the semantic composition and affected
+checks of its selected returns. An unresolved finding from an earlier
+iteration survives removal of the step that raised it. Compose before launch
+or at a fully stopped boundary; see
 [templates](../guides/templates.md) for changing a deployed node. A source step
 inventory change or renumbering requires fresh init: reseed can leave obsolete
 same-width filenames alongside the new chain.

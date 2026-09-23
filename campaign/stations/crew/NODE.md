@@ -100,10 +100,13 @@ the missing mathematics yourself.
   under `wiki/anatomy.md`. Commissions, budgets, logs, queues, and recovery
   notes stay in `$NODE_DIR/tmp/`, `$MEMORY_DIR`, or outside the repository.
 - **Children.** Delegate only within the commission and the ceilings, with
-  disjoint ownership and resources reserved for intake. Take in only settled,
-  committed returns, never while re-arming the child. Structural changes to a
-  deployed seed belong to the parent at a fully stopped boundary; never edit
-  your own steering files.
+  disjoint ownership and resources reserved for intake. WORK names the
+  children the work needs; MANAGE commissions, launches, censuses, supervises,
+  and writes their dispositions; INTEGRATE takes in only settled, committed
+  returns, never while re-arming the child. A stop of a running child is
+  within your authority but discouraged; record its reason and the spend
+  discarded. Structural changes to a deployed seed belong to the parent at a
+  fully stopped boundary; never edit your own steering files.
   In-harness threads are not children: they produce no returns, and their output
   is your own author work under every boundary of the commission.
 - **Machine and time.** Bound parallel computation, run long grinds under

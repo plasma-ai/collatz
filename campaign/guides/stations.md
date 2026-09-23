@@ -142,16 +142,29 @@ keep-when test answered from the commission alone:
   CHALLENGE tests that concern; RESOLVE adjudicates it and performs the affected
   work and checks. Ordinary author checks, construction, fidelity, execution,
   interpretation, and reporting remain in WORK when the pair is absent.
-- **INTEGRATE** follows WORK at `work_timeout` and is kept while children exist,
-  are permitted, or returns are pending. It owns composition and affected checks
-  of eligible returns under [[operations]]; PREPARE may take in already-settled
-  committed returns under the same procedure.
+- **MANAGE** follows WORK at the node ceiling and is kept while children exist,
+  are permitted by the launch grant, or returns are pending; on admiral it is
+  core and always kept. It owns the children's commissions, launch, census,
+  supervision, and dispositions, in the node's own Astra session. Form meets
+  function: the parent chooses each child's step set for the child's function,
+  so a node commissioned only to attack never carries MANAGE or INTEGRATE, and
+  an admiral always carries MANAGE. Where MANAGE is optional, MANAGE kept
+  requires INTEGRATE kept, and a positive child grant with MANAGE excluded is an
+  error. Stopping a running child is within the parent's authority but
+  discouraged: the child's cap and step timeout already bound it, and a
+  mid-flight stop returns nothing; a stop is recorded with its reason and the
+  discarded spend.
+- **INTEGRATE** follows MANAGE at `work_timeout` and is kept while children
+  exist, are permitted, or returns are pending. It owns composition and affected
+  checks of eligible returns under [[operations]]; PREPARE may take in
+  already-settled committed returns under the same procedure.
 
 Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, WORK, and
-COMMIT. Surveyor has only those steps: WORK owns examination design, the
-complete commissioned report, and keeper evidence within its frozen read set.
-PLAN advice and ordinary intake alone do not require RESOLVE. Independent
-examination remains a separately justified commission under [[verification]].
+COMMIT; admiral also keeps MANAGE. Surveyor has only those steps: WORK owns
+examination design, the complete commissioned report, and keeper evidence within
+its frozen read set. PLAN advice and ordinary intake alone do not require
+RESOLVE. Independent examination remains a separately justified commission under
+[[verification]].
 
 Librarian instead keeps PREPARE, INVENTORY, EXTRACT, INTEGRATE, and COMMIT, with
 no optional modules. Its INTEGRATE owns source integration and candidate

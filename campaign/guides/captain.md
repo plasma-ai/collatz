@@ -180,7 +180,7 @@ checkpoint reports and the closeout. The captain commissions and launches the
 top admiral and nothing else.
 
 **Commissions are written during the run.** No child commission is drafted
-before the run. Each admiral writes its children's commissions during its WORK
+before the run. Each admiral writes its children's commissions during its MANAGE
 from the general instructions in `campaign/` and the problem-specific leads on
 the research pages; the mathematics of a route lives on its lead page, never in
 `campaign/`. The captain writes one commission, the top admiral's, in the form
@@ -195,7 +195,8 @@ to the commissions its children write. It also carries, in one paragraph, the
 roots the node may write under and the tools it may run, and the form each shell
 command takes so the harness runs it without a prompt, because an unattended
 node cannot answer one. Stations come from the charters ([[stations]] "Choose by
-the work"): INTEGRATE is kept on every admiral and excluded on leaves.
+the work"): MANAGE and INTEGRATE are kept on every admiral and excluded on
+leaves.
 
 **Claim-ID coordination.** Before the first launch, read the highest allocated
 ID from the generated ledger and grant the top admiral one open range above it.
@@ -310,18 +311,20 @@ each in the node's receipt folder.
 
 **Children launched by an admiral.** A child is initialized and started by its
 parent from the parent's worktree, so the parent owns the child's launch
-preflight, census, supervision, reading and integration ([[operations]]
-"Communication and child intake"). The top admiral's commission delegates the
-guide's launch recipe, the host reading, which an admiral runs as
-`bash campaign/scripts/ops/host_reading.sh launch` from its own worktree (the
-scripts fork with the tree), `fractal node diff` before the start and the rule
-that no child writes under `lean/` unless its commission says so. At the next
-liveness block the captain copies each new child's row into the ledger under the
-root's row, marked armed by the parent, and runs `inspect_node.sh` read-only on
-the child's worktree with the commission read from its `NODE.md`; a running
-child is never stopped for the inspection. A child's cap needs no ledger entry
-before its first paid step: the root's cap is the subtree cap, and the arming
-rule booked every admitted child before the root started.
+preflight, census, supervision, reading and integration: its MANAGE commissions,
+launches, censuses and supervises, and its INTEGRATE takes the settled,
+committed returns ([[operations]] "Communication and child intake"). The top
+admiral's commission delegates the guide's launch recipe, the host reading,
+which an admiral runs as `bash campaign/scripts/ops/host_reading.sh launch` from
+its own worktree (the scripts fork with the tree), `fractal node diff` before
+the start and the rule that no child writes under `lean/` unless its commission
+says so. At the next liveness block the captain copies each new child's row into
+the ledger under the root's row, marked armed by the parent, and runs
+`inspect_node.sh` read-only on the child's worktree with the commission read
+from its `NODE.md`; a running child is never stopped for the inspection. A
+child's cap needs no ledger entry before its first paid step: the root's cap is
+the subtree cap, and the arming rule booked every admitted child before the root
+started.
 
 ## Spend rules
 

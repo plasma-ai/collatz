@@ -28,17 +28,10 @@ from a checked proof, and disclose unverified source dependence. Develop the
 connection far enough to show its mathematical effect and choose the probe that
 best resolves the consequential uncertainty.
 
-Compose authorized children with the selection procedure in
-`campaign/guides/commissioning.md`. Give each its actual inputs, mathematical
-product, exact interface, allowed writes, acceptance test, resources, and intake
-owner. Supply or establish an editable sketch for a child's sustained attack;
-inspect its rendered commission, inventory, routing, and
-`fractal node diff <child>` before launch. Supervise the work and interfaces;
-resolve blocked contributors' questions yourself or give each an explicit
-authorized owner. Consume review-trigger notices and decide the response within
-authority: commission review of a frozen subject, redirect, or decline with
-reasons. Reply through the same permitted channel so the contributor can close
-the item. Keep every contributor obligation and the combined argument current.
+When the program needs children the launch grant permits, name each child's
+task, mathematical product, and exact interface in the checkpoint and leave an
+editable sketch for its sustained attack there for MANAGE to commission; do not
+compose, launch, or supervise children in this step.
 
 Interpret the result in the research question's terms and write a coherent
 account of what the integrated work establishes, its evidence, and the remaining

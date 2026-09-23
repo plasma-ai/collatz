@@ -23,22 +23,26 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-ATTACK.md` | Opus 5.5 max, Claude session | work_timeout | optional | an Opus 5.5 construction or derivation could open the route | `--exclude=steps/02-ATTACK.md` |
 | `steps/03-WORK.md` | Astra, node session | work_timeout | core | always | |
-| `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
-| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/05-CHALLENGE.md` |
-| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/06-RESOLVE.md` |
-| `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
+| `steps/04-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/04-MANAGE.md` |
+| `steps/05-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/05-INTEGRATE.md` |
+| `steps/06-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/06-CHALLENGE.md` |
+| `steps/07-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/07-RESOLVE.md` |
+| `steps/08-COMMIT.md` | Astra, node session | node | core | always | |
 
 The core chain is PREPARE, WORK, COMMIT. Answer each optional module's test from
 the commission and append its flag when the answer is no. Keep CHALLENGE and
 RESOLVE together or exclude both. PLAN, ATTACK, or intake alone does not require
 RESOLVE: WORK consumes advice, construction, early intake, and unresolved
 findings; INTEGRATE owns its selected returns and affected checks. ATTACK may
-run without PLAN or the review pair. INTEGRATE admits only returns settled and
+run without PLAN or the review pair. MANAGE follows WORK at the node ceiling
+and owns the children's commissions, launch, census, supervision, and
+dispositions; MANAGE kept requires INTEGRATE kept, and a positive child grant
+with MANAGE excluded is an error. INTEGRATE admits only returns settled and
 committed at its start; later arrivals need an explicit authorized next owner.
 
 The node ceiling is the preset `step_timeout = "2h"` or its actual
 `--step-timeout` override. At the defaults the core sums to **10h** (one work
-and two node ceilings) and the full superset to **32h** (four work and four
+and two node ceilings) and the full superset to **34h** (four work and five
 node ceilings). These are possible ceiling sums, not expected runtimes or
 allowances to consume; run and iteration limits still apply. A step reaching
 its ceiling ends the iteration's remaining steps; see
@@ -74,9 +78,10 @@ without inventing a sketch for a bounded task. PREPARE, WORK, COMMIT: **10h**.
 ```sh
 --exclude=steps/01-PLAN.md \
 --exclude=steps/02-ATTACK.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md \
---exclude=steps/06-RESOLVE.md
+--exclude=steps/04-MANAGE.md \
+--exclude=steps/05-INTEGRATE.md \
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
 ```
 
 **Open next move.** The next useful link in the attack is unclear; Astra carries
@@ -85,9 +90,10 @@ concern is named. PREPARE, PLAN, WORK, COMMIT: **12h**.
 
 ```sh
 --exclude=steps/02-ATTACK.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md \
---exclude=steps/06-RESOLVE.md
+--exclude=steps/04-MANAGE.md \
+--exclude=steps/05-INTEGRATE.md \
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
 ```
 
 **Opus 5.5 construction with a clear next move.** An Opus 5.5 construction or
@@ -98,9 +104,10 @@ COMMIT: **16h**. ATTACK requires neither PLAN nor RESOLVE.
 
 ```sh
 --exclude=steps/01-PLAN.md \
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md \
---exclude=steps/06-RESOLVE.md
+--exclude=steps/04-MANAGE.md \
+--exclude=steps/05-INTEGRATE.md \
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
 ```
 
 **Stuck route with an open next move.** Fable advice can identify the next
@@ -109,31 +116,33 @@ the construction's follow-through; no separate review concern is named. PREPARE,
 PLAN, ATTACK, WORK, COMMIT: **18h**.
 
 ```sh
---exclude=steps/04-INTEGRATE.md \
---exclude=steps/05-CHALLENGE.md \
---exclude=steps/06-RESOLVE.md
+--exclude=steps/04-MANAGE.md \
+--exclude=steps/05-INTEGRATE.md \
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
 ```
 
 **Attack with bounded child probes.** The next useful move is clear and the
 commission explicitly grants two disjoint bounded child probes, supervision,
 and intake resources. No Opus 5.5 construction or review concern is named.
-WORK composes early returns; INTEGRATE handles eligible later returns. PREPARE,
-WORK, INTEGRATE, COMMIT: **16h**. Set the child ceilings to this actual grant:
+WORK names the probes and composes early returns; MANAGE commissions and
+supervises them; INTEGRATE handles eligible later returns. PREPARE, WORK,
+MANAGE, INTEGRATE, COMMIT: **18h**. Set the child ceilings to this actual grant:
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
 --exclude=steps/01-PLAN.md \
 --exclude=steps/02-ATTACK.md \
---exclude=steps/05-CHALLENGE.md \
---exclude=steps/06-RESOLVE.md
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
 ```
 
 **Child probes with a named inference to challenge.** The commission explicitly
 grants two disjoint bounded probes, supervision, and intake resources. The next
 useful allocation is unclear, so PLAN advises. It names a consequential
 inference in the combined argument for internal CHALLENGE and RESOLVE; no
-Opus 5.5 construction is needed. PREPARE, PLAN, WORK, INTEGRATE, CHALLENGE,
-RESOLVE, COMMIT: **26h**.
+Opus 5.5 construction is needed. PREPARE, PLAN, WORK, MANAGE, INTEGRATE,
+CHALLENGE, RESOLVE, COMMIT: **28h**.
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
@@ -149,5 +158,6 @@ COMMIT: **18h**.
 ```sh
 --exclude=steps/01-PLAN.md \
 --exclude=steps/02-ATTACK.md \
---exclude=steps/04-INTEGRATE.md
+--exclude=steps/04-MANAGE.md \
+--exclude=steps/05-INTEGRATE.md
 ```

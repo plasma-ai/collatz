@@ -45,16 +45,16 @@ GUIDANCE_FILES = (
 )
 IMPORT_FILES = ('pyproject.toml', 'uv.lock', 'tools/README.md')
 CHAINS = {
-    'admiral': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'crew': 'PREPARE PLAN ATTACK WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'scout': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'admiral': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'crew': 'PREPARE PLAN ATTACK WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'scout': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
     'surveyor': 'PREPARE WORK COMMIT',
-    'shipwright': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
-    'engineer': 'PREPARE PLAN WORK INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'shipwright': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
+    'engineer': 'PREPARE PLAN WORK MANAGE INTEGRATE CHALLENGE RESOLVE COMMIT',
     'librarian': 'PREPARE INVENTORY EXTRACT INTEGRATE COMMIT',
 }
 CORE = {
-    'admiral': {'PREPARE', 'WORK', 'COMMIT'},
+    'admiral': {'PREPARE', 'WORK', 'MANAGE', 'COMMIT'},
     'crew': {'PREPARE', 'WORK', 'COMMIT'},
     'scout': {'PREPARE', 'WORK', 'COMMIT'},
     'surveyor': {'PREPARE', 'WORK', 'COMMIT'},
@@ -299,8 +299,18 @@ def documented_recipes(station, readme):
     return recipes
 
 
-def validate_selection(station, excludes):
-    """Validate the station's core and coupled review module before deployment."""
+def child_grant(node_options):
+    """Whether the documented init options raise any child cap above the zero preset."""
+    return any(value > 0 for key, value in node_options
+               if key in ('max_depth', 'max_children', 'max_descendants'))
+
+
+def optional_manage(station):
+    return 'MANAGE' in CHAINS[station].split() and 'MANAGE' not in CORE[station]
+
+
+def validate_selection(station, excludes, node_options=()):
+    """Validate the station's core, coupled review module, and child modules before deployment."""
     full = {'steps/' + filename for filename in filenames(station)}
     if not set(excludes) <= full or len(excludes) != len(set(excludes)):
         raise ValueError(f'{station}: unknown or repeated exclusion: {excludes}')
@@ -310,6 +320,13 @@ def validate_selection(station, excludes):
     if 'CHALLENGE' in CHAINS[station].split():
         if ('CHALLENGE' in kept) != ('RESOLVE' in kept):
             raise ValueError(f'{station}: CHALLENGE and RESOLVE must be selected together')
+    if optional_manage(station) and 'MANAGE' in kept and 'INTEGRATE' not in kept:
+        raise ValueError(f'{station}: MANAGE requires INTEGRATE')
+    if 'MANAGE' in CHAINS[station].split() and child_grant(node_options):
+        if 'MANAGE' not in kept:
+            raise ValueError(f'{station}: child grant without MANAGE')
+        if 'INTEGRATE' not in kept:
+            raise ValueError(f'{station}: child grant without intake')
     return kept
 
 
@@ -326,6 +343,8 @@ def cases_for(station, readme):
             'attack_without_plan_or_resolve': {'PREPARE', 'ATTACK', 'WORK', 'COMMIT'},
             'challenge_without_plan': {'PREPARE', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
             'plan_challenge_without_attack': {'PREPARE', 'PLAN', 'WORK', 'CHALLENGE', 'RESOLVE', 'COMMIT'},
+            'integrate_without_manage': {'PREPARE', 'WORK', 'INTEGRATE', 'COMMIT'},
+            'attack_with_manage_and_integrate': {'PREPARE', 'ATTACK', 'WORK', 'MANAGE', 'INTEGRATE', 'COMMIT'},
         }
         for label, kept in interactions.items():
             cut = exclusions_for(station, kept)
@@ -342,14 +361,47 @@ def cases_for(station, readme):
                               documented_argv=(*launch.documented_argv, *route_flags),
                               fixture_substitutions=launch.fixture_substitutions))
     for case in cases:
-        kept = validate_selection(station, case.excludes)
-        child_caps = {key: value for key, value in case.node_options
-                      if key in ('max_depth', 'max_children', 'max_descendants')}
-        if any(value > 0 for value in child_caps.values()):
-            assert 'INTEGRATE' in kept, (station, 'Child grant without intake', case)
+        validate_selection(station, case.excludes, case.node_options)
         if station in ('surveyor', 'librarian'):
-            assert not any(child_caps.values()), (station, 'Leaf station child grant', case)
+            assert not child_grant(case.node_options), (station, 'Leaf station child grant', case)
     return cases
+
+
+def invalid_selections(station):
+    """Selections the validator must refuse, each with the substring its error names."""
+    chain = set(CHAINS[station].split())
+    invalid = [('unknown_step', ('steps/99-UNKNOWN.md',), (), 'unknown or repeated exclusion')]
+    invalid.extend((f'without_core_{step.lower()}', exclusions_for(station, chain - {step}), (),
+                    'excluded a core step') for step in sorted(CORE[station]))
+    if 'CHALLENGE' in chain:
+        invalid.extend((f'without_{step.lower()}', exclusions_for(station, chain - {step}), (),
+                        'selected together') for step in ('CHALLENGE', 'RESOLVE'))
+    grant = (('max_depth', 1), ('max_children', 1), ('max_descendants', 1))
+    if optional_manage(station):
+        invalid.append(('manage_without_integrate', exclusions_for(station, chain - {'INTEGRATE'}), (),
+                        'MANAGE requires INTEGRATE'))
+        invalid.append(('child_grant_without_manage', exclusions_for(station, chain - {'MANAGE'}), grant,
+                        'child grant without MANAGE'))
+    elif 'MANAGE' in chain:
+        # Admiral's core MANAGE is already covered by its core-exclusion case.
+        invalid.append(('child_grant_without_intake', exclusions_for(station, chain - {'INTEGRATE'}), grant,
+                        'child grant without intake'))
+    return invalid
+
+
+def assert_refused(station, invalid):
+    """Every invalid selection raises the named ValueError; an acceptance is a defect."""
+    refused = []
+    for label, excludes, node_options, message in invalid:
+        try:
+            validate_selection(station, excludes, node_options)
+        except ValueError as error:
+            assert message in str(error), (station, label, str(error))
+            refused.append({'case': f'{station}_{label}', 'exclude': list(excludes),
+                            'node_options': dict(node_options), 'validator_rejected': str(error)})
+        else:
+            raise AssertionError((station, 'Invalid selection accepted', label, excludes, node_options))
+    return refused
 
 
 def expected_frontmatter(station, step_name, case):
@@ -440,7 +492,7 @@ def assert_shared_station_inputs(station_root):
         assert len(set(contents.values())) == 1, ('Shared charter section differs', section, stations)
         checks.append({'section': section, 'stations': list(stations),
                        'sha256': hashlib.sha256(contents[stations[0]].encode()).hexdigest()})
-    for step_name in ('PREPARE', 'INTEGRATE', 'CHALLENGE', 'RESOLVE', 'COMMIT'):
+    for step_name in ('PREPARE', 'MANAGE', 'INTEGRATE', 'CHALLENGE', 'RESOLVE', 'COMMIT'):
         contents = {}
         for station in research:
             filename = next(filename for filename in filenames(station) if names([filename])[0] == step_name)
@@ -767,20 +819,7 @@ def check_source(source, receipt=None):
                         result = environment.from_string(text).render(work_timeout=case.work_timeout)
                         assert_frontmatter_text(result, expected_frontmatter(station, step_name, case), filename)
                 steps.append(SimpleNamespace(agent='claude' if '\nagent: claude\n' in text else None))
-            refused = []
-            invalid = [(filename,) for filename in ('steps/99-UNKNOWN.md',)]
-            invalid.extend(exclusions_for(station, set(CHAINS[station].split()) - {step})
-                           for step in sorted(CORE[station]))
-            if 'CHALLENGE' in CHAINS[station].split():
-                invalid.extend(exclusions_for(station, set(CHAINS[station].split()) - {step})
-                               for step in ('CHALLENGE', 'RESOLVE'))
-            for excludes in invalid:
-                try:
-                    validate_selection(station, excludes)
-                except ValueError:
-                    refused.append(excludes)
-                else:
-                    raise AssertionError((station, 'Invalid selection accepted', excludes))
+            refused = assert_refused(station, invalid_selections(station))
             for path in (directory / 'scripts').glob('*.sh'):
                 run(['bash', '-n', str(path)], cwd=source)
                 assert path.stat().st_mode & 0o111, ('Script not executable', path)
@@ -925,7 +964,7 @@ def main():
             'Setup checks explicit step agents; whole-node Fable Surveyor binary availability belongs to owner preflight.',
             'Documented recipes and named extra interactions are tested, not arbitrary subsets.',
             'Literal recipe flags reach dormant init; named task/input/resource placeholders are recorded substitutions.',
-            'CHALLENGE/RESOLVE selection is a station-validator preflight check, not a Fractal runtime restriction.',
+            'CHALLENGE/RESOLVE pairing and the MANAGE/INTEGRATE child-grant rules are station-validator preflight checks, not Fractal runtime restrictions.',
             'Librarian high-effort pins and separate max Surveyor dispatch are checked; source-fidelity commissioning and independence require human review.',
             'Step timeout replacement is dispatched; run/iteration deadlines and monetary enforcement need real-loop tests.',
             'Reading input bytes are available; reading compliance and pruning duties need review.',
@@ -1074,27 +1113,7 @@ def main():
                     front = expected_frontmatter(station, step_name, Case('source', work_timeout='{{ work_timeout }}'))
                     assert_frontmatter_text((source_dir / 'steps' / filename).read_text(), front,
                                             f'{station}/steps/{filename}')
-                for missing in sorted(CORE[station]):
-                    excludes = exclusions_for(station, set(CHAINS[station].split()) - {missing})
-                    try:
-                        validate_selection(station, excludes)
-                    except ValueError as error:
-                        assert 'excluded a core step' in str(error), str(error)
-                        receipt['checks'].append({'case': f'{station}_without_core_{missing.lower()}',
-                                                  'validator_rejected': str(error)})
-                    else:
-                        raise AssertionError(f'{station}: excluded core step accepted: {missing}')
-                if 'CHALLENGE' in CHAINS[station].split():
-                    for missing in ('CHALLENGE', 'RESOLVE'):
-                        excludes = exclusions_for(station, set(CHAINS[station].split()) - {missing})
-                        try:
-                            validate_selection(station, excludes)
-                        except ValueError as error:
-                            assert 'selected together' in str(error), str(error)
-                            receipt['checks'].append({'case': f'{station}_without_{missing.lower()}',
-                                                      'validator_rejected': str(error)})
-                        else:
-                            raise AssertionError(f'{station}: half-selected review module accepted')
+                receipt['checks'].extend(assert_refused(station, invalid_selections(station)))
                 assert json.loads((source_dir / 'config.json').read_text()) == NODE_CONFIG
                 expected_codex = {**CODEX_CONFIG}
                 if station == 'surveyor':
