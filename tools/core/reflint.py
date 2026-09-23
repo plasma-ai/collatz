@@ -18,6 +18,9 @@ checkout's ``.fractal/`` or ``.worktrees/`` tree) -- the convention-8
 sweep, unmasked and repository-wide. Findings are ``path:line: message``
 diagnostics; advisory notes (a skipped manifest check while ``lean/`` is
 absent, a proof landed ahead of its wiki promotion) travel separately.
+The two markdown surfaces skip a library canonical -- the ``.md`` at a
+held PDF's stem in its ``collatz/library/<folder>/``, the paper's own
+words in full and never a page.
 """
 
 from __future__ import annotations
@@ -36,7 +39,7 @@ from tools.constants import (
     STANDING_FILE,
     WIKI_ROOTS,
 )
-from tools.core.files import readable_files, repository_files
+from tools.core.files import is_library_canonical, readable_files, repository_files
 from tools.typing import PathLike
 
 __all__ = [
@@ -633,6 +636,8 @@ def _markdown_files(root: pathlib.Path) -> list[pathlib.Path]:
         if path.suffix == '.md'
         and not any(part.startswith('.') for part in path.relative_to(root).parts)
         and 'node_modules' not in path.relative_to(root).parts
+        # a library canonical is the paper's own text, not a page
+        and not is_library_canonical(root, path)
     ]
 
 

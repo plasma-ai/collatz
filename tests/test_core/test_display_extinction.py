@@ -27,6 +27,7 @@ __all__ = [
     'test_eval_failure_is_a_diagnostic_not_a_traceback',
     'test_irrational_certificates_reject_perturbed_digits',
     'test_old_form_fixture_tree_fails_with_correct_directions',
+    'test_library_canonicals_are_outside_the_scan',
     'test_every_registered_site_deletion_fails',
     'test_regression_fixture_and_registered_tree_pass',
 ]
@@ -179,6 +180,22 @@ def test_old_form_fixture_tree_fails_with_correct_directions(
         'ROUND-UP',
     ]
     assert any('forbidden bare irrational' in issue.message for issue in report.issues)
+
+
+def test_library_canonicals_are_outside_the_scan(tmp_path: pathlib.Path) -> None:
+    """Test the paper's decimals beside its PDF never count while its pages' do."""
+    # a library source folder: the held PDF, the converter's canonical with
+    # the paper's own rounded display, and a result page repeating it
+    source = tmp_path / 'collatz' / 'library' / 'author_2001_slug'
+    source.mkdir(parents=True)
+    (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
+    (source / 'author_2001_slug.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
+    (source / 'theorem_1.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
+    report = audit_display_extinction(tmp_path, require_registered=False)
+    assert report.files_swept == 1
+    assert [hit.path for hit in report.offending] == [
+        'collatz/library/author_2001_slug/theorem_1.md'
+    ]
 
 
 def test_every_registered_site_deletion_fails(tmp_path: pathlib.Path) -> None:

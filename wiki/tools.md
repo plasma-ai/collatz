@@ -259,6 +259,12 @@ findings (`path:line: message` on stdout, advisory notes on stderr):
    appear in the publication tree. Outside a Git checkout the machine-local
    sweep is skipped with a note.
 
+Surfaces 1 and 2 skip a converter canonical -- the `.md` at a held PDF's stem in
+its `collatz/library/<folder>/`, the paper's own words in full and never a page
+-- and the predicate is `is_library_canonical` in `tools/core/files.py`, so
+widening or narrowing the exemption is a tools change covered by the tools test
+suite.
+
 **Manifest schema the linter reads** (the contract for `lake exe audit`): either
 a JSON array of fully qualified declaration-name strings, or an object whose
 `declarations` array holds strings or objects carrying a `name` field. Anything
@@ -281,7 +287,11 @@ checks. The registers are the module-level tables `REPAIRED_SITES` and
 site is a tools change covered by the tools test suite. Exit 0 means those
 checks pass and the required sites remain present. Exponent expressions and
 unregistered irrational displays are outside that coverage and need separate
-justification.
+justification. The scan skips a converter canonical -- the `.md` at a held PDF's
+stem in its `collatz/library/<folder>/`, the paper's own words in full and never
+edited to satisfy a check -- and the predicate is `is_library_canonical` in
+`tools/core/files.py`, so the exemption is a tools change covered by the tools
+test suite.
 
 ### Gate battery command
 

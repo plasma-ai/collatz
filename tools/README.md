@@ -93,8 +93,10 @@ check is skipped with a note on stderr); and every tracked or non-ignored
 untracked text file is free of machine-local references -- absolute home paths,
 the private temp root, and paths into another checkout's `.fractal/` or
 `.worktrees/` tree -- with those two trees themselves exempt and noted on
-stderr. Findings print as `path:line: message` diagnostics; the exit code is the
-contract (0 clean, 1 findings).
+stderr. The two markdown surfaces skip a converter canonical -- the `.md` at a
+held PDF's stem in its `collatz/library/<folder>/`, the paper's own words in
+full and never a page. Findings print as `path:line: message` diagnostics; the
+exit code is the contract (0 clean, 1 findings).
 
 Command errors exit 2; completed checks with failing findings exit 1.
 
@@ -112,7 +114,10 @@ the module-level tables `REPAIRED_SITES` and `REGISTERED_IRRATIONAL` in
 `tools/core/display_extinction.py`, so registering a site is a tools change
 covered by the tools test suite. Exit 0 means those checks pass and the required
 sites remain present. Exponent expressions and unregistered irrational displays
-are outside that coverage and need separate justification.
+are outside that coverage and need separate justification. The scan skips a
+converter canonical -- the `.md` at a held PDF's stem in its
+`collatz/library/<folder>/`, the paper's own words in full and never edited to
+satisfy a check.
 
 Install the repo-local git hooks (the pre-push backstop):
 

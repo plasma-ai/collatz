@@ -2,12 +2,20 @@
 
 from __future__ import annotations
 
+import json
 import pathlib
+import re
 import subprocess
 
 import pytest
+import wiki.util.glob
 
-from tools.core.files import prospective_tree, readable_files, repository_files
+from tools.core.files import (
+    is_library_canonical,
+    prospective_tree,
+    readable_files,
+    repository_files,
+)
 
 from .._helpers import run_git, write_page
 
@@ -19,6 +27,8 @@ __all__ = [
     'test_repository_files_does_not_mask_git_errors',
     'test_readable_files_retains_source_checks_without_git',
     'test_readable_files_prefers_git_ignore_policy',
+    'test_library_canonicals_are_markdown_beside_a_held_pdf',
+    'test_library_canonical_slots_are_fenced_from_the_wiki_and_nothing_else',
     'test_prospective_tree_reads_the_working_tree_and_spares_the_index',
     'test_prospective_tree_rejects_non_top_level_roots',
     'test_prospective_tree_fails_when_git_is_missing',
@@ -133,6 +143,65 @@ def test_readable_files_prefers_git_ignore_policy(tmp_path: pathlib.Path) -> Non
     source = write_page(tmp_path / 'source.md', '# Source')
     write_page(tmp_path / 'ignored.md', '# Ignored')
     assert readable_files(tmp_path) == [ignore, source]
+
+
+def test_library_canonicals_are_markdown_beside_a_held_pdf(
+    tmp_path: pathlib.Path,
+) -> None:
+    """Test a canonical is markdown at a held PDF's stem inside a library folder."""
+    # a library source folder holding its PDF, the canonical, and a result
+    # page; a theory page beside a PDF of its own stem
+    source = tmp_path / 'collatz' / 'library' / 'author_2001_slug'
+    canonical = write_page(source / 'author_2001_slug.md', '# The paper')
+    (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
+    page = write_page(source / 'theorem_1.md', '# Theorem 1')
+    theory = write_page(tmp_path / 'collatz' / 'theory' / 'notes.md', '# Notes')
+    (tmp_path / 'collatz' / 'theory' / 'notes.pdf').write_text('stub', encoding='utf-8')
+    assert is_library_canonical(tmp_path, canonical) is True
+    assert is_library_canonical(tmp_path, page) is False
+    assert is_library_canonical(tmp_path, theory) is False
+
+
+def test_library_canonical_slots_are_fenced_from_the_wiki_and_nothing_else() -> None:
+    """Every canonical slot of the real library matches a wiki exclude, no page does.
+
+    ``wiki update`` adopts a bare ``.md`` as a page and writes front
+    matter into it, so the slot beside every held PDF
+    (``collatz/library/<folder>/<stem>.md``) must match an
+    ``exclude.patterns`` glob of the mathematics wiki -- a PDF whose slug
+    carries no year needs its own line -- while no page at that depth
+    without a sibling PDF may match one, or the fence would hide it.
+    """
+    # compile the mathematics wiki's fence as the wiki tool does
+    root = pathlib.Path(__file__).resolve().parents[2]
+    wiki_root = root / 'collatz'
+    settings = json.loads(
+        (wiki_root / '.wiki' / 'settings.json').read_text(encoding='utf-8')
+    )
+    fence = [
+        re.compile(wiki.util.glob.translate(pattern))
+        for pattern in settings['exclude']['patterns']
+    ]
+
+    def fenced(path: pathlib.Path) -> bool:
+        relative = path.relative_to(wiki_root).as_posix()
+        return any(compiled.match(relative) for compiled in fence)
+
+    # every held PDF's canonical slot is fenced
+    library = wiki_root / 'library'
+    unfenced = [
+        pdf.with_suffix('.md').relative_to(wiki_root).as_posix()
+        for pdf in sorted(library.glob('*/*.pdf'))
+        if not fenced(pdf.with_suffix('.md'))
+    ]
+    assert unfenced == []
+    # no page at that depth without a sibling PDF is fenced
+    hidden = [
+        page.relative_to(wiki_root).as_posix()
+        for page in sorted(library.glob('*/*.md'))
+        if not is_library_canonical(root, page) and fenced(page)
+    ]
+    assert hidden == []
 
 
 def test_prospective_tree_reads_the_working_tree_and_spares_the_index(

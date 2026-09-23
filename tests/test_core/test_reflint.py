@@ -20,6 +20,7 @@ __all__ = [
     'test_code_blocks_and_external_targets_never_count',
     'test_dangling_wikilinks_are_findings',
     'test_wikilink_code_and_placeholder_targets_never_count',
+    'test_library_canonicals_are_outside_the_markdown_sweeps',
     'test_wikilinks_with_bracketed_and_wrapped_labels',
     'test_generated_views_must_regenerate_to_an_empty_diff',
     'test_research_has_no_required_ladder_taxonomy',
@@ -239,6 +240,28 @@ def test_wikilink_code_and_placeholder_targets_never_count(
     )
     report = lint_references(repo)
     assert report.issues == ()
+
+
+def test_library_canonicals_are_outside_the_markdown_sweeps(
+    repo: pathlib.Path,
+) -> None:
+    """Test the paper's text beside its PDF is never a finding while its pages are."""
+    # a library source folder: the held PDF, the converter's canonical
+    # carrying the paper's LaTeX brackets and a figure link, and a result
+    # page with a dangling wikilink
+    source = repo / 'collatz' / 'library' / 'author_2001_slug'
+    write_page(
+        source / 'author_2001_slug.md',
+        '# The paper',
+        '',
+        'Write $[[z]]$ for the integer part of $z$; see ![Figure 1](figure_1.png).',
+    )
+    (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
+    write_page(source / 'theorem_1.md', '# Theorem 1', '', 'See [[absent]].')
+    report = lint_references(repo)
+    assert report.issues == (
+        "collatz/library/author_2001_slug/theorem_1.md:3: dangling wikilink 'absent'",
+    )
 
 
 @pytest.mark.parametrize('separator', ['|', r'\|'])

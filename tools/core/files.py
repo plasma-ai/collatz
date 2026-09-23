@@ -17,6 +17,7 @@ __all__ = [
     'repository_files',
     'readable_files',
     'reaches_precommit',
+    'is_library_canonical',
     'prospective_tree',
 ]
 
@@ -27,6 +28,9 @@ _PRECOMMIT_EXCLUDED_ROOT = 'collatz/'
 #: shell scripts under this prefix
 _PRECOMMIT_LEAN_ROOT = 'lean/'
 _PRECOMMIT_LEAN_SCRIPTS = 'lean/scripts/'
+
+#: the mathematics wiki's library of held sources, one folder per source
+_LIBRARY_ROOT = pathlib.Path('collatz/library')
 
 
 def repository_files(root: pathlib.Path) -> list[pathlib.Path]:
@@ -116,6 +120,23 @@ def reaches_precommit(name: str) -> bool:
     if name.startswith(_PRECOMMIT_LEAN_ROOT):
         return name.startswith(_PRECOMMIT_LEAN_SCRIPTS) and name.endswith('.sh')
     return True
+
+
+def is_library_canonical(root: pathlib.Path, path: pathlib.Path) -> bool:
+    """Return whether ``path`` is the converter's canonical beside a held PDF.
+
+    A ``.md`` directly inside one library source folder
+    (``collatz/library/<folder>/<stem>.md``) whose sibling ``<stem>.pdf``
+    exists is the paper's own words in full, not a corpus page, so a
+    read-only check over pages leaves it out: no check reads it as a
+    page, and none may demand edits to the paper's text.
+    """
+    # only markdown directly inside one library source folder qualifies
+    relative = path.relative_to(root)
+    if path.suffix != '.md' or relative.parent.parent != _LIBRARY_ROOT:
+        return False
+    # the converter's canonical beside a held PDF is the paper's text, not a page
+    return path.with_suffix('.pdf').is_file()
 
 
 def prospective_tree(

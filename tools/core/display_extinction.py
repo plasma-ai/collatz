@@ -33,7 +33,7 @@ from typing import Optional
 
 from tools.constants import MATH_DIR
 from tools.core.exactlog import log2_enclosure
-from tools.core.files import readable_files
+from tools.core.files import is_library_canonical, readable_files
 from tools.typing import PathLike
 
 __all__ = [
@@ -858,7 +858,12 @@ def _verify_irrational_sites(root: pathlib.Path) -> list[Diagnostic]:
 def audit_display_extinction(
     root: PathLike, *, require_registered: bool = True
 ) -> DisplayReport:
-    """Audit every ``.md`` and ``.py`` byte below ``root/collatz``."""
+    """Audit every ``.md`` and ``.py`` byte below ``root/collatz``.
+
+    A library canonical -- the ``.md`` at a held PDF's stem in its
+    ``collatz/library/<folder>/``, the paper's own words in full -- is not
+    swept.
+    """
     repository = pathlib.Path(root).expanduser().resolve()
     math_root = repository / MATH_DIR
     if not math_root.is_dir():
@@ -872,6 +877,9 @@ def audit_display_extinction(
     files = 0
     for path in readable_files(repository):
         if not path.is_relative_to(math_root) or path.suffix not in _SUFFIXES:
+            continue
+        # a library canonical is the paper's own text, not a page
+        if is_library_canonical(repository, path):
             continue
         files += 1
         relative = path.relative_to(repository).as_posix()
