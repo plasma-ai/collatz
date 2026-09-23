@@ -183,13 +183,15 @@ none as a proof dependency.
 records; no consumer was changed.
 
 1. [[theory/spine_potential/L607_transducer_carry_sustainability/derivation/_index|L607's
-   derivation]] and its derivation page credit the odd-density threshold
+   derivation]] and its derivation page credited the odd-density threshold
    log 2/log 3 to "Terras 1976; Everett 1977" (the
    [[research/spine_potential/g1_tower_kill_l527/routes/afs_tape_dichotomy/_index|afs_tape_dichotomy
    route]] credits the same accounting to both papers without naming the
-   constant). Everett's print has no such constant; its threshold is
-   log 2/log(10/3), from the 5/3 bound (page 44). The constant must be
-   sourced from Terras or derived in-corpus.
+   constant), and now name Everett's printed threshold log 2/log(10/3),
+   page 44, display (7), crediting the log 2/log 3 cutoff, the
+   3/2-multiplier cutoff, to neither paper. Everett's print has no such
+   constant; its threshold is log 2/log(10/3), from the 5/3 bound (page
+   44). The constant must be sourced from Terras or derived in-corpus.
 2. L32's design note describes the "Terras/Everett counting mechanism" as
    consuming a two-branch multiplier with additive error and equidistribution
    of words at depth up to (1/2) log_2 N. Everett's count uses the exact
@@ -197,9 +199,9 @@ records; no consumer was changed.
    with no error term, valid only while the iterate exceeds 1. L32 describes
    its own axioms, not this statement; the note is recorded so that the label
    is not read as a transcription.
-3. L9's hook to this card says its Theorem 2 is "located and unread"; that
+3. L9's hook to this card said its Theorem 2 was "located and unread"; that
    was the card's state when L9 was woven. The read status above supersedes
-   it.
+   it, and the hook now reads "its Theorem 2 claims checked at page 45".
 4. L582 prints the title without the hyphen of "Number-Theoretic"; the print
    hyphenates it in the title and the running heads.
 

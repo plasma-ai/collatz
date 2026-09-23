@@ -178,7 +178,9 @@ extension). The linear-independence results the corpus knows from
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]]
 are attributed there to Tschakaloff's 1921 sequel, which is not held.
 This difference between the note's introduction and the print is
-recorded here; the Zudilin card is unchanged. Bundschuh's 1974
+recorded here; the Zudilin card now records that credit as the
+introduction's (page 1), the held print proving irrationality alone
+(Satz I and Satz II, page 63), and links this card. Bundschuh's 1974
 sharpening (Portugal. Math. 33) is not held. The series f of
 [[library/vaananen_wallisser_1989_tschakaloff_independence/_index|Väänänen–Wallisser (1989)]]
 is the same family, T_q(z) = f(qz) as that card records. No claim

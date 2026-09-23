@@ -239,8 +239,10 @@ without argument (page 80) and needs only the recurrence and the
 positivity of the denominators, as remarked above, while the carrier's
 proof runs through (3.33). That door's sentence and the shelf page
 [[library/dynamics_symbolic|dynamics_symbolic]]'s row carry the present
-reading; L187's link label "card unread" describes this card before it
-and is not changed here. The
+reading; L187's link label "card unread" described this card before it
+and now reads "card claims checked for the expansion scheme, display (1),
+page 78, and the digit bound, page 80; uniqueness and the carry rule read
+in Allouche-Shallit Theorem 3.9.1". The
 [[library/allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 card]] refers to the page-106 check retained above. The
 [[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós

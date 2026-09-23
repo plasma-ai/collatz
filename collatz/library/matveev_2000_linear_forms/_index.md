@@ -201,16 +201,19 @@ status.
 The third kind names the paper as a genre or a shelf neighbour and consumes
 no statement.
 [[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's source ledger]]
-excludes two-logarithm bounds of the Baker genre, naming
+excluded two-logarithm bounds of the Baker genre, naming
 Laurent–Mignotte–Nesterenko and Matveev, as having the shape
 exp(−C (log B)²);
 [[research/g2_divergence/div/twin_dwell_cap_l413/leads/two_log_second_measure/_index|the two_log_second_measure lead]]
-repeats that description. Against the print, Corollary 2.3 depends on the
+repeated that description. Against the print, Corollary 2.3 depends on the
 coefficient bound through ln(eB) to the first power, so for A ln 2 + B ln 3
 it is a polynomial lower bound, (e max(|A|, |B|))^{−κ} with κ ≈ 5.7·10^8;
 the exp-quadratic shape belongs to the two-logarithm bounds named in the
 same sentence. L328's exclusion of this print thus rests on the size of the
-exponent, not on its shape; the consumer is not changed. Genre mentions with
+exponent, not on its shape; the ledger now says so, naming Corollary 2.3,
+display (2.6), page 1219, as first power in ln(eB) and excluded by
+constants, not shape, with the exp-quadratic shape kept for
+Laurent–Mignotte–Nesterenko alone, and the lead follows it. Genre mentions with
 nothing to compare: L136's proof, L239's provenance fence, L381, its
 collar map and its fiber_condition_is_the_telescope_error lead (which
 names a Matveev-class three-log table), L527's break_ledger_rate door and
