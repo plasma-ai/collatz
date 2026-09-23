@@ -1,8 +1,8 @@
 ---
 requires_approval: false
 agent: claude
-model: claude-fable-5-1
-effort: xhigh
+model: claude-opus-5-5
+effort: max
 ---
 
 ## Challenge

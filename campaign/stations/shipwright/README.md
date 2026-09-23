@@ -22,7 +22,7 @@ completion condition; readiness is examination of the actual argument, not a
 | Step | Runs as | Ceiling | Module | Keep when | Exclude |
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
-| `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
+| `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
 | `steps/04-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission names a consequential inference or fidelity concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
@@ -47,7 +47,7 @@ commission for its retained steps, resources, and delivery work.
 
 The preset runs Codex `gpt-6-astra` at `max` in a continuous node with
 `sync: false` and zero child allowances; Astra owns every substantive step.
-PLAN pins Claude `claude-fable-5-1` at `xhigh` in its frontmatter. CHALLENGE is
+PLAN pins Claude `claude-fable-5-1` at `max` in its frontmatter. CHALLENGE is
 Astra in a fresh thread (`detached: true`) with the short reading list in its
 own step. Never override the node agent at launch: it would fold PLAN into the
 owner's session. `--model` and `--effort` at launch move only the Astra steps,

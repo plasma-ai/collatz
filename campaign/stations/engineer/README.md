@@ -18,7 +18,7 @@ Supply one literal `commission` string through a private TOML values file (see
 | Step | Runs as | Ceiling | Module | Keep when | Exclude |
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
-| `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
+| `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
 | `steps/04-CHALLENGE.md` | Astra, fresh thread | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/04-CHALLENGE.md` |
@@ -42,7 +42,7 @@ its ceiling ends the iteration's remaining steps; see
 
 The node preset is Codex `gpt-6-astra` at `max`, continuous, `sync: false`,
 with zero child allowances; Astra owns every substantive step. PLAN is pinned
-to `claude` / `claude-fable-5-1` / `xhigh` in its own frontmatter; CHALLENGE
+to `claude` / `claude-fable-5-1` / `max` in its own frontmatter; CHALLENGE
 runs on the node model in a fresh Astra thread (`detached: true`). Never
 override the node agent: `--agent=claude` would fold the Fable adviser into
 the owner's session. Node model or effort overrides change the Astra steps and

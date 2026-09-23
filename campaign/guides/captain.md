@@ -150,15 +150,16 @@ both `fractal node list --all --status active,paused --json` and
 keeps node commits off any push and is inherited by children; the captain's
 explicit push of validated `main` is a separate act.
 
-**Availability probe.** Before paying for any launch that keeps a Fable step,
-run the bounded low-effort availability check of [[readiness]] "Bounded live
-acceptance" from the clone and record its exit code, wall time, JSON and cost
-estimate as the first row of the ledger's runs-and-probes table. On failure,
-stop and repair authentication or exclude the Fable steps of the first node, and
-say which; a repaired route is not re-probed without the maintainer's word,
-because the probe is paid. The default route needs no probe: the loop's startup
-preflight covers it at each launch. Repeat the probe after any change to the
-agent binary, its authentication or the clone.
+**Availability probe.** Before paying for any launch that keeps a pinned Claude
+step, run the bounded low-effort availability check of [[readiness]] "Bounded
+live acceptance" from the clone against every pinned Claude route, Fable at
+`max` and Opus 5.5 at `max`, and record each exit code, wall time, JSON and cost
+estimate as the first rows of the ledger's runs-and-probes table. On failure,
+stop and repair authentication or exclude the unavailable pinned steps of the
+first node, and say which; a repaired route is not re-probed without the
+maintainer's word, because the probe is paid. The default route needs no probe:
+the loop's startup preflight covers it at each launch. Repeat the probe after
+any change to the agent binary, its authentication or the clone.
 
 ## The shape of the run
 
@@ -562,8 +563,8 @@ wiki revisions and dirty state at the receipt's start; station and template ref;
 the exact `fractal node init` command with every flag; the commission path and
 line count; node name and branch; tree-wide run ids; the pre-start inspection;
 start and end UTC; the steps that ran with observed agent, model, effort and end
-status (`served_model_reader.py` reads a Fable step's served model from the
-harness transcripts); cost spent and remaining per run; the end reason; the
+status (`served_model_reader.py` reads a pinned Claude step's served model from
+the harness transcripts); cost spent and remaining per run; the end reason; the
 observation checklist with a result per line; defects, decisive or not; the
 verdict per behavior; and the retained files. The first occurrence of any
 behavior the readiness acceptance did not establish is recorded verbatim.

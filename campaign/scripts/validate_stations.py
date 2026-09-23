@@ -356,13 +356,15 @@ def expected_frontmatter(station, step_name, case):
     front = {'requires_approval': 'false'}
     if station == 'librarian':
         front['effort'] = 'high'
-    fable = station != 'surveyor' and (
+    pinned = station != 'surveyor' and (
         step_name == 'PLAN' or (station == 'crew' and step_name == 'ATTACK')
         or (station in ('admiral', 'crew', 'scout') and step_name == 'CHALLENGE')
     )
-    if fable:
-        front.update(agent='claude', model='claude-fable-5-1',
-                     effort='max' if step_name == 'ATTACK' else 'xhigh')
+    if pinned:
+        # Fable on PLAN, Opus 5.5 on crew ATTACK and the research CHALLENGE, every pin at max.
+        front.update(agent='claude',
+                     model='claude-fable-5-1' if step_name == 'PLAN' else 'claude-opus-5-5',
+                     effort='max')
     if station in ('shipwright', 'engineer') and step_name == 'CHALLENGE':
         front['detached'] = 'true'
     if step_name in WORK_STEPS[station]:

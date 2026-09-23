@@ -198,7 +198,8 @@ Use harmless disposable material, an explicit spend cap, and the exact settled
 station prompts. Every commission that can acquire sources carries a
 no-purchases clause: acquisition is limited to freely available or already held
 sources. `fractal node init` refuses a hyphen in a node name, so name the case
-nodes with underscores. Confirm effective Fable availability once per unchanged
+nodes with underscores. Confirm the effective availability of every pinned
+Claude route (Fable at max and Opus 5.5 at max) once per unchanged
 route/environment with a bounded low-effort request before paying for a mixed
 launch. That check establishes availability only. It is also the whole-node
 Fable surveyor's preflight evidence: `setup.sh` checks only the binaries of
@@ -277,7 +278,7 @@ Use the exact source and composition named in each private receipt. A receipt
 directly covers only the source revision and composition it names. Assess a
 changed source or composition against the behavior already observed; a new or
 unobserved behavior needs applicable live evidence before it is claimed as
-covered. Applicable unchanged Fable-route and engine evidence can be reused;
+covered. Applicable unchanged pinned-route and engine evidence can be reused;
 dormant checks of both surveyor routes do not constitute a paid live
 examination. No provider acceptance of a changed source follows from this guide,
 a prepared case, or static validation. An empty INTEGRATE window or another

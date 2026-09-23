@@ -68,9 +68,10 @@ finite result supports a broader conclusion only through a justified reduction.
   The answer arrives in this node's inbox and is read at the next PREPARE.
   No interactive prompt is answered in a headless run, so never wait on one.
 - **Sessions.** Astra steps share one Codex session within an iteration and
-  Fable steps share one Claude session; each agent reads the other's actual
-  artifacts, never its conversation. Sessions reset at every iteration; the
-  checkpoint carries the frontier.
+  the pinned Claude steps share one Claude session (the model is set per
+  step); each agent reads the other's actual artifacts, never its
+  conversation. Sessions reset at every iteration; the checkpoint carries the
+  frontier.
 - **Checkpoint.** `$MEMORY_DIR/frontier.md` holds the current frontier: the
   iteration reference, the question, the input identity (revision and dirty
   bytes), artifact paths, unresolved findings, pending intake, and the next

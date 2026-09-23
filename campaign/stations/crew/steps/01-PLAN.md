@@ -2,7 +2,7 @@
 requires_approval: false
 agent: claude
 model: claude-fable-5-1
-effort: xhigh
+effort: max
 ---
 
 ## Plan

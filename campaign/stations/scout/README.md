@@ -19,10 +19,10 @@ Supply one literal `commission` string through a private TOML values file (see
 | Step | Runs as | Ceiling | Module | Keep when | Exclude |
 | --- | --- | --- | --- | --- | --- |
 | `steps/00-PREPARE.md` | Astra, node session | node | core | always | |
-| `steps/01-PLAN.md` | Fable xhigh, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
+| `steps/01-PLAN.md` | Fable max, Claude session | node | optional | the next useful move is not already clear | `--exclude=steps/01-PLAN.md` |
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/03-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/03-INTEGRATE.md` |
-| `steps/04-CHALLENGE.md` | Fable xhigh, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/04-CHALLENGE.md` |
+| `steps/04-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/04-CHALLENGE.md` |
 | `steps/05-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/05-RESOLVE.md` |
 | `steps/06-COMMIT.md` | Astra, node session | node | core | always | |
 
@@ -42,12 +42,15 @@ iteration's remaining steps; see [operations](../../guides/operations.md).
 ## Routing
 
 The node preset is Codex `gpt-6-astra` at `max`, continuous, `sync: false`,
-with zero child allowances; Astra owns every substantive step. PLAN and
-CHALLENGE pin `claude` / `claude-fable-5-1` / `xhigh` in their frontmatter
-and share their continuous Claude session within an iteration. Never override
-the node agent: `--agent` would fold the Fable steps into the owner's session.
-A launch `--model` or `--effort` moves only the Astra steps; a bounded node may
-launch with `--effort=high`.
+with zero child allowances; Astra owns every substantive step. PLAN pins
+`claude` / `claude-fable-5-1` / `max` and CHALLENGE pins `claude` /
+`claude-opus-5-5` / `max` in their frontmatter. The pinned Claude steps share
+their continuous Claude session within an iteration: the harness passes the
+model on every launch and resumes the session for continuous steps, so the
+model switches per step. Never override the node agent: `--agent` would fold
+the pinned Claude steps into the owner's session. A launch `--model` or
+`--effort` moves only the Astra steps; a bounded node may launch with
+`--effort=high`.
 
 Size step and total allowances under the cost guidance in
 [commissioning](../../guides/commissioning.md).

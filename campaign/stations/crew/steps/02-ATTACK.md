@@ -1,7 +1,7 @@
 ---
 requires_approval: false
 agent: claude
-model: claude-fable-5-1
+model: claude-opus-5-5
 effort: max
 timeout: {{ work_timeout }}
 ---

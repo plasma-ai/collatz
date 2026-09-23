@@ -80,7 +80,8 @@ these guides own the optional workflow. Do not replace the native base through
 `developer_instructions`. Retain the minimal station agent configs: omitting a
 config can restore a parent's configuration instead. The Claude settings file
 carries permissions, thinking, memory, and environment and no model or effort;
-the step frontmatter is the only Fable pin.
+the step frontmatter is the only place a Claude model is pinned, Fable on PLAN
+and Opus 5.5 on ATTACK and CHALLENGE.
 
 The shared `NODE.md` charter is supplied on every step, including the fresh
 construction CHALLENGE. Its Reading section names the pages each fresh context
@@ -134,13 +135,13 @@ Each station is a superset. Its README carries one table with the columns Step,
 Runs as, Ceiling, Module, Keep when, and Exclude, then a Routing paragraph,
 Recipes named for the commission shape with exact `--exclude=` lists, and Launch
 notes only where the station needs them. The vocabulary is fixed: Runs as is
-"Astra, node session", "Astra high, node session", "Fable xhigh, Claude
-session", "Fable max, Claude session", or "Astra, fresh thread"; Ceiling is
-"node" or "work_timeout"; Module is "core" or "optional". The selection
-procedure and the module table across all seven stations live in
-[[commissioning]]; the postures behind the tests live in [[stations]]. Supported
-recipes supply values and literal exclusions, plus actual resource flags when
-they grant children; the core owns the ordinary product duties.
+"Astra, node session", "Astra high, node session", "Fable max, Claude session",
+"Opus 5.5 max, Claude session", or "Astra, fresh thread"; Ceiling is "node" or
+"work_timeout"; Module is "core" or "optional". The selection procedure and the
+module table across all seven stations live in [[commissioning]]; the postures
+behind the tests live in [[stations]]. Supported recipes supply values and
+literal exclusions, plus actual resource flags when they grant children; the
+core owns the ordinary product duties.
 
 Admiral, scout, crew, surveyor, shipwright, and engineer keep PREPARE, WORK, and
 COMMIT. Surveyor has no optional modules. Preparation may find no upstream
@@ -199,9 +200,10 @@ Frontmatter holds only the flat scalars Fractal reads, in the order
 `requires_approval`, `agent`, `model`, `effort`, `detached`, `timeout`. Every
 step keeps `requires_approval: false`: the line is valid in every mode and
 matches the package seed. `detached: false` is omitted instead, because omission
-follows the node mode and the station `config.json` already sets it. Fable steps
-add `agent: claude`, `model: claude-fable-5-1`, and `effort: xhigh` (ATTACK
-`effort: max`); the construction CHALLENGE adds `detached: true` and nothing
+follows the node mode and the station `config.json` already sets it. PLAN adds
+`agent: claude`, `model: claude-fable-5-1`, and `effort: max`; crew ATTACK and
+the research CHALLENGE add `agent: claude`, `model: claude-opus-5-5`, and
+`effort: max`; the construction CHALLENGE adds `detached: true` and nothing
 else. Librarian adds `effort: high` to every step without an agent, model, or
 detached override. WORK, INTEGRATE, RESOLVE, crew's ATTACK, and librarian's
 INVENTORY and EXTRACT add `timeout: {{ work_timeout }}`.
@@ -215,18 +217,18 @@ are possible ceiling sums, not expected runtimes or resource grants;
 [[commissioning]] owns the cost guidance. A ceiling bounds hangs: a step that
 reaches it fails; [[operations]] owns failure and recovery.
 
-Continuous steps share a session per agent within an iteration. Retained Fable
-steps share the Claude session even when Astra steps run between them, and Astra
-has its own Codex session; neither receives the other's conversation, so each
-handoff reads the actual changed artifacts. A `detached: true` step gets a fresh
-session and no extra mode text; it does not by itself establish scientific
-independence. Sessions reset at every iteration, so sustained work rides one
-private checkpoint, `$MEMORY_DIR/frontier.md`, with the same header fields as
-the notes: PREPARE reads it first and the last owner step of the iteration
-rewrites it. Reusable failed approaches, a precise obstruction a fresh session
-would plausibly retry, go to the corpus obstruction record; other continuation
-stays private. Avoid forced reorientation or a new method merely because an
-iteration ended.
+Continuous steps share a session per agent within an iteration. Retained pinned
+Claude steps share the Claude session even when Astra steps run between them
+(the model is set per step), and Astra has its own Codex session; neither
+receives the other's conversation, so each handoff reads the actual changed
+artifacts. A `detached: true` step gets a fresh session and no extra mode text;
+it does not by itself establish scientific independence. Sessions reset at every
+iteration, so sustained work rides one private checkpoint,
+`$MEMORY_DIR/frontier.md`, with the same header fields as the notes: PREPARE
+reads it first and the last owner step of the iteration rewrites it. Reusable
+failed approaches, a precise obstruction a fresh session would plausibly retry,
+go to the corpus obstruction record; other continuation stays private. Avoid
+forced reorientation or a new method merely because an iteration ended.
 
 A dispatch brief names the question, applicable inputs and conventions, allowed
 writes, expected artifact, consumer, and acceptance test. Results crossing

@@ -108,19 +108,23 @@ review trigger or claim whole-proof verification.
 ## Routing
 
 Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station. Fable
-(`claude-fable-5-1`) is pinned in step frontmatter only: PLAN in all five mixed
-stations and the research CHALLENGE of admiral, scout, and crew at `xhigh`, and
-crew's ATTACK at `max`. Retained Fable steps share one Claude session within an
-iteration, separate from Astra's Codex session. Shipwright and engineer run
-CHALLENGE as Astra in a fresh thread with a short reading list. The surveyor is
-Astra by default; the whole-node Fable surveyor described in [[verification]] is
-the one sanctioned agent override, and no mixed station takes a node `--agent`
-override. Librarian uses a continuous Codex/Astra session with explicit
-`effort: high` on every step, over the same max node preset. A bounded node may
-lower its unpinned Astra steps with `--effort=high`; librarian's step pins stay
-high. Its separate focused Surveyor uses Astra at max. A parent may commission
-Fable only for a concrete unresolved dispute in that librarian handoff. Confirm
-the served route before attributing a result to a model.
+(`claude-fable-5-1`) is pinned at `max` on PLAN in all five mixed stations, and
+Opus 5.5 (`claude-opus-5-5`) is pinned at `max` on crew's ATTACK and on the
+research CHALLENGE of admiral, scout, and crew; both pins live in step
+frontmatter only. The pinned Claude steps of an iteration share one Claude
+session, separate from Astra's Codex session: the harness passes the model on
+every launch and resumes the session for continuous steps, so a Fable PLAN and
+an Opus 5.5 ATTACK or CHALLENGE share the session with the model switched per
+step. Shipwright and engineer run CHALLENGE as Astra in a fresh thread with a
+short reading list. The surveyor is Astra by default; the whole-node Fable
+surveyor described in [[verification]] is the one sanctioned agent override, and
+no mixed station takes a node `--agent` override. Librarian uses a continuous
+Codex/Astra session with explicit `effort: high` on every step, over the same
+max node preset. A bounded node may lower its unpinned Astra steps with
+`--effort=high`; librarian's step pins stay high. Its separate focused Surveyor
+uses Astra at max. A parent may commission Fable only for a concrete unresolved
+dispute in that librarian handoff. Confirm the served route before attributing a
+result to a model.
 
 ## Postures
 
@@ -129,8 +133,8 @@ keep-when test answered from the commission alone:
 
 - **PLAN** is kept unless the next useful move is already clear; that clarity is
   a sufficient reason to drop it.
-- **ATTACK** is dropped unless a Fable construction or derivation could open the
-  route. A kept ATTACK runs every iteration, may improve or replace the
+- **ATTACK** is dropped unless an Opus 5.5 construction or derivation could open
+  the route. A kept ATTACK runs every iteration, may improve or replace the
   decomposition within the commission, and shows the mathematics it added in its
   handoff. It can stand without PLAN or RESOLVE; WORK owns adoption or repair.
 - **CHALLENGE and RESOLVE** are kept together only when the commission names a

@@ -152,9 +152,9 @@ and iteration deadlines cap every step. Only a failed launch retries, per
 iteration's remaining steps do not run and are booked as not run, and the loop
 force-saves the worktree with the failure reason and the missed steps in the
 commit body. The next iteration starts from the checkpoint,
-`$MEMORY_DIR/frontier.md`, and the notes left on disk. An exhausted Fable step
-has no same-iteration Astra fallback; the next iteration runs the same chain
-again unless the parent changes it.
+`$MEMORY_DIR/frontier.md`, and the notes left on disk. An exhausted pinned
+Claude step has no same-iteration Astra fallback; the next iteration runs the
+same chain again unless the parent changes it.
 
 A force-save bypasses normal scope, lint, and hooks and preserves unvalidated
 partial work. It is not a successful normal commit, it never counts as a

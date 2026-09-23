@@ -71,22 +71,27 @@ revision, selection, and resolved values in private node state.
 
 Astra (Codex, `gpt-6-astra`, `max`) is the main owner in every station, and the
 node agent is never overridden in the five mixed stations. Fable
-(`claude-fable-5-1`) is pinned in step frontmatter only: PLAN in all five mixed
-stations and the research CHALLENGE of admiral, scout, and crew run at `xhigh`,
-and crew's ATTACK runs at `max`. Shipwright and engineer run CHALLENGE as Astra
-in a fresh thread (`detached: true`) with a short step-specific reading list.
-The surveyor runs every step on the node route. Librarian keeps one continuous
-Codex session within each iteration, with explicit `effort: high` in all five
-steps over its Astra/max node preset; it has no Fable or detached step.
+(`claude-fable-5-1`) is pinned at `max` on PLAN in all five mixed stations, and
+Opus 5.5 (`claude-opus-5-5`) is pinned at `max` on crew's ATTACK and on the
+research CHALLENGE of admiral, scout, and crew; both pins live in step
+frontmatter only. The pinned Claude steps of an iteration share one Claude
+session: the harness passes the model on every launch and resumes the session
+for continuous steps, so a Fable PLAN and an Opus 5.5 ATTACK or CHALLENGE share
+the session with the model switched per step. Shipwright and engineer run
+CHALLENGE as Astra in a fresh thread (`detached: true`) with a short
+step-specific reading list. The surveyor runs every step on the node route.
+Librarian keeps one continuous Codex session within each iteration, with
+explicit `effort: high` in all five steps over its Astra/max node preset; it has
+no pinned Claude or detached step.
 
 A node `--model` or `--effort` override moves only the unpinned Astra settings,
 so a bounded node may launch with `--effort=high`; librarian's explicit step
 effort remains high under either a max or high node effort. Keep librarian on
 its Codex/Astra route. A node `--agent` override is unsupported on the mixed
-stations because it would fold the Fable steps into the owner's
+stations because it would fold the pinned Claude steps into the owner's
 Claude session. The one sanctioned agent override is the whole-node Fable
 surveyor, `--agent=claude --model=claude-fable-5-1 --effort=xhigh` (or `max`),
-chosen per commission when a different reviewer profile is wanted. Fable
+chosen per commission when a different reviewer profile is wanted. Claude
 availability is a launch check: `setup.sh` requires the binary of every agent a
 deployed step names, and successful Astra startup proves nothing about Claude.
 
@@ -151,10 +156,10 @@ Codex presets disable approval prompts and memories, enable experimental context
 management and multi-agent v2, and cap concurrent threads at eight per session;
 the surveyor's also disables web search. This harness limit is separate from
 Fractal child caps and commission resources. `agents/claude/settings.json`
-carries fast mode, thinking, memory, permissions, and environment for the Fable
-steps and no model or effort: the frontmatter pin is the only route; the
-surveyor's adds deny rules for the listed process-listing and pattern-kill
-command forms in its Claude route. Codex
+carries fast mode, thinking, memory, permissions, and environment for the
+pinned Claude steps and no model or effort: the frontmatter pin is the only
+route; the surveyor's adds deny rules for the listed process-listing and
+pattern-kill command forms in its Claude route. Codex
 configuration does not configure Claude, so inspect each provider's deployed
 settings and the full model and effort tuple of every retained step.
 

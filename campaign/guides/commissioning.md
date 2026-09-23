@@ -145,11 +145,11 @@ answered from the commission alone and an exact exclusion flag. The procedure:
    wrong for the commission. The node `step_timeout` defaults to 2h; the actual
    `--step-timeout` override bounds the other steps.
 5. For a bounded node, add `--effort=high`; it lowers unpinned Astra steps and
-   leaves the Fable pins alone. Every librarian step explicitly pins high, so a
-   max or high node effort leaves those steps at high. Keep librarian on
-   Codex/Astra. Never pass `--agent` to a mixed station, and use `--model` only
-   for an Astra variant. The whole-node Fable surveyor in [[verification]] is
-   the one exception.
+   leaves the pinned Claude steps alone. Every librarian step explicitly pins
+   high, so a max or high node effort leaves those steps at high. Keep librarian
+   on Codex/Astra. Never pass `--agent` to a mixed station, and use `--model`
+   only for an Astra variant. The whole-node Fable surveyor in [[verification]]
+   is the one exception.
 6. Render without starting, then check the deployed `steps/` inventory against
    the composition and run `fractal node diff`.
 
@@ -164,7 +164,7 @@ answered from the commission alone and an exact exclusion flag. The procedure:
 | CHALLENGE | scout      | `steps/04-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/04-CHALLENGE.md` |
 | RESOLVE   | scout      | `steps/05-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/05-RESOLVE.md`   |
 | PLAN      | crew       | `steps/01-PLAN.md`      | the next useful move is not already clear                              | `--exclude=steps/01-PLAN.md`      |
-| ATTACK    | crew       | `steps/02-ATTACK.md`    | a Fable construction or derivation could open the route                | `--exclude=steps/02-ATTACK.md`    |
+| ATTACK    | crew       | `steps/02-ATTACK.md`    | an Opus 5.5 construction or derivation could open the route            | `--exclude=steps/02-ATTACK.md`    |
 | INTEGRATE | crew       | `steps/04-INTEGRATE.md` | children exist, are permitted, or returns are pending                  | `--exclude=steps/04-INTEGRATE.md` |
 | CHALLENGE | crew       | `steps/05-CHALLENGE.md` | the commission names a consequential concern worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
 | RESOLVE   | crew       | `steps/06-RESOLVE.md`   | CHALLENGE is retained for that concern                                 | `--exclude=steps/06-RESOLVE.md`   |
@@ -301,13 +301,13 @@ uv sync --group test --group lint --group type
 The root `pyproject.toml` and `uv.lock` own this `.venv`; default groups are
 empty, so bare `uv sync` is insufficient. Do not clone `.venv` between
 worktrees. Station `setup.sh` checks host `uv`, `git`, `lake`, and every agent
-named by a deployed step, then runs that sync. A retained Fable module requires
-`claude` on `PATH`. Lint and validation consume the prepared environment with
-`uv run --no-sync`; they never install dependencies or fall back to a global
-`tools` command. The Python package remains `tools`, distribution
-`collatz-tools`, and its console command is `collatz`. The native gate checks
-`collatz/`, `wiki/`, and `campaign/guides/`; station lint and validation run it
-without separate campaign guide checks.
+named by a deployed step, then runs that sync. A retained pinned Claude module
+requires `claude` on `PATH`. Lint and validation consume the prepared
+environment with `uv run --no-sync`; they never install dependencies or fall
+back to a global `tools` command. The Python package remains `tools`,
+distribution `collatz-tools`, and its console command is `collatz`. The native
+gate checks `collatz/`, `wiki/`, and `campaign/guides/`; station lint and
+validation run it without separate campaign guide checks.
 
 Invoke the scripts from the actual target worktree. They resolve that Git root,
 clear `VIRTUAL_ENV`, `UV_PROJECT`, `UV_PROJECT_ENVIRONMENT`, `UV_WORKING_DIR`,
@@ -357,14 +357,16 @@ gate.
 
 Inspect every retained step's effective agent, provider, model, effort, context,
 instructions, tools, and configuration. Astra owns WORK, INTEGRATE, and RESOLVE
-from the node preset; PLAN, crew ATTACK, and the research CHALLENGE pin Fable in
-their frontmatter and keep that route when the node model or effort is
-overridden. Fable steps share one Claude session within the iteration; Astra
-uses a separate Codex session. Shipwright and engineer CHALLENGE run as Astra in
-a fresh thread; the surveyor runs every step on the node route. Librarian keeps
-all five steps in the continuous Codex session with explicit high effort; its
-separate Surveyor fidelity pass uses the max node route. Validate the deployed
-inventory rather than inferring this from a station name.
+from the node preset; PLAN pins Fable (`claude-fable-5-1`) at `max`, and crew
+ATTACK and the research CHALLENGE pin Opus 5.5 (`claude-opus-5-5`) at `max`, in
+their frontmatter, and each pinned step keeps its route when the node model or
+effort is overridden. The pinned Claude steps share one Claude session within
+the iteration, with the model set per step; Astra uses a separate Codex session.
+Shipwright and engineer CHALLENGE run as Astra in a fresh thread; the surveyor
+runs every step on the node route. Librarian keeps all five steps in the
+continuous Codex session with explicit high effort; its separate Surveyor
+fidelity pass uses the max node route. Validate the deployed inventory rather
+than inferring this from a station name.
 
 Stations use native harness instructions plus the explicit reading named in
 their charters. Check that each agent can read the applicable documents from its
@@ -376,14 +378,15 @@ synchronization, or broad gates. Inspect each agent's deployed settings and
 applicable worktree/user settings; configuring Codex does not configure Claude,
 and the Claude settings file carries no model pin. Follow [[templates]] when
 moving away from a custom base: a resumed session can retain its previous
-instructions. Confirm that the pinned Fable route, `claude-fable-5-1` at `xhigh`
-(ATTACK at `max`), is authenticated and served in the actual launch environment,
-and inspect available served-model evidence before attributing work to that
-model. Successful source rendering and Astra startup do not establish Fable
-availability: the loop's startup provider preflight covers the node's default
-route, not every step override. Use only an authorized bounded availability
-check; repair or drop an unavailable Fable module before launch, and apply
-[[operations]] if it fails live.
+instructions. Confirm that both pinned Claude routes, `claude-fable-5-1` at
+`max` on PLAN and `claude-opus-5-5` at `max` on ATTACK and CHALLENGE, are
+authenticated and served in the actual launch environment, and inspect available
+served-model evidence before attributing work to either model. Successful source
+rendering and Astra startup do not establish Claude availability: the loop's
+startup provider preflight covers the node's default route, not every step
+override. Use only an authorized bounded availability check; repair or drop an
+unavailable pinned Claude module before launch, and apply [[operations]] if it
+fails live.
 
 ## Render and launch one leaf
 
@@ -459,12 +462,12 @@ estimates do not enforce a hard in-call billing ceiling.
 Fractal's run total already includes its descendant runs; count their spend
 once. Codex costs are token-price estimates, and an invocation can overshoot the
 remaining cap before its usage settles. Each step draws on the iteration's live
-cost headroom in turn, so the Fable PLAN and ATTACK steps spend before the Astra
-work step; Claude steps stop at a hard per-step cap while Codex spend can
-overshoot. Size `--max-iter-cost` for the whole chain rather than reserving a
-share for Astra. Startup model-acceptance probes run outside the step ledger, so
-include them separately in campaign accounting, including repeated probes. Leave
-headroom for delayed usage and those extra costs. Resolve warnings about
+cost headroom in turn, so the Fable PLAN and Opus 5.5 ATTACK steps spend before
+the Astra work step; Claude steps stop at a hard per-step cap while Codex spend
+can overshoot. Size `--max-iter-cost` for the whole chain rather than reserving
+a share for Astra. Startup model-acceptance probes run outside the step ledger,
+so include them separately in campaign accounting, including repeated probes.
+Leave headroom for delayed usage and those extra costs. Resolve warnings about
 unpriced steps before relying on the displayed balance: their unknown costs are
 excluded from its sum. Distinguish these estimates from actual provider billing.
 
