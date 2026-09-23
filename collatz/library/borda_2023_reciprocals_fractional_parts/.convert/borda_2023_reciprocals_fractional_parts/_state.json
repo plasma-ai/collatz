@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T10:36:54.049585Z",
+  "run": "2026-09-23T10:35:14.545637Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "35b529f93b481ed30f081624f0f7937d93ce4df0d8d9fb4c3a17f3dda6017fa1",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "borda_2023_reciprocals_fractional_parts.pdf",
+    "size": 193288,
+    "mtime_ns": 1790154592552906173,
+    "pages": 13,
+    "sha256": "b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "77f2b7b74e99b9279416c958f50a043ba3a483d68078b151cd9aa3138e3f58c3",
+      "sha256": "363b9418f6050cbc0862f96df5698c71780bc839d1f205fe319c8b2175a34fbe"
+    },
+    "tex": {
+      "stamp": "29d3bb90029abb3f8cf5ee688b3e86304a5cb224d093e3a9235551e4d20d52f3",
+      "sha256": "76f4648025fad05615164c6760c2ae7b3c0f721c93749b1fb1fdbd3c19d13a07"
+    }
+  },
+  "arxiv": "arXiv:2305.07394v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:36:50.670555Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.024,
+      "pages": null,
+      "chars": 20732,
+      "sha256": "f2eec9b3e585903b3f40a1aca01bcff2d60ceb2c955a56d7e1396a774f9fe69e",
+      "notes": null,
+      "similarity": 0.568241469816273,
+      "tokens": 5592
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:36:50.505556Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 86.738,
+      "pages": 13,
+      "chars": 31177,
+      "sha256": "a877fdda99400ebb443cc7b2086c694c460bf3ee45039dbffdf39066f77254f5",
+      "notes": null,
+      "similarity": 0.6003331482509717,
+      "tokens": 5568
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:36:51.115944Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 0.427,
+      "pages": null,
+      "chars": 30999,
+      "sha256": "98bc6c21c67ab6133184d0e4ada4b52e19bb4cfaefa9a5404c7f7489e0e9abb6",
+      "notes": null,
+      "similarity": 0.3264004437049362,
+      "tokens": 6470
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:36:51.558350Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.418,
+      "pages": null,
+      "chars": 20278,
+      "sha256": "d1b050330de474898b50532cdbd1360a5bbc92db461ee750dff46b63a3c23e91",
+      "notes": null,
+      "similarity": 0.5824608803332207,
+      "tokens": 5323
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-23T10:35:22.376297Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=ac21fe09c513e98e3f1541035e669413a915fdb65ab78f89562b6af54a3897a5",
+      "status": "ok",
+      "seconds": 0.92,
+      "pages": null,
+      "chars": 32395,
+      "sha256": "35b529f93b481ed30f081624f0f7937d93ce4df0d8d9fb4c3a17f3dda6017fa1",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 4046
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:36:50.643504Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "error",
+      "seconds": 0.12,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": [
+        "RuntimeError: pandoc failed (exit 64): 'Error at \"main.tex\" (line 393, column 1):\\nunexpected }\\nexpecting \\\\end{document}\\n}\\n^'"
+      ],
+      "similarity": null,
+      "tokens": null
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:36:54.049585Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 2.472,
+      "pages": 13,
+      "chars": 25690,
+      "sha256": "41ce1dea86e5ac6c3cf098e8c7b85aba34051d7e7efa22fe5f5ab79d913817d9",
+      "notes": null,
+      "similarity": 0.5267119707266075,
+      "tokens": 6018
+    }
+  },
+  "executions": {}
+}

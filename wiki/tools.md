@@ -291,7 +291,8 @@ justification. The scan skips a converter canonical -- the `.md` at a held PDF's
 stem in its `collatz/library/<folder>/`, the paper's own words in full and never
 edited to satisfy a check -- and the predicate is `is_library_canonical` in
 `tools/core/files.py`, so the exemption is a tools change covered by the tools
-test suite.
+test suite. The scan also skips any path with a dot-directory part, such as the
+converter's record files under `.convert/`.
 
 ### Gate battery command
 

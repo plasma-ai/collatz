@@ -117,7 +117,8 @@ sites remain present. Exponent expressions and unregistered irrational displays
 are outside that coverage and need separate justification. The scan skips a
 converter canonical -- the `.md` at a held PDF's stem in its
 `collatz/library/<folder>/`, the paper's own words in full and never edited to
-satisfy a check.
+satisfy a check. The scan also skips any path with a dot-directory part, such as
+the converter's record files under `.convert/`.
 
 Install the repo-local git hooks (the pre-push backstop):
 

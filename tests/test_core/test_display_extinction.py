@@ -17,7 +17,7 @@ from tools.core.display_extinction import (
     scan_text,
 )
 
-from .._helpers import write_registered_displays
+from .._helpers import run_git, write_registered_displays
 
 __all__ = [
     'test_exact_arithmetic_and_policy',
@@ -28,6 +28,7 @@ __all__ = [
     'test_irrational_certificates_reject_perturbed_digits',
     'test_old_form_fixture_tree_fails_with_correct_directions',
     'test_library_canonicals_are_outside_the_scan',
+    'test_dot_directory_files_are_outside_the_scan',
     'test_every_registered_site_deletion_fails',
     'test_regression_fixture_and_registered_tree_pass',
 ]
@@ -190,6 +191,24 @@ def test_library_canonicals_are_outside_the_scan(tmp_path: pathlib.Path) -> None
     source.mkdir(parents=True)
     (source / 'author_2001_slug.pdf').write_text('stub', encoding='utf-8')
     (source / 'author_2001_slug.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
+    (source / 'theorem_1.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
+    report = audit_display_extinction(tmp_path, require_registered=False)
+    assert report.files_swept == 1
+    assert [hit.path for hit in report.offending] == [
+        'collatz/library/author_2001_slug/theorem_1.md'
+    ]
+
+
+def test_dot_directory_files_are_outside_the_scan(tmp_path: pathlib.Path) -> None:
+    """Test the converter's records below .convert/ never count while pages do."""
+    # a Git checkout, whose enumeration lists the files below a dot directory
+    run_git(tmp_path, 'init', '-q')
+    # a library source folder: the converter's repair record quoting the
+    # paper's rounded display, and a result page repeating it
+    source = tmp_path / 'collatz' / 'library' / 'author_2001_slug'
+    record = source / '.convert' / 'author_2001_slug'
+    record.mkdir(parents=True)
+    (record / '_notes.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
     (source / 'theorem_1.md').write_text('55/128 = 0.4297\n', encoding='utf-8')
     report = audit_display_extinction(tmp_path, require_registered=False)
     assert report.files_swept == 1

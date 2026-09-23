@@ -862,7 +862,8 @@ def audit_display_extinction(
 
     A library canonical -- the ``.md`` at a held PDF's stem in its
     ``collatz/library/<folder>/``, the paper's own words in full -- is not
-    swept.
+    swept, nor is any path with a dot-directory part, such as the
+    converter's record files under ``.convert/``.
     """
     repository = pathlib.Path(root).expanduser().resolve()
     math_root = repository / MATH_DIR
@@ -877,6 +878,9 @@ def audit_display_extinction(
     files = 0
     for path in readable_files(repository):
         if not path.is_relative_to(math_root) or path.suffix not in _SUFFIXES:
+            continue
+        # a dot directory holds tool records (the converter's .convert/), not pages
+        if any(part.startswith('.') for part in path.relative_to(repository).parts):
             continue
         # a library canonical is the paper's own text, not a page
         if is_library_canonical(repository, path):

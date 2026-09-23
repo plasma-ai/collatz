@@ -399,11 +399,13 @@ source's text.
 Conversion sidecars sit beside the PDF. An arXiv source may carry `.arxiv/` (the
 fetched source at the held version), `.tex/` and `.html/` (its extracted source
 and rendered pages) in its folder, tracked as pulled bytes with binaries in LFS
-and never edited; `.convert/` is the converter's working output and stays
-ignored. The converter writes one canonical `author_year_slug.md` beside each
-PDF: a faithful conversion of the paper, the one place the paper's own words are
-kept in full, distinct from the card and result pages written in the corpus's
-own words. A hand-made transcription already at that name is kept as it stands.
+and never edited; `.convert/` holds the converter's working output; its bulk
+renderings stay ignored and its record files are tracked by the managed block in
+`collatz/library/.gitignore`. The converter writes one canonical
+`author_year_slug.md` beside each PDF: a faithful conversion of the paper, the
+one place the paper's own words are kept in full, distinct from the card and
+result pages written in the corpus's own words. A hand-made transcription
+already at that name is kept as it stands.
 
 Each source digest in `collatz/library/` carries a **read status** identifying
 which statements the corpus consumes and at what depth: **unread** means the

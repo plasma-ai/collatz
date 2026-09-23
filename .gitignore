@@ -1,7 +1,6 @@
 # Adapted from GitHub Python .gitignore template (https://github.com/github/gitignore/blob/master/Python.gitignore)
 
-# Mdconvert output directory
-.convert/
+# The conversion's .convert/ trees are governed by the managed block in collatz/library/.gitignore
 
 # Scratch directory
 /tmp/
