@@ -362,6 +362,9 @@ started.
 - **Launch stop.** Arm no new run once recorded spend passes 80 percent of the
   cap; the remainder drains or kills what is active ([[operations]] "Observation
   and resources").
+- **Verification spend.** Spend on verification, the CHALLENGE and RESOLVE pair,
+  a Surveyor or a shipwright, follows a named need on a load-bearing result,
+  never a quota.
 - **Where spend is read.** From the run end rows of
   `fractal node activity <node> --json` and from
   `fractal node cost spent <node>` (the named node's current run) or

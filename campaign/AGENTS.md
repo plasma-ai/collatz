@@ -27,7 +27,7 @@ grading an independent audit.
    with worked recipes, in each station README. Surviving steps already own the
    necessary duties. Parents compose before launch or at a fully stopped
    boundary; nodes do not rewrite their steering files. Bounded child probes
-   require delegated resources, supervision, and a retained INTEGRATE.
+   require delegated resources, supervision, and retained MANAGE and INTEGRATE.
 4. **Keep scientific standing honest.** Author checks and a station's internal
    challenge are internal review. Commission independent verification when a
    pivotal uncertainty on a credible route plainly merits scrutiny to avoid

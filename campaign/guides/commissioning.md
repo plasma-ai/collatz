@@ -75,10 +75,12 @@ Use concise prose that a cold worker can act on. Include:
   [[operations]] explains how the parent handles one.
 - **Composition.** Name a kept or dropped module when the reason is not plain
   from the commission itself, and name the consequential concern when CHALLENGE
-  and RESOLVE are kept. The core already owns the ordinary product duties, so do
-  not paste a replacement workflow into the commission. The parent composes
-  before launch or changes a deployed chain at a fully stopped boundary, under
-  [[templates]].
+  and RESOLVE are kept. The pair stays excluded unless the commission names such
+  a concern on a load-bearing result, one about to be built upon or contested; a
+  Surveyor or Lean commission likewise follows a named need, never a quota. The
+  core already owns the ordinary product duties, so do not paste a replacement
+  workflow into the commission. The parent composes before launch or changes a
+  deployed chain at a fully stopped boundary, under [[templates]].
 
 An acceptance condition tests the mathematical question or usable artifact; it
 does not reward a count of pages, claims, or audits. A bounded experiment can
@@ -189,20 +191,31 @@ answered from the commission alone and an exact exclusion flag. The procedure:
 The postures behind the tests are in [[stations]]. PLAN is kept unless the next
 useful move is already clear. Crew's ATTACK needs its own construction reason
 and may stand without PLAN or RESOLVE. CHALLENGE and RESOLVE form a pair for a
-named consequential concern; WORK consumes PLAN's advice and any ATTACK result
-and performs all mandatory product duties when the pair is absent. Engineer's
-WORK normally performs the promised execution. For a preproduction concern, WORK
-supplies a reviewable instrument and bounded checks, and RESOLVE owns the
-deferred full authorized execution once warranted; for an output-dependent
-concern, WORK executes first.
+named consequential concern on a load-bearing result, bought when that result is
+about to be built upon or contested and excluded otherwise, so a node attacks
+first and keeps its standing truthful in the meantime; WORK consumes PLAN's
+advice and any ATTACK result and performs all mandatory product duties when the
+pair is absent. Engineer's WORK normally performs the promised execution. For a
+preproduction concern, WORK supplies a reviewable instrument and bounded checks,
+and RESOLVE owns the deferred full authorized execution once warranted; for an
+output-dependent concern, WORK executes first.
 
 The parent chooses each child's step set by the child's function. A node
 commissioned only to attack never carries MANAGE or INTEGRATE; a node that may
 itself have children carries both; an admiral always carries MANAGE; and on the
-other stations a zero child grant with a retained MANAGE is inconsistent.
-Stopping a running child is discouraged: the child's cap and step timeout
-already bound it, and a mid-flight stop returns nothing. When a parent stops a
-child within its authority, it records the reason and the discarded spend.
+other stations a zero child grant with a retained MANAGE is inconsistent. To
+explore several ideas at once, the parent names one idea per child: the inputs
+are the idea and its reachable record, the product is a short written account of
+what the idea gives, its evidence, and the next discriminating question, and
+that account is the acceptance test, not a landing. MANAGE launches one child
+per idea for a single iteration (`--max-iters=1`) with a small `--max-cost`,
+disjoint products, and a small cap on their number; each such leaf keeps only
+PREPARE, WORK, and COMMIT and ends by design, so MANAGE's disposition for it is
+ended by design, account taken, never a re-arm; INTEGRATE takes the accounts and
+the parent chooses the route. Stopping a running child is discouraged: the
+child's cap and step timeout already bound it, and a mid-flight stop returns
+nothing. When a parent stops a child within its authority, it records the reason
+and the discarded spend.
 
 In the mixed stations, MANAGE follows WORK at the node ceiling and owns the
 children's commissions, launch, census, supervision, and dispositions, and

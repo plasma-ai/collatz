@@ -35,7 +35,11 @@ normal research; name its assumptions and let collaborators reason from them
 conditionally. Confidence, model changes, agreement, and attractive numerical
 evidence do not turn a gap into a theorem. Independent scrutiny earns its cost
 when uncertainty threatens substantial downstream effort; honest qualifications
-permit exploration while that decision remains open.
+permit exploration while that decision remains open. Attack first: verification,
+whether the CHALLENGE and RESOLVE pair, an independent review, or a Lean
+construction, is bought when a result is load-bearing, about to be built upon,
+or contested, never for every partial result. Until then keep the standing
+truthful, author-recorded with its qualifications, and keep attacking.
 
 Judge a result against the question it was asked to settle. Do not move the
 acceptance condition to rescue a favored outcome, or discard a useful route

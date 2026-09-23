@@ -13,11 +13,22 @@ attack keeps neither MANAGE nor INTEGRATE, a child that may itself have
 children keeps both, and an admiral child always keeps MANAGE. Inspect
 `fractal node diff <child>` before launch, and launch within the ceilings.
 
+To explore several ideas at once, launch one child per idea the checkpoint
+names, each for a single iteration with `--max-iters=1` and a small
+`--max-cost`, under a small cap on their number and with disjoint products.
+Commission each as a leaf keeping only PREPARE, WORK, and COMMIT, whose
+acceptance test is a short written account of what the idea gives, its
+evidence, and the next discriminating question, not a landing. Such a child
+ends by design: its disposition is ended by design, account taken, never a
+re-arm; INTEGRATE takes the accounts, and the route choice stays with this
+node.
+
 Take the census by artifacts, never by waiting: the node list and activity,
 recorded spend against each child's cap, products on the child's branch, and
 step rows. Write one disposition per child into the checkpoint: continue,
-redirect, narrow, decline to re-arm, drain under
-`campaign/guides/operations.md`, commission a focused review, or stop.
+redirect, narrow, decline to re-arm, ended by design, account taken for a
+one-iteration exploration child, drain under `campaign/guides/operations.md`,
+commission a focused review, or stop.
 Stopping a running child is within your authority but discouraged: prefer
 steering at boundaries, because the child's own cap and step timeout already
 bound it and a stop mid-flight returns nothing. Stop only when the census

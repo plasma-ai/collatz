@@ -109,6 +109,27 @@ COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2).
 --exclude=steps/06-RESOLVE.md
 ```
 
+**Parallel exploration of several ideas.** The program has several ideas to
+explore at once before it commits to one, and the commission explicitly grants
+one leaf child per idea, with disjoint products and intake resources; the next
+move is clear, and no consequential concern is named. WORK names one idea per
+child; MANAGE launches one child per idea for a single iteration, each with
+`--max-iters=1` and a small `--max-cost`, and disposes each as ended by design,
+account taken, never a re-arm; INTEGRATE takes the accounts and the admiral
+chooses the route. Each child keeps only PREPARE, WORK, and COMMIT, and its
+acceptance test is a short written account of what the idea gives, its
+evidence, and the next discriminating question, not a landing. PREPARE, WORK,
+MANAGE, INTEGRATE, COMMIT; default ceiling sum **18h** (2 + 6 + 2 + 6 + 2). For
+N ideas the grant is `--max-depth=1 --max-children=N --max-descendants=N`, N
+within the two-child maximum above; the flags below grant two:
+
+```sh
+--max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/01-PLAN.md \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
+```
+
 **Childless strategic decision.** The commission assigns the program's combined
 strategy and interfaces across supplied contributions; it permits no children
 and has no pending returns. Which decomposition preserves the combined target

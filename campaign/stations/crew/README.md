@@ -25,8 +25,8 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/03-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/04-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/04-MANAGE.md` |
 | `steps/05-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/05-INTEGRATE.md` |
-| `steps/06-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/06-CHALLENGE.md` |
-| `steps/07-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/07-RESOLVE.md` |
+| `steps/06-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/06-CHALLENGE.md` |
+| `steps/07-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that load-bearing concern | `--exclude=steps/07-RESOLVE.md` |
 | `steps/08-COMMIT.md` | Astra, node session | node | core | always | |
 
 The core chain is PREPARE, WORK, COMMIT. Answer each optional module's test from
@@ -137,12 +137,34 @@ MANAGE, INTEGRATE, COMMIT: **18h**. Set the child ceilings to this actual grant:
 --exclude=steps/07-RESOLVE.md
 ```
 
+**Parallel exploration of several ideas.** The commission names several ideas
+to explore at once before the attack commits to one, and explicitly grants one
+leaf child per idea, with disjoint products and intake resources; the next move
+is clear, and no Opus 5.5 construction or review concern is named. WORK names
+one idea per child; MANAGE launches one child per idea for a single iteration,
+each with `--max-iters=1` and a small `--max-cost`, and disposes each as ended
+by design, account taken, never a re-arm; INTEGRATE takes the accounts and the
+parent chooses the route. Each child keeps only PREPARE, WORK, and COMMIT, and
+its acceptance test is a short written account of what the idea gives, its
+evidence, and the next discriminating question, not a landing. PREPARE, WORK,
+MANAGE, INTEGRATE, COMMIT: **18h**. For N ideas the grant is
+`--max-depth=1 --max-children=N --max-descendants=N`, N within the child grant
+the commission states; the flags below grant two:
+
+```sh
+--max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/01-PLAN.md \
+--exclude=steps/02-ATTACK.md \
+--exclude=steps/06-CHALLENGE.md \
+--exclude=steps/07-RESOLVE.md
+```
+
 **Child probes with a named inference to challenge.** The commission explicitly
 grants two disjoint bounded probes, supervision, and intake resources. The next
 useful allocation is unclear, so PLAN advises. It names a consequential
-inference in the combined argument for internal CHALLENGE and RESOLVE; no
-Opus 5.5 construction is needed. PREPARE, PLAN, WORK, MANAGE, INTEGRATE,
-CHALLENGE, RESOLVE, COMMIT: **28h**.
+inference in the combined argument, a load-bearing link the route will build
+on, for internal CHALLENGE and RESOLVE; no Opus 5.5 construction is needed.
+PREPARE, PLAN, WORK, MANAGE, INTEGRATE, CHALLENGE, RESOLVE, COMMIT: **28h**.
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
@@ -150,10 +172,10 @@ CHALLENGE, RESOLVE, COMMIT: **28h**.
 ```
 
 **Named concern in a solo attack.** The next move is clear and the commission
-names a consequential inference or claimed escape from an obstruction for
-another perspective. WORK produces the actual argument; CHALLENGE tests that
-concern and RESOLVE owns the response. PREPARE, WORK, CHALLENGE, RESOLVE,
-COMMIT: **18h**.
+names a consequential inference or claimed escape from an obstruction,
+load-bearing for the attack, for another perspective. WORK produces the actual
+argument; CHALLENGE tests that concern and RESOLVE owns the response. PREPARE,
+WORK, CHALLENGE, RESOLVE, COMMIT: **18h**.
 
 ```sh
 --exclude=steps/01-PLAN.md \

@@ -91,11 +91,14 @@ provider boundary. Its checks cover routes, efforts, detachment, configuration,
 default and overridden node/work ceilings, setup and validation hooks,
 reading-path existence, pin refusals, and reviewer channel/descendant
 restrictions. It checks CHALLENGE/RESOLVE pairing, ATTACK without that pair or
-PLAN, documented child caps, an unused values-file input overridden by `--set`,
-and both surveyor owner routes. Surveyor's three-core chain and librarian's
-five-core chain have no exclusion list. Librarian checks include its complete
-ordered INVENTORY/EXTRACT/INTEGRATE core, refusal of core exclusions, explicit
-high effort on all five steps, continuous Codex/Astra routing, and three work
+PLAN, MANAGE's place between WORK and INTEGRATE in the five mixed chains, the
+two MANAGE selection rules (where MANAGE is optional it requires INTEGRATE, and
+a positive child grant with MANAGE excluded is refused), documented child caps,
+an unused values-file input overridden by `--set`, and both surveyor owner
+routes. Surveyor's three-core chain and librarian's five-core chain have no
+exclusion list. Librarian checks include its complete ordered
+INVENTORY/EXTRACT/INTEGRATE core, refusal of core exclusions, explicit high
+effort on all five steps, continuous Codex/Astra routing, and three work
 ceilings for a 22h default sum. Max and high node-effort cases must both
 dispatch librarian steps at high; the separate default Astra Surveyor stays at
 max. It creates a fresh receipt directory and refuses optimized Python
@@ -115,24 +118,24 @@ changes to those APIs may require updating the helper before accepting a result.
 
 Read the surviving steps against the commission as well: rendering cannot
 establish that a removed producer's useful duties survive or that a model will
-perform them. Check the six PREPARE/WORK/COMMIT cores and that their mandatory
-ordinary product duties remain in WORK; the short research presets retain their
-distinct product defaults. Librarian instead keeps PREPARE, INVENTORY, EXTRACT,
-INTEGRATE, COMMIT: acquisition belongs to INVENTORY; source integration and
-candidate preparation remain mandatory in INTEGRATE without child returns;
-COMMIT freezes the final checked bytes. Check that its charter permits no
-delegation and leaves focused fidelity review to a separate parent-commissioned
-Surveyor/Astra max assignment, with bounded repair and recheck before parent
-intake. Inspect instruction and environment revisions separately from a
-surveyor's subject pin, including its frozen-read, isolation, permitted-hook,
-and private-handoff exceptions to generic procedures. After a source inventory
-change or renumbering, initialize a fresh node; reseed can leave obsolete
-same-width filenames active. Match distinct changed runtime behavior to real
-engine tests: within-lap sessions and next-lap reset, failure/timeout tails,
-force-save and recovery, child-state visibility, and final returns after the
-last intake point. Reuse adequate engine tests. Scripted providers can exercise
-transitions, but cannot certify mathematical judgment, adoption or an honest
-pending handoff.
+perform them. Check the six PREPARE/WORK/COMMIT cores, admiral's with MANAGE,
+and that their mandatory ordinary product duties remain in WORK; the short
+research presets retain their distinct product defaults. Librarian instead keeps
+PREPARE, INVENTORY, EXTRACT, INTEGRATE, COMMIT: acquisition belongs to
+INVENTORY; source integration and candidate preparation remain mandatory in
+INTEGRATE without child returns; COMMIT freezes the final checked bytes. Check
+that its charter permits no delegation and leaves focused fidelity review to a
+separate parent-commissioned Surveyor/Astra max assignment, with bounded repair
+and recheck before parent intake. Inspect instruction and environment revisions
+separately from a surveyor's subject pin, including its frozen-read, isolation,
+permitted-hook, and private-handoff exceptions to generic procedures. After a
+source inventory change or renumbering, initialize a fresh node; reseed can
+leave obsolete same-width filenames active. Match distinct changed runtime
+behavior to real engine tests: within-lap sessions and next-lap reset,
+failure/timeout tails, force-save and recovery, child-state visibility, and
+final returns after the last intake point. Reuse adequate engine tests. Scripted
+providers can exercise transitions, but cannot certify mathematical judgment,
+adoption or an honest pending handoff.
 
 Tests that replace HOME need a runtime tree outside the real home's global wiki
 configuration ancestry. Also test initialization in the intended operational

@@ -38,12 +38,16 @@ qualifications carried through the integrated argument. When a premise changes,
 repair its consumers and owning pages under the corpus rules.
 
 A challenge revisits the actual integrated argument to find fragile steps,
-alternatives, or a better next attack. Fable reads Astra's actual changes and
+alternatives, or a better next attack. Opus 5.5 reads Astra's actual changes and
 must reconsider any assumptions from its own earlier steps in the iteration. It
 remains internal research review. The owner reads and adjudicates the advice,
 then pursues the mathematics it enables. The commission keeps CHALLENGE, paired
 with RESOLVE, only when it names a consequential concern worth another
 perspective; [[commissioning]] gives each module's test and exclusion flag.
+Attack first: the pair is bought for a load-bearing result, one about to be
+built upon or contested, never for every partial result; in the meantime the
+node keeps its standing truthful, author-recorded with its qualifications, and
+keeps attacking.
 
 Use the private checkpoint described in [[templates]] across context changes;
 resume from the actual frontier and supporting artifacts. The public sketch
@@ -71,6 +75,14 @@ prevent repeating the same failed attempt. One failed implementation does not
 warrant a theorem that the whole approach is impossible. A recommendation or
 assessment of research value is not a mathematical verification tier.
 
+To run several probes in parallel, a parent with a child grant names one idea
+per child, and its MANAGE launches one child per idea for a single iteration
+(`--max-iters=1`) with a small cap and a disjoint product. Each child's
+acceptance test is a short written account of what the idea gives, its evidence,
+and the next discriminating question, not a landing; INTEGRATE takes the
+accounts and the parent chooses the route. [[commissioning]] gives the child
+composition.
+
 Allow time to read and synthesize probe returns. Width is justified by distinct
 questions or methods, not by filling all available slots. Analytic or
 source-only surveys can omit probes. New routes remain welcome even when they do
@@ -78,12 +90,17 @@ not fit the current sketch.
 
 ## Verify and formalize when they advance the route
 
-The admiral commissions an independent audit only when a pivotal uncertain
-premise belongs to a credible route toward a meaningful target and resolving
-that uncertainty is plainly worthwhile to avoid substantial wasted effort.
-Identify the research decision the verdict will change. Eligibility is not an
-automatic launch rule, and there is no standing quota of audits or independent
-cycles. A narrow decisive check may be more useful than a broad review.
+A node attacks first. Verification, whether the CHALLENGE and RESOLVE pair, an
+independent tier-1 review by a Surveyor, or a Lean construction, is bought when
+a result is load-bearing, about to be built upon, or contested, never on every
+partial result; in the meantime the node keeps its standing truthful,
+author-recorded with its qualifications, and keeps attacking. The admiral
+commissions an independent audit only when a pivotal uncertain premise belongs
+to a credible route toward a meaningful target and resolving that uncertainty is
+plainly worthwhile to avoid substantial wasted effort. Identify the research
+decision the verdict will change. Eligibility is not an automatic launch rule,
+and there is no standing quota of audits or independent cycles. A narrow
+decisive check may be more useful than a broad review.
 
 When an independent tier is sought, the whole
 [verification contract](../../wiki/verification.md) applies. [[verification]]

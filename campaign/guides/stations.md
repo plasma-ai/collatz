@@ -140,7 +140,10 @@ keep-when test answered from the commission alone:
 - **CHALLENGE and RESOLVE** are kept together only when the commission names a
   consequential concern worth another perspective, or both are excluded.
   CHALLENGE tests that concern; RESOLVE adjudicates it and performs the affected
-  work and checks. Ordinary author checks, construction, fidelity, execution,
+  work and checks. The pair is bought for a named consequential concern on a
+  load-bearing result, one about to be built upon or contested, never routinely
+  on every partial result; until then the node keeps its standing truthful and
+  keeps attacking. Ordinary author checks, construction, fidelity, execution,
   interpretation, and reporting remain in WORK when the pair is absent.
 - **MANAGE** follows WORK at the node ceiling and is kept while children exist,
   are permitted by the launch grant, or returns are pending; on admiral it is
@@ -150,8 +153,14 @@ keep-when test answered from the commission alone:
   so a node commissioned only to attack never carries MANAGE or INTEGRATE, and
   an admiral always carries MANAGE. Where MANAGE is optional, MANAGE kept
   requires INTEGRATE kept, and a positive child grant with MANAGE excluded is an
-  error. Stopping a running child is within the parent's authority but
-  discouraged: the child's cap and step timeout already bound it, and a
+  error. To explore several ideas at once, the parent names one idea per child
+  and MANAGE launches one child per idea for a single iteration
+  (`--max-iters=1`), under a small cap and with disjoint products, accepted on a
+  short written account of what the idea gives, its evidence, and the next
+  discriminating question rather than a landing; such children end by design and
+  are never re-armed, and INTEGRATE takes their accounts so the parent can
+  choose the route. Stopping a running child is within the parent's authority
+  but discouraged: the child's cap and step timeout already bound it, and a
   mid-flight stop returns nothing; a stop is recorded with its reason and the
   discarded spend.
 - **INTEGRATE** follows MANAGE at `work_timeout` and is kept while children

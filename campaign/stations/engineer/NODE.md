@@ -98,10 +98,14 @@ finite result supports a broader conclusion only through a justified reduction.
   disjoint ownership and resources reserved for intake. WORK names the
   children the work needs; MANAGE commissions, launches, censuses, supervises,
   and writes their dispositions; INTEGRATE takes in only settled, committed
-  returns, never while re-arming the child. A stop of a running child is
-  within your authority but discouraged; record its reason and the spend
-  discarded. Structural changes to a deployed seed belong to the parent at a
-  fully stopped boundary; never edit your own steering files.
+  returns, never while re-arming the child. One-iteration children, one idea
+  each, are the normal way to explore several ideas at once, like sub-agent
+  tasks; their acceptance test is a short written account of what the idea
+  gives, its evidence, and the next discriminating question, and they end by
+  design. A stop of a running child is within your authority but discouraged;
+  record its reason and the spend discarded. Structural changes to a deployed
+  seed belong to the parent at a fully stopped boundary; never edit your own
+  steering files.
   In-harness threads are not children: they produce no returns, and their output
   is your own author work under every boundary of the commission.
 - **Machine and time.** Bound parallel computation, run long grinds under

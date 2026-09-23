@@ -23,8 +23,8 @@ Supply one literal `commission` string through a private TOML values file (see
 | `steps/02-WORK.md` | Astra, node session | work_timeout | core | always | |
 | `steps/03-MANAGE.md` | Astra, node session | node | optional | children exist, are permitted by the launch grant, or returns are pending | `--exclude=steps/03-MANAGE.md` |
 | `steps/04-INTEGRATE.md` | Astra, node session | work_timeout | optional | children exist, are permitted, or returns are pending | `--exclude=steps/04-INTEGRATE.md` |
-| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission identifies a consequential concern worth the additional perspective | `--exclude=steps/05-CHALLENGE.md` |
-| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that concern | `--exclude=steps/06-RESOLVE.md` |
+| `steps/05-CHALLENGE.md` | Opus 5.5 max, Claude session | node | optional | the commission names a consequential concern on a load-bearing result worth another perspective | `--exclude=steps/05-CHALLENGE.md` |
+| `steps/06-RESOLVE.md` | Astra, node session | work_timeout | optional | CHALLENGE is retained for that load-bearing concern | `--exclude=steps/06-RESOLVE.md` |
 | `steps/07-COMMIT.md` | Astra, node session | node | core | always | |
 
 The core chain is PREPARE, WORK, COMMIT. Select CHALLENGE and RESOLVE together
@@ -107,11 +107,12 @@ concern is named. PREPARE, PLAN, WORK, COMMIT: 12h.
 ```
 
 **Route kill.** The commission asks whether a named route escapes a recorded
-obstruction, supplies a clear next move, and names that inference as the concern
-for CHALLENGE. WORK seeks the derivation or counterexample, CHALLENGE tests the
-escape claim, and RESOLVE adjudicates and repairs the argument. Either a
-supported escape or a precise obstruction can answer the question.
-PREPARE, WORK, CHALLENGE, RESOLVE, COMMIT: 18h.
+obstruction, supplies a clear next move, and names that inference, load-bearing
+for the route, as the consequential concern for CHALLENGE. WORK seeks the
+derivation or counterexample, CHALLENGE tests the escape claim, and RESOLVE
+adjudicates and repairs the argument. Either a supported escape or a precise
+obstruction can answer the question. PREPARE, WORK, CHALLENGE, RESOLVE, COMMIT:
+18h.
 
 ```sh
 --exclude=steps/01-PLAN.md \
@@ -129,6 +130,27 @@ COMMIT: 20h.
 
 ```sh
 --max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/05-CHALLENGE.md \
+--exclude=steps/06-RESOLVE.md
+```
+
+**Parallel exploration of several ideas.** The commission names several
+candidate routes or mechanisms to explore at once and explicitly grants one
+leaf child per idea, with disjoint products and intake resources; the ideas are
+named, so PLAN is not needed, and no separate review concern is named. WORK
+names one idea per child; MANAGE launches one child per idea for a single
+iteration, each with `--max-iters=1` and a small `--max-cost`, and disposes
+each as ended by design, account taken, never a re-arm; INTEGRATE takes the
+accounts and the parent chooses the route. Each child keeps only PREPARE, WORK,
+and COMMIT, and its acceptance test is a short written account of what the idea
+gives, its evidence, and the next discriminating question, not a landing.
+PREPARE, WORK, MANAGE, INTEGRATE, COMMIT: 18h. For N ideas the grant is
+`--max-depth=1 --max-children=N --max-descendants=N`, N within the child grant
+the commission states; the flags below grant two:
+
+```sh
+--max-depth=1 --max-children=2 --max-descendants=2 \
+--exclude=steps/01-PLAN.md \
 --exclude=steps/05-CHALLENGE.md \
 --exclude=steps/06-RESOLVE.md
 ```
