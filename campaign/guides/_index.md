@@ -6,7 +6,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-05T00:00:00Z
-updated: 2026-09-23T04:43:05Z
+updated: 2026-09-23T18:40:36Z
 ---
 
 # guides
@@ -41,6 +41,10 @@ honest provisional work.
 
 [[runtime|runtime]]: Keep live commissions and node history private while
 preserving useful mathematics, exact evidence, and clean durable contributions.
+
+[[sources|sources]]: Read the converted paper beside a library PDF, compare its
+renderings with the read-only conversion commands, and repair a garbled passage
+from the PDF.
 
 [[stations|stations]]: Choose a research, library, examination, Lean, or
 computational station by its promised result, then compose its chain from core
