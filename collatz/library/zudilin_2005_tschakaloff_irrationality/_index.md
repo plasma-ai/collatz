@@ -56,11 +56,14 @@ from the PDF held here.
 ## Digest and reading status
 
 The Tschakaloff series is T_q(z) = Σ_{n≥0} z^n q^{−n(n−1)/2} (1),
-entire for |q| > 1; Tschakaloff (1919) proved irrationality and linear
-independence of its values at non-zero rational z, q under conditions on
-q, generalizing Szász's method for Θ_q(z) = Σ z^n q^{−n²} = T_{q²}(z/q).
-The note gives an elementary proof of Tschakaloff's theorem and of its
-quantitative form in Bundschuh's [3, Satz 2]. The
+entire for |q| > 1; Tschakaloff (1919), the introduction says (page 1),
+proved irrationality and linear independence of its values at non-zero
+rational z, q under conditions on q, generalizing Szász's method for
+Θ_q(z) = Σ z^n q^{−n²} = T_{q²}(z/q); the held 1919 print proves
+irrationality alone (Satz I and Satz II, page 63), as the
+[[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|Tschakaloff (1919) card]]
+records. The note gives an elementary proof of Tschakaloff's theorem and
+of its quantitative form in Bundschuh's [3, Satz 2]. The
 [[library/zudilin_2005_tschakaloff_irrationality/theorem|Theorem]]
 (page 1): for nonzero rationals q = q_1/q_2 and z with |q| > 1 and
 q_1, q_2 ∈ Z, if γ = log|q_2|/log|q_1| < γ_0 = (3 − √5)/2 then T_q(z) is

@@ -339,7 +339,7 @@ p = 0.557525... ,   1 - p = 0.442475...
 
 so any divergent orbit whose offsets lie in `E_8`'s language must hit that block density. Labeled computational evidence because it inherits N3's height cap.
 
-**Attribution.** N4's asymptotic content is the classical odd-density/stopping-time accounting (Terras 1976; Everett 1977; the `log 2 / log 3` threshold) written in tape coordinates — stated here so the filing does not present it as novel. What is not classical is N2's exact per-step threshold and N3's local forbidden factors.
+**Attribution.** N4's asymptotic content is the classical odd-density/stopping-time accounting (Terras 1976; Everett 1977, whose printed threshold is `log 2 / log(10/3)`, page 44, display (7); the `log 2 / log 3` threshold used here is the 3/2-multiplier cutoff, credited to neither paper) written in tape coordinates — stated here so the filing does not present it as novel. What is not classical is N2's exact per-step threshold and N3's local forbidden factors.
 
 ## N5. The offset word is the Sturmian coding of one explicit rotation
 

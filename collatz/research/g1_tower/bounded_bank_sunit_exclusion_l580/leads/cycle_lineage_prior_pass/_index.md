@@ -71,7 +71,7 @@ Evertse–Győry 1988, ESS 1999, Schlickewei 1990, Schlickewei–Schmidt
 2004, the Evertse–Győry 2015 book), swept over three independent
 citation indexes (OpenAlex, 1,151 records; Semantic Scholar, 501;
 zbMATH Open, 32 — Google Scholar CAPTCHA-blocked and MathSciNet
-paywalled, both recorded with the triple-index mitigation), touches
+not open access, both recorded with the triple-index mitigation), touches
 the 3x+1/Syracuse/qx+1 literature at exactly ONE published point:
 Bell–Lagarias 2015 (Acta Arith. 170, backward-orbit generating
 functions), where the ESS 2002 citation is a non-load-bearing

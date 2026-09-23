@@ -28,8 +28,8 @@ copyright page (file page 4) prints the NetLibrary eBook ISBN
 978-0-511-06208-7 and the hardback ISBN 978-0-521-82332-6 (the book is
 not open access; no license notice is printed beyond the copyright
 page's reservation, and this card claims no redistribution right). The
-URL it was fetched from and the retrieval date are not recorded for
-this copy; the file prints no download stamp. Held as
+copy's URL and retrieval date were not recorded. The file prints no
+download stamp. Held as
 [allouche_shallit_2003_automatic_sequences.pdf](allouche_shallit_2003_automatic_sequences.pdf):
 3,037,170 bytes, SHA-256
 `37c0d6512b86578450da9a7d46a1a0ef323c3a2c271d33a02cdab357ed50d1fc`.

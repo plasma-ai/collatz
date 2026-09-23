@@ -40,7 +40,7 @@ Wildness criterion; Furstenberg topology". The held file is the
 publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0196885806001230/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded), served without charge. It has 7 PDF
+query string is not recorded). It has 7 PDF
 pages carrying the printed pages 322–328, the publisher's typeset file
 with a reliable text layer; the first page prints "© 2006 Elsevier Inc.
 All rights reserved." and no license notice. Held as

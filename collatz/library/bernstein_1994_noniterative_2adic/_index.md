@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bernstein_1994_noniterative_2adic/bernstein_1994_noniterative_2adic.pdf|bernstein_1994_noniterative_2adic.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [bernstein_1994_noniterative_2adic.pdf](bernstein_1994_noniterative_2adic.pdf):
 137,610 bytes, SHA-256
 `c0b063872fc36411218831742adedecdec0b6e84a047dc083abf0ff68ae6c2f8`.

@@ -29,7 +29,8 @@ attribution boundary for L171.
 [[library/chamberland_1996_continuous_extension_real_line/chamberland_1996_continuous_extension_real_line.pdf|chamberland_1996_continuous_extension_real_line.pdf]] is the canonical source.
 
 The inherited catalog records 18 PDF pages; that page count was not
-independently checked by the scoped review below. Held as
+independently checked by the scoped review below. The copy's URL and retrieval
+date were not recorded. Held as
 [chamberland_1996_continuous_extension_real_line.pdf](chamberland_1996_continuous_extension_real_line.pdf):
 162,368 bytes, SHA-256
 `68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a`.

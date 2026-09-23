@@ -35,7 +35,8 @@ the opening-page image itself has no visible journal-page numeral. Printed
 pp. 314 and 321 are PDF pages 3 and 10 (zero-based indices 2 and 9).
 The scan's attribution to the CARMA Kurt Mahler Archive is inherited from
 the source record and is not established by the cover. No alternate
-edition or erratum has been compared. Held as
+edition or erratum has been compared. The copy's URL and retrieval date were not
+recorded. Held as
 [mahler_1968_powers_three_halves.pdf](mahler_1968_powers_three_halves.pdf):
 728,960 bytes, SHA-256
 `a91dd636d2d2c7337cc0aa7056126e369fdde87f5a7b81017e4d866349f7883d`.

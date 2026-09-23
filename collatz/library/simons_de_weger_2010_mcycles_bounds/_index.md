@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/simons_de_weger_2010_mcycles_bounds/simons_de_weger_2010_mcycles_bounds.pdf|simons_de_weger_2010_mcycles_bounds.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [simons_de_weger_2010_mcycles_bounds.pdf](simons_de_weger_2010_mcycles_bounds.pdf):
 266,827 bytes, SHA-256
 `974d861520e524c550e719fde5ebf5cb73234ed9fc4f5002befeee88256e99dd`.

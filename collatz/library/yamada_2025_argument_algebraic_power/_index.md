@@ -21,7 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/yamada_2025_argument_algebraic_power/yamada_2025_argument_algebraic_power.pdf|yamada_2025_argument_algebraic_power.pdf]] is the canonical source.
 
-Held as
+The first page's arXiv stamp reads `arXiv:1906.00419v5 [math.NT] 2 Jun 2025`, so
+the file is arXiv's PDF of v5 (`https://arxiv.org/pdf/1906.00419v5`); the copy's
+retrieval date was not recorded. Held as
 [yamada_2025_argument_algebraic_power.pdf](yamada_2025_argument_algebraic_power.pdf):
 321,452 bytes, SHA-256
 `3f46af3070051b77cf523faf3092e39495ae633621f883cc28cb99e084411dc9`.

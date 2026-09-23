@@ -24,7 +24,7 @@ updated: 2026-09-17T09:26:49Z
 
 [[library/bugeaud_corvaja_zannier_2003_gcd_upper_bound/bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf|bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf](bugeaud_corvaja_zannier_2003_gcd_upper_bound.pdf):
 108,570 bytes, SHA-256
 `e4db36d813c2ef270655659494f49e4eb5bb40795f732f91773c129e2ff96054`.

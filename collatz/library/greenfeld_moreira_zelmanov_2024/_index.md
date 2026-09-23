@@ -50,9 +50,8 @@ is not held and was not inspected; its numbering is unverified here.
 Both arXiv versions are held: the inspected v2, the later revision,
 whose page numbers are used below, and v1, compared at the consumed
 statement. Each is the arXiv PDF of its stamped version, fetched from
-`https://arxiv.org/pdf/2408.03403v2` and
-`https://arxiv.org/pdf/2408.03403v1` no later than 2026-09-09, the day
-the bytes entered the repository. Held as
+`https://arxiv.org/pdf/2408.03403v2` and `https://arxiv.org/pdf/2408.03403v1`;
+the copies' retrieval dates were not recorded. Held as
 [greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf):
 570,803 bytes, SHA-256
 `89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5`. Held

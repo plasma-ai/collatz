@@ -40,7 +40,7 @@ different document and is not this paper.
 The publisher's PDF is held: fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022314X24001793/pdfft`
 (the article's PDF link on ScienceDirect, whose per-request query string
-is not recorded), served without charge. It has 55 PDF pages carrying
+is not recorded). It has 55 PDF pages carrying
 the printed pages 295–349, with a text layer; the first page prints the
 running head "Journal of Number Theory 266 (2025) 295–349", the author's
 affiliation at the Institute of Analysis and Number Theory, Graz
@@ -133,10 +133,12 @@ lists (x_1, x_2, x_3, C_0, C_1, C_2) rows in the same four case blocks
 was read on the page image; the table's entries were not checked and
 no page consumes them.
 
-**Consumers and the print.** No consumer names a numbered statement;
+**Consumers and the print.** No consumer consumes a numbered statement;
 each reads the paper for its exponent dependence or its constants, and
-Theorem 2.1 is the statement behind every such reading. The card
-records each reading against the print without changing the consumer.
+Theorem 2.1 is the statement behind every such reading, which four of
+the five consumers now name by number and page as the statement this
+card checked (f1_endclass_two_log_floor names none). The card records
+each reading against the print.
 
 [[research/wall/adelic/halo_law_l219/leads/chim_wild_prime_cap/_index|L219's
 chim_wild_prime_cap lead]] (open, tier-0 lead material) reads the
@@ -163,14 +165,17 @@ constants audit. Against the print: Theorem 2.1 has no product of two
 logarithms of the exponents; its only such product, log A_1 log A_2,
 is in the heights of α_1 and α_2, and the exponents enter through the
 single logarithm in H. The route's product shape is not the shape of
-Theorem 2.1. This is recorded as a difference between the route's
-record and the print; what the route attributes jointly to
-Bugeaud–Laurent is a matter for that card.
+Theorem 2.1. The route now records the difference itself: neither its
+product nor the lead's single logarithm was taken from the print, and
+Theorem 2.1's exponents enter only through log b' inside H; what the
+route attributes jointly to Bugeaud–Laurent is a matter for that card.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
 states Bugeaud–Laurent's Corollary 1 at (p; α_1, α_2) = (3; 2, m) as a
 bound on ν_3(m · 2^s ∓ 1) with a factor B², without defining B, "with
-the log B sharpening of Chim", stated flatly;
+the sharpening of Chim", which it now describes as H where
+Bugeaud–Laurent have H², "so with this display's B the gain is from B²
+to B, not to log B", the sharpening "stated flatly here";
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
 displays the same bound with B = max{log(s/h′(m)) + 0.5, 10.99}.
 Against the print: p = 3 is within Theorem 2.1 (the row C = 4650,
@@ -186,10 +191,10 @@ size, and the sharpening is (log B)² to log B in that B; the B
 that prime_power_conductor_frontier defines for the display the two
 records share is already a logarithm of the exponent, so in that
 notation the print's improvement reads B² to a quantity of the size
-of B, not to log B. prime_power_conductor_frontier's
-sentence that the paper "sharpens B² toward log B", written beside the
-same display, carries the same caution: read with the abstract's B it
-matches the print, read with the display's B it does not.
+of B, not to log B. Both records now carry the caution:
+prime_power_conductor_frontier says the paper "sharpens B² toward B",
+Theorem 2.1 (page 299) stating H where Bugeaud–Laurent have H², so
+that with the display's B the gain is to the size of B, not to log B.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/f1_endclass_two_log_floor/_index|f1_endclass_two_log_floor]]
 composes the same corollary "with Chim 2025's explicit constants
@@ -232,6 +237,7 @@ and the consumers' specializations are not checked here.
 ## Extracted result
 
 None as a result page: Theorem 2.1 (pages 298–299) is restated in the
-digest above at claims-checked standing, the consumers cite no
-numbered statement, and no page consumes the theorem at a strength
-that needs a canonical result page.
+digest above at claims-checked standing, the consumers name it only as
+the statement this card checked and consume no numbered statement, and
+no page consumes the theorem at a strength that needs a canonical
+result page.

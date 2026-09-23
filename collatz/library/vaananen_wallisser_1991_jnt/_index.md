@@ -47,7 +47,7 @@ the two share the threshold family Γ(D, 0) and are never merged.
 The publisher's PDF is held: fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/0022314X9190045D/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded), served without charge. It has 12 PDF pages
+query string is not recorded). It has 12 PDF pages
 carrying the printed pages 225–236, a 2003 Acrobat Capture scan with an
 OCR text layer that garbles the diacritics and the displays, so statements
 must be read on the page images; the first page prints the running head

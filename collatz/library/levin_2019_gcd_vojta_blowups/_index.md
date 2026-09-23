@@ -229,15 +229,17 @@ two records and no consumer is changed.
 
 [[research/g0_cycles/area1_shell_l372/doors/bcz_gcd_upper_bound/_index|L372's
 bcz_gcd_upper_bound door]] reads gcd(2^A − 3^K, ρ(w)), with ρ(w) a sum
-of products of powers of 2 and 3, as "the moving-target gcd problem of
-Bugeaud–Corvaja–Zannier and Levin (Invent. 2019, incl. moving targets)",
-plans "fixed run-rank via Levin as-is" as the first step of its
-staircase, and sets as its first test the exact quantifier gap between
-"Levin's strongest moving-target theorem" and the staircase-sum
-statement. Against the print: the phrase "moving target" does not occur
-in the text layer, and in every gcd theorem of the paper the two
-polynomials are fixed before the point varies — u moves in Γ, f and g do
-not. The gcd theorem of widest scope is Theorem 1.1 (equivalently
+of products of powers of 2 and 3, as "the moving-target form of the
+Bugeaud–Corvaja–Zannier / Levin gcd problem", recording that Theorem
+1.1 (page 494) fixes f and g and varies only u in Γ and that neither
+print has a moving-target theorem, plans "fixed run-rank via Levin
+as-is" as the first step of its staircase, and sets as its first test
+the exact quantifier gap between "Levin's strongest theorem (Theorem
+1.1, p. 494, fixed f and g)" and the staircase-sum statement. The print
+agrees: the phrase "moving target" does not occur in the text layer,
+and in every gcd theorem of the paper the two polynomials are fixed
+before the point varies — u moves in Γ, f and g do not. The gcd theorem
+of widest scope is Theorem 1.1 (equivalently
 Theorem 3.1); the statement nearest a two-index object like 2^A − 3^K is
 Theorem 1.11(b), whose recurrences F(m) and G(n) are each single-index,
 with the two indices coupled through the exceptional translates in
@@ -271,27 +273,33 @@ lead's quarantine is its own record and stands.
 [[research/spine_potential/no_nontrivial_t_cycles_l526/routes/s_unit_ascent_path/_index|L526's
 s_unit_ascent_path route]] lists Levin in the "subspace-school
 moving-gcd family (Bugeaud–Corvaja–Zannier, Corvaja–Zannier, Levin;
-conditional completion = Vojta for blowups, Silverman 2005)", calls the
-family rank-blind, and says the site's target height "violates every
-o(h) moving-target hypothesis". Against the print: the family label and
-the Subspace-Theorem method agree with the paper, and rank-blind fits
-Theorem 1.1, whose n is fixed before Γ and Z are chosen; but no theorem
-of the paper has a moving target or an o(h) hypothesis (that hypothesis
-is Grieve–Wang's), and the paper's Vojta side is not only a conditional
-completion — Theorem 1.14 is an unconditional theorem for blowups of
-toric varieties in general position with the boundary.
+conditional completion = Vojta for blowups, Silverman 2005, with Levin's
+Theorem 1.14, p. 503, unconditional for blowups of nonsingular
+projective toric varieties in general position)", calls the family
+rank-blind, cites page 495 for the Adleman–Pomerance–Rumely growth it
+sets beside Bugeaud–Corvaja–Zannier's Remark 2, and says the site's
+target height "violates every o(h) moving-target hypothesis". Against
+the print: the family label and the Subspace-Theorem method agree with
+the paper, rank-blind fits Theorem 1.1, whose n is fixed before Γ and Z
+are chosen, the Theorem 1.14 clause matches the print's unconditional
+theorem for blowups of toric varieties in general position with the
+boundary, and page 495 quotes the Adleman–Pomerance–Rumely bound as
+recorded above; but no theorem of the paper has a moving target or an
+o(h) hypothesis (that hypothesis is Grieve–Wang's).
 
 [[research/spine_potential/g1_tower_kill_l527/routes/clearance_carry_perimeter_rail/_index|L527's
 clearance_carry_perimeter_rail route]] states its print gap as:
-Bugeaud–Corvaja–Zannier "and its moving-target descendants (Levin;
-Grieve–Wang, TAMS) require fixed bases with one shared exponent or
-slowly-moving targets (target height = o(argument height))". Against the
-print: Theorem 1.1 requires neither; bases and exponents are free within
-a finitely generated Γ of any rank, and there is no moving target at
-all. Its restriction is a third one: the polynomials f, g and the number
-of variables are fixed, so a target coupled to the argument — the
-route's own mantissa — falls outside the statement for that reason, not
-because of a shared exponent or an o(h) hypothesis. Whether Theorem 1.1
+Bugeaud–Corvaja–Zannier "and its descendants require fixed bases with
+one shared exponent (BCZ), fixed polynomials f, g at a point u varying
+in a finitely generated Γ of any rank (Levin, Theorem 1.1, p. 494), or
+slowly-moving targets (Grieve–Wang, TAMS; target height = o(argument
+height))". The print agrees: Theorem 1.1 has no shared exponent and no
+moving target; bases and exponents are free within a finitely generated
+Γ of any rank, and its restriction is the third one the route names,
+the polynomials f, g and the number of variables fixed, so a target
+coupled to the argument — the route's own mantissa — falls outside the
+statement for that reason, not because of a shared exponent or an o(h)
+hypothesis. Whether Theorem 1.1
 can be fitted to the route's object is the same fixed-shape question the
 L372 door owes; this digest does not decide it.
 

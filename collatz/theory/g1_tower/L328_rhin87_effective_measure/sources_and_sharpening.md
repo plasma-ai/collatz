@@ -99,9 +99,14 @@ consumed digit (v2 adds "nonzero" and a Section 4).
 ## Candidate families examined and excluded
 
 - **Two-log bounds of the Baker genre** (Laurent-Mignotte-Nesterenko,
-  Matveev): lower bounds of shape exp(-C (log B)^2) --
-  exp-quadratic, NOT the polynomial shape 1/(kappa q^mu) the
-  consumption needs; excluded by shape, not constants. Simons-de
+  Matveev): Laurent-Mignotte-Nesterenko's lower bound has shape
+  exp(-C (log B)^2) -- exp-quadratic, NOT the polynomial shape
+  1/(kappa q^mu) the consumption needs; excluded by shape, not
+  constants. Matveev's Corollary 2.3, display (2.6), page 1219 of the
+  [[library/matveev_2000_linear_forms/_index|held print]], is first
+  power in ln(eB), a polynomial measure whose exponent
+  C_1(n) D^2 Omega ln(eD) is far above Rhin's; excluded by constants,
+  not shape. Simons-de
   Weger say exactly this: for x log 2 + y log 3, Rhin's result is
   best.
 - **Bryansk-school single-log measures** (Salikhov school; e.g.

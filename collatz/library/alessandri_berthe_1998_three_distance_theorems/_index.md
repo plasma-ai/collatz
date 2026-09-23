@@ -76,7 +76,7 @@ with journal pages 103–132. Locations below refer to the author copy, not to a
 assumed journal-page offset. The existing author-copy URL is a provenance
 reference; the held bytes are the source used here.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [alessandri_berthe_1998_three_distance_theorems.pdf](alessandri_berthe_1998_three_distance_theorems.pdf):
 245,863 bytes, SHA-256
 `f0ad88b5383e065d475cacab0581a591610c9a18d3b8dd85cf2e9b02cb59ff14`.

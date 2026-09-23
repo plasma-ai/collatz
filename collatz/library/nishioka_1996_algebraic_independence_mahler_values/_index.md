@@ -8,8 +8,8 @@ desc: |
   and of their values at algebraic points α with Ω, α satisfying
   (I)–(IV) (Theorems 1, 2, 6; examples 7, 8); the paper L696's
   literature audit lists as a general Archimedean reference and
-  consumes nothing from. Publisher's PDF held (Project Euclid, served
-  without charge); claims checked, no proof read.
+  consumes nothing from. Publisher's PDF held (Project Euclid); claims
+  checked, no proof read.
 tags: []
 sources: []
 created: 2026-09-22T06:37:01Z
@@ -34,8 +34,8 @@ the dates "Received September 21, 1994, revised March 9, 1995" and the
 abstract; the last page gives the author's address at Keio University,
 Yokohama. The held file is the publisher's PDF on Project Euclid, fetched
 2026-09-22 from
-`https://projecteuclid.org/journalArticle/Download?urlid=10.2748%2Ftmj%2F1178225412`,
-served without charge: 20 PDF pages carrying the printed pages 51–70, a
+`https://projecteuclid.org/journalArticle/Download?urlid=10.2748%2Ftmj%2F1178225412`:
+20 PDF pages carrying the printed pages 51–70, a
 digitization (PDF dated January 2007) whose OCR text layer renders the
 prose but garbles the mathematics, so displays and symbols must be read
 on the page images. No usage notice is printed on the pages. Held as

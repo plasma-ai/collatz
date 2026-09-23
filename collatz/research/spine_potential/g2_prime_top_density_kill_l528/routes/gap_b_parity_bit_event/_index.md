@@ -1692,7 +1692,7 @@ drops or weakens it is dead on arrival.
 (i) The seed/carry correspondence is Bernstein–Lagarias's conjugacy `Φ` on
 `Z_2` (Canad. J. Math. 48 (1996) 1154–1169), whose per-letter series the
 block form of (T14-PIN)'s identity reproduces exactly. (ii) The aperiodic
-hard core of (CC) is, at rational generality, verbatim the open inclusion of
+hard core of (CC) is, at rational generality, the open inclusion of
 **Lagarias's Periodicity Conjecture (1985)**: `Φ^{-1}(Q ∩ Z_2) = Q ∩ Z_2` —
 "no `x ∈ Q_odd` has an aperiodic parity vector" is unsolved; its truth
 implies the Divergent Trajectories Conjecture for integer trajectories

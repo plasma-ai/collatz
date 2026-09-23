@@ -39,7 +39,7 @@ February 1, 1985". The held file is the publisher's PDF, fetched
 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/0022314X87900321/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded), served without charge. It has 5 PDF
+query string is not recorded). It has 5 PDF
 pages carrying the printed pages 274–278, a 2003 Acrobat Capture scan
 with an OCR text layer that garbles the displays and the subscripts, so
 statements must be read on the page images; the first page prints

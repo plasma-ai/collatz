@@ -31,7 +31,7 @@ The [Math-Net primary record](https://www.mathnet.ru/eng/im314) identifies the
 English translation and links its [full text](https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=314&what=fullteng).
 The original language is Russian. No arXiv identifier or explicit
 redistribution license was established. The English translation's PDF,
-which Math-Net.Ru serves without charge at that full-text link, is held:
+Math-Net.Ru's file at that full-text link, is held:
 fetched 2026-09-21; 53 PDF pages carrying the printed pages 1217–1269 of the
 translation, with a text layer, the first page also giving the Russian
 original's pagination, Izvestiya RAN: Ser. Mat. 64:6, 125–180. Held as

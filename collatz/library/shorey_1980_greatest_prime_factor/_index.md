@@ -33,8 +33,9 @@ Tata Institute of Fundamental Research, Bombay, and the last page records
 "Received on 14. 12. 1976 and in revised form on 24. 5. 1977". The held file is
 the scan in the Polish digital mathematics library,
 `https://matwbn.icm.edu.pl/ksiazki/aa/aa36/aa3613.pdf`, fetched 2026-09-21;
-the publisher's article page for the DOI labels the download free under a
-CC-BY license. It has 3 landscape PDF pages with two printed pages each: PDF
+the publisher's article page for the DOI offers the article as an open-access
+download under a CC-BY license. It has 3 landscape PDF pages with two printed
+pages each: PDF
 page 1 carries page 20 (the end of the preceding article) and page 21, PDF
 page 2 carries pages 22–23, and PDF page 3 carries pages 24–25, so the
 article is complete. The scan has no text layer, so everything must be read

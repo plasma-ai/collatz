@@ -24,7 +24,8 @@ and odd-term-count definitions, and unresolved boundary qualifications.
 
 [[library/knight_2026_high_cycles/knight_2026_high_cycles.pdf|knight_2026_high_cycles.pdf]] is the canonical source.
 
-Held as [knight_2026_high_cycles.pdf](knight_2026_high_cycles.pdf): 452,798
+The copy's retrieval date was not recorded. Held as
+[knight_2026_high_cycles.pdf](knight_2026_high_cycles.pdf): 452,798
 bytes, SHA-256
 `2b36991f7be84b258fb021dbb93685775eedc545831178a71a9d610248e311a3`.
 

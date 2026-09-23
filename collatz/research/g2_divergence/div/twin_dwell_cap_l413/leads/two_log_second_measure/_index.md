@@ -45,9 +45,11 @@ whole j >= 95 range through its polynomial measure
 EIM(14.3, 360, 1), at tier 1, read live]] -- far more than the leg
 needs at deep blocks, and the leg's sole supplier for j >= 4500.
 [[theory/g1_tower/L328_rhin87_effective_measure/sources_and_sharpening|L328's
-source ledger excludes the two-log Baker genre
-(Laurent-Mignotte-Nesterenko, Matveev) "by shape, not constants":
-exp-quadratic in log B can never give a polynomial measure]]. But
+source ledger excludes the two-log Baker genre:
+Laurent-Mignotte-Nesterenko "by shape, not constants", since
+exp-quadratic in log B can never give a polynomial measure, and
+Matveev's Corollary 2.3, first power in ln(eB), by the size of its
+exponent, not its shape]]. But
 that exclusion is scoped to the headline EIM shape. Here the demand
 is exponential, and a lower bound of shape exp(-C (log B)^2) with
 B ~ q clears 3q 2^{-3q/2} for every q past an explicit crossover,

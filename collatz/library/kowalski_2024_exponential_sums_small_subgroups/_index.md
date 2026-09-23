@@ -22,7 +22,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/kowalski_2024_exponential_sums_small_subgroups/kowalski_2024_exponential_sums_small_subgroups.pdf|kowalski_2024_exponential_sums_small_subgroups.pdf]] is the canonical source.
 
-Held as
+The first page's arXiv stamp reads `arXiv:2401.04756v2 [math.NT] 29 Jan 2024`,
+so the file is arXiv's PDF of v2 (`https://arxiv.org/pdf/2401.04756v2`); the
+copy's retrieval date was not recorded. Held as
 [kowalski_2024_exponential_sums_small_subgroups.pdf](kowalski_2024_exponential_sums_small_subgroups.pdf):
 245,142 bytes, SHA-256
 `11ebd387fb00d6b4946d1cd04df59baa3a356497734d686ea3c5a3290a7e5c4e`.

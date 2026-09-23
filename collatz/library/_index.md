@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-23T04:54:45Z
+updated: 2026-09-23T22:11:05Z
 ---
 
 # library
@@ -864,8 +864,8 @@ f(z) = A f(Ωz) + b(z) under a monomial map z ↦ Ωz (Theorems 3–5),
 and of their values at algebraic points α with Ω, α satisfying
 (I)–(IV) (Theorems 1, 2, 6; examples 7, 8); the paper L696's
 literature audit lists as a general Archimedean reference and
-consumes nothing from. Publisher's PDF held (Project Euclid, served
-without charge); claims checked, no proof read.
+consumes nothing from. Publisher's PDF held (Project Euclid); claims
+checked, no proof read.
 
 [[library/nishioka_1996_lnm1631/_index|nishioka_1996_lnm1631/]]: Kumiko Nishioka, Mahler Functions and Transcendence, Lecture Notes in
 Mathematics 1631, Springer 1996: the monograph behind L699's Mahler

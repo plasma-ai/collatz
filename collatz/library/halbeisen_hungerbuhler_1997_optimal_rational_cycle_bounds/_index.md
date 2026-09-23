@@ -30,7 +30,8 @@ conventions, and the separate consumer normalization Phi_R.
 
 The held PDF has 13 pages and preserves the author-copy title *Optimal bounds
 for the length of rational Collatz cycles* and the printed author names Lorenz
-Halbeisen and Norbert Hungerbühler. Held as
+Halbeisen and Norbert Hungerbühler. The copy's URL and retrieval date were not
+recorded. Held as
 [halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf](halbeisen_hungerbuhler_1997_optimal_rational_cycle_bounds.pdf):
 216,615 bytes, SHA-256
 `73b79d1fb89c6a766807dbefca40964757d8f06e0e068831fb6499eceb67e553`.

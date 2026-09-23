@@ -26,7 +26,7 @@ updated: 2026-09-11T05:58:23Z
 
 [[library/wang_2006_padic_transcendence_mahler_values/wang_2006_padic_transcendence_mahler_values.pdf|wang_2006_padic_transcendence_mahler_values.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [wang_2006_padic_transcendence_mahler_values.pdf](wang_2006_padic_transcendence_mahler_values.pdf):
 189,744 bytes, SHA-256
 `0543ac1c2091d11ec9c7304a95e19a913787765b3421129d724e7aee9b9479f7`.

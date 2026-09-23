@@ -22,7 +22,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/waldschmidt_2016_linear_independence_logs/waldschmidt_2016_linear_independence_logs.pdf|waldschmidt_2016_linear_independence_logs.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [waldschmidt_2016_linear_independence_logs.pdf](waldschmidt_2016_linear_independence_logs.pdf):
 810,543 bytes, SHA-256
 `c34ac8102e56a5e4cee3a482db59c62dbdd1d3a5b0d67d87c20a72636b46f1d6`.

@@ -33,7 +33,7 @@ to uniform distribution mod 1*, *Acta Arithmetica* XII (1966). The journal
 number 193 is inferred from its position before the inspected p. 194 header;
 the opening page's footer number 13 is not journal pagination. The p. 212
 header is on the left half of PDF page 11 (index 10). Intermediate pages have
-not been inspected. Held as
+not been inspected. The copy's URL and retrieval date were not recorded. Held as
 [kesten_1966_bounded_remainder.pdf](kesten_1966_bounded_remainder.pdf):
 3,476,268 bytes, SHA-256
 `a0e9c9103327ac68c5ffbeb6631736594a40bedd46c96675b21c8490fd1870c9`.

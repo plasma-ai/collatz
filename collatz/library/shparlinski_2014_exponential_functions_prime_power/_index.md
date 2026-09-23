@@ -39,7 +39,7 @@ keywords "Exponential function; Prime power". The held file is the
 publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022314X14001498/pdfft`
 (the article's PDF link on ScienceDirect, whose per-request query
-string is not recorded), served without charge. It has 8 PDF pages
+string is not recorded). It has 8 PDF pages
 carrying the printed pages 224–231, the publisher's typeset file with a
 reliable text layer; the first page prints "© 2014 Elsevier Inc. All
 rights reserved." and no license notice. Held as

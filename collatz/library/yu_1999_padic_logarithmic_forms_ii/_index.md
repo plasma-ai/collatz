@@ -32,8 +32,9 @@ first page prints the running head "ACTA ARITHMETICA LXXXIX.4 (1999)" and
 the author's affiliation (Hong Kong). The held file is the journal's PDF in
 the Polish digital mathematics library,
 `https://matwbn.icm.edu.pl/ksiazki/aa/aa89/aa8944.pdf`, fetched 2026-09-21;
-the publisher's article page for the DOI labels the download free under a
-CC-BY license. It has 42 PDF pages carrying the printed pages 337–378, with a
+the publisher's article page for the DOI offers the article as an open-access
+download under a CC-BY license. It has 42 PDF pages carrying the printed
+pages 337–378, with a
 text layer (a dvipdfm rendering of the typeset text, not a bitmap scan). Held
 as
 [yu_1999_padic_logarithmic_forms_ii.pdf](yu_1999_padic_logarithmic_forms_ii.pdf):

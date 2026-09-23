@@ -21,7 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups/bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf|bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf]] is the canonical source.
 
-Held as
+The first page's arXiv stamp reads `arXiv:1103.0567v1 [math.NT] 2 Mar 2011`, so
+the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1103.0567v1`); the copy's
+retrieval date was not recorded. Held as
 [bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf](bourgain_konyagin_shparlinski_2012_cosets_small_subgroups.pdf):
 340,204 bytes, SHA-256
 `1d69c93456687f09ed8c479c9e852dbade8fc811e60e2541ecc76fa7e1c3d1c5`.

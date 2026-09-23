@@ -63,7 +63,8 @@ page images agree with their physical file-page numbers.
 The published citation above is retained bibliographic information; that edition
 has not been compared with this holding.
 
-Held as
+The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1307.2369v1`); the copy's
+retrieval date was not recorded. Held as
 [bell_miles_ward_2013_polya_carlson_dichotomy.pdf](bell_miles_ward_2013_polya_carlson_dichotomy.pdf):
 240,523 bytes, SHA-256
 `310c3d165ed771aba3a9a26522f0325e34009ff3d4dbc295fdfea13cebc193a4`.

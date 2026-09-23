@@ -21,7 +21,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/de_mol_2009_solvability_boundaries_tag_systems/de_mol_2009_solvability_boundaries_tag_systems.pdf|de_mol_2009_solvability_boundaries_tag_systems.pdf]] is the canonical source.
 
-Held as
+The first page prints the DOI `10.4204/EPTCS.1.5`
+(`https://doi.org/10.4204/EPTCS.1.5`); the copy's URL and retrieval date were
+not recorded. Held as
 [de_mol_2009_solvability_boundaries_tag_systems.pdf](de_mol_2009_solvability_boundaries_tag_systems.pdf):
 189,687 bytes, SHA-256
 `6a3d102c342734687bc3d4b9f502d4078d41e583dd1d673bfe05144c66b01abc`.

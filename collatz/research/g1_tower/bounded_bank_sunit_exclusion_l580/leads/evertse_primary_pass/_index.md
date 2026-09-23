@@ -54,9 +54,11 @@ citation: the imported theorem is consumed exactly as printed.**
 - **Evertse 2004** (ESS-count carrier) — arXiv:math/0312235v1, held with
   its provenance line at
   [[library/evertse_2004_multiplicative_group_subspaces/_index|evertse_2004_multiplicative_group_subspaces]].
-  ESS 2002 itself (Ann. of Math. 155, 807–836) is paywalled; the count
-  is transcribed from Evertse's own citation and needs its own primary
-  pass at import time.
+  ESS 2002 itself (Ann. of Math. 155, 807–836) is held with its
+  provenance line at
+  [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/_index|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group]];
+  the count is transcribed from Evertse's own citation, and the primary
+  pass it needed at import time is discharged on L611 (above).
 
 ## The imported statements, verbatim (1984, pp. 226–228)
 

@@ -40,7 +40,8 @@ record. The held copy is not journal-paginated 2681–2688: its first file page
 has no printed numeral, and its inspected subsequent pages use manuscript
 numerals 2, 3, 6 and 7.
 
-The PDF has eight file pages. Held as
+The PDF has eight file pages. The copy's URL and retrieval date were not
+recorded. Held as
 [barina_2020_convergence_verification.pdf](barina_2020_convergence_verification.pdf):
 205,829 bytes, SHA-256
 `6df53d8f2a41d032f215209f06a021d35e447f6bdf222f1d557be730b64409dc`.

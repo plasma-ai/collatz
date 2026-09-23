@@ -27,7 +27,7 @@ locations is asserted.
 
 [[library/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group/evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf|evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf](evertse_schlickewei_schmidt_2002_linear_equations_multiplicative_group.pdf):
 260,884 bytes, SHA-256
 `6d73f72b5860feb0f9a8cf2b22f886c744d3c47779c9ecfaed1bf2b5bb7b9308`.

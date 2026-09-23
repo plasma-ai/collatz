@@ -38,7 +38,7 @@ Department of Applied Mathematics, University of Twente, and records
 file is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/0022314X87900886/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded), served without charge. It has 43 PDF
+query string is not recorded). It has 43 PDF
 pages carrying the printed pages 325–367, a 2003 Acrobat Capture scan
 with an OCR text layer that garbles the displays and some letters, so
 statements must be read on the page images; the first page prints

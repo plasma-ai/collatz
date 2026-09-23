@@ -26,7 +26,8 @@ cyclotomic values, with its parameter hypotheses and threshold dependencies.
 
 [[library/stewart_2013_divisors_lucas_lehmer/stewart_2013_divisors_lucas_lehmer.pdf|stewart_2013_divisors_lucas_lehmer.pdf]] is the canonical source.
 
-Held as
+The file is arXiv's PDF of v1 (`https://arxiv.org/pdf/1008.1274v1`); the copy's
+retrieval date was not recorded. Held as
 [stewart_2013_divisors_lucas_lehmer.pdf](stewart_2013_divisors_lucas_lehmer.pdf):
 259,247 bytes, SHA-256
 `72cc5a8a864ae9d3b0eb98504dd87afe5adafcc23067ab0ecb5c656417f0e8c4`.

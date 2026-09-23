@@ -84,7 +84,8 @@ predecessor trees from above ([[library/terras_1976_stopping_time_problem/_index
 stochastic-models shelf's held Terras 1976 card grounds the stopping-time
 context -- what part (d) bridges, not a proof dependency]];
 [[library/everett_1977_iteration/_index|the Everett companion is held on its
-card, its Theorem 2 located and unread]]). That gap is real and named -- see the
+card, its Theorem 2 claims checked at page 45]]). That gap is real and named --
+see the
 [[research/g2_divergence/b1/bad_set_structure_l9/doors/density_zero_via_tree_bounds/_index|density_zero_via_tree_bounds]]
 door for why "B has density zero" is a target, not a known constraint, and what
 a closing theorem must supply.

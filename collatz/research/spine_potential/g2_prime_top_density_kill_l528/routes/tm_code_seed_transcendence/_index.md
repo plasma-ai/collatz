@@ -71,7 +71,8 @@ language throughout; every carrier is named at its live ledger tier.
      (2, 1, 1), |λ|₂ = 2⁻⁷ < min{1, R}, eliminant nonvanishing along
      λ^{2^k}, transcendence of F over C₂(z). CAVEAT, stated hard: the
      statement was obtained from Bundschuh's signed zbMATH review plus
-     the journal abstract — the paper is paywalled and the
+     the journal abstract — the paper is held with its provenance line at
+     [[library/wang_2006_padic_transcendence_mahler_values/_index|the Wang 2006 card]] and the
      PRIMARY-SOURCE READ IS OWED before this route consumes it. Shelf
      verdicts beside it:
      [[library/nishioka_1996_lnm1631/_index|Nishioka LNM 1631]] FAILS at

@@ -70,7 +70,7 @@ theorem at (mLo, Mc) = (19, 22) re-proves this claim and sharpens its
 original "within one rung" sharpness note to exact attainment.
 
 **Classical input.** Ostrowski numeration
-([[library/ostrowski_1922_hamburg/_index|Ostrowski 1922 (card unread; statement read in Allouche-Shallit Theorem 3.9.1)]];
+([[library/ostrowski_1922_hamburg/_index|Ostrowski 1922 (card claims checked for the expansion scheme, display (1), page 78, and the digit bound, page 80; uniqueness and the carry rule read in Allouche-Shallit Theorem 3.9.1)]];
 Rockett-Szuesz, *Continued Fractions*;
 [[library/allouche_shallit_2003_automatic_sequences/allouche_shallit_2003_automatic_sequences.pdf|Allouche-Shallit
 ch. 3, the held citation base for exactly these expansion and carry rules]]):

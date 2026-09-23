@@ -265,7 +265,7 @@ Fatou).
 
 - The object F_n / h_{k,n} is **Berg-Meinardus's**: [[library/berg_meinardus_1994_functional_equations/_index|L. Berg and G.
   Meinardus, "Functional equations connected with the Collatz
-  problem", Results in Mathematics 25 (1994), 1-12 (card unread)]],
+  problem", Results in Mathematics 25 (1994), 1-12 (card claims checked)]],
   introduced the
   forward orbit generating functions (T-norm), the m-th-iterate
   generating functions, the bivariate F(z, w), and the functional

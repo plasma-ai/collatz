@@ -40,7 +40,7 @@ the pagination of this file. References here use one-based PDF page numbers.
 The visible page numbers on the inspected PDF pages 2, 5, 6, 7 and 8 agree
 with those file-page numbers; the title page is PDF page 1.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [de_mol_2008_tag_systems_collatz.pdf](de_mol_2008_tag_systems_collatz.pdf):
 196,655 bytes, SHA-256
 `72ddd0fbecb7b023a44c2b85b66d5163288701ddeac2fb76ce015ea1467ba9bc`.

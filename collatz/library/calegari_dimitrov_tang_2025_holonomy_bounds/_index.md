@@ -22,7 +22,9 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/calegari_dimitrov_tang_2025_holonomy_bounds/calegari_dimitrov_tang_2025_holonomy_bounds.pdf|calegari_dimitrov_tang_2025_holonomy_bounds.pdf]] is the canonical source.
 
-Held as
+The first page's arXiv stamp reads `arXiv:2510.04156v1 [math.NT] 5 Oct 2025`, so
+the file is arXiv's PDF of v1 (`https://arxiv.org/pdf/2510.04156v1`); the copy's
+retrieval date was not recorded. Held as
 [calegari_dimitrov_tang_2025_holonomy_bounds.pdf](calegari_dimitrov_tang_2025_holonomy_bounds.pdf):
 751,610 bytes, SHA-256
 `5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1`.

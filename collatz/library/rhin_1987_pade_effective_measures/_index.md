@@ -28,7 +28,7 @@ calculable but unspecified threshold.
 
 [[library/rhin_1987_pade_effective_measures/rhin_1987_pade_effective_measures.pdf|rhin_1987_pade_effective_measures.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [rhin_1987_pade_effective_measures.pdf](rhin_1987_pade_effective_measures.pdf):
 490,221 bytes, SHA-256
 `1ada4c7f51933af33feb14757e4fcd46c19f33748da93d950b8e6a9b647cfd1e`.

@@ -35,7 +35,8 @@ held article's first-page image. The catalog identifier is
 `S0025-5718-1995-1270612-0`; its external bibliographic record has not been
 checked as part of this reading.
 
-The canonical PDF is the held journal version, with 16 file pages. Held as
+The canonical PDF is the held journal version, with 16 file pages. The copy's
+URL and retrieval date were not recorded. Held as
 [applegate_lagarias_1995_density_bounds_1.pdf](applegate_lagarias_1995_density_bounds_1.pdf):
 1,344,584 bytes, SHA-256
 `9bc0d367b297607f8f080faf0dd43a9edf7b6f6cd7650a4afb0ce3eae0f3ebd6`.

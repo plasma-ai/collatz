@@ -21,7 +21,7 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/erdos_jabotinsky_1960_analytic_iteration/erdos_jabotinsky_1960_analytic_iteration.pdf|erdos_jabotinsky_1960_analytic_iteration.pdf]] is the canonical source.
 
-Held as
+The copy's URL and retrieval date were not recorded. Held as
 [erdos_jabotinsky_1960_analytic_iteration.pdf](erdos_jabotinsky_1960_analytic_iteration.pdf):
 2,440,357 bytes, SHA-256
 `807704d9afc381a0209fac26d09c701e015dfe95cf59d39b43ec25818f7d469e`.

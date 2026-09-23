@@ -21,7 +21,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/hercher_2023_no_mcycles_91/hercher_2023_no_mcycles_91.pdf|hercher_2023_no_mcycles_91.pdf]] is the canonical source.
 
-Held as [hercher_2023_no_mcycles_91.pdf](hercher_2023_no_mcycles_91.pdf):
+The first page's arXiv stamp reads `arXiv:2201.00406v3 [math.NT] 4 Apr 2023`, so
+the file is arXiv's PDF of v3 (`https://arxiv.org/pdf/2201.00406v3`); the copy's
+retrieval date was not recorded. Held as
+[hercher_2023_no_mcycles_91.pdf](hercher_2023_no_mcycles_91.pdf):
 236,361 bytes, SHA-256
 `fe86c84a776dc7b9362e94c55c0f99914507b0909aa5f0a91fe07cf33da628f4`.
 

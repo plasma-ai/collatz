@@ -21,7 +21,10 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/jarczyk_2014_iterative_roots/jarczyk_2014_iterative_roots.pdf|jarczyk_2014_iterative_roots.pdf]] is the canonical source.
 
-Held as [jarczyk_2014_iterative_roots.pdf](jarczyk_2014_iterative_roots.pdf):
+The first page prints the DOI `10.1051/proc/201446005`
+(`https://doi.org/10.1051/proc/201446005`); the copy's URL and retrieval date
+were not recorded. Held as
+[jarczyk_2014_iterative_roots.pdf](jarczyk_2014_iterative_roots.pdf):
 491,261 bytes, SHA-256
 `81b7d2baedc0d7531d41c5af61417fa25bbce06a5b093a25e9c54f1620198faf`.
 
