@@ -436,7 +436,8 @@ first-ness.
    trichotomy route]]): Matveev (verbatim with constants, arXiv
    1707.07229 §2, carded at
    [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]],
-   checked against the carrier only) and/or Tijdeman via de Weger; Yu
+   checked against the carrier only; Matveev's card is claims checked,
+   printed page 1219) and/or Tijdeman via de Weger; Yu
    (2-adic side) if the demand-mirror form is wanted.
 2. Referee the one-line application against THEOREM U conventions — the
    gcd-reduction and smoothness bookkeeping are the only leak points

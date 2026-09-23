@@ -60,9 +60,9 @@ eight subsections with lettered Theorems A–M and named conjectures
 (pages 4–18); Section 3 on generalizations, from Conway's undecidability
 result to the fractional parts of (3/2)^k (pages 18–20); a short Section 4
 conclusion (pages 20–21); and an annotated bibliography (pages 21–23). The
-introduction says that proofs are included or sketched for Theorems B, D,
-E, F, M and N because those results are either new or not previously
-printed in as sharp a form; the other lettered theorems are attributed to
+introduction lists six theorems, B, D, E, F, M and N, whose proofs it gives
+in full or in outline on the ground that each is new or sharper than what
+had been printed before; the other lettered theorems are attributed to
 their authors (Terras, Crandall, Steiner, Matthews–Watts, Conway, Heppner).
 Two facts about the print: Theorem L (page 17) carries no author in its
 label and is printed with a complete proof, although the introduction's
@@ -84,8 +84,8 @@ and (2.4)–(2.6) write T^(k)(n) = λ_k(n) n + ρ_k(n) with
 by the parity vector alone. The coefficient stopping time ω(n), after
 Terras, is the least k with λ_k(n) < 1, and +∞ when no such k exists, so
 ω(n) ≤ σ(n) (2.8). Theorem B (page 7): Q_k(n) = Σ x_i(n) 2^i over i < k is
-periodic mod 2^k and induces a permutation of Z/2^kZ whose order is a
-power of 2; hence every 0-1 vector v of length k is the parity vector of
+periodic with period 2^k and induces a permutation of Z/2^kZ whose order
+is a power of 2; hence every 0-1 vector v of length k is the parity vector of
 exactly one class S(v) mod 2^k, whose least element n_0(v) lies in
 [0, 2^k) (page 8). A vector v of length k is
 admissible when its ones count h satisfies h ln 3 < k ln 2 while every
@@ -198,12 +198,12 @@ classical ground for the implication from eventually periodic parity
 vectors to rational 2-adic points and for a sign argument that the
 divergent regime yields a negative fixed point. The 1985 print states the
 first only as one inclusion of the conjecture it poses, not as a proved
-statement, and its integer-only form on page 18 is asserted without proof;
-the pages read carry no negative-fixed-point sign argument. Whether the
-two later sources carry those steps is not checked by this card. The same
-page-18 assertion, that a divergent integer trajectory has no eventually
-periodic parity sequence, is the integer case of the statement the L172
-lead finds proved as Corollary 2.1b of the 1990 paper, there for T on the
+statement, and the integer statement behind it on page 18 (a divergent
+integer has no eventually periodic parity sequence) is asserted without
+proof; the pages read carry no negative-fixed-point sign argument. Whether
+the two later sources carry those steps is not checked by this card. The
+same page-18 assertion is the integer case of the statement the L172 lead
+finds proved as Corollary 2.1b of the 1990 paper, there for T on the
 odd-denominator rationals; the survey states the integer case earlier,
 without proof.
 

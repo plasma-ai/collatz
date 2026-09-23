@@ -2,14 +2,14 @@
 name: library/tschakaloff_1919_arithmetic_properties_theta_series
 title: "Tschakaloff (1919): arithmetic properties of the series Σ x^ν a^{−ν(ν−1)/2}"
 desc: |
-  Tschakaloff (1919), Math. Ann. 80, 62–74: irrationality of the values
-  of Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's T_a(x), at nonzero
-  rational x for rational a = s/r with |s| > |r|^{(3+√5)/2} (Satz I,
-  page 63), by a Hermite-type method whose optimized window (13)–(14),
-  page 71, is the golden window γ < (3−√5)/2 the L601 and L527
-  q-difference leads cite via Zudilin (2005). Göttingen scan held (page
-  images); claims checked for Satz I, Satz II and the window; proof
-  read, not verified.
+  Tschakaloff (1919), Math. Ann. 80, 62–74: irrationality of
+  Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's T_q(z) with q = a, z = x,
+  at nonzero rational x for rational a = s/r with |s| > |r|^{(3+√5)/2}
+  (Satz I, page 63), by a Hermite-type method whose optimized window
+  (13)–(14), page 71, is the golden window γ < (3−√5)/2 the L601 and
+  L527 q-difference leads cite via Zudilin (2005). Göttingen scan held
+  (page images); claims checked for Satz I, Satz II and the window;
+  proof read, not verified.
 tags: []
 sources: []
 created: 2026-09-22T06:37:38Z
@@ -73,17 +73,17 @@ since dividing s and r by a common factor g ≥ 1 preserves the hypothesis
 (g^{(3+√5)/2} ≥ g). The hypothesis forces |s| ≥ 2 and |a| > 1, the
 standing assumption under which §1 opens on page 64 with u_ν = a^{ν−1}
 and Φ(x, a) = 1 + Σ_{ν≥1} x^ν/(u_1 ⋯ u_ν), convergent for every x.
-Φ(x, a) is the corpus's Tschakaloff series T_a(x) term for term: the
-index starts at ν = 0, the exponent is ν(ν−1)/2, the first two terms are
-1 and x.
+Φ(x, a) is the corpus's Tschakaloff series T_q(z) with q = a and z = x,
+term for term: the index starts at ν = 0, the exponent is ν(ν−1)/2, the
+first two terms are 1 and x.
 
 **Satz II (page 63).** Let q = r'/s' be a rational number with r' ≠ 0
 and |s'| > |r'|^{(3+√5)/2}. Then (1') Σ_{ν≥0} q^{ν²} y^ν is irrational at
 every nonzero rational y. Pages 63–64 derive it from Satz I by the
 substitution a = 1/q², x = qy, under which rational q and y give
-rational a and x and the hypothesis of Satz II on q is the hypothesis of
-Satz I on a, and note that Satz II contains the Bernstein–Szász result
-because (3+√5)/2 < 3.
+rational a and x and a q meeting the hypothesis of Satz II gives an a
+meeting the hypothesis of Satz I, and note that Satz II contains the
+Bernstein–Szász result because (3+√5)/2 < 3.
 
 **The window (pages 70–71).** The proof's size estimate (11) bounds the
 small side of the key identity (10) by
@@ -150,8 +150,8 @@ and the article has no Satz beyond I and II.
 **Hooks.**
 [[research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|L601's qdiff_tschakaloff_transposition lead]]
 lists the paper as its item T2, carried through Zudilin's attribution
-and recorded there as unread for the lead, which uses Zudilin's re-proof
-(its T1); its bibliographic line, Math. Ann. 80 (1919) 62–74, matches
+and recorded there as claims checked here and not consumed by the lead,
+which uses Zudilin's re-proof (its T1); its bibliographic line, Math. Ann. 80 (1919) 62–74, matches
 the print (volume LXXX in the page-65 footer, pages 62–74 in the running
 heads, the year on the scan's record sheet), and its debt D1 names
 Bundschuh 1974 alone. Its sentence that Zudilin's approximants are
@@ -168,7 +168,7 @@ form is Bundschuh's.
 [[research/spine_potential/g1_tower_kill_l527/leads/cut_criterion_wall/_index|The cut_criterion_wall lead]]
 names the pair as the source of the golden window ω < φ to which its
 two-form fence is corrected; the print's window is (14), which is
-ω < φ in that lead's dictionary. The
+ω < φ in the window-correction lead's dictionary. The
 [[library/zudilin_2005_tschakaloff_irrationality/_index|Zudilin (2005) card]]
 records, from the note's introduction, that Tschakaloff proved the
 irrationality and linear independence of the values; the note's
@@ -176,9 +176,9 @@ reference [10], its only Tschakaloff item, is this article, and the
 article proves irrationality only (Satz I, Satz II and the page-74
 extension). The linear-independence results the corpus knows from
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]]
-are attributed there to Tschakaloff's 1921 sequel (Math. Ann. 84), which
-is not held. This difference between the note's introduction and the
-print is recorded here; the Zudilin card is unchanged. Bundschuh's 1974
+are attributed there to Tschakaloff's 1921 sequel, which is not held.
+This difference between the note's introduction and the print is
+recorded here; the Zudilin card is unchanged. Bundschuh's 1974
 sharpening (Portugal. Math. 33) is not held. The series f of
 [[library/vaananen_wallisser_1989_tschakaloff_independence/_index|Väänänen–Wallisser (1989)]]
 is the same family, T_q(z) = f(qz) as that card records. No claim

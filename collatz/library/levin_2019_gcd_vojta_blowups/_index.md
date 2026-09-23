@@ -3,11 +3,11 @@ name: library/levin_2019_gcd_vojta_blowups
 desc: |
   Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
   algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
-  10.1007/s00222-018-0831-z). Log gcd of two fixed coprime polynomials in n
-  variables at points of a finitely generated subgroup of G_m^n is below ε
-  times the height off finitely many translates of proper subgroups;
-  unconditional cases of Vojta's conjecture for toric blowups; large gcds of
-  terms of two simple recurrences classified. PDF held; claims checked.
+  10.1007/s00222-018-0831-z). Log gcd of two fixed coprime polynomials, not
+  both zero at the origin, at points of a finitely generated subgroup of G_m^n
+  is below ε times the height off finitely many translates of proper
+  subgroups; unconditional cases of Vojta's conjecture for toric blowups;
+  large gcds of terms of two simple recurrences classified. Claims checked.
 tags: []
 sources: []
 created: 2026-07-25T02:26:23Z
@@ -81,10 +81,13 @@ not both zero at the origin. Then for every ε > 0 there are finitely
 many translates of proper algebraic subgroups of G_m^n whose union Z has
 the property that, at every point u = (u_1, …, u_n) of Γ outside Z, the
 generalized log gcd of f(u) and g(u) is strictly less than ε times the
-largest of h(u_1), …, h(u_n). There is no O(1) term: Remark 1.15 (pages
-503–504) says the exceptional set absorbs it, that Z can be chosen
-independent of the field, the place set and Γ "up to finitely many
-points" (page 504), and that Z does depend on ε. The gcd is the one of
+largest of h(u_1), …, h(u_n). There is no O(1) term: the proof removes
+it by enlarging Z (page 517, in the proof of Theorem 3.2). Remark 1.15
+(pages 503–504) states the general trade for Theorem 1.14's inequality —
+dropping the O(1) makes Z depend on the choice of height functions and
+on ε — and names Theorem 1.1 as an inequality without O(1) whose Z can
+be chosen independent of the field, the place set and Γ "up to finitely
+many points" (page 504); Z does depend on ε. The gcd is the one of
 Definition 1.4 (page 496), the print's "generalized logarithmic greatest
 common divisor": for algebraic α, β not both zero, log gcd(α, β) is
 minus the sum, over all places v of a number field containing both, of
@@ -120,13 +123,13 @@ Corvaja–Zannier's two-variable version. Neither proof was checked here.
 **Effectivity in the print.** The paper states no effective form of
 Theorem 1.1 and does not call it ineffective. Remark 2.5 (page 512)
 records Vojta's refinement of the Subspace Theorem — its exceptional set
-can be chosen from the hyperplanes alone and is effectively computable,
-while the O(1) constant is not — and Remark 1.15 draws from it only the
-independence of Z from k, S and Γ noted above, with the
-finitely-many-points proviso for inequalities that carry no O(1) term,
-Theorem 1.1 among them, and never independence from ε. No threshold,
-constant or description of the exceptional translates is given for
-Theorem 1.1.
+can be chosen depending only on the hyperplanes H_{i,v}, not on ε, k or
+S, and is effectively computable, while the O(1) constant is not — and
+Remark 1.15 draws from it only the independence of Z from k, S and Γ
+noted above, with the finitely-many-points proviso for inequalities that
+carry no O(1) term, Theorem 1.1 among them, and never independence from
+ε. No threshold, constant or description of the exceptional translates
+is given for Theorem 1.1.
 
 **Prior results as restated.** Theorem 1.2 (page 495) is
 Bugeaud–Corvaja–Zannier's theorem, held on its own card as
@@ -148,11 +151,11 @@ multiplicatively independent S-unit integers u, v. Theorem 1.5 (page
 [[library/corvaja_zannier_2005_height_sunit_points/_index|the
 Monatshefte height paper]]; page 497 also records their remark that
 Theorem 1.3's multiplicative independence can be weakened to avoiding
-the finitely many subgroups u^p = v^q with |p|, |q| ≤ 1/ε. Theorems
-1.7–1.10 (pages 499–500) are the Hadamard quotient theorem,
-Corvaja–Zannier's infinitely-often divisibility theorem, Luca's two-term
-recurrence gcd bound and Fuchs' simple-recurrence bound, read at
-statement level only.
+the finitely many subgroups u^p = v^q with p, q coprime integers and
+|p|, |q| ≤ 1/ε. Theorems 1.7–1.10 (pages 499–500) are the Hadamard
+quotient theorem, Corvaja–Zannier's infinitely-often divisibility
+theorem, Luca's two-term recurrence gcd bound and Fuchs'
+simple-recurrence bound, read at statement level only.
 
 **Linear recurrences (Theorem 1.11, page 501; Lemma 5.1, page 526;
 Theorem 5.3, page 528).** Let F(n) = Σ c_i α_i^n and G(n) = Σ d_j β_j^n
@@ -164,20 +167,24 @@ min{m, n} once m, n ≥ N — the trivial way to a large common divisor.
 Part (b): for ε > 0, if the sum of that quantity over the places
 outside S_0 exceeds ε max{m, n} for infinitely many pairs (m, n), then
 all but finitely many of those pairs lie on finitely many lines (m, n)
-= (a_i t + b_i, c_i t + d_i), t ∈ Z, with a_i c_i ≠ 0, along which the
-restricted recurrences F(a_i · + b_i) and G(c_i · + d_i) have a
-nontrivial common factor; when S_0 is empty the same holds for log
-gcd(F(m), G(n)) > ε max{m, n}. A common factor is taken in the ring of
-algebraic simple recurrences whose roots lie in a torsion-free group,
-which page 500 identifies with a Laurent polynomial ring over Q̄, hence
-a unique factorization domain. The proof of part (b) (pages 528–531)
-reduces to coprime F, G whose roots span a torsion-free group of rank
-r, clears monomial factors (harmless for the sum outside S, page 529),
-applies Theorem 3.2 in G_m^{2r} to the points (u_1^m, …, u_r^m, u_1^n,
-…, u_r^n), and reads each exceptional translate that holds infinitely
-many such points as a linear relation a m + b n = c; Lemma 5.2 (page
-526) compares the sum outside S_0 with the sum outside a larger S. Not
-checked here.
+= (a_i t + b_i, c_i t + d_i), t ∈ Z, with integers a_i, b_i, c_i, d_i
+and a_i c_i ≠ 0, along which the restricted recurrences F(a_i · + b_i)
+and G(c_i · + d_i) have a nontrivial common factor; when S_0 is empty
+the same holds for log gcd(F(m), G(n)) > ε max{m, n}. A common factor
+is taken in the ring of algebraic simple recurrences whose roots lie in
+a torsion-free group, which page 500 identifies with a Laurent
+polynomial ring over Q̄, hence a unique factorization domain. The proof
+of part (b) (pages 528–531) first reduces, along finitely many
+arithmetic progressions, to F, G whose combined roots generate a
+torsion-free group of rank r (page 528); Lemma 5.2 (page 526) then lets
+the sum outside S_0 be replaced by the sum outside a larger S (page
+529); monomial factors are cleared (harmless for the sum outside S,
+page 529); Theorem 3.2 in G_m^{2r} is applied to the points (u_1^m, …,
+u_r^m, u_1^n, …, u_r^n), and each exceptional translate that holds
+infinitely many such points gives a linear relation a m + b n = c (page
+530); restricting to the resulting progressions, what remains is the
+case of coprime F, G on a common index, handled by Theorem 3.2 in G_m^r
+(pages 530–531). Not checked here.
 
 **Vojta's conjecture (Section 1.2, pages 501–505; Section 4, pages
 520–526).** Conjecture 1.12 (page 502) is Vojta's Main Conjecture for a
@@ -198,9 +205,13 @@ pair (X̃, Ṽ) satisfies Vojta's conjecture whenever it is admissible.
 Theorem 1.16 (page 505): for a closed subscheme Y of P^n of codimension
 at least 2 that avoids the n + 1 coordinate points and a finitely
 generated Γ in G_m^n(Q̄), h_Y(P) ≤ ε h(P) + O(1) on Γ outside finitely
-many translates of proper subgroups; page 504 shows this is Theorem 1.14
-for the blowup of P^n along Y read back on P^n, and page 494 calls it
-the projective form of Theorem 1.1. Section 4 reaches these through
+many translates of proper subgroups; page 504 derives the introduction's
+inequality (1) from Theorem 1.14, for a nonsingular Y meeting the
+coordinate hyperplanes transversally, by reading the blowup of P^n along
+Y back on P^n; Theorem 1.16 replaces transversality by avoidance of the
+coordinate points and is obtained on page 522 by combining Theorems 4.1
+and 4.3 with Remark 4.2; page 494 calls inequality (1) a geometric or
+projective version of Theorem 1.1. Section 4 reaches these through
 Theorem 4.1 (page 521, the proximity function of a divisor on P^n
 avoiding the coordinate points, from Theorem 3.3), Theorem 4.3 (page
 522, the counting function of a subscheme of P^n of codimension at least
@@ -301,4 +312,4 @@ links the slug without a statement. The "Levin-Wang" almost-unit gcd
 bounds named on L527's unexplored_leads_tower door are a different,
 joint paper, not this one; that door is not a consumer of this card.
 
-Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) with its restatement as Theorem 5.3 (page 528) and the coprimality convention of page 500; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524) and Lemmas 5.1–5.2 (page 526). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). The corpus consumes only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.
+Read status: claims checked — Theorem 1.1 (page 494) with Definition 1.4 (page 496) and the place, height and S-integer conventions of Section 2.3 (page 508); Theorems 3.1 and 3.2 (page 513) and Theorem 3.3 (page 518); Theorem 1.11 (page 501) and the coprimality convention of page 500 — the print's equivalent of part (a) is Lemma 5.1 (page 526) and its restatement of part (b) is Theorem 5.3 (page 528), both read at statement level below; Theorem 1.14 (page 503) and Theorem 1.16 (page 505), with the general-position, big-divisor, proximity-function and S-integral-point definitions of pages 503, 506 and 511 read from the text layer; and the restated Theorems 1.2 and 1.3 (page 495) and 1.5 and 1.6 (page 497) — each read clause by clause on the page image with the text layer as a check; Remarks 1.15 (pages 503–504) and 2.5 (page 512) read for the effectivity record. Read at statement level only, from the text layer and not against any consumer: Conjectures 1.12–1.13 (page 502), Theorem 2.1 (page 507), Theorems 2.4 and 2.6 (page 512), Theorems 1.7–1.10 (pages 499–500), Theorems 4.1–4.5 (pages 521–524), Lemmas 5.1–5.2 (page 526) and Theorem 5.3 (page 528). Unread: every proof (Sections 3–5 were skimmed only to name their instruments and page ranges), the rest of Sections 2.1–2.2 (pages 505–507) beyond Theorem 2.1 and the definitions named above, and the references (pages 531–533). The corpus consumes only the name and shape of the gcd theorems — on L372's bcz_gcd_upper_bound door, whose first test, the quantifier gap between the paper's gcd theorem and the staircase-sum statement, remains the read this card owes, and as a named member of the family on L526's s_unit_ascent_path route and L527's clearance_carry_perimeter_rail and band_return_seed_floors routes; L372's demand_set_published_frontier lead keeps its Levin row quarantined; no result page is extracted; proofs not verified.

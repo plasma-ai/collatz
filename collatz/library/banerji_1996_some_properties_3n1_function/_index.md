@@ -5,7 +5,7 @@ desc: |
   Ranan B. Banerji (1996), Cybernetics and Systems 27, 473–486: the 3n+1
   function on binary and ternary representations; the odd-to-odd map g
   and its inverse g^{-1}(3k+1) = 4k+1 (k even), g^{-1}(3k+2) = 2k+1 (k
-  odd; page 480), Propositions 1–3 (page 479; 1 misprinted, 2 a
+  odd; page 480), Propositions 1–3 (page 479; 1 misstated, 2 a
   conjecture), the ternary automaton for g^{-1} (Figure 3), the
   conjecture that g^{-1}-chains end in a multiple of 3, and Theorem 1
   (page 483); the backward walk L564's leads cite. PDF held; claims
@@ -88,16 +88,16 @@ representation") read h, and then the everywhere-defined f(n) = 3n + 1,
 as operations on binary strings; page 478 displays
 f(x·2^{k+1} + 2^k − 1) = f(x)·2^{k+1} + 2(2^{k−1} − 1) and
 f(x·2^{k+1} + 2^k) = f(x)·2^{k+1} + 2^k + 1 (both hold), introduces a
-corollary of them, and Proposition 1 (page 479) states it with no
-separate proof: when n = x·2^{m+1} + 2^m − 1, the 2m-th iterate of h at n
-equals the m-th iterate of f at x. As printed the formula is false, and
-fails already at m = 1: h^2(4x + 1) = 6x + 2 while f(x) = 3x + 1. What
-the first display gives is that two steps of h (f, then one halving)
-take x·2^{m+1} + 2^m − 1 to f(x)·2^m + 2^{m−1} − 1, the same form with
-m − 1 in place of m, so h^{2m}(n) = 2 f^m(x), equivalently
-h^{2m+1}(n) = f^m(x) (x = 0 gives h^{2m}(2^m − 1) = 3^m − 1); checked
-for m = 1, ..., 4 and x = 0, ..., 7. The corpus consumes nothing from
-Proposition 1. Page 479 then defines the odd-to-odd map
+corollary of the discussion above them, and Proposition 1 (page 479)
+states it with no separate proof: when n = x·2^{m+1} + 2^m − 1, the
+2m-th iterate of h at n equals the m-th iterate of f at x. As printed
+the formula is false, and fails already at m = 1: h^2(4x + 1) = 6x + 2
+while f(x) = 3x + 1. What the first display gives is that two steps of h
+(f, then one halving) take x·2^{m+1} + 2^m − 1 to f(x)·2^m + 2^{m−1} − 1,
+the same form with m − 1 in place of m, so h^{2m}(n) = 2 f^m(x),
+equivalently h^{2m+1}(n) = f^m(x) (x = 0 gives h^{2m}(2^m − 1) = 3^m − 1);
+checked for m = 1, ..., 4 and x = 0, ..., 7. The corpus consumes nothing
+from Proposition 1. Page 479 then defines the odd-to-odd map
 g(n) = (3n + 1)/2^k, k being the exponent that leaves the quotient odd,
 notes that g is many-to-one with g(4n + 1) = g(n), and fixes g^{-1}(n) as
 the one preimage t of n under g that is not congruent to 5 modulo 8. The
@@ -111,9 +111,10 @@ Proposition 2 gives an equivalent form: every odd integer is
 g^{-m_k} d^{l_k} ⋯ g^{-m_1} d^{l_1}(1) for some finite k, with m_i ≥ 0 and
 l_i ≥ 0 for 1 ≤ i ≤ k (the print's inequalities are non-strict and its
 indices run from 1), which the author calls "really a conjecture" (page
-479). Proposition 3 (page 479) is proved: for every integer k some n has
-g^k(n) = 1; the page-480 sketch climbs the tree from 5 along g^{-1} and
-moves to the branch 4t + 1 whenever g^{-1} is undefined at the current t.
+479). Proposition 3 (page 479) is presented as proved, by the page-480
+sketch: for every integer k some n has g^k(n) = 1; the sketch climbs the
+tree from 5 along g^{-1} and moves to the branch 4t + 1 whenever g^{-1}
+is undefined at the current t.
 
 **The inverse in residue form (page 480).** The section "Mostly ternary"
 opens by recording that g^{-1}(3k) is undefined for every k, and derives
@@ -155,22 +156,23 @@ g^{-1} cannot be applied, and hedges the universal form in a parenthesis:
 "perhaps all, although at present that is only a conjecture" (page 483).
 Read literally the "all" includes 1, which the page-480 formula fixes
 (g^{-1}(1) = 4·0 + 1 = 1), so the conjecture has to set the fixed point 1
-aside; the print does not say so. Definition 1, as printed, calls a
-ternary string x k-terminating when for every ternary string y the
-integer n with ternary digits yx reaches a multiple of 3 after k
-applications of g^{-1} "or has a k-terminating prefix with k < n" (page
-483). The definition is muddled at that second clause: its grammatical
-subject is the integer n, and its side condition compares k with that
-integer, while the proof of Theorem 1 treats k-termination as a property
-of the string x and uses n for the number of its digits. The corpus does
-not settle the reading and consumes nothing from the definition. Theorem
-1: every ternary string x with n digits is (n − 1)-terminating, or some
-ternary digit d makes dx n-terminating. Its proof (pages 483–484) is an
-induction on n that uses the one-to-one input–output relation at each
-state of Figure 3; it was read as exposition and is not checked here.
-Theorem 1 is a statement about strings and their one-digit extensions —
-the precise form of "many" — and does not decide the universal
-conjecture, which the print itself leaves open.
+aside; the print does not say so. Definition 1, as printed, makes
+k-termination a property of a ternary string x: for every ternary string
+y, the integer n whose ternary digits are yx is carried onto a multiple
+of 3 by k steps of g^{-1}, "or has a k-terminating prefix with k < n"
+(page 483). The definition is muddled at that second clause: its
+grammatical subject is the integer n, and its side condition compares k
+with that integer, while the proof of Theorem 1 treats k-termination as
+a property of the string x and uses n for the number of its digits. The
+corpus does not settle the reading and consumes nothing from the
+definition. Theorem 1: every ternary string x with n digits is
+(n − 1)-terminating, or some ternary digit d makes dx n-terminating.
+Its proof (pages 483–484) is an induction on n that uses the one-to-one
+input–output relation at each state of Figure 3; it was read as
+exposition and is not checked here. Theorem 1 is a statement about
+strings and their one-digit extensions — the precise form of "many" —
+and does not decide the universal conjecture, which the print itself
+leaves open.
 
 **Cousins and references (pages 484–486).** Pages 484–486 relate the
 nodes of Figure 2's branches in binary: the "brother" of n is 4n + 1; for
@@ -205,9 +207,8 @@ definition, the 5 (mod 8) exclusion and d(n) = 4n + 1 — match page 479.
 The
 [[library/lagarias_2003_annotated_bibliography_1/_index|Lagarias
 bibliography card]]'s read-status sentence and the
-[[library/collatz_computation|computation shelf]]'s hook still describe
-this paper as unread at primary; both were written before this digest and
-neither is edited here.
+[[library/collatz_computation|computation shelf]]'s hook carry this
+paper's read status at primary.
 
 **Hooks.**
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
@@ -226,8 +227,8 @@ while its survival-census identity and equivalence packaging remain
 unfound in print.
 [[library/lagarias_2003_annotated_bibliography_1/_index|Lagarias's
 annotated bibliography (1963–1999)]] is the carrier both leads read
-(entry 14); its card's read-status sentence, written before this digest,
-still records this paper as unread at primary. Prospective: no page
+(entry 14); its card's read-status sentence records this paper as
+claims checked at primary on this card. Prospective: no page
 consumes any statement of this paper; the leads' use is conjecture
 priority, and this digest confirms the annotation's transcription of the
 walk map and of the death conjecture against the print.

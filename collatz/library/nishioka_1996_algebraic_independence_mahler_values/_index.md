@@ -86,7 +86,7 @@ independent over K modulo K(z_1, …, z_n), respectively modulo
 K[z_1, …, z_n], when no K-linear combination of them with coefficients
 not all zero lies in that field, respectively that ring (page 52).
 
-**Value theorems (pages 52 and 60).** Theorem 1 (page 52): for α ∈ U,
+**Value theorems (pages 52 and 60–67).** Theorem 1 (page 52): for α ∈ U,
 if no K-linear combination of the first r series (r ≤ m), f_1, …, f_r,
 with coefficients not all zero lies in K(z_1, …, z_n), their values
 f_1(α), …, f_r(α) are algebraically independent. Its printed statement
@@ -108,7 +108,7 @@ independence of f_1, …, f_m over K(z_1, …, z_n) implies algebraic
 independence of f_1(α), …, f_m(α); the paper adds that independence
 over K(z_1, …, z_n) and over C(z_1, …, z_n) are equivalent here. Its
 proof (pages 60–66) passes through Propositions 1–7, of which only
-Proposition 1 (page 61), that V(τ) is a prime ideal of K[t], was read
+Proposition 1 (page 61), that the ideal V(τ) of K[t] is prime, was read
 as a statement, and an inequality the paper calls fundamental, invoked
 on page 66; Lemma 4 (page 66) follows: a power series over a field C
 that is a rational function over a subfield F is a quotient of
@@ -193,8 +193,8 @@ consistent with what it proves. The audit transcribes no statement,
 names no theorem label, and consumes none, so there is no transcription
 to compare beyond that sentence. The shelf catalog
 [[library/dynamics_symbolic|dynamics_symbolic]] carries the same
-description as this card's hook; its parenthetical still reads unread,
-a record written before this digest. No claim consumes the paper. The
+description as this card's hook with this card's read status. No claim
+consumes the paper. The
 monograph of the same year, whose chapter 3 carries the same title, is
 carded at
 [[library/nishioka_1996_lnm1631/_index|Nishioka (1996), LNM 1631]], held
@@ -211,11 +211,13 @@ Corollary (page 52), the section 2 conventions and Lemma 1
 Theorem 5 (page 59), Lemma 3 (pages 59–60), Theorem 6 (page 60),
 Lemma 4 (page 66), Theorems 7 and 8 and the Corollary (page 68) and
 Mahler's criterion as restated (page 69), each read clause by clause on
-the page images of file pages 1–3, 5, 8–10 and 16–19. Two further file
-pages were opened as context: file page 11 (printed 61), to identify
-the apparatus of the proof of Theorem 6 and read Proposition 1 as a
-statement, and file page 20 (printed 70), which carries only
-reference [11] and the author's address. Unread: every proof, namely
+the page images of file pages 1–3, 5, 8–10, 16 and 18–19. Three further
+file pages were opened as context: file page 11 (printed 61), to
+identify the apparatus of the proof of Theorem 6 and read Proposition 1
+as a statement, file page 17 (printed 67), to read the proof of
+Theorems 1 and 2 for its structure and the opening of section 4, and
+file page 20 (printed 70), which carries only reference [11] and the
+author's address. Unread: every proof, namely
 those of Lemma 1 (pages 53–55), Theorem 3 (pages 55–58), Theorems 4
 and 5 (pages 58–59), Lemma 2 (page 59), Lemma 3 (page 60), Theorem 6
 with Propositions 1–7 (pages 60–66; Propositions 2–7 on pages 62–65

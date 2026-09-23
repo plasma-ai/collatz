@@ -68,13 +68,15 @@ uses below.
 
 ## Proof and use
 
-**Read status: claims checked** for the paper's expansion (1) (page
-78) and digit bound (page 80), read clause by clause on the page images,
-and for the carrier statement, Theorem 3.9.1, read clause by clause on
-the page image of page 106 of the held Allouche–Shallit PDF with its
-proof and (3.33) on the text layer of pages 106–107. Uniqueness and the
-carry condition are checked in the carrier only, since the paper does not
-state them; no proof in either source is verified here.
+**Read status: claims checked** for the paper's expansion (1) (page 78) and
+digit bound (page 80), read clause by clause on the page images. The carrier
+statement, Theorem 3.9.1, was read clause by clause on the page image of page
+106 of the held Allouche–Shallit PDF with its proof and (3.33) on the text
+layer of pages 106–107; the grade for that theorem is the
+[[library/allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
+card]]'s, and this page records none against the paper for uniqueness and the
+carry condition, which the paper does not state. No proof in either source is
+verified here.
 
 [[theory/g0_cycles/L187_rung_sum_completeness/_proof|L187's proof]]
 (tier 0) consumes the system for theta = log_2 3 as "every integer

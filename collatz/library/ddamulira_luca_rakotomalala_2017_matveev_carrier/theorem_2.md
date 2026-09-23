@@ -46,10 +46,12 @@ Theorem 2. If Λ ≠ 0 and L ⊂ R, then
 statement were read on the page image of page 2 and in the text layer. The
 paper gives no proof and cites Matveev's Izvestiya paper of 2000 as [5]
 (Izv. Ross. Akad. Nauk Ser. Mat. 64, 125–180; Izv. Math. 64, 1217–1269),
-held unread on [[library/matveev_2000_linear_forms/_index|the Matveev
-card]]; whether this restatement matches Matveev's theorem, including its
-height normalization and the "positive integers" wording, is not
-established in the corpus. The paper's own application (page 3) takes
+held on [[library/matveev_2000_linear_forms/_index|the Matveev card]],
+claims checked there: that card records the print's A_j as real numbers
+bounded below by (2.1)/(2.4) (printed page 1219), so the "positive
+integers" wording is the carrier's alone, h as the absolute logarithmic
+height of Section 5 (printed pages 1225–1226), and this restatement as a
+weakened multiplicative form of the real case of Corollary 2.3. The paper's own application (page 3) takes
 l = 3, L = Q(√5), d_L = 2 and A_1 = log 5, A_2 = log α, A_3 = 2 log 2, which
 are not integers.
 

@@ -66,18 +66,18 @@ definition of a Fredholm operator (page 233) and the shift example
 **What the paper proves.** Section 2 (pages 222–224): Theorem 2.1 gives
 A² + B² = 1, which the paper attributes to Kato, and the anticommutation
 AB + BA = 0, which it presents as new; Corollary 2.2 has (P − Q)²
-commuting with P and Q; Theorem 2.3 says that when ‖P − Q‖ < 1 the
-operator V = sgn(B) is a unitary with VPV⁻¹ = Q and VQV⁻¹ = P (2.7),
-sharpening Kato's unitary U with UQU⁻¹ = P. Section 3 (pages 224–227)
-defines the index of a pair: for orthogonal projections P, Q on a
-separable Hilbert space, the pair (P, Q) is Fredholm when QP, restricted
-to Ran P and regarded as a map into Ran Q, is a Fredholm operator, and
-the index of that operator is, in the paper's words, "the index of the
-pair, written index (P, Q)" (page 224). Proposition 3.1 characterizes
-Fredholm pairs: 1 and −1 are isolated in spec(P − Q), and the eigenspaces
-Ker(P − Q − 1) and Ker(P − Q + 1) are finite dimensional; then
-index(P, Q) = dim Ker(P − Q − 1) − dim Ker(P − Q + 1) (3.1). Its proof
-identifies the kernel of the restricted QP with Ran P ∩ Ker Q =
+commuting with P and Q; Theorem 2.3 says that when ‖P − Q‖ < 1 there is
+a unitary V with VPV⁻¹ = Q and VQV⁻¹ = P (2.7), its proof taking
+V = sgn(B), sharpening Kato's unitary U with UQU⁻¹ = P. Section 3
+(pages 224–227) defines the index of a pair: for orthogonal projections
+P, Q on a separable Hilbert space, the pair (P, Q) is Fredholm when QP,
+restricted to Ran P and regarded as a map into Ran Q, is a Fredholm
+operator, and the index of that operator is, in the paper's words, "the
+index of the pair, written index (P, Q)" (page 224). Proposition 3.1
+characterizes Fredholm pairs: 1 and −1 are isolated in spec(P − Q), and
+the eigenspaces Ker(P − Q − 1) and Ker(P − Q + 1) are finite dimensional;
+then index(P, Q) = dim Ker(P − Q − 1) − dim Ker(P − Q + 1) (3.1). Its
+proof identifies the kernel of the restricted QP with Ran P ∩ Ker Q =
 Ker(P − Q − 1) (3.2a) and the orthogonal complement of its range inside
 Ran Q with Ran Q ∩ Ker P = Ker(P − Q + 1) (3.2b), the form of the index
 the abstract states. Proposition 3.2: the pair is Fredholm exactly when
@@ -104,58 +104,62 @@ Fredholm exactly when the compression PUP is Fredholm on Ran P, with
 index(P; U) = −index(PUP on Ran P) = index(PU⁻¹P on Ran P); Theorem 5.3
 (page 230) expresses index(P; U) as tr((P − UPU⁻¹)^{2n+1}) and as
 tr(([P, U]U*)^{2n+1}) when the commutator [P, U] lies in I_{2n+1}, and
-as a difference of two traces of compressions under I_n hypotheses, which
-a remark on page 231 ties to formulas of Hörmander and Fedosov and to a
-special case proved by Connes. Section 6 (pages 231–232), Theorem 6.1,
-drops self-adjointness: for arbitrary projections on a separable Hilbert
-space with P − Q ∈ I_{2n+1}, the pair is Fredholm and the stabilized odd
-trace is again index(P, Q). The appendix (pages 232–236) collects the
-Fredholm theory used, from the definition on page 233 (a closed operator
-with closed range and finite-dimensional kernel and range complement,
+as the difference tr((P − PUPU⁻¹P)ⁿ) − tr((P − PU⁻¹PUP)ⁿ) of two traces
+of n-th powers under I_n hypotheses, which a remark on page 231 ties to
+formulas of Hörmander and Fedosov and to a special case proved by Connes.
+Section 6 (pages 231–232), Theorem 6.1, drops self-adjointness: for
+arbitrary projections on a separable Hilbert space with P − Q ∈ I_{2n+1},
+the pair is Fredholm and the stabilized odd trace is again index(P, Q).
+The appendix (pages 232–236) collects the Fredholm theory used, from the
+definition on page 233 (a closed operator with closed range and
+finite-dimensional kernel and range complement,
 index(T) = dim Ker T − dim (Ran T)^⊥) through Theorem A.4, Corollary A.5,
-Theorem A.6 with its algebraic-multiplicity index formula (A.1)–(A.2),
-Theorem A.7 (index of a product, (A.3)) and Lemmas A.8–A.9. Page 237
-carries the acknowledgments, a note added in proof recording that Kato
-had the anticommutation relation of Theorem 2.1(2) in an unpublished
-1971 manuscript and pointing to C. Davis's 1958 paper on the separation
-of two subspaces, and ten references, among them Effros's integrality of
-tr(P − Q) for trace-class P − Q, Kato's 1955 report and 1966 book, and
-Simon's *Trace Ideals*.
+Theorem A.6 with its algebraic-multiplicity index formula (A.1) and trace
+form (A.2), Theorem A.7 (index of a product, (A.3)) and Lemmas A.8–A.9.
+Page 237 carries the acknowledgments, a note added in proof recording
+that Kato had the anticommutation relation of Theorem 2.1(2) in an
+unpublished 1971 manuscript and pointing to C. Davis's 1958 paper on the
+separation of two subspaces, and ten references, among them Effros's
+integrality of tr(P − Q) for trace-class P − Q, Kato's 1955 report and
+1966 book, and Simon's *Trace Ideals*.
 
 **Conventions that matter to the consumers.** Projections are orthogonal
 (self-adjoint) throughout Sections 2–5, and the Section 3 definition asks
 for a separable Hilbert space. Every trace in the paper is the ordinary
-trace of a trace-class operator, and I_p is the trace ideal of the
-paper's reference [10]; the print never says Schatten class. The index is
-signed so that vectors of Ran P annihilated by Q count positively and
-vectors of Ran Q annihilated by P count negatively. The introduction's
-example (page 221) fixes this sign on ℓ²(Z): with Ran P the sequences
-vanishing at every n ≤ −1 and Ran Q the sequences vanishing at every
-n ≤ 0, P − Q is the projection onto the n = 0 coordinate, tr(P − Q) = 1,
-and Q = UPU⁻¹ for the left shift U. When P and Q commute, P − Q is
-diagonal in a common eigenbasis with entries 1, 0 and −1, so by
-Proposition 3.1 the pair is Fredholm exactly when both eigenspaces at ±1
-are finite dimensional, and when it is not, Theorem 4.1 is unavailable
-as well: an operator with infinitely many eigenvalues of modulus one is
-not compact and so lies in no I_{2n+1}.
+trace of a trace-class operator, and I_p is what the print calls the
+trace ideal (pages 220, 227, 231); the print never says Schatten class
+and cites Simon's *Trace Ideals* [10] for Lidskii's theorem (pages 228,
+235). The index is signed so that vectors of Ran P annihilated by Q
+count positively and vectors of Ran Q annihilated by P count negatively.
+The introduction's example (page 221) fixes this sign on ℓ²(Z): Ran P is
+the sequences vanishing at every n ≤ −1 and Ran Q the sequences
+vanishing at every n ≤ 0, so P − Q is the projection onto the n = 0
+coordinate, and the print records tr(P − Q) = 1 and Q = UPU⁻¹ for the
+left shift U. When P and Q commute, P − Q is diagonal in a common
+eigenbasis with entries 1, 0 and −1, so by Proposition 3.1 the pair is
+Fredholm exactly when both eigenspaces at ±1 are finite dimensional, and
+when it is not, Theorem 4.1 is unavailable as well: an operator with
+infinitely many eigenvalues of modulus one is not compact and so lies in
+no I_{2n+1}.
 
 **Hooks.**
 [[research/wall/foundations/no_affine_linearization_l66/leads/aadic_duality_orbit_transport/_index|L66's aadic_duality_orbit_transport lead]]
 lists the paper's DOI among its sources and uses the pair index twice in
-its own tier-0 argument, both times by the notion rather than by a
+its own candidate proofs, both times by the notion rather than by a
 numbered statement. In its centrality paragraph it says that a
 Fredholm-pair index of the positivity projection P_+ against a projection
 commuting with it, when defined at all, is a bare difference of two
 diagonal counts: that is (3.1) read for commuting projections, whose two
-eigenspaces at ±1 are spanned by basis vectors. In its paragraph on the
-four failed receptions it says that the "ASS relative index" of P_+
-against a projection Q of the profinite C*-diagonal is undefined, because
-such a Q is periodic on the integer basis and the kernel or cokernel of
-the pair is therefore infinite, and that P_+ − Q has infinitely many
-diagonal entries of modulus one, so no Schatten-ideal regularization
-exists either: the first clause is the Section 3 definition with
-(3.2a)–(3.2b), the second is the failure of Theorem 4.1's hypothesis
-P − Q ∈ I_{2n+1}. Both uses agree with the print.
+eigenspaces at ±1 are Ran P_+ ∩ Ker Q and Ran Q ∩ Ker P_+ by
+(3.2a)–(3.2b). In its paragraph on the four failed receptions it says
+that the "ASS relative index" of P_+ against a projection Q of the
+profinite C*-diagonal is undefined, because such a Q is periodic on the
+integer basis and the kernel or cokernel of the pair is therefore
+infinite, and that P_+ − Q has infinitely many diagonal entries of
+modulus one, so no Schatten-ideal regularization exists either: the
+first clause is the Section 3 definition with (3.2a)–(3.2b), the second
+is the failure of Theorem 4.1's hypothesis P − Q ∈ I_{2n+1}. Both uses
+agree with the print.
 [[theory/wall/foundations/L586_recorded_transport_pair_form/evidence/verify/report|The L586 verification record]]
 re-derives the second step under its Subject A claim A4 (a
 profinite-diagonal Q has periodic support, so the pair is not Fredholm

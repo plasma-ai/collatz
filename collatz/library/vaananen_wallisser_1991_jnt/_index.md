@@ -80,25 +80,26 @@ function f(z) = Σ_{n≥0} q^{binom(n, 2)} z^n, display (1) on page 225
 0 < |q|_p < 1. The paper proves a linear independence measure for its
 values at finitely many rational points (Theorem 1, page 226), deduces
 the same measure for the series Σ_{n≥0} p^{an² + bn + c} z^n
-(Corollary, page 227), and, where the window of Theorem 1 fails at every
-prime factor of the numerator of q, proves only that one integer
-relation cannot hold at all those primes at once (Theorem 2, page 227,
-the print's "s-global" statement). The introduction (pages 225–226)
+(Corollary, page 227), and, for the case the print motivates — s with
+several prime factors, (2) possibly failing at each of them — proves
+under 1 − (log |s|)/(log max{|s|, r}) < Γ only that one integer relation
+cannot hold at every prime factor of s at once (Theorem 2, page 227, the
+print's "s-global" statement). The introduction (pages 225–226)
 places the result as a p-adic analogue of Bundschuh–Shiokawa's measure
 and of results of Stihl, after Tschakaloff, Skolem, Içen and Bézivin,
-and says the Skolem-method refinement of the authors' 1989 paper
-(reference [11]) cannot treat the case q = p. Sections 3–5 (pages
-227–233) build the tools: Padé approximation polynomials of the second
-kind for f(γ_1 z), …, f(γ_D z), taken from Satz 4 of Stihl's Math. Ann.
-268 (1984) paper (reference [8]) with the choice P(x) = x, Q(x) ≡ 1
-(Lemma 1, pages 227–228); a common denominator Ω_{l,λ} for the values of
-these polynomials at z = 1, with a size bound (Lemma 2, page 229, whose
-proof cites Hilfssatz 4 of [8] for the integrality of r^{v(l−v)} times a
-q-binomial coefficient); a determinant that is a nonzero monomial
-(Lemma 3, page 231); and a p-adic bound on the remainders when p divides
-s (Lemma 4, page 232). Section 6 (pages 233–235) proves Theorem 1 and
-its Corollary, Section 7 (pages 235–236) proves Theorem 2, and the
-reference list is on page 236.
+and says that it seems the Skolem-method refinement of the authors'
+1989 paper (reference [11]) cannot handle the case q = p. Sections 3–5
+(pages 227–233) build the tools: Padé approximation polynomials of the
+second kind for f(γ_1 z), …, f(γ_D z), taken from Satz 4 of Stihl's
+Math. Ann. 268 (1984) paper (reference [8]) with the choice P(x) = x,
+Q(x) ≡ 1 (Lemma 1, pages 227–228); a common denominator Ω_{l,λ} for the
+values of these polynomials at z = 1, with a size bound (Lemma 2, page
+229, whose proof cites Hilfssatz 4 of [8] for the integrality of
+r^{v(l−v)} times a q-binomial coefficient); a determinant that is a
+nonzero monomial (Lemma 3, page 231); and a p-adic bound on the
+remainders when p divides s (Lemma 4, page 232). Section 6 (pages
+233–235) proves Theorem 1 and its Corollary, Section 7 (pages 235–236)
+proves Theorem 2, and the reference list is on page 236.
 
 **Conventions (page 226).** |·| is the archimedean absolute value; for a
 prime p, |·|_p is the p-adic absolute value on Q_p normalized by
@@ -116,9 +117,9 @@ q^n, n ∈ Z, and suppose the window
     (2)  γ = 1 + (log |s|_p)/(log max{|s|, r}) < Γ = Γ(D)
             = (2D + 1 − (1 + 4D²)^{1/2})/(2D).
 
-Then to every ε > 0 belongs a positive constant C, depending on q, p, D,
-γ_1, …, γ_D and ε, such that every tuple of rational integers
-H_0, H_1, …, H_D, not all zero, satisfies
+Then to every ε > 0 belongs a positive constant
+C = C(q, p, D, γ_1, …, γ_D, ε) with the property that every tuple of
+rational integers H_0, H_1, …, H_D, not all zero, satisfies
 
     |H_0 + Σ_{j=1}^D H_j f(γ_j)|_p > C H^{−θ−ε},
     H = max{|H_0|, |H_1|, …, |H_D|},
@@ -129,14 +130,14 @@ At D = 1 this reads Γ(1) = (3 − √5)/2 and
 θ(γ, 1) = 1 + (1 + √5)/(2 − γ(3 + √5)), and at D = 2,
 Γ(2) = (5 − √17)/4.
 The statement asserts the existence of C and carries no effectivity
-qualifier. Section 4 opens (page 229) by calling the proof's auxiliary
+qualifier. Section 4 (opening on page 228) calls the proof's auxiliary
 constants c_1, c_2, … "effectively computable positive constants
-independent of l and λ" (page 229), and Lemma 2 there writes the
-denominator Ω_{l,λ} as a power of s times (b_1 ⋯ b_D)^{(D+1)l+λ−1},
-b_i the denominator of γ_i in lowest terms; whether C itself is
-effective, and how it depends on the γ_i, is a proof question this card
-does not settle. The exponent is, for every D, exactly 1 + θ(D, 0, γ) in
-the notation of the 1989
+independent of l and λ" in the sentence at the top of page 229, and
+Lemma 2 there writes the denominator Ω_{l,λ} as a power of s times
+(b_1 ⋯ b_D)^{(D+1)l+λ−1}, b_i the denominator of γ_i in lowest terms;
+whether C itself is effective, and how it depends on the γ_i, is a
+proof question this card does not settle. The exponent is, for every
+D, exactly 1 + θ(D, 0, γ) in the notation of the 1989
 [[library/vaananen_wallisser_1989_tschakaloff_independence/satz|SATZ]]
 (its l = D, σ = 0 case, claims checked on that card), whose finite-place
 measure is H^{−δ(p)−θ−ε} with δ(p) = 1: the two prints state the same
@@ -206,8 +207,9 @@ names it as the D-point p-adic measure under Γ(D, 0) via Stihl's Padé
 approximants and poses its surcharge question — whether the finite-place
 exponent carries the 1989 SATZ's δ(p) = 1 — with the paper treated as
 walled; the print states the exponent as 1 + θ(D, 0, γ) (above), and the
-route's own reading was not redone against it. Its μ = 1 + θ + ε ≈ 49
-at the constant-gap family is the print's θ(γ, 1) at γ = 1 − log 2/log 3.
+route's own reading was not redone against it. Its 1 + θ, with
+μ = 1 + θ + ε ≈ 49 at the constant-gap family, is the print's θ(γ, 1) at
+γ = 1 − log 2/log 3.
 [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|qdifference_window_correction]]
 and
 [[research/g1_tower/tape_infinitude_form_l601/leads/qdiff_tschakaloff_transposition/_index|qdiff_tschakaloff_transposition]]
@@ -225,9 +227,8 @@ draws is the immediate consequence of a positive lower bound for every
 non-zero integer pair, not a separately printed statement; and
 [[research/spine_potential/g2_prime_top_density_kill_l528/doors/steady_drift_lift_forcing/_index|steady_drift_lift_forcing]]
 repeats the prior-art placement. The theorem numbering and printed pages
-the consumers cite are the print's. Consumer sentences that describe
-this card as unread were written before this reading and are not
-changed here.
+the consumers cite are the print's. The consumer sentences carry this
+reading.
 
 **Read status: claims checked.** Theorem 1 was read clause by clause on
 the page image of page 226 (PDF page 2), with the conventions on |·|,

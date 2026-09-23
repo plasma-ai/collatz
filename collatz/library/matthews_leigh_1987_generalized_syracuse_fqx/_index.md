@@ -60,12 +60,12 @@ copy prints the pages 167–175; the mapping T on Z and the conjectures
 The note runs five printed pages, 274–278, on five file pages (file page
 = printed page − 273). It carries the Matthews–Watts mappings from Z to
 the polynomial ring F_q[x], asserts that their measure theory carries
-over, and then shows by two worked examples over F_2 that the
-conjectural side does not: it produces trajectories that are proved
-never to become periodic and whose residues mod x nevertheless follow a
-fixed block pattern, so that the proportion of steps landing in either
-residue class has no limit. Everything below was read on the page images
-at 200–400 dpi; the OCR text layer was not relied on.
+over, and then shows by two worked examples over F_2 that at least the
+analogue of Conjecture (iv) does not: it produces trajectories that are
+proved never to become periodic and whose residues mod x nevertheless
+follow a fixed block pattern, so that the proportion of steps landing in
+either residue class has no limit. Everything below was read on the page
+images at 200–400 dpi; the OCR text layer was not relied on.
 
 **Setting (Section 1, page 274).** Fix a polynomial d over F_q of
 positive degree and a complete residue system R_d = {x_1, …, x_{N(d)}}
@@ -121,14 +121,14 @@ frequency (1.2) has no limit for j = 0 or for j = 1. Remark 2 (page 276)
 is an empirical aside: most trajectories of this map seem to be
 divergent, not necessarily with "the above regularity exhibited by
 (2.7)" (page 276). The proof (pages 276–277) sets f_n = (1 + x² +
-x³)^{2^n − 1}, display (2.11), takes the block sums S_n of the series
-(2.1) over [K_n, K_{n+1}), display (2.12), evaluates S_n in closed form
-with p = (1 + x)³, display (2.13), states the recursion f_n = S_n +
-(x^{3·2^{n+1}}/p^{3·2^n}) f_{n+1}, display (2.14), with its proof
-omitted as straightforward, and iterates it to identify f_n with the
-tail series from K_n, hence with T^{K_n}(f) by (2.2), display (2.15);
-then f_0 = f = 1 gives (2.5), and (2.7) is (2.3). None of these
-identities was checked here.
+x³)^{2^n − 1}, display (2.11), takes the block sums S_n of the tail
+series (2.2) from K_n over [K_n, K_{n+1}), display (2.12), evaluates
+S_n in closed form with p = (1 + x)³, display (2.13), states the
+recursion f_n = S_n + (x^{3·2^{n+1}}/p^{3·2^n}) f_{n+1}, display
+(2.14), with its proof omitted as straightforward, and iterates it to
+identify f_n with the tail series from K_n, hence with T^{K_n}(f) by
+(2.2), display (2.15); then f_0 = f = 1 gives (2.5), and (2.7) is (2.3).
+None of these identities was checked here.
 
 **Example 2 (pages 277–278).** Same ring and modulus, multiplier (x +
 1)² on the odd class: T(f) = f/x when x divides f and T(f) = ((x + 1)²
@@ -154,9 +154,9 @@ printed with the left side "f_n" although the object is the f of (2.1),
 and the n = 1 case (g_1 = 1) is not written out separately. Not checked
 here. A consequence the print leaves to the reader when it claims only
 infinitely many periods (page 275): the least period of g_n is exactly
-2^n, because a shorter period would be a proper power of 2, hence an
-even s with 0 < s < 2^n, at which (2.22) puts the residue 0 while g_n ≡
-1.
+2^n, because a shorter period p would divide 2^n; if p is even, (2.22)
+puts the residue 0 at s = p while g_n ≡ 1 (mod x), and if p = 1, then
+s = 2^n − 1 is also a period, where (2.22) again puts the residue 0.
 
 **Hooks.**
 [[research/wall/foundations/golden_mean_conjugacy_l30/leads/matthews_cousin_falsifiers/_index|L30's
@@ -184,30 +184,30 @@ j = 1 along these two trajectories (pages 276 and 277). The lead's title
 on page 274 and in its running head, as the filing recorded; the review
 number MR 88f:11116 is the bibliography's, not the print's; journal,
 volume, year and pages agree with the print. The division of labour the
-lead relies on is also the print's: the almost-everywhere side (measure
-preservation and strong mixing on G, hence equidistribution of
-Haar-almost every point) is asserted here only as carried over from
-Matthews–Watts, so the a.e. model rests on
+lead relies on is also the print's: the almost-everywhere side is
+asserted here only as carried over from Matthews–Watts, and only as
+measure preservation and strong mixing on G (page 274); the
+equidistribution of Haar-almost every point, which the ergodic theorem
+draws from these, is not stated in this note, so the a.e. model rests on
 [[library/matthews_watts_1984_generalized_syracuse/theorem_3|Matthews–Watts
 Theorem 3]] and this note contributes the pointwise counterexample; the
-note says nothing about what a generic trajectory does, so the phrase
-"provably non-generic distribution" in
+note proves nothing about the residue distribution of a generic
+trajectory, so the phrase "provably non-generic distribution" in
 [[research/wall/foundations/golden_mean_conjugacy_l30/_index|the L30
 collection]] and its
 [[research/wall/foundations/golden_mean_conjugacy_l30/leads/_index|leads
 index]] combines this note's non-existent frequency with
 Matthews–Watts's almost-everywhere equidistribution. The lead's page
 range "Examples 1 and 2, pages 275-278" agrees with the print (Example 1
-on 275–277, Example 2 on 277–278). Its parenthetical "(Matthews-Leigh
-unread)", repeated in the leads index and in the research leads
-register, the Lagarias card's "unread at primary in this tree" and the
-p-adic shelf's "(unread; publisher's PDF held)" describe this card
-before the present digest; they are records of an earlier state and are
-not changed here. The lead's upgrade condition asks for the
-divergent-trajectory constructions to be read at corpus grade; their
-statements are now claims checked below, their proofs are not verified,
-and whether that meets the condition is the lead's decision. The lead's
-secondary bridge offers these trajectories to
+on 275–277, Example 2 on 277–278). Its parenthetical, repeated in the leads index (the research leads
+register carries the lead's description without it), the Lagarias card's
+read-status sentence and the p-adic shelf's row carry this card's read
+status. The lead's
+upgrade condition asks for the divergent-trajectory constructions to be
+read at corpus grade; their statements are now claims checked below,
+their proofs are not verified, and whether that meets the condition is
+the lead's decision. The lead's secondary bridge offers these
+trajectories to
 [[research/wall/foundations/divergence_dichotomy_l29/doors/lambda_meets_z_plus/_index|L29's
 lambda_meets_z_plus door]] as navigation only; nothing about that door
 was checked. No claim card consumes any statement of this paper. On the

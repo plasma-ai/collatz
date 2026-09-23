@@ -69,7 +69,7 @@ touching these objects is read against.
   or waiting-time structure cite these as the published neighbors.
 - **(f) Ones-ratio constraints on divergent orbits.** Published:
   Lagarias 1985 relation (2.31) (divergent integer orbits have
-  lim inf h/ℓ ≥ log₃2) and Monks–Yazinski DM 275 (2004) Theorem
+  lim inf h/ℓ ≥ log₃2; asserted without printed proof) and Monks–Yazinski DM 275 (2004) Theorem
   2.7(b) (the same bound on all of Q_odd). UNPUBLISHED and unaudited:
   López–Stoll arXiv 2101.12747 Theorem 1 (equality: lim h/ℓ exists
   and = log₃2 for divergent rational orbits; caution: the print asserts

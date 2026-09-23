@@ -54,9 +54,9 @@ pages read. Held as
 
 Parts II and III of the series are carded and held at
 [[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]] and
-[[library/yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]], unread
-there; the 1989 Acta Arith. paper the corpus consumes through de Weger's
-tract is carded at
+[[library/yu_2007_padic_logarithmic_forms_iii/_index|Yu (2007)]], each
+card carrying its own read status; the 1989 Acta Arith. paper the corpus
+consumes through de Weger's tract is carded at
 [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]]. The
 author is not the Han Yu of [[library/yu_han_2021_tams_arxiv/_index|Han
 Yu (2021)]].
@@ -176,42 +176,44 @@ times such an integral, the analogue of the Cauchy formula. Lemma 2.1
 with derivatives to order M, to the fractional points (l/q) p^θ, l ∈ Z
 and q a prime other than p: under the hypothesis (2.3) on the orders of
 those derivatives, ord_p F((l/q) p^θ) ≥ (M + 1)(2R + 1) θ for all l ∈ Z.
-Lemma 3.1 (page 39) is Masser's, printed with his proof: a number field
-of degree d generated over Q by algebraic numbers of absolute height at
-most H, H(α) = e^{h_0(α)}, has discriminant at most d^d H^{2d(d−1)} in
-absolute value; it serves the discriminant in the Bombieri–Vaaler form
-of Siegel's lemma, and page 41 notes that it improves Silverman [15],
-Theorem 2 and [5], Lemma 2. Section 4 (page 41) records Voutier's [17]
+Lemma 3.1 (page 39) is Masser's, printed with his proof: when a number
+field of degree d has generators over Q whose absolute heights H(α) =
+e^{h_0(α)} are at most H, its discriminant is bounded in absolute value
+by d^d H^{2d(d−1)}; it serves the discriminant in the Bombieri–Vaaler
+form of Siegel's lemma, and page 41 notes that it improves Silverman
+[15], Theorem 2 in the case F = Q with S_Q the archimedean valuation
+alone, and [5], Lemma 2. Section 4 (page 41) records Voutier's [17]
 Corollary 1, h_0(α) > 2/(δ (log(3δ))³) for α of degree δ ≥ 2 that is not
 a root of unity, and combines it with h_0(β) ≥ log 2 for rational β ≠ 0,
 ±1 into (4.1), h_0(α) > 2/(δ (log(5δ))³) for every non-zero algebraic α
 of degree δ that is not a root of unity. Lemma 4.1: if l_1, …, l_m ∈ C
-are linearly dependent over Q with every e^{l_j} ∈ K, then integers t_1,
-…, t_m, not all zero, satisfy t_1 l_1 + ⋯ + t_m l_m = 0 and |t_k| ≤ (4(m
-− 1) d² log log(6d))^{m−1} V_1 ⋯ V_m/V_k for 1 ≤ k ≤ m, where V_j =
-max(h_0(e^{l_j}), |l_j|/(2πd)) (4.2); the proof adjusts Waldschmidt
-[18], Lemma 4.1 by (4.1). Lemma 4.2 (page 42): for non-zero α ∈ K, |Log
-α|/(2πd) ≤ max(h_0(α), log 2/d), Log the branch with argument in (−π,
-π]; with (1.5) and (4.2) this gives (4.3), V(Log α) ≤ h′(α). Section 6
-(page 48) restates, after [5], the multiplicity estimate of [21] as
-Proposition 6.1, for a non-zero polynomial in C[Y_0, …, Y_r] of degree
-at most D_j in Y_j, differential operators built from a linear form with
-rational coefficients, and multiplicatively independent algebraic θ_1,
-…, θ_r; its alternatives (6.3) onward continue on page 49, not read.
+are linearly dependent over Q with every e^{l_j} ∈ K, then there are
+integers t_1, …, t_m, not all zero, with t_1 l_1 + ⋯ + t_m l_m = 0 and
+|t_k| ≤ (4(m − 1) d² log log(6d))^{m−1} V_1 ⋯ V_m/V_k for 1 ≤ k ≤ m,
+where V_j = max(h_0(e^{l_j}), |l_j|/(2πd)) (4.2); the proof adjusts
+Waldschmidt [18], Lemma 4.1 by (4.1). Lemma 4.2 (page 42): for non-zero
+α ∈ K, |Log α|/(2πd) ≤ max(h_0(α), log 2/d), Log the branch with
+argument in (−π, π]; with (1.5) and (4.2) this gives (4.3), V(Log α) ≤
+h′(α). Section 6 (page 48) restates, after [5], the multiplicity
+estimate of [21] as Proposition 6.1, for a non-zero polynomial in C[Y_0,
+…, Y_r] of degree at most D_j in Y_j, differential operators built from
+a linear form with rational coefficients, and multiplicatively
+independent algebraic θ_1, …, θ_r; its alternatives, (6.3) at the foot
+of page 48 and (6.4) on page 49, not read.
 
-Relation to the earlier papers (pages 29, 32–33, 91–92). [24], [25] and
-[26] are Yu's Linear forms in p-adic logarithms I–III (Acta Arith. 53
-(1989), Compositio Math. 74 (1990), Compositio Math. 91 (1994)); [24] is
-carded at [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu
-(1989)]]. The gains over [26] are the deletion of the factors log V and
-log V_{n−1} from [26]'s Theorems 1 and 2, by Kummer descent as in
-Baker–Wüstholz [5] with the Vahlen–Capelli theorem behind (1.2)
-(equivalent to [26], (0.3)°), the Schnirelman-integral Lemma 2.1 in
-place of [24], Lemma 1.4, extrapolation at fractional points s/q over
-all prime ideals above 𝔭, and smaller a and c than [26], Theorem 2.1's a
-= 40, c = 199586 (p > 2) and a = 48, c = 105204 (p = 2). The modified
-height (1.5) drops the complex-logarithm term of [26], (0.7)* and
-(0.9)*.
+Relation to the earlier papers (pages 29, 32–33, 91–92). [24] is Yu's
+Linear forms in p-adic logarithms (Acta Arith. 53 (1989)), and [25] and
+[26] are its sequels II and III (Compositio Math. 74 (1990) and 91
+(1994)); [24] is carded at
+[[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]]. The
+gains over [26] are the deletion of the factors log V and log V_{n−1}
+from [26]'s Theorems 1 and 2, by Kummer descent as in Baker–Wüstholz [5]
+with the Vahlen–Capelli theorem behind (1.2) (equivalent to [26],
+(0.3)°), the Schnirelman-integral Lemma 2.1 in place of [24], Lemma 1.4,
+extrapolation at fractional points s/q over all prime ideals above 𝔭,
+and smaller a and c than [26], Theorem 2.1's a = 40, c = 199586 (p > 2)
+and a = 48, c = 105204 (p = 2). The modified height (1.5) drops the
+complex-logarithm term of [26], (0.7)* and (0.9)*.
 
 **Hooks.** No page consumes a statement of this paper; six name it.
 [[library/diophantine_linear_forms|The linear-forms shelf]] carries a
@@ -262,7 +264,7 @@ references (pages 91–92). Since no page consumes a statement, the
 checked statements were compared with the shelf hook's transcription and
 the bibliographic mentions recorded above. Pages 35–38, 40, 43–47, 49,
 52–53 and 55–86 were scanned at thumbnail resolution only, to map the
-sections; every proof, Lemma 2.2, the alternatives of Proposition 6.1 on
-page 49, Lemmas 8.2, 10.1 and 11.1–11.4, Proposition 9.1, and the rest
-of Section 5 including c* (5.24) are unread, and no proof is verified.
-This card extracts no result page.
+sections; every proof, Lemma 2.2, the alternatives (6.3)–(6.4) of
+Proposition 6.1 (pages 48–49), Lemmas 8.2, 10.1 and 11.1–11.4,
+Proposition 9.1, and the rest of Section 5 including c* (5.24) are
+unread, and no proof is verified. This card extracts no result page.

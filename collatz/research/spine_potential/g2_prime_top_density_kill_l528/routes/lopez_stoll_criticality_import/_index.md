@@ -50,8 +50,9 @@ The ones-ratio constraint chain on divergent orbits, at three
 strengths (h = ones among the first ℓ parity letters):
 
 1. **Published, survey-level.** Lagarias 1985 (Amer. Math. Monthly
-   92, relation (2.31)): a divergent INTEGER trajectory satisfies
-   `lim inf h/ℓ ≥ log₃2`.
+   92, relation (2.31), asserted on printed pages 15–16 with "it can
+   be proved that" and no proof printed): a divergent INTEGER
+   trajectory satisfies `lim inf h/ℓ ≥ log₃2`.
 2. **Published, journal.** Monks–Yazinski, Discrete Math. 275 (2004),
    Theorem 2.7(b): the same lower bound for every divergent
    `x ∈ Q_odd`; Theorem 2.7(a) brackets the eventually-cyclic case by

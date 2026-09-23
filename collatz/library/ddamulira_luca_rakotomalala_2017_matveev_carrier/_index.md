@@ -72,8 +72,9 @@ A_j ≥ h'(η_j) := max{d_L h(η_j), |log η_j|, 0.16},
 ("due to Matveev [5]"): if Λ ≠ 0 and L ⊂ R then
 log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 A_2 ··· A_l.
 Reference [5] is Matveev's Izvestiya paper of 2000 (Izv. Ross. Akad. Nauk
-Ser. Mat. 64, 125–180; Izv. Math. 64, 1217–1269), held unread on
-[[library/matveev_2000_linear_forms/_index|the Matveev card]]. §3 (pages 2–9)
+Ser. Mat. 64, 125–180; Izv. Math. 64, 1217–1269), held on
+[[library/matveev_2000_linear_forms/_index|the Matveev card]], claims
+checked there (printed pages 1217–1220 and 1225–1226). §3 (pages 2–9)
 proves Theorem 1: Binet's formula and α^{k−2} ≤ F_k ≤ α^{k−1} give
 n − 4 < c_1 m and n − 1 > c_1(m − 1) with c_1 = log 2/log α; a computer
 search settles n ≤ 400; for n ≥ 400 Theorem 2 is applied with l = 3,
@@ -112,9 +113,10 @@ field described as real where the theorem's hypothesis is L ⊂ R, the
 threshold 0.16, the exponent 4.5 and the constant 1.4·30^{l+3}, the factor
 (1 + log D) to the first power, and the "positive integers" wording all
 match; the renamings D → D_0 and Λ → Delta are silent but harmless. The
-carrier's restatement was checked only against the carrier: Matveev's
-primary is unread in the corpus, and whether page 2 reproduces his theorem
-faithfully is not established here.
+carrier's restatement was checked here only against the carrier; the
+Matveev card, claims checked for Corollary 2.3 (printed page 1219),
+records the carrier's Theorem 2 as a weakened multiplicative restatement
+of the real case of that corollary, with six differences listed there.
 
 **Read status: claims checked.** Page 2 — the height definition, the
 hypotheses and Theorem 2 — was read clause by clause on the page image and

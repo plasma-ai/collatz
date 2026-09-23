@@ -106,11 +106,12 @@ quadratic progression: their seeds are rational-affine images of 2-adic
 Tschakaloff values, irrational by an explicit Padé pinch whose only
 comparison is `3^10 < 2^21` (candidate proof, consuming THEOREM U at
 tier-0 candidate standing; covered by Väänänen–Wallisser 1991 as prior
-art, carded unread at
+art, carded at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
-whose [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
-carries the ramp lead's D = 1 transcription, unchecked against the
-print). It is the first exclusion on record of a germ provably outside the
+claims checked there, whose
+[[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
+carries the ramp lead's D = 1 transcription, checked against page 226
+of the print). It is the first exclusion on record of a germ provably outside the
 collision face's reach `{E = ∞}` (PB4 proves `E(d*) < ∞`). QP does not meet rung (ii): pair balance forbids three consecutive
 depth-2 blocks. The TP/TW extensions below do not establish that rung
 either.

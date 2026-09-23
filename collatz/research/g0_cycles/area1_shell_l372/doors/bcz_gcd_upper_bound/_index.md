@@ -44,8 +44,9 @@ verified floor closes the finite remainder.
 
 **Why this is the subspace theorem's shape.** gcd(2^A - 3^K, rho)
 with rho a 2-3-power sum is the moving-target gcd problem of
-Bugeaud–Corvaja–Zannier and Levin (Invent. 2019, incl. moving
-targets). The staircase: fixed run-rank via Levin as-is; a Vojta
+Bugeaud–Corvaja–Zannier and Levin (Invent. Math. 215 (2019); its
+Theorem 1.1, p. 494, fixes f and g and varies only u in Gamma — the
+print has no moving-target theorem). The staircase: fixed run-rank via Levin as-is; a Vojta
 pencil with explicit r(k); GCD bounds via explicit Pade
 approximants at (2, 3) with geometric coefficients and the subsum
 floor of [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]];
@@ -91,7 +92,8 @@ leg consumes Archimedean smallness of 2^A 3^{-K} - 1 on the D > 0
 side.
 
 **First test.** Write the exact quantifier gap between Levin's
-strongest moving-target theorem and the staircase-sum statement
+strongest theorem (Theorem 1.1, p. 494, fixed f and g) and the
+staircase-sum statement
 needed here; then prove the bounded-K / moving-A sub-case. The
 first leg is a memo, not a computation; the full program is
 months-scale theory.

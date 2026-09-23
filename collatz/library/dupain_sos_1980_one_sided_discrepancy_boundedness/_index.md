@@ -3,8 +3,8 @@ name: library/dupain_sos_1980_one_sided_discrepancy_boundedness
 title: "Dupain–Sós (1980): one-sided boundedness of the discrepancy function of {nα}"
 desc: |
   Dupain–Sós (1980), Acta Arith. 37, 363–374: when the discrepancy
-  function Δ_N([a, b); α) of the sequence {nα}, bounded in N only for
-  b − a = {kα} with k a nonzero integer by Hecke and Kesten, is
+  function Δ_N([a, b); α) of the sequence {nα}, bounded in N exactly
+  for b − a = {kα} with k a nonzero integer by Hecke and Kesten, is
   nevertheless bounded from one side; Theorems A and B (page 364) treat
   Δ_N([0, β); α). The second half of the Kesten/Dupain–Sós machinery
   L527's walled Kesten-timetable door names. Journal scan held (landscape
@@ -53,8 +53,9 @@ Page 363 defines, for 0 ≤ a < b < 1, Δ_N([a, b); α) =
 Σ_{n=1}^{N} χ_{[a,b)}({nα}) − (b − a)N, with {nα} the fractional part of
 nα and χ_{[a,b)} the indicator of [a, b), and sets
 R(α) = {β : β = {kα} for some nonzero integer k}. It recalls that
-Δ_N([a, b); α) is bounded in N if and only if b − a ∈ R(α), sufficiency
-by Hecke [7] and necessity by Kesten [8] — the characterization carded as
+Δ_N([a, b); α) stays bounded in N exactly when b − a lies in R(α),
+sufficiency by Hecke [7] and necessity by Kesten [8] — the
+characterization carded as
 [[library/kesten_1966_bounded_remainder/theorem_4|Kesten's Theorem 4]] —
 and asks when Δ_N is bounded on one side although b − a ∉ R(α). The
 recalled precedents: Σ_{n≤N} {nα} − N/2 is Ω(log N) (Ostrowski [13]) yet
@@ -73,8 +74,8 @@ with q_{n+1} = a_n q_n + q_{n−1}, p_{n+1} = a_n p_n + p_{n−1} and, from
 (9), q_0 = 0, so q_1 = 1 and q_2 = a_1 — the paper's q_{n+1} is the q_n of
 the usual convention (q_0 = 1, q_1 = a_1) that the neighbouring
 Ying–Zheng card uses, and the parity of a convergent index flips between
-the two. Further θ_n = q_n α − p_n with θ_{n+1} = a_n θ_n + θ_{n−1} and
-θ_0 = −1; (8) λ_n = |θ_n| = (−1)^{n+1} θ_n and
+the two. Further θ_n = q_n α − p_n with θ_{n+1} = a_n θ_n + θ_{n−1} and,
+from (8), θ_0 = −1; (8) λ_n = |θ_n| = (−1)^{n+1} θ_n and
 Σ_{ν≥0} a_{k+2ν} θ_{k+2ν} = −θ_{k−1} for k ≥ 1; (9)
 Σ_{ν=0}^{n} a_{k+2ν} q_{k+2ν} = q_{k+2n+1} − q_{k−1} for k ≥ 1; (10)–(12)
 every positive integer N is uniquely N = Σ_{k=1}^{m} d_k q_k with
@@ -84,12 +85,12 @@ d_{k+1} = a_{k+1} — the numeration carded at
 shifted indexing.
 
 Theorem A (page 364). Let α be irrational with bounded partial
-quotients. Δ_N([0, β); α) is bounded from above if and only if there are
-nonnegative integers k, n with (1) β ≡ {kα} − r{q_{2n+1}α} (mod 1), (2)
+quotients. Δ_N([0, β); α) is bounded above exactly when nonnegative
+integers k, n exist with (1) β ≡ {kα} − r{q_{2n+1}α} (mod 1), (2)
 0 ≤ k < q_{2n+2}, and (3) 0 ≤ r ≤ 1 with r a_{2ν} a nonnegative integer
 for every ν > n (footnote (1): for r = p/q in lowest terms, q divides
-a_{2ν} for ν > n). It is bounded from below if and only if there are
-nonnegative integers k, n with (4) β ≡ {kα} + r{−q_{2n}α}, where
+a_{2ν} for ν > n). It is bounded below exactly when nonnegative
+integers k, n exist with (4) β ≡ {kα} + r{−q_{2n}α}, where
 {−q_0 α} is set to 1, (5) 0 ≤ k < q_{2n+1}, and (6) 0 ≤ r ≤ 1 with
 r a_{2ν+1} a nonnegative integer for every ν ≥ n; display (4) carries no
 printed "mod 1", display (1) does. Theorem B (page 364). For an
@@ -105,15 +106,16 @@ with only (a_{2n}) bounded, so that Theorem A's conclusion holds when
 only (a_{2n}) is bounded, for boundedness from above, resp. only
 (a_{2n+1}), for boundedness from below.
 
-Corollaries (page 365), for irrational α with partial quotients (a_n).
+Corollaries (heading and standing hypothesis at the foot of page 364,
+I–III on page 365), for irrational α with partial quotients (a_n).
 I. If a_{2n+1} is even for every n ≥ 0 then Δ_N([0, 1/2); α) is bounded
 from below; if a_{2n} is even for every n ≥ 1 then Δ_N([0, α/2); α) and
 Δ_N([0, 1 − α/2); α) are bounded from above (the paper points back to
 result 1). II. If gcd(a_{2n}, a_{2n+2}, …) = 1, resp.
 gcd(a_{2n+1}, a_{2n+3}, …) = 1, for n = 1, 2, …, then Δ_N([0, β); α) is
-bounded from above, resp. from below, only when it is bounded, that is
-only when β = {kα} for some integer k (pointing back to result 2). III.
-If α has bounded partial quotients, the set of β with one-sidedly
+one-sidedly bounded, above resp. below, exactly when it is bounded, that
+is exactly when β = {kα} for some integer k (pointing back to result 2).
+III. If α has bounded partial quotients, the set of β with one-sidedly
 bounded Δ_N([0, β); α) is countable; footnote (3) asserts without proof
 that for unbounded partial quotients it can have the cardinality of the
 continuum.
@@ -141,16 +143,16 @@ printed "to appear"), and [15]–[18] Sós.
 [[research/spine_potential/g1_tower_kill_l527/doors/kesten_timetable_discrepancy/_index|L527's walled kesten_timetable_discrepancy door]]
 names "Kesten/Dupain-Sos bounded-remainder discrepancy machinery" as the
 route it priced against the deep-horn timetable and cites this card as
-holding the paper as a journal scan, unread for that door; it transcribes
-no statement of the paper, so there is nothing of its record to set
-against the print beyond that description, which agrees with it. What
+holding the paper as a journal scan, claims checked for Theorems A and B;
+it transcribes no statement of the paper, so there is nothing of its
+record to set against the print beyond that description, which agrees
+with it. What
 the machinery supplies, read here, is the two-sided characterization
 (bounded remainder exactly for lengths in R(α)) and, for intervals
 [0, β) anchored at 0, the one-sided criterion of Theorems A and B in
 terms of k, r and the parity classes of the partial quotients; the door
 is walled by a cofinality-vs-rate mismatch it records independently of
-these statements, so no proof path consumes them, and its phrase "unread
-for this door" describes that page's own reading and stands. The Kesten
+these statements, so no proof path consumes them, as the door says. The Kesten
 half of the machinery is
 [[library/kesten_1966_bounded_remainder/_index|Kesten (1966)]], the
 paper's reference [8], whose Theorem 4 is the characterization page 363
@@ -166,8 +168,7 @@ treats the same one-sided question for rational β = h/k and every
 irrational α in the usual convergent indexing; the two criteria have not
 been compared here. The shelf guide
 [[library/dynamics_symbolic|dynamics_symbolic]] lists this card with its
-filing-time note "unread", written before this reading. No claim
-consumes the paper.
+read status. No claim consumes the paper.
 
 **Read status: claims checked** for the definition of Δ_N and R(α) with
 the Hecke–Kesten characterization (page 363), the recalled results 1–3

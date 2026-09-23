@@ -99,14 +99,16 @@ Theorem 2 the text says that uniform recurrence is blocked by the spacer
 blocks 0^h and needs the construction of Section 3 (page 176, restated
 at the opening of Section 3 on page 177). So the first construction
 delivers the two-sided form, with the polynomial factor n^2 outside the
-exponent, but only for words that are not uniformly recurrent.
+exponent, but for no word the print presents as uniformly recurrent: it
+states that u is not uniformly recurrent (page 176) and, for u', implies
+the same through that spacer-block remark, with no labeled statement.
 
 **Second construction and Theorem 3 (Section 3, pages 177–184).**
 Theorem 3 (page 178): let phi: R+ -> R+ satisfy (i) phi(t) >> log t;
 (ii) phi is differentiable except possibly at 0; (iii) phi'(t) << t^{-beta}
 for some constant beta > 0; (iv) phi' is decreasing. Then there is a
 uniformly recurrent infinite word u in A_2^N with log p_u(n) ~ phi(n).
-The binary alphabet is part of the statement. The sentence after the
+The binary alphabet is part of the statement. The paragraph after the
 theorem says phi(n) = n^alpha is admissible for every 0 < alpha < 1,
 "which includes the case phi(n) = sqrt n" (page 178), that slower
 functions such as (log(n + 3))^2 also work, and that a function
@@ -154,15 +156,17 @@ log_2 p_u(n) = Theta(sqrt n) and weaker than p_u(n) ~ 2^{sqrt n} or a
 two-sided bound with constants outside the exponent; the introduction
 says the sharp form was not achieved (page 174), and the two-sided
 bounds of Theorems 1 and 2, with the factor n^2 outside the exponent,
-are proved only for words that are not uniformly recurrent.
+are proved for u and u' only, of which the print states that u is not
+uniformly recurrent (page 176) and implies the same for u' through its
+spacer-block remark, with no labeled statement.
 
 **Hooks.**
 [[research/spine_potential/g1_tower_kill_l527/routes/strip_zero_entropy_closure/_index|L527's
 strip_zero_entropy_closure route]] names Theorem 3 with the Example
-phi(n) = sqrt n as the citation that discharges one standing obligation
-of its counterexample class W_F, the uniformly recurrent binary stream
-of factor complexity 2^{Theta(sqrt m)} whose bits feed the class's
-spacered cell corridors, and seconds it by
+phi(n) = sqrt n as the citation that could discharge one standing
+obligation of its counterexample class W_F, the uniformly recurrent
+binary stream of factor complexity 2^{Theta(sqrt m)} whose bits feed
+the class's spacered cell corridors, and seconds it by
 [[library/greenfeld_moreira_zelmanov_2024/proposition_1_2|Greenfeld–Moreira–Zelmanov's
 Proposition 1.2]]. The route's record of this source -- Theorem 3, the
 worked example, a uniformly recurrent binary word, log_2 p(n) ~ sqrt n,
@@ -178,12 +182,11 @@ print delivers p(n) asymptotically 2^{sqrt n} with constants outside the
 exponent agrees with page 174 for this source. The route classes the
 obligation as dischargeable by citation, at tier 0, and no claim
 consumes the paper. The route's link to this card carries the label
-"carded unread", and the
+"carded, claims checked"; the
 [[library/greenfeld_moreira_zelmanov_2024/_index|Greenfeld–Moreira–Zelmanov
-card]] and its Proposition 1.2 page repeat the route's reading and
-describe this card as held unread, with Theorem 3 located on the print
-and the route's statements of it unchecked; the label and that
-description predate this digest and are left to those pages. Two
+card]] repeats the route's reading and records this card's read status
+for Theorem 3; and its Proposition 1.2 page repeats the reading and
+the caveat and links this card without a standing. Two
 research leads under g1_tower_kill_l527 name Cassaigne without this
 paper: equal_composition_debruijn_class cites Cassaigne–Chekhova (2006)
 and Cassaigne–Gheeraert–Restivo–Romana–Sciortino–Stipulanti (2024),
@@ -195,7 +198,7 @@ complexity; this card claims neither as a hook.
 images: the introduction's definitions and its remark on the sharp form
 (pages 173–174); Theorem 1 (page 174); the recurrence definitions, the
 word v, Proposition 1 and Theorem 2 (page 176); the << notation,
-Theorem 3, the sentence after it, the construction's recursion and
+Theorem 3, the paragraph after it, the construction's recursion and
 Lemma 1 (page 178); Lemmas 2 and 3 (page 179); Lemma 4 and the
 definition of k(n) (page 180); the definition of m(n), Lemma 5 and the
 definitions of pi(n) and sigma(n) (page 181); Lemmas 6 and 7 (page

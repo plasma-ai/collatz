@@ -345,8 +345,8 @@ The strongest sufficient-set results in the surveyed families retain an orbit
 premise. [[library/korec_znam_1987_note_3x1/_index|Korec--Znám, *A Note on the 3x+1 Problem*, Amer. Math.
 Monthly 94 (1987), 771--772 (card claims checked)]],
 prove sufficiency for certain classes
-\(a\pmod{p^n}\) with \(a\) a primitive root modulo \(p^2\), giving arbitrarily
-small positive density. [[library/monks_2006_ap_sufficiency/_index|K. M. Monks, *The Sufficiency of
+\(a\pmod{p^n}\) with \(2\) a primitive root modulo \(p^2\) and \(p\nmid a\),
+giving arbitrarily small positive density. [[library/monks_2006_ap_sufficiency/_index|K. M. Monks, *The Sufficiency of
 Arithmetic Progressions for the 3x+1 Conjecture*, Proc. Amer. Math. Soc.
 134 (2006) (card claims checked)]],
 proves every nonconstant arithmetic progression sufficient, with analogous
@@ -365,7 +365,7 @@ finite-cycle frontier results; \(K_C\) is the still-open all-word divisibility
 law and \(K_A\) is a distinct divergence coordinate.
 
 [[library/berg_meinardus_1994_functional_equations/_index|Berg--Meinardus, *Functional Equations Connected with the Collatz
-Problem*, Results Math. 25 (1994), 1--12 (card unread)]],
+Problem*, Results Math. 25 (1994), 1--12 (card claims checked)]],
 give functional-equation equivalents of
 Collatz. They are global analytic reformulations, not a power-of-three
 representative growth premise. Terras/Everett/Korec stopping-time theorems and

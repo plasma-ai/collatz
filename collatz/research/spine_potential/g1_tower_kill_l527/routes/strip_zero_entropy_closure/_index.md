@@ -339,7 +339,8 @@ machine records under evidence/.
   recurrent-stream citation or construction — DISCHARGEABLE BY
   CITATION: J. Cassaigne, "Constructing infinite words of intermediate
   complexity" (DLT 2002, LNCS 2450, 173–184;
-  [[library/cassaigne_2002_intermediate_complexity/_index|carded unread]]),
+  [[library/cassaigne_2002_intermediate_complexity/_index|carded, claims
+  checked]]),
   Theorem 3 with the worked
   `ϕ(n) = √n` example gives a uniformly recurrent BINARY word with
   `log₂ p(n) ∼ √n`; seconded (independent method, minimal-subshift
@@ -349,9 +350,10 @@ machine records under evidence/.
   size `f(1) = 2`; `f ⪯ p_X ⪯ nf` up to the constants of the asymptotic
   order). The print's v1 Proposition 1.2 lacks "unbounded", which v2
   adds; `f = ⌈2^{√n}⌉` satisfies both, and no version is cited here.
-  Caveat carried: both prints deliver the exponent form
+  Caveat carried: both prints deliver at least the exponent form
   `log₂ p(n) = Θ(√n)` (which is all the fence's collision arithmetic
-  consumes); neither delivers `p(n) ≍ 2^{√n}` with constants outside
+  consumes; Cassaigne's Theorem 3 gives the asymptotic equivalence
+  `log₂ p(n) ∼ √n` stated above, weakened here); neither delivers `p(n) ≍ 2^{√n}` with constants outside
   the exponent — Cassaigne's introduction states the sharp form was not
   achieved —; the two-sided in-gap factor supply (uniform recurrence is
   exactly the property feeding it), the infinite DIV* financing floor;

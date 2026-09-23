@@ -159,7 +159,10 @@ module the thesis adds generates the representation and addition automata
 only for a quadratic irrational α, whose continued fraction is eventually
 periodic: its command `ost` takes a name, the preperiod [d_1, …, d_m] and
 the period [d_{m+1}, …, d_{m+n}] (Example 3.1, page 18, generates the
-Fibonacci system from α = 1/φ² with preperiod [0 2] and period [1]).
+Fibonacci system from α = 1/φ² with preperiod [0 2] and period [1]). The
+print indexes the preperiod two ways and does not remark on it: Section
+3.2 and Table 3.1 (page 18) start it at d_1, while page 4's example,
+Example 3.1 and every `ost` call printed on page 26 start it at d_0.
 Section 3.2 (pages 18–20) builds a nondeterministic automaton whose states
 are triples (b, i_s, i_c), with b one of the seven states of Figure 2.3 and
 i_s, i_c the starting and current index into the continued fraction, by
@@ -198,8 +201,8 @@ proposes order-m numeration systems built from m irrationals (Section 5.3,
 page 49) and conjectured lower bounds for the repetition threshold of rich
 words (Section 5.4, page 50); Section 5.1 was not read.
 
-**Hooks.** Three pages outside this folder name the thesis, none a claim
-or research page.
+**Hooks.** Three authored pages outside this folder name the thesis, none
+a claim or research page (the generated library index row aside).
 [[library/dynamics_symbolic|The symbolic-dynamics shelf]] catalogs it as
 the thesis on Ostrowski-automatic sequences, with the addition automaton
 for a generalized Ostrowski system attributed to Theorems 2.1 and 2.2 and
@@ -208,8 +211,7 @@ with first-order decision procedures in Walnut, the open surrogate the
 introduction and is qualified above (Theorem 2.1 is the
 canonical-representation recognizer, Theorem 2.2 the adder's transition
 law), the Walnut procedures are Chapter 3's and hold for quadratic α only,
-and the shelf line's parenthetical still reads unread, a fact about that
-record.
+and the shelf line carries this card's read status.
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|The Baranwal–Schaeffer–Shallit (2021) card]]
 names this thesis as the open surrogate of the paper, which is not held,
 and says it covers the same material: the thesis's own account (page 2) is
@@ -221,7 +223,9 @@ decision procedures match the thesis's cannot be checked without the
 paper.
 [[library/baranwal_2020_ostrowski_decision_algorithms_slides/_index|Baranwal (2020, slides)]]
 is the author's talk on the same project and sends a reader to this thesis
-or the paper for any statement; the statements are the ones digested
+or the paper for any statement, recording that the deck's statements have
+not been matched to the thesis's numbered theorems; the thesis's own
+statements on the adder and the decision procedure are the ones digested
 above. The bundle hooks are unchanged and prospective: the same L229 and
 L68 doors that the held
 [[library/hieronymi_terry_2014_ostrowski_addition_automata/_index|Hieronymi–Terry (2015)]]

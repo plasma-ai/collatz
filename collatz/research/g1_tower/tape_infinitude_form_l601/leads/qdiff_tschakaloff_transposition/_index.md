@@ -128,8 +128,9 @@ L34 ghost, and no direct horn use is possible or asserted.
 - **T2 (carried via T1's attribution):** Tschakaloff, Math. Ann. 80
   (1919) 62–74 — held as the Göttingen scan on
   [[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|the
-  Tschakaloff (1919) card]] (page images, no text layer; unread for
-  this lead, which uses T1's re-proof); Bundschuh, Portugal. Math. 33
+  Tschakaloff (1919) card]] (page images, no text layer; Satz I–II and
+  the window displays claims checked there, not consumed by this lead,
+  which uses T1's re-proof); Bundschuh, Portugal. Math. 33
   (1974) 1–17 — primary text not fetched (debt D1, now Bundschuh only;
   low priority: T1 re-proves both with the same construction).
 - **T3:** Leinonen, arXiv 1312.3819 — Baker-type measures for
@@ -138,8 +139,8 @@ L34 ghost, and no direct horn use is possible or asserted.
 - **T4:** Zudilin, arXiv 1601.02688 (generalized q-logarithm — the
   linear-exponent class): integer base only (`γ = 0`); no
   rational-base window in print for that class.
-- **T5 (debt D2, held, unread here; attribution checked on the
-  print):** Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335 —
+- **T5 (debt D2, held, claims checked on its card, unread here;
+  attribution checked on the print):** Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335 —
   publisher PDF (CC-BY) held on
   [[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|the
   Amou–Matala-aho–Väänänen (2007) card]]. Theorem 5.1 (pages 319–320)
@@ -148,7 +149,8 @@ L34 ghost, and no direct horn use is possible or asserted.
   or infinite (Section 5, page 318; the worked cases on page 320
   include the infinite place and `K = Q, v = p`), so the secondary
   snippets' archimedean AND p-adic attribution is confirmed at the
-  statement level; hypotheses and window unchecked here —
+  statement level; hypotheses and window unchecked here, claims checked
+  on the card —
   [[research/spine_potential/g1_tower_kill_l527/leads/qdifference_window_correction/_index|L527's
   qdifference_window_correction lead]] records opening the print and
   computing the window (a retrieval update offered to this lead, not
@@ -195,11 +197,13 @@ and consumed on
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|the
 ramp lead]] — and Väänänen–Wallisser, J. Number Theory 39 (1991),
 225–236 (primary-read there; measure strength `θ ≈ 48.93` at
-`(2/3, 2, D = 1)`; carded unread at
+`(2/3, 2, D = 1)`; carded at
 [[library/vaananen_wallisser_1991_jnt/theorem_1|Väänänen–Wallisser (1991), Theorem 1]],
-which carries the ramp lead's `D = 1` transcription and the zbMATH
-review's statement, so the numbering, pages and constants cited here
-rest on the ramp lead's copy, not on the card) are PUBLISHED p-adic
+claims checked there, which carries the ramp lead's `D = 1`
+transcription and the zbMATH review's statement checked clause by
+clause against page 226 of the print, so the numbering, page and
+constants cited here are the card's as well as the ramp lead's) are
+PUBLISHED p-adic
 golden-window prints on the exact theta ladder containing the pair;
 (ii) Bundschuh–Väänänen,
 Compositio Math. 91 (1994), Theorem 2 (`α = −1`) is a published

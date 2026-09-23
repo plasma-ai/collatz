@@ -89,8 +89,10 @@ value graduates to its own claim per the anatomy.
   A_n/B_n positivity, L618(i)); the deformed carries are
   2-3-monomial-weighted where classical carries are +-1, and
   bounding them needs the corpus theta/gap apparatus -- no published
-  theorem does this step. Caution: Ostrowski 1922 is carded unread,
-  its numeration read only in the Allouche-Shallit carrier; the
+  theorem does this step. Caution: Ostrowski 1922 is carded with its
+  representation (display (1), p. 78) and digit bound (p. 80) claims
+  checked on the page images, uniqueness and the carry rule still read
+  only in the Allouche-Shallit carrier (Theorem 3.9.1, p. 106); the
   proof-route description here (three-term recurrence + positivity +
   Wronskian) is not checked against any print; the held carrier's
   proof runs through the inequality (3.33); Rockett-Szusz and Berthe

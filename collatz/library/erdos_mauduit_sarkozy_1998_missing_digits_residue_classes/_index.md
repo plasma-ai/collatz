@@ -131,12 +131,13 @@ for g, t, D as in Theorem 1 and real α, some d_j with 2 ≤ j ≤ t has ‖d_j
 α‖ ≥ ‖α‖ / (2(g − 1)^2) (3.1). Lemma 2 (page 107): for the same g, t, D
 and real α, the normalized digit-set exponential sum U(α) = t^{−1}
 Σ_{k≤t} e(d_k α) satisfies |U(α)| ≤ 1 − ‖α‖^2 / (g − 1)^5. Lemma 3 (page
-108): for g ≥ 2, m ≥ 2 with ((g − 1)g, m) = 1, 1 ≤ j ≤ m − 1, ρ ≥ 2 log
-m / log g + 8 (3.13) and real β, the sum over 0 ≤ u < ρ of ‖β + g^u
-j/m‖^2 is at least (g − 1)^2 ρ / (128 g^4 log m). Lemma 3 alone among
-the three carries the coprimality hypothesis, and the paper imports it
-without proof, writing only "This is Lemma 2 in [MS2]" (page 108);
-Section 4 applies it on page 111, with the print's v_l in place of ρ.
+108): for positive integers g ≥ 2, m ≥ 2, j and ρ with ((g − 1)g, m) =
+1, 1 ≤ j ≤ m − 1, ρ ≥ 2 log m / log g + 8 (3.13) and real β, the sum
+over 0 ≤ u < ρ of ‖β + g^u j/m‖^2 is at least (g − 1)^2 ρ / (128 g^4
+log m). Lemma 3 alone among the three carries the modulus condition
+((g − 1)g, m) = 1, and the paper imports it without proof, writing only
+"This is Lemma 2 in [MS2]" (page 108); Section 4 applies it on page
+111, with the print's v_l in place of ρ.
 Section 4 (pages 108–112) proves Theorem 1 from the generating function
 Σ_{n∈W_D(N)} e(nα) and its orthogonality identity (4.2). Section 5
 (pages 112–114) proves Theorem 2 with the Cauchy–Davenport inequality
@@ -159,9 +160,9 @@ where Theorem 5 is meant. The references (page 120) are [COQ1]–[COQ3],
 digit_fiber_count_estimate lead]] names the paper, by title, as the
 foundational missing-digit equidistribution result of the literature
 home its fiber count sits in, cites Theorem 1 on page 102 (correct), and
-reads the paper as requiring a coprimality condition against g(g − 1), a
-global restricted alphabet and a digits → ∞ error term, all dead at the
-lead's base-power moduli. Checked against the print: Theorem 1's
+reads the paper as requiring a coprimality condition against g(g − 1),
+which it calls dead at base-power moduli, a global restricted alphabet
+and a digits → ∞ error term. Checked against the print: Theorem 1's
 condition ((g − 1)g, m) = 1 constrains the modulus m, which is the
 reading the lead's parenthetical gives it, though the lead writes the
 condition as gcd(a, g(g − 1)) = 1 with a letter that on the lead's own
@@ -173,15 +174,13 @@ and log N / log g is within one of the digit count by (2.4), so the
 lead's gloss is fair. The print also carries the hypothesis (2.5) on the
 digit set, which the lead does not mention, and Lemma 6, a residue-class
 upper bound with no coprimality hypothesis; whether either bears on the
-lead's fiber count is not assessed here. The lead's "unread there"
-describes this card before this digest. On
+lead's fiber count is not assessed here. The lead carries this card's
+read status. On
 [[library/number_theory_exponential_sums|the exponential-sums shelf]]
 the row for this card summarizes Theorems 1–3 in agreement with the
-print and describes Theorems 4–5 as z-free counts; Theorem 4 is one,
-while Theorem 5 goes the other way, producing an element of W_D(N) with
-a large z-th power divisor — a fact about the two records, the shelf row
-unchanged; its "(unread; publisher's PDF held)" note likewise predates
-this digest. The shelf places the paper beside
+print, describes Theorem 4 as a z-free count and Theorem 5 as producing
+an element of W_D(N) with a large prime-power divisor, and carries this
+card's read status. The shelf places the paper beside
 [[library/maynard_2016_primes_restricted_digits/_index|Maynard (2016)]],
 whose restricted-digit primes the lead treats as the same mechanism.
 Prospective: no page consumes any statement of this paper.

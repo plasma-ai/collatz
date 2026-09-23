@@ -47,12 +47,13 @@ Related Fields **164** (2016), no. 1–2, 243–283, DOI
 (Crossref: published online 10 January 2015, in print February 2016).
 The journal version is not held and was not inspected; its numbering
 and page positions are unverified here. arXiv:1404.1349 [math.PR] has
-two versions: v1 of 4 April 2014 (46 pages) and v2 of 23 December 2014
-(48 pages), whose first page is stamped "arXiv:1404.1349v2 [math.PR] 23
-Dec 2014" (the compiled date line reads "December 25, 2014"; v1's reads
-"December 3, 2024", an arXiv re-rendering date). Both are held: the
-inspected v2, in which every statement below was read, and v1, compared
-at the consumed statements only. Held as
+two versions: v1 of 4 April 2014 (46 pages), whose first page is stamped
+"arXiv:1404.1349v1 [math.PR] 4 Apr 2014", and v2 of 23 December 2014
+(48 pages), stamped "arXiv:1404.1349v2 [math.PR] 23 Dec 2014" (the
+compiled date line reads "December 25, 2014"; v1's reads "December 3,
+2024", an arXiv re-rendering date). Both are held: the inspected v2, the
+later revision, in which every statement below was read, and v1,
+compared at the consumed statements only. Held as
 [champagnat_villemonais_2016_arxiv_v2.pdf](champagnat_villemonais_2016_arxiv_v2.pdf):
 508,574 bytes, SHA-256
 `eefa90422eb9215b652dac619f27a7fa8f7217d72cd439eac2e4dcaf48dd7366`. Held

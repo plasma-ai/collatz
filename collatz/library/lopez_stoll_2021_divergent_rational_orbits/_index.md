@@ -139,8 +139,10 @@ criticality-import route already records. The published half of the
 chain is Monks–Yazinski's Theorem 2.7 b, from the paper carded at
 [[library/monks_yazinski_2004_autoconjugacy/_index|Monks–Yazinski (2004)]],
 and Lagarias's relation (2.31) is in the survey carded at
-[[library/lagarias_1985_generalizations/_index|Lagarias (1985)]]; whether
-those cards extract these statements is not asserted here.
+[[library/lagarias_1985_generalizations/_index|Lagarias (1985)]], which
+records it at claims-checked grade (printed page 16, introduced on page
+15 by "it can be proved that", no proof printed); whether the
+Monks–Yazinski card extracts Theorem 2.7 b is not asserted here.
 
 **Read status: claims checked.** Theorem 1 with displays (12)–(14)
 (page 6), displays (15)–(16) with their surrounding text (pages 7–8),

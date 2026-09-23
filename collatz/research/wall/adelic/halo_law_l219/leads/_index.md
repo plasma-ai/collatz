@@ -10,7 +10,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-28T09:00:00Z
-updated: 2026-09-22T10:15:34Z
+updated: 2026-09-23T00:09:29Z
 ---
 
 # research/wall/adelic/halo_law_l219/leads
@@ -24,7 +24,7 @@ per-prime cap v_p(2^A - 3^K) <= C(p) log max(A, K) for every
 wild p >= 5 -- the terrain where L219's O2 door holds no law,
 L221's Form C(i) names a factorization black box, and L75's
 smoothness cap names Bugeaud-Laurent's quadratic bound beside
-Yu's C(p) log B linear one. Held on the Chim card, unread.
+Yu's C(p) log B linear one. Chim card: claims checked.
 Tier-0 lead material.
 
 ***

@@ -112,16 +112,17 @@ Lemma 2 of Krasikov (1989). Theorem 2.4 (page 276): for a, n ∈ N with a
 noncyclic and λ = log_2(3/2), |P_n(a)| ≥ Σ_{s ∈ G(a)} p_{ℓ(s)}(n + λℓ(s)
 − |s|), where p_μ is extended to real arguments by the Gauss bracket and
 is zero on negative arguments (page 276); the paper notes that the sum
-is finite although G(a) is infinite for a ≢ 0 mod 3, and that no
-explicit count of its terms is known. Pages 277–278 motivate: a δ > 0
-with 2^n δ below the sum for all n (2.16) would give liminf 2^{−n}|{x ∈
-P(a) : x ≤ 2^n a}| > 0 (2.15); the generating function (2.17) of p_μ is
-the product of (1 − z^{c_i})^{−1} over the coin values c_0 = 1 and c_i =
-2·3^{i−1}, all its poles lie on the unit circle, so (2.18) limsup
-p_μ(m)^{1/m} = 1 for each μ and likewise for p_∞(m) = max_μ p_μ(m);
-hence a single small sequence's term can never grow like 2^n, and the
-paper concludes that an essential part of a predecessor set must come
-from many small sequences.
+is finite although G(a) is infinite for a ≢ 0 mod 3, and that an
+explicit formula for the number of its terms seems hard to obtain.
+Pages 277–278 motivate: a δ > 0 with 2^n δ below the sum for all n
+(2.16) would give liminf 2^{−n}|{x ∈ P(a) : x ≤ 2^n a}| > 0 (2.15); the
+generating function (2.17) of p_μ is the product of (1 − z^{c_i})^{−1}
+over the coin values c_0 = 1 and c_i = 2·3^{i−1}, all its poles lie on
+the unit circle, so (2.18) limsup p_μ(m)^{1/m} = 1 for each μ and
+likewise for p_∞(m) = max_μ p_μ(m); hence a single small sequence's
+term can never grow like 2^n, and the paper takes this as a hint that a
+substantial part of P(a) consists of integers whose own admissible
+sequence is small (page 278), which is what Section 3 counts.
 
 **Section 3, averaging and small sequences (pages 278–285).** g_a(k, μ)
 of (3.1) is the number of admissible small sequences of length μ and
@@ -158,12 +159,14 @@ single sum (3.16) over μ of 3·g(K(n, μ), μ + 1) with K(n, μ) = min{n +
 1/9. The paper states that it is not known whether Ã_n converges or
 diverges (page 283) and that Lemma 3.7 does not settle it (page 284).
 
-**Consumers and the print.** The only consumer that names this paper is
+**Consumers and the print.** The consumer that owes the "Wirsching
+DM148" check is
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
-walk_prior_art_docket lead]], which owes a completeness-neighbour check
-on "small sequences", "the fiber counts" and "the feasible-vector
-residue lemma" and locates the small-sequences section at Section 2,
-pages 272–277, with Theorem 2.4 on page 276. In the print, the small
+walk_prior_art_docket lead]], which describes it as a
+completeness-neighbour check on "small sequences", "the fiber counts"
+and "the feasible-vector residue lemma" and locates the small-sequences
+section at Section 2, pages 272–277, with Theorem 2.4 on page 276. In
+the print, the small
 sequences are (2.1) on page 272; the fiber counts are Lemma 3.1 (page
 279), Corollary 3.2 (page 280) and the convolution (2.13) (page 275);
 the residue lemma is Corollary 1.7 (page 271), with Lemma 2.1 (page 272)
@@ -186,14 +189,16 @@ monotone pruning; that agrees with the print, where the fiber-uniqueness
 statement is Lemma 3.1 on page 279, in Section 3 (whose heading also
 names small sequences) rather than Section 2. The route's convolution
 e_l = p_l ∗ g_l with coin capacities 2·3^{l−1} is written in the
-notation of the 2003 Discrete Contin. Dyn. Syst. paper, which this card
-does not hold or check; its counterpart here is (2.13) on page 275 and
-the inner sum of (3.2) on page 278, with the coins 1 and 2·3^{i−1} of
-page 274 and the bounds α_i < 2·3^{i−1} of (2.1). The class-function
-property that
+notation of Wirsching's later works, the 2003 Discrete Contin. Dyn.
+Syst. paper or the Lecture Notes in Mathematics 1681 monograph, neither
+of which this card holds or checks; its counterpart here is (2.13) on
+page 275 and the inner sum of (3.2) on page 278, with the coins 1 and
+2·3^{i−1} of page 274 and the bounds α_i < 2·3^{i−1} of (2.1). The
+class-function property that
 [[research/g2_divergence/c1/odd_children_rotation_l14/leads/wirsching_predecessor_density/_index|L14's
-wirsching_predecessor_density lead]] reads from the 2003 paper's display
-(1.2) appears here on page 279 for g_a(k, μ), as a consequence of
+wirsching_predecessor_density lead]] reads from the 2003 paper and the
+1998 monograph, and that the route locates at the 2003 paper's display
+(1.2), appears here on page 279 for g_a(k, μ), as a consequence of
 Corollary 1.7. The [[library/collatz_analytic|analytic shelf row]]
 describes Theorem 2.4 as a money-changing lower bound for predecessor
 counts, which agrees with page 276. Three facts about the print: the
@@ -207,8 +212,8 @@ from the DOI suffix.
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|L564's
 walk_prior_art_docket lead]] owes the "Wirsching DM148"
 completeness-neighbour check (the small sequences, the fiber counts and
-the feasible-vector residue lemma), recorded when written as paywalled
-with only the abstract and Lagarias's bibliography annotation read;
+the feasible-vector residue lemma), having read only the abstract and
+Lagarias's bibliography-1 annotation of the 1998 book;
 [[research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
 published_rebase_imports route]] names the Discrete Math. 148 "small
 sequences" section as one of three completeness-neighbour checks to run
@@ -224,21 +229,23 @@ reads there has its antecedent on page 279 here. On the analytic shelf
 the paper sits beside
 [[library/krasikov_1989_how_many_numbers/_index|Krasikov (1989)]], its
 reference [4], whose Lemma 2 page 276 identifies with the description of
-P(a) for a ≡ 0 mod 3; that identification is not checked against
-Krasikov's print, which its card reads as unread. Prospective: no page
+P(a) for a ≡ 0 mod 3; that identification agrees with the print's
+Lemma 2 (page 793), as Krasikov's card records. Prospective: no page
 consumes any statement of this paper.
 
 **Read status: claims checked.** The map (0.1) and the definitions of
 P(a) and of noncyclic (pages 265 and 268); the sequence conventions
-(1.1)–(1.3), admissibility and E(a), the windows (1.7), the minimal
-sequences and (1.11)–(1.13); Lemmas 1.1–1.4, Proposition 1.5, Lemma 1.6
-and Corollary 1.7 (pages 266–271); the small sequences (2.1)–(2.3), κ,
-the counts (2.7)–(2.13) and the real extension of p_μ; Lemma 2.1, Lemma
-2.2, Corollary 2.3 and Theorem 2.4 (pages 272–276); displays
-(2.15)–(2.18), (3.1)–(3.5), (3.8) and (3.10)–(3.18); Lemma 3.1,
-Corollary 3.2, Lemma 3.3, Corollary 3.4, Theorem 3.5, Conjecture 3.6 and
-Lemma 3.7 (pages 279–283), all read clause by clause on the page images
-of the held file and compared with the consumers' transcriptions as
-recorded above. Unread at that grade: every proof, including the
-appendix's sketch of Theorem 3.5 (page 285), located and not verified;
-no proof grade is claimed, and this card extracts no result page.
+(1.1)–(1.3), admissibility and E(a), the evaluation map (1.6), the
+windows (1.7), the map (1.8)–(1.9) that Lemma 1.4's proof defines, the
+minimal sequences and (1.11)–(1.13); Lemmas 1.1–1.4, Proposition 1.5,
+Lemma 1.6 and Corollary 1.7 (pages 266–271); the small sequences
+(2.1)–(2.3), κ, the counts (2.7)–(2.13) and the real extension of p_μ;
+Lemma 2.1, Lemma 2.2, Corollary 2.3 and Theorem 2.4 (pages 272–276);
+displays (2.15)–(2.18), (3.1)–(3.5), the count (3.7) in Corollary 3.2's
+proof, (3.8) and (3.10)–(3.18); Lemma 3.1, Corollary 3.2, Lemma 3.3,
+Corollary 3.4, Theorem 3.5, Conjecture 3.6 and Lemma 3.7 (pages
+279–283), all read clause by clause on the page images of the held file
+and compared with the consumers' transcriptions as recorded above.
+Unread at that grade: every proof, including the appendix's sketch of
+Theorem 3.5 (page 285), located and not verified; no proof grade is
+claimed, and this card extracts no result page.

@@ -96,18 +96,18 @@ agrees. Section 2 defines register machines (registers holding naturals;
 increment, two-way decrement and halt instructions; ψ_M(i) = j when the
 machine started in state 0 with i in register 0 halts with j there), states
 Theorem 2.1 (the partial recursive functions are exactly the ψ_M) and
-Minsky's Theorem 2.2 (two registers suffice; not used), and proves Theorem
-2.3 (page 4): from any register machine M one can effectively build a second
-register machine M′ so that M is total exactly when M′, started in any
-configuration whatsoever, eventually reaches a halting configuration. The
-proof lists M′'s registers (inner and outer copies of each register of M, an
-input register, an inner and an outer clock, temporaries) and argues that
-the inner loop always terminates because its clock decreases; Figure 1 (page
-5), which should list the program's lines, prints only its first line, while
-the text refers to lines (4), (5), (10) and (11), and the half of the
-argument tying the outer loop to the totality of M is not on the page. The
-step from M′ to a Collatz function, which would give Theorems 1.4 and 1.5,
-belongs to the empty Section 3.
+Minsky's Theorem 2.2 (two registers suffice; not used), and states Theorem
+2.3 (page 4) with a partly printed proof: from any register machine M one
+can effectively build a second register machine M′ so that M is total
+exactly when M′, started in any configuration whatsoever, eventually reaches
+a halting configuration. The proof lists M′'s registers (inner and outer
+copies of each register of M, an input register, an inner and an outer
+clock, temporaries) and argues that the inner loop always terminates because
+its clock decreases; Figure 1 (page 5), which should list the program's
+lines, prints only its first line, while the text refers to lines (4), (5),
+(10) and (11), and the half of the argument tying the outer loop to the
+totality of M is not on the page. The step from M′ to a Collatz function,
+which would give Theorems 1.4 and 1.5, would belong to the empty Section 3.
 
 **Hooks.**
 [[research/models_computation/immortal_tag_configurations_l19/leads/minimal_gap_object/_index|L19's minimal_gap_object lead]]
@@ -141,19 +141,21 @@ classification, and the print agrees.
 names Conway 1972 with Kurtz–Simon 2007 as the problem-side Π^0_2 family
 hardness in its located-in-spirit triple, again Theorem 1.5. Every consumer
 cites the paper by name or DOI and none transcribes a statement, so the only
-difference between the consumers and the print is the superscript 0 the
-corpus supplies for the print's Π_2. No claim consumes the paper, and no
-result page is extracted. The shelf's related held cards are
+difference between what the consumers attribute to this paper and the print
+is the superscript 0 the corpus supplies for the print's Π_2. No claim
+consumes the paper, and no result page is extracted. The shelf's related
+held cards are
 [[library/de_mol_2008_tag_systems_collatz/_index|De Mol (2008)]] and
 [[library/de_mol_2009_solvability_boundaries_tag_systems/_index|De Mol (2009)]].
 
 **Read status: claims checked.** The map and Problem 1.1 (page 1);
 Definition 1.2 with its note, Problem 1.3, Theorems 1.4 and 1.5 with the
 definition of range−g(), and Theorem 1.6 as the authors restate it (page 2);
-and Theorems 2.1, 2.2 and 2.3 (page 4) were read clause by clause on the
-page images of the held author's copy, and all six of its pages were read in
-full, text layer and image. No proof grade applies: the held copy has no
-proof of Theorems 1.4 and 1.5, and the proof of Theorem 2.3 was read as
-exposition, not verified, with its Figure 1 truncated. Unread: the LNCS
-chapter of record, which is not held; its wording, numbering and Section 3
-have not been compared with the draft.
+and Theorems 2.1 and 2.3, with Theorem 2.2 as the authors restate Minsky's
+result (page 4), were read clause by clause on the page images of the held
+author's copy, and all six of its pages were read in full, text layer and
+image. No proof grade applies: the held copy has no proof of Theorems 1.4
+and 1.5, and the proof of Theorem 2.3 was read as exposition, not verified,
+with its Figure 1 truncated. Unread: the LNCS chapter of record, which is
+not held; its wording, numbering and Section 3 have not been compared with
+the draft.

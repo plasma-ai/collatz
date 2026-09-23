@@ -5,8 +5,8 @@ desc: |
   Kunrui Yu (2007), Forum Math. 19, part III of the p-adic logarithmic
   forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of
   α_1^{b_1} ⋯ α_n^{b_n} − 1 by C(n, d, 𝔭) h_0(α_1) ⋯ h_0(α_n) h(Ξ) under
-  the field condition (1.5); its first consequence drops that condition
-  and reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
+  (1.5) and other hypotheses; its first consequence drops (1.5) and
+  reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
   (n, d, p) = (2, 1, 2), one route's figure. Named on three routes.
   Publisher's PDF held; claims checked for Section 1 and Theorems I–II;
   proofs unread.
@@ -93,9 +93,9 @@ p^{f_𝔭}/q^u · d^{n+2}/(f_𝔭 log p)^3 times the same two logarithmic
 factors; G_1(n, d, 𝔭) (1.8) is (n + 1){a_0^{(1)} n + a_1^{(1)} +
 log(a_0^{(1)} n + a_2^{(1)}) + log d} + 2 f_𝔭 log p and G_2(n, d, 𝔭)
 (1.9) is (n + 1){a_0^{(2)} n + a_1^{(2)} + log(a_0^{(2)} n +
-a_2^{(2)}) + log(n + 1) + log d + f_𝔭 log p}, with the numerical values
-of a^{(i)}, c^{(i)}, a_0^{(i)}, a_1^{(i)}, a_2^{(i)} given in Section
-1.3. h_0(α) is the absolute logarithmic Weil height, (1/δ)(log a_0 + Σ_j
+a_2^{(2)}) + log(n + 1) + log d + f_𝔭 log p}, with the constants
+a^{(i)}, c^{(i)}, a_0^{(i)}, a_1^{(i)}, a_2^{(i)} fixed in Section 1.3.
+h_0(α) is the absolute logarithmic Weil height, (1/δ)(log a_0 + Σ_j
 log max(1, |α^{(j)}|)) over the minimal polynomial a_0 ∏_j (x − α^{(j)})
 ∈ Z[x], a_0 > 0, of degree δ. For α_j that are not roots of unity,
 h^{(i)} (1.10) is max{log(ω(d) max_{1≤j<n} (|b_n|/h_0(α_j) +
@@ -211,9 +211,9 @@ display was not established here: the appendix Theorem A.2 of
 glanced at in that file's text layer only, restates for rational x_i/y_i
 the second consequence, the Sharpening II form with a δB/B_m branch and
 log T in place of log B, whose prefactor at m = 2, p = 2 equals the same
-1.5315·10^{11} because (log 4)² = 2 log 4 · log 2; its card's read
-status is unread and is not changed here. The Chim thesis is not held
-and is a different document from
+1.5315·10^{11} because (log 4)² = 2 log 4 · log 2; its card records its
+main p-adic bound as unread, a status not changed here. The Chim thesis
+is not held and is a different document from
 [[library/chim_2025_jnt/_index|Chim (2025)]].
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/stage_end_coset_factorization/_index|stage_end_coset_factorization]]
@@ -231,17 +231,16 @@ lists the series "Yu I: J. reine angew. Math. 502 (1998), II: Acta
 Arith. 89 (1999), III: Forum Math. 19 (2007)" beside Yu's Acta Math. 211
 (2013) constant "~(38n)^n" in a theorem-level comparison of constants
 and consumes nothing of this print; for the record, the print's C_0
-grows like (16ed)^{2n} n^{3/2} log(2nd) in n while C_1 and C_2 carry n^n
-(n + 1)^{n+1}/n! and (n + 1)^{n+1}/(n − 1)!, and the 2013 paper is not
-carded. The sibling cards
+grows like (16ed)^{2n} e_𝔭^n n^{3/2} log(2nd) in n while C_1 and C_2
+carry n^n (n + 1)^{n+1}/n! and (n + 1)^{n+1}/(n − 1)!, and the 2013
+paper is not carded. The sibling cards
 [[library/yu_1998_padic_logarithmic_forms_i/_index|Yu (1998)]],
 [[library/yu_1999_padic_logarithmic_forms_ii/_index|Yu (1999)]] and
 [[library/yu_1989_linear_forms_padic_logarithms/_index|Yu (1989)]], the
 [[library/gyory_yu_2006_s_unit_decomposable_form_bounds/_index|Győry–Yu
 (2006)]] and [[library/chim_2025_jnt/_index|Chim (2025)]] cards and the
 linear-forms shelf name this card as a series member or a related
-record; where they describe it as unread, the read status below
-supersedes that description, and those pages are not edited here.
+record with the read status below.
 
 **Read status: claims checked.** Pages 187–196, 260 and 279–280 were
 read on the page images. Read clause by clause: the conventions

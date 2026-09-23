@@ -151,8 +151,9 @@ and
 ramp lead's standing. The 1991 companion (J. Number Theory 39,
 225–236) is a separate source, carded at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];
-that card is unread and carries the ramp lead's D = 1 transcription and
-the zbMATH review's statement.
+that card is claims checked for Theorem 1 (page 226) and carries the
+ramp lead's D = 1 transcription and the zbMATH review's statement, each
+checked against the print.
 
 **Read status: claims checked.** The SATZ was read whole on the page
 images: its hypothesis clauses through condition (2) on page 200, and

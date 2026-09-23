@@ -135,8 +135,10 @@ bibliography's own hedge), and is annotated with the Mahler Z-number analogy
 (Mahler 1968, on the corpus's diophantine shelf) — the published name for
 the one-prescribed-orbit wall this lead already records. The Banerji primary
 is held on [[library/banerji_1996_some_properties_3n1_function/_index|its card]],
-unread there, and stays UNVERIFIED-AT-SOURCE; any use beyond conjecture
-priority needs a read of the paper. Any filing that poses the walk-death
+claims checked there (pages 473–483: the walk map is the page-480 residue
+formulas, the death conjecture the page-483 parenthetical hedged "perhaps
+all", and neither it nor the automaton claim is proved in the print); any
+use beyond conjecture priority needs a proof-level read of the paper. Any filing that poses the walk-death
 question must cite Banerji. What the theorem-level prior-art reading (see
 [[research/wall/wallk/backward_walk_duality_certificates_l564/leads/walk_prior_art_docket/_index|walk_prior_art_docket]])
 still did NOT find anywhere: the identity between the walk's survival
@@ -153,7 +155,8 @@ both-parity scan already named on this claim's roadmap may overlap it.
 **What would upgrade it.** Three things, in order. (i) Prove the reverse-reading
 identity for all `tau` directly from clause (1), which turns the equivalence from
 conditional into a theorem. (ii) Prior-art largely settled at theorem level
-(the prior-art lead beside this one; residue: the Banerji primary and the three
-named completeness-neighbor checks recorded there). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
+(the prior-art lead beside this one; residue: the three named
+completeness-neighbor checks recorded there, the Banerji primary being
+discharged at claims-checked grade on its card). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
 no non-dying divergent orbit — which is where the chapter's pointwise gap now
 lives.

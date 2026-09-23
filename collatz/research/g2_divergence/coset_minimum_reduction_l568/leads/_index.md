@@ -13,7 +13,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-26T07:40:35Z
-updated: 2026-09-22T11:44:28Z
+updated: 2026-09-23T00:09:29Z
 ---
 
 # research/g2_divergence/coset_minimum_reduction_l568/leads
@@ -226,7 +226,7 @@ here; the factor-aware re-pose on the routes ladder).
 
 [[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier/]]: Source-level frontier at prime-power conductors, corrected at
 inventory level: the Shparlinski 2014 prime-power paper exists and
-is held on its card, unread; the 1999 Konyagin-Shparlinski book
+is held on its card, claims checked; the 1999 Konyagin-Shparlinski book
 carries no pointwise short-window
 prime-power statement; the p = 3, k growing, full-index regime is
 Korobov's, all equidistribution (enemy direction). The one pointwise

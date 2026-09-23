@@ -3,7 +3,7 @@ name: research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_cond
 desc: |
   Source-level frontier at prime-power conductors, corrected at
   inventory level: the Shparlinski 2014 prime-power paper exists and
-  is held on its card, unread; the 1999 Konyagin-Shparlinski book
+  is held on its card, claims checked; the 1999 Konyagin-Shparlinski book
   carries no pointwise short-window
   prime-power statement; the p = 3, k growing, full-index regime is
   Korobov's, all equidistribution (enemy direction). The one pointwise
@@ -35,7 +35,8 @@ the first entry since corrected the other way).**
   exponential functions modulo a prime power", J. Number Theory 143
   (2014) 224–231, held on
   [[library/shparlinski_2014_exponential_functions_prime_power/_index|its card]]
-  (publisher's open-archive PDF, unread there); when this inventory was
+  (publisher's open-archive PDF, claims checked there for Theorems 1–4
+  and Corollary 5); when this inventory was
   made, the 2013–2015 arXiv output (51 items) and the author's own
   publication list showed no such paper, and no preprint of it was
   found (the L528 korobov_repetend_reformulation route's rider). Its
@@ -67,10 +68,13 @@ instantiated at (p; α1, α2) = (3; 2, m), gives
 ν_3(m·2^s ∓ 1) ≤ 49.44·B²·log 3·max{log m, log 3} with
 B = max{log(s/h′(m)) + 0.5, 10.99}, the degenerate m = 2^j line handled
 by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349;
-[[library/chim_2025_jnt/_index|carded, unread]]) sharpens B² toward
-log B, extending the floor's reach past the Korobov ceiling. (Caution:
+[[library/chim_2025_jnt/_index|carded, claims checked]]) sharpens B²
+toward B (Theorem 2.1, page 299, states H where Bugeaud–Laurent have
+H², so with this display's B the gain is to the size of B, not to
+log B), extending the floor's reach past the Korobov ceiling. (Caution:
 the Chim sharpening is stated here flatly; the copy is held on the card
-(the publisher's open-access PDF, unread there beyond its first pages),
+(the publisher's open-access PDF, claims checked there for Theorem 2.1,
+pages 298–299),
 no page cites a numbered statement of it, and the consumers disagree on
 the cap's shape — C(p) log max(A, K) on L219's chim_wild_prime_cap lead
 against C(p) log A log K on mixed_exponent_prime_frontier — neither

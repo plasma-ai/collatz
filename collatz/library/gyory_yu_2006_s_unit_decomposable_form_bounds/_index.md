@@ -52,17 +52,18 @@ Section 5 (pages 24–39) holds the proofs. The held PDF carries the printed
 pages 9–41 on its 33 pages, so printed page p is PDF page p − 8; the DOI is
 publisher metadata and is not printed on the pages.
 
-**Conventions (pages 10 and 18).** K is a number field; d, R, h and r are its
-degree, regulator, class number and unit rank. S is a finite set of places of K
-containing every infinite place; s = |S| ≥ 2, t counts the finite places of S,
-and P is the largest norm among the prime ideals p_1, …, p_t at those
-places, with P = 1 when t = 0. O_S and O_S^* are the S-integers and the S-units
-(the group has rank s − 1 = r + t), R_S is the S-regulator, equal to R when t =
-0, and 𝒮 = O_K ∩ O_S^*. Heights are absolute logarithmic: h(α) is (1/d) times
-the sum over all places v of log max{1, |α|_v}, where an archimedean |α|_v is
-|σ(α)| raised to the local degree d_v ∈ {1, 2} and a finite |α|_v is
-N(p)^{−ord_p α}, so that h(2) = log 2 whatever the field. log* a means max{log
-a, 1}. The S-norm N_S(α) is the norm of the part of the ideal (α) supported
+**Conventions (pages 10, 11, 13 and 18).** K is a number field; d, R, h and r
+are its degree, regulator, class number and unit rank. S is a finite set of
+places of K containing every infinite place; s = |S| ≥ 2, t counts the finite
+places of S, and P is the largest norm among the prime ideals p_1, …, p_t at
+those places, with P = 1 when t = 0. O_S and O_S^* are the S-integers and the
+S-units (the group has rank s − 1 = r + t), R_S is the S-regulator, equal to R
+when t = 0, and 𝒮 = O_K ∩ O_S^*. Heights are absolute logarithmic: h(α) is
+(1/d) times the sum over all places v of log max{1, |α|_v}, where an
+archimedean |α|_v is |σ(α)| raised to the local degree d_v ∈ {1, 2} and a
+finite |α|_v is N(p)^{−ord_p α}, so that h(2) = log 2 whatever the field. log*
+a means max{log a, 1}, and log_i is the i-th iterate of log, with log_1 = log
+(page 13). The S-norm N_S(α) is the norm of the part of the ideal (α) supported
 away from p_1, …, p_t. The coefficient height H must satisfy H ≥ max{1, π/d} in
 Theorem 1 and H ≥ 2 in the homogeneous equation.
 
@@ -90,26 +91,26 @@ according as r = 0, r = 1 or r ≥ 2, and 𝓡 = max{h, c_3 d R}. Theorem 2: for
 0 every solution of (1.b) can be written x_k = σ ϱ_k with one σ ∈ O_S^* and
 ϱ_1, ϱ_2, ϱ_3 ∈ 𝒮 satisfying max h(ϱ_k) < c_4 h R^2 (log* R) 𝓡 (1 + (log*
 𝓡)/log* P) (P/log* P) T H, c_4 = (r + 1)^{4r+10} 2^{10(r+t)+63} (r + t +
-1)^{3.5} d^{r+t+5} (log*(2d))^6; for r = 0 the bound becomes c_5 h^2 (1 + (log*
-h)/log* P) (P/log* P) (∏ h_i log N(p_i)) H with c_5 = 2^{10t+21} t^{3.5}
-d^{t+2} (log*(2d))^3, and σ can be taken in 𝒮 when all x_k lie in 𝒮. Corollary
-1 (page 13) treats the same equation in nonzero S-integers x_k with N_S(x_k) ≤
-N: some S-unit ε makes max h(εx_k) at most 2.001 c_1 P R_S (1 + (log* R_S)/log*
-P) 𝒩, at most the Theorem 2 expression with 𝒩 in place of H when t > 0, and at
-most 2.001 c_2 R (log* R) 𝒩 when t = 0, where 𝒩 = c_3 R + (h/d) log Q + H +
-(1/d) log N and Q = N(p_1 ⋯ p_t) (Q = 1 if t = 0). Corollary 2 (pages 13–14),
-for t > 0, recasts Theorem 2 in the discriminant D of K and the radical Q_0 of
-Q (Q_0^* = max(Q_0, 16)): max h(ϱ_k) ≤ c_6 |D|^{3/2} (log* |D|)^{3d−1} (P/log*
-P) Q_0^{d(c_7 log* |D| + 19.2 log_3 Q_0^*)/log_2 Q_0^*} H, with c_6 and c_7
-given by cases in d and r (c_6 = 2^{22}, c_7 = 12.4 for d = 1) and smaller
-powers of |D| and log* |D| when d = 2 and r = 0. The paper reads Corollary 2 as
-an explicit result related to abc over number fields and works out K = Q (page
-14): for coprime positive integers with x + y = z, z > 2, P the largest prime
-factor of xyz, G the radical of xyz and G^* = max(G, 16), it yields z <
-exp(2^{23} (P/log P) G^{653 (log_3 G^*)/log_2 G^*}); the page itself calls this
-weaker than Stewart–Yu's Theorem 2, which has the least of the three greatest
-prime factors p′ in place of 2^{23} P/log P, and records Chim's thesis bound z
-< exp(p′ G^{710 (log_3 G^*)/log_2 G}).
+1)^{3.5} d^{r+t+5} (log*(2d))^6; for r = 0 the bound may be replaced by c_5 h^2
+(1 + (log* h)/log* P) (P/log* P) (∏ h_i log N(p_i)) H with c_5 = 2^{10t+21}
+t^{3.5} d^{t+2} (log*(2d))^3, and σ can be taken in 𝒮 when all x_k lie in 𝒮.
+Corollary 1 (page 13) treats the same equation in nonzero S-integers x_k with
+N_S(x_k) ≤ N: some S-unit ε makes max h(εx_k) at most 2.001 c_1 P R_S (1 +
+(log* R_S)/log* P) 𝒩, at most the Theorem 2 expression with 𝒩 in place of H
+when t > 0, and at most 2.001 c_2 R (log* R) 𝒩 when t = 0, where 𝒩 = c_3 R +
+(h/d) log Q + H + (1/d) log N and Q = N(p_1 ⋯ p_t) (Q = 1 if t = 0). Corollary
+2 (pages 13–14), for t > 0, recasts Theorem 2 in the discriminant D of K and
+the radical Q_0 of Q (Q_0^* = max(Q_0, 16)): max h(ϱ_k) ≤ c_6 |D|^{3/2} (log*
+|D|)^{3d−1} (P/log* P) Q_0^{d(c_7 log* |D| + 19.2 log_3 Q_0^*)/log_2 Q_0^*} H,
+with c_6 and c_7 given by cases in d and r (c_6 = 2^{22}, c_7 = 12.4 for d = 1)
+and smaller powers of |D| and log* |D| when d = 2 and r = 0. The paper reads
+Corollary 2 as an explicit result related to abc over number fields and works
+out K = Q (page 14): for coprime positive integers with x + y = z, z > 2, P the
+largest prime factor of xyz, G the radical of xyz and G^* = max(G, 16), it
+yields z < exp(2^{23} (P/log P) G^{653 (log_3 G^*)/log_2 G^*}); the page itself
+calls this weaker than Stewart–Yu's Theorem 2, which has the least of the three
+greatest prime factors p′ in place of 2^{23} P/log P, and records Chim's thesis
+bound z < exp(p′ G^{710 (log_3 G^*)/log_2 G}).
 
 **Theorem 3 and Corollaries 3–5 (pages 14–18).** Equation (10) is F(x) = β for
 x ∈ O_S^m and nonzero β ∈ K, where F is a form in m ≥ 2 variables of degree n ≥
@@ -156,12 +157,13 @@ to name their sources. Proposition 1 (page 19) is the Loher–Masser lower
 bound for the product of the heights of multiplicatively independent numbers,
 from Theorem 3 of their paper [22]; Lemma 2 (page 19) gives fundamental and
 independent S-unit systems whose height products and maxima are controlled by
-R_S, sharpening Bugeaud–Győry [5], [6] and Bugeaud [4]; Lemma 3 (page 20,
-read on the page image) finds, for a nonzero S-integer α and every integer n
-≥ 1, an S-unit ε with h(ε^n α) ≤ (1/d) log N_S(α) + n(c_3 R + (h/d) log Q),
-c_3 the Section 2 constant. Proposition 4 (page 21) is the archimedean
-linear-forms bound, derived from Corollary 2.3 of Matveev's [25], the
-Izvestiya paper held as
+R_S; the paper credits (i) and (iii) to Bugeaud–Győry [5], [6] and (i) to
+Bugeaud [4], and calls only (ii), the bound on the largest height, an
+improvement on those papers, at least in s; Lemma 3 (page 20, read on the page
+image) finds, for a nonzero S-integer α and every integer n ≥ 1, an S-unit ε
+with h(ε^n α) ≤ (1/d) log N_S(α) + n(c_3 R + (h/d) log Q), c_3 the Section 2
+constant. Proposition 4 (page 21) is the archimedean linear-forms bound,
+derived from Corollary 2.3 of Matveev's [25], the Izvestiya paper held as
 [[library/matveev_2000_linear_forms/_index|Matveev (2000)]];
 Propositions 6 and 7 (pages 22–23) are the p-adic bounds, from Theorem 4 and
 its Corollary in Yu's [33], the Forum Mathematicum paper (then to appear) held

@@ -60,8 +60,9 @@ inspected copy is v2, the version the corpus cites
 [stephan_2026_steering_word_complexity_arxiv_v2.pdf](stephan_2026_steering_word_complexity_arxiv_v2.pdf):
 320,275 bytes, SHA-256
 `5c3c4df9570bc71e0c97ee02aaff05270127198d78dca67652511f84bf8c8330`. The v3
-file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages, was fetched for a
-numbering comparison only. Held as
+file (`https://arxiv.org/pdf/2607.11648v3`), 25 pages, stamped
+"arXiv:2607.11648v3 [math.NT] 3 Aug 2026", is used for the numbering
+comparison only. Held as
 [stephan_2026_steering_word_complexity_arxiv_v3.pdf](stephan_2026_steering_word_complexity_arxiv_v3.pdf):
 439,410 bytes, SHA-256
 `8ed933403a1843d864a269482d0a505050704c7de72a2448b3224b42b09734ee`. The

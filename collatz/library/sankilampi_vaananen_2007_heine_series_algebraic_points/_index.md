@@ -114,24 +114,24 @@ coincide; the theorem also generalizes Theorem 1 of [7]
 archimedean and p-adic places; n < d excludes the q-exponential case
 P(x) = x, Q(x) = 1 − qx; γ ≥ 1 always, and γ = 1 when K = Q or
 imaginary quadratic, v is infinite and q^{−1} is an integer of K, when
-K = Q, v = p and q = p^l, and when K = Q(q) with q^{−1} a PV-number, so
-(5) holds in those cases; at γ = 1 the exponent grows like c(d) D,
-against c_1(d) D³ in [11] and c_2(d) D² in [13]; and since ϑ_z^u is an
-integer combination of the z^k (d/dz)^k with leading coefficient 1, the
-theorem holds with the ordinary derivatives f^{(u)}(α_t q^p) in place of
-the ϑ-derivatives. The proof generalizes [7]: Section 2, "Padé
-approximations" (pages 143–148), builds on the second-kind Padé
-approximations of Katsurada [6] and states four lemmas (Lemma 1,
-page 143; Lemma 2, page 144; Lemmas 3–4, page 147), taking Lemma 1
-and Lemma 4 from [6], proving Lemma 2 itself (pages 145–146), and for
-Lemma 3 citing [6] at the infinite place and arguing along [7] and
-[12] at a finite place; Section 3, "Proof of Theorem 1"
-(pages 148–152), uses absolute heights along [4] and [11]; its last
-display (page 152) bounds (s_v/s) log|L|_v below by
-−((1 − γ(1 − Γ))^{−1} + c_16 ε) log H + (s_v/s) log_+ |V|_v for a
-parameter Γ constrained by (40) on page 151, which is where the shape
-of θ comes from. The references (page 152) are thirteen items; [12] is
-the paper carded at
+K = Q, v = p and q = p^l with l a positive integer, and when K = Q(q)
+with q^{−1} a PV-number, so (5) holds in those cases; at γ = 1 the
+exponent grows like c(d) D, against c_1(d) D³ in [11] and c_2(d) D² in
+[13]; and since ϑ_z^u is an integer combination of the z^k (d/dz)^k
+with leading coefficient 1, the theorem holds with the ordinary
+derivatives f^{(u)}(α_t q^p) in place of the ϑ-derivatives. The proof
+generalizes [7]: Section 2, "Padé approximations" (pages 143–148),
+builds on the second-kind Padé approximations of Katsurada [6] and
+states four lemmas (Lemma 1, page 143; Lemma 2, page 144; Lemmas 3–4,
+page 147), taking Lemma 1 and Lemma 4 from [6], proving Lemma 2 itself
+(pages 145–146), and for Lemma 3 citing [6] at the infinite place and
+arguing along [7] and [12] at a finite place; Section 3, "Proof of
+Theorem 1" (pages 148–152), uses absolute heights along [4] and [11];
+its last display (page 152) bounds (s_v/s) log|L|_v below by
+−((1 − γ(1 − Γ))^{−1} + c_16 ε) log H + (s_v/s) log_+ |V|_v for the
+parameter Γ that (40) on page 151 defines as 1/M, with M from (6),
+which is where the shape of θ comes from. The references (page 152)
+are thirteen items; [12] is the paper carded at
 [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]].
 
 **The specialization the consumers cite, checked against (6)–(7).** At
@@ -185,10 +185,10 @@ at the finite places and not at the infinite place for integer
 coefficient vectors, the shape the route's own derivation-audit answer
 (μ = 1 + θ at finite places) asserts. Whether the route's γ at its
 corridor flagship is this g, and its numerical enclosures, were not
-checked here; the route's paragraph still describes this card as
-unread.
+checked here.
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|L527's tschakaloff_ramp_seed_irrationality lead]]
-lists the paper among its primary trails as held and unread; cites the
+lists the paper among its primary trails as held and claims checked;
+cites the
 window constant M̃ = 17 with threshold (√17 + 1)/4, the D = 2
 specialization above, whose value 1.28077640… lies in the lead's
 enclosure (1.280776250, 1.280776500); and in its shelf list places
@@ -232,10 +232,11 @@ clause on the page images of pages 141–143. The reference list and the
 closing display were read on the page image of page 152 to locate the
 proof's end; the lemma headings of pages 144–147, the sentences that
 attribute Lemmas 1, 3 and 4 to their sources and the end of Lemma 2's
-proof on page 146 were read on those page images; the section start on
-page 148 and the label (40) on page 151 were located in the text layer
-only. Unread: the proof, Sections 2–3 (pages 143–152) beyond those
-headings and attributions — the statements of Lemmas 1–4 and the
-parameters (9)–(40) are unchecked, so the theorem is consumed as a
-published statement and no proof grade is claimed; no result page is
-extracted.
+proof on page 146 were read on those page images, as was the
+definition (40) of Γ on page 151; the section start on page 148 was
+located in the text layer only. Unread: the proof, Sections 2–3
+(pages 143–152) beyond those headings, attributions and that
+definition — the statements of Lemmas 1–4 and the parameters (9)–(39)
+are unchecked, and (40) is read only as a definition, not derived — so
+the theorem is consumed as a published statement and no proof grade is
+claimed; no result page is extracted.

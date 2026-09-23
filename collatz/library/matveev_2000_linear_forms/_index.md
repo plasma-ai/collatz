@@ -105,13 +105,13 @@ made here, not printed, it is the minimum for n = 2, 3, 4
 the second branch 2^{6n+20} is the smaller one only for n = 5, 6, 7. The
 coefficient bound enters only through ln(eB) = 1 + ln B, to the first
 power. Remark 2.3 (page 1220) says the corollary is stated for rough
-applications and for comparison with earlier papers, and that substantially
-better estimates are known for n = 2. Section 21 (pages 1263–1266, read for
-structure in the text layer only) reduces Theorem 2.2 to Theorem 2.1 by
-eliminating the dependent logarithms, derives (2.6) from (2.5) through the
-numerical inequality (21.7), and obtains the B* form by ordering the α_j so
-that A_n is the largest A_j, which makes B ≤ B*; none of this is verified
-here.
+applications and for comparison with earlier papers, and that much sharper
+bounds exist when n = 2. Section 21 (pages 1263–1266, read for structure in
+the text layer only) reduces Theorem 2.2 to Theorem 2.1 by removing the
+logarithms that are Z-dependent on the first r, derives (2.6) from (2.5)
+through the numerical inequality (21.7), and obtains the B* form by ordering
+the α_j so that A_n is the largest A_j, which makes B ≤ B*; none of this is
+verified here.
 
 **Heights (pages 1225–1226).** Section 5 opens on page 1225 by enumerating
 the D complex embeddings of K as Archimedean valuations |α|_σ = |α^{(σ)}|,
@@ -192,9 +192,11 @@ fact about two records:
 
 The carrier's statement is therefore a weakened multiplicative restatement
 of the real case of Corollary 2.3, not the print's wording, and nothing read
-in the print contradicts it. None of these consumers is changed here; each
-still cites the carrier and describes Matveev's primary as unread, and those
-sentences are now historical.
+in the print contradicts it. Each of these consumers still reaches the bound through the carrier;
+L591's sentence that the statement was checked against the carrier only
+stands on that claim card, while its research copy,
+bounded_type_hop_ceiling and pillai_source_pass carry this card's read
+status.
 
 The third kind names the paper as a genre or a shelf neighbour and consumes
 no statement.
@@ -226,8 +228,7 @@ paper as its reference [14],
 [[library/mignotte_voutier_2022_three_logs_kit/_index|Mignotte–Voutier (2022)]]
 points to a general estimate of Matveev, and the
 [[library/diophantine_linear_forms|linear-forms subject guide]] lists the
-card; the guide's sentence that the card is unread at theorem-consumption
-depth predates this digest.
+card with this read status.
 
 **Read status: claims checked** for the linear form (1.1) and strong
 independence (1.2) (page 1217), the parameters B (1.3) and B* (1.4)

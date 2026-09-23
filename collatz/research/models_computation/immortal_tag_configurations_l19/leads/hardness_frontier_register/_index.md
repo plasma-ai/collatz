@@ -39,9 +39,13 @@ their shells; nothing here kills a word or asserts a tier.
   schedule — the family-level shadow of the wall's one port.
 - **Growth-rate independence fence.** Fast-growth
   independence machinery attaches only through witness functions
-  dominating sub-epsilon_0 recursion, while the believed excursion
-  witness is Theta(log n) (Lagarias–Weiss; the constants are
-  memory-grade and must be page-pinned before any consumption) — the
+  dominating sub-epsilon_0 recursion, while the believed stopping-time
+  witness is of order log n (Lagarias–Weiss, p. 230: a heuristic
+  O(log n) on average against the deterministic floor
+  sigma_inf(n) >= log n/log 2, with Conjecture 1, p. 231, putting the
+  extreme at gamma_RW log n, gamma_RW = 41.677647; the print states no
+  Theta(log n), and its maximum excursion t(n) is a different quantity
+  with model law n^2, Theorem 2.3, p. 238; page pins on the card) — the
   channel aims at a function the truth-picture says does not exist.
   Closing the fence unconditionally would itself be an effective
   excursion bound strictly stronger than the divergence shell, so

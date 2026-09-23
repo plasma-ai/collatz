@@ -48,8 +48,9 @@ by its published home:
 - **L563(c), the end-class congruence** — STATED in Daudin–Pierre
   (arXiv-only) Theorem 8, numerically confirmed identical to gamma_w;
   at journal level ONE STEP from the transfer identity reduced mod
-  3^tau. The forced peel's letter-forcing law is published (Krasikov's
-  mod-9 trichotomy; D–P Lemma 1's rotation — the smallest collision
+  3^tau. The forced peel's letter-forcing law is published
+  ([[library/krasikov_1989_how_many_numbers/_index|Krasikov's
+  mod-9 trichotomy]]; D–P Lemma 1's rotation — the smallest collision
   gamma_(1) = gamma_(3) is its k vs k+2 case); the peel as a
   reconstruction algorithm with fixed-tau injectivity, and the excess
   repair as packaged, are NOT stated in any source reached — published
@@ -57,7 +58,7 @@ by its published home:
   Wirsching's convolution split e_l = p_l * g_l, whose coin capacities
   2·3^(l−1) are the excess quantum).
 - **L564(1), duality** — ONE-STEP composite: local rule STATED
-  (Krasikov (7); Wirsching DCDS (1.3)), class-function property STATED
+  (Krasikov 1989, display (2.1), page 792; Wirsching DCDS (1.3)), class-function property STATED
   (DCDS (1.2)), aggregated count STATED (DCDS (1.4)); the
   deterministic-walk bijection as packaged is stated nowhere reached —
   it follows by one short induction from the stated pieces.
@@ -76,8 +77,9 @@ window-coordinate dictionary (window reps <-> end class + excess pattern)
 with the arXiv-only proofs re-checked on import (they are elementary and
 short; Thm 8's congruence already confirmed numerically). (ii) Run the
 three named completeness-neighbor checks before L564(2)'s novelty
-language hardens: Wirsching's Discrete Math. 148 "small sequences"
-section (the known snippet is fiber-uniqueness, not monotone pruning),
+language hardens: Wirsching's Discrete Math. 148 small-sequences
+sections (the known snippet is fiber-uniqueness, Lemma 3.1 on page 279
+in Section 3, not monotone pruning),
 Applegate–Lagarias Math. Comp. 64 (1995) I (prunes multiples of 3, not
 representatives — different pruning; confirm at source), and the
 sufficient-sets line (arXiv:1204.3904 with its Andaloro/Monks

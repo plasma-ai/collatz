@@ -198,11 +198,12 @@ is P6 on
   content is the application to R1's identity plus the perimeter
   measurement
   ([[research/spine_potential/g1_tower_kill_l527/leads/hankel_window_period_perimeter/_index|the perimeter lead]]).
-  The VW 1991 D-point print is carded unread at
-  [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];
-  its [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
+  The VW 1991 D-point print is carded at
+  [[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
+  claims checked there for Theorem 1 (page 226; proof unread); its
+  [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
   carries the ramp lead's transcription and the zbMATH review's
-  statement, not a reading of the print.
+  statement, each checked clause by clause against the print.
 - The S-unit wall: any instrument whose q-hypothesis implies
   `|q|∞ ≤ 1` (one-big-place: Bézivin, André, Rochev's S-unit line,
   every integer-q print) is unusable on ANY theta ray inside DIV* —

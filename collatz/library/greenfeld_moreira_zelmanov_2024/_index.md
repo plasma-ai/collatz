@@ -36,17 +36,19 @@ alphabet of size f(1).
 
 Be'eri Greenfeld, Carlos Gustavo Moreira and Efim Zelmanov, *On the
 complexity of subshifts and infinite words*, arXiv:2408.03403
-[math.DS]. Two arXiv versions: v1 of 6 August 2024 (19 pages) and v2 of
-23 September 2025 (26 pages), stamped "arXiv:2408.03403v2 [math.DS] 23
-Sep 2025" with the comment "Accepted to the Journal of the European
-Mathematical Society". The journal version, J. Eur. Math. Soc.,
+[math.DS]. Two arXiv versions: v1 of 6 August 2024 (19 pages), stamped
+"arXiv:2408.03403v1 [math.DS] 6 Aug 2024", and v2 of 23 September 2025
+(26 pages), stamped "arXiv:2408.03403v2 [math.DS] 23 Sep 2025" with the
+comment "Accepted to the Journal of the European Mathematical Society".
+The journal version, J. Eur. Math. Soc.,
 published online first 5 January 2026, DOI
 [10.4171/JEMS/1753](https://doi.org/10.4171/JEMS/1753) (Crossref record
 `10.4171/jems/1753`; the EMS Press page gives submission 30 July 2024
 and acceptance 21 September 2025, with no volume or page numbers yet),
 is not held and was not inspected; its numbering is unverified here.
-Both arXiv versions are held: the inspected v2, whose page numbers are
-used below, and v1, compared at the consumed statement. Held as
+Both arXiv versions are held: the inspected v2, the later revision,
+whose page numbers are used below, and v1, compared at the consumed
+statement. Held as
 [greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf):
 570,803 bytes, SHA-256
 `89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5`. Held
@@ -111,9 +113,9 @@ hypotheses hold for f(n) = ⌈2^{√n}⌉, which is non-decreasing, unbounded
 and submultiplicative (√(n + m) ≤ √n + √m and ⌈x⌉⌈y⌉ ≥ ⌈xy⌉ for
 x, y ≥ 1). Cassaigne's paper, the page's primary citation, is carded at
 [[library/cassaigne_2002_intermediate_complexity/_index|Cassaigne (2002)]],
-whose publisher's PDF is held and unread, with Theorem 3 (page 178)
-located on the print and the route's statements of it not checked
-there. The Morse–Hedlund theorem the paper
+whose publisher's PDF is held and claims checked, Theorem 3 (page 178)
+read clause by clause there and the route's statements of it found to
+agree with the print. The Morse–Hedlund theorem the paper
 cites as [20] is carded at
 [[library/morse_hedlund_1938_symbolic_dynamics/_index|Morse–Hedlund (1938)]].
 

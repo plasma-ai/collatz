@@ -1695,7 +1695,8 @@ block form of (T14-PIN)'s identity reproduces exactly. (ii) The aperiodic
 hard core of (CC) is, at rational generality, verbatim the open inclusion of
 **Lagarias's Periodicity Conjecture (1985)**: `Φ^{-1}(Q ∩ Z_2) = Q ∩ Z_2` —
 "no `x ∈ Q_odd` has an aperiodic parity vector" is unsolved; its truth
-implies no divergent trajectories at all. (iii) **Monks–Yazinski (Discrete
+implies the Divergent Trajectories Conjecture for integer trajectories
+(the consequence the print states, page 18). (iii) **Monks–Yazinski (Discrete
 Math. 275 (2004) 219–236, Thm 2.7b, peer-reviewed)**: a divergent `Q_odd`
 trajectory forces `liminf(h/ℓ) >= ln2/ln3` — the `p*` floor's letter-density
 form at rational generality (`(1+p*)/(2+p*) = 1/log2 3` identically).

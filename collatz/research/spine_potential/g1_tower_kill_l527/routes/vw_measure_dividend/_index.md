@@ -48,11 +48,13 @@ explicit printed exponent
 and effective Λ; Väänänen–Wallisser, J. Number Theory 39 (1991)
 225–236 prints a D-point p-adic linear-independence measure at
 rational q under the identical threshold family (Γ(D,0)), via Stihl
-Padé approximants. The 1991 paper is carded unread at
-[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]];
-its [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
+Padé approximants. The 1991 paper is carded at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
+claims checked there for Theorem 1 (page 226; proof unread); its
+[[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page
 carries the ramp lead's `D = 1` transcription and the zbMATH review's
-statement, not a reading of the print. The constant-gap closure and
+statement, each checked clause by clause against the print. The
+constant-gap closure and
 the growing-gap corridor on the ramp lead import only the qualitative
 corollaries.
 Instantiating the printed exponent at the ramp lead's own
@@ -111,8 +113,9 @@ is now held; see the caution closing this paragraph): a day-sized
 refutation-charged derivation audit of Rochev 2010 at w = 2, or a
 page read of the Result. Math. 50 (2007) 141–153 print, held on
 [[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]]
-and unread there (the J. Number Theory 39 (1991) 225–236 scan is
-superseded by the held print).
+and claims checked there for Theorem 1 with (5)–(8) and θ, proof unread
+(the J. Number Theory 39 (1991) 225–236 scan is superseded by the held
+print).
 Import-target repoint, same school, superseding: SV 2007 states
 general K AND general place with the measure included, so the
 obligation points there rather than at VW 1991 (both prints are now
@@ -120,11 +123,13 @@ held on their cards; the Springer wall and the Elsevier wall this
 paragraph once named are down; see the caution closing this
 paragraph); the bridge is a hypothesis-fidelity check against the
 held print, zero new mathematics.
-Fetch status — MET at holding level, the reading still review-level:
-SV 2007 is pinned exactly (O. Sankilampi, K. Väänänen, "On the values
-of Heine series at algebraic points", Result. Math. 50 (2007),
-141–153, DOI 10.1007/s00025-006-0240-2; the publisher's PDF is held
-on its card, unread there, with Theorem 1 located on page 142), and
+Fetch status — MET at holding level, the card's reading at
+claims-checked grade: SV 2007 is pinned exactly (O. Sankilampi, K.
+Väänänen, "On the values of Heine series at algebraic points", Result.
+Math. 50 (2007), 141–153, DOI 10.1007/s00025-006-0240-2; the
+publisher's PDF is held on its card, claims checked there for Theorem 1
+with its window (5), M from (6)–(7), the measure (8) and θ on page 142,
+proof unread), and
 the zbMATH review's transcribed M-formula anchors the triangulation:
 `M = 1/Γ(D,0)` exactly (minimal case `M = φ² = 2.618…`, window
 `φ = 1.618…` covering `ω₂ = L3` — the golden window; two-point/
@@ -132,10 +137,12 @@ derivative/`d = 2`/`n = 1` cases all drop below `L3`, with `M̃ = 17`
 and `M/(M−1) = (√17+1)/4` reproducing the strip-infimum row to the
 digit, and `θ = (M−1)/(1−Mγ)` reproducing the corridor-flagship and
 constant-gap enclosures). The publisher abstract confirms archimedean
-AND p-adic cases with a measure given. Still unread: the printed
-measure EXPONENT — the surcharge bit stays on the derivation-audit
-YES; the held Result. Math. 50, 141–153 print, unread on its card,
-is the one-read confirmation target. Caution from the card: this paragraph
+AND p-adic cases with a measure given. Not redone here against the
+print: the printed measure EXPONENT (the card reads (8) and θ on page
+142 and records where the factor max{1, |V|_v} puts the plus one) — the
+surcharge bit stays on the derivation-audit YES; the held Result. Math.
+50, 141–153 print, claims checked on its card, is the one-read
+confirmation target. Caution from the card: this paragraph
 treats the paper as walled, though the ramp lead transcribed Theorem 1
 at `D = 1` (as
 [[library/vaananen_wallisser_1991_jnt/theorem_1|the card records it]]),
@@ -143,10 +150,10 @@ and that transcription's exponent `θ = 1 + (1+√5)/(2 − γ(3+√5))`
 already contains the "+1" the surcharge question asks about — a
 comparison of records, not a reading of the print. The Elsevier wall
 this paragraph names is down: the 1991 paper's open-archive PDF is held
-on [[library/vaananen_wallisser_1991_jnt/_index|its card]], unread
-there, with Theorem 1 located on page 226 and the printed exponent
-`θ(γ, D)` recorded in the card's digest; this paragraph's YES/NO
-reading was not redone against it.
+on [[library/vaananen_wallisser_1991_jnt/_index|its card]], claims
+checked there for Theorem 1 (page 226; proof unread), with the printed
+exponent `θ(γ, D) = 1 + θ_1989(D, 0, γ)` recorded in the card's digest;
+this paragraph's YES/NO reading was not redone against it.
 
 The fiber-currency path this route carries, end to end: the tape
 form fixes ν(w)-integrality as the single non-positional input
@@ -183,7 +190,8 @@ archimedean height, against the product formula. Scope: a
 derivation-audit verdict on the method family (VW 1991's Stihl–Padé
 proof is one member), not a
 page-image of the Satz — the one-read confirmation target stays
-SV 2007, held on its card and unread there. Companion mechanism
+SV 2007, held on its card and claims checked there (Theorem 1 with
+(5)–(8) and θ, page 142; proof unread). Companion mechanism
 law, machine-checked at the flagship modulus (exact 2-adic Hankel
 valuations `3n²(n+1)/2`; ultrametric
 dividend cashing `|Φ_l(q)|₂ = |q|₂^{φ(l)}`): for two-place-big

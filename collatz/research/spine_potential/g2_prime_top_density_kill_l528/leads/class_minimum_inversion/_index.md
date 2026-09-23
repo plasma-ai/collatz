@@ -27,7 +27,9 @@ beyond its cited ledger rows.
 
 **The design law.** Lagarias 1985 Theorem E — the one published
 carry-cap-at-tame-times composition — caps every element of an admissible
-congruence class EXCEPT its minimum; and a fixed integer germ is
+congruence class of length k ≥ an effectively computable k_0 (no value
+printed; proof sketched) EXCEPT possibly its minimum; and a fixed
+integer germ is
 eventually the minimal representative of every one of its own prefix
 classes (once 2^N > x_r, the least n ≡ x_r mod 2^N is x_r itself). So
 every published per-class Diophantine cap self-excludes exactly on the

@@ -102,5 +102,6 @@ door: that turns the open face's profiles-to-test from empty to a
 censused table.
 [[library/lagarias_weiss_1992_stochastic_models/_index|Lagarias-Weiss
 (1992) is on the stochastic_models shelf beside the Kontorovich-Lagarias
-survey, its scan held and unread for this lead]]; acquire Sinai (2003)
+survey, its scan held and claims checked there for Theorems 2.1-2.4, the
+two-segment passage (p. 239) and Theorem 3.1]]; acquire Sinai (2003)
 if the Wiener-scale calibration is consumed beyond a single constant.

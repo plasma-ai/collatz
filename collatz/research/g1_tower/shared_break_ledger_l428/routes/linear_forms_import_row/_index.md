@@ -39,9 +39,11 @@ These are deliberately source-literal constants, not optimized constants.
 The quotation carrier is Ddamulira–Luca–Rakotomalala, arXiv
 `1707.07229v1`, §2, Theorem 2 (PDF p. 2), carded at
 [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]]
-(claims checked against the carrier only; Matveev's primary is unread in
-the corpus, so whether page 2 reproduces his theorem faithfully is not
-established there).  Its statement is the following.
+(claims checked against the carrier only; Matveev's primary is claims
+checked on its card, printed page 1219, which records the carrier's
+Theorem 2 as a weakened multiplicative restatement of the real case of
+Corollary 2.3 — multiplicative form, 1.4 for e/2, floor 3, integer A_j,
+`eta != 1`, real field).  Its statement is the following.
 Let `L` be a real algebraic number field of degree `d_L`.  Let
 `eta_1, ..., eta_l in L` be different from `0, 1`,
 let `d_1, ..., d_l` be nonzero rational integers, and set

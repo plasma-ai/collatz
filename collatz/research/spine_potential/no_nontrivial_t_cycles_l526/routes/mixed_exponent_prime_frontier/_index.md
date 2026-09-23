@@ -40,7 +40,7 @@ missing uniformity from two effective inputs that ARE on the shelf:
 1. **Two-variable p-adic valuation caps.** For a fixed prime p, the
    two-log linear-forms bounds in the p-adic metric (Bugeaud-Laurent
    1996; the Chim 2025 refinement line — Chim, J. Number Theory 266
-   (2025), [[library/chim_2025_jnt/_index|carded, unread]]) cap
+   (2025), [[library/chim_2025_jnt/_index|carded, claims checked]]) cap
    v_p(2^A - 3^K) by
    C(p) * log A * log K with explicit C(p) polynomial in p and in
    1/log p — effective, and uniform in A and K because only the two

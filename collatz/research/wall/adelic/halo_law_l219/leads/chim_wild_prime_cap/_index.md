@@ -8,7 +8,7 @@ desc: |-
   wild p >= 5 -- the terrain where L219's O2 door holds no law,
   L221's Form C(i) names a factorization black box, and L75's
   smoothness cap names Bugeaud-Laurent's quadratic bound beside
-  Yu's C(p) log B linear one. Held on the Chim card, unread.
+  Yu's C(p) log B linear one. Chim card: claims checked.
   Tier-0 lead material.
 tags: []
 sources: []
@@ -49,7 +49,7 @@ the archimedean window]].
 
 **The published instrument.** Kwok Chi Chim, *Lower bounds for
 linear forms in two p-adic logarithms*
-([[library/chim_2025_jnt/_index|carded, its open-access PDF held, unread]]), Journal
+([[library/chim_2025_jnt/_index|carded, its open-access PDF held, claims checked for Theorem 2.1]]), Journal
 of Number Theory 266 (2025), 295-349, doi 10.1016/j.jnt.2024.07.012,
 bounds exactly the object these windows name: v_p(alpha1^{b1} - alpha2^{b2})
 for fixed algebraic alpha1, alpha2, with explicit constants of
@@ -79,7 +79,8 @@ constants-grade sharpening in the specialized two-logarithm genre,
 Bugeaud-Laurent's, reaching the log B dependence Yu's general bound
 already prints. The copy is held:
 [[library/chim_2025_jnt/_index|the linear-forms shelf's Chim card holds
-the publisher's open-access PDF, unread beyond its first pages]]; its
+the publisher's open-access PDF, claims checked for Theorem 2.1, pages
+298–299]]; its
 abstract (page 295) and introduction (page 297) state the log B
 dependence in place of the (log B)^2 of Bugeaud-Laurent, and its main
 statement is Theorem 2.1 (page 298), located there and not read for

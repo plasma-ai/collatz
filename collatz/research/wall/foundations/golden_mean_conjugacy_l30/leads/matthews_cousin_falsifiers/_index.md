@@ -8,8 +8,8 @@ desc: |
   divergent F_q[x] trajectories whose regular behavior violates
   the expected uniformity) -- a theorem-grade falsifier of
   a.e.-to-pointwise transfer, sharper than the conjectural 5x+1
-  display. Both papers are held on their cards (Matthews-Leigh
-  unread).
+  display. Both papers are held on their cards (both claims
+  checked).
 tags: []
 sources: []
 status: open
@@ -93,8 +93,9 @@ ergodicity on
 bibliography that pins the entries above, and the Matthews-Leigh
 paper on
 [[library/matthews_leigh_1987_generalized_syracuse_fqx/_index|its
-card]] (publisher's open-archive PDF, unread there; the divergent
-trajectories are its Examples 1 and 2, pages 275-278); Leigh's Acta
+card]] (publisher's open-archive PDF, claims checked there on pages
+274-278, proofs unverified; the divergent trajectories are its Examples
+1 and 2, pages 275-278); Leigh's Acta
 Arithmetica 46 (1986) paper is not held.
 
 **Upgrade condition.** Verify the two Matthews sources at corpus

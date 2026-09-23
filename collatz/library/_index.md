@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-22T21:30:44Z
+updated: 2026-09-23T00:09:29Z
 ---
 
 # library
@@ -48,12 +48,14 @@ combinatorics-on-words generalizations.
 k-automatic and k-regular sequences, morphic words, and their closure and
 decidability theory.
 
-[[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/]]: Amou–Matala-aho–Väänänen (2007), Acta Arith. 127: Siegel–Shidlovskii
-theory for q-difference equations, whose Theorem 5.1 the L527 and L601
-q-difference leads name as the located candidate for a p-adic
-linear-independence window on Tschakaloff values and record, from their
-own opening of the print, as too narrow for the window they need.
-Publisher PDF held (CC-BY download); unread for this card.
+[[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/]]: Amou–Matala-aho–Väänänen (2007), Acta Arith. 127: q-analogues of
+Shidlovskii's and the Chudnovskys' lemmas, and a linear independence
+measure (Theorem 5.1) for values, at any place v with ‖q‖_v < 1, of the
+solution of z^s y(qz) = a(z)Cy(z) + b(z) under the window
+−B(ρ₀)/A(ρ₀) < λ ≤ −1; Corollary 5.2 covers Tschakaloff-type q-series,
+whose window the L527 leads compute as too narrow for their 2-adic
+exponent. PDF held; Theorem 5.1 and Corollaries 5.1–5.2 claims checked,
+proofs unread.
 
 [[library/anashin_2006_ergodic_transformations_padic/_index|anashin_2006_ergodic_transformations_padic/]]: Anashin (2006): explicit criteria for measure preservation and ergodicity of
 1-Lipschitz transformations of Z_p, in Mahler and van der Put coordinates.
@@ -95,7 +97,7 @@ within-component normal form. Nothing else in the book is carded.
 [[library/banerji_1996_some_properties_3n1_function/_index|banerji_1996_some_properties_3n1_function/]]: Ranan B. Banerji (1996), Cybernetics and Systems 27, 473–486: the 3n+1
 function on binary and ternary representations; the odd-to-odd map g
 and its inverse g^{-1}(3k+1) = 4k+1 (k even), g^{-1}(3k+2) = 2k+1 (k
-odd; page 480), Propositions 1–3 (page 479; 1 misprinted, 2 a
+odd; page 480), Propositions 1–3 (page 479; 1 misstated, 2 a
 conjecture), the ternary automaton for g^{-1} (Figure 3), the
 conjecture that g^{-1}-chains end in a multiple of 3, and Theorem 1
 (page 483); the backward walk L564's leads cite. PDF held; claims
@@ -157,7 +159,9 @@ and real shift gamma, via the three distance theorem; Corollary 1 gives
 
 [[library/berg_meinardus_1994_functional_equations/_index|berg_meinardus_1994_functional_equations/]]: Berg–Meinardus (1994): forward-orbit generating functions and the linear
 functional equations equivalent to the Collatz conjecture. Publisher's
-PDF held; unread.
+PDF held; the map t, Lemma 5, the series (13), (14) and (20), Theorems
+2–5 and Conjectures 1–3 claims checked on the page images; no proof
+read.
 
 [[library/bernstein_1994_noniterative_2adic/_index|bernstein_1994_noniterative_2adic/]]: Bernstein (1994): the 3N+1 conjecture restated non-iteratively as Z^+
 contained in Phi((1/3)Z), via the 2-adic permutation Phi.
@@ -418,8 +422,8 @@ edition for the structure theorem (Théorème 31) that Bell–Coons–Rowland
 restate as their Theorem 3. Unread.
 
 [[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|dupain_sos_1980_one_sided_discrepancy_boundedness/]]: Dupain–Sós (1980), Acta Arith. 37, 363–374: when the discrepancy
-function Δ_N([a, b); α) of the sequence {nα}, bounded in N only for
-b − a = {kα} with k a nonzero integer by Hecke and Kesten, is
+function Δ_N([a, b); α) of the sequence {nα}, bounded in N exactly
+for b − a = {kα} with k a nonzero integer by Hecke and Kesten, is
 nevertheless bounded from one side; Theorems A and B (page 364) treat
 Δ_N([0, β); α). The second half of the Kesten/Dupain–Sós machinery
 L527's walled Kesten-timetable door names. Journal scan held (landscape
@@ -673,7 +677,7 @@ predict from what they prove.
 every residue class a mod p^n with p not dividing a and n >= 1 is a
 sufficient set (every orbit meets an orbit from the class), of density
 p^{-n}; the closing remark announces 1 mod 4 and a density-zero set
-without proof. JSTOR's PDF held, claims checked; the consumers' "a a
+without proof. JSTOR's PDF held, claims checked; Chamberland's "a a
 primitive root" and Lagarias's "modulo p" differ from the print.
 
 [[library/korobov_1972_sbornik/_index|korobov_1972_sbornik/]]: Korobov (1972): the count of a digit block in the first P positions of
@@ -740,11 +744,11 @@ applications remain unchecked.
 
 [[library/levin_2019_gcd_vojta_blowups/_index|levin_2019_gcd_vojta_blowups/]]: Aaron Levin, *Greatest common divisors and Vojta's conjecture for blowups of
 algebraic tori*, Invent. Math. 215 (2019) 493-533 (doi
-10.1007/s00222-018-0831-z). Log gcd of two fixed coprime polynomials in n
-variables at points of a finitely generated subgroup of G_m^n is below ε
-times the height off finitely many translates of proper subgroups;
-unconditional cases of Vojta's conjecture for toric blowups; large gcds of
-terms of two simple recurrences classified. PDF held; claims checked.
+10.1007/s00222-018-0831-z). Log gcd of two fixed coprime polynomials, not
+both zero at the origin, at points of a finitely generated subgroup of G_m^n
+is below ε times the height off finitely many translates of proper
+subgroups; unconditional cases of Vojta's conjecture for toric blowups;
+large gcds of terms of two simple recurrences classified. Claims checked.
 
 [[library/levin_peres_wilmer_2009_markov_chains_mixing_times/_index|levin_peres_wilmer_2009_markov_chains_mixing_times/]]: Levin, Peres, and Wilmer: finite Markov chains, coupling, and mixing; first-edition source.
 
@@ -980,14 +984,14 @@ L372's P2 citation audit and L526's mixed-exponent quantifier wall for
 its fixed-n dependence. Journal scan held (no text layer); Corollary
 claims checked, proof not read.
 
-[[library/shparlinski_2014_exponential_functions_prime_power/_index|shparlinski_2014_exponential_functions_prime_power/]]: I. E. Shparlinski (2014), J. Number Theory 143, 224–231: for fixed p
-and g coprime to p, upper bounds on the number of m in an
-interval of length M with a g^m in an interval of length N modulo
-q = p^α, (MN)^{1/3+o(1)} for MN < q^{3/2} (Theorem 1, page 226) and
-M^{1−γ/(4η²)} log N, M^η = N (Theorem 2), from Korobov's 1972 bounds,
-applied to the exponential pseudorandom generator; the prime-power
-paper L528's korobov_repetend_reformulation route reconstructed.
-Open-archive PDF held; unread.
+[[library/shparlinski_2014_exponential_functions_prime_power/_index|shparlinski_2014_exponential_functions_prime_power/]]: Shparlinski (2014), J. Number Theory 143, 224–231: for fixed p and g
+coprime to p, upper bounds on the number of m in a length-M interval
+with a g^m in a length-N interval mod q = p^α, (MN)^{1/3+o(1)} for
+MN < q^{3/2} (Theorem 1, page 226) and M^{1−γ/(4η²)} log N, M^η = N
+(Theorem 2), from Korobov's 1972 bounds, applied to the exponential
+pseudorandom generator; reconstructed by L528's
+korobov_repetend_reformulation route. PDF held; Theorems 1–4 and
+Corollary 5 claims checked; proofs unread.
 
 [[library/simons_2005_no_two_cycles/_index|simons_2005_no_two_cycles/]]: Historical two-cycle exclusion preceding the general m-cycle literature.
 
@@ -1041,14 +1045,14 @@ variables mod 3^n.
 
 [[library/touchette_2009_large_deviation_statistical_mechanics/_index|touchette_2009_large_deviation_statistical_mechanics/]]: Touchette: a large-deviation reading route, with explicit cautions on the Markov-chain discussion.
 
-[[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|tschakaloff_1919_arithmetic_properties_theta_series/]]: Tschakaloff (1919), Math. Ann. 80, 62–74: irrationality of the values
-of Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's T_a(x), at nonzero
-rational x for rational a = s/r with |s| > |r|^{(3+√5)/2} (Satz I,
-page 63), by a Hermite-type method whose optimized window (13)–(14),
-page 71, is the golden window γ < (3−√5)/2 the L601 and L527
-q-difference leads cite via Zudilin (2005). Göttingen scan held (page
-images); claims checked for Satz I, Satz II and the window; proof
-read, not verified.
+[[library/tschakaloff_1919_arithmetic_properties_theta_series/_index|tschakaloff_1919_arithmetic_properties_theta_series/]]: Tschakaloff (1919), Math. Ann. 80, 62–74: irrationality of
+Φ(x, a) = Σ x^ν a^{−ν(ν−1)/2}, the corpus's T_q(z) with q = a, z = x,
+at nonzero rational x for rational a = s/r with |s| > |r|^{(3+√5)/2}
+(Satz I, page 63), by a Hermite-type method whose optimized window
+(13)–(14), page 71, is the golden window γ < (3−√5)/2 the L601 and
+L527 q-difference leads cite via Zudilin (2005). Göttingen scan held
+(page images); claims checked for Satz I, Satz II and the window;
+proof read, not verified.
 
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|vaananen_2009_arithmetic_properties_qseries/]]: Väänänen (2009): a thirteen-page survey of irrationality, linear
 independence and transcendence results for values of q-series
@@ -1145,19 +1149,19 @@ and Ψ; named only as a series member, by four cards, the linear-forms
 shelf and one L528 route. Publisher's PDF held; claims checked, no
 proof read.
 
-[[library/yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89: the second paper of the p-adic
-logarithmic forms and group varieties series, refining the 1998 part I;
-its first page displays, as a consequence of Theorem 1, an explicit upper
-bound for ord_p of alpha_1^b_1 ... alpha_n^b_n - 1 in terms of n, d, e_p,
-f_p, p, the h_j and log B. Named only as a member of the series, by the
-Yu (2007) card and one L528 route. Journal PDF held (free download);
-unread.
+[[library/yu_1999_padic_logarithmic_forms_ii/_index|yu_1999_padic_logarithmic_forms_ii/]]: Kunrui Yu (1999), Acta Arith. 89, 337–378: part II of the p-adic
+logarithmic forms and group varieties series, refining the 1998 part I.
+Theorem 1 (pages 338–339) bounds ord_𝔭 Ξ, Ξ = α_1^{b_1} ⋯ α_n^{b_n} − 1
+≠ 0, by C(n, d, 𝔭) h′(α_1) ⋯ h′(α_n) log B under (1.2) and (1.9) with
+the constant (1.10), which page 339 says lets part I's n^{n−1} become
+c_𝔭^{n−1}; Theorem 2 (page 339) is the δ-form. Named only as a series
+member. Journal PDF held; claims checked, no proof read.
 
 [[library/yu_2007_padic_logarithmic_forms_iii/_index|yu_2007_padic_logarithmic_forms_iii/]]: Kunrui Yu (2007), Forum Math. 19, part III of the p-adic logarithmic
 forms series. The Main Theorem (page 190) bounds the 𝔭-adic order of
 α_1^{b_1} ⋯ α_n^{b_n} − 1 by C(n, d, 𝔭) h_0(α_1) ⋯ h_0(α_n) h(Ξ) under
-the field condition (1.5); its first consequence drops that condition
-and reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
+(1.5) and other hypotheses; its first consequence drops (1.5) and
+reads n C_0(n, d, 𝔭) h_1 ⋯ h_n log B, with n C_0 = 1.5315e11 at
 (n, d, p) = (2, 1, 2), one route's figure. Named on three routes.
 Publisher's PDF held; claims checked for Section 1 and Theorems I–II;
 proofs unread.

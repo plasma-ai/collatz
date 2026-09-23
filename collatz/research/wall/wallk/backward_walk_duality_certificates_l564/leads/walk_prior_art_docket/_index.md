@@ -71,11 +71,11 @@ monotonicity. The one still-owed check is **Wirsching DM148**
 ("small sequences", the fiber counts, the feasible-vector residue
 lemma): the paper is now held on
 [[library/wirsching_1996_predecessor_sets_combinatorial_structure/_index|the
-Wirsching (1996) card]] (publisher's open-archive PDF, unread there;
-its small-sequences section is Section 2, pages 272–277, with Theorem
-2.4 on page 276), paywalled when this docket was written, with only
-its abstract and the bibliography-1 annotation of the 1998 book read;
-the check itself is still owed.
+Wirsching (1996) card]] (publisher's open-archive PDF, claims checked
+there; its small-sequences section is Section 2, pages 272–278, with
+Theorem 2.4 on page 276), with only its abstract and the bibliography-1
+annotation of the 1998 book read for this docket; the check itself is
+still owed.
 
 **The one direct hit: the walk map is published.** Banerji, "Some
 properties of the 3n+1 function", Cybernetics and Systems 27 (1996)
@@ -91,9 +91,12 @@ the correction is folded into the neighboring
 lead, whose survival-census identity, basin framing, and equivalence
 packaging remain unfound in print. Banerji's primary text is held on
 [[library/banerji_1996_some_properties_3n1_function/_index|its card]],
-unread there, and stays UNVERIFIED-AT-SOURCE: nothing here asserts what
-the paper PROVES, and any use beyond conjecture priority needs a read of
-the paper itself.
+claims checked there (pages 473–483): the walk map is the page-480
+residue formulas, the death conjecture the unlabelled page-483
+parenthetical hedged "perhaps all", and the print proves neither it nor
+the automaton claim (page 482 offers no theorem for it); nothing here
+asserts what the paper PROVES beyond that record, and any use beyond
+conjecture priority needs a proof-level read of the paper itself.
 
 **Citation obligations minted.** Any future filing that touches (i) the
 walk system cites Banerji 1996; (ii) the minima growth law cites
@@ -110,8 +113,9 @@ Bernstein–Lagarias sentence that their results "are not related to the
 3x+1 Conjecture in any immediate way" is a quotable fence for
 weighing conjugacy-flavored attacks.
 
-**What would sharpen it.** A read of the Banerji primary, held on its
-card and unread there; the Wirsching DM148 check on the held copy (the
+**What would sharpen it.** A proof-level read of the Banerji primary,
+held on its card and claims checked there (pages 473–483); the
+Wirsching DM148 check on the held copy (the
 one completeness-neighbor check still owed above); and source
 confirmation of the far-side attribution details carried at hedge
 (Crandall 1978's endpoint-1 display — cite no theorem number until read

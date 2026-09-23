@@ -39,16 +39,18 @@ moduli of its powers stay bounded, wild when they grow without
 bound. S. Kohl, "Wildness of iteration of certain residue-class-wise
 affine mappings", Advances in Applied Mathematics 39 (2007), no. 3,
 322-328, doi:10.1016/j.aam.2006.08.003, proves wildness -- unbounded
-power-moduli -- for classes of Collatz-like rcwa mappings, and the
+power-moduli -- for every surjective, non-injective rcwa mapping
+(Theorem 2.9), the Collatz mapping among them, and the
 surrounding RCWA structure theory supplies tameness criteria and a
 structure theory of tame rcwa mappings and groups. Tier-0 context
 throughout: the dichotomy and the wildness theorems are read from
 literature outside this tree, nothing below rests on them as
 verification, and the paper is held on
 [[library/kohl_2007_wildness_residue_class_wise_affine/_index|the
-Kohl (2007) card]], unread there beyond its first pages, with its
-wildness criterion Theorem 2.9 (page 326) and its examples Table 1
-(page 327) located and not checked for this lead.
+Kohl (2007) card]], claims checked there: Conjecture 1.1, Definitions
+1.2-1.3, Example 1.4, its wildness criterion Theorem 2.9 (page 326) and
+its table of examples, Table 1 (page 327), read clause by clause on the
+page images.
 
 **Where it meets the corpus.** The corpus's fixed-modulus kills have
 pushed every surviving certificate into the growing-modulus regime
@@ -93,8 +95,9 @@ language above is read off the live pages.
 
 **Upgrade condition.** Import the tame/wild definitions in-tree as
 corpus material and verify the exact statements of Kohl 2007's
-wildness theorems (Theorem 2.9 and Table 1, pages 326–327) against
-the held copy; then test whether tameness criteria decide any of
+wildness theorem (Theorem 2.9, page 326) and its table of examples
+(Table 1, page 327; six classifications stated without proof) against
+the held copy -- done on the card at claims-checked grade; then test whether tameness criteria decide any of
 L140's undecided boundary shapes -- uncapped v_2 keys, unbounded
 secondaries. The cheap kill is a mismatch of object classes: an
 rcwa mapping is a self-map of Z whose modulus grows in the ITERATE,

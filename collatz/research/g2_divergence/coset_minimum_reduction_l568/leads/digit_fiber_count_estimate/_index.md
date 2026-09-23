@@ -152,8 +152,8 @@ Maynard entry and, since its filing, the Erdos–Mauduit–Sarkozy paper:
 Erdos–Mauduit–Sarkozy, *On arithmetic properties of integers with
 missing digits I: distribution in residue classes* (1998), held on
 [[library/erdos_mauduit_sarkozy_1998_missing_digits_residue_classes/_index|its
-card]] (publisher's open-archive PDF, unread there; Theorem 1 on page
-102) — the foundational missing-digit equidistribution result;
+card]] (publisher's open-archive PDF, claims checked there for Theorems
+1–5; Theorem 1 on page 102) — the foundational missing-digit equidistribution result;
 *Arithmetic progressions with restricted digits* (arXiv:1809.02430);
 *Distribution of integers with digit restrictions via Markov chains*
 (arXiv:2411.07418) — Markov-chain rather than Fourier conditions,
@@ -174,9 +174,10 @@ residue-class theorem.
 reading — statements checked at source, none consumed).** None of
 the four named sources states a theorem whose hypotheses contain the
 fiber count; two failures recur — modulus-coprime-to-base, and
-unit-uniformity. Per source: EMS 1998 requires `gcd(a, g(g−1)) = 1`
-(dead at base-power moduli), a global restricted alphabet (one
-symbol left in base 2), and a digits→∞ error term. The
+unit-uniformity. Per source: EMS 1998 requires `gcd(m, g(g−1)) = 1` on the modulus
+`m` (dead at base-power moduli), a global restricted alphabet in a
+base `g ≥ 3` with `gcd(d_2, …, d_t) = 1` (base 2, where one symbol
+would be left, is outside the theorem), and a digits→∞ error term. The
 restricted-digit AP paper (arXiv:1809.02430) proves an extremal
 AP-run length, not a count; its digit-deletion descent and its
 `λΔ = μb^{k+1}` resonance wall are the toy forms of this lead's

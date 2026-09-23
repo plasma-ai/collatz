@@ -92,9 +92,10 @@ a, b) is the only printed genre found that is simultaneously
 per-sequence (eventually-always, deterministic) and about 2–3
 multiplicative anti-correlation, with the sign consumed as the S-unit
 inhomogeneity — the genre sees the sign-site, which is why it is the
-right shape. The gap, exactly: BCZ and its moving-target descendants
-(Levin; Grieve–Wang, TAMS) require fixed bases with one shared
-exponent or slowly-moving targets (target height = o(argument
+right shape. The gap, exactly: BCZ and its descendants (Levin, whose Theorem 1.1,
+p. 494, fixes f and g and varies u in a finitely generated Gamma of any
+rank; Grieve–Wang, TAMS, with moving targets) require fixed bases with
+one shared exponent or slowly-moving targets (target height = o(argument
 height)); here the "target" is the chain's own mantissa, fully
 coupled, and the demanded valuation is a POSITIVE FRACTION of the
 state's height — in increments along carried g = 1 stretches the

@@ -866,9 +866,10 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
    *A Note on the 3x+1 Problem*, Amer. Math. Monthly 94 (1987), 771--772
    (card claims checked)]],
    prove sufficiency of classes \(a\pmod{p^n}\) when \(p\) is an odd prime
-   and \(a\) is a primitive root modulo \(p^2\); these have density \(p^{-n}\),
-   arbitrarily small. A later survey records an announced density-zero set
-   without supplied details, so it is not counted as a published theorem.
+   with \(2\) a primitive root modulo \(p^2\) and \(p\nmid a\); these have
+   density \(p^{-n}\), arbitrarily small. A later survey records an announced
+   density-zero set without supplied details, so it is not counted as a
+   published theorem.
    Their hypothesis is orbit-shaped: proving convergence on a set whose
    orbits merge with all others suffices. \(K^{\mathrm s}\) instead has no
    restricted-orbit premise and speaks only about conductor residues and
@@ -905,7 +906,7 @@ the particular cyclic-spread/digit-window pair; no priority claim is made.
 
 5. **Berg--Meinardus functional equations.** [[library/berg_meinardus_1994_functional_equations/_index|Berg and Meinardus,
    *Functional Equations Connected with the Collatz Problem*, Results Math.
-   25 (1994), 1--12 (card unread)]],
+   25 (1994), 1--12 (card claims checked)]],
    give two exact analytic equivalents involving forward
    generating functions and a linear functional equation; their follow-up
    develops the same frame. Meinardus's Dirichlet-series version states an

@@ -68,8 +68,9 @@ display (3), with x_n = 0 when m_n is even and x_n = 1 when it is odd, so x_0
 is the parity of m itself. A finite 0-1 vector is called a "diadic sequence"
 (page 43). Page 43 notes that the all-zero sequence belongs to m = 0 alone,
 that the parity sequence of m ends in the repeating tail 1, 0, 1, 0, ...
-exactly when some iterate equals 1, and states the conjecture that every
-m ≥ 1 has an iterate equal to 1, which the paper leaves open.
+exactly when some iterate equals 1, and recasts the page-42 conjecture that
+every m ≥ 1 has an iterate equal to 1 as the statement that every nonzero
+parity sequence ends in that tail; the paper leaves it open.
 
 **Theorem 1 (page 43) and its Corollary (page 44).** For every N ≥ 1 and
 every 0-1 vector (x_0, ..., x_{N−1}), exactly one integer m with
@@ -115,16 +116,19 @@ Corollary identifies the positive integers m ≤ 2^N with the length-N vectors.
 An even step halves the iterate; an odd step from m_n = 2Q + 1 > 1 multiplies
 it by (3Q+2)/(2Q+1) ≤ 5/3. A vector whose number X of ones satisfies X/N < L,
 with L = log 2/log(10/3) (display (7) and the definitions after display (5),
-page 44), forces (1/2)^{N−X} (5/3)^X < 1, so an integer carrying such a
-vector that has not reached 1 within N steps has m_N < m, and one that has
-reached 1 has also dipped below m unless m = 1. Chebyshev's inequality (the
-paper's Ref. 1, Uspensky 1937, p. 209) bounds the share of vectors with
-|X/N − 1/2| ≥ ε = L − 1/2 by 1/(4ε²N), display (6), which gives
-A(2^N)/2^N → 1, display (9); displays (10)–(12) interpolate between
-consecutive powers of two. The threshold the paper actually uses is
-L = log 2/log(10/3) ≈ 0.5757, the cutoff that the crude bound 5/3 yields; the
-sharper log 2/log 3 ≈ 0.6309 that a 3/2 multiplier would give does not appear
-in the paper.
+page 44), forces (1/2)^{N−X} (5/3)^X < 1. Page 45 splits the positive
+integers up to 2^N carrying such a vector, other than m = 1, into two cases:
+those whose iterates m_0, ..., m_{N−1} all exceed 1 have m_N < m by the ratio
+bounds, and the rest have some m_n = 1 < m with n ≤ N − 1. The share of
+vectors with |X/N − 1/2| ≥ ε = L − 1/2 is at most 1/(4ε²N), display (6). The
+print derives display (6) from a probability inequality it does not name,
+citing only its Ref. 1 (Uspensky 1937, p. 209); the bound is Chebyshev's
+inequality for the number of ones in a uniformly random 0-1 vector, an
+identification made here. Display (6) gives A(2^N)/2^N → 1, display (9);
+displays (10)–(12) interpolate between consecutive powers of two. The
+threshold the paper actually uses is L = log 2/log(10/3) ≈ 0.5757, the cutoff
+that the crude bound 5/3 yields; the sharper log 2/log 3 ≈ 0.6309 that a 3/2
+multiplier would give does not appear in the paper.
 
 **Corpus uses.** Two statements are consumed, each at statement level and
 none as a proof dependency.

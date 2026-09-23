@@ -49,16 +49,17 @@ on page 791: T(a) = (3a + 1)/2 for odd a and a/2 for even a on the positive
 integers, with the conjecture that every trajectory reaches the cycle
 (1, 2). On page 792 θ(x) is the number of u ≤ x whose trajectory reaches 1,
 and Crandall's earlier bound θ(x) > c x^r is recalled with r about 0.05.
-Theorem 1 (page 795) states θ(x) > c_2 x^{3/7} for a positive constant c_2;
-the statement names no range of x and no value of c_2. The introduction
-(page 792) says the proof gives more: for every v ≡ 1 or 2 (mod 3) that lies
-on no cycle and every x ≥ 1, the number of n ≤ vx whose trajectory hits v
-is at least c_0 x^{3/7}, with c_0 a positive constant independent of v. The
-proof (page 795) records the exponent log_2 λ ≈ 0.436, where λ ≈ 1.3534 is
-the largest root of 1 = λ^{−6} + λ^{α−5} + λ^{α−4} with α = log_2 3, and
-weakens it to the round 3/7 ≈ 0.4286; the root and its logarithm recompute
-as printed, which checks two printed numbers and not the induction that
-produces them.
+Theorem 1 (page 795) states θ(x) > c_2 x^{3/7} for a constant c_2 the
+statement does not describe: it names no range of x and no value or sign
+of c_2. The introduction (page 792) says the proof gives more: for every
+v ≡ 1 or 2 (mod 3) that lies on no cycle and every x ≥ 1, the number of
+n ≤ vx that reach v at some step k ≥ 1 (v itself is not counted, whereas
+θ's definition allows k = 0) is at least c_0 x^{3/7}, with c_0 a positive
+constant independent of v. The proof (page 795) records the exponent
+log_2 λ ≈ 0.436, λ ≈ 1.3534 being the greatest root of the equation
+1 = λ^{−6} + λ^{α−5} + λ^{α−4} in which α = log_2 3, and weakens it to the
+round 3/7 ≈ 0.4286; the root and its logarithm recompute as printed, which
+checks two printed numbers and not the induction that produces them.
 
 **Objects and conventions (pages 792–793).** G is the directed graph on the
 positive integers with an edge from T(v) to v; G(v, x) is the set of n whose
@@ -109,19 +110,20 @@ m ∈ R_n^2, derives F_n(y) ≥ F_n(y − 2) + (1/3) F_{n−1}(y + α − 2) +
 root, and expects, without proof, exponents r_n → 1 as n → ∞.
 
 **Descendants.** What follows was located in the held descendants' text
-layers, not read on their page images here. Each lists this paper among
-its references — reference 5 of
+layers and, apart from Part II's page-434 sentence on the splitting rule,
+not read on their page images here. Each lists this paper among its
+references — reference 5 of
 [[library/applegate_lagarias_1995_density_bounds_1/_index|Applegate–Lagarias
 I]], reference 3 of
 [[library/applegate_lagarias_1995_density_bounds_2/_index|Applegate–Lagarias
 II]] and reference [4] of
 [[library/krasikov_lagarias_2003_bounds_difference_inequalities/_index|Krasikov–Lagarias
 2003]]. Part II builds its level-k systems on Lemma 4's inequalities, says
-that its k = 2 splitting rule, which reproduces λ = 1.3534, is the one this
-paper's proof uses, and names the page-796 expectation Krasikov's
-conjecture; the 2003 paper restates the system as its Proposition 2.1, and
-its card records the x^0.84 bound. Only those descendants enter the proof
-chain, at
+that its k = 2 splitting rule, which reproduces λ = 1.3534, agrees with the
+rule this paper implicitly used (its page 434), and names the page-796
+expectation Krasikov's conjecture; the 2003 paper restates the system as
+its Proposition 2.1, and its card records the x^0.84 bound. Only those
+descendants enter the proof chain, at
 [[theory/g2_divergence/b1/L83_asymptotic_size_floor/_index|L83's asymptotic
 size floor]]; no claim card consumes this paper.
 
@@ -137,16 +139,14 @@ That card consumes no statement of this paper.
 [[research/wall/wallk/mirror_calculus_package_l563/routes/published_rebase_imports/_index|L563's
 published_rebase_imports route]] (tier-0 research) names "Krasikov's mod-9
 trichotomy" as the published home of its forced peel's letter-forcing law
-and cites "Krasikov (7)", beside Wirsching's DCDS display (1.3), as the
-published local rule behind L564(1)'s duality. The trichotomy agrees with
-the print: it is the split R_n^2 = Q_n^2 ∪ Q_n^5 ∪ Q_n^8 with U_2, U_3, U_4
-and Lemma 1 on page 793. The display number does not: this print numbers
-its displays (1.1) and (2.1)–(2.5) and has no display (7); the local rule
-of the inverse map is display (2.1) on page 792, refined into the
-unnumbered operators U_1–U_4 on page 793. The route does not link this card
-and names no year, so which Krasikov text its "(7)" points to is not
-settled here; the route is unchanged. On
-[[library/collatz_analytic|the analytic shelf]] the card is a bare link
+and cites display (2.1) of this paper, beside Wirsching's DCDS display
+(1.3), as the published local rule behind L564(1)'s duality. Both agree
+with the print: the trichotomy is the split R_n^2 = Q_n^2 ∪ Q_n^5 ∪ Q_n^8
+with U_2, U_3, U_4 and Lemma 1 on page 793, and the local rule of the
+inverse map is display (2.1) on page 792, refined into the unnumbered
+operators U_1–U_4 on page 793 (the print numbers its displays (1.1) and
+(2.1)–(2.5) only). On
+[[library/collatz_analytic|the analytic shelf]] the card carries a digest
 row. No other page names the paper.
 
 **Read status: claims checked** for the statements consumed or framed

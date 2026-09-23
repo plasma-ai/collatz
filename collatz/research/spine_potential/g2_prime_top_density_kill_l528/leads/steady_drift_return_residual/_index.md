@@ -62,9 +62,9 @@ additionally uses the weld's (a)⟺(b) at its own candidate rung. Lemma TQ
 and THEOREM QP (§7b) consume the carry lead's THEOREM U at its tier-0
 candidate standing — load-bearing, not informs-only — together with the
 confinement lead's I.5/(0.1); their published confirmation
-(Väänänen–Wallisser 1991, carded unread at
-[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]])
-is recorded as prior art at the standing the
+(Väänänen–Wallisser 1991, carded at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
+claims checked there for Theorem 1) is recorded as prior art at the standing the
 L527-side ramp lead records for it. The all-QP collision placement
 additionally consumes collision-face PB3 at its tier-0 candidate standing.
 TP and TW consume section 7b plus the literal block ledger. PH is an
@@ -1302,11 +1302,11 @@ the ramp lead's evidence assets). The
 primary-read on the ramp lead:
 Väänänen–Wallisser, [*A linear independence measure for certain p-adic
 numbers*](https://doi.org/10.1016/0022-314X(91)90045-D), J. Number Theory 39
-(1991) 225–236, Theorem 1 at `D = 1` (carded unread at
+(1991) 225–236, Theorem 1 at `D = 1` (carded at
 [[library/vaananen_wallisser_1991_jnt/theorem_1|the card's Theorem 1 page]],
 which carries the ramp lead's transcription and the zbMATH review's
-statement; numbering, pages, constants and proof are unchecked against
-the print), as
+statement; numbering, page and constants are checked against page 226
+of the print on the card, the proof unread), as
 transcribed on the ramp lead — `q = s/r = 128/243`, `(s,r) = 1`, `r > 0`,
 `|s| > 1`, `2 | s`, `f(z) = Σ q^{n(n−1)/2} z^n = T(z)`, window
 `γ = 1 + log|s|₂/log max{|s|, r} = 1 − 7/(5·log₂3) = 0.1167… <

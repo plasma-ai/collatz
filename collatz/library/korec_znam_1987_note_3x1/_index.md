@@ -6,7 +6,7 @@ desc: |
   every residue class a mod p^n with p not dividing a and n >= 1 is a
   sufficient set (every orbit meets an orbit from the class), of density
   p^{-n}; the closing remark announces 1 mod 4 and a density-zero set
-  without proof. JSTOR's PDF held, claims checked; the consumers' "a a
+  without proof. JSTOR's PDF held, claims checked; Chamberland's "a a
   primitive root" and Lagarias's "modulo p" differ from the print.
 tags: []
 sources: []
@@ -70,9 +70,9 @@ be an odd prime such that 2 is a primitive root modulo p²" (page 772): the
 condition constrains 2, not a, and a is only required to be prime to p.
 The page adds that checking the conjecture on such a class settles it for
 all positive integers, that the class has arbitrarily small asymptotic
-density (p^{-n}, the natural density of a residue class modulo pⁿ), and
-that p = 3, 5, 11, 13, 19, 29 are examples of primes meeting the
-hypothesis. The proof (page 772) fixes x, takes an iterate u = f^j(x) not
+density (the print gives no value; a class modulo pⁿ has natural density
+p^{-n}), and that p = 3, 5, 11, 13, 19, 29 are examples of primes meeting
+the hypothesis. The proof (page 772) fixes x, takes an iterate u = f^j(x) not
 divisible by p (j = 0 when p does not divide x; otherwise x = (2b − 1) p
 2^{m−1} and u = f^m(x) = 6bp − 3p + 1, the print reusing the letter n for
 this exponent), and solves a ≡ 2^i u (mod pⁿ) with 2^i u ≥ a, which the
@@ -111,14 +111,13 @@ its earlier record of sufficient sets. No claim consumes it.
 
 The consumers' transcriptions against the print: the anchor lead (its
 Section 8) and the integrality lead (its Section 10, item 1) each state
-the result for classes a (mod pⁿ) with a a primitive root modulo p²,
-Chamberland's form; the print puts the primitive-root condition on 2 and
-asks of a only that p not divide it. The two records differ in that
-clause, and this card records the print. The integrality lead's sentence
-that a later survey records an announced density-zero set without details
-agrees with the print's Remark and with Chamberland's report of it; the
-anchor lead's "arbitrarily small positive density" and the integrality
-lead's density p^{-n} agree with page 772. The coset lead (its Section 8)
+the result for classes a (mod pⁿ) with 2 a primitive root modulo p² and p
+not dividing a, the print's form. The integrality lead's sentence that a
+later survey records an announced density-zero set without details agrees
+with the print's Remark and with Chamberland's report of it; the anchor
+lead's "arbitrarily small positive density" and the integrality lead's
+density p^{-n} agree with page 772's density sentence, p^{-n} being the
+class's density rather than a printed figure. The coset lead (its Section 8)
 transcribes no hypothesis: it names the residue results as subsumed by
 Monks (2006), Theorem 1.1, and lists the note among the sources of its
 comparison. The frontier map transcribes nothing.
@@ -128,5 +127,4 @@ on the page images of the held file; the definitions of f, of X < Y and
 of a (mod m) (page 771) and the Theorem with its density sentence and
 its list of primes (page 772) were read clause by clause. The proof
 (page 772) was read and is not verified here; the Remark's three
-statements carry no proof in the note. The clause on which the two leads'
-sentences and the print differ is recorded above.
+statements carry no proof in the note.

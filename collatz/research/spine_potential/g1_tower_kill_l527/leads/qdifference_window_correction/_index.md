@@ -54,8 +54,9 @@ certificate `2^3 < 3^2` says exactly: (3,2) fails an `ω < 3/2` window.
 - **Amou–Matala-aho–Väänänen, Acta Arith. 127 (2007) 309–335:** held
   (publisher PDF, CC-BY) on
   [[library/amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference/_index|the
-  Amou–Matala-aho–Väänänen (2007) card]], unread there; paywalled and
-  untranscribed when this shelf was written, opened for the retrieval
+  Amou–Matala-aho–Väänänen (2007) card]], claims checked there for
+  Theorem 5.1 and Corollaries 5.1–5.2, proofs unread; untranscribed
+  when this shelf was written, opened for the retrieval
   update below (D2 retired negative there); no fetched source contains
   the "directly relevant 2-adic q-difference theorem" the fence's
   phrasing suggests. Named debts: D2 (AMV) and D3 (Matala-aho, Proc.
@@ -127,14 +128,15 @@ full: measure strength `θ ≈ 48.93` at `(2/3, 2, D = 1)`, window
 `γ = 1 − log2/log3 < (3−√5)/2` certified by `3^89 < 2^144` and
 `199² < 5·89²`. Both consume the `+1` in the integer coordinate `H₀`
 (the `n = 0` rung); ladder-exactness is met exactly on the ray. The
-1991 paper is carded unread at
-[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]]:
-the publisher's open-archive PDF is held there and Theorem 1 located on
-its page 226, but its
-[[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]] page carries
-the ramp lead's `D = 1` transcription and the zbMATH review's general
-statement, not a clause-by-clause reading of the print, so the
-`θ ≈ 48.93` instance rests on the ramp lead's copy. The
+1991 paper is carded at
+[[library/vaananen_wallisser_1991_jnt/_index|Väänänen–Wallisser (1991)]],
+claims checked there: the publisher's open-archive PDF is held and
+Theorem 1 was read clause by clause on its page 226 against the ramp
+lead's `D = 1` transcription and the zbMATH review's general statement
+on its [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
+page, which agree with the print, so the `θ ≈ 48.93` instance rests on
+the checked transcription (the card states `θ(γ, 1) = 48.9253…` at
+`γ = 1 − log 2/log 3`); the proof is unread. The
 lane's fence terms are hereby ANSWERED for the exactly-linear ray
 family — the fence's remaining force is entirely off-ray (general
 words), where R3 stands unchanged. Also of record: a published

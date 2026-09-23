@@ -54,18 +54,19 @@ BY-NC-ND license". Held as [chim_2025_jnt.pdf](chim_2025_jnt.pdf):
 
 ## Digest and reading status
 
-The paper proves explicit lower bounds for the p-adic distance
-|Λ|_p = |α_1^{b_1} − α_2^{b_2}|_p between two integral powers of
-algebraic numbers, stated as explicit upper bounds for v_p(Λ), for
-α_1, α_2 algebraic over Q regarded in an algebraic closure of Q_p and
-b_1, b_2 positive rational integers (abstract, page 295; setting, page
-297). It is the p-adic counterpart of Gouillon's 2006 complex two-log
-bounds by interpolation determinants, and its point against
+The paper bounds from below, with explicit constants, the p-adic
+distance |Λ|_p = |α_1^{b_1} − α_2^{b_2}|_p between powers of two
+algebraic numbers, the bound stated as an explicit upper bound on
+v_p(Λ), for α_1, α_2 algebraic over Q regarded in an algebraic closure
+of Q_p and b_1, b_2 positive rational integers (abstract, page 295;
+setting, page 297). It is the p-adic counterpart of Gouillon's 2006
+complex two-log bounds by interpolation determinants, and its point
+against
 [[library/bugeaud_laurent_1996_padic_distance_powers/_index|Bugeaud–Laurent
 1996]] is the dependence on the exponents: a single logarithm of the
 exponent quantity where Bugeaud–Laurent have its square. The
-introduction (page 297) identifies the abstract's log B with the
-quantity H of the main theorem. The main statement is Theorem 2.1
+introduction (page 297) calls the main theorem's H the analogue of
+the abstract's log B. The main statement is Theorem 2.1
 (pages 298–299), derived in Sections 8–9 (pages 333–345) from a Main
 Proposition (pages 300–301) whose parameter choices also yield the
 variants of Section 10 (pages 345–348). The PDF page is the printed
@@ -81,8 +82,10 @@ rest of the paper, is v_p(α_1) = v_p(α_2) = 0, so both are units of K_v;
 g is the least positive integer with α_1^g and α_2^g both principal
 units (2.3), and it divides p^f − 1. A_1, A_2 > 1 are real numbers with
 log A_i ≥ max{h(α_i), log p / D}, and
-b' = b_1/(D log A_2) + b_2/(D log A_1). These are Bugeaud–Laurent's
-conventions as the sibling card transcribes them.
+b' = b_1/(D log A_2) + b_2/(D log A_1). The normalization v_p(p) = 1,
+the unit hypothesis (2.2), the positive b_i, the floor on log A_i, b'
+and g are Bugeaud–Laurent's conventions as the sibling card lists
+them; e, f, κ with (2.1), and D are read from Chim's page 298.
 
 **Theorem 2.1 (statement page 298, displays (2.4)–(2.7) page 299).**
 Under the setting above, if α_1 and α_2 are multiplicatively
@@ -100,14 +103,17 @@ for p ≥ 7 with e ≥ 2; and by (2.6)
              180 · (Z_1 log p / (2D) + 4.85 + log D) · log p }.
 
 Display (2.7) lets the four rows of (2.5) be indexed instead by κ ≥ 2;
-κ = 1; κ = 0 with e = 1; κ = 0 with e ≥ 2, the print saying the two
-classifications name the same scenarios. The remarks on page 299 add
-that g ≤ p^f − 1, that the floors 1000 and 180 in H trade against C
-(with 500 and 90 the four values of C become 4690, 4970,
-5650 (p − 2)/p and 21250), and the author's own comparison with
-Bugeaud–Laurent's Théorème 3: their constant is much smaller and their
-dependence on log p slightly better, the gain here being H in place of
-H², which the print calls "the best possible" (page 299). The
+κ = 1; κ = 0 with e = 1; κ = 0 with e ≥ 2, the print saying the
+deduction is the same for each scenario of (2.5) and its counterpart
+in (2.7) (Section 8.2, at (8.22), through (2.1)); the two
+classifications do not name the same scenarios (p = 5 with e = 10 has
+κ = 2 by (2.1), the first row of (2.7) but the second of (2.5)). The
+remarks on page 299 add that g ≤ p^f − 1, that the floors 1000 and 180
+in H trade against C (with 500 and 90 the four values of C become
+4690, 4970, 5650 (p − 2)/p and 21250), and the author's own comparison
+with Bugeaud–Laurent's Théorème 3: their constant is much smaller and
+their dependence on log p slightly better, the gain here being H in
+place of H², which the print calls "the best possible" (page 299). The
 exponents b_1, b_2 enter (2.4) only through H, and within H only
 through its first term log b' + log log p; the other two terms depend
 on p, D and Z_1 alone. The one product of two logarithms in (2.4),
@@ -119,8 +125,9 @@ with its parameters and conditions (2.9)–(2.15) on pages 300–301)
 gives |Λ|_p > p^{−(V + u)} under a parameter inequality (2.16); it was
 read as framing only, is consumed by no page, and is not restated
 here. Section 10 (pages 345–348) states a template of Theorem 2.1 in
-which (x_1, x_2, x_3) replace (1000, 180, 4.85) in H and a constant C_2
-replaces C in the bound (pages 347–348), and Table 1 (pages 346–347)
+which (x_1, x_2, x_3) replace (1000, 180, 4.85) in H, x_3 replaces
+4.85 in the bound's bracket as well, and a constant C_2 replaces C in
+the bound (pages 347–348), and Table 1 (pages 346–347)
 lists (x_1, x_2, x_3, C_0, C_1, C_2) rows in the same four case blocks
 (with C_2 = ((p − 2)/p) C'_2 in the p ≥ 5, e = 1 block). The template
 was read on the page image; the table's entries were not checked and
@@ -162,8 +169,10 @@ Bugeaud–Laurent is a matter for that card.
 
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/center_gate_descent_transfer/_index|center_gate_descent_transfer]]
 states Bugeaud–Laurent's Corollary 1 at (p; α_1, α_2) = (3; 2, m) as a
-bound on ν_3(m · 2^s ∓ 1) with a factor B², B = max{log(s/h′(m)) +
-0.5, 10.99}, "with the log B sharpening of Chim", stated flatly.
+bound on ν_3(m · 2^s ∓ 1) with a factor B², without defining B, "with
+the log B sharpening of Chim", stated flatly;
+[[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]
+displays the same bound with B = max{log(s/h′(m)) + 0.5, 10.99}.
 Against the print: p = 3 is within Theorem 2.1 (the row C = 4650,
 Z_1 = 3; κ = 1 by (2.1) at e = 1), under (2.2), which requires 3 ∤ m,
 and under multiplicative independence of 2 and m, which excludes m a
@@ -173,10 +182,11 @@ handles separately by lifting the exponent). The print's sharpening is
 H in place of H²: a single logarithm of the exponent quantity in place
 of its square. A notation caution about two records: the abstract's B
 is "a quantity depending on b_1 and b_2" (page 295), of the exponents'
-size, and the sharpening is (log B)² to log B in that B; the
-consumer's displayed B is already a logarithm of the exponent, so in
-the consumer's own notation the print's improvement reads B² to a
-quantity of the size of B, not to log B. prime_power_conductor_frontier's
+size, and the sharpening is (log B)² to log B in that B; the B
+that prime_power_conductor_frontier defines for the display the two
+records share is already a logarithm of the exponent, so in that
+notation the print's improvement reads B² to a quantity of the size
+of B, not to log B. prime_power_conductor_frontier's
 sentence that the paper "sharpens B² toward log B", written beside the
 same display, carries the same caution: read with the abstract's B it
 matches the print, read with the display's B it does not.
@@ -198,7 +208,8 @@ indexes and of the L568 leads, and the research leads index, repeat
 these summaries. On the shelves,
 [[library/korobov_1972_sbornik/_index|Korobov (1972)]] names this
 paper as the sharpening of Bugeaud–Laurent, consistent with the
-H-for-H² claim; the linear-forms shelf row carries this card's status.
+H-for-H² claim; the linear-forms shelf row carries the card's read
+status.
 The "Chim thesis (TU Graz)" named by the dlog_linear_forms_trichotomy
 route and by the Yu (2007) and Pink–Ziegler cards is a different
 document, not held, and none of those pages consumes this paper.

@@ -83,8 +83,11 @@ is 2^k for every k ∈ N, so T is wild. The example adds T_1 (halve an
 even n, send an odd n to (n + 1)/2), surjective, not injective, with
 Mod(T_1) = Div(T_1) = 2 and Mult(T_1) = 1. The rest of the introduction
 (page 324) records that injectivity and surjectivity of an rcwa mapping
-are decidable by residue-class computation (Levy [9]), that the
-dissertation [6] derives further tame/wild criteria, and points to
+are easy to compute: Levy [9] is cited for necessary and sufficient
+conditions, and the paper's own remark reduces the tests to how affine
+maps carry residue classes, whether finitely many classes cover Z and
+whether two classes meet (Chinese remainder theorem). It records that
+the dissertation [6] derives further tame/wild criteria and points to
 Venturini [11] and to the GAP package RCWA [5]; the paper itself
 supplies no tameness criterion.
 
@@ -151,15 +154,16 @@ and transcribes the object (affine on each residue class of some fixed
 modulus), the dichotomy (tame when the power moduli stay bounded, wild
 otherwise) and the locations Theorem 2.9, page 326, and Table 1, page
 327; all three agree with the print. Three points of the lead's reading
-differ from the print and are recorded here as facts about two records,
-the lead unchanged. (1) The lead says the paper proves wildness for
-classes of Collatz-like rcwa mappings; Theorem 2.9's hypothesis is
+are recorded here as facts about two records. (1) The lead says the
+paper proves wildness for every surjective, non-injective rcwa mapping,
+the Collatz mapping among them; Theorem 2.9's hypothesis is
 surjectivity plus non-injectivity alone, the phrase "similar to T" being
 the introduction's motivation (page 323) and no part of the theorem, so
 the print covers every such mapping whether or not it resembles T. (2)
-The lead's upgrade condition names "wildness theorems (Theorem 2.9 and
-Table 1, pages 326–327)"; the print has one theorem, and Table 1 is a
-table of examples whose classifications it states without proof. (3) The
+The lead's upgrade condition names the wildness theorem (Theorem 2.9,
+page 326) and the table of examples (Table 1, page 327); the print has
+one theorem, and Table 1 is a table of examples whose classifications it
+states without proof. (3) The
 lead states that powers of an rcwa mapping are again rcwa; the print
 presupposes this in Definition 1.3 and neither states nor proves it. One
 clarification: the tameness criteria the lead attributes to the
@@ -168,9 +172,8 @@ defers to the dissertation [6] (page 324). The lead's phrase "grow
 without bound" for wild is the abstract's "the set of moduli of its
 powers is not bounded" (page 322) read loosely, no monotone growth being
 asserted. The shelf line restates Definition 1.3, Theorem 2.9 and Table
-1 in agreement with the print. The lead's description of this card as
-unread beyond its first pages and the shelf line's parenthetical
-"(unread; publisher's PDF held)" are both superseded by this digest. The
+1 in agreement with the print. The lead and the shelf line carry this
+card's read status. The
 [[library/kohl_2010_residue_class_simple_group/_index|Kohl (2010)]] card
 names the paper bibliographically and consumes no statement of it; no
 other library card cites it. No theory claim cites the paper; no result

@@ -228,7 +228,9 @@ bare arrow-chain, not an end-to-end map.
 What the strongest conditional hypotheses would and would not yield at
 links 7–9, recorded so nobody repeats the survey. The subspace-school
 moving-gcd family (Bugeaud–Corvaja–Zannier, Corvaja–Zannier, Levin;
-conditional completion = Vojta for blowups, Silverman 2005) is the ONLY
+conditional completion = Vojta for blowups, Silverman 2005, with Levin's
+Theorem 1.14, p. 503, unconditional for blowups of nonsingular
+projective toric varieties in general position) is the ONLY
 conditional family in the published record aimed at this route's
 integrality channel `gcd(ρ, Δ)` — the channel that size estimates cannot
 fake. Even granting Vojta IN FULL: link 7 stands (the entire conditional

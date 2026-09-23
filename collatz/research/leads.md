@@ -1875,7 +1875,7 @@ its shelf folder is
   multiplicative-order lower bound at the REDUCED conductors M_pi.
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/prime_power_conductor_frontier/_index|prime_power_conductor_frontier]]:
   Source-level frontier at prime-power conductors, corrected at inventory level:
-  the Shparlinski 2014 prime-power paper exists and is held on its card, unread;
+  the Shparlinski 2014 prime-power paper exists and is held on its card, claims checked;
   the 1999 Konyagin-Shparlinski book carries no pointwise short-window prime-power
   statement ...
 - [[research/g2_divergence/coset_minimum_reduction_l568/leads/r_shadow_law/_index|r_shadow_law]]:

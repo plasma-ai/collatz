@@ -39,8 +39,10 @@ Chapter 5 (page 102). No DOI is recorded, and a Crossref bibliographic
 query returned nothing usable. The paper of de Weger [1987], J. Number
 Theory 26 (1987) 325–367, is held and carded at
 [[library/de_weger_1987_exponential_diophantine_lattice_reduction/_index|de Weger (1987)]],
-unread; which of its theorems the tract's Theorem 5.2 corresponds to was
-not checked there.
+claims checked there for its six theorems and Lemmas 2.1–2.3; by position
+and role its Theorem 4.3 (parts (a) and (b) on printed page 342, invoked
+as "Theorem 4.3a and Table II" on printed page 356) is the tract's
+Theorem 5.2, whose own text stays unread with printed pages 104–105.
 
 The inspected copy is the CWI repository scan reached from the
 [record](https://ir.cwi.nl/pub/13190) through its PDF link

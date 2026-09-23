@@ -461,7 +461,7 @@ condition.  The *stopping time* of a seed is the least \(k\) with
 elementary-equivalent to the conjecture, by exactly the strong induction of
 Lemma S, and the notion together with the density-one result is Terras, *A
 stopping time problem on the positive integers*, Acta Arith. 30 (1976),
-241--252 (also Everett 1977).  By Corollary B (Section 11) the descent clause
+241--252 (the density-one result also Everett 1977).  By Corollary B (Section 11) the descent clause
 (K2) is that criterion plus a restriction on the descent target, so this
 lead's certificate vehicle is the classical stopping-time reduction routed
 through L315's kernel decomposition, not a new sufficiency mechanism.  What

@@ -72,9 +72,9 @@ q_n = d_n q_{n−1} + q_{n−2} (frame 5, file page 17). The Ostrowski
 numeration system of an irrational α writes an integer as
 [a_{k−1} ··· a_0]_α = Σ_i a_i q_i, most significant digit first; the
 representation is canonical when 0 ≤ a_0 < d_1, 0 ≤ a_i ≤ d_{i+1} for
-i ≥ 1, and a_i = d_{i+1} forces a_{i−1} = 0 (frame 6, file page 20). The
-deck writes its bases as α = [0; d_1, d_2, ...], so 0 < α < 1; its worked
-examples are 1/φ² = [0; 2, 1̄], with q_i = 1, 2, 3, 5, 8, ..., and
+i ≥ 1, and, for i ≥ 1, a_i = d_{i+1} forces a_{i−1} = 0 (frame 6, file
+page 20). The deck writes its bases as α = [0; d_1, d_2, ...], so 0 < α < 1;
+its worked examples are 1/φ² = [0; 2, 1̄], with q_i = 1, 2, 3, 5, 8, ..., and
 2 − √3 = [0; 3, 1̄, 2̄], with q_i = 1, 3, 4, 11, 15, 41, .... A sequence
 a = (a_n)_{n≥0} is automatic when some DFAO M and numeration system N give
 M([n]_N) = a[n] (frame 7, file page 22); an Ostrowski-automatic sequence
@@ -94,7 +94,8 @@ Theorem 1.3 and calls it not new; that correspondence was not compared here.
 
 **The adder (frames 11–19, file pages 33–55).** Given α = [0; d_1, d_2, ...]
 and three representations x = x_{k−1} ··· x_0, y and z of one length, set
-w_i = z_i − (x_i + y_i) for 0 ≤ i < k. The adder reads the pairs (d_i, w_i)
+w_i = z_i − (x_i + y_i) for 0 ≤ i < k. The adder reads the pair (d, w),
+printed without indices (the Main Theorem below pairs w_{i−1} with d_i),
 most significant digit first, so the partial quotients are an input beside
 the digit differences, and its states are labelled (r, s). It accepts the
 suffix w_{i−1} ··· w_0 from state (r, s) exactly when Σ_{0≤j<i} q_j w_j = r
@@ -138,8 +139,9 @@ three, and the fourth, properties of Lucas words, has no frame of its own.
   asserts, by two first-order predicates over a DFAO for x_k, that a factor
   of exponent (k − 2)/(k − 3) exists and that none of larger exponent does;
   both evaluate to true for 5 ≤ k ≤ 8 (frame 26, file page 70, Table 1:
-  DFAO of 24, 210, 591 and 781 states, the k = 8 run taking 360 GB and two
-  hours; the k = 9 and k = 10 DFAO, of 780 and 1458 states, have no
+  24, 210, 591 and 781 states in a column headed only States, the frame not
+  naming the automaton it counts, the k = 8 run taking 360 GB and two
+  hours; the k = 9 and k = 10 rows, of 780 and 1458 states, have no
   recorded run). Frame 24 (file page 65) observes that the DFAO are small
   in least-significant-digit-first notation, and frame 27 names a factor
   attaining the exponent for k = 6, 7 and 8.
@@ -168,8 +170,8 @@ three, and the fourth, properties of Lucas words, has no frame of its own.
 - *Antisquare avoidance* (frames 43–46, file pages 111–118). An antisquare is
   a binary word x x' with x' the complement of x. With ϕ: 0 ↦ 001, 1 ↦ 01 and
   τ: 0 ↦ 0001, 1 ↦ 01, the deck claims, under the label Claim rather than
-  Theorem, that w = τ(ϕ^ω(0)) has no antisquares other than 01 and 10 and a
-  small critical exponent (frame 44, file page 113); a DFAO over the
+  Theorem, that the only antisquares in w = τ(ϕ^ω(0)) are 01 and 10 and its
+  critical exponent is small (frame 44, file page 113); a DFAO over the
   Fibonacci system produces w (frame 45), the predicate AntisqLengths accepts
   only p = 1 (its printed form leaves the position variable i unquantified),
   and E(w) = 2 + φ, φ the deck's symbol for the golden ratio, is reported as
@@ -180,8 +182,8 @@ three, and the fourth, properties of Lucas words, has no frame of its own.
 **Consumers.** No page consumes a statement of the deck. Three pages name
 it, each as a catalog reference, and each agrees with the print:
 [[library/dynamics_symbolic|the symbolic-dynamics shelf]] lists it as the
-author's 47-frame deck on the project of the paper and the thesis, with a
-parenthetical read status written before this digest; the paper's card
+author's 47-frame deck on the project of the paper and the thesis, with its
+read status; the paper's card
 names it as the slide deck of the same title; the thesis's card names it
 as the author's talk on the same project. The title frame (file page 1)
 prints the title, author, supervisor, school and university as the Source

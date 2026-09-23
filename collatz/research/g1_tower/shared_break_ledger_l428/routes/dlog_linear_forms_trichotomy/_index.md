@@ -380,15 +380,16 @@ composition, no anchor clock, no demand-rate frame).
 **Report of facts (tier 0; retrieval, not verification; to be
 reconciled against L591's carriers).** The p-adic cap family this
 route consumes now has direct-source citable statements, located and
-cross-checked: (i) Yu's 2007 Main Theorem
-([[library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; unread card, publisher's PDF held]])
+cross-checked: (i) the first consequence of Yu's 2007 Main Theorem
+(page 190;
+[[library/yu_2007_padic_logarithmic_forms_iii/_index|Forum Math. 19, 187–280; card claims checked for Section 1, Theorems I–II and Lemma 13.1's statement, proofs unread; publisher's PDF held]])
 in rational form via two independently published
 transcriptions that agree exactly where they overlap —
 Palojärvi–Seppälä, Int. J. Number Theory 19 (2023), 261–291
 (arXiv:2107.00971), Theorem A.2, and the Chim thesis (TU Graz)
 Theorem 1.15 — joint prefactor `1.5315·10^{11}` at
 `(n, d, p) = (2, 1, 2)`, no Kummer condition, `p = 2` admissible,
-cap shape `n·C(n,d,p)·h₁h₂·log B` (`κ = 1`); (ii) Bugeaud–Laurent,
+cap shape `n·C₀(n,d,p)·h₁h₂·log B` (`κ = 1`); (ii) Bugeaud–Laurent,
 J. Number Theory 61 (1996), 311–342, Corollaries 1/2 (via the
 agreeing transcriptions in
 [[library/pink_ziegler_2018_monatsh/theorem_2|Pink–Ziegler, Monatsh. Math. 185 (2018), arXiv:1604.04720v1, Theorem 2]]
@@ -401,10 +402,13 @@ and the same thesis): constant
 `o(a)`-cap interface on bounded-cofactor windows with explicit
 constants. Card cautions on (i): the agreement of the two
 transcriptions "exactly where they overlap" is not verified; the
-landed Palojärvi–Seppälä card is unread; the "Chim thesis (TU Graz)"
-is not held and is not the JNT paper; the label "Main Theorem", the
-prefactor `1.5315·10^{11}` and the cap shape are this route's
-transcription, and no numbering of the print is verified. Card
+landed Palojärvi–Seppälä card records its main p-adic bound as unread
+with Lemmas 4.2 and 5.1 claims checked; the "Chim thesis (TU Graz)"
+is not held and is not the JNT paper; the statement itself is read on
+the Yu (2007) card from page 190, an unnumbered display whose deduction
+the print omits (page 194), with `n·C₀(2,1,2) = 1.531517·10^{11}` from
+the printed formula, so the prefactor and cap shape are the print's and
+the "Main Theorem" label was this route's. Card
 cautions on (ii): the preprint transcribes only Bugeaud–Laurent's
 Corollary 1, not Corollaries 1/2; `48/(log 2)⁴ = 207.9406… ≈ 207.94`,
 the prefactor of its (10) at `p = 2, f = 1, D = 1`, so the `207.95`

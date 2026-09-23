@@ -26,8 +26,8 @@ updated: 2026-09-05T00:54:50Z
 **Status: open.**
 
 A published quantitative claim adjacent to G0 sits in the corpus
-library unaudited: [[library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95; card
-unread)]] and Neklyudov
+library unaudited: [[library/berg_meinardus_1994_functional_equations/_index|Berg-Meinardus (1994/95; the 1994
+card claims checked, the 1995 paper not held)]] and Neklyudov
 (arXiv:2106.11859; Results Math. 79:140, 2024;
 [[library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]]) associate a
 composition/transfer operator T to the map on the Hardy space H^2(D)

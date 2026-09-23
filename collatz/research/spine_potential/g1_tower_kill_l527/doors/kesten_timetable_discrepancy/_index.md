@@ -33,8 +33,8 @@ Both halves of the played machinery are held:
 route invokes]], and
 [[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|the
 Dupain-Sos (1980) card holds the one-sided-discrepancy paper as a
-journal scan, unread for this door]]; the route is walled, so no
-proof path consumes it here.
+journal scan, claims checked there for Theorems A and B]]; the route is
+walled, so no proof path consumes it here.
 
 **The wall.** Cofinality-vs-rate mismatch, categorical rather
 than a constants gap: the tower hypothesis forces only O(1)

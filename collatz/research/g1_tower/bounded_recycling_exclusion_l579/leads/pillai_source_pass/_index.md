@@ -105,8 +105,9 @@ ladder]].**
   they verify no source theorem, published census, or Collatz bridge. Engines
   with all constants: Matveev (verbatim in arXiv 1707.07229 §2, carded at
   [[library/ddamulira_luca_rakotomalala_2017_matveev_carrier/theorem_2|Ddamulira–Luca–Rakotomalala (2017), Theorem 2]];
-  the carrier's restatement is claims checked against the carrier only,
-  Matveev's primary being unread), Yu 1987 (Lemma 2.6 with
+  the carrier's restatement is claims checked against the carrier only;
+  Matveev's primary is claims checked on its card, printed page 1219),
+  Yu 1987 (Lemma 2.6 with
   `C_1(2,2) = 768523`; the print is
   [[library/yu_1989_linear_forms_padic_logarithms/theorem_1|Yu (1989), Theorem 1]];
   Yu 1989 removes the independence condition "with more or less the same

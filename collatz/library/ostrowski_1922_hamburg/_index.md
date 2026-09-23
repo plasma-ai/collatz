@@ -148,10 +148,13 @@ index at or below m. Page 80 asserts the digit bound, "da b^{(e)} <=
 a_{i_e+1} ist" (page 80), without argument; that it follows in one line
 from x^{(e)} < q_{i_e+1} = a_{i_e+1} q_{i_e} + q_{i_e-1}, by the recurrence
 and the positivity of the denominators, is this card's remark, not the
-paper's. The scheme is reused on pages 81, 91 and 95 and cited as Schema (1) on
-pages 87 and 93; page 95 uses the digit sum sum_e b^{(e)} q_{i_e} = x, and
-page 89 writes such a sum in its own notation; and page 89 runs the other
-direction once, in a special case: a prescribed digit vector with digits
+paper's. The scheme is reused, among other places, on pages 81, 91 and 95 and
+cited as Schema (1) on pages 87 and 93 (page 94 continues the page-93
+expansion, and pages 97–98 use the digit sums sum_e b^{(e)} again, beside
+barred copies for the convergents of -2 alpha); page 95 uses the digit sum
+sum_e b^{(e)} q_{i_e} = x, and page 89 writes such a sum in its own notation;
+and page 89 runs the other direction once, in a special case: a prescribed
+digit vector with digits
 b_k = [a_{i_k}/2] for a_{i_k} >= 2 and b_k = 1 for a_{i_k} = 1, at indices
 i_k - 1 at least eight apart (page 88 prints the gap condition on the
 a_{i_k}, a misprint for the indices, which the construction and the
@@ -234,11 +237,10 @@ recurrence, positivity and a Wronskian, a route this card has not checked
 against those unheld texts; in this paper the digit bound is asserted
 without argument (page 80) and needs only the recurrence and the
 positivity of the denominators, as remarked above, while the carrier's
-proof runs through (3.33). That door's sentence that this paper is carded
-unread, the shelf page
-[[library/dynamics_symbolic|dynamics_symbolic]]'s row marking it unread,
-and L187's link label "card unread" describe this card before the present
-reading; none is changed here. The
+proof runs through (3.33). That door's sentence and the shelf page
+[[library/dynamics_symbolic|dynamics_symbolic]]'s row carry the present
+reading; L187's link label "card unread" describes this card before it
+and is not changed here. The
 [[library/allouche_shallit_2003_automatic_sequences/_index|Allouche–Shallit
 card]] refers to the page-106 check retained above. The
 [[library/dupain_sos_1980_one_sided_discrepancy_boundedness/_index|Dupain–Sós
