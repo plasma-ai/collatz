@@ -61,9 +61,10 @@ two-variable p-adic instrument]]. Specialized at the pair (2, 3) it
 reads as an effective per-prime cap v_p(2^A - 3^K) <=
 C(p) log max(A, K) for every wild prime p >= 5. (That shape is this
 lead's reading of the abstract: mixed_exponent_prime_frontier reads
-the same cap as C(p) log A log K, neither is checked against the
-print, and no page cites a numbered statement of the paper.) The log B
-shape is the sharpest possible:
+the same cap as C(p) log A log K; the Chim card's check of
+Theorem 2.1 finds the exponents enter through one logarithm, this
+lead's shape above a p-dependent floor and not the route's product.)
+The log B shape is the sharpest possible:
 [[theory/g0_cycles/L76_ray_padic_rigidity/_index|L76's ray rigidity law --
 lifting the exponent along a ray, v_p(D(g)) = v_p(D(e)) +
 v_p(g/e) at the multiples of the rank of apparition e]] already

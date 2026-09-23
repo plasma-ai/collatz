@@ -155,8 +155,8 @@ both-parity scan already named on this claim's roadmap may overlap it.
 **What would upgrade it.** Three things, in order. (i) Prove the reverse-reading
 identity for all `tau` directly from clause (1), which turns the equivalence from
 conditional into a theorem. (ii) Prior-art largely settled at theorem level
-(the prior-art lead beside this one; residue: the three named
-completeness-neighbor checks recorded there, the Banerji primary being
-discharged at claims-checked grade on its card). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
+(the prior-art lead beside this one; residue: the Wirsching DM148 check still
+owed there, the Banerji primary being discharged at claims-checked grade on its
+card). (iii) Attack the residual in its new form — no `W`-cycle besides `{1}`,
 no non-dying divergent orbit — which is where the chapter's pointwise gap now
 lives.

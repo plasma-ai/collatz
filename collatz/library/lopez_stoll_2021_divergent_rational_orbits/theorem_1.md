@@ -32,13 +32,13 @@ and page 6 Monks–Yazinski's Theorem 2.7 b: the same holds for every
 (display (13)) forces ζ ∉ Q_odd or a finite orbit. "Our main result is a
 constraint stronger than (12)":
 
-**Theorem 1** (page 6). If the trajectory of some ζ ∈ Q_odd is divergent
-(that is, if the orbit is an infinite set), then it holds that
+**Theorem 1** (page 6). Let ζ ∈ Q_odd have a divergent trajectory,
+meaning that its orbit O(ζ) is an infinite set. Then
 
     liminf h/ℓ = ln 2/ln 3,                                          (14)
 
-where h is the number of 1's in the first ℓ digits of the parity vector
-v of ζ.
+with h = h(ℓ) the count of 1's among the first ℓ letters of ζ's parity
+vector v.
 
 The limit symbols in (12), (13), (14) and in the abstract are printed as
 lim with an underline, the lower limit; the text layer drops the

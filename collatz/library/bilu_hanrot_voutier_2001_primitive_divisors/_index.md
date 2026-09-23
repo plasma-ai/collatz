@@ -41,8 +41,8 @@ DOI [10.1515/crll.2001.080](https://doi.org/10.1515/crll.2001.080). No
 corpus page prints a page range (L75 cites the paper only as
 "Bilu-Hanrot-Voutier 2001"); the range 75–122 is taken from reference
 [5] of the Stewart 2013 card's bundled PDF, Crossref lists volume 2001,
-issue 539 and no page field, and the journal version is paywalled and
-was not inspected.
+issue 539 and no page field, and the journal version is not open access
+and was not inspected.
 
 The inspected copy is the authors' INRIA research report RR-3792
 ("Existence of primitive divisors of Lucas and Lehmer numbers", November

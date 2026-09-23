@@ -32,7 +32,7 @@ Elsevier user license. No separate deposited version was inspected.
 The publisher's PDF is held: fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/0001870877900871/pdf` (the
 article's open-archive PDF link on ScienceDirect, whose per-request query
-string is not recorded), served without charge. It has 4 PDF pages carrying the
+string is not recorded). It has 4 PDF pages carrying the
 printed pages 42–45, a 2003 Acrobat Capture scan with an OCR text layer that
 garbles the displays; the first page prints the running head "ADVANCES IN
 MATHEMATICS 25, 42-45 (1977)", the author's affiliation at the Los Alamos

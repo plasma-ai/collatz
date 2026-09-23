@@ -26,10 +26,18 @@ updated: 2026-09-22T05:58:46Z
 
 The publisher's PDF is held: fetched 2026-09-21 from
 `https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/S0161171289000979?download=true`,
-the open-access journal's file as served by Wiley; no license notice is
-printed in it. It has 6 PDF pages carrying the printed pages 791–796, with a
-text layer; the first page records "Received March 25, 1988 and in revised
-form December 12, 1988". Held as
+the open-access journal's file as served by Wiley. The printed pages
+792–796 carry Wiley's download stamp in the right margin, quoted as
+printed: "6396, 1989, 4, Downloaded from
+https://onlinelibrary.wiley.com/doi/10.1155/S0161171289000979, Wiley Online
+Library on [21/09/2026]. See the Terms and Conditions
+(https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online
+Library for rules of use; OA articles are governed by the applicable
+Creative Commons License"; page 791 carries no stamp. The file names no
+specific Creative Commons license, and this card claims no redistribution
+right the notice does not establish. It has 6 PDF pages carrying the
+printed pages 791–796, with a text layer; the first page records "Received
+March 25, 1988 and in revised form December 12, 1988". Held as
 [krasikov_1989_how_many_numbers.pdf](krasikov_1989_how_many_numbers.pdf):
 266,308 bytes, SHA-256
 `57d42bfa3ab1cbd6072f0f609d8b4e292d5e34f3e76fbe19bcd5e70743f12fdf`.

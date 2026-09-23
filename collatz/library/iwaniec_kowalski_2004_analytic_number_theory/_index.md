@@ -20,7 +20,8 @@ Henryk Iwaniec and Emmanuel Kowalski, *Analytic Number Theory*, AMS
 Colloquium Publications 53 (2004). The inspected 632-page eBook identifies a
 2021 AMS reprint of the 2004 work; it is not a newly revised 2021 edition.
 [Publisher record](https://www.ams.org/bookpages/coll-53).
-The purchased PDF restricts duplication and is not bundled.
+No file is held: the inspected eBook is not open access, and its usage
+terms restrict duplication.
 
 ## Digest
 

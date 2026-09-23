@@ -21,16 +21,19 @@ updated: 2026-09-09T18:05:16Z
 
 Setting (pages 3 and 6). ‖x‖ is the distance from x to the nearest
 integer, H(u) the absolute Weil height (for u = p/q ∈ Q in lowest terms,
-max(|p|, |q|), so H((3/2)^a) = 3^a). A real algebraic number α is
+max(|p|, |q|), so H((3/2)^a) = 3^a). The pseudo-Pisot property is
+recalled from [CZ04, §2] in these words: "a real algebraic number α is
 pseudo-Pisot if |α| > 1, all its conjugates have absolute value strictly
-below 1, and its trace Tr_{Q(α)/Q}(α) is a rational integer (recalled
-from [CZ04, §2]).
+below 1, and its trace Tr_{Q(α)/Q}(α) is a rational integer" (page 6).
 
-**Theorem 4.1 (Corvaja–Zannier Main Theorem [CZ04])** (page 6). Let
-Γ ⊂ Q̄^× be a finitely generated multiplicative group of algebraic
-numbers, let δ ∈ Q̄^× be fixed, and let ϵ > 0. Then there are only
-finitely many pairs (q, u) ∈ Z × Γ, with d = [Q(u) : Q], such that
-|δqu| > 1, δqu is not pseudo-Pisot, and
+**Theorem 4.1 (Corvaja–Zannier Main Theorem [CZ04])** (page 6). Fix a
+finitely generated subgroup Γ of Q̄^×, the multiplicative group of
+nonzero algebraic numbers, a nonzero algebraic number δ ∈ Q̄^×, and a
+real ϵ > 0. For a pair (q, u) ∈ Z × Γ let d = [Q(u) : Q] be the degree
+of u. Only finitely many such pairs meet all three conditions: the
+product δqu exceeds 1 in absolute value; δqu is not pseudo-Pisot; and
+the distance from δqu to the nearest integer is positive but smaller
+than the threshold set by the height of u and the size of q,
 
     0 < ‖δqu‖ < H(u)^{−ϵ} |q|^{−d−ϵ}.
 
@@ -40,21 +43,23 @@ application). It does not enter the formal development as an axiom: the
 specialization of Remark 4.2 is proved there from the Evertse–Schlickewei
 subspace theorem (see Remark 5.9)."
 
-**Remark 4.2 (The specialization used)** (page 7). We invoke Theorem 4.1
-only for Γ = ⟨2, 3⟩ (so u = 2^x 3^y, encoded by the exponent pair, and
-d = 1), with positive integer multipliers q ≥ 1. Over Q the pseudo-Pisot
-exclusion, given |δqu| > 1, is exactly "δqu ∉ Z", which is automatic once
-‖δqu‖ > 0. Each of these is a restriction of the source statement, hence
-harmless.
+**Remark 4.2 (The specialization used)** (page 7). The paper applies
+Theorem 4.1 in one setting only: the group is Γ = ⟨2, 3⟩, whose elements
+u = 2^x 3^y are rational (so d = 1) and are handled through the exponent
+pair (x, y), and the multiplier q is a positive integer, q ≥ 1. Over Q a
+pseudo-Pisot number is an integer of absolute value greater than 1, so
+once |δqu| > 1 holds the pseudo-Pisot exclusion says no more than
+δqu ∉ Z, and that already follows from ‖δqu‖ > 0. The remark records
+that each of these choices narrows the source statement, so nothing is
+lost in the specialization.
 
 ## Proof and use
 
 **Read status: claims checked; the source theorem not verified.** The
 theorem was read on the page image of page 6 and the remark on the page
-image of page 7. This card transcribes Stephan's statement of the
-Corvaja–Zannier theorem; the Acta Math. paper itself (P. Corvaja and U.
-Zannier, Acta Math. 193 (2004), 175–191) is not covered here but is
-carded at
+image of page 7. This card states the theorem as Stephan prints it; the
+Acta Math. paper itself (P. Corvaja and U. Zannier, Acta Math. 193
+(2004), 175–191) is not covered here but is carded at
 [[library/corvaja_zannier_2004_powers_algebraic_number/main_theorem|the Corvaja–Zannier Main Theorem card]],
 and a consumer citing [CZ04] directly must read the statement in that
 paper. The

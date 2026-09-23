@@ -21,10 +21,17 @@ updated: 2026-09-05T00:54:50Z
 
 [[library/lagarias_2003_annotated_bibliography_1/lagarias_2003_annotated_bibliography_1.pdf|lagarias_2003_annotated_bibliography_1.pdf]] is the canonical source.
 
-Held as
+The held file is arXiv's PDF of version 13, whose first page carries the
+stamp "arXiv:math/0309224v13 [math.NT] 11 Jan 2011", fetched from
+`https://arxiv.org/pdf/math/0309224v13` on an unrecorded date; that URL
+served the identical bytes on 2026-09-23 (UTC), and the tree has held these
+bytes since its first commit, f58f5409a (2026-07-25). Held as
 [lagarias_2003_annotated_bibliography_1.pdf](lagarias_2003_annotated_bibliography_1.pdf):
 590,093 bytes, SHA-256
-`99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71`.
+`99fd33f3fd78f24da07df625f32cdfb0edefd7c33b663fef20ff565cfd077c71`. The file
+prints no usage notice; the arXiv record states arXiv's nonexclusive
+distribution license (nonexclusive-distrib/1.0), and no broader
+redistribution grant was verified.
 
 ## Digest and reading status
 

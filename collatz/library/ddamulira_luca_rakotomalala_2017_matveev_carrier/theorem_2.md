@@ -19,26 +19,29 @@ updated: 2026-09-09T18:00:49Z
 
 ## Statement
 
-Setting (§2, page 2). For an algebraic number η of degree d whose minimal
-polynomial over the integers is g(x) = a_0 ∏_{i=1}^{d} (x − η^{(i)}), the
-logarithmic height is
+Setting (§2, page 2). The paper fixes its height first: for an algebraic
+number η of degree d with minimal polynomial a_0 ∏_{i=1}^{d} (x − η^{(i)})
+over the integers, it takes the logarithmic height to be
 
     h(η) = (1/d)(log|a_0| + Σ_{i=1}^{d} log max{|η^{(i)}|, 1}).
 
-Let L be an algebraic number field and d_L the degree of L. Let
-η_1, η_2, ..., η_l ∈ L not 0 or 1 and d_1, ..., d_l be nonzero integers. Put
+It then works in an algebraic number field L of degree d_L, with elements
+η_1, ..., η_l of L other than 0 and 1 and nonzero integers d_1, ..., d_l,
+and sets
 
     D = max{|d_1|, ..., |d_l|, 3}   and   Λ = ∏_{i=1}^{l} η_i^{d_i} − 1.
 
-Let A_1, ..., A_l be positive integers such that
+The A_j are required to be, in the print's words, "positive integers"
+(page 2), bounded below by
 
     A_j ≥ h'(η_j) := max{d_L h(η_j), |log η_j|, 0.16}   for j = 1, ..., l.
 
-"The following result is due to Matveev [5]."
+The paper introduces the bound with the sentence "The following result is
+due to Matveev [5]." and prints it as follows (page 2; the blackboard-bold
+L and R of the print are set in plain type):
 
-Theorem 2. If Λ ≠ 0 and L ⊂ R, then
-
-    log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 ··· A_l.
+> **Theorem 2.** If Λ ≠ 0 and L ⊂ R, then
+> log|Λ| > −1.4·30^{l+3} l^{4.5} d_L² (1 + log d_L)(1 + log D) A_1 A_2 ··· A_l.
 
 ## Proof and use
 

@@ -88,13 +88,17 @@ unresolved gaps does not prove its unconditional target.
 
 Provisional work may be retained and reused with these qualifications visible,
 including across contributors and lines of work. Completing or sharing an
-intermediate argument does not automatically require independent review.
-Commission review when pivotal uncertainty threatens substantial wasted effort
-on a meaningful route, choosing the scope that addresses that uncertainty under
-[[verification]]. A new proof or disproof claimed to resolve the target problem
-requires independent scrutiny of the whole conclusion before acceptance as a
-solution. Keep one current account of what review actually covered. Review of a
-plan or artifact inventory does not verify the proposed mathematics.
+intermediate argument does not automatically require independent review. Attack
+first and state the qualifications of each result. Spend on verification, an
+independent review or a Lean construction, only once a result becomes
+load-bearing, is about to be built on or contested, or is claimed as a solution,
+never on every partial result. Commission review when pivotal uncertainty
+threatens substantial wasted effort on a meaningful route, choosing the scope
+that addresses that uncertainty under [[verification]]. A new proof or disproof
+claimed to resolve the target problem requires independent scrutiny of the whole
+conclusion before acceptance as a solution. Keep one current account of what
+review actually covered. Review of a plan or artifact inventory does not verify
+the proposed mathematics.
 
 Move between constructions, examples, counterexamples, and general arguments.
 Check boundary cases, signs, uniformity, and exchanges of limits where they

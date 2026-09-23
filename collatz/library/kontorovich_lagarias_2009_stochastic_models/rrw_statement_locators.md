@@ -51,9 +51,9 @@ definition is not explicit in the selected regions.
 ### Section 4 attribution and Section 4.1 model paragraph
 
 File/visible page 23, Section 4 ("$3x+1$ Forward Iteration: Large Deviations
-and Extremal Trajectories"). Its opening sentence attributes the stochastic
-models for the extremal behavior of iteration of the $3x+1$ map $T(n)$ to
-Lagarias and Weiss, the survey's reference [23].
+and Extremal Trajectories"). Its opening sentence credits the stochastic
+models of extreme trajectories under the $3x+1$ map $T(n)$ to Lagarias and
+Weiss, the survey's reference [23].
 
 File/visible page 23, Section 4.1 ("$3X+1$ Repeated Random Walk Model"). The
 model paragraph defines the $3x+1$ RRW model of Lagarias and Weiss: for each
@@ -98,29 +98,27 @@ into a definition from elsewhere.
 
 File/visible page 24, Section 4.2, Theorem 4.1 ("$3x+1$ RRW Scaled Stopping
 Time Constant"), displays (4.2)–(4.4); attributed on page 23 to
-Lagarias–Weiss [23, Theorem 2.1]. Statement: for the $3x+1$ RRW model, with
-probability one the scaled stopping time $\gamma(\omega)$ above is finite and
-equals a constant
-$\gamma_{RRW}\approx41.677647$, the unique real
-$\gamma>(\tfrac12\log\tfrac43)^{-1}\approx6.952$ solving the fixed point
-equation
+Lagarias–Weiss [23, Theorem 2.1]. Statement: in the $3x+1$ RRW model, almost
+surely $\gamma(\omega)$ above is finite and equals
+$\gamma_{RRW}\approx41.677647$, the only root
+$\gamma>(\tfrac12\log\tfrac43)^{-1}\approx6.952$ of
 
 $$
-\gamma\,g\left(\frac1\gamma\right)=1,
+\gamma\,g\left(\frac1\gamma\right)=1.
 \tag{4.2}
 $$
 
-where the rate function is
-$g(a):=\sup_{\theta\in\mathbb R}(\theta a-\log M_{RRW}(\theta))$, display
-(4.3), and $M_{RRW}(\theta):=\tfrac12(2^\theta+(\tfrac23)^\theta)$, display
-(4.4), is a moment generating function associated to the random walk.
+Display (4.3) is the rate function
+$g(a):=\sup_{\theta\in\mathbb R}(\theta a-\log M_{RRW}(\theta))$ and
+display (4.4) the walk's moment generating function
+$M_{RRW}(\theta):=\tfrac12(2^\theta+(\tfrac23)^\theta)$.
 
 ## Theorem 4.2
 
 File/visible page 24, Section 4.2, Theorem 4.2 ("$3x+1$ RRW Scaled Stopping
 Time Distribution"), displays (4.5)–(4.7); the sentence between Theorems 4.1
-and 4.2 attributes it to Lagarias–Weiss [23, Theorem 2.2] as a density result
-on the number of $n$ getting values close to the extremal constant. Statement:
+and 4.2 attributes it to Lagarias–Weiss [23, Theorem 2.2] as a count of how
+many $n$ come near the extremal constant. Statement:
 for the $3x+1$ RRW model and any constant $\alpha$ in the range
 $(\tfrac12\log\tfrac43)^{-1}<\alpha<\gamma_{RRW}$, display (4.5), the
 expected number of $n\leq x$ with $S_\infty(n)/\log n\geq\alpha$ is at most
@@ -152,9 +150,8 @@ and attributes the model's extremal behavior for it to [23, Theorem 2.3].
 
 File/visible page 26, Section 4.3, Theorem 4.3 ("$3x+1$ RRW Maximum Excursion
 Constant"), displays (4.9)–(4.10); attributed on page 25 to Lagarias–Weiss
-[23, Theorem 2.3]. Statement: for the $3x+1$ RRW model, with probability one
-the quantities $t(n,\omega)$ are finite for every $n\geq1$, and with
-probability one the random quantity
+[23, Theorem 2.3]. Statement: in the $3x+1$ RRW model, almost surely every
+$t(n,\omega)$, $n\geq1$, is finite, and almost surely
 
 $$
 \rho(\omega):=\limsup_{n\to\infty}\frac{\log t(n;\omega)}{\log n}
@@ -162,7 +159,7 @@ $$
 \tag{4.9}
 $$
 
-equals the constant $\rho_{RRW}=2$, display (4.10).
+equals $\rho_{RRW}=2$, display (4.10).
 
 ## Theorem 4.4
 

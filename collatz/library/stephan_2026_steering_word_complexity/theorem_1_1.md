@@ -19,22 +19,23 @@ updated: 2026-09-09T18:05:16Z
 ## Statement
 
 Setting (pages 1–3). With m_n = round((3/2)^n) and ε_n = (3/2)^n − m_n ∈
-[−1/2, 1/2), the steering letters are t_n = 2m_{n+1} − 3m_n ∈
-{−2, −1, 0, 1, 2}, "the full itinerary" of the map x ↦ (3/2)x on the
-orbit of 1 coded by nearest-integer rounding, and T = (t_n)_{n≥0} is the
-steering word; p_T(k) is the number of distinct length-k factors of T
-(page 1).
+[−1/2, 1/2), the steering letter t_n = 2m_{n+1} − 3m_n ∈
+{−2, −1, 0, 1, 2} is the integer added to 3m_n so that half the sum is
+the next rounded value m_{n+1}; the sequence T = (t_n)_{n≥0} of these
+letters is the steering word, the symbolic itinerary of the orbit of 1
+under x ↦ (3/2)x read through the nearest-integer coding m_n; p_T(k)
+counts the distinct factors of T of length k (page 1).
 
-**Theorem 1.1 (Main theorem)** (page 2). The subword complexity of the
-steering word T is superlinear: for every C there is a K with
-p_T(k) > C k for all k ≥ K; equivalently p_T(k)/k → ∞.
+**Theorem 1.1 (Main theorem)** (page 2). T has superlinear subword
+complexity: for every C some K has p_T(k) > Ck for all k ≥ K, which is
+the same as p_T(k)/k → ∞.
 
-**Theorem 5.7 (Main theorem)** (page 10) restates it: The subword
-complexity of the steering word is superlinear, p_T(k)/k → ∞. In v3 the
-restatement is Theorem 5.8. Unconditional companions: Theorem 2.9 (T is
-not eventually periodic) and Theorem 2.10 (p_T(k) ≥ (41/24)k − 3, "strictly
-above the universal Morse–Hedlund floor k + 1"); Theorem 5.2 is the
-conditional form resting on Corvaja–Zannier alone.
+**Theorem 5.7 (Main theorem)** (page 10) restates it in the limit form
+alone, p_T(k)/k → ∞. In v3 the restatement is Theorem 5.8. Unconditional
+companions: Theorem 2.9 (T is not eventually periodic) and Theorem 2.10
+(p_T(k) ≥ (41/24)k − 3, "strictly above the universal Morse–Hedlund
+floor k + 1"); Theorem 5.2 is the conditional form resting on
+Corvaja–Zannier alone.
 
 ## Proof and use
 

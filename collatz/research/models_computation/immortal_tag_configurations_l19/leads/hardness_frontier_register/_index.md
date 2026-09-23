@@ -98,9 +98,10 @@ their shells; nothing here kills a word or asserts a tier.
   belongs on L371's page when that page is next touched.
   Kurtz–Simon's exact branch-form hypotheses are held at secondary
   grade — pin against the primary source before any corpus row
-  consumes them. The Applegate–Lagarias constant (~6.14) and the
-  excursion exponent 2 are memory-grade — page-pin before
-  consumption.
+  consumes them. The Applegate–Lagarias constant (~6.14) is
+  memory-grade — page-pin before consumption; the excursion
+  exponent 2 is pinned above (Theorem 2.3, p. 238; Conjecture 3,
+  p. 232, on the card).
 
 **What would upgrade this register.** Any row's absence being filled
 in print (the row then flips to a citation and its fence dissolves),

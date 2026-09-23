@@ -25,31 +25,40 @@ form of a recent result of Nair–Kumar–Rout" (page 8), [NKR25] being
 P. S. Nair, V. Kumar and S. S. Rout, *Algebraic approximations to linear
 combinations of S-units*, arXiv:2506.02898 (v3, 18 Nov 2025), not held.
 
-**Theorem 5.3 (S-unit pairs near integers; corrected from [NKR25, Thm.
-1.3(i)])** (page 8). Let α_1, α_2 ∈ Q^× and ϵ_1 > 0. Let N be an
-infinite family of pairs (u_1, u_2) ∈ Γ² with |u_i| ≥ 1 and u_1 ≠ −u_2,
-whose ratios are pairwise distinct across the family (in both orders:
-distinct members have u_1/u_2 ≠ u_1′/u_2′ and u_2/u_1 ≠ u_2′/u_1′), and
-suppose every member satisfies
+**Theorem 5.3** (page 8; printed title "S-unit pairs near integers;
+corrected from [NKR25, Thm. 1.3(i)]"). Fix nonzero rationals α_1, α_2
+and an exponent ϵ_1 > 0. Let N ⊂ Γ² be an infinite set of pairs
+(u_1, u_2) in which each entry has absolute value at least 1, no pair has
+u_1 = −u_2, and no ratio repeats: two distinct members of N never share
+the value of u_1/u_2, nor that of u_2/u_1. Suppose that for every pair in
+N the form α_1 u_1 + α_2 u_2 misses the integers but lands within
+(H(u_1) H(u_2))^{−ϵ_1} of one, that is,
 
     0 < ‖α_1 u_1 + α_2 u_2‖ < (H(u_1) H(u_2))^{−ϵ_1}.
 
-Then some pair in N has both entries in Z.
+Then N contains a pair whose two entries are both integers.
 
-**Remark 5.4 (Relation to [NKR25]: a necessary correction)** (page 9).
-Theorem 1.3(i) of [NKR25] asserts the conclusion above for general number
-fields, m-tuples and finitely generated Γ, but without the
-strict-positivity hypothesis ‖Σ_i α_i u_i‖ > 0 (the positivity does appear
-in their Theorem 1.1(iv)). In that form the statement is false: for
-(α_1, α_2) = (1, 1) and the family (u_1, u_2) = (3^m/2, 3^{2m}/2), m ≥ 1,
-the sum (3^m + 3^{2m})/2 is an integer by parity, so its distance to Z is
-0 and every hypothesis of the printed statement holds (the ratios 3^{−m}
-are pairwise distinct), yet no entry 3^m/2, 3^{2m}/2 is ever an integer.
-The refutation of the printed statement is machine-checked in the formal
-development. The gap in the proof of [NKR25, §4.1] is that the exponent
-produced there depends on the tuple, while their Lemma 2.2 requires a
-fixed one. Theorem 5.3 as stated — with the positivity hypothesis, over
-Q, for pairs in Γ = ⟨2, 3⟩ — is the only form used here.
+**Remark 5.4** (page 9; printed title "Relation to [NKR25]: a necessary
+correction"). The remark explains why the theorem is a correction.
+[NKR25, Theorem 1.3(i)] claims the same conclusion in wider generality —
+a number field in place of Q, m-tuples in place of pairs, any finitely
+generated Γ — but drops the requirement that the form miss the integers,
+‖Σ_i α_i u_i‖ > 0, although their Theorem 1.1(iv) imposes it. Without
+that requirement the claim fails, and the remark refutes it with a
+two-term family over Q inside Γ = ⟨2, 3⟩: α_1 = α_2 = 1 and, for each
+m ≥ 1, the pair (u_1, u_2) = (3^m/2, 3^{2m}/2). Both powers of 3 are
+odd, so their sum is even and (3^m + 3^{2m})/2 is an integer; the
+form's distance to Z is therefore 0, which meets the printed bound
+trivially, the ratios u_1/u_2 = 3^{−m} take a different value for each
+m, and the remaining hypotheses of [NKR25]'s statement are met as well —
+yet neither 3^m/2 nor 3^{2m}/2 is an integer for any m. The formal
+development carries a machine-checked proof that the printed statement
+is false. The remark locates the gap in [NKR25, §4.1]: the exponent that
+argument produces varies with the tuple, whereas the lemma it feeds
+([NKR25, Lemma 2.2]) needs one exponent for the whole family. Stephan
+uses the theorem only in the form above — over Q, for pairs from
+Γ = ⟨2, 3⟩, with positivity imposed — and that form is the one the
+formalization proves.
 
 In v3 the theorem keeps its number and wording under the title "repair
 of [NKR25, Thm. 1.3(i)]", Remark 5.4 is retitled "a counterexample to

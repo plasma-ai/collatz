@@ -128,8 +128,8 @@ removing a factor n! from complex linear-form estimates, while the p-adic
 argument here is described as different in approach and independent in
 substance; and that the new idea is a pigeon-hole argument on the integral
 points (λ_1, …, λ_r) of the vectors λ = (λ_{−1}, λ_0, λ_1, …, λ_r) in the
-set Λ♣ of part I's (10.14), which yields better auxiliary rational
-functions (§10) inside part I's structure.
+set Λ♣ that this paper's §10 defines at (10.14) (page 353), which yields
+better auxiliary rational functions (§10) inside part I's structure.
 
 Constants and lemmas of §2 (pages 340–343). (2.1) fixes ς_1 and ς_2 in four
 cases: (I) p = 3, or p = 5 with e_𝔭 ≥ 2, 1.2133 and 1.0202; (II) p ≥ 5 with
@@ -242,7 +242,8 @@ Prospective: no page consumes a statement of this paper.
 **Read status: claims checked.** Pages 337–344 and 377–378 were read on the
 page images, with (1.10), (7.4) and the page-339 comparison remark re-read
 on 400–600 dpi crops; pages 345–376 were located through the text layer's
-headings and result labels only. Read clause by clause: the setting
+headings and result labels only, apart from the display (10.14) on page
+353, read on the page image. Read clause by clause: the setting
 (1.1)–(1.8) with the ord_𝔭 convention and ζ_m (pages 337–338); Theorem 1
 with (1.9)–(1.12) (pages 338–339); Theorem 2 with (1.13)–(1.14), its
 δ-range and h̃ (page 339); the consequence displayed on page 337; the
@@ -250,14 +251,15 @@ comparison remark with c_𝔭 (page 339); the recall (5.1)♣–(5.4)♣ of ω_q
 (pages 341–342); and Theorem 7.1 with (7.1)–(7.3) and its Remark with
 (7.4)–(7.5) (pages 343–344). Read as statements only: (2.1)–(2.8) with the
 page-341 Remark and Lemma 2.1 (pages 340–341), Lemma 2.2 (page 342), the
-page-340 remarks on abc, Matveev and the pigeon-hole idea, the basic
+page-340 remarks on abc, Matveev and the pigeon-hole idea, the display
+(10.14) that the pigeon-hole remark cites (page 353), the basic
 hypothesis (8.1)–(8.7) (page 344), Lemmas 14.1 and 15.1 with (14.1)–(14.3)
 and the structure of §14 and §15 (pages 377–378), and the references (page
 378). Since no page consumes a statement, the checked statements were
 compared with the 1998 card's transcription of part I's announcement and
 with the bibliographic mentions recorded above. Unread: pages 345–376 apart
-from the heading map; Proposition 9.1 and Lemmas 8.1, 8.2, 10.1 and
-11.1–11.4; every part I item cited with a club, c* of (5.24)♣ among them;
-and the derivation of the page-337 display. No proof is verified, the
-proofs of Lemmas 2.1 and 2.2 on pages 341–343 and the reductions of §14 and
-§15 included, and this card extracts no result page.
+from the heading map and (10.14) on page 353; Proposition 9.1 and Lemmas
+8.1, 8.2, 10.1 and 11.1–11.4; every part I item cited with a club, c* of
+(5.24)♣ among them; and the derivation of the page-337 display. No proof is
+verified, the proofs of Lemmas 2.1 and 2.2 on pages 341–343 and the
+reductions of §14 and §15 included, and this card extracts no result page.

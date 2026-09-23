@@ -72,12 +72,11 @@ by lifting-the-exponent; Chim (J. Number Theory 266 (2025), 295–349;
 toward B (Theorem 2.1, page 299, states H where Bugeaud–Laurent have
 H², so with this display's B the gain is to the size of B, not to
 log B), extending the floor's reach past the Korobov ceiling. (Caution:
-the Chim sharpening is stated here flatly; the copy is held on the card
-(the publisher's open-access PDF, claims checked there for Theorem 2.1,
-pages 298–299),
-no page cites a numbered statement of it, and the consumers disagree on
-the cap's shape — C(p) log max(A, K) on L219's chim_wild_prime_cap lead
-against C(p) log A log K on mixed_exponent_prime_frontier — neither
+the copy is held on the card (the publisher's open-access PDF, claims
+checked there for Theorem 2.1, pages 298–299), and the consumers
+disagree on the cap's shape — C(p) log max(A, K) on L219's
+chim_wild_prime_cap lead against C(p) log A log K on
+mixed_exponent_prime_frontier — neither
 checked against the print, whose main statement is Theorem 2.1 (page
 298); the log B claim is what the abstract (page 295) and the
 introduction (page 297) state.) Read on this ladder: uniform over

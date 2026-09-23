@@ -32,7 +32,13 @@ card claims checked, the 1995 paper not held)]] and Neklyudov
 [[library/neklyudov_2021_functional_analysis_collatz/_index|PDF held on the Neklyudov 2021 card]]) associate a
 composition/transfer operator T to the map on the Hardy space H^2(D)
 and assert that the Fredholm index of Id - T upper-bounds the number
-of cycles. Cycle-count finiteness is open, so the published claim is
+of cycles (the held 1994 print, claims checked, has no Hardy space, no
+composition or transfer operator, no Fredholm index and no bound on
+the number of cycles -- its only operator is the cube-root mean H_3 of
+its page 6, and its results are the generating-function and
+functional-equation reformulations; the 1995 paper is not held, so
+that half of the attribution is unchecked). Cycle-count finiteness is
+open, so the published claim is
 conditional, non-effective, or gapped -- it deserves a corpus-grade
 audit, and the twin supplies the acceptance test: any sound reading
 must output at least 3 on 3n - 1 (the cycle classes of 1; 5, 7, 10;

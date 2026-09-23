@@ -3,7 +3,7 @@ name: library/baranwal_schaeffer_shallit_2021_ostrowski_automatic
 desc: |
   Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
   sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
-  (ScienceDirect pii S0304397521000311). No file held: Elsevier paywall, no
+  (ScienceDirect pii S0304397521000311). No file held: not open access, no
   arXiv version, and the authors' pages link only the publisher DOI. Defines
   Ostrowski-automatic sequences, builds the adder recognizing addition in a
   generalized Ostrowski numeration system, and derives decision procedures for
@@ -35,8 +35,9 @@ neither is the paper, which is not held.
 Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit,
 *Ostrowski-automatic sequences: theory and applications*, Theor.
 Comput. Sci. 858 (2021) 122-142 (ScienceDirect pii
-S0304397521000311). No file held: Elsevier paywall, no arXiv version,
-and the authors' pages link only the publisher DOI. Defines
+S0304397521000311). No file held: the journal version is not open
+access, there is no arXiv version, and the authors' pages link only
+the publisher DOI. Defines
 Ostrowski-automatic sequences, builds the adder recognizing addition
 in a generalized Ostrowski numeration system, and derives decision
 procedures for first-order predicates about such sequences. The
@@ -50,4 +51,4 @@ Ostrowski-Automatic Sequences* (Waterloo, 2020), held and carded at
 [[library/baranwal_2020_ostrowski_decision_algorithms_thesis/_index|Baranwal (2020, thesis)]],
 covers the same material and is the open surrogate.
 
-Read status: unread — no file held (Elsevier paywall, no arXiv version) and no consumer; the Ostrowski-automatic sequence definitions, generalized adder and decision procedures are bundle hooks for the same L229 and L68 doors as the two held Ostrowski cards, consumed by no page; nothing has been read against any text.
+Read status: unread — no file held (the journal version is not open access, no arXiv version) and no consumer; the Ostrowski-automatic sequence definitions, generalized adder and decision procedures are bundle hooks for the same L229 and L68 doors as the two held Ostrowski cards, consumed by no page; nothing has been read against any text.

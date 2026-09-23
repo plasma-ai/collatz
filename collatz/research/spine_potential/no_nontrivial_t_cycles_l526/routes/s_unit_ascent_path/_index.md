@@ -239,7 +239,9 @@ unbounded-rank decomposition is exactly what link 7 must supply — the
 lane's hardest mapped fact), and link 9 stands (there is no explicit
 Vojta; the BCZ genre's ineffectivity — its own Remark 5 — is inherited
 by every conditional completion, and its Remark 2 shows fixed-shape gcds
-infinitely often superpolynomial, so the slack is tight, not lazy).
+not `O(n)` — infinitely often superpolynomial under standard prime
+conjectures, and unconditionally by Adleman–Pomerance–Rumely as Levin,
+p. 495, recalls — so the slack is tight, not lazy).
 Unconditionally the family is mean-only at this site: the target height
 violates every `o(h)` moving-target hypothesis, and the anchor-zone
 windowed form is conditional and covers only the planted stratum.

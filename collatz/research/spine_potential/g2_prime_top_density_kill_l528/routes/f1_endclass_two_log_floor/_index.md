@@ -43,8 +43,8 @@ bound — Bugeaud–Laurent 1996 Cor. 1 instantiated at (3; 2, m), with
 Chim 2025's explicit constants claimed as the modern form (Chim,
 J. Number Theory 266 (2025),
 [[library/chim_2025_jnt/_index|carded, claims checked]]; no consumer
-page cites a numbered statement) — yields, on the quoted source's word, the
-windowed floor
+page consumes a numbered statement) — yields, on the quoted source's
+word, the windowed floor
 
     min_{k1 ≤ K} ( m(G^{k0} F G^{k1}) + 5 ) ≥ 3^{2·min+1} · exp( c · 2k0 / (log 3K)² ),
 

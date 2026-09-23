@@ -581,12 +581,16 @@ census of record.**
   nearly an integer" (the words are from
   [[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
   page 49, in the letter `Q`, not from an AMV remark; the held AMV
-  print has no Remark 3). Unobtained primary trails standing:
-  AK I/II, VW 1991 full text (held on its card, claims checked there
-  for Theorem 1, proof unread), KSV 2006, SV 2007 (held on
+  print has no Remark 3). Primary trails standing (VW 1991, SV 2007 and
+  Rochev's Izvestiya paper now held and claims checked on their cards,
+  no proof verified; AK I/II and KSV 2006 unobtained): AK I/II, VW 1991
+  full text (held on its card, claims checked there for Theorem 1,
+  proof unread), KSV 2006, SV 2007 (held on
   [[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
   claims checked there for Theorem 1, proof unread), Rochev's
-  Izvestiya paper.
+  Izvestiya paper (held on
+  [[library/rochev_2011_q_series_linear_independence/_index|its card]],
+  claims checked there for Theorem 1.1, proof not verified).
 - **The school's own frontier marks the corridor regime conjectural.**
   The Finnish school's survey says of the corridor's demand exactly
   what the wall shows: "nearly an integer … should not be needed"
@@ -681,7 +685,7 @@ leaves effectivity and the polynomial `γ_1`-dependence as unchecked
 proof-level claims. Cautions carried from the card: the `H` in the
 measure `H^{−θ−ε}` is undefined in the transcription above, and the
 card records the print's definition, `H = max{|H_0|, |H_1|}` (page
-226); and the "Unobtained primary trails standing" list above marks
+226); and the "Primary trails standing" list above marks
 "VW 1991 full text" as claims checked on its card for Theorem 1 alone,
 while this section says primary-read in full, a reading the card does
 not check.
@@ -709,8 +713,9 @@ mirror-stratum identity on the realizer side would be a genuine new
 bridge (assessed as new identity work, not citation), and the case-(ii)
 place-count reading (the printed "one place to consider" vs the
 proof's all-of-`M` vanishing hypothesis, `M = {∞, 2}` at this `q`)
-carries a flagged reading debt. Unopened windows remaining on the
-shelf, named with their deciding quantities: Sankilampi–Väänänen,
+carries a flagged reading debt. Windows remaining on the shelf,
+SV 2007 now opened on its card and the other two not, named with
+their deciding quantities: Sankilampi–Väänänen,
 Results Math. 50 (2007), 141–153 (held on
 [[library/sankilampi_vaananen_2007_heine_series_algebraic_points/_index|its card]],
 claims checked there for Theorem 1 with its window (5) on page 142,

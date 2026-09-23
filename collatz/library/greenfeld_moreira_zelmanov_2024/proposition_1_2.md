@@ -26,15 +26,16 @@ function f: N → N is submultiplicative if f(n + m) ≤ f(n)f(m) for all
 n, m (property (ii) of complexity functions, page 1). For
 non-decreasing f, g: N → N, "we write f ⪯ g if f(n) ≤ Cg(Dn) for some
 constants C, D > 0, and f ∼ g (asymptotically equivalent) if both f ⪯ g
-and g ⪯ f" (page 2). A subshift is minimal if it admits no proper
-subshifts; every infinite word in a minimal subshift has a dense
-shift-orbit in it and is uniformly recurrent, that is, every finite
-factor of it appears within every other sufficiently large factor of it
-(page 3).
+and g ⪯ f" (page 2). A subshift is minimal when it contains no proper
+subshift; each infinite word of a minimal subshift has a shift-orbit
+dense in the subshift and is uniformly recurrent, in the paper's words
+"every finite factor of it appears within every other sufficiently
+large factor of it" (page 3).
 
-**Proposition 1.2** (page 3). Let f: N → N be a non-decreasing,
-unbounded, submultiplicative function. Then there exists a minimal
-subshift X such that f(n) ⪯ p_X(n) ⪯ nf(n).
+**Proposition 1.2** (page 3). For every non-decreasing, unbounded,
+submultiplicative f: N → N there is a minimal subshift X whose
+complexity is sandwiched between f and nf in the asymptotic order:
+f(n) ⪯ p_X(n) ⪯ nf(n).
 
 Version note. v1 (page 3) reads "Let f: N → N be a non-decreasing
 submultiplicative function. Then there exists a minimal subshift X such

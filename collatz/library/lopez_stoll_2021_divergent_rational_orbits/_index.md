@@ -42,12 +42,15 @@ journal reference and no DOI, and its metadata title misspells "Conjeture"; the
 manuscript is unrefereed. The authors write from Camataquí, Bolivia, with no
 institution; a footnote records that Peter Stoll (1942–2019) died before the
 posting. The inspected copy is the arXiv file
-(`https://arxiv.org/pdf/2101.12747`). Held as
+(`https://arxiv.org/pdf/2101.12747`); its retrieval date is not recorded,
+and it has been held since 2026-09-09. Held as
 [lopez_stoll_2021_divergent_rational_orbits.pdf](lopez_stoll_2021_divergent_rational_orbits.pdf):
 3,711,557 bytes, SHA-256
 `e4c5bccec262d8fdb001d7970dee56c347c03d789796c165e79a18dc2d584b9a`. It has
 51 pages, stamp "arXiv:2101.12747v1 [math.NT] 29 Jan 2021", and is the copy
-the criticality-import route below read. It prints no usage notice. Page
+the criticality-import route below read. It prints no usage notice; the
+arXiv record for v1, read 2026-09-22, states a
+[CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/). Page
 numbers below are the PDF's own.
 
 This is a different source from the same authors' refereed paper

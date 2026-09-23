@@ -135,8 +135,10 @@ Theorem 1 was read clause by clause on its page 226 against the ramp
 lead's `D = 1` transcription and the zbMATH review's general statement
 on its [[library/vaananen_wallisser_1991_jnt/theorem_1|Theorem 1]]
 page, which agree with the print, so the `θ ≈ 48.93` instance rests on
-the checked transcription (the card states `θ(γ, 1) = 48.9253…` at
-`γ = 1 − log 2/log 3`); the proof is unread. The
+the checked transcription (the card states the exponent formula
+`θ(γ, 1) = 1 + (1 + √5)/(2 − γ(3 + √5))`; the decimal `≈ 48.93` is
+the ramp lead's arithmetic, not redone on the card); the proof is
+unread. The
 lane's fence terms are hereby ANSWERED for the exactly-linear ray
 family — the fence's remaining force is entirely off-ray (general
 words), where R3 stands unchanged. Also of record: a published

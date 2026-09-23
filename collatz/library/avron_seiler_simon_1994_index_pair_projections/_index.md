@@ -37,13 +37,13 @@ and records "Communicated by L. Gross" and "Received March 1, 1993". The
 held file is the publisher's PDF, fetched 2026-09-22 from
 `https://www.sciencedirect.com/science/article/pii/S0022123684710317/pdf`
 (the article's open-archive PDF link on ScienceDirect, whose per-request
-query string is not recorded), served without charge. It has 18 PDF
-pages carrying the printed pages 220–237, a 1999 scan (Acrobat
-PDFWriter) with no text layer: no page yields any extractable text, so
-the file was identified on the image of its first page and every
-statement must be read on the page images. The first page prints
-"Copyright © 1994 by Academic Press, Inc. All rights of reproduction in
-any form reserved." and no license notice. Held as
+query string is not recorded). It has 18 PDF pages carrying the printed
+pages 220–237, a 1999 scan (Acrobat PDFWriter) with no text layer: no
+page yields any extractable text, so the file was identified on the
+image of its first page and every statement must be read on the page
+images. The first page prints "Copyright © 1994 by Academic Press, Inc.
+All rights of reproduction in any form reserved." and no license notice.
+Held as
 [avron_seiler_simon_1994_index_pair_projections.pdf](avron_seiler_simon_1994_index_pair_projections.pdf):
 497,873 bytes, SHA-256
 `1682e59f01b7e2ff6e5ab74cf950c3df2f95f0b7fc051bb212ed210aa247011d`.
@@ -105,11 +105,12 @@ index(P; U) = −index(PUP on Ran P) = index(PU⁻¹P on Ran P); Theorem 5.3
 (page 230) expresses index(P; U) as tr((P − UPU⁻¹)^{2n+1}) and as
 tr(([P, U]U*)^{2n+1}) when the commutator [P, U] lies in I_{2n+1}, and
 as the difference tr((P − PUPU⁻¹P)ⁿ) − tr((P − PU⁻¹PUP)ⁿ) of two traces
-of n-th powers under I_n hypotheses, which a remark on page 231 ties to
-formulas of Hörmander and Fedosov and to a special case proved by Connes.
-Section 6 (pages 231–232), Theorem 6.1, drops self-adjointness: for
-arbitrary projections on a separable Hilbert space with P − Q ∈ I_{2n+1},
-the pair is Fredholm and the stabilized odd trace is again index(P, Q).
+of n-th powers under I_n hypotheses; a remark on page 231 places the γ_n
+difference formula in Hörmander and Fedosov and credits Connes with a
+special case of the commutator-trace formula β_n. Section 6 (pages
+231–232), Theorem 6.1, drops self-adjointness: for arbitrary projections
+on a separable Hilbert space with P − Q ∈ I_{2n+1}, the pair is Fredholm
+and the stabilized odd trace is again index(P, Q).
 The appendix (pages 232–236) collects the Fredholm theory used, from the
 definition on page 233 (a closed operator with closed range and
 finite-dimensional kernel and range complement,

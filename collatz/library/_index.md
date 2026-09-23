@@ -7,7 +7,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-07-23T19:53:05Z
-updated: 2026-09-23T00:09:29Z
+updated: 2026-09-23T04:54:45Z
 ---
 
 # library
@@ -122,7 +122,7 @@ Theorem 1.3 and Chapter 2 claims checked.
 
 [[library/baranwal_schaeffer_shallit_2021_ostrowski_automatic/_index|baranwal_schaeffer_shallit_2021_ostrowski_automatic/]]: Aseem Baranwal, Luke Schaeffer, and Jeffrey Shallit, *Ostrowski-automatic
 sequences: theory and applications*, Theor. Comput. Sci. 858 (2021) 122-142
-(ScienceDirect pii S0304397521000311). No file held: Elsevier paywall, no
+(ScienceDirect pii S0304397521000311). No file held: not open access, no
 arXiv version, and the authors' pages link only the publisher DOI. Defines
 Ostrowski-automatic sequences, builds the adder recognizing addition in a
 generalized Ostrowski numeration system, and derives decision procedures for
@@ -222,8 +222,8 @@ q_K <= N < q_{K+1} (page 4) and the Legendre step q_k | n whenever
 [[library/bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/_index|bourgain_glibichuk_konyagin_2006_exponential_sums_prime_fields/]]: Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin, *Estimates for
 the number of sums and products and for exponential sums in fields of prime
 order*, J. London Math. Soc. (2) 73 (2006) 380-398 (doi
-10.1112/S0024610706022721). No file held: the journal version is paywalled
-and no arXiv or author-page copy exists (the copies floating on
+10.1112/S0024610706022721). No file held: the journal version is not open
+access and no arXiv or author-page copy exists (the copies floating on
 academia.edu/ResearchGate are not legitimate open-access sources). The
 primary text: a sum-product theorem in F_p and the derived
 exponential-sum...
@@ -1057,8 +1057,10 @@ proof read, not verified.
 [[library/vaananen_2009_arithmetic_properties_qseries/_index|vaananen_2009_arithmetic_properties_qseries/]]: Väänänen (2009): a thirteen-page survey of irrationality, linear
 independence and transcendence results for values of q-series
 (Tschakaloff function, Siegel-method and Bézivin-method results, other
-functions), held as the RIMS Kôkyûroku copy; consumed only as the
-bibliographic locator of the p-adic Tschakaloff literature, unread.
+functions), held as the RIMS Kôkyûroku copy; consumed as the
+bibliographic locator of the p-adic Tschakaloff literature and for its
+page-49 remark that the nearly-an-integer hypothesis should not be
+needed, unread.
 
 [[library/vaananen_wallisser_1989_tschakaloff_independence/_index|vaananen_wallisser_1989_tschakaloff_independence/]]: Väänänen–Wallisser (1989): linear independence measures, Archimedean
 and p-adic, for values and derivatives of the Tschakaloff-type series
@@ -1233,9 +1235,9 @@ change that lands the file. Source files retain their exact bytes; text and
 page-image conversions are regenerated from the canonical PDF. The card's
 provenance line says what the held file is (a publisher PDF, an author
 preprint, a scan, an archive), with the URL it was fetched from, the retrieval
-date, its size in bytes and its SHA-256; that line is the one byte pin a
-holding carries, and result pages and consumers link the card rather than
-repeat it. When the held edition differs from the one a claim card or a
+date where known, its size in bytes and its SHA-256; that line is the one byte
+pin a holding carries, and result pages and consumers link the card rather
+than repeat it. When the held edition differs from the one a claim card or a
 research page cites, the card says so and result pages cite the held edition's
 pages. Each card records the access or license terms it observed (the usage
 notice the file prints, quoted as printed, or the license the publisher's

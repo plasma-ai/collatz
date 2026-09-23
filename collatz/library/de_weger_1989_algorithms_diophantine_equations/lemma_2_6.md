@@ -4,7 +4,7 @@ title: "Lemma 2.6 (Yu): the explicit p-adic linear-forms bound"
 desc: |
   Yu's explicit upper bound on the p-adic valuation
   ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under a Kummer independence condition,
-  as quoted with its constant table on pages 31-32 of the tract.
+  restated with its constant table from pages 31-32 of the tract.
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
@@ -17,39 +17,50 @@ updated: 2026-09-09T15:23:06Z
 
 ## Statement
 
-As printed on page 31 ("LEMMA 2.6 (Yu)"), with 𝔭 for the prime ideal:
+Lemma 2.6 of the tract (page 31), attributed there to Yu, bounds how
+divisible α_1^{b_1} ⋯ α_n^{b_n} − 1 can be by a prime ideal 𝔭 of the field
+the α_j generate. Its setting, in this card's notation with 𝔭 for the
+prime ideal and h for the absolute logarithmic height of Section 2.1
+(page 24):
 
-Let α_1, …, α_n (n ≥ 2) be nonzero algebraic numbers. Put
-L = Q(α_1, …, α_n), d = [L : Q]. Let b_1, …, b_n be rational integers.
-Let 𝔭 be a prime ideal of L, lying above the rational prime p. Let e_𝔭 be
-the ramification index, and f_𝔭 the residue class degree of 𝔭. Write L_𝔭
-for the completion of L with respect to ord_𝔭 (then for all β ∈ L_𝔭 we
-have ord_𝔭(β) = e_𝔭 · ord_p(β)). Let q be a rational prime such that
-q ∤ p · (p^{f_𝔭} − 1). Let
+Take n ≥ 2 nonzero algebraic numbers α_1, …, α_n, the field
+L = Q(α_1, …, α_n) they generate, and its degree d = [L : Q]; the
+exponents b_1, …, b_n are rational integers. Fix a prime ideal 𝔭 of L
+over the rational prime p, with ramification index e_𝔭 and residue class
+degree f_𝔭, so that on the completion L_𝔭 of L at 𝔭 the two valuations
+are related by ord_𝔭 = e_𝔭 · ord_p. Fix an auxiliary rational prime q
+with
+
+    q ∤ p · (p^{f_𝔭} − 1).
+
+Real parameters V_1, …, V_n, V⁺_{n−1}, B_0, B_n, B', B and W dominate the
+heights and the exponents:
 
     V_j ≥ max(h(α_j), f_𝔭 · (log p)/d)   for j = 1, …, n,
-        such that V_1 ≤ … ≤ V_{n−1},   V⁺_{n−1} = max(1, V_{n−1}),
+        chosen with V_1 ≤ … ≤ V_{n−1},   V⁺_{n−1} = max(1, V_{n−1}),
     B_0 ≥ min_{1≤j≤n, b_j≠0} |b_j|,   B_n ≥ |b_n|,
     B' ≥ max_{1≤j≤n−1} |b_j|,
     B ≥ max(|b_1|, …, |b_n|, 2),
     W ≥ max(log(1 + (3/(4n)) · B), log B_0, f_𝔭 · (log p)/d).
 
-Suppose that ord_𝔭(α_j) = 0 for j = 1, …, n, that
+Four conditions are assumed: every α_j is a 𝔭-adic unit, ord_𝔭(α_j) = 0
+for j = 1, …, n; the Kummer independence condition
 
-    [L(α_1^{1/q}, …, α_n^{1/q}) : L] = q^n,                        (2.1)
+    [L(α_1^{1/q}, …, α_n^{1/q}) : L] = q^n                        (2.1)
 
-that ord_p(b_n) ≤ ord_p(b_j) for j = 1, …, n, and
-α_1^{b_1} · … · α_n^{b_n} ≠ 1. Then
+holds for the chosen q; the last exponent has the smallest p-adic order,
+ord_p(b_n) ≤ ord_p(b_j) for j = 1, …, n; and the product
+α_1^{b_1} ⋯ α_n^{b_n} differs from 1. Under these conditions
 
     ord_𝔭(α_1^{b_1} · … · α_n^{b_n} − 1)
       < C_1(p, n) · a_1^n · n^{n+5/2} · q^{2n} · (q − 1) · log²(n · q)
         · (p^{f_𝔭} − 1) · (2 + 1/(p − 1))^n · (f_𝔭 · (log p)/d)^{−(n+2)}
         · V_1 · … · V_n · (W/(6n) + log(4d))
-        · (log(4 · d · V⁺_{n−1}) + f_𝔭 · (log p)/(8n)),
+        · (log(4 · d · V⁺_{n−1}) + f_𝔭 · (log p)/(8n)).
 
-where a_1 = 56 · e/15 if n ≤ 7, a_1 = 8 · e/3 if n ≥ 8, and C_1(p, n)
-is given by the table on the next page, with for p ≥ 5
-C_1(p, n) = C'_1(p, n) · (2 + 1/(p − 1))².
+The factor a_1 is 56e/15 when n ≤ 7 and 8e/3 when n ≥ 8. The factor
+C_1(p, n) is read off the table below for p = 2 and p = 3; for p ≥ 5 it
+is C'_1(p, n) · (2 + 1/(p − 1))², with C'_1(p, n) the table's third row.
 
 The table on page 32:
 

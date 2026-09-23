@@ -36,25 +36,26 @@ and A"; such an α is the unique quasi-stationary distribution, the
 unique probability measure with P_α(X_t ∈ · | t < τ_∂) = α(·) for all
 t ≥ 0.
 
-**Assumption (A)** (page 2). There exists a probability measure ν on E
-such that
+**Assumption (A)** (page 2). Some probability measure ν on E satisfies
+two conditions. (A1), a minorization of the conditioned law at one fixed
+time: for some t_0 > 0 and c_1 > 0, every x ∈ E has
 
-  (A1) there exists t_0, c_1 > 0 such that for all x ∈ E,
+          P_x(X_{t_0} ∈ · | t_0 < τ_∂) ≥ c_1 ν(·).
 
-          P_x(X_{t_0} ∈ · | t_0 < τ_∂) ≥ c_1 ν(·);
-
-  (A2) there exists c_2 > 0 such that for all x ∈ E and t ≥ 0,
+(A2), a comparison of survival probabilities at every time: for some
+c_2 > 0, every x ∈ E and every t ≥ 0 have
 
           P_ν(t < τ_∂) ≥ c_2 P_x(t < τ_∂).
 
-**Theorem 1.1** (page 2). Assumption (A) implies the existence of a
-probability measure α on E such that, for any initial distribution µ,
+**Theorem 1.1** (page 2). Under Assumption (A) there is a probability
+measure α on E such that every initial distribution µ satisfies
 
     ‖P_µ(X_t ∈ · | t < τ_∂) − α(·)‖_TV ≤ 2(1 − c_1c_2)^{⌊t/t_0⌋},  (1.2)
 
-where ⌊·⌋ is the integer part function and ‖·‖_TV is the total
-variation norm. Conversely, if there is uniform exponential convergence
-for the total variation norm in (1.1), then Assumption (A) holds true.
+with ⌊t/t_0⌋ the integer part of t/t_0, ‖·‖_TV the total variation norm
+and t_0, c_1, c_2 the constants of (A1) and (A2). In the other direction,
+if the convergence in (1.1) is exponential in total variation and
+uniform in µ, then Assumption (A) holds.
 
 "Stronger versions of this theorem ... will be given in the next
 sections" (page 3): the detailed version is

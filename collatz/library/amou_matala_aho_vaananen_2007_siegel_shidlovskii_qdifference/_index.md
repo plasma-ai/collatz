@@ -34,9 +34,10 @@ authors' affiliations (Kiryu, Oulu and Oulu) and a dedication to Yasuo Morita
 for his 60th birthday. The held file is the publisher's PDF, fetched
 2026-09-21 from
 `https://www.impan.pl/shop/en/publication/transaction/download/product/83675`,
-which the publisher's article page offers as a free download under a CC-BY
-license: 27 PDF pages carrying the printed pages 309–335, with a text layer.
-Held as
+which the publisher's article page offers as an open-access download under
+a CC-BY license: 27 PDF pages carrying the printed pages 309–335, with a
+text layer. The first page prints "© Instytut Matematyczny PAN, 2007" at
+its foot, and the file carries no other notice. Held as
 [amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf](amou_matala_aho_vaananen_2007_siegel_shidlovskii_qdifference.pdf):
 265,858 bytes, SHA-256
 `71b1f76747dcca9a10f334d25416766936c58d1a767690b62d5abf0a7130207a`.
@@ -325,14 +326,17 @@ page-319 definitions and the arithmetic above; its evidence script
 printed formulas with denominators cleared. The same lead, in its
 strip-boundary and frontier items, and
 [[research/spine_potential/g1_tower_kill_l527/routes/cyclotomic_hankel_2adic_window/_index|the cyclotomic_hankel_2adic_window route]]
-attribute to an "AMV Remark 3" an open problem of removing a hypothesis
-that q be nearly an integer, quoting the words "nearly an integer …
-should not be needed". The held print has no Remark 3: its remarks are
-2.1, 2.2, 4.1, 4.2, 10.1 and 11.1, and neither "nearly" as a word,
-"should not", "open" nor "problem" occurs in its text layer. What the
-print says about its window is the page-320 sentence and the three
-λ = −1 examples recorded above. The quoted words are not this print's,
-and their source is not identified here; the consumers are unchanged.
+once attributed to an "AMV Remark 3" an open problem of removing a
+hypothesis that q be nearly an integer, quoting the words "nearly an
+integer … should not be needed". The held print has no Remark 3: its
+remarks are 2.1, 2.2, 4.1, 4.2, 10.1 and 11.1, and neither "nearly" as
+a word, "should not", "open" nor "problem" occurs in its text layer.
+What the print says about its window is the page-320 sentence and the
+three λ = −1 examples recorded above. The quoted words are not this
+print's: they are the page-49 sentence of
+[[library/vaananen_2009_arithmetic_properties_qseries/_index|Väänänen (2009)]],
+written there in the letter Q, and both consumers now cite that page
+and record that this print has no Remark 3.
 The route's other use, "the window and threshold arithmetic" of the
 paper, is (5.2)–(5.4).
 [[research/spine_potential/g1_tower_kill_l527/routes/countable_family_exclusion_map/_index|The countable_family_exclusion_map route]]

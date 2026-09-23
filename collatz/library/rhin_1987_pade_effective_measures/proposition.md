@@ -33,7 +33,7 @@ the height `H`. No unspecified large-height threshold attaches to this
 `13.3` bound.
 
 The Proposition also gives an asymptotic companion with exponent `7.616`
-for `H > H_0`, where `H_0` is effectively calculable. No numerical value
+for `H >= H_0`, where `H_0` is effectively calculable. No numerical value
 of that threshold is supplied by the existing source record, and the
 corpus does not substitute this companion for the all-`H >= 2` bound.
 

@@ -27,20 +27,23 @@ prefix. Section 3 (page 12) announces that its Results "are enumerated
 in a different order from their proof in the text" and form part of a
 chain of 58 lemmas beginning in Section 4.
 
-**Result 4** (page 15). Let v be an aperiodic word. If
-liminf_ℓ h/ℓ > ln 2/ln 3, then limit Φ_R(v) < −1 exists, and
-Φ_R(v) ∉ Q_odd holds. [Lemmas 23, 26]
+**Result 4** (page 15). Let v be an aperiodic word whose lower limit
+liminf_ℓ h/ℓ exceeds ln 2/ln 3. Then the series Φ_R(v) converges to a
+real limit, that limit is below −1, and it lies outside Q_odd. The
+print points to Lemmas 23 and 26 for the proof.
 
-The two lemmas cited: **Lemma 23** (page 27): Let v be an aperiodic
-word. If liminf h/ℓ > ln 2/ln 3, then limit Φ_R(v) < −1 exists.
-**Lemma 26** (page 29): Let v be an aperiodic word. If
-liminf h/ℓ > ln 2/ln 3, then the orbit of Φ_R(v) has accumulation
-points. The step from accumulation points to Φ_R(v) ∉ Q_odd is taken in
-the proof of Theorem 1 (page 29) and rests on **Lemma 24** (page 28): Let
-v be an aperiodic word having the limit ζ = Φ_R(v). The elements of
-trajectory T(ζ) are all different from each other, so that orbit O(ζ) is
-an infinite set. Example 4 (page 15) illustrates the result with words
-(0^n 1^m)_n of slope α = ln 2, Φ_R(v) ≈ −24.17309.
+The two lemmas cited split the conclusion. **Lemma 23** (page 27) gives
+the existence half: an aperiodic word v with liminf h/ℓ > ln 2/ln 3 has
+a convergent series Φ_R(v), and its limit is below −1. **Lemma 26**
+(page 29) gives the other half under the same hypothesis on v: the
+orbit O(Φ_R(v)) has at least one accumulation point. The step from
+accumulation points to Φ_R(v) ∉ Q_odd is taken in the proof of Theorem 1
+(page 29) and rests on **Lemma 24** (page 28), the statement the corpus
+disputes (below), quoted as printed: "Let v be an aperiodic word having
+the limit ζ = Φ_R(v). The elements of trajectory T(ζ) are all different
+from each other, so that orbit O(ζ) is an infinite set." Example 4
+(page 15) illustrates the result with words (0^n 1^m)_n of slope
+α = ln 2, Φ_R(v) ≈ −24.17309.
 
 ## Proof and use
 
@@ -65,8 +68,8 @@ word whose real Φ-sum lies in Q_odd is that number's parity vector;
 [[research/spine_potential/g2_prime_top_density_kill_l528/routes/lopez_stoll_criticality_import/_index|the lopez_stoll_criticality_import route]]
 locates the same defect at the (15)–(16) bridge and identifies that
 lemma as Lemma 24 in its Lemma-24 statement adjudication. This card
-records the statements as printed and does not adjudicate the
-refutation. Caution:
+records what the print asserts and does not adjudicate the refutation.
+Caution:
 the hypothesis is on the lower limit of h/ℓ, and Q_odd here is the set of
 rational 2-adic integers, so Φ_R(v) ∉ Q_odd allows Φ_R(v) rational with
 even denominator; page 8 argues separately that an existing Φ_R(v) lies

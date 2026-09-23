@@ -58,8 +58,8 @@ Held as
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/_index|ramp lead]]
 and its
 [[research/spine_potential/g1_tower_kill_l527/leads/tschakaloff_ramp_seed_irrationality/evidence/verify/_index|verification]]
-read pages 200–201 of a scan with this SHA-256, so the held file is that
-scan. Springer's free first-page preview
+read pages 200–201 of a scan and refer its identity to this card; no
+other record pins it. Springer's free first-page preview
 (`https://page-one.springer.com/pdf/preview/10.1007/BF01168299`) carries
 article pages 199–200 as page images with an OCR layer that garbles the
 mathematics; the reading of pages 199–200 below is from its images, and
@@ -71,12 +71,11 @@ Springer's own article PDF is subscription content and is not held.
 
 ## Digest and reading status
 
-The abstract (page 199) states the paper: arithmetic properties of the
-solution of the functional equation f(qx) = xf(x) + 1 for rational
-q ≠ 0 under certain conditions, a linear independence measure for the
-values of f and its derivatives at rational points "both in the
-archimedian and p-adic case", proved by a refinement of Skolem's
-method. § 1 recalls Skolem's theorem: for
+The abstract (page 199) says the paper studies the arithmetic of the
+function solving f(qx) = xf(x) + 1 for a rational q ≠ 0 subject to
+conditions, and proves a linear independence measure, Archimedean and
+p-adic, for f and its derivatives evaluated at rational points, by
+refining Skolem's method. § 1 recalls Skolem's theorem: for
 f(x) = Σ_{n≥0} q^{−binom(n+1, 2)} x^n (1) with q > 1 an integer, and
 nonzero rationals α_1, …, α_l no ratio α_i/α_j (i ≠ j) of which is a
 power of q, the values f(0) and f^{(s)}(α_j) (j = 1, …, l; s = 0, 1, …)

@@ -8,7 +8,7 @@ desc: |
 tags: []
 sources: []
 created: 2026-09-09T15:23:06Z
-updated: 2026-09-14T20:27:00Z
+updated: 2026-09-23T04:54:45Z
 ---
 
 # de Weger (1989): Algorithms for Diophantine Equations
@@ -19,7 +19,7 @@ updated: 2026-09-14T20:27:00Z
 
 [[library/de_weger_1989_algorithms_diophantine_equations/lemma_2_6|lemma_2_6]]: Yu's explicit upper bound on the p-adic valuation
 ord_P(alpha_1^b_1 ... alpha_n^b_n - 1) under a Kummer independence condition,
-as quoted with its constant table on pages 31-32 of the tract.
+restated with its constant table from pages 31-32 of the tract.
 
 [[library/de_weger_1989_algorithms_diophantine_equations/sunit_census_statement_interfaces|sunit_census_statement_interfaces]]: Labeled S-integer bounds and census statements from CWI Tract 65,
 with prime sets, exponent conventions, table scope, dependencies and

@@ -25,42 +25,60 @@ Setting and Assumption (A) with (A1), (A2) are as on
 (arXiv v2 pages 1–2). Section 2.1 (pages 5–6) adds two further
 assumptions.
 
-**Assumption (A′)** (page 6). There exists a family of probability
-measures (ν_{x_1,x_2})_{x_1,x_2∈E} on E such that
-  (A1′) there exists t_0, c_1 > 0 such that, for all x_1, x_2 ∈ E,
-        P_{x_i}(X_{t_0} ∈ · | t_0 < τ_∂) ≥ c_1 ν_{x_1,x_2}(·) for
-        i = 1, 2;
-  (A2′) there exist a constant c_2 > 0 such that for all x_1, x_2 ∈ E
-        and t ≥ 0,
+**Assumption (A′)** (page 6). In place of the one reference measure ν
+of (A), a probability measure ν_{x_1,x_2} on E is attached to each pair
+of points x_1, x_2 ∈ E, and conditions shaped like (A1) and (A2) are
+asked of the pairs, with constants that do not depend on the pair:
+  (A1′) one time t_0 > 0 and one constant c_1 > 0 serve every pair
+        x_1, x_2 ∈ E, the law at time t_0 conditioned on survival
+        from each of the two points dominating c_1 times the pair's
+        measure,
+
+        P_{x_i}(X_{t_0} ∈ · | t_0 < τ_∂) ≥ c_1 ν_{x_1,x_2}(·),  i = 1, 2;
+
+  (A2′) one constant c_2 > 0 serves every pair x_1, x_2 ∈ E and every
+        t ≥ 0, survival from the pair's measure being compared with the
+        best survival probability over all starting points of E,
+
         P_{ν_{x_1,x_2}}(t < τ_∂) ≥ c_2 sup_{x∈E} P_x(t < τ_∂).
 
-**Assumption (A″)** (page 6). Assumption (A1) is satisfied and
-  (A2″) for any probability measure µ on E, the constant c_2(µ) defined
-        by c_2(µ) := inf_{t≥0, ρ∈M_1(E)} P_µ(t < τ_∂)/P_ρ(t < τ_∂)
-        is positive, where M_1(E) is the set of probability measures on E.
+**Assumption (A″)** (page 6). Condition (A1) of Assumption (A) holds,
+together with
+  (A2″) every probability measure µ on E has c_2(µ) > 0, where c_2(µ)
+        is the infimum, over all t ≥ 0 and all probability measures ρ
+        on E (the set M_1(E)), of the ratio of the survival
+        probabilities from µ and from ρ,
 
-**Theorem 2.1** (pages 6–7). The following conditions (i)–(vi) are
-equivalent.
-  (i) Assumption (A).
-  (ii) Assumption (A′).
-  (iii) Assumption (A″).
-  (iv) There exist a probability measure α on E and two constants
-       C, γ > 0 such that, for all initial distribution µ on E,
+        c_2(µ) := inf_{t≥0, ρ∈M_1(E)} P_µ(t < τ_∂) / P_ρ(t < τ_∂).
 
-      ‖P_µ(X_t ∈ · | t < τ_∂) − α(·)‖_TV ≤ Ce^{−γt},  ∀t ≥ 0.  (2.1)
+**Theorem 2.1** (pages 6–7). For the absorbed process of the setting,
+the six conditions (i)–(vi) below are equivalent to one another.
+  (i) Assumption (A) holds.
+  (ii) Assumption (A′) holds.
+  (iii) Assumption (A″) holds.
+  (iv) Some probability measure α on E and some constants C, γ > 0
+       bound the total variation distance between the conditioned law
+       and α by a decaying exponential, uniformly in the initial
+       distribution µ on E:
 
-  (v) There exist a probability measure α on E and two constants
-      C, γ > 0 such that, for all x ∈ E,
+      ‖P_µ(X_t ∈ · | t < τ_∂) − α(·)‖_TV ≤ Ce^{−γt}  for all t ≥ 0.  (2.1)
 
-      ‖P_x(X_t ∈ · | t < τ_∂) − α(·)‖_TV ≤ Ce^{−γt},  ∀t ≥ 0.
+  (v) The bound of (iv), with some probability measure α on E and some
+      constants C, γ > 0, holds along the Dirac initial laws alone, that
+      is for every starting point x ∈ E:
 
-  (vi) There exists a probability measure α on E such that
+      ‖P_x(X_t ∈ · | t < τ_∂) − α(·)‖_TV ≤ Ce^{−γt}  for all t ≥ 0.
+
+  (vi) For some probability measure α on E, the deviation of the
+       conditioned law from α, taken at its worst over the starting
+       point, is integrable in time:
 
       ∫_0^∞ sup_{x∈E} ‖P_x(X_t ∈ · | t < τ_∂) − α(·)‖_TV dt < ∞.  (2.2)
 
-In this case, α is the unique quasi-stationary distribution for the
-process. In addition, if Assumption (A′) is satisfied, then (iv) holds
-with the explicit bound
+When these hold, the measure α of (iv)–(vi) is the process's unique
+quasi-stationary distribution. When (A′) holds, (iv) holds in the
+explicit form (2.3), with t_0, c_1 from (A1′) and c_2 from (A2′): every
+initial distribution µ on E and every t ≥ 0 satisfy
 
     ‖P_µ(X_t ∈ · | t < τ_∂) − α(·)‖_TV ≤ 2(1 − c_1c_2)^{⌊t/t_0⌋}.  (2.3)
 

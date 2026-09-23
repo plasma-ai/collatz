@@ -38,9 +38,10 @@ Be'eri Greenfeld, Carlos Gustavo Moreira and Efim Zelmanov, *On the
 complexity of subshifts and infinite words*, arXiv:2408.03403
 [math.DS]. Two arXiv versions: v1 of 6 August 2024 (19 pages), stamped
 "arXiv:2408.03403v1 [math.DS] 6 Aug 2024", and v2 of 23 September 2025
-(26 pages), stamped "arXiv:2408.03403v2 [math.DS] 23 Sep 2025" with the
-comment "Accepted to the Journal of the European Mathematical Society".
-The journal version, J. Eur. Math. Soc.,
+(26 pages), stamped "arXiv:2408.03403v2 [math.DS] 23 Sep 2025"; the
+arXiv abstract page (`https://arxiv.org/abs/2408.03403`, seen
+2026-09-22) gives the comment "Accepted to the Journal of the European
+Mathematical Society". The journal version, J. Eur. Math. Soc.,
 published online first 5 January 2026, DOI
 [10.4171/JEMS/1753](https://doi.org/10.4171/JEMS/1753) (Crossref record
 `10.4171/jems/1753`; the EMS Press page gives submission 30 July 2024
@@ -48,7 +49,10 @@ and acceptance 21 September 2025, with no volume or page numbers yet),
 is not held and was not inspected; its numbering is unverified here.
 Both arXiv versions are held: the inspected v2, the later revision,
 whose page numbers are used below, and v1, compared at the consumed
-statement. Held as
+statement. Each is the arXiv PDF of its stamped version, fetched from
+`https://arxiv.org/pdf/2408.03403v2` and
+`https://arxiv.org/pdf/2408.03403v1` no later than 2026-09-09, the day
+the bytes entered the repository. Held as
 [greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf](greenfeld_moreira_zelmanov_2024_arxiv_v2.pdf):
 570,803 bytes, SHA-256
 `89e10b88abf70e4f3211ba66d19a881bbc13ed312cf0dc844e2dfbf3104ee8f5`. Held
@@ -60,11 +64,11 @@ copies carry no printed usage notice.
 
 ## Digest and reading status
 
-Setting (§ 1, pages 1–2). Σ is a finite alphabet; a subshift X is a
-non-empty, closed, shift-invariant subspace of Σ^N; its complexity
-function p_X(n) counts the factors of length n of X, and for the shift
-orbit closure of a single word w the count is p_w(n). Every complexity
-function is (i) non-decreasing, (ii) submultiplicative,
+Setting (§ 1, pages 1–2). Over a finite alphabet Σ, a subshift X is a
+closed, non-empty subset of Σ^N carried into itself by the shift; its
+complexity function p_X(n) counts the factors of length n of X, and for
+the shift orbit closure of a single word w the count is p_w(n). Every
+complexity function is (i) non-decreasing, (ii) submultiplicative,
 p_X(n + m) ≤ p_X(n)p_X(m), and (iii) either bounded or at least linear,
 p_X(n) ≥ n + 1, "by the Morse-Hedlund theorem [20]" (reference [20] is
 the 1938 paper, [21] the 1940 sequel). For non-decreasing f, g: N → N,
@@ -73,10 +77,9 @@ f ⪯ g means f(n) ≤ Cg(Dn) for some constants C, D > 0, and f ∼ g
 (page 2): if f: N → N is non-decreasing with f(n) ≥ n + 1 and
 f(2n) ≤ f(n)^2 for every n, there exists an infinite word w with
 f ∼ p_w, and w can be taken recurrent (v1 prints the typo f ∼ p_X). A
-subshift is minimal if it admits no proper subshifts; every infinite
-word in a minimal subshift is uniformly recurrent, "every finite factor
-of it appears within every other sufficiently large factor of it"
-(page 3).
+minimal subshift is one containing no proper subshift, and each of its
+infinite words is uniformly recurrent, "every finite factor of it
+appears within every other sufficiently large factor of it" (page 3).
 [[library/greenfeld_moreira_zelmanov_2024/proposition_1_2|Proposition 1.2]]
 (page 3): for every non-decreasing, unbounded, submultiplicative
 f: N → N there exists a minimal subshift X with f(n) ⪯ p_X(n) ⪯ nf(n).

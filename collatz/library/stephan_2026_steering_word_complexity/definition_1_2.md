@@ -18,27 +18,29 @@ updated: 2026-09-09T18:05:16Z
 
 ## Statement
 
-**Definition 1.2 (The orbit decomposition and the steering word)**
-(page 3). For n ∈ N put
+As printed on page 3 of the v2 copy: "Definition 1.2 (The orbit
+decomposition and the steering word). For n ∈ N put
+m_n := round((3/2)^n), ε_n := (3/2)^n − m_n ∈ [−1/2, 1/2),
+R_n := 3^n − 2^n m_n, so that ε_n = R_n/2^n; here round rounds
+half-integers up, placing ε_n in the half-open window [−1/2, 1/2). The
+*steering letter* is t_n := 2m_{n+1} − 3m_n, the *steering word* is
+T = (t_n)_{n≥0}, and the *parity word* is b = (b_n), b_n := m_n mod 2."
+The print sets the three definitions as one display and italicizes the
+three defined terms.
 
-    m_n := round((3/2)^n),   ε_n := (3/2)^n − m_n ∈ [−1/2, 1/2),
-    R_n := 3^n − 2^n m_n,
-
-so that ε_n = R_n/2^n; here round rounds half-integers up, placing ε_n in
-the half-open window [−1/2, 1/2). The steering letter is
-t_n := 2m_{n+1} − 3m_n, the steering word is T = (t_n)_{n≥0}, and the
-parity word is b = (b_n), b_n := m_n mod 2.
-
-The paragraph after it (page 3): elementary manipulations show
-t_n = 3ε_n − 2ε_{n+1}, whence |t_n| ≤ 2 (a five-letter alphabet) and
-t_n ≡ m_n (mod 2), so b is the letter-to-letter reduction of T modulo 2;
-R_n is odd for n ≥ 1, "the source of the trivial repulsion floor"; the
-sequences begin m = 1, 2, 2, 3, 5, 8, … and t = 1, −2, 0, 1, 1, …; all
-objects live in Z or Q. Definition 1.3 (page 3) adds the circuit sum
-W(a, k) := Σ_{i<k} 3^{k−1−i} 2^i t_{a+i} ∈ Z, with closed form
-W(a, k) = 3^k ε_a − 2^k ε_{a+k}, equivalently
-2^k m_{a+k} = 3^k m_a + W(a, k) (Lemma 2.1). In v3 the definition is
-numbered 1.4 and the circuit sum 1.5.
+The paragraph after the definition (page 3) records its immediate
+consequences: a short manipulation gives t_n = 3ε_n − 2ε_{n+1}, which
+bounds |t_n| by 2, so T is a word over the five letters −2, …, 2; t_n
+and m_n agree modulo 2, so the parity word b is T read letter by letter
+modulo 2; and R_n is odd for every n ≥ 1, the oddness on which the
+paper's trivial repulsion floor rests. The first terms are
+m = 1, 2, 2, 3, 5, 8, … and t = 1, −2, 0, 1, 1, …, and every object so
+far is an integer or a rational, the paper using no real analysis
+before its Section 4. Definition 1.3 (page 3) adds the circuit sum
+W(a, k) := Σ_{i<k} 3^{k−1−i} 2^i t_{a+i} ∈ Z for a, k ∈ N, which
+Lemma 2.1 (page 3) evaluates as W(a, k) = 3^k ε_a − 2^k ε_{a+k}, that
+is, 2^k m_{a+k} = 3^k m_a + W(a, k). In v3 the definition is numbered
+1.4 and the circuit sum 1.5.
 
 ## Proof and use
 

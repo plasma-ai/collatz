@@ -144,21 +144,21 @@ specified immediately before it on printed 106. Writing the dummy exponents
 in the definition of $S$ as $a_i$, to distinguish them from the signed
 coordinates introduced below, the labeled statement is:
 
-**Theorem 5.5.** The diophantine inequality
+**Theorem 5.5.** Let
 
 $$
-0<x-y<\sqrt y
+S=\{2^{a_1}3^{a_2}5^{a_3}7^{a_4}11^{a_5}13^{a_6}:
+  a_i\in\mathbb N_0\ (1\le i\le6)\}.
 $$
 
-in
+Exactly **605** pairs $x,y\in S$ with $(x,y)=1$ satisfy the strict
+inequality
 
 $$
-x,y\in S=
-\{2^{a_1}3^{a_2}5^{a_3}7^{a_4}11^{a_5}13^{a_6}:
-  a_i\in\mathbb N_0\ (1\le i\le6)\},\qquad (x,y)=1,
+0<x-y<\sqrt y.
 $$
 
-has exactly **605 solutions**. Among them, **571** satisfy all six bounds
+Of these, **571** satisfy all six bounds
 
 $$
 \begin{aligned}
@@ -167,11 +167,11 @@ $$
 \operatorname{ord}_5(xy)&\le8,\\
 \operatorname{ord}_7(xy)&\le7,&
 \operatorname{ord}_{11}(xy)&\le5,&
-\operatorname{ord}_{13}(xy)&\le5.
+\operatorname{ord}_{13}(xy)&\le5,
 \end{aligned}
 $$
 
-The remaining **34 solutions** are listed in **Table III**.
+and **Table III** lists the other **34**.
 
 The following remark (printed 108 / file 113) explains that the 571-solution
 box was chosen to make brute-force recovery practical and that the entire
@@ -329,30 +329,34 @@ verified here.
 
 **Location:** Section 6.4, printed 120 / file 125.
 
-**Theorem 6.2.** The diophantine equation
-
-$$
-x\pm y=wz, \tag{6.7}
-$$
-
-where
-
-$$
-x=p_0^{x_0},\qquad y=p_1^{x_1},\qquad z=p^u,
-$$
+**Theorem 6.2.** Fix one of the three ordered prime triples
 
 $$
 (p,p_0,p_1)=(2,3,5),\ (3,2,5),\ (5,2,3),
 $$
 
+and consider
+
 $$
-x_0,x_1,u\in\mathbb N_0,\qquad
-w\in\mathbb Z,\qquad |w|\le10^6,\qquad p\nmid w,
+x\pm y=wz \tag{6.7}
 $$
 
-has exactly **291 solutions for $p=2$**, **412 for $p=3$**, and
-**570 for $p=5$**. In **Table I**, all solutions with $u\ge3$ are
-given. The solutions with $u\le2$ satisfy
+in the prime powers
+
+$$
+x=p_0^{x_0},\qquad y=p_1^{x_1},\qquad z=p^u,
+\qquad x_0,x_1,u\in\mathbb N_0,
+$$
+
+with an integer multiplier
+
+$$
+w\in\mathbb Z,\qquad |w|\le10^6,\qquad p\nmid w.
+$$
+
+The solution counts are exactly **291 for $p=2$**, **412 for $p=3$**, and
+**570 for $p=5$**. **Table I** lists every solution with $u\ge3$; each
+solution with $u\le2$ has its exponents within
 
 | $p$ | Bound on $x_0$ for $u\le2$ | Bound on $x_1$ for $u\le2$ |
 | --- | --- | --- |

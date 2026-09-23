@@ -43,10 +43,11 @@ measure of log2 3, gives finiteness for both twins at once, and the
 verified floor closes the finite remainder.
 
 **Why this is the subspace theorem's shape.** gcd(2^A - 3^K, rho)
-with rho a 2-3-power sum is the moving-target gcd problem of
-Bugeaud–Corvaja–Zannier and Levin (Invent. Math. 215 (2019); its
-Theorem 1.1, p. 494, fixes f and g and varies only u in Gamma — the
-print has no moving-target theorem). The staircase: fixed run-rank via Levin as-is; a Vojta
+with rho a 2-3-power sum is the moving-target form of the
+Bugeaud–Corvaja–Zannier / Levin gcd problem (Levin, Invent. Math.
+215 (2019), Theorem 1.1, p. 494, fixes f and g and varies only u
+in Gamma; neither print has a moving-target theorem). The
+staircase: fixed run-rank via Levin as-is; a Vojta
 pencil with explicit r(k); GCD bounds via explicit Pade
 approximants at (2, 3) with geometric coefficients and the subsum
 floor of [[theory/g0_cycles/L184_cycle_subsum_nondegeneracy/_index|L184]];

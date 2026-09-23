@@ -4,8 +4,8 @@ desc: |
   Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin, *Estimates for
   the number of sums and products and for exponential sums in fields of prime
   order*, J. London Math. Soc. (2) 73 (2006) 380-398 (doi
-  10.1112/S0024610706022721). No file held: the journal version is paywalled
-  and no arXiv or author-page copy exists (the copies floating on
+  10.1112/S0024610706022721). No file held: the journal version is not open
+  access and no arXiv or author-page copy exists (the copies floating on
   academia.edu/ResearchGate are not legitimate open-access sources). The
   primary text: a sum-product theorem in F_p and the derived
   exponential-sum...
@@ -31,7 +31,7 @@ Jean Bourgain, Alexey A. Glibichuk, and Sergei V. Konyagin,
 *Estimates for the number of sums and products and for exponential
 sums in fields of prime order*, J. London Math. Soc. (2) 73 (2006)
 380-398 (doi 10.1112/S0024610706022721). No file held: the journal
-version is paywalled and no arXiv or author-page copy exists (the
+version is not open access and no arXiv or author-page copy exists (the
 copies floating on academia.edu/ResearchGate are not legitimate
 open-access sources). The primary text: a sum-product theorem in F_p
 and the derived exponential-sum bounds over subgroups of order at

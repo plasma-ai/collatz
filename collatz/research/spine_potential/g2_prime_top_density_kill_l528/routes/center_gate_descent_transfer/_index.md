@@ -228,7 +228,7 @@ to a per-rung statement at one explicit arc per rung:
    [[library/chim_2025_jnt/_index|carded, claims checked]] for Theorem
    2.1, pages 298–299, which puts H where Bugeaud–Laurent have H², so
    with this display's B the gain is from B² to B, not to log B; the
-   sharpening is stated flatly here and no consumer page cites a
+   sharpening is stated flatly here and no consumer page consumes a
    numbered statement of Chim) — a
    pointwise repulsion-direction floor at anchored windows,
    covering the f = 1 stratum of L557's factored representatives

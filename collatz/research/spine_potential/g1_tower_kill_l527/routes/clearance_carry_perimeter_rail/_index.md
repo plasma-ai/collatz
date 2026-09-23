@@ -92,14 +92,14 @@ a, b) is the only printed genre found that is simultaneously
 per-sequence (eventually-always, deterministic) and about 2–3
 multiplicative anti-correlation, with the sign consumed as the S-unit
 inhomogeneity — the genre sees the sign-site, which is why it is the
-right shape. The gap, exactly: BCZ and its descendants (Levin, whose Theorem 1.1,
-p. 494, fixes f and g and varies u in a finitely generated Gamma of any
-rank; Grieve–Wang, TAMS, with moving targets) require fixed bases with
-one shared exponent or slowly-moving targets (target height = o(argument
-height)); here the "target" is the chain's own mantissa, fully
-coupled, and the demanded valuation is a POSITIVE FRACTION of the
-state's height — in increments along carried g = 1 stretches the
-floor grows 2/5 per step (L577(C)) against height growth
+right shape. The gap, exactly: BCZ and its descendants require fixed
+bases with one shared exponent (BCZ), fixed polynomials f, g at a
+point u varying in a finitely generated Γ of any rank (Levin,
+Theorem 1.1, p. 494), or slowly-moving targets (Grieve–Wang, TAMS;
+target height = o(argument height)); here the "target" is the chain's
+own mantissa, fully coupled, and the demanded valuation is a POSITIVE
+FRACTION of the state's height — in increments along carried g = 1
+stretches the floor grows 2/5 per step (L577(C)) against height growth
 log₂3 − 1 ≈ 0.585, ratio ≈ 0.68; in level on the L614 deep ray the
 floor/height ratio is ≈ 0.29 (computed exactly,
 [evidence/util/cc_rho.py](evidence/util/cc_rho.py)). Height-arrival
