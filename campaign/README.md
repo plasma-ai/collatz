@@ -31,6 +31,7 @@ to integrate a useful result.
 | Task                                                     | Guide                                                                        |
 | -------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | Choose a role, compose the chain, or launch a node       | [Stations](guides/stations.md) and [commissioning](guides/commissioning.md). |
+| Compose the smallest child that does the job             | [Children](guides/children.md).                                              |
 | Sustain an attack, find a route, or plan useful probes   | [Research](guides/research.md) and [principles](guides/principles.md).       |
 | Supervise, pause, continue, or finish                    | [Operations](guides/operations.md).                                          |
 | Preserve mathematics and keep run records private        | [Runtime and integration](guides/runtime.md).                                |
