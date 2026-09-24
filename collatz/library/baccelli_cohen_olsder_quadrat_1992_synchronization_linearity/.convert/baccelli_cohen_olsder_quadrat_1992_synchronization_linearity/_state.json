@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T12:08:01.468618Z",
+  "run": "2026-09-23T11:01:41.370090Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "352bacfb7c49ffc1eba5e43c064b3f13449ad9942e59e2c90d5c62134a5fd0fd",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "baccelli_cohen_olsder_quadrat_1992_synchronization_linearity.pdf",
+    "size": 4344993,
+    "mtime_ns": 1790154592517437305,
+    "pages": 501,
+    "sha256": "3926a8b13841fb96f7e4354a7e9e3b621a02daa0ce6e1031a8b1d3c8840f6856",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "glm-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T12:08:01.468618Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 2315.233,
+      "pages": 488,
+      "chars": 1087754,
+      "sha256": "45d620fb4aaefb7b990500763dd6ddfe5dc72122d775033fddcbc540408b04fb",
+      "notes": null,
+      "similarity": 0.805256159719564,
+      "tokens": 192454
+    },
+    "marker-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-09-23T11:29:22.500854Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "status": "ok",
+      "seconds": 1271.927,
+      "pages": 488,
+      "chars": 1038474,
+      "sha256": "352bacfb7c49ffc1eba5e43c064b3f13449ad9942e59e2c90d5c62134a5fd0fd",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 197311
+    },
+    "markitdown": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "opendataloader": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "pymupdf": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}

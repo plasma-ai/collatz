@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:10:24.616863Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "d9f894294f7205f6f761cc55fe8bc9308b0d829ae68a926d4caf2eed0639267a",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "kontorovich_lagarias_2009_stochastic_models.pdf",
+    "size": 823579,
+    "mtime_ns": 1790154592673752152,
+    "pages": 66,
+    "sha256": "9648fd7c2164f824f183cba8eab385edb9bf32179a757b1b1f7963a3eb5af70c",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "d3062c35c9524b68ff9a4b5e18a29401ab12cc356ebdb3848d02eb061764b593",
+      "sha256": "66f89b91be9a44f845784066efe5eb12eac8531db791f2d0e9e94390c36840c5"
+    },
+    "tex": {
+      "stamp": "ec439b44cb7963672a8586a1887bb722bf5a2775133cc7aa7a4d059d8a658d03",
+      "sha256": "cb8ef72258ffa287a9f931b83d71a786346c23135f754be82d3282148f32fdd6"
+    }
+  },
+  "arxiv": "arXiv:0910.1944v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T11:06:58.891991Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 271.898,
+      "pages": 66,
+      "chars": 133494,
+      "sha256": "e4e0453a269f0dd3b9e626ac522ea30a215d49fd0710b57b0bb725dabf8f7796",
+      "notes": null,
+      "similarity": 0.7065335492732528,
+      "tokens": 25705
+    },
+    "markitdown": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "opendataloader": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:10:24.614788Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 1.67,
+      "pages": null,
+      "chars": 136057,
+      "sha256": "d9f894294f7205f6f761cc55fe8bc9308b0d829ae68a926d4caf2eed0639267a",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 22437
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:55:30.851390Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "error",
+      "seconds": 0.405,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": [
+        "RuntimeError: pandoc failed (exit 64): 'Error at \"stochastic-v33.tex\" (line 7507, column 1):\\nunexpected \\\\end\\n\\n^'"
+      ],
+      "similarity": null,
+      "tokens": null
+    },
+    "pymupdf": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}

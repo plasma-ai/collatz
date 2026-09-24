@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:10:12.081631Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "47d04023a0d73db2630d4a79acc80946f9db67a92187881a8ec268ce1ecd529a",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "damanik_lenz_2004_uniform_ergodic_theorem.pdf",
+    "size": 453541,
+    "mtime_ns": 1790154592583648848,
+    "pages": 38,
+    "sha256": "907a44664859a8cd96ba23d6eb037066cea2e84bafb0720c3060fd66ccde3289",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "ba334347057d873c8a11b4fe839984eda15aa59a8b9acf5d3c864337b533e15c",
+      "sha256": "49e62dfbdfd662e341dbf94db94645d1b3363c2490313b4d70f14370fb7deecb"
+    },
+    "tex": {
+      "stamp": "d559103be0c759ad2309a2b0a5687967c873e01cc4641b7ef3edddc6a958837b",
+      "sha256": "eac69f45f48a958b6704c3a257af4d7315a37dc535ba80cd89bd3002b0e431a0"
+    }
+  },
+  "arxiv": "arXiv:math/0403190v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:48:56.226747Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.061,
+      "pages": null,
+      "chars": 74177,
+      "sha256": "e6da3914391b18f062527751dc8006d74c54fdb04388d1cdf8e0250e2634d038",
+      "notes": null,
+      "similarity": 0.7209634486788288,
+      "tokens": 17428
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:48:55.532845Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 172.318,
+      "pages": 38,
+      "chars": 99474,
+      "sha256": "bac0d3d38fdebe9d04a9407071ccd7b79b5728251f57ba2ce61345b966939535",
+      "notes": null,
+      "similarity": 0.7234359805510535,
+      "tokens": 17485
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:48:57.708688Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 1.375,
+      "pages": null,
+      "chars": 111636,
+      "sha256": "fd3c9cca5bcb70f70eae16a8ccfe830242e34f01319e1a1ef704201b71a4c701",
+      "notes": null,
+      "similarity": 0.3788963443369763,
+      "tokens": 18438
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:48:58.422099Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.62,
+      "pages": null,
+      "chars": 73874,
+      "sha256": "65a3d5e53ab06e743f8da9a2fbcc496ee49809185228ab73c54c30e65f5d0f73",
+      "notes": null,
+      "similarity": 0.7347613380933492,
+      "tokens": 16840
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:10:12.078917Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 1.072,
+      "pages": null,
+      "chars": 99703,
+      "sha256": "47d04023a0d73db2630d4a79acc80946f9db67a92187881a8ec268ce1ecd529a",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 14504
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:48:56.071210Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.389,
+      "pages": null,
+      "chars": 100553,
+      "sha256": "568f76545dd8d22c78d3d3ce0af36de2ff779d9f6917b2f0ba72c0f7790aeeeb",
+      "notes": null,
+      "similarity": 0.7506496881496881,
+      "tokens": 17987
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:49:02.201466Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 3.606,
+      "pages": 38,
+      "chars": 79123,
+      "sha256": "7d39526abc761342e4d4b07712ad262d979847628c227310167c52ef68082c98",
+      "notes": null,
+      "similarity": 0.7029140910811151,
+      "tokens": 18367
+    }
+  },
+  "executions": {}
+}

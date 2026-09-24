@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:10:35.530470Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "39f66a4f971a29abe3f0567fc89ed30478eb94e503d02137d5c20eaed733f1c4",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "maynard_2016_primes_restricted_digits.pdf",
+    "size": 693499,
+    "mtime_ns": 1790154592719536371,
+    "pages": 70,
+    "sha256": "d77407ee9abed7b735870b67d88cf8be86d677908396b0bc5aacd86fbf7f0d2a",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "795dd64e85042d154e86f5318462b92eee23ebf5217e473f779e2e56086b435f",
+      "sha256": "5a23c1304dcc7fc096d569fdfd6ec0776ce9da23864c9ba9ea6453dad1310292"
+    },
+    "tex": {
+      "stamp": "1c1d430104ac5d86bbaffd2542faa97190c33249d1165d3d3bb2341b5a5c2a09",
+      "sha256": "d029a1b2cb08258eeb0d9ebef9d08cbb66a99cbdd02adc270056f5d9dc546e96"
+    }
+  },
+  "arxiv": "arXiv:1604.01041v2",
+  "outputs": {
+    "anydoc": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T11:18:56.734270Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 431.754,
+      "pages": 70,
+      "chars": 178645,
+      "sha256": "216c3650db883664810548b7d4cd21be18f5a09021dbde99d52ce18726022ea7",
+      "notes": null,
+      "similarity": 0.5457268833990844,
+      "tokens": 29439
+    },
+    "markitdown": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "opendataloader": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:10:35.527993Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 1.829,
+      "pages": null,
+      "chars": 201560,
+      "sha256": "39f66a4f971a29abe3f0567fc89ed30478eb94e503d02137d5c20eaed733f1c4",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 18836
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:55:46.562150Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.486,
+      "pages": null,
+      "chars": 184081,
+      "sha256": "d999348a19fe5d79c44195c290ffd9f57997476bdf1c1aa65f3c858166058e3b",
+      "notes": null,
+      "similarity": 0.72936024778383,
+      "tokens": 20980
+    },
+    "pymupdf": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}

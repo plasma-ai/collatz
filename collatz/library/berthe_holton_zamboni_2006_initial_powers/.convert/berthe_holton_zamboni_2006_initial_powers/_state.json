@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T10:53:43.442497Z",
+  "run": "2026-09-23T10:35:14.545637Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "bca2d51099f36018f8aca602d79b56826b870f6b0dea052cdb15999b3a86040f",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "berthe_holton_zamboni_2006_initial_powers.pdf",
+    "size": 318900,
+    "mtime_ns": 1790154592542138737,
+    "pages": 27,
+    "sha256": "1884429470f3349cda18aee0fa485eac4f0c15ae221209ad322f8e964f8b2993",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:47:44.200006Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.056,
+      "pages": null,
+      "chars": 61701,
+      "sha256": "538ea4324872e5eec4d8260011b6c55d93bd6ae36176159673e0a2c9ca8bd5a2",
+      "notes": null,
+      "similarity": 0.5281949560782091,
+      "tokens": 13999
+    },
+    "glm-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:47:44.020027Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 244.983,
+      "pages": 27,
+      "chars": 72095,
+      "sha256": "3c9f926fb8c451b0902133dcf2496aa92eb713fd2a4681d504226163fed20f10",
+      "notes": null,
+      "similarity": 0.8088863367189463,
+      "tokens": 13649
+    },
+    "marker-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-09-23T10:40:32.099089Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "status": "ok",
+      "seconds": 77.886,
+      "pages": 27,
+      "chars": 73615,
+      "sha256": "bca2d51099f36018f8aca602d79b56826b870f6b0dea052cdb15999b3a86040f",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 13939
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:53:21.253831Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 3.582,
+      "pages": null,
+      "chars": 76855,
+      "sha256": "c1244660becde00c305d7db5cac0fa26ca589bb489a2c46c03cf9de95721d2ab",
+      "notes": null,
+      "similarity": 0.348145285935085,
+      "tokens": 17504
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:53:28.724959Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 4.419,
+      "pages": null,
+      "chars": 52165,
+      "sha256": "ffa0221c0ddd0a1c1e2c5e3c139b861003bcdcd91694e1fc1cc055642b559e22",
+      "notes": null,
+      "similarity": 0.5297467674343637,
+      "tokens": 13724
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:53:43.442497Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 12.403,
+      "pages": 27,
+      "chars": 76401,
+      "sha256": "c6d0ce3b37f54e3758be2638275650dc19b9caae3154955a5617489fc37ca6ed",
+      "notes": null,
+      "similarity": 0.40311737759533584,
+      "tokens": 19535
+    }
+  },
+  "executions": {}
+}

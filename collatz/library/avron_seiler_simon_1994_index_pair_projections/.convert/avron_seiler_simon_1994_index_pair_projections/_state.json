@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T10:53:20.611678Z",
+  "run": "2026-09-23T10:35:14.545637Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "b1e2c2dad0ae1587e0ae4ef15c6dc4df4752048644bedcfa93c41e4dc7a38ba7",
+  "seed_origin": "auto",
+  "scan": true,
+  "ocr": false,
+  "probe": "t3",
+  "source": {
+    "name": "avron_seiler_simon_1994_index_pair_projections.pdf",
+    "size": 497873,
+    "mtime_ns": 1790154592513396490,
+    "pages": 18,
+    "sha256": "1682e59f01b7e2ff6e5ab74cf950c3df2f95f0b7fc051bb212ed210aa247011d",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:39:27.836044Z",
+      "version": null,
+      "status": "skipped_scan",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "glm-ocr": {
+      "timestamp": "2026-09-23T10:51:59.453744Z",
+      "version": "vllm==0.28.0 transformers==5.15.1 model=zai-org/GLM-OCR@ca5d8b3e287e recipe=cca834688b9e89a983640a56f6415b935ea07a00ed3e164cd33ba891e3d8ed4f",
+      "status": "ok",
+      "seconds": 32.774,
+      "pages": 18,
+      "chars": 26662,
+      "sha256": "8b54dcd987de0eb88a7fca5b18ba370690d4727f0baa522d84718e0a24fcc7c9",
+      "notes": null,
+      "similarity": 0.8363862706740174,
+      "tokens": 5669
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:39:27.835249Z",
+      "version": null,
+      "status": "skipped_scan",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-09-23T10:39:27.826723Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "status": "ok",
+      "seconds": 33.35,
+      "pages": 18,
+      "chars": 28026,
+      "sha256": "b1e2c2dad0ae1587e0ae4ef15c6dc4df4752048644bedcfa93c41e4dc7a38ba7",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 5850
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:53:20.609362Z",
+      "version": null,
+      "status": "skipped_scan",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:53:20.610598Z",
+      "version": null,
+      "status": "skipped_scan",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:53:20.611678Z",
+      "version": null,
+      "status": "skipped_scan",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}

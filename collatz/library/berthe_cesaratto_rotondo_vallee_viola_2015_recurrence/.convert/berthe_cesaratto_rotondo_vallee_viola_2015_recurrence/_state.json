@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T10:53:20.373004Z",
+  "run": "2026-09-23T10:35:14.545637Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "4f2d3fcc408c1da99110b05b539df13c4c1578b3662308697459f6cac3d6a33d",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "berthe_cesaratto_rotondo_vallee_viola_2015_recurrence.pdf",
+    "size": 442157,
+    "mtime_ns": 1790154592540344185,
+    "pages": 13,
+    "sha256": "4163ecbc1362239e667042dece68fae579e1205738bb7163f732591aee1edd7e",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:43:38.499665Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.025,
+      "pages": null,
+      "chars": 22826,
+      "sha256": "0f5d012f5fb6e1b2aeabc2337f8e362f81673d5d06a3c57c86e0e078d58b1cfa",
+      "notes": null,
+      "similarity": 0.5719367588932807,
+      "tokens": 5005
+    },
+    "glm-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:43:38.434607Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 71.201,
+      "pages": 13,
+      "chars": 28129,
+      "sha256": "e36fff860f527451c3ff389e8c0a7e1430003116fde5894f44d9e10535afdd32",
+      "notes": null,
+      "similarity": 0.823989824870365,
+      "tokens": 5132
+    },
+    "marker-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-09-23T10:39:41.230411Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "status": "ok",
+      "seconds": 41.085,
+      "pages": 13,
+      "chars": 29288,
+      "sha256": "4f2d3fcc408c1da99110b05b539df13c4c1578b3662308697459f6cac3d6a33d",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 5182
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:53:16.325411Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 0.956,
+      "pages": null,
+      "chars": 23852,
+      "sha256": "ab57ca996d4ccec4959d14e321caddcfc48dd6dfa1ae05e2feea4fc8c864a9e3",
+      "notes": null,
+      "similarity": 0.5945997702029874,
+      "tokens": 5278
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:53:16.917194Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.569,
+      "pages": null,
+      "chars": 20586,
+      "sha256": "bc7f176088205c253c7ae393a48cb6d942019027ea403717b03602233fbe36f9",
+      "notes": null,
+      "similarity": 0.607215793056501,
+      "tokens": 5138
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:53:20.373004Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 3.432,
+      "pages": 13,
+      "chars": 28220,
+      "sha256": "23fd191cd0d36a275902432f7d738b4fd269c5b7986ac3bb9aaa43094048e333",
+      "notes": null,
+      "similarity": 0.45279221868187153,
+      "tokens": 6813
+    }
+  },
+  "executions": {}
+}

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:10:06.463908Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "f4ed85df1daeec0eb5f7ab4d11248c412a0c800d635a2a1484999a06c40f80ce",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "ceccherini_grigorchuk_delaharpe_1999_amenability.pdf",
+    "size": 504375,
+    "mtime_ns": 1790154592570096479,
+    "pages": 52,
+    "sha256": "9e4ddbf71219b16e3e17ae92972fcc2aaf9b3919fad58f4de1bce6c995e91804",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "b801cc529369a7304f65af34ac1296938080557f00b104750f7ef2d73f02fc1e",
+      "sha256": "47bdec8dfec8c6fcdcd3339d463fbcea930a44c061d5bb2bb04afe3dc9d480b7"
+    },
+    "tex": {
+      "stamp": "bb9026760b45180cfb2c8dff0c11158d90c3053b6b7593eba4b668a842f6ce01",
+      "sha256": "b9ab0247cf7cedec2cfbf85f36b8014b08085c8366f5912a9d73578fdc333160"
+    }
+  },
+  "arxiv": "arXiv:1603.04212v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:44:46.279562Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.072,
+      "pages": null,
+      "chars": 108587,
+      "sha256": "0123c14ae4652a4ab432c77f0bb933d2a1750a44aed911b242e5193775b59288",
+      "notes": null,
+      "similarity": 0.7518450985499696,
+      "tokens": 24453
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:44:45.952390Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 394.534,
+      "pages": 52,
+      "chars": 126199,
+      "sha256": "e55244ef6ea2ff890cd99e7d04dac2e7a17600b0c33cb7877726adb9e7c3ddfe",
+      "notes": null,
+      "similarity": 0.756198347107438,
+      "tokens": 24955
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:44:48.340136Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 1.889,
+      "pages": null,
+      "chars": 157316,
+      "sha256": "32fbb1e1f61979db7ebe26a888686f5ab4e3a4712bd6363d840eb00e99ab345e",
+      "notes": null,
+      "similarity": 0.4526223874711284,
+      "tokens": 31251
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:44:49.242299Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.712,
+      "pages": null,
+      "chars": 107771,
+      "sha256": "1268cc47ef93d061a39d91a0c2fcf67c221c8f8cfb4788d8c96e39a750ad93ce",
+      "notes": null,
+      "similarity": 0.7433196971015754,
+      "tokens": 24358
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:10:06.461256Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 1.246,
+      "pages": null,
+      "chars": 133725,
+      "sha256": "f4ed85df1daeec0eb5f7ab4d11248c412a0c800d635a2a1484999a06c40f80ce",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 22436
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:44:46.202939Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "error",
+      "seconds": 0.022,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": [
+        "ValueError: main.tex is not LaTeX (no \\begin{document}); plain TeX and AMS-TeX sources are not rendered (when another file is the main file, add 00README.json naming it)"
+      ],
+      "similarity": null,
+      "tokens": null
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:44:54.572891Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 5.086,
+      "pages": 52,
+      "chars": 116858,
+      "sha256": "4e6d69d8ba4f0adb38c7ac51efd2cfdf09aca01714174c0cc40eae37bf0a2d3a",
+      "notes": null,
+      "similarity": 0.7135300438052732,
+      "tokens": 26486
+    }
+  },
+  "executions": {}
+}

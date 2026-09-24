@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T10:53:41.271334Z",
+  "run": "2026-09-23T10:35:14.545637Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "37bdbfcf172a8ba0b5bf75e7214b1d69a527c09ffb05e45f795199132291a950",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "chamberland_1996_continuous_extension_real_line.pdf",
+    "size": 162368,
+    "mtime_ns": 1790154592570837692,
+    "pages": 18,
+    "sha256": "68914830d5f6b98b7ce0039a8b25808d34b85b9571c5032fb8426de941aefd0a",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:46:02.727365Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.012,
+      "pages": null,
+      "chars": 46,
+      "sha256": "2ae3a963395aee22a25bdbe068bcef2a139c5d00930f78e6c5d36a02b6b3f540",
+      "notes": null,
+      "similarity": 0.00043535045711797995,
+      "tokens": 5
+    },
+    "glm-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:46:02.676097Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 111.631,
+      "pages": 18,
+      "chars": 21691,
+      "sha256": "3703f8e67317d12a8cb5602b91cc0e7d5683e74abe21895c9c5435b1301e0f83",
+      "notes": null,
+      "similarity": 0.8427028832238673,
+      "tokens": 4313
+    },
+    "marker-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-09-23T10:40:38.334753Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "status": "ok",
+      "seconds": 30.557,
+      "pages": 18,
+      "chars": 22414,
+      "sha256": "37bdbfcf172a8ba0b5bf75e7214b1d69a527c09ffb05e45f795199132291a950",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 4504
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:53:18.462700Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 1.78,
+      "pages": null,
+      "chars": 82643,
+      "sha256": "c629830436a17d82af191b696b89cf56f4132a90f75d9aec3106fafb730a9d00",
+      "notes": null,
+      "similarity": 0.0027908156793099072,
+      "tokens": 3386
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:53:19.913428Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 1.393,
+      "pages": null,
+      "chars": 30108,
+      "sha256": "7d6f606b692ab95ace531ff4380556f419dd9d8716df7e327f5891e31409d2a0",
+      "notes": null,
+      "similarity": 0.0008935552328828326,
+      "tokens": 4352
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:53:41.271334Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 20.26,
+      "pages": 18,
+      "chars": 35556,
+      "sha256": "10f7c3ca1ed56890db3a01582dfd5b9864bfe11730ed3a46d57a359075f3dd37",
+      "notes": null,
+      "similarity": 0.0016757436112274822,
+      "tokens": 2781
+    }
+  },
+  "executions": {}
+}

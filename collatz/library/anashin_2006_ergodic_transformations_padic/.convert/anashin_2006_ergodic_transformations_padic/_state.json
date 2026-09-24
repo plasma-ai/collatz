@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:09:28.498896Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "358cd4b91cc65bed227e12a0b4eb22c0590a240e502bf59fd959594c91278a5c",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "anashin_2006_ergodic_transformations_padic.pdf",
+    "size": 309941,
+    "mtime_ns": 1790154592500536167,
+    "pages": 22,
+    "sha256": "df7e8502f24893ac26c5151f2510fae4589b5876b7b4f645d05dfcc2d4a488f4",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "1af71fd9d7f85d2d9f2a5aed741e2880a6513a610bad02b4fba09126ec40e6ae",
+      "sha256": "4daf6150ea0d1edd9f617b613c041601814cc9234a66cfc49a08808d72af7534"
+    },
+    "tex": {
+      "stamp": "2963ed86ab791813f372e54679f8a11ebd1850695f93565d5b235345bb243181",
+      "sha256": "5c71805000f4ed5c41f086815155dd2f409f4926e2924ffb8c5bc3b057297213"
+    }
+  },
+  "arxiv": "arXiv:math/0602083v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:41:40.905741Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.042,
+      "pages": null,
+      "chars": 45870,
+      "sha256": "6ae29afbd589aa9b13da282aa1c68accf5df0ceb3174ee6c68919d4fcfdc0bf0",
+      "notes": null,
+      "similarity": 0.6283405539599863,
+      "tokens": 12044
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:41:40.455963Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 371.495,
+      "pages": 22,
+      "chars": 63821,
+      "sha256": "4ebd58bc14255680160603ad883efe1f07075f350792f920586a1267d0364d29",
+      "notes": null,
+      "similarity": 0.675088072471062,
+      "tokens": 11335
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:41:41.888375Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 0.931,
+      "pages": null,
+      "chars": 59329,
+      "sha256": "56a76d95fa559188a6b0c5a402b6c5faae563b463b0603821092bc50612ec345",
+      "notes": null,
+      "similarity": 0.4765285996055227,
+      "tokens": 11600
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:41:42.467331Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.517,
+      "pages": null,
+      "chars": 45386,
+      "sha256": "d14494bb697f9b1a0988b70b89ae12ffa60cb4c0b12c657e2a521be041ebe5b0",
+      "notes": null,
+      "similarity": 0.6980564801889831,
+      "tokens": 10113
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:09:28.496674Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 0.67,
+      "pages": null,
+      "chars": 62771,
+      "sha256": "358cd4b91cc65bed227e12a0b4eb22c0590a240e502bf59fd959594c91278a5c",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 9026
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:41:40.798713Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.251,
+      "pages": null,
+      "chars": 60627,
+      "sha256": "b201d0e27a508623e90852cdae69f6db51051e1cef5b77a263c7d16bd7f04e4b",
+      "notes": null,
+      "similarity": 0.8077826232807782,
+      "tokens": 9909
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:41:44.806556Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 2.286,
+      "pages": 22,
+      "chars": 55868,
+      "sha256": "3f16355b42dcb16686a7aacaf8ca63511952a3c9a96d6dd057db7ed292cf3304",
+      "notes": null,
+      "similarity": 0.5806807220614579,
+      "tokens": 13154
+    }
+  },
+  "executions": {}
+}

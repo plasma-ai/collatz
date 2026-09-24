@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:09:23.157903Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "99fefe0719f4da0889f6e6e68755b8b43061867b973a1a686bb78177ba3810c6",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "abram_lagarias_2014_3adic_cantor_intersections.pdf",
+    "size": 372071,
+    "mtime_ns": 1790154592479458797,
+    "pages": 31,
+    "sha256": "9cdebcbd27a21d9edf2a21615abfba248098fd43f909e0fecb4d1277497a667a",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "5bfe791724e58531796901c2147d22efff0877755e447b5501600b02c0fbae99",
+      "sha256": "92285e2e4e6d63292049fbc7288f8ef6ebc0eff45c9ff0223d330b4c0ca07d7a"
+    },
+    "tex": {
+      "stamp": "93f062dd2c2b5613bba9dee9629af5fd41dc5bdf8848bac52e5a691a30c8d32a",
+      "sha256": "8f6d15b07cc520040ef9072384b9ad263301c0f4428f2b8dc89240b6c412f260"
+    }
+  },
+  "arxiv": "arXiv:1308.3133v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:39:11.037354Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.054,
+      "pages": null,
+      "chars": 57659,
+      "sha256": "8e97c1131e3defe5398d729f4fb5d7466ed5be3a39c275c1281e58f15f0d6038",
+      "notes": null,
+      "similarity": 0.6751633201074105,
+      "tokens": 14035
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:39:10.484074Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 212.12,
+      "pages": 31,
+      "chars": 75160,
+      "sha256": "b4f3f863aa003ed45136a82b3785171ed6f04437ef40620e2f36c8c577456349",
+      "notes": null,
+      "similarity": 0.7038252240717029,
+      "tokens": 13792
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:39:12.274653Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 1.168,
+      "pages": null,
+      "chars": 78241,
+      "sha256": "24af2c33bd0203508af0641067c31837709e58ba4b50ba34525ff51804f7d490",
+      "notes": null,
+      "similarity": 0.36732596968918574,
+      "tokens": 16250
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:39:13.024894Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.58,
+      "pages": null,
+      "chars": 57513,
+      "sha256": "e56a6084179d71a5bce996aab18e395ef8e3ec22054d6e9724b833319a9d6fc0",
+      "notes": null,
+      "similarity": 0.6936564386733934,
+      "tokens": 13250
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:09:23.155261Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 0.897,
+      "pages": null,
+      "chars": 77336,
+      "sha256": "99fefe0719f4da0889f6e6e68755b8b43061867b973a1a686bb78177ba3810c6",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 11324
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:39:10.916749Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.348,
+      "pages": null,
+      "chars": 78118,
+      "sha256": "4b2dbb21756dafabc1213cd467e24d8b88ccf99acfe8c44586d8efbba5478a4b",
+      "notes": null,
+      "similarity": 0.7696272961584094,
+      "tokens": 13711
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:39:16.729270Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 3.631,
+      "pages": 31,
+      "chars": 64116,
+      "sha256": "9833aa7c5154834a21088b27da1d241c0bfa701be50db1234e01b114d7699778",
+      "notes": null,
+      "similarity": 0.6264378653592306,
+      "tokens": 15524
+    }
+  },
+  "executions": {}
+}

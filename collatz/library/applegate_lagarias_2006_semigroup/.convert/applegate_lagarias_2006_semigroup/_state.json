@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:09:30.432833Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "401ff01eef230d5a0bd9ca0bf3a328d3aec4afe0f864d8c5e30a51e6c1d0a94c",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "applegate_lagarias_2006_semigroup.pdf",
+    "size": 183248,
+    "mtime_ns": 1790154592511908356,
+    "pages": 16,
+    "sha256": "284979b80aee8a86c688a6c604a800ee2e0aea812aea29673a3084d03300d9c3",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "d7edd9410f5a7ef4b11f45ad7905bc612d24f3575239353e798bed8e36375195",
+      "sha256": "78fd833180a3bbca05923cf7f4909f303f7b3cf52ca629bd20cf4f0dbd883653"
+    },
+    "tex": {
+      "stamp": "85d8c74c9b21f96a39000ce30e213efa52426441d1212712dfde9126452ba689",
+      "sha256": "44c0dd1ea8f5fcbc45b87c101ec897fd5f866b4e71fd6e589f0fcfac1eb764fb"
+    }
+  },
+  "arxiv": "arXiv:math/0411140v2",
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:37:57.661416Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "ok",
+      "seconds": 0.022,
+      "pages": null,
+      "chars": 23398,
+      "sha256": "7128869715f748736c7d3195aebba5b27928243ceac534356f4e723c1dccefe0",
+      "notes": null,
+      "similarity": 0.5554959785522788,
+      "tokens": 6444
+    },
+    "marker": {
+      "timestamp": "2026-09-23T10:37:57.420458Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 153.964,
+      "pages": 16,
+      "chars": 26941,
+      "sha256": "ae6dff3e54f73f4c8babb87a4f52f8177979d99e8ce535810040db502d531487",
+      "notes": null,
+      "similarity": 0.5741539025956159,
+      "tokens": 5553
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:37:58.133242Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 0.452,
+      "pages": null,
+      "chars": 32852,
+      "sha256": "053ef55b33fe5bcb09f96a5c76925dd62f41cb3bc096cb2f2c274b34dbf63544",
+      "notes": null,
+      "similarity": 0.33928704880053806,
+      "tokens": 5278
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:37:58.596321Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 0.442,
+      "pages": null,
+      "chars": 23083,
+      "sha256": "936b17a7c105746d871965c6f5e4e8f517925b2260abf1ef7ee0c2adf2a5f317",
+      "notes": null,
+      "similarity": 0.5686435273754213,
+      "tokens": 6064
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:09:30.430690Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 0.377,
+      "pages": null,
+      "chars": 32578,
+      "sha256": "401ff01eef230d5a0bd9ca0bf3a328d3aec4afe0f864d8c5e30a51e6c1d0a94c",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 4613
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:37:57.614464Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "ok",
+      "seconds": 0.172,
+      "pages": null,
+      "chars": 31920,
+      "sha256": "dbdc883ee49a27c1b90ddc4503d20afe401d9aec5d9dadd579cbeac9ea2150af",
+      "notes": null,
+      "similarity": 0.7357811375089993,
+      "tokens": 5886
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:37:59.455942Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "ok",
+      "seconds": 0.833,
+      "pages": 16,
+      "chars": 25652,
+      "sha256": "f197206d5919e82029a562c6be0aa383171452efb4045a68ab092ff0cc4ad70d",
+      "notes": null,
+      "similarity": 0.5329038997214485,
+      "tokens": 6578
+    }
+  },
+  "executions": {}
+}

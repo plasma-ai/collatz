@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-24T08:10:58.236455Z",
+  "run": "2026-09-24T08:09:21.983703Z",
+  "mdconvert": "0.0.0",
+  "seed": "pandoc-html",
+  "seed_sha256": "8d680b7697ab564f9fda10f8c7156c592e722a1ae58343d52f688b7519e107ae",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "zudilin_2005_tschakaloff_irrationality.pdf",
+    "size": 108847,
+    "mtime_ns": 1790154592836526744,
+    "pages": 5,
+    "sha256": "2a2f512086e806c1c4ffc9c4739a3a5683f5b1049b209e1283421d47b681671a",
+    "invalidated": false
+  },
+  "sidecar": {
+    "html": {
+      "stamp": "12c00836e56225bff421aa6f544c1fc04baec02f0c9a8bc53e09b5f92bdbcdcc",
+      "sha256": "1b06958f16d03016aefe8e7c8dee4c90a1d8d7e3309f603efaf320b8205d7f28"
+    },
+    "tex": {
+      "stamp": "7e96a3ae494f9b4b5a4356efa5295a6cab526dc8da1880086bd3b210336675ef",
+      "sha256": "9d739e4aa331cecb5aaf40ba4fbd4f798d354651ea1dff42b0e3525b84e4eb47"
+    }
+  },
+  "arxiv": "arXiv:math/0506086v1",
+  "outputs": {
+    "anydoc": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T11:20:07.158421Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 75.805,
+      "pages": 5,
+      "chars": 9969,
+      "sha256": "ee20f5ab3cf669b62042438f8695ebfdf87111f98511b63d678a99841f8aaeff",
+      "notes": null,
+      "similarity": 0.6149750415973377,
+      "tokens": 1767
+    },
+    "markitdown": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "opendataloader": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "pandoc-html": {
+      "timestamp": "2026-09-24T08:10:58.231575Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=46786c12a0bb1c46c30a8212cd07ce4e80cf17d6f2234474b205cc39ff3ea832",
+      "status": "ok",
+      "seconds": 0.206,
+      "pages": null,
+      "chars": 9536,
+      "sha256": "8d680b7697ab564f9fda10f8c7156c592e722a1ae58343d52f688b7519e107ae",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 1284
+    },
+    "pandoc-tex": {
+      "timestamp": "2026-09-23T10:56:21.676225Z",
+      "version": "pypandoc-binary==1.17 pandoc=3.9 recipe=6f227d03e1977b7a7f5a03419bd942433f5ad4d580eec6c68f7fb5eed078420f",
+      "status": "error",
+      "seconds": 0.002,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": [
+        "ValueError: main.tex is not LaTeX (no \\begin{document}); plain TeX and AMS-TeX sources are not rendered (when another file is the main file, add 00README.json naming it)"
+      ],
+      "similarity": null,
+      "tokens": null
+    },
+    "pymupdf": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}

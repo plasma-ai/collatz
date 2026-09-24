@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "timestamp": "2026-09-23T11:10:02.331045Z",
+  "run": "2026-09-23T11:01:41.370090Z",
+  "mdconvert": "0.0.0",
+  "seed": "marker2-ocr",
+  "seed_sha256": "c6e0b4c40e2ea7dbdfcd1dfcbd4ced842a7837f20c80dea0871e105ac2b47cb6",
+  "seed_origin": "auto",
+  "scan": false,
+  "ocr": true,
+  "probe": "t3",
+  "source": {
+    "name": "de_weger_1987_exponential_diophantine_lattice_reduction.pdf",
+    "size": 1811806,
+    "mtime_ns": 1790154592589498173,
+    "pages": 43,
+    "sha256": "f9cf0b9cd537d260484235232be715c7ed45984e375f72e20e0b5b1d2c5c3c2b",
+    "invalidated": false
+  },
+  "sidecar": {},
+  "arxiv": null,
+  "outputs": {
+    "anydoc": {
+      "timestamp": "2026-09-23T10:53:16.793587Z",
+      "version": "firecrawl-anydoc==0.1.9",
+      "status": "error",
+      "seconds": 0.028,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": [
+        "UnsupportedError: unsupported input: PDF has no extractable text (TextBased, 43 pages): OCR is required"
+      ],
+      "similarity": null,
+      "tokens": null
+    },
+    "glm-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker": {
+      "timestamp": "2026-09-23T11:10:02.331045Z",
+      "version": "marker-pdf==1.10.2 surya-ocr==0.17.1",
+      "status": "ok",
+      "seconds": 454.362,
+      "pages": 43,
+      "chars": 74695,
+      "sha256": "bc240c736746b46b833af4ac6fece72e343edcd4ac3837308ef810ef424084ae",
+      "notes": null,
+      "similarity": 0.4710882386955013,
+      "tokens": 13472
+    },
+    "marker-ocr": {
+      "timestamp": null,
+      "version": null,
+      "status": "not_run",
+      "seconds": null,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    },
+    "marker2-ocr": {
+      "timestamp": "2026-09-23T10:52:45.925030Z",
+      "version": "marker-pdf==2.0.0 surya-ocr==0.22.1 vllm==0.20.1 model=datalab-to/surya-ocr-2@3b3d4cdf88d6 recipe=fe50111f774e0f5e3e832ef8855342d61f54e5ab0d12d9cae123bc305f635d87",
+      "status": "ok",
+      "seconds": 470.224,
+      "pages": 43,
+      "chars": 74566,
+      "sha256": "c6e0b4c40e2ea7dbdfcd1dfcbd4ced842a7837f20c80dea0871e105ac2b47cb6",
+      "notes": null,
+      "similarity": 1.0,
+      "tokens": 15354
+    },
+    "markitdown": {
+      "timestamp": "2026-09-23T10:53:19.652565Z",
+      "version": "markitdown==0.1.5",
+      "status": "ok",
+      "seconds": 2.848,
+      "pages": null,
+      "chars": 73591,
+      "sha256": "af57677a5987bc780e716c0194334e22f3e040429960c55b282d79418f91827b",
+      "notes": null,
+      "similarity": 0.3630071599045346,
+      "tokens": 14808
+    },
+    "opendataloader": {
+      "timestamp": "2026-09-23T10:53:23.575705Z",
+      "version": "opendataloader-pdf==2.5.11",
+      "status": "ok",
+      "seconds": 2.581,
+      "pages": null,
+      "chars": 48932,
+      "sha256": "4cf68dac429e1ee6c50d4f49cb7ca459dec45838522f236ebf51a37fb5a63840",
+      "notes": null,
+      "similarity": 0.3949261878178886,
+      "tokens": 12279
+    },
+    "pymupdf": {
+      "timestamp": "2026-09-23T10:53:41.960027Z",
+      "version": "pymupdf4llm==0.3.4 pymupdf==1.28.2",
+      "status": "empty",
+      "seconds": 14.334,
+      "pages": null,
+      "chars": null,
+      "sha256": null,
+      "notes": null,
+      "similarity": null,
+      "tokens": null
+    }
+  },
+  "executions": {}
+}
