@@ -401,11 +401,13 @@ fetched source at the held version), `.tex/` and `.html/` (its extracted source
 and rendered pages) in its folder, tracked as pulled bytes with binaries in LFS
 and never edited; `.convert/` holds the converter's working output; it is
 tracked as plain text and, like the canonical `author_year_slug.md` beside it,
-kept out of the wiki by the exclude patterns in `collatz/.wiki/settings.json`.
-The converter writes one canonical `author_year_slug.md` beside each PDF: a
-faithful conversion of the paper, the one place the paper's own words are kept
-in full, distinct from the card and result pages written in the corpus's own
-words. A hand-made transcription already at that name is kept as it stands.
+kept out of the wiki by the exclude patterns in `collatz/.wiki/settings.json`
+and landed byte-exact: pre-commit's rewriting hooks skip the canonical and
+`.convert/`. The converter writes one canonical `author_year_slug.md` beside
+each PDF: a faithful conversion of the paper, the one place the paper's own
+words are kept in full, distinct from the card and result pages written in the
+corpus's own words. A hand-made transcription already at that name is kept as it
+stands.
 
 Each source digest in `collatz/library/` carries a **read status** identifying
 which statements the corpus consumes and at what depth: **unread** means the

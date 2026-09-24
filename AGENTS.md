@@ -55,11 +55,14 @@ its line. The rendered pages and the images inside the conversion sidecars
 pattern lines under "Sidecar members" instead of exact path lines. The
 converter's working output under `.convert/` is tracked as plain text whatever
 its size, so `mdconvert diff` reads it on any clone; it is the one exception to
-the 1 MB rule. History is not rewritten: the file is re-added as a pointer.
-Install Git LFS and run `git lfs install` once before cloning, so the clone
-fetches the PDFs. In a clone whose PDFs are still pointer text, run
-`git lfs install` inside the clone and then `git lfs pull`; `git lfs pull` alone
-leaves the PDFs as pointer text until the clone has the LFS filters.
+the 1 MB rule. The canonical conversions and everything under `.convert/` land
+byte-exact, since pre-commit's rewriting hooks skip them, and the converter's
+`.mdconvert.lock` files are git-ignored. History is not rewritten: the file is
+re-added as a pointer. Install Git LFS and run `git lfs install` once before
+cloning, so the clone fetches the PDFs. In a clone whose PDFs are still pointer
+text, run `git lfs install` inside the clone and then `git lfs pull`;
+`git lfs pull` alone leaves the PDFs as pointer text until the clone has the LFS
+filters.
 
 ### Python tooling
 
