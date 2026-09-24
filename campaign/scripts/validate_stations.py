@@ -77,7 +77,7 @@ CODEX_CONFIG = {
     'features': {
         'fast_mode': False, 'memories': False,
         'context_management': {'experimental_mode': True},
-        'multi_agent': False, 'multi_agent_v2': {'enabled': False},
+        'multi_agent': True, 'multi_agent_v2': {'enabled': True},
     },
     'analytics': {'enabled': False},
 }

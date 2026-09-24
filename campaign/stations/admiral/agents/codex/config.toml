@@ -7,15 +7,15 @@ approval_policy = "never"
 [features]
 fast_mode = false
 memories = false
-multi_agent = false
+multi_agent = true
 
 [features.context_management]
 experimental_mode = true
 
-# Sub-agents are not enabled for Codex nodes, a parent explores through
-# children; the engine prices spawned threads into the step or refuses the step.
+# Sub-agents are enabled for Codex nodes as for Claude nodes; the engine prices
+# every spawned thread into the step or refuses the step.
 [features.multi_agent_v2]
-enabled = false
+enabled = true
 
 [analytics]
 enabled = false

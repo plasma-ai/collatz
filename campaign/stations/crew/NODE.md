@@ -111,11 +111,11 @@ the missing mathematics yourself.
   running child is within your authority but discouraged; record its reason
   and the spend discarded. Structural changes to a deployed seed belong to the
   parent at a fully stopped boundary; never edit your own steering files.
-  Codex steps run no in-harness threads: sub-agents are not enabled for Codex
-  nodes, the presets keep both multi-agent features off and a parent explores
-  through children; the engine prices any spawned thread into the step or
-  refuses the step; a pinned Claude step's sub-agents are its own author work
-  under the step's leash, produce no returns, and are not children.
+  Codex steps may run sub-agent threads: sub-agents are enabled for Codex nodes
+  as for Claude nodes, the presets keep both multi-agent features on, and the
+  engine prices every spawned thread into the step or refuses the step; a pinned
+  Claude step's sub-agents are its own author work under the step's leash,
+  produce no returns, and are not children.
 - **Machine and time.** Bound parallel computation, run long grinds under
   `nice`, and stop your own background writers before a step ends. Read
   `STEP_LIMIT_SECONDS` from the runtime environment: a positive value is the

@@ -159,12 +159,11 @@ frozen subject pin. Its commissioned read set, isolation, permitted hooks, and
 private handoff govern instead of generic intake, messages, or broad gates.
 These templates assume project `.`.
 
-Codex presets disable approval prompts, memories, and sub-agent threads and
-enable experimental context management; the surveyor's also disables web search.
-Sub-agents are not enabled for Codex nodes: the presets keep both multi-agent
-features off and a parent explores through children; the engine prices any
-spawned thread into the step or refuses the step, so every Codex turn stays
-priced or stopped. This harness setting is separate from Fractal child caps and
+Codex presets disable approval prompts and memories and enable experimental
+context management; the surveyor's also disables web search. Sub-agents are
+enabled for Codex nodes as for Claude nodes: the presets keep both multi-agent
+features on, and the engine prices every spawned thread into the step or refuses
+the step. This harness setting is separate from Fractal child caps and
 commission resources.
 `agents/claude/settings.json` carries fast mode, thinking, memory, permissions,
 and environment for the pinned Claude steps and no model or effort: the
